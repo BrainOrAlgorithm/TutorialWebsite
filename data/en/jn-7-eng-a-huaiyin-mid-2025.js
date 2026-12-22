@@ -25,7 +25,7 @@
   w: {
     A: "① 写日记是对的，但原文没有说 ② 看电视。",
     B: "原文没有说 ② 看电视，也没有说 ③ 踢足球，两样都不对。",
-    C: "① 对应 likes keeping diaries（喜欢写日记），④ 对应他一下午都在看书。",
+    C: "① 对应 likes keeping diaries（喜欢写日记），④ 对应 read a science book and a storybook（读了一本科学书和一本故事书）。",
     D: "④ 读书是对的，但原文没有说 ② 看电视。" },
   k: "细节理解：把四件事逐一核对",
   e: "容易错选 A 或 D，因为很多人都爱看电视，但 Sam 的日记里没有写看电视。" },
@@ -77,7 +77,7 @@
   m: [
     ["题目|Mrs Smith","就是这个人",9,"Mrs Smith","第 2 段里有 Mrs Smith（Smith 夫人）这个名字。它前面有一个逗号，逗号前面的话就在说明她是谁。","Smith 夫人","Smith 夫人"],
     ["C|teacher","就是这个词",9,"English teacher","逗号前面写的是 English teacher（英语老师）。这位英语老师就是 Smith 夫人，两个说法指同一个人。","老师","英语老师"],
-    ["9|for her","her 指的是",3,"Kate","for her 里的 her（她的）指的是 Kate。所以 her English teacher 就是 Kate 的英语老师。","给她的","Kate"] ],
+    ["9|for her","her 指的是",3,"Kate","for her 里的 her（她的）指的是第 1 段说到的 Kate。所以 her English teacher 就是 Kate 的英语老师。","给她的","Kate"] ],
   l: "Smith 夫人是 Kate 的英语老师，所以选 C。",
   w: {
     A: "原文说到妈妈时，只说她给 Kate 买了新书包，没有说妈妈是 Smith 夫人。",
@@ -148,9 +148,9 @@
   m: [
     ["题目|Chen Jie","说话的人",14,"Chen Jie","第 5 段开头那几句话是谁说的，要看引号后面。后面写着 Chen Jie，所以都是 Chen Jie 对 Teng Fei 说的。","Chen Jie","Chen Jie"],
     ["题目|after school","就是这个时候",12,"after school","题目问的是 after school（放学后）。Chen Jie 的话里也有这两个词，所以要看这一句。","放学后","放学后"],
-    ["D|meet him","意思一致",12,"meet","Why don’t we …? 是提建议，意思是“我们……好吗？”。Chen Jie 建议两个人放学后 meet（见面）。","和他见面","见个面"],
+    ["D|meet him","意思一致",12,"meet","Why don’t we …? 是提建议，意思是“我们……好吗？”。Chen Jie 建议两个人放学后 meet（见面）。D 选项里的 him（他）指的是 Chen Jie。","和他见面","见个面"],
     ["D|talk about the stories","意思一致",13,"tell me everything about the books you know","Chen Jie 接着请 Teng Fei 说说这些书。这些书讲的是三毛的故事，说书的内容，就是聊这些故事。","聊聊这些故事","把你知道的关于这些书的一切都告诉我"] ],
-  l: "Chen Jie 想和他放学后见面，听他说说这些书，所以选 D。",
+  l: "Chen Jie 想和 Teng Fei 放学后见面，听 Teng Fei 说说这些书，所以选 D。",
   w: {
     A: "原文没有说做作业，只说放学后见面，说说这些书。",
     B: "原文说 borrow the books from you（向你借这些书），是向 Teng Fei 借，不是去图书馆借。",
@@ -161,7 +161,7 @@
 "17": {
   ask: "问的是：Teng Fei 和 Chen Jie 为什么能成为朋友。要找两个人有什么一样的地方，看第 5 段 Chen Jie 说了什么。",
   m: [
-    ["11|I","指的是",14,"Chen Jie","这句话是 Chen Jie 说的，所以 I（我）就是 Chen Jie。","我","Chen Jie"],
+    ["11|I","指的是",14,"Chen Jie","“我也对三毛感兴趣”这句话是 Chen Jie 说的，所以句子里的 I（我）就是 Chen Jie。","我","Chen Jie"],
     ["C|the same hobby","就是这个爱好",11,"interested in Sanmao","interested in 是“对……感兴趣”。Chen Jie 说自己对三毛感兴趣，这就是一种爱好。","相同的爱好","对三毛感兴趣"],
     ["11|also","还有一个人也是",6,"knows a lot about Sanmao’s stories","also 是“也”，说明另外还有人对三毛感兴趣。那个人就是 Teng Fei，第 3 段说他对三毛的故事了解很多。","也","对三毛的故事了解很多"] ],
   l: "两个人都对三毛感兴趣，也就是有相同的爱好，所以选 C。",
@@ -214,7 +214,7 @@
     ["E|small things","就是这两个词",12,"Small things","下一句开头就是 Small things（小事）。E 选项里也有这两个词。","小事","小事"],
     ["E|small things","其中一件小事",13,"cook dinner for your parents","第 3 段举的第一个例子是为父母做晚饭。这就是为家人做的一件小事。","小事","为父母做晚饭"],
     ["E|small things","又一件小事",15,"give your favourite toy to your little brother or sister","第 3 段举的另一个例子，是把自己最喜欢的玩具送给弟弟或妹妹。这也是为家人做的小事。","小事","把自己最喜欢的玩具送给弟弟或妹妹"],
-    ["____","写法一样",6,"Be together and have fun","这个小标题用动词 Be 开头，中间用 and（和）连接两件事。E 选项也是用 Be 开头，中间也有 and。","","在一起，享受快乐"] ],
+    ["____","写法一样",6,"Be together and have fun","前面的小标题 Be together and have fun（在一起，享受快乐）用动词 Be 开头，中间用 and（和）连接两件事。E 选项也是用 Be 开头，中间也有 and。","","在一起，享受快乐"] ],
   l: "第 3 段讲的都是为家人做小事，所以小标题填 E。",
   w: {
     A: "“家人爱我们”讲的是家人对我们怎么样，第 3 段讲的是我们为家人做什么。它填在第 18 空。",
@@ -252,7 +252,7 @@
     ["C|family","和开头说的一样",2,"Family","第 1 段说 Family（家庭）非常重要。文章最后又说到 family（家人），开头和结尾说的是同一件事。","家人","家庭"] ],
   l: "最后一段要总结全文，In a word（总之）正好用来总结，所以填 C。",
   w: {
-    A: "They（他们）放在最后一段的开头，看不出指谁。它填在第 1 段的第 18 空。",
+    A: "“家人爱我们”没有总结前面的三条建议，也没有“总之”这样的词。它填在第 1 段的第 18 空。",
     B: "“开心时告诉他们为什么”是第 4 段的一个具体做法，不能总结全文。它填在第 21 空。",
     C: "In a word（总之）是总结的话，内容说的也是家人。",
     D: "“邀请他们一起做有趣的事”是第 2 段的一个具体做法，不能总结全文。它填在第 19 空。",
@@ -266,7 +266,7 @@
     ["D|Birthday","说的就是这一天",1,"Today I am thirteen","第一句说，今天我十三岁了。人在过生日的这一天，才会又长一岁。","生日","今天我十三岁了"],
     ["D|Birthday","过生日收到的",3,"as a gift","妹妹送了一支蓝色的钢笔 as a gift（作为礼物）。这是过生日时收到的礼物。","生日","作为礼物"],
     ["D|Birthday","就是这个词",4,"sing the birthday song","一家人一起唱生日歌，接着“我”吹灭了蜡烛。birthday（生日）这个词直接出现在这一句里。","生日","唱生日歌"],
-    ["D|Happy","就是这个词",5,"happy","最后一句说，他们拍了一张 happy（快乐的）照片。标题里也有这个词。","快乐的","快乐的"] ],
+    ["D|Happy","就是这个词",5,"happy","最后一句说，一家人拍了一张 happy（快乐的）照片。标题里也有这个词。","快乐的","快乐的"] ],
   l: "十三岁、礼物、生日歌，写的都是过生日，所以选 D。",
   w: {
     A: "这一段写的是在家里过生日，没有写旅行。它是第 27 段的标题。",
@@ -327,12 +327,12 @@
   ask: "要给这一段选一个标题。看第一句说做了什么事，是在什么时候做的。",
   m: [
     ["A|Trip","就是这个词",23,"trip","第一句说，我们进行了一次快乐的旅行。A 选项里的 Trip（旅行）就是这个词。","旅行","旅行"],
-    ["A|Autumn","就在这个季节",23,"October 2","旅行的日子是 October 2（10 月 2 日）。10 月是秋天，所以标题里有 Autumn（秋天）。","秋日","10 月 2 日"],
+    ["A|Autumn","就在这个季节",23,"October 2","旅行的日子是 October 2（10 月 2 日）。10 月是秋天，标题里的 Autumn（秋日）说的就是秋天。","秋日","10 月 2 日"],
     ["A|Autumn","像秋天的天气",25,"cool and sunny","那天天气凉爽又晴朗。这和秋天的天气对得上。","秋日","凉爽又晴朗"],
     ["A|Happy","意思相同",29,"very happy","最后一句说，我们都非常开心。标题里的 Happy（快乐的）说的也是这种心情。","快乐的","非常开心"] ],
   l: "10 月 2 日的一次快乐的旅行，就是秋天的旅行，所以选 A。",
   w: {
-    A: "Trip（旅行）、Autumn（秋天）和 Happy（快乐的），这一段都对得上。",
+    A: "Trip（旅行）、Autumn（秋日）和 Happy（快乐的），这一段都对得上。",
     B: "这一段写的是去 my grandma’s house（奶奶家）的旅行，不是介绍自己的家。它是第 26 段的标题。",
     C: "这一段没有写学校。它是第 25 段的标题。",
     D: "这一段没有写过生日。它是第 23 段的标题。",
@@ -353,13 +353,13 @@
     C: "问名字，要回答名字，不能回答 Yes, it is。",
     D: "Do you …? 要用 Yes, I do 或 No, I don’t 回答，不能回答 Yes, it is。" },
   k: "补全对话：看回答，找问句",
-  e: "容易错选 D，因为它也能用 Yes 回答，但 Do you …? 后面要接 I do，不是 it is。" },
+  e: "容易错选 D，因为它也能用 Yes 回答，但 Do you …? 要回答 Yes, I do，不是 Yes, it is。" },
 "29": {
   ask: "这一空在主人介绍爸爸的话中间。前一句说他是爸爸，后一句说他在哪里工作，中间要选一句介绍爸爸的话。",
   z: "他是一名医生",
   m: [
     ["A|He","指的是",5,"my father","主人正在介绍 my father（我爸爸）。爸爸是一位男士，所以这一空要用 He（他）开头。","他","我爸爸"],
-    ["A|a doctor","工作的地方对得上",5,"works in the hospital","后面说他在医院工作。医生就是在医院工作的，前后正好对得上。","一名医生","在医院工作"] ],
+    ["A|a doctor","工作的地方对得上",5,"works in the hospital","后面说他在医院工作。医生一般就在医院工作，前后正好对得上。","一名医生","在医院工作"] ],
   l: "说的是爸爸，他又在医院工作，所以选 A：他是一名医生。",
   w: {
     A: "He（他）指爸爸，医生在医院工作，前后都连得上。",
@@ -375,7 +375,7 @@
     ["D|the flowers","就是这些花",8,"the beautiful flowers","Lisa 先说：看窗边那些漂亮的花。接着问的也应该是这些花。","这些花","那些漂亮的花"],
     ["D|hers","her 指的是",7,"my mother","hers 是“她的”，在这里就是“她的花”。这个“她”指的是上一句里的 my mother（我妈妈）。","她的","我妈妈"],
     ["D|hers","为什么这样问",7,"likes gardening very much","主人刚说过，妈妈非常喜欢园艺。园艺就是种花种草，所以 Lisa 看到花，就问是不是妈妈的。","她的","非常喜欢园艺"],
-    ["____","下一句的回答",9,"Yes","主人回答 Yes（是的）。能用 Yes 回答的，是问“是不是”的问句。","","是的"] ],
+    ["____","下一句的回答",9,"Yes","主人只回答了 Yes（是的）。用 Who（谁）、What（什么）开头的问句，不能用 Yes 回答。Are the flowers hers? 可以用 Yes 回答。","","是的"] ],
   l: "妈妈喜欢园艺，Lisa 看到花就问是不是她的，主人回答“是的”，所以选 D。",
   w: {
     A: "“你弹钢琴吗”和窗边的花没有关系。",
@@ -390,8 +390,7 @@
   m: [
     ["____","回答的是",10,"How does she look after","上一句用 How（怎么）提问，问的是照顾花的办法。所以这一空要说出一个照顾花的做法。","","她是怎么照顾"],
     ["C|She","指的是",7,"my mother","C 选项的 She（她）指的是 my mother（我妈妈）。前面说过，花是妈妈的。","她","我妈妈"],
-    ["C|them","指的是",8,"the beautiful flowers","C 选项的 them（它们）指的是窗边那些漂亮的花。water 在这里是动词“浇水”，浇的就是这些花。","它们","那些漂亮的花"],
-    ["____","对方的反应",12,"Wow, great","Lisa 听完说 Wow, great（哇，太棒了）。她是在夸妈妈照顾花的做法。","","哇，太棒了"] ],
+    ["C|them","指的是",8,"the beautiful flowers","C 选项的 them（它们）指的是窗边那些漂亮的花。water 在这里是动词“浇水”，浇的就是这些花。","它们","那些漂亮的花"] ],
   l: "问怎么照顾花，回答每天早上给花浇水，所以选 C。",
   w: {
     A: "“她不喜欢香蕉”和照顾花没有关系。",
@@ -476,12 +475,12 @@
   z: "鞋",
   m: [
     ["____","后来的结果",9,"falls down","下一句说他摔倒了。跑步时会让人摔倒的，最可能是脚上的鞋。","","摔倒了"],
-    ["____","他在做的事",4,"a race","第 2 段说，今天下午有 a race（一场赛跑）。跑步最要紧的是鞋，新鞋穿着不舒服，就跑不好。","","一场赛跑"] ],
+    ["____","他在做的事",4,"a race","第 2 段说，今天下午有 a race（一场赛跑）。赛跑要用脚跑，脚上的鞋不合适，就容易出问题。","","一场赛跑"] ],
   l: "在赛跑时摔倒，最可能和脚上的新鞋有关，所以选 shoes（鞋）。",
   r: "shoes 是可数名词 shoe 的复数，和 his new（他的新）一起放在 about 后面。一双鞋有两只，所以常用复数。",
   w: {
     A: ["n.","put on a jacket 穿上夹克衫","Put on your jacket before you go out.","出门前穿上你的{夹克衫}。","夹克衫穿在上身，和跑步摔倒关系不大。"],
-    B: ["n.","a short skirt 短裙","Amy wears a red skirt to school today.","Amy 今天穿着红色{短裙}上学。","Mike 是男孩，一般不穿短裙赛跑。"],
+    B: ["n.","a short skirt 短裙","Amy often wears a red skirt to school.","Amy 经常穿红色{短裙}上学。","Mike 是男孩，一般不穿短裙赛跑。"],
     C: ["n.","a warm coat 暖和的大衣","This coat is too big for my brother.","这件{大衣}对我弟弟来说太大了。","大衣和跑步摔倒关系不大，赛跑时一般也不穿大衣。"],
     D: ["n.","a pair of shoes 一双鞋","I wear sports shoes when I run with friends.","我和朋友一起跑步时穿运动{鞋}。","新鞋穿着感觉不好，跑步时就容易摔倒，和下一句连得上。"] },
   k: "名词辨析：看下一句的结果",
@@ -504,14 +503,14 @@
   z: "但",
   m: [
     ["Alan is on the red team","转折",13,"wants to help Mike","Alan 是红队的，Mike 在蓝队，两个人不是同一队。后半句却说 Alan 想帮助 Mike，让人想不到，所以前后是转折。","Alan 是红队的","想帮助 Mike"],
-    ["____","他也没想到",14,"not on the same team","下一句 Mike 说“我们不在同一个队”，接着又问原因。可见 Alan 帮他，他也没有想到。","","不在同一个队"] ],
+    ["____","没想到才会问",14,"not on the same team","下一句 Mike 说“我们不在同一个队”，接着又问原因。可见 Alan 来帮忙，Mike 也没有想到。","","不在同一个队"] ],
   l: "不是同一队却想帮忙，前后是转折，所以选 but（但是）。",
   r: "but 是连词，连接前后两个完整的句子，表示转折。它前面的主语是 Alan，后面的主语是 he（他，指 Alan）。",
   w: {
-    A: ["conj.","A or B，A 或者 B","You can run or walk to the park.","你可以跑步{或者}走路去公园。","“或者”是两样里选一样，这里没有选择。"],
-    B: ["conj.","A and B，A 和 B；连接两个动作时是“并且”","We run together and talk about our new school.","我们一起跑步，{并且}聊新学校。","“并且”是顺着往下说，可帮助另一队的人让人想不到，前后是转折。"],
+    A: ["conj.","tea or milk 茶或者牛奶","You can run or walk to the park.","你可以跑步{或者}走路去公园。","“或者”是两样里选一样，这里没有选择。"],
+    B: ["conj.","you and me 你和我；连接两个动作时是“并且”","We run together and talk about our new school.","我们一起跑步，{并且}聊新学校。","“并且”是顺着往下说，可帮助另一队的人让人想不到，前后是转折。"],
     C: ["conj.","small but nice 虽然小，但是很好","I'm tired, but I want to finish the race.","我很累，{但是}我想跑完比赛。","不是同一队，却想帮忙，用“但是”正合适。"],
-    D: ["conj.","原因 + so + 结果","It's sunny today, so we play outside together.","今天天气晴朗，{所以}我们一起在外面玩。","“因为在红队，所以帮助蓝队的人”，这个道理说不通。"] },
+    D: ["conj.","原因 + so + 结果","It's sunny today, so we can play outside together.","今天天气晴朗，{所以}我们可以一起在外面玩。","“因为在红队，所以帮助蓝队的人”，这个道理说不通。"] },
   k: "连词辨析：前后是转折",
   e: "容易错选 B，因为 and 也能连接两个句子，但它说不出“让人想不到”的意思。" },
 "40": {
@@ -519,7 +518,7 @@
   m: [
     ["____","没想到才会问",14,"not on the same team","上一句 Mike 说，我们不在同一个队。不同队还来帮忙，Mike 没想到，所以要问原因。","","不在同一个队"],
     ["____","后面回答原因",17,"Winning isn’t everything","第 7 段是 Alan 的回答。他说赢并不是一切，这是在说明自己为什么帮忙。","","赢并不是一切"],
-    ["____","还在说原因",18,"just a race","Alan 又说，这只是一场比赛。他没有把输赢看得最重要，所以愿意帮助 Mike。","","只是一场比赛"] ],
+    ["____","还在说原因",19,"want to be nice to others","Alan 又说，他想友善地对待别人。这就是 Alan 帮助 Mike 的原因，所以 Mike 前面问的是“为什么”。","","想友善地对待别人"] ],
   l: "Alan 后面回答的是原因，所以 Mike 问的是“为什么”，选 Why（为什么）。",
   r: "Why 是疑问副词，放在问句的开头，用来问原因。它后面接 do you want …（你想……），这是一般现在时的问句。",
   w: {
@@ -553,8 +552,8 @@
   l: "Mike 渐渐明白了 Alan 的话，“渐渐明白”是 get to know，所以选 gets。",
   r: "gets 是谓语动词，主语是 Mike。整个故事用的都是一般现在时，Mike 是一个人，是单数，所以 get 后面加 s。",
   w: {
-    A: ["v.","get to know 渐渐了解；get 单独用时常是“得到”","Lucy gets to know her new classmates this week.","这周 Lucy {渐渐}了解了她的新同学。","gets to know 是“渐渐明白”，和下一句他明白的道理连得上。"],
-    B: ["v.","tell sb. sth. 告诉某人某事","Mr Li tells us a funny story today.","李老师今天给我们{讲}了一个有趣的故事。","tell 后面要先说出告诉谁，这里没有说，后面不能直接接 to know。"],
+    A: ["v.","get to know 渐渐了解；get 单独用时常是“得到”","Lucy gets to know her new classmates by playing with them.","Lucy 和新同学一起玩，{渐渐}了解了他们。","gets to know 是“渐渐明白”，和下一句他明白的道理连得上。"],
+    B: ["v.","tell sb. sth. 告诉某人某事","Mr Li often tells us funny stories in class.","李老师经常在课上给我们{讲}有趣的故事。","tell 后面要先说出告诉谁，这里没有说，后面不能直接接 to know。"],
     C: ["v.","wait for… 等……","Ben waits for his friend at the school gate.","Ben 在学校门口{等}他的朋友。","Alan 的话已经说完了，Mike 不用再等着知道。"],
     D: ["v.","listen to… 听……","My sister listens to music after dinner every day.","我姐姐每天晚饭后{听}音乐。","listen to 后面要接听的人或东西，不能接 know（知道）。"] },
   k: "动词辨析：get to know 渐渐明白",

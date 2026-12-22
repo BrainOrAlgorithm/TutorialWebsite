@@ -71,33 +71,86 @@ window.JINAN_PAPERS.push({
             "vocab": ["科学记数法", "负整数指数幂", "纳米换算"]
           },
           "solution": {
-            "answer": "A. $5\\times 10^{-9}$",
+            "answer": "A",
             "knowledge": [
               {
-                "name": "科学记数法（绝对值小于 1 的数）",
-                "content": "形式为 $a\\times 10^{-n}$，其中 $1\\le |a|<10$，$n$ 等于原数左起第一个非零数字前面所有 $0$ 的总个数（包含整数部分的 $0$）。"
+                "name": "用科学记数法表示比 1 小的正数",
+                "content": "写成 $a\\times10^{-n}$，其中 $1\\le a<10$，$n$ 是正整数。$n$ 等于第一个不是 $0$ 的数字前面所有 $0$ 的个数（包括小数点前面的那个 $0$）。"
               }
             ],
-            "idea": "确定有效数字 $a=5$（满足 $1\\le a<10$），再数出小数点向右移动到 $5$ 后面共移动的位数即可。",
+            "idea": "先定 $a$，再数 $0$ 的个数定 $n$。",
             "options": [
-              { "key": "A", "correct": true, "reason": "$0.000000005$ 小数点右移 $9$ 位得到 $5$，且 $1\\le 5<10$，故为 $5\\times 10^{-9}$，正确。" },
-              { "key": "B", "correct": false, "reason": "$5\\times 10^{-8}=0.00000005$，少移了 $1$ 位。" },
-              { "key": "C", "correct": false, "reason": "$a=0.5$ 不满足 $1\\le a<10$，且数值等于 $5\\times 10^{-10}$。" },
-              { "key": "D", "correct": false, "reason": "数值虽相等，但 $a=0.5$ 不满足科学记数法 $1\\le a<10$ 的标准格式。" }
+              {
+                "key": "A",
+                "correct": true,
+                "reason": "$a=5$ 符合要求，$9$ 个 $0$ 对应 $10^{-9}$。"
+              },
+              {
+                "key": "B",
+                "correct": false,
+                "reason": "只数了小数点后面的 $8$ 个 $0$，漏了小数点前面的那个 $0$。$5\\times10^{-8}=0.00000005$，是原数的 $10$ 倍。"
+              },
+              {
+                "key": "C",
+                "correct": false,
+                "reason": "$0.5$ 比 $1$ 小，不能当 $a$；而且 $0.5\\times10^{-9}$ 只有原数的十分之一，大小也不对。"
+              },
+              {
+                "key": "D",
+                "correct": false,
+                "reason": "大小和原数相等，但 $0.5$ 比 $1$ 小，不能当 $a$，不是科学记数法。"
+              }
             ],
             "steps": [
               {
-                "title": "确定底数 a 与负指数 -n",
+                "title": "确定 $a$",
                 "work": [
-                  "原数 $0.\\underbrace{00000000}_{8\\text{个}0}5$，左起第一个非零数字 $5$ 前共有 $9$ 个 $0$",
-                  "$\\therefore 0.000000005=5\\times 10^{-9}$"
+                  "$a=5$（$5$ 大于 $1$、小于 $10$，符合要求）"
                 ],
-                "why": "小数点向右移动 $9$ 位，等价于乘以 $10^9$，故需补乘 $10^{-9}$ 保持数值不变。"
+                "why": "原数里不是 $0$ 的数字只有 $5$，把小数点放在 $5$ 的后面就得到 $a$。"
+              },
+              {
+                "title": "确定 $n$，写出结果",
+                "work": [
+                  "$5$ 的前面，小数点前有 $1$ 个 $0$，小数点后有 $8$ 个 $0$，共有 $9$ 个 $0$",
+                  "$\\therefore n=9$",
+                  "$\\therefore0.000000005=5\\times10^{-9}$"
+                ],
+                "why": "小数点从原来的位置移到 $5$ 的后面，正好向右移 $9$ 位。"
               }
             ],
-            "check": "结合物理常识复核：芯片 $5\\text{ nm}=5\\times 10^{-9}\\text{ m}$，完全一致 ✓。",
-            "pitfalls": ["只数小数点后面的 $8$ 个 $0$ 而漏掉整数位的 $0$，误选 B；或误以为 $0.5\\times 10^{-8}$ 合法。"],
-            "summary": "小数科学记数法两步查：① 系数必须在 $[1,10)$ 内；② 数清第一个非零数前共有几个 $0$。"
+            "check": "倒回去看：把 $5$ 的小数点向左移 $9$ 位，得到 $0.000000005$，和原数一样。",
+            "pitfalls": [
+              "指数漏写负号。$5\\times10^{9}=5000000000$ 是一个很大的数；比 $1$ 小的正数，指数一定是负的。"
+            ],
+            "summary": "比 $1$ 小的正数写成科学记数法：先让 $a$ 在 $1$ 和 $10$ 之间，再数第一个不是 $0$ 的数字前面有几个 $0$，有几个，指数就是负几。",
+            "keys": [
+              {
+                "q": "数字 0.000000005",
+                "m": "数一数第一个不是 $0$ 的数字 $5$ 前面有几个 $0$，小数点前面的那个 $0$ 也要数。",
+                "at": [
+                  [
+                    2,
+                    "共有 $9$ 个 $0$"
+                  ]
+                ]
+              },
+              {
+                "q": "科学记数法",
+                "m": "要写成 $a\\times10^{-n}$，其中 $a$ 大于或等于 $1$、小于 $10$。",
+                "at": [
+                  [
+                    1,
+                    "$a=5$"
+                  ]
+                ]
+              }
+            ],
+            "crux": 2,
+            "end": [
+              2,
+              "$\\therefore0.000000005=5\\times10^{-9}$"
+            ]
           }
         },
         {
@@ -120,31 +173,73 @@ window.JINAN_PAPERS.push({
             "vocab": ["积的乘方", "幂的乘方", "同底数幂乘法", "合并同类项"]
           },
           "solution": {
-            "answer": "D. $(a^2)^3=(-a^3)^2$",
+            "answer": "D",
             "knowledge": [
-              { "name": "幂的三大运算法则", "content": "$a^m\\cdot a^n=a^{m+n}$；$(a^m)^n=a^{mn}$；$(ab)^n=a^nb^n$；且负数的偶次幂为正。" }
+              {
+                "name": "幂的运算法则",
+                "content": "同底数幂相乘，指数相加：$a^m\\cdot a^n=a^{m+n}$；幂的乘方，指数相乘：$(a^m)^n=a^{mn}$；积的乘方，每个因数都要乘方：$(ab)^n=a^nb^n$。"
+              },
+              {
+                "name": "合并同类项",
+                "content": "字母相同、相同字母的指数也相同的项才是同类项，只有同类项才能合并。"
+              }
             ],
-            "idea": "逐个选项套用对应运算法则计算出正确结果，与题干给出的右边逐一比对。",
+            "idea": "先看 A、B、C 各用哪条法则，算出正确结果；再把 D 的左右两边分别算出来比较。",
             "options": [
-              { "key": "A", "correct": false, "reason": "$(3x^2)^2=3^2\\cdot(x^2)^2=9x^4\\ne 6x^4$，系数应平方而非乘 $2$。" },
-              { "key": "B", "correct": false, "reason": "$4x^2\\cdot 3x^3=12x^{2+3}=12x^5\\ne 12x^6$，同底数幂相乘指数应相加。" },
-              { "key": "C", "correct": false, "reason": "$3x^2$ 与 $-x$ 不是同类项，无法合并。" },
-              { "key": "D", "correct": true, "reason": "左边 $(a^2)^3=a^6$，右边 $(-a^3)^2=(-1)^2(a^3)^2=a^6$，左右相等，正确。" }
+              {
+                "key": "A",
+                "correct": false,
+                "reason": "把 $3^2$ 当成 $3\\times2$，就会得到错误的系数 $6$。"
+              },
+              {
+                "key": "B",
+                "correct": false,
+                "reason": "把指数 $2$ 和 $3$ 相乘，就会得到错误的指数 $6$。"
+              },
+              {
+                "key": "C",
+                "correct": false,
+                "reason": "只拿系数算 $3-1=2$，没有注意 $x^2$ 和 $x$ 不能合并。"
+              },
+              {
+                "key": "D",
+                "correct": true,
+                "reason": "左右两边都等于 $a^6$。"
+              }
             ],
             "steps": [
               {
-                "title": "分别计算 D 项左右两侧",
+                "title": "算出 A、B、C 的正确结果",
                 "work": [
-                  "左边：$(a^2)^3=a^{2\\times 3}=a^6$",
-                  "右边：$(-a^3)^2=(-1)^2\\cdot(a^3)^2=1\\cdot a^6=a^6$",
-                  "$\\therefore (a^2)^3=(-a^3)^2$"
+                  "A：$(3x^2)^2=3^2\\cdot(x^2)^2=9x^4$（积的乘方）",
+                  "B：$4x^2\\cdot3x^3=12x^{2+3}=12x^5$（同底数幂相乘，指数相加）",
+                  "C：$3x^2$ 里 $x$ 的指数是 $2$，$x$ 的指数是 $1$，不是同类项，$3x^2-x$ 不能合并"
                 ],
-                "why": "负号的偶次幂为正号，幂的乘方底数不变、指数相乘。"
+                "why": "三个右边都和正确结果不同，所以 A、B、C 都错。"
+              },
+              {
+                "title": "分别算 D 的左边和右边",
+                "work": [
+                  "左边：$(a^2)^3=a^{2\\times3}=a^6$（幂的乘方，指数相乘）",
+                  "右边：$(-a^3)^2=(-1)^2\\cdot(a^3)^2=a^6$（$(-1)^2=1$）",
+                  "$\\therefore(a^2)^3=(-a^3)^2$，选 D"
+                ],
+                "why": "D 的两边都是没算完的式子，要都化成最简单的样子才能比较。"
               }
             ],
-            "check": "代特值 $a=2$：左边 $4^3=64$，右边 $(-8)^2=64$ ✓。",
-            "pitfalls": ["误把 $(-a^3)^2$ 的负号留在外面写成 $-a^6$ 而漏选 D。"],
-            "summary": "幂运算选择题“系数单算、负号看奇偶、指数分清加和乘”，代 $a=2$ 还能一秒验错。"
+            "check": "取 $a=2$ 代入 D：左边 $(2^2)^3=4^3=64$，右边 $(-2^3)^2=(-8)^2=64$，两边相等。",
+            "pitfalls": [
+              "把 $(-a^3)^2$ 写成 $-a^6$。负号在括号里面，要一起平方，平方后变成正号。"
+            ],
+            "summary": "幂的运算先认清是哪一种：相乘，指数相加；乘方，指数相乘；括号里的系数和负号也要一起乘方。",
+            "keys": [
+              {
+                "goal": true,
+                "q": "正确的是",
+                "m": "只有一个选项算对。每一项都自己算一遍左边，再和右边比较。"
+              }
+            ],
+            "crux": 2
           }
         },
         {
@@ -167,32 +262,133 @@ window.JINAN_PAPERS.push({
             "vocab": ["三角形内角和定理", "直角三角形判定", "钝角三角形反例"]
           },
           "solution": {
-            "answer": "C. $3$ 个",
+            "answer": "C",
             "knowledge": [
-              { "name": "三角形内角和定理", "content": "任意三角形三个内角之和恒为 $180^\\circ$；若有一个内角等于 $90^\\circ$（等价于另两个内角互余），则该三角形是直角三角形。" }
+              {
+                "name": "三角形内角和定理",
+                "content": "三角形三个内角的和是 $180^\\circ$。知道角之间的关系，要求某个角的度数时用。"
+              },
+              {
+                "name": "直角三角形",
+                "content": "有一个角是 $90^\\circ$ 的三角形是直角三角形。"
+              }
             ],
-            "idea": "将四个条件分别与 $\\angle A+\\angle B+\\angle C=180^\\circ$ 联立，求出最大角是否为 $90^\\circ$。",
+            "idea": "每个条件都和“三个内角的和是 $180^\\circ$”放在一起用，看能不能算出一个 $90^\\circ$ 的角。",
             "options": [
-              { "key": "A", "correct": false, "reason": "漏算了部分满足直角条件的式子。" },
-              { "key": "B", "correct": false, "reason": "①②③ 均能推出 $\\angle C=90^\\circ$，不止 $2$ 个。" },
-              { "key": "C", "correct": true, "reason": "①②③ 均能确定 $\\angle C=90^\\circ$，④ 推出 $\\angle B>90^\\circ$ 为钝角三角形，故共 $3$ 个，正确。" },
-              { "key": "D", "correct": false, "reason": "误把 ④ 当成直角三角形条件（实际 $\\angle B=90^\\circ+\\angle C>90^\\circ$）。" }
+              {
+                "key": "A",
+                "correct": false,
+                "reason": "只认出一个。① 和 ② 没有直接写 $90^\\circ$，要结合内角和算一下才看得出来。"
+              },
+              {
+                "key": "B",
+                "correct": false,
+                "reason": "漏了一个。最容易漏的是 ②：给的是比，忘了算 $\\angle C$ 的度数。"
+              },
+              {
+                "key": "C",
+                "correct": true,
+                "reason": "①②③ 都能推出 $\\angle C=90^\\circ$，④ 不能。"
+              },
+              {
+                "key": "D",
+                "correct": false,
+                "reason": "把 ④ 也算进去了。④ 说的是两个角相差 $90^\\circ$，推出的是 $\\angle B$ 比 $90^\\circ$ 大。"
+              }
             ],
             "steps": [
               {
-                "title": "逐一化简四个条件",
+                "title": "判断 ①",
                 "work": [
-                  "① $\\angle A=\\angle C-\\angle B\\Rightarrow \\angle A+\\angle B=\\angle C\\Rightarrow 2\\angle C=180^\\circ\\Rightarrow \\angle C=90^\\circ$（是）",
-                  "② $\\angle C=\\dfrac{5}{2+3+5}\\times 180^\\circ=90^\\circ$（是）",
-                  "③ $\\angle A+\\angle B=90^\\circ\\Rightarrow \\angle C=180^\\circ-90^\\circ=90^\\circ$（是）",
-                  "④ $\\angle B=90^\\circ+\\angle C$，因 $\\angle C>0^\\circ$，故 $\\angle B>90^\\circ$，为钝角三角形（否）"
+                  "$\\because\\angle A=\\angle C-\\angle B$，$\\therefore\\angle A+\\angle B=\\angle C$",
+                  "$\\because\\angle A+\\angle B+\\angle C=180^\\circ$（三角形内角和定理），$\\therefore\\angle C+\\angle C=180^\\circ$",
+                  "$\\therefore\\angle C=90^\\circ$，① 能确定"
                 ],
-                "why": "三角形的每个内角都严格大于 $0^\\circ$。"
+                "why": "$\\angle A+\\angle B$ 等于 $\\angle C$，就可以把内角和里的 $\\angle A+\\angle B$ 换成 $\\angle C$，只剩一个未知的角。"
+              },
+              {
+                "title": "判断 ②",
+                "work": [
+                  "把 $180^\\circ$ 平均分成 $2+3+5=10$ 份，$\\angle C$ 占 $5$ 份",
+                  "$\\angle C=180^\\circ\\times\\dfrac{5}{10}=90^\\circ$，② 能确定"
+                ],
+                "why": "给的是比，就按份数分。只要看最大的角，也就是占 $5$ 份的 $\\angle C$。"
+              },
+              {
+                "title": "判断 ③",
+                "work": [
+                  "$\\because\\angle A=90^\\circ-\\angle B$，$\\therefore\\angle A+\\angle B=90^\\circ$",
+                  "$\\therefore\\angle C=180^\\circ-90^\\circ=90^\\circ$（三角形内角和定理），③ 能确定"
+                ]
+              },
+              {
+                "title": "判断 ④，数出个数",
+                "work": [
+                  "$\\because\\angle B-\\angle C=90^\\circ$，$\\therefore\\angle B=90^\\circ+\\angle C$",
+                  "$\\because\\angle C>0^\\circ$，$\\therefore\\angle B>90^\\circ$",
+                  "一个角超过 $90^\\circ$，另外两个角的和就不到 $90^\\circ$，不会再有直角，④ 不能确定",
+                  "$\\therefore$ 能确定的是 ①②③，共 $3$ 个"
+                ],
+                "why": "看到 $90^\\circ$ 先别急着打钩，要看清它是哪个角的度数。"
               }
             ],
-            "check": "给 ④ 举具体例子：$\\angle C=20^\\circ,\\ \\angle B=110^\\circ,\\ \\angle A=50^\\circ$，确为钝角三角形 ✓。",
-            "pitfalls": ["看到 ④ 里出现 $90^\\circ$ 就下意识打钩，忘了移项看 $\\angle B=90^\\circ+\\angle C>90^\\circ$！"],
-            "summary": "记住对比：两角**和**为 $90^\\circ$ 是直角三角形，两角**差**为 $90^\\circ$ 一定是钝角三角形！"
+            "check": "给 ④ 举个例子：$\\angle B=110^\\circ$，$\\angle C=20^\\circ$，$\\angle A=50^\\circ$。三个角的和是 $180^\\circ$，$\\angle B$ 与 $\\angle C$ 正好相差 $90^\\circ$，但没有直角。",
+            "pitfalls": [
+              "把“两个角的差是 $90^\\circ$”看成“两个角的和是 $90^\\circ$”，多数一个，错选 D。"
+            ],
+            "summary": "判断是不是直角三角形，就用内角和 $180^\\circ$ 把角算出来，看有没有一个角正好是 $90^\\circ$。",
+            "keys": [
+              {
+                "q": "∠A = ∠C - ∠B",
+                "m": "把 $\\angle B$ 移到左边，就知道 $\\angle A$ 与 $\\angle B$ 的和等于 $\\angle C$。",
+                "at": [
+                  [
+                    1,
+                    "$\\because\\angle A=\\angle C-\\angle B$"
+                  ]
+                ]
+              },
+              {
+                "q": "∠A : ∠B : ∠C = 2 : 3 : 5",
+                "m": "三个角一共 $10$ 份，$\\angle C$ 占 $5$ 份。",
+                "at": [
+                  [
+                    2,
+                    "$\\angle C$ 占 $5$ 份"
+                  ]
+                ]
+              },
+              {
+                "q": "∠A = 90° - ∠B",
+                "m": "把 $\\angle B$ 移到左边，就知道 $\\angle A$ 与 $\\angle B$ 的和是 $90^\\circ$。",
+                "at": [
+                  [
+                    3,
+                    "$\\because\\angle A=90^\\circ-\\angle B$"
+                  ]
+                ]
+              },
+              {
+                "q": "∠B - ∠C = 90°",
+                "m": "这里是两个角的差，不是和。",
+                "at": [
+                  [
+                    4,
+                    "$\\because\\angle B-\\angle C=90^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "能确定 △ABC 是直角三角形的条件有",
+                "m": "要数的是个数。逐个看：能不能推出有一个角等于 $90^\\circ$。"
+              }
+            ],
+            "crux": 4,
+            "end": [
+              4,
+              "$\\therefore$ 能确定的是 ①②③，共 $3$ 个"
+            ]
           }
         },
         {
@@ -215,29 +411,66 @@ window.JINAN_PAPERS.push({
             "vocab": ["三角形三边关系", "严格大于"]
           },
           "solution": {
-            "answer": "B. $2\\text{ cm},\\ 3\\text{ cm},\\ 4\\text{ cm}$",
+            "answer": "B",
             "knowledge": [
-              { "name": "三角形三边关系", "content": "三角形任意两边之和大于第三边；等价于“两条较短边之和严格大于最长边”。" }
+              {
+                "name": "三角形的三边关系",
+                "content": "三角形任意两边的和大于第三边。判断三条线段能不能组成三角形时，只要看两条较短线段的和是否大于最长的线段。"
+              }
             ],
-            "idea": "对四个选项直接用“最短边 + 次短边”与“最长边”比大小。",
+            "idea": "每一项都把两条较短的加起来，和最长的比。",
             "options": [
-              { "key": "A", "correct": false, "reason": "$1+2=3$，不满足大于最长边，不能构成三角形。" },
-              { "key": "B", "correct": true, "reason": "$2+3=5>4$，满足三边关系，能构成三角形。" },
-              { "key": "C", "correct": false, "reason": "$3+5=8<9$，不能构成三角形。" },
-              { "key": "D", "correct": false, "reason": "$2+7=9$，不满足大于最长边，不能构成三角形。" }
+              {
+                "key": "A",
+                "correct": false,
+                "reason": "两条短的接起来，正好和最长的一样长，三条线段会重合在一条直线上，围不成三角形。"
+              },
+              {
+                "key": "B",
+                "correct": true,
+                "reason": "两条短的接起来比最长的还长，能围成三角形。"
+              },
+              {
+                "key": "C",
+                "correct": false,
+                "reason": "两条短的接起来还够不到最长线段的另一端。"
+              },
+              {
+                "key": "D",
+                "correct": false,
+                "reason": "和 A 一样，两条短的接起来正好等于最长的，会重合在一条直线上。"
+              }
             ],
             "steps": [
               {
-                "title": "校验较短两边之和与最长边",
+                "title": "逐项比较",
                 "work": [
-                  "A：$1+2=3$（✕）；B：$2+3=5>4$（✓）；C：$3+5=8<9$（✕）；D：$2+7=9$（✕）"
+                  "两条较短线段的和大于最长线段，才能组成三角形（三角形的三边关系）",
+                  "A：$1+2=3$，正好等于最长的 $3$，不能",
+                  "B：$2+3=5$，$5>4$，能",
+                  "C：$3+5=8$，$8<9$，不能",
+                  "D：$2+7=9$，正好等于最长的 $9$，不能",
+                  "$\\therefore$ 选 B"
                 ],
-                "why": "只需检验最小两数之和是否严格大于最大数即可。"
+                "why": "最长的线段加上任何一条，一定比剩下那条长，不用检查；只有“两条较短的加起来”可能不够长。"
               }
             ],
-            "check": "B 项三边差验证：$4-3=1<2$ ✓。",
-            "pitfalls": ["误把 $a+b=c$ 当成能围成三角形。"],
-            "summary": "三边判构成只算一次加法：“两短相加 > 最长”，五秒必拿满分。"
+            "pitfalls": [
+              "把“正好相等”也当成可以。必须是大于，等于时围不成三角形，所以 A、D 都不能选。"
+            ],
+            "summary": "判断三条线段能不能组成三角形：两条较短的相加，大于最长的就能，等于或小于都不能。",
+            "keys": [
+              {
+                "q": "能组成三角形",
+                "m": "两条较短线段的和要大于最长的线段，正好相等也不行。",
+                "at": [
+                  [
+                    1,
+                    "两条较短线段的和大于最长线段，才能组成三角形"
+                  ]
+                ]
+              }
+            ]
           }
         },
         {
@@ -260,50 +493,84 @@ window.JINAN_PAPERS.push({
             "vocab": ["平方差公式", "完全平方公式", "相同项与相反项"]
           },
           "solution": {
-            "answer": "A. $(4x-3y)(3y-4x)$",
+            "answer": "A",
             "knowledge": [
               {
-                "name": "平方差公式的识别标准",
-                "content": "$(a+b)(a-b)=a^2-b^2$：两个二项式相乘时，必须恰好有一组对应项**完全相同**，另一组对应项**互为相反数**。"
+                "name": "平方差公式",
+                "content": "$(a+b)(a-b)=a^2-b^2$。两个括号里有一项完全相同、另一项互为相反数时才能用，结果是相同项的平方减去相反项的平方。"
               }
             ],
-            "idea": "逐项把两个括号里的两项对齐比较符号，找出不是“一同、一反”的那一项。",
+            "idea": "把每一项的两个括号对着看：哪一项相同，哪一项相反。",
             "options": [
               {
                 "key": "A",
                 "correct": false,
-                "reason": "$(4x-3y)(3y-4x)=-(4x-3y)^2$，两项都互为相反数（全反），只能用完全平方公式，不能用平方差公式，符合题意。"
+                "reason": "两项全相反。提出一个负号后是 $-(4x-3y)^2$，要用完全平方公式。"
               },
               {
                 "key": "B",
                 "correct": true,
-                "reason": "$-4x$ 相同，$+3y$ 与 $-3y$ 互为相反数，可用平方差公式得 $16x^2-9y^2$。"
+                "reason": "能用，结果是 $(-4x)^2-(3y)^2=16x^2-9y^2$。"
               },
               {
                 "key": "C",
                 "correct": true,
-                "reason": "$2y$ 相同，$-\\dfrac{1}{4}x$ 与 $+\\dfrac{1}{4}x$ 互为相反数，可用平方差公式得 $4y^2-\\dfrac{1}{16}x^2$。"
+                "reason": "能用，结果是 $(2y)^2-\\left(\\dfrac14x\\right)^2=4y^2-\\dfrac{1}{16}x^2$。"
               },
               {
                 "key": "D",
                 "correct": true,
-                "reason": "调整顺序为 $(2x+3y)(2x-3y)$，$2x$ 相同，$\\pm 3y$ 互为相反数，可用平方差公式得 $4x^2-9y^2$。"
+                "reason": "能用，结果是 $(2x)^2-(3y)^2=4x^2-9y^2$。两个括号里的顺序不同，不影响使用。"
               }
             ],
             "steps": [
               {
-                "title": "化简 A 项辨识结构",
+                "title": "说清能用公式的条件",
                 "work": [
-                  "$(4x-3y)(3y-4x)=-(4x-3y)(4x-3y)=-(4x-3y)^2$"
+                  "能用平方差公式：两个括号里，一项完全相同，另一项互为相反数"
                 ],
-                "why": "从 $(3y-4x)$ 中提取负号后变成与前式完全相同的 $(4x-3y)$，属于完全平方结构而非平方差结构。"
+                "why": "$(a+b)(a-b)$ 里，$a$ 和 $a$ 相同，$+b$ 和 $-b$ 相反。"
+              },
+              {
+                "title": "逐项检查",
+                "work": [
+                  "A：$4x$ 与 $-4x$ 相反，$-3y$ 与 $3y$ 也相反，没有相同的项，不能",
+                  "B：$-4x$ 与 $-4x$ 相同，$3y$ 与 $-3y$ 相反，能",
+                  "C：$2y$ 与 $2y$ 相同，$-\\dfrac14x$ 与 $\\dfrac14x$ 相反，能",
+                  "D：$2x$ 与 $2x$ 相同，$3y$ 与 $-3y$ 相反，能",
+                  "$\\therefore$ 不能用的是 A"
+                ],
+                "why": "两个括号里各项的先后顺序可能不一样，要把含 $x$ 的和含 $x$ 的比，含 $y$ 的和含 $y$ 的比。"
               }
             ],
-            "check": "展开检验 A 项：$-(16x^2-24xy+9y^2)=-16x^2+24xy-9y^2$，含交叉项 $24xy$，确非平方差 ✓。",
             "pitfalls": [
-              "错把 $(4x-3y)(3y-4x)$ 看成一正一负套平方差公式；或看漏题干“不能”二字。"
+              "看到 $4x-3y$ 和 $3y-4x$ 里都有减号，就以为能用平方差公式。要逐项比：这里两项都变了号。",
+              "没看到“不能”二字，选了能用公式的一项。"
             ],
-            "summary": "二项式相乘先比两项符号：“一同、一反”平方差，“全同、全反”完全平！"
+            "summary": "两个括号相乘先比符号：一项相同、一项相反，用平方差公式；两项都相同或两项都相反，用完全平方公式。",
+            "keys": [
+              {
+                "q": "不能",
+                "m": "要找的是用不了公式的那一项，能用的三项不选。",
+                "at": [
+                  [
+                    2,
+                    "$\\therefore$ 不能用的是 A"
+                  ]
+                ]
+              },
+              {
+                "q": "平方差公式",
+                "m": "两个括号里，要有一项完全相同，另一项互为相反数（只差一个负号）。",
+                "at": [
+                  [
+                    1,
+                    "一项完全相同，另一项互为相反数"
+                  ]
+                ]
+              }
+            ],
+            "crux": 2
           }
         },
         {
@@ -327,51 +594,126 @@ window.JINAN_PAPERS.push({
             "vocab": ["全等三角形判定", "公共边", "SAS", "SSS", "SSA反例"]
           },
           "solution": {
-            "answer": "C. $\\angle B=\\angle D$",
+            "answer": "C",
             "knowledge": [
               {
-                "name": "全等三角形的判定方法",
-                "content": "一般三角形全等判定仅有 $\\text{SSS}$、$\\text{SAS}$、$\\text{ASA}$、$\\text{AAS}$ 四种；$\\text{SSA}$（边边角）与 $\\text{AAA}$（角角角）均**不能**判定三角形全等。"
+                "name": "一般三角形全等的判定",
+                "content": "$\\text{SSS}$（三边）、$\\text{SAS}$（两边和它们的夹角）、$\\text{ASA}$（两角和它们的夹边）、$\\text{AAS}$（两角和其中一角的对边）。两边和其中一边的对角（$\\text{SSA}$）相等，不能判定全等。"
               }
             ],
-            "idea": "标出已有两边 $AD=BC$ 与公共边 $AC=CA$，观察各选项补充的边或角与这两边的相对位置。",
+            "idea": "先找出已经相等的两组边，再把每个选项加进去，看够不够 SSS 或 SAS。",
             "options": [
               {
                 "key": "A",
                 "correct": true,
-                "reason": "$AD\\parallel BC\\Rightarrow \\angle DAC=\\angle BCA$（内错角），满足 $\\text{SAS}$，能判定全等。"
+                "reason": "平行推出的内错角 $\\angle DAC$ 与 $\\angle BCA$ 正好是夹角，能判定。"
               },
               {
                 "key": "B",
                 "correct": true,
-                "reason": "$AB=CD$ 补齐第三边，满足 $\\text{SSS}$，能判定全等。"
+                "reason": "三组边都相等，能判定。"
               },
               {
                 "key": "C",
                 "correct": false,
-                "reason": "$\\angle B=\\angle D$ 是公共边 $AC$ 的对角而非夹角，构成 $\\text{SSA}$，不能判定全等，符合题意。"
+                "reason": "题图看着像平行四边形，容易觉得一定全等；但给的条件只有两边和其中一边的对角，证不出来。"
               },
               {
                 "key": "D",
                 "correct": true,
-                "reason": "$\\angle DAC=\\angle BCA$ 恰好是已知两边的夹角，满足 $\\text{SAS}$，能判定全等。"
+                "reason": "直接给出了夹角相等，能判定。"
               }
             ],
             "steps": [
               {
-                "title": "列出现有条件并检验选项 C",
+                "title": "找出已经相等的两组边",
                 "work": [
-                  "已有：$BC=DA$，$AC=CA$（公共边）",
-                  "添加 $\\angle B=\\angle D$ 后，角不在两已知边之间，属 $\\text{SSA}$，无法判定 $\\triangle ABC\\cong\\triangle CDA$"
+                  "$BC=DA$（已知）",
+                  "$AC=CA$（公共边）"
                 ],
-                "why": "以点 $C$ 为圆心、$CB$ 为半径画弧，一般与射线 $AB$ 有两个交点，故 $\\text{SSA}$ 存在反例。"
+                "why": "已经有两组边了，再加第三组边（SSS），或加这两边的夹角（SAS），就能全等。"
+              },
+              {
+                "title": "把四个选项逐个加进去",
+                "work": [
+                  "A：$\\because AD\\parallel BC$，$\\therefore\\angle DAC=\\angle BCA$（两直线平行，内错角相等），是两组边的夹角，用 SAS 全等",
+                  "B：$AB=CD$，是第三组边，用 SSS 全等",
+                  "C：$\\angle B$ 对着边 $AC$，$\\angle D$ 对着边 $CA$，都不是夹角，属于 SSA，不能判定",
+                  "D：$\\angle DAC=\\angle BCA$，是两组边的夹角，用 SAS 全等",
+                  "$\\therefore$ 不能判定的是 C"
+                ],
+                "why": "$BC$ 与 $AC$ 的夹角是 $\\angle BCA$，$DA$ 与 $CA$ 的夹角是 $\\angle DAC$。加的是角时，就看它是不是这两个角。"
+              },
+              {
+                "title": "看一个 SSA 不全等的例子",
+                "work": [
+                  "看图解：$\\triangle ABC$ 和 $\\triangle A'BC$ 有共同的 $\\angle B$ 和共同的边 $BC$，并且 $CA=CA'$",
+                  "但 $AB$ 比 $A'B$ 长，所以这两个三角形不全等"
+                ],
+                "why": "以点 $C$ 为圆心、$CA$ 长为半径画弧，弧和射线 $BA$ 有两个交点 $A$、$A'$，所以“两边和其中一边的对角”定不下唯一的三角形。"
               }
             ],
-            "check": "注意 A 项与 D 项本质等价（$AD\\parallel BC\\Rightarrow\\angle DAC=\\angle BCA$），单项选择必同错，直接缩小范围到 B、C ✓。",
             "pitfalls": [
-              "凭图形看着像平行四边形就误以为 $\\angle B=\\angle D$ 一定能证全等。"
+              "看到“两边一角”就写 SAS。角必须夹在这两条边中间才行，在别的位置就不能用。"
             ],
-            "summary": "“添条件判全等”先找公共边/公共角，看到“两边加对角（SSA）”立刻亮红灯！"
+            "summary": "添条件判定全等：先找出已有的相等边（别忘了公共边），再看加进来的角是不是两边的夹角。",
+            "keys": [
+              {
+                "q": "AD = BC",
+                "m": "$BC$ 是 $\\triangle ABC$ 的边，$DA$ 是 $\\triangle CDA$ 的边，这是一组相等的对应边。",
+                "at": [
+                  [
+                    1,
+                    "$BC=DA$（已知）"
+                  ]
+                ]
+              },
+              {
+                "q": "$AC$ 是两个三角形的公共边",
+                "m": "公共边自己等于自己，这是第二组相等的对应边。",
+                "at": [
+                  [
+                    1,
+                    "$AC=CA$（公共边）"
+                  ]
+                ],
+                "src": "题图"
+              },
+              {
+                "q": "不能",
+                "m": "要找加上以后还证不出全等的那一项。",
+                "at": [
+                  [
+                    2,
+                    "$\\therefore$ 不能判定的是 C"
+                  ]
+                ]
+              }
+            ],
+            "crux": 2,
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 400 300\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"98,198 50,262 350,262\" fill=\"#2563eb\" fill-opacity=\"0.16\" stroke=\"none\"/><line x1=\"50\" y1=\"262\" x2=\"230\" y2=\"22\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"50\" y1=\"262\" x2=\"350\" y2=\"262\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"350\" y1=\"262\" x2=\"218\" y2=\"38\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><line x1=\"350\" y1=\"262\" x2=\"98\" y2=\"198\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M74 262A24 24 0 0 0 64.4 242.8\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><text x=\"38\" y=\"276\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">B</text><text x=\"362\" y=\"276\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">C</text><text x=\"236\" y=\"42\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">A</text><text x=\"84\" y=\"200\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#2563eb\">A′</text><text x=\"300\" y=\"150\" font-family=\"Times New Roman, serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#e11d48\">13</text><text x=\"224\" y=\"222\" font-family=\"Times New Roman, serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#2563eb\">13</text><text x=\"200\" y=\"280\" font-family=\"Times New Roman, serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">15</text></svg>",
+                "caption": "$\\triangle ABC$ 和 $\\triangle A'BC$：$\\angle B$ 是同一个角，$BC=15$ 是同一条边，$CA=CA'=13$，但 $AB$ 比 $A'B$ 长，两个三角形不全等。",
+                "legend": [
+                  {
+                    "color": "#e11d48",
+                    "style": "solid",
+                    "label": "$\\triangle ABC$ 的边 $CA$"
+                  },
+                  {
+                    "color": "#2563eb",
+                    "style": "solid",
+                    "label": "$\\triangle A'BC$ 的边 $CA'$，长度和 $CA$ 相等"
+                  },
+                  {
+                    "color": "#16a34a",
+                    "style": "mark",
+                    "label": "两个三角形共有的 $\\angle B$"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -395,48 +737,142 @@ window.JINAN_PAPERS.push({
             "vocab": ["连结BF分块法", "等高三角形面积比", "中线平分面积"]
           },
           "solution": {
-            "answer": "C. $40$",
+            "answer": "C",
             "knowledge": [
-              { "name": "等高三角形的面积比", "content": "两个三角形高相等时，面积之比等于对应底边长度之比；特别地，三角形的中线将三角形分成面积相等的两部分。" }
+              {
+                "name": "同高的三角形，面积比等于底边的比",
+                "content": "两个三角形的底边在同一条直线上，第三个顶点是同一个点，它们的高就相同，面积比等于底边的比。底边相等时，面积相等。"
+              }
             ],
-            "idea": "连结 $BF$，让中点 $D$ 和定比分点 $E$ 的所有等高三角形都显形：先由 $BE=3EC$ 得 $S_{\\triangle BEF}=6$，再用中线 $CD$ 平分面积一举消掉未知块 $S_{\\triangle ADF}=S_{\\triangle BDF}=x$，直接算出 $S_{\\triangle ACF}=8$，最后用 $BC=4EC$ 一步乘 $4$ 得 $S_{\\triangle ABC}$！",
+            "idea": "连接 $BF$，先由 $\\triangle CEF$ 求 $\\triangle BCF$ 的面积，再利用中点 $D$ 得到 $\\triangle ACF$ 的面积，最后求 $\\triangle ABC$ 的面积。",
             "options": [
-              { "key": "A", "correct": false, "reason": "计算失误，未正确利用 $S_{\\triangle ACF}=8$。" },
-              { "key": "B", "correct": false, "reason": "计算失误。" },
-              { "key": "C", "correct": true, "reason": "精确推得 $S_{\\triangle ACF}=8$，$S_{\\triangle ACE}=10$，$S_{\\triangle ABC}=4\\times 10=40$，正确。" },
-              { "key": "D", "correct": false, "reason": "计算失误。" }
+              {
+                "key": "A",
+                "correct": false,
+                "reason": "$32=4\\times8$。把 $\\triangle ACF$ 的面积 $8$ 当成了 $\\triangle ACE$ 的面积，漏加了 $\\triangle CEF$ 的 $2$。"
+              },
+              {
+                "key": "B",
+                "correct": false,
+                "reason": "倒推回去，$\\triangle ACE$ 的面积应是 $36\\div4=9$，和第 3 步算出的 $10$ 不符。"
+              },
+              {
+                "key": "C",
+                "correct": true,
+                "reason": "$\\triangle ACE$ 的面积是 $10$，$\\triangle ABC$ 的面积是它的 $4$ 倍。"
+              },
+              {
+                "key": "D",
+                "correct": false,
+                "reason": "倒推回去，$\\triangle ACE$ 的面积应是 $44\\div4=11$，和第 3 步算出的 $10$ 不符。"
+              }
             ],
             "steps": [
               {
-                "title": "作辅助线连结 BF，求 S△BEF",
+                "title": "连接 $BF$，求 $\\triangle BCF$ 的面积",
                 "work": [
-                  "连结 $BF$",
-                  "$\\because BE=3EC$，$\\therefore S_{\\triangle BEF}=3S_{\\triangle CEF}=3\\times 2=6$"
+                  "连接 $BF$（图中红色虚线）",
+                  "$\\because BE=3EC$，$\\triangle BEF$ 与 $\\triangle CEF$ 同高（顶点都是 $F$，底边都在 $BC$ 上），$S_{\\triangle CEF}=2$",
+                  "$\\therefore S_{\\triangle BEF}=3\\times2=6$",
+                  "$\\therefore S_{\\triangle BCF}=S_{\\triangle BEF}+S_{\\triangle CEF}=6+2=8$"
                 ],
-                "why": "$\\triangle BEF$ 与 $\\triangle CEF$ 共顶点 $F$ 且底边 $BE,EC$ 在同一直线上，同高则面积比等于底边比。"
+                "why": "$BE=3EC$ 说的是 $BC$ 上的两段。连接 $BF$ 后，这两段都成了三角形的底边，才能用上这个条件。"
               },
               {
-                "title": "利用中点 D 平分面积，一步消元求 S△ACF",
+                "title": "由中点 $D$ 求 $\\triangle ACF$ 的面积",
                 "work": [
-                  "$\\because D$ 是 $AB$ 的中点，$\\therefore S_{\\triangle ADF}=S_{\\triangle BDF}=x$，且 $S_{\\triangle ACD}=S_{\\triangle BCD}$",
-                  "即 $x+S_{\\triangle ACF}=x+S_{\\triangle BEF}+S_{\\triangle CEF}=x+6+2$",
-                  "$\\therefore S_{\\triangle ACF}=8$"
+                  "$\\because D$ 是 $AB$ 的中点，$\\therefore AD=BD$",
+                  "$\\therefore S_{\\triangle ACD}=S_{\\triangle BCD}$（顶点都是 $C$，等底同高）",
+                  "$S_{\\triangle ADF}=S_{\\triangle BDF}$（顶点都是 $F$，等底同高）",
+                  "两个等式左边减左边、右边减右边：$S_{\\triangle ACD}-S_{\\triangle ADF}=S_{\\triangle BCD}-S_{\\triangle BDF}$",
+                  "$\\therefore S_{\\triangle ACF}=S_{\\triangle BCF}=8$"
                 ],
-                "why": "等式两边同时消去 $x$，根本不需要先求 $x$ 就直接算出 $S_{\\triangle ACF}=8$！"
+                "why": "从 $\\triangle ACD$ 里去掉 $\\triangle ADF$，剩下 $\\triangle ACF$；从 $\\triangle BCD$ 里去掉 $\\triangle BDF$，剩下 $\\triangle BCF$。去掉的两块（图中绿色）面积相等。"
               },
               {
-                "title": "由 BC = 4EC 求出 S△ABC",
+                "title": "求 $\\triangle ABC$ 的面积",
                 "work": [
                   "$S_{\\triangle ACE}=S_{\\triangle ACF}+S_{\\triangle CEF}=8+2=10$",
-                  "$\\because BE=3EC\\Rightarrow BC=4EC$",
-                  "$\\therefore S_{\\triangle ABC}=4S_{\\triangle ACE}=4\\times 10=40$"
+                  "$\\because BE=3EC$，$\\therefore BC=BE+EC=4EC$",
+                  "$\\therefore S_{\\triangle ABC}=4S_{\\triangle ACE}=4\\times10=40$（顶点都是 $A$，同高）"
                 ],
-                "why": "$\\triangle ABC$ 与 $\\triangle ACE$ 同高，底边 $BC=4EC$。"
+                "why": "$\\triangle ACE$ 的底边是 $EC$，$\\triangle ABC$ 的底边是 $BC$，两条底边的倍数关系已经知道。"
               }
             ],
-            "check": "补全所有 5 块面积核验：由 $S_{\\triangle ABE}=3S_{\\triangle ACE}=30$ 得 $2x+6=30\\Rightarrow x=12$；五块相加 $12+12+8+6+2=40$，且 $S_{\\triangle ACD}=12+8=20=S_{\\triangle BCD}=12+6+2$ ✓！",
-            "pitfalls": ["没想到连结 $BF$ 导致无法把 $D$ 中点与 $E$ 分点联系起来；或错把 $S_{\\triangle ABC}$ 算成 $3S_{\\triangle ACE}$。"],
-            "summary": "遇到“中线 + 边上定比分线相交求面积”，无脑连结交点与第三个顶点，设 $x$ 一消就出答案！"
+            "check": "用 $40$ 倒着算每一块：$S_{\\triangle BCD}=40\\div2=20$，$S_{\\triangle BDF}=20-8=12$，$S_{\\triangle ADF}=12$。于是 $S_{\\triangle ABE}=12+12+6=30$，正好是 $S_{\\triangle ACE}=10$ 的 $3$ 倍，和 $BE=3EC$ 相符。",
+            "pitfalls": [
+              "最后一步写成 $S_{\\triangle ABC}=3S_{\\triangle ACE}$。$3$ 倍的是 $BE$，整条 $BC$ 是 $EC$ 的 $4$ 倍。"
+            ],
+            "summary": "三角形里有中点、有线段的倍数，又要求面积时，连接交点和没连上的那个顶点，再用“同高时面积比等于底边的比”一块一块往外推。",
+            "keys": [
+              {
+                "q": "D 是 AB 的中点",
+                "m": "$AD=BD$，所以同高的两个三角形面积相等。",
+                "at": [
+                  [
+                    2,
+                    "$\\because D$ 是 $AB$ 的中点"
+                  ]
+                ]
+              },
+              {
+                "q": "BE = 3EC",
+                "m": "底边是 $3$ 倍，同高的三角形面积也是 $3$ 倍；整条 $BC$ 是 $EC$ 的 $4$ 倍。",
+                "at": [
+                  [
+                    1,
+                    "$\\because BE=3EC$"
+                  ],
+                  [
+                    3,
+                    "$\\because BE=3EC$"
+                  ]
+                ]
+              },
+              {
+                "q": "△CEF 的面积为 2",
+                "m": "唯一知道的面积，从它开始往外推。",
+                "at": [
+                  [
+                    1,
+                    "$S_{\\triangle CEF}=2$"
+                  ],
+                  [
+                    3,
+                    "$S_{\\triangle ACE}=S_{\\triangle ACF}+S_{\\triangle CEF}=8+2=10$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "△ABC 的面积",
+                "m": "$\\triangle ABC$ 与 $\\triangle ACE$ 同高，先求出 $\\triangle ACE$ 的面积就行。"
+              }
+            ],
+            "crux": 1,
+            "end": [
+              3,
+              "$\\therefore S_{\\triangle ABC}=4S_{\\triangle ACE}=4\\times10=40$（顶点都是 $A$，同高）"
+            ],
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 390 330\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"241,30 140.5,165 266.2,246\" fill=\"#16a34a\" fill-opacity=\"0.15\" stroke=\"none\"/><polygon points=\"40,300 140.5,165 266.2,246\" fill=\"#16a34a\" fill-opacity=\"0.15\" stroke=\"none\"/><line x1=\"241\" y1=\"30\" x2=\"40\" y2=\"300\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"40\" y1=\"300\" x2=\"350\" y2=\"300\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"350\" y1=\"300\" x2=\"241\" y2=\"30\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"350\" y1=\"300\" x2=\"140.5\" y2=\"165\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"241\" y1=\"30\" x2=\"272.5\" y2=\"300\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"40\" y1=\"300\" x2=\"266.2\" y2=\"246\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><text x=\"241\" y=\"22\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">A</text><text x=\"28\" y=\"312\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">B</text><text x=\"362\" y=\"312\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">C</text><text x=\"127.5\" y=\"163\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">D</text><text x=\"272.5\" y=\"318\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">E</text><text x=\"279.2\" y=\"241\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">F</text><text x=\"202.9\" y=\"290\" font-family=\"Times New Roman, serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#e11d48\">6</text><text x=\"293.2\" y=\"290\" font-family=\"Times New Roman, serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">2</text><text x=\"285.7\" y=\"197\" font-family=\"Times New Roman, serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#2563eb\">8</text></svg>",
+                "caption": "连接 $BF$（红色虚线）。图中的数是所在三角形的面积：$S_{\\triangle CEF}=2$，$S_{\\triangle BEF}=6$，$S_{\\triangle ACF}=8$。",
+                "legend": [
+                  {
+                    "color": "#e11d48",
+                    "style": "dash",
+                    "label": "新连接的线段 $BF$"
+                  },
+                  {
+                    "color": "#16a34a",
+                    "style": "fill",
+                    "label": "$\\triangle ADF$ 和 $\\triangle BDF$，面积相等"
+                  }
+                ]
+              }
+            ],
+            "stemIssue": "题图中从点 $F$ 到 $AC$ 还有一条短线，题目没有提到它，做题时不用管。"
           }
         },
         {
@@ -460,31 +896,109 @@ window.JINAN_PAPERS.push({
             "vocab": ["完全平方公式几何意义", "(m+n)²-4mn=(m-n)²", "数形结合"]
           },
           "solution": {
-            "answer": "C. $(m-n)^2$",
+            "answer": "C",
             "knowledge": [
-              { "name": "完全平方公式的恒等变形", "content": "$(m+n)^2-4mn=(m-n)^2=(n-m)^2$。" }
+              {
+                "name": "两数差的平方",
+                "content": "$(n-m)^2$ 与 $(m-n)^2$ 相等，因为 $n-m$ 与 $m-n$ 互为相反数，互为相反数的两个数平方相等。"
+              }
             ],
-            "idea": "先从图 1 读出每个小长方形的长为 $n$、宽为 $m$，再从图 2 直接读出中间空白正方形的边长 $n-m$（或用大正方形面积减去 $4$ 个阴影小长方形面积）。",
+            "idea": "先从图 1 得到小长方形的长和宽，再在图 2 里找出空白正方形的边长。",
             "options": [
-              { "key": "A", "correct": false, "reason": "$mn$ 是一个小长方形的面积，不是空白正方形面积。" },
-              { "key": "B", "correct": false, "reason": "$(m+n)^2$ 是图 2 整个外围大正方形的总面积。" },
-              { "key": "C", "correct": true, "reason": "空白正方形边长为 $n-m$，面积为 $(n-m)^2=(m-n)^2$，正确。" },
-              { "key": "D", "correct": false, "reason": "$n^2-m^2=(n+m)(n-m)$，与空白正方形面积不符。" }
+              {
+                "key": "A",
+                "correct": false,
+                "reason": "$mn$ 是一个小长方形的面积。"
+              },
+              {
+                "key": "B",
+                "correct": false,
+                "reason": "$m+n$ 是图 2 外面大正方形的边长，$(m+n)^2$ 是大正方形的面积，没有减去四个小长方形。"
+              },
+              {
+                "key": "C",
+                "correct": true,
+                "reason": "空白正方形的边长是 $n-m$，它的平方也可以写成 $(m-n)^2$。"
+              },
+              {
+                "key": "D",
+                "correct": false,
+                "reason": "$n^2-m^2$ 是边长为 $n$ 和 $m$ 的两个正方形的面积差。把 $(n-m)^2$ 写成 $n^2-m^2$ 就会选它。"
+              }
             ],
             "steps": [
               {
-                "title": "求小长方形长与宽并算图 2 空白面积",
+                "title": "求小长方形的长和宽",
                 "work": [
-                  "由图 1 得每个小长方形的长为 $n$、宽为 $m$",
-                  "图 2 外围大正方形边长为 $m+n$，内部空白正方形边长为 $n-m$",
-                  "$\\therefore S_{\\text{空白}}=(n-m)^2=(m-n)^2$"
+                  "每个小长方形的长是 $2n\\div2=n$，宽是 $2m\\div2=m$"
                 ],
-                "why": "互为相反数的两个数平方相等，即 $(n-m)^2=(m-n)^2$。"
+                "why": "图 1 的大长方形被中间一横一竖两条线平均分成四个。"
+              },
+              {
+                "title": "求空白正方形的边长和面积",
+                "work": [
+                  "看图 2 左边竖放的小长方形：它的右边长 $n$，上面一段被横放的小长方形挡住，挡住的长度是 $m$",
+                  "剩下的一段就是空白正方形的边，$\\therefore$ 空白正方形的边长是 $n-m$",
+                  "$\\therefore$ 空白部分的面积是 $(n-m)^2=(m-n)^2$（互为相反数的两个数平方相等）"
+                ],
+                "why": "空白正方形的边长没有直接标出来，要从小长方形的长里减去一段宽。"
               }
             ],
-            "check": "代特值 $n=3,m=1$：大正方形边长 $4$（面积 $16$），阴影总面积 $4\\times 3=12$，空白面积 $16-12=4=(1-3)^2$ ✓。",
-            "pitfalls": ["误把单个小长方形的长宽仍当成 $2n,2m$，或错选外围总面积 $(m+n)^2$。"],
-            "summary": "四矩形拼回字形：大框边长 $m+n$，小洞边长 $n-m$，恒等式 $(m+n)^2-(m-n)^2=4mn$ 倒背如流！"
+            "check": "换一种算法，取 $n=3$，$m=1$：图 2 大正方形的面积是 $(3+1)^2=16$，四个小长方形的面积是 $4\\times3\\times1=12$，空白面积是 $16-12=4$；$(m-n)^2=(1-3)^2=4$，一样。",
+            "pitfalls": [
+              "把小长方形的长和宽当成 $2n$ 和 $2m$。$2n$、$2m$ 是剪开以前的长和宽。"
+            ],
+            "summary": "拼图求空白面积：先求每个小块的长和宽，再看空白的边由哪两段相减得到。",
+            "keys": [
+              {
+                "q": "长为 2n，宽为 2m",
+                "m": "横着、竖着各平分一次，每个小长方形长 $n$、宽 $m$。",
+                "at": [
+                  [
+                    1,
+                    "每个小长方形的长是 $2n\\div2=n$，宽是 $2m\\div2=m$"
+                  ]
+                ]
+              },
+              {
+                "q": "（n > m）",
+                "m": "说明 $n-m$ 是正数，可以当边长。",
+                "at": [
+                  [
+                    2,
+                    "空白正方形的边长是 $n-m$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "图 2 中空白部分的面积",
+                "m": "空白部分是正方形，先求它的边长。"
+              }
+            ],
+            "crux": 2,
+            "end": [
+              2,
+              "$(n-m)^2=(m-n)^2$"
+            ],
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 460 245\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"40\" y=\"65\" width=\"100\" height=\"50\" fill=\"#1f2937\" fill-opacity=\"0.14\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><rect x=\"140\" y=\"65\" width=\"100\" height=\"50\" fill=\"#1f2937\" fill-opacity=\"0.14\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><rect x=\"40\" y=\"115\" width=\"100\" height=\"50\" fill=\"#1f2937\" fill-opacity=\"0.14\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><rect x=\"140\" y=\"115\" width=\"100\" height=\"50\" fill=\"#1f2937\" fill-opacity=\"0.14\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"90\" y=\"57\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">n</text><text x=\"190\" y=\"57\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">n</text><text x=\"27\" y=\"95\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">m</text><text x=\"27\" y=\"145\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">m</text><text x=\"140\" y=\"228\" font-family=\"Times New Roman, serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1f2937\">图 1</text><rect x=\"290\" y=\"40\" width=\"50\" height=\"100\" fill=\"#1f2937\" fill-opacity=\"0.14\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><rect x=\"340\" y=\"40\" width=\"100\" height=\"50\" fill=\"#1f2937\" fill-opacity=\"0.14\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><rect x=\"390\" y=\"90\" width=\"50\" height=\"100\" fill=\"#1f2937\" fill-opacity=\"0.14\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><rect x=\"290\" y=\"140\" width=\"100\" height=\"50\" fill=\"#1f2937\" fill-opacity=\"0.14\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><rect x=\"340\" y=\"90\" width=\"50\" height=\"50\" fill=\"#e11d48\" fill-opacity=\"0.15\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><text x=\"315\" y=\"32\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">m</text><text x=\"390\" y=\"32\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">n</text><text x=\"452\" y=\"70\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">m</text><text x=\"452\" y=\"145\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">n</text><text x=\"278\" y=\"95\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">n</text><text x=\"365\" y=\"120\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"15\" text-anchor=\"middle\" fill=\"#e11d48\">n−m</text><text x=\"365\" y=\"228\" font-family=\"Times New Roman, serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1f2937\">图 2</text></svg>",
+                "caption": "每个小长方形长 $n$、宽 $m$。图 2 大正方形的边长是 $m+n$，中间空白正方形的边长是 $n-m$。",
+                "legend": [
+                  {
+                    "color": "#1f2937",
+                    "style": "fill",
+                    "label": "四个一样的小长方形"
+                  },
+                  {
+                    "color": "#e11d48",
+                    "style": "fill",
+                    "label": "空白正方形，边长 $n-m$"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -508,31 +1022,108 @@ window.JINAN_PAPERS.push({
             "vocab": ["ASA判定定理", "对顶角相等", "全等测距模型"]
           },
           "solution": {
-            "answer": "C. $\\text{ASA}$",
+            "answer": "C",
             "knowledge": [
-              { "name": "角边角判定定理（ASA）", "content": "两角及其夹边分别相等的两个三角形全等。" }
+              {
+                "name": "角边角（ASA）",
+                "content": "两角和它们的夹边分别相等的两个三角形全等。"
+              }
             ],
-            "idea": "逐条列出题干给出的相等边和角，检查相等的边是不是两组相等角的夹边。",
+            "idea": "先把题目里的话变成三个相等关系，再看相等的边是不是夹在两个角中间。",
             "options": [
-              { "key": "A", "correct": false, "reason": "$\\text{HL}$ 需要斜边 $AC=EC$，而 $A$ 在池塘对岸无法直接测出 $AC$。" },
-              { "key": "B", "correct": false, "reason": "仅已知一条对应边 $BC=DC$，不具备两组边相等。" },
-              { "key": "C", "correct": true, "reason": "$\\angle ABC=\\angle EDC=90^\\circ$，$BC=DC$，$\\angle ACB=\\angle ECD$（对顶角），恰好满足 $\\text{ASA}$，正确。" },
-              { "key": "D", "correct": false, "reason": "仅有一组对应边相等，不符合 $\\text{SSS}$。" }
+              {
+                "key": "A",
+                "correct": false,
+                "reason": "HL 要用到斜边 $AC$ 与 $EC$ 相等，题目没有给出这个条件。看到直角就想到 HL，会选错。"
+              },
+              {
+                "key": "B",
+                "correct": false,
+                "reason": "SAS 要有两组边相等，这里只有 $BC=DC$ 一组。"
+              },
+              {
+                "key": "C",
+                "correct": true,
+                "reason": "两组角相等，它们的夹边 $BC$ 与 $DC$ 也相等。"
+              },
+              {
+                "key": "D",
+                "correct": false,
+                "reason": "SSS 要有三组边相等，这里只有一组。$DE=AB$ 是全等之后才得到的结论，不能当条件用。"
+              }
             ],
             "steps": [
               {
-                "title": "列出全等三条件",
+                "title": "找出三个相等关系",
                 "work": [
-                  "在 $\\triangle ABC$ 和 $\\triangle EDC$ 中：",
-                  "$\\begin{cases}\\angle ABC=\\angle EDC=90^\\circ\\\\ BC=DC\\\\ \\angle ACB=\\angle ECD\\ (\\text{对顶角相等})\\end{cases}$",
-                  "$\\therefore \\triangle ABC\\cong\\triangle EDC\\ (\\text{ASA})$"
+                  "$\\angle ABC=\\angle EDC=90^\\circ$（垂直的定义）",
+                  "$BC=DC$（已知）",
+                  "$\\angle ACB=\\angle ECD$（对顶角相等）"
                 ],
-                "why": "$BC$ 和 $DC$ 恰好分别是两组相等对应角的夹边。"
+                "why": "一共是两组角、一组边，只能在 ASA 和 AAS 里选。"
+              },
+              {
+                "title": "看边的位置",
+                "work": [
+                  "$BC$ 的两端是点 $B$ 和点 $C$，夹在 $\\angle ABC$ 和 $\\angle ACB$ 中间",
+                  "$DC$ 的两端是点 $D$ 和点 $C$，夹在 $\\angle EDC$ 和 $\\angle ECD$ 中间",
+                  "$\\therefore\\triangle ABC\\cong\\triangle EDC$（ASA）"
+                ],
+                "why": "边在两个角中间，就是 ASA；边对着其中一个角，才是 AAS。"
               }
             ],
-            "check": "由全等立得对应边 $AB=ED$，验证测量方案可行 ✓。",
-            "pitfalls": ["一见垂直符号就误选 A（HL）。"],
-            "summary": "直角三角形全等别只盯着 HL：已知“一直角边 + 对顶角 + 直角”就是最标准的 ASA！"
+            "pitfalls": [
+              "看到两个直角三角形就选 HL。HL 必须有斜边相等，本题相等的是直角边 $BC$ 与 $DC$。"
+            ],
+            "summary": "选判定依据：把已知的相等关系一条一条写出来，数清几条边、几个角，再看边和角的位置。",
+            "keys": [
+              {
+                "q": "AB 的垂线 BF",
+                "m": "$BF$ 与 $AB$ 垂直，所以 $\\angle ABC=90^\\circ$。",
+                "at": [
+                  [
+                    1,
+                    "$\\angle ABC=\\angle EDC=90^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "q": "BC = CD",
+                "m": "这是一组相等的对应边。",
+                "at": [
+                  [
+                    1,
+                    "$BC=DC$"
+                  ]
+                ]
+              },
+              {
+                "q": "BF 的垂线 DE",
+                "m": "$DE$ 与 $BF$ 垂直，所以 $\\angle EDC=90^\\circ$。",
+                "at": [
+                  [
+                    1,
+                    "$\\angle ABC=\\angle EDC=90^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "q": "点 E 与 A、C 在同一条直线上",
+                "m": "$AE$ 与 $BD$ 相交于点 $C$，就有一组对顶角相等。",
+                "at": [
+                  [
+                    1,
+                    "$\\angle ACB=\\angle ECD$（对顶角相等）"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "最直接的依据",
+                "m": "看题目给出的三个条件是几条边、几个角，位置怎样。"
+              }
+            ],
+            "crux": 2
           }
         },
         {
@@ -555,63 +1146,178 @@ window.JINAN_PAPERS.push({
             "vocab": ["平方差公式化简", "3项周期通项", "非整数反例陷阱", "奇偶周期求和"]
           },
           "solution": {
-            "answer": "B. $3$",
+            "answer": "B",
             "knowledge": [
-              { "name": "平方差公式化简连续平方差", "content": "$(x-(m+1)y)^2-(x-my)^2=(-y)[2x-(2m+1)y]=-2xy+(2m+1)y^2$。" },
-              { "name": "奇偶性论证的整数前提", "content": "$2y^2$ 只有在 $y$ 为整数（或 $2y^2$ 为偶数）时才必为偶数；若题目未限定 $x,y$ 为整数，不能默认 $2y^2$ 是偶数！" }
+              {
+                "name": "平方差公式",
+                "content": "$A^2-B^2=(A-B)(A+B)$。两个括号的平方相减时，用它比全部展开更简单。"
+              },
+              {
+                "name": "“必然”和“可能”",
+                "content": "判断“必然成立”，找到一个反例就能说它错；判断“可能成立”，找到一个例子就能说它对。"
+              }
             ],
-            "idea": "先求出每 $3$ 次操作一组的统一代数式，再逐条核对①具体求值、②整除性、③是否隐含非整数反例、④当 $y$ 为奇数时按模 $3$ 余数分析 $G_k,G_{k+1},G_{k+2}$ 的奇偶性。",
+            "idea": "先用平方差公式把每个 $F$ 化简，找出每组的规律。①④ 代入具体的数算，② 看能不能提出 $4$，③ 找反例。",
             "options": [
-              { "key": "A", "correct": false, "reason": "③未限定 $x,y$ 为整数，$F_{2024}=F_{2023}+2y^2$ 不必然为奇数，错误。" },
-              { "key": "B", "correct": true, "reason": "①②④ 均成立，③存在反例不成立，共 $3$ 个正确，选 B。" },
-              { "key": "C", "correct": false, "reason": "漏判了正确的结论（①②④ 均正确）。" },
-              { "key": "D", "correct": false, "reason": "漏判了多条正确结论。" }
+              {
+                "key": "A",
+                "correct": false,
+                "reason": "把 ③ 也当成正确的。这是默认了 $x$、$y$ 都是整数，而 ③ 没有写这个条件。"
+              },
+              {
+                "key": "B",
+                "correct": true,
+                "reason": "①②④ 正确，③ 能找到反例。"
+              },
+              {
+                "key": "C",
+                "correct": false,
+                "reason": "漏了一个正确的。最容易漏的是 ④：它写的是“可能”，找到一个例子就算对，不要求每次都有 $2$ 个奇数。"
+              },
+              {
+                "key": "D",
+                "correct": false,
+                "reason": "漏了两个正确的。① 可以直接代入算，② 约去 $4$ 就能看出来。"
+              }
             ],
             "steps": [
               {
-                "title": "推导通项公式（每 3 项为一组）",
+                "title": "化简第一组 $F_1$、$F_2$、$F_3$",
                 "work": [
-                  "$F_1=(x-2y)^2-(x-y)^2=(-y)(2x-3y)=-2xy+3y^2$",
-                  "$F_2=(x-3y)^2-(x-2y)^2=(-y)(2x-5y)=-2xy+5y^2$",
-                  "$F_3=F_1+F_2=-4xy+8y^2$",
-                  "一般地（$k$ 为正整数）：$F_{3k-2}=-2xy+(4k-1)y^2$，$F_{3k-1}=-2xy+(4k+1)y^2$，$F_{3k}=-4xy+8ky^2=4(2ky^2-xy)$"
+                  "$F_1=(x-2y)^2-(x-y)^2=[(x-2y)-(x-y)][(x-2y)+(x-y)]=(-y)(2x-3y)=-2xy+3y^2$（平方差公式）",
+                  "$F_2=(x-3y)^2-(x-2y)^2=(-y)(2x-5y)=-2xy+5y^2$（方法同 $F_1$）",
+                  "$F_3=F_1+F_2=-4xy+8y^2$"
                 ],
-                "why": "利用平方差公式 $A^2-B^2=(A-B)(A+B)$，一步化简免去繁琐展开。"
+                "why": "每次都是两个平方相减，正好用平方差公式。"
               },
               {
-                "title": "检验 ① 与 ②",
+                "title": "写出第 $k$ 组的结果",
                 "work": [
-                  "① 当 $x=1,y=-1$ 时：$F_1=5,F_2=7,F_3=12,F_4=9,F_5=11,F_6=20$",
-                  "$F_1+F_2+\\cdots+F_6=5+7+12+9+11+20=64$（①正确）",
-                  "② $\\dfrac{F_{3k}}{4}=2ky^2-xy$，当 $x,y$ 为整数、$k$ 为正整数时必为整数（②正确）"
+                  "第二组：$F_4=(x-4y)^2-(x-3y)^2=(-y)(2x-7y)=-2xy+7y^2$",
+                  "$F_5=(x-5y)^2-(x-4y)^2=(-y)(2x-9y)=-2xy+9y^2$，$F_6=F_4+F_5=-4xy+16y^2$",
+                  "每往后一组，前两个式子里 $y^2$ 的系数都增加 $4$：第一组是 $3$、$5$，第二组是 $7$、$9$，第 $k$ 组是 $4k-1$、$4k+1$",
+                  "$\\therefore F_{3k-2}=-2xy+(4k-1)y^2$，$F_{3k-1}=-2xy+(4k+1)y^2$",
+                  "$F_{3k}=F_{3k-2}+F_{3k-1}=-4xy+8ky^2$"
                 ],
-                "why": "①也可用裂项求和验算：$2(F_3+F_6)=2[(x-5y)^2-(x-y)^2]=2(6^2-2^2)=64$。"
+                "why": "② 和 ③ 要用到后面的项，不能一个一个算下去，所以要写出一般的式子。"
               },
               {
-                "title": "检验 ③（构造反例击破“必然”陷阱）",
+                "title": "判断 ①",
                 "work": [
-                  "$2023=3\\times 675-2$，$2024=3\\times 675-1$",
-                  "$F_{2023}=-2xy+2699y^2$，$F_{2024}=-2xy+2701y^2\\Rightarrow F_{2024}-F_{2023}=2y^2$",
-                  "因题干与③均未限定 $x,y$ 为整数，取有理数 $y=\\dfrac{1}{2},x=\\dfrac{2695}{4}$：",
-                  "$F_{2023}=-\\dfrac{2695}{4}+\\dfrac{2699}{4}=1$（奇数），而 $F_{2024}=1+2\\times\\dfrac{1}{4}=\\dfrac{3}{2}$（不是奇数！）",
-                  "$\\therefore$ ③错误"
-                ],
-                "why": "②特意强调“$x,y$ 为整数”而③故意省略，一旦 $y$ 为分数，差值 $2y^2$ 不再是偶数。"
+                  "当 $x=1$，$y=-1$ 时，$-2xy=2$，$-4xy=4$，$y^2=1$",
+                  "$F_1=2+3=5$，$F_2=2+5=7$，$F_3=5+7=12$",
+                  "$F_4=2+7=9$，$F_5=2+9=11$，$F_6=9+11=20$",
+                  "$5+7+12+9+11+20=64$，① 正确"
+                ]
               },
               {
-                "title": "检验 ④（周期奇偶分析与特值构造）",
+                "title": "判断 ②",
                 "work": [
-                  "当 $y$ 为奇数、取整数 $x$（如 $x=1,y=1$）时：$F_{3m-2},F_{3m-1}$ 均为奇数，$F_{3m}$ 为偶数",
-                  "每连续 $3$ 项和为“奇$+$奇$+$偶$=$偶”，故 $G_n=F_n+\\cdots+F_{2n-1}$ 的奇偶性仅取决于 $n\\bmod 3$：",
-                  "$n=3q\\Rightarrow G_n$ 为偶；$n=3q+1\\Rightarrow G_n$ 为奇；$n=3q+2\\Rightarrow G_n$ 为奇",
-                  "取 $k=4,x=1,y=1$：$G_4=F_4+F_5+F_6+F_7=5+7+12+9=33$（奇），$G_5=7+12+9+11+20=59$（奇），$G_6=12+9+11+20+13+15=80$（偶），恰有 $2$ 个奇数（④正确）"
+                  "$\\dfrac{F_{3k}}{4}=\\dfrac{-4xy+8ky^2}{4}=-xy+2ky^2$",
+                  "$\\because x$、$y$ 是整数，$k$ 是正整数，$\\therefore-xy+2ky^2$ 是整数，② 正确"
                 ],
-                "why": "取 $x=\\dfrac{1}{2}$ 时三者全偶，取整数 $x$ 时三者恰有 $2$ 个奇数，故“可能有 $2$ 个奇数”完全正确！"
+                "why": "整数相乘、相加，结果还是整数。"
+              },
+              {
+                "title": "判断 ③",
+                "work": [
+                  "$2023=3\\times675-2$，$2024=3\\times675-1$，所以 $F_{2023}$、$F_{2024}$ 是第 $675$ 组的前两个",
+                  "$F_{2023}=-2xy+2699y^2$，$F_{2024}=-2xy+2701y^2$（$4\\times675-1=2699$，$4\\times675+1=2701$）",
+                  "$\\therefore F_{2024}=F_{2023}+2y^2$",
+                  "③ 没有写明 $x$、$y$ 是整数，可以取 $y=\\dfrac12$，$x=\\dfrac{2695}{4}$，这时 $2xy=\\dfrac{2695}{4}$，$y^2=\\dfrac14$",
+                  "$F_{2023}=-\\dfrac{2695}{4}+\\dfrac{2699}{4}=1$，是奇数",
+                  "$F_{2024}=1+2\\times\\dfrac14=\\dfrac32$，不是奇数",
+                  "$\\therefore$ ③ 说“必然”不成立，③ 错误"
+                ],
+                "why": "② 和 ④ 都写了整数或奇数的条件，③ 没有写。$y$ 是整数时 $2y^2$ 是偶数，奇数加偶数还是奇数；$y$ 是分数时就不一定了。"
+              },
+              {
+                "title": "判断 ④，数出个数",
+                "work": [
+                  "取 $k=4$，$x=1$，$y=1$（$1$ 是奇数，$4>3$），这时 $-2xy=-2$，$y^2=1$",
+                  "$F_4=-2+7=5$，$F_5=-2+9=7$，$F_6=5+7=12$",
+                  "$F_7=-2+11=9$，$F_8=-2+13=11$，$F_9=9+11=20$，$F_{10}=-2+15=13$，$F_{11}=-2+17=15$",
+                  "$G_4=F_4+F_5+F_6+F_7=5+7+12+9=33$，是奇数",
+                  "$G_5=F_5+F_6+F_7+F_8+F_9=7+12+9+11+20=59$，是奇数",
+                  "$G_6=F_6+F_7+F_8+F_9+F_{10}+F_{11}=12+9+11+20+13+15=80$，是偶数",
+                  "$\\therefore$ 可能有 $2$ 个奇数，④ 正确",
+                  "$\\therefore$ 正确的是 ①②④，共 $3$ 个"
+                ],
+                "why": "$G_k$ 是从 $F_k$ 开始数 $k$ 个相加：$G_4$ 有 $4$ 个，$G_5$ 有 $5$ 个，$G_6$ 有 $6$ 个。"
               }
             ],
-            "check": "复核 $G_4,G_5,G_6$ 在 $x=1,y=1$ 下的具体值：$F_4=5,F_5=7,F_6=12,F_7=9,F_8=11,F_9=20,F_{10}=13,F_{11}=15$，$G_4=33,G_5=59,G_6=80$，确有 $2$ 个奇数 ✓！",
-            "pitfalls": ["默认③中的 $x,y$ 都是整数而误选 A（4 个）；或把 $2023$ 错当成 $3$ 的倍数导致项号错位。"],
-            "summary": "多结论选择压轴题最爱在“是否限定整数”上设伏：先写通项、再查前提条件、用具体数值构造验证，四步百发百中！"
+            "pitfalls": [
+              "把 ② 里“整数”的条件带到 ③ 里用。每个说法的条件要分开看。",
+              "分不清 $F_{2023}$ 是一组里的第几个。$2023\\div3=674\\cdots\\cdots1$，它是第 $675$ 组的第 $1$ 个。"
+            ],
+            "summary": "规律题先化简前两组，写出一般的式子；再看每个说法用的是“一定”还是“可能”，“一定”就找反例，“可能”就找例子。",
+            "keys": [
+              {
+                "q": "F₃ₖ = F₃ₖ₋₂ + F₃ₖ₋₁",
+                "m": "每 $3$ 个为一组，第 $3$ 个等于前两个的和。",
+                "at": [
+                  [
+                    1,
+                    "$F_3=F_1+F_2=-4xy+8y^2$"
+                  ],
+                  [
+                    2,
+                    "$F_{3k}=F_{3k-2}+F_{3k-1}=-4xy+8ky^2$"
+                  ]
+                ]
+              },
+              {
+                "q": "当 x = 1，y = -1 时",
+                "m": "代入后每个 $F$ 都能算出具体的数。",
+                "at": [
+                  [
+                    3,
+                    "当 $x=1$，$y=-1$ 时"
+                  ]
+                ]
+              },
+              {
+                "q": "不论 x，y 为何整数",
+                "m": "② 写明了 $x$、$y$ 是整数。",
+                "at": [
+                  [
+                    4,
+                    "$\\because x$、$y$ 是整数，$k$ 是正整数"
+                  ]
+                ]
+              },
+              {
+                "q": "必然",
+                "m": "③ 说的是“一定”，只要举出一个反例，它就错。",
+                "at": [
+                  [
+                    5,
+                    "$\\therefore$ ③ 说“必然”不成立"
+                  ]
+                ]
+              },
+              {
+                "q": "可能有 2 个奇数",
+                "m": "④ 说的是“可能”，只要举出一个例子，它就对。",
+                "at": [
+                  [
+                    6,
+                    "$\\therefore$ 可能有 $2$ 个奇数，④ 正确"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "其中正确的个数是",
+                "m": "四个说法逐个判断，再数个数。"
+              }
+            ],
+            "crux": 2,
+            "end": [
+              6,
+              "$\\therefore$ 正确的是 ①②④，共 $3$ 个"
+            ],
+            "stemIssue": "③ 没有写明 $x$、$y$ 是不是整数。答案 B 是按“$x$、$y$ 可以是分数”来判断的；如果规定 $x$、$y$ 都是整数，③ 就成立，正确的个数会变成 $4$。"
           }
         }
       ]
@@ -656,19 +1362,43 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "三角形具有稳定性",
             "knowledge": [
-              { "name": "三角形的稳定性", "content": "只要三角形三条边的长度固定，这个三角形的形状和大小就完全确定，这一性质称为三角形具有稳定性。" }
-            ],
-            "idea": "识别图中支架构成的三角形结构，直接用教材标准结论作答。",
-            "steps": [
               {
-                "title": "写出对应几何性质",
-                "work": ["三角支架形成三角形结构，利用了**三角形具有稳定性**。"],
-                "why": "四边形易变形，三角形不易变形，适合固定支撑。"
+                "name": "三角形的稳定性",
+                "content": "三条边的长度定了，三角形的形状和大小就定了，不会变形。需要把东西固定住时，常做成三角形。"
               }
             ],
-            "check": "核对教材原文表述：“三角形具有稳定性” ✓。",
-            "pitfalls": ["漏写主语“三角形”。"],
-            "summary": "生活固定支架送分题，规范写“三角形具有稳定性”稳拿 4 分。"
+            "idea": "想一想，为什么支架做成三角形而不做成四边形。",
+            "steps": [
+              {
+                "title": "说出三角形的性质",
+                "work": [
+                  "支架做成三角形，三条边的长度固定，形状就不会改变",
+                  "$\\therefore$ 数学道理是三角形具有稳定性"
+                ],
+                "why": "四边形的四条边长度固定，还是可以推歪；三角形推不歪。"
+              }
+            ],
+            "pitfalls": [
+              "只写“稳定性”。要写明是“三角形具有稳定性”。"
+            ],
+            "summary": "看到支架、屋架、自行车车架这类用三角形来固定的东西，道理都是三角形具有稳定性。",
+            "keys": [
+              {
+                "q": "三角支架",
+                "m": "支架和桌面、平板围成的形状是三角形。",
+                "at": [
+                  [
+                    1,
+                    "支架做成三角形"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "数学道理",
+                "m": "问的是利用了三角形的哪个性质，不是问支架有什么用处。"
+              }
+            ]
           }
         },
         {
@@ -689,24 +1419,93 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$180$",
             "knowledge": [
-              { "name": "三角形外角定理", "content": "三角形的一个外角等于与它不相邻的两个内角的和。" }
-            ],
-            "idea": "把 $\\angle C+\\angle E$ 与 $\\angle B+\\angle D$ 分别通过外角转化为顶部小三角形的两个底角，和 $\\angle A$ 凑成三角形内角和 $180^\\circ$。",
-            "steps": [
               {
-                "title": "利用两次外角转化并求内角和",
-                "work": [
-                  "设 $AC,AD$ 分别交 $BE$ 于点 $M,N$",
-                  "由外角性质得 $\\angle AMN=\\angle C+\\angle E$，$\\angle ANM=\\angle B+\\angle D$",
-                  "在 $\\triangle AMN$ 中，$\\angle A+\\angle AMN+\\angle ANM=180^\\circ$",
-                  "$\\therefore \\angle A+\\angle B+\\angle C+\\angle D+\\angle E=180^\\circ$"
-                ],
-                "why": "两次外角定理直接将五个分散的角收拢到一个三角形内部。"
+                "name": "三角形外角的性质",
+                "content": "三角形的一个外角等于和它不相邻的两个内角的和。要把两个分散的角合成一个角时用。"
+              },
+              {
+                "name": "三角形内角和定理",
+                "content": "三角形三个内角的和是 $180^\\circ$。"
               }
             ],
-            "check": "正五角星特例验算：正五角星每个尖角为 $36^\\circ$，$5\\times 36^\\circ=180^\\circ$ ✓。",
-            "pitfalls": ["误把五角星当成五边形，错套五边形内角和公式写成 $540$！"],
-            "summary": "牢记经典二级结论：任意五角星五个尖角之和恒为 $180^\\circ$！"
+            "idea": "用外角把 $\\angle C$、$\\angle E$ 合成一个角，把 $\\angle B$、$\\angle D$ 合成一个角，再和 $\\angle A$ 放在同一个三角形里。",
+            "steps": [
+              {
+                "title": "给两个交点取名字",
+                "work": [
+                  "设 $AC$ 与 $BE$ 交于点 $M$，$AD$ 与 $BE$ 交于点 $N$"
+                ],
+                "why": "五角星最上面的小三角形就是 $\\triangle AMN$（图中绿色）。"
+              },
+              {
+                "title": "用外角把四个角合成两个角",
+                "work": [
+                  "$\\angle AMN$ 是 $\\triangle MCE$ 的外角，$\\therefore\\angle AMN=\\angle C+\\angle E$",
+                  "$\\angle ANM$ 是 $\\triangle NBD$ 的外角，$\\therefore\\angle ANM=\\angle B+\\angle D$",
+                  "（依据都是：三角形的一个外角等于和它不相邻的两个内角的和）"
+                ],
+                "why": "$\\triangle MCE$ 的三个顶点是 $M$、$C$、$E$，把 $CM$ 延长到 $A$，$\\angle AMN$ 就在它的外面。$\\triangle NBD$ 同样把 $DN$ 延长到 $A$。"
+              },
+              {
+                "title": "在 $\\triangle AMN$ 中求和",
+                "work": [
+                  "$\\angle A+\\angle AMN+\\angle ANM=180^\\circ$（三角形内角和定理）",
+                  "$\\therefore\\angle A+(\\angle C+\\angle E)+(\\angle B+\\angle D)=180^\\circ$",
+                  "$\\therefore\\angle A+\\angle B+\\angle C+\\angle D+\\angle E=180^\\circ$"
+                ],
+                "why": "第 2 步的两个角都在 $\\triangle AMN$ 里，换进去就把五个角凑齐了。"
+              }
+            ],
+            "pitfalls": [
+              "把五角星当成五边形，套用五边形的内角和，写成 $540$。题目求的是五个尖角的和，不是五边形的内角和。",
+              "题目的横线后面已经有“度”，只填 $180$。"
+            ],
+            "summary": "求几个分散的角的和：用外角把两个角合成一个，最后集中到一个三角形里，用内角和 $180^\\circ$。",
+            "keys": [
+              {
+                "q": "五角星 ABCDE",
+                "m": "每个尖角的两条边都会和别的线相交，围出小三角形。",
+                "at": [
+                  [
+                    1,
+                    "$AC$ 与 $BE$ 交于点 $M$，$AD$ 与 $BE$ 交于点 $N$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "∠A + ∠B + ∠C + ∠D + ∠E",
+                "m": "不能一个一个求，要把五个角集中到同一个三角形里。"
+              }
+            ],
+            "crux": 2,
+            "end": [
+              3,
+              "$\\therefore\\angle A+\\angle B+\\angle C+\\angle D+\\angle E=180^\\circ$"
+            ],
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 400 320\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"200,27 167.4,127.2 232.6,127.2\" fill=\"#16a34a\" fill-opacity=\"0.15\" stroke=\"none\"/><line x1=\"200\" y1=\"27\" x2=\"114.8\" y2=\"289.3\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"200\" y1=\"27\" x2=\"285.2\" y2=\"289.3\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"62.1\" y1=\"127.2\" x2=\"337.9\" y2=\"127.2\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"62.1\" y1=\"127.2\" x2=\"285.2\" y2=\"289.3\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"114.8\" y1=\"289.3\" x2=\"337.9\" y2=\"127.2\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><path d=\"M122.8 264.6A26 26 0 0 1 135.8 274\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><path d=\"M311.9 127.2A26 26 0 0 0 316.9 142.5\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><path d=\"M172.1 112.9A15 15 0 0 1 182.4 127.2\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><path d=\"M88.1 127.2A26 26 0 0 1 83.1 142.5\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><path d=\"M92.1 127.2A30 30 0 0 1 86.4 144.8\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><path d=\"M277.2 264.6A26 26 0 0 0 264.2 274\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><path d=\"M276 260.8A30 30 0 0 0 261 271.7\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><path d=\"M228.5 114.8A13 13 0 0 0 219.6 127.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><path d=\"M227.3 111A17 17 0 0 0 215.6 127.2\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"200\" y=\"19\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">A</text><text x=\"49.1\" y=\"129.2\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">B</text><text x=\"104.8\" y=\"305.3\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">C</text><text x=\"295.2\" y=\"305.3\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">D</text><text x=\"350.9\" y=\"129.2\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">E</text><text x=\"156.4\" y=\"120.2\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">M</text><text x=\"244.6\" y=\"120.2\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">N</text></svg>",
+                "caption": "$AC$ 与 $BE$ 交于点 $M$，$AD$ 与 $BE$ 交于点 $N$。红色：$\\angle AMN=\\angle C+\\angle E$；蓝色：$\\angle ANM=\\angle B+\\angle D$。",
+                "legend": [
+                  {
+                    "color": "#e11d48",
+                    "style": "mark",
+                    "label": "$\\angle C$、$\\angle E$ 和 $\\angle AMN$"
+                  },
+                  {
+                    "color": "#2563eb",
+                    "style": "mark",
+                    "label": "$\\angle B$、$\\angle D$ 和 $\\angle ANM$（双弧）"
+                  },
+                  {
+                    "color": "#16a34a",
+                    "style": "fill",
+                    "label": "$\\triangle AMN$，五个角最后都集中到这里"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -726,22 +1525,63 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$2$",
             "knowledge": [
-              { "name": "多项式不含某项的条件", "content": "多项式按降幂整理合并同类项后，若不含 $x$ 的一次项，则 $x$ 的一次项系数必须等于 $0$。" }
-            ],
-            "idea": "展开并合并 $x$ 的一次项，令其系数为 $0$ 解出 $k$。",
-            "steps": [
               {
-                "title": "展开整理并令一次项系数为 0",
-                "work": [
-                  "$(2x+4)(x-k)=2x^2-2kx+4x-4k=2x^2+(4-2k)x-4k$",
-                  "由不含 $x$ 一次项得 $4-2k=0\\Rightarrow k=2$"
-                ],
-                "why": "只有一次项系数为 $0$ 时，该项才会消失。"
+                "name": "多项式不含某一项",
+                "content": "先展开并合并同类项，不含哪一项，哪一项的系数就等于 $0$。"
               }
             ],
-            "check": "代回检验：$(2x+4)(x-2)=2(x+2)(x-2)=2x^2-8$，确不含 $x$ 一次项 ✓。",
-            "pitfalls": ["展开漏乘 $4\\cdot x$ 或看错负号解成 $k=-2$。"],
-            "summary": "提公因式秒看：$(2x+4)(x-k)=2(x+2)(x-k)$，要凑平方差消一次项直接一眼看穿 $k=2$！"
+            "idea": "先乘开并合并，再让一次项的系数等于 $0$，解出 $k$。",
+            "steps": [
+              {
+                "title": "展开并合并一次项",
+                "work": [
+                  "$(2x+4)(x-k)=2x^2-2kx+4x-4k$",
+                  "$=2x^2+(4-2k)x-4k$"
+                ],
+                "why": "$-2kx$ 和 $4x$ 都是 $x$ 的一次项，合并后系数是 $4-2k$。"
+              },
+              {
+                "title": "让一次项的系数等于 0",
+                "work": [
+                  "$\\because$ 不含 $x$ 的一次项，$\\therefore4-2k=0$",
+                  "$\\therefore2k=4$",
+                  "$\\therefore k=2$"
+                ]
+              }
+            ],
+            "check": "把 $k=2$ 代回去：$(2x+4)(x-2)=2x^2-4x+4x-8=2x^2-8$，一次项正好抵消。",
+            "pitfalls": [
+              "展开时漏掉 $4\\cdot x$，一次项只剩 $-2kx$，就会错得 $k=0$。",
+              "让常数项 $-4k$ 等于 $0$。题目说的是不含一次项，只管 $x$ 前面的系数。"
+            ],
+            "summary": "“不含某一项”就是合并以后这一项的系数为 $0$：先展开合并，再列方程。",
+            "keys": [
+              {
+                "q": "(2x + 4)(x - k)",
+                "m": "先乘开，把含 $x$ 的一次项找出来。",
+                "at": [
+                  [
+                    1,
+                    "$(2x+4)(x-k)=2x^2-2kx+4x-4k$"
+                  ]
+                ]
+              },
+              {
+                "q": "不含有 x 一次项",
+                "m": "合并后，$x$ 前面的系数等于 $0$。",
+                "at": [
+                  [
+                    2,
+                    "$\\because$ 不含 $x$ 的一次项"
+                  ]
+                ]
+              }
+            ],
+            "crux": 1,
+            "end": [
+              2,
+              "$\\therefore k=2$"
+            ]
           }
         },
         {
@@ -762,32 +1602,87 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$\\dfrac{\\alpha}{2^{2025}}$",
             "knowledge": [
-              { "name": "内外角平分线夹角定理", "content": "三角形一个内角的平分线与另一个内角的外角平分线相交，所成的夹角等于第三个内角的一半。" }
-            ],
-            "idea": "先用外角定理证出递推关系 $\\angle A_{n+1}=\\dfrac{1}{2}\\angle A_n$，再紧盯首项条件 $\\angle A_1=\\alpha$ 写出前几项确认指数为 $n-1$。",
-            "steps": [
               {
-                "title": "推导相邻两角的半角递推关系",
-                "work": [
-                  "在 $\\triangle A_1BC$ 中，由外角性质得 $\\angle A_1=\\angle A_1CD-\\angle A_1BD$",
-                  "$\\because BA_2,CA_2$ 分别平分 $\\angle A_1BD,\\angle A_1CD$",
-                  "$\\therefore \\angle A_2=\\angle A_2CD-\\angle A_2BD=\\dfrac{1}{2}(\\angle A_1CD-\\angle A_1BD)=\\dfrac{1}{2}\\angle A_1$"
-                ],
-                "why": "外角减内角直接得到顶角，角平分线把两个角同时减半。"
-              },
-              {
-                "title": "结合首项 ∠A₁ = α 归纳 ∠A₂₀₂₆",
-                "work": [
-                  "$\\angle A_1=\\alpha=\\dfrac{\\alpha}{2^0}$，$\\angle A_2=\\dfrac{\\alpha}{2^1}$，$\\angle A_3=\\dfrac{\\alpha}{2^2}$，…",
-                  "一般地，$\\angle A_n=\\dfrac{\\alpha}{2^{n-1}}$",
-                  "令 $n=2026$，得 $\\angle A_{2026}=\\dfrac{\\alpha}{2^{2025}}$"
-                ],
-                "why": "从 $A_1$ 到 $A_{2026}$ 共经过了 $2026-1=2025$ 次折半。"
+                "name": "三角形外角的性质",
+                "content": "三角形的一个外角等于和它不相邻的两个内角的和。移项后就是：外角减去一个不相邻的内角，等于另一个不相邻的内角。"
               }
             ],
-            "check": "代小下标验算：$n=1$ 时 $\\dfrac{\\alpha}{2^{1-1}}=\\alpha=\\angle A_1$ ✓；$n=2$ 时 $\\dfrac{\\alpha}{2^{2-1}}=\\dfrac{\\alpha}{2}=\\angle A_2$ ✓。",
-            "pitfalls": ["把平时刷题记住的“若 $\\angle A=\\alpha$ 则 $\\angle A_n=\\dfrac{\\alpha}{2^n}$”生搬硬套，没看清本题给的是 $\\angle A_1=\\alpha$，错填 $\\dfrac{\\alpha}{2^{2026}}$！"],
-            "summary": "一切数列/角递推题写完公式后，必须把首项 $n=1$ 代回去核验一遍，一秒防掉下标坑！"
+            "idea": "先求 $\\angle A_2$ 和 $\\angle A_1$ 的关系，发现每次都减半，再数一共减半几次。",
+            "steps": [
+              {
+                "title": "用外角表示 $\\angle A_1$ 和 $\\angle A_2$",
+                "work": [
+                  "$\\angle A_1CD$ 是 $\\triangle A_1BC$ 的外角，$\\therefore\\angle A_1=\\angle A_1CD-\\angle A_1BD$（三角形外角的性质）",
+                  "$\\angle A_2CD$ 是 $\\triangle A_2BC$ 的外角，$\\therefore\\angle A_2=\\angle A_2CD-\\angle A_2BD$（三角形外角的性质）"
+                ],
+                "why": "点 $B$、$C$、$D$ 在同一条直线上，所以 $\\angle A_1BC$ 就是 $\\angle A_1BD$，$\\angle A_2BC$ 就是 $\\angle A_2BD$。"
+              },
+              {
+                "title": "用角平分线得到减半的关系",
+                "work": [
+                  "$\\because BA_2$ 平分 $\\angle A_1BD$，$CA_2$ 平分 $\\angle A_1CD$",
+                  "$\\therefore\\angle A_2BD=\\dfrac12\\angle A_1BD$，$\\angle A_2CD=\\dfrac12\\angle A_1CD$（角平分线的定义）",
+                  "$\\therefore\\angle A_2=\\dfrac12\\angle A_1CD-\\dfrac12\\angle A_1BD=\\dfrac12(\\angle A_1CD-\\angle A_1BD)=\\dfrac12\\angle A_1$"
+                ],
+                "why": "两个角都变成一半，它们的差也变成一半。$\\angle A_3$ 和 $\\angle A_2$ 用的是一样的角平分线，所以往后每一个角都是前一个角的一半。"
+              },
+              {
+                "title": "数一共减半几次",
+                "work": [
+                  "$\\because\\angle A_1=\\alpha$，$\\therefore\\angle A_2=\\dfrac{\\alpha}{2}$，$\\angle A_3=\\dfrac{\\alpha}{2^2}$，$\\angle A_4=\\dfrac{\\alpha}{2^3}$",
+                  "$2$ 的指数比角的编号少 $1$，$2026-1=2025$",
+                  "$\\therefore\\angle A_{2026}=\\dfrac{\\alpha}{2^{2025}}$"
+                ],
+                "why": "从 $\\angle A_1$ 到 $\\angle A_{2026}$，编号增加了 $2025$，所以减半 $2025$ 次。"
+              }
+            ],
+            "pitfalls": [
+              "把指数写成 $2026$。只有已知的是 $\\angle A=\\alpha$ 时，才会多减半一次；本题已知的是 $\\angle A_1=\\alpha$。"
+            ],
+            "summary": "角的规律题：先求相邻两个角的关系，再写出前三四个，对照编号看指数差几。",
+            "keys": [
+              {
+                "q": "BA₂ 是 ∠A₁BD 的角平分线，CA₂ 是 ∠A₁CD 的角平分线",
+                "m": "$\\angle A_2BD$ 是 $\\angle A_1BD$ 的一半，$\\angle A_2CD$ 是 $\\angle A_1CD$ 的一半。",
+                "at": [
+                  [
+                    2,
+                    "$\\because BA_2$ 平分 $\\angle A_1BD$，$CA_2$ 平分 $\\angle A_1CD$"
+                  ]
+                ]
+              },
+              {
+                "q": "点 $D$ 在 $BC$ 的延长线上",
+                "m": "$\\angle A_1CD$ 是 $\\triangle A_1BC$ 的外角，可以用外角的性质。",
+                "at": [
+                  [
+                    1,
+                    "$\\angle A_1CD$ 是 $\\triangle A_1BC$ 的外角"
+                  ]
+                ],
+                "src": "题图"
+              },
+              {
+                "q": "∠A₁ = α",
+                "m": "给的是 $\\angle A_1$，不是 $\\angle A$，从 $\\angle A_1$ 开始数。",
+                "at": [
+                  [
+                    3,
+                    "$\\because\\angle A_1=\\alpha$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "则 ∠A₂₀₂₆ 为",
+                "m": "先找出相邻两个角的关系，再数从 $\\angle A_1$ 到 $\\angle A_{2026}$ 变了几次。"
+              }
+            ],
+            "crux": 2,
+            "end": [
+              3,
+              "$\\therefore\\angle A_{2026}=\\dfrac{\\alpha}{2^{2025}}$"
+            ]
           }
         },
         {
@@ -808,41 +1703,170 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$2$ 或 $\\dfrac{8}{3}$",
             "knowledge": [
-              { "name": "全等三角形的对应关系分类", "content": "当题目用汉字表述“$\\triangle BMD$ 与 $\\triangle CNM$ 全等”时，顶点对应顺序不唯一；若已知一组相等角 $\\angle B=\\angle C$，则夹该角的两边有两种对应方式（SAS）。" }
-            ],
-            "idea": "用时间 $t$ 和速度 $v$ 写出四条夹角边 $BD=4,BM=2t,CM=6-2t,CN=vt$，按 $\\angle B$ 与 $\\angle C$ 两夹边的两种对应关系分别解出 $t$ 与 $v$，并核验动点未出界。",
-            "steps": [
               {
-                "title": "用 t、v 表示各线段长度",
-                "work": [
-                  "$D$ 为 $AB$ 中点 $\\Rightarrow BD=\\dfrac{1}{2}AB=4\\text{ cm}$",
-                  "设运动时间为 $t\\text{ s}\\ (0<t<3)$，点 $N$ 速度为 $v\\text{ cm/s}$",
-                  "则 $BM=2t$，$CM=6-2t$，$CN=vt$"
-                ],
-                "why": "明确动点运动范围 $0<t<3$ 且 $0<CN\\le 8$。"
-              },
-              {
-                "title": "情形①：△BMD ≌ △CMN（BM = CM，BD = CN）",
-                "work": [
-                  "$BM=CM\\Rightarrow 2t=6-2t\\Rightarrow t=1.5\\text{ s}$",
-                  "$CN=BD\\Rightarrow 1.5v=4\\Rightarrow v=\\dfrac{8}{3}\\text{ cm/s}$",
-                  "检验：$0<1.5<3$，$CN=4\\le 8$，符合题意"
-                ],
-                "why": "此时 $M$ 恰好运动到 $BC$ 中点，两组夹角边分别对应相等（SAS）。"
-              },
-              {
-                "title": "情形②：△BMD ≌ △CNM（BD = CM，BM = CN）",
-                "work": [
-                  "$CM=BD\\Rightarrow 6-2t=4\\Rightarrow t=1\\text{ s}$",
-                  "$CN=BM\\Rightarrow v\\cdot 1=2\\cdot 1\\Rightarrow v=2\\text{ cm/s}$",
-                  "检验：$0<1<3$，$CN=2\\le 8$，符合题意"
-                ],
-                "why": "此时 $N$ 与 $M$ 等速运动，当 $CM=4=BD$ 时同样满足 SAS 全等。"
+                "name": "边角边（SAS）",
+                "content": "两边和它们的夹角分别相等的两个三角形全等。题目没有写明对应顶点时，要把两种对应方法都考虑到。"
               }
             ],
-            "check": "代入两组解逐边复核：① $t=1.5,v=\\dfrac{8}{3}$ 时，$BM=CM=3,BD=CN=4,\\angle B=\\angle C$（SAS）✓；② $t=1,v=2$ 时，$BM=CN=2,BD=CM=4,\\angle B=\\angle C$（SAS）✓。",
-            "pitfalls": ["误以为题目写了“$\\triangle BMD$ 与 $\\triangle CNM$ 全等”就只能对应 $B\\leftrightarrow C,M\\leftrightarrow N,D\\leftrightarrow M$，漏掉其中一解！"],
-            "summary": "七下动点全等填空压轴必记：“见汉字‘与…全等’必分两类，先算对应边、再验不出界！”"
+            "idea": "设时间为 $t$ 秒，用 $t$ 表示各条线段。$\\angle B$ 与 $\\angle C$ 已经相等，再让夹这两个角的边对应相等，分两种情形求 $t$ 和点 $N$ 的速度。",
+            "steps": [
+              {
+                "title": "用 $t$ 表示各条线段",
+                "work": [
+                  "设运动时间是 $t$ 秒（$0<t<3$，点 $M$ 走完 $BC$ 要 $6\\div2=3$ 秒），点 $N$ 的速度是 $v$ 厘米/秒",
+                  "$\\because D$ 是 $AB$ 的中点，$\\therefore BD=\\dfrac12AB=\\dfrac12\\times8=4$",
+                  "$BM=2t$，$CM=6-2t$，$CN=vt$（路程 $=$ 速度 $\\times$ 时间）"
+                ],
+                "why": "点在动，先把线段都写成含 $t$ 的式子，才能列方程。"
+              },
+              {
+                "title": "找出两种对应方法",
+                "work": [
+                  "$\\because\\angle B=\\angle C$，夹 $\\angle B$ 的边是 $BM$、$BD$，夹 $\\angle C$ 的边是 $CM$、$CN$",
+                  "对应的方法有两种：情形一，$BM=CM$ 且 $BD=CN$；情形二，$BD=CM$ 且 $BM=CN$",
+                  "这两种情形都能用 SAS 得到全等"
+                ],
+                "why": "$BD$ 可以和 $CN$ 对应，也可以和 $CM$ 对应，题目没有规定是哪一种。"
+              },
+              {
+                "title": "情形一：$BM=CM$，$BD=CN$",
+                "work": [
+                  "由 $BM=CM$，得 $2t=6-2t$",
+                  "$4t=6$，$t=1.5$",
+                  "由 $CN=BD$，得 $1.5v=4$",
+                  "$v=4\\div1.5=\\dfrac83$",
+                  "$1.5<3$，$CN=4<8$，两个点都没有走出线段"
+                ],
+                "why": "先用只含 $t$ 的等式求出 $t$，再求 $v$。"
+              },
+              {
+                "title": "情形二：$BD=CM$，$BM=CN$",
+                "work": [
+                  "由 $CM=BD$，得 $6-2t=4$",
+                  "$2t=2$，$t=1$",
+                  "由 $CN=BM$，得 $v\\times1=2\\times1$",
+                  "$v=2$",
+                  "$1<3$，$CN=2<8$，两个点都没有走出线段",
+                  "$\\therefore$ 点 $N$ 的运动速度是 $2$ 厘米/秒或 $\\dfrac83$ 厘米/秒"
+                ]
+              }
+            ],
+            "pitfalls": [
+              "只按题目里字母的顺序对应，得到 $v=2$ 就停下，漏掉 $\\dfrac83$。",
+              "先假定点 $N$ 的速度也是 $2$ 厘米/秒。点 $N$ 的速度是未知的，要设成 $v$。"
+            ],
+            "summary": "动点和全等的题：设时间 $t$，把线段写成含 $t$ 的式子；相等的角定下来以后，夹角的两边有两种对应方法，分别列方程，最后看点有没有走出线段。",
+            "keys": [
+              {
+                "q": "腰长 AB = AC = 8 厘米",
+                "m": "和中点一起用，得 $BD=4$ 厘米；点 $N$ 在 $CA$ 上，$CN$ 最长是 $8$ 厘米。",
+                "at": [
+                  [
+                    1,
+                    "$\\therefore BD=\\dfrac12AB=\\dfrac12\\times8=4$"
+                  ]
+                ]
+              },
+              {
+                "q": "点 D 为 AB 的中点",
+                "m": "$BD$ 是 $AB$ 的一半。",
+                "at": [
+                  [
+                    1,
+                    "$\\because D$ 是 $AB$ 的中点"
+                  ]
+                ]
+              },
+              {
+                "q": "底边 BC = 6 厘米",
+                "m": "$BM$ 与 $CM$ 加起来是 $6$ 厘米。",
+                "at": [
+                  [
+                    1,
+                    "$CM=6-2t$"
+                  ]
+                ]
+              },
+              {
+                "q": "2 厘米/秒",
+                "m": "点 $M$ 走了 $t$ 秒，$BM$ 就是 $2t$ 厘米。",
+                "at": [
+                  [
+                    1,
+                    "$BM=2t$"
+                  ]
+                ]
+              },
+              {
+                "q": "∠B = ∠C",
+                "m": "这是一组对应角，只要夹它们的两组边分别相等，就能用 SAS。",
+                "at": [
+                  [
+                    2,
+                    "$\\because\\angle B=\\angle C$"
+                  ]
+                ]
+              },
+              {
+                "q": "能够使 △BMD 与 △CNM 全等",
+                "m": "题目写的是“与……全等”，没有用 $\\cong$，所以哪条边对应哪条边没有定，要分两种情形。",
+                "at": [
+                  [
+                    2,
+                    "对应的方法有两种"
+                  ]
+                ]
+              }
+            ],
+            "crux": 2,
+            "end": [
+              4,
+              "$\\therefore$ 点 $N$ 的运动速度是 $2$ 厘米/秒或 $\\dfrac83$ 厘米/秒"
+            ],
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 360 325\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"78,290 180,290 129,163.9\" fill=\"#2563eb\" fill-opacity=\"0.12\" stroke=\"none\"/><polygon points=\"282,290 231,163.9 180,290\" fill=\"#e11d48\" fill-opacity=\"0.12\" stroke=\"none\"/><line x1=\"180\" y1=\"37.8\" x2=\"129\" y2=\"163.9\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"180\" y1=\"37.8\" x2=\"231\" y2=\"163.9\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"129\" y1=\"163.9\" x2=\"180\" y2=\"290\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"180\" y1=\"290\" x2=\"231\" y2=\"163.9\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"78\" y1=\"290\" x2=\"129\" y2=\"163.9\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"78\" y1=\"290\" x2=\"180\" y2=\"290\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><line x1=\"282\" y1=\"290\" x2=\"180\" y2=\"290\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><line x1=\"282\" y1=\"290\" x2=\"231\" y2=\"163.9\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><path d=\"M96 290A18 18 0 0 0 84.8 273.3\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><path d=\"M264 290A18 18 0 0 1 275.3 273.3\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><text x=\"180\" y=\"29.8\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">A</text><text x=\"66\" y=\"300\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">B</text><text x=\"294\" y=\"300\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">C</text><text x=\"117\" y=\"161.9\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">D</text><text x=\"180\" y=\"308\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">M</text><text x=\"244\" y=\"163.9\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">N</text><text x=\"90.5\" y=\"229\" font-family=\"Times New Roman, serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#2563eb\">4</text><text x=\"127\" y=\"308\" font-family=\"Times New Roman, serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#e11d48\">3</text><text x=\"233\" y=\"308\" font-family=\"Times New Roman, serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#e11d48\">3</text><text x=\"269.5\" y=\"231\" font-family=\"Times New Roman, serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#2563eb\">4</text></svg>",
+                "caption": "情形一：$BM=CM=3$，$BD=CN=4$，此时 $t=1.5$。",
+                "legend": [
+                  {
+                    "color": "#e11d48",
+                    "style": "solid",
+                    "label": "$BM=CM$"
+                  },
+                  {
+                    "color": "#2563eb",
+                    "style": "solid",
+                    "label": "$BD=CN$"
+                  },
+                  {
+                    "color": "#16a34a",
+                    "style": "mark",
+                    "label": "$\\angle B=\\angle C$"
+                  }
+                ]
+              },
+              {
+                "svg": "<svg viewBox=\"0 0 360 325\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"78,290 146,290 129,163.9\" fill=\"#2563eb\" fill-opacity=\"0.12\" stroke=\"none\"/><polygon points=\"282,290 256.5,227 146,290\" fill=\"#e11d48\" fill-opacity=\"0.12\" stroke=\"none\"/><line x1=\"180\" y1=\"37.8\" x2=\"129\" y2=\"163.9\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"180\" y1=\"37.8\" x2=\"256.5\" y2=\"227\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"129\" y1=\"163.9\" x2=\"146\" y2=\"290\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"146\" y1=\"290\" x2=\"256.5\" y2=\"227\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"78\" y1=\"290\" x2=\"129\" y2=\"163.9\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"78\" y1=\"290\" x2=\"146\" y2=\"290\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><line x1=\"282\" y1=\"290\" x2=\"146\" y2=\"290\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"282\" y1=\"290\" x2=\"256.5\" y2=\"227\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><path d=\"M96 290A18 18 0 0 0 84.8 273.3\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><path d=\"M264 290A18 18 0 0 1 275.3 273.3\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><text x=\"180\" y=\"29.8\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">A</text><text x=\"66\" y=\"300\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">B</text><text x=\"294\" y=\"300\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">C</text><text x=\"117\" y=\"161.9\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">D</text><text x=\"146\" y=\"308\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">M</text><text x=\"269.5\" y=\"227\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">N</text><text x=\"90.5\" y=\"229\" font-family=\"Times New Roman, serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#2563eb\">4</text><text x=\"110\" y=\"308\" font-family=\"Times New Roman, serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#e11d48\">2</text><text x=\"216\" y=\"308\" font-family=\"Times New Roman, serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#2563eb\">4</text><text x=\"282.3\" y=\"262.5\" font-family=\"Times New Roman, serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#e11d48\">2</text></svg>",
+                "caption": "情形二：$BD=CM=4$，$BM=CN=2$，此时 $t=1$。",
+                "legend": [
+                  {
+                    "color": "#2563eb",
+                    "style": "solid",
+                    "label": "$BD=CM$"
+                  },
+                  {
+                    "color": "#e11d48",
+                    "style": "solid",
+                    "label": "$BM=CN$"
+                  },
+                  {
+                    "color": "#16a34a",
+                    "style": "mark",
+                    "label": "$\\angle B=\\angle C$"
+                  }
+                ]
+              }
+            ]
           }
         }
       ]
@@ -891,22 +1915,78 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$-9$",
             "knowledge": [
-              { "name": "零指数幂与负整数指数幂", "content": "$a^0=1\\ (a\\ne 0)$；$\\left(\\dfrac{a}{b}\\right)^{-p}=\\left(\\dfrac{b}{a}\\right)^p\\ (a,b\\ne 0)$。" }
-            ],
-            "idea": "把三项分别准确化简后按加减顺序合并。",
-            "steps": [
               {
-                "title": "逐项化简并合并",
-                "work": [
-                  "$(-1)^{2025}=-1$，$(\\pi-3.14)^0=1$，$\\left(-\\dfrac{1}{3}\\right)^{-2}=(-3)^2=9$",
-                  "原式 $=-1+1-9=-9$"
-                ],
-                "why": "$2025$ 为奇数，$\\pi>3.14\\Rightarrow\\pi-3.14\\ne 0$，负底数的偶次负指数幂仍为正数。"
+                "name": "零指数幂与负整数指数幂",
+                "content": "$a^0=1$（$a\\ne0$）；$a^{-p}=\\dfrac{1}{a^p}$（$a\\ne0$，$p$ 是正整数）。分数的负整数次方，可以先把分数倒过来，再算正整数次方：$\\left(\\dfrac{a}{b}\\right)^{-p}=\\left(\\dfrac{b}{a}\\right)^p$（$a$、$b$ 都不等于 $0$）。"
               }
             ],
-            "check": "复核 $\\left(-\\dfrac{1}{3}\\right)^{-2}=\\dfrac{1}{(-1/3)^2}=\\dfrac{1}{1/9}=9$，$-1+1-9=-9$ ✓。",
-            "pitfalls": ["错把 $\\left(-\\dfrac{1}{3}\\right)^{-2}$ 算成 $-9$ 或 $-6$。"],
-            "summary": "遇到负分数的负整数指数幂，先取倒数变正指数，再算乘方，绝不丢符号！"
+            "idea": "先分别算出三个幂，再做加减。",
+            "steps": [
+              {
+                "title": "分别算三个幂",
+                "work": [
+                  "$(-1)^{2025}=-1$（$-1$ 的奇数次方等于 $-1$）",
+                  "$(\\pi-3.14)^0=1$（$\\pi$ 比 $3.14$ 大一点，$\\pi-3.14\\ne0$）",
+                  "$\\left(-\\dfrac{1}{3}\\right)^{-2}=(-3)^2=9$（$-\\dfrac13$ 的倒数是 $-3$）"
+                ],
+                "why": "三个幂用的规则各不相同，分开算不容易错。"
+              },
+              {
+                "title": "加减",
+                "work": [
+                  "原式 $=(-1)+1-9$",
+                  "$=-1+1-9$",
+                  "$=-9$"
+                ]
+              }
+            ],
+            "check": "用另一种办法算第三个幂：$\\left(-\\dfrac13\\right)^2=\\dfrac19$，$1\\div\\dfrac19=9$，和 $(-3)^2=9$ 一样。",
+            "pitfalls": [
+              "把 $\\left(-\\dfrac13\\right)^{-2}$ 算成 $-9$，再减去它，就会错得 $9$。偶数次方的结果是正的。",
+              "把 $(\\pi-3.14)^0$ 算成 $0$。不等于 $0$ 的数，$0$ 次方是 $1$。"
+            ],
+            "summary": "含多个幂的计算：先把每个幂单独算出来并看清符号，再按顺序加减。",
+            "keys": [
+              {
+                "q": "(-1)²⁰²⁵",
+                "m": "$2025$ 是奇数，$-1$ 的奇数次方是 $-1$。",
+                "at": [
+                  [
+                    1,
+                    "$(-1)^{2025}=-1$"
+                  ]
+                ]
+              },
+              {
+                "q": "(π - 3.14)⁰",
+                "m": "底数不等于 $0$，$0$ 次方就是 $1$。",
+                "at": [
+                  [
+                    1,
+                    "$(\\pi-3.14)^0=1$"
+                  ]
+                ]
+              },
+              {
+                "q": "- (-1/3)⁻²",
+                "m": "括号外面的减号是运算符号，算完 $\\left(-\\dfrac13\\right)^{-2}$ 以后再减。",
+                "at": [
+                  [
+                    1,
+                    "$\\left(-\\dfrac{1}{3}\\right)^{-2}=(-3)^2=9$"
+                  ],
+                  [
+                    2,
+                    "$=-1+1-9$"
+                  ]
+                ]
+              }
+            ],
+            "crux": 1,
+            "end": [
+              2,
+              "$=-9$"
+            ]
           }
         },
         {
@@ -926,23 +2006,66 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$5a-10$",
             "knowledge": [
-              { "name": "整式乘法与去括号法则", "content": "$(x+p)(x+q)=x^2+(p+q)x+pq$；$(a-b)^2=a^2-2ab+b^2$；括号前是负号，去括号各项均变号。" }
-            ],
-            "idea": "分别展开前后两项（后项保留括号），再去括号合并同类项。",
-            "steps": [
               {
-                "title": "展开、去括号、合并同类项",
-                "work": [
-                  "原式 $=(a^2+a-6)-(a^2-4a+4)$",
-                  "$=a^2+a-6-a^2+4a-4$",
-                  "$=5a-10$"
-                ],
-                "why": "$a^2$ 与 $-a^2$ 抵消，$a+4a=5a$，$-6-4=-10$。"
+                "name": "多项式乘多项式",
+                "content": "用一个多项式的每一项去乘另一个多项式的每一项，再把所得的积相加。"
+              },
+              {
+                "name": "完全平方公式",
+                "content": "$(a-b)^2=a^2-2ab+b^2$，中间的 $2ab$ 不能漏。"
               }
             ],
-            "check": "代特值 $a=3$ 检验：原式 $=(1)(6)-1^2=5$；结果 $5\\times 3-10=5$ ✓！",
-            "pitfalls": ["去括号漏变常数项符号，错写成 $-6+4=-2$ 得 $5a-2$。"],
-            "summary": "“减号后展开必带括号”，算完代 $a=3$ 验一遍，5 秒杜绝符号错。"
+            "idea": "把两部分分别展开，相减时给后面一部分加上括号，去括号后合并同类项。",
+            "steps": [
+              {
+                "title": "分别展开",
+                "work": [
+                  "$(a-2)(a+3)=a^2+3a-2a-6=a^2+a-6$（多项式乘多项式）",
+                  "$(a-2)^2=a^2-4a+4$（完全平方公式）"
+                ]
+              },
+              {
+                "title": "相减并合并",
+                "work": [
+                  "原式 $=(a^2+a-6)-(a^2-4a+4)$",
+                  "$=a^2+a-6-a^2+4a-4$（括号前是减号，去括号时每一项都变号）",
+                  "$=5a-10$（合并同类项）"
+                ],
+                "why": "减去的是整个 $a^2-4a+4$，所以三项都要变号。"
+              }
+            ],
+            "check": "取 $a=3$：原式 $=(3-2)\\times(3+3)-(3-2)^2=6-1=5$；化简结果 $5\\times3-10=5$，相等。",
+            "pitfalls": [
+              "去括号时只把 $a^2$ 变号，后面两项没变，写成 $a^2+a-6-a^2-4a+4$，就会错得 $-3a-2$。"
+            ],
+            "summary": "减去一个乘积或平方时，先展开放进括号，再去括号，括号里每一项都变号。",
+            "keys": [
+              {
+                "q": "(a - 2)(a + 3)",
+                "m": "两项乘两项，一共乘出四项，再合并。",
+                "at": [
+                  [
+                    1,
+                    "$(a-2)(a+3)=a^2+3a-2a-6=a^2+a-6$"
+                  ]
+                ]
+              },
+              {
+                "q": "- (a - 2)²",
+                "m": "前面是减号，展开后要先放进括号里，再去括号变号。",
+                "at": [
+                  [
+                    2,
+                    "原式 $=(a^2+a-6)-(a^2-4a+4)$"
+                  ]
+                ]
+              }
+            ],
+            "crux": 2,
+            "end": [
+              2,
+              "$=5a-10$（合并同类项）"
+            ]
           }
         },
         {
@@ -962,22 +2085,61 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$10000$",
             "knowledge": [
-              { "name": "完全平方公式的逆用", "content": "$a^2+2ab+b^2=(a+b)^2$。" }
-            ],
-            "idea": "一眼识别 $96=2\\times 48$，凑成标准完全平方式 $(48+52)^2$。",
-            "steps": [
               {
-                "title": "拆分中间项并逆用完全平方公式",
-                "work": [
-                  "原式 $=48^2+2\\times 48\\times 52+52^2$",
-                  "$=(48+52)^2=100^2=10000$"
-                ],
-                "why": "$48+52=100$ 恰好凑整。"
+                "name": "完全平方公式反过来用",
+                "content": "$a^2+2ab+b^2=(a+b)^2$。看到两个数的平方，中间又有一个乘积时，看看这个乘积是不是两个数乘积的 $2$ 倍。"
               }
             ],
-            "check": "直接展开复核：$2304+4992+2704=10000$ ✓。",
-            "pitfalls": ["没有写出简便转化过程直接硬算，会被扣过程分。"],
-            "summary": "两平方项之间夹着某数乘积，先检查这个数是不是“首项的 $2$ 倍”！"
+            "idea": "把 $96$ 写成 $2\\times48$，凑出完全平方公式。",
+            "steps": [
+              {
+                "title": "改写中间的一项",
+                "work": [
+                  "原式 $=48^2+96\\times52+52^2$",
+                  "$=48^2+2\\times48\\times52+52^2$"
+                ],
+                "why": "两边是 $48^2$ 和 $52^2$，公式中间应该是 $2\\times48\\times52$，而 $2\\times48$ 正好是 $96$。"
+              },
+              {
+                "title": "用完全平方公式",
+                "work": [
+                  "$=(48+52)^2$",
+                  "$=100^2$",
+                  "$=10000$"
+                ]
+              }
+            ],
+            "pitfalls": [
+              "把 $100^2$ 算成 $1000$。$100\\times100=10000$，有 $4$ 个 $0$。"
+            ],
+            "summary": "看到“平方 $+$ 乘积 $+$ 平方”，先检查中间的乘积是不是两个数乘积的 $2$ 倍，是就写成和的平方。",
+            "keys": [
+              {
+                "q": "96 × 52",
+                "m": "$96=2\\times48$，正好是完全平方公式中间的那一项。",
+                "at": [
+                  [
+                    1,
+                    "$=48^2+2\\times48\\times52+52^2$"
+                  ]
+                ]
+              },
+              {
+                "q": "用简便方法计算",
+                "m": "要用公式，不要把每个乘方硬算出来。",
+                "at": [
+                  [
+                    2,
+                    "$=(48+52)^2$"
+                  ]
+                ]
+              }
+            ],
+            "crux": 1,
+            "end": [
+              2,
+              "$=10000$"
+            ]
           }
         },
         {
@@ -997,22 +2159,43 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$505$",
             "knowledge": [
-              { "name": "平方差公式的逆用", "content": "$a^2-b^2=(a+b)(a-b)$。" }
-            ],
-            "idea": "直接应用 $a^2-b^2=(a+b)(a-b)$，发现差正好等于 $10$。",
-            "steps": [
               {
-                "title": "逆用平方差公式计算",
-                "work": [
-                  "原式 $=(30.25+20.25)\\times(30.25-20.25)$",
-                  "$=50.5\\times 10=505$"
-                ],
-                "why": "$30.25-20.25=10$，小数点右移一位直接出结果。"
+                "name": "平方差公式反过来用",
+                "content": "$a^2-b^2=(a+b)(a-b)$。两个数的平方相减，变成这两个数的和乘这两个数的差。"
               }
             ],
-            "check": "精确验证：$30.25^2=915.0625$，$20.25^2=410.0625$，相减得 $505$ ✓。",
-            "pitfalls": ["把 $30.25+20.25$ 错算成 $50.05$ 或 $55$。"],
-            "summary": "两数平方差必用 $(a+b)(a-b)$，又快又准。"
+            "idea": "用平方差公式，把两个平方的差变成一个乘法。",
+            "steps": [
+              {
+                "title": "用平方差公式",
+                "work": [
+                  "原式 $=(30.25+20.25)\\times(30.25-20.25)$",
+                  "$=50.5\\times10$",
+                  "$=505$"
+                ],
+                "why": "直接算两个平方很麻烦；用公式后只要算一个加法、一个减法，再乘 $10$。"
+              }
+            ],
+            "pitfalls": [
+              "写成 $(30.25-20.25)^2=100$。平方的差不等于差的平方，公式里还有一个“和”。"
+            ],
+            "summary": "两个数的平方相减，就写成“和 $\\times$ 差”，差或和是整十、整百时特别好算。",
+            "keys": [
+              {
+                "q": "30.25² - 20.25²",
+                "m": "两个数的平方相减，正好用平方差公式，而且两个数的差是整数 $10$。",
+                "at": [
+                  [
+                    1,
+                    "原式 $=(30.25+20.25)\\times(30.25-20.25)$"
+                  ]
+                ]
+              }
+            ],
+            "end": [
+              1,
+              "$=505$"
+            ]
           }
         },
         {
@@ -1033,31 +2216,91 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$\\angle DAE=15^\\circ$",
             "knowledge": [
-              { "name": "三角形内角和与直角三角形两锐角互余", "content": "三角形内角和为 $180^\\circ$；直角三角形的两个锐角互余。" }
-            ],
-            "idea": "把所求角 $\\angle DAE$ 看作 $\\angle CAD-\\angle CAE$：先用内角和及角平分线求 $\\angle CAD$，再在 $\\text{Rt}\\triangle AEC$ 中求 $\\angle CAE$，相减即得。",
-            "steps": [
               {
-                "title": "求 ∠BAC 与 ∠CAD",
-                "work": [
-                  "在 $\\triangle ABC$ 中，$\\angle BAC=180^\\circ-\\angle B-\\angle C=180^\\circ-35^\\circ-65^\\circ=80^\\circ$",
-                  "$\\because AD$ 平分 $\\angle BAC$，$\\therefore \\angle CAD=\\dfrac{1}{2}\\angle BAC=40^\\circ$"
-                ],
-                "why": "利用三角形内角和及角平分线定义。"
+                "name": "三角形内角和定理",
+                "content": "三角形三个内角的和是 $180^\\circ$。"
               },
               {
-                "title": "求 ∠CAE 并作差得 ∠DAE",
-                "work": [
-                  "$\\because AE$ 是 $\\triangle ABC$ 的高，$\\therefore \\angle AEC=90^\\circ$",
-                  "在 $\\text{Rt}\\triangle AEC$ 中，$\\angle CAE=90^\\circ-\\angle C=90^\\circ-65^\\circ=25^\\circ$",
-                  "$\\therefore \\angle DAE=\\angle CAD-\\angle CAE=40^\\circ-25^\\circ=15^\\circ$"
-                ],
-                "why": "由图知 $AE$ 落在 $\\angle CAD$ 内部，两角相减即为 $\\angle DAE$。"
+                "name": "直角三角形的两个锐角互余",
+                "content": "直角三角形两个锐角的和是 $90^\\circ$，知道一个就能求另一个。"
               }
             ],
-            "check": "二级结论秒验：$\\angle DAE=\\dfrac{1}{2}|\\angle C-\\angle B|=\\dfrac{1}{2}(65^\\circ-35^\\circ)=15^\\circ$ ✓。",
-            "pitfalls": ["把 $\\angle CAE$ 错算成 $90^\\circ-\\angle B=55^\\circ$ 导致符号反了。"],
-            "summary": "过程走四步（求总角→平分→互余→相减），验算用半差公式 $\\dfrac{1}{2}|\\angle C-\\angle B|$！"
+            "idea": "先求 $\\angle CAD$，再求 $\\angle CAE$，两个角相减得到 $\\angle DAE$。",
+            "steps": [
+              {
+                "title": "求 $\\angle CAD$",
+                "work": [
+                  "在 $\\triangle ABC$ 中，$\\angle BAC=180^\\circ-\\angle B-\\angle C=180^\\circ-35^\\circ-65^\\circ=80^\\circ$（三角形内角和定理）",
+                  "$\\because AD$ 平分 $\\angle BAC$，$\\therefore\\angle CAD=\\dfrac12\\angle BAC=\\dfrac12\\times80^\\circ=40^\\circ$（角平分线的定义）"
+                ]
+              },
+              {
+                "title": "求 $\\angle CAE$",
+                "work": [
+                  "$\\because AE$ 是 $\\triangle ABC$ 的高，$\\therefore\\angle AEC=90^\\circ$（高的定义）",
+                  "在 $\\text{Rt}\\triangle AEC$ 中，$\\angle CAE=90^\\circ-\\angle C=90^\\circ-65^\\circ=25^\\circ$（直角三角形的两个锐角互余）"
+                ],
+                "why": "$\\angle CAE$ 在 $\\triangle AEC$ 里，这个三角形有直角，又知道 $\\angle C$。"
+              },
+              {
+                "title": "相减",
+                "work": [
+                  "$\\angle DAE=\\angle CAD-\\angle CAE=40^\\circ-25^\\circ=15^\\circ$"
+                ],
+                "why": "从图上看，射线 $AE$ 在 $\\angle CAD$ 的里面，从 $\\angle CAD$ 中去掉 $\\angle CAE$，剩下 $\\angle DAE$。"
+              }
+            ],
+            "check": "从左边再算一遍：在 $\\text{Rt}\\triangle AEB$ 中，$\\angle BAE=90^\\circ-35^\\circ=55^\\circ$；$\\angle BAD=40^\\circ$；$\\angle DAE=55^\\circ-40^\\circ=15^\\circ$，结果一样。",
+            "pitfalls": [
+              "求 $\\angle CAE$ 时减错了角，用 $90^\\circ-\\angle B=55^\\circ$。$\\angle CAE$ 在 $\\triangle AEC$ 里，要减的是 $\\angle C$。"
+            ],
+            "summary": "求高和角平分线的夹角：角平分线给出一半的角，高给出 $90^\\circ$ 的角，分别求出两个角，再看图相减。",
+            "keys": [
+              {
+                "q": "AE 是 △ABC 的高",
+                "m": "$\\angle AEC=90^\\circ$，$\\triangle AEC$ 是直角三角形。",
+                "at": [
+                  [
+                    2,
+                    "$\\because AE$ 是 $\\triangle ABC$ 的高"
+                  ]
+                ]
+              },
+              {
+                "q": "AD 平分 ∠BAC",
+                "m": "$\\angle CAD$ 是 $\\angle BAC$ 的一半。",
+                "at": [
+                  [
+                    1,
+                    "$\\because AD$ 平分 $\\angle BAC$"
+                  ]
+                ]
+              },
+              {
+                "q": "∠B = 35°，∠C = 65°",
+                "m": "知道两个内角，就能求出第三个内角 $\\angle BAC$；$\\angle C$ 还能用来求 $\\angle CAE$。",
+                "at": [
+                  [
+                    1,
+                    "$\\angle BAC=180^\\circ-\\angle B-\\angle C=180^\\circ-35^\\circ-65^\\circ=80^\\circ$"
+                  ],
+                  [
+                    2,
+                    "$\\angle CAE=90^\\circ-\\angle C=90^\\circ-65^\\circ=25^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "求 ∠DAE 的度数",
+                "m": "从图上看，$\\angle DAE$ 等于 $\\angle CAD$ 减去 $\\angle CAE$。"
+              }
+            ],
+            "crux": 3,
+            "end": [
+              3,
+              "$\\angle DAE=\\angle CAD-\\angle CAE=40^\\circ-25^\\circ=15^\\circ$"
+            ]
           }
         },
         {
@@ -1075,32 +2318,96 @@ window.JINAN_PAPERS.push({
             "vocab": ["多项式除以单项式", "完全平方展开", "先化简再求值"]
           },
           "solution": {
-            "answer": "化简结果为 $-8xy$，当 $x=3,y=-\\dfrac{1}{2}$ 时，原式 $=12$",
+            "answer": "化简得 $-8xy$，值为 $12$",
             "knowledge": [
-              { "name": "多项式除以单项式法则", "content": "先把这个多项式的每一项分别除以单项式，再把所得的商相加；除以一个分数等于乘以它的倒数。" }
+              {
+                "name": "完全平方公式",
+                "content": "$(x-y)^2=x^2-2xy+y^2$。"
+              },
+              {
+                "name": "多项式除以单项式",
+                "content": "用多项式的每一项分别除以这个单项式，再把所得的商相加。"
+              }
             ],
-            "idea": "前半部分按完全平方展开并乘 $4$，后半部分把括号内两项分别除以 $-\\dfrac{1}{2}xy^2$（即乘以 $-2$ 且字母降幂），合并后二次平方项全部消掉，仅剩 $-8xy$！",
+            "idea": "前半部分展开，后半部分逐项相除，合并以后再代入 $x$、$y$ 的值。",
             "steps": [
               {
-                "title": "展开并计算整式除法完成化简",
+                "title": "展开前半部分",
                 "work": [
-                  "原式 $=4(x^2-2xy+y^2)+\\left[2x^3y^2\\div\\left(-\\dfrac{1}{2}xy^2\\right)+2xy^4\\div\\left(-\\dfrac{1}{2}xy^2\\right)\\right]$",
-                  "$=4x^2-8xy+4y^2-4x^2-4y^2$",
+                  "$4(x-y)^2=4(x^2-2xy+y^2)$（完全平方公式）",
+                  "$=4x^2-8xy+4y^2$"
+                ]
+              },
+              {
+                "title": "计算除法",
+                "work": [
+                  "$2x^3y^2\\div\\left(-\\dfrac12xy^2\\right)=-4x^2$（$2\\div\\left(-\\dfrac12\\right)=-4$，$x^3\\div x=x^2$，$y^2\\div y^2=1$）",
+                  "$2xy^4\\div\\left(-\\dfrac12xy^2\\right)=-4y^2$（$x\\div x=1$，$y^4\\div y^2=y^2$）"
+                ],
+                "why": "系数和系数相除，相同的字母和相同的字母相除。除以 $-\\dfrac12$ 就是乘 $-2$。"
+              },
+              {
+                "title": "合并",
+                "work": [
+                  "原式 $=4x^2-8xy+4y^2-4x^2-4y^2$",
                   "$=-8xy$"
                 ],
-                "why": "$2\\div\\left(-\\dfrac{1}{2}\\right)=-4$，$x^3y^2\\div(xy^2)=x^2$，$xy^4\\div(xy^2)=y^2$。"
+                "why": "$4x^2$ 与 $-4x^2$ 抵消，$4y^2$ 与 $-4y^2$ 抵消。"
               },
               {
                 "title": "代入求值",
                 "work": [
-                  "当 $x=3,y=-\\dfrac{1}{2}$ 时，原式 $=-8\\times 3\\times\\left(-\\dfrac{1}{2}\\right)=12$"
-                ],
-                "why": "负负得正，$8\\times\\dfrac{1}{2}=4$，$4\\times 3=12$。"
+                  "当 $x=3$，$y=-\\dfrac12$ 时，原式 $=-8\\times3\\times\\left(-\\dfrac12\\right)=12$"
+                ]
               }
             ],
-            "check": "直接代入原式暴力验算：$4\\left(3+\\dfrac{1}{2}\\right)^2=49$；$\\left(2\\times 27\\times\\dfrac{1}{4}+2\\times 3\\times\\dfrac{1}{16}\\right)\\div\\left(-\\dfrac{3}{8}\\right)=\\dfrac{111}{8}\\div\\left(-\\dfrac{3}{8}\\right)=-37$；$49-37=12$ ✓！",
-            "pitfalls": ["把 $2\\div\\left(-\\dfrac{1}{2}\\right)$ 错算成 $-1$，导致平方项消不掉！"],
-            "summary": "化简求值题出现“平方项彻底抵消”就是你算对的最强信号！"
+            "check": "直接代入原式：$x-y=\\dfrac72$，$4\\times\\left(\\dfrac72\\right)^2=49$；$2x^3y^2+2xy^4=\\dfrac{27}{2}+\\dfrac38=\\dfrac{111}{8}$，$-\\dfrac12xy^2=-\\dfrac38$，$\\dfrac{111}{8}\\div\\left(-\\dfrac38\\right)=-37$；$49-37=12$，和化简后算的一样。",
+            "pitfalls": [
+              "把 $2\\div\\left(-\\dfrac12\\right)$ 算成 $-1$。除以一个分数要乘它的倒数，$2\\times(-2)=-4$。",
+              "只用第一项去除，漏了 $2xy^4$ 这一项。"
+            ],
+            "summary": "化简求值：平方用公式展开，除法逐项相除，合并后再代入；代入负数时加括号。",
+            "keys": [
+              {
+                "q": "先化简，再求值",
+                "m": "先把式子化到最简单，再代入数，计算量小得多。",
+                "at": [
+                  [
+                    3,
+                    "$=-8xy$"
+                  ]
+                ]
+              },
+              {
+                "q": "÷ (-(1/2)xy²)",
+                "m": "多项式除以单项式，括号里的两项都要除，系数带着负号一起除。",
+                "at": [
+                  [
+                    2,
+                    "$2x^3y^2\\div\\left(-\\dfrac12xy^2\\right)=-4x^2$"
+                  ],
+                  [
+                    2,
+                    "$2xy^4\\div\\left(-\\dfrac12xy^2\\right)=-4y^2$"
+                  ]
+                ]
+              },
+              {
+                "q": "x = 3，y = -1/2",
+                "m": "代入时，$y$ 是负数，要加括号。",
+                "at": [
+                  [
+                    4,
+                    "原式 $=-8\\times3\\times\\left(-\\dfrac12\\right)=12$"
+                  ]
+                ]
+              }
+            ],
+            "crux": 2,
+            "end": [
+              4,
+              "原式 $=-8\\times3\\times\\left(-\\dfrac12\\right)=12$"
+            ]
           }
         },
         {
@@ -1119,33 +2426,82 @@ window.JINAN_PAPERS.push({
             "vocab": ["旋转型全等", "同加公共角", "SAS判定"]
           },
           "solution": {
-            "answer": "证明见步骤：由 $\\angle 1=\\angle 2$ 推得 $\\angle ABE=\\angle CBD$，由 $\\text{SAS}$ 证 $\\triangle ABE\\cong\\triangle CBD$，即得 $AE=CD$",
+            "answer": "$AE=CD$（由 $\\triangle ABE\\cong\\triangle CBD$ 得到）",
             "knowledge": [
-              { "name": "“手拉手”SAS 全等模型", "content": "有公共顶点的两组相等线段，只要夹角同加（或同减）公共角后相等，立得 SAS 全等。" }
-            ],
-            "idea": "要证 $AE=CD$，锁定它们所在的 $\\triangle ABE$ 与 $\\triangle CBD$：已有 $AB=CB$ 与 $BE=BD$，只需把 $\\angle 1=\\angle 2$ 同时加上公共角 $\\angle CBE$ 凑齐夹角即可。",
-            "steps": [
               {
-                "title": "同加公共角得夹角相等",
-                "work": [
-                  "$\\because \\angle 1=\\angle 2$",
-                  "$\\therefore \\angle 1+\\angle CBE=\\angle 2+\\angle CBE$，即 $\\angle ABE=\\angle CBD$"
-                ],
-                "why": "等式两边加同一个角仍相等。"
-              },
-              {
-                "title": "由 SAS 证全等得结论",
-                "work": [
-                  "在 $\\triangle ABE$ 和 $\\triangle CBD$ 中：$\\begin{cases}AB=CB\\\\ \\angle ABE=\\angle CBD\\\\ BE=BD\\end{cases}$",
-                  "$\\therefore \\triangle ABE\\cong\\triangle CBD\\ (\\text{SAS})$",
-                  "$\\therefore AE=CD$"
-                ],
-                "why": "全等三角形的对应边相等。"
+                "name": "边角边（SAS）",
+                "content": "两边和它们的夹角分别相等的两个三角形全等；全等三角形的对应边相等。要证两条线段相等时，常找它们所在的两个三角形。"
               }
             ],
-            "check": "核对顶点顺序：$A\\leftrightarrow C$，$B\\leftrightarrow B$，$E\\leftrightarrow D$，对应边 $AE=CD$ 准确无误 ✓。",
-            "pitfalls": ["把公共角看错成 $\\angle 2$ 或漏写同加公共角的推导。"],
-            "summary": "共顶点两等腰（等边）加等角，必是“同加公共角 + SAS”手拉手全等！"
+            "idea": "证明 $AE$、$CD$ 所在的两个三角形全等。两组边已经有了，还缺它们的夹角。",
+            "steps": [
+              {
+                "title": "证明夹角相等",
+                "work": [
+                  "$\\because\\angle1=\\angle2$（已知）",
+                  "$\\therefore\\angle1+\\angle CBE=\\angle2+\\angle CBE$（等式两边加同一个角）",
+                  "$\\therefore\\angle ABE=\\angle CBD$"
+                ],
+                "why": "看图：$\\angle1$ 是 $\\angle ABC$，加上 $\\angle CBE$ 就是 $\\angle ABE$；$\\angle2$ 是 $\\angle EBD$，加上 $\\angle CBE$ 就是 $\\angle CBD$。"
+              },
+              {
+                "title": "证明全等，得到结论",
+                "work": [
+                  "在 $\\triangle ABE$ 和 $\\triangle CBD$ 中：",
+                  "$AB=CB$（已知）",
+                  "$\\angle ABE=\\angle CBD$（第 1 步已证）",
+                  "$BE=BD$（已知）",
+                  "$\\therefore\\triangle ABE\\cong\\triangle CBD$（SAS）",
+                  "$\\therefore AE=CD$（全等三角形的对应边相等）"
+                ]
+              }
+            ],
+            "pitfalls": [
+              "直接把 $\\angle1=\\angle2$ 写进全等的条件里。$\\angle1$、$\\angle2$ 不是 $\\triangle ABE$、$\\triangle CBD$ 的内角，要先加上 $\\angle CBE$。"
+            ],
+            "summary": "两个三角形有公共顶点，又给了一对相等的角：看中间有没有公共的角，两边同时加上它，就得到夹角相等。",
+            "keys": [
+              {
+                "q": "AB = CB",
+                "m": "$AB$ 在 $\\triangle ABE$ 里，$CB$ 在 $\\triangle CBD$ 里，是一组对应边。",
+                "at": [
+                  [
+                    2,
+                    "$AB=CB$（已知）"
+                  ]
+                ]
+              },
+              {
+                "q": "BE = BD",
+                "m": "$BE$ 在 $\\triangle ABE$ 里，$BD$ 在 $\\triangle CBD$ 里，是另一组对应边。",
+                "at": [
+                  [
+                    2,
+                    "$BE=BD$（已知）"
+                  ]
+                ]
+              },
+              {
+                "q": "∠1 = ∠2",
+                "m": "$\\angle 1$、$\\angle 2$ 还不是三角形的内角，都加上中间的 $\\angle CBE$ 才是。",
+                "at": [
+                  [
+                    1,
+                    "$\\because\\angle1=\\angle2$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "求证：AE = CD",
+                "m": "$AE$ 在 $\\triangle ABE$ 里，$CD$ 在 $\\triangle CBD$ 里，证明这两个三角形全等。"
+              }
+            ],
+            "crux": 1,
+            "end": [
+              2,
+              "$\\therefore AE=CD$（全等三角形的对应边相等）"
+            ]
           }
         },
         {
@@ -1165,24 +2521,91 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$\\angle 3=63^\\circ$",
             "knowledge": [
-              { "name": "“8 字型”导角结论", "content": "两个三角形有一组对顶角，若另有一组内角相等，则第三组内角必相等。" }
-            ],
-            "idea": "承接第（1）问全等写出 $\\angle A=\\angle C$，再在相交构成的“8 字型” $\\triangle ABF$ 与 $\\triangle CEF$ 中用对顶角与三角形内角和瞬间推出 $\\angle 3=\\angle 1$。",
-            "steps": [
               {
-                "title": "由全等得对应角，用“8 字型”求 ∠3",
-                "work": [
-                  "由（1）知 $\\triangle ABE\\cong\\triangle CBD\\Rightarrow \\angle BAF=\\angle ECF$",
-                  "在 $\\triangle ABF$ 和 $\\triangle CEF$ 中，$\\angle AFB=\\angle CFE$（对顶角相等）",
-                  "由三角形内角和定理得 $\\angle 3=180^\\circ-\\angle ECF-\\angle CFE=180^\\circ-\\angle BAF-\\angle AFB=\\angle 1$",
-                  "$\\because \\angle 1=63^\\circ$，$\\therefore \\angle 3=63^\\circ$"
-                ],
-                "why": "两个三角形已有两组角分别相等，故第三组角必然相等。"
+                "name": "全等三角形的性质",
+                "content": "全等三角形的对应角相等。"
+              },
+              {
+                "name": "三角形内角和定理",
+                "content": "三角形三个内角的和是 $180^\\circ$。两个三角形有两组角分别相等，第三组角也相等。"
               }
             ],
-            "check": "从几何旋转角度复核：将 $\\triangle ABE$ 绕点 $B$ 顺时针旋转 $\\angle 1=63^\\circ$ 重合到 $\\triangle CBD$，对应边 $AE$ 与 $CD$ 所成夹角必等于旋转角 $63^\\circ$ ✓！",
-            "pitfalls": ["误把 $\\angle 3$ 算成 $180^\\circ-63^\\circ=117^\\circ$（看图可知 $\\angle 3$ 为锐角，与 $\\angle 1$ 相等）。"],
-            "summary": "手拉手旋转全等的黄金规律：两条“拉手线” $AE$ 与 $CD$ 的锐夹角恒等于旋转角 $\\angle 1$！"
+            "idea": "把 $\\angle1$ 放在 $\\triangle ABF$ 里，把 $\\angle3$ 放在 $\\triangle CEF$ 里，证明另外两组角相等，就能得到 $\\angle3=\\angle1$。",
+            "steps": [
+              {
+                "title": "由全等得到一组角相等",
+                "work": [
+                  "$\\because\\triangle ABE\\cong\\triangle CBD$（第 (1) 问已证）",
+                  "$\\therefore\\angle A=\\angle C$（全等三角形的对应角相等）"
+                ],
+                "why": "在全等的写法里，$A$ 对应 $C$，$B$ 对应 $B$，$E$ 对应 $D$。"
+              },
+              {
+                "title": "证明 $\\angle3=\\angle1$",
+                "work": [
+                  "$\\angle AFB=\\angle CFE$（对顶角相等）",
+                  "在 $\\triangle ABF$ 中，$\\angle1=180^\\circ-\\angle A-\\angle AFB$（三角形内角和定理）",
+                  "在 $\\triangle CEF$ 中，$\\angle3=180^\\circ-\\angle C-\\angle CFE$（三角形内角和定理）",
+                  "$\\therefore\\angle3=\\angle1$"
+                ],
+                "why": "$\\angle1$ 和 $\\angle3$ 分别在 $\\triangle ABF$ 和 $\\triangle CEF$ 里，这两个三角形在点 $F$ 处正好有一组对顶角。"
+              },
+              {
+                "title": "写出度数",
+                "work": [
+                  "$\\because\\angle1=63^\\circ$，$\\therefore\\angle3=63^\\circ$"
+                ]
+              }
+            ],
+            "pitfalls": [
+              "把 $\\angle3$ 看成点 $F$ 处的 $\\angle CFE$。$\\angle3$ 是点 $E$ 处 $CE$ 与 $FE$ 的夹角。",
+              "写成 $180^\\circ-63^\\circ=117^\\circ$。$\\angle3$ 与 $\\angle1$ 相等，不是互补。"
+            ],
+            "summary": "两个三角形有一组对顶角，再有一组角相等，第三组角也相等。要把一个角“搬”到别处时常这样做。",
+            "keys": [
+              {
+                "q": "∠1 = 63°",
+                "m": "只要证明 $\\angle3=\\angle1$，就得到答案。",
+                "at": [
+                  [
+                    3,
+                    "$\\because\\angle1=63^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "q": "$\\triangle ABE\\cong\\triangle CBD$",
+                "m": "全等三角形的对应角相等，得到 $\\angle A=\\angle C$。",
+                "at": [
+                  [
+                    1,
+                    "$\\because\\triangle ABE\\cong\\triangle CBD$"
+                  ]
+                ],
+                "src": "第 (1) 问已经证明"
+              },
+              {
+                "q": "BC 与 AE 交于点 F",
+                "m": "两条线相交，点 $F$ 处有一组对顶角。",
+                "at": [
+                  [
+                    2,
+                    "$\\angle AFB=\\angle CFE$（对顶角相等）"
+                  ]
+                ],
+                "src": "第 20 题的大题干"
+              },
+              {
+                "goal": true,
+                "q": "求 ∠3 的度数",
+                "m": "看图，$\\angle3$ 是 $\\triangle CEF$ 中点 $E$ 处的角，就是 $\\angle CEF$。"
+              }
+            ],
+            "crux": 2,
+            "end": [
+              3,
+              "$\\therefore\\angle3=63^\\circ$"
+            ]
           }
         },
         {
@@ -1203,24 +2626,76 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$(8a^2+3ab-b^2)$ 平方米",
             "knowledge": [
-              { "name": "整式乘法求图形面积", "content": "规则挖空图形面积等于外轮廓总面积减去内部挖空部分的面积之和。" }
-            ],
-            "idea": "读图确认大长方形长 $(5a+b)$、宽 $(2a+b)$，两块正方形边长均为 $(a+b)$，列减法式展开化简即可。",
-            "steps": [
               {
-                "title": "列面积表达式并化简",
-                "work": [
-                  "$S=(5a+b)(2a+b)-2(a+b)^2$",
-                  "$=(10a^2+5ab+2ab+b^2)-2(a^2+2ab+b^2)$",
-                  "$=10a^2+7ab+b^2-2a^2-4ab-2b^2$",
-                  "$=8a^2+3ab-b^2$（平方米）"
-                ],
-                "why": "注意 $-2$ 要分配乘到括号内的每一项：$a^2,2ab,b^2$。"
+                "name": "用减法求阴影面积",
+                "content": "阴影部分不是规则图形时，用整个图形的面积减去空白部分的面积。"
               }
             ],
-            "check": "代特值 $a=1,b=1$ 验算：原式 $=6\\times 3-2\\times 2^2=18-8=10$；化简式 $=8+3-1=10$ ✓！",
-            "pitfalls": ["忘乘 $2$（只减了一块正方形），或把 $-2(a+b)^2$ 错展开成 $-2a^2-2ab-2b^2$。"],
-            "summary": "多项式面积应用题写完化简式，立刻代 $a=1,b=1$ 核验原式与化简式，100% 零计算失误！"
+            "idea": "整块地的面积减去两块正方形的面积，列出式子后展开、合并。",
+            "steps": [
+              {
+                "title": "列式",
+                "work": [
+                  "整块地的面积是 $(5a+b)(2a+b)$",
+                  "两块正方形的面积和是 $2(a+b)^2$",
+                  "绿化面积 $=(5a+b)(2a+b)-2(a+b)^2$"
+                ]
+              },
+              {
+                "title": "展开",
+                "work": [
+                  "$=(10a^2+5ab+2ab+b^2)-2(a^2+2ab+b^2)$（多项式乘多项式；完全平方公式）",
+                  "$=10a^2+7ab+b^2-2a^2-4ab-2b^2$（$-2$ 要乘括号里的每一项）"
+                ],
+                "why": "先展开 $(a+b)^2$ 并保留括号，再乘 $-2$，不容易漏项。"
+              },
+              {
+                "title": "合并同类项",
+                "work": [
+                  "$=8a^2+3ab-b^2$",
+                  "$\\therefore$ 绿化区域的面积是 $(8a^2+3ab-b^2)$ 平方米"
+                ]
+              }
+            ],
+            "check": "取 $a=1$，$b=1$：展开前是 $6\\times3-2\\times2^2=18-8=10$；化简后是 $8+3-1=10$，相等。",
+            "pitfalls": [
+              "只减去一块正方形，漏了“两块”。",
+              "把 $-2(a^2+2ab+b^2)$ 写成 $-2a^2+2ab+b^2$，后两项没有乘 $-2$。"
+            ],
+            "summary": "用字母表示阴影面积：整体减空白，先列式，再展开合并；结果是多项式时，写单位要加括号。",
+            "keys": [
+              {
+                "q": "长为 (5a + b) 米，宽为 (2a + b) 米",
+                "m": "长乘宽，得到整块地的面积。",
+                "at": [
+                  [
+                    1,
+                    "整块地的面积是 $(5a+b)(2a+b)$"
+                  ]
+                ]
+              },
+              {
+                "q": "正方形的边长都是 $(a+b)$ 米",
+                "m": "边长的平方是一块正方形的面积，一共有两块。",
+                "at": [
+                  [
+                    1,
+                    "两块正方形的面积和是 $2(a+b)^2$"
+                  ]
+                ],
+                "src": "题图"
+              },
+              {
+                "goal": true,
+                "q": "求绿化区域的面积",
+                "m": "绿化的是阴影部分，等于整块地减去两块正方形。"
+              }
+            ],
+            "crux": 1,
+            "end": [
+              3,
+              "$=8a^2+3ab-b^2$"
+            ]
           }
         },
         {
@@ -1240,22 +2715,57 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$86$ 平方米",
             "knowledge": [
-              { "name": "代数式求值与独立验算", "content": "代入化简式求值后，可再把 $a,b$ 代回原始长宽高计算一遍，交叉核对两问结果是否完全一致。" }
+              {
+                "name": "代数式求值",
+                "content": "用数代替式子里的字母再计算。省略的乘号要补出来，先算乘方，再算乘法，最后算加减。"
+              }
             ],
-            "idea": "将 $a=3,b=2$ 代入 $8a^2+3ab-b^2$ 计算即可。",
+            "idea": "把 $a$、$b$ 的值代入第 (1) 问的结果。",
             "steps": [
               {
                 "title": "代入计算",
                 "work": [
-                  "当 $a=3,b=2$ 时：",
-                  "$S=8\\times 3^2+3\\times 3\\times 2-2^2=72+18-4=86$（平方米）"
+                  "当 $a=3$，$b=2$ 时",
+                  "$8a^2+3ab-b^2=8\\times3^2+3\\times3\\times2-2^2$",
+                  "$=72+18-4$",
+                  "$=86$",
+                  "$\\therefore$ 绿化区域的面积是 $86$ 平方米"
                 ],
-                "why": "先算乘方，再算乘法，最后加减。"
+                "why": "$8\\times3^2$ 先算 $3^2=9$，再乘 $8$，得 $72$。"
               }
             ],
-            "check": "原始图形尺寸复核：大长方形长 $5\\times 3+2=17$，宽 $2\\times 3+2=8$，面积 $17\\times 8=136$；两正方形边长 $3+2=5$，面积和 $2\\times 25=50$；绿化面积 $136-50=86$ 平方米 ✓！",
-            "pitfalls": ["误把 $8\\times 3^2$ 算成 $(8\\times 3)^2=576$。"],
-            "summary": "用第 (2) 问的数值同时代回原图与化简式，能同时锁死两问 10 分满分！"
+            "check": "直接用长和宽算：长 $5\\times3+2=17$，宽 $2\\times3+2=8$，正方形边长 $3+2=5$，绿化面积 $17\\times8-2\\times5^2=136-50=86$，一样。",
+            "pitfalls": [
+              "把 $8\\times3^2$ 算成 $(8\\times3)^2=576$。平方只管 $3$，不管 $8$。"
+            ],
+            "summary": "求值题代入化简后的式子算，再用原来的长和宽算一遍，两个结果一样，两问就都对了。",
+            "keys": [
+              {
+                "q": "a = 3，b = 2",
+                "m": "代入第 (1) 问化简后的式子，比代入原来的式子简单。",
+                "at": [
+                  [
+                    1,
+                    "当 $a=3$，$b=2$ 时"
+                  ]
+                ]
+              },
+              {
+                "q": "绿化面积是 $(8a^2+3ab-b^2)$ 平方米",
+                "m": "这就是要代入的式子。",
+                "at": [
+                  [
+                    1,
+                    "$8a^2+3ab-b^2=8\\times3^2+3\\times3\\times2-2^2$"
+                  ]
+                ],
+                "src": "第 (1) 问的结论"
+              }
+            ],
+            "end": [
+              1,
+              "$=86$"
+            ]
           }
         },
         {
@@ -1276,19 +2786,47 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$30$",
             "knowledge": [
-              { "name": "全等测距转化思想", "content": "将不可直接测量的河宽 $AB$ 通过构造全等三角形转化为陆地可测线段 $DE$。" }
-            ],
-            "idea": "由步骤④仅测量了 $DE=30$ 米，结合第（2）问全等关系可知 $AB=DE=30$ 米。",
-            "steps": [
               {
-                "title": "得出猜想值",
-                "work": ["猜想 $A,B$ 两点间的距离是 $30$ 米（即 $AB=DE=30$ 米）。"],
-                "why": "具体严密证明见第（2）问。"
+                "name": "用全等测量距离",
+                "content": "两点之间不能直接量时，构造全等三角形，把要求的线段换成能量出来的线段。"
               }
             ],
-            "check": "核对第（2）问证明结果 $AB=DE=30$ 米 ✓。",
-            "pitfalls": ["误把 $30$ 乘 $2$ 或除以 $2$。"],
-            "summary": "先通过几何推理心算确定 $AB=DE$，再自信填出 $30$。"
+            "idea": "$AB$ 隔着河量不了。看方案里最后量的是哪条线段，猜它和 $AB$ 相等。",
+            "steps": [
+              {
+                "title": "作出猜想",
+                "work": [
+                  "步骤④ 测得 $DE=30$ 米",
+                  "猜想 $AB=DE=30$ 米"
+                ],
+                "why": "$CD=BC$ 说明 $C$ 旁边的两段相等；如果 $AC$ 与 $EC$ 也相等，剩下的 $AB$ 与 $DE$ 就相等。"
+              }
+            ],
+            "pitfalls": [
+              "猜成 $AB=BC$ 或 $AB=CD$。这两条线段的长度题目都没有给，得不出数。"
+            ],
+            "summary": "测量方案题：最后量了哪条线段，通常就是要用它来代替量不到的那条线段。",
+            "keys": [
+              {
+                "q": "测得 DE 的长度为 30 米",
+                "m": "步骤里只量出了这一条线段的长，$AB$ 应该就和它相等。",
+                "at": [
+                  [
+                    1,
+                    "步骤④ 测得 $DE=30$ 米"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "猜想 A，B 两点间距离",
+                "m": "先猜哪条能量的线段和 $AB$ 相等，理由放到第 (2) 问再写。"
+              }
+            ],
+            "end": [
+              1,
+              "猜想 $AB=DE=30$ 米"
+            ]
           }
         },
         {
@@ -1306,43 +2844,136 @@ window.JINAN_PAPERS.push({
             "vocab": ["三角形内角和", "AAS判定定理", "公共角", "等量减等量"]
           },
           "solution": {
-            "answer": "猜想正确，证明见步骤（$\\triangle ACD\\cong\\triangle ECB\\ (\\text{AAS})\\Rightarrow AC=EC\\Rightarrow AB=DE=30$ 米）",
+            "answer": "猜想正确：由 $\\triangle ACD\\cong\\triangle ECB$（AAS）得 $AC=EC$，所以 $AB=DE=30$ 米",
             "knowledge": [
-              { "name": "角角边判定定理（AAS）", "content": "两角及其中一角的对边分别相等的两个三角形全等。" }
-            ],
-            "idea": "先在 $\\triangle ACD$ 中用内角和算出 $\\angle A=15^\\circ=\\angle BEC$；再抓住公共角 $\\angle C$ 与已知边 $CD=CB$，用 AAS 证 $\\triangle ACD\\cong\\triangle ECB$ 得 $AC=EC$；最后同时减去 $BC=DC$ 即得 $AB=DE=30$ 米。",
-            "steps": [
               {
-                "title": "在 △ACD 中求 ∠A，与 ∠BEC 建立等量关系",
-                "work": [
-                  "$\\because A,B,C$ 共线，$C,D,E$ 共线，$\\therefore \\angle ACD=\\angle ECB=100^\\circ$",
-                  "在 $\\triangle ACD$ 中，$\\angle A=180^\\circ-100^\\circ-65^\\circ=15^\\circ$",
-                  "又 $\\angle BEC=15^\\circ$，$\\therefore \\angle A=\\angle BEC$"
-                ],
-                "why": "算出 $\\angle A=15^\\circ$ 是打通全等的钥匙。"
-              },
-              {
-                "title": "用 AAS 证 △ACD ≌ △ECB",
-                "work": [
-                  "在 $\\triangle ACD$ 和 $\\triangle ECB$ 中：$\\begin{cases}\\angle A=\\angle BEC\\\\ \\angle ACD=\\angle ECB\\\\ CD=CB\\end{cases}$",
-                  "$\\therefore \\triangle ACD\\cong\\triangle ECB\\ (\\text{AAS})$",
-                  "$\\therefore AC=EC$"
-                ],
-                "why": "$CD$ 与 $CB$ 分别是 $\\angle A$ 与 $\\angle BEC$ 的对边，属 AAS 判定。"
-              },
-              {
-                "title": "线段相减得出 AB = DE = 30 米",
-                "work": [
-                  "$\\because AC=EC$ 且 $BC=DC$",
-                  "$\\therefore AC-BC=EC-DC$，即 $AB=DE=30$ 米",
-                  "$\\therefore$ （1）中猜想正确"
-                ],
-                "why": "点 $B$ 在线段 $AC$ 上、点 $D$ 在线段 $EC$ 上，等量减等量差相等。"
+                "name": "角角边（AAS）",
+                "content": "两角和其中一角的对边分别相等的两个三角形全等。"
               }
             ],
-            "check": "由正弦定理独立验证：在 $\\triangle ACD$ 中 $\\dfrac{AC}{\\sin 65^\\circ}=\\dfrac{CD}{\\sin 15^\\circ}$；在 $\\triangle ECB$ 中 $\\angle EBC=65^\\circ$，$\\dfrac{EC}{\\sin 65^\\circ}=\\dfrac{BC}{\\sin 15^\\circ}$；由 $CD=BC$ 立得 $AC=EC\\Rightarrow AB=DE=30$ 米 ✓！",
-            "pitfalls": ["把判定依据错写成 ASA（$CD$ 不是 $\\angle A$ 与 $\\angle C$ 的夹边）；或忘记最后一步写明 $AC-BC=EC-DC$。"],
-            "summary": "遇到“测河宽 + 给出三个具体角度”，先用 $180^\\circ$ 算出隐藏角，必与另一个角相等触发 AAS 全等！"
+            "idea": "$AB$ 和 $DE$ 不在一对现成的全等三角形里。先证 $\\triangle ACD\\cong\\triangle ECB$，得 $AC=EC$，再从两边减去相等的 $BC$、$DC$。",
+            "steps": [
+              {
+                "title": "求 $\\angle A$，得到一组相等的角",
+                "work": [
+                  "$\\because$ 点 $B$ 在 $AC$ 上，点 $D$ 在 $CE$ 上，$\\therefore\\angle ACD$、$\\angle ECB$ 和 $\\angle DCB$ 是同一个角，都等于 $100^\\circ$",
+                  "在 $\\triangle ACD$ 中，$\\angle A=180^\\circ-100^\\circ-65^\\circ=15^\\circ$（三角形内角和定理）",
+                  "$\\because\\angle BEC=15^\\circ$（步骤③），$\\therefore\\angle A=\\angle BEC$"
+                ],
+                "why": "题目给了三个角的度数，先把能算的 $\\angle A$ 算出来，再看它和哪个角相等。"
+              },
+              {
+                "title": "证明 $\\triangle ACD\\cong\\triangle ECB$",
+                "work": [
+                  "在 $\\triangle ACD$ 和 $\\triangle ECB$ 中：",
+                  "$\\angle A=\\angle BEC$（第 1 步已证）",
+                  "$\\angle ACD=\\angle ECB$（公共角）",
+                  "$CD=CB$（步骤①）",
+                  "$\\therefore\\triangle ACD\\cong\\triangle ECB$（AAS）",
+                  "$\\therefore AC=EC$（全等三角形的对应边相等）"
+                ],
+                "why": "两个三角形重叠在一起（图中红色和蓝色），$\\angle C$ 是公共角。$CD$ 对着 $\\angle A$，$CB$ 对着 $\\angle BEC$，所以是 AAS。"
+              },
+              {
+                "title": "从两边减去相等的线段",
+                "work": [
+                  "$\\because AC=EC$，$BC=DC$",
+                  "$\\therefore AC-BC=EC-DC$",
+                  "$\\therefore AB=DE$",
+                  "$\\because DE=30$ 米（步骤④），$\\therefore AB=30$ 米",
+                  "$\\therefore$ (1) 中的猜想正确"
+                ],
+                "why": "$AB$ 是 $AC$ 去掉 $BC$ 剩下的一段，$DE$ 是 $EC$ 去掉 $DC$ 剩下的一段。"
+              }
+            ],
+            "pitfalls": [
+              "证出 $AC=EC$ 就写结论。要求的是 $AB$，还要写出 $AC-BC=EC-DC$ 这一步。",
+              "依据写成 ASA。$CD$ 是 $\\angle A$ 的对边，不在 $\\angle A$ 和 $\\angle ACD$ 中间，用这两个角时依据是 AAS。"
+            ],
+            "summary": "要证的两条线段不在全等三角形里时，看它们是不是两条相等的长线段各去掉一段相等的线段。",
+            "keys": [
+              {
+                "q": "点 A，B，C 在一条直线上，且 CD = BC",
+                "m": "$CD$、$CB$ 是一组对应边；最后还要从 $AC$、$EC$ 里减去它们。",
+                "at": [
+                  [
+                    2,
+                    "$CD=CB$（步骤①）"
+                  ],
+                  [
+                    3,
+                    "$BC=DC$"
+                  ]
+                ],
+                "src": "测量步骤①"
+              },
+              {
+                "q": "∠DCB = 100°，∠ADC = 65°",
+                "m": "$\\triangle ACD$ 的两个角都知道了，可以求 $\\angle A$。",
+                "at": [
+                  [
+                    1,
+                    "$\\angle A=180^\\circ-100^\\circ-65^\\circ=15^\\circ$"
+                  ]
+                ],
+                "src": "测量步骤②"
+              },
+              {
+                "q": "在 CD 的延长线上取点 E，使得 ∠BEC = 15°",
+                "m": "$\\angle E$ 正好和算出来的 $\\angle A$ 相等。",
+                "at": [
+                  [
+                    1,
+                    "$\\because\\angle BEC=15^\\circ$"
+                  ]
+                ],
+                "src": "测量步骤③"
+              },
+              {
+                "q": "DE 的长度为 30 米",
+                "m": "证出 $AB=DE$ 以后，用它得到 $AB$ 的长。",
+                "at": [
+                  [
+                    3,
+                    "$\\because DE=30$ 米"
+                  ]
+                ],
+                "src": "测量步骤④"
+              },
+              {
+                "goal": true,
+                "q": "验证（1）中猜想是否正确",
+                "m": "要证明 $AB=DE$。"
+              }
+            ],
+            "crux": 2,
+            "end": [
+              3,
+              "$\\therefore AB=30$ 米"
+            ],
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 390 325\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"68.3,53.6 110,290 178.5,290\" fill=\"#e11d48\" fill-opacity=\"0.15\" stroke=\"none\"/><polygon points=\"350,290 110,290 98.1,222.5\" fill=\"#2563eb\" fill-opacity=\"0.15\" stroke=\"none\"/><line x1=\"68.3\" y1=\"53.6\" x2=\"98.1\" y2=\"222.5\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"178.5\" y1=\"290\" x2=\"350\" y2=\"290\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"68.3\" y1=\"53.6\" x2=\"178.5\" y2=\"290\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><line x1=\"350\" y1=\"290\" x2=\"98.1\" y2=\"222.5\" stroke=\"#2563eb\" stroke-width=\"1.8\"/><line x1=\"98.1\" y1=\"222.5\" x2=\"110\" y2=\"290\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"110\" y1=\"290\" x2=\"178.5\" y2=\"290\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><path d=\"M75.3 93A40 40 0 0 0 85.2 89.9\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><path d=\"M311.4 279.6A40 40 0 0 0 310 290\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><path d=\"M126 290A16 16 0 0 0 107.2 274.2\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"64.3\" y=\"45.6\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">A</text><text x=\"84.1\" y=\"226.5\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">B</text><text x=\"102\" y=\"307\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">C</text><text x=\"178.5\" y=\"308\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">D</text><text x=\"363\" y=\"302\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">E</text></svg>",
+                "caption": "把两个重叠的三角形分开看：红色 $\\triangle ACD$ 和蓝色 $\\triangle ECB$，$\\angle C$ 是它们共有的角。",
+                "legend": [
+                  {
+                    "color": "#e11d48",
+                    "style": "fill",
+                    "label": "$\\triangle ACD$"
+                  },
+                  {
+                    "color": "#2563eb",
+                    "style": "fill",
+                    "label": "$\\triangle ECB$"
+                  },
+                  {
+                    "color": "#16a34a",
+                    "style": "mark",
+                    "label": "$\\angle A=\\angle BEC=15^\\circ$"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -1364,33 +2995,135 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$AC=DB$，$\\angle ADB=60^\\circ$",
             "knowledge": [
-              { "name": "等腰共顶角“手拉手”全等", "content": "两个等腰三角形共顶点 $O$ 且顶角相等（$\\angle AOB=\\angle COD=\\alpha$），两腰分别相等，则必有 $\\triangle AOC\\cong\\triangle BOD\\ (\\text{SAS})$。" }
-            ],
-            "idea": "完全复刻题干【问题解决】中图②的思路：先同减公共角 $\\angle BOC$ 证 $\\triangle AOC\\cong\\triangle BOD$（SAS）得 $AC=DB$ 与 $\\angle OAC=\\angle OBD$，再借助线段 $AD$ 与 $OB$ 的交点对顶角（或等边底角相减）立得 $\\angle ADB=60^\\circ$。",
-            "steps": [
               {
-                "title": "证 △AOC ≌ △BOD 得 AC = DB",
-                "work": [
-                  "$\\because \\angle AOB=\\angle COD=60^\\circ$",
-                  "$\\therefore \\angle AOB-\\angle BOC=\\angle COD-\\angle BOC$，即 $\\angle AOC=\\angle BOD$",
-                  "在 $\\triangle AOC$ 和 $\\triangle BOD$ 中：$\\begin{cases}OA=OB\\\\ \\angle AOC=\\angle BOD\\\\ OC=OD\\end{cases}$",
-                  "$\\therefore \\triangle AOC\\cong\\triangle BOD\\ (\\text{SAS})\\Rightarrow AC=DB$，$\\angle OAC=\\angle OBD$"
-                ],
-                "why": "同减公共角 $\\angle BOC$ 构成 SAS 判定。"
+                "name": "边角边（SAS）",
+                "content": "两边和它们的夹角分别相等的两个三角形全等。全等以后，对应边相等，对应角也相等。"
               },
               {
-                "title": "求 ∠ADB 的度数",
-                "work": [
-                  "设 $AD$ 与 $OB$ 交于点 $P$",
-                  "在 $\\triangle OAP$ 与 $\\triangle DBP$ 中，$\\angle OAP=\\angle DBP$，$\\angle OPA=\\angle DPB$（对顶角相等）",
-                  "$\\therefore \\angle ADB=\\angle BDP=\\angle AOP=\\angle AOB=60^\\circ$"
-                ],
-                "why": "亦可利用 $\\triangle OCD$ 为等边三角形：$\\angle ODB=\\angle OCA=180^\\circ-60^\\circ=120^\\circ\\Rightarrow \\angle ADB=120^\\circ-60^\\circ=60^\\circ$。"
+                "name": "两组角相等，第三组角也相等",
+                "content": "两个三角形有两组角分别相等，由内角和 $180^\\circ$，第三组角也相等。"
               }
             ],
-            "check": "两种完全独立的导角法（8字对顶角法 vs 邻补角减底角法）均精准得出 $\\angle ADB=60^\\circ$ ✓！",
-            "pitfalls": ["没有写出证明过程直接猜答案；或误把 $\\angle ADB$ 错算成 $120^\\circ$（看图③知 $\\angle ADB$ 为锐角）。"],
-            "summary": "类比探究题一定要“读懂范例【问题解决】的每一步”，照猫画虎套用原方法就能稳拿满分！"
+            "idea": "照着题目里图② 的做法：先证 $\\triangle AOC\\cong\\triangle BOD$ 得到 $AC=DB$，再用全等的对应角和一组对顶角求 $\\angle ADB$。",
+            "steps": [
+              {
+                "title": "证明 $\\angle AOC=\\angle BOD$",
+                "work": [
+                  "$\\because\\angle AOB=\\angle COD=60^\\circ$（已知）",
+                  "$\\therefore\\angle AOB-\\angle BOC=\\angle COD-\\angle BOC$（等式两边减同一个角）",
+                  "$\\therefore\\angle AOC=\\angle BOD$"
+                ],
+                "why": "图③ 中点 $C$ 在 $\\angle AOB$ 的里面，从 $\\angle AOB$ 去掉 $\\angle BOC$，剩下 $\\angle AOC$；从 $\\angle COD$ 去掉 $\\angle BOC$，剩下 $\\angle BOD$。"
+              },
+              {
+                "title": "证明全等，得到 $AC=DB$",
+                "work": [
+                  "在 $\\triangle AOC$ 和 $\\triangle BOD$ 中：",
+                  "$OA=OB$（已知）",
+                  "$\\angle AOC=\\angle BOD$（第 1 步已证）",
+                  "$OC=OD$（已知）",
+                  "$\\therefore\\triangle AOC\\cong\\triangle BOD$（SAS）",
+                  "$\\therefore AC=DB$，$\\angle OAC=\\angle OBD$（全等三角形的对应边、对应角相等）"
+                ]
+              },
+              {
+                "title": "求 $\\angle ADB$",
+                "work": [
+                  "设 $AD$ 与 $OB$ 交于点 $P$（图中绿点）",
+                  "$\\because$ 点 $A$、$C$、$D$ 在同一直线上，$\\therefore\\angle OAP$ 就是 $\\angle OAC$，$\\therefore\\angle OAP=\\angle DBP$",
+                  "$\\angle OPA=\\angle DPB$（对顶角相等）",
+                  "在 $\\triangle OAP$ 中，$\\angle AOP=180^\\circ-\\angle OAP-\\angle OPA$；在 $\\triangle DBP$ 中，$\\angle BDP=180^\\circ-\\angle DBP-\\angle DPB$（三角形内角和定理）",
+                  "$\\therefore\\angle BDP=\\angle AOP$",
+                  "$\\therefore\\angle ADB=\\angle AOB=60^\\circ$"
+                ],
+                "why": "$\\angle ADB$ 就是 $\\triangle DBP$ 中的 $\\angle BDP$，$\\angle AOB$ 就是 $\\triangle OAP$ 中的 $\\angle AOP$。两个三角形已有两组角相等，所以这两个角也相等。"
+              }
+            ],
+            "check": "换一种办法求 $\\angle ADB$：$OC=OD$，$\\angle COD=60^\\circ$，所以 $\\angle OCD=\\angle ODC=60^\\circ$。$\\angle OCA=180^\\circ-60^\\circ=120^\\circ$，由全等得 $\\angle ODB=\\angle OCA=120^\\circ$，$\\angle ADB=120^\\circ-60^\\circ=60^\\circ$，结果一样。",
+            "pitfalls": [
+              "把 $\\angle ODB=120^\\circ$ 当成 $\\angle ADB$。$\\angle ODB$ 还多包含了 $\\angle ODC$。",
+              "只写 $AC=DB$，没有写证明过程。题目要求“判断说明”，要写理由。"
+            ],
+            "summary": "两个等腰三角形顶点重合、顶角相等：先证两个顶角之间的小角相等，再用 SAS 证全等，对应边和对应角就都有了。",
+            "keys": [
+              {
+                "q": "OA = OB，OC = OD",
+                "m": "两组相等的边，分别在 $\\triangle AOC$ 和 $\\triangle BOD$ 里。",
+                "at": [
+                  [
+                    2,
+                    "$OA=OB$（已知）"
+                  ],
+                  [
+                    2,
+                    "$OC=OD$（已知）"
+                  ]
+                ]
+              },
+              {
+                "q": "∠AOB = ∠COD = α",
+                "m": "两个相等的角都包含 $\\angle BOC$，同时减去它。",
+                "at": [
+                  [
+                    1,
+                    "$\\because\\angle AOB=\\angle COD=60^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "q": "若 ∠α = 60°",
+                "m": "最后求出 $\\angle ADB=\\angle AOB$，代入 $60^\\circ$。",
+                "at": [
+                  [
+                    3,
+                    "$\\therefore\\angle ADB=\\angle AOB=60^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "q": "点 A、C、D 在同一直线上",
+                "m": "$\\angle OAC$ 与 $\\angle OAD$ 是同一个角，可以放到 $\\triangle OAP$ 里用。",
+                "at": [
+                  [
+                    3,
+                    "$\\because$ 点 $A$、$C$、$D$ 在同一直线上"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "判断说明 AC 和 DB 数量关系，并求 ∠ADB 的度数",
+                "m": "证明 $AC$、$DB$ 所在的两个三角形全等，两个问题都用得上。"
+              }
+            ],
+            "crux": 1,
+            "end": [
+              3,
+              "$\\therefore\\angle ADB=\\angle AOB=60^\\circ$"
+            ],
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 340 285\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"45,256.5 170,40 183.7,152\" fill=\"#e11d48\" fill-opacity=\"0.15\" stroke=\"none\"/><polygon points=\"295,256.5 170,40 273.8,84.1\" fill=\"#2563eb\" fill-opacity=\"0.15\" stroke=\"none\"/><line x1=\"170\" y1=\"40\" x2=\"45\" y2=\"256.5\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"170\" y1=\"40\" x2=\"295\" y2=\"256.5\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"45\" y1=\"256.5\" x2=\"295\" y2=\"256.5\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"45\" y1=\"256.5\" x2=\"273.8\" y2=\"84.1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"170\" y1=\"40\" x2=\"183.7\" y2=\"152\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"170\" y1=\"40\" x2=\"273.8\" y2=\"84.1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"295\" y1=\"256.5\" x2=\"273.8\" y2=\"84.1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><path d=\"M62 227.1A34 34 0 0 1 72.2 236\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><path d=\"M278 227.1A34 34 0 0 1 290.9 222.8\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><circle cx=\"219.2\" cy=\"125.2\" r=\"2.6\" fill=\"#16a34a\"/><text x=\"170\" y=\"32\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">O</text><text x=\"33\" y=\"266.5\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">A</text><text x=\"307\" y=\"266.5\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">B</text><text x=\"286.8\" y=\"84.1\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">D</text><text x=\"192.7\" y=\"170\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">C</text><text x=\"234.2\" y=\"131.2\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#16a34a\">P</text></svg>",
+                "caption": "对应图③，$\\alpha=60^\\circ$。先证红、蓝两个三角形全等，再看点 $P$ 处的对顶角。",
+                "legend": [
+                  {
+                    "color": "#e11d48",
+                    "style": "fill",
+                    "label": "$\\triangle AOC$"
+                  },
+                  {
+                    "color": "#2563eb",
+                    "style": "fill",
+                    "label": "$\\triangle BOD$"
+                  },
+                  {
+                    "color": "#16a34a",
+                    "style": "mark",
+                    "label": "$\\angle OAC=\\angle OBD$；$P$ 是 $AD$ 与 $OB$ 的交点"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -1410,23 +3143,116 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$AC=DB$，$\\angle ADB=30^\\circ$",
             "knowledge": [
-              { "name": "特殊化验证规律", "content": "从 $90^\\circ\\to 60^\\circ\\to 30^\\circ$ 连续三组特例均呈现 $AC=DB$ 且 $\\angle ADB=\\alpha$。" }
-            ],
-            "idea": "沿用第（1）问全等与导角推理直接写出结果并用底角公式复核。",
-            "steps": [
               {
-                "title": "直接类比写出结果并复核",
-                "work": [
-                  "由 $\\triangle AOC\\cong\\triangle BOD\\ (\\text{SAS})$ 得 $AC=DB$",
-                  "由等腰 $\\triangle OCD$ 底角 $\\angle OCD=\\angle ODC=\\dfrac{180^\\circ-30^\\circ}{2}=75^\\circ$",
-                  "$\\angle ODB=\\angle OCA=180^\\circ-75^\\circ=105^\\circ\\Rightarrow \\angle ADB=105^\\circ-75^\\circ=30^\\circ$"
-                ],
-                "why": "双重验证确保填空零失误。"
+                "name": "等量加等量，和相等",
+                "content": "两个相等的角同时加上同一个角，和仍然相等。公共部分在两个角的中间时用加，包含在两个角里面时用减。"
               }
             ],
-            "check": "8 字法同样直接给出 $\\angle ADB=\\angle AOB=30^\\circ$ ✓。",
-            "pitfalls": ["第二空漏写度数符号“$^\\circ$”。"],
-            "summary": "图② $90^\\circ$、图③ $60^\\circ$、图④ $30^\\circ$，三组特殊值精准指向第（3）问一般结论！"
+            "idea": "方法和第 (1) 问相同，只有第一步要看清图：这里是同时加上 $\\angle BOC$。",
+            "steps": [
+              {
+                "title": "证明 $\\angle AOC=\\angle BOD$",
+                "work": [
+                  "图④ 中 $OB$ 在 $\\angle AOC$ 的里面，$\\therefore\\angle AOC=\\angle AOB+\\angle BOC$",
+                  "$OC$ 在 $\\angle BOD$ 的里面，$\\therefore\\angle BOD=\\angle COD+\\angle BOC$",
+                  "$\\because\\angle AOB=\\angle COD=30^\\circ$，$\\therefore\\angle AOC=\\angle BOD$"
+                ],
+                "why": "图③ 的点 $C$ 在 $OB$ 左边，图④ 的点 $C$ 在 $OB$ 右边，所以减法变成了加法。"
+              },
+              {
+                "title": "证明全等",
+                "work": [
+                  "$\\because OA=OB$，$\\angle AOC=\\angle BOD$，$OC=OD$",
+                  "$\\therefore\\triangle AOC\\cong\\triangle BOD$（SAS）",
+                  "$\\therefore AC=DB$，$\\angle OAC=\\angle OBD$（全等三角形的对应边、对应角相等）"
+                ]
+              },
+              {
+                "title": "求 $\\angle ADB$",
+                "work": [
+                  "设 $AD$ 与 $OB$ 交于点 $P$（图中绿点）",
+                  "在 $\\triangle OAP$ 和 $\\triangle DBP$ 中，$\\angle OAP=\\angle DBP$（第 2 步已证），$\\angle OPA=\\angle DPB$（对顶角相等）",
+                  "$\\therefore\\angle BDP=\\angle AOP$（三角形内角和定理，两组角相等，第三组角也相等）",
+                  "$\\therefore\\angle ADB=\\angle AOB=30^\\circ$"
+                ]
+              }
+            ],
+            "check": "换一种办法求 $\\angle ADB$：$OC=OD$，$\\angle OCD=\\angle ODC=(180^\\circ-30^\\circ)\\div2=75^\\circ$，$\\angle ODB=\\angle OCA=180^\\circ-75^\\circ=105^\\circ$，$\\angle ADB=105^\\circ-75^\\circ=30^\\circ$，结果一样。",
+            "pitfalls": [
+              "照抄第 (1) 问的减法。图④ 中 $\\angle AOB$ 不包含 $\\angle BOC$，$\\angle AOB-\\angle BOC$ 不是 $\\angle AOC$。",
+              "第二个空漏写度的符号，写成 $30$。"
+            ],
+            "summary": "图形的位置变了，方法不变，但每一步都要对着新图看：公共的角是要加还是要减。",
+            "keys": [
+              {
+                "q": "在图④中",
+                "m": "图④ 里点 $C$ 在 $OB$ 的右边，和图③ 不同，要用加法。",
+                "at": [
+                  [
+                    1,
+                    "图④ 中 $OB$ 在 $\\angle AOC$ 的里面"
+                  ]
+                ]
+              },
+              {
+                "q": "∠α = 30°",
+                "m": "$\\angle AOB$ 和 $\\angle COD$ 都是 $30^\\circ$。",
+                "at": [
+                  [
+                    1,
+                    "$\\because\\angle AOB=\\angle COD=30^\\circ$"
+                  ],
+                  [
+                    3,
+                    "$\\therefore\\angle ADB=\\angle AOB=30^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "q": "OA = OB，OC = OD",
+                "m": "还是用这两组相等的边证全等。",
+                "at": [
+                  [
+                    2,
+                    "$\\because OA=OB$，$\\angle AOC=\\angle BOD$，$OC=OD$"
+                  ]
+                ],
+                "src": "第 23 题的大题干"
+              },
+              {
+                "goal": true,
+                "q": "AC 和 DB 的数量关系",
+                "m": "和第 (1) 问一样，先证 $\\triangle AOC\\cong\\triangle BOD$。"
+              }
+            ],
+            "crux": 1,
+            "end": [
+              3,
+              "$\\therefore\\angle ADB=\\angle AOB=30^\\circ$"
+            ],
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 330 345\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"44.9,315.1 120,35 194.2,180.7\" fill=\"#e11d48\" fill-opacity=\"0.15\" stroke=\"none\"/><polygon points=\"195.1,315.1 120,35 257.1,124.1\" fill=\"#2563eb\" fill-opacity=\"0.15\" stroke=\"none\"/><line x1=\"120\" y1=\"35\" x2=\"44.9\" y2=\"315.1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"120\" y1=\"35\" x2=\"195.1\" y2=\"315.1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"44.9\" y1=\"315.1\" x2=\"195.1\" y2=\"315.1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"44.9\" y1=\"315.1\" x2=\"257.1\" y2=\"124.1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"120\" y1=\"35\" x2=\"194.2\" y2=\"180.7\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"120\" y1=\"35\" x2=\"257.1\" y2=\"124.1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"195.1\" y1=\"315.1\" x2=\"257.1\" y2=\"124.1\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><path d=\"M53.7 282.3A34 34 0 0 1 70.2 292.4\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><path d=\"M186.3 282.3A34 34 0 0 1 205.6 282.8\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><circle cx=\"165.9\" cy=\"206.2\" r=\"2.6\" fill=\"#16a34a\"/><text x=\"120\" y=\"27\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">O</text><text x=\"32.9\" y=\"325.1\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">A</text><text x=\"207.1\" y=\"325.1\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">B</text><text x=\"270.1\" y=\"124.1\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">D</text><text x=\"206.2\" y=\"194.7\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">C</text><text x=\"153.9\" y=\"202.2\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#16a34a\">P</text></svg>",
+                "caption": "对应图④，$\\alpha=30^\\circ$。点 $C$ 在 $OB$ 的右边，点 $P$ 在点 $A$ 和点 $C$ 之间。",
+                "legend": [
+                  {
+                    "color": "#e11d48",
+                    "style": "fill",
+                    "label": "$\\triangle AOC$"
+                  },
+                  {
+                    "color": "#2563eb",
+                    "style": "fill",
+                    "label": "$\\triangle BOD$"
+                  },
+                  {
+                    "color": "#16a34a",
+                    "style": "mark",
+                    "label": "$\\angle OAC=\\angle OBD$；$P$ 是 $AD$ 与 $OB$ 的交点"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -1446,32 +3272,111 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "数量关系：$AC=DB$；位置关系：$\\angle ADB=\\alpha$",
             "knowledge": [
-              { "name": "特殊化策略的完整闭环", "content": "通过 $\\alpha=90^\\circ,60^\\circ,30^\\circ$ 发现不变的解题结构（同减公共角证 SAS 全等 $+$ 对顶角导角），再将该结构原封不动迁移到一般角 $\\alpha$ 完成严格证明。" }
-            ],
-            "idea": "把第（1）问中的 $60^\\circ$ 替换为一般角 $\\alpha$，先证 $\\triangle AOC\\cong\\triangle BOD\\ (\\text{SAS})$ 得 $AC=DB$，再用 8 字对顶角法（或底角相减法）证出 $\\angle ADB=\\alpha$。",
-            "steps": [
               {
-                "title": "一般情形证 △AOC ≌ △BOD 得数量关系 AC = DB",
-                "work": [
-                  "$\\because \\angle AOB=\\angle COD=\\alpha$",
-                  "$\\therefore \\angle AOB-\\angle BOC=\\angle COD-\\angle BOC$，即 $\\angle AOC=\\angle BOD$",
-                  "又 $OA=OB$，$OC=OD$，$\\therefore \\triangle AOC\\cong\\triangle BOD\\ (\\text{SAS})$",
-                  "$\\therefore AC=DB$，$\\angle OAC=\\angle OBD$，$\\angle OCA=\\angle ODB$"
-                ],
-                "why": "证明过程完全不依赖 $\\alpha$ 的具体数值。"
-              },
-              {
-                "title": "一般情形求 ∠ADB（双法互证）",
-                "work": [
-                  "法一（8 字对顶角法）：设 $AD$ 交 $OB$ 于 $P$，在 $\\triangle OAP$ 与 $\\triangle DBP$ 中，$\\angle OAP=\\angle DBP$，$\\angle OPA=\\angle DPB$，$\\therefore \\angle ADB=\\angle BDP=\\angle AOB=\\alpha$",
-                  "法二（等腰底角法）：在等腰 $\\triangle OCD$ 中 $\\angle OCD=\\angle ODC=90^\\circ-\\dfrac{\\alpha}{2}$，由 $A,C,D$ 共线得 $\\angle ODB=\\angle OCA=180^\\circ-\\left(90^\\circ-\\dfrac{\\alpha}{2}\\right)=90^\\circ+\\dfrac{\\alpha}{2}$，故 $\\angle ADB=\\angle ODB-\\angle ODC=\\left(90^\\circ+\\dfrac{\\alpha}{2}\\right)-\\left(90^\\circ-\\dfrac{\\alpha}{2}\\right)=\\alpha$"
-                ],
-                "why": "两法并证逻辑无懈可击，且对任意 $0^\\circ<\\alpha<180^\\circ$ 均成立。"
+                "name": "从特殊到一般",
+                "content": "先在特殊的角度下找到方法，再检查方法里有没有用到具体的度数。没有用到，就可以把度数换成字母，得到一般的结论。"
               }
             ],
-            "check": "代回特例检验：$\\alpha=90^\\circ\\Rightarrow\\angle ADB=90^\\circ$；$\\alpha=60^\\circ\\Rightarrow\\angle ADB=60^\\circ$；$\\alpha=30^\\circ\\Rightarrow\\angle ADB=30^\\circ$，三例完全吻合 ✓！",
-            "pitfalls": ["只写结论不写证明，或把位置关系错写成 $AC\\perp DB$（仅当 $\\alpha=90^\\circ$ 时才垂直！）。"],
-            "summary": "手拉手全等终极口诀：“等腰共顶角，拉手必全等，拉手线夹角，恒等于顶角 $\\alpha$！”"
+            "idea": "前两问的证明没有依靠 $60^\\circ$、$30^\\circ$ 这些数，把度数换成 $\\alpha$ 再写一遍就行。用图① 来写。",
+            "steps": [
+              {
+                "title": "证明 $\\angle AOC=\\angle BOD$",
+                "work": [
+                  "$\\because\\angle AOB=\\angle COD=\\alpha$（已知）",
+                  "$\\therefore\\angle AOB-\\angle BOC=\\angle COD-\\angle BOC$（等式两边减同一个角）",
+                  "$\\therefore\\angle AOC=\\angle BOD$"
+                ],
+                "why": "图① 中点 $C$ 在 $\\angle AOB$ 的里面，所以用减法。如果像图④ 那样点 $C$ 在 $OB$ 的另一边，就改成同时加上 $\\angle BOC$，结论不变。"
+              },
+              {
+                "title": "证明全等，得到数量关系",
+                "work": [
+                  "$\\because OA=OB$，$\\angle AOC=\\angle BOD$，$OC=OD$",
+                  "$\\therefore\\triangle AOC\\cong\\triangle BOD$（SAS）",
+                  "$\\therefore AC=DB$，$\\angle OAC=\\angle OBD$（全等三角形的对应边、对应角相等）"
+                ]
+              },
+              {
+                "title": "求 $\\angle ADB$，得到位置关系",
+                "work": [
+                  "设 $AD$ 与 $OB$ 交于点 $P$（图中绿点）",
+                  "在 $\\triangle OAP$ 和 $\\triangle DBP$ 中，$\\angle OAP=\\angle DBP$（第 2 步已证），$\\angle OPA=\\angle DPB$（对顶角相等）",
+                  "$\\therefore\\angle BDP=\\angle AOP$（三角形内角和定理，两组角相等，第三组角也相等）",
+                  "$\\therefore\\angle ADB=\\angle AOB=\\alpha$"
+                ],
+                "why": "$\\angle BDP$ 就是 $\\angle ADB$，$\\angle AOP$ 就是 $\\angle AOB$。"
+              }
+            ],
+            "check": "取 $\\alpha=90^\\circ$，得 $\\angle ADB=90^\\circ$，就是 $AC\\perp DB$，和题目【问题解决】里的结论一样。",
+            "pitfalls": [
+              "把位置关系写成 $AC\\perp DB$。只有 $\\alpha=90^\\circ$ 时才垂直，一般情况下夹角是 $\\alpha$。"
+            ],
+            "summary": "先做特殊情形，再推广：把具体度数换成 $\\alpha$，检查每一步的依据还成不成立。",
+            "keys": [
+              {
+                "q": "OA = OB，OC = OD",
+                "m": "两组相等的边，用来证全等。",
+                "at": [
+                  [
+                    2,
+                    "$\\because OA=OB$"
+                  ],
+                  [
+                    2,
+                    "$OC=OD$"
+                  ]
+                ],
+                "src": "【问题提出】"
+              },
+              {
+                "q": "∠AOB = ∠COD = α",
+                "m": "把前面的 $60^\\circ$、$30^\\circ$ 换成 $\\alpha$，方法不变。",
+                "at": [
+                  [
+                    1,
+                    "$\\because\\angle AOB=\\angle COD=\\alpha$"
+                  ],
+                  [
+                    3,
+                    "$\\therefore\\angle ADB=\\angle AOB=\\alpha$"
+                  ]
+                ],
+                "src": "【问题提出】"
+              },
+              {
+                "goal": true,
+                "q": "怎样的数量关系和位置关系",
+                "m": "数量关系写 $AC$ 和 $DB$ 的长短；位置关系写它们的夹角 $\\angle ADB$。"
+              }
+            ],
+            "crux": 3,
+            "end": [
+              3,
+              "$\\therefore\\angle ADB=\\angle AOB=\\alpha$"
+            ],
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 330 335\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"48.1,302.8 130,35 166.6,242.4\" fill=\"#e11d48\" fill-opacity=\"0.15\" stroke=\"none\"/><polygon points=\"211.9,302.8 130,35 276.3,186.5\" fill=\"#2563eb\" fill-opacity=\"0.15\" stroke=\"none\"/><line x1=\"130\" y1=\"35\" x2=\"48.1\" y2=\"302.8\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"35\" x2=\"211.9\" y2=\"302.8\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"48.1\" y1=\"302.8\" x2=\"211.9\" y2=\"302.8\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"48.1\" y1=\"302.8\" x2=\"276.3\" y2=\"186.5\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"35\" x2=\"166.6\" y2=\"242.4\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"130\" y1=\"35\" x2=\"276.3\" y2=\"186.5\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"211.9\" y1=\"302.8\" x2=\"276.3\" y2=\"186.5\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><path d=\"M58.1 270.3A34 34 0 0 1 78.4 287.3\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><path d=\"M201.9 270.3A34 34 0 0 1 228.3 273\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><circle cx=\"189.8\" cy=\"230.6\" r=\"2.6\" fill=\"#16a34a\"/><text x=\"130\" y=\"27\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">O</text><text x=\"36.1\" y=\"312.8\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">A</text><text x=\"223.9\" y=\"312.8\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">B</text><text x=\"289.3\" y=\"186.5\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">D</text><text x=\"163.6\" y=\"260.4\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">C</text><text x=\"205.8\" y=\"238.6\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#16a34a\">P</text></svg>",
+                "caption": "对应图①，$\\angle AOB=\\angle COD=\\alpha$。先证红、蓝两个三角形全等，再看点 $P$ 处的对顶角。",
+                "legend": [
+                  {
+                    "color": "#e11d48",
+                    "style": "fill",
+                    "label": "$\\triangle AOC$"
+                  },
+                  {
+                    "color": "#2563eb",
+                    "style": "fill",
+                    "label": "$\\triangle BOD$"
+                  },
+                  {
+                    "color": "#16a34a",
+                    "style": "mark",
+                    "label": "$\\angle OAC=\\angle OBD$；$P$ 是 $AD$ 与 $OB$ 的交点"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -1493,23 +3398,81 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$(a+b+c)^2=a^2+b^2+c^2+2ab+2bc+2ac$",
             "knowledge": [
-              { "name": "三项和的完全平方公式", "content": "$(a+b+c)^2=a^2+b^2+c^2+2ab+2bc+2ac$。" }
-            ],
-            "idea": "用“整体大正方形面积 = 9 块小图形面积之和”写出等式。",
-            "steps": [
               {
-                "title": "按两种方法表示图 2 总面积",
-                "work": [
-                  "整体面积：$(a+b+c)^2$",
-                  "分块面积和：$a^2+b^2+c^2+2ab+2bc+2ac$",
-                  "$\\therefore (a+b+c)^2=a^2+b^2+c^2+2ab+2bc+2ac$"
-                ],
-                "why": "3×3 九宫格中对角线 3 块为正方形，非对角线 6 块两两成对。"
+                "name": "三个数和的平方",
+                "content": "$(a+b+c)^2=a^2+b^2+c^2+2ab+2bc+2ac$：三个数的平方，再加上每两个数乘积的 $2$ 倍。"
               }
             ],
-            "check": "代 $a=1,b=2,c=3$：左边 $6^2=36$，右边 $1+4+9+4+12+6=36$ ✓。",
-            "pitfalls": ["只写展开式忘了写左边 $(a+b+c)^2=$。"],
-            "summary": "九宫格面积等式直接把二项完全平方升级成三项完全平方！"
+            "idea": "先把图 2 当成一个大正方形算面积，再把 $9$ 块加起来，两个结果用等号连接。",
+            "steps": [
+              {
+                "title": "当成一个大正方形算",
+                "work": [
+                  "大正方形的边长是 $a+b+c$，面积是 $(a+b+c)^2$"
+                ]
+              },
+              {
+                "title": "把 9 块加起来",
+                "work": [
+                  "三个正方形的面积：$a^2$、$b^2$、$c^2$",
+                  "六个长方形的面积：$ab$、$bc$、$ac$ 各两个",
+                  "面积的和是 $a^2+b^2+c^2+2ab+2bc+2ac$"
+                ],
+                "why": "每一块的面积都是它上面标的长乘左边标的长，图解里已经把面积写在每一块上。"
+              },
+              {
+                "title": "写出等式",
+                "work": [
+                  "两种算法算的是同一个图形，$\\therefore(a+b+c)^2=a^2+b^2+c^2+2ab+2bc+2ac$"
+                ]
+              }
+            ],
+            "check": "取 $a=1$，$b=2$，$c=3$：左边 $(1+2+3)^2=36$，右边 $1+4+9+4+12+6=36$，相等。",
+            "pitfalls": [
+              "漏写左边的 $(a+b+c)^2$。题目要的是等式，等号两边都要写。",
+              "把 $ab$、$bc$、$ac$ 各只算一块，漏了系数 $2$。"
+            ],
+            "summary": "由图形写等式：整体算一次，分块算一次，中间用等号连接。",
+            "keys": [
+              {
+                "q": "通过不同的方法计算图形的面积可以得到一个数学等式",
+                "m": "同一个图形算两次面积，两个结果相等。",
+                "at": [
+                  [
+                    3,
+                    "两种算法算的是同一个图形"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "由图 2 所表示的数学等式",
+                "m": "图 2 每条边都分成 $a$、$b$、$c$ 三段，里面分成 $9$ 块。"
+              }
+            ],
+            "crux": 2,
+            "end": [
+              3,
+              "$\\therefore(a+b+c)^2=a^2+b^2+c^2+2ab+2bc+2ac$"
+            ],
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 370 335\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"60\" y=\"45\" width=\"60\" height=\"60\" fill=\"#e11d48\" fill-opacity=\"0.16\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"90\" y=\"80\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#e11d48\">a²</text><rect x=\"120\" y=\"45\" width=\"80\" height=\"60\" fill=\"#2563eb\" fill-opacity=\"0.08\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"160\" y=\"80\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">ab</text><rect x=\"200\" y=\"45\" width=\"125\" height=\"60\" fill=\"#2563eb\" fill-opacity=\"0.08\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"262.5\" y=\"80\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">ac</text><rect x=\"60\" y=\"105\" width=\"60\" height=\"80\" fill=\"#2563eb\" fill-opacity=\"0.08\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"90\" y=\"150\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">ab</text><rect x=\"120\" y=\"105\" width=\"80\" height=\"80\" fill=\"#e11d48\" fill-opacity=\"0.16\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"160\" y=\"150\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#e11d48\">b²</text><rect x=\"200\" y=\"105\" width=\"125\" height=\"80\" fill=\"#2563eb\" fill-opacity=\"0.08\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"262.5\" y=\"150\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">bc</text><rect x=\"60\" y=\"185\" width=\"60\" height=\"125\" fill=\"#2563eb\" fill-opacity=\"0.08\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"90\" y=\"252.5\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">ac</text><rect x=\"120\" y=\"185\" width=\"80\" height=\"125\" fill=\"#2563eb\" fill-opacity=\"0.08\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"160\" y=\"252.5\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">bc</text><rect x=\"200\" y=\"185\" width=\"125\" height=\"125\" fill=\"#e11d48\" fill-opacity=\"0.16\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><text x=\"262.5\" y=\"252.5\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#e11d48\">c²</text><text x=\"90\" y=\"35\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">a</text><text x=\"160\" y=\"35\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">b</text><text x=\"262.5\" y=\"35\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">c</text><text x=\"46\" y=\"80\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">a</text><text x=\"46\" y=\"150\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">b</text><text x=\"46\" y=\"252.5\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">c</text></svg>",
+                "caption": "图 2 的大正方形分成 $9$ 块，每一块里写的是它的面积。",
+                "legend": [
+                  {
+                    "color": "#e11d48",
+                    "style": "fill",
+                    "label": "三个正方形：$a^2$、$b^2$、$c^2$"
+                  },
+                  {
+                    "color": "#2563eb",
+                    "style": "fill",
+                    "label": "六个长方形：$ab$、$bc$、$ac$ 各两个"
+                  }
+                ]
+              }
+            ]
           }
         },
         {
@@ -1529,34 +3492,102 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "① $a^2+b^2+c^2-2ab-2bc+2ac$；② $16$ 或 $4$",
             "knowledge": [
-              { "name": "带负号的三项完全平方", "content": "平方项恒正，交叉项符号由两因子正负号乘积决定（同号为正、异号为负）。" },
-              { "name": "倒数完全平方恒等式", "content": "$\\left(n-\\dfrac{1}{n}\\right)^2=n^2+\\dfrac{1}{n^2}-2$，开平方时必须保留正负双解。" }
-            ],
-            "idea": "①把 $-b$ 作为整体代入（1）式；②先算出 $\\left(n-\\dfrac{1}{n}\\right)^2=9$ 得到双解 $n-\\dfrac{1}{n}=\\pm 3$，再分别求出 $\\left(n-\\dfrac{1}{n}+1\\right)^2$ 的两个值。",
-            "steps": [
               {
-                "title": "完成 ① 的公式推导",
-                "work": [
-                  "$(a-b+c)^2=[a+(-b)+c]^2=a^2+(-b)^2+c^2+2a(-b)+2(-b)c+2ac$",
-                  "$=a^2+b^2+c^2-2ab-2bc+2ac$"
-                ],
-                "why": "凡与 $-b$ 相乘的交叉项（$-2ab,-2bc$）均变为负号，其余项仍为正号。"
+                "name": "互为倒数的两个数的完全平方",
+                "content": "$\\left(n-\\dfrac1n\\right)^2=n^2-2\\cdot n\\cdot\\dfrac1n+\\dfrac{1}{n^2}=n^2+\\dfrac{1}{n^2}-2$。因为 $n\\cdot\\dfrac1n=1$，中间一项是常数 $-2$。"
               },
               {
-                "title": "完成 ② 的求值（务必分正负双解！）",
-                "work": [
-                  "$\\left(n-\\dfrac{1}{n}\\right)^2=n^2+\\dfrac{1}{n^2}-2=11-2=9$",
-                  "$\\therefore n-\\dfrac{1}{n}=3$ 或 $n-\\dfrac{1}{n}=-3$",
-                  "由①知 $\\left(n-\\dfrac{1}{n}+1\\right)^2=n^2+\\dfrac{1}{n^2}+1-2+2n-\\dfrac{2}{n}=10+2\\left(n-\\dfrac{1}{n}\\right)$",
-                  "当 $n-\\dfrac{1}{n}=3$ 时，原式 $=10+6=16$；",
-                  "当 $n-\\dfrac{1}{n}=-3$ 时，原式 $=10-6=4$"
-                ],
-                "why": "也可直接代入 $\\left(n-\\dfrac{1}{n}+1\\right)^2=(\\pm 3+1)^2$，结果完全一致！"
+                "name": "平方等于一个正数",
+                "content": "平方等于 $9$ 的数有两个：$3$ 和 $-3$，求的时候不能漏掉负的那一个。"
               }
             ],
-            "check": "实数解存在性验算：当 $n=\\dfrac{3+\\sqrt{13}}{2}$ 时 $n-\\dfrac{1}{n}=3$，$n^2+\\dfrac{1}{n^2}=11$，原式 $=16$ ✓；当 $n=\\dfrac{-3+\\sqrt{13}}{2}$ 时 $n-\\dfrac{1}{n}=-3$，$n^2+\\dfrac{1}{n^2}=11$，原式 $=4$ ✓！",
-            "pitfalls": ["只写 $n-\\dfrac{1}{n}=3$ 而遗漏 $-3$，漏掉答案 $4$！"],
-            "summary": "凡遇“平方等于正数”必须条件反射亮灯：除非题目限定正负，一律取 $\\pm$ 双解！"
+            "idea": "① 用 $-b$ 代替公式里的 $b$。② 先求 $\\left(n-\\dfrac1n\\right)^2$，再求 $n-\\dfrac1n$，最后代入。",
+            "steps": [
+              {
+                "title": "①：用 $-b$ 代替公式里的 $b$",
+                "work": [
+                  "$(a-b+c)^2=[a+(-b)+c]^2$",
+                  "$=a^2+(-b)^2+c^2+2a\\cdot(-b)+2\\cdot(-b)\\cdot c+2ac$",
+                  "$=a^2+b^2+c^2-2ab-2bc+2ac$"
+                ],
+                "why": "含有 $b$ 的乘积 $2ab$、$2bc$ 变成负的；$(-b)^2$ 还是 $b^2$；$2ac$ 里没有 $b$，不变。"
+              },
+              {
+                "title": "②：求 $\\left(n-\\dfrac1n\\right)^2$",
+                "work": [
+                  "$\\left(n-\\dfrac1n\\right)^2=n^2-2\\cdot n\\cdot\\dfrac1n+\\dfrac{1}{n^2}$（完全平方公式）",
+                  "$=n^2+\\dfrac{1}{n^2}-2$（$n\\cdot\\dfrac1n=1$）",
+                  "$=11-2=9$"
+                ],
+                "why": "已知的是平方和，要求的式子里是 $n-\\dfrac1n$，把 $n-\\dfrac1n$ 平方就能把两者联系起来。"
+              },
+              {
+                "title": "②：求 $n-\\dfrac1n$",
+                "work": [
+                  "$\\because3^2=9$，$(-3)^2=9$",
+                  "$\\therefore n-\\dfrac1n=3$ 或 $n-\\dfrac1n=-3$"
+                ],
+                "why": "题目没有说 $n$ 是正数还是负数，两种都要留下。"
+              },
+              {
+                "title": "②：代入求值",
+                "work": [
+                  "当 $n-\\dfrac1n=3$ 时，$\\left(n-\\dfrac1n+1\\right)^2=(3+1)^2=16$",
+                  "当 $n-\\dfrac1n=-3$ 时，$\\left(n-\\dfrac1n+1\\right)^2=(-3+1)^2=4$",
+                  "$\\therefore\\left(n-\\dfrac1n+1\\right)^2$ 的值是 $16$ 或 $4$"
+                ],
+                "why": "把 $n-\\dfrac1n$ 看成一个整体代入，不用求 $n$。"
+              }
+            ],
+            "check": "用 ① 的公式再算 ②：把 $a$、$b$、$c$ 换成 $n$、$\\dfrac1n$、$1$，得 $\\left(n-\\dfrac1n+1\\right)^2=n^2+\\dfrac{1}{n^2}+1-2-\\dfrac2n+2n=10+2\\left(n-\\dfrac1n\\right)$。代入 $3$ 得 $10+6=16$，代入 $-3$ 得 $10-6=4$，结果一样。",
+            "pitfalls": [
+              "由 $\\left(n-\\dfrac1n\\right)^2=9$ 只写 $n-\\dfrac1n=3$，漏掉 $-3$，就少了答案 $4$。",
+              "① 中把 $2ac$ 也写成负的。$2ac$ 里没有 $b$，符号不变。"
+            ],
+            "summary": "已知 $n^2+\\dfrac{1}{n^2}$，求含 $n-\\dfrac1n$ 的式子：先把 $n-\\dfrac1n$ 平方，再由平方求 $n-\\dfrac1n$，正负两个值都要。",
+            "keys": [
+              {
+                "q": "将 a - b 看成 a + (-b)",
+                "m": "第 (1) 问公式里的 $b$ 换成 $-b$，别的不变。",
+                "at": [
+                  [
+                    1,
+                    "$(a-b+c)^2=[a+(-b)+c]^2$"
+                  ]
+                ]
+              },
+              {
+                "q": "$(a+b+c)^2=a^2+b^2+c^2+2ab+2bc+2ac$",
+                "m": "① 直接用这个公式。",
+                "at": [
+                  [
+                    1,
+                    "$=a^2+(-b)^2+c^2+2a\\cdot(-b)+2\\cdot(-b)\\cdot c+2ac$"
+                  ]
+                ],
+                "src": "第 (1) 问的结论"
+              },
+              {
+                "q": "n² + 1/n² = 11",
+                "m": "它和 $\\left(n-\\dfrac1n\\right)^2$ 只差一个 $2$，可以先求出 $\\left(n-\\dfrac1n\\right)^2$。",
+                "at": [
+                  [
+                    2,
+                    "$=11-2=9$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "求 (n - 1/n + 1)² 的值",
+                "m": "先求出 $n-\\dfrac1n$ 的值，再代入。"
+              }
+            ],
+            "crux": 2,
+            "end": [
+              4,
+              "$\\therefore\\left(n-\\dfrac1n+1\\right)^2$ 的值是 $16$ 或 $4$"
+            ]
           }
         },
         {
@@ -1576,30 +3607,96 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$t=\\dfrac{8}{5}$（或 $1.6$）",
             "knowledge": [
-              { "name": "逆用三项完全平方配方与零平方性质", "content": "若实数满足 $A^2=0$，则必有 $A=0$；对六项二次齐次式，先由三平方项定底数，再由三交叉项正负号唯一确定符号组合。" }
-            ],
-            "idea": "把两个六项等式分别配方成三项完全平方式，利用“平方等于 $0$ 则底数为 $0$”得到两个一次方程，相加一举消去 $c$ 恰好得到 $3a+b=0$！",
-            "steps": [
               {
-                "title": "逆用三项完全平方公式将两方程配方降次",
-                "work": [
-                  "$4a^2+b^2+c^2-4ab-4ac+2bc=(2a-b-c)^2=0\\Rightarrow 2a-b-c=0$",
-                  "$a^2+4b^2+c^2+4ab+4bc+2ac=(a+2b+c)^2=0\\Rightarrow a+2b+c=0$"
-                ],
-                "why": "检查展开项：$(2a-b-c)^2$ 交叉项为 $-4ab,-4ac,+2bc$；$(a+2b+c)^2$ 交叉项全正为 $+4ab,+4bc,+2ac$，100% 吻合！"
+                "name": "三个数和的平方反过来用",
+                "content": "$a^2+b^2+c^2+2ab+2bc+2ac=(a+b+c)^2$。先由平方项看出是哪三个数，再由乘积项的正负号定每个数的符号。"
               },
               {
-                "title": "整体相加消元求 3a + b 并解出 t",
-                "work": [
-                  "两式相加：$(2a-b-c)+(a+2b+c)=0\\Rightarrow 3a+b=0$",
-                  "$\\because 3a+b=5t-8$，$\\therefore 5t-8=0\\Rightarrow t=\\dfrac{8}{5}$"
-                ],
-                "why": "$-c$ 与 $+c$ 恰好互为相反数抵消，直接呈现目标式 $3a+b$。"
+                "name": "平方等于 0",
+                "content": "如果 $A^2=0$，那么 $A=0$。"
               }
             ],
-            "check": "代具体实数组验证：取 $a=1,b=-3,c=5$，代入第一个式子 $4+9+25+12-20-30=0$ ✓，代入第二个式子 $1+36+25-12-60+10=0$ ✓，且 $3a+b=0\\Rightarrow t=\\dfrac{8}{5}$ ✓！",
-            "pitfalls": ["把第一个式子错配成 $(2a-b+c)^2$（那样交叉项是 $-4ab+4ac-2bc$，符号完全不对！）。"],
-            "summary": "见“三平方 + 三交叉 = 0”，必逆用三项完全平方配方成 $(A\\pm B\\pm C)^2=0$，再看整体消元！"
+            "idea": "把两个等式的左边都写成平方，得到两个等于 $0$ 的式子，相加就出现 $3a+b$。",
+            "steps": [
+              {
+                "title": "把第一个等式写成平方",
+                "work": [
+                  "$4a^2=(2a)^2$，$-4ab=2\\cdot2a\\cdot(-b)$，$-4ac=2\\cdot2a\\cdot(-c)$，$2bc=2\\cdot(-b)\\cdot(-c)$",
+                  "$\\therefore4a^2+b^2+c^2-4ab-4ac+2bc=(2a-b-c)^2$",
+                  "$\\because4a^2+b^2+c^2-4ab-4ac+2bc=0$，$\\therefore(2a-b-c)^2=0$",
+                  "$\\therefore2a-b-c=0$（平方等于 $0$ 的数是 $0$）"
+                ],
+                "why": "$-4ab$、$-4ac$ 是负的，说明 $b$、$c$ 的符号都和 $2a$ 相反；$2bc$ 是正的，说明 $b$、$c$ 的符号相同。"
+              },
+              {
+                "title": "把第二个等式写成平方",
+                "work": [
+                  "$4b^2=(2b)^2$，$4ab=2\\cdot a\\cdot2b$，$4bc=2\\cdot2b\\cdot c$，$2ac=2\\cdot a\\cdot c$",
+                  "$\\therefore a^2+4b^2+c^2+4ab+4bc+2ac=(a+2b+c)^2$",
+                  "$\\because a^2+4b^2+c^2+4ab+4bc+2ac=0$，$\\therefore(a+2b+c)^2=0$",
+                  "$\\therefore a+2b+c=0$（平方等于 $0$ 的数是 $0$）"
+                ],
+                "why": "三个乘积项都是正的，所以 $a$、$2b$、$c$ 前面都是加号。"
+              },
+              {
+                "title": "两个式子相加，求 $3a+b$",
+                "work": [
+                  "$(2a-b-c)+(a+2b+c)=0+0$",
+                  "$\\therefore3a+b=0$"
+                ],
+                "why": "一个式子里是 $-c$，另一个是 $+c$，相加正好抵消，剩下的就是题目里的 $3a+b$。"
+              },
+              {
+                "title": "求 $t$",
+                "work": [
+                  "$\\because3a+b=5t-8$，$\\therefore5t-8=0$",
+                  "$5t=8$",
+                  "$t=\\dfrac85$"
+                ]
+              }
+            ],
+            "check": "取一组合适的数：$a=1$，$b=-3$，$c=5$，满足 $2a-b-c=0$ 和 $a+2b+c=0$。代入第一个等式的左边：$4+9+25+12-20-30=0$；代入第二个等式的左边：$1+36+25-12-60+10=0$。两个等式都成立，而且 $3a+b=3-3=0$。",
+            "pitfalls": [
+              "第一个式子写成 $(2a-b+c)^2$。它展开后 $4ac$ 是正的、$2bc$ 是负的，和题目的符号不同。写完要展开核对三个乘积项。"
+            ],
+            "summary": "看到三个平方项加三个乘积项等于 $0$，就写成三个数和的平方；由平方等于 $0$ 得到底数等于 $0$，再把几个式子相加或相减，凑出要求的式子。",
+            "keys": [
+              {
+                "q": "4a² + b² + c² - 4ab - 4ac + 2bc = 0",
+                "m": "有三个平方项、三个乘积项，可以写成三个数和的平方。",
+                "at": [
+                  [
+                    1,
+                    "$\\because4a^2+b^2+c^2-4ab-4ac+2bc=0$"
+                  ]
+                ]
+              },
+              {
+                "q": "a² + 4b² + c² + 4ab + 4bc + 2ac = 0",
+                "m": "也能写成三个数和的平方，乘积项全是正的。",
+                "at": [
+                  [
+                    2,
+                    "$\\because a^2+4b^2+c^2+4ab+4bc+2ac=0$"
+                  ]
+                ]
+              },
+              {
+                "q": "3a + b = 5t - 8",
+                "m": "求出 $3a+b$ 的值，就能求 $t$。",
+                "at": [
+                  [
+                    4,
+                    "$\\because3a+b=5t-8$"
+                  ]
+                ]
+              }
+            ],
+            "crux": 1,
+            "end": [
+              4,
+              "$t=\\dfrac85$"
+            ]
           }
         },
         {
@@ -1621,24 +3718,89 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$CD=BE$",
             "knowledge": [
-              { "name": "一线三垂直全等模型（外垂型）", "content": "等腰直角三角形直角顶点在直线 $DE$ 上，过两锐角顶点向直线作垂线，必由 $\\text{AAS}$ 得 $\\triangle ADC\\cong\\triangle CEB$，且 $AD=CE,CD=BE,DE=AD+BE$。" }
-            ],
-            "idea": "利用平角减直角与直角三角形互余推出 $\\angle DAC=\\angle BCE$，结合斜边 $AC=BC$ 由 AAS 证全等即得 $CD=BE$。",
-            "steps": [
               {
-                "title": "证 △ADC ≌ △CEB（AAS）得 CD = BE",
-                "work": [
-                  "$\\because AD\\perp DE,\\ BE\\perp DE,\\ \\angle ACB=90^\\circ$",
-                  "$\\therefore \\angle D=\\angle E=90^\\circ$，$\\angle ACD+\\angle BCE=90^\\circ$",
-                  "又 $\\angle ACD+\\angle DAC=90^\\circ\\Rightarrow \\angle DAC=\\angle BCE$",
-                  "结合 $AC=BC$，得 $\\triangle ADC\\cong\\triangle CEB\\ (\\text{AAS})\\Rightarrow CD=BE$"
-                ],
-                "why": "同角的余角相等。"
+                "name": "同角的余角相等",
+                "content": "两个角都和同一个角加起来等于 $90^\\circ$，这两个角就相等。图上直角多、要找相等的锐角时用。"
+              },
+              {
+                "name": "角角边（AAS）",
+                "content": "两角和其中一角的对边分别相等的两个三角形全等。"
               }
             ],
-            "check": "由全等同时得 $AD=CE,CD=BE$，斜边 $AC=BC$ 对应无误 ✓。",
-            "pitfalls": ["把对应边看错写成 $CD=CE$。"],
-            "summary": "外垂型一线三垂直记结论：$CD=BE$，$AD=CE$，$DE=AD+BE$。"
+            "idea": "先由三个直角推出一组锐角相等，再证 $\\triangle ADC\\cong\\triangle CEB$。",
+            "steps": [
+              {
+                "title": "证明 $\\angle DAC=\\angle BCE$",
+                "work": [
+                  "$\\because\\angle ACB=90^\\circ$，点 $D$、$C$、$E$ 在同一直线上，$\\therefore\\angle ACD+\\angle BCE=180^\\circ-90^\\circ=90^\\circ$（平角的定义）",
+                  "$\\because AD\\perp DE$，$\\therefore\\angle ACD+\\angle DAC=90^\\circ$（直角三角形的两个锐角互余）",
+                  "$\\therefore\\angle DAC=\\angle BCE$（同角的余角相等）"
+                ],
+                "why": "$\\angle DAC$ 和 $\\angle BCE$ 都与 $\\angle ACD$ 加起来等于 $90^\\circ$，$\\angle ACD$ 是中间的桥。"
+              },
+              {
+                "title": "证明全等，得到结论",
+                "work": [
+                  "在 $\\triangle ADC$ 和 $\\triangle CEB$ 中：",
+                  "$\\angle ADC=\\angle CEB=90^\\circ$（垂直的定义）",
+                  "$\\angle DAC=\\angle ECB$（第 1 步已证）",
+                  "$AC=CB$（已知）",
+                  "$\\therefore\\triangle ADC\\cong\\triangle CEB$（AAS）",
+                  "$\\therefore CD=BE$（全等三角形的对应边相等）"
+                ],
+                "why": "$CD$ 对着 $\\angle DAC$，$BE$ 对着 $\\angle ECB$，这两个角相等，所以 $CD$ 与 $BE$ 是对应边。"
+              }
+            ],
+            "pitfalls": [
+              "把对应边看错，写成 $CD=CE$ 或 $CD=AD$。找对应边要看它对着哪个角：相等的角所对的边才是对应边。"
+            ],
+            "summary": "一条直线上有三个直角时：先用“同角的余角相等”得到一组锐角相等，再加上一组相等的边，证全等。",
+            "keys": [
+              {
+                "q": "∠ACB = 90°",
+                "m": "点 $C$ 在直线 $DE$ 上，$\\angle ACD$ 与 $\\angle BCE$ 加起来就是 $90^\\circ$。",
+                "at": [
+                  [
+                    1,
+                    "$\\because\\angle ACB=90^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "q": "AC = BC",
+                "m": "$AC$ 在 $\\triangle ADC$ 里，$BC$ 在 $\\triangle CEB$ 里，是一组对应边。",
+                "at": [
+                  [
+                    2,
+                    "$AC=CB$（已知）"
+                  ]
+                ]
+              },
+              {
+                "q": "AD ⊥ DE 于点 D，BE ⊥ DE 于点 E",
+                "m": "得到两个直角，也说明 $\\triangle ADC$、$\\triangle CEB$ 是直角三角形。",
+                "at": [
+                  [
+                    1,
+                    "$\\because AD\\perp DE$"
+                  ],
+                  [
+                    2,
+                    "$\\angle ADC=\\angle CEB=90^\\circ$（垂直的定义）"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "CD 与 BE 的数量关系",
+                "m": "$CD$ 在 $\\triangle ADC$ 里，$BE$ 在 $\\triangle CEB$ 里，证明这两个三角形全等。"
+              }
+            ],
+            "crux": 1,
+            "end": [
+              2,
+              "$\\therefore CD=BE$（全等三角形的对应边相等）"
+            ]
           }
         },
         {
@@ -1658,32 +3820,111 @@ window.JINAN_PAPERS.push({
           "solution": {
             "answer": "$DE=3$",
             "knowledge": [
-              { "name": "一线三垂直全等模型（内垂型）", "content": "当过直角顶点 $C$ 的直线穿过 $\\triangle ABC$ 内部时，仍有 $\\triangle ADC\\cong\\triangle CEB\\ (\\text{AAS})$，此时两垂足距离为 $DE=|AD-BE|$。" }
-            ],
-            "idea": "与第（1）问完全相同先证 $\\triangle ADC\\cong\\triangle CEB\\ (\\text{AAS})$ 算出 $CE=5,CD=2$，再根据图 2 中点 $C,D,E$ 的位置顺序作差得 $DE=CE-CD=3$。",
-            "steps": [
               {
-                "title": "由“一线三垂直”证 △ADC ≌ △CEB（AAS）",
-                "work": [
-                  "$\\because AD\\perp CE,\\ BE\\perp CE\\Rightarrow \\angle ADC=\\angle CEB=90^\\circ$",
-                  "$\\because \\angle ACB=90^\\circ\\Rightarrow \\angle ACD+\\angle BCE=90^\\circ$",
-                  "在 $\\text{Rt}\\triangle ADC$ 中，$\\angle ACD+\\angle CAD=90^\\circ\\Rightarrow \\angle CAD=\\angle BCE$",
-                  "又 $AC=BC$，$\\therefore \\triangle ADC\\cong\\triangle CEB\\ (\\text{AAS})$"
-                ],
-                "why": "同角的余角相等，结合斜边 $AC=BC$ 得 AAS 全等。"
+                "name": "同角的余角相等",
+                "content": "两个角都和同一个角加起来等于 $90^\\circ$，这两个角就相等。"
               },
               {
-                "title": "求 CE、CD 并相减得 DE",
-                "work": [
-                  "$\\therefore CE=AD=5$，$CD=BE=2$",
-                  "由图 2 知点 $D$ 在线段 $CE$ 上，$\\therefore DE=CE-CD=5-2=3$"
-                ],
-                "why": "因为 $CE=5>CD=2$，点 $D$ 确在线段 $CE$ 内部。"
+                "name": "角角边（AAS）",
+                "content": "两角和其中一角的对边分别相等的两个三角形全等；全等以后对应边相等。"
               }
             ],
-            "check": "由勾股定理复核等腰直角三角形腰长：$AC=\\sqrt{AD^2+CD^2}=\\sqrt{5^2+2^2}=\\sqrt{29}$，$BC=\\sqrt{BE^2+CE^2}=\\sqrt{2^2+5^2}=\\sqrt{29}=AC$ ✓！",
-            "pitfalls": ["不看图 2 直接照抄图 1 结论错算成 $5+2=7$。"],
-            "summary": "牢记口诀：“直线在外两垂加（$AD+BE$），直线在内两垂减（$|AD-BE|$）”！"
+            "idea": "和第 (1) 问一样证 $\\triangle ADC\\cong\\triangle CEB$，把 $AD$、$BE$ 换成 $CE$、$CD$，再看图相减。",
+            "steps": [
+              {
+                "title": "证明 $\\angle CAD=\\angle BCE$",
+                "work": [
+                  "$\\because\\angle ACB=90^\\circ$，$\\therefore\\angle ACD+\\angle BCE=90^\\circ$",
+                  "$\\because AD\\perp CE$，$\\therefore\\angle ACD+\\angle CAD=90^\\circ$（直角三角形的两个锐角互余）",
+                  "$\\therefore\\angle CAD=\\angle BCE$（同角的余角相等）"
+                ],
+                "why": "两个角都与 $\\angle ACD$ 加起来等于 $90^\\circ$。"
+              },
+              {
+                "title": "证明全等",
+                "work": [
+                  "在 $\\triangle ADC$ 和 $\\triangle CEB$ 中：",
+                  "$\\angle ADC=\\angle CEB=90^\\circ$（垂直的定义）",
+                  "$\\angle CAD=\\angle BCE$（第 1 步已证）",
+                  "$AC=CB$（已知）",
+                  "$\\therefore\\triangle ADC\\cong\\triangle CEB$（AAS）"
+                ]
+              },
+              {
+                "title": "求 $DE$",
+                "work": [
+                  "$\\because\\triangle ADC\\cong\\triangle CEB$，$\\therefore CE=AD=5$，$CD=BE=2$（全等三角形的对应边相等）",
+                  "由图 2，点 $D$ 在线段 $CE$ 上，$\\therefore DE=CE-CD=5-2=3$"
+                ],
+                "why": "$CE$ 比 $CD$ 长，从 $C$ 出发先到 $D$，再到 $E$，所以用减法。"
+              }
+            ],
+            "pitfalls": [
+              "照搬图 1，写成 $DE=5+2=7$。图 1 中点 $C$ 在 $D$、$E$ 之间，用加法；图 2 中点 $D$ 在 $C$、$E$ 之间，用减法。"
+            ],
+            "summary": "先证全等，把已知的线段换到要求的那条直线上，再看图上点的先后顺序，决定相加还是相减。",
+            "keys": [
+              {
+                "q": "∠ACB = 90°",
+                "m": "直线 $CE$ 在 $\\angle ACB$ 的里面，把直角分成 $\\angle ACD$ 和 $\\angle BCE$。",
+                "at": [
+                  [
+                    1,
+                    "$\\because\\angle ACB=90^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "q": "AC = BC",
+                "m": "一组相等的对应边。",
+                "at": [
+                  [
+                    2,
+                    "$AC=CB$（已知）"
+                  ]
+                ]
+              },
+              {
+                "q": "AD ⊥ CE 于点 D",
+                "m": "$\\angle ADC=90^\\circ$，$\\triangle ADC$ 是直角三角形。",
+                "at": [
+                  [
+                    1,
+                    "$\\because AD\\perp CE$"
+                  ]
+                ]
+              },
+              {
+                "q": "BE ⊥ CE 于点 E",
+                "m": "$\\angle CEB=90^\\circ$，和 $\\angle ADC$ 是一组对应角。",
+                "at": [
+                  [
+                    2,
+                    "$\\angle ADC=\\angle CEB=90^\\circ$（垂直的定义）"
+                  ]
+                ]
+              },
+              {
+                "q": "AD = 5，BE = 2",
+                "m": "全等以后，$CE$ 等于 $AD$，$CD$ 等于 $BE$。",
+                "at": [
+                  [
+                    3,
+                    "$\\therefore CE=AD=5$，$CD=BE=2$"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "DE 的长为多少",
+                "m": "从图 2 看，$DE$ 是 $CE$ 去掉 $CD$ 剩下的一段。"
+              }
+            ],
+            "crux": 3,
+            "end": [
+              3,
+              "$\\therefore DE=CE-CD=5-2=3$"
+            ]
           }
         },
         {
@@ -1701,46 +3942,174 @@ window.JINAN_PAPERS.push({
             "vocab": ["过顶点造一线三垂直", "双AAS全等接力", "8字全等证中点", "截长补短思想"]
           },
           "solution": {
-            "answer": "证明见步骤：过 $E$ 作 $EG\\perp AB$ 交 $BA$ 延长线于 $G$，连证 $\\triangle AGE\\cong\\triangle DBA$ 与 $\\triangle EFG\\cong\\triangle CFB$，即得 $DC=BG=2FB$",
+            "answer": "$DC=2FB$（过点 $E$ 作 $EG\\perp AB$，证明 $DC=BG=2FB$）",
             "knowledge": [
-              { "name": "主动构造“一线三垂直”的辅助线心法", "content": "凡见等腰直角三角形（$\\angle DAE=90^\\circ,AD=AE$）的一条直角边 $AD$ 落入已知直角三角形 $\\text{Rt}\\triangle DBA$ 中，立刻过另一锐角顶点 $E$ 向直角边所在直线 $AB$ 作垂线 $EG$，必出全等！" },
-              { "name": "倍长/二倍关系的几何转化", "content": "欲证 $DC=2FB$，只需把 $DC=DB+BC$ 拼接为直线 $AB$ 上的整条线段 $BG=AG+AB$，再证点 $F$ 为 $BG$ 中点（$FG=FB$）即可。" }
-            ],
-            "idea": "承接前两问的“一线三垂直”大主题！图形中已有 $\\angle DBA=90^\\circ$ 和 $\\angle DAE=90^\\circ$（已有“一线两垂直”！），唯独缺过点 $E$ 向直线 $AB$ 的第三条垂线！补上 $EG\\perp AB$ 交 $BA$ 延长线于 $G$，立刻连锁触发两次 AAS 全等，把 $DC$ 无损转化为 $BG$ 且证明 $BG=2FB$！",
-            "steps": [
               {
-                "title": "作辅助线补齐“一线三垂直”，证 △AGE ≌ △DBA",
-                "work": [
-                  "过点 $E$ 作 $EG\\perp AB$，交 $BA$ 的延长线于点 $G$",
-                  "$\\because \\angle AGE=\\angle DBA=90^\\circ$，$\\angle DAE=90^\\circ$",
-                  "$\\therefore \\angle EAG+\\angle DAB=90^\\circ$，又 $\\angle ADB+\\angle DAB=90^\\circ\\Rightarrow \\angle EAG=\\angle ADB$",
-                  "在 $\\triangle AGE$ 和 $\\triangle DBA$ 中：$\\begin{cases}\\angle AGE=\\angle DBA=90^\\circ\\\\ \\angle EAG=\\angle ADB\\\\ AE=DA\\end{cases}$",
-                  "$\\therefore \\triangle AGE\\cong\\triangle DBA\\ (\\text{AAS})\\Rightarrow AG=DB,\\ EG=AB$"
-                ],
-                "why": "一举补齐直线 $BG$ 上的第三个直角，成功把 $DB$ 转移为 $AG$、把 $AB$ 转移为 $EG$。"
+                "name": "作垂线，构造一线三垂直",
+                "content": "直线 $AB$ 上已经有 $\\angle ABD$、$\\angle DAE$ 两个直角，过点 $E$ 再作一条垂线，就有三个直角，可以像前两问那样证全等。"
               },
               {
-                "title": "等量代换得 EG = BC，证“8 字全等” △EFG ≌ △CFB",
-                "work": [
-                  "$\\because AB=BC$ 且 $EG=AB$，$\\therefore EG=BC$",
-                  "在 $\\triangle EFG$ 和 $\\triangle CFB$ 中：$\\begin{cases}\\angle EGF=\\angle CBF=90^\\circ\\\\ \\angle EFG=\\angle CFB\\ (\\text{对顶角相等})\\\\ EG=CB\\end{cases}$",
-                  "$\\therefore \\triangle EFG\\cong\\triangle CFB\\ (\\text{AAS})\\Rightarrow FG=FB$"
-                ],
-                "why": "全等直接证明 $F$ 是线段 $BG$（也是线段 $EC$）的中点！"
-              },
-              {
-                "title": "整合线段得 DC = 2FB",
-                "work": [
-                  "$BG=BF+FG=FB+FB=2FB$",
-                  "又 $BG=BA+AG=BC+DB=DC$",
-                  "$\\therefore DC=2FB$"
-                ],
-                "why": "同一条线段 $BG$ 既等于 $2FB$ 又等于 $DC$，等量代换完美收官！"
+                "name": "角角边（AAS）",
+                "content": "两角和其中一角的对边分别相等的两个三角形全等；全等以后对应边相等。"
               }
             ],
-            "check": "建系精准验算：设 $B(0,0),C(b,0),A(0,b),D(-d,0)\\ (b,d>0)$，将 $\\overrightarrow{AD}=(-d,-b)$ 绕 $A$ 顺时针旋转 $90^\\circ$ 得 $\\overrightarrow{AE}=(-b,d)$，故 $E(-b,b+d)$；直线 $EC$ 过 $E(-b,b+d)$ 与 $C(b,0)$，交 $y$ 轴（直线 $AB$）于中点 $F\\left(0,\\dfrac{b+d}{2}\\right)$，立得 $FB=\\dfrac{b+d}{2}$，$DC=b+d=2FB$ ✓！",
-            "pitfalls": ["没有领会本题“一线三垂直”主线，盲目连结 $BE$ 或作 $AB$ 中点导致绕远路证不出来。"],
-            "summary": "压轴几何题永远记住“前问铺路、后问造模”：前两问给你“一线三垂直”，第三问缺哪条垂线就果断补哪条垂线！"
+            "idea": "过点 $E$ 作 $AB$ 的垂线 $EG$，把 $DC$ 换成线段 $BG$，再证明点 $F$ 是 $BG$ 的中点。",
+            "steps": [
+              {
+                "title": "作辅助线",
+                "work": [
+                  "过点 $E$ 作 $EG\\perp AB$，交 $BA$ 的延长线于点 $G$（图中红色虚线）"
+                ],
+                "why": "前两问都是三个直角。这里在点 $A$、点 $B$ 处各有一个直角，还缺点 $E$ 到直线 $AB$ 的垂线。"
+              },
+              {
+                "title": "证明 $\\angle EAG=\\angle ADB$",
+                "work": [
+                  "$\\because\\angle ABC=90^\\circ$，点 $D$ 在 $CB$ 的延长线上，$\\therefore\\angle DBA=90^\\circ$",
+                  "$\\therefore\\angle ADB+\\angle DAB=90^\\circ$（直角三角形的两个锐角互余）",
+                  "$\\because\\angle DAE=90^\\circ$，点 $G$、$A$、$B$ 在同一直线上，$\\therefore\\angle EAG+\\angle DAB=180^\\circ-90^\\circ=90^\\circ$（平角的定义）",
+                  "$\\therefore\\angle EAG=\\angle ADB$（同角的余角相等）"
+                ],
+                "why": "两个角都与 $\\angle DAB$ 加起来等于 $90^\\circ$，和第 (1) 问的方法一样。"
+              },
+              {
+                "title": "证明 $\\triangle AGE\\cong\\triangle DBA$",
+                "work": [
+                  "在 $\\triangle AGE$ 和 $\\triangle DBA$ 中（第一张图解的蓝色部分）：",
+                  "$\\angle AGE=\\angle DBA=90^\\circ$（垂直的定义；第 2 步已证）",
+                  "$\\angle EAG=\\angle ADB$（第 2 步已证）",
+                  "$AE=DA$（$\\triangle ADE$ 是以 $A$ 为直角顶点的等腰直角三角形）",
+                  "$\\therefore\\triangle AGE\\cong\\triangle DBA$（AAS）",
+                  "$\\therefore AG=DB$，$EG=AB$（全等三角形的对应边相等）"
+                ]
+              },
+              {
+                "title": "证明 $\\triangle EFG\\cong\\triangle CFB$，得到 $FG=FB$",
+                "work": [
+                  "$\\because EG=AB$，$AB=BC$，$\\therefore EG=CB$",
+                  "在 $\\triangle EFG$ 和 $\\triangle CFB$ 中（第二张图解的绿色部分）：",
+                  "$\\angle EGF=\\angle CBF=90^\\circ$（垂直的定义；已知）",
+                  "$\\angle EFG=\\angle CFB$（对顶角相等）",
+                  "$EG=CB$（已证）",
+                  "$\\therefore\\triangle EFG\\cong\\triangle CFB$（AAS）",
+                  "$\\therefore FG=FB$（全等三角形的对应边相等）"
+                ],
+                "why": "要证的结论里有 $2FB$，就要找一条和 $FB$ 相等、又和它连在一起的线段，它就是 $FG$。"
+              },
+              {
+                "title": "用 $BG$ 把两边联系起来",
+                "work": [
+                  "$BG=FB+FG=2FB$（$FG=FB$）",
+                  "$BG=BA+AG=BC+DB=DC$（$BA=BC$，$AG=DB$）",
+                  "$\\therefore DC=2FB$"
+                ],
+                "why": "同一条线段 $BG$ 用两种方法表示，两个结果就相等。"
+              }
+            ],
+            "pitfalls": [
+              "只证了第一对全等就停下。第一对全等得到 $BG=DC$，还要用第二对全等证明 $BG=2FB$。",
+              "直接写“点 $F$ 是 $EC$ 的中点”。题目没有给这个条件，要由 $\\triangle EFG\\cong\\triangle CFB$ 才能得到。"
+            ],
+            "summary": "要证一条线段是另一条的 $2$ 倍，先找一条线段，把它的两半证成相等，再证明整条等于要证的那条。图上已有两个直角时，就补一条垂线，凑成三个直角。",
+            "keys": [
+              {
+                "q": "∠ABC = 90°",
+                "m": "点 $D$ 在 $CB$ 的延长线上，所以 $\\angle ABD$ 也是 $90^\\circ$。",
+                "at": [
+                  [
+                    2,
+                    "$\\because\\angle ABC=90^\\circ$"
+                  ]
+                ]
+              },
+              {
+                "q": "AB = BC",
+                "m": "$BC$ 可以换成 $AB$，把线段都集中到直线 $AB$ 上。",
+                "at": [
+                  [
+                    4,
+                    "$\\because EG=AB$，$AB=BC$"
+                  ],
+                  [
+                    5,
+                    "$BA=BC$"
+                  ]
+                ]
+              },
+              {
+                "q": "以 A 为直角顶点，线段 AD 为直角边向左侧作等腰直角 △ADE",
+                "m": "得到 $\\angle DAE=90^\\circ$ 和 $AE=AD$，一个直角、一组相等的边。",
+                "at": [
+                  [
+                    2,
+                    "$\\because\\angle DAE=90^\\circ$"
+                  ],
+                  [
+                    3,
+                    "$AE=DA$（$\\triangle ADE$ 是以 $A$ 为直角顶点的等腰直角三角形）"
+                  ]
+                ]
+              },
+              {
+                "q": "连接 EC 交 AB 于点 F",
+                "m": "点 $F$ 处有一组对顶角。",
+                "at": [
+                  [
+                    4,
+                    "$\\angle EFG=\\angle CFB$（对顶角相等）"
+                  ]
+                ]
+              },
+              {
+                "goal": true,
+                "q": "求证：DC = 2FB",
+                "m": "想办法找一条线段，它既等于 $DC$，又等于 $2FB$。"
+              }
+            ],
+            "crux": 1,
+            "end": [
+              5,
+              "$\\therefore DC=2FB$"
+            ],
+            "figures": [
+              {
+                "svg": "<svg viewBox=\"0 0 390 335\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"190,140 190,60 30,60\" fill=\"#2563eb\" fill-opacity=\"0.15\" stroke=\"none\"/><polygon points=\"110,300 190,300 190,140\" fill=\"#2563eb\" fill-opacity=\"0.15\" stroke=\"none\"/><path d=\"M190 120A20 20 0 0 0 172.1 131.1\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><path d=\"M130 300A20 20 0 0 0 118.9 282.1\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.6\"/><line x1=\"190\" y1=\"140\" x2=\"190\" y2=\"300\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"110\" y1=\"300\" x2=\"350\" y2=\"300\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"190\" y1=\"140\" x2=\"350\" y2=\"300\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"190\" y1=\"140\" x2=\"110\" y2=\"300\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"190\" y1=\"140\" x2=\"30\" y2=\"60\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"110\" y1=\"300\" x2=\"30\" y2=\"60\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"60\" x2=\"350\" y2=\"300\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"190\" y1=\"140\" x2=\"190\" y2=\"60\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><line x1=\"30\" y1=\"60\" x2=\"190\" y2=\"60\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><path d=\"M200 300L200 290L190 290\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.3\"/><path d=\"M180 60L180 70L190 70\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"1.3\"/><path d=\"M182 136L177.9 144L186 148\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.3\"/><text x=\"202\" y=\"138\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">A</text><text x=\"190\" y=\"318\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">B</text><text x=\"363\" y=\"310\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">C</text><text x=\"102\" y=\"317\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">D</text><text x=\"18\" y=\"60\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">E</text><text x=\"203\" y=\"58\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#e11d48\">G</text><text x=\"178\" y=\"199\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">F</text></svg>",
+                "caption": "作 $EG\\perp AB$，垂足 $G$ 在 $BA$ 的延长线上（红色虚线）。先证两个蓝色三角形全等，得 $AG=DB$，$EG=AB$。",
+                "legend": [
+                  {
+                    "color": "#e11d48",
+                    "style": "dash",
+                    "label": "新作的 $EG$ 和 $BA$ 的延长线 $AG$"
+                  },
+                  {
+                    "color": "#2563eb",
+                    "style": "fill",
+                    "label": "$\\triangle AGE$ 和 $\\triangle DBA$"
+                  },
+                  {
+                    "color": "#16a34a",
+                    "style": "mark",
+                    "label": "$\\angle EAG=\\angle ADB$"
+                  }
+                ]
+              },
+              {
+                "svg": "<svg viewBox=\"0 0 390 335\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"30,60 190,180 190,60\" fill=\"#16a34a\" fill-opacity=\"0.15\" stroke=\"none\"/><polygon points=\"350,300 190,180 190,300\" fill=\"#16a34a\" fill-opacity=\"0.15\" stroke=\"none\"/><line x1=\"190\" y1=\"140\" x2=\"190\" y2=\"300\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"110\" y1=\"300\" x2=\"350\" y2=\"300\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"190\" y1=\"140\" x2=\"350\" y2=\"300\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"190\" y1=\"140\" x2=\"110\" y2=\"300\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"190\" y1=\"140\" x2=\"30\" y2=\"60\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"110\" y1=\"300\" x2=\"30\" y2=\"60\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"60\" x2=\"350\" y2=\"300\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"190\" y1=\"140\" x2=\"190\" y2=\"60\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><line x1=\"30\" y1=\"60\" x2=\"190\" y2=\"60\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><path d=\"M200 300L200 290L190 290\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.3\"/><path d=\"M180 60L180 70L190 70\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"1.3\"/><path d=\"M182 136L177.9 144L186 148\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.3\"/><text x=\"202\" y=\"138\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">A</text><text x=\"190\" y=\"318\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">B</text><text x=\"363\" y=\"310\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">C</text><text x=\"102\" y=\"317\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">D</text><text x=\"18\" y=\"60\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">E</text><text x=\"203\" y=\"58\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#e11d48\">G</text><text x=\"178\" y=\"199\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" text-anchor=\"middle\" fill=\"#1f2937\">F</text></svg>",
+                "caption": "再证两个绿色三角形全等，得 $FG=FB$，所以 $BG=2FB$。",
+                "legend": [
+                  {
+                    "color": "#e11d48",
+                    "style": "dash",
+                    "label": "新作的 $EG$ 和 $BA$ 的延长线 $AG$"
+                  },
+                  {
+                    "color": "#16a34a",
+                    "style": "fill",
+                    "label": "$\\triangle EFG$ 和 $\\triangle CFB$"
+                  }
+                ]
+              }
+            ]
           }
         }
       ]
