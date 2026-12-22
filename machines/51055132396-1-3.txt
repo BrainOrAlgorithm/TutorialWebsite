@@ -1,0 +1,11 @@
+Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz
+  FAIL s/tts-selftest/83f44ac5.mp3: sha256 ba1a1745f7a23b809e67d695b50cfa64fd754e6484b5fd35801a651986df768c expected c2426dbe2ebbc73ae6690c8d07293e1017bf5b6167b395fbf1cd1567ad113c21
+  FAIL s/tts-selftest/a53c068d.mp3: sha256 6c0781faff2f2474c3cf1682d09d0c9e7a7e86ad6da26e2d86825ddf19ed9dc9 expected 8c770eda4e4f4b6f910e75154ddf519021555b75ca63697c5ae34408075fd860
+  FAIL s/tts-selftest/a5c83622.mp3: sha256 a9d5c55a89f58cde1acb1eb9451602a078853172f777c6acbdf56f585d6d97da expected 431273f2dfd9ccac5d2d626695244e01ec980f6bb214a4c84e100e19eeb83881
+  FAIL w/competition.mp3: sha256 2b57207f7d0ea22471e62f09ed044cd758a1f4caca508ccf88190acb8a536a91 expected 167254099d65c1daeb172d8d8f7a8c6f223913323c883772e561bb51c119a412
+  FAIL w/record.mp3: sha256 b1026b590ce46604cd3b3a332004ba35166be813b5d9520099718c6806882bfa expected ca676c3b633616dbe4563877b2076aea4f8b0144489b7d81f338cc9a09ecb840
+  FAIL w/record_n.mp3: sha256 e98c91500deae4abba7a4ea67312e5767fbc61bce8459f34471311d4876494f2 expected None
+  FAIL w/record_v.mp3: sha256 None expected 4db837ef90c4569a6351b25bd73a72700411492175ee5a4badcb3de6706a8bea
+  FAIL w/take-part-in.mp3: sha256 ef8a8b797a85159678555e24c49cdd600b7bcbe6e99cb694588aaf1102eef6c8 expected cbe50301d2558a592a2b102c1b3a1f5a9b2ceb03e84c0a98a61a0e5e7ee65d50
+SELFTEST FAILED — do not generate audio for the site on this machine (README §7)
+CHECK same 6/81, different or extra: 75 ['s/gh-check/03109371.mp3', 's/gh-check/0d06fbdb.mp3', 's/gh-check/0e4c8d5f.mp3', 's/gh-check/11535df3.mp3', 's/gh-check/12a481ee.mp3', 's/gh-check/15348be8.mp3', 's/gh-check/1a16cd70.mp3', 's/gh-check/33eff7e9.mp3', 's/gh-check/36bb2a36.mp3', 's/gh-check/447f08a8.mp3']
