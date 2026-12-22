@@ -1,0 +1,96 @@
+{
+ "id": "R2-014",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "banks",
+   "pos": "n.",
+   "key": "banks",
+   "text": "banks.",
+   "ps": "bˈæŋks .",
+   "file": "audio/w/banks.opus"
+  },
+  {
+   "kind": "w",
+   "w": "four-thousandths",
+   "pos": "num.",
+   "key": "four-thousandths~a4026513",
+   "text": "four-thousandths.",
+   "ps": "fˌɔɹθˈWzəndθs .",
+   "file": "audio/w/four-thousandths~a4026513.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Tang-style",
+   "pos": "adj.",
+   "key": "tang-style~2f26ad45",
+   "text": "Tang-style.",
+   "ps": "tˈæŋ stˈIl .",
+   "file": "audio/w/tang-style~2f26ad45.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "New Year, New Me",
+   "key": "1341d0a2",
+   "text": "New Year, New Me.",
+   "file": "audio/s/R2-014/1341d0a2.opus",
+   "ps": "nˈu jˈɪɹ , nˈu mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mum: Hey, my boy.",
+   "key": "31ea2c8c",
+   "text": "Mum: Hey, my boy.",
+   "file": "audio/s/R2-014/31ea2c8c.opus",
+   "ps": "mˈʌm : hˈA , mI bˈY ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The boy in this story has a magic pen.",
+   "key": "56f0390d",
+   "text": "The boy in this story has a magic pen.",
+   "file": "audio/s/R2-014/56f0390d.opus",
+   "ps": "ðə bˈY ɪn ðɪs stˈɔɹi hæz ɐ mˈæʤɪk pˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "till",
+   "key": "783a87ce",
+   "text": "till.",
+   "file": "audio/s/R2-014/783a87ce.opus",
+   "ps": "tˈɪl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "One day, Gongming Yi saw a cow on the farm.",
+   "key": "a540a120",
+   "text": "One day, Gongming Yi saw a cow on the farm.",
+   "file": "audio/s/R2-014/a540a120.opus",
+   "ps": "wˈʌn dˈA , ɡˌʊŋmˈiŋ jˈi sˈɔ ɐ kˈW ˌɔn ðə fˈɑɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Or will it be forgotten?",
+   "key": "c8cc353d",
+   "text": "Or will it be forgotten?",
+   "file": "audio/s/R2-014/c8cc353d.opus",
+   "ps": "ˌɔɹ wɪl ɪt bi fəɹɡˈɑtᵊn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"They're not mine anymore.\"",
+   "key": "e901fd68",
+   "text": "\"They're not mine anymore.\"",
+   "file": "audio/s/R2-014/e901fd68.opus",
+   "ps": "“ ðˌɛɹ nˌɑt mˈIn ˌɛnimˈɔɹ . ”"
+  }
+ ]
+}
