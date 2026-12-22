@@ -44,9 +44,9 @@
 "4": {
   ask: "问的是：哪一个最适合当这篇文章的标题。标题要说出文章最想讲的事。先看第 3 段 Alice（爱丽丝）明白了什么。",
   m: [
-    ["B|Lunch","就是这个词",15,"Jenny's lunch","文章从 Jenny 的午餐讲起，第 3 段又回到 Jenny's lunch（珍妮的午餐）。B 选项里也有 Lunch（午餐）。","午餐","珍妮的午餐"],
+    ["B|Lunch","就是这个词",15,"Jenny's lunch","第 1 段讲了 Jenny 的午餐，第 3 段又说到 Jenny's lunch（珍妮的午餐）。B 选项里也有 Lunch（午餐）。","午餐","珍妮的午餐"],
     ["B|Love","就是这个词",15,"Jenny's mother's love","这一句说，珍妮的午餐不只是午餐，也是珍妮妈妈的爱。这就是文章最想讲的事。B 选项里也有 Love（爱）。","爱","珍妮妈妈的爱"],
-    ["8|hair","后来才明白",13,"blind","第 1 段说食物里有时有头发，Alice 以为妈妈粗心。第 2 段她发现，这位妈妈是 blind（失明的）。所以她才觉得，这份午餐是妈妈的爱。","头发","失明的"] ],
+    ["8|hair","后来才明白",13,"blind","第 1 段说食物里有时有头发，Alice 以为妈妈粗心。第 2 段她发现，这位妈妈是 blind（失明的）。所以她才觉得，这份午餐也是妈妈的爱。","头发","失明的"] ],
   l: "文章讲的是一份午餐，午餐里有妈妈的爱，所以标题选 B：爱的午餐。",
   w: {
     A: "friends 是“朋友们”，不止一个。原文只写了 Alice 这一个朋友，最想讲的也是妈妈的爱。",
@@ -79,14 +79,14 @@
   w: {
     A: "第 2 段说徒步能让身体更健康（make your body healthier），没有说它能放松眼睛。",
     B: "第 3 段问完“让眼睛解放出来的最佳春季活动”，马上回答 Flying kites（放风筝）。",
-    C: "第 4 段只说了可以去哪里看花，没有说看花能放松眼睛。",
+    C: "第 4 段只说了花的颜色和可以去哪里看花，没有说看花能放松眼睛。",
     D: "原文没有说眼保健操，只说了徒步、放风筝和欣赏花朵。" },
   k: "细节理解：找放松眼睛的活动",
   e: "容易错选 D，因为平时会做眼保健操来放松眼睛，但这篇文章里没有提到它。" },
 "7": {
   ask: "问的是：这篇文章的五段是怎样安排的。先看第 1 段说要讲什么，再看第 2、3、4 段各讲什么，最后看第 5 段。",
   m: [
-    ["8|some of the best activities","包括这三样",9,"Hiking","第 1 段最后一句说，下面是一些最佳活动。这是全文的开头。第 2 段讲第一个活动：Hiking（徒步）。","一些最佳活动","徒步"],
+    ["8|some of the best activities","包括这三样",9,"Hiking","第 1 段最后一句说，下面是一些最佳活动。所以第 1 段是开头，活动都在后面讲。第 2 段讲第一个活动：Hiking（徒步）。","一些最佳活动","徒步"],
     ["8|some of the best activities","包括这三样",12,"Flying kites","第 3 段讲第二个活动：Flying kites（放风筝）。","一些最佳活动","放风筝"],
     ["8|some of the best activities","包括这三样",18,"Enjoying flowers","第 4 段讲第三个活动：Enjoying flowers（欣赏花朵）。第 2、3、4 段各讲一个活动，是同一类，要并排放。","一些最佳活动","欣赏花朵"],
     ["题目|structure","最后是结尾",22,"going out for a school trip","第 5 段不再讲某一个活动。它说，要享受春天，外出参加学校旅行最好。这是全文的结尾，要单独放。","结构","外出参加学校旅行"] ],
@@ -175,7 +175,7 @@
   ask: "问的是：作者写这篇文章是为了什么。不能只看某一句，要看每一段合起来在讲什么。",
   m: [
     ["C|introduce","先说它是谁",3,"My name is DeepSeek","第 1 段先说名字，再说它是什么、住在哪里。这就是在介绍自己。","介绍","我的名字叫 DeepSeek"],
-    ["C|introduce","再说怎样来的",5,"work together to create","第 2 段和第 3 段介绍一个大团队怎样创造它。me（我）指的就是 DeepSeek。","介绍","一起合作来创造"],
+    ["C|introduce","再说怎样来的",5,"work together to create","这一句里的 me（我）就是 DeepSeek。第 2 段和第 3 段介绍了一个大团队怎样创造 DeepSeek。","介绍","一起合作来创造"],
     ["C|introduce","又说能做什么",12,"answering questions","第 4 段介绍它能做的事，比如回答问题。","介绍","回答问题"],
     ["C|introduce","最后说做不到的",22,"can't hug you","第 5 段介绍它做不到的事：不能拥抱你。每一段讲的都是 DeepSeek。","介绍","不能拥抱你"] ],
   l: "每一段都在向读者介绍 DeepSeek，所以选 C。",
@@ -191,7 +191,7 @@
   z: "那么，你知道我们怎样才能阻止它吗",
   m: [
     ["F|it","指的是",2,"online fraud","F 选项里的 it（它），指的是上一句里的 online fraud（网络诈骗）。上一句刚说完网络诈骗，这一句就问怎样阻止它。","它","网络诈骗"],
-    ["F|how","后面给出办法",4,"Move his or her hands","how 是“怎样”，问的是办法。后面的小标题就是第一个办法：让他或她移动双手。再往后还有别的办法。","怎样","让他或她移动双手"] ],
+    ["F|how","后面给出办法",4,"Move his or her hands","how 是“怎样”，问的是办法。后面的小标题就是第一个办法：让他或她移动双手。他或她，指的是和你视频通话的对方。再往后还有别的办法。","怎样","让他或她移动双手"] ],
   l: "上一句说网络诈骗，后面讲办法，中间要问“怎样才能阻止它”，所以填 F。",
   w: {
     A: "“让他或她把脸从左转到右”只是其中一个办法，这里还没有开始讲办法。它填在第 16 空。",
@@ -206,7 +206,7 @@
   ask: "这一空紧跟在小标题的后面。先看小标题说要动哪里，再看后面两句怎样解释。",
   z: "在脸的前面移动双手",
   m: [
-    ["C|Move the hands","就是这件事",4,"Move his or her hands","上一句是小标题，说让他或她移动双手。hands 是“双手”，所以这一空也要说手。","移动双手","让他或她移动双手"],
+    ["C|Move the hands","就是这件事",4,"Move his or her hands","上一句是小标题，说让他或她移动双手。他或她，指的是和你视频通话的对方。hands 是“双手”，所以这一空也要说手。","移动双手","让他或她移动双手"],
     ["C|in front of the face","说明为什么",6,"full face photos","下一句说，犯罪分子经常使用 full face photos（全脸照片）。所以要在脸的前面移动双手，看照片会不会抖动。","在脸的前面","全脸照片"],
     ["C|Move the hands","后面在解释",7,"moving hands","这一句说，moving hands（移动双手）能让全脸照片抖动。它在解释为什么要移动双手。","移动双手","移动双手"] ],
   l: "小标题和后面的解释说的都是移动双手，所以填 C：在脸的前面移动双手。",
@@ -223,7 +223,7 @@
   ask: "这一空单独占一行，是一个小标题。小标题要说出下面那一段讲的办法，所以先看下一句。",
   z: "让他或她把脸从左转到右",
   m: [
-    ["A|face","就是这个词",9,"face","下一句说，请对方把脸来回转动。动的是 face（脸），所以小标题里也要有 face（脸）。","脸","脸"],
+    ["A|face","就是这个词",9,"face","下一句说，请对方把脸左右来回转动。动的是 face（脸），所以小标题里也要有 face（脸）。","脸","脸"],
     ["A|from left to right","意思相同",9,"side to side","from left to right 是“从左到右”，side to side 是“从一边到另一边”。两个说法都是说脸要左右转动。","从左转到右","左右来回"],
     ["____","写法一样",4,"Move his or her hands","这是前面的一个小标题，写的是让对方做一个动作。第 16 空也是小标题，也要写一个动作。","","让他或她移动双手"] ],
   l: "下一句说把脸左右来回转动，所以小标题填 A：让他或她把脸从左转到右。",
@@ -241,7 +241,7 @@
   z: "但是 AI 制作的脸做不到这一点",
   m: [
     ["B|an AI-made face","真假对比",13,"a real person","警察前面说的是 a real person（真人）。B 选项用 But（但是）一转，说到 AI 制作的脸。一真一假，正好对比。","AI 制作的脸","真人"],
-    ["B|this","指的是",13,"change shape","B 选项里的 this（这一点），指的是警察前面说的 change shape（改变形状）。真人的脸会改变形状，AI 制作的脸做不到。","这一点","改变形状"],
+    ["B|this","指的是",13,"change shape","B 选项里的 this（这一点），指的是警察前面说的 change shape（改变形状）。真人的鼻子或脸会改变形状，AI 制作的脸做不到。","这一点","改变形状"],
     ["13|this","指的是",12,"press his or her nose or face","does this 是“这样做”。this（这样）指的是警察让对方做的事：按压自己的鼻子或脸。","这样","按压自己的鼻子或脸"] ],
   l: "真人按压鼻子或脸，形状会改变，AI 制作的脸做不到，所以填 B。",
   w: {
@@ -301,7 +301,7 @@
   k: "选小标题：找反复出现的词",
   e: "容易被 Drawing looks nice（画画看起来不错）带偏，以为作者赞成。But（但是）后面才是作者想说的。" },
 "21": {
-  ask: "要给第 3 段选一个小标题。先看这一段说的是什么动物朋友，再看作者说哪些事不要做。",
+  ask: "要给第 3 段选一个小标题。这一段说的是 animal friends（动物朋友）。看作者说，对动物不要做哪些事。",
   z: "只用你的眼睛看",
   m: [
     ["D|look with your eyes","意思一致",12,"see","这一句说，在大自然中看到动物朋友是件好事。see（看到）是可以做的，也就是用眼睛看。","用你的眼睛看","看到"],
@@ -427,10 +427,10 @@
     ["____","就是这个地方",2,"house","第 1 段说，花种在老人房子的前面。画家后来走近了这些花，所以他经过的就是这座 house（房子）。","","房子"],
     ["____","指的是这里",5,"there","下一句说，画家想，如果自己住在 there（那里），该会有多快乐。there 指的就是本句的这座房子，因为房子才能住。","","那里"] ],
   l: "花在房子前面，画家又想住在那里，所以他经过的是房子，选 house。",
-  r: "house 是可数名词。went by 是“经过”，went 是 go 的过去式，house 放在它后面，说明经过的是什么。前面有 this（这），所以用单数。",
+  r: "house 是可数名词，放在 went by（经过）后面，说明经过的是什么。前面有 this（这），所以用单数。",
   w: {
     A: ["n.","in the park 在公园里","We often see beautiful flowers in the park near our school.","我们常在学校附近的{公园}里看到美丽的花。","花种在老人的房子前面，原文没有说公园。"],
-    B: ["n.","on the street 在街上；walk along the street 沿着街道走","There are many tall trees on both sides of the street.","{街道}两旁有许多高大的树。","街道是走路的地方，不能住。下一句画家想的是住在那里。"],
+    B: ["n.","on the street 在街上；walk along the street 沿着街道走","There are many tall trees on both sides of the street.","{街道}两旁有许多高大的树。","第 1 段说花种在老人的房子（house）前面，画家走近的就是这些花。后面又说想住在那里，能住的是房子。"],
     C: ["n.","in front of the house 在房子前面","There is a small garden behind my uncle's house.","我叔叔的{房子}后面有一个小花园。","花在房子前面，画家又想住在那里，正好是房子。"],
     D: ["n.","on a farm 在农场上","The farmers grow tomatoes and other vegetables on the farm.","农民们在{农场}上种西红柿和其他蔬菜。","花种在老人的房子前面，原文没有说农场。"] },
   k: "名词辨析：看第 1 段的 house",
@@ -442,12 +442,12 @@
     ["them","指的是",5,"the flowers","by them 是“被它们”。them（它们）指的是本句前面的 the flowers（那些花）。","它们","那些花"],
     ["____","同一个词变来的",21,"happiness","第 5 段老人说，这些花带给我们 happiness（快乐）。happiness 就是由 happy 变来的。","","快乐"] ],
   l: "画家被花吸引，觉得住在那里会很快乐，所以选 happy。",
-  r: "happy 是形容词，放在 could be 后面，说明 he（他）的心情。how 放在形容词前面，意思是“多么”，how happy 就是“多么快乐”。",
+  r: "happy 是形容词，说明 he（他）的心情。how 在这里是“多么”，how happy 就是“多么快乐”。how happy 要一起放在 he could be 的前面。",
   w: {
     A: ["adj.","be happy with… 对……满意；feel happy 感到快乐","The children were happy when they saw the flowers.","孩子们看到花时很{快乐}。","被花吸引，想住在那里，心情是快乐的。"],
     B: ["adj.","be worried about… 担心……","She was worried because her flowers didn't grow well.","她的花长得不好，所以她很{担心}。","担心是不好的心情。画家被花吸引，不会觉得住在那里要担心。"],
     C: ["adj.","a strange sound 奇怪的声音","We heard a strange sound outside the window last night.","昨晚我们听到窗外有{奇怪的}声音。","“他会有多奇怪”，和被花吸引连不上。"],
-    D: ["adj.","be surprised at… 对……感到惊讶","I was surprised to see so many flowers in winter.","冬天看到这么多花，我很{惊讶}。","惊讶是因为没有想到。画家想的是住在那里的好处，不是惊讶。"] },
+    D: ["adj.","be surprised at… 对……感到惊讶","I was surprised to see so many flowers in winter.","冬天看到这么多花，我很{惊讶}。","惊讶是因为遇到没想到的事。画家是被花吸引，才想到住在那里，心情是快乐，不是惊讶。"] },
   k: "形容词辨析：看画家的心情",
   e: "容易错选 D，因为下一句说他发现老人看不见，会让人惊讶。但本句说的是他被花吸引时的想法。" },
 "31": {
@@ -498,14 +498,14 @@
   m: [
     ["____","固定搭配",19,"to watch","stop to do sth. 是固定的说法，意思是“停下来去做某事”。这里停下来，是为了看花。","","看"],
     ["them","指的是",17,"flowers","本句的 them（它们），指的是前面说的 flowers（花）。老人说花就像天使，每个人都爱它们。","它们","花"],
-    ["____","画家也这样做",5,"walked near the flowers","第 2 段说，画家经过时走近了那些花。下一句老人又说，画家就是这些人中的一个。所以本句说的是人们停下来看花。","","走近那些花"] ],
+    ["____","画家也这样做",5,"walked near the flowers","第 2 段说，画家经过时走近了那些花。下一句老人对画家说：“我想你就是他们中的一个。”所以本句说的是人们停下来看花。","","走近那些花"] ],
   l: "心中有爱的人会停下来看花，stop to watch 又是固定说法，所以选 stop。",
   r: "stop 是谓语动词，主语是 Many people（许多人）。always 是“总是”，说的是经常发生的事，用一般现在时。people 是复数，所以 stop 用原形，不加 s。",
   w: {
     A: ["v.","ask for help 请求帮助；ask to do sth. 请求做某事","The kids ask to visit the garden every weekend.","孩子们每个周末都{请求}去参观花园。","花种在房子前面，经过就能看到，原文没有说要请求谁。"],
     B: ["v.","learn to do sth. 学习做某事","I want to learn to paint flowers this summer.","今年夏天我想{学习}画花。","看花不用学习，“总是学习看花”说不通。"],
     C: ["v.","stop to do sth. 停下来去做某事","We often stop to take photos of the flowers.","我们常常{停下来}给花拍照。","人们喜欢花，会停下来看，意思通顺。"],
-    D: ["v.","need to do sth. 需要做某事","You need to water these plants twice a week.","你{需要}每周给这些植物浇两次水。","人们看花是因为心中有爱（with love in their heart），不是因为需要。"] },
+    D: ["v.","need to do sth. 需要做某事","You need to water these plants twice a week.","你{需要}每周给这些植物浇两次水。","“总是需要看花”说不通。上一句说每个人都爱花。心中有爱的人是停下来看花，不是需要看花。"] },
   k: "动词辨析：stop to do sth.",
   e: "容易把 stop to watch 想成“停止看”。stop to do 是停下来去做，stop doing 才是停止做。" },
 "35": {

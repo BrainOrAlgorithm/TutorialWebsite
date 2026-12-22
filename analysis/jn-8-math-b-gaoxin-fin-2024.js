@@ -1,0 +1,503 @@
+/* 2024年6月济南市高新区八年级（下）期末数学 · 逐题精讲 */
+(window.QC_ANA = window.QC_ANA || {})["jn-8-math-b-gaoxin-fin-2024"] = { q: {
+"1": { answer: "A",
+  knowledge: [{ name: "中心对称图形", content: "把一个图形绕某一点转 $180^\\circ$，转完和原来的图形完全重合，这个图形就是中心对称图形。判断一个图形是不是中心对称图形时用。" }],
+  keys: [
+    { q: "中心对称图形", m: "要把图形绕中心转 $180^\\circ$，看转完和原来是不是完全一样，不是对折。", at: [[1, "$180^\\circ$"]] }],
+  idea: "每个“卦”都有三行。先想清楚转 $180^\\circ$ 后三行跑到哪里，再逐个比较。",
+  steps: [
+    { title: "看转 180° 后三行的位置", work: ["绕中心转 $180^\\circ$ 后，第一行转到第三行，第三行转到第一行，第二行还在中间", "$\\therefore$ 第一行和第三行一样时，转完才和原来重合（中心对称图形的定义）"], why: "每一行自己左右对称，转 $180^\\circ$ 后样子不变，所以只要比较第一行和第三行。" },
+    { title: "找第一行和第三行一样的图", work: ["A 的第一行是两段短线，第三行也是两段短线", "$\\therefore$ A 是中心对称图形"], why: "另外三个图的第一行和第三行都不一样。" }],
+  crux: 1,
+  options: [
+    { key: "A", correct: true, reason: "第一行、第三行都是两段短线，转 $180^\\circ$ 后和原来重合。" },
+    { key: "B", correct: false, reason: "第一行是两段短线，第三行是一条长线，转 $180^\\circ$ 后长线跑到了最上面。" },
+    { key: "C", correct: false, reason: "第一行是两段短线，第三行是一条长线，转 $180^\\circ$ 后上下两行换了样子。" },
+    { key: "D", correct: false, reason: "第一行是一条长线，第三行是两段短线，转 $180^\\circ$ 后长线跑到了最下面。" }],
+  pitfalls: ["看到图形左右对折能重合就选。左右对折重合是轴对称图形，四个图都能做到，但本题问的是中心对称图形。"],
+  summary: "判断中心对称图形，就把图倒过来看（转 $180^\\circ$），和原来一样才是。" },
+
+"2": { answer: "C",
+  knowledge: [{ name: "用频率估计概率", content: "同一个试验做很多次，某件事发生的频率会稳定在一个常数附近，这个常数就可以当作这件事发生的概率。各种结果的可能性不相等时，常用这个办法。" }],
+  keys: [
+    { q: "频率稳定在 0.75 附近", m: "试验次数很多时，频率稳定在哪个数附近，概率就估计为哪个数。", at: [[1, "$0.75$"]] },
+    { goal: true, q: "估计钉尖朝上的概率", m: "把 $0.75$ 化成分数，再找对应的选项。" }],
+  idea: "频率稳定的那个数就是概率的估计值，把它化成分数。",
+  steps: [
+    { title: "用频率估计概率，再化成分数", work: ["$\\because$ 大量试验中，钉尖朝上的频率稳定在 $0.75$ 附近", "$\\therefore$ 钉尖朝上的概率约为 $0.75$（用频率估计概率）", "$0.75=\\dfrac{75}{100}=\\dfrac{3}{4}$"], why: "“大量”“稳定”这两个词说明，可以用频率估计概率。" }],
+  end: [1, "$0.75=\\dfrac{75}{100}=\\dfrac{3}{4}$"],
+  options: [
+    { key: "A", correct: false, reason: "$\\dfrac{1}{4}=0.25$，是钉尖不朝上的概率：$1-0.75=0.25$。" },
+    { key: "B", correct: false, reason: "以为只有“朝上”“不朝上”两种结果，就各占一半。图钉两种落法的可能性不相等。" },
+    { key: "C", correct: true, reason: "$\\dfrac{3}{4}$ 就是 $0.75$。" },
+    { key: "D", correct: false, reason: "$\\dfrac{2}{5}=0.4$，离 $0.75$ 很远。" }],
+  pitfalls: ["把图钉当成硬币，直接认为概率是 $\\dfrac{1}{2}$，会错选 B。"],
+  summary: "大量重复试验中，频率稳定在哪个数附近，概率就估计为哪个数。" },
+
+"3": { answer: "C",
+  knowledge: [{ name: "因式分解的定义", content: "把一个多项式化成几个整式的积的形式，叫作因式分解。判断时看两点：左边是多项式，右边是几个整式相乘。" },
+    { name: "完全平方公式", content: "$a^2-2ab+b^2=(a-b)^2$。三项式里有两项是平方，另一项是两个底数乘积的 $2$ 倍时用。" }],
+  keys: [
+    { q: "从左边到右边的变形", m: "方向不能反：左边是变形前，右边是变形后。", at: [[1, "右边是几个整式相乘"]] },
+    { q: "属于因式分解", m: "左边要是多项式，右边要是乘积。", at: [[1, "左边是一个多项式"]] }],
+  idea: "先记住因式分解的两条要求，再拿每个选项去对照。",
+  steps: [
+    { title: "写出因式分解的两条要求", work: ["左边是一个多项式（几个单项式的和）", "右边是几个整式相乘，最后一步是乘法或乘方"], why: "题目问“属于因式分解”，要用定义来判断。" },
+    { title: "对照选项 C", work: ["左边 $x^2-4x+4$ 是多项式", "$x^2-4x+4=x^2-2\\cdot x\\cdot2+2^2=(x-2)^2$（完全平方公式）", "$(x-2)^2$ 就是 $(x-2)(x-2)$，是乘积", "$\\therefore$ C 属于因式分解"], why: "两条要求都满足，等号两边也相等。" }],
+  crux: 1,
+  options: [
+    { key: "A", correct: false, reason: "左边 $6a^2b^2$ 只有一项，是单项式，不是多项式。" },
+    { key: "B", correct: false, reason: "方向反了：左边是乘积，右边 $x^2-1$ 是两项相减，这是整式乘法。" },
+    { key: "C", correct: true, reason: "左边是多项式，右边是乘积，等号也成立。" },
+    { key: "D", correct: false, reason: "右边最后还要减 $4$，结果是差，不是乘积。" }],
+  pitfalls: ["看到右边有括号就认为是因式分解，会错选 D。要看右边整个式子最后一步是不是乘法。"],
+  summary: "左边是多项式，右边是乘积，才是因式分解。" },
+
+"4": { answer: "C",
+  knowledge: [{ name: "配方法", content: "二次项系数为 $1$ 时，先把常数项移到右边，再在两边同时加上一次项系数一半的平方，左边就成了完全平方。" }],
+  keys: [
+    { q: "配方法", m: "要把左边变成 $(x-\\ ?\\ )^2$ 的样子。", at: [[2, "两边同时加上 $4$"]] },
+    { q: "x² - 4x - 1 = 0", m: "常数项 $-1$ 要移到右边；一次项系数 $-4$ 的一半是 $-2$。", at: [[1, "$x^2-4x=1$"], [2, "$-4$"]] }],
+  idea: "先移项，再给两边加上同一个数，最后把左边写成平方。",
+  steps: [
+    { title: "把常数项移到右边", work: ["$x^2-4x-1=0$", "$x^2-4x=1$（移项，$-1$ 移到右边变成 $+1$）"], why: "左边只留下含 $x$ 的项，才好配成完全平方。" },
+    { title: "两边加上一次项系数一半的平方", work: ["一次项系数是 $-4$，它的一半是 $-2$，$(-2)^2=4$", "两边同时加上 $4$：$x^2-4x+4=1+4$"], why: "完全平方 $(x-2)^2$ 展开是 $x^2-4x+4$，左边还差一个 $4$。" },
+    { title: "写成平方", work: ["$(x-2)^2=5$（完全平方公式）"], why: "左边 $x^2-4x+4$ 正好是 $(x-2)^2$。" }],
+  crux: 2, end: [3, "$(x-2)^2=5$"],
+  options: [
+    { key: "A", correct: false, reason: "移项时 $-1$ 没有变号，右边算成了 $-1+4=3$。" },
+    { key: "B", correct: false, reason: "$(x+2)^2$ 展开后一次项是 $+4x$，原方程是 $-4x$；右边也没有变号。" },
+    { key: "C", correct: true, reason: "左边加了 $4$，右边也加了 $4$，两边都对。" },
+    { key: "D", correct: false, reason: "$(x-1)^2$ 展开后一次项是 $-2x$，原方程是 $-4x$。" }],
+  check: "把 $(x-2)^2=5$ 展开：$x^2-4x+4=5$，再把 $5$ 移到左边，得 $x^2-4x-1=0$，和原方程一样。",
+  pitfalls: ["只在左边加 $4$，右边忘了加，会得到 $(x-2)^2=1$。"],
+  summary: "配方三步：常数项移到右边，两边加一次项系数一半的平方，左边写成平方。" },
+
+"5": { answer: "C",
+  knowledge: [{ name: "三角形中位线定理", content: "连接三角形两边中点的线段，平行于第三边，并且等于第三边的一半。题目里出现两个中点时用。" },
+    { name: "勾股定理", content: "直角三角形两条直角边的平方和等于斜边的平方。求网格里斜线段的长时用。" }],
+  keys: [
+    { q: "每个小正方形的边长为 1", m: "数格子就能知道水平方向和竖直方向的长。", at: [[2, "向右 $4$ 格，向上 $1$ 格"]] },
+    { q: "点 D，E 分别为 AB，AC 的中点", m: "两个中点连起来是 $\\triangle ABC$ 的中位线，$DE$ 是 $BC$ 的一半。", at: [[1, "$\\because$ 点 $D$、$E$ 分别是 $AB$、$AC$ 的中点"]] },
+    { goal: true, q: "线段 DE 的长", m: "先求 $BC$，再取一半。" }],
+  idea: "先用中点得到 $DE$ 和 $BC$ 的关系，再在网格里求 $BC$。",
+  steps: [
+    { title: "找 DE 和 BC 的关系", work: ["$\\because$ 点 $D$、$E$ 分别是 $AB$、$AC$ 的中点", "$\\therefore DE=\\dfrac{1}{2}BC$（三角形中位线定理）"], why: "看到两个中点，先想到中位线。" },
+    { title: "在网格里求 BC", work: ["从点 $B$ 到点 $C$：向右 $4$ 格，向上 $1$ 格", "$\\therefore BC=\\sqrt{4^2+1^2}=\\sqrt{17}$（勾股定理）"], why: "点 $B$、$C$ 都在格点上，能准确数出格数。" },
+    { title: "求 DE", work: ["$\\therefore DE=\\dfrac{1}{2}\\times\\sqrt{17}=\\dfrac{\\sqrt{17}}{2}$"], why: "把 $BC=\\sqrt{17}$ 代入第 1 步的式子。" }],
+  crux: 1, end: [3, "$\\therefore DE=\\dfrac{1}{2}\\times\\sqrt{17}=\\dfrac{\\sqrt{17}}{2}$"],
+  options: [
+    { key: "A", correct: false, reason: "把点 $E$ 看成比点 $D$ 高 $1$ 格，算成了 $\\sqrt{2^2+1^2}$。点 $E$ 不在格点上，只比点 $D$ 高半格。" },
+    { key: "B", correct: false, reason: "$\\sqrt{7}$ 的 $2$ 倍是 $\\sqrt{28}$，不等于 $BC$ 的长 $\\sqrt{17}$。" },
+    { key: "C", correct: true, reason: "正好是 $BC=\\sqrt{17}$ 的一半。" },
+    { key: "D", correct: false, reason: "求 $BC$ 时用了减法：$\\sqrt{4^2-1^2}=\\sqrt{15}$。$BC$ 是斜边，应该用加法。" }],
+  check: "直接看 $DE$：从点 $D$ 到点 $E$ 向右 $2$ 格、向上 $0.5$ 格，$DE^2=2^2+0.5^2=4.25$；而 $\\left(\\dfrac{\\sqrt{17}}{2}\\right)^2=\\dfrac{17}{4}=4.25$，相同。",
+  pitfalls: ["求出 $BC=\\sqrt{17}$ 就停下，忘了取一半。"],
+  summary: "两个中点连成的线段，先用中位线定理换成第三边，再求第三边。" },
+
+"6": { answer: "C",
+  knowledge: [{ name: "菱形的性质", content: "菱形的四条边相等；两条对角线互相垂直平分。求菱形的对角线时，常用对角线分出的直角三角形。" },
+    { name: "等边三角形的判定", content: "有一个角是 $60^\\circ$ 的等腰三角形是等边三角形。菱形里有 $60^\\circ$ 角时常用。" }],
+  keys: [
+    { q: "菱形 ABCD", m: "四条边相等，两条对角线互相垂直平分。", at: [[1, "$\\because$ 四边形 $ABCD$ 是菱形"], [2, "$\\because AB=AD$"]] },
+    { q: "∠BAD = 60°", m: "$AB=AD$，夹角又是 $60^\\circ$，$\\triangle ABD$ 是等边三角形。", at: [[2, "$\\angle BAD=60^\\circ$"]] },
+    { q: "边长为 4", m: "$AB=4$，它是直角三角形 $AOB$ 的斜边。", at: [[2, "$\\therefore BD=AB=4$"], [3, "$4^2$"]] },
+    { goal: true, q: "对角线 AC 的长", m: "先求 $AC$ 的一半 $AO$，再乘 $2$。" }],
+  idea: "连接两条对角线，得到直角三角形 $AOB$。先求 $BO$，再求 $AO$，最后求 $AC$。",
+  steps: [
+    { title: "连接两条对角线", work: ["连接 $AC$（蓝色虚线）、$BD$（红色虚线），相交于点 $O$", "$\\because$ 四边形 $ABCD$ 是菱形", "$\\therefore AB=AD=4$（菱形的四条边相等）", "$AC\\perp BD$，$AC=2AO$，$BD=2BO$（菱形的对角线互相垂直平分）"], why: "要求对角线的长，就把对角线画出来，用它们分出的直角三角形计算。" },
+    { title: "求 BO", work: ["$\\because AB=AD$，$\\angle BAD=60^\\circ$", "$\\therefore\\triangle ABD$ 是等边三角形（有一个角是 $60^\\circ$ 的等腰三角形是等边三角形）", "$\\therefore BD=AB=4$（等边三角形三边相等）", "$\\therefore BO=\\dfrac{1}{2}BD=\\dfrac{1}{2}\\times4=2$"], why: "$60^\\circ$ 角的两边相等，马上想到等边三角形。" },
+    { title: "求 AO", work: ["$\\because AC\\perp BD$", "$\\therefore\\angle AOB=90^\\circ$（垂直的定义）", "$\\therefore AO=\\sqrt{AB^2-BO^2}=\\sqrt{4^2-2^2}=\\sqrt{12}=2\\sqrt{3}$（勾股定理）"], why: "直角三角形 $AOB$ 里已经知道斜边 $AB=4$、直角边 $BO=2$。" },
+    { title: "求 AC", work: ["$AC=2AO=2\\times2\\sqrt{3}=4\\sqrt{3}$"], why: "点 $O$ 是 $AC$ 的中点。" }],
+  crux: 2, end: [4, "$AC=2AO=2\\times2\\sqrt{3}=4\\sqrt{3}$"],
+  options: [
+    { key: "A", correct: false, reason: "$4$ 是另一条对角线 $BD$ 的长。" },
+    { key: "B", correct: false, reason: "把菱形当成了正方形。角是 $90^\\circ$ 时，对角线才是边长的 $\\sqrt{2}$ 倍。" },
+    { key: "C", correct: true, reason: "$AO=2\\sqrt{3}$，$AC$ 是 $AO$ 的 $2$ 倍。" },
+    { key: "D", correct: false, reason: "$8=AB+BC$。在 $\\triangle ABC$ 中，两边之和大于第三边，$AC$ 一定比 $8$ 小。" }],
+  pitfalls: ["求出 $AO=2\\sqrt{3}$ 就停下，忘了 $AC$ 是 $AO$ 的 $2$ 倍。", "把 $60^\\circ$ 角对着的对角线 $BD$ 当成 $AC$，会错选 A。"],
+  summary: "菱形求对角线：两条对角线都画出来，在分出的直角三角形里用勾股定理，最后别忘了乘 $2$。",
+  figures: [{ svg: "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 380 240'><path d='M30.7 120 L190 212 L190 28 Z' fill='#2563eb' fill-opacity='0.15' stroke='none' stroke-width='0' stroke-linejoin='round'/><path d='M30.7 120 L190 212 L349.3 120 L190 28 Z' fill='none' stroke='#1f2937' stroke-width='1.6' stroke-linejoin='round'/><path d='M190 212 L190 28' fill='none' stroke='#e11d48' stroke-width='1.8' stroke-linejoin='round' stroke-dasharray='6 4'/><path d='M30.7 120 L349.3 120' fill='none' stroke='#2563eb' stroke-width='1.8' stroke-linejoin='round' stroke-dasharray='6 4'/><path d='M190 111 L199 111 L199 120' fill='none' stroke='#1f2937' stroke-width='1.3'/><path d='M53.2 107 A26 26 0 0 1 53.2 133' fill='none' stroke='#16a34a' stroke-width='1.6'/><text x='17.7' y='120' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>A</text><text x='362.3' y='120' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>C</text><text x='190' y='226' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>B</text><text x='190' y='14' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>D</text><text x='202' y='132' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>O</text><text x='74.7' y='111' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='13' fill='#16a34a'>60°</text><text x='102.3' y='178' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='13' fill='#1f2937'>4</text><text x='102.3' y='63' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='13' fill='#1f2937'>4</text></svg>", caption: "两条对角线把菱形分成四个直角三角形，先在直角三角形 AOB 里计算。", legend: [
+    { color: "#e11d48", style: "dash", label: "对角线 $BD$，长 $4$" }, { color: "#2563eb", style: "dash", label: "对角线 $AC$，就是要求的线段" }, { color: "#2563eb", style: "fill", label: "等边三角形 $ABD$" }, { color: "#16a34a", style: "mark", label: "$\\angle BAD=60^\\circ$" }] }] },
+
+"7": { answer: "A",
+  knowledge: [{ name: "异分母分式相加", content: "先把分母因式分解，找到最简公分母，通分后分母不变，分子相加，最后约分。" },
+    { name: "平方差公式", content: "$a^2-b^2=(a+b)(a-b)$。分母是两个平方相减时，用它来因式分解。" }],
+  keys: [
+    { q: "2 / (x² - 1)", m: "$x^2-1$ 能分解成 $(x+1)(x-1)$。", at: [[1, "$x^2-1=(x+1)(x-1)$"]] },
+    { q: "1 / (x + 1)", m: "分母比公分母少一个 $(x-1)$，分子、分母都要乘 $(x-1)$。", at: [[2, "$\\dfrac{1}{x+1}=\\dfrac{x-1}{(x+1)(x-1)}$"]] },
+    { goal: true, q: "化简", m: "结果要约到不能再约。" }],
+  idea: "先分解分母，再通分，然后分子相加，最后约分。",
+  steps: [
+    { title: "把分母因式分解", work: ["$x^2-1=(x+1)(x-1)$（平方差公式）"], why: "分母分解以后，才看得出公分母是 $(x+1)(x-1)$。" },
+    { title: "通分", work: ["$\\dfrac{1}{x+1}=\\dfrac{x-1}{(x+1)(x-1)}$（分子、分母同乘 $x-1$）"], why: "分母相同，分子才能相加。" },
+    { title: "分子相加，再约分", work: ["原式 $=\\dfrac{2}{(x+1)(x-1)}+\\dfrac{x-1}{(x+1)(x-1)}$", "$=\\dfrac{2+x-1}{(x+1)(x-1)}$（分母不变，分子相加）", "$=\\dfrac{x+1}{(x+1)(x-1)}$（合并同类项：$2-1=1$）", "$=\\dfrac{1}{x-1}$（分子、分母同时约去 $x+1$）"], why: "分子加出来是 $x+1$，正好和分母里的 $x+1$ 约掉。" }],
+  crux: 1, end: [3, "$=\\dfrac{1}{x-1}$"],
+  options: [
+    { key: "A", correct: true, reason: "约去 $x+1$ 后，分子剩 $1$，分母剩 $x-1$。" },
+    { key: "B", correct: false, reason: "约分时约错了：分子是 $x+1$，约去的是 $x+1$，分母留下的是 $x-1$。" },
+    { key: "C", correct: false, reason: "约去 $x+1$ 以后分子剩下 $1$，不是 $2$。" },
+    { key: "D", correct: false, reason: "只留下了第一个分式的分子 $2$，漏加第二个分式通分后的分子 $x-1$，约分也约错了。" }],
+  check: "取 $x=2$：原式 $=\\dfrac{2}{3}+\\dfrac{1}{3}=1$。四个选项在 $x=2$ 时依次等于 $1$、$\\dfrac{1}{3}$、$2$、$\\dfrac{2}{3}$，只有 A 等于 $1$。",
+  pitfalls: ["通分时只把第二个分式的分母乘 $(x-1)$，分子还写 $1$，会得到 $\\dfrac{3}{(x+1)(x-1)}$。"],
+  summary: "分式相加：先分解分母，再通分，分子相加后一定看看能不能约分。" },
+
+"8": { answer: "C",
+  knowledge: [{ name: "一元二次方程的定义", content: "$ax^2+bx+c=0$ 是一元二次方程，必须 $a\\neq0$。二次项系数含字母时，要先写这个条件。" },
+    { name: "根的判别式", content: "$\\Delta=b^2-4ac$。$\\Delta>0$ 时有两个不相等的实数根，$\\Delta=0$ 时有两个相等的实数根，$\\Delta<0$ 时没有实数根。所以“有实数根”就是 $\\Delta\\geq0$。" }],
+  keys: [
+    { q: "一元二次方程", m: "二次项系数 $k$ 不能是 $0$，这一条最容易漏。", at: [[1, "$\\therefore k\\neq0$"]] },
+    { q: "kx² - x + 1 = 0", m: "对照 $ax^2+bx+c=0$，得 $a=k$，$b=-1$，$c=1$。", at: [[2, "$a=k$，$b=-1$，$c=1$"]] },
+    { q: "有实数根", m: "两个根相等也算有实数根，所以是 $\\Delta\\geq0$，要带等号。", at: [[2, "$\\therefore\\Delta\\geq0$"]] },
+    { goal: true, q: "k 的取值范围", m: "两个条件要同时满足。" }],
+  idea: "先由“一元二次方程”写出 $k\\neq0$，再由“有实数根”列不等式，最后合在一起。",
+  steps: [
+    { title: "二次项系数不能为 0", work: ["$\\because kx^2-x+1=0$ 是一元二次方程", "$\\therefore k\\neq0$（一元二次方程的定义）"], why: "$k=0$ 时方程变成 $-x+1=0$，只是一元一次方程。" },
+    { title: "用判别式列不等式", work: ["$a=k$，$b=-1$，$c=1$", "$\\Delta=b^2-4ac=(-1)^2-4\\cdot k\\cdot1=1-4k$", "$\\because$ 方程有实数根", "$\\therefore\\Delta\\geq0$（根的判别式）", "$\\therefore1-4k\\geq0$"], why: "题目说“有实数根”，没有说“不相等”，所以要带等号。" },
+    { title: "解不等式", work: ["$-4k\\geq-1$（移项）", "$k\\leq\\dfrac{1}{4}$（两边同除以 $-4$，不等号方向改变）"], why: "除以负数时，不等号要改变方向。" },
+    { title: "合并两个条件", work: ["$k\\leq\\dfrac{1}{4}$ 且 $k\\neq0$"], why: "数轴上，$\\dfrac{1}{4}$ 处是实心点，表示能取；$0$ 处是空心点，表示要去掉。" }],
+  crux: 2, end: [4, "$k\\leq\\dfrac{1}{4}$"],
+  options: [
+    { key: "A", correct: false, reason: "除以 $-4$ 时忘了改变不等号方向，还漏了等号。" },
+    { key: "B", correct: false, reason: "漏了等号。$k=\\dfrac{1}{4}$ 时方程有两个相等的实数根，也满足题意。" },
+    { key: "C", correct: true, reason: "$\\Delta\\geq0$ 和 $k\\neq0$ 两个条件都写全了。" },
+    { key: "D", correct: false, reason: "漏了等号，也漏了 $k\\neq0$。" }],
+  check: "试一个边界值：$k=\\dfrac{1}{4}$ 时，方程是 $\\dfrac{1}{4}x^2-x+1=0$，两边乘 $4$ 得 $x^2-4x+4=0$，即 $(x-2)^2=0$，$x_1=x_2=2$，有实数根，所以 $\\dfrac{1}{4}$ 能取。",
+  pitfalls: ["看到“有实数根”就写 $\\Delta>0$，漏掉两个根相等的情况。", "只解不等式，忘了 $k\\neq0$。"],
+  summary: "二次项系数带字母又说有实数根，要写两条：系数不等于 $0$，$\\Delta\\geq0$。",
+  figures: [{ svg: "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 120'><path d='M18 70 L379 70' fill='none' stroke='#1f2937' stroke-width='1.3' stroke-linejoin='round'/><path d='M379 70 L370.7 66.5 L370.7 73.5 Z' fill='#1f2937'/><text x='387' y='84' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>k</text><path d='M217.5 70 L217.5 46 L18 46' fill='none' stroke='#e11d48' stroke-width='1.8' stroke-linejoin='round'/><path d='M75 70 L75 65' fill='none' stroke='#1f2937' stroke-width='1.3' stroke-linejoin='round'/><path d='M265 70 L265 65' fill='none' stroke='#1f2937' stroke-width='1.3' stroke-linejoin='round'/><path d='M360 70 L360 65' fill='none' stroke='#1f2937' stroke-width='1.3' stroke-linejoin='round'/><text x='75' y='86' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='13' fill='#1f2937'>−0.5</text><text x='265' y='86' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='13' fill='#1f2937'>0.5</text><text x='360' y='86' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='13' fill='#1f2937'>1</text><text x='170' y='86' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='13' fill='#1f2937'>0</text><circle cx='170' cy='70' r='4.5' fill='#fff' stroke='#e11d48' stroke-width='1.6'/><circle cx='217.5' cy='70' r='4.5' fill='#e11d48' stroke='#e11d48' stroke-width='1.6'/><text x='217.5' y='86' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='13' fill='#1f2937'>1</text><text x='217.5' y='103' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='13' fill='#1f2937'>4</text><path d='M211.5 94 h12' stroke='#1f2937' stroke-width='1.1'/></svg>", caption: "k 的取值范围在数轴上的表示：从 1/4 往左，去掉 0。", legend: [
+    { color: "#e11d48", style: "solid", label: "$k$ 能取的范围" }, { color: "#e11d48", style: "mark", label: "实心点表示能取 $\\dfrac{1}{4}$，空心点表示不能取 $0$" }] }] },
+
+"9": { answer: "C",
+  knowledge: [{ name: "平行四边形的性质与判定", content: "平行四边形对边平行且相等；两组对边分别平行的四边形是平行四边形。要把一条线段的长换到另一条线段上时常用。" },
+    { name: "等角对等边", content: "在一个三角形中，相等的两个角所对的边相等。知道两个角相等，要求边长时用。" }],
+  keys: [
+    { q: "平行四边形 ABCD", m: "$AB\\parallel CD$，$AB=CD$。", at: [[1, "$\\because$ 四边形 $ABCD$ 是平行四边形"]] },
+    { q: "∠ABC = ∠F", m: "把 $\\angle ABC$ 换成 $\\triangle ECF$ 里的角，就能得到等腰三角形。", at: [[3, "$\\because\\angle ABC=\\angle F$"]] },
+    { q: "AE ∥ BD", m: "再加上 $AB\\parallel DE$，四边形 $ABDE$ 是平行四边形。", at: [[2, "$\\because AE\\parallel BD$"]] },
+    { q: "AB = 3", m: "$CD$ 和 $DE$ 都等于 $AB$。", at: [[1, "$CD=AB=3$"], [2, "$\\therefore DE=AB=3$"]] },
+    { goal: true, q: "EF 的长", m: "证明 $EF=CE$，再求 $CE$。" }],
+  idea: "$CE$ 由 $CD$、$DE$ 两段组成，先分别求这两段，再证明 $EF=CE$。",
+  steps: [
+    { title: "求 CD", work: ["$\\because$ 四边形 $ABCD$ 是平行四边形", "$\\therefore AB\\parallel CD$，$CD=AB=3$（平行四边形对边平行且相等）"], why: "已知的长度只有 $AB=3$，先看它能换到哪条线段上。" },
+    { title: "求 DE", work: ["$\\because$ 点 $E$ 在 $CD$ 的延长线上，$AB\\parallel CD$", "$\\therefore AB\\parallel DE$", "$\\because AE\\parallel BD$", "$\\therefore$ 四边形 $ABDE$ 是平行四边形（两组对边分别平行的四边形是平行四边形）", "$\\therefore DE=AB=3$（平行四边形对边相等）"], why: "$AE\\parallel BD$ 和 $AB\\parallel DE$ 合起来，正好是一个平行四边形的两组对边。" },
+    { title: "证明 EF = CE", work: ["$\\because AB\\parallel CD$", "$\\therefore\\angle ABC=\\angle ECF$（两直线平行，同位角相等）", "$\\because\\angle ABC=\\angle F$", "$\\therefore\\angle ECF=\\angle F$（等量代换）", "$\\therefore EF=CE$（等角对等边）"], why: "在 $\\triangle ECF$ 中，$\\angle F$ 对着 $CE$，$\\angle ECF$ 对着 $EF$，两个角相等，这两条边就相等。" },
+    { title: "求 EF", work: ["$CE=CD+DE=3+3=6$", "$\\therefore EF=CE=6$"], why: "点 $D$ 在线段 $CE$ 上，两段加起来就是 $CE$。" }],
+  crux: 3, end: [4, "$\\therefore EF=CE=6$"],
+  options: [
+    { key: "A", correct: false, reason: "$EF=CE$，$CE$ 由两段 $3$ 组成，不会是 $4$。" },
+    { key: "B", correct: false, reason: "套用了边长 $3$、$4$、$5$ 的直角三角形，但题目里没有直角。" },
+    { key: "C", correct: true, reason: "$EF=CE$，$CE$ 是 $AB$ 的 $2$ 倍。" },
+    { key: "D", correct: false, reason: "$CE$ 只有 $CD$、$DE$ 两段，每段都是 $3$，凑不成 $8$。" }],
+  pitfalls: ["只看到 $CD=3$，漏了 $DE$ 这一段，会得到 $EF=3$。"],
+  summary: "平行四边形里求线段：用对边相等把已知长度换过去，再用相等的角找等腰三角形。" },
+
+"10": { answer: "B",
+  knowledge: [{ name: "旋转的性质", content: "旋转前后，对应线段相等，对应线段的夹角等于旋转角。看到旋转 $60^\\circ$，常再找一个 $60^\\circ$ 角来凑全等三角形。" },
+    { name: "垂线段最短", content: "直线外一点到直线上各点的连线中，垂线段最短。一个端点固定、另一个端点在直线上移动，求最短长度时用。" },
+    { name: "含 30° 角的直角三角形", content: "直角三角形中，$30^\\circ$ 角所对的直角边等于斜边的一半。" }],
+  keys: [
+    { q: "∠ACB = 90°，∠A = 30°，BC = 4", m: "能算出 $\\angle ABC=60^\\circ$，$AB=8$，$AB$ 的一半正好等于 $BC$。", at: [[1, "$\\because\\angle ACB=90^\\circ$，$\\angle A=30^\\circ$"], [3, "$\\angle A=30^\\circ$"]] },
+    { q: "点 E 是边 AC 上一点", m: "点 $E$ 只能在 $AC$ 上移动，$DE$ 最短时 $DE\\perp AC$。", at: [[3, "$\\because$ 点 $E$ 在 $AC$ 上移动"]] },
+    { q: "将 BE 绕点 B 顺时针旋转 60° 到点 F", m: "$BE=BF$，$\\angle EBF=60^\\circ$。", at: [[2, "$\\therefore BE=BF$，$\\angle EBF=60^\\circ$"]] },
+    { goal: true, q: "CF 长的最小值", m: "$CF$ 不好直接求，换成和它相等的线段 $DE$。" }],
+  idea: "点 $F$ 跟着点 $E$ 移动，$CF$ 不好直接看。取 $AB$ 的中点 $D$，证明 $CF=DE$，再求 $DE$ 的最小值。",
+  steps: [
+    { title: "取 AB 的中点 D，找到相等的边", work: ["取 $AB$ 的中点 $D$，连接 $DE$（红色虚线）", "$\\because\\angle ACB=90^\\circ$，$\\angle A=30^\\circ$", "$\\therefore\\angle ABC=90^\\circ-30^\\circ=60^\\circ$（直角三角形两锐角互余）", "$AB=2BC=2\\times4=8$（直角三角形中，$30^\\circ$ 角所对的直角边等于斜边的一半）", "$\\therefore BD=AD=\\dfrac{1}{2}AB=4$", "$\\therefore BD=BC$（都等于 $4$）"], why: "旋转角是 $60^\\circ$，$\\angle ABC$ 也是 $60^\\circ$。只要在 $AB$ 上取一段等于 $BC$，就能凑出全等三角形。" },
+    { title: "证明 CF = DE", work: ["$\\because BE$ 绕点 $B$ 顺时针旋转 $60^\\circ$ 得到 $BF$", "$\\therefore BE=BF$，$\\angle EBF=60^\\circ$（旋转的性质）", "$\\because\\angle DBE=60^\\circ-\\angle EBC$，$\\angle CBF=60^\\circ-\\angle EBC$", "$\\therefore\\angle DBE=\\angle CBF$", "在 $\\triangle DBE$ 和 $\\triangle CBF$ 中，$BD=BC$，$\\angle DBE=\\angle CBF$，$BE=BF$", "$\\therefore\\triangle DBE\\cong\\triangle CBF$（SAS）", "$\\therefore DE=CF$（全等三角形对应边相等）"], why: "$\\angle ABC$ 和 $\\angle EBF$ 都是 $60^\\circ$，都减去公共的 $\\angle EBC$，剩下的角就相等。" },
+    { title: "求 DE 的最小值", work: ["$\\because$ 点 $E$ 在 $AC$ 上移动，点 $D$ 不动", "$\\therefore$ 当 $DE\\perp AC$ 时，$DE$ 最短（垂线段最短）", "此时在直角三角形 $ADE$ 中，$\\angle A=30^\\circ$，$AD=4$", "$\\therefore DE=\\dfrac{1}{2}AD=\\dfrac{1}{2}\\times4=2$（直角三角形中，$30^\\circ$ 角所对的直角边等于斜边的一半）", "$\\therefore CF$ 长的最小值是 $2$"], why: "$DE$ 的一端 $D$ 固定，另一端 $E$ 在直线 $AC$ 上，正好能用垂线段最短。" }],
+  crux: 1, end: [3, "$2$"],
+  options: [
+    { key: "A", correct: false, reason: "$\\sqrt{3}<2$，而 $DE$ 最短也有 $2$，$CF$ 取不到这么短。" },
+    { key: "B", correct: true, reason: "$CF=DE$，$DE\\perp AC$ 时 $DE=2$。" },
+    { key: "C", correct: false, reason: "$2\\sqrt{2}>2$，点 $E$ 移到 $DE\\perp AC$ 的位置时，$CF$ 还能更短。" },
+    { key: "D", correct: false, reason: "$2\\sqrt{3}$ 是点 $C$ 到 $AB$ 的距离，不是点 $D$ 到 $AC$ 的距离。" }],
+  pitfalls: ["以为 $BE$ 最短时 $CF$ 也最短，就让点 $E$ 与点 $C$ 重合。这时 $\\triangle BCF$ 是等边三角形，$CF=4$，不是最小值。"],
+  summary: "求旋转后线段的最小值：先用全等把它换成“定点到直线上动点”的线段，再用垂线段最短。",
+  figures: [{ svg: "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 460 320'><path d='M28 250 L88 146.1 L148 133 Z' fill='#e11d48' fill-opacity='0.12' stroke='none' stroke-width='0' stroke-linejoin='round'/><path d='M28 250 L148 250 L189.3 295.4 Z' fill='#2563eb' fill-opacity='0.15' stroke='none' stroke-width='0' stroke-linejoin='round'/><path d='M148 42.2 L28 250 L148 250 Z' fill='none' stroke='#1f2937' stroke-width='1.6' stroke-linejoin='round'/><path d='M28 250 L148 133' fill='none' stroke='#1f2937' stroke-width='1.6' stroke-linejoin='round'/><path d='M28 250 L189.3 295.4' fill='none' stroke='#1f2937' stroke-width='1.6' stroke-linejoin='round'/><path d='M148 250 L189.3 295.4' fill='none' stroke='#2563eb' stroke-width='2' stroke-linejoin='round'/><path d='M88 146.1 L148 133' fill='none' stroke='#e11d48' stroke-width='1.8' stroke-linejoin='round' stroke-dasharray='6 4'/><path d='M139 250 L139 241 L148 241' fill='none' stroke='#1f2937' stroke-width='1.3'/><text x='148' y='29.2' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>A</text><text x='16' y='252' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>B</text><text x='160' y='254' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>C</text><text x='161' y='133' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>E</text><text x='76' y='140.1' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>D</text><text x='202.3' y='299.4' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>F</text><circle cx='88' cy='146.1' r='3' fill='#e11d48' stroke='#e11d48' stroke-width='1.6'/><path d='M40 229.2 A24 24 0 0 1 45.2 233.2' fill='none' stroke='#16a34a' stroke-width='1.6'/><path d='M52 250 A24 24 0 0 1 51.1 256.5' fill='none' stroke='#16a34a' stroke-width='1.6'/><text x='106' y='310' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='13' fill='#1f2937'>E 在一般位置</text><path d='M258 250 L318 146.1 L378 146.1 Z' fill='#e11d48' fill-opacity='0.12' stroke='none' stroke-width='0' stroke-linejoin='round'/><path d='M258 250 L378 250 L408 302 Z' fill='#2563eb' fill-opacity='0.15' stroke='none' stroke-width='0' stroke-linejoin='round'/><path d='M378 42.2 L258 250 L378 250 Z' fill='none' stroke='#1f2937' stroke-width='1.6' stroke-linejoin='round'/><path d='M258 250 L378 146.1' fill='none' stroke='#1f2937' stroke-width='1.6' stroke-linejoin='round'/><path d='M258 250 L408 302' fill='none' stroke='#1f2937' stroke-width='1.6' stroke-linejoin='round'/><path d='M378 250 L408 302' fill='none' stroke='#2563eb' stroke-width='2' stroke-linejoin='round'/><path d='M318 146.1 L378 146.1' fill='none' stroke='#e11d48' stroke-width='1.8' stroke-linejoin='round' stroke-dasharray='6 4'/><path d='M369 250 L369 241 L378 241' fill='none' stroke='#1f2937' stroke-width='1.3'/><path d='M369 146.1 L369 137.1 L378 137.1' fill='none' stroke='#e11d48' stroke-width='1.3'/><text x='378' y='29.2' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>A</text><text x='246' y='252' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>B</text><text x='390' y='254' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>C</text><text x='391' y='146.1' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>E</text><text x='306' y='140.1' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>D</text><text x='421' y='306' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>F</text><circle cx='318' cy='146.1' r='3' fill='#e11d48' stroke='#e11d48' stroke-width='1.6'/><path d='M270 229.2 A24 24 0 0 1 276.1 234.3' fill='none' stroke='#16a34a' stroke-width='1.6'/><path d='M282 250 A24 24 0 0 1 280.7 257.9' fill='none' stroke='#16a34a' stroke-width='1.6'/><text x='336' y='314' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='13' fill='#1f2937'>DE ⊥ AC 时</text></svg>", caption: "左图：两个淡色三角形全等，所以 CF = DE。右图：DE ⊥ AC 时，DE 最短，CF 也最短。", legend: [
+    { color: "#e11d48", style: "dash", label: "新连的线段 $DE$（$D$ 是 $AB$ 的中点）" }, { color: "#2563eb", style: "solid", label: "要求最小值的线段 $CF$" }, { color: "#16a34a", style: "mark", label: "相等的角：$\\angle DBE=\\angle CBF$" }] }] },
+
+"11": { answer: "$(m+4)(m-4)$",
+  knowledge: [{ name: "平方差公式", content: "$a^2-b^2=(a+b)(a-b)$。式子只有两项，两项都是平方，中间是减号时用。" }],
+  keys: [
+    { q: "m² - 16", m: "$16=4^2$，式子是两个平方相减。", at: [[1, "$m^2-16=m^2-4^2$"]] },
+    { goal: true, q: "分解因式", m: "结果要写成乘积。" }],
+  idea: "先把 $16$ 写成 $4^2$，再用平方差公式。",
+  steps: [
+    { title: "写成平方差，再套公式", work: ["$m^2-16=m^2-4^2$", "$=(m+4)(m-4)$（平方差公式）"], why: "两项、都是平方、中间是减号，这三个特点提醒我们用平方差公式。" }],
+  end: [1, "$=(m+4)(m-4)$"],
+  check: "乘回去：$(m+4)(m-4)=m^2-4m+4m-16=m^2-16$，和原式一样。",
+  pitfalls: ["写成 $(m-4)^2$。$(m-4)^2$ 展开是 $m^2-8m+16$，和原式不一样。"],
+  summary: "两个平方相减，分解成“两数和”乘“两数差”。" },
+
+"12": { answer: "$\\dfrac{1}{3}$",
+  knowledge: [{ name: "等可能事件的概率", content: "所有结果的可能性相等时，概率 $=$ 符合要求的结果数 $\\div$ 所有结果数。" }],
+  keys: [
+    { q: "四座餐桌", m: "一共 $4$ 个座位，一人坐下后还剩 $3$ 个。", at: [[1, "还剩 $2$、$3$、$4$ 号这 $3$ 个座位"]] },
+    { q: "随意落座", m: "每个空座位被选到的可能性相同。", at: [[2, "可能性相等"]] },
+    { goal: true, q: "小月坐在小梅正对面", m: "找出小梅对面的座位有几个。" }],
+  idea: "先让小梅坐好，再看小月有几个座位可选，其中几个在小梅正对面。",
+  steps: [
+    { title: "先固定小梅的座位", work: ["桌子两边各有 $2$ 个座位，把小梅坐的座位记作 $1$ 号，对面的座位记作 $3$ 号", "小梅坐下后，还剩 $2$、$3$、$4$ 号这 $3$ 个座位"], why: "四个座位的位置都一样，小梅坐哪一个都不影响结果，所以先把她固定下来。" },
+    { title: "求概率", work: ["小月坐 $2$、$3$、$4$ 号，共 $3$ 种结果，可能性相等", "坐在小梅正对面的只有 $3$ 号，共 $1$ 种结果", "$\\therefore$ 小月坐在小梅正对面的概率是 $\\dfrac{1}{3}$"], why: "小月不能再坐小梅的座位，所以分母是 $3$，不是 $4$。" }],
+  crux: 1, end: [2, "$\\dfrac{1}{3}$"],
+  check: "把两个人的座位都列出来：小梅有 $4$ 种坐法，小月有 $3$ 种坐法，共 $4\\times3=12$ 种。小梅的每种坐法只对应 $1$ 个正对面，共 $4$ 种，概率是 $\\dfrac{4}{12}=\\dfrac{1}{3}$。",
+  pitfalls: ["把小梅已经坐的座位也算进去，会得到 $\\dfrac{1}{4}$。"],
+  summary: "两个人选座位，先固定一个人，再数另一个人有几种选法。",
+  figures: [{ svg: "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 230'><rect x='70' y='70' width='220' height='90' rx='6' fill='#e5e7eb' fill-opacity='0.7' stroke='#1f2937' stroke-width='1.2'/><text x='180' y='115' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='15' fill='#1f2937'>餐桌</text><rect x='105' y='20' width='40' height='36' rx='5' fill='#e11d48' fill-opacity='0.15' stroke='#e11d48' stroke-width='1.6'/><text x='125' y='38' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='16' fill='#e11d48'>1</text><text x='97' y='38' text-anchor='end' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='13' fill='#e11d48'>小梅</text><rect x='215' y='20' width='40' height='36' rx='5' fill='#2563eb' fill-opacity='0.15' stroke='#2563eb' stroke-width='1.6'/><text x='235' y='38' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='16' fill='#2563eb'>2</text><rect x='105' y='174' width='40' height='36' rx='5' fill='#16a34a' fill-opacity='0.15' stroke='#16a34a' stroke-width='1.6'/><text x='125' y='192' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='16' fill='#16a34a'>3</text><text x='97' y='192' text-anchor='end' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='13' fill='#16a34a'>正对面</text><rect x='215' y='174' width='40' height='36' rx='5' fill='#2563eb' fill-opacity='0.15' stroke='#2563eb' stroke-width='1.6'/><text x='235' y='192' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='16' fill='#2563eb'>4</text><path d='M125 60 L125 170' fill='none' stroke='#16a34a' stroke-width='1.8' stroke-linejoin='round' stroke-dasharray='6 4'/><path d='M125 170 L128.5 161.7 L121.5 161.7 Z' fill='#16a34a'/></svg>", caption: "从上往下看餐桌：小梅坐 1 号，小月可以坐 2、3、4 号。", legend: [
+    { color: "#e11d48", style: "fill", label: "小梅的座位" }, { color: "#16a34a", style: "fill", label: "小梅正对面的座位" }, { color: "#2563eb", style: "fill", label: "另外两个空座位" }] }] },
+
+"13": { answer: "$(8,4)$",
+  knowledge: [{ name: "平行四边形的性质", content: "平行四边形的对边平行且相等。在坐标系里，对边平行且相等，说明两条对边上点的坐标变化相同。" }],
+  keys: [
+    { q: "平行四边形 ABCD", m: "$BC\\parallel AD$，$BC=AD$。", at: [[1, "$\\because$ 四边形 $ABCD$ 是平行四边形"]] },
+    { q: "点 B(2, 4)", m: "点 $C$ 和点 $B$ 一样高，纵坐标都是 $4$。", at: [[2, "$2+6=8$"]] },
+    { q: "顶点 A 与平面直角坐标系的原点 O 重合", m: "点 $A$ 的坐标是 $(0,0)$，$AD$ 在 $x$ 轴上。", at: [[1, "$A(0,0)$"]] },
+    { q: "点 D(6, 0)", m: "$AD$ 的长是 $6$。", at: [[1, "$AD=6-0=6$"]] },
+    { goal: true, q: "点 C 的坐标", m: "从点 $B$ 向右走 $BC$ 的长，就到点 $C$。" }],
+  idea: "先求 $AD$ 的长，再由 $BC$ 和 $AD$ 平行且相等，从点 $B$ 走到点 $C$。",
+  steps: [
+    { title: "求 BC 的长", work: ["$\\because A(0,0)$，$D(6,0)$", "$\\therefore AD=6-0=6$，$AD$ 在 $x$ 轴上", "$\\because$ 四边形 $ABCD$ 是平行四边形", "$\\therefore BC=AD=6$，$BC\\parallel AD$（平行四边形的对边平行且相等）"], why: "点 $C$ 在 $BC$ 上，知道 $BC$ 的长和方向，就能找到点 $C$。" },
+    { title: "从点 B 走到点 C", work: ["$\\because BC\\parallel x$ 轴，点 $C$ 在点 $B$ 的右边", "$\\therefore$ 点 $C$ 的横坐标是 $2+6=8$，纵坐标和点 $B$ 相同，是 $4$", "$\\therefore C(8,4)$"], why: "向右走只改变横坐标，纵坐标不变。" }],
+  crux: 1, end: [2, "$\\therefore C(8,4)$"],
+  check: "平行四边形的对角线互相平分：$AC$ 的中点是 $\\left(\\dfrac{0+8}{2},\\dfrac{0+4}{2}\\right)$，即 $(4,2)$；$BD$ 的中点是 $\\left(\\dfrac{2+6}{2},\\dfrac{4+0}{2}\\right)$，也是 $(4,2)$，两个中点重合。",
+  pitfalls: ["直接把点 $D$ 的横坐标 $6$ 当作点 $C$ 的横坐标，写成 $(6,4)$。点 $B$ 的横坐标是 $2$，要从 $2$ 开始再向右走 $6$。"],
+  summary: "坐标系里的平行四边形，一组对边怎么走，另一组对边就怎么走。" },
+
+"14": { answer: "$1000(1-x)^2=810$",
+  knowledge: [{ name: "平均降低率", content: "原来的量是 $a$，每次降低的百分率都是 $x$，降低两次后是 $a(1-x)^2$。题目出现“连续两次”“平均每次降价”时用。" }],
+  keys: [
+    { q: "原价为 1000 元", m: "第一次降价从 $1000$ 元开始算。", at: [[1, "$1000(1-x)$"]] },
+    { q: "连续两次降价", m: "第二次降价从第一次降完的价格开始算，不是从 $1000$ 元算。", at: [[2, "$1000(1-x)(1-x)=1000(1-x)^2$"]] },
+    { q: "后为 810 元", m: "两次降价后的式子等于 $810$。", at: [[2, "$\\therefore1000(1-x)^2=810$"]] },
+    { goal: true, q: "列出方程", m: "只列方程，不用解。" }],
+  idea: "先写第一次降价后的价格，再写第二次降价后的价格，让它等于 $810$ 元。",
+  steps: [
+    { title: "写第一次降价后的价格", work: ["第一次降了 $1000x$ 元", "第一次降价后的价格是 $1000-1000x=1000(1-x)$ 元"], why: "$x$ 是百分率，降掉的钱是原价乘 $x$。" },
+    { title: "写第二次降价后的价格，列方程", work: ["第二次降价后的价格是 $1000(1-x)(1-x)=1000(1-x)^2$ 元", "$\\because$ 两次降价后是 $810$ 元", "$\\therefore1000(1-x)^2=810$"], why: "第二次是在 $1000(1-x)$ 元的基础上降价，所以再乘一个 $(1-x)$。" }],
+  crux: 2, end: [2, "$\\therefore1000(1-x)^2=810$"],
+  check: "试 $x=10\\%$：第一次降价后是 $1000\\times0.9=900$ 元，第二次降价后是 $900\\times0.9=810$ 元，和题目一致。",
+  pitfalls: ["写成 $1000(1-2x)=810$。这样写是把两次都按原价 $1000$ 元降价，不对。"],
+  summary: "连续两次降低同样的百分率：原来的量乘 $(1-x)^2$ 等于后来的量。" },
+
+"15": { answer: "$1$",
+  knowledge: [{ name: "矩形的性质", content: "矩形的四个角都是直角。题目说某个四边形是矩形时，先写出一个直角。" },
+    { name: "含 30° 角的直角三角形", content: "直角三角形中，$30^\\circ$ 角所对的直角边等于斜边的一半。" }],
+  keys: [
+    { q: "都是边长为 1 的等边三角形", m: "$AB=1$，$\\angle ABC=60^\\circ$。", at: [[1, "$\\angle ABC=60^\\circ$"], [2, "$2\\times1=2$"]] },
+    { q: "将 △DBC 沿 BC 方向平移到 △D₁B₁C₁ 的位置", m: "平移不改变长度，$B_1C_1=BC=1$，点 $B$、$B_1$、$C_1$ 在同一条直线上。", at: [[3, "$\\therefore B_1C_1=BC=1$"]] },
+    { q: "四边形 ABD₁C₁ 为矩形", m: "$\\angle BAC_1=90^\\circ$，$\\triangle ABC_1$ 是直角三角形。", at: [[1, "$\\therefore\\angle BAC_1=90^\\circ$"]] },
+    { goal: true, q: "平移距离 BB₁", m: "$BB_1=BC_1-B_1C_1$，先求 $BC_1$。" }],
+  idea: "先由矩形得到直角三角形 $ABC_1$，求出 $BC_1$，再减去 $B_1C_1$。",
+  steps: [
+    { title: "求 ∠AC₁B", work: ["$\\because$ 四边形 $ABD_1C_1$ 是矩形", "$\\therefore\\angle BAC_1=90^\\circ$（矩形的四个角都是直角）", "$\\because\\triangle ABC$ 是等边三角形", "$\\therefore\\angle ABC=60^\\circ$（等边三角形的每个角都是 $60^\\circ$）", "$\\therefore\\angle AC_1B=90^\\circ-60^\\circ=30^\\circ$（直角三角形两锐角互余）"], why: "点 $A$ 是矩形的一个顶点，$\\angle BAC_1$ 是直角，它正好在 $\\triangle ABC_1$ 里。" },
+    { title: "求 BC₁", work: ["$\\because$ 在直角三角形 $ABC_1$ 中，$\\angle AC_1B=30^\\circ$，$AB=1$", "$\\therefore BC_1=2AB=2\\times1=2$（$30^\\circ$ 角所对的直角边等于斜边的一半）"], why: "$30^\\circ$ 角所对的边是 $AB$，斜边是 $BC_1$。" },
+    { title: "求 BB₁", work: ["$\\because\\triangle D_1B_1C_1$ 由 $\\triangle DBC$ 平移得到", "$\\therefore B_1C_1=BC=1$（平移不改变线段的长）", "$\\therefore BB_1=BC_1-B_1C_1=2-1=1$"], why: "点 $B_1$ 在 $B$ 和 $C_1$ 之间，用整段减去一段。" }],
+  crux: 1, end: [3, "$\\therefore BB_1=BC_1-B_1C_1=2-1=1$"],
+  check: "$BB_1=1=BC$，说明点 $B_1$ 与点 $C$ 重合。这时 $CA=CB=CD_1=CC_1=1$，四边形 $ABD_1C_1$ 的两条对角线 $AD_1$、$BC_1$ 互相平分，并且都等于 $2$，它是矩形。",
+  pitfalls: ["求出 $BC_1=2$ 就当作答案。$BC_1$ 里还有一段 $B_1C_1=1$，要减掉。"],
+  summary: "已知某个四边形是矩形，先写出直角，再在直角三角形里求边长。" },
+
+"16": { answer: "(1) $5(a-1)^2$；(2) $\\dfrac{1}{2}$",
+  knowledge: [{ name: "因式分解的顺序", content: "先提公因式，再看括号里能不能用公式：两项看平方差，三项看完全平方 $a^2-2ab+b^2=(a-b)^2$。" },
+    { name: "分式的混合运算", content: "有括号先算括号里的；除以一个分式，等于乘这个分式的倒数；最后约分。" }],
+  keys: [
+    { q: "5a² - 10a + 5", m: "三项的系数 $5$、$-10$、$5$ 都能被 $5$ 整除，先提出 $5$。", at: [[1, "$5a^2-10a+5=5(a^2-2a+1)$"]] },
+    { q: "1 + 1 / (x - 1)", m: "把 $1$ 写成 $\\dfrac{x-1}{x-1}$，才能和 $\\dfrac{1}{x-1}$ 相加。", at: [[2, "$1+\\dfrac{1}{x-1}=\\dfrac{x-1}{x-1}+\\dfrac{1}{x-1}$"]] },
+    { q: "÷ (2x / (x - 1))", m: "除法变乘法，把 $\\dfrac{2x}{x-1}$ 倒过来。", at: [[3, "$\\dfrac{x-1}{2x}$"]] }],
+  idea: "第 (1) 问先提公因式，再用公式。第 (2) 问先算括号里的加法，再把除法变成乘法。",
+  steps: [
+    { title: "第 (1) 问：提公因式，再用公式", work: ["$5a^2-10a+5=5(a^2-2a+1)$（提公因式 $5$）", "$=5(a-1)^2$（完全平方公式）"], why: "括号里 $a^2-2a+1$ 有三项，首尾是 $a^2$ 和 $1^2$，中间是 $2\\cdot a\\cdot1$，符合完全平方。" },
+    { title: "第 (2) 问：先算括号里", work: ["$1+\\dfrac{1}{x-1}=\\dfrac{x-1}{x-1}+\\dfrac{1}{x-1}$（通分）", "$=\\dfrac{x-1+1}{x-1}$（分母不变，分子相加）", "$=\\dfrac{x}{x-1}$"], why: "有括号，要先把括号里合成一个分式。" },
+    { title: "第 (2) 问：除法变乘法，再约分", work: ["原式 $=\\dfrac{x}{x-1}\\div\\dfrac{2x}{x-1}$", "$=\\dfrac{x}{x-1}\\cdot\\dfrac{x-1}{2x}$（除以一个分式，等于乘它的倒数）", "$=\\dfrac{1}{2}$（约去 $x$ 和 $x-1$）"], why: "变成乘法以后，上下相同的因式就能约掉。" }],
+  crux: 2, end: [3, "$=\\dfrac{1}{2}$"],
+  check: "第 (1) 问取 $a=2$：原式 $=20-20+5=5$，$5\\times(2-1)^2=5$，相等。第 (2) 问取 $x=2$：括号里是 $1+1=2$，除数是 $\\dfrac{2\\times2}{2-1}=4$，$2\\div4=\\dfrac{1}{2}$，相符。",
+  pitfalls: ["第 (1) 问只提出 $5$，写到 $5(a^2-2a+1)$ 就停，没有分解完。", "第 (2) 问约去分子的 $x$ 后，把分子写成 $0$。约去后分子剩 $1$。"],
+  summary: "因式分解要做到不能再分；分式混合运算先算括号，再把除法变成乘法。" },
+
+"17": { answer: "$x_1=\\dfrac{2+\\sqrt{7}}{3}$，$x_2=\\dfrac{2-\\sqrt{7}}{3}$",
+  knowledge: [{ name: "求根公式", content: "$ax^2+bx+c=0$（$a\\neq0$），当 $b^2-4ac\\geq0$ 时，$x=\\dfrac{-b\\pm\\sqrt{b^2-4ac}}{2a}$。方程不容易因式分解时用。" }],
+  keys: [
+    { q: "3x² - 4x - 1 = 0", m: "$a=3$，$b=-4$，$c=-1$，要连同前面的负号一起写。", at: [[1, "$a=3$，$b=-4$，$c=-1$"]] }],
+  idea: "先写出 $a$、$b$、$c$，算出 $b^2-4ac$，再代入求根公式，最后约分。",
+  steps: [
+    { title: "写出系数，算判别式", work: ["$a=3$，$b=-4$，$c=-1$", "$b^2-4ac=(-4)^2-4\\times3\\times(-1)$", "$=16+12=28>0$", "$\\therefore$ 方程有两个不相等的实数根"], why: "$3x^2-4x-1$ 找不到合适的整数来因式分解，所以用公式法。" },
+    { title: "代入求根公式", work: ["$x=\\dfrac{-(-4)\\pm\\sqrt{28}}{2\\times3}$（求根公式）", "$x=\\dfrac{4\\pm2\\sqrt{7}}{6}$（$\\sqrt{28}=\\sqrt{4\\times7}=2\\sqrt{7}$）"], why: "$b$ 是 $-4$，所以 $-b=4$。" },
+    { title: "约分，写出两个根", work: ["$x=\\dfrac{2\\pm\\sqrt{7}}{3}$（分子的每一项和分母都除以 $2$）", "$\\therefore x_1=\\dfrac{2+\\sqrt{7}}{3}$，$x_2=\\dfrac{2-\\sqrt{7}}{3}$"], why: "$4$、$2$、$6$ 都能被 $2$ 整除，要约到最简。" }],
+  crux: 1, end: [3, "$\\therefore x_1=\\dfrac{2+\\sqrt{7}}{3}$，$x_2=\\dfrac{2-\\sqrt{7}}{3}$"],
+  check: "用根与系数的关系：两根的和应是 $-\\dfrac{b}{a}=\\dfrac{4}{3}$，而 $\\dfrac{2+\\sqrt{7}}{3}+\\dfrac{2-\\sqrt{7}}{3}=\\dfrac{4}{3}$；两根的积应是 $\\dfrac{c}{a}=-\\dfrac{1}{3}$，而 $\\dfrac{(2+\\sqrt{7})(2-\\sqrt{7})}{9}=\\dfrac{4-7}{9}=-\\dfrac{1}{3}$，都对得上。",
+  pitfalls: ["$c=-1$ 漏了负号，算成 $16-12=4$，后面全错。", "约分时只把 $4$ 除以 $2$，忘了 $2\\sqrt{7}$ 也要除以 $2$。"],
+  summary: "公式法：先带符号写出 $a$、$b$、$c$，再算判别式，最后代入公式并约分。" },
+
+"18": { answer: "$\\angle EBF=50^\\circ$",
+  knowledge: [{ name: "平行四边形的判定", content: "一组对边平行且相等的四边形是平行四边形。已知一组对边在两条平行线上时常用。" },
+    { name: "平行四边形的性质", content: "平行四边形的对边平行且相等，对角相等。" }],
+  keys: [
+    { q: "四边形 ABCD 是平行四边形", m: "$AB\\parallel CD$，$AB=CD$。", at: [[1, "$\\because$ 四边形 $ABCD$ 是平行四边形"]] },
+    { q: "点 E，F 分别为线段 AB，CD 的中点", m: "$BE$ 是 $AB$ 的一半，$DF$ 是 $CD$ 的一半，所以 $BE=DF$。", at: [[1, "$\\therefore BE=\\dfrac{1}{2}AB$，$DF=\\dfrac{1}{2}CD$"]] },
+    { q: "∠EDF = 50°", m: "$\\angle EDF$ 和 $\\angle EBF$ 是四边形 $DEBF$ 的一组对角。", at: [[3, "$\\angle EDF=50^\\circ$"]] },
+    { goal: true, q: "求 ∠EBF 的度数", m: "先证明四边形 $DEBF$ 是平行四边形。" }],
+  idea: "$\\angle EDF$ 和 $\\angle EBF$ 正好相对，先证明四边形 $DEBF$ 是平行四边形，再用对角相等。",
+  steps: [
+    { title: "证明 BE 和 DF 相等", work: ["$\\because$ 四边形 $ABCD$ 是平行四边形", "$\\therefore AB\\parallel CD$，$AB=CD$（平行四边形的对边平行且相等）", "$\\because$ 点 $E$、$F$ 分别是 $AB$、$CD$ 的中点", "$\\therefore BE=\\dfrac{1}{2}AB$，$DF=\\dfrac{1}{2}CD$（中点的定义）", "$\\therefore BE=DF$（等量代换）"], why: "相等线段的一半也相等。" },
+    { title: "证明四边形 DEBF 是平行四边形", work: ["$\\because AB\\parallel CD$，点 $E$ 在 $AB$ 上，点 $F$ 在 $CD$ 上", "$\\therefore BE\\parallel DF$", "$\\because BE=DF$", "$\\therefore$ 四边形 $DEBF$ 是平行四边形（一组对边平行且相等的四边形是平行四边形）"], why: "$BE$ 和 $DF$ 既平行又相等，刚好满足判定条件。" },
+    { title: "求 ∠EBF", work: ["$\\because$ 四边形 $DEBF$ 是平行四边形，$\\angle EDF=50^\\circ$", "$\\therefore\\angle EBF=\\angle EDF=50^\\circ$（平行四边形的对角相等）"], why: "点 $D$ 和点 $B$ 是四边形 $DEBF$ 里相对的两个顶点。" }],
+  crux: 2, end: [3, "$\\therefore\\angle EBF=\\angle EDF=50^\\circ$"],
+  pitfalls: ["没有证明四边形 $DEBF$ 是平行四边形，就直接写 $\\angle EBF=\\angle EDF$，会扣步骤分。"],
+  summary: "求四边形里的角，先看它和已知角是不是对角，再证明这个四边形是平行四边形。" },
+
+"19": { answer: "(1) 右，4，上，2（或：上，2，右，4）；(2) 三个顶点为 $A(0,0)$、$B(3,0)$、$C(5,5)$，平移后为 $A'(4,2)$、$B'(7,2)$、$C'(9,7)$，图见图解；(3) $\\dfrac{15}{2}$",
+  knowledge: [{ name: "平移与坐标变化", content: "向右平移 $a$ 个单位，横坐标加 $a$；向上平移 $b$ 个单位，纵坐标加 $b$。图形上每个点的变化都相同。" },
+    { name: "三角形的面积", content: "面积 $=\\dfrac{1}{2}\\times$ 底 $\\times$ 高。坐标系里选平行于坐标轴的边作底，最好算。" }],
+  keys: [
+    { q: "B(3, 0) 和 B'(7, b)", src: "题中的表格", m: "横坐标 $3$、$7$ 都知道，能看出左右平移了多少。", at: [[1, "$7-3=4$"]] },
+    { q: "A(a, 0) 和 A'(4, 2)", src: "题中的表格", m: "纵坐标 $0$、$2$ 都知道，能看出上下平移了多少。", at: [[1, "$2-0=2$"]] },
+    { q: "平移后得到", m: "三个顶点的坐标变化都一样，用它求出 $a$、$b$、$c$、$d$。", at: [[2, "每个点的横坐标加 $4$，纵坐标加 $2$"]] },
+    { goal: true, q: "三角形 A'B'C' 的面积", m: "用水平的边 $A'B'$ 作底。" }],
+  idea: "先从表里找坐标都知道的一对数，求出平移的方向和距离；再补全坐标、画图；最后用底乘高的一半求面积。",
+  steps: [
+    { title: "第 (1) 问：求平移的方向和距离", work: ["点 $B$ 到点 $B'$：横坐标从 $3$ 变成 $7$，$7-3=4$", "$\\therefore$ 向右平移 $4$ 个单位长度", "点 $A$ 到点 $A'$：纵坐标从 $0$ 变成 $2$，$2-0=2$", "$\\therefore$ 向上平移 $2$ 个单位长度"], why: "看横坐标用点 $B$，看纵坐标用点 $A$，因为这两对数里没有未知字母。" },
+    { title: "第 (2) 问：补全坐标", work: ["每个点的横坐标加 $4$，纵坐标加 $2$", "$a+4=4$，$\\therefore a=0$，$A(0,0)$", "$b=0+2=2$，$\\therefore B'(7,2)$", "$c=5+4=9$，$d=5+2=7$，$\\therefore C'(9,7)$"], why: "平移时，图形上所有点的变化都相同。" },
+    { title: "第 (2) 问：画图", work: ["描出 $A(0,0)$、$B(3,0)$、$C(5,5)$，顺次连接，得到三角形 $ABC$（图中黑色）", "描出 $A'(4,2)$、$B'(7,2)$、$C'(9,7)$，顺次连接，得到三角形 $A'B'C'$（图中蓝色）"], why: "先描三个顶点，再连线，最准确。" },
+    { title: "第 (3) 问：求面积", work: ["$A'B'$ 是水平的，$A'B'=7-4=3$", "点 $C'$ 到 $A'B'$ 所在直线的距离是 $7-2=5$", "$\\therefore$ 三角形 $A'B'C'$ 的面积 $=\\dfrac{1}{2}\\times3\\times5=\\dfrac{15}{2}$"], why: "点 $A'$、$B'$ 的纵坐标都是 $2$，所以 $A'B'$ 平行于 $x$ 轴，拿它作底，高就是纵坐标的差。" }],
+  crux: 1, end: [4, "$=\\dfrac{1}{2}\\times3\\times5=\\dfrac{15}{2}$"],
+  check: "平移不改变面积。三角形 $ABC$ 的底 $AB=3$，点 $C$ 到 $x$ 轴的距离是 $5$，面积也是 $\\dfrac{15}{2}$，相符。",
+  pitfalls: ["把 $B'C'$ 或 $A'C'$ 当作高。高要从点 $C'$ 竖直往下量到直线 $A'B'$，长 $5$。"],
+  summary: "平移题先找一对坐标都知道的点，求出横、纵坐标各变了多少，再用到其他点上。",
+  figures: [{ svg: "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 440 390'><path d='M25 360 L25 60' fill='none' stroke='#d1d5db' stroke-width='0.8' stroke-linejoin='round'/><text x='25' y='311' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='11' fill='#6b7280'>−2</text><path d='M55 360 L55 60' fill='none' stroke='#d1d5db' stroke-width='0.8' stroke-linejoin='round'/><text x='55' y='311' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='11' fill='#6b7280'>−1</text><path d='M85 360 L85 60' fill='none' stroke='#d1d5db' stroke-width='0.8' stroke-linejoin='round'/><path d='M115 360 L115 60' fill='none' stroke='#d1d5db' stroke-width='0.8' stroke-linejoin='round'/><text x='115' y='311' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='11' fill='#6b7280'>1</text><path d='M145 360 L145 60' fill='none' stroke='#d1d5db' stroke-width='0.8' stroke-linejoin='round'/><text x='145' y='311' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='11' fill='#6b7280'>2</text><path d='M175 360 L175 60' fill='none' stroke='#d1d5db' stroke-width='0.8' stroke-linejoin='round'/><text x='175' y='311' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='11' fill='#6b7280'>3</text><path d='M205 360 L205 60' fill='none' stroke='#d1d5db' stroke-width='0.8' stroke-linejoin='round'/><text x='205' y='311' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='11' fill='#6b7280'>4</text><path d='M235 360 L235 60' fill='none' stroke='#d1d5db' stroke-width='0.8' stroke-linejoin='round'/><text x='235' y='311' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='11' fill='#6b7280'>5</text><path d='M265 360 L265 60' fill='none' stroke='#d1d5db' stroke-width='0.8' stroke-linejoin='round'/><text x='265' y='311' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='11' fill='#6b7280'>6</text><path d='M295 360 L295 60' fill='none' stroke='#d1d5db' stroke-width='0.8' stroke-linejoin='round'/><text x='295' y='311' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='11' fill='#6b7280'>7</text><path d='M325 360 L325 60' fill='none' stroke='#d1d5db' stroke-width='0.8' stroke-linejoin='round'/><text x='325' y='311' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='11' fill='#6b7280'>8</text><path d='M355 360 L355 60' fill='none' stroke='#d1d5db' stroke-width='0.8' stroke-linejoin='round'/><text x='355' y='311' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='11' fill='#6b7280'>9</text><path d='M25 360 L355 360' fill='none' stroke='#d1d5db' stroke-width='0.8' stroke-linejoin='round'/><text x='76' y='360' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='11' fill='#6b7280'>−2</text><path d='M25 330 L355 330' fill='none' stroke='#d1d5db' stroke-width='0.8' stroke-linejoin='round'/><text x='76' y='330' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='11' fill='#6b7280'>−1</text><path d='M25 300 L355 300' fill='none' stroke='#d1d5db' stroke-width='0.8' stroke-linejoin='round'/><path d='M25 270 L355 270' fill='none' stroke='#d1d5db' stroke-width='0.8' stroke-linejoin='round'/><text x='76' y='270' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='11' fill='#6b7280'>1</text><path d='M25 240 L355 240' fill='none' stroke='#d1d5db' stroke-width='0.8' stroke-linejoin='round'/><text x='76' y='240' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='11' fill='#6b7280'>2</text><path d='M25 210 L355 210' fill='none' stroke='#d1d5db' stroke-width='0.8' stroke-linejoin='round'/><text x='76' y='210' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='11' fill='#6b7280'>3</text><path d='M25 180 L355 180' fill='none' stroke='#d1d5db' stroke-width='0.8' stroke-linejoin='round'/><text x='76' y='180' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='11' fill='#6b7280'>4</text><path d='M25 150 L355 150' fill='none' stroke='#d1d5db' stroke-width='0.8' stroke-linejoin='round'/><text x='76' y='150' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='11' fill='#6b7280'>5</text><path d='M25 120 L355 120' fill='none' stroke='#d1d5db' stroke-width='0.8' stroke-linejoin='round'/><text x='76' y='120' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='11' fill='#6b7280'>6</text><path d='M25 90 L355 90' fill='none' stroke='#d1d5db' stroke-width='0.8' stroke-linejoin='round'/><text x='76' y='90' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='11' fill='#6b7280'>7</text><path d='M25 60 L355 60' fill='none' stroke='#d1d5db' stroke-width='0.8' stroke-linejoin='round'/><text x='76' y='60' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='11' fill='#6b7280'>8</text><path d='M16 300 L382 300' fill='none' stroke='#1f2937' stroke-width='1.3' stroke-linejoin='round'/><path d='M382 300 L373.7 296.5 L373.7 303.5 Z' fill='#1f2937'/><path d='M85 369 L85 30' fill='none' stroke='#1f2937' stroke-width='1.3' stroke-linejoin='round'/><path d='M85 30 L81.5 38.3 L88.5 38.3 Z' fill='#1f2937'/><text x='386' y='313' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>x</text><text x='73' y='34' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>y</text><text x='75' y='312' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>O</text><path d='M85 300 L175 300 L235 150 Z' fill='#1f2937' fill-opacity='0.1' stroke='none' stroke-width='0' stroke-linejoin='round'/><path d='M205 240 L295 240 L355 90 Z' fill='#2563eb' fill-opacity='0.15' stroke='none' stroke-width='0' stroke-linejoin='round'/><path d='M85 300 L175 300 L235 150 Z' fill='none' stroke='#1f2937' stroke-width='1.8' stroke-linejoin='round'/><path d='M205 240 L295 240 L355 90 Z' fill='none' stroke='#2563eb' stroke-width='1.8' stroke-linejoin='round'/><path d='M235 150 L355 150' fill='none' stroke='#e11d48' stroke-width='1.8' stroke-linejoin='round' stroke-dasharray='6 4'/><path d='M355 150 L346.7 146.5 L346.7 153.5 Z' fill='#e11d48'/><path d='M355 150 L355 90' fill='none' stroke='#e11d48' stroke-width='1.8' stroke-linejoin='round' stroke-dasharray='6 4'/><path d='M355 90 L351.5 98.3 L358.5 98.3 Z' fill='#e11d48'/><text x='75' y='288' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>A</text><text x='184' y='291' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>B</text><text x='233' y='137' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>C</text><text x='215' y='253' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#2563eb'>A′</text><text x='307' y='250' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#2563eb'>B′</text><text x='357' y='77' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#2563eb'>C′</text><text x='265' y='139' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='13' fill='#e11d48'>右 4</text><text x='363' y='120' text-anchor='start' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='13' fill='#e11d48'>上 2</text><circle cx='85' cy='300' r='2.5' fill='#1f2937' stroke='#1f2937' stroke-width='1.6'/><circle cx='175' cy='300' r='2.5' fill='#1f2937' stroke='#1f2937' stroke-width='1.6'/><circle cx='235' cy='150' r='2.5' fill='#1f2937' stroke='#1f2937' stroke-width='1.6'/><circle cx='205' cy='240' r='2.5' fill='#2563eb' stroke='#2563eb' stroke-width='1.6'/><circle cx='295' cy='240' r='2.5' fill='#2563eb' stroke='#2563eb' stroke-width='1.6'/><circle cx='355' cy='90' r='2.5' fill='#2563eb' stroke='#2563eb' stroke-width='1.6'/></svg>", caption: "三角形 ABC 向右平移 4 个单位长度，再向上平移 2 个单位长度，得到三角形 A′B′C′。", legend: [
+    { color: "#1f2937", style: "solid", label: "三角形 $ABC$" }, { color: "#2563eb", style: "solid", label: "平移后的三角形 $A'B'C'$" }, { color: "#e11d48", style: "dash", label: "点 $C$ 平移到点 $C'$ 的路线" }] }] },
+
+"20": { answer: "(1) $\\dfrac{1}{4}$；(2) $\\dfrac{9}{16}$",
+  knowledge: [{ name: "用列表法求概率", content: "一件事分两步完成时，用表格列出所有等可能的结果，再数符合要求的结果。概率 $=$ 符合要求的结果数 $\\div$ 所有结果数。" }],
+  keys: [
+    { q: "四张元素卡片背面朝上洗匀", m: "四张卡片被抽到的可能性相同。", at: [[1, "共有 $4$ 种结果，可能性相等"]] },
+    { q: "放回洗匀", m: "第二次还是从 $4$ 张里抽，两人可能抽到同一种金属。", at: [[2, "$4\\times4=16$"]] },
+    { q: "Mg、Al、Zn 可以置换出氢气，而 Cu 不能置换出氢气", src: "大题干", m: "符合要求的金属有 $3$ 种，$\\text{Cu}$ 要排除。", at: [[3, "$\\text{Mg}$、$\\text{Al}$、$\\text{Zn}$"]] },
+    { goal: true, q: "抽到的金属均能置换出氢气", m: "“均”就是两个人都要抽到能置换出氢气的金属。" }],
+  idea: "第 (1) 问直接数卡片。第 (2) 问抽两次，先列表写出所有结果，再数两人都符合要求的结果。",
+  steps: [
+    { title: "第 (1) 问：抽一次", work: ["随机抽一张，共有 $4$ 种结果，可能性相等", "抽到 $\\text{Al}$ 的结果有 $1$ 种", "$\\therefore$ 抽到 $\\text{Al}$ 的概率是 $\\dfrac{1}{4}$"], why: "洗匀后随机抽，每张卡片被抽到的可能性相同。" },
+    { title: "第 (2) 问：列表写出所有结果", work: ["左边写小云抽到的金属，上边写小南抽到的金属（见图解的表格）", "共有 $4\\times4=16$ 种结果，可能性相等"], why: "小云的卡片放回去了，小南仍然有 $4$ 种可能，相同的一对也要写上。" },
+    { title: "第 (2) 问：数出符合要求的结果", work: ["两人抽到的都是 $\\text{Mg}$、$\\text{Al}$、$\\text{Zn}$ 中的一种，共有 $3\\times3=9$ 种结果（表格中的绿色格子）", "$\\therefore$ 小云和小南抽到的金属均能置换出氢气的概率是 $\\dfrac{9}{16}$"], why: "只要有一个人抽到 $\\text{Cu}$，就不符合“均能置换出氢气”。" }],
+  crux: 2, end: [3, "$\\dfrac{9}{16}$"],
+  check: "反过来数不符合的：小云抽到 $\\text{Cu}$ 的有 $4$ 种，小南抽到 $\\text{Cu}$ 的有 $4$ 种，两人都抽到 $\\text{Cu}$ 的 $1$ 种数了两遍，所以共 $4+4-1=7$ 种，$16-7=9$ 种符合要求。",
+  pitfalls: ["没看到“放回”，去掉了相同的一对，只列 $12$ 种结果，会算成 $\\dfrac{6}{12}=\\dfrac{1}{2}$。"],
+  summary: "两步抽取先看放回还是不放回：放回时，第二次的选择和第一次一样多。",
+  figures: [{ svg: "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 440 260'><text x='254' y='14' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='14' fill='#1f2937'>小南第二次抽到</text><text x='8' y='132' text-anchor='start' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='14' fill='#1f2937'>小云</text><text x='8' y='150' text-anchor='start' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='14' fill='#1f2937'>先抽到</text><text x='131' y='42' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='15' fill='#1f2937' font-weight='bold'>Mg</text><text x='72' y='75' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='15' fill='#1f2937' font-weight='bold'>Mg</text><rect x='90' y='56' width='82' height='38' rx='0' fill='#16a34a' fill-opacity='0.18' stroke='#1f2937' stroke-width='1.2'/><text x='131' y='75' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='14' fill='#1f2937'>(Mg, Mg)</text><rect x='172' y='56' width='82' height='38' rx='0' fill='#16a34a' fill-opacity='0.18' stroke='#1f2937' stroke-width='1.2'/><text x='213' y='75' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='14' fill='#1f2937'>(Mg, Al)</text><rect x='254' y='56' width='82' height='38' rx='0' fill='#16a34a' fill-opacity='0.18' stroke='#1f2937' stroke-width='1.2'/><text x='295' y='75' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='14' fill='#1f2937'>(Mg, Zn)</text><rect x='336' y='56' width='82' height='38' rx='0' fill='#9ca3af' fill-opacity='0.12' stroke='#1f2937' stroke-width='1.2'/><text x='377' y='75' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='14' fill='#6b7280'>(Mg, Cu)</text><text x='213' y='42' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='15' fill='#1f2937' font-weight='bold'>Al</text><text x='72' y='113' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='15' fill='#1f2937' font-weight='bold'>Al</text><rect x='90' y='94' width='82' height='38' rx='0' fill='#16a34a' fill-opacity='0.18' stroke='#1f2937' stroke-width='1.2'/><text x='131' y='113' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='14' fill='#1f2937'>(Al, Mg)</text><rect x='172' y='94' width='82' height='38' rx='0' fill='#16a34a' fill-opacity='0.18' stroke='#1f2937' stroke-width='1.2'/><text x='213' y='113' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='14' fill='#1f2937'>(Al, Al)</text><rect x='254' y='94' width='82' height='38' rx='0' fill='#16a34a' fill-opacity='0.18' stroke='#1f2937' stroke-width='1.2'/><text x='295' y='113' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='14' fill='#1f2937'>(Al, Zn)</text><rect x='336' y='94' width='82' height='38' rx='0' fill='#9ca3af' fill-opacity='0.12' stroke='#1f2937' stroke-width='1.2'/><text x='377' y='113' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='14' fill='#6b7280'>(Al, Cu)</text><text x='295' y='42' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='15' fill='#1f2937' font-weight='bold'>Zn</text><text x='72' y='151' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='15' fill='#1f2937' font-weight='bold'>Zn</text><rect x='90' y='132' width='82' height='38' rx='0' fill='#16a34a' fill-opacity='0.18' stroke='#1f2937' stroke-width='1.2'/><text x='131' y='151' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='14' fill='#1f2937'>(Zn, Mg)</text><rect x='172' y='132' width='82' height='38' rx='0' fill='#16a34a' fill-opacity='0.18' stroke='#1f2937' stroke-width='1.2'/><text x='213' y='151' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='14' fill='#1f2937'>(Zn, Al)</text><rect x='254' y='132' width='82' height='38' rx='0' fill='#16a34a' fill-opacity='0.18' stroke='#1f2937' stroke-width='1.2'/><text x='295' y='151' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='14' fill='#1f2937'>(Zn, Zn)</text><rect x='336' y='132' width='82' height='38' rx='0' fill='#9ca3af' fill-opacity='0.12' stroke='#1f2937' stroke-width='1.2'/><text x='377' y='151' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='14' fill='#6b7280'>(Zn, Cu)</text><text x='377' y='42' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='15' fill='#1f2937' font-weight='bold'>Cu</text><text x='72' y='189' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='15' fill='#1f2937' font-weight='bold'>Cu</text><rect x='90' y='170' width='82' height='38' rx='0' fill='#9ca3af' fill-opacity='0.12' stroke='#1f2937' stroke-width='1.2'/><text x='131' y='189' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='14' fill='#6b7280'>(Cu, Mg)</text><rect x='172' y='170' width='82' height='38' rx='0' fill='#9ca3af' fill-opacity='0.12' stroke='#1f2937' stroke-width='1.2'/><text x='213' y='189' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='14' fill='#6b7280'>(Cu, Al)</text><rect x='254' y='170' width='82' height='38' rx='0' fill='#9ca3af' fill-opacity='0.12' stroke='#1f2937' stroke-width='1.2'/><text x='295' y='189' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='14' fill='#6b7280'>(Cu, Zn)</text><rect x='336' y='170' width='82' height='38' rx='0' fill='#9ca3af' fill-opacity='0.12' stroke='#1f2937' stroke-width='1.2'/><text x='377' y='189' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='14' fill='#6b7280'>(Cu, Cu)</text><text x='254' y='232' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='13' fill='#16a34a'>绿色 9 格：两人抽到的都能置换出氢气</text></svg>", caption: "小云先抽，放回洗匀后小南再抽，共 16 种等可能的结果。", legend: [
+    { color: "#16a34a", style: "fill", label: "两人抽到的金属都能置换出氢气，共 $9$ 种" }, { color: "#9ca3af", style: "fill", label: "至少有一人抽到 $\\text{Cu}$，共 $7$ 种" }] }] },
+
+"21": { answer: "(1) $\\triangle ADF\\cong\\triangle DCE$（SAS）；(2) $AF\\perp DE$",
+  knowledge: [{ name: "正方形的性质", content: "正方形四条边相等，四个角都是直角。证明正方形里的三角形全等时，常用它找相等的边和直角。" },
+    { name: "全等三角形的判定 SAS", content: "两边和它们的夹角分别相等的两个三角形全等。" },
+    { name: "三角形内角和", content: "三角形三个内角的和是 $180^\\circ$。两个角加起来是 $90^\\circ$，第三个角就是 $90^\\circ$。" }],
+  keys: [
+    { q: "正方形 ABCD", src: "大题干", m: "$AD=DC=BC$，$\\angle ADF=\\angle DCE=90^\\circ$。", at: [[1, "$\\because$ 四边形 $ABCD$ 是正方形"], [3, "$\\angle ADF=90^\\circ$"]] },
+    { q: "E、F 分别是 BC、CD 的中点", src: "大题干", m: "$CE$、$DF$ 都是正方形边长的一半，所以 $DF=CE$。", at: [[1, "$\\because$ 点 $E$、$F$ 分别是 $BC$、$CD$ 的中点"]] },
+    { q: "$\\triangle ADF\\cong\\triangle DCE$", src: "第 (1) 问的结论", m: "全等三角形的对应角相等，$\\angle DAF=\\angle CDE$。", at: [[3, "$\\because\\triangle ADF\\cong\\triangle DCE$"]] },
+    { goal: true, q: "AF ⊥ DE", m: "只要证明 $\\angle AGD=90^\\circ$。" }],
+  idea: "第 (1) 问用正方形和中点找两边及夹角。第 (2) 问用全等得到的等角，证明 $\\triangle AGD$ 里有两个角的和是 $90^\\circ$。",
+  steps: [
+    { title: "第 (1) 问：找相等的边和角", work: ["$\\because$ 四边形 $ABCD$ 是正方形", "$\\therefore AD=DC=BC$，$\\angle ADF=\\angle DCE=90^\\circ$（正方形的四条边相等，四个角都是直角）", "$\\because$ 点 $E$、$F$ 分别是 $BC$、$CD$ 的中点", "$\\therefore DF=\\dfrac{1}{2}DC$，$CE=\\dfrac{1}{2}BC$（中点的定义）", "$\\therefore DF=CE$（等量代换）"], why: "要证的两个三角形都有直角，找出直角两边分别相等就行。题目给的 $BE=CF$ 由中点就能推出，证明里可以不用。" },
+    { title: "第 (1) 问：证明全等", work: ["在 $\\triangle ADF$ 和 $\\triangle DCE$ 中", "$AD=DC$，$\\angle ADF=\\angle DCE$，$DF=CE$", "$\\therefore\\triangle ADF\\cong\\triangle DCE$（SAS）"], why: "直角夹在相等的两条边中间，符合 SAS。" },
+    { title: "第 (2) 问：把 ∠DAF 和 ∠ADE 加起来", work: ["$\\because\\triangle ADF\\cong\\triangle DCE$", "$\\therefore\\angle DAF=\\angle CDE$（全等三角形的对应角相等）", "$\\because\\angle ADF=90^\\circ$", "$\\therefore\\angle ADE+\\angle CDE=90^\\circ$", "$\\therefore\\angle ADE+\\angle DAF=90^\\circ$（用 $\\angle DAF$ 代替 $\\angle CDE$）"], why: "$DE$ 把直角 $\\angle ADF$ 分成 $\\angle ADE$ 和 $\\angle CDE$ 两部分。把 $\\angle CDE$ 换成 $\\angle DAF$，两个角就都在 $\\triangle AGD$ 里。" },
+    { title: "第 (2) 问：证明垂直", work: ["在 $\\triangle AGD$ 中，$\\angle AGD=180^\\circ-(\\angle ADE+\\angle DAF)$（三角形内角和为 $180^\\circ$）", "$\\therefore\\angle AGD=180^\\circ-90^\\circ=90^\\circ$", "$\\therefore AF\\perp DE$（垂直的定义）"], why: "点 $G$ 是 $AF$ 和 $DE$ 的交点，$\\angle AGD$ 是直角，两条线就垂直。" }],
+  crux: 3, end: [4, "$\\therefore AF\\perp DE$"],
+  pitfalls: ["写全等时顶点没有对应好。直角顶点 $D$ 对应 $C$，$A$ 对应 $D$，$F$ 对应 $E$，所以要写 $\\triangle ADF\\cong\\triangle DCE$。"],
+  summary: "正方形里证明两条线垂直：先证直角三角形全等，用等角代换，得到两个角的和是 $90^\\circ$。" },
+
+"22": { answer: "(1) A 型单价 $500$ 元，B 型单价 $300$ 元；(2) 购买 A 型 $10$ 台、B 型 $30$ 台时花费最少，最少花费是 $11200$ 元",
+  knowledge: [{ name: "列分式方程解应用题", content: "数量 $=$ 总价 $\\div$ 单价。题目说两种商品的数量相同时，让两个分式相等。解完要检验分母不为 $0$。" },
+    { name: "一次函数的增减性", content: "$w=ka+b$ 中，$k>0$ 时，$w$ 随 $a$ 的增大而增大。求最少花费时，结合 $a$ 的取值范围使用。" }],
+  keys: [
+    { q: "A 型机器人模型单价比 B 型机器人模型单价多 200 元", src: "大题干", m: "设 B 型单价 $x$ 元，A 型单价就是 $(x+200)$ 元。", at: [[1, "$(x+200)$"]] },
+    { q: "用 2000 元购买 A 型机器人模型和用 1200 元购买 B 型机器人模型的数量相同", src: "大题干", m: "$2000\\div$ A 型单价 $=1200\\div$ B 型单价。", at: [[1, "$\\dfrac{2000}{x+200}=\\dfrac{1200}{x}$"]] },
+    { q: "购买 A 型和 B 型机器人模型共 40 台", src: "第 (2) 问", m: "A 型买 $a$ 台，B 型就买 $(40-a)$ 台。", at: [[3, "$(40-a)$"]] },
+    { q: "购买 B 型机器人模型不超过 A 型机器人模型的 3 倍", src: "第 (2) 问", m: "“不超过”就是小于或等于，用来求 $a$ 的范围。", at: [[3, "$40-a\\leq3a$"]] },
+    { q: "均打八折", src: "第 (2) 问", m: "两种单价都要乘 $0.8$。", at: [[4, "$500\\times0.8=400$"], [4, "$300\\times0.8=240$"]] },
+    { goal: true, q: "花费最少", src: "第 (2) 问", m: "写出总花费的式子，看 $a$ 取多少时最小。" }],
+  idea: "第 (1) 问用“数量相同”列分式方程。第 (2) 问先求 A 型台数的范围，再写总花费的函数，用增减性找最小值。",
+  steps: [
+    { title: "第 (1) 问：设未知数，列方程", work: ["设 B 型机器人模型的单价是 $x$ 元，则 A 型的单价是 $(x+200)$ 元", "$\\dfrac{2000}{x+200}=\\dfrac{1200}{x}$（两种型号的数量相同）"], why: "“数量相同”就是等量关系，而数量 $=$ 总价 $\\div$ 单价。" },
+    { title: "第 (1) 问：解方程并检验", work: ["$2000x=1200(x+200)$（两边同乘 $x(x+200)$，去分母）", "$2000x=1200x+240000$（去括号）", "$2000x-1200x=240000$（移项）", "$800x=240000$（合并同类项）", "$x=300$（系数化为 $1$）", "检验：$x=300$ 时，$x(x+200)\\neq0$，$\\therefore x=300$ 是原方程的解", "$x+200=300+200=500$", "$\\therefore$ A 型单价 $500$ 元，B 型单价 $300$ 元"], why: "分式方程去分母后可能出现增根，所以必须检验。" },
+    { title: "第 (2) 问：求 A 型台数的范围", work: ["设购买 A 型 $a$ 台，则购买 B 型 $(40-a)$ 台", "$40-a\\leq3a$（B 型不超过 A 型的 $3$ 倍）", "$-a-3a\\leq-40$（移项）", "$-4a\\leq-40$（合并同类项）", "$a\\geq10$（两边同除以 $-4$，不等号方向改变）"], why: "要求最少花费，先弄清楚 $a$ 能取哪些数。" },
+    { title: "第 (2) 问：写出总花费", work: ["打八折后，A 型单价是 $500\\times0.8=400$ 元，B 型单价是 $300\\times0.8=240$ 元", "设总花费为 $w$ 元，$w=400a+240(40-a)$", "$w=400a+9600-240a$（去括号）", "$w=160a+9600$（合并同类项）"], why: "总花费 $=$ A 型的钱 $+$ B 型的钱，只用一个字母 $a$ 表示，才能看出它怎样变化。" },
+    { title: "第 (2) 问：求最少花费", work: ["$\\because160>0$", "$\\therefore w$ 随 $a$ 的增大而增大（一次函数的增减性）", "$\\because a\\geq10$", "$\\therefore a=10$ 时，$w$ 最小，$w=160\\times10+9600=11200$", "$40-a=40-10=30$", "$\\therefore$ 购买 A 型 $10$ 台、B 型 $30$ 台时花费最少，最少花费是 $11200$ 元"], why: "$a$ 越小花费越少，所以取 $a$ 能取的最小值 $10$。" }],
+  crux: 4, end: [5, "$w=160\\times10+9600=11200$"],
+  check: "直接按台数算：$10\\times400+30\\times240=4000+7200=11200$ 元。A 型多买 $1$ 台时，$11\\times400+29\\times240=4400+6960=11360$ 元，更贵。",
+  pitfalls: ["忘了打八折，按 $500$ 元和 $300$ 元计算，会得到 $14000$ 元。", "“B 型不超过 A 型的 $3$ 倍”写反成 $a\\leq3(40-a)$，$a$ 的范围就错了。"],
+  summary: "花费最少问题：先由不等式求范围，再写一次函数，最后看增减性取边上的值。" },
+
+"23": { answer: "(1) $t=6$；(2) $t=6.5$；(3) 不会",
+  knowledge: [{ name: "平行四边形的判定", content: "一组对边平行且相等的四边形是平行四边形。动点在两条平行线上移动时，让这组对边相等列方程。" },
+    { name: "矩形的判定", content: "有一个角是直角的平行四边形是矩形。" },
+    { name: "正方形的条件", content: "正方形是邻边相等的矩形。判断会不会成为正方形，先让它是矩形，再看邻边是否相等。" }],
+  keys: [
+    { q: "AD ∥ BC，∠B = 90°", src: "大题干", m: "$PD\\parallel CQ$，$AP\\parallel BQ$；$\\angle B=90^\\circ$ 用来判定矩形。", at: [[2, "$\\because AD\\parallel BC$"], [3, "$\\angle B=90^\\circ$"]] },
+    { q: "AB = 8cm，AD = 24cm，BC = 26cm", src: "大题干", m: "$PD=AD-AP$，$BQ=BC-CQ$；$AB=8$ 用来判断正方形。", at: [[1, "$PD=24-t$"], [1, "$BQ=26-3t$"], [4, "$AB=8$"]] },
+    { q: "点 P 从点 A 开始沿 AD 边向点 D 以 1cm/s 的速度运动", src: "大题干", m: "$t$ 秒走 $t$ cm，$AP=t$。", at: [[1, "$AP=t$"]] },
+    { q: "点 Q 从点 C 开始沿 CB 边向点 B 以 3cm/s 的速度运动", src: "大题干", m: "$t$ 秒走 $3t$ cm，$CQ=3t$。点 $Q$ 从 $C$ 出发，不是从 $B$ 出发。", at: [[1, "$CQ=3t$"]] },
+    { q: "当其中一点到达端点时，另一点也随之停止运动", src: "大题干", m: "用来求 $t$ 的范围，算出的 $t$ 要在范围里。", at: [[1, "$0\\leq t\\leq\\dfrac{26}{3}$"]] }],
+  idea: "先用 $t$ 表示四条线段。平行四边形让 $PD=CQ$，矩形让 $AP=BQ$，正方形再看 $AP$ 是否等于 $AB$。",
+  steps: [
+    { title: "用 t 表示线段，求 t 的范围", work: ["$AP=t$，$PD=24-t$（$PD=AD-AP$）", "$CQ=3t$，$BQ=26-3t$（$BQ=BC-CQ$）", "点 $P$ 走完 $AD$ 要 $24\\div1=24$ 秒，点 $Q$ 走完 $CB$ 要 $26\\div3=\\dfrac{26}{3}$ 秒", "$\\therefore0\\leq t\\leq\\dfrac{26}{3}$（点 $Q$ 先到，两点同时停止）"], why: "动点题先把线段写成含 $t$ 的式子，后面才能列方程。单位都是 cm。" },
+    { title: "第 (1) 问：PQCD 为平行四边形", work: ["$\\because AD\\parallel BC$", "$\\therefore PD\\parallel CQ$", "$\\therefore$ 当 $PD=CQ$ 时，四边形 $PQCD$ 是平行四边形（一组对边平行且相等的四边形是平行四边形）", "$24-t=3t$", "$-t-3t=-24$（移项）", "$-4t=-24$（合并同类项）", "$t=6$（系数化为 $1$）", "$\\because6<\\dfrac{26}{3}$，$\\therefore t=6$ 符合题意"], why: "$PD$ 和 $CQ$ 已经平行，只差长度相等这一个条件。" },
+    { title: "第 (2) 问：ABQP 为矩形", work: ["$\\because AD\\parallel BC$，$\\therefore AP\\parallel BQ$", "$\\therefore$ 当 $AP=BQ$ 时，四边形 $ABQP$ 是平行四边形（一组对边平行且相等的四边形是平行四边形）", "$\\because\\angle B=90^\\circ$", "$\\therefore$ 这时四边形 $ABQP$ 是矩形（有一个角是直角的平行四边形是矩形）", "$t=26-3t$", "$t+3t=26$（移项）", "$4t=26$（合并同类项）", "$t=6.5$（系数化为 $1$）", "$\\because6.5<\\dfrac{26}{3}$，$\\therefore t=6.5$ 符合题意"], why: "$AP$ 和 $BQ$ 已经平行，又有直角 $\\angle B$，只要再让 $AP=BQ$。" },
+    { title: "第 (3) 问：会不会是正方形", work: ["正方形一定是矩形，由第 (2) 问，只有 $t=6.5$ 时才是矩形", "$t=6.5$ 时，$AP=6.5$，而 $AB=8$", "$\\therefore AP\\neq AB$，邻边不相等", "$\\therefore$ 不会是正方形"], why: "正方形要同时满足“是矩形”和“邻边相等”，矩形只在一个时刻出现，检查这个时刻就够了。" }],
+  crux: 1, end: [4, "不会是正方形"],
+  check: "把时间代回去量一量。$t=6$：$PD=24-6=18$，$CQ=3\\times6=18$，相等。$t=6.5$：$BQ=26-3\\times6.5=6.5$，和 $AP=6.5$ 相等。",
+  pitfalls: ["把 $BQ$ 写成 $3t$。点 $Q$ 从点 $C$ 出发，$3t$ 是 $CQ$，$BQ$ 要用 $26$ 减去 $3t$。", "第 (3) 问只让 $AP=AB$，得 $t=8$ 就填“会”。这时 $BQ=26-3\\times8=2$，$AP$ 和 $BQ$ 不相等，连矩形都不是。"],
+  summary: "动点题：先用 $t$ 表示线段，再把图形的条件写成方程，算出的 $t$ 要检查是否在范围里。",
+  stemIssue: "第 (3) 问的“四边形 ABPQ”字母顺序有误。按图中顶点的顺序，应写成“四边形 ABQP”（和第 (2) 问相同），这里按四边形 $ABQP$ 解答。",
+  figures: [
+    { svg: "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 440 185'><path d='M119.2 26.4 L147.6 140 L403.2 140 L374.8 26.4 Z' fill='#2563eb' fill-opacity='0.15' stroke='none' stroke-width='0' stroke-linejoin='round'/><path d='M34 26.4 L34 140 L403.2 140 L374.8 26.4 Z' fill='none' stroke='#1f2937' stroke-width='1.6' stroke-linejoin='round'/><path d='M119.2 26.4 L147.6 140' fill='none' stroke='#1f2937' stroke-width='1.6' stroke-linejoin='round'/><path d='M119.2 26.4 L374.8 26.4' fill='none' stroke='#e11d48' stroke-width='2.6' stroke-linejoin='round'/><path d='M147.6 140 L403.2 140' fill='none' stroke='#2563eb' stroke-width='2.6' stroke-linejoin='round'/><text x='247' y='13.4' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='13' fill='#e11d48'>PD = 24 − 6 = 18</text><text x='275.4' y='154' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='13' fill='#2563eb'>CQ = 3 × 6 = 18</text><text x='76.6' y='13.4' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='13' fill='#1f2937'>AP = 6</text><path d='M34 131 L43 131 L43 140' fill='none' stroke='#1f2937' stroke-width='1.3'/><text x='22' y='20.4' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>A</text><text x='22' y='146' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>B</text><text x='415.2' y='146' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>C</text><text x='386.8' y='20.4' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>D</text><text x='121.2' y='13.4' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>P</text><text x='147.6' y='154' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>Q</text></svg>", caption: "第 (1) 问：t = 6 时，PD = CQ = 18，四边形 PQCD 是平行四边形。", legend: [
+      { color: "#e11d48", style: "solid", label: "$PD$" }, { color: "#2563eb", style: "solid", label: "$CQ$，和 $PD$ 平行且相等" }, { color: "#2563eb", style: "fill", label: "平行四边形 $PQCD$" }] },
+    { svg: "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 440 185'><path d='M34 26.4 L34 140 L126.3 140 L126.3 26.4 Z' fill='#16a34a' fill-opacity='0.15' stroke='none' stroke-width='0' stroke-linejoin='round'/><path d='M34 26.4 L34 140 L403.2 140 L374.8 26.4 Z' fill='none' stroke='#1f2937' stroke-width='1.6' stroke-linejoin='round'/><path d='M126.3 26.4 L126.3 140' fill='none' stroke='#1f2937' stroke-width='1.6' stroke-linejoin='round'/><path d='M34 26.4 L126.3 26.4' fill='none' stroke='#e11d48' stroke-width='2.6' stroke-linejoin='round'/><path d='M34 140 L126.3 140' fill='none' stroke='#2563eb' stroke-width='2.6' stroke-linejoin='round'/><text x='80.2' y='13.4' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='13' fill='#e11d48'>AP = 6.5</text><text x='80.2' y='154' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='13' fill='#2563eb'>BQ = 6.5</text><path d='M126.3 131 L117.3 131 L117.3 140' fill='none' stroke='#1f2937' stroke-width='1.3'/><text x='24' y='83.2' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='13' fill='#1f2937'>8</text><path d='M34 131 L43 131 L43 140' fill='none' stroke='#1f2937' stroke-width='1.3'/><text x='22' y='20.4' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>A</text><text x='22' y='146' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>B</text><text x='415.2' y='146' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>C</text><text x='386.8' y='20.4' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>D</text><text x='132.3' y='13.4' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>P</text><text x='132.3' y='154' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>Q</text></svg>", caption: "第 (2)(3) 问：t = 6.5 时，四边形 ABQP 是矩形；AP = 6.5，AB = 8，不相等，不是正方形。", legend: [
+      { color: "#e11d48", style: "solid", label: "$AP$" }, { color: "#2563eb", style: "solid", label: "$BQ$，和 $AP$ 平行且相等" }, { color: "#16a34a", style: "fill", label: "矩形 $ABQP$" }] }] },
+
+"24": { answer: "(1) ① $90$；② $\\triangle ABD\\cong\\triangle ACE$（SAS）；(2) ① $120$；② 当点 $D$ 运动到 $BC$ 的中点时，$\\triangle DCE$ 的周长最小",
+  knowledge: [{ name: "共顶点的等腰三角形", content: "两个等腰三角形共用顶点 $A$，顶角相等，就能用 SAS 证明左右两个三角形全等：$\\triangle ABD\\cong\\triangle ACE$。" },
+    { name: "等边三角形的判定与性质", content: "有一个角是 $60^\\circ$ 的等腰三角形是等边三角形；等边三角形三边相等，每个角都是 $60^\\circ$。" },
+    { name: "垂线段最短", content: "直线外一点到直线上各点的连线中，垂线段最短。" }],
+  keys: [
+    { q: "AB = AC", src: "大题干", m: "$\\triangle ABC$ 是等腰三角形，$\\angle B=\\angle ACB$。", at: [[1, "$AB=AC$"], [2, "$\\because AB=AC$"], [5, "$\\because AB=AC$"]] },
+    { q: "AD = AE，∠DAE = ∠BAC", src: "大题干", m: "两个角都减去 $\\angle DAC$，得 $\\angle BAD=\\angle CAE$，两边又相等，能证全等。", at: [[1, "$\\because\\angle BAC=\\angle DAE$"], [1, "$AD=AE$"]] },
+    { q: "∠BAC = 90°", src: "第 (1) 问", m: "$\\angle B$ 和 $\\angle ACB$ 都是 $45^\\circ$。", at: [[2, "$\\angle BAC=90^\\circ$"]] },
+    { q: "∠BAC = 60°", src: "第 (2) 问", m: "$\\triangle ABC$ 和 $\\triangle ADE$ 都是等边三角形。", at: [[3, "$\\angle BAC=60^\\circ$"], [4, "$\\angle DAE=\\angle BAC=60^\\circ$"]] },
+    { goal: true, q: "△DCE 的周长最小", src: "第 (2) 问", m: "把三条边换成 $BC$ 和 $AD$，只看 $AD$ 什么时候最短。" }],
+  idea: "先证明 $\\triangle ABD\\cong\\triangle ACE$，两问都用它。求角时，把 $\\angle ACE$ 换成 $\\angle B$；求周长时，把 $CE$ 换成 $BD$，把 $DE$ 换成 $AD$。",
+  steps: [
+    { title: "第 (1) 问②：证明 △ABD 和 △ACE 全等", work: ["$\\because\\angle BAC=\\angle DAE$", "$\\therefore\\angle BAC-\\angle DAC=\\angle DAE-\\angle DAC$（等式两边减去同一个角）", "$\\therefore\\angle BAD=\\angle CAE$", "在 $\\triangle ABD$ 和 $\\triangle ACE$ 中，$AB=AC$，$\\angle BAD=\\angle CAE$，$AD=AE$", "$\\therefore\\triangle ABD\\cong\\triangle ACE$（SAS）"], why: "$AB=AC$、$AD=AE$ 已经有了两组边，只差夹角。$\\angle DAC$ 是两个相等的角公共的部分，减掉它就得到夹角相等。" },
+    { title: "第 (1) 问①：求 ∠BCE", work: ["$\\because AB=AC$，$\\angle BAC=90^\\circ$", "$\\therefore\\angle B=\\angle ACB=\\dfrac{180^\\circ-90^\\circ}{2}=45^\\circ$（等边对等角，三角形内角和为 $180^\\circ$）", "$\\because\\triangle ABD\\cong\\triangle ACE$", "$\\therefore\\angle ACE=\\angle B=45^\\circ$（全等三角形的对应角相等）", "$\\therefore\\angle BCE=\\angle ACB+\\angle ACE=45^\\circ+45^\\circ=90^\\circ$"], why: "$CA$ 把 $\\angle BCE$ 分成 $\\angle ACB$ 和 $\\angle ACE$ 两部分，分别求出再相加。" },
+    { title: "第 (2) 问①：求 ∠BCE", work: ["$\\because AB=AC$，$\\angle BAC=60^\\circ$", "$\\therefore\\triangle ABC$ 是等边三角形（有一个角是 $60^\\circ$ 的等腰三角形是等边三角形）", "$\\therefore\\angle B=\\angle ACB=60^\\circ$（等边三角形的每个角都是 $60^\\circ$）", "$\\because\\triangle ABD\\cong\\triangle ACE$（证明过程和第 1 步完全一样）", "$\\therefore\\angle ACE=\\angle B=60^\\circ$（全等三角形的对应角相等）", "$\\therefore\\angle BCE=\\angle ACB+\\angle ACE=60^\\circ+60^\\circ=120^\\circ$"], why: "第 1 步的证明没有用到 $90^\\circ$，所以 $\\angle BAC$ 换成 $60^\\circ$ 后全等仍然成立。" },
+    { title: "第 (2) 问②：把周长换成 BC + AD", work: ["$\\because\\triangle ABD\\cong\\triangle ACE$", "$\\therefore CE=BD$（全等三角形的对应边相等）", "$\\because AD=AE$，$\\angle DAE=\\angle BAC=60^\\circ$", "$\\therefore\\triangle ADE$ 是等边三角形（有一个角是 $60^\\circ$ 的等腰三角形是等边三角形）", "$\\therefore DE=AD$（等边三角形三边相等）", "$\\therefore\\triangle DCE$ 的周长 $=DC+CE+DE=DC+BD+AD=BC+AD$"], why: "$DC$、$CE$、$DE$ 都在变，不好比较。换成 $BC+AD$ 后，$BC$ 不变，只剩 $AD$ 在变。" },
+    { title: "第 (2) 问②：求 AD 最短的位置", work: ["$\\because BC$ 的长不变", "$\\therefore AD$ 最短时，$\\triangle DCE$ 的周长最小", "$\\because$ 点 $D$ 在 $BC$ 上移动", "$\\therefore$ 当 $AD\\perp BC$ 时，$AD$ 最短（垂线段最短）", "$\\because AB=AC$，$AD\\perp BC$", "$\\therefore BD=CD$（等腰三角形底边上的高也是底边上的中线）", "$\\therefore$ 当点 $D$ 运动到 $BC$ 的中点时，$\\triangle DCE$ 的周长最小"], why: "点 $A$ 固定，点 $D$ 在直线 $BC$ 上，求 $AD$ 最短就用垂线段最短。" }],
+  crux: 4, end: [5, "当点 $D$ 运动到 $BC$ 的中点时，$\\triangle DCE$ 的周长最小"],
+  check: "取 $BC=2$ 试一试：点 $D$ 在中点时，$AD=\\sqrt{2^2-1^2}=\\sqrt{3}$，周长是 $2+\\sqrt{3}$，约 $3.73$；点 $D$ 靠近点 $B$ 时，$AD$ 接近 $2$，周长接近 $4$，更大。",
+  pitfalls: ["证全等时直接写 $\\angle BAD=\\angle DAE$。这两个角不是对应的夹角，应该证 $\\angle BAD=\\angle CAE$。", "第 (2) 问②只写“$AD$ 最短”，没有说明点 $D$ 是 $BC$ 的中点，没有答完。"],
+  summary: "两个顶角相等的等腰三角形共用顶点，先证左右两个三角形全等；求周长最小，就把变化的边换到一条线段上。",
+  figures: [{ svg: "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 260'><path d='M150 32.9 L150 220 L312 126.5 Z' fill='#e11d48' fill-opacity='0.12' stroke='none' stroke-width='0' stroke-linejoin='round'/><path d='M150 32.9 L42 220 L258 220 Z' fill='none' stroke='#1f2937' stroke-width='1.6' stroke-linejoin='round'/><path d='M42 220 L150 220' fill='none' stroke='#16a34a' stroke-width='3' stroke-linejoin='round'/><path d='M258 220 L312 126.5' fill='none' stroke='#16a34a' stroke-width='3' stroke-linejoin='round'/><path d='M150 32.9 L150 220' fill='none' stroke='#e11d48' stroke-width='2' stroke-linejoin='round'/><path d='M150 220 L312 126.5' fill='none' stroke='#e11d48' stroke-width='2' stroke-linejoin='round'/><path d='M150 32.9 L312 126.5' fill='none' stroke='#1f2937' stroke-width='1.6' stroke-linejoin='round'/><path d='M150 211 L141 211 L141 220' fill='none' stroke='#e11d48' stroke-width='1.3'/><text x='150' y='19.9' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>A</text><text x='29' y='224' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>B</text><text x='270' y='230' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>C</text><text x='150' y='235' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>D</text><text x='325' y='126.5' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>E</text></svg>", caption: "第 (2) 问②：AD ⊥ BC 时，点 D 是 BC 的中点，△DCE 的周长 BC + AD 最小。", legend: [
+    { color: "#e11d48", style: "solid", label: "相等的线段：$DE=AD$" }, { color: "#16a34a", style: "solid", label: "相等的线段：$CE=BD$" }, { color: "#e11d48", style: "fill", label: "等边三角形 $ADE$" }] }] },
+
+"25": { answer: "探究 1：$C_{\\text{乙}}=28$，$S_{\\text{乙}}=48$，$x=8$，$y=6$；探究 2：不存在，因为方程 $a(7-a)=24$ 的判别式 $\\Delta=-47<0$，没有实数根；项目成果：$m$ 的最小值为 $3+2\\sqrt{2}$",
+  knowledge: [{ name: "已知周长和面积求矩形的边", content: "周长的一半是长与宽的和，面积是长与宽的积。设一条边为 $x$，用和表示另一条边，再用面积列一元二次方程。" },
+    { name: "根的判别式", content: "$\\Delta=b^2-4ac$。$\\Delta\\geq0$ 时方程有实数根，这样的矩形存在；$\\Delta<0$ 时没有实数根，这样的矩形不存在。" }],
+  keys: [
+    { q: "作品甲：长 24，宽 4，周长 56，面积 96", src: "题图", m: "乙的周长、面积分别是 $56$ 和 $96$ 的一半。", at: [[1, "$\\dfrac{1}{2}\\times56=28$"], [1, "$\\dfrac{1}{2}\\times96=48$"]] },
+    { q: "它的周长和面积分别是已知矩形 A 周长和面积的 1/2", m: "由它写出新矩形的两边之和、两边之积。", at: [[2, "$x+y=28\\div2=14$"], [3, "$14\\div2=7$"], [4, "$\\dfrac{m+1}{2}$"]] },
+    { q: "长为 m，宽为 1（m > 1）", m: "矩形 A 的周长是 $2(m+1)$，面积是 $m$；$m>1$ 用来舍去不合适的范围。", at: [[4, "$2(m+1)$"], [5, "$\\because m>1$"]] },
+    { q: "一定存在另一个矩形 B", m: "方程要有实数根，所以 $\\Delta\\geq0$。", at: [[5, "$\\therefore\\Delta\\geq0$"]] },
+    { goal: true, q: "m 的最小值", m: "解关于 $m$ 的不等式，找最小的 $m$。" }],
+  idea: "三个小题用同一个办法：由周长得到两边的和，由面积得到两边的积，列一元二次方程，再看方程有没有实数根。",
+  steps: [
+    { title: "探究 1：求乙的周长和面积", work: ["$C_{\\text{乙}}=\\dfrac{1}{2}\\times56=28$", "$S_{\\text{乙}}=\\dfrac{1}{2}\\times96=48$"], why: "图 1 标出了甲的周长是 $56$，面积是 $96$，乙的都是甲的一半。" },
+    { title: "探究 1：求乙的长和宽", work: ["$x+y=28\\div2=14$（长与宽的和等于周长的一半）", "$\\therefore y=14-x$", "$x(14-x)=48$（长乘宽等于面积）", "$14x-x^2=48$（去括号）", "$x^2-14x+48=0$（移项，整理）", "$(x-6)(x-8)=0$（因式分解）", "$\\therefore x_1=6$，$x_2=8$", "$x=6$ 时，$y=14-6=8$；$x=8$ 时，$y=14-8=6$", "$\\because x$ 是长，$y$ 是宽，$\\therefore x=8$，$y=6$"], why: "两个未知数、两个条件，用和的式子把 $y$ 换成 $14-x$，就只剩一个未知数。" },
+    { title: "探究 2：判断丙是否存在", work: ["丙的周长是 $\\dfrac{1}{2}\\times28=14$，面积是 $\\dfrac{1}{2}\\times48=24$", "丙的长与宽的和是 $14\\div2=7$", "设丙的长为 $a$，则宽为 $7-a$", "$a(7-a)=24$（长乘宽等于面积）", "$a^2-7a+24=0$（去括号，移项，整理）", "$\\Delta=(-7)^2-4\\times1\\times24=49-96=-47<0$", "$\\therefore$ 方程没有实数根（根的判别式）", "$\\therefore$ 不存在这样的作品丙"], why: "先假设丙存在，按探究 1 的办法列方程。方程没有实数根，就说明找不到这样的长和宽。" },
+    { title: "项目成果：列出矩形 B 的方程", work: ["矩形 A 的周长是 $2(m+1)$，面积是 $m\\times1=m$", "$\\therefore$ 矩形 B 的周长是 $\\dfrac{1}{2}\\times2(m+1)=m+1$，面积是 $\\dfrac{m}{2}$", "$\\therefore$ 矩形 B 相邻两边的和是 $\\dfrac{m+1}{2}$", "设矩形 B 的一条边为 $n$，则另一条边为 $\\dfrac{m+1}{2}-n$", "$n\\left(\\dfrac{m+1}{2}-n\\right)=\\dfrac{m}{2}$（长乘宽等于面积）", "$n(m+1)-2n^2=m$（两边同乘 $2$）", "$2n^2-(m+1)n+m=0$（移项，整理）"], why: "矩形 B 是否存在，就看关于 $n$ 的方程有没有实数根。" },
+    { title: "项目成果：由判别式列不等式", work: ["$\\because$ 矩形 B 存在，方程有实数根", "$\\therefore\\Delta\\geq0$（根的判别式）", "$\\Delta=(m+1)^2-4\\times2\\times m=m^2-6m+1$", "$\\therefore m^2-6m+1\\geq0$", "$m^2-6m+9\\geq8$（两边同时加 $8$，左边凑成完全平方）", "$(m-3)^2\\geq8$（完全平方公式）", "$\\therefore m-3\\geq2\\sqrt{2}$ 或 $m-3\\leq-2\\sqrt{2}$（$\\sqrt{8}=2\\sqrt{2}$）", "$\\therefore m\\geq3+2\\sqrt{2}$ 或 $m\\leq3-2\\sqrt{2}$", "$\\because m>1$，而 $3-2\\sqrt{2}\\approx0.17$，比 $1$ 小", "$\\therefore m\\leq3-2\\sqrt{2}$ 舍去，$m\\geq3+2\\sqrt{2}$", "$\\therefore m$ 的最小值为 $3+2\\sqrt{2}$"], why: "一个数的平方不小于 $8$，这个数就不小于 $2\\sqrt{2}$，或者不大于 $-2\\sqrt{2}$。" }],
+  crux: 4, end: [5, "$3+2\\sqrt{2}$"],
+  check: "$m=3+2\\sqrt{2}$ 时，$\\Delta=0$，矩形 B 的两条边相等，都是 $\\dfrac{m+1}{4}=\\dfrac{4+2\\sqrt{2}}{4}=1+\\dfrac{\\sqrt{2}}{2}$。它的面积是 $\\left(1+\\dfrac{\\sqrt{2}}{2}\\right)^2=\\dfrac{3}{2}+\\sqrt{2}$，正好等于 $\\dfrac{m}{2}$。正方形也是矩形，所以最小值能取到。",
+  pitfalls: ["把周长 $28$ 直接当作长与宽的和，写成 $x+y=28$。长与宽的和是周长的一半。", "解出 $m\\leq3-2\\sqrt{2}$ 后忘了 $m>1$，没有舍去，就找不到最小值。"],
+  summary: "问“是否存在这样的矩形”：用和与积列一元二次方程，$\\Delta\\geq0$ 就存在，$\\Delta<0$ 就不存在。",
+  figures: [{ svg: "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 460 140'><path d='M13.2 85 L444.8 85' fill='none' stroke='#1f2937' stroke-width='1.3' stroke-linejoin='round'/><path d='M444.8 85 L436.5 81.5 L436.5 88.5 Z' fill='#1f2937'/><text x='448.8' y='99' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, serif' font-style='italic' font-size='16' fill='#1f2937'>m</text><path d='M60 85 L60 79.8' fill='none' stroke='#1f2937' stroke-width='1.3' stroke-linejoin='round'/><path d='M112 85 L112 79.8' fill='none' stroke='#1f2937' stroke-width='1.3' stroke-linejoin='round'/><text x='112' y='101' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='13' fill='#1f2937'>1</text><path d='M164 85 L164 79.8' fill='none' stroke='#1f2937' stroke-width='1.3' stroke-linejoin='round'/><text x='164' y='101' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='13' fill='#1f2937'>2</text><path d='M216 85 L216 79.8' fill='none' stroke='#1f2937' stroke-width='1.3' stroke-linejoin='round'/><text x='216' y='101' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='13' fill='#1f2937'>3</text><path d='M268 85 L268 79.8' fill='none' stroke='#1f2937' stroke-width='1.3' stroke-linejoin='round'/><text x='268' y='101' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='13' fill='#1f2937'>4</text><path d='M320 85 L320 79.8' fill='none' stroke='#1f2937' stroke-width='1.3' stroke-linejoin='round'/><text x='320' y='101' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='13' fill='#1f2937'>5</text><path d='M372 85 L372 79.8' fill='none' stroke='#1f2937' stroke-width='1.3' stroke-linejoin='round'/><path d='M424 85 L424 79.8' fill='none' stroke='#1f2937' stroke-width='1.3' stroke-linejoin='round'/><text x='424' y='101' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='13' fill='#1f2937'>7</text><path d='M68.9 85 L68.9 61 L18.4 61' fill='none' stroke='#e11d48' stroke-width='1.8' stroke-linejoin='round'/><path d='M363.1 85 L363.1 61 L434.4 61' fill='none' stroke='#e11d48' stroke-width='1.8' stroke-linejoin='round'/><path d='M112 85 L112 41 L434.4 41' fill='none' stroke='#2563eb' stroke-width='1.8' stroke-linejoin='round'/><circle cx='68.9' cy='85' r='4.5' fill='#e11d48' stroke='#e11d48' stroke-width='1.6'/><circle cx='363.1' cy='85' r='4.5' fill='#e11d48' stroke='#e11d48' stroke-width='1.6'/><circle cx='112' cy='85' r='4.5' fill='#fff' stroke='#2563eb' stroke-width='1.6'/><text x='62.9' y='119' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='13' fill='#e11d48'>3 − 2√2</text><text x='363.1' y='119' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='13' fill='#e11d48'>3 + 2√2</text><text x='226.4' y='30' text-anchor='middle' dominant-baseline='central' font-family='Times New Roman, SimSun, serif' font-size='13' fill='#2563eb'>m &gt; 1</text></svg>", caption: "项目成果：两种颜色都覆盖的部分才符合要求，最左端是 3 + 2√2（约 5.83）。", legend: [
+    { color: "#e11d48", style: "solid", label: "$(m-3)^2\\geq8$ 的范围" }, { color: "#2563eb", style: "solid", label: "题目给的 $m>1$" }] }] }
+} };
