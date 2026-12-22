@@ -162,7 +162,7 @@
     A: "30 minutes（30 分钟）是测试时捡 42 个瓶子用的时间，不是电池能用的时间。",
     B: "原文的 one hour（一个小时）就是 60 分钟。",
     C: "原文说能工作 one hour（一个小时），也就是 60 分钟，不是 90 分钟。",
-    D: "原文说只能工作 one hour（一个小时），不是一整天。" },
+    D: "原文说能工作 one hour（一个小时），没有说能工作一整天。" },
   k: "细节理解：找工作时间",
   e: "容易错选 A，因为第 3 段有 30 minutes（30 分钟），但那是测试时捡瓶子用的时间。" },
 "33": {
@@ -269,11 +269,11 @@
     ["B|Special Language","第 1 段先提出",4,"a special communication system","第 1 段说，章鱼变色可能是 a special communication system（一种特殊交流系统）的一部分。用来交流的系统，就像一种语言。","特殊语言","一种特殊交流系统"],
     ["B|Special Language","中间在举例子",10,"dark signal","第 3 段讲了深色信号和更浅的颜色各表示什么意思。这些信号就是章鱼用来“说话”的语言。","特殊语言","深色信号"],
     ["B|Special Language","就是这两个词",18,"special language","最后一段又说到 this special language（这种特殊的语言）。标题 B 用的就是这两个词。","特殊语言","特殊的语言"] ],
-  l: "全文都在讲章鱼怎样用颜色来交流，所以标题选 B：章鱼的特殊语言。",
+  l: "文章主要讲章鱼怎样用颜色来交流，所以标题选 B：章鱼的特殊语言。",
   w: {
     A: "hunting（捕猎）只在第 1 段说到一次，不是全文的内容。",
-    B: "从第 1 段到最后一段，讲的都是章鱼用颜色来交流。",
-    C: "章鱼变色隐藏自己（hide），只是文章开头说到的。后面主要讲它们怎样交流。",
+    B: "第 1 段、第 3 段和最后一段，都讲到章鱼的交流，和标题里的“特殊语言”一致。",
+    C: "文章说到了章鱼变色隐藏自己（hide），但主要讲的是它们怎样交流，没有专门讲怎样保护自己。",
     D: "科学家发现的是章鱼交流的方式，没有发现新的章鱼。" },
   k: "选标题：看全文一直在讲什么",
   e: "容易错选 C，因为章鱼能变色隐藏自己，但文章主要讲的是新发现：变色可能是用来交流的。" },
@@ -469,7 +469,7 @@
 "53": {
   z: "无聊的",
   m: [
-    ["but","前后意思相反",9,"exciting","but 是“但是”，前后意思要相反。后面说变得 exciting（令人兴奋的），前面就要说它本来不好玩。","但是","令人兴奋"],
+    ["but","前后意思相反",9,"exciting","but 是“但是”，前后意思要相反。后面说变得 exciting（令人兴奋的），前面就要说学习地方和地图本来不好玩。后面的 it（它）指的也是这件事。","但是","令人兴奋"],
     ["this","指的是",8,"turn geography into a game","but 后面的 this（这），指的是上一句说的事：把地理变成一个游戏。变成游戏以后才令人兴奋，说明本来很无聊。","这","把地理变成一个游戏"] ],
   l: "“令人兴奋”的反面是“无聊”，所以选 boring（无聊的）。",
   r: "boring 是形容词，放在 was 后面，说明学习地方和地图这件事怎么样。说事情无聊用 boring，说人感到无聊用 bored。",
@@ -547,7 +547,7 @@
   w: {
     A: ["n.","every week 每个星期","We have two geography lessons every week.","我们每个{星期}有两节地理课。","一个星期里只有一个星期一，不会说“最后一个星期一”。"],
     B: ["n.","last month 上个月","I read three books about space last month.","上个{月}，我读了三本关于太空的书。","老师说的是学期末告诉大家，没有说是月末。"],
-    C: ["n.","at the end of the term 在学期末","We will have a big exam at the end of this term.","这个{学期}末，我们有一次大考。","和第 4 段的 the end of the term（学期末）一致。"],
+    C: ["n.","at the end of the term 在学期末","We will have a big exam at the end of this term.","这个{学期}末，我们将有一次大考。","和第 4 段的 the end of the term（学期末）一致。"],
     D: ["n.","for a year 一年时间","She has studied here for more than a year.","她在这里学习了一{年}多。","老师说的是学期末告诉大家，没有说是年末。"] },
   k: "名词辨析：回到第 4 段找时间",
   e: "容易错选 B 或 D，因为“这个月的最后一个星期一”也说得通。要回到第 4 段，看老师说的是哪个时间。" },
@@ -570,7 +570,7 @@
     ["the real lesson","说的是同一课",28,"the lesson Mr. Lee taught us","本句的 the real lesson（真正的一课），就是第 8 段说的李老师教给我们的那一课。两处说的内容是一样的。","真正的一课","李老师教给我们的那一课"],
     ["____","就是这个词",28,"always ask questions and think deeply","第 8 段说，这一课是总是提出问题，并且深入地思考。前面用的词正是 always（总是）。","","总是提出问题，并且深入地思考"] ],
   l: "第 8 段又说了一遍这一课，用的是 always，所以选 always（总是）。",
-  r: "always 是副词，修饰动词 think（思考），意思是每次都要这样做。它放在 to 和 think 中间，加强语气。",
+  r: "always 是副词，修饰动词 think（思考），意思是每次都要这样做。在这句话里，它放在 to 和 think 中间。",
   w: {
     A: ["adv.","always do sth. 总是做某事","My sister always checks her answers twice.","我姐姐{总是}把答案检查两遍。","总是深入地思考，和第 8 段说的那一课一致。"],
     B: ["adv.","never do sth. 从不做某事","He never stops asking questions in science class.","他在科学课上{从不}停止提问。","“从不深入地思考”，和老师想教给大家的正好相反。"],
