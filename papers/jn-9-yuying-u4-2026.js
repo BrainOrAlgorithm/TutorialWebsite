@@ -415,8 +415,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Say \"____▲____\".",
-          "zh": "你要说：“____▲____”。",
+          "en": "Say \"[[22|Hello, Carlos.]]\"",
+          "zh": "你要说：“你好，Carlos。”",
           "words": []
         },
         {

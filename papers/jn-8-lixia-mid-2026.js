@@ -1177,8 +1177,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "She began to learn skills and work hard.",
-          "zh": "她开始学习技能，努力干活。（此句为 ▲ 处所填内容，即第 29 题 A 项）",
+          "en": "[[29|She began to learn skills and work hard.]]",
+          "zh": "她开始学习技能，努力干活。",
           "words": [
             {
               "w": "skill",

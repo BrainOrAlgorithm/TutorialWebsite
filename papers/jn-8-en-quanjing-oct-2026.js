@@ -551,8 +551,8 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "heading": true,
-          "en": "____________",
-          "zh": "（标题空缺，即第 24 题所选的标题：“灭绝”野花在厄瓜多尔被发现）",
+          "en": "[[24|“Extinct” Wildflower Found in Ecuador]]",
+          "zh": "“灭绝”野花在厄瓜多尔被发现",
           "words": []
         },
         {

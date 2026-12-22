@@ -450,8 +450,8 @@ window.JINAN_PAPERS.push({
         },
         {
           para: 6,
-          en: "\"Thank you, Zip! <u>　▲　</u>\", Zoom gives Zip a warm hug.",
-          zh: "“谢谢你，Zip！你的小巧身躯就是你的力量。”Zoom 给了 Zip 一个温暖的拥抱。",
+          en: "\"Thank you, Zip! [[29|Your body is your power.]]\", Zoom gives Zip a warm hug.",
+          zh: "“谢谢你，Zip！你的身躯就是你的力量。”Zoom 给了 Zip 一个温暖的拥抱。",
           words: [
             { w: "hug", pos: "n.", zh: "拥抱（give sb. a warm hug 给某人一个温暖的拥抱）" }
           ]

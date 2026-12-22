@@ -2378,8 +2378,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "________（第 37 题空格，填 B 项：Why is cooking in space so difficult?）",
-          "zh": "（此处为第 37 题空格，应填 B 项）为什么在太空中做饭这么难呢？",
+          "en": "[[37|Why is cooking in space so difficult?]]",
+          "zh": "为什么在太空中做饭这么难呢？",
           "words": []
         },
         {

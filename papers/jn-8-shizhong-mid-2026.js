@@ -2419,8 +2419,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Weight is not the only reason.",
-          "zh": "体重并不是唯一的原因。（此句为 ▲ 处所填内容，即第 38 题 B 项）",
+          "en": "[[38|Weight is not the only reason.]]",
+          "zh": "体重并不是唯一的原因。",
           "words": [
             {
               "w": "only",

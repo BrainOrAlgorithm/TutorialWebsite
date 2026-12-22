@@ -3428,8 +3428,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "However, using OpenClaw is not as easy as talking to a chatbot.",
-          "zh": "然而，使用 OpenClaw 并不像和聊天机器人对话那么简单。（此句为第 39 题 C 项，填在本段开头的横线处）",
+          "en": "[[39|However, using OpenClaw is not as easy as talking to a chatbot.]]",
+          "zh": "然而，使用 OpenClaw 并不像和聊天机器人对话那么简单。",
           "words": [
             {
               "w": "however",

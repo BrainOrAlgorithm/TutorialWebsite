@@ -2124,8 +2124,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "▲ However, can these plants give water to us?",
-          "zh": "▲（此处应为 C 项：They will give us food and air. 它们会为我们提供食物和空气。）然而，这些植物能为我们提供水吗？",
+          "en": "[[37|They will give us food and air.]] However, can these plants give water to us?",
+          "zh": "它们会为我们提供食物和空气。然而，这些植物能为我们提供水吗？",
           "words": [
             {
               "w": "give sth. to sb.",

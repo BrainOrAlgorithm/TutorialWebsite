@@ -1904,8 +1904,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Take Brazil for example.",
-          "zh": "以巴西为例。（此句为 ▲ 处所填内容，即第 32 题 B 项）",
+          "en": "[[32|Take Brazil for example.]]",
+          "zh": "以巴西为例。",
           "words": [
             {
               "w": "take ... for example",

@@ -2178,8 +2178,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "______",
-          "zh": "（此处为第 38 题的空格，所填句子及其译文见第 38 题解析。）",
+          "en": "[[38|It can also help you know what you're really good at.]]",
+          "zh": "它还能帮助你了解自己真正擅长什么。",
           "words": []
         },
         {

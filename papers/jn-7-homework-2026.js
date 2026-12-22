@@ -1792,8 +1792,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Then here comes the question: ___△___",
-          "zh": "那么问题来了：△（此处为第 374 题，应填 B 项 Should kids help with housework? 孩子们应该帮忙做家务吗？）",
+          "en": "Then here comes the question: [[374|Should kids help with housework?]]",
+          "zh": "那么问题来了：孩子们应该帮忙做家务吗？",
           "words": [
             {
               "w": "here comes ...",

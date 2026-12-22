@@ -867,8 +867,8 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "heading": true,
-          "en": "▲",
-          "zh": "▲（第 23 题所考的小标题，应为 A 项 Keep a diary!“写日记吧！”）",
+          "en": "[[23|Keep a diary!]]",
+          "zh": "写日记吧！",
           "words": []
         },
         {

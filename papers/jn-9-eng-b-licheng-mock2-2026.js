@@ -3351,8 +3351,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "For example, when the system showed that the mice were moving less than usual, the team would ______.",
-          "zh": "例如，当系统显示小鼠的活动比平时少时，团队就会______（第 38 题空格，应填 B 项：迅速检查它们的状况并作出调整）。",
+          "en": "For example, when the system showed that the mice were moving less than usual, the team would [[38|quickly check their condition and make changes]].",
+          "zh": "例如，当系统显示小鼠的活动比平时少时，团队就会迅速检查它们的状况并作出调整。",
           "words": [
             {
               "w": "less than usual",

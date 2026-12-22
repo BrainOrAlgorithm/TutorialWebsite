@@ -2426,8 +2426,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Typical characters are ▲, who was powerful but cruel in the time of the Three Kingdoms, and Qin Hui, who put the national hero Yue Fei to death.",
-          "zh": "典型人物有▲（第 32 题答案：曹操）——三国时期一个权势很大却很残忍的人，还有秦桧——他害死了民族英雄岳飞。",
+          "en": "Typical characters are [[32|Cao Cao]], who was powerful but cruel in the time of the Three Kingdoms, and Qin Hui, who put the national hero Yue Fei to death.",
+          "zh": "典型人物有曹操——三国时期一个权势很大却很残忍的人，还有秦桧——他害死了民族英雄岳飞。",
           "words": [
             {
               "w": "powerful",

@@ -875,8 +875,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Talk to the doctor",
-          "zh": "与医生交谈（此为流程图中 ▲ 处所填内容，即第 24 题 B 项）",
+          "en": "[[24|Talk to the doctor]]",
+          "zh": "与医生交谈",
           "words": [
             {
               "w": "talk to",
@@ -2004,8 +2004,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Remember that conflict can never be solved by shouting.",
-          "zh": "记住，冲突永远不可能靠大喊大叫来解决。（此句为 ▲ 处所填内容，即第 32 题 C 项）",
+          "en": "[[32|Remember that conflict can never be solved by shouting.]]",
+          "zh": "记住，冲突永远不可能靠大喊大叫来解决。",
           "words": [
             {
               "w": "shout",

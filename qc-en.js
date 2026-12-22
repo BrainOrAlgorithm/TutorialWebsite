@@ -165,7 +165,7 @@
   }
   // 中文里对应的那几个字也涂上同样的颜色（或画上同样的线）；只标第一处
   function tintZh(z, g, H) {
-    const hit = []; g.forEach(({ f, c }) => { if (!f) return; const k = z.indexOf(f); if (k < 0 || hit.some((h) => k < h[1] && k + f.length > h[0])) return; hit.push([k, k + f.length, c]); });
+    const hit = []; g.forEach(({ f, c }) => { if (!f) return; const nth = f.match(/^(.*)#(\d)$/); let k = -1; if (nth) { f = nth[1]; for (let i = 0; i < +nth[2]; i++) k = z.indexOf(f, k + 1); } else k = z.indexOf(f); if (k < 0 || hit.some((h) => k < h[1] && k + f.length > h[0])) return; hit.push([k, k + f.length, c]); });
     hit.sort((x, y) => x[0] - y[0]); let o = "", at = 0; hit.forEach(([x, y, c]) => { o += H.t(z.slice(at, x)) + `<mark class="${c}">${H.t(z.slice(x, y))}</mark>`; at = y; }); return o + H.t(z.slice(at));
   }
   // 释义在译文里对应的那几个字：先找原样，再去掉“的、地、使”，再找最长的相同部分（至少两个字、占释义六成）

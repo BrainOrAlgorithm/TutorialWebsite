@@ -1099,8 +1099,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Some schools explore other possibilities.",
-          "zh": "有些学校在探索其他的可能性。（此句为 ▲ 处所填内容，即第 8 题 C 项）",
+          "en": "[[8|Some schools explore other possibilities.]]",
+          "zh": "有些学校在探索其他的可能性。",
           "words": [
             {
               "w": "explore",

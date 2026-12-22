@@ -3192,8 +3192,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The team also works hard to pass on their skills to younger students.",
-          "zh": "（★ 处填入第 37 题 B 项）这个团队也在努力把自己的技艺传授给更年轻的学生。",
+          "en": "[[37|The team also works hard to pass on their skills to younger students.]]",
+          "zh": "这个团队也在努力把自己的技艺传授给更年轻的学生。",
           "words": [
             {
               "w": "work hard",

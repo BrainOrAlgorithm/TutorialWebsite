@@ -8,24 +8,25 @@ let fail = 0;
 for (const id of ids) {
   const w = {}; w.window = w; w.document = {}; w.localStorage = { getItem() {}, setItem() {} }; vm.createContext(w); const E = [], W = [], run = (f) => vm.runInContext(fs.readFileSync(path.join(ROOT, f), "utf8"), w);
   run(fs.existsSync(path.join(ROOT, `papers/${id}.js`)) ? `papers/${id}.js` : `papers/${id.replace(/^(jn-\d+)-en-/, "$1-")}.js`); run("paper-core.js"); run("qc-en.js"); run(`data/en/${id}.js`);
-  const P = w.JINAN_PAPERS.find((p) => p.id === id), D = w.QC_EN[id], ex = new Map(), secs = P.sections.filter((s) => (s.translation || []).length && (s.questions || []).length); let n = 0; w.QCCore.normalizePaper(P);
+  const P = w.JINAN_PAPERS.find((p) => p.id === id), D = w.QC_EN[id], ex = new Map(), secs = P.sections.filter((s) => (s.translation || []).length && (s.questions || []).length && s.type !== "writing"); let n = 0; w.QCCore.normalizePaper(P);
   const N = (s) => String(s || "").replace(/[’‘ʼ]/g, "'").replace(/[“”]/g, '"').replace(/<\/?u>|\*\*/g, "").replace(/\s+/g, " ").toLowerCase(), has = (s, x) => new RegExp("(?<![a-z])" + N(x).trim().replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(?![a-z])").test(N(s));
+  const inZh = (z, f) => { const m = String(f).match(/^(.*)#(\d)$/); return m ? String(z || "").split(m[1]).length > +m[2] : String(z || "").includes(f); }, bare = (f) => String(f || "").replace(/#\d$/, "");
   const plain = (t) => t.en.replace(/\[\[\d+\|([^\]]*)\]\]/g, "$1"), known = new Set(["zw"]);
   const long = (t, e) => String(t || "").split(/[。！？；]/).forEach((x) => { const k = x.replace(/[A-Za-z’'ʼ ,.?!"“”\d（）]/g, "").length; if (k > 55) e(`句子太长（${k} 字）：${x.slice(0, 28)}…`); });
   for (const s of secs) {
     const T = s.translation, cloze = /完形/.test(s.title || ""), bank = s.optionBank && s.optionBank.length ? s.optionBank : null, bz = {}; (s.sharedOptions || []).forEach((o) => { if (o && o.key) bz[o.key] = o.zh; });
     let pn = 0, lp; const para = T.map((t) => { if (t.heading) return 0; if (t.para !== lp) { pn++; lp = t.para; } return pn; });
-    s.questions.forEach((q) => {
+    s.questions.filter((q) => q.num != null).forEach((q) => {
       const no = String(q.num), d = D[no], e = (m) => E.push(`${no}：${m}`), bi = T.findIndex((t) => new RegExp(`\\[\\[${no}\\|`).test(t.en)); known.add(no); n++; if (!d) return e("没有写");
       const opts = (bank || q.options || []).map((o) => (typeof o === "object" ? [o.key, o.text] : [String(o).trim()[0], String(o).replace(/^\s*[A-G]\s*[.．、:]?\s*/, "")])), oz = (k) => (q.optionsZh || {})[k] || bz[k] || "", A = String(q.answer).trim(), ans = (opts.find((o) => o[0] === A) || [])[1] || A.split("|")[0];
       const src = (a) => { const k = a.indexOf("|"), p = k < 0 ? "" : a.slice(0, k), f = a.slice(k + 1); if (!p) return bi < 0 ? null : { f, en: plain(T[bi]), zh: T[bi].zh, at: bi }; if (p === "题目") return { f, en: q.stem, zh: q.stemZh, at: "题目" }; if (/^\d+$/.test(p)) return T[p - 1] ? { f, en: plain(T[p - 1]), zh: T[p - 1].zh, at: p - 1 } : null; const o = opts.find((x) => x[0] === p); return o ? { f, en: o[1], zh: oz(p), at: p } : null; };
-      if (bi >= 0) { if (d.z === "") W.push(`${no}：z 是空的，译文里真的没有对应的字吗`); else if (!d.z) e("没有写 z（填进去的内容在译文里对应的字）"); else if (!T[bi].zh.includes(d.z)) e(`z “${d.z}”不在本句译文里`); }
+      if (bi >= 0) { if (d.z === "") W.push(`${no}：z 是空的，译文里真的没有对应的字吗`); else if (!d.z) e("没有写 z（填进去的内容在译文里对应的字）"); else if (!inZh(T[bi].zh, d.z)) e(`z “${d.z}”不在本句译文里`); }
       if (!Array.isArray(d.m) || d.m.length < 1 || d.m.length > 4) e("线索要有 1～4 条");
       const spans = {}, span = (at, en, f) => { if (f === "____") return; const k = N(en).indexOf(N(f)); (spans[at] = spans[at] || []).push([k, k + N(f).length, f]); };
       (d.m || []).forEach((v, i) => {
         const [a, rel, k, b, t, az, bzh] = v, L = `线索${i + 1} `, x = T[k - 1], o = src(a); if (v.length !== 7) e(L + `要写满 7 项，现在 ${v.length} 项`); if (!x) return e(L + `没有第 ${k} 句`); if (!o) return e(L + `“${a}”的出处写错了`);
         if (o.f !== "____" && !has(o.en, o.f)) e(L + `“${o.f}”不在它的句子里`); if (!has(plain(x), b)) e(L + `“${b}”不在第 ${k} 句里`);
-        if (az && !String(o.zh || "").includes(az)) e(L + `中文“${az}”不在译文里：${o.zh}`); if (bzh && !x.zh.includes(bzh)) e(L + `中文“${bzh}”不在第 ${k} 句译文里：${x.zh}`);
+        if (az && !inZh(o.zh, az)) e(L + `中文“${az}”不在译文里：${o.zh}`); if (bzh && !inZh(x.zh, bzh)) e(L + `中文“${bzh}”不在第 ${k} 句译文里：${x.zh}`);
         if (!az && o.f !== "____" && o.zh && !SMALL.test(o.f)) W.push(`${no}：${L}“${o.f}”没有写对应的中文`); if (!bzh && !SMALL.test(b)) W.push(`${no}：${L}“${b}”没有写对应的中文`);
         span(o.at, o.en, o.f); span(k - 1, plain(x), b); if (!rel || rel.length > 8) e(L + "关系词要 2～8 个字"); if (String(t || "").length < 18) e(L + "说明太短"); long(t, e);
         if (bi >= 0) { const near = (g) => d.m.some((y) => y[2] - 1 === bi + g) || d.m.some((y) => String(y[0]).startsWith(`${bi + g + 1}|`)); if (/(^|[^再])上一句(?:话)?(?:说|里|的|用)/.test(t) && !near(-1)) e(L + "写了“上一句”，但线索不在上一句"); if (/(^|[^再])下一句(?:话)?(?:说|里|的|用|开头)/.test(t) && !near(1)) e(L + "写了“下一句”，但线索不在下一句"); if (k - 1 === bi && /^(?:上|下)一句/.test(t)) e(L + "线索在本句，却写了上一句或下一句"); }
@@ -46,7 +47,7 @@ for (const id of ids) {
     });
   }
   // 生词在译文里对应的字
-  const zw = D.zw || {}; let miss = 0; secs.concat(P.sections.filter((s) => (s.translation || []).length && !(s.questions || []).length)).forEach((s) => s.translation.forEach((t, i) => (t.words || []).forEach((x) => { const k = `${s.id}|${i + 1}|${x.w}`; if (k in zw) { if (zw[k] && !String(t.zh).includes(zw[k])) E.push(`zw “${k}”：“${zw[k]}”不在译文里：${t.zh}`); } else if (t.zh && !w.QCEn.zhOf(x.zh, t.zh)) miss++; }))); if (miss) W.push(`zw：还有 ${miss} 个生词没有对上译文`);
+  const zw = D.zw || {}; let miss = 0; secs.concat(P.sections.filter((s) => (s.translation || []).length && !secs.includes(s))).forEach((s) => s.translation.forEach((t, i) => (t.words || []).forEach((x) => { const k = `${s.id}|${i + 1}|${x.w}`; if (k in zw) { if (zw[k] && bare(zw[k]).length === 1 && !/#/.test(zw[k]) && String(t.zh).split(zw[k]).length > 2) E.push(`zw “${k}”：“${zw[k]}”在译文里出现好几次，写成 ${zw[k]}#几 说明是第几个`); if (zw[k] && !inZh(t.zh, zw[k])) E.push(`zw “${k}”：“${zw[k]}”不在译文里：${t.zh}`); } else if (t.zh && !w.QCEn.zhOf(x.zh, t.zh)) miss++; }))); if (miss) W.push(`zw：还有 ${miss} 个生词没有对上译文`);
   Object.keys(D).forEach((k) => { if (!known.has(k)) E.push(`多出来的题号：${k}`); });
   const txt = JSON.stringify(D).match(JARGON); if (txt) E.push("不要用的说法：" + [...new Set(txt)].join("、"));
   console.log(`${E.length ? "✗" : "✓"} ${id}（${n} 题）`); E.forEach((x) => console.log("  " + x)); W.forEach((x) => console.log("  ？" + x)); if (E.length) fail = 1;

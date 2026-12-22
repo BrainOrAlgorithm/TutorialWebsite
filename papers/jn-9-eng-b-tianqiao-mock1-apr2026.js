@@ -903,8 +903,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Small changes, big help!",
-          "zh": "小改变，大帮助！（▲ 处的结尾标语，即第 24 题 D 项）",
+          "en": "[[24|Small changes, big help!]]",
+          "zh": "小改变，大帮助！",
           "words": [
             {
               "w": "change",
