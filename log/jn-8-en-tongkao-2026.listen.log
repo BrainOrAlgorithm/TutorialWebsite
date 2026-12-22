@@ -1,0 +1,7 @@
+jn-8-en-tongkao-2026: 256 clips, 252 pass at once
+  seed 1: 4 tried, 1 now pass
+  seed 2: 3 tried, 0 now pass
+  seed 3: 3 tried, 1 now pass
+LISTEN jn-8-en-tongkao-2026: clips 256 first 252 other seed 2 left 2
+LEFT s bef2f292 | For example, people in my hometown Xiamen, speak Minnan dialect. | For example, people in my hometown Xiamen speak mean non-dialect. / For example, people in my hometown, Xiamen, speak mean non-dialect. | 0.064 []
+LEFT s daa75bc7 | Then I'll take you to Baotu Spring Park to enjoy the lantern show. | Then I'll take you to Bautou Spring Park to enjoy the lantern show. / Then I'll take you to bout 2 Spring Park to enjoy the lantern show. | 0.047 []
