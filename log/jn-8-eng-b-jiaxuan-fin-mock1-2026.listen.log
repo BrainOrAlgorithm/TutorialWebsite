@@ -1,0 +1,11 @@
+jn-8-eng-b-jiaxuan-fin-mock1-2026: 256 clips, 250 pass at once
+  seed 1: 6 tried, 0 now pass
+  seed 2: 6 tried, 0 now pass
+  seed 3: 6 tried, 0 now pass
+LISTEN jn-8-eng-b-jiaxuan-fin-mock1-2026: clips 256 first 250 other seed 0 left 6
+LEFT s 33c05e00 | Email: citymuseum at volunteerjob dot LKJ. | email, sitemuseumatvolunteerjob.lkj / Email sitamuseumatvolunteerjob.lkj | 0.189 []
+LEFT s 36853f9e | Call Mina at six one two three, eight seven four five (after 6 p.m.). | Call Mina at 6123-8745 after 6 p.m. / Call Mina at 6123-8745 after 6 p.m. | 0.213 []
+LEFT s 2348a41f | Call Vicky at six seven eight three, four five two one. | Call Vicky at 6783-4521. / Call Vicki at 6783-4521. | 0.294 []
+LEFT s 558d9a57 | Lucy Brown, aged 12, puts smiles on the faces of kids and keeps them very warm too. | Lucy Brown, age 12, puts smiles on the faces of kids and keeps them very warm too. / Lucy Brown, age 12, puts smiles on the faces of kids and keeps them very warm, too. | 0.017 []
+LEFT s 51518580 | Most of them said yes, and one girl even shared that she had just finished a science fiction book where aliens planned to attack the earth. | Most of them said yes, and one girl even shared that she had just finished a science-fiction book where aliens plan to attack the Earth. / Most of them said yes. And one girl even shared that she had just finished a science fiction book where aliens plan to attack the Earth. | 0.011 []
+LEFT s 1d95b1c1 | There are many small stores on this street. | There are many small stores on the street. / There are many small stores on the street. | 0.071 []
