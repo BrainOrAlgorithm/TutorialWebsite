@@ -3713,7 +3713,7 @@ window.JINAN_PAPERS.push({
       "questions": [
         {
           "num": 66,
-          "stem": "第 66 空：In Canada, Family Day is a holiday on the ______ (three) Monday in February.",
+          "stem": "In Canada, Family Day is a holiday on the ______ (three) Monday in February.",
           "answer": "third",
           "analysis": "**① 句子结构**：主干是 Family Day is a holiday（家庭日是一个假日），on the ______ Monday in February 作时间状语；空格在定冠词 the 和名词 Monday 之间，作定语修饰 Monday。\n**② 判断形式**：所给词 three 是基数词，表示数量“三”；这里说的是“二月的第几个星期一”，表示顺序，要用序数词，the + 序数词正好构成“第……个”。\n**③ 得出答案**：three → third（不规则变化：one → first，two → second，three → third）。\n**④ 代入验证**：In Canada, Family Day is a holiday on the third Monday in February.（在加拿大，家庭日是二月第三个星期一的一个假日。）\n**结论**：官方答案：third。",
           "knowledgePoint": "阅读填空 · 序数词（three → third）",
@@ -3729,11 +3729,11 @@ window.JINAN_PAPERS.push({
           "accept": [
             "third"
           ],
-          "stemZh": "第 66 空：在加拿大，家庭日是一个假日，在二月的______ (three) 个星期一。"
+          "stemZh": "在加拿大，家庭日是一个假日，在二月的______ (three) 个星期一。"
         },
         {
           "num": 67,
-          "stem": "第 67 空：Here are many ______ (kind) of wonderful celebrations for Family Day.",
+          "stem": "Here are many ______ (kind) of wonderful celebrations for Family Day.",
           "answer": "kinds",
           "analysis": "**① 句子结构**：Here are … 是倒装句，真正的主语是 many ______ of wonderful celebrations，谓语用复数 are；空格是主语的中心词，前面有 many 修饰。\n**② 判断形式**：kind 在这里是名词“种类”；many 后接可数名词复数，所以要用复数形式。many kinds of … 意为“许多种……”。\n**③ 得出答案**：kind → kinds（直接加 -s）。\n**④ 代入验证**：Here are many kinds of wonderful celebrations for Family Day.（这里有许多种精彩的家庭日庆祝方式。）\n**结论**：官方答案：kinds。",
           "knowledgePoint": "阅读填空 · 名词复数（many kinds of）",
@@ -3749,11 +3749,11 @@ window.JINAN_PAPERS.push({
           "accept": [
             "kinds"
           ],
-          "stemZh": "第 67 空：这里有许多______ (kind) 精彩的家庭日庆祝活动。"
+          "stemZh": "这里有许多______ (kind) 精彩的家庭日庆祝活动。"
         },
         {
           "num": 68,
-          "stem": "第 68 空：We can just stay ______ home and do some cleaning, cook or play games together.",
+          "stem": "We can just stay ______ home and do some cleaning, cook or play games together.",
           "answer": "at",
           "analysis": "**① 句子结构**：主语 We，谓语是 can just stay … and do …, cook or play …；空格夹在 stay 和 home 之间，需要一个虚词把二者连起来。\n**② 判断形式**：本空没有提示词。“待在家里”的固定短语是 stay at home；home 前用介词 at，不用 in，也不加 the。\n**③ 得出答案**：介词 at，构成 stay at home（待在家里）。\n**④ 代入验证**：We can just stay at home and do some cleaning, cook or play games together.（我们可以就待在家里，一起打扫卫生、做饭或者玩游戏。）\n**结论**：官方答案：at。",
           "knowledgePoint": "阅读填空 · 介词（stay at home）",
@@ -3769,11 +3769,11 @@ window.JINAN_PAPERS.push({
           "accept": [
             "at"
           ],
-          "stemZh": "第 68 空：我们可以就待______家里，一起打扫卫生、做饭或者玩游戏。"
+          "stemZh": "我们可以就待______家里，一起打扫卫生、做饭或者玩游戏。"
         },
         {
           "num": 69,
-          "stem": "第 69 空：Playing ______ exciting game like football is fun.",
+          "stem": "Playing ______ exciting game like football is fun.",
           "answer": "an",
           "analysis": "**① 句子结构**：动名词短语 Playing ______ exciting game like football 作主语，is fun 是系表结构；空格位于名词短语 exciting game 前，作限定词。\n**② 判断形式**：本空没有提示词。game 是单数可数名词，前面需要限定词；这里泛指“一项激动人心的运动”，用不定冠词；紧跟的 exciting 读音 /ɪkˈsaɪtɪŋ/ 以元音音素开头，用 an。\n**③ 得出答案**：单数可数名词泛指 + 后一个词以元音音素开头 → an。\n**④ 代入验证**：Playing an exciting game like football is fun.（玩足球这样激动人心的运动很有趣。）\n**结论**：官方答案：an。",
           "knowledgePoint": "阅读填空 · 不定冠词 an",
@@ -3789,11 +3789,11 @@ window.JINAN_PAPERS.push({
           "accept": [
             "an"
           ],
-          "stemZh": "第 69 空：做______像足球这样激动人心的运动很有趣。"
+          "stemZh": "做______像足球这样激动人心的运动很有趣。"
         },
         {
           "num": 70,
-          "stem": "第 70 空：We can go out ______ (have) a family hike and explore nature.",
+          "stem": "We can go out ______ (have) a family hike and explore nature.",
           "answer": "to have",
           "analysis": "**① 句子结构**：主干是 We can go out（我们可以出门），谓语已经是 can go out；空格及后面的 a family hike and explore nature 说明出门是为了做什么。\n**② 判断形式**：句中已有谓语 can go out，have 不能再作谓语，要用非谓语形式；表示“去做某事”的目的，用动词不定式 to do；后面的 explore 与 have 并列，共用一个 to。\n**③ 得出答案**：have → to have（不定式表目的）。\n**④ 代入验证**：We can go out to have a family hike and explore nature.（我们可以出门来一次家庭徒步，去探索大自然。）\n**结论**：官方答案：to have。",
           "knowledgePoint": "阅读填空 · 不定式表目的（to have）",
@@ -3810,11 +3810,11 @@ window.JINAN_PAPERS.push({
           "accept": [
             "to have"
           ],
-          "stemZh": "第 70 空：我们可以出门______ (have) 一次家庭徒步，去探索大自然。"
+          "stemZh": "我们可以出门______ (have) 一次家庭徒步，去探索大自然。"
         },
         {
           "num": 71,
-          "stem": "第 71 空：Kids are usually ______ (interest) in animals.",
+          "stem": "Kids are usually ______ (interest) in animals.",
           "answer": "interested",
           "analysis": "**① 句子结构**：主语 Kids，系动词 are，空格作表语，后面接介词 in。\n**② 判断形式**：be ______ in 表示“对……感兴趣”，要用形容词；主语是人（Kids），表示“人感到感兴趣”用 -ed 形容词 interested；interesting 表示“（事物）令人感兴趣的”，不能用来说人的感受。\n**③ 得出答案**：interest → interested（be interested in 对……感兴趣）。\n**④ 代入验证**：Kids are usually interested in animals.（孩子们通常对动物很感兴趣。）\n**结论**：官方答案：interested。",
           "knowledgePoint": "阅读填空 · -ed 形容词（be interested in）",
@@ -3830,11 +3830,11 @@ window.JINAN_PAPERS.push({
           "accept": [
             "interested"
           ],
-          "stemZh": "第 71 空：孩子们通常对动物很______ (interest)。"
+          "stemZh": "孩子们通常对动物很______ (interest)。"
         },
         {
           "num": 72,
-          "stem": "第 72 空：They take ______ (photo) to remember the trip.",
+          "stem": "They take ______ (photo) to remember the trip.",
           "answer": "photos",
           "analysis": "**① 句子结构**：主语 They，谓语 take，空格作宾语，to remember the trip 表目的。\n**② 判断形式**：take photos 拍照；photo 是可数名词，旅行中拍的照片不止一张，用复数；photo 以 o 结尾，但复数直接加 -s。\n**③ 得出答案**：photo → photos（同类的还有 piano → pianos、zoo → zoos；而 tomato → tomatoes、potato → potatoes 加 -es）。\n**④ 代入验证**：They take photos to remember the trip.（他们拍照来纪念这次旅行。）\n**结论**：官方答案：photos。",
           "knowledgePoint": "阅读填空 · 名词复数（photo → photos）",
@@ -3850,11 +3850,11 @@ window.JINAN_PAPERS.push({
           "accept": [
             "photos"
           ],
-          "stemZh": "第 72 空：他们拍______ (photo) 来纪念这次旅行。"
+          "stemZh": "他们拍______ (photo) 来纪念这次旅行。"
         },
         {
           "num": 73,
-          "stem": "第 73 空：Helping others is a very ______ (meaning) family activity, so …",
+          "stem": "Helping others is a very ______ (meaning) family activity, so we can go to visit some old people and (74) ______ (do) some cleaning for them.",
           "answer": "meaningful",
           "analysis": "**① 句子结构**：动名词 Helping others 作主语，is 是系动词，a very ______ family activity 作表语；空格在副词 very 之后、名词短语 family activity 之前，作定语。\n**② 判断形式**：修饰名词要用形容词，而且要能被 very 修饰；所给词 meaning 是名词“意义”，加后缀 -ful 变成形容词 meaningful“有意义的”。\n**③ 得出答案**：meaning → meaningful（名词 + -ful → 形容词，类似 help → helpful、use → useful）。\n**④ 代入验证**：Helping others is a very meaningful family activity …（帮助他人是一项非常有意义的家庭活动……）\n**结论**：官方答案：meaningful。",
           "knowledgePoint": "阅读填空 · 词性转换（meaning → meaningful）",
@@ -3870,11 +3870,11 @@ window.JINAN_PAPERS.push({
           "accept": [
             "meaningful"
           ],
-          "stemZh": "第 73 空：帮助他人是一项非常______ (meaning) 的家庭活动，所以……"
+          "stemZh": "帮助他人是一项非常______ (meaning) 的家庭活动，所以我们可以去看望一些老人，并帮他们（74）______ (do) 卫生。"
         },
         {
           "num": 74,
-          "stem": "第 74 空：… so we can go to visit some old people and ______ (do) some cleaning for them.",
+          "stem": "Helping others is a very (73) ______ (meaning) family activity, so we can go to visit some old people and ______ (do) some cleaning for them.",
           "answer": "do",
           "analysis": "**① 句子结构**：so 引导的分句中，主语 we，谓语 can go，to visit some old people and ______ some cleaning for them 表示去做什么；空格由 and 与 visit 并列。\n**② 判断形式**：and 连接的并列成分形式要一致：visit 是不定式符号 to 后的动词原形，即 to visit … and (to) do …，所以 do 也用原形。\n**③ 得出答案**：do → do（保持原形）。\n**④ 代入验证**：… so we can go to visit some old people and do some cleaning for them.（……所以我们可以去看望一些老人，并帮他们打扫卫生。）\n**结论**：官方答案：do。",
           "knowledgePoint": "阅读填空 · 并列结构（to visit … and do）",
@@ -3890,11 +3890,11 @@ window.JINAN_PAPERS.push({
           "accept": [
             "do"
           ],
-          "stemZh": "第 74 空：……所以我们可以去看望一些老人，并帮他们______ (do) 卫生。"
+          "stemZh": "帮助他人是一项非常（73）______ (meaning) 的家庭活动，所以我们可以去看望一些老人，并帮他们______ (do) 卫生。"
         },
         {
           "num": 75,
-          "stem": "第 75 空：Different families have different ways to celebrate, but everyone feels happy ______ brings people closer.",
+          "stem": "Different families have different ways to celebrate, but everyone feels happy ______ brings people closer.",
           "answer": "it",
           "analysis": "**① 句子结构**：but 前后是两个分句：Different families have different ways to celebrate（不同的家庭有不同的庆祝方式）和 everyone feels happy（每个人都很开心）。空格后的 brings people closer 只有谓语 brings 和宾语 people（closer 补充说明宾语），缺少主语。\n**② 判断形式**：本空没有提示词。brings 是第三人称单数，主语应是单数；从意思上看，“让人们更亲近”的是全文谈论的家庭日（Family Day），用代词 it 指代。原文 happy 后少了标点，可理解为“… everyone feels happy. It brings people closer.”，it 另起一句作主语。\n**③ 得出答案**：代词 it 作 brings 的主语，指代 Family Day。\n**④ 代入验证**：… but everyone feels happy. It brings people closer.（……但每个人都很开心。家庭日让人们的关系更加亲近。）\n**结论**：官方答案：it。",
           "knowledgePoint": "阅读填空 · 代词作主语（it）",
@@ -3910,7 +3910,7 @@ window.JINAN_PAPERS.push({
           "accept": [
             "it"
           ],
-          "stemZh": "第 75 空：不同的家庭有不同的庆祝方式，但每个人都很开心——______让人们的关系更加亲近。"
+          "stemZh": "不同的家庭有不同的庆祝方式，但每个人都很开心——______让人们的关系更加亲近。"
         }
       ],
       "handout": {

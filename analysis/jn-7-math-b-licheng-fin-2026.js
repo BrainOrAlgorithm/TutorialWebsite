@@ -46,7 +46,7 @@
 
 "3": { answer: "D",
   knowledge: [
-    { name: "用科学记数法表示小于 1 的正数", content: "写成 $a\\times10^{-n}$，其中 $1\\le a<10$，$n$ 等于原数左边第一个不是 $0$ 的数字前面所有 $0$ 的个数（小数点前面的那个 $0$ 也要数）。" }],
+    { name: "用科学记数法表示小于 1 的正数", content: "写成 $a\\times10^{-n}$，其中 $1\\le a<10$，$n$ 等于原数从左边数起，第一个不是 $0$ 的数字前面所有 $0$ 的个数（小数点前面的那个 $0$ 也要数）。" }],
   keys: [
     { q: "数据 0.0000000256", m: "从左边起第一个不是 $0$ 的数字是 $2$，数出 $2$ 前面有几个 $0$，就知道指数。", at: [
         [1, "$a=2.56$"],
@@ -63,8 +63,8 @@
   end: [2, "$\\therefore0.0000000256=2.56\\times10^{-8}$"],
   options: [
     { key: "A", correct: false, reason: "$2.56\\times10^{-9}=0.00000000256$，比原数多了一个 $0$，是数 $0$ 的时候多数了一个。" },
-    { key: "B", correct: false, reason: "$0.256$ 小于 $1$，不符合 $1\\le a<10$，指数也不对。" },
-    { key: "C", correct: false, reason: "指数写成了 $-8$，但 $0.256$ 小于 $1$，不符合 $1\\le a<10$，乘出来也比原数小。" },
+    { key: "B", correct: false, reason: "$0.256$ 小于 $1$，不符合 $1\\le a<10$。$0.256\\times10^{-9}=0.000000000256$，也不等于原数。" },
+    { key: "C", correct: false, reason: "指数写成了 $-8$，但 $0.256$ 小于 $1$，不符合 $1\\le a<10$。$0.256\\times10^{-8}=0.00000000256$，比原数小。" },
     { key: "D", correct: true, reason: "$2.56$ 在 $1$ 和 $10$ 之间，指数 $-8$ 也与 $8$ 个 $0$ 对应。" }],
   check: "把 $2.56$ 的小数点向左移 $8$ 位，得到 $0.0000000256$，和原数一样。",
   pitfalls: ["只数小数点后面的 $0$，漏掉小数点前面的那个 $0$，会得到 $10^{-7}$。"],
@@ -116,7 +116,7 @@
   options: [
     { key: "A", correct: true, reason: "$\\angle1$、$\\angle2$ 是直线 $AC$、$BD$ 被直线 $AD$ 截得的内错角，$\\angle1=\\angle2$ 时 $BD\\parallel AC$（内错角相等，两直线平行）。" },
     { key: "B", correct: true, reason: "$\\angle5$、$\\angle C$ 是直线 $BD$、$AC$ 被直线 $CE$ 截得的同位角，$\\angle5=\\angle C$ 时 $BD\\parallel AC$（同位角相等，两直线平行）。" },
-    { key: "C", correct: false, reason: "由 $\\angle3=\\angle4$ 只能得到另外一组直线平行，和 $BD$、$AC$ 没有关系。" },
+    { key: "C", correct: false, reason: "由 $\\angle3=\\angle4$ 只能推出 $AB\\parallel CD$，不能推出 $BD\\parallel AC$。" },
     { key: "D", correct: true, reason: "$\\angle C$、$\\angle BDC$ 是直线 $AC$、$BD$ 被直线 $CD$ 截得的同旁内角，和是 $180^\\circ$ 时 $BD\\parallel AC$（同旁内角互补，两直线平行）。" }],
   pitfalls: ["看到“内错角相等”就认为 $BD\\parallel AC$，没有看清是哪两条直线的内错角，会漏掉 C。"],
   summary: "用角判定平行，先找两个角公共边所在的截线，剩下的两条边才是平行的直线。" },
@@ -126,7 +126,7 @@
     { name: "三角形的角平分线、中线、高", content: "三角形的角平分线、中线、高都是线段。三条角平分线交于三角形内一点；钝角三角形有两条高在三角形外部。" },
     { name: "中线平分面积", content: "三角形的中线把对边分成相等的两段，分成的两个小三角形等底同高，面积相等。" }],
   keys: [
-    { q: "角平分线是射线", m: "角的平分线是射线，三角形的角平分线有两个端点，两个说法不一样。", at: [
+    { q: "角平分线是射线", m: "角的平分线是射线，三角形的角平分线有两个端点，是线段。", at: [
         [1, "三角形的角平分线是线段"]] },
     { q: "三条高都在三角形内部", m: "用直角三角形和钝角三角形检查，只要有一种三角形不成立，这句话就错。", at: [
         [1, "钝角三角形有两条高在三角形外部"]] },
@@ -141,7 +141,7 @@
   end: [1, "④对"],
   options: [
     { key: "A", correct: false, reason: "①错，把三角形的角平分线和角的平分线弄混了。" },
-    { key: "B", correct: false, reason: "③错，只想到了锐角三角形的高。" },
+    { key: "B", correct: false, reason: "③错。只有锐角三角形的三条高才都在三角形内部。" },
     { key: "C", correct: false, reason: "④对，但③错。" },
     { key: "D", correct: true, reason: "②和④两句都对。" }],
   pitfalls: ["只画锐角三角形就认为③对，会错选 B 或 C。钝角三角形两个锐角顶点引出的高，垂足在对边的延长线上。"],
@@ -168,7 +168,7 @@
   end: [3, "$90\\ne60$"],
   options: [
     { key: "A", correct: false, reason: "去时的线段比回来的线段更陡，两段的速度不一样。" },
-    { key: "B", correct: true, reason: "回家要走 $180$ 千米，用时 $180\\div60=3$（时），$14+3=17$，所以 $17$ 时到家。" },
+    { key: "B", correct: true, reason: "回来的速度是 $60$ 千米/时，回家要走 $180$ 千米，用时 $180\\div60=3$（时），$14+3=17$，所以 $17$ 时到家。" },
     { key: "C", correct: true, reason: "图象最高处的纵坐标是 $180$，表示景点离家 $180$ 千米。" },
     { key: "D", correct: true, reason: "$10$ 时到 $14$ 时图象是水平线段，离家的距离一直是 $180$ 千米，小汽车停在景点。" }],
   pitfalls: [
@@ -180,7 +180,7 @@
     { name: "三角形的面积", content: "面积等于 $\\dfrac{1}{2}\\times$ 底 $\\times$ 高。两个三角形的底相等、高也相等时，面积就相等。" },
     { name: "角角边（AAS）", content: "两个角分别相等，并且其中一组等角的对边相等，两个三角形就全等。用来证明两条高相等。" }],
   keys: [
-    { q: "∠ACB = 90°", m: "$AC$ 和 $BC$ 互相垂直，但题目没有说 $AC=BC$，所以 $\\triangle AMG$ 和 $\\triangle BND$ 不一定全等。", at: [
+    { q: "在 Rt△ABC 中", m: "只知道 $\\triangle ABC$ 是直角三角形，题目没有说 $AC=BC$，所以 $\\triangle AMG$ 和 $\\triangle BND$ 不一定全等。", at: [
         ["A", "没有说 $AC=BC$"]] },
     { q: "分别以其三边为边向外作正方形", m: "正方形的四条边相等、四个角都是直角，能找到全等三角形。", at: [
         [2, "$\\therefore AG=AC$，$\\angle GAC=\\angle MAB=90^\\circ$"],
@@ -192,14 +192,14 @@
     { title: "作出三条高", work: [
         "延长 $MA$，过点 $G$ 作 $GP\\perp MA$ 于点 $P$（图中红色虚线）",
         "延长 $NB$，过点 $D$ 作 $DK\\perp NB$ 于点 $K$（图中蓝色虚线）",
-        "过点 $C$ 作 $CQ\\perp AB$ 于点 $Q$（图中绿色虚线）"], why: "比较面积需要底和高。$AM=BN$，只要再比较 $AM$、$BN$ 上的高 $GP$、$DK$。" },
+        "过点 $C$ 作 $CQ\\perp AB$ 于点 $Q$（图中绿色虚线）"], why: "比较面积需要底和高。$AM$ 和 $BN$ 都等于 $AB$，底相等，只要再比较 $AM$、$BN$ 上的高 $GP$、$DK$。" },
     { title: "证明 $GP=CQ$", work: [
         "$\\because$ 四边形 $ACFG$、$ABNM$ 是正方形",
         "$\\therefore AG=AC$，$\\angle GAC=\\angle MAB=90^\\circ$（正方形的四条边相等，四个角都是直角）",
         "$\\therefore\\angle PAB=180^\\circ-\\angle MAB=90^\\circ$（平角的定义）",
         "$\\therefore\\angle GAP=90^\\circ-\\angle PAC$，$\\angle CAQ=90^\\circ-\\angle PAC$（$\\angle GAC$ 和 $\\angle PAB$ 都是 $90^\\circ$）",
         "$\\therefore\\angle GAP=\\angle CAQ$（同角的余角相等）",
-        "$\\because\\angle GPA=\\angle CQA=90^\\circ$，$AG=AC$",
+        "$\\because\\angle GPA=\\angle CQA=90^\\circ$（$GP\\perp MA$，$CQ\\perp AB$），$AG=AC$",
         "$\\therefore\\triangle GAP\\cong\\triangle CAQ$（AAS）",
         "$\\therefore GP=CQ$（全等三角形的对应边相等）"], why: "$AG=AC$，又有两个直角，再找到一组角相等，就能证明 $GP$、$CQ$ 所在的三角形全等。" },
     { title: "证明 $DK=CQ$", work: [
@@ -208,7 +208,7 @@
         "$\\therefore\\angle KBA=180^\\circ-\\angle NBA=90^\\circ$（平角的定义）",
         "$\\therefore\\angle DBK=90^\\circ-\\angle KBC$，$\\angle CBQ=90^\\circ-\\angle KBC$（$\\angle DBC$ 和 $\\angle KBA$ 都是 $90^\\circ$）",
         "$\\therefore\\angle DBK=\\angle CBQ$（同角的余角相等）",
-        "$\\because\\angle DKB=\\angle CQB=90^\\circ$，$BD=BC$",
+        "$\\because\\angle DKB=\\angle CQB=90^\\circ$（$DK\\perp NB$，$CQ\\perp AB$），$BD=BC$",
         "$\\therefore\\triangle DBK\\cong\\triangle CBQ$（AAS）",
         "$\\therefore DK=CQ$（全等三角形的对应边相等）"], why: "右边的正方形 $BCED$ 也有相等的边和直角，可以再用一次 AAS。" },
     { title: "比较面积", work: [
@@ -220,7 +220,7 @@
   end: [4, "$\\therefore S_{\\triangle AMG}=S_{\\triangle BND}$"],
   options: [
     { key: "A", correct: false, reason: "$AM=BN$，但 $AG=AC$，$BD=BC$。题目没有说 $AC=BC$，这两个三角形不一定全等。" },
-    { key: "B", correct: false, reason: "左边的 $AG$ 看上去长一些，但 $\\triangle AMG$ 在 $AM$ 上的高和 $\\triangle BND$ 在 $BN$ 上的高一样长。" },
+    { key: "B", correct: false, reason: "$AG$ 看上去比 $BD$ 长，但 $\\triangle AMG$ 在 $AM$ 上的高和 $\\triangle BND$ 在 $BN$ 上的高一样长。" },
     { key: "C", correct: true, reason: "两个面积都等于 $\\triangle ABC$ 的面积。" },
     { key: "D", correct: false, reason: "只凭图形的样子猜大小，没有比较底和高。" }],
   figures: [
@@ -236,7 +236,7 @@
 "9": { answer: "B",
   knowledge: [
     { name: "角平分线的性质", content: "角平分线上的点到角的两边的距离相等。看到角平分线，又有垂直于两边的线段时用。" },
-    { name: "勾股定理", content: "直角三角形两条直角边的平方和等于斜边的平方，$a^2+b^2=c^2$，其中 $c$ 是斜边。" }],
+    { name: "勾股定理", content: "直角三角形两条直角边的平方和等于斜边的平方，$a^2+b^2=c^2$，其中 $a$、$b$ 是两条直角边，$c$ 是斜边。" }],
   keys: [
     { q: "∠C = 90°，AC = 6，AB = 10", m: "直角三角形知道一条直角边和斜边，用勾股定理求另一条直角边 $BC$。", at: [
         [1, "$BC^2=AB^2-AC^2=10^2-6^2=64$"]] },
@@ -254,7 +254,7 @@
     { title: "求 $BC$", work: ["$BC^2=AB^2-AC^2=10^2-6^2=64$（勾股定理）", "$\\therefore BC=8$"], why: "后面要用 $\\triangle ABC$ 的面积，需要两条直角边 $AC$、$BC$。" },
     { title: "得到 $CD=DE$", work: [
         "由作图知，$AD$ 平分 $\\angle CAB$",
-        "$\\because DC\\perp AC$，$DE\\perp AB$",
+        "$\\because DC\\perp AC$（$\\angle C=90^\\circ$），$DE\\perp AB$（题目的条件）",
         "$\\therefore CD=DE$（角平分线上的点到角的两边的距离相等）"], why: "有角平分线，又有两条垂线段，就想到角平分线的性质。" },
     { title: "用面积求 $CD$", work: [
         "$S_{\\triangle ACD}+S_{\\triangle ABD}=S_{\\triangle ABC}$",
@@ -264,7 +264,7 @@
         "$CD=3$"], why: "$CD$、$DE$ 是两个小三角形的高，两个小三角形拼成 $\\triangle ABC$，用面积可以列方程。" },
     { title: "求 $AD$", work: [
         "在 $\\text{Rt}\\triangle ACD$ 中，$AD^2=AC^2+CD^2=6^2+3^2=45$（勾股定理）",
-        "$\\therefore AD=\\sqrt{45}$，不等于 $\\sqrt{75}$"], why: "$AC$、$CD$ 都知道了，$AD$ 是 $\\text{Rt}\\triangle ACD$ 的斜边。" }],
+        "$\\therefore AD=\\sqrt{45}$，不等于 $\\sqrt{75}$，B 不成立"], why: "$AC$、$CD$ 都知道了，$AD$ 是 $\\text{Rt}\\triangle ACD$ 的斜边。" }],
   crux: 3,
   end: [4, "$\\therefore AD=\\sqrt{45}$"],
   options: [
@@ -283,7 +283,7 @@
   keys: [
     { q: "等腰三角形 ABC", m: "$AB=AC$，所以 $\\angle B=\\angle C$。", at: [
         [1, "$\\because AB=AC$"]] },
-    { q: "沿垂线段 AD，DE 进行剪切", m: "$AD\\perp BC$，$DE\\perp AC$，三块都是直角三角形，三条斜边依次是 $AB$、$AD$、$CD$。", at: [
+    { q: "沿垂线段 AD，DE 进行剪切", m: "$AD\\perp BC$，$DE\\perp AC$，三角形①、②、③都是直角三角形，斜边依次是 $AB$、$AD$、$CD$。", at: [
         [1, "$AD\\perp BC$"],
         [3, "$AP=AD$"]] },
     { q: "EC 与 BD 共线", m: "图 2 中点 $C$ 在 $BD$ 上，$\\angle C$ 和 $\\angle B$ 成了 $\\triangle PCB$ 的两个角。", at: [
@@ -299,10 +299,10 @@
         "$\\therefore CD=BD=5$（等腰三角形三线合一）",
         "$\\angle C=\\angle B$（等边对等角）"], why: "剪开再拼放，每一块的边长和角度都不变，所以先在图 1 里找相等的量。" },
     { title: "在图 2 中求 $PB$", work: [
-        "设三角形③最上面的顶点为 $F$（图中红色字母），$CF$ 就是图 1 的 $CD$，所以 $CF=5$",
-        "$\\because\\angle PCB=\\angle PBC$",
+        "图 2 中 $P$ 是三角形③的斜边与 $AB$ 的交点。设三角形③最上面的顶点为 $F$（图中红色字母），$CF$ 就是图 1 的 $CD$，所以 $CF=5$",
+        "$\\because\\angle PCB=\\angle PBC$（就是图 1 中相等的 $\\angle C$ 和 $\\angle B$）",
         "$\\therefore PC=PB$（等角对等边）",
-        "$\\because\\angle CBF=90^\\circ$",
+        "$\\because\\angle CBF=90^\\circ$（图 1 中 $DE\\perp AC$，剪开后仍是直角）",
         "$\\therefore\\angle PBF=90^\\circ-\\angle PBC$（$\\angle PBF$ 与 $\\angle PBC$ 的和是 $90^\\circ$）",
         "$\\angle F=90^\\circ-\\angle PCB$（直角三角形的两个锐角互余）",
         "$\\therefore\\angle PBF=\\angle F$（等角的余角相等）",
@@ -397,7 +397,7 @@
   end: [3, "$\\angle DAE=\\angle CAE-\\angle CAD=60^\\circ-50^\\circ=10^\\circ$"],
   check: "换到左边算：$\\angle B=180^\\circ-120^\\circ-40^\\circ=20^\\circ$，$\\angle BAD=90^\\circ-20^\\circ=70^\\circ$，$\\angle BAE=60^\\circ$，$70^\\circ-60^\\circ=10^\\circ$，结果一样。",
   pitfalls: ["把高 $AD$ 当成角平分线，或者把 $AE$ 当成高，会找错角。先在图上分别标出直角和相等的角。"],
-  summary: "求角平分线与高的夹角，把同一侧的半个顶角和直角三角形中的余角相减。" },
+  summary: "求同一个顶点引出的角平分线与高的夹角，先分别求角平分线、高与同一条边的夹角，再把两个角相减。" },
 
 "14": { answer: "$\\dfrac{2}{3}$",
   knowledge: [
@@ -456,11 +456,11 @@
     { title: "把 $PC$ 换成 $PB$", work: [
         "$\\because AB=AC$，$AD$ 平分 $\\angle BAC$",
         "$\\therefore AD\\perp BC$，$BD=CD$（等腰三角形三线合一）",
-        "连接 $PB$（图中红色虚线的一部分）",
+        "连接 $PB$（图中红色虚线 $BQ$ 上的一段），点 $P$ 在 $BC$ 的垂直平分线 $AD$ 上",
         "$\\therefore PB=PC$（线段垂直平分线上的点到线段两个端点的距离相等）",
         "$\\therefore PC+PQ=PB+PQ$"], why: "$C$ 和 $Q$ 在 $AD$ 的同一侧，折线拉不直。换成 $AD$ 另一侧的点 $B$，折线就能拉直。" },
     { title: "找最短的位置", work: [
-        "$PB+PQ\\ge BQ$（两点之间，线段最短），点 $P$ 在 $BQ$ 上时取等号",
+        "$PB+PQ\\ge BQ$（两点之间，线段最短），点 $P$ 在 $BQ$ 上时取等号，也就是 $PB+PQ=BQ$",
         "点 $Q$ 在 $AC$ 上移动，当 $BQ\\perp AC$ 时，$BQ$ 最短（垂线段最短）",
         "$\\therefore PC+PQ$ 的最小值就是 $AC$ 边上的高 $BQ$ 的长"], why: "先固定 $Q$，让 $P$ 移到最好的位置；再移动 $Q$，让 $BQ$ 最短。" },
     { title: "求 $AD$", work: [
@@ -554,8 +554,8 @@
     { title: "化简", work: [
         "原式 $=[x^2-y^2-(x^2-4xy+4y^2)-3y^2]\\div4y$",
         "$=[x^2-y^2-x^2+4xy-4y^2-3y^2]\\div4y$",
-        "$=(4xy-8y^2)\\div4y$",
-        "$=x-2y$"], why: "合并后每一项都含有 $4y$，正好可以逐项除以 $4y$。" },
+        "$=(4xy-8y^2)\\div4y$（合并同类项）",
+        "$=x-2y$（每一项都除以 $4y$）"], why: "合并后每一项都含有 $4y$，正好可以逐项除以 $4y$。" },
     { title: "求 $x$、$y$", work: [
         "$\\because|x+2|+(y-1)^2=0$，且 $|x+2|\\ge0$，$(y-1)^2\\ge0$",
         "$\\therefore x+2=0$，$y-1=0$（非负数的和为 $0$，每个数都为 $0$）",
@@ -616,7 +616,7 @@
         [1, "$2\\times4=8$"]] },
     { q: "平分 △ABC 面积", m: "过点 $B$ 的直线要经过 $AC$ 的中点。", at: [
         [2, "一定经过 $AC$ 的中点"]] },
-    { q: "关于直线 l 的对称图形", m: "直线 $l$ 是小正方形的对角线，横着走到 $l$ 几格，再竖着走几格，就是对称点。", at: [
+    { q: "关于直线 l 的对称图形", m: "直线 $l$ 是小正方形的对角线，从三角形的顶点横着走几格到 $l$，再竖着走同样多的格，就是对称点。", at: [
         [3, "直线 $l$ 沿着小正方形的对角线"]] }],
   idea: "第（1）问用长方形减三角形。第（2）问找 $AC$ 的中点。第（3）问利用直线 $l$ 是小正方形的对角线，数格子找三个对称点。",
   steps: [
@@ -639,7 +639,7 @@
         "顺次连接 $A_1$、$B_1$、$C_1$，$\\triangle A_1B_1C_1$ 就是所求的三角形"], why: "作三角形的对称图形，只要作出三个顶点的对称点。" }],
   crux: 3,
   end: [3, "$\\triangle A_1B_1C_1$ 就是所求的三角形"],
-  check: "第（1）问换一种算法：水平线 $BD$ 把 $\\triangle ABC$ 分成上下两个三角形，公共的底是 $1.5$，高都是 $2$，面积是 $\\dfrac{1}{2}\\times1.5\\times2+\\dfrac{1}{2}\\times1.5\\times2=3$。",
+  check: "第（1）问换一种算法：水平线 $BD$ 把 $\\triangle ABC$ 分成上下两个三角形，公共的底是点 $B$ 到 $AC$ 中点的线段。点 $B$ 在 $A$ 左边 $1$ 格，$AC$ 的中点在 $A$ 右边 $0.5$ 格，所以底长 $1+0.5=1.5$。两个三角形的高都是 $2$，面积是 $\\dfrac{1}{2}\\times1.5\\times2+\\dfrac{1}{2}\\times1.5\\times2=3$。",
   figures: [
     { svg: "<svg viewBox=\"0 0 380 372\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"28.0\" y1=\"344.0\" x2=\"28.0\" y2=\"24.0\" stroke=\"#1f2937\" stroke-width=\"1.4\"/><line x1=\"28.0\" y1=\"344.0\" x2=\"348.0\" y2=\"344.0\" stroke=\"#1f2937\" stroke-width=\"1.4\"/><line x1=\"68.0\" y1=\"344.0\" x2=\"68.0\" y2=\"24.0\" stroke=\"#9ca3af\" stroke-width=\"1\" stroke-dasharray=\"6 4\"/><line x1=\"28.0\" y1=\"304.0\" x2=\"348.0\" y2=\"304.0\" stroke=\"#9ca3af\" stroke-width=\"1\" stroke-dasharray=\"6 4\"/><line x1=\"108.0\" y1=\"344.0\" x2=\"108.0\" y2=\"24.0\" stroke=\"#9ca3af\" stroke-width=\"1\" stroke-dasharray=\"6 4\"/><line x1=\"28.0\" y1=\"264.0\" x2=\"348.0\" y2=\"264.0\" stroke=\"#9ca3af\" stroke-width=\"1\" stroke-dasharray=\"6 4\"/><line x1=\"148.0\" y1=\"344.0\" x2=\"148.0\" y2=\"24.0\" stroke=\"#9ca3af\" stroke-width=\"1\" stroke-dasharray=\"6 4\"/><line x1=\"28.0\" y1=\"224.0\" x2=\"348.0\" y2=\"224.0\" stroke=\"#9ca3af\" stroke-width=\"1\" stroke-dasharray=\"6 4\"/><line x1=\"188.0\" y1=\"344.0\" x2=\"188.0\" y2=\"24.0\" stroke=\"#9ca3af\" stroke-width=\"1\" stroke-dasharray=\"6 4\"/><line x1=\"28.0\" y1=\"184.0\" x2=\"348.0\" y2=\"184.0\" stroke=\"#9ca3af\" stroke-width=\"1\" stroke-dasharray=\"6 4\"/><line x1=\"228.0\" y1=\"344.0\" x2=\"228.0\" y2=\"24.0\" stroke=\"#9ca3af\" stroke-width=\"1\" stroke-dasharray=\"6 4\"/><line x1=\"28.0\" y1=\"144.0\" x2=\"348.0\" y2=\"144.0\" stroke=\"#9ca3af\" stroke-width=\"1\" stroke-dasharray=\"6 4\"/><line x1=\"268.0\" y1=\"344.0\" x2=\"268.0\" y2=\"24.0\" stroke=\"#9ca3af\" stroke-width=\"1\" stroke-dasharray=\"6 4\"/><line x1=\"28.0\" y1=\"104.0\" x2=\"348.0\" y2=\"104.0\" stroke=\"#9ca3af\" stroke-width=\"1\" stroke-dasharray=\"6 4\"/><line x1=\"308.0\" y1=\"344.0\" x2=\"308.0\" y2=\"24.0\" stroke=\"#9ca3af\" stroke-width=\"1\" stroke-dasharray=\"6 4\"/><line x1=\"28.0\" y1=\"64.0\" x2=\"348.0\" y2=\"64.0\" stroke=\"#9ca3af\" stroke-width=\"1\" stroke-dasharray=\"6 4\"/><line x1=\"348.0\" y1=\"344.0\" x2=\"348.0\" y2=\"24.0\" stroke=\"#1f2937\" stroke-width=\"1.4\"/><line x1=\"28.0\" y1=\"24.0\" x2=\"348.0\" y2=\"24.0\" stroke=\"#1f2937\" stroke-width=\"1.4\"/><line x1=\"108.0\" y1=\"304.0\" x2=\"308.0\" y2=\"104.0\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"68.0\" y1=\"144.0\" x2=\"268.0\" y2=\"144.0\" stroke=\"#16a34a\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><circle cx=\"128.0\" cy=\"144.0\" r=\"2.8\" fill=\"#16a34a\"/><line x1=\"108.0\" y1=\"224.0\" x2=\"188.0\" y2=\"224.0\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><line x1=\"188.0\" y1=\"224.0\" x2=\"188.0\" y2=\"304.0\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><polygon points=\"108.0,224.0 68.0,144.0 148.0,64.0\" fill=\"#1f2937\" fill-opacity=\"0.07\" stroke=\"#1f2937\" stroke-width=\"1.8\"/><polygon points=\"188.0,304.0 268.0,344.0 348.0,264.0\" fill=\"#e11d48\" fill-opacity=\"0.14\" stroke=\"#e11d48\" stroke-width=\"1.8\"/><circle cx=\"268.0\" cy=\"144.0\" r=\"2.8\" fill=\"#1f2937\"/><circle cx=\"241.3\" cy=\"170.7\" r=\"2.8\" fill=\"#1f2937\"/><circle cx=\"228.0\" cy=\"184.0\" r=\"2.8\" fill=\"#1f2937\"/><text x=\"98.0\" y=\"239.0\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">A</text><text x=\"57.0\" y=\"147.0\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">B</text><text x=\"158.0\" y=\"61.0\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">C</text><text x=\"259.0\" y=\"138.0\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">D</text><text x=\"231.3\" y=\"168.7\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">E</text><text x=\"239.0\" y=\"198.0\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">F</text><text x=\"315.0\" y=\"100.0\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">l</text><text x=\"178.0\" y=\"319.0\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">A<tspan font-size=\"11\" dy=\"3\">1</tspan></text><text x=\"268.0\" y=\"362.0\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">B<tspan font-size=\"11\" dy=\"3\">1</tspan></text><text x=\"331.0\" y=\"260.0\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">C<tspan font-size=\"11\" dy=\"3\">1</tspan></text></svg>", caption: "$\\triangle ABC$ 与 $\\triangle A_1B_1C_1$ 关于直线 $l$ 对称", legend: [
         { color: "#16a34a", style: "dash", label: "$BD$ 经过 $AC$ 的中点（绿点）" },
@@ -671,7 +671,7 @@
     { title: "第（2）问：求乙种的个数", work: [
         "由频率稳定在 $\\dfrac{2}{3}$，知掉出乙种球形盲盒的概率是 $\\dfrac{2}{3}$（用频率估计概率）",
         "掉出甲种球形盲盒的概率是 $1-\\dfrac{2}{3}=\\dfrac{1}{3}$",
-        "球形盲盒的总个数：$6\\div\\dfrac{1}{3}=18$（个）",
+        "甲种的 $6$ 个占总个数的 $\\dfrac{1}{3}$，总个数：$6\\div\\dfrac{1}{3}=18$（个）",
         "乙种球形盲盒的个数：$18-6=12$（个）"], why: "已知个数的是甲种，所以先把乙种的 $\\dfrac{2}{3}$ 换成甲种的 $\\dfrac{1}{3}$。" },
     { title: "第（3）问：求放入后的概率", work: [
         "放入后甲种球形盲盒有 $6+2=8$（个），乙种球形盲盒仍有 $12$ 个",
@@ -706,7 +706,7 @@
     { title: "第（1）问：求点 $A$ 到墙面的距离", work: [
         "过点 $A$ 作 $AE\\perp OC$，垂足为 $E$（图中红色虚线），$AE$ 的长就是点 $A$ 与墙面的距离",
         "$\\because OC\\perp OD$，点 $A$ 到地面的距离是 $80$",
-        "$\\therefore OE=80$（点 $E$ 与点 $A$ 到地面一样高）",
+        "$\\therefore OE=80$（$AE$ 和地面 $OD$ 都垂直于 $OC$，$AE$ 与地面平行，点 $E$ 与点 $A$ 一样高）",
         "在 $\\text{Rt}\\triangle AOE$ 中，$OA=100$",
         "$AE^2=OA^2-OE^2=100^2-80^2=3600$（勾股定理）",
         "$\\therefore AE=60$，点 $A$ 与墙面 $OC$ 的距离是 $60\\ \\text{cm}$"], why: "求点到直线的距离，就作垂线段。作出垂线后正好得到一个直角三角形。" },
@@ -715,7 +715,7 @@
         "$\\therefore AE\\parallel OD$（同一平面内，垂直于同一条直线的两条直线平行）",
         "$\\because AB\\parallel OD$",
         "$\\therefore B$、$A$、$E$ 在同一条直线上（过直线外一点有且只有一条直线与这条直线平行）",
-        "$\\therefore\\angle CEB=90^\\circ$",
+        "$\\therefore\\angle CEB=90^\\circ$（$AE\\perp OC$，点 $B$ 在直线 $AE$ 上）",
         "$CE=OC-OE=130-80=50$"], why: "木杆 $BC$ 是斜的，要把 $BC$ 放进一个直角三角形里，才能用勾股定理。" },
     { title: "第（2）问：设未知数列方程", work: [
         "设 $AB=x$，则 $BC=x+70$，$BE=AE+AB=60+x$",
@@ -764,9 +764,9 @@
         "$\\therefore$ 填①③④"], why: "高相同，就只看底有没有含动点 $P$。" },
     { title: "第（2）问①：说明点 $M$ 的意义", work: ["点 $M$ 的横坐标是 $1$，纵坐标是 $10$", "意义：当 $BP=1$ 时，$\\triangle APC$ 的面积为 $10$"], why: "说明图象上点的意义，要把横坐标、纵坐标各代表什么都说出来。" },
     { title: "第（2）问②：求 $AF$", work: [
-        "$x=0$ 时，点 $P$ 与点 $B$ 重合，$S_{\\triangle ABC}=12$",
-        "$x=1$ 时，$S_{\\triangle APC}=10$",
-        "$\\therefore x=1$ 时，$S_{\\triangle ABP}=12-10=2$",
+        "图 2 中 $x=0$ 时 $S=12$，这时点 $P$ 与点 $B$ 重合，所以 $S_{\\triangle ABC}=12$",
+        "由点 $M$ 知，$x=1$ 时，$S_{\\triangle APC}=10$",
+        "$\\therefore x=1$ 时，$S_{\\triangle ABP}=S_{\\triangle ABC}-S_{\\triangle APC}=12-10=2$",
         "$\\because S_{\\triangle ABP}=\\dfrac{1}{2}BP\\cdot AF$，$BP=1$",
         "$\\therefore\\dfrac{1}{2}\\times1\\times AF=2$",
         "$\\therefore AF=4$"], why: "$x=1$ 时底 $BP$ 的长已知，再求出 $\\triangle ABP$ 的面积，就能反求高 $AF$。" },
@@ -806,23 +806,23 @@
         [1, "$BM$、$CN$ 都平行于 $DE$"]] },
     { q: "所以 ∠BCN = ∠MBC", m: "$\\angle BCN$ 和 $\\angle MBC$ 是 $BM$、$CN$ 被 $BC$ 截得的内错角。", at: [
         [1, "$\\angle BCN$ 与 $\\angle MBC$ 是内错角"]] },
-    { q: "已知 CD ∥ EF", m: "过拐点 $G$ 作一条平行线，就和 $CD$、$EF$ 都平行。", at: [
+    { q: "已知 CD ∥ EF", m: "点 $G$ 是折线 $C$、$G$、$E$ 转弯的地方，叫拐点。过点 $G$ 作一条平行线，就和 $CD$、$EF$ 都平行。", at: [
         [2, "$\\because CD\\parallel EF$，$GP\\parallel CD$"]] },
     { q: "∠C = 20°，∠EGC = 75°", m: "$\\angle EGC$ 被 $GP$ 分成两部分，其中一部分等于 $\\angle C$。", at: [
         [3, "$\\angle EGP=75^\\circ-20^\\circ=55^\\circ$"]] },
     { goal: true, q: "写出 ∠C，∠E，∠EGC 之间的数量关系", m: "把第（1）问的度数换成角的名字，再写一遍。" }],
-  idea: "例题在拐点处作平行线，把一个角分成两部分。迁移应用照着做：在拐点 $G$ 作 $GP\\parallel CD$，把 $\\angle EGC$ 分成 $\\angle PGC$ 和 $\\angle EGP$。",
+  idea: "例题在拐点（折线转弯的点）处作平行线，把一个角分成两部分。迁移应用照着做：在拐点 $G$ 作 $GP\\parallel CD$，把 $\\angle EGC$ 分成 $\\angle PGC$ 和 $\\angle EGP$。",
   steps: [
     { title: "问题解决：补全①②③", work: [
         "$BM$、$CN$ 都平行于 $DE$，得 $BM\\parallel CN$，①填“平行于同一条直线的两条直线平行”",
         "$\\angle BCN$ 与 $\\angle MBC$ 是内错角，②填“两直线平行，内错角相等”",
-        "$\\because CN\\parallel DE$，与 $\\angle CDE$ 相等的内错角是 $\\angle NCD$，③填 $\\angle NCD$"], why: "填依据时，看上一行的条件和下一行的结论。③后面的式子里出现了 $\\angle NCD$，也是提示。" },
+        "$\\because CN\\parallel DE$，与 $\\angle CDE$ 相等的内错角是 $\\angle NCD$，③填 $\\angle NCD$"], why: "填依据时，看上一行的条件和下一行的结论。③的下一行 $\\angle BCD=\\angle BCN+\\angle NCD$ 里出现了 $\\angle NCD$，也是提示。" },
     { title: "迁移应用：作平行线", work: [
         "过点 $G$ 向右作 $GP\\parallel CD$（图中红色虚线）",
         "$\\because CD\\parallel EF$，$GP\\parallel CD$",
         "$\\therefore GP\\parallel EF$（平行于同一条直线的两条直线平行）",
-        "$\\therefore\\angle PGC=\\angle C$（两直线平行，内错角相等）",
-        "$\\angle E+\\angle EGP=180^\\circ$（两直线平行，同旁内角互补）"], why: "$CD$、$EF$ 没有被同一条直线截到，和例题一样，在拐点 $G$ 处添一条平行线。" },
+        "$\\because GP\\parallel CD$，$\\therefore\\angle PGC=\\angle C$（两直线平行，内错角相等）",
+        "$\\because GP\\parallel EF$，$\\therefore\\angle E+\\angle EGP=180^\\circ$（两直线平行，同旁内角互补）"], why: "$CD$、$EF$ 没有被同一条直线截到，和例题一样，在拐点 $G$ 处添一条平行线。" },
     { title: "迁移应用（1）：求 $\\angle E$", work: [
         "$\\angle PGC=\\angle C=20^\\circ$",
         "$\\angle EGP=\\angle EGC-\\angle PGC$，即 $\\angle EGP=75^\\circ-20^\\circ=55^\\circ$",
@@ -865,13 +865,13 @@
   steps: [
     { title: "第（1）问①：看图 1 的面积", work: [
         "大正方形的边长是 $a+b$，大正方形的面积是 $(a+b)^2$",
-        "中间小正方形的边长是 $a-b$，小正方形的面积是 $(a-b)^2$",
+        "中间小正方形的边长是长方形的长减去宽，也就是 $a-b$，小正方形的面积是 $(a-b)^2$",
         "四周有 $4$ 个长方形，每个长方形的面积是 $ab$",
         "$\\therefore(a+b)^2-(a-b)^2=4ab$"], why: "大正方形去掉中间的小正方形，剩下的就是 $4$ 个长方形。" },
     { title: "第（1）问②③：补全例题", work: [
         "$a+b=(60-x)+(x-40)=20$，②填 $20$",
         "$a^2+b^2=(a+b)^2-2ab$（完全平方公式的变形）",
-        "$=20^2-2\\times30=340$，③填 $340$"], why: "$-x$ 和 $+x$ 相加得 $0$，所以和里不再有 $x$。" },
+        "$=20^2-2\\times30=340$（例题中 $ab=30$），③填 $340$"], why: "$-x$ 和 $+x$ 相加得 $0$，所以和里不再有 $x$。" },
     { title: "第（2）问：由平方和求积", work: [
         "设 $2027-x=a$，$x-2025=b$",
         "$a^2+b^2=2026$",
@@ -915,11 +915,11 @@
     { q: "∠ABC = ∠ADB = 40°", m: "$\\triangle ABC$ 的底角是 $40^\\circ$。在直线 $BD$ 上再作一个底角为 $40^\\circ$ 的等腰三角形，两个顶角就相等。", at: [
         [3, "$\\therefore\\angle AND=\\angle ADB=40^\\circ$"],
         [5, "$\\therefore\\angle N=\\angle ADB=40^\\circ$"]] },
-    { q: "当射线 BM 在 BC 下方时", m: "点 $N$ 的位置变了，落在 $DB$ 的延长线上，$\\angle BDC$ 从相减变成相加。", at: [
+    { q: "当射线 BM 在 BC 下方时", m: "点 $N$ 的位置变了，落在 $DB$ 的延长线上，求 $\\angle BDC$ 时，$\\angle ADC$ 与 $\\angle ADB$ 由相减变成相加。", at: [
         [5, "在 $DB$ 的延长线上取点 $N$"]] },
     { q: "AD = 5，CD = 4，∠ABC = ∠ACB = ∠ADC = 45°", m: "$\\triangle ABC$ 是等腰直角三角形，再以 $AD$ 为腰作一个等腰直角三角形，就有“手拉手”。", at: [
         [6, "$\\because\\angle ABC=\\angle ACB=45^\\circ$"],
-        [7, "$\\therefore\\angle CDK=45^\\circ+45^\\circ=90^\\circ$"]] }],
+        [6, "$AK=AD=5$"], [7, "$CK^2=CD^2+DK^2=4^2+50=66$"], [7, "$\\therefore\\angle CDK=\\angle ADC+\\angle ADK=45^\\circ+45^\\circ=90^\\circ$"]] }],
   idea: "三问用的是同一种办法：以 $A$ 为公共顶点，作出第二个等腰三角形，使两个顶角相等，再用 SAS 证明全等。图中只有一个等腰三角形时，第二个要自己作。",
   steps: [
     { title: "第（1）问：证明全等", work: [
@@ -946,13 +946,13 @@
         "$\\therefore\\angle BAN=\\angle CAD$",
         "$\\because AB=AC$，$AN=AD$",
         "$\\therefore\\triangle ABN\\cong\\triangle ACD$（SAS）",
-        "$\\therefore\\angle ADC=\\angle ANB=180^\\circ-40^\\circ=140^\\circ$（全等三角形的对应角相等）",
+        "$\\because\\angle ANB=180^\\circ-\\angle AND=180^\\circ-40^\\circ=140^\\circ$（平角的定义）", "$\\therefore\\angle ADC=\\angle ANB=140^\\circ$（全等三角形的对应角相等）",
         "$\\therefore\\angle BDC=\\angle ADC-\\angle ADB=140^\\circ-40^\\circ=100^\\circ$"], why: "全等把 $\\angle ADC$ 换成 $\\angle ANB$，$\\angle ANB$ 和 $40^\\circ$ 的 $\\angle AND$ 合成平角，能直接求。" },
     { title: "第（2）问②：$BM$ 在 $BC$ 下方", work: [
         "$\\angle BDC$ 会发生变化",
         "在 $DB$ 的延长线上取点 $N$，使 $AN=AD$，连接 $AN$（图解二中红色虚线）",
         "$\\therefore\\angle N=\\angle ADB=40^\\circ$（等边对等角）",
-        "$\\therefore\\angle NAD=180^\\circ-40^\\circ-40^\\circ=100^\\circ=\\angle BAC$",
+        "$\\therefore\\angle NAD=180^\\circ-40^\\circ-40^\\circ=100^\\circ=\\angle BAC$（①中已求出 $\\angle BAC=100^\\circ$）",
         "$\\because\\angle NAB=\\angle NAD-\\angle BAD$，$\\angle DAC=\\angle BAC-\\angle BAD$",
         "$\\therefore\\angle NAB=\\angle DAC$",
         "$\\because AN=AD$，$AB=AC$",
@@ -961,18 +961,18 @@
         "$\\therefore\\angle BDC=\\angle ADB+\\angle ADC=40^\\circ+40^\\circ=80^\\circ$"], why: "条件 $AB=AC$、$\\angle ADB=40^\\circ$ 都没有变，所以仍然作等腰三角形 $AND$，只是点 $N$ 的位置变了。" },
     { title: "第（3）问：作等腰直角三角形", work: [
         "$\\because\\angle ABC=\\angle ACB=45^\\circ$",
-        "$\\therefore AB=AC$（等角对等边），$\\angle BAC=90^\\circ$",
+        "$\\therefore AB=AC$（等角对等边），$\\angle BAC=180^\\circ-45^\\circ-45^\\circ=90^\\circ$（三角形内角和是 $180^\\circ$）",
         "过点 $A$ 作 $AK\\perp AD$，使 $AK=AD=5$，点 $K$ 与点 $C$ 在 $AD$ 的两侧，连接 $DK$、$CK$（图解三中的虚线）",
         "$\\because\\angle BAD=\\angle BAC+\\angle CAD=90^\\circ+\\angle CAD$",
         "$\\angle CAK=\\angle DAK+\\angle CAD=90^\\circ+\\angle CAD$",
         "$\\therefore\\angle BAD=\\angle CAK$",
-        "$\\therefore\\triangle ABD\\cong\\triangle ACK$（SAS）",
+        "$\\because AB=AC$，$AD=AK$", "$\\therefore\\triangle ABD\\cong\\triangle ACK$（SAS）",
         "$\\therefore BD=CK$（全等三角形的对应边相等）"], why: "$BD$ 所在的三角形不好直接算。作出第二个等腰直角三角形 $ADK$，就能用全等把 $BD$ 换成 $CK$。" },
     { title: "第（3）问：求 $BD^2$", work: [
         "$\\because AK=AD$，$\\angle DAK=90^\\circ$",
-        "$\\therefore\\angle ADK=45^\\circ$，$DK^2=AD^2+AK^2=5^2+5^2=50$（勾股定理）",
+        "$\\therefore\\angle ADK=(180^\\circ-90^\\circ)\\div2=45^\\circ$（等边对等角）", "$DK^2=AD^2+AK^2=5^2+5^2=50$（勾股定理）",
         "$\\because\\angle ADC=45^\\circ$",
-        "$\\therefore\\angle CDK=45^\\circ+45^\\circ=90^\\circ$",
+        "$\\therefore\\angle CDK=\\angle ADC+\\angle ADK=45^\\circ+45^\\circ=90^\\circ$",
         "在 $\\text{Rt}\\triangle CDK$ 中，$CK^2=CD^2+DK^2=4^2+50=66$（勾股定理）",
         "$\\therefore BD^2=CK^2=66$"], why: "两个 $45^\\circ$ 的角拼成 $90^\\circ$，$\\triangle CDK$ 是直角三角形，$CK^2$ 可以用勾股定理求。" }],
   crux: 3,
@@ -988,10 +988,10 @@
         { color: "#16a34a", style: "mark", label: "$\\angle N=\\angle ADN=40^\\circ$" },
         { color: "#e11d48", style: "fill", label: "$\\triangle ABN$" },
         { color: "#2563eb", style: "fill", label: "$\\triangle ACD$，与 $\\triangle ABN$ 全等" }] },
-    { svg: "<svg viewBox=\"0 0 420 416\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"252.0,254.0 376.5,349.5 32.0,254.0\" fill=\"#e11d48\" fill-opacity=\"0.15\" stroke=\"none\" stroke-width=\"1.6\"/><polygon points=\"252.0,254.0 156.5,378.5 252.0,34.0\" fill=\"#2563eb\" fill-opacity=\"0.15\" stroke=\"none\" stroke-width=\"1.6\"/><line x1=\"252.0\" y1=\"254.0\" x2=\"32.0\" y2=\"254.0\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"32.0\" y1=\"254.0\" x2=\"156.5\" y2=\"378.5\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"156.5\" y1=\"378.5\" x2=\"376.5\" y2=\"349.5\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"252.0\" y1=\"254.0\" x2=\"376.5\" y2=\"349.5\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"252.0\" y1=\"254.0\" x2=\"156.5\" y2=\"378.5\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"32.0\" y1=\"254.0\" x2=\"376.5\" y2=\"349.5\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"252.0\" y1=\"254.0\" x2=\"252.0\" y2=\"34.0\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><line x1=\"32.0\" y1=\"254.0\" x2=\"252.0\" y2=\"34.0\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><line x1=\"156.5\" y1=\"378.5\" x2=\"252.0\" y2=\"34.0\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><path d=\"M241.0 254.0 L241.0 243.0 L252.0 243.0\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"1.3\"/><path d=\"M39.8 261.8 L47.6 254.0 L39.8 246.2\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.3\"/><path d=\"M260.7 260.7 L254.0 269.4 L245.3 262.7\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.3\"/><line x1=\"144.0\" y1=\"249.0\" x2=\"144.0\" y2=\"259.0\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><line x1=\"140.0\" y1=\"249.0\" x2=\"140.0\" y2=\"259.0\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><line x1=\"257.0\" y1=\"146.0\" x2=\"247.0\" y2=\"146.0\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><line x1=\"257.0\" y1=\"142.0\" x2=\"247.0\" y2=\"142.0\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><line x1=\"311.2\" y1=\"305.7\" x2=\"317.3\" y2=\"297.8\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"200.3\" y1=\"313.2\" x2=\"208.2\" y2=\"319.3\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"265.0\" y=\"254.0\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">A</text><text x=\"19.0\" y=\"261.0\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">D</text><text x=\"152.5\" y=\"398.5\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">C</text><text x=\"388.5\" y=\"362.5\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">B</text><text x=\"263.0\" y=\"33.0\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">K</text><text x=\"146.0\" y=\"245.0\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#1f2937\">5</text><text x=\"83.2\" y=\"328.2\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#1f2937\">4</text></svg>", caption: "图解三：第（3）问，$BD=CK$，$\\angle CDK=90^\\circ$", legend: [
+    { svg: "<svg viewBox=\"0 0 420 416\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"252.0,254.0 376.5,349.5 32.0,254.0\" fill=\"#e11d48\" fill-opacity=\"0.15\" stroke=\"none\" stroke-width=\"1.6\"/><polygon points=\"252.0,254.0 156.5,378.5 252.0,34.0\" fill=\"#2563eb\" fill-opacity=\"0.15\" stroke=\"none\" stroke-width=\"1.6\"/><line x1=\"252.0\" y1=\"254.0\" x2=\"32.0\" y2=\"254.0\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"32.0\" y1=\"254.0\" x2=\"156.5\" y2=\"378.5\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"156.5\" y1=\"378.5\" x2=\"376.5\" y2=\"349.5\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"252.0\" y1=\"254.0\" x2=\"376.5\" y2=\"349.5\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"252.0\" y1=\"254.0\" x2=\"156.5\" y2=\"378.5\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"32.0\" y1=\"254.0\" x2=\"376.5\" y2=\"349.5\" stroke=\"#1f2937\" stroke-width=\"1.6\"/><line x1=\"252.0\" y1=\"254.0\" x2=\"252.0\" y2=\"34.0\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><line x1=\"32.0\" y1=\"254.0\" x2=\"252.0\" y2=\"34.0\" stroke=\"#e11d48\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><line x1=\"156.5\" y1=\"378.5\" x2=\"252.0\" y2=\"34.0\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><path d=\"M241.0 254.0 L241.0 243.0 L252.0 243.0\" fill=\"none\" stroke=\"#e11d48\" stroke-width=\"1.3\"/><path d=\"M39.8 261.8 L47.6 254.0 L39.8 246.2\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"1.3\"/><path d=\"M260.7 260.7 L254.0 269.4 L245.3 262.7\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"1.3\"/><line x1=\"144.0\" y1=\"249.0\" x2=\"144.0\" y2=\"259.0\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><line x1=\"140.0\" y1=\"249.0\" x2=\"140.0\" y2=\"259.0\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><line x1=\"257.0\" y1=\"146.0\" x2=\"247.0\" y2=\"146.0\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><line x1=\"257.0\" y1=\"142.0\" x2=\"247.0\" y2=\"142.0\" stroke=\"#e11d48\" stroke-width=\"1.6\"/><line x1=\"311.2\" y1=\"305.7\" x2=\"317.3\" y2=\"297.8\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><line x1=\"200.3\" y1=\"313.2\" x2=\"208.2\" y2=\"319.3\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><text x=\"265.0\" y=\"254.0\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">A</text><text x=\"19.0\" y=\"261.0\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">D</text><text x=\"152.5\" y=\"398.5\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">C</text><text x=\"388.5\" y=\"362.5\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#1f2937\">B</text><text x=\"263.0\" y=\"33.0\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-style=\"italic\" font-size=\"16\" fill=\"#e11d48\">K</text><text x=\"146.0\" y=\"245.0\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#1f2937\">5</text><text x=\"83.2\" y=\"328.2\" text-anchor=\"middle\" font-family=\"Times New Roman, serif\" font-size=\"14\" fill=\"#1f2937\">4</text></svg>", caption: "图解三：第（3）问。按 $AD=5$、$CD=4$ 画图，$BC$ 与 $AD$ 不平行，不要当成平行来用", legend: [
         { color: "#e11d48", style: "dash", label: "$AK\\perp AD$，$AK=AD=5$，连接 $DK$" },
         { color: "#2563eb", style: "dash", label: "$CK$，等于 $BD$" },
-        { color: "#16a34a", style: "mark", label: "$\\angle CDK=90^\\circ$" },
+        { color: "#16a34a", style: "mark", label: "$\\angle CDK=90^\\circ$，由 $\\angle ADC$ 和 $\\angle ADK$ 两个 $45^\\circ$ 的角拼成" },
         { color: "#e11d48", style: "fill", label: "$\\triangle ABD$" },
         { color: "#2563eb", style: "fill", label: "$\\triangle ACK$，与 $\\triangle ABD$ 全等" }] }],
   pitfalls: [

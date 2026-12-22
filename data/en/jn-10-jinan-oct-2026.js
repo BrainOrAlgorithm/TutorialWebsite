@@ -130,7 +130,7 @@
 "10": {
   ask: "问的是：第 4 段主要讲新型机器人的哪一方面。这一段只有两句话，看两句话都在说什么。",
   m: [
-    ["题目|the new robots","指的是",18,"robots like these","robots like these 是“这样的机器人”。these（这些）指的是前面说的、Wei 和 Zhang 用新材料做出来的机器人。这种机器人的两个部件埋进坑里，不到八周就几乎完全消失了。","新型机器人","这样的机器人"],
+    ["题目|the new robots","指的是",18,"robots like these","robots like these 是“这样的机器人”。these（这些）指的是前面说的、Wei 和 Zhang 用新材料做出来的机器人。这种机器人的两个部件埋进坑里，八周之内就几乎完全消失了。","新型机器人","这样的机器人"],
     ["A|future","从这里看出",18,"expect","expect 是“期望”，下一句的 hope 是“希望”。期望和希望的事都还没有发生，说的是未来。","未来","期望"],
     ["A|uses","第一种用途",18,"deal with dangerous waste","第一句说，这样的机器人可以被用来处理危险废弃物。这是它的一种用途。","用途","处理危险废弃物"],
     ["A|uses","第二种用途",19,"aid doctors in operations","第二句说，希望它能在手术中协助医生。这是它的另一种用途。","用途","在手术中协助医生"] ],
@@ -558,7 +558,7 @@ zw: {
   "sec-read-c|13|dry": "晾干",
   "sec-read-c|16|bury": "埋",
   "sec-read-c|16|hole": "坑",
-  "sec-read-c|17|within": "不到",
+  "sec-read-c|17|within": "之内",
   "sec-read-c|18|waste": "废弃物",
   "sec-read-c|21|truly": "真的",
   "sec-read-d|1|plate": "饭菜",

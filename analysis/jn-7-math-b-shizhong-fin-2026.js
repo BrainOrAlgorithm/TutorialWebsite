@@ -32,7 +32,7 @@ const F = {
 "2": {
   answer: "B",
   knowledge: [{ name: "用科学记数法表示绝对值小于 1 的数", content: "写成 $a\\times10^{-n}$，其中 $1\\le a<10$，$n$ 是正整数。$n$ 等于原数中第一个不是 $0$ 的数字前面所有 $0$ 的个数（包括小数点前面的那个 $0$）。" }],
-  keys: [{ q: "0.0000000075 用科学记数法表示", m: "先定 $a$：把小数点移到第一个不是 $0$ 的数字 $7$ 的后面，得 $a=7.5$；再数小数点移了几位。", at: [[1, "$a=7.5$"], [2, "$n=9$"]] }],
+  keys: [{ q: "0.0000000075 用科学记数法表示", m: "先定 $a$：把小数点移到第一个不是 $0$ 的数字 $7$ 的后面，得 $a=7.5$；再数 $7$ 前面一共有几个 $0$，定出指数。", at: [[1, "$a=7.5$"], [2, "$n=9$"]] }],
   idea: "先确定 $a$，再确定 $10$ 的指数。",
   steps: [
     { title: "确定 a", work: ["把 $0.0000000075$ 的小数点移到 $7$ 的后面，得到 $a=7.5$，满足 $1\\le a<10$。"], why: "科学记数法要求 $a$ 的整数部分只有一位，而且不能是 $0$。" },
@@ -71,7 +71,7 @@ const F = {
   crux: 2,
   options: [
     { key: "A", correct: true, reason: "三边满足 $a^2+b^2=c^2$，能判断 $\\angle C$ 是直角。" },
-    { key: "B", correct: false, reason: "$2^2+3^2=13$，$5^2=25$，两个数不相等，推不出直角。" },
+    { key: "B", correct: false, reason: "按三边的比取 $2$，$3$，$5$ 来算：$2^2+3^2=13$，$5^2=25$，两个数不相等，推不出直角。" },
     { key: "C", correct: true, reason: "能推出 $\\angle B=90^\\circ$。要注意直角是 $\\angle B$，不是 $\\angle C$。" },
     { key: "D", correct: true, reason: "三个角是 $30^\\circ$，$60^\\circ$，$90^\\circ$，能判断是直角三角形。" }],
   pitfalls: ["看到 $2+3=5$ 就以为 B 项是直角三角形。勾股定理的逆定理比较的是边的平方，不是边本身。"],
@@ -83,13 +83,13 @@ const F = {
     { name: "积的乘方与幂的乘方", content: "$(ab)^n=a^nb^n$，$(a^m)^n=a^{mn}$。括号里每个因数都要乘方，包括数字和负号。" },
     { name: "同底数幂的乘法", content: "$a^m\\cdot a^n=a^{m+n}$，底数不变，指数相加。" },
     { name: "完全平方公式", content: "$(a-b)^2=a^2-2ab+b^2$，展开后有三项。" }],
-  keys: [{ q: "运算正确", m: "四个式子各用一条运算法则，要逐个算出右边应该等于什么。", at: [[1, "$\\therefore(-2mn^3)^2=4m^2n^6$"]] }],
+  keys: [{ q: "运算正确", m: "四个式子用的运算法则不同，要逐个算出右边应该等于什么。", at: [[1, "$\\therefore(-2mn^3)^2=4m^2n^6$"]] }],
   idea: "先看清每个式子是哪一种运算，再用对应的法则算。",
   steps: [{ title: "按积的乘方计算 A 项", work: ["$(-2mn^3)^2=(-2)^2\\cdot m^2\\cdot(n^3)^2$（积的乘方）", "$(-2)^2=4$，$(n^3)^2=n^{3\\times2}=n^6$（幂的乘方，指数相乘）", "$\\therefore(-2mn^3)^2=4m^2n^6$"], why: "括号里有 $-2$、$m$、$n^3$ 三个因数，要分别平方。" }],
   options: [
     { key: "A", correct: true, reason: "三个因数都平方了，负数的平方是正数，符号也对。" },
     { key: "B", correct: false, reason: "应该是 $m^2\\cdot m^4=m^{2+4}=m^6$。写成 $m^8$ 是把指数相乘了。" },
-    { key: "C", correct: false, reason: "应该是 $(m-n)^2=m^2-2mn+n^2$。原式漏了中间项 $-2mn$，最后一项的符号也错了。" },
+    { key: "C", correct: false, reason: "应该是 $(m-n)^2=m^2-2mn+n^2$。这一项的右边漏了中间项 $-2mn$，最后一项的符号也错了。" },
     { key: "D", correct: false, reason: "应该是 $m+m=2m$。合并同类项只把系数相加，$m$ 的指数不变。" }],
   pitfalls: ["同底数幂相乘是指数相加，幂的乘方才是指数相乘，两条法则混用就会误选 B。"],
   summary: "先认出运算的种类，再选法则，最后检查系数、符号、指数三处。"
@@ -167,8 +167,8 @@ const F = {
   idea: "先用书的尺寸求出 $BD$ 和 $AE$，再证明 $\\triangle BDC$ 和 $\\triangle CEA$ 全等，把 $DC$ 和 $CE$ 换成已知的长度。",
   steps: [
     { title: "把书的尺寸换成线段的长", work: ["$BD=2\\times2=4$（左侧平放 $2$ 本书，每本厚 $2$ cm）", "$AE=20$（右侧的书竖着放，$AE$ 就是书的长度）"], why: "$DC$ 和 $CE$ 不能直接知道，先把能知道的线段写出来。" },
-    { title: "找出相等的角", work: ["$\\because\\angle BDC=90^\\circ$（书的侧边与书架底部垂直）", "$\\therefore\\angle DBC+\\angle BCD=90^\\circ$（直角三角形的两个锐角互余）", "$\\because\\angle ACB=90^\\circ$，点 $D$，$C$，$E$ 在同一条直线上", "$\\therefore\\angle ECA+\\angle BCD=180^\\circ-90^\\circ=90^\\circ$（平角等于 $180^\\circ$）", "$\\therefore\\angle DBC=\\angle ECA$（同角的余角相等）"], why: "$D$，$C$，$E$ 三处都有直角，$\\angle DBC$ 和 $\\angle ECA$ 都与 $\\angle BCD$ 互余。" },
-    { title: "证明两个三角形全等", work: ["在 $\\triangle BDC$ 和 $\\triangle CEA$ 中：", "$\\angle BDC=\\angle CEA=90^\\circ$", "$\\angle DBC=\\angle ECA$（第 2 步已证）", "$BC=CA$（等腰直角三角板的两条直角边相等）", "$\\therefore\\triangle BDC\\cong\\triangle CEA$（AAS）"], why: "已知 $BD$ 和 $AE$，想求 $DC$ 和 $CE$，它们正好是这两个直角三角形的边。" },
+    { title: "找出相等的角", work: ["$\\because\\angle BDC=90^\\circ$（书的侧边与书架底部垂直）", "$\\therefore\\angle DBC+\\angle BCD=90^\\circ$（直角三角形的两个锐角互余）", "$\\because\\angle ACB=90^\\circ$，点 $D$，$C$，$E$ 在同一条直线上", "$\\therefore\\angle ECA+\\angle BCD=180^\\circ-90^\\circ=90^\\circ$（平角等于 $180^\\circ$）", "$\\therefore\\angle DBC=\\angle ECA$（同角的余角相等）"], why: "$D$，$C$，$E$ 三处都有直角，就想到用“同角的余角相等”找一组相等的锐角。" },
+    { title: "证明两个三角形全等", work: ["在 $\\triangle BDC$ 和 $\\triangle CEA$ 中：", "$\\angle BDC=\\angle CEA=90^\\circ$（书的侧边与书架底部垂直）", "$\\angle DBC=\\angle ECA$（第 2 步已证）", "$BC=CA$（等腰直角三角板的两条直角边相等）", "$\\therefore\\triangle BDC\\cong\\triangle CEA$（AAS）"], why: "已知 $BD$ 和 $AE$，想求 $DC$ 和 $CE$，这四条线段正好是 $\\triangle BDC$ 和 $\\triangle CEA$ 的直角边。" },
     { title: "求 DE", work: ["$\\therefore DC=AE=20$，$CE=BD=4$（全等三角形的对应边相等）", "$DE=DC+CE=20+4=24$，单位是 cm。"], why: "点 $C$ 在 $DE$ 上，所以 $DE$ 是两段的和。" }],
   crux: 3, end: [4, "$DE=DC+CE=20+4=24$"],
   options: [
@@ -176,7 +176,7 @@ const F = {
     { key: "B", correct: false, reason: "$22=20+2$，把左侧两本书的高度当成了一本书的厚度。" },
     { key: "C", correct: true, reason: "$DC$ 和 $CE$ 两段都求对了，而且相加了。" },
     { key: "D", correct: false, reason: "$26=20+6$，把左侧的书数成了 $3$ 本。" }],
-  pitfalls: ["对应边找错，写成 $DC=BD$。找对应边时看角：相等的角所对的边才是对应边。"],
+  pitfalls: ["对应边找错，写成 $DC=BD$。相等的角所对的边才是对应边：$\\angle DBC$ 对着 $DC$，$\\angle ECA$ 对着 $AE$，所以是 $DC=AE$。"],
   summary: "一条直线上有三个直角，又有一组相等的斜边，就找左右两个直角三角形全等。"
 },
 "9": {
@@ -193,29 +193,29 @@ const F = {
   idea: "以 $AM$ 为底，高正好等于 $AC$，所以 $\\triangle ANM$ 的面积是正方形 $ACHM$ 面积的一半。先用勾股定理求 $AC^2$。",
   steps: [
     { title: "求正方形 ACHM 的面积", work: ["$AB^2=25$，$BC^2=17$（正方形的面积等于边长的平方）", "$AC^2=AB^2-BC^2$（勾股定理，$AB$ 是斜边）", "$AC^2=25-17=8$"], why: "三个正方形分别建在直角三角形的三条边上，面积就是三边的平方。" },
-    { title: "找 △ANM 的高", work: ["$\\because\\angle ACB=90^\\circ$，$\\angle ACH=90^\\circ$（正方形的角是直角）", "$\\therefore\\angle ACB+\\angle ACH=180^\\circ$，点 $H$，$C$，$B$ 在同一条直线上", "$\\because AM\\parallel CH$（正方形的对边平行）", "$\\therefore AM\\parallel BC$（$CH$ 和 $BC$ 在同一条直线上）", "过点 $N$ 作 $NK\\perp AM$，交 $MA$ 的延长线于点 $K$（图中蓝色虚线）。", "$\\because$ 点 $N$ 在直线 $BC$ 上，$AC\\perp AM$", "$\\therefore NK=AC$（平行线间的距离处处相等）"], why: "点 $N$ 的位置没有确定，面积却能求出来，说明点 $N$ 移动时高不变，这就提醒我们找平行线。" },
+    { title: "找 △ANM 的高", work: ["$\\because\\angle ACB=90^\\circ$，$\\angle ACH=90^\\circ$（正方形的角是直角）", "$\\therefore\\angle ACB+\\angle ACH=180^\\circ$，点 $H$，$C$，$B$ 在同一条直线上", "$\\because AM\\parallel CH$（正方形的对边平行）", "$\\therefore AM\\parallel BC$（$CH$ 和 $BC$ 在同一条直线上）", "过点 $N$ 作 $NK\\perp AM$，交 $MA$ 的延长线于点 $K$（图中蓝色虚线）。", "$\\because$ 点 $N$ 在直线 $BC$ 上，$AC\\perp AM$（正方形的角是直角）", "$\\therefore NK=AC$（$AM\\parallel BC$，平行线间的距离处处相等）"], why: "点 $N$ 的位置没有确定，面积却能求出来，说明点 $N$ 移动时高不变，这就提醒我们找平行线。" },
     { title: "求面积", work: ["$S_{\\triangle ANM}=\\dfrac{1}{2}\\cdot AM\\cdot NK$（三角形的面积公式）", "$=\\dfrac{1}{2}\\cdot AC\\cdot AC$（$AM=AC$，$NK=AC$）", "$=\\dfrac{1}{2}\\times8=4$"], why: "底和高都等于 $AC$，乘积就是 $AC^2$，不用求出 $AC$ 的长。" }],
   crux: 2, end: [3, "$=\\dfrac{1}{2}\\times8=4$"],
   options: [
-    { key: "A", correct: false, reason: "$\\triangle ANM$ 的面积是正方形 $ACHM$ 面积的一半。面积若是 $3$，正方形的面积就要是 $6$，与 $8$ 不符。" },
+    { key: "A", correct: false, reason: "$\\triangle ANM$ 的面积是正方形 $ACHM$ 面积的一半。面积若是 $3$，正方形 $ACHM$ 的面积就要是 $6$，但第 1 步求出的是 $8$。" },
     { key: "B", correct: true, reason: "正好是正方形 $ACHM$ 面积 $8$ 的一半。" },
     { key: "C", correct: false, reason: "$5$ 是 $AB$ 的长（$5^2=25$），不是 $\\triangle ANM$ 的面积。" },
-    { key: "D", correct: false, reason: "面积若是 $7$，正方形 $ACHM$ 的面积就要是 $14$，与 $8$ 不符。" }],
+    { key: "D", correct: false, reason: "$\\triangle ANM$ 的面积若是 $7$，正方形 $ACHM$ 的面积就要是 $14$，但第 1 步求出的是 $8$。" }],
   check: "把点 $N$ 移到点 $C$（点 $C$ 也在直线 $BC$ 上），$\\triangle ACM$ 是正方形 $ACHM$ 沿对角线分出的一半，面积是 $8\\div2=4$。",
   figures: [{ svg: F.q9, caption: "只画出与求面积有关的部分：$NK$ 是 $\\triangle ANM$ 的高，$NK=AC$。", legend: [{ color: "#e11d48", style: "fill", label: "要求面积的 △ANM" }, { color: "#e11d48", style: "dash", label: "MA 的延长线 AK" }, { color: "#2563eb", style: "dash", label: "高 NK，和蓝色实线 AC 一样长" }] }],
   pitfalls: ["把三个面积直接相加，得 $AC^2=25+17=42$。$AB$ 是斜边，求直角边的平方要用减法。"],
-  summary: "动点在平行线上时，换一条固定的底边，三角形的高就不变。"
+  summary: "三角形的一个顶点在一条直线上移动时，找与这条直线平行的边作底，高就不变，面积也不变。"
 },
 "10": {
   answer: "D",
   knowledge: [
-    { name: "看懂距离与时间的图象", content: "$y$ 表示两点之间的距离。$y=0$ 表示两点相遇；图象的折点表示有一个点到达端点、改变了运动方向。" },
+    { name: "看懂距离与时间的图象", content: "$y$ 表示两点之间的距离。$y=0$ 表示两点相遇；不在 $x$ 轴上的折点，表示有一个点改变了运动方向或速度。" },
     { name: "相遇与追及", content: "相向或相背运动，距离每分钟变化“速度和”；同向运动，距离每分钟变化“速度差”。" }],
   keys: [
     { q: "点 P，Q 同时分别从点 C，B 出发相向匀速运动", m: "$x=0$ 时，$P$ 在 $C$ 处，$Q$ 在 $B$ 处，两点的距离就是 $BC$ 的长。", at: [[1, "$BC=90$"]] },
     { q: "点 P 到达点 B 后立即掉头", m: "$P$ 掉头前两点反方向走，掉头后两点同方向走，图象在这时出现折点。", at: [[1, "$P$ 到达点 $B$"], [2, "掉头"]] },
     { q: "P，Q 两点同时到达 A 点", m: "到达 $A$ 点时，两点的距离又变成 $0$。", at: [[2, "同时到达 $A$ 点"]] },
-    { q: "(3，0) 和 x = 5 处的折点", src: "题图", m: "第 $3$ 分钟两点相遇，第 $5$ 分钟 $P$ 到达 $B$ 点。", at: [[1, "$x=3$ 时 $y=0$"], [1, "$90\\div5=18$"]] },
+    { q: "(3，0) 和 x = 5 处的折点", src: "题图", m: "$x=3$ 时两点相遇，$x=5$ 时 $P$ 到达 $B$ 点。", at: [[1, "$x=3$ 时 $y=0$"], [1, "$90\\div5=18$"]] },
     { q: "相距 15cm", m: "图象上 $y=15$ 的点可能不止一个，三段图象都要找。", at: [[3, "$90-30x=15$"], [3, "$30x-90=15$"], [3, "$60-6(x-5)=15$"]] }],
   idea: "先从图象读出 $BC$，求出两个点的速度；再算 $P$ 掉头后多久追上 $Q$；最后在三段图象上分别找 $y=15$。",
   steps: [
@@ -230,11 +230,11 @@ const F = {
       "$x=5$ 时，$P$ 在 $B$ 处，$Q$ 离 $B$ 有 $12\\times5=60$（cm），所以两点相距 $60$ cm。",
       "$P$ 掉头后，两点都向 $A$ 运动，距离每分钟缩短 $18-12=6$（cm）。",
       "$P$ 追上 $Q$ 还要 $60\\div6=10$（min）",
-      "$5+10=15$，所以 $x=15$ 时两点同时到达 $A$ 点，③正确。"], why: "$P$ 比 $Q$ 快，掉头后是 $P$ 追 $Q$，追上的地方就是 $A$ 点。" },
+      "$5+10=15$，所以 $x=15$ 时两点同时到达 $A$ 点，③正确。"], why: "$P$ 比 $Q$ 快，掉头后是 $P$ 追 $Q$。题目说两点同时到达 $A$ 点，所以追上的地方就是 $A$ 点。" },
     { title: "找出相距 15 cm 的所有时间", work: [
-      "相遇前（$0\\le x\\le3$）：$90-30x=15$，解得 $x=2.5$",
-      "相遇后、$P$ 掉头前（$3<x\\le5$）：$30x-90=15$，解得 $x=3.5$",
-      "$P$ 掉头后（$5<x\\le15$）：$60-6(x-5)=15$，解得 $x=12.5$",
+      "相遇前（$0\\le x\\le3$）：两点从相距 $90$ cm 开始，每分钟靠近 $30$ cm。", "$90-30x=15$，$30x=75$，$x=2.5$",
+      "相遇后、$P$ 掉头前（$3<x\\le5$）：两点一共走了 $30x$ cm，减去相遇前走的 $90$ cm，就是两点的距离。", "$30x-90=15$，$30x=105$，$x=3.5$",
+      "$P$ 掉头后（$5<x\\le15$）：两点从相距 $60$ cm 开始，每分钟靠近 $6$ cm，已经追了 $(x-5)$ min。", "$60-6(x-5)=15$，$6(x-5)=45$，$x-5=7.5$，$x=12.5$",
       "三个时间都在各自的范围内，④正确。",
       "①②③④都正确，一共 $4$ 个。"], why: "图中红色虚线 $y=15$ 与图象有三个交点，所以要分三段列方程。" }],
   crux: 1, end: [3, "一共 $4$ 个"],
@@ -273,7 +273,7 @@ const F = {
     { goal: true, q: "该种球的颜色最有可能是", m: "找概率与稳定后的频率最接近的颜色。" }],
   idea: "从图上读出频率稳定在多少，再看取到哪种颜色的概率等于这个数。",
   steps: [
-    { title: "读图", work: ["试验次数增加到 $500$ 次以后，折线稳定在 $0.20$ 附近，所以取到这种颜色的概率约是 $0.2$。"], why: "试验次数少时频率忽高忽低，次数多时才可靠，所以看折线的右边。" },
+    { title: "读图", work: ["横轴的单位是“百次”，$5$ 表示 $500$ 次。试验次数增加到 $500$ 次以后，折线稳定在 $0.20$ 附近，所以取到这种颜色的概率约是 $0.2$。"], why: "试验次数少时频率忽高忽低，次数多时才可靠，所以看折线的右边。" },
     { title: "算出每种颜色的概率", work: ["总球数：$1+2+3+4=10$", "黑色：$1\\div10=0.1$", "黄色：$2\\div10=0.2$", "白色：$3\\div10=0.3$", "红色：$4\\div10=0.4$", "黄色的概率是 $0.2$，与图上的频率相符，所以最有可能是黄色。"], why: "把四种颜色的概率都算出来，才能与 $0.2$ 比较。" }],
   crux: 1, end: [2, "最有可能是黄色"],
   pitfalls: ["看折线的第一个点或最高点来判断。要看次数很多时折线稳定在哪里。"],
@@ -292,7 +292,7 @@ const F = {
     { title: "作高并求高", work: ["过点 $D$ 作 $DE\\perp BC$，垂足为 $E$（图中红色虚线）。", "$\\because\\angle A=90^\\circ$，$\\therefore DA\\perp BA$（垂直的定义）", "$\\because$ $BD$ 平分 $\\angle ABC$，$DA\\perp BA$，$DE\\perp BC$", "$\\therefore DE=AD=1$（角平分线上的点到角的两边的距离相等）"], why: "看到角平分线，又已经有 $DA\\perp BA$，就想到向另一边 $BC$ 作垂线。" },
     { title: "求面积", work: ["$S_{\\triangle BCD}=\\dfrac{1}{2}\\cdot BC\\cdot DE$（三角形的面积公式）", "$=\\dfrac{1}{2}\\times4\\times1=2$"], why: "底 $BC$ 和高 $DE$ 都已经知道。" }],
   crux: 1, end: [2, "$=\\dfrac{1}{2}\\times4\\times1=2$"],
-  figures: [{ svg: F.q13, caption: "$DE$ 是 $\\triangle BCD$ 中 $BC$ 边上的高，$DE=AD$。", legend: [{ color: "#e11d48", style: "dash", label: "新作的高 DE，与 AD 一样长" }, { color: "#2563eb", style: "mark", label: "BD 平分 ∠ABC 得到的两个等角" }] }],
+  figures: [{ svg: F.q13, caption: "$DE$ 是 $\\triangle BCD$ 中 $BC$ 边上的高，$DE=AD$。", legend: [{ color: "#e11d48", style: "dash", label: "新作的高 DE，与 AD 一样长" }, { color: "#e11d48", style: "fill", label: "要求面积的 △BCD" }, { color: "#2563eb", style: "mark", label: "BD 平分 ∠ABC 得到的两个等角" }] }],
   pitfalls: ["直接把 $AD$ 当成 $\\triangle BCD$ 中 $BC$ 边上的高。$AD$ 与 $BC$ 不垂直，要先说明 $DE=AD$。"],
   summary: "有角平分线和一条垂线段，就向角的另一边作垂线，两条垂线段相等。"
 },
@@ -303,10 +303,10 @@ const F = {
     { q: "50，44，38，32，26", src: "题中表格", m: "开始有 $50$ L 油，每过 $1$ 小时，相邻两个数的差就是耗油量。", at: [[1, "$50-44=6$"], [2, "$Q=50-6t$"]] },
     { q: "剩余油量为 2L 时", m: "把 $Q=2$ 代入关系式，求 $t$。", at: [[2, "$50-6t=2$"]] },
     { goal: true, q: "汽车将会自动提示加油", m: "求剩余油量变成 $2$ L 时的行驶时间 $t$。" }],
-  idea: "先从表格求出每小时耗油多少，写出 $Q$ 与 $t$ 的关系式，再代入 $Q=2$。",
+  idea: "先从表格求出每小时耗油多少，写出剩余油量 $Q$ 与行驶时间 $t$ 的关系式，再代入 $Q=2$。",
   steps: [
     { title: "求每小时的耗油量", work: ["$50-44=6$，$44-38=6$，$38-32=6$，$32-26=6$", "所以汽车每小时耗油 $6$ L。"], why: "表中时间每次都增加 $1$ 小时，看油量每次减少多少，就能找到规律。" },
-    { title: "列式求时间", work: ["$Q=50-6t$（$50$ 是开始时的油量，$6t$ 是 $t$ 小时用掉的油量）", "剩余油量为 $2$ L 时：$50-6t=2$", "$6t=48$（移项、合并）", "$t=8$（两边同除以 $6$）"], why: "表格只列到 $4$ 小时，后面的时间要用关系式求。" }],
+    { title: "列式求时间", work: ["$Q=50-6t$（$50$ 是开始时的油量，$6t$ 是 $t$ 小时用掉的油量）", "剩余油量为 $2$ L 时：$50-6t=2$", "$6t=50-2$（移项）", "$6t=48$（合并）", "$t=8$（两边同除以 $6$）"], why: "表格只列到 $4$ 小时，后面的时间要用关系式求。" }],
   crux: 2, end: [2, "$t=8$"],
   check: "$8$ 小时耗油 $6\\times8=48$（L），剩下 $50-48=2$（L），与题意相符。",
   pitfalls: ["用 $50\\div6$ 求时间。汽车是在剩 $2$ L 时提示，不是用完才提示，要先减去 $2$ L。"],
@@ -327,7 +327,7 @@ const F = {
   steps: [
     { title: "求出角的度数", work: ["$\\because AB=AC=5$，$\\angle ABC=40^\\circ$", "$\\therefore\\angle ACB=\\angle ABC=40^\\circ$（等边对等角）", "$\\because$ $CD$ 平分 $\\angle ACB$", "$\\therefore\\angle ACD=\\angle DCB=20^\\circ$（角平分线的定义）"], why: "后面造全等三角形要用到这些角。" },
     { title: "造全等三角形，把 AE 换成 GF", work: [
-      "在 $BC$ 的下方作 $\\angle FCG=40^\\circ$，在这个角的边 $CG$ 上取点 $G$，使 $CG=5$；连接 $FG$，$AG$。",
+      "以点 $C$ 为顶点、$CD$ 为一边作 $40^\\circ$ 的角，角的另一边在 $BC$ 的下方。", "在角的另一边上取点 $G$，使 $CG=5$（图中红色虚线）；连接 $FG$（图中蓝色虚线）和 $AG$（图中绿色虚线）。",
       "在 $\\triangle ABE$ 和 $\\triangle GCF$ 中：",
       "$AB=GC=5$",
       "$\\angle ABE=\\angle GCF=40^\\circ$",
@@ -358,7 +358,7 @@ const F = {
     { title: "第 (2) 问：先算每一项", work: ["$x^5\\cdot x^3=x^{5+3}=x^8$（同底数幂相乘，指数相加）", "$(2x^4)^2=2^2\\cdot(x^4)^2=4x^8$（积的乘方）", "$x^{10}\\div x^2=x^{10-2}=x^8$（同底数幂相除，指数相减）"], why: "先算乘方、乘除，最后算加减。" },
     { title: "第 (2) 问：合并同类项", work: ["原式 $=x^8-4x^8+x^8$", "$=(1-4+1)x^8$", "$=-2x^8$"], why: "三项都是 $x^8$，是同类项，把系数相加减。" }],
   crux: 1, end: [4, "$=-2x^8$"],
-  check: "第 (2) 问取 $x=1$：原式 $=1-(2)^2+1=-2$，$-2x^8$ 的值也是 $-2$，相等。",
+  check: "第 (2) 问取 $x=1$：原式 $=1-2^2+1=-2$，$-2x^8$ 的值也是 $-2$，相等。",
   pitfalls: ["把 $\\left(\\dfrac{1}{2}\\right)^{-1}$ 算成 $-\\dfrac{1}{2}$。负指数表示取倒数，不是变成负数。", "把 $(2x^4)^2$ 算成 $2x^8$，漏了系数 $2$ 的平方。"],
   summary: "幂的混合运算：先逐项定法则、定符号，再合并。"
 },
@@ -388,7 +388,7 @@ const F = {
   keys: [
     { q: "AE = AC", m: "$AC$ 是 $\\triangle ABC$ 的边，$AE$ 是 $\\triangle ADE$ 的边，这是一组相等的边。", at: [[2, "$AC=AE$"]] },
     { q: "∠C = ∠E", m: "$\\angle C$ 和 $\\angle E$ 分别在 $\\triangle ABC$ 和 $\\triangle ADE$ 中，这是一组相等的角。", at: [[2, "$\\angle C=\\angle E$"]] },
-    { q: "∠BAE = ∠DAC", m: "这两个角不是三角形的内角，都加上 $\\angle EAC$ 才变成内角。", at: [[1, "$\\because\\angle BAE=\\angle DAC$"]] },
+    { q: "∠BAE = ∠DAC", m: "这两个角不是 $\\triangle ABC$ 和 $\\triangle ADE$ 的内角，都加上 $\\angle EAC$，才变成内角 $\\angle BAC$ 和 $\\angle DAE$。", at: [[1, "$\\because\\angle BAE=\\angle DAC$"]] },
     { goal: true, q: "求证：AB = AD", m: "$AB$ 在 $\\triangle ABC$ 中，$AD$ 在 $\\triangle ADE$ 中，证明这两个三角形全等。" }],
   idea: "$AB$ 和 $AD$ 分别是 $\\triangle ABC$ 和 $\\triangle ADE$ 的边，所以证这两个三角形全等。已有一边一角，再找一组角。",
   steps: [
@@ -399,7 +399,7 @@ const F = {
   summary: "两个角有公共部分时，等角加上（或减去）公共角，仍然相等。"
 },
 "19": {
-  answer: "(1) $4$；(2) 如图，红色的 $\\triangle A_1B_1C_1$ 就是所求；(3) 连接 $A_1B$，与直线 $l$ 的交点就是点 $P$",
+  answer: "(1) $4$；(2) 见图解，红色的 $\\triangle A_1B_1C_1$ 就是所求；(3) 连接 $A_1B$，与直线 $l$ 的交点就是点 $P$",
   knowledge: [
     { name: "轴对称的性质", content: "对称轴垂直平分连接两个对应点的线段；对称轴上的点到两个对应点的距离相等。" },
     { name: "两点之间线段最短", content: "同侧两点到直线上一点的距离之和要最小时，先把其中一点对称到直线另一侧，再连线段。" }],
@@ -413,9 +413,9 @@ const F = {
     { title: "第 (1) 问：用长方形减去三个直角三角形", work: [
       "过点 $A$，$C$ 沿格线围一个宽 $2$、高 $5$ 的长方形，点 $B$ 在长方形的右边上。",
       "长方形的面积：$2\\times5=10$",
-      "以 $AC$ 为斜边的直角三角形：$\\dfrac{1}{2}\\times1\\times5=2.5$",
-      "以 $AB$ 为斜边的直角三角形：$\\dfrac{1}{2}\\times1\\times3=1.5$",
-      "以 $BC$ 为斜边的直角三角形：$\\dfrac{1}{2}\\times2\\times2=2$",
+      "长方形左上角、以 $AC$ 为斜边的直角三角形：$\\dfrac{1}{2}\\times1\\times5=2.5$",
+      "长方形右上角、以 $AB$ 为斜边的直角三角形：$\\dfrac{1}{2}\\times1\\times3=1.5$",
+      "长方形右下角、以 $BC$ 为斜边的直角三角形：$\\dfrac{1}{2}\\times2\\times2=2$",
       "$\\triangle ABC$ 的面积：$10-2.5-1.5-2=4$"], why: "$\\triangle ABC$ 的三边都是斜着的，底和高不好数，长方形和直角三角形的边都在格线上，好数。" },
     { title: "第 (2) 问：画对称三角形", work: [
       "从点 $A$ 向右数 $6$ 格到直线 $l$，再向下数 $6$ 格，得到对称点 $A_1$。",
@@ -427,7 +427,7 @@ const F = {
       "理由：$\\because$ 点 $A$ 与 $A_1$ 关于直线 $l$ 对称，点 $P$ 在 $l$ 上",
       "$\\therefore PA=PA_1$（对称轴上的点到两个对应点的距离相等）",
       "$\\therefore PA+PB=PA_1+PB$",
-      "点 $P$ 在线段 $A_1B$ 上时，$PA_1+PB=A_1B$，和最小（两点之间线段最短）。"], why: "$A$，$B$ 在 $l$ 的同一侧，直接连 $AB$ 不能在两点之间与 $l$ 相交，所以先对称到另一侧。" }],
+      "点 $P$ 在线段 $A_1B$ 上时，$PA_1+PB=A_1B$，和最小（两点之间线段最短）。"], why: "$A$，$B$ 在 $l$ 的同一侧，线段 $AB$ 与 $l$ 没有交点，所以先把点 $A$ 换成 $l$ 另一侧的点 $A_1$，再连线。" }],
   crux: 3,
   check: "第 (3) 问也可以连接 $AB_1$，与直线 $l$ 的交点是同一个点 $P$，画完可以这样检查。",
   figures: [{ svg: F.q19, caption: "第 (2) 问的 $\\triangle A_1B_1C_1$ 和第 (3) 问的点 $P$。", legend: [{ color: "#e11d48", style: "fill", label: "所求的 △A₁B₁C₁" }, { color: "#2563eb", style: "dash", label: "连接的线段 A₁B" }, { color: "#16a34a", style: "dash", label: "PA，与 PA₁ 一样长；绿色圆点是所求的点 P" }] }],
@@ -468,7 +468,7 @@ const F = {
   steps: [
     { title: "第 (1) 问：判断事件", work: ["转盘上有数字 $5$，也有别的数字，可能转到 $5$，也可能转不到 $5$，所以是随机事件。"], why: "判断事件的种类，就看结果能不能提前确定。" },
     { title: "第 (2) 问：求小于 7 的概率", work: ["转出的数字一共有 $9$ 种可能性相同的结果。", "小于 $7$ 的有 $1$，$2$，$3$，$4$，$5$，$6$，共 $6$ 种。", "$P(\\text{小于 }7)=\\dfrac{6}{9}=\\dfrac{2}{3}$"], why: "转盘被平均分，所以数一数符合要求的份数就行。" },
-    { title: "第 (3) 问：求红色的概率并比较", work: ["红色部分的圆心角：$360^\\circ-120^\\circ=240^\\circ$", "$P(\\text{红色})=\\dfrac{240}{360}=\\dfrac{2}{3}$", "两个概率都是 $\\dfrac{2}{3}$，所以小颖的看法对。"], why: "图 2 的两个扇形不一样大，不能数份数，要比较圆心角。" }],
+    { title: "第 (3) 问：求红色的概率并比较", work: ["红色部分的圆心角：$360^\\circ-120^\\circ=240^\\circ$", "$P(\\text{红色})=\\dfrac{240}{360}=\\dfrac{2}{3}$（红色扇形的圆心角除以 $360^\\circ$）", "两个概率都是 $\\dfrac{2}{3}$，所以小颖的看法对。"], why: "图 2 的两个扇形不一样大，不能数份数，要比较圆心角。" }],
   crux: 3, end: [3, "$P(\\text{红色})=\\dfrac{240}{360}=\\dfrac{2}{3}$"],
   pitfalls: ["图 2 只有红、绿两种颜色，就以为红色的概率是 $\\dfrac{1}{2}$。两个扇形大小不同，可能性不相同。"],
   summary: "平均分的转盘数份数，不平均分的转盘看圆心角。"
@@ -504,9 +504,9 @@ const F = {
     { goal: true, q: "求 △ACE 的面积", m: "面积是 $\\dfrac{1}{2}\\cdot AC\\cdot CE=\\dfrac{1}{2}ab$，只要求出 $ab$。" }],
   idea: "第 (1) 问用面积得到和、差、积的关系；后两问都用这个关系：第 (2) 问求差的平方，第 (3) 问求积。",
   steps: [
-    { title: "第 (1) 问：用面积找关系", work: ["图 1 是四个长 $a$、宽 $b$ 的长方形，总面积是 $4ab$。", "图 2 的大正方形边长是 $a+b$，面积是 $(a+b)^2$。", "图 2 中间阴影正方形的边长是 $a-b$，面积是 $(a-b)^2$。", "大正方形减去阴影正方形，剩下的就是四个长方形：", "$(a+b)^2-(a-b)^2=4ab$"], why: "图 1 的四个长方形正好围成图 2 的四周，所以面积相等。" },
+    { title: "第 (1) 问：用面积找关系", work: ["图 1 是四个长 $a$、宽 $b$ 的长方形，总面积是 $4ab$。", "图 2 的大正方形边长是 $a+b$，面积是 $(a+b)^2$。", "图 2 中间阴影正方形的边长是大正方形的边长减去两个宽 $b$：$a+b-2b=a-b$，面积是 $(a-b)^2$。", "大正方形减去阴影正方形，剩下的就是四个长方形：", "$(a+b)^2-(a-b)^2=4ab$"], why: "图 1 的四个长方形正好围成图 2 的四周，所以面积相等。" },
     { title: "第 (2) 问：代入求值", work: ["$(x-y)^2=(x+y)^2-4xy$（把第 (1) 问的式子移项）", "$=4^2-4\\times2$", "$=16-8=8$"], why: "已知和与积，要求差的平方，正好是第 (1) 问里的三个量。" },
-    { title: "第 (3) 问：把线段写成 a 和 b", work: ["设 $AC=a$，$BC=b$。", "$CD=AC=a$，$CE=BC=b$（等腰直角三角形的两条直角边相等）", "$\\because AB=AC+BC=11$，$\\therefore a+b=11$", "$\\because DE=CD-CE=3$，$\\therefore a-b=3$"], why: "$AB$ 和 $DE$ 正好是同样两个数的和与差，这样就能用第 (1) 问的结论。" },
+    { title: "第 (3) 问：把线段写成 a 和 b", work: ["设 $AC=a$，$BC=b$。", "图 3 中，两个等腰直角三角形的直角顶点都是点 $C$，所以 $CD=AC=a$，$CE=BC=b$（等腰直角三角形的两条直角边相等）", "$\\because AB=AC+BC=11$，$\\therefore a+b=11$", "$\\because DE=CD-CE=3$，$\\therefore a-b=3$"], why: "$AB$ 和 $DE$ 正好是同样两个数的和与差，这样就能用第 (1) 问的结论。" },
     { title: "第 (3) 问：求面积", work: ["$4ab=(a+b)^2-(a-b)^2=11^2-3^2=121-9=112$", "$\\therefore ab=28$（两边同除以 $4$）", "$\\because\\angle ACE=90^\\circ$（点 $E$ 在 $CD$ 上，$\\angle ACD=90^\\circ$）", "$\\therefore S_{\\triangle ACE}=\\dfrac{1}{2}\\cdot AC\\cdot CE=\\dfrac{1}{2}ab=\\dfrac{1}{2}\\times28=14$"], why: "面积里只有 $ab$，不用分别求 $a$ 和 $b$。" }],
   crux: 3, end: [4, "$\\therefore S_{\\triangle ACE}=\\dfrac{1}{2}\\cdot AC\\cdot CE=\\dfrac{1}{2}ab=\\dfrac{1}{2}\\times28=14$"],
   check: "第 (3) 问也可以直接求边：由 $a+b=11$，$a-b=3$，得 $a=7$，$b=4$，面积是 $\\dfrac{1}{2}\\times7\\times4=14$，结果相同。",
@@ -528,10 +528,10 @@ const F = {
   idea: "第 (2) 问按点 $P$ 在哪条边上、哪条线段是另一条腰来分类，先求 $P$ 走过的路程，再除以速度。第 (3) 问看 $P$，$Q$ 两点路程的和。",
   steps: [
     { title: "第 (1) 问：求 AC 和路程", work: ["$AC^2=AB^2+BC^2=6^2+8^2=100$（勾股定理）", "$\\because10^2=100$，$\\therefore AC=10$ cm", "点 $P$ 的速度是 $2$ cm/s，走了 $t$ 秒，路程是 $2t$ cm。"], why: "$\\angle ABC$ 是直角，已知两条直角边，可以直接求斜边。" },
-    { title: "第 (2) 问：点 P 在 BC 上", work: ["点 $P$ 先在 $BC$ 上，再到 $CA$ 上；回到 $AB$ 上时，$A$，$B$，$P$ 在一条直线上，没有三角形。", "点 $P$ 在 $BC$ 上时，$\\angle ABP=90^\\circ$，$AP$ 是斜边，比 $AB$ 长，所以只能是 $BP=AB=6$（图中 $P_1$）。", "$2t=6$，$t=3$"], why: "先按 $P$ 在哪条边上分类，再看哪条线段能等于 $AB$，就不会漏。" },
+    { title: "第 (2) 问：点 P 在 BC 上", work: ["点 $P$ 先在 $BC$ 上，再到 $CA$ 上；回到 $AB$ 上时，$A$，$B$，$P$ 在一条直线上，没有三角形。", "点 $P$ 在 $BC$ 上时，$\\angle ABP=90^\\circ$，$AP$ 是斜边，比 $AB$ 长，所以只能是 $BP=AB=6$（图中 $P_1$）。", "点 $P$ 走过的路程就是 $BP$，所以 $2t=6$，$t=3$"], why: "先按 $P$ 在哪条边上分类，再看哪条线段能等于 $AB$，就不会漏。" },
     { title: "第 (2) 问：点 P 在 AC 上", work: [
       "情况一：$BP=AB=6$（图中 $P_2$）。作 $BH\\perp AC$，垂足为 $H$（图中灰色虚线）。",
-      "由 $\\triangle ABC$ 的面积得 $\\dfrac{1}{2}\\times6\\times8=\\dfrac{1}{2}\\times10\\times BH$，所以 $BH=4.8$",
+      "由 $\\triangle ABC$ 的面积得 $\\dfrac{1}{2}\\times6\\times8=\\dfrac{1}{2}\\times10\\times BH$，即 $24=5BH$，所以 $BH=4.8$",
       "$AH^2=AB^2-BH^2=6^2-4.8^2=36-23.04=12.96$（勾股定理）",
       "$\\because3.6^2=12.96$，$\\therefore AH=3.6$",
       "$\\because BA=BP$，$BH\\perp AP$，$\\therefore AP=2AH=7.2$（等腰三角形三线合一）",
@@ -543,10 +543,10 @@ const F = {
       "综上，$t=3$ 或 $5.4$ 或 $6$。"], why: "$BP=AB$ 时，$\\triangle ABP$ 的底边是 $AP$，作底边上的高，就能用三线合一求出 $AP$。" },
     { title: "第 (3) 问：PQ 平分周长", work: [
       "周长是 $6+8+10=24$（cm），一半是 $12$ cm。",
-      "$P$ 走一圈要 $24\\div2=12$（秒），$Q$ 走一圈要 $24$ 秒，$P$ 先到终点，所以 $t\\le12$。",
+      "$P$ 走一圈要 $24\\div2=12$（秒），$Q$ 走一圈要 $24\\div1=24$（秒），$P$ 先到终点，所以 $t\\le12$。",
       "$P$ 沿 $B\\to C\\to A\\to B$ 走，$Q$ 沿 $B\\to A\\to C\\to B$ 走，两点方向相反，路程和是 $2t+t=3t$（cm）。",
-      "相遇前：从 $B$ 到 $P$ 和从 $B$ 到 $Q$ 这两段合起来是周长的一半，$3t=12$，$t=4$",
-      "相遇后：两点都走过的重叠部分，就是 $P$ 和 $Q$ 之间的一段，长 $(3t-24)$ cm；这一段是周长的一半，$3t-24=12$，$t=12$",
+      "两点相遇时，路程和正好是一圈：$3t=24$，$t=8$。", "相遇前（$t<8$）：从 $B$ 到 $P$ 和从 $B$ 到 $Q$ 这两段合起来是周长的一半，$3t=12$，$t=4$",
+      "相遇后（$8<t\\le12$）：两点都走过的重叠部分，就是 $P$ 和 $Q$ 之间的一段，长 $(3t-24)$ cm；这一段是周长的一半，$3t-24=12$，$t=12$",
       "$\\therefore t=4$ 或 $12$"], why: "两点从同一点反向出发，把两段路程加起来，就是周长被分出的一部分，不用管 $P$，$Q$ 各在哪条边上。" }],
   crux: 3, end: [4, "$\\therefore t=4$ 或 $12$"],
   check: "第 (3) 问放回图中看：$t=4$ 时，$P$ 正好在点 $C$，$BQ=4$，$BQ+BC=4+8=12$；$t=12$ 时，$P$ 回到点 $B$，$Q$ 走了 $12$ cm，在 $AC$ 上，$AQ=12-6=6$，$BA+AQ=6+6=12$。两次都是周长的一半。",
@@ -572,9 +572,9 @@ const F = {
   idea: "第 (2) 问作平行线得到小等边三角形，再证全等。第 (3) 问用同样的办法：过点 $M$ 作 $AC$ 的平行线，把 $CN$ 换成 $BM$。",
   steps: [
     { title: "第 (1) 问：D 是中点时", work: [
-      "$\\because$ $D$ 是 $AC$ 的中点，$BA=BC$，$\\therefore\\angle DBC=\\dfrac{1}{2}\\angle ABC=30^\\circ$（等腰三角形三线合一）",
+      "$\\because$ $D$ 是 $AC$ 的中点，$BA=BC$，$\\therefore$ $BD$ 平分 $\\angle ABC$（等腰三角形三线合一）", "$\\because\\angle ABC=60^\\circ$（等边三角形的每个角都是 $60^\\circ$），$\\therefore\\angle DBC=\\dfrac{1}{2}\\angle ABC=30^\\circ$",
       "$\\because AD=CE$，$AD=CD$，$\\therefore CD=CE$，$\\angle CDE=\\angle E$（等边对等角）",
-      "$\\because\\angle CDE+\\angle E=\\angle ACB=60^\\circ$（三角形的外角等于不相邻的两个内角的和）",
+      "$\\because\\angle CDE+\\angle E=\\angle ACB=60^\\circ$（$\\angle ACB$ 是 $\\triangle DCE$ 的外角，三角形的外角等于不相邻的两个内角的和）",
       "$\\therefore\\angle E=30^\\circ=\\angle DBC$（$\\angle CDE$ 与 $\\angle E$ 相等，和是 $60^\\circ$）",
       "$\\therefore BD=DE$（等角对等边）"], why: "题目只要求直接写结论，这里说明结论是怎么来的。" },
     { title: "第 (2) 问：作平行线，得到小等边三角形", work: [
@@ -608,7 +608,7 @@ const F = {
       "$\\angle AGM=180^\\circ-\\angle BGM=120^\\circ$（邻补角互补）",
       "$\\angle ACD=180^\\circ-\\angle ACB=120^\\circ$（邻补角互补）",
       "$\\because$ $CN$ 平分 $\\angle ACD$，$\\therefore\\angle DCN=60^\\circ$（角平分线的定义）",
-      "$\\therefore\\angle MCN=180^\\circ-\\angle DCN=120^\\circ$，所以 $\\angle AGM=\\angle MCN$",
+      "$\\therefore\\angle MCN=180^\\circ-\\angle DCN=120^\\circ$（邻补角互补），所以 $\\angle AGM=\\angle MCN$",
       "在 $\\triangle ABM$ 中，$\\angle BAM=180^\\circ-60^\\circ-\\angle AMB=120^\\circ-\\angle AMB$（三角形内角和定理）",
       "点 $B$，$M$，$C$ 在一条直线上，$\\angle AMN=60^\\circ$，所以 $\\angle CMN=180^\\circ-60^\\circ-\\angle AMB=120^\\circ-\\angle AMB$（平角等于 $180^\\circ$）",
       "$\\therefore\\angle BAM=\\angle CMN$，即 $\\angle GAM=\\angle CMN$",

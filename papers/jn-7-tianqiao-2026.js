@@ -3689,7 +3689,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "\"It's not the same as mine, but it's [[65|great]]!\"",
-          "zh": "它和我写的不一样，但它很棒！”",
+          "zh": "“它和我写的不一样，但它很棒！”",
           "words": [
             {
               "w": "the same as",
@@ -3718,7 +3718,7 @@ window.JINAN_PAPERS.push({
       "questions": [
         {
           "num": 66,
-          "stem": "第 66 空：Do you know school gardening? It's ______ interesting subject.",
+          "stem": "It's ______ interesting subject.",
           "answer": "an",
           "analysis": "**① 句子结构**：It's ______ interesting subject. 主干是 It is + 表语，It 指上句的 school gardening（学校园艺课）；空格位于名词短语 interesting subject 之前，作限定词。\n**② 判断形式**：本空没有提示词，考虑冠词。subject（学科）是单数可数名词，前面必须有限定词；这里泛指“一门有趣的学科”，用不定冠词；紧跟的 interesting 以元音音素 /ɪ/ 开头，用 an 而不用 a。\n**③ 得出答案**：单数可数名词 + 泛指 + 后一个词以元音音素开头 → an。\n**④ 代入验证**：Do you know school gardening? It's an interesting subject.（你了解学校的园艺课吗？它是一门有趣的学科。）\n**结论**：官方答案：an。",
           "knowledgePoint": "冠词 · 不定冠词 an",
@@ -3733,11 +3733,11 @@ window.JINAN_PAPERS.push({
           "accept": [
             "an"
           ],
-          "stemZh": "第 66 空：你了解学校的园艺课吗？它是______有趣的学科。"
+          "stemZh": "它是______有趣的学科。"
         },
         {
           "num": 67,
-          "stem": "第 67 空：For many students, they would like ______ (learn) outside the classroom.",
+          "stem": "For many students, they would like ______ (learn) outside the classroom.",
           "answer": "to learn",
           "analysis": "**① 句子结构**：For many students, they would like ______ outside the classroom. 主语 they，谓语 would like（想要），空格作 would like 的宾语。\n**② 判断形式**：would like 后接动词时要用动词不定式：would like to do sth（想要做某事），不能接动词原形或 -ing 形式。\n**③ 得出答案**：learn → to learn（would like + 动词不定式）。\n**④ 代入验证**：For many students, they would like to learn outside the classroom.（对很多学生来说，他们很想到教室外面去学习。）\n**结论**：官方答案：to learn。",
           "knowledgePoint": "非谓语动词 · would like to do",
@@ -3752,11 +3752,11 @@ window.JINAN_PAPERS.push({
           "accept": [
             "to learn"
           ],
-          "stemZh": "第 67 空：对很多学生来说，他们想要到教室外面去______ (learn)。"
+          "stemZh": "对很多学生来说，他们想要到教室外面去______ (learn)。"
         },
         {
           "num": 68,
-          "stem": "第 68 空：They learn to plant vegetables with ______ (they) hands.",
+          "stem": "They learn to plant vegetables with ______ (they) hands.",
           "answer": "their",
           "analysis": "**① 句子结构**：They learn to plant vegetables with ______ hands. 空格位于名词 hands 之前，作定语，说明“谁的手”。\n**② 判断形式**：名词前表示所属，要用形容词性物主代词；所给词 they 是主格，对应的形容词性物主代词是 their（他们的）。\n**③ 得出答案**：they → their（主格 → 形容词性物主代词）。\n**④ 代入验证**：They learn to plant vegetables with their hands.（他们学着亲手种蔬菜。）\n**结论**：官方答案：their。",
           "knowledgePoint": "代词 · 形容词性物主代词 their",
@@ -3771,11 +3771,11 @@ window.JINAN_PAPERS.push({
           "accept": [
             "their"
           ],
-          "stemZh": "第 68 空：他们学着用______ (they) 双手种蔬菜。"
+          "stemZh": "他们学着用______ (they) 双手种蔬菜。"
         },
         {
           "num": 69,
-          "stem": "第 69 空：Also they discover ______ different kinds of plants grow.",
+          "stem": "Also they discover ______ different kinds of plants grow.",
           "answer": "how",
           "analysis": "**① 句子结构**：Also they discover ______ different kinds of plants grow. 主干是 they discover（他们发现）；空格后面 different kinds of plants grow 是一个完整的句子（主语 plants + 谓语 grow），作 discover 的宾语，空格是引导宾语从句的连接词。\n**② 判断形式**：本空没有提示词。从句结构完整，不缺主语或宾语；结合语境——学生亲手种菜，观察到的是植物“如何”生长，需要表示方式的连接副词 how。\n**③ 得出答案**：表示“如何、怎样” → how。\n**④ 代入验证**：Also they discover how different kinds of plants grow.（他们还发现了不同种类的植物是怎样生长的。）\n**结论**：官方答案：how。",
           "knowledgePoint": "宾语从句 · 连接副词 how",
@@ -3790,11 +3790,11 @@ window.JINAN_PAPERS.push({
           "accept": [
             "how"
           ],
-          "stemZh": "第 69 空：他们还发现了不同种类的植物是______生长的。"
+          "stemZh": "他们还发现了不同种类的植物是______生长的。"
         },
         {
           "num": 70,
-          "stem": "第 70 空：Their favourite vegetables are carrots and ______ (tomato).",
+          "stem": "Their favourite vegetables are carrots and ______ (tomato).",
           "answer": "tomatoes",
           "analysis": "**① 句子结构**：Their favourite vegetables are carrots and ______. 主语 Their favourite vegetables 是复数，空格与 carrots 用 and 并列，作表语。\n**② 判断形式**：主语 vegetables 和并列的 carrots 都是复数；tomato（西红柿）是可数名词，这里泛指一类蔬菜，也要用复数。\n**③ 得出答案**：tomato → tomatoes（以 o 结尾的 tomato 变复数加 -es；同类的还有 potato → potatoes、hero → heroes）。\n**④ 代入验证**：Their favourite vegetables are carrots and tomatoes.（他们最喜欢的蔬菜是胡萝卜和西红柿。）\n**结论**：官方答案：tomatoes。",
           "knowledgePoint": "名词 · 可数名词复数（-o 结尾加 -es）",
@@ -3809,11 +3809,11 @@ window.JINAN_PAPERS.push({
           "accept": [
             "tomatoes"
           ],
-          "stemZh": "第 70 空：他们最喜欢的蔬菜是胡萝卜和______ (tomato)。"
+          "stemZh": "他们最喜欢的蔬菜是胡萝卜和______ (tomato)。"
         },
         {
           "num": 71,
-          "stem": "第 71 空：For some teachers, they think the class is ______ (use). It helps the students learn about nature.",
+          "stem": "For some teachers, they think the class is ______ (use).",
           "answer": "useful",
           "analysis": "**① 句子结构**：For some teachers, they think the class is ______. 宾语从句 the class is ______ 中，空格位于系动词 is 之后，作表语。\n**② 判断形式**：系动词后作表语通常用形容词；下一句“It helps the students learn about nature.”（它能帮助学生了解大自然）说明老师们认为这门课“有用”，是褒义。\n**③ 得出答案**：use（v. / n. 使用）→ useful（adj. 有用的，加后缀 -ful）。\n**④ 代入验证**：For some teachers, they think the class is useful.（有些老师则认为这门课很有用。）\n**结论**：官方答案：useful。",
           "knowledgePoint": "词性转换 · use → useful",
@@ -3828,11 +3828,11 @@ window.JINAN_PAPERS.push({
           "accept": [
             "useful"
           ],
-          "stemZh": "第 71 空：有些老师则认为这门课很______ (use)。它能帮助学生了解大自然。"
+          "stemZh": "有些老师则认为这门课很______ (use)。"
         },
         {
           "num": 72,
-          "stem": "第 72 空：This year, our class got a small garden land ______ the school yard.",
+          "stem": "This year, our class got a small garden land ______ the school yard.",
           "answer": "in",
           "analysis": "**① 句子结构**：This year, our class got a small garden land ______ the school yard. 主干是 our class got a small garden land；空格与 the school yard 构成介词短语，作后置定语，说明这块园地的位置。\n**② 判断形式**：本空没有提示词，考虑介词。表示“在校园里”，即在一个范围之内，用 in。\n**③ 得出答案**：在……里面 → in（in the school yard 在校园里）。\n**④ 代入验证**：This year, our class got a small garden land in the school yard.（今年，我们班在校园里分到了一小块园地。）\n**结论**：官方答案：in。",
           "knowledgePoint": "介词 · in the school yard",
@@ -3847,11 +3847,11 @@ window.JINAN_PAPERS.push({
           "accept": [
             "in"
           ],
-          "stemZh": "第 72 空：今年，我们班______校园分到了一小块园地。"
+          "stemZh": "今年，我们班______校园里分到了一小块园地。"
         },
         {
           "num": 73,
-          "stem": "第 73 空：We ______ (usual) work in the garden on Wednesday afternoon.",
+          "stem": "We ______ (usual) work in the garden on Wednesday afternoon.",
           "answer": "usually",
           "analysis": "**① 句子结构**：We ______ work in the garden on Wednesday afternoon. 主语 We，谓语 work，空格位于主语和实义动词之间，作状语修饰 work。\n**② 判断形式**：修饰动词要用副词；频度副词一般放在实义动词之前；on Wednesday afternoon 说明这是每周固定的安排。\n**③ 得出答案**：usual（adj. 通常的）→ usually（adv. 通常，加 -ly）。\n**④ 代入验证**：We usually work in the garden on Wednesday afternoon.（我们通常在周三下午到园地里劳动。）\n**结论**：官方答案：usually。",
           "knowledgePoint": "词性转换 · usual → usually（频度副词）",
@@ -3866,11 +3866,11 @@ window.JINAN_PAPERS.push({
           "accept": [
             "usually"
           ],
-          "stemZh": "第 73 空：我们______ (usual) 在周三下午到园地里劳动。"
+          "stemZh": "我们______ (usual) 在周三下午到园地里劳动。"
         },
         {
           "num": 74,
-          "stem": "第 74 空：Our class teacher, Ms Zhao ______ (teach) us to work together.",
+          "stem": "Our class teacher, Ms Zhao ______ (teach) us to work together.",
           "answer": "teaches",
           "analysis": "**① 句子结构**：Our class teacher, Ms Zhao ______ us to work together. 主语是 Our class teacher, Ms Zhao（班主任赵老师，二者是同一个人），空格作谓语，teach sb to do sth 意为“教某人做某事”。\n**② 判断形式**：时态：前一句“We usually work in the garden on Wednesday afternoon”、后一句“We also learn that ...”都用一般现在时描述经常性的情况，本句也用一般现在时；主语 Ms Zhao 是第三人称单数，谓语动词要用三单形式。\n**③ 得出答案**：teach → teaches（以 ch 结尾的动词加 -es）。\n**④ 代入验证**：Our class teacher, Ms Zhao teaches us to work together.（我们的班主任赵老师教我们团结协作。）\n**结论**：官方答案：teaches。",
           "knowledgePoint": "动词时态 · 一般现在时第三人称单数",
@@ -3885,11 +3885,11 @@ window.JINAN_PAPERS.push({
           "accept": [
             "teaches"
           ],
-          "stemZh": "第 74 空：我们的班主任赵老师______ (teach) 我们团结协作。"
+          "stemZh": "我们的班主任赵老师______ (teach) 我们团结协作。"
         },
         {
           "num": 75,
-          "stem": "第 75 空：We also learn that taking care of plants needs time ______ love.",
+          "stem": "We also learn that taking care of plants needs time ______ love.",
           "answer": "and",
           "analysis": "**① 句子结构**：We also learn that taking care of plants needs time ______ love. 宾语从句中，主语是动名词短语 taking care of plants，谓语是 needs，空格连接两个名词 time 和 love，二者共同作 needs 的宾语。\n**② 判断形式**：本空没有提示词。照顾植物既需要时间，也需要爱心，二者是并列关系，用并列连词 and。\n**③ 得出答案**：连接两个并列的名词 → and。\n**④ 代入验证**：We also learn that taking care of plants needs time and love.（我们还懂得了，照顾植物需要时间和爱心。）\n**结论**：官方答案：and。",
           "knowledgePoint": "连词 · and 表并列",
@@ -3904,7 +3904,7 @@ window.JINAN_PAPERS.push({
           "accept": [
             "and"
           ],
-          "stemZh": "第 75 空：我们还懂得了，照顾植物需要时间______爱心。"
+          "stemZh": "我们还懂得了，照顾植物需要时间______爱心。"
         }
       ],
       "handout": {

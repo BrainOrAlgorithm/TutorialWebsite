@@ -2031,7 +2031,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Within eight weeks these two parts were almost completely gone.",
-          "zh": "不到八周，这两个部件就几乎完全消失了。",
+          "zh": "八周之内，这两个部件就几乎完全消失了。",
           "words": [
             {
               "w": "within",

@@ -7,10 +7,10 @@
   idea: "每个标志都试着找对称轴：先试竖线和横线，再试斜线。",
   steps: [{ title: "给 B 标志找对称轴", work: ["B 标志的外框是正六边形。连接正六边形左上角的顶点和右下角的顶点，得到一条斜线。", "沿这条斜线对折，两边能完全重合，所以 B 标志是轴对称图形。"], why: "B 标志左右对折、上下对折都不重合，这时还不能下结论，要再试斜线。" }],
   options: [
-    { key: "A", correct: false, reason: "鲸鱼的头和尾形状不同，沿哪条直线对折都不能重合。" },
+    { key: "A", correct: false, reason: "鲸鱼的头和尾不一样，背和肚子也不一样，沿哪条直线对折都不能重合。" },
     { key: "B", correct: true, reason: "有一条斜着的对称轴，过正六边形左上角和右下角的两个顶点。" },
     { key: "C", correct: false, reason: "这个标志绕中心转 $60^\\circ$ 能和自己重合，但花瓣都朝同一个方向绕，对折后绕的方向变反，不能重合。" },
-    { key: "D", correct: false, reason: "中间的“N”左右对折后，斜线从“左上到右下”变成“左下到右上”，不能重合。" }],
+    { key: "D", correct: false, reason: "中间的“N”左右对折或上下对折，斜线都会从“左上到右下”变成“左下到右上”；沿斜着的直线对折，两条竖线就不再是竖的。所以怎样对折都不能重合。" }],
   pitfalls: ["只试竖线和横线，就会把 B 标志误判成不是轴对称图形。", "把“转一转能重合”当成“对折能重合”，就会误选 C 或 D。"],
   summary: "判断轴对称图形，要把竖线、横线、斜线都试一遍，只要有一条能对折重合就是。" },
 
@@ -50,7 +50,7 @@
   knowledge: [{ name: "事件的分类", content: "一定会发生的叫必然事件；一定不会发生的叫不可能事件；可能发生也可能不发生的叫随机事件。" }],
   keys: [{ q: "随机事件", m: "要找“可能发生，也可能不发生”的那一项。", at: [["C", "可能发生，也可能不发生"]] }],
   idea: "把每个成语说的事想清楚，再问一句：这件事一定会发生、一定不会发生，还是说不准。",
-  steps: [{ title: "判断每件事会不会发生", work: ["旭日东升：太阳早晨从东方升起，一定发生，是必然事件。", "画饼充饥：画出来的饼不能吃饱，一定不发生，是不可能事件。", "守株待兔：守在树桩旁等兔子撞上来，说不准会不会发生，是随机事件。", "竹篮打水：竹篮有缝，打不上水，一定不发生，是不可能事件。"], why: "三类事件的区别只在“能不能事先确定结果”。" }],
+  steps: [{ title: "判断每件事会不会发生", work: ["旭日东升：太阳早晨从东方升起，一定发生，是必然事件。", "画饼充饥：画出来的饼不能填饱肚子，一定不发生，是不可能事件。", "守株待兔：守在树桩旁等兔子撞上来，说不准会不会发生，是随机事件。", "竹篮打水：竹篮有缝，打不上水，一定不发生，是不可能事件。"], why: "三类事件的区别只在“能不能事先确定结果”。" }],
   options: [
     { key: "A", correct: false, reason: "结果事先能确定：一定发生。" },
     { key: "B", correct: false, reason: "结果事先能确定：一定不发生。" },
@@ -166,10 +166,10 @@
     { q: "不相交的两条直线叫做平行线", m: "想一想两条直线不在同一平面内的情况。", at: [[1, "少了“在同一平面内”"]] },
     { q: "一组同旁内角的角平分线互相垂直", m: "两条平行线被截得的同旁内角加起来是 $180^\\circ$，各取一半再相加是 $90^\\circ$。", at: [[2, "$\\therefore\\angle1+\\angle2=180^\\circ$（两直线平行，同旁内角互补）"]] },
     { goal: true, q: "正确的个数", m: "数出说得对的有几个。" }],
-  idea: "把每句话和课本原话对照，看有没有少关键词；第⑥句课本上没有原话，要自己推一遍。",
+  idea: "把每句话和课本原话对照，看有没有少关键词、有没有把话说反；第⑥句课本上没有原话，要自己推一遍。",
   steps: [
-    { title: "判断①到⑤", work: ["① 错：少了“两直线平行”。两条直线不平行时，同位角不相等。", "② 错：例如等腰三角形的两个底角相等，但它们不是对顶角。", "③ 错：少了“的长度”。垂线段的长度才是距离。", "④ 错：少了“直线外”。点在已知直线上时，过这个点画不出平行线。", "⑤ 错：少了“在同一平面内”。例如教室里一条竖直的墙角线和一条不与它相交的水平的墙边线，不相交，也不平行。"], why: "这五句都很像课本原话，错就错在少了几个字，所以要逐字对照。" },
-    { title: "推一推⑥", work: ["设这组同旁内角是 $\\angle1$ 和 $\\angle2$。", "$\\because$ 两条直线平行", "$\\therefore\\angle1+\\angle2=180^\\circ$（两直线平行，同旁内角互补）", "两条角平分线与截线围成一个三角形，这个三角形有两个内角是 $\\dfrac12\\angle1$ 和 $\\dfrac12\\angle2$（角平分线的定义）。", "$\\dfrac12\\angle1+\\dfrac12\\angle2=\\dfrac12\\times180^\\circ=90^\\circ$", "第三个内角是 $180^\\circ-90^\\circ=90^\\circ$（三角形内角和是 $180^\\circ$），所以两条角平分线互相垂直，⑥ 对。"], why: "要说明两条线垂直，就去求它们的夹角，看是不是 $90^\\circ$。" },
+    { title: "判断①到⑤", work: ["① 错：少了“两直线平行”。两条直线不平行时，同位角不相等。", "② 错：例如等腰三角形的两个底角相等，但它们不是对顶角。", "③ 错：少了“的长度”。垂线段的长度才是距离。", "④ 错：少了“直线外”。点在已知直线上时，过这个点画不出平行线。", "⑤ 错：少了“在同一平面内”。例如教室里一条竖直的墙角线和一条不与它相交的水平的墙边线，不相交，也不平行。"], why: "①③④⑤都很像课本原话，错在少了几个字，所以要逐字对照。②是把“对顶角相等”倒过来说，倒过来就不一定对了。" },
+    { title: "推一推⑥", work: ["设这组同旁内角是 $\\angle1$ 和 $\\angle2$。", "$\\because$ 两条直线平行", "$\\therefore\\angle1+\\angle2=180^\\circ$（两直线平行，同旁内角互补）", "两条角平分线与第三条直线围成一个三角形，这个三角形有两个内角是 $\\dfrac12\\angle1$ 和 $\\dfrac12\\angle2$（角平分线的定义）。", "$\\dfrac12\\angle1+\\dfrac12\\angle2=\\dfrac12\\times180^\\circ=90^\\circ$", "第三个内角是 $180^\\circ-90^\\circ=90^\\circ$（三角形内角和是 $180^\\circ$），所以两条角平分线互相垂直，⑥ 对。"], why: "要说明两条线垂直，就去求它们的夹角，看是不是 $90^\\circ$。" },
     { title: "数个数", work: ["说得对的只有⑥，共 $1$ 个。"], why: "题目问的是个数，不是序号。" }],
   crux: 2, end: [3, "共 $1$ 个"],
   options: [
@@ -184,17 +184,17 @@
   knowledge: [{ name: "线段垂直平分线的性质", content: "线段垂直平分线上的点，到这条线段两个端点的距离相等。" }, { name: "等边对等角", content: "同一个三角形中，相等的两条边所对的角相等。" }, { name: "直角三角形的两个锐角互余", content: "直角三角形中，两个锐角的和是 $90^\\circ$。" }],
   keys: [{ q: "Rt△ABC", m: "题图中直角标在点 $B$ 处，所以 $\\angle ABC=90^\\circ$，另外两个角加起来是 $90^\\circ$。", at: [[3, "$\\because\\angle ABC=90^\\circ$"]] },
     { q: "大于 (1/2)BC 的长为半径画弧，两弧交于点 P，Q，作直线 PQ", m: "这是作线段垂直平分线的步骤，所以 $PQ$ 是 $BC$ 的垂直平分线。", at: [[1, "$\\because PQ$ 是 $BC$ 的垂直平分线，点 $E$ 在 $PQ$ 上"]] },
-    { q: "∠EBD = 32°", m: "点 $D$ 在 $BC$ 上，所以 $\\angle EBC$ 就是 $\\angle EBD$，也是 $32^\\circ$。", at: [[2, "$\\therefore\\angle C=\\angle EBC=32^\\circ$"]] },
+    { q: "∠EBD = 32°", m: "点 $D$ 在 $BC$ 上，所以 $\\angle EBC$ 就是 $\\angle EBD$，也是 $32^\\circ$。", at: [[2, "$\\therefore\\angle EBC=\\angle EBD=32^\\circ$"]] },
     { goal: true, q: "∠A 的度数", m: "先求出 $\\angle C$，再用 $90^\\circ$ 去减。" }],
   idea: "由作图知道 $EB=EC$，得到 $\\angle C=\\angle EBC$，再求 $\\angle A$。",
   steps: [
     { title: "由作图得到 EB=EC", work: ["$\\because PQ$ 是 $BC$ 的垂直平分线，点 $E$ 在 $PQ$ 上", "$\\therefore EB=EC$（线段垂直平分线上的点到线段两端的距离相等）"], why: "以 $B$、$C$ 为圆心画等半径的弧，再连两个交点，就是在作 $BC$ 的垂直平分线。" },
-    { title: "求 ∠C", work: ["在 $\\triangle EBC$ 中，$\\because EB=EC$", "$\\therefore\\angle C=\\angle EBC=32^\\circ$（等边对等角）"], why: "两条边相等，就能把已知的 $32^\\circ$ 换到 $\\angle C$ 上。" },
+    { title: "求 ∠C", work: ["$\\because$ 点 $D$ 在 $BC$ 上，$\\angle EBD=32^\\circ$（已知）", "$\\therefore\\angle EBC=\\angle EBD=32^\\circ$", "在 $\\triangle EBC$ 中，$\\because EB=EC$", "$\\therefore\\angle C=\\angle EBC=32^\\circ$（等边对等角）"], why: "两条边相等，就能把已知的 $32^\\circ$ 换到 $\\angle C$ 上。" },
     { title: "求 ∠A", work: ["在 $\\triangle ABC$ 中，$\\because\\angle ABC=90^\\circ$", "$\\therefore\\angle A=90^\\circ-\\angle C=90^\\circ-32^\\circ=58^\\circ$（直角三角形的两个锐角互余）"], why: "$\\angle A$ 和 $\\angle C$ 是直角三角形 $ABC$ 的两个锐角。" }],
   crux: 1, end: [3, "$\\therefore\\angle A=90^\\circ-\\angle C=90^\\circ-32^\\circ=58^\\circ$"],
   options: [
     { key: "A", correct: false, reason: "看图估出来的，没有用到 $32^\\circ$。" },
-    { key: "B", correct: true, reason: "$\\angle C=32^\\circ$，$\\angle A$ 是它的余角。" },
+    { key: "B", correct: true, reason: "$\\angle C=32^\\circ$，$\\angle A$ 与 $\\angle C$ 的和是 $90^\\circ$。" },
     { key: "C", correct: false, reason: "把 $\\triangle ABC$ 当成有 $30^\\circ$ 角的三角尺，题目没有这个条件。" },
     { key: "D", correct: false, reason: "把 $32^\\circ$ 乘 $2$ 得 $64^\\circ$，那是 $\\angle AEB$ 的度数，不是 $\\angle A$ 的度数。" }],
   pitfalls: ["认不出这是作垂直平分线，就得不到 $EB=EC$，题目做不下去。"],
@@ -253,7 +253,7 @@
   steps: [
     { title: "找出首、尾的底数", work: ["$4x^2=(2x)^2$，$25=5^2$"], why: "完全平方式的首项和末项都是平方，先找出是谁的平方。" },
     { title: "写出完全平方", work: ["$\\because 4x^2-mx+25$ 是完全平方式", "$\\therefore 4x^2-mx+25=(2x\\pm5)^2$", "$(2x\\pm5)^2=4x^2\\pm20x+25$（完全平方公式，中间一项是 $2\\cdot2x\\cdot5=20x$）"], why: "两数和的平方、两数差的平方都是完全平方式，所以两种都要写。" },
-    { title: "比较 x 的系数", work: ["$-m=\\pm20$", "$\\therefore m=\\pm20$"], why: "左右两边是同一个式子，$x$ 前面的系数必须相同。" }],
+    { title: "比较 x 的系数", work: ["$-m=\\pm20$", "$-m=20$ 时，$m=-20$；$-m=-20$ 时，$m=20$", "$\\therefore m=\\pm20$"], why: "左右两边是同一个式子，$x$ 前面的系数必须相同。" }],
   crux: 2, end: [3, "$\\therefore m=\\pm20$"],
   check: "把 $m$ 的值代回去：$m=20$ 时，$4x^2-20x+25=(2x-5)^2$；$m=-20$ 时，$4x^2+20x+25=(2x+5)^2$，两个都是完全平方。",
   pitfalls: ["只写 $m=20$，漏掉 $m=-20$。", "中间一项忘了乘 $2$，得到 $m=\\pm10$。"],
@@ -274,7 +274,7 @@
   summary: "有中点求面积，就找中线，一次取一半；从已知面积的大三角形一步步推到阴影。" },
 
 "15": { answer: "①②③④",
-  knowledge: [{ name: "全等三角形的判定（SAS）和性质", content: "两边和它们的夹角分别相等的两个三角形全等。全等三角形的对应边相等，对应角相等。" }, { name: "三角形的外角", content: "三角形的一个外角，等于和它不相邻的两个内角的和。" }, { name: "等腰直角三角形", content: "两条直角边相等的直角三角形，两个锐角都是 $45^\\circ$。" }],
+  knowledge: [{ name: "全等三角形的判定（SAS）和性质", content: "两边和它们的夹角分别相等的两个三角形全等。全等三角形的对应边相等，对应角相等。" }, { name: "三角形的外角", content: "三角形的一条边与另一条边的延长线组成的角，叫三角形的外角。三角形的一个外角，等于和它不相邻的两个内角的和。" }, { name: "等腰直角三角形", content: "两条直角边相等的直角三角形，两个锐角都是 $45^\\circ$。" }],
   keys: [{ q: "△ABC 和 △ADE 都是等腰三角形", m: "直角在点 $A$ 处，所以 $AB=AC$，$AD=AE$，这是两组相等的边。", at: [[1, "$AB=AC$，$\\angle BAD=\\angle CAE$，$AD=AE$"]] },
     { q: "∠BAC = ∠DAE = 90°", m: "两个直角都加上 $\\angle CAD$，得到一对相等的夹角。", at: [[1, "$\\because\\angle BAC=\\angle DAE=90^\\circ$"], [2, "$\\because\\angle BAC=90^\\circ$"]] },
     { q: "BD，CE 交于点 F", m: "点 $F$ 是两条线的交点，用来找对顶角、外角。", at: [[4, "$\\therefore\\angle AFB=\\angle DAF+\\angle ADB$"]] },
@@ -283,8 +283,8 @@
   steps: [
     { title: "证全等，判断①", work: ["$\\because\\angle BAC=\\angle DAE=90^\\circ$", "$\\therefore\\angle BAC+\\angle CAD=\\angle DAE+\\angle CAD$，即 $\\angle BAD=\\angle CAE$", "在 $\\triangle BAD$ 和 $\\triangle CAE$ 中，$AB=AC$，$\\angle BAD=\\angle CAE$，$AD=AE$", "$\\therefore\\triangle BAD\\cong\\triangle CAE$（SAS）", "$\\therefore BD=CE$，$\\angle ABD=\\angle ACE$，$\\angle ADB=\\angle AEC$（全等三角形的对应边、对应角相等）", "所以①正确。"], why: "$BD$ 和 $CE$ 分别在 $\\triangle BAD$ 和 $\\triangle CAE$ 里，要证它们相等，就证这两个三角形全等。" },
     { title: "判断③ BF⊥CF", work: ["设 $BD$ 与 $AC$ 的交点为 $O$。", "$\\triangle ABO$ 和 $\\triangle FCO$ 中，$\\angle ABO=\\angle FCO$（第 1 步的 $\\angle ABD=\\angle ACE$），$\\angle AOB=\\angle FOC$（对顶角相等）", "$\\therefore\\angle CFO=\\angle BAO$（三角形内角和是 $180^\\circ$，两对角相等，第三对角也相等）", "$\\because\\angle BAC=90^\\circ$", "$\\therefore\\angle BFC=90^\\circ$，即 $BF\\perp CF$", "所以③正确。"], why: "已知点 $A$ 处是直角，想办法把这个直角搬到点 $F$ 处。" },
-    { title: "判断② AF 平分∠BFE", work: ["在 $BD$ 上取点 $G$，使 $BG=CF$，连接 $AG$（图中红色虚线）。", "在 $\\triangle ABG$ 和 $\\triangle ACF$ 中，$AB=AC$，$\\angle ABG=\\angle ACF$，$BG=CF$", "$\\therefore\\triangle ABG\\cong\\triangle ACF$（SAS）", "$\\therefore AG=AF$，$\\angle BAG=\\angle CAF$（全等三角形的对应边、对应角相等）", "$\\therefore\\angle GAF=\\angle GAC+\\angle CAF=\\angle GAC+\\angle BAG=\\angle BAC=90^\\circ$", "$\\therefore\\triangle AGF$ 是等腰直角三角形，$\\angle AFB=45^\\circ$", "$\\because\\angle BFE=180^\\circ-\\angle BFC=180^\\circ-90^\\circ=90^\\circ$", "$\\therefore\\angle AFE=90^\\circ-45^\\circ=45^\\circ=\\angle AFB$", "所以②正确。"], why: "已有 $AB=AC$ 和 $\\angle ABD=\\angle ACE$，再添一条相等的边 $BG=CF$，就能得到一对新的全等三角形。" },
-    { title: "判断④ ∠DAF=∠DEF", work: ["$\\because\\angle AFB$ 是 $\\triangle AFD$ 的外角", "$\\therefore\\angle AFB=\\angle DAF+\\angle ADB$（三角形的外角等于和它不相邻的两个内角的和）", "$\\therefore\\angle DAF=45^\\circ-\\angle ADB$", "$\\because\\triangle ADE$ 是等腰直角三角形", "$\\therefore\\angle AED=45^\\circ$，$\\angle DEF=45^\\circ-\\angle AEC$", "$\\because\\angle ADB=\\angle AEC$（第 1 步）", "$\\therefore\\angle DAF=\\angle DEF$", "所以④正确。"], why: "$\\angle DAF$ 和 $\\angle DEF$ 都能写成 $45^\\circ$ 减去一个角，而减去的两个角在第 1 步已经证明相等。" },
+    { title: "判断② AF 平分∠BFE", work: ["在 $BD$ 上取点 $G$，使 $BG=CF$，连接 $AG$（图中红色虚线）。", "在 $\\triangle ABG$ 和 $\\triangle ACF$ 中，$AB=AC$，$\\angle ABG=\\angle ACF$（第 1 步的 $\\angle ABD=\\angle ACE$），$BG=CF$", "$\\therefore\\triangle ABG\\cong\\triangle ACF$（SAS）", "$\\therefore AG=AF$，$\\angle BAG=\\angle CAF$（全等三角形的对应边、对应角相等）", "$\\therefore\\angle GAF=\\angle GAC+\\angle CAF=\\angle GAC+\\angle BAG=\\angle BAC=90^\\circ$", "$\\therefore\\triangle AGF$ 是等腰直角三角形，$\\angle AFG=45^\\circ$。点 $G$ 在 $BF$ 上，所以 $\\angle AFB=\\angle AFG=45^\\circ$", "$\\because\\angle BFE=180^\\circ-\\angle BFC=180^\\circ-90^\\circ=90^\\circ$（点 $C$、$F$、$E$ 在一条直线上，平角的定义）", "$\\therefore\\angle AFE=90^\\circ-45^\\circ=45^\\circ=\\angle AFB$", "所以②正确。"], why: "已有 $AB=AC$ 和 $\\angle ABD=\\angle ACE$，再添一条相等的边 $BG=CF$，就能得到一对新的全等三角形。" },
+    { title: "判断④ ∠DAF=∠DEF", work: ["$\\because\\angle AFB$ 是 $\\triangle AFD$ 的外角", "$\\therefore\\angle AFB=\\angle DAF+\\angle ADB$（三角形的外角等于和它不相邻的两个内角的和）", "$\\because\\angle AFB=45^\\circ$（第 3 步）", "$\\therefore\\angle DAF=45^\\circ-\\angle ADB$", "$\\because\\triangle ADE$ 是等腰直角三角形", "$\\therefore\\angle AED=45^\\circ$，$\\angle DEF=\\angle AED-\\angle AEC=45^\\circ-\\angle AEC$", "$\\because\\angle ADB=\\angle AEC$（第 1 步）", "$\\therefore\\angle DAF=\\angle DEF$", "所以④正确。"], why: "$\\angle DAF$ 和 $\\angle DEF$ 都能写成 $45^\\circ$ 减去一个角，而减去的两个角在第 1 步已经证明相等。" },
     { title: "写结论", work: ["正确结论的序号是①②③④。"], why: "四个结论都判断完，再一起写序号。" }],
   crux: 1, end: [5, "①②③④"],
   figures: [
@@ -423,7 +423,7 @@
   idea: "先数格子画出三个对称点；再用 $B$ 的对称点 $B_1$ 找点 $P$；最后用一个长方形框住 $\\triangle ABC$，减去周围三个直角三角形。",
   steps: [
     { title: "第 (1) 问：画对称图形", work: ["点 $A$ 在 $l$ 左边 $3$ 格，在同一横线上、$l$ 右边 $3$ 格处标出 $A_1$。", "点 $B$ 在 $l$ 左边 $6$ 格，在同一横线上、$l$ 右边 $6$ 格处标出 $B_1$。", "点 $C$ 在 $l$ 左边 $2$ 格，在同一横线上、$l$ 右边 $2$ 格处标出 $C_1$。", "顺次连接 $A_1$、$B_1$、$C_1$，$\\triangle A_1B_1C_1$ 就是要画的三角形（图中蓝色）。"], why: "三角形由三个顶点确定，画出三个顶点的对称点就够了。" },
-    { title: "第 (2) 问：找点 P", work: ["连接 $AB_1$（图中红色虚线），与直线 $l$ 相交于点 $P$，点 $P$ 就是要求的点。", "理由：$\\because$ 点 $B$ 与点 $B_1$ 关于直线 $l$ 对称，点 $P$ 在 $l$ 上", "$\\therefore PB=PB_1$（线段垂直平分线上的点到线段两端的距离相等）", "$\\therefore PA+PB=PA+PB_1=AB_1$，这时距离之和最短（两点之间，线段最短）。"], why: "$A$、$B$ 在 $l$ 的同一侧，直接连 $AB$ 用不上，要把 $B$ 换到 $l$ 的另一侧。" },
+    { title: "第 (2) 问：找点 P", work: ["连接 $AB_1$（图中红色虚线），与直线 $l$ 相交于点 $P$，点 $P$ 就是要求的点。点 $P$ 正好在格点上，比点 $A$ 低 $1$ 格。", "理由：$\\because$ 点 $B$ 与点 $B_1$ 关于直线 $l$ 对称，点 $P$ 在 $l$ 上", "$\\therefore PB=PB_1$（线段垂直平分线上的点到线段两端的距离相等）", "$\\therefore PA+PB=PA+PB_1=AB_1$", "在 $l$ 上换成别的点，从 $A$ 经过这个点到 $B_1$ 就是折线，比线段 $AB_1$ 长（两点之间，线段最短），所以点 $P$ 处的距离之和最短。"], why: "$A$、$B$ 在 $l$ 的同一侧，直接连 $AB$ 用不上，要把 $B$ 换到 $l$ 的另一侧。" },
     { title: "第 (3) 问：求长方形的面积", work: ["沿网格线画一个长方形，把 $\\triangle ABC$ 正好框住（图中绿色虚线），横边长 $4$，竖边长 $7$。", "长方形的面积是 $4\\times7=28$"], why: "$\\triangle ABC$ 的三条边都不在网格线上，底和高不好数，所以改用长方形去减。" },
     { title: "第 (3) 问：减去三个直角三角形", work: ["左上角的直角三角形，两条直角边是 $3$ 和 $3$，面积是 $\\dfrac12\\times3\\times3=4.5$", "左下角的直角三角形，两条直角边是 $4$ 和 $4$，面积是 $\\dfrac12\\times4\\times4=8$", "右侧的直角三角形，两条直角边是 $1$ 和 $7$，面积是 $\\dfrac12\\times1\\times7=3.5$", "$S_{\\triangle ABC}=28-4.5-8-3.5=12$"], why: "长方形里除了 $\\triangle ABC$，剩下的三块都是直角三角形，直角边都能数格子。" }],
   crux: 2, end: [4, "$S_{\\triangle ABC}=28-4.5-8-3.5=12$"],
@@ -472,7 +472,7 @@
   summary: "看两人距离的图象，先找起点、$s=0$ 的点、转折点和终点，说清每个点发生了什么，再求速度。" },
 
 "24": { answer: "（1）$\\angle BGD=75^\\circ$；（2）$\\angle DEM=\\angle DPB+30^\\circ$；（3）$15^\\circ$、$45^\\circ$、$60^\\circ$、$105^\\circ$、$135^\\circ$、$150^\\circ$",
-  knowledge: [{ name: "平行线的性质", content: "两直线平行，同位角相等，内错角相等，同旁内角互补。" }, { name: "三角形的内角和与外角", content: "三角形三个内角的和是 $180^\\circ$；三角形的一个外角，等于和它不相邻的两个内角的和。" }],
+  knowledge: [{ name: "平行线的性质", content: "两直线平行，同位角相等，内错角相等，同旁内角互补。" }, { name: "三角形的内角和与外角", content: "三角形三个内角的和是 $180^\\circ$；三角形的一条边与另一条边的延长线组成的角，叫三角形的外角；三角形的一个外角，等于和它不相邻的两个内角的和。" }],
   keys: [{ q: "∠A = ∠B = 45°，∠D = 30°，∠E = 60°", m: "两个三角尺的角度是固定的，三个小题都要用。", at: [[1, "$\\because\\angle EAG=45^\\circ$，$\\angle AEG=60^\\circ$"], [3, "$\\therefore\\angle DEM=30^\\circ+\\angle DPB$"], [7, "$\\angle ACL=\\angle A=45^\\circ$"]] },
     { q: "点 E 在 AC 上，AB 与 DE 相交于点 G", m: "$A$、$E$、$G$ 三点围成一个三角形，里面有两个角已知。", at: [[1, "在 $\\triangle AEG$ 中"]] },
     { q: "使 AB ∥ MN", m: "用同位角把 $\\angle DEM$ 搬到 $AB$ 上。", at: [[2, "$\\because AB\\parallel MN$（已知）"]] },
@@ -481,13 +481,13 @@
     { goal: true, q: "∠ACE 所有可能的度数", m: "一共有六个度数，不能漏。" }],
   idea: "第 (1) 问在 $\\triangle AEG$ 里求角。第 (2) 问用同位角和外角把两个角连起来。第 (3) 问先列出哪些边可能平行，再一种一种求 $\\angle ACE$。",
   steps: [
-    { title: "第 (1) 问：求∠BGD", work: ["在 $\\triangle AEG$ 中，$\\because\\angle EAG=45^\\circ$，$\\angle AEG=60^\\circ$", "$\\therefore\\angle AGE=180^\\circ-45^\\circ-60^\\circ=75^\\circ$（三角形内角和是 $180^\\circ$）", "$\\therefore\\angle BGD=\\angle AGE=75^\\circ$（对顶角相等）"], why: "$\\angle BGD$ 的对顶角 $\\angle AGE$ 在 $\\triangle AEG$ 里，而这个三角形的另外两个角都是三角尺的角。" },
-    { title: "第 (2) 问：把∠DEM 搬到 AB 上", work: ["设 $DE$ 与 $AB$ 的交点为 $Q$（图中红色的点）。", "$\\because AB\\parallel MN$（已知）", "$\\therefore\\angle DQB=\\angle DEM$（两直线平行，同位角相等）"], why: "$\\angle DEM$ 在直线 $MN$ 上，$\\angle DPB$ 在直线 $AB$ 上，离得远，先用平行线搬到一起。" },
+    { title: "第 (1) 问：求∠BGD", work: ["在 $\\triangle AEG$ 中，$\\because\\angle EAG=45^\\circ$，$\\angle AEG=60^\\circ$（分别是三角尺的 $\\angle A$ 和 $\\angle E$）", "$\\therefore\\angle AGE=180^\\circ-45^\\circ-60^\\circ=75^\\circ$（三角形内角和是 $180^\\circ$）", "$\\therefore\\angle BGD=\\angle AGE=75^\\circ$（对顶角相等）"], why: "$\\angle BGD$ 的对顶角 $\\angle AGE$ 在 $\\triangle AEG$ 里，而这个三角形的另外两个角都是三角尺的角。" },
+    { title: "第 (2) 问：把∠DEM 搬到 AB 上", work: ["设 $DE$ 与 $AB$ 的交点为 $Q$（图中红色的点）。", "$\\because AB\\parallel MN$（已知）", "$\\therefore\\angle DQB=\\angle DEM$（两直线平行，同位角相等）"], why: "$\\angle DEM$ 的顶点在直线 $MN$ 上，$\\angle DPB$ 的顶点在直线 $AB$ 上，两个角离得远，先用平行线把 $\\angle DEM$ 搬到 $AB$ 上。" },
     { title: "第 (2) 问：用外角找关系", work: ["$\\because\\angle DQB$ 是 $\\triangle DQP$ 的外角", "$\\therefore\\angle DQB=\\angle D+\\angle DPQ$（三角形的外角等于和它不相邻的两个内角的和）", "$\\angle DPQ$ 就是 $\\angle DPB$，$\\angle D=30^\\circ$", "$\\therefore\\angle DEM=30^\\circ+\\angle DPB$，即 $\\angle DEM-\\angle DPB=30^\\circ$"], why: "$\\angle DQB$、$\\angle DPB$ 和 $\\angle D$ 都与 $\\triangle DQP$ 有关，用外角正好把它们写进一个等式。" },
-    { title: "第 (3) 问：先列出可能平行的边", work: ["点 $F$ 与点 $C$ 重合，$CA$、$CB$ 与 $DF$、$EF$ 都经过点 $C$，相交的两条线不平行，所以 $CA$、$CB$ 只可能与 $DE$ 平行。", "$AB$ 不经过点 $C$，可能与 $EF$、$DF$、$DE$ 平行。", "所以要考虑五组：$CA\\parallel DE$，$CB\\parallel DE$，$AB\\parallel EF$，$AB\\parallel DF$，$AB\\parallel DE$。", "点 $A$ 在直线 $EC$ 的下方，点 $B$ 的位置没有限制，三角尺 $ABC$ 可以翻面，所以同一组平行可能有两种摆法。"], why: "题目只说“一组边互相平行”，先把每一组列出来，才不会漏。" },
-    { title: "第 (3) 问：CA 或 CB 与 DE 平行", work: ["$CA\\parallel DE$ 时（图③），$\\angle ACE=\\angle E=60^\\circ$（两直线平行，内错角相等）。", "$CB\\parallel DE$ 时（图⑥），$\\angle BCE=\\angle E=60^\\circ$（两直线平行，内错角相等）", "$\\therefore\\angle ACE=\\angle BCE+\\angle ACB=60^\\circ+90^\\circ=150^\\circ$"], why: "这两组平行线都被直线 $EC$ 所截，$60^\\circ$ 的 $\\angle E$ 可以搬到点 $C$ 处。" },
-    { title: "第 (3) 问：AB 与 EF 或 DF 平行", work: ["$AB\\parallel EF$，点 $B$ 在点 $A$ 右边时（图②），$\\angle ACE=\\angle A=45^\\circ$（两直线平行，内错角相等）。", "$AB\\parallel EF$，点 $B$ 在点 $A$ 左边时（图⑤），$\\angle ACE=180^\\circ-\\angle A=180^\\circ-45^\\circ=135^\\circ$（两直线平行，同旁内角互补）。", "$AB\\parallel DF$ 时，$\\because DF\\perp EF$，$\\therefore AB\\perp$ 直线 $EC$，设垂足为 $H$。", "在直角三角形 $ACH$ 中，$\\angle ACH=90^\\circ-\\angle A=90^\\circ-45^\\circ=45^\\circ$（直角三角形的两个锐角互余）。", "点 $H$ 在射线 $CE$ 上时，$\\angle ACE=45^\\circ$；点 $H$ 在 $EC$ 的延长线上时，$\\angle ACE=180^\\circ-45^\\circ=135^\\circ$。这两个度数和上面的相同。"], why: "点 $B$ 在点 $A$ 的左边还是右边，$\\angle A$ 与 $\\angle ACE$ 的位置关系不同，所以要分开算。" },
-    { title: "第 (3) 问：AB 与 DE 平行", work: ["过点 $C$ 向下作 $CL\\parallel DE$（图①④中的红色虚线）。", "$\\because AB\\parallel DE$，$\\therefore CL\\parallel AB$（平行于同一条直线的两条直线平行）", "$\\angle ECL=\\angle E=60^\\circ$，$\\angle ACL=\\angle A=45^\\circ$（两直线平行，内错角相等）", "$CA$ 在 $\\angle ECL$ 内部时（图①），$\\angle ACE=\\angle ECL-\\angle ACL=60^\\circ-45^\\circ=15^\\circ$", "$CA$ 在 $\\angle ECL$ 外部时（图④），$\\angle ACE=\\angle ECL+\\angle ACL=60^\\circ+45^\\circ=105^\\circ$"], why: "$AB$ 和 $DE$ 都不经过点 $C$，和第 6 题一样，过点 $C$ 添一条平行线来搬角。" },
+    { title: "第 (3) 问：先列出可能平行的边", work: ["点 $F$ 与点 $C$ 重合，$CA$、$CB$ 与 $DF$、$EF$ 都经过点 $C$，相交的两条线不平行，所以 $CA$、$CB$ 只可能与 $DE$ 平行。", "$AB$ 不经过点 $C$，可能与 $EF$、$DF$、$DE$ 平行。", "所以要考虑五组：$CA\\parallel DE$，$CB\\parallel DE$，$AB\\parallel EF$，$AB\\parallel DF$，$AB\\parallel DE$。", "点 $A$ 在直线 $EC$ 的下方，点 $B$ 的位置没有限制，三角尺 $ABC$ 可以翻面，所以同一组平行可能有两种摆法。下面说的“摆法①”到“摆法⑥”，都画在图解里。"], why: "题目只说“一组边互相平行”，先把每一组列出来，才不会漏。" },
+    { title: "第 (3) 问：CA 或 CB 与 DE 平行", work: ["$CA\\parallel DE$ 时（摆法③），$\\angle ACE=\\angle E=60^\\circ$（两直线平行，内错角相等）。", "$CB\\parallel DE$ 时（摆法⑥），$\\angle BCE=\\angle E=60^\\circ$（两直线平行，内错角相等）", "$\\therefore\\angle ACE=\\angle BCE+\\angle ACB=60^\\circ+90^\\circ=150^\\circ$", "这两种摆法把三角尺 $ABC$ 翻面，$CA$ 的位置都可以不动，所以 $\\angle ACE$ 的度数不变。"], why: "这两组平行线都被直线 $EC$ 所截，$60^\\circ$ 的 $\\angle E$ 可以搬到点 $C$ 处。" },
+    { title: "第 (3) 问：AB 与 EF 或 DF 平行", work: ["$AB\\parallel EF$，点 $B$ 在点 $A$ 右边时（摆法②），$\\angle ACE=\\angle A=45^\\circ$（两直线平行，内错角相等）。", "$AB\\parallel EF$，点 $B$ 在点 $A$ 左边时（摆法⑤），$\\angle ACE=180^\\circ-\\angle A=180^\\circ-45^\\circ=135^\\circ$（两直线平行，同旁内角互补）。", "$AB\\parallel DF$ 时，$\\because\\angle F=90^\\circ$，$\\therefore DF\\perp$ 直线 $EC$，$\\therefore AB\\perp$ 直线 $EC$（垂直于两条平行线中的一条，也垂直于另一条），设垂足为 $H$。", "在直角三角形 $ACH$ 中，$\\angle ACH=90^\\circ-\\angle A=90^\\circ-45^\\circ=45^\\circ$（直角三角形的两个锐角互余）。", "点 $H$ 在射线 $CE$ 上时，$\\angle ACE=45^\\circ$；点 $H$ 在 $EC$ 的延长线上时，$\\angle ACE=180^\\circ-45^\\circ=135^\\circ$。$45^\\circ$ 和 $135^\\circ$ 在摆法②⑤里已经有了，所以图解里没有另画。"], why: "点 $B$ 在点 $A$ 的左边还是右边，$\\angle A$ 与 $\\angle ACE$ 的位置关系不同，所以要分开算。" },
+    { title: "第 (3) 问：AB 与 DE 平行", work: ["过点 $C$ 向下作 $CL\\parallel DE$（摆法①④中的红色虚线）。", "$\\because AB\\parallel DE$，$\\therefore CL\\parallel AB$（平行于同一条直线的两条直线平行）", "$\\angle ECL=\\angle E=60^\\circ$，$\\angle ACL=\\angle A=45^\\circ$（两直线平行，内错角相等）", "$CA$ 在 $\\angle ECL$ 内部时（摆法①），$\\angle ACE=\\angle ECL-\\angle ACL=60^\\circ-45^\\circ=15^\\circ$", "$CA$ 在 $\\angle ECL$ 外部时（摆法④），$\\angle ACE=\\angle ECL+\\angle ACL=60^\\circ+45^\\circ=105^\\circ$"], why: "$AB$ 和 $DE$ 都不经过点 $C$，和第 6 题一样，过点 $C$ 添一条平行线来搬角。" },
     { title: "第 (3) 问：合起来写答案", work: ["$\\angle ACE$ 所有可能的度数是 $15^\\circ$、$45^\\circ$、$60^\\circ$、$105^\\circ$、$135^\\circ$、$150^\\circ$。"], why: "把重复的度数只写一次，从小到大排，方便检查有没有漏。" }],
   crux: 4, end: [8, "$15^\\circ$、$45^\\circ$、$60^\\circ$、$105^\\circ$、$135^\\circ$、$150^\\circ$"],
   figures: [
@@ -539,12 +539,12 @@
    {
     "color": "#e11d48",
     "style": "dash",
-    "label": "①④中新添的线 $CL$，$CL\\parallel DE$"
+    "label": "摆法①④中新添的线 $CL$，$CL\\parallel DE$"
    }
   ]
  }
 ],
-  pitfalls: ["第 (3) 问只按图④的样子转动三角尺，忘了可以翻面，会漏掉 $105^\\circ$。", "把 $90^\\circ$ 也写进答案。$\\angle ACE=90^\\circ$ 时，$CA$ 与 $DF$ 在同一条直线上，不是平行。"],
+  pitfalls: ["第 (3) 问只按题目里图④的样子转动三角尺，忘了可以翻面，会漏掉 $105^\\circ$。", "把 $90^\\circ$ 也写进答案。$\\angle ACE=90^\\circ$ 时，$CA$ 与 $DF$ 在同一条直线上，不是平行。"],
   summary: "三角尺转动求角：先列出哪两条边可能平行，再画出每一种摆法，用平行线的性质把三角尺的角搬到要求的角上。" },
 
 "25": { answer: "（1）证得 $\\angle BDC=60^\\circ$；（2）① $\\angle BDC=120^\\circ$；② 不相同，$\\angle BDC=60^\\circ$",
@@ -561,8 +561,8 @@
     { title: "第 (1) 问：求∠BDC", work: ["$\\because AE=AD$，$\\angle ADB=60^\\circ$", "$\\therefore\\angle AED=\\angle ADE=60^\\circ$（等边对等角）", "$\\therefore\\angle AEB=180^\\circ-\\angle AED=180^\\circ-60^\\circ=120^\\circ$（平角的定义）", "$\\therefore\\angle ADC=\\angle AEB=120^\\circ$", "$\\therefore\\angle BDC=\\angle ADC-\\angle ADB=120^\\circ-60^\\circ=60^\\circ$"], why: "$DB$ 在 $\\angle ADC$ 的内部，所以用 $\\angle ADC$ 减去 $\\angle ADB$。" },
     { title: "第 (2) 问①：找相等的角", work: ["在 $BD$ 上取一点 $E$，使 $AE=AD$（图中红色虚线 $AE$）。", "$\\because AB=AC$，$\\angle ABC=30^\\circ$", "$\\therefore\\angle ACB=\\angle ABC=30^\\circ$（等边对等角）", "$\\therefore\\angle BAC=180^\\circ-30^\\circ-30^\\circ=120^\\circ$（三角形内角和是 $180^\\circ$）", "$\\because AE=AD$，$\\angle ADB=30^\\circ$", "$\\therefore\\angle AED=\\angle ADE=30^\\circ$（等边对等角）", "$\\therefore\\angle EAD=180^\\circ-30^\\circ-30^\\circ=120^\\circ$（三角形内角和是 $180^\\circ$）", "$\\therefore\\angle BAC-\\angle EAC=\\angle EAD-\\angle EAC$，即 $\\angle BAE=\\angle CAD$"], why: "题目写着“类比探究”，就照第 (1) 问的办法取点 $E$，只是 $60^\\circ$ 换成了 $30^\\circ$。" },
     { title: "第 (2) 问①：证全等，求∠BDC", work: ["在 $\\triangle BAE$ 和 $\\triangle CAD$ 中，$AB=AC$，$\\angle BAE=\\angle CAD$，$AE=AD$", "$\\therefore\\triangle BAE\\cong\\triangle CAD$（SAS）", "$\\therefore\\angle ADC=\\angle AEB=180^\\circ-\\angle AED=180^\\circ-30^\\circ=150^\\circ$（全等三角形的对应角相等，平角的定义）", "$\\therefore\\angle BDC=\\angle ADC-\\angle ADB=150^\\circ-30^\\circ=120^\\circ$"], why: "和第 (1) 问一样，$DB$ 在 $\\angle ADC$ 的内部，所以相减。" },
-    { title: "第 (2) 问②：找相等的角", work: ["在 $DB$ 的延长线上取一点 $E$，使 $AE=AD$（图中红色虚线）。", "$\\because AE=AD$，$\\angle ADB=30^\\circ$", "$\\therefore\\angle AED=\\angle ADE=30^\\circ$（等边对等角）", "$\\therefore\\angle EAD=180^\\circ-30^\\circ-30^\\circ=120^\\circ$（三角形内角和是 $180^\\circ$）", "由①知 $\\angle BAC=120^\\circ$", "$\\therefore\\angle EAD-\\angle BAD=\\angle BAC-\\angle BAD$，即 $\\angle BAE=\\angle CAD$"], why: "$BM$ 在 $BC$ 下方时，$\\angle ABD$ 比 $\\angle ABC$ 大，超过 $30^\\circ$，而 $\\angle AED$ 只有 $30^\\circ$，所以点 $E$ 不在线段 $BD$ 上，要到点 $B$ 的外侧去取。" },
-    { title: "第 (2) 问②：证全等，求∠BDC", work: ["在 $\\triangle BAE$ 和 $\\triangle CAD$ 中，$AB=AC$，$\\angle BAE=\\angle CAD$，$AE=AD$", "$\\therefore\\triangle BAE\\cong\\triangle CAD$（SAS）", "$\\therefore\\angle ADC=\\angle AEB=30^\\circ$（全等三角形的对应角相等）", "$\\therefore\\angle BDC=\\angle ADB+\\angle ADC=30^\\circ+30^\\circ=60^\\circ$", "答：$\\angle BDC$ 的度数与①中不相同，$\\angle BDC=60^\\circ$。"], why: "这时 $DA$ 在 $\\angle BDC$ 的内部，所以要把两个角相加，不能再相减。" }],
+    { title: "第 (2) 问②：找相等的角", work: ["在 $DB$ 的延长线上取一点 $E$，使 $AE=AD$（图中红色虚线）。", "$\\because AE=AD$，$\\angle ADB=30^\\circ$", "$\\therefore\\angle AED=\\angle ADE=30^\\circ$（等边对等角）", "$\\therefore\\angle EAD=180^\\circ-30^\\circ-30^\\circ=120^\\circ$（三角形内角和是 $180^\\circ$）", "由①知 $\\angle BAC=120^\\circ$", "$\\therefore\\angle EAD-\\angle BAD=\\angle BAC-\\angle BAD$，即 $\\angle BAE=\\angle CAD$"], why: "$BM$ 在 $BC$ 下方时，$\\angle ABD$ 比 $\\angle ABC$ 大，超过 $30^\\circ$。如果点 $E$ 在线段 $BD$ 上，$\\angle AED=\\angle ABD+\\angle BAE$（三角形的外角等于和它不相邻的两个内角的和），比 $\\angle ABD$ 还大，不可能等于 $30^\\circ$。所以点 $E$ 要取在 $DB$ 的延长线上。" },
+    { title: "第 (2) 问②：证全等，求∠BDC", work: ["在 $\\triangle BAE$ 和 $\\triangle CAD$ 中，$AB=AC$，$\\angle BAE=\\angle CAD$，$AE=AD$", "$\\therefore\\triangle BAE\\cong\\triangle CAD$（SAS）", "$\\therefore\\angle ADC=\\angle AEB$（全等三角形的对应角相等）", "$\\because$ 点 $B$ 在 $ED$ 上，$\\angle AEB$ 就是 $\\angle AED$", "$\\therefore\\angle ADC=\\angle AEB=30^\\circ$", "$\\therefore\\angle BDC=\\angle ADB+\\angle ADC=30^\\circ+30^\\circ=60^\\circ$", "答：$\\angle BDC$ 的度数与①中不相同，$\\angle BDC=60^\\circ$。"], why: "这时 $DA$ 在 $\\angle BDC$ 的内部，所以要把两个角相加，不能再相减。" }],
   crux: 5, end: [6, "$\\therefore\\angle BDC=\\angle ADB+\\angle ADC=30^\\circ+30^\\circ=60^\\circ$"],
   figures: [
  {
@@ -624,7 +624,7 @@
    {
     "color": "#e11d48",
     "style": "dash",
-    "label": "新添的线 $AE$和 $DB$ 的延长线 $BE$"
+    "label": "新添的线 $AE$ 和 $DB$ 的延长线 $BE$"
    },
    {
     "color": "#2563eb",
@@ -644,7 +644,7 @@
   ]
  }
 ],
-  pitfalls: ["第②问照搬①，把点 $E$ 取在线段 $BD$ 上，得到 $120^\\circ$。要先看图，点 $E$ 在 $DB$ 的延长线上。", "第②问求出 $\\angle ADC=30^\\circ$ 后，仍然用减法。图 3 中 $DA$ 在 $DB$ 和 $DC$ 之间，要用加法。"],
+  pitfalls: ["第 (2) 问②照搬①的做法，把点 $E$ 取在线段 $BD$ 上，得到 $120^\\circ$。要先看图，点 $E$ 在 $DB$ 的延长线上。", "第 (2) 问②求出 $\\angle ADC=30^\\circ$ 后，仍然用减法。图 3 中 $DA$ 在 $DB$ 和 $DC$ 之间，要用加法。"],
   summary: "“类比探究”就照上一问的办法做：取同样的点，证同样的全等；图形变了，要重新看角是相加还是相减。" },
 } };
 })();
