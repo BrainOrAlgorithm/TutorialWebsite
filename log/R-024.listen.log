@@ -1,0 +1,14 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1280.96it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 30318.37it/s]
+R-024: 16 clips, 10 pass at once
+  seed 1: 6 tried, 0 now pass
+  seed 2: 6 tried, 1 now pass
+  seed 3: 5 tried, 1 now pass
+  seed 4: 4 tried, 0 now pass
+  seed 5: 4 tried, 0 now pass
+  seed 6: 4 tried, 0 now pass
+  seed 7: 4 tried, 0 now pass
+  seed 8: 4 tried, 0 now pass
+LISTEN R-024: clips 16 first 10 other seed 3 left 2
+LEFT w chore | chore. | Next word, chore. / Next word, chore. | tʃ u5 | [('ʧˈɔɹ', 1, 'ɔɹ', 'u5', -4.5)] 0.0 []
+LEFT s ec1c7ad9 | Please give the flowers some water every morning. | Please give the flowers some water every morning. | p l iː z ɡ ɪ v ð ə f l aʊ ɚ s ʌ m w ɑː ɾ ɚ ɛ v ɹ i m ɔːɹ n ɪ ŋ | [('flˈWəɹz', 4, 'z', '-', -7.0)] 0.0 []

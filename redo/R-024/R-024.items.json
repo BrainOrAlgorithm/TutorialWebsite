@@ -1,0 +1,150 @@
+{
+ "id": "R-024",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "chore",
+   "pos": "",
+   "key": "chore",
+   "text": "chore.",
+   "ps": "ʧˈɔɹ .",
+   "file": "audio/w/chore.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be certain that",
+   "pos": "",
+   "key": "be-certain-that",
+   "text": "be certain that.",
+   "ps": "bi sˈɜɹtᵊn ðˈæt .",
+   "file": "audio/w/be-certain-that.opus"
+  },
+  {
+   "kind": "w",
+   "w": "those who",
+   "pos": "phr.",
+   "key": "those-who",
+   "text": "those who.",
+   "ps": "ðOz hˈu .",
+   "file": "audio/w/those-who.opus"
+  },
+  {
+   "kind": "w",
+   "w": "due to",
+   "pos": "",
+   "key": "due-to",
+   "text": "due to.",
+   "ps": "dˈu tu .",
+   "file": "audio/w/due-to.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tom: Yeah. I will try my best!",
+   "key": "d5b10823",
+   "text": "Tom: Yeah. I will try my best!",
+   "file": "audio/s/R-024/d5b10823.opus",
+   "ps": "tˈɑm : jˈɛə . ˌI wɪl tɹˈI mI bˈɛst !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "On the fifth day, I finally finished a small basket!",
+   "key": "fe633e53",
+   "text": "On the fifth day, I finally finished a small basket!",
+   "file": "audio/s/R-024/fe633e53.opus",
+   "ps": "ˌɔn ðə fˈɪfθ dˈA , ˌI fˈInᵊli fˈɪnəʃt ɐ smˈɔl bˈæskət !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Please give the flowers some water every morning.",
+   "key": "ec1c7ad9",
+   "text": "Please give the flowers some water every morning.",
+   "file": "audio/s/R-024/ec1c7ad9.opus",
+   "ps": "plˈiz ɡˈɪv ðə flˈWəɹz sˌʌm wˈɔTəɹ ˈɛvəɹi mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For example, if you photograph a building from a plane, it looks tiny; but a photo of the same building looking up from the street makes it look huge.",
+   "key": "da4a794e",
+   "text": "For example, if you photograph a building from a plane, it looks tiny; but a photo of the same building looking up from the street makes it look huge.",
+   "file": "audio/s/R-024/da4a794e.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , ɪf ju fˈOTəɡɹˌæf ɐ bˈɪldɪŋ fɹʌm ɐ plˈAn , ɪt lˈʊks tˈIni ; bˌʌt ɐ fˈOTˌO ʌv ðə sˈAm bˈɪldɪŋ lˈʊkɪŋ ˌʌp fɹʌm ðə stɹˈit mˌAks ɪt lˈʊk hjˈuʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My father keeps some family photos in his wallet.",
+   "key": "07017db0",
+   "text": "My father keeps some family photos in his wallet.",
+   "file": "audio/s/R-024/07017db0.opus",
+   "ps": "mˌI fˈɑðəɹ kˈips sˌʌm fˈæmᵊli fˈOTˌOz ɪn hɪz wˈɑlət ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "As the world gets warmer, the risk of fires in snow forests threatens huge areas.",
+   "key": "d5935692",
+   "text": "As the world gets warmer, the risk of fires in snow forests threatens huge areas.",
+   "file": "audio/s/R-024/d5935692.opus",
+   "ps": "ˌæz ðə wˈɜɹld ɡɛts wˈɔɹməɹ , ðə ɹˈɪsk ʌv fˈIəɹz ɪn snˈO fˈɔɹəsts θɹˈɛtᵊnz hjˈuʤ ˈɛɹiəz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If you feel nervous in front of the camera, that's going to show in your photos.",
+   "key": "1ed586ca",
+   "text": "If you feel nervous in front of the camera, that's going to show in your photos.",
+   "file": "audio/s/R-024/1ed586ca.opus",
+   "ps": "ˌɪf ju fˈil nˈɜɹvəs ɪn fɹˈʌnt ʌv ðə kˈæməɹə , ðˈæts ɡˈOɪŋ tə ʃˈO ɪn jʊɹ fˈOTˌOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What you will learn:",
+   "key": "de9317c4",
+   "text": "What you will learn.",
+   "file": "audio/s/R-024/de9317c4.opus",
+   "ps": "wˌʌt ju wɪl lˈɜɹn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"They seemed forgotten by the world,\" she recalled.",
+   "key": "804374dc",
+   "text": "\"They seemed forgotten by the world,\" she recalled.",
+   "file": "audio/s/R-024/804374dc.opus",
+   "ps": "“ ðˌA sˈimd fəɹɡˈɑtᵊn bI ðə wˈɜɹld , ” ʃi ɹəkˈɔld ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Notes",
+   "key": "0ff01b6a",
+   "text": "Notes.",
+   "file": "audio/s/R-024/0ff01b6a.opus",
+   "ps": "nˈOts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"I spent over two hours making a tongcao flower in the beginning.",
+   "key": "96212efc",
+   "text": "\"I spent over two hours making a tongcao flower in the beginning.",
+   "file": "audio/s/R-024/96212efc.opus",
+   "ps": "“ ˌI spˈɛnt ˈOvəɹ tˈu ˈWəɹz mˈAkɪŋ ɐ tˌʊŋtsˈW flˈWəɹ ɪn ðə bəɡˈɪnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Just as shown in the first line of the poem, most ancient poets liked to describe autumn as a sad time, but in this poem the season appears differently.",
+   "key": "52248e89",
+   "text": "Just as shown in the first line of the poem, most ancient poets liked to describe autumn as a sad time, but in this poem the season appears differently.",
+   "file": "audio/s/R-024/52248e89.opus",
+   "ps": "ʤˈʌst æz ʃˈOn ɪn ðə fˈɜɹst lˈIn ʌv ðə pˈOəm , mˈOst ˈAnʧənt pˈOəts lˈIkt tə dəskɹˈIb ˈɔTəm æz ɐ sˈæd tˈIm , bˌʌt ɪn ðɪs pˈOəm ðə sˈizᵊn əpˈɪɹz dˈɪfəɹəntli ."
+  }
+ ]
+}
