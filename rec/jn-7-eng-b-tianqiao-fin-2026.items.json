@@ -1,0 +1,2404 @@
+{
+ "id": "jn-7-eng-b-tianqiao-fin-2026",
+ "unknown": [
+  "Ethan=ˈiθən",
+  "Ummi=ˈʌmi",
+  "donut=dˈOnʌt"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Welcome to Jinan Zoo!",
+   "key": "b68bf591",
+   "text": "Welcome to Jinan Zoo!",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/b68bf591.opus",
+   "ps": "wˈɛlkəm tə ʤˌinˈɑn zˈu !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Do you love animals?",
+   "key": "05d62201",
+   "text": "Do you love animals?",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/05d62201.opus",
+   "ps": "dˈu ju lˈʌv ˈænəmᵊlz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Please come to Jinan Zoo!",
+   "key": "8bcba24f",
+   "text": "Please come to Jinan Zoo!",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/8bcba24f.opus",
+   "ps": "plˈiz kˈʌm tə ʤˌinˈɑn zˈu !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "There are different kinds of animals.",
+   "key": "ccca42fb",
+   "text": "There are different kinds of animals.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/ccca42fb.opus",
+   "ps": "ðˌɛɹ ɑɹ dˈɪfəɹənt kˈIndz ʌv ˈænəmᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Have fun and enjoy yourself here!",
+   "key": "2686b4a4",
+   "text": "Have fun and enjoy yourself here!",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/2686b4a4.opus",
+   "ps": "hˌæv fˈʌn ænd ɪnʤˈY jəɹsˈɛlf hˈɪɹ !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "West Area / East Area",
+   "key": "d2da19f8",
+   "text": "West Area, East Area.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/d2da19f8.opus",
+   "ps": "wˈɛst ˈɛɹiə , ˈist ˈɛɹiə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Location (位置): NO. 87 Jiluo Road, Tianqiao, Jinan",
+   "key": "f0fa2bfe",
+   "text": "Location: number 87 Jiluo Road, Tianqiao, Jinan.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/f0fa2bfe.opus",
+   "ps": "lOkˈAʃən : nˈʌmbəɹ ˈATi sˈɛvən ʤˌilwˈɔ ɹˈOd , tjˌɛnʧjˈW , ʤˌinˈɑn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Tel: 0531-85958133",
+   "key": "891c7026",
+   "text": "Telephone: zero five three one, eight five nine five eight one three three.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/891c7026.opus",
+   "ps": "tˈɛləfˌOn : zˈɪɹO fˈIv θɹˈi wˈʌn , ˈAt fˈIv nˈIn fˈIv ˈAt wˈʌn θɹˈi θɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Opening hours: 6:30 a.m.—5:30 p.m.",
+   "key": "a3c76738",
+   "text": "Opening hours: six thirty a.m. to five thirty p.m.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/a3c76738.opus",
+   "ps": "ˈOpᵊnɪŋ ˈWəɹz : sˈɪks θˈɜɹTi ˌAˈɛm tə fˈIv θˈɜɹTi pˌiˈɛm"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Tickets",
+   "key": "9241e6c2",
+   "text": "Tickets.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/9241e6c2.opus",
+   "ps": "tˈɪkəts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Adults (成人): ¥30.00",
+   "key": "ada7bc45",
+   "text": "Adults: 30 yuan.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/ada7bc45.opus",
+   "ps": "ədˈʌlts : θˈɜɹTi juˈɑn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Students: ¥12.50",
+   "key": "9fa58fa0",
+   "text": "Students: 12.5 yuan.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/9fa58fa0.opus",
+   "ps": "stˈudᵊnts : twˈɛlv pYnt fˈIv juˈɑn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Children under 1.4 meters: Free",
+   "key": "bf27b871",
+   "text": "Children under 1.4 meters: Free.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/bf27b871.opus",
+   "ps": "ʧˈɪldɹᵊn ˈʌndəɹ wˈʌn pYnt fˈɔɹ mˈiTəɹz : fɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Rules",
+   "key": "428b2d80",
+   "text": "Rules.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/428b2d80.opus",
+   "ps": "ɹˈulz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Please keep the zoo clean!",
+   "key": "1118cb41",
+   "text": "Please keep the zoo clean!",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/1118cb41.opus",
+   "ps": "plˈiz kˈip ðə zˈu klˈin !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "Don't feed animals!",
+   "key": "2e2aba9d",
+   "text": "Don't feed animals!",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/2e2aba9d.opus",
+   "ps": "dˈOnt fˈid ˈænəmᵊlz !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g0",
+   "en": "No running, shouting or loud noises!",
+   "key": "4c135ddf",
+   "text": "No running, shouting or loud noises!",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/4c135ddf.opus",
+   "ps": "nˈO ɹˈʌnɪŋ , ʃˈWTɪŋ ɔɹ lˈWd nˈYzᵻz !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Long long ago, the Yellow River often brought terrible floods (洪水).",
+   "key": "9d43f5a9",
+   "text": "Long long ago, the Yellow River often brought terrible floods.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/9d43f5a9.opus",
+   "ps": "lˈɔŋ lˈɔŋ əɡˈO , ðə jˈɛlO ɹˈɪvəɹ ˈɔfᵊn bɹˈɔt tˈɛɹəbᵊl flˈʌdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Lots of water ran into villages and made many people lose their homes.",
+   "key": "05d97828",
+   "text": "Lots of water ran into villages and made many people lose their homes.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/05d97828.opus",
+   "ps": "lˈɑts ʌv wˈɔTəɹ ɹˈæn ˈɪntu vˈɪlɪʤᵻz ænd mˌAd mˈɛni pˈipᵊl lˈuz ðɛɹ hˈOmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "There was a man named Gun.",
+   "key": "26329be6",
+   "text": "There was a man named Gun.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/26329be6.opus",
+   "ps": "ðˌɛɹ wʌz ɐ mˈæn nˈAmd ɡˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "He wanted to stop the floods quickly so he built high walls to stop the water.",
+   "key": "30eac717",
+   "text": "He wanted to stop the floods quickly so he built high walls to stop the water.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/30eac717.opus",
+   "ps": "hˌi wˈɑntᵻd tə stˈɑp ðə flˈʌdz kwˈɪkli sˌO hi bˈɪlt hˈI wˈɔlz tə stˈɑp ðə wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "He tried to stop floods for nine years, but this way didn't work well.",
+   "key": "8d569f0e",
+   "text": "He tried to stop floods for nine years, but this way didn't work well.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/8d569f0e.opus",
+   "ps": "hˌi tɹˈId tə stˈɑp flˈʌdz fɔɹ nˈIn jˈɪɹz , bˌʌt ðɪs wˈA dˈɪdᵊnt wˈɜɹk wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "After a few months, the floods kept coming.",
+   "key": "2e97dc66",
+   "text": "After a few months, the floods kept coming.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/2e97dc66.opus",
+   "ps": "ˈæftəɹ ɐ fjˈu mˈʌnθs , ðə flˈʌdz kˈɛpt kˈʌmɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Later, Gun's son Yu took over the work.",
+   "key": "6ac5a52e",
+   "text": "Later, Gun's son Yu took over the work.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/6ac5a52e.opus",
+   "ps": "lˈATəɹ , ɡˈʌnz sˈʌn jˈu tˈʊk ˈOvəɹ ðə wˈɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "He did not build walls.",
+   "key": "03d44907",
+   "text": "He did not build walls.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/03d44907.opus",
+   "ps": "hˌi dˈɪd nˌɑt bˈɪld wˈɔlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Instead, he dug (挖) many man-made waterways to carry floodwater into the sea.",
+   "key": "eec6ccd0",
+   "text": "Instead, he dug many man-made waterways to carry floodwater into the sea.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/eec6ccd0.opus",
+   "ps": "ɪnstˈɛd , hi dˈʌɡ mˈɛni mˈænmˌAd wˈɔTəɹwˌAz tə kˈɛɹi flˈʌdwˌɔTəɹ ˈɪntu ðə sˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "He spent many years working for the people.",
+   "key": "ddb31eff",
+   "text": "He spent many years working for the people.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/ddb31eff.opus",
+   "ps": "hˌi spˈɛnt mˈɛni jˈɪɹz wˈɜɹkɪŋ fɔɹ ðə pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Although he passed by his own home three times, he didn't go inside.",
+   "key": "fd7de7f1",
+   "text": "Although he passed by his own home three times, he didn't go inside.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/fd7de7f1.opus",
+   "ps": "ɔlðˈO hi pˈæst bI hɪz ˈOn hˈOm θɹˈi tˈImz , hi dˈɪdᵊnt ɡˌO ɪnsˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "He wanted to finish the job first.",
+   "key": "752085c3",
+   "text": "He wanted to finish the job first.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/752085c3.opus",
+   "ps": "hˌi wˈɑntᵻd tə fˈɪnəʃ ðə ʤˈɑb fˈɜɹst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "At last, he finished the hard job well.",
+   "key": "e4c74c54",
+   "text": "At last, he finished the hard job well.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/e4c74c54.opus",
+   "ps": "ˌæt lˈæst , hi fˈɪnəʃt ðə hˈɑɹd ʤˈɑb wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Sometimes, when we face a big problem, it's OK to stop and think.",
+   "key": "d8ef4753",
+   "text": "Sometimes, when we face a big problem, it's OK to stop and think.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/d8ef4753.opus",
+   "ps": "sˈʌmtˌImz , wˌɛn wi fˈAs ɐ bˈɪɡ pɹˈɑbləm , ɪts ˌOkˈA tə stˈɑp ænd θˈɪŋk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "It's powerful to learn from past mistakes and find a better way.",
+   "key": "59975788",
+   "text": "It's powerful to learn from past mistakes and find a better way.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/59975788.opus",
+   "ps": "ˌɪts pˈWəɹfᵊl tə lˈɜɹn fɹʌm pˈæst məstˈAks ænd fˈInd ɐ bˈɛTəɹ wˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Anyone can make a difference with patience (耐心) and wisdom.",
+   "key": "0883bcc8",
+   "text": "Anyone can make a difference with patience and wisdom.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/0883bcc8.opus",
+   "ps": "ˈɛniwˌʌn kæn mˌAk ɐ dˈɪfəɹəns wɪð pˈAʃəns ænd wˈɪzdəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Yu used his mind and heart to stop the floods.",
+   "key": "3ad8db98",
+   "text": "Yu used his mind and heart to stop the floods.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/3ad8db98.opus",
+   "ps": "jˈu jˈuzd hɪz mˈInd ænd hˈɑɹt tə stˈɑp ðə flˈʌdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "That's what made him really great.",
+   "key": "0b30f4c3",
+   "text": "That's what made him really great.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/0b30f4c3.opus",
+   "ps": "ðˈæts wˌʌt mˌAd hˌɪm ɹˈiᵊli ɡɹˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "His story also teaches us to work with nature.",
+   "key": "88c68751",
+   "text": "His story also teaches us to work with nature.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/88c68751.opus",
+   "ps": "hˌɪz stˈɔɹi ˈɔlsO tˈiʧᵻz ˌʌs tə wˈɜɹk wɪð nˈAʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g1",
+   "en": "Now people respect Yu and they tell his story to their children.",
+   "key": "009af4df",
+   "text": "Now people respect Yu and they tell his story to their children.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/009af4df.opus",
+   "ps": "nˈW pˈipᵊl ɹəspˈɛkt jˈu ænd ðA tˈɛl hɪz stˈɔɹi tə ðɛɹ ʧˈɪldɹᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "In spring and summer, the weather is fine, and we can see green trees and colourful flowers everywhere.",
+   "key": "309cfff8",
+   "text": "In spring and summer, the weather is fine, and we can see green trees and colourful flowers everywhere.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/309cfff8.opus",
+   "ps": "ɪn spɹˈɪŋ ænd sˈʌməɹ , ðə wˈɛðəɹ ɪz fˈIn , ænd wi kæn sˈi ɡɹˈin tɹˈiz ænd kˈʌləɹfᵊl flˈWəɹz ˈɛvɹiwˌɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "But as autumn arrives, an amazing change happens.",
+   "key": "586b81b3",
+   "text": "But as autumn arrives, an amazing change happens.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/586b81b3.opus",
+   "ps": "bˌʌt æz ˈɔTəm əɹˈIvz , ɐn əmˈAzɪŋ ʧˈAnʤ hˈæpənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "The tree leaves begin to turn colour—changing from green to red, yellow and orange.",
+   "key": "1f5d664e",
+   "text": "The tree leaves begin to turn colour, changing from green to red, yellow and orange.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/1f5d664e.opus",
+   "ps": "ðə tɹˈi lˈivz bəɡˈɪn tə tˈɜɹn kˈʌləɹ , ʧˈAnʤɪŋ fɹʌm ɡɹˈin tə ɹˈɛd , jˈɛlO ænd ˈɔɹᵊnʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "It is really a wonderful sight.",
+   "key": "ea6bb11b",
+   "text": "It is really a wonderful sight.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/ea6bb11b.opus",
+   "ps": "ˌɪt ɪz ɹˈiᵊli ɐ wˈʌndəɹfᵊl sˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "But why?",
+   "key": "ac6980b3",
+   "text": "But why?",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/ac6980b3.opus",
+   "ps": "bˌʌt wˌI ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "When we ask our parents the question at a young age, they may tell us a man with a paintbrush comes at night and paints leaves those beautiful colours.",
+   "key": "fb77e44e",
+   "text": "When we ask our parents the question at a young age, they may tell us a man with a paintbrush comes at night and paints leaves those beautiful colours.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/fb77e44e.opus",
+   "ps": "wˌɛn wi ˈæsk ˌWəɹ pˈɛɹᵊnts ðə kwˈɛsʧᵊn æt ɐ jˈʌŋ ˈAʤ , ðA mˈA tˈɛl ˌʌs ɐ mˈæn wɪð ɐ pˈAntbɹˌʌʃ kˈʌmz æt nˈIt ænd pˈAnts lˈivz ðOz bjˈuTəfəl kˈʌləɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "But in fact (事实上) trees need food, just like all living things.",
+   "key": "34552063",
+   "text": "But in fact trees need food, just like all living things.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/34552063.opus",
+   "ps": "bˌʌt ɪn fˈækt tɹˈiz nˈid fˈud , ʤˈʌst lˈIk ˈɔl lˈɪvɪŋ θˈɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "And leaves use sunlight to make food for trees.",
+   "key": "3b7df530",
+   "text": "And leaves use sunlight to make food for trees.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/3b7df530.opus",
+   "ps": "ˌænd lˈivz jˈuz sˈʌnlˌIt tə mˌAk fˈud fɔɹ tɹˈiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "One important part inside them helps make this happen.",
+   "key": "f74bdc54",
+   "text": "One important part inside them helps make this happen.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/f74bdc54.opus",
+   "ps": "wˈʌn ɪmpˈɔɹtᵊnt pˈɑɹt ɪnsˈId ðˌɛm hˈɛlps mˌAk ðɪs hˈæpən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "That is chlorophyll (叶绿素).",
+   "key": "d6d6b5cd",
+   "text": "That is chlorophyll.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/d6d6b5cd.opus",
+   "ps": "ðˈæt ɪz klˈɔɹəfˌɪl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Chlorophyll helps keep leaves green.",
+   "key": "b4c2f6c7",
+   "text": "Chlorophyll helps keep leaves green.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/b4c2f6c7.opus",
+   "ps": "klˈɔɹəfˌɪl hˈɛlps kˈip lˈivz ɡɹˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "But in autumn, the weather becomes cold, and the days get short.",
+   "key": "ff8b70cd",
+   "text": "But in autumn, the weather becomes cold, and the days get short.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/ff8b70cd.opus",
+   "ps": "bˌʌt ɪn ˈɔTəm , ðə wˈɛðəɹ bəkˈʌmz kˈOld , ænd ðə dˈAz ɡɛt ʃˈɔɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "When there is not enough sunshine, leaves can't make as much food as before.",
+   "key": "440b4604",
+   "text": "When there is not enough sunshine, leaves can't make as much food as before.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/440b4604.opus",
+   "ps": "wˌɛn ðɛɹ ɪz nˌɑt ɪnˈʌf sˈʌnʃˌIn , lˈivz kˈænt mˌAk æz mˈʌʧ fˈud æz bəfˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Then the leaves start to slow down and prepare to take a rest.",
+   "key": "ad308aa2",
+   "text": "Then the leaves start to slow down and prepare to take a rest.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/ad308aa2.opus",
+   "ps": "ðˈɛn ðə lˈivz stˈɑɹt tə slˈO dˌWn ænd pɹipˈɛɹ tə tˈAk ɐ ɹˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "But don't feel bad for the trees.",
+   "key": "68077ff2",
+   "text": "But don't feel bad for the trees.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/68077ff2.opus",
+   "ps": "bˌʌt dˈOnt fˈil bˈæd fɔɹ ðə tɹˈiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "They have saved enough food to help them live through the long winter.",
+   "key": "8e67e88d",
+   "text": "They have saved enough food to help them live through the long winter.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/8e67e88d.opus",
+   "ps": "ðˌA hæv sˈAvd ɪnˈʌf fˈud tə hˈɛlp ðˌɛm lˈɪv θɹu ðə lˈɔŋ wˈɪntəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "When leaves stop making food, they do not need the help from chlorophyll any more.",
+   "key": "a867fe65",
+   "text": "When leaves stop making food, they do not need the help from chlorophyll any more.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/a867fe65.opus",
+   "ps": "wˌɛn lˈivz stˈɑp mˈAkɪŋ fˈud , ðA dˈu nˌɑt nˈid ðə hˈɛlp fɹʌm klˈɔɹəfˌɪl ˈɛni mˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Slowly, chlorophyll goes away.",
+   "key": "f6310f35",
+   "text": "Slowly, chlorophyll goes away.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/f6310f35.opus",
+   "ps": "slˈOli , klˈɔɹəfˌɪl ɡˈOz əwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "So does the green colour.",
+   "key": "3e5166be",
+   "text": "So does the green colour.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/3e5166be.opus",
+   "ps": "sˌO dˈʌz ðə ɡɹˈin kˈʌləɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Then we begin to see other leaf colours.",
+   "key": "651ce5b8",
+   "text": "Then we begin to see other leaf colours.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/651ce5b8.opus",
+   "ps": "ðˈɛn wi bəɡˈɪn tə sˈi ˈʌðəɹ lˈif kˈʌləɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "But why can't we see them before?",
+   "key": "6a80e6b4",
+   "text": "But why can't we see them before?",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/6a80e6b4.opus",
+   "ps": "bˌʌt wˌI kˈænt wi sˈi ðˌɛm bəfˈɔɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "That is because green is a stronger colour than others.",
+   "key": "46ab31be",
+   "text": "That is because green is a stronger colour than others.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/46ab31be.opus",
+   "ps": "ðˈæt ɪz bəkˈʌz ɡɹˈin ɪz ɐ stɹˈɔŋɡəɹ kˈʌləɹ ðən ˈʌðəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g2",
+   "en": "Nature is magical in many ways, isn't it?",
+   "key": "f714a54d",
+   "text": "Nature is magical in many ways, isn't it?",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/f714a54d.opus",
+   "ps": "nˈAʧəɹ ɪz mˈæʤəkəl ɪn mˈɛni wˈAz , ˈɪzᵊnt ɪt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Imagine (想象) a world with no traffic rules.",
+   "key": "b6414e70",
+   "text": "Imagine a world with no traffic rules.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/b6414e70.opus",
+   "ps": "ɪmˈæʤən ɐ wˈɜɹld wɪð nˈO tɹˈæfɪk ɹˈulz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Cars drive wherever they want.",
+   "key": "aaafe168",
+   "text": "Cars drive wherever they want.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/aaafe168.opus",
+   "ps": "kˈɑɹz dɹˈIv wəɹˈɛvəɹ ðA wˈɑnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Bikes move quickly on sidewalks (人行道).",
+   "key": "71a56687",
+   "text": "Bikes move quickly on sidewalks.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/71a56687.opus",
+   "ps": "bˈIks mˈuv kwˈɪkli ˌɔn sˈIdwˌɔks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "People cross busy streets anytime, anywhere.",
+   "key": "53b6ac29",
+   "text": "People cross busy streets anytime, anywhere.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/53b6ac29.opus",
+   "ps": "pˈipᵊl kɹˈɔs bˈɪzi stɹˈits ˈɛnitˌIm , ˈɛniwˌɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Things would be out of order and dangerous!",
+   "key": "0ed7d14d",
+   "text": "Things would be out of order and dangerous!",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/0ed7d14d.opus",
+   "ps": "θˈɪŋz wʊd bi ˈWt ʌv ˈɔɹdəɹ ænd dˈAnʤəɹəs !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Thankfully, our real world is not like that.",
+   "key": "f2de2352",
+   "text": "Thankfully, our real world is not like that.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/f2de2352.opus",
+   "ps": "θˈæŋkfᵊli , ˌWəɹ ɹˈiᵊl wˈɜɹld ɪz nˌɑt lˈIk ðˈæt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "We have traffic rules that everyone must follow.",
+   "key": "d18a8c7f",
+   "text": "We have traffic rules that everyone must follow.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/d18a8c7f.opus",
+   "ps": "wˌi hæv tɹˈæfɪk ɹˈulz ðæt ˈɛvɹiwən mˈʌst fˈɑlO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "These rules are not made to make our lives difficult.",
+   "key": "3b8432a7",
+   "text": "These rules are not made to make our lives difficult.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/3b8432a7.opus",
+   "ps": "ðˌiz ɹˈulz ɑɹ nˌɑt mˌAd tə mˌAk ˌWəɹ lˈIvz dˈɪfəkəlt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "They are here to create order and, most importantly, to keep everyone safe.",
+   "key": "84ef5a33",
+   "text": "They are here to create order and, most importantly, to keep everyone safe.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/84ef5a33.opus",
+   "ps": "ðˌA ɑɹ hˈɪɹ tə kɹiˈAt ˈɔɹdəɹ ænd , mˈOst ɪmpˈɔɹTᵊntli , tə kˈip ˈɛvɹiwən sˈAf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Think about traffic lights.",
+   "key": "f9a78c42",
+   "text": "Think about traffic lights.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/f9a78c42.opus",
+   "ps": "θˈɪŋk əbˈWt tɹˈæfɪk lˈIts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Red means \"stop\", green means \"go\", and yellow means \"slow down and be ready to stop\".",
+   "key": "ce1e96c7",
+   "text": "Red means \"stop\", green means \"go\", and yellow means \"slow down and be ready to stop\".",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/ce1e96c7.opus",
+   "ps": "ɹˈɛd mˈinz “ stˈɑp ” , ɡɹˈin mˈinz “ ɡˌO ” , ænd jˈɛlO mˈinz “ slˈO dˌWn ænd bi ɹˈɛdi tə stˈɑp ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "They stop cars from hitting each other and keep walkers safe too.",
+   "key": "20643762",
+   "text": "They stop cars from hitting each other and keep walkers safe too.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/20643762.opus",
+   "ps": "ðˌA stˈɑp kˈɑɹz fɹʌm hˈɪTɪŋ ˈiʧ ˈʌðəɹ ænd kˈip wˈɔkəɹz sˈAf tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Zebra lines (斑马线) give people a safe place to walk across the street.",
+   "key": "bfefe380",
+   "text": "Zebra lines give people a safe place to walk across the street.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/bfefe380.opus",
+   "ps": "zˈibɹə lˈInz ɡˈɪv pˈipᵊl ɐ sˈAf plˈAs tə wˈɔk əkɹˈɔs ðə stɹˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Drivers know to watch for walkers there.",
+   "key": "3936818d",
+   "text": "Drivers know to watch for walkers there.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/3936818d.opus",
+   "ps": "dɹˈIvəɹz nˈO tə wˈɑʧ fɔɹ wˈɔkəɹz ðˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Traffic rules help traffic move well.",
+   "key": "45d23698",
+   "text": "Traffic rules help traffic move well.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/45d23698.opus",
+   "ps": "tɹˈæfɪk ɹˈulz hˈɛlp tɹˈæfɪk mˈuv wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "When everyone follows the same rules — like stopping at stop signs (标志) and using turn signals (转向灯) when turning — there are fewer traffic jams.",
+   "key": "9e1824b9",
+   "text": "When everyone follows the same rules, like stopping at stop signs and using turn signals when turning, there are fewer traffic jams.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/9e1824b9.opus",
+   "ps": "wˌɛn ˈɛvɹiwən fˈɑlOz ðə sˈAm ɹˈulz , lˈIk stˈɑpɪŋ æt stˈɑp sˈInz ænd jˈuzɪŋ tˈɜɹn sˈɪɡnᵊlz wˌɛn tˈɜɹnɪŋ , ðɛɹ ɑɹ fjˈuəɹ tɹˈæfɪk ʤˈæmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "You can get to school, a friend's house, or back home more quickly.",
+   "key": "44720384",
+   "text": "You can get to school, a friend's house, or back home more quickly.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/44720384.opus",
+   "ps": "jˌu kæn ɡɛt tə skˈul , ɐ fɹˈɛndz hˈWs , ɔɹ bˈæk hˈOm mˈɔɹ kwˈɪkli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Different places sometimes have different rules.",
+   "key": "4d14a7e2",
+   "text": "Different places sometimes have different rules.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/4d14a7e2.opus",
+   "ps": "dˈɪfəɹənt plˈAsᵻz sˈʌmtˌImz hæv dˈɪfəɹənt ɹˈulz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "In the UK and Thailand, people drive on the left side of the road.",
+   "key": "aa8932ee",
+   "text": "In the UK and Thailand, people drive on the left side of the road.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/aa8932ee.opus",
+   "ps": "ɪn ðə jˌukˈA ænd tˈIlˌænd , pˈipᵊl dɹˈIv ˌɔn ðə lˈɛft sˈId ʌv ðə ɹˈOd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "In the US and China, drivers use the right side.",
+   "key": "b9dba2c9",
+   "text": "In the US and China, drivers use the right side.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/b9dba2c9.opus",
+   "ps": "ɪn ðə jˌuˈɛs ænd ʧˈInə , dɹˈIvəɹz jˈuz ðə ɹˈIt sˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "But the most important rules, like stopping at a red light, are the same almost everywhere in the world.",
+   "key": "d028c176",
+   "text": "But the most important rules, like stopping at a red light, are the same almost everywhere in the world.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/d028c176.opus",
+   "ps": "bˌʌt ðə mˈOst ɪmpˈɔɹtᵊnt ɹˈulz , lˈIk stˈɑpɪŋ æt ɐ ɹˈɛd lˈIt , ɑɹ ðə sˈAm ˈɔlmOst ˈɛvɹiwˌɛɹ ɪn ðə wˈɜɹld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "The goal is always the same: safety and order for all.",
+   "key": "8d979002",
+   "text": "The goal is always the same: safety and order for all.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/8d979002.opus",
+   "ps": "ðə ɡˈOl ɪz ˈɔlwˌAz ðə sˈAm : sˈAfti ænd ˈɔɹdəɹ fɔɹ ˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "So, the next time you wait for a green light, remember it's not just a sign or a colour.",
+   "key": "21ff6784",
+   "text": "So, the next time you wait for a green light, remember it's not just a sign or a colour.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/21ff6784.opus",
+   "ps": "sˌO , ðə nˈɛkst tˈIm ju wˈAt fɔɹ ɐ ɡɹˈin lˈIt , ɹəmˈɛmbəɹ ɪts nˌɑt ʤˈʌst ɐ sˈIn ɔɹ ɐ kˈʌləɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "It's a promise we all make to take care of each other.",
+   "key": "62e634ca",
+   "text": "It's a promise we all make to take care of each other.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/62e634ca.opus",
+   "ps": "ˌɪts ɐ pɹˈɑməs wi ˈɔl mˌAk tə tˈAk kˈɛɹ ʌv ˈiʧ ˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-1-g3",
+   "en": "Together, by following the rules, we turn a dangerous road into a safe way for everyone's journey.",
+   "key": "3307b676",
+   "text": "Together, by following the rules, we turn a dangerous road into a safe way for everyone's journey.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/3307b676.opus",
+   "ps": "təɡˈɛðəɹ , bI fˈɑlOɪŋ ðə ɹˈulz , wi tˈɜɹn ɐ dˈAnʤəɹəs ɹˈOd ˈɪntu ɐ sˈAf wˈA fɔɹ ˈɛvɹiwənz ʤˈɜɹni ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "There are over 7,000 languages all over the world.",
+   "key": "d7bd5287",
+   "text": "There are over 7,000 languages all over the world.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/d7bd5287.opus",
+   "ps": "ðˌɛɹ ɑɹ ˈOvəɹ sˈɛvən θˈWzᵊnd lˈæŋɡwɪʤᵻz ˈɔl ˈOvəɹ ðə wˈɜɹld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "But one short sound stays nearly the same in almost every corner—\"ma\".",
+   "key": "08f022e2",
+   "text": "But one short sound stays nearly the same in almost every corner, \"ma\".",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/08f022e2.opus",
+   "ps": "bˌʌt wˈʌn ʃˈɔɹt sˈWnd stˈAz nˈɪɹli ðə sˈAm ɪn ˈɔlmOst ˈɛvəɹi kˈɔɹnəɹ , “ mˈɑ ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "In many countries, people call their mothers with it.",
+   "key": "1ebb0ec5",
+   "text": "In many countries, people call their mothers with it.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/1ebb0ec5.opus",
+   "ps": "ɪn mˈɛni kˈʌntɹiz , pˈipᵊl kˈɔl ðɛɹ mˈʌðəɹz wɪð ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "In China, we say \"Mama\".",
+   "key": "4ee5d0c4",
+   "text": "In China, we say \"Mama\".",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/4ee5d0c4.opus",
+   "ps": "ɪn ʧˈInə , wi sˈA “ mˈɑmə ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Americans use \"Mom\" or \"Mommy\".",
+   "key": "06a9b7ba",
+   "text": "Americans use \"Mom\" or \"Mommy\".",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/06a9b7ba.opus",
+   "ps": "əmˈɛɹəkᵊnz jˈuz “ mˈɑm ” ɔɹ “ mˈɑmi ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "French people say \"Maman\", and Arabic speakers call mum \"Ummi\".",
+   "key": "797d1457",
+   "text": "French people say \"Maman\", and Arabic speakers call mum \"Ummi\".",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/797d1457.opus",
+   "ps": "fɹˈɛnʧ pˈipᵊl sˈA “ mɑmˈɑn ” , ænd ˈɛɹəbɪk spˈikəɹz kˈɔl mˈʌm “ ˈʌmi ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Nearly all these words start with the sound \"m\".",
+   "key": "b60dcef4",
+   "text": "Nearly all these words start with the sound \"m\".",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/b60dcef4.opus",
+   "ps": "nˈɪɹli ˈɔl ðiz wˈɜɹdz stˈɑɹt wɪð ðə sˈWnd “ ˈɛm ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Why?",
+   "key": "50d99212",
+   "text": "Why?",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/50d99212.opus",
+   "ps": "wˌI ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "People try hard to find out the real reasons.",
+   "key": "bca85db2",
+   "text": "People try hard to find out the real reasons.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/bca85db2.opus",
+   "ps": "pˈipᵊl tɹˈI hˈɑɹd tə fˈInd ˈWt ðə ɹˈiᵊl ɹˈizᵊnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Scientists find the answers lie in babies' first sounds.",
+   "key": "6385645f",
+   "text": "Scientists find the answers lie in babies' first sounds.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/6385645f.opus",
+   "ps": "sˈIəntɪsts fˈInd ði ˈænsəɹz lˈI ɪn bˈAbiz fˈɜɹst sˈWndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "When hungry babies eat, they say \"m\" with closed little mouths.",
+   "key": "1a19471e",
+   "text": "When hungry babies eat, they say \"m\" with closed little mouths.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/1a19471e.opus",
+   "ps": "wˌɛn hˈʌŋɡɹi bˈAbiz ˈit , ðA sˈA “ ˈɛm ” wɪð klˈOzd lˈɪTᵊl mˈWðz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "At the same time, when they open their mouths to cry, they can make the sound \"a\" most easily.",
+   "key": "aa266da0",
+   "text": "At the same time, when they open their mouths to cry, they can make the sound \"a\" most easily.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/aa266da0.opus",
+   "ps": "ˌæt ðə sˈAm tˈIm , wˌɛn ðA ˈOpᵊn ðɛɹ mˈWðz tə kɹˈI , ðA kæn mˌAk ðə sˈWnd “ ɐ ” mˈOst ˈizᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Put them together, and you get \"ma\".",
+   "key": "0ea936a4",
+   "text": "Put them together, and you get \"ma\".",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/0ea936a4.opus",
+   "ps": "pˌʊt ðˌɛm təɡˈɛðəɹ , ænd ju ɡɛt “ mˈɑ ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "So \"ma\" becomes babies' first natural sound.",
+   "key": "40f87d6a",
+   "text": "So \"ma\" becomes babies' first natural sound.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/40f87d6a.opus",
+   "ps": "sˌO “ mˈɑ ” bəkˈʌmz bˈAbiz fˈɜɹst nˈæʧəɹᵊl sˈWnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "At first, babies make \"ma\" just for fun.",
+   "key": "f2e58760",
+   "text": "At first, babies make \"ma\" just for fun.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/f2e58760.opus",
+   "ps": "ˌæt fˈɜɹst , bˈAbiz mˌAk “ mˈɑ ” ʤˈʌst fɔɹ fˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "But mothers always rush over once hearing the sound.",
+   "key": "04337d98",
+   "text": "But mothers always rush over once hearing the sound.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/04337d98.opus",
+   "ps": "bˌʌt mˈʌðəɹz ˈɔlwˌAz ɹˈʌʃ ˈOvəɹ wˈʌns hˈɪɹɪŋ ðə sˈWnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "They bring warm milk, soft hugs and full love.",
+   "key": "679b0d6c",
+   "text": "They bring warm milk, soft hugs and full love.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/679b0d6c.opus",
+   "ps": "ðˌA bɹˈɪŋ wˈɔɹm mˈɪlk , sˈɔft hˈʌɡz ænd fˈʊl lˈʌv ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Little by little, kids learn the meaning of \"ma\".",
+   "key": "9c1c9416",
+   "text": "Little by little, kids learn the meaning of \"ma\".",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/9c1c9416.opus",
+   "ps": "lˈɪTᵊl bI lˈɪTᵊl , kˈɪdz lˈɜɹn ðə mˈinɪŋ ʌv “ mˈɑ ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "It is the person taking care of them every day.",
+   "key": "c0714f11",
+   "text": "It is the person taking care of them every day.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/c0714f11.opus",
+   "ps": "ˌɪt ɪz ðə pˈɜɹsᵊn tˈAkɪŋ kˈɛɹ ʌv ðˌɛm ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Mum gives babies replies (回应) every time.",
+   "key": "442cd690",
+   "text": "Mum gives babies replies every time.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/442cd690.opus",
+   "ps": "mˈʌm ɡˈɪvz bˈAbiz ɹᵻplˈIz ˈɛvəɹi tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Babies learn the word brings warmth and care.",
+   "key": "191f5002",
+   "text": "Babies learn the word brings warmth and care.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/191f5002.opus",
+   "ps": "bˈAbiz lˈɜɹn ðə wˈɜɹd bɹˈɪŋz wˈɔɹmθ ænd kˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "Later, babies can make \"ba\" or \"pa\" with closed lips (嘴唇).",
+   "key": "12b21fae",
+   "text": "Later, babies can make \"ba\" or \"pa\" with closed lips.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/12b21fae.opus",
+   "ps": "lˈATəɹ , bˈAbiz kæn mˌAk “ bˈɑ ” ɔɹ “ pˈɑ ” wɪð klˈOzd lˈɪps ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "These sounds become common words for fathers.",
+   "key": "3c45e7af",
+   "text": "These sounds become common words for fathers.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/3c45e7af.opus",
+   "ps": "ðˌiz sˈWndz bəkˈʌm kˈɑmən wˈɜɹdz fɔɹ fˈɑðəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "We have this special language rule.",
+   "key": "0bf137b2",
+   "text": "We have this special language rule.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/0bf137b2.opus",
+   "ps": "wˌi hæv ðɪs spˈɛʃᵊl lˈæŋɡwɪʤ ɹˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "It connects (联系) kids and parents from different countries.",
+   "key": "461d8c20",
+   "text": "It connects kids and parents from different countries.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/461d8c20.opus",
+   "ps": "ˌɪt kənˈɛkts kˈɪdz ænd pˈɛɹᵊnts fɹʌm dˈɪfəɹənt kˈʌntɹiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "In short, \"ma\" is more than a simple sound.",
+   "key": "607a6fdc",
+   "text": "In short, \"ma\" is more than a simple sound.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/607a6fdc.opus",
+   "ps": "ɪn ʃˈɔɹt , “ mˈɑ ” ɪz mˈɔɹ ðən ɐ sˈɪmpəl sˈWnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "It is the first word of love.",
+   "key": "df58dcf6",
+   "text": "It is the first word of love.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/df58dcf6.opus",
+   "ps": "ˌɪt ɪz ðə fˈɜɹst wˈɜɹd ʌv lˈʌv ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "It holds the warm bond (纽带) between moms and kids.",
+   "key": "d2e13997",
+   "text": "It holds the warm bond between moms and kids.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/d2e13997.opus",
+   "ps": "ˌɪt hˈOldz ðə wˈɔɹm bˈɑnd bətwˈin mˈɑmz ænd kˈɪdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "That's why kids worldwide usually say \"ma\" as their first word.",
+   "key": "e3d3c23a",
+   "text": "That's why kids worldwide usually say \"ma\" as their first word.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/e3d3c23a.opus",
+   "ps": "ðˈæts wˌI kˈɪdz wˈɜɹᵊldwˌId jˈuʒəwəli sˈA “ mˈɑ ” æz ðɛɹ fˈɜɹst wˈɜɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "E. Some babies begin to walk at about 2 years old.",
+   "key": "08230c84",
+   "text": "E. Some babies begin to walk at about 2 years old.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/08230c84.opus",
+   "ps": "ˈi sˌʌm bˈAbiz bəɡˈɪn tə wˈɔk æt əbˈWt tˈu jˈɪɹz ˈOld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-2",
+   "en": "F. It's useful to learn a new language at a young age.",
+   "key": "f2498943",
+   "text": "F. It's useful to learn a new language at a young age.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/f2498943.opus",
+   "ps": "ˈɛf ˌɪts jˈusfᵊl tə lˈɜɹn ɐ nˈu lˈæŋɡwɪʤ æt ɐ jˈʌŋ ˈAʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Bob: Hi Li Ming! I hear your class won the school football match. Great job!",
+   "key": "ceaaf584",
+   "text": "Bob: Hi Li Ming! I hear your class won the school football match. Great job!",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/ceaaf584.opus",
+   "ps": "bˈɑb : hˈI lˈi mˈiŋ ! ˌI hˈɪɹ jʊɹ klˈæs wˈʌn ðə skˈul fˈʊtbˌɔl mˈæʧ . ɡɹˈAt ʤˈɑb !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Li Ming: Thanks! We practise a lot these days.",
+   "key": "f2ce0b5a",
+   "text": "Li Ming: Thanks! We practise a lot these days.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/f2ce0b5a.opus",
+   "ps": "lˈi mˈiŋ : θˈæŋks ! wˌi pɹˈæktəs ɐ lˈɑt ðiz dˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Bob: How often do you practise football?",
+   "key": "5f7f4681",
+   "text": "Bob: How often do you practise football?",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/5f7f4681.opus",
+   "ps": "bˈɑb : hˌW ˈɔfᵊn dˈu ju pɹˈæktəs fˈʊtbˌɔl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Li Ming: Every day after school. What sport do you often do?",
+   "key": "436e81c6",
+   "text": "Li Ming: Every day after school. What sport do you often do?",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/436e81c6.opus",
+   "ps": "lˈi mˈiŋ : ˈɛvəɹi dˈA ˈæftəɹ skˈul . wˌʌt spˈɔɹt dˈu ju ˈɔfᵊn dˈu ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Bob: I jog every morning. It keeps me healthy.",
+   "key": "98f2ac3c",
+   "text": "Bob: I jog every morning. It keeps me healthy.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/98f2ac3c.opus",
+   "ps": "bˈɑb : ˌI ʤˈɑɡ ˈɛvəɹi mˈɔɹnɪŋ . ˌɪt kˈips mˌi hˈɛlθi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Li Ming: Good for you! Do you like football?",
+   "key": "68b7eaa8",
+   "text": "Li Ming: Good for you! Do you like football?",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/68b7eaa8.opus",
+   "ps": "lˈi mˈiŋ : ɡˈʊd fɔɹ ju ! dˈu ju lˈIk fˈʊtbˌɔl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Bob: Sure! It looks exciting but I never try. Can you teach me?",
+   "key": "5465b834",
+   "text": "Bob: Sure! It looks exciting but I never try. Can you teach me?",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/5465b834.opus",
+   "ps": "bˈɑb : ʃˈʊɹ ! ˌɪt lˈʊks ɪksˈITɪŋ bˌʌt ˌI nˈɛvəɹ tɹˈI . kˌæn ju tˈiʧ mˌi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Li Ming: Of course. By the way, football comes from old Chinese sport cuju. Later common people loved it too.",
+   "key": "39ae1bca",
+   "text": "Li Ming: Of course. By the way, football comes from old Chinese sport cuju. Later common people loved it too.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/39ae1bca.opus",
+   "ps": "lˈi mˈiŋ : ˌʌv kˈɔɹs . bˌI ðə wˈA , fˈʊtbˌɔl kˈʌmz fɹʌm ˈOld ʧˌInˈiz spˈɔɹt tsˌuʤjˈu . lˈATəɹ kˈɑmən pˈipᵊl lˈʌvd ɪt tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Bob: Was cuju popular long ago in China?",
+   "key": "2cbacde9",
+   "text": "Bob: Was cuju popular long ago in China?",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/2cbacde9.opus",
+   "ps": "bˈɑb : wˌʌz tsˌuʤjˈu pˈɑpjələɹ lˈɔŋ əɡˈO ɪn ʧˈInə ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Li Ming: Yes. It was first used for military (军事的) training.",
+   "key": "1b3f6ddc",
+   "text": "Li Ming: Yes. It was first used for military training.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/1b3f6ddc.opus",
+   "ps": "lˈi mˈiŋ : jˈɛs . ˌɪt wʌz fˈɜɹst jˈuzd fɔɹ mˈɪlətˌɛɹi tɹˈAnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Bob: That's amazing. Shall we play together after class?",
+   "key": "fbbaf6b1",
+   "text": "Bob: That's amazing. Shall we play together after class?",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/fbbaf6b1.opus",
+   "ps": "bˈɑb : ðˈæts əmˈAzɪŋ . ʃˌæl wi plˈA təɡˈɛðəɹ ˈæftəɹ klˈæs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-3",
+   "en": "Li Ming: OK. Let's meet on the sports field at 5 p.m.",
+   "key": "6ce56d7d",
+   "text": "Li Ming: OK. Let's meet on the sports field at 5 p.m.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/6ce56d7d.opus",
+   "ps": "lˈi mˈiŋ : ˌOkˈA . lˈɛts mˈit ˌɔn ðə spˈɔɹts fˈild æt fˈIv pˌiˈɛm"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "From a young age, Ethan had a sweet tooth.",
+   "key": "9114354f",
+   "text": "From a young age, Ethan had a sweet tooth.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/9114354f.opus",
+   "ps": "fɹˌʌm ɐ jˈʌŋ ˈAʤ , ˈiθən hæd ɐ swˈit tˈuθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "He liked eating pizza, fries, and burgers and he always drank milk shakes, cola, or other sugary (含糖的) drinks.",
+   "key": "2a4ea312",
+   "text": "He liked eating pizza, fries, and burgers and he always drank milk shakes, cola, or other sugary drinks.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/2a4ea312.opus",
+   "ps": "hˌi lˈIkt ˈiTɪŋ pˈitsə , fɹˈIz , ænd bˈɜɹɡəɹz ænd hi ˈɔlwˌAz dɹˈæŋk mˈɪlk ʃˈAks , kˈOlə , ɔɹ ˈʌðəɹ ʃˈʊɡəɹi dɹˈɪŋks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The sweeter it was, the more he liked it.",
+   "key": "e08abdb0",
+   "text": "The sweeter it was, the more he liked it.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/e08abdb0.opus",
+   "ps": "ðə swˈiTəɹ ɪt wʌz , ðə mˈɔɹ hi lˈIkt ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "One morning, his mum said, \"This has to stop, Ethan.",
+   "key": "b11520d4",
+   "text": "One morning, his mum said, \"This has to stop, Ethan.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/b11520d4.opus",
+   "ps": "wˈʌn mˈɔɹnɪŋ , hɪz mˈʌm sˈɛd , “ ðˌɪs hæz tə stˈɑp , ˈiθən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "You're eating far too much sugar.\"",
+   "key": "63b709e4",
+   "text": "You're eating far too much sugar.\"",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/63b709e4.opus",
+   "ps": "jˌʊɹ ˈiTɪŋ fˈɑɹ tˈu mˈʌʧ ʃˈʊɡəɹ . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"Why?",
+   "key": "155fabb2",
+   "text": "\"Why?",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/155fabb2.opus",
+   "ps": "“ wˌI ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "But I love sugar,\" Ethan answered with a bright smile.",
+   "key": "4c2357c1",
+   "text": "But I love sugar,\" Ethan answered with a bright smile.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/4c2357c1.opus",
+   "ps": "bˌʌt ˌI lˈʌv ʃˈʊɡəɹ , ” ˈiθən ˈænsəɹd wɪð ɐ bɹˈIt smˈIl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"Just look at what you're eating for breakfast,\" said his mum.",
+   "key": "3843096c",
+   "text": "\"Just look at what you're eating for breakfast,\" said his mum.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/3843096c.opus",
+   "ps": "“ ʤˈʌst lˈʊk æt wˌʌt jʊɹ ˈiTɪŋ fɔɹ bɹˈɛkfəst , ” sˈɛd hɪz mˈʌm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Ethan looked at the food in front of him and felt good.",
+   "key": "3118720d",
+   "text": "Ethan looked at the food in front of him and felt good.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/3118720d.opus",
+   "ps": "ˈiθən lˈʊkt æt ðə fˈud ɪn fɹˈʌnt ʌv hˌɪm ænd fˈɛlt ɡˈʊd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"I'm having juice and a donut (甜圈),\" he said.",
+   "key": "70129576",
+   "text": "\"I'm having juice and a donut,\" he said.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/70129576.opus",
+   "ps": "“ ˌIm hˈævɪŋ ʤˈus ænd ɐ dˈOnʌt , ” hi sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Then, he took a bite of his donut.",
+   "key": "b1b1c93a",
+   "text": "Then, he took a bite of his donut.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/b1b1c93a.opus",
+   "ps": "ðˈɛn , hi tˈʊk ɐ bˈIt ʌv hɪz dˈOnʌt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "He chewed (咀嚼), but suddenly stopped as a sharp pain (痛) shot through his teeth.",
+   "key": "d1399ba5",
+   "text": "He chewed, but suddenly stopped as a sharp pain shot through his teeth.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/d1399ba5.opus",
+   "ps": "hˌi ʧˈud , bˌʌt sˈʌdᵊnli stˈɑpt æz ɐ ʃˈɑɹp pˈAn ʃˈɑt θɹu hɪz tˈiθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"Ow!\" he cried, and held the right side of his face.",
+   "key": "bbcec75a",
+   "text": "\"Ow!\" he cried, and held the right side of his face.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/bbcec75a.opus",
+   "ps": "“ ˈW ! ” hi kɹˈId , ænd hˈɛld ðə ɹˈIt sˈId ʌv hɪz fˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"Ethan, you have no choice but to pay a visit to the dentist.\"",
+   "key": "86cc97e1",
+   "text": "\"Ethan, you have no choice but to pay a visit to the dentist.\"",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/86cc97e1.opus",
+   "ps": "“ ˈiθən , ju hæv nˈO ʧˈYs bˌʌt tə pˈA ɐ vˈɪzət tə ðə dˈɛntɪst . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"No, I won't!",
+   "key": "0a7ab8d1",
+   "text": "\"No, I won't!",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/0a7ab8d1.opus",
+   "ps": "“ nˈO , ˌI wˈOnt !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "It's the most terrible thing,\" Ethan said.",
+   "key": "d663d88c",
+   "text": "It's the most terrible thing,\" Ethan said.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/d663d88c.opus",
+   "ps": "ˌɪts ðə mˈOst tˈɛɹəbᵊl θˈɪŋ , ” ˈiθən sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "He took another bite, but his teeth were really painful.",
+   "key": "adadd4ac",
+   "text": "He took another bite, but his teeth were really painful.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/adadd4ac.opus",
+   "ps": "hˌi tˈʊk ənˈʌðəɹ bˈIt , bˌʌt hɪz tˈiθ wɜɹ ɹˈiᵊli pˈAnfᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"Why do all the delicious foods have to be bad for me?\" he asked.",
+   "key": "e6097d36",
+   "text": "\"Why do all the delicious foods have to be bad for me?\" he asked.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/e6097d36.opus",
+   "ps": "“ wˌI dˈu ˈɔl ðə dəlˈɪʃəs fˈudz hæv tə bi bˈæd fɔɹ mˌi ? ” hi ˈæskt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"Your favourite foods are full of sugar and fat.",
+   "key": "741957c6",
+   "text": "\"Your favourite foods are full of sugar and fat.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/741957c6.opus",
+   "ps": "“ jˌʊɹ fˈAvəɹət fˈudz ɑɹ fˈʊl ʌv ʃˈʊɡəɹ ænd fˈæt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "You need good food for healthy teeth, eyes, and even your brain!\" she explained.",
+   "key": "01386efc",
+   "text": "You need good food for healthy teeth, eyes, and even your brain!\" she explained.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/01386efc.opus",
+   "ps": "jˌu nˈid ɡˈʊd fˈud fɔɹ hˈɛlθi tˈiθ , ˈIz , ænd ˈivən jʊɹ bɹˈAn ! ” ʃi ɪksplˈAnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"If you don't choose healthier food, I won't buy any fast food or sweets.\"",
+   "key": "f40f246c",
+   "text": "\"If you don't choose healthier food, I won't buy any fast food or sweets.\"",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/f40f246c.opus",
+   "ps": "“ ˌɪf ju dˈOnt ʧˈuz hˈɛlθiəɹ fˈud , ˌI wOnt bˈI ˈɛni fˈæst fˈud ɔɹ swˈits . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"I don't agree with you!\"",
+   "key": "60683706",
+   "text": "\"I don't agree with you!\"",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/60683706.opus",
+   "ps": "“ ˌI dˈOnt əɡɹˈi wɪð ju ! ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Ethan said.",
+   "key": "a5f0e48a",
+   "text": "Ethan said.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/a5f0e48a.opus",
+   "ps": "ˈiθən sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "His mother became much angrier.",
+   "key": "17e30df6",
+   "text": "His mother became much angrier.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/17e30df6.opus",
+   "ps": "hˌɪz mˈʌðəɹ bəkˈAm mˈʌʧ ˈæŋɡɹiəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"That's right.",
+   "key": "faab46ba",
+   "text": "\"That's right.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/faab46ba.opus",
+   "ps": "“ ðˈæts ɹˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Your dessert will only be yogurt or fresh fruit.\"",
+   "key": "b5f605d6",
+   "text": "Your dessert will only be yogurt or fresh fruit.\"",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/b5f605d6.opus",
+   "ps": "jˌʊɹ dəzˈɜɹt wɪl ˈOnli bi jˈOɡəɹt ɔɹ fɹˈɛʃ fɹˈut . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"No sweets at all?\"",
+   "key": "3f74a03a",
+   "text": "\"No sweets at all?\"",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/3f74a03a.opus",
+   "ps": "“ nˈO swˈits æt ˈɔl ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Ethan asked in surprise.",
+   "key": "422e27f1",
+   "text": "Ethan asked in surprise.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/422e27f1.opus",
+   "ps": "ˈiθən ˈæskt ɪn səɹpɹˈIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"Okay, fine,\" Ethan said.",
+   "key": "a5244e56",
+   "text": "\"Okay, fine,\" Ethan said.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/a5244e56.opus",
+   "ps": "“ ˌOkˈA , fˈIn , ” ˈiθən sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "He didn't mean to, but another sharp pain in his teeth made him give in.",
+   "key": "30044530",
+   "text": "He didn't mean to, but another sharp pain in his teeth made him give in.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/30044530.opus",
+   "ps": "hˌi dˈɪdᵊnt mˈin tu , bˌʌt ənˈʌðəɹ ʃˈɑɹp pˈAn ɪn hɪz tˈiθ mˌAd hˌɪm ɡˈɪv ˈɪn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Maybe he really needed to go to hospital.",
+   "key": "33fccb94",
+   "text": "Maybe he really needed to go to hospital.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/33fccb94.opus",
+   "ps": "mˈAbi hi ɹˈiᵊli nˈidᵻd tə ɡˌO tə hˈɑspˌɪTᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Bethany Hamilton is from Hawaii.",
+   "key": "3897a8ab",
+   "text": "Bethany Hamilton is from Hawaii.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/3897a8ab.opus",
+   "ps": "bˈɛθəni hˈæməltᵊn ɪz fɹʌm həwˈIji ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "As a child, her dream was to become a surfer (冲浪者).",
+   "key": "6375474d",
+   "text": "As a child, her dream was to become a surfer.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/6375474d.opus",
+   "ps": "ˌæz ɐ ʧˈIld , hɜɹ dɹˈim wʌz tə bəkˈʌm ɐ sˈɜɹfəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "When she was just 13 years old, she and her friends often surfed happily in the ocean.",
+   "key": "38e63804",
+   "text": "When she was just 13 years old, she and her friends often surfed happily in the ocean.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/38e63804.opus",
+   "ps": "wˌɛn ʃi wʌz ʤˈʌst θˌɜɹtˈin jˈɪɹz ˈOld , ʃi ænd hɜɹ fɹˈɛndz ˈɔfᵊn sˈɜɹft hˈæpəli ɪn ði ˈOʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "One day, when they were surfing, a shark attacked (袭击) her.",
+   "key": "1b8e0101",
+   "text": "One day, when they were surfing, a shark attacked her.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/1b8e0101.opus",
+   "ps": "wˈʌn dˈA , wˌɛn ðA wɜɹ sˈɜɹfɪŋ , ɐ ʃˈɑɹk ətˈækt hˌɜɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "In the attack, Hamilton lost all of her left arm and nearly died.",
+   "key": "0598dac5",
+   "text": "In the attack, Hamilton lost all of her left arm and nearly died.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/0598dac5.opus",
+   "ps": "ɪn ði ətˈæk , hˈæməltᵊn lˈɔst ˈɔl ʌv hɜɹ lˈɛft ˈɑɹm ænd nˈɪɹli dˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Should she keep going, or give up surfing?",
+   "key": "f03dbcc1",
+   "text": "Should she keep going, or give up surfing?",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/f03dbcc1.opus",
+   "ps": "ʃˌʊd ʃi kˈip ɡˈOɪŋ , ɔɹ ɡˈɪv ˌʌp sˈɜɹfɪŋ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "She knew things could go either way.",
+   "key": "8a0a91b8",
+   "text": "She knew things could go either way.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/8a0a91b8.opus",
+   "ps": "ʃˌi nˈu θˈɪŋz kʊd ɡˌO ˈiðəɹ wˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "However, just 26 days later, she went surfing again.",
+   "key": "954f13d8",
+   "text": "However, just 26 days later, she went surfing again.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/954f13d8.opus",
+   "ps": "hWˈɛvəɹ , ʤˈʌst twˈɛnti sˈɪks dˈAz lˈATəɹ , ʃi wˈɛnt sˈɜɹfɪŋ əɡˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Two years after that, she won a top surfing competition (比赛).",
+   "key": "972e3d57",
+   "text": "Two years after that, she won a top surfing competition.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/972e3d57.opus",
+   "ps": "tˈu jˈɪɹz ˈæftəɹ ðˈæt , ʃi wˈʌn ɐ tˈɑp sˈɜɹfɪŋ kˌɑmpətˈɪʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Both of the things seemed hard even for a person with both arms, but Bethany made it.",
+   "key": "4a2bda40",
+   "text": "Both of the things seemed hard even for a person with both arms, but Bethany made it.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/4a2bda40.opus",
+   "ps": "bˈOθ ʌv ðə θˈɪŋz sˈimd hˈɑɹd ˈivən fɔɹ ɐ pˈɜɹsᵊn wɪð bˈOθ ˈɑɹmz , bˌʌt bˈɛθəni mˌAd ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "She got a special surfboard, exercised her legs and learnt how to surf with only one arm.",
+   "key": "eb1a66cb",
+   "text": "She got a special surfboard, exercised her legs and learnt how to surf with only one arm.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/eb1a66cb.opus",
+   "ps": "ʃˌi ɡɑt ɐ spˈɛʃᵊl sˈɜɹfbˌɔɹd , ˈɛksəɹsˌIzd hɜɹ lˈɛɡz ænd lˈɜɹnt hˌW tə sˈɜɹf wɪð ˈOnli wˈʌn ˈɑɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "Bethany enjoyed every minute on her surfboard.",
+   "key": "657208d9",
+   "text": "Bethany enjoyed every minute on her surfboard.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/657208d9.opus",
+   "ps": "bˈɛθəni ɪnʤˈYd ˈɛvəɹi mˈɪnət ˌɔn hɜɹ sˈɜɹfbˌɔɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "She worked hard to ride the waves (浪潮) of her dream.",
+   "key": "1eaa5ef4",
+   "text": "She worked hard to ride the waves of her dream.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/1eaa5ef4.opus",
+   "ps": "ʃˌi wˈɜɹkt hˈɑɹd tə ɹˈId ðə wˈAvz ʌv hɜɹ dɹˈim ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "She used her experience to teach people to never give up.",
+   "key": "0d168bed",
+   "text": "She used her experience to teach people to never give up.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/0d168bed.opus",
+   "ps": "ʃˌi jˈuzd hɜɹ ɪkspˈɪɹiəns tə tˈiʧ pˈipᵊl tə nˈɛvəɹ ɡˈɪv ˌʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "She wrote a book about the shark attack and her difficulties.",
+   "key": "22a99baa",
+   "text": "She wrote a book about the shark attack and her difficulties.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/22a99baa.opus",
+   "ps": "ʃˌi ɹˈOt ɐ bˈʊk əbˈWt ðə ʃˈɑɹk ətˈæk ænd hɜɹ dˈɪfəkəltiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "She also went on TV shows and talked about her experiences.",
+   "key": "1360e372",
+   "text": "She also went on TV shows and talked about her experiences.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/1360e372.opus",
+   "ps": "ʃˌi ˈɔlsO wˈɛnt ˌɔn tˌivˈi ʃˈOz ænd tˈɔkt əbˈWt hɜɹ ɪkspˈɪɹiənsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "In 2011, there was even a movie about her life.",
+   "key": "d98610c2",
+   "text": "In 2011, there was even a movie about her life.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/d98610c2.opus",
+   "ps": "ɪn twˈɛnti əlˈɛvᵊn , ðɛɹ wʌz ˈivən ɐ mˈuvi əbˈWt hɜɹ lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "She has also won some awards (奖) for her courage.",
+   "key": "2e383f29",
+   "text": "She has also won some awards for her courage.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/2e383f29.opus",
+   "ps": "ʃˌi hæz ˈɔlsO wˈʌn sˌʌm əwˈɔɹdz fɔɹ hɜɹ kˈɜɹɪʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-5",
+   "en": "What a brave girl!",
+   "key": "8b553d0f",
+   "text": "What a brave girl!",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/8b553d0f.opus",
+   "ps": "wˌʌt ɐ bɹˈAv ɡˈɜɹl !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "A Meaningful Children's Day",
+   "key": "21a61fdd",
+   "text": "A Meaningful Children's Day.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/21a61fdd.opus",
+   "ps": "ɐ mˈinɪŋfᵊl ʧˈɪldɹᵊnz dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "This year, we had a day off on Children's Day for the first time.",
+   "key": "eb9d201c",
+   "text": "This year, we had a day off on Children's Day for the first time.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/eb9d201c.opus",
+   "ps": "ðˌɪs jˈɪɹ , wi hæd ɐ dˈA ˈɔf ˌɔn ʧˈɪldɹᵊnz dˈA fɔɹ ðə fˈɜɹst tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "In the morning, I visited the science museum with my parents.",
+   "key": "56f83e4c",
+   "text": "In the morning, I visited the science museum with my parents.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/56f83e4c.opus",
+   "ps": "ɪn ðə mˈɔɹnɪŋ , ˌI vˈɪzɪTᵻd ðə sˈIəns mjuzˈiəm wɪð mI pˈɛɹᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "In the afternoon, I baked a cake for the old man next door.",
+   "key": "a6e36f38",
+   "text": "In the afternoon, I baked a cake for the old man next door.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/a6e36f38.opus",
+   "ps": "ɪn ði ˌæftəɹnˈun , ˌI bˈAkt ɐ kˈAk fɔɹ ði ˈOld mˈæn nˈɛkst dˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "I felt happy and relaxed all day.",
+   "key": "2f39c2de",
+   "text": "I felt happy and relaxed all day.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/2f39c2de.opus",
+   "ps": "ˌI fˈɛlt hˈæpi ænd ɹəlˈækst ˈɔl dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "This holiday is meaningful for middle school students.",
+   "key": "83ebe641",
+   "text": "This holiday is meaningful for middle school students.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/83ebe641.opus",
+   "ps": "ðˌɪs hˈɑlədˌA ɪz mˈinɪŋfᵊl fɔɹ mˈɪdᵊl skˈul stˈudᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "It gives us a chance to take a break from schoolwork.",
+   "key": "0235d5cc",
+   "text": "It gives us a chance to take a break from schoolwork.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/0235d5cc.opus",
+   "ps": "ˌɪt ɡˈɪvz ˌʌs ɐ ʧˈæns tə tˈAk ɐ bɹˈAk fɹʌm skˈulwˌɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "We can also spend more time with our families.",
+   "key": "0f4f30dc",
+   "text": "We can also spend more time with our families.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/0f4f30dc.opus",
+   "ps": "wˌi kæn ˈɔlsO spˈɛnd mˈɔɹ tˈIm wɪð ˌWəɹ fˈæmᵊliz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "Here are my suggestions.",
+   "key": "0f04bb02",
+   "text": "Here are my suggestions.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/0f04bb02.opus",
+   "ps": "hˈɪɹ ɑɹ mI səʤˈɛsʧənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "First, go outside and get close to nature.",
+   "key": "daa14725",
+   "text": "First, go outside and get close to nature.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/daa14725.opus",
+   "ps": "fˈɜɹst , ɡˌO ˌWtsˈId ænd ɡɛt klˈOs tə nˈAʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "Second, do something for others, like visiting old people.",
+   "key": "8f7b3364",
+   "text": "Second, do something for others, like visiting old people.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/8f7b3364.opus",
+   "ps": "sˈɛkənd , dˈu sˈʌmθˌɪŋ fɔɹ ˈʌðəɹz , lˈIk vˈɪzɪTɪŋ ˈOld pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g1",
+   "en": "Then our holiday will be really meaningful!",
+   "key": "7fdfb325",
+   "text": "Then our holiday will be really meaningful!",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/7fdfb325.opus",
+   "ps": "ðˈɛn ˌWəɹ hˈɑlədˌA wɪl bi ɹˈiᵊli mˈinɪŋfᵊl !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The dentist pulled out my bad tooth yesterday.",
+   "key": "767fd5f4",
+   "text": "The dentist pulled out my bad tooth yesterday.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/767fd5f4.opus",
+   "ps": "ðə dˈɛntɪst pˈʊld ˈWt mI bˈæd tˈuθ jˈɛstəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "He shook his head and said no to the cake.",
+   "key": "f43ad04d",
+   "text": "He shook his head and said no to the cake.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/f43ad04d.opus",
+   "ps": "hˌi ʃˈʊk hɪz hˈɛd ænd sˈɛd nˈO tə ðə kˈAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My grandpa often has a pain in his back.",
+   "key": "cbd83e59",
+   "text": "My grandpa often has a pain in his back.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/cbd83e59.opus",
+   "ps": "mˌI ɡɹˈændpˌɑ ˈɔfᵊn hæz ɐ pˈAn ɪn hɪz bˈæk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "He hurt his left foot in the football match.",
+   "key": "4edf79da",
+   "text": "He hurt his left foot in the football match.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/4edf79da.opus",
+   "ps": "hˌi hˈɜɹt hɪz lˈɛft fˈʊt ɪn ðə fˈʊtbˌɔl mˈæʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I don't like this drink. Can I try another one?",
+   "key": "71521a8b",
+   "text": "I don't like this drink. Can I try another one?",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/71521a8b.opus",
+   "ps": "ˌI dˈOnt lˈIk ðɪs dɹˈɪŋk . kˌæn ˌI tɹˈI ənˈʌðəɹ wˈʌn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Some children like milk, and others like orange juice.",
+   "key": "677a2b09",
+   "text": "Some children like milk, and others like orange juice.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/677a2b09.opus",
+   "ps": "sˌʌm ʧˈɪldɹᵊn lˈIk mˈɪlk , ænd ˈʌðəɹz lˈIk ˈɔɹᵊnʤ ʤˈus ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "He eats rice, eggs and other healthy foods every day.",
+   "key": "2ec38428",
+   "text": "He eats rice, eggs and other healthy foods every day.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/2ec38428.opus",
+   "ps": "hˌi ˈits ɹˈIs , ˈɛɡz ænd ˈʌðəɹ hˈɛlθi fˈudz ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "One of my hands hurts, but the other hand is fine.",
+   "key": "b2558321",
+   "text": "One of my hands hurts, but the other hand is fine.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/b2558321.opus",
+   "ps": "wˈʌn ʌv mI hˈændz hˈɜɹts , bˌʌt ði ˈʌðəɹ hˈænd ɪz fˈIn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Please keep the milk cold in summer.",
+   "key": "f6f33546",
+   "text": "Please keep the milk cold in summer.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/f6f33546.opus",
+   "ps": "plˈiz kˈip ðə mˈɪlk kˈOld ɪn sˈʌməɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "You should stop eating so many sweets at night.",
+   "key": "c2dada16",
+   "text": "You should stop eating so many sweets at night.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/c2dada16.opus",
+   "ps": "jˌu ʃˌʊd stˈɑp ˈiTɪŋ sˌO mˈɛni swˈits æt nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Remember to brush your teeth before you go to bed.",
+   "key": "8559c166",
+   "text": "Remember to brush your teeth before you go to bed.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/8559c166.opus",
+   "ps": "ɹəmˈɛmbəɹ tə bɹˈʌʃ jʊɹ tˈiθ bəfˈɔɹ ju ɡˌO tə bˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Don't forget to drink some water after the match.",
+   "key": "c6148092",
+   "text": "Don't forget to drink some water after the match.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/c6148092.opus",
+   "ps": "dˈOnt fəɹɡˈɛt tə dɹˈɪŋk sˌʌm wˈɔTəɹ ˈæftəɹ ðə mˈæʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Would you like some juice or a glass of water?",
+   "key": "6656efa9",
+   "text": "Would you like some juice or a glass of water?",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/6656efa9.opus",
+   "ps": "wˌʊd ju lˈIk sˌʌm ʤˈus ɔɹ ɐ ɡlˈæs ʌv wˈɔTəɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My tooth hurt, so I went to see the dentist.",
+   "key": "f4968e5f",
+   "text": "My tooth hurt, so I went to see the dentist.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/f4968e5f.opus",
+   "ps": "mˌI tˈuθ hˈɜɹt , sˌO ˌI wˈɛnt tə sˈi ðə dˈɛntɪst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "We had noodles and some fresh fruit for lunch.",
+   "key": "bd9acee4",
+   "text": "We had noodles and some fresh fruit for lunch.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/bd9acee4.opus",
+   "ps": "wˌi hæd nˈudᵊlz ænd sˌʌm fɹˈɛʃ fɹˈut fɔɹ lˈʌnʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The cake looks nice, but it has too much sugar.",
+   "key": "8e151130",
+   "text": "The cake looks nice, but it has too much sugar.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/8e151130.opus",
+   "ps": "ðə kˈAk lˈʊks nˈIs , bˌʌt ɪt hæz tˈu mˈʌʧ ʃˈʊɡəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I felt tired after playing football for two hours.",
+   "key": "4acd6510",
+   "text": "I felt tired after playing football for two hours.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/4acd6510.opus",
+   "ps": "ˌI fˈɛlt tˈIəɹd ˈæftəɹ plˈAɪŋ fˈʊtbˌɔl fɔɹ tˈu ˈWəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The leaves turned yellow when autumn came.",
+   "key": "0d9aaf28",
+   "text": "The leaves turned yellow when autumn came.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/0d9aaf28.opus",
+   "ps": "ðə lˈivz tˈɜɹnd jˈɛlO wˌɛn ˈɔTəm kˈAm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Her idea sounded great to all of us.",
+   "key": "e433a2fd",
+   "text": "Her idea sounded great to all of us.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/e433a2fd.opus",
+   "ps": "hˌɜɹ Idˈiə sˈWndᵻd ɡɹˈAt tʊ ˈɔl ʌv ˌʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "She kept quiet during the whole meal.",
+   "key": "200f124b",
+   "text": "She kept quiet during the whole meal.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/200f124b.opus",
+   "ps": "ʃˌi kˈɛpt kwˈIət dˈʊɹɪŋ ðə hˈOl mˈil ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "After three hours, we finally finished all the work.",
+   "key": "f2f28614",
+   "text": "After three hours, we finally finished all the work.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/f2f28614.opus",
+   "ps": "ˈæftəɹ θɹˈi ˈWəɹz , wi fˈInᵊli fˈɪnəʃt ˈɔl ðə wˈɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The lights suddenly went out during dinner.",
+   "key": "9dbf5e1a",
+   "text": "The lights suddenly went out during dinner.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/9dbf5e1a.opus",
+   "ps": "ðə lˈIts sˈʌdᵊnli wˈɛnt ˈWt dˈʊɹɪŋ dˈɪnəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Luckily, the dentist was free that afternoon.",
+   "key": "f52a8724",
+   "text": "Luckily, the dentist was free that afternoon.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/f52a8724.opus",
+   "ps": "lˈʌkəli , ðə dˈɛntɪst wʌz fɹˈi ðˈæt ˌæftəɹnˈun ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Hopefully, my tooth will be better tomorrow morning.",
+   "key": "8e1b4535",
+   "text": "Hopefully, my tooth will be better tomorrow morning.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/8e1b4535.opus",
+   "ps": "hˈOpfᵊli , mI tˈuθ wɪl bi bˈɛTəɹ təmˈɑɹO mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The dentist asked me three questions about my teeth.",
+   "key": "3a1de1a5",
+   "text": "The dentist asked me three questions about my teeth.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/3a1de1a5.opus",
+   "ps": "ðə dˈɛntɪst ˈæskt mˌi θɹˈi kwˈɛsʧᵊnz əbˈWt mI tˈiθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Mum smiled at me when I finished the vegetables.",
+   "key": "9cc312e5",
+   "text": "Mum smiled at me when I finished the vegetables.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/9cc312e5.opus",
+   "ps": "mˈʌm smˈIld æt mˌi wˌɛn ˌI fˈɪnəʃt ðə vˈɛʤtəbəlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "\"Help!\" the boy cried from the top of the tree.",
+   "key": "d0db8909",
+   "text": "\"Help!\" the boy cried from the top of the tree.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/d0db8909.opus",
+   "ps": "“ hˈɛlp ! ” ðə bˈY kɹˈId fɹʌm ðə tˈɑp ʌv ðə tɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "He lied to his mother about the chocolate.",
+   "key": "42434b86",
+   "text": "He lied to his mother about the chocolate.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/42434b86.opus",
+   "ps": "hˌi lˈId tə hɪz mˈʌðəɹ əbˈWt ðə ʧˈɑkᵊlət ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I made a wish before I ate the birthday cake.",
+   "key": "aaeb8237",
+   "text": "I made a wish before I ate the birthday cake.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/aaeb8237.opus",
+   "ps": "ˌI mˌAd ɐ wˈɪʃ bəfˈɔɹ ˌI ˈAt ðə bˈɜɹθdˌA kˈAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Cooking is a useful skill for every student.",
+   "key": "d5132e1c",
+   "text": "Cooking is a useful skill for every student.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/d5132e1c.opus",
+   "ps": "kˈʊkɪŋ ɪz ɐ jˈusfᵊl skˈɪl fɔɹ ˈɛvəɹi stˈudᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The doctor gave me some good advice about food.",
+   "key": "28350482",
+   "text": "The doctor gave me some good advice about food.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/28350482.opus",
+   "ps": "ðə dˈɑktəɹ ɡˈAv mˌi sˌʌm ɡˈʊd ədvˈIs əbˈWt fˈud ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Water is a better choice than cola for children.",
+   "key": "5f916492",
+   "text": "Water is a better choice than cola for children.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/5f916492.opus",
+   "ps": "wˈɔTəɹ ɪz ɐ bˈɛTəɹ ʧˈYs ðən kˈOlə fɔɹ ʧˈɪldɹᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "He took some medicine after dinner and went to bed.",
+   "key": "9023ef9a",
+   "text": "He took some medicine after dinner and went to bed.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/9023ef9a.opus",
+   "ps": "hˌi tˈʊk sˌʌm mˈɛdəsᵊn ˈæftəɹ dˈɪnəɹ ænd wˈɛnt tə bˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "He turned his head and looked at the clock.",
+   "key": "0bc32675",
+   "text": "He turned his head and looked at the clock.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/0bc32675.opus",
+   "ps": "hˌi tˈɜɹnd hɪz hˈɛd ænd lˈʊkt æt ðə klˈɑk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My father carried a heavy box into the kitchen.",
+   "key": "30225699",
+   "text": "My father carried a heavy box into the kitchen.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/30225699.opus",
+   "ps": "mˌI fˈɑðəɹ kˈɛɹid ɐ hˈɛvi bˈɑks ˈɪntu ðə kˈɪʧᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Grandma brought us a basket of fresh strawberries.",
+   "key": "6578aa73",
+   "text": "Grandma brought us a basket of fresh strawberries.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/6578aa73.opus",
+   "ps": "ɡɹˈændmˌɑ bɹˈɔt ˌʌs ɐ bˈæskət ʌv fɹˈɛʃ stɹˈɔbˌɛɹiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I often meet my friends at the school gate.",
+   "key": "ea025167",
+   "text": "I often meet my friends at the school gate.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/ea025167.opus",
+   "ps": "ˌI ˈɔfᵊn mˈit mI fɹˈɛndz æt ðə skˈul ɡˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I had lunch with my cousin last Sunday.",
+   "key": "845f454a",
+   "text": "I had lunch with my cousin last Sunday.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/845f454a.opus",
+   "ps": "ˌI hæd lˈʌnʧ wɪð mI kˈʌzᵊn lˈæst sˈʌndˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Fresh vegetables are good for your eyes and skin.",
+   "key": "eb9af41c",
+   "text": "Fresh vegetables are good for your eyes and skin.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/eb9af41c.opus",
+   "ps": "fɹˈɛʃ vˈɛʤtəbəlz ɑɹ ɡˈʊd fɔɹ jʊɹ ˈIz ænd skˈɪn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The colour of this drink is very bright.",
+   "key": "9897440f",
+   "text": "The colour of this drink is very bright.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/9897440f.opus",
+   "ps": "ðə kˈʌləɹ ʌv ðɪs dɹˈɪŋk ɪz vˈɛɹi bɹˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "If it rains tomorrow, we will eat at home.",
+   "key": "3448cc03",
+   "text": "If it rains tomorrow, we will eat at home.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/3448cc03.opus",
+   "ps": "ˌɪf ɪt ɹˈAnz təmˈɑɹO , wi wɪl ˈit æt hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "When I was five, I was afraid of dentists.",
+   "key": "e4446e8b",
+   "text": "When I was five, I was afraid of dentists.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/e4446e8b.opus",
+   "ps": "wˌɛn ˌI wʌz fˈIv , ˌI wʌz əfɹˈAd ʌv dˈɛntɪsts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Although he was full, he still ate some cake.",
+   "key": "6a2f9e9d",
+   "text": "Although he was full, he still ate some cake.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/6a2f9e9d.opus",
+   "ps": "ɔlðˈO hi wʌz fˈʊl , hi stˈɪl ˈAt sˌʌm kˈAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Wash your hands before you have dinner.",
+   "key": "041124d3",
+   "text": "Wash your hands before you have dinner.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/041124d3.opus",
+   "ps": "wˈɔʃ jʊɹ hˈændz bəfˈɔɹ ju hæv dˈɪnəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I often think about my health before I eat.",
+   "key": "23e92b55",
+   "text": "I often think about my health before I eat.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/23e92b55.opus",
+   "ps": "ˌI ˈɔfᵊn θˈɪŋk əbˈWt mI hˈɛlθ bəfˈɔɹ ˌI ˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I agree with my teacher about healthy eating.",
+   "key": "b66b7a8c",
+   "text": "I agree with my teacher about healthy eating.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/b66b7a8c.opus",
+   "ps": "ˌI əɡɹˈi wɪð mI tˈiʧəɹ əbˈWt hˈɛlθi ˈiTɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I look after my little sister when Mum is out.",
+   "key": "dab65f28",
+   "text": "I look after my little sister when Mum is out.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/dab65f28.opus",
+   "ps": "ˌI lˈʊk ˈæftəɹ mI lˈɪTᵊl sˈɪstəɹ wˌɛn mˈʌm ɪz ˈWt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "These sweet apples come from my uncle's farm.",
+   "key": "609e6f72",
+   "text": "These sweet apples come from my uncle's farm.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/609e6f72.opus",
+   "ps": "ðˌiz swˈit ˈæpᵊlz kˈʌm fɹʌm mI ˈʌŋkəlz fˈɑɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Dad got angrier when I told him another lie.",
+   "key": "1bfd2099",
+   "text": "Dad got angrier when I told him another lie.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/1bfd2099.opus",
+   "ps": "dˈæd ɡɑt ˈæŋɡɹiəɹ wˌɛn ˌI tˈOld hˌɪm ənˈʌðəɹ lˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "The library is quieter than our classroom.",
+   "key": "c94722c6",
+   "text": "The library is quieter than our classroom.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/c94722c6.opus",
+   "ps": "ðə lˈIbɹˌɛɹi ɪz kwˈIəTəɹ ðən ˌWəɹ klˈæsɹˌum ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "This story is funnier than the one we read yesterday.",
+   "key": "8e925725",
+   "text": "This story is funnier than the one we read yesterday.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/8e925725.opus",
+   "ps": "ðˌɪs stˈɔɹi ɪz fˈʌniəɹ ðən ðə wˈʌn wi ɹˈɛd jˈɛstəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My sister is shyer than her classmates.",
+   "key": "1b4dac8e",
+   "text": "My sister is shyer than her classmates.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/1b4dac8e.opus",
+   "ps": "mˌI sˈɪstəɹ ɪz ʃˈIəɹ ðən hɜɹ klˈæsmˌAts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Apples and bananas are my favourite fruits.",
+   "key": "86f8d491",
+   "text": "Apples and bananas are my favourite fruits.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/86f8d491.opus",
+   "ps": "ˈæpᵊlz ænd bənˈænəz ɑɹ mI fˈAvəɹət fɹˈuts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "My aunt made some cookies for our party.",
+   "key": "97228d72",
+   "text": "My aunt made some cookies for our party.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/97228d72.opus",
+   "ps": "mˌI ˈænt mˌAd sˌʌm kˈʊkiz fɔɹ ˌWəɹ pˈɑɹTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I put some snacks in my bag for the trip.",
+   "key": "4cb3fab8",
+   "text": "I put some snacks in my bag for the trip.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/4cb3fab8.opus",
+   "ps": "ˌI pˌʊt sˌʌm snˈæks ɪn mI bˈæɡ fɔɹ ðə tɹˈɪp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Too many sweets can hurt your teeth.",
+   "key": "3c11c541",
+   "text": "Too many sweets can hurt your teeth.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/3c11c541.opus",
+   "ps": "tˈu mˈɛni swˈits kæn hˈɜɹt jʊɹ tˈiθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "Don't pretend to be ill before the test.",
+   "key": "cd982792",
+   "text": "Don't pretend to be ill before the test.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/cd982792.opus",
+   "ps": "dˈOnt pɹitˈɛnd tə bi ˈɪl bəfˈɔɹ ðə tˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "What will happen if you never brush your teeth?",
+   "key": "12fd0175",
+   "text": "What will happen if you never brush your teeth?",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/12fd0175.opus",
+   "ps": "wˌʌt wɪl hˈæpən ɪf ju nˈɛvəɹ bɹˈʌʃ jʊɹ tˈiθ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "You need to drink more water every day.",
+   "key": "7a46e128",
+   "text": "You need to drink more water every day.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/7a46e128.opus",
+   "ps": "jˌu nˈid tə dɹˈɪŋk mˈɔɹ wˈɔTəɹ ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-4",
+   "en": "I didn't mean to eat all the chocolate.",
+   "key": "8e544f2e",
+   "text": "I didn't mean to eat all the chocolate.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/8e544f2e.opus",
+   "ps": "ˌI dˈɪdᵊnt mˈin tʊ ˈit ˈɔl ðə ʧˈɑkᵊlət ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "Why don't you like wolves?",
+   "key": "20c09ada",
+   "text": "Why don't you like wolves?",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/20c09ada.opus",
+   "ps": "wˌI dˈOnt ju lˈIk wˈʊlvz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "Why are you afraid of wolves?",
+   "key": "facccd59",
+   "text": "Why are you afraid of wolves?",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/facccd59.opus",
+   "ps": "wˌI ɑɹ ju əfɹˈAd ʌv wˈʊlvz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "Why do you dislike wolves?",
+   "key": "573e45f7",
+   "text": "Why do you dislike wolves?",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/573e45f7.opus",
+   "ps": "wˌI dˈu ju dɪslˈIk wˈʊlvz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "No Parking",
+   "key": "3e56544a",
+   "text": "No Parking.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/3e56544a.opus",
+   "ps": "nˈO pˈɑɹkɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "Don't park here",
+   "key": "4815d25f",
+   "text": "Don't park here.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/4815d25f.opus",
+   "ps": "dˈOnt pˈɑɹk hˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "You can't park here",
+   "key": "632e34e7",
+   "text": "You can't park here.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/632e34e7.opus",
+   "ps": "jˌu kˈænt pˈɑɹk hˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "Parking is not allowed",
+   "key": "5fea8d30",
+   "text": "Parking is not allowed.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/5fea8d30.opus",
+   "ps": "pˈɑɹkɪŋ ɪz nˌɑt əlˈWd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "What's the weather like in Weihai?",
+   "key": "3174e0f8",
+   "text": "What's the weather like in Weihai?",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/3174e0f8.opus",
+   "ps": "wˌʌts ðə wˈɛðəɹ lˈIk ɪn wˌAhˈI ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "How is the weather in Weihai?",
+   "key": "2317b987",
+   "text": "How is the weather in Weihai?",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/2317b987.opus",
+   "ps": "hˌW ɪz ðə wˈɛðəɹ ɪn wˌAhˈI ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "What's the weather like in Weihai today?",
+   "key": "98e2a383",
+   "text": "What's the weather like in Weihai today?",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/98e2a383.opus",
+   "ps": "wˌʌts ðə wˈɛðəɹ lˈIk ɪn wˌAhˈI tədˈA ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "She is washing dishes now.",
+   "key": "7e0f00bc",
+   "text": "She is washing dishes now.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/7e0f00bc.opus",
+   "ps": "ʃˌi ɪz wˈɔʃɪŋ dˈɪʃᵻz nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "She is washing the dishes.",
+   "key": "4f2dea57",
+   "text": "She is washing the dishes.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/4f2dea57.opus",
+   "ps": "ʃˌi ɪz wˈɔʃɪŋ ðə dˈɪʃᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "She is doing the dishes now.",
+   "key": "b897f7b1",
+   "text": "She is doing the dishes now.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/b897f7b1.opus",
+   "ps": "ʃˌi ɪz dˈuɪŋ ðə dˈɪʃᵻz nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "I went to the Science Museum yesterday.",
+   "key": "08ed2768",
+   "text": "I went to the Science Museum yesterday.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/08ed2768.opus",
+   "ps": "ˌI wˈɛnt tə ðə sˈIəns mjuzˈiəm jˈɛstəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "I visited the Science Museum yesterday.",
+   "key": "0115d279",
+   "text": "I visited the Science Museum yesterday.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/0115d279.opus",
+   "ps": "ˌI vˈɪzɪTᵻd ðə sˈIəns mjuzˈiəm jˈɛstəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-6-g0",
+   "en": "Yesterday I went to the Science Museum.",
+   "key": "a18d7a4c",
+   "text": "Yesterday I went to the Science Museum.",
+   "file": "audio/s/jn-7-eng-b-tianqiao-fin-2026/a18d7a4c.opus",
+   "ps": "jˈɛstəɹdˌA ˌI wˈɛnt tə ðə sˈIəns mjuzˈiəm ."
+  }
+ ]
+}

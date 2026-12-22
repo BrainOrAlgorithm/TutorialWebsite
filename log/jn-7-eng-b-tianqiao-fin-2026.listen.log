@@ -1,0 +1,11 @@
+jn-7-eng-b-tianqiao-fin-2026: 266 clips, 259 pass at once
+  seed 1: 7 tried, 0 now pass
+  seed 2: 7 tried, 1 now pass
+  seed 3: 6 tried, 0 now pass
+LISTEN jn-7-eng-b-tianqiao-fin-2026: clips 266 first 259 other seed 1 left 6
+LEFT s b68bf591 | Welcome to Jinan Zoo! | Welcome to Genanzu. / Welcome to Jinanzu. | 0.133 []
+LEFT s f0fa2bfe | Location: number 87 Jiluo Road, Tianqiao, Jinan. | Location number 87 Jilwa Road, Tianqiao, Jinan. / Location, No. 87 Gilhwa Road, Tianqiao, Jinan | 0.095 []
+LEFT s 891c7026 | Telephone: zero five three one, eight five nine five eight one three three. | telephone 0531-85958133 / Telephone 0531-8595-8133. | 0.286 []
+LEFT s 39ae1bca | Li Ming: Of course. By the way, football comes from old Chinese sport cuju. Later common people loved it too. | Li Ming, of course. By the way, football comes from old Chinese sports sujiu. Later common people loved it too. / Li Ming, of course. By the way, football comes from old Chinese sport suju. Later common people loved it too. | 0.014 []
+LEFT s 2cbacde9 | Bob: Was cuju popular long ago in China? | Bob was soo-ju popular long ago in China. / Bob was Suju popular long ago in China. | 0.033 []
+LEFT s 3843096c | "Just look at what you're eating for breakfast," said his mum. | Just look at what you're eating for breakfast," said his mom. / Just look at what you're eating for breakfast," said his mom. | 0.026 []
