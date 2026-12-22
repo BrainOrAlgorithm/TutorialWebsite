@@ -1,30 +1,120 @@
 [
  {
   "kind": "w",
-  "key": "mr",
+  "key": "america~e57e05eb",
+  "text": "America.",
+  "asr": "Next word, America.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
+  "key": "years-old~1ebba136",
+  "text": "something years old.",
+  "asr": "Next word, something years old.",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 6216
+ },
+ {
+  "kind": "w",
+  "key": "mr~8c8390d0",
   "text": "Mr.",
   "asr": "Next word, mister.",
   "wer": 0.0,
   "dur": 0.66,
-  "bytes": 3384
+  "bytes": 3360
  },
  {
   "kind": "w",
-  "key": "hip-hop",
+  "key": "england~a2a8f2aa",
+  "text": "England.",
+  "asr": "Next word, England.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3432
+ },
+ {
+  "kind": "w",
+  "key": "hip-hop~e75f17ac",
   "text": "hip-hop.",
   "asr": "Next word, hip-hop.",
   "wer": 0.0,
   "dur": 0.76,
-  "bytes": 3480
+  "bytes": 3504
  },
  {
   "kind": "w",
-  "key": "hong-kong",
+  "key": "make-sth-adj~08bee5a6",
+  "text": "make something.",
+  "asr": "Next word, make something.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4200
+ },
+ {
+  "kind": "w",
+  "key": "hong-kong~3dac1134",
   "text": "Hong Kong.",
   "asr": "Next word, Hong Kong.",
   "wer": 0.0,
   "dur": 0.82,
-  "bytes": 3936
+  "bytes": 3960
+ },
+ {
+  "kind": "w",
+  "key": "like-best~6135f54e",
+  "text": "like something best.",
+  "asr": "Next word, like something best.",
+  "wer": 0.0,
+  "dur": 1.06,
+  "bytes": 5880
+ },
+ {
+  "kind": "w",
+  "key": "8-year-old~6a1ab8e7",
+  "text": "8-year-old.",
+  "asr": "Next word, eight-year-old.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 4416
+ },
+ {
+  "kind": "w",
+  "key": "japan~a28f44fb",
+  "text": "Japan.",
+  "asr": "Next word, Japan.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3432
+ },
+ {
+  "kind": "w",
+  "key": "asia~89dc6f17",
+  "text": "Asia.",
+  "asr": "Next word, Asia.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3240
+ },
+ {
+  "kind": "w",
+  "key": "canada~5cf10bfb",
+  "text": "Canada.",
+  "asr": "Next word, Canada.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3528
+ },
+ {
+  "kind": "w",
+  "key": "grade",
+  "text": "grade.",
+  "asr": "Next word, grade.",
+  "wer": 0.0,
+  "dur": 0.6,
+  "bytes": 2904
  },
  {
   "kind": "w",
@@ -46,6 +136,33 @@
  },
  {
   "kind": "w",
+  "key": "tidy",
+  "text": "tidy.",
+  "asr": "Next word, tidy.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 3240
+ },
+ {
+  "kind": "w",
+  "key": "office",
+  "text": "office.",
+  "asr": "Next word, office.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3480
+ },
+ {
+  "kind": "w",
+  "key": "library",
+  "text": "library.",
+  "asr": "Next word, library.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
   "key": "on-the-right-of",
   "text": "on the right of.",
   "asr": "Next word, on the right of...",
@@ -55,7 +172,7 @@
  },
  {
   "kind": "w",
-  "key": "what-a-adj-n",
+  "key": "what-a-adj-n~c36aa2ec",
   "text": "What a, adjective, noun!",
   "asr": "Next word, what an adjective noun.",
   "wer": 0.25,
@@ -64,30 +181,93 @@
  },
  {
   "kind": "w",
-  "key": "what-is-are-like",
-  "text": "What is something like?",
-  "asr": "Next word, what is something like?",
+  "key": "what-is-are-like~16bb2d92",
+  "text": "What is or are something like?",
+  "asr": "Next word, what is or something like?",
+  "wer": 0.167,
+  "dur": 1.55,
+  "bytes": 8160
+ },
+ {
+  "kind": "w",
+  "key": "common",
+  "text": "common.",
+  "asr": "Next word, common.",
   "wer": 0.0,
-  "dur": 1.12,
-  "bytes": 5784
+  "dur": 0.66,
+  "bytes": 3144
+ },
+ {
+  "kind": "w",
+  "key": "idea",
+  "text": "idea.",
+  "asr": "Next word, idea.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3216
  },
  {
   "kind": "w",
   "key": "with",
   "text": "with.",
-  "asr": "Next word, with noun prepositional phrase.",
-  "wer": 3.0,
-  "dur": 1.96,
-  "bytes": 9792
+  "asr": "Next word, with",
+  "wer": 0.0,
+  "dur": 0.48,
+  "bytes": 2328
  },
  {
   "kind": "w",
-  "key": "make-interesting",
+  "key": "sound",
+  "text": "sound.",
+  "asr": "Next word, sound.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "different",
+  "text": "different.",
+  "asr": "Next word, different.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
+  "key": "make-interesting~2d4e0f93",
   "text": "make something interesting.",
   "asr": "Next word, make something interesting.",
   "wer": 0.0,
-  "dur": 1.35,
-  "bytes": 7776
+  "dur": 1.34,
+  "bytes": 7560
+ },
+ {
+  "kind": "w",
+  "key": "cool",
+  "text": "cool.",
+  "asr": "Next word. Cool.",
+  "wer": 0.0,
+  "dur": 0.59,
+  "bytes": 2688
+ },
+ {
+  "kind": "w",
+  "key": "relax",
+  "text": "relax.",
+  "asr": "Next word, relax.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3864
+ },
+ {
+  "kind": "w",
+  "key": "keep-sb-adj~410e293d",
+  "text": "keep somebody.",
+  "asr": "Next word, keep somebody.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4656
  },
  {
   "kind": "w",
@@ -100,12 +280,12 @@
  },
  {
   "kind": "w",
-  "key": "why-not-do-sth",
+  "key": "why-not-do-sth~2d7b5f0f",
   "text": "Why not do something?",
   "asr": "Next word. Why not do something?",
   "wer": 0.0,
-  "dur": 1.18,
-  "bytes": 5808
+  "dur": 1.17,
+  "bytes": 5832
  },
  {
   "kind": "w",
@@ -115,6 +295,33 @@
   "wer": 0.0,
   "dur": 0.86,
   "bytes": 4440
+ },
+ {
+  "kind": "w",
+  "key": "need-to-do-sth~49d1a87c",
+  "text": "need to do something.",
+  "asr": "Next word. Need to do something.",
+  "wer": 0.0,
+  "dur": 1.18,
+  "bytes": 6120
+ },
+ {
+  "kind": "w",
+  "key": "keep-healthy",
+  "text": "keep healthy.",
+  "asr": "Next word, keep healthy.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4320
+ },
+ {
+  "kind": "w",
+  "key": "why-not-do~c98e1884",
+  "text": "Why not do something?",
+  "asr": "Next word. Why not do something?",
+  "wer": 0.0,
+  "dur": 1.17,
+  "bytes": 5880
  },
  {
   "kind": "w",
@@ -140,8 +347,53 @@
   "text": "after school.",
   "asr": "Next word, after school.",
   "wer": 0.0,
-  "dur": 0.86,
-  "bytes": 4488
+  "dur": 0.89,
+  "bytes": 4704
+ },
+ {
+  "kind": "w",
+  "key": "help-sb-to-do-sth~774537f7",
+  "text": "help somebody to do something.",
+  "asr": "Next word, help somebody to do something.",
+  "wer": 0.0,
+  "dur": 1.54,
+  "bytes": 8328
+ },
+ {
+  "kind": "w",
+  "key": "long-time-no-see~e53f3d82",
+  "text": "Long time no see.",
+  "asr": "Next word, long time no see.",
+  "wer": 0.0,
+  "dur": 1.16,
+  "bytes": 5808
+ },
+ {
+  "kind": "w",
+  "key": "take-sb-to~49802182",
+  "text": "take somebody to.",
+  "asr": "Next word, take somebody too.",
+  "wer": 0.333,
+  "dur": 1.0,
+  "bytes": 5184
+ },
+ {
+  "kind": "w",
+  "key": "lucky-you~fc7d1353",
+  "text": "Lucky you!",
+  "asr": "Next word. Lucky you.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3600
+ },
+ {
+  "kind": "w",
+  "key": "of-course",
+  "text": "of course.",
+  "asr": "Next word, of course.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 4032
  },
  {
   "kind": "w",
@@ -151,6 +403,24 @@
   "wer": 0.0,
   "dur": 0.98,
   "bytes": 4584
+ },
+ {
+  "kind": "w",
+  "key": "certainly",
+  "text": "certainly.",
+  "asr": "Next word. Certainly.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 4224
+ },
+ {
+  "kind": "w",
+  "key": "the-uk~23081ea8",
+  "text": "the UK.",
+  "asr": "Next word, the UK.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 3984
  },
  {
   "kind": "w",
@@ -172,6 +442,42 @@
  },
  {
   "kind": "w",
+  "key": "show-sb-around~ae0c69be",
+  "text": "show somebody around.",
+  "asr": "Next word, show somebody around.",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 6672
+ },
+ {
+  "kind": "w",
+  "key": "museum",
+  "text": "museum.",
+  "asr": "Next word, museum.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3816
+ },
+ {
+  "kind": "w",
+  "key": "each-of~e31fe20b",
+  "text": "each of.",
+  "asr": "Next word, each of.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "brush-one-s-teeth~3abe44a7",
+  "text": "brush one's teeth.",
+  "asr": "Next word, brush one's teeth.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 5136
+ },
+ {
+  "kind": "w",
   "key": "desk-drawer",
   "text": "desk drawer.",
   "asr": "Next word, desk drawer.",
@@ -181,12 +487,57 @@
  },
  {
   "kind": "w",
-  "key": "what-is-like",
+  "key": "between-and~29eb5772",
+  "text": "between something and something.",
+  "asr": "Next word, between something and something.",
+  "wer": 0.0,
+  "dur": 1.44,
+  "bytes": 7944
+ },
+ {
+  "kind": "w",
+  "key": "what-is-like~dc92530d",
   "text": "What is something like?",
   "asr": "Next word, what is something like?",
   "wer": 0.0,
-  "dur": 1.13,
-  "bytes": 5808
+  "dur": 1.12,
+  "bytes": 5880
+ },
+ {
+  "kind": "w",
+  "key": "be-glad-to-do-sth~69347b6d",
+  "text": "be glad to do something.",
+  "asr": "Next word, be glad to do something.",
+  "wer": 0.0,
+  "dur": 1.31,
+  "bytes": 6960
+ },
+ {
+  "kind": "w",
+  "key": "13-year-old~4a4cd6a1",
+  "text": "13-year-old.",
+  "asr": "Next word, 13-year-old.",
+  "wer": 0.0,
+  "dur": 1.15,
+  "bytes": 5688
+ },
+ {
+  "kind": "w",
+  "key": "look-forward-to-doing-sth~08b08974",
+  "text": "look forward to doing something.",
+  "asr": "Next word, look forward to doing something.",
+  "wer": 0.0,
+  "dur": 1.6,
+  "bytes": 8208
+ },
+ {
+  "kind": "w",
+  "key": "arrive",
+  "text": "arrive.",
+  "asr": "Next word, arrive.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3504
  },
  {
   "kind": "w",
@@ -208,12 +559,66 @@
  },
  {
   "kind": "w",
-  "key": "year-old",
+  "key": "13-year-old-13~dd8a80ef",
+  "text": "13-year-old 13.",
+  "asr": "Next word, 13-year-old 13.",
+  "wer": 0.0,
+  "dur": 1.56,
+  "bytes": 7248
+ },
+ {
+  "kind": "w",
+  "key": "class-3-grade-7~c9c1fcf4",
+  "text": "Class 3, Grade 7.",
+  "asr": "Next word, Class III, Grade VII.",
+  "wer": 0.5,
+  "dur": 1.47,
+  "bytes": 7464
+ },
+ {
+  "kind": "w",
+  "key": "year-old~39226a83",
   "text": "...-year-old.",
   "asr": "Next word, year old.",
   "wer": 0.0,
   "dur": 0.83,
-  "bytes": 4008
+  "bytes": 4056
+ },
+ {
+  "kind": "w",
+  "key": "in-the-middle-of~b3b9b872",
+  "text": "in the middle of.",
+  "asr": "Next word, in the middle of.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 5016
+ },
+ {
+  "kind": "w",
+  "key": "like-doing-sth~55403fe6",
+  "text": "like doing something.",
+  "asr": "Next word, like doing something.",
+  "wer": 0.0,
+  "dur": 1.17,
+  "bytes": 5784
+ },
+ {
+  "kind": "w",
+  "key": "love-doing-sth~a86aef4f",
+  "text": "love doing something.",
+  "asr": "Next word, love doing something.",
+  "wer": 0.0,
+  "dur": 1.23,
+  "bytes": 6168
+ },
+ {
+  "kind": "w",
+  "key": "welcome-to~5fce9c34",
+  "text": "welcome to.",
+  "asr": "Next word, welcome to",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4392
  },
  {
   "kind": "s",
@@ -653,8 +1058,8 @@
   "text": "They read books, do homework, and talk with friends on it.",
   "asr": "They read books, do homework, and talk with friends on it.",
   "wer": 0.0,
-  "dur": 3.03,
-  "bytes": 13872
+  "dur": 3.05,
+  "bytes": 13944
  },
  {
   "kind": "s",

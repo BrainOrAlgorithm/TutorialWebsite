@@ -1,6 +1,15 @@
 [
  {
   "kind": "w",
+  "key": "ping-pong-bat~ab14c89d",
+  "text": "ping-pong bat.",
+  "asr": "Next word, ping pong bat.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 4680
+ },
+ {
+  "kind": "w",
   "key": "mutton",
   "text": "mutton.",
   "asr": "Next word, mutton.",
@@ -10,12 +19,30 @@
  },
  {
   "kind": "w",
-  "key": "d-like-to-do-would-like-to-do",
-  "text": "'d like to do = would like to do.",
-  "asr": "Next word. Like to do equals would like to do.",
-  "wer": 0.25,
-  "dur": 1.87,
-  "bytes": 9528
+  "key": "lose-one-s-way~af1e3209",
+  "text": "lose one's way.",
+  "asr": "Next word, lose one's way.",
+  "wer": 0.0,
+  "dur": 1.0,
+  "bytes": 5184
+ },
+ {
+  "kind": "w",
+  "key": "qr-code~ba6c61c3",
+  "text": "QR code.",
+  "asr": "Next word, QR code.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4056
+ },
+ {
+  "kind": "w",
+  "key": "d-like-to-do-would-like-to-do~413fd6ff",
+  "text": "'d like to do, would like to do.",
+  "asr": "Next word. Like to do would like to do.",
+  "wer": 0.125,
+  "dur": 1.53,
+  "bytes": 7344
  },
  {
   "kind": "w",
@@ -48,10 +75,28 @@
   "kind": "w",
   "key": "with",
   "text": "with.",
-  "asr": "Next word, with noun prepositional phrase.",
-  "wer": 3.0,
-  "dur": 1.96,
-  "bytes": 9792
+  "asr": "Next word, with",
+  "wer": 0.0,
+  "dur": 0.48,
+  "bytes": 2328
+ },
+ {
+  "kind": "w",
+  "key": "pay-for~488b358f",
+  "text": "pay for.",
+  "asr": "Next word, pay for.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3600
+ },
+ {
+  "kind": "w",
+  "key": "for-one-thing-for-another~1ea33b5c",
+  "text": "for one thing something, for another something.",
+  "asr": "Next word. For one thing something, for another something.",
+  "wer": 0.0,
+  "dur": 2.31,
+  "bytes": 12168
  },
  {
   "kind": "w",
@@ -82,6 +127,15 @@
  },
  {
   "kind": "w",
+  "key": "not-at-all",
+  "text": "not at all.",
+  "asr": "Next word. Not at all.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3600
+ },
+ {
+  "kind": "w",
   "key": "drown",
   "text": "drown.",
   "asr": "Next word, drown.",
@@ -100,12 +154,30 @@
  },
  {
   "kind": "w",
+  "key": "never-until~7a738fe1",
+  "text": "never something until something.",
+  "asr": "Next word. Never something until something.",
+  "wer": 0.0,
+  "dur": 1.57,
+  "bytes": 8520
+ },
+ {
+  "kind": "w",
   "key": "make-time-to-do",
   "text": "make time to do.",
   "asr": "Next word. Make time to do.",
   "wer": 0.0,
   "dur": 1.13,
   "bytes": 5520
+ },
+ {
+  "kind": "w",
+  "key": "bring-together~7cd32c7d",
+  "text": "bring something together.",
+  "asr": "Next word, bring something together.",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 6096
  },
  {
   "kind": "w",
@@ -118,7 +190,25 @@
  },
  {
   "kind": "w",
-  "key": "isn-t-always",
+  "key": "sound",
+  "text": "sound.",
+  "asr": "Next word, sound.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "whether-or~edbf4caf",
+  "text": "whether something or something.",
+  "asr": "Next word. Whether something or something.",
+  "wer": 0.0,
+  "dur": 1.47,
+  "bytes": 7920
+ },
+ {
+  "kind": "w",
+  "key": "isn-t-always~80d7d033",
   "text": "isn't always.",
   "asr": "Next word isn't always.",
   "wer": 0.0,
@@ -154,6 +244,15 @@
  },
  {
   "kind": "w",
+  "key": "keep-going~78df5970",
+  "text": "keep something going.",
+  "asr": "Next word, keep something going.",
+  "wer": 0.0,
+  "dur": 1.07,
+  "bytes": 5424
+ },
+ {
+  "kind": "w",
   "key": "interested",
   "text": "interested.",
   "asr": "Next word, interested.",
@@ -172,21 +271,48 @@
  },
  {
   "kind": "w",
-  "key": "needn-t",
+  "key": "compare-with~6f531094",
+  "text": "compare something with something.",
+  "asr": "Next word. Compare something with something.",
+  "wer": 0.0,
+  "dur": 1.41,
+  "bytes": 7728
+ },
+ {
+  "kind": "w",
+  "key": "needn-t~cdb2aeca",
   "text": "needn't.",
   "asr": "Next word, needn't.",
   "wer": 0.0,
   "dur": 0.69,
-  "bytes": 3384
+  "bytes": 3408
  },
  {
   "kind": "w",
-  "key": "as-as-one-can",
+  "key": "try-one-s-best~2a35bf6a",
+  "text": "try one's best.",
+  "asr": "Next word, try one's best.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5496
+ },
+ {
+  "kind": "w",
+  "key": "as-as-one-can~e1c4d2f7",
   "text": "as something as one can.",
   "asr": "Next word, as something as one can.",
   "wer": 0.0,
   "dur": 1.32,
-  "bytes": 6912
+  "bytes": 7056
+ },
+ {
+  "kind": "w",
+  "key": "both-and~45bbee53",
+  "text": "both something and something.",
+  "asr": "Next word, both something and something.",
+  "wer": 0.0,
+  "dur": 1.34,
+  "bytes": 6720
  },
  {
   "kind": "w",
@@ -199,21 +325,21 @@
  },
  {
   "kind": "w",
-  "key": "work-harder-and",
+  "key": "work-harder-and~52cacaed",
   "text": "work harder, and.",
   "asr": "Next word. Work harder and...",
   "wer": 0.0,
-  "dur": 1.01,
-  "bytes": 4920
+  "dur": 1.0,
+  "bytes": 4944
  },
  {
   "kind": "w",
-  "key": "find-it-adj-to-do",
-  "text": "find it, adjective.",
-  "asr": "Next word. Find it adjective.",
+  "key": "find-it-adj-to-do~311c59ec",
+  "text": "find it, adjective, to do.",
+  "asr": "Next word. Find it adjective to do.",
   "wer": 0.0,
-  "dur": 1.19,
-  "bytes": 6144
+  "dur": 1.56,
+  "bytes": 7680
  },
  {
   "kind": "w",
@@ -262,12 +388,12 @@
  },
  {
   "kind": "w",
-  "key": "live-lives",
+  "key": "live-lives~c63850d6",
   "text": "live something lives.",
   "asr": "Next word, live something lives.",
   "wer": 0.0,
-  "dur": 1.19,
-  "bytes": 6360
+  "dur": 1.25,
+  "bytes": 6552
  },
  {
   "kind": "w",
@@ -307,21 +433,21 @@
  },
  {
   "kind": "w",
-  "key": "the-sea-of-clouds",
+  "key": "the-sea-of-clouds~4b48478a",
   "text": "the Sea of Clouds.",
   "asr": "Next word, the sea of clouds.",
   "wer": 0.0,
   "dur": 1.08,
-  "bytes": 5496
+  "bytes": 5520
  },
  {
   "kind": "w",
-  "key": "no-1",
+  "key": "no-1~63b0e617",
   "text": "No.1.",
   "asr": "Next word. No one.",
   "wer": 2.0,
   "dur": 0.77,
-  "bytes": 3360
+  "bytes": 3288
  },
  {
   "kind": "w",
@@ -334,12 +460,39 @@
  },
  {
   "kind": "w",
-  "key": "what-s-the-weather-like",
+  "key": "this-is~6b3ab179",
+  "text": "This is.",
+  "asr": "Next word. This is...",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3624
+ },
+ {
+  "kind": "w",
+  "key": "how-is-it-going~a762b3eb",
+  "text": "How is it going?",
+  "asr": "Next word, how is it going?",
+  "wer": 0.0,
+  "dur": 1.03,
+  "bytes": 5112
+ },
+ {
+  "kind": "w",
+  "key": "what-s-the-weather-like~0a0734c6",
   "text": "What's the weather like?",
-  "asr": "Next word. What's the weather like?",
+  "asr": "Next word, what's the weather like?",
   "wer": 0.0,
   "dur": 1.13,
-  "bytes": 6168
+  "bytes": 6144
+ },
+ {
+  "kind": "w",
+  "key": "warm",
+  "text": "warm.",
+  "asr": "Next word, warm.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 2640
  },
  {
   "kind": "w",
@@ -358,6 +511,15 @@
   "wer": 0.0,
   "dur": 0.99,
   "bytes": 4536
+ },
+ {
+  "kind": "w",
+  "key": "chinese~7e11ec68",
+  "text": "Chinese.",
+  "asr": "Next word, Chinese.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 4080
  },
  {
   "kind": "w",
@@ -388,6 +550,15 @@
  },
  {
   "kind": "w",
+  "key": "no-problem~3d04d4e1",
+  "text": "No problem.",
+  "asr": "Next word, no problem.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 3960
+ },
+ {
+  "kind": "w",
   "key": "stay-in",
   "text": "stay in.",
   "asr": "Next word, stay in.",
@@ -397,12 +568,12 @@
  },
  {
   "kind": "w",
-  "key": "make-sb-sth-do",
-  "text": "make somebody do.",
-  "asr": "Next word, make somebody do.",
+  "key": "make-sb-sth-do~8d0689bf",
+  "text": "make somebody or something do.",
+  "asr": "Next word, make somebody or something do.",
   "wer": 0.0,
-  "dur": 0.98,
-  "bytes": 5064
+  "dur": 1.55,
+  "bytes": 8280
  },
  {
   "kind": "w",
@@ -442,12 +613,21 @@
  },
  {
   "kind": "w",
-  "key": "let-s-do",
+  "key": "let-s-do~1e39d86d",
   "text": "let's do.",
   "asr": "Next word. Let's do.",
   "wer": 0.0,
   "dur": 0.73,
-  "bytes": 3768
+  "bytes": 3816
+ },
+ {
+  "kind": "w",
+  "key": "put-on",
+  "text": "put on.",
+  "asr": "Next word, put on.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3072
  },
  {
   "kind": "w",
@@ -460,12 +640,12 @@
  },
  {
   "kind": "w",
-  "key": "after-school",
+  "key": "after-school~d3bb76e0",
   "text": "after-school.",
   "asr": "Next word, after school.",
   "wer": 0.0,
   "dur": 0.86,
-  "bytes": 4488
+  "bytes": 4512
  },
  {
   "kind": "w",
@@ -478,12 +658,57 @@
  },
  {
   "kind": "w",
-  "key": "cheer-for-sb",
+  "key": "after-school",
+  "text": "after school.",
+  "asr": "Next word, after school.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4704
+ },
+ {
+  "kind": "w",
+  "key": "tuesday~fe18fbb0",
+  "text": "Tuesday.",
+  "asr": "Next word. Tuesday.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "thursday~99eb4fd7",
+  "text": "Thursday.",
+  "asr": "Next word, Thursday.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 4272
+ },
+ {
+  "kind": "w",
+  "key": "help-sb-do-sth~96e55871",
+  "text": "help somebody do something.",
+  "asr": "Next word, help somebody do something.",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 7440
+ },
+ {
+  "kind": "w",
+  "key": "cheer-for-sb~31537b04",
   "text": "cheer for somebody.",
-  "asr": "Next word, cheer for somebody.",
+  "asr": "Next word. Cheer for somebody.",
   "wer": 0.0,
   "dur": 1.0,
-  "bytes": 5712
+  "bytes": 5664
+ },
+ {
+  "kind": "w",
+  "key": "after-school-activity~8798327d",
+  "text": "after-school activity.",
+  "asr": "Next word, after-school activity.",
+  "wer": 0.0,
+  "dur": 1.35,
+  "bytes": 7272
  },
  {
   "kind": "w",
@@ -497,11 +722,11 @@
  {
   "kind": "s",
   "key": "990463e5",
-  "text": "QR Code Menus (Chart I).",
-  "asr": "QR code menus, chart I.",
+  "text": "QR Code Menus (Chart one).",
+  "asr": "QR code menus chart one.",
   "wer": 0.0,
   "dur": 2.09,
-  "bytes": 10080
+  "bytes": 9936
  },
  {
   "kind": "s",
@@ -614,11 +839,11 @@
  {
   "kind": "s",
   "key": "97357908",
-  "text": "Chart I.",
-  "asr": "Chart I",
+  "text": "Chart one.",
+  "asr": "Chart 1",
   "wer": 0.0,
-  "dur": 0.83,
-  "bytes": 4128
+  "dur": 0.89,
+  "bytes": 4008
  },
  {
   "kind": "s",
@@ -1289,20 +1514,20 @@
  {
   "kind": "s",
   "key": "8e40c48b",
-  "text": "Baotu Spring is the No.1 spring in China.",
-  "asr": "About two spring is the no one spring in China.",
-  "wer": 0.5,
-  "dur": 2.53,
-  "bytes": 12432
+  "text": "Baotu Spring is the number 1 spring in China.",
+  "asr": "Bautu Spring is the number one spring in China.",
+  "wer": 0.111,
+  "dur": 2.75,
+  "bytes": 13440
  },
  {
   "kind": "s",
   "key": "d386522e",
   "text": "You can take a boat on Daming Lake.",
-  "asr": "You can take a boat on Damming Lake.",
-  "wer": 0.125,
-  "dur": 1.78,
-  "bytes": 8712
+  "asr": "You can take a boat on Daming Lake.",
+  "wer": 0.0,
+  "dur": 1.89,
+  "bytes": 9456
  },
  {
   "kind": "s",

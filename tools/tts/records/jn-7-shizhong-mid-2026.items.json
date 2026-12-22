@@ -155,10 +155,10 @@
    "kind": "w",
    "w": "Yours sincerely",
    "pos": "phr.",
-   "key": "yours-sincerely",
+   "key": "yours-sincerely~00763683",
    "text": "Yours sincerely.",
    "ps": "jˈɔɹz sɪnsˈɪɹli .",
-   "file": "audio/w/yours-sincerely.mp3"
+   "file": "audio/w/yours-sincerely~00763683.mp3"
   },
   {
    "kind": "w",
@@ -254,10 +254,10 @@
    "kind": "w",
    "w": "Yours sincerely",
    "pos": "",
-   "key": "yours-sincerely",
+   "key": "yours-sincerely~00763683",
    "text": "Yours sincerely.",
    "ps": "jˈɔɹz sɪnsˈɪɹli .",
-   "file": "audio/w/yours-sincerely.mp3"
+   "file": "audio/w/yours-sincerely~00763683.mp3"
   },
   {
    "kind": "w",
@@ -353,10 +353,10 @@
    "kind": "w",
    "w": "call sb/sth + n.",
    "pos": "phr.",
-   "key": "call-sb-sth-n",
-   "text": "call somebody.",
-   "ps": "kˈɔl sˈʌmbədi .",
-   "file": "audio/w/call-sb-sth-n.mp3"
+   "key": "call-sb-sth-n~137ffeff",
+   "text": "call somebody or something.",
+   "ps": "kˈɔl sˈʌmbədi ɔɹ sˈʌmθˌɪŋ .",
+   "file": "audio/w/call-sb-sth-n~137ffeff.mp3"
   },
   {
    "kind": "w",
@@ -452,10 +452,10 @@
    "kind": "w",
    "w": "factory-made",
    "pos": "adj.",
-   "key": "factory-made",
+   "key": "factory-made~515cbf75",
    "text": "factory-made.",
    "ps": "fˈæktəɹimˌAd .",
-   "file": "audio/w/factory-made.mp3"
+   "file": "audio/w/factory-made~515cbf75.mp3"
   },
   {
    "kind": "w",
@@ -515,10 +515,10 @@
    "kind": "w",
    "w": "come to one's mind",
    "pos": "phr.",
-   "key": "come-to-one-s-mind",
+   "key": "come-to-one-s-mind~535d440c",
    "text": "come to one's mind.",
    "ps": "kˈʌm tə wˈʌnz mˈInd .",
-   "file": "audio/w/come-to-one-s-mind.mp3"
+   "file": "audio/w/come-to-one-s-mind~535d440c.mp3"
   },
   {
    "kind": "w",
@@ -677,10 +677,10 @@
    "kind": "w",
    "w": "factory-made",
    "pos": "",
-   "key": "factory-made",
+   "key": "factory-made~515cbf75",
    "text": "factory-made.",
    "ps": "fˈæktəɹimˌAd .",
-   "file": "audio/w/factory-made.mp3"
+   "file": "audio/w/factory-made~515cbf75.mp3"
   },
   {
    "kind": "w",
@@ -830,10 +830,10 @@
    "kind": "w",
    "w": "e-mail",
    "pos": "n.",
-   "key": "e-mail",
+   "key": "e-mail~98043910",
    "text": "e-mail.",
    "ps": "ˈimˌAl .",
-   "file": "audio/w/e-mail.mp3"
+   "file": "audio/w/e-mail~98043910.mp3"
   },
   {
    "kind": "w",
@@ -992,10 +992,10 @@
    "kind": "w",
    "w": "e-mail",
    "pos": "",
-   "key": "e-mail",
+   "key": "e-mail~98043910",
    "text": "e-mail.",
    "ps": "ˈimˌAl .",
-   "file": "audio/w/e-mail.mp3"
+   "file": "audio/w/e-mail~98043910.mp3"
   },
   {
    "kind": "w",
@@ -1307,10 +1307,10 @@
    "kind": "w",
    "w": "that's why",
    "pos": "phr.",
-   "key": "that-s-why",
+   "key": "that-s-why~cfef4864",
    "text": "that's why.",
    "ps": "ðˈæts wˌI .",
-   "file": "audio/w/that-s-why.mp3"
+   "file": "audio/w/that-s-why~cfef4864.mp3"
   },
   {
    "kind": "w",
@@ -1370,10 +1370,10 @@
    "kind": "w",
    "w": "P.E.",
    "pos": "n.",
-   "key": "p-e",
+   "key": "p-e~caebd444",
    "text": "P.E.",
    "ps": "pˌiˈi",
-   "file": "audio/w/p-e.mp3"
+   "file": "audio/w/p-e~caebd444.mp3"
   },
   {
    "kind": "w",
@@ -2072,10 +2072,10 @@
    "kind": "w",
    "w": "Chinese music",
    "pos": "",
-   "key": "chinese-music",
+   "key": "chinese-music~b922410b",
    "text": "Chinese music.",
    "ps": "ʧˌInˈiz mjˈuzɪk .",
-   "file": "audio/w/chinese-music.mp3"
+   "file": "audio/w/chinese-music~b922410b.mp3"
   },
   {
    "kind": "w",
@@ -2153,10 +2153,10 @@
    "kind": "w",
    "w": "AI",
    "pos": "n.",
-   "key": "ai",
+   "key": "ai~23d5135f",
    "text": "AI.",
    "ps": "ˈAˌI .",
-   "file": "audio/w/ai.mp3"
+   "file": "audio/w/ai~23d5135f.mp3"
   },
   {
    "kind": "w",
@@ -2279,10 +2279,10 @@
    "kind": "w",
    "w": "can't wait",
    "pos": "phr.",
-   "key": "can-t-wait",
+   "key": "can-t-wait~1d589c57",
    "text": "can't wait.",
    "ps": "kˈænt wˈAt .",
-   "file": "audio/w/can-t-wait.mp3"
+   "file": "audio/w/can-t-wait~1d589c57.mp3"
   },
   {
    "kind": "w",
@@ -2378,10 +2378,10 @@
    "kind": "w",
    "w": "can't wait",
    "pos": "",
-   "key": "can-t-wait",
+   "key": "can-t-wait~1d589c57",
    "text": "can't wait.",
    "ps": "kˈænt wˈAt .",
-   "file": "audio/w/can-t-wait.mp3"
+   "file": "audio/w/can-t-wait~1d589c57.mp3"
   },
   {
    "kind": "w",
@@ -2585,10 +2585,10 @@
    "kind": "w",
    "w": "paper-cutting",
    "pos": "n.",
-   "key": "paper-cutting",
+   "key": "paper-cutting~babb0a68",
    "text": "paper-cutting.",
    "ps": "pˈApəɹkˌʌTɪŋ .",
-   "file": "audio/w/paper-cutting.mp3"
+   "file": "audio/w/paper-cutting~babb0a68.mp3"
   },
   {
    "kind": "w",
@@ -2909,10 +2909,10 @@
    "kind": "w",
    "w": "use ... to do",
    "pos": "phr.",
-   "key": "use-to-do",
+   "key": "use-to-do~57e20aa0",
    "text": "use something to do.",
    "ps": "jˈuz sˈʌmθˌɪŋ tə dˈu .",
-   "file": "audio/w/use-to-do.mp3"
+   "file": "audio/w/use-to-do~57e20aa0.mp3"
   },
   {
    "kind": "w",
@@ -3098,10 +3098,10 @@
    "kind": "w",
    "w": "How many ...?",
    "pos": "",
-   "key": "how-many",
+   "key": "how-many~33736e2b",
    "text": "How many?",
    "ps": "hˌW mˈɛni ?",
-   "file": "audio/w/how-many.mp3"
+   "file": "audio/w/how-many~33736e2b.mp3"
   },
   {
    "kind": "w",
@@ -3143,10 +3143,10 @@
    "kind": "w",
    "w": "ID card",
    "pos": "",
-   "key": "id-card",
+   "key": "id-card~0d416c3e",
    "text": "ID card.",
    "ps": "ˌIdˈi kˈɑɹd .",
-   "file": "audio/w/id-card.mp3"
+   "file": "audio/w/id-card~0d416c3e.mp3"
   },
   {
    "kind": "w",
@@ -3179,10 +3179,10 @@
    "kind": "w",
    "w": "… years old",
    "pos": "phr.",
-   "key": "years-old",
+   "key": "years-old~7e7f907c",
    "text": "something years old.",
    "ps": "sˈʌmθˌɪŋ jˈɪɹz ˈOld .",
-   "file": "audio/w/years-old.mp3"
+   "file": "audio/w/years-old~7e7f907c.mp3"
   },
   {
    "kind": "w",
@@ -3251,10 +3251,10 @@
    "kind": "w",
    "w": "in one's free time",
    "pos": "phr.",
-   "key": "in-one-s-free-time",
+   "key": "in-one-s-free-time~c5db4d3f",
    "text": "in one's free time.",
    "ps": "ɪn wˈʌnz fɹˈi tˈIm .",
-   "file": "audio/w/in-one-s-free-time.mp3"
+   "file": "audio/w/in-one-s-free-time~c5db4d3f.mp3"
   },
   {
    "kind": "w",
@@ -3278,10 +3278,10 @@
    "kind": "w",
    "w": "be good at doing sth.",
    "pos": "phr.",
-   "key": "be-good-at-doing-sth",
+   "key": "be-good-at-doing-sth~6d3993b2",
    "text": "be good at doing something.",
    "ps": "bi ɡˈʊd æt dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/be-good-at-doing-sth.mp3"
+   "file": "audio/w/be-good-at-doing-sth~6d3993b2.mp3"
   },
   {
    "kind": "w",
@@ -3305,10 +3305,10 @@
    "kind": "w",
    "w": "lend sb. sth.",
    "pos": "phr.",
-   "key": "lend-sb-sth",
+   "key": "lend-sb-sth~ce942e62",
    "text": "lend somebody something.",
    "ps": "lˈɛnd sˈʌmbədi sˈʌmθˌɪŋ .",
-   "file": "audio/w/lend-sb-sth.mp3"
+   "file": "audio/w/lend-sb-sth~ce942e62.mp3"
   },
   {
    "kind": "w",
@@ -3323,19 +3323,19 @@
    "kind": "w",
    "w": "be lucky to do sth.",
    "pos": "phr.",
-   "key": "be-lucky-to-do-sth",
+   "key": "be-lucky-to-do-sth~f738cc53",
    "text": "be lucky to do something.",
    "ps": "bi lˈʌki tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/be-lucky-to-do-sth.mp3"
+   "file": "audio/w/be-lucky-to-do-sth~f738cc53.mp3"
   },
   {
    "kind": "w",
    "w": "have sb. as …",
    "pos": "phr.",
-   "key": "have-sb-as",
+   "key": "have-sb-as~c99672fa",
    "text": "have somebody as.",
    "ps": "hæv sˈʌmbədi æz .",
-   "file": "audio/w/have-sb-as.mp3"
+   "file": "audio/w/have-sb-as~c99672fa.mp3"
   },
   {
    "kind": "w",
@@ -3350,10 +3350,10 @@
    "kind": "w",
    "w": "… years old ……",
    "pos": "",
-   "key": "years-old",
+   "key": "years-old~ffd138fc",
    "text": "something years old.",
    "ps": "sˈʌmθˌɪŋ jˈɪɹz ˈOld .",
-   "file": "audio/w/years-old.mp3"
+   "file": "audio/w/years-old~ffd138fc.mp3"
   },
   {
    "kind": "w",
@@ -3386,10 +3386,10 @@
    "kind": "w",
    "w": "in one's free time",
    "pos": "",
-   "key": "in-one-s-free-time",
+   "key": "in-one-s-free-time~c5db4d3f",
    "text": "in one's free time.",
    "ps": "ɪn wˈʌnz fɹˈi tˈIm .",
-   "file": "audio/w/in-one-s-free-time.mp3"
+   "file": "audio/w/in-one-s-free-time~c5db4d3f.mp3"
   },
   {
    "kind": "w",
@@ -3422,10 +3422,10 @@
    "kind": "w",
    "w": "lend sb. sth.",
    "pos": "",
-   "key": "lend-sb-sth",
+   "key": "lend-sb-sth~ce942e62",
    "text": "lend somebody something.",
    "ps": "lˈɛnd sˈʌmbədi sˈʌmθˌɪŋ .",
-   "file": "audio/w/lend-sb-sth.mp3"
+   "file": "audio/w/lend-sb-sth~ce942e62.mp3"
   },
   {
    "kind": "w",
@@ -3458,10 +3458,10 @@
    "kind": "w",
    "w": "like doing sth.",
    "pos": "phr.",
-   "key": "like-doing-sth",
+   "key": "like-doing-sth~55403fe6",
    "text": "like doing something.",
    "ps": "lˈIk dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/like-doing-sth.mp3"
+   "file": "audio/w/like-doing-sth~55403fe6.mp3"
   },
   {
    "kind": "w",
@@ -3531,45 +3531,45 @@
    "sec": "sec-read-a",
    "en": "• 8:30 a.m. ~ 9:20 a.m. Visit the library and the science building",
    "key": "680b153a",
-   "text": "eight thirty a.m. to nine twenty a.m. Visit the library and the science building.",
+   "text": "eight thirty a.m. to nine twenty a.m. . Visit the library and the science building.",
    "file": "audio/s/jn-7-shizhong-mid-2026/680b153a.mp3",
-   "ps": "ˈAt θˈɜɹTi ˌAˈɛm tə nˈIn twˈɛnti ˌAˈɛm vˈɪzət ðə lˈIbɹˌɛɹi ænd ðə sˈIəns bˈɪldɪŋ ."
+   "ps": "ˈAt θˈɜɹTi ˌAˈɛm tə nˈIn twˈɛnti ˌAˈɛm . vˈɪzət ðə lˈIbɹˌɛɹi ænd ðə sˈIəns bˈɪldɪŋ ."
   },
   {
    "kind": "s",
    "sec": "sec-read-a",
    "en": "• 9:30 a.m. ~ 11:00 a.m. Have classes with your children",
    "key": "c27763d7",
-   "text": "nine thirty a.m. to eleven a.m. Have classes with your children.",
+   "text": "nine thirty a.m. to eleven a.m. . Have classes with your children.",
    "file": "audio/s/jn-7-shizhong-mid-2026/c27763d7.mp3",
-   "ps": "nˈIn θˈɜɹTi ˌAˈɛm tʊ əlˈɛvᵊn ˌAˈɛm hˌæv klˈæsᵻz wɪð jʊɹ ʧˈɪldɹᵊn ."
+   "ps": "nˈIn θˈɜɹTi ˌAˈɛm tʊ əlˈɛvᵊn ˌAˈɛm . hˌæv klˈæsᵻz wɪð jʊɹ ʧˈɪldɹᵊn ."
   },
   {
    "kind": "s",
    "sec": "sec-read-a",
    "en": "• 11:30 a.m. ~ 12:30 p.m. Have lunch in the dining hall",
    "key": "2edc2655",
-   "text": "eleven thirty a.m. to twelve thirty p.m. Have lunch in the dining hall.",
+   "text": "eleven thirty a.m. to twelve thirty p.m. . Have lunch in the dining hall.",
    "file": "audio/s/jn-7-shizhong-mid-2026/2edc2655.mp3",
-   "ps": "əlˈɛvᵊn θˈɜɹTi ˌAˈɛm tə twˈɛlv θˈɜɹTi pˌiˈɛm hˌæv lˈʌnʧ ɪn ðə dˈInɪŋ hˈɔl ."
+   "ps": "əlˈɛvᵊn θˈɜɹTi ˌAˈɛm tə twˈɛlv θˈɜɹTi pˌiˈɛm . hˌæv lˈʌnʧ ɪn ðə dˈInɪŋ hˈɔl ."
   },
   {
    "kind": "s",
    "sec": "sec-read-a",
    "en": "• 1:00 p.m. ~ 1:45 p.m. Have a talk with your children's teachers",
    "key": "9ccc7aa6",
-   "text": "one p.m. to one forty-five p.m. Have a talk with your children's teachers.",
+   "text": "one p.m. to one forty-five p.m. . Have a talk with your children's teachers.",
    "file": "audio/s/jn-7-shizhong-mid-2026/9ccc7aa6.mp3",
-   "ps": "wˈʌn pˌiˈɛm tə wˈʌn fˌɔɹTifˈIv pˌiˈɛm hˌæv ɐ tˈɔk wɪð jʊɹ ʧˈɪldɹᵊnz tˈiʧəɹz ."
+   "ps": "wˈʌn pˌiˈɛm tə wˈʌn fˌɔɹTifˈIv pˌiˈɛm . hˌæv ɐ tˈɔk wɪð jʊɹ ʧˈɪldɹᵊnz tˈiʧəɹz ."
   },
   {
    "kind": "s",
    "sec": "sec-read-a",
    "en": "• 2:00 p.m. ~ 4:00 p.m. Play family sports games in the playground",
    "key": "29c1e2de",
-   "text": "two p.m. to four p.m. Play family sports games in the playground.",
+   "text": "two p.m. to four p.m. . Play family sports games in the playground.",
    "file": "audio/s/jn-7-shizhong-mid-2026/29c1e2de.mp3",
-   "ps": "tˈu pˌiˈɛm tə fˈɔɹ pˌiˈɛm plˈA fˈæmᵊli spˈɔɹts ɡˈAmz ɪn ðə plˈAɡɹˌWnd ."
+   "ps": "tˈu pˌiˈɛm tə fˈɔɹ pˌiˈɛm . plˈA fˈæmᵊli spˈɔɹts ɡˈAmz ɪn ðə plˈAɡɹˌWnd ."
   },
   {
    "kind": "s",
@@ -4521,9 +4521,9 @@
    "sec": "sec-cloze",
    "en": "\"0531 Teen Maker\" in Xinglong Park, Jinan",
    "key": "6dd0fb85",
-   "text": "\"0531 Teen Maker\" in Xinglong Park, Jinan.",
+   "text": "\"zero five three one Teen Maker\" in Xinglong Park, Jinan.",
    "file": "audio/s/jn-7-shizhong-mid-2026/6dd0fb85.mp3",
-   "ps": "“ fˈIv θˈɜɹTi wˈʌn tˈin mˈAkəɹ ” ɪn ʃˌiŋlˈʊŋ pˈɑɹk , ʤˌinˈɑn ."
+   "ps": "“ zˈɪɹO fˈIv θɹˈi wˈʌn tˈin mˈAkəɹ ” ɪn ʃˌiŋlˈʊŋ pˈɑɹk , ʤˌinˈɑn ."
   },
   {
    "kind": "s",
@@ -4539,9 +4539,9 @@
    "sec": "sec-cloze",
    "en": "It is called \"0531 Teen Maker\".",
    "key": "a139ac68",
-   "text": "It is called \"0531 Teen Maker\".",
+   "text": "It is called \"zero five three one Teen Maker\".",
    "file": "audio/s/jn-7-shizhong-mid-2026/a139ac68.mp3",
-   "ps": "ˌɪt ɪz kˈɔld “ fˈIv θˈɜɹTi wˈʌn tˈin mˈAkəɹ ” ."
+   "ps": "ˌɪt ɪz kˈɔld “ zˈɪɹO fˈIv θɹˈi wˈʌn tˈin mˈAkəɹ ” ."
   },
   {
    "kind": "s",
@@ -4757,7 +4757,7 @@
    "key": "a7543156",
    "text": "So I often read books in my room.",
    "file": "audio/s/jn-7-shizhong-mid-2026/a7543156.mp3",
-   "ps": "sˌO ˌI ˈɔfᵊn ɹˈɛd bˈʊks ɪn mI ɹˈum ."
+   "ps": "sˌO ˌI ˈɔfᵊn ɹˈid bˈʊks ɪn mI ɹˈum ."
   },
   {
    "kind": "s",

@@ -89,10 +89,10 @@
    "kind": "w",
    "w": "a.m.",
    "pos": "adv.",
-   "key": "a-m",
+   "key": "a-m~5064632d",
    "text": "a.m.",
    "ps": "ˌAˈɛm",
-   "file": "audio/w/a-m.mp3"
+   "file": "audio/w/a-m~5064632d.mp3"
   },
   {
    "kind": "w",
@@ -170,10 +170,10 @@
    "kind": "w",
    "w": "PE",
    "pos": "n.",
-   "key": "pe",
+   "key": "pe~2c0000fe",
    "text": "PE.",
    "ps": "pˌiˈi .",
-   "file": "audio/w/pe.mp3"
+   "file": "audio/w/pe~2c0000fe.mp3"
   },
   {
    "kind": "w",
@@ -287,10 +287,10 @@
    "kind": "w",
    "w": "p.m.",
    "pos": "adv.",
-   "key": "p-m",
+   "key": "p-m~f729eadc",
    "text": "p.m.",
    "ps": "pˌiˈɛm",
-   "file": "audio/w/p-m.mp3"
+   "file": "audio/w/p-m~f729eadc.mp3"
   },
   {
    "kind": "w",
@@ -620,28 +620,28 @@
    "kind": "w",
    "w": "put up one's hand",
    "pos": "phr.",
-   "key": "put-up-one-s-hand",
+   "key": "put-up-one-s-hand~20387f7a",
    "text": "put up one's hand.",
    "ps": "pˌʊt ˌʌp wˈʌnz hˈænd .",
-   "file": "audio/w/put-up-one-s-hand.mp3"
+   "file": "audio/w/put-up-one-s-hand~20387f7a.mp3"
   },
   {
    "kind": "w",
    "w": "Confucius",
    "pos": "n.",
-   "key": "confucius",
+   "key": "confucius~5ca2be92",
    "text": "Confucius.",
    "ps": "kənfjˈuʃəs .",
-   "file": "audio/w/confucius.mp3"
+   "file": "audio/w/confucius~5ca2be92.mp3"
   },
   {
    "kind": "w",
    "w": "Mencius",
    "pos": "n.",
-   "key": "mencius",
+   "key": "mencius~5adb0ea3",
    "text": "Mencius.",
    "ps": "mˈɛnʃiəs .",
-   "file": "audio/w/mencius.mp3"
+   "file": "audio/w/mencius~5adb0ea3.mp3"
   },
   {
    "kind": "w",
@@ -809,10 +809,10 @@
    "kind": "w",
    "w": "put up one's hand",
    "pos": "",
-   "key": "put-up-one-s-hand",
+   "key": "put-up-one-s-hand~20387f7a",
    "text": "put up one's hand.",
    "ps": "pˌʊt ˌʌp wˈʌnz hˈænd .",
-   "file": "audio/w/put-up-one-s-hand.mp3"
+   "file": "audio/w/put-up-one-s-hand~20387f7a.mp3"
   },
   {
    "kind": "w",
@@ -1034,10 +1034,10 @@
    "kind": "w",
    "w": "get ... ready",
    "pos": "phr.",
-   "key": "get-ready",
+   "key": "get-ready~077dfe72",
    "text": "get something ready.",
    "ps": "ɡɛt sˈʌmθˌɪŋ ɹˈɛdi .",
-   "file": "audio/w/get-ready.mp3"
+   "file": "audio/w/get-ready~077dfe72.mp3"
   },
   {
    "kind": "w",
@@ -1052,10 +1052,10 @@
    "kind": "w",
    "w": "whether ... or ...",
    "pos": "phr.",
-   "key": "whether-or",
-   "text": "whether something or.",
-   "ps": "wˈɛðəɹ sˈʌmθˌɪŋ ɔɹ .",
-   "file": "audio/w/whether-or.mp3"
+   "key": "whether-or~edbf4caf",
+   "text": "whether something or something.",
+   "ps": "wˈɛðəɹ sˈʌmθˌɪŋ ɔɹ sˈʌmθˌɪŋ .",
+   "file": "audio/w/whether-or~edbf4caf.mp3"
   },
   {
    "kind": "w",
@@ -1160,10 +1160,10 @@
    "kind": "w",
    "w": "get ... ready",
    "pos": "",
-   "key": "get-ready",
+   "key": "get-ready~077dfe72",
    "text": "get something ready.",
    "ps": "ɡɛt sˈʌmθˌɪŋ ɹˈɛdi .",
-   "file": "audio/w/get-ready.mp3"
+   "file": "audio/w/get-ready~077dfe72.mp3"
   },
   {
    "kind": "w",
@@ -1178,10 +1178,10 @@
    "kind": "w",
    "w": "whether ... or ...",
    "pos": "",
-   "key": "whether-or",
-   "text": "whether something or.",
-   "ps": "wˈɛðəɹ sˈʌmθˌɪŋ ɔɹ .",
-   "file": "audio/w/whether-or.mp3"
+   "key": "whether-or~edbf4caf",
+   "text": "whether something or something.",
+   "ps": "wˈɛðəɹ sˈʌmθˌɪŋ ɔɹ sˈʌmθˌɪŋ .",
+   "file": "audio/w/whether-or~edbf4caf.mp3"
   },
   {
    "kind": "w",
@@ -1322,10 +1322,10 @@
    "kind": "w",
    "w": "so ... that ...",
    "pos": "phr.",
-   "key": "so-that",
-   "text": "so something that.",
-   "ps": "sˌO sˈʌmθˌɪŋ ðæt .",
-   "file": "audio/w/so-that.mp3"
+   "key": "so-that~502b9efc",
+   "text": "so something that something.",
+   "ps": "sˌO sˈʌmθˌɪŋ ðæt sˈʌmθˌɪŋ .",
+   "file": "audio/w/so-that~502b9efc.mp3"
   },
   {
    "kind": "w",
@@ -1592,10 +1592,10 @@
    "kind": "w",
    "w": "so ... that ...",
    "pos": "",
-   "key": "so-that",
-   "text": "so something that.",
-   "ps": "sˌO sˈʌmθˌɪŋ ðæt .",
-   "file": "audio/w/so-that.mp3"
+   "key": "so-that~502b9efc",
+   "text": "so something that something.",
+   "ps": "sˌO sˈʌmθˌɪŋ ðæt sˈʌmθˌɪŋ .",
+   "file": "audio/w/so-that~502b9efc.mp3"
   },
   {
    "kind": "w",
@@ -1727,10 +1727,10 @@
    "kind": "w",
    "w": "invite",
    "pos": "v.",
-   "key": "invite_v",
+   "key": "invite",
    "text": "invite.",
    "ps": "ɪnvˈIt .",
-   "file": "audio/w/invite_v.mp3"
+   "file": "audio/w/invite.mp3"
   },
   {
    "kind": "w",
@@ -1808,10 +1808,10 @@
    "kind": "w",
    "w": "share ... with ...",
    "pos": "phr.",
-   "key": "share-with",
+   "key": "share-with~0703dad0",
    "text": "share something with something.",
    "ps": "ʃˈɛɹ sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
-   "file": "audio/w/share-with.mp3"
+   "file": "audio/w/share-with~0703dad0.mp3"
   },
   {
    "kind": "w",
@@ -1835,10 +1835,10 @@
    "kind": "w",
    "w": "do one's best",
    "pos": "phr.",
-   "key": "do-one-s-best",
+   "key": "do-one-s-best~821c20d4",
    "text": "do one's best.",
    "ps": "dˈu wˈʌnz bˈɛst .",
-   "file": "audio/w/do-one-s-best.mp3"
+   "file": "audio/w/do-one-s-best~821c20d4.mp3"
   },
   {
    "kind": "w",
@@ -2015,19 +2015,19 @@
    "kind": "w",
    "w": "share ... with ...",
    "pos": "",
-   "key": "share-with",
+   "key": "share-with~0703dad0",
    "text": "share something with something.",
    "ps": "ʃˈɛɹ sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
-   "file": "audio/w/share-with.mp3"
+   "file": "audio/w/share-with~0703dad0.mp3"
   },
   {
    "kind": "w",
    "w": "do one's best",
    "pos": "",
-   "key": "do-one-s-best",
+   "key": "do-one-s-best~821c20d4",
    "text": "do one's best.",
    "ps": "dˈu wˈʌnz bˈɛst .",
-   "file": "audio/w/do-one-s-best.mp3"
+   "file": "audio/w/do-one-s-best~821c20d4.mp3"
   },
   {
    "kind": "w",
@@ -2078,10 +2078,10 @@
    "kind": "w",
    "w": "Nice to meet you.",
    "pos": "phr.",
-   "key": "nice-to-meet-you",
+   "key": "nice-to-meet-you~a3d72107",
    "text": "Nice to meet you.",
    "ps": "nˈIs tə mˈit ju .",
-   "file": "audio/w/nice-to-meet-you.mp3"
+   "file": "audio/w/nice-to-meet-you~a3d72107.mp3"
   },
   {
    "kind": "w",
@@ -2114,19 +2114,19 @@
    "kind": "w",
    "w": "Chinese",
    "pos": "n.",
-   "key": "chinese",
+   "key": "chinese~7e11ec68",
    "text": "Chinese.",
    "ps": "ʧˌInˈiz .",
-   "file": "audio/w/chinese.mp3"
+   "file": "audio/w/chinese~7e11ec68.mp3"
   },
   {
    "kind": "w",
    "w": "like ... best",
    "pos": "phr.",
-   "key": "like-best",
+   "key": "like-best~6135f54e",
    "text": "like something best.",
    "ps": "lˈIk sˈʌmθˌɪŋ bˈɛst .",
-   "file": "audio/w/like-best.mp3"
+   "file": "audio/w/like-best~6135f54e.mp3"
   },
   {
    "kind": "w",
@@ -2195,10 +2195,10 @@
    "kind": "w",
    "w": "You are welcome.",
    "pos": "phr.",
-   "key": "you-are-welcome",
+   "key": "you-are-welcome~d6a22a18",
    "text": "You are welcome.",
    "ps": "jˌu ɑɹ wˈɛlkəm .",
-   "file": "audio/w/you-are-welcome.mp3"
+   "file": "audio/w/you-are-welcome~d6a22a18.mp3"
   },
   {
    "kind": "w",
@@ -2222,10 +2222,10 @@
    "kind": "w",
    "w": "make sth + adj.",
    "pos": "phr.",
-   "key": "make-sth-adj",
+   "key": "make-sth-adj~a75141a4",
    "text": "make something.",
    "ps": "mˌAk sˈʌmθˌɪŋ .",
-   "file": "audio/w/make-sth-adj.mp3"
+   "file": "audio/w/make-sth-adj~a75141a4.mp3"
   },
   {
    "kind": "w",
@@ -2240,10 +2240,10 @@
    "kind": "w",
    "w": "Nice to meet you.",
    "pos": "",
-   "key": "nice-to-meet-you",
+   "key": "nice-to-meet-you~a3d72107",
    "text": "Nice to meet you.",
    "ps": "nˈIs tə mˈit ju .",
-   "file": "audio/w/nice-to-meet-you.mp3"
+   "file": "audio/w/nice-to-meet-you~a3d72107.mp3"
   },
   {
    "kind": "w",
@@ -2258,19 +2258,19 @@
    "kind": "w",
    "w": "PE",
    "pos": "",
-   "key": "pe",
+   "key": "pe~2c0000fe",
    "text": "PE.",
    "ps": "pˌiˈi .",
-   "file": "audio/w/pe.mp3"
+   "file": "audio/w/pe~2c0000fe.mp3"
   },
   {
    "kind": "w",
    "w": "like ... best",
    "pos": "",
-   "key": "like-best",
+   "key": "like-best~6135f54e",
    "text": "like something best.",
    "ps": "lˈIk sˈʌmθˌɪŋ bˈɛst .",
-   "file": "audio/w/like-best.mp3"
+   "file": "audio/w/like-best~6135f54e.mp3"
   },
   {
    "kind": "w",
@@ -2303,28 +2303,28 @@
    "kind": "w",
    "w": "Don't worry.",
    "pos": "",
-   "key": "don-t-worry",
+   "key": "don-t-worry~0f085c26",
    "text": "Don't worry.",
    "ps": "dˈOnt wˈɜɹi .",
-   "file": "audio/w/don-t-worry.mp3"
+   "file": "audio/w/don-t-worry~0f085c26.mp3"
   },
   {
    "kind": "w",
    "w": "That's very kind of you.",
    "pos": "",
-   "key": "that-s-very-kind-of-you",
+   "key": "that-s-very-kind-of-you~ee983850",
    "text": "That's very kind of you.",
    "ps": "ðˈæts vˈɛɹi kˈInd ʌv ju .",
-   "file": "audio/w/that-s-very-kind-of-you.mp3"
+   "file": "audio/w/that-s-very-kind-of-you~ee983850.mp3"
   },
   {
    "kind": "w",
    "w": "You are welcome.",
    "pos": "",
-   "key": "you-are-welcome",
+   "key": "you-are-welcome~d6a22a18",
    "text": "You are welcome.",
    "ps": "jˌu ɑɹ wˈɛlkəm .",
-   "file": "audio/w/you-are-welcome.mp3"
+   "file": "audio/w/you-are-welcome~d6a22a18.mp3"
   },
   {
    "kind": "w",
@@ -2456,10 +2456,10 @@
    "kind": "w",
    "w": "mix ... with ...",
    "pos": "phr.",
-   "key": "mix-with",
+   "key": "mix-with~e2643bcf",
    "text": "mix something with something.",
    "ps": "mˈɪks sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
-   "file": "audio/w/mix-with.mp3"
+   "file": "audio/w/mix-with~e2643bcf.mp3"
   },
   {
    "kind": "w",
@@ -2609,10 +2609,10 @@
    "kind": "w",
    "w": "Good job!",
    "pos": "phr.",
-   "key": "good-job",
+   "key": "good-job~9b27c35e",
    "text": "Good job!",
    "ps": "ɡˈʊd ʤˈɑb !",
-   "file": "audio/w/good-job.mp3"
+   "file": "audio/w/good-job~9b27c35e.mp3"
   },
   {
    "kind": "w",
@@ -2690,10 +2690,10 @@
    "kind": "w",
    "w": "mix ... with ...",
    "pos": "",
-   "key": "mix-with",
+   "key": "mix-with~e2643bcf",
    "text": "mix something with something.",
    "ps": "mˈɪks sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
-   "file": "audio/w/mix-with.mp3"
+   "file": "audio/w/mix-with~e2643bcf.mp3"
   },
   {
    "kind": "w",
@@ -2762,10 +2762,10 @@
    "kind": "w",
    "w": "Good job!",
    "pos": "",
-   "key": "good-job",
+   "key": "good-job~9b27c35e",
    "text": "Good job!",
    "ps": "ɡˈʊd ʤˈɑb !",
-   "file": "audio/w/good-job.mp3"
+   "file": "audio/w/good-job~9b27c35e.mp3"
   },
   {
    "kind": "w",
@@ -3149,10 +3149,10 @@
    "kind": "w",
    "w": "on the Internet",
    "pos": "",
-   "key": "on-the-internet",
+   "key": "on-the-internet~cf5d1118",
    "text": "on the Internet.",
    "ps": "ˌɔn ði ˈɪntəɹnˌɛt .",
-   "file": "audio/w/on-the-internet.mp3"
+   "file": "audio/w/on-the-internet~cf5d1118.mp3"
   },
   {
    "kind": "w",
@@ -3293,28 +3293,28 @@
    "kind": "w",
    "w": "from ... to ...",
    "pos": "phr.",
-   "key": "from-to",
+   "key": "from-to~11f10356",
    "text": "from something to something.",
    "ps": "fɹʌm sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
-   "file": "audio/w/from-to.mp3"
+   "file": "audio/w/from-to~11f10356.mp3"
   },
   {
    "kind": "w",
    "w": "a.m.",
    "pos": "abbr.",
-   "key": "a-m",
+   "key": "a-m~5064632d",
    "text": "a.m.",
    "ps": "ˌAˈɛm",
-   "file": "audio/w/a-m.mp3"
+   "file": "audio/w/a-m~5064632d.mp3"
   },
   {
    "kind": "w",
    "w": "p.m.",
    "pos": "abbr.",
-   "key": "p-m",
+   "key": "p-m~f729eadc",
    "text": "p.m.",
    "ps": "pˌiˈɛm",
-   "file": "audio/w/p-m.mp3"
+   "file": "audio/w/p-m~f729eadc.mp3"
   },
   {
    "kind": "w",
@@ -3356,19 +3356,19 @@
    "kind": "w",
    "w": "learn to do sth.",
    "pos": "phr.",
-   "key": "learn-to-do-sth",
+   "key": "learn-to-do-sth~dab59f74",
    "text": "learn to do something.",
    "ps": "lˈɜɹn tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/learn-to-do-sth.mp3"
+   "file": "audio/w/learn-to-do-sth~dab59f74.mp3"
   },
   {
    "kind": "w",
    "w": "on one's own",
    "pos": "phr.",
-   "key": "on-one-s-own",
+   "key": "on-one-s-own~5cc611e2",
    "text": "on one's own.",
    "ps": "ˌɔn wˈʌnz ˈOn .",
-   "file": "audio/w/on-one-s-own.mp3"
+   "file": "audio/w/on-one-s-own~5cc611e2.mp3"
   },
   {
    "kind": "w",
@@ -3383,10 +3383,10 @@
    "kind": "w",
    "w": "Class 3, Grade 7",
    "pos": "",
-   "key": "class-3-grade-7",
+   "key": "class-3-grade-7~c9c1fcf4",
    "text": "Class 3, Grade 7.",
    "ps": "klˈæs θɹˈi , ɡɹˈAd sˈɛvən .",
-   "file": "audio/w/class-3-grade-7.mp3"
+   "file": "audio/w/class-3-grade-7~c9c1fcf4.mp3"
   },
   {
    "kind": "w",
@@ -3410,10 +3410,10 @@
    "kind": "w",
    "w": "from … to …",
    "pos": "",
-   "key": "from-to",
-   "text": "from something to.",
-   "ps": "fɹʌm sˈʌmθˌɪŋ tu .",
-   "file": "audio/w/from-to.mp3"
+   "key": "from-to~9b16f8e2",
+   "text": "from something to something.",
+   "ps": "fɹʌm sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
+   "file": "audio/w/from-to~9b16f8e2.mp3"
   },
   {
    "kind": "w",
@@ -3455,37 +3455,37 @@
    "kind": "w",
    "w": "learn to do sth.",
    "pos": "",
-   "key": "learn-to-do-sth",
+   "key": "learn-to-do-sth~dab59f74",
    "text": "learn to do something.",
    "ps": "lˈɜɹn tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/learn-to-do-sth.mp3"
+   "file": "audio/w/learn-to-do-sth~dab59f74.mp3"
   },
   {
    "kind": "w",
    "w": "on one's own",
    "pos": "",
-   "key": "on-one-s-own",
+   "key": "on-one-s-own~5cc611e2",
    "text": "on one's own.",
    "ps": "ˌɔn wˈʌnz ˈOn .",
-   "file": "audio/w/on-one-s-own.mp3"
+   "file": "audio/w/on-one-s-own~5cc611e2.mp3"
   },
   {
    "kind": "w",
    "w": "Class 3, Grade 7",
    "pos": "phr.",
-   "key": "class-3-grade-7",
+   "key": "class-3-grade-7~c9c1fcf4",
    "text": "Class 3, Grade 7.",
    "ps": "klˈæs θɹˈi , ɡɹˈAd sˈɛvən .",
-   "file": "audio/w/class-3-grade-7.mp3"
+   "file": "audio/w/class-3-grade-7~c9c1fcf4.mp3"
   },
   {
    "kind": "w",
    "w": "with + 名词 + 介词短语",
    "pos": "phr.",
-   "key": "with",
+   "key": "with~c30fff52",
    "text": "with, noun, prepositional phrase.",
    "ps": "wɪð , nˈWn , pɹˌɛpəzˈɪʃᵊnəl fɹˈAz .",
-   "file": "audio/w/with.mp3"
+   "file": "audio/w/with~c30fff52.mp3"
   },
   {
    "kind": "s",

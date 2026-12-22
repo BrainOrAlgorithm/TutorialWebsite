@@ -1,12 +1,48 @@
 [
  {
   "kind": "w",
+  "key": "free-time",
+  "text": "free time.",
+  "asr": "Next word, free time.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4200
+ },
+ {
+  "kind": "w",
+  "key": "a-m~5064632d",
+  "text": "a.m.",
+  "asr": "Next word, A.M.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3168
+ },
+ {
+  "kind": "w",
   "key": "swimming",
   "text": "swimming.",
   "asr": "Next word, swimming.",
   "wer": 0.0,
   "dur": 0.75,
   "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "pe~2c0000fe",
+  "text": "PE.",
+  "asr": "Next word, PA.",
+  "wer": 1.0,
+  "dur": 0.66,
+  "bytes": 3048
+ },
+ {
+  "kind": "w",
+  "key": "p-m~f729eadc",
+  "text": "p.m.",
+  "asr": "Next word, PM.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3264
  },
  {
   "kind": "w",
@@ -46,7 +82,7 @@
  },
  {
   "kind": "w",
-  "key": "put-up-one-s-hand",
+  "key": "put-up-one-s-hand~20387f7a",
   "text": "put up one's hand.",
   "asr": "Next word, put up one's hand.",
   "wer": 0.0,
@@ -55,12 +91,21 @@
  },
  {
   "kind": "w",
-  "key": "mencius",
+  "key": "confucius~5ca2be92",
+  "text": "Confucius.",
+  "asr": "Next word, Confucius.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4896
+ },
+ {
+  "kind": "w",
+  "key": "mencius~5adb0ea3",
   "text": "Mencius.",
-  "asr": "Next word, Mencius.",
+  "asr": "Next word. Mencius.",
   "wer": 0.0,
   "dur": 0.82,
-  "bytes": 4272
+  "bytes": 4440
  },
  {
   "kind": "w",
@@ -145,6 +190,24 @@
  },
  {
   "kind": "w",
+  "key": "get-ready~077dfe72",
+  "text": "get something ready.",
+  "asr": "Next word, get something ready.",
+  "wer": 0.0,
+  "dur": 1.12,
+  "bytes": 5760
+ },
+ {
+  "kind": "w",
+  "key": "whether-or~edbf4caf",
+  "text": "whether something or something.",
+  "asr": "Next word. Whether something or something.",
+  "wer": 0.0,
+  "dur": 1.47,
+  "bytes": 7920
+ },
+ {
+  "kind": "w",
   "key": "start-a-conversation",
   "text": "start a conversation.",
   "asr": "Next word. Start a conversation.",
@@ -160,6 +223,15 @@
   "wer": 0.0,
   "dur": 0.73,
   "bytes": 4200
+ },
+ {
+  "kind": "w",
+  "key": "so-that~502b9efc",
+  "text": "so something that something.",
+  "asr": "Next word. So something that's something.",
+  "wer": 0.25,
+  "dur": 1.46,
+  "bytes": 7416
  },
  {
   "kind": "w",
@@ -226,12 +298,30 @@
  },
  {
   "kind": "w",
-  "key": "share-with",
+  "key": "invite",
+  "text": "invite.",
+  "asr": "Next word. Invite.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3480
+ },
+ {
+  "kind": "w",
+  "key": "share-with~0703dad0",
   "text": "share something with something.",
   "asr": "Next word, share something with something.",
   "wer": 0.0,
   "dur": 1.36,
-  "bytes": 7464
+  "bytes": 7608
+ },
+ {
+  "kind": "w",
+  "key": "do-one-s-best~821c20d4",
+  "text": "do one's best.",
+  "asr": "Next word. Do one's best.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4728
  },
  {
   "kind": "w",
@@ -244,12 +334,12 @@
  },
  {
   "kind": "w",
-  "key": "nice-to-meet-you",
+  "key": "nice-to-meet-you~a3d72107",
   "text": "Nice to meet you.",
   "asr": "Next word, nice to meet you.",
   "wer": 0.0,
   "dur": 1.01,
-  "bytes": 5088
+  "bytes": 5040
  },
  {
   "kind": "w",
@@ -262,12 +352,30 @@
  },
  {
   "kind": "w",
-  "key": "chinese",
+  "key": "chinese~7e11ec68",
   "text": "Chinese.",
   "asr": "Next word, Chinese.",
   "wer": 0.0,
   "dur": 0.73,
-  "bytes": 3960
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "like-best~6135f54e",
+  "text": "like something best.",
+  "asr": "Next word, like something best.",
+  "wer": 0.0,
+  "dur": 1.06,
+  "bytes": 5880
+ },
+ {
+  "kind": "w",
+  "key": "sound",
+  "text": "sound.",
+  "asr": "Next word, sound.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3192
  },
  {
   "kind": "w",
@@ -280,12 +388,30 @@
  },
  {
   "kind": "w",
+  "key": "you-are-welcome~d6a22a18",
+  "text": "You are welcome.",
+  "asr": "Next word, you are welcome.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 4440
+ },
+ {
+  "kind": "w",
   "key": "one-more-thing",
   "text": "one more thing.",
   "asr": "Next word, one more thing.",
   "wer": 0.0,
   "dur": 0.88,
   "bytes": 4320
+ },
+ {
+  "kind": "w",
+  "key": "make-sth-adj~a75141a4",
+  "text": "make something.",
+  "asr": "Next word, make something.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4440
  },
  {
   "kind": "w",
@@ -298,7 +424,7 @@
  },
  {
   "kind": "w",
-  "key": "don-t-worry",
+  "key": "don-t-worry~0f085c26",
   "text": "Don't worry.",
   "asr": "Next word. Don't worry.",
   "wer": 0.0,
@@ -307,12 +433,12 @@
  },
  {
   "kind": "w",
-  "key": "that-s-very-kind-of-you",
+  "key": "that-s-very-kind-of-you~ee983850",
   "text": "That's very kind of you.",
   "asr": "Next word. That's very kind of you.",
   "wer": 0.0,
   "dur": 1.32,
-  "bytes": 6408
+  "bytes": 6384
  },
  {
   "kind": "w",
@@ -349,6 +475,15 @@
   "wer": 0.0,
   "dur": 0.63,
   "bytes": 2952
+ },
+ {
+  "kind": "w",
+  "key": "mix-with~e2643bcf",
+  "text": "mix something with something.",
+  "asr": "Next word. Mix something with something.",
+  "wer": 0.0,
+  "dur": 1.32,
+  "bytes": 6912
  },
  {
   "kind": "w",
@@ -397,6 +532,24 @@
  },
  {
   "kind": "w",
+  "key": "good-job~9b27c35e",
+  "text": "Good job!",
+  "asr": "Next word. Good job.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "the-same-as",
+  "text": "the same as.",
+  "asr": "Next word, the same as...",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4608
+ },
+ {
+  "kind": "w",
   "key": "clean-the-table",
   "text": "clean the table.",
   "asr": "Next word, clean the table.",
@@ -433,12 +586,12 @@
  },
  {
   "kind": "w",
-  "key": "on-the-internet",
+  "key": "on-the-internet~cf5d1118",
   "text": "on the Internet.",
-  "asr": "Next word, on the internet.",
+  "asr": "Next word on the internet.",
   "wer": 0.0,
   "dur": 0.87,
-  "bytes": 5088
+  "bytes": 5112
  },
  {
   "kind": "w",
@@ -478,30 +631,57 @@
  },
  {
   "kind": "w",
-  "key": "from-to",
+  "key": "from-to~11f10356",
   "text": "from something to something.",
   "asr": "Next word, from something to something.",
   "wer": 0.0,
   "dur": 1.39,
+  "bytes": 7392
+ },
+ {
+  "kind": "w",
+  "key": "learn-to-do-sth~dab59f74",
+  "text": "learn to do something.",
+  "asr": "Next word, learn to do something.",
+  "wer": 0.0,
+  "dur": 1.19,
+  "bytes": 6144
+ },
+ {
+  "kind": "w",
+  "key": "on-one-s-own~5cc611e2",
+  "text": "on one's own.",
+  "asr": "Next word, on one's own.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
+  "key": "class-3-grade-7~c9c1fcf4",
+  "text": "Class 3, Grade 7.",
+  "asr": "Next word, Class III, Grade VII.",
+  "wer": 0.5,
+  "dur": 1.47,
   "bytes": 7464
  },
  {
   "kind": "w",
-  "key": "class-3-grade-7",
-  "text": "Class 3, Grade 7.",
-  "asr": "Next word. Class 3, grade 7.",
+  "key": "from-to~9b16f8e2",
+  "text": "from something to something.",
+  "asr": "Next word, from something to something.",
   "wer": 0.0,
-  "dur": 1.47,
-  "bytes": 7608
+  "dur": 1.39,
+  "bytes": 7392
  },
  {
   "kind": "w",
-  "key": "with",
+  "key": "with~c30fff52",
   "text": "with, noun, prepositional phrase.",
   "asr": "Next word, with noun prepositional phrase.",
   "wer": 0.0,
   "dur": 1.96,
-  "bytes": 9792
+  "bytes": 9816
  },
  {
   "kind": "s",

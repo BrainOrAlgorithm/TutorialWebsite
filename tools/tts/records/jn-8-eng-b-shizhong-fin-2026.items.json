@@ -60,10 +60,10 @@
    "kind": "w",
    "w": "X-ray X",
    "pos": "",
-   "key": "x-ray-x",
+   "key": "x-ray-x~203c4aaa",
    "text": "X-ray X.",
    "ps": "ˈɛksɹˌA ˈɛks",
-   "file": "audio/w/x-ray-x.mp3"
+   "file": "audio/w/x-ray-x~203c4aaa.mp3"
   },
   {
    "kind": "w",
@@ -357,10 +357,10 @@
    "kind": "w",
    "w": "AI",
    "pos": "n.",
-   "key": "ai",
+   "key": "ai~23d5135f",
    "text": "AI.",
    "ps": "ˈAˌI .",
-   "file": "audio/w/ai.mp3"
+   "file": "audio/w/ai~23d5135f.mp3"
   },
   {
    "kind": "w",
@@ -672,10 +672,10 @@
    "kind": "w",
    "w": "why don't you ...?",
    "pos": "phr.",
-   "key": "why-don-t-you",
+   "key": "why-don-t-you~6fcde38b",
    "text": "why don't you?",
    "ps": "wˌI dˈOnt ju ?",
-   "file": "audio/w/why-don-t-you.mp3"
+   "file": "audio/w/why-don-t-you~6fcde38b.mp3"
   },
   {
    "kind": "w",
@@ -762,10 +762,10 @@
    "kind": "w",
    "w": "with ... left",
    "pos": "phr.",
-   "key": "with-left",
+   "key": "with-left~cd9837c0",
    "text": "with something left.",
    "ps": "wɪð sˈʌmθˌɪŋ lˈɛft .",
-   "file": "audio/w/with-left.mp3"
+   "file": "audio/w/with-left~cd9837c0.mp3"
   },
   {
    "kind": "w",
@@ -780,10 +780,10 @@
    "kind": "w",
    "w": "work one's way up to",
    "pos": "phr.",
-   "key": "work-one-s-way-up-to",
+   "key": "work-one-s-way-up-to~c4a0e227",
    "text": "work one's way up to.",
    "ps": "wˈɜɹk wˈʌnz wˈA ˌʌp tu .",
-   "file": "audio/w/work-one-s-way-up-to.mp3"
+   "file": "audio/w/work-one-s-way-up-to~c4a0e227.mp3"
   },
   {
    "kind": "w",
@@ -987,10 +987,10 @@
    "kind": "w",
    "w": "not only ... but also ...",
    "pos": "phr.",
-   "key": "not-only-but-also",
-   "text": "not only something but also.",
-   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO .",
-   "file": "audio/w/not-only-but-also.mp3"
+   "key": "not-only-but-also~7e1ad356",
+   "text": "not only something but also something.",
+   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO sˈʌmθˌɪŋ .",
+   "file": "audio/w/not-only-but-also~7e1ad356.mp3"
   },
   {
    "kind": "w",
@@ -1239,10 +1239,10 @@
    "kind": "w",
    "w": "Chinese-American",
    "pos": "adj.",
-   "key": "chinese-american",
+   "key": "chinese-american~41d9d8dd",
    "text": "Chinese-American.",
    "ps": "ʧInˌizəmˈɛɹəkᵊn .",
-   "file": "audio/w/chinese-american.mp3"
+   "file": "audio/w/chinese-american~41d9d8dd.mp3"
   },
   {
    "kind": "w",
@@ -1545,10 +1545,10 @@
    "kind": "w",
    "w": "both ... and ...",
    "pos": "phr.",
-   "key": "both-and",
-   "text": "both something and.",
-   "ps": "bˈOθ sˈʌmθˌɪŋ ænd .",
-   "file": "audio/w/both-and.mp3"
+   "key": "both-and~45bbee53",
+   "text": "both something and something.",
+   "ps": "bˈOθ sˈʌmθˌɪŋ ænd sˈʌmθˌɪŋ .",
+   "file": "audio/w/both-and~45bbee53.mp3"
   },
   {
    "kind": "w",
@@ -1761,10 +1761,10 @@
    "kind": "w",
    "w": "one of the most ...",
    "pos": "phr.",
-   "key": "one-of-the-most",
+   "key": "one-of-the-most~c8451b20",
    "text": "one of the most.",
    "ps": "wˈʌn ʌv ðə mˈOst .",
-   "file": "audio/w/one-of-the-most.mp3"
+   "file": "audio/w/one-of-the-most~c8451b20.mp3"
   },
   {
    "kind": "w",
@@ -1896,10 +1896,10 @@
    "kind": "w",
    "w": "high-tech",
    "pos": "adj.",
-   "key": "high-tech",
+   "key": "high-tech~2fceb8f0",
    "text": "high-tech.",
    "ps": "hˌItˈɛk .",
-   "file": "audio/w/high-tech.mp3"
+   "file": "audio/w/high-tech~2fceb8f0.mp3"
   },
   {
    "kind": "w",
@@ -2139,10 +2139,10 @@
    "kind": "w",
    "w": "keep ... safe from",
    "pos": "phr.",
-   "key": "keep-safe-from",
+   "key": "keep-safe-from~06bfa1a5",
    "text": "keep something safe from something.",
    "ps": "kˈip sˈʌmθˌɪŋ sˈAf fɹʌm sˈʌmθˌɪŋ .",
-   "file": "audio/w/keep-safe-from.mp3"
+   "file": "audio/w/keep-safe-from~06bfa1a5.mp3"
   },
   {
    "kind": "w",
@@ -2382,10 +2382,10 @@
    "kind": "w",
    "w": "high-tech",
    "pos": "",
-   "key": "high-tech",
+   "key": "high-tech~2fceb8f0",
    "text": "high-tech.",
    "ps": "hˌItˈɛk .",
-   "file": "audio/w/high-tech.mp3"
+   "file": "audio/w/high-tech~2fceb8f0.mp3"
   },
   {
    "kind": "w",
@@ -3219,10 +3219,10 @@
    "kind": "w",
    "w": "No problem.",
    "pos": "phr.",
-   "key": "no-problem",
+   "key": "no-problem~3d04d4e1",
    "text": "No problem.",
    "ps": "nˈO pɹˈɑbləm .",
-   "file": "audio/w/no-problem.mp3"
+   "file": "audio/w/no-problem~3d04d4e1.mp3"
   },
   {
    "kind": "w",
@@ -3363,10 +3363,10 @@
    "kind": "w",
    "w": "be / become interested in",
    "pos": "phr.",
-   "key": "be-become-interested-in",
-   "text": "be.",
-   "ps": "bˈi .",
-   "file": "audio/w/be-become-interested-in.mp3"
+   "key": "be-become-interested-in~f78e4940",
+   "text": "be or become interested in.",
+   "ps": "bi ɔɹ bəkˈʌm ˈɪntɹəstᵻd ˈɪn .",
+   "file": "audio/w/be-become-interested-in~f78e4940.mp3"
   },
   {
    "kind": "w",
@@ -3669,10 +3669,10 @@
    "kind": "w",
    "w": "change one's mind",
    "pos": "phr.",
-   "key": "change-one-s-mind",
+   "key": "change-one-s-mind~e81e17d1",
    "text": "change one's mind.",
    "ps": "ʧˈAnʤ wˈʌnz mˈInd .",
-   "file": "audio/w/change-one-s-mind.mp3"
+   "file": "audio/w/change-one-s-mind~e81e17d1.mp3"
   },
   {
    "kind": "w",
@@ -3687,10 +3687,10 @@
    "kind": "w",
    "w": "never ... again",
    "pos": "phr.",
-   "key": "never-again",
+   "key": "never-again~1193a67f",
    "text": "never something again.",
    "ps": "nˈɛvəɹ sˈʌmθˌɪŋ əɡˈɛn .",
-   "file": "audio/w/never-again.mp3"
+   "file": "audio/w/never-again~1193a67f.mp3"
   },
   {
    "kind": "w",
@@ -3903,10 +3903,10 @@
    "kind": "w",
    "w": "change one's mind",
    "pos": "",
-   "key": "change-one-s-mind",
+   "key": "change-one-s-mind~e81e17d1",
    "text": "change one's mind.",
    "ps": "ʧˈAnʤ wˈʌnz mˈInd .",
-   "file": "audio/w/change-one-s-mind.mp3"
+   "file": "audio/w/change-one-s-mind~e81e17d1.mp3"
   },
   {
    "kind": "w",
@@ -4094,7 +4094,7 @@
    "pos": "phr.",
    "key": "increase-by",
    "text": "increase by.",
-   "ps": "ˈɪnkɹˌis bˈI .",
+   "ps": "ɪnkɹˈis bˈI .",
    "file": "audio/w/increase-by.mp3"
   },
   {
@@ -4497,28 +4497,28 @@
    "kind": "w",
    "w": "in one's free time",
    "pos": "",
-   "key": "in-one-s-free-time",
+   "key": "in-one-s-free-time~c5db4d3f",
    "text": "in one's free time.",
    "ps": "ɪn wˈʌnz fɹˈi tˈIm .",
-   "file": "audio/w/in-one-s-free-time.mp3"
+   "file": "audio/w/in-one-s-free-time~c5db4d3f.mp3"
   },
   {
    "kind": "w",
    "w": "the Yellow River",
    "pos": "",
-   "key": "the-yellow-river",
+   "key": "the-yellow-river~49a9798e",
    "text": "the Yellow River.",
    "ps": "ðə jˈɛlO ɹˈɪvəɹ .",
-   "file": "audio/w/the-yellow-river.mp3"
+   "file": "audio/w/the-yellow-river~49a9798e.mp3"
   },
   {
    "kind": "w",
    "w": "the Yangtze River",
    "pos": "",
-   "key": "the-yangtze-river",
+   "key": "the-yangtze-river~699127ec",
    "text": "the Yangtze River.",
    "ps": "ðə jˈɑŋktsi ɹˈɪvəɹ .",
-   "file": "audio/w/the-yangtze-river.mp3"
+   "file": "audio/w/the-yangtze-river~699127ec.mp3"
   },
   {
    "kind": "w",
@@ -4569,10 +4569,10 @@
    "kind": "w",
    "w": "Have you ever ...?",
    "pos": "",
-   "key": "have-you-ever",
+   "key": "have-you-ever~bed1bda3",
    "text": "Have you ever?",
    "ps": "hˌæv ju ˈɛvəɹ ?",
-   "file": "audio/w/have-you-ever.mp3"
+   "file": "audio/w/have-you-ever~bed1bda3.mp3"
   },
   {
    "kind": "w",
@@ -4587,10 +4587,10 @@
    "kind": "w",
    "w": "I'd like to do sth.",
    "pos": "phr.",
-   "key": "i-d-like-to-do-sth",
+   "key": "i-d-like-to-do-sth~afb90ec5",
    "text": "I'd like to do something.",
    "ps": "ˌId lˈIk tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/i-d-like-to-do-sth.mp3"
+   "file": "audio/w/i-d-like-to-do-sth~afb90ec5.mp3"
   },
   {
    "kind": "w",
@@ -4605,10 +4605,10 @@
    "kind": "w",
    "w": "Tree Planting Day",
    "pos": "n.",
-   "key": "tree-planting-day",
+   "key": "tree-planting-day~66208d86",
    "text": "Tree Planting Day.",
    "ps": "tɹˈi plˈæntɪŋ dˈA .",
-   "file": "audio/w/tree-planting-day.mp3"
+   "file": "audio/w/tree-planting-day~66208d86.mp3"
   },
   {
    "kind": "w",
@@ -4632,10 +4632,10 @@
    "kind": "w",
    "w": "be given sth.",
    "pos": "phr.",
-   "key": "be-given-sth",
+   "key": "be-given-sth~704f6512",
    "text": "be given something.",
    "ps": "bi ɡˈɪvən sˈʌmθˌɪŋ .",
-   "file": "audio/w/be-given-sth.mp3"
+   "file": "audio/w/be-given-sth~704f6512.mp3"
   },
   {
    "kind": "w",
@@ -4668,10 +4668,10 @@
    "kind": "w",
    "w": "keep doing sth.",
    "pos": "phr.",
-   "key": "keep-doing-sth",
+   "key": "keep-doing-sth~06ec6c58",
    "text": "keep doing something.",
    "ps": "kˈip dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/keep-doing-sth.mp3"
+   "file": "audio/w/keep-doing-sth~06ec6c58.mp3"
   },
   {
    "kind": "w",
@@ -4704,10 +4704,10 @@
    "kind": "w",
    "w": "learn to do sth.",
    "pos": "phr.",
-   "key": "learn-to-do-sth",
+   "key": "learn-to-do-sth~dab59f74",
    "text": "learn to do something.",
    "ps": "lˈɜɹn tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/learn-to-do-sth.mp3"
+   "file": "audio/w/learn-to-do-sth~dab59f74.mp3"
   },
   {
    "kind": "w",
@@ -4731,10 +4731,10 @@
    "kind": "w",
    "w": "let's do sth.",
    "pos": "phr.",
-   "key": "let-s-do-sth",
+   "key": "let-s-do-sth~91d982ea",
    "text": "let's do something.",
    "ps": "lˈɛts dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/let-s-do-sth.mp3"
+   "file": "audio/w/let-s-do-sth~91d982ea.mp3"
   },
   {
    "kind": "w",
@@ -4749,19 +4749,19 @@
    "kind": "w",
    "w": "thank you for doing sth.",
    "pos": "phr.",
-   "key": "thank-you-for-doing-sth",
+   "key": "thank-you-for-doing-sth~08e969b5",
    "text": "thank you for doing something.",
    "ps": "θˈæŋk ju fɔɹ dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/thank-you-for-doing-sth.mp3"
+   "file": "audio/w/thank-you-for-doing-sth~08e969b5.mp3"
   },
   {
    "kind": "w",
    "w": "Tree Planting Day",
    "pos": "",
-   "key": "tree-planting-day",
+   "key": "tree-planting-day~66208d86",
    "text": "Tree Planting Day.",
    "ps": "tɹˈi plˈæntɪŋ dˈA .",
-   "file": "audio/w/tree-planting-day.mp3"
+   "file": "audio/w/tree-planting-day~66208d86.mp3"
   },
   {
    "kind": "w",
@@ -4866,10 +4866,10 @@
    "kind": "w",
    "w": "learn never to do sth.",
    "pos": "phr.",
-   "key": "learn-never-to-do-sth",
+   "key": "learn-never-to-do-sth~46e7668e",
    "text": "learn never to do something.",
    "ps": "lˈɜɹn nˈɛvəɹ tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/learn-never-to-do-sth.mp3"
+   "file": "audio/w/learn-never-to-do-sth~46e7668e.mp3"
   },
   {
    "kind": "w",
@@ -5749,9 +5749,9 @@
    "sec": "sec-2",
    "en": "Doctors often suggest the \"20-20-20 rule\".",
    "key": "ca76a1f2",
-   "text": "Doctors often suggest the \"20-20-20 rule\".",
+   "text": "Doctors often suggest the \"twenty twenty twenty rule\".",
    "file": "audio/s/jn-8-eng-b-shizhong-fin-2026/ca76a1f2.mp3",
-   "ps": "dˈɑktəɹz ˈɔfᵊn səɡʤˈɛst ðə “ twˌɛntitwˈɛntitwˈɛnti ɹˈul ” ."
+   "ps": "dˈɑktəɹz ˈɔfᵊn səɡʤˈɛst ðə “ twˈɛnti twˈɛnti twˈɛnti ɹˈul ” ."
   },
   {
    "kind": "s",
@@ -6444,7 +6444,7 @@
    "key": "a0594a07",
    "text": "So the new rule asks digital reading services to improve their content quality.",
    "file": "audio/s/jn-8-eng-b-shizhong-fin-2026/a0594a07.mp3",
-   "ps": "sˌO ðə nˈu ɹˈul ˈæsks dˈɪʤəTᵊl ɹˈidɪŋ sˈɜɹvəsᵻz tʊ ɪmpɹˈuv ðɛɹ kəntˈɛnt kwˈɑləTi ."
+   "ps": "sˌO ðə nˈu ɹˈul ˈæsks dˈɪʤəTᵊl ɹˈidɪŋ sˈɜɹvəsᵻz tʊ ɪmpɹˈuv ðɛɹ kˈɑntɛnt kwˈɑləTi ."
   },
   {
    "kind": "s",

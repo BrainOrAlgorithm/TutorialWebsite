@@ -10,6 +10,24 @@
  },
  {
   "kind": "w",
+  "key": "activity",
+  "text": "activity.",
+  "asr": "Next word, activity.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "library",
+  "text": "library.",
+  "asr": "Next word, library.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
   "key": "have-a-talk-with",
   "text": "have a talk with.",
   "asr": "Next word, have a talk with.",
@@ -28,12 +46,12 @@
  },
  {
   "kind": "w",
-  "key": "yours-sincerely",
+  "key": "yours-sincerely~00763683",
   "text": "Yours sincerely.",
   "asr": "Next word. Yours sincerely.",
   "wer": 0.0,
   "dur": 1.1,
-  "bytes": 5760
+  "bytes": 5832
  },
  {
   "kind": "w",
@@ -46,6 +64,24 @@
  },
  {
   "kind": "w",
+  "key": "notice",
+  "text": "notice.",
+  "asr": "Next word. Notice.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3960
+ },
+ {
+  "kind": "w",
+  "key": "call-sb-sth-n~137ffeff",
+  "text": "call somebody or something.",
+  "asr": "Next word, call somebody or something.",
+  "wer": 0.0,
+  "dur": 1.42,
+  "bytes": 7680
+ },
+ {
+  "kind": "w",
   "key": "a-long-line-of",
   "text": "a long line of.",
   "asr": "Next word, a long line of...",
@@ -55,7 +91,16 @@
  },
  {
   "kind": "w",
-  "key": "factory-made",
+  "key": "share",
+  "text": "share.",
+  "asr": "Next word, share.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
+  "key": "factory-made~515cbf75",
   "text": "factory-made.",
   "asr": "Next word, factory made.",
   "wer": 0.0,
@@ -73,12 +118,48 @@
  },
  {
   "kind": "w",
+  "key": "come-to-one-s-mind~535d440c",
+  "text": "come to one's mind.",
+  "asr": "Next word, come to one's mind.",
+  "wer": 0.0,
+  "dur": 1.03,
+  "bytes": 5256
+ },
+ {
+  "kind": "w",
+  "key": "follow",
+  "text": "follow.",
+  "asr": "Next word, follow.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 3240
+ },
+ {
+  "kind": "w",
   "key": "follow-others",
   "text": "follow others.",
   "asr": "Next word, follow others.",
   "wer": 0.0,
   "dur": 0.96,
   "bytes": 5568
+ },
+ {
+  "kind": "w",
+  "key": "primary-school",
+  "text": "primary school.",
+  "asr": "Next word, primary school.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4800
+ },
+ {
+  "kind": "w",
+  "key": "how-long",
+  "text": "how long.",
+  "asr": "Next word. How long?",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3744
  },
  {
   "kind": "w",
@@ -91,12 +172,39 @@
  },
  {
   "kind": "w",
+  "key": "e-mail~98043910",
+  "text": "e-mail.",
+  "asr": "Next word, email.",
+  "wer": 1.0,
+  "dur": 0.65,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "helpful",
+  "text": "helpful.",
+  "asr": "Next word. Helpful.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3336
+ },
+ {
+  "kind": "w",
   "key": "train-ticket",
   "text": "train ticket.",
   "asr": "Next word, train ticket.",
   "wer": 0.0,
   "dur": 0.89,
   "bytes": 4560
+ },
+ {
+  "kind": "w",
+  "key": "keep",
+  "text": "keep.",
+  "asr": "Next word, keep.",
+  "wer": 0.0,
+  "dur": 0.55,
+  "bytes": 2304
  },
  {
   "kind": "w",
@@ -118,12 +226,48 @@
  },
  {
   "kind": "w",
+  "key": "face",
+  "text": "face.",
+  "asr": "Next word, face.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3600
+ },
+ {
+  "kind": "w",
+  "key": "that-s-why~cfef4864",
+  "text": "that's why.",
+  "asr": "Next word. That's why.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
   "key": "water-dispenser",
   "text": "water dispenser.",
   "asr": "Next word, water dispenser.",
   "wer": 0.0,
   "dur": 1.13,
   "bytes": 5760
+ },
+ {
+  "kind": "w",
+  "key": "corner",
+  "text": "corner.",
+  "asr": "Next word. Corner.",
+  "wer": 0.0,
+  "dur": 0.59,
+  "bytes": 3048
+ },
+ {
+  "kind": "w",
+  "key": "p-e~caebd444",
+  "text": "P.E.",
+  "asr": "Next word, PA.",
+  "wer": 1.0,
+  "dur": 0.52,
+  "bytes": 2280
  },
  {
   "kind": "w",
@@ -136,12 +280,84 @@
  },
  {
   "kind": "w",
+  "key": "warm",
+  "text": "warm.",
+  "asr": "Next word, warm.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 2640
+ },
+ {
+  "kind": "w",
+  "key": "be-full-of",
+  "text": "be full of.",
+  "asr": "Next word. Be full of.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "cool",
+  "text": "cool.",
+  "asr": "Next word. Cool.",
+  "wer": 0.0,
+  "dur": 0.59,
+  "bytes": 2688
+ },
+ {
+  "kind": "w",
+  "key": "kid",
+  "text": "kid.",
+  "asr": "Next word, kid.",
+  "wer": 0.0,
+  "dur": 0.55,
+  "bytes": 2568
+ },
+ {
+  "kind": "w",
+  "key": "change",
+  "text": "change.",
+  "asr": "Next word. Change.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3384
+ },
+ {
+  "kind": "w",
+  "key": "for-fun",
+  "text": "for fun.",
+  "asr": "Next word. For fun.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3720
+ },
+ {
+  "kind": "w",
+  "key": "nature",
+  "text": "nature.",
+  "asr": "Next word, nature.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3408
+ },
+ {
+  "kind": "w",
   "key": "at-night",
   "text": "at night.",
   "asr": "Next word. At night.",
   "wer": 0.0,
   "dur": 0.7,
   "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "freely",
+  "text": "freely.",
+  "asr": "Next word, freely.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3624
  },
  {
   "kind": "w",
@@ -163,12 +379,12 @@
  },
  {
   "kind": "w",
-  "key": "chinese-music",
+  "key": "chinese-music~b922410b",
   "text": "Chinese music.",
   "asr": "Next word, Chinese music.",
   "wer": 0.0,
   "dur": 1.06,
-  "bytes": 5784
+  "bytes": 5712
  },
  {
   "kind": "w",
@@ -181,12 +397,111 @@
  },
  {
   "kind": "w",
+  "key": "ai~23d5135f",
+  "text": "AI.",
+  "asr": "Next word, AI.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3096
+ },
+ {
+  "kind": "w",
+  "key": "smart",
+  "text": "smart.",
+  "asr": "Next word, smart.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3720
+ },
+ {
+  "kind": "w",
+  "key": "sound",
+  "text": "sound.",
+  "asr": "Next word, sound.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "try",
+  "text": "try.",
+  "asr": "Next word, try.",
+  "wer": 0.0,
+  "dur": 0.57,
+  "bytes": 2904
+ },
+ {
+  "kind": "w",
+  "key": "of-course",
+  "text": "of course.",
+  "asr": "Next word, of course.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 4032
+ },
+ {
+  "kind": "w",
+  "key": "can-t-wait~1d589c57",
+  "text": "can't wait.",
+  "asr": "Next word, can't wait.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "different",
+  "text": "different.",
+  "asr": "Next word, different.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
   "key": "waste-paper",
   "text": "waste paper.",
   "asr": "Next word, waste paper.",
   "wer": 0.0,
   "dur": 0.95,
   "bytes": 4488
+ },
+ {
+  "kind": "w",
+  "key": "put-on",
+  "text": "put on.",
+  "asr": "Next word, put on.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3072
+ },
+ {
+  "kind": "w",
+  "key": "nearby",
+  "text": "nearby.",
+  "asr": "Next word. Nearby.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 3960
+ },
+ {
+  "kind": "w",
+  "key": "paper-cutting~babb0a68",
+  "text": "paper-cutting.",
+  "asr": "Next word, paper cutting.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "visitor",
+  "text": "visitor.",
+  "asr": "Next word, visitor.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3432
  },
  {
   "kind": "w",
@@ -208,6 +523,15 @@
  },
  {
   "kind": "w",
+  "key": "grow",
+  "text": "grow.",
+  "asr": "Next word, grow.",
+  "wer": 0.0,
+  "dur": 0.58,
+  "bytes": 2568
+ },
+ {
+  "kind": "w",
   "key": "make-new-friends",
   "text": "make new friends.",
   "asr": "Next word, make new friends.",
@@ -217,12 +541,30 @@
  },
  {
   "kind": "w",
+  "key": "use-to-do~57e20aa0",
+  "text": "use something to do.",
+  "asr": "Next word, use something to do.",
+  "wer": 0.0,
+  "dur": 1.16,
+  "bytes": 5640
+ },
+ {
+  "kind": "w",
   "key": "after-school",
   "text": "after school.",
   "asr": "Next word, after school.",
   "wer": 0.0,
-  "dur": 0.86,
-  "bytes": 4488
+  "dur": 0.89,
+  "bytes": 4704
+ },
+ {
+  "kind": "w",
+  "key": "character",
+  "text": "character.",
+  "asr": "Next word. Character.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3696
  },
  {
   "kind": "w",
@@ -235,12 +577,48 @@
  },
  {
   "kind": "w",
+  "key": "how-many~33736e2b",
+  "text": "How many?",
+  "asr": "Next word. How many?",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
+  "key": "id-card~0d416c3e",
+  "text": "ID card.",
+  "asr": "Next word, ID card.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4176
+ },
+ {
+  "kind": "w",
+  "key": "years-old~7e7f907c",
+  "text": "something years old.",
+  "asr": "Next word, something years old.",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 6240
+ },
+ {
+  "kind": "w",
   "key": "with",
   "text": "with.",
-  "asr": "Next word, with noun prepositional phrase.",
-  "wer": 3.0,
-  "dur": 1.96,
-  "bytes": 9792
+  "asr": "Next word, with",
+  "wer": 0.0,
+  "dur": 0.48,
+  "bytes": 2328
+ },
+ {
+  "kind": "w",
+  "key": "in-one-s-free-time~c5db4d3f",
+  "text": "in one's free time.",
+  "asr": "Next word, in one's free time.",
+  "wer": 0.0,
+  "dur": 1.14,
+  "bytes": 5760
  },
  {
   "kind": "w",
@@ -253,30 +631,48 @@
  },
  {
   "kind": "w",
-  "key": "lend-sb-sth",
+  "key": "be-good-at-doing-sth~6d3993b2",
+  "text": "be good at doing something.",
+  "asr": "Next word, be good at doing something.",
+  "wer": 0.0,
+  "dur": 1.31,
+  "bytes": 6288
+ },
+ {
+  "kind": "w",
+  "key": "lend-sb-sth~ce942e62",
   "text": "lend somebody something.",
   "asr": "Next word, lend somebody something.",
   "wer": 0.0,
   "dur": 1.24,
-  "bytes": 6816
+  "bytes": 6648
  },
  {
   "kind": "w",
-  "key": "be-lucky-to-do-sth",
+  "key": "be-lucky-to-do-sth~f738cc53",
   "text": "be lucky to do something.",
   "asr": "Next word, be lucky to do something.",
   "wer": 0.0,
   "dur": 1.32,
-  "bytes": 7176
+  "bytes": 7200
  },
  {
   "kind": "w",
-  "key": "have-sb-as",
+  "key": "have-sb-as~c99672fa",
   "text": "have somebody as.",
   "asr": "Next word, have somebody as",
   "wer": 0.0,
   "dur": 1.09,
-  "bytes": 6288
+  "bytes": 6072
+ },
+ {
+  "kind": "w",
+  "key": "years-old~ffd138fc",
+  "text": "something years old.",
+  "asr": "Next word, something years old.",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 6336
  },
  {
   "kind": "w",
@@ -313,6 +709,15 @@
   "wer": 0.0,
   "dur": 0.99,
   "bytes": 4896
+ },
+ {
+  "kind": "w",
+  "key": "like-doing-sth~55403fe6",
+  "text": "like doing something.",
+  "asr": "Next word, like doing something.",
+  "wer": 0.0,
+  "dur": 1.17,
+  "bytes": 5784
  },
  {
   "kind": "s",
@@ -371,47 +776,47 @@
  {
   "kind": "s",
   "key": "680b153a",
-  "text": "eight thirty a.m. to nine twenty a.m. Visit the library and the science building.",
+  "text": "eight thirty a.m. to nine twenty a.m. . Visit the library and the science building.",
   "asr": "8.30 a.m. to 9.20 a.m. Visit the library and the science building.",
   "wer": 0.0,
-  "dur": 4.84,
-  "bytes": 22728
+  "dur": 4.99,
+  "bytes": 23040
  },
  {
   "kind": "s",
   "key": "c27763d7",
-  "text": "nine thirty a.m. to eleven a.m. Have classes with your children.",
-  "asr": "9.30 a.m. to 11 a.m. have classes with your children.",
+  "text": "nine thirty a.m. to eleven a.m. . Have classes with your children.",
+  "asr": "9.30 a.m. to 11 a.m. Have classes with your children.",
   "wer": 0.0,
-  "dur": 4.19,
-  "bytes": 19968
+  "dur": 4.27,
+  "bytes": 20472
  },
  {
   "kind": "s",
   "key": "2edc2655",
-  "text": "eleven thirty a.m. to twelve thirty p.m. Have lunch in the dining hall.",
+  "text": "eleven thirty a.m. to twelve thirty p.m. . Have lunch in the dining hall.",
   "asr": "11.30 a.m. to 12.30 p.m. have lunch in the dining hall.",
   "wer": 0.0,
-  "dur": 4.51,
-  "bytes": 20544
+  "dur": 4.68,
+  "bytes": 21792
  },
  {
   "kind": "s",
   "key": "9ccc7aa6",
-  "text": "one p.m. to one forty-five p.m. Have a talk with your children's teachers.",
-  "asr": "1 p.m. to 1.45 p.m. Have a talk with your children's teachers.",
+  "text": "one p.m. to one forty-five p.m. . Have a talk with your children's teachers.",
+  "asr": "1 p.m. to 1 45 p.m. Have a talk with your children's teachers.",
   "wer": 0.0,
-  "dur": 4.84,
-  "bytes": 22776
+  "dur": 4.82,
+  "bytes": 22488
  },
  {
   "kind": "s",
   "key": "29c1e2de",
-  "text": "two p.m. to four p.m. Play family sports games in the playground.",
-  "asr": "2 p.m. to 4 p.m. play, family sports games in the playground.",
+  "text": "two p.m. to four p.m. . Play family sports games in the playground.",
+  "asr": "2 p.m. to 4 p.m. Play family sports games in the playground.",
   "wer": 0.0,
-  "dur": 4.31,
-  "bytes": 20352
+  "dur": 4.48,
+  "bytes": 20400
  },
  {
   "kind": "s",
@@ -1361,11 +1766,11 @@
  {
   "kind": "s",
   "key": "6dd0fb85",
-  "text": "\"0531 Teen Maker\" in Xinglong Park, Jinan.",
-  "asr": "531 Teen Maker, in Xinglong Park, Jinan.",
+  "text": "\"zero five three one Teen Maker\" in Xinglong Park, Jinan.",
+  "asr": "0-5-3-1 Teen Maker in Xinglong Park, Jinan.",
   "wer": 0.0,
-  "dur": 3.37,
-  "bytes": 15504
+  "dur": 3.76,
+  "bytes": 17688
  },
  {
   "kind": "s",
@@ -1379,11 +1784,11 @@
  {
   "kind": "s",
   "key": "a139ac68",
-  "text": "It is called \"0531 Teen Maker\".",
-  "asr": "It is called 531 Teen Maker.",
+  "text": "It is called \"zero five three one Teen Maker\".",
+  "asr": "It is called zero five three one teen maker.",
   "wer": 0.0,
-  "dur": 2.6,
-  "bytes": 12384
+  "dur": 2.87,
+  "bytes": 14040
  },
  {
   "kind": "s",
@@ -1599,7 +2004,7 @@
   "asr": "so I often read books in my room.",
   "wer": 0.0,
   "dur": 1.95,
-  "bytes": 9168
+  "bytes": 9240
  },
  {
   "kind": "s",

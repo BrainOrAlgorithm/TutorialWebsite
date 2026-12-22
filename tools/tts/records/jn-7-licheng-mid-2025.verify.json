@@ -10,6 +10,24 @@
  },
  {
   "kind": "w",
+  "key": "tidy",
+  "text": "tidy.",
+  "asr": "Next word, tidy.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 3240
+ },
+ {
+  "kind": "w",
+  "key": "of-course",
+  "text": "of course.",
+  "asr": "Next word, of course.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 4032
+ },
+ {
+  "kind": "w",
   "key": "on-the-left",
   "text": "on the left.",
   "asr": "Next word, on the left.",
@@ -25,6 +43,15 @@
   "wer": 0.0,
   "dur": 0.61,
   "bytes": 2856
+ },
+ {
+  "kind": "w",
+  "key": "cd~7ada1982",
+  "text": "CD.",
+  "asr": "Next word, CD.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3432
  },
  {
   "kind": "w",
@@ -46,6 +73,42 @@
  },
  {
   "kind": "w",
+  "key": "a-m~5064632d",
+  "text": "a.m.",
+  "asr": "Next word, A.M.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3168
+ },
+ {
+  "kind": "w",
+  "key": "p-m~f729eadc",
+  "text": "p.m.",
+  "asr": "Next word, PM.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3264
+ },
+ {
+  "kind": "w",
+  "key": "october~ecf21807",
+  "text": "October.",
+  "asr": "Next word, October.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3624
+ },
+ {
+  "kind": "w",
+  "key": "kid",
+  "text": "kid.",
+  "asr": "Next word, kid.",
+  "wer": 0.0,
+  "dur": 0.55,
+  "bytes": 2568
+ },
+ {
+  "kind": "w",
   "key": "pig",
   "text": "pig.",
   "asr": "Next word, pig.",
@@ -64,6 +127,24 @@
  },
  {
   "kind": "w",
+  "key": "call-sb-at~6ea124e9",
+  "text": "call somebody at.",
+  "asr": "Next word, call somebody at.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5592
+ },
+ {
+  "kind": "w",
+  "key": "explore",
+  "text": "explore.",
+  "asr": "Next word, explore.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3552
+ },
+ {
+  "kind": "w",
   "key": "lion",
   "text": "lion.",
   "asr": "Next word, lion.",
@@ -73,12 +154,12 @@
  },
  {
   "kind": "w",
-  "key": "south-africa",
+  "key": "south-africa~af086de8",
   "text": "South Africa.",
   "asr": "Next word, South Africa.",
   "wer": 0.0,
   "dur": 1.03,
-  "bytes": 5376
+  "bytes": 5880
  },
  {
   "kind": "w",
@@ -109,12 +190,30 @@
  },
  {
   "kind": "w",
+  "key": "take-into~e45ac9ca",
+  "text": "take something into something.",
+  "asr": "Next word, take something into something.",
+  "wer": 0.0,
+  "dur": 1.41,
+  "bytes": 7944
+ },
+ {
+  "kind": "w",
   "key": "be-away-from",
   "text": "be away from.",
   "asr": "Next word, be away from.",
   "wer": 0.0,
   "dur": 0.89,
   "bytes": 4464
+ },
+ {
+  "kind": "w",
+  "key": "enough",
+  "text": "enough.",
+  "asr": "Next word, enough.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3480
  },
  {
   "kind": "w",
@@ -136,6 +235,33 @@
  },
  {
   "kind": "w",
+  "key": "through",
+  "text": "through.",
+  "asr": "Next word, through.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 2976
+ },
+ {
+  "kind": "w",
+  "key": "growth",
+  "text": "growth.",
+  "asr": "Next word, growth.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 2952
+ },
+ {
+  "kind": "w",
+  "key": "round",
+  "text": "round.",
+  "asr": "Next word, round.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3144
+ },
+ {
+  "kind": "w",
   "key": "petal",
   "text": "petal.",
   "asr": "Next word, pedal.",
@@ -154,12 +280,12 @@
  },
  {
   "kind": "w",
-  "key": "turn-into",
+  "key": "turn-into~c6389136",
   "text": "turn something into something.",
   "asr": "Next word, turn something into something.",
   "wer": 0.0,
-  "dur": 1.4,
-  "bytes": 7632
+  "dur": 1.39,
+  "bytes": 7824
  },
  {
   "kind": "w",
@@ -190,12 +316,21 @@
  },
  {
   "kind": "w",
-  "key": "use-for",
+  "key": "use-for~56a74acd",
   "text": "use something for something.",
   "asr": "Next word, use something for something.",
   "wer": 0.0,
   "dur": 1.33,
-  "bytes": 7296
+  "bytes": 7248
+ },
+ {
+  "kind": "w",
+  "key": "earth~f7ee9777",
+  "text": "Earth.",
+  "asr": "Next word, Earth.",
+  "wer": 0.0,
+  "dur": 0.6,
+  "bytes": 2760
  },
  {
   "kind": "w",
@@ -205,6 +340,51 @@
   "wer": 0.333,
   "dur": 1.07,
   "bytes": 5448
+ },
+ {
+  "kind": "w",
+  "key": "beauty",
+  "text": "beauty.",
+  "asr": "Next word, beauty.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3144
+ },
+ {
+  "kind": "w",
+  "key": "take-care-of",
+  "text": "take care of.",
+  "asr": "Next word. Take care of.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4368
+ },
+ {
+  "kind": "w",
+  "key": "turn-into~0d455110",
+  "text": "turn something into something.",
+  "asr": "Next word, turn something into something.",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 7728
+ },
+ {
+  "kind": "w",
+  "key": "national-day~12de7e4d",
+  "text": "National Day.",
+  "asr": "Next word, National Day.",
+  "wer": 0.0,
+  "dur": 1.0,
+  "bytes": 4752
+ },
+ {
+  "kind": "w",
+  "key": "it-s-time-to-do-sth~e53add70",
+  "text": "It's time to do something.",
+  "asr": "Next word. It's time to do something.",
+  "wer": 0.0,
+  "dur": 1.32,
+  "bytes": 6792
  },
  {
   "kind": "w",
@@ -253,39 +433,165 @@
  },
  {
   "kind": "w",
-  "key": "father-son",
+  "key": "free",
+  "text": "free.",
+  "asr": "Next word, free.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
+  "key": "relax",
+  "text": "relax.",
+  "asr": "Next word, relax.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3864
+ },
+ {
+  "kind": "w",
+  "key": "father-son~5ef26816",
   "text": "father-son.",
   "asr": "Next word, father-son.",
   "wer": 0.0,
-  "dur": 0.85,
-  "bytes": 4440
+  "dur": 0.84,
+  "bytes": 4608
+ },
+ {
+  "kind": "w",
+  "key": "different",
+  "text": "different.",
+  "asr": "Next word, different.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
+  "key": "history",
+  "text": "history.",
+  "asr": "Next word, history.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3576
  },
  {
   "kind": "w",
   "key": "learn-from",
   "text": "learn from.",
-  "asr": "Next word, learn something from something.",
-  "wer": 1.0,
-  "dur": 1.46,
-  "bytes": 7512
+  "asr": "Next word, learn from.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3816
  },
  {
   "kind": "w",
-  "key": "see-you-tomorrow",
+  "key": "more-than~c9af9b37",
+  "text": "more something than something.",
+  "asr": "Next word, more something than something.",
+  "wer": 0.0,
+  "dur": 1.34,
+  "bytes": 6864
+ },
+ {
+  "kind": "w",
+  "key": "what-s-like~acac49b3",
+  "text": "What's something like?",
+  "asr": "Next word, what's something like?",
+  "wer": 0.0,
+  "dur": 1.04,
+  "bytes": 5400
+ },
+ {
+  "kind": "w",
+  "key": "sound",
+  "text": "sound.",
+  "asr": "Next word, sound.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "like-best~6135f54e",
+  "text": "like something best.",
+  "asr": "Next word, like something best.",
+  "wer": 0.0,
+  "dur": 1.06,
+  "bytes": 5880
+ },
+ {
+  "kind": "w",
+  "key": "library",
+  "text": "library.",
+  "asr": "Next word, library.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
+  "key": "all-kinds-of",
+  "text": "all kinds of.",
+  "asr": "Next word. All kinds of.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 4968
+ },
+ {
+  "kind": "w",
+  "key": "see-you-tomorrow~557fef14",
   "text": "See you tomorrow.",
   "asr": "Next word. See you tomorrow.",
   "wer": 0.0,
   "dur": 0.92,
-  "bytes": 4632
+  "bytes": 4584
  },
  {
   "kind": "w",
-  "key": "english",
+  "key": "see-you~75735f9f",
+  "text": "See you.",
+  "asr": "Next word, see you.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "what-s-like~500c7963",
+  "text": "What's something like?",
+  "asr": "Next word, what's something like?",
+  "wer": 0.0,
+  "dur": 1.05,
+  "bytes": 5280
+ },
+ {
+  "kind": "w",
+  "key": "like-best~79559924",
+  "text": "like something best.",
+  "asr": "Next word, like something best.",
+  "wer": 0.0,
+  "dur": 1.06,
+  "bytes": 5712
+ },
+ {
+  "kind": "w",
+  "key": "english~1b9ae0bb",
   "text": "English.",
   "asr": "Next word, English.",
   "wer": 0.0,
   "dur": 0.67,
-  "bytes": 3624
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
+  "key": "saturday~0e68b936",
+  "text": "Saturday.",
+  "asr": "Next word, Saturday.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 4008
  },
  {
   "kind": "w",
@@ -318,19 +624,55 @@
   "kind": "w",
   "key": "so",
   "text": "so.",
-  "asr": "Next word. So auxiliary verb subject.",
-  "wer": 3.0,
-  "dur": 1.91,
-  "bytes": 9240
+  "asr": "Next word. So.",
+  "wer": 0.0,
+  "dur": 0.53,
+  "bytes": 2544
  },
  {
   "kind": "w",
-  "key": "why-not-do-sth",
+  "key": "one-day",
+  "text": "one day.",
+  "asr": "Next word, one day.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
+  "key": "why-not-do-sth~6816a4ed",
   "text": "Why not do something?",
   "asr": "Next word. Why not do something?",
   "wer": 0.0,
   "dur": 1.18,
-  "bytes": 5808
+  "bytes": 6000
+ },
+ {
+  "kind": "w",
+  "key": "change",
+  "text": "change.",
+  "asr": "Next word. Change.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3384
+ },
+ {
+  "kind": "w",
+  "key": "notice",
+  "text": "notice.",
+  "asr": "Next word. Notice.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3960
+ },
+ {
+  "kind": "w",
+  "key": "chinese-chess~ce87f1d8",
+  "text": "Chinese chess.",
+  "asr": "Next word, Chinese chess.",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 5544
  },
  {
   "kind": "w",
@@ -343,6 +685,15 @@
  },
  {
   "kind": "w",
+  "key": "call-sb~66d0422c",
+  "text": "call somebody.",
+  "asr": "Next word, call somebody.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4560
+ },
+ {
+  "kind": "w",
   "key": "go-to-class",
   "text": "go to class.",
   "asr": "Next word. Go to class.",
@@ -352,21 +703,57 @@
  },
  {
   "kind": "w",
-  "key": "every-monday",
-  "text": "every Monday.",
-  "asr": "Next word, every Monday.",
+  "key": "class-teacher",
+  "text": "class teacher.",
+  "asr": "Next word, class teacher.",
   "wer": 0.0,
-  "dur": 0.92,
-  "bytes": 4656
+  "dur": 0.89,
+  "bytes": 4704
  },
  {
   "kind": "w",
-  "key": "do-one-s-homework",
+  "key": "every-monday~7fc84c7c",
+  "text": "every Monday.",
+  "asr": "Next word, every Monday.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 4632
+ },
+ {
+  "kind": "w",
+  "key": "let-sb-do-sth~c7a0b871",
+  "text": "let somebody do something.",
+  "asr": "Next word, let somebody do something.",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 7104
+ },
+ {
+  "kind": "w",
+  "key": "tell-sb-about-sth~72b34337",
+  "text": "tell somebody about something.",
+  "asr": "Next word, tell somebody about something.",
+  "wer": 0.0,
+  "dur": 1.42,
+  "bytes": 7296
+ },
+ {
+  "kind": "w",
+  "key": "love-doing-sth~a86aef4f",
+  "text": "love doing something.",
+  "asr": "Next word, love doing something.",
+  "wer": 0.0,
+  "dur": 1.23,
+  "bytes": 6168
+ },
+ {
+  "kind": "w",
+  "key": "do-one-s-homework~d17a14a4",
   "text": "do one's homework.",
   "asr": "Next word, do one's homework.",
   "wer": 0.0,
   "dur": 0.89,
-  "bytes": 4488
+  "bytes": 4464
  },
  {
   "kind": "w",
@@ -376,6 +763,15 @@
   "wer": 0.0,
   "dur": 0.98,
   "bytes": 4824
+ },
+ {
+  "kind": "w",
+  "key": "wake-sb-up~2ba59889",
+  "text": "wake somebody up.",
+  "asr": "Next word. Wake somebody up.",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 5112
  },
  {
   "kind": "w",

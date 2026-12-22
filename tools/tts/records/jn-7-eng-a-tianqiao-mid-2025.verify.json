@@ -28,6 +28,15 @@
  },
  {
   "kind": "w",
+  "key": "here-is~a32879ff",
+  "text": "here is.",
+  "asr": "Next word. Here is.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
   "key": "friend",
   "text": "friend.",
   "asr": "Next word, friend.",
@@ -52,6 +61,15 @@
   "wer": 0.0,
   "dur": 0.51,
   "bytes": 2592
+ },
+ {
+  "kind": "w",
+  "key": "england~a2a8f2aa",
+  "text": "England.",
+  "asr": "Next word, England.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3432
  },
  {
   "kind": "w",
@@ -91,6 +109,15 @@
  },
  {
   "kind": "w",
+  "key": "ping-pong~fe41768e",
+  "text": "ping-pong.",
+  "asr": "Next word, ping pong.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
   "key": "family-name",
   "text": "family name.",
   "asr": "Next word, family name.",
@@ -100,12 +127,12 @@
  },
  {
   "kind": "w",
-  "key": "welcome-to",
+  "key": "welcome-to~5c6db80e",
   "text": "welcome to.",
   "asr": "Next word, welcome to.",
   "wer": 0.0,
-  "dur": 0.95,
-  "bytes": 4440
+  "dur": 0.94,
+  "bytes": 4392
  },
  {
   "kind": "w",
@@ -154,12 +181,30 @@
  },
  {
   "kind": "w",
-  "key": "make-a-house-for",
+  "key": "make-a-house-for~9cd998b1",
   "text": "make a house for.",
   "asr": "Next word, make a house for.",
   "wer": 0.0,
   "dur": 0.98,
+  "bytes": 4848
+ },
+ {
+  "kind": "w",
+  "key": "pe-class~4e5c4e4a",
+  "text": "PE class.",
+  "asr": "Next word, PE class.",
+  "wer": 0.0,
+  "dur": 0.93,
   "bytes": 4872
+ },
+ {
+  "kind": "w",
+  "key": "what-s-like~acac49b3",
+  "text": "What’s something like?",
+  "asr": "Next word, what's something like?",
+  "wer": 0.0,
+  "dur": 1.04,
+  "bytes": 5400
  },
  {
   "kind": "w",
@@ -199,6 +244,15 @@
  },
  {
   "kind": "w",
+  "key": "it-s-time-for-sth~e756f5d5",
+  "text": "it’s time for something.",
+  "asr": "Next word. It's time for something.",
+  "wer": 0.0,
+  "dur": 1.24,
+  "bytes": 6672
+ },
+ {
+  "kind": "w",
   "key": "go-home",
   "text": "go home.",
   "asr": "Next word. Go home.",
@@ -208,12 +262,12 @@
  },
  {
   "kind": "w",
-  "key": "get-an-a",
+  "key": "get-an-a~29da1e59",
   "text": "get an A.",
-  "asr": "Next word. Get an A.",
+  "asr": "Next word, get an A.",
   "wer": 0.0,
   "dur": 0.66,
-  "bytes": 3264
+  "bytes": 3336
  },
  {
   "kind": "w",
@@ -232,6 +286,15 @@
   "wer": 0.0,
   "dur": 0.99,
   "bytes": 4992
+ },
+ {
+  "kind": "w",
+  "key": "free-time",
+  "text": "free time.",
+  "asr": "Next word, free time.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4200
  },
  {
   "kind": "w",
@@ -271,12 +334,30 @@
  },
  {
   "kind": "w",
-  "key": "keep-adj",
-  "text": "keep, something.",
-  "asr": "Next word, keep something.",
+  "key": "keep-adj~91411494",
+  "text": "keep, something, adjective.",
+  "asr": "Next word. Keep something adjective.",
   "wer": 0.0,
-  "dur": 0.96,
-  "bytes": 4584
+  "dur": 1.46,
+  "bytes": 7488
+ },
+ {
+  "kind": "w",
+  "key": "clean-up",
+  "text": "clean up.",
+  "asr": "Next word, clean up.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3240
+ },
+ {
+  "kind": "w",
+  "key": "make-sb-adj~95715af6",
+  "text": "make somebody.",
+  "asr": "Next word, make somebody.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4440
  },
  {
   "kind": "w",
@@ -325,12 +406,21 @@
  },
  {
   "kind": "w",
-  "key": "how-are-you",
+  "key": "how-are-you~73b95561",
   "text": "How are you?",
   "asr": "Next word. How are you?",
   "wer": 0.0,
   "dur": 0.7,
-  "bytes": 3408
+  "bytes": 3432
+ },
+ {
+  "kind": "w",
+  "key": "what-about~0cf9d6dd",
+  "text": "What about something?",
+  "asr": "Next word, what about something?",
+  "wer": 0.0,
+  "dur": 1.08,
+  "bytes": 5304
  },
  {
   "kind": "w",
@@ -352,6 +442,15 @@
  },
  {
   "kind": "w",
+  "key": "i-see~cf4071cb",
+  "text": "I see.",
+  "asr": "Next word, I see.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 3144
+ },
+ {
+  "kind": "w",
   "key": "spell",
   "text": "spell.",
   "asr": "Next word, spell.",
@@ -361,21 +460,48 @@
  },
  {
   "kind": "w",
-  "key": "have-a-good-day",
+  "key": "have-a-good-day~4032b5ce",
   "text": "Have a good day!",
   "asr": "Next word. Have a good day.",
   "wer": 0.0,
   "dur": 0.97,
-  "bytes": 4464
+  "bytes": 4632
  },
  {
   "kind": "w",
-  "key": "the-smiths",
+  "key": "what-about-you~7aa8c476",
+  "text": "What about you?",
+  "asr": "Next word. What about you?",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4416
+ },
+ {
+  "kind": "w",
+  "key": "the-smiths~7008f97c",
   "text": "the Smiths.",
   "asr": "Next word, the Smiths.",
   "wer": 0.0,
   "dur": 0.76,
-  "bytes": 4200
+  "bytes": 4176
+ },
+ {
+  "kind": "w",
+  "key": "canada~5cf10bfb",
+  "text": "Canada.",
+  "asr": "Next word, Canada.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3528
+ },
+ {
+  "kind": "w",
+  "key": "mrs~49832757",
+  "text": "Mrs.",
+  "asr": "Next word. Mrs.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3480
  },
  {
   "kind": "w",
@@ -406,6 +532,15 @@
  },
  {
   "kind": "w",
+  "key": "chinese-chess~ce87f1d8",
+  "text": "Chinese chess.",
+  "asr": "Next word, Chinese chess.",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 5544
+ },
+ {
+  "kind": "w",
   "key": "all",
   "text": "all.",
   "asr": "Next word, all.",
@@ -415,21 +550,39 @@
  },
  {
   "kind": "w",
-  "key": "in-chinese",
-  "text": "in Chinese.",
-  "asr": "Next word, in Chinese.",
+  "key": "play-chinese-chess~e1625804",
+  "text": "play Chinese chess.",
+  "asr": "Next word. Play Chinese chess.",
   "wer": 0.0,
-  "dur": 0.9,
-  "bytes": 4584
+  "dur": 1.23,
+  "bytes": 6744
  },
  {
   "kind": "w",
-  "key": "id-card",
+  "key": "in-chinese~36c6cebd",
+  "text": "in Chinese.",
+  "asr": "Next word, in Chinese.",
+  "wer": 0.0,
+  "dur": 0.91,
+  "bytes": 4920
+ },
+ {
+  "kind": "w",
+  "key": "miss~cf71b0f9",
+  "text": "Miss.",
+  "asr": "Next word, miss.",
+  "wer": 0.0,
+  "dur": 0.56,
+  "bytes": 3120
+ },
+ {
+  "kind": "w",
+  "key": "id-card~0d416c3e",
   "text": "ID card.",
   "asr": "Next word, ID card.",
   "wer": 0.0,
   "dur": 0.89,
-  "bytes": 4224
+  "bytes": 4176
  },
  {
   "kind": "w",
@@ -460,12 +613,39 @@
  },
  {
   "kind": "w",
-  "key": "ms",
+  "key": "ms~55dfef71",
   "text": "Ms.",
   "asr": "Next word, Ms.",
   "wer": 0.0,
   "dur": 0.46,
   "bytes": 2472
+ },
+ {
+  "kind": "w",
+  "key": "let-sb-do-sth~c7a0b871",
+  "text": "let somebody do something.",
+  "asr": "Next word, let somebody do something.",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 7104
+ },
+ {
+  "kind": "w",
+  "key": "tell-sb-about-sth~72b34337",
+  "text": "tell somebody about something.",
+  "asr": "Next word, tell somebody about something.",
+  "wer": 0.0,
+  "dur": 1.42,
+  "bytes": 7296
+ },
+ {
+  "kind": "w",
+  "key": "years-old~1ebba136",
+  "text": "something years old.",
+  "asr": "Next word, something years old.",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 6216
  },
  {
   "kind": "w",
@@ -478,48 +658,93 @@
  },
  {
   "kind": "w",
-  "key": "english-teacher",
+  "key": "english-teacher~2ae9d7d1",
   "text": "English teacher.",
   "asr": "Next word, English teacher.",
   "wer": 0.0,
   "dur": 0.96,
-  "bytes": 5064
+  "bytes": 5040
  },
  {
   "kind": "w",
-  "key": "be-in-grade-7",
+  "key": "can-t-wait-to-do-sth~504d3ad2",
+  "text": "can't wait to do something.",
+  "asr": "Next word. Can't wait to do something.",
+  "wer": 0.0,
+  "dur": 1.28,
+  "bytes": 6816
+ },
+ {
+  "kind": "w",
+  "key": "years-old~74a7e2e2",
+  "text": "something years old.",
+  "asr": "Next word, something years old.",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 6312
+ },
+ {
+  "kind": "w",
+  "key": "be-in-grade-7~3178de29",
   "text": "be in Grade 7.",
-  "asr": "Next word. Be in grade 7.",
+  "asr": "Next word, be in grade 7.",
   "wer": 0.0,
   "dur": 1.08,
-  "bytes": 5448
- },
- {
-  "kind": "w",
-  "key": "an-english-teacher",
-  "text": "an English teacher.",
-  "asr": "Next word, an English teacher.",
-  "wer": 0.0,
-  "dur": 1.06,
   "bytes": 5472
  },
  {
   "kind": "w",
-  "key": "have-sth-ready-for-sb",
+  "key": "play-ping-pong~ffecf27a",
+  "text": "play ping-pong.",
+  "asr": "Next word, play ping pong.",
+  "wer": 0.0,
+  "dur": 1.0,
+  "bytes": 4752
+ },
+ {
+  "kind": "w",
+  "key": "an-english-teacher~4d623e58",
+  "text": "an English teacher.",
+  "asr": "Next word, an English teacher.",
+  "wer": 0.0,
+  "dur": 1.06,
+  "bytes": 5448
+ },
+ {
+  "kind": "w",
+  "key": "have-sth-ready-for-sb~2635a8a1",
   "text": "have something ready for somebody.",
   "asr": "Next word, have something ready for somebody.",
   "wer": 0.0,
   "dur": 1.56,
-  "bytes": 9024
+  "bytes": 9096
  },
  {
   "kind": "w",
-  "key": "there-are-people-in-my-family",
+  "key": "can-t-wait-to-do~2c2361c5",
+  "text": "can't wait to do.",
+  "asr": "Next word. Can't wait to do.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 4632
+ },
+ {
+  "kind": "w",
+  "key": "there-are-people-in-my-family~a7dc4191",
   "text": "There are something people in my family.",
   "asr": "Next word, there are something people in my family.",
   "wer": 0.0,
   "dur": 1.73,
-  "bytes": 8712
+  "bytes": 8808
+ },
+ {
+  "kind": "w",
+  "key": "like-doing-sth~55403fe6",
+  "text": "like doing something.",
+  "asr": "Next word, like doing something.",
+  "wer": 0.0,
+  "dur": 1.17,
+  "bytes": 5784
  },
  {
   "kind": "s",
@@ -578,11 +803,11 @@
  {
   "kind": "s",
   "key": "fd82ded1",
-  "text": "Date of birth: 2011-9-1.",
-  "asr": "Date of birth, 2011-91.",
+  "text": "Date of birth: September 1st, 2011.",
+  "asr": "Date of birth, September 1, 2011.",
   "wer": 0.143,
-  "dur": 2.19,
-  "bytes": 10584
+  "dur": 2.84,
+  "bytes": 13704
  },
  {
   "kind": "s",
@@ -1181,11 +1406,11 @@
  {
   "kind": "s",
   "key": "86274e2b",
-  "text": "Althoughyou can’t change your home often, you can make your home look new.",
-  "asr": "All through you can't change your home often, you can make your home look new.",
-  "wer": 0.231,
-  "dur": 3.61,
-  "bytes": 16728
+  "text": "Although you can’t change your home often, you can make your home look new.",
+  "asr": "Although you can't change your home often, you can make your home look new.",
+  "wer": 0.0,
+  "dur": 3.58,
+  "bytes": 16392
  },
  {
   "kind": "s",
@@ -1217,11 +1442,11 @@
  {
   "kind": "s",
   "key": "0b6e6007",
-  "text": "Do you want a comfortablehome?",
+  "text": "Do you want a comfortable home?",
   "asr": "Do you want a comfortable home?",
-  "wer": 0.4,
-  "dur": 1.61,
-  "bytes": 7824
+  "wer": 0.0,
+  "dur": 1.72,
+  "bytes": 8232
  },
  {
   "kind": "s",
@@ -1244,11 +1469,11 @@
  {
   "kind": "s",
   "key": "ac44fcb1",
-  "text": "Keep a petat home.",
+  "text": "Keep a pet at home.",
   "asr": "Keep a pet at home.",
-  "wer": 0.5,
-  "dur": 1.21,
-  "bytes": 5904
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 5832
  },
  {
   "kind": "s",
@@ -1316,11 +1541,11 @@
  {
   "kind": "s",
   "key": "52e8f652",
-  "text": "They can let you have freshair.",
-  "asr": "they can let you have fresh air.",
-  "wer": 0.333,
-  "dur": 1.62,
-  "bytes": 8040
+  "text": "They can let you have fresh air.",
+  "asr": "They can let you have fresh air.",
+  "wer": 0.0,
+  "dur": 1.67,
+  "bytes": 8304
  },
  {
   "kind": "s",

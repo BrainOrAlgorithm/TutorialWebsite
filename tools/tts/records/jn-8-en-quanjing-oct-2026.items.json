@@ -74,10 +74,10 @@
    "kind": "w",
    "w": "spend ... doing sth.",
    "pos": "phr.",
-   "key": "spend-doing-sth",
+   "key": "spend-doing-sth~1a0c0173",
    "text": "spend something doing something.",
    "ps": "spˈɛnd sˈʌmθˌɪŋ dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/spend-doing-sth.mp3"
+   "file": "audio/w/spend-doing-sth~1a0c0173.mp3"
   },
   {
    "kind": "w",
@@ -155,10 +155,10 @@
    "kind": "w",
    "w": "Antarctic",
    "pos": "adj.",
-   "key": "antarctic",
+   "key": "antarctic~1d162026",
    "text": "Antarctic.",
    "ps": "æntˈɑɹktɪk .",
-   "file": "audio/w/antarctic.mp3"
+   "file": "audio/w/antarctic~1d162026.mp3"
   },
   {
    "kind": "w",
@@ -191,10 +191,10 @@
    "kind": "w",
    "w": "Antarctica",
    "pos": "n.",
-   "key": "antarctica",
+   "key": "antarctica~10d4cfc5",
    "text": "Antarctica.",
    "ps": "æntˈɑɹktəkə .",
-   "file": "audio/w/antarctica.mp3"
+   "file": "audio/w/antarctica~10d4cfc5.mp3"
   },
   {
    "kind": "w",
@@ -290,10 +290,10 @@
    "kind": "w",
    "w": "describe ... as",
    "pos": "phr.",
-   "key": "describe-as",
+   "key": "describe-as~7d733116",
    "text": "describe something as something.",
    "ps": "dəskɹˈIb sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
-   "file": "audio/w/describe-as.mp3"
+   "file": "audio/w/describe-as~7d733116.mp3"
   },
   {
    "kind": "w",
@@ -353,10 +353,10 @@
    "kind": "w",
    "w": "make ... into",
    "pos": "phr.",
-   "key": "make-into",
+   "key": "make-into~d7b10e99",
    "text": "make something into something.",
    "ps": "mˌAk sˈʌmθˌɪŋ ˈɪntu sˈʌmθˌɪŋ .",
-   "file": "audio/w/make-into.mp3"
+   "file": "audio/w/make-into~d7b10e99.mp3"
   },
   {
    "kind": "w",
@@ -452,10 +452,10 @@
    "kind": "w",
    "w": "Antarctica",
    "pos": "",
-   "key": "antarctica",
+   "key": "antarctica~10d4cfc5",
    "text": "Antarctica.",
    "ps": "æntˈɑɹktəkə .",
-   "file": "audio/w/antarctica.mp3"
+   "file": "audio/w/antarctica~10d4cfc5.mp3"
   },
   {
    "kind": "w",
@@ -830,10 +830,10 @@
    "kind": "w",
    "w": "send ... to",
    "pos": "phr.",
-   "key": "send-to",
+   "key": "send-to~7907a52e",
    "text": "send something to something.",
    "ps": "sˈɛnd sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
-   "file": "audio/w/send-to.mp3"
+   "file": "audio/w/send-to~7907a52e.mp3"
   },
   {
    "kind": "w",
@@ -1163,10 +1163,10 @@
    "kind": "w",
    "w": "in one's eyes",
    "pos": "phr.",
-   "key": "in-one-s-eyes",
+   "key": "in-one-s-eyes~882d666e",
    "text": "in one's eyes.",
    "ps": "ɪn wˈʌnz ˈIz .",
-   "file": "audio/w/in-one-s-eyes.mp3"
+   "file": "audio/w/in-one-s-eyes~882d666e.mp3"
   },
   {
    "kind": "w",
@@ -1208,10 +1208,10 @@
    "kind": "w",
    "w": "to one's surprise",
    "pos": "phr.",
-   "key": "to-one-s-surprise",
+   "key": "to-one-s-surprise~d304b281",
    "text": "to one's surprise.",
    "ps": "tə wˈʌnz səɹpɹˈIz .",
-   "file": "audio/w/to-one-s-surprise.mp3"
+   "file": "audio/w/to-one-s-surprise~d304b281.mp3"
   },
   {
    "kind": "w",
@@ -1316,10 +1316,10 @@
    "kind": "w",
    "w": "Western",
    "pos": "adj.",
-   "key": "western",
+   "key": "western~a2c76b35",
    "text": "Western.",
    "ps": "wˈɛstəɹn .",
-   "file": "audio/w/western.mp3"
+   "file": "audio/w/western~a2c76b35.mp3"
   },
   {
    "kind": "w",
@@ -1397,10 +1397,10 @@
    "kind": "w",
    "w": "Internet user",
    "pos": "phr.",
-   "key": "internet-user",
+   "key": "internet-user~42564557",
    "text": "Internet user.",
    "ps": "ˈɪntəɹnˌɛt jˈuzəɹ .",
-   "file": "audio/w/internet-user.mp3"
+   "file": "audio/w/internet-user~42564557.mp3"
   },
   {
    "kind": "w",
@@ -1514,10 +1514,10 @@
    "kind": "w",
    "w": "Chinese character",
    "pos": "",
-   "key": "chinese-character",
+   "key": "chinese-character~16944277",
    "text": "Chinese character.",
    "ps": "ʧˌInˈiz kˈɛɹəktəɹ .",
-   "file": "audio/w/chinese-character.mp3"
+   "file": "audio/w/chinese-character~16944277.mp3"
   },
   {
    "kind": "w",
@@ -1541,19 +1541,19 @@
    "kind": "w",
    "w": "in one's eyes",
    "pos": "",
-   "key": "in-one-s-eyes",
+   "key": "in-one-s-eyes~882d666e",
    "text": "in one's eyes.",
    "ps": "ɪn wˈʌnz ˈIz .",
-   "file": "audio/w/in-one-s-eyes.mp3"
+   "file": "audio/w/in-one-s-eyes~882d666e.mp3"
   },
   {
    "kind": "w",
    "w": "to one's surprise",
    "pos": "",
-   "key": "to-one-s-surprise",
+   "key": "to-one-s-surprise~d304b281",
    "text": "to one's surprise.",
    "ps": "tə wˈʌnz səɹpɹˈIz .",
-   "file": "audio/w/to-one-s-surprise.mp3"
+   "file": "audio/w/to-one-s-surprise~d304b281.mp3"
   },
   {
    "kind": "w",
@@ -1667,10 +1667,10 @@
    "kind": "w",
    "w": "AI-powered",
    "pos": "adj.",
-   "key": "ai-powered",
+   "key": "ai-powered~80d2c946",
    "text": "AI-powered.",
    "ps": "ˌAIpˈWəɹd .",
-   "file": "audio/w/ai-powered.mp3"
+   "file": "audio/w/ai-powered~80d2c946.mp3"
   },
   {
    "kind": "w",
@@ -1883,10 +1883,10 @@
    "kind": "w",
    "w": "you'd better",
    "pos": "phr.",
-   "key": "you-d-better",
+   "key": "you-d-better~28dbf317",
    "text": "you'd better.",
    "ps": "jud bˈɛTəɹ .",
-   "file": "audio/w/you-d-better.mp3"
+   "file": "audio/w/you-d-better~28dbf317.mp3"
   },
   {
    "kind": "w",
@@ -1910,10 +1910,10 @@
    "kind": "w",
    "w": "sign sb. up for",
    "pos": "phr.",
-   "key": "sign-sb-up-for",
+   "key": "sign-sb-up-for~f35139c9",
    "text": "sign somebody up for.",
    "ps": "sˈIn sˈʌmbədi ˌʌp fɔɹ .",
-   "file": "audio/w/sign-sb-up-for.mp3"
+   "file": "audio/w/sign-sb-up-for~f35139c9.mp3"
   },
   {
    "kind": "w",
@@ -1991,28 +1991,28 @@
    "kind": "w",
    "w": "pre-recorded",
    "pos": "adj.",
-   "key": "pre-recorded",
+   "key": "pre-recorded~c9608591",
    "text": "pre-recorded.",
    "ps": "pɹˌiɹəkˈɔɹdᵻd .",
-   "file": "audio/w/pre-recorded.mp3"
+   "file": "audio/w/pre-recorded~c9608591.mp3"
   },
   {
    "kind": "w",
    "w": "so-called",
    "pos": "adj.",
-   "key": "so-called",
+   "key": "so-called~309cc0c3",
    "text": "so-called.",
    "ps": "sˌOkˈɔld .",
-   "file": "audio/w/so-called.mp3"
+   "file": "audio/w/so-called~309cc0c3.mp3"
   },
   {
    "kind": "w",
    "w": "more of A than B",
    "pos": "phr.",
-   "key": "more-of-a-than-b",
+   "key": "more-of-a-than-b~9a8ae5bb",
    "text": "more of A than B.",
    "ps": "mˈɔɹ ʌv ˈA ðən bˈi",
-   "file": "audio/w/more-of-a-than-b.mp3"
+   "file": "audio/w/more-of-a-than-b~9a8ae5bb.mp3"
   },
   {
    "kind": "w",
@@ -2072,10 +2072,10 @@
    "kind": "w",
    "w": "there is no need for sb. to do",
    "pos": "phr.",
-   "key": "there-is-no-need-for-sb-to-do",
+   "key": "there-is-no-need-for-sb-to-do~a3942b32",
    "text": "there is no need for somebody to do.",
    "ps": "ðɛɹ ɪz nˈO nˈid fɔɹ sˈʌmbədi tə dˈu .",
-   "file": "audio/w/there-is-no-need-for-sb-to-do.mp3"
+   "file": "audio/w/there-is-no-need-for-sb-to-do~a3942b32.mp3"
   },
   {
    "kind": "w",
@@ -2225,10 +2225,10 @@
    "kind": "w",
    "w": "share ... with",
    "pos": "phr.",
-   "key": "share-with",
+   "key": "share-with~66ef2b16",
    "text": "share something with something.",
    "ps": "ʃˈɛɹ sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
-   "file": "audio/w/share-with.mp3"
+   "file": "audio/w/share-with~66ef2b16.mp3"
   },
   {
    "kind": "w",
@@ -2477,10 +2477,10 @@
    "kind": "w",
    "w": "let sb. down",
    "pos": "phr.",
-   "key": "let-sb-down",
+   "key": "let-sb-down~988daee9",
    "text": "let somebody down.",
    "ps": "lˈɛt sˈʌmbədi dˌWn .",
-   "file": "audio/w/let-sb-down.mp3"
+   "file": "audio/w/let-sb-down~988daee9.mp3"
   },
   {
    "kind": "w",
@@ -2594,10 +2594,10 @@
    "kind": "w",
    "w": "put oneself in sb.'s shoes",
    "pos": "phr.",
-   "key": "put-oneself-in-sb-s-shoes",
+   "key": "put-oneself-in-sb-s-shoes~eefb1c98",
    "text": "put oneself in somebody's shoes.",
    "ps": "pˌʊt wˌʌnsˈɛlf ɪn sˈʌmbədiz ʃˈuz .",
-   "file": "audio/w/put-oneself-in-sb-s-shoes.mp3"
+   "file": "audio/w/put-oneself-in-sb-s-shoes~eefb1c98.mp3"
   },
   {
    "kind": "w",
@@ -2612,10 +2612,10 @@
    "kind": "w",
    "w": "both ... and",
    "pos": "phr.",
-   "key": "both-and",
+   "key": "both-and~b00a272d",
    "text": "both something and.",
    "ps": "bˈOθ sˈʌmθˌɪŋ ænd .",
-   "file": "audio/w/both-and.mp3"
+   "file": "audio/w/both-and~b00a272d.mp3"
   },
   {
    "kind": "w",
@@ -2702,10 +2702,10 @@
    "kind": "w",
    "w": "some ..., others ...",
    "pos": "phr.",
-   "key": "some-others",
-   "text": "some ..., others.",
-   "ps": "sˌʌm . . . , ˈʌðəɹz .",
-   "file": "audio/w/some-others.mp3"
+   "key": "some-others~299a280a",
+   "text": "some something, others something.",
+   "ps": "sˌʌm sˈʌmθˌɪŋ , ˈʌðəɹz sˈʌmθˌɪŋ .",
+   "file": "audio/w/some-others~299a280a.mp3"
   },
   {
    "kind": "w",
@@ -2810,10 +2810,10 @@
    "kind": "w",
    "w": "as often as I could",
    "pos": "phr.",
-   "key": "as-often-as-i-could",
+   "key": "as-often-as-i-could~48de1c31",
    "text": "as often as I could.",
    "ps": "æz ˈɔfᵊn æz ˌI kˈʊd .",
-   "file": "audio/w/as-often-as-i-could.mp3"
+   "file": "audio/w/as-often-as-i-could~48de1c31.mp3"
   },
   {
    "kind": "w",
@@ -2882,10 +2882,10 @@
    "kind": "w",
    "w": "take ... for granted",
    "pos": "phr.",
-   "key": "take-for-granted",
+   "key": "take-for-granted~bc40115c",
    "text": "take something for granted.",
    "ps": "tˈAk sˈʌmθˌɪŋ fɔɹ ɡɹˈæntᵻd .",
-   "file": "audio/w/take-for-granted.mp3"
+   "file": "audio/w/take-for-granted~bc40115c.mp3"
   },
   {
    "kind": "w",
@@ -2945,10 +2945,10 @@
    "kind": "w",
    "w": "turn ... into",
    "pos": "phr.",
-   "key": "turn-into",
+   "key": "turn-into~c6389136",
    "text": "turn something into something.",
    "ps": "tˈɜɹn sˈʌmθˌɪŋ ˈɪntu sˈʌmθˌɪŋ .",
-   "file": "audio/w/turn-into.mp3"
+   "file": "audio/w/turn-into~c6389136.mp3"
   },
   {
    "kind": "w",
@@ -2999,10 +2999,10 @@
    "kind": "w",
    "w": "go out of one's way",
    "pos": "phr.",
-   "key": "go-out-of-one-s-way",
+   "key": "go-out-of-one-s-way~c65f982d",
    "text": "go out of one's way.",
    "ps": "ɡˌO ˈWt ʌv wˈʌnz wˈA .",
-   "file": "audio/w/go-out-of-one-s-way.mp3"
+   "file": "audio/w/go-out-of-one-s-way~c65f982d.mp3"
   },
   {
    "kind": "w",
@@ -3035,10 +3035,10 @@
    "kind": "w",
    "w": "let sb. down",
    "pos": "",
-   "key": "let-sb-down",
+   "key": "let-sb-down~988daee9",
    "text": "let somebody down.",
    "ps": "lˈɛt sˈʌmbədi dˌWn .",
-   "file": "audio/w/let-sb-down.mp3"
+   "file": "audio/w/let-sb-down~988daee9.mp3"
   },
   {
    "kind": "w",
@@ -3053,10 +3053,10 @@
    "kind": "w",
    "w": "put oneself in sb.'s shoes",
    "pos": "",
-   "key": "put-oneself-in-sb-s-shoes",
+   "key": "put-oneself-in-sb-s-shoes~eefb1c98",
    "text": "put oneself in somebody's shoes.",
    "ps": "pˌʊt wˌʌnsˈɛlf ɪn sˈʌmbədiz ʃˈuz .",
-   "file": "audio/w/put-oneself-in-sb-s-shoes.mp3"
+   "file": "audio/w/put-oneself-in-sb-s-shoes~eefb1c98.mp3"
   },
   {
    "kind": "w",
@@ -3107,10 +3107,10 @@
    "kind": "w",
    "w": "take ... for granted",
    "pos": "",
-   "key": "take-for-granted",
+   "key": "take-for-granted~bc40115c",
    "text": "take something for granted.",
    "ps": "tˈAk sˈʌmθˌɪŋ fɔɹ ɡɹˈæntᵻd .",
-   "file": "audio/w/take-for-granted.mp3"
+   "file": "audio/w/take-for-granted~bc40115c.mp3"
   },
   {
    "kind": "w",
@@ -3134,19 +3134,19 @@
    "kind": "w",
    "w": "go out of one's way",
    "pos": "",
-   "key": "go-out-of-one-s-way",
+   "key": "go-out-of-one-s-way~c65f982d",
    "text": "go out of one's way.",
    "ps": "ɡˌO ˈWt ʌv wˈʌnz wˈA .",
-   "file": "audio/w/go-out-of-one-s-way.mp3"
+   "file": "audio/w/go-out-of-one-s-way~c65f982d.mp3"
   },
   {
    "kind": "w",
    "w": "Long time no see.",
    "pos": "phr.",
-   "key": "long-time-no-see",
+   "key": "long-time-no-see~e53f3d82",
    "text": "Long time no see.",
    "ps": "lˈɔŋ tˈIm nˈO sˈi .",
-   "file": "audio/w/long-time-no-see.mp3"
+   "file": "audio/w/long-time-no-see~e53f3d82.mp3"
   },
   {
    "kind": "w",
@@ -3251,10 +3251,10 @@
    "kind": "w",
    "w": "What about ...?",
    "pos": "phr.",
-   "key": "what-about",
-   "text": "What about?",
-   "ps": "wˌʌt əbˈWt ?",
-   "file": "audio/w/what-about.mp3"
+   "key": "what-about~0cf9d6dd",
+   "text": "What about something?",
+   "ps": "wˌʌt əbˈWt sˈʌmθˌɪŋ ?",
+   "file": "audio/w/what-about~0cf9d6dd.mp3"
   },
   {
    "kind": "w",
@@ -3305,10 +3305,10 @@
    "kind": "w",
    "w": "Long time no see.",
    "pos": "",
-   "key": "long-time-no-see",
+   "key": "long-time-no-see~e53f3d82",
    "text": "Long time no see.",
    "ps": "lˈɔŋ tˈIm nˈO sˈi .",
-   "file": "audio/w/long-time-no-see.mp3"
+   "file": "audio/w/long-time-no-see~e53f3d82.mp3"
   },
   {
    "kind": "w",
@@ -3377,10 +3377,10 @@
    "kind": "w",
    "w": "What about ...? ……",
    "pos": "",
-   "key": "what-about",
+   "key": "what-about~9d4130b7",
    "text": "What about something?",
    "ps": "wˌʌt əbˈWt sˈʌmθˌɪŋ ?",
-   "file": "audio/w/what-about.mp3"
+   "file": "audio/w/what-about~9d4130b7.mp3"
   },
   {
    "kind": "w",
@@ -3404,10 +3404,10 @@
    "kind": "w",
    "w": "Have a good trip!",
    "pos": "",
-   "key": "have-a-good-trip",
+   "key": "have-a-good-trip~d0460653",
    "text": "Have a good trip!",
    "ps": "hˌæv ɐ ɡˈʊd tɹˈɪp !",
-   "file": "audio/w/have-a-good-trip.mp3"
+   "file": "audio/w/have-a-good-trip~d0460653.mp3"
   },
   {
    "kind": "w",
@@ -3431,10 +3431,10 @@
    "kind": "w",
    "w": "ask sb. to do",
    "pos": "phr.",
-   "key": "ask-sb-to-do",
+   "key": "ask-sb-to-do~6b13ce89",
    "text": "ask somebody to do.",
    "ps": "ˈæsk sˈʌmbədi tə dˈu .",
-   "file": "audio/w/ask-sb-to-do.mp3"
+   "file": "audio/w/ask-sb-to-do~6b13ce89.mp3"
   },
   {
    "kind": "w",
@@ -3512,10 +3512,10 @@
    "kind": "w",
    "w": "not ... at all",
    "pos": "phr.",
-   "key": "not-at-all",
+   "key": "not-at-all~0744bce6",
    "text": "not something at all.",
    "ps": "nˌɑt sˈʌmθˌɪŋ æt ˈɔl .",
-   "file": "audio/w/not-at-all.mp3"
+   "file": "audio/w/not-at-all~0744bce6.mp3"
   },
   {
    "kind": "w",
@@ -3584,10 +3584,10 @@
    "kind": "w",
    "w": "believe one's eyes",
    "pos": "phr.",
-   "key": "believe-one-s-eyes",
+   "key": "believe-one-s-eyes~bfc9a575",
    "text": "believe one's eyes.",
    "ps": "bəlˈiv wˈʌnz ˈIz .",
-   "file": "audio/w/believe-one-s-eyes.mp3"
+   "file": "audio/w/believe-one-s-eyes~bfc9a575.mp3"
   },
   {
    "kind": "w",
@@ -3800,10 +3800,10 @@
    "kind": "w",
    "w": "believe one's eyes",
    "pos": "",
-   "key": "believe-one-s-eyes",
+   "key": "believe-one-s-eyes~bfc9a575",
    "text": "believe one's eyes.",
    "ps": "bəlˈiv wˈʌnz ˈIz .",
-   "file": "audio/w/believe-one-s-eyes.mp3"
+   "file": "audio/w/believe-one-s-eyes~bfc9a575.mp3"
   },
   {
    "kind": "w",
@@ -3872,10 +3872,10 @@
    "kind": "w",
    "w": "between A and B",
    "pos": "",
-   "key": "between-a-and-b",
+   "key": "between-a-and-b~8f89c83f",
    "text": "between A and B.",
    "ps": "bətwˈin ˈA ænd bˈi",
-   "file": "audio/w/between-a-and-b.mp3"
+   "file": "audio/w/between-a-and-b~8f89c83f.mp3"
   },
   {
    "kind": "w",
@@ -4529,19 +4529,19 @@
    "kind": "w",
    "w": "clean-up",
    "pos": "n.",
-   "key": "clean-up",
+   "key": "clean-up~1fe7afec",
    "text": "clean-up.",
    "ps": "klˈinˌʌp .",
-   "file": "audio/w/clean-up.mp3"
+   "file": "audio/w/clean-up~1fe7afec.mp3"
   },
   {
    "kind": "w",
    "w": "Spring Festival",
    "pos": "phr.",
-   "key": "spring-festival",
+   "key": "spring-festival~62b0ab2c",
    "text": "Spring Festival.",
    "ps": "spɹˈɪŋ fˈɛstəvᵊl .",
-   "file": "audio/w/spring-festival.mp3"
+   "file": "audio/w/spring-festival~62b0ab2c.mp3"
   },
   {
    "kind": "w",
@@ -4637,10 +4637,10 @@
    "kind": "w",
    "w": "not just … but …",
    "pos": "phr.",
-   "key": "not-just-but",
-   "text": "not just something but.",
-   "ps": "nˌɑt ʤˈʌst sˈʌmθˌɪŋ bˌʌt .",
-   "file": "audio/w/not-just-but.mp3"
+   "key": "not-just-but~99bbe433",
+   "text": "not just something but something.",
+   "ps": "nˌɑt ʤˈʌst sˈʌmθˌɪŋ bˌʌt sˈʌmθˌɪŋ .",
+   "file": "audio/w/not-just-but~99bbe433.mp3"
   },
   {
    "kind": "w",
@@ -4664,10 +4664,10 @@
    "kind": "w",
    "w": "clean-up",
    "pos": "",
-   "key": "clean-up",
+   "key": "clean-up~1fe7afec",
    "text": "clean-up.",
    "ps": "klˈinˌʌp .",
-   "file": "audio/w/clean-up.mp3"
+   "file": "audio/w/clean-up~1fe7afec.mp3"
   },
   {
    "kind": "w",
@@ -4763,10 +4763,10 @@
    "kind": "w",
    "w": "share … with …",
    "pos": "",
-   "key": "share-with",
-   "text": "share something with.",
-   "ps": "ʃˈɛɹ sˈʌmθˌɪŋ wɪð .",
-   "file": "audio/w/share-with.mp3"
+   "key": "share-with~b9667618",
+   "text": "share something with something.",
+   "ps": "ʃˈɛɹ sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
+   "file": "audio/w/share-with~b9667618.mp3"
   },
   {
    "kind": "w",
@@ -4799,10 +4799,10 @@
    "kind": "w",
    "w": "look + adj.",
    "pos": "phr.",
-   "key": "look-adj",
+   "key": "look-adj~57b97764",
    "text": "look.",
    "ps": "lˈʊk .",
-   "file": "audio/w/look-adj.mp3"
+   "file": "audio/w/look-adj~57b97764.mp3"
   },
   {
    "kind": "w",
@@ -4817,28 +4817,28 @@
    "kind": "w",
    "w": "teach sb. sth.",
    "pos": "phr.",
-   "key": "teach-sb-sth",
+   "key": "teach-sb-sth~df1dd62c",
    "text": "teach somebody something.",
    "ps": "tˈiʧ sˈʌmbədi sˈʌmθˌɪŋ .",
-   "file": "audio/w/teach-sb-sth.mp3"
+   "file": "audio/w/teach-sb-sth~df1dd62c.mp3"
   },
   {
    "kind": "w",
    "w": "the true meaning of …",
    "pos": "phr.",
-   "key": "the-true-meaning-of",
+   "key": "the-true-meaning-of~7d946b68",
    "text": "the true meaning of.",
    "ps": "ðə tɹˈu mˈinɪŋ ʌv .",
-   "file": "audio/w/the-true-meaning-of.mp3"
+   "file": "audio/w/the-true-meaning-of~7d946b68.mp3"
   },
   {
    "kind": "w",
    "w": "share … with sb.",
    "pos": "phr.",
-   "key": "share-with-sb",
+   "key": "share-with-sb~44523c99",
    "text": "share something with somebody.",
    "ps": "ʃˈɛɹ sˈʌmθˌɪŋ wɪð sˈʌmbədi .",
-   "file": "audio/w/share-with-sb.mp3"
+   "file": "audio/w/share-with-sb~44523c99.mp3"
   },
   {
    "kind": "s",
@@ -5207,7 +5207,7 @@
    "key": "d3d6bae7",
    "text": "But to Lena, a 20-year-old student in the US, each one tells its own interesting story.",
    "file": "audio/s/jn-8-en-quanjing-oct-2026/d3d6bae7.mp3",
-   "ps": "bˌʌt tə lˈAnə , ɐ twˈɛnti jˈɪɹ ˈOld stˈudᵊnt ɪn ðə jˌuˈɛs , ˈiʧ wˈʌn tˈɛlz ɪts ˈOn ˈɪntɹəstɪŋ stˈɔɹi ."
+   "ps": "bˌʌt tə lˈinə , ɐ twˈɛnti jˈɪɹ ˈOld stˈudᵊnt ɪn ðə jˌuˈɛs , ˈiʧ wˈʌn tˈɛlz ɪts ˈOn ˈɪntɹəstɪŋ stˈɔɹi ."
   },
   {
    "kind": "s",
@@ -5243,7 +5243,7 @@
    "key": "203bfb98",
    "text": "Lena grew up in a diverse community.",
    "file": "audio/s/jn-8-en-quanjing-oct-2026/203bfb98.mp3",
-   "ps": "lˈAnə ɡɹˈu ˌʌp ɪn ɐ dəvˈɜɹs kəmjˈunəTi ."
+   "ps": "lˈinə ɡɹˈu ˌʌp ɪn ɐ dəvˈɜɹs kəmjˈunəTi ."
   },
   {
    "kind": "s",
@@ -5279,7 +5279,7 @@
    "key": "aa88a996",
    "text": "I didn't see this language before, and it looked completely different from any of the Western languages I was familiar with,\" Lena said.",
    "file": "audio/s/jn-8-en-quanjing-oct-2026/aa88a996.mp3",
-   "ps": "ˌI dˈɪdᵊnt sˈi ðɪs lˈæŋɡwɪʤ bəfˈɔɹ , ænd ɪt lˈʊkt kəmplˈitli dˈɪfəɹənt fɹʌm ˈɛni ʌv ðə wˈɛstəɹn lˈæŋɡwɪʤᵻz ˌI wʌz fəmˈɪljəɹ wɪð , ” lˈAnə sˈɛd ."
+   "ps": "ˌI dˈɪdᵊnt sˈi ðɪs lˈæŋɡwɪʤ bəfˈɔɹ , ænd ɪt lˈʊkt kəmplˈitli dˈɪfəɹənt fɹʌm ˈɛni ʌv ðə wˈɛstəɹn lˈæŋɡwɪʤᵻz ˌI wʌz fəmˈɪljəɹ wɪð , ” lˈinə sˈɛd ."
   },
   {
    "kind": "s",
@@ -5297,7 +5297,7 @@
    "key": "8601b775",
    "text": "With her deeper interest in Chinese, Lena's special understanding drew a lot of attention.",
    "file": "audio/s/jn-8-en-quanjing-oct-2026/8601b775.mp3",
-   "ps": "wˌɪð hɜɹ dˈipəɹ ˈɪntɹəst ɪn ʧˌInˈiz , lˈAnəz spˈɛʃᵊl ˌʌndəɹstˈændɪŋ dɹˈu ɐ lˈɑt ʌv ətˈɛnʧən ."
+   "ps": "wˌɪð hɜɹ dˈipəɹ ˈɪntɹəst ɪn ʧˌInˈiz , lˈinəz spˈɛʃᵊl ˌʌndəɹstˈændɪŋ dɹˈu ɐ lˈɑt ʌv ətˈɛnʧən ."
   },
   {
    "kind": "s",
@@ -5306,7 +5306,7 @@
    "key": "25093f0e",
    "text": "Some Internet users said Lena seemed to understand the beauty of Chinese characters even better than many Chinese people.",
    "file": "audio/s/jn-8-en-quanjing-oct-2026/25093f0e.mp3",
-   "ps": "sˌʌm ˈɪntəɹnˌɛt jˈuzəɹz sˈɛd lˈAnə sˈimd tʊ ˌʌndəɹstˈænd ðə bjˈuTi ʌv ʧˌInˈiz kˈɛɹəktəɹz ˈivən bˈɛTəɹ ðən mˈɛni ʧˌInˈiz pˈipᵊl ."
+   "ps": "sˌʌm ˈɪntəɹnˌɛt jˈuzəɹz sˈɛd lˈinə sˈimd tʊ ˌʌndəɹstˈænd ðə bjˈuTi ʌv ʧˌInˈiz kˈɛɹəktəɹz ˈivən bˈɛTəɹ ðən mˈɛni ʧˌInˈiz pˈipᵊl ."
   },
   {
    "kind": "s",
@@ -5315,7 +5315,7 @@
    "key": "f0d552bd",
    "text": "\"It's because they are common to Chinese people,\" Lena said, \"It's the same the other way.",
    "file": "audio/s/jn-8-en-quanjing-oct-2026/f0d552bd.mp3",
-   "ps": "“ ˌɪts bəkˈʌz ðA ɑɹ kˈɑmən tə ʧˌInˈiz pˈipᵊl , ” lˈAnə sˈɛd , “ ˌɪts ðə sˈAm ði ˈʌðəɹ wˈA ."
+   "ps": "“ ˌɪts bəkˈʌz ðA ɑɹ kˈɑmən tə ʧˌInˈiz pˈipᵊl , ” lˈinə sˈɛd , “ ˌɪts ðə sˈAm ði ˈʌðəɹ wˈA ."
   },
   {
    "kind": "s",
@@ -5342,7 +5342,7 @@
    "key": "58f1157d",
    "text": "Lena's story shows a truth: cultural symbols are not just words.",
    "file": "audio/s/jn-8-en-quanjing-oct-2026/58f1157d.mp3",
-   "ps": "lˈAnəz stˈɔɹi ʃˈOz ɐ tɹˈuθ : kˈʌlʧəɹəl sˈɪmbᵊlz ɑɹ nˌɑt ʤˈʌst wˈɜɹdz ."
+   "ps": "lˈinəz stˈɔɹi ʃˈOz ɐ tɹˈuθ : kˈʌlʧəɹəl sˈɪmbᵊlz ɑɹ nˌɑt ʤˈʌst wˈɜɹdz ."
   },
   {
    "kind": "s",
@@ -5360,7 +5360,7 @@
    "key": "2b2f1e8f",
    "text": "\"It's more fun if you are teaching them your language and they're teaching you theirs because it's a way of a cultural exchange,\" Lena said.",
    "file": "audio/s/jn-8-en-quanjing-oct-2026/2b2f1e8f.mp3",
-   "ps": "“ ˌɪts mˈɔɹ fˈʌn ɪf ju ɑɹ tˈiʧɪŋ ðˌɛm jʊɹ lˈæŋɡwɪʤ ænd ðɛɹ tˈiʧɪŋ ju ðˈɛɹz bəkˈʌz ɪts ɐ wˈA ʌv ɐ kˈʌlʧəɹəl ɪksʧˈAnʤ , ” lˈAnə sˈɛd ."
+   "ps": "“ ˌɪts mˈɔɹ fˈʌn ɪf ju ɑɹ tˈiʧɪŋ ðˌɛm jʊɹ lˈæŋɡwɪʤ ænd ðɛɹ tˈiʧɪŋ ju ðˈɛɹz bəkˈʌz ɪts ɐ wˈA ʌv ɐ kˈʌlʧəɹəl ɪksʧˈAnʤ , ” lˈinə sˈɛd ."
   },
   {
    "kind": "s",

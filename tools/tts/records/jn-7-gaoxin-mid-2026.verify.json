@@ -1,6 +1,15 @@
 [
  {
   "kind": "w",
+  "key": "september~c212b600",
+  "text": "September.",
+  "asr": "Next word. September.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4560
+ },
+ {
+  "kind": "w",
   "key": "castle",
   "text": "castle.",
   "asr": "Next word, castle.",
@@ -19,21 +28,57 @@
  },
  {
   "kind": "w",
-  "key": "call-sb-at",
+  "key": "call-sb-at~8fb79575",
+  "text": "call somebody at.",
+  "asr": "Next word, call somebody at...",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5592
+ },
+ {
+  "kind": "w",
+  "key": "call-sb-at~4d20e2ec",
   "text": "call somebody at.",
   "asr": "Next word, call somebody at.",
   "wer": 0.0,
   "dur": 1.02,
-  "bytes": 5664
+  "bytes": 5616
+ },
+ {
+  "kind": "w",
+  "key": "how-long",
+  "text": "how long.",
+  "asr": "Next word. How long?",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
+  "key": "countryside",
+  "text": "countryside.",
+  "asr": "Next word, countryside.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4656
+ },
+ {
+  "kind": "w",
+  "key": "canada~5cf10bfb",
+  "text": "Canada.",
+  "asr": "Next word, Canada.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3528
  },
  {
   "kind": "w",
   "key": "with",
   "text": "with.",
-  "asr": "Next word, with noun prepositional phrase.",
-  "wer": 3.0,
-  "dur": 1.96,
-  "bytes": 9792
+  "asr": "Next word, with",
+  "wer": 0.0,
+  "dur": 0.48,
+  "bytes": 2328
  },
  {
   "kind": "w",
@@ -46,6 +91,15 @@
  },
  {
   "kind": "w",
+  "key": "enjoy-doing-sth~3fe20064",
+  "text": "enjoy doing something.",
+  "asr": "Next word. Enjoy doing something.",
+  "wer": 0.0,
+  "dur": 1.29,
+  "bytes": 6624
+ },
+ {
+  "kind": "w",
   "key": "fly-around",
   "text": "fly around.",
   "asr": "Next word, fly around.",
@@ -55,12 +109,75 @@
  },
  {
   "kind": "w",
-  "key": "be-feel-proud-of",
-  "text": "be proud of.",
-  "asr": "Next word, be proud of.",
+  "key": "stop-sb-from-doing-sth~1d2cc81c",
+  "text": "stop somebody from doing something.",
+  "asr": "Next word, stop somebody from doing something.",
   "wer": 0.0,
-  "dur": 0.81,
-  "bytes": 4032
+  "dur": 1.78,
+  "bytes": 9624
+ },
+ {
+  "kind": "w",
+  "key": "learn-to-do-sth~dab59f74",
+  "text": "learn to do something.",
+  "asr": "Next word, learn to do something.",
+  "wer": 0.0,
+  "dur": 1.19,
+  "bytes": 6144
+ },
+ {
+  "kind": "w",
+  "key": "solve",
+  "text": "solve.",
+  "asr": "Next word. Solve.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3648
+ },
+ {
+  "kind": "w",
+  "key": "by-doing-sth~3546fe2c",
+  "text": "by doing something.",
+  "asr": "Next word, by doing something.",
+  "wer": 0.0,
+  "dur": 1.12,
+  "bytes": 5712
+ },
+ {
+  "kind": "w",
+  "key": "stop-sb-from-doing~040c84cb",
+  "text": "stop somebody from doing.",
+  "asr": "Next word, stop somebody from doing.",
+  "wer": 0.0,
+  "dur": 1.4,
+  "bytes": 7800
+ },
+ {
+  "kind": "w",
+  "key": "be-feel-proud-of~3e08ef08",
+  "text": "be or feel proud of.",
+  "asr": "Next word, be or feel proud of.",
+  "wer": 0.0,
+  "dur": 1.26,
+  "bytes": 6240
+ },
+ {
+  "kind": "w",
+  "key": "hobby",
+  "text": "hobby.",
+  "asr": "Next word, hobby.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 2976
+ },
+ {
+  "kind": "w",
+  "key": "for-fun",
+  "text": "for fun.",
+  "asr": "Next word. For fun.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3720
  },
  {
   "kind": "w",
@@ -82,12 +199,21 @@
  },
  {
   "kind": "w",
-  "key": "keep-sth-healthy",
+  "key": "tv-show~21212034",
+  "text": "TV show.",
+  "asr": "Next word, TV show.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "keep-sth-healthy~a5d8e2f4",
   "text": "keep something healthy.",
-  "asr": "Next word, keep something healthy.",
+  "asr": "Next word. Keep something healthy.",
   "wer": 0.0,
   "dur": 1.12,
-  "bytes": 5856
+  "bytes": 5784
  },
  {
   "kind": "w",
@@ -118,12 +244,102 @@
  },
  {
   "kind": "w",
-  "key": "take-one-s-mind-off",
+  "key": "make-sb-do-sth~5b26939c",
+  "text": "make somebody do something.",
+  "asr": "Next word, make somebody do something.",
+  "wer": 0.0,
+  "dur": 1.37,
+  "bytes": 7056
+ },
+ {
+  "kind": "w",
+  "key": "bring",
+  "text": "bring.",
+  "asr": "Next word, bring.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 2976
+ },
+ {
+  "kind": "w",
+  "key": "help-sb-do-sth~96e55871",
+  "text": "help somebody do something.",
+  "asr": "Next word, help somebody do something.",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 7440
+ },
+ {
+  "kind": "w",
+  "key": "expert",
+  "text": "expert.",
+  "asr": "Next word, expert.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "reason",
+  "text": "reason.",
+  "asr": "Next word. Reason.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3240
+ },
+ {
+  "kind": "w",
+  "key": "take-one-s-mind-off~e54dc191",
   "text": "take one's mind off.",
-  "asr": "Next word, take one's mind off.",
+  "asr": "Next word. Take one's mind off.",
   "wer": 0.0,
   "dur": 1.2,
+  "bytes": 6384
+ },
+ {
+  "kind": "w",
+  "key": "notice",
+  "text": "notice.",
+  "asr": "Next word. Notice.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3960
+ },
+ {
+  "kind": "w",
+  "key": "start-to-do-sth~5890f44a",
+  "text": "start to do something.",
+  "asr": "Next word, start to do something.",
+  "wer": 0.0,
+  "dur": 1.18,
   "bytes": 6480
+ },
+ {
+  "kind": "w",
+  "key": "scientist",
+  "text": "scientist.",
+  "asr": "Next word, scientist.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 5016
+ },
+ {
+  "kind": "w",
+  "key": "ask-sb-to-do-sth~e2017b6e",
+  "text": "ask somebody to do something.",
+  "asr": "Next word, ask somebody to do something.",
+  "wer": 0.0,
+  "dur": 1.51,
+  "bytes": 8448
+ },
+ {
+  "kind": "w",
+  "key": "create",
+  "text": "create.",
+  "asr": "Next word. Create.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3312
  },
  {
   "kind": "w",
@@ -136,9 +352,18 @@
  },
  {
   "kind": "w",
-  "key": "it-s-easy-for-sb-to-do-sth",
+  "key": "what-if",
+  "text": "what if.",
+  "asr": "Next word. What if?",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3240
+ },
+ {
+  "kind": "w",
+  "key": "it-s-easy-for-sb-to-do-sth~86cf8c61",
   "text": "it's easy for somebody to do something.",
-  "asr": "Next word, it's easy for somebody to do something.",
+  "asr": "Next word. It's easy for somebody to do something.",
   "wer": 0.0,
   "dur": 1.91,
   "bytes": 10152
@@ -163,6 +388,15 @@
  },
  {
   "kind": "w",
+  "key": "work",
+  "text": "work.",
+  "asr": "Next word, work.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 2688
+ },
+ {
+  "kind": "w",
   "key": "battery-saver-mode",
   "text": "battery saver mode.",
   "asr": "Next word, battery saver mode.",
@@ -178,6 +412,24 @@
   "wer": 0.0,
   "dur": 1.19,
   "bytes": 6456
+ },
+ {
+  "kind": "w",
+  "key": "be-sure-to-do-sth~ef678934",
+  "text": "be sure to do something.",
+  "asr": "Next word, be sure to do something.",
+  "wer": 0.0,
+  "dur": 1.19,
+  "bytes": 6216
+ },
+ {
+  "kind": "w",
+  "key": "warm",
+  "text": "warm.",
+  "asr": "Next word, warm.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 2640
  },
  {
   "kind": "w",
@@ -208,6 +460,15 @@
  },
  {
   "kind": "w",
+  "key": "what-if~840e4caa",
+  "text": "what if.",
+  "asr": "Next word. What if?",
+  "wer": 0.0,
+  "dur": 0.61,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
   "key": "family-photo",
   "text": "family photo.",
   "asr": "Next word, family photo.",
@@ -226,7 +487,7 @@
  },
  {
   "kind": "w",
-  "key": "t-shirt",
+  "key": "t-shirt~a8136946",
   "text": "T-shirt.",
   "asr": "Next word, T-shirt.",
   "wer": 0.0,
@@ -253,12 +514,12 @@
  },
  {
   "kind": "w",
-  "key": "in-one-s-hand",
+  "key": "in-one-s-hand~3685d6ed",
   "text": "in one's hand.",
   "asr": "Next word, in one's hand.",
   "wer": 0.0,
   "dur": 0.88,
-  "bytes": 4488
+  "bytes": 4512
  },
  {
   "kind": "w",
@@ -271,21 +532,39 @@
  },
  {
   "kind": "w",
-  "key": "march",
+  "key": "would-like-to-do-sth~e6a1561c",
+  "text": "would like to do something.",
+  "asr": "Next word would like to do something.",
+  "wer": 0.0,
+  "dur": 1.24,
+  "bytes": 6864
+ },
+ {
+  "kind": "w",
+  "key": "march~c0846390",
   "text": "March.",
-  "asr": "Next word, March.",
+  "asr": "Next word. March",
   "wer": 0.0,
   "dur": 0.65,
   "bytes": 3000
  },
  {
   "kind": "w",
-  "key": "t-shirt-n-t",
+  "key": "i-d-love-to~0637d940",
+  "text": "I'd love to.",
+  "asr": "Next word, I'd love to.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4368
+ },
+ {
+  "kind": "w",
+  "key": "t-shirt-n-t~f122e7ba",
   "text": "T-shirt.",
-  "asr": "Next word, T-shirt.",
+  "asr": "Next word. T-shirt.",
   "wer": 0.0,
   "dur": 0.71,
-  "bytes": 3696
+  "bytes": 3648
  },
  {
   "kind": "w",
@@ -307,6 +586,33 @@
  },
  {
   "kind": "w",
+  "key": "would-you-like-to~47cff706",
+  "text": "Would you like to?",
+  "asr": "Next word, would you like to?",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 4632
+ },
+ {
+  "kind": "w",
+  "key": "you-re-welcome~11e9ed12",
+  "text": "You're welcome.",
+  "asr": "Next word. You're welcome.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4248
+ },
+ {
+  "kind": "w",
+  "key": "saturday~0e68b936",
+  "text": "Saturday.",
+  "asr": "Next word, Saturday.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 4008
+ },
+ {
+  "kind": "w",
   "key": "on-a-bus",
   "text": "on a bus.",
   "asr": "Next word, on a bus.",
@@ -316,12 +622,48 @@
  },
  {
   "kind": "w",
-  "key": "take-sb-around",
+  "key": "be-going-to-do-sth~e5f27429",
+  "text": "be going to do something.",
+  "asr": "Next word, be going to do something.",
+  "wer": 0.0,
+  "dur": 1.24,
+  "bytes": 6600
+ },
+ {
+  "kind": "w",
+  "key": "both-and~9bc2fbff",
+  "text": "both something and something.",
+  "asr": "Next word, both something and something.",
+  "wer": 0.0,
+  "dur": 1.34,
+  "bytes": 6600
+ },
+ {
+  "kind": "w",
+  "key": "take-sb-around~2d911fec",
   "text": "take somebody around.",
   "asr": "Next word, take somebody around.",
   "wer": 0.0,
   "dur": 1.15,
-  "bytes": 6096
+  "bytes": 6048
+ },
+ {
+  "kind": "w",
+  "key": "want-sb-to-do-sth~2dfada39",
+  "text": "want somebody to do something.",
+  "asr": "Next word. Want somebody to do something?",
+  "wer": 0.0,
+  "dur": 1.5,
+  "bytes": 7704
+ },
+ {
+  "kind": "w",
+  "key": "help-sb-to-do-sth~bb8d2a16",
+  "text": "help somebody to do something.",
+  "asr": "Next word, help somebody to do something.",
+  "wer": 0.0,
+  "dur": 1.54,
+  "bytes": 8352
  },
  {
   "kind": "w",
@@ -334,6 +676,15 @@
  },
  {
   "kind": "w",
+  "key": "help-sb-with-sth~f2d2c5aa",
+  "text": "help somebody with something.",
+  "asr": "Next word, help somebody with something.",
+  "wer": 0.0,
+  "dur": 1.37,
+  "bytes": 7056
+ },
+ {
+  "kind": "w",
   "key": "have-a-happy-time",
   "text": "have a happy time.",
   "asr": "Next word. Have a happy time.",
@@ -343,21 +694,21 @@
  },
  {
   "kind": "w",
-  "key": "68-year-old",
+  "key": "68-year-old~9c0ff56b",
   "text": "68-year-old.",
   "asr": "Next word, 68-year-old.",
   "wer": 0.0,
   "dur": 1.34,
-  "bytes": 7224
+  "bytes": 6888
  },
  {
   "kind": "w",
-  "key": "get-sb-sth",
+  "key": "get-sb-sth~fb7651a7",
   "text": "get somebody something.",
   "asr": "Next word, get somebody something.",
   "wer": 0.0,
   "dur": 1.13,
-  "bytes": 5832
+  "bytes": 5904
  },
  {
   "kind": "w",
@@ -370,21 +721,48 @@
  },
  {
   "kind": "w",
-  "key": "68-year-old-adj-68",
+  "key": "not-only-but-also~8254eaea",
+  "text": "not only something but also something.",
+  "asr": "Next word. Not only something, but also something.",
+  "wer": 0.0,
+  "dur": 2.0,
+  "bytes": 10512
+ },
+ {
+  "kind": "w",
+  "key": "68-year-old-adj-68~cfde2fa2",
   "text": "68-year-old.",
   "asr": "Next word, 68-year-old.",
   "wer": 0.0,
   "dur": 1.34,
-  "bytes": 7152
+  "bytes": 7200
  },
  {
   "kind": "w",
-  "key": "take-sth-to",
+  "key": "take-sth-to~a64fd90c",
   "text": "take something to.",
   "asr": "Next word, take something too.",
   "wer": 0.333,
   "dur": 1.0,
   "bytes": 5040
+ },
+ {
+  "kind": "w",
+  "key": "spend-time-doing-sth~06067970",
+  "text": "spend time doing something.",
+  "asr": "Next word, spend time doing something.",
+  "wer": 0.0,
+  "dur": 1.51,
+  "bytes": 7368
+ },
+ {
+  "kind": "w",
+  "key": "want-to-do-sth~9c13ab9a",
+  "text": "want to do something.",
+  "asr": "Next word. Wanna do something?",
+  "wer": 0.5,
+  "dur": 1.1,
+  "bytes": 5544
  },
  {
   "kind": "w",
@@ -397,12 +775,30 @@
  },
  {
   "kind": "w",
-  "key": "what-a-an-adj-n",
-  "text": "what a, adjective.",
-  "asr": "Next word. What an adjective.",
+  "key": "what-a-an-adj-n~5908f99b",
+  "text": "what a or an, adjective, noun.",
+  "asr": "Next word, what are an adjective noun?",
   "wer": 0.333,
-  "dur": 1.04,
-  "bytes": 5568
+  "dur": 1.7,
+  "bytes": 8136
+ },
+ {
+  "kind": "w",
+  "key": "class-3-grade-7~c9c1fcf4",
+  "text": "Class 3, Grade 7.",
+  "asr": "Next word, Class III, Grade VII.",
+  "wer": 0.5,
+  "dur": 1.47,
+  "bytes": 7464
+ },
+ {
+  "kind": "w",
+  "key": "chinese-chess~ce87f1d8",
+  "text": "Chinese chess.",
+  "asr": "Next word, Chinese chess.",
+  "wer": 0.0,
+  "dur": 0.97,
+  "bytes": 5544
  },
  {
   "kind": "w",
@@ -412,6 +808,15 @@
   "wer": 0.0,
   "dur": 0.84,
   "bytes": 3960
+ },
+ {
+  "kind": "w",
+  "key": "all-kinds-of",
+  "text": "all kinds of.",
+  "asr": "Next word. All kinds of.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 4968
  },
  {
   "kind": "w",
@@ -433,21 +838,57 @@
  },
  {
   "kind": "w",
-  "key": "tell-sb-something-about",
+  "key": "be-glad-to-do-sth~69347b6d",
+  "text": "be glad to do something.",
+  "asr": "Next word, be glad to do something.",
+  "wer": 0.0,
+  "dur": 1.31,
+  "bytes": 6960
+ },
+ {
+  "kind": "w",
+  "key": "tell-sb-something-about~80b7d9b2",
   "text": "tell somebody something about.",
   "asr": "Next word, tell somebody something about.",
   "wer": 0.0,
   "dur": 1.42,
-  "bytes": 7536
+  "bytes": 7752
+ },
+ {
+  "kind": "w",
+  "key": "years-old~7e7f907c",
+  "text": "something years old.",
+  "asr": "Next word, something years old.",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 6240
  },
  {
   "kind": "w",
   "key": "so",
   "text": "so.",
-  "asr": "Next word. So auxiliary verb subject.",
-  "wer": 3.0,
-  "dur": 1.91,
-  "bytes": 9240
+  "asr": "Next word. So.",
+  "wer": 0.0,
+  "dur": 0.53,
+  "bytes": 2544
+ },
+ {
+  "kind": "w",
+  "key": "like-doing-sth~55403fe6",
+  "text": "like doing something.",
+  "asr": "Next word, like doing something.",
+  "wer": 0.0,
+  "dur": 1.17,
+  "bytes": 5784
+ },
+ {
+  "kind": "w",
+  "key": "play-chinese-chess~e1625804",
+  "text": "play Chinese chess.",
+  "asr": "Next word. Play Chinese chess.",
+  "wer": 0.0,
+  "dur": 1.23,
+  "bytes": 6744
  },
  {
   "kind": "w",
@@ -457,6 +898,42 @@
   "wer": 1.0,
   "dur": 0.51,
   "bytes": 2328
+ },
+ {
+  "kind": "w",
+  "key": "love-doing-sth~a86aef4f",
+  "text": "love doing something.",
+  "asr": "Next word, love doing something.",
+  "wer": 0.0,
+  "dur": 1.23,
+  "bytes": 6168
+ },
+ {
+  "kind": "w",
+  "key": "ping-pong~fe41768e",
+  "text": "ping-pong.",
+  "asr": "Next word, ping pong.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "hope-to-do-sth~9032cc92",
+  "text": "hope to do something.",
+  "asr": "Next word, hope to do something.",
+  "wer": 0.0,
+  "dur": 1.22,
+  "bytes": 6168
+ },
+ {
+  "kind": "w",
+  "key": "years-old~ffd138fc",
+  "text": "something years old.",
+  "asr": "Next word, something years old.",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 6336
  },
  {
   "kind": "w",
@@ -506,11 +983,11 @@
  {
   "kind": "s",
   "key": "f1509dcf",
-  "text": "Time: 11 am - 3 pm, Saturday, September 20.",
-  "asr": "Time 11 a.m. 3 p.m. Saturday, September 20.",
+  "text": "Time: 11 a.m. to 3 p.m., Saturday, September 20.",
+  "asr": "Time 11 a.m. to 3 p.m. Saturday September 20",
   "wer": 0.0,
-  "dur": 4.14,
-  "bytes": 19152
+  "dur": 4.29,
+  "bytes": 19512
  },
  {
   "kind": "s",
@@ -869,8 +1346,8 @@
   "text": "They even talk and read better.",
   "asr": "They even talk and read better.",
   "wer": 0.0,
-  "dur": 1.9,
-  "bytes": 8640
+  "dur": 1.85,
+  "bytes": 8664
  },
  {
   "kind": "s",

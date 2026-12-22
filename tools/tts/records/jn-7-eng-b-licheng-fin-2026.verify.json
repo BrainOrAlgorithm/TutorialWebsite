@@ -28,12 +28,21 @@
  },
  {
   "kind": "w",
-  "key": "get-adj",
+  "key": "make-sth-adj~a75141a4",
+  "text": "make something.",
+  "asr": "Next word, make something.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4440
+ },
+ {
+  "kind": "w",
+  "key": "get-adj~ea9c2337",
   "text": "get.",
   "asr": "Next word. Get.",
   "wer": 0.0,
   "dur": 0.6,
-  "bytes": 2904
+  "bytes": 2856
  },
  {
   "kind": "w",
@@ -46,12 +55,12 @@
  },
  {
   "kind": "w",
-  "key": "it-takes-for-sb-to-do-sth",
+  "key": "it-takes-for-sb-to-do-sth~c02f7769",
   "text": "It takes something for somebody to do something.",
   "asr": "Next word. It takes something for somebody to do something.",
   "wer": 0.0,
   "dur": 2.12,
-  "bytes": 11592
+  "bytes": 11616
  },
  {
   "kind": "w",
@@ -64,12 +73,30 @@
  },
  {
   "kind": "w",
-  "key": "put-back-into",
+  "key": "put-back-into~78af132f",
   "text": "put something back into something.",
   "asr": "Next word, put something back into something.",
   "wer": 0.0,
   "dur": 1.51,
-  "bytes": 7920
+  "bytes": 7896
+ },
+ {
+  "kind": "w",
+  "key": "it-takes-for-sb-to-do-sth~c860ba63",
+  "text": "It takes something for somebody to do something.",
+  "asr": "Next word. It takes something for somebody to do something.",
+  "wer": 0.0,
+  "dur": 2.12,
+  "bytes": 11640
+ },
+ {
+  "kind": "w",
+  "key": "be-happy-for-sb~03b87710",
+  "text": "be happy for somebody.",
+  "asr": "Next word, be happy for somebody.",
+  "wer": 0.0,
+  "dur": 1.16,
+  "bytes": 6264
  },
  {
   "kind": "w",
@@ -82,21 +109,48 @@
  },
  {
   "kind": "w",
-  "key": "from-to",
+  "key": "from-to~11f10356",
   "text": "from something to something.",
   "asr": "Next word, from something to something.",
   "wer": 0.0,
   "dur": 1.39,
-  "bytes": 7464
+  "bytes": 7392
  },
  {
   "kind": "w",
-  "key": "august",
+  "key": "july~011ca01f",
+  "text": "July.",
+  "asr": "Next word. July.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
+  "key": "august~5ddb609c",
   "text": "August.",
   "asr": "Next word, August.",
   "wer": 0.0,
-  "dur": 0.69,
-  "bytes": 3432
+  "dur": 0.68,
+  "bytes": 3624
+ },
+ {
+  "kind": "w",
+  "key": "tuesday~fe18fbb0",
+  "text": "Tuesday.",
+  "asr": "Next word. Tuesday.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "thursday~99eb4fd7",
+  "text": "Thursday.",
+  "asr": "Next word, Thursday.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 4272
  },
  {
   "kind": "w",
@@ -118,11 +172,20 @@
  },
  {
   "kind": "w",
-  "key": "june",
+  "key": "sign-up",
+  "text": "sign up.",
+  "asr": "Next word, sign up.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
+  "key": "june~e920f785",
   "text": "June.",
   "asr": "Next word. June.",
   "wer": 0.0,
-  "dur": 0.66,
+  "dur": 0.64,
   "bytes": 2832
  },
  {
@@ -145,6 +208,15 @@
  },
  {
   "kind": "w",
+  "key": "notice",
+  "text": "notice.",
+  "asr": "Next word. Notice.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3960
+ },
+ {
+  "kind": "w",
   "key": "much-easier",
   "text": "much easier.",
   "asr": "Next word, much easier.",
@@ -154,12 +226,48 @@
  },
  {
   "kind": "w",
+  "key": "get-used-to-doing-sth",
+  "text": "get used to doing something.",
+  "asr": "Next word. Get used to doing something.",
+  "wer": 0.0,
+  "dur": 1.41,
+  "bytes": 7704
+ },
+ {
+  "kind": "w",
+  "key": "that-s-why~a7656902",
+  "text": "That's why.",
+  "asr": "Next word. That's why.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "see-as~44b120d8",
+  "text": "see something as something.",
+  "asr": "Next word. See something is something.",
+  "wer": 0.25,
+  "dur": 1.31,
+  "bytes": 7032
+ },
+ {
+  "kind": "w",
+  "key": "the-uk~23081ea8",
+  "text": "the UK.",
+  "asr": "Next word, the UK.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 3984
+ },
+ {
+  "kind": "w",
   "key": "get-used-to-doing",
   "text": "get used to doing.",
   "asr": "Next word. Get used to doing.",
   "wer": 0.0,
   "dur": 1.01,
-  "bytes": 5544
+  "bytes": 5472
  },
  {
   "kind": "w",
@@ -169,6 +277,15 @@
   "wer": 0.0,
   "dur": 0.73,
   "bytes": 3384
+ },
+ {
+  "kind": "w",
+  "key": "sound",
+  "text": "sound.",
+  "asr": "Next word, sound.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3192
  },
  {
   "kind": "w",
@@ -199,12 +316,39 @@
  },
  {
   "kind": "w",
-  "key": "chinese-class",
+  "key": "stop-from-doing-sth~db2ab8a3",
+  "text": "stop something from doing something.",
+  "asr": "Next word, stop something from doing something.",
+  "wer": 0.0,
+  "dur": 1.78,
+  "bytes": 9600
+ },
+ {
+  "kind": "w",
+  "key": "stop-from-doing~d92abb8a",
+  "text": "stop something from doing.",
+  "asr": "Next word, stop something from doing.",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 7392
+ },
+ {
+  "kind": "w",
+  "key": "paper-cutting~babb0a68",
+  "text": "paper-cutting.",
+  "asr": "Next word, paper cutting.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "chinese-class~80e3acd0",
   "text": "Chinese class.",
   "asr": "Next word, Chinese class.",
   "wer": 0.0,
   "dur": 1.02,
-  "bytes": 5640
+  "bytes": 5592
  },
  {
   "kind": "w",
@@ -226,6 +370,15 @@
  },
  {
   "kind": "w",
+  "key": "short-video~e0ab71fb",
+  "text": "short-video.",
+  "asr": "Next word, short video.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 4824
+ },
+ {
+  "kind": "w",
   "key": "way-of-thinking",
   "text": "way of thinking.",
   "asr": "Next word, way of thinking.",
@@ -241,6 +394,15 @@
   "wer": 0.0,
   "dur": 0.8,
   "bytes": 4104
+ },
+ {
+  "kind": "w",
+  "key": "bring-closer~8d6ec9e5",
+  "text": "bring something closer.",
+  "asr": "Next word, bring something closer.",
+  "wer": 0.0,
+  "dur": 1.15,
+  "bytes": 6336
  },
  {
   "kind": "w",
@@ -262,25 +424,34 @@
  },
  {
   "kind": "w",
-  "key": "this-is-speaking",
+  "key": "this-is-speaking~1455f009",
   "text": "This is something speaking.",
   "asr": "Next word. This is something speaking.",
   "wer": 0.0,
   "dur": 1.36,
-  "bytes": 6648
+  "bytes": 6576
  },
  {
   "kind": "w",
-  "key": "is-that-speaking",
+  "key": "is-that-speaking~2afa89bf",
   "text": "Is that something speaking?",
   "asr": "Next word, is that something speaking?",
   "wer": 0.0,
   "dur": 1.4,
-  "bytes": 7296
+  "bytes": 7104
  },
  {
   "kind": "w",
-  "key": "talk-to-you-later",
+  "key": "long-time-no-see~e53f3d82",
+  "text": "Long time no see.",
+  "asr": "Next word, long time no see.",
+  "wer": 0.0,
+  "dur": 1.16,
+  "bytes": 5808
+ },
+ {
+  "kind": "w",
+  "key": "talk-to-you-later~d535b815",
   "text": "Talk to you later.",
   "asr": "Next word. Talk to you later.",
   "wer": 0.0,
@@ -343,12 +514,39 @@
  },
  {
   "kind": "w",
+  "key": "even-so",
+  "text": "even so.",
+  "asr": "Next word. Even so.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
   "key": "faith",
   "text": "faith.",
   "asr": "Next word, faith.",
   "wer": 0.0,
   "dur": 0.62,
   "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "not-any-more~15731c63",
+  "text": "not something any more.",
+  "asr": "Next word, not something anymore.",
+  "wer": 0.5,
+  "dur": 1.15,
+  "bytes": 6216
+ },
+ {
+  "kind": "w",
+  "key": "not-but~b534e32d",
+  "text": "not something but something.",
+  "asr": "Next word, not something but something.",
+  "wer": 0.0,
+  "dur": 1.28,
+  "bytes": 6624
  },
  {
   "kind": "w",
@@ -379,6 +577,15 @@
  },
  {
   "kind": "w",
+  "key": "lose-one-s-way~af1e3209",
+  "text": "lose one's way.",
+  "asr": "Next word, lose one's way.",
+  "wer": 0.0,
+  "dur": 1.0,
+  "bytes": 5184
+ },
+ {
+  "kind": "w",
   "key": "be-on-vacation",
   "text": "be on vacation.",
   "asr": "Next word, beyond vacation.",
@@ -406,6 +613,51 @@
  },
  {
   "kind": "w",
+  "key": "too-to~9d564aba",
+  "text": "too something to something.",
+  "asr": "Next word, to something to something.",
+  "wer": 0.25,
+  "dur": 1.23,
+  "bytes": 6864
+ },
+ {
+  "kind": "w",
+  "key": "be-glad-to-do-sth~69347b6d",
+  "text": "be glad to do something.",
+  "asr": "Next word, be glad to do something.",
+  "wer": 0.0,
+  "dur": 1.31,
+  "bytes": 6960
+ },
+ {
+  "kind": "w",
+  "key": "plan-to-do-sth~cbaa6b09",
+  "text": "plan to do something.",
+  "asr": "Next word, plan to do something.",
+  "wer": 0.0,
+  "dur": 1.17,
+  "bytes": 6240
+ },
+ {
+  "kind": "w",
+  "key": "i-d-like-to-do-sth~afb90ec5",
+  "text": "I'd like to do something.",
+  "asr": "Next word, I'd like to do something.",
+  "wer": 0.0,
+  "dur": 1.21,
+  "bytes": 6264
+ },
+ {
+  "kind": "w",
+  "key": "recommend-sth-to-sb~4c466406",
+  "text": "recommend something to somebody.",
+  "asr": "Next word. Recommend something to somebody.",
+  "wer": 0.0,
+  "dur": 1.6,
+  "bytes": 8160
+ },
+ {
+  "kind": "w",
   "key": "lake",
   "text": "lake.",
   "asr": "Next word, lake.",
@@ -424,12 +676,21 @@
  },
  {
   "kind": "w",
-  "key": "see-you-soon",
+  "key": "make-sth-adj~08bee5a6",
+  "text": "make something.",
+  "asr": "Next word, make something.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4200
+ },
+ {
+  "kind": "w",
+  "key": "see-you-soon~833bc385",
   "text": "See you soon!",
   "asr": "Next word. See you soon.",
   "wer": 0.0,
   "dur": 0.82,
-  "bytes": 4176
+  "bytes": 4200
  },
  {
   "kind": "w",
@@ -448,6 +709,15 @@
   "wer": 0.0,
   "dur": 1.0,
   "bytes": 5088
+ },
+ {
+  "kind": "w",
+  "key": "would-like-to-do-sth~e6a1561c",
+  "text": "would like to do something.",
+  "asr": "Next word would like to do something.",
+  "wer": 0.0,
+  "dur": 1.24,
+  "bytes": 6864
  },
  {
   "kind": "s",
@@ -668,11 +938,11 @@
  {
   "kind": "s",
   "key": "25bbf992",
-  "text": "Time: eight thirty a.m. five thirty p.m.",
-  "asr": "Time 8 30 a.m. 5 30 p.m.",
+  "text": "Time: eight thirty a.m. to five thirty p.m.",
+  "asr": "Time 8.30 a.m. to 5.30 p.m.",
   "wer": 0.0,
-  "dur": 2.82,
-  "bytes": 12600
+  "dur": 2.98,
+  "bytes": 13488
  },
  {
   "kind": "s",
@@ -749,11 +1019,11 @@
  {
   "kind": "s",
   "key": "72d1e68f",
-  "text": "Ways to sign up: 638 to 225; come to the centre.",
-  "asr": "Ways to sign up, 638 to 225, come to the center.",
-  "wer": 0.059,
-  "dur": 5.3,
-  "bytes": 23640
+  "text": "Ways to sign up: six three eight, two two five; come to the centre.",
+  "asr": "Ways to sign up, 638-225, come to the center.",
+  "wer": 0.357,
+  "dur": 4.02,
+  "bytes": 18096
  },
  {
   "kind": "s",
@@ -842,8 +1112,8 @@
   "text": "During this time, the dogs learn easy rules and get used to living with people.",
   "asr": "During this time, the dogs learn easy rules and get used to living with people.",
   "wer": 0.0,
-  "dur": 4.58,
-  "bytes": 21048
+  "dur": 4.68,
+  "bytes": 21360
  },
  {
   "kind": "s",
@@ -1695,10 +1965,10 @@
   "kind": "s",
   "key": "34bbb4e4",
   "text": "I'd like to recommend Daming Lake to you.",
-  "asr": "I'd like to recommend Damming Lake to you.",
+  "asr": "I'd like to recommend Domingue Lake to you.",
   "wer": 0.125,
-  "dur": 2.18,
-  "bytes": 10632
+  "dur": 2.26,
+  "bytes": 10920
  },
  {
   "kind": "s",

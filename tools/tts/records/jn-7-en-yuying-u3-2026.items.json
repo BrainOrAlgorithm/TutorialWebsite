@@ -29,10 +29,10 @@
    "kind": "w",
    "w": "Tuesday",
    "pos": "n.",
-   "key": "tuesday",
+   "key": "tuesday~fe18fbb0",
    "text": "Tuesday.",
    "ps": "tˈuzdˌA .",
-   "file": "audio/w/tuesday.mp3"
+   "file": "audio/w/tuesday~fe18fbb0.mp3"
   },
   {
    "kind": "w",
@@ -128,10 +128,10 @@
    "kind": "w",
    "w": "like ... best",
    "pos": "phr.",
-   "key": "like-best",
+   "key": "like-best~6135f54e",
    "text": "like something best.",
    "ps": "lˈIk sˈʌmθˌɪŋ bˈɛst .",
-   "file": "audio/w/like-best.mp3"
+   "file": "audio/w/like-best~6135f54e.mp3"
   },
   {
    "kind": "w",
@@ -182,10 +182,10 @@
    "kind": "w",
    "w": "after-school",
    "pos": "adj.",
-   "key": "after-school",
+   "key": "after-school~d3bb76e0",
    "text": "after-school.",
    "ps": "ˈæftəɹskˌul .",
-   "file": "audio/w/after-school.mp3"
+   "file": "audio/w/after-school~d3bb76e0.mp3"
   },
   {
    "kind": "w",
@@ -299,10 +299,10 @@
    "kind": "w",
    "w": "like ... best",
    "pos": "",
-   "key": "like-best",
+   "key": "like-best~6135f54e",
    "text": "like something best.",
    "ps": "lˈIk sˈʌmθˌɪŋ bˈɛst .",
-   "file": "audio/w/like-best.mp3"
+   "file": "audio/w/like-best~6135f54e.mp3"
   },
   {
    "kind": "w",
@@ -335,10 +335,10 @@
    "kind": "w",
    "w": "after-school activity",
    "pos": "",
-   "key": "after-school-activity",
+   "key": "after-school-activity~8798327d",
    "text": "after-school activity.",
    "ps": "ˈæftəɹskˌul æktˈɪvəTi .",
-   "file": "audio/w/after-school-activity.mp3"
+   "file": "audio/w/after-school-activity~8798327d.mp3"
   },
   {
    "kind": "w",
@@ -515,10 +515,10 @@
    "kind": "w",
    "w": "from ... to ...",
    "pos": "phr.",
-   "key": "from-to",
+   "key": "from-to~11f10356",
    "text": "from something to something.",
    "ps": "fɹʌm sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
-   "file": "audio/w/from-to.mp3"
+   "file": "audio/w/from-to~11f10356.mp3"
   },
   {
    "kind": "w",
@@ -614,10 +614,10 @@
    "kind": "w",
    "w": "PE class",
    "pos": "phr.",
-   "key": "pe-class",
+   "key": "pe-class~4e5c4e4a",
    "text": "PE class.",
    "ps": "pˌiˈi klˈæs .",
-   "file": "audio/w/pe-class.mp3"
+   "file": "audio/w/pe-class~4e5c4e4a.mp3"
   },
   {
    "kind": "w",
@@ -884,10 +884,10 @@
    "kind": "w",
    "w": "find it + adj. + to do sth",
    "pos": "phr.",
-   "key": "find-it-adj-to-do-sth",
+   "key": "find-it-adj-to-do-sth~22e20ea1",
    "text": "find it, adjective, to do something.",
    "ps": "fˈInd ɪt , ˈæʤəktɪv , tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/find-it-adj-to-do-sth.mp3"
+   "file": "audio/w/find-it-adj-to-do-sth~22e20ea1.mp3"
   },
   {
    "kind": "w",
@@ -1064,10 +1064,10 @@
    "kind": "w",
    "w": "as ... as ...",
    "pos": "phr.",
-   "key": "as-as",
+   "key": "as-as~113648cf",
    "text": "as something as something.",
    "ps": "æz sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
-   "file": "audio/w/as-as.mp3"
+   "file": "audio/w/as-as~113648cf.mp3"
   },
   {
    "kind": "w",
@@ -1289,10 +1289,10 @@
    "kind": "w",
    "w": "England",
    "pos": "n.",
-   "key": "england",
+   "key": "england~a2a8f2aa",
    "text": "England.",
    "ps": "ˈɪŋɡlənd .",
-   "file": "audio/w/england.mp3"
+   "file": "audio/w/england~a2a8f2aa.mp3"
   },
   {
    "kind": "w",
@@ -1775,10 +1775,10 @@
    "kind": "w",
    "w": "take sb to ...",
    "pos": "phr.",
-   "key": "take-sb-to",
+   "key": "take-sb-to~03e5916e",
    "text": "take somebody to.",
    "ps": "tˈAk sˈʌmbədi tu .",
-   "file": "audio/w/take-sb-to.mp3"
+   "file": "audio/w/take-sb-to~03e5916e.mp3"
   },
   {
    "kind": "w",
@@ -1883,19 +1883,19 @@
    "kind": "w",
    "w": "welcome to ...",
    "pos": "phr.",
-   "key": "welcome-to",
+   "key": "welcome-to~5c6db80e",
    "text": "welcome to.",
    "ps": "wˈɛlkəm tu .",
-   "file": "audio/w/welcome-to.mp3"
+   "file": "audio/w/welcome-to~5c6db80e.mp3"
   },
   {
    "kind": "w",
    "w": "between ... and ...",
    "pos": "phr.",
-   "key": "between-and",
-   "text": "between something and.",
-   "ps": "bətwˈin sˈʌmθˌɪŋ ænd .",
-   "file": "audio/w/between-and.mp3"
+   "key": "between-and~29eb5772",
+   "text": "between something and something.",
+   "ps": "bətwˈin sˈʌmθˌɪŋ ænd sˈʌmθˌɪŋ .",
+   "file": "audio/w/between-and~29eb5772.mp3"
   },
   {
    "kind": "w",
@@ -2099,10 +2099,10 @@
    "kind": "w",
    "w": "after-school",
    "pos": "",
-   "key": "after-school",
+   "key": "after-school~d3bb76e0",
    "text": "after-school.",
    "ps": "ˈæftəɹskˌul .",
-   "file": "audio/w/after-school.mp3"
+   "file": "audio/w/after-school~d3bb76e0.mp3"
   },
   {
    "kind": "w",
@@ -2117,10 +2117,10 @@
    "kind": "w",
    "w": "What a/an + adj. + n.!",
    "pos": "phr.",
-   "key": "what-a-an-adj-n",
-   "text": "What a, adjective, noun!",
-   "ps": "wˌʌt ɐ , ˈæʤəktɪv , nˈWn !",
-   "file": "audio/w/what-a-an-adj-n.mp3"
+   "key": "what-a-an-adj-n~cfb164ee",
+   "text": "What a or an, adjective, noun!",
+   "ps": "wˌʌt ɐ ɔɹ ɐn , ˈæʤəktɪv , nˈWn !",
+   "file": "audio/w/what-a-an-adj-n~cfb164ee.mp3"
   },
   {
    "kind": "w",
@@ -2189,19 +2189,19 @@
    "kind": "w",
    "w": "You're welcome.",
    "pos": "phr.",
-   "key": "you-re-welcome",
+   "key": "you-re-welcome~11e9ed12",
    "text": "You're welcome.",
    "ps": "jˌʊɹ wˈɛlkəm .",
-   "file": "audio/w/you-re-welcome.mp3"
+   "file": "audio/w/you-re-welcome~11e9ed12.mp3"
   },
   {
    "kind": "w",
    "w": "How many ...?",
    "pos": "",
-   "key": "how-many",
+   "key": "how-many~33736e2b",
    "text": "How many?",
    "ps": "hˌW mˈɛni ?",
-   "file": "audio/w/how-many.mp3"
+   "file": "audio/w/how-many~33736e2b.mp3"
   },
   {
    "kind": "w",
@@ -2270,10 +2270,10 @@
    "kind": "w",
    "w": "You're welcome.",
    "pos": "",
-   "key": "you-re-welcome",
+   "key": "you-re-welcome~11e9ed12",
    "text": "You're welcome.",
    "ps": "jˌʊɹ wˈɛlkəm .",
-   "file": "audio/w/you-re-welcome.mp3"
+   "file": "audio/w/you-re-welcome~11e9ed12.mp3"
   },
   {
    "kind": "w",
@@ -2297,19 +2297,19 @@
    "kind": "w",
    "w": "India",
    "pos": "n.",
-   "key": "india",
+   "key": "india~9dbd062c",
    "text": "India.",
    "ps": "ˈɪndiə .",
-   "file": "audio/w/india.mp3"
+   "file": "audio/w/india~9dbd062c.mp3"
   },
   {
    "kind": "w",
    "w": "bring ... to ...",
    "pos": "phr.",
-   "key": "bring-to",
+   "key": "bring-to~a11a593c",
    "text": "bring something to something.",
    "ps": "bɹˈɪŋ sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
-   "file": "audio/w/bring-to.mp3"
+   "file": "audio/w/bring-to~a11a593c.mp3"
   },
   {
    "kind": "w",
@@ -2351,10 +2351,10 @@
    "kind": "w",
    "w": "It's + adj. + for sb. + to do sth.",
    "pos": "phr.",
-   "key": "it-s-adj-for-sb-to-do-sth",
+   "key": "it-s-adj-for-sb-to-do-sth~286c6af9",
    "text": "It's, adjective, for somebody, to do something.",
    "ps": "ˌɪts , ˈæʤəktɪv , fɔɹ sˈʌmbədi , tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/it-s-adj-for-sb-to-do-sth.mp3"
+   "file": "audio/w/it-s-adj-for-sb-to-do-sth~286c6af9.mp3"
   },
   {
    "kind": "w",
@@ -2369,10 +2369,10 @@
    "kind": "w",
    "w": "turn ... into ...",
    "pos": "phr.",
-   "key": "turn-into",
+   "key": "turn-into~7329ecf0",
    "text": "turn something into something.",
    "ps": "tˈɜɹn sˈʌmθˌɪŋ ˈɪntu sˈʌmθˌɪŋ .",
-   "file": "audio/w/turn-into.mp3"
+   "file": "audio/w/turn-into~7329ecf0.mp3"
   },
   {
    "kind": "w",
@@ -2432,19 +2432,19 @@
    "kind": "w",
    "w": "let sb. do sth.",
    "pos": "phr.",
-   "key": "let-sb-do-sth",
+   "key": "let-sb-do-sth~c7a0b871",
    "text": "let somebody do something.",
    "ps": "lˈɛt sˈʌmbədi dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/let-sb-do-sth.mp3"
+   "file": "audio/w/let-sb-do-sth~c7a0b871.mp3"
   },
   {
    "kind": "w",
    "w": "learn to do sth.",
    "pos": "phr.",
-   "key": "learn-to-do-sth",
+   "key": "learn-to-do-sth~dab59f74",
    "text": "learn to do something.",
    "ps": "lˈɜɹn tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/learn-to-do-sth.mp3"
+   "file": "audio/w/learn-to-do-sth~dab59f74.mp3"
   },
   {
    "kind": "w",
@@ -2486,10 +2486,10 @@
    "kind": "w",
    "w": "bring ... to ...",
    "pos": "",
-   "key": "bring-to",
+   "key": "bring-to~a11a593c",
    "text": "bring something to something.",
    "ps": "bɹˈɪŋ sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
-   "file": "audio/w/bring-to.mp3"
+   "file": "audio/w/bring-to~a11a593c.mp3"
   },
   {
    "kind": "w",
@@ -2540,10 +2540,10 @@
    "kind": "w",
    "w": "turn ... into ...",
    "pos": "",
-   "key": "turn-into",
+   "key": "turn-into~7329ecf0",
    "text": "turn something into something.",
    "ps": "tˈɜɹn sˈʌmθˌɪŋ ˈɪntu sˈʌmθˌɪŋ .",
-   "file": "audio/w/turn-into.mp3"
+   "file": "audio/w/turn-into~7329ecf0.mp3"
   },
   {
    "kind": "w",
@@ -2576,10 +2576,10 @@
    "kind": "w",
    "w": "between ... and ...",
    "pos": "",
-   "key": "between-and",
-   "text": "between something and.",
-   "ps": "bətwˈin sˈʌmθˌɪŋ ænd .",
-   "file": "audio/w/between-and.mp3"
+   "key": "between-and~29eb5772",
+   "text": "between something and something.",
+   "ps": "bətwˈin sˈʌmθˌɪŋ ænd sˈʌmθˌɪŋ .",
+   "file": "audio/w/between-and~29eb5772.mp3"
   },
   {
    "kind": "w",
@@ -2594,10 +2594,10 @@
    "kind": "w",
    "w": "let sb. do sth.",
    "pos": "",
-   "key": "let-sb-do-sth",
+   "key": "let-sb-do-sth~c7a0b871",
    "text": "let somebody do something.",
    "ps": "lˈɛt sˈʌmbədi dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/let-sb-do-sth.mp3"
+   "file": "audio/w/let-sb-do-sth~c7a0b871.mp3"
   },
   {
    "kind": "w",
@@ -2639,10 +2639,10 @@
    "kind": "w",
    "w": "How about doing ...?",
    "pos": "",
-   "key": "how-about-doing",
-   "text": "How about doing?",
-   "ps": "hˌW əbˈWt dˈuɪŋ ?",
-   "file": "audio/w/how-about-doing.mp3"
+   "key": "how-about-doing~1860ce3e",
+   "text": "How about doing something?",
+   "ps": "hˌW əbˈWt dˈuɪŋ sˈʌmθˌɪŋ ?",
+   "file": "audio/w/how-about-doing~1860ce3e.mp3"
   },
   {
    "kind": "w",
@@ -2720,10 +2720,10 @@
    "kind": "w",
    "w": "What is ... like? ……",
    "pos": "",
-   "key": "what-is-like",
+   "key": "what-is-like~dc92530d",
    "text": "What is something like?",
    "ps": "wˌʌt ɪz sˈʌmθˌɪŋ lˈIk ?",
-   "file": "audio/w/what-is-like.mp3"
+   "file": "audio/w/what-is-like~dc92530d.mp3"
   },
   {
    "kind": "w",
@@ -2747,19 +2747,19 @@
    "kind": "w",
    "w": "would like to do sth.",
    "pos": "",
-   "key": "would-like-to-do-sth",
+   "key": "would-like-to-do-sth~e6a1561c",
    "text": "would like to do something.",
    "ps": "wʊd lˈIk tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/would-like-to-do-sth.mp3"
+   "file": "audio/w/would-like-to-do-sth~e6a1561c.mp3"
   },
   {
    "kind": "w",
    "w": "tell sb. about sth.",
    "pos": "",
-   "key": "tell-sb-about-sth",
+   "key": "tell-sb-about-sth~72b34337",
    "text": "tell somebody about something.",
    "ps": "tˈɛl sˈʌmbədi əbˈWt sˈʌmθˌɪŋ .",
-   "file": "audio/w/tell-sb-about-sth.mp3"
+   "file": "audio/w/tell-sb-about-sth~72b34337.mp3"
   },
   {
    "kind": "w",
@@ -2855,10 +2855,10 @@
    "kind": "w",
    "w": "show sb. around",
    "pos": "phr.",
-   "key": "show-sb-around",
+   "key": "show-sb-around~ae0c69be",
    "text": "show somebody around.",
    "ps": "ʃˈO sˈʌmbədi əɹˈWnd .",
-   "file": "audio/w/show-sb-around.mp3"
+   "file": "audio/w/show-sb-around~ae0c69be.mp3"
   },
   {
    "kind": "w",
@@ -2918,19 +2918,19 @@
    "kind": "w",
    "w": "What is ... like?",
    "pos": "phr.",
-   "key": "what-is-like",
+   "key": "what-is-like~e67db2ff",
    "text": "What is something like?",
    "ps": "wˌʌt ɪz sˈʌmθˌɪŋ lˈIk ?",
-   "file": "audio/w/what-is-like.mp3"
+   "file": "audio/w/what-is-like~e67db2ff.mp3"
   },
   {
    "kind": "w",
    "w": "thank you for ...",
    "pos": "phr.",
-   "key": "thank-you-for",
+   "key": "thank-you-for~dc5ba1e9",
    "text": "thank you for.",
    "ps": "θˈæŋk ju fɔɹ .",
-   "file": "audio/w/thank-you-for.mp3"
+   "file": "audio/w/thank-you-for~dc5ba1e9.mp3"
   },
   {
    "kind": "w",
@@ -2963,19 +2963,19 @@
    "kind": "w",
    "w": "show sb. around",
    "pos": "",
-   "key": "show-sb-around",
+   "key": "show-sb-around~ae0c69be",
    "text": "show somebody around.",
    "ps": "ʃˈO sˈʌmbədi əɹˈWnd .",
-   "file": "audio/w/show-sb-around.mp3"
+   "file": "audio/w/show-sb-around~ae0c69be.mp3"
   },
   {
    "kind": "w",
    "w": "thank you for ...",
    "pos": "",
-   "key": "thank-you-for",
+   "key": "thank-you-for~dc5ba1e9",
    "text": "thank you for.",
    "ps": "θˈæŋk ju fɔɹ .",
-   "file": "audio/w/thank-you-for.mp3"
+   "file": "audio/w/thank-you-for~dc5ba1e9.mp3"
   },
   {
    "kind": "s",
@@ -3108,9 +3108,9 @@
    "sec": "yy7u3-read-a",
    "en": "Classes begin at 8:30 a.m. and finish (结束) at 3:00 p.m., so I have a lot of time to do after-school activities.",
    "key": "10bf871a",
-   "text": "Classes begin at eight thirty a.m. and finish at three p.m. so I have a lot of time to do after-school activities.",
+   "text": "Classes begin at eight thirty a.m. and finish at three p.m., so I have a lot of time to do after-school activities.",
    "file": "audio/s/jn-7-en-yuying-u3-2026/10bf871a.mp3",
-   "ps": "klˈæsᵻz bəɡˈɪn æt ˈAt θˈɜɹTi ˌAˈɛm ænd fˈɪnəʃ æt θɹˈi pˌiˈɛm sˌO ˌI hæv ɐ lˈɑt ʌv tˈIm tə dˈu ˈæftəɹskˌul æktˈɪvəTiz ."
+   "ps": "klˈæsᵻz bəɡˈɪn æt ˈAt θˈɜɹTi ˌAˈɛm ænd fˈɪnəʃ æt θɹˈi pˌiˈɛm , sˌO ˌI hæv ɐ lˈɑt ʌv tˈIm tə dˈu ˈæftəɹskˌul æktˈɪvəTiz ."
   },
   {
    "kind": "s",
@@ -3558,9 +3558,9 @@
    "sec": "yy7u3-7choose5",
    "en": "Now she is studying in No.3 High School.",
    "key": "0bca1d0b",
-   "text": "Now she is studying in No.3 High School.",
+   "text": "Now she is studying in number 3 High School.",
    "file": "audio/s/jn-7-en-yuying-u3-2026/0bca1d0b.mp3",
-   "ps": "nˈW ʃi ɪz stˈʌdiɪŋ ɪn nˈO θɹˈi hˈI skˈul ."
+   "ps": "nˈW ʃi ɪz stˈʌdiɪŋ ɪn nˈʌmbəɹ θɹˈi hˈI skˈul ."
   },
   {
    "kind": "s",
@@ -3945,9 +3945,9 @@
    "sec": "yy7u3-match",
    "en": "After 4:30 p.m., our school becomes lively.",
    "key": "052faad6",
-   "text": "After four thirty p.m. our school becomes lively.",
+   "text": "After four thirty p.m., our school becomes lively.",
    "file": "audio/s/jn-7-en-yuying-u3-2026/052faad6.mp3",
-   "ps": "ˈæftəɹ fˈɔɹ θˈɜɹTi pˌiˈɛm ˌWəɹ skˈul bəkˈʌmz lˈIvli ."
+   "ps": "ˈæftəɹ fˈɔɹ θˈɜɹTi pˌiˈɛm , ˌWəɹ skˈul bəkˈʌmz lˈIvli ."
   },
   {
    "kind": "s",

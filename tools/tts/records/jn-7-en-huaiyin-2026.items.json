@@ -87,10 +87,10 @@
    "kind": "w",
    "w": "Thursday",
    "pos": "n.",
-   "key": "thursday",
+   "key": "thursday~99eb4fd7",
    "text": "Thursday.",
    "ps": "θˈɜɹzdˌA .",
-   "file": "audio/w/thursday.mp3"
+   "file": "audio/w/thursday~99eb4fd7.mp3"
   },
   {
    "kind": "w",
@@ -195,10 +195,10 @@
    "kind": "w",
    "w": "after-school",
    "pos": "adj.",
-   "key": "after-school",
+   "key": "after-school~d3bb76e0",
    "text": "after-school.",
    "ps": "ˈæftəɹskˌul .",
-   "file": "audio/w/after-school.mp3"
+   "file": "audio/w/after-school~d3bb76e0.mp3"
   },
   {
    "kind": "w",
@@ -276,10 +276,10 @@
    "kind": "w",
    "w": "try doing sth.",
    "pos": "",
-   "key": "try-doing-sth",
+   "key": "try-doing-sth~42ad56be",
    "text": "try doing something.",
    "ps": "tɹˈI dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/try-doing-sth.mp3"
+   "file": "audio/w/try-doing-sth~42ad56be.mp3"
   },
   {
    "kind": "w",
@@ -458,7 +458,7 @@
    "pos": "v.",
    "key": "catch",
    "text": "catch.",
-   "ps": "kˈɛʧ .",
+   "ps": "kˈæʧ .",
    "file": "audio/w/catch.mp3"
   },
   {
@@ -672,10 +672,10 @@
    "kind": "w",
    "w": "American",
    "pos": "adj.",
-   "key": "american",
+   "key": "american~ca62b05f",
    "text": "American.",
    "ps": "əmˈɛɹəkᵊn .",
-   "file": "audio/w/american.mp3"
+   "file": "audio/w/american~ca62b05f.mp3"
   },
   {
    "kind": "w",
@@ -1086,10 +1086,10 @@
    "kind": "w",
    "w": "take ... away",
    "pos": "phr.",
-   "key": "take-away",
+   "key": "take-away~efbbeb7a",
    "text": "take something away.",
    "ps": "tˈAk sˈʌmθˌɪŋ əwˈA .",
-   "file": "audio/w/take-away.mp3"
+   "file": "audio/w/take-away~efbbeb7a.mp3"
   },
   {
    "kind": "w",
@@ -1122,10 +1122,10 @@
    "kind": "w",
    "w": "Sports Day",
    "pos": "phr.",
-   "key": "sports-day",
+   "key": "sports-day~0ca397dc",
    "text": "Sports Day.",
    "ps": "spˈɔɹts dˈA .",
-   "file": "audio/w/sports-day.mp3"
+   "file": "audio/w/sports-day~0ca397dc.mp3"
   },
   {
    "kind": "w",
@@ -1140,10 +1140,10 @@
    "kind": "w",
    "w": "make sb + adj.",
    "pos": "phr.",
-   "key": "make-sb-adj",
+   "key": "make-sb-adj~95715af6",
    "text": "make somebody.",
    "ps": "mˌAk sˈʌmbədi .",
-   "file": "audio/w/make-sb-adj.mp3"
+   "file": "audio/w/make-sb-adj~95715af6.mp3"
   },
   {
    "kind": "w",
@@ -1320,10 +1320,10 @@
    "kind": "w",
    "w": "take ... away",
    "pos": "",
-   "key": "take-away",
+   "key": "take-away~efbbeb7a",
    "text": "take something away.",
    "ps": "tˈAk sˈʌmθˌɪŋ əwˈA .",
-   "file": "audio/w/take-away.mp3"
+   "file": "audio/w/take-away~efbbeb7a.mp3"
   },
   {
    "kind": "w",
@@ -1500,10 +1500,10 @@
    "kind": "w",
    "w": "share ... with ...",
    "pos": "phr.",
-   "key": "share-with",
+   "key": "share-with~0703dad0",
    "text": "share something with something.",
    "ps": "ʃˈɛɹ sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
-   "file": "audio/w/share-with.mp3"
+   "file": "audio/w/share-with~0703dad0.mp3"
   },
   {
    "kind": "w",
@@ -1581,10 +1581,10 @@
    "kind": "w",
    "w": "get ... back",
    "pos": "phr.",
-   "key": "get-back",
+   "key": "get-back~993f1304",
    "text": "get something back.",
    "ps": "ɡɛt sˈʌmθˌɪŋ bˈæk .",
-   "file": "audio/w/get-back.mp3"
+   "file": "audio/w/get-back~993f1304.mp3"
   },
   {
    "kind": "w",
@@ -1617,10 +1617,10 @@
    "kind": "w",
    "w": "that's why",
    "pos": "phr.",
-   "key": "that-s-why",
+   "key": "that-s-why~cfef4864",
    "text": "that's why.",
    "ps": "ðˈæts wˌI .",
-   "file": "audio/w/that-s-why.mp3"
+   "file": "audio/w/that-s-why~cfef4864.mp3"
   },
   {
    "kind": "w",
@@ -2103,10 +2103,10 @@
    "kind": "w",
    "w": "How about ...?",
    "pos": "phr.",
-   "key": "how-about",
-   "text": "How about?",
-   "ps": "hˌW əbˈWt ?",
-   "file": "audio/w/how-about.mp3"
+   "key": "how-about~2c01fc07",
+   "text": "How about something?",
+   "ps": "hˌW əbˈWt sˈʌmθˌɪŋ ?",
+   "file": "audio/w/how-about~2c01fc07.mp3"
   },
   {
    "kind": "w",
@@ -2193,10 +2193,10 @@
    "kind": "w",
    "w": "How about ...? ……",
    "pos": "",
-   "key": "how-about",
+   "key": "how-about~c375fea5",
    "text": "How about something?",
    "ps": "hˌW əbˈWt sˈʌmθˌɪŋ ?",
-   "file": "audio/w/how-about.mp3"
+   "file": "audio/w/how-about~c375fea5.mp3"
   },
   {
    "kind": "w",
@@ -2292,10 +2292,10 @@
    "kind": "w",
    "w": "from ... to ...",
    "pos": "phr.",
-   "key": "from-to",
+   "key": "from-to~11f10356",
    "text": "from something to something.",
    "ps": "fɹʌm sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
-   "file": "audio/w/from-to.mp3"
+   "file": "audio/w/from-to~11f10356.mp3"
   },
   {
    "kind": "w",
@@ -2319,10 +2319,10 @@
    "kind": "w",
    "w": "can't wait",
    "pos": "phr.",
-   "key": "can-t-wait",
+   "key": "can-t-wait~1d589c57",
    "text": "can't wait.",
    "ps": "kˈænt wˈAt .",
-   "file": "audio/w/can-t-wait.mp3"
+   "file": "audio/w/can-t-wait~1d589c57.mp3"
   },
   {
    "kind": "w",
@@ -2463,19 +2463,19 @@
    "kind": "w",
    "w": "from ... to ...",
    "pos": "",
-   "key": "from-to",
+   "key": "from-to~11f10356",
    "text": "from something to something.",
    "ps": "fɹʌm sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
-   "file": "audio/w/from-to.mp3"
+   "file": "audio/w/from-to~11f10356.mp3"
   },
   {
    "kind": "w",
    "w": "I can't wait.",
    "pos": "",
-   "key": "i-can-t-wait",
+   "key": "i-can-t-wait~057d9880",
    "text": "I can't wait.",
    "ps": "ˌI kˈænt wˈAt .",
-   "file": "audio/w/i-can-t-wait.mp3"
+   "file": "audio/w/i-can-t-wait~057d9880.mp3"
   },
   {
    "kind": "w",
@@ -2508,10 +2508,10 @@
    "kind": "w",
    "w": "love for ...",
    "pos": "",
-   "key": "love-for",
+   "key": "love-for~c7874700",
    "text": "love for.",
    "ps": "lˈʌv fɔɹ .",
-   "file": "audio/w/love-for.mp3"
+   "file": "audio/w/love-for~c7874700.mp3"
   },
   {
    "kind": "w",
@@ -2616,10 +2616,10 @@
    "kind": "w",
    "w": "How much ...? ……",
    "pos": "",
-   "key": "how-much",
-   "text": "How much something?",
-   "ps": "hˌW mˈʌʧ sˈʌmθˌɪŋ ?",
-   "file": "audio/w/how-much.mp3"
+   "key": "how-much~d905889b",
+   "text": "How much?",
+   "ps": "hˌW mˈʌʧ ?",
+   "file": "audio/w/how-much~d905889b.mp3"
   },
   {
    "kind": "w",
@@ -2643,10 +2643,10 @@
    "kind": "w",
    "w": "between ... and ...",
    "pos": "",
-   "key": "between-and",
-   "text": "between something and.",
-   "ps": "bətwˈin sˈʌmθˌɪŋ ænd .",
-   "file": "audio/w/between-and.mp3"
+   "key": "between-and~29eb5772",
+   "text": "between something and something.",
+   "ps": "bətwˈin sˈʌmθˌɪŋ ænd sˈʌmθˌɪŋ .",
+   "file": "audio/w/between-and~29eb5772.mp3"
   },
   {
    "kind": "w",
@@ -2661,10 +2661,10 @@
    "kind": "w",
    "w": "sports hall / gym",
    "pos": "",
-   "key": "sports-hall-gym",
-   "text": "sports hall.",
-   "ps": "spˈɔɹts hˈɔl .",
-   "file": "audio/w/sports-hall-gym.mp3"
+   "key": "sports-hall-gym~08650617",
+   "text": "sports hall or gym.",
+   "ps": "spˈɔɹts hˈɔl ɔɹ ʤˈɪm .",
+   "file": "audio/w/sports-hall-gym~08650617.mp3"
   },
   {
    "kind": "w",
@@ -2679,10 +2679,10 @@
    "kind": "w",
    "w": "What time ...? ……",
    "pos": "",
-   "key": "what-time",
-   "text": "What time something?",
-   "ps": "wˌʌt tˈIm sˈʌmθˌɪŋ ?",
-   "file": "audio/w/what-time.mp3"
+   "key": "what-time~f053723d",
+   "text": "What time?",
+   "ps": "wˌʌt tˈIm ?",
+   "file": "audio/w/what-time~f053723d.mp3"
   },
   {
    "kind": "w",
@@ -2715,19 +2715,19 @@
    "kind": "w",
    "w": "be glad to do sth.",
    "pos": "phr.",
-   "key": "be-glad-to-do-sth",
+   "key": "be-glad-to-do-sth~69347b6d",
    "text": "be glad to do something.",
    "ps": "bi ɡlˈæd tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/be-glad-to-do-sth.mp3"
+   "file": "audio/w/be-glad-to-do-sth~69347b6d.mp3"
   },
   {
    "kind": "w",
    "w": "tell sb. about sth.",
    "pos": "phr.",
-   "key": "tell-sb-about-sth",
+   "key": "tell-sb-about-sth~72b34337",
    "text": "tell somebody about something.",
    "ps": "tˈɛl sˈʌmbədi əbˈWt sˈʌmθˌɪŋ .",
-   "file": "audio/w/tell-sb-about-sth.mp3"
+   "file": "audio/w/tell-sb-about-sth~72b34337.mp3"
   },
   {
    "kind": "w",
@@ -2787,19 +2787,19 @@
    "kind": "w",
    "w": "make sth. + adj.",
    "pos": "phr.",
-   "key": "make-sth-adj",
+   "key": "make-sth-adj~08bee5a6",
    "text": "make something.",
    "ps": "mˌAk sˈʌmθˌɪŋ .",
-   "file": "audio/w/make-sth-adj.mp3"
+   "file": "audio/w/make-sth-adj~08bee5a6.mp3"
   },
   {
    "kind": "w",
    "w": "be in the ... club",
    "pos": "phr.",
-   "key": "be-in-the-club",
+   "key": "be-in-the-club~1e522142",
    "text": "be in the club.",
    "ps": "bi ɪn ðə klˈʌb .",
-   "file": "audio/w/be-in-the-club.mp3"
+   "file": "audio/w/be-in-the-club~1e522142.mp3"
   },
   {
    "kind": "w",
@@ -2859,10 +2859,10 @@
    "kind": "w",
    "w": "What about ...?",
    "pos": "phr.",
-   "key": "what-about",
-   "text": "What about?",
-   "ps": "wˌʌt əbˈWt ?",
-   "file": "audio/w/what-about.mp3"
+   "key": "what-about~0cf9d6dd",
+   "text": "What about something?",
+   "ps": "wˌʌt əbˈWt sˈʌmθˌɪŋ ?",
+   "file": "audio/w/what-about~0cf9d6dd.mp3"
   },
   {
    "kind": "w",
@@ -2913,10 +2913,10 @@
    "kind": "w",
    "w": "make sth. +",
    "pos": "adj.",
-   "key": "make-sth",
+   "key": "make-sth~b1b85a09",
    "text": "make something.",
    "ps": "mˌAk sˈʌmθˌɪŋ .",
-   "file": "audio/w/make-sth.mp3"
+   "file": "audio/w/make-sth~b1b85a09.mp3"
   },
   {
    "kind": "w",
@@ -3204,7 +3204,7 @@
    "key": "f5ebb1cb",
    "text": "Once a year, during a special season, they go to rivers and lakes to catch fish.",
    "file": "audio/s/jn-7-en-huaiyin-2026/f5ebb1cb.mp3",
-   "ps": "wˈʌns ɐ jˈɪɹ , dˈʊɹɪŋ ɐ spˈɛʃᵊl sˈizᵊn , ðA ɡˌO tə ɹˈɪvəɹz ænd lˈAks tə kˈɛʧ fˈɪʃ ."
+   "ps": "wˈʌns ɐ jˈɪɹ , dˈʊɹɪŋ ɐ spˈɛʃᵊl sˈizᵊn , ðA ɡˌO tə ɹˈɪvəɹz ænd lˈAks tə kˈæʧ fˈɪʃ ."
   },
   {
    "kind": "s",
@@ -3303,7 +3303,7 @@
    "key": "92671439",
    "text": "American fashion psychologist, Dawn Karen wrote this book in 2020.",
    "file": "audio/s/jn-7-en-huaiyin-2026/92671439.mp3",
-   "ps": "əmˈɛɹəkᵊn fˈæʃən sIkˈɑləʤɪst , dˈɔn kəɹˈɛn ɹˈOt ðɪs bˈʊk ɪn twˈɛnti twˈɛnti ."
+   "ps": "əmˈɛɹəkᵊn fˈæʃən sIkˈɑləʤɪst , dˈɔn kˈɛɹən ɹˈOt ðɪs bˈʊk ɪn twˈɛnti twˈɛnti ."
   },
   {
    "kind": "s",

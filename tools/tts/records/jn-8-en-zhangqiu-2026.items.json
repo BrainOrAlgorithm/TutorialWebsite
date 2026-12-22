@@ -431,10 +431,10 @@
    "kind": "w",
    "w": "AI",
    "pos": "n.",
-   "key": "ai",
+   "key": "ai~23d5135f",
    "text": "AI.",
    "ps": "ˈAˌI .",
-   "file": "audio/w/ai.mp3"
+   "file": "audio/w/ai~23d5135f.mp3"
   },
   {
    "kind": "w",
@@ -458,10 +458,10 @@
    "kind": "w",
    "w": "m²",
    "pos": "n.",
-   "key": "m",
+   "key": "m~a531b634",
    "text": "square meter.",
    "ps": "skwˈɛɹ mˈiTəɹ .",
-   "file": "audio/w/m.mp3"
+   "file": "audio/w/m~a531b634.mp3"
   },
   {
    "kind": "w",
@@ -485,28 +485,28 @@
    "kind": "w",
    "w": "from ... to ...",
    "pos": "phr.",
-   "key": "from-to",
+   "key": "from-to~11f10356",
    "text": "from something to something.",
    "ps": "fɹʌm sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
-   "file": "audio/w/from-to.mp3"
+   "file": "audio/w/from-to~11f10356.mp3"
   },
   {
    "kind": "w",
    "w": "a.m.",
    "pos": "adv.",
-   "key": "a-m",
+   "key": "a-m~5064632d",
    "text": "a.m.",
    "ps": "ˌAˈɛm",
-   "file": "audio/w/a-m.mp3"
+   "file": "audio/w/a-m~5064632d.mp3"
   },
   {
    "kind": "w",
    "w": "p.m.",
    "pos": "adv.",
-   "key": "p-m",
+   "key": "p-m~f729eadc",
    "text": "p.m.",
    "ps": "pˌiˈɛm",
-   "file": "audio/w/p-m.mp3"
+   "file": "audio/w/p-m~f729eadc.mp3"
   },
   {
    "kind": "w",
@@ -971,10 +971,10 @@
    "kind": "w",
    "w": "ready-made",
    "pos": "adj.",
-   "key": "ready-made",
+   "key": "ready-made~8e0a6006",
    "text": "ready-made.",
    "ps": "ɹˌɛdimˈAd .",
-   "file": "audio/w/ready-made.mp3"
+   "file": "audio/w/ready-made~8e0a6006.mp3"
   },
   {
    "kind": "w",
@@ -1061,10 +1061,10 @@
    "kind": "w",
    "w": "want sb./sth. to do",
    "pos": "phr.",
-   "key": "want-sb-sth-to-do",
-   "text": "want somebody to do.",
-   "ps": "wˈɑnt sˈʌmbədi tə dˈu .",
-   "file": "audio/w/want-sb-sth-to-do.mp3"
+   "key": "want-sb-sth-to-do~dc493058",
+   "text": "want somebody or something to do.",
+   "ps": "wˈɑnt sˈʌmbədi ɔɹ sˈʌmθˌɪŋ tə dˈu .",
+   "file": "audio/w/want-sb-sth-to-do~dc493058.mp3"
   },
   {
    "kind": "w",
@@ -1169,10 +1169,10 @@
    "kind": "w",
    "w": "keep ... warm",
    "pos": "phr.",
-   "key": "keep-warm",
+   "key": "keep-warm~6123c9a7",
    "text": "keep something warm.",
    "ps": "kˈip sˈʌmθˌɪŋ wˈɔɹm .",
-   "file": "audio/w/keep-warm.mp3"
+   "file": "audio/w/keep-warm~6123c9a7.mp3"
   },
   {
    "kind": "w",
@@ -1232,19 +1232,19 @@
    "kind": "w",
    "w": "Mars",
    "pos": "n.",
-   "key": "mars",
+   "key": "mars~465aa188",
    "text": "Mars.",
    "ps": "mˈɑɹz .",
-   "file": "audio/w/mars.mp3"
+   "file": "audio/w/mars~465aa188.mp3"
   },
   {
    "kind": "w",
    "w": "what ... be like",
    "pos": "phr.",
-   "key": "what-be-like",
+   "key": "what-be-like~33a99f6d",
    "text": "what something be like.",
    "ps": "wˌʌt sˈʌmθˌɪŋ bi lˈIk .",
-   "file": "audio/w/what-be-like.mp3"
+   "file": "audio/w/what-be-like~33a99f6d.mp3"
   },
   {
    "kind": "w",
@@ -1259,10 +1259,10 @@
    "kind": "w",
    "w": "too ... to ...",
    "pos": "phr.",
-   "key": "too-to",
+   "key": "too-to~9d564aba",
    "text": "too something to something.",
    "ps": "tˈu sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
-   "file": "audio/w/too-to.mp3"
+   "file": "audio/w/too-to~9d564aba.mp3"
   },
   {
    "kind": "w",
@@ -1277,10 +1277,10 @@
    "kind": "w",
    "w": "it takes + 时间",
    "pos": "phr.",
-   "key": "it-takes",
+   "key": "it-takes~cebe08ca",
    "text": "it takes, time.",
    "ps": "ɪt tˈAks , tˈIm .",
-   "file": "audio/w/it-takes.mp3"
+   "file": "audio/w/it-takes~cebe08ca.mp3"
   },
   {
    "kind": "w",
@@ -1358,10 +1358,10 @@
    "kind": "w",
    "w": "give sth. to sb.",
    "pos": "phr.",
-   "key": "give-sth-to-sb",
+   "key": "give-sth-to-sb~e5c364fb",
    "text": "give something to somebody.",
    "ps": "ɡˈɪv sˈʌmθˌɪŋ tə sˈʌmbədi .",
-   "file": "audio/w/give-sth-to-sb.mp3"
+   "file": "audio/w/give-sth-to-sb~e5c364fb.mp3"
   },
   {
    "kind": "w",
@@ -1403,10 +1403,10 @@
    "kind": "w",
    "w": "Earth",
    "pos": "n.",
-   "key": "earth",
+   "key": "earth~f7ee9777",
    "text": "Earth.",
    "ps": "ˈɜɹθ .",
-   "file": "audio/w/earth.mp3"
+   "file": "audio/w/earth~f7ee9777.mp3"
   },
   {
    "kind": "w",
@@ -1502,10 +1502,10 @@
    "kind": "w",
    "w": "Internet",
    "pos": "n.",
-   "key": "internet",
+   "key": "internet~af34335c",
    "text": "Internet.",
    "ps": "ˈɪntəɹnˌɛt .",
-   "file": "audio/w/internet.mp3"
+   "file": "audio/w/internet~af34335c.mp3"
   },
   {
    "kind": "w",
@@ -1547,10 +1547,10 @@
    "kind": "w",
    "w": "as ... as ...",
    "pos": "phr.",
-   "key": "as-as",
+   "key": "as-as~113648cf",
    "text": "as something as something.",
    "ps": "æz sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
-   "file": "audio/w/as-as.mp3"
+   "file": "audio/w/as-as~113648cf.mp3"
   },
   {
    "kind": "w",
@@ -1565,10 +1565,10 @@
    "kind": "w",
    "w": "make sb. do sth.",
    "pos": "phr.",
-   "key": "make-sb-do-sth",
+   "key": "make-sb-do-sth~5b26939c",
    "text": "make somebody do something.",
    "ps": "mˌAk sˈʌmbədi dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/make-sb-do-sth.mp3"
+   "file": "audio/w/make-sb-do-sth~5b26939c.mp3"
   },
   {
    "kind": "w",
@@ -1583,10 +1583,10 @@
    "kind": "w",
    "w": "too ... to ...",
    "pos": "",
-   "key": "too-to",
+   "key": "too-to~9d564aba",
    "text": "too something to something.",
    "ps": "tˈu sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
-   "file": "audio/w/too-to.mp3"
+   "file": "audio/w/too-to~9d564aba.mp3"
   },
   {
    "kind": "w",
@@ -1628,10 +1628,10 @@
    "kind": "w",
    "w": "as ... as ...",
    "pos": "",
-   "key": "as-as",
+   "key": "as-as~113648cf",
    "text": "as something as something.",
    "ps": "æz sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
-   "file": "audio/w/as-as.mp3"
+   "file": "audio/w/as-as~113648cf.mp3"
   },
   {
    "kind": "w",
@@ -1691,10 +1691,10 @@
    "kind": "w",
    "w": "make sth + adj.",
    "pos": "phr.",
-   "key": "make-sth-adj",
+   "key": "make-sth-adj~a75141a4",
    "text": "make something.",
    "ps": "mˌAk sˈʌmθˌɪŋ .",
-   "file": "audio/w/make-sth-adj.mp3"
+   "file": "audio/w/make-sth-adj~a75141a4.mp3"
   },
   {
    "kind": "w",
@@ -1718,10 +1718,10 @@
    "kind": "w",
    "w": "take sb to ...",
    "pos": "phr.",
-   "key": "take-sb-to",
+   "key": "take-sb-to~03e5916e",
    "text": "take somebody to.",
    "ps": "tˈAk sˈʌmbədi tu .",
-   "file": "audio/w/take-sb-to.mp3"
+   "file": "audio/w/take-sb-to~03e5916e.mp3"
   },
   {
    "kind": "w",
@@ -1781,10 +1781,10 @@
    "kind": "w",
    "w": "one of ...",
    "pos": "phr.",
-   "key": "one-of",
+   "key": "one-of~b9c569d6",
    "text": "one of.",
    "ps": "wˈʌn ʌv .",
-   "file": "audio/w/one-of.mp3"
+   "file": "audio/w/one-of~b9c569d6.mp3"
   },
   {
    "kind": "w",
@@ -1979,10 +1979,10 @@
    "kind": "w",
    "w": "provide ... for ...",
    "pos": "",
-   "key": "provide-for",
+   "key": "provide-for~c39026d1",
    "text": "provide something for something.",
    "ps": "pɹəvˈId sˈʌmθˌɪŋ fɔɹ sˈʌmθˌɪŋ .",
-   "file": "audio/w/provide-for.mp3"
+   "file": "audio/w/provide-for~c39026d1.mp3"
   },
   {
    "kind": "w",
@@ -2096,10 +2096,10 @@
    "kind": "w",
    "w": "How about ...?",
    "pos": "phr.",
-   "key": "how-about",
-   "text": "How about?",
-   "ps": "hˌW əbˈWt ?",
-   "file": "audio/w/how-about.mp3"
+   "key": "how-about~2c01fc07",
+   "text": "How about something?",
+   "ps": "hˌW əbˈWt sˈʌmθˌɪŋ ?",
+   "file": "audio/w/how-about~2c01fc07.mp3"
   },
   {
    "kind": "w",
@@ -2132,19 +2132,19 @@
    "kind": "w",
    "w": "invite",
    "pos": "v.",
-   "key": "invite_v",
+   "key": "invite",
    "text": "invite.",
    "ps": "ɪnvˈIt .",
-   "file": "audio/w/invite_v.mp3"
+   "file": "audio/w/invite.mp3"
   },
   {
    "kind": "w",
    "w": "invite sb to ...",
    "pos": "phr.",
-   "key": "invite-sb-to",
+   "key": "invite-sb-to~63fe8c28",
    "text": "invite somebody to.",
    "ps": "ɪnvˈIt sˈʌmbədi tu .",
-   "file": "audio/w/invite-sb-to.mp3"
+   "file": "audio/w/invite-sb-to~63fe8c28.mp3"
   },
   {
    "kind": "w",
@@ -2240,10 +2240,10 @@
    "kind": "w",
    "w": "believe one's eyes",
    "pos": "phr.",
-   "key": "believe-one-s-eyes",
+   "key": "believe-one-s-eyes~bfc9a575",
    "text": "believe one's eyes.",
    "ps": "bəlˈiv wˈʌnz ˈIz .",
-   "file": "audio/w/believe-one-s-eyes.mp3"
+   "file": "audio/w/believe-one-s-eyes~bfc9a575.mp3"
   },
   {
    "kind": "w",
@@ -2510,19 +2510,19 @@
    "kind": "w",
    "w": "take sb on as ...",
    "pos": "phr.",
-   "key": "take-sb-on-as",
+   "key": "take-sb-on-as~9eb57c8a",
    "text": "take somebody on as.",
    "ps": "tˈAk sˈʌmbədi ˌɔn æz .",
-   "file": "audio/w/take-sb-on-as.mp3"
+   "file": "audio/w/take-sb-on-as~9eb57c8a.mp3"
   },
   {
    "kind": "w",
    "w": "spend (time) doing sth",
    "pos": "phr.",
-   "key": "spend-time-doing-sth",
+   "key": "spend-time-doing-sth~6da2ede3",
    "text": "spend time doing something.",
    "ps": "spˈɛnd tˈIm dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/spend-time-doing-sth.mp3"
+   "file": "audio/w/spend-time-doing-sth~6da2ede3.mp3"
   },
   {
    "kind": "w",
@@ -2708,10 +2708,10 @@
    "kind": "w",
    "w": "take sb. on as ...",
    "pos": "",
-   "key": "take-sb-on-as",
+   "key": "take-sb-on-as~75b930b6",
    "text": "take somebody on as.",
    "ps": "tˈAk sˈʌmbədi ˌɔn æz .",
-   "file": "audio/w/take-sb-on-as.mp3"
+   "file": "audio/w/take-sb-on-as~75b930b6.mp3"
   },
   {
    "kind": "w",
@@ -2762,10 +2762,10 @@
    "kind": "w",
    "w": "so ... that ...",
    "pos": "phr.",
-   "key": "so-that",
-   "text": "so something that.",
-   "ps": "sˌO sˈʌmθˌɪŋ ðæt .",
-   "file": "audio/w/so-that.mp3"
+   "key": "so-that~502b9efc",
+   "text": "so something that something.",
+   "ps": "sˌO sˈʌmθˌɪŋ ðæt sˈʌmθˌɪŋ .",
+   "file": "audio/w/so-that~502b9efc.mp3"
   },
   {
    "kind": "w",
@@ -2780,19 +2780,19 @@
    "kind": "w",
    "w": "try one's best",
    "pos": "phr.",
-   "key": "try-one-s-best",
+   "key": "try-one-s-best~2a35bf6a",
    "text": "try one's best.",
    "ps": "tɹˈI wˈʌnz bˈɛst .",
-   "file": "audio/w/try-one-s-best.mp3"
+   "file": "audio/w/try-one-s-best~2a35bf6a.mp3"
   },
   {
    "kind": "w",
    "w": "with one's help",
    "pos": "phr.",
-   "key": "with-one-s-help",
+   "key": "with-one-s-help~1a106df6",
    "text": "with one's help.",
    "ps": "wɪð wˈʌnz hˈɛlp .",
-   "file": "audio/w/with-one-s-help.mp3"
+   "file": "audio/w/with-one-s-help~1a106df6.mp3"
   },
   {
    "kind": "w",
@@ -2915,10 +2915,10 @@
    "kind": "w",
    "w": "do one's best",
    "pos": "phr.",
-   "key": "do-one-s-best",
+   "key": "do-one-s-best~821c20d4",
    "text": "do one's best.",
    "ps": "dˈu wˈʌnz bˈɛst .",
-   "file": "audio/w/do-one-s-best.mp3"
+   "file": "audio/w/do-one-s-best~821c20d4.mp3"
   },
   {
    "kind": "w",
@@ -2942,10 +2942,10 @@
    "kind": "w",
    "w": "make sb + adj.",
    "pos": "phr.",
-   "key": "make-sb-adj",
+   "key": "make-sb-adj~95715af6",
    "text": "make somebody.",
    "ps": "mˌAk sˈʌmbədi .",
-   "file": "audio/w/make-sb-adj.mp3"
+   "file": "audio/w/make-sb-adj~95715af6.mp3"
   },
   {
    "kind": "w",
@@ -3014,10 +3014,10 @@
    "kind": "w",
    "w": "try one's best",
    "pos": "",
-   "key": "try-one-s-best",
+   "key": "try-one-s-best~2a35bf6a",
    "text": "try one's best.",
    "ps": "tɹˈI wˈʌnz bˈɛst .",
-   "file": "audio/w/try-one-s-best.mp3"
+   "file": "audio/w/try-one-s-best~2a35bf6a.mp3"
   },
   {
    "kind": "w",
@@ -3050,10 +3050,10 @@
    "kind": "w",
    "w": "remind sb. of sth.",
    "pos": "",
-   "key": "remind-sb-of-sth",
+   "key": "remind-sb-of-sth~d40080cf",
    "text": "remind somebody of something.",
    "ps": "ɹəmˈInd sˈʌmbədi ʌv sˈʌmθˌɪŋ .",
-   "file": "audio/w/remind-sb-of-sth.mp3"
+   "file": "audio/w/remind-sb-of-sth~d40080cf.mp3"
   },
   {
    "kind": "w",
@@ -3149,19 +3149,19 @@
    "kind": "w",
    "w": "help sb. do sth.",
    "pos": "",
-   "key": "help-sb-do-sth",
+   "key": "help-sb-do-sth~96e55871",
    "text": "help somebody do something.",
    "ps": "hˈɛlp sˈʌmbədi dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/help-sb-do-sth.mp3"
+   "file": "audio/w/help-sb-do-sth~96e55871.mp3"
   },
   {
    "kind": "w",
    "w": "put ... on the wall",
    "pos": "",
-   "key": "put-on-the-wall",
+   "key": "put-on-the-wall~6355568a",
    "text": "put something on the wall.",
    "ps": "pˌʊt sˈʌmθˌɪŋ ˌɔn ðə wˈɔl .",
-   "file": "audio/w/put-on-the-wall.mp3"
+   "file": "audio/w/put-on-the-wall~6355568a.mp3"
   },
   {
    "kind": "w",
@@ -3176,10 +3176,10 @@
    "kind": "w",
    "w": "brand-new",
    "pos": "adj.",
-   "key": "brand-new",
+   "key": "brand-new~efada9ad",
    "text": "brand-new.",
    "ps": "bɹˈændnˌu .",
-   "file": "audio/w/brand-new.mp3"
+   "file": "audio/w/brand-new~efada9ad.mp3"
   },
   {
    "kind": "w",
@@ -3266,10 +3266,10 @@
    "kind": "w",
    "w": "plan to do sth.",
    "pos": "phr.",
-   "key": "plan-to-do-sth",
+   "key": "plan-to-do-sth~cbaa6b09",
    "text": "plan to do something.",
    "ps": "plˈæn tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/plan-to-do-sth.mp3"
+   "file": "audio/w/plan-to-do-sth~cbaa6b09.mp3"
   },
   {
    "kind": "w",
@@ -3320,10 +3320,10 @@
    "kind": "w",
    "w": "brand-new",
    "pos": "",
-   "key": "brand-new",
+   "key": "brand-new~efada9ad",
    "text": "brand-new.",
    "ps": "bɹˈændnˌu .",
-   "file": "audio/w/brand-new.mp3"
+   "file": "audio/w/brand-new~efada9ad.mp3"
   },
   {
    "kind": "w",
@@ -3428,10 +3428,10 @@
    "kind": "w",
    "w": "It's a good time to do …",
    "pos": "phr.",
-   "key": "it-s-a-good-time-to-do",
+   "key": "it-s-a-good-time-to-do~5fd08885",
    "text": "It's a good time to do.",
    "ps": "ˌɪts ɐ ɡˈʊd tˈIm tə dˈu .",
-   "file": "audio/w/it-s-a-good-time-to-do.mp3"
+   "file": "audio/w/it-s-a-good-time-to-do~5fd08885.mp3"
   },
   {
    "kind": "w",
@@ -3455,10 +3455,10 @@
    "kind": "w",
    "w": "write … on …",
    "pos": "phr.",
-   "key": "write-on",
-   "text": "write something on.",
-   "ps": "ɹˈIt sˈʌmθˌɪŋ ˌɔn .",
-   "file": "audio/w/write-on.mp3"
+   "key": "write-on~372f8e75",
+   "text": "write something on something.",
+   "ps": "ɹˈIt sˈʌmθˌɪŋ ˌɔn sˈʌmθˌɪŋ .",
+   "file": "audio/w/write-on~372f8e75.mp3"
   },
   {
    "kind": "s",
@@ -3735,18 +3735,18 @@
    "sec": "sec-reading-c",
    "en": "Expert Hou Yinguo says dining services like today's food delivery began during the Han Dynasty (206 BC-AD 220).",
    "key": "c9f9f009",
-   "text": "Expert Hou Yinguo says dining services like today's food delivery began during the Han Dynasty (206 BC-AD 220).",
+   "text": "Expert Hou Yinguo says dining services like today's food delivery began during the Han Dynasty (two oh six BC to AD two twenty).",
    "file": "audio/s/jn-8-en-zhangqiu-2026/c9f9f009.mp3",
-   "ps": "ˈɛkspˌɜɹt hˈO ˌinɡwˈɔ sˈɛz dˈInɪŋ sˈɜɹvəsᵻz lˈIk tədˈAz fˈud dəlˈɪvəɹi bəɡˈæn dˈʊɹɪŋ ðə hˈɑn dˈInəsti ( tˈu hˈʌndɹəd sˈɪks bisˌiˌAdˈi tˈu hˈʌndɹəd twˈɛnti ) ."
+   "ps": "ˈɛkspˌɜɹt hˈO jˌinɡwˈɔ sˈɛz dˈInɪŋ sˈɜɹvəsᵻz lˈIk tədˈAz fˈud dəlˈɪvəɹi bəɡˈæn dˈʊɹɪŋ ðə hˈɑn dˈInəsti ( tˈu ˈO sˈɪks bˌisˈi tʊ ˌAdˈi tˈu twˈɛnti ) ."
   },
   {
    "kind": "s",
    "sec": "sec-reading-c",
    "en": "But the term \"food delivery\" was first used in the Song Dynasty (960-1279).",
    "key": "202ec9b8",
-   "text": "But the term \"food delivery\" was first used in the Song Dynasty (nine six zero, one two seven nine).",
+   "text": "But the term \"food delivery\" was first used in the Song Dynasty (nine sixty to twelve seventy-nine).",
    "file": "audio/s/jn-8-en-zhangqiu-2026/202ec9b8.mp3",
-   "ps": "bˌʌt ðə tˈɜɹm “ fˈud dəlˈɪvəɹi ” wʌz fˈɜɹst jˈuzd ɪn ðə sˈʊŋ dˈInəsti ( nˈIn sˈɪks zˈɪɹO , wˈʌn tˈu sˈɛvən nˈIn ) ."
+   "ps": "bˌʌt ðə tˈɜɹm “ fˈud dəlˈɪvəɹi ” wʌz fˈɜɹst jˈuzd ɪn ðə sˈʊŋ dˈInəsti ( nˈIn sˈɪksti tə twˈɛlv sˈɛvəntinˌIn ) ."
   },
   {
    "kind": "s",

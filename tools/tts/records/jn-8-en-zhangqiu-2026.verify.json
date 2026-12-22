@@ -10,6 +10,15 @@
  },
  {
   "kind": "w",
+  "key": "according-to",
+  "text": "according to.",
+  "asr": "Next word. According to...",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 4464
+ },
+ {
+  "kind": "w",
   "key": "obese",
   "text": "obese.",
   "asr": "Next word, obese.",
@@ -28,12 +37,39 @@
  },
  {
   "kind": "w",
+  "key": "lead-to",
+  "text": "lead to.",
+  "asr": "Next word, lead to.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
+  "key": "work-out",
+  "text": "work out.",
+  "asr": "next word work out",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3216
+ },
+ {
+  "kind": "w",
   "key": "underweight",
   "text": "underweight.",
   "asr": "Next word. Underweight.",
   "wer": 0.0,
   "dur": 0.71,
   "bytes": 3624
+ },
+ {
+  "kind": "w",
+  "key": "normal",
+  "text": "normal.",
+  "asr": "Next word, normal.",
+  "wer": 0.0,
+  "dur": 0.65,
+  "bytes": 2976
  },
  {
   "kind": "w",
@@ -46,21 +82,102 @@
  },
  {
   "kind": "w",
-  "key": "m",
+  "key": "reason",
+  "text": "reason.",
+  "asr": "Next word. Reason.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3240
+ },
+ {
+  "kind": "w",
+  "key": "pressure",
+  "text": "pressure.",
+  "asr": "Next word, pressure.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "control",
+  "text": "control.",
+  "asr": "Next word, control.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3480
+ },
+ {
+  "kind": "w",
+  "key": "stay-away-from",
+  "text": "stay away from.",
+  "asr": "Next word, stay away from.",
+  "wer": 0.0,
+  "dur": 1.06,
+  "bytes": 5808
+ },
+ {
+  "kind": "w",
+  "key": "relax",
+  "text": "relax.",
+  "asr": "Next word, relax.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3864
+ },
+ {
+  "kind": "w",
+  "key": "robot",
+  "text": "robot.",
+  "asr": "Next word, robot.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "ai~23d5135f",
+  "text": "AI.",
+  "asr": "Next word, AI.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3096
+ },
+ {
+  "kind": "w",
+  "key": "m~a531b634",
   "text": "square meter.",
   "asr": "Next word, square meter.",
   "wer": 0.0,
   "dur": 0.88,
-  "bytes": 4776
+  "bytes": 4728
  },
  {
   "kind": "w",
-  "key": "from-to",
+  "key": "from-to~11f10356",
   "text": "from something to something.",
   "asr": "Next word, from something to something.",
   "wer": 0.0,
   "dur": 1.39,
-  "bytes": 7464
+  "bytes": 7392
+ },
+ {
+  "kind": "w",
+  "key": "a-m~5064632d",
+  "text": "a.m.",
+  "asr": "Next word, A.M.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3168
+ },
+ {
+  "kind": "w",
+  "key": "p-m~f729eadc",
+  "text": "p.m.",
+  "asr": "Next word, PM.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3264
  },
  {
   "kind": "w",
@@ -79,6 +196,51 @@
   "wer": 0.0,
   "dur": 0.7,
   "bytes": 3528
+ },
+ {
+  "kind": "w",
+  "key": "system",
+  "text": "system.",
+  "asr": "Next word, system.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
+  "key": "all-kinds-of",
+  "text": "all kinds of.",
+  "asr": "Next word. All kinds of.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 4968
+ },
+ {
+  "kind": "w",
+  "key": "prepare",
+  "text": "prepare.",
+  "asr": "Next word, prepare.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
+  "key": "take-away",
+  "text": "take away.",
+  "asr": "Next word. Take away.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "smart",
+  "text": "smart.",
+  "asr": "Next word, smart.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3720
  },
  {
   "kind": "w",
@@ -118,6 +280,15 @@
  },
  {
   "kind": "w",
+  "key": "expert",
+  "text": "expert.",
+  "asr": "Next word, expert.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
   "key": "dining",
   "text": "dining.",
   "asr": "Next word. Dining.",
@@ -145,12 +316,21 @@
  },
  {
   "kind": "w",
-  "key": "ready-made",
+  "key": "ready-made~8e0a6006",
   "text": "ready-made.",
   "asr": "Next word, ready-made.",
   "wer": 0.0,
   "dur": 0.8,
   "bytes": 4032
+ },
+ {
+  "kind": "w",
+  "key": "instead-of",
+  "text": "instead of.",
+  "asr": "Next word. Instead of.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 4296
  },
  {
   "kind": "w",
@@ -172,12 +352,12 @@
  },
  {
   "kind": "w",
-  "key": "want-sb-sth-to-do",
-  "text": "want somebody to do.",
-  "asr": "Next word, want somebody to do.",
+  "key": "want-sb-sth-to-do~dc493058",
+  "text": "want somebody or something to do.",
+  "asr": "Next word. Want somebody or something to do.",
   "wer": 0.0,
-  "dur": 1.14,
-  "bytes": 5808
+  "dur": 1.78,
+  "bytes": 9192
  },
  {
   "kind": "w",
@@ -190,12 +370,30 @@
  },
  {
   "kind": "w",
+  "key": "put-together",
+  "text": "put together.",
+  "asr": "Next word. Put together.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3960
+ },
+ {
+  "kind": "w",
   "key": "in-the-middle",
   "text": "in the middle.",
   "asr": "Next word, in the middle.",
   "wer": 0.0,
   "dur": 0.66,
   "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "keep-warm~6123c9a7",
+  "text": "keep something warm.",
+  "asr": "Next word. Keep something warm.",
+  "wer": 0.0,
+  "dur": 1.12,
+  "bytes": 5352
  },
  {
   "kind": "w",
@@ -208,12 +406,30 @@
  },
  {
   "kind": "w",
-  "key": "what-be-like",
+  "key": "mars~465aa188",
+  "text": "Mars.",
+  "asr": "Next word, Mars.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
+  "key": "what-be-like~33a99f6d",
   "text": "what something be like.",
-  "asr": "Next word, what's something be like?",
-  "wer": 0.25,
+  "asr": "Next word, what something be like.",
+  "wer": 0.0,
   "dur": 1.13,
-  "bytes": 5760
+  "bytes": 5736
+ },
+ {
+  "kind": "w",
+  "key": "too-to~9d564aba",
+  "text": "too something to something.",
+  "asr": "Next word, to something to something.",
+  "wer": 0.25,
+  "dur": 1.23,
+  "bytes": 6864
  },
  {
   "kind": "w",
@@ -226,12 +442,12 @@
  },
  {
   "kind": "w",
-  "key": "it-takes",
+  "key": "it-takes~cebe08ca",
   "text": "it takes, time.",
   "asr": "Next word. It takes time.",
   "wer": 0.0,
   "dur": 0.94,
-  "bytes": 4368
+  "bytes": 4512
  },
  {
   "kind": "w",
@@ -244,12 +460,30 @@
  },
  {
   "kind": "w",
-  "key": "give-sth-to-sb",
+  "key": "scientist",
+  "text": "scientist.",
+  "asr": "Next word, scientist.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 5016
+ },
+ {
+  "kind": "w",
+  "key": "give-sth-to-sb~e5c364fb",
   "text": "give something to somebody.",
   "asr": "Next word, give something to somebody.",
   "wer": 0.0,
   "dur": 1.27,
-  "bytes": 6840
+  "bytes": 6888
+ },
+ {
+  "kind": "w",
+  "key": "answer",
+  "text": "answer.",
+  "asr": "Next word, answer.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3336
  },
  {
   "kind": "w",
@@ -259,6 +493,15 @@
   "wer": 0.0,
   "dur": 0.9,
   "bytes": 4632
+ },
+ {
+  "kind": "w",
+  "key": "earth~f7ee9777",
+  "text": "Earth.",
+  "asr": "Next word, Earth.",
+  "wer": 0.0,
+  "dur": 0.6,
+  "bytes": 2760
  },
  {
   "kind": "w",
@@ -280,12 +523,39 @@
  },
  {
   "kind": "w",
+  "key": "internet~af34335c",
+  "text": "Internet.",
+  "asr": "Next word. Internet.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
   "key": "may",
   "text": "may.",
   "asr": "Next word, may.",
   "wer": 0.0,
   "dur": 0.61,
   "bytes": 2832
+ },
+ {
+  "kind": "w",
+  "key": "as-as~113648cf",
+  "text": "as something as something.",
+  "asr": "Next word, as something is something.",
+  "wer": 0.25,
+  "dur": 1.17,
+  "bytes": 6192
+ },
+ {
+  "kind": "w",
+  "key": "make-sb-do-sth~5b26939c",
+  "text": "make somebody do something.",
+  "asr": "Next word, make somebody do something.",
+  "wer": 0.0,
+  "dur": 1.37,
+  "bytes": 7056
  },
  {
   "kind": "w",
@@ -334,6 +604,33 @@
  },
  {
   "kind": "w",
+  "key": "make-sth-adj~a75141a4",
+  "text": "make something.",
+  "asr": "Next word, make something.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4440
+ },
+ {
+  "kind": "w",
+  "key": "sign-up",
+  "text": "sign up.",
+  "asr": "Next word, sign up.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
+  "key": "take-sb-to~03e5916e",
+  "text": "take somebody to.",
+  "asr": "Next word, take somebody too.",
+  "wer": 0.333,
+  "dur": 1.0,
+  "bytes": 5208
+ },
+ {
+  "kind": "w",
   "key": "test-paper",
   "text": "test paper.",
   "asr": "Next word, test paper.",
@@ -349,6 +646,24 @@
   "wer": 0.0,
   "dur": 0.63,
   "bytes": 3000
+ },
+ {
+  "kind": "w",
+  "key": "one-of~b9c569d6",
+  "text": "one of.",
+  "asr": "Next word, one of.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "different",
+  "text": "different.",
+  "asr": "Next word, different.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3288
  },
  {
   "kind": "w",
@@ -370,6 +685,15 @@
  },
  {
   "kind": "w",
+  "key": "free",
+  "text": "free.",
+  "asr": "Next word, free.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
   "key": "provide-sth-for-sb",
   "text": "provide something for somebody.",
   "asr": "Next word, provide something for somebody.",
@@ -379,12 +703,21 @@
  },
  {
   "kind": "w",
-  "key": "provide-for",
+  "key": "provide-for~c39026d1",
   "text": "provide something for something.",
   "asr": "Next word, provide something for something.",
   "wer": 0.0,
   "dur": 1.42,
   "bytes": 7920
+ },
+ {
+  "kind": "w",
+  "key": "happen",
+  "text": "happen.",
+  "asr": "Next word, happen.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3192
  },
  {
   "kind": "w",
@@ -406,6 +739,15 @@
  },
  {
   "kind": "w",
+  "key": "sound",
+  "text": "sound.",
+  "asr": "Next word, sound.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
   "key": "buy-sth-for-sb",
   "text": "buy something for somebody.",
   "asr": "Next word, buy something for somebody.",
@@ -415,12 +757,12 @@
  },
  {
   "kind": "w",
-  "key": "how-about",
-  "text": "How about?",
-  "asr": "Next word. How about?",
+  "key": "how-about~2c01fc07",
+  "text": "How about something?",
+  "asr": "Next word. How about something?",
   "wer": 0.0,
-  "dur": 0.82,
-  "bytes": 3936
+  "dur": 1.14,
+  "bytes": 5544
  },
  {
   "kind": "w",
@@ -433,12 +775,39 @@
  },
  {
   "kind": "w",
-  "key": "invite-sb-to",
+  "key": "invite",
+  "text": "invite.",
+  "asr": "Next word. Invite.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3480
+ },
+ {
+  "kind": "w",
+  "key": "invite-sb-to~63fe8c28",
   "text": "invite somebody to.",
   "asr": "Next word. Invite somebody too.",
   "wer": 0.333,
   "dur": 1.24,
-  "bytes": 6336
+  "bytes": 6360
+ },
+ {
+  "kind": "w",
+  "key": "store",
+  "text": "store.",
+  "asr": "Next word, store.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3168
+ },
+ {
+  "kind": "w",
+  "key": "believe-one-s-eyes~bfc9a575",
+  "text": "believe one's eyes.",
+  "asr": "Next word, believe one's eyes.",
+  "wer": 0.0,
+  "dur": 1.13,
+  "bytes": 5976
  },
  {
   "kind": "w",
@@ -451,6 +820,51 @@
  },
  {
   "kind": "w",
+  "key": "artist",
+  "text": "artist.",
+  "asr": "Next word, artist.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3840
+ },
+ {
+  "kind": "w",
+  "key": "feeling",
+  "text": "feeling.",
+  "asr": "Next word, feeling.",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "be-full-of",
+  "text": "be full of.",
+  "asr": "Next word. Be full of.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "surprise",
+  "text": "surprise.",
+  "asr": "Next word, surprise.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4176
+ },
+ {
+  "kind": "w",
+  "key": "at-that-time",
+  "text": "at that time.",
+  "asr": "Next word. At that time.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4032
+ },
+ {
+  "kind": "w",
   "key": "magician",
   "text": "magician.",
   "asr": "Next word, magician.",
@@ -460,12 +874,39 @@
  },
  {
   "kind": "w",
+  "key": "interest",
+  "text": "interest.",
+  "asr": "Next word, interest.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3984
+ },
+ {
+  "kind": "w",
+  "key": "ability",
+  "text": "ability.",
+  "asr": "Next word, ability.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
   "key": "at-an-early-age",
   "text": "at an early age.",
   "asr": "Next word, at an early age.",
   "wer": 0.0,
   "dur": 1.02,
   "bytes": 5040
+ },
+ {
+  "kind": "w",
+  "key": "shape",
+  "text": "shape.",
+  "asr": "Next word, shape.",
+  "wer": 0.0,
+  "dur": 0.6,
+  "bytes": 3120
  },
  {
   "kind": "w",
@@ -487,12 +928,39 @@
  },
  {
   "kind": "w",
-  "key": "take-sb-on-as",
+  "key": "take-sb-on-as~9eb57c8a",
   "text": "take somebody on as.",
   "asr": "Next word, take somebody on as.",
   "wer": 0.0,
   "dur": 1.2,
-  "bytes": 6576
+  "bytes": 6624
+ },
+ {
+  "kind": "w",
+  "key": "spend-time-doing-sth~6da2ede3",
+  "text": "spend time doing something.",
+  "asr": "Next word, spend time doing something.",
+  "wer": 0.0,
+  "dur": 1.51,
+  "bytes": 7320
+ },
+ {
+  "kind": "w",
+  "key": "traditional",
+  "text": "traditional.",
+  "asr": "Next word, traditional.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3984
+ },
+ {
+  "kind": "w",
+  "key": "keep-doing-sth",
+  "text": "keep doing something.",
+  "asr": "Next word. Keep doing something.",
+  "wer": 0.0,
+  "dur": 1.21,
+  "bytes": 6264
  },
  {
   "kind": "w",
@@ -505,6 +973,15 @@
  },
  {
   "kind": "w",
+  "key": "beauty",
+  "text": "beauty.",
+  "asr": "Next word, beauty.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3144
+ },
+ {
+  "kind": "w",
   "key": "sugar-figure",
   "text": "sugar figure.",
   "asr": "Next word, sugar figure.",
@@ -514,12 +991,48 @@
  },
  {
   "kind": "w",
-  "key": "so-that",
-  "text": "so something that.",
-  "asr": "Next word. So something that...",
+  "key": "take-sb-on-as~75b930b6",
+  "text": "take somebody on as.",
+  "asr": "Next word, take somebody on as.",
   "wer": 0.0,
-  "dur": 1.01,
-  "bytes": 5544
+  "dur": 1.2,
+  "bytes": 6624
+ },
+ {
+  "kind": "w",
+  "key": "so-that~502b9efc",
+  "text": "so something that something.",
+  "asr": "Next word. So something that's something.",
+  "wer": 0.25,
+  "dur": 1.46,
+  "bytes": 7416
+ },
+ {
+  "kind": "w",
+  "key": "try-one-s-best~2a35bf6a",
+  "text": "try one's best.",
+  "asr": "Next word, try one's best.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5496
+ },
+ {
+  "kind": "w",
+  "key": "with-one-s-help~1a106df6",
+  "text": "with one's help.",
+  "asr": "Next word, with one's help.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4200
+ },
+ {
+  "kind": "w",
+  "key": "get-ready",
+  "text": "get ready.",
+  "asr": "Next word. Get ready.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3432
  },
  {
   "kind": "w",
@@ -550,6 +1063,51 @@
  },
  {
   "kind": "w",
+  "key": "arrive",
+  "text": "arrive.",
+  "asr": "Next word, arrive.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "do-one-s-best~821c20d4",
+  "text": "do one's best.",
+  "asr": "Next word. Do one's best.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4728
+ },
+ {
+  "kind": "w",
+  "key": "make-sb-adj~95715af6",
+  "text": "make somebody.",
+  "asr": "Next word, make somebody.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4440
+ },
+ {
+  "kind": "w",
+  "key": "activity",
+  "text": "activity.",
+  "asr": "Next word, activity.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "remind-sb-of-sth~d40080cf",
+  "text": "remind somebody of something.",
+  "asr": "Next word, remind somebody of something.",
+  "wer": 0.0,
+  "dur": 1.53,
+  "bytes": 7920
+ },
+ {
+  "kind": "w",
   "key": "butter",
   "text": "butter.",
   "asr": "Next word, butter.",
@@ -568,21 +1126,39 @@
  },
  {
   "kind": "w",
-  "key": "put-on-the-wall",
+  "key": "exercise",
+  "text": "exercise.",
+  "asr": "Next word, exercise.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4944
+ },
+ {
+  "kind": "w",
+  "key": "help-sb-do-sth~96e55871",
+  "text": "help somebody do something.",
+  "asr": "Next word, help somebody do something.",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 7440
+ },
+ {
+  "kind": "w",
+  "key": "put-on-the-wall~6355568a",
   "text": "put something on the wall.",
   "asr": "Next word, put something on the wall.",
   "wer": 0.0,
   "dur": 1.09,
-  "bytes": 5712
+  "bytes": 5688
  },
  {
   "kind": "w",
-  "key": "brand-new",
+  "key": "brand-new~efada9ad",
   "text": "brand-new.",
   "asr": "Next word, brand new.",
   "wer": 0.0,
   "dur": 0.7,
-  "bytes": 3384
+  "bytes": 3456
  },
  {
   "kind": "w",
@@ -595,6 +1171,42 @@
  },
  {
   "kind": "w",
+  "key": "improve",
+  "text": "improve.",
+  "asr": "Next word, improve.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3672
+ },
+ {
+  "kind": "w",
+  "key": "freely",
+  "text": "freely.",
+  "asr": "Next word, freely.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3624
+ },
+ {
+  "kind": "w",
+  "key": "plan-to-do-sth~cbaa6b09",
+  "text": "plan to do something.",
+  "asr": "Next word, plan to do something.",
+  "wer": 0.0,
+  "dur": 1.17,
+  "bytes": 6240
+ },
+ {
+  "kind": "w",
+  "key": "keep-going",
+  "text": "keep going.",
+  "asr": "Next word. Keep going.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
   "key": "weakest",
   "text": "weakest.",
   "asr": "Next word, weakest.",
@@ -604,21 +1216,30 @@
  },
  {
   "kind": "w",
-  "key": "it-s-a-good-time-to-do",
+  "key": "it-s-a-good-time-to-do~5fd08885",
   "text": "It's a good time to do.",
-  "asr": "Next word, it's a good time to do.",
+  "asr": "Next word. It's a good time to do.",
   "wer": 0.0,
   "dur": 1.29,
-  "bytes": 6384
+  "bytes": 6408
  },
  {
   "kind": "w",
-  "key": "write-on",
-  "text": "write something on.",
-  "asr": "Next word, write something on.",
+  "key": "one-day",
+  "text": "one day.",
+  "asr": "Next word, one day.",
   "wer": 0.0,
-  "dur": 0.94,
-  "bytes": 4920
+  "dur": 0.77,
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
+  "key": "write-on~372f8e75",
+  "text": "write something on something.",
+  "asr": "Next word, write something on something.",
+  "wer": 0.0,
+  "dur": 1.31,
+  "bytes": 6552
  },
  {
   "kind": "s",
@@ -893,20 +1514,20 @@
  {
   "kind": "s",
   "key": "c9f9f009",
-  "text": "Expert Hou Yinguo says dining services like today's food delivery began during the Han Dynasty (206 BC-AD 220).",
-  "asr": "Expert Ho Ingua says dining services like today's food delivery began during the Han Dynasty, 206 BCAD 220.",
-  "wer": 0.174,
-  "dur": 9.82,
-  "bytes": 45024
+  "text": "Expert Hou Yinguo says dining services like today's food delivery began during the Han Dynasty (two oh six BC to AD two twenty).",
+  "asr": "Expert Ho Yinghua says dining services like today's food delivery began during the Han Dynasty, 206 B.C. to AD 220.",
+  "wer": 0.261,
+  "dur": 9.51,
+  "bytes": 43584
  },
  {
   "kind": "s",
   "key": "202ec9b8",
-  "text": "But the term \"food delivery\" was first used in the Song Dynasty (nine six zero, one two seven nine).",
-  "asr": "But the term food delivery was first used in the Sung Dynasty, 960-1279.",
-  "wer": 0.316,
-  "dur": 6.2,
-  "bytes": 29376
+  "text": "But the term \"food delivery\" was first used in the Song Dynasty (nine sixty to twelve seventy-nine).",
+  "asr": "But the term food delivery was first used in the Sung Dynasty, 960 to 1279.",
+  "wer": 0.333,
+  "dur": 6.27,
+  "bytes": 29544
  },
  {
   "kind": "s",

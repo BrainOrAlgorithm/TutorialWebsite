@@ -19,6 +19,15 @@
  },
  {
   "kind": "w",
+  "key": "the-uk~23081ea8",
+  "text": "the UK.",
+  "asr": "Next word, the UK.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 3984
+ },
+ {
+  "kind": "w",
   "key": "next-month",
   "text": "next month.",
   "asr": "Next word Next month",
@@ -28,12 +37,39 @@
  },
  {
   "kind": "w",
-  "key": "welcome-to",
+  "key": "welcome-to~5fce9c34",
   "text": "welcome to.",
-  "asr": "Next word, welcome to.",
+  "asr": "Next word, welcome to",
   "wer": 0.0,
   "dur": 0.95,
-  "bytes": 4440
+  "bytes": 4392
+ },
+ {
+  "kind": "w",
+  "key": "p-m~f729eadc",
+  "text": "p.m.",
+  "asr": "Next word, PM.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3264
+ },
+ {
+  "kind": "w",
+  "key": "december~662dcc9e",
+  "text": "December.",
+  "asr": "Next word, December.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "a-m~5064632d",
+  "text": "a.m.",
+  "asr": "Next word, A.M.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3168
  },
  {
   "kind": "w",
@@ -64,6 +100,15 @@
  },
  {
   "kind": "w",
+  "key": "sound",
+  "text": "sound.",
+  "asr": "Next word, sound.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
   "key": "jump-onto",
   "text": "jump onto.",
   "asr": "Next word, jump onto.",
@@ -88,6 +133,15 @@
   "wer": 0.0,
   "dur": 0.87,
   "bytes": 3960
+ },
+ {
+  "kind": "w",
+  "key": "shake-one-s-head~7893ad83",
+  "text": "shake one's head.",
+  "asr": "Next word, shake one's head.",
+  "wer": 0.0,
+  "dur": 1.05,
+  "bytes": 5376
  },
  {
   "kind": "w",
@@ -154,12 +208,21 @@
  },
  {
   "kind": "w",
-  "key": "time-s-up",
+  "key": "time-s-up~10c0b7d7",
   "text": "time's up.",
   "asr": "Next word, time's up.",
   "wer": 0.0,
   "dur": 0.7,
-  "bytes": 3576
+  "bytes": 3600
+ },
+ {
+  "kind": "w",
+  "key": "make-sth-adj~a75141a4",
+  "text": "make something.",
+  "asr": "Next word, make something.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4440
  },
  {
   "kind": "w",
@@ -190,12 +253,12 @@
  },
  {
   "kind": "w",
-  "key": "key-to",
+  "key": "key-to~c4c4c641",
   "text": "key to.",
-  "asr": "Next word, key two.",
-  "wer": 0.5,
+  "asr": "Next word. Key to.",
+  "wer": 0.0,
   "dur": 0.76,
-  "bytes": 3624
+  "bytes": 3600
  },
  {
   "kind": "w",
@@ -217,12 +280,30 @@
  },
  {
   "kind": "w",
-  "key": "spend-doing-sth",
+  "key": "sweden~c06b954d",
+  "text": "Sweden.",
+  "asr": "Next word, Sweden.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3840
+ },
+ {
+  "kind": "w",
+  "key": "turn-into~214db4e8",
+  "text": "turn something into something.",
+  "asr": "Next word, turn something into something.",
+  "wer": 0.0,
+  "dur": 1.4,
+  "bytes": 7680
+ },
+ {
+  "kind": "w",
+  "key": "spend-doing-sth~607dffc1",
   "text": "spend something doing something.",
-  "asr": "Next word, spend time doing something.",
-  "wer": 0.25,
-  "dur": 1.59,
-  "bytes": 8208
+  "asr": "Next word, spend something doing something.",
+  "wer": 0.0,
+  "dur": 1.58,
+  "bytes": 8160
  },
  {
   "kind": "w",
@@ -235,21 +316,48 @@
  },
  {
   "kind": "w",
-  "key": "learn-from",
-  "text": "learn from.",
-  "asr": "Next word, learn something from something.",
+  "key": "caf~a82b5049",
+  "text": "café.",
+  "asr": "Next word, cafe.",
   "wer": 1.0,
-  "dur": 1.46,
-  "bytes": 7512
+  "dur": 0.71,
+  "bytes": 3600
  },
  {
   "kind": "w",
-  "key": "one-of-the",
+  "key": "learn-from",
+  "text": "learn from.",
+  "asr": "Next word, learn from.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3816
+ },
+ {
+  "kind": "w",
+  "key": "real-life",
+  "text": "real life.",
+  "asr": "Next word, real life.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4560
+ },
+ {
+  "kind": "w",
+  "key": "one-of-the~1fbb26da",
   "text": "one of the, superlative, plural noun.",
   "asr": "Next word, one of the superlative plural noun.",
   "wer": 0.0,
   "dur": 1.95,
-  "bytes": 9960
+  "bytes": 9912
+ },
+ {
+  "kind": "w",
+  "key": "use-as~7f280ac4",
+  "text": "use something as something.",
+  "asr": "Next word, use something as something.",
+  "wer": 0.0,
+  "dur": 1.3,
+  "bytes": 6984
  },
  {
   "kind": "w",
@@ -271,12 +379,30 @@
  },
  {
   "kind": "w",
-  "key": "finland",
+  "key": "finland~4fd0e643",
   "text": "Finland.",
   "asr": "Next word, Finland.",
   "wer": 0.0,
   "dur": 0.77,
-  "bytes": 3864
+  "bytes": 3888
+ },
+ {
+  "kind": "w",
+  "key": "whether-or~3f900b03",
+  "text": "whether something or something.",
+  "asr": "Next word. Whether something or something.",
+  "wer": 0.0,
+  "dur": 1.47,
+  "bytes": 8232
+ },
+ {
+  "kind": "w",
+  "key": "hands-on~2489a0d5",
+  "text": "hands-on.",
+  "asr": "Next word, hands-on.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4032
  },
  {
   "kind": "w",
@@ -307,12 +433,39 @@
  },
  {
   "kind": "w",
+  "key": "aged~7b16b150",
+  "text": "aged.",
+  "asr": "Next word, aged.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3360
+ },
+ {
+  "kind": "w",
+  "key": "tuesday~fe18fbb0",
+  "text": "Tuesday.",
+  "asr": "Next word. Tuesday.",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "friday~bc09cf52",
+  "text": "Friday.",
+  "asr": "Next word, Friday.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3864
+ },
+ {
+  "kind": "w",
   "key": "share-with",
   "text": "share with.",
-  "asr": "Next word, share something with something.",
-  "wer": 1.0,
-  "dur": 1.36,
-  "bytes": 7464
+  "asr": "Next word, share with.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 4056
  },
  {
   "kind": "w",
@@ -325,16 +478,16 @@
  },
  {
   "kind": "w",
-  "key": "this-is",
+  "key": "this-is~a4437fbb",
   "text": "This is.",
   "asr": "Next word. This is...",
   "wer": 0.0,
   "dur": 0.75,
-  "bytes": 3720
+  "bytes": 3696
  },
  {
   "kind": "w",
-  "key": "me-too",
+  "key": "me-too~fde0a68d",
   "text": "Me too.",
   "asr": "Next word. Me too.",
   "wer": 0.0,
@@ -343,30 +496,30 @@
  },
  {
   "kind": "w",
-  "key": "how-is",
-  "text": "How is?",
-  "asr": "Next word, how is.",
+  "key": "how-is~a75a3f58",
+  "text": "How is something?",
+  "asr": "Next word, how is something?",
   "wer": 0.0,
-  "dur": 0.7,
-  "bytes": 3720
+  "dur": 1.0,
+  "bytes": 4752
  },
  {
   "kind": "w",
-  "key": "how-many-are-there",
+  "key": "how-many-are-there~cfd22d55",
   "text": "How many something are there?",
-  "asr": "Next word, how many something are there?",
+  "asr": "Next word. How many something are there?",
   "wer": 0.0,
-  "dur": 1.36,
-  "bytes": 7248
+  "dur": 1.37,
+  "bytes": 7080
  },
  {
   "kind": "w",
-  "key": "forty-five",
+  "key": "forty-five~76cf0fe6",
   "text": "forty-five.",
   "asr": "Next word, 45.",
   "wer": 0.0,
-  "dur": 0.92,
-  "bytes": 4848
+  "dur": 0.93,
+  "bytes": 4800
  },
  {
   "kind": "w",
@@ -379,12 +532,30 @@
  },
  {
   "kind": "w",
-  "key": "that-s-good",
+  "key": "that-s-good~cb222c8f",
   "text": "That's good.",
   "asr": "Next word. That's good.",
   "wer": 0.0,
   "dur": 0.8,
-  "bytes": 3768
+  "bytes": 3840
+ },
+ {
+  "kind": "w",
+  "key": "ping-pong~fe41768e",
+  "text": "ping-pong.",
+  "asr": "Next word, ping pong.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "what-about-you~7aa8c476",
+  "text": "What about you?",
+  "asr": "Next word. What about you?",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4416
  },
  {
   "kind": "w",
@@ -406,6 +577,42 @@
  },
  {
   "kind": "w",
+  "key": "no-problem~3d04d4e1",
+  "text": "No problem.",
+  "asr": "Next word, no problem.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 3960
+ },
+ {
+  "kind": "w",
+  "key": "how-is~56953de0",
+  "text": "How is something?",
+  "asr": "Next word, how is something?",
+  "wer": 0.0,
+  "dur": 1.0,
+  "bytes": 5088
+ },
+ {
+  "kind": "w",
+  "key": "that-sounds-good~18f271f9",
+  "text": "That sounds good.",
+  "asr": "Next word, that sounds good.",
+  "wer": 0.0,
+  "dur": 1.1,
+  "bytes": 5208
+ },
+ {
+  "kind": "w",
+  "key": "the-us~0b07f8e0",
+  "text": "the US.",
+  "asr": "Next word, the U.S.",
+  "wer": 1.0,
+  "dur": 0.88,
+  "bytes": 4800
+ },
+ {
+  "kind": "w",
   "key": "come-to",
   "text": "come to.",
   "asr": "Next word. Come to.",
@@ -424,12 +631,39 @@
  },
  {
   "kind": "w",
+  "key": "on-one-s-way-to~48ab63ae",
+  "text": "on one's way to.",
+  "asr": "Next word, on one's way to.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4872
+ },
+ {
+  "kind": "w",
+  "key": "i-d-love-to~0637d940",
+  "text": "I'd love to.",
+  "asr": "Next word, I'd love to.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4368
+ },
+ {
+  "kind": "w",
   "key": "have-dinner",
   "text": "have dinner.",
   "asr": "Next word, have dinner.",
   "wer": 0.0,
   "dur": 0.72,
   "bytes": 3720
+ },
+ {
+  "kind": "w",
+  "key": "the-great-wall~51fc245f",
+  "text": "the Great Wall.",
+  "asr": "Next word, the Great Wall.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4464
  },
  {
   "kind": "w",
@@ -442,16 +676,16 @@
  },
  {
   "kind": "w",
-  "key": "be-welcome-to",
+  "key": "be-welcome-to~d1fd75c9",
   "text": "be welcome to.",
   "asr": "Next word. Be welcome to.",
   "wer": 0.0,
   "dur": 0.99,
-  "bytes": 4896
+  "bytes": 4944
  },
  {
   "kind": "w",
-  "key": "see-you-next-time",
+  "key": "see-you-next-time~9e283b01",
   "text": "See you next time.",
   "asr": "Next word. See you next time.",
   "wer": 0.0,
@@ -478,12 +712,30 @@
  },
  {
   "kind": "w",
+  "key": "old-people-s-home~a008605a",
+  "text": "old people's home.",
+  "asr": "Next word, old people's home.",
+  "wer": 0.0,
+  "dur": 1.13,
+  "bytes": 5112
+ },
+ {
+  "kind": "w",
   "key": "living-room",
   "text": "living room.",
   "asr": "Next word, living room.",
   "wer": 0.0,
   "dur": 0.83,
   "bytes": 3624
+ },
+ {
+  "kind": "w",
+  "key": "one-day",
+  "text": "one day.",
+  "asr": "Next word, one day.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3744
  },
  {
   "kind": "w",
@@ -514,6 +766,15 @@
  },
  {
   "kind": "w",
+  "key": "i-d-like-to-do-sth~56044569",
+  "text": "I'd like to do something.",
+  "asr": "Next word, I'd like to do something.",
+  "wer": 0.0,
+  "dur": 1.21,
+  "bytes": 6240
+ },
+ {
+  "kind": "w",
   "key": "yuan",
   "text": "yuan.",
   "asr": "Next word, you won.",
@@ -523,12 +784,12 @@
  },
  {
   "kind": "w",
-  "key": "would-you-please-do-sth",
+  "key": "would-you-please-do-sth~6ebfcb84",
   "text": "Would you please do something?",
   "asr": "Next word, would you please do something?",
   "wer": 0.0,
   "dur": 1.41,
-  "bytes": 7464
+  "bytes": 7416
  },
  {
   "kind": "w",
@@ -559,12 +820,30 @@
  },
  {
   "kind": "w",
+  "key": "much",
+  "text": "much.",
+  "asr": "Next word, much.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3216
+ },
+ {
+  "kind": "w",
   "key": "have-tea",
   "text": "have tea.",
   "asr": "Next word. Have tea.",
   "wer": 0.0,
   "dur": 0.76,
   "bytes": 3648
+ },
+ {
+  "kind": "w",
+  "key": "make-sb-adj~95715af6",
+  "text": "make somebody.",
+  "asr": "Next word, make somebody.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4440
  },
  {
   "kind": "w",
@@ -583,6 +862,15 @@
   "wer": 0.0,
   "dur": 1.06,
   "bytes": 5136
+ },
+ {
+  "kind": "w",
+  "key": "not-anymore~1e118ee5",
+  "text": "not something anymore.",
+  "asr": "Next word, not something anymore.",
+  "wer": 0.0,
+  "dur": 1.18,
+  "bytes": 5928
  },
  {
   "kind": "w",
@@ -613,6 +901,33 @@
  },
  {
   "kind": "w",
+  "key": "i-d-like-to-do-sth~afb90ec5",
+  "text": "I'd like to do something.",
+  "asr": "Next word, I'd like to do something.",
+  "wer": 0.0,
+  "dur": 1.21,
+  "bytes": 6264
+ },
+ {
+  "kind": "w",
+  "key": "12-year-old~dd72b9f4",
+  "text": "12-year-old.",
+  "asr": "Next word, 12-year-old.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 4608
+ },
+ {
+  "kind": "w",
+  "key": "play-ping-pong~ffecf27a",
+  "text": "play ping-pong.",
+  "asr": "Next word, play ping pong.",
+  "wer": 0.0,
+  "dur": 1.0,
+  "bytes": 4752
+ },
+ {
+  "kind": "w",
   "key": "parents",
   "text": "parents.",
   "asr": "Next word, parents.",
@@ -640,21 +955,48 @@
  },
  {
   "kind": "w",
-  "key": "i-d-like-to-do",
-  "text": "I'd like to do.",
-  "asr": "Next word. I'd like to do.",
+  "key": "help-sb-do-sth~96e55871",
+  "text": "help somebody do something.",
+  "asr": "Next word, help somebody do something.",
   "wer": 0.0,
-  "dur": 0.89,
-  "bytes": 4464
+  "dur": 1.39,
+  "bytes": 7440
  },
  {
   "kind": "w",
-  "key": "12-year-old-12",
+  "key": "write-to-sb~1309987c",
+  "text": "write to somebody.",
+  "asr": "Next word. Write to somebody.",
+  "wer": 0.0,
+  "dur": 1.04,
+  "bytes": 5088
+ },
+ {
+  "kind": "w",
+  "key": "i-d-like-to-do~21a4c684",
+  "text": "I'd like to do.",
+  "asr": "Next word, I'd like to do.",
+  "wer": 0.0,
+  "dur": 0.92,
+  "bytes": 4584
+ },
+ {
+  "kind": "w",
+  "key": "12-year-old-12~388ee51f",
   "text": "12-year-old 12.",
   "asr": "Next word, 12-year-old 12.",
   "wer": 0.0,
   "dur": 1.27,
-  "bytes": 6432
+  "bytes": 6408
+ },
+ {
+  "kind": "w",
+  "key": "like-doing-sth~55403fe6",
+  "text": "like doing something.",
+  "asr": "Next word, like doing something.",
+  "wer": 0.0,
+  "dur": 1.17,
+  "bytes": 5784
  },
  {
   "kind": "s",
@@ -1596,10 +1938,10 @@
   "kind": "s",
   "key": "2bbac108",
   "text": "Flora: I have two, Anna and Mia. We all like drawing.",
-  "asr": "Flora, I have two, Ana and Mia. We all like drawing.",
-  "wer": 0.091,
-  "dur": 3.2,
-  "bytes": 14352
+  "asr": "Flora, I have two Anna and Mia. We all like drawing.",
+  "wer": 0.0,
+  "dur": 3.14,
+  "bytes": 14616
  },
  {
   "kind": "s",
@@ -2066,8 +2408,8 @@
   "text": "They often read books, drink tea, and work in the garden.",
   "asr": "They often read books, drink tea, and work in the garden.",
   "wer": 0.0,
-  "dur": 3.21,
-  "bytes": 14688
+  "dur": 3.24,
+  "bytes": 14904
  },
  {
   "kind": "s",

@@ -10,12 +10,21 @@
  },
  {
   "kind": "w",
-  "key": "no-photos",
+  "key": "no-photos~ac40e9c3",
   "text": "No photos.",
   "asr": "Next word, no photos.",
   "wer": 0.0,
   "dur": 0.99,
   "bytes": 5328
+ },
+ {
+  "kind": "w",
+  "key": "how-often~8d2d7ec8",
+  "text": "How often?",
+  "asr": "Next word. How often?",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4464
  },
  {
   "kind": "w",
@@ -25,6 +34,15 @@
   "wer": 0.0,
   "dur": 0.84,
   "bytes": 3864
+ },
+ {
+  "kind": "w",
+  "key": "keep-healthy",
+  "text": "keep healthy.",
+  "asr": "Next word, keep healthy.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4320
  },
  {
   "kind": "w",
@@ -46,6 +64,24 @@
  },
  {
   "kind": "w",
+  "key": "how-about-doing-sth~68f8289f",
+  "text": "How about doing something?",
+  "asr": "Next word, how about doing something?",
+  "wer": 0.0,
+  "dur": 1.38,
+  "bytes": 7272
+ },
+ {
+  "kind": "w",
+  "key": "sound",
+  "text": "sound.",
+  "asr": "Next word, sound.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
   "key": "get-there",
   "text": "get there.",
   "asr": "Next word. Get there.",
@@ -55,12 +91,57 @@
  },
  {
   "kind": "w",
+  "key": "can-t-wait-to-do-sth~745a6508",
+  "text": "can't wait to do something.",
+  "asr": "Next word. Can't wait to do something.",
+  "wer": 0.0,
+  "dur": 1.28,
+  "bytes": 6600
+ },
+ {
+  "kind": "w",
+  "key": "here-comes~4e043384",
+  "text": "Here comes.",
+  "asr": "Next word. Here comes.",
+  "wer": 0.0,
+  "dur": 0.81,
+  "bytes": 3984
+ },
+ {
+  "kind": "w",
+  "key": "call-sb-sth~b95b9d3a",
+  "text": "call somebody or something.",
+  "asr": "Next word, call somebody or something.",
+  "wer": 0.0,
+  "dur": 1.42,
+  "bytes": 7584
+ },
+ {
+  "kind": "w",
+  "key": "ai~23d5135f",
+  "text": "AI.",
+  "asr": "Next word, AI.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3096
+ },
+ {
+  "kind": "w",
   "key": "get-on",
   "text": "get on.",
   "asr": "Next word. Get on.",
   "wer": 0.0,
   "dur": 0.64,
   "bytes": 3096
+ },
+ {
+  "kind": "w",
+  "key": "put-into-use~0625cd81",
+  "text": "put something into use.",
+  "asr": "Next word, put something into use.",
+  "wer": 0.0,
+  "dur": 1.23,
+  "bytes": 6624
  },
  {
   "kind": "w",
@@ -100,12 +181,12 @@
  },
  {
   "kind": "w",
-  "key": "spend-doing-sth",
+  "key": "spend-doing-sth~a6bb6c8f",
   "text": "spend something doing something.",
-  "asr": "Next word, spend time doing something.",
-  "wer": 0.25,
-  "dur": 1.59,
-  "bytes": 8208
+  "asr": "Next word, spend something doing something.",
+  "wer": 0.0,
+  "dur": 1.58,
+  "bytes": 7944
  },
  {
   "kind": "w",
@@ -115,6 +196,15 @@
   "wer": 0.0,
   "dur": 0.63,
   "bytes": 3024
+ },
+ {
+  "kind": "w",
+  "key": "one-day",
+  "text": "one day.",
+  "asr": "Next word, one day.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3744
  },
  {
   "kind": "w",
@@ -136,12 +226,30 @@
  },
  {
   "kind": "w",
+  "key": "the-yangtze-river~699127ec",
+  "text": "the Yangtze River.",
+  "asr": "Next word, the Yanksi River.",
+  "wer": 0.333,
+  "dur": 1.11,
+  "bytes": 5592
+ },
+ {
+  "kind": "w",
   "key": "intelligence",
   "text": "intelligence.",
   "asr": "Next word, intelligence.",
   "wer": 0.0,
   "dur": 0.92,
   "bytes": 4704
+ },
+ {
+  "kind": "w",
+  "key": "the-united-states~1aca2303",
+  "text": "the United States.",
+  "asr": "Next word, the United States.",
+  "wer": 0.0,
+  "dur": 1.14,
+  "bytes": 5664
  },
  {
   "kind": "w",
@@ -163,21 +271,21 @@
  },
  {
   "kind": "w",
-  "key": "at-some-times-at-other-times",
+  "key": "at-some-times-at-other-times~57f8ab79",
   "text": "at some times something at other times.",
   "asr": "Next word, at some times something at other times.",
   "wer": 0.0,
-  "dur": 1.91,
-  "bytes": 9648
+  "dur": 1.9,
+  "bytes": 9720
  },
  {
   "kind": "w",
-  "key": "iq",
+  "key": "iq~6be90c6f",
   "text": "IQ.",
   "asr": "Next word, IQ.",
   "wer": 0.0,
   "dur": 0.63,
-  "bytes": 3168
+  "bytes": 3216
  },
  {
   "kind": "w",
@@ -199,12 +307,21 @@
  },
  {
   "kind": "w",
-  "key": "why-don-t-i",
+  "key": "so-that~502b9efc",
+  "text": "so something that something.",
+  "asr": "Next word. So something that's something.",
+  "wer": 0.25,
+  "dur": 1.46,
+  "bytes": 7416
+ },
+ {
+  "kind": "w",
+  "key": "why-don-t-i~09bbf8e3",
   "text": "Why don't I?",
   "asr": "Next word. Why don't I?",
   "wer": 0.0,
   "dur": 0.72,
-  "bytes": 3816
+  "bytes": 3624
  },
  {
   "kind": "w",
@@ -235,6 +352,24 @@
  },
  {
   "kind": "w",
+  "key": "not-just-but-also~b48003aa",
+  "text": "not just something but also something.",
+  "asr": "Next word. Not just something, but also something.",
+  "wer": 0.0,
+  "dur": 1.95,
+  "bytes": 10104
+ },
+ {
+  "kind": "w",
+  "key": "can-i-help-you~07f636af",
+  "text": "Can I help you?",
+  "asr": "Next word, can I help you?",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 3864
+ },
+ {
+  "kind": "w",
   "key": "salad",
   "text": "salad.",
   "asr": "Next word, salad.",
@@ -244,12 +379,21 @@
  },
  {
   "kind": "w",
-  "key": "how-much",
+  "key": "would-you-like-to-do-sth~950688e0",
+  "text": "Would you like to do something?",
+  "asr": "Next word, would you like to do something?",
+  "wer": 0.0,
+  "dur": 1.4,
+  "bytes": 7536
+ },
+ {
+  "kind": "w",
+  "key": "how-much~6714aeb9",
   "text": "How much?",
   "asr": "Next word. How much?",
   "wer": 0.0,
-  "dur": 0.74,
-  "bytes": 3528
+  "dur": 0.77,
+  "bytes": 3672
  },
  {
   "kind": "w",
@@ -262,30 +406,66 @@
  },
  {
   "kind": "w",
-  "key": "i-d-like",
+  "key": "i-d-like~561633b0",
   "text": "I'd like.",
   "asr": "Next word, I'd like.",
   "wer": 0.0,
   "dur": 0.66,
-  "bytes": 3360
+  "bytes": 3312
  },
  {
   "kind": "w",
-  "key": "that-s-all",
+  "key": "anything-else~ca3b5c4d",
+  "text": "Anything else?",
+  "asr": "Next word. Anything else?",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4704
+ },
+ {
+  "kind": "w",
+  "key": "that-s-all~79549925",
   "text": "That's all.",
   "asr": "Next word. That's all.",
   "wer": 0.0,
-  "dur": 0.73,
-  "bytes": 3336
+  "dur": 0.72,
+  "bytes": 3480
  },
  {
   "kind": "w",
-  "key": "enjoy-your-meal",
+  "key": "you-re-welcome~11e9ed12",
+  "text": "You're welcome.",
+  "asr": "Next word. You're welcome.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4248
+ },
+ {
+  "kind": "w",
+  "key": "would-you-like~2c0d98d3",
+  "text": "Would you like something?",
+  "asr": "Next word, would you like something?",
+  "wer": 0.0,
+  "dur": 1.14,
+  "bytes": 5832
+ },
+ {
+  "kind": "w",
+  "key": "how-much~d905889b",
+  "text": "How much?",
+  "asr": "Next word. How much?",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3528
+ },
+ {
+  "kind": "w",
+  "key": "enjoy-your-meal~14054479",
   "text": "Enjoy your meal!",
   "asr": "Next word, enjoy your meal.",
   "wer": 0.0,
   "dur": 0.99,
-  "bytes": 5088
+  "bytes": 5160
  },
  {
   "kind": "w",
@@ -298,12 +478,30 @@
  },
  {
   "kind": "w",
+  "key": "cut-open",
+  "text": "cut open.",
+  "asr": "Next word. Cut open.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3360
+ },
+ {
+  "kind": "w",
   "key": "dock",
   "text": "dock.",
   "asr": "Next word. Doc.",
   "wer": 1.0,
   "dur": 0.56,
   "bytes": 2448
+ },
+ {
+  "kind": "w",
+  "key": "that-s-why~a7656902",
+  "text": "That's why.",
+  "asr": "Next word. That's why.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 3792
  },
  {
   "kind": "w",
@@ -316,12 +514,30 @@
  },
  {
   "kind": "w",
-  "key": "share-with",
+  "key": "live-a-life~40f48614",
+  "text": "live a life.",
+  "asr": "Next word, live a life.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4200
+ },
+ {
+  "kind": "w",
+  "key": "share-with~0703dad0",
   "text": "share something with something.",
   "asr": "Next word, share something with something.",
   "wer": 0.0,
   "dur": 1.36,
-  "bytes": 7464
+  "bytes": 7608
+ },
+ {
+  "kind": "w",
+  "key": "don-t-have-to~bb7b1086",
+  "text": "don't have to.",
+  "asr": "Next word. Don't have to.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4320
  },
  {
   "kind": "w",
@@ -343,12 +559,12 @@
  },
  {
   "kind": "w",
-  "key": "42-year-old",
+  "key": "42-year-old~b7c39acb",
   "text": "42-year-old.",
   "asr": "Next word, 42-year-old.",
   "wer": 0.0,
-  "dur": 1.19,
-  "bytes": 6024
+  "dur": 1.18,
+  "bytes": 5928
  },
  {
   "kind": "w",
@@ -406,12 +622,30 @@
  },
  {
   "kind": "w",
-  "key": "little-women",
+  "key": "little-women~1fb6df0f",
   "text": "Little Women.",
   "asr": "Next word, little women.",
   "wer": 0.0,
-  "dur": 0.79,
-  "bytes": 4200
+  "dur": 0.8,
+  "bytes": 4248
+ },
+ {
+  "kind": "w",
+  "key": "show-sb-around~ae0c69be",
+  "text": "show somebody around.",
+  "asr": "Next word, show somebody around.",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 6672
+ },
+ {
+  "kind": "w",
+  "key": "teach-sb-how-to-do-sth~320873e8",
+  "text": "teach somebody how to do something.",
+  "asr": "Next word, teach somebody how to do something.",
+  "wer": 0.0,
+  "dur": 1.6,
+  "bytes": 8448
  },
  {
   "kind": "w",
@@ -421,6 +655,15 @@
   "wer": 0.0,
   "dur": 1.12,
   "bytes": 5664
+ },
+ {
+  "kind": "w",
+  "key": "teach-sb-how-to-do~1e5cb72f",
+  "text": "teach somebody how to do.",
+  "asr": "Next word, teach somebody how to do.",
+  "wer": 0.0,
+  "dur": 1.24,
+  "bytes": 6072
  },
  {
   "kind": "s",
@@ -480,10 +723,10 @@
   "kind": "s",
   "key": "c274d70a",
   "text": "Wang Wei: Jinan is also famous for its culture, long history and local food. You can visit great places like Baotu Spring and Daming Lake. You can also try popular local snacks such as braised pork and oil twists.",
-  "asr": "Wang Wei, Jinan is also famous for its culture, long history, and local food. You can visit great places like Bao Tu Spring and Damming Lake. You can also try popular local snacks such as braised pork and oil twists.",
-  "wer": 0.077,
-  "dur": 14.68,
-  "bytes": 65616
+  "asr": "Wang We, Jinan is also famous for its culture, long history, and local food. You can visit great places like Bautu Spring and Daming Lake. You can also try popular local snacks such as braised pork and oil twists.",
+  "wer": 0.051,
+  "dur": 14.78,
+  "bytes": 66408
  },
  {
   "kind": "s",
@@ -741,10 +984,10 @@
   "kind": "s",
   "key": "e519ad0b",
   "text": "When he was a child, Xu enjoyed reading books about Chinese mountains and rivers.",
-  "asr": "When he was a child, Su enjoyed reading books about Chinese mountains and rivers.",
-  "wer": 0.071,
-  "dur": 4.81,
-  "bytes": 23064
+  "asr": "When he was a child, Xu enjoyed reading books about Chinese mountains and rivers.",
+  "wer": 0.0,
+  "dur": 4.71,
+  "bytes": 22824
  },
  {
   "kind": "s",
@@ -786,10 +1029,10 @@
   "kind": "s",
   "key": "c1c79fd0",
   "text": "Xu started to travel when he was about 22 years old.",
-  "asr": "Sue started to travel when he was about 22 years old.",
+  "asr": "Shue started to travel when he was about 22 years old.",
   "wer": 0.083,
-  "dur": 3.33,
-  "bytes": 15960
+  "dur": 3.41,
+  "bytes": 16320
  },
  {
   "kind": "s",
@@ -804,10 +1047,10 @@
   "kind": "s",
   "key": "6da3d713",
   "text": "Xu traveled to 21 provinces and over 100 cities in China.",
-  "asr": "Su traveled to 21 provinces and over 100 cities in China.",
-  "wer": 0.077,
-  "dur": 4.41,
-  "bytes": 20880
+  "asr": "Xu traveled to 21 provinces and over 100 cities in China.",
+  "wer": 0.0,
+  "dur": 4.46,
+  "bytes": 20952
  },
  {
   "kind": "s",
@@ -831,10 +1074,10 @@
   "kind": "s",
   "key": "ad46f6f5",
   "text": "Usually Xu traveled on foot.",
-  "asr": "usually Sue traveled on foot.",
+  "asr": "usually shoe traveled on foot.",
   "wer": 0.2,
-  "dur": 1.93,
-  "bytes": 9480
+  "dur": 2.0,
+  "bytes": 9648
  },
  {
   "kind": "s",
@@ -1020,10 +1263,10 @@
   "kind": "s",
   "key": "27ac2ba4",
   "text": "Long ago, there was a musician called Gongming Yi.",
-  "asr": "Long ago, there was a musician called Gominye.",
+  "asr": "Long ago, there was a musician called Gominyi.",
   "wer": 0.222,
-  "dur": 2.79,
-  "bytes": 13872
+  "dur": 2.84,
+  "bytes": 13800
  },
  {
   "kind": "s",
@@ -1065,10 +1308,10 @@
   "kind": "s",
   "key": "a540a120",
   "text": "One day, Gongming Yi saw a cow on the farm.",
-  "asr": "One day, Gominya saw a cow on the farm.",
-  "wer": 0.2,
-  "dur": 2.47,
-  "bytes": 11640
+  "asr": "One day, Gumin Yi saw a cow on the farm.",
+  "wer": 0.1,
+  "dur": 2.42,
+  "bytes": 11328
  },
  {
   "kind": "s",
@@ -1137,10 +1380,10 @@
   "kind": "s",
   "key": "f2c24af5",
   "text": "Gongming Yi felt unhappy.",
-  "asr": "Gong Minya felt unhappy.",
+  "asr": "Gung Min Yi felt unhappy.",
   "wer": 0.5,
-  "dur": 1.62,
-  "bytes": 8088
+  "dur": 1.71,
+  "bytes": 8256
  },
  {
   "kind": "s",

@@ -28,10 +28,10 @@
    "kind": "w",
    "w": "advise sb. to do sth.",
    "pos": "",
-   "key": "advise-sb-to-do-sth",
+   "key": "advise-sb-to-do-sth~6f379713",
    "text": "advise somebody to do something.",
    "ps": "ədvˈIz sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/advise-sb-to-do-sth.mp3"
+   "file": "audio/w/advise-sb-to-do-sth~6f379713.mp3"
   },
   {
    "kind": "w",
@@ -64,10 +64,10 @@
    "kind": "w",
    "w": "add ... to ...",
    "pos": "",
-   "key": "add-to",
+   "key": "add-to~5baacb15",
    "text": "add something to something.",
    "ps": "ˈæd sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
-   "file": "audio/w/add-to.mp3"
+   "file": "audio/w/add-to~5baacb15.mp3"
   },
   {
    "kind": "w",
@@ -190,19 +190,19 @@
    "kind": "w",
    "w": "let sb. do sth.",
    "pos": "phr.",
-   "key": "let-sb-do-sth",
+   "key": "let-sb-do-sth~c7a0b871",
    "text": "let somebody do something.",
    "ps": "lˈɛt sˈʌmbədi dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/let-sb-do-sth.mp3"
+   "file": "audio/w/let-sb-do-sth~c7a0b871.mp3"
   },
   {
    "kind": "w",
    "w": "enjoy doing sth.",
    "pos": "phr.",
-   "key": "enjoy-doing-sth",
+   "key": "enjoy-doing-sth~3fe20064",
    "text": "enjoy doing something.",
    "ps": "ɪnʤˈY dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/enjoy-doing-sth.mp3"
+   "file": "audio/w/enjoy-doing-sth~3fe20064.mp3"
   },
   {
    "kind": "w",
@@ -325,10 +325,10 @@
    "kind": "w",
    "w": "record",
    "pos": "v.",
-   "key": "record_v",
+   "key": "record",
    "text": "record.",
    "ps": "ɹəkˈɔɹd .",
-   "file": "audio/w/record_v.mp3"
+   "file": "audio/w/record.mp3"
   },
   {
    "kind": "w",
@@ -397,10 +397,10 @@
    "kind": "w",
    "w": "make sb. + adj.",
    "pos": "phr.",
-   "key": "make-sb-adj",
+   "key": "make-sb-adj~8671bc18",
    "text": "make somebody.",
    "ps": "mˌAk sˈʌmbədi .",
-   "file": "audio/w/make-sb-adj.mp3"
+   "file": "audio/w/make-sb-adj~8671bc18.mp3"
   },
   {
    "kind": "w",
@@ -525,7 +525,7 @@
    "pos": "",
    "key": "record",
    "text": "record.",
-   "ps": "ɹˈɛkəɹd .",
+   "ps": "ɹəkˈɔɹd .",
    "file": "audio/w/record.mp3"
   },
   {
@@ -658,10 +658,10 @@
    "kind": "w",
    "w": "It's hard for sb. to do sth.",
    "pos": "phr.",
-   "key": "it-s-hard-for-sb-to-do-sth",
+   "key": "it-s-hard-for-sb-to-do-sth~dc7e4abc",
    "text": "It's hard for somebody to do something.",
    "ps": "ˌɪts hˈɑɹd fɔɹ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/it-s-hard-for-sb-to-do-sth.mp3"
+   "file": "audio/w/it-s-hard-for-sb-to-do-sth~dc7e4abc.mp3"
   },
   {
    "kind": "w",
@@ -685,10 +685,10 @@
    "kind": "w",
    "w": "14-year-old",
    "pos": "adj.",
-   "key": "14-year-old",
+   "key": "14-year-old~6a4ee6c6",
    "text": "14-year-old.",
    "ps": "fˌɔɹtˈin jˈɪɹ ˈOld .",
-   "file": "audio/w/14-year-old.mp3"
+   "file": "audio/w/14-year-old~6a4ee6c6.mp3"
   },
   {
    "kind": "w",
@@ -820,10 +820,10 @@
    "kind": "w",
    "w": "café",
    "pos": "n.",
-   "key": "caf",
+   "key": "caf~a82b5049",
    "text": "café.",
    "ps": "kæfˈA .",
-   "file": "audio/w/caf.mp3"
+   "file": "audio/w/caf~a82b5049.mp3"
   },
   {
    "kind": "w",
@@ -883,10 +883,10 @@
    "kind": "w",
    "w": "how to do sth.",
    "pos": "phr.",
-   "key": "how-to-do-sth",
+   "key": "how-to-do-sth~f5daa39c",
    "text": "how to do something.",
    "ps": "hˌW tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/how-to-do-sth.mp3"
+   "file": "audio/w/how-to-do-sth~f5daa39c.mp3"
   },
   {
    "kind": "w",
@@ -946,10 +946,10 @@
    "kind": "w",
    "w": "ask sb. for sth.",
    "pos": "phr.",
-   "key": "ask-sb-for-sth",
+   "key": "ask-sb-for-sth~d98a7ab5",
    "text": "ask somebody for something.",
    "ps": "ˈæsk sˈʌmbədi fɔɹ sˈʌmθˌɪŋ .",
-   "file": "audio/w/ask-sb-for-sth.mp3"
+   "file": "audio/w/ask-sb-for-sth~d98a7ab5.mp3"
   },
   {
    "kind": "w",
@@ -1018,10 +1018,10 @@
    "kind": "w",
    "w": "keep doing sth.",
    "pos": "phr.",
-   "key": "keep-doing-sth",
+   "key": "keep-doing-sth~06ec6c58",
    "text": "keep doing something.",
    "ps": "kˈip dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/keep-doing-sth.mp3"
+   "file": "audio/w/keep-doing-sth~06ec6c58.mp3"
   },
   {
    "kind": "w",
@@ -1108,10 +1108,10 @@
    "kind": "w",
    "w": "put ... at risk",
    "pos": "phr.",
-   "key": "put-at-risk",
+   "key": "put-at-risk~6d38db78",
    "text": "put something at risk.",
    "ps": "pˌʊt sˈʌmθˌɪŋ æt ɹˈɪsk .",
-   "file": "audio/w/put-at-risk.mp3"
+   "file": "audio/w/put-at-risk~6d38db78.mp3"
   },
   {
    "kind": "w",
@@ -1243,19 +1243,19 @@
    "kind": "w",
    "w": "put ... at risk",
    "pos": "",
-   "key": "put-at-risk",
+   "key": "put-at-risk~6d38db78",
    "text": "put something at risk.",
    "ps": "pˌʊt sˈʌmθˌɪŋ æt ɹˈɪsk .",
-   "file": "audio/w/put-at-risk.mp3"
+   "file": "audio/w/put-at-risk~6d38db78.mp3"
   },
   {
    "kind": "w",
    "w": "one of the most + adj. + n.",
    "pos": "phr.",
-   "key": "one-of-the-most-adj-n",
-   "text": "one of the most, adjective.",
-   "ps": "wˈʌn ʌv ðə mˈOst , ˈæʤəktɪv .",
-   "file": "audio/w/one-of-the-most-adj-n.mp3"
+   "key": "one-of-the-most-adj-n~adc27fc7",
+   "text": "one of the most, adjective, noun.",
+   "ps": "wˈʌn ʌv ðə mˈOst , ˈæʤəktɪv , nˈWn .",
+   "file": "audio/w/one-of-the-most-adj-n~adc27fc7.mp3"
   },
   {
    "kind": "w",
@@ -1333,10 +1333,10 @@
    "kind": "w",
    "w": "as ... as",
    "pos": "phr.",
-   "key": "as-as",
+   "key": "as-as~5c82a471",
    "text": "as something as something.",
    "ps": "æz sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
-   "file": "audio/w/as-as.mp3"
+   "file": "audio/w/as-as~5c82a471.mp3"
   },
   {
    "kind": "w",
@@ -1369,10 +1369,10 @@
    "kind": "w",
    "w": "catch one's eye",
    "pos": "phr.",
-   "key": "catch-one-s-eye",
+   "key": "catch-one-s-eye~93faafc7",
    "text": "catch one's eye.",
-   "ps": "kˈɛʧ wˈʌnz ˈI .",
-   "file": "audio/w/catch-one-s-eye.mp3"
+   "ps": "kˈæʧ wˈʌnz ˈI .",
+   "file": "audio/w/catch-one-s-eye~93faafc7.mp3"
   },
   {
    "kind": "w",
@@ -1450,10 +1450,10 @@
    "kind": "w",
    "w": "leave ... behind",
    "pos": "phr.",
-   "key": "leave-behind",
+   "key": "leave-behind~7e5f132e",
    "text": "leave something behind.",
    "ps": "lˈiv sˈʌmθˌɪŋ bəhˈInd .",
-   "file": "audio/w/leave-behind.mp3"
+   "file": "audio/w/leave-behind~7e5f132e.mp3"
   },
   {
    "kind": "w",
@@ -1585,10 +1585,10 @@
    "kind": "w",
    "w": "make sth. + adj.",
    "pos": "phr.",
-   "key": "make-sth-adj",
+   "key": "make-sth-adj~08bee5a6",
    "text": "make something.",
    "ps": "mˌAk sˈʌmθˌɪŋ .",
-   "file": "audio/w/make-sth-adj.mp3"
+   "file": "audio/w/make-sth-adj~08bee5a6.mp3"
   },
   {
    "kind": "w",
@@ -1621,10 +1621,10 @@
    "kind": "w",
    "w": "what's worse",
    "pos": "phr.",
-   "key": "what-s-worse",
+   "key": "what-s-worse~bd3c2709",
    "text": "what's worse.",
    "ps": "wˌʌts wˈɜɹs .",
-   "file": "audio/w/what-s-worse.mp3"
+   "file": "audio/w/what-s-worse~bd3c2709.mp3"
   },
   {
    "kind": "w",
@@ -1675,19 +1675,19 @@
    "kind": "w",
    "w": "protect ... from ...",
    "pos": "phr.",
-   "key": "protect-from",
+   "key": "protect-from~9b188d3c",
    "text": "protect something from something.",
    "ps": "pɹətˈɛkt sˈʌmθˌɪŋ fɹʌm sˈʌmθˌɪŋ .",
-   "file": "audio/w/protect-from.mp3"
+   "file": "audio/w/protect-from~9b188d3c.mp3"
   },
   {
    "kind": "w",
    "w": "suggest doing sth.",
    "pos": "phr.",
-   "key": "suggest-doing-sth",
+   "key": "suggest-doing-sth~a3685e6b",
    "text": "suggest doing something.",
    "ps": "səɡʤˈɛst dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/suggest-doing-sth.mp3"
+   "file": "audio/w/suggest-doing-sth~a3685e6b.mp3"
   },
   {
    "kind": "w",
@@ -1729,10 +1729,10 @@
    "kind": "w",
    "w": "avoid doing sth.",
    "pos": "phr.",
-   "key": "avoid-doing-sth",
+   "key": "avoid-doing-sth~29d4d7ee",
    "text": "avoid doing something.",
    "ps": "əvˈYd dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/avoid-doing-sth.mp3"
+   "file": "audio/w/avoid-doing-sth~29d4d7ee.mp3"
   },
   {
    "kind": "w",
@@ -1783,10 +1783,10 @@
    "kind": "w",
    "w": "keep ... alive",
    "pos": "phr.",
-   "key": "keep-alive",
+   "key": "keep-alive~ffa444f3",
    "text": "keep something alive.",
    "ps": "kˈip sˈʌmθˌɪŋ əlˈIv .",
-   "file": "audio/w/keep-alive.mp3"
+   "file": "audio/w/keep-alive~ffa444f3.mp3"
   },
   {
    "kind": "w",
@@ -1846,10 +1846,10 @@
    "kind": "w",
    "w": "leave ... behind",
    "pos": "",
-   "key": "leave-behind",
+   "key": "leave-behind~7e5f132e",
    "text": "leave something behind.",
    "ps": "lˈiv sˈʌmθˌɪŋ bəhˈInd .",
-   "file": "audio/w/leave-behind.mp3"
+   "file": "audio/w/leave-behind~7e5f132e.mp3"
   },
   {
    "kind": "w",
@@ -2242,19 +2242,19 @@
    "kind": "w",
    "w": "make it easier for sb. to do sth.",
    "pos": "phr.",
-   "key": "make-it-easier-for-sb-to-do-sth",
+   "key": "make-it-easier-for-sb-to-do-sth~03b91f9a",
    "text": "make it easier for somebody to do something.",
    "ps": "mˌAk ɪt ˈiziəɹ fɔɹ sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/make-it-easier-for-sb-to-do-sth.mp3"
+   "file": "audio/w/make-it-easier-for-sb-to-do-sth~03b91f9a.mp3"
   },
   {
    "kind": "w",
    "w": "turn ... into ...",
    "pos": "phr.",
-   "key": "turn-into",
+   "key": "turn-into~7329ecf0",
    "text": "turn something into something.",
    "ps": "tˈɜɹn sˈʌmθˌɪŋ ˈɪntu sˈʌmθˌɪŋ .",
-   "file": "audio/w/turn-into.mp3"
+   "file": "audio/w/turn-into~7329ecf0.mp3"
   },
   {
    "kind": "w",
@@ -2269,19 +2269,19 @@
    "kind": "w",
    "w": "be likely to do sth.",
    "pos": "phr.",
-   "key": "be-likely-to-do-sth",
+   "key": "be-likely-to-do-sth~42df36af",
    "text": "be likely to do something.",
    "ps": "bi lˈIkli tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/be-likely-to-do-sth.mp3"
+   "file": "audio/w/be-likely-to-do-sth~42df36af.mp3"
   },
   {
    "kind": "w",
    "w": "see ... as ...",
    "pos": "phr.",
-   "key": "see-as",
+   "key": "see-as~44b120d8",
    "text": "see something as something.",
    "ps": "sˈi sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
-   "file": "audio/w/see-as.mp3"
+   "file": "audio/w/see-as~44b120d8.mp3"
   },
   {
    "kind": "w",
@@ -2440,10 +2440,10 @@
    "kind": "w",
    "w": "find it + adj. + to do sth.",
    "pos": "phr.",
-   "key": "find-it-adj-to-do-sth",
+   "key": "find-it-adj-to-do-sth~78dceb1d",
    "text": "find it, adjective, to do something.",
    "ps": "fˈInd ɪt , ˈæʤəktɪv , tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/find-it-adj-to-do-sth.mp3"
+   "file": "audio/w/find-it-adj-to-do-sth~78dceb1d.mp3"
   },
   {
    "kind": "w",
@@ -2458,10 +2458,10 @@
    "kind": "w",
    "w": "try doing sth.",
    "pos": "phr.",
-   "key": "try-doing-sth",
+   "key": "try-doing-sth~42ad56be",
    "text": "try doing something.",
    "ps": "tɹˈI dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/try-doing-sth.mp3"
+   "file": "audio/w/try-doing-sth~42ad56be.mp3"
   },
   {
    "kind": "w",
@@ -2494,10 +2494,10 @@
    "kind": "w",
    "w": "low-cost",
    "pos": "adj.",
-   "key": "low-cost",
+   "key": "low-cost~72ee5379",
    "text": "low-cost.",
    "ps": "lˌOkˈɔst .",
-   "file": "audio/w/low-cost.mp3"
+   "file": "audio/w/low-cost~72ee5379.mp3"
   },
   {
    "kind": "w",
@@ -2539,10 +2539,10 @@
    "kind": "w",
    "w": "be asked to do sth.",
    "pos": "phr.",
-   "key": "be-asked-to-do-sth",
+   "key": "be-asked-to-do-sth~a5bb3f43",
    "text": "be asked to do something.",
    "ps": "bi ˈæskt tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/be-asked-to-do-sth.mp3"
+   "file": "audio/w/be-asked-to-do-sth~a5bb3f43.mp3"
   },
   {
    "kind": "w",
@@ -2557,10 +2557,10 @@
    "kind": "w",
    "w": "be told not to do sth.",
    "pos": "phr.",
-   "key": "be-told-not-to-do-sth",
+   "key": "be-told-not-to-do-sth~3cb88417",
    "text": "be told not to do something.",
    "ps": "bi tˈOld nˌɑt tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/be-told-not-to-do-sth.mp3"
+   "file": "audio/w/be-told-not-to-do-sth~3cb88417.mp3"
   },
   {
    "kind": "w",
@@ -2782,10 +2782,10 @@
    "kind": "w",
    "w": "e-book",
    "pos": "n.",
-   "key": "e-book",
+   "key": "e-book~f3aca742",
    "text": "e-book.",
    "ps": "ˈibˌʊk .",
-   "file": "audio/w/e-book.mp3"
+   "file": "audio/w/e-book~f3aca742.mp3"
   },
   {
    "kind": "w",
@@ -2827,10 +2827,10 @@
    "kind": "w",
    "w": "be known to do sth.",
    "pos": "phr.",
-   "key": "be-known-to-do-sth",
+   "key": "be-known-to-do-sth~9fa9c8d2",
    "text": "be known to do something.",
    "ps": "bi nˈOn tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/be-known-to-do-sth.mp3"
+   "file": "audio/w/be-known-to-do-sth~9fa9c8d2.mp3"
   },
   {
    "kind": "w",
@@ -3034,10 +3034,10 @@
    "kind": "w",
    "w": "be going to do sth.",
    "pos": "phr.",
-   "key": "be-going-to-do-sth",
+   "key": "be-going-to-do-sth~e5f27429",
    "text": "be going to do something.",
    "ps": "bi ɡˈOɪŋ tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/be-going-to-do-sth.mp3"
+   "file": "audio/w/be-going-to-do-sth~e5f27429.mp3"
   },
   {
    "kind": "w",
@@ -3070,10 +3070,10 @@
    "kind": "w",
    "w": "How about doing sth.?",
    "pos": "phr.",
-   "key": "how-about-doing-sth",
+   "key": "how-about-doing-sth~deccc4b9",
    "text": "How about doing something?",
    "ps": "hˌW əbˈWt dˈuɪŋ sˈʌmθˌɪŋ ?",
-   "file": "audio/w/how-about-doing-sth.mp3"
+   "file": "audio/w/how-about-doing-sth~deccc4b9.mp3"
   },
   {
    "kind": "w",
@@ -3142,10 +3142,10 @@
    "kind": "w",
    "w": "I'd love to.",
    "pos": "phr.",
-   "key": "i-d-love-to",
+   "key": "i-d-love-to~0637d940",
    "text": "I'd love to.",
    "ps": "ˌId lˈʌv tu .",
-   "file": "audio/w/i-d-love-to.mp3"
+   "file": "audio/w/i-d-love-to~0637d940.mp3"
   },
   {
    "kind": "w",
@@ -3169,10 +3169,10 @@
    "kind": "w",
    "w": "Shall we ...?",
    "pos": "phr.",
-   "key": "shall-we",
+   "key": "shall-we~d10d531a",
    "text": "Shall we?",
    "ps": "ʃˌæl wi ?",
-   "file": "audio/w/shall-we.mp3"
+   "file": "audio/w/shall-we~d10d531a.mp3"
   },
   {
    "kind": "w",
@@ -3196,10 +3196,10 @@
    "kind": "w",
    "w": "See you then.",
    "pos": "phr.",
-   "key": "see-you-then",
+   "key": "see-you-then~2797237c",
    "text": "See you then.",
    "ps": "sˈi ju ðˈɛn .",
-   "file": "audio/w/see-you-then.mp3"
+   "file": "audio/w/see-you-then~2797237c.mp3"
   },
   {
    "kind": "w",
@@ -3223,19 +3223,19 @@
    "kind": "w",
    "w": "How about doing ...?",
    "pos": "",
-   "key": "how-about-doing",
-   "text": "How about doing?",
-   "ps": "hˌW əbˈWt dˈuɪŋ ?",
-   "file": "audio/w/how-about-doing.mp3"
+   "key": "how-about-doing~1860ce3e",
+   "text": "How about doing something?",
+   "ps": "hˌW əbˈWt dˈuɪŋ sˈʌmθˌɪŋ ?",
+   "file": "audio/w/how-about-doing~1860ce3e.mp3"
   },
   {
    "kind": "w",
    "w": "Sounds great.",
    "pos": "",
-   "key": "sounds-great",
+   "key": "sounds-great~780bbec6",
    "text": "Sounds great.",
    "ps": "sˈWndz ɡɹˈAt .",
-   "file": "audio/w/sounds-great.mp3"
+   "file": "audio/w/sounds-great~780bbec6.mp3"
   },
   {
    "kind": "w",
@@ -3304,10 +3304,10 @@
    "kind": "w",
    "w": "I'd love to.",
    "pos": "",
-   "key": "i-d-love-to",
+   "key": "i-d-love-to~0637d940",
    "text": "I'd love to.",
    "ps": "ˌId lˈʌv tu .",
-   "file": "audio/w/i-d-love-to.mp3"
+   "file": "audio/w/i-d-love-to~0637d940.mp3"
   },
   {
    "kind": "w",
@@ -3322,19 +3322,19 @@
    "kind": "w",
    "w": "Shall we ...?",
    "pos": "",
-   "key": "shall-we",
+   "key": "shall-we~d10d531a",
    "text": "Shall we?",
    "ps": "ʃˌæl wi ?",
-   "file": "audio/w/shall-we.mp3"
+   "file": "audio/w/shall-we~d10d531a.mp3"
   },
   {
    "kind": "w",
    "w": "No problem.",
    "pos": "",
-   "key": "no-problem",
+   "key": "no-problem~3d04d4e1",
    "text": "No problem.",
    "ps": "nˈO pɹˈɑbləm .",
-   "file": "audio/w/no-problem.mp3"
+   "file": "audio/w/no-problem~3d04d4e1.mp3"
   },
   {
    "kind": "w",
@@ -3367,10 +3367,10 @@
    "kind": "w",
    "w": "spend time doing sth.",
    "pos": "phr.",
-   "key": "spend-time-doing-sth",
+   "key": "spend-time-doing-sth~06067970",
    "text": "spend time doing something.",
    "ps": "spˈɛnd tˈIm dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/spend-time-doing-sth.mp3"
+   "file": "audio/w/spend-time-doing-sth~06067970.mp3"
   },
   {
    "kind": "w",
@@ -3421,10 +3421,10 @@
    "kind": "w",
    "w": "get busy doing sth.",
    "pos": "phr.",
-   "key": "get-busy-doing-sth",
+   "key": "get-busy-doing-sth~7aa21700",
    "text": "get busy doing something.",
    "ps": "ɡɛt bˈɪzi dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/get-busy-doing-sth.mp3"
+   "file": "audio/w/get-busy-doing-sth~7aa21700.mp3"
   },
   {
    "kind": "w",
@@ -3583,10 +3583,10 @@
    "kind": "w",
    "w": "ask sb. for help",
    "pos": "phr.",
-   "key": "ask-sb-for-help",
+   "key": "ask-sb-for-help~1b70a91f",
    "text": "ask somebody for help.",
    "ps": "ˈæsk sˈʌmbədi fɔɹ hˈɛlp .",
-   "file": "audio/w/ask-sb-for-help.mp3"
+   "file": "audio/w/ask-sb-for-help~1b70a91f.mp3"
   },
   {
    "kind": "w",
@@ -3655,10 +3655,10 @@
    "kind": "w",
    "w": "decide to do sth.",
    "pos": "phr.",
-   "key": "decide-to-do-sth",
+   "key": "decide-to-do-sth~df268988",
    "text": "decide to do something.",
    "ps": "dəsˈId tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/decide-to-do-sth.mp3"
+   "file": "audio/w/decide-to-do-sth~df268988.mp3"
   },
   {
    "kind": "w",
@@ -3700,10 +3700,10 @@
    "kind": "w",
    "w": "to one's surprise",
    "pos": "phr.",
-   "key": "to-one-s-surprise",
+   "key": "to-one-s-surprise~d304b281",
    "text": "to one's surprise.",
    "ps": "tə wˈʌnz səɹpɹˈIz .",
-   "file": "audio/w/to-one-s-surprise.mp3"
+   "file": "audio/w/to-one-s-surprise~d304b281.mp3"
   },
   {
    "kind": "w",
@@ -3718,10 +3718,10 @@
    "kind": "w",
    "w": "begin to do sth.",
    "pos": "phr.",
-   "key": "begin-to-do-sth",
+   "key": "begin-to-do-sth~3158bf5d",
    "text": "begin to do something.",
    "ps": "bəɡˈɪn tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/begin-to-do-sth.mp3"
+   "file": "audio/w/begin-to-do-sth~3158bf5d.mp3"
   },
   {
    "kind": "w",
@@ -3754,10 +3754,10 @@
    "kind": "w",
    "w": "so ... that ...",
    "pos": "phr.",
-   "key": "so-that",
-   "text": "so something that.",
-   "ps": "sˌO sˈʌmθˌɪŋ ðæt .",
-   "file": "audio/w/so-that.mp3"
+   "key": "so-that~502b9efc",
+   "text": "so something that something.",
+   "ps": "sˌO sˈʌmθˌɪŋ ðæt sˈʌmθˌɪŋ .",
+   "file": "audio/w/so-that~502b9efc.mp3"
   },
   {
    "kind": "w",
@@ -3772,10 +3772,10 @@
    "kind": "w",
    "w": "invite sb. to do sth.",
    "pos": "phr.",
-   "key": "invite-sb-to-do-sth",
+   "key": "invite-sb-to-do-sth~0677266c",
    "text": "invite somebody to do something.",
    "ps": "ɪnvˈIt sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/invite-sb-to-do-sth.mp3"
+   "file": "audio/w/invite-sb-to-do-sth~0677266c.mp3"
   },
   {
    "kind": "w",
@@ -3988,10 +3988,10 @@
    "kind": "w",
    "w": "Venezuelan",
    "pos": "adj.",
-   "key": "venezuelan",
+   "key": "venezuelan~64d460f6",
    "text": "Venezuelan.",
    "ps": "vˌɛnəzəwˈAlən .",
-   "file": "audio/w/venezuelan.mp3"
+   "file": "audio/w/venezuelan~64d460f6.mp3"
   },
   {
    "kind": "w",
@@ -4060,10 +4060,10 @@
    "kind": "w",
    "w": "not ... a word",
    "pos": "phr.",
-   "key": "not-a-word",
+   "key": "not-a-word~d8037345",
    "text": "not something a word.",
    "ps": "nˌɑt sˈʌmθˌɪŋ ɐ wˈɜɹd .",
-   "file": "audio/w/not-a-word.mp3"
+   "file": "audio/w/not-a-word~d8037345.mp3"
   },
   {
    "kind": "w",
@@ -4150,10 +4150,10 @@
    "kind": "w",
    "w": "determine to do sth.",
    "pos": "phr.",
-   "key": "determine-to-do-sth",
+   "key": "determine-to-do-sth~5b42ee55",
    "text": "determine to do something.",
    "ps": "dətˈɜɹmən tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/determine-to-do-sth.mp3"
+   "file": "audio/w/determine-to-do-sth~5b42ee55.mp3"
   },
   {
    "kind": "w",
@@ -4231,19 +4231,19 @@
    "kind": "w",
    "w": "introduce sth. to sb.",
    "pos": "phr.",
-   "key": "introduce-sth-to-sb",
+   "key": "introduce-sth-to-sb~a5f2679d",
    "text": "introduce something to somebody.",
    "ps": "ˌɪntɹədˈus sˈʌmθˌɪŋ tə sˈʌmbədi .",
-   "file": "audio/w/introduce-sth-to-sb.mp3"
+   "file": "audio/w/introduce-sth-to-sb~a5f2679d.mp3"
   },
   {
    "kind": "w",
    "w": "Spanish",
    "pos": "adj.",
-   "key": "spanish",
+   "key": "spanish~b819825b",
    "text": "Spanish.",
    "ps": "spˈænɪʃ .",
-   "file": "audio/w/spanish.mp3"
+   "file": "audio/w/spanish~b819825b.mp3"
   },
   {
    "kind": "w",
@@ -4312,10 +4312,10 @@
    "kind": "w",
    "w": "bring ... together",
    "pos": "phr.",
-   "key": "bring-together",
+   "key": "bring-together~7cd32c7d",
    "text": "bring something together.",
    "ps": "bɹˈɪŋ sˈʌmθˌɪŋ təɡˈɛðəɹ .",
-   "file": "audio/w/bring-together.mp3"
+   "file": "audio/w/bring-together~7cd32c7d.mp3"
   },
   {
    "kind": "w",
@@ -4366,10 +4366,10 @@
    "kind": "w",
    "w": "invite sb. to do sth.",
    "pos": "",
-   "key": "invite-sb-to-do-sth",
+   "key": "invite-sb-to-do-sth~0677266c",
    "text": "invite somebody to do something.",
    "ps": "ɪnvˈIt sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/invite-sb-to-do-sth.mp3"
+   "file": "audio/w/invite-sb-to-do-sth~0677266c.mp3"
   },
   {
    "kind": "w",
@@ -4465,19 +4465,19 @@
    "kind": "w",
    "w": "What's wrong with ...? ……",
    "pos": "",
-   "key": "what-s-wrong-with",
+   "key": "what-s-wrong-with~b6c947fd",
    "text": "What's wrong with something?",
    "ps": "wˌʌts ɹˈɔŋ wɪð sˈʌmθˌɪŋ ?",
-   "file": "audio/w/what-s-wrong-with.mp3"
+   "file": "audio/w/what-s-wrong-with~b6c947fd.mp3"
   },
   {
    "kind": "w",
    "w": "What's the matter with ...? ……",
    "pos": "",
-   "key": "what-s-the-matter-with",
+   "key": "what-s-the-matter-with~ab0ddafc",
    "text": "What's the matter with something?",
    "ps": "wˌʌts ðə mˈæTəɹ wɪð sˈʌmθˌɪŋ ?",
-   "file": "audio/w/what-s-the-matter-with.mp3"
+   "file": "audio/w/what-s-the-matter-with~ab0ddafc.mp3"
   },
   {
    "kind": "w",
@@ -4555,10 +4555,10 @@
    "kind": "w",
    "w": "How long ...?",
    "pos": "",
-   "key": "how-long",
+   "key": "how-long~09c0ea50",
    "text": "How long?",
    "ps": "hˌW lˈɔŋ ?",
-   "file": "audio/w/how-long.mp3"
+   "file": "audio/w/how-long~09c0ea50.mp3"
   },
   {
    "kind": "w",
@@ -4609,10 +4609,10 @@
    "kind": "w",
    "w": "help sb. do sth.",
    "pos": "phr.",
-   "key": "help-sb-do-sth",
+   "key": "help-sb-do-sth~96e55871",
    "text": "help somebody do something.",
    "ps": "hˈɛlp sˈʌmbədi dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/help-sb-do-sth.mp3"
+   "file": "audio/w/help-sb-do-sth~96e55871.mp3"
   },
   {
    "kind": "w",
@@ -4627,10 +4627,10 @@
    "kind": "w",
    "w": "keep sb. + adj.",
    "pos": "phr.",
-   "key": "keep-sb-adj",
+   "key": "keep-sb-adj~410e293d",
    "text": "keep somebody.",
    "ps": "kˈip sˈʌmbədi .",
-   "file": "audio/w/keep-sb-adj.mp3"
+   "file": "audio/w/keep-sb-adj~410e293d.mp3"
   },
   {
    "kind": "w",
@@ -4726,10 +4726,10 @@
    "kind": "w",
    "w": "calm sb. down",
    "pos": "phr.",
-   "key": "calm-sb-down",
+   "key": "calm-sb-down~dde1d3b5",
    "text": "calm somebody down.",
    "ps": "kˈɑm sˈʌmbədi dˌWn .",
-   "file": "audio/w/calm-sb-down.mp3"
+   "file": "audio/w/calm-sb-down~dde1d3b5.mp3"
   },
   {
    "kind": "w",
@@ -4834,10 +4834,10 @@
    "kind": "w",
    "w": "so … that …",
    "pos": "",
-   "key": "so-that",
-   "text": "so something that.",
-   "ps": "sˌO sˈʌmθˌɪŋ ðæt .",
-   "file": "audio/w/so-that.mp3"
+   "key": "so-that~4060bb94",
+   "text": "so something that something.",
+   "ps": "sˌO sˈʌmθˌɪŋ ðæt sˈʌmθˌɪŋ .",
+   "file": "audio/w/so-that~4060bb94.mp3"
   },
   {
    "kind": "w",
@@ -4879,10 +4879,10 @@
    "kind": "w",
    "w": "calm sb. down",
    "pos": "",
-   "key": "calm-sb-down",
+   "key": "calm-sb-down~dde1d3b5",
    "text": "calm somebody down.",
    "ps": "kˈɑm sˈʌmbədi dˌWn .",
-   "file": "audio/w/calm-sb-down.mp3"
+   "file": "audio/w/calm-sb-down~dde1d3b5.mp3"
   },
   {
    "kind": "w",
@@ -4924,10 +4924,10 @@
    "kind": "w",
    "w": "forget one's worries",
    "pos": "phr.",
-   "key": "forget-one-s-worries",
+   "key": "forget-one-s-worries~2ef74dc3",
    "text": "forget one's worries.",
    "ps": "fəɹɡˈɛt wˈʌnz wˈɜɹiz .",
-   "file": "audio/w/forget-one-s-worries.mp3"
+   "file": "audio/w/forget-one-s-worries~2ef74dc3.mp3"
   },
   {
    "kind": "w",
@@ -4963,7 +4963,7 @@
    "key": "4e90c0b2",
    "text": "FOLLOW YOUR HEART!",
    "file": "audio/s/jn-8-eng-b-tianqiao-fin-2026/4e90c0b2.mp3",
-   "ps": "fˈɑlO jˈʊɹ hˈɑɹt !"
+   "ps": "fˈɑlO jʊɹ hˈɑɹt !"
   },
   {
    "kind": "s",
@@ -5359,7 +5359,7 @@
    "key": "063714ec",
    "text": "The Eye looks like a big round pizza with different coloured parts, which catches the eyes of lots of explorers and tourists every year.",
    "file": "audio/s/jn-8-eng-b-tianqiao-fin-2026/063714ec.mp3",
-   "ps": "ði ˈI lˈʊks lˈIk ɐ bˈɪɡ ɹˈWnd pˈitsə wɪð dˈɪfəɹənt kˈʌləɹd pˈɑɹts , wˌɪʧ kˈɛʧᵻz ði ˈIz ʌv lˈɑts ʌv ɪksplˈɔɹəɹz ænd tˈʊɹɪsts ˈɛvəɹi jˈɪɹ ."
+   "ps": "ði ˈI lˈʊks lˈIk ɐ bˈɪɡ ɹˈWnd pˈitsə wɪð dˈɪfəɹənt kˈʌləɹd pˈɑɹts , wˌɪʧ kˈæʧᵻz ði ˈIz ʌv lˈɑts ʌv ɪksplˈɔɹəɹz ænd tˈʊɹɪsts ˈɛvəɹi jˈɪɹ ."
   },
   {
    "kind": "s",
@@ -5692,7 +5692,7 @@
    "key": "19dd3018",
    "text": "Research has found that people who read before bed usually sleep better and longer than those who don't.",
    "file": "audio/s/jn-8-eng-b-tianqiao-fin-2026/19dd3018.mp3",
-   "ps": "ɹˈisˌɜɹʧ hæz fˈWnd ðæt pˈipᵊl hˌu ɹˈɛd bəfˈɔɹ bˈɛd jˈuʒəwəli slˈip bˈɛTəɹ ænd lˈɔŋɡəɹ ðən ðOz hˌu dˈOnt ."
+   "ps": "ɹˈisˌɜɹʧ hæz fˈWnd ðæt pˈipᵊl hˌu ɹˈid bəfˈɔɹ bˈɛd jˈuʒəwəli slˈip bˈɛTəɹ ænd lˈɔŋɡəɹ ðən ðOz hˌu dˈOnt ."
   },
   {
    "kind": "s",
@@ -5764,7 +5764,7 @@
    "key": "f5a07b52",
    "text": "When you read in bed, your heart slows down a little, while your muscles relax.",
    "file": "audio/s/jn-8-eng-b-tianqiao-fin-2026/f5a07b52.mp3",
-   "ps": "wˌɛn ju ɹˈɛd ɪn bˈɛd , jʊɹ hˈɑɹt slˈOz dˌWn ɐ lˈɪTᵊl , wˌIl jʊɹ mˈʌsᵊlz ɹəlˈæks ."
+   "ps": "wˌɛn ju ɹˈid ɪn bˈɛd , jʊɹ hˈɑɹt slˈOz dˌWn ɐ lˈɪTᵊl , wˌIl jʊɹ mˈʌsᵊlz ɹəlˈæks ."
   },
   {
    "kind": "s",

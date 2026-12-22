@@ -28,12 +28,12 @@
  },
  {
   "kind": "w",
-  "key": "learn-from",
+  "key": "learn-from~fe58d697",
   "text": "learn something from something.",
   "asr": "Next word, learn something from something.",
   "wer": 0.0,
   "dur": 1.46,
-  "bytes": 7512
+  "bytes": 7680
  },
  {
   "kind": "w",
@@ -55,7 +55,7 @@
  },
  {
   "kind": "w",
-  "key": "friday",
+  "key": "friday~bc09cf52",
   "text": "Friday.",
   "asr": "Next word, Friday.",
   "wer": 0.0,
@@ -73,12 +73,21 @@
  },
  {
   "kind": "w",
-  "key": "italy",
+  "key": "both-and~45bbee53",
+  "text": "both something and something.",
+  "asr": "Next word, both something and something.",
+  "wer": 0.0,
+  "dur": 1.34,
+  "bytes": 6720
+ },
+ {
+  "kind": "w",
+  "key": "italy~3415f00c",
   "text": "Italy.",
   "asr": "Next word, Italy.",
   "wer": 0.0,
   "dur": 0.62,
-  "bytes": 3024
+  "bytes": 3000
  },
  {
   "kind": "w",
@@ -97,6 +106,15 @@
   "wer": 0.0,
   "dur": 1.04,
   "bytes": 5616
+ },
+ {
+  "kind": "w",
+  "key": "try-one-s-best~2a35bf6a",
+  "text": "try one's best.",
+  "asr": "Next word, try one's best.",
+  "wer": 0.0,
+  "dur": 1.02,
+  "bytes": 5496
  },
  {
   "kind": "w",
@@ -136,12 +154,39 @@
  },
  {
   "kind": "w",
+  "key": "help-sb-to-do-sth~af9f9fc7",
+  "text": "help somebody to do something.",
+  "asr": "Next word, help somebody to do something.",
+  "wer": 0.0,
+  "dur": 1.54,
+  "bytes": 8304
+ },
+ {
+  "kind": "w",
+  "key": "learn-from",
+  "text": "learn from.",
+  "asr": "Next word, learn from.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3816
+ },
+ {
+  "kind": "w",
   "key": "with-warm-eyes",
   "text": "with warm eyes.",
   "asr": "Next word, with warm eyes.",
   "wer": 0.0,
   "dur": 1.02,
   "bytes": 5064
+ },
+ {
+  "kind": "w",
+  "key": "not-anymore~c2be15bf",
+  "text": "not something anymore.",
+  "asr": "Next word, not something anymore.",
+  "wer": 0.0,
+  "dur": 1.18,
+  "bytes": 5904
  },
  {
   "kind": "w",
@@ -154,12 +199,12 @@
  },
  {
   "kind": "w",
-  "key": "like-father-like-son",
+  "key": "like-father-like-son~efb154c7",
   "text": "Like father, like son.",
   "asr": "Next word, like father like son.",
   "wer": 0.0,
   "dur": 1.22,
-  "bytes": 6216
+  "bytes": 6240
  },
  {
   "kind": "w",
@@ -217,12 +262,30 @@
  },
  {
   "kind": "w",
-  "key": "may-i",
+  "key": "may-i~2a97b940",
   "text": "May I?",
   "asr": "Next word. May I?",
   "wer": 0.0,
   "dur": 0.68,
   "bytes": 3336
+ },
+ {
+  "kind": "w",
+  "key": "i-d-like-to-do-sth~56044569",
+  "text": "I'd like to do something.",
+  "asr": "Next word, I'd like to do something.",
+  "wer": 0.0,
+  "dur": 1.21,
+  "bytes": 6240
+ },
+ {
+  "kind": "w",
+  "key": "french~7cbd6ca5",
+  "text": "French.",
+  "asr": "Next word, French.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3600
  },
  {
   "kind": "w",
@@ -244,12 +307,30 @@
  },
  {
   "kind": "w",
+  "key": "ping-pong~fe41768e",
+  "text": "ping-pong.",
+  "asr": "Next word, ping pong.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
   "key": "really",
   "text": "really.",
   "asr": "Next word. Really.",
   "wer": 0.0,
   "dur": 0.63,
   "bytes": 2952
+ },
+ {
+  "kind": "w",
+  "key": "prepare-for",
+  "text": "prepare for.",
+  "asr": "Next word, prepare for.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4104
  },
  {
   "kind": "w",
@@ -280,21 +361,48 @@
  },
  {
   "kind": "w",
-  "key": "share-with",
+  "key": "share-with~0703dad0",
   "text": "share something with something.",
   "asr": "Next word, share something with something.",
   "wer": 0.0,
   "dur": 1.36,
-  "bytes": 7464
+  "bytes": 7608
  },
  {
   "kind": "w",
-  "key": "family-day",
+  "key": "not-only-but-also~8254eaea",
+  "text": "not only something but also something.",
+  "asr": "Next word. Not only something, but also something.",
+  "wer": 0.0,
+  "dur": 2.0,
+  "bytes": 10512
+ },
+ {
+  "kind": "w",
+  "key": "share-with~b9667618",
+  "text": "share something with something.",
+  "asr": "Next word, share something with something.",
+  "wer": 0.0,
+  "dur": 1.36,
+  "bytes": 7416
+ },
+ {
+  "kind": "w",
+  "key": "family-day~6b98ebb7",
   "text": "Family Day.",
   "asr": "Next word, family day.",
   "wer": 0.0,
-  "dur": 0.97,
-  "bytes": 4824
+  "dur": 0.95,
+  "bytes": 4752
+ },
+ {
+  "kind": "w",
+  "key": "canada~5cf10bfb",
+  "text": "Canada.",
+  "asr": "Next word, Canada.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3528
  },
  {
   "kind": "w",
@@ -325,6 +433,33 @@
  },
  {
   "kind": "w",
+  "key": "bring-closer~8d6ec9e5",
+  "text": "bring something closer.",
+  "asr": "Next word, bring something closer.",
+  "wer": 0.0,
+  "dur": 1.15,
+  "bytes": 6336
+ },
+ {
+  "kind": "w",
+  "key": "february~fca77633",
+  "text": "February.",
+  "asr": "Next word, February.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4608
+ },
+ {
+  "kind": "w",
+  "key": "what-s-like~500c7963",
+  "text": "What's something like?",
+  "asr": "Next word, what's something like?",
+  "wer": 0.0,
+  "dur": 1.05,
+  "bytes": 5280
+ },
+ {
+  "kind": "w",
   "key": "play-the-drums",
   "text": "play the drums.",
   "asr": "Next word, play the drums.",
@@ -334,12 +469,21 @@
  },
  {
   "kind": "w",
-  "key": "how-old",
-  "text": "How old something?",
-  "asr": "Next word. How old something.",
+  "key": "how-old~e2e59023",
+  "text": "How old?",
+  "asr": "Next word. How old?",
   "wer": 0.0,
-  "dur": 1.13,
-  "bytes": 5448
+  "dur": 0.76,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
+  "key": "brush-one-s-teeth~3abe44a7",
+  "text": "brush one's teeth.",
+  "asr": "Next word, brush one's teeth.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 5136
  },
  {
   "kind": "w",
@@ -349,6 +493,24 @@
   "wer": 0.0,
   "dur": 1.2,
   "bytes": 6048
+ },
+ {
+  "kind": "w",
+  "key": "i-d-like-to-do-sth~afb90ec5",
+  "text": "I'd like to do something.",
+  "asr": "Next word, I'd like to do something.",
+  "wer": 0.0,
+  "dur": 1.21,
+  "bytes": 6264
+ },
+ {
+  "kind": "w",
+  "key": "like-best~6135f54e",
+  "text": "like something best.",
+  "asr": "Next word, like something best.",
+  "wer": 0.0,
+  "dur": 1.06,
+  "bytes": 5880
  },
  {
   "kind": "w",
@@ -406,12 +568,12 @@
  },
  {
   "kind": "w",
-  "key": "a-great-way-to-do-sth",
+  "key": "a-great-way-to-do-sth~1d6f70b9",
   "text": "a great way to do something.",
   "asr": "Next word, a great way to do something.",
   "wer": 0.0,
   "dur": 1.38,
-  "bytes": 7464
+  "bytes": 7416
  },
  {
   "kind": "s",
@@ -569,11 +731,11 @@
  {
   "kind": "s",
   "key": "fba80849",
-  "text": "Sarah.I like to have friends who are similar to me.",
+  "text": "Sarah. I like to have friends who are similar to me.",
   "asr": "Sarah, I like to have friends who are similar to me.",
   "wer": 0.0,
-  "dur": 2.72,
-  "bytes": 12816
+  "dur": 2.64,
+  "bytes": 12504
  },
  {
   "kind": "s",
@@ -605,11 +767,11 @@
  {
   "kind": "s",
   "key": "b472e9a3",
-  "text": "Sophia.I like to have friends who are different from me.",
-  "asr": "Sophia, I like to have friends who are different from me.",
+  "text": "Sophia. I like to have friends who are different from me.",
+  "asr": "Sophia I like to have friends who are different from me",
   "wer": 0.0,
   "dur": 2.92,
-  "bytes": 13584
+  "bytes": 13296
  },
  {
   "kind": "s",
@@ -650,11 +812,11 @@
  {
   "kind": "s",
   "key": "98bfcf48",
-  "text": "Kevin.I like to have friends who are smarter than me.",
+  "text": "Kevin. I like to have friends who are smarter than me.",
   "asr": "Kevin, I like to have friends who are smarter than me.",
   "wer": 0.0,
   "dur": 2.82,
-  "bytes": 13632
+  "bytes": 13296
  },
  {
   "kind": "s",
@@ -677,11 +839,11 @@
  {
   "kind": "s",
   "key": "2744253d",
-  "text": "Alan.I don't care if friends are different or the same.",
+  "text": "Alan. I don't care if friends are different or the same.",
   "asr": "Alan, I don't care if friends are different or the same.",
   "wer": 0.0,
-  "dur": 2.73,
-  "bytes": 12816
+  "dur": 2.79,
+  "bytes": 13272
  },
  {
   "kind": "s",
@@ -1887,7 +2049,7 @@
   "asr": "I often read story books there after class.",
   "wer": 0.286,
   "dur": 2.53,
-  "bytes": 12984
+  "bytes": 12552
  },
  {
   "kind": "s",

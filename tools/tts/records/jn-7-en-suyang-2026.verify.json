@@ -1,12 +1,12 @@
 [
  {
   "kind": "w",
-  "key": "international-day-of-families",
+  "key": "international-day-of-families~6852acee",
   "text": "International Day of Families.",
-  "asr": "Next word, International Day of Families.",
+  "asr": "Next word. International Day of Families",
   "wer": 0.0,
   "dur": 1.72,
-  "bytes": 8928
+  "bytes": 9000
  },
  {
   "kind": "w",
@@ -46,12 +46,12 @@
  },
  {
   "kind": "w",
-  "key": "wednesday",
+  "key": "wednesday~e8239b77",
   "text": "Wednesday.",
-  "asr": "Next word. Wednesday.",
+  "asr": "Next word, Wednesday.",
   "wer": 0.0,
-  "dur": 0.8,
-  "bytes": 3984
+  "dur": 0.79,
+  "bytes": 3936
  },
  {
   "kind": "w",
@@ -73,6 +73,51 @@
  },
  {
   "kind": "w",
+  "key": "put-into",
+  "text": "put into.",
+  "asr": "Next word, put into.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3864
+ },
+ {
+  "kind": "w",
+  "key": "more-than~c9af9b37",
+  "text": "more something than something.",
+  "asr": "Next word, more something than something.",
+  "wer": 0.0,
+  "dur": 1.34,
+  "bytes": 6864
+ },
+ {
+  "kind": "w",
+  "key": "that-s-why~cfef4864",
+  "text": "that's why.",
+  "asr": "Next word. That's why.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 3792
+ },
+ {
+  "kind": "w",
+  "key": "one-day",
+  "text": "one day.",
+  "asr": "Next word, one day.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
+  "key": "not-at-all~0744bce6",
+  "text": "not something at all.",
+  "asr": "Next word. Not something at all.",
+  "wer": 0.0,
+  "dur": 1.07,
+  "bytes": 5784
+ },
+ {
+  "kind": "w",
   "key": "wait-until",
   "text": "wait until.",
   "asr": "Next word. Wait until.",
@@ -91,12 +136,21 @@
  },
  {
   "kind": "w",
-  "key": "south-china-tiger",
+  "key": "south-china-tiger~58d0474e",
   "text": "South China Tiger.",
   "asr": "Next word, South China tiger.",
   "wer": 0.0,
-  "dur": 1.23,
-  "bytes": 6216
+  "dur": 1.22,
+  "bytes": 6456
+ },
+ {
+  "kind": "w",
+  "key": "one-of-the-most~c8451b20",
+  "text": "one of the most.",
+  "asr": "Next word. One of the most.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 5064
  },
  {
   "kind": "w",
@@ -136,6 +190,24 @@
  },
  {
   "kind": "w",
+  "key": "hope-to-do-sth~9032cc92",
+  "text": "hope to do something.",
+  "asr": "Next word, hope to do something.",
+  "wer": 0.0,
+  "dur": 1.22,
+  "bytes": 6168
+ },
+ {
+  "kind": "w",
+  "key": "teach-sb-how-to-do-sth~320873e8",
+  "text": "teach somebody how to do something.",
+  "asr": "Next word, teach somebody how to do something.",
+  "wer": 0.0,
+  "dur": 1.6,
+  "bytes": 8448
+ },
+ {
+  "kind": "w",
   "key": "big-cat",
   "text": "big cat.",
   "asr": "Next word, big cat.",
@@ -145,12 +217,57 @@
  },
  {
   "kind": "w",
-  "key": "january",
+  "key": "the-number-of~d9b91a86",
+  "text": "the number of.",
+  "asr": "Next word, the number of.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4416
+ },
+ {
+  "kind": "w",
+  "key": "spring-festival~62b0ab2c",
+  "text": "Spring Festival.",
+  "asr": "Next word, Spring Festival.",
+  "wer": 0.0,
+  "dur": 1.1,
+  "bytes": 6072
+ },
+ {
+  "kind": "w",
+  "key": "january~9d2cfb7d",
   "text": "January.",
   "asr": "Next word, January.",
   "wer": 0.0,
   "dur": 0.79,
-  "bytes": 4200
+  "bytes": 4272
+ },
+ {
+  "kind": "w",
+  "key": "february~fca77633",
+  "text": "February.",
+  "asr": "Next word, February.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4608
+ },
+ {
+  "kind": "w",
+  "key": "be-busy-doing-sth~5ddaac7b",
+  "text": "be busy doing something.",
+  "asr": "Next word, be busy doing something.",
+  "wer": 0.0,
+  "dur": 1.36,
+  "bytes": 7080
+ },
+ {
+  "kind": "w",
+  "key": "prepare-for",
+  "text": "prepare for.",
+  "asr": "Next word, prepare for.",
+  "wer": 0.0,
+  "dur": 0.83,
+  "bytes": 4104
  },
  {
   "kind": "w",
@@ -163,12 +280,30 @@
  },
  {
   "kind": "w",
+  "key": "new-year-s-eve~11cc204a",
+  "text": "New Year's Eve.",
+  "asr": "Next word, New Year's Eve.",
+  "wer": 0.0,
+  "dur": 1.05,
+  "bytes": 5568
+ },
+ {
+  "kind": "w",
   "key": "gold-ingot",
   "text": "gold ingot.",
   "asr": "Next word, gold ingot.",
   "wer": 0.0,
   "dur": 0.91,
   "bytes": 4704
+ },
+ {
+  "kind": "w",
+  "key": "spring-festival-gala~0d3f21d7",
+  "text": "Spring Festival Gala.",
+  "asr": "Next word, Spring Festival Gala.",
+  "wer": 0.0,
+  "dur": 1.47,
+  "bytes": 8040
  },
  {
   "kind": "w",
@@ -217,12 +352,57 @@
  },
  {
   "kind": "w",
-  "key": "tell-sb-about-sth",
+  "key": "help-sb-do-sth~96e55871",
+  "text": "help somebody do something.",
+  "asr": "Next word, help somebody do something.",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 7440
+ },
+ {
+  "kind": "w",
+  "key": "make-sb-adj~8671bc18",
+  "text": "make somebody.",
+  "asr": "Next word, make somebody.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4464
+ },
+ {
+  "kind": "w",
+  "key": "internet~af34335c",
+  "text": "Internet.",
+  "asr": "Next word. Internet.",
+  "wer": 0.0,
+  "dur": 0.71,
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
+  "key": "ask-sb-to-do-sth~e2017b6e",
+  "text": "ask somebody to do something.",
+  "asr": "Next word, ask somebody to do something.",
+  "wer": 0.0,
+  "dur": 1.51,
+  "bytes": 8448
+ },
+ {
+  "kind": "w",
+  "key": "tell-sb-about-sth~72b34337",
   "text": "tell somebody about something.",
   "asr": "Next word, tell somebody about something.",
   "wer": 0.0,
-  "dur": 1.44,
-  "bytes": 7488
+  "dur": 1.42,
+  "bytes": 7296
+ },
+ {
+  "kind": "w",
+  "key": "forget-to-do-sth~aeb589af",
+  "text": "forget to do something.",
+  "asr": "Next word. Forget to do something.",
+  "wer": 0.0,
+  "dur": 1.26,
+  "bytes": 6840
  },
  {
   "kind": "w",
@@ -244,6 +424,15 @@
  },
  {
   "kind": "w",
+  "key": "without-doing-sth~bfa14719",
+  "text": "without doing something.",
+  "asr": "Next word, without doing something.",
+  "wer": 0.0,
+  "dur": 1.25,
+  "bytes": 6576
+ },
+ {
+  "kind": "w",
   "key": "make-a-list",
   "text": "make a list.",
   "asr": "Next word, make a list.",
@@ -253,16 +442,16 @@
  },
  {
   "kind": "w",
-  "key": "spend-money-in-doing-sth",
+  "key": "spend-money-in-doing-sth~960e5749",
   "text": "spend money in doing something.",
   "asr": "Next word, spend money in doing something.",
   "wer": 0.0,
-  "dur": 1.59,
+  "dur": 1.58,
   "bytes": 8112
  },
  {
   "kind": "w",
-  "key": "can-i-help-you",
+  "key": "can-i-help-you~07f636af",
   "text": "Can I help you?",
   "asr": "Next word, can I help you?",
   "wer": 0.0,
@@ -271,21 +460,21 @@
  },
  {
   "kind": "w",
-  "key": "how-much-is-it",
+  "key": "how-much-is-it~3d06cfac",
   "text": "How much is it?",
   "asr": "Next word. How much is it?",
   "wer": 0.0,
   "dur": 0.98,
-  "bytes": 4992
+  "bytes": 5088
  },
  {
   "kind": "w",
-  "key": "i-ll-take-it",
+  "key": "i-ll-take-it~72aa19b1",
   "text": "I'll take it.",
   "asr": "Next word. I'll take it.",
   "wer": 0.0,
-  "dur": 0.74,
-  "bytes": 3840
+  "dur": 0.75,
+  "bytes": 3864
  },
  {
   "kind": "w",
@@ -316,30 +505,39 @@
  },
  {
   "kind": "w",
-  "key": "twenty-seven",
+  "key": "twenty-seven~37348a60",
   "text": "twenty-seven.",
   "asr": "Next word, 27.",
   "wer": 0.0,
   "dur": 0.84,
-  "bytes": 4488
+  "bytes": 4512
  },
  {
   "kind": "w",
-  "key": "here-is",
+  "key": "here-is~12a75b1f",
   "text": "Here is.",
   "asr": "Next word. Here is.",
   "wer": 0.0,
   "dur": 0.72,
-  "bytes": 3816
+  "bytes": 3648
  },
  {
   "kind": "w",
-  "key": "have-a-nice-day",
+  "key": "have-a-nice-day~3e4584ca",
   "text": "Have a nice day!",
   "asr": "Next word, have a nice day.",
   "wer": 0.0,
   "dur": 1.01,
-  "bytes": 5184
+  "bytes": 5352
+ },
+ {
+  "kind": "w",
+  "key": "how-much~1424b269",
+  "text": "How much?",
+  "asr": "Next word. How much?",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3552
  },
  {
   "kind": "w",
@@ -361,21 +559,21 @@
  },
  {
   "kind": "w",
-  "key": "share-with",
+  "key": "share-with~0703dad0",
   "text": "share something with something.",
   "asr": "Next word, share something with something.",
   "wer": 0.0,
   "dur": 1.36,
-  "bytes": 7464
+  "bytes": 7608
  },
  {
   "kind": "w",
-  "key": "start-to-do-sth",
+  "key": "start-to-do-sth~5890f44a",
   "text": "start to do something.",
   "asr": "Next word, start to do something.",
   "wer": 0.0,
   "dur": 1.18,
-  "bytes": 6672
+  "bytes": 6480
  },
  {
   "kind": "w",
@@ -388,12 +586,30 @@
  },
  {
   "kind": "w",
-  "key": "be-happy-for-sb",
+  "key": "find-sb-doing-sth~d2fd9b79",
+  "text": "find somebody doing something.",
+  "asr": "Next word, find somebody doing something.",
+  "wer": 0.0,
+  "dur": 1.58,
+  "bytes": 8184
+ },
+ {
+  "kind": "w",
+  "key": "would-you-like-to-do-sth~f8738e94",
+  "text": "Would you like to do something?",
+  "asr": "Next word, would you like to do something?",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 7344
+ },
+ {
+  "kind": "w",
+  "key": "be-happy-for-sb~03b87710",
   "text": "be happy for somebody.",
   "asr": "Next word, be happy for somebody.",
   "wer": 0.0,
   "dur": 1.16,
-  "bytes": 6216
+  "bytes": 6264
  },
  {
   "kind": "w",
@@ -403,6 +619,15 @@
   "wer": 0.0,
   "dur": 0.6,
   "bytes": 2832
+ },
+ {
+  "kind": "w",
+  "key": "share-with~b9667618",
+  "text": "share something with something.",
+  "asr": "Next word, share something with something.",
+  "wer": 0.0,
+  "dur": 1.36,
+  "bytes": 7416
  },
  {
   "kind": "w",
@@ -442,12 +667,12 @@
  },
  {
   "kind": "w",
-  "key": "one-s-own",
+  "key": "one-s-own~797c19e5",
   "text": "one's own.",
   "asr": "Next word, one zone.",
   "wer": 1.0,
   "dur": 0.77,
-  "bytes": 3672
+  "bytes": 3576
  },
  {
   "kind": "w",
@@ -469,6 +694,33 @@
  },
  {
   "kind": "w",
+  "key": "it-s-time-for-sb-to-do-sth~30375044",
+  "text": "It's time for somebody to do something.",
+  "asr": "Next word. It's time for somebody to do something.",
+  "wer": 0.0,
+  "dur": 1.87,
+  "bytes": 10200
+ },
+ {
+  "kind": "w",
+  "key": "learn-from",
+  "text": "learn from.",
+  "asr": "Next word, learn from.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3816
+ },
+ {
+  "kind": "w",
+  "key": "what-time~1eafe58d",
+  "text": "What time?",
+  "asr": "Next word. What time?",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
   "key": "panda",
   "text": "panda.",
   "asr": "Next word, panda.",
@@ -478,21 +730,30 @@
  },
  {
   "kind": "w",
-  "key": "be-from-come-from",
-  "text": "be from.",
-  "asr": "Next word, be from.",
+  "key": "be-from-come-from~53bdbba9",
+  "text": "be from or come from.",
+  "asr": "Next word, be from or come from.",
   "wer": 0.0,
-  "dur": 0.59,
-  "bytes": 2760
+  "dur": 1.14,
+  "bytes": 5496
  },
  {
   "kind": "w",
-  "key": "years-old",
+  "key": "i-d-like-to-do-sth~afb90ec5",
+  "text": "I'd like to do something.",
+  "asr": "Next word, I'd like to do something.",
+  "wer": 0.0,
+  "dur": 1.21,
+  "bytes": 6264
+ },
+ {
+  "kind": "w",
+  "key": "years-old~1ebba136",
   "text": "something years old.",
   "asr": "Next word, something years old.",
   "wer": 0.0,
   "dur": 1.2,
-  "bytes": 6264
+  "bytes": 6216
  },
  {
   "kind": "w",
@@ -523,12 +784,21 @@
  },
  {
   "kind": "w",
-  "key": "have-trouble-with-sth",
+  "key": "be-ready-to-do-sth~cde7da12",
+  "text": "be ready to do something.",
+  "asr": "Next word, be ready to do something.",
+  "wer": 0.0,
+  "dur": 1.27,
+  "bytes": 6960
+ },
+ {
+  "kind": "w",
+  "key": "have-trouble-with-sth~ca4d6f75",
   "text": "have trouble with something.",
   "asr": "Next word, have trouble with something.",
   "wer": 0.0,
   "dur": 1.35,
-  "bytes": 6888
+  "bytes": 6912
  },
  {
   "kind": "w",
@@ -550,21 +820,39 @@
  },
  {
   "kind": "w",
-  "key": "there-are-people-in-one-s-family",
+  "key": "would-like-to-do-sth~e6a1561c",
+  "text": "would like to do something.",
+  "asr": "Next word would like to do something.",
+  "wer": 0.0,
+  "dur": 1.24,
+  "bytes": 6864
+ },
+ {
+  "kind": "w",
+  "key": "there-are-people-in-one-s-family~656eaa27",
   "text": "There are something people in one's family.",
   "asr": "Next word, there are something people in one's family.",
   "wer": 0.0,
   "dur": 1.79,
-  "bytes": 9048
+  "bytes": 9144
  },
  {
   "kind": "w",
-  "key": "the-robot-club",
+  "key": "the-robot-club~e458fc68",
   "text": "the Robot Club.",
   "asr": "Next word, the Robot Club.",
   "wer": 0.0,
   "dur": 1.01,
-  "bytes": 4896
+  "bytes": 4752
+ },
+ {
+  "kind": "w",
+  "key": "explain-sth-to-sb~b7b20dbb",
+  "text": "explain something to somebody.",
+  "asr": "Next word. Explain something to somebody.",
+  "wer": 0.0,
+  "dur": 1.6,
+  "bytes": 8400
  },
  {
   "kind": "s",
@@ -614,11 +902,11 @@
  {
   "kind": "s",
   "key": "95a6e6f1",
-  "text": "ten a.m. to eleven fifty a.m. Talk show about how to be a good parent.",
-  "asr": "10 a.m. to 11.50 a.m. talk show about how to be a good parent.",
+  "text": "ten a.m. to eleven fifty a.m. . Talk show about how to be a good parent.",
+  "asr": "10 a.m. to 11.50 a.m. Talk show about how to be a good parent.",
   "wer": 0.0,
-  "dur": 4.52,
-  "bytes": 20520
+  "dur": 4.64,
+  "bytes": 20904
  },
  {
   "kind": "s",
@@ -632,11 +920,11 @@
  {
   "kind": "s",
   "key": "eea2dbb3",
-  "text": "one thirty p.m. to four p.m. Magic show, Face painting, Fun sports game (Free for all people!).",
-  "asr": "1 30 p.m. to 4 p.m. magic show face painting fun sports game free for all people",
+  "text": "one thirty p.m. to four p.m. . Magic show, Face painting, Fun sports game (Free for all people!).",
+  "asr": "1 30 p.m. To 4 p.m. Magic show face painting fun sports game free for all people",
   "wer": 0.0,
-  "dur": 6.2,
-  "bytes": 28224
+  "dur": 6.53,
+  "bytes": 29400
  },
  {
   "kind": "s",
@@ -651,10 +939,10 @@
   "kind": "s",
   "key": "b51972f4",
   "text": "Telephone: four one five, five seven eight . Email: Clubozcf at gmail dot com.",
-  "asr": "telephone for one five five seven eight email klubask at gmail dot com",
-  "wer": 0.154,
-  "dur": 5.56,
-  "bytes": 25200
+  "asr": "telephone 415-578, email clubozcf at gmail.com.",
+  "wer": 0.385,
+  "dur": 6.11,
+  "bytes": 27840
  },
  {
   "kind": "s",

@@ -1,12 +1,39 @@
 [
  {
   "kind": "w",
+  "key": "ping-pong-bat~ab14c89d",
+  "text": "ping-pong bat.",
+  "asr": "Next word, ping pong bat.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 4680
+ },
+ {
+  "kind": "w",
   "key": "tennis-racket",
   "text": "tennis racket.",
   "asr": "Next word, tennis racket.",
   "wer": 0.0,
   "dur": 0.96,
   "bytes": 5016
+ },
+ {
+  "kind": "w",
+  "key": "not-but~b534e32d",
+  "text": "not something but something.",
+  "asr": "Next word, not something but something.",
+  "wer": 0.0,
+  "dur": 1.28,
+  "bytes": 6624
+ },
+ {
+  "kind": "w",
+  "key": "one-day~547b23f4",
+  "text": "one-day.",
+  "asr": "Next word, one day.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3288
  },
  {
   "kind": "w",
@@ -37,12 +64,12 @@
  },
  {
   "kind": "w",
-  "key": "non-member",
+  "key": "non-member~c6d96f81",
   "text": "non-member.",
   "asr": "Next word, non-member.",
   "wer": 0.0,
   "dur": 0.83,
-  "bytes": 4152
+  "bytes": 4224
  },
  {
   "kind": "w",
@@ -52,6 +79,24 @@
   "wer": 0.0,
   "dur": 0.97,
   "bytes": 5184
+ },
+ {
+  "kind": "w",
+  "key": "aged~7b16b150",
+  "text": "aged.",
+  "asr": "Next word, aged.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3360
+ },
+ {
+  "kind": "w",
+  "key": "tell-sb-to-do-sth~33381ede",
+  "text": "tell somebody to do something.",
+  "asr": "Next word, tell somebody to do something.",
+  "wer": 0.0,
+  "dur": 1.51,
+  "bytes": 8208
  },
  {
   "kind": "w",
@@ -100,12 +145,48 @@
  },
  {
   "kind": "w",
+  "key": "try-to-do-sth~10a100ed",
+  "text": "try to do something.",
+  "asr": "Next word, try to do something.",
+  "wer": 0.0,
+  "dur": 1.08,
+  "bytes": 5664
+ },
+ {
+  "kind": "w",
+  "key": "american~ca62b05f",
+  "text": "American.",
+  "asr": "Next word, American.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3840
+ },
+ {
+  "kind": "w",
+  "key": "england~a2a8f2aa",
+  "text": "England.",
+  "asr": "Next word, England.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3432
+ },
+ {
+  "kind": "w",
   "key": "pick-out",
   "text": "pick out.",
   "asr": "Next word, pick out.",
   "wer": 0.0,
   "dur": 0.68,
   "bytes": 3360
+ },
+ {
+  "kind": "w",
+  "key": "not-at-all~0744bce6",
+  "text": "not something at all.",
+  "asr": "Next word. Not something at all.",
+  "wer": 0.0,
+  "dur": 1.07,
+  "bytes": 5784
  },
  {
   "kind": "w",
@@ -118,12 +199,30 @@
  },
  {
   "kind": "w",
+  "key": "well-known~43d5685b",
+  "text": "well-known.",
+  "asr": "Next word. Well-known.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 3960
+ },
+ {
+  "kind": "w",
   "key": "daily-task",
   "text": "daily task.",
   "asr": "Next word, daily task.",
   "wer": 0.0,
   "dur": 0.92,
   "bytes": 5112
+ },
+ {
+  "kind": "w",
+  "key": "see-sb-doing-sth~66fc2a93",
+  "text": "see somebody doing something.",
+  "asr": "Next word, see somebody doing something.",
+  "wer": 0.0,
+  "dur": 1.55,
+  "bytes": 8280
  },
  {
   "kind": "w",
@@ -136,7 +235,7 @@
  },
  {
   "kind": "w",
-  "key": "japan",
+  "key": "japan~a28f44fb",
   "text": "Japan.",
   "asr": "Next word, Japan.",
   "wer": 0.0,
@@ -154,12 +253,21 @@
  },
  {
   "kind": "w",
-  "key": "thailand",
+  "key": "sweden~c06b954d",
+  "text": "Sweden.",
+  "asr": "Next word, Sweden.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3840
+ },
+ {
+  "kind": "w",
+  "key": "thailand~b9e13756",
   "text": "Thailand.",
-  "asr": "Next word, Thailand.",
+  "asr": "Next word. Thailand.",
   "wer": 0.0,
   "dur": 0.75,
-  "bytes": 3744
+  "bytes": 3720
  },
  {
   "kind": "w",
@@ -172,12 +280,30 @@
  },
  {
   "kind": "w",
-  "key": "one-of-the",
+  "key": "one-of-the~1fbb26da",
   "text": "one of the, superlative, plural noun.",
   "asr": "Next word, one of the superlative plural noun.",
   "wer": 0.0,
   "dur": 1.95,
-  "bytes": 9960
+  "bytes": 9912
+ },
+ {
+  "kind": "w",
+  "key": "by-doing-sth~3546fe2c",
+  "text": "by doing something.",
+  "asr": "Next word, by doing something.",
+  "wer": 0.0,
+  "dur": 1.12,
+  "bytes": 5712
+ },
+ {
+  "kind": "w",
+  "key": "keep-doing-sth~06ec6c58",
+  "text": "keep doing something.",
+  "asr": "Next word. Keep doing something.",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 6144
  },
  {
   "kind": "w",
@@ -208,12 +334,12 @@
  },
  {
   "kind": "w",
-  "key": "take-one-s-order",
+  "key": "take-one-s-order~cff8532c",
   "text": "take one's order.",
-  "asr": "Next word. Take one's order.",
+  "asr": "Next word, take one's order.",
   "wer": 0.0,
-  "dur": 1.0,
-  "bytes": 5328
+  "dur": 0.99,
+  "bytes": 4968
  },
  {
   "kind": "w",
@@ -235,12 +361,12 @@
  },
  {
   "kind": "w",
-  "key": "just-a-moment",
+  "key": "just-a-moment~bb411722",
   "text": "Just a moment.",
-  "asr": "Next word. Just a moment.",
+  "asr": "Next word, just a moment.",
   "wer": 0.0,
   "dur": 0.77,
-  "bytes": 4152
+  "bytes": 4200
  },
  {
   "kind": "w",
@@ -253,12 +379,30 @@
  },
  {
   "kind": "w",
-  "key": "enjoy-your-meal",
+  "key": "i-see~cf4071cb",
+  "text": "I see.",
+  "asr": "Next word, I see.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 3144
+ },
+ {
+  "kind": "w",
+  "key": "enjoy-your-meal~14054479",
   "text": "Enjoy your meal!",
   "asr": "Next word, enjoy your meal.",
   "wer": 0.0,
   "dur": 0.99,
-  "bytes": 5088
+  "bytes": 5160
+ },
+ {
+  "kind": "w",
+  "key": "the-same-as~9e19953a",
+  "text": "the same something as something.",
+  "asr": "Next word, the same something is something.",
+  "wer": 0.2,
+  "dur": 1.49,
+  "bytes": 7968
  },
  {
   "kind": "w",
@@ -271,9 +415,9 @@
  },
  {
   "kind": "w",
-  "key": "get-sth-to-do",
+  "key": "get-sth-to-do~9042ac96",
   "text": "get something to do.",
-  "asr": "Next word. Get something to do.",
+  "asr": "Next word, get something to do.",
   "wer": 0.0,
   "dur": 1.1,
   "bytes": 5448
@@ -298,6 +442,15 @@
  },
  {
   "kind": "w",
+  "key": "how-often",
+  "text": "how often.",
+  "asr": "Next word. How often?",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 4176
+ },
+ {
+  "kind": "w",
   "key": "three-times-a-week",
   "text": "three times a week.",
   "asr": "Next word, three times a week.",
@@ -316,12 +469,21 @@
  },
  {
   "kind": "w",
-  "key": "give-a-lecture-on",
+  "key": "give-a-lecture-on~9dbde940",
   "text": "give a lecture on.",
   "asr": "Next word, give a lecture on.",
   "wer": 0.0,
   "dur": 0.98,
-  "bytes": 5112
+  "bytes": 5208
+ },
+ {
+  "kind": "w",
+  "key": "classic",
+  "text": "classic.",
+  "asr": "Next word, classic.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3816
  },
  {
   "kind": "w",
@@ -334,30 +496,66 @@
  },
  {
   "kind": "w",
-  "key": "from-to",
+  "key": "from-to~11f10356",
   "text": "from something to something.",
   "asr": "Next word, from something to something.",
   "wer": 0.0,
   "dur": 1.39,
-  "bytes": 7464
+  "bytes": 7392
  },
  {
   "kind": "w",
-  "key": "keep-sth-clean",
+  "key": "arrive",
+  "text": "arrive.",
+  "asr": "Next word, arrive.",
+  "wer": 0.0,
+  "dur": 0.69,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "keep-sth-clean~fae53798",
   "text": "keep something clean.",
   "asr": "Next word. Keep something clean.",
   "wer": 0.0,
   "dur": 1.11,
-  "bytes": 5496
+  "bytes": 5544
  },
  {
   "kind": "w",
-  "key": "make-our-friends",
+  "key": "open-one-s-mind~946fbedd",
+  "text": "open one's mind.",
+  "asr": "Next word. Open one's mind.",
+  "wer": 0.0,
+  "dur": 1.13,
+  "bytes": 5448
+ },
+ {
+  "kind": "w",
+  "key": "teach-sb-how-to-do-sth~320873e8",
+  "text": "teach somebody how to do something.",
+  "asr": "Next word, teach somebody how to do something.",
+  "wer": 0.0,
+  "dur": 1.6,
+  "bytes": 8448
+ },
+ {
+  "kind": "w",
+  "key": "let-s-do-sth~91d982ea",
+  "text": "let's do something.",
+  "asr": "Next word. Let's do something.",
+  "wer": 0.0,
+  "dur": 1.1,
+  "bytes": 5880
+ },
+ {
+  "kind": "w",
+  "key": "make-our-friends~cbe845f6",
   "text": "make something our friends.",
   "asr": "Next word, make something our friends.",
   "wer": 0.0,
   "dur": 1.31,
-  "bytes": 6936
+  "bytes": 6864
  },
  {
   "kind": "w",
@@ -370,6 +568,15 @@
  },
  {
   "kind": "w",
+  "key": "give-a-lecture-on",
+  "text": "give a lecture on.",
+  "asr": "Next word, give a lecture on.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 5112
+ },
+ {
+  "kind": "w",
   "key": "arrive-on-time",
   "text": "arrive on time.",
   "asr": "Next word, arrive on time.",
@@ -379,12 +586,12 @@
  },
  {
   "kind": "w",
-  "key": "on-may-15th",
+  "key": "on-may-15th~4795ba2d",
   "text": "on May 15th.",
   "asr": "Next word on May 15th.",
   "wer": 0.0,
   "dur": 1.02,
-  "bytes": 5064
+  "bytes": 5112
  },
  {
   "kind": "s",
@@ -1047,10 +1254,10 @@
   "kind": "s",
   "key": "64295812",
   "text": "There is a special robot from Japan called NICOBO.",
-  "asr": "There's a special robot from Japan called NIC-OBO.",
-  "wer": 0.444,
-  "dur": 3.41,
-  "bytes": 16344
+  "asr": "There is a special robot from Japan called Nikobo.",
+  "wer": 0.111,
+  "dur": 2.86,
+  "bytes": 13608
  },
  {
   "kind": "s",
@@ -1074,10 +1281,10 @@
   "kind": "s",
   "key": "3a9e3229",
   "text": "NICOBO looks like a ball, and it can turn around, nod, and look at you.",
-  "asr": "An ICOBO looks like a ball, and it can turn around, nod, and look at you.",
-  "wer": 0.133,
-  "dur": 4.6,
-  "bytes": 20640
+  "asr": "Nikobo looks like a ball, and it can turn around, nod, and look at you.",
+  "wer": 0.067,
+  "dur": 4.26,
+  "bytes": 19992
  },
  {
   "kind": "s",

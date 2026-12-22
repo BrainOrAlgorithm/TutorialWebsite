@@ -333,10 +333,10 @@
    "kind": "w",
    "w": "non-Olympic",
    "pos": "adj.",
-   "key": "non-olympic",
+   "key": "non-olympic~33d91e62",
    "text": "non-Olympic.",
    "ps": "nˌɑnəlˈɪmpɪk .",
-   "file": "audio/w/non-olympic.mp3"
+   "file": "audio/w/non-olympic~33d91e62.mp3"
   },
   {
    "kind": "w",
@@ -1170,10 +1170,10 @@
    "kind": "w",
    "w": "take ... for example",
    "pos": "phr.",
-   "key": "take-for-example",
+   "key": "take-for-example~6fbc0009",
    "text": "take something for example.",
    "ps": "tˈAk sˈʌmθˌɪŋ fɔɹ ɪɡzˈæmpəl .",
-   "file": "audio/w/take-for-example.mp3"
+   "file": "audio/w/take-for-example~6fbc0009.mp3"
   },
   {
    "kind": "w",
@@ -1334,7 +1334,7 @@
    "pos": "phr.",
    "key": "increase-by",
    "text": "increase by.",
-   "ps": "ˈɪnkɹˌis bˈI .",
+   "ps": "ɪnkɹˈis bˈI .",
    "file": "audio/w/increase-by.mp3"
   },
   {
@@ -1431,10 +1431,10 @@
    "kind": "w",
    "w": "it seems that ...",
    "pos": "phr.",
-   "key": "it-seems-that",
+   "key": "it-seems-that~8aaa2dde",
    "text": "it seems that.",
    "ps": "ɪt sˈimz ðˈæt .",
-   "file": "audio/w/it-seems-that.mp3"
+   "file": "audio/w/it-seems-that~8aaa2dde.mp3"
   },
   {
    "kind": "w",
@@ -1485,10 +1485,10 @@
    "kind": "w",
    "w": "newly-planted",
    "pos": "adj.",
-   "key": "newly-planted",
+   "key": "newly-planted~2db5c5d3",
    "text": "newly-planted.",
    "ps": "nˌuliplˈæntᵻd .",
-   "file": "audio/w/newly-planted.mp3"
+   "file": "audio/w/newly-planted~2db5c5d3.mp3"
   },
   {
    "kind": "w",
@@ -1845,10 +1845,10 @@
    "kind": "w",
    "w": "high-fat",
    "pos": "adj.",
-   "key": "high-fat",
+   "key": "high-fat~f9699bf7",
    "text": "high-fat.",
    "ps": "hˌIfˈæt .",
-   "file": "audio/w/high-fat.mp3"
+   "file": "audio/w/high-fat~f9699bf7.mp3"
   },
   {
    "kind": "w",
@@ -1908,10 +1908,10 @@
    "kind": "w",
    "w": "link ... with ...",
    "pos": "phr.",
-   "key": "link-with",
+   "key": "link-with~2dc4ac27",
    "text": "link something with something.",
    "ps": "lˈɪŋk sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
-   "file": "audio/w/link-with.mp3"
+   "file": "audio/w/link-with~2dc4ac27.mp3"
   },
   {
    "kind": "w",
@@ -1980,10 +1980,10 @@
    "kind": "w",
    "w": "be considered (as)",
    "pos": "phr.",
-   "key": "be-considered-as",
+   "key": "be-considered-as~2d3ecbb9",
    "text": "be considered as.",
    "ps": "bi kənsˈɪdəɹd æz .",
-   "file": "audio/w/be-considered-as.mp3"
+   "file": "audio/w/be-considered-as~2d3ecbb9.mp3"
   },
   {
    "kind": "w",
@@ -2097,10 +2097,10 @@
    "kind": "w",
    "w": "follow-up visit",
    "pos": "phr.",
-   "key": "follow-up-visit",
+   "key": "follow-up-visit~3c0f39e5",
    "text": "follow-up visit.",
    "ps": "fˈɑlOˌʌp vˈɪzət .",
-   "file": "audio/w/follow-up-visit.mp3"
+   "file": "audio/w/follow-up-visit~3c0f39e5.mp3"
   },
   {
    "kind": "w",
@@ -2277,10 +2277,10 @@
    "kind": "w",
    "w": "follow-up visit",
    "pos": "",
-   "key": "follow-up-visit",
+   "key": "follow-up-visit~3c0f39e5",
    "text": "follow-up visit.",
    "ps": "fˈɑlOˌʌp vˈɪzət .",
-   "file": "audio/w/follow-up-visit.mp3"
+   "file": "audio/w/follow-up-visit~3c0f39e5.mp3"
   },
   {
    "kind": "w",
@@ -2817,19 +2817,19 @@
    "kind": "w",
    "w": "What's up?",
    "pos": "phr.",
-   "key": "what-s-up",
+   "key": "what-s-up~243188cb",
    "text": "What's up?",
    "ps": "wˌʌts ˌʌp ?",
-   "file": "audio/w/what-s-up.mp3"
+   "file": "audio/w/what-s-up~243188cb.mp3"
   },
   {
    "kind": "w",
    "w": "Sorry to hear that.",
    "pos": "phr.",
-   "key": "sorry-to-hear-that",
+   "key": "sorry-to-hear-that~7e507f04",
    "text": "Sorry to hear that.",
    "ps": "sˈɔɹi tə hˈɪɹ ðˈæt .",
-   "file": "audio/w/sorry-to-hear-that.mp3"
+   "file": "audio/w/sorry-to-hear-that~7e507f04.mp3"
   },
   {
    "kind": "w",
@@ -2853,10 +2853,10 @@
    "kind": "w",
    "w": "I'm afraid ...",
    "pos": "phr.",
-   "key": "i-m-afraid",
+   "key": "i-m-afraid~ff9983ad",
    "text": "I'm afraid.",
    "ps": "ˌIm əfɹˈAd .",
-   "file": "audio/w/i-m-afraid.mp3"
+   "file": "audio/w/i-m-afraid~ff9983ad.mp3"
   },
   {
    "kind": "w",
@@ -2889,10 +2889,10 @@
    "kind": "w",
    "w": "Why don't you ...?",
    "pos": "phr.",
-   "key": "why-don-t-you",
+   "key": "why-don-t-you~9ed7df2b",
    "text": "Why don't you?",
    "ps": "wˌI dˈOnt ju ?",
-   "file": "audio/w/why-don-t-you.mp3"
+   "file": "audio/w/why-don-t-you~9ed7df2b.mp3"
   },
   {
    "kind": "w",
@@ -2952,19 +2952,19 @@
    "kind": "w",
    "w": "I'd love to ...",
    "pos": "phr.",
-   "key": "i-d-love-to",
+   "key": "i-d-love-to~fa35c9d8",
    "text": "I'd love to.",
    "ps": "ˌId lˈʌv tu .",
-   "file": "audio/w/i-d-love-to.mp3"
+   "file": "audio/w/i-d-love-to~fa35c9d8.mp3"
   },
   {
    "kind": "w",
    "w": "What's up?",
    "pos": "",
-   "key": "what-s-up",
+   "key": "what-s-up~243188cb",
    "text": "What's up?",
    "ps": "wˌʌts ˌʌp ?",
-   "file": "audio/w/what-s-up.mp3"
+   "file": "audio/w/what-s-up~243188cb.mp3"
   },
   {
    "kind": "w",
@@ -2988,19 +2988,19 @@
    "kind": "w",
    "w": "I'm afraid ...",
    "pos": "",
-   "key": "i-m-afraid",
+   "key": "i-m-afraid~ff9983ad",
    "text": "I'm afraid.",
    "ps": "ˌIm əfɹˈAd .",
-   "file": "audio/w/i-m-afraid.mp3"
+   "file": "audio/w/i-m-afraid~ff9983ad.mp3"
   },
   {
    "kind": "w",
    "w": "Take it easy.",
    "pos": "",
-   "key": "take-it-easy",
+   "key": "take-it-easy~3fe76807",
    "text": "Take it easy.",
    "ps": "tˈAk ɪt ˈizi .",
-   "file": "audio/w/take-it-easy.mp3"
+   "file": "audio/w/take-it-easy~3fe76807.mp3"
   },
   {
    "kind": "w",
@@ -3024,10 +3024,10 @@
    "kind": "w",
    "w": "Why don't you ...?",
    "pos": "",
-   "key": "why-don-t-you",
+   "key": "why-don-t-you~9ed7df2b",
    "text": "Why don't you?",
    "ps": "wˌI dˈOnt ju ?",
-   "file": "audio/w/why-don-t-you.mp3"
+   "file": "audio/w/why-don-t-you~9ed7df2b.mp3"
   },
   {
    "kind": "w",
@@ -3051,19 +3051,19 @@
    "kind": "w",
    "w": "That sounds good.",
    "pos": "",
-   "key": "that-sounds-good",
+   "key": "that-sounds-good~18f271f9",
    "text": "That sounds good.",
    "ps": "ðˈæt sˈWndz ɡˈʊd .",
-   "file": "audio/w/that-sounds-good.mp3"
+   "file": "audio/w/that-sounds-good~18f271f9.mp3"
   },
   {
    "kind": "w",
    "w": "I'd love to ...",
    "pos": "",
-   "key": "i-d-love-to",
+   "key": "i-d-love-to~fa35c9d8",
    "text": "I'd love to.",
    "ps": "ˌId lˈʌv tu .",
-   "file": "audio/w/i-d-love-to.mp3"
+   "file": "audio/w/i-d-love-to~fa35c9d8.mp3"
   },
   {
    "kind": "w",
@@ -3213,10 +3213,10 @@
    "kind": "w",
    "w": "draw one's attention to",
    "pos": "phr.",
-   "key": "draw-one-s-attention-to",
+   "key": "draw-one-s-attention-to~7eb5e460",
    "text": "draw one's attention to.",
    "ps": "dɹˈɔ wˈʌnz ətˈɛnʧən tu .",
-   "file": "audio/w/draw-one-s-attention-to.mp3"
+   "file": "audio/w/draw-one-s-attention-to~7eb5e460.mp3"
   },
   {
    "kind": "w",
@@ -3240,10 +3240,10 @@
    "kind": "w",
    "w": "so ... that ...",
    "pos": "phr.",
-   "key": "so-that",
-   "text": "so something that.",
-   "ps": "sˌO sˈʌmθˌɪŋ ðæt .",
-   "file": "audio/w/so-that.mp3"
+   "key": "so-that~502b9efc",
+   "text": "so something that something.",
+   "ps": "sˌO sˈʌmθˌɪŋ ðæt sˈʌmθˌɪŋ .",
+   "file": "audio/w/so-that~502b9efc.mp3"
   },
   {
    "kind": "w",
@@ -3483,10 +3483,10 @@
    "kind": "w",
    "w": "draw one's attention to",
    "pos": "",
-   "key": "draw-one-s-attention-to",
+   "key": "draw-one-s-attention-to~7eb5e460",
    "text": "draw one's attention to.",
    "ps": "dɹˈɔ wˈʌnz ətˈɛnʧən tu .",
-   "file": "audio/w/draw-one-s-attention-to.mp3"
+   "file": "audio/w/draw-one-s-attention-to~7eb5e460.mp3"
   },
   {
    "kind": "w",
@@ -3564,10 +3564,10 @@
    "kind": "w",
    "w": "deep in one's heart",
    "pos": "phr.",
-   "key": "deep-in-one-s-heart",
+   "key": "deep-in-one-s-heart~a0fa2e18",
    "text": "deep in one's heart.",
    "ps": "dˈip ɪn wˈʌnz hˈɑɹt .",
-   "file": "audio/w/deep-in-one-s-heart.mp3"
+   "file": "audio/w/deep-in-one-s-heart~a0fa2e18.mp3"
   },
   {
    "kind": "w",
@@ -3582,10 +3582,10 @@
    "kind": "w",
    "w": "try one's best to do sth",
    "pos": "phr.",
-   "key": "try-one-s-best-to-do-sth",
+   "key": "try-one-s-best-to-do-sth~fe9efee5",
    "text": "try one's best to do something.",
    "ps": "tɹˈI wˈʌnz bˈɛst tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/try-one-s-best-to-do-sth.mp3"
+   "file": "audio/w/try-one-s-best-to-do-sth~fe9efee5.mp3"
   },
   {
    "kind": "w",
@@ -3852,10 +3852,10 @@
    "kind": "w",
    "w": "try one's best to do",
    "pos": "",
-   "key": "try-one-s-best-to-do",
+   "key": "try-one-s-best-to-do~cbb3a878",
    "text": "try one's best to do.",
    "ps": "tɹˈI wˈʌnz bˈɛst tə dˈu .",
-   "file": "audio/w/try-one-s-best-to-do.mp3"
+   "file": "audio/w/try-one-s-best-to-do~cbb3a878.mp3"
   },
   {
    "kind": "w",
@@ -4068,10 +4068,10 @@
    "kind": "w",
    "w": "not ... until ...",
    "pos": "",
-   "key": "not-until",
-   "text": "not something until.",
-   "ps": "nˌɑt sˈʌmθˌɪŋ ˌʌntˈɪl .",
-   "file": "audio/w/not-until.mp3"
+   "key": "not-until~6cca51a2",
+   "text": "not something until something.",
+   "ps": "nˌɑt sˈʌmθˌɪŋ ˌʌntˈɪl sˈʌmθˌɪŋ .",
+   "file": "audio/w/not-until~6cca51a2.mp3"
   },
   {
    "kind": "w",
@@ -4203,19 +4203,19 @@
    "kind": "w",
    "w": "see sb. doing sth.",
    "pos": "phr.",
-   "key": "see-sb-doing-sth",
+   "key": "see-sb-doing-sth~66fc2a93",
    "text": "see somebody doing something.",
    "ps": "sˈi sˈʌmbədi dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/see-sb-doing-sth.mp3"
+   "file": "audio/w/see-sb-doing-sth~66fc2a93.mp3"
   },
   {
    "kind": "w",
    "w": "smile at sb.",
    "pos": "phr.",
-   "key": "smile-at-sb",
+   "key": "smile-at-sb~b16c768d",
    "text": "smile at somebody.",
    "ps": "smˈIl æt sˈʌmbədi .",
-   "file": "audio/w/smile-at-sb.mp3"
+   "file": "audio/w/smile-at-sb~b16c768d.mp3"
   },
   {
    "kind": "w",
@@ -4239,10 +4239,10 @@
    "kind": "w",
    "w": "to one's surprise",
    "pos": "phr.",
-   "key": "to-one-s-surprise",
+   "key": "to-one-s-surprise~d304b281",
    "text": "to one's surprise.",
    "ps": "tə wˈʌnz səɹpɹˈIz .",
-   "file": "audio/w/to-one-s-surprise.mp3"
+   "file": "audio/w/to-one-s-surprise~d304b281.mp3"
   },
   {
    "kind": "w",
@@ -4257,10 +4257,10 @@
    "kind": "w",
    "w": "clap for sb.",
    "pos": "phr.",
-   "key": "clap-for-sb",
+   "key": "clap-for-sb~596337f1",
    "text": "clap for somebody.",
    "ps": "klˈæp fɔɹ sˈʌmbədi .",
-   "file": "audio/w/clap-for-sb.mp3"
+   "file": "audio/w/clap-for-sb~596337f1.mp3"
   },
   {
    "kind": "w",
@@ -4338,10 +4338,10 @@
    "kind": "w",
    "w": "so … that …",
    "pos": "",
-   "key": "so-that",
-   "text": "so something that.",
-   "ps": "sˌO sˈʌmθˌɪŋ ðæt .",
-   "file": "audio/w/so-that.mp3"
+   "key": "so-that~4060bb94",
+   "text": "so something that something.",
+   "ps": "sˌO sˈʌmθˌɪŋ ðæt sˈʌmθˌɪŋ .",
+   "file": "audio/w/so-that~4060bb94.mp3"
   },
   {
    "kind": "w",
@@ -4392,10 +4392,10 @@
    "kind": "w",
    "w": "to one's surprise",
    "pos": "",
-   "key": "to-one-s-surprise",
+   "key": "to-one-s-surprise~d304b281",
    "text": "to one's surprise.",
    "ps": "tə wˈʌnz səɹpɹˈIz .",
-   "file": "audio/w/to-one-s-surprise.mp3"
+   "file": "audio/w/to-one-s-surprise~d304b281.mp3"
   },
   {
    "kind": "w",

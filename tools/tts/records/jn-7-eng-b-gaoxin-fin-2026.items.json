@@ -15,10 +15,10 @@
    "kind": "w",
    "w": "No photos.",
    "pos": "",
-   "key": "no-photos",
+   "key": "no-photos~ac40e9c3",
    "text": "No photos.",
    "ps": "nˈO fˈOTOz .",
-   "file": "audio/w/no-photos.mp3"
+   "file": "audio/w/no-photos~ac40e9c3.mp3"
   },
   {
    "kind": "w",
@@ -78,10 +78,10 @@
    "kind": "w",
    "w": "How often ...?",
    "pos": "",
-   "key": "how-often",
+   "key": "how-often~8d2d7ec8",
    "text": "How often?",
    "ps": "hˌW ˈɔfᵊn ?",
-   "file": "audio/w/how-often.mp3"
+   "file": "audio/w/how-often~8d2d7ec8.mp3"
   },
   {
    "kind": "w",
@@ -213,10 +213,10 @@
    "kind": "w",
    "w": "How about doing sth?",
    "pos": "phr.",
-   "key": "how-about-doing-sth",
+   "key": "how-about-doing-sth~68f8289f",
    "text": "How about doing something?",
    "ps": "hˌW əbˈWt dˈuɪŋ sˈʌmθˌɪŋ ?",
-   "file": "audio/w/how-about-doing-sth.mp3"
+   "file": "audio/w/how-about-doing-sth~68f8289f.mp3"
   },
   {
    "kind": "w",
@@ -312,10 +312,10 @@
    "kind": "w",
    "w": "can't wait to do sth",
    "pos": "phr.",
-   "key": "can-t-wait-to-do-sth",
+   "key": "can-t-wait-to-do-sth~745a6508",
    "text": "can't wait to do something.",
    "ps": "kˈænt wˈAt tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/can-t-wait-to-do-sth.mp3"
+   "file": "audio/w/can-t-wait-to-do-sth~745a6508.mp3"
   },
   {
    "kind": "w",
@@ -375,10 +375,10 @@
    "kind": "w",
    "w": "How about doing sth?",
    "pos": "",
-   "key": "how-about-doing-sth",
+   "key": "how-about-doing-sth~68f8289f",
    "text": "How about doing something?",
    "ps": "hˌW əbˈWt dˈuɪŋ sˈʌmθˌɪŋ ?",
-   "file": "audio/w/how-about-doing-sth.mp3"
+   "file": "audio/w/how-about-doing-sth~68f8289f.mp3"
   },
   {
    "kind": "w",
@@ -429,19 +429,19 @@
    "kind": "w",
    "w": "can't wait to do sth",
    "pos": "",
-   "key": "can-t-wait-to-do-sth",
+   "key": "can-t-wait-to-do-sth~745a6508",
    "text": "can't wait to do something.",
    "ps": "kˈænt wˈAt tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/can-t-wait-to-do-sth.mp3"
+   "file": "audio/w/can-t-wait-to-do-sth~745a6508.mp3"
   },
   {
    "kind": "w",
    "w": "Here comes ...",
    "pos": "phr.",
-   "key": "here-comes",
+   "key": "here-comes~4e043384",
    "text": "Here comes.",
    "ps": "hˈɪɹ kˈʌmz .",
-   "file": "audio/w/here-comes.mp3"
+   "file": "audio/w/here-comes~4e043384.mp3"
   },
   {
    "kind": "w",
@@ -501,10 +501,10 @@
    "kind": "w",
    "w": "call sb/sth ...",
    "pos": "phr.",
-   "key": "call-sb-sth",
-   "text": "call somebody.",
-   "ps": "kˈɔl sˈʌmbədi .",
-   "file": "audio/w/call-sb-sth.mp3"
+   "key": "call-sb-sth~b95b9d3a",
+   "text": "call somebody or something.",
+   "ps": "kˈɔl sˈʌmbədi ɔɹ sˈʌmθˌɪŋ .",
+   "file": "audio/w/call-sb-sth~b95b9d3a.mp3"
   },
   {
    "kind": "w",
@@ -519,10 +519,10 @@
    "kind": "w",
    "w": "AI",
    "pos": "n.",
-   "key": "ai",
+   "key": "ai~23d5135f",
    "text": "AI.",
    "ps": "ˈAˌI .",
-   "file": "audio/w/ai.mp3"
+   "file": "audio/w/ai~23d5135f.mp3"
   },
   {
    "kind": "w",
@@ -672,10 +672,10 @@
    "kind": "w",
    "w": "put ... into use",
    "pos": "phr.",
-   "key": "put-into-use",
+   "key": "put-into-use~0625cd81",
    "text": "put something into use.",
    "ps": "pˌʊt sˈʌmθˌɪŋ ˈɪntu jˈus .",
-   "file": "audio/w/put-into-use.mp3"
+   "file": "audio/w/put-into-use~0625cd81.mp3"
   },
   {
    "kind": "w",
@@ -744,10 +744,10 @@
    "kind": "w",
    "w": "AI",
    "pos": "",
-   "key": "ai",
+   "key": "ai~23d5135f",
    "text": "AI.",
    "ps": "ˈAˌI .",
-   "file": "audio/w/ai.mp3"
+   "file": "audio/w/ai~23d5135f.mp3"
   },
   {
    "kind": "w",
@@ -807,10 +807,10 @@
    "kind": "w",
    "w": "put ... into use",
    "pos": "",
-   "key": "put-into-use",
+   "key": "put-into-use~0625cd81",
    "text": "put something into use.",
    "ps": "pˌʊt sˈʌmθˌɪŋ ˈɪntu jˈus .",
-   "file": "audio/w/put-into-use.mp3"
+   "file": "audio/w/put-into-use~0625cd81.mp3"
   },
   {
    "kind": "w",
@@ -888,10 +888,10 @@
    "kind": "w",
    "w": "spend ... doing sth",
    "pos": "phr.",
-   "key": "spend-doing-sth",
+   "key": "spend-doing-sth~a6bb6c8f",
    "text": "spend something doing something.",
    "ps": "spˈɛnd sˈʌmθˌɪŋ dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/spend-doing-sth.mp3"
+   "file": "audio/w/spend-doing-sth~a6bb6c8f.mp3"
   },
   {
    "kind": "w",
@@ -1059,10 +1059,10 @@
    "kind": "w",
    "w": "the Yangtze River",
    "pos": "phr.",
-   "key": "the-yangtze-river",
+   "key": "the-yangtze-river~699127ec",
    "text": "the Yangtze River.",
    "ps": "ðə jˈɑŋktsi ɹˈɪvəɹ .",
-   "file": "audio/w/the-yangtze-river.mp3"
+   "file": "audio/w/the-yangtze-river~699127ec.mp3"
   },
   {
    "kind": "w",
@@ -1167,10 +1167,10 @@
    "kind": "w",
    "w": "spend ... doing sth",
    "pos": "",
-   "key": "spend-doing-sth",
+   "key": "spend-doing-sth~a6bb6c8f",
    "text": "spend something doing something.",
    "ps": "spˈɛnd sˈʌmθˌɪŋ dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/spend-doing-sth.mp3"
+   "file": "audio/w/spend-doing-sth~a6bb6c8f.mp3"
   },
   {
    "kind": "w",
@@ -1347,10 +1347,10 @@
    "kind": "w",
    "w": "the United States",
    "pos": "phr.",
-   "key": "the-united-states",
+   "key": "the-united-states~1aca2303",
    "text": "the United States.",
    "ps": "ðə junˈITᵻd stˈAts .",
-   "file": "audio/w/the-united-states.mp3"
+   "file": "audio/w/the-united-states~1aca2303.mp3"
   },
   {
    "kind": "w",
@@ -1392,10 +1392,10 @@
    "kind": "w",
    "w": "at some times ... at other times",
    "pos": "phr.",
-   "key": "at-some-times-at-other-times",
+   "key": "at-some-times-at-other-times~57f8ab79",
    "text": "at some times something at other times.",
    "ps": "æt sˌʌm tˈImz sˈʌmθˌɪŋ æt ˈʌðəɹ tˈImz .",
-   "file": "audio/w/at-some-times-at-other-times.mp3"
+   "file": "audio/w/at-some-times-at-other-times~57f8ab79.mp3"
   },
   {
    "kind": "w",
@@ -1419,10 +1419,10 @@
    "kind": "w",
    "w": "IQ",
    "pos": "n.",
-   "key": "iq",
+   "key": "iq~6be90c6f",
    "text": "IQ.",
    "ps": "ˌIkjˈu .",
-   "file": "audio/w/iq.mp3"
+   "file": "audio/w/iq~6be90c6f.mp3"
   },
   {
    "kind": "w",
@@ -1626,10 +1626,10 @@
    "kind": "w",
    "w": "IQ",
    "pos": "",
-   "key": "iq",
+   "key": "iq~6be90c6f",
    "text": "IQ.",
    "ps": "ˌIkjˈu .",
-   "file": "audio/w/iq.mp3"
+   "file": "audio/w/iq~6be90c6f.mp3"
   },
   {
    "kind": "w",
@@ -1707,10 +1707,10 @@
    "kind": "w",
    "w": "so ... that ...",
    "pos": "phr.",
-   "key": "so-that",
-   "text": "so something that.",
-   "ps": "sˌO sˈʌmθˌɪŋ ðæt .",
-   "file": "audio/w/so-that.mp3"
+   "key": "so-that~502b9efc",
+   "text": "so something that something.",
+   "ps": "sˌO sˈʌmθˌɪŋ ðæt sˈʌmθˌɪŋ .",
+   "file": "audio/w/so-that~502b9efc.mp3"
   },
   {
    "kind": "w",
@@ -1788,10 +1788,10 @@
    "kind": "w",
    "w": "Why don't I ...?",
    "pos": "phr.",
-   "key": "why-don-t-i",
+   "key": "why-don-t-i~09bbf8e3",
    "text": "Why don't I?",
    "ps": "wˌI dˈOnt ˌI ?",
-   "file": "audio/w/why-don-t-i.mp3"
+   "file": "audio/w/why-don-t-i~09bbf8e3.mp3"
   },
   {
    "kind": "w",
@@ -1905,10 +1905,10 @@
    "kind": "w",
    "w": "not just ... but also ...",
    "pos": "phr.",
-   "key": "not-just-but-also",
-   "text": "not just something but also.",
-   "ps": "nˌɑt ʤˈʌst sˈʌmθˌɪŋ bˌʌt ˈɔlsO .",
-   "file": "audio/w/not-just-but-also.mp3"
+   "key": "not-just-but-also~b48003aa",
+   "text": "not just something but also something.",
+   "ps": "nˌɑt ʤˈʌst sˈʌmθˌɪŋ bˌʌt ˈɔlsO sˈʌmθˌɪŋ .",
+   "file": "audio/w/not-just-but-also~b48003aa.mp3"
   },
   {
    "kind": "w",
@@ -1995,10 +1995,10 @@
    "kind": "w",
    "w": "so ... that ...",
    "pos": "",
-   "key": "so-that",
-   "text": "so something that.",
-   "ps": "sˌO sˈʌmθˌɪŋ ðæt .",
-   "file": "audio/w/so-that.mp3"
+   "key": "so-that~502b9efc",
+   "text": "so something that something.",
+   "ps": "sˌO sˈʌmθˌɪŋ ðæt sˈʌmθˌɪŋ .",
+   "file": "audio/w/so-that~502b9efc.mp3"
   },
   {
    "kind": "w",
@@ -2112,10 +2112,10 @@
    "kind": "w",
    "w": "Can I help you?",
    "pos": "phr.",
-   "key": "can-i-help-you",
+   "key": "can-i-help-you~07f636af",
    "text": "Can I help you?",
    "ps": "kˌæn ˌI hˈɛlp ju ?",
-   "file": "audio/w/can-i-help-you.mp3"
+   "file": "audio/w/can-i-help-you~07f636af.mp3"
   },
   {
    "kind": "w",
@@ -2157,19 +2157,19 @@
    "kind": "w",
    "w": "Would you like to do sth?",
    "pos": "phr.",
-   "key": "would-you-like-to-do-sth",
+   "key": "would-you-like-to-do-sth~950688e0",
    "text": "Would you like to do something?",
    "ps": "wˌʊd ju lˈIk tə dˈu sˈʌmθˌɪŋ ?",
-   "file": "audio/w/would-you-like-to-do-sth.mp3"
+   "file": "audio/w/would-you-like-to-do-sth~950688e0.mp3"
   },
   {
    "kind": "w",
    "w": "How much ...?",
    "pos": "phr.",
-   "key": "how-much",
+   "key": "how-much~6714aeb9",
    "text": "How much?",
    "ps": "hˌW mˈʌʧ ?",
-   "file": "audio/w/how-much.mp3"
+   "file": "audio/w/how-much~6714aeb9.mp3"
   },
   {
    "kind": "w",
@@ -2193,10 +2193,10 @@
    "kind": "w",
    "w": "I'd like ...",
    "pos": "phr.",
-   "key": "i-d-like",
+   "key": "i-d-like~561633b0",
    "text": "I'd like.",
    "ps": "ˌId lˈIk .",
-   "file": "audio/w/i-d-like.mp3"
+   "file": "audio/w/i-d-like~561633b0.mp3"
   },
   {
    "kind": "w",
@@ -2220,19 +2220,19 @@
    "kind": "w",
    "w": "Anything else?",
    "pos": "phr.",
-   "key": "anything-else",
+   "key": "anything-else~ca3b5c4d",
    "text": "Anything else?",
    "ps": "ˈɛniθˌɪŋ ˈɛls ?",
-   "file": "audio/w/anything-else.mp3"
+   "file": "audio/w/anything-else~ca3b5c4d.mp3"
   },
   {
    "kind": "w",
    "w": "That's all.",
    "pos": "phr.",
-   "key": "that-s-all",
+   "key": "that-s-all~79549925",
    "text": "That's all.",
    "ps": "ðˈæts ˈɔl .",
-   "file": "audio/w/that-s-all.mp3"
+   "file": "audio/w/that-s-all~79549925.mp3"
   },
   {
    "kind": "w",
@@ -2256,10 +2256,10 @@
    "kind": "w",
    "w": "You're welcome.",
    "pos": "phr.",
-   "key": "you-re-welcome",
+   "key": "you-re-welcome~11e9ed12",
    "text": "You're welcome.",
    "ps": "jˌʊɹ wˈɛlkəm .",
-   "file": "audio/w/you-re-welcome.mp3"
+   "file": "audio/w/you-re-welcome~11e9ed12.mp3"
   },
   {
    "kind": "w",
@@ -2283,10 +2283,10 @@
    "kind": "w",
    "w": "Can I help you?",
    "pos": "",
-   "key": "can-i-help-you",
+   "key": "can-i-help-you~07f636af",
    "text": "Can I help you?",
    "ps": "kˌæn ˌI hˈɛlp ju ?",
-   "file": "audio/w/can-i-help-you.mp3"
+   "file": "audio/w/can-i-help-you~07f636af.mp3"
   },
   {
    "kind": "w",
@@ -2328,19 +2328,19 @@
    "kind": "w",
    "w": "Would you like ...?",
    "pos": "",
-   "key": "would-you-like",
-   "text": "Would you like?",
-   "ps": "wˌʊd ju lˈIk ?",
-   "file": "audio/w/would-you-like.mp3"
+   "key": "would-you-like~2c0d98d3",
+   "text": "Would you like something?",
+   "ps": "wˌʊd ju lˈIk sˈʌmθˌɪŋ ?",
+   "file": "audio/w/would-you-like~2c0d98d3.mp3"
   },
   {
    "kind": "w",
    "w": "How much ...? ……",
    "pos": "",
-   "key": "how-much",
-   "text": "How much something?",
-   "ps": "hˌW mˈʌʧ sˈʌmθˌɪŋ ?",
-   "file": "audio/w/how-much.mp3"
+   "key": "how-much~d905889b",
+   "text": "How much?",
+   "ps": "hˌW mˈʌʧ ?",
+   "file": "audio/w/how-much~d905889b.mp3"
   },
   {
    "kind": "w",
@@ -2364,10 +2364,10 @@
    "kind": "w",
    "w": "Anything else?",
    "pos": "",
-   "key": "anything-else",
+   "key": "anything-else~ca3b5c4d",
    "text": "Anything else?",
    "ps": "ˈɛniθˌɪŋ ˈɛls ?",
-   "file": "audio/w/anything-else.mp3"
+   "file": "audio/w/anything-else~ca3b5c4d.mp3"
   },
   {
    "kind": "w",
@@ -2382,19 +2382,19 @@
    "kind": "w",
    "w": "You're welcome.",
    "pos": "",
-   "key": "you-re-welcome",
+   "key": "you-re-welcome~11e9ed12",
    "text": "You're welcome.",
    "ps": "jˌʊɹ wˈɛlkəm .",
-   "file": "audio/w/you-re-welcome.mp3"
+   "file": "audio/w/you-re-welcome~11e9ed12.mp3"
   },
   {
    "kind": "w",
    "w": "Enjoy your meal!",
    "pos": "",
-   "key": "enjoy-your-meal",
+   "key": "enjoy-your-meal~14054479",
    "text": "Enjoy your meal!",
    "ps": "ɪnʤˈY jʊɹ mˈil !",
-   "file": "audio/w/enjoy-your-meal.mp3"
+   "file": "audio/w/enjoy-your-meal~14054479.mp3"
   },
   {
    "kind": "w",
@@ -2607,10 +2607,10 @@
    "kind": "w",
    "w": "That's why ...",
    "pos": "phr.",
-   "key": "that-s-why",
+   "key": "that-s-why~a7656902",
    "text": "That's why.",
    "ps": "ðˈæts wˌI .",
-   "file": "audio/w/that-s-why.mp3"
+   "file": "audio/w/that-s-why~a7656902.mp3"
   },
   {
    "kind": "w",
@@ -2706,10 +2706,10 @@
    "kind": "w",
    "w": "live a ... life",
    "pos": "phr.",
-   "key": "live-a-life",
+   "key": "live-a-life~40f48614",
    "text": "live a life.",
    "ps": "lˈɪv ɐ lˈIf .",
-   "file": "audio/w/live-a-life.mp3"
+   "file": "audio/w/live-a-life~40f48614.mp3"
   },
   {
    "kind": "w",
@@ -2724,10 +2724,10 @@
    "kind": "w",
    "w": "share ... with ...",
    "pos": "phr.",
-   "key": "share-with",
+   "key": "share-with~0703dad0",
    "text": "share something with something.",
    "ps": "ʃˈɛɹ sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
-   "file": "audio/w/share-with.mp3"
+   "file": "audio/w/share-with~0703dad0.mp3"
   },
   {
    "kind": "w",
@@ -2886,10 +2886,10 @@
    "kind": "w",
    "w": "That's why ...",
    "pos": "",
-   "key": "that-s-why",
+   "key": "that-s-why~a7656902",
    "text": "That's why.",
    "ps": "ðˈæts wˌI .",
-   "file": "audio/w/that-s-why.mp3"
+   "file": "audio/w/that-s-why~a7656902.mp3"
   },
   {
    "kind": "w",
@@ -3030,10 +3030,10 @@
    "kind": "w",
    "w": "don't have to",
    "pos": "phr.",
-   "key": "don-t-have-to",
+   "key": "don-t-have-to~bb7b1086",
    "text": "don't have to.",
    "ps": "dˈOnt hæv tu .",
-   "file": "audio/w/don-t-have-to.mp3"
+   "file": "audio/w/don-t-have-to~bb7b1086.mp3"
   },
   {
    "kind": "w",
@@ -3066,10 +3066,10 @@
    "kind": "w",
    "w": "42-year-old",
    "pos": "adj.",
-   "key": "42-year-old",
+   "key": "42-year-old~b7c39acb",
    "text": "42-year-old.",
    "ps": "fˈɔɹTi tˈu jˈɪɹ ˈOld .",
-   "file": "audio/w/42-year-old.mp3"
+   "file": "audio/w/42-year-old~b7c39acb.mp3"
   },
   {
    "kind": "w",
@@ -3399,10 +3399,10 @@
    "kind": "w",
    "w": "Little Women",
    "pos": "",
-   "key": "little-women",
+   "key": "little-women~1fb6df0f",
    "text": "Little Women.",
    "ps": "lˈɪTᵊl wˈɪmən .",
-   "file": "audio/w/little-women.mp3"
+   "file": "audio/w/little-women~1fb6df0f.mp3"
   },
   {
    "kind": "w",
@@ -3462,19 +3462,19 @@
    "kind": "w",
    "w": "show sb. around",
    "pos": "phr.",
-   "key": "show-sb-around",
+   "key": "show-sb-around~ae0c69be",
    "text": "show somebody around.",
    "ps": "ʃˈO sˈʌmbədi əɹˈWnd .",
-   "file": "audio/w/show-sb-around.mp3"
+   "file": "audio/w/show-sb-around~ae0c69be.mp3"
   },
   {
    "kind": "w",
    "w": "teach sb. how to do sth.",
    "pos": "phr.",
-   "key": "teach-sb-how-to-do-sth",
+   "key": "teach-sb-how-to-do-sth~320873e8",
    "text": "teach somebody how to do something.",
    "ps": "tˈiʧ sˈʌmbədi hˌW tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/teach-sb-how-to-do-sth.mp3"
+   "file": "audio/w/teach-sb-how-to-do-sth~320873e8.mp3"
   },
   {
    "kind": "w",
@@ -3633,19 +3633,19 @@
    "kind": "w",
    "w": "show sb. around",
    "pos": "",
-   "key": "show-sb-around",
+   "key": "show-sb-around~ae0c69be",
    "text": "show somebody around.",
    "ps": "ʃˈO sˈʌmbədi əɹˈWnd .",
-   "file": "audio/w/show-sb-around.mp3"
+   "file": "audio/w/show-sb-around~ae0c69be.mp3"
   },
   {
    "kind": "w",
    "w": "teach sb. how to do",
    "pos": "",
-   "key": "teach-sb-how-to-do",
+   "key": "teach-sb-how-to-do~1e5cb72f",
    "text": "teach somebody how to do.",
    "ps": "tˈiʧ sˈʌmbədi hˌW tə dˈu .",
-   "file": "audio/w/teach-sb-how-to-do.mp3"
+   "file": "audio/w/teach-sb-how-to-do~1e5cb72f.mp3"
   },
   {
    "kind": "w",
@@ -3798,7 +3798,7 @@
    "key": "c274d70a",
    "text": "Wang Wei: Jinan is also famous for its culture, long history and local food. You can visit great places like Baotu Spring and Daming Lake. You can also try popular local snacks such as braised pork and oil twists.",
    "file": "audio/s/jn-7-eng-b-gaoxin-fin-2026/c274d70a.mp3",
-   "ps": "wˈɑŋ wˈA : ʤˌinˈɑn ɪz ˈɔlsO fˈAməs fɔɹ ɪts kˈʌlʧəɹ , lˈɔŋ hˈɪstəɹi ænd lˈOkəl fˈud . jˌu kæn vˈɪzət ɡɹˈAt plˈAsᵻz lˈIk bˌWtˈu spɹˈɪŋ ænd dˈæmɪŋ lˈAk . jˌu kæn ˈɔlsO tɹˈI pˈɑpjələɹ lˈOkəl snˈæks sˈʌʧ æz bɹˈAzd pˈɔɹk ænd ˈYl twˈɪsts ."
+   "ps": "wˈɑŋ wˈA : ʤˌinˈɑn ɪz ˈɔlsO fˈAməs fɔɹ ɪts kˈʌlʧəɹ , lˈɔŋ hˈɪstəɹi ænd lˈOkəl fˈud . jˌu kæn vˈɪzət ɡɹˈAt plˈAsᵻz lˈIk bˌWtˈu spɹˈɪŋ ænd dˌɑmˈiŋ lˈAk . jˌu kæn ˈɔlsO tɹˈI pˈɑpjələɹ lˈOkəl snˈæks sˈʌʧ æz bɹˈAzd pˈɔɹk ænd ˈYl twˈɪsts ."
   },
   {
    "kind": "s",
@@ -4059,7 +4059,7 @@
    "key": "e519ad0b",
    "text": "When he was a child, Xu enjoyed reading books about Chinese mountains and rivers.",
    "file": "audio/s/jn-7-eng-b-gaoxin-fin-2026/e519ad0b.mp3",
-   "ps": "wˌɛn hi wʌz ɐ ʧˈIld , sˈu ɪnʤˈYd ɹˈidɪŋ bˈʊks əbˈWt ʧˌInˈiz mˈWntᵊnz ænd ɹˈɪvəɹz ."
+   "ps": "wˌɛn hi wʌz ɐ ʧˈIld , ʃjˈu ɪnʤˈYd ɹˈidɪŋ bˈʊks əbˈWt ʧˌInˈiz mˈWntᵊnz ænd ɹˈɪvəɹz ."
   },
   {
    "kind": "s",
@@ -4104,7 +4104,7 @@
    "key": "c1c79fd0",
    "text": "Xu started to travel when he was about 22 years old.",
    "file": "audio/s/jn-7-eng-b-gaoxin-fin-2026/c1c79fd0.mp3",
-   "ps": "sˈu stˈɑɹTᵻd tə tɹˈævᵊl wˌɛn hi wʌz əbˈWt twˈɛnti tˈu jˈɪɹz ˈOld ."
+   "ps": "ʃjˈu stˈɑɹTᵻd tə tɹˈævᵊl wˌɛn hi wʌz əbˈWt twˈɛnti tˈu jˈɪɹz ˈOld ."
   },
   {
    "kind": "s",
@@ -4122,7 +4122,7 @@
    "key": "6da3d713",
    "text": "Xu traveled to 21 provinces and over 100 cities in China.",
    "file": "audio/s/jn-7-eng-b-gaoxin-fin-2026/6da3d713.mp3",
-   "ps": "sˈu tɹˈævəld tə twˈɛnti wˈʌn pɹˈɑvᵊnsᵻz ænd ˈOvəɹ wˈʌn hˈʌndɹəd sˈɪTiz ɪn ʧˈInə ."
+   "ps": "ʃjˈu tɹˈævəld tə twˈɛnti wˈʌn pɹˈɑvᵊnsᵻz ænd ˈOvəɹ wˈʌn hˈʌndɹəd sˈɪTiz ɪn ʧˈInə ."
   },
   {
    "kind": "s",
@@ -4149,7 +4149,7 @@
    "key": "ad46f6f5",
    "text": "Usually Xu traveled on foot.",
    "file": "audio/s/jn-7-eng-b-gaoxin-fin-2026/ad46f6f5.mp3",
-   "ps": "jˈuʒəwəli sˈu tɹˈævəld ˌɔn fˈʊt ."
+   "ps": "jˈuʒəwəli ʃjˈu tɹˈævəld ˌɔn fˈʊt ."
   },
   {
    "kind": "s",
@@ -4338,7 +4338,7 @@
    "key": "27ac2ba4",
    "text": "Long ago, there was a musician called Gongming Yi.",
    "file": "audio/s/jn-7-eng-b-gaoxin-fin-2026/27ac2ba4.mp3",
-   "ps": "lˈɔŋ əɡˈO , ðɛɹ wʌz ɐ mjuzˈɪʃən kˈɔld ɡˌʊŋmˈiŋ jˌɪ ."
+   "ps": "lˈɔŋ əɡˈO , ðɛɹ wʌz ɐ mjuzˈɪʃən kˈɔld ɡˌʊŋmˈiŋ jˈi ."
   },
   {
    "kind": "s",
@@ -4383,7 +4383,7 @@
    "key": "a540a120",
    "text": "One day, Gongming Yi saw a cow on the farm.",
    "file": "audio/s/jn-7-eng-b-gaoxin-fin-2026/a540a120.mp3",
-   "ps": "wˈʌn dˈA , ɡˌʊŋmˈiŋ jˌɪ sˈɔ ɐ kˈW ˌɔn ðə fˈɑɹm ."
+   "ps": "wˈʌn dˈA , ɡˌʊŋmˈiŋ jˈi sˈɔ ɐ kˈW ˌɔn ðə fˈɑɹm ."
   },
   {
    "kind": "s",
@@ -4455,7 +4455,7 @@
    "key": "f2c24af5",
    "text": "Gongming Yi felt unhappy.",
    "file": "audio/s/jn-7-eng-b-gaoxin-fin-2026/f2c24af5.mp3",
-   "ps": "ɡˌʊŋmˈiŋ jˌɪ fˈɛlt ˌʌnhˈæpi ."
+   "ps": "ɡˌʊŋmˈiŋ jˈi fˈɛlt ˌʌnhˈæpi ."
   },
   {
    "kind": "s",

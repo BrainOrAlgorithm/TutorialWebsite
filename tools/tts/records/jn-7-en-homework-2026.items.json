@@ -107,10 +107,10 @@
    "kind": "w",
    "w": "take sb to ...",
    "pos": "phr.",
-   "key": "take-sb-to",
+   "key": "take-sb-to~03e5916e",
    "text": "take somebody to.",
    "ps": "tˈAk sˈʌmbədi tu .",
-   "file": "audio/w/take-sb-to.mp3"
+   "file": "audio/w/take-sb-to~03e5916e.mp3"
   },
   {
    "kind": "w",
@@ -134,10 +134,10 @@
    "kind": "w",
    "w": "what is ... like",
    "pos": "phr.",
-   "key": "what-is-like",
+   "key": "what-is-like~615c2dba",
    "text": "what is something like.",
    "ps": "wˌʌt ɪz sˈʌmθˌɪŋ lˈIk .",
-   "file": "audio/w/what-is-like.mp3"
+   "file": "audio/w/what-is-like~615c2dba.mp3"
   },
   {
    "kind": "w",
@@ -188,19 +188,19 @@
    "kind": "w",
    "w": "welcome to ...",
    "pos": "phr.",
-   "key": "welcome-to",
+   "key": "welcome-to~5c6db80e",
    "text": "welcome to.",
    "ps": "wˈɛlkəm tu .",
-   "file": "audio/w/welcome-to.mp3"
+   "file": "audio/w/welcome-to~5c6db80e.mp3"
   },
   {
    "kind": "w",
    "w": "shall I ...?",
    "pos": "phr.",
-   "key": "shall-i",
+   "key": "shall-i~dfc4cce9",
    "text": "shall I?",
    "ps": "ʃˌæl ˌI ?",
-   "file": "audio/w/shall-i.mp3"
+   "file": "audio/w/shall-i~dfc4cce9.mp3"
   },
   {
    "kind": "w",
@@ -260,10 +260,10 @@
    "kind": "w",
    "w": "love ... best",
    "pos": "phr.",
-   "key": "love-best",
+   "key": "love-best~d1b8cd5f",
    "text": "love something best.",
    "ps": "lˈʌv sˈʌmθˌɪŋ bˈɛst .",
-   "file": "audio/w/love-best.mp3"
+   "file": "audio/w/love-best~d1b8cd5f.mp3"
   },
   {
    "kind": "w",
@@ -341,10 +341,10 @@
    "kind": "w",
    "w": "on one's way home",
    "pos": "phr.",
-   "key": "on-one-s-way-home",
+   "key": "on-one-s-way-home~3c84df10",
    "text": "on one's way home.",
    "ps": "ˌɔn wˈʌnz wˈA hˈOm .",
-   "file": "audio/w/on-one-s-way-home.mp3"
+   "file": "audio/w/on-one-s-way-home~3c84df10.mp3"
   },
   {
    "kind": "w",
@@ -395,10 +395,10 @@
    "kind": "w",
    "w": "be ready to do sth.",
    "pos": "",
-   "key": "be-ready-to-do-sth",
+   "key": "be-ready-to-do-sth~cde7da12",
    "text": "be ready to do something.",
    "ps": "bi ɹˈɛdi tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/be-ready-to-do-sth.mp3"
+   "file": "audio/w/be-ready-to-do-sth~cde7da12.mp3"
   },
   {
    "kind": "w",
@@ -422,28 +422,28 @@
    "kind": "w",
    "w": "What is ... like? ……",
    "pos": "",
-   "key": "what-is-like",
+   "key": "what-is-like~dc92530d",
    "text": "What is something like?",
    "ps": "wˌʌt ɪz sˈʌmθˌɪŋ lˈIk ?",
-   "file": "audio/w/what-is-like.mp3"
+   "file": "audio/w/what-is-like~dc92530d.mp3"
   },
   {
    "kind": "w",
    "w": "welcome to ...",
    "pos": "",
-   "key": "welcome-to",
+   "key": "welcome-to~5c6db80e",
    "text": "welcome to.",
    "ps": "wˈɛlkəm tu .",
-   "file": "audio/w/welcome-to.mp3"
+   "file": "audio/w/welcome-to~5c6db80e.mp3"
   },
   {
    "kind": "w",
    "w": "show sb. around",
    "pos": "",
-   "key": "show-sb-around",
+   "key": "show-sb-around~ae0c69be",
    "text": "show somebody around.",
    "ps": "ʃˈO sˈʌmbədi əɹˈWnd .",
-   "file": "audio/w/show-sb-around.mp3"
+   "file": "audio/w/show-sb-around~ae0c69be.mp3"
   },
   {
    "kind": "w",
@@ -485,10 +485,10 @@
    "kind": "w",
    "w": "on one's way home",
    "pos": "",
-   "key": "on-one-s-way-home",
+   "key": "on-one-s-way-home~3c84df10",
    "text": "on one's way home.",
    "ps": "ˌɔn wˈʌnz wˈA hˈOm .",
-   "file": "audio/w/on-one-s-way-home.mp3"
+   "file": "audio/w/on-one-s-way-home~3c84df10.mp3"
   },
   {
    "kind": "w",
@@ -557,10 +557,10 @@
    "kind": "w",
    "w": "take ... outside",
    "pos": "phr.",
-   "key": "take-outside",
+   "key": "take-outside~5891c91f",
    "text": "take something outside.",
    "ps": "tˈAk sˈʌmθˌɪŋ ˌWtsˈId .",
-   "file": "audio/w/take-outside.mp3"
+   "file": "audio/w/take-outside~5891c91f.mp3"
   },
   {
    "kind": "w",
@@ -584,19 +584,19 @@
    "kind": "w",
    "w": "it takes sb + 时间",
    "pos": "phr.",
-   "key": "it-takes-sb",
+   "key": "it-takes-sb~0c8f039d",
    "text": "it takes somebody, time.",
    "ps": "ɪt tˈAks sˈʌmbədi , tˈIm .",
-   "file": "audio/w/it-takes-sb.mp3"
+   "file": "audio/w/it-takes-sb~0c8f039d.mp3"
   },
   {
    "kind": "w",
    "w": "on one's way",
    "pos": "phr.",
-   "key": "on-one-s-way",
+   "key": "on-one-s-way~7fc0c5d1",
    "text": "on one's way.",
    "ps": "ˌɔn wˈʌnz wˈA .",
-   "file": "audio/w/on-one-s-way.mp3"
+   "file": "audio/w/on-one-s-way~7fc0c5d1.mp3"
   },
   {
    "kind": "w",
@@ -629,10 +629,10 @@
    "kind": "w",
    "w": "let's do sth",
    "pos": "phr.",
-   "key": "let-s-do-sth",
+   "key": "let-s-do-sth~4e106b80",
    "text": "let's do something.",
    "ps": "lˈɛts dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/let-s-do-sth.mp3"
+   "file": "audio/w/let-s-do-sth~4e106b80.mp3"
   },
   {
    "kind": "w",
@@ -656,10 +656,10 @@
    "kind": "w",
    "w": "spend + 时间 + doing sth",
    "pos": "phr.",
-   "key": "spend-doing-sth",
+   "key": "spend-doing-sth~1c993ec8",
    "text": "spend, time, doing something.",
    "ps": "spˈɛnd , tˈIm , dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/spend-doing-sth.mp3"
+   "file": "audio/w/spend-doing-sth~1c993ec8.mp3"
   },
   {
    "kind": "w",
@@ -710,10 +710,10 @@
    "kind": "w",
    "w": "the answer to ...",
    "pos": "phr.",
-   "key": "the-answer-to",
-   "text": "the answer to.",
-   "ps": "ði ˈænsəɹ tu .",
-   "file": "audio/w/the-answer-to.mp3"
+   "key": "the-answer-to~5276a7b9",
+   "text": "the answer to something.",
+   "ps": "ði ˈænsəɹ tə sˈʌmθˌɪŋ .",
+   "file": "audio/w/the-answer-to~5276a7b9.mp3"
   },
   {
    "kind": "w",
@@ -782,10 +782,10 @@
    "kind": "w",
    "w": "Why not do sth.?",
    "pos": "",
-   "key": "why-not-do-sth",
+   "key": "why-not-do-sth~2d7b5f0f",
    "text": "Why not do something?",
    "ps": "wˌI nˌɑt dˈu sˈʌmθˌɪŋ ?",
-   "file": "audio/w/why-not-do-sth.mp3"
+   "file": "audio/w/why-not-do-sth~2d7b5f0f.mp3"
   },
   {
    "kind": "w",
@@ -800,10 +800,10 @@
    "kind": "w",
    "w": "It takes sb. +",
    "pos": "",
-   "key": "it-takes-sb",
+   "key": "it-takes-sb~57ec3844",
    "text": "It takes somebody.",
    "ps": "ˌɪt tˈAks sˈʌmbədi .",
-   "file": "audio/w/it-takes-sb.mp3"
+   "file": "audio/w/it-takes-sb~57ec3844.mp3"
   },
   {
    "kind": "w",
@@ -827,10 +827,10 @@
    "kind": "w",
    "w": "spend time doing sth.",
    "pos": "",
-   "key": "spend-time-doing-sth",
+   "key": "spend-time-doing-sth~06067970",
    "text": "spend time doing something.",
    "ps": "spˈɛnd tˈIm dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/spend-time-doing-sth.mp3"
+   "file": "audio/w/spend-time-doing-sth~06067970.mp3"
   },
   {
    "kind": "w",
@@ -845,10 +845,10 @@
    "kind": "w",
    "w": "the answer to ... ……",
    "pos": "",
-   "key": "the-answer-to",
+   "key": "the-answer-to~8490ab9b",
    "text": "the answer to something.",
    "ps": "ði ˈænsəɹ tə sˈʌmθˌɪŋ .",
-   "file": "audio/w/the-answer-to.mp3"
+   "file": "audio/w/the-answer-to~8490ab9b.mp3"
   },
   {
    "kind": "w",
@@ -863,10 +863,10 @@
    "kind": "w",
    "w": "find time to do sth.",
    "pos": "",
-   "key": "find-time-to-do-sth",
+   "key": "find-time-to-do-sth~785df802",
    "text": "find time to do something.",
    "ps": "fˈInd tˈIm tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/find-time-to-do-sth.mp3"
+   "file": "audio/w/find-time-to-do-sth~785df802.mp3"
   },
   {
    "kind": "w",
@@ -926,19 +926,19 @@
    "kind": "w",
    "w": "on one's own",
    "pos": "phr.",
-   "key": "on-one-s-own",
+   "key": "on-one-s-own~5cc611e2",
    "text": "on one's own.",
    "ps": "ˌɔn wˈʌnz ˈOn .",
-   "file": "audio/w/on-one-s-own.mp3"
+   "file": "audio/w/on-one-s-own~5cc611e2.mp3"
   },
   {
    "kind": "w",
    "w": "here comes ...",
    "pos": "phr.",
-   "key": "here-comes",
+   "key": "here-comes~b7733764",
    "text": "here comes.",
    "ps": "hˈɪɹ kˈʌmz .",
-   "file": "audio/w/here-comes.mp3"
+   "file": "audio/w/here-comes~b7733764.mp3"
   },
   {
    "kind": "w",
@@ -1016,10 +1016,10 @@
    "kind": "w",
    "w": "keep ... clean and tidy",
    "pos": "phr.",
-   "key": "keep-clean-and-tidy",
+   "key": "keep-clean-and-tidy~e6e65e62",
    "text": "keep something clean and tidy.",
    "ps": "kˈip sˈʌmθˌɪŋ klˈin ænd tˈIdi .",
-   "file": "audio/w/keep-clean-and-tidy.mp3"
+   "file": "audio/w/keep-clean-and-tidy~e6e65e62.mp3"
   },
   {
    "kind": "w",
@@ -1124,10 +1124,10 @@
    "kind": "w",
    "w": "free-time",
    "pos": "adj.",
-   "key": "free-time",
+   "key": "free-time~ea89c1e3",
    "text": "free-time.",
    "ps": "fɹˌitˈIm .",
-   "file": "audio/w/free-time.mp3"
+   "file": "audio/w/free-time~ea89c1e3.mp3"
   },
   {
    "kind": "w",
@@ -1250,10 +1250,10 @@
    "kind": "w",
    "w": "on one's own",
    "pos": "",
-   "key": "on-one-s-own",
+   "key": "on-one-s-own~5cc611e2",
    "text": "on one's own.",
    "ps": "ˌɔn wˈʌnz ˈOn .",
-   "file": "audio/w/on-one-s-own.mp3"
+   "file": "audio/w/on-one-s-own~5cc611e2.mp3"
   },
   {
    "kind": "w",
@@ -1286,10 +1286,10 @@
    "kind": "w",
    "w": "turn to sb. for help",
    "pos": "",
-   "key": "turn-to-sb-for-help",
+   "key": "turn-to-sb-for-help~018e81e8",
    "text": "turn to somebody for help.",
    "ps": "tˈɜɹn tə sˈʌmbədi fɔɹ hˈɛlp .",
-   "file": "audio/w/turn-to-sb-for-help.mp3"
+   "file": "audio/w/turn-to-sb-for-help~018e81e8.mp3"
   },
   {
    "kind": "w",
@@ -1358,10 +1358,10 @@
    "kind": "w",
    "w": "13-year-old",
    "pos": "adj.",
-   "key": "13-year-old",
+   "key": "13-year-old~4a4cd6a1",
    "text": "13-year-old.",
    "ps": "θˌɜɹtˈin jˈɪɹ ˈOld .",
-   "file": "audio/w/13-year-old.mp3"
+   "file": "audio/w/13-year-old~4a4cd6a1.mp3"
   },
   {
    "kind": "w",
@@ -1475,10 +1475,10 @@
    "kind": "w",
    "w": "tell sb that ...",
    "pos": "phr.",
-   "key": "tell-sb-that",
+   "key": "tell-sb-that~9d29f88a",
    "text": "tell somebody that.",
    "ps": "tˈɛl sˈʌmbədi ðˈæt .",
-   "file": "audio/w/tell-sb-that.mp3"
+   "file": "audio/w/tell-sb-that~9d29f88a.mp3"
   },
   {
    "kind": "w",
@@ -1511,10 +1511,10 @@
    "kind": "w",
    "w": "on Sunday",
    "pos": "phr.",
-   "key": "on-sunday",
+   "key": "on-sunday~932c53ec",
    "text": "on Sunday.",
    "ps": "ˌɔn sˈʌndˌA .",
-   "file": "audio/w/on-sunday.mp3"
+   "file": "audio/w/on-sunday~932c53ec.mp3"
   },
   {
    "kind": "w",
@@ -1601,10 +1601,10 @@
    "kind": "w",
    "w": "show one's thanks to sb",
    "pos": "phr.",
-   "key": "show-one-s-thanks-to-sb",
+   "key": "show-one-s-thanks-to-sb~1a44da41",
    "text": "show one's thanks to somebody.",
    "ps": "ʃˈO wˈʌnz θˈæŋks tə sˈʌmbədi .",
-   "file": "audio/w/show-one-s-thanks-to-sb.mp3"
+   "file": "audio/w/show-one-s-thanks-to-sb~1a44da41.mp3"
   },
   {
    "kind": "w",
@@ -1682,10 +1682,10 @@
    "kind": "w",
    "w": "decide to do sth.",
    "pos": "",
-   "key": "decide-to-do-sth",
+   "key": "decide-to-do-sth~df268988",
    "text": "decide to do something.",
    "ps": "dəsˈId tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/decide-to-do-sth.mp3"
+   "file": "audio/w/decide-to-do-sth~df268988.mp3"
   },
   {
    "kind": "w",
@@ -1700,19 +1700,19 @@
    "kind": "w",
    "w": "be useful to sb.",
    "pos": "",
-   "key": "be-useful-to-sb",
+   "key": "be-useful-to-sb~64fcd29a",
    "text": "be useful to somebody.",
    "ps": "bi jˈusfᵊl tə sˈʌmbədi .",
-   "file": "audio/w/be-useful-to-sb.mp3"
+   "file": "audio/w/be-useful-to-sb~64fcd29a.mp3"
   },
   {
    "kind": "w",
    "w": "show one's thanks to sb.",
    "pos": "",
-   "key": "show-one-s-thanks-to-sb",
+   "key": "show-one-s-thanks-to-sb~c963dcbd",
    "text": "show one's thanks to somebody.",
    "ps": "ʃˈO wˈʌnz θˈæŋks tə sˈʌmbədi .",
-   "file": "audio/w/show-one-s-thanks-to-sb.mp3"
+   "file": "audio/w/show-one-s-thanks-to-sb~c963dcbd.mp3"
   },
   {
    "kind": "w",
@@ -1763,19 +1763,19 @@
    "kind": "w",
    "w": "meet one's needs",
    "pos": "phr.",
-   "key": "meet-one-s-needs",
+   "key": "meet-one-s-needs~9ffee121",
    "text": "meet one's needs.",
    "ps": "mˈit wˈʌnz nˈidz .",
-   "file": "audio/w/meet-one-s-needs.mp3"
+   "file": "audio/w/meet-one-s-needs~9ffee121.mp3"
   },
   {
    "kind": "w",
    "w": "depend on sb./sth. for sth.",
    "pos": "phr.",
-   "key": "depend-on-sb-sth-for-sth",
-   "text": "depend on somebody for something.",
-   "ps": "dəpˈɛnd ˌɔn sˈʌmbədi fɔɹ sˈʌmθˌɪŋ .",
-   "file": "audio/w/depend-on-sb-sth-for-sth.mp3"
+   "key": "depend-on-sb-sth-for-sth~3db880b5",
+   "text": "depend on somebody or something for something.",
+   "ps": "dəpˈɛnd ˌɔn sˈʌmbədi ɔɹ sˈʌmθˌɪŋ fɔɹ sˈʌmθˌɪŋ .",
+   "file": "audio/w/depend-on-sb-sth-for-sth~3db880b5.mp3"
   },
   {
    "kind": "w",
@@ -1934,19 +1934,19 @@
    "kind": "w",
    "w": "meet one's needs",
    "pos": "",
-   "key": "meet-one-s-needs",
+   "key": "meet-one-s-needs~9ffee121",
    "text": "meet one's needs.",
    "ps": "mˈit wˈʌnz nˈidz .",
-   "file": "audio/w/meet-one-s-needs.mp3"
+   "file": "audio/w/meet-one-s-needs~9ffee121.mp3"
   },
   {
    "kind": "w",
    "w": "depend on … for …",
    "pos": "",
-   "key": "depend-on-for",
-   "text": "depend on something for.",
-   "ps": "dəpˈɛnd ˌɔn sˈʌmθˌɪŋ fɔɹ .",
-   "file": "audio/w/depend-on-for.mp3"
+   "key": "depend-on-for~4896000b",
+   "text": "depend on something for something.",
+   "ps": "dəpˈɛnd ˌɔn sˈʌmθˌɪŋ fɔɹ sˈʌmθˌɪŋ .",
+   "file": "audio/w/depend-on-for~4896000b.mp3"
   },
   {
    "kind": "w",
@@ -2051,10 +2051,10 @@
    "kind": "w",
    "w": "depend on ... for ...",
    "pos": "phr.",
-   "key": "depend-on-for",
+   "key": "depend-on-for~7ea75433",
    "text": "depend on something for something.",
    "ps": "dəpˈɛnd ˌɔn sˈʌmθˌɪŋ fɔɹ sˈʌmθˌɪŋ .",
-   "file": "audio/w/depend-on-for.mp3"
+   "file": "audio/w/depend-on-for~7ea75433.mp3"
   },
   {
    "kind": "w",
@@ -2087,10 +2087,10 @@
    "kind": "w",
    "w": "be glad that ...",
    "pos": "phr.",
-   "key": "be-glad-that",
+   "key": "be-glad-that~06c34acd",
    "text": "be glad that.",
    "ps": "bi ɡlˈæd ðˈæt .",
-   "file": "audio/w/be-glad-that.mp3"
+   "file": "audio/w/be-glad-that~06c34acd.mp3"
   },
   {
    "kind": "w",
@@ -2204,10 +2204,10 @@
    "kind": "w",
    "w": "tell sb. how to do sth.",
    "pos": "phr.",
-   "key": "tell-sb-how-to-do-sth",
+   "key": "tell-sb-how-to-do-sth~034534e8",
    "text": "tell somebody how to do something.",
    "ps": "tˈɛl sˈʌmbədi hˌW tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/tell-sb-how-to-do-sth.mp3"
+   "file": "audio/w/tell-sb-how-to-do-sth~034534e8.mp3"
   },
   {
    "kind": "w",
@@ -2267,10 +2267,10 @@
    "kind": "w",
    "w": "not only ... but also ...",
    "pos": "phr.",
-   "key": "not-only-but-also",
-   "text": "not only something but also.",
-   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO .",
-   "file": "audio/w/not-only-but-also.mp3"
+   "key": "not-only-but-also~7e1ad356",
+   "text": "not only something but also something.",
+   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO sˈʌmθˌɪŋ .",
+   "file": "audio/w/not-only-but-also~7e1ad356.mp3"
   },
   {
    "kind": "w",
@@ -2612,7 +2612,7 @@
    "key": "ad525840",
    "text": "\"We read picture books, sing songs and play interesting games,\" Miss Honeybear tells her.",
    "file": "audio/s/jn-7-en-homework-2026/ad525840.mp3",
-   "ps": "“ wˌi ɹˈɛd pˈɪkʧəɹ bˈʊks , sˈɪŋ sˈɔŋz ænd plˈA ˈɪntɹəstɪŋ ɡˈAmz , ” mˈɪs hˈʌnɪbˌɛɹ tˈɛlz hˌɜɹ ."
+   "ps": "“ wˌi ɹˈid pˈɪkʧəɹ bˈʊks , sˈɪŋ sˈɔŋz ænd plˈA ˈɪntɹəstɪŋ ɡˈAmz , ” mˈɪs hˈʌnɪbˌɛɹ tˈɛlz hˌɜɹ ."
   },
   {
    "kind": "s",
@@ -2871,9 +2871,9 @@
    "sec": "sec-reading",
    "en": "Then here comes the question: ___△___",
    "key": "8e43b5e3",
-   "text": "Then here comes the question:.",
+   "text": "Then here comes the question: blank.",
    "file": "audio/s/jn-7-en-homework-2026/8e43b5e3.mp3",
-   "ps": "ðˈɛn hˈɪɹ kˈʌmz ðə kwˈɛsʧᵊn : ."
+   "ps": "ðˈɛn hˈɪɹ kˈʌmz ðə kwˈɛsʧᵊn : blˈæŋk ."
   },
   {
    "kind": "s",
@@ -3042,63 +3042,63 @@
    "sec": "sec-fill",
    "en": "He wants to be a writer (write) in the future.",
    "key": "f7dd6168",
-   "text": "He wants to be a writer (write) in the future.",
+   "text": "He wants to be a writer in the future.",
    "file": "audio/s/jn-7-en-homework-2026/f7dd6168.mp3",
-   "ps": "hˌi wˈɑnts tə bi ɐ ɹˈITəɹ ( ɹˈIt ) ɪn ðə fjˈuʧəɹ ."
+   "ps": "hˌi wˈɑnts tə bi ɐ ɹˈITəɹ ɪn ðə fjˈuʧəɹ ."
   },
   {
    "kind": "s",
    "sec": "sec-fill",
    "en": "In class, George's Chinese teacher talks (talk) about a writing competition (比赛).",
    "key": "24b01d0d",
-   "text": "In class, George's Chinese teacher talks (talk) about a writing competition.",
+   "text": "In class, George's Chinese teacher talks about a writing competition.",
    "file": "audio/s/jn-7-en-homework-2026/24b01d0d.mp3",
-   "ps": "ɪn klˈæs , ʤˈɔɹʤᵻz ʧˌInˈiz tˈiʧəɹ tˈɔks ( tˈɔk ) əbˈWt ɐ ɹˈITɪŋ kˌɑmpətˈɪʃən ."
+   "ps": "ɪn klˈæs , ʤˈɔɹʤᵻz ʧˌInˈiz tˈiʧəɹ tˈɔks əbˈWt ɐ ɹˈITɪŋ kˌɑmpətˈɪʃən ."
   },
   {
    "kind": "s",
    "sec": "sec-fill",
    "en": "She wants her students to write stories (story) for it.",
    "key": "8e12fdb0",
-   "text": "She wants her students to write stories (story) for it.",
+   "text": "She wants her students to write stories for it.",
    "file": "audio/s/jn-7-en-homework-2026/8e12fdb0.mp3",
-   "ps": "ʃˌi wˈɑnts hɜɹ stˈudᵊnts tə ɹˈIt stˈɔɹiz ( stˈɔɹi ) fɔɹ ɪt ."
+   "ps": "ʃˌi wˈɑnts hɜɹ stˈudᵊnts tə ɹˈIt stˈɔɹiz fɔɹ ɪt ."
   },
   {
    "kind": "s",
    "sec": "sec-fill",
    "en": "George is interested (interest) in writing.",
    "key": "575da9c7",
-   "text": "George is interested (interest) in writing.",
+   "text": "George is interested in writing.",
    "file": "audio/s/jn-7-en-homework-2026/575da9c7.mp3",
-   "ps": "ʤˈɔɹʤ ɪz ˈɪntɹəstᵻd ( ˈɪntɹəst ) ɪn ɹˈITɪŋ ."
+   "ps": "ʤˈɔɹʤ ɪz ˈɪntɹəstᵻd ɪn ɹˈITɪŋ ."
   },
   {
    "kind": "s",
    "sec": "sec-fill",
    "en": "Soon he writes an exciting (excite) story and gives it to his teacher.",
    "key": "5311b750",
-   "text": "Soon he writes an exciting (excite) story and gives it to his teacher.",
+   "text": "Soon he writes an exciting story and gives it to his teacher.",
    "file": "audio/s/jn-7-en-homework-2026/5311b750.mp3",
-   "ps": "sˈun hi ɹˈIts ɐn ɪksˈITɪŋ ( ɪksˈIt ) stˈɔɹi ænd ɡˈɪvz ɪt tə hɪz tˈiʧəɹ ."
+   "ps": "sˈun hi ɹˈIts ɐn ɪksˈITɪŋ stˈɔɹi ænd ɡˈɪvz ɪt tə hɪz tˈiʧəɹ ."
   },
   {
    "kind": "s",
    "sec": "sec-fill",
    "en": "After a week, the teacher tells (tell) George that he wins (赢) the competition.",
    "key": "d54687ad",
-   "text": "After a week, the teacher tells (tell) George that he wins the competition.",
+   "text": "After a week, the teacher tells George that he wins the competition.",
    "file": "audio/s/jn-7-en-homework-2026/d54687ad.mp3",
-   "ps": "ˈæftəɹ ɐ wˈik , ðə tˈiʧəɹ tˈɛlz ( tˈɛl ) ʤˈɔɹʤ ðæt hi wˈɪnz ðə kˌɑmpətˈɪʃən ."
+   "ps": "ˈæftəɹ ɐ wˈik , ðə tˈiʧəɹ tˈɛlz ʤˈɔɹʤ ðæt hi wˈɪnz ðə kˌɑmpətˈɪʃən ."
   },
   {
    "kind": "s",
    "sec": "sec-fill",
    "en": "George's classmates ask him (he) how to write a good story.",
    "key": "3f7add8c",
-   "text": "George's classmates ask him (he) how to write a good story.",
+   "text": "George's classmates ask him how to write a good story.",
    "file": "audio/s/jn-7-en-homework-2026/3f7add8c.mp3",
-   "ps": "ʤˈɔɹʤᵻz klˈæsmˌAts ˈæsk hˌɪm ( hi ) hˌW tə ɹˈIt ɐ ɡˈʊd stˈɔɹi ."
+   "ps": "ʤˈɔɹʤᵻz klˈæsmˌAts ˈæsk hˌɪm hˌW tə ɹˈIt ɐ ɡˈʊd stˈɔɹi ."
   },
   {
    "kind": "s",
@@ -3114,18 +3114,18 @@
    "sec": "sec-fill",
    "en": "His (he) classmates are happy and they say, \"All of us want to go (go)!\"",
    "key": "7ef2832a",
-   "text": "His (he) classmates are happy and they say, \"All of us want to go (go)!\"",
+   "text": "His classmates are happy and they say, \"All of us want to go!\"",
    "file": "audio/s/jn-7-en-homework-2026/7ef2832a.mp3",
-   "ps": "hˌɪz ( hi ) klˈæsmˌAts ɑɹ hˈæpi ænd ðA sˈA , “ ˈɔl ʌv ˌʌs wˈɑnt tə ɡˌO ( ɡˌO ) ! ”"
+   "ps": "hˌɪz klˈæsmˌAts ɑɹ hˈæpi ænd ðA sˈA , “ ˈɔl ʌv ˌʌs wˈɑnt tə ɡˌO ! ”"
   },
   {
    "kind": "s",
    "sec": "sec-fill",
    "en": "On Sunday, there are (be) about twenty children in George's house.",
    "key": "cdf8eda3",
-   "text": "On Sunday, there are (be) about twenty children in George's house.",
+   "text": "On Sunday, there are about twenty children in George's house.",
    "file": "audio/s/jn-7-en-homework-2026/cdf8eda3.mp3",
-   "ps": "ˌɔn sˈʌndˌA , ðɛɹ ɑɹ ( bi ) əbˈWt twˈɛnti ʧˈɪldɹᵊn ɪn ʤˈɔɹʤᵻz hˈWs ."
+   "ps": "ˌɔn sˈʌndˌA , ðɛɹ ɑɹ əbˈWt twˈɛnti ʧˈɪldɹᵊn ɪn ʤˈɔɹʤᵻz hˈWs ."
   },
   {
    "kind": "s",
@@ -3141,9 +3141,9 @@
    "sec": "sec-fill",
    "en": "His classmates think the club is useful (use) to them.",
    "key": "ff208959",
-   "text": "His classmates think the club is useful (use) to them.",
+   "text": "His classmates think the club is useful to them.",
    "file": "audio/s/jn-7-en-homework-2026/ff208959.mp3",
-   "ps": "hˌɪz klˈæsmˌAts θˈɪŋk ðə klˈʌb ɪz jˈusfᵊl ( jˈus ) tə ðˌɛm ."
+   "ps": "hˌɪz klˈæsmˌAts θˈɪŋk ðə klˈʌb ɪz jˈusfᵊl tə ðˌɛm ."
   },
   {
    "kind": "s",

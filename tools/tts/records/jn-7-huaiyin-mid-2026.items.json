@@ -17,10 +17,10 @@
    "kind": "w",
    "w": "... years old",
    "pos": "phr.",
-   "key": "years-old",
+   "key": "years-old~1ebba136",
    "text": "something years old.",
    "ps": "sˈʌmθˌɪŋ jˈɪɹz ˈOld .",
-   "file": "audio/w/years-old.mp3"
+   "file": "audio/w/years-old~1ebba136.mp3"
   },
   {
    "kind": "w",
@@ -188,10 +188,10 @@
    "kind": "w",
    "w": "PE",
    "pos": "n.",
-   "key": "pe",
+   "key": "pe~2c0000fe",
    "text": "PE.",
    "ps": "pˌiˈi .",
-   "file": "audio/w/pe.mp3"
+   "file": "audio/w/pe~2c0000fe.mp3"
   },
   {
    "kind": "w",
@@ -305,10 +305,10 @@
    "kind": "w",
    "w": "have ... in common",
    "pos": "",
-   "key": "have-in-common",
+   "key": "have-in-common~2ab9402d",
    "text": "have something in common.",
    "ps": "hæv sˈʌmθˌɪŋ ɪn kˈɑmən .",
-   "file": "audio/w/have-in-common.mp3"
+   "file": "audio/w/have-in-common~2ab9402d.mp3"
   },
   {
    "kind": "w",
@@ -359,10 +359,10 @@
    "kind": "w",
    "w": "help sb. do sth.",
    "pos": "phr.",
-   "key": "help-sb-do-sth",
+   "key": "help-sb-do-sth~96e55871",
    "text": "help somebody do something.",
    "ps": "hˈɛlp sˈʌmbədi dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/help-sb-do-sth.mp3"
+   "file": "audio/w/help-sb-do-sth~96e55871.mp3"
   },
   {
    "kind": "w",
@@ -503,10 +503,10 @@
    "kind": "w",
    "w": "make sth. happy",
    "pos": "phr.",
-   "key": "make-sth-happy",
+   "key": "make-sth-happy~960fad06",
    "text": "make something happy.",
    "ps": "mˌAk sˈʌmθˌɪŋ hˈæpi .",
-   "file": "audio/w/make-sth-happy.mp3"
+   "file": "audio/w/make-sth-happy~960fad06.mp3"
   },
   {
    "kind": "w",
@@ -1142,10 +1142,10 @@
    "kind": "w",
    "w": "learn ... from ...",
    "pos": "phr.",
-   "key": "learn-from",
+   "key": "learn-from~fe58d697",
    "text": "learn something from something.",
    "ps": "lˈɜɹn sˈʌmθˌɪŋ fɹʌm sˈʌmθˌɪŋ .",
-   "file": "audio/w/learn-from.mp3"
+   "file": "audio/w/learn-from~fe58d697.mp3"
   },
   {
    "kind": "w",
@@ -1196,10 +1196,10 @@
    "kind": "w",
    "w": "get ... from ...",
    "pos": "phr.",
-   "key": "get-from",
+   "key": "get-from~43d32e59",
    "text": "get something from something.",
    "ps": "ɡɛt sˈʌmθˌɪŋ fɹʌm sˈʌmθˌɪŋ .",
-   "file": "audio/w/get-from.mp3"
+   "file": "audio/w/get-from~43d32e59.mp3"
   },
   {
    "kind": "w",
@@ -1286,10 +1286,10 @@
    "kind": "w",
    "w": "pass ... to ...",
    "pos": "phr.",
-   "key": "pass-to",
+   "key": "pass-to~6813eef1",
    "text": "pass something to something.",
    "ps": "pˈæs sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
-   "file": "audio/w/pass-to.mp3"
+   "file": "audio/w/pass-to~6813eef1.mp3"
   },
   {
    "kind": "w",
@@ -1448,10 +1448,10 @@
    "kind": "w",
    "w": "pass ... to ...",
    "pos": "",
-   "key": "pass-to",
+   "key": "pass-to~6813eef1",
    "text": "pass something to something.",
    "ps": "pˈæs sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
-   "file": "audio/w/pass-to.mp3"
+   "file": "audio/w/pass-to~6813eef1.mp3"
   },
   {
    "kind": "w",
@@ -1898,10 +1898,10 @@
    "kind": "w",
    "w": "Nice to meet you.",
    "pos": "phr.",
-   "key": "nice-to-meet-you",
+   "key": "nice-to-meet-you~a3d72107",
    "text": "Nice to meet you.",
    "ps": "nˈIs tə mˈit ju .",
-   "file": "audio/w/nice-to-meet-you.mp3"
+   "file": "audio/w/nice-to-meet-you~a3d72107.mp3"
   },
   {
    "kind": "w",
@@ -1961,19 +1961,19 @@
    "kind": "w",
    "w": "What about you?",
    "pos": "phr.",
-   "key": "what-about-you",
+   "key": "what-about-you~7aa8c476",
    "text": "What about you?",
    "ps": "wˌʌt əbˈWt ju ?",
-   "file": "audio/w/what-about-you.mp3"
+   "file": "audio/w/what-about-you~7aa8c476.mp3"
   },
   {
    "kind": "w",
    "w": "like ... best",
    "pos": "phr.",
-   "key": "like-best",
+   "key": "like-best~6135f54e",
    "text": "like something best.",
    "ps": "lˈIk sˈʌmθˌɪŋ bˈɛst .",
-   "file": "audio/w/like-best.mp3"
+   "file": "audio/w/like-best~6135f54e.mp3"
   },
   {
    "kind": "w",
@@ -2042,10 +2042,10 @@
    "kind": "w",
    "w": "Nice to meet you too.",
    "pos": "",
-   "key": "nice-to-meet-you-too",
+   "key": "nice-to-meet-you-too~80b8c141",
    "text": "Nice to meet you too.",
    "ps": "nˈIs tə mˈit ju tˈu .",
-   "file": "audio/w/nice-to-meet-you-too.mp3"
+   "file": "audio/w/nice-to-meet-you-too~80b8c141.mp3"
   },
   {
    "kind": "w",
@@ -2096,10 +2096,10 @@
    "kind": "w",
    "w": "PE",
    "pos": "",
-   "key": "pe",
+   "key": "pe~2c0000fe",
    "text": "PE.",
    "ps": "pˌiˈi .",
-   "file": "audio/w/pe.mp3"
+   "file": "audio/w/pe~2c0000fe.mp3"
   },
   {
    "kind": "w",
@@ -2186,10 +2186,10 @@
    "kind": "w",
    "w": "buy sb. sth.",
    "pos": "phr.",
-   "key": "buy-sb-sth",
+   "key": "buy-sb-sth~6b33845b",
    "text": "buy somebody something.",
    "ps": "bˈI sˈʌmbədi sˈʌmθˌɪŋ .",
-   "file": "audio/w/buy-sb-sth.mp3"
+   "file": "audio/w/buy-sb-sth~6b33845b.mp3"
   },
   {
    "kind": "w",
@@ -2213,10 +2213,10 @@
    "kind": "w",
    "w": "find sb. doing sth.",
    "pos": "phr.",
-   "key": "find-sb-doing-sth",
+   "key": "find-sb-doing-sth~d2fd9b79",
    "text": "find somebody doing something.",
    "ps": "fˈInd sˈʌmbədi dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/find-sb-doing-sth.mp3"
+   "file": "audio/w/find-sb-doing-sth~d2fd9b79.mp3"
   },
   {
    "kind": "w",
@@ -2240,10 +2240,10 @@
    "kind": "w",
    "w": "be in ... clothes",
    "pos": "phr.",
-   "key": "be-in-clothes",
+   "key": "be-in-clothes~065c7649",
    "text": "be in something clothes.",
    "ps": "bi ɪn sˈʌmθˌɪŋ klˈOðz .",
-   "file": "audio/w/be-in-clothes.mp3"
+   "file": "audio/w/be-in-clothes~065c7649.mp3"
   },
   {
    "kind": "w",
@@ -2267,10 +2267,10 @@
    "kind": "w",
    "w": "give sth. to sb.",
    "pos": "phr.",
-   "key": "give-sth-to-sb",
+   "key": "give-sth-to-sb~e5c364fb",
    "text": "give something to somebody.",
    "ps": "ɡˈɪv sˈʌmθˌɪŋ tə sˈʌmbədi .",
-   "file": "audio/w/give-sth-to-sb.mp3"
+   "file": "audio/w/give-sth-to-sb~e5c364fb.mp3"
   },
   {
    "kind": "w",
@@ -2321,19 +2321,19 @@
    "kind": "w",
    "w": "would like to do sth.",
    "pos": "phr.",
-   "key": "would-like-to-do-sth",
+   "key": "would-like-to-do-sth~e6a1561c",
    "text": "would like to do something.",
    "ps": "wʊd lˈIk tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/would-like-to-do-sth.mp3"
+   "file": "audio/w/would-like-to-do-sth~e6a1561c.mp3"
   },
   {
    "kind": "w",
    "w": "buy sth. for sb.",
    "pos": "phr.",
-   "key": "buy-sth-for-sb",
+   "key": "buy-sth-for-sb~e26644c6",
    "text": "buy something for somebody.",
    "ps": "bˈI sˈʌmθˌɪŋ fɔɹ sˈʌmbədi .",
-   "file": "audio/w/buy-sth-for-sb.mp3"
+   "file": "audio/w/buy-sth-for-sb~e26644c6.mp3"
   },
   {
    "kind": "w",
@@ -2393,10 +2393,10 @@
    "kind": "w",
    "w": "make sb. feel + adj.",
    "pos": "phr.",
-   "key": "make-sb-feel-adj",
+   "key": "make-sb-feel-adj~adbcbab4",
    "text": "make somebody feel.",
    "ps": "mˌAk sˈʌmbədi fˈil .",
-   "file": "audio/w/make-sb-feel-adj.mp3"
+   "file": "audio/w/make-sb-feel-adj~adbcbab4.mp3"
   },
   {
    "kind": "w",
@@ -2555,10 +2555,10 @@
    "kind": "w",
    "w": "Canada",
    "pos": "n.",
-   "key": "canada",
+   "key": "canada~5cf10bfb",
    "text": "Canada.",
    "ps": "kˈænədə .",
-   "file": "audio/w/canada.mp3"
+   "file": "audio/w/canada~5cf10bfb.mp3"
   },
   {
    "kind": "w",
@@ -2636,10 +2636,10 @@
    "kind": "w",
    "w": "put ... in ...",
    "pos": "phr.",
-   "key": "put-in",
+   "key": "put-in~4c4c30f9",
    "text": "put something in something.",
    "ps": "pˌʊt sˈʌmθˌɪŋ ɪn sˈʌmθˌɪŋ .",
-   "file": "audio/w/put-in.mp3"
+   "file": "audio/w/put-in~4c4c30f9.mp3"
   },
   {
    "kind": "w",
@@ -2726,10 +2726,10 @@
    "kind": "w",
    "w": "show one's ideas",
    "pos": "phr.",
-   "key": "show-one-s-ideas",
+   "key": "show-one-s-ideas~306f644e",
    "text": "show one's ideas.",
    "ps": "ʃˈO wˈʌnz Idˈiəz .",
-   "file": "audio/w/show-one-s-ideas.mp3"
+   "file": "audio/w/show-one-s-ideas~306f644e.mp3"
   },
   {
    "kind": "w",
@@ -2744,10 +2744,10 @@
    "kind": "w",
    "w": "Canada",
    "pos": "",
-   "key": "canada",
+   "key": "canada~5cf10bfb",
    "text": "Canada.",
    "ps": "kˈænədə .",
-   "file": "audio/w/canada.mp3"
+   "file": "audio/w/canada~5cf10bfb.mp3"
   },
   {
    "kind": "w",
@@ -2879,19 +2879,19 @@
    "kind": "w",
    "w": "How old ...? ……",
    "pos": "",
-   "key": "how-old",
-   "text": "How old something?",
-   "ps": "hˌW ˈOld sˈʌmθˌɪŋ ?",
-   "file": "audio/w/how-old.mp3"
+   "key": "how-old~043b1409",
+   "text": "How old?",
+   "ps": "hˌW ˈOld ?",
+   "file": "audio/w/how-old~043b1409.mp3"
   },
   {
    "kind": "w",
    "w": "ping-pong",
    "pos": "",
-   "key": "ping-pong",
+   "key": "ping-pong~fe41768e",
    "text": "ping-pong.",
    "ps": "pˈɪŋpˌɔŋ .",
-   "file": "audio/w/ping-pong.mp3"
+   "file": "audio/w/ping-pong~fe41768e.mp3"
   },
   {
    "kind": "w",
@@ -2951,10 +2951,10 @@
    "kind": "w",
    "w": "tell sb. something about …",
    "pos": "phr.",
-   "key": "tell-sb-something-about",
+   "key": "tell-sb-something-about~80b7d9b2",
    "text": "tell somebody something about.",
    "ps": "tˈɛl sˈʌmbədi sˈʌmθˌɪŋ əbˈWt .",
-   "file": "audio/w/tell-sb-something-about.mp3"
+   "file": "audio/w/tell-sb-something-about~80b7d9b2.mp3"
   },
   {
    "kind": "w",
@@ -2987,10 +2987,10 @@
    "kind": "w",
    "w": "make sb. laugh",
    "pos": "phr.",
-   "key": "make-sb-laugh",
+   "key": "make-sb-laugh~758f780f",
    "text": "make somebody laugh.",
    "ps": "mˌAk sˈʌmbədi lˈæf .",
-   "file": "audio/w/make-sb-laugh.mp3"
+   "file": "audio/w/make-sb-laugh~758f780f.mp3"
   },
   {
    "kind": "w",
@@ -3032,10 +3032,10 @@
    "kind": "w",
    "w": "like doing sth.",
    "pos": "phr.",
-   "key": "like-doing-sth",
+   "key": "like-doing-sth~55403fe6",
    "text": "like doing something.",
    "ps": "lˈIk dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/like-doing-sth.mp3"
+   "file": "audio/w/like-doing-sth~55403fe6.mp3"
   },
   {
    "kind": "w",
@@ -3050,10 +3050,10 @@
    "kind": "w",
    "w": "love doing sth.",
    "pos": "phr.",
-   "key": "love-doing-sth",
+   "key": "love-doing-sth~a86aef4f",
    "text": "love doing something.",
    "ps": "lˈʌv dˈuɪŋ sˈʌmθˌɪŋ .",
-   "file": "audio/w/love-doing-sth.mp3"
+   "file": "audio/w/love-doing-sth~a86aef4f.mp3"
   },
   {
    "kind": "w",
@@ -3113,19 +3113,19 @@
    "kind": "w",
    "w": "hope to do sth.",
    "pos": "phr.",
-   "key": "hope-to-do-sth",
+   "key": "hope-to-do-sth~9032cc92",
    "text": "hope to do something.",
    "ps": "hˈOp tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/hope-to-do-sth.mp3"
+   "file": "audio/w/hope-to-do-sth~9032cc92.mp3"
   },
   {
    "kind": "w",
    "w": "hear from sb.",
    "pos": "phr.",
-   "key": "hear-from-sb",
+   "key": "hear-from-sb~a534259e",
    "text": "hear from somebody.",
    "ps": "hˈɪɹ fɹʌm sˈʌmbədi .",
-   "file": "audio/w/hear-from-sb.mp3"
+   "file": "audio/w/hear-from-sb~a534259e.mp3"
   },
   {
    "kind": "w",
@@ -3158,10 +3158,10 @@
    "kind": "w",
    "w": "make sb. laugh",
    "pos": "",
-   "key": "make-sb-laugh",
+   "key": "make-sb-laugh~758f780f",
    "text": "make somebody laugh.",
    "ps": "mˌAk sˈʌmbədi lˈæf .",
-   "file": "audio/w/make-sb-laugh.mp3"
+   "file": "audio/w/make-sb-laugh~758f780f.mp3"
   },
   {
    "kind": "w",
@@ -3194,10 +3194,10 @@
    "kind": "w",
    "w": "like / love doing",
    "pos": "",
-   "key": "like-love-doing",
-   "text": "like.",
-   "ps": "lˈIk .",
-   "file": "audio/w/like-love-doing.mp3"
+   "key": "like-love-doing~f1d09782",
+   "text": "like or love doing.",
+   "ps": "lˈIk ɔɹ lˈʌv dˈuɪŋ .",
+   "file": "audio/w/like-love-doing~f1d09782.mp3"
   },
   {
    "kind": "w",
@@ -3257,10 +3257,10 @@
    "kind": "w",
    "w": "hear from sb.",
    "pos": "",
-   "key": "hear-from-sb",
+   "key": "hear-from-sb~a534259e",
    "text": "hear from somebody.",
    "ps": "hˈɪɹ fɹʌm sˈʌmbədi .",
-   "file": "audio/w/hear-from-sb.mp3"
+   "file": "audio/w/hear-from-sb~a534259e.mp3"
   },
   {
    "kind": "w",

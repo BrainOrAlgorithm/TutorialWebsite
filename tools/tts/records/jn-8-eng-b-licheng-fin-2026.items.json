@@ -27,10 +27,10 @@
    "kind": "w",
    "w": "show sb. around",
    "pos": "",
-   "key": "show-sb-around",
+   "key": "show-sb-around~ae0c69be",
    "text": "show somebody around.",
    "ps": "ʃˈO sˈʌmbədi əɹˈWnd .",
-   "file": "audio/w/show-sb-around.mp3"
+   "file": "audio/w/show-sb-around~ae0c69be.mp3"
   },
   {
    "kind": "w",
@@ -522,10 +522,10 @@
    "kind": "w",
    "w": "December",
    "pos": "n.",
-   "key": "december",
+   "key": "december~662dcc9e",
    "text": "December.",
    "ps": "disˈɛmbəɹ .",
-   "file": "audio/w/december.mp3"
+   "file": "audio/w/december~662dcc9e.mp3"
   },
   {
    "kind": "w",
@@ -594,10 +594,10 @@
    "kind": "w",
    "w": "watch sb. do sth.",
    "pos": "phr.",
-   "key": "watch-sb-do-sth",
+   "key": "watch-sb-do-sth~b7352717",
    "text": "watch somebody do something.",
    "ps": "wˈɑʧ sˈʌmbədi dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/watch-sb-do-sth.mp3"
+   "file": "audio/w/watch-sb-do-sth~b7352717.mp3"
   },
   {
    "kind": "w",
@@ -639,10 +639,10 @@
    "kind": "w",
    "w": "take sth. with you",
    "pos": "phr.",
-   "key": "take-sth-with-you",
+   "key": "take-sth-with-you~2046ccf6",
    "text": "take something with you.",
    "ps": "tˈAk sˈʌmθˌɪŋ wɪð ju .",
-   "file": "audio/w/take-sth-with-you.mp3"
+   "file": "audio/w/take-sth-with-you~2046ccf6.mp3"
   },
   {
    "kind": "w",
@@ -738,10 +738,10 @@
    "kind": "w",
    "w": "December",
    "pos": "",
-   "key": "december",
+   "key": "december~662dcc9e",
    "text": "December.",
    "ps": "disˈɛmbəɹ .",
-   "file": "audio/w/december.mp3"
+   "file": "audio/w/december~662dcc9e.mp3"
   },
   {
    "kind": "w",
@@ -882,10 +882,10 @@
    "kind": "w",
    "w": "mean a lot to sb.",
    "pos": "phr.",
-   "key": "mean-a-lot-to-sb",
+   "key": "mean-a-lot-to-sb~c1a5ccc8",
    "text": "mean a lot to somebody.",
    "ps": "mˈin ɐ lˈɑt tə sˈʌmbədi .",
-   "file": "audio/w/mean-a-lot-to-sb.mp3"
+   "file": "audio/w/mean-a-lot-to-sb~c1a5ccc8.mp3"
   },
   {
    "kind": "w",
@@ -972,10 +972,10 @@
    "kind": "w",
    "w": "use ... as",
    "pos": "phr.",
-   "key": "use-as",
+   "key": "use-as~d925e812",
    "text": "use something as something.",
    "ps": "jˈuz sˈʌmθˌɪŋ æz sˈʌmθˌɪŋ .",
-   "file": "audio/w/use-as.mp3"
+   "file": "audio/w/use-as~d925e812.mp3"
   },
   {
    "kind": "w",
@@ -1395,10 +1395,10 @@
    "kind": "w",
    "w": "freeze-dried",
    "pos": "adj.",
-   "key": "freeze-dried",
+   "key": "freeze-dried~888b0567",
    "text": "freeze-dried.",
    "ps": "fɹˈizdɹˌId .",
-   "file": "audio/w/freeze-dried.mp3"
+   "file": "audio/w/freeze-dried~888b0567.mp3"
   },
   {
    "kind": "w",
@@ -1503,10 +1503,10 @@
    "kind": "w",
    "w": "cause sth. to do",
    "pos": "phr.",
-   "key": "cause-sth-to-do",
+   "key": "cause-sth-to-do~9202bdd7",
    "text": "cause something to do.",
    "ps": "kˈɔz sˈʌmθˌɪŋ tə dˈu .",
-   "file": "audio/w/cause-sth-to-do.mp3"
+   "file": "audio/w/cause-sth-to-do~9202bdd7.mp3"
   },
   {
    "kind": "w",
@@ -1638,10 +1638,10 @@
    "kind": "w",
    "w": "move ... around",
    "pos": "phr.",
-   "key": "move-around",
+   "key": "move-around~5c0c7e0b",
    "text": "move something around.",
    "ps": "mˈuv sˈʌmθˌɪŋ əɹˈWnd .",
-   "file": "audio/w/move-around.mp3"
+   "file": "audio/w/move-around~5c0c7e0b.mp3"
   },
   {
    "kind": "w",
@@ -1665,10 +1665,10 @@
    "kind": "w",
    "w": "add ... to",
    "pos": "phr.",
-   "key": "add-to",
+   "key": "add-to~dd54f64b",
    "text": "add something to something.",
    "ps": "ˈæd sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
-   "file": "audio/w/add-to.mp3"
+   "file": "audio/w/add-to~dd54f64b.mp3"
   },
   {
    "kind": "w",
@@ -1676,17 +1676,17 @@
    "pos": "v.",
    "key": "catch",
    "text": "catch.",
-   "ps": "kˈɛʧ .",
+   "ps": "kˈæʧ .",
    "file": "audio/w/catch.mp3"
   },
   {
    "kind": "w",
    "w": "keep sth. + adj.",
    "pos": "phr.",
-   "key": "keep-sth-adj",
+   "key": "keep-sth-adj~e4cc67f1",
    "text": "keep something.",
    "ps": "kˈip sˈʌmθˌɪŋ .",
-   "file": "audio/w/keep-sth-adj.mp3"
+   "file": "audio/w/keep-sth-adj~e4cc67f1.mp3"
   },
   {
    "kind": "w",
@@ -1701,19 +1701,19 @@
    "kind": "w",
    "w": "make it possible for sb. to do",
    "pos": "phr.",
-   "key": "make-it-possible-for-sb-to-do",
+   "key": "make-it-possible-for-sb-to-do~9e073deb",
    "text": "make it possible for somebody to do.",
    "ps": "mˌAk ɪt pˈɑsəbᵊl fɔɹ sˈʌmbədi tə dˈu .",
-   "file": "audio/w/make-it-possible-for-sb-to-do.mp3"
+   "file": "audio/w/make-it-possible-for-sb-to-do~9e073deb.mp3"
   },
   {
    "kind": "w",
    "w": "fresh-made",
    "pos": "adj.",
-   "key": "fresh-made",
+   "key": "fresh-made~e7bbaa3b",
    "text": "fresh-made.",
    "ps": "fɹˈɛʃmˌAd .",
-   "file": "audio/w/fresh-made.mp3"
+   "file": "audio/w/fresh-made~e7bbaa3b.mp3"
   },
   {
    "kind": "w",
@@ -1863,10 +1863,10 @@
    "kind": "w",
    "w": "not only ... but also",
    "pos": "phr.",
-   "key": "not-only-but-also",
+   "key": "not-only-but-also~0f39b770",
    "text": "not only something but also.",
    "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO .",
-   "file": "audio/w/not-only-but-also.mp3"
+   "file": "audio/w/not-only-but-also~0f39b770.mp3"
   },
   {
    "kind": "w",
@@ -2061,10 +2061,10 @@
    "kind": "w",
    "w": "push sb. into doing",
    "pos": "phr.",
-   "key": "push-sb-into-doing",
+   "key": "push-sb-into-doing~5353a421",
    "text": "push somebody into doing.",
    "ps": "pˈʊʃ sˈʌmbədi ˈɪntu dˈuɪŋ .",
-   "file": "audio/w/push-sb-into-doing.mp3"
+   "file": "audio/w/push-sb-into-doing~5353a421.mp3"
   },
   {
    "kind": "w",
@@ -2124,19 +2124,19 @@
    "kind": "w",
    "w": "American",
    "pos": "adj.",
-   "key": "american",
+   "key": "american~ca62b05f",
    "text": "American.",
    "ps": "əmˈɛɹəkᵊn .",
-   "file": "audio/w/american.mp3"
+   "file": "audio/w/american~ca62b05f.mp3"
   },
   {
    "kind": "w",
    "w": "take sb. to",
    "pos": "phr.",
-   "key": "take-sb-to",
+   "key": "take-sb-to~f3126e84",
    "text": "take somebody to.",
    "ps": "tˈAk sˈʌmbədi tu .",
-   "file": "audio/w/take-sb-to.mp3"
+   "file": "audio/w/take-sb-to~f3126e84.mp3"
   },
   {
    "kind": "w",
@@ -2196,10 +2196,10 @@
    "kind": "w",
    "w": "want sb. to do",
    "pos": "phr.",
-   "key": "want-sb-to-do",
+   "key": "want-sb-to-do~f2428010",
    "text": "want somebody to do.",
    "ps": "wˈɑnt sˈʌmbədi tə dˈu .",
-   "file": "audio/w/want-sb-to-do.mp3"
+   "file": "audio/w/want-sb-to-do~f2428010.mp3"
   },
   {
    "kind": "w",
@@ -2223,10 +2223,10 @@
    "kind": "w",
    "w": "don't ... until",
    "pos": "phr.",
-   "key": "don-t-until",
+   "key": "don-t-until~6948fecb",
    "text": "don't something until.",
    "ps": "dˈOnt sˈʌmθˌɪŋ ˌʌntˈɪl .",
-   "file": "audio/w/don-t-until.mp3"
+   "file": "audio/w/don-t-until~6948fecb.mp3"
   },
   {
    "kind": "w",
@@ -2241,10 +2241,10 @@
    "kind": "w",
    "w": "it's time for",
    "pos": "phr.",
-   "key": "it-s-time-for",
+   "key": "it-s-time-for~f1e37ae8",
    "text": "it's time for.",
    "ps": "ɪts tˈIm fɔɹ .",
-   "file": "audio/w/it-s-time-for.mp3"
+   "file": "audio/w/it-s-time-for~f1e37ae8.mp3"
   },
   {
    "kind": "w",
@@ -2286,10 +2286,10 @@
    "kind": "w",
    "w": "send sb. to",
    "pos": "phr.",
-   "key": "send-sb-to",
+   "key": "send-sb-to~79105b1b",
    "text": "send somebody to.",
    "ps": "sˈɛnd sˈʌmbədi tu .",
-   "file": "audio/w/send-sb-to.mp3"
+   "file": "audio/w/send-sb-to~79105b1b.mp3"
   },
   {
    "kind": "w",
@@ -2304,10 +2304,10 @@
    "kind": "w",
    "w": "compare ... with",
    "pos": "phr.",
-   "key": "compare-with",
+   "key": "compare-with~f23fd632",
    "text": "compare something with something.",
    "ps": "kəmpˈɛɹ sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
-   "file": "audio/w/compare-with.mp3"
+   "file": "audio/w/compare-with~f23fd632.mp3"
   },
   {
    "kind": "w",
@@ -2331,10 +2331,10 @@
    "kind": "w",
    "w": "let sb. do",
    "pos": "phr.",
-   "key": "let-sb-do",
+   "key": "let-sb-do~63d268d8",
    "text": "let somebody do.",
    "ps": "lˈɛt sˈʌmbədi dˈu .",
-   "file": "audio/w/let-sb-do.mp3"
+   "file": "audio/w/let-sb-do~63d268d8.mp3"
   },
   {
    "kind": "w",
@@ -2421,10 +2421,10 @@
    "kind": "w",
    "w": "push sb. into doing",
    "pos": "",
-   "key": "push-sb-into-doing",
+   "key": "push-sb-into-doing~5353a421",
    "text": "push somebody into doing.",
    "ps": "pˈʊʃ sˈʌmbədi ˈɪntu dˈuɪŋ .",
-   "file": "audio/w/push-sb-into-doing.mp3"
+   "file": "audio/w/push-sb-into-doing~5353a421.mp3"
   },
   {
    "kind": "w",
@@ -2520,10 +2520,10 @@
    "kind": "w",
    "w": "compare ... with",
    "pos": "",
-   "key": "compare-with",
+   "key": "compare-with~f23fd632",
    "text": "compare something with something.",
    "ps": "kəmpˈɛɹ sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
-   "file": "audio/w/compare-with.mp3"
+   "file": "audio/w/compare-with~f23fd632.mp3"
   },
   {
    "kind": "w",
@@ -2565,10 +2565,10 @@
    "kind": "w",
    "w": "How is it going?",
    "pos": "phr.",
-   "key": "how-is-it-going",
+   "key": "how-is-it-going~a762b3eb",
    "text": "How is it going?",
    "ps": "hˌW ɪz ɪt ɡˈOɪŋ ?",
-   "file": "audio/w/how-is-it-going.mp3"
+   "file": "audio/w/how-is-it-going~a762b3eb.mp3"
   },
   {
    "kind": "w",
@@ -2583,19 +2583,19 @@
    "kind": "w",
    "w": "Singapore",
    "pos": "n.",
-   "key": "singapore",
+   "key": "singapore~e17d1641",
    "text": "Singapore.",
    "ps": "sˈɪŋəpˌɔɹ .",
-   "file": "audio/w/singapore.mp3"
+   "file": "audio/w/singapore~e17d1641.mp3"
   },
   {
    "kind": "w",
    "w": "July",
    "pos": "n.",
-   "key": "july",
+   "key": "july~011ca01f",
    "text": "July.",
    "ps": "ʤəlˈI .",
-   "file": "audio/w/july.mp3"
+   "file": "audio/w/july~011ca01f.mp3"
   },
   {
    "kind": "w",
@@ -2682,10 +2682,10 @@
    "kind": "w",
    "w": "wait for sb. to do",
    "pos": "phr.",
-   "key": "wait-for-sb-to-do",
+   "key": "wait-for-sb-to-do~dd6ab3d0",
    "text": "wait for somebody to do.",
    "ps": "wˈAt fɔɹ sˈʌmbədi tə dˈu .",
-   "file": "audio/w/wait-for-sb-to-do.mp3"
+   "file": "audio/w/wait-for-sb-to-do~dd6ab3d0.mp3"
   },
   {
    "kind": "w",
@@ -2709,10 +2709,10 @@
    "kind": "w",
    "w": "What about ...?",
    "pos": "phr.",
-   "key": "what-about",
-   "text": "What about?",
-   "ps": "wˌʌt əbˈWt ?",
-   "file": "audio/w/what-about.mp3"
+   "key": "what-about~0cf9d6dd",
+   "text": "What about something?",
+   "ps": "wˌʌt əbˈWt sˈʌmθˌɪŋ ?",
+   "file": "audio/w/what-about~0cf9d6dd.mp3"
   },
   {
    "kind": "w",
@@ -2745,10 +2745,10 @@
    "kind": "w",
    "w": "agree with sb.",
    "pos": "phr.",
-   "key": "agree-with-sb",
+   "key": "agree-with-sb~2e706a6c",
    "text": "agree with somebody.",
    "ps": "əɡɹˈi wɪð sˈʌmbədi .",
-   "file": "audio/w/agree-with-sb.mp3"
+   "file": "audio/w/agree-with-sb~2e706a6c.mp3"
   },
   {
    "kind": "w",
@@ -2763,10 +2763,10 @@
    "kind": "w",
    "w": "How is it going?",
    "pos": "",
-   "key": "how-is-it-going",
+   "key": "how-is-it-going~a762b3eb",
    "text": "How is it going?",
    "ps": "hˌW ɪz ɪt ɡˈOɪŋ ?",
-   "file": "audio/w/how-is-it-going.mp3"
+   "file": "audio/w/how-is-it-going~a762b3eb.mp3"
   },
   {
    "kind": "w",
@@ -2853,10 +2853,10 @@
    "kind": "w",
    "w": "What about ...? ……",
    "pos": "",
-   "key": "what-about",
+   "key": "what-about~9d4130b7",
    "text": "What about something?",
    "ps": "wˌʌt əbˈWt sˈʌmθˌɪŋ ?",
-   "file": "audio/w/what-about.mp3"
+   "file": "audio/w/what-about~9d4130b7.mp3"
   },
   {
    "kind": "w",
@@ -2880,10 +2880,10 @@
    "kind": "w",
    "w": "agree with sb.",
    "pos": "",
-   "key": "agree-with-sb",
+   "key": "agree-with-sb~2e706a6c",
    "text": "agree with somebody.",
    "ps": "əɡɹˈi wɪð sˈʌmbədi .",
-   "file": "audio/w/agree-with-sb.mp3"
+   "file": "audio/w/agree-with-sb~2e706a6c.mp3"
   },
   {
    "kind": "w",
@@ -2916,10 +2916,10 @@
    "kind": "w",
    "w": "record",
    "pos": "v.",
-   "key": "record_v",
+   "key": "record",
    "text": "record.",
    "ps": "ɹəkˈɔɹd .",
-   "file": "audio/w/record_v.mp3"
+   "file": "audio/w/record.mp3"
   },
   {
    "kind": "w",
@@ -3492,10 +3492,10 @@
    "kind": "w",
    "w": "from the bottom of one's heart",
    "pos": "phr.",
-   "key": "from-the-bottom-of-one-s-heart",
+   "key": "from-the-bottom-of-one-s-heart~04d89394",
    "text": "from the bottom of one's heart.",
    "ps": "fɹʌm ðə bˈɑTəm ʌv wˈʌnz hˈɑɹt .",
-   "file": "audio/w/from-the-bottom-of-one-s-heart.mp3"
+   "file": "audio/w/from-the-bottom-of-one-s-heart~04d89394.mp3"
   },
   {
    "kind": "w",
@@ -3521,7 +3521,7 @@
    "pos": "",
    "key": "record",
    "text": "record.",
-   "ps": "ɹˈɛkəɹd .",
+   "ps": "ɹəkˈɔɹd .",
    "file": "audio/w/record.mp3"
   },
   {
@@ -3690,10 +3690,10 @@
    "kind": "w",
    "w": "children's home",
    "pos": "phr.",
-   "key": "children-s-home",
+   "key": "children-s-home~b9e9222b",
    "text": "children's home.",
    "ps": "ʧˈɪldɹᵊnz hˈOm .",
-   "file": "audio/w/children-s-home.mp3"
+   "file": "audio/w/children-s-home~b9e9222b.mp3"
   },
   {
    "kind": "w",
@@ -3906,10 +3906,10 @@
    "kind": "w",
    "w": "children's home",
    "pos": "",
-   "key": "children-s-home",
+   "key": "children-s-home~b9e9222b",
    "text": "children's home.",
    "ps": "ʧˈɪldɹᵊnz hˈOm .",
-   "file": "audio/w/children-s-home.mp3"
+   "file": "audio/w/children-s-home~b9e9222b.mp3"
   },
   {
    "kind": "w",
@@ -4131,10 +4131,10 @@
    "kind": "w",
    "w": "be glad to do sth.",
    "pos": "phr.",
-   "key": "be-glad-to-do-sth",
+   "key": "be-glad-to-do-sth~69347b6d",
    "text": "be glad to do something.",
    "ps": "bi ɡlˈæd tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/be-glad-to-do-sth.mp3"
+   "file": "audio/w/be-glad-to-do-sth~69347b6d.mp3"
   },
   {
    "kind": "w",
@@ -4185,19 +4185,19 @@
    "kind": "w",
    "w": "let sb. do sth.",
    "pos": "phr.",
-   "key": "let-sb-do-sth",
+   "key": "let-sb-do-sth~c7a0b871",
    "text": "let somebody do something.",
    "ps": "lˈɛt sˈʌmbədi dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/let-sb-do-sth.mp3"
+   "file": "audio/w/let-sb-do-sth~c7a0b871.mp3"
   },
   {
    "kind": "w",
    "w": "teach sb. sth.",
    "pos": "phr.",
-   "key": "teach-sb-sth",
+   "key": "teach-sb-sth~df1dd62c",
    "text": "teach somebody something.",
    "ps": "tˈiʧ sˈʌmbədi sˈʌmθˌɪŋ .",
-   "file": "audio/w/teach-sb-sth.mp3"
+   "file": "audio/w/teach-sb-sth~df1dd62c.mp3"
   },
   {
    "kind": "w",
@@ -4347,10 +4347,10 @@
    "kind": "w",
    "w": "how to do sth.",
    "pos": "phr.",
-   "key": "how-to-do-sth",
+   "key": "how-to-do-sth~f5daa39c",
    "text": "how to do something.",
    "ps": "hˌW tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/how-to-do-sth.mp3"
+   "file": "audio/w/how-to-do-sth~f5daa39c.mp3"
   },
   {
    "kind": "w",
@@ -4545,10 +4545,10 @@
    "kind": "w",
    "w": "teach sb. what to do",
    "pos": "phr.",
-   "key": "teach-sb-what-to-do",
+   "key": "teach-sb-what-to-do~8d6f3639",
    "text": "teach somebody what to do.",
    "ps": "tˈiʧ sˈʌmbədi wˌʌt tə dˈu .",
-   "file": "audio/w/teach-sb-what-to-do.mp3"
+   "file": "audio/w/teach-sb-what-to-do~8d6f3639.mp3"
   },
   {
    "kind": "w",
@@ -4870,9 +4870,9 @@
    "sec": "sec-1-g1",
    "en": "Harbin (-20°C~-9°C)",
    "key": "e76b8591",
-   "text": "Harbin (-20 degrees Celsius to -9 degrees Celsius).",
+   "text": "Harbin (minus 20 degrees Celsius to minus 9 degrees Celsius).",
    "file": "audio/s/jn-8-eng-b-licheng-fin-2026/e76b8591.mp3",
-   "ps": "hˈɑɹbɪn (  dəɡɹˈiz sˈɛlsiəs tə mˈInəs nˈIn dəɡɹˈiz sˈɛlsiəs ) ."
+   "ps": "hˈɑɹbɪn ( mˈInəs twˈɛnti dəɡɹˈiz sˈɛlsiəs tə mˈInəs nˈIn dəɡɹˈiz sˈɛlsiəs ) ."
   },
   {
    "kind": "s",
@@ -5086,9 +5086,9 @@
    "sec": "sec-1-g3",
    "en": "Six astronauts from Shenzhou XX and Shenzhou XXI successfully grilled chicken wings and beef in Tiangong Space Station.",
    "key": "fe66c61f",
-   "text": "Six astronauts from Shenzhou XX and Shenzhou XXI successfully grilled chicken wings and beef in Tiangong Space Station.",
+   "text": "Six astronauts from Shenzhou twenty and Shenzhou twenty-one successfully grilled chicken wings and beef in Tiangong Space Station.",
    "file": "audio/s/jn-8-eng-b-licheng-fin-2026/fe66c61f.mp3",
-   "ps": "sˈɪks ˈæstɹənˌɔts fɹʌm ʃˌənʤˈO ˌɛksˈɛks ænd ʃˌənʤˈO ˌɛksˌɛksˈI səksˈɛsfəli ɡɹˈɪld ʧˈɪkən wˈɪŋz ænd bˈif ɪn tjˌɛnɡˈʊŋ spˈAs stˈAʃən ."
+   "ps": "sˈɪks ˈæstɹənˌɔts fɹʌm ʃˌənʤˈO twˈɛnti ænd ʃˌənʤˈO twˌɛntiwˈʌn səksˈɛsfəli ɡɹˈɪld ʧˈɪkən wˈɪŋz ænd bˈif ɪn tjˌɛnɡˈʊŋ spˈAs stˈAʃən ."
   },
   {
    "kind": "s",
@@ -5160,7 +5160,7 @@
    "key": "e321ef0f",
    "text": "A closed system is added to it to catch smoke and oil.",
    "file": "audio/s/jn-8-eng-b-licheng-fin-2026/e321ef0f.mp3",
-   "ps": "ɐ klˈOzd sˈɪstəm ɪz ˈædᵻd tʊ ɪt tə kˈɛʧ smˈOk ænd ˈYl ."
+   "ps": "ɐ klˈOzd sˈɪstəm ɪz ˈædᵻd tʊ ɪt tə kˈæʧ smˈOk ænd ˈYl ."
   },
   {
    "kind": "s",

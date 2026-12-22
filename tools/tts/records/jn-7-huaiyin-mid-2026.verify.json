@@ -1,6 +1,33 @@
 [
  {
   "kind": "w",
+  "key": "years-old~1ebba136",
+  "text": "something years old.",
+  "asr": "Next word, something years old.",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 6216
+ },
+ {
+  "kind": "w",
+  "key": "grade",
+  "text": "grade.",
+  "asr": "Next word, grade.",
+  "wer": 0.0,
+  "dur": 0.6,
+  "bytes": 2904
+ },
+ {
+  "kind": "w",
+  "key": "pe~2c0000fe",
+  "text": "PE.",
+  "asr": "Next word, PA.",
+  "wer": 1.0,
+  "dur": 0.66,
+  "bytes": 3048
+ },
+ {
+  "kind": "w",
   "key": "pet-dog",
   "text": "pet dog.",
   "asr": "Next word, pet dog.",
@@ -10,12 +37,48 @@
  },
  {
   "kind": "w",
+  "key": "have-in-common~2ab9402d",
+  "text": "have something in common.",
+  "asr": "Next word. Have something in common.",
+  "wer": 0.0,
+  "dur": 1.17,
+  "bytes": 6216
+ },
+ {
+  "kind": "w",
+  "key": "one-day",
+  "text": "one day.",
+  "asr": "Next word, one day.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
   "key": "the-best",
   "text": "the best.",
   "asr": "Next word, the best.",
   "wer": 0.0,
   "dur": 0.69,
   "bytes": 3552
+ },
+ {
+  "kind": "w",
+  "key": "help-sb-do-sth~96e55871",
+  "text": "help somebody do something.",
+  "asr": "Next word, help somebody do something.",
+  "wer": 0.0,
+  "dur": 1.39,
+  "bytes": 7440
+ },
+ {
+  "kind": "w",
+  "key": "voice",
+  "text": "voice.",
+  "asr": "Next word, voice.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3336
  },
  {
   "kind": "w",
@@ -37,12 +100,12 @@
  },
  {
   "kind": "w",
-  "key": "make-sth-happy",
+  "key": "make-sth-happy~960fad06",
   "text": "make something happy.",
   "asr": "Next word. Make something happy.",
   "wer": 0.0,
   "dur": 1.11,
-  "bytes": 5664
+  "bytes": 5736
  },
  {
   "kind": "w",
@@ -64,6 +127,15 @@
  },
  {
   "kind": "w",
+  "key": "because-of",
+  "text": "because of.",
+  "asr": "Next word, because of.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 4248
+ },
+ {
+  "kind": "w",
   "key": "policeman",
   "text": "policeman.",
   "asr": "Next word, policeman.",
@@ -73,12 +145,30 @@
  },
  {
   "kind": "w",
+  "key": "training",
+  "text": "training.",
+  "asr": "Next word, training.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3216
+ },
+ {
+  "kind": "w",
   "key": "take-classes",
   "text": "take classes.",
   "asr": "Next word. Take classes.",
   "wer": 0.0,
   "dur": 0.97,
   "bytes": 5280
+ },
+ {
+  "kind": "w",
+  "key": "cool",
+  "text": "cool.",
+  "asr": "Next word. Cool.",
+  "wer": 0.0,
+  "dur": 0.59,
+  "bytes": 2688
  },
  {
   "kind": "w",
@@ -118,11 +208,38 @@
  },
  {
   "kind": "w",
-  "key": "get-from",
+  "key": "kid",
+  "text": "kid.",
+  "asr": "Next word, kid.",
+  "wer": 0.0,
+  "dur": 0.55,
+  "bytes": 2568
+ },
+ {
+  "kind": "w",
+  "key": "learn-from~fe58d697",
+  "text": "learn something from something.",
+  "asr": "Next word, learn something from something.",
+  "wer": 0.0,
+  "dur": 1.46,
+  "bytes": 7680
+ },
+ {
+  "kind": "w",
+  "key": "get-from~43d32e59",
   "text": "get something from something.",
   "asr": "Next word, get something from something.",
   "wer": 0.0,
   "dur": 1.39,
+  "bytes": 6888
+ },
+ {
+  "kind": "w",
+  "key": "pass-to~6813eef1",
+  "text": "pass something to something.",
+  "asr": "Next word, pass something to something.",
+  "wer": 0.0,
+  "dur": 1.34,
   "bytes": 6792
  },
  {
@@ -136,12 +253,39 @@
  },
  {
   "kind": "w",
+  "key": "hobby",
+  "text": "hobby.",
+  "asr": "Next word, hobby.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 2976
+ },
+ {
+  "kind": "w",
   "key": "old",
   "text": "old.",
   "asr": "Next word, old.",
   "wer": 0.0,
   "dur": 0.59,
   "bytes": 2784
+ },
+ {
+  "kind": "w",
+  "key": "history",
+  "text": "history.",
+  "asr": "Next word, history.",
+  "wer": 0.0,
+  "dur": 0.74,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
+  "key": "for-fun",
+  "text": "for fun.",
+  "asr": "Next word. For fun.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3720
  },
  {
   "kind": "w",
@@ -190,12 +334,66 @@
  },
  {
   "kind": "w",
+  "key": "nice-to-meet-you~a3d72107",
+  "text": "Nice to meet you.",
+  "asr": "Next word, nice to meet you.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5040
+ },
+ {
+  "kind": "w",
   "key": "reading-club",
   "text": "reading club.",
   "asr": "Next word, Reading Club.",
   "wer": 0.0,
   "dur": 0.93,
   "bytes": 4416
+ },
+ {
+  "kind": "w",
+  "key": "what-about-you~7aa8c476",
+  "text": "What about you?",
+  "asr": "Next word. What about you?",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4416
+ },
+ {
+  "kind": "w",
+  "key": "like-best~6135f54e",
+  "text": "like something best.",
+  "asr": "Next word, like something best.",
+  "wer": 0.0,
+  "dur": 1.06,
+  "bytes": 5880
+ },
+ {
+  "kind": "w",
+  "key": "sound",
+  "text": "sound.",
+  "asr": "Next word, sound.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "after-school",
+  "text": "after school.",
+  "asr": "Next word, after school.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4704
+ },
+ {
+  "kind": "w",
+  "key": "nice-to-meet-you-too~80b8c141",
+  "text": "Nice to meet you too.",
+  "asr": "Next word. Nice to meet you too.",
+  "wer": 0.0,
+  "dur": 1.25,
+  "bytes": 6144
  },
  {
   "kind": "w",
@@ -208,12 +406,48 @@
  },
  {
   "kind": "w",
-  "key": "be-in-clothes",
+  "key": "buy-sb-sth~6b33845b",
+  "text": "buy somebody something.",
+  "asr": "Next word, buy somebody something.",
+  "wer": 0.0,
+  "dur": 1.19,
+  "bytes": 6120
+ },
+ {
+  "kind": "w",
+  "key": "be-full-of",
+  "text": "be full of.",
+  "asr": "Next word. Be full of.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 4080
+ },
+ {
+  "kind": "w",
+  "key": "find-sb-doing-sth~d2fd9b79",
+  "text": "find somebody doing something.",
+  "asr": "Next word, find somebody doing something.",
+  "wer": 0.0,
+  "dur": 1.58,
+  "bytes": 8184
+ },
+ {
+  "kind": "w",
+  "key": "be-in-clothes~065c7649",
   "text": "be in something clothes.",
   "asr": "Next word, be in something clothes.",
   "wer": 0.0,
   "dur": 1.21,
-  "bytes": 6336
+  "bytes": 6096
+ },
+ {
+  "kind": "w",
+  "key": "give-sth-to-sb~e5c364fb",
+  "text": "give something to somebody.",
+  "asr": "Next word, give something to somebody.",
+  "wer": 0.0,
+  "dur": 1.27,
+  "bytes": 6888
  },
  {
   "kind": "w",
@@ -235,6 +469,24 @@
  },
  {
   "kind": "w",
+  "key": "would-like-to-do-sth~e6a1561c",
+  "text": "would like to do something.",
+  "asr": "Next word would like to do something.",
+  "wer": 0.0,
+  "dur": 1.24,
+  "bytes": 6864
+ },
+ {
+  "kind": "w",
+  "key": "buy-sth-for-sb~e26644c6",
+  "text": "buy something for somebody.",
+  "asr": "Next word, buy something for somebody.",
+  "wer": 0.0,
+  "dur": 1.28,
+  "bytes": 7008
+ },
+ {
+  "kind": "w",
   "key": "madam",
   "text": "madam.",
   "asr": "Next word, madam.",
@@ -253,12 +505,21 @@
  },
  {
   "kind": "w",
-  "key": "make-sb-feel-adj",
+  "key": "make-sb-feel-adj~adbcbab4",
   "text": "make somebody feel.",
   "asr": "Next word, make somebody feel.",
   "wer": 0.0,
   "dur": 1.08,
-  "bytes": 5592
+  "bytes": 5616
+ },
+ {
+  "kind": "w",
+  "key": "warm",
+  "text": "warm.",
+  "asr": "Next word, warm.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 2640
  },
  {
   "kind": "w",
@@ -277,6 +538,15 @@
   "wer": 0.0,
   "dur": 0.76,
   "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "canada~5cf10bfb",
+  "text": "Canada.",
+  "asr": "Next word, Canada.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3528
  },
  {
   "kind": "w",
@@ -307,6 +577,15 @@
  },
  {
   "kind": "w",
+  "key": "put-in~4c4c30f9",
+  "text": "put something in something.",
+  "asr": "Next word, put something in something.",
+  "wer": 0.0,
+  "dur": 1.27,
+  "bytes": 6672
+ },
+ {
+  "kind": "w",
   "key": "a-picture-of",
   "text": "a picture of.",
   "asr": "Next word, a picture of.",
@@ -316,21 +595,84 @@
  },
  {
   "kind": "w",
-  "key": "show-one-s-ideas",
+  "key": "free",
+  "text": "free.",
+  "asr": "Next word, free.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3288
+ },
+ {
+  "kind": "w",
+  "key": "show-one-s-ideas~306f644e",
   "text": "show one's ideas.",
   "asr": "Next word, show one's ideas.",
   "wer": 0.0,
-  "dur": 1.15,
+  "dur": 1.13,
   "bytes": 6264
  },
  {
   "kind": "w",
-  "key": "tell-sb-something-about",
+  "key": "guitar",
+  "text": "guitar.",
+  "asr": "Next word, guitar.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3216
+ },
+ {
+  "kind": "w",
+  "key": "how-old~043b1409",
+  "text": "How old?",
+  "asr": "Next word. How old?",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3576
+ },
+ {
+  "kind": "w",
+  "key": "ping-pong~fe41768e",
+  "text": "ping-pong.",
+  "asr": "Next word, ping pong.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "tell-sb-something-about~80b7d9b2",
   "text": "tell somebody something about.",
   "asr": "Next word, tell somebody something about.",
   "wer": 0.0,
   "dur": 1.42,
-  "bytes": 7536
+  "bytes": 7752
+ },
+ {
+  "kind": "w",
+  "key": "make-sb-laugh~758f780f",
+  "text": "make somebody laugh.",
+  "asr": "Next word, make somebody laugh.",
+  "wer": 0.0,
+  "dur": 1.11,
+  "bytes": 5976
+ },
+ {
+  "kind": "w",
+  "key": "like-doing-sth~55403fe6",
+  "text": "like doing something.",
+  "asr": "Next word, like doing something.",
+  "wer": 0.0,
+  "dur": 1.17,
+  "bytes": 5784
+ },
+ {
+  "kind": "w",
+  "key": "love-doing-sth~a86aef4f",
+  "text": "love doing something.",
+  "asr": "Next word, love doing something.",
+  "wer": 0.0,
+  "dur": 1.23,
+  "bytes": 6168
  },
  {
   "kind": "w",
@@ -352,12 +694,21 @@
  },
  {
   "kind": "w",
-  "key": "hear-from-sb",
+  "key": "hope-to-do-sth~9032cc92",
+  "text": "hope to do something.",
+  "asr": "Next word, hope to do something.",
+  "wer": 0.0,
+  "dur": 1.22,
+  "bytes": 6168
+ },
+ {
+  "kind": "w",
+  "key": "hear-from-sb~a534259e",
   "text": "hear from somebody.",
-  "asr": "Next word, hear from somebody.",
+  "asr": "Next word. Hear from somebody.",
   "wer": 0.0,
   "dur": 1.09,
-  "bytes": 5736
+  "bytes": 5712
  },
  {
   "kind": "w",
@@ -397,12 +748,12 @@
  },
  {
   "kind": "w",
-  "key": "like-love-doing",
-  "text": "like.",
-  "asr": "Next word, like.",
+  "key": "like-love-doing~f1d09782",
+  "text": "like or love doing.",
+  "asr": "Next word, like or love doing.",
   "wer": 0.0,
-  "dur": 0.53,
-  "bytes": 2568
+  "dur": 1.15,
+  "bytes": 5880
  },
  {
   "kind": "w",

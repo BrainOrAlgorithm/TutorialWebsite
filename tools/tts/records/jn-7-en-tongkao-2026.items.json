@@ -82,10 +82,10 @@
    "kind": "w",
    "w": "learn ... from ...",
    "pos": "phr.",
-   "key": "learn-from",
+   "key": "learn-from~fe58d697",
    "text": "learn something from something.",
    "ps": "lˈɜɹn sˈʌmθˌɪŋ fɹʌm sˈʌmθˌɪŋ .",
-   "file": "audio/w/learn-from.mp3"
+   "file": "audio/w/learn-from~fe58d697.mp3"
   },
   {
    "kind": "w",
@@ -127,10 +127,10 @@
    "kind": "w",
    "w": "Friday",
    "pos": "n.",
-   "key": "friday",
+   "key": "friday~bc09cf52",
    "text": "Friday.",
    "ps": "fɹˈIdˌA .",
-   "file": "audio/w/friday.mp3"
+   "file": "audio/w/friday~bc09cf52.mp3"
   },
   {
    "kind": "w",
@@ -316,10 +316,10 @@
    "kind": "w",
    "w": "both ... and ...",
    "pos": "phr.",
-   "key": "both-and",
-   "text": "both something and.",
-   "ps": "bˈOθ sˈʌmθˌɪŋ ænd .",
-   "file": "audio/w/both-and.mp3"
+   "key": "both-and~45bbee53",
+   "text": "both something and something.",
+   "ps": "bˈOθ sˈʌmθˌɪŋ ænd sˈʌmθˌɪŋ .",
+   "file": "audio/w/both-and~45bbee53.mp3"
   },
   {
    "kind": "w",
@@ -334,10 +334,10 @@
    "kind": "w",
    "w": "Italy",
    "pos": "n.",
-   "key": "italy",
+   "key": "italy~3415f00c",
    "text": "Italy.",
    "ps": "ˈɪTəli .",
-   "file": "audio/w/italy.mp3"
+   "file": "audio/w/italy~3415f00c.mp3"
   },
   {
    "kind": "w",
@@ -676,10 +676,10 @@
    "kind": "w",
    "w": "try one's best",
    "pos": "phr.",
-   "key": "try-one-s-best",
+   "key": "try-one-s-best~2a35bf6a",
    "text": "try one's best.",
    "ps": "tɹˈI wˈʌnz bˈɛst .",
-   "file": "audio/w/try-one-s-best.mp3"
+   "file": "audio/w/try-one-s-best~2a35bf6a.mp3"
   },
   {
    "kind": "w",
@@ -901,10 +901,10 @@
    "kind": "w",
    "w": "help sb (to) do sth",
    "pos": "phr.",
-   "key": "help-sb-to-do-sth",
+   "key": "help-sb-to-do-sth~af9f9fc7",
    "text": "help somebody to do something.",
    "ps": "hˈɛlp sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/help-sb-to-do-sth.mp3"
+   "file": "audio/w/help-sb-to-do-sth~af9f9fc7.mp3"
   },
   {
    "kind": "w",
@@ -964,10 +964,10 @@
    "kind": "w",
    "w": "not ... anymore",
    "pos": "phr.",
-   "key": "not-anymore",
+   "key": "not-anymore~c2be15bf",
    "text": "not something anymore.",
    "ps": "nˌɑt sˈʌmθˌɪŋ ˌɛnimˈɔɹ .",
-   "file": "audio/w/not-anymore.mp3"
+   "file": "audio/w/not-anymore~c2be15bf.mp3"
   },
   {
    "kind": "w",
@@ -1036,10 +1036,10 @@
    "kind": "w",
    "w": "try one's best",
    "pos": "",
-   "key": "try-one-s-best",
+   "key": "try-one-s-best~2a35bf6a",
    "text": "try one's best.",
    "ps": "tɹˈI wˈʌnz bˈɛst .",
-   "file": "audio/w/try-one-s-best.mp3"
+   "file": "audio/w/try-one-s-best~2a35bf6a.mp3"
   },
   {
    "kind": "w",
@@ -1117,10 +1117,10 @@
    "kind": "w",
    "w": "not ... anymore",
    "pos": "",
-   "key": "not-anymore",
+   "key": "not-anymore~c2be15bf",
    "text": "not something anymore.",
    "ps": "nˌɑt sˈʌmθˌɪŋ ˌɛnimˈɔɹ .",
-   "file": "audio/w/not-anymore.mp3"
+   "file": "audio/w/not-anymore~c2be15bf.mp3"
   },
   {
    "kind": "w",
@@ -1135,10 +1135,10 @@
    "kind": "w",
    "w": "Like father, like son.",
    "pos": "phr.",
-   "key": "like-father-like-son",
+   "key": "like-father-like-son~efb154c7",
    "text": "Like father, like son.",
    "ps": "lˈIk fˈɑðəɹ , lˈIk sˈʌn .",
-   "file": "audio/w/like-father-like-son.mp3"
+   "file": "audio/w/like-father-like-son~efb154c7.mp3"
   },
   {
    "kind": "w",
@@ -1432,10 +1432,10 @@
    "kind": "w",
    "w": "Like father, like son.",
    "pos": "",
-   "key": "like-father-like-son",
+   "key": "like-father-like-son~efb154c7",
    "text": "Like father, like son.",
    "ps": "lˈIk fˈɑðəɹ , lˈIk sˈʌn .",
-   "file": "audio/w/like-father-like-son.mp3"
+   "file": "audio/w/like-father-like-son~efb154c7.mp3"
   },
   {
    "kind": "w",
@@ -1891,10 +1891,10 @@
    "kind": "w",
    "w": "May I ...?",
    "pos": "phr.",
-   "key": "may-i",
+   "key": "may-i~2a97b940",
    "text": "May I?",
    "ps": "mˈA ˌI ?",
-   "file": "audio/w/may-i.mp3"
+   "file": "audio/w/may-i~2a97b940.mp3"
   },
   {
    "kind": "w",
@@ -1918,19 +1918,19 @@
    "kind": "w",
    "w": "I'd like to do sth",
    "pos": "phr.",
-   "key": "i-d-like-to-do-sth",
+   "key": "i-d-like-to-do-sth~56044569",
    "text": "I'd like to do something.",
    "ps": "ˌId lˈIk tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/i-d-like-to-do-sth.mp3"
+   "file": "audio/w/i-d-like-to-do-sth~56044569.mp3"
   },
   {
    "kind": "w",
    "w": "French",
    "pos": "n.",
-   "key": "french",
+   "key": "french~7cbd6ca5",
    "text": "French.",
    "ps": "fɹˈɛnʧ .",
-   "file": "audio/w/french.mp3"
+   "file": "audio/w/french~7cbd6ca5.mp3"
   },
   {
    "kind": "w",
@@ -2080,10 +2080,10 @@
    "kind": "w",
    "w": "French",
    "pos": "",
-   "key": "french",
+   "key": "french~7cbd6ca5",
    "text": "French.",
    "ps": "fɹˈɛnʧ .",
-   "file": "audio/w/french.mp3"
+   "file": "audio/w/french~7cbd6ca5.mp3"
   },
   {
    "kind": "w",
@@ -2170,10 +2170,10 @@
    "kind": "w",
    "w": "ping-pong",
    "pos": "n.",
-   "key": "ping-pong",
+   "key": "ping-pong~fe41768e",
    "text": "ping-pong.",
    "ps": "pˈɪŋpˌɔŋ .",
-   "file": "audio/w/ping-pong.mp3"
+   "file": "audio/w/ping-pong~fe41768e.mp3"
   },
   {
    "kind": "w",
@@ -2440,10 +2440,10 @@
    "kind": "w",
    "w": "share ... with ...",
    "pos": "phr.",
-   "key": "share-with",
+   "key": "share-with~0703dad0",
    "text": "share something with something.",
    "ps": "ʃˈɛɹ sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
-   "file": "audio/w/share-with.mp3"
+   "file": "audio/w/share-with~0703dad0.mp3"
   },
   {
    "kind": "w",
@@ -2503,10 +2503,10 @@
    "kind": "w",
    "w": "not only … but also …",
    "pos": "",
-   "key": "not-only-but-also",
-   "text": "not only something but also.",
-   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO .",
-   "file": "audio/w/not-only-but-also.mp3"
+   "key": "not-only-but-also~8254eaea",
+   "text": "not only something but also something.",
+   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO sˈʌmθˌɪŋ .",
+   "file": "audio/w/not-only-but-also~8254eaea.mp3"
   },
   {
    "kind": "w",
@@ -2566,10 +2566,10 @@
    "kind": "w",
    "w": "share … with …",
    "pos": "",
-   "key": "share-with",
-   "text": "share something with.",
-   "ps": "ʃˈɛɹ sˈʌmθˌɪŋ wɪð .",
-   "file": "audio/w/share-with.mp3"
+   "key": "share-with~b9667618",
+   "text": "share something with something.",
+   "ps": "ʃˈɛɹ sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
+   "file": "audio/w/share-with~b9667618.mp3"
   },
   {
    "kind": "w",
@@ -2584,10 +2584,10 @@
    "kind": "w",
    "w": "Family Day",
    "pos": "n.",
-   "key": "family-day",
+   "key": "family-day~6b98ebb7",
    "text": "Family Day.",
    "ps": "fˈæmᵊli dˈA .",
-   "file": "audio/w/family-day.mp3"
+   "file": "audio/w/family-day~6b98ebb7.mp3"
   },
   {
    "kind": "w",
@@ -2602,10 +2602,10 @@
    "kind": "w",
    "w": "Canada",
    "pos": "n.",
-   "key": "canada",
+   "key": "canada~5cf10bfb",
    "text": "Canada.",
    "ps": "kˈænədə .",
-   "file": "audio/w/canada.mp3"
+   "file": "audio/w/canada~5cf10bfb.mp3"
   },
   {
    "kind": "w",
@@ -2827,10 +2827,10 @@
    "kind": "w",
    "w": "bring ... closer",
    "pos": "phr.",
-   "key": "bring-closer",
+   "key": "bring-closer~8d6ec9e5",
    "text": "bring something closer.",
    "ps": "bɹˈɪŋ sˈʌmθˌɪŋ klˈOsəɹ .",
-   "file": "audio/w/bring-closer.mp3"
+   "file": "audio/w/bring-closer~8d6ec9e5.mp3"
   },
   {
    "kind": "w",
@@ -2845,10 +2845,10 @@
    "kind": "w",
    "w": "February",
    "pos": "",
-   "key": "february",
+   "key": "february~fca77633",
    "text": "February.",
    "ps": "fˈɛbjəwˌɛɹi .",
-   "file": "audio/w/february.mp3"
+   "file": "audio/w/february~fca77633.mp3"
   },
   {
    "kind": "w",
@@ -2971,10 +2971,10 @@
    "kind": "w",
    "w": "What's … like? ……",
    "pos": "",
-   "key": "what-s-like",
+   "key": "what-s-like~500c7963",
    "text": "What's something like?",
    "ps": "wˌʌts sˈʌmθˌɪŋ lˈIk ?",
-   "file": "audio/w/what-s-like.mp3"
+   "file": "audio/w/what-s-like~500c7963.mp3"
   },
   {
    "kind": "w",
@@ -3016,19 +3016,19 @@
    "kind": "w",
    "w": "How old …? ……",
    "pos": "",
-   "key": "how-old",
-   "text": "How old something?",
-   "ps": "hˌW ˈOld sˈʌmθˌɪŋ ?",
-   "file": "audio/w/how-old.mp3"
+   "key": "how-old~e2e59023",
+   "text": "How old?",
+   "ps": "hˌW ˈOld ?",
+   "file": "audio/w/how-old~e2e59023.mp3"
   },
   {
    "kind": "w",
    "w": "brush one's teeth",
    "pos": "",
-   "key": "brush-one-s-teeth",
+   "key": "brush-one-s-teeth~3abe44a7",
    "text": "brush one's teeth.",
    "ps": "bɹˈʌʃ wˈʌnz tˈiθ .",
-   "file": "audio/w/brush-one-s-teeth.mp3"
+   "file": "audio/w/brush-one-s-teeth~3abe44a7.mp3"
   },
   {
    "kind": "w",
@@ -3061,10 +3061,10 @@
    "kind": "w",
    "w": "I'd like to do sth.",
    "pos": "phr.",
-   "key": "i-d-like-to-do-sth",
+   "key": "i-d-like-to-do-sth~afb90ec5",
    "text": "I'd like to do something.",
    "ps": "ˌId lˈIk tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/i-d-like-to-do-sth.mp3"
+   "file": "audio/w/i-d-like-to-do-sth~afb90ec5.mp3"
   },
   {
    "kind": "w",
@@ -3079,10 +3079,10 @@
    "kind": "w",
    "w": "like ... best",
    "pos": "phr.",
-   "key": "like-best",
+   "key": "like-best~6135f54e",
    "text": "like something best.",
    "ps": "lˈIk sˈʌmθˌɪŋ bˈɛst .",
-   "file": "audio/w/like-best.mp3"
+   "file": "audio/w/like-best~6135f54e.mp3"
   },
   {
    "kind": "w",
@@ -3223,10 +3223,10 @@
    "kind": "w",
    "w": "like ... best",
    "pos": "",
-   "key": "like-best",
+   "key": "like-best~6135f54e",
    "text": "like something best.",
    "ps": "lˈIk sˈʌmθˌɪŋ bˈɛst .",
-   "file": "audio/w/like-best.mp3"
+   "file": "audio/w/like-best~6135f54e.mp3"
   },
   {
    "kind": "w",
@@ -3349,10 +3349,10 @@
    "kind": "w",
    "w": "a great way to do sth.",
    "pos": "phr.",
-   "key": "a-great-way-to-do-sth",
+   "key": "a-great-way-to-do-sth~1d6f70b9",
    "text": "a great way to do something.",
    "ps": "ɐ ɡɹˈAt wˈA tə dˈu sˈʌmθˌɪŋ .",
-   "file": "audio/w/a-great-way-to-do-sth.mp3"
+   "file": "audio/w/a-great-way-to-do-sth~1d6f70b9.mp3"
   },
   {
    "kind": "w",
@@ -3530,7 +3530,7 @@
    "sec": "sec-reading-b",
    "en": "【Sarah】I like to have friends who are similar to me.",
    "key": "fba80849",
-   "text": "Sarah.I like to have friends who are similar to me.",
+   "text": "Sarah. I like to have friends who are similar to me.",
    "file": "audio/s/jn-7-en-tongkao-2026/fba80849.mp3",
    "ps": "sˈɛɹə . ˌI lˈIk tə hæv fɹˈɛndz hˌu ɑɹ sˈɪmᵊləɹ tə mˌi ."
   },
@@ -3566,7 +3566,7 @@
    "sec": "sec-reading-b",
    "en": "【Sophia】I like to have friends who are different from me.",
    "key": "b472e9a3",
-   "text": "Sophia.I like to have friends who are different from me.",
+   "text": "Sophia. I like to have friends who are different from me.",
    "file": "audio/s/jn-7-en-tongkao-2026/b472e9a3.mp3",
    "ps": "sOfˈiə . ˌI lˈIk tə hæv fɹˈɛndz hˌu ɑɹ dˈɪfəɹənt fɹʌm mˌi ."
   },
@@ -3611,7 +3611,7 @@
    "sec": "sec-reading-b",
    "en": "【Kevin】I like to have friends who are smarter than me.",
    "key": "98bfcf48",
-   "text": "Kevin.I like to have friends who are smarter than me.",
+   "text": "Kevin. I like to have friends who are smarter than me.",
    "file": "audio/s/jn-7-en-tongkao-2026/98bfcf48.mp3",
    "ps": "kˈɛvɪn . ˌI lˈIk tə hæv fɹˈɛndz hˌu ɑɹ smˈɑɹTəɹ ðən mˌi ."
   },
@@ -3638,7 +3638,7 @@
    "sec": "sec-reading-b",
    "en": "【Alan】I don't care if friends are different or the same.",
    "key": "2744253d",
-   "text": "Alan.I don't care if friends are different or the same.",
+   "text": "Alan. I don't care if friends are different or the same.",
    "file": "audio/s/jn-7-en-tongkao-2026/2744253d.mp3",
    "ps": "ˈælən . ˌI dˈOnt kˈɛɹ ɪf fɹˈɛndz ɑɹ dˈɪfəɹənt ɔɹ ðə sˈAm ."
   },
@@ -4846,7 +4846,7 @@
    "key": "7b712e05",
    "text": "I often read storybooks there after class.",
    "file": "audio/s/jn-7-en-tongkao-2026/7b712e05.mp3",
-   "ps": "ˌI ˈɔfᵊn ɹˈɛd stˈɔɹibˌʊks ðɛɹ ˈæftəɹ klˈæs ."
+   "ps": "ˌI ˈɔfᵊn ɹˈid stˈɔɹibˌʊks ðɛɹ ˈæftəɹ klˈæs ."
   },
   {
    "kind": "s",

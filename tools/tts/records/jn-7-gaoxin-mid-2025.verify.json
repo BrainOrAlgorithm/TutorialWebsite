@@ -1,30 +1,84 @@
 [
  {
   "kind": "w",
-  "key": "let-s",
+  "key": "grade",
+  "text": "grade.",
+  "asr": "Next word, grade.",
+  "wer": 0.0,
+  "dur": 0.6,
+  "bytes": 2904
+ },
+ {
+  "kind": "w",
+  "key": "let-s~7e7564fc",
   "text": "let's.",
   "asr": "Next word. Let's.",
   "wer": 0.0,
   "dur": 0.58,
-  "bytes": 3000
+  "bytes": 2976
  },
  {
   "kind": "w",
-  "key": "china",
+  "key": "the-uk~23081ea8",
+  "text": "the UK.",
+  "asr": "Next word, the UK.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 3984
+ },
+ {
+  "kind": "w",
+  "key": "canada~5cf10bfb",
+  "text": "Canada.",
+  "asr": "Next word, Canada.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3528
+ },
+ {
+  "kind": "w",
+  "key": "the-us~0b07f8e0",
+  "text": "the US.",
+  "asr": "Next word, the U.S.",
+  "wer": 1.0,
+  "dur": 0.88,
+  "bytes": 4800
+ },
+ {
+  "kind": "w",
+  "key": "china~94da8330",
   "text": "China.",
   "asr": "Next word, China.",
   "wer": 0.0,
   "dur": 0.62,
-  "bytes": 3120
+  "bytes": 3240
  },
  {
   "kind": "w",
-  "key": "here-s-for-you",
+  "key": "america~e57e05eb",
+  "text": "America.",
+  "asr": "Next word, America.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
+  "key": "have-in-common~fe2ced03",
+  "text": "have something in common.",
+  "asr": "Next word. Have something in common.",
+  "wer": 0.0,
+  "dur": 1.19,
+  "bytes": 6312
+ },
+ {
+  "kind": "w",
+  "key": "here-s-for-you~f4eccab1",
   "text": "Here's something for you.",
   "asr": "Next word, here's something for you.",
   "wer": 0.0,
-  "dur": 1.17,
-  "bytes": 6144
+  "dur": 1.16,
+  "bytes": 6240
  },
  {
   "kind": "w",
@@ -37,6 +91,15 @@
  },
  {
   "kind": "w",
+  "key": "put-in~e15548a1",
+  "text": "put something in.",
+  "asr": "Next word, put something in.",
+  "wer": 0.0,
+  "dur": 0.9,
+  "bytes": 4872
+ },
+ {
+  "kind": "w",
   "key": "key-to-the-door",
   "text": "key to the door.",
   "asr": "Next word, key to the door.",
@@ -46,12 +109,48 @@
  },
  {
   "kind": "w",
+  "key": "catch",
+  "text": "catch.",
+  "asr": "Next word. Catch.",
+  "wer": 0.0,
+  "dur": 0.59,
+  "bytes": 2904
+ },
+ {
+  "kind": "w",
+  "key": "use-to-do~d4d1646e",
+  "text": "use something to do.",
+  "asr": "Next word, use something to do.",
+  "wer": 0.0,
+  "dur": 1.16,
+  "bytes": 5592
+ },
+ {
+  "kind": "w",
   "key": "host-family",
   "text": "host family.",
   "asr": "Next word, host family.",
   "wer": 0.0,
   "dur": 1.02,
   "bytes": 5088
+ },
+ {
+  "kind": "w",
+  "key": "take-sb-to~6d5cb954",
+  "text": "take somebody to.",
+  "asr": "Next word, take somebody too.",
+  "wer": 0.333,
+  "dur": 1.0,
+  "bytes": 5232
+ },
+ {
+  "kind": "w",
+  "key": "the-same-as~2f9a378e",
+  "text": "the same something as.",
+  "asr": "Next word. The same something as...",
+  "wer": 0.0,
+  "dur": 1.27,
+  "bytes": 6528
  },
  {
   "kind": "w",
@@ -68,8 +167,17 @@
   "text": "after school.",
   "asr": "Next word, after school.",
   "wer": 0.0,
-  "dur": 0.86,
-  "bytes": 4488
+  "dur": 0.89,
+  "bytes": 4704
+ },
+ {
+  "kind": "w",
+  "key": "warm",
+  "text": "warm.",
+  "asr": "Next word, warm.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 2640
  },
  {
   "kind": "w",
@@ -82,12 +190,12 @@
  },
  {
   "kind": "w",
-  "key": "don-t-at-all",
+  "key": "don-t-at-all~6c012b49",
   "text": "don't something at all.",
   "asr": "Next word, don't something at all.",
   "wer": 0.0,
   "dur": 1.01,
-  "bytes": 5544
+  "bytes": 5568
  },
  {
   "kind": "w",
@@ -100,12 +208,39 @@
  },
  {
   "kind": "w",
+  "key": "not-at-all~17ead5fc",
+  "text": "not something at all.",
+  "asr": "Next word. Not something at all.",
+  "wer": 0.0,
+  "dur": 1.06,
+  "bytes": 5544
+ },
+ {
+  "kind": "w",
   "key": "person",
   "text": "person.",
   "asr": "Next word, person.",
   "wer": 0.0,
   "dur": 0.72,
   "bytes": 3768
+ },
+ {
+  "kind": "w",
+  "key": "put-into~115a1760",
+  "text": "put something into.",
+  "asr": "Next word, put something into.",
+  "wer": 0.0,
+  "dur": 1.06,
+  "bytes": 5472
+ },
+ {
+  "kind": "w",
+  "key": "either-or~9ea506c9",
+  "text": "either something or something.",
+  "asr": "Next word, either something or something.",
+  "wer": 0.0,
+  "dur": 1.58,
+  "bytes": 8352
  },
  {
   "kind": "w",
@@ -127,6 +262,33 @@
  },
  {
   "kind": "w",
+  "key": "plan",
+  "text": "plan.",
+  "asr": "Next word, plan.",
+  "wer": 0.0,
+  "dur": 0.63,
+  "bytes": 3000
+ },
+ {
+  "kind": "w",
+  "key": "for-fun",
+  "text": "for fun.",
+  "asr": "Next word. For fun.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3720
+ },
+ {
+  "kind": "w",
+  "key": "take-seriously~7efdc45b",
+  "text": "take something seriously.",
+  "asr": "Next word, take something seriously.",
+  "wer": 0.0,
+  "dur": 1.31,
+  "bytes": 6864
+ },
+ {
+  "kind": "w",
   "key": "meet-new-friends",
   "text": "meet new friends.",
   "asr": "Next word, meet new friends.",
@@ -136,12 +298,21 @@
  },
  {
   "kind": "w",
+  "key": "make-sb-adj~95715af6",
+  "text": "make somebody.",
+  "asr": "Next word, make somebody.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4440
+ },
+ {
+  "kind": "w",
   "key": "much",
   "text": "much.",
-  "asr": "Next word. Much comparative.",
-  "wer": 1.0,
-  "dur": 1.31,
-  "bytes": 6216
+  "asr": "Next word, much.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3216
  },
  {
   "kind": "w",
@@ -208,6 +379,15 @@
  },
  {
   "kind": "w",
+  "key": "how-are-you~73b95561",
+  "text": "How are you?",
+  "asr": "Next word. How are you?",
+  "wer": 0.0,
+  "dur": 0.7,
+  "bytes": 3432
+ },
+ {
+  "kind": "w",
   "key": "model-plane",
   "text": "model plane.",
   "asr": "Next word, model plane.",
@@ -235,21 +415,39 @@
  },
  {
   "kind": "w",
-  "key": "i-m-fine-thank-you",
-  "text": "I'm fine, thank you.",
-  "asr": "Next word, I'm fine. Thank you",
+  "key": "you-re-welcome~11e9ed12",
+  "text": "You're welcome.",
+  "asr": "Next word. You're welcome.",
   "wer": 0.0,
-  "dur": 1.13,
+  "dur": 0.84,
+  "bytes": 4248
+ },
+ {
+  "kind": "w",
+  "key": "i-m-fine-thank-you~d6d20bf7",
+  "text": "I'm fine, thank you.",
+  "asr": "Next word. I'm fine, thank you.",
+  "wer": 0.0,
+  "dur": 1.12,
   "bytes": 5280
  },
  {
   "kind": "w",
-  "key": "what-color-is-it",
+  "key": "what-color-is-it~394f13ee",
   "text": "What color is it?",
   "asr": "Next word. What color is it?",
   "wer": 0.0,
   "dur": 1.04,
-  "bytes": 5400
+  "bytes": 5280
+ },
+ {
+  "kind": "w",
+  "key": "see-you~75735f9f",
+  "text": "See you.",
+  "asr": "Next word, see you.",
+  "wer": 0.0,
+  "dur": 0.67,
+  "bytes": 3504
  },
  {
   "kind": "w",
@@ -262,12 +460,30 @@
  },
  {
   "kind": "w",
-  "key": "the-most-adj",
+  "key": "12-year-old~dd72b9f4",
+  "text": "12-year-old.",
+  "asr": "Next word, 12-year-old.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 4608
+ },
+ {
+  "kind": "w",
+  "key": "the-most-adj~9171e263",
   "text": "the most.",
   "asr": "Next word, the most.",
   "wer": 0.0,
   "dur": 0.68,
   "bytes": 3720
+ },
+ {
+  "kind": "w",
+  "key": "alone",
+  "text": "alone.",
+  "asr": "Next word, alone.",
+  "wer": 0.0,
+  "dur": 0.64,
+  "bytes": 3168
  },
  {
   "kind": "w",
@@ -280,12 +496,21 @@
  },
  {
   "kind": "w",
-  "key": "lost-and-found",
+  "key": "lost-and-found~bf7ffffa",
   "text": "Lost and Found.",
   "asr": "Next word, lost and found.",
   "wer": 0.0,
   "dur": 1.04,
-  "bytes": 5160
+  "bytes": 4992
+ },
+ {
+  "kind": "w",
+  "key": "id-card~0d416c3e",
+  "text": "ID card.",
+  "asr": "Next word, ID card.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4176
  },
  {
   "kind": "w",
@@ -298,30 +523,165 @@
  },
  {
   "kind": "w",
-  "key": "a-friend-of",
+  "key": "a-friend-of~5cdbc459",
   "text": "a friend of.",
   "asr": "Next word, a friend of.",
   "wer": 0.0,
   "dur": 0.82,
-  "bytes": 4152
+  "bytes": 4080
  },
  {
   "kind": "w",
-  "key": "nice-to-meet-you-too",
+  "key": "have-a-nice-day~31457053",
+  "text": "Have a nice day.",
+  "asr": "Next word, have a nice day.",
+  "wer": 0.0,
+  "dur": 0.99,
+  "bytes": 5472
+ },
+ {
+  "kind": "w",
+  "key": "watch-tv~65fe1876",
+  "text": "watch TV.",
+  "asr": "Next word, watch TV.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 4728
+ },
+ {
+  "kind": "w",
+  "key": "years-old~ffd138fc",
+  "text": "something years old.",
+  "asr": "Next word, something years old.",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 6336
+ },
+ {
+  "kind": "w",
+  "key": "nice-to-meet-you-too~1f9df89b",
   "text": "Nice to meet you, too.",
   "asr": "Next word. Nice to meet you too.",
   "wer": 0.0,
   "dur": 1.25,
-  "bytes": 6264
+  "bytes": 6288
  },
  {
   "kind": "w",
-  "key": "welcome-to",
+  "key": "in-english~a967450a",
+  "text": "in English.",
+  "asr": "Next word, in English.",
+  "wer": 0.0,
+  "dur": 0.84,
+  "bytes": 4272
+ },
+ {
+  "kind": "w",
+  "key": "how-many~673c5569",
+  "text": "How many?",
+  "asr": "Next word. How many?",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3648
+ },
+ {
+  "kind": "w",
+  "key": "ping-pong-bat~ab14c89d",
+  "text": "ping-pong bat.",
+  "asr": "Next word, ping pong bat.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 4680
+ },
+ {
+  "kind": "w",
+  "key": "welcome-to~5fce9c34",
   "text": "welcome to.",
-  "asr": "Next word, welcome to.",
+  "asr": "Next word, welcome to",
   "wer": 0.0,
   "dur": 0.95,
-  "bytes": 4440
+  "bytes": 4392
+ },
+ {
+  "kind": "w",
+  "key": "tell-sb-about-sth~72b34337",
+  "text": "tell somebody about something.",
+  "asr": "Next word, tell somebody about something.",
+  "wer": 0.0,
+  "dur": 1.42,
+  "bytes": 7296
+ },
+ {
+  "kind": "w",
+  "key": "be-good-at-doing-sth~6d3993b2",
+  "text": "be good at doing something.",
+  "asr": "Next word, be good at doing something.",
+  "wer": 0.0,
+  "dur": 1.31,
+  "bytes": 6288
+ },
+ {
+  "kind": "w",
+  "key": "ping-pong~fe41768e",
+  "text": "ping-pong.",
+  "asr": "Next word, ping pong.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "like-doing-sth~55403fe6",
+  "text": "like doing something.",
+  "asr": "Next word, like doing something.",
+  "wer": 0.0,
+  "dur": 1.17,
+  "bytes": 5784
+ },
+ {
+  "kind": "w",
+  "key": "enjoy-doing-sth~3fe20064",
+  "text": "enjoy doing something.",
+  "asr": "Next word. Enjoy doing something.",
+  "wer": 0.0,
+  "dur": 1.29,
+  "bytes": 6624
+ },
+ {
+  "kind": "w",
+  "key": "free-time",
+  "text": "free time.",
+  "asr": "Next word, free time.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4200
+ },
+ {
+  "kind": "w",
+  "key": "support",
+  "text": "support.",
+  "asr": "Next word, support.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3696
+ },
+ {
+  "kind": "w",
+  "key": "hobby",
+  "text": "hobby.",
+  "asr": "Next word, hobby.",
+  "wer": 0.0,
+  "dur": 0.62,
+  "bytes": 2976
+ },
+ {
+  "kind": "w",
+  "key": "cheer-for-sb~31537b04",
+  "text": "cheer for somebody.",
+  "asr": "Next word. Cheer for somebody.",
+  "wer": 0.0,
+  "dur": 1.0,
+  "bytes": 5664
  },
  {
   "kind": "w",
@@ -343,12 +703,21 @@
  },
  {
   "kind": "w",
-  "key": "like-enjoy-doing",
-  "text": "like.",
-  "asr": "Next word, like.",
+  "key": "like-enjoy-doing~9fe53753",
+  "text": "like or enjoy doing.",
+  "asr": "Next word, like or enjoy doing.",
   "wer": 0.0,
-  "dur": 0.53,
-  "bytes": 2568
+  "dur": 1.24,
+  "bytes": 5904
+ },
+ {
+  "kind": "w",
+  "key": "in-one-s-free-time~c5db4d3f",
+  "text": "in one's free time.",
+  "asr": "Next word, in one's free time.",
+  "wer": 0.0,
+  "dur": 1.14,
+  "bytes": 5760
  },
  {
   "kind": "w",
@@ -361,21 +730,30 @@
  },
  {
   "kind": "w",
-  "key": "support-one-s-hobby",
+  "key": "support-one-s-hobby~291c421e",
   "text": "support one's hobby.",
   "asr": "Next word, support one's hobby.",
   "wer": 0.0,
-  "dur": 1.17,
-  "bytes": 5952
+  "dur": 1.18,
+  "bytes": 6024
  },
  {
   "kind": "w",
-  "key": "play-with-sb",
+  "key": "play-with-sb~bcd297b8",
   "text": "play something with somebody.",
-  "asr": "Next word. Play something with somebody.",
+  "asr": "Next word, play something with somebody.",
   "wer": 0.0,
   "dur": 1.24,
-  "bytes": 6696
+  "bytes": 6864
+ },
+ {
+  "kind": "w",
+  "key": "come-to-sb~7c7755df",
+  "text": "come to somebody.",
+  "asr": "Next word, come to somebody.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 4824
  },
  {
   "kind": "s",
@@ -590,8 +968,8 @@
   "text": "The king can't catch her.",
   "asr": "The king can't catch her.",
   "wer": 0.0,
-  "dur": 1.41,
-  "bytes": 6624
+  "dur": 1.36,
+  "bytes": 6336
  },
  {
   "kind": "s",
@@ -1496,7 +1874,7 @@
  {
   "kind": "s",
   "key": "51eaa31f",
-  "text": "I'm a Lost and Found box, and I am in the library of No. 8 Middle School.",
+  "text": "I'm a Lost and Found box, and I am in the library of number 8 Middle School.",
   "asr": "I'm a lost and found box, and I am in the library of number 8 middle school.",
   "wer": 0.0,
   "dur": 4.64,
@@ -1562,8 +1940,8 @@
   "text": "Anna finds it in the school library this morning.",
   "asr": "Anna finds it in the school library this morning.",
   "wer": 0.0,
-  "dur": 2.6,
-  "bytes": 12312
+  "dur": 2.63,
+  "bytes": 12504
  },
  {
   "kind": "s",

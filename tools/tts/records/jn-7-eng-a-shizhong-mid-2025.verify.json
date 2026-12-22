@@ -1,12 +1,21 @@
 [
  {
   "kind": "w",
-  "key": "the-same-to-you",
+  "key": "the-same-to-you~12a0625a",
   "text": "The same to you.",
-  "asr": "Next word. The same to you.",
+  "asr": "Next word, the same to you.",
   "wer": 0.0,
   "dur": 0.94,
-  "bytes": 4704
+  "bytes": 4728
+ },
+ {
+  "kind": "w",
+  "key": "here-is~0439d62d",
+  "text": "here is.",
+  "asr": "Next word, here is.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3648
  },
  {
   "kind": "w",
@@ -19,30 +28,66 @@
  },
  {
   "kind": "w",
-  "key": "from-to",
-  "text": "from something to.",
+  "key": "from-to~9b16f8e2",
+  "text": "from something to something.",
   "asr": "Next word, from something to something.",
-  "wer": 0.333,
+  "wer": 0.0,
   "dur": 1.39,
-  "bytes": 7464
+  "bytes": 7392
  },
  {
   "kind": "w",
-  "key": "teachers-building",
+  "key": "teachers-building~e018350d",
   "text": "teachers' building.",
   "asr": "Next word, teacher's building.",
   "wer": 0.0,
   "dur": 1.02,
-  "bytes": 5376
+  "bytes": 5424
  },
  {
   "kind": "w",
-  "key": "how-good-is",
-  "text": "How good is?",
-  "asr": "Next word. How good is?",
+  "key": "between-and~09f68e06",
+  "text": "between something and something.",
+  "asr": "Next word, between something and something.",
   "wer": 0.0,
-  "dur": 0.82,
-  "bytes": 4296
+  "dur": 1.44,
+  "bytes": 8184
+ },
+ {
+  "kind": "w",
+  "key": "the-uk~23081ea8",
+  "text": "the UK.",
+  "asr": "Next word, the UK.",
+  "wer": 0.0,
+  "dur": 0.87,
+  "bytes": 3984
+ },
+ {
+  "kind": "w",
+  "key": "canada~5cf10bfb",
+  "text": "Canada.",
+  "asr": "Next word, Canada.",
+  "wer": 0.0,
+  "dur": 0.66,
+  "bytes": 3528
+ },
+ {
+  "kind": "w",
+  "key": "the-us~0b07f8e0",
+  "text": "the US.",
+  "asr": "Next word, the U.S.",
+  "wer": 1.0,
+  "dur": 0.88,
+  "bytes": 4800
+ },
+ {
+  "kind": "w",
+  "key": "how-good-is~6a037e37",
+  "text": "How good is something?",
+  "asr": "Next word, how good is something?",
+  "wer": 0.0,
+  "dur": 1.16,
+  "bytes": 5736
  },
  {
   "kind": "w",
@@ -73,12 +118,21 @@
  },
  {
   "kind": "w",
-  "key": "read-sth-to-sb",
+  "key": "read-sth-to-sb~cf372ca6",
   "text": "read something to somebody.",
   "asr": "Next word, read something to somebody.",
   "wer": 0.0,
   "dur": 1.38,
-  "bytes": 7272
+  "bytes": 7416
+ },
+ {
+  "kind": "w",
+  "key": "like-doing-sth~55403fe6",
+  "text": "like doing something.",
+  "asr": "Next word, like doing something.",
+  "wer": 0.0,
+  "dur": 1.17,
+  "bytes": 5784
  },
  {
   "kind": "w",
@@ -91,39 +145,39 @@
  },
  {
   "kind": "w",
-  "key": "hey-there",
+  "key": "hey-there~ef18140a",
   "text": "Hey there!",
   "asr": "Next word. Hey there.",
   "wer": 0.0,
-  "dur": 0.72,
-  "bytes": 3456
+  "dur": 0.74,
+  "bytes": 3648
  },
  {
   "kind": "w",
   "key": "with",
   "text": "with.",
-  "asr": "Next word, with noun prepositional phrase.",
-  "wer": 3.0,
-  "dur": 1.96,
-  "bytes": 9792
- },
- {
-  "kind": "w",
-  "key": "find-and-you-will",
-  "text": "Find something and you will.",
-  "asr": "Next word, find something and you will.",
+  "asr": "Next word, with",
   "wer": 0.0,
-  "dur": 1.46,
-  "bytes": 7512
+  "dur": 0.48,
+  "bytes": 2328
  },
  {
   "kind": "w",
-  "key": "use-to-do-sth",
+  "key": "find-and-you-will~071419c0",
+  "text": "Find something and you will something.",
+  "asr": "Next word, find something and you will something.",
+  "wer": 0.0,
+  "dur": 1.82,
+  "bytes": 9672
+ },
+ {
+  "kind": "w",
+  "key": "use-to-do-sth~69e57253",
   "text": "use something to do something.",
   "asr": "Next word, use something to do something.",
   "wer": 0.0,
   "dur": 1.45,
-  "bytes": 7680
+  "bytes": 7656
  },
  {
   "kind": "w",
@@ -133,6 +187,15 @@
   "wer": 0.0,
   "dur": 0.66,
   "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "be-for-sb~f2e14662",
+  "text": "be for somebody.",
+  "asr": "Next word, be for somebody.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 5208
  },
  {
   "kind": "w",
@@ -154,21 +217,21 @@
  },
  {
   "kind": "w",
-  "key": "great-grandparent",
+  "key": "great-grandparent~60223291",
   "text": "great-grandparent.",
   "asr": "Next word great-grandparent",
   "wer": 0.0,
   "dur": 1.15,
-  "bytes": 5448
+  "bytes": 5304
  },
  {
   "kind": "w",
-  "key": "know-sb-well",
+  "key": "know-sb-well~a9edd10d",
   "text": "know somebody well.",
   "asr": "Next word, know somebody well.",
   "wer": 0.0,
   "dur": 1.0,
-  "bytes": 5280
+  "bytes": 5184
  },
  {
   "kind": "w",
@@ -190,7 +253,7 @@
  },
  {
   "kind": "w",
-  "key": "have-no",
+  "key": "have-no~26e7bc72",
   "text": "have no.",
   "asr": "Next word. Have no.",
   "wer": 0.0,
@@ -217,21 +280,48 @@
  },
  {
   "kind": "w",
-  "key": "central-asia",
+  "key": "help-sb-to-do-sth~774537f7",
+  "text": "help somebody to do something.",
+  "asr": "Next word, help somebody to do something.",
+  "wer": 0.0,
+  "dur": 1.54,
+  "bytes": 8328
+ },
+ {
+  "kind": "w",
+  "key": "one-the-other~82df190e",
+  "text": "one something the other something.",
+  "asr": "Next word, one something, the other something.",
+  "wer": 0.0,
+  "dur": 1.58,
+  "bytes": 8568
+ },
+ {
+  "kind": "w",
+  "key": "central-asia~7ab566e8",
   "text": "Central Asia.",
   "asr": "Next word, Central Asia.",
   "wer": 0.0,
   "dur": 1.05,
-  "bytes": 5736
+  "bytes": 5712
  },
  {
   "kind": "w",
-  "key": "some-of",
+  "key": "make-sth-adj~08bee5a6",
+  "text": "make something.",
+  "asr": "Next word, make something.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4200
+ },
+ {
+  "kind": "w",
+  "key": "some-of~c8512462",
   "text": "some of.",
   "asr": "Next word, sum of.",
   "wer": 0.5,
   "dur": 0.7,
-  "bytes": 3576
+  "bytes": 3696
  },
  {
   "kind": "w",
@@ -244,6 +334,15 @@
  },
  {
   "kind": "w",
+  "key": "most-of~2162dc1b",
+  "text": "most of.",
+  "asr": "Next word. Most of.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 4152
+ },
+ {
+  "kind": "w",
   "key": "liter",
   "text": "liter.",
   "asr": "Next word, leader.",
@@ -253,12 +352,48 @@
  },
  {
   "kind": "w",
+  "key": "long-time-no-see~e53f3d82",
+  "text": "Long time no see.",
+  "asr": "Next word, long time no see.",
+  "wer": 0.0,
+  "dur": 1.16,
+  "bytes": 5808
+ },
+ {
+  "kind": "w",
+  "key": "take-sb-to~1add5988",
+  "text": "take somebody to.",
+  "asr": "Next word, take somebody too.",
+  "wer": 0.333,
+  "dur": 1.0,
+  "bytes": 5232
+ },
+ {
+  "kind": "w",
+  "key": "lucky-you~fc7d1353",
+  "text": "Lucky you!",
+  "asr": "Next word. Lucky you.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3600
+ },
+ {
+  "kind": "w",
   "key": "there",
   "text": "there.",
   "asr": "Next word. There.",
   "wer": 0.0,
   "dur": 0.56,
   "bytes": 2568
+ },
+ {
+  "kind": "w",
+  "key": "sound",
+  "text": "sound.",
+  "asr": "Next word, sound.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3192
  },
  {
   "kind": "w",
@@ -298,12 +433,57 @@
  },
  {
   "kind": "w",
+  "key": "want-to-do-sth~9c13ab9a",
+  "text": "want to do something.",
+  "asr": "Next word. Wanna do something?",
+  "wer": 0.5,
+  "dur": 1.1,
+  "bytes": 5544
+ },
+ {
+  "kind": "w",
+  "key": "one-day",
+  "text": "one day.",
+  "asr": "Next word, one day.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3744
+ },
+ {
+  "kind": "w",
+  "key": "ask-sb-for-help~1b70a91f",
+  "text": "ask somebody for help.",
+  "asr": "Next word, ask somebody for help.",
+  "wer": 0.0,
+  "dur": 1.19,
+  "bytes": 6216
+ },
+ {
+  "kind": "w",
+  "key": "with-one-s-help~1a106df6",
+  "text": "with one's help.",
+  "asr": "Next word, with one's help.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4200
+ },
+ {
+  "kind": "w",
   "key": "live-a-happy-life",
   "text": "live a happy life.",
   "asr": "Next word, live a happy life.",
   "wer": 0.0,
   "dur": 1.15,
   "bytes": 5616
+ },
+ {
+  "kind": "w",
+  "key": "tell-sb-that~f7cbf124",
+  "text": "tell somebody that.",
+  "asr": "Next word. Tell somebody that.",
+  "wer": 0.0,
+  "dur": 1.03,
+  "bytes": 5928
  },
  {
   "kind": "w",
@@ -316,12 +496,12 @@
  },
  {
   "kind": "w",
-  "key": "can-t",
+  "key": "can-t~ed786bd6",
   "text": "can't.",
   "asr": "Next word, can't.",
   "wer": 0.0,
-  "dur": 0.61,
-  "bytes": 2880
+  "dur": 0.58,
+  "bytes": 2856
  },
  {
   "kind": "w",
@@ -334,6 +514,15 @@
  },
  {
   "kind": "w",
+  "key": "spend-time-doing-sth~06067970",
+  "text": "spend time doing something.",
+  "asr": "Next word, spend time doing something.",
+  "wer": 0.0,
+  "dur": 1.51,
+  "bytes": 7368
+ },
+ {
+  "kind": "w",
   "key": "fishing",
   "text": "fishing.",
   "asr": "Next word, fishing.",
@@ -343,21 +532,48 @@
  },
  {
   "kind": "w",
-  "key": "is-there",
+  "key": "is-there~2cfae03c",
   "text": "Is there?",
   "asr": "Next word is there.",
   "wer": 0.0,
   "dur": 0.64,
-  "bytes": 3336
+  "bytes": 3312
  },
  {
   "kind": "w",
-  "key": "welcome-to",
+  "key": "welcome-to~5c6db80e",
   "text": "welcome to.",
   "asr": "Next word, welcome to.",
   "wer": 0.0,
-  "dur": 0.95,
-  "bytes": 4440
+  "dur": 0.94,
+  "bytes": 4392
+ },
+ {
+  "kind": "w",
+  "key": "12-year-old~dd72b9f4",
+  "text": "12-year-old.",
+  "asr": "Next word, 12-year-old.",
+  "wer": 0.0,
+  "dur": 0.94,
+  "bytes": 4608
+ },
+ {
+  "kind": "w",
+  "key": "like-best~6135f54e",
+  "text": "like something best.",
+  "asr": "Next word, like something best.",
+  "wer": 0.0,
+  "dur": 1.06,
+  "bytes": 5880
+ },
+ {
+  "kind": "w",
+  "key": "be-in-the-club~1e522142",
+  "text": "be in the club.",
+  "asr": "Next word, be in the club.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4128
  },
  {
   "kind": "w",
@@ -379,6 +595,15 @@
  },
  {
   "kind": "w",
+  "key": "12-year-old-12~388ee51f",
+  "text": "12-year-old 12.",
+  "asr": "Next word, 12-year-old 12.",
+  "wer": 0.0,
+  "dur": 1.27,
+  "bytes": 6408
+ },
+ {
+  "kind": "w",
   "key": "love-sports",
   "text": "love sports.",
   "asr": "Next word, love sports.",
@@ -394,6 +619,15 @@
   "wer": 0.0,
   "dur": 1.26,
   "bytes": 6264
+ },
+ {
+  "kind": "w",
+  "key": "see-you-soon~833bc385",
+  "text": "See you soon!",
+  "asr": "Next word. See you soon.",
+  "wer": 0.0,
+  "dur": 0.82,
+  "bytes": 4200
  },
  {
   "kind": "s",
@@ -452,11 +686,11 @@
  {
   "kind": "s",
   "key": "fb28aa6d",
-  "text": "Name: Fred Smith Class: Eight Grade: Seven Birthday: 2012-9-10.",
-  "asr": "Name, Fred Smith Class, 8th Grade, 7th Birthday, 2012-910",
+  "text": "Name: Fred Smith Class: Eight Grade: Seven Birthday: September 10th, 2012.",
+  "asr": "Name Fred Smith Class 8th Grade, 7th Birthday, September 10, 2012.",
   "wer": 0.25,
-  "dur": 5.01,
-  "bytes": 22680
+  "dur": 5.7,
+  "bytes": 25800
  },
  {
   "kind": "s",
@@ -542,11 +776,11 @@
  {
   "kind": "s",
   "key": "ac63e90e",
-  "text": "A. Mum. B. Dad. C. I'm not sure. D. Others:.",
-  "asr": "A mom, B dad, C I'm not sure, D others.",
-  "wer": 0.1,
-  "dur": 2.84,
-  "bytes": 13272
+  "text": "A. Mum. B. Dad. C. I'm not sure. D. Others: blank.",
+  "asr": "A mom, B dad, C I'm not sure, D others blank.",
+  "wer": 0.091,
+  "dur": 3.13,
+  "bytes": 14544
  },
  {
   "kind": "s",

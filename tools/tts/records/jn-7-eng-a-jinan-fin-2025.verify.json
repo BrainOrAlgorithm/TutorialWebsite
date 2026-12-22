@@ -46,12 +46,12 @@
  },
  {
   "kind": "w",
-  "key": "help-do-sth",
+  "key": "help-do-sth~05ad5bc4",
   "text": "help do something.",
   "asr": "Next word, help do something.",
   "wer": 0.0,
   "dur": 1.11,
-  "bytes": 5760
+  "bytes": 5712
  },
  {
   "kind": "w",
@@ -73,12 +73,12 @@
  },
  {
   "kind": "w",
-  "key": "find-one-s-way-around",
+  "key": "find-one-s-way-around~36ad1f14",
   "text": "find one's way around.",
   "asr": "Next word, find one's way around.",
   "wer": 0.0,
   "dur": 1.3,
-  "bytes": 6816
+  "bytes": 7056
  },
  {
   "kind": "w",
@@ -91,12 +91,39 @@
  },
  {
   "kind": "w",
+  "key": "friday~bc09cf52",
+  "text": "Friday.",
+  "asr": "Next word, Friday.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3864
+ },
+ {
+  "kind": "w",
   "key": "singer",
   "text": "singer.",
   "asr": "Next word, singer.",
   "wer": 0.0,
   "dur": 0.66,
   "bytes": 3624
+ },
+ {
+  "kind": "w",
+  "key": "thursday~99eb4fd7",
+  "text": "Thursday.",
+  "asr": "Next word, Thursday.",
+  "wer": 0.0,
+  "dur": 0.8,
+  "bytes": 4272
+ },
+ {
+  "kind": "w",
+  "key": "would-like-to-do-sth~e6a1561c",
+  "text": "would like to do something.",
+  "asr": "Next word would like to do something.",
+  "wer": 0.0,
+  "dur": 1.24,
+  "bytes": 6864
  },
  {
   "kind": "w",
@@ -118,6 +145,24 @@
  },
  {
   "kind": "w",
+  "key": "by-doing-sth~3546fe2c",
+  "text": "by doing something.",
+  "asr": "Next word, by doing something.",
+  "wer": 0.0,
+  "dur": 1.12,
+  "bytes": 5712
+ },
+ {
+  "kind": "w",
+  "key": "wednesday~e8239b77",
+  "text": "Wednesday.",
+  "asr": "Next word, Wednesday.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
   "key": "first-of-all",
   "text": "first of all.",
   "asr": "Next word, first of all.",
@@ -136,12 +181,30 @@
  },
  {
   "kind": "w",
-  "key": "half-hour",
+  "key": "caf~a82b5049",
+  "text": "café.",
+  "asr": "Next word, cafe.",
+  "wer": 1.0,
+  "dur": 0.71,
+  "bytes": 3600
+ },
+ {
+  "kind": "w",
+  "key": "be-able-to-do-sth~a6e99bc3",
+  "text": "be able to do something.",
+  "asr": "Next word, be able to do something.",
+  "wer": 0.0,
+  "dur": 1.28,
+  "bytes": 6744
+ },
+ {
+  "kind": "w",
+  "key": "half-hour~65c0fd85",
   "text": "half-hour.",
   "asr": "Next word, half hour.",
   "wer": 0.0,
   "dur": 0.81,
-  "bytes": 3984
+  "bytes": 4008
  },
  {
   "kind": "w",
@@ -154,12 +217,39 @@
  },
  {
   "kind": "w",
-  "key": "share-with",
-  "text": "share something with.",
+  "key": "share-with~b9667618",
+  "text": "share something with something.",
   "asr": "Next word, share something with something.",
-  "wer": 0.333,
+  "wer": 0.0,
   "dur": 1.36,
-  "bytes": 7464
+  "bytes": 7416
+ },
+ {
+  "kind": "w",
+  "key": "what-s-more~66d19176",
+  "text": "what's more.",
+  "asr": "Next word. What's more?",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3480
+ },
+ {
+  "kind": "w",
+  "key": "hope-to-do-sth~9032cc92",
+  "text": "hope to do something.",
+  "asr": "Next word, hope to do something.",
+  "wer": 0.0,
+  "dur": 1.22,
+  "bytes": 6168
+ },
+ {
+  "kind": "w",
+  "key": "thanks-for-doing-sth~f72a4b5d",
+  "text": "thanks for doing something.",
+  "asr": "Next word, thanks for doing something.",
+  "wer": 0.0,
+  "dur": 1.36,
+  "bytes": 6744
  },
  {
   "kind": "w",
@@ -181,6 +271,15 @@
  },
  {
   "kind": "w",
+  "key": "so-that",
+  "text": "so that.",
+  "asr": "Next word. So that...",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3912
+ },
+ {
+  "kind": "w",
   "key": "show-respect-to",
   "text": "show respect to.",
   "asr": "Next word, show respect too.",
@@ -190,39 +289,66 @@
  },
  {
   "kind": "w",
-  "key": "remember-to-do-sth",
+  "key": "remember-to-do-sth~1beeffd9",
   "text": "remember to do something.",
-  "asr": "Next word, remember to do something.",
+  "asr": "Next word. Remember to do something.",
   "wer": 0.0,
   "dur": 1.34,
-  "bytes": 6936
+  "bytes": 7008
  },
  {
   "kind": "w",
-  "key": "leave-to-the-last-minute",
+  "key": "leave-to-the-last-minute~3f29e69a",
   "text": "leave something to the last minute.",
   "asr": "Next word. Leave something to the last minute.",
   "wer": 0.0,
   "dur": 1.62,
-  "bytes": 8640
+  "bytes": 8616
  },
  {
   "kind": "w",
-  "key": "find-it-adj",
+  "key": "try-to-do-sth~10a100ed",
+  "text": "try to do something.",
+  "asr": "Next word, try to do something.",
+  "wer": 0.0,
+  "dur": 1.08,
+  "bytes": 5664
+ },
+ {
+  "kind": "w",
+  "key": "find-it-adj~b676f55b",
   "text": "find it.",
   "asr": "Next word. Find it.",
   "wer": 0.0,
-  "dur": 0.72,
-  "bytes": 3792
+  "dur": 0.71,
+  "bytes": 3696
  },
  {
   "kind": "w",
-  "key": "have-problems-doing-sth",
+  "key": "have-problems-doing-sth~2076bdc7",
   "text": "have problems doing something.",
   "asr": "Next word. Have problems doing something.",
   "wer": 0.0,
   "dur": 1.64,
-  "bytes": 8592
+  "bytes": 8568
+ },
+ {
+  "kind": "w",
+  "key": "ask-sb-for-help~1b70a91f",
+  "text": "ask somebody for help.",
+  "asr": "Next word, ask somebody for help.",
+  "wer": 0.0,
+  "dur": 1.19,
+  "bytes": 6216
+ },
+ {
+  "kind": "w",
+  "key": "one-day",
+  "text": "one day.",
+  "asr": "Next word, one day.",
+  "wer": 0.0,
+  "dur": 0.77,
+  "bytes": 3744
  },
  {
   "kind": "w",
@@ -253,6 +379,15 @@
  },
  {
   "kind": "w",
+  "key": "like-best",
+  "text": "like best.",
+  "asr": "Next word, like best.",
+  "wer": 0.0,
+  "dur": 0.78,
+  "bytes": 4128
+ },
+ {
+  "kind": "w",
   "key": "academy",
   "text": "academy.",
   "asr": "Next word, Academy.",
@@ -262,11 +397,38 @@
  },
  {
   "kind": "w",
+  "key": "pe~2c0000fe",
+  "text": "PE.",
+  "asr": "Next word, PA.",
+  "wer": 1.0,
+  "dur": 0.66,
+  "bytes": 3048
+ },
+ {
+  "kind": "w",
   "key": "ski",
   "text": "ski.",
   "asr": "Next word, ski.",
   "wer": 0.0,
   "dur": 0.63,
+  "bytes": 3504
+ },
+ {
+  "kind": "w",
+  "key": "spend-time-with-sb~6f10fb95",
+  "text": "spend time with somebody.",
+  "asr": "Next word, spend time with somebody.",
+  "wer": 0.0,
+  "dur": 1.36,
+  "bytes": 7296
+ },
+ {
+  "kind": "w",
+  "key": "ping-pong~fe41768e",
+  "text": "ping-pong.",
+  "asr": "Next word, ping pong.",
+  "wer": 0.0,
+  "dur": 0.76,
   "bytes": 3504
  },
  {
@@ -289,30 +451,84 @@
  },
  {
   "kind": "w",
-  "key": "happy-to-hear-that",
+  "key": "happy-to-hear-that~2b5fee67",
   "text": "Happy to hear that.",
   "asr": "Next word. Happy to hear that.",
   "wer": 0.0,
   "dur": 1.1,
-  "bytes": 5640
+  "bytes": 5568
  },
  {
   "kind": "w",
-  "key": "see-you",
+  "key": "tell-sb-about-sth~72b34337",
+  "text": "tell somebody about something.",
+  "asr": "Next word, tell somebody about something.",
+  "wer": 0.0,
+  "dur": 1.42,
+  "bytes": 7296
+ },
+ {
+  "kind": "w",
+  "key": "sound",
+  "text": "sound.",
+  "asr": "Next word, sound.",
+  "wer": 0.0,
+  "dur": 0.68,
+  "bytes": 3192
+ },
+ {
+  "kind": "w",
+  "key": "see-you~75735f9f",
   "text": "See you.",
-  "asr": "Next word. See you.",
+  "asr": "Next word, see you.",
   "wer": 0.0,
   "dur": 0.67,
-  "bytes": 3480
+  "bytes": 3504
  },
  {
   "kind": "w",
-  "key": "how-s",
+  "key": "how-s~971c997c",
   "text": "How's something?",
   "asr": "Next word. How something.",
   "wer": 0.5,
   "dur": 0.86,
-  "bytes": 4224
+  "bytes": 4272
+ },
+ {
+  "kind": "w",
+  "key": "spend-time-doing-sth~06067970",
+  "text": "spend time doing something.",
+  "asr": "Next word, spend time doing something.",
+  "wer": 0.0,
+  "dur": 1.51,
+  "bytes": 7368
+ },
+ {
+  "kind": "w",
+  "key": "free-time",
+  "text": "free time.",
+  "asr": "Next word, free time.",
+  "wer": 0.0,
+  "dur": 0.86,
+  "bytes": 4200
+ },
+ {
+  "kind": "w",
+  "key": "want-to-do-sth~9c13ab9a",
+  "text": "want to do something.",
+  "asr": "Next word. Wanna do something?",
+  "wer": 0.5,
+  "dur": 1.1,
+  "bytes": 5544
+ },
+ {
+  "kind": "w",
+  "key": "be-worried-that~5ff25a8d",
+  "text": "be worried that.",
+  "asr": "Next word, be worried that.",
+  "wer": 0.0,
+  "dur": 0.88,
+  "bytes": 4728
  },
  {
   "kind": "w",
@@ -325,12 +541,66 @@
  },
  {
   "kind": "w",
+  "key": "make-sb-do-sth~5b26939c",
+  "text": "make somebody do something.",
+  "asr": "Next word, make somebody do something.",
+  "wer": 0.0,
+  "dur": 1.37,
+  "bytes": 7056
+ },
+ {
+  "kind": "w",
+  "key": "with-one-s-help~1a106df6",
+  "text": "with one's help.",
+  "asr": "Next word, with one's help.",
+  "wer": 0.0,
+  "dur": 0.85,
+  "bytes": 4200
+ },
+ {
+  "kind": "w",
+  "key": "look-one-s-best~a6370fe2",
+  "text": "look one's best.",
+  "asr": "Next word, look one's best.",
+  "wer": 0.0,
+  "dur": 1.01,
+  "bytes": 5400
+ },
+ {
+  "kind": "w",
+  "key": "hear-sb-doing-sth~020f2b2c",
+  "text": "hear somebody doing something.",
+  "asr": "Next word, hear somebody doing something.",
+  "wer": 0.0,
+  "dur": 1.55,
+  "bytes": 7944
+ },
+ {
+  "kind": "w",
+  "key": "catch-one-s-eye~93faafc7",
+  "text": "catch one's eye.",
+  "asr": "Next word, catch one's eye.",
+  "wer": 0.0,
+  "dur": 0.96,
+  "bytes": 4848
+ },
+ {
+  "kind": "w",
   "key": "the-talk-of",
   "text": "the talk of.",
   "asr": "Next word, the talk of.",
   "wer": 0.0,
   "dur": 0.85,
   "bytes": 4248
+ },
+ {
+  "kind": "w",
+  "key": "thank-sb-for-doing-sth~64eff177",
+  "text": "thank somebody for doing something.",
+  "asr": "Next word. Thank somebody for doing something.",
+  "wer": 0.0,
+  "dur": 1.64,
+  "bytes": 8736
  },
  {
   "kind": "w",
@@ -379,6 +649,15 @@
  },
  {
   "kind": "w",
+  "key": "brush-one-s-teeth~3abe44a7",
+  "text": "brush one's teeth.",
+  "asr": "Next word, brush one's teeth.",
+  "wer": 0.0,
+  "dur": 0.98,
+  "bytes": 5136
+ },
+ {
+  "kind": "w",
   "key": "student-center",
   "text": "student center.",
   "asr": "Next word, Student Center.",
@@ -397,6 +676,15 @@
  },
  {
   "kind": "w",
+  "key": "how-many~673c5569",
+  "text": "How many?",
+  "asr": "Next word. How many?",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 3648
+ },
+ {
+  "kind": "w",
   "key": "grandchildren",
   "text": "grandchildren.",
   "asr": "Next word, grandchildren.",
@@ -406,21 +694,30 @@
  },
  {
   "kind": "w",
-  "key": "next-monday",
+  "key": "next-monday~c892bcf8",
   "text": "next Monday.",
   "asr": "Next word. Next Monday.",
   "wer": 0.0,
   "dur": 1.01,
-  "bytes": 5136
+  "bytes": 5088
  },
  {
   "kind": "w",
-  "key": "from-to",
+  "key": "from-to~11f10356",
   "text": "from something to something.",
   "asr": "Next word, from something to something.",
   "wer": 0.0,
   "dur": 1.39,
-  "bytes": 7464
+  "bytes": 7392
+ },
+ {
+  "kind": "w",
+  "key": "chinese~7e11ec68",
+  "text": "Chinese.",
+  "asr": "Next word, Chinese.",
+  "wer": 0.0,
+  "dur": 0.73,
+  "bytes": 4080
  },
  {
   "kind": "w",
@@ -451,16 +748,16 @@
  },
  {
   "kind": "w",
-  "key": "welcome-to",
+  "key": "welcome-to~5c6db80e",
   "text": "welcome to.",
   "asr": "Next word, welcome to.",
   "wer": 0.0,
-  "dur": 0.95,
-  "bytes": 4440
+  "dur": 0.94,
+  "bytes": 4392
  },
  {
   "kind": "w",
-  "key": "i-m-sure",
+  "key": "i-m-sure~48dba407",
   "text": "I'm sure.",
   "asr": "Next word, I'm sure.",
   "wer": 0.0,
@@ -1742,8 +2039,8 @@
   "text": "One of her paintings, a picture of a sunny day, catches people's eyes and becomes the talk of the show.",
   "asr": "One of her paintings, A Picture of a Sunny Day, catches people's eyes and becomes the talk of the show.",
   "wer": 0.0,
-  "dur": 5.99,
-  "bytes": 27408
+  "dur": 5.98,
+  "bytes": 27696
  },
  {
   "kind": "s",
@@ -1865,20 +2162,20 @@
  {
   "kind": "s",
   "key": "ffb90bcc",
-  "text": "In the afternoon, we have English and PE from fourteen o'clock to fifteen thirty.",
-  "asr": "In the afternoon, we have English and PE from 14 o'clock to 15.30.",
+  "text": "In the afternoon, we have English and PE from two p.m. to three thirty p.m.",
+  "asr": "In the afternoon, we have English and PE from 2 p.m. to 3.30 p.m.",
   "wer": 0.0,
-  "dur": 5.05,
-  "bytes": 22920
+  "dur": 5.15,
+  "bytes": 23520
  },
  {
   "kind": "s",
   "key": "a7f73f44",
-  "text": "From fifteen thirty to seventeen o'clock, we have science club activities.",
-  "asr": "From 1530 to 17 o'clock, we have Science Club activities.",
-  "wer": 0.364,
-  "dur": 4.46,
-  "bytes": 21360
+  "text": "From three thirty p.m. to five p.m., we have science club activities.",
+  "asr": "From 3.30 p.m. to 5 p.m., we have Science Club activities.",
+  "wer": 0.0,
+  "dur": 4.33,
+  "bytes": 20328
  },
  {
   "kind": "s",

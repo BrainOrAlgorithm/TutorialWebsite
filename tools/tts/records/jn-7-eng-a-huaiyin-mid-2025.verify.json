@@ -1,12 +1,21 @@
 [
  {
   "kind": "w",
-  "key": "un",
+  "key": "un~80f3bada",
   "text": "UN.",
   "asr": "Next word, UN.",
   "wer": 0.0,
-  "dur": 0.7,
-  "bytes": 3336
+  "dur": 0.68,
+  "bytes": 3216
+ },
+ {
+  "kind": "w",
+  "key": "uk~7df3b621",
+  "text": "UK.",
+  "asr": "Next word, UK.",
+  "wer": 0.0,
+  "dur": 0.72,
+  "bytes": 3288
  },
  {
   "kind": "w",
@@ -16,6 +25,15 @@
   "wer": 0.0,
   "dur": 0.7,
   "bytes": 3408
+ },
+ {
+  "kind": "w",
+  "key": "ping-pong~fe41768e",
+  "text": "ping-pong.",
+  "asr": "Next word, ping pong.",
+  "wer": 0.0,
+  "dur": 0.76,
+  "bytes": 3504
  },
  {
   "kind": "w",
@@ -46,21 +64,39 @@
  },
  {
   "kind": "w",
-  "key": "september",
+  "key": "september~c212b600",
   "text": "September.",
-  "asr": "Next word, September.",
+  "asr": "Next word. September.",
   "wer": 0.0,
   "dur": 0.82,
-  "bytes": 4536
+  "bytes": 4560
  },
  {
   "kind": "w",
-  "key": "sunday",
+  "key": "wednesday~e8239b77",
+  "text": "Wednesday.",
+  "asr": "Next word, Wednesday.",
+  "wer": 0.0,
+  "dur": 0.79,
+  "bytes": 3936
+ },
+ {
+  "kind": "w",
+  "key": "make-sb-do-sth~5b26939c",
+  "text": "make somebody do something.",
+  "asr": "Next word, make somebody do something.",
+  "wer": 0.0,
+  "dur": 1.37,
+  "bytes": 7056
+ },
+ {
+  "kind": "w",
+  "key": "sunday~d0f065f9",
   "text": "Sunday.",
   "asr": "Next word, Sunday.",
   "wer": 0.0,
   "dur": 0.69,
-  "bytes": 3864
+  "bytes": 3792
  },
  {
   "kind": "w",
@@ -73,12 +109,39 @@
  },
  {
   "kind": "w",
-  "key": "learn-from",
-  "text": "learn something from.",
+  "key": "learn-from~4243e39b",
+  "text": "learn something from something.",
   "asr": "Next word, learn something from something.",
-  "wer": 0.333,
+  "wer": 0.0,
   "dur": 1.46,
-  "bytes": 7512
+  "bytes": 7488
+ },
+ {
+  "kind": "w",
+  "key": "make-sb-laugh~758f780f",
+  "text": "make somebody laugh.",
+  "asr": "Next word, make somebody laugh.",
+  "wer": 0.0,
+  "dur": 1.11,
+  "bytes": 5976
+ },
+ {
+  "kind": "w",
+  "key": "buy-sb-sth~6b33845b",
+  "text": "buy somebody something.",
+  "asr": "Next word, buy somebody something.",
+  "wer": 0.0,
+  "dur": 1.19,
+  "bytes": 6120
+ },
+ {
+  "kind": "w",
+  "key": "put-into~e01508bc",
+  "text": "put something into something.",
+  "asr": "Next word, put something into something.",
+  "wer": 0.0,
+  "dur": 1.26,
+  "bytes": 6672
  },
  {
   "kind": "w",
@@ -109,12 +172,12 @@
  },
  {
   "kind": "w",
-  "key": "mrs",
+  "key": "mrs~49832757",
   "text": "Mrs.",
-  "asr": "Next word, Mrs.",
+  "asr": "Next word. Mrs.",
   "wer": 0.0,
   "dur": 0.68,
-  "bytes": 3456
+  "bytes": 3480
  },
  {
   "kind": "w",
@@ -127,21 +190,30 @@
  },
  {
   "kind": "w",
-  "key": "what-a-adj-n",
+  "key": "what-a-adj-n~e95b8c88",
   "text": "What a, adjective, noun!",
   "asr": "Next word, what an adjective noun.",
   "wer": 0.25,
   "dur": 1.35,
-  "bytes": 6648
+  "bytes": 6720
  },
  {
   "kind": "w",
-  "key": "keep-one-s-head-down",
+  "key": "both-and~9bc2fbff",
+  "text": "both something and something.",
+  "asr": "Next word, both something and something.",
+  "wer": 0.0,
+  "dur": 1.34,
+  "bytes": 6600
+ },
+ {
+  "kind": "w",
+  "key": "keep-one-s-head-down~d2c80a40",
   "text": "keep one's head down.",
   "asr": "Next word. Keep one's head down.",
   "wer": 0.0,
   "dur": 1.22,
-  "bytes": 5904
+  "bytes": 6000
  },
  {
   "kind": "w",
@@ -151,6 +223,33 @@
   "wer": 0.0,
   "dur": 1.08,
   "bytes": 5088
+ },
+ {
+  "kind": "w",
+  "key": "show-sth-to-sb~ada4951b",
+  "text": "show something to somebody.",
+  "asr": "Next word. Show something to somebody.",
+  "wer": 0.0,
+  "dur": 1.36,
+  "bytes": 7440
+ },
+ {
+  "kind": "w",
+  "key": "borrow-from~0c3db680",
+  "text": "borrow something from something.",
+  "asr": "Next word. Borrow something from something.",
+  "wer": 0.0,
+  "dur": 1.49,
+  "bytes": 7584
+ },
+ {
+  "kind": "w",
+  "key": "why-don-t-we~c4c93012",
+  "text": "Why don't we?",
+  "asr": "Next word. Why don't we?",
+  "wer": 0.0,
+  "dur": 0.75,
+  "bytes": 3600
  },
  {
   "kind": "w",
@@ -172,12 +271,30 @@
  },
  {
   "kind": "w",
+  "key": "how-to-do-sth~f5daa39c",
+  "text": "how to do something.",
+  "asr": "Next word, how to do something.",
+  "wer": 0.0,
+  "dur": 1.06,
+  "bytes": 5640
+ },
+ {
+  "kind": "w",
   "key": "make-time",
   "text": "make time.",
   "asr": "Next word. Make time.",
   "wer": 0.0,
   "dur": 0.83,
   "bytes": 3648
+ },
+ {
+  "kind": "w",
+  "key": "ask-sb-to-do-sth~e2017b6e",
+  "text": "ask somebody to do something.",
+  "asr": "Next word, ask somebody to do something.",
+  "wer": 0.0,
+  "dur": 1.51,
+  "bytes": 8448
  },
  {
   "kind": "w",
@@ -199,12 +316,39 @@
  },
  {
   "kind": "w",
-  "key": "keep-to-oneself",
+  "key": "make-sb-adj~8671bc18",
+  "text": "make somebody.",
+  "asr": "Next word, make somebody.",
+  "wer": 0.0,
+  "dur": 0.89,
+  "bytes": 4464
+ },
+ {
+  "kind": "w",
+  "key": "give-sth-to-sb~e5c364fb",
+  "text": "give something to somebody.",
+  "asr": "Next word, give something to somebody.",
+  "wer": 0.0,
+  "dur": 1.27,
+  "bytes": 6888
+ },
+ {
+  "kind": "w",
+  "key": "keep-to-oneself~928be2af",
   "text": "keep something to oneself.",
   "asr": "Next word. Keep something to oneself.",
   "wer": 0.0,
-  "dur": 1.4,
+  "dur": 1.41,
   "bytes": 7320
+ },
+ {
+  "kind": "w",
+  "key": "be-there-for-sb~15a57864",
+  "text": "be there for somebody.",
+  "asr": "Next word, be there for somebody.",
+  "wer": 0.0,
+  "dur": 1.06,
+  "bytes": 6168
  },
  {
   "kind": "w",
@@ -217,11 +361,20 @@
  },
  {
   "kind": "w",
-  "key": "october",
+  "key": "help-sb-with-sth~f2d2c5aa",
+  "text": "help somebody with something.",
+  "asr": "Next word, help somebody with something.",
+  "wer": 0.0,
+  "dur": 1.37,
+  "bytes": 7056
+ },
+ {
+  "kind": "w",
+  "key": "october~ecf21807",
   "text": "October.",
   "asr": "Next word, October.",
   "wer": 0.0,
-  "dur": 0.78,
+  "dur": 0.76,
   "bytes": 3624
  },
  {
@@ -262,6 +415,24 @@
  },
  {
   "kind": "w",
+  "key": "welcome-to~28fd8914",
+  "text": "Welcome to.",
+  "asr": "Next word, welcome to.",
+  "wer": 0.0,
+  "dur": 0.95,
+  "bytes": 4464
+ },
+ {
+  "kind": "w",
+  "key": "13-year-old~4a4cd6a1",
+  "text": "13-year-old.",
+  "asr": "Next word, 13-year-old.",
+  "wer": 0.0,
+  "dur": 1.15,
+  "bytes": 5688
+ },
+ {
+  "kind": "w",
   "key": "card-game",
   "text": "card game.",
   "asr": "Next word, card game.",
@@ -277,6 +448,15 @@
   "wer": 0.0,
   "dur": 0.96,
   "bytes": 4440
+ },
+ {
+  "kind": "w",
+  "key": "want-to-do-sth~9c13ab9a",
+  "text": "want to do something.",
+  "asr": "Next word. Wanna do something?",
+  "wer": 0.5,
+  "dur": 1.1,
+  "bytes": 5544
  },
  {
   "kind": "w",
@@ -298,12 +478,12 @@
  },
  {
   "kind": "w",
-  "key": "be-nice-to-sb",
+  "key": "be-nice-to-sb~1204ef0f",
   "text": "be nice to somebody.",
-  "asr": "Next word, be nice to somebody.",
+  "asr": "Next word. Be nice to somebody.",
   "wer": 0.0,
-  "dur": 1.13,
-  "bytes": 6312
+  "dur": 1.14,
+  "bytes": 6120
  },
  {
   "kind": "w",
@@ -316,12 +496,12 @@
  },
  {
   "kind": "w",
-  "key": "13-year-old-13",
+  "key": "13-year-old-13~dd8a80ef",
   "text": "13-year-old 13.",
-  "asr": "Next word. 13-year-old 13.",
+  "asr": "Next word, 13-year-old 13.",
   "wer": 0.0,
   "dur": 1.56,
-  "bytes": 7320
+  "bytes": 7248
  },
  {
   "kind": "w",
@@ -334,12 +514,57 @@
  },
  {
   "kind": "w",
+  "key": "one-of-the-most~f3598ac2",
+  "text": "one of the most.",
+  "asr": "Next word, one of the most.",
+  "wer": 0.0,
+  "dur": 0.93,
+  "bytes": 5088
+ },
+ {
+  "kind": "w",
+  "key": "need-to-do-sth~49d1a87c",
+  "text": "need to do something.",
+  "asr": "Next word. Need to do something.",
+  "wer": 0.0,
+  "dur": 1.18,
+  "bytes": 6120
+ },
+ {
+  "kind": "w",
   "key": "full-name",
   "text": "full name.",
   "asr": "Next word, full name.",
   "wer": 0.0,
   "dur": 0.84,
   "bytes": 4152
+ },
+ {
+  "kind": "w",
+  "key": "spend-time-doing-sth~06067970",
+  "text": "spend time doing something.",
+  "asr": "Next word, spend time doing something.",
+  "wer": 0.0,
+  "dur": 1.51,
+  "bytes": 7368
+ },
+ {
+  "kind": "w",
+  "key": "would-like-to-do-sth~e6a1561c",
+  "text": "would like to do something.",
+  "asr": "Next word would like to do something.",
+  "wer": 0.0,
+  "dur": 1.24,
+  "bytes": 6864
+ },
+ {
+  "kind": "w",
+  "key": "between-and~09f68e06",
+  "text": "between something and something.",
+  "asr": "Next word, between something and something.",
+  "wer": 0.0,
+  "dur": 1.44,
+  "bytes": 8184
  },
  {
   "kind": "w",
@@ -379,6 +604,15 @@
  },
  {
   "kind": "w",
+  "key": "years-old~1ebba136",
+  "text": "something years old.",
+  "asr": "Next word, something years old.",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 6216
+ },
+ {
+  "kind": "w",
   "key": "tall",
   "text": "tall.",
   "asr": "Next word. Tall.",
@@ -397,12 +631,30 @@
  },
  {
   "kind": "w",
-  "key": "like-doing-sth",
+  "key": "in-one-s-free-time~c5db4d3f",
+  "text": "in one's free time.",
+  "asr": "Next word, in one's free time.",
+  "wer": 0.0,
+  "dur": 1.14,
+  "bytes": 5760
+ },
+ {
+  "kind": "w",
+  "key": "like-doing-sth~55403fe6",
   "text": "like doing something.",
   "asr": "Next word, like doing something.",
   "wer": 0.0,
   "dur": 1.17,
-  "bytes": 5688
+  "bytes": 5784
+ },
+ {
+  "kind": "w",
+  "key": "years-old~74a7e2e2",
+  "text": "something years old.",
+  "asr": "Next word, something years old.",
+  "wer": 0.0,
+  "dur": 1.2,
+  "bytes": 6312
  },
  {
   "kind": "w",
@@ -433,12 +685,12 @@
  },
  {
   "kind": "w",
-  "key": "play-ping-pong",
+  "key": "play-ping-pong~ffecf27a",
   "text": "play ping-pong.",
   "asr": "Next word, play ping pong.",
   "wer": 0.0,
-  "dur": 1.02,
-  "bytes": 4728
+  "dur": 1.0,
+  "bytes": 4752
  },
  {
   "kind": "w",
@@ -451,7 +703,7 @@
  },
  {
   "kind": "w",
-  "key": "on-a-street",
+  "key": "on-a-street~9da0b2a8",
   "text": "on a street.",
   "asr": "Next word, on a street.",
   "wer": 0.0,
@@ -581,8 +833,8 @@
   "text": "I read a science book and a storybook.",
   "asr": "I read a science book and a story book.",
   "wer": 0.25,
-  "dur": 2.14,
-  "bytes": 9984
+  "dur": 2.2,
+  "bytes": 10608
  },
  {
   "kind": "s",
