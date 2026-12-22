@@ -150,8 +150,8 @@
     ["D|An English dictionary","就是这几个词",5,"An English dictionary","这一句的开头是 An English dictionary（英语词典）。它就是那个最棒的帮手，和 D 选项一字不差。","英语词典","英语词典"] ],
   l: "第 2 段说，英语词典是你最棒的帮手，所以选 D。",
   w: {
-    A: "原文只说可以向老师求助（ask your teachers），没有说老师是最棒的帮手。",
-    B: "原文只说可以向朋友求助（ask your ... friends），没有说朋友是最棒的帮手。",
+    A: "原文只说可以向 teachers or friends（老师或朋友）求助，没有说老师是最棒的帮手。",
+    B: "原文只说可以向 teachers or friends（老师或朋友）求助，没有说朋友是最棒的帮手。",
     C: "Chinese dictionary 是“汉语词典”。原文说的是 An English dictionary（英语词典）。",
     D: "和第 2 段第一句的 An English dictionary（英语词典）一字不差。" },
   k: "细节理解：找最棒的帮手",
@@ -279,7 +279,7 @@
     ["D|do as the Romans do","因为各国不同",19,"look different","第 4 段第一句说，每个国家的问候方式 look different（看起来都不一样）。做法不一样，所以到了哪里就要照哪里的做法。","随俗","看起来都不一样"],
     ["D|When in Rome","说的是同类的事",25,"meet people from other countries","When in Rome 是“在罗马的时候”，说的是到了别的地方。原文说的是遇到来自其他国家的人，都是和别处的人打交道。","入乡","遇到来自其他国家的人"],
     ["D|do as the Romans do","做法一致",25,"try the right way to say hello","do as the Romans do 是“照罗马人那样做”。原文劝大家试着用恰当的方式问好，也就是照对方的习惯来。","随俗","试着用恰当的方式问好"],
-    ["D|do as the Romans do","举了例子",26,"Namaste","后面举了三句问候语。其中的 Namaste 就是第 3 段讲的印度人的说法，这就是照当地人的习惯问好。","随俗","Namaste"] ],
+    ["D|do as the Romans do","举了例子",26,"Namaste","后面举了三句问候语。其中的 Namaste 就是前面讲过的印度人的说法。见到印度人就这样说，这就是照当地人的习惯问好。","随俗","Namaste"] ],
   l: "问候的方式各国不同，要用恰当的方式问好，这就是“入乡随俗”，所以选 D。",
   w: {
     A: "“熟能生巧”说的是多练习。原文没有讲练习，讲的是各国怎样打招呼。",
@@ -560,14 +560,14 @@
   z: "难过",
   m: [
     ["____","脸上的变化",8,"soon gone","第 3 段第一句说，爸爸脸上的笑容 soon gone（很快消失了）。笑容没有了，说明他的心情不好。","","很快消失了"],
-    ["____","心里在想的事",10,"there is still a long way to go","爸爸心里想，女儿要学会分享，也许还有很长的路要走。他以为女儿不愿意分享，所以有点难过。","","还有很长的路要走"],
+    ["____","心里在想的事",10,"there is still a long way to go","爸爸心里想，女儿要学会分享，也许还有很长的路要走。他觉得女儿还没有学会分享，所以有点难过。","","还有很长的路要走"],
     ["her","指的是",5,"The daughter","爸爸想的 For her（对她来说），her（她）指的是第 2 段说的 The daughter（女儿）。","她","女儿"] ],
   l: "笑容消失了，又觉得女儿还没学会分享，所以爸爸感到 sad（难过）。",
   r: "sad 是形容词，放在 feels（感到）后面，说明爸爸的心情。前面的 a little（有点）说明难过的程度。",
   w: {
     A: ["adj.","be busy doing sth. 忙着做某事","Mum is too busy to cook dinner today.","妈妈今天太{忙碌}了，没法做晚饭。","爸爸在陪女儿玩，原文没有说他忙。"],
-    B: ["adj.","be tired after… ……以后很疲倦","I felt tired after the long walk.","走了很远的路，我感到很{疲倦}。","原文没有说爸爸累，说的是他为女儿担心。"],
-    C: ["adj.","feel sad 感到难过","She was sad because she lost her dog.","她的狗丢了，她很{难过}。","笑容消失了，心里又在担心女儿，这就是难过。"],
+    B: ["adj.","be tired after… ……以后很疲倦","I felt tired after the long walk.","走了很远的路，我感到很{疲倦}。","原文没有说爸爸累，说的是他觉得女儿还没学会分享。"],
+    C: ["adj.","feel sad 感到难过","She was sad because she lost her dog.","她的狗丢了，她很{难过}。","笑容消失了，又觉得女儿还没学会分享，这时的心情就是难过。"],
     D: ["adj.","be lucky to do sth. 有幸做某事","I am lucky to have such a good friend.","有这样一个好朋友，我很{幸运}。","幸运是好的感受，和笑容消失正好相反。"] },
   k: "形容词辨析：看爸爸的心情",
   e: "容易错选 B，因为看到“很长的路”就想到累，但这里说的是女儿学会分享还要很久。" },
@@ -576,7 +576,7 @@
   m: [
     ["____","修饰的是",11,"watches","空格说的是爸爸怎样 watches（看着）女儿。要选一个能说明“怎样看”的词。","","看着"],
     ["____","同时在做的事",11,"waiting","爸爸一边看，一边 waiting（等待着）女儿的答复。等别人说话的时候，自己不出声，所以是“静静地”。","","等待着"],
-    ["her reply","她的答复是",12,"you can have this one","下一句女儿才开口说，你可以吃这一个。在她说话之前，爸爸一直没有说话。","她的答复","你可以吃这一个"] ],
+    ["her reply","她的答复是",12,"you can have this one","下一句女儿才开口回答：你可以吃这一个。爸爸等的就是这句话，他是在安静地等女儿开口。","她的答复","你可以吃这一个"] ],
   l: "爸爸不说话，等着女儿回答，所以选 quietly（静静地）。",
   r: "quietly 是副词，由形容词 quiet（安静的）加 ly 变来，修饰动词 watches（看着），说明他是怎样看的。",
   w: {
@@ -668,7 +668,7 @@
   r: "think 是动词，意思是“想”。前面有 to，to 后面的动词用原形，所以直接写 think。",
   w: {
     A: ["v.","want to do sth. 想要做某事","What do you want to eat for breakfast?","早餐你{想要}吃什么？","want 后面要说想要什么。这里直接接 badly about others，说不通。"],
-    B: ["v.","help sb. do sth. 帮助某人做某事","These tips can help you study better.","这些建议能{帮助}你学得更好。","爸爸做错的不是帮助别人，是把女儿想坏了。"],
+    B: ["v.","help sb. do sth. 帮助某人做某事","These tips can help you study better.","这些建议能{帮助}你学得更好。","爸爸做错的不是帮助别人，而是把女儿往坏处想了。"],
     C: ["v.","show sb. sth. 给某人看某物","Students will show their drawings at the art festival.","学生们将在艺术节上{展示}他们的画。","show 后面要接展示的东西，这里没有。"],
     D: ["v.","think about… 想……；认为……","What do you think about this new film?","你{认为}这部新电影怎么样？","think badly about others 是“把别人往坏处想”，和第 4 段说的一致。"] },
   k: "动词辨析：爸爸做错了什么",
