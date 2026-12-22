@@ -1,0 +1,8 @@
+W-057: 156 clips, 152 pass at once
+  seed 1: 4 tried, 0 now pass
+  seed 2: 4 tried, 1 now pass
+  seed 3: 3 tried, 0 now pass
+LISTEN W-057: clips 156 first 152 other seed 2 left 3
+LEFT w shore | shore. | Next word, sure. / Next word. Shore. | 0.0 []
+LEFT w shorten | shorten. | Next word. Short. / Next word, short. | 0.2 []
+LEFT w sing-better-than | sing better than. | Next word. Sing better then. / Next word, sing better than. | 0.0 []
