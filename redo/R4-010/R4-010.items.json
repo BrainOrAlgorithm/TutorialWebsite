@@ -1,0 +1,60 @@
+{
+ "id": "R4-010",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "what",
+   "pos": "pron.",
+   "key": "what",
+   "text": "what.",
+   "ps": "wˈʌt .",
+   "file": "audio/w/what.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Finally",
+   "pos": "adv.",
+   "key": "finally~ccb51748",
+   "text": "Finally.",
+   "ps": "fˈInᵊli .",
+   "file": "audio/w/finally~ccb51748.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Until",
+   "pos": "conj.",
+   "key": "until~62eafbef",
+   "text": "Until.",
+   "ps": "ˌʌntˈɪl .",
+   "file": "audio/w/until~62eafbef.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Usually",
+   "pos": "adv.",
+   "key": "usually~343ab1b2",
+   "text": "Usually.",
+   "ps": "jˈuʒəwəli .",
+   "file": "audio/w/usually~343ab1b2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Encouraged",
+   "pos": "v.",
+   "key": "encouraged~ecb5011a",
+   "text": "Encouraged.",
+   "ps": "ɪnkˈɜɹɪʤd .",
+   "file": "audio/w/encouraged~ecb5011a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Give out",
+   "pos": "v. phr.",
+   "key": "give-out~d4ee87d8",
+   "text": "Give out.",
+   "ps": "ɡˈɪv ˈWt .",
+   "file": "audio/w/give-out~d4ee87d8.opus"
+  }
+ ]
+}
