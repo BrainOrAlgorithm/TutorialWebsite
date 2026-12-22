@@ -1,0 +1,159 @@
+{
+ "id": "R-013",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "bush",
+   "pos": "n.",
+   "key": "bush",
+   "text": "bush.",
+   "ps": "bˈʊʃ .",
+   "file": "audio/w/bush.opus"
+  },
+  {
+   "kind": "w",
+   "w": "am",
+   "pos": "v.",
+   "key": "am",
+   "text": "am.",
+   "ps": "ˈæm .",
+   "file": "audio/w/am.opus"
+  },
+  {
+   "kind": "w",
+   "w": "as if",
+   "pos": "conj.",
+   "key": "as-if",
+   "text": "as if.",
+   "ps": "æz ˈɪf .",
+   "file": "audio/w/as-if.opus"
+  },
+  {
+   "kind": "w",
+   "w": "crowd into",
+   "pos": "",
+   "key": "crowd-into",
+   "text": "crowd into.",
+   "ps": "kɹˈWd ˈɪntu .",
+   "file": "audio/w/crowd-into.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wider",
+   "pos": "adj.",
+   "key": "wider",
+   "text": "wider.",
+   "ps": "wˈIdəɹ .",
+   "file": "audio/w/wider.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Hi, I am Helen.",
+   "key": "76a01c53",
+   "text": "Hi, I am Helen.",
+   "file": "audio/s/R-013/76a01c53.opus",
+   "ps": "hˈI , ˌI ɐm hˈɛlən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Self-service machines on every floor (If you have trouble when borrowing books, librarians on the third floor can lend a hand.)",
+   "key": "792d5031",
+   "text": "Self-service machines on every floor (If you have trouble when borrowing books, librarians on the third floor can lend a hand.).",
+   "file": "audio/s/R-013/792d5031.opus",
+   "ps": "sˌɛlfsˈɜɹvəs məʃˈinz ˌɔn ˈɛvəɹi flˈɔɹ ( ˌɪf ju hæv tɹˈʌbᵊl wˌɛn bˈɑɹəwɪŋ bˈʊks , lIbɹˈɛɹiənz ˌɔn ðə θˈɜɹd flˈɔɹ kæn lˈɛnd ɐ hˈænd . ) ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tom was walking the dog.",
+   "key": "2bb571d6",
+   "text": "Tom was walking the dog.",
+   "file": "audio/s/R-013/2bb571d6.opus",
+   "ps": "tˈɑm wʌz wˈɔkɪŋ ðə dˈɔɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She felt deep regret for not finishing her drawing.",
+   "key": "793d9e03",
+   "text": "She felt deep regret for not finishing her drawing.",
+   "file": "audio/s/R-013/793d9e03.opus",
+   "ps": "ʃˌi fˈɛlt dˈip ɹəɡɹˈɛt fɔɹ nˌɑt fˈɪnɪʃɪŋ hɜɹ dɹˈɔɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Foster believes that today's Toddler is only the first step.",
+   "key": "5f026cf0",
+   "text": "Foster believes that today's Toddler is only the first step.",
+   "file": "audio/s/R-013/5f026cf0.opus",
+   "ps": "fˈɔstəɹ bəlˈivz ðæt tədˈAz tˈɑdləɹ ɪz ˈOnli ðə fˈɜɹst stˈɛp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But when you take a photo with the normal camera, the spot is still there.",
+   "key": "6b74d059",
+   "text": "But when you take a photo with the normal camera, the spot is still there.",
+   "file": "audio/s/R-013/6b74d059.opus",
+   "ps": "bˌʌt wˌɛn ju tˈAk ɐ fˈOTˌO wɪð ðə nˈɔɹmᵊl kˈæməɹə , ðə spˈɑt ɪz stˈɪl ðˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She laughed happily while opening it and soon noticed the handwritten napkin.",
+   "key": "5da258a6",
+   "text": "She laughed happily while opening it and soon noticed the handwritten napkin.",
+   "file": "audio/s/R-013/5da258a6.opus",
+   "ps": "ʃˌi lˈæft hˈæpəli wˌIl ˈOpᵊnɪŋ ɪt ænd sˈun nˈOTəst ðə hˌændɹˈɪtᵊn nˈæpkɪn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We took many photos on our trip to Beijing.",
+   "key": "72681e59",
+   "text": "We took many photos on our trip to Beijing.",
+   "file": "audio/s/R-013/72681e59.opus",
+   "ps": "wˌi tˈʊk mˈɛni fˈOTˌOz ˌɔn ˌWəɹ tɹˈɪp tə bˌAʤˈɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Since the mid-1990, musical roads have appeared in many different countries.",
+   "key": "067e6938",
+   "text": "Since the mid-1990, musical roads have appeared in many different countries.",
+   "file": "audio/s/R-013/067e6938.opus",
+   "ps": "sˈɪns ðə mˈɪd nˌIntˈin nˈInti , mjˈuzəkᵊl ɹˈOdz hæv əpˈɪɹd ɪn mˈɛni dˈɪfəɹənt kˈʌntɹiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Lockers (储物柜)",
+   "key": "126cb866",
+   "text": "Lockers.",
+   "file": "audio/s/R-013/126cb866.opus",
+   "ps": "lˈɑkəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Mr. Li and Miss Wu. They are Miss Miller's best friends.",
+   "key": "7f530533",
+   "text": "A: Mr. Li and Miss Wu. They are Miss Miller's best friends.",
+   "file": "audio/s/R-013/7f530533.opus",
+   "ps": "ˈA : mˈɪstəɹ lˈi ænd mˈɪs wˈu . ðˌA ɑɹ mˈɪs mˈɪləɹz bˈɛst fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Recently, Jinan Metro Line 8 has been opened to the public, becoming a bright new link connecting Downtown Jinan with Zhangqiu District.",
+   "key": "3374ae96",
+   "text": "Recently, Jinan Metro Line 8 has been opened to the public, becoming a bright new link connecting Downtown Jinan with Zhangqiu District.",
+   "file": "audio/s/R-013/3374ae96.opus",
+   "ps": "ɹˈisᵊntli , ʤˌinˈɑn mˈɛtɹO lˈIn ˈAt hæz bɪn ˈOpᵊnd tə ðə pˈʌblɪk , bəkˈʌmɪŋ ɐ bɹˈIt nˈu lˈɪŋk kənˈɛktɪŋ dˌWntˈWn ʤˌinˈɑn wɪð ʤˌɑŋʧjˈO dˈɪstɹɪkt ."
+  }
+ ]
+}
