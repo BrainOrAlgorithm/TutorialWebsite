@@ -1,0 +1,2449 @@
+{
+ "id": "jn-7-eng-a-lixia-fin-2026",
+ "unknown": [
+  "Birmingham=bˈɜɹmɪŋˌæm",
+  "Emily=ˈɛmᵻli",
+  "Jamie=ʤˈAmi"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Welcome to Sunshine Hotel!",
+   "key": "7d1629c6",
+   "text": "Welcome to Sunshine Hotel!",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/7d1629c6.opus",
+   "ps": "wˈɛlkəm tə sˈʌnʃˌIn hOtˈɛl !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Here are some tips to make your stay nice.",
+   "key": "8fc66a83",
+   "text": "Here are some tips to make your stay nice.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/8fc66a83.opus",
+   "ps": "hˈɪɹ ɑɹ sˌʌm tˈɪps tə mˌAk jʊɹ stˈA nˈIs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Check-in: After 2:00 p.m. (every day)",
+   "key": "ac7b9e5a",
+   "text": "Check-in: After two p.m. (every day).",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/ac7b9e5a.opus",
+   "ps": "ʧˈɛkˌɪn : ˈæftəɹ tˈu pˌiˈɛm ( ˈɛvəɹi dˈA ) ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Check-out: Before 11:00 a.m. (every day)",
+   "key": "d1f0cda9",
+   "text": "Check-out: Before eleven a.m. (every day).",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/d1f0cda9.opus",
+   "ps": "ʧˈɛkˌWt : bəfˈɔɹ əlˈɛvᵊn ˌAˈɛm ( ˈɛvəɹi dˈA ) ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Breakfast",
+   "key": "a2567906",
+   "text": "Breakfast.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/a2567906.opus",
+   "ps": "bɹˈɛkfəst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Buffet breakfast (自助早餐)",
+   "key": "f4d2a7cf",
+   "text": "Buffet breakfast.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/f4d2a7cf.opus",
+   "ps": "bʊfˈA bɹˈɛkfəst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Time: From 7:00 a.m. to 10:00 a.m.",
+   "key": "def13a09",
+   "text": "Time: From seven a.m. to ten a.m.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/def13a09.opus",
+   "ps": "tˈIm : fɹˌʌm sˈɛvən ˌAˈɛm tə tˈɛn ˌAˈɛm"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Cost: $25 each person",
+   "key": "7c0a2165",
+   "text": "Cost: $25 each person.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/7c0a2165.opus",
+   "ps": "kˈɔst :  twˈɛnti fˈIv dˈɑləɹz ˈiʧ pˈɜɹsᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Place: The restaurant on the second floor",
+   "key": "25f52e14",
+   "text": "Place: The restaurant on the second floor.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/25f52e14.opus",
+   "ps": "plˈAs : ðə ɹˈɛstəɹənt ˌɔn ðə sˈɛkənd flˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "In-room breakfast",
+   "key": "2c1bbfc3",
+   "text": "In-room breakfast.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/2c1bbfc3.opus",
+   "ps": "ɪnɹˈum bɹˈɛkfəst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Time: From 6:00 a.m. to 11:00 a.m.",
+   "key": "a4ec1cc9",
+   "text": "Time: From six a.m. to eleven a.m.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/a4ec1cc9.opus",
+   "ps": "tˈIm : fɹˌʌm sˈɪks ˌAˈɛm tʊ əlˈɛvᵊn ˌAˈɛm"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Cost: $28 each person",
+   "key": "238b488e",
+   "text": "Cost: $28 each person.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/238b488e.opus",
+   "ps": "kˈɔst :  twˈɛnti ˈAt dˈɑləɹz ˈiʧ pˈɜɹsᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Pets",
+   "key": "35cb7c97",
+   "text": "Pets.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/35cb7c97.opus",
+   "ps": "pˈɛts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Guests (宾客) can only bring dogs under 50 kg (no more than two dogs each room) for $55 each night.",
+   "key": "66f40398",
+   "text": "Guests can only bring dogs under 50 kilograms (no more than two dogs each room) for $55 each night.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/66f40398.opus",
+   "ps": "ɡˈɛsts kæn ˈOnli bɹˈɪŋ dˈɔɡz ˈʌndəɹ fˈɪfti kˈɪləɡɹˌæmz ( nˈO mˈɔɹ ðən tˈu dˈɔɡz ˈiʧ ɹˈum ) fɔɹ  fˈɪfti fˈIv dˈɑləɹz ˈiʧ nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Visitors",
+   "key": "92843e36",
+   "text": "Visitors.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/92843e36.opus",
+   "ps": "vˈɪzəTəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Visitors have to leave by 10:00 p.m.",
+   "key": "75af75df",
+   "text": "Visitors have to leave by ten p.m.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/75af75df.opus",
+   "ps": "vˈɪzəTəɹz hæv tə lˈiv bI tˈɛn pˌiˈɛm"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Others",
+   "key": "69bad712",
+   "text": "Others.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/69bad712.opus",
+   "ps": "ˈʌðəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Car parking is free for hotel guests.",
+   "key": "9ee63cf3",
+   "text": "Car parking is free for hotel guests.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/9ee63cf3.opus",
+   "ps": "kˈɑɹ pˈɑɹkɪŋ ɪz fɹˈi fɔɹ hOtˈɛl ɡˈɛsts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Washing room is on the first floor.",
+   "key": "72452683",
+   "text": "Washing room is on the first floor.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/72452683.opus",
+   "ps": "wˈɔʃɪŋ ɹˈum ɪz ˌɔn ðə fˈɜɹst flˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "The Blind Man and His Lamp",
+   "key": "a850bd6c",
+   "text": "The Blind Man and His Lamp.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/a850bd6c.opus",
+   "ps": "ðə blˈInd mˈæn ænd hˌɪz lˈæmp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "There is a blind (盲的) man who lives in a small town.",
+   "key": "85f74169",
+   "text": "There is a blind man who lives in a small town.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/85f74169.opus",
+   "ps": "ðˌɛɹ ɪz ɐ blˈInd mˈæn hˌu lˈɪvz ɪn ɐ smˈɔl tˈWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Every night, when it gets dark outside, he will take his lamp, light it, and go out for a walk.",
+   "key": "bb33a8fe",
+   "text": "Every night, when it gets dark outside, he will take his lamp, light it, and go out for a walk.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/bb33a8fe.opus",
+   "ps": "ˈɛvəɹi nˈIt , wˌɛn ɪt ɡɛts dˈɑɹk ˌWtsˈId , hi wɪl tˈAk hɪz lˈæmp , lˈIt ɪt , ænd ɡˌO ˈWt fɔɹ ɐ wˈɔk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "All his neighbors (邻居) notice this.",
+   "key": "9d8b1465",
+   "text": "All his neighbors notice this.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/9d8b1465.opus",
+   "ps": "ˈɔl hɪz nˈAbəɹz nˈOTəs ðˈɪs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "They cannot believe this at first.",
+   "key": "7c7d9a31",
+   "text": "They cannot believe this at first.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/7c7d9a31.opus",
+   "ps": "ðˌA kənˈɑt bəlˈiv ðɪs æt fˈɜɹst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "\"That man cannot see.",
+   "key": "c5834a62",
+   "text": "\"That man cannot see.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/c5834a62.opus",
+   "ps": "“ ðˈæt mˈæn kənˈɑt sˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Why does he need a light?\" they think.",
+   "key": "3acc6ee1",
+   "text": "Why does he need a light?\" they think.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/3acc6ee1.opus",
+   "ps": "wˌI dˈʌz hi nˈid ɐ lˈIt ? ” ðA θˈɪŋk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "One day, a neighbor goes to talk to him.",
+   "key": "5617ac0a",
+   "text": "One day, a neighbor goes to talk to him.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/5617ac0a.opus",
+   "ps": "wˈʌn dˈA , ɐ nˈAbəɹ ɡˈOz tə tˈɔk tə hˌɪm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "\"Excuse me,\" he asks, \"you can't see anything.",
+   "key": "c53c38d4",
+   "text": "\"Excuse me,\" he asks, \"you can't see anything.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/c53c38d4.opus",
+   "ps": "“ ɪkskjˈuz mˌi , ” hi ˈæsks , “ ju kˈænt sˈi ˈɛniθˌɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "So why do you always take a lamp with you at night?\"",
+   "key": "054bc5cb",
+   "text": "So why do you always take a lamp with you at night?\"",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/054bc5cb.opus",
+   "ps": "sˌO wˌI dˈu ju ˈɔlwˌAz tˈAk ɐ lˈæmp wɪð ju æt nˈIt ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "The blind man smiles.",
+   "key": "202e7432",
+   "text": "The blind man smiles.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/202e7432.opus",
+   "ps": "ðə blˈInd mˈæn smˈIlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "\"Well,\" he says, \"I know when it is dark, other people cannot see well as me.",
+   "key": "a633c79a",
+   "text": "\"Well,\" he says, \"I know when it is dark, other people cannot see well as me.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/a633c79a.opus",
+   "ps": "“ wˈɛl , ” hi sˈɛz , “ ˌI nˈO wˌɛn ɪt ɪz dˈɑɹk , ˈʌðəɹ pˈipᵊl kənˈɑt sˈi wˈɛl æz mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "So I light my lamp to help them.\"",
+   "key": "4e414972",
+   "text": "So I light my lamp to help them.\"",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/4e414972.opus",
+   "ps": "sˌO ˌI lˈIt mI lˈæmp tə hˈɛlp ðˌɛm . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "\"Oh, that is very good of you,\" says the neighbor.",
+   "key": "797e508f",
+   "text": "\"Oh, that is very good of you,\" says the neighbor.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/797e508f.opus",
+   "ps": "“ ˈO , ðˈæt ɪz vˈɛɹi ɡˈʊd ʌv ju , ” sˈɛz ðə nˈAbəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "\"But,\" the blind man goes on, \"I also do it for myself.",
+   "key": "9f569fb0",
+   "text": "\"But,\" the blind man goes on, \"I also do it for myself.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/9f569fb0.opus",
+   "ps": "“ bˌʌt , ” ðə blˈInd mˈæn ɡˈOz ˌɔn , “ ˌI ˈɔlsO dˈu ɪt fɔɹ mIsˈɛlf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "When my lamp is on, people can see me.",
+   "key": "b24b751e",
+   "text": "When my lamp is on, people can see me.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/b24b751e.opus",
+   "ps": "wˌɛn mI lˈæmp ɪz ˌɔn , pˈipᵊl kæn sˈi mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "They do not walk into me or make me fall down.",
+   "key": "17cd85d6",
+   "text": "They do not walk into me or make me fall down.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/17cd85d6.opus",
+   "ps": "ðˌA dˈu nˌɑt wˈɔk ˈɪntu mˌi ɔɹ mˌAk mˌi fˈɔl dˌWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "And because the light helps them, they are very nice to me.",
+   "key": "a4c682a5",
+   "text": "And because the light helps them, they are very nice to me.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/a4c682a5.opus",
+   "ps": "ˌænd bəkˈʌz ðə lˈIt hˈɛlps ðˌɛm , ðA ɑɹ vˈɛɹi nˈIs tə mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "They tell me where the bad parts in the road are.",
+   "key": "7ffa362d",
+   "text": "They tell me where the bad parts in the road are.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/7ffa362d.opus",
+   "ps": "ðˌA tˈɛl mˌi wˌɛɹ ðə bˈæd pˈɑɹts ɪn ðə ɹˈOd ɑɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "They help me walk around things so I don't fall.",
+   "key": "dd84b577",
+   "text": "They help me walk around things so I don't fall.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/dd84b577.opus",
+   "ps": "ðˌA hˈɛlp mˌi wˈɔk əɹˈWnd θˈɪŋz sˌO ˌI dˈOnt fˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "They keep me safe.\"",
+   "key": "71411533",
+   "text": "They keep me safe.\"",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/71411533.opus",
+   "ps": "ðˌA kˈip mˌi sˈAf . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "The neighbor thinks about this and finally understands.",
+   "key": "b1ff30ef",
+   "text": "The neighbor thinks about this and finally understands.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/b1ff30ef.opus",
+   "ps": "ðə nˈAbəɹ θˈɪŋks əbˈWt ðɪs ænd fˈInᵊli ˌʌndəɹstˈændz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "The blind man's light shows the way for others, and because of that, others show the way for him.",
+   "key": "0bfe6a33",
+   "text": "The blind man's light shows the way for others, and because of that, others show the way for him.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/0bfe6a33.opus",
+   "ps": "ðə blˈInd mˈænz lˈIt ʃˈOz ðə wˈA fɔɹ ˈʌðəɹz , ænd bəkˈʌz ʌv ðˈæt , ˈʌðəɹz ʃˈO ðə wˈA fɔɹ hˌɪm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "The Birthday Party Project",
+   "key": "18d562e0",
+   "text": "The Birthday Party Project.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/18d562e0.opus",
+   "ps": "ðə bˈɜɹθdˌA pˈɑɹTi pɹˈɑʤˌɛkt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Thirty minutes before the party, volunteers (志愿者) arrive and start work.",
+   "key": "d69a2278",
+   "text": "Thirty minutes before the party, volunteers arrive and start work.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/d69a2278.opus",
+   "ps": "θˈɜɹTi mˈɪnəts bəfˈɔɹ ðə pˈɑɹTi , vˌɑləntˈɪɹz əɹˈIv ænd stˈɑɹt wˈɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "They hang a poster, set up toys, games and activities, and put colorful gift boxes on a table.",
+   "key": "3b700a41",
+   "text": "They hang a poster, set up toys, games and activities, and put colorful gift boxes on a table.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/3b700a41.opus",
+   "ps": "ðˌA hˈæŋ ɐ pˈOstəɹ , sˈɛt ˌʌp tˈYz , ɡˈAmz ænd æktˈɪvəTiz , ænd pˌʊt kˈʌləɹfᵊl ɡˈɪft bˈɑksᵻz ˌɔn ɐ tˈAbᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Soon, the music plays and excited kids run in to celebrate their birthdays!",
+   "key": "02353e30",
+   "text": "Soon, the music plays and excited kids run in to celebrate their birthdays!",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/02353e30.opus",
+   "ps": "sˈun , ðə mjˈuzɪk plˈAz ænd ɪksˈITᵻd kˈɪdz ɹˈʌn ˈɪn tə sˈɛləbɹˌAt ðɛɹ bˈɜɹθdˌAz !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Every month, parties like this happen at shelters (收容所) across the UK.",
+   "key": "5cae96d0",
+   "text": "Every month, parties like this happen at shelters across the UK.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/5cae96d0.opus",
+   "ps": "ˈɛvəɹi mˈʌnθ , pˈɑɹTiz lˈIk ðɪs hˈæpən æt ʃˈɛltəɹz əkɹˈɔs ðə jˌukˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "A group called the Birthday Party Project has these parties for homeless (无家可归的) kids.",
+   "key": "bebcd0a1",
+   "text": "A group called the Birthday Party Project has these parties for homeless kids.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/bebcd0a1.opus",
+   "ps": "ɐ ɡɹˈup kˈɔld ðə bˈɜɹθdˌA pˈɑɹTi pɹˈɑʤˌɛkt hæz ðiz pˈɑɹTiz fɔɹ hˈOmləs kˈɪdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "For some children, it's the first birthday party they've ever had.",
+   "key": "8d38ee4d",
+   "text": "For some children, it's the first birthday party they've ever had.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/8d38ee4d.opus",
+   "ps": "fˌɔɹ sˌʌm ʧˈɪldɹᵊn , ɪts ðə fˈɜɹst bˈɜɹθdˌA pˈɑɹTi ðAv ˈɛvəɹ hˌæd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Paige Chenault is the founder of the Birthday Party Project.",
+   "key": "15521571",
+   "text": "Paige Chenault is the founder of the Birthday Party Project.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/15521571.opus",
+   "ps": "pˈAʤ ʃənˈO ɪz ðə fˈWndəɹ ʌv ðə bˈɜɹθdˌA pˈɑɹTi pɹˈɑʤˌɛkt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "\"Every kid wants to feel known and seen, and a birthday is a perfect time in their life to celebrate,\" she says.",
+   "key": "61554930",
+   "text": "\"Every kid wants to feel known and seen, and a birthday is a perfect time in their life to celebrate,\" she says.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/61554930.opus",
+   "ps": "“ ˈɛvəɹi kˈɪd wˈɑnts tə fˈil nˈOn ænd sˈin , ænd ɐ bˈɜɹθdˌA ɪz ɐ pˈɜɹfəkt tˈIm ɪn ðɛɹ lˈIf tə sˈɛləbɹˌAt , ” ʃi sˈɛz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Chenault and her family started the Birthday Party Project in January 2012, at a shelter in London.",
+   "key": "08dcc899",
+   "text": "Chenault and her family started the Birthday Party Project in January 2012, at a shelter in London.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/08dcc899.opus",
+   "ps": "ʃənˈO ænd hɜɹ fˈæmᵊli stˈɑɹTᵻd ðə bˈɜɹθdˌA pˈɑɹTi pɹˈɑʤˌɛkt ɪn ʤˈænjəwˌɛɹi twˈɛnti twˈɛlv , æt ɐ ʃˈɛltəɹ ɪn lˈʌndən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "\"We find that helping children in the shelter is a great start,\" she says.",
+   "key": "04d8cc20",
+   "text": "\"We find that helping children in the shelter is a great start,\" she says.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/04d8cc20.opus",
+   "ps": "“ wˌi fˈInd ðæt hˈɛlpɪŋ ʧˈɪldɹᵊn ɪn ðə ʃˈɛltəɹ ɪz ɐ ɡɹˈAt stˈɑɹt , ” ʃi sˈɛz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Since then, the group has grown a lot.",
+   "key": "b7adbaf7",
+   "text": "Since then, the group has grown a lot.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/b7adbaf7.opus",
+   "ps": "sˈɪns ðˈɛn , ðə ɡɹˈup hæz ɡɹˈOn ɐ lˈɑt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Now the Birthday Party Project has about 50 parties each month in 15 cities.",
+   "key": "336da4e1",
+   "text": "Now the Birthday Party Project has about 50 parties each month in 15 cities.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/336da4e1.opus",
+   "ps": "nˈW ðə bˈɜɹθdˌA pˈɑɹTi pɹˈɑʤˌɛkt hæz əbˈWt fˈɪfti pˈɑɹTiz ˈiʧ mˈʌnθ ɪn fˌɪftˈin sˈɪTiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "More than 10,000 kids have celebrated their birthdays in the project.",
+   "key": "87c03d97",
+   "text": "More than 10,000 kids have celebrated their birthdays in the project.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/87c03d97.opus",
+   "ps": "mˈɔɹ ðən tˈɛn θˈWzᵊnd kˈɪdz hæv sˈɛləbɹˌATᵻd ðɛɹ bˈɜɹθdˌAz ɪn ðə pɹˈɑʤˌɛkt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Jamie Gates works at a housing community in Birmingham.",
+   "key": "054f1f1c",
+   "text": "Jamie Gates works at a housing community in Birmingham.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/054f1f1c.opus",
+   "ps": "ʤˈAmi ɡˈAts wˈɜɹks æt ɐ hˈWzɪŋ kəmjˈunəTi ɪn bˈɜɹmɪŋˌæm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "The Birthday Party Project has parties there on the third Thursday of each month.",
+   "key": "067a2259",
+   "text": "The Birthday Party Project has parties there on the third Thursday of each month.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/067a2259.opus",
+   "ps": "ðə bˈɜɹθdˌA pˈɑɹTi pɹˈɑʤˌɛkt hæz pˈɑɹTiz ðɛɹ ˌɔn ðə θˈɜɹd θˈɜɹzdˌA ʌv ˈiʧ mˈʌnθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "According to Gates, if she doesn't put up signs for the next party at least five days early, kids will start asking her about it.",
+   "key": "3336bf7b",
+   "text": "According to Gates, if she doesn't put up signs for the next party at least five days early, kids will start asking her about it.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/3336bf7b.opus",
+   "ps": "əkˈɔɹdɪŋ tə ɡˈAts , ɪf ʃi dˈʌzᵊnt pˌʊt ˌʌp sˈInz fɔɹ ðə nˈɛkst pˈɑɹTi æt lˈist fˈIv dˈAz ˈɜɹli , kˈɪdz wɪl stˈɑɹt ˈæskɪŋ hɜɹ əbˈWt ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "\"They love it,\" she says.",
+   "key": "7e241604",
+   "text": "\"They love it,\" she says.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/7e241604.opus",
+   "ps": "“ ðˌA lˈʌv ɪt , ” ʃi sˈɛz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "\"Other kids with their parents can come to the party, too.",
+   "key": "2880dd97",
+   "text": "\"Other kids with their parents can come to the party, too.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/2880dd97.opus",
+   "ps": "“ ˈʌðəɹ kˈɪdz wɪð ðɛɹ pˈɛɹᵊnts kæn kˈʌm tə ðə pˈɑɹTi , tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "It's a really good time for them to sit and talk.\"",
+   "key": "59a29a93",
+   "text": "It's a really good time for them to sit and talk.\"",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/59a29a93.opus",
+   "ps": "ˌɪts ɐ ɹˈiᵊli ɡˈʊd tˈIm fɔɹ ðˌɛm tə sˈɪt ænd tˈɔk . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Love and care are everywhere with these parties.",
+   "key": "b67cbfb0",
+   "text": "Love and care are everywhere with these parties.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/b67cbfb0.opus",
+   "ps": "lˈʌv ænd kˈɛɹ ɑɹ ˈɛvɹiwˌɛɹ wɪð ðiz pˈɑɹTiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Thanks to the Birthday Party Project and kind volunteers, more homeless kids can have happy birthday memories.",
+   "key": "9cec48d8",
+   "text": "Thanks to the Birthday Party Project and kind volunteers, more homeless kids can have happy birthday memories.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/9cec48d8.opus",
+   "ps": "θˈæŋks tə ðə bˈɜɹθdˌA pˈɑɹTi pɹˈɑʤˌɛkt ænd kˈInd vˌɑləntˈɪɹz , mˈɔɹ hˈOmləs kˈɪdz kæn hæv hˈæpi bˈɜɹθdˌA mˈɛməɹiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "This small but warm project will keep going, bringing joy to more children.",
+   "key": "dcd22a03",
+   "text": "This small but warm project will keep going, bringing joy to more children.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/dcd22a03.opus",
+   "ps": "ðˌɪs smˈɔl bˌʌt wˈɔɹm pɹˈɑʤˌɛkt wɪl kˈip ɡˈOɪŋ , bɹˈɪŋɪŋ ʤˈY tə mˈɔɹ ʧˈɪldɹᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "After-School Activities and College",
+   "key": "89b5365d",
+   "text": "After-School Activities and College.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/89b5365d.opus",
+   "ps": "ˈæftəɹskˌul æktˈɪvəTiz ænd kˈɑlɪʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Everyone knows that good grades are a must if you want to get into college (大学).",
+   "key": "ce947beb",
+   "text": "Everyone knows that good grades are a must if you want to get into college.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/ce947beb.opus",
+   "ps": "ˈɛvɹiwən nˈOz ðæt ɡˈʊd ɡɹˈAdz ɑɹ ɐ mˈʌst ɪf ju wˈɑnt tə ɡɛt ˈɪntu kˈɑlɪʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "However, just studying hard might not be enough these days.",
+   "key": "b5610c0a",
+   "text": "However, just studying hard might not be enough these days.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/b5610c0a.opus",
+   "ps": "hWˈɛvəɹ , ʤˈʌst stˈʌdiɪŋ hˈɑɹd mˌIt nˌɑt bi ɪnˈʌf ðiz dˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "After-school activities are also becoming important in some countries like Singapore.",
+   "key": "ee8b3880",
+   "text": "After-school activities are also becoming important in some countries like Singapore.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/ee8b3880.opus",
+   "ps": "ˈæftəɹskˌul æktˈɪvəTiz ɑɹ ˈɔlsO bəkˈʌmɪŋ ɪmpˈɔɹtᵊnt ɪn sˌʌm kˈʌntɹiz lˈIk sˈɪŋəpˌɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Colleges look at more than just your test grades: They are more interested in what skills you have outside of the classroom.",
+   "key": "b43f520c",
+   "text": "Colleges look at more than just your test grades: They are more interested in what skills you have outside of the classroom.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/b43f520c.opus",
+   "ps": "kˈɑlɪʤᵻz lˈʊk æt mˈɔɹ ðən ʤˈʌst jʊɹ tˈɛst ɡɹˈAdz : ðˌA ɑɹ mˈɔɹ ˈɪntɹəstᵻd ɪn wˌʌt skˈɪlz ju hæv ˌWtsˈId ʌv ðə klˈæsɹˌum ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Taking part in after-school activities is a great way to show them what you can do.",
+   "key": "36668c8a",
+   "text": "Taking part in after-school activities is a great way to show them what you can do.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/36668c8a.opus",
+   "ps": "tˈAkɪŋ pˈɑɹt ɪn ˈæftəɹskˌul æktˈɪvəTiz ɪz ɐ ɡɹˈAt wˈA tə ʃˈO ðˌɛm wˌʌt ju kæn dˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Most high schools have a lot of clubs and activities, so it is easy to find something that you are interested in.",
+   "key": "f2e9354e",
+   "text": "Most high schools have a lot of clubs and activities, so it is easy to find something that you are interested in.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/f2e9354e.opus",
+   "ps": "mˈOst hˈI skˈulz hæv ɐ lˈɑt ʌv klˈʌbz ænd æktˈɪvəTiz , sˌO ɪt ɪz ˈizi tə fˈInd sˈʌmθˌɪŋ ðæt ju ɑɹ ˈɪntɹəstᵻd ˈɪn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "There are many choices, such as the drama club and the book club.",
+   "key": "47bd88fa",
+   "text": "There are many choices, such as the drama club and the book club.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/47bd88fa.opus",
+   "ps": "ðˌɛɹ ɑɹ mˈɛni ʧˈYsᵻz , sˈʌʧ æz ðə dɹˈɑmə klˈʌb ænd ðə bˈʊk klˈʌb ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "You can join them to have fun and learn useful things.",
+   "key": "19a8f96e",
+   "text": "You can join them to have fun and learn useful things.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/19a8f96e.opus",
+   "ps": "jˌu kæn ʤˈYn ðˌɛm tə hæv fˈʌn ænd lˈɜɹn jˈusfᵊl θˈɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "You may even be able to find a club about the future job, such as Future Teachers of Singapore Club.",
+   "key": "255c21c1",
+   "text": "You may even be able to find a club about the future job, such as Future Teachers of Singapore Club.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/255c21c1.opus",
+   "ps": "jˌu mˈA ˈivən bi ˈAbᵊl tə fˈInd ɐ klˈʌb əbˈWt ðə fjˈuʧəɹ ʤˈɑb , sˈʌʧ æz fjˈuʧəɹ tˈiʧəɹz ʌv sˈɪŋəpˌɔɹ klˈʌb ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Another smart way to be active in high school is to join the school newspaper or magazine.",
+   "key": "6ab516fb",
+   "text": "Another smart way to be active in high school is to join the school newspaper or magazine.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/6ab516fb.opus",
+   "ps": "ənˈʌðəɹ smˈɑɹt wˈA tə bi ˈæktɪv ɪn hˈI skˈul ɪz tə ʤˈYn ðə skˈul nˈuzpˌApəɹ ɔɹ mˈæɡəzˌin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "This helps you become a better thinker.",
+   "key": "660bf60d",
+   "text": "This helps you become a better thinker.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/660bf60d.opus",
+   "ps": "ðˌɪs hˈɛlps ju bəkˈʌm ɐ bˈɛTəɹ θˈɪŋkəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "It also shows colleges that you are truly interested in both your schoolwork and activities.",
+   "key": "a7e9bdfe",
+   "text": "It also shows colleges that you are truly interested in both your schoolwork and activities.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/a7e9bdfe.opus",
+   "ps": "ˌɪt ˈɔlsO ʃˈOz kˈɑlɪʤᵻz ðæt ju ɑɹ tɹˈuli ˈɪntɹəstᵻd ɪn bˈOθ jʊɹ skˈulwˌɜɹk ænd æktˈɪvəTiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "You might be able to take a real class for it, or you can join it as an after-school club.",
+   "key": "7cf397b0",
+   "text": "You might be able to take a real class for it, or you can join it as an after-school club.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/7cf397b0.opus",
+   "ps": "jˌu mˌIt bi ˈAbᵊl tə tˈAk ɐ ɹˈiᵊl klˈæs fɔɹ ɪt , ɔɹ ju kæn ʤˈYn ɪt æz ɐn ˈæftəɹskˌul klˈʌb ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "And if you want to study languages or education in college later, working on these school newspapers or magazines can really help you a lot.",
+   "key": "269c487c",
+   "text": "And if you want to study languages or education in college later, working on these school newspapers or magazines can really help you a lot.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/269c487c.opus",
+   "ps": "ˌænd ɪf ju wˈɑnt tə stˈʌdi lˈæŋɡwɪʤᵻz ɔɹ ˌɛʤəkˈAʃən ɪn kˈɑlɪʤ lˈATəɹ , wˈɜɹkɪŋ ˌɔn ðiz skˈul nˈuzpˌApəɹz ɔɹ mˈæɡəzˌinz kæn ɹˈiᵊli hˈɛlp ju ɐ lˈɑt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "If you want to play sports in college, focusing on just one sport is a great idea.",
+   "key": "768d5125",
+   "text": "If you want to play sports in college, focusing on just one sport is a great idea.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/768d5125.opus",
+   "ps": "ˌɪf ju wˈɑnt tə plˈA spˈɔɹts ɪn kˈɑlɪʤ , fˈOkəsɪŋ ˌɔn ʤˈʌst wˈʌn spˈɔɹt ɪz ɐ ɡɹˈAt Idˈiə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Only one sport, like basketball or swimming, gives you more time to practice and helps you become a better player.",
+   "key": "e65487ef",
+   "text": "Only one sport, like basketball or swimming, gives you more time to practice and helps you become a better player.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/e65487ef.opus",
+   "ps": "ˈOnli wˈʌn spˈɔɹt , lˈIk bˈæskətbˌɔl ɔɹ swˈɪmɪŋ , ɡˈɪvz ju mˈɔɹ tˈIm tə pɹˈæktəs ænd hˈɛlps ju bəkˈʌm ɐ bˈɛTəɹ plˈAəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "This is a key for scholarships (奖学金) too.",
+   "key": "e5b47461",
+   "text": "This is a key for scholarships too.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/e5b47461.opus",
+   "ps": "ðˌɪs ɪz ɐ kˈi fɔɹ skˈɑləɹʃˌɪps tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Colleges need students who are the best at one specific thing, not those who are just okay at many.",
+   "key": "45315f75",
+   "text": "Colleges need students who are the best at one specific thing, not those who are just okay at many.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/45315f75.opus",
+   "ps": "kˈɑlɪʤᵻz nˈid stˈudᵊnts hˌu ɑɹ ðə bˈɛst æt wˈʌn spəsˈɪfɪk θˈɪŋ , nˌɑt ðOz hˌu ɑɹ ʤˈʌst ˌOkˈA æt mˈɛni ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "By showing your talent and hard work in one area, you will have a much better chance (机会) of getting in.",
+   "key": "8f38debb",
+   "text": "By showing your talent and hard work in one area, you will have a much better chance of getting in.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/8f38debb.opus",
+   "ps": "bˌI ʃˈOɪŋ jʊɹ tˈælənt ænd hˈɑɹd wˈɜɹk ɪn wˈʌn ˈɛɹiə , ju wɪl hæv ɐ mˈʌʧ bˈɛTəɹ ʧˈæns ʌv ɡˈɛTɪŋ ˈɪn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Good grades are important for college, but after-school activities count a lot too.",
+   "key": "19d81990",
+   "text": "Good grades are important for college, but after-school activities count a lot too.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/19d81990.opus",
+   "ps": "ɡˈʊd ɡɹˈAdz ɑɹ ɪmpˈɔɹtᵊnt fɔɹ kˈɑlɪʤ , bˌʌt ˈæftəɹskˌul æktˈɪvəTiz kˈWnt ɐ lˈɑt tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Pick an activity you love and stick to it.",
+   "key": "8b9bf064",
+   "text": "Pick an activity you love and stick to it.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/8b9bf064.opus",
+   "ps": "pˈɪk ɐn æktˈɪvəTi ju lˈʌv ænd stˈɪk tʊ ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "It will not only make your school life fun but also help you get into your dream college easily!",
+   "key": "4910668e",
+   "text": "It will not only make your school life fun but also help you get into your dream college easily!",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/4910668e.opus",
+   "ps": "ˌɪt wɪl nˌɑt ˈOnli mˌAk jʊɹ skˈul lˈIf fˈʌn bˌʌt ˈɔlsO hˈɛlp ju ɡɛt ˈɪntu jʊɹ dɹˈim kˈɑlɪʤ ˈizᵊli !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "How to Keep Your Desk Clean and Tidy",
+   "key": "c5db7105",
+   "text": "How to Keep Your Desk Clean and Tidy.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/c5db7105.opus",
+   "ps": "hˌW tə kˈip jˌʊɹ dˈɛsk klˈin ænd tˈIdi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Do you have a tidy desk or an untidy desk at home?",
+   "key": "2f939dda",
+   "text": "Do you have a tidy desk or an untidy desk at home?",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/2f939dda.opus",
+   "ps": "dˈu ju hæv ɐ tˈIdi dˈɛsk ɔɹ ɐn ˌʌntˈIdi dˈɛsk æt hˈOm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Do you want to keep your desk clean and tidy for a long time?",
+   "key": "acb1fc09",
+   "text": "Do you want to keep your desk clean and tidy for a long time?",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/acb1fc09.opus",
+   "ps": "dˈu ju wˈɑnt tə kˈip jʊɹ dˈɛsk klˈin ænd tˈIdi fɔɹ ɐ lˈɔŋ tˈIm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "A tidy desk helps you find things easily and do things well.",
+   "key": "b007bb2e",
+   "text": "A tidy desk helps you find things easily and do things well.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/b007bb2e.opus",
+   "ps": "ɐ tˈIdi dˈɛsk hˈɛlps ju fˈInd θˈɪŋz ˈizᵊli ænd dˈu θˈɪŋz wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "It is also helpful for your study because you can think more clearly.",
+   "key": "612d803a",
+   "text": "It is also helpful for your study because you can think more clearly.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/612d803a.opus",
+   "ps": "ˌɪt ɪz ˈɔlsO hˈɛlpfᵊl fɔɹ jʊɹ stˈʌdi bəkˈʌz ju kæn θˈɪŋk mˈɔɹ klˈɪɹli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Doing the following easy things can help you.",
+   "key": "7cc54aa7",
+   "text": "Doing the following easy things can help you.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/7cc54aa7.opus",
+   "ps": "dˈuɪŋ ðə fˈɑlOɪŋ ˈizi θˈɪŋz kæn hˈɛlp ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "First, put your school things in the right place.",
+   "key": "81b79f51",
+   "text": "First, put your school things in the right place.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/81b79f51.opus",
+   "ps": "fˈɜɹst , pˌʊt jʊɹ skˈul θˈɪŋz ɪn ðə ɹˈIt plˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "For old books, you can put them in the bookcase.",
+   "key": "37f5ae0a",
+   "text": "For old books, you can put them in the bookcase.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/37f5ae0a.opus",
+   "ps": "fˌɔɹ ˈOld bˈʊks , ju kæn pˌʊt ðˌɛm ɪn ðə bˈʊkkˌAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "For pens and pencils, a pencil box is a good place to keep them.",
+   "key": "9df7e937",
+   "text": "For pens and pencils, a pencil box is a good place to keep them.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/9df7e937.opus",
+   "ps": "fˌɔɹ pˈɛnz ænd pˈɛnsᵊlz , ɐ pˈɛnsᵊl bˈɑks ɪz ɐ ɡˈʊd plˈAs tə kˈip ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Besides, you can also prepare a small box for erasers and rulers.",
+   "key": "d96fb9d8",
+   "text": "Besides, you can also prepare a small box for erasers and rulers.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/d96fb9d8.opus",
+   "ps": "bəsˈIdz , ju kæn ˈɔlsO pɹipˈɛɹ ɐ smˈɔl bˈɑks fɔɹ əɹˈAsəɹz ænd ɹˈuləɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Second, don't put food or drinks on your desk, because they can make your desk dirty.",
+   "key": "c59c3681",
+   "text": "Second, don't put food or drinks on your desk, because they can make your desk dirty.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/c59c3681.opus",
+   "ps": "sˈɛkənd , dˈOnt pˌʊt fˈud ɔɹ dɹˈɪŋks ˌɔn jʊɹ dˈɛsk , bəkˈʌz ðA kæn mˌAk jʊɹ dˈɛsk dˈɜɹTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "They may also bring small insects.",
+   "key": "2faf542f",
+   "text": "They may also bring small insects.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/2faf542f.opus",
+   "ps": "ðˌA mˈA ˈɔlsO bɹˈɪŋ smˈɔl ˈɪnsˌɛkts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Go to the kitchen when you want to eat or drink.",
+   "key": "b4be5b28",
+   "text": "Go to the kitchen when you want to eat or drink.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/b4be5b28.opus",
+   "ps": "ɡˌO tə ðə kˈɪʧᵊn wˌɛn ju wˈɑnt tʊ ˈit ɔɹ dɹˈɪŋk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "This keeps your desk clean and safe.",
+   "key": "7cb3565a",
+   "text": "This keeps your desk clean and safe.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/7cb3565a.opus",
+   "ps": "ðˌɪs kˈips jʊɹ dˈɛsk klˈin ænd sˈAf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Next, put important things next to you.",
+   "key": "dc90d845",
+   "text": "Next, put important things next to you.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/dc90d845.opus",
+   "ps": "nˈɛkst , pˌʊt ɪmpˈɔɹtᵊnt θˈɪŋz nˈɛkst tə ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Then it is easy for you to get them when you need them.",
+   "key": "8652cfdd",
+   "text": "Then it is easy for you to get them when you need them.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/8652cfdd.opus",
+   "ps": "ðˈɛn ɪt ɪz ˈizi fɔɹ ju tə ɡɛt ðˌɛm wˌɛn ju nˈid ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "If you have a drawer under your desk, you can put everyday things there.",
+   "key": "29ace775",
+   "text": "If you have a drawer under your desk, you can put everyday things there.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/29ace775.opus",
+   "ps": "ˌɪf ju hæv ɐ dɹˈɔɹ ˈʌndəɹ jʊɹ dˈɛsk , ju kæn pˌʊt ˈɛvɹidˌA θˈɪŋz ðˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "For example, you can keep some paper and notebooks inside.",
+   "key": "ae4a1d13",
+   "text": "For example, you can keep some paper and notebooks inside.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/ae4a1d13.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , ju kæn kˈip sˌʌm pˈApəɹ ænd nˈOtbˌʊks ɪnsˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Last, clean your desk every day.",
+   "key": "164559a7",
+   "text": "Last, clean your desk every day.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/164559a7.opus",
+   "ps": "lˈæst , klˈin jʊɹ dˈɛsk ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "You can put away your books and clean the dust.",
+   "key": "ebccb0a9",
+   "text": "You can put away your books and clean the dust.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/ebccb0a9.opus",
+   "ps": "jˌu kæn pˌʊt əwˈA jʊɹ bˈʊks ænd klˈin ðə dˈʌst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "If you do it every day, you can start your next day with a clean and nice desk.",
+   "key": "bc3f6274",
+   "text": "If you do it every day, you can start your next day with a clean and nice desk.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/bc3f6274.opus",
+   "ps": "ˌɪf ju dˈu ɪt ˈɛvəɹi dˈA , ju kæn stˈɑɹt jʊɹ nˈɛkst dˈA wɪð ɐ klˈin ænd nˈIs dˈɛsk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "It will make you feel happy and ready to work.",
+   "key": "8bed6a65",
+   "text": "It will make you feel happy and ready to work.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/8bed6a65.opus",
+   "ps": "ˌɪt wɪl mˌAk ju fˈil hˈæpi ænd ɹˈɛdi tə wˈɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "If you do these things, you can have a clean and tidy desk.",
+   "key": "abf96929",
+   "text": "If you do these things, you can have a clean and tidy desk.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/abf96929.opus",
+   "ps": "ˌɪf ju dˈu ðiz θˈɪŋz , ju kæn hæv ɐ klˈin ænd tˈIdi dˈɛsk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "It is not hard to start.",
+   "key": "d88543bb",
+   "text": "It is not hard to start.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/d88543bb.opus",
+   "ps": "ˌɪt ɪz nˌɑt hˈɑɹd tə stˈɑɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Why not have a try now?",
+   "key": "ed231ead",
+   "text": "Why not have a try now?",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/ed231ead.opus",
+   "ps": "wˌI nˌɑt hæv ɐ tɹˈI nˈW ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Looking After a Cute Cat",
+   "key": "9fd4638a",
+   "text": "Looking After a Cute Cat.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/9fd4638a.opus",
+   "ps": "lˈʊkɪŋ ˈæftəɹ ɐ kjˈut kˈæt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Judy: Hi, Alan! How are you today?",
+   "key": "40fe1892",
+   "text": "Judy: Hi, Alan! How are you today?",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/40fe1892.opus",
+   "ps": "ʤˈudi : hˈI , ˈælən ! hˌW ɑɹ ju tədˈA ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Alan: Hi, Judy! Not bad, thanks. How about you?",
+   "key": "35187fa3",
+   "text": "Alan: Hi, Judy! Not bad, thanks. How about you?",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/35187fa3.opus",
+   "ps": "ˈælən : hˈI , ʤˈudi ! nˌɑt bˈæd , θˈæŋks . hˌW əbˈWt ju ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Judy: I'm great! So Alan, do you have time this weekend?",
+   "key": "821db5d7",
+   "text": "Judy: I'm great! So Alan, do you have time this weekend?",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/821db5d7.opus",
+   "ps": "ʤˈudi : ˌIm ɡɹˈAt ! sˌO ˈælən , dˈu ju hæv tˈIm ðɪs wˈikˌɛnd ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Alan: Yes, of course! What's going on?",
+   "key": "09efa5cb",
+   "text": "Alan: Yes, of course! What's going on?",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/09efa5cb.opus",
+   "ps": "ˈælən : jˈɛs , ʌv kˈɔɹs ! wˌʌts ɡˈOɪŋ ˌɔn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Judy: My cousin has a new pet. But he is very busy this Saturday. Can you look after the pet with me?",
+   "key": "5a2557e7",
+   "text": "Judy: My cousin has a new pet. But he is very busy this Saturday. Can you look after the pet with me?",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/5a2557e7.opus",
+   "ps": "ʤˈudi : mˌI kˈʌzᵊn hæz ɐ nˈu pˈɛt . bˌʌt hi ɪz vˈɛɹi bˈɪzi ðɪs sˈæTəɹdˌA . kˌæn ju lˈʊk ˈæftəɹ ðə pˈɛt wɪð mˌi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Alan: No problem! What kind of pet is it?",
+   "key": "e930ac12",
+   "text": "Alan: No problem! What kind of pet is it?",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/e930ac12.opus",
+   "ps": "ˈælən : nˈO pɹˈɑbləm ! wˌʌt kˈInd ʌv pˈɛt ɪz ɪt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Judy: A little white cat. It's really cute.",
+   "key": "352204f4",
+   "text": "Judy: A little white cat. It's really cute.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/352204f4.opus",
+   "ps": "ʤˈudi : ɐ lˈɪTᵊl wˈIt kˈæt . ˌɪts ɹˈiᵊli kjˈut ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Alan: Wow! I like playing with cute cats.",
+   "key": "cafa034f",
+   "text": "Alan: Wow! I like playing with cute cats.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/cafa034f.opus",
+   "ps": "ˈælən : wˈW ! ˌI lˈIk plˈAɪŋ wɪð kjˈut kˈæts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Judy: That's great! You must love it.",
+   "key": "eba3c097",
+   "text": "Judy: That's great! You must love it.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/eba3c097.opus",
+   "ps": "ʤˈudi : ðˈæts ɡɹˈAt ! jˌu mˈʌst lˈʌv ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Alan: Haha! I want to bring some food for the cat. What does it eat?",
+   "key": "6b0ceaa1",
+   "text": "Alan: Haha! I want to bring some food for the cat. What does it eat?",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/6b0ceaa1.opus",
+   "ps": "ˈælən : hɑhˈɑ ! ˌI wˈɑnt tə bɹˈɪŋ sˌʌm fˈud fɔɹ ðə kˈæt . wˌʌt dˈʌz ɪt ˈit ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Judy: Just cat food and some fish!",
+   "key": "51b74b35",
+   "text": "Judy: Just cat food and some fish!",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/51b74b35.opus",
+   "ps": "ʤˈudi : ʤˈʌst kˈæt fˈud ænd sˌʌm fˈɪʃ !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Alan: OK! Where does your cousin live? Is it far?",
+   "key": "b947a912",
+   "text": "Alan: OK! Where does your cousin live? Is it far?",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/b947a912.opus",
+   "ps": "ˈælən : ˌOkˈA ! wˌɛɹ dˈʌz jʊɹ kˈʌzᵊn lˈɪv ? ˌɪz ɪt fˈɑɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Judy: Not at all! It's near our school. Let's meet at 10 a.m. this Saturday at the school gate.",
+   "key": "6da5fc0e",
+   "text": "Judy: Not at all! It's near our school. Let's meet at 10 a.m. this Saturday at the school gate.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/6da5fc0e.opus",
+   "ps": "ʤˈudi : nˌɑt æt ˈɔl ! ˌɪts nˌɪɹ ˌWəɹ skˈul . lˈɛts mˈit æt tˈɛn ˌAˈɛm ðɪs sˈæTəɹdˌA æt ðə skˈul ɡˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Alan: I can't wait to meet it! See you on Saturday.",
+   "key": "419f7f90",
+   "text": "Alan: I can't wait to meet it! See you on Saturday.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/419f7f90.opus",
+   "ps": "ˈælən : ˌI kˈænt wˈAt tə mˈit ɪt ! sˈi ju ˌɔn sˈæTəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Judy: See you then!",
+   "key": "f927d0b1",
+   "text": "Judy: See you then!",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/f927d0b1.opus",
+   "ps": "ʤˈudi : sˈi ju ðˈɛn !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Charlie and the Winning Lottery Ticket",
+   "key": "18afd712",
+   "text": "Charlie and the Winning Lottery Ticket.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/18afd712.opus",
+   "ps": "ʧˈɑɹli ænd ðə wˈɪnɪŋ lˈɑTəɹi tˈɪkət ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Cafe Colombo is a busy store.",
+   "key": "1d564906",
+   "text": "Cafe Colombo is a busy store.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/1d564906.opus",
+   "ps": "kæfˈA kəlˈʌmbO ɪz ɐ bˈɪzi stˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Rich people with nice clothes and shoes often drink coffee and eat ice-cream there.",
+   "key": "ec33430d",
+   "text": "Rich people with nice clothes and shoes often drink coffee and eat ice-cream there.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/ec33430d.opus",
+   "ps": "ɹˈɪʧ pˈipᵊl wɪð nˈIs klˈOðz ænd ʃˈuz ˈɔfᵊn dɹˈɪŋk kˈɔfi ænd ˈit ˌIskɹˈim ðˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Charlie, an eight-year-old boy, always stays in the store.",
+   "key": "01d45d39",
+   "text": "Charlie, an eight-year-old boy, always stays in the store.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/01d45d39.opus",
+   "ps": "ʧˈɑɹli , ɐn ˌAtjˈɪɹˈOld bˈY , ˈɔlwˌAz stˈAz ɪn ðə stˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "But he does not drink or eat.",
+   "key": "37e6815c",
+   "text": "But he does not drink or eat.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/37e6815c.opus",
+   "ps": "bˌʌt hi dˈʌz nˌɑt dɹˈɪŋk ɔɹ ˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He cleans shoes for people because he doesn't have money to go to school.",
+   "key": "d0a40a1d",
+   "text": "He cleans shoes for people because he doesn't have money to go to school.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/d0a40a1d.opus",
+   "ps": "hˌi klˈinz ʃˈuz fɔɹ pˈipᵊl bəkˈʌz hi dˈʌzᵊnt hæv mˈʌni tə ɡˌO tə skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "One day, a young man in Cafe Colombo asks Charlie to clean his shoes.",
+   "key": "df88dc4d",
+   "text": "One day, a young man in Cafe Colombo asks Charlie to clean his shoes.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/df88dc4d.opus",
+   "ps": "wˈʌn dˈA , ɐ jˈʌŋ mˈæn ɪn kæfˈA kəlˈʌmbO ˈæsks ʧˈɑɹli tə klˈin hɪz ʃˈuz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "During the cleaning, an old man walks into the store.",
+   "key": "bd49d17c",
+   "text": "During the cleaning, an old man walks into the store.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/bd49d17c.opus",
+   "ps": "dˈʊɹɪŋ ðə klˈinɪŋ , ɐn ˈOld mˈæn wˈɔks ˈɪntu ðə stˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He is selling lottery tickets (彩票).",
+   "key": "ac6e08da",
+   "text": "He is selling lottery tickets.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/ac6e08da.opus",
+   "ps": "hˌi ɪz sˈɛlɪŋ lˈɑTəɹi tˈɪkəts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "\"Lucky numbers!",
+   "key": "eea427b4",
+   "text": "\"Lucky numbers!",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/eea427b4.opus",
+   "ps": "“ lˈʌki nˈʌmbəɹz !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "One dollar for a ticket!\" he shouts (喊).",
+   "key": "d0d8cc3f",
+   "text": "One dollar for a ticket!\" he shouts.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/d0d8cc3f.opus",
+   "ps": "wˈʌn dˈɑləɹ fɔɹ ɐ tˈɪkət ! ” hi ʃˈWts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "\"One ticket, please!\" the young man says.",
+   "key": "f6903c35",
+   "text": "\"One ticket, please!\" the young man says.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/f6903c35.opus",
+   "ps": "“ wˈʌn tˈɪkət , plˈiz ! ” ðə jˈʌŋ mˈæn sˈɛz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Then the ticket-seller gives him one.",
+   "key": "28c7f609",
+   "text": "Then the ticket-seller gives him one.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/28c7f609.opus",
+   "ps": "ðˈɛn ðə tˌɪkətsˈɛləɹ ɡˈɪvz hˌɪm wˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "When Charlie finishes cleaning, the young man stands up and leaves.",
+   "key": "5019efe1",
+   "text": "When Charlie finishes cleaning, the young man stands up and leaves.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/5019efe1.opus",
+   "ps": "wˌɛn ʧˈɑɹli fˈɪnəʃᵻz klˈinɪŋ , ðə jˈʌŋ mˈæn stˈændz ˌʌp ænd lˈivz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He is in a hurry because a car is waiting outside.",
+   "key": "b0a2b9b7",
+   "text": "He is in a hurry because a car is waiting outside.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/b0a2b9b7.opus",
+   "ps": "hˌi ɪz ɪn ɐ hˈɜɹi bəkˈʌz ɐ kˈɑɹ ɪz wˈATɪŋ ˌWtsˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He puts the ticket in his bag quickly, but it falls out.",
+   "key": "da32bdfe",
+   "text": "He puts the ticket in his bag quickly, but it falls out.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/da32bdfe.opus",
+   "ps": "hˌi pˌʊts ðə tˈɪkət ɪn hɪz bˈæɡ kwˈɪkli , bˌʌt ɪt fˈɔlz ˈWt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Charlie sees this and shouts out to stop the man.",
+   "key": "ff6b5df4",
+   "text": "Charlie sees this and shouts out to stop the man.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/ff6b5df4.opus",
+   "ps": "ʧˈɑɹli sˈiz ðɪs ænd ʃˈWts ˈWt tə stˈɑp ðə mˈæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "But the young man does not hear Charlie.",
+   "key": "271111e1",
+   "text": "But the young man does not hear Charlie.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/271111e1.opus",
+   "ps": "bˌʌt ðə jˈʌŋ mˈæn dˈʌz nˌɑt hˈɪɹ ʧˈɑɹli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He gets into the car and it moves away.",
+   "key": "62a6de62",
+   "text": "He gets into the car and it moves away.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/62a6de62.opus",
+   "ps": "hˌi ɡɛts ˈɪntu ðə kˈɑɹ ænd ɪt mˈuvz əwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "At night, Charlie gets home and shows the ticket to his mother, Emily.",
+   "key": "2d10c890",
+   "text": "At night, Charlie gets home and shows the ticket to his mother, Emily.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/2d10c890.opus",
+   "ps": "ˌæt nˈIt , ʧˈɑɹli ɡɛts hˈOm ænd ʃˈOz ðə tˈɪkət tə hɪz mˈʌðəɹ , ˈɛmᵻli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Emily looks at it and sees the numbers.",
+   "key": "cc1aac03",
+   "text": "Emily looks at it and sees the numbers.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/cc1aac03.opus",
+   "ps": "ˈɛmᵻli lˈʊks æt ɪt ænd sˈiz ðə nˈʌmbəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "How amazing!",
+   "key": "12017a75",
+   "text": "How amazing!",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/12017a75.opus",
+   "ps": "hˌW əmˈAzɪŋ !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Isn't this the winning number for today?",
+   "key": "fae3f2e5",
+   "text": "Isn't this the winning number for today?",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/fae3f2e5.opus",
+   "ps": "ˈɪzᵊnt ðɪs ðə wˈɪnɪŋ nˈʌmbəɹ fɔɹ tədˈA ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "One can get 500,000 dollars with the ticket.",
+   "key": "3bd4a6fe",
+   "text": "One can get 500,000 dollars with the ticket.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/3bd4a6fe.opus",
+   "ps": "wˈʌn kæn ɡɛt fˈIv hˈʌndɹəd θˈWzᵊnd dˈɑləɹz wɪð ðə tˈɪkət ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "\"Where is the ticket from, Charlie?\"",
+   "key": "e70da352",
+   "text": "\"Where is the ticket from, Charlie?\"",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/e70da352.opus",
+   "ps": "“ wˌɛɹ ɪz ðə tˈɪkət fɹʌm , ʧˈɑɹli ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Emily asks.",
+   "key": "07b8f029",
+   "text": "Emily asks.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/07b8f029.opus",
+   "ps": "ˈɛmᵻli ˈæsks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "\"It's from a young man.",
+   "key": "dfce1da5",
+   "text": "\"It's from a young man.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/dfce1da5.opus",
+   "ps": "“ ˌɪts fɹʌm ɐ jˈʌŋ mˈæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I'll give this back to him.\" says Charlie.",
+   "key": "2736b83c",
+   "text": "I'll give this back to him.\" says Charlie.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/2736b83c.opus",
+   "ps": "ˌIl ɡˈɪv ðɪs bˈæk tə hˌɪm . ” sˈɛz ʧˈɑɹli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He thinks it's the right thing to do.",
+   "key": "e234c6bd",
+   "text": "He thinks it's the right thing to do.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/e234c6bd.opus",
+   "ps": "hˌi θˈɪŋks ɪts ðə ɹˈIt θˈɪŋ tə dˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The next day, Charlie meets the young man at the store again and gives the ticket to him.",
+   "key": "8a5643f2",
+   "text": "The next day, Charlie meets the young man at the store again and gives the ticket to him.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/8a5643f2.opus",
+   "ps": "ðə nˈɛkst dˈA , ʧˈɑɹli mˈits ðə jˈʌŋ mˈæn æt ðə stˈɔɹ əɡˈɛn ænd ɡˈɪvz ðə tˈɪkət tə hˌɪm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The young man is touched by Charlie, so he uses the money to help Charlie.",
+   "key": "17c2ca3b",
+   "text": "The young man is touched by Charlie, so he uses the money to help Charlie.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/17c2ca3b.opus",
+   "ps": "ðə jˈʌŋ mˈæn ɪz tˈʌʧt bI ʧˈɑɹli , sˌO hi jˈuzᵻz ðə mˈʌni tə hˈɛlp ʧˈɑɹli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Now Charlie is in school, studying like other kids.",
+   "key": "3824c1f7",
+   "text": "Now Charlie is in school, studying like other kids.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/3824c1f7.opus",
+   "ps": "nˈW ʧˈɑɹli ɪz ɪn skˈul , stˈʌdiɪŋ lˈIk ˈʌðəɹ kˈɪdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He is happy —not because of the lucky numbers on the ticket, but because he chooses to be honest (诚实的).",
+   "key": "a2167ed4",
+   "text": "He is happy, not because of the lucky numbers on the ticket, but because he chooses to be honest.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/a2167ed4.opus",
+   "ps": "hˌi ɪz hˈæpi , nˌɑt bəkˈʌz ʌv ðə lˈʌki nˈʌmbəɹz ˌɔn ðə tˈɪkət , bˌʌt bəkˈʌz hi ʧˈuzᵻz tə bi ˈɑnəst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Winter is a season of snow and very cold days.",
+   "key": "a2964a04",
+   "text": "Winter is a season of snow and very cold days.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/a2964a04.opus",
+   "ps": "wˈɪntəɹ ɪz ɐ sˈizᵊn ʌv snˈO ænd vˈɛɹi kˈOld dˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "There is a famous story that happens on a snowy day.",
+   "key": "c08a6efc",
+   "text": "There is a famous story that happens on a snowy day.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/c08a6efc.opus",
+   "ps": "ðˌɛɹ ɪz ɐ fˈAməs stˈɔɹi ðæt hˈæpənz ˌɔn ɐ snˈOi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Cheng Yi is a teacher.",
+   "key": "007f107d",
+   "text": "Cheng Yi is a teacher.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/007f107d.opus",
+   "ps": "ʧˈəŋ jˈi ɪz ɐ tˈiʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "He has many students.",
+   "key": "ea2738b7",
+   "text": "He has many students.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/ea2738b7.opus",
+   "ps": "hˌi hæz mˈɛni stˈudᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "One of them, Yang Shi, is a clever and hard-working young man.",
+   "key": "048dc12f",
+   "text": "One of them, Yang Shi, is a clever and hard-working young man.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/048dc12f.opus",
+   "ps": "wˈʌn ʌv ðˌɛm , jˈɑŋ ʃˈɜɹ , ɪz ɐ klˈɛvəɹ ænd hˌɑɹdwˈɜɹkɪŋ jˈʌŋ mˈæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "He always listens carefully in class and thinks deeply about every question.",
+   "key": "a31c81e0",
+   "text": "He always listens carefully in class and thinks deeply about every question.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/a31c81e0.opus",
+   "ps": "hˌi ˈɔlwˌAz lˈɪsᵊnz kˈɛɹfᵊli ɪn klˈæs ænd θˈɪŋks dˈipli əbˈWt ˈɛvəɹi kwˈɛsʧᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "One afternoon, Yang and his friend You Zuo have some questions.",
+   "key": "c9ba806f",
+   "text": "One afternoon, Yang and his friend You Zuo have some questions.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/c9ba806f.opus",
+   "ps": "wˈʌn ˌæftəɹnˈun , jˈɑŋ ænd hɪz fɹˈɛnd jˌu dzwˈɔ hæv sˌʌm kwˈɛsʧᵊnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "They really want to understand and find the right answers.",
+   "key": "55b93601",
+   "text": "They really want to understand and find the right answers.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/55b93601.opus",
+   "ps": "ðˌA ɹˈiᵊli wˈɑnt tʊ ˌʌndəɹstˈænd ænd fˈInd ðə ɹˈIt ˈænsəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "So, they go to their teacher's house and visit him.",
+   "key": "e2c066b4",
+   "text": "So, they go to their teacher's house and visit him.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/e2c066b4.opus",
+   "ps": "sˌO , ðA ɡˌO tə ðɛɹ tˈiʧəɹz hˈWs ænd vˈɪzət hˌɪm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "When they arrive at the house, they find that Cheng Yi is sleeping.",
+   "key": "df869622",
+   "text": "When they arrive at the house, they find that Cheng Yi is sleeping.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/df869622.opus",
+   "ps": "wˌɛn ðA əɹˈIv æt ðə hˈWs , ðA fˈInd ðæt ʧˈəŋ jˈi ɪz slˈipɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "The two polite young men do not want to disturb (打扰) his rest.",
+   "key": "227aad33",
+   "text": "The two polite young men do not want to disturb his rest.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/227aad33.opus",
+   "ps": "ðə tˈu pəlˈIt jˈʌŋ mˈɛn dˈu nˌɑt wˈɑnt tə dəstˈɜɹb hɪz ɹˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "They stand quietly at the door.",
+   "key": "78154250",
+   "text": "They stand quietly at the door.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/78154250.opus",
+   "ps": "ðˌA stˈænd kwˈIətli æt ðə dˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "They wait there.",
+   "key": "5619e2f4",
+   "text": "They wait there.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/5619e2f4.opus",
+   "ps": "ðˌA wˈAt ðˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "Soon, heavy snow starts to fall slowly from the sky.",
+   "key": "e0301e7b",
+   "text": "Soon, heavy snow starts to fall slowly from the sky.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/e0301e7b.opus",
+   "ps": "sˈun , hˈɛvi snˈO stˈɑɹts tə fˈɔl slˈOli fɹʌm ðə skˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "The wind blows strongly and makes them feel cold, but they still do not leave.",
+   "key": "6d5834bb",
+   "text": "The wind blows strongly and makes them feel cold, but they still do not leave.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/6d5834bb.opus",
+   "ps": "ðə wˈɪnd blˈOz stɹˈɔŋli ænd mˌAks ðˌɛm fˈil kˈOld , bˌʌt ðA stˈɪl dˈu nˌɑt lˈiv ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "They stand in the snow because they respect Cheng Yi a lot.",
+   "key": "6b543755",
+   "text": "They stand in the snow because they respect Cheng Yi a lot.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/6b543755.opus",
+   "ps": "ðˌA stˈænd ɪn ðə snˈO bəkˈʌz ðA ɹəspˈɛkt ʧˈəŋ jˈi ɐ lˈɑt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "A long time later, Cheng Yi finally wakes up.",
+   "key": "78b8c15f",
+   "text": "A long time later, Cheng Yi finally wakes up.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/78b8c15f.opus",
+   "ps": "ɐ lˈɔŋ tˈIm lˈATəɹ , ʧˈəŋ jˈi fˈInᵊli wˈAks ˌʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "He doesn't know the two young men are waiting outside in the snow.",
+   "key": "4477b2a7",
+   "text": "He doesn't know the two young men are waiting outside in the snow.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/4477b2a7.opus",
+   "ps": "hˌi dˈʌzᵊnt nˈO ðə tˈu jˈʌŋ mˈɛn ɑɹ wˈATɪŋ ˌWtsˈId ɪn ðə snˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "He feels so surprised and quickly asks them to come into the warm house.",
+   "key": "23657a34",
+   "text": "He feels so surprised and quickly asks them to come into the warm house.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/23657a34.opus",
+   "ps": "hˌi fˈilz sˌO səɹpɹˈIzd ænd kwˈɪkli ˈæsks ðˌɛm tə kˈʌm ˈɪntu ðə wˈɔɹm hˈWs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "He then gives them very clear answers to all their questions.",
+   "key": "49102310",
+   "text": "He then gives them very clear answers to all their questions.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/49102310.opus",
+   "ps": "hˌi ðˈɛn ɡˈɪvz ðˌɛm vˈɛɹi klˈɪɹ ˈænsəɹz tʊ ˈɔl ðɛɹ kwˈɛsʧᵊnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "After this, Yang Shi reads many books, asks more questions, and never gives up.",
+   "key": "32900ca4",
+   "text": "After this, Yang Shi reads many books, asks more questions, and never gives up.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/32900ca4.opus",
+   "ps": "ˈæftəɹ ðˈɪs , jˈɑŋ ʃˈɜɹ ɹˈidz mˈɛni bˈʊks , ˈæsks mˈɔɹ kwˈɛsʧᵊnz , ænd nˈɛvəɹ ɡˈɪvz ˌʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar-fill",
+   "en": "At last, he becomes a great thinker.",
+   "key": "f0f552d2",
+   "text": "At last, he becomes a great thinker.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/f0f552d2.opus",
+   "ps": "ˌæt lˈæst , hi bəkˈʌmz ɐ ɡɹˈAt θˈɪŋkəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "My First Term of Middle School",
+   "key": "7d999e6d",
+   "text": "My First Term of Middle School.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/7d999e6d.opus",
+   "ps": "mˌI fˈɜɹst tˈɜɹm ʌv mˈɪdᵊl skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Hi, I'm Li Hua.",
+   "key": "407ef4b0",
+   "text": "Hi, I'm Li Hua.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/407ef4b0.opus",
+   "ps": "hˈI , ˌIm lˈi hwˈɑ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "My first term of middle school is really great.",
+   "key": "01fce11b",
+   "text": "My first term of middle school is really great.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/01fce11b.opus",
+   "ps": "mˌI fˈɜɹst tˈɜɹm ʌv mˈɪdᵊl skˈul ɪz ɹˈiᵊli ɡɹˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Let me tell you about it.",
+   "key": "966197e8",
+   "text": "Let me tell you about it.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/966197e8.opus",
+   "ps": "lˈɛt mˌi tˈɛl ju əbˈWt ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "First, I have good teachers.",
+   "key": "8928b79c",
+   "text": "First, I have good teachers.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/8928b79c.opus",
+   "ps": "fˈɜɹst , ˌI hæv ɡˈʊd tˈiʧəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "My favourite subject is science because our science teacher is funny and always makes his classes interesting.",
+   "key": "e5d60e27",
+   "text": "My favourite subject is science because our science teacher is funny and always makes his classes interesting.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/e5d60e27.opus",
+   "ps": "mˌI fˈAvəɹət sˈʌbʤɛkt ɪz sˈIəns bəkˈʌz ˌWəɹ sˈIəns tˈiʧəɹ ɪz fˈʌni ænd ˈɔlwˌAz mˌAks hɪz klˈæsᵻz ˈɪntɹəstɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Second, our school has many colorful clubs.",
+   "key": "28ac4d0d",
+   "text": "Second, our school has many colorful clubs.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/28ac4d0d.opus",
+   "ps": "sˈɛkənd , ˌWəɹ skˈul hæz mˈɛni kˈʌləɹfᵊl klˈʌbz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "I am in the music club and learn to play the violin after school.",
+   "key": "93925103",
+   "text": "I am in the music club and learn to play the violin after school.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/93925103.opus",
+   "ps": "ˌI ɐm ɪn ðə mjˈuzɪk klˈʌb ænd lˈɜɹn tə plˈA ðə vˌIəlˈɪn ˈæftəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "The club helps me relax and make new friends.",
+   "key": "3d44be58",
+   "text": "The club helps me relax and make new friends.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/3d44be58.opus",
+   "ps": "ðə klˈʌb hˈɛlps mˌi ɹəlˈæks ænd mˌAk nˈu fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Besides, I have a good daily routine now.",
+   "key": "eaa16766",
+   "text": "Besides, I have a good daily routine now.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/eaa16766.opus",
+   "ps": "bəsˈIdz , ˌI hæv ɐ ɡˈʊd dˈAli ɹutˈin nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "I get up early, listen carefully in class and finish my homework on time.",
+   "key": "dd85689d",
+   "text": "I get up early, listen carefully in class and finish my homework on time.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/dd85689d.opus",
+   "ps": "ˌI ɡɛt ˌʌp ˈɜɹli , lˈɪsᵊn kˈɛɹfᵊli ɪn klˈæs ænd fˈɪnəʃ mI hˈOmwˌɜɹk ˌɔn tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Although I am busy, I can plan my time well, and I feel proud of myself.",
+   "key": "19c94707",
+   "text": "Although I am busy, I can plan my time well, and I feel proud of myself.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/19c94707.opus",
+   "ps": "ɔlðˈO ˌI ɐm bˈɪzi , ˌI kæn plˈæn mI tˈIm wˈɛl , ænd ˌI fˈil pɹˈWd ʌv mIsˈɛlf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "I love my middle school life and look forward to next term!",
+   "key": "a82d2b9d",
+   "text": "I love my middle school life and look forward to next term!",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/a82d2b9d.opus",
+   "ps": "ˌI lˈʌv mI mˈɪdᵊl skˈul lˈIf ænd lˈʊk fˈɔɹwəɹd tə nˈɛkst tˈɜɹm !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There is a large table near the window of the cafe.",
+   "key": "aa2d3203",
+   "text": "There is a large table near the window of the cafe.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/aa2d3203.opus",
+   "ps": "ðˌɛɹ ɪz ɐ lˈɑɹʤ tˈAbᵊl nˌɪɹ ðə wˈɪndO ʌv ðə kæfˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My mother often wears nice shoes when she goes to work.",
+   "key": "cce7e8c1",
+   "text": "My mother often wears nice shoes when she goes to work.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/cce7e8c1.opus",
+   "ps": "mˌI mˈʌðəɹ ˈɔfᵊn wˈɛɹz nˈIs ʃˈuz wˌɛn ʃi ɡˈOz tə wˈɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The little boy tells his friends a funny story at school.",
+   "key": "92545cc4",
+   "text": "The little boy tells his friends a funny story at school.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/92545cc4.opus",
+   "ps": "ðə lˈɪTᵊl bˈY tˈɛlz hɪz fɹˈɛndz ɐ fˈʌni stˈɔɹi æt skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "His old shoes are dirty, so he wants new ones.",
+   "key": "ec7e2865",
+   "text": "His old shoes are dirty, so he wants new ones.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/ec7e2865.opus",
+   "ps": "hˌɪz ˈOld ʃˈuz ɑɹ dˈɜɹTi , sˌO hi wˈɑnts nˈu wˈʌnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The old man stays at home when it rains.",
+   "key": "91361dad",
+   "text": "The old man stays at home when it rains.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/91361dad.opus",
+   "ps": "ði ˈOld mˈæn stˈAz æt hˈOm wˌɛn ɪt ɹˈAnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My brother plays in the park with his friends every Sunday.",
+   "key": "e2669bee",
+   "text": "My brother plays in the park with his friends every Sunday.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/e2669bee.opus",
+   "ps": "mˌI bɹˈʌðəɹ plˈAz ɪn ðə pˈɑɹk wɪð hɪz fɹˈɛndz ˈɛvəɹi sˈʌndˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She eats ice-cream with her friends on hot days.",
+   "key": "114dc4e7",
+   "text": "She eats ice-cream with her friends on hot days.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/114dc4e7.opus",
+   "ps": "ʃˌi ˈits ˌIskɹˈim wɪð hɜɹ fɹˈɛndz ˌɔn hˈɑt dˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The baby sleeps for ten hours every night.",
+   "key": "230b0270",
+   "text": "The baby sleeps for ten hours every night.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/230b0270.opus",
+   "ps": "ðə bˈAbi slˈips fɔɹ tˈɛn ˈWəɹz ˈɛvəɹi nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It is cold outside, so we go into the cafe.",
+   "key": "c3ad2b53",
+   "text": "It is cold outside, so we go into the cafe.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/c3ad2b53.opus",
+   "ps": "ˌɪt ɪz kˈOld ˌWtsˈId , sˌO wi ɡˌO ˈɪntu ðə kæfˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I like this bag, but I don't have enough money.",
+   "key": "1785297d",
+   "text": "I like this bag, but I don't have enough money.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/1785297d.opus",
+   "ps": "ˌI lˈIk ðɪs bˈæɡ , bˌʌt ˌI dˈOnt hæv ɪnˈʌf mˈʌni ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I buy some bread and milk for my mother.",
+   "key": "bf8b1b46",
+   "text": "I buy some bread and milk for my mother.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/bf8b1b46.opus",
+   "ps": "ˌI bˈI sˌʌm bɹˈɛd ænd mˈɪlk fɔɹ mI mˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She is happy because her father comes home early today.",
+   "key": "60eadddc",
+   "text": "She is happy because her father comes home early today.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/60eadddc.opus",
+   "ps": "ʃˌi ɪz hˈæpi bəkˈʌz hɜɹ fˈɑðəɹ kˈʌmz hˈOm ˈɜɹli tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I put my books in the bag after class.",
+   "key": "152bc2c1",
+   "text": "I put my books in the bag after class.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/152bc2c1.opus",
+   "ps": "ˌI pˌʊt mI bˈʊks ɪn ðə bˈæɡ ˈæftəɹ klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The girl is looking for her key in the room.",
+   "key": "25cfff4f",
+   "text": "The girl is looking for her key in the room.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/25cfff4f.opus",
+   "ps": "ðə ɡˈɜɹl ɪz lˈʊkɪŋ fɔɹ hɜɹ kˈi ɪn ðə ɹˈum ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The boy gives his seat to an old woman.",
+   "key": "a0597418",
+   "text": "The boy gives his seat to an old woman.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/a0597418.opus",
+   "ps": "ðə bˈY ɡˈɪvz hɪz sˈit tə ɐn ˈOld wˈʊmən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please don't forget your umbrella when you leave.",
+   "key": "36878535",
+   "text": "Please don't forget your umbrella when you leave.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/36878535.opus",
+   "ps": "plˈiz dˈOnt fəɹɡˈɛt jʊɹ ˌʌmbɹˈɛlə wˌɛn ju lˈiv ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My cousin likes drinking milk in the morning.",
+   "key": "25fc17ff",
+   "text": "My cousin likes drinking milk in the morning.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/25fc17ff.opus",
+   "ps": "mˌI kˈʌzᵊn lˈIks dɹˈɪŋkɪŋ mˈɪlk ɪn ðə mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The movie begins at seven o'clock this evening.",
+   "key": "189cf064",
+   "text": "The movie begins at seven o'clock this evening.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/189cf064.opus",
+   "ps": "ðə mˈuvi bəɡˈɪnz æt sˈɛvən əklˈɑk ðɪs ˈivnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She always remembers to turn off the lights.",
+   "key": "848f7889",
+   "text": "She always remembers to turn off the lights.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/848f7889.opus",
+   "ps": "ʃˌi ˈɔlwˌAz ɹəmˈɛmbəɹz tə tˈɜɹn ˈɔf ðə lˈIts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He goes to play football after he finishes his homework.",
+   "key": "b432f9f6",
+   "text": "He goes to play football after he finishes his homework.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/b432f9f6.opus",
+   "ps": "hˌi ɡˈOz tə plˈA fˈʊtbˌɔl ˈæftəɹ hi fˈɪnəʃᵻz hɪz hˈOmwˌɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My father drives his car to work every day.",
+   "key": "d8970749",
+   "text": "My father drives his car to work every day.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/d8970749.opus",
+   "ps": "mˌI fˈɑðəɹ dɹˈIvz hɪz kˈɑɹ tə wˈɜɹk ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I often go to the cafe with my best friend.",
+   "key": "251d279d",
+   "text": "I often go to the cafe with my best friend.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/251d279d.opus",
+   "ps": "ˌI ˈɔfᵊn ɡˌO tə ðə kæfˈA wɪð mI bˈɛst fɹˈɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The old man walks his dog in the park.",
+   "key": "f9a8a9f1",
+   "text": "The old man walks his dog in the park.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/f9a8a9f1.opus",
+   "ps": "ði ˈOld mˈæn wˈɔks hɪz dˈɔɡ ɪn ðə pˈɑɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The child is waiting for his mother at the door.",
+   "key": "aa4ab8d3",
+   "text": "The child is waiting for his mother at the door.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/aa4ab8d3.opus",
+   "ps": "ðə ʧˈIld ɪz wˈATɪŋ fɔɹ hɪz mˈʌðəɹ æt ðə dˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I get up early and have breakfast with my parents.",
+   "key": "d9a7aa01",
+   "text": "I get up early and have breakfast with my parents.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/d9a7aa01.opus",
+   "ps": "ˌI ɡɛt ˌʌp ˈɜɹli ænd hæv bɹˈɛkfəst wɪð mI pˈɛɹᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I don't know exactly where he lives.",
+   "key": "ec52eac4",
+   "text": "I don't know exactly where he lives.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/ec52eac4.opus",
+   "ps": "ˌI dˈOnt nˈO ɪɡzˈæktli wˌɛɹ hi lˈɪvz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She quickly puts on her coat and runs out.",
+   "key": "87d9a991",
+   "text": "She quickly puts on her coat and runs out.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/87d9a991.opus",
+   "ps": "ʃˌi kwˈɪkli pˌʊts ˌɔn hɜɹ kˈOt ænd ɹˈʌnz ˈWt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please carry the cups carefully because they are new.",
+   "key": "a149bbd7",
+   "text": "Please carry the cups carefully because they are new.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/a149bbd7.opus",
+   "ps": "plˈiz kˈɛɹi ðə kˈʌps kˈɛɹfᵊli bəkˈʌz ðA ɑɹ nˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Do you know the name of this cafe?",
+   "key": "e6c4c535",
+   "text": "Do you know the name of this cafe?",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/e6c4c535.opus",
+   "ps": "dˈu ju nˈO ðə nˈAm ʌv ðɪs kæfˈA ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I can hear the music from the next room.",
+   "key": "a6ebae11",
+   "text": "I can hear the music from the next room.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/a6ebae11.opus",
+   "ps": "ˌI kæn hˈɪɹ ðə mjˈuzɪk fɹʌm ðə nˈɛkst ɹˈum ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I often meet my teacher on my way home.",
+   "key": "3bddff68",
+   "text": "I often meet my teacher on my way home.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/3bddff68.opus",
+   "ps": "ˌI ˈɔfᵊn mˈit mI tˈiʧəɹ ˌɔn mI wˈA hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Can you help me carry this heavy box?",
+   "key": "83041cb5",
+   "text": "Can you help me carry this heavy box?",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/83041cb5.opus",
+   "ps": "kˌæn ju hˈɛlp mˌi kˈɛɹi ðɪs hˈɛvi bˈɑks ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He washes his face and goes to bed.",
+   "key": "32ced12f",
+   "text": "He washes his face and goes to bed.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/32ced12f.opus",
+   "ps": "hˌi wˈɔʃᵻz hɪz fˈAs ænd ɡˈOz tə bˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "These shoes are too small for my brother.",
+   "key": "e377fd8e",
+   "text": "These shoes are too small for my brother.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/e377fd8e.opus",
+   "ps": "ðˌiz ʃˈuz ɑɹ tˈu smˈɔl fɔɹ mI bɹˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There is a red bag under the chair.",
+   "key": "c0583b25",
+   "text": "There is a red bag under the chair.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/c0583b25.opus",
+   "ps": "ðˌɛɹ ɪz ɐ ɹˈɛd bˈæɡ ˈʌndəɹ ðə ʧˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Please write down the numbers on the paper.",
+   "key": "51537ca3",
+   "text": "Please write down the numbers on the paper.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/51537ca3.opus",
+   "ps": "plˈiz ɹˈIt dˌWn ðə nˈʌmbəɹz ˌɔn ðə pˈApəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "This dictionary is very useful for our English class.",
+   "key": "8a70fcb8",
+   "text": "This dictionary is very useful for our English class.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/8a70fcb8.opus",
+   "ps": "ðˌɪs dˈɪkʃənˌɛɹi ɪz vˈɛɹi jˈusfᵊl fɔɹ ˌWəɹ ˈɪŋɡlɪʃ klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The boring movie makes him want to sleep.",
+   "key": "25397dfa",
+   "text": "The boring movie makes him want to sleep.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/25397dfa.opus",
+   "ps": "ðə bˈɔɹɪŋ mˈuvi mˌAks hˌɪm wˈɑnt tə slˈip ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The boy has an amazing story to tell his mother.",
+   "key": "3e84bb58",
+   "text": "The boy has an amazing story to tell his mother.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/3e84bb58.opus",
+   "ps": "ðə bˈY hæz ɐn əmˈAzɪŋ stˈɔɹi tə tˈɛl hɪz mˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Your shoes are similar to my brother's shoes.",
+   "key": "6c8fbcd2",
+   "text": "Your shoes are similar to my brother's shoes.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/6c8fbcd2.opus",
+   "ps": "jˌʊɹ ʃˈuz ɑɹ sˈɪmᵊləɹ tə mI bɹˈʌðəɹz ʃˈuz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "As a student, I should study hard.",
+   "key": "11e97113",
+   "text": "As a student, I should study hard.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/11e97113.opus",
+   "ps": "ˌæz ɐ stˈudᵊnt , ˌI ʃˌʊd stˈʌdi hˈɑɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You can see the movie with this ticket.",
+   "key": "33690194",
+   "text": "You can see the movie with this ticket.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/33690194.opus",
+   "ps": "jˌu kæn sˈi ðə mˈuvi wɪð ðɪs tˈɪkət ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There is a cup of coffee on the table.",
+   "key": "d7c93b8b",
+   "text": "There is a cup of coffee on the table.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/d7c93b8b.opus",
+   "ps": "ðˌɛɹ ɪz ɐ kˈʌp ʌv kˈɔfi ˌɔn ðə tˈAbᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She tells us a story about a kind boy.",
+   "key": "124daef5",
+   "text": "She tells us a story about a kind boy.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/124daef5.opus",
+   "ps": "ʃˌi tˈɛlz ˌʌs ɐ stˈɔɹi əbˈWt ɐ kˈInd bˈY ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I think telling the truth is always right.",
+   "key": "2fdf1d2e",
+   "text": "I think telling the truth is always right.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/2fdf1d2e.opus",
+   "ps": "ˌI θˈɪŋk tˈɛlɪŋ ðə tɹˈuθ ɪz ˈɔlwˌAz ɹˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Today is a special day for my family.",
+   "key": "2e7d61d5",
+   "text": "Today is a special day for my family.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/2e7d61d5.opus",
+   "ps": "tədˈA ɪz ɐ spˈɛʃᵊl dˈA fɔɹ mI fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The two bags on the table have different colors.",
+   "key": "1480e466",
+   "text": "The two bags on the table have different colors.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/1480e466.opus",
+   "ps": "ðə tˈu bˈæɡz ˌɔn ðə tˈAbᵊl hæv dˈɪfəɹənt kˈʌləɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "My mother reads me an interesting story every night.",
+   "key": "0f9ef9ee",
+   "text": "My mother reads me an interesting story every night.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/0f9ef9ee.opus",
+   "ps": "mˌI mˈʌðəɹ ɹˈidz mˌi ɐn ˈɪntɹəstɪŋ stˈɔɹi ˈɛvəɹi nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "We often fly kites in the park in spring.",
+   "key": "3589c8a6",
+   "text": "We often fly kites in the park in spring.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/3589c8a6.opus",
+   "ps": "wˌi ˈɔfᵊn flˈI kˈIts ɪn ðə pˈɑɹk ɪn spɹˈɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The store near my home sells milk and bread.",
+   "key": "0ff9cb7b",
+   "text": "The store near my home sells milk and bread.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/0ff9cb7b.opus",
+   "ps": "ðə stˈɔɹ nˌɪɹ mI hˈOm sˈɛlz mˈɪlk ænd bɹˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She wants to have a birthday party at home.",
+   "key": "9084ba01",
+   "text": "She wants to have a birthday party at home.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/9084ba01.opus",
+   "ps": "ʃˌi wˈɑnts tə hæv ɐ bˈɜɹθdˌA pˈɑɹTi æt hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There are many cars on the street in the morning.",
+   "key": "ac3ee96a",
+   "text": "There are many cars on the street in the morning.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/ac3ee96a.opus",
+   "ps": "ðˌɛɹ ɑɹ mˈɛni kˈɑɹz ˌɔn ðə stɹˈit ɪn ðə mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "There is a beautiful picture on the wall.",
+   "key": "7f9e9b7f",
+   "text": "There is a beautiful picture on the wall.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/7f9e9b7f.opus",
+   "ps": "ðˌɛɹ ɪz ɐ bjˈuTəfəl pˈɪkʧəɹ ˌɔn ðə wˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I make a card for my mother every year.",
+   "key": "04fb3a95",
+   "text": "I make a card for my mother every year.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/04fb3a95.opus",
+   "ps": "ˌI mˌAk ɐ kˈɑɹd fɔɹ mI mˈʌðəɹ ˈɛvəɹi jˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He has no time to drink coffee today.",
+   "key": "6c6c4b78",
+   "text": "He has no time to drink coffee today.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/6c6c4b78.opus",
+   "ps": "hˌi hæz nˈO tˈIm tə dɹˈɪŋk kˈɔfi tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The girl saves money to buy a new bike.",
+   "key": "356dbaf5",
+   "text": "The girl saves money to buy a new bike.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/356dbaf5.opus",
+   "ps": "ðə ɡˈɜɹl sˈAvz mˈʌni tə bˈI ɐ nˈu bˈIk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I am free this Saturday, so we can meet.",
+   "key": "14ad2b06",
+   "text": "I am free this Saturday, so we can meet.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/14ad2b06.opus",
+   "ps": "ˌI ɐm fɹˈi ðɪs sˈæTəɹdˌA , sˌO wi kæn mˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The new student comes from a small town.",
+   "key": "9a7b505e",
+   "text": "The new student comes from a small town.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/9a7b505e.opus",
+   "ps": "ðə nˈu stˈudᵊnt kˈʌmz fɹʌm ɐ smˈɔl tˈWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The boy is happy because he can go to school.",
+   "key": "aeb79850",
+   "text": "The boy is happy because he can go to school.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/aeb79850.opus",
+   "ps": "ðə bˈY ɪz hˈæpi bəkˈʌz hi kæn ɡˌO tə skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The smart girl answers all the questions quickly.",
+   "key": "5f0b9fd3",
+   "text": "The smart girl answers all the questions quickly.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/5f0b9fd3.opus",
+   "ps": "ðə smˈɑɹt ɡˈɜɹl ˈænsəɹz ˈɔl ðə kwˈɛsʧᵊnz kwˈɪkli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Can Tony play the violin?",
+   "key": "8946e246",
+   "text": "Can Tony play the violin?",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/8946e246.opus",
+   "ps": "kˌæn tˈOni plˈA ðə vˌIəlˈɪn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Can Tony play the violin well?",
+   "key": "10f6c090",
+   "text": "Can Tony play the violin well?",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/10f6c090.opus",
+   "ps": "kˌæn tˈOni plˈA ðə vˌIəlˈɪn wˈɛl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "My birthday is on April 12th.",
+   "key": "774ecbce",
+   "text": "My birthday is on April 12th.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/774ecbce.opus",
+   "ps": "mˌI bˈɜɹθdˌA ɪz ˌɔn ˈApɹəl twˈɛlfθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "It's on April 12th.",
+   "key": "e3079440",
+   "text": "It's on April 12th.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/e3079440.opus",
+   "ps": "ˌɪts ˌɔn ˈApɹəl twˈɛlfθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "My birthday is on 12th April.",
+   "key": "4f882176",
+   "text": "My birthday is on 12th April.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/4f882176.opus",
+   "ps": "mˌI bˈɜɹθdˌA ɪz ˌɔn twˈɛlfθ ˈApɹəl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How much yogurt do you want?",
+   "key": "0ea6de55",
+   "text": "How much yogurt do you want?",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/0ea6de55.opus",
+   "ps": "hˌW mˈʌʧ jˈOɡəɹt dˈu ju wˈɑnt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How many bottles of yogurt do you want?",
+   "key": "f6925269",
+   "text": "How many bottles of yogurt do you want?",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/f6925269.opus",
+   "ps": "hˌW mˈɛni bˈɑTəlz ʌv jˈOɡəɹt dˈu ju wˈɑnt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How much yogurt would you like?",
+   "key": "f437cac2",
+   "text": "How much yogurt would you like?",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/f437cac2.opus",
+   "ps": "hˌW mˈʌʧ jˈOɡəɹt wʊd ju lˈIk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "She usually brushes her teeth.",
+   "key": "0094ec21",
+   "text": "She usually brushes her teeth.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/0094ec21.opus",
+   "ps": "ʃˌi jˈuʒəwəli bɹˈʌʃᵻz hɜɹ tˈiθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "She usually brushes her teeth after getting up.",
+   "key": "3886fd6a",
+   "text": "She usually brushes her teeth after getting up.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/3886fd6a.opus",
+   "ps": "ʃˌi jˈuʒəwəli bɹˈʌʃᵻz hɜɹ tˈiθ ˈæftəɹ ɡˈɛTɪŋ ˌʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Jane usually brushes her teeth.",
+   "key": "18a9fef1",
+   "text": "Jane usually brushes her teeth.",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/18a9fef1.opus",
+   "ps": "ʤˈAn jˈuʒəwəli bɹˈʌʃᵻz hɜɹ tˈiθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Why do you like science?",
+   "key": "ceb8183b",
+   "text": "Why do you like science?",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/ceb8183b.opus",
+   "ps": "wˌI dˈu ju lˈIk sˈIəns ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Why is science your favourite subject?",
+   "key": "e88c3628",
+   "text": "Why is science your favourite subject?",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/e88c3628.opus",
+   "ps": "wˌI ɪz sˈIəns jʊɹ fˈAvəɹət sˈʌbʤɛkt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Why do you like learning science?",
+   "key": "f3915ded",
+   "text": "Why do you like learning science?",
+   "file": "audio/s/jn-7-eng-a-lixia-fin-2026/f3915ded.opus",
+   "ps": "wˌI dˈu ju lˈIk lˈɜɹnɪŋ sˈIəns ?"
+  }
+ ]
+}
