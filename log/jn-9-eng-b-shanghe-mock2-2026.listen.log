@@ -1,0 +1,13 @@
+jn-9-eng-b-shanghe-mock2-2026: 246 clips, 238 pass at once
+  seed 1: 8 tried, 0 now pass
+  seed 2: 8 tried, 0 now pass
+  seed 3: 8 tried, 0 now pass
+LISTEN jn-9-eng-b-shanghe-mock2-2026: clips 246 first 238 other seed 1 left 8
+LEFT s 534d47aa | Steps:. | ESTAPSA / Estapsa. | 0.6 []
+LEFT s 699950c5 | We have our own website, so to learn more about The Pink Stars, visit www dot pinkstars dot com. | We have our own website, so to learn more about the pink stars, visit www.pinkstars.com. / We have our own website, so to learn more about the pink stars, visit www.pinkstars.com. | 0.072 []
+LEFT s 6160fcd3 | I first watched leaf carving in the studio of Chen Lining, a famous artist in Jiaozuo, Henan. | I first watched Leaf Carving in the studio of Chen Liening, a famous artist in Jiaozuo, Henan. / I first watched leaf carving in the studio of Chen Lining, a famous artist in Jiaozhua, Henan. | 0.03 []
+LEFT s 578554ef | Daming: At eight o'clock. | Dumbing at 8 o'clock. / Domming at 8 o'clock. | 0.071 []
+LEFT s d70a7f56 | Daming: Outside the school gate. | Domming outside the school gate. / Domming outside the school gate. | 0.053 []
+LEFT s b6df33ea | Zhang Xue grew up in a poor village in Hunan. | Zhang Shui grew up in a poor village in Hunan. / Jiangsui grew up in a poor village in Hunan. | 0.179 []
+LEFT s e2043cd8 | He kept calling a TV station to ask for a chance to show his riding skills. | He kept calling a TV station to ask for a chance to show his writing skills. / He kept calling a TV station to ask for a chance to show his writing skills. | 0.019 []
+LEFT s ffacfe78 | My brother asked me why Grandpa looked so sad. | My brother asked me why grandpa looks so sad. / My brother asked me why grandpa looks so sad. | 0.031 []
