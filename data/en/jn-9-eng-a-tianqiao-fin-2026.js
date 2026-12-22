@@ -850,6 +850,7 @@ zw: {
   "sec-5|6|excellent": "优秀",
   "sec-5|6|fantastic": "出色",
   "sec-5|7|pottery": "陶业",
+  "sec-5|7|Co.": "合作社",
   "sec-5|8|maker": "艺人",
   "sec-5|9|make contributions to": "做出了重要贡献",
   "sec-5|11|national": "",
