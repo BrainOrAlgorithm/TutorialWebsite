@@ -1,0 +1,15 @@
+jn-8-eng-b-tianqiao-fin-2026: 244 clips, 233 pass at once
+  seed 1: 11 tried, 0 now pass
+  seed 2: 11 tried, 1 now pass
+  seed 3: 10 tried, 0 now pass
+LISTEN jn-8-eng-b-tianqiao-fin-2026: clips 244 first 233 other seed 1 left 10
+LEFT s ee241967 | Luckily, many people, like a 14-year-old student, Zhu Shangyan from Suzhou, are trying to make a difference to these animals. | Luckily, many people, like a 14-year-old student, Zhu Xiangyan from Suzhou, are trying to make a difference to these animals. / Luckily, many people, like a 14-year-old student, Zhu Xiangyuan from Suzhou, are trying to make a difference to these animals. | 0.06 []
+LEFT s dce09083 | Seeing their poor situation, Zhu wanted to do something to help more stray animals. | Seeing their poor situation, Ju wanted to do something to help more stray animals. / Seeing their poor situation, Jew wanted to do something to help more stray animals. | 0.018 []
+LEFT s 46b9b5a9 | "But I didn't know how to start," said Zhu. | But I didn't know how to start," said Ju. / But I didn't know how to start," said Ju. | 0.04 []
+LEFT s 4415a995 | To get the word out, Zhu and her team made colorful posters and a PowerPoint presentation in their free time. | To get the word out, Ju and her team made colorful posters and a PowerPoint presentation in their free time. / To get the word out, Ju and her team made colorful posters and a PowerPoint presentation in their free time. | 0.014 []
+LEFT s c62c67ea | The meaningful experience taught Zhu a lot. | The meaningful experience taught you a lot. / The meaningful experience taught you a lot. | 0.036 []
+LEFT s dc01e308 | The AI looked at how often speakers used gestures that matched their message. | The AI looked at how often speakers use gestures that match their message. / The AI looked at how often speakers use gestures that match their message. | 0.042 []
+LEFT s 0125d211 | Raydis could not understand a word, but it deeply attracted him. | Radees could not understand a word, but it deeply attracted him. / Rades could not understand a word, but it deeply attracted him. | 0.043 []
+LEFT s bcc578dd | What's wrong with Teng Fei? | What's wrong with Tongfei? / What's wrong with Tung-Fei? | 0.067 []
+LEFT s ff8d3584 | What's the matter with Teng Fei? | What's the matter with tongue-fei? / What's the matter with Tung-Fei? | 0.053 []
+LEFT s 09a5838a | What's the trouble with Teng Fei? | What's the trouble with tongue-fei? / What's the trouble with Tung Fe? | 0.105 []
