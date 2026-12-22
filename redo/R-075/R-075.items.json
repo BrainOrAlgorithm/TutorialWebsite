@@ -1,0 +1,153 @@
+{
+ "id": "R-075",
+ "unknown": [
+  "Khalai=kˈɑlI",
+  "Spidermen=spˈIdəɹmˌɛn"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "Tang-style",
+   "pos": "adj.",
+   "key": "tang-style~2f26ad45",
+   "text": "Tang-style.",
+   "ps": "tˌæŋstˈIl .",
+   "file": "audio/w/tang-style~2f26ad45.opus"
+  },
+  {
+   "kind": "w",
+   "w": "while",
+   "pos": "",
+   "key": "while",
+   "text": "while.",
+   "ps": "wˈIl .",
+   "file": "audio/w/while.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get down",
+   "pos": "",
+   "key": "get-down",
+   "text": "get down.",
+   "ps": "ɡɛt dˈWn .",
+   "file": "audio/w/get-down.opus"
+  },
+  {
+   "kind": "w",
+   "w": "self-centredness",
+   "pos": "",
+   "key": "self-centredness~019047e4",
+   "text": "self-centredness.",
+   "ps": "sˌɛlfsˈɛntəɹdnəs .",
+   "file": "audio/w/self-centredness~019047e4.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Khalai passes wild flowers.",
+   "key": "973a5870",
+   "text": "Khalai passes wild flowers.",
+   "file": "audio/s/R-075/973a5870.opus",
+   "ps": "kˈɑlI pˈæsᵻz wˈIld flˈWəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It sounds crazy to run outside in this storm.",
+   "key": "45da937e",
+   "text": "It sounds crazy to run outside in this storm.",
+   "file": "audio/s/R-075/45da937e.opus",
+   "ps": "ˌɪt sˈWndz kɹˈAzi tə ɹˈʌn ˌWtsˈId ɪn ðɪs stˈɔɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Mama, what is kindergarten like?",
+   "key": "e02dde57",
+   "text": "\"Mama, what is kindergarten like?",
+   "file": "audio/s/R-075/e02dde57.opus",
+   "ps": "“ mˈɑmə , wˌʌt ɪz kˈɪndəɹɡˌɑɹtᵊn lˈIk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Scott: Yes, but not many. There were too many people there. It was difficult to take photos.",
+   "key": "60f5aa5e",
+   "text": "Scott: Yes, but not many. There were too many people there. It was difficult to take photos.",
+   "file": "audio/s/R-075/60f5aa5e.opus",
+   "ps": "skˈɑt : jˈɛs , bˌʌt nˌɑt mˈɛni . ðˌɛɹ wɜɹ tˈu mˈɛni pˈipᵊl ðˈɛɹ . ˌɪt wʌz dˈɪfəkəlt tə tˈAk fˈOTˌOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A · 4 Most Popular Clubs in Our School",
+   "key": "28f3f0e1",
+   "text": "A. 4 Most Popular Clubs in Our School.",
+   "file": "audio/s/R-075/28f3f0e1.opus",
+   "ps": "ˈA fˈɔɹ mˈOst pˈɑpjələɹ klˈʌbz ɪn ˌWəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We live in a busy world, so we often focus on certain things and miss the rest.",
+   "key": "87052446",
+   "text": "We live in a busy world, so we often focus on certain things and miss the rest.",
+   "file": "audio/s/R-075/87052446.opus",
+   "ps": "wˌi lˈɪv ɪn ɐ bˈɪzi wˈɜɹld , sˌO wi ˈɔfᵊn fˈOkəs ˌɔn sˈɜɹtᵊn θˈɪŋz ænd mˈɪs ðə ɹˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She smiled naturally when I took a photo of her.",
+   "key": "56777dac",
+   "text": "She smiled naturally when I took a photo of her.",
+   "file": "audio/s/R-075/56777dac.opus",
+   "ps": "ʃˌi smˈIld nˈæʧəɹəli wˌɛn ˌI tˈʊk ɐ fˈOTˌO ʌv hˌɜɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In P.E. class, I volunteered to record points to hide it.",
+   "key": "ec9dcf88",
+   "text": "In P.E. class, I volunteered to record points to hide it.",
+   "file": "audio/s/R-075/ec9dcf88.opus",
+   "ps": "ɪn pˌi ˈi klˈæs , ˌI vˌɑləntˈɪɹd tə ɹˈɛkəɹd pˈYnts tə hˈId ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "yummy",
+   "key": "0165b284",
+   "text": "yummy.",
+   "file": "audio/s/R-075/0165b284.opus",
+   "ps": "jˈʌmi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The “Spidermen” of Huangshan",
+   "key": "b9fe9c13",
+   "text": "The “Spidermen” of Huangshan.",
+   "file": "audio/s/R-075/b9fe9c13.opus",
+   "ps": "ðə “ spˈIdəɹmˌɛn ” ʌv hwˌɑŋʃˈɑn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In China, people use the idiom loumajiao (\"to reveal a horse's foot\") to describe a situation in which a secret is revealed.",
+   "key": "16ad85ea",
+   "text": "In China, people use the idiom loumajiao (\"to reveal a horse's foot\") to describe a situation in which a secret is revealed.",
+   "file": "audio/s/R-075/16ad85ea.opus",
+   "ps": "ɪn ʧˈInə , pˈipᵊl jˈuz ði ˈɪdiəm lˌOmˌɑʤjˈW ( “ tə ɹəvˈil ɐ hˈɔɹsᵻz fˈʊt ” ) tə dəskɹˈIb ɐ sˌɪʧəwˈAʃən ɪn wˌɪʧ ɐ sˈikɹət ɪz ɹəvˈild ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "People stopped to buy it.",
+   "key": "6ac07de5",
+   "text": "People stopped to buy it.",
+   "file": "audio/s/R-075/6ac07de5.opus",
+   "ps": "pˈipᵊl stˈɑpt tə bˈI ɪt ."
+  }
+ ]
+}

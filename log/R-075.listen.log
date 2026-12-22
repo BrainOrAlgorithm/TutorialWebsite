@@ -1,0 +1,13 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1392.38it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 27576.13it/s]
+R-075: 16 clips, 9 pass at once
+  seed 1: 7 tried, 1 now pass
+  seed 2: 6 tried, 0 now pass
+  seed 3: 6 tried, 0 now pass
+  seed 4: 6 tried, 0 now pass
+  seed 5: 6 tried, 0 now pass
+  seed 6: 6 tried, 0 now pass
+  seed 7: 6 tried, 0 now pass
+  seed 8: 6 tried, 0 now pass
+LISTEN R-075: clips 16 first 9 other seed 2 left 1
+LEFT w tang-style~2f26ad45 | Tang-style. | Next word, tank style. / Next word, Tang style. | t eɪ ŋ s t aɪ l | [('tˌæŋstˈIl', 1, 'æ', 'eɪ', -4.2)] 0.0 []
