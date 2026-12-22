@@ -1,0 +1,153 @@
+{
+ "id": "R-078",
+ "unknown": [
+  "eatrainbow=ˈitɹAnbˌO",
+  "happymail=hˈæpɪmˌAl"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "thirsty",
+   "pos": "adj.",
+   "key": "thirsty",
+   "text": "thirsty.",
+   "ps": "θˈɜɹsti .",
+   "file": "audio/w/thirsty.opus"
+  },
+  {
+   "kind": "w",
+   "w": "I got it.",
+   "pos": "phr.",
+   "key": "i-got-it~778524a7",
+   "text": "I got it.",
+   "ps": "ˌI ɡˈɑt ɪt .",
+   "file": "audio/w/i-got-it~778524a7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "What's up?",
+   "pos": "",
+   "key": "what-s-up~243188cb",
+   "text": "What's up?",
+   "ps": "wˌʌts ˈʌp ?",
+   "file": "audio/w/what-s-up~243188cb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sink / sank",
+   "pos": "v.",
+   "key": "sink-sank~487ce37e",
+   "text": "sink or sank.",
+   "ps": "sˈɪŋk ɔɹ sˈæŋk .",
+   "file": "audio/w/sink-sank~487ce37e.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Qie zi\" does the same thing.",
+   "key": "9ee33257",
+   "text": "\"Qie zi\" does the same thing.",
+   "file": "audio/s/R-078/9ee33257.opus",
+   "ps": "“ ʧjˈɛ dzˈə ” dˈʌz ðə sˈAm θˈɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Alia started her own drawing, feeling a little nervous.",
+   "key": "520d1ea9",
+   "text": "Alia started her own drawing, feeling a little nervous.",
+   "file": "audio/s/R-078/520d1ea9.opus",
+   "ps": "ˈɑliə stˈɑɹTᵻd hɜɹ ˈOn dɹˈɔɪŋ , fˈilɪŋ ɐ lˈɪTᵊl nˈɜɹvəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Keep the bitten area still and lower than the heart.",
+   "key": "bcbce81c",
+   "text": "Keep the bitten area still and lower than the heart.",
+   "file": "audio/s/R-078/bcbce81c.opus",
+   "ps": "kˈip ðə bˈɪtᵊn ˈɛɹiə stˈɪl ænd lˈOəɹ ðən ðə hˈɑɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "As she walks down the street, many people stop to take photos with her, and some ask her questions to learn more about what she's wearing.",
+   "key": "ba05d7a3",
+   "text": "As she walks down the street, many people stop to take photos with her, and some ask her questions to learn more about what she's wearing.",
+   "file": "audio/s/R-078/ba05d7a3.opus",
+   "ps": "ˌæz ʃi wˈɔks dˌWn ðə stɹˈit , mˈɛni pˈipᵊl stˈɑp tə tˈAk fˈOTˌOz wɪð hˌɜɹ , ænd sˌʌm ˈæsk hɜɹ kwˈɛsʧᵊnz tə lˈɜɹn mˈɔɹ əbˈWt wˌʌt ʃiz wˈɛɹɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This is a photo of my grandparents at the beach.",
+   "key": "e6fe7b41",
+   "text": "This is a photo of my grandparents at the beach.",
+   "file": "audio/s/R-078/e6fe7b41.opus",
+   "ps": "ðˌɪs ɪz ɐ fˈOTˌO ʌv mI ɡɹˈændpˌɛɹənts æt ðə bˈiʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Your drawing is really beautiful, and I like it.",
+   "key": "8c33e154",
+   "text": "Your drawing is really beautiful, and I like it.",
+   "file": "audio/s/R-078/8c33e154.opus",
+   "ps": "jˌʊɹ dɹˈɔɪŋ ɪz ɹˈiᵊli bjˈuTəfəl , ænd ˌI lˈIk ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Many of us love to use beauty filters to make our photos look nicer before sharing them online.",
+   "key": "07092188",
+   "text": "Many of us love to use beauty filters to make our photos look nicer before sharing them online.",
+   "file": "audio/s/R-078/07092188.opus",
+   "ps": "mˈɛni ʌv ˌʌs lˈʌv tə jˈuz bjˈuTi fˈɪltəɹz tə mˌAk ˌWəɹ fˈOTˌOz lˈʊk nˈIsəɹ bəfˈɔɹ ʃˈɛɹɪŋ ðˌɛm ˌɑnlˈIn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "3. If the heart is in danger, press a button to give a safe electric shock.",
+   "key": "696be005",
+   "text": "If the heart is in danger, press a button to give a safe electric shock.",
+   "file": "audio/s/R-078/696be005.opus",
+   "ps": "ˌɪf ðə hˈɑɹt ɪz ɪn dˈAnʤəɹ , pɹˈɛs ɐ bˈʌtᵊn tə ɡˈɪv ɐ sˈAf əlˈɛktɹɪk ʃˈɑk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Yes!",
+   "key": "238268e3",
+   "text": "\"Yes!",
+   "file": "audio/s/R-078/238268e3.opus",
+   "ps": "“ jˈɛs !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Email Li Lin at eatrainbow@happymail.com for more information.",
+   "key": "7ef41eec",
+   "text": "Email Li Lin at eatrainbow at happymail dot com for more information.",
+   "file": "audio/s/R-078/7ef41eec.opus",
+   "ps": "ˈimˌAl lˈi lˈin æt ˈitɹAnbˌO æt hˈæpɪmˌAl dˈɑt kˈɑm fɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In ancient times, people would paint \"qilin skin\" on a large piece of cloth and put it on a horse so that the horse would look like a qilin.",
+   "key": "39a89a32",
+   "text": "In ancient times, people would paint \"qilin skin\" on a large piece of cloth and put it on a horse so that the horse would look like a qilin.",
+   "file": "audio/s/R-078/39a89a32.opus",
+   "ps": "ɪn ˈAnʧənt tˈImz , pˈipᵊl wʊd pˈAnt “ ʧˌilˈin skˈɪn ” ˌɔn ɐ lˈɑɹʤ pˈis ʌv klˈɔθ ænd pˌʊt ɪt ˌɔn ɐ hˈɔɹs sˌO ðæt ðə hˈɔɹs wʊd lˈʊk lˈIk ɐ ʧˌilˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Try taking notes, answering questions, summarizing ideas, or using what you learnt to solve a problem.",
+   "key": "8efc43c4",
+   "text": "Try taking notes, answering questions, summarizing ideas, or using what you learnt to solve a problem.",
+   "file": "audio/s/R-078/8efc43c4.opus",
+   "ps": "tɹˈI tˈAkɪŋ nˈOts , ˈænsəɹɪŋ kwˈɛsʧᵊnz , sˈʌməɹˌIzɪŋ Idˈiəz , ɔɹ jˈuzɪŋ wˌʌt ju lˈɜɹnt tə sˈɑlv ɐ pɹˈɑbləm ."
+  }
+ ]
+}
