@@ -1,0 +1,96 @@
+{
+ "id": "R2-005",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "chess",
+   "pos": "",
+   "key": "chess",
+   "text": "chess.",
+   "ps": "ʧˈɛs .",
+   "file": "audio/w/chess.opus"
+  },
+  {
+   "kind": "w",
+   "w": "palm",
+   "pos": "n.",
+   "key": "palm",
+   "text": "palm.",
+   "ps": "pˈɑlm .",
+   "file": "audio/w/palm.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mike is on the blue one.",
+   "key": "080fe4af",
+   "text": "Mike is on the blue one.",
+   "file": "audio/s/R2-005/080fe4af.opus",
+   "ps": "mˈIk ɪz ˌɔn ðə blˈu wˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Will it be fun?\"",
+   "key": "274fd42f",
+   "text": "Will it be fun?\"",
+   "file": "audio/s/R2-005/274fd42f.opus",
+   "ps": "wˌɪl ɪt bi fˈʌn ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Smart learning with AI is changing students' studies across China.",
+   "key": "4c969779",
+   "text": "Smart learning with AI is changing students' studies across China.",
+   "file": "audio/s/R2-005/4c969779.opus",
+   "ps": "smˈɑɹt lˈɜɹnɪŋ wɪð ˈAˌI ɪz ʧˈAnʤɪŋ stˈudᵊnts stˈʌdiz əkɹˈɔs ʧˈInə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I'm an American boy.",
+   "key": "64dee70d",
+   "text": "I'm an American boy.",
+   "file": "audio/s/R2-005/64dee70d.opus",
+   "ps": "ˌIm ɐn əmˈɛɹəkᵊn bˈY ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He won the first prize in men's singles (单打) under 14 years old at the ASICS Tennis Junior Tour in Guangzhou in late August.",
+   "key": "8fdcbf6f",
+   "text": "He won the first prize in men's singles under 14 years old at the ASICS Tennis Junior Tour in Guangzhou in late August.",
+   "file": "audio/s/R2-005/8fdcbf6f.opus",
+   "ps": "hˌi wˈʌn ðə fˈɜɹst pɹˈIz ɪn mˈɛnz sˈɪŋɡᵊlz ˈʌndəɹ fˌɔɹtˈin jˈɪɹz ˈOld æt ði ˈæsɪks tˈɛnəs ʤˈunjəɹ tˈʊɹ ɪn ɡwˌɑŋʤˈO ɪn lˈAt ˈɔɡəst ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Two reporters asked the owner about his strange business.",
+   "key": "b43feb22",
+   "text": "Two reporters asked the owner about his strange business.",
+   "file": "audio/s/R2-005/b43feb22.opus",
+   "ps": "tˈu ɹəpˈɔɹTəɹz ˈæskt ði ˈOnəɹ əbˈWt hɪz stɹˈAnʤ bˈɪznəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Adult: $15",
+   "key": "df6bf3b1",
+   "text": "Adult: $15.",
+   "file": "audio/s/R2-005/df6bf3b1.opus",
+   "ps": "ədˈʌlt :  fˌɪftˈin dˈɑləɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Name: Fred Smith Class: Eight Grade: Seven Birthday: 2012-9-10",
+   "key": "fb28aa6d",
+   "text": "Name: Fred Smith. Class: Eight. Grade: Seven. Birthday: September 10th, 2012.",
+   "file": "audio/s/R2-005/fb28aa6d.opus",
+   "ps": "nˈAm : fɹˈɛd smˈɪθ . klˈæs : ˈAt . ɡɹˈAd : sˈɛvən . bˈɜɹθdˌA : sɛptˈɛmbəɹ tˈɛnθ , twˈɛnti twˈɛlv ."
+  }
+ ]
+}

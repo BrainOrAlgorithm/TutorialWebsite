@@ -1,0 +1,18 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1783.80it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 32207.78it/s]
+R2-005: 10 clips, 2 pass at once
+  seed 1: 8 tried, 0 now pass
+  seed 2: 8 tried, 0 now pass
+  seed 3: 8 tried, 0 now pass
+  seed 4: 7 tried, 0 now pass
+  seed 5: 7 tried, 0 now pass
+  seed 6: 7 tried, 0 now pass
+  seed 7: 7 tried, 0 now pass
+  seed 8: 7 tried, 0 now pass
+  seed L0: 7 tried, 5 now pass
+  seed L1: 2 tried, 0 now pass
+  seed L2: 2 tried, 0 now pass
+  seed L3: 2 tried, 0 now pass
+LISTEN R2-005: clips 10 first 2 other seed 7 left 2
+LEFT s 4c969779 | Smart learning with AI is changing students' studies across China. | Smart learning with AI is changing student studies across China. / Smart Learning with AI is changing students' studies across China. | s m ɑːɹ t l ɜː n ɪ ŋ w ɪ ð eɪ aɪ ɪ z tʃ eɪ n dʒ ɪ ŋ s t uː d ə n t s t ʌ d i z ɐ k ɹ ɑː s tʃ aɪ n ɐ | [('stˈudᵊnts', 7, 's', 't', -4.3)] 0.0 []
+LEFT s 8fdcbf6f | He won the first prize in men's singles under 14 years old at the ASICS Tennis Junior Tour in Guangzhou in late August. | He won the first prize in men's singles under 14 years old at the Essex Tennis Junior Tour in Guangzhou in late August. / He won the first prize in men's singles under 14 years old at the Essex Tennis Junior Tour in Guangzhou in late August. | h iː w ʌ n ð ə f ɜː s t p ɹ aɪ z ɪ n m ɛ n s ɪ ŋ ɡ əl z ʌ n d ɚ f oːɹ t t iː n j ɪɹ z oʊ l d æ t iː æ s ɪ k s t ɛ n ɪ s dʒ uː n j t uː ɪ n ɡ w ɑː ŋ dʒ oʊ ɪ n l eɪ t ɑː ɡ ə s t | [('mˈɛnz', 3, 'z', '-', -6.8)] 0.056 []
