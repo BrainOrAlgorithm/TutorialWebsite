@@ -1,0 +1,141 @@
+{
+ "id": "R-086",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "wool",
+   "pos": "",
+   "key": "wool",
+   "text": "wool.",
+   "ps": "wˈʊl .",
+   "file": "audio/w/wool.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get up",
+   "pos": "v. phr.",
+   "key": "get-up",
+   "text": "get up.",
+   "ps": "ɡɛt ˈʌp .",
+   "file": "audio/w/get-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "family photo",
+   "pos": "",
+   "key": "family-photo",
+   "text": "family photo.",
+   "ps": "fˈæmᵊli fˈOTˌO .",
+   "file": "audio/w/family-photo.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take part in",
+   "pos": "v. phr.",
+   "key": "take-part-in",
+   "text": "take part in.",
+   "ps": "tˈAk pˈɑɹt ˈɪn .",
+   "file": "audio/w/take-part-in.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "• First aid (急救): 33.90%",
+   "key": "506ac669",
+   "text": "First aid: 33.90%.",
+   "file": "audio/s/R-086/506ac669.opus",
+   "ps": "fˈɜɹst ˈAd : θˈɜɹTi θɹˈi pYnt nˈIn pəɹsˈɛnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Snow forests are facing several threats.",
+   "key": "a4a903fd",
+   "text": "Snow forests are facing several threats.",
+   "file": "audio/s/R-086/a4a903fd.opus",
+   "ps": "snˈO fˈɔɹəsts ɑɹ fˈAsɪŋ sˈɛvəɹəl θɹˈɛts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It was a young turtle (海龟) which must have gotten separated from its parents.",
+   "key": "c8ee3732",
+   "text": "It was a young turtle which must have gotten separated from its parents.",
+   "file": "audio/s/R-086/c8ee3732.opus",
+   "ps": "ˌɪt wʌz ɐ jˈʌŋ tˈɜɹTᵊl wˌɪʧ mˈʌst hæv ɡˈɑtᵊn sˈɛpəɹˌATᵻd fɹʌm ɪts pˈɛɹᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Please look at the man in the first photo.",
+   "key": "2f543864",
+   "text": "Please look at the man in the first photo.",
+   "file": "audio/s/R-086/2f543864.opus",
+   "ps": "plˈiz lˈʊk æt ðə mˈæn ɪn ðə fˈɜɹst fˈOTˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The students in the UK are having a PE class in the mountains.",
+   "key": "689e2af5",
+   "text": "The students in the UK are having a PE class in the mountains.",
+   "file": "audio/s/R-086/689e2af5.opus",
+   "ps": "ðə stˈudᵊnts ɪn ðə jˌukˈA ɑɹ hˈævɪŋ ɐ pˌi ˈi klˈæs ɪn ðə mˈWntᵊnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He changes all the buttons and wears the white jacket the next day.",
+   "key": "c28312a1",
+   "text": "He changes all the buttons and wears the white jacket the next day.",
+   "file": "audio/s/R-086/c28312a1.opus",
+   "ps": "hˌi ʧˈAnʤᵻz ˈɔl ðə bˈʌtᵊnz ænd wˈɛɹz ðə wˈIt ʤˈækət ðə nˈɛkst dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Walking out of the kindergarten's door, the children can see terraced fields (梯田) in the clouds.",
+   "key": "6edea473",
+   "text": "Walking out of the kindergarten's door, the children can see terraced fields in the clouds.",
+   "file": "audio/s/R-086/6edea473.opus",
+   "ps": "wˈɔkɪŋ ˈWt ʌv ðə kˈɪndəɹɡˌɑɹtᵊnz dˈɔɹ , ðə ʧˈɪldɹᵊn kæn sˈi tˈɛɹəst fˈildz ɪn ðə klˈWdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Finally, the day came when James counted his money again—$94.",
+   "key": "ddae5e30",
+   "text": "Finally, the day came when James counted his money again, $94.",
+   "file": "audio/s/R-086/ddae5e30.opus",
+   "ps": "fˈInᵊli , ðə dˈA kˈAm wˌɛn ʤˈAmz kˈWntᵻd hɪz mˈʌni əɡˈɛn ,  nˈInti fˈɔɹ dˈɑləɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "hat",
+   "key": "f2bf17c2",
+   "text": "hat.",
+   "file": "audio/s/R-086/f2bf17c2.opus",
+   "ps": "hˈæt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "One of the first words I learned was “miàn bāo”, which means “bread”.",
+   "key": "9ec5ff99",
+   "text": "One of the first words I learned was “miàn bāo”, which means “bread”.",
+   "file": "audio/s/R-086/9ec5ff99.opus",
+   "ps": "wˈʌn ʌv ðə fˈɜɹst wˈɜɹdz ˌI lˈɜɹnd wʌz “ mjˈɛn bˈW ” , wˌɪʧ mˈinz “ bɹˈɛd ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The stories told in kuaiban pieces are close to people's daily lives.",
+   "key": "4f1cd50f",
+   "text": "The stories told in kuaiban pieces are close to people's daily lives.",
+   "file": "audio/s/R-086/4f1cd50f.opus",
+   "ps": "ðə stˈɔɹiz tˈOld ɪn kwˌIbˈɑn pˈisᵻz ɑɹ klˈOs tə pˈipᵊlz dˈAli lˈIvz ."
+  }
+ ]
+}

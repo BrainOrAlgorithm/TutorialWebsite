@@ -1,0 +1,15 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2326.29it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 30783.88it/s]
+R-086: 15 clips, 9 pass at once
+  seed 1: 6 tried, 0 now pass
+  seed 2: 6 tried, 0 now pass
+  seed 3: 6 tried, 0 now pass
+  seed 4: 6 tried, 0 now pass
+  seed 5: 6 tried, 0 now pass
+  seed 6: 6 tried, 0 now pass
+  seed 7: 6 tried, 0 now pass
+  seed 8: 6 tried, 0 now pass
+LISTEN R-086: clips 15 first 9 other seed 2 left 3
+LEFT w wool | wool. | Next word, wool. / Next word, wool. | w ɑː | [('wˈʊl', 1, 'ʊ', '-', -5.6)] 0.0 []
+LEFT s 506ac669 | First aid: 33.90%. | First aid, 33.9%. | f ɜː s t eɪ d θ ɜː ɾ i θ ɹ iː p oɪ n t n aɪ n p ɚ s ɛ n t | [] 0.0 ['length']
+LEFT s a4a903fd | Snow forests are facing several threats. | Snow forests are facing several threats. | s n oʊ f ɔːɹ ɹ ɪ s t ɑːɹ f eɪ s ɪ ŋ s ɛ v ɹ əl θ ɹ ɛ t s | [('fˈɔɹəsts', 6, 's', 't', -4.9)] 0.0 []
