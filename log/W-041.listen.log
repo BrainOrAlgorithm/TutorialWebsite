@@ -1,0 +1,9 @@
+W-041: 151 clips, 147 pass at once
+  seed 1: 4 tried, 0 now pass
+  seed 2: 4 tried, 0 now pass
+  seed 3: 4 tried, 0 now pass
+LISTEN W-041: clips 151 first 147 other seed 0 left 4
+LEFT w make-zongzi | make zongzi. | Next word, make zonza. / Next word. Make zunze. | 0.25 []
+LEFT w mapo-tofu~95b8bb0e | Mapo tofu. | Next word, Mapatofu. / Next word, Mapa Tofu. | 0.125 []
+LEFT w medal | medal. | Next word, metal. / Next word, metal. | 0.25 []
+LEFT w mere | mere. | Next word, mirror. / Next word, mirror. | 0.667 []
