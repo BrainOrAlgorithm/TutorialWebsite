@@ -1,0 +1,153 @@
+{
+ "id": "R-053",
+ "unknown": [
+  "Gylling=ʤˈɪlɪŋ",
+  "Linda=lˈɪndə"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "neither",
+   "pos": "adv.",
+   "key": "neither",
+   "text": "neither.",
+   "ps": "nˈiðəɹ .",
+   "file": "audio/w/neither.opus"
+  },
+  {
+   "kind": "w",
+   "w": "to me",
+   "pos": "phr.",
+   "key": "to-me",
+   "text": "to me.",
+   "ps": "tə mˈi .",
+   "file": "audio/w/to-me.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have gone to",
+   "pos": "phr.",
+   "key": "have-gone-to",
+   "text": "have gone to.",
+   "ps": "hæv ɡˈɔn tu .",
+   "file": "audio/w/have-gone-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "lends",
+   "pos": "v.",
+   "key": "lends",
+   "text": "lends.",
+   "ps": "lˈɛndz .",
+   "file": "audio/w/lends.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Bob: That's amazing. Shall we play together after class?",
+   "key": "fbbaf6b1",
+   "text": "Bob: That's amazing. Shall we play together after class?",
+   "file": "audio/s/R-053/fbbaf6b1.opus",
+   "ps": "bˈɑb : ðˈæts əmˈAzɪŋ . ʃˌæl wi plˈA təɡˈɛðəɹ ˈæftəɹ klˈæs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Come to make your own honey lip balm (唇膏)!",
+   "key": "1949d336",
+   "text": "Come to make your own honey lip balm!",
+   "file": "audio/s/R-053/1949d336.opus",
+   "ps": "kˈʌm tə mˌAk jʊɹ ˈOn hˈʌni lˈɪp bˈɑlm !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "【How can you accept yourself?】",
+   "key": "c336717d",
+   "text": "How can you accept yourself?",
+   "file": "audio/s/R-053/c336717d.opus",
+   "ps": "hˌW kæn ju æksˈɛpt jəɹsˈɛlf ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The first musical road appeared in Gylling, Denmark, in 1995.",
+   "key": "72fae4cc",
+   "text": "The first musical road appeared in Gylling, Denmark, in 1995.",
+   "file": "audio/s/R-053/72fae4cc.opus",
+   "ps": "ðə fˈɜɹst mjˈuzəkᵊl ɹˈOd əpˈɪɹd ɪn ʤˈɪlɪŋ , dˈɛnmˌɑɹk , ɪn nˌIntˈin nˈInti fˈIv ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If one of them can be easily harmed by a certain disease, all of them can.",
+   "key": "0dce263e",
+   "text": "If one of them can be easily harmed by a certain disease, all of them can.",
+   "file": "audio/s/R-053/0dce263e.opus",
+   "ps": "ˌɪf wˈʌn ʌv ðˌɛm kæn bi ˈizᵊli hˈɑɹmd bI ɐ sˈɜɹtᵊn dəzˈiz , ˈɔl ʌv ðˌɛm kˈæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Although many people think of them as weeds (杂草), dandelions are actually full of surprises.",
+   "key": "882d6928",
+   "text": "Although many people think of them as weeds, dandelions are actually full of surprises.",
+   "file": "audio/s/R-053/882d6928.opus",
+   "ps": "ɔlðˈO mˈɛni pˈipᵊl θˈɪŋk ʌv ðˌɛm æz wˈidz , dˈændəlˌIənz ɑɹ ˈækʧəwəli fˈʊl ʌv səɹpɹˈIzᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Some artists even make huge personal drawings of famous stars.",
+   "key": "7b9c63d4",
+   "text": "Some artists even make huge personal drawings of famous stars.",
+   "file": "audio/s/R-053/7b9c63d4.opus",
+   "ps": "sˌʌm ˈɑɹTɪsts ˈivən mˌAk hjˈuʤ pˈɜɹsᵊnəl dɹˈɔɪŋz ʌv fˈAməs stˈɑɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Not an actor? We also need:",
+   "key": "db32281c",
+   "text": "Not an actor? We also need.",
+   "file": "audio/s/R-053/db32281c.opus",
+   "ps": "nˌɑt ɐn ˈæktəɹ ? wˌi ˈɔlsO nˈid ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The 24 Solar Terms (Home > China > Culture)",
+   "key": "e0f2b0dd",
+   "text": "The 24 Solar Terms (Home, China, Culture).",
+   "file": "audio/s/R-053/e0f2b0dd.opus",
+   "ps": "ðə twˈɛnti fˈɔɹ sˈOləɹ tˈɜɹmz ( hˈOm , ʧˈInə , kˈʌlʧəɹ ) ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "L: Thank you. Here is thirty yuan.",
+   "key": "2c9246f5",
+   "text": "L: Thank you. Here is thirty yuan.",
+   "file": "audio/s/R-053/2c9246f5.opus",
+   "ps": "ˈɛl : θˈæŋk ju . hˈɪɹ ɪz θˈɜɹTi juˈɑn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The AI looked at how often speakers used gestures that matched their message.",
+   "key": "dc01e308",
+   "text": "The AI looked at how often speakers used gestures that matched their message.",
+   "file": "audio/s/R-053/dc01e308.opus",
+   "ps": "ði ˈAˌI lˈʊkt æt hˌW ˈɔfᵊn spˈikəɹz jˈuzd ʤˈɛsʧəɹz ðæt mˈæʧt ðɛɹ mˈɛsɪʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Linda: Sure. It's 58 Chang'an Road.",
+   "key": "e88495fb",
+   "text": "Linda: Sure. It's 58 Chang'an Road.",
+   "file": "audio/s/R-053/e88495fb.opus",
+   "ps": "lˈɪndə : ʃˈʊɹ . ˌɪts fˈɪfti ˈAt ʧˌɑŋˈɑn ɹˈOd ."
+  }
+ ]
+}

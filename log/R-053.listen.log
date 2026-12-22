@@ -1,0 +1,15 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2207.14it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 30379.49it/s]
+R-053: 16 clips, 8 pass at once
+  seed 1: 8 tried, 0 now pass
+  seed 2: 8 tried, 0 now pass
+  seed 3: 8 tried, 0 now pass
+  seed 4: 8 tried, 0 now pass
+  seed 5: 8 tried, 0 now pass
+  seed 6: 8 tried, 0 now pass
+  seed 7: 8 tried, 0 now pass
+  seed 8: 8 tried, 0 now pass
+LISTEN R-053: clips 16 first 8 other seed 0 left 3
+LEFT w neither | neither. | Next word, neither. / Next word Neither | n aɪ ð ɚ | [('nˈiðəɹ', 1, 'i', 'aɪ', -5.5)] 0.0 []
+LEFT s fbbaf6b1 | Bob: That's amazing. Shall we play together after class? | Bob, that's amazing. Shall we play together after class? | b ɑː b ð æ t s ɐ m eɪ z ɪ ŋ ʃ ɑː w iː p l eɪ t ə ɡ ɛ ð ɚ æ f t ɚ k l æ s | [('ʃˌæl', 1, 'æ', 'ɑː', -4.1)] 0.0 []
+LEFT s 1949d336 | Come to make your own honey lip balm! | Come to make your own honey lip balm. | k ʌ m t ə m eɪ k j ɜː ɹ oʊ n h ʌ n i l ɪ p b ɑː m z | [('bˈɑlm', 3, '+', 'z', -0.1)] 0.0 []
