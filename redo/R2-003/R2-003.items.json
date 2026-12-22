@@ -1,0 +1,96 @@
+{
+ "id": "R2-003",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "check-in",
+   "pos": "n.",
+   "key": "check-in~77dd6ba1",
+   "text": "check-in.",
+   "ps": "ʧˈɛkˌɪn .",
+   "file": "audio/w/check-in~77dd6ba1.opus"
+  },
+  {
+   "kind": "w",
+   "w": "neither",
+   "pos": "adv.",
+   "key": "neither",
+   "text": "neither.",
+   "ps": "nˈiːðəɹ .",
+   "file": "audio/w/neither.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Cindy: Well, thanks. Have a good day!",
+   "key": "035b13b0",
+   "text": "Cindy: Well, thanks. Have a good day!",
+   "file": "audio/s/R2-003/035b13b0.opus",
+   "ps": "sˈɪndi : wˈɛl , θˈæŋks . hˌæv ɐ ɡˈʊd dˈA !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Reading is the key to make their dreams come true,\" Mrs Goines says.",
+   "key": "26f38339",
+   "text": "\"Reading is the key to make their dreams come true,\" Mrs Goines says.",
+   "file": "audio/s/R2-003/26f38339.opus",
+   "ps": "“ ɹˈidɪŋ ɪz ðə kˈi tə mˌAk ðɛɹ dɹˈimz kˈʌm tɹˈu , ” mˈɪsɪz ɡˈYnz sˈɛz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Say no to drawing Drawing looks nice.",
+   "key": "4b5cb80d",
+   "text": "Say no to drawing. Drawing looks nice.",
+   "file": "audio/s/R2-003/4b5cb80d.opus",
+   "ps": "sˈA nˈO tə dɹˈɔɪŋ . dɹˈɔɪŋ lˈʊks nˈIs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Sleepy Teen (Level: Apprentice II · Questions: 6 · Replies: 12)",
+   "key": "62bb2121",
+   "text": "Sleepy Teen (Level: Apprentice two. Questions: 6. Replies: 12).",
+   "file": "audio/s/R2-003/62bb2121.opus",
+   "ps": "slˈipi tˈin ( lˈɛvᵊl : əpɹˈɛntəs tˈu . kwˈɛsʧᵊnz : sˈɪks . ɹᵻplˈIz : twˈɛlv ) ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The second era, \"adolescence (青春期)\", lasts from nine to 32.",
+   "key": "8f58c018",
+   "text": "The second era, \"adolescence\", lasts from nine to 32.",
+   "file": "audio/s/R2-003/8f58c018.opus",
+   "ps": "ðə sˈɛkənd ˈɛɹə , “ ˌædᵊlˈɛsᵊns ” , lˈæsts fɹʌm nˈIn tə θˈɜɹTi tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Eight-year-old Wang Siyuan was thrilled to visit a science museum in Hefei on the first day of his holiday.",
+   "key": "b28ec76d",
+   "text": "Eight-year-old Wang Siyuan was thrilled to visit a science museum in Hefei on the first day of his holiday.",
+   "file": "audio/s/R2-003/b28ec76d.opus",
+   "ps": "ˌAtjˈɪɹˈOld wˈɑŋ sˌəjwˈɛn wʌz θɹˈɪld tə vˈɪzət ɐ sˈIəns mjuzˈiəm ɪn həfˈA ˌɔn ðə fˈɜɹst dˈA ʌv hɪz hˈɑlədˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Then it will be easier than ever for people to recycle and protect our environment,\" the students said.",
+   "key": "dea07c15",
+   "text": "Then it will be easier than ever for people to recycle and protect our environment,\" the students said.",
+   "file": "audio/s/R2-003/dea07c15.opus",
+   "ps": "ðˈɛn ɪt wɪl bi ˈiziəɹ ðən ˈɛvəɹ fɔɹ pˈipᵊl tə ɹisˈIkᵊl ænd pɹətˈɛkt ˌWəɹ ənvˈIɹənmᵊnt , ” ðə stˈudᵊnts sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The bread in this shop is fresh and delicious.",
+   "key": "f9252397",
+   "text": "The bread in this shop is fresh and delicious.",
+   "file": "audio/s/R2-003/f9252397.opus",
+   "ps": "ðə bɹˈɛd ɪn ðɪs ʃˈɑp ɪz fɹˈɛʃ ænd dəlˈɪʃəs ."
+  }
+ ]
+}

@@ -1,0 +1,302 @@
+{
+"id": "R2-003",
+"clips": [
+{
+"kind": "w",
+"key": "check-in~77dd6ba1",
+"text": "check-in.",
+"ps": "ʧˈɛkˌɪn .",
+"ok": true,
+"heard": true,
+"by": "both",
+"near": 0.0,
+"asr": [
+"Next word. Check-in.",
+"Next word. Check-in."
+],
+"said": "tʃ ɛ k ɪ n",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 0.76,
+"peak": -3.6,
+"level": -21.9,
+"head": -140.0,
+"tail": -87.1,
+"floor": -140.0,
+"pause": 0.04,
+"click": 15.0,
+"blip": 0
+},
+{
+"kind": "w",
+"key": "neither",
+"text": "neither.",
+"ps": "nˈiːðəɹ .",
+"ok": true,
+"heard": true,
+"by": "both",
+"near": 0.0,
+"asr": [
+"Next word, neither.",
+"Next word, neither."
+],
+"said": "n iː ð ɚ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 0.74,
+"peak": -10.9,
+"level": -21.7,
+"head": -140.0,
+"tail": -79.6,
+"floor": -140.0,
+"pause": 0.01,
+"click": 12.6,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "035b13b0",
+"text": "Cindy: Well, thanks. Have a good day!",
+"ps": "sˈɪndi : wˈɛl , θˈæŋks . hˌæv ɐ ɡˈʊd dˈA !",
+"ok": false,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Cyndi, well thanks, have a good day."
+],
+"said": "s ɪ n d i w ɛ l θ æ ŋ k s h æ v ɐ ɡ ʊ d d eɪ",
+"diff": [],
+"weak": 0,
+"bad": [
+"hiss"
+],
+"dur": 2.37,
+"peak": -4.6,
+"level": -21.9,
+"head": -76.4,
+"tail": -86.1,
+"floor": -98.9,
+"pause": 0.14,
+"click": 17.0,
+"blip": 0,
+"hiss": [
+[
+"wˈɛl",
+0.78,
+-33.6,
+-38.8
+]
+]
+},
+{
+"kind": "s",
+"key": "26f38339",
+"text": "\"Reading is the key to make their dreams come true,\" Mrs Goines says.",
+"ps": "“ ɹˈidɪŋ ɪz ðə kˈi tə mˌAk ðɛɹ dɹˈimz kˈʌm tɹˈu , ” mˈɪsɪz ɡˈYnz sˈɛz .",
+"ok": false,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Reading is the key to make their dreams come true, Mrs. Goins says."
+],
+"said": "ɹ iː d ɪ ŋ ɪ z ð ə k iː t ə m eɪ k ð ɛɹ d ɹ iː m z k ʌ m t ɹ uː m ɪ s ɪ z ɡ oɪ n s ɛ z",
+"diff": [
+[
+"ɡˈYnz",
+3,
+"z",
+"-",
+-8.8
+]
+],
+"weak": 8.8,
+"bad": [],
+"dur": 4.05,
+"peak": -7.2,
+"level": -21.9,
+"head": -67.9,
+"tail": -83.5,
+"floor": -88.1,
+"pause": 0.18,
+"click": 26.4,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "4b5cb80d",
+"text": "Say no to drawing. Drawing looks nice.",
+"ps": "sˈA nˈO tə dɹˈɔɪŋ . dɹˈɔɪŋ lˈʊks nˈIs .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Say no to drawing. Drawing looks nice."
+],
+"said": "s eɪ n oʊ t ə d ɹ ɑː ɪ ŋ d ɹ ɑː ɪ ŋ l ʊ k s n aɪ s",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 2.52,
+"peak": -5.8,
+"level": -22.0,
+"head": -68.9,
+"tail": -84.9,
+"floor": -99.9,
+"pause": 0.26,
+"click": 12.9,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "62bb2121",
+"text": "Sleepy Teen (Level: Apprentice two. Questions: 6. Replies: 12).",
+"ps": "slˈipi tˈin ( lˈɛvᵊl : əpɹˈɛntəs tˈu . kwˈɛsʧᵊnz : sˈɪks . ɹᵻplˈIz : twˈɛlv ) .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Sleepy Teen Level Apprentice 2 Questions 6 Replies 12"
+],
+"said": "s l iː p i t iː n l ɛ v əl ɐ p ɹ ɛ n t ɪ s t uː k w ɛ s tʃ ə n z s ɪ k s ɹ ᵻ p l aɪ z t w ɛ l v",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 5.08,
+"peak": -3.4,
+"level": -22.0,
+"head": -66.2,
+"tail": -87.3,
+"floor": -86.6,
+"pause": 0.35,
+"click": 20.6,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "8f58c018",
+"text": "The second era, \"adolescence\", lasts from nine to 32.",
+"ps": "ðə sˈɛkənd ˈɛɹə , “ ˌædᵊlˈɛsᵊns ” , lˈæsts fɹʌm nˈIn tə θˈɜɹTi tˈu .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"The second era, adolescence, lasts from 9 to 32."
+],
+"said": "ð ə s ɛ k ə n d ɛ ɹ ɐ æ d ə l ɛ s ə n s l æ s t f ɹ ʌ m n aɪ n t ə θ ɜː ɾ i t uː",
+"diff": [],
+"weak": 3.3,
+"bad": [],
+"dur": 3.77,
+"peak": -4.1,
+"level": -22.0,
+"head": -67.3,
+"tail": -86.7,
+"floor": -88.6,
+"pause": 0.17,
+"click": 13.9,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "b28ec76d",
+"text": "Eight-year-old Wang Siyuan was thrilled to visit a science museum in Hefei on the first day of his holiday.",
+"ps": "ˌAtjˈɪɹˈOld wˈɑŋ sˌəjwˈɛn wʌz θɹˈɪld tə vˈɪzət ɐ sˈIəns mjuzˈiəm ɪn həfˈA ˌɔn ðə fˈɜɹst dˈA ʌv hɪz hˈɑlədˌA .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Eight-year-old Wang Siyuan was thrilled to visit a science museum in Hefei on the first day of his holiday."
+],
+"said": "eɪ t j ɪɹ ɹ oʊ l d w ɑː ŋ s aɪ j w ɛ n w ʌ z θ ɹ ɪ l d t ə v ɪ z ɪ t ɐ s aɪ n s m j uː z iː ə m ɪ n h ə f eɪ ɔ n ð ə f ɜː s t d eɪ ʌ v h ɪ z h ɑː l ə d eɪ",
+"diff": [],
+"weak": 6.9,
+"bad": [],
+"dur": 6.29,
+"peak": -6.6,
+"level": -22.0,
+"head": -68.7,
+"tail": -84.1,
+"floor": -79.3,
+"pause": 0.11,
+"click": 18.8,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "dea07c15",
+"text": "Then it will be easier than ever for people to recycle and protect our environment,\" the students said.",
+"ps": "ðˈɛn ɪt wɪl bi ˈiziəɹ ðən ˈɛvəɹ fɔɹ pˈipᵊl tə ɹisˈIkᵊl ænd pɹətˈɛkt ˌWəɹ ənvˈIɹənmᵊnt , ” ðə stˈudᵊnts sˈɛd .",
+"ok": false,
+"heard": false,
+"by": "",
+"near": 0.014,
+"asr": [
+"Then, it will be easier than ever for people to recycle and protect our environment,\" the student said.",
+"Then it will be easier than ever for people to recycle and protect our environment,\" the student said."
+],
+"said": "ð ɛ n ɪ t w əl b iː iː z i ɚ ð æ n ɛ v ɚ f ɚ p iː p əl t ə ɹ i s aɪ k əl æ n d p ɹ ə t ɛ k t ɑːɹ ɹ ɛ n v aɪ ə m ə n t ð ə s t uː d ə n t s ɛ d",
+"diff": [
+[
+"stˈudᵊnts",
+7,
+"s",
+"t",
+-4.1
+]
+],
+"weak": 4.1,
+"bad": [],
+"dur": 5.81,
+"peak": -3.9,
+"level": -22.0,
+"head": -65.1,
+"tail": -86.8,
+"floor": -83.8,
+"pause": 0.41,
+"click": 28.8,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "f9252397",
+"text": "The bread in this shop is fresh and delicious.",
+"ps": "ðə bɹˈɛd ɪn ðɪs ʃˈɑp ɪz fɹˈɛʃ ænd dəlˈɪʃəs .",
+"ok": true,
+"heard": false,
+"by": "phones",
+"near": 0.067,
+"asr": [
+"The bread in the shop is fresh and delicious.",
+"The bread in the shop is fresh and delicious."
+],
+"said": "ð ə b ɹ ɛ d ɪ n ð ə ʃ ɑː p ɪ z f ɹ ɛ ʃ æ n d d ᵻ l ɪ ʃ ə s",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 2.47,
+"peak": -6.4,
+"level": -21.8,
+"head": -61.3,
+"tail": -84.4,
+"floor": -100.2,
+"pause": 0.04,
+"click": 25.7,
+"blip": 0
+}
+],
+"alt": {
+"s:b28ec76d": "L0",
+"s:dea07c15": 1,
+"s:26f38339": "L2",
+"s:8f58c018": "L0",
+"s:f9252397": "L0"
+}
+}
