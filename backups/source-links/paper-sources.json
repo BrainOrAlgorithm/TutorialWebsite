@@ -6669,5 +6669,99 @@
                            "zip3/4、2026.1济南九上期末/9、2026.1济南市历城区九上历史期末真题.pdf",
                            "zip3/4、2026.1济南九上期末/9、2026.1济南市历城区九上历史期末真题（答案）.pdf"
                        ]
+    },
+    {
+        "index":  489,
+        "id":  "jn-9-math-a-jiyang-fin-2026",
+        "title":  "2026年1月济南市济阳区九年级上学期期末数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "济阳区",
+        "file":  "papers/jn-9-math-a-jiyang-fin-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/4、2026.1济南九上期末/9、2026.1济南市济阳区九上数学期末真题【有答案】.pdf"
+                       ]
+    },
+    {
+        "index":  490,
+        "id":  "jn-9-math-a-jiaxuan-fin-2026",
+        "title":  "2026年1月济南稼轩学校九年级上学期期末数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-math-a-jiaxuan-fin-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/4、2026.1济南九上期末/9、2026.1济南市历城区九上数学期末真题【稼轩】.pdf"
+                       ]
+    },
+    {
+        "index":  491,
+        "id":  "jn-9-math-a-jiaxuan-mid-2026",
+        "title":  "2026年10月济南稼轩学校九年级上学期期中数学真题卷（2026-2027学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-math-a-jiaxuan-mid-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【历城区】九上数学期中考试卷（稼轩）.pdf",
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【历城区】九上数学期中考试卷答案（稼轩）.pdf"
+                       ]
+    },
+    {
+        "index":  492,
+        "id":  "jn-9-math-a-shiyan-mid-2026",
+        "title":  "2026年10月济南实验初级中学九年级上学期期中数学真题卷（2026-2027学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-math-a-shiyan-mid-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【市中区】九上数学期中考试卷（实验初级中学）.pdf",
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【市中区】九上数学期中考试卷答案（实验初级中学）.pdf"
+                       ]
+    },
+    {
+        "index":  493,
+        "id":  "jn-9-eng-a-shandafuzhong-mid-2026",
+        "title":  "2026年10月山东大学附属中学九年级上学期期中英语真题卷（2026-2027学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-eng-a-shandafuzhong-mid-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【历下区】九上英语期中考试卷（山大附中）.pdf",
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【历下区】九上英语期中考试卷答案（山大附中）.pdf"
+                       ]
+    },
+    {
+        "index":  494,
+        "id":  "jn-9-math-a-dfsy-oct-2026",
+        "title":  "2026年10月济南东方双语实验学校九年级上学期月考数学真题卷（2026-2027学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-math-a-dfsy-oct-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【历下区】九上数学期中模拟考（东方双语）.pdf"
+                       ]
+    },
+    {
+        "index":  495,
+        "id":  "jn-9-math-a-waiguoyu-oct-2026",
+        "title":  "2026年10月济南外国语学校九年级上学期期中模拟数学真题卷（2026-2027学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-math-a-waiguoyu-oct-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【历下区】九上数学期中模拟考（外国语）.pdf"
+                       ]
     }
 ]

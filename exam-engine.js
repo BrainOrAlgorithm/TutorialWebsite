@@ -135,6 +135,19 @@
   }
 
   function renderRichText(str) {
+    if (subjectNow() === "数学" && str != null && String(str).indexOf("$") !== -1) {
+      const stash = [];
+      const masked = String(str).replace(/\$\$[\s\S]+?\$\$|\$[^$\n]+?\$/g, (m) => {
+        const isDisp = m.startsWith("$$") && m.endsWith("$$") && m.length > 4;
+        const tex = (isDisp ? m.slice(2, -2) : m.slice(1, -1)).replace(/[\uE010-\uE01F]/g, "");
+        const idx = stash.length;
+        stash.push(`<span class="mx${isDisp ? " mx-display" : ""}" data-tex="${escapeHTML(tex)}">${escapeHTML(tex)}</span>`);
+        return `\uE020${idx}\uE021`;
+      });
+      if (stash.length) {
+        return mathy(richText(masked)).replace(/\uE020(\d+)\uE021/g, (_, i) => stash[+i]);
+      }
+    }
     return mathy(richText(str));
   }
   function richText(str) {
