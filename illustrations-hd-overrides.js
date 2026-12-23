@@ -8284,4 +8284,217 @@
   // #418 jn-9-cn-b-jiyang-ym1-2026 (2 PNGs)
   setImg('cn9b_jy_ym1_26_q5_comic', 'assets/exams/cn9b-jy-ym1-2026/q5_comic.png', '第5题原卷配图：漫画《清明“新”俗》——墓地里爷爷面带悲伤正在焚烧纸钱祭祖，孙子表情严肃手捧鲜花对爷爷说“爷爷，用鲜花更好！”', 360);
   setImg('cn9b_jy_ym1_26_m2_qianxuesen', 'assets/exams/cn9b-jy-ym1-2026/m2_qianxuesen.png', '四（一）材料二原卷配图：《钱学森弹道示意图》——展示地球弧面、大气层虚线边界、点火、关机点、“助推—滑翔”实线弹道与攻击点', 520);
+
+  // #420 jn-9-zhongkao-eng-2024 (5 PNGs)
+  setImg('eng9_zk_24_q56', 'assets/exams/eng9-zk-2024/q56.png', '第56题情境运用配图：透过窗格望向窗外高楼大厦', 240);
+  setImg('eng9_zk_24_q57', 'assets/exams/eng9-zk-2024/q57.png', '第57题情境运用配图：女孩在美术教室画架前作画', 240);
+  setImg('eng9_zk_24_q58', 'assets/exams/eng9-zk-2024/q58.png', '第58题情境运用配图：英文杂志封面（We Love English）及标注“英语杂志”', 290);
+  setImg('eng9_zk_24_q59', 'assets/exams/eng9-zk-2024/q59.png', '第59题情境运用配图：学校餐厅用餐场景及标注“餐厅”', 290);
+  setImg('eng9_zk_24_q60', 'assets/exams/eng9-zk-2024/q60.png', '第60题情境运用配图：养老院楼宇及标注“养老院”', 290);
+
+  // #421 jn-9-eng-a-changqing-fin-2026 (11 PNGs)
+  setImg('eng9a_cq_fin_26_read_a', 'assets/exams/eng9a-cq-fin-2026/read_a_burns.png', '阅读理解A篇原卷配图：左侧为烧伤程度分级示意图（I度、II度、III度），右侧为急救涂抹示意（药膏/芦荟汁打钩，鸡蛋/冰块/油打叉禁止）', 520);
+  setImg('eng9a_cq_fin_26_q2_a',   'assets/exams/eng9a-cq-fin-2026/q2_a.png',         '第2题选项A原卷配图：摘下手腕上的手表/配饰', 120);
+  setImg('eng9a_cq_fin_26_q2_b',   'assets/exams/eng9a-cq-fin-2026/q2_b.png',         '第2题选项B原卷配图：用干净布条包扎覆盖烧伤手腕', 120);
+  setImg('eng9a_cq_fin_26_q2_c',   'assets/exams/eng9a-cq-fin-2026/q2_c.png',         '第2题选项C原卷配图：在伤处涂抹烧伤药膏', 120);
+  setImg('eng9a_cq_fin_26_q2_d',   'assets/exams/eng9a-cq-fin-2026/q2_d.png',         '第2题选项D原卷配图：将烧伤的手放在流动凉水下冲洗降温', 120);
+  setImg('eng9a_cq_fin_26_q17',    'assets/exams/eng9a-cq-fin-2026/q17_mindmap.png',  '阅读理解D篇第17题原卷思维导图：Sarah的环保项目经历曲线图（making crafts / interested → no customers came / ▲ → making money & planting trees / satisfied → ▲ / confident）', 480);
+  setImg('eng9a_cq_fin_26_q56',    'assets/exams/eng9a-cq-fin-2026/q56.png',          '第56题情境运用原卷配图：印有“中秋”二字的花纹月饼（Mid-Autumn Festival）', 145);
+  setImg('eng9a_cq_fin_26_q57',    'assets/exams/eng9a-cq-fin-2026/q57.png',          '第57题情境运用原卷配图：台式电脑（computer，显示器、主机、键盘与鼠标）', 145);
+  setImg('eng9a_cq_fin_26_q58',    'assets/exams/eng9a-cq-fin-2026/q58.png',          '第58题情境运用原卷配图：两位身着正装的人初次见面握手（shake hands）', 145);
+  setImg('eng9a_cq_fin_26_q59',    'assets/exams/eng9a-cq-fin-2026/q59.png',          '第59题情境运用原卷配图：封面印有“字典”二字的词典（dictionary）', 145);
+  setImg('eng9a_cq_fin_26_q60',    'assets/exams/eng9a-cq-fin-2026/q60.png',          '第60题情境运用原卷配图：卡通造型的玩具小汽车（toy car）', 145);
+
+  // #422 jn-9-eng-a-laiwu-fin-2026 (7 PNGs)
+  setImg('eng9a_lw_fin_26_read_a', 'assets/exams/eng9a-lw-fin-2026/read_a_poster.png', '阅读理解A篇原卷配图：2025年中国四大体育赛事信息海报（成都世运会、上海青少年体育周、宁夏沙漠探险挑战赛、西安全国传统体育运动会）', 540);
+  setImg('eng9a_lw_fin_26_q76', 'assets/exams/eng9a-lw-fin-2026/q76.png', '第76题情景运用原图：男孩走向房屋探望门口的爷爷奶奶（图下标注“（爷爷奶奶）”）', 220);
+  setImg('eng9a_lw_fin_26_q77', 'assets/exams/eng9a-lw-fin-2026/q77.png', '第77题情景运用原图：一台照相机', 220);
+  setImg('eng9a_lw_fin_26_q78', 'assets/exams/eng9a-lw-fin-2026/q78.png', '第78题情景运用原图：女孩手捧爆米花在电影院观看电影', 220);
+  setImg('eng9a_lw_fin_26_q79', 'assets/exams/eng9a-lw-fin-2026/q79.png', '第79题情景运用原图：女医生佩戴听诊器为病人诊治（图下标注“Lucy”）', 220);
+  setImg('eng9a_lw_fin_26_q80', 'assets/exams/eng9a-lw-fin-2026/q80.png', '第80题情景运用原图：带有十字标志的医院大楼', 220);
+  setImg('eng9a_lw_fin_26_writing_chart', 'assets/exams/eng9a-lw-fin-2026/writing_chart.png', '作文原卷配图：《“课余时间如何放松自己”问卷调查结果》柱状图（运动40%、听音乐20%、玩游戏15%、与朋友聊天10%、与老师或家长交流10%、其他方式5%）', 520);
+
+  // #423 jn-9-eng-a-gangcheng-fin-2026 (6 PNGs)
+  setImg('eng9a_gc_fin_26_read_a', 'assets/exams/eng9a-gc-fin-2026/read_a.png', '阅读理解A篇：Technologies Making School Life "SMART" 四格智慧校园图文卡片', 620);
+  setImg('eng9a_gc_fin_26_q76',    'assets/exams/eng9a-gc-fin-2026/q76.png',    '第76题图', 230);
+  setImg('eng9a_gc_fin_26_q77',    'assets/exams/eng9a-gc-fin-2026/q77.png',    '第77题图', 230);
+  setImg('eng9a_gc_fin_26_q78',    'assets/exams/eng9a-gc-fin-2026/q78.png',    '第78题图', 230);
+  setImg('eng9a_gc_fin_26_q79',    'assets/exams/eng9a-gc-fin-2026/q79.png',    '第79题图', 230);
+  setImg('eng9a_gc_fin_26_q80',    'assets/exams/eng9a-gc-fin-2026/q80.png',    '第80题图', 230);
+
+  // #424 jn-9-eng-a-jiyang-fin-2026 (7 PNGs)
+  setImg('eng9a_jy_fin_26_read_b', 'assets/exams/eng9a-jy-fin-2026/read_b.png', '阅读理解B篇配图：古代水墨画风，孔子立于林间向席地与侍立的弟子讲学', 240);
+  setImg('eng9a_jy_fin_26_read_d', 'assets/exams/eng9a-jy-fin-2026/read_d.png', '阅读理解D篇配图：炭火烤网上摆放茶壶与小橘子、茶点的围炉煮茶示意图', 200);
+  setImg('eng9a_jy_fin_26_q56',    'assets/exams/eng9a-jy-fin-2026/q56.png',    '第56题图：左上角标注Tom的男孩正骑着自行车前行', 160);
+  setImg('eng9a_jy_fin_26_q57',    'assets/exams/eng9a-jy-fin-2026/q57.png',    '第57题图：两只手紧握在一起的握手礼仪简笔画', 160);
+  setImg('eng9a_jy_fin_26_q58',    'assets/exams/eng9a-jy-fin-2026/q58.png',    '第58题图：一只经典条纹排球简笔画', 160);
+  setImg('eng9a_jy_fin_26_q59',    'assets/exams/eng9a-jy-fin-2026/q59.png',    '第59题图：一名扎马尾穿舞裙的女孩正在单足舒展跳舞', 165);
+  setImg('eng9a_jy_fin_26_q60',    'assets/exams/eng9a-jy-fin-2026/q60.png',    '第60题图：带时钟塔、旗杆、绿树且左上角标有“高中”字样的校园教学楼', 175);
+
+  // #425 jn-9-eng-a-yuying-fin-2026 (5 PNGs)
+  setImg('eng9a_yy_fin_26_q56', 'assets/exams/eng9a-yy-fin-2026/q56.png', '第56题情境运用原卷配图：站在飞机前的飞行员（pilot）', 180);
+  setImg('eng9a_yy_fin_26_q57', 'assets/exams/eng9a-yy-fin-2026/q57.png', '第57题情境运用原卷配图：站在写满英文字母表A-Z黑板旁的卡通人物（English）', 180);
+  setImg('eng9a_yy_fin_26_q58', 'assets/exams/eng9a-yy-fin-2026/q58.png', '第58题情境运用原卷配图：“节约用水”主题宣传图（手接水滴，save water）', 180);
+  setImg('eng9a_yy_fin_26_q59', 'assets/exams/eng9a-yy-fin-2026/q59.png', '第59题情境运用原卷配图：两侧配有棉花的棉质外套（coat made of cotton）', 180);
+  setImg('eng9a_yy_fin_26_q60', 'assets/exams/eng9a-yy-fin-2026/q60.png', '第60题情境运用原卷配图：并排三座建筑——左侧超市、中间书店、右侧图书馆', 180);
+
+  // #426 jn-8-eng-a-changqing-fin-2026 (18 PNGs)
+  setImg('eng8a_cq_fin_26_read_a',  'assets/exams/eng8a-cq-fin-2026/read_a.png',  '阅读理解A篇表格：John Green、Wu Lei 与 Tilly Smith 关于朋友异同的观点与头像', 560);
+  setImg('eng8a_cq_fin_26_q29_a',   'assets/exams/eng8a-cq-fin-2026/q29_a.png',   '第29题选项A卡通头像：皱眉生气的脸', 160);
+  setImg('eng8a_cq_fin_26_q29_b',   'assets/exams/eng8a-cq-fin-2026/q29_b.png',   '第29题选项B卡通头像：圆润灿烂微笑的脸', 160);
+  setImg('eng8a_cq_fin_26_q29_c',   'assets/exams/eng8a-cq-fin-2026/q29_c.png',   '第29题选项C卡通头像：方形脸微笑表情', 160);
+  setImg('eng8a_cq_fin_26_q29_d',   'assets/exams/eng8a-cq-fin-2026/q29_d.png',   '第29题选项D卡通头像：戴眼镜略显忧郁的圆脸', 160);
+  setImg('eng8a_cq_fin_26_read_d',  'assets/exams/eng8a-cq-fin-2026/read_d.png',  '阅读理解D篇配图：英国红松鼠', 190);
+  setImg('eng8a_cq_fin_26_q37_a',   'assets/exams/eng8a-cq-fin-2026/q37_a.png',   '第37题选项A英国地图：标注点A位于北爱尔兰', 180);
+  setImg('eng8a_cq_fin_26_q37_b',   'assets/exams/eng8a-cq-fin-2026/q37_b.png',   '第37题选项B英国地图：标注点B位于威尔士南部', 180);
+  setImg('eng8a_cq_fin_26_q37_c',   'assets/exams/eng8a-cq-fin-2026/q37_c.png',   '第37题选项C英国地图：标注点C位于苏格兰与英格兰北部', 180);
+  setImg('eng8a_cq_fin_26_q37_d',   'assets/exams/eng8a-cq-fin-2026/q37_d.png',   '第37题选项D英国地图：标注点D位于英格兰东南部', 180);
+  setImg('eng8a_cq_fin_26_gap75',   'assets/exams/eng8a-cq-fin-2026/gap75.png',   '阅读七选五配图：围坐一圈交流沟通的同学们', 240);
+  setImg('eng8a_cq_fin_26_fill',    'assets/exams/eng8a-cq-fin-2026/fill.png',    '阅读填空配图：勤劳搬运食物的蚂蚁与拉小提琴的蟋蟀', 260);
+  setImg('eng8a_cq_fin_26_q76',     'assets/exams/eng8a-cq-fin-2026/q76.png',     '第76题图：手拿扫帚扫地', 180);
+  setImg('eng8a_cq_fin_26_q77',     'assets/exams/eng8a-cq-fin-2026/q77.png',     '第77题图：奔跑的老虎与猎豹', 260);
+  setImg('eng8a_cq_fin_26_q78',     'assets/exams/eng8a-cq-fin-2026/q78.png',     '第78题图：驾驶10号红色飞机的小飞行员', 240);
+  setImg('eng8a_cq_fin_26_q79',     'assets/exams/eng8a-cq-fin-2026/q79.png',     '第79题图：一碗热气腾腾的米线', 260);
+  setImg('eng8a_cq_fin_26_q80',     'assets/exams/eng8a-cq-fin-2026/q80.png',     '第80题图：济南地铁4号线标识', 240);
+  setImg('eng8a_cq_fin_26_writing', 'assets/exams/eng8a-cq-fin-2026/writing.png', '作文第81题提示表格：班级同学新年决心汇总表', 520);
+
+  // #427 jn-9-eng-a-jinan-ref-fin-2026 (6 PNGs)
+  setImg('eng9a_jn_ref_fin_26_q56', 'assets/exams/eng9a-jn-ref-fin-2026/q56.png', '第56题情境运用原卷图：红色封面《牛津高阶英汉双解词典》（Oxford Advanced Learner\'s English-Chinese Dictionary 第10版）', 140);
+  setImg('eng9a_jn_ref_fin_26_q57', 'assets/exams/eng9a-jn-ref-fin-2026/q57.png', '第57题情境运用原卷图：一男一女身穿正装面带微笑友好握手', 170);
+  setImg('eng9a_jn_ref_fin_26_q58', 'assets/exams/eng9a-jn-ref-fin-2026/q58.png', '第58题情境运用原卷图：一辆红色卡通自行车', 210);
+  setImg('eng9a_jn_ref_fin_26_q59', 'assets/exams/eng9a-jn-ref-fin-2026/q59.png', '第59题情境运用原卷图：小女孩在厨房水池边洗碗，右侧标注人名 Sarah', 210);
+  setImg('eng9a_jn_ref_fin_26_q60', 'assets/exams/eng9a-jn-ref-fin-2026/q60.png', '第60题情境运用原卷图：纪录片片名《大国崛起》（CHINA RISE）', 240);
+  setImg('eng9a_jn_ref_fin_26_q61', 'assets/exams/eng9a-jn-ref-fin-2026/q61.png', '第61题书面表达原卷图：“多彩活动”思维导图（暖冬社区志愿行动、新春包饺写联送福会、科学实验营、中华故事英语秀、伙伴英文观影沙龙、……）', 420);
+
+  // #428 jn-7-eng-a-changqing-mid-2025 (10 PNGs)
+  setImg('eng7a_cq_mid_25_read_a', 'assets/exams/eng7a-cq-mid-2025/read_a.png', '阅读理解A篇表格：Tang Jun、Liu Chang、Zhao Dong 与 Li Jing 四位同学头像与自我介绍', 560);
+  setImg('eng7a_cq_mid_25_q14_a',  'assets/exams/eng7a-cq-mid-2025/q14_a.png',  '第14题选项A结构图：第1-2段总起，第3-5段分述，第6段总结', 140);
+  setImg('eng7a_cq_mid_25_q14_b',  'assets/exams/eng7a-cq-mid-2025/q14_b.png',  '第14题选项B结构图：第1段总起，第2-5段分述，第6段总结', 140);
+  setImg('eng7a_cq_mid_25_q14_c',  'assets/exams/eng7a-cq-mid-2025/q14_c.png',  '第14题选项C结构图：第1段总起，第2-4段分述，第5-6段总结', 140);
+  setImg('eng7a_cq_mid_25_q14_d',  'assets/exams/eng7a-cq-mid-2025/q14_d.png',  '第14题选项D结构图：第1-3段总起，第4-5段分述，第6段总结', 140);
+  setImg('eng7a_cq_mid_25_q56',    'assets/exams/eng7a-cq-mid-2025/q56.png',    '第56题图：床上平放着一条裤子', 220);
+  setImg('eng7a_cq_mid_25_q57',    'assets/exams/eng7a-cq-mid-2025/q57.png',    '第57题图：教室门牌“七年级四班”', 210);
+  setImg('eng7a_cq_mid_25_q58',    'assets/exams/eng7a-cq-mid-2025/q58.png',    '第58题图：扎马尾的女孩正在打乒乓球', 220);
+  setImg('eng7a_cq_mid_25_q59',    'assets/exams/eng7a-cq-mid-2025/q59.png',    '第59题图：一把木吉他', 200);
+  setImg('eng7a_cq_mid_25_q60',    'assets/exams/eng7a-cq-mid-2025/q60.png',    '第60题图：校园建筑“艺术楼”', 220);
+
+  // #429 jn-7-eng-a-changqing-fin-2026 (11 PNGs)
+  setImg('eng7a_cq_fin_26_read_b', 'assets/exams/eng7a-cq-fin-2026/read_b.png', '阅读理解B篇双图：Diagram 1 最喜爱的科目柱状图与 Diagram 2 不喜欢数学的原因饼状图', 540);
+  setImg('eng7a_cq_fin_26_read_d', 'assets/exams/eng7a-cq-fin-2026/read_d.png', '阅读理解D篇配图：戴着头戴式耳机的纸质书（有声读物）', 220);
+  setImg('eng7a_cq_fin_26_q20_a',  'assets/exams/eng7a-cq-fin-2026/q20_a.png',  '第20题选项A篇章结构图：①总领②③④⑤', 150);
+  setImg('eng7a_cq_fin_26_q20_b',  'assets/exams/eng7a-cq-fin-2026/q20_b.png',  '第20题选项B篇章结构图：①②③④汇聚到⑤', 150);
+  setImg('eng7a_cq_fin_26_q20_c',  'assets/exams/eng7a-cq-fin-2026/q20_c.png',  '第20题选项C篇章结构图：①总领②③④再汇聚到⑤（总—分—总）', 150);
+  setImg('eng7a_cq_fin_26_q20_d',  'assets/exams/eng7a-cq-fin-2026/q20_d.png',  '第20题选项D篇章结构图：①→②与③→④汇聚到⑤', 150);
+  setImg('eng7a_cq_fin_26_q56',    'assets/exams/eng7a-cq-fin-2026/q56.png',    '第56题图：黄绿色《生物》课本', 180);
+  setImg('eng7a_cq_fin_26_q57',    'assets/exams/eng7a-cq-fin-2026/q57.png',    '第57题图：中国象棋棋盘与“楚河”“車”棋子', 210);
+  setImg('eng7a_cq_fin_26_q58',    'assets/exams/eng7a-cq-fin-2026/q58.png',    '第58题图：指向10点10分的彩色闹钟', 190);
+  setImg('eng7a_cq_fin_26_q59',    'assets/exams/eng7a-cq-fin-2026/q59.png',    '第59题图：显示“Jan 2”（1月2日）的红顶日历', 180);
+  setImg('eng7a_cq_fin_26_q60',    'assets/exams/eng7a-cq-fin-2026/q60.png',    '第60题图：吐着舌头的绿色卡通蛇', 170);
+
+  // #430 jn-8-phy-a-changqing-mid-2026 (21 PNGs)
+  setImg('phy8a_cq_mid_26_q2',      'assets/exams/phy8a-cq-mid-2026/q2.png',      '第2题图：成人两臂左右平伸的长度“一寻”示意图', 280);
+  setImg('phy8a_cq_mid_26_q8',      'assets/exams/phy8a-cq-mid-2026/q8.png',      '第8题图：甲实验为单音叉接触悬挂泡沫塑料球，乙实验为敲击右侧音叉引起左侧相同音叉弹起泡沫塑料球', 460);
+  setImg('phy8a_cq_mid_26_q9',      'assets/exams/phy8a-cq-mid-2026/q9.png',      '第9题图：超声波身高测量仪结构示意图（感应器距测高台高度2.5m）', 220);
+  setImg('phy8a_cq_mid_26_q10_a',   'assets/exams/phy8a-cq-mid-2026/q10_a.png',   '第10题选项A光路图：上方为玻璃、下方为空气，光从空气斜射入玻璃，折射光线远离法线偏折', 175);
+  setImg('phy8a_cq_mid_26_q10_b',   'assets/exams/phy8a-cq-mid-2026/q10_b.png',   '第10题选项B光路图：上方为玻璃、下方为空气，折射光线与入射光线位于法线同侧', 175);
+  setImg('phy8a_cq_mid_26_q10_c',   'assets/exams/phy8a-cq-mid-2026/q10_c.png',   '第10题选项C光路图：上方为玻璃、下方为空气，反射角小于入射角且折射角大于入射角', 175);
+  setImg('phy8a_cq_mid_26_q10_d',   'assets/exams/phy8a-cq-mid-2026/q10_d.png',   '第10题选项D光路图：上方为玻璃、下方为空气，反射角等于入射角，折射光线与入射光线分居法线两侧且偏向法线', 175);
+  setImg('phy8a_cq_mid_26_q13',     'assets/exams/phy8a-cq-mid-2026/q13.png',     '第13题图：甲（漫反射）、乙（平面镜成像）、丙（池水变浅折射）、丁（三棱镜光的色散红到紫）四联图', 640);
+  setImg('phy8a_cq_mid_26_q14',     'assets/exams/phy8a-cq-mid-2026/q14.png',     '第14题图：甲为汽车抬头显示器（HUD）实景，乙为前挡风玻璃反射水平显示器成竖直虚像原理图', 520);
+  setImg('phy8a_cq_mid_26_q15',     'assets/exams/phy8a-cq-mid-2026/q15.png',     '第15题图：甲、乙两物体同时同地向北直线运动的 s-t 图像（标注10m、5s、10s交点）', 250);
+  setImg('phy8a_cq_mid_26_q16',     'assets/exams/phy8a-cq-mid-2026/q16.png',     '第16题图：双三角板配合分度值1mm刻度尺（7cm～11cm）测量纽扣直径示意图', 280);
+  setImg('phy8a_cq_mid_26_q18',     'assets/exams/phy8a-cq-mid-2026/q18.png',     '第18题图：宽度相同而长度从A到B递增的7条悬挂瓷砖条乐器示意图', 310);
+  setImg('phy8a_cq_mid_26_q20',     'assets/exams/phy8a-cq-mid-2026/q20.png',     '第20题作图原图：一束光从空气斜射向水面界面', 340);
+  setImg('phy8a_cq_mid_26_q20_ans', 'assets/exams/phy8a-cq-mid-2026/q20_ans.png', '第20题参考作图：过入射点作红色虚线法线并标直角符号，水中画向法线偏折的红色实线折射光线（箭头标在中部）并标折射角', 320);
+  setImg('phy8a_cq_mid_26_q21',     'assets/exams/phy8a-cq-mid-2026/q21.png',     '第21题作图原图：倾斜直杆AB位于竖直平面镜M左侧', 210);
+  setImg('phy8a_cq_mid_26_q21_ans', 'assets/exams/phy8a-cq-mid-2026/q21_ans.png', '第21题参考作图：过A、B作平面镜M的红色虚线垂线并标直角符号，等距定A′、B′并用虚线连接成虚像A′B′', 240);
+  setImg('phy8a_cq_mid_26_q23',     'assets/exams/phy8a-cq-mid-2026/q23.png',     '第23题图：高速公路“前方区间测速 长度66km”及限速100标志牌', 220);
+  setImg('phy8a_cq_mid_26_q24',     'assets/exams/phy8a-cq-mid-2026/q24.png',     '第24题图：电动车紧急停车“发现情况—开始刹车时—车辆停止时”反应过程与制动过程示意图', 560);
+  setImg('phy8a_cq_mid_26_q25',     'assets/exams/phy8a-cq-mid-2026/q25.png',     '第25题图：“测量小车的平均速度”带0～10cm刻度尺斜面装置（A处15:35:20、B处15:35:22、C处15:35:23）', 440);
+  setImg('phy8a_cq_mid_26_q26',     'assets/exams/phy8a-cq-mid-2026/q26.png',     '第26题图：甲为透明玻璃板与蜡烛A、B探究平面镜成像装置，乙为镜面与A₁B₁(10cm)、A₂B₂(7cm)、A₃B₃(9cm)实验记录', 520);
+  setImg('phy8a_cq_mid_26_q27',     'assets/exams/phy8a-cq-mid-2026/q27.png',     '第27题图：甲为可绕ON转动硬纸板EF与平面镜M探究光的反射定律装置，乙为纸板F绕ON向后翻转状态', 460);
+
+  // #431 jn-8-phy-a-changqing-fin-2023 (16 PNGs)
+  setImg('phy8a_cq_fin_23_q2',      'assets/exams/phy8a-cq-fin-2023/q2.png',      '第2题图：“神舟十五号”与“天和”核心舱在地球轨道交会对接模拟图', 320);
+  setImg('phy8a_cq_fin_23_q6',      'assets/exams/phy8a-cq-fin-2023/q6.png',      '第6题图：我国古代利用太阳光影子计时的工具日晷实物图', 240);
+  setImg('phy8a_cq_fin_23_q7',      'assets/exams/phy8a-cq-fin-2023/q7.png',      '第7题四联图：甲图拉弓射箭、乙图撑杆跳高、丙图斧头劈柴、丁图苹果下落', 540);
+  setImg('phy8a_cq_fin_23_q12',     'assets/exams/phy8a-cq-fin-2023/q12.png',     '第12题四联图：甲图陶笛、乙图拨动伸出桌面直尺、丙图发声扬声器旁晃动烛焰、丁图摩托车消声器', 540);
+  setImg('phy8a_cq_fin_23_q13',     'assets/exams/phy8a-cq-fin-2023/q13.png',     '第13题图：春晚舞蹈《朱鹮》演员整齐队列与光滑舞台地屏倒影', 340);
+  setImg('phy8a_cq_fin_23_q15',     'assets/exams/phy8a-cq-fin-2023/q15.png',     '第15题四联图：甲图短道速滑弯道、乙图滑雪腾空转体、丙图冰壶、丁图花样滑冰屈膝动作', 540);
+  setImg('phy8a_cq_fin_23_q16',     'assets/exams/phy8a-cq-fin-2023/q16.png',     '第16题图：水平放置的0~5N弹簧测力计拉动水平面上的木块', 360);
+  setImg('phy8a_cq_fin_23_q17',     'assets/exams/phy8a-cq-fin-2023/q17.png',     '第17题图：新中国成立70周年阅兵徒步方队整齐通过天安门广场', 280);
+  setImg('phy8a_cq_fin_23_q20',     'assets/exams/phy8a-cq-fin-2023/q20.png',     '第20题图：一束光从水中斜射入空气中的折射光线示意图', 250);
+  setImg('phy8a_cq_fin_23_q20_ans', 'assets/exams/phy8a-cq-fin-2023/q20_ans.png', '第20题参考作图：虚线法线标直角符号、水中左侧靠近法线的实线入射光线及入射角i', 250);
+  setImg('phy8a_cq_fin_23_q21',     'assets/exams/phy8a-cq-fin-2023/q21.png',     '第21题图：放置在水平桌面上的静止小球示意图', 250);
+  setImg('phy8a_cq_fin_23_q21_ans', 'assets/exams/phy8a-cq-fin-2023/q21_ans.png', '第21题参考作图：从小球球心竖直向下画带箭头实线段并标注G=10N', 250);
+  setImg('phy8a_cq_fin_23_q22',     'assets/exams/phy8a-cq-fin-2023/q22.png',     '第22题图：出租车车费发票（上车10:00、下车10:30、里程35.0km）', 240);
+  setImg('phy8a_cq_fin_23_q25',     'assets/exams/phy8a-cq-fin-2023/q25.png',     '第25题三联图：图甲天平指针右偏、图乙20g与5g砝码及游码标尺、图丙量筒液面刻度', 520);
+  setImg('phy8a_cq_fin_23_q26',     'assets/exams/phy8a-cq-fin-2023/q26.png',     '第26题双图：图甲平行光测凸透镜焦距刻度尺、图乙光具座蜡烛凸透镜与光屏装置', 560);
+  setImg('phy8a_cq_fin_23_q27',     'assets/exams/phy8a-cq-fin-2023/q27.png',     '第27题三联图：第1次木板拉木块、第2次木板加砝码、第3次毛巾拉木块实验操作', 560);
+
+  // #432 jn-9-phy-a-jiaxuan-fin-sim2-2026 (26 PNGs)
+  setImg('phy9a_jx_fin2_26_q1',      'assets/exams/phy9a-jx-fin-sim2-2026/q1.png',      '第1题图：四位物理学家肖像（A.焦耳、B.奥斯特、C.安培、D.法拉第）', 540);
+  setImg('phy9a_jx_fin2_26_q2',      'assets/exams/phy9a-jx-fin-sim2-2026/q2.png',      '第2题图：秋季叶片表面凝结的白霜', 220);
+  setImg('phy9a_jx_fin2_26_q3',      'assets/exams/phy9a-jx-fin-sim2-2026/q3.png',      '第3题图：普通水银体温计', 220);
+  setImg('phy9a_jx_fin2_26_q4',      'assets/exams/phy9a-jx-fin-sim2-2026/q4.png',      '第4题图：四种常见用电器（A.电熨斗、B.洗衣机、C.电水壶、D.电烙铁）', 540);
+  setImg('phy9a_jx_fin2_26_q5',      'assets/exams/phy9a-jx-fin-sim2-2026/q5.png',      '第5题图：甲、乙两磁极间磁感线分布及下方静止小磁针指向', 250);
+  setImg('phy9a_jx_fin2_26_q6_a',    'assets/exams/phy9a-jx-fin-sim2-2026/q6_a.png',    '第6题选项A图：奥斯特实验（通电直导线使下方小磁针偏转）', 175);
+  setImg('phy9a_jx_fin2_26_q6_b',    'assets/exams/phy9a-jx-fin-sim2-2026/q6_b.png',    '第6题选项B图：电磁感应实验（蹄形磁体、导体ab、开关与灵敏电流计）', 175);
+  setImg('phy9a_jx_fin2_26_q6_c',    'assets/exams/phy9a-jx-fin-sim2-2026/q6_c.png',    '第6题选项C图：通电螺线管外部磁场与电磁铁磁性实验', 175);
+  setImg('phy9a_jx_fin2_26_q6_d',    'assets/exams/phy9a-jx-fin-sim2-2026/q6_d.png',    '第6题选项D图：通电导体在磁场中受力运动实验（带电源、开关与磁体）', 175);
+  setImg('phy9a_jx_fin2_26_q7',      'assets/exams/phy9a-jx-fin-sim2-2026/q7.png',      '第7题图：串联故障排查电路（L₁、L₂串联，电流表A测电流，电压表V测L₂电压）', 260);
+  setImg('phy9a_jx_fin2_26_q9',      'assets/exams/phy9a-jx-fin-sim2-2026/q9.png',      '第9题图：火焰加热水壶烧水示意图', 210);
+  setImg('phy9a_jx_fin2_26_q10',     'assets/exams/phy9a-jx-fin-sim2-2026/q10.png',     '第10题图：电与磁四组实验（甲奥斯特、乙通电螺线管与小磁针、丙电磁感应、丁电磁铁匝数对比）', 560);
+  setImg('phy9a_jx_fin2_26_q15',     'assets/exams/phy9a-jx-fin-sim2-2026/q15.png',     '第15题图：课本四幅插图（甲抱热水杯与搓手、乙电炉丝发红、丙地磁场分布、丁人造卫星通信）', 560);
+  setImg('phy9a_jx_fin2_26_q16',     'assets/exams/phy9a-jx-fin-sim2-2026/q16.png',     '第16题图：家庭电路组成示意图（电灯、配电盘、进户线、双孔插座、按钮开关、三孔插座与地线）', 290);
+  setImg('phy9a_jx_fin2_26_q16_ans', 'assets/exams/phy9a-jx-fin-sim2-2026/q16_ans.png', '第16题参考符号：三孔插座电路元件符号（左零右火上接地）', 320);
+  setImg('phy9a_jx_fin2_26_q17',     'assets/exams/phy9a-jx-fin-sim2-2026/q17.png',     '第17题图：竖直通电螺线管、电源(a)(b)端与左侧静止小磁针', 240);
+  setImg('phy9a_jx_fin2_26_q20',     'assets/exams/phy9a-jx-fin-sim2-2026/q20.png',     '第20题图：人脸识别测温一体机电路设计虚线作图框', 340);
+  setImg('phy9a_jx_fin2_26_q20_ans', 'assets/exams/phy9a-jx-fin-sim2-2026/q20_ans.png', '第20题参考作图：开关S₁与S₂并联后再与红灯、电源串联', 420);
+  setImg('phy9a_jx_fin2_26_q21',     'assets/exams/phy9a-jx-fin-sim2-2026/q21.png',     '第21题图：小太阳电暖器带两脚插头的虚线作图框', 340);
+  setImg('phy9a_jx_fin2_26_q21_ans', 'assets/exams/phy9a-jx-fin-sim2-2026/q21_ans.png', '第21题参考作图：总开关S₁接干路，电热丝R与（S₂串联电动机M）并联', 440);
+  setImg('phy9a_jx_fin2_26_q23',     'assets/exams/phy9a-jx-fin-sim2-2026/q23.png',     '第23题图：并联电路图甲（L与R并联、干路电流表A与开关S）及电流表表盘图乙', 460);
+  setImg('phy9a_jx_fin2_26_q24',     'assets/exams/phy9a-jx-fin-sim2-2026/q24.png',     '第24题图：电吹风简化电路图（插头、选择开关A/B/C/D、电动机M与电热丝）', 310);
+  setImg('phy9a_jx_fin2_26_q25',     'assets/exams/phy9a-jx-fin-sim2-2026/q25.png',     '第25题图：测量小灯泡电功率实物电路图甲及电压表表盘图乙', 540);
+  setImg('phy9a_jx_fin2_26_q25_ans', 'assets/exams/phy9a-jx-fin-sim2-2026/q25_ans.png', '第25题参考补线图：灯泡右端接滑动变阻器左上端，电压表“3”接线柱接灯泡右端', 420);
+  setImg('phy9a_jx_fin2_26_q26',     'assets/exams/phy9a-jx-fin-sim2-2026/q26.png',     '第26题图：伏安法测未知电阻电路图甲、实物图乙及第三次实验电流表表盘图丙', 560);
+  setImg('phy9a_jx_fin2_26_q27',     'assets/exams/phy9a-jx-fin-sim2-2026/q27.png',     '第27题图：探究感应电流条件装置与蹄形磁体磁感线分布（上），交流发电机原理示意图1与截面图2（下）', 520);
+
+  // #433 jn-8-phy-a-changqing-mid-2025 (36 PNGs)
+  setImg('phy8a_cq_mid_25_q1',      'assets/exams/phy8a-cq-mid-2025/q1.png',      '第1题图：2025年9月3日阅兵式车队齐头并进驶过天安门前', 260);
+  setImg('phy8a_cq_mid_25_q2',      'assets/exams/phy8a-cq-mid-2025/q2.png',      '第2题图：成年男子手握一根玉米的长度估测情景', 240);
+  setImg('phy8a_cq_mid_25_q4',      'assets/exams/phy8a-cq-mid-2025/q4.png',      '第4题图：我国古代打击乐器——编磬陈列图', 250);
+  setImg('phy8a_cq_mid_25_q5',      'assets/exams/phy8a-cq-mid-2025/q5.png',      '第5题图：科技爱好者使用声波灭火器扑灭火焰情景', 260);
+  setImg('phy8a_cq_mid_25_q6',      'assets/exams/phy8a-cq-mid-2025/q6.png',      '第6题主图：我国古代太阳计时工具——日晷', 220);
+  setImg('phy8a_cq_mid_25_q6_a',    'assets/exams/phy8a-cq-mid-2025/q6_a.png',    '第6题选项A图：在岸上看水中的鱼', 175);
+  setImg('phy8a_cq_mid_25_q6_b',    'assets/exams/phy8a-cq-mid-2025/q6_b.png',    '第6题选项B图：日食奇观', 165);
+  setImg('phy8a_cq_mid_25_q6_c',    'assets/exams/phy8a-cq-mid-2025/q6_c.png',    '第6题选项C图：平静水面上的树木倒影', 160);
+  setImg('phy8a_cq_mid_25_q6_d',    'assets/exams/phy8a-cq-mid-2025/q6_d.png',    '第6题选项D图：草原上空的彩虹', 180);
+  setImg('phy8a_cq_mid_25_q7',      'assets/exams/phy8a-cq-mid-2025/q7.png',      '第7题主图：射水鱼射出水柱捕食水面昆虫情景', 170);
+  setImg('phy8a_cq_mid_25_q7_a',    'assets/exams/phy8a-cq-mid-2025/q7_a.png',    '第7题选项A光路图：光从空气斜射入水中且向法线偏折', 155);
+  setImg('phy8a_cq_mid_25_q7_b',    'assets/exams/phy8a-cq-mid-2025/q7_b.png',    '第7题选项B光路图：光从水中斜射入空气且远离法线偏折', 155);
+  setImg('phy8a_cq_mid_25_q7_c',    'assets/exams/phy8a-cq-mid-2025/q7_c.png',    '第7题选项C光路图：光从空气斜射入水中但远离法线偏折', 155);
+  setImg('phy8a_cq_mid_25_q7_d',    'assets/exams/phy8a-cq-mid-2025/q7_d.png',    '第7题选项D光路图：光从水中斜射入空气但向法线偏折', 155);
+  setImg('phy8a_cq_mid_25_q8_a',    'assets/exams/phy8a-cq-mid-2025/q8_a.png',    '第8题选项A透镜光路图：会聚入射光线经透镜后变为平行光线', 175);
+  setImg('phy8a_cq_mid_25_q8_b',    'assets/exams/phy8a-cq-mid-2025/q8_b.png',    '第8题选项B透镜光路图：平行入射光线经透镜后向主光轴会聚', 175);
+  setImg('phy8a_cq_mid_25_q8_c',    'assets/exams/phy8a-cq-mid-2025/q8_c.png',    '第8题选项C透镜光路图：平行入射光线经透镜后向外发散', 175);
+  setImg('phy8a_cq_mid_25_q8_d',    'assets/exams/phy8a-cq-mid-2025/q8_d.png',    '第8题选项D透镜光路图：会聚入射光线经透镜后发散变缓', 175);
+  setImg('phy8a_cq_mid_25_q9',      'assets/exams/phy8a-cq-mid-2025/q9.png',      '第9题图：滴水计时器玩具车图甲与水滴刻度尺位置图乙（A、B、C、D四点）', 460);
+  setImg('phy8a_cq_mid_25_q10',     'assets/exams/phy8a-cq-mid-2025/q10.png',     '第10题图：照镜子的小猫与镜面切割虚线MN', 220);
+  setImg('phy8a_cq_mid_25_q11',     'assets/exams/phy8a-cq-mid-2025/q11.png',     '第11题图：声现象四幅情景图（甲高架隔音板、乙桌面拨尺、丙AB音叉波形、丁圜丘天心石）', 540);
+  setImg('phy8a_cq_mid_25_q12',     'assets/exams/phy8a-cq-mid-2025/q12.png',     '第12题图：光学实验及应用四幅图（甲茶色玻璃方格纸、乙碗中加水、丙水中加牛奶、丁急转弯拐弯镜）', 540);
+  setImg('phy8a_cq_mid_25_q13',     'assets/exams/phy8a-cq-mid-2025/q13.png',     '第13题图：凸透镜成像光具座装置图甲与放大镜观察蚂蚁图乙', 520);
+  setImg('phy8a_cq_mid_25_q15',     'assets/exams/phy8a-cq-mid-2025/q15.png',     '第15题图：爸爸和小明骑车去济南国际园博园运动的s-t图像', 290);
+  setImg('phy8a_cq_mid_25_q16',     'assets/exams/phy8a-cq-mid-2025/q16.png',     '第16题图：刻度尺测木块长度与机械停表（含分钟、秒钟放大窗）', 540);
+  setImg('phy8a_cq_mid_25_q18',     'assets/exams/phy8a-cq-mid-2025/q18.png',     '第18题图：三原色光混合实验与红色激光笔照射无色外层、蓝色内层双层气球', 480);
+  setImg('phy8a_cq_mid_25_q19',     'assets/exams/phy8a-cq-mid-2025/q19.png',     '第19题图：图1为A、B两凸透镜对平行光会聚对比，图2为烛焰与透镜A光具座示意图', 540);
+  setImg('phy8a_cq_mid_25_q20',     'assets/exams/phy8a-cq-mid-2025/q20.png',     '第20题作图底图：物体AB与竖直平面镜', 200);
+  setImg('phy8a_cq_mid_25_q20_ans', 'assets/exams/phy8a-cq-mid-2025/q20_ans.png', '第20题参考作图：物体AB在平面镜中所成对称虚像A\'B\'', 260);
+  setImg('phy8a_cq_mid_25_q21',     'assets/exams/phy8a-cq-mid-2025/q21.png',     '第21题作图底图：从空气斜射入水面O点的入射光线', 230);
+  setImg('phy8a_cq_mid_25_q21_ans', 'assets/exams/phy8a-cq-mid-2025/q21_ans.png', '第21题参考作图：虚线法线、反射光线OB与靠近法线的折射光线OC', 250);
+  setImg('phy8a_cq_mid_25_q23',     'assets/exams/phy8a-cq-mid-2025/q23.png',     '第23题图：前往趵突泉手机导航三条路线信息与出租车速度表（指针指向70km/h）', 520);
+  setImg('phy8a_cq_mid_25_q24',     'assets/exams/phy8a-cq-mid-2025/q24.png',     '第24题图：道路限速60标志牌与“济南西 30km”里程标志牌', 320);
+  setImg('phy8a_cq_mid_25_q25',     'assets/exams/phy8a-cq-mid-2025/q25.png',     '第25题图：消防逃生滑梯模型图甲、斜面测平均速度装置图乙及第(4)问甲乙丙丁四幅运动图像', 560);
+  setImg('phy8a_cq_mid_25_q26',     'assets/exams/phy8a-cq-mid-2025/q26.png',     '第26题图：塔式熔盐光热电站图甲、追日镜反射图乙、探究光反射定律装置图丙与折板图丁', 560);
+  setImg('phy8a_cq_mid_25_q27',     'assets/exams/phy8a-cq-mid-2025/q27.png',     '第27题图：“漫画临摹神器”实物图与平面镜成像原理图甲（OA、OB、OC与观察点D、E、F）', 420);
 })();
