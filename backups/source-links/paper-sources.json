@@ -7627,5 +7627,140 @@
                            "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【市中区】九上（数学）月考试题（原卷版）（育英中学）.pdf",
                            "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【市中区】九上（数学）月考试题（解析版）（育英中学）.pdf"
                        ]
+    },
+    {
+        "index":  560,
+        "id":  "jn-9-eng-a-zhensheng-sep-2025",
+        "title":  "2025年10月济南市历城区山大振声学校九年级上学期月考英语试题",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-eng-a-zhensheng-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历城区】九上（英语）月考试题（振声学校）.pdf"
+                       ]
+    },
+    {
+        "index":  561,
+        "id":  "jn-9-math-a-shungeng-sep-2025",
+        "title":  "2025年10月济南市市中区舜耕中学九年级上学期学情检测数学试卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-math-a-shungeng-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【市中区】九上（数学）月考试题，有答案（舜耕中学）.pdf"
+                       ]
+    },
+    {
+        "index":  562,
+        "id":  "jn-9-phy-a-shiyan-sep-2025",
+        "title":  "2025年9月济南市市中区实验初级中学九年级上学期9月月考物理试题",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-phy-a-shiyan-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【市中区】九上（物理）月考试题（原卷版）（实验初级中学）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【市中区】九上（物理）月考试题（解析版）（实验初级中学）.pdf"
+                       ]
+    },
+    {
+        "index":  563,
+        "id":  "jn-9-phy-a-yuying-aug-2025",
+        "title":  "2025年8月济南市市中区育英中学新初三适应性测试物理试题",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-phy-a-yuying-aug-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【市中区】九上（物理）月考试题（原卷版）（育英中学）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【市中区】九上（物理）月考试题（解析版）（育英中学）.pdf"
+                       ]
+    },
+    {
+        "index":  564,
+        "id":  "jn-9-cn-a-quanhai-sep-2025",
+        "title":  "2025年9月济南市市中区泉海中学九年级上学期月考语文试题",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-cn-a-quanhai-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【市中区】九上（语文）月考试题（泉海中学）.pdf"
+                       ]
+    },
+    {
+        "index":  565,
+        "id":  "jn-9-chem-a-quanxin-sep-2025",
+        "title":  "2025年9月济南市槐荫区泉新学校九年级上学期阶段性质量检测化学试题（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-chem-a-quanxin-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【槐荫区】九上（化学）月考试题（原卷版）（泉新学校）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【槐荫区】九上（化学）月考试题（解析版）（泉新学校）.pdf"
+                       ]
+    },
+    {
+        "index":  566,
+        "id":  "jn-9-eng-a-xicheng-sep-2025",
+        "title":  "2025年9月济南市槐荫区西城实验中学九年级上学期月考英语试题",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-eng-a-xicheng-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【槐荫区】九上（英语）月考试题，有答案（西城实验）.pdf"
+                       ]
+    },
+    {
+        "index":  567,
+        "id":  "jn-9-cn-a-xicheng-sep-2025",
+        "title":  "2025年9月济南市槐荫区西城实验中学九年级上学期月考语文试题",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-cn-a-xicheng-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【槐荫区】九上（语文）月考试题，有答案（西城实验）.pdf"
+                       ]
+    },
+    {
+        "index":  568,
+        "id":  "jn-9-chem-a-gaoxin-oct-2025",
+        "title":  "2025年10月济南市高新区五校联考九年级上学期月考化学试题",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-chem-a-gaoxin-oct-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【高新区】九上（化学）月考试题（原卷版）（联考）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【高新区】九上（化学）月考试题（解析版）（联考）.pdf"
+                       ]
+    },
+    {
+        "index":  569,
+        "id":  "jn-9-math-a-gxshiyan-sep-2025",
+        "title":  "2025年9月济南市高新区实验中学九年级上学期9月月考数学试题",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-math-a-gxshiyan-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【高新区】九上（数学）月考试题（原卷版）（实验中学）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【高新区】九上（数学）月考试题（解析版）（实验中学）.pdf"
+                       ]
     }
 ]
