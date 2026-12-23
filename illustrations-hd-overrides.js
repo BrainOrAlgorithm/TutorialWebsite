@@ -12860,4 +12860,130 @@
   setImg('chem9a_huaiyinzx_oct_23_q15' , 'assets/papers/jn-9-chem-a-huaiyinzx-oct-2023/q15.png' , '第15题图：河水经明矾静置、操作①分离固体B与液体C、操作②加液氯得液体D、操作③得蒸馏水流程图', 540);
   setImg('chem9a_huaiyinzx_oct_23_q18' , 'assets/papers/jn-9-chem-a-huaiyinzx-oct-2023/q18.png' , '第18题图：配制50g质量分数为6%氯化钠溶液的五步操作示意图（①右物左码称量、②取药、③量筒加水、④玻璃棒搅拌、⑤固体入烧杯）', 560);
   setImg('chem9a_huaiyinzx_oct_23_q19' , 'assets/papers/jn-9-chem-a-huaiyinzx-oct-2023/q19.png' , '第19题图：实验室电解水简易装置示意图（C管与电源A极相连气体较多、D管与电源B极相连气体较少）', 190);
+
+  // #710 jn-9-math-a-huaiyin-dec-2023 (27 PNGs)
+  setImg('math9a_huaiyin_dec_23_q4'      , 'assets/papers/jn-9-math-a-huaiyin-dec-2023/q4.png'           , '第4题图：正方形方格中线段AB与CD交于点F求∠ABE', 220);
+  setImg('math9a_huaiyin_dec_23_q7'      , 'assets/papers/jn-9-math-a-huaiyin-dec-2023/q7.png'           , '第7题图：等腰△ABC中∠BAC=36°尺规作角平分线CE示意图', 210);
+  setImg('math9a_huaiyin_dec_23_q8'      , 'assets/papers/jn-9-math-a-huaiyin-dec-2023/q8.png'           , '第8题图：△ABC的外心O与内心I几何位置示意图', 220);
+  setImg('math9a_huaiyin_dec_23_q10'     , 'assets/papers/jn-9-math-a-huaiyin-dec-2023/q10.png'          , '第10题图：正方形ABCD中AE平分∠CAD与动点P综合图', 230);
+  setImg('math9a_huaiyin_dec_23_q12'     , 'assets/papers/jn-9-math-a-huaiyin-dec-2023/q12.png'          , '第12题图：正方形ABCD内以A、B为圆心作弧交于点E求∠CDE', 190);
+  setImg('math9a_huaiyin_dec_23_q13'     , 'assets/papers/jn-9-math-a-huaiyin-dec-2023/q13.png'          , '第13题图：利用直尺和60°三角尺测量圆形光盘半径示意图', 280);
+  setImg('math9a_huaiyin_dec_23_q15'     , 'assets/papers/jn-9-math-a-huaiyin-dec-2023/q15.png'          , '第15题图：反比例函数第一象限图象上等腰直角△OAB示意图', 260);
+  setImg('math9a_huaiyin_dec_23_q16'     , 'assets/papers/jn-9-math-a-huaiyin-dec-2023/q16.png'          , '第16题图：从1开始按箭头螺旋排列的有序数阵规律图', 250);
+  setImg('math9a_huaiyin_dec_23_q19'     , 'assets/papers/jn-9-math-a-huaiyin-dec-2023/q19.png'          , '第19题图：平行四边形ABCD对角线AC上一点E满足BE=DE', 260);
+  setImg('math9a_huaiyin_dec_23_q20'     , 'assets/papers/jn-9-math-a-huaiyin-dec-2023/q20.png'          , '第20题图：专项安全教育活动后测试成绩扇形图（图1）与不完整条形图（图2）', 540);
+  setImg('math9a_huaiyin_dec_23_q21'     , 'assets/papers/jn-9-math-a-huaiyin-dec-2023/q21.png'          , '第21题图：坡地风力发电机实景图（图1）与无人机测量塔杆高度示意图（图2）', 480);
+  setImg('math9a_huaiyin_dec_23_q22'     , 'assets/papers/jn-9-math-a-huaiyin-dec-2023/q22.png'          , '第22题图：一次函数与反比例函数交于A、B两点及△AOB坐标系图', 260);
+  setImg('math9a_huaiyin_dec_23_q23'     , 'assets/papers/jn-9-math-a-huaiyin-dec-2023/q23.png'          , '第23题图：一面靠墙且分为A、B两块的矩形花园篱笆平面图', 270);
+  setImg('math9a_huaiyin_dec_23_q24'     , 'assets/papers/jn-9-math-a-huaiyin-dec-2023/q24.png'          , '第24题图：△ABC外接圆与内心E延长线交BC于F、交圆于D示意图', 230);
+  setImg('math9a_huaiyin_dec_23_q25'     , 'assets/papers/jn-9-math-a-huaiyin-dec-2023/q25.png'          , '第25题图：矩形ABCD中旋转构造矩形AEFG及动点P综合探究图1至图3', 620);
+  setImg('math9a_huaiyin_dec_23_q26'     , 'assets/papers/jn-9-math-a-huaiyin-dec-2023/q26.png'          , '第26题图：抛物线y=-ax²+5ax+2翻折与正方形交点综合图1及备用图', 460);
+  setImg('math9a_huaiyin_dec_23_q4_ans'  , 'assets/papers/jn-9-math-a-huaiyin-dec-2023/q4_ans.png'       , '第4题参考图解：取格点G、H构造全等直角三角形△CGD≌△BHE辅助线图', 220);
+  setImg('math9a_huaiyin_dec_23_q9_ans'  , 'assets/papers/jn-9-math-a-huaiyin-dec-2023/q9_ans.png'       , '第9题参考图解：将△ABP绕点A逆时针旋转60°得△ACQ辅助线图', 260);
+  setImg('math9a_huaiyin_dec_23_q10_ans' , 'assets/papers/jn-9-math-a-huaiyin-dec-2023/q10_ans.png'      , '第10题参考图解：过点D作DN′⊥AC交AE于P′求PM+PN最小值辅助线图', 240);
+  setImg('math9a_huaiyin_dec_23_q13_ans' , 'assets/papers/jn-9-math-a-huaiyin-dec-2023/q13_ans.png'      , '第13题参考图解：连接圆心O与切点B、C及点A构造Rt△OAB辅助线图', 280);
+  setImg('math9a_huaiyin_dec_23_q15_ans' , 'assets/papers/jn-9-math-a-huaiyin-dec-2023/q15_ans.png'      , '第15题参考图解：过A、B作坐标轴垂线构造全等直角三角形△DAO≌△CBA', 260);
+  setImg('math9a_huaiyin_dec_23_q19_ans' , 'assets/papers/jn-9-math-a-huaiyin-dec-2023/q19_ans.png'      , '第19题参考图解：连接平行四边形对角线BD交AC于点O证垂直辅助线图', 260);
+  setImg('math9a_huaiyin_dec_23_q20_ans' , 'assets/papers/jn-9-math-a-huaiyin-dec-2023/q20_ans.png'      , '第20题参考图解：补全后的第二次测试成绩条形统计图（7分3人、8分14人）', 380);
+  setImg('math9a_huaiyin_dec_23_q21_ans' , 'assets/papers/jn-9-math-a-huaiyin-dec-2023/q21_ans.png'      , '第21题参考图解：过点P作PF⊥AB并延长PD交AC延长线于E构造直角三角形', 240);
+  setImg('math9a_huaiyin_dec_23_q24_ans' , 'assets/papers/jn-9-math-a-huaiyin-dec-2023/q24_ans.png'      , '第24题参考图解：第（1）至（4）问四幅官方证明与猜想辅助线示意图', 620);
+  setImg('math9a_huaiyin_dec_23_q25_ans' , 'assets/papers/jn-9-math-a-huaiyin-dec-2023/q25_ans.png'      , '第25题参考图解：答案图1（作FM⊥CG）与答案图2（旋转△AEP至△CEP′）', 520);
+  setImg('math9a_huaiyin_dec_23_q26_ans' , 'assets/papers/jn-9-math-a-huaiyin-dec-2023/q26_ans.png'      , '第26题参考图解：图1（对称点N辅助线）及图3-1至图3-3正方形交点分类讨论图', 620);
+
+  // #712 jn-9-math-a-30z-oct-2023 (29 PNGs)
+  setImg('math9a_30z_oct_23_q2', 'assets/papers/jn-9-math-a-30z-oct-2023/q2.png', '第2题图：0至160千米线段比例尺示意图', 260);
+  setImg('math9a_30z_oct_23_q5_stem', 'assets/papers/jn-9-math-a-30z-oct-2023/q5_stem.png', '第5题题干图：4×4正方形网格中的已知三角形', 160);
+  setImg('math9a_30z_oct_23_q5_a', 'assets/papers/jn-9-math-a-30z-oct-2023/q5_a.png', '第5题选项A图：4×4正方形网格中的三角形A', 140);
+  setImg('math9a_30z_oct_23_q5_b', 'assets/papers/jn-9-math-a-30z-oct-2023/q5_b.png', '第5题选项B图：4×4正方形网格中的三角形B', 140);
+  setImg('math9a_30z_oct_23_q5_c', 'assets/papers/jn-9-math-a-30z-oct-2023/q5_c.png', '第5题选项C图：4×4正方形网格中的三角形C', 140);
+  setImg('math9a_30z_oct_23_q5_d', 'assets/papers/jn-9-math-a-30z-oct-2023/q5_d.png', '第5题选项D图：4×4正方形网格中的三角形D', 140);
+  setImg('math9a_30z_oct_23_q7', 'assets/papers/jn-9-math-a-30z-oct-2023/q7.png', '第7题图：三角形ABC及边AB上一点D连线CD示意图', 230);
+  setImg('math9a_30z_oct_23_q8', 'assets/papers/jn-9-math-a-30z-oct-2023/q8.png', '第8题图：利用标杆BE测量建筑物CD高度示意图', 220);
+  setImg('math9a_30z_oct_23_q9', 'assets/papers/jn-9-math-a-30z-oct-2023/q9.png', '第9题图：直角三角形ABC斜边高AD示意图', 230);
+  setImg('math9a_30z_oct_23_q10', 'assets/papers/jn-9-math-a-30z-oct-2023/q10.png', '第10题图：直角坐标系中矩形OABC（A在-4处，C在6处）示意图', 200);
+  setImg('math9a_30z_oct_23_q13', 'assets/papers/jn-9-math-a-30z-oct-2023/q13.png', '第13题图：三条平行线AB、CD、EF截两条直线示意图', 220);
+  setImg('math9a_30z_oct_23_q14', 'assets/papers/jn-9-math-a-30z-oct-2023/q14.png', '第14题图：小强自制小孔成像装置测蜡烛成像示意图', 320);
+  setImg('math9a_30z_oct_23_q14_ans', 'assets/papers/jn-9-math-a-30z-oct-2023/q14_ans.png', '第14题参考作图：小孔成像相似三角形OAB与ODC顶点标注图', 340);
+  setImg('math9a_30z_oct_23_q15', 'assets/papers/jn-9-math-a-30z-oct-2023/q15.png', '第15题图：平行四边形ABCD对角线交点O及OD中点E连线AE交CD于F', 250);
+  setImg('math9a_30z_oct_23_q16', 'assets/papers/jn-9-math-a-30z-oct-2023/q16.png', '第16题图：8个单位正方形组成的C型模板内接于矩形ABCD示意图', 210);
+  setImg('math9a_30z_oct_23_q16_ans', 'assets/papers/jn-9-math-a-30z-oct-2023/q16_ans.png', '第16题参考作图：延长NO、QP交于点E构造正方形MNEQ辅助图', 240);
+  setImg('math9a_30z_oct_23_q17', 'assets/papers/jn-9-math-a-30z-oct-2023/q17.png', '第17题图：线段AC、BD相交于点O且角ABO等于角C示意图', 250);
+  setImg('math9a_30z_oct_23_q18', 'assets/papers/jn-9-math-a-30z-oct-2023/q18.png', '第18题图：三角形ABC中平行线段DE平行于BC示意图', 220);
+  setImg('math9a_30z_oct_23_q19', 'assets/papers/jn-9-math-a-30z-oct-2023/q19.png', '第19题图：正方形ABCD中点P在BC上、Q为CD中点连线示意图', 210);
+  setImg('math9a_30z_oct_23_q20', 'assets/papers/jn-9-math-a-30z-oct-2023/q20.png', '第20题图：平面直角坐标系网格中格点三角形ABC示意图', 290);
+  setImg('math9a_30z_oct_23_q20_ans', 'assets/papers/jn-9-math-a-30z-oct-2023/q20_ans.png', '第20题参考作图：以原点O为位似中心所作位似三角形A1B1C1网格图', 310);
+  setImg('math9a_30z_oct_23_q21', 'assets/papers/jn-9-math-a-30z-oct-2023/q21.png', '第21题图：利用直角三角形纸板DEF测量树高AB示意图', 270);
+  setImg('math9a_30z_oct_23_q22', 'assets/papers/jn-9-math-a-30z-oct-2023/q22.png', '第22题图：平行四边形ABCD中点E在BC上、F在DE上连线AF示意图', 260);
+  setImg('math9a_30z_oct_23_q23', 'assets/papers/jn-9-math-a-30z-oct-2023/q23.png', '第23题图：三角形ABC的高AP与内接正方形DEFG示意图', 230);
+  setImg('math9a_30z_oct_23_q23_ans', 'assets/papers/jn-9-math-a-30z-oct-2023/q23_ans.png', '第23题参考作图：标出高AP与正方形边DG交点M示意图', 230);
+  setImg('math9a_30z_oct_23_q24', 'assets/papers/jn-9-math-a-30z-oct-2023/q24.png', '第24题图：等边三角形ABC中点D在BC上、E在AC上且角ADE为60度', 230);
+  setImg('math9a_30z_oct_23_q25', 'assets/papers/jn-9-math-a-30z-oct-2023/q25.png', '第25题图：平面直角坐标系中动点P沿OA、Q沿BO运动示意图', 270);
+  setImg('math9a_30z_oct_23_q26', 'assets/papers/jn-9-math-a-30z-oct-2023/q26.png', '第26题图：等边三角形ABC与旋转线段AD、AE探究图1、图2、图3', 580);
+  setImg('math9a_30z_oct_23_q26_ans', 'assets/papers/jn-9-math-a-30z-oct-2023/q26_ans.png', '第26题（2）②参考作图：过点A作AG垂直EF于G并连接AF辅助线图', 240);
+
+  // #714 jn-9-phy-a-boya-oct-2023 (27 PNGs)
+  setImg('phy9a_boya_oct_23_q3', 'assets/papers/jn-9-phy-a-boya-oct-2023/q3.png', '第3题非晶体温度随时间变化图像', 280);
+  setImg('phy9a_boya_oct_23_q4_a', 'assets/papers/jn-9-phy-a-boya-oct-2023/q4_a.png', '第4题选项A：内燃机吸气冲程示意图', 140);
+  setImg('phy9a_boya_oct_23_q4_b', 'assets/papers/jn-9-phy-a-boya-oct-2023/q4_b.png', '第4题选项B：内燃机压缩冲程示意图', 140);
+  setImg('phy9a_boya_oct_23_q4_c', 'assets/papers/jn-9-phy-a-boya-oct-2023/q4_c.png', '第4题选项C：内燃机做功冲程示意图', 140);
+  setImg('phy9a_boya_oct_23_q4_d', 'assets/papers/jn-9-phy-a-boya-oct-2023/q4_d.png', '第4题选项D：内燃机排气冲程示意图', 140);
+  setImg('phy9a_boya_oct_23_q5_a', 'assets/papers/jn-9-phy-a-boya-oct-2023/q5_a.png', '第5题选项A：单灯与电流表串联电路图', 180);
+  setImg('phy9a_boya_oct_23_q5_b', 'assets/papers/jn-9-phy-a-boya-oct-2023/q5_b.png', '第5题选项B：电流表并联电源电路图', 180);
+  setImg('phy9a_boya_oct_23_q5_c', 'assets/papers/jn-9-phy-a-boya-oct-2023/q5_c.png', '第5题选项C：两灯并联与电压表电路图', 180);
+  setImg('phy9a_boya_oct_23_q5_d', 'assets/papers/jn-9-phy-a-boya-oct-2023/q5_d.png', '第5题选项D：两灯串联与电压表电路图', 180);
+  setImg('phy9a_boya_oct_23_q6', 'assets/papers/jn-9-phy-a-boya-oct-2023/q6.png', '第6题榨汁机杯体与主机结构示意图', 180);
+  setImg('phy9a_boya_oct_23_q6_a', 'assets/papers/jn-9-phy-a-boya-oct-2023/q6_a.png', '第6题选项A：榨汁机电路设计图A', 180);
+  setImg('phy9a_boya_oct_23_q6_b', 'assets/papers/jn-9-phy-a-boya-oct-2023/q6_b.png', '第6题选项B：榨汁机电路设计图B', 180);
+  setImg('phy9a_boya_oct_23_q6_c', 'assets/papers/jn-9-phy-a-boya-oct-2023/q6_c.png', '第6题选项C：榨汁机电路设计图C', 180);
+  setImg('phy9a_boya_oct_23_q6_d', 'assets/papers/jn-9-phy-a-boya-oct-2023/q6_d.png', '第6题选项D：榨汁机电路设计图D', 180);
+  setImg('phy9a_boya_oct_23_q7', 'assets/papers/jn-9-phy-a-boya-oct-2023/q7.png', '第7题两灯L₁与L₂串联实物电路图', 300);
+  setImg('phy9a_boya_oct_23_q8', 'assets/papers/jn-9-phy-a-boya-oct-2023/q8.png', '第8题晶体熔化温度随时间变化图像', 280);
+  setImg('phy9a_boya_oct_23_q10', 'assets/papers/jn-9-phy-a-boya-oct-2023/q10.png', '第10题大自然水循环现象示意图', 320);
+  setImg('phy9a_boya_oct_23_q13', 'assets/papers/jn-9-phy-a-boya-oct-2023/q13.png', '第13题L₁与L₂串联及电压表电路图', 220);
+  setImg('phy9a_boya_oct_23_q16', 'assets/papers/jn-9-phy-a-boya-oct-2023/q16.png', '第16题温度计局部示数示意图', 140);
+  setImg('phy9a_boya_oct_23_q17', 'assets/papers/jn-9-phy-a-boya-oct-2023/q17.png', '第17题验电器A与B经绝缘柄金属棒ab连接示意图', 260);
+  setImg('phy9a_boya_oct_23_q19_ans', 'assets/papers/jn-9-phy-a-boya-oct-2023/q19_ans.png', '第19题参考答案：光控与声控开关串联楼道灯电路图', 240);
+  setImg('phy9a_boya_oct_23_q20', 'assets/papers/jn-9-phy-a-boya-oct-2023/q20.png', '第20题两灯并联实物连线原图', 360);
+  setImg('phy9a_boya_oct_23_q20_ans', 'assets/papers/jn-9-phy-a-boya-oct-2023/q20_ans.png', '第20题参考答案：两灯并联且开关只控L₁实物接线图', 360);
+  setImg('phy9a_boya_oct_23_q21', 'assets/papers/jn-9-phy-a-boya-oct-2023/q21.png', '第21题固体酒精小火锅示意图', 220);
+  setImg('phy9a_boya_oct_23_q23', 'assets/papers/jn-9-phy-a-boya-oct-2023/q23.png', '第23题探究并联电路电流规律甲乙丙丁四联图', 560);
+  setImg('phy9a_boya_oct_23_q23_ans', 'assets/papers/jn-9-phy-a-boya-oct-2023/q23_ans.png', '第23题（2）参考答案：电流表测A处电流实物接线图', 280);
+  setImg('phy9a_boya_oct_23_q24', 'assets/papers/jn-9-phy-a-boya-oct-2023/q24.png', '第24题探究水的沸腾实验装置与图像气泡四联图', 560);
+
+  // #715 jn-9-eng-a-yuxiu-oct-2023 (6 PNGs)
+  setImg('eng9a_yuxiu_oct_23_read_b', 'assets/papers/jn-9-eng-a-yuxiu-oct-2023/read_b.png', '阅读理解B篇三联科技实拍图：华为Watch GT 3 Pro智能手表、哈尔滨机器人餐厅送餐机器人与Fotofig 3D打印机', 560);
+  setImg('eng9a_yuxiu_oct_23_q76'   , 'assets/papers/jn-9-eng-a-yuxiu-oct-2023/q76.png'   , '情境运用第76题图：放大镜与翻开的词典（查词典学习生词）', 220);
+  setImg('eng9a_yuxiu_oct_23_q77'   , 'assets/papers/jn-9-eng-a-yuxiu-oct-2023/q77.png'   , '情境运用第77题图：中秋夜空中的一轮满月（中秋赏月）', 210);
+  setImg('eng9a_yuxiu_oct_23_q78'   , 'assets/papers/jn-9-eng-a-yuxiu-oct-2023/q78.png'   , '情境运用第78题图：端午节赛龙舟竞渡场景', 200);
+  setImg('eng9a_yuxiu_oct_23_q79'   , 'assets/papers/jn-9-eng-a-yuxiu-oct-2023/q79.png'   , '情境运用第79题图：商场地下停车场（询问附近是否有停车场）', 220);
+  setImg('eng9a_yuxiu_oct_23_q80'   , 'assets/papers/jn-9-eng-a-yuxiu-oct-2023/q80.png'   , '情境运用第80题图：指针指向8点整的时钟（乐队晚八点开始演出）', 200);
+
+  // #716 jn-9-math-a-guyunhu-oct-2023 (19 PNGs)
+  setImg('math9a_guyunhu_oct_23_q5', 'assets/papers/jn-9-math-a-guyunhu-oct-2023/q5.png', '第5题图：三角形ABC边AB、AC上取点D、E构成相似三角形ADE与ACB', 220);
+  setImg('math9a_guyunhu_oct_23_q9', 'assets/papers/jn-9-math-a-guyunhu-oct-2023/q9.png', '第9题图：三条平行线l1、l2、l3截两条直线交于A、B、C与D、E、F', 220);
+  setImg('math9a_guyunhu_oct_23_q10', 'assets/papers/jn-9-math-a-guyunhu-oct-2023/q10.png', '第10题图：4×4正方形网格中的已知格点三角形', 160);
+  setImg('math9a_guyunhu_oct_23_q10_a', 'assets/papers/jn-9-math-a-guyunhu-oct-2023/q10_a.png', '第10题选项A：4×4正方形网格中的格点三角形A', 150);
+  setImg('math9a_guyunhu_oct_23_q10_b', 'assets/papers/jn-9-math-a-guyunhu-oct-2023/q10_b.png', '第10题选项B：4×4正方形网格中的格点三角形B', 150);
+  setImg('math9a_guyunhu_oct_23_q10_c', 'assets/papers/jn-9-math-a-guyunhu-oct-2023/q10_c.png', '第10题选项C：4×4正方形网格中的格点三角形C', 150);
+  setImg('math9a_guyunhu_oct_23_q10_d', 'assets/papers/jn-9-math-a-guyunhu-oct-2023/q10_d.png', '第10题选项D：4×4正方形网格中的格点三角形D', 150);
+  setImg('math9a_guyunhu_oct_23_q11', 'assets/papers/jn-9-math-a-guyunhu-oct-2023/q11.png', '第11题图：菱形ABCD中EF垂直AC于H并交AD、AB及CB延长线于E、M、F', 270);
+  setImg('math9a_guyunhu_oct_23_q11_ans', 'assets/papers/jn-9-math-a-guyunhu-oct-2023/q11_ans.png', '第11题参考图解：连接菱形对角线BD构造平行四边形BDEF', 270);
+  setImg('math9a_guyunhu_oct_23_q12', 'assets/papers/jn-9-math-a-guyunhu-oct-2023/q12.png', '第12题图：正方形ABCD外延点P、Q连线AQ与DP交于O及AE连线图', 250);
+  setImg('math9a_guyunhu_oct_23_q16', 'assets/papers/jn-9-math-a-guyunhu-oct-2023/q16.png', '第16题图：共顶点A的三角形ABC与三角形ADE图形', 220);
+  setImg('math9a_guyunhu_oct_23_q17', 'assets/papers/jn-9-math-a-guyunhu-oct-2023/q17.png', '第17题图：利用标杆CD与影子交点E测量建筑物AB高度示意图', 250);
+  setImg('math9a_guyunhu_oct_23_q18', 'assets/papers/jn-9-math-a-guyunhu-oct-2023/q18.png', '第18题图：三角形ABC中角平分线BE交AD于E及AC中点F连线EF', 260);
+  setImg('math9a_guyunhu_oct_23_q20_ans', 'assets/papers/jn-9-math-a-guyunhu-oct-2023/q20_ans.png', '第20题（2）参考图解：不放回摸两次乒乓球所有12种结果的树状图', 340);
+  setImg('math9a_guyunhu_oct_23_q21', 'assets/papers/jn-9-math-a-guyunhu-oct-2023/q21.png', '第21题图：长15米宽10米矩形空地上修建两条互相垂直等宽道路示意图', 220);
+  setImg('math9a_guyunhu_oct_23_q22', 'assets/papers/jn-9-math-a-guyunhu-oct-2023/q22.png', '第22题图：三角形ABC高AD及内接矩形EFGH示意图', 250);
+  setImg('math9a_guyunhu_oct_23_q24', 'assets/papers/jn-9-math-a-guyunhu-oct-2023/q24.png', '第24题图：平面直角坐标系中OA、OB边上双动点P、Q运动示意图', 320);
+  setImg('math9a_guyunhu_oct_23_q25', 'assets/papers/jn-9-math-a-guyunhu-oct-2023/q25.png', '第25题图：图1三角形ABC、图2过B作BD平行AC辅助线及图3四边形ABCD', 580);
+  setImg('math9a_guyunhu_oct_23_q25_ans', 'assets/papers/jn-9-math-a-guyunhu-oct-2023/q25_ans.png', '第25题（2）参考图解：过点B作BE平行AD交AC于点E的辅助线示意图', 300);
+
+  // #717 jn-9-cn-a-quanjing-oct-2023 (1 PNGs)
+  setImg('cn9a_quanjing_oct_23_q5', 'assets/papers/jn-9-cn-a-quanjing-oct-2023/q5.png', '第5题原卷配图：杭州第19届亚运会会徽“潮涌”主题海报（含扇面、钱塘江、钱江潮头、赛道、互联网符号及亚奥理事会太阳图形）', 240);
+
+  // #718 jn-9-chem-a-quanjing-oct-2023 (3 PNGs)
+  setImg('chem9a_quanjing_oct_23_q20', 'assets/papers/jn-9-chem-a-quanjing-oct-2023/q20.png', '第20题图：某品牌XX钙片部分说明书（每片含CaCO₃ 0.625g，每次一片，每天2次）', 280);
+  setImg('chem9a_quanjing_oct_23_q25', 'assets/papers/jn-9-chem-a-quanjing-oct-2023/q25.png', '第25题图：测定空气中氧气含量的A、B两套实验装置对比图', 420);
+  setImg('chem9a_quanjing_oct_23_q26', 'assets/papers/jn-9-chem-a-quanjing-oct-2023/q26.png', '第26题图：实验室常见气体制备和收集装置A、B、C、D、E、F示意图', 620);
 })();
