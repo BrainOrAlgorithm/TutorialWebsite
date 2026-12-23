@@ -9838,4 +9838,74 @@
   setImg('eng9a_lx_mid_25_q78', 'assets/papers/jn-9-eng-a-lixia-mid-2025/q78.png', '第78题情境图：十字路口直行左转箭头与右侧P字停车场标识路线图', 220);
   setImg('eng9a_lx_mid_25_q79', 'assets/papers/jn-9-eng-a-lixia-mid-2025/q79.png', '第79题情境图：打开箱门装满食物的家用电冰箱', 220);
   setImg('eng9a_lx_mid_25_q80', 'assets/papers/jn-9-eng-a-lixia-mid-2025/q80.png', '第80题情境图：禁止未成年男孩驾驶汽车的斜杠警示图标', 220);
+
+  // #530 jn-9-cn-a-lixia-mid-2025 (2 PNGs)
+  setImg('cn9a_lx_mid_25_q4_outline', 'assets/papers/jn-9-cn-a-lixia-mid-2025/q4_outline.png', '第4题“名士与济南”小荔发言提纲结构图（发言观点、论据一至三、发言结语）', 620);
+  setImg('cn9a_lx_mid_25_q5_emblem',  'assets/papers/jn-9-cn-a-lixia-mid-2025/q5_emblem.png',  '第5题《中国诗词大会》徽标原卷图（行楷字体、弯月祥云与书卷仰月造型）', 240);
+
+  // #532 jn-9-cn-a-huaiyin-mid-2025 (2 PNGs)
+  setImg('cn9a_hy_mid_25_m1_chart', 'assets/papers/jn-9-cn-a-huaiyin-mid-2025/m1_chart.png', '四（一）材料一：2019年全国大、中城市主要固体废物产生量抽样调查（万吨）环形图', 460);
+  setImg('cn9a_hy_mid_25_q23',      'assets/papers/jn-9-cn-a-huaiyin-mid-2025/q23_blackboard.png', '第23题写作材料：黑板上的数学公式与“积跬步以至千里，积怠惰以致深渊。”名言图', 520);
+
+  // #537 jn-9-eng-a-huaiyin-mid-2025 (6 PNGs)
+  setImg('eng9a_hy_mid_25_read_a', 'assets/papers/jn-9-eng-a-huaiyin-mid-2025/read_a.png', '阅读理解A篇配图：点读笔（Reading Pen）、拖地机器人（Mopping Robot）、电动洗脚盆（Electric Foot Basin）', 640);
+  setImg('eng9a_hy_mid_25_q76',    'assets/papers/jn-9-eng-a-huaiyin-mid-2025/q76.png',    '第76题情境运用配图：女孩手持“单词卡”学习生词', 320);
+  setImg('eng9a_hy_mid_25_q77',    'assets/papers/jn-9-eng-a-huaiyin-mid-2025/q77.png',    '第77题情境运用配图：中国邮政营业厅与邮筒', 320);
+  setImg('eng9a_hy_mid_25_q78',    'assets/papers/jn-9-eng-a-huaiyin-mid-2025/q78.png',    '第78题情境运用配图：一家人春节燃放烟花庆祝新年', 320);
+  setImg('eng9a_hy_mid_25_q79',    'assets/papers/jn-9-eng-a-huaiyin-mid-2025/q79.png',    '第79题情境运用配图：青少年双臂交叉拒绝吸烟与禁止吸烟标志', 320);
+  setImg('eng9a_hy_mid_25_q80',    'assets/papers/jn-9-eng-a-huaiyin-mid-2025/q80.png',    '第80题情境运用配图：茶农在茶山采摘“茶叶”', 320);
+
+  // #538 jn-9-eng-a-pingyin-mid-2025 (9 PNGs)
+  setImg('eng9a_py_mid_25_read_a', 'assets/papers/jn-9-eng-a-pingyin-mid-2025/read_a.png', '阅读理解A篇配图：General\'s Fried Chicken 炸鸡盒实景图', 260);
+  setImg('eng9a_py_mid_25_read_b', 'assets/papers/jn-9-eng-a-pingyin-mid-2025/read_b.png', '阅读理解B篇配图：学生在书法教室伏案练习毛笔书法场景图', 280);
+  setImg('eng9a_py_mid_25_read_d', 'assets/papers/jn-9-eng-a-pingyin-mid-2025/read_d.png', '阅读理解D篇配图：龙虾黑白插画', 300);
+  setImg('eng9a_py_mid_25_fill',   'assets/papers/jn-9-eng-a-pingyin-mid-2025/fill_solar.png', '阅读填空配图：太阳能电池板与风力发电装置实景图', 260);
+  setImg('eng9a_py_mid_25_q76',    'assets/papers/jn-9-eng-a-pingyin-mid-2025/q76.png', '第76题情景图：两人围坐桌前对弈中国象棋场景', 220);
+  setImg('eng9a_py_mid_25_q77',    'assets/papers/jn-9-eng-a-pingyin-mid-2025/q77.png', '第77题情景图：男孩坐在沙发上观看电视节目场景', 240);
+  setImg('eng9a_py_mid_25_q78',    'assets/papers/jn-9-eng-a-pingyin-mid-2025/q78.png', '第78题情景图：Jack 过去矮小与现在高大的身高对比插画', 210);
+  setImg('eng9a_py_mid_25_q79',    'assets/papers/jn-9-eng-a-pingyin-mid-2025/q79.png', '第79题情景图：男孩手持画笔/毛笔在桌前作画写字、女孩手拿纸张交流场景', 230);
+  setImg('eng9a_py_mid_25_q80',    'assets/papers/jn-9-eng-a-pingyin-mid-2025/q80.png', '第80题情景图：包含 Long Street、Center Street、Bridge Street 与 Hospital 的街区指路地图', 210);
+
+  // #539 jn-9-math-a-pingyin-mid-2025 (18 PNGs)
+  setImg('math9a_py_mid_25_q1_stem', 'assets/papers/jn-9-math-a-pingyin-mid-2025/q1_stem.png', '第1题题干图：古人上马石实物图①及几何体示意图②（标注正面方向）', 360);
+  setImg('math9a_py_mid_25_q1_a',    'assets/papers/jn-9-math-a-pingyin-mid-2025/q1_a.png',    '第1题选项A：L形主视图', 110);
+  setImg('math9a_py_mid_25_q1_b',    'assets/papers/jn-9-math-a-pingyin-mid-2025/q1_b.png',    '第1题选项B：中间为实线的竖直矩形左视图', 90);
+  setImg('math9a_py_mid_25_q1_c',    'assets/papers/jn-9-math-a-pingyin-mid-2025/q1_c.png',    '第1题选项C：中间为虚线的竖直矩形右视图', 90);
+  setImg('math9a_py_mid_25_q1_d',    'assets/papers/jn-9-math-a-pingyin-mid-2025/q1_d.png',    '第1题选项D：中间为竖直实线的横向矩形俯视图', 120);
+  setImg('math9a_py_mid_25_q2',      'assets/papers/jn-9-math-a-pingyin-mid-2025/q2.png',      '第2题图：平行线 AB // CD // EF 被两条直线所截示意图', 250);
+  setImg('math9a_py_mid_25_q8',      'assets/papers/jn-9-math-a-pingyin-mid-2025/q8.png',      '第8题图：平行四边形 ABCD 边 AD 上取点 E，BE 延长交 CD 延长线于 F', 240);
+  setImg('math9a_py_mid_25_q9',      'assets/papers/jn-9-math-a-pingyin-mid-2025/q9.png',      '第9题图：点光源 O 经胶片 AB 投射至平行屏幕 CD 的中心投影示意图', 330);
+  setImg('math9a_py_mid_25_q10',     'assets/papers/jn-9-math-a-pingyin-mid-2025/q10.png',     '第10题图：正方形 ABCD 中 E 为 BC 中点、EF=ED、FG⊥ED 几何综合图', 280);
+  setImg('math9a_py_mid_25_q12',     'assets/papers/jn-9-math-a-pingyin-mid-2025/q12.png',     '第12题图：左右托盘分别放有 20g 和 70g 物品的倾斜天平示意图', 260);
+  setImg('math9a_py_mid_25_q14',     'assets/papers/jn-9-math-a-pingyin-mid-2025/q14.png',     '第14题图：Rt△ABC 尺规作 AB 垂直平分线 MN 及等腰 △ADE 示意图', 270);
+  setImg('math9a_py_mid_25_q15',     'assets/papers/jn-9-math-a-pingyin-mid-2025/q15.png',     '第15题图：反比例函数 y=k/x 图象与直角三角形 ABC 交于 C、D、E 点', 260);
+  setImg('math9a_py_mid_25_q18',     'assets/papers/jn-9-math-a-pingyin-mid-2025/q18.png',     '第18题图：△ABC 中 D 为 BC 上一点且 ∠CAD=∠B', 270);
+  setImg('math9a_py_mid_25_q21',     'assets/papers/jn-9-math-a-pingyin-mid-2025/q21.png',     '第21题图：平面直角坐标系网格中的位似图形 △OAB 与 △O₁A₁B₁', 380);
+  setImg('math9a_py_mid_25_q22',     'assets/papers/jn-9-math-a-pingyin-mid-2025/q22.png',     '第22题图：学生注意力指标数 y 随学习时间 x 变化的分段函数图象（AB、BC、CD）', 320);
+  setImg('math9a_py_mid_25_q23',     'assets/papers/jn-9-math-a-pingyin-mid-2025/q23.png',     '第23题图：利用标杆 AB 测量大楼 CD 高度示意图及备用图', 560);
+  setImg('math9a_py_mid_25_q24',     'assets/papers/jn-9-math-a-pingyin-mid-2025/q24.png',     '第24题图：正比例函数 y=x 与反比例函数 y=k/x 综合压轴图1及图2', 520);
+  setImg('math9a_py_mid_25_q25',     'assets/papers/jn-9-math-a-pingyin-mid-2025/q25.png',     '第25题图：正方形与矩形手拉手相似压轴图1、图2及图3', 620);
+
+  // #540 jn-9-math-a-shiyan-mid-2025 (18 PNGs)
+  setImg('math9a_sycz_mid_25_q1',  'assets/papers/jn-9-math-a-shiyan-mid-2025/q1.png',  '第1题图：Rt△ABC中∠A=90°几何示意图', 210);
+  setImg('math9a_sycz_mid_25_q3',  'assets/papers/jn-9-math-a-shiyan-mid-2025/q3.png',  '第3题图：平行线l₁∥l₂∥l₃分线段成比例示意图', 220);
+  setImg('math9a_sycz_mid_25_q7',  'assets/papers/jn-9-math-a-shiyan-mid-2025/q7.png',  '第7题图：五边形ABCDE延长BA、BC交直线DE于M、N的相似三角形图', 220);
+  setImg('math9a_sycz_mid_25_q8',  'assets/papers/jn-9-math-a-shiyan-mid-2025/q8.png',  '第8题图：测角仪与皮尺测量桥拱顶离水面高度EF示意图', 360);
+  setImg('math9a_sycz_mid_25_q9',  'assets/papers/jn-9-math-a-shiyan-mid-2025/q9.png',  '第9题图：四边形ABCD中∠ABC=∠ADC=90°及中点M、N几何图', 210);
+  setImg('math9a_sycz_mid_25_q10', 'assets/papers/jn-9-math-a-shiyan-mid-2025/q10.png', '第10题图：双曲线y₁、y₂与直线AB交于点A、B、C、D、E示意图', 240);
+  setImg('math9a_sycz_mid_25_q13', 'assets/papers/jn-9-math-a-shiyan-mid-2025/q13.png', '第13题图：人字梯ABC与底角α示意图', 200);
+  setImg('math9a_sycz_mid_25_q14', 'assets/papers/jn-9-math-a-shiyan-mid-2025/q14.png', '第14题图：反比例函数y=4/x与y=-2/x及Rt△AOB示意图', 250);
+  setImg('math9a_sycz_mid_25_q15', 'assets/papers/jn-9-math-a-shiyan-mid-2025/q15.png', '第15题图：正方形ABCD中点E、F及BF延长线交AE于G、交CD延长线于M的几何图', 320);
+  setImg('math9a_sycz_mid_25_q17', 'assets/papers/jn-9-math-a-shiyan-mid-2025/q17.png', '第17题图：正方形ABCD边BC、CD上的点E、F及△ABE与△ECF示意图', 210);
+  setImg('math9a_sycz_mid_25_q18', 'assets/papers/jn-9-math-a-shiyan-mid-2025/q18.png', '第18题图：平面直角坐标系网格中的△ABC作图图', 340);
+  setImg('math9a_sycz_mid_25_q19', 'assets/papers/jn-9-math-a-shiyan-mid-2025/q19.png', '第19题图：△ABC与内接平行四边形BFED几何图', 250);
+  setImg('math9a_sycz_mid_25_q20', 'assets/papers/jn-9-math-a-shiyan-mid-2025/q20.png', '第20题图：登山坡角α=16°与缆车仰角β=37°示意图', 280);
+  setImg('math9a_sycz_mid_25_q21', 'assets/papers/jn-9-math-a-shiyan-mid-2025/q21.png', '第21题图：直线y=kx+b与双曲线y=m/x(x<0)交于A、B两点及△ABO示意图', 250);
+  setImg('math9a_sycz_mid_25_q22', 'assets/papers/jn-9-math-a-shiyan-mid-2025/q22.png', '第22题图：串联滑动变阻器调光实验电路图与函数y=12/(x+2)(x≥0)坐标系网格图', 520);
+  setImg('math9a_sycz_mid_25_q23', 'assets/papers/jn-9-math-a-shiyan-mid-2025/q23.png', '第23题图：知识竞赛成绩等第分布扇形统计图（A、B、C占44%、D占6%）', 220);
+  setImg('math9a_sycz_mid_25_q24', 'assets/papers/jn-9-math-a-shiyan-mid-2025/q24.png', '第24题图与备用图：直线y=-x+b与反比例函数y=k/x交于点A、x轴交于点B示意图', 540);
+  setImg('math9a_sycz_mid_25_q25', 'assets/papers/jn-9-math-a-shiyan-mid-2025/q25.png', '第25题图1、图2与图3：矩形ABCD中∠MAN=60°及AM垂直平分线综合探究图', 580);
+
+  // #544 jn-9-cn-a-jiaxuan-mid-2025 (1 PNGs)
+  setImg('cn9a_jx_mid_25_m1_poster', 'assets/papers/jn-9-cn-a-jiaxuan-mid-2025/m1_poster.png', '四（一）材料一：2024年“中国航天日”宣传海报（极目楚天·共襄星汉）', 260);
 })();
