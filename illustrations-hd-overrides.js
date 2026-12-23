@@ -8264,4 +8264,24 @@
   setImg('chem9b_cq_ym2_26_q18',  'assets/exams/chem9b-cq-ym2-2026/q18.png',  '第18题图：实验室气体制备、净化、干燥、收集与性质检验部分仪器A~F示意图', 640);
   setImg('chem9b_cq_ym2_26_q19',  'assets/exams/chem9b-cq-ym2-2026/q19.png',  '第19题图：上方为竹麻古法造纸工艺流程图；下方为不纯Na₂CO₃固体样品杂质成分推断实验流程图', 660);
   setImg('chem9b_cq_ym2_26_q20',  'assets/exams/chem9b-cq-ym2-2026/q20.png',  '第20题图：上方为盐湖卤水提镁制碳酸锂转化流程图1与NaCl/LiCl溶解度曲线图2；下方为实验室模拟海水制镁实验流程图（25g样品+60g水+100g氢氧化钠溶液→173.4g滤液）', 660);
+
+  // #412 jn-9-cn-b-gangcheng-ym2-2026 (1 PNGs)
+  setImg('cn9b_gc_ym2_26_mat1_chart', 'assets/exams/cn9b-gc-ym2-2026/mat1_chart.png', '材料一配图：不同年龄段的内卷感知与幸福感知折线统计图（评选得分满分100分，13-28岁/29-44岁/45-60岁/61-79岁；整体幸福感64.6/69.2/73.6/73.6、心里韧性54.3/61.1/63.2/63.9、内卷感知55.5/52.2/52.6/51.7）', 460);
+
+  // #414 jn-9-cn-b-jiyang-ym2-2026 (2 PNGs)
+  setImg('cn9b_jy_ym2_26_q4_comic', 'assets/exams/cn9b-jy-ym2-2026/q4_comic.png', '第4题原卷配图：双格漫画——左格学生手捧标有“人工智能AI”的手机感叹“一键生成，完美答案”；右格老师站在桌旁说“你作业完成得很好，来讲讲思路吧”，学生面对空白练习本挠头犯难', 480);
+  setImg('cn9b_jy_ym2_26_m2_hh200', 'assets/exams/cn9b-jy-ym2-2026/m2_hh200.png', '四（一）材料二原卷配图：我国自主研制的HH-200大型商用无人运输系统首飞飞行实景灰阶图', 280);
+
+  // #415 jn-9-cn-b-shanghe-ym1-2026 (1 PNGs)
+  setImg('cn9b_sh_ym1_26_q4_liqingzhao', 'assets/exams/cn9b-sh-ym1-2026/q4_liqingzhao.png', '第4题图：高达12米的李清照“荷间醉梦”主题花灯水上倒影原卷配图', 360);
+
+  // #416 jn-9-cn-b-pingyin-ym1-2026 (1 PNGs)
+  setImg('cn9b_py_ym1_26_q5_logo', 'assets/exams/cn9b-py-ym1-2026/q5_logo.png', '第5题原卷配图：“书籍点亮人生”主题活动宣传标志（毛笔书写的三个“人”字形似打开的书构成“众”字，左侧点缀繁体“書”字印章）', 320);
+
+  // #417 jn-9-cn-b-shanghe-ym2-2026 (1 PNGs)
+  setImg('cn9b_sh_ym2_26_q19_hail', 'assets/exams/cn9b-sh-ym2-2026/q19_hail.png', '第19题图：冰雹在积雨云中的生长机制示意图（低层暖湿空气积聚、冷空气触发、剧烈上升气流、0℃冻结层与-20℃/-40℃高空反复上下翻滚形成直径5cm巨大冰雹坠落嵩明受灾区域）', 620);
+
+  // #418 jn-9-cn-b-jiyang-ym1-2026 (2 PNGs)
+  setImg('cn9b_jy_ym1_26_q5_comic', 'assets/exams/cn9b-jy-ym1-2026/q5_comic.png', '第5题原卷配图：漫画《清明“新”俗》——墓地里爷爷面带悲伤正在焚烧纸钱祭祖，孙子表情严肃手捧鲜花对爷爷说“爷爷，用鲜花更好！”', 360);
+  setImg('cn9b_jy_ym1_26_m2_qianxuesen', 'assets/exams/cn9b-jy-ym1-2026/m2_qianxuesen.png', '四（一）材料二原卷配图：《钱学森弹道示意图》——展示地球弧面、大气层虚线边界、点火、关机点、“助推—滑翔”实线弹道与攻击点', 520);
 })();

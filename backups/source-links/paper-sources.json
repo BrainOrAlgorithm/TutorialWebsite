@@ -5612,5 +5612,122 @@
         "sourceUrls":  [
                            "https://www.xiaohongshu.com/discovery/item/6a1fece1000000003502fb8b"
                        ]
+    },
+    {
+        "index":  409,
+        "id":  "jn-9-cn-a-gangcheng-mid-2026",
+        "title":  "2026年11月济南市钢城区九年级上学期期中语文真题卷（2026-2027学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "钢城区",
+        "file":  "papers/jn-9-cn-a-gangcheng-mid-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6af1bc9e000000002c01f1b1"
+                       ]
+    },
+    {
+        "index":  410,
+        "id":  "jn-9-cn-b-licheng-ym2-2026",
+        "title":  "2026年5月济南市历城区九年级中考二模语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-cn-b-licheng-ym2-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+
+                       ]
+    },
+    {
+        "index":  411,
+        "id":  "jn-9-cn-b-gangcheng-ym2-2026",
+        "title":  "2026年5月济南市钢城区九年级中考二模语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "钢城区",
+        "file":  "papers/jn-9-cn-b-gangcheng-ym2-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+
+                       ]
+    },
+    {
+        "index":  412,
+        "id":  "jn-9-cn-b-jiyang-ym2-2026",
+        "title":  "2026年5月济南市济阳区九年级中考二模语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "济阳区",
+        "file":  "papers/jn-9-cn-b-jiyang-ym2-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+
+                       ]
+    },
+    {
+        "index":  413,
+        "id":  "jn-9-cn-b-shanghe-ym1-2026",
+        "title":  "2026年4月济南市商河县九年级中考一模语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "商河县",
+        "file":  "papers/jn-9-cn-b-shanghe-ym1-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+
+                       ]
+    },
+    {
+        "index":  414,
+        "id":  "jn-9-cn-b-pingyin-ym1-2026",
+        "title":  "2026年4月济南市平阴县九年级中考一模语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "平阴县",
+        "file":  "papers/jn-9-cn-b-pingyin-ym1-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+
+                       ]
+    },
+    {
+        "index":  415,
+        "id":  "jn-9-cn-b-shanghe-ym2-2026",
+        "title":  "2026年5月济南市商河县九年级中考二模语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "商河县",
+        "file":  "papers/jn-9-cn-b-shanghe-ym2-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+
+                       ]
+    },
+    {
+        "index":  416,
+        "id":  "jn-9-cn-b-jiyang-ym1-2026",
+        "title":  "2026年4月济南市济阳区九年级中考一模语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "济阳区",
+        "file":  "papers/jn-9-cn-b-jiyang-ym1-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+
+                       ]
+    },
+    {
+        "index":  417,
+        "id":  "jn-9-cn-b-pingyin-ym3-2026",
+        "title":  "2026年5月济南市平阴县九年级中考三模语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "平阴县",
+        "file":  "papers/jn-9-cn-b-pingyin-ym3-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+
+                       ]
     }
 ]
