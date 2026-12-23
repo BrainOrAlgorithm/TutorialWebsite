@@ -9068,4 +9068,20 @@
   setImg('v-tq8bpm24-q30',   'assets/papers/jn-8-phy-b-tianqiao-mid-2024/q30.png',   '第30题图：U形管液体压强计探究液体内部压强特点实验图（图A至图F）', 680);
   setImg('v-tq8bpm24-q31',   'assets/papers/jn-8-phy-b-tianqiao-mid-2024/q31.png',   '第31题图：上方为探究影响浮力大小因素图甲与图乙（1～5）；下方为探究阿基米德原理实验步骤图A～D', 660);
   setImg('v-tq8bpm24-q32',   'assets/papers/jn-8-phy-b-tianqiao-mid-2024/q32.png',   '第32题图：探究杠杆平衡条件实验图甲（调平前）与图乙（水平平衡挂钩码）', 560);
+
+  // #473 jn-8-cn-a-laiwu-mid-2026 (2 PNGs)
+  setImg('v-lw8acnm26-q5', 'assets/papers/jn-8-cn-a-laiwu-mid-2026/q5.png', '第5题图表：“亚运会获奖运动员关注维度人数占比”七、八、九年级柱状统计图', 520);
+  setImg('v-lw8acnm26-m4', 'assets/papers/jn-8-cn-a-laiwu-mid-2026/m4.png', '材料四图表：《关于落实职工带薪休假促进旅游出行的调查分析表》三组水平占比条形图', 480);
+
+  // #474 jn-8-cn-a-licheng-mid-2026 (1 PNGs)
+  setImg('cn8a_lc_mid_26_m1_obs', 'assets/papers/jn-8-cn-a-licheng-mid-2026/m1_obs.png', '四（一）材料一配图：四类天地空气象观测设备示意图（风云气象卫星每5分钟传回“大气CT影像图”、探空气球每12小时升空采集垂直气象数据、540多部天气雷达每6分钟更新回波图捕捉云滴和雨滴、7.6万多个地面自动气象站实时监测温湿度与风速等数据）', 660);
+
+  // #475 jn-8-cn-a-shizhong-mid-2026 (1 PNGs)
+  setImg('cn8a_sz_mid_26_m1_chart', 'assets/papers/jn-8-cn-a-shizhong-mid-2026/m1_chart.png', '材料一柱状图：“成为中国人”话题海外网络平台月均播放量增长趋势（2025年4月0.3亿次至2026年3月40亿次）', 520);
+
+  // #476 jn-9-cn-a-gaoxin-dec-2025 (1 PNGs)
+  setImg('v-gx9acn25-q5', 'assets/papers/jn-9-cn-a-gaoxin-dec-2025/q5.png', '第5题原卷配图：图表1《人们庆祝传统节日方式》（十年前与十年后比例对比柱状图）与图表2《庆祝传统节日的意义（可多选）》（扇形统计图）', 620);
+
+  // #478 jn-8-cn-a-tianqiao-mid-2026 (1 PNGs)
+  setImg('jn-8-cn-a-tianqiao-mid-2026:m2_chart', 'assets/papers/jn-8-cn-a-tianqiao-mid-2026/fig_m2_chart.png', '材料二图表：2021—2026年中国人形机器人产业规模及预测（产业规模柱状图与增长率折线图）', 520);
 })();
