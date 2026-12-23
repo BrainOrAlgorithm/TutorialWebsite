@@ -18,7 +18,7 @@
 
   // ==================== 试卷信息 ====================
   const GRADES = ["七年级", "八年级", "九年级", "高一", "高二", "高三"];
-  const SUBJECTS = ["数学", "英语", "语文", "物理", "化学", "历史", "地理", "生物"];
+  const SUBJECTS = ["数学", "英语", "语文", "物理", "化学", "历史", "道法", "地理", "生物"];
   const TYPES = [["mid", "期中"], ["final", "期末"], ["mock", "一模二模"], ["zk", "中考真题"], ["other", "月考和单元"]];
   const DISTRICTS = ["历下区", "市中区", "槐荫区", "天桥区", "历城区", "高新区", "章丘区", "长清区", "莱芜区", "济阳区", "钢城区", "商河县", "平阴县", "济南市统考"];
   const districtsOf = (p) => (Array.isArray(p.districts) && p.districts.length ? p.districts : String(p.district || "").split(/[\/、&·，,]+/)).map((d) => { const v = String(d).trim(); return v === "济南市" || v === "济南统考" ? "济南市统考" : v; }).filter(Boolean);
@@ -52,12 +52,12 @@
     m = { month: dm, type: typeOf(p), ds: districtsOf(p), title: rowTitle(p) };
     const g = p.grade, gi = GRADES.indexOf(g), num = ["7", "8", "9"][gi] || "", cn = ["七", "八", "九"][gi] || g, cz = ["初一", "初二", "初三"][gi] || g;
     const down = mo >= 2 && mo <= 7, term = down ? "下" : "上", yy = String(y).slice(2);
-    const base = [p.title, p.shortTitle, p.schoolYear, p.examDate, p.examType, p.term, p.subject, g, m.ds.join(" "), m.ds.map((d) => d.replace(/[区县]$/, "")).join(" "), cz, `${cn}${term}`, `${cz}${term}`, `${num}${term}`, `${g}${term}学期`, `${y}年${mo}月`, `${y}.${mo}`, `${yy}.${mo}`, `${y}.${String(mo).padStart(2, "0")}`, `${yy}.${String(mo).padStart(2, "0")}`, `${y}年`, (TYPES.find((t) => t[0] === m.type) || [])[1]].join(" ").toLowerCase();
+    const base = [p.title, p.shortTitle, p.schoolYear, p.examDate, p.examType, p.term, p.subject, p.subject === "道法" ? "道德与法治 政治" : "", g, m.ds.join(" "), m.ds.map((d) => d.replace(/[区县]$/, "")).join(" "), cz, `${cn}${term}`, `${cz}${term}`, `${num}${term}`, `${g}${term}学期`, `${y}年${mo}月`, `${y}.${mo}`, `${yy}.${mo}`, `${y}.${String(mo).padStart(2, "0")}`, `${yy}.${String(mo).padStart(2, "0")}`, `${y}年`, (TYPES.find((t) => t[0] === m.type) || [])[1]].join(" ").toLowerCase();
     m.hay = base + " " + base.replace(/[\s·\-—_,，、。()（）\[\]【】]/g, "");
     meta.set(p.id, m);
     return m;
   }
-  const WORDS = /历下|市中|槐荫|天桥|历城|高新|章丘|莱芜|商河|济阳|长清|钢城|平阴|育英|稼轩|东南片区|济南|[七八九]年级|[七八九][上下]|初[一二三][上下]?|高[一二三]|[上下]学期|[上下]册|英语|数学|物理|语文|化学|生物|地理|历史|期中|期末|[一二三]模|模拟|适应性|中考|月考|统考|单元|u\d+|(?:20)?2\d\.\d{1,2}|20\d\d年?|\d{1,2}月/g;
+  const WORDS = /历下|市中|槐荫|天桥|历城|高新|章丘|莱芜|商河|济阳|长清|钢城|平阴|育英|稼轩|东南片区|济南|[七八九]年级|[七八九][上下]|初[一二三][上下]?|高[一二三]|[上下]学期|[上下]册|英语|数学|物理|语文|化学|生物|地理|历史|道德与法治|道法|政治|期中|期末|[一二三]模|模拟|适应性|中考|月考|统考|单元|u\d+|(?:20)?2\d\.\d{1,2}|20\d\d年?|\d{1,2}月/g;
   function matches(hay, kw) {
     const norm = kw.toLowerCase().replace(/([789])(?=年级|上|下)/g, (m) => ({ 7: "七", 8: "八", 9: "九" }[m])).replace(/初中|真题|试题|试卷|卷子/g, " ");
     return norm.split(/[\s,，、+/]+/).filter(Boolean).every((tk) => {

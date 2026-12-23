@@ -115,7 +115,7 @@ img, svg { max-width: 100%; }
 .prow + .prow { border-top: 1px solid var(--line); }
 .prow:hover { background: var(--soft); }
 .subj { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 11px; font-size: 14px; font-weight: 600; background: color-mix(in srgb, var(--c, #6f7889) 11%, var(--card)); color: color-mix(in srgb, var(--c, #6f7889) 82%, var(--ink)); }
-.s-数学 { --c: #2563d6; } .s-英语 { --c: #0f8a63; } .s-语文 { --c: #b4482f; } .s-物理 { --c: #7650c9; } .s-化学 { --c: #b06a00; } .s-生物 { --c: #4d8a1f; } .s-历史 { --c: #8a5a35; } .s-地理 { --c: #18808f; }
+.s-数学 { --c: #2563d6; } .s-英语 { --c: #0f8a63; } .s-语文 { --c: #b4482f; } .s-物理 { --c: #7650c9; } .s-化学 { --c: #b06a00; } .s-生物 { --c: #4d8a1f; } .s-历史 { --c: #8a5a35; } .s-地理 { --c: #18808f; } .s-道法 { --c: #be185d; }
 .prow h3 { font-size: 16.5px; line-height: 1.45; font-weight: 600; }
 .prow h3 a { color: var(--ink); } .prow h3 a::after { content: ""; position: absolute; inset: 0; }
 .prow:hover h3 a { color: var(--brand); }

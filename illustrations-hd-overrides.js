@@ -9145,4 +9145,91 @@
   // #483 jn-9-cn-a-jinan-fin-2025 (2 PNGs)
   setImg('jn-9-cn-a-jinan-fin-2025:q4_charts', 'assets/papers/jn-9-cn-a-jinan-fin-2025/q4_charts.png', '第4题原卷双统计图表：左图为《学生参加红色研学活动情况》扇形统计图（了解且参加过24.52%、了解但没参加过35.33%、不了解且没参加过40.15%），右图为《学生对红色研学活动的态度》柱状统计图（十分期待65.35%、比较期待26.41%、一般8.24%、不期待0%）', 620);
   setImg('jn-9-cn-a-jinan-fin-2025:m2_chart', 'assets/papers/jn-9-cn-a-jinan-fin-2025/m2_chart.png', '材料二原卷图表：《2021—2026年中国人形机器人产业规模及预测》柱折组合图（2021—2026E规模分别为15.7、12.0、39.1、92.1、166.3、243.2亿元，增长率分别为23.50%、33.60%、85.70%、135.90%、80.60%、46.20%）', 520);
+
+  // #484 jn-9-his-a-licheng-mid-2026 (7 PNGs)
+  setImg('jn-9-his-a-licheng-mid-2026:q1', 'assets/papers/jn-9-his-a-licheng-mid-2026/q1.png', '第1题原卷配图：古埃及金字塔、两河流域乌尔金字形神塔、古罗马金字塔陵墓与玛雅人羽蛇神金字塔四幅实物照片及文字说明对照表', 680);
+  setImg('jn-9-his-a-licheng-mid-2026:q12', 'assets/papers/jn-9-his-a-licheng-mid-2026/q12.png', '第12题原卷配图：近代欧洲殖民国家“三角贸易”路线示意图（美洲、欧洲、非洲，出程手工业品、中程待填方框、归程金银或特产）', 320);
+  setImg('jn-9-his-a-licheng-mid-2026:q13', 'assets/papers/jn-9-his-a-licheng-mid-2026/q13.png', '第13题原卷配图：校本教材《欧洲百年》部分目录（第一章圈地运动、第二章人文主义、第三章扬帆出海、第四章血腥罪恶）', 520);
+  setImg('jn-9-his-a-licheng-mid-2026:q17', 'assets/papers/jn-9-his-a-licheng-mid-2026/q17.png', '第17题原卷配图：英国资产阶级革命、美国独立战争与法国大革命三圆交集“影响”示意图', 260);
+  setImg('jn-9-his-a-licheng-mid-2026:q19', 'assets/papers/jn-9-his-a-licheng-mid-2026/q19.png', '第19题原卷配图：19世纪英国和爱尔兰“叫醒工”用短棍敲门与长杆敲窗叫醒工人起床上班的两幅历史黑白照片', 460);
+  setImg('jn-9-his-a-licheng-mid-2026:q26_1', 'assets/papers/jn-9-his-a-licheng-mid-2026/q26_1.png', '第26(1)题原卷配图：图1《新航路开辟示意图》（含迪亚士、达·伽马、哥伦布1492年及麦哲伦船队航行路线图例与待答航线A、B）', 640);
+  setImg('jn-9-his-a-licheng-mid-2026:q26_2', 'assets/papers/jn-9-his-a-licheng-mid-2026/q26_2.png', '第26(2)题原卷配图：材料二三幅历史地图（图2《文艺复兴运动示意图》、图3《新航路开辟后人口的迁徙和物种的传播》、图4《18世纪中期欧洲国家的殖民地示意图》）', 680);
+
+  // #485 jn-9-df-a-licheng-mid-2026 (2 PNGs)
+  setImg('v-lc9adf26-q12', 'assets/papers/jn-9-df-a-licheng-mid-2026/q12.png', '第12题原卷漫画：两名佩戴安全帽的工程人员手持规划图纸考察老旧小区，左上角配文“我国将新增实施100万套城中村改造和危旧房改造”', 360);
+  setImg('v-lc9adf26-q25', 'assets/papers/jn-9-df-a-licheng-mid-2026/q25.png', '第25题原卷漫画：左侧拟人化法典书《城市居民委员会组织法》手持写有“健全基层自治、推进民主协商、依法化解纠纷”的盾牌，指向右侧“人民调解委员会”窗口前在“调解民间纠纷”“社会力量参与社区服务”引导下握手言和的居民', 400);
+
+  // #486 jn-9-his-a-huaiyin-mid-2026 (10 PNGs)
+  setImg('v-hy9ahm26-q1',     'assets/papers/jn-9-his-a-huaiyin-mid-2026/q1.png',     '第1题图1：《汉谟拉比法典》石柱', 170);
+  setImg('v-hy9ahm26-q4-a',   'assets/papers/jn-9-his-a-huaiyin-mid-2026/q4_a.png',   '第4题选项A：建筑遗址历史照片', 185);
+  setImg('v-hy9ahm26-q4-b',   'assets/papers/jn-9-his-a-huaiyin-mid-2026/q4_b.png',   '第4题选项B：古代文学名著书影', 160);
+  setImg('v-hy9ahm26-q4-c',   'assets/papers/jn-9-his-a-huaiyin-mid-2026/q4_c.png',   '第4题选项C：古代建筑遗址历史照片', 180);
+  setImg('v-hy9ahm26-q4-d',   'assets/papers/jn-9-his-a-huaiyin-mid-2026/q4_d.png',   '第4题选项D：古代雕塑作品照片', 150);
+  setImg('v-hy9ahm26-q10',    'assets/papers/jn-9-his-a-huaiyin-mid-2026/q10.png',    '第10题图2：“西欧经济和社会的发展”专题思维导图', 520);
+  setImg('v-hy9ahm26-q14',    'assets/papers/jn-9-his-a-huaiyin-mid-2026/q14.png',    '第14题图3：1775—1783年美国独立战争时间轴', 520);
+  setImg('v-hy9ahm26-q25',    'assets/papers/jn-9-his-a-huaiyin-mid-2026/q25.png',    '第25题图4：第二次工业革命新式交通工具（早期汽车与飞机）', 440);
+  setImg('v-hy9ahm26-q26-f5', 'assets/papers/jn-9-his-a-huaiyin-mid-2026/q26_f5.png', '第26题图5：全彩《新航路开辟示意图》（含①②③④航线及图例）', 620);
+  setImg('v-hy9ahm26-q29-m2', 'assets/papers/jn-9-his-a-huaiyin-mid-2026/q29_m2.png', '第29题材料二史料①：贵族宣读“解放”农奴的法令', 280);
+
+  // #487 jn-9-his-a-changqing-mid-2026 (11 PNGs)
+  setImg('v-cq9ahism26-q7-a',   'assets/papers/jn-9-his-a-changqing-mid-2026/q7_a.png',   '第7题选项A人物肖像图', 150);
+  setImg('v-cq9ahism26-q7-b',   'assets/papers/jn-9-his-a-changqing-mid-2026/q7_b.png',   '第7题选项B人物肖像图', 150);
+  setImg('v-cq9ahism26-q7-c',   'assets/papers/jn-9-his-a-changqing-mid-2026/q7_c.png',   '第7题选项C人物肖像图', 150);
+  setImg('v-cq9ahism26-q7-d',   'assets/papers/jn-9-his-a-changqing-mid-2026/q7_d.png',   '第7题选项D人物肖像图', 150);
+  setImg('v-cq9ahism26-q10',    'assets/papers/jn-9-his-a-changqing-mid-2026/q10.png',    '第10题折线图：1519—1630年墨西哥中部印第安人人口变化情况（单位：万人）', 420);
+  setImg('v-cq9ahism26-q13',    'assets/papers/jn-9-his-a-changqing-mid-2026/q13.png',    '第13题图：美国现行流通的1美元纸币正面图案及说明（乔治·华盛顿肖像与V形环绕的13颗星星）', 480);
+  setImg('v-cq9ahism26-q15',    'assets/papers/jn-9-his-a-changqing-mid-2026/q15.png',    '第15题图：世界近代史早期资产阶级革命历史场景图', 260);
+  setImg('v-cq9ahism26-q17',    'assets/papers/jn-9-his-a-changqing-mid-2026/q17.png',    '第17题组图：威廉和玛丽加冕、波士顿倾茶事件、攻占巴士底狱、路易十六被处死', 640);
+  setImg('v-cq9ahism26-q24',    'assets/papers/jn-9-his-a-changqing-mid-2026/q24.png',    '第24题时间轴：俄国发展之路（建立统一国家—①1697—逐步近代化—②1861—走向资本主义—③1917—建立社会主义）', 660);
+  setImg('v-cq9ahism26-q26-m2', 'assets/papers/jn-9-his-a-changqing-mid-2026/q26_m2.png', '第26题材料二配图：图1美国设立哥伦布日、图2智利示威者抗议哥伦布日', 580);
+  setImg('v-cq9ahism26-q29',    'assets/papers/jn-9-his-a-changqing-mid-2026/q29.png',    '第29题探究材料三组图片：第一组瓦特改进的蒸汽机与斯蒂芬森试验蒸汽机车、第二组工人砸毁机器与英国宪章运动中的群众集会、第三组马克思与《共产党宣言》书影', 520);
+
+  // #488 jn-9-df-a-changqing-mid-2026 (2 PNGs)
+  setImg('df9a_cq_mid_26_q21', 'assets/papers/jn-9-df-a-changqing-mid-2026/q21_history.png', '第21题原卷组图：纪念船、开国大典、十一届三中全会、天宫空间站四幅历史照片及图注', 680);
+  setImg('df9a_cq_mid_26_q27', 'assets/papers/jn-9-df-a-changqing-mid-2026/q27_six_principles.png', '第27题原卷示意图：“六个必须坚持”（1必须坚持人民至上、2必须坚持自信自立、3必须坚持守正创新、4必须坚持问题导向、5必须坚持系统观念、6必须坚持胸怀天下）', 520);
+
+  // #489 jn-9-his-a-shizhong-fin-2026 (8 PNGs)
+  setImg('v-sz9ahisf26-q1',     'assets/papers/jn-9-his-a-shizhong-fin-2026/q1.png',     '第1题图1资料卡：主要内容（政治：推行县制；经济：鼓励耕织；军事：奖励军功）', 320);
+  setImg('v-sz9ahisf26-q4',     'assets/papers/jn-9-his-a-shizhong-fin-2026/q4.png',     '第4题文物组图：图2小篆体十二字砖、图3“半两”青铜钱及钱范、图4铜量', 580);
+  setImg('v-sz9ahisf26-q7',     'assets/papers/jn-9-his-a-shizhong-fin-2026/q7.png',     '第7题图5：南北朝时期的马头鹿形金步摇示意图', 180);
+  setImg('v-sz9ahisf26-q14',    'assets/papers/jn-9-his-a-shizhong-fin-2026/q14.png',    '第14题图6：中世纪西欧封建庄园布局示意图', 340);
+  setImg('v-sz9ahisf26-q16',    'assets/papers/jn-9-his-a-shizhong-fin-2026/q16.png',    '第16题图7：英国君主立宪制政体结构图示（国王、首相、议会、下院、上院）', 340);
+  setImg('v-sz9ahisf26-q26-m1', 'assets/papers/jn-9-his-a-shizhong-fin-2026/q26_m1.png', '第26题材料一图文资料：隋唐选官制度史料、图10大运河示意图与皮日休诗、图11唐朝阎立本《步辇图》（局部）、图12日本奈良唐招提寺内的鉴真像与图13玄奘西行求法邮票', 640);
+  setImg('v-sz9ahisf26-q28-m1', 'assets/papers/jn-9-his-a-shizhong-fin-2026/q28_m1.png', '第28题材料一图文资料：图14国家复兴管理局蓝鹰徽章与说明、图15美国政府雇佣工人修筑公路与国家工程管理署说明', 620);
+  setImg('v-sz9ahisf26-q29-m1', 'assets/papers/jn-9-his-a-shizhong-fin-2026/q29_m1.png', '第29题材料一时间轴图示：1914年一战爆发、1919年巴黎和会召开、1921年华盛顿会议召开、1939年二战爆发、1945年雅尔塔会议召开、1947年冷战开始、1991年苏联解体', 600);
+
+  // #490 jn-9-df-a-shizhong-fin-2026 (4 PNGs)
+  setImg('jn-9-df-a-shizhong-fin-2026:q10', 'assets/papers/jn-9-df-a-shizhong-fin-2026/q10.png', '第10题原卷漫画《“好差评”》：五档评价按钮（很好、好、一般、差、很差）与双手点选示意图，配文“对政府的服务满意 可以‘点个赞’”“如果不满意 可以‘给差评’”', 360);
+  setImg('jn-9-df-a-shizhong-fin-2026:q17', 'assets/papers/jn-9-df-a-shizhong-fin-2026/q17.png', '第17题原卷图：儿歌《石榴籽》（阿月词、徐敬曲，1=F 3/4拍）简谱选段与歌词', 330);
+  setImg('jn-9-df-a-shizhong-fin-2026:q22', 'assets/papers/jn-9-df-a-shizhong-fin-2026/q22.png', '第22题原卷图：《建议》学习笔记时间轴示意图（01笔记一党中央总揽全局科学决策、02笔记二“十五五”时期推动高质量发展主题、03笔记三保障和改善民生办好人民满意教育与基本公共服务均等化）', 640);
+  setImg('jn-9-df-a-shizhong-fin-2026:q25', 'assets/papers/jn-9-df-a-shizhong-fin-2026/q25.png', '第25题原卷图：《济南市轨道交通线网图（示意）》Jinan Rail Transit System Map', 400);
+
+  // #491 jn-9-his-a-tianqiao-fin-2026 (15 PNGs)
+  setImg('his9a_tq_fin_26_q1_a',  'assets/papers/jn-9-his-a-tianqiao-fin-2026/q1_a.png',          '第1题选项A配图：古埃及金字塔照片', 190);
+  setImg('his9a_tq_fin_26_q1_b',  'assets/papers/jn-9-his-a-tianqiao-fin-2026/q1_b.png',          '第1题选项B配图：释迦牟尼佛像照片', 170);
+  setImg('his9a_tq_fin_26_q1_c',  'assets/papers/jn-9-his-a-tianqiao-fin-2026/q1_c.png',          '第1题选项C配图：罗马大竞技场照片', 210);
+  setImg('his9a_tq_fin_26_q1_d',  'assets/papers/jn-9-his-a-tianqiao-fin-2026/q1_d.png',          '第1题选项D配图：古希腊雕塑《掷铁饼者》照片', 160);
+  setImg('his9a_tq_fin_26_q9',    'assets/papers/jn-9-his-a-tianqiao-fin-2026/q9_fig1.png',       '第9题图1：历史知识小卡片（关键词含亚历山大二世废除农奴制、林肯《解放黑人奴隶宣言》、明治维新“殖产兴业”）', 480);
+  setImg('his9a_tq_fin_26_q12',   'assets/papers/jn-9-his-a-tianqiao-fin-2026/q12_fig2.png',      '第12题图2：国际共产主义运动发展示意图（1848年《共产党宣言》发表、1871年巴黎公社运动、1917年▲、二战后多国建立社会主义制度）', 620);
+  setImg('his9a_tq_fin_26_q16',   'assets/papers/jn-9-his-a-tianqiao-fin-2026/q16_fig3.png',      '第16题图3：欧盟旗帜与100欧元纸币图', 460);
+  setImg('his9a_tq_fin_26_q19',   'assets/papers/jn-9-his-a-tianqiao-fin-2026/q19_fig4.png',      '第19题图4：“当今世界之变”思维导图（含政治之变①、经济之变、文化之变、社会之变）', 540);
+  setImg('his9a_tq_fin_26_q21_a', 'assets/papers/jn-9-his-a-tianqiao-fin-2026/q21_a.png',         '第21题选项A配图：刻有文字的甲骨照片', 150);
+  setImg('his9a_tq_fin_26_q21_b', 'assets/papers/jn-9-his-a-tianqiao-fin-2026/q21_b.png',         '第21题选项B配图：毛公鼎及铭文照片', 165);
+  setImg('his9a_tq_fin_26_q21_c', 'assets/papers/jn-9-his-a-tianqiao-fin-2026/q21_c.png',         '第21题选项C配图：秦半两钱币照片', 155);
+  setImg('his9a_tq_fin_26_q21_d', 'assets/papers/jn-9-his-a-tianqiao-fin-2026/q21_d.png',         '第21题选项D配图：居延汉简照片', 160);
+  setImg('his9a_tq_fin_26_q26',   'assets/papers/jn-9-his-a-tianqiao-fin-2026/q26_fig5_6.png',    '第26题材料一图5与图6：近代西方主要国家政体结构及依据文件示意图', 620);
+  setImg('his9a_tq_fin_26_q27',   'assets/papers/jn-9-his-a-tianqiao-fin-2026/q27_fig7.png',      '第27题材料二图7：第二次工业革命时期交通发明历史照片', 240);
+  setImg('his9a_tq_fin_26_q29',   'assets/papers/jn-9-his-a-tianqiao-fin-2026/q29_fig8_9_10.png', '第29题材料二配图：图8曲辕犁、图9筒车与图10玄奘西行路线图', 480);
+
+  // #492 jn-8-his-a-licheng-fin-2026 (10 PNGs)
+  setImg('v-lc8ahf26-q1',  'assets/papers/jn-8-his-a-licheng-fin-2026/q1.png',  '第1题图：1857—1860年英法联军入侵路线与第二次鸦片战争形势图', 270);
+  setImg('v-lc8ahf26-q6',  'assets/papers/jn-8-his-a-licheng-fin-2026/q6.png',  '第6题图：康有为、《时务报》、谭嗣同殉难图三幅历史图片', 480);
+  setImg('v-lc8ahf26-q8',  'assets/papers/jn-8-his-a-licheng-fin-2026/q8.png',  '第8题图：《南京条约》《天津条约》《北京条约》《马关条约》《辛丑条约》关系示意图（①）', 520);
+  setImg('v-lc8ahf26-q9',  'assets/papers/jn-8-his-a-licheng-fin-2026/q9.png',  '第9题图：1906—1911年中国同盟会武装起义年代尺（萍浏醴、安庆绍兴、钦廉上思、河口、黄花岗起义）', 560);
+  setImg('v-lc8ahf26-q19', 'assets/papers/jn-8-his-a-licheng-fin-2026/q19.png', '第19题图：华北八路军进攻与破击铁路形势图（百团大战形势图）', 340);
+  setImg('v-lc8ahf26-q20', 'assets/papers/jn-8-his-a-licheng-fin-2026/q20.png', '第20题图：中国抗击日军人数（约240万人）及世界反法西斯战争中各国持续作战时间（中国14年）柱状图', 560);
+  setImg('v-lc8ahf26-q23', 'assets/papers/jn-8-his-a-licheng-fin-2026/q23.png', '第23题图：宣传《中国土地法大纲》与翻身农民领取土地证历史照片', 480);
+  setImg('v-lc8ahf26-q24', 'assets/papers/jn-8-his-a-licheng-fin-2026/q24.png', '第24题图：晋冀鲁豫解放军渡过黄河跃进中原大别山军事行动示意图', 220);
+  setImg('v-lc8ahf26-q27', 'assets/papers/jn-8-his-a-licheng-fin-2026/q27.png', '第27(1)题图：新文化运动—五四运动—马克思主义的传播—各地共产党早期组织建立—中国共产党诞生思维导图', 520);
+  setImg('v-lc8ahf26-q28', 'assets/papers/jn-8-his-a-licheng-fin-2026/q28.png', '第28(2)题图：中国工农红军长征路线全彩示意图', 480);
 })();

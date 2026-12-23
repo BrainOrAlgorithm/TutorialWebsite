@@ -1332,7 +1332,7 @@
     const picked = new Set(multi ? parseMultiLetters(userVal) : userVal ? [getOptionLetter(userVal)] : []);
     const right = new Set(multi ? parseMultiLetters(q.answer) : [getOptionLetter(q.answer)]);
     const GEN_OPT_CAP = /^(?:[A-D]|(?:图|图示|标志|标识|图标|方案|模型|装置|实验装置|光路图|杠杆示意图|成像示意图|波形图|运动图像|指纹形状|轨迹|实验|电路图|示意图|截面图|卡通人物)\s*[A-D]|图\s*[A-D]\s*\S{1,4}|（?见?图[A-D]?）?|\[图\])$/i;
-    const showPicCap = Boolean(optVis) && (subjectNow() === "物理" || subjectNow() === "化学");
+    const showPicCap = Boolean(optVis) && (subjectNow() === "物理" || subjectNow() === "化学" || subjectNow() === "历史" || subjectNow() === "道法");
     const optCaps = showPicCap ? opts.map((o) => { const b = String(getOptionBody(o) || "").trim(); return b && !GEN_OPT_CAP.test(b) ? b : ""; }) : [];
     const hasLongCap = optCaps.some((b) => b.replace(/<[^>]+>/g, "").length > 10);
     const cols = optVis ? (opts.length === 4 ? (hasLongCap ? 2 : 4) : opts.length) : optCols(opts);

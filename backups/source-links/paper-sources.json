@@ -6548,5 +6548,126 @@
                            "zip3/2020-2025/9、2025.1济南九上期末统考语文试题.pdf",
                            "zip3/2020-2025/9、2025.1济南九上期末【统考】语文答案.pdf"
                        ]
+    },
+    {
+        "index":  480,
+        "id":  "jn-9-his-a-licheng-mid-2026",
+        "title":  "2026年11月济南市历城区九年级上学期期中历史真题卷（2026-2027学年）",
+        "subject":  "历史",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-his-a-licheng-mid-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【历城区】九上历史期中考试卷（整理版）.pdf",
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【历城区】九上历史期中考试卷（整理版）答案.pdf"
+                       ]
+    },
+    {
+        "index":  481,
+        "id":  "jn-9-df-a-licheng-mid-2026",
+        "title":  "2026年11月济南市历城区九年级上学期期中道德与法治真题卷（2026-2027学年）",
+        "subject":  "道法",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-df-a-licheng-mid-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【历城区】九上道法期中考试卷（整理版）.pdf",
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【历城区】九上道法期中考试卷（整理版）答案.pdf"
+                       ]
+    },
+    {
+        "index":  482,
+        "id":  "jn-9-his-a-huaiyin-mid-2026",
+        "title":  "2026年11月济南市槐荫区九年级上学期期中历史真题卷（2026-2027学年）",
+        "subject":  "历史",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-his-a-huaiyin-mid-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【槐荫区】九上历史期中考试卷.pdf"
+                       ]
+    },
+    {
+        "index":  483,
+        "id":  "jn-9-his-a-changqing-mid-2026",
+        "title":  "2026年11月济南市长清区九年级上学期期中历史真题卷（2026-2027学年）",
+        "subject":  "历史",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-his-a-changqing-mid-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【长清区】九上历史期中考试卷（整理版）.pdf"
+                       ]
+    },
+    {
+        "index":  484,
+        "id":  "jn-9-df-a-changqing-mid-2026",
+        "title":  "2026年11月济南市长清区九年级上学期期中道德与法治真题卷（2026-2027学年）",
+        "subject":  "道法",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-df-a-changqing-mid-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【长清区】九上道法期中考试卷（整理版）.pdf",
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【长清区】九上道法期中考试卷（整理版）答案.pdf"
+                       ]
+    },
+    {
+        "index":  485,
+        "id":  "jn-9-his-a-shizhong-fin-2026",
+        "title":  "2026年1月济南市市中区九年级上学期期末历史真题卷（2025-2026学年）",
+        "subject":  "历史",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-his-a-shizhong-fin-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/4、2026.1济南九上期末/9、2026.1济南市市中区九上历史期末真题.pdf"
+                       ]
+    },
+    {
+        "index":  486,
+        "id":  "jn-9-df-a-shizhong-fin-2026",
+        "title":  "2026年1月济南市市中区九年级上学期期末道德与法治真题卷（2025-2026学年）",
+        "subject":  "道法",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-df-a-shizhong-fin-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/4、2026.1济南九上期末/9、2026.1济南市市中区九上道法期末真题.pdf"
+                       ]
+    },
+    {
+        "index":  487,
+        "id":  "jn-9-his-a-tianqiao-fin-2026",
+        "title":  "2026年1月济南市天桥区九年级上学期期末历史真题卷（2025-2026学年）",
+        "subject":  "历史",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-his-a-tianqiao-fin-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/4、2026.1济南九上期末/9、2026.1济南市天桥区九上历史期末真题.pdf"
+                       ]
+    },
+    {
+        "index":  488,
+        "id":  "jn-8-his-a-licheng-fin-2026",
+        "title":  "2026年1月济南市历城区八年级上学期期末历史真题卷（2025-2026学年）",
+        "subject":  "历史",
+        "grade":  "八年级",
+        "district":  "历城区",
+        "file":  "papers/jn-8-his-a-licheng-fin-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/4、2026.1济南九上期末/9、2026.1济南市历城区九上历史期末真题.pdf",
+                           "zip3/4、2026.1济南九上期末/9、2026.1济南市历城区九上历史期末真题（答案）.pdf"
+                       ]
     }
 ]
