@@ -9608,4 +9608,121 @@
   setImg('math9a_sh_oct_26_q23',     'assets/papers/jn-9-math-a-shunhua-oct-2026/q23.png',     '第23题图：Rt△ABC中动点M、N及线段MN示意图', 250);
   setImg('math9a_sh_oct_26_q24',     'assets/papers/jn-9-math-a-shunhua-oct-2026/q24.png',     '第24题图：五角星、图1等腰△ABC折叠与图2菱形ABCD示意图', 640);
   setImg('math9a_sh_oct_26_q25',     'assets/papers/jn-9-math-a-shunhua-oct-2026/q25.png',     '第25题图：图①与图②等腰直角△ABC与旋转△ADE综合探究图', 600);
+
+  // #510 jn-9-math-a-shanghe-sep-2026 (14 PNGs)
+  setImg('math9a_shsy_sep_26_q4',  'assets/papers/jn-9-math-a-shanghe-sep-2026/q4.png',  '第4题图：平行四边形ABCD及其对角线AC、BD示意图', 240);
+  setImg('math9a_shsy_sep_26_q8',  'assets/papers/jn-9-math-a-shanghe-sep-2026/q8.png',  '第8题图：矩形ABCD沿AE折叠使点D落在BC边点F处示意图', 260);
+  setImg('math9a_shsy_sep_26_q9',  'assets/papers/jn-9-math-a-shanghe-sep-2026/q9.png',  '第9题图：菱形ABCD对角线交于O及AE⊥BC、线段OE示意图', 280);
+  setImg('math9a_shsy_sep_26_q10', 'assets/papers/jn-9-math-a-shanghe-sep-2026/q10.png', '第10题图：正方形ABCD中OF⊥OE及EF中点G示意图', 240);
+  setImg('math9a_shsy_sep_26_q12', 'assets/papers/jn-9-math-a-shanghe-sep-2026/q12.png', '第12题图：矩形ABCD中点E在BC上及角平分线DE示意图', 260);
+  setImg('math9a_shsy_sep_26_q13', 'assets/papers/jn-9-math-a-shanghe-sep-2026/q13.png', '第13题图：对角线互相垂直的四边形ABCD及其中点四边形A1B1C1D1', 220);
+  setImg('math9a_shsy_sep_26_q14', 'assets/papers/jn-9-math-a-shanghe-sep-2026/q14.png', '第14题图：矩形ABCD中动点P作PE⊥AC、PF⊥BD示意图', 220);
+  setImg('math9a_shsy_sep_26_q15', 'assets/papers/jn-9-math-a-shanghe-sep-2026/q15.png', '第15题图：正方形ABCD中半角模型∠EAF=45°示意图', 220);
+  setImg('math9a_shsy_sep_26_q17', 'assets/papers/jn-9-math-a-shanghe-sep-2026/q17.png', '第17题图：共顶点A的△ABC与△ADE（含∠1、∠2）示意图', 280);
+  setImg('math9a_shsy_sep_26_q18', 'assets/papers/jn-9-math-a-shanghe-sep-2026/q18.png', '第18题图：矩形ABCD对角线AC、BD交于点O示意图', 230);
+  setImg('math9a_shsy_sep_26_q19', 'assets/papers/jn-9-math-a-shanghe-sep-2026/q19.png', '第19题图：矩形花坛中互相垂直的两条等宽小道示意图', 250);
+  setImg('math9a_shsy_sep_26_q20', 'assets/papers/jn-9-math-a-shanghe-sep-2026/q20.png', '第20题图：平行四边形ABCD中点E、F及线段DE、BF、BD示意图', 280);
+  setImg('math9a_shsy_sep_26_q23', 'assets/papers/jn-9-math-a-shanghe-sep-2026/q23.png', '第23题图：Rt△ABC中沿AB、BC运动的动点P、Q示意图', 210);
+  setImg('math9a_shsy_sep_26_q24', 'assets/papers/jn-9-math-a-shanghe-sep-2026/q24.png', '第24题图：正方形ABCD对角线AC上点E综合探究图1与图2', 520);
+
+  // #511 jn-9-math-a-zhensheng-aug-2026 (3 PNGs)
+  setImg('math9a_zs_aug_26_q2', 'assets/papers/jn-9-math-a-zhensheng-aug-2026/q2.png', '第2题图：等腰△ABC（AB=AC，∠BAC=100°）及角平分线BD示意图', 260);
+  setImg('math9a_zs_aug_26_q4', 'assets/papers/jn-9-math-a-zhensheng-aug-2026/q4.png', '第4题图：底面半径为r、高为h的无盖圆柱形茶杯示意图', 210);
+  setImg('math9a_zs_aug_26_q5', 'assets/papers/jn-9-math-a-zhensheng-aug-2026/q5.png', '第5题图：x轴、抛物线y=x²与直线x=1围成的曲边三角形示意图', 260);
+
+  // #512 jn-9-math-a-sdshiyan-qiangji-2026 (5 PNGs)
+  setImg('math9a_sdsy_qj_26_q2',  'assets/papers/jn-9-math-a-sdshiyan-qiangji-2026/q2.png',  '第2题图：△ABC中点D在AC上、点E在BC上且BD与AE交于点F', 240);
+  setImg('math9a_sdsy_qj_26_q5',  'assets/papers/jn-9-math-a-sdshiyan-qiangji-2026/q5.png',  '第5题图：正五边形ABCDE及对角线AC', 200);
+  setImg('math9a_sdsy_qj_26_q6',  'assets/papers/jn-9-math-a-sdshiyan-qiangji-2026/q6.png',  '第6题图：4×3网格路径图及点A、B、M位置示意图', 280);
+  setImg('math9a_sdsy_qj_26_q7',  'assets/papers/jn-9-math-a-sdshiyan-qiangji-2026/q7.png',  '第7题图：两圆⊙O₁与⊙O₂及切线O₁A、O₁B、O₂C、O₂D与交点M、N', 320);
+  setImg('math9a_sdsy_qj_26_q10', 'assets/papers/jn-9-math-a-sdshiyan-qiangji-2026/q10.png', '第10题图：平面直角坐标系中过点M(1,8)交坐标轴正半轴于A、B的直线', 210);
+
+  // #513 jn-9-math-a-sdshiyan-liangzi-2025 (1 PNGs)
+  setImg('math9a_sdsy_lz_25_q11', 'assets/papers/jn-9-math-a-sdshiyan-liangzi-2025/q11.png', '第11题图：Rt△ABC中∠ACB=90°，CD为斜边AB中线，AH⊥CD于H交BC于E', 290);
+
+  // #514 jn-9-chem-a-jinan-sep-2025 (26 PNGs)
+  setImg('v-jn9acsep25-q1-a',  'assets/papers/jn-9-chem-a-jinan-sep-2025/q1_a.png',  '第1题选项A：龙山黑陶取土制坯实景图', 200);
+  setImg('v-jn9acsep25-q1-b',  'assets/papers/jn-9-chem-a-jinan-sep-2025/q1_b.png',  '第1题选项B：龙山黑陶坯体阴干实景图', 200);
+  setImg('v-jn9acsep25-q1-c',  'assets/papers/jn-9-chem-a-jinan-sep-2025/q1_c.png',  '第1题选项C：龙山黑陶高温烧制窑炉实景图', 200);
+  setImg('v-jn9acsep25-q1-d',  'assets/papers/jn-9-chem-a-jinan-sep-2025/q1_d.png',  '第1题选项D：龙山黑陶打磨抛光实景图', 200);
+  setImg('v-jn9acsep25-q3-a',  'assets/papers/jn-9-chem-a-jinan-sep-2025/q3_a.png',  '第3题选项A：试管抵在实验台上塞紧橡胶塞示意图', 160);
+  setImg('v-jn9acsep25-q3-b',  'assets/papers/jn-9-chem-a-jinan-sep-2025/q3_b.png',  '第3题选项B：酒精灯加热试管内较多液体示意图', 160);
+  setImg('v-jn9acsep25-q3-c',  'assets/papers/jn-9-chem-a-jinan-sep-2025/q3_c.png',  '第3题选项C：横放试管用药匙或纸槽取用固体粉末示意图', 200);
+  setImg('v-jn9acsep25-q3-d',  'assets/papers/jn-9-chem-a-jinan-sep-2025/q3_d.png',  '第3题选项D：手持试管上下甩动洗涤试管示意图', 140);
+  setImg('v-jn9acsep25-q4',    'assets/papers/jn-9-chem-a-jinan-sep-2025/q4.png',    '第4题图：氦-3原子结构示意图（2个带正电质子、1个中子、2个核外电子）', 160);
+  setImg('v-jn9acsep25-q5',    'assets/papers/jn-9-chem-a-jinan-sep-2025/q5.png',    '第5题图：质子/中子/电子图例及甲、乙、丙三种原子结构模型示意图', 460);
+  setImg('v-jn9acsep25-q6',    'assets/papers/jn-9-chem-a-jinan-sep-2025/q6.png',    '第6题图：钛元素在元素周期表中的信息格（22 Ti 钛 47.87）', 150);
+  setImg('v-jn9acsep25-q7',    'assets/papers/jn-9-chem-a-jinan-sep-2025/q7.png',    '第7题图：锂原子结构示意图（+3 2 1）、锂元素周期表信息格（3 Li 锂 6.941）及机器人半马实景图', 560);
+  setImg('v-jn9acsep25-q9',    'assets/papers/jn-9-chem-a-jinan-sep-2025/q9.png',    '第9题图：钙（20 Ca 40.08）和钛（22 Ti 47.87）元素周期表信息格', 320);
+  setImg('v-jn9acsep25-q11',   'assets/papers/jn-9-chem-a-jinan-sep-2025/q11.png',   '第11题图：试管、注射器活塞N与盛红墨水U形管M的气密性检验装置图', 280);
+  setImg('v-jn9acsep25-q12-b', 'assets/papers/jn-9-chem-a-jinan-sep-2025/q12_b.png', '第12题选项B：核电荷数为+3、核外电子排布2、1的原子结构示意图', 140);
+  setImg('v-jn9acsep25-q13',   'assets/papers/jn-9-chem-a-jinan-sep-2025/q13.png',   '第13题图：钠原子与氯原子得失电子形成氯化钠的宏微符号关系图', 620);
+  setImg('v-jn9acsep25-q14',   'assets/papers/jn-9-chem-a-jinan-sep-2025/q14.png',   '第14题图：化学用语与图示①2H、②N₂、③Al³⁺、④KCl、⑤(+16 2 8 8)、⑥碘元素周期表信息格', 480);
+  setImg('v-jn9acsep25-q15',   'assets/papers/jn-9-chem-a-jinan-sep-2025/q15.png',   '第15题图：粒子结构示意图①(+16 2 8 6)、②(+17 2 8 7)、③(+10 2 8)、④(+11 2 8 1)、⑤(+12 2 8 2)', 540);
+  setImg('v-jn9acsep25-q16',   'assets/papers/jn-9-chem-a-jinan-sep-2025/q16.png',   '第16题图：蜡烛燃烧探究实验甲（火柴梗测火焰三层温度）、乙（干冷烧杯）、丙（熄灭后白烟）', 290);
+  setImg('v-jn9acsep25-q17-c', 'assets/papers/jn-9-chem-a-jinan-sep-2025/q17_c.png', '第17题选项C：CaCO₃中Ca元素正上方标注2+的错误化合价写法', 95);
+  setImg('v-jn9acsep25-q18',   'assets/papers/jn-9-chem-a-jinan-sep-2025/q18.png',   '第18题图：彩球拼接氧分子(O₂)、氢分子(H₂)、氨分子(NH₃)和二氧化碳分子(CO₂)模型图', 480);
+  setImg('v-jn9acsep25-q20',   'assets/papers/jn-9-chem-a-jinan-sep-2025/q20.png',   '第20题图：某品牌矿泉水标签（净含量348 mL，含偏硅酸H₂SiO₃、钾K⁺及镁离子指标）', 460);
+  setImg('v-jn9acsep25-q22',   'assets/papers/jn-9-chem-a-jinan-sep-2025/q22.png',   '第22题图：A托盘天平称量食盐（10g砝码与2.4g游码）、B向上倾斜加热试管固体、C量筒俯视读数', 560);
+  setImg('v-jn9acsep25-q23',   'assets/papers/jn-9-chem-a-jinan-sep-2025/q23.png',   '第23题图：图（1）宏观物质与微观粒子构成关系图；图（2）氯元素周期表信息格及A、B、C、D四种微粒结构示意图', 520);
+  setImg('v-jn9acsep25-q24',   'assets/papers/jn-9-chem-a-jinan-sep-2025/q24.png',   '第24题图：氖同位素（氖-20占c%、氖-21占a%、氖-22占b%）在自然界分布扇形图', 260);
+  setImg('v-jn9acsep25-q25',   'assets/papers/jn-9-chem-a-jinan-sep-2025/q25.png',   '第25题图：港珠澳大桥两幅实景照片', 540);
+
+  // #515 jn-9-math-a-jinan-sep-2026 (14 PNGs)
+  setImg('math9a_jn_sep_26_q2',  'assets/papers/jn-9-math-a-jinan-sep-2026/q2.png',  '第2题图：菱形ABCD及其对角线AC、BD（含∠1、∠2）示意图', 250);
+  setImg('math9a_jn_sep_26_q4',  'assets/papers/jn-9-math-a-jinan-sep-2026/q4.png',  '第4题图：菱形ABCD对角线交点O及AB中点E连线EO示意图', 260);
+  setImg('math9a_jn_sep_26_q7',  'assets/papers/jn-9-math-a-jinan-sep-2026/q7.png',  '第7题图：平面直角坐标系中的矩形OABC与对角线AC示意图', 220);
+  setImg('math9a_jn_sep_26_q8',  'assets/papers/jn-9-math-a-jinan-sep-2026/q8.png',  '第8题图：正方形ABCD内部等边△CBE及线段AE、DE示意图', 220);
+  setImg('math9a_jn_sep_26_q10', 'assets/papers/jn-9-math-a-jinan-sep-2026/q10.png', '第10题图：正方形ABCD中BF=DE、AG⊥EF于H的几何示意图', 250);
+  setImg('math9a_jn_sep_26_q12', 'assets/papers/jn-9-math-a-jinan-sep-2026/q12.png', '第12题图：菱形中国结装饰与菱形ABCD对角线示意图', 440);
+  setImg('math9a_jn_sep_26_q14', 'assets/papers/jn-9-math-a-jinan-sep-2026/q14.png', '第14题图：矩形纸片ABCD沿AE折叠使AB与对角线AC重合示意图', 240);
+  setImg('math9a_jn_sep_26_q15', 'assets/papers/jn-9-math-a-jinan-sep-2026/q15.png', '第15题图：菱形ABCD与平行四边形DAEF动点最值示意图', 290);
+  setImg('math9a_jn_sep_26_q18', 'assets/papers/jn-9-math-a-jinan-sep-2026/q18.png', '第18题图：Rt△ABC斜边中点D与DE⊥BC及中线CD示意图', 230);
+  setImg('math9a_jn_sep_26_q20', 'assets/papers/jn-9-math-a-jinan-sep-2026/q20.png', '第20题图：平行四边形ABCD四个内角平分线相交得四边形EFGH示意图', 290);
+  setImg('math9a_jn_sep_26_q21', 'assets/papers/jn-9-math-a-jinan-sep-2026/q21.png', '第21题图：正方形ABCD内部动点E的图1与备用图', 420);
+  setImg('math9a_jn_sep_26_q22', 'assets/papers/jn-9-math-a-jinan-sep-2026/q22.png', '第22题图：平行四边形ABCD中BD平分∠ABC及高AE⊥BC示意图', 280);
+  setImg('math9a_jn_sep_26_q24', 'assets/papers/jn-9-math-a-jinan-sep-2026/q24.png', '第24题图：矩形ABCD边上动点P与△OPC面积变化示意图', 290);
+  setImg('math9a_jn_sep_26_q25', 'assets/papers/jn-9-math-a-jinan-sep-2026/q25.png', '第25题图：正方形ABCD中∠AEF=90°与外角平分线CF交点F的图1、图2与图3', 640);
+
+  // #516 jn-9-phy-a-jinan-sep-2026 (17 PNGs)
+  setImg('phy9a_jn_sep_26_q7',  'assets/papers/jn-9-phy-a-jinan-sep-2026/q7.png',  '第7题图：“天锅蒸馏法”地锅、天锅冷水与导流装置工作过程示意图', 230);
+  setImg('phy9a_jn_sep_26_q9',  'assets/papers/jn-9-phy-a-jinan-sep-2026/q9.png',  '第9题图：《齐民要术》传统酿醋蒸煮大豆工艺插图', 240);
+  setImg('phy9a_jn_sep_26_q10', 'assets/papers/jn-9-phy-a-jinan-sep-2026/q10.png', '第10题图：图甲红外加热器与温度传感器加热装置及图乙A、B温度-时间图线', 540);
+  setImg('phy9a_jn_sep_26_q12', 'assets/papers/jn-9-phy-a-jinan-sep-2026/q12.png', '第12题图：某物质熔化（BC段）与凝固（EF段）规律温度-时间实验图像', 340);
+  setImg('phy9a_jn_sep_26_q13', 'assets/papers/jn-9-phy-a-jinan-sep-2026/q13.png', '第13题图：图甲相同规格加热器加热等质量a、b液体装置与图乙温度-时间图像', 540);
+  setImg('phy9a_jn_sep_26_q14', 'assets/papers/jn-9-phy-a-jinan-sep-2026/q14.png', '第14题图：压缩引火（甲）、瓶内打气冲塞（乙）、水蒸气冲塞（丙）与内陆沿海气温曲线（丁）', 640);
+  setImg('phy9a_jn_sep_26_q15', 'assets/papers/jn-9-phy-a-jinan-sep-2026/q15.png', '第15题图：图a航母蒸汽弹射装置示意图与图b四冲程汽油机A、B、C、D工作示意图', 640);
+  setImg('phy9a_jn_sep_26_q16', 'assets/papers/jn-9-phy-a-jinan-sep-2026/q16.png', '第16题图：图甲水浴法探究海波熔化实验装置与图乙海波熔化温度-时间图像', 400);
+  setImg('phy9a_jn_sep_26_q17', 'assets/papers/jn-9-phy-a-jinan-sep-2026/q17.png', '第17题图：甲（内壁水珠）、乙（无水珠）、丙（外壁水珠）三杯水示意图', 520);
+  setImg('phy9a_jn_sep_26_q18', 'assets/papers/jn-9-phy-a-jinan-sep-2026/q18.png', '第18题图：水循环甲、乙、丙三种状态相互转化示意图', 240);
+  setImg('phy9a_jn_sep_26_q20', 'assets/papers/jn-9-phy-a-jinan-sep-2026/q20.png', '第20题图：古代雅事“曲水流觞”酒盏漂流实景图', 240);
+  setImg('phy9a_jn_sep_26_q21', 'assets/papers/jn-9-phy-a-jinan-sep-2026/q21.png', '第21题图：吹气扬起干面粉遇烛焰爆炸冲起硬纸盒实验装置示意图', 240);
+  setImg('phy9a_jn_sep_26_q22', 'assets/papers/jn-9-phy-a-jinan-sep-2026/q22.png', '第22题图：图甲直接加热、图乙水浴加热装置、图丙冰熔化温度-时间图像与冰水混合物放入盐冰水混合物示意图', 640);
+  setImg('phy9a_jn_sep_26_q23', 'assets/papers/jn-9-phy-a-jinan-sep-2026/q23.png', '第23题图：观察水的沸腾温度计操作A/B、加热装置、图甲示数、图乙气泡与图丙b/c沸腾图像', 640);
+  setImg('phy9a_jn_sep_26_q24', 'assets/papers/jn-9-phy-a-jinan-sep-2026/q24.png', '第24题图：图甲水和煤油加热实验装置与图乙水和煤油温度随时间变化图像', 520);
+  setImg('phy9a_jn_sep_26_q25', 'assets/papers/jn-9-phy-a-jinan-sep-2026/q25.png', '第25题图：液化天然气炉加热20 kg水的水温随时间变化图像', 320);
+  setImg('phy9a_jn_sep_26_q26', 'assets/papers/jn-9-phy-a-jinan-sep-2026/q26.png', '第26题图：图甲学生宿舍太阳能热水器实景图与图乙浴室混水阀示意图', 400);
+
+  // #517 jn-9-eng-a-jinan-sep-2026 (5 PNGs)
+  setImg('eng9a_jn_sep_26_q76', 'assets/papers/jn-9-eng-a-jinan-sep-2026/q76.png', '第76题情境运用配图：三名青少年在沙地里植树与浇水的彩色插画', 200);
+  setImg('eng9a_jn_sep_26_q77', 'assets/papers/jn-9-eng-a-jinan-sep-2026/q77.png', '第77题情境运用配图：身高尺旁矮瘦幼童与高壮少年的身高对比插画', 200);
+  setImg('eng9a_jn_sep_26_q78', 'assets/papers/jn-9-eng-a-jinan-sep-2026/q78.png', '第78题情境运用配图：中国女航天员王亚平身着舱内航天服的肖像照', 200);
+  setImg('eng9a_jn_sep_26_q79', 'assets/papers/jn-9-eng-a-jinan-sep-2026/q79.png', '第79题情境运用配图：一名女生坐在教室课桌前认真记笔记的插画', 200);
+  setImg('eng9a_jn_sep_26_q80', 'assets/papers/jn-9-eng-a-jinan-sep-2026/q80.png', '第80题情境运用配图：父亲在书桌旁陪伴辅导并鼓励孩子（“你能行”）的插画', 200);
+
+  // #518 jn-9-cn-a-jinan-sep-2026 (1 PNGs)
+  setImg('cn9a_jn_sep_26_m3_figs', 'assets/papers/jn-9-cn-a-jinan-sep-2026/m3_figs.png', '一、综合实践活动原卷配图：左图为哈尔滨亚冬会开幕式“数字雪花”剪纸光影图，右图为观众佩戴AR眼镜观赏青铜文物实景图', 620);
+
+  // #519 jn-9-eng-a-jinan-modi-2026 (11 PNGs)
+  setImg('eng9a_jn_md_26_read_c',       'assets/papers/jn-9-eng-a-jinan-modi-2026/read_c.png',       '阅读C篇：雨燕（swift）形态及爪子（claws）标注插图', 240);
+  setImg('eng9a_jn_md_26_q34_a',        'assets/papers/jn-9-eng-a-jinan-modi-2026/q34_a.png',        '第34题A选项：文章结构示意图（①→②③与④）', 150);
+  setImg('eng9a_jn_md_26_q34_b',        'assets/papers/jn-9-eng-a-jinan-modi-2026/q34_b.png',        '第34题B选项：文章结构示意图（①→②、③、④并列）', 150);
+  setImg('eng9a_jn_md_26_q34_c',        'assets/papers/jn-9-eng-a-jinan-modi-2026/q34_c.png',        '第34题C选项：文章结构示意图（①→②与③④）', 150);
+  setImg('eng9a_jn_md_26_read_d',       'assets/papers/jn-9-eng-a-jinan-modi-2026/read_d.png',       '阅读D篇：《汤姆·索亚历险记》封面与目录（Contents）插图', 520);
+  setImg('eng9a_jn_md_26_grammar_fill', 'assets/papers/jn-9-eng-a-jinan-modi-2026/grammar_fill.png', '阅读填空：重阳节菊花酒与茱萸主题插图', 280);
+  setImg('eng9a_jn_md_26_q76',          'assets/papers/jn-9-eng-a-jinan-modi-2026/q76.png',          '第76题情境运用配图：帽子（hats）', 200);
+  setImg('eng9a_jn_md_26_q77',          'assets/papers/jn-9-eng-a-jinan-modi-2026/q77.png',          '第77题情境运用配图：拉链（zipper）', 200);
+  setImg('eng9a_jn_md_26_q78',          'assets/papers/jn-9-eng-a-jinan-modi-2026/q78.png',          '第78题情境运用配图：篮球（basketball）', 200);
+  setImg('eng9a_jn_md_26_q79',          'assets/papers/jn-9-eng-a-jinan-modi-2026/q79.png',          '第79题情境运用配图：棉袜（socks）', 180);
+  setImg('eng9a_jn_md_26_q80',          'assets/papers/jn-9-eng-a-jinan-modi-2026/q80.png',          '第80题情境运用配图：照相机（camera）', 200);
 })();

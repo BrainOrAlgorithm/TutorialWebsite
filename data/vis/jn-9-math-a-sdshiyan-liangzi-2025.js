@@ -1,0 +1,1 @@
+QCData.vis({"math9a_sdsy_lz_25_q11":"\u003cimg src=\"assets/papers/jn-9-math-a-sdshiyan-liangzi-2025/q11.png?v=uhd6\" width=\"570\" height=\"282\" alt=\"第11题图：Rt△ABC中∠ACB=90°，CD为斜边AB中线，AH⊥CD于H交BC于E\" loading=\"lazy\" decoding=\"async\"\u003e"},{});
