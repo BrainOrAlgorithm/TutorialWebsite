@@ -7725,4 +7725,225 @@
   // 市中区 2026 二模英语第 78、80 题：换成合集里更清楚的那一版（卷面分数、路线图地名看得清）
   setImg('eng9b_sz_ym2_26_q78', 'assets/exams/eng9-zk26/em_sz_78.png', '第78题情景运用配图', 280);
   setImg('eng9b_sz_ym2_26_q80', 'assets/exams/eng9-zk26/em_sz_80.png', '第80题情景运用配图', 280);
+
+  // =========================================================================
+  // Paper #378: 2026年4月济南市市中区七年级下学期期中英语真题卷（2025-2026学年）
+  // 12幅纯白底无水印1:1超清原卷精裁图（阅读A篇阳光动物园三区导览卡与游园规则卷轴 + Q25四类书籍封面选项A–D + 阅读B篇七年级学生李明插画 + 阅读D篇中国武术传统木刻风格插画 + 情境运用Q81–Q85全套5图，16px纯白留白、原灰阶100%完整保留） (eng7b-sz-mid-2026)
+  // =========================================================================
+  setImg('eng7b_sz_mid_26_read_a', 'assets/exams/eng7b-sz-mid-2026/read_a.png', '阅读理解A篇原卷图文：阳光动物园大熊猫馆、狮子区、鸟园图文导览卡与游园规则卷轴', 620);
+  setImg('eng7b_sz_mid_26_q25_a',  'assets/exams/eng7b-sz-mid-2026/q25_a.png',  '第25题选项A图：zoo guide（动物园导览手册封面，绘有长颈鹿、大熊猫、小兔等动物）', 135);
+  setImg('eng7b_sz_mid_26_q25_b',  'assets/exams/eng7b-sz-mid-2026/q25_b.png',  '第25题选项B图：diary（卡通日记本封面，绘有小兔与小熊图案）', 135);
+  setImg('eng7b_sz_mid_26_q25_c',  'assets/exams/eng7b-sz-mid-2026/q25_c.png',  '第25题选项C图：science book（科普书封面，绘有宇航员与星空星球图案）', 135);
+  setImg('eng7b_sz_mid_26_q25_d',  'assets/exams/eng7b-sz-mid-2026/q25_d.png',  '第25题选项D图：story book（故事书封面，绘有龟兔赛跑中的兔子与乌龟）', 135);
+  setImg('eng7b_sz_mid_26_read_b', 'assets/exams/eng7b-sz-mid-2026/read_b.png', '阅读理解B篇插图：趴卧阅读的七年级学生李明卡通形象', 155);
+  setImg('eng7b_sz_mid_26_read_d', 'assets/exams/eng7b-sz-mid-2026/read_d.png', '阅读理解D篇插图：中国传统武术（Wushu）习武人物木刻风插画', 185);
+  setImg('eng7b_sz_mid_26_q81',    'assets/exams/eng7b-sz-mid-2026/q81.png',    '第81题情境运用配图：两条鲨鱼（sharks）', 155);
+  setImg('eng7b_sz_mid_26_q82',    'assets/exams/eng7b-sz-mid-2026/q82.png',    '第82题情境运用配图：禁止乱扔垃圾警示标志（No littering）', 150);
+  setImg('eng7b_sz_mid_26_q83',    'assets/exams/eng7b-sz-mid-2026/q83.png',    '第83题情境运用配图：周一至周日日程表，周一、周四、周六标有足球图标（一周三次）', 215);
+  setImg('eng7b_sz_mid_26_q84',    'assets/exams/eng7b-sz-mid-2026/q84.png',    '第84题情境运用配图：标有时钟6:30的桌前，女孩Lily正在吃面包喝牛奶当早餐', 195);
+  setImg('eng7b_sz_mid_26_q85',    'assets/exams/eng7b-sz-mid-2026/q85.png',    '第85题情境运用配图：一杯泡有茶叶的热茶（a cup of tea）', 145);
+
+  // =========================================================================
+  // Paper #379: 2026年4月济南市历城区七年级下学期期中英语真题卷（2025-2026学年）
+  // 4幅纯白底无水印1:1超清原卷精裁图（阅读A篇动物园卡通群像 + 阅读C篇四位同学幸福观校园论坛原帖框含头像与互动图标 + 七选五奶牛卡通插画 + 完形填空微笑苹果卡通插画，16px纯白留白、原灰阶100%完整保留） (eng7b-lc-mid-2026)
+  // =========================================================================
+  setImg('eng7b_lc_mid_26_read_a', 'assets/exams/eng7b-lc-mid-2026/read_a.png', '阅读理解A篇插图：阳光动物园卡通动物群像（两只老虎、猴子、大熊猫与大象）', 175);
+  setImg('eng7b_lc_mid_26_read_c', 'assets/exams/eng7b-lc-mid-2026/read_c.png', '阅读理解C篇原卷论坛帖框：Betty、Tom、Linda与Frank四位同学谈论幸福观（含四人卡通头像及评论/点赞/转发社交图标）', 620);
+  setImg('eng7b_lc_mid_26_gap75',  'assets/exams/eng7b-lc-mid-2026/gap75.png',  '阅读理解七选五插图：黑白花奶牛卡通形象', 175);
+  setImg('eng7b_lc_mid_26_cloze',  'assets/exams/eng7b-lc-mid-2026/cloze.png',  '完形填空插图：微笑的卡通苹果形象', 155);
+
+  // =========================================================================
+  // Paper #380: 2026年5月济南市莱芜区九年级中考二模数学真题卷（2025-2026学年）
+  // 23幅纯白底无水印1:1超清原卷精裁图（含Q2立体几何及A–D四选项图、Q4对称图形A–D四选项图、Q5黄金分割树叶图、Q9双尺规平行四边形图、Q10双动点与函数图象二连图、Q12地砖阴影概率图、Q14行程函数图、Q15双正方形旋转图、Q17数轴图、Q18平行四边形图、Q19晴雨伞实景与几何二连图、Q20圆切线图、Q21七八年级条形与扇形统计双图、Q23反比例主图与备用图、Q24抛物线二连图及Q25矩形折叠三连图，16px纯白留白、原灰阶与彩线100%完整保留） (jn-9-math-b-laiwu-ym2-2026)
+  // =========================================================================
+  setImg('math9b_lw_ym2_26_q2',   'assets/exams/math9b-lw-ym2-2026/q2.png',   '第2题立体图：切去前右竖棱角的正方体柱体直观图', 155);
+  setImg('math9b_lw_ym2_26_q2_a', 'assets/exams/math9b-lw-ym2-2026/q2_a.png', '第2题选项A图：右下切角正方形（俯视图）', 115);
+  setImg('math9b_lw_ym2_26_q2_b', 'assets/exams/math9b-lw-ym2-2026/q2_b.png', '第2题选项B图：中间带竖直实线的正方形（主视图）', 115);
+  setImg('math9b_lw_ym2_26_q2_c', 'assets/exams/math9b-lw-ym2-2026/q2_c.png', '第2题选项C图：中间带竖直虚线的正方形（左视图）', 115);
+  setImg('math9b_lw_ym2_26_q2_d', 'assets/exams/math9b-lw-ym2-2026/q2_d.png', '第2题选项D图：无内部线条的正方形', 115);
+  setImg('math9b_lw_ym2_26_q4_a', 'assets/exams/math9b-lw-ym2-2026/q4_a.png', '第4题选项A图：赵爽弦图', 130);
+  setImg('math9b_lw_ym2_26_q4_b', 'assets/exams/math9b-lw-ym2-2026/q4_b.png', '第4题选项B图：杨辉三角', 135);
+  setImg('math9b_lw_ym2_26_q4_c', 'assets/exams/math9b-lw-ym2-2026/q4_c.png', '第4题选项C图：科克曲线', 130);
+  setImg('math9b_lw_ym2_26_q4_d', 'assets/exams/math9b-lw-ym2-2026/q4_d.png', '第4题选项D图：莱洛三角形', 135);
+  setImg('math9b_lw_ym2_26_q5',   'assets/exams/math9b-lw-ym2-2026/q5.png',   '第5题图：蕴含黄金分割点的树叶示意图（标有A、B）', 155);
+  setImg('math9b_lw_ym2_26_q9',   'assets/exams/math9b-lw-ym2-2026/q9.png',   '第9题图：平行四边形ABCD双尺规作图构造菱形ABEF及对角线BD交AE、EF于P、Q', 235);
+  setImg('math9b_lw_ym2_26_q10',  'assets/exams/math9b-lw-ym2-2026/q10.png',  '第10题图1与图2：Rt△ABC双动点D、E几何图及y=DE²关于时间t的函数图象', 470);
+  setImg('math9b_lw_ym2_26_q12',  'assets/exams/math9b-lw-ym2-2026/q12.png',  '第12题图：3×3网格地砖与内部斜放阴影正方形', 165);
+  setImg('math9b_lw_ym2_26_q14',  'assets/exams/math9b-lw-ym2-2026/q14.png',  '第14题图：甲、乙两车离开A城距离s(km)与甲车行驶时间t(h)的函数图象', 260);
+  setImg('math9b_lw_ym2_26_q15',  'assets/exams/math9b-lw-ym2-2026/q15.png',  '第15题图：正方形ABCD与绕点A逆时针旋转的正方形AEFG（点B、E、G共线）', 225);
+  setImg('math9b_lw_ym2_26_q17',  'assets/exams/math9b-lw-ym2-2026/q17.png',  '第17题图：表示不等式组解集的数轴（标有-2、-1、0、1、2、3）', 320);
+  setImg('math9b_lw_ym2_26_q18',  'assets/exams/math9b-lw-ym2-2026/q18.png',  '第18题图：平行四边形ABCD对角线AC上的点E、F', 250);
+  setImg('math9b_lw_ym2_26_q19',  'assets/exams/math9b-lw-ym2-2026/q19.png',  '第19题图1与图2：垂钓多功能晴雨伞实景图及轴对称几何示意图（标有A、B、C、O、D、P、E、Q及∠α）', 420);
+  setImg('math9b_lw_ym2_26_q20',  'assets/exams/math9b-lw-ym2-2026/q20.png',  '第20题图：CD与⊙O相切于点C，直径AB延长线交CD于点D', 235);
+  setImg('math9b_lw_ym2_26_q21',  'assets/exams/math9b-lw-ym2-2026/q21.png',  '第21题图：七年级抽取学生竞赛成绩条形统计图与八年级抽取学生竞赛成绩扇形统计图', 640);
+  setImg('math9b_lw_ym2_26_q23',  'assets/exams/math9b-lw-ym2-2026/q23.png',  '第23题图与备用图：反比例函数y=k/x与一次函数y=mx+n交于A、B及直线OA交反比例函数于C', 560);
+  setImg('math9b_lw_ym2_26_q24',  'assets/exams/math9b-lw-ym2-2026/q24.png',  '第24题图1与图2：抛物线y=-x²+bx+c交坐标轴于A、B、C及对称轴上点N与第四象限点D', 520);
+  setImg('math9b_lw_ym2_26_q25',  'assets/exams/math9b-lw-ym2-2026/q25.png',  '第25题图1至图3：矩形ABCD内动点E沿CE折叠△DCE与△BCE的三幅动态探究图', 680);
+
+  // =========================================================================
+  // Paper #382: 2026年1月济南市天桥区（汇才学校）七年级上学期期末语文真题卷（2025-2026学年）
+  // 1幅纯白底无水印Ultra-HD超清原卷插图（第18题某校学生写字坐姿示意图，847×576 300-DPI精修超清，原卡通人物姿态1:1保留、外框/引线/五组中文标注矢量级锐利重排、16px纯白留白） (cn7a-tq-fin-2026)
+  // =========================================================================
+  setImg('cn7a_tq_fin_26_q18', 'assets/exams/cn7a-tq-fin-2026/q18.png', '第18题图：某校学生写字坐姿示意图（标注眼睛距离书本一尺远、身体距离桌子一拳远、双脚自然平放在地面上、背部不要靠在椅背上、左手按纸右手握笔双肘离开桌面）', 380);
+
+  // =========================================================================
+  // Paper #383: 2026年11月济南市市中区七年级上学期期中数学真题卷（2026-2027学年）
+  // 17幅 1:1 纯白底超清原卷精裁图（600 DPI 渲染直出，原灰阶与阴影 100% 保留，去手写精修 Q9A/B、Q15、Q23、Q25图2）+ 2幅双色标准矢量参考作图（Q16 三视图标准阴影作图、Q25 数轴木棒追及数形结合图解） (math7a-sz-mid-2026)
+  // =========================================================================
+  setImg('math7a_sz_mid_26_q2',      'assets/exams/math7a-sz-mid-2026/q2.png',      '第2题原图：济南章丘城子崖出土龙山文化蛋壳黑陶高柄杯', 105);
+  setImg('math7a_sz_mid_26_q5',      'assets/exams/math7a-sz-mid-2026/q5.png',      '第5题原图：有理数 b、0、a 在数轴上的对应点位置（b < 0 < a 且 |a| > |b|）', 320);
+  setImg('math7a_sz_mid_26_q7',      'assets/exams/math7a-sz-mid-2026/q7.png',      '第7题图：装水的透明正方体水箱倾斜时水面截面示意图', 195);
+  setImg('math7a_sz_mid_26_q8',      'assets/exams/math7a-sz-mid-2026/q8.png',      '第8题图：长为 a、宽为 2b 的长方形草地与四个半径为 b 的扇形花台示意图', 290);
+  setImg('math7a_sz_mid_26_q9_stem', 'assets/exams/math7a-sz-mid-2026/q9_stem.png', '第9题原图：二维码班级身份识别图案示例（a=0白、b=1黑、c=0白、d=1黑，表示5班）', 120);
+  setImg('math7a_sz_mid_26_q9_a',    'assets/exams/math7a-sz-mid-2026/q9_a.png',    '第9题选项A：左黑右白 2×2 识别图案（1,0,1,0 → 10班）', 105);
+  setImg('math7a_sz_mid_26_q9_b',    'assets/exams/math7a-sz-mid-2026/q9_b.png',    '第9题选项B：右上与左下为黑的 2×2 识别图案（0,1,1,0 → 6班）', 105);
+  setImg('math7a_sz_mid_26_q9_c',    'assets/exams/math7a-sz-mid-2026/q9_c.png',    '第9题选项C：左上与右下为黑的 2×2 识别图案（1,0,0,1 → 9班）', 105);
+  setImg('math7a_sz_mid_26_q9_d',    'assets/exams/math7a-sz-mid-2026/q9_d.png',    '第9题选项D：仅左上为白的 2×2 识别图案（0,1,1,1 → 7班）', 105);
+  setImg('math7a_sz_mid_26_q12',     'assets/exams/math7a-sz-mid-2026/q12.png',     '第12题图：底面为五边形的直五棱柱示意图', 145);
+  setImg('math7a_sz_mid_26_q13',     'assets/exams/math7a-sz-mid-2026/q13.png',     '第13题图：印有“梦想照亮未来”六字的正方体表面展开图', 195);
+  setImg('math7a_sz_mid_26_q14',     'assets/exams/math7a-sz-mid-2026/q14.png',     '第14题图：数值转换器循环运算流程图（奇数 3x+1，偶数 (1/2)x）', 480);
+  setImg('math7a_sz_mid_26_q15',     'assets/exams/math7a-sz-mid-2026/q15.png',     '第15题图1与图2：正方形纸片①、②在长方形 ABCD 中的两种放置方式及阴影区域', 520);
+  setImg('math7a_sz_mid_26_q16',     'assets/exams/math7a-sz-mid-2026/q16.png',     '第16题图1与图2：7个小正方体搭成的几何体及从正面、左面、上面看三组 4×4 虚线方格', 640);
+  setImg('math7a_sz_mid_26_q16_ans', 'assets/exams/math7a-sz-mid-2026/q16_ans.png', '第16题参考作图：7个小正方体几何体的标准三视图阴影图（主视 1-3-2，左视 3-1，俯视上中右/下左中）', 640);
+  setImg('math7a_sz_mid_26_q19',     'assets/exams/math7a-sz-mid-2026/q19.png',     '第19题原图：航天器精密仪器圆柱形冷却管道表面展开图（底面直径 4，高 5）', 220);
+  setImg('math7a_sz_mid_26_q23',     'assets/exams/math7a-sz-mid-2026/q23.png',     '第23题(1)原图：黑白圆点图形变换与连续奇数之和等式关系表', 640);
+  setImg('math7a_sz_mid_26_q25',     'assets/exams/math7a-sz-mid-2026/q25.png',     '第25题图1与图2：图1为标有 A(-2)、B(3) 的数轴，图2为数轴上的点 A、B 与木棒 MN（AB=2MN）示意图', 580);
+  setImg('math7a_sz_mid_26_q25_ans', 'assets/exams/math7a-sz-mid-2026/q25_ans.png', '第25题参考图解：木棒 MN 两次贴靠求长（MN=8, A=12, B=28）与同向匀速运动五点排序 A-M-P-N-B 求 PB=40/3 图解', 640);
+
+  // =========================================================================
+  // Paper #385: 2026年12月济南育秀中学九年级上学期月考英语真题卷（2026-2027学年）
+  // 11幅纯白底无水印1:1超清原卷精裁图（阅读A篇年轻人喜爱的演出与消费动机统计图表 + 阅读B篇Q26残奥盲人跑者与领跑员四选项插图A–D + 阅读C篇AI音乐右上角配图 + 情境运用Q76–Q80全部5幅原卷情境插图，16px纯白留白、原灰阶100%完整保留） (eng9a-yx-dec-2026)
+  // =========================================================================
+  setImg('eng9a_yx_dec_26_read_a', 'assets/exams/eng9a-yx-dec-2026/read_a.png', '阅读理解A篇：Popular performances that young people love 年轻人喜爱的现场演出类型、考量因素饼图及线下观演目的条形统计图', 640);
+  setImg('eng9a_yx_dec_26_q26_a',  'assets/exams/eng9a-yx-dec-2026/q26_a.png',  '第26题选项A图：视障人士与领跑员/引导员并肩同行（对应Jerusa与Gabriel搭档主题）', 135);
+  setImg('eng9a_yx_dec_26_q26_b',  'assets/exams/eng9a-yx-dec-2026/q26_b.png',  '第26题选项B图：轮椅竞速运动员在跑道上疾驰', 135);
+  setImg('eng9a_yx_dec_26_q26_c',  'assets/exams/eng9a-yx-dec-2026/q26_c.png',  '第26题选项C图：轮椅网球运动员挥拍击球', 135);
+  setImg('eng9a_yx_dec_26_q26_d',  'assets/exams/eng9a-yx-dec-2026/q26_d.png',  '第26题选项D图：三名佩戴假肢刀锋跑鞋的运动员各自在独立跑道奔跑', 135);
+  setImg('eng9a_yx_dec_26_read_c', 'assets/exams/eng9a-yx-dec-2026/read_c.png', '阅读理解C篇插图：AI生成乡村音乐艺人Breaking Rust与音乐排行榜概念配图', 200);
+  setImg('eng9a_yx_dec_26_q76',    'assets/exams/eng9a-yx-dec-2026/q76.png',    '第76题情境运用图：4*100米接力赛交接棒场景', 150);
+  setImg('eng9a_yx_dec_26_q77',    'assets/exams/eng9a-yx-dec-2026/q77.png',    '第77题情境运用图：两位带笑脸标识的棒球队候选人（Wang Yaming / Wang Yuning 与 Adam）', 145);
+  setImg('eng9a_yx_dec_26_q78',    'assets/exams/eng9a-yx-dec-2026/q78.png',    '第78题情境运用图：冰场上单足滑行的花样滑冰女运动员', 155);
+  setImg('eng9a_yx_dec_26_q79',    'assets/exams/eng9a-yx-dec-2026/q79.png',    '第79题情境运用图：伏案钢琴谱曲且右上角带失聪/禁听交叉圆标的音乐家贝多芬', 155);
+  setImg('eng9a_yx_dec_26_q80',    'assets/exams/eng9a-yx-dec-2026/q80.png',    '第80题情境运用图：坐在椅上弹奏电吉他且头顶问号的音乐人', 150);
+
+  // =========================================================================
+  // Paper #386: 2026年11月济南市莱芜区七年级（上）期中数学真题卷（鲁教版五四制·2026-2027学年）
+  // 11幅纯白底无水印1:1超清原卷精裁图（完整保留第7题原卷灰阶阴影与第20/24题网格标度，统一16px纯白留白） (jn-7-math-a-laiwu-mid-2026)
+  // =========================================================================
+  setImg('math7a_lw_mid_26_q7',  'assets/exams/math7a-lw-mid-2026/q7.png',  '第7题图：以Rt△ABC两直角边和斜边作正方形ABFG、ACDE及含灰阶阴影的斜边大正方形', 220);
+  setImg('math7a_lw_mid_26_q8',  'assets/exams/math7a-lw-mid-2026/q8.png',  '第8题图：圆柱形玻璃杯外壁蚂蚁A爬过杯口至内壁蜂蜜B的最短路径示意图', 215);
+  setImg('math7a_lw_mid_26_q9',  'assets/exams/math7a-lw-mid-2026/q9.png',  '第9题图：数轴上OM=3、MC⊥OM且MC=2构造以OC为半径画弧示意图', 300);
+  setImg('math7a_lw_mid_26_q10', 'assets/exams/math7a-lw-mid-2026/q10.png', '第10题图：平面直角坐标系中长方形BCDE与出发点A(4,0)、F(-4,0)环绕运动示意图', 235);
+  setImg('math7a_lw_mid_26_q14', 'assets/exams/math7a-lw-mid-2026/q14.png', '第14题图：Rt△ABC沿折痕MN折叠使点A与BC中点D重合示意图', 205);
+  setImg('math7a_lw_mid_26_q15', 'assets/exams/math7a-lw-mid-2026/q15.png', '第15题图1与图2：正方形ABCD分割及去掉四个小正方形重排为长方形EFGH双联图', 310);
+  setImg('math7a_lw_mid_26_q17', 'assets/exams/math7a-lw-mid-2026/q17.png', '第17题图：△ABC及其BC边上的高AD（标直角符号）', 195);
+  setImg('math7a_lw_mid_26_q18', 'assets/exams/math7a-lw-mid-2026/q18.png', '第18题图：△ABC及其AC边上的中线BD', 205);
+  setImg('math7a_lw_mid_26_q20', 'assets/exams/math7a-lw-mid-2026/q20.png', '第20题图：平面直角坐标系-5至5方格网格底图', 275);
+  setImg('math7a_lw_mid_26_q21', 'assets/exams/math7a-lw-mid-2026/q21.png', '第21题图：小巷两侧竖直墙间梯子分别靠左墙AB与右墙DE的示意图', 235);
+  setImg('math7a_lw_mid_26_q24', 'assets/exams/math7a-lw-mid-2026/q24.png', '第24题图：图1赵爽弦图、图2网格直角△ABC、图3网格钝角△ABC与图4外高AD四联图', 620);
+
+  // =========================================================================
+  // Paper #387: 2025年1月济南市章丘区七年级上学期期末数学真题卷（2024-2025学年）
+  // 17幅纯白底无水印1:1超清原卷精裁图（15幅原卷配图：含第2题陶瓷花瓶与4幅旋转选项图A–D、第6/7/9/15/17/20/21/23/24/25题原灰阶无损精裁 + 2幅官方参考作图/补全统计图，统一16px纯白留白） (jn-7-math-a-zhangqiu-fin-2025)
+  // =========================================================================
+  setImg('math7a_zq_fin_25_q2',      'assets/exams/math7a-zq-fin-2025/q2.png',      '第2题图：中国古代陶瓷花瓶实物灰阶图', 150);
+  setImg('math7a_zq_fin_25_q2_a',    'assets/exams/math7a-zq-fin-2025/q2_a.png',    '第2题选项A：窄颈鼓腹平底平面轮廓绕虚线旋转示意图', 95);
+  setImg('math7a_zq_fin_25_q2_b',    'assets/exams/math7a-zq-fin-2025/q2_b.png',    '第2题选项B：直边矩形轮廓绕虚线旋转示意图', 80);
+  setImg('math7a_zq_fin_25_q2_c',    'assets/exams/math7a-zq-fin-2025/q2_c.png',    '第2题选项C：细腰外扩喇叭底轮廓绕虚线旋转示意图', 95);
+  setImg('math7a_zq_fin_25_q2_d',    'assets/exams/math7a-zq-fin-2025/q2_d.png',    '第2题选项D：无颈宽顶收底轮廓绕虚线旋转示意图', 95);
+  setImg('math7a_zq_fin_25_q6',      'assets/exams/math7a-zq-fin-2025/q6.png',      '第6题图：数轴上点B（b < -2）与点A（1 < a < 2）的位置示意图', 320);
+  setImg('math7a_zq_fin_25_q7',      'assets/exams/math7a-zq-fin-2025/q7.png',      '第7题图：尺规作图作∠DEF=∠AOB的弧线与交点P、Q、D、F示意图', 220);
+  setImg('math7a_zq_fin_25_q9',      'assets/exams/math7a-zq-fin-2025/q9.png',      '第9题图：从大拇指开始往返依次数正整数1至19的手指数数示意图', 245);
+  setImg('math7a_zq_fin_25_q15',     'assets/exams/math7a-zq-fin-2025/q15.png',     '第15题图：大小不同的四个正方形①②③④与长方形⑤无缝拼成大长方形示意图', 220);
+  setImg('math7a_zq_fin_25_q17',     'assets/exams/math7a-zq-fin-2025/q17.png',     '第17题图：6个棱长为1的小立方体组合几何体及从正面看、从左面看、从上面看3×3虚线网格', 600);
+  setImg('math7a_zq_fin_25_q17_ans', 'assets/exams/math7a-zq-fin-2025/q17_ans.png', '第17题官方参考作图：从正面看（列高2、2、1）、从左面看（2×2）、从上面看（L形）三视图', 520);
+  setImg('math7a_zq_fin_25_q20',     'assets/exams/math7a-zq-fin-2025/q20.png',     '第20题图：线段CD上依次排列点D、A、Q、B、C示意图', 460);
+  setImg('math7a_zq_fin_25_q21',     'assets/exams/math7a-zq-fin-2025/q21.png',     '第21题图：五种球类项目不完整条形统计图（A=54、C=20、D=50、E=46）与扇形统计图（D占25%）', 460);
+  setImg('math7a_zq_fin_25_q21_ans', 'assets/exams/math7a-zq-fin-2025/q21_ans.png', '第21题官方参考作图：补全B项目（足球30人）后的完整条形统计图', 360);
+  setImg('math7a_zq_fin_25_q23',     'assets/exams/math7a-zq-fin-2025/q23.png',     '第23题图1、图2、图3：由互不重叠三角形组成的递推嵌套几何图形（1、4、7个三角形）', 580);
+  setImg('math7a_zq_fin_25_q24',     'assets/exams/math7a-zq-fin-2025/q24.png',     '第24题图1至图4：新定义“内半角”及含30°角三角板COD绕顶点O顺时针旋转示意图', 620);
+  setImg('math7a_zq_fin_25_q25',     'assets/exams/math7a-zq-fin-2025/q25.png',     '第25题图：标有点A(-3)、原点O(0)与点B(16)的数轴示意图', 400);
+
+  // =========================================================================
+  // Paper #388: 2025年11月济南市天桥区七年级上学期期中数学真题卷（2025-2026学年）
+  // 13幅1:1纯白底无损原卷超清精裁图（含第5题逐项截面选项图、保留第15/24题原灰阶阴影）+ 2幅双色标准参考作图 (math7a-tq-mid-2025)
+  // =========================================================================
+  setImg("math7a_tq_mid_25_q5_stem", "assets/exams/math7a-tq-mid-2025/q5_stem.png", "第5题原图：长方体铁块沿虚线竖直平面切割示意图", 210);
+  setImg("math7a_tq_mid_25_q5_a",    "assets/exams/math7a-tq-mid-2025/q5_a.png",    "第5题选项A：直角梯形", 125);
+  setImg("math7a_tq_mid_25_q5_b",    "assets/exams/math7a-tq-mid-2025/q5_b.png",    "第5题选项B：平行四边形", 135);
+  setImg("math7a_tq_mid_25_q5_c",    "assets/exams/math7a-tq-mid-2025/q5_c.png",    "第5题选项C：长方形", 120);
+  setImg("math7a_tq_mid_25_q5_d",    "assets/exams/math7a-tq-mid-2025/q5_d.png",    "第5题选项D：等腰梯形", 125);
+  setImg("math7a_tq_mid_25_q9",      "assets/exams/math7a-tq-mid-2025/q9.png",      "第9题图：数轴上表示 a、b、0、c 的点位置关系（a < b < 0 < c）", 355);
+  setImg("math7a_tq_mid_25_q10",     "assets/exams/math7a-tq-mid-2025/q10.png",     "第10题图：3×3数表（第1至3行、第1至3列矩阵）", 230);
+  setImg("math7a_tq_mid_25_q13",     "assets/exams/math7a-tq-mid-2025/q13.png",     "第13题图：印有“落、霞、孤、鹜、齐、飞”的正方体表面展开图", 198);
+  setImg("math7a_tq_mid_25_q15",     "assets/exams/math7a-tq-mid-2025/q15.png",     "第15题图：由三角形组合而成的第1个至第4个图案序列（保留灰阶阴影）", 560);
+  setImg("math7a_tq_mid_25_q18",     "assets/exams/math7a-tq-mid-2025/q18.png",     "第18题图：标有整数刻度 -5 至 5 的空白数轴", 446);
+  setImg("math7a_tq_mid_25_q18_ans", "assets/exams/math7a-tq-mid-2025/q18_ans.png", "第18题参考作图：数轴精准标出 -2.5、-2、0、1、|-3|、3又1/2 及由大到小排列", 640);
+  setImg("math7a_tq_mid_25_q21",     "assets/exams/math7a-tq-mid-2025/q21.png",     "第21题图：从正面看、从左面看、从上面看空白4×4虚线网格及小正方体几何体立体图", 568);
+  setImg("math7a_tq_mid_25_q21_ans", "assets/exams/math7a-tq-mid-2025/q21_ans.png", "第21题(2)参考作图：几何体（9个小正方体）主视图（2-1-3）、左视图（3-1-1）与俯视图（3-2-1）标准网格画法", 660);
+  setImg("math7a_tq_mid_25_q24",     "assets/exams/math7a-tq-mid-2025/q24.png",     "第24题图：两块长方形绿地与五彩石阴影造型（图1含半径a、b四分之一圆扇形，图2含直径a圆形，保留原灰阶阴影）", 440);
+  setImg("math7a_tq_mid_25_q26",     "assets/exams/math7a-tq-mid-2025/q26.png",     "第26题图：图1数轴线段AB距离示意图与图2数轴（-6至5）动点探究图", 495);
+
+  // =========================================================================
+  // Paper #389: 2025年11月济南市高新区七年级（上）期中数学真题卷（2025-2026学年）
+  // 13幅纯白底无水印1:1超清配图（11幅原卷无损精裁图，完整保留第10/25题原卷灰阶阴影 + 2幅第22/23题双色高清参考作图，统一16px纯白留白） (jn-7-math-a-gaoxin-mid-2025)
+  // =========================================================================
+  setImg('math7a_gx_mid_25_q3',      'assets/exams/math7a-gx-mid-2025/q3.png',      '第3题图：写有“数、学、核、心、素、养”六字的正方体2-2-2阶梯型表面展开图', 210);
+  setImg('math7a_gx_mid_25_q5',      'assets/exams/math7a-gx-mid-2025/q5.png',      '第5题图：标有实数a、b对应点位置的-5至5数轴示意图', 380);
+  setImg('math7a_gx_mid_25_q6',      'assets/exams/math7a-gx-mid-2025/q6.png',      '第6题图：带有圆形空洞和长方形空洞的小木板立体示意图', 190);
+  setImg('math7a_gx_mid_25_q8',      'assets/exams/math7a-gx-mid-2025/q8.png',      '第8题图：黑板上被手掌捂住二次三项式的演算等式（手掌 + (-x+3) = x²+3x-1）', 310);
+  setImg('math7a_gx_mid_25_q10',     'assets/exams/math7a-gx-mid-2025/q10.png',     '第10题图：长为a宽为b的池塘边长方形土地及三面宽1小路与灰阶阴影菜地示意图', 250);
+  setImg('math7a_gx_mid_25_q11',     'assets/exams/math7a-gx-mid-2025/q11.png',     '第11题图：输入x经平方、乘以3、减去5并判断结果是否大于0循环输出的程序流程图', 600);
+  setImg('math7a_gx_mid_25_q18',     'assets/exams/math7a-gx-mid-2025/q18.png',     '第18题图：数轴上顶点C(-1)、A(0)、B构成的等边△ABC顺时针翻转示意图', 450);
+  setImg('math7a_gx_mid_25_q22',     'assets/exams/math7a-gx-mid-2025/q22.png',     '第22题图：标有整数刻度-5至5的数轴作图底图', 430);
+  setImg('math7a_gx_mid_25_q22_ans', 'assets/exams/math7a-gx-mid-2025/q22_ans.png', '第22题标准参考作图：在数轴上精准描出并标注-5、-3.5、0、2½四个点', 440);
+  setImg('math7a_gx_mid_25_q23',     'assets/exams/math7a-gx-mid-2025/q23.png',     '第23题图：图1棱长为2的小正方体堆叠几何体与图2从正面看、从左面看、从上面看3×3虚线网格', 580);
+  setImg('math7a_gx_mid_25_q23_ans', 'assets/exams/math7a-gx-mid-2025/q23_ans.png', '第23题(1)标准参考作图：图2三视图网格中精准绘出的主视图(2,1,2)、左视图(2,2,1)与俯视图(5格)', 460);
+  setImg('math7a_gx_mid_25_q25',     'assets/exams/math7a-gx-mid-2025/q25.png',     '第25题图：长(a+b)、宽a的长方形内两块灰阶阴影四分之一圆绿地与白色五彩石区域示意图', 310);
+  setImg('math7a_gx_mid_25_q30',     'assets/exams/math7a-gx-mid-2025/q30.png',     '第30题图：图1数轴(A、E、D、C、B)、图2数轴(M、N)及图3动点电子蚂蚁P从B(40)向左运动至A(-20)三联图', 450);
+
+  // =========================================================================
+  // Paper #390: 2025年11月济南市天桥区八年级上学期期中数学真题卷（2025-2026学年）
+  // 13幅纯白底无水印无色笔1:1超清原卷精裁图（蓝紫红手写批注与灰底斜向水印100%净除，Q7/Q15/Q20/Q22/Q24/Q25交叉黑线无缝复原，统一16px纯白留白） (jn-8-math-a-tianqiao-mid-2025)
+  // =========================================================================
+  setImg('math8a_tq_mid_25_q5',   'assets/exams/math8a-tq-mid-2025/q5.png',   '第5题图：实数a、0、b在数轴上的对应点位置示意图', 180);
+  setImg('math8a_tq_mid_25_q7',   'assets/exams/math8a-tq-mid-2025/q7.png',   '第7题图：数轴上边长为2的正方形ABCD与以A为圆心、AC为半径画弧交数轴于点P示意图', 280);
+  setImg('math8a_tq_mid_25_q8_a', 'assets/exams/math8a-tq-mid-2025/q8_a.png', '第8题选项A图：y₁过一三四象限、y₂过一二四象限的两直线共存图象', 170);
+  setImg('math8a_tq_mid_25_q8_b', 'assets/exams/math8a-tq-mid-2025/q8_b.png', '第8题选项B图：y₁过一二三象限、y₂过一二四象限的两直线共存图象', 170);
+  setImg('math8a_tq_mid_25_q8_c', 'assets/exams/math8a-tq-mid-2025/q8_c.png', '第8题选项C图：y₁过一三四象限、y₂过二三四象限的两直线共存图象', 170);
+  setImg('math8a_tq_mid_25_q8_d', 'assets/exams/math8a-tq-mid-2025/q8_d.png', '第8题选项D图：y₁过一二四象限、y₂过二三四象限的两直线共存图象', 170);
+  setImg('math8a_tq_mid_25_q9',   'assets/exams/math8a-tq-mid-2025/q9.png',   '第9题图：客车与货车离C站路程y₁、y₂(km)与行驶时间x(h)关系图象（标360、60、2、6、P）', 300);
+  setImg('math8a_tq_mid_25_q13',  'assets/exams/math8a-tq-mid-2025/q13.png',  '第13题图：平面直角坐标系中经过(-1,3)的直线y=kx+b图象', 280);
+  setImg('math8a_tq_mid_25_q15',  'assets/exams/math8a-tq-mid-2025/q15.png',  '第15题图：直线y=-x+6交坐标轴于A、B与x轴动点C连线BC折叠示意图', 220);
+  setImg('math8a_tq_mid_25_q20',  'assets/exams/math8a-tq-mid-2025/q20.png',  '第20题图：10×10网格平面直角坐标系与△ABC（A(-3,4)、B(-4,1)、C(-1,2)）作图底图', 320);
+  setImg('math8a_tq_mid_25_q22',  'assets/exams/math8a-tq-mid-2025/q22.png',  '第22题图：图1（1号圆锥形帐篷）、图2（2号穹顶形帐篷）与h-x函数空白网格坐标系', 620);
+  setImg('math8a_tq_mid_25_q24',  'assets/exams/math8a-tq-mid-2025/q24.png',  '第24题图：直线AB与OB垂直平分线l（过E、D、P）及△ABP综合探究图', 230);
+  setImg('math8a_tq_mid_25_q25',  'assets/exams/math8a-tq-mid-2025/q25.png',  '第25题图：等边三角形“手拉手”综合探究四连图（图1问题提出、图2点D在BC上、图3点D在BC延长线上、图4等腰△ABC配等边△ACE）', 640);
+
+  // =========================================================================
+  // Paper #391: 2025年11月济南市高新区八年级上学期期中数学真题卷（2025-2026学年）
+  // 22幅纯白底无水印1:1超清原卷精裁图（18幅原卷几何、函数与情境插图，含Q2/Q7逐项独立选项图、Q13原灰阶阴影正方形、Q21原灰阶3D漏壶与Q25双探究图 + 4幅官方评分标准参考作图/辅助线答案图，统一16px纯白留白、原灰阶与红线100%完整保留） (jn-8-math-a-gaoxin-mid-2025)
+  // =========================================================================
+  setImg('math8a_gx_mid_25_q2_a',    'assets/exams/math8a-gx-mid-2025/q2_a.png',    '第2题选项A图：开口向右的抛物线图象（同一x>0对应两个y值，不是函数）', 155);
+  setImg('math8a_gx_mid_25_q2_b',    'assets/exams/math8a-gx-mid-2025/q2_b.png',    '第2题选项B图：过原点的波浪形函数图象', 165);
+  setImg('math8a_gx_mid_25_q2_c',    'assets/exams/math8a-gx-mid-2025/q2_c.png',    '第2题选项C图：过原点的单调递减曲线函数图象', 160);
+  setImg('math8a_gx_mid_25_q2_d',    'assets/exams/math8a-gx-mid-2025/q2_d.png',    '第2题选项D图：带竖直虚渐近线的双曲线型函数图象', 155);
+  setImg('math8a_gx_mid_25_q6',      'assets/exams/math8a-gx-mid-2025/q6.png',      '第6题图：3×3正方形网格及格点A、B、C、D位置示意图', 190);
+  setImg('math8a_gx_mid_25_q7_a',    'assets/exams/math8a-gx-mid-2025/q7_a.png',    '第7题选项A图：经过第一、二、三象限的一次函数直线（k>0，b>0）', 165);
+  setImg('math8a_gx_mid_25_q7_b',    'assets/exams/math8a-gx-mid-2025/q7_b.png',    '第7题选项B图：经过第一、三、四象限的一次函数直线（k>0，b<0）', 165);
+  setImg('math8a_gx_mid_25_q7_c',    'assets/exams/math8a-gx-mid-2025/q7_c.png',    '第7题选项C图：经过第一、二、四象限的一次函数直线（k<0，b>0）', 165);
+  setImg('math8a_gx_mid_25_q7_d',    'assets/exams/math8a-gx-mid-2025/q7_d.png',    '第7题选项D图：经过第二、三、四象限的一次函数直线（k<0，b<0）', 165);
+  setImg('math8a_gx_mid_25_q9',      'assets/exams/math8a-gx-mid-2025/q9.png',      '第9题图：高新区云巴线快慢车相向行驶双图（图1为y₁、y₂与x关系，图2为两车距离S与x分段折线ABCD）', 560);
+  setImg('math8a_gx_mid_25_q10',     'assets/exams/math8a-gx-mid-2025/q10.png',     '第10题图：平面直角坐标系中△ABC与第一象限内点P示意图', 225);
+  setImg('math8a_gx_mid_25_q13',     'assets/exams/math8a-gx-mid-2025/q13.png',     '第13题图：网格中边长为√5的灰阶阴影正方形及以数1为圆心画圆交数轴于P、Q示意图', 235);
+  setImg('math8a_gx_mid_25_q14',     'assets/exams/math8a-gx-mid-2025/q14.png',     '第14题图：直线l（y=x）与等腰直角递推弧线A₁–A₄、B₁–B₄示意图', 310);
+  setImg('math8a_gx_mid_25_q15',     'assets/exams/math8a-gx-mid-2025/q15.png',     '第15题图：坐标轴上定点A、B与一次函数图象上动点P示意图', 240);
+  setImg('math8a_gx_mid_25_q19',     'assets/exams/math8a-gx-mid-2025/q19.png',     '第19题图：10×10正方形网格中格点三角形ABC及对称点A₁作图底图', 265);
+  setImg('math8a_gx_mid_25_q19_ans', 'assets/exams/math8a-gx-mid-2025/q19_ans.png', '第19题官方参考作图：对称轴直线l、对称图形△A₁B₁C₁及红色连线A₁B与交点P', 250);
+  setImg('math8a_gx_mid_25_q21',     'assets/exams/math8a-gx-mid-2025/q21.png',     '第21题图：古代计时器“漏壶”圆锥+圆柱灰阶实物示意图（图1）与液面高度坐标网格（图2）', 480);
+  setImg('math8a_gx_mid_25_q21_ans', 'assets/exams/math8a-gx-mid-2025/q21_ans.png', '第21题官方参考作图：图2中描出(1,6)至(5,22)五点并连成的直线y=4x+2', 280);
+  setImg('math8a_gx_mid_25_q23',     'assets/exams/math8a-gx-mid-2025/q23.png',     '第23题图：平面直角坐标系中直线AB与直线OC相交于点C示意图', 215);
+  setImg('math8a_gx_mid_25_q23_ans', 'assets/exams/math8a-gx-mid-2025/q23_ans.png', '第23题(2)官方双情形参考作图：情况①点P在OC上与情况②点P在OB上面积分割示意图', 440);
+  setImg('math8a_gx_mid_25_q25',     'assets/exams/math8a-gx-mid-2025/q25.png',     '第25题图：等腰直角△AOB射线动点D（图1）与轴对称点Q、动垂线MN⊥BM交QA于N（图2）双联图', 560);
+  setImg('math8a_gx_mid_25_q25_ans', 'assets/exams/math8a-gx-mid-2025/q25_ans.png', '第25题(3)官方参考辅助线图：过点N作NP⊥x轴于P、QN交BM于G构造一线三垂直全等', 255);
 })();

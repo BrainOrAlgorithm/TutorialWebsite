@@ -5208,5 +5208,174 @@
         "district":  "历城区",
         "title":  "2026年11月济南市历城区稼轩中学（49级初三）九年级上学期期中英语真题卷（2026-2027学年）",
         "file":  "papers/jn-9-eng-a-jiaxuan-mid-2026.js"
+    },
+    {
+        "id":  "jn-7-eng-b-shizhong-mid-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/69f424c6000000001f007391"
+                       ],
+        "subject":  "英语",
+        "sourceType":  "xiaohongshu",
+        "grade":  "七年级",
+        "index":  378,
+        "district":  "市中区",
+        "title":  "2026年4月济南市市中区七年级下学期期中英语真题卷（2025-2026学年）",
+        "file":  "papers/jn-7-eng-b-shizhong-mid-2026.js"
+    },
+    {
+        "id":  "jn-7-eng-b-licheng-mid-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/69ff5b620000000036003759"
+                       ],
+        "subject":  "英语",
+        "sourceType":  "xiaohongshu",
+        "grade":  "七年级",
+        "index":  379,
+        "district":  "历城区",
+        "title":  "2026年4月济南市历城区七年级下学期期中英语真题卷（2025-2026学年）",
+        "file":  "papers/jn-7-eng-b-licheng-mid-2026.js"
+    },
+    {
+        "id":  "jn-9-math-b-laiwu-ym2-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6a0ee414000000003503b043"
+                       ],
+        "subject":  "数学",
+        "sourceType":  "xiaohongshu",
+        "grade":  "九年级",
+        "index":  380,
+        "district":  "莱芜区",
+        "title":  "2026年5月济南市莱芜区九年级中考二模数学真题卷（2025-2026学年）",
+        "file":  "papers/jn-9-math-b-laiwu-ym2-2026.js"
+    },
+    {
+        "id":  "jn-9-cn-a-shizhong-fin-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6b223af20000000025038792"
+                       ],
+        "subject":  "语文",
+        "sourceType":  "xiaohongshu",
+        "grade":  "九年级",
+        "index":  381,
+        "district":  "市中区",
+        "title":  "2026年1月济南市市中区九年级上学期期末语文真题卷（2025-2026学年）",
+        "file":  "papers/jn-9-cn-a-shizhong-fin-2026.js"
+    },
+    {
+        "id":  "jn-7-cn-a-tianqiao-fin-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6b067efc000000002a00cbe8"
+                       ],
+        "subject":  "语文",
+        "sourceType":  "xiaohongshu",
+        "grade":  "七年级",
+        "index":  382,
+        "district":  "天桥区",
+        "title":  "2026年1月济南市天桥区（汇才学校）七年级上学期期末语文真题卷（2025-2026学年）",
+        "file":  "papers/jn-7-cn-a-tianqiao-fin-2026.js"
+    },
+    {
+        "id":  "jn-7-math-a-shizhong-mid-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6af27348000000002b039fe2"
+                       ],
+        "subject":  "数学",
+        "sourceType":  "xiaohongshu",
+        "grade":  "七年级",
+        "index":  383,
+        "district":  "市中区",
+        "title":  "2026年11月济南市市中区七年级上学期期中数学真题卷（2026-2027学年）",
+        "file":  "papers/jn-7-math-a-shizhong-mid-2026.js"
+    },
+    {
+        "id":  "jn-9-eng-a-yuxiu-dec-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6b236457000000000e0036df"
+                       ],
+        "subject":  "英语",
+        "sourceType":  "xiaohongshu",
+        "grade":  "九年级",
+        "index":  384,
+        "district":  "市中区",
+        "title":  "2026年12月济南育秀中学九年级上学期月考英语真题卷（2026-2027学年）",
+        "file":  "papers/jn-9-eng-a-yuxiu-dec-2026.js"
+    },
+    {
+        "id":  "jn-7-math-a-laiwu-mid-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6af02707000000000500902e"
+                       ],
+        "subject":  "数学",
+        "sourceType":  "xiaohongshu",
+        "grade":  "七年级",
+        "index":  385,
+        "district":  "莱芜区",
+        "title":  "2026年11月济南市莱芜区七年级（上）期中数学真题卷（鲁教版五四制·2026-2027学年）",
+        "file":  "papers/jn-7-math-a-laiwu-mid-2026.js"
+    },
+    {
+        "id":  "jn-7-math-a-zhangqiu-fin-2025",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6b18daea0000000025038952"
+                       ],
+        "subject":  "数学",
+        "sourceType":  "xiaohongshu",
+        "grade":  "七年级",
+        "index":  386,
+        "district":  "章丘区",
+        "title":  "2025年1月济南市章丘区七年级（上）期末数学真题卷（2024-2025学年）",
+        "file":  "papers/jn-7-math-a-zhangqiu-fin-2025.js"
+    },
+    {
+        "id":  "jn-7-math-a-tianqiao-mid-2025",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6adc5dc3000000002c0231a9"
+                       ],
+        "subject":  "数学",
+        "sourceType":  "xiaohongshu",
+        "grade":  "七年级",
+        "index":  387,
+        "district":  "天桥区",
+        "title":  "2025年11月济南市天桥区七年级上学期期中数学真题卷（2025-2026学年）",
+        "file":  "papers/jn-7-math-a-tianqiao-mid-2025.js"
+    },
+    {
+        "id":  "jn-7-math-a-gaoxin-mid-2025",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6adc040c0000000025023779"
+                       ],
+        "subject":  "数学",
+        "sourceType":  "xiaohongshu",
+        "grade":  "七年级",
+        "index":  388,
+        "district":  "高新区",
+        "title":  "2025年11月济南市高新区七年级（上）期中数学真题卷（2025-2026学年）",
+        "file":  "papers/jn-7-math-a-gaoxin-mid-2025.js"
+    },
+    {
+        "id":  "jn-8-math-a-tianqiao-mid-2025",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6ae30cab0000000035013674"
+                       ],
+        "subject":  "数学",
+        "sourceType":  "xiaohongshu",
+        "grade":  "八年级",
+        "index":  389,
+        "district":  "天桥区",
+        "title":  "2025年11月济南市天桥区八年级上学期期中数学真题卷（2025-2026学年）",
+        "file":  "papers/jn-8-math-a-tianqiao-mid-2025.js"
+    },
+    {
+        "id":  "jn-8-math-a-gaoxin-mid-2025",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6adf5db8000000001803b37a"
+                       ],
+        "subject":  "数学",
+        "sourceType":  "xiaohongshu",
+        "grade":  "八年级",
+        "index":  390,
+        "district":  "高新区",
+        "title":  "2025年11月济南市高新区八年级上学期期中数学真题卷（2025-2026学年）",
+        "file":  "papers/jn-8-math-a-gaoxin-mid-2025.js"
     }
 ]

@@ -37,7 +37,7 @@ window.JINAN_PAPERS.push({
         "**Hall IV: Clay Art**\n**Location:** On the right side of the second floor\n❖ Find out the history of clay art.\n❖ Buy clay pieces as gifts.",
         "**Hall I: Paper Cutting**\n**Location:** On the left side of the first floor\n❖ Learn about different kinds of paper-cuttings.\n❖ Experience how to make paper cutting.",
         "**Hall II: Tea Art**\n**Location:** On the right side of the first floor\n❖ Watch tea art performances.\n❖ Experience how to make a perfect cup of tea in person.",
-        "<u>**OPENING TIME:**</u> 1:00 PM--6:00 PM (closed on Mondays)\n<u>**PRICE:**</u> Adults (age 18+): $85 each　　Children (age 5-17): $65 each\nElders (age 65+) & Kids (under 5): free\n<u>**ATTENTION:**</u> * Any food or pets are not allowed in the museum.\n* Don't use flash when taking photos.\n* Keep a quiet environment for everyone.\n<u>**Book at *culturalshow@chinaartmuseum.com* Now!**</u>\nFor any questions, reach out to us through the following methods:\nMobile: +861804773340; WeChat: artshow88; Email: *culturalshow@chinaartmuseum.com*"
+        "<u>**OPENING TIME:**</u> 1:00 PM--6:00 PM (closed on Mondays)\n<u>**PRICE:**</u> Adults (age 18+): $85 each　　Children (age 5-17): $65 each\nElders (age 65+) & Kids (under 5): free\n<u>**ATTENTION:**</u> * Any food or pets are not allowed in the museum.\n* Don't use flash when taking photos.\n* Keep a quiet environment for everyone.\n<u><b>Book at <i>culturalshow@chinaartmuseum.com</i> Now!</b></u>\nFor any questions, reach out to us through the following methods:\nMobile: +861804773340; WeChat: artshow88; Email: <i>culturalshow@chinaartmuseum.com</i>"
       ],
       "translation": [
         {

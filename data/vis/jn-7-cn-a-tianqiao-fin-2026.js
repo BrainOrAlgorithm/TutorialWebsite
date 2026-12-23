@@ -1,0 +1,1 @@
+QCData.vis({"cn7a_tq_fin_26_q18":"\u003cimg src=\"assets/exams/cn7a-tq-fin-2026/q18.png?v=uhd6\" width=\"847\" height=\"576\" alt=\"第18题图：某校学生写字坐姿示意图（标注眼睛距离书本一尺远、身体距离桌子一拳远、双脚自然平放在地面上、背部不要靠在椅背上、左手按纸右手握笔双肘离开桌面）\" loading=\"lazy\" decoding=\"async\"\u003e"},{});
