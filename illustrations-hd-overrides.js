@@ -12474,4 +12474,195 @@
   setImg('math9a_huaiyin_mid_23_q24_ans', 'assets/papers/jn-9-math-a-huaiyin-mid-2023/q24_ans.png', '第24题参考图解：图a（△QCP∽△ABC）与图b（△PCQ∽△ABC）分类讨论示意图', 380);
   setImg('math9a_huaiyin_mid_23_q25',     'assets/papers/jn-9-math-a-huaiyin-mid-2023/q25.png',     '第25题图1与图2：等腰直角△ABC中45°三角板绕边BC上动点P旋转两种情形', 520);
   setImg('math9a_huaiyin_mid_23_q26',     'assets/papers/jn-9-math-a-huaiyin-mid-2023/q26.png',     '第26题图1与图2：灌溉车浇灌绿化带实景图及双抛物线与矩形DEFG坐标系模型', 600);
+
+  // #691 jn-9-phy-a-huaiyin-mid-2023 (27 PNGs)
+  setImg('phy9a_huaiyin_mid_23_q2',      'assets/papers/jn-9-phy-a-huaiyin-mid-2023/q2.png',      '第2题图：干冰投入装水盘中产生大量“白气”美食实物图', 230);
+  setImg('phy9a_huaiyin_mid_23_q4',      'assets/papers/jn-9-phy-a-huaiyin-mid-2023/q4.png',      '第4题图：2022年济南市与青岛市全年平均高温和低温变化对比曲线图', 480);
+  setImg('phy9a_huaiyin_mid_23_q5',      'assets/papers/jn-9-phy-a-huaiyin-mid-2023/q5.png',      '第5题图：内燃机能量流向图（E₁至E₅）', 310);
+  setImg('phy9a_huaiyin_mid_23_q7_a',    'assets/papers/jn-9-phy-a-huaiyin-mid-2023/q7_a.png',    '第7题选项A：单灯泡基本电路实物图', 165);
+  setImg('phy9a_huaiyin_mid_23_q7_b',    'assets/papers/jn-9-phy-a-huaiyin-mid-2023/q7_b.png',    '第7题选项B：两灯泡并联电路实物图', 165);
+  setImg('phy9a_huaiyin_mid_23_q7_c',    'assets/papers/jn-9-phy-a-huaiyin-mid-2023/q7_c.png',    '第7题选项C：导线跨接在灯泡两端造成短路的实物图', 165);
+  setImg('phy9a_huaiyin_mid_23_q7_d',    'assets/papers/jn-9-phy-a-huaiyin-mid-2023/q7_d.png',    '第7题选项D：两灯泡串联电路实物图', 165);
+  setImg('phy9a_huaiyin_mid_23_q8',      'assets/papers/jn-9-phy-a-huaiyin-mid-2023/q8.png',      '第8题图：同种材料等长不同粗细的串联导体AB与BC示意图', 250);
+  setImg('phy9a_huaiyin_mid_23_q9',      'assets/papers/jn-9-phy-a-huaiyin-mid-2023/q9.png',      '第9题图：两灯L₁、L₂与电流表连接的实物电路图', 240);
+  setImg('phy9a_huaiyin_mid_23_q10',     'assets/papers/jn-9-phy-a-huaiyin-mid-2023/q10.png',     '第10题图：电压表表盘示数（0～15V量程）及含开关S₁、S₂的串联电路图', 460);
+  setImg('phy9a_huaiyin_mid_23_q13',     'assets/papers/jn-9-phy-a-huaiyin-mid-2023/q13.png',     '第13题图：课本插图（a）电荷排斥、（b）验电器、（c）电吹风电路、（d）探究电阻影响因素实验', 560);
+  setImg('phy9a_huaiyin_mid_23_q14',     'assets/papers/jn-9-phy-a-huaiyin-mid-2023/q14.png',     '第14题图：石墨烯湿敏电阻R与定值电阻R₁串联检测叶片含水量电路图', 240);
+  setImg('phy9a_huaiyin_mid_23_q16',     'assets/papers/jn-9-phy-a-huaiyin-mid-2023/q16.png',     '第16题图：云南名菜气锅鸡实物图', 220);
+  setImg('phy9a_huaiyin_mid_23_q17',     'assets/papers/jn-9-phy-a-huaiyin-mid-2023/q17.png',     '第17题图：电阻测量仪表（欧姆表）刻度盘示意图', 320);
+  setImg('phy9a_huaiyin_mid_23_q18',     'assets/papers/jn-9-phy-a-huaiyin-mid-2023/q18.png',     '第18题图：四冲程汽油机工作循环A、B、C、D冲程示意图', 480);
+  setImg('phy9a_huaiyin_mid_23_q19',     'assets/papers/jn-9-phy-a-huaiyin-mid-2023/q19.png',     '第19题图：图甲可调亮度台灯与图乙电位器内部结构示意图', 360);
+  setImg('phy9a_huaiyin_mid_23_q20',     'assets/papers/jn-9-phy-a-huaiyin-mid-2023/q20.png',     '第20题图：卫生间照明灯和换气扇电路作图框（220V电源）', 260);
+  setImg('phy9a_huaiyin_mid_23_q20_ans', 'assets/papers/jn-9-phy-a-huaiyin-mid-2023/q20_ans.png', '第20题参考作图：照明灯与电动机M并联且各支路串联独立开关接220V电源', 240);
+  setImg('phy9a_huaiyin_mid_23_q21',     'assets/papers/jn-9-phy-a-huaiyin-mid-2023/q21.png',     '第21题图：光控与声控开关控制楼道灯电路作图框（220V电源）', 260);
+  setImg('phy9a_huaiyin_mid_23_q21_ans', 'assets/papers/jn-9-phy-a-huaiyin-mid-2023/q21_ans.png', '第21题参考作图：光控开关S₁、声控开关S₂与灯泡串联接220V电源', 260);
+  setImg('phy9a_huaiyin_mid_23_q22',     'assets/papers/jn-9-phy-a-huaiyin-mid-2023/q22.png',     '第22题图：济南油电混动出租车实物图', 230);
+  setImg('phy9a_huaiyin_mid_23_q23',     'assets/papers/jn-9-phy-a-huaiyin-mid-2023/q23.png',     '第23题图：电阻R₁与R₂串联且电压表测R₁电压的电路图', 270);
+  setImg('phy9a_huaiyin_mid_23_q24',     'assets/papers/jn-9-phy-a-huaiyin-mid-2023/q24.png',     '第24题图：电阻R₁与R₂并联、开关S在干路且S₁在R₂支路的电路图', 270);
+  setImg('phy9a_huaiyin_mid_23_q25',     'assets/papers/jn-9-phy-a-huaiyin-mid-2023/q25.png',     '第25题图：观察水沸腾实验装置A、沸腾温度—时间图像B及气泡变化C、D示意图', 500);
+  setImg('phy9a_huaiyin_mid_23_q26',     'assets/papers/jn-9-phy-a-huaiyin-mid-2023/q26.png',     '第26题图：比较沙子和水吸热能力实验装置甲、温度计示数乙及温度—时间图像丙', 540);
+  setImg('phy9a_huaiyin_mid_23_q27',     'assets/papers/jn-9-phy-a-huaiyin-mid-2023/q27.png',     '第27题图：测量小灯泡正常发光时电阻的未完成实物连接电路图', 340);
+  setImg('phy9a_huaiyin_mid_23_q27_ans', 'assets/papers/jn-9-phy-a-huaiyin-mid-2023/q27_ans.png', '第27题参考作图：补连小灯泡与电流表串联及电压表并联在小灯泡两端的完整实物电路图', 340);
+
+  // #692 jn-9-eng-a-huaiyin-mid-2023 (5 PNGs)
+  setImg('eng9a_huaiyin_mid_23_q76', 'assets/papers/jn-9-eng-a-huaiyin-mid-2023/q76.png', '第76题情境运用配图：电影院看电影场景', 200);
+  setImg('eng9a_huaiyin_mid_23_q77', 'assets/papers/jn-9-eng-a-huaiyin-mid-2023/q77.png', '第77题情境运用配图：中国工商银行（ICBC）营业时间牌（周一至周五：9:00-17:00）', 200);
+  setImg('eng9a_huaiyin_mid_23_q78', 'assets/papers/jn-9-eng-a-huaiyin-mid-2023/q78.png', '第78题情境运用配图：一双标明“棉袜”的袜子', 200);
+  setImg('eng9a_huaiyin_mid_23_q79', 'assets/papers/jn-9-eng-a-huaiyin-mid-2023/q79.png', '第79题情境运用配图：穿11号球衣打篮球的男孩', 200);
+  setImg('eng9a_huaiyin_mid_23_q80', 'assets/papers/jn-9-eng-a-huaiyin-mid-2023/q80.png', '第80题情境运用配图：台式计算机（computer）', 200);
+
+  // #693 jn-9-chem-a-changqing-mid-2023 (24 PNGs)
+  setImg('chem9a_changqing_mid_23_q2_a'  , 'assets/papers/jn-9-chem-a-changqing-mid-2023/q2_a.png'   , '第2题选项A：加热试管中液体操作示意图', 145);
+  setImg('chem9a_changqing_mid_23_q2_b'  , 'assets/papers/jn-9-chem-a-changqing-mid-2023/q2_b.png'   , '第2题选项B：过滤浊液未用玻璃棒引流示意图', 130);
+  setImg('chem9a_changqing_mid_23_q2_c'  , 'assets/papers/jn-9-chem-a-changqing-mid-2023/q2_c.png'   , '第2题选项C：用嘴吹灭酒精灯操作示意图', 145);
+  setImg('chem9a_changqing_mid_23_q2_d'  , 'assets/papers/jn-9-chem-a-changqing-mid-2023/q2_d.png'   , '第2题选项D：量筒读取液体体积平视凹液面最低处示意图', 130);
+  setImg('chem9a_changqing_mid_23_q4_a'  , 'assets/papers/jn-9-chem-a-changqing-mid-2023/q4_a.png'   , '第4题选项A：香烟烟气中的有毒物质危害人体健康漫画配图', 185);
+  setImg('chem9a_changqing_mid_23_q4_b'  , 'assets/papers/jn-9-chem-a-changqing-mid-2023/q4_b.png'   , '第4题选项B：用活性炭除去冰箱中的异味漫画配图', 185);
+  setImg('chem9a_changqing_mid_23_q4_c'  , 'assets/papers/jn-9-chem-a-changqing-mid-2023/q4_c.png'   , '第4题选项C：食品包装袋内充入氮气防腐漫画配图', 185);
+  setImg('chem9a_changqing_mid_23_q4_d'  , 'assets/papers/jn-9-chem-a-changqing-mid-2023/q4_d.png'   , '第4题选项D：多喝蒸馏水有益身体健康漫画配图', 185);
+  setImg('chem9a_changqing_mid_23_q5'    , 'assets/papers/jn-9-chem-a-changqing-mid-2023/q5.png'     , '第5题图：钠原子结构示意图（+11，2、8、1）及元素周期表钠单元格（11 Na 钠 22.99）', 260);
+  setImg('chem9a_changqing_mid_23_q9_a'  , 'assets/papers/jn-9-chem-a-changqing-mid-2023/q9_a.png'   , '第9题选项A：溶质质量从零线性增大至饱和后不变图像', 155);
+  setImg('chem9a_changqing_mid_23_q9_b'  , 'assets/papers/jn-9-chem-a-changqing-mid-2023/q9_b.png'   , '第9题选项B：溶质质量从非零起点保持水平不变图像', 155);
+  setImg('chem9a_changqing_mid_23_q9_c'  , 'assets/papers/jn-9-chem-a-changqing-mid-2023/q9_c.png'   , '第9题选项C：溶质质量从非零起点增大后保持不变图像', 155);
+  setImg('chem9a_changqing_mid_23_q9_d'  , 'assets/papers/jn-9-chem-a-changqing-mid-2023/q9_d.png'   , '第9题选项D：溶质质量从非零起点曲线持续增大图像', 155);
+  setImg('chem9a_changqing_mid_23_q10_a' , 'assets/papers/jn-9-chem-a-changqing-mid-2023/q10_a.png'  , '第10题选项A：密闭锥形瓶与气球中白磷燃烧验证质量守恒装置', 160);
+  setImg('chem9a_changqing_mid_23_q10_b' , 'assets/papers/jn-9-chem-a-changqing-mid-2023/q10_b.png'  , '第10题选项B：石棉网上方坩埚钳夹持镁条在空气中燃烧装置', 145);
+  setImg('chem9a_changqing_mid_23_q10_c' , 'assets/papers/jn-9-chem-a-changqing-mid-2023/q10_c.png'  , '第10题选项C：烧杯中蔗糖溶于水物理变化示意图', 160);
+  setImg('chem9a_changqing_mid_23_q10_d' , 'assets/papers/jn-9-chem-a-changqing-mid-2023/q10_d.png'  , '第10题选项D：敞口烧杯中过氧化氢溶液与二氧化锰混合装置', 165);
+  setImg('chem9a_changqing_mid_23_q11'   , 'assets/papers/jn-9-chem-a-changqing-mid-2023/q11.png'    , '第11题图：二氧化碳与氢气催化加热转化为乙烯和水的微观过程示意图', 560);
+  setImg('chem9a_changqing_mid_23_q14'   , 'assets/papers/jn-9-chem-a-changqing-mid-2023/q14.png'    , '第14题图：铜丝导热引燃白磷测定空气中氧气含量U形连通管实验装置', 240);
+  setImg('chem9a_changqing_mid_23_q16'   , 'assets/papers/jn-9-chem-a-changqing-mid-2023/q16.png'    , '第16题图：（2）①福岛核污染水排海示意图、②直饮水机主要工作流程及③电解水实验装置图', 640);
+  setImg('chem9a_changqing_mid_23_q17'   , 'assets/papers/jn-9-chem-a-changqing-mid-2023/q17.png'    , '第17题图：2008北京奥运会祥云火炬、2022北京冬奥会飞扬火炬及2023杭州亚运会主火炬配图', 580);
+  setImg('chem9a_changqing_mid_23_q18'   , 'assets/papers/jn-9-chem-a-changqing-mid-2023/q18.png'    , '第18题图：实验室常见气体制备、收集及铁丝在氧气中燃烧探究仪器A～F', 620);
+  setImg('chem9a_changqing_mid_23_q19'   , 'assets/papers/jn-9-chem-a-changqing-mid-2023/q19.png'    , '第19题图：（2）物质A～E转化关系框图（过氧化氢催化分解、过滤及水电解）', 380);
+  setImg('chem9a_changqing_mid_23_q20'   , 'assets/papers/jn-9-chem-a-changqing-mid-2023/q20.png'    , '第20题图：（1）硝酸钾溶解与升温实验、（2）溶液配制备选仪器A～G及（3）过氧化氢溶液质量分数测定实验', 600);
+
+  // #694 jn-9-hist-a-changqing-mid-2023 (6 PNGs)
+  setImg('hist9a_changqing_mid_23_q11', 'assets/papers/jn-9-hist-a-changqing-mid-2023/q11.png', '第11题图：明治维新时期的课堂', 320);
+  setImg('hist9a_changqing_mid_23_q22', 'assets/papers/jn-9-hist-a-changqing-mid-2023/q22.png', '第22题图：20世纪四十年代初期美国媒体漫画（希特勒、墨索里尼、广田弘毅瓜分世界）', 280);
+  setImg('hist9a_changqing_mid_23_q23', 'assets/papers/jn-9-hist-a-changqing-mid-2023/q23.png', '第23题图：第二次世界大战过程示意图（1939—1945年时间轴及①处待填）', 580);
+  setImg('hist9a_changqing_mid_23_q24', 'assets/papers/jn-9-hist-a-changqing-mid-2023/q24.png', '第24题图：战役图解（美英盟军跨过英吉利海峡诺曼底登陆与苏军东西夹击德军示意图）', 420);
+  setImg('hist9a_changqing_mid_23_q26', 'assets/papers/jn-9-hist-a-changqing-mid-2023/q26.png', '第26题材料二配图：法国大革命巴黎民众攻占巴士底狱历史画作', 380);
+  setImg('hist9a_changqing_mid_23_q28', 'assets/papers/jn-9-hist-a-changqing-mid-2023/q28.png', '第28题材料一配图：美国政府投资建设田纳西水利工程及蓝鹰——《全国工业复兴法》标志', 560);
+
+  // #695 jn-9-math-a-changqing-mid-2023 (19 PNGs)
+  setImg('math9a_changqing_mid_23_q1',   'assets/papers/jn-9-math-a-changqing-mid-2023/q1.png',   '第1题图：《九章算术》“堑堵”立体图形（标注正面观察方向）', 200);
+  setImg('math9a_changqing_mid_23_q1_a', 'assets/papers/jn-9-math-a-changqing-mid-2023/q1_a.png', '第1题选项A：带水平中虚线的矩形', 135);
+  setImg('math9a_changqing_mid_23_q1_b', 'assets/papers/jn-9-math-a-changqing-mid-2023/q1_b.png', '第1题选项B：矩形', 135);
+  setImg('math9a_changqing_mid_23_q1_c', 'assets/papers/jn-9-math-a-changqing-mid-2023/q1_c.png', '第1题选项C：直角在右下方的直角三角形', 120);
+  setImg('math9a_changqing_mid_23_q1_d', 'assets/papers/jn-9-math-a-changqing-mid-2023/q1_d.png', '第1题选项D：直角在左下方的直角三角形', 120);
+  setImg('math9a_changqing_mid_23_q2',   'assets/papers/jn-9-math-a-changqing-mid-2023/q2.png',   '第2题图：三条平行线l1、l2、l3被直线AC、DF所截示意图', 240);
+  setImg('math9a_changqing_mid_23_q9',   'assets/papers/jn-9-math-a-changqing-mid-2023/q9.png',   '第9题图：反比例函数y=5/x与y=-1/x图象及△ABC面积示意图', 280);
+  setImg('math9a_changqing_mid_23_q10',  'assets/papers/jn-9-math-a-changqing-mid-2023/q10.png',  '第10题图：正方形纸片ABCD沿PQ折叠几何图形', 250);
+  setImg('math9a_changqing_mid_23_q14',  'assets/papers/jn-9-math-a-changqing-mid-2023/q14.png',  '第14题图：用杠杆撬石头示意图（图1）与几何模型（图2）', 420);
+  setImg('math9a_changqing_mid_23_q15',  'assets/papers/jn-9-math-a-changqing-mid-2023/q15.png',  '第15题图：长30m宽20m矩形花园修建等宽小道示意图', 240);
+  setImg('math9a_changqing_mid_23_q16',  'assets/papers/jn-9-math-a-changqing-mid-2023/q16.png',  '第16题图：矩形ABCD中EF⊥AC交AB、CD于E、F求AF+CE最小值', 180);
+  setImg('math9a_changqing_mid_23_q18',  'assets/papers/jn-9-math-a-changqing-mid-2023/q18.png',  '第18题图：AB∥CD且AD、BC相交于点O的相似三角形示意图', 210);
+  setImg('math9a_changqing_mid_23_q19',  'assets/papers/jn-9-math-a-changqing-mid-2023/q19.png',  '第19题图：平面直角坐标系网格中的△ABC对称与位似作图底图', 340);
+  setImg('math9a_changqing_mid_23_q21',  'assets/papers/jn-9-math-a-changqing-mid-2023/q21.png',  '第21题图：旗杆AB与标杆CD及其阳光影长DE示意图', 310);
+  setImg('math9a_changqing_mid_23_q22',  'assets/papers/jn-9-math-a-changqing-mid-2023/q22.png',  '第22题图：项目式学习测量旗杆高度方案一（图①）与方案二（图②）示意图', 560);
+  setImg('math9a_changqing_mid_23_q23',  'assets/papers/jn-9-math-a-changqing-mid-2023/q23.png',  '第23题图：△ABC与△DEC相似几何图形', 220);
+  setImg('math9a_changqing_mid_23_q24',  'assets/papers/jn-9-math-a-changqing-mid-2023/q24.png',  '第24题图：课后服务课程喜好情况条形统计图与扇形统计图', 620);
+  setImg('math9a_changqing_mid_23_q25',  'assets/papers/jn-9-math-a-changqing-mid-2023/q25.png',  '第25题图：直角三角形ABC中双动点P、Q运动示意图', 260);
+  setImg('math9a_changqing_mid_23_q26',  'assets/papers/jn-9-math-a-changqing-mid-2023/q26.png',  '第26题图：正方形ABCD与正方形CEGF旋转探究（图①、图②、图③）', 640);
+
+  // #696 jn-9-phy-a-changqing-mid-2023 (27 PNGs)
+  setImg('phy9a_changqing_mid_23_q2',      'assets/papers/jn-9-phy-a-changqing-mid-2023/q2.png',      '第2题图：园博园长清湖云雾缭绕实景图', 260);
+  setImg('phy9a_changqing_mid_23_q3_a',    'assets/papers/jn-9-phy-a-changqing-mid-2023/q3_a.png',    '第3题选项A：非晶体凝固温度-时间图象', 150);
+  setImg('phy9a_changqing_mid_23_q3_b',    'assets/papers/jn-9-phy-a-changqing-mid-2023/q3_b.png',    '第3题选项B：非晶体熔化温度-时间图象', 150);
+  setImg('phy9a_changqing_mid_23_q3_c',    'assets/papers/jn-9-phy-a-changqing-mid-2023/q3_c.png',    '第3题选项C：晶体熔化温度-时间图象', 155);
+  setImg('phy9a_changqing_mid_23_q3_d',    'assets/papers/jn-9-phy-a-changqing-mid-2023/q3_d.png',    '第3题选项D：晶体凝固温度-时间图象', 150);
+  setImg('phy9a_changqing_mid_23_q5_a',    'assets/papers/jn-9-phy-a-changqing-mid-2023/q5_a.png',    '第5题选项A：四冲程汽油机吸气冲程示意图', 130);
+  setImg('phy9a_changqing_mid_23_q5_b',    'assets/papers/jn-9-phy-a-changqing-mid-2023/q5_b.png',    '第5题选项B：四冲程汽油机压缩冲程示意图', 130);
+  setImg('phy9a_changqing_mid_23_q5_c',    'assets/papers/jn-9-phy-a-changqing-mid-2023/q5_c.png',    '第5题选项C：四冲程汽油机做功冲程示意图', 130);
+  setImg('phy9a_changqing_mid_23_q5_d',    'assets/papers/jn-9-phy-a-changqing-mid-2023/q5_d.png',    '第5题选项D：四冲程汽油机排气冲程示意图', 130);
+  setImg('phy9a_changqing_mid_23_q8',      'assets/papers/jn-9-phy-a-changqing-mid-2023/q8.png',      '第8题图：并联电路实物连接图（开关S、灯L₁、L₂、电流表甲和乙）', 280);
+  setImg('phy9a_changqing_mid_23_q9_a',    'assets/papers/jn-9-phy-a-changqing-mid-2023/q9_a.png',    '第9题选项A：开关S₁、S₂与电动机M串联电路图', 165);
+  setImg('phy9a_changqing_mid_23_q9_b',    'assets/papers/jn-9-phy-a-changqing-mid-2023/q9_b.png',    '第9题选项B：S₁并联于电源两端且S₂与M串联电路图', 165);
+  setImg('phy9a_changqing_mid_23_q9_c',    'assets/papers/jn-9-phy-a-changqing-mid-2023/q9_c.png',    '第9题选项C：S₁、S₂并联后与M串联电路图', 165);
+  setImg('phy9a_changqing_mid_23_q9_d',    'assets/papers/jn-9-phy-a-changqing-mid-2023/q9_d.png',    '第9题选项D：S₂并联于电源两端且S₁与M串联电路图', 165);
+  setImg('phy9a_changqing_mid_23_q10',     'assets/papers/jn-9-phy-a-changqing-mid-2023/q10.png',     '第10题图：含灯L₁、L₂及电表a、b的电路图', 200);
+  setImg('phy9a_changqing_mid_23_q13',     'assets/papers/jn-9-phy-a-changqing-mid-2023/q13.png',     '第13题图：220V家庭电路及多台家用电器并联示意图', 540);
+  setImg('phy9a_changqing_mid_23_q15',     'assets/papers/jn-9-phy-a-changqing-mid-2023/q15.png',     '第15题图：探究水和煤油吸热能力实验装置图（甲、乙）', 420);
+  setImg('phy9a_changqing_mid_23_q17',     'assets/papers/jn-9-phy-a-changqing-mid-2023/q17.png',     '第17题图：图甲迅速下压活塞与图乙加热试管中水沸腾示意图', 360);
+  setImg('phy9a_changqing_mid_23_q18',     'assets/papers/jn-9-phy-a-changqing-mid-2023/q18.png',     '第18题图：柠檬水果电池（A、B金属片）连接电压表测电压示意图', 280);
+  setImg('phy9a_changqing_mid_23_q19',     'assets/papers/jn-9-phy-a-changqing-mid-2023/q19.png',     '第19题图：汽车转向灯控制横杆示意图', 240);
+  setImg('phy9a_changqing_mid_23_q20',     'assets/papers/jn-9-phy-a-changqing-mid-2023/q20.png',     '第20题图：左图电阻箱读数与右图滑动变阻器控制灯泡电路图', 480);
+  setImg('phy9a_changqing_mid_23_q21',     'assets/papers/jn-9-phy-a-changqing-mid-2023/q21.png',     '第21题图：抽油烟机内部电路作图虚线框及电源符号', 320);
+  setImg('phy9a_changqing_mid_23_q21_ans', 'assets/papers/jn-9-phy-a-changqing-mid-2023/q21_ans.png', '第21题参考作图：电动机M与开关S₁支路、照明灯L与开关S₂支路并联接入电源', 360);
+  setImg('phy9a_changqing_mid_23_q24',     'assets/papers/jn-9-phy-a-changqing-mid-2023/q24.png',     '第24题图：串联电路R₁、R₂与电压表V₁、V₂连接示意图', 230);
+  setImg('phy9a_changqing_mid_23_q25',     'assets/papers/jn-9-phy-a-changqing-mid-2023/q25.png',     '第25题图：水的沸腾实验装置与温度计读数（甲）、水中气泡（乙、丙）及沸腾图象（丁）', 580);
+  setImg('phy9a_changqing_mid_23_q26',     'assets/papers/jn-9-phy-a-changqing-mid-2023/q26.png',     '第26题图甲：探究串联电路电压特点电路图（L₁、L₂、A、B、C、电压表V）', 220);
+  setImg('phy9a_changqing_mid_23_q27',     'assets/papers/jn-9-phy-a-changqing-mid-2023/q27.png',     '第27题图：探究电流与电阻关系电路图（甲）、实物图（乙）及第5次实验电流表表盘（丙）', 600);
+
+  // #697 jn-9-eng-a-changqing-mid-2023 (6 PNGs)
+  setImg('eng9a_changqing_mid_23_read_a', 'assets/papers/jn-9-eng-a-changqing-mid-2023/read_a_poster.png', '阅读理解A篇原卷海报：Boracay Take a Wonderful Beach Tour 行程与票价宣传页', 520);
+  setImg('eng9a_changqing_mid_23_q76',    'assets/papers/jn-9-eng-a-changqing-mid-2023/q76.png',           '第76题情境运用配图：电影胶片与movies标识', 200);
+  setImg('eng9a_changqing_mid_23_q77',    'assets/papers/jn-9-eng-a-changqing-mid-2023/q77.png',           '第77题情境运用配图：中秋佳节字样与明月月饼图案', 200);
+  setImg('eng9a_changqing_mid_23_q78',    'assets/papers/jn-9-eng-a-changqing-mid-2023/q78.png',           '第78题情境运用配图：放风筝的孩子们', 200);
+  setImg('eng9a_changqing_mid_23_q79',    'assets/papers/jn-9-eng-a-changqing-mid-2023/q79.png',           '第79题情境运用配图：小汽车', 200);
+  setImg('eng9a_changqing_mid_23_q80',    'assets/papers/jn-9-eng-a-changqing-mid-2023/q80.png',           '第80题情境运用配图：杭州2022年第19届亚运会会徽', 200);
+
+  // #698 jn-9-cn-a-changqing-mid-2023 (1 PNGs)
+  setImg('cn9a_changqing_mid_23_q5', 'assets/papers/jn-9-cn-a-changqing-mid-2023/q5.png', '第5题原卷配图：“全国敬老月”（QUANGUO JINGLAOYUE）活动标志（双手托起爱心与拄拐杖的老人）', 220);
+
+  // #700 jn-9-phy-a-jiaxuan-oct-2023 (27 PNGs)
+  setImg('phy9a_jiaxuan_oct_23_q1', 'assets/papers/jn-9-phy-a-jiaxuan-oct-2023/q1.png', '第1题图：玻璃注射器封口压缩水柱示意图', 220);
+  setImg('phy9a_jiaxuan_oct_23_q3_a', 'assets/papers/jn-9-phy-a-jiaxuan-oct-2023/q3_a.png', '第3题选项A：用冲击钻钻孔钻头发热实景图', 150);
+  setImg('phy9a_jiaxuan_oct_23_q3_b', 'assets/papers/jn-9-phy-a-jiaxuan-oct-2023/q3_b.png', '第3题选项B：炉具烧水时水温升高实景图', 160);
+  setImg('phy9a_jiaxuan_oct_23_q3_c', 'assets/papers/jn-9-phy-a-jiaxuan-oct-2023/q3_c.png', '第3题选项C：金属块在沙石上摩擦升温示意图', 170);
+  setImg('phy9a_jiaxuan_oct_23_q3_d', 'assets/papers/jn-9-phy-a-jiaxuan-oct-2023/q3_d.png', '第3题选项D：锯木头锯条发热示意图', 160);
+  setImg('phy9a_jiaxuan_oct_23_q6', 'assets/papers/jn-9-phy-a-jiaxuan-oct-2023/q6.png', '第6题图：四冲程内燃机压缩冲程剖面示意图', 150);
+  setImg('phy9a_jiaxuan_oct_23_q9_a', 'assets/papers/jn-9-phy-a-jiaxuan-oct-2023/q9_a.png', '第9题选项A：煤气炉灶烧水实景图', 165);
+  setImg('phy9a_jiaxuan_oct_23_q9_b', 'assets/papers/jn-9-phy-a-jiaxuan-oct-2023/q9_b.png', '第9题选项B：寒风中搓手取暖插画图', 165);
+  setImg('phy9a_jiaxuan_oct_23_q9_c', 'assets/papers/jn-9-phy-a-jiaxuan-oct-2023/q9_c.png', '第9题选项C：加热试管水蒸气将塞子冲出示意图', 155);
+  setImg('phy9a_jiaxuan_oct_23_q9_d', 'assets/papers/jn-9-phy-a-jiaxuan-oct-2023/q9_d.png', '第9题选项D：双手弯折铁丝发烫实景图', 175);
+  setImg('phy9a_jiaxuan_oct_23_q10', 'assets/papers/jn-9-phy-a-jiaxuan-oct-2023/q10.png', '第10题图：灯泡L₁、L₂并联与干路开关S电路图', 220);
+  setImg('phy9a_jiaxuan_oct_23_q12_a', 'assets/papers/jn-9-phy-a-jiaxuan-oct-2023/q12_a.png', '第12题选项A：声控开关S声与光控开关S光串联控制灯泡电路图', 175);
+  setImg('phy9a_jiaxuan_oct_23_q12_b', 'assets/papers/jn-9-phy-a-jiaxuan-oct-2023/q12_b.png', '第12题选项B：声控开关S声与光控开关S光并联控制灯泡电路图', 175);
+  setImg('phy9a_jiaxuan_oct_23_q12_c', 'assets/papers/jn-9-phy-a-jiaxuan-oct-2023/q12_c.png', '第12题选项C：光控开关S光与灯泡并联电路图', 175);
+  setImg('phy9a_jiaxuan_oct_23_q12_d', 'assets/papers/jn-9-phy-a-jiaxuan-oct-2023/q12_d.png', '第12题选项D：声控开关S声与灯泡并联电路图', 175);
+  setImg('phy9a_jiaxuan_oct_23_q14', 'assets/papers/jn-9-phy-a-jiaxuan-oct-2023/q14.png', '第14题图：厚壁玻璃筒空气压缩引火仪实验装置图', 120);
+  setImg('phy9a_jiaxuan_oct_23_q15_a', 'assets/papers/jn-9-phy-a-jiaxuan-oct-2023/q15_a.png', '第15题选项A：L₁与L₂串联且S₂并联在L₂两端电路图', 175);
+  setImg('phy9a_jiaxuan_oct_23_q15_b', 'assets/papers/jn-9-phy-a-jiaxuan-oct-2023/q15_b.png', '第15题选项B：S₁控L₁支路与S₂控L₂支路并联电路图', 165);
+  setImg('phy9a_jiaxuan_oct_23_q15_c', 'assets/papers/jn-9-phy-a-jiaxuan-oct-2023/q15_c.png', '第15题选项C：干路开关S₁与支路开关S₂控制L₁、L₂并联电路图', 165);
+  setImg('phy9a_jiaxuan_oct_23_q15_d', 'assets/papers/jn-9-phy-a-jiaxuan-oct-2023/q15_d.png', '第15题选项D：干路开关S₁控制L₂且支路开关S₂控制L₁并联电路图', 165);
+  setImg('phy9a_jiaxuan_oct_23_q18', 'assets/papers/jn-9-phy-a-jiaxuan-oct-2023/q18.png', '第18题图：带同种负电荷的塑料丝呈章鱼状悬浮在塑料管上方实景图', 190);
+  setImg('phy9a_jiaxuan_oct_23_q20', 'assets/papers/jn-9-phy-a-jiaxuan-oct-2023/q20.png', '第20题图：发光二极管（LED）长短引脚实景图', 240);
+  setImg('phy9a_jiaxuan_oct_23_q23', 'assets/papers/jn-9-phy-a-jiaxuan-oct-2023/q23.png', '第23题图：含开关S₁、S₂、S₃及灯泡L₁、L₂的串并联变换电路图', 210);
+  setImg('phy9a_jiaxuan_oct_23_q24', 'assets/papers/jn-9-phy-a-jiaxuan-oct-2023/q24.png', '第24题图：烧瓶装水打气冲开瓶塞探究改变物体内能实验装置图', 230);
+  setImg('phy9a_jiaxuan_oct_23_q25', 'assets/papers/jn-9-phy-a-jiaxuan-oct-2023/q25.png', '第25题图：连接串联电路实物图（含导线a、b、c、d）及电路图虚线框', 480);
+  setImg('phy9a_jiaxuan_oct_23_q25_ans', 'assets/papers/jn-9-phy-a-jiaxuan-oct-2023/q25_ans.png', '第25题（2）官方参考作图：电源、开关S与灯泡L₁、L₂串联电路图', 230);
+  setImg('phy9a_jiaxuan_oct_23_q26', 'assets/papers/jn-9-phy-a-jiaxuan-oct-2023/q26.png', '第26题图：图甲酒精灯加热水和煤油实验装置与图乙温度随加热时间变化图像', 520);
+
+  // #701 jn-9-phy-a-xicheng-oct-2023 (29 PNGs)
+  setImg('phy9a_xicheng_oct_23_q2_a' , 'assets/papers/jn-9-phy-a-xicheng-oct-2023/q2_a.png' , '第2题选项A：温度先下降后在0℃上方保持不变再下降的凝固图像', 155);
+  setImg('phy9a_xicheng_oct_23_q2_b' , 'assets/papers/jn-9-phy-a-xicheng-oct-2023/q2_b.png' , '第2题选项B：温度从0℃以下上升至0℃保持不变再升高的熔化图像', 155);
+  setImg('phy9a_xicheng_oct_23_q2_c' , 'assets/papers/jn-9-phy-a-xicheng-oct-2023/q2_c.png' , '第2题选项C：温度从0℃以上降至0℃保持不变再降至0℃以下的水凝固图像', 155);
+  setImg('phy9a_xicheng_oct_23_q2_d' , 'assets/papers/jn-9-phy-a-xicheng-oct-2023/q2_d.png' , '第2题选项D：温度持续平滑下降的非晶体凝固图像', 155);
+  setImg('phy9a_xicheng_oct_23_q4'   , 'assets/papers/jn-9-phy-a-xicheng-oct-2023/q4.png'   , '第4题图：2022年济南市与青岛市全年各月平均高温和平均低温变化折线对比图', 540);
+  setImg('phy9a_xicheng_oct_23_q8_a' , 'assets/papers/jn-9-phy-a-xicheng-oct-2023/q8_a.png' , '第8题选项A：钻木取火示意图', 155);
+  setImg('phy9a_xicheng_oct_23_q8_b' , 'assets/papers/jn-9-phy-a-xicheng-oct-2023/q8_b.png' , '第8题选项B：金属勺放在热汤中实景照片', 125);
+  setImg('phy9a_xicheng_oct_23_q8_c' , 'assets/papers/jn-9-phy-a-xicheng-oct-2023/q8_c.png' , '第8题选项C：食品放入电冰箱内实景照片', 125);
+  setImg('phy9a_xicheng_oct_23_q8_d' , 'assets/papers/jn-9-phy-a-xicheng-oct-2023/q8_d.png' , '第8题选项D：物体放在取暖器旁实景照片', 145);
+  setImg('phy9a_xicheng_oct_23_q9'   , 'assets/papers/jn-9-phy-a-xicheng-oct-2023/q9.png'   , '第9题图：单缸四冲程汽油机工作循环及能量转化流程框图（吸气冲程、①②、③④、排气冲程）', 560);
+  setImg('phy9a_xicheng_oct_23_q11_a', 'assets/papers/jn-9-phy-a-xicheng-oct-2023/q11_a.png', '第11题选项A：水浴加热试管中冰熔化的实验装置示意图', 95);
+  setImg('phy9a_xicheng_oct_23_q11_b', 'assets/papers/jn-9-phy-a-xicheng-oct-2023/q11_b.png', '第11题选项B：空气压缩引火仪压下活塞实验示意图', 65);
+  setImg('phy9a_xicheng_oct_23_q11_c', 'assets/papers/jn-9-phy-a-xicheng-oct-2023/q11_c.png', '第11题选项C：热水杯与冷水杯扩散快慢对比实验示意图', 145);
+  setImg('phy9a_xicheng_oct_23_q11_d', 'assets/papers/jn-9-phy-a-xicheng-oct-2023/q11_d.png', '第11题选项D：易拉罐中冰块与盐混合降温实验照片', 120);
+  setImg('phy9a_xicheng_oct_23_q13'  , 'assets/papers/jn-9-phy-a-xicheng-oct-2023/q13.png'  , '第13题图：观察水的沸腾温度随时间变化图像（0~10min由90℃升至97℃，10~15min保持97℃）', 280);
+  setImg('phy9a_xicheng_oct_23_q14_a', 'assets/papers/jn-9-phy-a-xicheng-oct-2023/q14_a.png', '第14题选项A：海边沙滩遮阳伞实景照片', 160);
+  setImg('phy9a_xicheng_oct_23_q14_b', 'assets/papers/jn-9-phy-a-xicheng-oct-2023/q14_b.png', '第14题选项B：空调房间里放一盆水增湿照片', 160);
+  setImg('phy9a_xicheng_oct_23_q14_c', 'assets/papers/jn-9-phy-a-xicheng-oct-2023/q14_c.png', '第14题选项C：冬天室内暖气片供暖实景照片', 140);
+  setImg('phy9a_xicheng_oct_23_q14_d', 'assets/papers/jn-9-phy-a-xicheng-oct-2023/q14_d.png', '第14题选项D：用水冷却汽车发动机示意图', 155);
+  setImg('phy9a_xicheng_oct_23_q15_a', 'assets/papers/jn-9-phy-a-xicheng-oct-2023/q15_a.png', '第15题选项A：双刻度寒暑表（液体温度计）实物图', 75);
+  setImg('phy9a_xicheng_oct_23_q15_b', 'assets/papers/jn-9-phy-a-xicheng-oct-2023/q15_b.png', '第15题选项B：冬天菜窖里放置水桶防菜冻坏示意图', 165);
+  setImg('phy9a_xicheng_oct_23_q15_c', 'assets/papers/jn-9-phy-a-xicheng-oct-2023/q15_c.png', '第15题选项C：运载火箭点火升空照片', 85);
+  setImg('phy9a_xicheng_oct_23_q15_d', 'assets/papers/jn-9-phy-a-xicheng-oct-2023/q15_d.png', '第15题选项D：加热试管内水产生水蒸气冲出软木塞示意图', 150);
+  setImg('phy9a_xicheng_oct_23_q16'  , 'assets/papers/jn-9-phy-a-xicheng-oct-2023/q16.png'  , '第16题图：甲、乙两房间电炉烧开相同两壶水壶嘴上方“白气”对比图', 340);
+  setImg('phy9a_xicheng_oct_23_q20'  , 'assets/papers/jn-9-phy-a-xicheng-oct-2023/q20.png'  , '第20题图：电风扇能量流向图（输入电能100J转化为①能75J与内能②J）', 340);
+  setImg('phy9a_xicheng_oct_23_q21'  , 'assets/papers/jn-9-phy-a-xicheng-oct-2023/q21.png'  , '第21题图：洗手后使用热风干手器烘干双手示意图', 180);
+  setImg('phy9a_xicheng_oct_23_q24'  , 'assets/papers/jn-9-phy-a-xicheng-oct-2023/q24.png'  , '第24题图：图甲海波水浴熔化实验装置、图乙温度计局部放大示数42℃及图丙海波熔化温度—时间图像OABC', 480);
+  setImg('phy9a_xicheng_oct_23_q25'  , 'assets/papers/jn-9-phy-a-xicheng-oct-2023/q25.png'  , '第25题图：图甲水沸腾实验装置与图乙亮亮绘制的水温随时间变化图像（升温至98℃即截止）', 440);
+  setImg('phy9a_xicheng_oct_23_q26'  , 'assets/papers/jn-9-phy-a-xicheng-oct-2023/q26.png'  , '第26题图：用两套酒精灯和搅拌器分别加热相同质量水与煤油的对比实验装置', 480);
 })();
