@@ -94,6 +94,8 @@
       return plainVars(t, sub);
     }).join("").replace(/＜/g, "&lt;").replace(/＞/g, "&gt;");
   }
+  // 原文里写成 R_A、ρ_水 的，下划线后面的是下标
+  const SUBS = /(\u0004?)([A-Za-zρηΔλΩ]{1,3})(\u0005?)_\u0004?([浮合](?:[甲乙丙]|[a-z\d](?![A-Za-z0-9]))|醒后|睡前|乌龟|食用油|煤油|酱油|盐水|淡水|海水|黄河水|酒精|四边形|干木柴|小鸭|大鸭|铌合金|冬枣|樱桃|滑动|[甲乙丙丁铜铁铝水浮压总冰液汞额热吸放拉排人动盐地支煤]|max|min|[A-Z]{1,2}|[a-z]{1,2}|\d)\u0005?(?![A-Za-z0-9])/g;
   function plainVars(t, sub) {
       if (sub === "数学") t = t.replace(/([a-z])\u0304/g, "\u0010$1\u0011"); // 平均数 x̄：横线要压在字母上，交给公式去画
       if (sub === "数学") {
@@ -111,6 +113,7 @@
         });
       }
       if (sub === "数学") t = t.replace(/(^|[^\w\u0004])(?:\u0004)?S(?:\u0005)?_?(△|平行四边形|四边形|矩形|菱形|正方形|梯形|扇形|阴影|▱)(\u0004?[A-Z]{0,6}\u0005?)/g, (m, a, k, v) => `${a}\u0004S\u0005\u000e${k}${v}\u000f`); // 面积 S△ABC：右边是下标
+      t = t.replace(SUBS, "$1$2$3\u000e$4\u000f");
       return t.replace(/\u000e/g, "<sub>").replace(/\u000f/g, "</sub>").replace(/\u0001/g, '<span class="fr"><span>').replace(/\u0002/g, "</span><span>").replace(/\u0003/g, "</span></span>").replace(/\u0004/g, '<var>').replace(/\u0005/g, "</var>").replace(/\u0010(?:<var>)?([a-z])(?:<\/var>)?\u0011/g, '<span class="mx" data-tex="\\bar{$1}">$1\u0304</span>');
   }
 

@@ -9,6 +9,8 @@ const ctx = { window: {}, console }; ctx.window = ctx; vm.createContext(ctx);
 const run = (f) => vm.runInContext(fs.readFileSync(path.join(ROOT, f), "utf8"), ctx, { filename: f });
 run("data/index.js"); run("paper-core.js");
 const P = ctx.QC_INDEX.papers, C = ctx.QCCore;
+const SUBS = /([A-Za-zρηΔλΩ]{1,3})_([浮合](?:[甲乙丙]|[a-z\d](?![A-Za-z0-9]))|醒后|睡前|乌龟|食用油|煤油|酱油|盐水|淡水|海水|黄河水|酒精|四边形|干木柴|小鸭|大鸭|铌合金|冬枣|樱桃|滑动|[甲乙丙丁铜铁铝水浮压总冰液汞额热吸放拉排人动盐地支煤]|max|min|[A-Z]{1,2}|[a-z]{1,2}|\d)(?![A-Za-z0-9])/g; // 和 exam-engine.js 里的 SUBS 一样
+const sub = (s, k) => (k === "物理" || k === "数学" ? s.replace(SUBS, "$1<sub>$2</sub>") : s);
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const plain = (s) => String(s || "").replace(/<\/?[a-zA-Z][\w-]*(?:\s+[\w:-]+(?:="[^"]*")?)*\s*\/?>/g, "").replace(/\*\*/g, "").replace(/\$/g, "").replace(/_{3,}/g, "____").replace(/\s+/g, " ").trim();
 const head = (title, desc, url, up) => `<!DOCTYPE html>
@@ -26,7 +28,7 @@ P.forEach((p) => {
   try { vm.runInContext(fs.readFileSync(path.join(ROOT, p.src), "utf8"), c2); full = [...(c2.JINAN_PAPERS || []), ...(c2.JINAN_EXAMS || [])].find((x) => x.id === p.id); } catch { /* 只列基本信息 */ }
   if (full) try { C.normalizePaper(full); } catch { /* 忽略 */ }
   const t = title(p), info = [p.examDate, p.duration ? `${p.duration} 分钟` : "", p.totalScore ? `满分 ${p.totalScore} 分` : "", `${p.n[0]} 题`].filter(Boolean).join("，");
-  const secs = ((full && full.sections) || []).map((s) => `<h2>${esc(C.typo(s.title))}</h2><ol class="sp-q">${(s.questions || []).filter((q) => plain(q.stem)).slice(0, 40).map((q) => `<li value="${parseInt(q.num, 10) || 1}">${esc(C.typo(plain(q.stem).slice(0, 160), p.subject))}</li>`).join("")}</ol>`).join("");
+  const secs = ((full && full.sections) || []).map((s) => `<h2>${esc(C.typo(s.title))}</h2><ol class="sp-q">${(s.questions || []).filter((q) => plain(q.stem)).slice(0, 40).map((q) => `<li value="${parseInt(q.num, 10) || 1}">${sub(esc(C.typo(plain(q.stem).slice(0, 160), p.subject)), p.subject)}</li>`).join("")}</ol>`).join("");
   fs.writeFileSync(path.join(out, `${p.id}.html`), `${head(`${t} - 泉城题库`, `${t}，${info}。在线作答、自动批改、逐题解析，可下载 Word。`, `${BASE}p/${p.id}.html`, "../")}<div class="page-t"><div><h1>${esc(t)}</h1><p>${esc(info)}</p></div><div class="acts"><a class="btn btn-primary" href="../index.html#/p/${p.id}">在线作答，看答案解析</a></div></div>${secs}${foot}`);
 });
 const list = G.map((g) => { const a = P.filter((p) => p.grade === g); return a.length ? `<h2 class="sec-h">${g}</h2>${S.map((s) => { const b = a.filter((p) => p.subject === s).sort((x, y) => String(y.year).localeCompare(String(x.year)) || x.title.localeCompare(y.title, "zh")); return b.length ? `<h3>${g}${s}（${b.length} 套）</h3><ul>${b.map((p) => `<li><a href="${p.id}.html">${esc(title(p))}</a></li>`).join("")}</ul>` : ""; }).join("")}` : ""; }).join("");

@@ -1889,6 +1889,7 @@
   setImg(['jn-7-math-b-gaoxin-fin-2026-q22'], 'assets/exams/math7b-gx-fin-2026/q22.png', '第22题：平行线与射线AH、DE角度证明图', 320);
   setImg(['jn-7-math-b-gaoxin-fin-2026-q23'], 'assets/exams/math7b-gx-fin-2026/q23.png', '第23题：直角三角形ABC与CDE全等证明图', 300);
   setImg(['jn-7-math-b-gaoxin-fin-2026-q25'], 'assets/exams/math7b-gx-fin-2026/q25.png', '第25题：角平分线AD与平行线EG构造等腰三角形AFG图', 300);
+  setImg(['jn-7-math-b-gaoxin-fin-2026-q29'], 'assets/exams/math7b-gx-fin-2026/q29.png?v=1', '第29题图①：三角形ABC、中线AD和延长线DE；图②：三角形ABC、中线AD和线段BG', 600);
   setImg(['jn-7-math-b-gaoxin-fin-2026-q27'], 'assets/exams/math7b-gx-fin-2026/q27.png', '第27题：边长10cm正方形四角剪去小正方形阴影图', 280);
 
   // 2026.06 济南市市中区七年级（下）期末数学真题 (1:1 超清原卷配图+矢量表 16/16)
