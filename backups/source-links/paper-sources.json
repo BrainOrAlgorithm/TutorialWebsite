@@ -9231,5 +9231,137 @@
         "sourceUrls":  [
                            "zip3/【赠送】2020-2025九上月考、期中、期末试卷/槐荫区23年九上数学期中真题+解析.pdf"
                        ]
+    },
+    {
+        "index":  680,
+        "id":  "jn-9-phy-a-huaiyin-mid-2023",
+        "title":  "2023年11月济南市槐荫区九年级上学期期中物理真题卷（2023-2024学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-phy-a-huaiyin-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/槐荫区23年九上物理期中真题+解析.pdf"
+                       ]
+    },
+    {
+        "index":  681,
+        "id":  "jn-9-eng-a-huaiyin-mid-2023",
+        "title":  "2023年11月济南市槐荫区九年级上学期期中英语真题卷（2023-2024学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-eng-a-huaiyin-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/槐荫区23年九上英语期中真题+解析.pdf"
+                       ]
+    },
+    {
+        "index":  682,
+        "id":  "jn-9-chem-a-changqing-mid-2023",
+        "title":  "2023年11月济南市长清区九年级上学期期中化学真题卷（2023-2024学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-chem-a-changqing-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/长清区23年九上化学期中真题+解析.pdf"
+                       ]
+    },
+    {
+        "index":  683,
+        "id":  "jn-9-hist-a-changqing-mid-2023",
+        "title":  "2023年11月济南市长清区九年级上学期期中历史真题卷（2023-2024学年）",
+        "subject":  "历史",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-hist-a-changqing-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/长清区23年九上历史期中（无解析）.pdf"
+                       ]
+    },
+    {
+        "index":  684,
+        "id":  "jn-9-math-a-changqing-mid-2023",
+        "title":  "2023年11月济南市长清区九年级上学期期中数学真题卷（2023-2024学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-math-a-changqing-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/长清区23年九上数学期中（无解析）.pdf"
+                       ]
+    },
+    {
+        "index":  685,
+        "id":  "jn-9-phy-a-changqing-mid-2023",
+        "title":  "2023年11月济南市长清区九年级上学期期中物理真题卷（2023-2024学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-phy-a-changqing-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/长清区23年九上物理期中（无解析）.pdf"
+                       ]
+    },
+    {
+        "index":  686,
+        "id":  "jn-9-eng-a-changqing-mid-2023",
+        "title":  "2023年11月济南市长清区九年级上学期期中英语真题卷（2023-2024学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-eng-a-changqing-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/长清区23年九上英语期中（无解析）.pdf"
+                       ]
+    },
+    {
+        "index":  687,
+        "id":  "jn-9-cn-a-changqing-mid-2023",
+        "title":  "2023年11月济南市长清区九年级上学期期中语文真题卷（2023-2024学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-cn-a-changqing-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/长清区23年九上语文期中（无解析）.pdf"
+                       ]
+    },
+    {
+        "index":  688,
+        "id":  "jn-9-phy-a-jiaxuan-oct-2023",
+        "title":  "2023年10月济南市历城区稼轩学校九年级上学期第一次月考物理真题卷（2023-2024学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-phy-a-jiaxuan-oct-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、2023-2024历城区稼轩学校九年级上学期素质调研（一）物理试题（原卷版）.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、2023-2024历城区稼轩学校九年级上学期素质调研（一）物理试题（解析版）.pdf"
+                       ]
+    },
+    {
+        "index":  689,
+        "id":  "jn-9-phy-a-xicheng-oct-2023",
+        "title":  "2023年10月济南市槐荫区西城实验中学九年级上学期月考物理真题卷（2023-2024学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-phy-a-xicheng-oct-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、2023-2024西城实验中学九年级上学期月考物理试题（原卷版）.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、2023-2024西城实验中学九年级上学期月考物理试题（解析版）.pdf"
+                       ]
     }
 ]
