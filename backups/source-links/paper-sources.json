@@ -6481,5 +6481,72 @@
         "sourceUrls":  [
                            "https://www.xiaohongshu.com/discovery/item/6af7ccc200000000250134bc"
                        ]
+    },
+    {
+        "index":  475,
+        "id":  "jn-9-chem-a-changqing-mid-2026",
+        "title":  "2026年11月济南市长清区九年级上学期期中化学真题卷（2026-2027学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-chem-a-changqing-mid-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【长清区】九上化学期中考试卷（整理版）.pdf"
+                       ]
+    },
+    {
+        "index":  476,
+        "id":  "jn-9-phy-a-changqing-mid-2026",
+        "title":  "2026年11月济南市长清区九年级上学期期中物理真题卷（2026-2027学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-phy-a-changqing-mid-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【长清区】九上物理期中考试卷（整理版）.pdf"
+                       ]
+    },
+    {
+        "index":  477,
+        "id":  "jn-9-eng-a-changqing-mid-2026",
+        "title":  "2026年11月济南市长清区九年级上学期期中英语真题卷（2026-2027学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-eng-a-changqing-mid-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【长清区】九上英语期中考试卷（整理版）.pdf"
+                       ]
+    },
+    {
+        "index":  478,
+        "id":  "jn-9-cn-a-tianqiao-fin-2024",
+        "title":  "2024年1月济南市天桥区九年级上学期期末语文真题卷（2023-2024学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-cn-a-tianqiao-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/2020-2025/九上天桥区期末语文.pdf",
+                           "zip3/2020-2025/九上天桥区期末语文解析.pdf"
+                       ]
+    },
+    {
+        "index":  479,
+        "id":  "jn-9-cn-a-jinan-fin-2025",
+        "title":  "2025年1月济南市九年级上学期期末统考语文真题卷（2024年区域教育质量监测）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "济南市统考",
+        "file":  "papers/jn-9-cn-a-jinan-fin-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/2020-2025/9、2025.1济南九上期末统考语文试题.pdf",
+                           "zip3/2020-2025/9、2025.1济南九上期末【统考】语文答案.pdf"
+                       ]
     }
 ]

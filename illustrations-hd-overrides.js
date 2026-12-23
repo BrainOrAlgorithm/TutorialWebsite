@@ -9084,4 +9084,65 @@
 
   // #478 jn-8-cn-a-tianqiao-mid-2026 (1 PNGs)
   setImg('jn-8-cn-a-tianqiao-mid-2026:m2_chart', 'assets/papers/jn-8-cn-a-tianqiao-mid-2026/fig_m2_chart.png', '材料二图表：2021—2026年中国人形机器人产业规模及预测（产业规模柱状图与增长率折线图）', 520);
+
+  // #479 jn-9-chem-a-changqing-mid-2026 (17 PNGs)
+  setImg('v-cq9acm26-q4',    'assets/papers/jn-9-chem-a-changqing-mid-2026/q4.png',    '第4题图：铝元素周期表信息格（13 Al 铝 26.98）与铝原子结构示意图（+13 2 8 x）', 320);
+  setImg('v-cq9acm26-q6-a',  'assets/papers/jn-9-chem-a-changqing-mid-2026/q6_a.png',  '第6题选项A：加热液体实验操作示意图', 190);
+  setImg('v-cq9acm26-q6-b',  'assets/papers/jn-9-chem-a-changqing-mid-2026/q6_b.png',  '第6题选项B：滴加液体实验操作示意图', 190);
+  setImg('v-cq9acm26-q6-c',  'assets/papers/jn-9-chem-a-changqing-mid-2026/q6_c.png',  '第6题选项C：倾倒液体实验操作示意图', 190);
+  setImg('v-cq9acm26-q6-d',  'assets/papers/jn-9-chem-a-changqing-mid-2026/q6_d.png',  '第6题选项D：加热固体实验操作示意图', 190);
+  setImg('v-cq9acm26-q8',    'assets/papers/jn-9-chem-a-changqing-mid-2026/q8.png',    '第8题图：图1氢气在空气中燃烧干冷烧杯检验水雾示意图；图2电解水实验装置示意图（活塞、a管、b管及电源正负极）', 380);
+  setImg('v-cq9acm26-q10',   'assets/papers/jn-9-chem-a-changqing-mid-2026/q10.png',   '第10题图：红磷燃烧氧气浓度传感器实验装置及氧气体积分数（21%、15%、9%、3%、0，含a、b两点）随时间变化曲线', 400);
+  setImg('v-cq9acm26-q11',   'assets/papers/jn-9-chem-a-changqing-mid-2026/q11.png',   '第11题图：某化学反应微观模拟示意图（反应前、原子拆分、反应后及不同元素原子图例）', 580);
+  setImg('v-cq9acm26-q13',   'assets/papers/jn-9-chem-a-changqing-mid-2026/q13.png',   '第13题图：以太阳能为热源通过Fe₃O₄与FeO热化学循环分解水制取氢气的流程图（过程Ⅰ、过程Ⅱ、O₂、H₂O、H₂）', 340);
+  setImg('v-cq9acm26-q14-a', 'assets/papers/jn-9-chem-a-changqing-mid-2026/q14_a.png', '第14题选项A图：气体体积随时间变化图像（O₂为4mL、H₂为2mL）', 220);
+  setImg('v-cq9acm26-q14-b', 'assets/papers/jn-9-chem-a-changqing-mid-2026/q14_b.png', '第14题选项B图：氧气质量随加入过氧化氢质量变化先增后平图像', 220);
+  setImg('v-cq9acm26-q14-c', 'assets/papers/jn-9-chem-a-changqing-mid-2026/q14_c.png', '第14题选项C图：固体质量从原点出发随时间先增后平图像', 220);
+  setImg('v-cq9acm26-q14-d', 'assets/papers/jn-9-chem-a-changqing-mid-2026/q14_d.png', '第14题选项D图：固体中氧元素质量随时间由大于0处逐渐减小至大于0定值图像', 220);
+  setImg('v-cq9acm26-q17',   'assets/papers/jn-9-chem-a-changqing-mid-2026/q17.png',   '第17题图：上方为山泉水净化实验流程图；中部为（3）圆形滤纸折叠示意图A～D；下方为（5）操作③蒸馏原装置（a蒸馏烧瓶、b冷凝管、c锥形瓶）与改进装置示意图', 660);
+  setImg('v-cq9acm26-q18',   'assets/papers/jn-9-chem-a-changqing-mid-2026/q18.png',   '第18题图：上方为（1）实验室常见气体制备与收集装置A～E（含指定仪器a、b）；下方为（2）铁丝与木炭在氧气中燃烧实验一、实验二装置图', 640);
+  setImg('v-cq9acm26-q19',   'assets/papers/jn-9-chem-a-changqing-mid-2026/q19.png',   '第19题图：A～H八种物质转化关系流程图（反应①加热、反应②E、反应③G点燃）', 380);
+  setImg('v-cq9acm26-q20',   'assets/papers/jn-9-chem-a-changqing-mid-2026/q20.png',   '第20题图：上方为（1）配制50g质量分数为5%氯化钠溶液操作示意图A～E；下方为（2）过氧化氢分解反应装置与装置内物质总质量（100.5g降至95.7g）随时间变化曲线', 640);
+
+  // #480 jn-9-phy-a-changqing-mid-2026 (23 PNGs)
+  setImg('v-cq9apm26-q6-a', 'assets/papers/jn-9-phy-a-changqing-mid-2026/q6_a.png', '第6题选项A四冲程内燃机冲程示意图', 175);
+  setImg('v-cq9apm26-q6-b', 'assets/papers/jn-9-phy-a-changqing-mid-2026/q6_b.png', '第6题选项B四冲程内燃机冲程示意图', 175);
+  setImg('v-cq9apm26-q6-c', 'assets/papers/jn-9-phy-a-changqing-mid-2026/q6_c.png', '第6题选项C四冲程内燃机冲程示意图', 175);
+  setImg('v-cq9apm26-q6-d', 'assets/papers/jn-9-phy-a-changqing-mid-2026/q6_d.png', '第6题选项D四冲程内燃机冲程示意图', 175);
+  setImg('v-cq9apm26-q8',   'assets/papers/jn-9-phy-a-changqing-mid-2026/q8.png',   '第8题图：宾馆房卡插槽取电装置实物图', 190);
+  setImg('v-cq9apm26-q9-a', 'assets/papers/jn-9-phy-a-changqing-mid-2026/q9_a.png', '第9题选项A电路图', 210);
+  setImg('v-cq9apm26-q9-b', 'assets/papers/jn-9-phy-a-changqing-mid-2026/q9_b.png', '第9题选项B电路图', 210);
+  setImg('v-cq9apm26-q9-c', 'assets/papers/jn-9-phy-a-changqing-mid-2026/q9_c.png', '第9题选项C电路图', 190);
+  setImg('v-cq9apm26-q9-d', 'assets/papers/jn-9-phy-a-changqing-mid-2026/q9_d.png', '第9题选项D电路图', 190);
+  setImg('v-cq9apm26-q10',  'assets/papers/jn-9-phy-a-changqing-mid-2026/q10.png',  '第10题图：含开关S₁、S₂、灯泡L₁、L₂与电流表的实物连接图', 320);
+  setImg('v-cq9apm26-q12',  'assets/papers/jn-9-phy-a-changqing-mid-2026/q12.png',  '第12题图：电表指针偏转表盘示意图', 280);
+  setImg('v-cq9apm26-q14',  'assets/papers/jn-9-phy-a-changqing-mid-2026/q14.png',  '第14题图：防盗报警文物展示台结构与电路示意图', 400);
+  setImg('v-cq9apm26-q15',  'assets/papers/jn-9-phy-a-changqing-mid-2026/q15.png',  '第15题图：图1加热实验装置与图2甲、乙液体温度随时间变化图像', 380);
+  setImg('v-cq9apm26-q17',  'assets/papers/jn-9-phy-a-changqing-mid-2026/q17.png',  '第17题图：水火箭外观图（a）与内部结构图（b）', 380);
+  setImg('v-cq9apm26-q18',  'assets/papers/jn-9-phy-a-changqing-mid-2026/q18.png',  '第18题图：图甲电路图与图乙电流表指针示数图', 420);
+  setImg('v-cq9apm26-q19',  'assets/papers/jn-9-phy-a-changqing-mid-2026/q19.png',  '第19题图：家用调光台灯与旋钮电位器内部结构示意图', 420);
+  setImg('v-cq9apm26-q20',  'assets/papers/jn-9-phy-a-changqing-mid-2026/q20.png',  '第20题图：含电池组、开关、电流表与灯泡L₁、L₂的实验电路实物连接图', 300);
+  setImg('v-cq9apm26-q22',  'assets/papers/jn-9-phy-a-changqing-mid-2026/q22.png',  '第22题图：氢燃料电池大巴车实物图', 290);
+  setImg('v-cq9apm26-q23',  'assets/papers/jn-9-phy-a-changqing-mid-2026/q23.png',  '第23题图：含灯泡L₁、L₂与电流表A₁、A₂、A的电路图', 250);
+  setImg('v-cq9apm26-q24',  'assets/papers/jn-9-phy-a-changqing-mid-2026/q24.png',  '第24题图：3D打印笔绘画场景图（a）与简化加热电路图（b）', 440);
+  setImg('v-cq9apm26-q25',  'assets/papers/jn-9-phy-a-changqing-mid-2026/q25.png',  '第25题图：探究水沸腾实验装置图甲、温度计示数图乙与沸腾图像图丙', 560);
+  setImg('v-cq9apm26-q26',  'assets/papers/jn-9-phy-a-changqing-mid-2026/q26.png',  '第26题图：比较不同液体比热容与不同燃料热值实验装置甲乙丙及温度时间图像丁', 640);
+  setImg('v-cq9apm26-q27',  'assets/papers/jn-9-phy-a-changqing-mid-2026/q27.png',  '第27题图：探究电流与电阻关系电路图（a）、待补全实物图（b）与电压表示数图（c）', 600);
+
+  // #481 jn-9-eng-a-changqing-mid-2026 (11 PNGs)
+  setImg('eng9a_cq_mid_26_read_a', 'assets/papers/jn-9-eng-a-changqing-mid-2026/read_a.png', '阅读理解A篇配图：四款AI学习应用（Quizlet、Duolingo、Khanmigo、Xiaoyuan AI）图标、文字介绍与点赞评论分享交互栏', 680);
+  setImg('eng9a_cq_mid_26_read_b', 'assets/papers/jn-9-eng-a-changqing-mid-2026/read_b.png', '阅读理解B篇配图：年轻女农机手驾驶拖拉机在农田劳作的黑白插图', 280);
+  setImg('eng9a_cq_mid_26_q35_a', 'assets/papers/jn-9-eng-a-changqing-mid-2026/q35_a.png', '第35题篇章结构示意图：第1段在上方总领下方并列的第2、3、4段', 140);
+  setImg('eng9a_cq_mid_26_q35_b', 'assets/papers/jn-9-eng-a-changqing-mid-2026/q35_b.png', '第35题篇章结构示意图：上方并列的第2、3、4段汇入下方第1段', 130);
+  setImg('eng9a_cq_mid_26_q35_c', 'assets/papers/jn-9-eng-a-changqing-mid-2026/q35_c.png', '第35题篇章结构示意图：第1、2、3、4段横向依次相连', 170);
+  setImg('eng9a_cq_mid_26_q35_d', 'assets/papers/jn-9-eng-a-changqing-mid-2026/q35_d.png', '第35题篇章结构示意图：第1段引出第2段，再向下分出第3、4段', 120);
+  setImg('eng9a_cq_mid_26_q76', 'assets/papers/jn-9-eng-a-changqing-mid-2026/q76.png', '第76题情境运用配图：著名农业科学家袁隆平肖像简笔画', 200);
+  setImg('eng9a_cq_mid_26_q77', 'assets/papers/jn-9-eng-a-changqing-mid-2026/q77.png', '第77题情境运用配图：五名学生围坐在一起开展小组合作讨论', 200);
+  setImg('eng9a_cq_mid_26_q78', 'assets/papers/jn-9-eng-a-changqing-mid-2026/q78.png', '第78题情境运用配图：一名男生在实验桌前操作烧瓶与酒精灯做物理实验', 200);
+  setImg('eng9a_cq_mid_26_q79', 'assets/papers/jn-9-eng-a-changqing-mid-2026/q79.png', '第79题情境运用配图：一名男子举起标有Memory字样的杠铃进行锻炼', 210);
+  setImg('eng9a_cq_mid_26_q80', 'assets/papers/jn-9-eng-a-changqing-mid-2026/q80.png', '第80题情境运用配图：古代工匠在案前造纸的传统插画', 200);
+
+  // #483 jn-9-cn-a-jinan-fin-2025 (2 PNGs)
+  setImg('jn-9-cn-a-jinan-fin-2025:q4_charts', 'assets/papers/jn-9-cn-a-jinan-fin-2025/q4_charts.png', '第4题原卷双统计图表：左图为《学生参加红色研学活动情况》扇形统计图（了解且参加过24.52%、了解但没参加过35.33%、不了解且没参加过40.15%），右图为《学生对红色研学活动的态度》柱状统计图（十分期待65.35%、比较期待26.41%、一般8.24%、不期待0%）', 620);
+  setImg('jn-9-cn-a-jinan-fin-2025:m2_chart', 'assets/papers/jn-9-cn-a-jinan-fin-2025/m2_chart.png', '材料二原卷图表：《2021—2026年中国人形机器人产业规模及预测》柱折组合图（2021—2026E规模分别为15.7、12.0、39.1、92.1、166.3、243.2亿元，增长率分别为23.50%、33.60%、85.70%、135.90%、80.60%、46.20%）', 520);
 })();
