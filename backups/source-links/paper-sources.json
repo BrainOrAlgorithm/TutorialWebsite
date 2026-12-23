@@ -8968,5 +8968,138 @@
         "sourceUrls":  [
                            "zip3/【赠送】2020-2025九上月考、期中、期末试卷/2023年高新九上道法期中真题.pdf"
                        ]
+    },
+    {
+        "index":  660,
+        "id":  "jn-9-phy-a-gaoxin-fin-2024",
+        "title":  "2024年1月济南市高新区九年级上学期期末物理真题卷（2023-2024学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-phy-a-gaoxin-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上高新区期末物理（暂无解析）.pdf"
+                       ]
+    },
+    {
+        "index":  661,
+        "id":  "jn-9-chem-a-gaoxin-mid-2023",
+        "title":  "2023年11月济南市高新区九年级上学期期中化学真题卷（2023-2024学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-chem-a-gaoxin-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/2023年高新九上化学期中试题.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/2023年高新九上化学期中解析.pdf"
+                       ]
+    },
+    {
+        "index":  662,
+        "id":  "jn-9-math-a-gaoxin-mid-2023",
+        "title":  "2023年11月济南市高新区九年级上学期期中数学真题卷（2023-2024学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-math-a-gaoxin-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/2023年高新九上数学期中真题.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/2023年高新九上数学期中解析.pdf"
+                       ]
+    },
+    {
+        "index":  663,
+        "id":  "jn-9-eng-a-gaoxin-mid-2023",
+        "title":  "2023年11月济南市高新区九年级上学期期中英语真题卷（2023-2024学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-eng-a-gaoxin-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/2023年高新九上英语期中试题.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/2023年高新九上英语期中解析.pdf"
+                       ]
+    },
+    {
+        "index":  664,
+        "id":  "jn-9-chem-a-licheng-mid-2023",
+        "title":  "2023年11月济南市历城区九年级上学期期中化学真题卷（2023-2024学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-chem-a-licheng-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/历城区23年九上化学期中（无解析）.pdf"
+                       ]
+    },
+    {
+        "index":  665,
+        "id":  "jn-9-math-a-licheng-mid-2023",
+        "title":  "2023年11月济南市历城区九年级上学期期中数学真题卷（2023-2024学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-math-a-licheng-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/历城区23年九上数学期中真题+解析.pdf"
+                       ]
+    },
+    {
+        "index":  666,
+        "id":  "jn-9-phy-a-licheng-mid-2023",
+        "title":  "2023年11月济南市历城区九年级上学期期中物理真题卷（2023-2024学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-phy-a-licheng-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/历城区23年九上物理期中真题+解析.pdf"
+                       ]
+    },
+    {
+        "index":  667,
+        "id":  "jn-9-chem-a-tianqiao-mid-2023",
+        "title":  "2023年11月济南市天桥区九年级上学期期中化学真题卷（2023-2024学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-chem-a-tianqiao-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/天桥区23年九上化学期中真题+解析.pdf"
+                       ]
+    },
+    {
+        "index":  668,
+        "id":  "jn-9-phy-a-tianqiao-mid-2023",
+        "title":  "2023年11月济南市天桥区九年级上学期期中物理真题卷（2023-2024学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-phy-a-tianqiao-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/天桥区23年九上物理期中真题+解析.pdf"
+                       ]
+    },
+    {
+        "index":  669,
+        "id":  "jn-9-eng-a-tianqiao-mid-2023",
+        "title":  "2023年11月济南市天桥区九年级上学期期中英语真题卷（2023-2024学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-eng-a-tianqiao-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/天桥区23年九上英语期中（无解析）.pdf"
+                       ]
     }
 ]
