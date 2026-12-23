@@ -5377,5 +5377,240 @@
         "district":  "高新区",
         "title":  "2025年11月济南市高新区八年级上学期期中数学真题卷（2025-2026学年）",
         "file":  "papers/jn-8-math-a-gaoxin-mid-2025.js"
+    },
+    {
+        "index":  391,
+        "id":  "jn-9-zhongkao-chem-2026",
+        "title":  "2026年济南市中考化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "济南市统考",
+        "file":  "papers/jn-9-zhongkao-chem-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6aaa5a6800000000250359a2"
+                       ]
+    },
+    {
+        "index":  392,
+        "id":  "jn-9-zhongkao-chem-2025",
+        "title":  "2025年济南市中考化学真题卷（2024-2025学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "济南市统考",
+        "file":  "papers/jn-9-zhongkao-chem-2025.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6906d19f00000000070310f5"
+                       ]
+    },
+    {
+        "index":  393,
+        "id":  "jn-9-zhongkao-chem-2024",
+        "title":  "2024年济南市中考化学真题卷（2023-2024学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "济南市统考",
+        "file":  "papers/jn-9-zhongkao-chem-2024.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6707425d000000001b023e28"
+                       ]
+    },
+    {
+        "index":  394,
+        "id":  "jn-9-chem-b-lixia-ym1-2026",
+        "title":  "2026年4月济南市历下区九年级中考一模化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-chem-b-lixia-ym1-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/69ce06a0000000001d01ff10"
+                       ]
+    },
+    {
+        "index":  395,
+        "id":  "jn-9-chem-b-shizhong-ym1-2026",
+        "title":  "2026年4月济南市市中区九年级中考一模化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-chem-b-shizhong-ym1-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/69d66b9a000000001d01871a"
+                       ]
+    },
+    {
+        "index":  396,
+        "id":  "jn-9-chem-b-licheng-ym1-2026",
+        "title":  "2026年4月济南市历城区九年级中考一模化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-chem-b-licheng-ym1-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/69d6585b000000001b023208"
+                       ]
+    },
+    {
+        "index":  397,
+        "id":  "jn-9-chem-b-huaiyin-ym1-2026",
+        "title":  "2026年4月济南市槐荫区九年级中考一模化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-chem-b-huaiyin-ym1-2026.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/ZLuPhnbZj7A/"
+                       ]
+    },
+    {
+        "index":  398,
+        "id":  "jn-9-chem-b-zhangqiu-ym1-2026",
+        "title":  "2026年4月济南市章丘区九年级中考一模化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "章丘区",
+        "file":  "papers/jn-9-chem-b-zhangqiu-ym1-2026.js",
+        "sourceType":  "mixed",
+        "sourceUrls":  [
+                           "https://v.douyin.com/3kEBkW9HQGU/",
+                           "https://www.xiaohongshu.com/discovery/item/69f85730000000003601bf83"
+                       ]
+    },
+    {
+        "index":  399,
+        "id":  "jn-9-chem-b-changqing-ym1-2026",
+        "title":  "2026年4月济南市长清区九年级中考一模化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-chem-b-changqing-ym1-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/69db71ed000000001a0352cd"
+                       ]
+    },
+    {
+        "index":  400,
+        "id":  "jn-9-chem-b-tianqiao-ym1-2026",
+        "title":  "2026年4月济南市天桥区/莱芜区九年级中考一模化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-chem-b-tianqiao-ym1-2026.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/Ki4Ex2EelB4/"
+                       ]
+    },
+    {
+        "index":  401,
+        "id":  "jn-9-chem-b-lixia-ym2-2026",
+        "title":  "2026年4月济南市历下区九年级中考二模化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-chem-b-lixia-ym2-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/69f1cbde000000002301fb4d"
+                       ]
+    },
+    {
+        "index":  402,
+        "id":  "jn-9-chem-b-shizhong-ym2-2026",
+        "title":  "2026年5月济南市市中区九年级中考二模化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-chem-b-shizhong-ym2-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6a03fcc8000000000803d885"
+                       ]
+    },
+    {
+        "index":  403,
+        "id":  "jn-9-chem-b-huaiyin-ym2-2026",
+        "title":  "2026年5月济南市槐荫区九年级中考二模化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-chem-b-huaiyin-ym2-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6a0c104e000000003700e439"
+                       ]
+    },
+    {
+        "index":  404,
+        "id":  "jn-9-chem-b-tianqiao-ym2-2026",
+        "title":  "2026年5月济南市天桥区九年级中考二模化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-chem-b-tianqiao-ym2-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6a0443b00000000008000b9b"
+                       ]
+    },
+    {
+        "index":  405,
+        "id":  "jn-9-chem-b-licheng-ym2-2026",
+        "title":  "2026年5月济南市历城区九年级中考二模化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-chem-b-licheng-ym2-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6a1127e0000000003501c9a7"
+                       ]
+    },
+    {
+        "index":  406,
+        "id":  "jn-9-chem-b-gaoxin-ym2-2026",
+        "title":  "2026年5月济南市高新区九年级中考二模化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-chem-b-gaoxin-ym2-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6a00249c0000000006034004"
+                       ]
+    },
+    {
+        "index":  407,
+        "id":  "jn-9-chem-b-zhangqiu-ym2-2026",
+        "title":  "2026年5月济南市章丘区九年级中考二模化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "章丘区",
+        "file":  "papers/jn-9-chem-b-zhangqiu-ym2-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6a096d22000000000803da84"
+                       ]
+    },
+    {
+        "index":  408,
+        "id":  "jn-9-chem-b-changqing-ym2-2026",
+        "title":  "2026年5月济南市长清区九年级中考二模化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-chem-b-changqing-ym2-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6a1fece1000000003502fb8b"
+                       ]
     }
 ]

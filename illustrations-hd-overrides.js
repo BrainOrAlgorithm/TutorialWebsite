@@ -7946,4 +7946,322 @@
   setImg('math8a_gx_mid_25_q23_ans', 'assets/exams/math8a-gx-mid-2025/q23_ans.png', '第23题(2)官方双情形参考作图：情况①点P在OC上与情况②点P在OB上面积分割示意图', 440);
   setImg('math8a_gx_mid_25_q25',     'assets/exams/math8a-gx-mid-2025/q25.png',     '第25题图：等腰直角△AOB射线动点D（图1）与轴对称点Q、动垂线MN⊥BM交QA于N（图2）双联图', 560);
   setImg('math8a_gx_mid_25_q25_ans', 'assets/exams/math8a-gx-mid-2025/q25_ans.png', '第25题(3)官方参考辅助线图：过点N作NP⊥x轴于P、QN交BM于G构造一线三垂直全等', 255);
+
+  // #392 jn-9-zhongkao-chem-2026 (14 PNGs)
+  setImg('chem9_zk_26_q4',   'assets/exams/chem9-zk-2026/q4.png',   '第4题图：镁元素周期表信息格（12 Mg 镁 24.30）及镁原子结构示意图（+12，2 8 2）', 260);
+  setImg('chem9_zk_26_q7_a', 'assets/exams/chem9-zk-2026/q7_a.png', '第7题选项A：高温煅烧CaCO₃固体中钙元素质量随时间变化图像（误画为先增后平）', 185);
+  setImg('chem9_zk_26_q7_b', 'assets/exams/chem9-zk-2026/q7_b.png', '第7题选项B：常温下向pH=2的盐酸中加入NaOH溶液的pH变化图像', 210);
+  setImg('chem9_zk_26_q7_c', 'assets/exams/chem9-zk-2026/q7_c.png', '第7题选项C：通电分解H₂O生成H₂与O₂气体体积（2:1）随消耗H₂O质量变化图像', 185);
+  setImg('chem9_zk_26_q7_d', 'assets/exams/chem9-zk-2026/q7_d.png', '第7题选项D：常温下向KCl不饱和溶液中加入KCl固体溶液质量变化图像', 220);
+  setImg('chem9_zk_26_q10',  'assets/exams/chem9-zk-2026/q10.png',  '第10题图：图1铁钉在稀盐酸、蒸馏水、氯化钠溶液中腐蚀数字化压强装置及图2压强—时间曲线①②③', 620);
+  setImg('chem9_zk_26_q11',  'assets/exams/chem9-zk-2026/q11.png',  '第11题图：甲醇催化氧化生成甲醛与水的化学反应微观模拟示意图（甲乙丙丁及氢、氧、碳原子图例）', 660);
+  setImg('chem9_zk_26_q13',  'assets/exams/chem9-zk-2026/q13.png',  '第13题图：煤直接化学链气化技术循环流程图（Fe₂O₃→Fe→Fe₃O₄→Fe₂O₃及过程Ⅰ、Ⅱ、Ⅲ）', 250);
+  setImg('chem9_zk_26_q15',  'assets/exams/chem9-zk-2026/q15.png',  '第15题图：用含少量水蒸气的H₂测定Cu(OH)₂与CuO固体混合物组成的甲、乙、丙、丁串联实验装置图', 600);
+  setImg('chem9_zk_26_q16',  'assets/exams/chem9-zk-2026/q16.png',  '第16题图：实验室常见六种仪器示意图（a.量筒、b.蒸发皿、c.分液漏斗、d.酒精灯、e.玻璃棒、f.集气瓶）', 660);
+  setImg('chem9_zk_26_q17',  'assets/exams/chem9-zk-2026/q17.png',  '第17题图：（1）长征六号甲火箭“水母云”实景图与水蒸气凝华微观模拟示意图A、B、C；（3）稻壳制备单质硅工艺流程图', 660);
+  setImg('chem9_zk_26_q18',  'assets/exams/chem9-zk-2026/q18.png',  '第18题图：（1）锌粒与稀硫酸制取并排水收集氢气装置；（2）测定草木灰样品中K₂CO₃质量分数的A～F串联实验装置', 660);
+  setImg('chem9_zk_26_q19',  'assets/exams/chem9-zk-2026/q19.png',  '第19题图：化肥样品依次加Ba(NO₃)₂溶液过滤、滤液A加AgNO₃与稀硝酸、沉淀B加稀硝酸的实验探究流程图', 660);
+  setImg('chem9_zk_26_q20',  'assets/exams/chem9-zk-2026/q20.png',  '第20题图：图1自产NaOH喷淋吸收塔脱碳制Na₂CO₃工艺流程图及图2 NaCl与NaClO的溶解度曲线（标t℃及30℃坐标点）', 680);
+
+  // #393 jn-9-zhongkao-chem-2025 (16 PNGs)
+  setImg('chem9_zk_25_q2_a', 'assets/exams/chem9-zk-2025/q2_a.png', '第2题选项A：稀释浓硫酸（错误将水倒入浓硫酸中）', 155);
+  setImg('chem9_zk_25_q2_b', 'assets/exams/chem9-zk-2025/q2_b.png', '第2题选项B：点燃酒精灯（错误用燃着酒精灯引燃另一酒精灯）', 140);
+  setImg('chem9_zk_25_q2_c', 'assets/exams/chem9-zk-2025/q2_c.png', '第2题选项C：检查气密性（导管浸水、手握试管口冒气泡）', 175);
+  setImg('chem9_zk_25_q2_d', 'assets/exams/chem9-zk-2025/q2_d.png', '第2题选项D：过滤黄河水（缺少玻璃棒引流且漏斗尖嘴未靠杯壁）', 165);
+  setImg('chem9_zk_25_q4',   'assets/exams/chem9-zk-2025/q4.png',   '第4题图：第二周期锂(Li)至氖(Ne)八种元素名称、符号与原子结构示意图', 660);
+  setImg('chem9_zk_25_q6_a', 'assets/exams/chem9-zk-2025/q6_a.png', '第6题选项A：第1类橙黄底爆炸性物质标志', 130);
+  setImg('chem9_zk_25_q6_b', 'assets/exams/chem9-zk-2025/q6_b.png', '第6题选项B：第4类红白底火焰易于自燃的物质标志', 130);
+  setImg('chem9_zk_25_q6_c', 'assets/exams/chem9-zk-2025/q6_c.png', '第6题选项C：第6类白底骷髅毒性物质标志', 130);
+  setImg('chem9_zk_25_q6_d', 'assets/exams/chem9-zk-2025/q6_d.png', '第6题选项D：第8类上白下黄腐蚀性物质标志', 130);
+  setImg('chem9_zk_25_q10',  'assets/exams/chem9-zk-2025/q10.png',  '第10题图：石灰石与稀盐酸经粉碎机、反应釜、过滤器、蒸发池生产CaCl₂工业流程图', 400);
+  setImg('chem9_zk_25_q11',  'assets/exams/chem9-zk-2025/q11.png',  '第11题图：CO₂与H₂O在一定条件下生成CH₂O₂与O₂的微观模拟示意图及原子图例', 480);
+  setImg('chem9_zk_25_q14',  'assets/exams/chem9-zk-2025/q14.png',  '第14题图：KNO₃与NH₄Cl溶解度曲线（标有0℃、t₁℃交点、t₂℃及80g）', 255);
+  setImg('chem9_zk_25_q17',  'assets/exams/chem9-zk-2025/q17.png',  '第17题图：朱雀二号遥二运载火箭、伯瑞替尼结构简式、液氢重型卡车及绿氨合成供能流程图四联图', 680);
+  setImg('chem9_zk_25_q18',  'assets/exams/chem9-zk-2025/q18.png',  '第18题图：（一）铁系食品脱氧剂实景图与（二）KNO₃样品A、NaOH样品B实验探究流程图', 680);
+  setImg('chem9_zk_25_q19',  'assets/exams/chem9-zk-2025/q19.png',  '第19题图：图1数字化压强制氧装置、图2不同用量MnO₂压强曲线、图3铂丝与安全管制氧装置及A–E五联CO还原Fe₃O₄测定装置', 680);
+  setImg('chem9_zk_25_q20',  'assets/exams/chem9-zk-2025/q20.png',  '第20题图：（一）盐湖水经晒盐、沉镁、沉钙、沉锂制备Li₂CO₃工艺流程图及Li₂CO₃溶解度曲线', 660);
+
+  // #394 jn-9-zhongkao-chem-2024 (20 PNGs)
+  setImg('chem9_zk_24_q1_a',  'assets/exams/chem9-zk-2024/q1_a.png',  '第1题选项A全彩原图：火箭发射实景图', 145);
+  setImg('chem9_zk_24_q1_b',  'assets/exams/chem9-zk-2024/q1_b.png',  '第1题选项B全彩原图：海水提镁盐湖实景图', 195);
+  setImg('chem9_zk_24_q1_c',  'assets/exams/chem9-zk-2024/q1_c.png',  '第1题选项C全彩原图：干冰升华白雾实景图', 185);
+  setImg('chem9_zk_24_q1_d',  'assets/exams/chem9-zk-2024/q1_d.png',  '第1题选项D全彩原图：生物呼吸作用实景图', 180);
+  setImg('chem9_zk_24_q2',    'assets/exams/chem9-zk-2024/q2.png',    '第2题图：全国低碳日（National Low Carbon Day）全彩绿色主题徽标', 175);
+  setImg('chem9_zk_24_q4',    'assets/exams/chem9-zk-2024/q4.png',    '第4题图：《中国居民膳食指南》全彩平衡膳食宝塔与每日活动6000步及各类食物推荐摄入量图', 360);
+  setImg('chem9_zk_24_q6',    'assets/exams/chem9-zk-2024/q6.png',    '第6题图：氖（10 Ne 20.18）与钠（11 Na 22.99）元素周期表单元格及原子结构示意图', 560);
+  setImg('chem9_zk_24_q8',    'assets/exams/chem9-zk-2024/q8.png',    '第8题图：电解水实验装置示意图（a管接电源正极、b管接电源负极）', 145);
+  setImg('chem9_zk_24_q10_a', 'assets/exams/chem9-zk-2024/q10_a.png', '第10题选项A：燃烧蜡烛与水槽连接测定氧气含量实验装置图', 170);
+  setImg('chem9_zk_24_q10_b', 'assets/exams/chem9-zk-2024/q10_b.png', '第10题选项B：NaOH溶液与CuSO₄溶液置于托盘天平探究质量守恒装置图', 185);
+  setImg('chem9_zk_24_q10_c', 'assets/exams/chem9-zk-2024/q10_c.png', '第10题选项C：大烧杯罩住浓氨水烧杯a与滴有酚酞的蒸馏水烧杯b探究分子运动装置图', 175);
+  setImg('chem9_zk_24_q10_d', 'assets/exams/chem9-zk-2024/q10_d.png', '第10题选项D：等量5%稀盐酸分别加入锌片和铜片比较金属活动性装置图', 150);
+  setImg('chem9_zk_24_q11',   'assets/exams/chem9-zk-2024/q11.png',   '第11题图：向稀盐酸中滴入Ba(OH)₂溶液的pH—体积变化数字化曲线（标有a、b、c点及pH=7、V=15mL蓝虚线）', 250);
+  setImg('chem9_zk_24_q12',   'assets/exams/chem9-zk-2024/q12.png',   '第12题图：甲（CO）与乙（H₂）在Fe/Co/Ni催化与250℃、101kPa下生成丙（CH₄）与丁（H₂O）微观模拟示意图及原子图例', 580);
+  setImg('chem9_zk_24_q14',   'assets/exams/chem9-zk-2024/q14.png',   '第14题图：菱锌矿（含SiO₂、Fe₂O₃）经加过量稀硫酸、加过量锌粉模拟工业制备ZnSO₄流程图', 600);
+  setImg('chem9_zk_24_q16',   'assets/exams/chem9-zk-2024/q16.png',   '第16题全彩三联图：（2）①光合作用林木实景、（2）②玻璃幕墙城市高楼实景、（3）天然气蓝色火焰实景', 600);
+  setImg('chem9_zk_24_q17',   'assets/exams/chem9-zk-2024/q17.png',   '第17题三联图：（1）三星堆青铜大面具全彩实景、（3）铁粉加入Cu(NO₃)₂/Zn(NO₃)₂/AgNO₃混合液湿法冶金流程图、（4）h-BN与r-BN晶体结构对比图', 600);
+  setImg('chem9_zk_24_q18',   'assets/exams/chem9-zk-2024/q18.png',   '第18题二联图：（1）A–F气体制备干燥收集与有机物CxHyOz燃烧测定仪器组；（2）简易供氧器（吸气面罩、瓶盖、导气管、甲瓶、乙瓶）结构示意图', 680);
+  setImg('chem9_zk_24_q19',   'assets/exams/chem9-zk-2024/q19.png',   '第19题二联图：（1）无标签无色溶液试剂瓶与三种备选标签；（2）双固体样品A、B经NaOH微热、稀盐酸、Ba(NO₃)₂与稀硝酸推断流程图', 620);
+  setImg('chem9_zk_24_q20',   'assets/exams/chem9-zk-2024/q20.png',   '第20题全彩三联图：（1）侯氏制碱法吸氨碳酸化热解流程图；（2）NaCl、NH₄Cl、NaHCO₃全彩蓝虚线溶解度曲线（t₁、t₂、t₃及12g）；（3）25g纯碱样品加水溶解滴加CaCl₂过滤得20g沉淀实验图', 640);
+
+  // #395 jn-9-chem-b-lixia-ym1-2026 (18 PNGs)
+  setImg('chem9b_lx_ym1_26_q1_a', 'assets/exams/chem9b-lx-ym1-2026/q1_a.png', '第1题选项A：研制环保电池示意图', 165);
+  setImg('chem9b_lx_ym1_26_q1_b', 'assets/exams/chem9b-lx-ym1-2026/q1_b.png', '第1题选项B：推广可降解塑料示意图', 165);
+  setImg('chem9b_lx_ym1_26_q1_c', 'assets/exams/chem9b-lx-ym1-2026/q1_c.png', '第1题选项C：滥用农药化肥示意图', 165);
+  setImg('chem9b_lx_ym1_26_q1_d', 'assets/exams/chem9b-lx-ym1-2026/q1_d.png', '第1题选项D：加强尾气治理示意图', 165);
+  setImg('chem9b_lx_ym1_26_q4',   'assets/exams/chem9b-lx-ym1-2026/q4.png',   '第4题图：氟原子结构示意图（+9，2 7）及元素周期表氧、氟、硫、氯信息格', 290);
+  setImg('chem9b_lx_ym1_26_q8',   'assets/exams/chem9b-lx-ym1-2026/q8.png',   '第8题图：“液态阳光”绿色甲醇合成微观模拟示意图（甲+乙→丙+丁及氢、碳、氧原子图例）', 620);
+  setImg('chem9b_lx_ym1_26_q9_a', 'assets/exams/chem9b-lx-ym1-2026/q9_a.png', '第9题选项A：大烧杯罩住浓氨水与酚酞溶液验证分子不断运动装置图', 155);
+  setImg('chem9b_lx_ym1_26_q9_b', 'assets/exams/chem9b-lx-ym1-2026/q9_b.png', '第9题选项B：敞口锥形瓶内稀硫酸与锌粒在托盘天平上反应验证质量守恒定律装置图', 180);
+  setImg('chem9b_lx_ym1_26_q9_c', 'assets/exams/chem9b-lx-ym1-2026/q9_c.png', '第9题选项C：光亮铁丝与光亮银丝分别插入硝酸铜溶液比较银、铜、铁金属活动性装置图', 190);
+  setImg('chem9b_lx_ym1_26_q9_d', 'assets/exams/chem9b-lx-ym1-2026/q9_d.png', '第9题选项D：A煮沸蒸馏水、B植物油隔氧、C包有干燥剂棉花三试管探究铁生锈条件装置图', 190);
+  setImg('chem9b_lx_ym1_26_q10',  'assets/exams/chem9b-lx-ym1-2026/q10.png',  '第10题图：图1稀盐酸与氢氧化钠反应数字传感器装置、图2温度—时间曲线（M点）及图3 pH—时间曲线（P、S、K点）', 660);
+  setImg('chem9b_lx_ym1_26_q13',  'assets/exams/chem9b-lx-ym1-2026/q13.png',  '第13题图：木炭与氧化铜反应及产物CO₂、CO检验串联装置（A加热管、B澄清石灰水、C浓硫酸、D尾气点燃）', 390);
+  setImg('chem9b_lx_ym1_26_q14',  'assets/exams/chem9b-lx-ym1-2026/q14.png',  '第14题图：ZnSO₄和CuSO₄混合溶液加金属镁得5g滤渣A与滤液B、再滴加100g稀硫酸得气体C与104.8g混合物D流程图', 600);
+  setImg('chem9b_lx_ym1_26_q16',  'assets/exams/chem9b-lx-ym1-2026/q16.png',  '第16题图：化石燃料燃烧排放二氧化硫、氮氧化物形成酸雨环境污染原灰阶示意图', 320);
+  setImg('chem9b_lx_ym1_26_q17',  'assets/exams/chem9b-lx-ym1-2026/q17.png',  '第17题图：（1）海洋氢氨醇一体化项目主要流程图与（2）NaCl和NH₄Cl溶解度曲线（t₁交点、t₂℃时NH₄Cl为50g）', 680);
+  setImg('chem9b_lx_ym1_26_q18',  'assets/exams/chem9b-lx-ym1-2026/q18.png',  '第18题图：实验室气体制备净化收集A～H仪器图、（2）①检查装置气密性思维模型与图示、（2）②无明显现象反应思维模型', 680);
+  setImg('chem9b_lx_ym1_26_q19',  'assets/exams/chem9b-lx-ym1-2026/q19.png',  '第19题图：（2）碳酸氢铵化肥品牌标签及（3）150g草木灰加100g稀硫酸得243.4g剩余物质图1与生成气体质量图2', 680);
+  setImg('chem9b_lx_ym1_26_q20',  'assets/exams/chem9b-lx-ym1-2026/q20.png',  '第20题图：固体混合物A加适量稀硫酸、固体混合物B加适量氢氧化钠溶液及滤液D与E混合沉淀逻辑推断流程图', 640);
+
+  // #396 jn-9-chem-b-shizhong-ym1-2026 (18 PNGs)
+  setImg('chem9b_sz_ym1_26_q2_a', 'assets/exams/chem9b-sz-ym1-2026/q2_a.png', '第2题选项A：危险化学品爆炸品标志', 130);
+  setImg('chem9b_sz_ym1_26_q2_b', 'assets/exams/chem9b-sz-ym1-2026/q2_b.png', '第2题选项B：危险化学品易燃物品标志', 130);
+  setImg('chem9b_sz_ym1_26_q2_c', 'assets/exams/chem9b-sz-ym1-2026/q2_c.png', '第2题选项C：危险化学品有毒品标志（第6类）', 130);
+  setImg('chem9b_sz_ym1_26_q2_d', 'assets/exams/chem9b-sz-ym1-2026/q2_d.png', '第2题选项D：危险化学品腐蚀品标志', 130);
+  setImg('chem9b_sz_ym1_26_q4',   'assets/exams/chem9b-sz-ym1-2026/q4.png',   '第4题图：甲（+12，2 8）与乙（+20，2 8 x 2）两种微观粒子结构示意图', 260);
+  setImg('chem9b_sz_ym1_26_q7',   'assets/exams/chem9b-sz-ym1-2026/q7.png',   '第7题图：KNO₃和KCl溶解度曲线图（t₁℃时KNO₃溶解度为30g，t₂℃为交点）', 240);
+  setImg('chem9b_sz_ym1_26_q9_a', 'assets/exams/chem9b-sz-ym1-2026/q9_a.png', '第9题选项A：50mL H形管与80℃热水、红磷及白磷探究燃烧条件并测定氧气含量装置', 195);
+  setImg('chem9b_sz_ym1_26_q9_b', 'assets/exams/chem9b-sz-ym1-2026/q9_b.png', '第9题选项B：火焰上方罩干燥烧杯鉴别CO和H₂气体', 165);
+  setImg('chem9b_sz_ym1_26_q9_c', 'assets/exams/chem9b-sz-ym1-2026/q9_c.png', '第9题选项C：黄铜片与纯铜片相互刻画比较硬度', 180);
+  setImg('chem9b_sz_ym1_26_q9_d', 'assets/exams/chem9b-sz-ym1-2026/q9_d.png', '第9题选项D：CO₂（H₂O）混合气体通过盛有NaOH固体的U形管', 185);
+  setImg('chem9b_sz_ym1_26_q10',  'assets/exams/chem9b-sz-ym1-2026/q10.png',  '第10题图：工业上利用NaOH溶液经吸收器、分离器、反应器实现碳捕捉工艺流程图', 640);
+  setImg('chem9b_sz_ym1_26_q13',  'assets/exams/chem9b-sz-ym1-2026/q13.png',  '第13题图：稀盐酸与Fe、Fe₂O₃、NaOH、Na₂CO₃相互反应（Ⅰ～Ⅳ）及转化（①～④）关系图', 360);
+  setImg('chem9b_sz_ym1_26_q15',  'assets/exams/chem9b-sz-ym1-2026/q15.png',  '第15题图：向加BaCl₂反应后的混合液滴加20%NaOH溶液，沉淀质量（69.9g→m）与NaOH溶液质量（0、80、120g）关系曲线', 290);
+  setImg('chem9b_sz_ym1_26_q16',  'assets/exams/chem9b-sz-ym1-2026/q16.png',  '第16题图：微项目实践四联图（图1自制冷敷袋、图2白醋小苏打简易灭火器、图3简易净水器、图4硫酸铜铁板金属蚀刻画）', 680);
+  setImg('chem9b_sz_ym1_26_q17',  'assets/exams/chem9b-sz-ym1-2026/q17.png',  '第17题图：（1）航天飞行器与（5）太空课堂蓝色水球泡腾片实验插图及（4）再生生保系统H₂与CO₂催化反应微观模拟示意图', 640);
+  setImg('chem9b_sz_ym1_26_q18',  'assets/exams/chem9b-sz-ym1-2026/q18.png',  '第18题图：实验室气体制备与有机物燃烧测定A～G装置图及探究羊肝块与土豆块催化H₂O₂分解气压传感器装置甲与曲线乙', 680);
+  setImg('chem9b_sz_ym1_26_q19',  'assets/exams/chem9b-sz-ym1-2026/q19.png',  '第19题图：固体混合物A与固体混合物B经稀硫酸、Ba(OH)₂、澄清石灰水、NH₄NO₃与足量稀硝酸逐步探究推理流程图', 660);
+  setImg('chem9b_sz_ym1_26_q20',  'assets/exams/chem9b-sz-ym1-2026/q20.png',  '第20题图：（1）模拟海水蒸馏装置a、b，（3）碳酸钠样品加11.1%CaCl₂溶液沉淀曲线及（2）粗盐水精制NaCl工艺流程图', 660);
+
+  // #397 jn-9-chem-b-licheng-ym1-2026 (17 PNGs)
+  setImg('chem9b_lc_ym1_26_q3_a', 'assets/exams/chem9b-lc-ym1-2026/q3_a.png', '第3题选项A：稀释浓硫酸（错误将水倒入浓硫酸中）', 155);
+  setImg('chem9b_lc_ym1_26_q3_b', 'assets/exams/chem9b-lc-ym1-2026/q3_b.png', '第3题选项B：测定溶液的pH（错误用镊子夹pH试纸直接浸入烧杯待测液）', 145);
+  setImg('chem9b_lc_ym1_26_q3_c', 'assets/exams/chem9b-lc-ym1-2026/q3_c.png', '第3题选项C：检查气密性（导管浸入水中、手握试管外壁观察导管口冒气泡）', 165);
+  setImg('chem9b_lc_ym1_26_q3_d', 'assets/exams/chem9b-lc-ym1-2026/q3_d.png', '第3题选项D：过滤黄河水（错误直接倾倒、未用玻璃棒引流）', 115);
+  setImg('chem9b_lc_ym1_26_q4',   'assets/exams/chem9b-lc-ym1-2026/q4.png',   '第4题图：碘元素周期表信息格（53 I 碘 126.9）及碘原子（+53，2 8 18 18 7）、氯原子（+17，2 8 7）结构示意图', 380);
+  setImg('chem9b_lc_ym1_26_q8_a', 'assets/exams/chem9b-lc-ym1-2026/q8_a.png', '第8题选项A（图1）：1g氯化钠分别加入50℃ 5g水与20℃ 5g汽油两支试管（温度变量未控制）', 165);
+  setImg('chem9b_lc_ym1_26_q8_b', 'assets/exams/chem9b-lc-ym1-2026/q8_b.png', '第8题选项B（图2）：经煮沸冷却蒸馏水密封与空气+干燥剂密封两支无锈铁钉试管（缺少水与氧气共存对照）', 180);
+  setImg('chem9b_lc_ym1_26_q8_c', 'assets/exams/chem9b-lc-ym1-2026/q8_c.png', '第8题选项C（图3）：蜡烛燃烧测定空气中氧气含量装置', 155);
+  setImg('chem9b_lc_ym1_26_q8_d', 'assets/exams/chem9b-lc-ym1-2026/q8_d.png', '第8题选项D（图4）：向盛有干燥石蕊纸片与润湿石蕊纸片的装置通入CO₂探究二氧化碳与水反应', 165);
+  setImg('chem9b_lc_ym1_26_q9',   'assets/exams/chem9b-lc-ym1-2026/q9.png',   '第9题图：图1甲（45mL 20%NaOH溶液）与乙（45mL蒸馏水）气压传感器对比装置及图2压强—时间曲线1、曲线2', 540);
+  setImg('chem9b_lc_ym1_26_q11',  'assets/exams/chem9b-lc-ym1-2026/q11.png',  '第11题图：CO与H₂在Fe、Co或Ni催化及250℃、101kPa下生成CH₄和H₂O的微观模拟示意图（含氢、氧、碳原子图例）', 580);
+  setImg('chem9b_lc_ym1_26_q13',  'assets/exams/chem9b-lc-ym1-2026/q13.png',  '第13题图：ag锌粉和银粉混合物加入Fe(NO₃)₂溶液充分反应得无色溶液及过滤后滤渣加稀盐酸、滤液滴NaCl溶液流程图', 640);
+  setImg('chem9b_lc_ym1_26_q14',  'assets/exams/chem9b-lc-ym1-2026/q14.png',  '第14题图：海水或卤水加石灰乳经操作A①、试剂B②、通电③提取金属镁的主要步骤流程图', 560);
+  setImg('chem9b_lc_ym1_26_q17',  'assets/exams/chem9b-lc-ym1-2026/q17.png',  '第17题图：废铁屑制备羟基氧化铁（FeOOH）工艺流程图、FeOOH热分解温度转化序列（T₁/T₂/T₃℃）及76.6g样品热重曲线（平台71.2g）', 660);
+  setImg('chem9b_lc_ym1_26_q18',  'assets/exams/chem9b-lc-ym1-2026/q18.png',  '第18题图：实验室气体制备与探究仪器A～F及数字化探究CO₂溶于水并与水反应的装置图1、浓度曲线图2、pH曲线图3', 680);
+  setImg('chem9b_lc_ym1_26_q19',  'assets/exams/chem9b-lc-ym1-2026/q19.png',  '第19题图：侯氏制碱法主流程图（Ⅰ吸氨、Ⅱ碳酸化、Ⅲ过滤热解）、NaCl/NH₄Cl/NaHCO₃溶解度曲线（t₃℃时12g）及208.8g→200.0g溶液质量时间图', 660);
+  setImg('chem9b_lc_ym1_26_q20',  'assets/exams/chem9b-lc-ym1-2026/q20.png',  '第20题图：（1）久置双吸剂除铁后加水测温过滤及滤液滴酚酞、滤渣加稀盐酸装置图；（2）固体混合物A双路加稀硫酸与NaOH溶液推断流程图', 680);
+
+  // #398 jn-9-chem-b-huaiyin-ym1-2026 (21 PNGs)
+  setImg('chem9b_hy_ym1_26_q3_a',  'assets/exams/chem9b-hy-ym1-2026/q3_a.png',  '第3题选项A：量取液体读数（视线水平但对准凹液面上沿）', 150);
+  setImg('chem9b_hy_ym1_26_q3_b',  'assets/exams/chem9b-hy-ym1-2026/q3_b.png',  '第3题选项B：稀释浓硫酸（浓硫酸沿壁缓缓入水并不断搅拌）', 180);
+  setImg('chem9b_hy_ym1_26_q3_c',  'assets/exams/chem9b-hy-ym1-2026/q3_c.png',  '第3题选项C：过滤天然水（未用玻璃棒引流）', 140);
+  setImg('chem9b_hy_ym1_26_q3_d',  'assets/exams/chem9b-hy-ym1-2026/q3_d.png',  '第3题选项D：验满氧气（带火星木条伸入集气瓶内部）', 135);
+  setImg('chem9b_hy_ym1_26_q6_a',  'assets/exams/chem9b-hy-ym1-2026/q6_a.png',  '第6题选项A：爆炸性物质危险化学品标识（第1类）', 140);
+  setImg('chem9b_hy_ym1_26_q6_b',  'assets/exams/chem9b-hy-ym1-2026/q6_b.png',  '第6题选项B：易于自燃的物质危险化学品标识（第4类）', 140);
+  setImg('chem9b_hy_ym1_26_q6_c',  'assets/exams/chem9b-hy-ym1-2026/q6_c.png',  '第6题选项C：毒性物质危险化学品标识（第6类）', 140);
+  setImg('chem9b_hy_ym1_26_q6_d',  'assets/exams/chem9b-hy-ym1-2026/q6_d.png',  '第6题选项D：腐蚀性物质危险化学品标识（第8类）', 140);
+  setImg('chem9b_hy_ym1_26_q7',    'assets/exams/chem9b-hy-ym1-2026/q7.png',    '第7题图：钠元素（11 Na）与氯元素（17 Cl）周期表信息格及原子结构示意图', 460);
+  setImg('chem9b_hy_ym1_26_q8',    'assets/exams/chem9b-hy-ym1-2026/q8.png',    '第8题图：金刚石、石墨、C₆₀和碳纳米管四种碳单质化学结构示意图', 620);
+  setImg('chem9b_hy_ym1_26_q10_a', 'assets/exams/chem9b-hy-ym1-2026/q10_a.png', '第10题选项A：向待测液滴加紫色石蕊溶液鉴别稀盐酸和稀硫酸', 130);
+  setImg('chem9b_hy_ym1_26_q10_b', 'assets/exams/chem9b-hy-ym1-2026/q10_b.png', '第10题选项B：向等量5%稀盐酸中分别加入锌片与铜片比较金属活动性', 175);
+  setImg('chem9b_hy_ym1_26_q10_c', 'assets/exams/chem9b-hy-ym1-2026/q10_c.png', '第10题选项C：某气体点燃上方罩冷而干燥烧杯证明某气体为H₂', 175);
+  setImg('chem9b_hy_ym1_26_q10_d', 'assets/exams/chem9b-hy-ym1-2026/q10_d.png', '第10题选项D：点燃木炭测定空气中氧气含量装置示意图', 180);
+  setImg('chem9b_hy_ym1_26_q12',   'assets/exams/chem9b-hy-ym1-2026/q12.png',   '第12题图：CO₂与H₂催化加热“组合转化”制备乙烯（C₂H₄）微观示意图及氢、碳、氧原子图例', 600);
+  setImg('chem9b_hy_ym1_26_q14',   'assets/exams/chem9b-hy-ym1-2026/q14.png',   '第14题图：太阳能驱动铁的氧化物（Fe₃O₄/FeO）循环分解水制氢气流程图', 310);
+  setImg('chem9b_hy_ym1_26_q16',   'assets/exams/chem9b-hy-ym1-2026/q16.png',   '第16题图：故宫博物院珍藏清代白玉十二月令组佩实物灰阶图', 230);
+  setImg('chem9b_hy_ym1_26_q17',   'assets/exams/chem9b-hy-ym1-2026/q17.png',   '第17题图：2026年初人形机器人亮相北京天坛“武”展国术风华实景灰阶图', 260);
+  setImg('chem9b_hy_ym1_26_q18',   'assets/exams/chem9b-hy-ym1-2026/q18.png',   '第18题双联图：（1）稀盐酸滴入NaOH溶液pH传感器装置及pH变化曲线；（2）溶液A、B探究实验推断流程图', 680);
+  setImg('chem9b_hy_ym1_26_q19',   'assets/exams/chem9b-hy-ym1-2026/q19.png',   '第19题双联图：（1）图甲洗气瓶（a长管、b短管）；（2）有机物元素组成燃烧分析A～F串联装置图', 680);
+  setImg('chem9b_hy_ym1_26_q20',   'assets/exams/chem9b-hy-ym1-2026/q20.png',   '第20题双联图：（2）NaCl与KCl溶解度曲线（36.2、40、t₁、t₂）；（4）100g MgCl₂溶液加10% NaOH溶液沉淀质量关系图（A=80g、B=120g）', 660);
+
+  // #399 jn-9-chem-b-zhangqiu-ym1-2026 (16 PNGs)
+  setImg('chem9b_zq_ym1_26_q2_a', 'assets/exams/chem9b-zq-ym1-2026/q2_a.png', '第2题选项A：称量氢氧化钠（托盘天平左盘纸片上直接放置NaOH）', 195);
+  setImg('chem9b_zq_ym1_26_q2_b', 'assets/exams/chem9b-zq-ym1-2026/q2_b.png', '第2题选项B：给液体加热（酒精灯外焰加热、试管液面≤1/3、45°倾斜规范操作）', 180);
+  setImg('chem9b_zq_ym1_26_q2_c', 'assets/exams/chem9b-zq-ym1-2026/q2_c.png', '第2题选项C：测定溶液pH（使用玻璃棒与湿润的pH试纸）', 195);
+  setImg('chem9b_zq_ym1_26_q2_d', 'assets/exams/chem9b-zq-ym1-2026/q2_d.png', '第2题选项D：检验氧气是否集满（带火星木条伸入集气瓶内部）', 145);
+  setImg('chem9b_zq_ym1_26_q4',   'assets/exams/chem9b-zq-ym1-2026/q4.png',   '第4题图：元素周期表部分信息格（16 S 硫 32.06、33 As 砷 74.92、Se 硒 78.96）及硫原子结构示意图（+16，2 8 6）', 360);
+  setImg('chem9b_zq_ym1_26_q7_a', 'assets/exams/chem9b-zq-ym1-2026/q7_a.png', '第7题选项A：探究燃烧的条件（80℃热水、薄铜片上①白磷③红磷与水下②白磷）', 200);
+  setImg('chem9b_zq_ym1_26_q7_b', 'assets/exams/chem9b-zq-ym1-2026/q7_b.png', '第7题选项B：探究温度对分子运动快慢的影响（50mL冷水与50mL热水各滴入一滴红墨水）', 195);
+  setImg('chem9b_zq_ym1_26_q7_c', 'assets/exams/chem9b-zq-ym1-2026/q7_c.png', '第7题选项C：比较Zn和Fe的金属活动性强弱（0.5g锌粉+5mL10%盐酸对比0.5g铁粉+5mL5%盐酸）', 210);
+  setImg('chem9b_zq_ym1_26_q7_d', 'assets/exams/chem9b-zq-ym1-2026/q7_d.png', '第7题选项D：探究铁生锈的条件（①空气+蒸馏水、②植物油+蒸馏水、③干燥空气三支试管铁钉对比）', 220);
+  setImg('chem9b_zq_ym1_26_q10',  'assets/exams/chem9b-zq-ym1-2026/q10.png',  '第10题图：太阳能驱动ZnFe₂O₄与ZnO、Fe₃O₄循环分解水制取和贮存氢气新工艺流程框图', 310);
+  setImg('chem9b_zq_ym1_26_q11',  'assets/exams/chem9b-zq-ym1-2026/q11.png',  '第11题图：CH₄与CO₂在催化剂作用下干气重整生成H₂和CO的微观反应示意图及氢、氧、碳原子图例', 520);
+  setImg('chem9b_zq_ym1_26_q14',  'assets/exams/chem9b-zq-ym1-2026/q14.png',  '第14题图：硝酸钾与氯化铵的溶解度曲线图（标注a₁℃交点30g及a₂℃硝酸钾110g）', 255);
+  setImg('chem9b_zq_ym1_26_q17',  'assets/exams/chem9b-zq-ym1-2026/q17.png',  '第17题图：（2）河水过滤操作示意图（未用玻璃棒引流）；（7）H₂S制备氢气模拟流程图（吸收室H₂SO₄、反应室I₂、产品室循环路线）', 680);
+  setImg('chem9b_zq_ym1_26_q18',  'assets/exams/chem9b-zq-ym1-2026/q18.png',  '第18题图：实验室常见气体制备、净化、干燥、收集和性质检验六套装置（A浓硫酸、B固液常温、C加热玻璃管、D氢氧化钠溶液、E集气瓶、F饱和碳酸氢钠溶液）', 660);
+  setImg('chem9b_zq_ym1_26_q19',  'assets/exams/chem9b-zq-ym1-2026/q19.png',  '第19题图：固体样品A与固体样品B依次加稀盐酸、NaOH溶液、AgNO₃与稀硝酸、稀硝酸的综合实验探究流程图（Ⅰ～Ⅴ及C～J）', 660);
+  setImg('chem9b_zq_ym1_26_q20',  'assets/exams/chem9b-zq-ym1-2026/q20.png',  '第20题图：（1）粗盐提纯生产过程流程图（依次加过量BaCl₂、NaOH、Na₂CO₃及适量稀盐酸蒸发结晶）；（2）融雪剂沉淀质量与滴加Na₂CO₃溶液质量关系图（A(25,2.5)、B(50,a)、C(75,a)）', 680);
+
+  // #400 jn-9-chem-b-changqing-ym1-2026 (11 PNGs)
+  setImg('chem9b_cq_ym1_26_q5',  'assets/exams/chem9b-cq-ym1-2026/q5.png',  '第5题图：①Na⁺、②Cl⁻、③Cl、④Na、⑤Ca²⁺(2 8 x)五种粒子结构示意图及⑥氟元素周期表信息格（9 F 氟 19.00）', 620);
+  setImg('chem9b_cq_ym1_26_q7',  'assets/exams/chem9b-cq-ym1-2026/q7.png',  '第7题图：CaCO₃、CaO、Ca(OH)₂“钙三角”转化关系示意图（①②③）', 250);
+  setImg('chem9b_cq_ym1_26_q9',  'assets/exams/chem9b-cq-ym1-2026/q9.png',  '第9题图：卢瑟福用α粒子轰击金箔实验装置及α粒子散射原卷灰度示意图', 460);
+  setImg('chem9b_cq_ym1_26_q10', 'assets/exams/chem9b-cq-ym1-2026/q10.png', '第10题图：稀硫酸与氢氧化钡溶液中和反应pH传感器装置及pH随V(X溶液)变化曲线（a、b、c、7、d）', 480);
+  setImg('chem9b_cq_ym1_26_q11', 'assets/exams/chem9b-cq-ym1-2026/q11.png', '第11题图：固体催化剂LDH光照条件下人工固氮微观原理示意图（甲乙丙丁及氢、氧、氮原子图例）', 480);
+  setImg('chem9b_cq_ym1_26_q14', 'assets/exams/chem9b-cq-ym1-2026/q14.png', '第14题图：图1 t₁℃时甲乙固体在①②试管溶解现象（①有剩余固体、②全溶）及图2溶解度曲线a、b', 460);
+  setImg('chem9b_cq_ym1_26_q16', 'assets/exams/chem9b-cq-ym1-2026/q16.png', '第16题图：露置街头大理石雕塑受酸雨腐蚀前后实景对比图（1908年与1969年）', 280);
+  setImg('chem9b_cq_ym1_26_q17', 'assets/exams/chem9b-cq-ym1-2026/q17.png', '第17题图：（1）河水自制净水器净化流程图；（2）电解水装置（左管a、右管b）、图1水电解微观过程A/B/C及图2不同电压产20mL氧气所需时间曲线', 680);
+  setImg('chem9b_cq_ym1_26_q18', 'assets/exams/chem9b-cq-ym1-2026/q18.png', '第18题图：常见气体制备、净化干燥与探究部分仪器A～F（含B氧化铜和铜、C浓硫酸）', 660);
+  setImg('chem9b_cq_ym1_26_q19', 'assets/exams/chem9b-cq-ym1-2026/q19.png', '第19题图：（1）向含稀盐酸废液逐滴加Na₂CO₃溶液的四幅变化图像A/B/C/D；（2）固体混合物A加NaOH溶液、稀硫酸及AgNO₃溶液探究流程图', 680);
+  setImg('chem9b_cq_ym1_26_q20', 'assets/exams/chem9b-cq-ym1-2026/q20.png', '第20题图：（1）探究NaOH化学性质试管A（酚酞）、B（CO₂）；（3）加过量MgCl₂溶液沉淀法测定10g NaOH样品纯度流程图（得固体5.8g）', 660);
+
+  // #401 jn-9-chem-b-tianqiao-ym1-2026 (13 PNGs)
+  setImg('chem9b_tq_ym1_26_q4',   'assets/exams/chem9b-tq-ym1-2026/q4.png',   '第4题图：第二周期锂(Li)、铍(Be)、硼(B)、碳(C)、氮(N)、氧(O)、氟(F)七种元素名称、符号与原子结构示意图', 660);
+  setImg('chem9b_tq_ym1_26_q6_a', 'assets/exams/chem9b-tq-ym1-2026/q6_a.png', '第6题选项A：危险化学品标志——爆炸品', 145);
+  setImg('chem9b_tq_ym1_26_q6_b', 'assets/exams/chem9b-tq-ym1-2026/q6_b.png', '第6题选项B：危险化学品标志——自燃物品', 145);
+  setImg('chem9b_tq_ym1_26_q6_c', 'assets/exams/chem9b-tq-ym1-2026/q6_c.png', '第6题选项C：危险化学品标志——腐蚀品', 145);
+  setImg('chem9b_tq_ym1_26_q6_d', 'assets/exams/chem9b-tq-ym1-2026/q6_d.png', '第6题选项D：危险化学品标志——有毒品', 145);
+  setImg('chem9b_tq_ym1_26_q10',  'assets/exams/chem9b-tq-ym1-2026/q10.png',  '第10题图：《天工开物》“炒钢法”铁矿石与煤经捣碎、熔炼得生铁再经潮泥灰搅拌得钢工艺流程图', 520);
+  setImg('chem9b_tq_ym1_26_q11',  'assets/exams/chem9b-tq-ym1-2026/q11.png',  '第11题图：乙炔与氧气在一定条件下生成二氧化碳和水的化学反应微观模拟示意图（含氢、氧、碳原子图例）', 640);
+  setImg('chem9b_tq_ym1_26_q14',  'assets/exams/chem9b-tq-ym1-2026/q14.png',  '第14题图：NH₄Cl、NaCl、NaHCO₃三种固体的溶解度曲线（标t₁、t₂、t₃及NaHCO₃在t₃℃时溶解度12g）', 300);
+  setImg('chem9b_tq_ym1_26_q16',  'assets/exams/chem9b-tq-ym1-2026/q16.png',  '第16题图：揭秘暖宝宝任务一三颈烧瓶多传感器装置及湿度/氧浓/温度曲线ⅠⅡⅢ、任务二①②③④对比监测曲线及任务三市售与自制暖宝宝温度曲线', 680);
+  setImg('chem9b_tq_ym1_26_q17',  'assets/exams/chem9b-tq-ym1-2026/q17.png',  '第17题图：济南莱芜氢燃料电池无人机相关天然气重整制氢（流程Ⅰ）、电解水制氢（流程Ⅱ）及燃料电池供电（流程Ⅲ）流程图', 480);
+  setImg('chem9b_tq_ym1_26_q18',  'assets/exams/chem9b-tq-ym1-2026/q18.png',  '第18题图：图1实验室制气A～E装置与图2气密性a/b/c图、任务二水草鱼缸二氧化碳自动补给装置、任务三CO还原Fe₂O₃串联装置A～E及SDTQ热分析曲线图', 680);
+  setImg('chem9b_tq_ym1_26_q19',  'assets/exams/chem9b-tq-ym1-2026/q19.png',  '第19题图：（1）CO₂软塑料瓶A/B对比实验示意图；（2）化肥样品A与固体样品B逐步加稀硫酸、Ba(OH)₂与足量稀硝酸逻辑推断流程图', 660);
+  setImg('chem9b_tq_ym1_26_q20',  'assets/exams/chem9b-tq-ym1-2026/q20.png',  '第20题图：废渣经酸溶、过滤、转化、过滤、洗涤制备碳酸镁固体工艺流程图及MgCO₃样品滴加9.8%稀硫酸产生气体质量与酸质量关系曲线图（标A、B、C点）', 620);
+
+  // #402 jn-9-chem-b-lixia-ym2-2026 (14 PNGs)
+  setImg('chem9b_lx_ym2_26_q2_a', 'assets/exams/chem9b-lx-ym2-2026/q2_a.png', '第2题选项A：济南非遗项目——熬制阿胶', 145);
+  setImg('chem9b_lx_ym2_26_q2_b', 'assets/exams/chem9b-lx-ym2-2026/q2_b.png', '第2题选项B：济南非遗项目——济南剪纸', 135);
+  setImg('chem9b_lx_ym2_26_q2_c', 'assets/exams/chem9b-lx-ym2-2026/q2_c.png', '第2题选项C：济南非遗项目——烧制黑陶', 130);
+  setImg('chem9b_lx_ym2_26_q2_d', 'assets/exams/chem9b-lx-ym2-2026/q2_d.png', '第2题选项D：济南非遗项目——酿造食醋', 135);
+  setImg('chem9b_lx_ym2_26_q5',   'assets/exams/chem9b-lx-ym2-2026/q5.png',   '第5题图：元素周期表部分元素信息（6 C、7 N、8 O、14 Si、15 P、16 S）及对应原子结构示意图', 420);
+  setImg('chem9b_lx_ym2_26_q8',   'assets/exams/chem9b-lx-ym2-2026/q8.png',   '第8题图：实验1海水蒸馏、实验2电解水、实验3探究燃烧条件、实验4 NaOH与NH₄NO₃溶解吸放热', 660);
+  setImg('chem9b_lx_ym2_26_q9',   'assets/exams/chem9b-lx-ym2-2026/q9.png',   '第9题图：铜及其化合物性质实验探究对照表（实验①铜与黄铜刻画、②加稀硫酸、③Cu/Ag入FeCl₂溶液、④鸡蛋清加CuSO₄）', 660);
+  setImg('chem9b_lx_ym2_26_q10',  'assets/exams/chem9b-lx-ym2-2026/q10.png',  '第10题图：四种制氧气方法关系示意图（甲过氧化氢、乙高锰酸钾、丙水、丁空气制氧气）', 225);
+  setImg('chem9b_lx_ym2_26_q11',  'assets/exams/chem9b-lx-ym2-2026/q11.png',  '第11题图：乙炔与氧气反应生成二氧化碳和水的微观模拟示意图（甲、乙、丙、丁及氢、碳、氧原子图例）', 620);
+  setImg('chem9b_lx_ym2_26_q16',  'assets/exams/chem9b-lx-ym2-2026/q16.png',  '第16题图：（2）①西汉青铜雁鱼灯实物图与剖面结构示意图；（2）③商代亚丑钺青铜礼器', 620);
+  setImg('chem9b_lx_ym2_26_q17',  'assets/exams/chem9b-lx-ym2-2026/q17.png',  '第17题图：（2）石英砂经酸浸、过滤、还原制备高纯硅并回收铝、铁的工艺流程图', 660);
+  setImg('chem9b_lx_ym2_26_q18',  'assets/exams/chem9b-lx-ym2-2026/q18.png',  '第18题图：（1）侯氏制碱法生产流程图；（2）NH₄Cl、NaCl、NaHCO₃溶解度曲线；（3）纯碱样品中Na₂CO₃质量分数测定流程', 680);
+  setImg('chem9b_lx_ym2_26_q19',  'assets/exams/chem9b-lx-ym2-2026/q19.png',  '第19题图：（1）制CO₂装置A（m、n液面）；（2）改进装置B与压强—时间曲线图1；（3）水煤气成分探究C～J串联装置及⑤安全标识A～D', 680);
+  setImg('chem9b_lx_ym2_26_q20',  'assets/exams/chem9b-lx-ym2-2026/q20.png',  '第20题图：（2）模拟胃酸溶液pH随时间变化曲线（碳酸氢钠、氢氧化铝）；（4）固体混合物A（步骤Ⅰ～Ⅳ）成分探究流程图', 680);
+
+  // #403 jn-9-chem-b-shizhong-ym2-2026 (17 PNGs)
+  setImg('chem9b_sz_ym2_26_q1_a',  'assets/exams/chem9b-sz-ym2-2026/q1_a.png',  '第1题选项A实景图：植物生长', 185);
+  setImg('chem9b_sz_ym2_26_q1_b',  'assets/exams/chem9b-sz-ym2-2026/q1_b.png',  '第1题选项B实景图：火箭发射', 185);
+  setImg('chem9b_sz_ym2_26_q1_c',  'assets/exams/chem9b-sz-ym2-2026/q1_c.png',  '第1题选项C实景图：海水提镁', 185);
+  setImg('chem9b_sz_ym2_26_q1_d',  'assets/exams/chem9b-sz-ym2-2026/q1_d.png',  '第1题选项D实景图：干冰升华', 185);
+  setImg('chem9b_sz_ym2_26_q6',    'assets/exams/chem9b-sz-ym2-2026/q6.png',    '第6题图：微粒结构示意图①（+11，2 8）、②（+8，2 6）及氯元素周期表信息格（17 Cl 氯 35.45）', 420);
+  setImg('chem9b_sz_ym2_26_q8',    'assets/exams/chem9b-sz-ym2-2026/q8.png',    '第8题图：工业上用“双碱法”脱硫处理SO₂废气的循环过程示意图（过程Ⅰ与过程Ⅱ）', 370);
+  setImg('chem9b_sz_ym2_26_q10',   'assets/exams/chem9b-sz-ym2-2026/q10.png',   '第10题图：三氟化氮（NF₃）蚀刻硅芯片反应微观模拟示意图（甲、乙、丙、丁及Si、N、F原子图例）', 560);
+  setImg('chem9b_sz_ym2_26_q11_a', 'assets/exams/chem9b-sz-ym2-2026/q11_a.png', '第11题选项A：双氧水与二氧化锰敞口烧杯托盘天平装置图', 215);
+  setImg('chem9b_sz_ym2_26_q11_b', 'assets/exams/chem9b-sz-ym2-2026/q11_b.png', '第11题选项B：干燥与湿润蓝色石蕊试纸通入CO₂对比实验图', 195);
+  setImg('chem9b_sz_ym2_26_q11_c', 'assets/exams/chem9b-sz-ym2-2026/q11_c.png', '第11题选项C：10%硫酸与铁片、10%盐酸与镁片对比实验图', 215);
+  setImg('chem9b_sz_ym2_26_q11_d', 'assets/exams/chem9b-sz-ym2-2026/q11_d.png', '第11题选项D：酒精灯灼烧鉴别羊毛纤维与涤纶实验图', 215);
+  setImg('chem9b_sz_ym2_26_q13',   'assets/exams/chem9b-sz-ym2-2026/q13.png',   '第13题图：风暴瓶实景图及KNO₃、NH₄Cl溶解度曲线（标注t₁、t₂、t₃及30、38、50、80坐标）', 440);
+  setImg('chem9b_sz_ym2_26_q14',   'assets/exams/chem9b-sz-ym2-2026/q14.png',   '第14题图：以石灰石和硝酸为原料生产硝酸钙晶体的工艺流程图（焙烧炉→制浆罐→反应器→过滤器→结晶池）', 560);
+  setImg('chem9b_sz_ym2_26_q17',   'assets/exams/chem9b-sz-ym2-2026/q17.png',   '第17题图：图甲自制净水器A与B、图乙电解水装置（a、b管）、空气制水机主要过程图及氯化钠溶液选种示意图（A、B）', 680);
+  setImg('chem9b_sz_ym2_26_q18',   'assets/exams/chem9b-sz-ym2-2026/q18.png',   '第18题图：（2）固体混合物A加NaOH溶液微热与加稀硫酸过滤双支路实验探究流程图', 680);
+  setImg('chem9b_sz_ym2_26_q19',   'assets/exams/chem9b-sz-ym2-2026/q19.png',   '第19题图：金刚石与石墨结构图、碳及化合物转化关系图、企鹅酮结构与企鹅实景图及烧杯溶液质量与稀硫酸质量关系图像（A、B点）', 680);
+  setImg('chem9b_sz_ym2_26_q20',   'assets/exams/chem9b-sz-ym2-2026/q20.png',   '第20题图：（2）锌粉与AgNO₃、Fe(NO₃)₂混合溶液反应探究流程图；（3）用含CO₂和水蒸气的CO测定CuO样品组成A～E串联实验装置图', 680);
+
+  // #404 jn-9-chem-b-huaiyin-ym2-2026 (12 PNGs)
+  setImg('chem9b_hy_ym2_26_q4',  'assets/exams/chem9b-hy-ym2-2026/q4.png',  '第4题图：铝元素（13 Al 铝 26.98，+13 2 8 3）与硅元素（14 Si 硅 28.08，+14 2 8 4）周期表信息格及原子结构示意图', 520);
+  setImg('chem9b_hy_ym2_26_q7',  'assets/exams/chem9b-hy-ym2-2026/q7.png',  '第7题图：天然气氯化法生产二氯甲烷（CH₂Cl₂）的微观模拟示意图（甲、乙、丙、丁及碳、氯、氢原子图例）', 660);
+  setImg('chem9b_hy_ym2_26_q8',  'assets/exams/chem9b-hy-ym2-2026/q8.png',  '第8题图：铜丝导热引燃红磷测定空气中氧气含量的U形刻度连通管实验装置示意图', 240);
+  setImg('chem9b_hy_ym2_26_q10', 'assets/exams/chem9b-hy-ym2-2026/q10.png', '第10题图：甲为镁、锌金属片与稀盐酸反应数字化压强传感装置；乙为曲线①②压强—时间变化图像', 600);
+  setImg('chem9b_hy_ym2_26_q11', 'assets/exams/chem9b-hy-ym2-2026/q11.png', '第11题图：CO₂资源化合成尿素[CO(NH₂)₂]的①②③转化循环流程图（含H₂O、O₂、H₂、N₂、NH₃、CO₂）', 360);
+  setImg('chem9b_hy_ym2_26_q13', 'assets/exams/chem9b-hy-ym2-2026/q13.png', '第13题图：Mg(NO₃)₂和Cu(NO₃)₂混合溶液加入ag锌粉和铁粉过滤后滤渣质量大于ag的实验流程图', 660);
+  setImg('chem9b_hy_ym2_26_q14', 'assets/exams/chem9b-hy-ym2-2026/q14.png', '第14题图：甲、乙两种固体物质的溶解度曲线（标明0、t₁、t₂、t₃温度刻度与10～50g溶解度刻度）', 320);
+  setImg('chem9b_hy_ym2_26_q16', 'assets/exams/chem9b-hy-ym2-2026/q16.png', '第16题图：2026年4月第五届“天宫·画展——我心中的先锋榜样”太空主题插图', 220);
+  setImg('chem9b_hy_ym2_26_q17', 'assets/exams/chem9b-hy-ym2-2026/q17.png', '第17题图：氢能源汽车“H₂”绿色交通创意插图', 320);
+  setImg('chem9b_hy_ym2_26_q18', 'assets/exams/chem9b-hy-ym2-2026/q18.png', '第18题图：固体混合物A分两支路加稀硫酸（步骤Ⅰ）、加NaOH溶液微热（步骤Ⅱ）及汇合加AgNO₃溶液（步骤Ⅲ）探究流程图', 660);
+  setImg('chem9b_hy_ym2_26_q19', 'assets/exams/chem9b-hy-ym2-2026/q19.png', '第19题图：上方为实验室气体制备、净化、干燥、收集及赤铁矿石还原装置A～G；下方为自制二氧化碳型蚊虫诱捕器甲瓶、乙瓶（含a、b、c管口）示意图', 660);
+  setImg('chem9b_hy_ym2_26_q20', 'assets/exams/chem9b-hy-ym2-2026/q20.png', '第20题图：上方为侯氏制碱法生产原理示意图（含CO₂与H₂O循环箭线）；下方为电子秤测定15g纯碱样品纯度装置（反应前315.0g→反应后410.6g）', 660);
+
+  // #405 jn-9-chem-b-tianqiao-ym2-2026 (10 PNGs)
+  setImg('chem9b_tq_ym2_26_q4',  'assets/exams/chem9b-tq-ym2-2026/q4.png',  '第4题图：铝(Al)、砷(As)、镓(Ga)原子结构示意图及镓元素在元素周期表中的信息格（31 Ga 镓 69.72）', 640);
+  setImg('chem9b_tq_ym2_26_q10', 'assets/exams/chem9b-tq-ym2-2026/q10.png', '第10题图：蒸馏法（①②③）和膜法（加压、淡化膜、淡水、海水）淡化海水的模拟实验装置', 560);
+  setImg('chem9b_tq_ym2_26_q11', 'assets/exams/chem9b-tq-ym2-2026/q11.png', '第11题图：丙烷在氧气中完全燃烧的微观模拟示意图（甲+5乙—点燃→3丙+x丁及氢、氧、碳原子图例）', 660);
+  setImg('chem9b_tq_ym2_26_q13', 'assets/exams/chem9b-tq-ym2-2026/q13.png', '第13题图：T₁℃时甲、乙两支盛水试管溶解情况（甲底有未溶固体、乙全溶）及KNO₃、NaNO₃溶解度曲线', 520);
+  setImg('chem9b_tq_ym2_26_q14', 'assets/exams/chem9b-tq-ym2-2026/q14.png', '第14题图：Cu(NO₃)₂与AgNO₃混合溶液依次加6.5g锌粉过滤得滤渣A/滤液B、再滴加适量7.3%稀盐酸过滤得滤渣C/滤液D流程图', 660);
+  setImg('chem9b_tq_ym2_26_q16', 'assets/exams/chem9b-tq-ym2-2026/q16.png', '第16题图2：铜锡合金的熔点（曲线a）和硬度（曲线b）随锡含量变化关系双纵轴曲线图', 340);
+  setImg('chem9b_tq_ym2_26_q17', 'assets/exams/chem9b-tq-ym2-2026/q17.png', '第17题图：“零碳园区”利用氨吸室吸收工业废气中CO₂、60℃解吸分离并在合成室与H₂反应生产甲醇工艺流程图', 660);
+  setImg('chem9b_tq_ym2_26_q18', 'assets/exams/chem9b-tq-ym2-2026/q18.png', '第18题图：固体混合物A（加适量稀盐酸得0.9g气体C/无色溶液D，气体C通石灰水得2g白色固体G）与固体混合物B（加适量Ba(OH)₂得无色溶液E/白色沉淀F）汇合推断流程图', 680);
+  setImg('chem9b_tq_ym2_26_q19', 'assets/exams/chem9b-tq-ym2-2026/q19.png', '第19题图：工业锌浸出液水热法制备纳米氧化锌主要流程示意图（左）及加锌粉除铜率、除镉率随锌粉相对用量变化曲线（右）', 700);
+  setImg('chem9b_tq_ym2_26_q20', 'assets/exams/chem9b-tq-ym2-2026/q20.png', '第20题图：图一探究氯酸钾分解数字化实验装置（含铁架台旋钮A、B、C局部放大图及高温/氧气传感器）与图二不同配比（2:1、5:1、无催化剂）氧气浓度随温度变化曲线', 680);
+
+  // #406 jn-9-chem-b-licheng-ym2-2026 (14 PNGs)
+  setImg('chem9b_lc_ym2_26_q1_a', 'assets/exams/chem9b-lc-ym2-2026/q1_a.png', '第1题选项A图：葡萄酿酒全彩实景图（红酒瓶、高脚杯与紫红青葡萄）', 135);
+  setImg('chem9b_lc_ym2_26_q1_b', 'assets/exams/chem9b-lc-ym2-2026/q1_b.png', '第1题选项B图：电池供电全彩实景图（两节干电池）', 130);
+  setImg('chem9b_lc_ym2_26_q1_c', 'assets/exams/chem9b-lc-ym2-2026/q1_c.png', '第1题选项C图：干冰升华全彩实景图（固态二氧化碳块升华产生白色雾气）', 175);
+  setImg('chem9b_lc_ym2_26_q1_d', 'assets/exams/chem9b-lc-ym2-2026/q1_d.png', '第1题选项D图：天然气燃烧全彩实景图（燃气灶蓝色火焰）', 155);
+  setImg('chem9b_lc_ym2_26_q5',   'assets/exams/chem9b-lc-ym2-2026/q5.png',   '第5题图：四种微观粒子结构示意图①(+8 2 6)、②(+11 2 8)、③(+11 2 8 1)、④(+18 2 8 8)', 480);
+  setImg('chem9b_lc_ym2_26_q8',   'assets/exams/chem9b-lc-ym2-2026/q8.png',   '第8题图：改进电解水实验装置（灯泡、开关、温度计、石墨电极、饱和Ca(OH)₂溶液）', 230);
+  setImg('chem9b_lc_ym2_26_q10',  'assets/exams/chem9b-lc-ym2-2026/q10.png',  '第10题图：图1为含O₂浓度传感器、滴管水、蜡烛、白磷铝盒与生石灰的燃烧装置；图2为O₂浓度随时间变化曲线（标注0与t₁）', 560);
+  setImg('chem9b_lc_ym2_26_q11',  'assets/exams/chem9b-lc-ym2-2026/q11.png',  '第11题图：甲烷与氧气催化合成甲醇的微观模拟示意图（x甲+乙—催化剂→2丙及氢、氧、碳原子图例）', 500);
+  setImg('chem9b_lc_ym2_26_q15',  'assets/exams/chem9b-lc-ym2-2026/q15.png',  '第15题图：“天气瓶”常用物质KNO₃和NH₄Cl的溶解度曲线（标注80、0、t₁、t₂）', 260);
+  setImg('chem9b_lc_ym2_26_q16',  'assets/exams/chem9b-lc-ym2-2026/q16.png',  '第16题图：2026年春晚多台国产机器人协同表演武术场景插图', 430);
+  setImg('chem9b_lc_ym2_26_q17',  'assets/exams/chem9b-lc-ym2-2026/q17.png',  '第17题图：上方为烟气CO₂捕捉室—颗粒反应室—煅烧炉碳捕集转化流程图；下方为图1甲醇合成微观示意图与图2反应a、反应b循环转化图', 640);
+  setImg('chem9b_lc_ym2_26_q18',  'assets/exams/chem9b-lc-ym2-2026/q18.png',  '第18题图：实验室常见气体制备、净化、收集与探究仪器A～G（含浓硫酸、氢氧化钠溶液洗气瓶及碱石灰干燥管）', 660);
+  setImg('chem9b_lc_ym2_26_q19',  'assets/exams/chem9b-lc-ym2-2026/q19.png',  '第19题图：固体混合物A与B经步骤Ⅰ～Ⅴ双线实验探究流程图（气体C、溶液D/E、沉淀F、无色溶液G、白色沉淀H、蓝色溶液I、白色沉淀J）', 660);
+  setImg('chem9b_lc_ym2_26_q20',  'assets/exams/chem9b-lc-ym2-2026/q20.png',  '第20题图：浓缩盐湖卤水经除杂1、除杂2、过滤、调pH、操作1、沉锂制备Li₂CO₃的工业工艺流程图', 640);
+
+  // #407 jn-9-chem-b-gaoxin-ym2-2026 (16 PNGs)
+  setImg('chem9b_gx_ym2_26_q2_a', 'assets/exams/chem9b-gx-ym2-2026/q2_a.png', '第2题选项A：生活垃圾分类标志——可回收物', 120);
+  setImg('chem9b_gx_ym2_26_q2_b', 'assets/exams/chem9b-gx-ym2-2026/q2_b.png', '第2题选项B：生活垃圾分类标志——厨余垃圾', 110);
+  setImg('chem9b_gx_ym2_26_q2_c', 'assets/exams/chem9b-gx-ym2-2026/q2_c.png', '第2题选项C：生活垃圾分类标志——其它垃圾', 115);
+  setImg('chem9b_gx_ym2_26_q2_d', 'assets/exams/chem9b-gx-ym2-2026/q2_d.png', '第2题选项D：生活垃圾分类标志——有害垃圾', 120);
+  setImg('chem9b_gx_ym2_26_q6',   'assets/exams/chem9b-gx-ym2-2026/q6.png',   '第6题图：锡元素周期表信息单元格（50 Sn 锡 118.7）', 170);
+  setImg('chem9b_gx_ym2_26_q7',   'assets/exams/chem9b-gx-ym2-2026/q7.png',   '第7题图：氧化铌电催化氮气还原合成氨微观示意图及氮、氧、氢原子图例', 580);
+  setImg('chem9b_gx_ym2_26_q8',   'assets/exams/chem9b-gx-ym2-2026/q8.png',   '第8题图：实验①碳粉测氧、②黄铜纯铜刻画、③铁片稀盐酸敞口天平、④未液封长颈漏斗与注射器四联图', 660);
+  setImg('chem9b_gx_ym2_26_q9',   'assets/exams/chem9b-gx-ym2-2026/q9.png',   '第9题图：含钙物质 CaO、CaCl₂、Ca(OH)₂、CaCO₃ 七条转化关系箭头图（①～⑦）', 290);
+  setImg('chem9b_gx_ym2_26_q10',  'assets/exams/chem9b-gx-ym2-2026/q10.png',  '第10题图：图1为CO₂与CH₄经氧化室、还原室、混合室循环制备合成气流程图；图2为氧化室气体X、Y、CH₄体积分数随温度变化曲线', 620);
+  setImg('chem9b_gx_ym2_26_q12',  'assets/exams/chem9b-gx-ym2-2026/q12.png',  '第12题图：图1为暖宝宝测定空气中氧气含量250mL玻璃瓶与量筒装置；图2为压强、温度X和氧气浓度Y随时间变化三曲线', 640);
+  setImg('chem9b_gx_ym2_26_q13',  'assets/exams/chem9b-gx-ym2-2026/q13.png',  '第13题图：图1为Na₂SO₄与NaCl溶解度曲线（标20℃/36.0g、40℃/48.8g）；图2为“垦畦浇晒”产盐法过箩得晶体1与晒制得晶体2流程图', 660);
+  setImg('chem9b_gx_ym2_26_q16',  'assets/exams/chem9b-gx-ym2-2026/q16.png',  '第16题图：“大象牙膏”实验原理示意图（洗洁精、碘化钾与过氧化氢溶液混合喷涌）', 280);
+  setImg('chem9b_gx_ym2_26_q17',  'assets/exams/chem9b-gx-ym2-2026/q17.png',  '第17题图：Ⅰ(1)水、氯化钠、氧气、金刚石微观模型，Ⅰ(2)A/B分子球棍模型及H/C/O图例，Ⅱ(1)空气质量指数AQI=39检测结果，Ⅱ(2)图1自制供氧器与图2 NaO₂/KO₂生氧速度曲线', 680);
+  setImg('chem9b_gx_ym2_26_q18',  'assets/exams/chem9b-gx-ym2-2026/q18.png',  '第18题图：（1）气体制备、净化、干燥、收集仪器A～F；（2）草酸亚铁晶体受热分解产物探究串联装置A～G', 680);
+  setImg('chem9b_gx_ym2_26_q19',  'assets/exams/chem9b-gx-ym2-2026/q19.png',  '第19题图：固体混合物A分双支路加过量稀盐酸、过量Ba(OH)₂溶液及混合过滤逻辑推断流程图（步骤①②③，产物B～H）', 660);
+  setImg('chem9b_gx_ym2_26_q20',  'assets/exams/chem9b-gx-ym2-2026/q20.png',  '第20题图：Ⅰ工业废镍材料回收金属镍工艺流程图；Ⅱ(1)蒸馏法淡化海水装置；Ⅱ(2)30g MgCl₂溶液滴加0.1% Ca(OH)₂溶液总质量变化曲线（标A、B及740）', 680);
+
+  // #408 jn-9-chem-b-zhangqiu-ym2-2026 (16 PNGs)
+  setImg('chem9b_zq_ym2_26_q4_a',  'assets/exams/chem9b-zq-ym2-2026/q4_a.png',  '第4题选项A：称量土样（用手直接拿取砝码，托盘天平称量示意图）', 165);
+  setImg('chem9b_zq_ym2_26_q4_b',  'assets/exams/chem9b-zq-ym2-2026/q4_b.png',  '第4题选项B：量取蒸馏水（视线仰视量筒刻度示意图）', 160);
+  setImg('chem9b_zq_ym2_26_q4_c',  'assets/exams/chem9b-zq-ym2-2026/q4_c.png',  '第4题选项C：溶解土样（在量筒中用玻璃棒搅拌溶解示意图）', 145);
+  setImg('chem9b_zq_ym2_26_q4_d',  'assets/exams/chem9b-zq-ym2-2026/q4_d.png',  '第4题选项D：测酸碱度（玻璃片上放干燥pH试纸，用蘸取待测液的玻璃棒点滴示意图）', 195);
+  setImg('chem9b_zq_ym2_26_q6',    'assets/exams/chem9b-zq-ym2-2026/q6.png',    '第6题图：元素周期表中钐元素（62 Sm 钐 150.4）信息格及钐原子结构示意图（+62，2 8 18 24 8 x）', 420);
+  setImg('chem9b_zq_ym2_26_q8',    'assets/exams/chem9b-zq-ym2-2026/q8.png',    '第8题图：CO₂与H₂在纳米纤维作用下转化为甲醇（丙）和丁的微观示意图及氢、氧、碳原子图例', 620);
+  setImg('chem9b_zq_ym2_26_q10',   'assets/exams/chem9b-zq-ym2-2026/q10.png',   '第10题图：二氧化碳传感器与湿度传感器检测无水乙醇燃烧产物的密闭装置及CO₂浓度/ppm、相对湿度随时间变化曲线', 660);
+  setImg('chem9b_zq_ym2_26_q11_a', 'assets/exams/chem9b-zq-ym2-2026/q11_a.png', '第11题选项A：氯化钠分别加入等量水与等量汽油中——探究同状态等质量的物质在不同溶剂中的溶解性', 175);
+  setImg('chem9b_zq_ym2_26_q11_b', 'assets/exams/chem9b-zq-ym2-2026/q11_b.png', '第11题选项B：50mL热水与50mL冷水中各加一粒相同大小品红颗粒——探究温度对分子运动速率的影响', 165);
+  setImg('chem9b_zq_ym2_26_q11_c', 'assets/exams/chem9b-zq-ym2-2026/q11_c.png', '第11题选项C：煮沸蒸馏水+植物油+铁钉与干燥氧气+铁钉对比——探究铁生锈的条件', 205);
+  setImg('chem9b_zq_ym2_26_q11_d', 'assets/exams/chem9b-zq-ym2-2026/q11_d.png', '第11题选项D：0.5g铁粉与0.5g锌粉分别加5mL10%盐酸——比较Fe和Zn的金属活动性强弱', 180);
+  setImg('chem9b_zq_ym2_26_q12',   'assets/exams/chem9b-zq-ym2-2026/q12.png',   '第12题图：类叶绿素扁平结构串联催化体系（太阳光、催化剂1反应1分解水、催化剂2反应2联CO₂制乙烯C₂H₄）', 600);
+  setImg('chem9b_zq_ym2_26_q17',   'assets/exams/chem9b-zq-ym2-2026/q17.png',   '第17题图：（1）石英砂制高纯硅Ⅰ/Ⅱ/Ⅲ工艺流程图；（3）Na₂CO₃与NaCl溶解度曲线（交点P在t₁℃、t₂℃时Na₂CO₃为40g）及小试管烧杯加固体X装置图', 620);
+  setImg('chem9b_zq_ym2_26_q18',   'assets/exams/chem9b-zq-ym2-2026/q18.png',   '第18题图：（1）实验室制备并验证CO₂性质装置A～F；（4）品牌制氧机图1与自制简易供氧器图2（a瓶、b瓶）；（5）（6）CO还原氧化铜样品测定装置A～D', 680);
+  setImg('chem9b_zq_ym2_26_q19',   'assets/exams/chem9b-zq-ym2-2026/q19.png',   '第19题图：固体样品A分别加适量NaOH溶液（Ⅰ）和适量稀硫酸（Ⅱ）过滤后再加适量AgNO₃溶液（Ⅲ）推断流程图', 660);
+  setImg('chem9b_zq_ym2_26_q20',   'assets/exams/chem9b-zq-ym2-2026/q20.png',   '第20题图：氧化铜与稀硫酸剩余废液分步加NaOH溶液步骤a/b/c实验流程图（图一）及滤渣中滴入10%稀盐酸难溶物质质量变化曲线（A点73g、B点146g）', 660);
+
+  // #409 jn-9-chem-b-changqing-ym2-2026 (19 PNGs)
+  setImg('chem9b_cq_ym2_26_q3_a', 'assets/exams/chem9b-cq-ym2-2026/q3_a.png', '第3题选项A图：倾倒液体实验操作示意图', 155);
+  setImg('chem9b_cq_ym2_26_q3_b', 'assets/exams/chem9b-cq-ym2-2026/q3_b.png', '第3题选项B图：铁丝在氧气中燃烧实验操作示意图', 180);
+  setImg('chem9b_cq_ym2_26_q3_c', 'assets/exams/chem9b-cq-ym2-2026/q3_c.png', '第3题选项C图：测定溶液pH实验操作示意图（镊子夹pH试纸直接浸入烧杯）', 165);
+  setImg('chem9b_cq_ym2_26_q3_d', 'assets/exams/chem9b-cq-ym2-2026/q3_d.png', '第3题选项D图：称量NaOH固体实验操作示意图（放在纸片上称量）', 180);
+  setImg('chem9b_cq_ym2_26_q4',   'assets/exams/chem9b-cq-ym2-2026/q4.png',   '第4题图：左侧为元素周期表片段（甲、7 N 氮 14.01、乙、丙、10 Ne 氖 20.18）；右侧为选项C粒子结构示意图（+8，核外2、8）', 480);
+  setImg('chem9b_cq_ym2_26_q7_a', 'assets/exams/chem9b-cq-ym2-2026/q7_a.png', '第7题选项A图：除去粗盐中的泥沙（溶解→过滤→蒸发结晶）', 195);
+  setImg('chem9b_cq_ym2_26_q7_b', 'assets/exams/chem9b-cq-ym2-2026/q7_b.png', '第7题选项B图：验证稀盐酸与氢氧化钠发生反应（酚酞溶液+NaOH溶液后滴稀盐酸）', 220);
+  setImg('chem9b_cq_ym2_26_q7_c', 'assets/exams/chem9b-cq-ym2-2026/q7_c.png', '第7题选项C图：测定空气中氧气的含量（太阳光凸透镜聚焦引燃白磷）', 200);
+  setImg('chem9b_cq_ym2_26_q7_d', 'assets/exams/chem9b-cq-ym2-2026/q7_d.png', '第7题选项D图：探究铁生锈与氧气、水都有关（左侧氧气+水+铁钉，中间U形管植物油与红墨水，右侧干燥氧气+铁钉）', 215);
+  setImg('chem9b_cq_ym2_26_q9',   'assets/exams/chem9b-cq-ym2-2026/q9.png',   '第9题图：工业上用氨气制取尿素CO(NH₂)₂的微观示意图（甲、乙、丙、丁与氢、氧、氮、碳原子图例）', 540);
+  setImg('chem9b_cq_ym2_26_q10',  'assets/exams/chem9b-cq-ym2-2026/q10.png',  '第10题图：《天工开物》明代净水池模拟池示意图（甲池小砂石、乙池木炭包、丙池）', 320);
+  setImg('chem9b_cq_ym2_26_q11',  'assets/exams/chem9b-cq-ym2-2026/q11.png',  '第11题图：化学反应变化坐标图像①②③④（溶解温度、高锰酸钾加热固体质量、密闭燃烧总质量、有无MnO₂制氧气）', 660);
+  setImg('chem9b_cq_ym2_26_q13',  'assets/exams/chem9b-cq-ym2-2026/q13.png',  '第13题图：废旧手机电路板粉末回收铜工艺流程图（步骤①②③④及滤液1~4、滤渣1~3）', 660);
+  setImg('chem9b_cq_ym2_26_q14',  'assets/exams/chem9b-cq-ym2-2026/q14.png',  '第14题图：KNO₃与NH₄Cl溶解度曲线图（标明t₁交点与t₂处KNO₃溶解度80g）', 240);
+  setImg('chem9b_cq_ym2_26_q16',  'assets/exams/chem9b-cq-ym2-2026/q16.png',  '第16题图：某学生早餐后15分钟内口腔中pH随时间变化曲线图', 260);
+  setImg('chem9b_cq_ym2_26_q17',  'assets/exams/chem9b-cq-ym2-2026/q17.png',  '第17题图：航母防火安全标志图标a（禁止燃放鞭炮）、b（禁止放易燃物）、c（禁止烟火）', 360);
+  setImg('chem9b_cq_ym2_26_q18',  'assets/exams/chem9b-cq-ym2-2026/q18.png',  '第18题图：实验室气体制备、净化、干燥、收集与性质检验部分仪器A~F示意图', 640);
+  setImg('chem9b_cq_ym2_26_q19',  'assets/exams/chem9b-cq-ym2-2026/q19.png',  '第19题图：上方为竹麻古法造纸工艺流程图；下方为不纯Na₂CO₃固体样品杂质成分推断实验流程图', 660);
+  setImg('chem9b_cq_ym2_26_q20',  'assets/exams/chem9b-cq-ym2-2026/q20.png',  '第20题图：上方为盐湖卤水提镁制碳酸锂转化流程图1与NaCl/LiCl溶解度曲线图2；下方为实验室模拟海水制镁实验流程图（25g样品+60g水+100g氢氧化钠溶液→173.4g滤液）', 660);
 })();
