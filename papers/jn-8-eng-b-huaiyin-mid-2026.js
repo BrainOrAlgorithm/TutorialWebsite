@@ -5112,7 +5112,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情景运用 · 询问城市面积（How big is...?）",
-          "analysis": "图中为济南泉城广场地标雕塑“泉标”及“南”字，答语“It's about 10,200 square kilometres in size.”（面积约为 10,200 平方公里）正是济南市域面积，故用 How big is Jinan?（或 What's the size of Jinan?）提问济南有多大。官方参考答案：How big is Jinan?",
+          "analysis": "图中为济南泉城广场地标雕塑“泉标”和“济南”二字，答语“It's about 10,200 square kilometres in size.”（面积约为 10,200 平方公里）正是济南市域面积，故用 How big is Jinan?（或 What's the size of Jinan?）提问济南有多大。官方参考答案：How big is Jinan?",
           "handout": {
             "core": "about 10,200 square kilometres in size + 泉标（济南）→ How big is Jinan?。",
             "trap": "专有名词 Jinan 首字母务必大写！",
@@ -5125,8 +5125,8 @@ window.JINAN_PAPERS.push({
           "sit": {
             "en": "How big is Jinan?",
             "zh": "济南有多大？",
-            "see": "图里是一座高高的雕塑，是济南泉城广场的泉标。图上还能看到一个“南”字。",
-            "ask": "B 回答 It's about 10,200 square kilometres in size（它的面积大约是 10,200 平方千米），说的是面积，所以 A 问的是“有多大”。\nIt（它）指图里的地方。图里是泉标，还有“南”字，说明是济南。\nB 用的是 is（It's 就是 It is），说的是事实，所以 A 也用 is。",
+            "see": "图里是一座高高的雕塑，是济南泉城广场的泉标。图的右上方还写着“济南”两个字。",
+            "ask": "B 回答 It's about 10,200 square kilometres in size（它的面积大约是 10,200 平方千米），说的是面积，所以 A 问的是“有多大”。\nIt（它）指图里的地方。图里是泉标，还写着“济南”，说明问的是济南。\nB 用的是 is（It's 就是 It is），说的是事实，所以 A 也用 is。",
             "parts": [
               [
                 "How big",
@@ -5217,7 +5217,7 @@ window.JINAN_PAPERS.push({
           "sit": {
             "en": "I argued with my friends.",
             "zh": "我和我的朋友们吵架了。",
-            "see": "图里有两个男孩面对面站着，都皱着眉、张大嘴。左边的用手指着对方，右边的举着拳头。他们在吵架。（原图印得太黑看不清，这幅图是照答案重新画的。）",
+            "see": "图里有两个男孩面对面站着。右边的男孩张大嘴在喊，还伸手推着左边的男孩。他们在吵架。",
             "ask": "A 说 You look upset. What happened?（你看起来很难过。发生什么事了？）空格要说出让自己难过的事，看图可以知道是和人吵架了。\nA 用了 happened（发生），是过去式（说过去的事时，动词要变成的形式），所以 B 的动词也用过去式。",
             "parts": [
               [

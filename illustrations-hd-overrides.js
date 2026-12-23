@@ -4994,8 +4994,8 @@
   setImg('eng8b_hy_mid_26_q76', 'assets/exams/eng8b-hy-mid-2026/q76_redraw.png?v=1', '第76题图：雪山上的运动', 320);
   setImg('eng8b_hy_mid_26_q77',    'assets/exams/eng8b-hy-mid-2026/q77.png',    '第77题图', 230);
   setImg('eng8b_hy_mid_26_q78',    'assets/exams/eng8b-hy-mid-2026/q78.png',    '第78题图', 230);
-  setImg('eng8b_hy_mid_26_q79',    'assets/exams/eng8b-hy-mid-2026/q79.png',    '第79题图', 230);
-  setImg('eng8b_hy_mid_26_q80', 'assets/exams/eng8b-hy-mid-2026/q80_redraw.png?v=1', '第80题图：两个男孩面对面大声说话', 320);
+  setImg('eng8b_hy_mid_26_q79',    'assets/exams/eng8b-hy-mid-2026/q79_photo.png?v=1', '第79题图：济南泉城广场的泉标，右上方写着“济南”', 230);
+  setImg('eng8b_hy_mid_26_q80', 'assets/exams/eng8b-hy-mid-2026/q80_photo.png?v=1', '第80题图：一个男孩张大嘴，伸手推着另一个男孩', 230);
   // === #249 2025年12月济南高新区五校联考九年级上学期英语真题（10幅1:1原卷超清插图） ===
   setImg('eng9a_gx_5sc_25_read_a', 'assets/exams/eng9a-gx-5school-2025/read_a.png', '阅读理解A篇：Palmolive Soap 与 Lightning Freezer 两则复古英文商品广告', 560);
   setImg('eng9a_gx_5sc_25_q35_a',  'assets/exams/eng9a-gx-5school-2025/q35_a.png',  '第35题选项A篇章结构图', 150);
