@@ -1,0 +1,1 @@
+QCData.vis({"cn9a_ys_dec_25_q15_riddles":"\u003cimg src=\"assets/papers/jn-9-cn-a-yanshan-dec-2025/q15_riddles.png?v=uhd6\" width=\"1072\" height=\"782\" alt=\"第15题原卷配图：《儒林外史》三幅古典灯谜卡片（灯谜1、灯谜2、灯谜3）\" loading=\"lazy\" decoding=\"async\"\u003e"},{});

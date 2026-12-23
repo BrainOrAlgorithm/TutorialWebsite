@@ -9725,4 +9725,117 @@
   setImg('eng9a_jn_md_26_q78',          'assets/papers/jn-9-eng-a-jinan-modi-2026/q78.png',          '第78题情境运用配图：篮球（basketball）', 200);
   setImg('eng9a_jn_md_26_q79',          'assets/papers/jn-9-eng-a-jinan-modi-2026/q79.png',          '第79题情境运用配图：棉袜（socks）', 180);
   setImg('eng9a_jn_md_26_q80',          'assets/papers/jn-9-eng-a-jinan-modi-2026/q80.png',          '第80题情境运用配图：照相机（camera）', 200);
+
+  // #520 jn-9-cn-a-yanshan-dec-2025 (1 PNGs)
+  setImg('cn9a_ys_dec_25_q15_riddles', 'assets/papers/jn-9-cn-a-yanshan-dec-2025/q15_riddles.png', '第15题原卷配图：《儒林外史》三幅古典灯谜卡片（灯谜1、灯谜2、灯谜3）', 580);
+
+  // #522 jn-9-cn-a-jiaxuan-dec-2025 (1 PNGs)
+  setImg('cn9a_jx_dec_25_q5', 'assets/papers/jn-9-cn-a-jiaxuan-dec-2025/q5_chart.png', '第5题综合性学习材料二原卷配图：青年成才因素调查图（横向柱状图，高度的社会责任感55.9%、坚定的理想信念（上进心）55.7%、敢于冒险并喜欢挑战50.3%、愿意共享合作33.1%、能够忍耐等18.6%、其他0.4%）', 560);
+
+  // #523 jn-9-chem-a-lixia-mid-2025 (13 PNGs)
+  setImg('v-lx9acmid25-q3-a', 'assets/papers/jn-9-chem-a-lixia-mid-2025/q3_a.png', '第3题选项A：过滤黄泥水操作示意图（未用玻璃棒引流）', 180);
+  setImg('v-lx9acmid25-q3-b', 'assets/papers/jn-9-chem-a-lixia-mid-2025/q3_b.png', '第3题选项B：取用块状锌粒操作示意图（直立试管投入）', 180);
+  setImg('v-lx9acmid25-q3-c', 'assets/papers/jn-9-chem-a-lixia-mid-2025/q3_c.png', '第3题选项C：倾倒液体操作示意图（瓶塞正放于桌面）', 180);
+  setImg('v-lx9acmid25-q3-d', 'assets/papers/jn-9-chem-a-lixia-mid-2025/q3_d.png', '第3题选项D：量筒量取液体平视凹液面最低处示意图', 180);
+  setImg('v-lx9acmid25-q6',   'assets/papers/jn-9-chem-a-lixia-mid-2025/q6.png',   '第6题图：稀土元素钆元素周期表信息格（64 Gd 钆 157.2）及原子结构示意图（+x 2 8 18 25 9 2）', 400);
+  setImg('v-lx9acmid25-q9',   'assets/papers/jn-9-chem-a-lixia-mid-2025/q9.png',   '第9题图：甲（浓氨水与酚酞蒸馏水）、乙（蜡烛与干冷烧杯）、丙（木炭测氧装置）、丁（空气与呼出气体滴加石灰水对比）实验示意图', 640);
+  setImg('v-lx9acmid25-q10',  'assets/papers/jn-9-chem-a-lixia-mid-2025/q10.png',  '第10题图：甲烷与水蒸气经反应器Ⅰ、Ⅱ（Fe/FeO循环）制取氢气流程示意图', 420);
+  setImg('v-lx9acmid25-q13',  'assets/papers/jn-9-chem-a-lixia-mid-2025/q13.png',  '第13题图：50g水于60℃分两次加30g固体M并降温至20℃的四烧杯溶解结晶实验过程示意图', 640);
+  setImg('v-lx9acmid25-q15',  'assets/papers/jn-9-chem-a-lixia-mid-2025/q15.png',  '第15题图：图1白磷测氧传感装置、图2氧气含量随时间变化曲线、图3压强随时间变化曲线', 660);
+  setImg('v-lx9acmid25-q17',  'assets/papers/jn-9-chem-a-lixia-mid-2025/q17.png',  '第17题图：汽车尾气催化转化器微观反应示意图及碳原子、氮原子、氧原子图例', 480);
+  setImg('v-lx9acmid25-q18',  'assets/papers/jn-9-chem-a-lixia-mid-2025/q18.png',  '第18题图：上方为（3）电解水改进装置（石墨棒、M/N管及电源正负极）；下方为（4）配制200g 16%氯化钠溶液操作流程图', 640);
+  setImg('v-lx9acmid25-q19',  'assets/papers/jn-9-chem-a-lixia-mid-2025/q19.png',  '第19题图：左图1为敞口烧杯碳酸钠与稀盐酸反应称量装置，右图2为带气球密闭锥形瓶反应称量装置', 460);
+  setImg('v-lx9acmid25-q20',  'assets/papers/jn-9-chem-a-lixia-mid-2025/q20.png',  '第20题图：上方为（1）②硫与铁丝在氧气中燃烧集气瓶及（2）④生成O₂质量随反应时间变化曲线；下方为（2）实验室常见气体制备与收集仪器A～E', 640);
+
+  // #524 jn-9-chem-a-licheng-mid-2025 (13 PNGs)
+  setImg('v-lc9acmid25-q1-a', 'assets/papers/jn-9-chem-a-licheng-mid-2025/q1_a.png', '第1题选项A原卷插图：火箭发射', 150);
+  setImg('v-lc9acmid25-q1-b', 'assets/papers/jn-9-chem-a-licheng-mid-2025/q1_b.png', '第1题选项B原卷插图：冰山融化', 150);
+  setImg('v-lc9acmid25-q1-c', 'assets/papers/jn-9-chem-a-licheng-mid-2025/q1_c.png', '第1题选项C原卷插图：光合作用', 150);
+  setImg('v-lc9acmid25-q1-d', 'assets/papers/jn-9-chem-a-licheng-mid-2025/q1_d.png', '第1题选项D原卷插图：葡萄酿酒', 150);
+  setImg('v-lc9acmid25-q4',   'assets/papers/jn-9-chem-a-licheng-mid-2025/q4.png',   '第4题原卷图：甲（+11，2、8、1）与乙（+17，2、8、7）两种粒子结构示意图', 340);
+  setImg('v-lc9acmid25-q7',   'assets/papers/jn-9-chem-a-licheng-mid-2025/q7.png',   '第7题原卷图：铜粉加热测定空气中氧气含量实验装置（注射器、硬质玻璃管、铜粉、气球）', 340);
+  setImg('v-lc9acmid25-q10',  'assets/papers/jn-9-chem-a-licheng-mid-2025/q10.png',  '第10题原卷图：自然界中的“碳循环”示意图（途径①、②与化石燃料排放）', 480);
+  setImg('v-lc9acmid25-q11',  'assets/papers/jn-9-chem-a-licheng-mid-2025/q11.png',  '第11题原卷图：甲（H₂）与乙（N₂）一定条件下生成丙（NH₃）分子种类变化示意图', 560);
+  setImg('v-lc9acmid25-q15',  'assets/papers/jn-9-chem-a-licheng-mid-2025/q15.png',  '第15题原卷图：图1烧瓶加液与压强传感器装置及图2曲线①、②气压变化图像', 520);
+  setImg('v-lc9acmid25-q19',  'assets/papers/jn-9-chem-a-licheng-mid-2025/q19.png',  '第19题原卷图：我国全固态金属锂电池技术关键突破新闻报道配图', 320);
+  setImg('v-lc9acmid25-q20',  'assets/papers/jn-9-chem-a-licheng-mid-2025/q20.png',  '第20题原卷图：验证质量守恒定律三组天平实验装置（装置1、装置2、装置3）', 620);
+  setImg('v-lc9acmid25-q21',  'assets/papers/jn-9-chem-a-licheng-mid-2025/q21.png',  '第21题原卷图：实验室常见气体制备与收集装置（A~F）及二氧化碳与石蕊纸花对比实验（实验1、实验2）', 620);
+  setImg('v-lc9acmid25-q22',  'assets/papers/jn-9-chem-a-licheng-mid-2025/q22.png',  '第22题原卷图：探究水的组成及变化电解水实验装置示意图（a、b管与电源正负极）', 200);
+
+  // #525 jn-9-chem-a-huaiyin-mid-2025 (13 PNGs)
+  setImg('v-hy9acmid25-q4-a', 'assets/papers/jn-9-chem-a-huaiyin-mid-2025/q4_a.png', '第4题选项A：用燃着的酒精灯引燃另一盏酒精灯示意图', 165);
+  setImg('v-hy9acmid25-q4-b', 'assets/papers/jn-9-chem-a-huaiyin-mid-2025/q4_b.png', '第4题选项B：倾倒液体时试剂瓶塞正放桌面示意图', 175);
+  setImg('v-hy9acmid25-q4-c', 'assets/papers/jn-9-chem-a-huaiyin-mid-2025/q4_c.png', '第4题选项C：导管浸入水中用手紧握试管检查装置气密性示意图', 190);
+  setImg('v-hy9acmid25-q4-d', 'assets/papers/jn-9-chem-a-huaiyin-mid-2025/q4_d.png', '第4题选项D：给盛有超过容积三分之一液体的试管加热示意图', 170);
+  setImg('v-hy9acmid25-q6',   'assets/papers/jn-9-chem-a-huaiyin-mid-2025/q6.png',   '第6题图：镓元素（Ga）周期表信息框（图1）与原子结构示意图（图2：+31 2 8 18 3）', 360);
+  setImg('v-hy9acmid25-q8',   'assets/papers/jn-9-chem-a-huaiyin-mid-2025/q8.png',   '第8题图：XX牌葡萄糖酸锌口服液商品标签（C₁₂H₂₂O₁₄Zn，每支含45.5mg）', 420);
+  setImg('v-hy9acmid25-q10',  'assets/papers/jn-9-chem-a-huaiyin-mid-2025/q10.png',  '第10题图：密闭容器中甲、乙、丙、丁四种物质反应前后质量柱状对比图', 420);
+  setImg('v-hy9acmid25-q12',  'assets/papers/jn-9-chem-a-huaiyin-mid-2025/q12.png',  '第12题图：甲烷与二氧化碳催化反应微观模拟示意图（甲+乙→丙+丁及氢、氧、碳原子图例）', 640);
+  setImg('v-hy9acmid25-q16',  'assets/papers/jn-9-chem-a-huaiyin-mid-2025/q16.png',  '第16题图：中国人民抗日战争暨世界反法西斯战争胜利80周年纪念徽标（1945–2025）', 240);
+  setImg('v-hy9acmid25-q17',  'assets/papers/jn-9-chem-a-huaiyin-mid-2025/q17.png',  '第17题图：（1）国家节水标志选项A–D、（3）直饮水机净水原理流程图与（4）电解水实验装置图', 660);
+  setImg('v-hy9acmid25-q18',  'assets/papers/jn-9-chem-a-huaiyin-mid-2025/q18.png',  '第18题图：实验室制取氧气常用装置A–E及（5）木炭、铁丝、硫在氧气中燃烧系列实验装置', 640);
+  setImg('v-hy9acmid25-q19',  'assets/papers/jn-9-chem-a-huaiyin-mid-2025/q19.png',  '第19题图：图1硝酸铵溶解U型管测温装置、图2硝酸钾升温溶解甲乙对比图及（2）③铜粉测定空气中氧气含量装置', 660);
+  setImg('v-hy9acmid25-q20',  'assets/papers/jn-9-chem-a-huaiyin-mid-2025/q20.png',  '第20题图：探究质量守恒定律四套托盘天平实验装置（实验一白磷燃烧、实验二硫酸铜与氢氧化钠、实验三敞口石灰石与稀盐酸、实验四带气球密闭改进装置）', 660);
+
+  // #526 jn-9-chem-a-jiyang-mid-2025 (24 PNGs)
+  setImg('v-jy9acmid25-q4-a',  'assets/papers/jn-9-chem-a-jiyang-mid-2025/q4_a.png',  '第4题选项A：用燃着的酒精灯引燃另一盏酒精灯', 180);
+  setImg('v-jy9acmid25-q4-b',  'assets/papers/jn-9-chem-a-jiyang-mid-2025/q4_b.png',  '第4题选项B：量筒读数视线对准凹液面上沿', 180);
+  setImg('v-jy9acmid25-q4-c',  'assets/papers/jn-9-chem-a-jiyang-mid-2025/q4_c.png',  '第4题选项C：手持悬空试管转动塞入橡胶塞', 190);
+  setImg('v-jy9acmid25-q4-d',  'assets/papers/jn-9-chem-a-jiyang-mid-2025/q4_d.png',  '第4题选项D：倾倒液体时瓶塞正放且试管直立', 190);
+  setImg('v-jy9acmid25-q6',    'assets/papers/jn-9-chem-a-jiyang-mid-2025/q6.png',    '第6题图：钛元素周期表信息格（22 Ti 钛 47.87）及钛原子结构示意图（+22 2 8 10 x）', 360);
+  setImg('v-jy9acmid25-q8-a',  'assets/papers/jn-9-chem-a-jiyang-mid-2025/q8_a.png',  '第8题选项A：原子结构模型（电子、原子核、质子标注）', 190);
+  setImg('v-jy9acmid25-q8-b',  'assets/papers/jn-9-chem-a-jiyang-mid-2025/q8_b.png',  '第8题选项B：地壳中元素含量柱状图（硅、氧、铁、铝、其他）', 190);
+  setImg('v-jy9acmid25-q8-c',  'assets/papers/jn-9-chem-a-jiyang-mid-2025/q8_c.png',  '第8题选项C：物质组成与构成关系图（元素、物质、分子、原子、离子）', 220);
+  setImg('v-jy9acmid25-q8-d',  'assets/papers/jn-9-chem-a-jiyang-mid-2025/q8_d.png',  '第8题选项D：物质分类包含模型（混合物包含纯净物）', 190);
+  setImg('v-jy9acmid25-q11',   'assets/papers/jn-9-chem-a-jiyang-mid-2025/q11.png',   '第11题图：甲烷燃烧化学反应微观示意图（甲+乙—点燃→丙+丁及碳、氢、氧原子图例）', 540);
+  setImg('v-jy9acmid25-q12-a', 'assets/papers/jn-9-chem-a-jiyang-mid-2025/q12_a.png', '第12题选项A：空气与氧气中硫燃烧对比实验设计图', 200);
+  setImg('v-jy9acmid25-q12-b', 'assets/papers/jn-9-chem-a-jiyang-mid-2025/q12_b.png', '第12题选项B：50mL冷水与50mL热水各滴一滴红墨水实验设计图', 200);
+  setImg('v-jy9acmid25-q12-c', 'assets/papers/jn-9-chem-a-jiyang-mid-2025/q12_c.png', '第12题选项C：1g MnO₂+10mL 3% H₂O₂与1g CuO+10mL 6% H₂O₂对比实验设计图', 210);
+  setImg('v-jy9acmid25-q12-d', 'assets/papers/jn-9-chem-a-jiyang-mid-2025/q12_d.png', '第12题选项D：1g NaCl分别加入水与汽油中的溶解对比实验设计图', 200);
+  setImg('v-jy9acmid25-q14-a', 'assets/papers/jn-9-chem-a-jiyang-mid-2025/q14_a.png', '第14题选项A：氧气质量随反应时间先线性增大后保持不变曲线', 190);
+  setImg('v-jy9acmid25-q14-b', 'assets/papers/jn-9-chem-a-jiyang-mid-2025/q14_b.png', '第14题选项B：生成气体质量随反应时间按2:1增大的两条射线', 190);
+  setImg('v-jy9acmid25-q14-c', 'assets/papers/jn-9-chem-a-jiyang-mid-2025/q14_c.png', '第14题选项C：物质总质量随反应时间保持水平不变直线', 190);
+  setImg('v-jy9acmid25-q14-d', 'assets/papers/jn-9-chem-a-jiyang-mid-2025/q14_d.png', '第14题选项D：固体质量从原点上升后保持不变曲线', 190);
+  setImg('v-jy9acmid25-q15',   'assets/papers/jn-9-chem-a-jiyang-mid-2025/q15.png',   '第15题图：图1红磷燃烧测定空气中氧气含量装置；图2广口瓶内压强随时间变化曲线（a～f）', 480);
+  setImg('v-jy9acmid25-q16',   'assets/papers/jn-9-chem-a-jiyang-mid-2025/q16.png',   '第16题图：①氟、②钙元素周期表信息格及A、B、C、D四种粒子结构示意图', 580);
+  setImg('v-jy9acmid25-q17',   'assets/papers/jn-9-chem-a-jiyang-mid-2025/q17.png',   '第17题图：（3）“小狗烯”分子结构简式、（4）微观粒子模型A～D、（5）古代青铜钟鼎制造流程Ⅰ～Ⅳ', 640);
+  setImg('v-jy9acmid25-q18',   'assets/papers/jn-9-chem-a-jiyang-mid-2025/q18.png',   '第18题图：【项目一】水的净化过程Ⅰ～Ⅲ、【项目二】水的蒸发微观示意图A与B、【项目三】简易电解水装置', 640);
+  setImg('v-jy9acmid25-q19',   'assets/papers/jn-9-chem-a-jiyang-mid-2025/q19.png',   '第19题图：图1实验室制取与收集气体装置A～G、图2简易供氧器甲与乙、（8）铂丝催化过氧化氢分解装置', 640);
+  setImg('v-jy9acmid25-q20',   'assets/papers/jn-9-chem-a-jiyang-mid-2025/q20.png',   '第20题图：（1）配制10% KCl溶液操作①～⑤、（2）托盘天平游码示数、（6）20℃ KCl溶解探究A～C、（7）非气态总质量曲线', 640);
+
+  // #527 jn-9-phy-a-huaiyin-mid-2025 (22 PNGs)
+  setImg('phy9a_hy_mid_25_q2',      'assets/papers/jn-9-phy-a-huaiyin-mid-2025/q2.png',      '第2题：晶体与非晶体熔化、凝固温度-时间图像A/B/C/D', 660);
+  setImg('phy9a_hy_mid_25_q3',      'assets/papers/jn-9-phy-a-huaiyin-mid-2025/q3.png',      '第3题：L₁与L₂并联及电流表A₁、A₂电路图', 240);
+  setImg('phy9a_hy_mid_25_q5',      'assets/papers/jn-9-phy-a-huaiyin-mid-2025/q5.png',      '第5题：干冰放入盛水烧杯中产生气泡与白雾实验图', 220);
+  setImg('phy9a_hy_mid_25_q6',      'assets/papers/jn-9-phy-a-huaiyin-mid-2025/q6.png',      '第6题：白天海陆风形成示意图', 380);
+  setImg('phy9a_hy_mid_25_q7',      'assets/papers/jn-9-phy-a-huaiyin-mid-2025/q7.png',      '第7题：四冲程汽油机甲、乙、丙、丁工作冲程示意图', 560);
+  setImg('phy9a_hy_mid_25_q8',      'assets/papers/jn-9-phy-a-huaiyin-mid-2025/q8.png',      '第8题：电池、开关、电流表与灯L₁、L₂实物连接图', 320);
+  setImg('phy9a_hy_mid_25_q9',      'assets/papers/jn-9-phy-a-huaiyin-mid-2025/q9.png',      '第9题：灯L₁与L₂串联电路故障检测图（含a、b两点）', 280);
+  setImg('phy9a_hy_mid_25_q10',     'assets/papers/jn-9-phy-a-huaiyin-mid-2025/q10.png',     '第10题：图甲灯泡L与电阻R的I-U图像及图乙并联电路图', 520);
+  setImg('phy9a_hy_mid_25_q13',     'assets/papers/jn-9-phy-a-huaiyin-mid-2025/q13.png',     '第13题：比较水和食用油吸热能力实验装置图', 360);
+  setImg('phy9a_hy_mid_25_q15',     'assets/papers/jn-9-phy-a-huaiyin-mid-2025/q15.png',     '第15题：定值电阻R₁与滑动变阻器R₂串联动态电路图', 320);
+  setImg('phy9a_hy_mid_25_q17',     'assets/papers/jn-9-phy-a-huaiyin-mid-2025/q17.png',     '第17题：《天工开物》加热铁块、锻打铁器与冷水淬火示意图', 320);
+  setImg('phy9a_hy_mid_25_q18',     'assets/papers/jn-9-phy-a-huaiyin-mid-2025/q18.png',     '第18题：探究影响电阻大小因素的A/B/C/D四根电阻丝对比图', 300);
+  setImg('phy9a_hy_mid_25_q19',     'assets/papers/jn-9-phy-a-huaiyin-mid-2025/q19.png',     '第19题：图甲坐位体前屈测试情景及图乙电子测试仪电路原理图', 520);
+  setImg('phy9a_hy_mid_25_q20_ans', 'assets/papers/jn-9-phy-a-huaiyin-mid-2025/q20_ans.png', '第20题参考答案：刹车手柄开关S₁、S₂与电动机M串联电路图', 240);
+  setImg('phy9a_hy_mid_25_q21',     'assets/papers/jn-9-phy-a-huaiyin-mid-2025/q21.png',     '第21题：大明湖景区“湖畔雨荷”花灯实景图', 200);
+  setImg('phy9a_hy_mid_25_q21_ans', 'assets/papers/jn-9-phy-a-huaiyin-mid-2025/q21_ans.png', '第21题参考答案：灯泡支路与电动机支路各自独立开关并联电路图', 220);
+  setImg('phy9a_hy_mid_25_q22',     'assets/papers/jn-9-phy-a-huaiyin-mid-2025/q22.png',     '第22题：图甲宿舍太阳能热水器及图乙冷热水混水阀示意图', 480);
+  setImg('phy9a_hy_mid_25_q23',     'assets/papers/jn-9-phy-a-huaiyin-mid-2025/q23.png',     '第23题：图甲调光台灯、图乙电位器结构图及图丙内部简化电路图', 620);
+  setImg('phy9a_hy_mid_25_q24',     'assets/papers/jn-9-phy-a-huaiyin-mid-2025/q24.png',     '第24题：图甲水沸腾实验装置、图乙温度计示数及图丙温度-时间图像', 560);
+  setImg('phy9a_hy_mid_25_q25',     'assets/papers/jn-9-phy-a-huaiyin-mid-2025/q25.png',     '第25题：图甲待连接实验电路、图乙电流表示数及图丙I-R图像', 640);
+  setImg('phy9a_hy_mid_25_q25_ans', 'assets/papers/jn-9-phy-a-huaiyin-mid-2025/q25_ans.png', '第25题（1）参考答案：探究电流与电阻关系实验实物电路完整连接图', 320);
+  setImg('phy9a_hy_mid_25_q26',     'assets/papers/jn-9-phy-a-huaiyin-mid-2025/q26.png',     '第26题：图甲嫦娥6号火箭发射、图乙智能测温报警器电路及图丙R_T-T图像', 640);
+
+  // #528 jn-9-df-a-huaiyin-mid-2025 (3 PNGs)
+  setImg('df9a_hy_mid_25_q2',  'assets/papers/jn-9-df-a-huaiyin-mid-2025/q2.png',  '第2题原卷配图：2020—2024年我国国内生产总值及其增长速度柱状折线组合图', 560);
+  setImg('df9a_hy_mid_25_q15', 'assets/papers/jn-9-df-a-huaiyin-mid-2025/q15.png', '第15题原卷配图：中国共产党人的精神谱系历史演进时间轴', 640);
+  setImg('df9a_hy_mid_25_q26', 'assets/papers/jn-9-df-a-huaiyin-mid-2025/q26.png', '第26题原卷配图：济南研学三联实景图（曲水亭街、济南战役纪念馆、大明湖无人机表演）', 640);
+
+  // #529 jn-9-eng-a-lixia-mid-2025 (5 PNGs)
+  setImg('eng9a_lx_mid_25_q76', 'assets/papers/jn-9-eng-a-lixia-mid-2025/q76.png', '第76题情境图：四名同学围坐桌旁开展小组合作学习', 220);
+  setImg('eng9a_lx_mid_25_q77', 'assets/papers/jn-9-eng-a-lixia-mid-2025/q77.png', '第77题情境图：中秋夜花灯与“猜灯谜”活动场景', 220);
+  setImg('eng9a_lx_mid_25_q78', 'assets/papers/jn-9-eng-a-lixia-mid-2025/q78.png', '第78题情境图：十字路口直行左转箭头与右侧P字停车场标识路线图', 220);
+  setImg('eng9a_lx_mid_25_q79', 'assets/papers/jn-9-eng-a-lixia-mid-2025/q79.png', '第79题情境图：打开箱门装满食物的家用电冰箱', 220);
+  setImg('eng9a_lx_mid_25_q80', 'assets/papers/jn-9-eng-a-lixia-mid-2025/q80.png', '第80题情境图：禁止未成年男孩驾驶汽车的斜杠警示图标', 220);
 })();
