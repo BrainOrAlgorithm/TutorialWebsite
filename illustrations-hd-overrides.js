@@ -8497,4 +8497,253 @@
   setImg('phy8a_cq_mid_25_q25',     'assets/exams/phy8a-cq-mid-2025/q25.png',     '第25题图：消防逃生滑梯模型图甲、斜面测平均速度装置图乙及第(4)问甲乙丙丁四幅运动图像', 560);
   setImg('phy8a_cq_mid_25_q26',     'assets/exams/phy8a-cq-mid-2025/q26.png',     '第26题图：塔式熔盐光热电站图甲、追日镜反射图乙、探究光反射定律装置图丙与折板图丁', 560);
   setImg('phy8a_cq_mid_25_q27',     'assets/exams/phy8a-cq-mid-2025/q27.png',     '第27题图：“漫画临摹神器”实物图与平面镜成像原理图甲（OA、OB、OC与观察点D、E、F）', 420);
+
+  // #434 jn-8-math-a-changqing-fin-2026 (15 PNGs)
+  setImg('math8a_cq_fin_26_q2',  'assets/exams/math8a-cq-fin-2026/q2.png',  '第2题图：平行线AB∥CD被截线EC所截，标注同旁内角∠1与∠C', 240);
+  setImg('math8a_cq_fin_26_q5',  'assets/exams/math8a-cq-fin-2026/q5.png',  '第5题图：中国古建筑屋顶剖面图（等腰三角形屋顶，腰长10 m，底角30°及底边上的高）', 280);
+  setImg('math8a_cq_fin_26_q8',  'assets/exams/math8a-cq-fin-2026/q8.png',  '第8题图：A班与B班一次测试成绩（满分120分）的箱线图对比', 230);
+  setImg('math8a_cq_fin_26_q9',  'assets/exams/math8a-cq-fin-2026/q9.png',  '第9题图：公路AB（25 km）两侧村庄D（DA⊥AB）与C（CB⊥AB）及服务站E示意图', 280);
+  setImg('math8a_cq_fin_26_q10', 'assets/exams/math8a-cq-fin-2026/q10.png', '第10题图：等腰△ABC（∠BAC=120°）中AD⊥BC、点P在BA延长线上、点O在AD上且OP=OC', 230);
+  setImg('math8a_cq_fin_26_q13', 'assets/exams/math8a-cq-fin-2026/q13.png', '第13题图：直线y=2x-3与y=kx+b相交于横坐标为1的点P的坐标图象', 260);
+  setImg('math8a_cq_fin_26_q14', 'assets/exams/math8a-cq-fin-2026/q14.png', '第14题图：△ABC中作边AC的垂直平分线MN（交AC于E、交BC于D）并连接AD的尺规作图痕迹', 230);
+  setImg('math8a_cq_fin_26_q15', 'assets/exams/math8a-cq-fin-2026/q15.png', '第15题图：直线l：y=-4/3x与x轴负半轴点A1、A2、A3及垂线点B1、B2、B3连续画弧示意图', 270);
+  setImg('math8a_cq_fin_26_q18', 'assets/exams/math8a-cq-fin-2026/q18.png', '第18题图：AB∥CD、CE平分∠DCB交AB于F并交DA延长线于E，标注∠1、∠2、∠3', 230);
+  setImg('math8a_cq_fin_26_q19', 'assets/exams/math8a-cq-fin-2026/q19.png', '第19题图：AC⊥BC、AD⊥BD且AD=BC，AD与BC相交于点O', 185);
+  setImg('math8a_cq_fin_26_q20', 'assets/exams/math8a-cq-fin-2026/q20.png', '第20题图：单位长度为1的正方形网格坐标系中的格点△ABC', 340);
+  setImg('math8a_cq_fin_26_q22', 'assets/exams/math8a-cq-fin-2026/q22.png', '第22题图：八年级抽取学生竞赛成绩条形统计图（缺A组）与九年级成绩扇形统计图', 560);
+  setImg('math8a_cq_fin_26_q23', 'assets/exams/math8a-cq-fin-2026/q23.png', '第23题图：图1为景区A、B、C景点线路示意图，图2为小青与桐桐距A景点路程s与时间t函数图象', 540);
+  setImg('math8a_cq_fin_26_q24', 'assets/exams/math8a-cq-fin-2026/q24.png', '第24题图：直线y=-x+4与直线y=1/3x+b交于点C，及x轴上动点E构成△ACE示意图', 300);
+  setImg('math8a_cq_fin_26_q25', 'assets/exams/math8a-cq-fin-2026/q25.png', '第25题图：等腰直角△ABC中动点D在线段BC上（图①）及线段BC延长线上（图②）构成△ADE与CE示意图', 430);
+
+  // #435 jn-7-math-a-changqing-fin-2026 (18 PNGs)
+  setImg('math7a_cq_fin_26_q3_stem', 'assets/exams/math7a-cq-fin-2026/q3_stem.png', '第3题主图：由6个小正方体搭成的几何体及从正面看方向箭头', 210);
+  setImg('math7a_cq_fin_26_q3_a',    'assets/exams/math7a-cq-fin-2026/q3_a.png',    '第3题选项A形状图', 120);
+  setImg('math7a_cq_fin_26_q3_b',    'assets/exams/math7a-cq-fin-2026/q3_b.png',    '第3题选项B形状图', 150);
+  setImg('math7a_cq_fin_26_q3_c',    'assets/exams/math7a-cq-fin-2026/q3_c.png',    '第3题选项C形状图', 125);
+  setImg('math7a_cq_fin_26_q3_d',    'assets/exams/math7a-cq-fin-2026/q3_d.png',    '第3题选项D形状图', 150);
+  setImg('math7a_cq_fin_26_q5',      'assets/exams/math7a-cq-fin-2026/q5.png',      '第5题图：标有“建设美丽中国”字样的正方体表面展开图', 220);
+  setImg('math7a_cq_fin_26_q7',      'assets/exams/math7a-cq-fin-2026/q7.png',      '第7题图：方位角示意图（射线OA北偏东10°20′、射线OB西北方向）', 220);
+  setImg('math7a_cq_fin_26_q8',      'assets/exams/math7a-cq-fin-2026/q8.png',      '第8题图：线段AB及其上两点O、P位置示意图', 360);
+  setImg('math7a_cq_fin_26_q10',     'assets/exams/math7a-cq-fin-2026/q10.png',     '第10题图：长方形纸片ABCD两次折叠示意图（点E、F、G及角平分线DG）', 240);
+  setImg('math7a_cq_fin_26_q13',     'assets/exams/math7a-cq-fin-2026/q13.png',     '第13题图：公共顶点O处的直角∠AOC与直角∠DOB重叠示意图', 250);
+  setImg('math7a_cq_fin_26_q15',     'assets/exams/math7a-cq-fin-2026/q15.png',     '第15题图：按规律摆放“●”和线段的第1幅图至第4幅图', 560);
+  setImg('math7a_cq_fin_26_q19',     'assets/exams/math7a-cq-fin-2026/q19.png',     '第19题图：线段AC上依次排列的点A、D、B、C位置示意图', 420);
+  setImg('math7a_cq_fin_26_q20',     'assets/exams/math7a-cq-fin-2026/q20.png',     '第20题图：直线AB上点O及射线OC、OD、OE与45°角示意图', 300);
+  setImg('math7a_cq_fin_26_q21',     'assets/exams/math7a-cq-fin-2026/q21.png',     '第21题图：长方形地块中间修建“T”型阴影文化广场尺寸示意图', 260);
+  setImg('math7a_cq_fin_26_q22',     'assets/exams/math7a-cq-fin-2026/q22.png',     '第22题图：七年级学生1分钟跳绳成绩不完整频数分布直方图', 440);
+  setImg('math7a_cq_fin_26_q22_ans', 'assets/exams/math7a-cq-fin-2026/q22_ans.png', '第22题参考作图：补全140～160组频数为80后的完整频数分布直方图', 440);
+  setImg('math7a_cq_fin_26_q24',     'assets/exams/math7a-cq-fin-2026/q24.png',     '第24题图：长方形ABCD外侧所作阴影正方形CFGH与正方形CEMN示意图', 270);
+  setImg('math7a_cq_fin_26_q25',     'assets/exams/math7a-cq-fin-2026/q25.png',     '第25题图：直线AB下方射线OC、OD、OE及旋转射线OM位置图1、图2、图3', 580);
+
+  // #436 jn-8-math-b-tianqiao-mid-2026 (9 PNGs)
+  setImg('math8b_tq_mid26_q1',      'assets/papers/jn-8-math-b-tianqiao-mid-2026/q01_opt.png', '第1题选项图：4个AI图标（A、B、C、D）', 560);
+  setImg('math8b_tq_mid26_q6',      'assets/papers/jn-8-math-b-tianqiao-mid-2026/q06.png',     '第6题图：Rt△ABC绕点A逆时针旋转得到△ADE，点D落在BC上', 240);
+  setImg('math8b_tq_mid26_q8',      'assets/papers/jn-8-math-b-tianqiao-mid-2026/q08.png',     '第8题图：直线y=ax+b与直线y=mx+n交于点(1,2)', 260);
+  setImg('math8b_tq_mid26_q10',     'assets/papers/jn-8-math-b-tianqiao-mid-2026/q10.png',     '第10题图：平面直角坐标系中正方形OABC绕原点O逆时针旋转45°得到正方形OA₁B₁C₁', 230);
+  setImg('math8b_tq_mid26_q14',     'assets/papers/jn-8-math-b-tianqiao-mid-2026/q14.png',     '第14题图：直角三角形ABC沿BC方向平移到达△DEF位置，阴影部分为直角梯形ACED', 320);
+  setImg('math8b_tq_mid26_q15',     'assets/papers/jn-8-math-b-tianqiao-mid-2026/q15.png',     '第15题图：等边△ABC中点E在高BD上运动，CE绕点C顺时针旋转60°得到CF', 220);
+  setImg('math8b_tq_mid26_q21',     'assets/papers/jn-8-math-b-tianqiao-mid-2026/q21.png',     '第21题图：平面直角坐标系网格中的△ABC（A(1,3)、B(4,4)、C(2,1)）', 250);
+  setImg('math8b_tq_mid26_q21_ans', 'assets/papers/jn-8-math-b-tianqiao-mid-2026/q21_ans.png', '第21题参考作图：向左平移5格得△A₁B₁C₁，绕原点旋转180°得△A₂B₂C₂，对称中心为(-2.5,0)', 360);
+  setImg('math8b_tq_mid26_q25',     'assets/papers/jn-8-math-b-tianqiao-mid-2026/q25.png',     '第25题图：图①等边△ABC内点P旋转模型、图②等腰直角△ABC中45°半角模型、图③Rt△ABC内120°点O旋转模型', 560);
+
+  // #437 jn-8-math-b-licheng-mid-2026 (16 PNGs)
+  setImg('math8b_lc_mid_26_q1_a', 'assets/papers/jn-8-math-b-licheng-mid-2026/q1_a.png', '第1题选项A图：中国航天相关图案A', 115);
+  setImg('math8b_lc_mid_26_q1_b', 'assets/papers/jn-8-math-b-licheng-mid-2026/q1_b.png', '第1题选项B图：中国航天相关图案B', 112);
+  setImg('math8b_lc_mid_26_q1_c', 'assets/papers/jn-8-math-b-licheng-mid-2026/q1_c.png', '第1题选项C图：中国航天相关图案C', 160);
+  setImg('math8b_lc_mid_26_q1_d', 'assets/papers/jn-8-math-b-licheng-mid-2026/q1_d.png', '第1题选项D图：中国航天相关图案D', 108);
+  setImg('math8b_lc_mid_26_q5',   'assets/papers/jn-8-math-b-licheng-mid-2026/q5.png',   '第5题图：平行四边形ABCD中尺规作∠BAD角平分线AG延长交BC于E的示意图', 240);
+  setImg('math8b_lc_mid_26_q6',   'assets/papers/jn-8-math-b-licheng-mid-2026/q6.png',   '第6题图：四边形BCDE中延长CD、BE相交于点A构成的直角三角形ABC示意图', 185);
+  setImg('math8b_lc_mid_26_q7',   'assets/papers/jn-8-math-b-licheng-mid-2026/q7.png',   '第7题图：直线l₁：y=k₁x+b与直线l₂：y=k₂x在同一平面直角坐标系中交于点(-1,-2)的图象', 220);
+  setImg('math8b_lc_mid_26_q9',   'assets/papers/jn-8-math-b-licheng-mid-2026/q9.png',   '第9题图：平行四边形ABCD边AB、AD上取点P、Q，DP与BQ相交于R并连接PC、RC的示意图', 310);
+  setImg('math8b_lc_mid_26_q12',  'assets/papers/jn-8-math-b-licheng-mid-2026/q12.png',  '第12题图：菊花1角硬币外圆内接正九边形示意图', 170);
+  setImg('math8b_lc_mid_26_q14',  'assets/papers/jn-8-math-b-licheng-mid-2026/q14.png',  '第14题图：△ABC绕点A逆时针旋转40°得到△ADE，点D落在BC上且DE交AC于点F的示意图', 240);
+  setImg('math8b_lc_mid_26_q15',  'assets/papers/jn-8-math-b-licheng-mid-2026/q15.png',  '第15题图：等腰△ABC中线段BA沿BC翻折得BA′，点D在BC上、E为AD中点、DF⊥BA′于F的示意图', 330);
+  setImg('math8b_lc_mid_26_q17',  'assets/papers/jn-8-math-b-licheng-mid-2026/q17.png',  '第17题图：标有刻度-4到4的空白数轴', 400);
+  setImg('math8b_lc_mid_26_q20',  'assets/papers/jn-8-math-b-licheng-mid-2026/q20.png',  '第20题图：平行四边形ABCD对角线AC上依次有点A、E、F、C并连接BE、DF的示意图', 260);
+  setImg('math8b_lc_mid_26_q21',  'assets/papers/jn-8-math-b-licheng-mid-2026/q21.png',  '第21题图：-6到6平面直角坐标系网格及顶点为A(-2,2)、B(-1,4)、C(-4,5)的△ABC', 330);
+  setImg('math8b_lc_mid_26_q23',  'assets/papers/jn-8-math-b-licheng-mid-2026/q23.png',  '第23题图：三个Rt△ABC（∠C=90°）示意图，含两幅作图与一幅备用图', 620);
+  setImg('math8b_lc_mid_26_q24',  'assets/papers/jn-8-math-b-licheng-mid-2026/q24.png',  '第24题图：包含图1、图2、图3（等边三角形旋转构造）与图4（等腰直角三角形旋转构造）的四联示意图', 660);
+
+  // #438 jn-7-math-a-changqing-mid-2025 (17 PNGs)
+  setImg('math7a_cq_mid_25_q2_a',    'assets/papers/jn-7-math-a-changqing-mid-2025/q2_a.png',    '第2题选项A图：竖直放置的三棱柱', 140);
+  setImg('math7a_cq_mid_25_q2_b',    'assets/papers/jn-7-math-a-changqing-mid-2025/q2_b.png',    '第2题选项B图：竖直放置的圆柱', 140);
+  setImg('math7a_cq_mid_25_q2_c',    'assets/papers/jn-7-math-a-changqing-mid-2025/q2_c.png',    '第2题选项C图：竖直放置的圆锥', 140);
+  setImg('math7a_cq_mid_25_q2_d',    'assets/papers/jn-7-math-a-changqing-mid-2025/q2_d.png',    '第2题选项D图：竖直放置的长方体', 140);
+  setImg('math7a_cq_mid_25_q6',      'assets/papers/jn-7-math-a-changqing-mid-2025/q6.png',      '第6题图：方格纸上写有“数、学、很、好、玩”五个字的无盖正方体展开图', 210);
+  setImg('math7a_cq_mid_25_q8',      'assets/papers/jn-7-math-a-changqing-mid-2025/q8.png',      '第8题图：标有-1、a、0、1、b对应点位置的数轴', 360);
+  setImg('math7a_cq_mid_25_q9',      'assets/papers/jn-7-math-a-changqing-mid-2025/q9.png',      '第9题图：图①与图②大长方形中放入4个相同小长方形后的阴影部分', 400);
+  setImg('math7a_cq_mid_25_q12',     'assets/papers/jn-7-math-a-changqing-mid-2025/q12.png',     '第12题图：①平板弹墨线、②建筑工人砌墙、③会场摆直茶杯、④弯河道改直', 620);
+  setImg('math7a_cq_mid_25_q15',     'assets/papers/jn-7-math-a-changqing-mid-2025/q15.png',     '第15题图：账号xuexiao的四组密码规律算式与无线网络图标', 400);
+  setImg('math7a_cq_mid_25_q20',     'assets/papers/jn-7-math-a-changqing-mid-2025/q20.png',     '第20题图：刻度从-6到6的空白数轴', 540);
+  setImg('math7a_cq_mid_25_q20_ans', 'assets/papers/jn-7-math-a-changqing-mid-2025/q20_ans.png', '第20题参考作图：数轴上标出-3、-5/2、0、-(-2)、|-3.5|、+5六个点', 540);
+  setImg('math7a_cq_mid_25_q21',     'assets/papers/jn-7-math-a-changqing-mid-2025/q21.png',     '第21题图：由几个相同小正方体搭出的几何体及从正面、左边、上面看的空白方格纸', 660);
+  setImg('math7a_cq_mid_25_q21_ans', 'assets/papers/jn-7-math-a-changqing-mid-2025/q21_ans.png', '第21题参考作图：从正面看（高2-1-3）、从左边看（高3-1）、从上面看（上3格下左2格）三视图', 660);
+  setImg('math7a_cq_mid_25_q22',     'assets/papers/jn-7-math-a-changqing-mid-2025/q22.png',     '第22题图：长为m、宽为n的长方形空地，中心留出圆形喷泉区域，左右两边各留长b宽a的长方形休息区', 280);
+  setImg('math7a_cq_mid_25_q24',     'assets/papers/jn-7-math-a-changqing-mid-2025/q24.png',     '第24题图：边长为1的正方形分割示意图①与图②', 460);
+  setImg('math7a_cq_mid_25_q24_ans', 'assets/papers/jn-7-math-a-changqing-mid-2025/q24_ans.png', '第24题第(3)问参考图解：边长为1的正方形每次取剩余部分1/3的面积分割示意', 280);
+  setImg('math7a_cq_mid_25_q25',     'assets/papers/jn-7-math-a-changqing-mid-2025/q25.png',     '第25题图：数轴上点A表示-1、点B表示3', 460);
+
+  // #439 jn-8-math-b-changqing-mid-2026 (20 PNGs)
+  setImg('math8b_cq_mid_26_q1_a',  'assets/papers/jn-8-math-b-changqing-mid-2026/q1_a.png',  '第1题选项A图：四方回字对称中国传统纹样', 150);
+  setImg('math8b_cq_mid_26_q1_b',  'assets/papers/jn-8-math-b-changqing-mid-2026/q1_b.png',  '第1题选项B图：三向旋转对称传统几何纹样', 150);
+  setImg('math8b_cq_mid_26_q1_c',  'assets/papers/jn-8-math-b-changqing-mid-2026/q1_c.png',  '第1题选项C图：左右轴对称如意云头纹样', 150);
+  setImg('math8b_cq_mid_26_q1_d',  'assets/papers/jn-8-math-b-changqing-mid-2026/q1_d.png',  '第1题选项D图：非对称卷云祥云纹样', 160);
+  setImg('math8b_cq_mid_26_q2_a',  'assets/papers/jn-8-math-b-changqing-mid-2026/q2_a.png',  '第2题选项A数轴图：-2处空心圆圈向右延伸（x > -2）', 220);
+  setImg('math8b_cq_mid_26_q2_b',  'assets/papers/jn-8-math-b-changqing-mid-2026/q2_b.png',  '第2题选项B数轴图：-2处实心圆点向左延伸（x ≤ -2）', 220);
+  setImg('math8b_cq_mid_26_q2_c',  'assets/papers/jn-8-math-b-changqing-mid-2026/q2_c.png',  '第2题选项C数轴图：-2处空心圆圈向左延伸（x < -2）', 220);
+  setImg('math8b_cq_mid_26_q2_d',  'assets/papers/jn-8-math-b-changqing-mid-2026/q2_d.png',  '第2题选项D数轴图：-2处实心圆点向右延伸（x ≥ -2）', 220);
+  setImg('math8b_cq_mid_26_q8',    'assets/papers/jn-8-math-b-changqing-mid-2026/q8.png',    '第8题图：△ABC绕点A逆时针旋转150°得到△AB′C′，B、C、B′三点共线', 320);
+  setImg('math8b_cq_mid_26_q9',    'assets/papers/jn-8-math-b-changqing-mid-2026/q9.png',    '第9题图：直线l₁: y=x+n与直线l₂: y=kx+m交于第一象限点P（横坐标为3）', 340);
+  setImg('math8b_cq_mid_26_q10',   'assets/papers/jn-8-math-b-changqing-mid-2026/q10.png',   '第10题图：Rt△OAB绕原点O依次顺时针旋转45°得到△OA₁B₁、△OA₂B₂示意图', 320);
+  setImg('math8b_cq_mid_26_q13',   'assets/papers/jn-8-math-b-changqing-mid-2026/q13.png',   '第13题图：△ABC沿BC方向平移得到△DEF，连接AD后的双三角形阴影区域', 360);
+  setImg('math8b_cq_mid_26_q15',   'assets/papers/jn-8-math-b-changqing-mid-2026/q15.png',   '第15题图：Rt△ABC内点P随△APB绕点A逆时针旋转60°得△AP′B′且C、P、P′、B′共线', 300);
+  setImg('math8b_cq_mid_26_q18',   'assets/papers/jn-8-math-b-changqing-mid-2026/q18.png',   '第18题图：Rt△AMB绕点B顺时针旋转90°得到△CNB并连接AC', 320);
+  setImg('math8b_cq_mid_26_q19',   'assets/papers/jn-8-math-b-changqing-mid-2026/q19.png',   '第19题图：平面直角坐标系网格（-5至5）中的△ABC（A(1,1)、B(4,2)、C(3,4)）', 360);
+  setImg('math8b_cq_mid_26_q23',   'assets/papers/jn-8-math-b-changqing-mid-2026/q23.png',   '第23题图：棱长a正方体挖去棱长b正方体后切割成三块长方体的立体图(1)(2)(3)', 560);
+  setImg('math8b_cq_mid_26_q24',   'assets/papers/jn-8-math-b-changqing-mid-2026/q24.png',   '第24题图：直线l₁与x轴交于A、与直线l₂交于B，直线l₂交坐标轴于C、D，连接AD', 360);
+  setImg('math8b_cq_mid_26_q25_1', 'assets/papers/jn-8-math-b-changqing-mid-2026/q25_1.png', '第25题图1：共顶点等腰△ABC与等腰△ADE（AB=AC，AD=AE，∠BAC=∠DAE）', 260);
+  setImg('math8b_cq_mid_26_q25_2', 'assets/papers/jn-8-math-b-changqing-mid-2026/q25_2.png', '第25题图2：等腰直角△ABC与△ADE中点D落在BC延长线上', 280);
+  setImg('math8b_cq_mid_26_q25_3', 'assets/papers/jn-8-math-b-changqing-mid-2026/q25_3.png', '第25题图3：坐标系中M(4,0)、y轴动点N与MN下方等腰直角△NMP及线段OP', 280);
+
+  // #440 jn-7-math-b-licheng-mid-2026 (20 PNGs)
+  setImg('math7b_lc_mid_26_q1_a', 'assets/papers/jn-7-math-b-licheng-mid-2026/q1_a.png', '第1题选项A图：三角旋转纹饰图案A', 115);
+  setImg('math7b_lc_mid_26_q1_b', 'assets/papers/jn-7-math-b-licheng-mid-2026/q1_b.png', '第1题选项B图：双环斜杠图案B', 100);
+  setImg('math7b_lc_mid_26_q1_c', 'assets/papers/jn-7-math-b-licheng-mid-2026/q1_c.png', '第1题选项C图：涡旋风车纹样图案C', 115);
+  setImg('math7b_lc_mid_26_q1_d', 'assets/papers/jn-7-math-b-licheng-mid-2026/q1_d.png', '第1题选项D图：辐射圆环方心图案D', 115);
+  setImg('math7b_lc_mid_26_q4',   'assets/papers/jn-7-math-b-licheng-mid-2026/q4.png',   '第4题图：三位同学折叠△ABC得到线段AD的图①、图②、图③折纸示意图', 520);
+  setImg('math7b_lc_mid_26_q5',   'assets/papers/jn-7-math-b-licheng-mid-2026/q5.png',   '第5题图：边长为5cm的正方形二维码示意图', 195);
+  setImg('math7b_lc_mid_26_q6',   'assets/papers/jn-7-math-b-licheng-mid-2026/q6.png',   '第6题图：长方形纸条两侧折叠后满足AB∥CD并标出∠1与∠2的示意图', 260);
+  setImg('math7b_lc_mid_26_q7',   'assets/papers/jn-7-math-b-licheng-mid-2026/q7.png',   '第7题图：长14厘米铁棒在4厘米处①截断并标出②③④⑤候选截点的示意图', 560);
+  setImg('math7b_lc_mid_26_q8',   'assets/papers/jn-7-math-b-licheng-mid-2026/q8.png',   '第8题图：边长为a-4的正方形M与长为a-2、宽为a-6的长方形N示意图', 360);
+  setImg('math7b_lc_mid_26_q9',   'assets/papers/jn-7-math-b-licheng-mid-2026/q9.png',   '第9题图：荡秋千实景与几何模型（OA⊥地面、BD⊥OA、CE⊥OA、∠BOC=90°）示意图', 310);
+  setImg('math7b_lc_mid_26_q10',  'assets/papers/jn-7-math-b-licheng-mid-2026/q10.png',  '第10题图：Rt△ABC边BC上动点P关于直线AB、AC的对称点P₁、P₂及连线P₁P₂示意图', 240);
+  setImg('math7b_lc_mid_26_q12',  'assets/papers/jn-7-math-b-licheng-mid-2026/q12.png',  '第12题图：Rt△ABC（∠C=90°）中AD平分∠BAC交BC于D的示意图', 220);
+  setImg('math7b_lc_mid_26_q14',  'assets/papers/jn-7-math-b-licheng-mid-2026/q14.png',  '第14题图：抖空竹运动员姿势图1与平行线AB∥CD折线几何抽象图2', 310);
+  setImg('math7b_lc_mid_26_q15',  'assets/papers/jn-7-math-b-licheng-mid-2026/q15.png',  '第15题图：AC=AB=BD且∠ABD=90°构成的△ABC与△BCD示意图', 240);
+  setImg('math7b_lc_mid_26_q18',  'assets/papers/jn-7-math-b-licheng-mid-2026/q18.png',  '第18题图：AB∥CD且点E在BD上、标有∠1与∠2的四边形及三角形示意图', 200);
+  setImg('math7b_lc_mid_26_q19',  'assets/papers/jn-7-math-b-licheng-mid-2026/q19.png',  '第19题图：△ABC中EF垂直平分AB交BC于E、AD⊥BC且D为CE中点的示意图', 210);
+  setImg('math7b_lc_mid_26_q20',  'assets/papers/jn-7-math-b-licheng-mid-2026/q20.png',  '第20题图：14×6正方形网格中的竖直直线l与格点线段AB示意图', 380);
+  setImg('math7b_lc_mid_26_q22',  'assets/papers/jn-7-math-b-licheng-mid-2026/q22.png',  '第22题图：完全平方拼图图1、大正方形ABCD分区S₁至S₄图2及阴影HMGD与EMC图3', 560);
+  setImg('math7b_lc_mid_26_q23',  'assets/papers/jn-7-math-b-licheng-mid-2026/q23.png',  '第23题图：含图1、图2、图3及备用图的∠AOB=60°角平分线与平行线动点F四联图', 640);
+  setImg('math7b_lc_mid_26_q24',  'assets/papers/jn-7-math-b-licheng-mid-2026/q24.png',  '第24题图：等腰直角△ABC中AD⊥AE且AD=AE的图1与备用图', 600);
+
+  // #441 jn-7-math-b-zhangqiu-mid-2025 (17 PNGs)
+  setImg('math7b_zq_mid_25_q6',    'assets/papers/jn-7-math-b-zhangqiu-mid-2025/q6.png',    '第6题图：青花瓷花瓶实物图①与抽象轮廓几何图②（AG∥EF，AB∥DE）', 440);
+  setImg('math7b_zq_mid_25_q8',    'assets/papers/jn-7-math-b-zhangqiu-mid-2025/q8.png',    '第8题图：折叠拦道闸实物图1与抽象几何图2（BA⊥AE，CD∥AE）', 520);
+  setImg('math7b_zq_mid_25_q12',   'assets/papers/jn-7-math-b-zhangqiu-mid-2025/q12.png',   '第12题图：躺椅实物图与简化结构示意图（AB∥CD，DM∥OE，OE⊥OF）', 520);
+  setImg('math7b_zq_mid_25_q13',   'assets/papers/jn-7-math-b-zhangqiu-mid-2025/q13.png',   '第13题图：劳动实践基地图1与边长为m、n两正方形重叠模型图2', 500);
+  setImg('math7b_zq_mid_25_q15',   'assets/papers/jn-7-math-b-zhangqiu-mid-2025/q15.png',   '第15题图：平行线AB∥CD∥EF、AE平分∠BAC与AC⊥CE含∠1至∠4示意图', 360);
+  setImg('math7b_zq_mid_25_q19',   'assets/papers/jn-7-math-b-zhangqiu-mid-2025/q19.png',   '第19题表：摸球试验统计数据表（摸球次数n、摸到白球次数m与频率m/n）', 560);
+  setImg('math7b_zq_mid_25_q20',   'assets/papers/jn-7-math-b-zhangqiu-mid-2025/q20.png',   '第20题图：AB∥EF、EP⊥EQ与∠1、∠2、∠3证明填空几何图', 360);
+  setImg('math7b_zq_mid_25_q21_1', 'assets/papers/jn-7-math-b-zhangqiu-mid-2025/q21_1.png', '第21题图1：四边形ABCD中点E在BC上、点F在AE上连接DF示意图', 300);
+  setImg('math7b_zq_mid_25_q21_2', 'assets/papers/jn-7-math-b-zhangqiu-mid-2025/q21_2.png', '第21题图2：路灯维护工程车工作示意图（工作篮底部与支撑平台平行及∠1、∠2、∠3）', 420);
+  setImg('math7b_zq_mid_25_q22',   'assets/papers/jn-7-math-b-zhangqiu-mid-2025/q22.png',   '第22题图：图1回字形福建土楼与图2山西大院实景图及占地面积尺寸示意图', 560);
+  setImg('math7b_zq_mid_25_q23',   'assets/papers/jn-7-math-b-zhangqiu-mid-2025/q23.png',   '第23题图：点A在EF上、点P和Q在BC上，EQ交AB于M交FP于N，FP交AC于G', 380);
+  setImg('math7b_zq_mid_25_q24_1', 'assets/papers/jn-7-math-b-zhangqiu-mid-2025/q24_1.png', '第24题素材图与任务1拼法①②③④等面积法验证乘法公式示意图', 580);
+  setImg('math7b_zq_mid_25_q24_2', 'assets/papers/jn-7-math-b-zhangqiu-mid-2025/q24_2.png', '第24题任务2图：四张长方形纸片围成大正方形与中间阴影小正方形拼图', 260);
+  setImg('math7b_zq_mid_25_q24_4', 'assets/papers/jn-7-math-b-zhangqiu-mid-2025/q24_4.png', '第24题任务4图：边长a的正方形ABCD与边长b的正方形EFGH阴影部分示意图', 300);
+  setImg('math7b_zq_mid_25_q25_1', 'assets/papers/jn-7-math-b-zhangqiu-mid-2025/q25_1.png', '第25题图1：直线EF分别交AB、CD于E、F，EM平分∠AEF交CD于M', 340);
+  setImg('math7b_zq_mid_25_q25_2', 'assets/papers/jn-7-math-b-zhangqiu-mid-2025/q25_2.png', '第25题图2：点G在点F右侧，EH平分∠FEG交CD于H，过H作HN∥EM交AB于N', 340);
+  setImg('math7b_zq_mid_25_q25_3', 'assets/papers/jn-7-math-b-zhangqiu-mid-2025/q25_3.png', '第25题备用图：直线AB、CD、截线EF与角平分线EM基础框架图', 340);
+
+  // #442 jn-7-math-b-changqing-fin-2025 (26 PNGs)
+  setImg('math7b_cq_fin_25_q1_a',  'assets/papers/jn-7-math-b-changqing-fin-2025/q1_a.png',  '第1题选项A图：正面双手举重体育运动图标', 140);
+  setImg('math7b_cq_fin_25_q1_b',  'assets/papers/jn-7-math-b-changqing-fin-2025/q1_b.png',  '第1题选项B图：侧身托球投篮体育运动图标', 140);
+  setImg('math7b_cq_fin_25_q1_c',  'assets/papers/jn-7-math-b-changqing-fin-2025/q1_c.png',  '第1题选项C图：侧坐划船体育运动图标', 160);
+  setImg('math7b_cq_fin_25_q1_d',  'assets/papers/jn-7-math-b-changqing-fin-2025/q1_d.png',  '第1题选项D图：骑自行车体育运动图标', 150);
+  setImg('math7b_cq_fin_25_q4',    'assets/papers/jn-7-math-b-changqing-fin-2025/q4.png',    '第4题图：吸管杯结构示意图（AB∥CD，PN∥AB，吸管底端M在CD上并在P处折弯）', 320);
+  setImg('math7b_cq_fin_25_q5',    'assets/papers/jn-7-math-b-changqing-fin-2025/q5.png',    '第5题图：共线底边A-D-C-F上的△ABC与△DEF', 340);
+  setImg('math7b_cq_fin_25_q6',    'assets/papers/jn-7-math-b-changqing-fin-2025/q6.png',    '第6题图：Rt△ABC中以A、B为圆心作垂直平分线MN交BC于D并连接AD', 360);
+  setImg('math7b_cq_fin_25_q7',    'assets/papers/jn-7-math-b-changqing-fin-2025/q7.png',    '第7题图：测量A、B间距离的方案Ⅰ（图1）与方案Ⅱ（图2）示意图', 480);
+  setImg('math7b_cq_fin_25_q8',    'assets/papers/jn-7-math-b-changqing-fin-2025/q8.png',    '第8题图：等腰△ABC底边AB上的中线CD与∠ABC平分线BE交于点E', 320);
+  setImg('math7b_cq_fin_25_q9',    'assets/papers/jn-7-math-b-changqing-fin-2025/q9.png',    '第9题图：长方形ABCD动点E示意图（图1）与△ABE面积S随时间t变化折线图（图2）', 480);
+  setImg('math7b_cq_fin_25_q12',   'assets/papers/jn-7-math-b-changqing-fin-2025/q12.png',   '第12题图：关于直线l对称的△ABC与△DEF', 280);
+  setImg('math7b_cq_fin_25_q13',   'assets/papers/jn-7-math-b-changqing-fin-2025/q13.png',   '第13题图：3×3正方形网格飞镖游戏板阴影区域图', 240);
+  setImg('math7b_cq_fin_25_q14',   'assets/papers/jn-7-math-b-changqing-fin-2025/q14.png',   '第14题数据表：轿车行驶路程s（km）与油箱剩余油量Q（L）对应表', 520);
+  setImg('math7b_cq_fin_25_q15',   'assets/papers/jn-7-math-b-changqing-fin-2025/q15.png',   '第15题图：△ABC中D为AB中点，动点P在AC上、动点Q在BC上构成△PDQ', 320);
+  setImg('math7b_cq_fin_25_q18',   'assets/papers/jn-7-math-b-changqing-fin-2025/q18.png',   '第18题图：Rt△ABC内点D、E在AB上，F在BC上，G在AC上', 320);
+  setImg('math7b_cq_fin_25_q19',   'assets/papers/jn-7-math-b-changqing-fin-2025/q19.png',   '第19题图：9×9正方形网格中的△ABC与水平直线MN', 340);
+  setImg('math7b_cq_fin_25_q20',   'assets/papers/jn-7-math-b-changqing-fin-2025/q20.png',   '第20题图：共顶点C的交叉三角形△ACB与△ECD', 320);
+  setImg('math7b_cq_fin_25_q21',   'assets/papers/jn-7-math-b-changqing-fin-2025/q21.png',   '第21题图：20等分转盘（红2份、绿4份、黄5份、无色9份）', 300);
+  setImg('math7b_cq_fin_25_q22',   'assets/papers/jn-7-math-b-changqing-fin-2025/q22.png',   '第22题图：甲、乙两龙舟队划行路程y（米）与划行时间x（分）图象', 420);
+  setImg('math7b_cq_fin_25_q23_1', 'assets/papers/jn-7-math-b-changqing-fin-2025/q23_1.png', '第23题图1：Rt△ABC及边AC上的动点P', 260);
+  setImg('math7b_cq_fin_25_q23_2', 'assets/papers/jn-7-math-b-changqing-fin-2025/q23_2.png', '第23题图2：Rt△ABC上的双动点P、Q与Rt△DEF对比图', 400);
+  setImg('math7b_cq_fin_25_q24_1', 'assets/papers/jn-7-math-b-changqing-fin-2025/q24_1.png', '第24题图1：边长为a+b的正方形面积分割图', 240);
+  setImg('math7b_cq_fin_25_q24_2', 'assets/papers/jn-7-math-b-changqing-fin-2025/q24_2.png', '第24题图2：两块全等直角三角板A、O、D共线摆放并连接AC、BD', 280);
+  setImg('math7b_cq_fin_25_q25_1', 'assets/papers/jn-7-math-b-changqing-fin-2025/q25_1.png', '第25题图1：两块45°直角三角板共顶点B且D、B、C共线摆放', 280);
+  setImg('math7b_cq_fin_25_q25_2', 'assets/papers/jn-7-math-b-changqing-fin-2025/q25_2.png', '第25题图2：三角板DBE绕点B顺时针旋转后连接AD、CE', 280);
+  setImg('math7b_cq_fin_25_q25_3', 'assets/papers/jn-7-math-b-changqing-fin-2025/q25_3.png', '第25题图3：四边形ABCD中∠BAD=90°、AB=AD、∠ACD=45°', 300);
+
+  // #444 jn-7-math-b-changqing-mid-2026 (24 PNGs)
+  setImg('math7b_cq_mid_26_q5',    'assets/papers/jn-7-math-b-changqing-mid-2026/q5.png',    '第5题图：平行线AB∥CD被截线EF所截，EB平分∠FED，标注∠1与∠2', 320);
+  setImg('math7b_cq_mid_26_q6',    'assets/papers/jn-7-math-b-changqing-mid-2026/q6.png',    '第6题图：嘉嘉与淇淇玩跷跷板示意图，支点O、水平虚线CD及两端竖直线段', 380);
+  setImg('math7b_cq_mid_26_q7',    'assets/papers/jn-7-math-b-changqing-mid-2026/q7.png',    '第7题图：角平分仪ABCD置于∠PRQ上，点A与顶点R重合，过A、C画射线AE', 280);
+  setImg('math7b_cq_mid_26_q8',    'assets/papers/jn-7-math-b-changqing-mid-2026/q8.png',    '第8题图：天然气主管道直线l同侧的A、B两个小区位置示意图', 280);
+  setImg('math7b_cq_mid_26_q8_a',  'assets/papers/jn-7-math-b-changqing-mid-2026/q8_a.png',  '第8题选项A图：过A、B两点的直线斜交主管道l', 210);
+  setImg('math7b_cq_mid_26_q8_b',  'assets/papers/jn-7-math-b-changqing-mid-2026/q8_b.png',  '第8题选项B图：连接AB并过点B向主管道l作垂线段', 210);
+  setImg('math7b_cq_mid_26_q8_c',  'assets/papers/jn-7-math-b-changqing-mid-2026/q8_c.png',  '第8题选项C图：连接AB并过点A向主管道l作垂线段', 210);
+  setImg('math7b_cq_mid_26_q8_d',  'assets/papers/jn-7-math-b-changqing-mid-2026/q8_d.png',  '第8题选项D图：过点B向l作垂线段并沿直角折线连接B与A', 210);
+  setImg('math7b_cq_mid_26_q9',    'assets/papers/jn-7-math-b-changqing-mid-2026/q9.png',    '第9题图：四边形ABCD与延长线上点F，DE平分∠ADC交BC于E，连接AD、AF', 340);
+  setImg('math7b_cq_mid_26_q12',   'assets/papers/jn-7-math-b-changqing-mid-2026/q12.png',   '第12题图：共边AB的△ABC与△ABD（AC=AD）', 310);
+  setImg('math7b_cq_mid_26_q13',   'assets/papers/jn-7-math-b-changqing-mid-2026/q13.png',   '第13题图：4×4小正方形飞镖游戏板及其6个半格阴影三角形区域', 270);
+  setImg('math7b_cq_mid_26_q14',   'assets/papers/jn-7-math-b-changqing-mid-2026/q14.png',   '第14题图：△ABC内部点P满足BP平分∠ABC且AP⊥BP，连接PC', 340);
+  setImg('math7b_cq_mid_26_q15',   'assets/papers/jn-7-math-b-changqing-mid-2026/q15.png',   '第15题图：直线MN⊥PQ于O，∠BAO与∠OAG的角平分线分别交∠BOQ平分线所在直线于E、F', 340);
+  setImg('math7b_cq_mid_26_q18',   'assets/papers/jn-7-math-b-changqing-mid-2026/q18.png',   '第18题图：△ABC中AD⊥BC于D，AE平分∠DAC', 330);
+  setImg('math7b_cq_mid_26_q19',   'assets/papers/jn-7-math-b-changqing-mid-2026/q19.png',   '第19题图：AB∥CD，F在CD上，AF延长线与BC延长线交于E，标注∠1、∠2、∠3、∠4', 340);
+  setImg('math7b_cq_mid_26_q21',   'assets/papers/jn-7-math-b-changqing-mid-2026/q21.png',   '第21题图：三幅8×8空白正方形网格中的格点△ABC（图①、图②、图③）', 580);
+  setImg('math7b_cq_mid_26_q22',   'assets/papers/jn-7-math-b-changqing-mid-2026/q22.png',   '第22题图：共线四点A、B、C、D构成的△EAC与△FBD（EA∥FB）', 340);
+  setImg('math7b_cq_mid_26_q23',   'assets/papers/jn-7-math-b-changqing-mid-2026/q23.png',   '第23题图：等边△ABC与射线BC上的动点P、Q示意图及备用图', 540);
+  setImg('math7b_cq_mid_26_q24_1', 'assets/papers/jn-7-math-b-changqing-mid-2026/q24_1.png', '第24题图1：平行线AB∥CD间的折线EF—FG示意图', 300);
+  setImg('math7b_cq_mid_26_q24_2', 'assets/papers/jn-7-math-b-changqing-mid-2026/q24_2.png', '第24题图2：直线AB∥CD，∠PFQ=∠EFG=90°，直线MN∥FG交FQ于点K', 320);
+  setImg('math7b_cq_mid_26_q24_3', 'assets/papers/jn-7-math-b-changqing-mid-2026/q24_3.png', '第24题图3：在图2基础上满足∠NKQ=∠AEF探究∠CPF与∠EFK的关系', 320);
+  setImg('math7b_cq_mid_26_q25_1', 'assets/papers/jn-7-math-b-changqing-mid-2026/q25_1.png', '第25题图①：直线m上三点D、A、E与AB⊥AC的一线三垂直模型', 290);
+  setImg('math7b_cq_mid_26_q25_2', 'assets/papers/jn-7-math-b-changqing-mid-2026/q25_2.png', '第25题图②：直线m上三点D、A、E与钝角∠BDA=∠AEC=∠BAC的一线三等角模型', 310);
+  setImg('math7b_cq_mid_26_q25_3', 'assets/papers/jn-7-math-b-changqing-mid-2026/q25_3.png', '第25题图③：锐角∠BDA=∠AEC中点A沿DE运动、点C沿EF运动的动点全等示意图', 310);
+
+  // #445 jn-9-math-a-changqing-mid-2026 (23 PNGs)
+  setImg('math9a_cq_mid_26_q1_stem', 'assets/papers/jn-9-math-a-changqing-mid-2026/q1_stem.png', '第1题立体图：水平放置带顶部前后贯通凹槽的月壤砖', 280);
+  setImg('math9a_cq_mid_26_q1_a',    'assets/papers/jn-9-math-a-changqing-mid-2026/q1_a.png',    '第1题选项A图：实线矩形中间带一条水平实线', 130);
+  setImg('math9a_cq_mid_26_q1_b',    'assets/papers/jn-9-math-a-changqing-mid-2026/q1_b.png',    '第1题选项B图：实线矩形中间带一条水平虚线', 130);
+  setImg('math9a_cq_mid_26_q1_c',    'assets/papers/jn-9-math-a-changqing-mid-2026/q1_c.png',    '第1题选项C图：上半部外框虚线、下半部实线矩形', 130);
+  setImg('math9a_cq_mid_26_q1_d',    'assets/papers/jn-9-math-a-changqing-mid-2026/q1_d.png',    '第1题选项D图：无内部线条的实线矩形', 130);
+  setImg('math9a_cq_mid_26_q3',      'assets/papers/jn-9-math-a-changqing-mid-2026/q3.png',      '第3题图：相似四边形ABCD与四边形EFGH（∠B=70°，∠E=80°，∠G=90°）', 360);
+  setImg('math9a_cq_mid_26_q7',      'assets/papers/jn-9-math-a-changqing-mid-2026/q7.png',      '第7题图：竖向花艺造型黄金分割示意（花材高AC、花器高BC、整体高AB）', 210);
+  setImg('math9a_cq_mid_26_q8',      'assets/papers/jn-9-math-a-changqing-mid-2026/q8.png',      '第8题图：正面分别印有甲骨文美、丽、山、河的四张卡片', 420);
+  setImg('math9a_cq_mid_26_q9',      'assets/papers/jn-9-math-a-changqing-mid-2026/q9.png',      '第9题图：等边△ABC三边上的点D、E、F连线构△BDF与△CED', 220);
+  setImg('math9a_cq_mid_26_q10',     'assets/papers/jn-9-math-a-changqing-mid-2026/q10.png',     '第10题图：抛物线y=ax²+bx+c过点A(5,0)交y轴于C，对称轴x=2，顶点M连CM、AM', 280);
+  setImg('math9a_cq_mid_26_q14',     'assets/papers/jn-9-math-a-changqing-mid-2026/q14.png',     '第14题图：等腰直角△EFG（∠FEG=90°）内接矩形ABCD', 300);
+  setImg('math9a_cq_mid_26_q15',     'assets/papers/jn-9-math-a-changqing-mid-2026/q15.png',     '第15题图：正方形ABCD中E、F为AB三等分点，P为对角线AC上动点', 250);
+  setImg('math9a_cq_mid_26_q17',     'assets/papers/jn-9-math-a-changqing-mid-2026/q17.png',     '第17题图：平行线a∥b∥c分别交直线m、n于A、B、C与D、E、F', 320);
+  setImg('math9a_cq_mid_26_q18',     'assets/papers/jn-9-math-a-changqing-mid-2026/q18.png',     '第18题图：△ABC中点D、E分别在AB、AC上并连接DE', 300);
+  setImg('math9a_cq_mid_26_q19',     'assets/papers/jn-9-math-a-changqing-mid-2026/q19.png',     '第19题图：平面直角坐标系网格中的△ABC（A(-3,1)、B(-2,-2)、C(-1,2)）', 350);
+  setImg('math9a_cq_mid_26_q20',     'assets/papers/jn-9-math-a-changqing-mid-2026/q20.png',     '第20题图：图1长清园博园景观桥实景与图2抛物线桥拱截面OBA坐标系', 520);
+  setImg('math9a_cq_mid_26_q21',     'assets/papers/jn-9-math-a-changqing-mid-2026/q21.png',     '第21题图：初中生平均每天睡眠时间条形统计图与扇形统计图', 560);
+  setImg('math9a_cq_mid_26_q22_123', 'assets/papers/jn-9-math-a-changqing-mid-2026/q22_123.png', '第22题图1-3：利用影子、利用镜子、利用标杆测量操场旗杆高度示意图', 620);
+  setImg('math9a_cq_mid_26_q22_4',   'assets/papers/jn-9-math-a-changqing-mid-2026/q22_4.png',   '第22题图4：园博园孔子像实景与两次平移标杆测量雕塑高度示意图', 520);
+  setImg('math9a_cq_mid_26_q24',     'assets/papers/jn-9-math-a-changqing-mid-2026/q24.png',     '第24题图：抛物线y=ax²+bx+3过A、B、C及动点M垂线交BC于N、交抛物线于P与备用图', 480);
+  setImg('math9a_cq_mid_26_q25_1',   'assets/papers/jn-9-math-a-changqing-mid-2026/q25_1.png',   '第25题图1：正方形ABCD中△CDE沿CE对称得△CFE，延长EF交AB于P并连接PC', 260);
+  setImg('math9a_cq_mid_26_q25_2',   'assets/papers/jn-9-math-a-changqing-mid-2026/q25_2.png',   '第25题图2：正方形ABCD中DE/AE=3/2，连接AC交EF于点G', 260);
+  setImg('math9a_cq_mid_26_q25_3',   'assets/papers/jn-9-math-a-changqing-mid-2026/q25_3.png',   '第25题图3：正方形ABCD中BD交CE于M，连接BF并延长交AD于N', 260);
+
+  // #446 jn-8-math-b-changqing-fin-2026 (20 PNGs)
+  setImg('math8b_cq_fin_26_q1_a',  'assets/papers/jn-8-math-b-changqing-fin-2026/q1_a.png',  '第1题选项A图：四周12个触点对称排布的地球网络人工智能图标', 150);
+  setImg('math8b_cq_fin_26_q1_b',  'assets/papers/jn-8-math-b-changqing-fin-2026/q1_b.png',  '第1题选项B图：人头侧面剪影与脑部电路人工智能图标', 150);
+  setImg('math8b_cq_fin_26_q1_c',  'assets/papers/jn-8-math-b-changqing-fin-2026/q1_c.png',  '第1题选项C图：工业机械臂人工智能图标', 150);
+  setImg('math8b_cq_fin_26_q1_d',  'assets/papers/jn-8-math-b-changqing-fin-2026/q1_d.png',  '第1题选项D图：多边形折面大脑人工智能图标', 150);
+  setImg('math8b_cq_fin_26_q2',    'assets/papers/jn-8-math-b-changqing-fin-2026/q2.png',    '第2题图：数轴上标有刻度-3至3以及有理数m（在-3与-2之间）、n（在1与2之间）的位置', 340);
+  setImg('math8b_cq_fin_26_q6',    'assets/papers/jn-8-math-b-changqing-fin-2026/q6.png',    '第6题图：图1为菱形中国结装饰实物图，图2为对角线AC、BD相交的菱形ABCD示意图', 440);
+  setImg('math8b_cq_fin_26_q8',    'assets/papers/jn-8-math-b-changqing-fin-2026/q8.png',    '第8题图：矩形ABCD的对角线AC、BD交于点O', 300);
+  setImg('math8b_cq_fin_26_q9',    'assets/papers/jn-8-math-b-changqing-fin-2026/q9.png',    '第9题图：△ABC绕点C顺时针旋转90°得到△EDC，点A、D、E在同一直线上', 300);
+  setImg('math8b_cq_fin_26_q10',   'assets/papers/jn-8-math-b-changqing-fin-2026/q10.png',   '第10题图：正方形ABCD中E为AB中点，M在BC上、N在CD上，连接EM、MN、NA', 280);
+  setImg('math8b_cq_fin_26_q13',   'assets/papers/jn-8-math-b-changqing-fin-2026/q13.png',   '第13题图：图1为跷跷板实物图，图2为Rt△ABC及中位线支撑杆EF示意图', 440);
+  setImg('math8b_cq_fin_26_q14',   'assets/papers/jn-8-math-b-changqing-fin-2026/q14.png',   '第14题图：一次函数y=kx+b的图象经过点(2, 3)且随x增大而增大', 280);
+  setImg('math8b_cq_fin_26_q15',   'assets/papers/jn-8-math-b-changqing-fin-2026/q15.png',   '第15题图：坐标系内菱形ABCD及CD垂直平分线MN的尺规作图痕迹（经过点A交CD于E，连接BE）', 320);
+  setImg('math8b_cq_fin_26_q18',   'assets/papers/jn-8-math-b-changqing-fin-2026/q18.png',   '第18题图：菱形ABCD中点E、F分别在BC、CD上，连接AE、AF', 300);
+  setImg('math8b_cq_fin_26_q20',   'assets/papers/jn-8-math-b-changqing-fin-2026/q20.png',   '第20题图：14×10方格纸中的格点三角形△ABC与定点O', 420);
+  setImg('math8b_cq_fin_26_q21',   'assets/papers/jn-8-math-b-changqing-fin-2026/q21.png',   '第21题图：△ABC中D在AB上、F为AC中点，CE∥AB交DF延长线于E，连接AE、CD', 360);
+  setImg('math8b_cq_fin_26_q23',   'assets/papers/jn-8-math-b-changqing-fin-2026/q23.png',   '第23题图：在线段AB同侧分别以AB、BE为边作正方形ABCD与正方形BEFG，连接DE、BD', 280);
+  setImg('math8b_cq_fin_26_q24',   'assets/papers/jn-8-math-b-changqing-fin-2026/q24.png',   '第24题图：直角梯形ABCD（AB∥CD，∠ADC=90°）中动点P在AB上、动点Q在BC上', 340);
+  setImg('math8b_cq_fin_26_q25_1', 'assets/papers/jn-8-math-b-changqing-fin-2026/q25_1.png', '第25题图1与图2：图1为Rt△ABC斜边中线OB，图2为延长BO至D构造虚线矩形ABCD', 460);
+  setImg('math8b_cq_fin_26_q25_2', 'assets/papers/jn-8-math-b-changqing-fin-2026/q25_2.png', '第25题图(3)：Rt△ABC中BD为斜边中线，CE⊥BD于E，AF∥BD交CE延长线于F且FG=BD，连接BG、DF', 340);
+  setImg('math8b_cq_fin_26_q25_3', 'assets/papers/jn-8-math-b-changqing-fin-2026/q25_3.png', '第25题图(4)：四边形ABCD中∠BAD=∠BCD=90°，E为BD中点，连接AC、AE', 320);
 })();

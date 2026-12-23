@@ -5911,5 +5911,177 @@
         "sourceUrls":  [
                            "https://www.xiaohongshu.com/discovery/item/6ad750ab0000000025035fae"
                        ]
+    },
+    {
+        "index":  432,
+        "id":  "jn-8-math-a-changqing-fin-2026",
+        "title":  "2026年1月济南市长清区八年级（上）期末数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "八年级",
+        "district":  "长清区",
+        "file":  "papers/jn-8-math-a-changqing-fin-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6b0800af000000002b03f643"
+                       ]
+    },
+    {
+        "index":  433,
+        "id":  "jn-7-math-a-changqing-fin-2026",
+        "title":  "2026年1月济南市长清区七年级（上）期末数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "七年级",
+        "district":  "长清区",
+        "file":  "papers/jn-7-math-a-changqing-fin-2026.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/AjxNptaquNs/"
+                       ]
+    },
+    {
+        "index":  434,
+        "id":  "jn-8-math-b-tianqiao-mid-2026",
+        "title":  "2026年5月济南市天桥区八年级下学期期中数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "八年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-8-math-b-tianqiao-mid-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6a06fd47000000000803ea4c"
+                       ]
+    },
+    {
+        "index":  435,
+        "id":  "jn-8-math-b-licheng-mid-2026",
+        "title":  "2026年5月济南市历城区八年级下学期期中数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "八年级",
+        "district":  "历城区",
+        "file":  "papers/jn-8-math-b-licheng-mid-2026.js",
+        "sourceType":  "dual",
+        "sourceUrls":  [
+                           "https://v.douyin.com/VwZeaCD_vNU/",
+                           "https://www.xiaohongshu.com/discovery/item/6a0584c7000000003502e921"
+                       ]
+    },
+    {
+        "index":  436,
+        "id":  "jn-7-math-a-changqing-mid-2025",
+        "title":  "2025年11月济南市长清区七年级上学期期中数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "七年级",
+        "district":  "长清区",
+        "file":  "papers/jn-7-math-a-changqing-mid-2025.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6adc48b100000000320208fc"
+                       ]
+    },
+    {
+        "index":  437,
+        "id":  "jn-8-math-b-changqing-mid-2026",
+        "title":  "2026年5月济南市长清区八年级下学期期中数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "八年级",
+        "district":  "长清区",
+        "file":  "papers/jn-8-math-b-changqing-mid-2026.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/AdskEvqKNSU/"
+                       ]
+    },
+    {
+        "index":  438,
+        "id":  "jn-7-math-b-licheng-mid-2026",
+        "title":  "2026年5月济南市历城区七年级下学期期中数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "七年级",
+        "district":  "历城区",
+        "file":  "papers/jn-7-math-b-licheng-mid-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6a02a8120000000006036a2c",
+                           "https://www.xiaohongshu.com/discovery/item/69fdc2510000000038022fca"
+                       ]
+    },
+    {
+        "index":  439,
+        "id":  "jn-7-math-b-zhangqiu-mid-2025",
+        "title":  "2025年4月济南市章丘区七年级下学期期中数学真题卷（2024-2025学年）",
+        "subject":  "数学",
+        "grade":  "七年级",
+        "district":  "章丘区",
+        "file":  "papers/jn-7-math-b-zhangqiu-mid-2025.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/gKQHfyHCqI8/"
+                       ]
+    },
+    {
+        "index":  440,
+        "id":  "jn-7-math-b-changqing-fin-2025",
+        "title":  "2025年7月济南市长清区七年级下学期期末数学真题卷（2024-2025学年）",
+        "subject":  "数学",
+        "grade":  "七年级",
+        "district":  "长清区",
+        "file":  "papers/jn-7-math-b-changqing-fin-2025.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/ITyXlNZzWuM/"
+                       ]
+    },
+    {
+        "index":  441,
+        "id":  "jn-9-math-a-zhangqiu-fin-2026",
+        "title":  "2026年1月济南市章丘区九年级（上）期末数学真题卷（2025-2026学年·与槐荫区同套）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "章丘区",
+        "file":  "papers/jn-9-math-a-zhangqiu-fin-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/69869bc6000000001d025929"
+                       ]
+    },
+    {
+        "index":  442,
+        "id":  "jn-7-math-b-changqing-mid-2026",
+        "title":  "2026年5月济南市长清区七年级下学期期中数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "七年级",
+        "district":  "长清区",
+        "file":  "papers/jn-7-math-b-changqing-mid-2026.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/w185TbrZUKw/"
+                       ]
+    },
+    {
+        "index":  443,
+        "id":  "jn-9-math-a-changqing-mid-2026",
+        "title":  "2026年11月济南市长清区九年级上学期期中数学真题卷（2026-2027学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-math-a-changqing-mid-2026.js",
+        "sourceType":  "dual",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6b06da1d000000002b032eab",
+                           "https://v.douyin.com/veZ4Glar_p8/"
+                       ]
+    },
+    {
+        "index":  444,
+        "id":  "jn-8-math-b-changqing-fin-2026",
+        "title":  "2026年7月济南市长清区八年级下学期期末数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "八年级",
+        "district":  "长清区",
+        "file":  "papers/jn-8-math-b-changqing-fin-2026.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/9Z2lM435Yxs/"
+                       ]
     }
 ]
