@@ -155,19 +155,21 @@
   k: "细节理解：找儿子做了什么",
   e: "容易错选 C，因为开头写了一串家人，但那是照片上的人，不是收到照片的人。" },
 "32": {
-  ask: "问的是：作者小时候怎样度过冬天的下午。注意：依据在缺的那一段里，本站的文章里找不到。题目上方的编者注写出了那一句，要看着它来做。",
+  ask: "问的是：作者小时候怎样度过冬天的下午。文章没有直接写小时候的下午，要看第 2 段的 still（仍然）：现在仍然喜欢做的事，小时候就喜欢做。",
   m: [
-    ["题目|as a kid","说的就是",7,"that girl","as a kid 是“小时候”。文章里的 that girl（那个小女孩）指屏保照片里的女孩，也就是小时候的作者。缺的那一段写的就是她。","小时候","那个小女孩"],
-    ["B|Coco","就是这只狗",1,"my first dog Coco","编者注里那一句有 hugging Coco（抱着 Coco）。Coco 是谁？文章第一句说，它是作者的第一只狗。B 选项的 held 是“抱着”，和 hugging 意思一样。","Coco","我的第一只狗 Coco"],
-    ["B|read old books","现在还喜欢",8,"reading books on cold winter days","编者注里那一句有 reading an old book（读一本旧书）。第 2 段又说，作者现在仍然喜欢在寒冷的冬日里读书，也能对得上。","读旧书","在寒冷的冬日里读书"] ],
-  l: "依据在缺的那一段：It was how I spent a lot of my winter afternoons as a girl, hugging Coco and reading an old book.（小时候，我的许多个冬日下午就是这样度过的：抱着 Coco，读一本旧书。）所以选 B。",
+    ["题目|as a kid","说的就是",7,"that girl","as a kid 是“小时候”。文章里的 that girl（那个小女孩）指老照片里的女孩，也就是小时候的作者。这一句说那个小女孩还住在作者心里，意思是作者的喜好还和小时候一样。","小时候","那个小女孩"],
+    ["B|held","从这里推出来",8,"hugging dogs","作者现在仍然喜欢 hugging dogs（抱着狗），说明小时候也喜欢。B 选项的 held 是 hold（抱着）的过去式，和 hugging 意思一样。","抱着","抱着狗"],
+    ["B|Coco","就是这只狗",1,"my first dog Coco","作者小时候抱的是哪只狗？文章第一句说，Coco 是作者的第一只狗，它和作者一起出现在老照片里。","Coco","我的第一只狗 Coco"],
+    ["B|read old books","从这里推出来",8,"reading books on cold winter days","作者现在仍然喜欢在寒冷的冬日里读书，说明小时候的冬天也常常读书。cold winter days（寒冷的冬日）对应题目里的 winter afternoons（冬天的下午）。","读旧书","在寒冷的冬日里读书"]
+  ],
+  l: "作者现在仍然喜欢抱着狗，喜欢在寒冷的冬日里读书。still（仍然）说明小时候就喜欢这样，那时候的狗就是 Coco，所以选 B。",
   w: {
-    A: "文章第一句只说老照片上有 Coco。编者注里那一句说的是抱着 Coco 读书，不是拍照。",
-    B: "和编者注里的 hugging Coco and reading an old book（抱着 Coco，读一本旧书）意思一样。",
-    C: "编者注里那一句说的是 reading an old book（读一本旧书），没有说出去买新书。",
+    A: "文章第一句只说老照片上有 Coco，没有说作者在冬天的下午和 Coco 一起拍照。",
+    B: "和 hugging dogs（抱着狗）、reading books on cold winter days（在寒冷的冬日里读书）对得上。文章没有说书是旧的，但另外三个选项都没有依据，B 最合适。",
+    C: "文章只说作者喜欢读书，没有说出去买新书。",
     D: "文章只说作者喜欢 warm stoves（温暖的火炉），没有说清理火炉。" },
-  k: "细节理解：依据在缺的那一段",
-  e: "容易在文章里找来找去，看到 warm stoves（温暖的火炉）就选 D。那一句只说喜欢火炉，没有说清理它。" },
+  k: "推断：从 still（仍然）推出小时候的事",
+  e: "容易看到 warm stoves（温暖的火炉）就选 D。那一句只说喜欢火炉，没有说清理它。" },
 "33": {
   ask: "问的是：时间过去了，作者有什么变化。看第 2 段，把“变了的”和“没有变的”分开。",
   m: [
