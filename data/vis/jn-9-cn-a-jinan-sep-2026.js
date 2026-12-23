@@ -1,0 +1,1 @@
+QCData.vis({"cn9a_jn_sep_26_m3_figs":"\u003cimg src=\"assets/papers/jn-9-cn-a-jinan-sep-2026/m3_figs.png?v=uhd6\" width=\"650\" height=\"258\" alt=\"一、综合实践活动原卷配图：左图为哈尔滨亚冬会开幕式“数字雪花”剪纸光影图，右图为观众佩戴AR眼镜观赏青铜文物实景图\" loading=\"lazy\" decoding=\"async\"\u003e"},{});

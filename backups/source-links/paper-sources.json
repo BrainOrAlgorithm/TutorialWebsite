@@ -6894,5 +6894,143 @@
         "sourceUrls":  [
                            "zip3/5、2026秋济南九上月考/9、26.10济南舜华中学初三数学试卷.pdf"
                        ]
+    },
+    {
+        "index":  506,
+        "id":  "jn-9-math-a-shanghe-sep-2026",
+        "title":  "2026年9月济南市商河实验中学九年级上学期第一次月考数学真题卷（2026-2027学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "商河县",
+        "file":  "papers/jn-9-math-a-shanghe-sep-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、2026.9济南市商河实验中学九年级（上）第一次月考数学试卷.pdf",
+                           "zip3/5、2026秋济南九上月考/9、2026.9济南市商河实验中学九年级（上）第一次月考数学试卷（答案）.pdf"
+                       ]
+    },
+    {
+        "index":  507,
+        "id":  "jn-9-math-a-zhensheng-aug-2026",
+        "title":  "2026年8月济南振声高中部选拔数学素养真题卷",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-math-a-zhensheng-aug-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、2026年8月振声高中部选拔数学真题.pdf"
+                       ]
+    },
+    {
+        "index":  508,
+        "id":  "jn-9-math-a-sdshiyan-qiangji-2026",
+        "title":  "2026年山东省实验中学九年级综合评价强基自主招生数学真题卷",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "济南市",
+        "file":  "papers/jn-9-math-a-sdshiyan-qiangji-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、2026年山东省实验中学九年级强基自主招生数学试卷_题目1.pdf",
+                           "zip3/5、2026秋济南九上月考/9、2026年山东省实验中学九年级强基自主招生数学试卷_答案2.pdf"
+                       ]
+    },
+    {
+        "index":  509,
+        "id":  "jn-9-math-a-sdshiyan-liangzi-2025",
+        "title":  "2025年10月山东省实验中学量子班选拔第一轮数学真题卷",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "济南市",
+        "file":  "papers/jn-9-math-a-sdshiyan-liangzi-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、2026省实验高中量子班选拔第一轮数学试题_20260825153613.pdf"
+                       ]
+    },
+    {
+        "index":  510,
+        "id":  "jn-9-chem-a-jinan-sep-2025",
+        "title":  "2025年9月济南市九年级上学期9月学情自测化学模拟卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "济南市",
+        "file":  "papers/jn-9-chem-a-jinan-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、2026年山东省济南市九年级上学期9月月考模拟化学试题_题目1.pdf",
+                           "zip3/5、2026秋济南九上月考/9、2026年山东省济南市九年级上学期9月月考模拟化学试题_答案2.pdf"
+                       ]
+    },
+    {
+        "index":  511,
+        "id":  "jn-9-math-a-jinan-sep-2026",
+        "title":  "2026年9月济南市九年级上学期9月学情自测数学模拟卷（2026-2027学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "济南市",
+        "file":  "papers/jn-9-math-a-jinan-sep-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、2026年山东省济南市九年级上学期9月月考模拟数学试题_题目1.pdf",
+                           "zip3/5、2026秋济南九上月考/9、2026年山东省济南市九年级上学期9月月考模拟数学试题_答案2.pdf"
+                       ]
+    },
+    {
+        "index":  512,
+        "id":  "jn-9-phy-a-jinan-sep-2026",
+        "title":  "2026年9月济南市九年级上学期9月学情自测物理模拟卷（2026-2027学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "济南市",
+        "file":  "papers/jn-9-phy-a-jinan-sep-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、2026年山东省济南市九年级上学期9月月考模拟物理试题_题目1.pdf",
+                           "zip3/5、2026秋济南九上月考/9、2026年山东省济南市九年级上学期9月月考模拟物理试题_答案2.pdf"
+                       ]
+    },
+    {
+        "index":  513,
+        "id":  "jn-9-eng-a-jinan-sep-2026",
+        "title":  "2026年9月济南市九年级上学期9月学情自测英语模拟卷（2026-2027学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "济南市",
+        "file":  "papers/jn-9-eng-a-jinan-sep-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、2026年山东省济南市九年级上学期9月月考模拟英语试题_题目1.pdf",
+                           "zip3/5、2026秋济南九上月考/9、2026年山东省济南市九年级上学期9月月考模拟英语试题_答案2.pdf"
+                       ]
+    },
+    {
+        "index":  514,
+        "id":  "jn-9-cn-a-jinan-sep-2026",
+        "title":  "2026年9月济南市九年级上学期9月学情自测语文模拟卷（2026-2027学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "济南市",
+        "file":  "papers/jn-9-cn-a-jinan-sep-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、2026年山东省济南市九年级上学期9月月考模拟语文试题_题目1.pdf",
+                           "zip3/5、2026秋济南九上月考/9、2026年山东省济南市九年级上学期9月月考模拟语文试题_答案2.pdf"
+                       ]
+    },
+    {
+        "index":  515,
+        "id":  "jn-9-eng-a-jinan-modi-2026",
+        "title":  "2026年9月济南市九年级上学期开学摸底英语模拟卷（2026-2027学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "济南市",
+        "file":  "papers/jn-9-eng-a-jinan-modi-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、济南市2026-2027学年九年级上学期开学摸底英语模拟试题_题目1.pdf",
+                           "zip3/5、2026秋济南九上月考/9、济南市2026-2027学年九年级上学期开学摸底英语模拟试题_答案2.pdf"
+                       ]
     }
 ]
