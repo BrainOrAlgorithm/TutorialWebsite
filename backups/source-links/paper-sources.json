@@ -7329,5 +7329,168 @@
         "sourceUrls":  [
                            "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【稼轩】九上语文期中试题.pdf"
                        ]
+    },
+    {
+        "index":  538,
+        "id":  "jn-9-math-a-quanhai-mid-2025",
+        "title":  "2025年11月济南泉海学校九年级上学期期中数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-math-a-quanhai-mid-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【泉海】九上数学期中试题.pdf"
+                       ]
+    },
+    {
+        "index":  539,
+        "id":  "jn-9-math-a-jiwai-mid-2025",
+        "title":  "2025年11月济南外国语学校贯通班九年级上学期期中数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-math-a-jiwai-mid-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【济外】贯通数学期中测试.pdf"
+                       ]
+    },
+    {
+        "index":  540,
+        "id":  "jn-9-phy-a-jiaxuan-mid-2025",
+        "title":  "2025年11月济南稼轩学校九年级上学期期中物理模拟真题卷（2025-2026学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-phy-a-jiaxuan-mid-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【稼轩】九上物理期中模拟.pdf"
+                       ]
+    },
+    {
+        "index":  541,
+        "id":  "jn-9-math-a-shierzhong-oct-2025",
+        "title":  "2025年10月济南第十二中学九年级上学期月考数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-math-a-shierzhong-oct-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.10济南【槐荫区】九上（数学）月考试题（十二中）.pdf"
+                       ]
+    },
+    {
+        "index":  542,
+        "id":  "jn-9-chem-a-shanshief-sep-2025",
+        "title":  "2025年9月山东师大附中第二中学九年级上学期月考化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-chem-a-shanshief-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历下区】九上（化学）月考试题（原卷版）（山师大附中第二中学）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历下区】九上（化学）月考试题（解析版）（山师大附中第二中学）.pdf"
+                       ]
+    },
+    {
+        "index":  543,
+        "id":  "jn-9-math-a-shanshief-sep-2025",
+        "title":  "2025年9月山东师大附中第二中学九年级上学期月考数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-math-a-shanshief-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历下区】九上（数学）月考试题（原卷版）（山师大附中第二中学）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历下区】九上（数学）月考试题（解析版）（山师大附中第二中学）.pdf"
+                       ]
+    },
+    {
+        "index":  544,
+        "id":  "jn-9-phy-a-shanshief-sep-2025",
+        "title":  "2025年9月山东师大附中第二中学九年级上学期月考物理真题卷（2025-2026学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-phy-a-shanshief-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历下区】九上（物理）月考试题（原卷版）（山师大附中第二中学）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历下区】九上（物理）月考试题（解析版）（山师大附中第二中学）.pdf"
+                       ]
+    },
+    {
+        "index":  545,
+        "id":  "jn-9-eng-a-shanshief-sep-2025",
+        "title":  "2025年9月山东师大附中第二中学九年级上学期月考英语真题卷（2025-2026学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-eng-a-shanshief-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历下区】九上（英语）月考试题（原卷版）（山师大附中第二中学）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历下区】九上（英语）月考试题（解析版）（山师大附中第二中学）.pdf"
+                       ]
+    },
+    {
+        "index":  546,
+        "id":  "jn-9-cn-a-shanshief-sep-2025",
+        "title":  "2025年9月山东师大附中第二中学九年级上学期月考语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-cn-a-shanshief-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历下区】九上（语文）月考试题（原卷版）（山师大附中第二中学）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历下区】九上（语文）月考试题（解析版）（山师大附中第二中学）.pdf"
+                       ]
+    },
+    {
+        "index":  547,
+        "id":  "jn-9-math-a-yanshan-sep-2025",
+        "title":  "2025年9月济南燕山中学九年级上学期月考数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-math-a-yanshan-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历下区】九上（数学）月考试题（原卷版）（燕山中学）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历下区】九上（数学）月考试题（解析版）（燕山中学）.pdf"
+                       ]
+    },
+    {
+        "index":  548,
+        "id":  "jn-9-cn-a-lixia-sep-2025",
+        "title":  "2025年9月济南市历下区九年级上学期月考语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-cn-a-lixia-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历下区】九上（语文）月考试题.pdf"
+                       ]
+    },
+    {
+        "index":  549,
+        "id":  "jn-9-math-a-jiwai-sep-2025",
+        "title":  "2025年9月济南外国语学校九年级上学期月考数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-math-a-jiwai-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历城区】九上（数学）月考试题（原卷版）（济南外国语）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历城区】九上（数学）月考试题（解析版）（济南外国语）.pdf"
+                       ]
     }
 ]
