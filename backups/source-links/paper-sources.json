@@ -6285,5 +6285,31 @@
         "sourceUrls":  [
                            "https://v.douyin.com/WfbEyqBOoFM/"
                        ]
+    },
+    {
+        "index":  460,
+        "id":  "jn-9-chem-a-haichuan-dec-2026",
+        "title":  "2026年12月济南高新区海川中学九年级上学期月考化学真题卷（2026-2027学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-chem-a-haichuan-dec-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6b1bfdd3000000002a00c080"
+                       ]
+    },
+    {
+        "index":  461,
+        "id":  "jn-8-phy-b-tianqiao-mid-2024",
+        "title":  "2024年4月济南市天桥区八年级下学期期中物理真题卷（2023-2024学年）",
+        "subject":  "物理",
+        "grade":  "八年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-8-phy-b-tianqiao-mid-2024.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/amB--tceIPE/"
+                       ]
     }
 ]

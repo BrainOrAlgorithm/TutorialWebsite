@@ -25,9 +25,9 @@ window.JINAN_PAPERS.push({
   sections: [
     {
       id: "sec-single",
-      title: "一、单项选择题（本大题共10小题，每小题2分，共20分） · 注：本卷与2026.11历城区九上期中化学为同一套真题",
+      title: "一、单项选择题（本大题共10小题，每小题2分，共20分）",
       type: "mcq",
-      instruction: "可能用到的相对原子质量：H 1  C 12  N 14  O 16  Na 23  Mg 24  Al 27  Si 28  S 32  Cl 35.5  K 39  Ca 40  Mn 55  Fe 56  Cu 64  Zn 65  Ag 108  Ba 137。每小题给出的四个选项中，只有一个选项最符合题目的要求。",
+      instruction: "说明：本卷与 2026 年 11 月济南市历城区九年级上学期期中化学为同一套联考真题。可能用到的相对原子质量：H 1  C 12  N 14  O 16  Na 23  Mg 24  Al 27  Si 28  S 32  Cl 35.5  K 39  Ca 40  Mn 55  Fe 56  Cu 64  Zn 65  Ag 108  Ba 137。每小题给出的四个选项中，只有一个选项最符合题目的要求。",
       questions: [
         {
           num: 1,

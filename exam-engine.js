@@ -1331,15 +1331,20 @@
     const multi = sec.type === "multi_mcq";
     const picked = new Set(multi ? parseMultiLetters(userVal) : userVal ? [getOptionLetter(userVal)] : []);
     const right = new Set(multi ? parseMultiLetters(q.answer) : [getOptionLetter(q.answer)]);
-    const cols = optVis ? (opts.length === 4 ? 4 : opts.length) : optCols(opts);
+    const GEN_OPT_CAP = /^(?:[A-D]|(?:图|图示|标志|标识|图标|方案|模型|装置|实验装置|光路图|杠杆示意图|成像示意图|波形图|运动图像|指纹形状|轨迹|实验|电路图|示意图|截面图|卡通人物)\s*[A-D]|图\s*[A-D]\s*\S{1,4}|（?见?图[A-D]?）?|\[图\])$/i;
+    const showPicCap = Boolean(optVis) && (subjectNow() === "物理" || subjectNow() === "化学");
+    const optCaps = showPicCap ? opts.map((o) => { const b = String(getOptionBody(o) || "").trim(); return b && !GEN_OPT_CAP.test(b) ? b : ""; }) : [];
+    const hasLongCap = optCaps.some((b) => b.replace(/<[^>]+>/g, "").length > 10);
+    const cols = optVis ? (opts.length === 4 ? (hasLongCap ? 2 : 4) : opts.length) : optCols(opts);
     return `
       ${multi ? `<p class="x-rule">多选题：至少选两项，全对满分，漏选得部分分，错选不得分</p>` : ""}
-      <div class="x-opts c${cols} ${optVis ? "is-pic" : ""}" ${multi ? 'role="group"' : 'role="radiogroup"'}>${opts.map((o) => {
+      <div class="x-opts c${cols} ${optVis ? "is-pic" : ""}" ${multi ? 'role="group"' : 'role="radiogroup"'}>${opts.map((o, idx) => {
         const l = getOptionLetter(o), on = picked.has(l), ok = right.has(l);
         const st = graded ? (ok ? (on || !multi ? "ok" : "miss") : on ? "bad" : "") : "";
         const pic = optVis && optVis[l] ? getIllustrationSVG(optVis[l]) : "";
+        const cap = showPicCap ? optCaps[idx] : "";
         return `<button type="button" ${multi ? "" : 'role="radio"'} aria-${multi ? "pressed" : "checked"}="${on}" class="x-opt ${on ? "on" : ""} ${st}" ${multi ? `data-toggle-multi-q="${escapeHTML(key)}"` : `data-choose-q="${escapeHTML(key)}"`} data-choose-val="${escapeHTML(l)}"${disabled}>
-          <span class="x-dot ${multi ? "sq" : ""}">${st === "ok" || st === "miss" ? ICO.check : st === "bad" ? ICO.cross : escapeHTML(l)}</span><span class="x-opt-t">${st ? `<i class="x-opt-l">${escapeHTML(l)}.</i> ` : ""}${pic ? `<span class="x-opt-pic">${pic}</span>` : renderRichText(getOptionBody(o))}${st === "miss" ? '<em class="x-miss">漏选</em>' : ""}${renderOptionZh(optZh, l)}</span></button>`;
+          <span class="x-dot ${multi ? "sq" : ""}">${st === "ok" || st === "miss" ? ICO.check : st === "bad" ? ICO.cross : escapeHTML(l)}</span><span class="x-opt-t">${st ? `<i class="x-opt-l">${escapeHTML(l)}.</i> ` : ""}${pic ? `<span class="x-opt-pic">${pic}</span>${cap ? `<span class="x-opt-cap">${renderRichText(cap)}</span>` : ""}` : renderRichText(getOptionBody(o))}${st === "miss" ? '<em class="x-miss">漏选</em>' : ""}${renderOptionZh(optZh, l)}</span></button>`;
       }).join("")}</div>`;
   }
 

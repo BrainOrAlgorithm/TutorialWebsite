@@ -9023,4 +9023,49 @@
   setImg('v-lc9acm26-q19',  'assets/papers/jn-9-chem-a-licheng-mid-2026/q19.png',  '第19题图：验证质量守恒定律两组天平装置对比图（甲：白磷密闭气球锥形瓶；乙：稀盐酸与石灰石粉末敞口烧杯）', 520);
   setImg('v-lc9acm26-q20',  'assets/papers/jn-9-chem-a-licheng-mid-2026/q20.png',  '第20题图：上方为实验室常见气体制备与收集装置A～E；下方为硫、铁丝、木炭在氧气中燃烧实验1～实验3', 640);
   setImg('v-lc9acm26-q21',  'assets/papers/jn-9-chem-a-licheng-mid-2026/q21.png',  '第21题图：图1过氧化氢分解压强传感器实验装置；图2不同用量二氧化锰（0.04g、0.08g、0.12g）压强随时间变化曲线', 640);
+
+  // #464 jn-9-chem-a-haichuan-dec-2026 (16 PNGs)
+  setImg('v-hc9acdec26-q4-a',  'assets/papers/jn-9-chem-a-haichuan-dec-2026/q4_a.png',  '第4题选项A图：量筒量取液体读数示意图（刻度30至60mL）', 180);
+  setImg('v-hc9acdec26-q4-b',  'assets/papers/jn-9-chem-a-haichuan-dec-2026/q4_b.png',  '第4题选项B图：二氧化碳验满时将燃着的木条伸入集气瓶内示意图', 180);
+  setImg('v-hc9acdec26-q4-c',  'assets/papers/jn-9-chem-a-haichuan-dec-2026/q4_c.png',  '第4题选项C图：胶头滴管垂直悬空于试管口正上方滴加液体示意图', 180);
+  setImg('v-hc9acdec26-q4-d',  'assets/papers/jn-9-chem-a-haichuan-dec-2026/q4_d.png',  '第4题选项D图：用镊子将pH试纸直接浸入待测溶液示意图', 180);
+  setImg('v-hc9acdec26-q6',    'assets/papers/jn-9-chem-a-haichuan-dec-2026/q6.png',    '第6题图：铷元素周期表信息格（37 Rb 铷 85.47）与铷原子（+37 2 8 N 8 1）、钠原子（+11 2 8 1）结构示意图', 440);
+  setImg('v-hc9acdec26-q7',    'assets/papers/jn-9-chem-a-haichuan-dec-2026/q7.png',    '第7题图：太阳能热化学循环反应制取氢气流程图（Zn、ZnO、O₂、H₂O、H₂及反应Ⅰ 2027℃、反应Ⅱ 1127℃）', 360);
+  setImg('v-hc9acdec26-q11',   'assets/papers/jn-9-chem-a-haichuan-dec-2026/q11.png',   '第11题图：太阳能人工光合成燃料反应微观模拟示意图（甲、乙、丙、丁及氢、氧、碳原子图例）', 620);
+  setImg('v-hc9acdec26-q13',   'assets/papers/jn-9-chem-a-haichuan-dec-2026/q13.png',   '第13题图：甲、乙、丙三种物质在不同温度（t₁、t₂、t₃）下的溶解度曲线图', 320);
+  setImg('v-hc9acdec26-q14-a', 'assets/papers/jn-9-chem-a-haichuan-dec-2026/q14_a.png', '第14题选项A图：二氧化锰质量随反应时间变化图像', 210);
+  setImg('v-hc9acdec26-q14-b', 'assets/papers/jn-9-chem-a-haichuan-dec-2026/q14_b.png', '第14题选项B图：水质量随反应时间变化图像', 210);
+  setImg('v-hc9acdec26-q14-c', 'assets/papers/jn-9-chem-a-haichuan-dec-2026/q14_c.png', '第14题选项C图：过氧化氢质量随反应时间变化图像', 210);
+  setImg('v-hc9acdec26-q14-d', 'assets/papers/jn-9-chem-a-haichuan-dec-2026/q14_d.png', '第14题选项D图：生成氧气质量随反应时间变化图像', 210);
+  setImg('v-hc9acdec26-q17',   'assets/papers/jn-9-chem-a-haichuan-dec-2026/q17.png',   '第17题图：左为黄河水过滤实验装置图；右为图2相同质量生石灰与自热粉加水后温度随时间变化曲线', 620);
+  setImg('v-hc9acdec26-q18',   'assets/papers/jn-9-chem-a-haichuan-dec-2026/q18.png',   '第18题图：实验室气体制备、干燥、除杂、收集与塑料试样燃烧探究装置A～F', 640);
+  setImg('v-hc9acdec26-q19',   'assets/papers/jn-9-chem-a-haichuan-dec-2026/q19.png',   '第19题图：固体混合物A加稀H₂SO₄溶液与NaOH溶液推断实验流程图（含气体B、滤液C、沉淀D、白色沉淀E、滤液F、蓝色沉淀G）', 680);
+  setImg('v-hc9acdec26-q20',   'assets/papers/jn-9-chem-a-haichuan-dec-2026/q20.png',   '第20题图：图1蒸馏法淡化海水模拟实验装置（试管a、b）；图2溶液总质量随滴入NaOH溶液质量变化曲线（A点、B点、40g）', 640);
+
+  // #465 jn-8-phy-b-tianqiao-mid-2024 (25 PNGs)
+  setImg('v-tq8bpm24-q2-a',  'assets/papers/jn-8-phy-b-tianqiao-mid-2024/q2_a.png',  '第2题选项A图：尖头安全锤实物图', 180);
+  setImg('v-tq8bpm24-q2-b',  'assets/papers/jn-8-phy-b-tianqiao-mid-2024/q2_b.png',  '第2题选项B图：铺设在枕木上的铁轨实物图', 220);
+  setImg('v-tq8bpm24-q2-c',  'assets/papers/jn-8-phy-b-tianqiao-mid-2024/q2_c.png',  '第2题选项C图：宽背带书包实物图', 180);
+  setImg('v-tq8bpm24-q2-d',  'assets/papers/jn-8-phy-b-tianqiao-mid-2024/q2_d.png',  '第2题选项D图：装有宽大履带的坦克模型图', 210);
+  setImg('v-tq8bpm24-q3',    'assets/papers/jn-8-phy-b-tianqiao-mid-2024/q3.png',    '第3题图：1684年帕斯卡裂桶实验示意图', 180);
+  setImg('v-tq8bpm24-q4',    'assets/papers/jn-8-phy-b-tianqiao-mid-2024/q4.png',    '第4题图：水平桌面缓慢推动长木板（图甲、图乙）示意图', 420);
+  setImg('v-tq8bpm24-q6',    'assets/papers/jn-8-phy-b-tianqiao-mid-2024/q6.png',    '第6题图：倒置塑料瓶盆景自动给水装置示意图', 300);
+  setImg('v-tq8bpm24-q7',    'assets/papers/jn-8-phy-b-tianqiao-mid-2024/q7.png',    '第7题图：装有同种液体的甲、乙玻璃容器示意图', 210);
+  setImg('v-tq8bpm24-q9',    'assets/papers/jn-8-phy-b-tianqiao-mid-2024/q9.png',    '第9题图：用气球将帽子送到楼上的情景示意图', 190);
+  setImg('v-tq8bpm24-q10',   'assets/papers/jn-8-phy-b-tianqiao-mid-2024/q10.png',   '第10题图：辽宁号航空母舰战斗机起飞实物图', 340);
+  setImg('v-tq8bpm24-q11',   'assets/papers/jn-8-phy-b-tianqiao-mid-2024/q11.png',   '第11题图：水中漂浮的西红柿与沉底的石头示意图', 280);
+  setImg('v-tq8bpm24-q12',   'assets/papers/jn-8-phy-b-tianqiao-mid-2024/q12.png',   '第12题图：标有A、B两处的剪刀示意图', 240);
+  setImg('v-tq8bpm24-q13-a', 'assets/papers/jn-8-phy-b-tianqiao-mid-2024/q13_a.png', '第13题选项A图：园艺剪刀实物图', 190);
+  setImg('v-tq8bpm24-q13-b', 'assets/papers/jn-8-phy-b-tianqiao-mid-2024/q13_b.png', '第13题选项B图：手持筷子实物图', 200);
+  setImg('v-tq8bpm24-q13-c', 'assets/papers/jn-8-phy-b-tianqiao-mid-2024/q13_c.png', '第13题选项C图：核桃夹实物图', 220);
+  setImg('v-tq8bpm24-q13-d', 'assets/papers/jn-8-phy-b-tianqiao-mid-2024/q13_d.png', '第13题选项D图：瓶盖起子实物图', 200);
+  setImg('v-tq8bpm24-q15',   'assets/papers/jn-8-phy-b-tianqiao-mid-2024/q15.png',   '第15题图：司机利用动滑轮拉出陷入泥潭的汽车示意图', 340);
+  setImg('v-tq8bpm24-q18',   'assets/papers/jn-8-phy-b-tianqiao-mid-2024/q18.png',   '第18题图：国产C919大型商用客机正面实物图', 360);
+  setImg('v-tq8bpm24-q23',   'assets/papers/jn-8-phy-b-tianqiao-mid-2024/q23.png',   '第23题图：图甲济南南部山区渗漏带与趵突泉成因示意图、图乙活塞式抽水机示意图', 500);
+  setImg('v-tq8bpm24-q25',   'assets/papers/jn-8-phy-b-tianqiao-mid-2024/q25.png',   '第25题图：静止在斜面上的物体A示意图', 300);
+  setImg('v-tq8bpm24-q26',   'assets/papers/jn-8-phy-b-tianqiao-mid-2024/q26.png',   '第26题图：漂浮在水面上的小黄鸭示意图', 260);
+  setImg('v-tq8bpm24-q29',   'assets/papers/jn-8-phy-b-tianqiao-mid-2024/q29.png',   '第29题图：国产15式轻型坦克实物图', 360);
+  setImg('v-tq8bpm24-q30',   'assets/papers/jn-8-phy-b-tianqiao-mid-2024/q30.png',   '第30题图：U形管液体压强计探究液体内部压强特点实验图（图A至图F）', 680);
+  setImg('v-tq8bpm24-q31',   'assets/papers/jn-8-phy-b-tianqiao-mid-2024/q31.png',   '第31题图：上方为探究影响浮力大小因素图甲与图乙（1～5）；下方为探究阿基米德原理实验步骤图A～D', 660);
+  setImg('v-tq8bpm24-q32',   'assets/papers/jn-8-phy-b-tianqiao-mid-2024/q32.png',   '第32题图：探究杠杆平衡条件实验图甲（调平前）与图乙（水平平衡挂钩码）', 560);
 })();

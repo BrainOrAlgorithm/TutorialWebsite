@@ -111,10 +111,10 @@ window.JINAN_PAPERS.push({
           score: 2,
           stem: "实验室存放氢氧化钠的化学试剂柜应张贴的危险化学品标志是",
           options: [
-            { key: "A", text: "爆炸品", visual: "chem9b_tq_ym1_26_q6_a" },
-            { key: "B", text: "自燃物品", visual: "chem9b_tq_ym1_26_q6_b" },
-            { key: "C", text: "腐蚀品", visual: "chem9b_tq_ym1_26_q6_c" },
-            { key: "D", text: "有毒品", visual: "chem9b_tq_ym1_26_q6_d" }
+            { key: "A", text: "标志 A", visual: "chem9b_tq_ym1_26_q6_a" },
+            { key: "B", text: "标志 B", visual: "chem9b_tq_ym1_26_q6_b" },
+            { key: "C", text: "标志 C", visual: "chem9b_tq_ym1_26_q6_c" },
+            { key: "D", text: "标志 D", visual: "chem9b_tq_ym1_26_q6_d" }
           ],
           answer: "C",
           analysis: "【解析】氢氧化钠（NaOH）俗称火碱、烧碱、苛性钠，属于强碱，具有**强烈的腐蚀性**（能严重腐蚀皮肤、衣物和纸张），但不易燃、不爆炸、不属于剧毒品：\n- A 为爆炸品标志（如烟花爆竹、炸药）；\n- B 为自燃物品标志（如白磷）；\n- **C 为腐蚀品标志（符合题意！）**：浓硫酸、浓盐酸、氢氧化钠等强酸强碱存放处均应张贴腐蚀品标志；\n- D 为有毒品标志（如氰化物、一氧化碳等）。\n参考答案：C。",

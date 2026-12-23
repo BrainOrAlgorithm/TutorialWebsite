@@ -108,10 +108,10 @@ window.JINAN_PAPERS.push({
           score: 2,
           stem: "提高安全意识，谨防意外发生。浓硫酸试剂瓶标签上的标识应该是",
           options: [
-            { key: "A", text: "爆炸性物质", visual: "chem9b_hy_ym1_26_q6_a" },
-            { key: "B", text: "易于自燃的物质", visual: "chem9b_hy_ym1_26_q6_b" },
-            { key: "C", text: "毒性物质", visual: "chem9b_hy_ym1_26_q6_c" },
-            { key: "D", text: "腐蚀性物质", visual: "chem9b_hy_ym1_26_q6_d" }
+            { key: "A", text: "标志 A", visual: "chem9b_hy_ym1_26_q6_a" },
+            { key: "B", text: "标志 B", visual: "chem9b_hy_ym1_26_q6_b" },
+            { key: "C", text: "标志 C", visual: "chem9b_hy_ym1_26_q6_c" },
+            { key: "D", text: "标志 D", visual: "chem9b_hy_ym1_26_q6_d" }
           ],
           answer: "D",
           analysis: "【解析】结合浓硫酸的特性与国家危险化学品分类标识判断：\n- 浓硫酸具有强烈的脱水性、氧化性和**强腐蚀性**，接触皮肤、衣物或金属会造成严重灼伤与腐蚀，因此试剂瓶标签上必须张贴第 8 类危险品标识——**D. 腐蚀性物质**（两支试管滴液腐蚀手掌与金属板图标）；\n- A 为第 1 类爆炸性物质标识，B 为第 4 类易于自燃的物质标识，C 为第 6 类毒性物质标识，均不符合浓硫酸的主要危险特征。\n参考答案：D。",
