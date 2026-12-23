@@ -8561,5 +8561,140 @@
                            "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历下区道法期末.pdf",
                            "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历下区道法期末解析.pdf"
                        ]
+    },
+    {
+        "index":  630,
+        "id":  "jn-9-math-a-lixia-fin-2024",
+        "title":  "2024年1月济南市历下区九年级上学期期末数学真题卷（2023-2024学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-math-a-lixia-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历下区数学期末.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历下区数学期末解析.pdf"
+                       ]
+    },
+    {
+        "index":  631,
+        "id":  "jn-9-phy-a-lixia-fin-2024",
+        "title":  "2024年1月济南市历下区九年级上学期期末物理真题卷（2023-2024学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-phy-a-lixia-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历下区物理期末.pdf"
+                       ]
+    },
+    {
+        "index":  632,
+        "id":  "jn-9-eng-a-lixia-fin-2024",
+        "title":  "2024年1月济南市历下区九年级上学期期末英语真题卷（2023-2024学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-eng-a-lixia-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历下区英语期末.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历下区英语期末解析.pdf"
+                       ]
+    },
+    {
+        "index":  633,
+        "id":  "jn-9-chem-a-licheng-fin-2024",
+        "title":  "2024年1月济南市历城区九年级上学期期末化学真题卷（2023-2024学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-chem-a-licheng-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历城区期末化学+解析.pdf"
+                       ]
+    },
+    {
+        "index":  634,
+        "id":  "jn-9-math-a-licheng-fin-2024",
+        "title":  "2024年1月济南市历城区九年级上学期期末数学真题卷（2023-2024学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-math-a-licheng-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历城区期末数学+解析.pdf"
+                       ]
+    },
+    {
+        "index":  635,
+        "id":  "jn-9-phy-a-licheng-fin-2024",
+        "title":  "2024年1月济南市历城区九年级上学期期末物理真题卷（2023-2024学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-phy-a-licheng-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历城区期末物理+解析.pdf"
+                       ]
+    },
+    {
+        "index":  636,
+        "id":  "jn-9-eng-a-licheng-fin-2024",
+        "title":  "2024年1月济南市历城区九年级上学期期末英语真题卷（2023-2024学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-eng-a-licheng-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历城区期末英语（暂无解析）.pdf"
+                       ]
+    },
+    {
+        "index":  637,
+        "id":  "jn-9-chem-a-tianqiao-fin-2024",
+        "title":  "2024年1月济南市天桥区九年级上学期期末化学真题卷（2023-2024学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-chem-a-tianqiao-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上天桥区期末化学.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上天桥区期末化学解析.pdf"
+                       ]
+    },
+    {
+        "index":  638,
+        "id":  "jn-9-math-a-tianqiao-fin-2024",
+        "title":  "2024年1月济南市天桥区九年级上学期期末数学真题卷（2023-2024学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-math-a-tianqiao-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上天桥区期末数学.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上天桥区期末数学解析.pdf"
+                       ]
+    },
+    {
+        "index":  639,
+        "id":  "jn-9-daofa-a-tianqiao-fin-2024",
+        "title":  "2024年1月济南市天桥区九年级上学期期末道德与法治真题卷（2023-2024学年）",
+        "subject":  "道法",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-daofa-a-tianqiao-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上天桥区期末道法.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上天桥区期末道法解析.pdf"
+                       ]
     }
 ]
