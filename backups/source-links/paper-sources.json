@@ -6083,5 +6083,166 @@
         "sourceUrls":  [
                            "https://v.douyin.com/9Z2lM435Yxs/"
                        ]
+    },
+    {
+        "index":  445,
+        "id":  "jn-9-chem-a-shizhong-fin-2026",
+        "title":  "2026年1月济南市市中区九年级上学期期末化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-chem-a-shizhong-fin-2026.js",
+        "sourceType":  "local_pdf",
+        "sourceUrls":  [
+
+                       ]
+    },
+    {
+        "index":  446,
+        "id":  "jn-9-chem-a-lixia-mid-2026",
+        "title":  "2026年11月济南市历下区九年级上学期期中化学真题卷（2026-2027学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-chem-a-lixia-mid-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6aebe393000000000e0340ec",
+                           "https://www.xiaohongshu.com/discovery/item/6aeb4d620000000003003def"
+                       ]
+    },
+    {
+        "index":  447,
+        "id":  "jn-9-chem-a-lixia-fin-2026",
+        "title":  "2026年1月济南市历下区九年级上学期期末化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-chem-a-lixia-fin-2026.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/wzv_fm8LE6o/",
+                           "https://v.douyin.com/l3Av_vMPGiY/",
+                           "https://v.douyin.com/H252jXH1e1U/"
+                       ]
+    },
+    {
+        "index":  448,
+        "id":  "jn-9-chem-a-huaiyin-fin-2026",
+        "title":  "2026年1月济南市槐荫区九年级上学期期末化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-chem-a-huaiyin-fin-2026.js",
+        "sourceType":  "dual",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/697ad0ba0000000028009338",
+                           "https://v.douyin.com/iBebHxAHuVU/"
+                       ]
+    },
+    {
+        "index":  449,
+        "id":  "jn-9-chem-a-tianqiao-fin-2026",
+        "title":  "2026年1月济南市天桥区九年级上学期期末化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-chem-a-tianqiao-fin-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/697ab334000000002801d303",
+                           "https://www.xiaohongshu.com/discovery/item/6980b7a7000000002202e79b"
+                       ]
+    },
+    {
+        "index":  450,
+        "id":  "jn-9-chem-a-licheng-fin-2026",
+        "title":  "2026年1月济南市历城区九年级上学期期末化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-chem-a-licheng-fin-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/697b7b6800000000220307e1"
+                       ]
+    },
+    {
+        "index":  451,
+        "id":  "jn-9-chem-a-jinan-fin-2025",
+        "title":  "2025年1月济南市九年级上学期期末统考化学真题卷（2024-2025学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "济南市统考",
+        "file":  "papers/jn-9-chem-a-jinan-fin-2025.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6961ae8d000000001a02e1ba"
+                       ]
+    },
+    {
+        "index":  452,
+        "id":  "jn-9-chem-a-shizhong-mid-2026",
+        "title":  "2026年11月济南市市中区九年级上学期期中化学真题卷（2026-2027学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-chem-a-shizhong-mid-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6aeaf2ce0000000007001f33"
+                       ]
+    },
+    {
+        "index":  453,
+        "id":  "jn-9-chem-a-gaoxin-fin-2026",
+        "title":  "2026年1月济南市高新区九年级上学期期末化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-chem-a-gaoxin-fin-2026.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/qlN0scK3j84/"
+                       ]
+    },
+    {
+        "index":  454,
+        "id":  "jn-9-chem-a-changqing-fin-2025",
+        "title":  "2025年1月济南市长清区九年级上学期期末化学真题卷（2024-2025学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-chem-a-changqing-fin-2025.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/MxfIjgy3KFc/"
+                       ]
+    },
+    {
+        "index":  455,
+        "id":  "jn-9-chem-a-tianqiao-mid-2025",
+        "title":  "2025年11月济南市天桥区九年级上学期期中化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-chem-a-tianqiao-mid-2025.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/JVvm1jc80UU/"
+                       ]
+    },
+    {
+        "index":  456,
+        "id":  "jn-9-phy-a-changqing-fin-2024",
+        "title":  "2024年1月济南市长清区九年级上学期期末物理真题卷（2023-2024学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-phy-a-changqing-fin-2024.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6966772d000000000b009cf5"
+                       ]
     }
 ]
