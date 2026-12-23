@@ -1,0 +1,1 @@
+QCData.vis({"cn9a_sdfz_sep_26_m2_figs":"\u003cimg src=\"assets/papers/jn-9-cn-a-shandafuzhong-sep-2026/m2_figs.png?v=uhd6\" width=\"1620\" height=\"554\" alt=\"四（一）材料二原卷配图：图1学习进展曲线坐标图（上升期与平台期交替）与图2学习能力圈模型（舒适区、拉伸区、困难区）\" loading=\"lazy\" decoding=\"async\"\u003e"},{});

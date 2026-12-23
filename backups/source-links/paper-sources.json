@@ -6763,5 +6763,136 @@
         "sourceUrls":  [
                            "zip3/6、2026秋济南九上期中/9、2026.11济南【历下区】九上数学期中模拟考（外国语）.pdf"
                        ]
+    },
+    {
+        "index":  496,
+        "id":  "jn-9-cn-a-shandafuzhong-sep-2026",
+        "title":  "2026年9月山东大学附属中学九年级上学期月考语文真题卷（2026-2027学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-cn-a-shandafuzhong-sep-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、2026年山东大学附属中学九年级上学期9月月考语文试题-试卷.pdf"
+                       ]
+    },
+    {
+        "index":  497,
+        "id":  "jn-9-chem-a-haichuan-oct-2026",
+        "title":  "2026年10月济南高新区海川中学九年级上学期月考化学真题卷（2026-2027学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-chem-a-haichuan-oct-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、26.10海川中学初三化学试卷.pdf",
+                           "zip3/5、2026秋济南九上月考/9、26.10海川中学初三化学答案.pdf"
+                       ]
+    },
+    {
+        "index":  498,
+        "id":  "jn-9-chem-a-gaoxinyishiyan-oct-2026",
+        "title":  "2026年10月济南高新区第一实验学校九年级上学期月考化学真题卷（2026-2027学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-chem-a-gaoxinyishiyan-oct-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、26.10高新一实验初三化学试卷.pdf"
+                       ]
+    },
+    {
+        "index":  499,
+        "id":  "jn-9-chem-a-gaoxinhanyang-oct-2026",
+        "title":  "2026年10月济南高新区瀚阳学校九年级上学期月考化学真题卷（2026-2027学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-chem-a-gaoxinhanyang-oct-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、26.10高新瀚阳初三化学试卷.pdf"
+                       ]
+    },
+    {
+        "index":  500,
+        "id":  "jn-9-phy-a-shierzhong-oct-2026",
+        "title":  "2026年10月济南第十二中学九年级上学期月考物理真题卷（2026-2027学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-phy-a-shierzhong-oct-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、26.10济南十二中初三物理试卷.pdf"
+                       ]
+    },
+    {
+        "index":  501,
+        "id":  "jn-9-math-a-shiyan-oct-2026",
+        "title":  "2026年10月济南实验初级中学九年级上学期月考数学真题卷（2026-2027学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-math-a-shiyan-oct-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、26.10济南实验初级中学初三数学试卷-解密.pdf"
+                       ]
+    },
+    {
+        "index":  502,
+        "id":  "jn-9-math-a-quanjing-oct-2026",
+        "title":  "2026年10月济南泉景中学九年级上学期月考数学真题卷（2026-2027学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-math-a-quanjing-oct-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、26.10济南泉景中学初三数学试卷.pdf"
+                       ]
+    },
+    {
+        "index":  503,
+        "id":  "jn-9-math-a-quanhai-oct-2026",
+        "title":  "2026年10月济南泉海学校九年级上学期月考数学真题卷（2026-2027学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-math-a-quanhai-oct-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、26.10济南泉海中学初三数学试卷.pdf"
+                       ]
+    },
+    {
+        "index":  504,
+        "id":  "jn-9-math-a-yuxiu-oct-2026",
+        "title":  "2026年10月济南育秀中学九年级上学期月考数学真题卷（2026-2027学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-math-a-yuxiu-oct-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、26.10济南育秀中学初三数学试卷.pdf"
+                       ]
+    },
+    {
+        "index":  505,
+        "id":  "jn-9-math-a-shunhua-oct-2026",
+        "title":  "2026年10月济南高新区舜华中学九年级上学期月考数学真题卷（2026-2027学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-math-a-shunhua-oct-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、26.10济南舜华中学初三数学试卷.pdf"
+                       ]
     }
 ]
