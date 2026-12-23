@@ -8696,5 +8696,142 @@
                            "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上天桥区期末道法.pdf",
                            "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上天桥区期末道法解析.pdf"
                        ]
+    },
+    {
+        "index":  640,
+        "id":  "jn-9-phy-a-tianqiao-fin-2024",
+        "title":  "2024年1月济南市天桥区九年级上学期期末物理真题卷（2023-2024学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-phy-a-tianqiao-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上天桥区期末物理.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上天桥区期末物理解析.pdf"
+                       ]
+    },
+    {
+        "index":  641,
+        "id":  "jn-9-eng-a-tianqiao-fin-2024",
+        "title":  "2024年1月济南市天桥区九年级上学期期末英语真题卷（2023-2024学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-eng-a-tianqiao-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上天桥区期末英语+解析.pdf"
+                       ]
+    },
+    {
+        "index":  642,
+        "id":  "jn-9-chem-a-shizhong-fin-2024",
+        "title":  "2024年1月济南市市中区九年级上学期期末化学真题卷（2023-2024学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-chem-a-shizhong-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上市中区化学期末真题.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上市中区化学期末真题解析.pdf"
+                       ]
+    },
+    {
+        "index":  643,
+        "id":  "jn-9-math-a-shizhong-fin-2024",
+        "title":  "2024年1月济南市市中区九年级上学期期末数学真题卷（2023-2024学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-math-a-shizhong-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上市中区数学期末真题.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上市中区数学期末真题解析.pdf"
+                       ]
+    },
+    {
+        "index":  644,
+        "id":  "jn-9-phy-a-shizhong-fin-2024",
+        "title":  "2024年1月济南市市中区九年级上学期期末物理真题卷（2023-2024学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-phy-a-shizhong-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上市中区物理期末真题.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上市中区物理期末真题解析.pdf"
+                       ]
+    },
+    {
+        "index":  645,
+        "id":  "jn-9-eng-a-shizhong-fin-2024",
+        "title":  "2024年1月济南市市中区九年级上学期期末英语真题卷（2023-2024学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-eng-a-shizhong-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上市中区英语期末真题+解析.pdf"
+                       ]
+    },
+    {
+        "index":  646,
+        "id":  "jn-9-chem-a-huaiyin-fin-2024",
+        "title":  "2024年1月济南市槐荫区九年级上学期期末化学真题卷（2023-2024学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-chem-a-huaiyin-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上槐荫区期末化学.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上槐荫区期末化学解析.pdf"
+                       ]
+    },
+    {
+        "index":  647,
+        "id":  "jn-9-math-a-huaiyin-fin-2024",
+        "title":  "2024年1月济南市槐荫区九年级上学期期末数学真题卷（2023-2024学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-math-a-huaiyin-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上槐荫区期末数学.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上槐荫区期末数学解析.pdf"
+                       ]
+    },
+    {
+        "index":  648,
+        "id":  "jn-9-eng-a-huaiyin-fin-2024",
+        "title":  "2024年1月济南市槐荫区九年级上学期期末英语真题卷（2023-2024学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-eng-a-huaiyin-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上槐荫区期末英语+解析.pdf"
+                       ]
+    },
+    {
+        "index":  649,
+        "id":  "jn-9-cn-a-huaiyin-fin-2024",
+        "title":  "2024年1月济南市槐荫区九年级上学期期末语文真题卷（2023-2024学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-cn-a-huaiyin-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上槐荫区期末语文.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上槐荫区期末语文解析.pdf"
+                       ]
     }
 ]
