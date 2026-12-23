@@ -7492,5 +7492,140 @@
                            "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历城区】九上（数学）月考试题（原卷版）（济南外国语）.pdf",
                            "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历城区】九上（数学）月考试题（解析版）（济南外国语）.pdf"
                        ]
+    },
+    {
+        "index":  550,
+        "id":  "jn-9-math-a-jiaxuan-sep-2025",
+        "title":  "2025年9月济南稼轩学校九年级上学期月考数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-math-a-jiaxuan-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历城区】九上（数学）月考试题（稼轩学校）.pdf"
+                       ]
+    },
+    {
+        "index":  551,
+        "id":  "jn-9-phy-a-tangye-sep-2025",
+        "title":  "2025年9月济南市历城区唐冶中学九年级上学期月考物理真题卷（2025-2026学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-phy-a-tangye-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历城区】九上（物理）月考试题（唐冶中学）.pdf"
+                       ]
+    },
+    {
+        "index":  552,
+        "id":  "jn-9-cn-a-huashan2-sep-2025",
+        "title":  "2025年9月济南市历城区华山第二中学九年级上学期月考语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-cn-a-huashan2-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历城区】九上（语文）月考试题（华山第二中学）.pdf"
+                       ]
+    },
+    {
+        "index":  553,
+        "id":  "jn-9-cn-a-tangye-sep-2025",
+        "title":  "2025年9月济南市历城区唐冶中学九年级上学期月考语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-cn-a-tangye-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历城区】九上（语文）月考试题（唐冶中学）.pdf"
+                       ]
+    },
+    {
+        "index":  554,
+        "id":  "jn-9-chem-a-luokou-sep-2025",
+        "title":  "2025年9月济南市天桥区泺口实验学校九年级上学期月考化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-chem-a-luokou-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【天桥区】九上（化学）月考试题（原卷版）（泺口实验）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【天桥区】九上（化学）月考试题（解析版）（泺口实验）.pdf"
+                       ]
+    },
+    {
+        "index":  555,
+        "id":  "jn-9-math-a-luokou-sep-2025",
+        "title":  "2025年9月济南市天桥区泺口实验学校九年级上学期月考数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-math-a-luokou-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【天桥区】九上（数学）月考试题（原卷版）（泺口实验）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【天桥区】九上（数学）月考试题（解析版）（泺口实验）.pdf"
+                       ]
+    },
+    {
+        "index":  556,
+        "id":  "jn-9-phy-a-luokou-sep-2025",
+        "title":  "2025年9月济南市天桥区泺口实验学校九年级上学期月考物理真题卷（2025-2026学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-phy-a-luokou-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【天桥区】九上（物理）月考试题（原卷版）（泺口实验）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【天桥区】九上（物理）月考试题（解析版）（泺口实验）.pdf"
+                       ]
+    },
+    {
+        "index":  557,
+        "id":  "jn-9-eng-a-luokou-sep-2025",
+        "title":  "2025年9月济南市天桥区泺口实验学校九年级上学期月考英语真题卷（2025-2026学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-eng-a-luokou-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【天桥区】九上（英语）月考试题（原卷版）（泺口实验）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【天桥区】九上（英语）月考试题（解析版）（泺口实验）.pdf"
+                       ]
+    },
+    {
+        "index":  558,
+        "id":  "jn-9-cn-a-luokou-sep-2025",
+        "title":  "2025年9月济南市天桥区泺口实验学校九年级上学期月考语文试题",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-cn-a-luokou-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【天桥区】九上（语文）月考试题，有答案（泺口实验）.pdf"
+                       ]
+    },
+    {
+        "index":  559,
+        "id":  "jn-9-math-a-yuying-sep-2025",
+        "title":  "2025年9月济南市市中区育英教育集团九年级上学期开学测试数学试题",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-math-a-yuying-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【市中区】九上（数学）月考试题（原卷版）（育英中学）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【市中区】九上（数学）月考试题（解析版）（育英中学）.pdf"
+                       ]
     }
 ]

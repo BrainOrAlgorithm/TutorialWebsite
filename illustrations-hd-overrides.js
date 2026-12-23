@@ -10127,4 +10127,171 @@
   setImg('math9a_jw_sep_25_q23',     'assets/papers/jn-9-math-a-jiwai-sep-2025/q23.png',     '第23题图：等边△ABC内含DE⊥EF及∠DFE=60°示意图', 220);
   setImg('math9a_jw_sep_25_q24',     'assets/papers/jn-9-math-a-jiwai-sep-2025/q24.png',     '第24题图：Rt△ABC中BD⊥AC、E为BD中点及FH⊥AC示意图', 260);
   setImg('math9a_jw_sep_25_q25',     'assets/papers/jn-9-math-a-jiwai-sep-2025/q25.png',     '第25题图1、图2、图3：手拉手等边、等腰直角及一般直角三角形综合示意图', 600);
+
+  // #555 jn-9-math-a-jiaxuan-sep-2025 (26 PNGs)
+  setImg('math9a_jx_sep_25_q1_stem', 'assets/papers/jn-9-math-a-jiaxuan-sep-2025/q1_stem.png', '第1题图：“月壤砖”立体示意图及正面方向箭头', 175);
+  setImg('math9a_jx_sep_25_q1_a',    'assets/papers/jn-9-math-a-jiaxuan-sep-2025/q1_a.png',    '第1题选项A：主视图轮廓示意', 130);
+  setImg('math9a_jx_sep_25_q1_b',    'assets/papers/jn-9-math-a-jiaxuan-sep-2025/q1_b.png',    '第1题选项B：左视图矩形与中间水平虚线示意', 80);
+  setImg('math9a_jx_sep_25_q1_c',    'assets/papers/jn-9-math-a-jiaxuan-sep-2025/q1_c.png',    '第1题选项C：矩形内含四条竖直实线示意', 155);
+  setImg('math9a_jx_sep_25_q1_d',    'assets/papers/jn-9-math-a-jiaxuan-sep-2025/q1_d.png',    '第1题选项D：矩形内含外实内虚四条竖线俯视图示意', 155);
+  setImg('math9a_jx_sep_25_q3',      'assets/papers/jn-9-math-a-jiaxuan-sep-2025/q3.png',      '第3题图：平行线 l1∥l2∥l3 被直线 a、b 所截示意图', 220);
+  setImg('math9a_jx_sep_25_q4',      'assets/papers/jn-9-math-a-jiaxuan-sep-2025/q4.png',      '第4题图：白球频率随摸球次数变化趋势统计图', 340);
+  setImg('math9a_jx_sep_25_q5',      'assets/papers/jn-9-math-a-jiaxuan-sep-2025/q5.png',      '第5题图：平行四边形 ABCD 边 AD 上点 E 与 BA 延长线交点 F 示意图', 270);
+  setImg('math9a_jx_sep_25_q7_a',    'assets/papers/jn-9-math-a-jiaxuan-sep-2025/q7_a.png',    '第7题选项A：双曲线在一、三象限且直线过一、二、四象限', 145);
+  setImg('math9a_jx_sep_25_q7_b',    'assets/papers/jn-9-math-a-jiaxuan-sep-2025/q7_b.png',    '第7题选项B：双曲线在二、四象限且直线过一、二、三象限', 145);
+  setImg('math9a_jx_sep_25_q7_c',    'assets/papers/jn-9-math-a-jiaxuan-sep-2025/q7_c.png',    '第7题选项C：双曲线在一、三象限且直线过一、三、四象限', 145);
+  setImg('math9a_jx_sep_25_q7_d',    'assets/papers/jn-9-math-a-jiaxuan-sep-2025/q7_d.png',    '第7题选项D：双曲线在二、四象限且直线过二、三、四象限', 145);
+  setImg('math9a_jx_sep_25_q8',      'assets/papers/jn-9-math-a-jiaxuan-sep-2025/q8.png',      '第8题图：利用竖直铅笔 MN 测量操场旗杆 AB 高度相似示意图', 290);
+  setImg('math9a_jx_sep_25_q9',      'assets/papers/jn-9-math-a-jiaxuan-sep-2025/q9.png',      '第9题图：△ABC 边 AC 中点 P 处尺规作等角示意图', 270);
+  setImg('math9a_jx_sep_25_q10',     'assets/papers/jn-9-math-a-jiaxuan-sep-2025/q10.png',     '第10题图：含 ∠ACB=45°、高 CD/AE 及垂线 EH 的 △ABC 几何综合图', 270);
+  setImg('math9a_jx_sep_25_q13',     'assets/papers/jn-9-math-a-jiaxuan-sep-2025/q13.png',     '第13题图：Rt△ABC 斜边 AB 上的高 CD 示意图', 230);
+  setImg('math9a_jx_sep_25_q14',     'assets/papers/jn-9-math-a-jiaxuan-sep-2025/q14.png',     '第14题图：边长为2的正方形四块剪拼图1与图2示意图', 360);
+  setImg('math9a_jx_sep_25_q15',     'assets/papers/jn-9-math-a-jiaxuan-sep-2025/q15.png',     '第15题图：平面直角坐标系中矩形 ABCD 与第一象限反比例函数图象', 270);
+  setImg('math9a_jx_sep_25_q17',     'assets/papers/jn-9-math-a-jiaxuan-sep-2025/q17.png',     '第17题图：△ABC 角平分线 BO 延长至 D 构成 △AOB 与 △COD 示意图', 270);
+  setImg('math9a_jx_sep_25_q18',     'assets/papers/jn-9-math-a-jiaxuan-sep-2025/q18.png',     '第18题图：平面直角坐标系正方形网格中的格点三角形 △ABC', 390);
+  setImg('math9a_jx_sep_25_q19',     'assets/papers/jn-9-math-a-jiaxuan-sep-2025/q19.png',     '第19题图：学生暑期健身活动总时长调查结果条形统计图与扇形统计图', 580);
+  setImg('math9a_jx_sep_25_q20',     'assets/papers/jn-9-math-a-jiaxuan-sep-2025/q20.png',     '第20题图：利用标杆 AB 与电线杆 MF 倒影 N 测量河宽 EP 示意图', 420);
+  setImg('math9a_jx_sep_25_q21',     'assets/papers/jn-9-math-a-jiaxuan-sep-2025/q21.png',     '第21题图：一次函数 y=-2x+8 与反比例函数 y=k/x(x>0) 交于 A、B 示意图', 280);
+  setImg('math9a_jx_sep_25_q22',     'assets/papers/jn-9-math-a-jiaxuan-sep-2025/q22.png',     '第22题图：等腰 △ABC 中高 AD 与动点 E、F 示意图', 380);
+  setImg('math9a_jx_sep_25_q23',     'assets/papers/jn-9-math-a-jiaxuan-sep-2025/q23.png',     '第23题图：一次函数 y=2x+4 与反比例函数 y=k/x 相交于 A、B 示意图', 280);
+  setImg('math9a_jx_sep_25_q24',     'assets/papers/jn-9-math-a-jiaxuan-sep-2025/q24.png',     '第24题图：Rt△ABC 与 Rt△CDE 旋转相似探究图1、图2与图3', 640);
+
+  // #556 jn-9-phy-a-tangye-sep-2025 (41 PNGs)
+  setImg('phy9a_ty_sep_25_q1_a',     'assets/papers/jn-9-phy-a-tangye-sep-2025/q1_a.png',     '第1题选项A：初春湖面上冰化成水', 180);
+  setImg('phy9a_ty_sep_25_q1_b',     'assets/papers/jn-9-phy-a-tangye-sep-2025/q1_b.png',     '第1题选项B：盛夏草叶上形成露珠', 180);
+  setImg('phy9a_ty_sep_25_q1_c',     'assets/papers/jn-9-phy-a-tangye-sep-2025/q1_c.png',     '第1题选项C：深秋枫叶上形成霜', 180);
+  setImg('phy9a_ty_sep_25_q1_d',     'assets/papers/jn-9-phy-a-tangye-sep-2025/q1_d.png',     '第1题选项D：严冬树枝上形成雾凇', 180);
+  setImg('phy9a_ty_sep_25_q2_stem',  'assets/papers/jn-9-phy-a-tangye-sep-2025/q2_stem.png',  '第2题题干：二氧化碳爆破管结构示意图', 240);
+  setImg('phy9a_ty_sep_25_q2_a',     'assets/papers/jn-9-phy-a-tangye-sep-2025/q2_a.png',     '第2题选项A：汽油机吸气冲程示意图', 150);
+  setImg('phy9a_ty_sep_25_q2_b',     'assets/papers/jn-9-phy-a-tangye-sep-2025/q2_b.png',     '第2题选项B：汽油机压缩冲程示意图', 150);
+  setImg('phy9a_ty_sep_25_q2_c',     'assets/papers/jn-9-phy-a-tangye-sep-2025/q2_c.png',     '第2题选项C：汽油机做功冲程示意图', 150);
+  setImg('phy9a_ty_sep_25_q2_d',     'assets/papers/jn-9-phy-a-tangye-sep-2025/q2_d.png',     '第2题选项D：汽油机排气冲程示意图', 150);
+  setImg('phy9a_ty_sep_25_q3',       'assets/papers/jn-9-phy-a-tangye-sep-2025/q3.png',       '第3题：宾馆房卡插入取电开关槽示意图', 220);
+  setImg('phy9a_ty_sep_25_q4_a',     'assets/papers/jn-9-phy-a-tangye-sep-2025/q4_a.png',     '第4题选项A：静电除尘', 180);
+  setImg('phy9a_ty_sep_25_q4_b',     'assets/papers/jn-9-phy-a-tangye-sep-2025/q4_b.png',     '第4题选项B：静电复印', 180);
+  setImg('phy9a_ty_sep_25_q4_c',     'assets/papers/jn-9-phy-a-tangye-sep-2025/q4_c.png',     '第4题选项C：静电带放电', 180);
+  setImg('phy9a_ty_sep_25_q4_d',     'assets/papers/jn-9-phy-a-tangye-sep-2025/q4_d.png',     '第4题选项D：静电喷漆', 180);
+  setImg('phy9a_ty_sep_25_q5',       'assets/papers/jn-9-phy-a-tangye-sep-2025/q5.png',       '第5题：金属棒连接验电器A与B的甲乙示意图', 420);
+  setImg('phy9a_ty_sep_25_q6_a',     'assets/papers/jn-9-phy-a-tangye-sep-2025/q6_a.png',     '第6题选项A：三开关串联电路图', 200);
+  setImg('phy9a_ty_sep_25_q6_b',     'assets/papers/jn-9-phy-a-tangye-sep-2025/q6_b.png',     '第6题选项B：S₂与S₃串联后跨接电源电路图', 200);
+  setImg('phy9a_ty_sep_25_q6_c',     'assets/papers/jn-9-phy-a-tangye-sep-2025/q6_c.png',     '第6题选项C：三开关并联再与灯泡串联电路图', 200);
+  setImg('phy9a_ty_sep_25_q6_d',     'assets/papers/jn-9-phy-a-tangye-sep-2025/q6_d.png',     '第6题选项D：S₁在干路且S₂与S₃并联电路图', 200);
+  setImg('phy9a_ty_sep_25_q7',       'assets/papers/jn-9-phy-a-tangye-sep-2025/q7.png',       '第7题：含开关S、S₁与灯泡L₁、L₂的电路图', 260);
+  setImg('phy9a_ty_sep_25_q8',       'assets/papers/jn-9-phy-a-tangye-sep-2025/q8.png',       '第8题：含开关S₁、S₂与灯泡L₁、L₂的实物电路图', 300);
+  setImg('phy9a_ty_sep_25_q9',       'assets/papers/jn-9-phy-a-tangye-sep-2025/q9.png',       '第9题：冰熔化至水沸腾的温度随时间变化图像', 320);
+  setImg('phy9a_ty_sep_25_q10_stem', 'assets/papers/jn-9-phy-a-tangye-sep-2025/q10_stem.png', '第10题题干：电流表测L₁支路电流的实物电路图', 280);
+  setImg('phy9a_ty_sep_25_q10_a',    'assets/papers/jn-9-phy-a-tangye-sep-2025/q10_a.png',    '第10题选项A：电流表与L₁串联在支路的并联电路图', 190);
+  setImg('phy9a_ty_sep_25_q10_b',    'assets/papers/jn-9-phy-a-tangye-sep-2025/q10_b.png',    '第10题选项B：电流表接在干路的并联电路图', 190);
+  setImg('phy9a_ty_sep_25_q10_c',    'assets/papers/jn-9-phy-a-tangye-sep-2025/q10_c.png',    '第10题选项C：电流表与L₂串联在支路的并联电路图', 190);
+  setImg('phy9a_ty_sep_25_q10_d',    'assets/papers/jn-9-phy-a-tangye-sep-2025/q10_d.png',    '第10题选项D：开关在L₂支路的并联电路图', 190);
+  setImg('phy9a_ty_sep_25_q14',      'assets/papers/jn-9-phy-a-tangye-sep-2025/q14.png',      '第14题：温度计、晾晒衣物、隔水加热冰及橡胶棒接触验电器四图', 520);
+  setImg('phy9a_ty_sep_25_q15',      'assets/papers/jn-9-phy-a-tangye-sep-2025/q15.png',      '第15题：碘升华凝华、拉绳生热、水与煤油吸热对比、玻璃棒排斥四图', 620);
+  setImg('phy9a_ty_sep_25_q17',      'assets/papers/jn-9-phy-a-tangye-sep-2025/q17.png',      '第17题：牛角套筒压缩取火（甲）与中医艾灸（乙）模型图', 420);
+  setImg('phy9a_ty_sep_25_q18',      'assets/papers/jn-9-phy-a-tangye-sep-2025/q18.png',      '第18题：窗口悬挂插座“飞线”给电瓶车充电实景图', 260);
+  setImg('phy9a_ty_sep_25_q19',      'assets/papers/jn-9-phy-a-tangye-sep-2025/q19.png',      '第19题：汽车仪表盘未系安全带报警指示灯示意图', 280);
+  setImg('phy9a_ty_sep_25_q20',      'assets/papers/jn-9-phy-a-tangye-sep-2025/q20.png',      '第20题：两灯两开关各自独立控制的并联实物图', 240);
+  setImg('phy9a_ty_sep_25_q20_ans',  'assets/papers/jn-9-phy-a-tangye-sep-2025/q20_ans.png',  '第20题参考答案：L₁与S₁串联支路和L₂与S₂串联支路并联电路图', 260);
+  setImg('phy9a_ty_sep_25_q21',      'assets/papers/jn-9-phy-a-tangye-sep-2025/q21.png',      '第21题：干路开关控制并联两灯电路图（甲）与待连接实物图（乙）', 460);
+  setImg('phy9a_ty_sep_25_q21_ans',  'assets/papers/jn-9-phy-a-tangye-sep-2025/q21_ans.png',  '第21题参考答案：图乙干路开关S控制L₁、L₂并联实物连接图', 280);
+  setImg('phy9a_ty_sep_25_q23',      'assets/papers/jn-9-phy-a-tangye-sep-2025/q23.png',      '第23题：氢能源燃料客车图标配图', 240);
+  setImg('phy9a_ty_sep_25_q24',      'assets/papers/jn-9-phy-a-tangye-sep-2025/q24.png',      '第24题：探究冰熔化特点水浴装置（甲）、温度计（乙）与温度-时间图像（丙）', 620);
+  setImg('phy9a_ty_sep_25_q25',      'assets/papers/jn-9-phy-a-tangye-sep-2025/q25.png',      '第25题：探究水沸腾装置（甲）、温度计示数（乙）与作图方格纸（丙）', 600);
+  setImg('phy9a_ty_sep_25_q25_ans',  'assets/papers/jn-9-phy-a-tangye-sep-2025/q25_ans.png',  '第25题（4）参考答案：水沸腾前后温度随时间变化图像（沸点98℃）', 320);
+  setImg('phy9a_ty_sep_25_q26',      'assets/papers/jn-9-phy-a-tangye-sep-2025/q26.png',      '第26题：探究不同物质吸热情况的相同规格电加热器实验装置（甲、乙）', 360);
+
+  // #560 jn-9-chem-a-luokou-sep-2025 (8 PNGs)
+  setImg('v-lk9acsep25-q1-a', 'assets/papers/jn-9-chem-a-luokou-sep-2025/q1_a.png', '第1题选项A：光合作用实景图', 190);
+  setImg('v-lk9acsep25-q1-b', 'assets/papers/jn-9-chem-a-luokou-sep-2025/q1_b.png', '第1题选项B：火箭发射实景图', 175);
+  setImg('v-lk9acsep25-q1-c', 'assets/papers/jn-9-chem-a-luokou-sep-2025/q1_c.png', '第1题选项C：钢铁冶炼实景图', 185);
+  setImg('v-lk9acsep25-q1-d', 'assets/papers/jn-9-chem-a-luokou-sep-2025/q1_d.png', '第1题选项D：冰块融化实景图', 195);
+  setImg('v-lk9acsep25-q7',   'assets/papers/jn-9-chem-a-luokou-sep-2025/q7.png',   '第7题图：钴元素周期表信息格（27 Co 钴 58.93）与钴原子结构示意图（+27 2 8 15 2）', 360);
+  setImg('v-lk9acsep25-q11',  'assets/papers/jn-9-chem-a-luokou-sep-2025/q11.png',  '第11题图：水分解化学反应微观模拟示意图（甲、乙、丙及氢原子、氧原子图例）', 520);
+  setImg('v-lk9acsep25-q15',  'assets/papers/jn-9-chem-a-luokou-sep-2025/q15.png',  '第15题图：“绿电-绿氢-绿氨”绿氢合成及供能流程图（步骤①电解、步骤②制氨、步骤③燃烧）', 580);
+  setImg('v-lk9acsep25-q19',  'assets/papers/jn-9-chem-a-luokou-sep-2025/q19.png',  '第19题图：左侧为（2）过滤装置图（缺玻璃棒、漏斗下端未靠烧杯内壁），右侧为（4）电解水实验装置图（管a、管b与电源）', 520);
+
+  // #561 jn-9-math-a-luokou-sep-2025 (21 PNGs)
+  setImg('math9a_lk_sep_25_q4',      'assets/papers/jn-9-math-a-luokou-sep-2025/q4.png',      '第4题图：三条平行线l₁、l₂、l₃被直线AC、DF所截示意图', 220);
+  setImg('math9a_lk_sep_25_q5_a',    'assets/papers/jn-9-math-a-luokou-sep-2025/q5_a.png',    '第5题选项A：位于第二、四象限的双曲线示意图', 140);
+  setImg('math9a_lk_sep_25_q5_b',    'assets/papers/jn-9-math-a-luokou-sep-2025/q5_b.png',    '第5题选项B：位于第一、三象限的双曲线示意图', 140);
+  setImg('math9a_lk_sep_25_q5_c',    'assets/papers/jn-9-math-a-luokou-sep-2025/q5_c.png',    '第5题选项C：过原点且经过第二、四象限的直线示意图', 140);
+  setImg('math9a_lk_sep_25_q5_d',    'assets/papers/jn-9-math-a-luokou-sep-2025/q5_d.png',    '第5题选项D：顶点在原点、开口向下的抛物线示意图', 140);
+  setImg('math9a_lk_sep_25_q6',      'assets/papers/jn-9-math-a-luokou-sep-2025/q6.png',      '第6题图：网格中阴影部分图形甲、乙、丙、丁示意图', 580);
+  setImg('math9a_lk_sep_25_q8',      'assets/papers/jn-9-math-a-luokou-sep-2025/q8.png',      '第8题图：图1小孔成像实验图与图2数学模型示意图', 520);
+  setImg('math9a_lk_sep_25_q9',      'assets/papers/jn-9-math-a-luokou-sep-2025/q9.png',      '第9题图：反比例函数y=8/x图象与矩形OCPD及阴影四边形BOAP示意图', 210);
+  setImg('math9a_lk_sep_25_q10',     'assets/papers/jn-9-math-a-luokou-sep-2025/q10.png',     '第10题图：平面直角坐标系中的△EFO位似变换示意图', 200);
+  setImg('math9a_lk_sep_25_q11',     'assets/papers/jn-9-math-a-luokou-sep-2025/q11.png',     '第11题图：钝角△ABC中动点D、E运动示意图', 250);
+  setImg('math9a_lk_sep_25_q12',     'assets/papers/jn-9-math-a-luokou-sep-2025/q12.png',     '第12题图：直线y=-3x+3与第一象限正方形ABCD及双曲线y=k/x示意图', 230);
+  setImg('math9a_lk_sep_25_q15',     'assets/papers/jn-9-math-a-luokou-sep-2025/q15.png',     '第15题图：利用3.2m竹竿与影长测量学校旗杆高度示意图', 240);
+  setImg('math9a_lk_sep_25_q16',     'assets/papers/jn-9-math-a-luokou-sep-2025/q16.png',     '第16题图：近视眼镜度数y（度）与镜片焦距x（米）的反比例函数图象', 240);
+  setImg('math9a_lk_sep_25_q17',     'assets/papers/jn-9-math-a-luokou-sep-2025/q17.png',     '第17题图：△ABC中DE∥AB示意图', 200);
+  setImg('math9a_lk_sep_25_q18',     'assets/papers/jn-9-math-a-luokou-sep-2025/q18.png',     '第18题图：双曲线y=k/x(x>0)经过点A、B及等腰直角△OAB示意图', 230);
+  setImg('math9a_lk_sep_25_q20',     'assets/papers/jn-9-math-a-luokou-sep-2025/q20.png',     '第20题图：含∠B=∠D与∠1=∠2的△ABC与△ADE示意图', 230);
+  setImg('math9a_lk_sep_25_q21',     'assets/papers/jn-9-math-a-luokou-sep-2025/q21.png',     '第21题图：平面直角坐标系网格中的△ABC', 280);
+  setImg('math9a_lk_sep_25_q21_ans', 'assets/papers/jn-9-math-a-luokou-sep-2025/q21_ans.png', '第21题官方参考作图：第一象限内以原点O为位似中心缩小后的△DEF', 280);
+  setImg('math9a_lk_sep_25_q22',     'assets/papers/jn-9-math-a-luokou-sep-2025/q22.png',     '第22题图：一次函数y₁=kx+b与反比例函数y₂=m/x交于A、B两点示意图', 230);
+  setImg('math9a_lk_sep_25_q23',     'assets/papers/jn-9-math-a-luokou-sep-2025/q23.png',     '第23题图1至图4：正方形ABCD中△EBF绕点B顺时针旋转综合示意图', 580);
+  setImg('math9a_lk_sep_25_q24',     'assets/papers/jn-9-math-a-luokou-sep-2025/q24.png',     '第24题图与备用图：反比例函数y=k/x(x>0)与平行四边形OABC综合示意图', 540);
+
+  // #562 jn-9-phy-a-luokou-sep-2025 (22 PNGs)
+  setImg('phy9a_lk_sep_25_q4',      'assets/papers/jn-9-phy-a-luokou-sep-2025/q4.png',      '第4题图：具有喷雾功能的玩具消防车实物图', 240);
+  setImg('phy9a_lk_sep_25_q8_a',    'assets/papers/jn-9-phy-a-luokou-sep-2025/q8_a.png',    '第8题选项A：非晶体凝固温度-时间图像', 165);
+  setImg('phy9a_lk_sep_25_q8_b',    'assets/papers/jn-9-phy-a-luokou-sep-2025/q8_b.png',    '第8题选项B：晶体凝固温度-时间图像', 165);
+  setImg('phy9a_lk_sep_25_q8_c',    'assets/papers/jn-9-phy-a-luokou-sep-2025/q8_c.png',    '第8题选项C：晶体熔化温度-时间图像', 165);
+  setImg('phy9a_lk_sep_25_q8_d',    'assets/papers/jn-9-phy-a-luokou-sep-2025/q8_d.png',    '第8题选项D：非晶体熔化温度-时间图像', 165);
+  setImg('phy9a_lk_sep_25_q9',      'assets/papers/jn-9-phy-a-luokou-sep-2025/q9.png',      '第9题图：投入使用的中通氢能公交车实物图', 240);
+  setImg('phy9a_lk_sep_25_q10',     'assets/papers/jn-9-phy-a-luokou-sep-2025/q10.png',     '第10题图：四冲程汽油机做功冲程工作原理示意图', 210);
+  setImg('phy9a_lk_sep_25_q11',     'assets/papers/jn-9-phy-a-luokou-sep-2025/q11.png',     '第11题图：温带海洋性气候与温带大陆性气候各月平均气温变化曲线对比图', 440);
+  setImg('phy9a_lk_sep_25_q13_a',   'assets/papers/jn-9-phy-a-luokou-sep-2025/q13_a.png',   '第13题选项A：由滑梯上滑下臀部有灼热感示意图', 180);
+  setImg('phy9a_lk_sep_25_q13_b',   'assets/papers/jn-9-phy-a-luokou-sep-2025/q13_b.png',   '第13题选项B：冬天搓手取暖示意图', 180);
+  setImg('phy9a_lk_sep_25_q13_c',   'assets/papers/jn-9-phy-a-luokou-sep-2025/q13_c.png',   '第13题选项C：酒精灯加热试管水蒸气将塞子冲出示意图', 180);
+  setImg('phy9a_lk_sep_25_q13_d',   'assets/papers/jn-9-phy-a-luokou-sep-2025/q13_d.png',   '第13题选项D：下压活塞压缩空气引燃筒示意图', 140);
+  setImg('phy9a_lk_sep_25_q14',     'assets/papers/jn-9-phy-a-luokou-sep-2025/q14.png',     '第14题图：自助餐冷柜周边冒出“冷气”实景图', 260);
+  setImg('phy9a_lk_sep_25_q15',     'assets/papers/jn-9-phy-a-luokou-sep-2025/q15.png',     '第15题图：金属制品“淬火”热处理实景图', 300);
+  setImg('phy9a_lk_sep_25_q17',     'assets/papers/jn-9-phy-a-luokou-sep-2025/q17.png',     '第17题图：某晶体温度随时间变化的凝固曲线图像（凝固点80℃）', 320);
+  setImg('phy9a_lk_sep_25_q19',     'assets/papers/jn-9-phy-a-luokou-sep-2025/q19.png',     '第19题图：中国传统茶文化茶盏与茶叶实景图', 240);
+  setImg('phy9a_lk_sep_25_q21',     'assets/papers/jn-9-phy-a-luokou-sep-2025/q21.png',     '第21题图：济南五龙潭冬日“云雾润蒸”与夏日“清泉石上流”实景图', 460);
+  setImg('phy9a_lk_sep_25_q23',     'assets/papers/jn-9-phy-a-luokou-sep-2025/q23.png',     '第23题图：内燃机能量流向图表（摩擦6%、散热30%、废气36%）', 320);
+  setImg('phy9a_lk_sep_25_q24',     'assets/papers/jn-9-phy-a-luokou-sep-2025/q24.png',     '第24题图：航母甲板舰载机起飞偏流板实景图', 300);
+  setImg('phy9a_lk_sep_25_q26',     'assets/papers/jn-9-phy-a-luokou-sep-2025/q26.png',     '第26题图甲、图乙：观察水的沸腾实验装置与浇冷水重新沸腾装置图', 400);
+  setImg('phy9a_lk_sep_25_q26_ans', 'assets/papers/jn-9-phy-a-luokou-sep-2025/q26_ans.png', '第26题（4）官方参考作图：水沸腾前后温度随时间变化关系图像（沸点98℃）', 280);
+  setImg('phy9a_lk_sep_25_q27',     'assets/papers/jn-9-phy-a-luokou-sep-2025/q27.png',     '第27题图甲、图乙：电加热器探究水和煤油吸热能力装置图与沿海“海陆风”气流方向示意图', 540);
+
+  // #563 jn-9-eng-a-luokou-sep-2025 (7 PNGs)
+  setImg('eng9a_lk_sep_25_read_c', 'assets/papers/jn-9-eng-a-luokou-sep-2025/read_c_sears.png', '阅读理解C篇插图：美国“汉字大叔”Richard Sears人物照片', 210);
+  setImg('eng9a_lk_sep_25_cloze',  'assets/papers/jn-9-eng-a-luokou-sep-2025/cloze_father_son.png', '完形填空插图：父亲背着微笑的儿子卡通图', 180);
+  setImg('eng9a_lk_sep_25_q56',    'assets/papers/jn-9-eng-a-luokou-sep-2025/q56.png', '第56题情景图：标有“笔记本”字样的蓝色螺旋笔记本、两支铅笔与橡皮', 220);
+  setImg('eng9a_lk_sep_25_q57',    'assets/papers/jn-9-eng-a-luokou-sep-2025/q57.png', '第57题情景图：挂有“图书馆”招牌的两层教学建筑', 220);
+  setImg('eng9a_lk_sep_25_q58',    'assets/papers/jn-9-eng-a-luokou-sep-2025/q58.png', '第58题情景图：盘中摆放的三个中秋传统月饼', 220);
+  setImg('eng9a_lk_sep_25_q59',    'assets/papers/jn-9-eng-a-luokou-sep-2025/q59.png', '第59题情景图：女孩站在画架前手持画笔与调色板作画', 220);
+  setImg('eng9a_lk_sep_25_q60',    'assets/papers/jn-9-eng-a-luokou-sep-2025/q60.png', '第60题情景图：Leo过去（in the past，偏胖）与现在（now，偏瘦）的外貌对比', 220);
+
+  // #564 jn-9-cn-a-luokou-sep-2025 (1 PNGs)
+  setImg('jn-9-cn-a-luokou-sep-2025_q18', 'assets/papers/jn-9-cn-a-luokou-sep-2025/q18.png', '第18题【材料三】配图：部编版语文课本封面（黄宾虹《练滨草堂图》）与网络版语文课本封面（江西庐山实拍图）及文字说明', 620);
+
+  // #565 jn-9-math-a-yuying-sep-2025 (25 PNGs)
+  setImg('jn-9-math-a-yuying-sep-2025_q4',      'assets/papers/jn-9-math-a-yuying-sep-2025/q4.png',      '第4题图：△ABC中DE∥BC且EF∥AB示意图', 230);
+  setImg('jn-9-math-a-yuying-sep-2025_q5',      'assets/papers/jn-9-math-a-yuying-sep-2025/q5.png',      '第5题图：平行四边形ABCD中点F在AD上且BF延长交CD延长线于G示意图', 260);
+  setImg('jn-9-math-a-yuying-sep-2025_q6',      'assets/papers/jn-9-math-a-yuying-sep-2025/q6.png',      '第6题图：长为a宽为b的长方形纸片连续对折两次示意图', 480);
+  setImg('jn-9-math-a-yuying-sep-2025_q7_stem', 'assets/papers/jn-9-math-a-yuying-sep-2025/q7_stem.png', '第7题图：网格中格点三角形△ABC示意图', 200);
+  setImg('jn-9-math-a-yuying-sep-2025_q7_a',    'assets/papers/jn-9-math-a-yuying-sep-2025/q7_a.png',    '第7题选项A：网格中阴影三角形示意图', 145);
+  setImg('jn-9-math-a-yuying-sep-2025_q7_b',    'assets/papers/jn-9-math-a-yuying-sep-2025/q7_b.png',    '第7题选项B：网格中阴影三角形示意图', 145);
+  setImg('jn-9-math-a-yuying-sep-2025_q7_c',    'assets/papers/jn-9-math-a-yuying-sep-2025/q7_c.png',    '第7题选项C：网格中阴影三角形示意图', 145);
+  setImg('jn-9-math-a-yuying-sep-2025_q7_d',    'assets/papers/jn-9-math-a-yuying-sep-2025/q7_d.png',    '第7题选项D：网格中阴影三角形示意图', 145);
+  setImg('jn-9-math-a-yuying-sep-2025_q8',      'assets/papers/jn-9-math-a-yuying-sep-2025/q8.png',      '第8题图：相似菱形ABCD与菱形AEFG示意图', 240);
+  setImg('jn-9-math-a-yuying-sep-2025_q9',      'assets/papers/jn-9-math-a-yuying-sep-2025/q9.png',      '第9题图：△ABC边AB上一点P连结CP示意图', 240);
+  setImg('jn-9-math-a-yuying-sep-2025_q10',     'assets/papers/jn-9-math-a-yuying-sep-2025/q10.png',     '第10题图：矩形ABCD对角线AC、BD交于O且BE⊥AC示意图', 240);
+  setImg('jn-9-math-a-yuying-sep-2025_q12',     'assets/papers/jn-9-math-a-yuying-sep-2025/q12.png',     '第12题图：相似四边形ABCD与四边形A′B′C′D′内角标注示意图', 400);
+  setImg('jn-9-math-a-yuying-sep-2025_q13',     'assets/papers/jn-9-math-a-yuying-sep-2025/q13.png',     '第13题图：AB∥GH∥CD与AC、BD交于点G示意图', 290);
+  setImg('jn-9-math-a-yuying-sep-2025_q14',     'assets/papers/jn-9-math-a-yuying-sep-2025/q14.png',     '第14题图：△ABC中线AD上点E与CE交AB于F示意图', 240);
+  setImg('jn-9-math-a-yuying-sep-2025_q15',     'assets/papers/jn-9-math-a-yuying-sep-2025/q15.png',     '第15题图：Rt△ABC内放置棱长为1的立方体展开图示意图', 250);
+  setImg('jn-9-math-a-yuying-sep-2025_q16',     'assets/papers/jn-9-math-a-yuying-sep-2025/q16.png',     '第16题图：△ABC沿AB平移至△A′B′C′及阴影重叠部分示意图', 270);
+  setImg('jn-9-math-a-yuying-sep-2025_q17',     'assets/papers/jn-9-math-a-yuying-sep-2025/q17.png',     '第17题图：菱形ABCD三次折叠后点A′、D′、B′落在CF上示意图', 310);
+  setImg('jn-9-math-a-yuying-sep-2025_q18',     'assets/papers/jn-9-math-a-yuying-sep-2025/q18.png',     '第18题图：△ABC边AB、AC上点D、E示意图', 210);
+  setImg('jn-9-math-a-yuying-sep-2025_q19',     'assets/papers/jn-9-math-a-yuying-sep-2025/q19.png',     '第19题图：Rt△ABC与Rt△ADB直角标注示意图', 190);
+  setImg('jn-9-math-a-yuying-sep-2025_q20',     'assets/papers/jn-9-math-a-yuying-sep-2025/q20.png',     '第20题图：△ABC中DE∥BC且EF∥AB示意图', 210);
+  setImg('jn-9-math-a-yuying-sep-2025_q21',     'assets/papers/jn-9-math-a-yuying-sep-2025/q21.png',     '第21题图：平行四边形ABCD中DE交AC于点F示意图', 240);
+  setImg('jn-9-math-a-yuying-sep-2025_q22',     'assets/papers/jn-9-math-a-yuying-sep-2025/q22.png',     '第22题图：等腰△ABC中动点P、Q运动示意图', 280);
+  setImg('jn-9-math-a-yuying-sep-2025_q23',     'assets/papers/jn-9-math-a-yuying-sep-2025/q23.png',     '第23题图：△ABC与等腰直角△ADE示意图', 250);
+  setImg('jn-9-math-a-yuying-sep-2025_q24',     'assets/papers/jn-9-math-a-yuying-sep-2025/q24.png',     '第24题图1正方形AE⊥DF与图2矩形BD⊥EF示意图', 440);
+  setImg('jn-9-math-a-yuying-sep-2025_q25',     'assets/papers/jn-9-math-a-yuying-sep-2025/q25.png',     '第25题图①与图②：等腰△ABC与△CDE绕点C顺时针旋转示意图', 540);
 })();
