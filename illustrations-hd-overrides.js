@@ -8983,4 +8983,44 @@
   setImg('phy9a_cq_fin_24_q26',     'assets/papers/jn-9-phy-a-changqing-fin-2024/q26.png',     '第26题图：探究串联电路电压特点电路图（L1、L2串联，A、B、C三点及并联在L1两端的电压表V）', 290);
   setImg('phy9a_cq_fin_24_q27',     'assets/papers/jn-9-phy-a-changqing-fin-2024/q27.png',     '第27题图：测小灯泡电阻待连线实物图（甲）与小灯泡I-U关系曲线图（乙）', 500);
   setImg('phy9a_cq_fin_24_q27_ans', 'assets/papers/jn-9-phy-a-changqing-fin-2024/q27_ans.png', '第27题参考连线图：电源正极（右侧干电池顶端）连接至滑动变阻器右下接线柱', 280);
+
+  // #455 jn-9-chem-a-huaiyin-mid-2026 (19 PNGs)
+  setImg('chem9a_hy_mid_26_q1_a',  'assets/papers/jn-9-chem-a-huaiyin-mid-2026/q1_a.png',  '第1题选项A图：绿色植物光合作用实物图', 220);
+  setImg('chem9a_hy_mid_26_q1_b',  'assets/papers/jn-9-chem-a-huaiyin-mid-2026/q1_b.png',  '第1题选项B图：瓷碗破碎实物图', 220);
+  setImg('chem9a_hy_mid_26_q1_c',  'assets/papers/jn-9-chem-a-huaiyin-mid-2026/q1_c.png',  '第1题选项C图：葡萄酿酒实物图', 220);
+  setImg('chem9a_hy_mid_26_q1_d',  'assets/papers/jn-9-chem-a-huaiyin-mid-2026/q1_d.png',  '第1题选项D图：钢铁生锈实物图', 220);
+  setImg('chem9a_hy_mid_26_q3_a',  'assets/papers/jn-9-chem-a-huaiyin-mid-2026/q3_a.png',  '第3题选项A图：给试管中大量液体加热实验操作示意图', 190);
+  setImg('chem9a_hy_mid_26_q3_b',  'assets/papers/jn-9-chem-a-huaiyin-mid-2026/q3_b.png',  '第3题选项B图：用燃着的酒精灯引燃另一只酒精灯实验操作示意图', 190);
+  setImg('chem9a_hy_mid_26_q3_c',  'assets/papers/jn-9-chem-a-huaiyin-mid-2026/q3_c.png',  '第3题选项C图：向试管倾倒液体时瓶塞正放桌面实验操作示意图', 190);
+  setImg('chem9a_hy_mid_26_q3_d',  'assets/papers/jn-9-chem-a-huaiyin-mid-2026/q3_d.png',  '第3题选项D图：手握试管利用热胀冷缩检查装置气密性示意图', 190);
+  setImg('chem9a_hy_mid_26_q6',    'assets/papers/jn-9-chem-a-huaiyin-mid-2026/q6.png',    '第6题图：钠元素周期表信息格（11 Na 钠 22.989）与钠原子结构示意图（+11 2 8 1）', 300);
+  setImg('chem9a_hy_mid_26_q9',    'assets/papers/jn-9-chem-a-huaiyin-mid-2026/q9.png',    '第9题图：1911年卢瑟福α粒子轰击金箔散射实验示意图（α粒子折回、发生偏转、未发生偏转）', 420);
+  setImg('chem9a_hy_mid_26_q13',   'assets/papers/jn-9-chem-a-huaiyin-mid-2026/q13.png',   '第13题图：樟脑酒精“天气瓶”在10℃（甲）、20℃（乙）、30℃（丙）时的溶解与结晶状态示意图', 360);
+  setImg('chem9a_hy_mid_26_q15_a', 'assets/papers/jn-9-chem-a-huaiyin-mid-2026/q15_a.png', '第15题选项A图：常温下向KCl不饱和溶液中加入KCl固体时溶液质量随加入KCl质量变化图像', 230);
+  setImg('chem9a_hy_mid_26_q15_b', 'assets/papers/jn-9-chem-a-huaiyin-mid-2026/q15_b.png', '第15题选项B图：水通电分解时氢气与氧气质量随时间变化图像（斜率比2∶1）', 230);
+  setImg('chem9a_hy_mid_26_q15_c', 'assets/papers/jn-9-chem-a-huaiyin-mid-2026/q15_c.png', '第15题选项C图：木炭在充满氧气的密闭容器中燃烧时物质总质量随时间变化图像', 230);
+  setImg('chem9a_hy_mid_26_q15_d', 'assets/papers/jn-9-chem-a-huaiyin-mid-2026/q15_d.png', '第15题选项D图：红磷在盛有空气的密闭容器中燃烧时磷元素质量随时间降至零的图像', 230);
+  setImg('chem9a_hy_mid_26_q17',   'assets/papers/jn-9-chem-a-huaiyin-mid-2026/q17.png',   '第17题图：电解水实验装置示意图（含左右活塞、a管与b管气体液面及电源）', 280);
+  setImg('chem9a_hy_mid_26_q18',   'assets/papers/jn-9-chem-a-huaiyin-mid-2026/q18.png',   '第18题图：上方为气体制备与收集装置A～E；中部为MnO₂与FeCl₃催化过氧化氢分解实验装置与氧气体积分数曲线（图1～图3）；下方为铁丝与硫在氧气中燃烧实验装置', 680);
+  setImg('chem9a_hy_mid_26_q19',   'assets/papers/jn-9-chem-a-huaiyin-mid-2026/q19.png',   '第19题图：上方为验证质量守恒定律实验一、实验二天平对比图；中部为甲醛（CH₂O）燃烧反应微观模拟示意图及原子图例；下方为燃烧法探究某固体物质元素组成实验装置', 640);
+  setImg('chem9a_hy_mid_26_q20',   'assets/papers/jn-9-chem-a-huaiyin-mid-2026/q20.png',   '第20题图：图1为拉瓦锡测定空气中氧气含量装置（曲颈瓶、玻璃钟罩、汞槽）；图2为铜粉加热测定空气中氧气含量装置（注射器、硬质玻璃管、铜粉、橡胶塞、气球）', 660);
+
+  // #461 jn-9-chem-a-licheng-mid-2026 (17 PNGs)
+  setImg('v-lc9acm26-q1-a', 'assets/papers/jn-9-chem-a-licheng-mid-2026/q1_a.png', '第1题选项A图：绿色植物光合作用实物图', 220);
+  setImg('v-lc9acm26-q1-b', 'assets/papers/jn-9-chem-a-licheng-mid-2026/q1_b.png', '第1题选项B图：运载火箭发射实物图', 220);
+  setImg('v-lc9acm26-q1-c', 'assets/papers/jn-9-chem-a-licheng-mid-2026/q1_c.png', '第1题选项C图：高温钢铁冶炼实物图', 220);
+  setImg('v-lc9acm26-q1-d', 'assets/papers/jn-9-chem-a-licheng-mid-2026/q1_d.png', '第1题选项D图：冰块融化实物图', 220);
+  setImg('v-lc9acm26-q4-a', 'assets/papers/jn-9-chem-a-licheng-mid-2026/q4_a.png', '第4题选项A图：用燃着的酒精灯引燃另一只酒精灯实验操作示意图', 190);
+  setImg('v-lc9acm26-q4-b', 'assets/papers/jn-9-chem-a-licheng-mid-2026/q4_b.png', '第4题选项B图：向试管倾倒液体时瓶塞正放桌面实验操作示意图', 190);
+  setImg('v-lc9acm26-q4-c', 'assets/papers/jn-9-chem-a-licheng-mid-2026/q4_c.png', '第4题选项C图：手握试管利用热胀冷缩检查装置气密性示意图', 190);
+  setImg('v-lc9acm26-q4-d', 'assets/papers/jn-9-chem-a-licheng-mid-2026/q4_d.png', '第4题选项D图：给试管中过量液体加热实验操作示意图', 190);
+  setImg('v-lc9acm26-q5',   'assets/papers/jn-9-chem-a-licheng-mid-2026/q5.png',   '第5题图：钙元素周期表信息格（20 Ca 钙 40.08）与钙原子结构示意图（+20 2 8 8 2）', 320);
+  setImg('v-lc9acm26-q9',   'assets/papers/jn-9-chem-a-licheng-mid-2026/q9.png',   '第9题图：铜粉加热测定空气中氧气含量实验装置图（注射器、硬质玻璃管、铜粉、气球、酒精灯）', 320);
+  setImg('v-lc9acm26-q11',  'assets/papers/jn-9-chem-a-licheng-mid-2026/q11.png',  '第11题图：一氧化碳与氧气点燃生成二氧化碳的化学反应微观模拟示意图（甲、乙、丙及碳原子、氧原子图例）', 580);
+  setImg('v-lc9acm26-q13',  'assets/papers/jn-9-chem-a-licheng-mid-2026/q13.png',  '第13题图：电解水实验装置示意图（含左右活塞、a管与b管气体液面及正负电源）', 220);
+  setImg('v-lc9acm26-q15',  'assets/papers/jn-9-chem-a-licheng-mid-2026/q15.png',  '第15题图：红磷测氧数字化实验三联图（图1测量氧气含量的装置、图2氧气含量随时间变化图、图3压强随时间变化图）', 680);
+  setImg('v-lc9acm26-q18',  'assets/papers/jn-9-chem-a-licheng-mid-2026/q18.png',  '第18题图：某品牌补钙剂（Caltrate）瓶身实物图及部分产品说明书（含碳酸钙1.5g、维生素D₃等成分与用法）', 620);
+  setImg('v-lc9acm26-q19',  'assets/papers/jn-9-chem-a-licheng-mid-2026/q19.png',  '第19题图：验证质量守恒定律两组天平装置对比图（甲：白磷密闭气球锥形瓶；乙：稀盐酸与石灰石粉末敞口烧杯）', 520);
+  setImg('v-lc9acm26-q20',  'assets/papers/jn-9-chem-a-licheng-mid-2026/q20.png',  '第20题图：上方为实验室常见气体制备与收集装置A～E；下方为硫、铁丝、木炭在氧气中燃烧实验1～实验3', 640);
+  setImg('v-lc9acm26-q21',  'assets/papers/jn-9-chem-a-licheng-mid-2026/q21.png',  '第21题图：图1过氧化氢分解压强传感器实验装置；图2不同用量二氧化锰（0.04g、0.08g、0.12g）压强随时间变化曲线', 640);
 })();

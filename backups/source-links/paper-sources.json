@@ -6244,5 +6244,46 @@
         "sourceUrls":  [
                            "https://www.xiaohongshu.com/discovery/item/6966772d000000000b009cf5"
                        ]
+    },
+    {
+        "index":  457,
+        "id":  "jn-9-chem-a-huaiyin-mid-2026",
+        "title":  "2026年11月济南市槐荫区九年级上学期期中化学真题卷（2026-2027学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-chem-a-huaiyin-mid-2026.js",
+        "sourceType":  "dual",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6aead8d7000000001503de18",
+                           "https://v.douyin.com/wZlvj_t22ys/",
+                           "https://v.douyin.com/DL1jfE8pNuk/"
+                       ]
+    },
+    {
+        "index":  458,
+        "id":  "jn-9-chem-a-licheng-mid-2026",
+        "title":  "2026年11月济南市历城区九年级上学期期中化学真题卷（2026-2027学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-chem-a-licheng-mid-2026.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/WfbEyqBOoFM/"
+                       ]
+    },
+    {
+        "index":  459,
+        "id":  "jn-9-chem-a-tianqiao-mid-2026",
+        "title":  "2026年11月济南市天桥区九年级上学期期中化学真题卷（2026-2027学年·与历城区同套）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-chem-a-tianqiao-mid-2026.js",
+        "sourceType":  "joint_exam",
+        "sourceUrls":  [
+                           "https://v.douyin.com/WfbEyqBOoFM/"
+                       ]
     }
 ]
