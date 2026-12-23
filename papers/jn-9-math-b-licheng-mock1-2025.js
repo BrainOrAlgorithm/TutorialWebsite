@@ -1583,13 +1583,19 @@ window.JINAN_PAPERS.push({
         {
           "num": 12,
           "score": 4,
-          "stem": "如果小球在如图所示的地板上自由滚动，并随机停留在某块方砖上，则它最终停留在阴影区域的概率是 ______。（注：原试卷第2页印刷版此处误印了第13题正六边形图，缺少原方砖网格图）",
-          "answer": "P = 阴影方砖块数 / 方砖总块数（原卷此处错印为第13题图）",
-          "analysis": "说明：核对原卷第 2 页影印件，此处印刷排版误将第 13 题正六边形与圆图形重复印在了第 12 题下方，导致方砖网格原图缺失。\n此类几何概型题目的标准解法为：假设每块方砖大小完全相同，则 P(停留在阴影区域) = 阴影方砖块数 / 方砖总块数。",
+          "visual": "jn-9-math-b-licheng-mock1-2025-q12",
+          "stem": "如果小球在如图所示的地板上自由滚动，并随机停留在某块方砖上，则它最终停留在阴影区域的概率是 ______。（注：原卷漏印了地板图，这里的图是补画的）",
+          "answer": "1/3",
+          "accept": [
+            "1/3",
+            "三分之一",
+            "3/9"
+          ],
+          "analysis": "图中一共有 9 块同样大小的方砖，其中 3 块是阴影。小球停在每块方砖上的可能性相同，所以 P(停留在阴影区域) = 3/9 = 1/3。",
           "solution": {
-            "answer": "原卷缺少地板（方砖）图，无法得出具体数值；按题意：$P(\\text{停在阴影区域})=\\dfrac{\\text{阴影方砖的块数}}{\\text{方砖的总块数}}$（例如 9 块中有 3 块阴影，则 $P=\\dfrac13$）",
+            "answer": "$\\dfrac13$",
             "answerCheck": "agree",
-            "stemIssue": "原卷第 12 题的地板（方砖）图缺失，题目下方误印了第 13 题的正六边形图。不知道方砖的总块数和阴影方砖的块数，就算不出具体的概率，所以这里只能给出计算方法。下面的示例图和数字是为讲方法另外设计的，不是原题的数据。",
+            "stemIssue": "原卷第 12 题漏印了地板图，题目下方误印了第 13 题的正六边形图。这里的地板图是补画的，答案 $\\dfrac13$ 是按补画的图算出来的。",
             "knowledge": [
               {
                 "name": "与面积有关的概率（几何概率）",
@@ -1597,19 +1603,19 @@ window.JINAN_PAPERS.push({
               },
               {
                 "name": "方砖大小相同时的简化",
-                "content": "如果每块方砖大小相同，设每块面积为 $S$，阴影有 $m$ 块、共 $n$ 块，则 $P=\\dfrac{mS}{nS}=\\dfrac mn$，即“阴影块数 ÷ 总块数”。若阴影只占某块方砖的一部分（如半块三角形），要按面积折算成块数。"
+                "content": "每块方砖大小相同，设一共有 $n$ 块，其中阴影有 $m$ 块，则 $P=\\dfrac mn$，即“阴影块数 ÷ 总块数”。如果阴影只占某块方砖的一半，就按半块来数。"
               }
             ],
             "idea": "先数方砖的总块数，再数阴影方砖的块数，最后相除。",
             "figures": [
               {
-                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 230\"><polygon points=\"14,216 81.33,216 81.33,148.67 14,148.67\" fill=\"#1f2937\" fill-opacity=\"0.45\" stroke=\"none\"/><polygon points=\"81.33,148.67 148.67,148.67 148.67,81.33 81.33,81.33\" fill=\"#1f2937\" fill-opacity=\"0.45\" stroke=\"none\"/><polygon points=\"148.67,81.33 216,81.33 216,14 148.67,14\" fill=\"#1f2937\" fill-opacity=\"0.45\" stroke=\"none\"/><line x1=\"14\" y1=\"216\" x2=\"14\" y2=\"14\" stroke=\"#1f2937\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"14\" y1=\"216\" x2=\"216\" y2=\"216\" stroke=\"#1f2937\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"81.33\" y1=\"216\" x2=\"81.33\" y2=\"14\" stroke=\"#1f2937\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"14\" y1=\"148.67\" x2=\"216\" y2=\"148.67\" stroke=\"#1f2937\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"148.67\" y1=\"216\" x2=\"148.67\" y2=\"14\" stroke=\"#1f2937\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"14\" y1=\"81.33\" x2=\"216\" y2=\"81.33\" stroke=\"#1f2937\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"216\" y1=\"216\" x2=\"216\" y2=\"14\" stroke=\"#1f2937\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"14\" y1=\"14\" x2=\"216\" y2=\"14\" stroke=\"#1f2937\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
-                "caption": "第 12 题方法示例（不是原题图，原题图缺失）：若地板由 9 块同样大小的方砖组成，其中 3 块是阴影，则概率为 3/9 = 1/3",
+                "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 230\"><polygon points=\"14,216 81.33,216 81.33,148.67 14,148.67\" fill=\"#1f2937\" fill-opacity=\"0.75\" stroke=\"none\"/><polygon points=\"81.33,148.67 148.67,148.67 148.67,81.33 81.33,81.33\" fill=\"#1f2937\" fill-opacity=\"0.75\" stroke=\"none\"/><polygon points=\"148.67,81.33 216,81.33 216,14 148.67,14\" fill=\"#1f2937\" fill-opacity=\"0.75\" stroke=\"none\"/><line x1=\"14\" y1=\"216\" x2=\"14\" y2=\"14\" stroke=\"#1f2937\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"14\" y1=\"216\" x2=\"216\" y2=\"216\" stroke=\"#1f2937\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"81.33\" y1=\"216\" x2=\"81.33\" y2=\"14\" stroke=\"#1f2937\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"14\" y1=\"148.67\" x2=\"216\" y2=\"148.67\" stroke=\"#1f2937\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"148.67\" y1=\"216\" x2=\"148.67\" y2=\"14\" stroke=\"#1f2937\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"14\" y1=\"81.33\" x2=\"216\" y2=\"81.33\" stroke=\"#1f2937\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"216\" y1=\"216\" x2=\"216\" y2=\"14\" stroke=\"#1f2937\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"14\" y1=\"14\" x2=\"216\" y2=\"14\" stroke=\"#1f2937\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"182.3\" y=\"57\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">1</text><text x=\"115\" y=\"124\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">2</text><text x=\"47.7\" y=\"191\" font-size=\"26\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">3</text></svg>",
+                "caption": "一共 9 块同样大小的方砖，标了 1、2、3 的 3 块是阴影",
                 "legend": [
                   {
                     "color": "#1f2937",
                     "style": "fill",
-                    "label": "示例中的阴影方砖（3 块）；原题需按实际图形数块数"
+                    "label": "阴影方砖，共 3 块"
                   }
                 ]
               }
@@ -1618,24 +1624,22 @@ window.JINAN_PAPERS.push({
               {
                 "title": "数方砖",
                 "work": [
-                  "数出方砖的总块数 $n$",
-                  "数出阴影方砖的块数 $m$（两个半块合成 $1$ 块）",
-                  "示例图：$n=9$，$m=3$"
+                  "地板横着有 3 行，每行 3 块，一共 $3\\times3=9$ 块方砖。",
+                  "阴影方砖有 $3$ 块，正好在一条斜线上。"
                 ],
-                "why": "小球随机停留，停在每块方砖上的可能性相同，所以只要数块数，不用量面积。"
+                "why": "每块方砖一样大，小球又是随机停留，所以停在每块方砖上的可能性相同。只要数块数，不用量面积。"
               },
               {
                 "title": "相除，化成最简分数",
                 "work": [
-                  "$P(\\text{停在阴影区域})=\\dfrac mn$",
-                  "示例图：$P=\\dfrac39=\\dfrac13$"
+                  "$P(\\text{停在阴影区域})=\\dfrac39=\\dfrac13$"
                 ],
                 "why": "概率 = 阴影方砖的块数 ÷ 方砖的总块数。"
               }
             ],
             "pitfalls": [
-              "把“阴影块数 : 非阴影块数”当成概率：分母必须是总块数。",
-              "阴影只占半块时，不能当成整块来数。"
+              "分母是方砖的**总块数** 9，不是没有阴影的 6 块。写成 $\\dfrac36$ 就错了。",
+              "$\\dfrac39$ 要约分，写成最简分数 $\\dfrac13$。"
             ],
             "summary": "与面积有关的概率：$P=\\dfrac{\\text{所求区域面积}}{\\text{总面积}}$；图形由相同的小块组成时，化为“块数之比”。",
             "keys": [
@@ -1655,7 +1659,7 @@ window.JINAN_PAPERS.push({
                 "at": [
                   [
                     1,
-                    "数出阴影方砖的块数 $m$（两个半块合成 $1$ 块）"
+                    "阴影方砖有 $3$ 块"
                   ]
                 ]
               },
@@ -1668,7 +1672,7 @@ window.JINAN_PAPERS.push({
             "crux": 2,
             "end": [
               2,
-              "$P(\\text{停在阴影区域})=\\dfrac mn$"
+              "$P(\\text{停在阴影区域})=\\dfrac39=\\dfrac13$"
             ]
           }
         },

@@ -1950,6 +1950,7 @@
   setImg(['jn-9-math-b-licheng-mock1-2025-q4'], 'assets/exams/math9b-lc-mock1-2025/q4.png', '第4题：平行线AB、CD与角平分线EG角度图', 380);
   setImg(['jn-9-math-b-licheng-mock1-2025-q8'], 'assets/exams/math9b-lc-mock1-2025/q8.png', '第8题：一次函数与反比例函数同一坐标系图象选项A-D', 580);
   setImg(['jn-9-math-b-licheng-mock1-2025-q9'], 'assets/exams/math9b-lc-mock1-2025/q9.png', '第9题：平行四边形ABCD尺规作角平分线与线段PQ长度图', 340);
+  setImg(['jn-9-math-b-licheng-mock1-2025-q12'], 'assets/exams/math9b-lc-mock1-2025/q12.png?v=1', '第12题补画的地板图：9块同样大小的方砖，其中3块是阴影', 230);
   setImg(['jn-9-math-b-licheng-mock1-2025-q13'], 'assets/exams/math9b-lc-mock1-2025/q13.png', '第13题：圆内接正六边形ABCDEF阴影面积图', 300);
   setImg(['jn-9-math-b-licheng-mock1-2025-q14'], 'assets/exams/math9b-lc-mock1-2025/q14.png', '第14题：甲乙两货车相向而行距离-时间折线图', 320);
   setImg(['jn-9-math-b-licheng-mock1-2025-q15'], 'assets/exams/math9b-lc-mock1-2025/q15.png', '第15题：矩形ABCD沿AE翻折求线段EM长度图', 360);
@@ -2369,7 +2370,7 @@
   setImg(['phy8-hy-q24'], 'assets/exams/phy8-hy-mid-2026/q24.png', '第24题表与图：北京南至上海虹桥高铁时刻表及60限速与南京南30km标志牌', 580);
   setImg(['phy8-hy-q25'], 'assets/exams/phy8-hy-mid-2026/q25.png', '第25题图：带刻度尺斜面与小车A、B、C位置及停表示数示意图', 520);
   setImg(['phy8-hy-q26'], 'assets/exams/phy8-hy-mid-2026/q26.png', '第26题图甲乙丙：探究光的反射定律竖板折转及光热电站追日镜图', 580);
-  setImg(['phy8-hy-q27'], 'assets/exams/phy8-hy-mid-2026/q27.png', '第27题图甲乙丙丁：探究平面镜成像特点装置、侧视a1a2a3与俯视三组数据图', 580);
+  setImg(['phy8-hy-q27'], 'assets/exams/phy8-hy-mid-2026/q27_abc.png?v=1', '第27题图甲乙丙：探究平面镜成像特点装置、侧视a1a2a3与俯视三组数据图', 580);
 
   // 2026.11 济南市历下区八年级上期中物理真题 (1:1 超清原卷配图 34/34)
   setImg(['phy8-lx-q1'], 'assets/exams/phy8-lx-mid-2026/q1.png', '第1题图：《天工开物》牛牵施耙农夫立耙耕田古画图', 220);
@@ -6773,7 +6774,7 @@
   setImg('phy8a_lc_mid_25_q23',     'assets/exams/phy8a-lc-mid-2025/q23.png',     '第23题图：探究光的反射定律实验装置图甲、整体向后折纸板图乙与沿PQ剪开仅折上半部图丙', 580);
   setImg('phy8a_lc_mid_25_q24',     'assets/exams/phy8a-lc-mid-2025/q24.png',     '第24题图：探究平面镜成像特点装置图甲、光屏观察位置①②③侧视图乙与方格纸像物位置记录图丙', 640);
   setImg('phy8a_lc_mid_25_q25',     'assets/exams/phy8a-lc-mid-2025/q25.png',     '第25题图：小新骑行共享单车前往山东省博物馆手机骑行信息截图（距离3km、时间15min）', 320);
-  setImg('phy8a_lc_mid_25_q26',     'assets/exams/phy8a-lc-mid-2025/q26.png',     '第26题图：高速公路区间测速标识牌（最高限速100km/h、前方区间测速长度66km）', 240);
+  setImg('phy8a_lc_mid_25_q26',     'assets/exams/phy8a-lc-mid-2025/q26_photo.png?v=1', '第26题图：高速公路区间测速标识牌（前方区间测速，长度66km；下方圆牌限速100）', 240);
 
   // =========================================================================
   // Paper #316: 2025年11月济南市章丘区八年级（上）期中物理真题卷（2025-2026学年）
