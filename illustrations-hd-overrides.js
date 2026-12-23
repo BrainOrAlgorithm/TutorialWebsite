@@ -11733,4 +11733,208 @@
   setImg('daofa9a_tianqiao_fin_24_q9',  'assets/papers/jn-9-daofa-a-tianqiao-fin-2024/q9.png',  '第9题原卷配图：漫画《参与》（群众手持“意见”“建议”奔向写有“欢迎！”的“立法基层联系点”）', 360);
   setImg('daofa9a_tianqiao_fin_24_q18', 'assets/papers/jn-9-daofa-a-tianqiao-fin-2024/q18.png', '第18题原卷配图：“两个一百年”与新时代发展时间轴示意图（中国共产党成立一百年全面建成小康社会、2035年基本实现社会主义现代化、中华人民共和国成立一百年空白框）', 460);
   setImg('daofa9a_tianqiao_fin_24_q22', 'assets/papers/jn-9-daofa-a-tianqiao-fin-2024/q22.png', '第22题原卷配图：小杰与小彤对话漫画（小杰：“推动爱国主义教育法的实施，需要全社会共同参与。”；小彤：“加强爱国主义教育主要依靠道德建设。”）', 680);
+
+  // #649 jn-9-phy-a-tianqiao-fin-2024 (36 PNGs)
+  setImg('phy9a_tianqiao_fin_24_q2',      'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q2.png',      '第2题图：神舟十六号返回舱进入大气层与大气摩擦形成高温“火球”', 240);
+  setImg('phy9a_tianqiao_fin_24_q3_a',    'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q3_a.png',    '第3题选项A：立春时冰雪消融', 180);
+  setImg('phy9a_tianqiao_fin_24_q3_b',    'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q3_b.png',    '第3题选项B：寒露时露珠晶莹', 180);
+  setImg('phy9a_tianqiao_fin_24_q3_c',    'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q3_c.png',    '第3题选项C：霜降时霜挂枝头', 180);
+  setImg('phy9a_tianqiao_fin_24_q3_d',    'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q3_d.png',    '第3题选项D：冬至时千里冰封', 180);
+  setImg('phy9a_tianqiao_fin_24_q4',      'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q4.png',      '第4题图：2023年5月1日-3日济南和青岛两地气象信息对比图', 320);
+  setImg('phy9a_tianqiao_fin_24_q6',      'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q6.png',      '第6题图：轻质塑料小球A、B、C悬挂静止时相互作用示意图（甲、乙）', 360);
+  setImg('phy9a_tianqiao_fin_24_q7',      'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q7.png',      '第7题图：安全用电情境组图（甲电水壶接三孔插座、乙湿手按开关、丙输电线晾衣物、丁绝缘皮破损导线）', 600);
+  setImg('phy9a_tianqiao_fin_24_q8',      'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q8.png',      '第8题图：酒精灯加热试管中水沸腾后水蒸气将软木塞冲起实验装置图', 220);
+  setImg('phy9a_tianqiao_fin_24_q9_a',    'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q9_a.png',    '第9题选项A：洗衣机', 140);
+  setImg('phy9a_tianqiao_fin_24_q9_b',    'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q9_b.png',    '第9题选项B：电视机', 175);
+  setImg('phy9a_tianqiao_fin_24_q9_c',    'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q9_c.png',    '第9题选项C：电饭煲', 170);
+  setImg('phy9a_tianqiao_fin_24_q9_d',    'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q9_d.png',    '第9题选项D：电烤箱', 175);
+  setImg('phy9a_tianqiao_fin_24_q10',     'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q10.png',     '第10题图：灯泡L₁、L₂与开关S₁、S₂、S₃组成的电路图', 210);
+  setImg('phy9a_tianqiao_fin_24_q12',     'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q12.png',     '第12题图：高速公路超载货车计重秤电路原理图（称重表、变阻器R、保护电阻R₁）', 310);
+  setImg('phy9a_tianqiao_fin_24_q13',     'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q13.png',     '第13题图：探究电流与电阻关系实验实物电路图', 310);
+  setImg('phy9a_tianqiao_fin_24_q14_a',   'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q14_a.png',   '第14题选项A：奥斯特实验（通电直导线下方小磁针偏转）', 155);
+  setImg('phy9a_tianqiao_fin_24_q14_b',   'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q14_b.png',   '第14题选项B：探究影响电磁铁磁性强弱因素实验（电磁铁甲、乙）', 155);
+  setImg('phy9a_tianqiao_fin_24_q14_c',   'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q14_c.png',   '第14题选项C：通电导体在磁场中受力实验装置（含电源）', 180);
+  setImg('phy9a_tianqiao_fin_24_q14_d',   'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q14_d.png',   '第14题选项D：电磁感应实验装置（导体ab在蹄形磁铁磁场中与灵敏电流计相连）', 180);
+  setImg('phy9a_tianqiao_fin_24_q18',     'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q18.png',     '第18题图：探究并联电路电流、电压规律实验电路图（灯泡L₁、L₂与开关S）', 210);
+  setImg('phy9a_tianqiao_fin_24_q19',     'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q19.png',     '第19题图：带USB插头、多位插座及调光台灯的新式无线插座转换器', 170);
+  setImg('phy9a_tianqiao_fin_24_q20',     'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q20.png',     '第20题图：四个物理实验现象示意图（甲比较吸热能力、乙试管口“白气”、丙加热钨丝灯变暗、丁奥斯特实验）', 620);
+  setImg('phy9a_tianqiao_fin_24_q22',     'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q22.png',     '第22题图：小梅家电路的一部分（电灯、控制开关与三孔插座）', 160);
+  setImg('phy9a_tianqiao_fin_24_q22_ans', 'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q22_ans.png', '第22题参考图答：三孔插座在电路图中的标准符号', 110);
+  setImg('phy9a_tianqiao_fin_24_q23',     'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q23.png',     '第23题图：通电螺线管AB、电源CD与右侧小磁针静止示意图', 280);
+  setImg('phy9a_tianqiao_fin_24_q24',     'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q24.png',     '第24题图：我国古代铸造青铜钟示意图', 230);
+  setImg('phy9a_tianqiao_fin_24_q25',     'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q25.png',     '第25题图：某物质熔化时温度随时间变化关系图象（熔点50℃，4～8min为AB水平段）', 280);
+  setImg('phy9a_tianqiao_fin_24_q26_ans', 'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q26_ans.png', '第26题参考图答：抽油烟机内部电动机M与开关S₁、照明灯与开关S₂并联电路图', 320);
+  setImg('phy9a_tianqiao_fin_24_q27',     'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q27.png',     '第27题图：电热水壶外观（图甲）及保温/加热自动转换简化电路图（图乙）', 420);
+  setImg('phy9a_tianqiao_fin_24_q28',     'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q28.png',     '第28题图：定值电阻R与灯泡L并联及干路电流表A、开关S电路图', 240);
+  setImg('phy9a_tianqiao_fin_24_q29',     'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q29.png',     '第29题图：观察水的沸腾实验装置（图甲）及水中气泡上升情形C、D（图乙）', 460);
+  setImg('phy9a_tianqiao_fin_24_q29_ans', 'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q29_ans.png', '第29题参考图答：水沸腾前后温度随时间变化关系描点平滑曲线图', 340);
+  setImg('phy9a_tianqiao_fin_24_q30',     'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q30.png',     '第30题图：伏安法测小灯泡电阻部分实物电路（图甲）、电压表表盘示数2.3V（图乙）及小灯泡I-U图像（图丙）', 600);
+  setImg('phy9a_tianqiao_fin_24_q30_ans', 'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q30_ans.png', '第30题参考图答：伏安法测小灯泡电阻实物电路完整连线图', 540);
+  setImg('phy9a_tianqiao_fin_24_q31',     'assets/papers/jn-9-phy-a-tianqiao-fin-2024/q31.png',     '第31题图：探究感应电流产生条件实验装置（蹄形磁铁、悬挂导体AB、开关与灵敏电流计）', 240);
+
+  // #650 jn-9-eng-a-tianqiao-fin-2024 (5 PNGs)
+  setImg('eng9a_tianqiao_fin_24_q76', 'assets/papers/jn-9-eng-a-tianqiao-fin-2024/q76.png', '第76题情景运用配图：矮小男孩与高大男孩的身高对比示意图', 200);
+  setImg('eng9a_tianqiao_fin_24_q77', 'assets/papers/jn-9-eng-a-tianqiao-fin-2024/q77.png', '第77题情景运用配图：台式电脑（含主机、显示器、键盘和鼠标）', 200);
+  setImg('eng9a_tianqiao_fin_24_q78', 'assets/papers/jn-9-eng-a-tianqiao-fin-2024/q78.png', '第78题情景运用配图：录音机旁手持麦克风跟唱的女孩', 200);
+  setImg('eng9a_tianqiao_fin_24_q79', 'assets/papers/jn-9-eng-a-tianqiao-fin-2024/q79.png', '第79题情景运用配图：连衣裙（下方打钩）与衬衫（下方打叉）对比图', 200);
+  setImg('eng9a_tianqiao_fin_24_q80', 'assets/papers/jn-9-eng-a-tianqiao-fin-2024/q80.png', '第80题情景运用配图：女孩打开垃圾桶盖向桶内投放垃圾', 200);
+
+  // #652 jn-9-chem-a-shizhong-fin-2024 (17 PNGs)
+  setImg('chem9a_shizhong_fin_24_q1_a', 'assets/papers/jn-9-chem-a-shizhong-fin-2024/q1_a.png', '第1题选项A：丝绸刺绣配图', 150);
+  setImg('chem9a_shizhong_fin_24_q1_b', 'assets/papers/jn-9-chem-a-shizhong-fin-2024/q1_b.png', '第1题选项B：烧制陶瓷配图', 150);
+  setImg('chem9a_shizhong_fin_24_q1_c', 'assets/papers/jn-9-chem-a-shizhong-fin-2024/q1_c.png', '第1题选项C：雕琢玉器配图', 150);
+  setImg('chem9a_shizhong_fin_24_q1_d', 'assets/papers/jn-9-chem-a-shizhong-fin-2024/q1_d.png', '第1题选项D：手工剪纸配图', 150);
+  setImg('chem9a_shizhong_fin_24_q5', 'assets/papers/jn-9-chem-a-shizhong-fin-2024/q5.png', '第5题图：元素周期表碘单元格（53 I 碘 126.9）及碘原子、氯原子结构示意图', 280);
+  setImg('chem9a_shizhong_fin_24_q6', 'assets/papers/jn-9-chem-a-shizhong-fin-2024/q6.png', '第6题图：概念交叉关系韦恩图（相交圆X与Y）', 155);
+  setImg('chem9a_shizhong_fin_24_q10', 'assets/papers/jn-9-chem-a-shizhong-fin-2024/q10.png', '第10题图：一氧化碳还原氧化铁模拟工业炼铁实验装置图（标有CO、氧化铁、网罩、a、b、尾气处理）', 260);
+  setImg('chem9a_shizhong_fin_24_q11', 'assets/papers/jn-9-chem-a-shizhong-fin-2024/q11.png', '第11题图：氢气与氯气反应生成氯化氢的微观模拟示意图（甲、乙、丙及氢原子、氯原子图例）', 520);
+  setImg('chem9a_shizhong_fin_24_q12_a', 'assets/papers/jn-9-chem-a-shizhong-fin-2024/q12_a.png', '第12题选项A：5%过氧化氢加MnO₂与10%过氧化氢加Fe₂O₃对比实验装置图', 190);
+  setImg('chem9a_shizhong_fin_24_q12_b', 'assets/papers/jn-9-chem-a-shizhong-fin-2024/q12_b.png', '第12题选项B：硫在氧气与空气中燃烧对比实验装置图（瓶底盛氢氧化钠溶液）', 205);
+  setImg('chem9a_shizhong_fin_24_q12_c', 'assets/papers/jn-9-chem-a-shizhong-fin-2024/q12_c.png', '第12题选项C：铜片上白磷红磷与80℃热水中白磷探究燃烧条件装置图', 205);
+  setImg('chem9a_shizhong_fin_24_q12_d', 'assets/papers/jn-9-chem-a-shizhong-fin-2024/q12_d.png', '第12题选项D：托盘天平上NaCl溶液与KNO₃溶液混合实验装置图', 175);
+  setImg('chem9a_shizhong_fin_24_q13', 'assets/papers/jn-9-chem-a-shizhong-fin-2024/q13.png', '第13题图：Na₂CO₃和NH₄HCO₃溶解度曲线图（标有t₁至t₄及22、42、50）', 250);
+  setImg('chem9a_shizhong_fin_24_q17', 'assets/papers/jn-9-chem-a-shizhong-fin-2024/q17.png', '第17题图：（3）②用炉甘石制锌钡白的工艺流程图', 620);
+  setImg('chem9a_shizhong_fin_24_q18', 'assets/papers/jn-9-chem-a-shizhong-fin-2024/q18.png', '第18题图：（1）简易化学制氧机图1与实验室制气装置图2（A至E），及（3）铁丝在氧气中燃烧装置图', 640);
+  setImg('chem9a_shizhong_fin_24_q19', 'assets/papers/jn-9-chem-a-shizhong-fin-2024/q19.png', '第19题图：（2）固体混合物A成分探究实验流程图（步骤Ⅰ、Ⅱ及气体B、滤液C、沉淀D、滤液E、沉淀F）', 620);
+  setImg('chem9a_shizhong_fin_24_q20', 'assets/papers/jn-9-chem-a-shizhong-fin-2024/q20.png', '第20题图：（1）探究NaOH与稀盐酸反应实验流程（甲乙丙丁）及（3）沉淀质量与加入MgCl₂溶液质量关系曲线（标有A、B）', 620);
+
+  // #653 jn-9-math-a-shizhong-fin-2024 (33 PNGs)
+  setImg('math9a_shizhong_fin_24_q1',      'assets/papers/jn-9-math-a-shizhong-fin-2024/q1.png',      '第1题图：底部长方体与左上圆柱组合几何体及正面观察方向示意图', 180);
+  setImg('math9a_shizhong_fin_24_q1_a',    'assets/papers/jn-9-math-a-shizhong-fin-2024/q1_a.png',    '第1题选项A：左高右低组合矩形主视图', 135);
+  setImg('math9a_shizhong_fin_24_q1_b',    'assets/papers/jn-9-math-a-shizhong-fin-2024/q1_b.png',    '第1题选项B：右高左低组合矩形视图', 135);
+  setImg('math9a_shizhong_fin_24_q1_c',    'assets/papers/jn-9-math-a-shizhong-fin-2024/q1_c.png',    '第1题选项C：矩形内左侧含圆的俯视图', 145);
+  setImg('math9a_shizhong_fin_24_q1_d',    'assets/papers/jn-9-math-a-shizhong-fin-2024/q1_d.png',    '第1题选项D：居中凸起T形视图', 145);
+  setImg('math9a_shizhong_fin_24_q6',      'assets/papers/jn-9-math-a-shizhong-fin-2024/q6.png',      '第6题图：8×4单位正方形网格中的格点三角形△ABC示意图', 270);
+  setImg('math9a_shizhong_fin_24_q7',      'assets/papers/jn-9-math-a-shizhong-fin-2024/q7.png',      '第7题图：⊙O直径AB两侧圆周角点C、D示意图', 200);
+  setImg('math9a_shizhong_fin_24_q8',      'assets/papers/jn-9-math-a-shizhong-fin-2024/q8.png',      '第8题图：平面直角坐标系中光源P与木杆AB中心投影示意图', 260);
+  setImg('math9a_shizhong_fin_24_q9_a',    'assets/papers/jn-9-math-a-shizhong-fin-2024/q9_a.png',    '第9题选项A：直线过一二三象限与双曲线位于二四象限图象', 145);
+  setImg('math9a_shizhong_fin_24_q9_b',    'assets/papers/jn-9-math-a-shizhong-fin-2024/q9_b.png',    '第9题选项B：直线过一二四象限与双曲线位于一三象限图象', 145);
+  setImg('math9a_shizhong_fin_24_q9_c',    'assets/papers/jn-9-math-a-shizhong-fin-2024/q9_c.png',    '第9题选项C：直线过一三四象限与双曲线位于一三象限图象', 145);
+  setImg('math9a_shizhong_fin_24_q9_d',    'assets/papers/jn-9-math-a-shizhong-fin-2024/q9_d.png',    '第9题选项D：直线过一二四象限与双曲线位于二四象限图象', 150);
+  setImg('math9a_shizhong_fin_24_q12',     'assets/papers/jn-9-math-a-shizhong-fin-2024/q12.png',     '第12题图：以原点O为位似中心的位似三角形△ABC与△DEF示意图', 235);
+  setImg('math9a_shizhong_fin_24_q13',     'assets/papers/jn-9-math-a-shizhong-fin-2024/q13.png',     '第13题图：反比例函数y=k/x第一象限分支与阴影△ABP面积示意图', 220);
+  setImg('math9a_shizhong_fin_24_q14',     'assets/papers/jn-9-math-a-shizhong-fin-2024/q14.png',     '第14题图：对称轴为x=-1且过点(-5,0)的开口向下抛物线示意图', 235);
+  setImg('math9a_shizhong_fin_24_q15',     'assets/papers/jn-9-math-a-shizhong-fin-2024/q15.png',     '第15题图：半径2cm圆形纸片沿AB、BC翻折均过圆心O的阴影面积示意图', 210);
+  setImg('math9a_shizhong_fin_24_q16',     'assets/papers/jn-9-math-a-shizhong-fin-2024/q16.png',     '第16题图：四边形ABCD中以AC为斜边作Rt△ACD求BD最大时D到BC距离示意图', 260);
+  setImg('math9a_shizhong_fin_24_q16_ans', 'assets/papers/jn-9-math-a-shizhong-fin-2024/q16_ans.png', '第16题参考图解：以AB为斜边构造Rt△ABE证手拉手相似及B、E、D共线作DF⊥BC示意图', 460);
+  setImg('math9a_shizhong_fin_24_q18',     'assets/papers/jn-9-math-a-shizhong-fin-2024/q18.png',     '第18题图：△ABC中点D、E分别在AB、AC边上的相似三角形示意图', 230);
+  setImg('math9a_shizhong_fin_24_q19',     'assets/papers/jn-9-math-a-shizhong-fin-2024/q19.png',     '第19题图：用撬棍撬动石头实物与动力、阻力、动力臂、阻力臂杠杆示意图', 280);
+  setImg('math9a_shizhong_fin_24_q20',     'assets/papers/jn-9-math-a-shizhong-fin-2024/q20.png',     '第20题图：车站四个出入闸口A、B、C、D示意图', 320);
+  setImg('math9a_shizhong_fin_24_q20_ans', 'assets/papers/jn-9-math-a-shizhong-fin-2024/q20_ans.png', '第20题参考图解：两名乘客先后通过A、B、C、D四个闸口的16种等可能结果树状图', 440);
+  setImg('math9a_shizhong_fin_24_q21',     'assets/papers/jn-9-math-a-shizhong-fin-2024/q21.png',     '第21题图：沿斜坡DE仰角30°测量大楼AB顶部旗杆AC高度示意图', 290);
+  setImg('math9a_shizhong_fin_24_q21_ans', 'assets/papers/jn-9-math-a-shizhong-fin-2024/q21_ans.png', '第21题参考图解：过点E作EH⊥BC构造矩形GEHB与Rt△CEH求旗杆高度示意图', 290);
+  setImg('math9a_shizhong_fin_24_q22',     'assets/papers/jn-9-math-a-shizhong-fin-2024/q22.png',     '第22题图：Rt△ABC中以OB为半径的⊙O与AC相切于点D示意图', 250);
+  setImg('math9a_shizhong_fin_24_q22_ans', 'assets/papers/jn-9-math-a-shizhong-fin-2024/q22_ans.png', '第22题参考图解：连接辅助半径OD证OD∥BC及BD平分∠ABC示意图', 240);
+  setImg('math9a_shizhong_fin_24_q23',     'assets/papers/jn-9-math-a-shizhong-fin-2024/q23.png',     '第23题图1正方形硬纸板四角裁剪与图2长方体形无盖盒子示意图', 420);
+  setImg('math9a_shizhong_fin_24_q24',     'assets/papers/jn-9-math-a-shizhong-fin-2024/q24.png',     '第24题图1、图2与备用图：双曲线y=k/x与平行坐标轴线段围成区域W整点示意图', 560);
+  setImg('math9a_shizhong_fin_24_q24_ans', 'assets/papers/jn-9-math-a-shizhong-fin-2024/q24_ans.png', '第24题参考图解：定点B(5,4)所围区域W内15个整点分布示意图', 260);
+  setImg('math9a_shizhong_fin_24_q25',     'assets/papers/jn-9-math-a-shizhong-fin-2024/q25.png',     '第25题图1至图3：手拉手全等、30°直角三角形相似及C与M重合旋转示意图', 560);
+  setImg('math9a_shizhong_fin_24_q25_ans', 'assets/papers/jn-9-math-a-shizhong-fin-2024/q25_ans.png', '第25题参考图解：点C与点M重合时位于线段BD上及BD延长线上两种旋转情况示意图', 520);
+  setImg('math9a_shizhong_fin_24_q26',     'assets/papers/jn-9-math-a-shizhong-fin-2024/q26.png',     '第26题主图及备用图1、备用图2：抛物线y=x²+bx+c对称轴x=2与交点A、B、C示意图', 560);
+  setImg('math9a_shizhong_fin_24_q26_ans', 'assets/papers/jn-9-math-a-shizhong-fin-2024/q26_ans.png', '第26题参考图解：（2）作BD⊥x轴构全等求点P与（3）线段PQ顺时针旋转90°两种情形示意图', 560);
+
+  // #654 jn-9-phy-a-shizhong-fin-2024 (34 PNGs)
+  setImg('phy9a_shizhong_fin_24_q1_a',     'assets/papers/jn-9-phy-a-shizhong-fin-2024/q1_a.png',     '第1题选项A：橡胶手套实物图', 145);
+  setImg('phy9a_shizhong_fin_24_q1_b',     'assets/papers/jn-9-phy-a-shizhong-fin-2024/q1_b.png',     '第1题选项B：LED灯珠实物图', 165);
+  setImg('phy9a_shizhong_fin_24_q1_c',     'assets/papers/jn-9-phy-a-shizhong-fin-2024/q1_c.png',     '第1题选项C：双掷开关实物图', 170);
+  setImg('phy9a_shizhong_fin_24_q1_d',     'assets/papers/jn-9-phy-a-shizhong-fin-2024/q1_d.png',     '第1题选项D：导线实物图', 165);
+  setImg('phy9a_shizhong_fin_24_q3',       'assets/papers/jn-9-phy-a-shizhong-fin-2024/q3.png',       '第3题图：白天与夜晚陆地和海面之间空气流动情况示意图', 360);
+  setImg('phy9a_shizhong_fin_24_q5',       'assets/papers/jn-9-phy-a-shizhong-fin-2024/q5.png',       '第5题图：某用电器输入电能、大部分输出机械能和小部分输出内能的能量流向示意图', 420);
+  setImg('phy9a_shizhong_fin_24_q6',       'assets/papers/jn-9-phy-a-shizhong-fin-2024/q6.png',       '第6题图：由电源、开关S₁、S₂、灯泡L₁、L₂及甲乙两电表组成的实物电路图', 340);
+  setImg('phy9a_shizhong_fin_24_q7_a',     'assets/papers/jn-9-phy-a-shizhong-fin-2024/q7_a.png',     '第7题选项A：幼童将手指塞进墙壁插座示意图', 155);
+  setImg('phy9a_shizhong_fin_24_q7_b',     'assets/papers/jn-9-phy-a-shizhong-fin-2024/q7_b.png',     '第7题选项B：高压线下放风筝示意图', 155);
+  setImg('phy9a_shizhong_fin_24_q7_c',     'assets/papers/jn-9-phy-a-shizhong-fin-2024/q7_c.png',     '第7题选项C：湿手拔插头示意图', 155);
+  setImg('phy9a_shizhong_fin_24_q7_d',     'assets/papers/jn-9-phy-a-shizhong-fin-2024/q7_d.png',     '第7题选项D：冰箱金属外壳接地示意图', 195);
+  setImg('phy9a_shizhong_fin_24_q9',       'assets/papers/jn-9-phy-a-shizhong-fin-2024/q9.png',       '第9题图：磁化缝衣针放在水中漂浮树叶上制成的自制指南针示意图', 180);
+  setImg('phy9a_shizhong_fin_24_q10_stem', 'assets/papers/jn-9-phy-a-shizhong-fin-2024/q10_stem.png', '第10题题干图：家用电热器220V电源及加热电阻丝R₁、R₂与1、2、3、4接线柱结构图', 280);
+  setImg('phy9a_shizhong_fin_24_q10_a',    'assets/papers/jn-9-phy-a-shizhong-fin-2024/q10_a.png',    '第10题选项A：接线柱2与3相连方式图', 135);
+  setImg('phy9a_shizhong_fin_24_q10_b',    'assets/papers/jn-9-phy-a-shizhong-fin-2024/q10_b.png',    '第10题选项B：接线柱1与3相连方式图', 135);
+  setImg('phy9a_shizhong_fin_24_q10_c',    'assets/papers/jn-9-phy-a-shizhong-fin-2024/q10_c.png',    '第10题选项C：接线柱1与4、2与3相连方式图', 135);
+  setImg('phy9a_shizhong_fin_24_q10_d',    'assets/papers/jn-9-phy-a-shizhong-fin-2024/q10_d.png',    '第10题选项D：接线柱1与3、4与2相连方式图', 135);
+  setImg('phy9a_shizhong_fin_24_q12',      'assets/papers/jn-9-phy-a-shizhong-fin-2024/q12.png',      '第12题图：围炉煮茶实景照片', 240);
+  setImg('phy9a_shizhong_fin_24_q14',      'assets/papers/jn-9-phy-a-shizhong-fin-2024/q14.png',      '第14题图：探究电流与电压、电阻关系电路图（含开关S、电流表A、定值电阻R、电压表V与滑动变阻器R′）', 280);
+  setImg('phy9a_shizhong_fin_24_q15',      'assets/papers/jn-9-phy-a-shizhong-fin-2024/q15.png',      '第15题图：高铁烟雾报警器简化原理图甲与光敏电阻阻值随光照强度E变化关系图乙', 560);
+  setImg('phy9a_shizhong_fin_24_q16',      'assets/papers/jn-9-phy-a-shizhong-fin-2024/q16.png',      '第16题图：电子式电能表表盘（示数056378，即5637.8kW·h）', 220);
+  setImg('phy9a_shizhong_fin_24_q17',      'assets/papers/jn-9-phy-a-shizhong-fin-2024/q17.png',      '第17题图：《天工开物》记载的“透火焙干”造纸工序古籍插图', 220);
+  setImg('phy9a_shizhong_fin_24_q19',      'assets/papers/jn-9-phy-a-shizhong-fin-2024/q19.png',      '第19题图：垃圾填埋沼气发电能量转化流程图（①→沼气燃烧→②→汽轮机→③→发电机→电能）', 620);
+  setImg('phy9a_shizhong_fin_24_q20',      'assets/papers/jn-9-phy-a-shizhong-fin-2024/q20.png',      '第20题图：直流电铃工作原理图（含电源、开关、U形电磁铁A端、弹性片、衔铁与铃碗）', 250);
+  setImg('phy9a_shizhong_fin_24_q21_ans',  'assets/papers/jn-9-phy-a-shizhong-fin-2024/q21_ans.png',  '第21题参考作图：感应开关S₁与投币开关S₂并联后再与供水电动机M串联接入两脚插头电源电路图', 300);
+  setImg('phy9a_shizhong_fin_24_q22',      'assets/papers/jn-9-phy-a-shizhong-fin-2024/q22.png',      '第22题图：墙壁带开关三孔插座面板实景图甲与待连接家庭电路图乙', 560);
+  setImg('phy9a_shizhong_fin_24_q22_ans',  'assets/papers/jn-9-phy-a-shizhong-fin-2024/q22_ans.png',  '第22题参考作图：火线经开关控插座右孔、零线接插座左孔、地线接插座上孔的完整家庭电路图', 380);
+  setImg('phy9a_shizhong_fin_24_q24',      'assets/papers/jn-9-phy-a-shizhong-fin-2024/q24.png',      '第24题图：USB电热杯垫内部简化电路图甲（5V、S₁、S₂、R₁、R₂）与实物图乙', 460);
+  setImg('phy9a_shizhong_fin_24_q25',      'assets/papers/jn-9-phy-a-shizhong-fin-2024/q25.png',      '第25题图：超声波加湿器实物图甲与内部湿度监测装置简化电路图乙（R₀与湿敏电阻R串联）', 440);
+  setImg('phy9a_shizhong_fin_24_q26',      'assets/papers/jn-9-phy-a-shizhong-fin-2024/q26.png',      '第26题图：探究水沸腾前后温度变化实验装置图甲、温度计示数图乙（94℃）及空白温度—时间方格纸图丙', 580);
+  setImg('phy9a_shizhong_fin_24_q26_ans',  'assets/papers/jn-9-phy-a-shizhong-fin-2024/q26_ans.png',  '第26(4)题参考作图：0～8min水沸腾前后温度—时间描点及平滑曲线图（沸点98℃）', 320);
+  setImg('phy9a_shizhong_fin_24_q27',      'assets/papers/jn-9-phy-a-shizhong-fin-2024/q27.png',      '第27题图：伏安法测电阻待连实物图甲、电流表表盘示数图乙（0.28A）及误差分析电路图丙', 620);
+  setImg('phy9a_shizhong_fin_24_q27_ans',  'assets/papers/jn-9-phy-a-shizhong-fin-2024/q27_ans.png',  '第27(1)题参考作图：电压表“−”接线柱接Rx左端、电流表“−”接线柱接Rx右端的完整实物连接图', 340);
+  setImg('phy9a_shizhong_fin_24_q28',      'assets/papers/jn-9-phy-a-shizhong-fin-2024/q28.png',      '第28题图：探究产生感应电流实验装置图甲（蹄形磁体、导体棒ab、灵敏电流计、开关）及条形磁铁靠近轻质铝环图乙', 480);
+
+  // #655 jn-9-eng-a-shizhong-fin-2024 (10 PNGs)
+  setImg('eng9a_shizhong_fin_24_q43_a', 'assets/papers/jn-9-eng-a-shizhong-fin-2024/q43_a.png', '第43题选项A原卷插图：中国传统“福”字剪纸图案', 160);
+  setImg('eng9a_shizhong_fin_24_q43_b', 'assets/papers/jn-9-eng-a-shizhong-fin-2024/q43_b.png', '第43题选项B原卷插图：中国传统皮影戏表演人物', 160);
+  setImg('eng9a_shizhong_fin_24_q43_c', 'assets/papers/jn-9-eng-a-shizhong-fin-2024/q43_c.png', '第43题选项C原卷插图：中国传统沙燕风筝', 160);
+  setImg('eng9a_shizhong_fin_24_q43_d', 'assets/papers/jn-9-eng-a-shizhong-fin-2024/q43_d.png', '第43题选项D原卷插图：中国传统青花龙纹瓷瓶', 160);
+  setImg('eng9a_shizhong_fin_24_read_b', 'assets/papers/jn-9-eng-a-shizhong-fin-2024/read_b.png', '阅读理解B篇原卷配图：Teamwork 团队合作四种方法思维导图（Discussion groups / Communication / Taking different roles / Commitment and compromise）', 620);
+  setImg('eng9a_shizhong_fin_24_q76', 'assets/papers/jn-9-eng-a-shizhong-fin-2024/q76.png', '第76题情境运用原卷配图：伴随音乐音符跳舞的女孩', 200);
+  setImg('eng9a_shizhong_fin_24_q77', 'assets/papers/jn-9-eng-a-shizhong-fin-2024/q77.png', '第77题情境运用原卷配图：海滩上坐着观海赏帆船的人们', 220);
+  setImg('eng9a_shizhong_fin_24_q78', 'assets/papers/jn-9-eng-a-shizhong-fin-2024/q78.png', '第78题情境运用原卷配图：玩具小火车', 220);
+  setImg('eng9a_shizhong_fin_24_q79', 'assets/papers/jn-9-eng-a-shizhong-fin-2024/q79.png', '第79题情境运用原卷配图：“禁止拍照”警示标志', 200);
+  setImg('eng9a_shizhong_fin_24_q80', 'assets/papers/jn-9-eng-a-shizhong-fin-2024/q80.png', '第80题情境运用原卷配图：身穿西装打领带的男子', 200);
+
+  // #657 jn-9-chem-a-huaiyin-fin-2024 (16 PNGs)
+  setImg('chem9a_huaiyin_fin_24_q1_a', 'assets/papers/jn-9-chem-a-huaiyin-fin-2024/q1_a.png', '第1题选项A：燃放烟花配图', 150);
+  setImg('chem9a_huaiyin_fin_24_q1_b', 'assets/papers/jn-9-chem-a-huaiyin-fin-2024/q1_b.png', '第1题选项B：篝火燃烧配图', 150);
+  setImg('chem9a_huaiyin_fin_24_q1_c', 'assets/papers/jn-9-chem-a-huaiyin-fin-2024/q1_c.png', '第1题选项C：冰雪融化配图', 150);
+  setImg('chem9a_huaiyin_fin_24_q1_d', 'assets/papers/jn-9-chem-a-huaiyin-fin-2024/q1_d.png', '第1题选项D：葡萄酿酒配图', 150);
+  setImg('chem9a_huaiyin_fin_24_q4_a', 'assets/papers/jn-9-chem-a-huaiyin-fin-2024/q4_a.png', '第4题选项A：手握试管导管浸入水中检查装置气密性操作图', 150);
+  setImg('chem9a_huaiyin_fin_24_q4_b', 'assets/papers/jn-9-chem-a-huaiyin-fin-2024/q4_b.png', '第4题选项B：酒精灯加热试管中液体操作图', 150);
+  setImg('chem9a_huaiyin_fin_24_q4_c', 'assets/papers/jn-9-chem-a-huaiyin-fin-2024/q4_c.png', '第4题选项C：燃着的木条伸入集气瓶中验满CO₂操作图', 155);
+  setImg('chem9a_huaiyin_fin_24_q4_d', 'assets/papers/jn-9-chem-a-huaiyin-fin-2024/q4_d.png', '第4题选项D：将水倒入浓硫酸稀释浓硫酸操作图', 155);
+  setImg('chem9a_huaiyin_fin_24_q6',   'assets/papers/jn-9-chem-a-huaiyin-fin-2024/q6.png',   '第6题图：锂原子结构示意图（+3，2、1）及元素周期表锂单元格（3 Li 锂 6.941）', 240);
+  setImg('chem9a_huaiyin_fin_24_q10',  'assets/papers/jn-9-chem-a-huaiyin-fin-2024/q10.png',  '第10题图：实验室探究铁生锈条件的对比实验设计（甲干燥剂与空气、乙植物油与蒸馏水、丙蒸馏水、丁食盐溶液）', 520);
+  setImg('chem9a_huaiyin_fin_24_q11',  'assets/papers/jn-9-chem-a-huaiyin-fin-2024/q11.png',  '第11题图：氨气与氟气在一定条件下反应的微观模拟示意图及原子图例（氢原子、氟原子、氮原子）', 560);
+  setImg('chem9a_huaiyin_fin_24_q16',  'assets/papers/jn-9-chem-a-huaiyin-fin-2024/q16.png',  '第16题图：（2）2023年济南（泉城）马拉松赛事海报与锌合金奖牌实景图', 460);
+  setImg('chem9a_huaiyin_fin_24_q17',  'assets/papers/jn-9-chem-a-huaiyin-fin-2024/q17.png',  '第17题图：（1）我国首次载人飞行任务成功二十周年纪念邮票与（2）工业上合成NH₃的工艺流程图', 620);
+  setImg('chem9a_huaiyin_fin_24_q18',  'assets/papers/jn-9-chem-a-huaiyin-fin-2024/q18.png',  '第18题图：（1）实验室常见气体制备、净化和收集仪器A～F与（2）验证混合气体（CO、CO₂和H₂O）存在实验装置A～E', 640);
+  setImg('chem9a_huaiyin_fin_24_q19',  'assets/papers/jn-9-chem-a-huaiyin-fin-2024/q19.png',  '第19题图：（2）固体混合物成分探究实验流程图（步骤Ⅰ、Ⅱ及气体A、无色溶液B、沉淀C、溶液D、沉淀E）', 620);
+  setImg('chem9a_huaiyin_fin_24_q20',  'assets/papers/jn-9-chem-a-huaiyin-fin-2024/q20.png',  '第20题图：（1）探究CO₂与NaOH是否反应的实验一、实验二装置图与（2）生成沉淀质量随加入Ba(OH)₂溶液质量变化曲线图（标有A点100g、B点120g）', 620);
+
+  // #658 jn-9-math-a-huaiyin-fin-2024 (24 PNGs)
+  setImg('math9a_huaiyin_fin_24_q2',      'assets/papers/jn-9-math-a-huaiyin-fin-2024/q2.png',      '第2题图：⊙O及圆上三点B、C、D示意图', 185);
+  setImg('math9a_huaiyin_fin_24_q5',      'assets/papers/jn-9-math-a-huaiyin-fin-2024/q5.png',      '第5题图：矩形ABCD倒水水杯截面及水面深度BF示意图', 210);
+  setImg('math9a_huaiyin_fin_24_q6',      'assets/papers/jn-9-math-a-huaiyin-fin-2024/q6.png',      '第6题图：中国结实物图及菱形ABCD与EF⊥AB示意图', 340);
+  setImg('math9a_huaiyin_fin_24_q8',      'assets/papers/jn-9-math-a-huaiyin-fin-2024/q8.png',      '第8题图：翻花绳情境图及抽象矩形ABCD中平行线与∠1、∠2、∠3示意图', 380);
+  setImg('math9a_huaiyin_fin_24_q9',      'assets/papers/jn-9-math-a-huaiyin-fin-2024/q9.png',      '第9题图：高铁转向实景及圆曲线起点A、终点B、交点C与转角α示意图', 540);
+  setImg('math9a_huaiyin_fin_24_q12',     'assets/papers/jn-9-math-a-huaiyin-fin-2024/q12.png',     '第12题图：反比例函数y=3/x图象上点P作PA⊥x轴所得△PAO示意图', 225);
+  setImg('math9a_huaiyin_fin_24_q13',     'assets/papers/jn-9-math-a-huaiyin-fin-2024/q13.png',     '第13题图：圆形纸片沿虚线剪出最大正六边形纸片示意图', 240);
+  setImg('math9a_huaiyin_fin_24_q14',     'assets/papers/jn-9-math-a-huaiyin-fin-2024/q14.png',     '第14题图：矩形ABCD中以B为圆心BF为半径作圆弧交AD于G示意图', 215);
+  setImg('math9a_huaiyin_fin_24_q15',     'assets/papers/jn-9-math-a-huaiyin-fin-2024/q15.png',     '第15题图：一次性纸杯及矩形纸条紧贴杯口测量直径示意图', 500);
+  setImg('math9a_huaiyin_fin_24_q16',     'assets/papers/jn-9-math-a-huaiyin-fin-2024/q16.png',     '第16题图：京剧脸谱图案及坐标系中半圆与抛物线组成的封闭图形G', 380);
+  setImg('math9a_huaiyin_fin_24_q18',     'assets/papers/jn-9-math-a-huaiyin-fin-2024/q18.png',     '第18题图：Rt△ABC（∠C=90°）示意图', 210);
+  setImg('math9a_huaiyin_fin_24_q19',     'assets/papers/jn-9-math-a-huaiyin-fin-2024/q19.png',     '第19题图：△ABC中D为AB上一点并连接CD示意图', 215);
+  setImg('math9a_huaiyin_fin_24_q20',     'assets/papers/jn-9-math-a-huaiyin-fin-2024/q20.png',     '第20题图：平面直角坐标系网格中的△ABC', 265);
+  setImg('math9a_huaiyin_fin_24_q20_ans', 'assets/papers/jn-9-math-a-huaiyin-fin-2024/q20_ans.png', '第20题参考图解：以点B为位似中心所作位似三角形△A₁BC₁', 285);
+  setImg('math9a_huaiyin_fin_24_q21',     'assets/papers/jn-9-math-a-huaiyin-fin-2024/q21.png',     '第21题图：古代水碓实物图（图1）及碓杆与支柱几何示意图（图2）', 520);
+  setImg('math9a_huaiyin_fin_24_q21_ans', 'assets/papers/jn-9-math-a-huaiyin-fin-2024/q21_ans.png', '第21题参考图解：过A作AC⊥OM、过B′作B′D⊥OM辅助线示意图', 260);
+  setImg('math9a_huaiyin_fin_24_q23',     'assets/papers/jn-9-math-a-huaiyin-fin-2024/q23.png',     '第23题图：⊙O直径AB延长线上点C与切线CD及圆上点D、E示意图', 300);
+  setImg('math9a_huaiyin_fin_24_q23_ans', 'assets/papers/jn-9-math-a-huaiyin-fin-2024/q23_ans.png', '第23题参考图解：连接半径OD证明OD⊥CD辅助线示意图', 295);
+  setImg('math9a_huaiyin_fin_24_q24',     'assets/papers/jn-9-math-a-huaiyin-fin-2024/q24.png',     '第24题图：串联调光电路图及函数y=12/(x+2)作图网格', 480);
+  setImg('math9a_huaiyin_fin_24_q24_ans', 'assets/papers/jn-9-math-a-huaiyin-fin-2024/q24_ans.png', '第24题参考图解：函数y=12/(x+2)(x≥0)图象及与直线y=-3/2x+6交点示意图', 520);
+  setImg('math9a_huaiyin_fin_24_q25',     'assets/papers/jn-9-math-a-huaiyin-fin-2024/q25.png',     '第25题图：二次函数与直线CD（图1）及旋转所得抛物线G与直线AB（图2）', 560);
+  setImg('math9a_huaiyin_fin_24_q25_ans', 'assets/papers/jn-9-math-a-huaiyin-fin-2024/q25_ans.png', '第25题参考图解：线段CM上下平移极限（左）及旋转转化求△ABP面积最值（右）', 540);
+  setImg('math9a_huaiyin_fin_24_q26',     'assets/papers/jn-9-math-a-huaiyin-fin-2024/q26.png',     '第26题图：矩形ABCD与旋转所作矩形AEFG（图1、图2、图3）', 620);
+  setImg('math9a_huaiyin_fin_24_q26_ans', 'assets/papers/jn-9-math-a-huaiyin-fin-2024/q26_ans.png', '第26题参考图解：（2）作FM⊥BE辅助线（左）与（3）旋转构造相似求最值（右）', 580);
+
+  // #660 jn-9-eng-a-huaiyin-fin-2024 (6 PNGs)
+  setImg('eng9a_huaiyin_fin_24_read_b', 'assets/papers/jn-9-eng-a-huaiyin-fin-2024/read_b.png', '阅读理解B篇柱状图：Feedback of the students\' favorite group（School postcards 10%、Chinese paintings 25%、Reusable bags 50%、Homemade snacks 15%）', 500);
+  setImg('eng9a_huaiyin_fin_24_q76',    'assets/papers/jn-9-eng-a-huaiyin-fin-2024/q76.png',    '第76题情景运用配图：乌云与下落雨滴的雨天天气图标', 200);
+  setImg('eng9a_huaiyin_fin_24_q77',    'assets/papers/jn-9-eng-a-huaiyin-fin-2024/q77.png',    '第77题情景运用配图：戴医帽穿白大褂的医生形象', 200);
+  setImg('eng9a_huaiyin_fin_24_q78',    'assets/papers/jn-9-eng-a-huaiyin-fin-2024/q78.png',    '第78题情景运用配图：Tony 过去（Past）偏瘦与现在（Now）发胖对比图', 200);
+  setImg('eng9a_huaiyin_fin_24_q79',    'assets/papers/jn-9-eng-a-huaiyin-fin-2024/q79.png',    '第79题情景运用配图：筷子夹取的一盘饺子与蘸料碟', 200);
+  setImg('eng9a_huaiyin_fin_24_q80',    'assets/papers/jn-9-eng-a-huaiyin-fin-2024/q80.png',    '第80题情景运用配图：伴随音符翩翩起舞的女孩 Julia', 200);
+
+  // #661 jn-9-cn-a-huaiyin-fin-2024 (3 PNGs)
+  setImg('cn9a_huaiyin_fin_24_m1_hanzi',   'assets/papers/jn-9-cn-a-huaiyin-fin-2024/m1_hanzi.png',   '四（一）材料一：汉字的演变过程示意图（实物鱼→甲骨文→金文→小篆→隶书→楷书→草书→行书）', 640);
+  setImg('cn9a_huaiyin_fin_24_q19_posters', 'assets/papers/jn-9-cn-a-huaiyin-fin-2024/q19_posters.png', '第19题三幅“五一”劳动节黑板报大字标题设计图（图1印刷体与创意体结合、图2手写体、图3劳动工具创意体）', 640);
+  setImg('cn9a_huaiyin_fin_24_q20_flow',    'assets/papers/jn-9-cn-a-huaiyin-fin-2024/q20_flow.png',    '第20题《二十岁的李响》双线结构故事情节梳理示意图（明线“我”的生活①→②，暗线③④→⑤，汇入李响长眠在南泥湾）', 620);
 })();
