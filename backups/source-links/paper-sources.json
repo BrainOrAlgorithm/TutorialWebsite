@@ -8427,5 +8427,139 @@
         "sourceUrls":  [
                            "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、燕山中学2024-2025九上10月月考化学试题.pdf"
                        ]
+    },
+    {
+        "index":  620,
+        "id":  "jn-9-phy-a-quanjing-dec-2024",
+        "title":  "2024年12月济南市市中区泉景中学九年级上学期12月月考物理真题卷（2024-2025学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-phy-a-quanjing-dec-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南泉景中学2024-2025学年上学期九年级12月月考物理试题.pdf"
+                       ]
+    },
+    {
+        "index":  621,
+        "id":  "jn-9-eng-a-quanjing-dec-2024",
+        "title":  "2024年12月济南市市中区泉景中学九年级上学期12月月考英语真题卷（2024-2025学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-eng-a-quanjing-dec-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南泉景中学2024-2025学年九年级上学期12月月考英语试题.pdf"
+                       ]
+    },
+    {
+        "index":  622,
+        "id":  "jn-9-math-a-quanjing-dec-2024",
+        "title":  "2024年12月济南市市中区泉景中学九年级上学期12月月考数学真题卷（2024-2025学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-math-a-quanjing-dec-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南泉景中学2024—2025学年上学期12月月考九年级数学试题.pdf"
+                       ]
+    },
+    {
+        "index":  623,
+        "id":  "jn-9-math-a-yanshan-oct-2024",
+        "title":  "2024年10月济南市历下区燕山中学九年级上学期10月月考数学真题卷（2024-2025学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-math-a-yanshan-oct-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、燕山中学2024-2025九上10月月考数学试题.pdf"
+                       ]
+    },
+    {
+        "index":  624,
+        "id":  "jn-9-phy-a-yanshan-oct-2024",
+        "title":  "2024年10月济南市历下区燕山中学九年级上学期10月月考物理真题卷（2024-2025学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-phy-a-yanshan-oct-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、燕山中学2024-2025九上10月月考物理试题.pdf"
+                       ]
+    },
+    {
+        "index":  625,
+        "id":  "jn-9-cn-a-yanshan-oct-2024",
+        "title":  "2024年10月济南市历下区燕山中学九年级上学期10月月考语文真题卷（2024-2025学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-cn-a-yanshan-oct-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、燕山中学2024-2025九上10月月考语文试题.pdf"
+                       ]
+    },
+    {
+        "index":  626,
+        "id":  "jn-9-chem-a-lixia-fin-2024",
+        "title":  "2024年1月济南市历下区九年级上学期期末化学真题卷（2023-2024学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-chem-a-lixia-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历下区化学期末.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历下区化学期末解析.pdf"
+                       ]
+    },
+    {
+        "index":  627,
+        "id":  "jn-9-hist-a-lixia-fin-2024",
+        "title":  "2024年1月济南市历下区九年级上学期期末历史真题卷（2023-2024学年）",
+        "subject":  "历史",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-hist-a-lixia-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历下区历史期末.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历下区历史期末解析.pdf"
+                       ]
+    },
+    {
+        "index":  628,
+        "id":  "jn-9-cn-a-lixia-fin-2024",
+        "title":  "2024年1月济南市历下区九年级上学期期末语文真题卷（2023-2024学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-cn-a-lixia-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历下区语文期末.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历下区语文期末解析.pdf"
+                       ]
+    },
+    {
+        "index":  629,
+        "id":  "jn-9-daofa-a-lixia-fin-2024",
+        "title":  "2024年1月济南市历下区九年级上学期期末道德与法治真题卷（2023-2024学年）",
+        "subject":  "道法",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-daofa-a-lixia-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历下区道法期末.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历下区道法期末解析.pdf"
+                       ]
     }
 ]
