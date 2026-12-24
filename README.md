@@ -23,7 +23,8 @@ node tools/build_pages.js
 | 文件 | 作用 |
 | --- | --- |
 | `index.html` `app.js` | 首页、专项练习、济南学府、错题本、我的、网址路由 |
-| `schools-view.js` `data/schools.js` | 济南学府（主八区初中档案 + 官方精准 3D 交互地图，按需懒加载） |
+| `schools-view.js` `data/schools.js` | 济南初中学府（主八区 220 所初中档案 + 官方精准 3D 交互地图，按需懒加载） |
+| `highschools-view.js` `data/highschools.js` | 济南高中学府（独立分版，58 所主八区高中 + 2024–2026 官方分数线/位次 + 初升高路径参考仪，按需懒加载） |
 | `exam-engine.js` | 试卷页：作答、批改、解析、成绩、模拟考试、Word 导出 |
 | `paper-core.js` | 试卷数据整理、配图对应、标点排版 |
 | `qc-data.js` | 按需加载试卷与配图 |

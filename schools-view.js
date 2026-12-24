@@ -67,7 +67,7 @@
     sort: "heat", n: PAGE, map3d: true, mapScope: "all", focusId: ""
   };
   let DATA = null, GEO = null, LIST = [], BY_ID = new Map(), PAPER_CACHE = new Map(), DIST_PAPERS = null;
-  let bound = false, rootEl = null, curId = "";
+  let bound = false, rootEl = null, curId = "", activeSub = "";
 
   const paperDs = (p) => (Array.isArray(p.districts) && p.districts.length ? p.districts : String(p.district || "").split(/[\/、&·，,]+/)).map((d) => {
     const v = String(d).trim();
@@ -641,12 +641,14 @@
       <b>初中学段专版</b>
       <i>济南主八区 · ${juniorAll.length} 所</i>
     </div>`;
+    const modeTabs = window.QCHighSchools ? window.QCHighSchools.topTabsHTML("junior") : "";
 
     el.innerHTML = `<div class="page-t sc-page-t">
         <div>
           <div class="sc-title-row"><h1>济南初中学府</h1>${stageBadge}</div>
           <p>聚焦济南历下、市中、槐荫、天桥、历城、高新、章丘、长清 ${distCount} 大核心区全部初中学校（小学、高中独立分版），配官方精准 3D 区域地图，按综合关注度与办学梯度通透呈现。</p>
         </div>
+        ${modeTabs}
       </div>
       <div class="stats sc-stats">
         <div><b>${juniorAll.length}</b><span>收录初中学府</span></div>
@@ -781,6 +783,8 @@
         </section>
       </div>
 
+      <div id="scJuniorBridge"></div>
+
       ${sp.length ? `<section class="sc-papers-sec">
         <div class="sc-sec-top"><h2 class="sec-h">本校历年真题<small>${sp.length} 套</small></h2><a class="btn-link" href="${qLinkSchool}">在题库中筛选全部 →</a></div>
         <ul class="plist">${sp.slice(0, 8).map(paperMiniRow).join("")}</ul>
@@ -798,6 +802,12 @@
 
       ${disclaimerHTML()}`;
     document.title = `${sc.name} - 济南学府 - 泉城题库`;
+    if (window.QCHighSchools) {
+      window.QCHighSchools.ensureLoaded().then(() => {
+        const box = el.querySelector("#scJuniorBridge");
+        if (box && curId === sc.id) box.innerHTML = window.QCHighSchools.juniorBridgeCardHTML(sc);
+      }).catch(() => {});
+    }
   }
 
   function refreshAtlas() {
@@ -857,6 +867,14 @@
     });
     document.addEventListener("click", (e) => {
       if (!rootEl || !rootEl.contains(e.target)) return;
+      if (activeSub) {
+        const locBtn = e.target.closest("button[data-sc-locate]");
+        if (locBtn) {
+          e.preventDefault(); e.stopPropagation();
+          location.hash = `#/schools/${encodeURIComponent(locBtn.dataset.scLocate)}`;
+        }
+        return;
+      }
       const pinEl = e.target.closest("[data-map-pin]");
       if (pinEl && !curId) {
         e.preventDefault();
@@ -918,11 +936,15 @@
     });
   }
 
-  async function render(el, schoolId, queryStr) {
+  async function render(el, subPath, queryStr) {
     rootEl = el;
-    curId = schoolId || "";
+    const rawSub = String(subPath || "").replace(/^\/+|\/+$/g, "");
+    const isHS = rawSub === "hs" || rawSub.startsWith("hs/");
+    const isPath = rawSub === "path";
+    activeSub = isHS ? "hs" : (isPath ? "path" : "");
+    curId = (!isHS && !isPath) ? rawSub : "";
     bindEvents();
-    if (queryStr) {
+    if (!isHS && !isPath && queryStr) {
       const p = new URLSearchParams(queryStr);
       if (p.has("d")) { S.district = p.get("d") || ""; S.focusId = ""; }
       if (p.has("q")) S.q = p.get("q") || "";
@@ -931,7 +953,7 @@
       S.n = PAGE;
     }
     if (!DATA) {
-      el.innerHTML = `<div class="page-t"><div><h1>济南学府</h1><p>正在加载全济南初中学府档案与 3D 区域地图…</p></div></div><div class="x-load"><i></i></div>`;
+      el.innerHTML = `<div class="page-t"><div><h1>济南学府</h1><p>正在加载济南主八区学府档案与 3D 区域地图…</p></div></div><div class="x-load"><i></i></div>`;
       try {
         const raw = await D.schools();
         ingestData(raw);
@@ -941,9 +963,33 @@
       }
     }
     if (rootEl !== el) return;
+    if (isHS && window.QCHighSchools) {
+      const hsId = rawSub.startsWith("hs/") ? rawSub.slice(3) : "";
+      return window.QCHighSchools.render(el, hsId ? "detail" : "list", hsId, queryStr);
+    }
+    if (isPath && window.QCHighSchools) {
+      return window.QCHighSchools.render(el, "path", "", queryStr);
+    }
     if (curId) renderDetail(el, curId);
     else renderList(el);
   }
 
-  window.QCSchools = { render };
+  window.QCSchools = {
+    render,
+    _h: {
+      geo: () => GEO,
+      computeViewBox,
+      schoolPoint,
+      mapSVGHTML,
+      starsHTML,
+      amapUrl,
+      baiduMapUrl,
+      coordBadge,
+      safeUrl,
+      juniorList: () => LIST.filter((x) => (x.stage || "junior") === "junior"),
+      juniorById: (id) => BY_ID.get(id),
+      juniorCount: () => LIST.filter((x) => (x.stage || "junior") === "junior").length,
+      juniorCardHTML: cardHTML
+    }
+  };
 })();

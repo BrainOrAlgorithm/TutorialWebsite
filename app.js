@@ -340,7 +340,7 @@
     const voc = base === "#/vocab";
     view.classList.toggle("hidden", voc); vocabView.classList.toggle("hidden", !voc);
     drawNav();
-    ({ "#/": drawPapers, "#/practice": drawPractice, "#/schools": () => window.QCSchools && window.QCSchools.render(view, parts[1] || "", h.includes("?") ? h.split("?")[1] : ""), "#/wrong": drawWrong, "#/me": drawMe, "#/vocab": () => window.QuanchengVocab.render() })[base]();
+    ({ "#/": drawPapers, "#/practice": drawPractice, "#/schools": () => window.QCSchools && window.QCSchools.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/wrong": drawWrong, "#/me": drawMe, "#/vocab": () => window.QuanchengVocab.render() })[base]();
     document.title = base === "#/" ? TITLE : `${NAV.find((n) => n[0] === base)[1]} - 泉城题库`;
     const y = from && (from.startsWith("#/p/") || from === "#/do" || (base === "#/schools" && !parts[1] && from.startsWith("#/schools/"))) ? scrollAt[h] || 0 : 0;
     requestAnimationFrame(() => window.scrollTo({ top: y, behavior: "instant" }));
