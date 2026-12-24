@@ -1082,7 +1082,94 @@ mark.kx { padding: 1px 4px 1px 2px; border-radius: 4px; background: var(--k0, no
 .zp-fls-banner > b { display: block; font-size: 13.5px; color: var(--ok); margin-bottom: 3px; }
 .zp-fls-banner a { color: var(--brand); font-weight: 600; }
 
+/* 济外 660 + 150 = 810 分数构成与外语加试可视化思维导图 (#jnflsScoreMindmap) */
+.fls-mm-sec { margin-top: 16px; border-color: color-mix(in srgb, var(--brand) 34%, var(--line)); background: linear-gradient(180deg, color-mix(in srgb, var(--brand) 3%, var(--card)), var(--card)); min-width: 0; max-width: 100%; }
+.fls-mm-eq { display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap; padding: 14px 16px; border-radius: 12px; background: var(--soft); border: 1px solid var(--line); margin-bottom: 16px; }
+.fls-eq-pill { display: flex; flex-direction: column; align-items: center; padding: 9px 16px; border-radius: 11px; background: var(--card); border: 1.5px solid var(--line2); min-width: 150px; text-align: center; }
+.fls-eq-pill span { font-size: 12px; color: var(--ink3); font-weight: 500; }
+.fls-eq-pill strong { font-size: 20px; font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; margin-top: 1px; }
+.fls-eq-pill.is-zk { border-color: color-mix(in srgb, var(--brand) 48%, var(--line)); }
+.fls-eq-pill.is-zk strong { color: var(--brand); }
+.fls-eq-pill.is-add { border-color: var(--ok-l); background: color-mix(in srgb, var(--ok-w) 45%, var(--card)); }
+.fls-eq-pill.is-add strong { color: var(--ok); }
+.fls-eq-pill.is-sum { border-color: var(--brand); background: var(--brand); }
+.fls-eq-pill.is-sum span { color: color-mix(in srgb, var(--on-brand) 82%, transparent); }
+.fls-eq-pill.is-sum strong { color: var(--on-brand); }
+.fls-eq-op { width: 28px; height: 28px; border-radius: 99px; display: inline-flex; align-items: center; justify-content: center; background: var(--card); border: 1px solid var(--line2); font-size: 16px; font-weight: 700; color: var(--ink2); flex: none; }
+
+.fls-mm-tree { display: grid; grid-template-columns: 210px 44px minmax(0, 1fr); align-items: stretch; gap: 0; }
+.fls-mm-root { align-self: center; padding: 18px 16px; border-radius: 14px; background: linear-gradient(155deg, var(--brand), color-mix(in srgb, var(--brand) 78%, #0f172a)); color: var(--on-brand); box-shadow: 0 8px 22px color-mix(in srgb, var(--brand) 22%, transparent); text-align: center; }
+.fls-mm-root-tag { display: inline-block; padding: 2px 9px; border-radius: 99px; background: rgba(255, 255, 255, .18); font-size: 11.5px; font-weight: 600; margin-bottom: 8px; }
+.fls-mm-root h3 { font-size: 16.5px; color: var(--on-brand); margin: 0 0 4px; }
+.fls-mm-root-score { font-size: 27px; font-weight: 800; letter-spacing: -.01em; line-height: 1.15; font-variant-numeric: tabular-nums; margin-bottom: 10px; }
+.fls-mm-root-yrs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; padding-top: 9px; border-top: 1px solid rgba(255, 255, 255, .22); }
+.fls-mm-root-yrs div { background: rgba(255, 255, 255, .13); border-radius: 7px; padding: 4px 3px; }
+.fls-mm-root-yrs span { display: block; font-size: 10.5px; opacity: .82; }
+.fls-mm-root-yrs b { display: block; font-size: 13.5px; font-variant-numeric: tabular-nums; }
+.fls-mm-root small { display: block; margin-top: 8px; font-size: 11.5px; opacity: .88; line-height: 1.45; }
+
+.fls-mm-svg { width: 44px; height: 100%; display: block; overflow: visible; }
+.fls-mm-branches { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.fls-mm-br { padding: 14px 16px; border-radius: 13px; background: var(--card); border: 1.5px solid var(--line); min-width: 0; }
+.fls-mm-br.is-zk { border-left: 4px solid var(--brand); }
+.fls-mm-br.is-add { border-left: 4px solid var(--ok); background: color-mix(in srgb, var(--ok-w) 26%, var(--card)); border-color: color-mix(in srgb, var(--ok) 32%, var(--line)); }
+.fls-mm-br-h { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+.fls-mm-br-h > div { display: flex; align-items: baseline; gap: 7px; flex-wrap: wrap; }
+.fls-mm-br-h b { font-size: 15px; color: var(--ink); }
+.fls-mm-br-h span { font-size: 12px; color: var(--ink3); }
+.fls-mm-pt { padding: 2px 10px; border-radius: 99px; font-size: 12.5px; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.fls-mm-br.is-zk .fls-mm-pt { background: var(--brand-w); color: var(--brand); }
+.fls-mm-br.is-add .fls-mm-pt { background: var(--ok-w); color: var(--ok); border: 1px solid var(--ok-l); }
+
+.fls-mm-leaves-6 { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 7px; }
+.fls-mm-leaf { padding: 7px 6px; border-radius: 9px; background: var(--soft); border: 1px solid var(--line); text-align: center; min-width: 0; }
+.fls-mm-leaf b { display: block; font-size: 12.5px; color: var(--ink); }
+.fls-mm-leaf strong { display: block; font-size: 15px; color: var(--brand); font-variant-numeric: tabular-nums; margin: 1px 0; }
+.fls-mm-leaf span { display: block; font-size: 11px; color: var(--ink3); line-height: 1.3; }
+.fls-mm-br-note { margin-top: 9px; font-size: 12.5px; color: var(--ink3); line-height: 1.55; }
+
+.fls-mm-plus { align-self: center; padding: 2px 12px; border-radius: 99px; background: var(--soft); border: 1px dashed var(--line2); font-size: 12px; font-weight: 600; color: var(--ink2); margin: -3px 0; }
+
+.fls-mm-leaves-4 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+.fls-mm-node { padding: 10px 12px; border-radius: 10px; background: var(--card); border: 1px solid color-mix(in srgb, var(--ok) 24%, var(--line)); border-left: 3px solid var(--ok); min-width: 0; }
+.fls-mm-node > b { display: block; font-size: 13.5px; color: var(--ok); margin-bottom: 3px; }
+.fls-mm-node p { font-size: 12.8px; line-height: 1.6; color: var(--ink2); margin: 0; }
+
+.fls-mm-bottom { margin-top: 16px; display: grid; gap: 14px; }
+.fls-mm-scale { padding: 14px 16px; border-radius: 12px; background: var(--card); border: 1px solid var(--line); }
+.fls-mm-scale h4 { font-size: 14.5px; color: var(--ink); margin: 0 0 10px; }
+.fls-sc-rows { display: grid; gap: 10px; }
+.fls-sc-row { display: grid; grid-template-columns: 155px minmax(0, 1fr) 128px; align-items: center; gap: 10px; }
+.fls-sc-lbl b { display: block; font-size: 13.5px; color: var(--ink); }
+.fls-sc-lbl span { display: block; font-size: 11.5px; color: var(--ink3); }
+.fls-sc-track { position: relative; height: 22px; border-radius: 8px; background: var(--soft); border: 1px solid var(--line); overflow: hidden; display: flex; }
+.fls-sc-seg { height: 100%; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 600; color: #fff; white-space: nowrap; overflow: hidden; padding: 0 6px; }
+.fls-sc-seg.is-zk { background: var(--brand); }
+.fls-sc-seg.is-add { background: var(--ok); border-left: 2px solid rgba(255, 255, 255, .75); }
+.fls-sc-cap { position: absolute; top: 0; bottom: 0; border-left: 2px dashed var(--bad); font-size: 0; z-index: 2; }
+.fls-sc-locked { position: absolute; top: 0; bottom: 0; display: flex; align-items: center; justify-content: center; font-size: 10.5px; color: var(--ink3); background: repeating-linear-gradient(-45deg, transparent, transparent 4px, color-mix(in srgb, var(--line2) 45%, transparent) 4px, color-mix(in srgb, var(--line2) 45%, transparent) 8px); white-space: nowrap; overflow: hidden; }
+.fls-sc-val { text-align: right; font-variant-numeric: tabular-nums; }
+.fls-sc-val b { display: block; font-size: 14.5px; color: var(--ink); }
+.fls-sc-val small { display: block; font-size: 11.5px; color: var(--ink3); }
+
+.fls-mm-ex2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px; }
+.fls-mm-ex { padding: 13px 15px; border-radius: 11px; background: var(--soft); border: 1px solid var(--line); min-width: 0; }
+.fls-mm-ex.is-pass { background: color-mix(in srgb, var(--ok-w) 45%, var(--card)); border-color: var(--ok-l); }
+.fls-mm-ex > b { display: block; font-size: 14px; color: var(--ink); margin-bottom: 5px; }
+.fls-mm-ex-math { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin: 6px 0; font-size: 13.5px; font-variant-numeric: tabular-nums; }
+.fls-mm-ex-math span { padding: 2px 8px; border-radius: 6px; background: var(--card); border: 1px solid var(--line); font-weight: 600; color: var(--ink); }
+.fls-mm-ex-math em { font-style: normal; font-weight: 700; color: var(--ink3); }
+.fls-mm-ex-math strong { padding: 2px 9px; border-radius: 6px; font-size: 13.5px; }
+.fls-mm-ex.is-pass .fls-mm-ex-math strong { background: var(--ok); color: #fff; }
+.fls-mm-ex:not(.is-pass) .fls-mm-ex-math strong { background: color-mix(in srgb, var(--bad) 14%, var(--card)); color: var(--bad); }
+.fls-mm-ex p { font-size: 12.8px; line-height: 1.6; color: var(--ink2); margin: 0; }
+
 @media (max-width: 960px) {
+  .fls-mm-tree { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .fls-mm-svg { display: none; }
+  .fls-mm-branches { padding-left: 12px; border-left: 2.5px solid color-mix(in srgb, var(--brand) 38%, var(--line)); }
+  .fls-mm-leaves-6 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .fls-mm-leaves-4, .fls-mm-ex2 { grid-template-columns: minmax(0, 1fr); }
   .zp-intro-3, .zp-timeline, .zp-eval-grid, .zp-dossier-grid, .zp-intensity-3, .zp-iv-grid, .pol-paths, .pol-compare-2, .pol-steps-4, .pol-year-grid { grid-template-columns: minmax(0, 1fr); }
   .pol-score-6 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .hs-path-grid { grid-template-columns: minmax(0, 1fr); }
@@ -1090,6 +1177,11 @@ mark.kx { padding: 1px 4px 1px 2px; border-radius: 4px; background: var(--k0, no
   .hs-tier-3, .hs-sub-diag, .hs-week-grid, .hs-sdgk-grid, .hs-zp-stats { grid-template-columns: 1fr; }
 }
 @media (max-width: 720px) {
+  .fls-eq-pill { min-width: 0; flex: 1 1 110px; padding: 8px 10px; }
+  .fls-eq-pill strong { font-size: 17px; }
+  .fls-mm-leaves-6 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fls-sc-row { grid-template-columns: minmax(0, 1fr); gap: 5px; }
+  .fls-sc-val { text-align: left; display: flex; align-items: baseline; gap: 8px; }
   .fls-stage-tbl thead { display: none; }
   .fls-stage-tbl, .fls-stage-tbl tbody, .fls-stage-tbl tr, .fls-stage-tbl td { display: block; width: 100%; }
   .fls-stage-tbl tr { border-bottom: 1px solid var(--line); }
