@@ -398,10 +398,10 @@
     // 资格大横幅
     let qualBanner = "";
     if (S.moral !== "A") {
-      qualBanner = `<div class="hs-gap-row"><span class="hs-gap is-push">⚠️ 硬门槛受限：12 所试点校均要求综合素质评价总评 A 级，当前无法直接通过综评报名审核</span></div>
+      qualBanner = `<div class="hs-gap-row"><span class="hs-gap is-push">硬门槛受限：12 所试点校均要求综合素质评价总评 A 级，当前无法直接通过综评报名审核</span></div>
         <p class="sc-p">补救路径：如仍处初一/初二或初三上学期，请立即核实并积极争取补齐综合素质档案评价；若已定评为 B 级，请立即把 100% 精力转向 <b>6 月中考 3 个指标生平行志愿 + 统招生</b>（同样可冲刺顶尖名校！）。</p>`;
     } else if (S.bioGeo === "bothA") {
-      qualBanner = `<div class="hs-gap-row"><span class="hs-gap is-ok">✅ 全校通吃：综合素质 A + 生物地理双 A，符合全部 12 所免中考试点高中硬门槛！</span></div>
+      qualBanner = `<div class="hs-gap-row"><span class="hs-gap is-ok">全校通吃：综合素质 A + 生物地理双 A，符合全部 12 所免中考试点高中硬门槛！</span></div>
         <p class="sc-p">您目前可从 12 所试点高中中<b>任选 1 所</b>报考（2026 每生限报 1 校）。当前模型评估：<b>${highList.length} 所高把握推荐</b> · <b>${midList.length} 所重点冲刺有机会</b>。</p>`;
     } else {
       const tipMap = {
@@ -412,7 +412,7 @@
         geoA_bioC: "您拥有<b>地理 A + 生物 C</b>，可精准锁定<b>山师附中「人文社科倾向（20 人）」</b>专属赛道！",
         bothC: "当前生物/地理均无 A 且含 C 等级，暂未达 12 所试点校综评硬门槛；但完全不影响 <b>6 月中考 3 个指标生平行志愿与统招录取</b>，建议立刻切到「6 科提分仪」全力冲刺中考裸分！"
       };
-      qualBanner = `<div class="hs-gap-row"><span class="hs-gap is-mid">${eligibleList.length ? `✅ 精准匹配：有 ${eligibleList.length} 所试点校符合您当前生物/地理等级门槛！` : "⚠️ 等级暂未达综评门槛，建议全力主攻 6 月中考指标生 + 统招"}</span></div>
+      qualBanner = `<div class="hs-gap-row"><span class="hs-gap is-mid">${eligibleList.length ? `精准匹配：有 ${eligibleList.length} 所试点校符合您当前生物、地理等级门槛！` : "等级暂未达综评门槛，建议全力主攻 6 月中考指标生 + 统招"}</span></div>
         <p class="sc-p">${tipMap[S.bioGeo] || ""}</p>`;
     }
 
@@ -596,7 +596,7 @@
         <div class="zp-intro-3">
           <div class="zp-intro-card"><b>① 到底是什么？</b><p>过去大家常说的<b>「推荐生（保送高中）」</b>，2026 年起官方正式更名并升级为<b>「综合评价招生试点」</b>。核心本质不变：在 6 月中考之前提前通过目标高中自主组织的笔试与面试，录取后<b>无需参加中考直接升入该高中</b>。</p></div>
           <div class="zp-intro-card"><b>② 核心作用与三大红利</b><p><b>省心免中考：</b>5 月底提前上岸，抢占初高衔接黄金暑假；<b>绝对零风险：</b>没考上完全不影响 6 月正常参加中考、指标生 3 平行志愿与统招（<a href="#/schools/policy" style="color:var(--brand);font-weight:600">什么是指标生 3 平行志愿？点看小明举例白话图解 →</a>）；<b>名额大扩容：</b>由 2025 年 841 人暴增至 <b>2026 年 1,392 人</b>！</p></div>
-          <div class="zp-intro-card"><b>③ 报名规则与硬门槛</b><p><b>${esc(POLICY.maxApplyCount || "每名符合条件考生限报 1 所试点高中")}</b>。${esc(POLICY.registrationMode || "符合综合素质评价 A 级、考查科目合格及目标校生物/地理等级门槛的济南市应届初中毕业生均可按简章报名审核。")}选准匹配校比盲目冲高更关键！</p></div>
+          <div class="zp-intro-card"><b>③ 报名规则与硬门槛</b><p><b>每名考生原则上限报 1 所试点高中</b>（特例：济钢与济南实验高中、西城实验与医学中心可两校兼报）。符合<b>综合素质评价 A 级、考查科目合格及目标校生物地理等级</b>的应届生，经初中审核后于 <b>5 月 11–12 日</b>在市招考院网站（czxk.jnzk.net）网上报名。选准匹配梯度比盲目冲高更关键！</p></div>
         </div>
         <div class="zp-timeline">
           ${timeline.map((t) => `<div class="zp-step"><span>${esc(t.step)}</span><b>${esc(t.title)}</b><p>${esc(t.detail)}</p></div>`).join("")}
