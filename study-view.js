@@ -109,6 +109,7 @@
   function getCfg() {
     const u = getUserPref();
     return Object.assign({
+      examPreset: "", // ""=自动(按年级) | "final"=本学期期末 | "g8"=八年级地生会考 | "zk"=指定年份中考
       targetYear: 0, // 0 = 按年级自动推算
       customDate: "",
       dailySubject: "数学",
@@ -137,12 +138,30 @@
     const nextZkYear = now < june12ThisYear ? yNow : yNow + 1;
     const gradeOffset = u.grade === "七年级" ? 2 : u.grade === "八年级" ? 1 : 0;
 
-    let targetDate, label, targetYear;
+    // 下一次学期期末统考（1月22日或7月5日）
+    const janFinal = new Date(yNow, 0, 22, 8, 30, 0);
+    const julFinal = new Date(yNow, 6, 5, 8, 30, 0);
+    const nextJanFinal = new Date(yNow + 1, 0, 22, 8, 30, 0);
+    const nextFinalDate = now < janFinal ? janFinal : now < julFinal ? julFinal : nextJanFinal;
+    const nextFinalLabel = nextFinalDate.getMonth() === 0 ? `${nextFinalDate.getFullYear()} 年 1 月上学期期末统考` : `${nextFinalDate.getFullYear()} 年 7 月下学期期末统考`;
+
+    let targetDate, label, targetYear, subBadge = "官方日程 6月12–14日";
     if (cfg.customDate && /^\d{4}-\d{2}-\d{2}$/.test(cfg.customDate)) {
       const [yy, mm, dd] = cfg.customDate.split("-").map(Number);
       targetDate = new Date(yy, mm - 1, dd, 9, 0, 0);
       targetYear = yy;
-      label = `${yy}年${mm}月${dd}日 自定义目标日`;
+      label = `${yy}年${mm}月${dd}日 自定义考试日`;
+      subBadge = "自定义备考目标";
+    } else if (cfg.examPreset === "final") {
+      targetDate = nextFinalDate;
+      targetYear = nextZkYear;
+      label = nextFinalLabel;
+      subBadge = "全区期中/期末统考参考日";
+    } else if (cfg.examPreset === "g8") {
+      targetDate = new Date(nextZkYear, 5, 14, 14, 0, 0);
+      targetYear = nextZkYear + 1;
+      label = `${nextZkYear} 年八年级生物/地理会考`;
+      subBadge = "官方日程 6月14日下午";
     } else {
       targetYear = cfg.targetYear >= nextZkYear ? cfg.targetYear : (nextZkYear + gradeOffset);
       targetDate = new Date(targetYear, 5, 12, 9, 0, 0);
@@ -181,7 +200,7 @@
       upcoming.isNext = true;
     }
 
-    return { targetDate, targetYear, nextZkYear, label, days, hours, mins, secs, g8Days, g8Year: nextZkYear, isG8: u.grade === "八年级", milestones, nextMilestone };
+    return { targetDate, targetYear, nextZkYear, label, subBadge, days, hours, mins, secs, g8Days, g8Year: nextZkYear, isG8: u.grade === "八年级", milestones, nextMilestone };
   }
 
   // ==================== 打卡统计与热力图计算 ====================
@@ -635,19 +654,18 @@
 
   // ==================== 「我的」页面嵌入式速览卡 ====================
   function renderMeSummary() {
-    const cfg = getCfg();
-    const cd = computeCountdown(cfg);
     const ck = computeCheckinStats();
     const todoWrong = E.getWrongBook().filter((w) => !w.ok).length;
     return `<section class="panel st-me-card">
       <div class="st-me-head">
         <div>
-          <h3>泉城冲刺档案 · ${cd.targetYear} 中考倒计时 <b>${cd.days} 天</b></h3>
-          <p>${ck.todayChecked ? `今日已完成打卡（累计 ${ck.totalDays} 天 · 连续 ${ck.streak} 天）` : `今日尚未打卡（历史最长连续 ${ck.bestStreak} 天）`} · 当前待消灭错题 ${todoWrong} 题</p>
+          <h3>每日一练与诊断档案 · 连续打卡 <b>${ck.streak} 天</b></h3>
+          <p>${ck.todayChecked ? `今日已完成打卡（累计 ${ck.totalDays} 天 · 刷题 ${ck.totalQs} 题）` : `今日尚未打卡（历史最长连续 ${ck.bestStreak} 天）`} · 当前待消灭错题 ${todoWrong} 题</p>
         </div>
         <div class="st-me-acts">
-          <a class="btn btn-primary btn-sm" href="#/study/daily">每日一练打卡 →</a>
+          <a class="btn btn-primary btn-sm" href="#/study/daily">去每日一练 →</a>
           <a class="btn btn-sm" href="#/study/diagnosis">薄弱知识点诊断</a>
+          <a class="btn btn-sm" href="#/study/countdown">考试倒计时</a>
         </div>
       </div>
       <div class="st-week-mini">${ck.week.map((w) => `<div class="st-wd${w.done ? " is-done" : ""}${w.isToday ? " is-today" : ""}"><span>周${w.label}</span><i>${w.done ? ICO.check : w.dayNum}</i></div>`).join("")}</div>
@@ -694,13 +712,13 @@
       <div class="st-cd-top">
         <div class="st-cd-lead">
           <div class="st-cd-eyebrow">
-            <span class="sc-stage-pill"><span class="sc-stage-dot"></span><b>${esc(cd.label)}</b><i>官方日程 6月12–14日</i></span>
-            ${cd.isG8 ? `<span class="sc-pill">八年级生物/地理会考余 <b>${cd.g8Days}</b> 天</span>` : ""}
+            <span class="sc-stage-pill"><span class="sc-stage-dot"></span><b>${esc(cd.label)}</b><i>${esc(cd.subBadge)}</i></span>
+            ${cd.isG8 && cfg.examPreset !== "g8" ? `<span class="sc-pill">八年级地生会考余 <b>${cd.g8Days}</b> 天</span>` : ""}
           </div>
-          <h2>距离目标开考还有</h2>
-          <p class="st-cd-note">下一关键备考节点：<b>${esc(cd.nextMilestone.name)}</b>（${esc(cd.nextMilestone.dateText)}，${cd.nextMilestone.daysLeft >= 0 ? `还剩 ${cd.nextMilestone.daysLeft} 天` : "正在进行"}）—— ${esc(cd.nextMilestone.desc)}。</p>
+          <h2>距离目标考试还有</h2>
+          <p class="st-cd-note">支持七/八/九年级按需切换「期末统考 / 地生会考 / 济南中考 / 自定义考试日」。当前参考节点：<b>${esc(cd.nextMilestone.name)}</b>（${esc(cd.nextMilestone.dateText)}，${cd.nextMilestone.daysLeft >= 0 ? `还剩 ${cd.nextMilestone.daysLeft} 天` : "正在进行"}）。</p>
         </div>
-        <div class="st-cd-digits" aria-label="中考倒计时实时时钟">
+        <div class="st-cd-digits" aria-label="考试倒计时实时时钟">
           <div class="st-cd-box is-days"><b id="stCdD">${cd.days}</b><span>天</span></div>
           <div class="st-cd-box"><b id="stCdH">${String(cd.hours).padStart(2, "0")}</b><span>时</span></div>
           <div class="st-cd-box"><b id="stCdM">${String(cd.mins).padStart(2, "0")}</b><span>分</span></div>
@@ -709,12 +727,14 @@
       </div>
 
       <div class="st-cd-controls">
-        <div class="fopts" role="group" aria-label="切换目标中考年份">
-          ${presets.map(([yr, lb]) => `<button type="button" class="${!cfg.customDate && cd.targetYear === yr ? "on" : ""}" data-st-yr="${yr}">${esc(lb)}</button>`).join("")}
+        <div class="fopts" role="group" aria-label="切换目标考试">
+          <button type="button" class="${!cfg.customDate && cfg.examPreset === "final" ? "on" : ""}" data-st-preset="final">本学期期末统考</button>
+          <button type="button" class="${!cfg.customDate && cfg.examPreset === "g8" ? "on" : ""}" data-st-preset="g8">八年级地生会考</button>
+          ${presets.map(([yr, lb]) => `<button type="button" class="${!cfg.customDate && (!cfg.examPreset || cfg.examPreset === "zk") && cd.targetYear === yr ? "on" : ""}" data-st-yr="${yr}">${esc(lb)}</button>`).join("")}
         </div>
         <div class="st-cd-right-ctrl">
           <label class="st-date-pick"><span>自定义日期</span><input type="date" value="${esc(cfg.customDate || "")}" data-st-cdate aria-label="自定义目标考试日期" /></label>
-          <button type="button" class="btn-link" data-st-sched>${S.showSchedule ? "收起 3 日考试时间表" : "看济南中考 3 日科目表"}</button>
+          <button type="button" class="btn-link" data-st-sched>${S.showSchedule ? "收起济南中考 3 日科目表" : "看济南中考 3 日科目表"}</button>
         </div>
       </div>
 
@@ -939,25 +959,24 @@
   function renderAll() {
     if (!rootEl || !itemsCache) return;
     const cfg = getCfg();
-    const cd = computeCountdown(cfg);
     const ck = computeCheckinStats();
 
     rootEl.innerHTML = `<div class="page-t sc-page-t">
         <div>
-          <div class="sc-title-row"><h1>备考冲刺与薄弱诊断</h1><span class="sc-stage-pill"><span class="sc-stage-dot"></span><b>${cd.targetYear} 济南中考余 ${cd.days} 天</b><i>连打 ${ck.streak} 天</i></span></div>
-          <p>一站打通济南中考精准倒计时、每日 5 题高频真题打卡，以及九科知识点掌握度雷达与一键靶向补短板组卷。</p>
+          <div class="sc-title-row"><h1>每日一练与薄弱诊断</h1><span class="sc-stage-pill"><span class="sc-stage-dot"></span><b>${ck.todayChecked ? "今日已打卡" : "今日 5 题待打卡"}</b><i>连打 ${ck.streak} 天</i></span></div>
+          <p>全年级九科通用：每天 15 分钟精选真题打卡、多维知识点掌握度雷达与一键补短板组卷，并可按需切换期末/会考/中考倒计时。</p>
         </div>
-        <div class="sc-mode-tabs st-mode-tabs" role="tablist" aria-label="备考模块切换">
-          <button type="button" class="sc-mode-tab${S.tab === "all" ? " on" : ""}" data-st-tab="all">全览驾驶舱</button>
+        <div class="sc-mode-tabs st-mode-tabs" role="tablist" aria-label="学习栏目切换">
+          <button type="button" class="sc-mode-tab${S.tab === "all" ? " on" : ""}" data-st-tab="all">全部总览</button>
           <button type="button" class="sc-mode-tab is-accent${S.tab === "daily" ? " on" : ""}" data-st-tab="daily">每日一练打卡</button>
           <button type="button" class="sc-mode-tab${S.tab === "diagnosis" ? " on" : ""}" data-st-tab="diagnosis">薄弱点诊断</button>
-          <button type="button" class="sc-mode-tab${S.tab === "countdown" ? " on" : ""}" data-st-tab="countdown">中考倒计时</button>
+          <button type="button" class="sc-mode-tab${S.tab === "countdown" ? " on" : ""}" data-st-tab="countdown">考试倒计时</button>
         </div>
       </div>
       <div class="st-stack">
-        ${(S.tab === "all" || S.tab === "countdown") ? countdownSectionHTML(cfg) : ""}
         ${(S.tab === "all" || S.tab === "daily") ? dailySectionHTML(cfg, itemsCache) : ""}
         ${(S.tab === "all" || S.tab === "diagnosis") ? diagnosisSectionHTML(itemsCache) : ""}
+        ${(S.tab === "all" || S.tab === "countdown") ? countdownSectionHTML(cfg) : ""}
       </div>`;
 
     if (S.tab === "all" || S.tab === "countdown") startClock();
@@ -1069,8 +1088,17 @@
       const d = b.dataset;
 
       if ("stTab" in d) { S.tab = d.stTab; renderAll(); return; }
+      if ("stPreset" in d) {
+        const cfg = getCfg();
+        cfg.examPreset = d.stPreset;
+        cfg.customDate = "";
+        saveCfg(cfg);
+        renderAll();
+        return;
+      }
       if ("stYr" in d) {
         const cfg = getCfg();
+        cfg.examPreset = "zk";
         cfg.targetYear = Number(d.stYr) || 0;
         cfg.customDate = "";
         saveCfg(cfg);
@@ -1147,15 +1175,15 @@
     }
 
     if (!itemsCache) {
-      el.innerHTML = `<div class="page-t"><div><h1>备考冲刺与薄弱诊断</h1><p>正在加载全站 9 学科、14,678 道济南真题诊断索引…</p></div></div><div class="x-load"><i></i></div>`;
+      el.innerHTML = `<div class="page-t"><div><h1>每日一练与薄弱诊断</h1><p>正在加载全站 9 学科、14,678 道济南真题索引…</p></div></div><div class="x-load"><i></i></div>`;
       try { itemsCache = await window.QCZujuan.getItems(); } catch {
-        el.innerHTML = `<div class="page-t"><h1>备考冲刺与薄弱诊断</h1></div><div class="empty"><h3>真题索引没有加载出来</h3><p>请检查网络连接后重试。</p><button type="button" class="btn btn-primary" onclick="location.reload()">重新加载</button></div>`;
+        el.innerHTML = `<div class="page-t"><h1>每日一练与薄弱诊断</h1></div><div class="empty"><h3>真题索引没有加载出来</h3><p>请检查网络连接后重试。</p><button type="button" class="btn btn-primary" onclick="location.reload()">重新加载</button></div>`;
         return;
       }
     }
     if (rootEl !== el) return;
     renderAll();
-    document.title = "备考冲刺与诊断 - 泉城题库";
+    document.title = "每日一练 - 泉城题库";
   }
 
   bindEvents();
