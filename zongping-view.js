@@ -55,12 +55,12 @@
     }
     const all = (HS_RAW && HS_RAW.schools) || [];
     POLICY = (HS_RAW && HS_RAW.zongping2026) || {};
-    ALL_PILOT_CAMPUSES = all.filter((x) => x.isRecommendPilot || x.zongping2026);
-    PILOTS = all.filter((x) => x.zongping2026 && x.zongping2026.quota2026).sort((a, b) => {
+    ALL_PILOT_CAMPUSES = all.filter((x) => x.zongping2026 && (x.zongping2026.quota2026 || x.zongping2026.campusSubQuota2026)).sort((a, b) => {
       const sa = a.id === "hs-jnfls" ? 584 : ((a.scores && a.scores.y2026) || 0);
       const sb = b.id === "hs-jnfls" ? 584 : ((b.scores && b.scores.y2026) || 0);
       return sb - sa || (b.heat || 0) - (a.heat || 0);
     });
+    PILOTS = ALL_PILOT_CAMPUSES.filter((x) => x.zongping2026 && x.zongping2026.quota2026);
     BY_ID = new Map();
     ALL_PILOT_CAMPUSES.forEach((x) => BY_ID.set(x.id, x));
   }
@@ -253,7 +253,7 @@
       return `<div class="sc-spot is-school">
         <div class="sc-spot-top">
           <span class="sc-tier ${TIER_CLS[focused.tier] || "t1"}">${esc(focused.tier)}</span>
-          ${z.quota2026 ? `<span class="sc-acc is-exact">2026 免中考 ${z.quota2026} 人</span>` : '<span class="sc-acc is-exact">集团统筹名额</span>'}
+          ${z.quota2026 ? `<span class="sc-acc is-exact">2026 免中考 ${z.quota2026} 人</span>` : `<span class="sc-acc is-exact">强基单列 ${z.campusSubQuota2026 || 70} 人（含在省实验 303 内）</span>`}
           <button type="button" class="sc-spot-x" data-zp-unfocus aria-label="关闭定位">${E.ICO.x}</button>
         </div>
         <h3><a href="#/schools/hs/${esc(focused.id)}">${esc(focused.name)}</a></h3>
@@ -265,33 +265,40 @@
         </dl>
         <div class="sc-spot-acts">
           <a class="btn btn-primary btn-sm" href="#/schools/hs/${esc(focused.id)}">完整高中档案 →</a>
-          <button type="button" class="btn btn-sm" data-zp-pick-target="${esc(focused.id)}">设为评估目标</button>
+          <button type="button" class="btn btn-sm" data-zp-pick-target="${esc(z.sharedParentId || focused.id)}">设为评估目标</button>
           <a class="btn btn-sm" href="${esc(H.amapUrl(focused))}" target="_blank" rel="noopener noreferrer">高德 3D ↗</a>
         </div>
       </div>`;
-    })() : `<div class="sc-spot">
+    })() : (() => {
+      const sideList = ALL_PILOT_CAMPUSES.filter((x) => !S.districtFilter || x.district === S.districtFilter);
+      const emptyMsg = S.districtFilter === "章丘区"
+        ? "章丘区本区暂未纳入首批 12 所免中考综评试点（区内主要参加章丘区指标生与统招）；按济南市教育局规划，2027 年起将视试点成效向全市公办普高有序扩面。"
+        : `${esc(S.districtFilter)}本区校址暂未单设试点高中，但本区应届初中生属济南市区学籍，可直接跨区报考全市 12 所试点高中（合计 1,302 个市区口径免中考名额）！`;
+      return `<div class="sc-spot">
       <div class="sc-spot-top">
-        <span class="sc-pill is-brand">12 所免中考试点校 · 热度与实力梯队</span>
+        <span class="sc-pill is-brand">${S.districtFilter ? `${esc(S.districtFilter)}试点校区（${sideList.length} 校）` : "12 所免中考试点校 · 热度与实力梯队"}</span>
         ${S.districtFilter ? '<button type="button" class="btn-link sc-spot-back" data-zp-scope="all">看全部12校</button>' : '<span class="sc-spot-meta">点「定位」看精确校址</span>'}
       </div>
-      <h3>2026 综评 1,392 名额全景排行</h3>
-      <p class="sc-spot-p">所有 12 所试点均为济南市属/区属公办重点高中，按 2026 统招实力与家长关注度排序，点击即可在 3D 地图精准定位校址。</p>
-      <ul class="sc-top-list is-scroll">${PILOTS.filter((x) => !S.districtFilter || x.district === S.districtFilter).map((sc, i) => {
+      <h3>${S.districtFilter ? `${esc(S.districtFilter)}免中考综评试点校区` : "2026 综评 1,392 名额全景排行"}</h3>
+      <p class="sc-spot-p">${sideList.length ? "所有 12 所试点（共 14 个招录校区）均为公办重点高中，按 2026 统招实力与关注度排序，点击即可在 3D 地图精准定位校址。" : emptyMsg}</p>
+      ${sideList.length ? `<ul class="sc-top-list is-scroll">${sideList.map((sc, i) => {
         const z = sc.zongping2026 || {};
+        const qTxt = z.quota2026 ? `免中考 ${z.quota2026}人` : `强基单列 ${z.campusSubQuota2026}人（含在省实验303内）`;
         return `<li><div class="sc-top-row">
           <a class="sc-top-link" href="#/schools/hs/${esc(sc.id)}">
             <span class="sc-top-no${i < 3 ? " is-top" : ""}">${i + 1}</span>
-            <span class="sc-top-name"><b>${esc(sc.shortName || sc.name)}</b><small>${esc(sc.district)} · 免中考 ${z.quota2026}人 · 热度 ${sc.heat}</small></span>
+            <span class="sc-top-name"><b>${esc(sc.shortName || sc.name)}</b><small>${esc(sc.district)} · ${qTxt} · 热度 ${sc.heat}</small></span>
           </a>
           <button type="button" class="sc-top-pin" data-zp-locate="${esc(sc.id)}">定位</button>
         </div></li>`;
-      }).join("")}</ul>
+      }).join("")}</ul>` : '<div class="sc-spot-acts"><button type="button" class="btn btn-primary btn-sm" data-zp-scope="all">查看全市 12 所试点高中</button></div>'}
     </div>`;
+    })();
 
     return `<section class="panel sc-atlas zp-sec" id="zpAtlas" aria-label="济南12所推荐生综评试点高中3D分布地图">
       <div class="sc-atlas-bar">
         <div class="sc-atlas-tabs">
-          <button type="button" class="sc-atab${!S.districtFilter && S.mapScope === "all" ? " on" : ""}" data-zp-scope="all">主八区全景（12校15校区）</button>
+          <button type="button" class="sc-atab${!S.districtFilter && S.mapScope === "all" ? " on" : ""}" data-zp-scope="all">主八区全景（12校14校区）</button>
           <button type="button" class="sc-atab${!S.districtFilter && S.mapScope === "urban" ? " on" : ""}" data-zp-scope="urban">主城六区放大</button>
           ${S.districtFilter ? `<span class="sc-atab on">${esc(S.districtFilter)} <button type="button" data-zp-scope="all" aria-label="退出区县筛选">×</button></span>` : ""}
         </div>
@@ -476,7 +483,8 @@
   // ==================== 12 所试点校逐校深度档案卡片 ====================
   function renderDossiersHTML() {
     const H = getH();
-    const list = PILOTS.filter((sc) => {
+    const basePool = S.districtFilter ? ALL_PILOT_CAMPUSES : PILOTS;
+    const list = basePool.filter((sc) => {
       if (S.tierFilter && zpTierOf(sc).key !== S.tierFilter) return false;
       if (S.districtFilter && sc.district !== S.districtFilter) return false;
       return true;
@@ -508,7 +516,7 @@
                 </div>
                 <h3><a href="#/schools/hs/${esc(sc.id)}">${esc(sc.name)}</a></h3>
               </div>
-              <span class="hs-zp-num"><b>${z.quota2026}</b>人</span>
+              <span class="hs-zp-num">${z.quota2026 ? `<b>${z.quota2026}</b>人` : `强基<b>${z.campusSubQuota2026 || 70}</b>人`}</span>
             </div>
             <dl class="zp-sc-kv">
               <div><dt>招生范围</dt><dd>${esc(z.scope || "面向济南市区初中")}</dd></div>
@@ -524,7 +532,7 @@
             <div class="zp-sc-foot">
               <div style="display:flex;gap:6px;flex-wrap:wrap">
                 <button type="button" class="sc-loc-btn" data-zp-locate="${esc(sc.id)}">3D 地图定位</button>
-                <button type="button" class="sc-loc-btn" data-zp-pick-target="${esc(sc.id)}">测算本校把握</button>
+                <button type="button" class="sc-loc-btn" data-zp-pick-target="${esc(z.sharedParentId || sc.id)}">测算本校把握</button>
                 ${H ? `<a class="sc-loc-btn" href="${esc(H.amapUrl(sc))}" target="_blank" rel="noopener noreferrer">高德实景 ↗</a>` : ""}
               </div>
               <a class="btn-link" href="#/schools/hs/${esc(sc.id)}">完整高中与高考档案 →</a>
@@ -567,7 +575,7 @@
       </div>
 
       <div class="stats sc-stats">
-        <div><b>12 所</b><span>首批试点重点高中（15 校区）</span></div>
+        <div><b>12 所</b><span>首批试点重点高中（14 校区）</span></div>
         <div><b>1,392 人</b><span>2026 免中考名额（+65.5%）</span></div>
         <div><b>5月16–17日</b><span>中考前约 1 个月笔试+面试</span></div>
         <div><b>0 风险</b><span>录取免中考 · 未录照常中考</span></div>
