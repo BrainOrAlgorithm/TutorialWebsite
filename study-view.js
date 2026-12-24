@@ -769,6 +769,11 @@
       "八年级": `默认倒数最近一场八年级大考（${cd.nearestExam.name}），重点盯紧 6 月 14 日生物/地理正式中考会考（余 ${cd.bgDays} 天）。`,
       "九年级": `顶部直显 ${cd.targetYear} 年济南中考正考倒计时；最近一场大考为「${cd.nearestExam.name}」（仅剩 ${cd.nearestExam.daysLeft} 天）。`
     };
+    const noteText = (cfg.customDate && /^\d{4}-\d{2}-\d{2}$/.test(cfg.customDate))
+      ? "当前正在为你倒数手动设定的自定义目标考试日，清空日期即可恢复按年级智能倒计时。"
+      : (cfg.pinnedExamKey && cd.primary && cd.primary.key === cfg.pinnedExamKey)
+      ? `已将「${cd.label}」固定为顶部主倒计时（${cd.primary.desc}）；再点一次「主倒计时中」即可恢复默认。`
+      : (gDesc[cd.grade] || "");
     let seq = 0;
 
     return `<section class="panel st-cd-panel">
@@ -793,7 +798,7 @@
             ${cd.grade === "八年级" && cd.bgDays > 0 ? `<span class="sc-pill">地生会考余 <b>${cd.bgDays}</b> 天</span>` : ""}
           </div>
           <h2>距离「${esc(cd.label)}」还有</h2>
-          <p class="st-cd-note">${esc(gDesc[cd.grade] || "")}</p>
+          <p class="st-cd-note">${esc(noteText)}</p>
         </div>
         <div class="st-cd-digits" aria-label="考试倒计时实时时钟">
           <div class="st-cd-box is-days"><b id="stCdD">${cd.days}</b><span>天</span></div>

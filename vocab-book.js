@@ -364,6 +364,7 @@
 
     const phrases = [];
     const family = [];
+    const seenPhraseSig = new Set();
     if (dictArr && dictArr.length) {
       const core = single ? k : (k.split(" ").find((t) => t.length >= 4 && !STOP.has(t)) || "");
       if (core && core.length >= 3) {
@@ -373,7 +374,16 @@
           const it = dictArr[i];
           if (it.k === k) continue;
           if (it.k.includes(" ")) {
-            if (phrases.length < 4 && reWhole.test(it.k) && it.k.length <= 32) phrases.push(it);
+            if (phrases.length < 4 && reWhole.test(it.k) && it.k.length <= 32) {
+              const normP = it.k.replace(/\./g, "").replace(/\b(sb|sth|somebody|something|one's|oneself)\b/g, "").replace(/\s+/g, " ").trim();
+              const zhCore = it.zh.split(/[；;（(]/)[0].trim();
+              const sig = `${normP}|${zhCore}`;
+              if (!seenPhraseSig.has(sig) && !seenPhraseSig.has(`zh:${zhCore}`)) {
+                seenPhraseSig.add(sig);
+                seenPhraseSig.add(`zh:${zhCore}`);
+                phrases.push(it);
+              }
+            }
           } else if (single && stem.length >= 4 && family.length < 4 && it.k.startsWith(stem) && Math.abs(it.k.length - core.length) <= 6) {
             family.push(it);
           }
@@ -1565,7 +1575,7 @@
         </form>
         ${res ? `
           <div class="mm-diff-box ${res.ok ? "is-ok" : "is-bad"}" style="text-align:left">
-            <div class="mm-diff-line">${res.ok ? "拼写完全正确！" : `逐字母核对（标准拼写：<b>${esc(e.w)}</b>）：`}<div class="mm-diff-txt" style="font-family:var(--en)">${res.html}</div></div>
+            <div class="mm-diff-line"><span>${res.ok ? "拼写完全正确！" : `逐字母核对（标准拼写：<b>${esc(e.w)}</b>）：`}</span><div class="mm-diff-txt" style="font-family:var(--en)">${res.html}</div></div>
           </div>
           ${insightsHTML(e, false)}
           <div class="vb-rv-actions">

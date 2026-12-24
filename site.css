@@ -1951,6 +1951,9 @@ a.st-hs-cell:hover { border-color: color-mix(in srgb, var(--brand) 38%, var(--li
 }
 @media (max-width: 720px) {
   .vb-hub, .vb-add-box, .vb-packs-box { padding: 16px !important; }
+  .vb-hub > *, .vb-hub-top, .vb-hub-top > *, .vb-hub-lead { min-width: 0; max-width: 100%; }
+  .vb-hub .sc-stage-pill { max-width: 100%; white-space: normal; flex-wrap: wrap; border-radius: 11px; padding: 5px 11px; row-gap: 2px; line-height: 1.45; }
+  .vb-hub .sc-stage-pill i { border-left: 0; padding-left: 0; font-size: 12px; }
   .vb-hub-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .vb-modes { grid-template-columns: minmax(0, 1fr); gap: 8px; }
   .vb-add-grid, .vb-packs-grid, .vb-q-opts { grid-template-columns: minmax(0, 1fr); }
