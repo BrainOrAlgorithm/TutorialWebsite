@@ -74,7 +74,7 @@ img, svg { max-width: 100%; }
 .brand { display: flex; align-items: center; gap: 9px; color: var(--ink); font-size: 18px; font-weight: 600; white-space: nowrap; }
 .brand img { width: 30px; height: 30px; border-radius: 7px; }
 .nav { display: flex; gap: 2px; height: 100%; }
-.nav a { position: relative; display: flex; align-items: center; gap: 6px; padding: 0 13px; color: var(--ink2); font-size: 15px; }
+.nav a { position: relative; display: flex; align-items: center; gap: 6px; padding: 0 13px; color: var(--ink2); font-size: 15px; white-space: nowrap; }
 .nav a:hover { color: var(--ink); }
 .nav a.on { color: var(--brand); font-weight: 600; }
 .nav a.on::after { content: ""; position: absolute; inset: auto 13px -1px; height: 2px; background: var(--brand); border-radius: 2px; }
@@ -108,7 +108,8 @@ img, svg { max-width: 100%; }
 .lhead { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px; color: var(--ink2); font-size: 14.5px; }
 .lhead b { color: var(--ink); font-variant-numeric: tabular-nums; }
 .lhead .btn-link { margin-left: 10px; }
-.lhead select, .vb-toolbar select, .vb-card select, .vb-pop-select, .sel { height: 34px; padding: 0 28px 0 10px; border: 1px solid var(--line2); border-radius: 8px; font-size: 14px; -webkit-appearance: none; appearance: none; background: var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='none' stroke='%237a8394' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M3 4.5l3 3 3-3'/%3E%3C/svg%3E") no-repeat right 9px center; }
+.lhead select, .vb-toolbar select, .vb-card select, .vb-pop-select, .sel { height: 34px; padding: 0 28px 0 10px; border: 1px solid var(--line2); border-radius: 8px; font-size: 14px; -webkit-appearance: none !important; -moz-appearance: none !important; appearance: none !important; background: var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='none' stroke='%237a8394' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M3 4.5l3 3 3-3'/%3E%3C/svg%3E") no-repeat right 9px center; }
+.lhead select::picker-icon, .vb-toolbar select::picker-icon, .vb-card select::picker-icon, .vb-pop-select::picker-icon, .sel::picker-icon { display: none; }
 .month { margin: 26px 0 8px; color: var(--ink3); font-size: 13.5px; font-weight: 500; }
 .month:first-child { margin-top: 0; }
 .plist { background: var(--card); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); overflow: hidden; }
@@ -1415,15 +1416,16 @@ a.st-hs-cell:hover { border-color: color-mix(in srgb, var(--brand) 38%, var(--li
 .st-week-mini { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 8px; }
 
 /* 主页面堆叠布局 */
-.st-stack { display: grid; gap: 20px; }
+.st-stack { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; width: 100%; max-width: 100%; }
+.st-stack > *, .st-cd-panel > *, .st-diag-panel > *, .st-daily-grid > *, .st-checkin-side > *, .st-diag-hero > * { min-width: 0; max-width: 100%; }
 .st-stack > .panel { margin-top: 0 !important; }
-.st-inline-filters { margin: 14px 0 16px; }
+.st-inline-filters { margin: 14px 0 16px; max-width: 100%; }
 .st-inline-filters .frow { grid-template-columns: 52px minmax(0, 1fr); gap: 8px; }
 
 /* ① 中考倒计时大面板 */
-.st-cd-panel { display: grid; gap: 18px; }
+.st-cd-panel { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; overflow: hidden; }
 .st-cd-top { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
-.st-cd-lead { flex: 1 1 380px; min-width: 0; }
+.st-cd-lead { flex: 1 1 280px; min-width: 0; }
 .st-cd-eyebrow { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
 .st-cd-lead h2 { font-size: 22px; color: var(--ink); }
 .st-cd-note { margin-top: 6px; font-size: 14.8px; line-height: 1.72; color: var(--ink2); }
@@ -1466,7 +1468,7 @@ a.st-hs-cell:hover { border-color: color-mix(in srgb, var(--brand) 38%, var(--li
 .st-daily-acts { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding-top: 14px; border-top: 1px solid var(--line); }
 
 /* 打卡侧栏 */
-.st-checkin-side { display: grid; gap: 16px; }
+.st-checkin-side { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; overflow: hidden; }
 .st-ck-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
 .st-ck-head h3 { font-size: 16.5px; color: var(--ink); }
 .st-ck-head > div span { display: block; margin-top: 2px; font-size: 12.8px; color: var(--ink3); }
@@ -1512,13 +1514,13 @@ a.st-hs-cell:hover { border-color: color-mix(in srgb, var(--brand) 38%, var(--li
 .st-badge span { display: block; font-size: 11.5px; color: var(--ink3); line-height: 1.35; }
 
 /* ③ 薄弱知识点诊断与雷达图 */
-.st-diag-panel { display: grid; gap: 18px; }
+.st-diag-panel { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; overflow: hidden; }
 .st-diag-hero { display: grid; grid-template-columns: minmax(320px, 410px) minmax(0, 1fr); gap: 18px; align-items: stretch; }
-.st-radar-card { padding: 16px 18px; border-radius: 12px; background: var(--soft); border: 1px solid var(--line); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; }
+.st-radar-card { padding: 16px 18px; border-radius: 12px; background: var(--soft); border: 1px solid var(--line); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; min-width: 0; overflow: hidden; }
 .st-radar-h { width: 100%; display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
 .st-radar-h b { font-size: 15px; color: var(--ink); }
 .st-radar-h span { font-size: 12px; color: var(--ink3); }
-.st-radar-svg { width: 100%; max-width: 370px; height: auto; overflow: visible; }
+.st-radar-svg { width: 100%; max-width: 390px; height: auto; display: block; overflow: hidden; }
 .st-rad-ring { fill: none; stroke: var(--line2); stroke-width: 1; }
 .st-rad-spoke { stroke: var(--line); stroke-width: 1; }
 .st-rad-goal { fill: none; stroke: var(--ok); stroke-width: 1.4; stroke-dasharray: 4 3; opacity: .7; }
@@ -1581,23 +1583,31 @@ a.st-hs-cell:hover { border-color: color-mix(in srgb, var(--brand) 38%, var(--li
 .st-mat-meta b { color: var(--ink); }
 .st-mat-acts { flex: none; display: flex; align-items: center; gap: 8px; }
 
-@media (max-width: 1100px) {
+@media (max-width: 1120px) {
+  .site-h .wrap { gap: 14px; }
+  .nav a { padding: 0 9px; font-size: 14px; }
   .st-home-strip { grid-template-columns: minmax(0, 1fr); }
   .st-milestones { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .st-daily-grid { grid-template-columns: minmax(0, 1fr); }
-  .st-diag-hero { grid-template-columns: minmax(0, 1fr); }
   .st-sched-grid { grid-template-columns: minmax(0, 1fr); }
 }
+@media (max-width: 960px) {
+  .st-diag-hero { grid-template-columns: minmax(0, 1fr); }
+}
 @media (max-width: 720px) {
+  .st-cd-panel, .st-daily-main, .st-checkin-side, .st-diag-panel, .st-me-card { padding: 16px !important; }
   .st-milestones { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .st-rx-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .st-mat-row { flex-direction: column; align-items: stretch; gap: 10px; }
   .st-mat-acts { justify-content: flex-end; }
   .st-cd-digits { width: 100%; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 7px; }
-  .st-cd-box, .st-cd-box.is-days { min-width: 0; padding: 10px 6px; }
-  .st-cd-box b, .st-cd-box.is-days b { font-size: 24px; }
+  .st-cd-box, .st-cd-box.is-days { min-width: 0; padding: 10px 4px; }
+  .st-cd-box b, .st-cd-box.is-days b { font-size: 22px; }
   .st-inline-filters .frow { grid-template-columns: minmax(0, 1fr); }
-  .st-inline-filters .fopts { margin: 0; padding: 0; }
+  .st-cd-controls .fopts, .st-inline-filters .fopts, .st-mat-bar .fopts { margin: 0; padding: 0; max-width: 100%; }
+  .st-cd-controls .fopts { flex-wrap: wrap; overflow-x: visible; gap: 4px; }
+  .st-pack-row { flex-wrap: wrap; }
+  .st-radar-card, .st-rx-card { padding: 14px; }
   .st-badges { grid-template-columns: minmax(0, 1fr); }
   .st-mode-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }

@@ -584,7 +584,7 @@
       </g>`;
     }).join("");
 
-    return `<svg viewBox="0 0 380 308" class="st-radar-svg" role="img" aria-label="各模块掌握度能力雷达图">
+    return `<svg viewBox="-26 0 432 308" class="st-radar-svg" role="img" aria-label="各模块掌握度能力雷达图">
       ${rings}${spokes}${goalPoly}${dataPoly}${dots}${labels}
     </svg>`;
   }
