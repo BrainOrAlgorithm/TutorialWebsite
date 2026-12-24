@@ -311,7 +311,14 @@
   }
 
   // ==================== 导航与网址 ====================
-  const NAV = [["#/", "试卷", '<path d="M6 3.5h8.5L19 8v12.5H6zM14 3.5V8.5h5M9 12.5h7M9 16.5h5"/>'], ["#/practice", "专项练习", '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".6"/>'], ["#/wrong", "错题本", '<path d="M5 4.5h14v15.5H5zM9.5 9.5l5 5M14.5 9.5l-5 5"/>'], ["#/vocab", "单词本", '<path d="M6 4h12.5v13.5H7.5A1.5 1.5 0 0 0 6 19zM6 19a1.5 1.5 0 0 0 1.5 1.5h11v-3M10 8h5"/>'], ["#/me", "我的", '<circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20c.8-3.8 3.700-5.700 7.5-5.700s6.700 1.900 7.5 5.700"/>']];
+  const NAV = [
+    ["#/", "试卷", '<path d="M6 3.5h8.5L19 8v12.5H6zM14 3.5V8.5h5M9 12.5h7M9 16.5h5"/>'],
+    ["#/practice", "专项练习", '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".6"/>'],
+    ["#/schools", "济南学府", '<path d="M3 9.5L12 5l9 4.5-9 4.5-9-4.5zM6 11.5V17c0 1.4 2.7 2.5 6 2.5s6-1.1 6-2.5v-5.5"/>'],
+    ["#/wrong", "错题本", '<path d="M5 4.5h14v15.5H5zM9.5 9.5l5 5M14.5 9.5l-5 5"/>'],
+    ["#/vocab", "单词本", '<path d="M6 4h12.5v13.5H7.5A1.5 1.5 0 0 0 6 19zM6 19a1.5 1.5 0 0 0 1.5 1.5h11v-3M10 8h5"/>'],
+    ["#/me", "我的", '<circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20c.8-3.8 3.700-5.700 7.5-5.700s6.700 1.900 7.5 5.700"/>']
+  ];
   let base = "#/";
   function drawNav() {
     const w = E.getWrongBook().filter((x) => !x.ok).length, v = window.QuanchengVocab ? window.QuanchengVocab.count() : 0;
@@ -328,14 +335,14 @@
     if (parts[0] === "p" && parts[1]) { E.openPaper(parts[1], parts[2] || "", parts[3]); return; }
     if (parts[0] === "do") { if (virtual) { E.openVirtual(virtual); return; } history.replaceState(null, "", "#/practice"); cur = "#/practice"; parts[0] = "practice"; }
     if (E.getCurrentPaper() || document.body.classList.contains("exam-mode-active")) E.closePaper(true);
-    base = { practice: "#/practice", wrong: "#/wrong", vocab: "#/vocab", me: "#/me" }[parts[0]] || "#/";
-    if (h.includes("?")) { const q = new URLSearchParams(h.split("?")[1]); [["q", "q"], ["g", "grade"], ["s", "subject"], ["d", "district"], ["t", "type"], ["y", "year"]].forEach(([a, b]) => { F[b] = q.get(a) || ""; }); F.n = PAGE; }
+    base = { practice: "#/practice", schools: "#/schools", wrong: "#/wrong", vocab: "#/vocab", me: "#/me" }[parts[0]] || "#/";
+    if (base === "#/" && h.includes("?")) { const q = new URLSearchParams(h.split("?")[1]); [["q", "q"], ["g", "grade"], ["s", "subject"], ["d", "district"], ["t", "type"], ["y", "year"]].forEach(([a, b]) => { F[b] = q.get(a) || ""; }); F.n = PAGE; }
     const voc = base === "#/vocab";
     view.classList.toggle("hidden", voc); vocabView.classList.toggle("hidden", !voc);
     drawNav();
-    ({ "#/": drawPapers, "#/practice": drawPractice, "#/wrong": drawWrong, "#/me": drawMe, "#/vocab": () => window.QuanchengVocab.render() })[base]();
+    ({ "#/": drawPapers, "#/practice": drawPractice, "#/schools": () => window.QCSchools && window.QCSchools.render(view, parts[1] || "", h.includes("?") ? h.split("?")[1] : ""), "#/wrong": drawWrong, "#/me": drawMe, "#/vocab": () => window.QuanchengVocab.render() })[base]();
     document.title = base === "#/" ? TITLE : `${NAV.find((n) => n[0] === base)[1]} - 泉城题库`;
-    const y = from && (from.startsWith("#/p/") || from === "#/do") ? scrollAt[h] || 0 : 0;
+    const y = from && (from.startsWith("#/p/") || from === "#/do" || (base === "#/schools" && !parts[1] && from.startsWith("#/schools/"))) ? scrollAt[h] || 0 : 0;
     requestAnimationFrame(() => window.scrollTo({ top: y, behavior: "instant" }));
   }
   const TITLE = document.title;
