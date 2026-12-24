@@ -136,10 +136,11 @@
     const H = getHelpers();
     const jCnt = H ? H.juniorCount() : 220;
     const sCnt = LIST.length;
-    return `<div class="sc-mode-tabs" role="tablist" aria-label="学段与工具切换">
+    return `<div class="sc-mode-tabs" role="tablist" aria-label="学段与升学工具切换">
       <a href="#/schools" role="tab" aria-selected="${active === "junior"}" class="sc-mode-tab${active === "junior" ? " on" : ""}">初中学府 <i>${jCnt} 所</i></a>
       <a href="#/schools/hs" role="tab" aria-selected="${active === "senior"}" class="sc-mode-tab${active === "senior" ? " on" : ""}">高中学府 <i>${sCnt ? `${sCnt} 所` : "独立分版"}</i></a>
-      <a href="#/schools/path" role="tab" aria-selected="${active === "path"}" class="sc-mode-tab is-accent${active === "path" ? " on" : ""}">初升高路径与提分</a>
+      <a href="#/schools/path" role="tab" aria-selected="${active === "path"}" class="sc-mode-tab is-accent${active === "path" ? " on" : ""}">路径与提分</a>
+      <a href="#/schools/policy" role="tab" aria-selected="${active === "policy"}" class="sc-mode-tab${active === "policy" ? " on" : ""}">初升高政策解读</a>
     </div>`;
   }
 
@@ -1115,9 +1116,10 @@
       </div>` : ""}
 
       <div class="hs-path-box">
-        <div class="hs-path-h"><h3>① 指标生与综评通道策略（2026 官方口径）</h3></div>
+        <div class="hs-path-h"><h3>① 指标生与综评通道策略（2026 官方口径）</h3><a class="btn-link" href="#/schools/policy">看不懂“3个平行志愿”？点看白话图解 →</a></div>
         <p class="sc-p">${recTip}</p>
         <p class="sc-p hs-subp">${juniorQuotaTip}</p>
+        <p class="sc-p hs-subp"><b>大白话速懂“指标生 3 个平行志愿”：</b>就是优质公办高中把 ≥60% 的名额分到各初中，只跟本校同学拼；2026 起从只能填 1 所改成可填 <b>A(冲) / B(稳) / C(保) 3 所学校</b>，电脑按本校分数从高到低依次查 A→B→C，A 满了自动看 B、B 满了看 C，大大降低滑档风险！<a href="#/schools/policy" style="color:var(--brand);font-weight:600"> 查看完整小明选校例子与全部批次解读 →</a></p>
       </div>
 
       <div class="hs-path-box">
@@ -1256,6 +1258,190 @@
       const lbl = inp.closest(".hs-sub-inp")?.querySelector("i");
       if (lbl && m.weight < 1) lbl.textContent = `×${m.weight}=${Math.round((Number(PATH.subs[m.key]) || 0) * m.weight)}`;
     });
+  }
+
+  // ==================== 济南初升高政策通透解读（大白话专版 #/schools/policy） ====================
+  function renderPolicyPage(el) {
+    const y26 = GK_LINES.y2026 || {}, y25 = GK_LINES.y2025 || {}, y24 = GK_LINES.y2024 || {};
+    el.innerHTML = `<div class="page-t sc-page-t">
+        <div>
+          <div class="sc-title-row"><h1>济南初升高政策通透解读</h1><span class="sc-stage-pill"><span class="sc-stage-dot"></span><b>2026 官方大白话指南</b><i>零术语·一眼看懂</i></span></div>
+          <p>用最直白的大白话，把济南初中升高中全部 5 条通道、660 分怎么算、小学科等级怎么卡人、2026「指标生 3 个平行志愿」怎么录、统招 7 平行志愿、免中考综评和全年时间表一次讲透。</p>
+        </div>
+        ${topTabsHTML("policy")}
+      </div>
+
+      <div class="stats sc-stats">
+        <div><b>660 分</b><span>中考计分满分（语数英物化体）</span></div>
+        <div><b>435 分</b><span>2026 普高指导线（过线方报普高）</span></div>
+        <div><b>3 / 7 / 5</b><span>一批指标3 · 二批统招7 · 三批征集5</span></div>
+        <div><b>1,392 人</b><span>2026 提前免中考综评 12 校名额</span></div>
+      </div>
+
+      <section class="panel pol-sec">
+        <div class="pol-sec-h">
+          <div>
+            <h2>一、济南初中升高中，一共有哪 5 条路？（从早到晚按顺序走）</h2>
+            <p>很多家长以为中考只有“考分报志愿”这一条路，其实济南初升高是<b>层层递进、前面没录上自动进下一关</b>的 5 关体系：</p>
+          </div>
+          <span class="sc-acc is-exact">2026 官方全通道</span>
+        </div>
+        <div class="pol-paths">
+          <div class="pol-path-card is-zp">
+            <span class="pol-step">第 1 关 · 5 月中旬（免中考）</span>
+            <h3>综合评价招生试点（原“推荐生”）</h3>
+            <p><b>最省心的“提前上岸”：</b>省实验、历城二中、山师附中等 12 所重点高中共 <b>1,392 个免中考名额</b>。5 月 11–12 日网报、5 月 16–17 日考笔试+面试，录取了就<b>不用参加 6 月中考直接上高中</b>；没考上<b>零损失</b>，照常参加 6 月中考！</p>
+            <a class="btn-link" href="#/zongping">进入「推荐生·综评」专属频道（含 12 校考法与把握度测算） →</a>
+          </div>
+          <div class="pol-path-card">
+            <span class="pol-step">第 2 关 · 7 月初（第一批次·提前/特长）</span>
+            <h3>艺体特长生 & “3+4”对口贯通本科</h3>
+            <p>有音乐、美术、体育等专业特长且通过 6 月底高中专业测试的考生，第一批次最多可填 <b>2 个艺体特长生志愿</b>（文化课分数线显著低于统招线）；另可填 <b>1 个“3+4”中职本科贯通志愿</b>（3 年中职 + 转段考核直升省内本科）。</p>
+          </div>
+          <div class="pol-path-card is-hot">
+            <span class="pol-step">第 3 关 · 7 月上旬（第一批次·最大红利）</span>
+            <h3>指标生「3 个平行志愿」（2026 重大新政！）</h3>
+            <p><b>普通初中逆袭重点高中的王牌通道！</b>优质公办高中拿出 <b>≥60%</b> 的招生名额，直接分摊到每一所初中学校里，<b>只跟本校同学拼排名、不跟全市拼！</b>2026 年起从只能报 1 所升级为可报 <b>3 所平行志愿（A冲/B稳/C保）</b>，容错率大幅提升！</p>
+          </div>
+          <div class="pol-path-card">
+            <span class="pol-step">第 4 关 · 7 月中下旬（第二批次·全市大排队）</span>
+            <h3>统招生「7 个平行志愿」（公办 + 综合高中 + 民办）</h3>
+            <p>指标生没录上、或不具备指标生资格的考生，凭 660 中考总分在全市统一排位！最多可一口气填 <b>7 个平行志愿</b>，市属公办普高、4 所公办综合高中（历城职专/理工/旅游/传媒）、民办普高（含普惠/非普惠学位）及职校可梯度兼报。</p>
+          </div>
+          <div class="pol-path-card">
+            <span class="pol-step">第 5 关 · 7 月下旬（第三批次·最后兜底）</span>
+            <h3>征集志愿「5 个平行志愿」（补录机会）</h3>
+            <p>第二批次录完后，仍有剩余名额的公办普高、民办普高与职业院校会向全市公布缺额，未录取考生最多可填 <b>5 个平行志愿</b>进行补录，是压线考生的最后一次普高上车机会。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel pol-sec is-highlight" id="polQuota">
+        <div class="pol-sec-h">
+          <div>
+            <h2>二、彻底讲透：什么是「指标生 3 个平行志愿」？（拿小明举例子，半分钟全懂！）</h2>
+            <p>这是 2026 年济南中考最让家长容易迷糊、也最值钱的一项新变化——以前只能赌 1 所，现在能按“冲·稳·保”填 3 所。</p>
+          </div>
+          <span class="sc-acc is-exact">2026 新政核心解读</span>
+        </div>
+
+        <div class="pol-compare-2">
+          <div class="pol-mini">
+            <b>2025 年及以前（只能填 1 所 · 一票定生死）</b>
+            <p>只能报 1 所高中当指标生。如果孩子本校排第 5 名，想冲省实验（本校只有 2 个名额），一旦前面有 2 个同学也报了省实验，孩子直接落榜、当场失去全部指标生红利，只能去第二批次跟全市硬拼裸分！</p>
+          </div>
+          <div class="pol-mini is-new">
+            <b>2026 年起（改为 3 个平行志愿 · 两次兜底！）</b>
+            <p>可以一口气填 <b>志愿 A（冲）、志愿 B（稳）、志愿 C（保）</b> 3 所高中！电脑严格执行 <b>「校内排位、分数优先、遵循志愿、一轮投档」</b>，高分先挑、A 满自动看 B、B 满自动看 C，极大避免高分滑档！</p>
+          </div>
+        </div>
+
+        <div class="pol-story">
+          <h3>🌰 举个最实在的例子：小明怎么靠「3 个平行志愿」稳稳上岸？</h3>
+          <p class="sc-p">假设<b>小明</b>所在初中分到的指标生名额为：<b>省实验 2 个、山师附中 3 个、济钢高中 5 个</b>。中考出分后，小明在<b>本校排第 5 名</b>，他填的 3 个平行指标生志愿是：<b>A 省实验（冲）→ B 山师附中（稳）→ C 济钢（保）</b>。</p>
+          <div class="pol-steps-4">
+            <div class="pol-st"><span>第 1 步 · 分数优先</span><b>本校从高到低排队</b><p>本校第 1 名先选，第 2、3、4 名依次选完，再轮到第 5 名小明。<b>高分绝对优先！</b>哪怕小明的志愿 B 撞上本校第 6 名的志愿 A，电脑也先把名额给高分的小明！</p></div>
+            <div class="pol-st"><span>第 2 步 · 先查志愿 A</span><b>省实验 2 个名额满了</b><p>轮到小明时，前 4 名里已有 2 人拿走了省实验名额。A 志愿没录上——<b>别慌，不会淘汰！</b>电脑立刻在同一秒自动去看他的志愿 B。</p></div>
+            <div class="pol-st is-win"><span>第 3 步 · 再查志愿 B</span><b>山师附中还剩名额 → 录取！</b><p>前 4 名里只有 1 人报了山师附中，3 个名额还剩 2 个！电脑立刻把小明<b>正式录取到山师附中</b>，后面的志愿 C 自动作废。</p></div>
+            <div class="pol-st"><span>第 4 步 · 万一全没录上</span><b>自动进第二批统招</b><p>假如极端情况 A、B、C 名额全满，小明也不会没学上——自动进入第二批次 <b>7 个平行统招志愿</b>，凭 660 中考裸分跟全市一起录！</p></div>
+          </div>
+        </div>
+
+        <div class="pol-rules-box">
+          <h4>谁有资格当“指标生”？必须同时满足 3 条硬要求：</h4>
+          <ul>
+            <li><b>学籍要求：</b>须为具有连续三年初中学籍的应届毕业生（往届生、初三非随父母工作调动转入的学生不享有指标生资格；济南 2015 年及以后入学的孩子已不再另设“择校生”标签）。</li>
+            <li><b>分数底线：</b>中考计分总分必须达到当年<b>全市普通高中志愿填报指导线</b>（2026 年为 <b>${GUIDE.y2026} 分</b>，2025 为 ${GUIDE.y2025} 分，2024 为 ${GUIDE.y2024} 分）。</li>
+            <li><b>等级底线：</b>综合素质评价总评及生物、地理、历史、道德与法治四科须达到目标高中公示等级（公办重点通常要求 <b>C 级及以上</b>），信息科技、实验操作、艺术、综合实践均须<b>合格</b>。</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="panel pol-sec">
+        <div class="pol-sec-h">
+          <div>
+            <h2>三、济南中考 660 分到底怎么算？小学科不计分是不是就能摆烂？</h2>
+            <p>千万别踩坑！济南中考实行<b>「分数 + 等级」双门槛</b>，660 分决定你能报哪一档，小学科等级决定你有没有进门资格！</p>
+          </div>
+        </div>
+        <div class="pol-score-6">
+          <div><b>语文</b><strong>150 分</strong><span>卷面原始分直计</span></div>
+          <div><b>数学</b><strong>150 分</strong><span>卷面原始分直计</span></div>
+          <div><b>英语</b><strong>150 分</strong><span>含听力 30 分直计</span></div>
+          <div class="is-w"><b>物理</b><strong>90 分</strong><span>卷面 100×0.9 四舍五入</span></div>
+          <div class="is-w"><b>化学</b><strong>60 分</strong><span>卷面 100×0.6 四舍五入</span></div>
+          <div><b>体育</b><strong>60 分</strong><span>原始分直计·必拿高分</span></div>
+        </div>
+        <div class="pol-compare-2" style="margin-top:12px">
+          <div class="pol-mini">
+            <b>⚠️ 为什么小学科（生/地/史/道法）绝对不能摆烂？</b>
+            <p>① <b>报考普高硬门槛：</b>报考公办普高指标生和统招，生物、地理、历史、道法通常须达 <b>C 级及以上</b>，实验/信息/艺术须<b>合格</b>，有一科 D 或不合格就可能与重点高中无缘！<br>② <b>免中考综评生死线：</b>初二 6 月的生物、地理会考直接决定能否报免中考综评——省实验/历城二中/西城实验要<b>双 A</b>，大学城/济外/济钢/济南一中/历城一中要<b>一 A 一 B+</b>，山师附中要<b>单科 A</b>，济南中学要<b>双 B+</b>！</p>
+          </div>
+          <div class="pol-mini">
+            <b>📌 同分怎么排位？历年普高指导线是多少？</b>
+            <p><b>官方同分排序规则：</b>若两位考生中考总分相同，系统依次比较 <b>语文+数学总分 → 语文或数学单科最高分 → 英语 → 物理 → 化学 → 体育</b>，高者排前。<br><b>近三年普高指导线（过线方可报普高）：</b>2024 年 <b>${GUIDE.y2024} 分</b>、2025 年 <b>${GUIDE.y2025} 分</b>、2026 年 <b>${GUIDE.y2026} 分</b>。<br><b>特例提醒：</b><a href="#/schools/hs/hs-jnfls" style="color:var(--brand);font-weight:600">济南外国语学校</a>统招线为“660 中考分 + 150 外语加试”（满分 810），须先参加外语加试合格。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel pol-sec">
+        <div class="pol-sec-h">
+          <div>
+            <h2>四、平行志愿怎么填不吃亏？主八区跨区与民办“普惠/非普惠”怎么区分？</h2>
+            <p>搞懂这 3 个实操细节，填志愿时能比别人少走 90% 的弯路。</p>
+          </div>
+        </div>
+        <div class="zp-intro-3">
+          <div class="zp-intro-card">
+            <b>① 二批 7 平行 & 三批 5 平行怎么排？</b>
+            <p>无论第一批 3 平行、第二批 7 平行还是第三批 5 平行，铁律都是<b>「从高到低、梯度拉开」</b>：前 2 个志愿“冲一冲”（比自己位次略高 5–15 分），中间 3 个“稳一稳”（紧贴自己 2026 对应位次），最后 2 个“保一保”（低于自己 15–30 分稳妥兜底）。<b>切忌 7 个全填高于自己 20 分的校！</b></p>
+          </div>
+          <div class="zp-intro-card">
+            <b>② 主八区招生片区与跨区规则</b>
+            <p><b>历下、市中、槐荫、天桥、历城、高新</b>六区统一打通为「市区统招大池」，互报全部市属公办高中；<b>章丘、长清</b>以本区公办高中为主（其中章丘四中、长清一中、长清中学另单列面向市区招生计划；市直属的大学城实验面向市区 110 + 长清定向 90）；全部「面向全市」民办高中主八区考生均可报考。</p>
+          </div>
+          <div class="zp-intro-card">
+            <b>③ 民办高中「普惠」与「非普惠」什么区别？</b>
+            <p>2026 年济南多所民办高中单列两档计划：<b>普惠性学位</b>享受政府补贴、学费大幅降低（约 1.5 万/年左右），因此报考人数多、录取线明显更高；<b>非普惠学位</b>按民办市场学费收费，分数线相对更低。填志愿时务必看清招生代码对应的“普惠/非普惠”类别！</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel pol-sec">
+        <div class="pol-sec-h">
+          <div>
+            <h2>五、初二到初三全年升学关键时间轴（家长照表盯节点，不错过任何一次机会）</h2>
+            <p>结合 2026 年济南市教育局官方日程整理，具体日期每年微调 1–3 天，请以当年正式公告为准。</p>
+          </div>
+        </div>
+        <div class="pol-year-grid">
+          <div class="pol-yr-card"><span>初二 · 6 月</span><b>生物、地理学业水平考试</b><p>决定免中考综评入场券！目标省实验/历城二中务必冲双 A，至少保一 A 一 B。</p></div>
+          <div class="pol-yr-card"><span>初三 · 4 月</span><b>中考体育测试 + 一模</b><p>体育 60 分实地开考，务必拿满 58–60 分；区一模成绩是定位校内排名的首张晴雨表。</p></div>
+          <div class="pol-yr-card is-accent"><span>初三 · 5 月 7–17 日</span><b>免中考综评（原推荐生）</b><p>5 月 7 日看简章 → 11–12 日网报（czxk.jnzk.net）→ 16–17 日笔面试 → 拟录取即免中考！</p></div>
+          <div class="pol-yr-card"><span>初三 · 5 月底–6 月</span><b>二模 + 全市中考（6月中旬）</b><p>6 月中旬迎战语文、数学、英语、物理、化学及历史、道法全市统考；6 月底艺体特长测试。</p></div>
+          <div class="pol-yr-card"><span>初三 · 7 月初</span><b>出分查位次 + 一批指标生</b><p>查 660 总分与全市一分一段位次；7 月 9–10 日填报第一批次（指标生 3 平行 + 特长生等）。</p></div>
+          <div class="pol-yr-card"><span>初三 · 7 月中下旬</span><b>二批统招 7 平行 + 三批征集</b><p>7 月 19–20 日填第二批次 7 平行志愿；7 月下旬未录满学校开放第三批次 5 平行征集志愿。</p></div>
+        </div>
+
+        <div class="hs-sdgk-bar" style="margin-top:16px">
+          <div class="hs-sdgk-t"><b>顺便看一眼 3 年后的高考口径：山东省新高考官方控制线（满分 750 · sdzk.cn）</b><span>2020年起取消一本/二本，统一划特招线与一段线</span></div>
+          <div class="hs-sdgk-grid">
+            <div><span>2026 年</span><b>特招线 ${y26.special || 525} · 一段线 ${y26.tier1 || 442}</b></div>
+            <div><span>2025 年</span><b>特招线 ${y25.special || 521} · 一段线 ${y25.tier1 || 441}</b></div>
+            <div><span>2024 年</span><b>特招线 ${y24.special || 521} · 一段线 ${y24.tier1 || 444}</b></div>
+          </div>
+        </div>
+
+        <div class="sc-hero-acts" style="margin-top:16px">
+          <a class="btn btn-primary" href="#/schools/path">去「路径与 6 科提分仪」实测分数与配卷 →</a>
+          <a class="btn" href="#/zongping">去「推荐生·综评」独立频道测把握度 →</a>
+          <a class="btn" href="#/schools/hs">查 58 所高中 2024–2026 官方分数线总表 →</a>
+          <a class="btn" href="#/schools">查 220 所主八区初中学府 3D 地图 →</a>
+        </div>
+      </section>
+
+      ${hsDisclaimerHTML()}`;
+    document.title = "济南初升高政策通透解读（2026大白话指南） - 济南学府 - 泉城题库";
   }
 
   // ==================== 供初中详情页调用的双向衔接卡 ====================
@@ -1440,6 +1626,7 @@
     if (rootEl !== el) return;
     if (mode === "detail") renderHSDetail(el, id);
     else if (mode === "path") renderPathPage(el);
+    else if (mode === "policy") renderPolicyPage(el);
     else renderHSList(el);
   }
 
