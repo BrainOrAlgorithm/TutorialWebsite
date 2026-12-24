@@ -275,7 +275,7 @@
       weak.forEach((w, idx) => {
         ctx.fillStyle = "#1b2130";
         ctx.font = `500 22px ${fontUi}`;
-        ctx.fillText(`${idx + 1}. ${w.t}（本次 ${w.ok}/${w.n} 题，建议去“每日一练 → 薄弱点诊断”靶向巩固）`, pad + 66, y + 84 + idx * 42);
+        ctx.fillText(`${idx + 1}. ${w.t}（本次 ${w.ok}/${w.n} 题，建议去“每日一练 → 薄弱诊断”靶向巩固）`, pad + 66, y + 84 + idx * 42, cardW - 132);
       });
     } else {
       roundRect(ctx, pad + 40, y, cardW - 80, 82, 16);

@@ -419,13 +419,14 @@
     if ("w" in d) { W[d.w] = d.v; W.n = 30; return drawWrong(); }
     if ("wMore" in d) { W.n += 30; const y = window.scrollY; drawWrong(); return window.scrollTo({ top: y, behavior: "instant" }); }
     if ("wOpen" in d) { W.open.has(d.wOpen) ? W.open.delete(d.wOpen) : W.open.add(d.wOpen); const w = E.getWrongBook().find((x) => x.id === d.wOpen), c = b.closest(".wb"); if (w && W.open.has(d.wOpen)) await D.load(w.paperId).catch(() => null); if (w && c.isConnected) { c.outerHTML = wrongCard(w); fillPics([w]); } return; }
-    if ("wOk" in d) { const l = E.getWrongBook(), w = l.find((x) => x.id === d.wOk); if (w) { w.ok = !w.ok; E.saveWrongBook(l); const y = window.scrollY; drawWrong(); window.scrollTo({ top: y, behavior: "instant" }); } return; }
+    if ("wOk" in d) { const l = E.getWrongBook(), w = l.find((x) => x.id === d.wOk); if (w) { w.ok = !w.ok; w.stage = w.ok ? 3 : 0; w.nextReviewAt = w.ok ? 0 : Date.now() + 86400000; E.saveWrongBook(l); const y = window.scrollY; drawWrong(); window.scrollTo({ top: y, behavior: "instant" }); } return; }
     if ("wDel" in d) { E.removeWrongItem(d.wDel); const y = window.scrollY; drawWrong(); return window.scrollTo({ top: y, behavior: "instant" }); }
     if ("wDoc" in d) return E.downloadWrongBookWord(wrongList());
     if ("wClear" in d) { if (await UI.confirm({ title: "清空错题本？", body: "所有错题记录都会删除，不能恢复。需要的话，先到“我的”里导出备份。", ok: "全部删除", cancel: "取消", danger: true })) { E.clearWrongBook(); drawWrong(); } return; }
     if ("wSrs" in d || "wSrsAll" in d) {
-      const pool = "wSrs" in d ? E.getWrongBook().filter(isSrsDue) : E.getWrongBook().filter((w) => !w.ok);
-      if (!pool.length) return UI.toast("当前没有待复习的错题");
+      const subFlt = (w) => !W.subject || w.subject === W.subject;
+      const pool = "wSrs" in d ? E.getWrongBook().filter((w) => subFlt(w) && isSrsDue(w)) : E.getWrongBook().filter((w) => subFlt(w) && !w.ok);
+      if (!pool.length) return UI.toast("当前学科没有待复习的错题");
       const l = pool.slice(0, "wSrs" in d ? 20 : 15), sub = l[0].subject, same = l.filter((w) => w.subject === sub);
       const slow = setTimeout(() => UI.toast("正在准备抗遗忘复习卷"), 600);
       virtual = await buildVirtual(`${sub}抗遗忘周期复习`, same.map((w) => ({ paperId: w.paperId, secId: w.secId, num: w.qNum })), { only: true });

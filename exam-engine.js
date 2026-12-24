@@ -1932,9 +1932,10 @@
       </div>
       <div class="x-dock">
         <button type="button" data-open-sheet="sheet">${ICO.sheet}<span data-dock-prog>${stats.answered}/${stats.total}</span></button>
-        ${S.mock && !S.submitted ? "" : `<button type="button" class="${S.showAllHandouts ? "on" : ""}" data-toggle-all-ana="1">${ICO.book}<span>${S.showAllHandouts ? "收起解析" : "全部解析"}</span></button>`}
+        <button type="button" data-toggle-scratch="1"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg><span>草稿纸</span></button>
+        ${S.mock && !S.submitted ? "" : `<button type="button" class="${S.showAllHandouts ? "on" : ""}" data-toggle-all-ana="1">${ICO.book}<span>${S.showAllHandouts ? "收起解析" : "解析"}</span></button>`}
         <button type="button" data-open-sheet="disp">${ICO.text}<span>显示</span></button>
-        ${S.submitted ? '<button type="button" class="pri" data-exam-retry="1">重做</button>' : '<button type="button" class="pri" data-exam-submit="1">交卷批改</button>'}
+        ${S.submitted ? '<button type="button" class="pri" data-exam-retry="1">重做</button>' : '<button type="button" class="pri" data-exam-submit="1">交卷</button>'}
       </div>
       <div class="x-drawer" data-drawer="sheet" hidden><div class="x-drawer-c"><div class="x-sheet-h"><h3>答题卡</h3><button type="button" class="x-ic" data-close-sheet="1" aria-label="关闭">${ICO.x}</button></div><div data-sheet>${sheet}</div></div></div>
       <div class="x-drawer" data-drawer="disp" hidden><div class="x-drawer-c"><div class="x-sheet-h"><h3>显示与下载</h3><button type="button" class="x-ic" data-close-sheet="1" aria-label="关闭">${ICO.x}</button></div>${disp}</div></div>`;
@@ -2192,7 +2193,7 @@
         const all = [...root.querySelectorAll("input[data-fill-q]")], nx = all[all.indexOf(e.target) + 1];
         if (nx) { nx.focus({ preventScroll: true }); nx.scrollIntoView({ behavior: "smooth", block: "center" }); } else e.target.blur();
       }
-      if (e.key === "Escape") closeOverlays();
+      if (e.key === "Escape") { if (SC.open) closeScratchpad(); closeOverlays(); }
     };
     root.onpointerdown = (e) => {
       const handle = e.target.closest("[data-split-resizer]");

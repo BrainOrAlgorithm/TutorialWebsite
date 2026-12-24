@@ -993,16 +993,29 @@
   // ==================== 口袋必背库（语文易错字挖空默写 + 理化方程式公式卡 + 英语句型熟词生义） ====================
   function getMemoState() { return loadLS(KEY_MEMO, {}); }
   function diffChineseHTML(input, target) {
-    const a = String(input || "").replace(/[\s，。？！、；：“”‘’.,?!]/g, "");
-    const b = String(target || "").replace(/[\s，。？！、；：“”‘’.,?!]/g, "");
-    if (!a) return { ok: false, html: `<span class="mm-miss">${esc(b)}</span>` };
-    if (a === b) return { ok: true, html: `<span class="mm-ok">${esc(b)}</span>` };
-    let html = "";
-    const len = Math.max(a.length, b.length);
-    for (let i = 0; i < len; i++) {
-      const ca = a[i] || "", cb = b[i] || "";
-      if (ca === cb) html += `<span class="mm-ok">${esc(cb)}</span>`;
-      else if (cb) html += `<span class="mm-err" title="你写了「${esc(ca || "漏字")}」">${ca ? `<s>${esc(ca)}</s>` : ""}${esc(cb)}</span>`;
+    const a = [...String(input || "").replace(/[\s，。？！、；：“”‘’.,?!]/g, "")];
+    const b = [...String(target || "").replace(/[\s，。？！、；：“”‘’.,?!]/g, "")];
+    if (!a.length) return { ok: false, html: `<span class="mm-miss">${esc(b.join(""))}</span>` };
+    if (a.join("") === b.join("")) return { ok: true, html: `<span class="mm-ok">${esc(b.join(""))}</span>` };
+    // LCS 最长公共子序列逐字精准对齐：漏字/多字绝不连累后续正确字！
+    const m = a.length, n = b.length;
+    const dp = Array.from({ length: m + 1 }, () => new Array(n + 1).fill(0));
+    for (let i = m - 1; i >= 0; i--) {
+      for (let j = n - 1; j >= 0; j--) {
+        dp[i][j] = a[i] === b[j] ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]);
+      }
+    }
+    let i = 0, j = 0, html = "";
+    while (i < m || j < n) {
+      if (i < m && j < n && a[i] === b[j]) {
+        html += `<span class="mm-ok">${esc(b[j])}</span>`; i++; j++;
+      } else if (i < m && j < n && dp[i + 1][j] === dp[i][j + 1]) {
+        html += `<span class="mm-err" title="你写了「${esc(a[i])}」"><s>${esc(a[i])}</s>${esc(b[j])}</span>`; i++; j++;
+      } else if (j < n && (i === m || dp[i][j + 1] >= dp[i + 1][j])) {
+        html += `<span class="mm-err" title="此处漏字">${esc(b[j])}</span>`; j++;
+      } else {
+        html += `<span class="mm-err" title="多写了「${esc(a[i])}」"><s>${esc(a[i])}</s></span>`; i++;
+      }
     }
     return { ok: false, html };
   }
@@ -1631,6 +1644,14 @@
       if ("stWeakZj" in d) { await launchWeaknessPack(true); return; }
       if ("stDrill" in d) { await launchTopicDrill(d.stDrill); return; }
     });
+    document.addEventListener("keydown", (e) => {
+      if (!rootEl || !rootEl.querySelector(".mm-panel") || S.tab !== "memorize") return;
+      if (/INPUT|TEXTAREA|SELECT/.test((e.target && e.target.tagName) || "")) return;
+      if (e.key === " " && S.memoSub !== "cn") { e.preventDefault(); S.memoFlipped = !S.memoFlipped; renderAll(); }
+      else if (e.key === "ArrowLeft") { e.preventDefault(); S.memoIdx = Math.max(0, S.memoIdx - 1); S.memoFlipped = false; S.memoResult = null; renderAll(); }
+      else if (e.key === "ArrowRight") { e.preventDefault(); S.memoIdx = S.memoIdx + 1; S.memoFlipped = false; S.memoResult = null; renderAll(); }
+    });
+
     document.addEventListener("submit", (e) => {
       if (!e.target || !e.target.matches("[data-mm-cn-form]")) return;
       e.preventDefault();
