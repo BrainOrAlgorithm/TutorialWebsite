@@ -14,6 +14,52 @@
   const TIERS = ["泉城领航", "区域名校", "口碑强校", "特色学府", "区域骨干"];
   const TIER_RANK = { "泉城领航": 1, "区域名校": 2, "口碑强校": 3, "特色学府": 4, "区域骨干": 5 };
   const TIER_CLS = { "泉城领航": "t1", "区域名校": "t2", "口碑强校": "t3", "特色学府": "t4", "区域骨干": "t5" };
+  const DIST_SLUG = {
+    "历下区": "lixia", "市中区": "shizhong", "槐荫区": "huaiyin", "天桥区": "tianqiao",
+    "历城区": "licheng", "高新区": "gaoxin", "章丘区": "zhangqiu", "长清区": "changqing"
+  };
+  const DISTRICT_PROFILES = {
+    "历下区": {
+      tagline: "高校附属与老牌名校云集，集团化高位均衡领跑泉城",
+      desc: "依托山大附中、燕山中学、山师二附中、甸柳一中四大领航校，叠加德润、东方双语、辅仁、省实验初中等骨干集群，教育资源密度与综合素养培养水平居全市前列。",
+      highlights: ["山大/山师高校附中引领", "集团化新建校起点高", "综合素质与学科并重"]
+    },
+    "市中区": {
+      tagline: "百年传统强校底蕴深厚，育英与实验双核辐射南城",
+      desc: "以育英中学、济南实验初级中学为双龙头，育秀、泉景、舜耕、育贤、十四中、二十七中等公办强校梯队扎实，南城片区九年一贯制新校体系成熟，指标生基数稳健。",
+      highlights: ["育英/实验双核领航", "全区公办体系扎实均衡", "领秀城/兴隆新校口碑强"]
+    },
+    "槐荫区": {
+      tagline: "传统名校稳健提质，西客站与医学中心新校加速崛起",
+      desc: "以济微中学、十二中、阳光100、二十中、西城实验、槐荫中学为区域核心，近年在西客站与国际医学中心片区密集布局高标准九年一贯制新校，整体发展势头强劲。",
+      highlights: ["济微/西城实验双翼带动", "西城新区配套扩容", "公办九年一贯制占比高"]
+    },
+    "天桥区": {
+      tagline: "老牌口碑名校筑底，黄河南岸名校合作与新校焕新",
+      desc: "由汇才学校、济南十三中、宝华中学、明湖中学、泺口实验组成坚实口碑阵营，叠加文澜中学公办寄宿特色及京师实验、五柳岛等2025年新校启用，生源回流明显。",
+      highlights: ["汇才/十三中/泺口强口碑", "北师大等高起点合作新校", "公办寄宿特色选择"]
+    },
+    "历城区": {
+      tagline: "稼轩与济外旗舰领衔，华山、唐冶、雪山新城强校成群",
+      desc: "兼具济南稼轩学校、济南外国语学校、振声学校等全市顶尖强校，以及历城双语、华山中学、唐冶中学、历城五中/三中等高口碑公办名校，公办民办双轨选择极为丰富。",
+      highlights: ["稼轩/济外全市顶尖标杆", "历城二中集团全面辐射", "华山/唐冶新城优质聚集"]
+    },
+    "高新区": {
+      tagline: "海川与东城逸家双轮驱动，国家级功能区五街道三片布局",
+      desc: "国家级高新技术产业开发区（非民政独立行政区，标准行政边界归属历城区为主、兼跨历下区），现由高新区管委会常态化代管舜华路（中心区）、孙村/巨野河（东区）、遥墙/临港（北区）5个街道。以海川中学、东城逸家初级中学、高新第一实验、瀚阳学校领跑。",
+      highlights: ["代管舜华路/孙村/巨野河/遥墙/临港5街道", "海川/东城逸家强势领跑", "东区与北区新校全面提质"]
+    },
+    "章丘区": {
+      tagline: "城乡全域梯度清晰，章丘双语与实验系公办民办并进",
+      desc: "城区拥有章丘双语、章丘实验中学、第二实验中学、章丘四中初中部、东城实验、道通实验等区域强校，同时完整覆盖全区18个街镇公办骨干初中，衔接章丘四中与章丘中学。",
+      highlights: ["双语/实验/四中初中强阵营", "公办民办特色互补", "全区18街镇完整覆盖"]
+    },
+    "长清区": {
+      tagline: "大学城高校群深度赋能，老城强校与新城名校协同发展",
+      desc: "老城区以长清实验中学、长清一初中为底蕴核心，大学城与崮云湖片区依托山师大等高校合作打造大学城实验初中、二初中、长清湖实验、华曜实验等高人气学府。",
+      highlights: ["大学城高校资源赋能", "实验/一初中深厚积淀", "长清湖/华曜新校高关注"]
+    }
+  };
   const DISTRICT_FALLBACK = { "起步区": ["天桥区", "济阳区", "济南市统考"], "南部山区": ["历城区", "济南市统考"] };
 
   const S = {
@@ -243,12 +289,13 @@
     const counts = {};
     pool.forEach((x) => { counts[x.district] = (counts[x.district] || 0) + 1; });
     const activeDist = opts.focusSchool ? opts.focusSchool.district : (opts.district || "");
+    const hasActive = Boolean(activeDist);
     const { vb, k } = computeViewBox(opts.district, opts.focusSchool, opts.scope);
-    const fsLabel = Math.max(6.2, Math.min(13.5, 13.5 * k));
-    const fsSub = Math.max(4.8, Math.min(10.2, 10.2 * k));
-    const sw = Math.max(0.45, 1.15 * k);
-    const pinR = Math.max(2.6, Math.min(5.2, 5.0 * k));
-    const focusR = Math.max(4.0, Math.min(7.5, 7.2 * k));
+    const fsLabel = Math.max(8.5, Math.min(20.5, 20.0 * k));
+    const fsSub = Math.max(6.4, Math.min(14.2, 13.8 * k));
+    const sw = Math.max(0.65, 1.55 * k);
+    const pinR = Math.max(2.9, Math.min(5.6, 5.4 * k));
+    const focusR = Math.max(4.4, Math.min(8.0, 7.6 * k));
 
     // 决定地图上展示哪些学校标点
     let pins = [];
@@ -258,27 +305,32 @@
       pins = pool.filter((x) => x.district === opts.district && (x.coordAccuracy === "exact" || x.coordAccuracy === "area")).sort((a, b) => (b.heat || 0) - (a.heat || 0)).slice(0, 28);
       if (opts.focusSchool && !pins.some((x) => x.id === opts.focusSchool.id)) pins.unshift(opts.focusSchool);
     } else if (opts.scope === "urban") {
-      pins = pool.filter((x) => URBAN_DISTRICTS.includes(x.district) && (x.coordAccuracy === "exact" || x.coordAccuracy === "area")).sort((a, b) => (b.heat || 0) - (a.heat || 0)).slice(0, 26);
+      pins = pool.filter((x) => URBAN_DISTRICTS.includes(x.district) && (x.coordAccuracy === "exact" || x.coordAccuracy === "area")).sort((a, b) => (b.heat || 0) - (a.heat || 0)).slice(0, 24);
       if (opts.focusSchool && !pins.some((x) => x.id === opts.focusSchool.id)) pins.unshift(opts.focusSchool);
     } else {
-      // 主八区全景：展示领航名校 + 各区代表名校，清爽不拥挤
+      // 主八区全景：精选每区 1-2 所领航/代表名校，保持色彩与文字极致通透
       const seenDist = {};
-      pins = pool.filter((x) => x.coordAccuracy === "exact" || x.coordAccuracy === "area").sort((a, b) => (b.heat || 0) - (a.heat || 0)).filter((x) => {
+      pins = pool.filter((x) => x.coordAccuracy === "exact").sort((a, b) => (b.heat || 0) - (a.heat || 0)).filter((x) => {
         seenDist[x.district] = (seenDist[x.district] || 0) + 1;
-        return (x.heat || 0) >= 92 || seenDist[x.district] <= 2;
-      }).slice(0, 28);
+        return (x.heat || 0) >= 94 || seenDist[x.district] <= 2;
+      }).slice(0, 22);
       if (opts.focusSchool && !pins.some((x) => x.id === opts.focusSchool.id)) pins.unshift(opts.focusSchool);
     }
 
-    const extrudeDy = Math.max(4, Math.min(14, 13 * k));
-    const extrudeDx = Math.max(1.5, Math.min(5, 4.5 * k));
+    const extrudeDy = Math.max(5.5, Math.min(16, 15.5 * k));
+    const extrudeDx = Math.max(2, Math.min(6, 5.2 * k));
 
-    const districtPaths = (GEO.districts || []).map((d) => {
+    const districtBlocks = (GEO.districts || []).map((d) => {
+      const slug = DIST_SLUG[d.name] || "lixia";
       const isOn = activeDist === d.name;
-      const isUrban = URBAN_DISTRICTS.includes(d.name);
+      const isDim = hasActive && !isOn && !(activeDist === "高新区" && (d.name === "历城区" || d.name === "历下区"));
       const cnt = counts[d.name] || 0;
-      const cls = `sc-dpath${isOn ? " is-on" : ""}${isUrban ? " is-urban" : ""}`;
-      return `<path class="${cls}" d="${d.d}" data-map-dist="${esc(d.name)}" tabindex="0" role="button" aria-label="${esc(d.name)}，共 ${cnt} 所初中"><title>${esc(d.name)} · ${cnt} 所初中学府（点击筛选）</title></path>`;
+      const cls = `sc-dblock d-${slug}${isOn ? " is-on" : ""}${isDim ? " is-dim" : ""}`;
+      return `<g class="${cls}" data-map-dist="${esc(d.name)}" tabindex="0" role="button" aria-label="${esc(d.name)}，共 ${cnt} 所初中（点击查看区域特色与全部学校）">
+        <title>${esc(d.name)} · ${cnt} 所初中学府（点击聚焦本区特色与学校）</title>
+        <path class="sc-dside" d="${d.d}" transform="translate(${(extrudeDx * 0.65).toFixed(1)},${(extrudeDy * 0.72).toFixed(1)})"/>
+        <path class="sc-dpath" d="${d.d}" stroke-width="${(isOn ? sw * 1.55 : sw).toFixed(2)}"/>
+      </g>`;
     }).join("");
 
     const extrudePaths = (GEO.districts || []).map((d) => `<path d="${d.d}"/>`).join("");
@@ -286,21 +338,25 @@
     const labels = (GEO.districts || []).map((d) => {
       const cnt = counts[d.name] || 0;
       const isOn = activeDist === d.name;
+      const isDim = hasActive && !isOn;
       const shortD = d.name.replace(/[区县]$/, "");
-      return `<g class="sc-dlabel${isOn ? " is-on" : ""}" data-map-dist="${esc(d.name)}">
-        <text x="${d.lx}" y="${d.ly}" font-size="${fsLabel.toFixed(1)}">${esc(shortD)}</text>
-        ${!opts.onlyFocus && cnt ? `<text class="sc-dcnt" x="${d.lx}" y="${(d.ly + fsLabel * 1.05).toFixed(1)}" font-size="${fsSub.toFixed(1)}">${cnt}所</text>` : ""}
+      return `<g class="sc-dlabel${isOn ? " is-on" : ""}${isDim ? " is-dim" : ""}" data-map-dist="${esc(d.name)}">
+        <text class="sc-dname" x="${d.lx}" y="${d.ly}" font-size="${fsLabel.toFixed(1)}" stroke-width="${(fsLabel * 0.24).toFixed(1)}">${esc(shortD)}</text>
+        ${!opts.onlyFocus && cnt ? `<text class="sc-dcnt" x="${d.lx}" y="${(d.ly + fsLabel * 0.98).toFixed(1)}" font-size="${fsSub.toFixed(1)}" stroke-width="${(fsSub * 0.24).toFixed(1)}">${cnt} 所</text>` : ""}
       </g>`;
     }).join("");
 
     const zoneNodes = (GEO.zones || []).map((z) => {
       const cnt = counts[z.name] || 0;
       const isOn = activeDist === z.name;
-      const r = Math.max(4.5, 9 * k);
-      return `<g class="sc-zone${isOn ? " is-on" : ""}" data-map-dist="${esc(z.name)}" tabindex="0" role="button" aria-label="${esc(z.name)}，共 ${cnt} 所初中">
-        <title>${esc(z.name)}（功能片区）· ${cnt} 所初中学府</title>
-        <circle cx="${z.lx}" cy="${z.ly}" r="${r.toFixed(1)}" stroke-width="${sw.toFixed(2)}"/>
-        <text x="${z.lx}" y="${(z.ly - r - 2.5 * k).toFixed(1)}" font-size="${(fsLabel * 0.88).toFixed(1)}">${esc(z.name)}${!opts.onlyFocus && cnt ? `(${cnt})` : ""}</text>
+      const pillW = Math.max(46, (opts.onlyFocus ? 4.4 : 6.4) * fsLabel);
+      const pillH = fsLabel * 1.62;
+      const rx = pillH / 2;
+      return `<g class="sc-zone d-gaoxin${isOn ? " is-on" : ""}" data-map-dist="${esc(z.name)}" tabindex="0" role="button" aria-label="${esc(z.name)}，共 ${cnt} 所初中">
+        <title>${esc(z.name)} · ${cnt} 所初中学府（点击查看区域特色与学校）</title>
+        <rect class="sc-zone-shadow" x="${(z.lx - pillW / 2 + 1.5 * k).toFixed(1)}" y="${(z.ly - pillH / 2 + 3.2 * k).toFixed(1)}" width="${pillW.toFixed(1)}" height="${pillH.toFixed(1)}" rx="${rx.toFixed(1)}"/>
+        <rect class="sc-zone-pill" x="${(z.lx - pillW / 2).toFixed(1)}" y="${(z.ly - pillH / 2).toFixed(1)}" width="${pillW.toFixed(1)}" height="${pillH.toFixed(1)}" rx="${rx.toFixed(1)}" stroke-width="${(sw * 1.15).toFixed(2)}"/>
+        <text x="${z.lx}" y="${(z.ly + fsLabel * 0.08).toFixed(1)}" font-size="${(fsLabel * 0.82).toFixed(1)}">${esc(z.name)}${!opts.onlyFocus && cnt ? ` ${cnt}所` : ""}</text>
       </g>`;
     }).join("");
 
@@ -310,8 +366,8 @@
       const isFocus = opts.focusSchool && opts.focusSchool.id === sc.id;
       const isTop = (sc.heat || 0) >= 92;
       if (isFocus) {
-        const tagW = Math.max(42, (sc.shortName || sc.name).length * fsLabel * 0.96 + 14 * k);
-        const tagH = fsLabel * 1.65;
+        const tagW = Math.max(46, (sc.shortName || sc.name).length * fsLabel * 0.72 + 14 * k);
+        const tagH = fsLabel * 1.35;
         const ty = pt.y - focusR * 3.1 - tagH;
         return `<g class="sc-pin is-focus" data-map-pin="${esc(sc.id)}">
           <circle class="sc-pulse" cx="${pt.x}" cy="${pt.y}" r="${(focusR * 2.6).toFixed(1)}" stroke-width="${(sw * 1.1).toFixed(2)}"/>
@@ -319,8 +375,8 @@
           <circle class="sc-pin-head" cx="${pt.x}" cy="${(pt.y - focusR * 2.5).toFixed(1)}" r="${focusR.toFixed(1)}" stroke-width="${(sw * 1.2).toFixed(2)}"/>
           <circle class="sc-pin-dot" cx="${pt.x}" cy="${pt.y}" r="${(focusR * 0.55).toFixed(1)}"/>
           <g class="sc-callout">
-            <rect x="${(pt.x - tagW / 2).toFixed(1)}" y="${ty.toFixed(1)}" width="${tagW.toFixed(1)}" height="${tagH.toFixed(1)}" rx="${(4 * k).toFixed(1)}" stroke-width="${(sw * 0.8).toFixed(2)}"/>
-            <text x="${pt.x}" y="${(ty + tagH * 0.7).toFixed(1)}" font-size="${(fsLabel * 0.88).toFixed(1)}">${esc(sc.shortName || sc.name)}</text>
+            <rect x="${(pt.x - tagW / 2).toFixed(1)}" y="${ty.toFixed(1)}" width="${tagW.toFixed(1)}" height="${tagH.toFixed(1)}" rx="${(4.5 * k).toFixed(1)}" stroke-width="${(sw * 0.8).toFixed(2)}"/>
+            <text x="${pt.x}" y="${(ty + tagH * 0.7).toFixed(1)}" font-size="${(fsLabel * 0.72).toFixed(1)}">${esc(sc.shortName || sc.name)}</text>
           </g>
         </g>`;
       }
@@ -332,11 +388,11 @@
     }).join("");
 
     return `<div class="sc-map-stage${opts.map3d ? " is-3d" : ""}">
-      <svg class="sc-map-svg" viewBox="${vb}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="济南市各区县初中学府交互地图">
-        <g class="sc-map-shadow" transform="translate(${(extrudeDx * 1.5).toFixed(1)},${(extrudeDy * 1.45).toFixed(1)})">${extrudePaths}</g>
+      <svg class="sc-map-svg" viewBox="${vb}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="济南市主八区初中学府3D彩色交互地图">
+        <g class="sc-map-shadow" transform="translate(${(extrudeDx * 1.65).toFixed(1)},${(extrudeDy * 1.45).toFixed(1)})">${extrudePaths}</g>
         <g class="sc-map-extrude" transform="translate(${extrudeDx.toFixed(1)},${extrudeDy.toFixed(1)})">${extrudePaths}</g>
-        <g class="sc-map-base" stroke-width="${sw.toFixed(2)}">${districtPaths}</g>
-        ${GEO.river ? `<path class="sc-river" d="${GEO.river}" stroke-width="${(sw * 2.4).toFixed(2)}"/><path class="sc-river-in" d="${GEO.river}" stroke-width="${(sw * 1.1).toFixed(2)}"/>` : ""}
+        <g class="sc-map-base">${districtBlocks}</g>
+        ${GEO.river ? `<path class="sc-river" d="${GEO.river}" stroke-width="${(sw * 2.2).toFixed(2)}"/><path class="sc-river-in" d="${GEO.river}" stroke-width="${(sw * 1.0).toFixed(2)}"/>` : ""}
         <g class="sc-map-labels">${labels}</g>
         <g class="sc-map-zones">${zoneNodes}</g>
         <g class="sc-map-pins">${pinNodes}</g>
@@ -382,20 +438,26 @@
       const pubCnt = list.filter((x) => x.nature === "公办").length;
       const priCnt = list.length - pubCnt;
       const dp = districtPapersOf(S.district);
-      return `<div class="sc-spot">
+      const prof = DISTRICT_PROFILES[S.district];
+      const slug = DIST_SLUG[S.district] || "lixia";
+      return `<div class="sc-spot is-dist">
         <div class="sc-spot-top">
-          <span class="sc-pill is-brand">${esc(S.district)}</span>
-          <span class="sc-spot-meta">公办 ${pubCnt} 所${priCnt ? ` · 民办 ${priCnt} 所` : ""}</span>
-          <button type="button" class="btn-link sc-spot-back" data-map-scope="all">返回全市</button>
+          <span class="sc-pill sc-dpill d-${slug}">${esc(S.district)}</span>
+          <span class="sc-spot-meta">共 ${list.length} 所 · 公办 ${pubCnt}${priCnt ? ` · 民办 ${priCnt}` : ""}</span>
+          <button type="button" class="btn-link sc-spot-back" data-map-scope="all">返回全景</button>
         </div>
-        <h3>${esc(S.district)}初中学府一览（${list.length} 所）</h3>
-        <p class="sc-spot-p">点击下方学校可在左侧 3D 地图上精准高亮位置，或直接进入学校详细档案。</p>
-        <ul class="sc-top-list">${list.slice(0, 6).map((sc, i) => `<li>
-          <button type="button" class="sc-top-btn" data-sc-locate="${esc(sc.id)}">
-            <span class="sc-top-no">${i + 1}</span>
-            <span class="sc-top-name"><b>${esc(sc.shortName || sc.name)}</b><small>${esc(sc.tier)} · 热度 ${sc.heat}</small></span>
-            <span class="sc-top-pin">定位</span>
-          </button>
+        <h3>${esc(prof ? prof.tagline : `${S.district}初中学府一览`)}</h3>
+        ${prof ? `<p class="sc-spot-p">${esc(prof.desc)}</p>
+        <div class="sc-tags">${prof.highlights.map((h) => `<span>${esc(h)}</span>`).join("")}</div>` : ""}
+        <div class="sc-top-head"><b>本区全部 ${list.length} 所初中学府（按热度排序）</b><span>点击定位或进档案</span></div>
+        <ul class="sc-top-list is-scroll">${list.map((sc, i) => `<li>
+          <div class="sc-top-row">
+            <a class="sc-top-link" href="#/schools/${esc(sc.id)}">
+              <span class="sc-top-no${i < 3 ? " is-top" : ""}">${i + 1}</span>
+              <span class="sc-top-name"><b>${esc(sc.shortName || sc.name)}</b><small>${esc(sc.tier)} · ${esc(sc.nature)} · 热度 ${sc.heat}</small></span>
+            </a>
+            <button type="button" class="sc-top-pin" data-sc-locate="${esc(sc.id)}" title="在3D地图上精准定位">定位</button>
+          </div>
         </li>`).join("")}</ul>
         <div class="sc-spot-acts">
           <a class="btn btn-primary btn-sm" href="#/?d=${encodeURIComponent(dp.queryDist)}">刷${esc(dp.label)}真题（${dp.papers.length} 套）</a>
@@ -404,11 +466,11 @@
     }
 
     const cntOf = (d) => pool.filter((x) => x.district === d).length;
-    const chip = (d) => `<button type="button" class="sc-dchip" data-map-dist="${esc(d)}"><b>${esc(d.replace(/[区县]$/, ""))}</b><i>${cntOf(d)}所</i></button>`;
+    const chip = (d) => `<button type="button" class="sc-dchip d-${DIST_SLUG[d] || "lixia"}" data-map-dist="${esc(d)}"><span class="sc-dswatch"></span><b>${esc(d.replace(/[区县]$/, ""))}</b><i>${cntOf(d)}所</i></button>`;
     return `<div class="sc-spot">
-      <div class="sc-spot-top"><span class="sc-pill is-brand">济南主八区全覆盖</span><span class="sc-spot-meta">点地图或点区名即刻聚焦</span></div>
-      <h3>济南主八区初中学府空间分布</h3>
-      <p class="sc-spot-p">地图采用济南市官方行政区划精准边界绘制，聚焦历下、市中、槐荫、天桥、历城、高新、章丘、长清八大核心区。点击任意区县或学校卡片上的“地图定位”，即可在 3D 地图上查看校址位置并跳转实景地图。</p>
+      <div class="sc-spot-top"><span class="sc-pill is-brand">济南主八区 · 分色立体地图</span><span class="sc-spot-meta">点地图区块即刻聚焦</span></div>
+      <h3>点按任意区县，查看区域特色与全部初中</h3>
+      <p class="sc-spot-p">左侧 3D 地图依据济南官方行政区划精准绘制，八大核心区采用通透柔和的分色区分。点击任意区县区块或下方色块，即刻查看该区教育特色、全部初中学校及 3D 校址定位。</p>
       <div class="sc-dgroup">
         <h4>主城六区</h4>
         <div class="sc-dchips">${URBAN_DISTRICTS.map(chip).join("")}</div>
