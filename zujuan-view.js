@@ -746,9 +746,10 @@
           <button type="button" class="btn btn-primary" data-zj-launch>立即在线作答 →</button>
           <div class="zj-b-subacts">
             <button type="button" class="btn" data-zj-word>${E.ICO.down}下载 Word</button>
-            <button type="button" class="btn" data-zj-save>保存组卷</button>
+            <button type="button" class="btn" data-zj-share>分享给学生</button>
           </div>
-          <p class="zj-b-hint">Word 导出支持「原卷（带姓名栏与得分表）」与「原题＋精讲」两种排版。</p>
+          <button type="button" class="btn btn-sm" data-zj-save>保存到「我的组卷」</button>
+          <p class="zj-b-hint">支持生成直达分享链接发微信群，以及导出「原卷 / 原题＋精讲」Word。</p>
         </div>` : `<div class="zj-b-empty">
           <p><b>试题篮还是空的</b></p>
           <p>在左侧勾选知识点、在中间点「＋ 加入试题篮」，或切换到「一键智能组卷」按题型配额秒出一套试卷。</p>
@@ -1059,7 +1060,8 @@
         <div class="zj-sv-acts">
           <button type="button" class="btn btn-primary btn-sm" data-zj-sv-do="${esc(sp.id)}">在线作答 →</button>
           <button type="button" class="btn btn-sm" data-zj-sv-word="${esc(sp.id)}">${E.ICO.down}下载 Word</button>
-          <button type="button" class="btn btn-sm" data-zj-sv-load="${esc(sp.id)}">载入试题篮编辑</button>
+          <button type="button" class="btn btn-sm" data-zj-sv-share="${esc(sp.id)}">分享链接</button>
+          <button type="button" class="btn btn-sm" data-zj-sv-load="${esc(sp.id)}">载入编辑</button>
           <button type="button" class="btn-link" data-zj-sv-del="${esc(sp.id)}" style="color:var(--bad);margin-left:auto">删除</button>
         </div>
       </article>`).join("")}
@@ -1345,6 +1347,11 @@
       if ("zjGen" in d) { runAutoGenerate(); return; }
       if ("zjLaunch" in d) { await launchBasket("do"); return; }
       if ("zjWord" in d) { await launchBasket("word"); return; }
+      if ("zjShare" in d) {
+        const bk = getBasket();
+        shareCustomPaper(bk.title || defaultPaperTitle(S.subject, bk.items), bk.items, S.subject);
+        return;
+      }
       if ("zjSave" in d) {
         const bk = getBasket();
         if (!bk.items.length) return;
@@ -1366,6 +1373,11 @@
       if ("zjSvWord" in d) {
         const sp = savedPapers.find((x) => x.id === d.zjSvWord);
         if (sp) await launchBasket("word", sp.title, sp.items, sp.subject);
+        return;
+      }
+      if ("zjSvShare" in d) {
+        const sp = savedPapers.find((x) => x.id === d.zjSvShare);
+        if (sp) shareCustomPaper(sp.title, sp.items, sp.subject);
         return;
       }
       if ("zjSvLoad" in d) {
@@ -1444,5 +1456,39 @@
     location.hash = `#/zujuan?s=${encodeURIComponent(S.subject)}`;
   }
 
-  window.QCZujuan = { render, ensureLoaded, getItems, buildPaperFromKeys, loadBasketAndOpen, count: totalBasketCount };
+  function shareCustomPaper(title, keys, subject) {
+    if (!window.QCShare) { UI.toast("分享模块未就绪"); return; }
+    const valid = (keys || []).filter((k) => BY_KEY.has(k));
+    if (!valid.length) { UI.toast("请先往试题篮加入题目"); return; }
+    const idxMap = new Map();
+    ITEMS.forEach((it, i) => idxMap.set(it.key, i));
+    const indices = valid.map((k) => idxMap.get(k)).filter((i) => i !== undefined);
+    const items = valid.map((k) => BY_KEY.get(k)).filter(Boolean);
+    const grades = [...new Set(items.map((x) => x.grade).filter(Boolean))];
+    const gLabel = grades.length === 1 ? grades[0] : (S.grade || "初中");
+    const finalTitle = (title || "").trim() || defaultPaperTitle(subject, valid);
+    const code = window.QCShare.encodeSharePayload({ v: 1, t: finalTitle, s: subject, g: gLabel, r: indices });
+    const baseUrl = location.href.split("#")[0].split("?")[0];
+    const url = `${baseUrl}#/share/${code}`;
+    window.QCShare.openShareModal({ title: finalTitle, subject, grade: gLabel, count: items.length, estMin: Math.max(10, estimateTimeMin(items)), url });
+  }
+
+  async function openSharedCode(code) {
+    if (!window.QCShare) { UI.toast("分享解码模块未加载"); location.hash = "#/zujuan"; return; }
+    const payload = window.QCShare.decodeSharePayload(code);
+    if (!payload || !Array.isArray(payload.r) || !payload.r.length) {
+      UI.toast("分享链接无效或已损坏");
+      location.hash = "#/zujuan";
+      return;
+    }
+    try { await ensureLoaded(); } catch { UI.toast("题库目录加载失败，请刷新重试"); return; }
+    const keys = payload.r.map((i) => ITEMS[i] && ITEMS[i].key).filter(Boolean);
+    if (!keys.length) { UI.toast("分享链接中的题目已更新，请重新生成分享"); location.hash = "#/zujuan"; return; }
+    const paper = await buildAssembledPaper(payload.t || "泉城题库分享试卷", keys, payload.s || ITEMS[payload.r[0]].subject);
+    if (!paper) { UI.toast("试卷加载失败，请检查网络重试"); location.hash = "#/zujuan"; return; }
+    if (window.QCApp && window.QCApp.openCustomPaper) window.QCApp.openCustomPaper(paper);
+    else E.openVirtual(paper);
+  }
+
+  window.QCZujuan = { render, ensureLoaded, getItems, buildPaperFromKeys, loadBasketAndOpen, openSharedCode, count: totalBasketCount };
 })();

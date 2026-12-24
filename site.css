@@ -1615,5 +1615,146 @@ a.st-hs-cell:hover { border-color: color-mix(in srgb, var(--brand) 38%, var(--li
   .st-pack-row { flex-wrap: wrap; }
   .st-radar-card, .st-rx-card { padding: 14px; }
   .st-badges { grid-template-columns: minmax(0, 1fr); }
-  .st-mode-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .st-mode-tabs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* ==================== 分享弹窗 & 成绩战报长图弹窗 ==================== */
+.sh-modal { width: min(560px, 100%); display: grid; gap: 14px; }
+.sh-poster-modal { width: min(620px, 100%); max-height: 92vh; display: flex; flex-direction: column; gap: 14px; }
+.sh-meta { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.sh-block { display: grid; gap: 6px; }
+.sh-block label { font-size: 13px; font-weight: 600; color: var(--ink2); }
+.sh-row { display: flex; gap: 8px; align-items: center; }
+.sh-row input, .sh-block textarea { flex: 1; min-width: 0; padding: 9px 12px; border-radius: 9px; border: 1px solid var(--line2); background: var(--soft); color: var(--ink); font-size: 13.5px; line-height: 1.55; }
+.sh-acts { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 4px; }
+.sh-poster-prev { overflow-y: auto; flex: 1; min-height: 0; border-radius: 12px; border: 1px solid var(--line); background: var(--soft); padding: 10px; text-align: center; }
+.sh-poster-prev img { max-width: 100%; height: auto; border-radius: 8px; box-shadow: var(--shadow); }
+
+/* ==================== 做题页悬浮演算草稿板 ==================== */
+.qc-scratch { position: fixed; inset: 0; z-index: 82; background: rgba(255, 255, 255, .14); backdrop-filter: blur(.5px); }
+.qc-scratch.is-solid { background: #fbfcff; background-image: linear-gradient(to right, rgba(20, 86, 200, .06) 1px, transparent 1px), linear-gradient(to bottom, rgba(20, 86, 200, .06) 1px, transparent 1px); background-size: 24px 24px; }
+[data-theme="dark"] .qc-scratch.is-solid { background: #161b24; background-image: linear-gradient(to right, rgba(127, 176, 255, .08) 1px, transparent 1px), linear-gradient(to bottom, rgba(127, 176, 255, .08) 1px, transparent 1px); background-size: 24px 24px; }
+.qc-sc-cv { display: block; width: 100%; height: 100%; touch-action: none; cursor: crosshair; }
+.qc-sc-bar { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); display: flex; align-items: center; gap: 7px; flex-wrap: wrap; justify-content: center; max-width: calc(100vw - 24px); padding: 8px 14px; border-radius: 99px; background: color-mix(in srgb, var(--card) 96%, transparent); border: 1px solid var(--line2); box-shadow: var(--pop); z-index: 83; }
+.qc-sc-dot { width: 24px; height: 24px; border-radius: 50%; background: var(--dc); border: 2px solid var(--card); box-shadow: 0 0 0 1px var(--line2); }
+.qc-sc-dot.on { box-shadow: 0 0 0 2.5px var(--brand); transform: scale(1.1); }
+.qc-sc-sep { width: 1px; height: 18px; background: var(--line2); margin: 0 2px; }
+.qc-sc-btn { min-height: 30px; padding: 0 10px; border-radius: 7px; border: 1px solid var(--line2); background: var(--card); color: var(--ink2); font-size: 13px; white-space: nowrap; }
+.qc-sc-btn:hover { background: var(--hover); color: var(--ink); }
+.qc-sc-btn.on { border-color: var(--brand); background: var(--brand-w); color: var(--brand); font-weight: 600; }
+
+/* ==================== 错题本 · 艾宾浩斯抗遗忘周期条 ==================== */
+.wb-srs-bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 16px; padding: 16px 20px; border-color: color-mix(in srgb, var(--brand) 28%, var(--line)); background: linear-gradient(135deg, color-mix(in srgb, var(--brand-w) 45%, var(--card)), var(--card)); }
+.wb-srs-l { display: grid; gap: 6px; min-width: 0; }
+.wb-srs-t { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.wb-srs-t b { font-size: 16px; color: var(--ink); }
+.wb-srs-t span { font-size: 13px; color: var(--ink3); }
+.wb-srs-stats { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; font-size: 14px; color: var(--ink2); }
+.wb-srs-stats b { font-size: 16px; font-variant-numeric: tabular-nums; color: var(--ink); }
+.wb-srs-stats .is-due b { color: var(--bad); }
+.wb-srs-stats .is-ok b { color: var(--ok); }
+.wb-srs { padding: 2px 8px; border-radius: 99px; font-size: 12px; font-weight: 600; background: var(--brand-w); color: var(--brand); white-space: nowrap; }
+.wb-srs.is-due { background: var(--bad-w); color: var(--bad); border: 1px solid var(--bad-l); }
+.wb-srs.is-ok { background: var(--ok-w); color: var(--ok); }
+
+/* ==================== 成绩成长趋势曲线 & 660 分动态折算 ==================== */
+.st-trend-panel { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; overflow: hidden; }
+.st-trend-grid { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(280px, .85fr); gap: 16px; align-items: stretch; }
+.st-trend-chart-box { padding: 16px 18px; border-radius: 12px; background: var(--soft); border: 1px solid var(--line); display: flex; flex-direction: column; justify-content: center; gap: 10px; min-width: 0; overflow: hidden; }
+.st-trend-svg { width: 100%; height: auto; display: block; }
+.st-tr-grid { stroke: var(--line); stroke-width: 1; }
+.st-tr-goal { stroke: var(--ok); stroke-width: 1.3; stroke-dasharray: 4 3; opacity: .75; }
+.st-tr-line { fill: none; stroke: var(--brand); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.st-tr-dot { fill: var(--card); stroke: var(--brand); stroke-width: 2.5; cursor: pointer; }
+.st-tr-pt.on .st-tr-dot { fill: var(--brand); }
+.st-tr-ylbl, .st-tr-xlbl { font-size: 11.5px; fill: var(--ink3); font-variant-numeric: tabular-nums; }
+.st-trend-tip { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; padding: 9px 12px; border-radius: 9px; background: var(--card); border: 1px solid var(--line); font-size: 13.2px; color: var(--ink2); }
+.st-trend-tip b { color: var(--ink); }
+.st-trend-tip em { font-style: normal; font-weight: 600; font-size: 13px; }
+.st-trend-tip em.is-up { color: var(--ok); }
+.st-trend-tip em.is-dn { color: var(--bad); }
+.st-trend-empty { padding: 28px 14px; text-align: center; display: grid; gap: 8px; }
+.st-trend-empty b { font-size: 15px; color: var(--ink); }
+.st-trend-empty p { font-size: 13.5px; color: var(--ink3); }
+.st-est-box { padding: 16px 18px; border-radius: 12px; background: var(--soft); border: 1px solid var(--line); display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.st-est-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+.st-est-head span { font-size: 13px; color: var(--ink2); }
+.st-est-head b { font-size: 28px; color: var(--brand); line-height: 1; font-variant-numeric: tabular-nums; }
+.st-est-head small { font-size: 14px; color: var(--ink3); font-weight: 500; }
+.st-est-rows { display: grid; gap: 7px; flex: 1; }
+.st-est-r { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 13.5px; }
+.st-est-r span { font-weight: 600; color: var(--ink); min-width: 38px; }
+.st-est-r i { font-style: normal; font-size: 12px; color: var(--ink3); margin-right: auto; }
+.st-est-r b { color: var(--ink2); font-variant-numeric: tabular-nums; }
+
+/* ==================== 考前口袋必背库（语文默写 / 理化英翻转卡） ==================== */
+.mm-panel { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; overflow: hidden; }
+.mm-prog-pill { display: inline-flex; align-items: center; gap: 10px; padding: 7px 13px; border-radius: 99px; background: var(--soft); border: 1px solid var(--line); font-size: 13px; color: var(--ink2); white-space: nowrap; }
+.mm-prog-pill b { color: var(--ok); font-variant-numeric: tabular-nums; }
+.mm-card { padding: 24px 26px; border-radius: 14px; background: var(--soft); border: 1px solid var(--line); display: grid; gap: 18px; min-width: 0; }
+.mm-c-top { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.mm-c-top b { font-size: 16px; color: var(--ink); }
+.mm-c-top em { font-style: normal; margin-left: auto; font-size: 13px; color: var(--ink3); font-variant-numeric: tabular-nums; }
+.mm-prompt { font-family: var(--song); font-size: 22px; line-height: 1.75; color: var(--ink); padding: 14px 18px; border-radius: 11px; background: var(--card); border: 1px solid var(--line); }
+.mm-cloze-form { display: flex; gap: 10px; flex-wrap: wrap; }
+.mm-cloze-form input { flex: 1 1 240px; min-width: 0; height: 42px; font-size: 16px; }
+.mm-diff-box { padding: 14px 18px; border-radius: 11px; border: 1px solid var(--line); background: var(--card); display: grid; gap: 8px; }
+.mm-diff-box.is-ok { border-color: var(--ok-l); background: var(--ok-w); }
+.mm-diff-box.is-bad { border-color: var(--bad-l); background: var(--bad-w); }
+.mm-diff-line { font-size: 14px; color: var(--ink2); display: grid; gap: 6px; }
+.mm-diff-txt { font-family: var(--song); font-size: 23px; letter-spacing: .04em; line-height: 1.6; }
+.mm-ok { color: var(--ok); font-weight: 600; }
+.mm-err { color: var(--bad); font-weight: 700; padding: 0 2px; border-bottom: 2px solid var(--bad); }
+.mm-err s { font-size: .72em; opacity: .7; margin-right: 2px; }
+.mm-miss { color: var(--bad); }
+.mm-tip { font-size: 14px; line-height: 1.7; color: var(--ink2); }
+.mm-tip b { color: var(--ink); }
+.mm-flip-stage { min-height: 196px; padding: 24px 22px; border-radius: 12px; background: var(--card); border: 1.5px solid var(--line); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; text-align: center; cursor: pointer; transition: border-color .15s, box-shadow .15s; }
+.mm-flip-stage:hover { border-color: var(--brand); box-shadow: 0 6px 20px rgba(20, 86, 200, .07); }
+.mm-face-tag { display: block; font-size: 12.5px; color: var(--ink3); margin-bottom: 8px; }
+.mm-q-txt { font-size: 19px; font-weight: 600; color: var(--ink); line-height: 1.6; }
+.mm-q-txt.is-en, .mm-a-txt.is-en { font-family: var(--en); }
+.mm-a-face { width: 100%; padding-top: 16px; border-top: 1px dashed var(--line2); display: grid; gap: 10px; }
+.mm-a-txt { font-size: 20px; font-weight: 700; color: var(--brand); line-height: 1.6; }
+.mm-c-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; padding-top: 12px; border-top: 1px solid var(--line); }
+.mm-mark-grp { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.mm-index-strip { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 6px; }
+.mm-idx-btn { width: 32px; height: 30px; border-radius: 7px; border: 1px solid var(--line2); background: var(--card); color: var(--ink2); font-size: 12.5px; text-align: center; font-variant-numeric: tabular-nums; }
+.mm-idx-btn.is-ok { background: var(--ok-w); border-color: var(--ok-l); color: var(--ok); font-weight: 600; }
+.mm-idx-btn.on { background: var(--brand); border-color: var(--brand); color: #fff; font-weight: 600; }
+
+/* ==================== 济南高频考点热力榜 & 压轴拉分专场 ==================== */
+.st-hot-panel, .st-final-panel { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; overflow: hidden; }
+.st-fsep { display: inline-block; width: 1px; height: 18px; background: var(--line2); margin: 9px 6px; }
+.st-hot-list { display: grid; gap: 9px; }
+.st-hot-row { display: flex; align-items: center; gap: 14px; padding: 13px 16px; border-radius: 10px; background: var(--soft); border: 1px solid var(--line); }
+.st-hot-rk { flex: none; width: 30px; height: 30px; border-radius: 8px; display: grid; place-items: center; background: var(--card); border: 1px solid var(--line2); font-size: 14px; font-weight: 700; color: var(--ink2); font-variant-numeric: tabular-nums; }
+.st-hot-rk.is-top1 { background: #1456c8; border-color: #1456c8; color: #fff; }
+.st-hot-rk.is-top2 { background: color-mix(in srgb, var(--brand) 72%, var(--card)); border-color: transparent; color: #fff; }
+.st-hot-rk.is-top3 { background: var(--brand-w); border-color: color-mix(in srgb, var(--brand) 36%, var(--line)); color: var(--brand); }
+.st-hot-info { flex: 1; min-width: 0; display: grid; gap: 6px; }
+.st-hot-top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.st-hot-top b { font-size: 15.2px; color: var(--ink); }
+.st-hot-bar-w { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 13px; color: var(--ink3); font-variant-numeric: tabular-nums; }
+.st-hot-bar-w b { color: var(--ink); }
+.st-final-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.st-final-card { padding: 18px 18px; border-radius: 12px; background: var(--soft); border: 1px solid var(--line); display: flex; flex-direction: column; gap: 9px; min-width: 0; }
+.st-fc-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.st-fc-top em { font-style: normal; font-size: 12.5px; color: var(--ink3); font-variant-numeric: tabular-nums; }
+.st-final-card h3 { font-size: 16px; color: var(--ink); line-height: 1.4; }
+.st-final-card p { font-size: 13.5px; color: var(--ink2); line-height: 1.65; flex: 1; }
+.st-fc-acts { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding-top: 8px; border-top: 1px solid var(--line); }
+
+@media (max-width: 1020px) {
+  .st-trend-grid { grid-template-columns: minmax(0, 1fr); }
+  .st-final-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 720px) {
+  .st-final-grid { grid-template-columns: minmax(0, 1fr); }
+  .st-hot-row { flex-direction: column; align-items: stretch; gap: 10px; }
+  .mm-card { padding: 16px; }
+  .mm-prompt { font-size: 18px; }
+  .mm-q-txt, .mm-a-txt { font-size: 17px; }
+  .qc-sc-bar { bottom: 12px; border-radius: 16px; padding: 8px 10px; }
+  .wb-srs-bar { padding: 14px 16px; }
 }

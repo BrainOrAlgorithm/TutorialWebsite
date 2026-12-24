@@ -228,19 +228,44 @@
   }
   window.QCPractice = { start: startPractice };
 
-  // ==================== 错题本 ====================
+  // ==================== 错题本（含艾宾浩斯遗忘曲线周期复习） ====================
+  const SRS_DAYS = [1, 3, 7, 15];
   const subRank = (w) => { const i = SUBJECTS.indexOf(w.subject); return i < 0 ? 99 : i; };
+  const srsDueAt = (w) => Number(w.nextReviewAt) || ((Number(w.addedAt) || Date.now()) + SRS_DAYS[Math.min(3, Number(w.stage) || 0)] * 86400000);
+  const isSrsDue = (w) => !w.ok && Date.now() >= srsDueAt(w);
+  const srsLabel = (w) => {
+    if (w.ok) return '<span class="wb-srs is-ok">已彻底掌握</span>';
+    const st = Math.min(3, Number(w.stage) || 0);
+    const due = srsDueAt(w);
+    const leftDays = Math.ceil((due - Date.now()) / 86400000);
+    if (leftDays <= 0) return `<span class="wb-srs is-due">今日到期必复 · 第 ${st + 1}/3 轮</span>`;
+    return `<span class="wb-srs">${leftDays} 天后巩固 · 第 ${st + 1}/3 轮</span>`;
+  };
   // 按学科排在一起，同一学科里保持原来的先后
-  const wrongList = () => E.getWrongBook().filter((w) => (!W.subject || w.subject === W.subject) && (W.show === "all" || (W.show === "ok") === Boolean(w.ok))).map((w, i) => [w, i]).sort((a, b) => subRank(a[0]) - subRank(b[0]) || a[1] - b[1]).map((x) => x[0]);
+  const wrongList = () => E.getWrongBook().filter((w) => (!W.subject || w.subject === W.subject) && (W.show === "all" || (W.show === "due" ? isSrsDue(w) : (W.show === "ok") === Boolean(w.ok)))).map((w, i) => [w, i]).sort((a, b) => subRank(a[0]) - subRank(b[0]) || a[1] - b[1]).map((x) => x[0]);
   function drawWrong() {
-    const all = E.getWrongBook(), todo = all.filter((w) => !w.ok), list = wrongList();
+    const all = E.getWrongBook(), todo = all.filter((w) => !w.ok), dueAll = all.filter(isSrsDue), list = wrongList();
     const subs = [...new Set(all.map((w) => w.subject).filter(Boolean))].sort((a, b) => SUBJECTS.indexOf(a) - SUBJECTS.indexOf(b));
-    const shown = all.filter((w) => W.show === "all" || (W.show === "ok") === Boolean(w.ok)), part = list.slice(0, W.n);
+    const shown = all.filter((w) => W.show === "all" || (W.show === "due" ? isSrsDue(w) : (W.show === "ok") === Boolean(w.ok))), part = list.slice(0, W.n);
     const groups = [...subs, ""].map((s) => { const g = part.filter((w) => (w.subject || "") === s); return g.length ? `${W.subject ? "" : `<h2 class="sec-h">${esc(s || "其他")}<small>${list.filter((w) => (w.subject || "") === s).length} 题</small></h2>`}<div class="plist">${g.map(wrongCard).join("")}</div>` : ""; }).join("");
-    if (!all.length) { view.innerHTML = `<div class="page-t"><h1>错题本</h1><div class="acts"><a class="btn" href="#/study/diagnosis">薄弱知识点诊断 →</a></div></div><div class="empty"><h3>还没有错题</h3><p>做完试卷交卷，或者点“核对本大题”，做错的题会自动收进来，以后可以在这里重做。</p><a class="btn btn-primary" href="#/">去做试卷</a></div>`; return; }
-    view.innerHTML = `<div class="page-t"><div><h1>错题本</h1><p>还有 ${todo.length} 题没掌握，已掌握 ${all.length - todo.length} 题。重做时做对了，会自动移到“已掌握”。</p></div>
+    if (!all.length) { view.innerHTML = `<div class="page-t"><h1>错题本</h1><div class="acts"><a class="btn" href="#/study/diagnosis">薄弱知识点诊断 →</a></div></div><div class="empty"><h3>还没有错题</h3><p>做完试卷交卷，或者点“核对本大题”，做错的题会自动收进来，并按艾宾浩斯遗忘曲线（1→3→7→15 天）定时提醒复习。</p><a class="btn btn-primary" href="#/">去做试卷</a></div>`; return; }
+    const srsBar = `<section class="panel wb-srs-bar">
+      <div class="wb-srs-l">
+        <div class="wb-srs-t"><b>艾宾浩斯抗遗忘复习计划</b><span>1 天 → 3 天 → 7 天 → 15 天（跨轮连对 3 次自动毕业）</span></div>
+        <div class="wb-srs-stats">
+          <span class="is-due">今日到期必复 <b>${dueAll.length}</b> 题</span>
+          <span>巩固周期中 <b>${Math.max(0, todo.length - dueAll.length)}</b> 题</span>
+          <span class="is-ok">已彻底毕业 <b>${all.length - todo.length}</b> 题</span>
+        </div>
+      </div>
+      <div class="wb-srs-r">
+        ${dueAll.length ? `<button type="button" class="btn btn-primary" data-w-srs>复习今日到期 ${Math.min(20, dueAll.length)} 题 →</button>` : `<button type="button" class="btn btn-primary" data-w-srs-all${!todo.length ? " disabled" : ""}>提前抗遗忘巩固 ${Math.min(15, todo.length)} 题 →</button>`}
+      </div>
+    </section>`;
+    view.innerHTML = `<div class="page-t"><div><h1>错题本</h1><p>还有 ${todo.length} 题没掌握，已掌握 ${all.length - todo.length} 题。按艾宾浩斯周期复习连对 3 轮自动毕业，也可以直接点“标为已掌握”。</p></div>
         <div class="acts"><a class="btn" href="#/study/diagnosis${W.subject ? `?s=${encodeURIComponent(W.subject)}` : ""}">薄弱知识点诊断 →</a>${list.length ? `<button type="button" class="btn btn-primary" data-w-redo>重做${list.length > 20 ? "其中 20 题" : `这 ${list.length} 题`}</button><button type="button" class="btn" data-w-doc>${E.ICO.down}下载 Word</button>` : ""}</div></div>
-      <div class="filters"><div class="frow"><span>状态</span><div class="fopts">${[["todo", "没掌握"], ["ok", "已掌握"], ["all", "全部"]].map(([v, t]) => `<button type="button" class="${W.show === v ? "on" : ""}" data-w="show" data-v="${v}">${t}</button>`).join("")}</div></div>
+      ${srsBar}
+      <div class="filters"><div class="frow"><span>状态</span><div class="fopts">${[["todo", `没掌握 ${todo.length}`], ["due", `今日到期 ${dueAll.length}`], ["ok", `已掌握 ${all.length - todo.length}`], ["all", "全部"]].map(([v, t]) => `<button type="button" class="${W.show === v ? "on" : ""}" data-w="show" data-v="${v}">${t}</button>`).join("")}</div></div>
       ${subs.length ? `<div class="frow"><span>学科</span><div class="fopts"><button type="button" class="${W.subject ? "" : "on"}" data-w="subject" data-v="">全部 <i>${shown.length}</i></button>${subs.map((s) => `<button type="button" class="${W.subject === s ? "on" : ""}" data-w="subject" data-v="${esc(s)}">${esc(s)} <i>${shown.filter((w) => w.subject === s).length}</i></button>`).join("")}</div></div>` : ""}</div>
       ${list.length ? `${groups}${list.length > W.n ? '<div class="more"><button type="button" class="btn btn-lg" data-w-more>再看 30 题</button></div>' : ""}
       <div class="more"><button type="button" class="btn-link" data-w-clear>清空错题本</button></div>` : '<div class="empty"><h3>这里没有题</h3><p>换个状态或学科看看。</p></div>'}`;
@@ -249,7 +274,7 @@
   function wrongCard(w) {
     const open = W.open.has(w.id), o = w.options || [];
     const rt = (t) => E.renderRichText(t);
-    return `<article class="wb" data-wid="${esc(w.id)}"><div class="wb-h" data-subject="${esc(w.subject || "")}"><b>${esc(w.subject || "")}${w.topic ? ` · ${esc(w.topic)}` : ""}</b><a href="#/p/${esc(w.paperId)}/${esc(w.secId)}/${encodeURIComponent(w.qNum)}">${esc(w.paperTitle || "")} 第 ${esc(w.qNum)} 题</a>${(w.wrongCount || 1) > 1 ? `<span>错过 ${w.wrongCount} 次</span>` : ""}</div>
+    return `<article class="wb" data-wid="${esc(w.id)}"><div class="wb-h" data-subject="${esc(w.subject || "")}"><b>${esc(w.subject || "")}${w.topic ? ` · ${esc(w.topic)}` : ""}</b><a href="#/p/${esc(w.paperId)}/${esc(w.secId)}/${encodeURIComponent(w.qNum)}">${esc(w.paperTitle || "")} 第 ${esc(w.qNum)} 题</a>${srsLabel(w)}${(w.wrongCount || 1) > 1 ? `<span>错过 ${w.wrongCount} 次</span>` : ""}</div>
       <div class="x-stem ${open ? "" : "clamp"}">${rt(w.stem || "")}</div><div class="wpic" data-pic="${esc(w.visualId || "")}"></div>
       ${o.length ? `<div class="wb-opts">${o.map((x) => `<span>${rt(x)}</span>`).join("")}</div>` : ""}
       ${open ? E.renderAnswerFor(w.paperId, w.secId, w.qNum) || `<div class="x-ana"><div class="x-ans"><span>答案</span><strong>${rt(String(w.answer || "").split("|")[0])}</strong></div>${w.analysis ? `<div class="x-para"><p>${rt(w.analysis)}</p></div>` : ""}</div>` : ""}
@@ -337,6 +362,13 @@
     if (cur && !cur.startsWith("#/p/") && cur !== "#/do") scrollAt[cur] = window.scrollY;
     const from = cur; cur = h;
     if (parts[0] === "p" && parts[1]) { E.openPaper(parts[1], parts[2] || "", parts[3]); return; }
+    if (parts[0] === "share" && parts[1]) {
+      if (E.getCurrentPaper() || document.body.classList.contains("exam-mode-active")) E.closePaper(true);
+      view.classList.remove("hidden"); vocabView.classList.add("hidden");
+      view.innerHTML = `<div class="page-t"><div><h1>正在打开分享试卷</h1><p>正在为您还原定制真题与原卷高清配图…</p></div></div><div class="x-load"><i></i></div>`;
+      if (window.QCZujuan && window.QCZujuan.openSharedCode) window.QCZujuan.openSharedCode(parts.slice(1).join("/"));
+      return;
+    }
     if (parts[0] === "do") { if (virtual) { E.openVirtual(virtual); return; } history.replaceState(null, "", "#/practice"); cur = "#/practice"; parts[0] = "practice"; }
     if (E.getCurrentPaper() || document.body.classList.contains("exam-mode-active")) E.closePaper(true);
     base = { practice: "#/practice", zujuan: "#/zujuan", schools: "#/schools", zongping: "#/zongping", study: "#/study", wrong: "#/wrong", vocab: "#/vocab", me: "#/me" }[parts[0]] || "#/";
@@ -391,6 +423,17 @@
     if ("wDel" in d) { E.removeWrongItem(d.wDel); const y = window.scrollY; drawWrong(); return window.scrollTo({ top: y, behavior: "instant" }); }
     if ("wDoc" in d) return E.downloadWrongBookWord(wrongList());
     if ("wClear" in d) { if (await UI.confirm({ title: "清空错题本？", body: "所有错题记录都会删除，不能恢复。需要的话，先到“我的”里导出备份。", ok: "全部删除", cancel: "取消", danger: true })) { E.clearWrongBook(); drawWrong(); } return; }
+    if ("wSrs" in d || "wSrsAll" in d) {
+      const pool = "wSrs" in d ? E.getWrongBook().filter(isSrsDue) : E.getWrongBook().filter((w) => !w.ok);
+      if (!pool.length) return UI.toast("当前没有待复习的错题");
+      const l = pool.slice(0, "wSrs" in d ? 20 : 15), sub = l[0].subject, same = l.filter((w) => w.subject === sub);
+      const slow = setTimeout(() => UI.toast("正在准备抗遗忘复习卷"), 600);
+      virtual = await buildVirtual(`${sub}抗遗忘周期复习`, same.map((w) => ({ paperId: w.paperId, secId: w.secId, num: w.qNum })), { only: true });
+      clearTimeout(slow);
+      if (!virtual) return UI.toast("题目没有加载出来，请检查网络后再试");
+      virtual.srsReview = true;
+      return go("#/do");
+    }
     if ("wRedo" in d) {
       const l = wrongList().slice(0, 20), sub = l[0].subject, same = l.filter((w) => w.subject === sub);
       const slow = setTimeout(() => UI.toast("正在准备题目"), 600);

@@ -584,11 +584,12 @@
     saveWrongBook([]);
   }
 
-  // 收错题：只收做了但没做对的题（空着的不算错题）；错题本里已有的题这次做对了，标成“已掌握”
-  // 同时向学习诊断与每日打卡中心广播本次判题结果（qc-graded）
+  // 收错题：只收做了但没做对的题（空着的不算错题）；结合艾宾浩斯遗忘曲线（1→3→7→15天）周期巩固，同时广播本次判题结果（qc-graded）
+  const SRS_DAYS = [1, 3, 7, 15];
   function recordWrongQuestions(paper, onlySecId, onlyNum, isFullSubmit) {
     const map = new Map(getWrongBook().map((it) => [it.id, it]));
-    let added = 0, touched = false;
+    let added = 0, touched = false, srsUp = 0, srsDone = 0;
+    const now = Date.now();
     const graded = [];
     (paper.sections || []).forEach((sec) => {
       if (sec.type === "writing" || (onlySecId && sec.id !== onlySecId)) return;
@@ -612,7 +613,33 @@
           correct: Boolean(res.correct),
           partial: Boolean(res.partial)
         });
-        if (res.correct) { if (old && !old.ok) { old.ok = true; old.okAt = Date.now(); touched = true; } return; }
+        if (res.correct) {
+          if (old && !old.ok) {
+            const curStage = Number(old.stage) || 0;
+            const isSrsRun = Boolean(paper.srsReview);
+            if (isSrsRun) {
+              const nextStage = curStage + 1;
+              old.stage = Math.min(3, nextStage);
+              old.lastReviewedAt = now;
+              if (nextStage >= 3) {
+                old.ok = true;
+                old.okAt = now;
+                old.nextReviewAt = 0;
+                srsDone++;
+              } else {
+                old.nextReviewAt = now + SRS_DAYS[old.stage] * 86400000;
+                srsUp++;
+              }
+            } else {
+              old.stage = 3;
+              old.ok = true;
+              old.okAt = now;
+              old.nextReviewAt = 0;
+            }
+            touched = true;
+          }
+          return;
+        }
         map.set(id, {
           id, paperId: f.paperId, paperTitle: src.shortTitle || src.title, grade: src.grade, subject: src.subject, district: src.district, year: src.year,
           secId: f.secId, secTitle: getShortSectionTitle(q.from ? q.from.secTitle || sec.title : sec.title), secType: sec.type, qNum: f.num,
@@ -620,13 +647,18 @@
           topic,
           userWrongAnswer: userVal || (res.partial ? "自评：对了一部分" : "自评：没做对"),
           visualId: getQuestionVisualId(q.from ? src : paper, sec, q), optionVisuals: getOptionVisualMap(q.from ? src : paper, sec, q),
+          stage: 0,
+          nextReviewAt: now + SRS_DAYS[0] * 86400000,
           // 先核对大题、再交卷，是同一次作答，不重复计数
-          wrongCount: !old ? 1 : (old.wrongCount || 1) + (!old.ok && old.userWrongAnswer === (userVal || old.userWrongAnswer) && Date.now() - (old.addedAt || 0) < 6 * 3600e3 ? 0 : 1), addedAt: Date.now(), ok: false
+          wrongCount: !old ? 1 : (old.wrongCount || 1) + (!old.ok && old.userWrongAnswer === (userVal || old.userWrongAnswer) && now - (old.addedAt || 0) < 6 * 3600e3 ? 0 : 1), addedAt: now, ok: false
         });
         added += 1;
       });
     });
     if (added || touched) saveWrongBook([...map.values()].sort((a, b) => (b.addedAt || 0) - (a.addedAt || 0)));
+    if (srsDone || srsUp) {
+      setTimeout(() => UI.toast(srsDone ? `抗遗忘毕业 ${srsDone} 题${srsUp ? `，另有 ${srsUp} 题进入下一巩固周期` : ""}！` : `抗遗忘通关 ${srsUp} 题，已自动排入下一次复习周期`), 550);
+    }
     if (graded.length || isFullSubmit) {
       window.dispatchEvent(new CustomEvent("qc-graded", { detail: { paper, records: graded, isFullSubmit: Boolean(isFullSubmit), onlySecId: onlySecId || "" } }));
     }
@@ -1822,7 +1854,7 @@
           <div class="x-rep-t">
             <h2>${wrong ? `答对 ${stats.correct} 题${wrong - blank > 0 ? `，答错 ${wrong - blank} 题` : ""}` : self ? "交卷完成" : "全部答对"}</h2>
             <p class="x-rep-s">用时 ${used} 分钟${dur ? `（考试时间 ${dur} 分钟）` : ""}${blank > 0 ? `，${blank} 题没有作答，按未得分计算` : ""}${self ? `，还有 ${self} 道解答题等你对照答案自评` : ""}。${wrong ? `${wrong - blank > 0 ? "答错的题已收进错题本，" : ""}下面已展开没做对的题的解析。` : ""}</p>
-            <div class="x-rep-a">${wrong ? `<button type="button" class="btn btn-primary" data-wrong-only="1">${engineState.wrongOnly ? "查看全卷" : "只看错题"}</button>${paper.virtual ? "" : '<button type="button" class="btn" data-dl-wrong="1">下载错题 Word</button>'}` : ""}<button type="button" class="btn" data-exam-retry="1">清空重做</button></div>
+            <div class="x-rep-a">${wrong ? `<button type="button" class="btn btn-primary" data-wrong-only="1">${engineState.wrongOnly ? "查看全卷" : "只看错题"}</button>${paper.virtual ? "" : '<button type="button" class="btn" data-dl-wrong="1">下载错题 Word</button>'}` : ""}<button type="button" class="btn" data-export-poster="1">生成成绩战报图</button><button type="button" class="btn" data-exam-retry="1">清空重做</button></div>
           </div>
         </div>
         ${list.length > 1 ? `<div class="x-rep-g">
@@ -1876,6 +1908,7 @@
         <div class="x-bar-t"><b>${escapeHTML(paper.shortTitle || paper.title)}</b><span class="exam-sticky-prog">${progressText(stats)}</span></div>
         ${time}
         <div class="x-bar-r">
+          <button type="button" class="btn" data-toggle-scratch="1" title="打开悬浮演算草稿板（支持在题图上直接画辅助线）"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>草稿纸</button>
           ${S.mock && !S.submitted ? "" : `<button type="button" class="btn ${S.showAllHandouts ? "on" : ""}" data-toggle-all-ana="1">${S.showAllHandouts ? "收起全部解析" : "展开全部解析"}</button>`}
           <div class="x-pop-w"><button type="button" class="btn" data-pop="disp" aria-expanded="false">${ICO.text}显示</button><div class="x-pop" data-pop-box="disp" hidden>${disp}</div></div>
           ${paper.virtual ? "" : `<button type="button" class="btn" data-open-export="1">${ICO.down}下载</button><button type="button" class="x-ic ${isFav ? "fav" : ""}" data-fav-paper="1" aria-label="${isFav ? "取消收藏" : "收藏试卷"}" title="${isFav ? "取消收藏" : "收藏试卷"}">${ICO.star}</button>`}
@@ -2053,6 +2086,8 @@
       startMock: () => startMock(),
       examSubmit: () => submitFullPaper(),
       examRetry: () => retryFullPaper(),
+      toggleScratch: () => toggleScratchpad(),
+      exportPoster: () => exportCurrentReportPoster(),
       scrollTop: () => window.scrollTo({ top: 0, behavior: "smooth" }),
       wrongOnly: () => { set.wrongOnly = !set.wrongOnly; renderExamWorkspace(); scrollToEl(root.querySelector(".x-tabs")); },
       dlWrong: () => downloadPaperWord(set.paper, "wrong"),
@@ -2176,8 +2211,161 @@
     root.ondblclick = (e) => { if (e.target.closest("[data-split-resizer]")) { set.prefs.splitRatio = 50; savePrefs(); root.style.setProperty("--exam-split-left", "50%"); } };
   }
 
+  // ==================== 悬浮演算草稿板 & 战报图导出 ====================
+  const SC = { open: false, color: "#1456c8", width: 2.5, eraser: false, solid: false, strokesByPaper: new Map(), cur: null, el: null, cv: null, ctx: null };
+  function scratchKey() { return (engineState.paper && engineState.paper.id) || "_"; }
+  function scratchStrokes() {
+    const k = scratchKey();
+    if (!SC.strokesByPaper.has(k)) SC.strokesByPaper.set(k, []);
+    return SC.strokesByPaper.get(k);
+  }
+  function redrawScratch() {
+    if (!SC.cv || !SC.ctx) return;
+    const dpr = window.devicePixelRatio || 1;
+    const w = window.innerWidth, h = window.innerHeight;
+    if (SC.cv.width !== Math.round(w * dpr) || SC.cv.height !== Math.round(h * dpr)) {
+      SC.cv.width = Math.round(w * dpr); SC.cv.height = Math.round(h * dpr);
+      SC.cv.style.width = w + "px"; SC.cv.style.height = h + "px";
+    }
+    const ctx = SC.ctx;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, w, h);
+    scratchStrokes().forEach((st) => {
+      if (!st.pts.length) return;
+      ctx.save();
+      ctx.lineCap = "round"; ctx.lineJoin = "round";
+      ctx.lineWidth = st.w;
+      if (st.er) { ctx.globalCompositeOperation = "destination-out"; ctx.strokeStyle = "rgba(0,0,0,1)"; }
+      else { ctx.globalCompositeOperation = "source-over"; ctx.strokeStyle = st.c; }
+      ctx.beginPath();
+      ctx.moveTo(st.pts[0][0], st.pts[0][1]);
+      for (let i = 1; i < st.pts.length; i++) ctx.lineTo(st.pts[i][0], st.pts[i][1]);
+      if (st.pts.length === 1) ctx.lineTo(st.pts[0][0] + 0.1, st.pts[0][1] + 0.1);
+      ctx.stroke();
+      ctx.restore();
+    });
+  }
+  function closeScratchpad() {
+    SC.open = false;
+    if (SC.el) SC.el.classList.add("hidden");
+  }
+  function toggleScratchpad() {
+    if (SC.open) { closeScratchpad(); return; }
+    SC.open = true;
+    if (!SC.el) {
+      const el = document.createElement("div");
+      el.id = "qcScratch";
+      el.className = "qc-scratch";
+      el.innerHTML = `<canvas class="qc-sc-cv"></canvas>
+        <div class="qc-sc-bar" role="toolbar" aria-label="草稿板工具栏">
+          <button type="button" class="qc-sc-dot on" data-sc-c="#1456c8" style="--dc:#1456c8" aria-label="蓝笔" title="蓝笔"></button>
+          <button type="button" class="qc-sc-dot" data-sc-c="#1b2130" style="--dc:#1b2130" aria-label="黑笔" title="黑笔"></button>
+          <button type="button" class="qc-sc-dot" data-sc-c="#c2352b" style="--dc:#c2352b" aria-label="红笔" title="红笔"></button>
+          <span class="qc-sc-sep"></span>
+          <button type="button" class="qc-sc-btn on" data-sc-w="2.5">细</button>
+          <button type="button" class="qc-sc-btn" data-sc-w="5">中</button>
+          <button type="button" class="qc-sc-btn" data-sc-er>橡皮</button>
+          <span class="qc-sc-sep"></span>
+          <button type="button" class="qc-sc-btn" data-sc-bg>白底网格</button>
+          <button type="button" class="qc-sc-btn" data-sc-undo>撤销</button>
+          <button type="button" class="qc-sc-btn" data-sc-clr>清空</button>
+          <button type="button" class="btn btn-primary btn-xs" data-sc-close>收起草稿</button>
+        </div>`;
+      document.body.appendChild(el);
+      SC.el = el;
+      SC.cv = el.querySelector("canvas");
+      SC.ctx = SC.cv.getContext("2d");
+
+      SC.cv.addEventListener("pointerdown", (e) => {
+        if (e.button !== 0 && e.pointerType === "mouse") return;
+        SC.cv.setPointerCapture(e.pointerId);
+        SC.cur = { c: SC.color, w: SC.eraser ? 18 : SC.width, er: SC.eraser, pts: [[e.clientX, e.clientY]] };
+        scratchStrokes().push(SC.cur);
+        redrawScratch();
+      });
+      SC.cv.addEventListener("pointermove", (e) => {
+        if (!SC.cur) return;
+        SC.cur.pts.push([e.clientX, e.clientY]);
+        redrawScratch();
+      });
+      const endStroke = () => { SC.cur = null; };
+      SC.cv.addEventListener("pointerup", endStroke);
+      SC.cv.addEventListener("pointercancel", endStroke);
+
+      el.querySelector(".qc-sc-bar").addEventListener("click", (e) => {
+        const b = e.target.closest("button");
+        if (!b) return;
+        const d = b.dataset;
+        if ("scC" in d) {
+          SC.color = d.scC; SC.eraser = false;
+          el.querySelectorAll("[data-sc-c]").forEach((x) => x.classList.toggle("on", x === b));
+          el.querySelector("[data-sc-er]").classList.remove("on");
+        } else if ("scW" in d) {
+          SC.width = Number(d.scW) || 2.5; SC.eraser = false;
+          el.querySelectorAll("[data-sc-w]").forEach((x) => x.classList.toggle("on", x === b));
+          el.querySelector("[data-sc-er]").classList.remove("on");
+        } else if ("scEr" in d) {
+          SC.eraser = !SC.eraser;
+          b.classList.toggle("on", SC.eraser);
+        } else if ("scBg" in d) {
+          SC.solid = !SC.solid;
+          el.classList.toggle("is-solid", SC.solid);
+          b.classList.toggle("on", SC.solid);
+          b.textContent = SC.solid ? "透明叠画" : "白底网格";
+        } else if ("scUndo" in d) {
+          scratchStrokes().pop();
+          redrawScratch();
+        } else if ("scClr" in d) {
+          scratchStrokes().length = 0;
+          redrawScratch();
+        } else if ("scClose" in d) {
+          closeScratchpad();
+        }
+      });
+      window.addEventListener("resize", () => { if (SC.open) redrawScratch(); });
+    }
+    SC.el.classList.remove("hidden");
+    SC.el.classList.toggle("is-solid", SC.solid);
+    redrawScratch();
+  }
+
+  function exportCurrentReportPoster() {
+    if (!window.QCShare || !engineState.paper) { UI.toast("战报模块未加载"); return; }
+    const paper = engineState.paper;
+    const stats = computePaperStats(paper, engineState.answers);
+    const T = window.QCTopics;
+    const rows = new Map();
+    paper.sections.forEach((sec) => {
+      if (sec.type === "writing") return;
+      (sec.questions || []).forEach((q) => {
+        const r = evaluateQuestion(sec, q, engineState.answers[qKey(sec.id, q.num)]);
+        if (r.pending) return;
+        const t = q._zjTopic || (T ? T.tagQuestion(paper, sec, q).t : getShortSectionTitle(sec.title));
+        const x = rows.get(t) || rows.set(t, { t, n: 0, ok: 0 }).get(t);
+        x.n++; if (r.correct) x.ok++;
+      });
+    });
+    const list = [...rows.values()].sort((a, b) => a.ok / a.n - b.ok / b.n || b.n - a.n);
+    const weak = list.filter((x) => x.ok < x.n).slice(0, 3);
+    const usedMin = Math.max(1, Math.round(engineState.elapsedSec / 60));
+    const streak = window.QCStudy ? window.QCStudy.computeCheckinStats().streak : 0;
+    window.QCShare.openPosterModal({
+      title: cleanPaperTitle(paper.title),
+      subject: paper.subject,
+      grade: paper.grade,
+      accuracy: stats.accuracy,
+      correct: stats.correct,
+      gradable: stats.gradable,
+      usedMin,
+      streak,
+      bars: list,
+      weak
+    });
+  }
+
   // ==================== 打开 / 关闭试卷 ====================
   function enterPaper(paper, targetSecId, targetQNum, saved) {
+    closeScratchpad();
     stopSpeech();
     stopTimerHandle();
     const S = engineState;
@@ -2240,6 +2428,7 @@
 
   function closePaper(silent) {
     openTicket++;
+    closeScratchpad();
     closeZoomModal();
     stopSpeech();
     stopTimerHandle();
