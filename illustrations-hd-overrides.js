@@ -13136,4 +13136,22 @@
   setImg('chem9a_dcyj_oct_22_q18',  'assets/papers/jn-9-chem-a-dcyj-oct-2022/q18.png',  '第18题图：无色溶液A与黑色固体B实验探究转化关系框图', 520);
   setImg('chem9a_dcyj_oct_22_q19',  'assets/papers/jn-9-chem-a-dcyj-oct-2022/q19.png',  '第19题（1）③图：配制氯化钠溶液操作步骤A至E示意图', 560);
   setImg('chem9a_dcyj_oct_22_q20',  'assets/papers/jn-9-chem-a-dcyj-oct-2022/q20.png',  '第20题（2）图：XX儿童钙片商品标签（主要成分碳酸钙、维生素D，2g/片，含碳酸钙75%，每日两片）', 260);
+
+  // #462 jn-9-chem-a-gaoxin-mid-2026 (16 PNGs)
+  setImg('v-gx9acm26-q3-a',  'assets/papers/jn-9-chem-a-gaoxin-mid-2026/q3_a.png',  '第3题选项A图：由同种浅色双原子分子构成的单质微观模型', 180);
+  setImg('v-gx9acm26-q3-b',  'assets/papers/jn-9-chem-a-gaoxin-mid-2026/q3_b.png',  '第3题选项B图：由同种三原子分子（1白2黑）构成的化合物微观模型', 180);
+  setImg('v-gx9acm26-q3-c',  'assets/papers/jn-9-chem-a-gaoxin-mid-2026/q3_c.png',  '第3题选项C图：由同种黑色双原子分子构成的单质微观模型', 180);
+  setImg('v-gx9acm26-q3-d',  'assets/papers/jn-9-chem-a-gaoxin-mid-2026/q3_d.png',  '第3题选项D图：含多种不同分子的混合物微观模型', 180);
+  setImg('v-gx9acm26-q5',    'assets/papers/jn-9-chem-a-gaoxin-mid-2026/q5.png',    '第5题图：元素周期表部分内容（N、O、F、S）及氧原子结构示意图（+8 2 6）', 360);
+  setImg('v-gx9acm26-q8',    'assets/papers/jn-9-chem-a-gaoxin-mid-2026/q8.png',    '第8题图：实验室制取二氧化碳的四套装置对比（装置①～④，含弹簧夹与多孔塑料片）', 620);
+  setImg('v-gx9acm26-q10-a', 'assets/papers/jn-9-chem-a-gaoxin-mid-2026/q10_a.png', '第10题选项A图：NaOH与NH₄NO₃分别加水溶解对比压强变化的橡胶膜装置', 210);
+  setImg('v-gx9acm26-q10-b', 'assets/papers/jn-9-chem-a-gaoxin-mid-2026/q10_b.png', '第10题选项B图：坩埚钳夹持镁条在石棉网上方燃烧示意图', 190);
+  setImg('v-gx9acm26-q10-c', 'assets/papers/jn-9-chem-a-gaoxin-mid-2026/q10_c.png', '第10题选项C图：盛满CO₂的塑料瓶分别加入水与澄清石灰水振荡对比装置', 210);
+  setImg('v-gx9acm26-q10-d', 'assets/papers/jn-9-chem-a-gaoxin-mid-2026/q10_d.png', '第10题选项D图：铁丝在盛有少量水的氧气集气瓶中燃烧装置', 200);
+  setImg('v-gx9acm26-q12',   'assets/papers/jn-9-chem-a-gaoxin-mid-2026/q12.png',   '第12题图：乳酸在人体内代谢反应微观示意图（甲乳酸、乙O₂、丙CO₂、丁H₂O及氢氧碳原子图例）', 480);
+  setImg('v-gx9acm26-q14',   'assets/papers/jn-9-chem-a-gaoxin-mid-2026/q14.png',   '第14题图：探究CO₂能否与水反应的实验装置（分液漏斗盛水、长管X、短管Y与干燥紫色石蕊纸花）', 260);
+  setImg('v-gx9acm26-q16',   'assets/papers/jn-9-chem-a-gaoxin-mid-2026/q16.png',   '第16题图：自来水厂生产过程示意图、探究一样品A/B/C对比烧杯及探究二流程一与流程二净水对比流程图', 660);
+  setImg('v-gx9acm26-q17',   'assets/papers/jn-9-chem-a-gaoxin-mid-2026/q17.png',   '第17题图：两组分混合物含量测定思维模型、分离液态空气微观示意图、拉瓦锡汞测氧（图1）、红磷测氧装置与氧气含量曲线（图2、图3）及铜粉测氧装置（图4）', 660);
+  setImg('v-gx9acm26-q18',   'assets/papers/jn-9-chem-a-gaoxin-mid-2026/q18.png',   '第18题图：实验室气体制备与收集装置A～E、简易供氧器（图1）与洗气瓶对比（图2）、研究物质组成的化合/分解思路图及U形管电解水与氢气/硫粉燃烧装置', 660);
+  setImg('v-gx9acm26-q20',   'assets/papers/jn-9-chem-a-gaoxin-mid-2026/q20.png',   '第20题图：卢瑟福α粒子散射实验装置（图1）与不同偏转角度粒子数量统计曲线（图2），以及洗气瓶吸收CO₂称量示意图', 640);
 })();
