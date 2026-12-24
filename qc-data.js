@@ -91,7 +91,7 @@
       Object.keys(map || {}).forEach((k) => { MAP[k] = Object.assign(MAP[k] || {}, map[k]); });
     },
     bank: () => bankJob || (bankJob = script(`data/bank.js?v=${IDX.built}-${IDX.papers.length}`).then(() => window.QC_BANK, (e) => { bankJob = null; throw e; })),
-    zujuan: () => zujuanJob || (zujuanJob = script(`data/zujuan.js?v=${IDX.built}-${IDX.papers.length}-1`).then(() => window.QC_ZUJUAN, (e) => { zujuanJob = null; throw e; })),
+    zujuan: () => zujuanJob || (zujuanJob = script(`data/zujuan.js?v=${IDX.built}-${IDX.papers.length}-2`).then(() => window.QC_ZUJUAN, (e) => { zujuanJob = null; throw e; })),
     schools: () => schoolsJob || (schoolsJob = script(`data/schools.js?v=${IDX.built}-${IDX.papers.length}-2`).then(() => window.QC_SCHOOLS, (e) => { schoolsJob = null; throw e; })),
     highschools: () => hsJob || (hsJob = script(`data/highschools.js?v=${IDX.built}-${IDX.papers.length}-5`).then(() => window.QC_HIGHSCHOOLS, (e) => { hsJob = null; throw e; })),
     // 直接用 <script> 引入、还没写进索引的新试卷：补加载总配图文件，保证照常可用
