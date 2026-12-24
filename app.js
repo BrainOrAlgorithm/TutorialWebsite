@@ -337,6 +337,7 @@
     if (E.getCurrentPaper() || document.body.classList.contains("exam-mode-active")) E.closePaper(true);
     base = { practice: "#/practice", schools: "#/schools", wrong: "#/wrong", vocab: "#/vocab", me: "#/me" }[parts[0]] || "#/";
     if (base === "#/" && h.includes("?")) { const q = new URLSearchParams(h.split("?")[1]); [["q", "q"], ["g", "grade"], ["s", "subject"], ["d", "district"], ["t", "type"], ["y", "year"]].forEach(([a, b]) => { F[b] = q.get(a) || ""; }); F.n = PAGE; }
+    if (base === "#/practice" && h.includes("?")) { const q = new URLSearchParams(h.split("?")[1]); const qs = q.get("s"), qg = q.get("g"); if (qs && SUBJECTS.includes(qs)) R.subject = qs; if (qg && GRADES.includes(qg)) R.grade = qg; }
     const voc = base === "#/vocab";
     view.classList.toggle("hidden", voc); vocabView.classList.toggle("hidden", !voc);
     drawNav();
