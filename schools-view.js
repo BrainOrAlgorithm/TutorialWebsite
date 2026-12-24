@@ -974,9 +974,18 @@
     else renderList(el);
   }
 
+  async function ensureJuniorLoaded() {
+    if (DATA) return DATA;
+    const raw = await D.schools();
+    ingestData(raw);
+    return DATA;
+  }
+
   window.QCSchools = {
     render,
     _h: {
+      ensureLoaded: ensureJuniorLoaded,
+      setInactive: () => { activeSub = "ext"; },
       geo: () => GEO,
       computeViewBox,
       schoolPoint,
