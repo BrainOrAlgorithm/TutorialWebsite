@@ -383,7 +383,7 @@
       <b>${val != null ? `${val}<i>分</i>` : "未公示"}</b>
       ${extra ? `<small>${esc(extra)}</small>` : ""}
     </div>`;
-    const rank26 = sc.rank2026 ? `位次 ${sc.rank2026}` : (!isNormal660(sc) ? "加试综合分" : (s.y2026 != null ? `超线 +${s.y2026 - GUIDE.y2026}` : ""));
+    const rank26 = sc.rank2026 ? `位次 ${sc.rank2026}` : (!isNormal660(sc) ? "满分810·含150加试" : (s.y2026 != null ? `超线 +${s.y2026 - GUIDE.y2026}` : ""));
     const baseCnt = arr(gk.c9Bases).length + arr(gk.key985Bases).length;
     return `<article class="sc-card hs-card${isFocused ? " is-focused" : ""}">
       <div class="sc-card-top">
@@ -394,15 +394,15 @@
             ${gk.hasBaosong ? '<span class="hs-badge is-gold">阳光高考保送</span>' : ""}
             ${gk.hasOlympiad ? '<span class="hs-badge is-gold">五大学科奥赛</span>' : ""}
             ${baseCnt > 0 ? `<span class="hs-badge">C9/985基地 ${baseCnt}校</span>` : ""}
-            ${!isNormal660(sc) ? '<span class="hs-badge is-warn">外语加试综合分</span>' : ""}
+            ${!isNormal660(sc) ? '<span class="hs-badge is-warn">满分810（660+150外语加试）</span>' : ""}
           </div>
         </div>
         <span class="sc-tier ${tierCls}">${esc(sc.tier)}</span>
       </div>
       <div class="hs-score-strip">
         ${scoreBox("2026", s.y2026, rank26)}
-        ${scoreBox("2025", s.y2025, s.y2025 != null && isNormal660(sc) ? `超线 +${s.y2025 - GUIDE.y2025}` : "")}
-        ${scoreBox("2024", s.y2024, s.y2024 != null && isNormal660(sc) ? `超线 +${s.y2024 - GUIDE.y2024}` : "")}
+        ${scoreBox("2025", s.y2025, s.y2025 != null ? (isNormal660(sc) ? `超线 +${s.y2025 - GUIDE.y2025}` : "满分810·含加试") : "")}
+        ${scoreBox("2024", s.y2024, s.y2024 != null ? (isNormal660(sc) ? `超线 +${s.y2024 - GUIDE.y2024}` : "满分810·含加试") : "")}
       </div>
       <div class="sc-heat-row">
         ${H ? H.starsHTML(sc.stars) : ""}
@@ -464,7 +464,7 @@
   function hsLadderTableHTML(list) {
     const fmt = (v, g, normal) => {
       if (typeof v !== "number") return '<span class="hs-td-na">未公示</span>';
-      if (!normal) return `<b>${v}</b><small class="is-warn">加试</small>`;
+      if (!normal) return `<b>${v}</b><small class="is-warn">810满·含加试</small>`;
       const d = v - g;
       return `<b>${v}</b><small>${d >= 0 ? `+${d}` : d}</small>`;
     };
@@ -646,6 +646,133 @@
   }
 
   // ==================== 高中学府详情页 ====================
+  // ==================== 济外 660 + 150 = 810 录取分数构成 & 150 分外语加试可视化思维导图 ====================
+  function jnflsScoreMindmapHTML(compact) {
+    return `<section class="panel fls-mm-sec" id="jnflsScoreMindmap">
+      <div class="pol-sec-h">
+        <div>
+          <h2>一图看懂：为什么济外 2026 统招线高达 626 分？（660 中考 + 150 外语加试思维导图）</h2>
+          <p>很多家长第一次看到济外 626 分都吓一跳——其实省实验（585 分）、历城二中（582 分）是<b>纯 660 分制</b>，而济外是<b>「660 中考 + 150 外语加试 = 满分 810 分」</b>，两把尺子刻度完全不同！</p>
+        </div>
+        <span class="sc-acc is-exact">满分 810 分 · 招生代码 012</span>
+      </div>
+
+      <div class="fls-mm-eq" aria-label="济外综合成绩合成公式">
+        <div class="fls-eq-pill is-zk"><span>济南全市中考计分总分</span><strong>660 分</strong></div>
+        <span class="fls-eq-op" aria-hidden="true">＋</span>
+        <div class="fls-eq-pill is-add"><span>外语及学习能力自主测试</span><strong>150 分</strong></div>
+        <span class="fls-eq-op" aria-hidden="true">＝</span>
+        <div class="fls-eq-pill is-sum"><span>济外统招综合成绩</span><strong>810 分</strong></div>
+      </div>
+
+      <div class="fls-mm-tree">
+        <div class="fls-mm-root">
+          <span class="fls-mm-root-tag">济南外国语 · 代码 012</span>
+          <h3>统招录取综合成绩</h3>
+          <div class="fls-mm-root-score">满分 810 分</div>
+          <div class="fls-mm-root-yrs">
+            <div><span>2026线</span><b>626</b></div>
+            <div><span>2025线</span><b>606</b></div>
+            <div><span>2024线</span><b>590</b></div>
+          </div>
+          <small>官方按“中考总分 + 150 分自主测试”直接相加从高到低录取</small>
+        </div>
+
+        <svg class="fls-mm-svg" viewBox="0 0 44 200" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0,100 C20,100 20,42 44,42" fill="none" stroke="var(--brand)" stroke-width="2.4" vector-effect="non-scaling-stroke" />
+          <path d="M0,100 C20,100 20,148 44,148" fill="none" stroke="var(--ok)" stroke-width="2.4" vector-effect="non-scaling-stroke" />
+          <circle cx="0" cy="100" r="3.2" fill="var(--brand)" />
+          <circle cx="43" cy="42" r="3" fill="var(--brand)" />
+          <circle cx="43" cy="148" r="3" fill="var(--ok)" />
+        </svg>
+
+        <div class="fls-mm-branches">
+          <div class="fls-mm-br is-zk">
+            <div class="fls-mm-br-h">
+              <div><b>分支 ① · 济南全市中考文化课 + 体育</b><span>6 月中旬全市统考 · 原始折算总分</span></div>
+              <span class="fls-mm-pt">满分 660 分</span>
+            </div>
+            <div class="fls-mm-leaves-6">
+              <div class="fls-mm-leaf"><b>语文</b><strong>150</strong><span>原始分直计</span></div>
+              <div class="fls-mm-leaf"><b>数学</b><strong>150</strong><span>原始分直计</span></div>
+              <div class="fls-mm-leaf"><b>英语</b><strong>150</strong><span>含听力 30</span></div>
+              <div class="fls-mm-leaf"><b>物理</b><strong>90</strong><span>100×0.9</span></div>
+              <div class="fls-mm-leaf"><b>化学</b><strong>60</strong><span>100×0.6</span></div>
+              <div class="fls-mm-leaf"><b>体育</b><strong>60</strong><span>原始分直计</span></div>
+            </div>
+            <p class="fls-mm-br-note">前置底线：中考总分须先达到当年全市普高指导线（2026 为 <b>${GUIDE.y2026} 分</b>），且综合素质评价及生物/地理/历史/道法等级、考查科目达校方要求。</p>
+          </div>
+
+          <div class="fls-mm-plus">＋ 两项成绩直接相加（构成满分 810 分的统招综合成绩）</div>
+
+          <div class="fls-mm-br is-add">
+            <div class="fls-mm-br-h">
+              <div><b>分支 ② · 「外语及学习能力自主测试」（俗称 150 分外语加试）</b><span>7 月初济外自主组织 · 线下闭卷笔试</span></div>
+              <span class="fls-mm-pt">满分 150 分</span>
+            </div>
+            <div class="fls-mm-leaves-4">
+              <div class="fls-mm-node">
+                <b>① 怎么考？何时何地？</b>
+                <p><b>线下闭卷笔试</b>（无现场口语/面试），时长约 <b>2.5 小时</b>；一般安排在中考出分后、志愿填报前（参考 2026 日程：7 月 2 日 14:00–16:30，华山校区金舆大道 3399 号）。</p>
+              </div>
+              <div class="fls-mm-node">
+                <b>② 具体考什么内容？</b>
+                <p>重点考查<b>外语综合运用能力 + 综合学习与思维能力</b>——难度与广度显著高于普通中考英语，重深度阅读、语言迁移与逻辑推理（官方不对外公布固定细项分值占比）。</p>
+              </div>
+              <div class="fls-mm-node">
+                <b>③ 为什么必须参加？</b>
+                <p>它既是<b>“填报入场券”</b>也是<b>“拉分杠杆”</b>：报考济外统招（艺体特长生除外）均须参加，<b>达到学校划定的合格线</b>后才具备在第二批次填报济外志愿的资格！</p>
+              </div>
+              <div class="fls-mm-node">
+                <b>④ 怎么报名 &amp; 别混淆！</b>
+                <p>中考出分后（约 6 月底–7 月初）登录济外官网 <b>jnfls.jinan-edu.cn</b> 网上报名；注意与 5 月<b>免中考综评（113 人，语英 200+数理 240+面试 60）</b>及国际/多语项目加试区分（后者可兼报）。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fls-mm-bottom">
+        <div class="fls-mm-scale">
+          <h4>刻度条一眼对比：为什么济外 626 分 ≠ 比省实验（585 分）高 41 分？</h4>
+          <div class="fls-sc-rows">
+            <div class="fls-sc-row">
+              <div class="fls-sc-lbl"><b>省实验 / 历城二中</b><span>纯 660 分制（无 150 加试）</span></div>
+              <div class="fls-sc-track">
+                <span class="fls-sc-seg is-zk" style="width:72.2%">省实验 585 / 660（历二 582）</span>
+                <span class="fls-sc-cap" style="left:81.5%" title="普通高中满分 660 封顶线">660封顶</span>
+                <span class="fls-sc-locked" style="left:81.5%;width:18.5%">无加试</span>
+              </div>
+              <div class="fls-sc-val"><b>585 / 660</b><small>占满分 88.6%</small></div>
+            </div>
+            <div class="fls-sc-row">
+              <div class="fls-sc-lbl"><b>济南外国语（012）</b><span>810 分制（660 + 150 加试）</span></div>
+              <div class="fls-sc-track">
+                <span class="fls-sc-seg is-zk" style="width:66%">中考分（满分 660）</span>
+                <span class="fls-sc-seg is-add" style="width:11.3%">+150加试</span>
+              </div>
+              <div class="fls-sc-val"><b>626 / 810</b><small>占满分 77.3%</small></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="fls-mm-ex2">
+          <div class="fls-mm-ex is-pass">
+            <b>🌰 示例 A：靠 150 分外语加试拉分上岸（以 2026 年 626 分线举例）</b>
+            <div class="fls-mm-ex-math"><span>中考 536 分</span><em>＋</em><span>外语加试 95 分</span><em>＝</em><strong>631 分 · 过线录取！</strong></div>
+            <p>中考 536 分在纯 660 分制里属于主城中上公办水平，但凭过硬的外语与综合学习能力在 150 分自主测试中拿下 95 分，直接跨过 626 分统招线！</p>
+          </div>
+          <div class="fls-mm-ex">
+            <b>🌰 示例 B：只靠中考裸分高、加试发挥弱反而不够线</b>
+            <div class="fls-mm-ex-math"><span>中考 555 分</span><em>＋</em><span>外语加试 65 分</span><em>＝</em><strong>620 分 · 未达 626 线</strong></div>
+            <p>150 分自主测试属高难度拔高选拔卷（多数合格考生得分落在中段而非人人 130+），中考裸分打底，150 分加试决定入场资格与最终成败！<small>（以上 A/B 为拆解换算逻辑的举例，非官方固定单科切分）</small></p>
+          </div>
+        </div>
+      </div>
+      ${compact ? `<div class="sc-hero-acts" style="margin-top:12px"><a class="btn btn-primary btn-sm" href="#/schools/hs/hs-jnfls">查看济外公办高中部 2024–2026 完整分数线与高考档案 →</a></div>` : ""}
+    </section>`;
+  }
+
   // ==================== 济外 144 外语保送与英语/小语种全解（公办高中/三箭分校/集团初中共用） ====================
   function jnflsPolicyCardHTML(mode) {
     const m = mode || "hs-main";
@@ -875,6 +1002,8 @@
         </div>
       </section>
 
+      ${sc.id === "hs-jnfls" ? jnflsScoreMindmapHTML(false) : ""}
+
       ${zp ? `<section class="panel hs-zp-card">
         <div class="hs-score-head">
           <div>
@@ -893,7 +1022,7 @@
         <div style="margin-top:12px"><a class="btn btn-primary btn-sm" href="#/zongping?target=${encodeURIComponent(sc.id)}">测算本校推荐生/综评通过把握与备考方案 →</a></div>
       </section>` : ""}
 
-      ${sc.id === "hs-jnfls" ? jnflsPolicyCardHTML("hs-main") : (sc.id === "hs-lc-jiwai-sanjian" ? jnflsPolicyCardHTML("hs-sanjian") : "")}
+      ${sc.id === "hs-jnfls" ? jnflsPolicyCardHTML("hs-main") : (sc.id === "hs-lc-jiwai-sanjian" ? `${jnflsScoreMindmapHTML(true)}${jnflsPolicyCardHTML("hs-sanjian")}` : "")}
 
       ${hsGaokaoPanelHTML(sc)}
 
@@ -1242,7 +1371,7 @@
           ${listGroup("稳一稳（-12～+4分）", "is-wen", wen, "可适当调整模拟分数或切换招生片区查看")}
           ${listGroup("保一保（-45～-13分）", "is-bao", bao, score < GUIDE.y2026 ? "当前低于 2026 指导线 435 分，先按下方规划主攻基础过线" : "可参考当年公办普高及优质民办普高兜底")}
         </div>
-        ${(zone === "市区统招" && score >= 520) ? '<p class="sc-p hs-subp">注：<a href="#/schools/hs/hs-jnfls">济南外国语学校（高中部）</a>采用“660 中考分 + 150 外语加试”综合分录（2026 线 626 分），不与纯 660 文化分直接加减排序。</p>' : ""}
+        ${(zone === "市区统招" && score >= 520) ? '<p class="sc-p hs-subp">注：<a href="#/schools/hs/hs-jnfls">济南外国语学校（高中部）</a>采用“660 中考分 + 150 外语自主测试 = 满分 810”综合分录（2026 线 626 分），不与纯 660 文化分直接比大小，<a href="#/schools/hs/hs-jnfls" style="color:var(--brand);font-weight:600">点击看 660+150=810 思维导图全解 →</a>。</p>' : ""}
       </div>
 
       <div class="hs-path-box is-practice" id="hsSubPlanBox">
@@ -1565,8 +1694,8 @@
     const linked = LIST.filter((h) => (h.linkedJuniorIds || []).includes(junior.id));
     const zone = zoneForJunior(junior);
     const flsBlock = FLS_CORE_JUNIORS.has(junior.id)
-      ? jnflsPolicyCardHTML("junior-core")
-      : (FLS_GROUP_JUNIORS.has(junior.id) ? jnflsPolicyCardHTML("junior-group") : "");
+      ? `${jnflsScoreMindmapHTML(true)}${jnflsPolicyCardHTML("junior-core")}`
+      : (FLS_GROUP_JUNIORS.has(junior.id) ? `${jnflsScoreMindmapHTML(true)}${jnflsPolicyCardHTML("junior-group")}` : "");
     return `<section class="panel sc-sec hs-bridge-card">
       <div class="hs-bridge-top">
         <div>
@@ -1749,5 +1878,5 @@
     else renderHSList(el);
   }
 
-  window.QCHighSchools = { render, ensureLoaded, topTabsHTML, juniorBridgeCardHTML, jnflsPolicyCardHTML, count: () => LIST.length };
+  window.QCHighSchools = { render, ensureLoaded, topTabsHTML, juniorBridgeCardHTML, jnflsScoreMindmapHTML, jnflsPolicyCardHTML, count: () => LIST.length };
 })();
