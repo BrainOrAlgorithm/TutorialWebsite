@@ -561,7 +561,8 @@
         <div class="sc-mode-tabs" aria-label="学府关联快捷跳转">
           <a href="#/schools" class="sc-mode-tab">初中学府 <i>220 所</i></a>
           <a href="#/schools/hs" class="sc-mode-tab">高中学府 <i>58 所</i></a>
-          <a href="#/schools/path" class="sc-mode-tab is-accent">6 科提分仪</a>
+          <a href="#/schools/path" class="sc-mode-tab is-accent">路径与提分</a>
+          <a href="#/schools/policy" class="sc-mode-tab">初升高政策解读</a>
         </div>
       </div>
 
@@ -582,7 +583,7 @@
         </div>
         <div class="zp-intro-3">
           <div class="zp-intro-card"><b>① 到底是什么？</b><p>过去大家常说的<b>「推荐生（保送高中）」</b>，2026 年起官方正式更名并升级为<b>「综合评价招生试点」</b>。核心本质不变：在 6 月中考之前提前通过目标高中自主组织的笔试与面试，录取后<b>无需参加中考直接升入该高中</b>。</p></div>
-          <div class="zp-intro-card"><b>② 核心作用与三大红利</b><p><b>省心免中考：</b>5 月底提前上岸，抢占初高衔接黄金暑假；<b>绝对零风险：</b>没考上完全不影响 6 月正常参加中考、指标生 3 平行志愿与统招；<b>名额大扩容：</b>由 2025 年 841 人暴增至 <b>2026 年 1,392 人</b>！</p></div>
+          <div class="zp-intro-card"><b>② 核心作用与三大红利</b><p><b>省心免中考：</b>5 月底提前上岸，抢占初高衔接黄金暑假；<b>绝对零风险：</b>没考上完全不影响 6 月正常参加中考、指标生 3 平行志愿与统招（<a href="#/schools/policy" style="color:var(--brand);font-weight:600">什么是指标生 3 平行志愿？点看小明举例白话图解 →</a>）；<b>名额大扩容：</b>由 2025 年 841 人暴增至 <b>2026 年 1,392 人</b>！</p></div>
           <div class="zp-intro-card"><b>③ 报名规则与硬门槛</b><p><b>${esc(POLICY.maxApplyCount || "每名符合条件考生限报 1 所试点高中")}</b>。${esc(POLICY.registrationMode || "符合综合素质评价 A 级、考查科目合格及目标校生物/地理等级门槛的济南市应届初中毕业生均可按简章报名审核。")}选准匹配校比盲目冲高更关键！</p></div>
         </div>
         <div class="zp-timeline">

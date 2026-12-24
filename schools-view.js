@@ -941,10 +941,11 @@
     const rawSub = String(subPath || "").replace(/^\/+|\/+$/g, "");
     const isHS = rawSub === "hs" || rawSub.startsWith("hs/");
     const isPath = rawSub === "path";
-    activeSub = isHS ? "hs" : (isPath ? "path" : "");
-    curId = (!isHS && !isPath) ? rawSub : "";
+    const isPolicy = rawSub === "policy";
+    activeSub = isHS ? "hs" : (isPath ? "path" : (isPolicy ? "policy" : ""));
+    curId = (!isHS && !isPath && !isPolicy) ? rawSub : "";
     bindEvents();
-    if (!isHS && !isPath && queryStr) {
+    if (!isHS && !isPath && !isPolicy && queryStr) {
       const p = new URLSearchParams(queryStr);
       if (p.has("d")) { S.district = p.get("d") || ""; S.focusId = ""; }
       if (p.has("q")) S.q = p.get("q") || "";
@@ -969,6 +970,9 @@
     }
     if (isPath && window.QCHighSchools) {
       return window.QCHighSchools.render(el, "path", "", queryStr);
+    }
+    if (isPolicy && window.QCHighSchools) {
+      return window.QCHighSchools.render(el, "policy", "", queryStr);
     }
     if (curId) renderDetail(el, curId);
     else renderList(el);

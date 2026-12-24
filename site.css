@@ -1011,8 +1011,59 @@ mark.kx { padding: 1px 4px 1px 2px; border-radius: 4px; background: var(--k0, no
 .zp-sc-kv dd { color: var(--ink2); line-height: 1.55; margin: 0; }
 .zp-sc-foot { margin-top: auto; padding-top: 10px; border-top: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
 
+/* ==================== 初升高政策通透解读 (#/schools/policy) ==================== */
+.pol-sec { margin-top: 16px; min-width: 0; max-width: 100%; }
+.pol-sec.is-highlight { border-color: color-mix(in srgb, var(--brand) 36%, var(--line)); background: linear-gradient(180deg, color-mix(in srgb, var(--brand) 3.5%, var(--card)), var(--card)); }
+.pol-sec-h { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+.pol-sec-h h2 { font-size: 18.5px; color: var(--ink); }
+.pol-sec-h p { margin-top: 4px; font-size: 13.5px; color: var(--ink3); line-height: 1.6; }
+.pol-paths { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.pol-path-card { padding: 15px 17px; border-radius: 12px; background: var(--soft); border: 1px solid var(--line); display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.pol-path-card.is-zp { border-left: 4px solid var(--ok); background: color-mix(in srgb, var(--ok-w) 32%, var(--card)); }
+.pol-path-card.is-hot { border-left: 4px solid var(--brand); background: color-mix(in srgb, var(--brand-w) 45%, var(--card)); grid-column: 1 / -1; }
+.pol-step { display: inline-block; align-self: flex-start; padding: 2px 9px; border-radius: 99px; background: var(--card); border: 1px solid var(--line); font-size: 12px; font-weight: 600; color: var(--brand); }
+.pol-path-card.is-zp .pol-step { color: var(--ok); border-color: var(--ok-l); }
+.pol-path-card h3 { font-size: 16px; color: var(--ink); }
+.pol-path-card p { font-size: 13.5px; line-height: 1.68; color: var(--ink2); }
+
+.pol-compare-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.pol-mini { padding: 14px 16px; border-radius: 11px; background: var(--soft); border: 1px solid var(--line); min-width: 0; }
+.pol-mini.is-new { background: color-mix(in srgb, var(--ok-w) 42%, var(--card)); border-color: var(--ok-l); }
+.pol-mini b { display: block; font-size: 14.5px; color: var(--ink); margin-bottom: 5px; }
+.pol-mini p { font-size: 13.5px; line-height: 1.68; color: var(--ink2); }
+
+.pol-story { margin-top: 14px; padding: 16px 18px; border-radius: 12px; background: var(--card); border: 1px dashed color-mix(in srgb, var(--brand) 42%, var(--line)); }
+.pol-story h3 { font-size: 15.5px; color: var(--ink); margin-bottom: 6px; }
+.pol-steps-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-top: 11px; }
+.pol-st { padding: 12px 13px; border-radius: 10px; background: var(--soft); border: 1px solid var(--line); min-width: 0; }
+.pol-st.is-win { background: var(--ok-w); border-color: var(--ok-l); }
+.pol-st span { display: inline-block; font-size: 11.5px; font-weight: 600; color: var(--brand); margin-bottom: 4px; }
+.pol-st.is-win span { color: var(--ok); }
+.pol-st b { display: block; font-size: 14px; color: var(--ink); margin-bottom: 4px; }
+.pol-st p { font-size: 12.5px; line-height: 1.58; color: var(--ink2); }
+
+.pol-rules-box { margin-top: 14px; padding: 13px 16px; border-radius: 11px; background: var(--soft); border: 1px solid var(--line); }
+.pol-rules-box h4 { font-size: 14px; color: var(--ink); margin-bottom: 7px; }
+.pol-rules-box ul { display: grid; gap: 6px; padding-left: 18px; list-style: disc; font-size: 13.5px; line-height: 1.65; color: var(--ink2); }
+
+.pol-score-6 { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 9px; }
+.pol-score-6 > div { padding: 12px 10px; border-radius: 11px; background: var(--soft); border: 1px solid var(--line); text-align: center; min-width: 0; }
+.pol-score-6 > div.is-w { background: var(--brand-w); border-color: color-mix(in srgb, var(--brand) 28%, transparent); }
+.pol-score-6 b { display: block; font-size: 14px; color: var(--ink); }
+.pol-score-6 strong { display: block; font-size: 21px; color: var(--brand); margin: 3px 0; font-variant-numeric: tabular-nums; }
+.pol-score-6 span { display: block; font-size: 11.5px; color: var(--ink3); line-height: 1.4; }
+
+.pol-year-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.pol-yr-card { padding: 13px 15px; border-radius: 11px; background: var(--soft); border: 1px solid var(--line); border-top: 3px solid var(--line2); min-width: 0; }
+.pol-yr-card.is-accent { border-top-color: var(--ok); background: color-mix(in srgb, var(--ok-w) 35%, var(--card)); }
+.pol-yr-card span { display: inline-block; padding: 1px 8px; border-radius: 99px; background: var(--brand-w); color: var(--brand); font-size: 11.5px; font-weight: 600; margin-bottom: 5px; }
+.pol-yr-card.is-accent span { background: var(--ok-w); color: var(--ok); }
+.pol-yr-card b { display: block; font-size: 14.5px; color: var(--ink); margin-bottom: 4px; }
+.pol-yr-card p { font-size: 13px; line-height: 1.58; color: var(--ink2); }
+
 @media (max-width: 960px) {
-  .zp-intro-3, .zp-timeline, .zp-eval-grid, .zp-dossier-grid, .zp-intensity-3, .zp-iv-grid { grid-template-columns: minmax(0, 1fr); }
+  .zp-intro-3, .zp-timeline, .zp-eval-grid, .zp-dossier-grid, .zp-intensity-3, .zp-iv-grid, .pol-paths, .pol-compare-2, .pol-steps-4, .pol-year-grid { grid-template-columns: minmax(0, 1fr); }
+  .pol-score-6 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .hs-path-grid { grid-template-columns: minmax(0, 1fr); }
   .hs-path-form { position: static; }
   .hs-tier-3, .hs-sub-diag, .hs-week-grid, .hs-sdgk-grid, .hs-zp-stats { grid-template-columns: 1fr; }
@@ -1020,12 +1071,13 @@ mark.kx { padding: 1px 4px 1px 2px; border-radius: 4px; background: var(--k0, no
 @media (max-width: 720px) {
   .zp-prob-grid { grid-template-columns: minmax(0, 1fr); }
   .zp-sc-kv > div { grid-template-columns: 1fr; gap: 2px; }
+  .pol-score-6 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .sc-filters .frow { grid-template-columns: 1fr; }
   .hs-score-head { flex-wrap: wrap; }
   .hs-base-row { grid-template-columns: 1fr; gap: 4px; }
   .hs-sub-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .sc-mode-tabs { width: 100%; display: grid; grid-template-columns: repeat(3, 1fr); }
-  .sc-mode-tab { justify-content: center; padding: 0 6px; font-size: 13px; }
+  .sc-mode-tabs { width: 100%; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sc-mode-tab { justify-content: center; padding: 0 8px; font-size: 13px; }
   .sc-mode-tab i { display: none; }
   .hs-bar-row { grid-template-columns: 68px minmax(0, 1fr) 92px; gap: 8px; }
   .hs-anchor-bar { grid-template-columns: 1fr; }
