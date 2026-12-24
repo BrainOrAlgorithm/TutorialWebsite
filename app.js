@@ -444,7 +444,7 @@
       return go("#/do");
     }
     if ("wzoom" in d) return E.openZoomModal(d.wzoom, "题目配图", b);
-    if ("me" in d) { me[d.me] = d.v; save(KEY.user, me); F[d.me] = d.v; if (d.me === "grade" && d.v) R.grade = d.v; const y = window.scrollY; drawMe(); drawNav(); return window.scrollTo({ top: y, behavior: "instant" }); }
+    if ("me" in d) { me[d.me] = d.v; save(KEY.user, me); F[d.me] = d.v; if (d.me === "grade") { if (d.v) R.grade = d.v; try { const sc = JSON.parse(localStorage.getItem("quancheng_study_cfg_v1") || "{}"); if (d.v && GRADES.slice(0, 3).includes(d.v)) { sc.cdGrade = d.v; sc.cdGradeManual = false; sc.pinnedExamKey = ""; sc.dailyGrade = d.v; } localStorage.setItem("quancheng_study_cfg_v1", JSON.stringify(sc)); } catch {} } window.dispatchEvent(new CustomEvent("qc-pref", { detail: { key: d.me, value: d.v } })); const y = window.scrollY; drawMe(); drawNav(); return window.scrollTo({ top: y, behavior: "instant" }); }
     if ("themeSet" in d) { E.setPref("theme", d.themeSet); const y = window.scrollY; drawMe(); return window.scrollTo({ top: y, behavior: "instant" }); }
     if ("backup" in d) return backup();
     if ("restore" in d) return restore();
@@ -454,6 +454,15 @@
       virtual = paper;
       if (location.hash === "#/do") E.openVirtual(virtual);
       else go("#/do");
+    },
+    setUserGrade: (g) => {
+      if (!GRADES.includes(g)) return;
+      me.grade = g;
+      save(KEY.user, me);
+      F.grade = g;
+      R.grade = g;
+      drawNav();
+      window.dispatchEvent(new CustomEvent("qc-pref", { detail: { key: "grade", value: g } }));
     }
   };
   // 单词本 / 试题篮 / 打卡状态变化时更新导航

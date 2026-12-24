@@ -586,7 +586,7 @@
 
   // 收错题：只收做了但没做对的题（空着的不算错题）；结合艾宾浩斯遗忘曲线（1→3→7→15天）周期巩固，同时广播本次判题结果（qc-graded）
   const SRS_DAYS = [1, 3, 7, 15];
-  function recordWrongQuestions(paper, onlySecId, onlyNum, isFullSubmit) {
+  function recordWrongQuestions(paper, onlySecId, onlyNum, isFullSubmit, selfPaperStats) {
     const map = new Map(getWrongBook().map((it) => [it.id, it]));
     let added = 0, touched = false, srsUp = 0, srsDone = 0;
     const now = Date.now();
@@ -659,8 +659,8 @@
     if (srsDone || srsUp) {
       setTimeout(() => UI.toast(srsDone ? `抗遗忘毕业 ${srsDone} 题${srsUp ? `，另有 ${srsUp} 题进入下一巩固周期` : ""}！` : `抗遗忘通关 ${srsUp} 题，已自动排入下一次复习周期`), 550);
     }
-    if (graded.length || isFullSubmit) {
-      window.dispatchEvent(new CustomEvent("qc-graded", { detail: { paper, records: graded, isFullSubmit: Boolean(isFullSubmit), onlySecId: onlySecId || "" } }));
+    if (graded.length || isFullSubmit || (selfPaperStats && selfPaperStats.gradable > 0)) {
+      window.dispatchEvent(new CustomEvent("qc-graded", { detail: { paper, records: graded, isFullSubmit: Boolean(isFullSubmit), onlySecId: onlySecId || "", selfPaperStats: selfPaperStats || null } }));
     }
     return added;
   }
@@ -2128,7 +2128,8 @@
       self: (v, b) => {
         set.selfMarks[v] = set.selfMarks[v] === b.dataset.selfV ? undefined : b.dataset.selfV;
         const hit = findQ(v); set.openQuestionKeys.add(v); set.closedKeys.delete(v);
-        if (set.selfMarks[v]) recordWrongQuestions(set.paper, hit.sec.id, hit.q.num);
+        const stNow = set.submitted ? computePaperStats(set.paper, set.answers) : null;
+        if (set.selfMarks[v]) recordWrongQuestions(set.paper, hit.sec.id, hit.q.num, false, stNow);
         afterAnswer(v);
         const rep = root.querySelector(".x-report"); if (rep) keepPlace(document.getElementById(`qcard_${v}`), () => { rep.outerHTML = renderReport(set.paper, computePaperStats(set.paper, set.answers)); });
       },
@@ -2253,15 +2254,17 @@
   function toggleScratchpad() {
     if (SC.open) { closeScratchpad(); return; }
     SC.open = true;
+    const isDark = document.documentElement.dataset.theme === "dark";
+    const inkColor = isDark ? "#f1f5f9" : "#1b2130";
     if (!SC.el) {
       const el = document.createElement("div");
       el.id = "qcScratch";
       el.className = "qc-scratch";
       el.innerHTML = `<canvas class="qc-sc-cv"></canvas>
         <div class="qc-sc-bar" role="toolbar" aria-label="草稿板工具栏">
-          <button type="button" class="qc-sc-dot on" data-sc-c="#1456c8" style="--dc:#1456c8" aria-label="蓝笔" title="蓝笔"></button>
-          <button type="button" class="qc-sc-dot" data-sc-c="#1b2130" style="--dc:#1b2130" aria-label="黑笔" title="黑笔"></button>
-          <button type="button" class="qc-sc-dot" data-sc-c="#c2352b" style="--dc:#c2352b" aria-label="红笔" title="红笔"></button>
+          <button type="button" class="qc-sc-dot on" data-sc-c="#2563eb" style="--dc:#2563eb" aria-label="蓝笔" title="蓝笔"></button>
+          <button type="button" class="qc-sc-dot" data-sc-c="${inkColor}" data-sc-ink="1" style="--dc:${inkColor}" aria-label="主色笔" title="主色笔"></button>
+          <button type="button" class="qc-sc-dot" data-sc-c="#dc2626" style="--dc:#dc2626" aria-label="红笔" title="红笔"></button>
           <span class="qc-sc-sep"></span>
           <button type="button" class="qc-sc-btn on" data-sc-w="2.5">细</button>
           <button type="button" class="qc-sc-btn" data-sc-w="5">中</button>
@@ -2325,6 +2328,8 @@
       });
       window.addEventListener("resize", () => { if (SC.open) redrawScratch(); });
     }
+    const inkBtn = SC.el.querySelector("[data-sc-ink]");
+    if (inkBtn) { inkBtn.dataset.scC = inkColor; inkBtn.style.setProperty("--dc", inkColor); }
     SC.el.classList.remove("hidden");
     SC.el.classList.toggle("is-solid", SC.solid);
     redrawScratch();
