@@ -585,9 +585,11 @@
   }
 
   // 收错题：只收做了但没做对的题（空着的不算错题）；错题本里已有的题这次做对了，标成“已掌握”
-  function recordWrongQuestions(paper, onlySecId, onlyNum) {
+  // 同时向学习诊断与每日打卡中心广播本次判题结果（qc-graded）
+  function recordWrongQuestions(paper, onlySecId, onlyNum, isFullSubmit) {
     const map = new Map(getWrongBook().map((it) => [it.id, it]));
     let added = 0, touched = false;
+    const graded = [];
     (paper.sections || []).forEach((sec) => {
       if (sec.type === "writing" || (onlySecId && sec.id !== onlySecId)) return;
       (sec.questions || []).forEach((q) => {
@@ -598,12 +600,24 @@
         const f = q.from || { paperId: paper.id, secId: sec.id, num: q.num };
         const src = window.QCData.get(f.paperId) || paper;
         const id = `${f.paperId}::${f.secId}::${f.num}`, old = map.get(id);
+        const topic = q._zjTopic || (window.QCTopics ? window.QCTopics.tagQuestion(src, sec, q).t : "");
+        graded.push({
+          id,
+          paperId: f.paperId,
+          secId: f.secId,
+          qNum: String(f.num),
+          subject: src.subject || paper.subject || "",
+          grade: src.grade || paper.grade || "",
+          topic,
+          correct: Boolean(res.correct),
+          partial: Boolean(res.partial)
+        });
         if (res.correct) { if (old && !old.ok) { old.ok = true; old.okAt = Date.now(); touched = true; } return; }
         map.set(id, {
           id, paperId: f.paperId, paperTitle: src.shortTitle || src.title, grade: src.grade, subject: src.subject, district: src.district, year: src.year,
           secId: f.secId, secTitle: getShortSectionTitle(q.from ? q.from.secTitle || sec.title : sec.title), secType: sec.type, qNum: f.num,
           stem: q.stem, options: q.options || [], answer: q.answer, analysis: q.analysis || "", keyPoint: [q.keyPoint, q.trap].filter(Boolean).join("\n"),
-          topic: window.QCTopics ? window.QCTopics.tagQuestion(src, sec, q).t : "",
+          topic,
           userWrongAnswer: userVal || (res.partial ? "自评：对了一部分" : "自评：没做对"),
           visualId: getQuestionVisualId(q.from ? src : paper, sec, q), optionVisuals: getOptionVisualMap(q.from ? src : paper, sec, q),
           // 先核对大题、再交卷，是同一次作答，不重复计数
@@ -613,6 +627,9 @@
       });
     });
     if (added || touched) saveWrongBook([...map.values()].sort((a, b) => (b.addedAt || 0) - (a.addedAt || 0)));
+    if (graded.length || isFullSubmit) {
+      window.dispatchEvent(new CustomEvent("qc-graded", { detail: { paper, records: graded, isFullSubmit: Boolean(isFullSubmit), onlySecId: onlySecId || "" } }));
+    }
     return added;
   }
 
@@ -1993,7 +2010,7 @@
     engineState.timerRunning = false;
     stopTimerHandle();
     stopSpeech();
-    recordWrongQuestions(paper);
+    recordWrongQuestions(paper, undefined, undefined, true);
     savePaperProgress();
     closeOverlays();
     renderExamWorkspace();
@@ -2075,7 +2092,7 @@
       self: (v, b) => {
         set.selfMarks[v] = set.selfMarks[v] === b.dataset.selfV ? undefined : b.dataset.selfV;
         const hit = findQ(v); set.openQuestionKeys.add(v); set.closedKeys.delete(v);
-        if (set.selfMarks[v] && set.selfMarks[v] !== "right") recordWrongQuestions(set.paper, hit.sec.id, hit.q.num);
+        if (set.selfMarks[v]) recordWrongQuestions(set.paper, hit.sec.id, hit.q.num);
         afterAnswer(v);
         const rep = root.querySelector(".x-report"); if (rep) keepPlace(document.getElementById(`qcard_${v}`), () => { rep.outerHTML = renderReport(set.paper, computePaperStats(set.paper, set.answers)); });
       },

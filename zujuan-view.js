@@ -499,10 +499,11 @@
     let qNo = 0;
     const usedWhole = new Set(), usedLoose = new Set();
 
-    const cloneQ = (p, s, q) => {
+    const cloneQ = (p, s, q, topicTag) => {
       qNo += 1;
       const c = Object.assign({}, q, {
         num: String(qNo),
+        _zjTopic: topicTag || q._zjTopic || "",
         from: { paperId: p.id, secId: s.id, num: q.num, title: p.shortTitle || p.title, secTitle: s.title }
       });
       const v = C.getQuestionVisualId(p, s, q), a = C.getAnswerVisualId(p, s, q), o = C.getOptionVisualMap(p, s, q);
@@ -534,6 +535,7 @@
           secs.push(Object.assign({}, s, {
             id: `z${secs.length}`,
             title: `${nextRoman()}、${qt}（${E.cleanPaperTitle(p.shortTitle || p.title)}）`,
+            plainTitle: undefined,
             visualId: sv || undefined
           }));
           return;
@@ -547,7 +549,7 @@
           const wk = `${p.id}|${s.id}`;
           if (usedWhole.has(wk) || !qs.length) return;
           usedWhole.add(wk);
-          const map = {}, qq = qs.map((q) => { const c = cloneQ(p, s, q); map[String(q.num)] = c.num; return c; });
+          const map = {}, qq = qs.map((q) => { const c = cloneQ(p, s, q, it.topic); map[String(q.num)] = c.num; return c; });
           const re = (txt) => (typeof txt === "string"
             ? txt.replace(/_{2,}(\d+)_{2,}/g, (m, n) => (map[n] ? `__${map[n]}__` : m))
                  .replace(/\((\d+)\)(\s*_{3,})/g, (m, n, r) => (map[n] ? `(${map[n]})${r}` : m))
@@ -556,6 +558,7 @@
           secs.push(Object.assign({}, s, {
             id: `z${secs.length}`,
             title: `${nextRoman()}、${qt}（${E.cleanPaperTitle(p.shortTitle || p.title)}）`,
+            plainTitle: undefined,
             questions: qq,
             passage: re(s.passage),
             visualId: C.getSectionVisualId(p, s) || undefined,
@@ -572,11 +575,11 @@
         if (usedLoose.has(lk) || !fam.length) return;
         usedLoose.add(lk);
         looseSecType = s.type || looseSecType;
-        fam.forEach((q) => loosePack.push([p, s, q]));
+        fam.forEach((q) => loosePack.push([p, s, q, it.topic]));
       });
 
       if (loosePack.length) {
-        const qq = loosePack.map(([p, s, q]) => cloneQ(p, s, q));
+        const qq = loosePack.map(([p, s, q, tp]) => cloneQ(p, s, q, tp));
         secs.push({
           id: `z${secs.length}`,
           title: `${nextRoman()}、${qt}（共 ${qq.length} 小题）`,
@@ -1078,6 +1081,7 @@
           <button type="button" class="sc-mode-tab${S.tab === "pick" ? " on" : ""}" data-zj-tab="pick">自由选题组卷</button>
           <button type="button" class="sc-mode-tab is-accent${S.tab === "auto" ? " on" : ""}" data-zj-tab="auto">一键智能组卷</button>
           <button type="button" class="sc-mode-tab${S.tab === "saved" ? " on" : ""}" data-zj-tab="saved">我的组卷 <i>${savedPapers.length}</i></button>
+          <a class="sc-mode-tab" href="#/study/diagnosis?s=${encodeURIComponent(S.subject)}">按薄弱点出卷 ↗</a>
         </div>
       </div>
 
@@ -1394,9 +1398,14 @@
       if (p.has("s") && SUBJECTS.includes(p.get("s"))) { S.subject = p.get("s"); S.topics.clear(); S.qType = ""; }
       if (p.has("g") && GRADES.includes(p.get("g"))) S.grade = p.get("g");
       if (p.has("mode") && ["pick", "auto", "saved"].includes(p.get("mode"))) S.tab = p.get("mode");
+      if (p.has("tp")) {
+        S.topics.clear();
+        String(p.get("tp") || "").split(",").map((x) => x.trim()).filter(Boolean).forEach((t) => S.topics.add(t));
+      }
+      S.page = 1;
     }
     if (!DATA) {
-      el.innerHTML = `<div class="page-t"><div><h1>智能组卷中心</h1><p>正在加载全站 9 学科、15,000+ 济南真题组卷索引…</p></div></div><div class="x-load"><i></i></div>`;
+      el.innerHTML = `<div class="page-t"><div><h1>智能组卷中心</h1><p>正在加载全站 9 学科、14,600+ 济南真题组卷索引…</p></div></div><div class="x-load"><i></i></div>`;
       try { await ensureLoaded(); } catch {
         el.innerHTML = `<div class="page-t"><h1>智能组卷中心</h1></div><div class="empty"><h3>组卷题库目录没有加载出来</h3><p>请检查网络连接后重试。</p><button type="button" class="btn btn-primary" onclick="location.reload()">重新加载</button></div>`;
         return;
@@ -1407,5 +1416,33 @@
     document.title = "智能组卷 - 泉城题库";
   }
 
-  window.QCZujuan = { render, ensureLoaded, count: totalBasketCount };
+  async function getItems() {
+    await ensureLoaded();
+    return ITEMS;
+  }
+
+  async function buildPaperFromKeys(title, keys, subject, extraMeta) {
+    await ensureLoaded();
+    const paper = await buildAssembledPaper(title, keys, subject);
+    if (paper && extraMeta && typeof extraMeta === "object") Object.assign(paper, extraMeta);
+    return paper;
+  }
+
+  async function loadBasketAndOpen({ subject, keys, title, topics }) {
+    await ensureLoaded();
+    if (subject && SUBJECTS.includes(subject)) S.subject = subject;
+    const valid = (keys || []).filter((k) => BY_KEY.has(k)).slice(0, 60);
+    if (valid.length) {
+      baskets[S.subject] = { title: title || defaultPaperTitle(S.subject, valid), items: valid };
+      persistBaskets();
+    }
+    S.topics.clear();
+    (topics || []).forEach((t) => S.topics.add(t));
+    S.qType = "";
+    S.tab = "pick";
+    S.page = 1;
+    location.hash = `#/zujuan?s=${encodeURIComponent(S.subject)}`;
+  }
+
+  window.QCZujuan = { render, ensureLoaded, getItems, buildPaperFromKeys, loadBasketAndOpen, count: totalBasketCount };
 })();

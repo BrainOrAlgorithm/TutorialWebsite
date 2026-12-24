@@ -132,6 +132,7 @@
   function drawPapers() {
     const g = going();
     view.innerHTML = `<h1 class="sr">济南初中真题</h1>
+      ${window.QCStudy ? window.QCStudy.renderHomeStrip() : ""}
       <div class="search">${SEARCH}<input type="search" id="q" value="${esc(F.q)}" placeholder="搜试卷，比如：历下 八下 物理 期中" autocomplete="off" enterkeyhint="search" aria-label="搜索试卷" /><button type="button" class="x-ic ${F.q ? "" : "hidden"}" data-clearq aria-label="清空搜索">${E.ICO.x}</button></div>
       <div class="filters" id="filters">${filterHTML()}</div>
       ${g.length ? `<section id="going"><h2 class="sec-h">接着做</h2><div class="cont">${g.map(([p, x]) => `<a href="#/p/${esc(p.id)}"><b>${esc(info(p).title)}</b><div class="x-track"><i style="width:${Math.round((x.answeredCount / x.totalCount) * 100)}%"></i></div><span>已答 ${x.answeredCount}/${x.totalCount}<em>继续</em></span></a>`).join("")}</div></section>` : ""}
@@ -237,9 +238,9 @@
     const subs = [...new Set(all.map((w) => w.subject).filter(Boolean))].sort((a, b) => SUBJECTS.indexOf(a) - SUBJECTS.indexOf(b));
     const shown = all.filter((w) => W.show === "all" || (W.show === "ok") === Boolean(w.ok)), part = list.slice(0, W.n);
     const groups = [...subs, ""].map((s) => { const g = part.filter((w) => (w.subject || "") === s); return g.length ? `${W.subject ? "" : `<h2 class="sec-h">${esc(s || "其他")}<small>${list.filter((w) => (w.subject || "") === s).length} 题</small></h2>`}<div class="plist">${g.map(wrongCard).join("")}</div>` : ""; }).join("");
-    if (!all.length) { view.innerHTML = `<div class="page-t"><h1>错题本</h1></div><div class="empty"><h3>还没有错题</h3><p>做完试卷交卷，或者点“核对本大题”，做错的题会自动收进来，以后可以在这里重做。</p><a class="btn btn-primary" href="#/">去做试卷</a></div>`; return; }
+    if (!all.length) { view.innerHTML = `<div class="page-t"><h1>错题本</h1><div class="acts"><a class="btn" href="#/study/diagnosis">薄弱知识点诊断 →</a></div></div><div class="empty"><h3>还没有错题</h3><p>做完试卷交卷，或者点“核对本大题”，做错的题会自动收进来，以后可以在这里重做。</p><a class="btn btn-primary" href="#/">去做试卷</a></div>`; return; }
     view.innerHTML = `<div class="page-t"><div><h1>错题本</h1><p>还有 ${todo.length} 题没掌握，已掌握 ${all.length - todo.length} 题。重做时做对了，会自动移到“已掌握”。</p></div>
-        <div class="acts">${list.length ? `<button type="button" class="btn btn-primary" data-w-redo>重做${list.length > 20 ? "其中 20 题" : `这 ${list.length} 题`}</button><button type="button" class="btn" data-w-doc>${E.ICO.down}下载 Word</button>` : ""}</div></div>
+        <div class="acts"><a class="btn" href="#/study/diagnosis${W.subject ? `?s=${encodeURIComponent(W.subject)}` : ""}">薄弱知识点诊断 →</a>${list.length ? `<button type="button" class="btn btn-primary" data-w-redo>重做${list.length > 20 ? "其中 20 题" : `这 ${list.length} 题`}</button><button type="button" class="btn" data-w-doc>${E.ICO.down}下载 Word</button>` : ""}</div></div>
       <div class="filters"><div class="frow"><span>状态</span><div class="fopts">${[["todo", "没掌握"], ["ok", "已掌握"], ["all", "全部"]].map(([v, t]) => `<button type="button" class="${W.show === v ? "on" : ""}" data-w="show" data-v="${v}">${t}</button>`).join("")}</div></div>
       ${subs.length ? `<div class="frow"><span>学科</span><div class="fopts"><button type="button" class="${W.subject ? "" : "on"}" data-w="subject" data-v="">全部 <i>${shown.length}</i></button>${subs.map((s) => `<button type="button" class="${W.subject === s ? "on" : ""}" data-w="subject" data-v="${esc(s)}">${esc(s)} <i>${shown.filter((w) => w.subject === s).length}</i></button>`).join("")}</div></div>` : ""}</div>
       ${list.length ? `${groups}${list.length > W.n ? '<div class="more"><button type="button" class="btn btn-lg" data-w-more>再看 30 题</button></div>' : ""}
@@ -277,6 +278,7 @@
     const opt = (k, arr) => `<div class="fopts">${arr.map(([v, t]) => `<button type="button" class="${(me[k] || "") === v ? "on" : ""}" data-me="${k}" data-v="${esc(v)}">${esc(t)}</button>`).join("")}</div>`;
     view.innerHTML = `<div class="page-t"><h1>我的</h1></div>
       <div class="stats"><div><b>${sub.length}</b><span>做完的试卷</span></div><div><b>${ans.toLocaleString("en-US")}</b><span>答过的题</span></div><div><b>${tot ? Math.round((cor / tot) * 100) + "%" : "暂无"}</b><span>总正确率</span></div><div><b>${min >= 60 ? `${Math.floor(min / 60)} 小时 ${min % 60} 分` : `${min} 分钟`}</b><span>累计用时</span></div></div>
+      ${window.QCStudy ? window.QCStudy.renderMeSummary() : ""}
       <h2 class="sec-h">收藏的试卷<small>${fv.length ? `${fv.length} 套` : ""}</small></h2>
       ${fv.length ? `<ul class="plist">${fv.map(row).join("")}</ul>` : '<div class="panel">还没有收藏。在试卷列表里点星星，就会出现在这里。</div>'}
       ${done.length ? `<h2 class="sec-h">最近做过</h2><ul class="plist">${done.slice(0, 8).map((x) => row(x[0])).join("")}</ul>` : ""}
@@ -337,14 +339,15 @@
     if (parts[0] === "p" && parts[1]) { E.openPaper(parts[1], parts[2] || "", parts[3]); return; }
     if (parts[0] === "do") { if (virtual) { E.openVirtual(virtual); return; } history.replaceState(null, "", "#/practice"); cur = "#/practice"; parts[0] = "practice"; }
     if (E.getCurrentPaper() || document.body.classList.contains("exam-mode-active")) E.closePaper(true);
-    base = { practice: "#/practice", zujuan: "#/zujuan", schools: "#/schools", zongping: "#/zongping", wrong: "#/wrong", vocab: "#/vocab", me: "#/me" }[parts[0]] || "#/";
+    base = { practice: "#/practice", zujuan: "#/zujuan", schools: "#/schools", zongping: "#/zongping", study: "#/study", wrong: "#/wrong", vocab: "#/vocab", me: "#/me" }[parts[0]] || "#/";
     if (base === "#/" && h.includes("?")) { const q = new URLSearchParams(h.split("?")[1]); [["q", "q"], ["g", "grade"], ["s", "subject"], ["d", "district"], ["t", "type"], ["y", "year"]].forEach(([a, b]) => { F[b] = q.get(a) || ""; }); F.n = PAGE; }
     if (base === "#/practice" && h.includes("?")) { const q = new URLSearchParams(h.split("?")[1]); const qs = q.get("s"), qg = q.get("g"); if (qs && SUBJECTS.includes(qs)) R.subject = qs; if (qg && GRADES.includes(qg)) R.grade = qg; }
     const voc = base === "#/vocab";
     view.classList.toggle("hidden", voc); vocabView.classList.toggle("hidden", !voc);
     drawNav();
-    ({ "#/": drawPapers, "#/practice": drawPractice, "#/zujuan": () => window.QCZujuan && window.QCZujuan.render(view, h.includes("?") ? h.split("?")[1] : ""), "#/schools": () => window.QCSchools && window.QCSchools.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/zongping": () => window.QCZongping && window.QCZongping.render(view, h.includes("?") ? h.split("?")[1] : ""), "#/wrong": drawWrong, "#/me": drawMe, "#/vocab": () => window.QuanchengVocab.render() })[base]();
-    document.title = base === "#/" ? TITLE : `${NAV.find((n) => n[0] === base)[1]} - 泉城题库`;
+    ({ "#/": drawPapers, "#/practice": drawPractice, "#/zujuan": () => window.QCZujuan && window.QCZujuan.render(view, h.includes("?") ? h.split("?")[1] : ""), "#/schools": () => window.QCSchools && window.QCSchools.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/zongping": () => window.QCZongping && window.QCZongping.render(view, h.includes("?") ? h.split("?")[1] : ""), "#/study": () => window.QCStudy && window.QCStudy.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/wrong": drawWrong, "#/me": drawMe, "#/vocab": () => window.QuanchengVocab.render() })[base]();
+    const navHit = NAV.find((n) => n[0] === base);
+    document.title = base === "#/" ? TITLE : navHit ? `${navHit[1]} - 泉城题库` : "备考冲刺与诊断 - 泉城题库";
     const y = from && (from.startsWith("#/p/") || from === "#/do" || (base === "#/schools" && !parts[1] && from.startsWith("#/schools/"))) ? scrollAt[h] || 0 : 0;
     requestAnimationFrame(() => window.scrollTo({ top: y, behavior: "instant" }));
   }
@@ -409,9 +412,10 @@
       else go("#/do");
     }
   };
-  // 单词本 / 试题篮数量变化时更新导航上的数字
+  // 单词本 / 试题篮 / 打卡状态变化时更新导航
   window.addEventListener("qc-vocab", drawNav);
   window.addEventListener("qc-zujuan", drawNav);
+  window.addEventListener("qc-study", drawNav);
 
   D.ready().then(route);
 })();
