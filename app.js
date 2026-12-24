@@ -132,7 +132,6 @@
   function drawPapers() {
     const g = going();
     view.innerHTML = `<h1 class="sr">济南初中真题</h1>
-      ${window.QCStudy ? window.QCStudy.renderHomeStrip() : ""}
       <div class="search">${SEARCH}<input type="search" id="q" value="${esc(F.q)}" placeholder="搜试卷，比如：历下 八下 物理 期中" autocomplete="off" enterkeyhint="search" aria-label="搜索试卷" /><button type="button" class="x-ic ${F.q ? "" : "hidden"}" data-clearq aria-label="清空搜索">${E.ICO.x}</button></div>
       <div class="filters" id="filters">${filterHTML()}</div>
       ${g.length ? `<section id="going"><h2 class="sec-h">接着做</h2><div class="cont">${g.map(([p, x]) => `<a href="#/p/${esc(p.id)}"><b>${esc(info(p).title)}</b><div class="x-track"><i style="width:${Math.round((x.answeredCount / x.totalCount) * 100)}%"></i></div><span>已答 ${x.answeredCount}/${x.totalCount}<em>继续</em></span></a>`).join("")}</div></section>` : ""}
@@ -317,6 +316,7 @@
     ["#/", "试卷", "试卷", '<path d="M6 3.5h8.5L19 8v12.5H6zM14 3.5V8.5h5M9 12.5h7M9 16.5h5"/>'],
     ["#/practice", "专项练习", "专项", '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".6"/>'],
     ["#/zujuan", "智能组卷", "组卷", '<path d="M9 5h10M9 10h10M9 15h6M5 5h.01M5 10h.01M5 15h.01M17 16v6M14 19h6"/>'],
+    ["#/study", "每日一练", "打卡", '<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8.5 3v4M15.5 3v4M4 9.5h16M9.2 14.8l2 2 3.8-3.8"/>'],
     ["#/schools", "济南学府", "学府", '<path d="M3 9.5L12 5l9 4.5-9 4.5-9-4.5zM6 11.5V17c0 1.4 2.7 2.5 6 2.5s6-1.1 6-2.5v-5.5"/>'],
     ["#/zongping", "推荐生", "推荐", '<path d="M12 3.8l2.5 5.1 5.6.8-4.1 4 .96 5.6L12 16.6l-4.96 2.7.96-5.6-4.1-4 5.6-.8z"/>'],
     ["#/wrong", "错题本", "错题", '<path d="M5 4.5h14v15.5H5zM9.5 9.5l5 5M14.5 9.5l-5 5"/>'],
