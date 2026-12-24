@@ -488,25 +488,62 @@ mark.kx { padding: 1px 4px 1px 2px; border-radius: 4px; background: var(--k0, no
 .sc-map-stage { width: 100%; display: grid; place-items: center; perspective: 1150px; overflow: hidden; }
 .sc-map-svg { width: 100%; max-height: 410px; height: auto; overflow: hidden; transition: transform .42s cubic-bezier(.22, .68, .28, 1); transform-origin: 50% 52%; }
 .sc-map-stage.is-3d .sc-map-svg { transform: rotateX(30deg) rotateZ(-2.5deg) scale(1.02); }
-.sc-map-shadow { fill: rgba(20, 36, 70, .13); filter: blur(6px); pointer-events: none; transition: opacity .35s; }
-.sc-map-extrude { fill: color-mix(in srgb, var(--brand) 22%, var(--line2)); pointer-events: none; transition: opacity .35s; }
-.sc-map-stage:not(.is-3d) .sc-map-shadow, .sc-map-stage:not(.is-3d) .sc-map-extrude { opacity: 0; }
-[data-theme="dark"] .sc-map-shadow { fill: rgba(0, 0, 0, .55); }
-[data-theme="dark"] .sc-map-extrude { fill: #26344c; }
-.sc-dpath { fill: color-mix(in srgb, var(--brand) 4.5%, var(--card)); stroke: color-mix(in srgb, var(--brand) 28%, var(--line2)); cursor: pointer; transition: fill .16s, stroke .16s, filter .16s; }
-.sc-dpath.is-urban { fill: color-mix(in srgb, var(--brand) 9.5%, var(--card)); }
-.sc-dpath:hover { fill: color-mix(in srgb, var(--brand) 19%, var(--card)); stroke: var(--brand); }
-.sc-dpath.is-on { fill: color-mix(in srgb, var(--brand) 24%, var(--card)); stroke: var(--brand); filter: drop-shadow(0 3px 6px rgba(20, 86, 200, .24)); }
-.sc-river { fill: none; stroke: color-mix(in srgb, #2e90d9 22%, transparent); stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
-.sc-river-in { fill: none; stroke: color-mix(in srgb, #2e90d9 52%, var(--card)); stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
-.sc-dlabel { cursor: pointer; text-anchor: middle; dominant-baseline: central; user-select: none; }
-.sc-dlabel text { fill: var(--ink); font-family: var(--ui); font-weight: 600; paint-order: stroke; stroke: var(--card); stroke-width: 2.6px; stroke-linejoin: round; }
-.sc-dlabel .sc-dcnt { fill: var(--ink3); font-weight: 500; stroke-width: 2px; }
-.sc-dlabel.is-on text { fill: var(--brand); }
-.sc-zone { cursor: pointer; text-anchor: middle; user-select: none; }
-.sc-zone circle { fill: color-mix(in srgb, #7650c9 16%, var(--card)); stroke: #7650c9; stroke-dasharray: 2.5 2; transition: fill .15s; }
-.sc-zone text { fill: color-mix(in srgb, #7650c9 88%, var(--ink)); font-weight: 600; paint-order: stroke; stroke: var(--card); stroke-width: 2.4px; }
-.sc-zone:hover circle, .sc-zone.is-on circle { fill: color-mix(in srgb, #7650c9 32%, var(--card)); stroke-dasharray: none; }
+.sc-map-shadow { fill: rgba(20, 36, 70, .14); filter: blur(7px); pointer-events: none; transition: opacity .35s; }
+.sc-map-extrude { fill: color-mix(in srgb, var(--brand) 20%, var(--line2)); pointer-events: none; transition: opacity .35s; }
+.sc-map-stage:not(.is-3d) .sc-map-shadow, .sc-map-stage:not(.is-3d) .sc-map-extrude, .sc-map-stage:not(.is-3d) .sc-dside { opacity: 0; }
+[data-theme="dark"] .sc-map-shadow { fill: rgba(0, 0, 0, .58); }
+[data-theme="dark"] .sc-map-extrude { fill: #253042; }
+
+/* 八大核心区通透柔和分色系统（浅色/护眼/夜间三套主题精调，高辨识、低饱和、绝不刺眼） */
+.d-lixia     { --df: #dcebff; --dfh: #c2dcff; --dfb: #4a89e8; --dfs: #9ebfe8; --dfc: #1752b8; }
+.d-shizhong  { --df: #ffecd6; --dfh: #ffd9b0; --dfb: #e08234; --dfs: #e2bd96; --dfc: #a85412; }
+.d-huaiyin   { --df: #d8f5e7; --dfh: #b8ebd2; --dfb: #2ea374; --dfs: #98cfb6; --dfc: #13704c; }
+.d-tianqiao  { --df: #eae4ff; --dfh: #d6caff; --dfb: #8063d9; --dfs: #bab0e2; --dfc: #5336a8; }
+.d-licheng   { --df: #fef3ce; --dfh: #fde49b; --dfb: #d4961a; --dfs: #e2cc8e; --dfc: #946308; }
+.d-gaoxin    { --df: #fce4f0; --dfh: #f9c8e1; --dfb: #cf4a8c; --dfs: #dfa9c4; --dfc: #a32666; }
+.d-zhangqiu  { --df: #d6f4f7; --dfh: #b2e8ee; --dfb: #1f9dad; --dfs: #94cdd4; --dfc: #116c78; }
+.d-changqing { --df: #ffe4e7; --dfh: #ffc7ce; --dfb: #de5d6d; --dfs: #e0adb4; --dfc: #a83242; }
+[data-theme="dark"] .d-lixia     { --df: #1d2f4a; --dfh: #274166; --dfb: #6da4f5; --dfs: #132033; --dfc: #9ac3ff; }
+[data-theme="dark"] .d-shizhong  { --df: #3b2a1d; --dfh: #4f3826; --dfb: #e89b5a; --dfs: #261a11; --dfc: #f7be8b; }
+[data-theme="dark"] .d-huaiyin   { --df: #19362c; --dfh: #224a3c; --dfb: #57c499; --dfs: #10241d; --dfc: #8be0be; }
+[data-theme="dark"] .d-tianqiao  { --df: #2b2445; --dfh: #392f5c; --dfb: #a790f0; --dfs: #1c172e; --dfc: #c7b8fa; }
+[data-theme="dark"] .d-licheng   { --df: #382f18; --dfh: #4c4020; --dfb: #e0b34c; --dfs: #241e0e; --dfc: #f2d180; }
+[data-theme="dark"] .d-gaoxin    { --df: #3d2133; --dfh: #542d46; --dfb: #e37ab0; --dfs: #291522; --dfc: #f7a8d0; }
+[data-theme="dark"] .d-zhangqiu  { --df: #18343b; --dfh: #214750; --dfb: #4dc0cf; --dfs: #102328; --dfc: #86dce8; }
+[data-theme="dark"] .d-changqing { --df: #3b2026; --dfh: #522c34; --dfb: #ea8390; --dfs: #261318; --dfc: #f7adb6; }
+
+/* 可点击立体区县块：悬停轻浮、按下“摁下去”、选中发光聚焦 */
+.sc-dblock { cursor: pointer; outline: none; transition: transform .18s cubic-bezier(.22, .68, .28, 1), opacity .2s; }
+.sc-dside { fill: var(--dfs); pointer-events: none; transition: opacity .25s; }
+.sc-dpath { fill: var(--df); stroke: var(--dfb); stroke-linejoin: round; transition: fill .16s, stroke .16s, filter .18s; }
+.sc-dblock:hover { transform: translate(-1.5px, -4px); }
+.sc-dblock:hover .sc-dpath { fill: var(--dfh); filter: drop-shadow(0 5px 10px rgba(20, 36, 70, .14)); }
+.sc-dblock:active { transform: translate(1.8px, 3.8px); transition-duration: .06s; }
+.sc-dblock:active .sc-dpath { fill: var(--dfh); }
+.sc-dblock.is-on { transform: translate(-1.5px, -4.5px); }
+.sc-dblock.is-on .sc-dpath { fill: var(--dfh); stroke: var(--dfc); filter: drop-shadow(0 6px 12px rgba(20, 36, 70, .18)); }
+.sc-dblock.is-dim { opacity: .66; }
+.sc-dblock.is-dim:hover { opacity: .95; }
+
+.sc-river { fill: none; stroke: color-mix(in srgb, #2e90d9 26%, transparent); stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+.sc-river-in { fill: none; stroke: color-mix(in srgb, #1f7ec7 56%, var(--card)); stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+
+/* 地图大号清晰区名与学校数 */
+.sc-dlabel { cursor: pointer; text-anchor: middle; dominant-baseline: central; user-select: none; transition: opacity .2s; }
+.sc-dlabel .sc-dname { fill: var(--ink); font-family: var(--ui); font-weight: 700; letter-spacing: .02em; paint-order: stroke; stroke: color-mix(in srgb, var(--card) 92%, transparent); stroke-linejoin: round; }
+.sc-dlabel .sc-dcnt { fill: var(--ink2); font-family: var(--ui); font-weight: 600; paint-order: stroke; stroke: color-mix(in srgb, var(--card) 92%, transparent); stroke-linejoin: round; }
+.sc-dlabel.is-on .sc-dname { fill: var(--brand); }
+.sc-dlabel.is-on .sc-dcnt { fill: var(--ink); }
+.sc-dlabel.is-dim { opacity: .72; }
+
+/* 高新区立体胶囊标牌 */
+.sc-zone { cursor: pointer; text-anchor: middle; dominant-baseline: central; user-select: none; transition: transform .16s; }
+.sc-zone:hover { transform: translate(-1px, -3px); }
+.sc-zone:active { transform: translate(1.2px, 2.8px); transition-duration: .06s; }
+.sc-zone-shadow { fill: var(--dfs); opacity: .7; }
+.sc-zone-pill { fill: var(--df); stroke: var(--dfb); transition: fill .15s, stroke .15s; }
+.sc-zone:hover .sc-zone-pill, .sc-zone.is-on .sc-zone-pill { fill: var(--dfh); stroke: var(--dfc); }
+.sc-zone text { fill: var(--dfc); font-family: var(--ui); font-weight: 700; }
 .sc-pin { cursor: pointer; }
 .sc-pin-core { fill: var(--brand); stroke: var(--card); transition: transform .15s; transform-box: fill-box; transform-origin: center; }
 .sc-pin.is-top .sc-pin-core { fill: #d98c00; }
@@ -550,19 +587,27 @@ mark.kx { padding: 1px 4px 1px 2px; border-radius: 4px; background: var(--k0, no
 .sc-dgroup h4 { font-size: 12.5px; font-weight: 600; color: var(--ink3); margin-bottom: 6px; letter-spacing: .02em; }
 .sc-dchips { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
 .sc-dchips.is-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.sc-dchip { display: flex; align-items: baseline; justify-content: space-between; gap: 4px; padding: 7px 9px; border-radius: 9px; border: 1px solid var(--line); background: var(--soft); transition: border-color .12s, background .12s; }
-.sc-dchip:hover { border-color: var(--brand); background: var(--brand-w); color: var(--brand); }
-.sc-dchip b { font-size: 13.5px; font-weight: 600; }
-.sc-dchip i { font-style: normal; font-size: 11.5px; color: var(--ink3); font-variant-numeric: tabular-nums; }
-.sc-dchip:hover i { color: var(--brand); }
+.sc-dchip { display: flex; align-items: center; gap: 6px; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--dfb, var(--line)); background: var(--df, var(--soft)); color: var(--ink); transition: transform .1s, background .12s, box-shadow .12s; }
+.sc-dchip:hover { background: var(--dfh, var(--brand-w)); transform: translateY(-1px); box-shadow: 0 3px 8px rgba(20, 36, 70, .09); }
+.sc-dchip:active { transform: translateY(1.5px); box-shadow: none; }
+.sc-dswatch { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--dfb, var(--brand)); }
+.sc-dchip b { font-size: 13.5px; font-weight: 600; color: var(--dfc, var(--ink)); }
+.sc-dchip i { margin-left: auto; font-style: normal; font-size: 12px; color: var(--ink2); font-variant-numeric: tabular-nums; }
+.sc-dpill { background: var(--df); color: var(--dfc); border-color: var(--dfb); font-weight: 600; }
+.sc-top-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin-top: 2px; font-size: 12.5px; color: var(--ink3); }
+.sc-top-head b { color: var(--ink); font-size: 13px; }
 .sc-top-list { display: grid; gap: 5px; }
-.sc-top-btn { width: 100%; display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 9px; border: 1px solid var(--line); background: var(--soft); transition: border-color .12s, background .12s; }
-.sc-top-btn:hover { border-color: var(--brand); background: var(--brand-w); }
-.sc-top-no { flex: none; display: grid; place-items: center; width: 21px; height: 21px; border-radius: 6px; background: var(--card); border: 1px solid var(--line2); font-size: 12px; font-weight: 600; color: var(--ink2); font-variant-numeric: tabular-nums; }
+.sc-top-list.is-scroll { max-height: 218px; overflow-y: auto; padding-right: 4px; scrollbar-width: thin; }
+.sc-top-row { display: flex; align-items: center; gap: 6px; padding: 6px 8px; border-radius: 9px; border: 1px solid var(--line); background: var(--soft); transition: border-color .12s, background .12s; }
+.sc-top-row:hover { border-color: var(--brand); background: var(--brand-w); }
+.sc-top-link { flex: 1; min-width: 0; display: flex; align-items: center; gap: 9px; color: var(--ink); }
+.sc-top-no { flex: none; display: grid; place-items: center; width: 22px; height: 22px; border-radius: 6px; background: var(--card); border: 1px solid var(--line2); font-size: 12px; font-weight: 600; color: var(--ink2); font-variant-numeric: tabular-nums; }
+.sc-top-no.is-top { background: var(--part-w); border-color: var(--part-l); color: var(--part); }
 .sc-top-name { min-width: 0; flex: 1; display: grid; }
-.sc-top-name b { font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.sc-top-name small { font-size: 12px; color: var(--ink3); }
-.sc-top-pin { font-size: 12.5px; color: var(--brand); font-weight: 500; white-space: nowrap; }
+.sc-top-name b { font-size: 13.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sc-top-name small { font-size: 11.5px; color: var(--ink3); }
+.sc-top-pin { flex: none; padding: 3px 9px; border-radius: 6px; border: 1px solid var(--line2); background: var(--card); font-size: 12px; color: var(--brand); font-weight: 500; white-space: nowrap; }
+.sc-top-pin:hover { background: var(--brand); border-color: var(--brand); color: var(--on-brand); }
 
 /* 学府卡片列表 */
 .sc-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 15px; }

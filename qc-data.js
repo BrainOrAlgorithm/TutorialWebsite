@@ -91,7 +91,7 @@
       Object.keys(map || {}).forEach((k) => { MAP[k] = Object.assign(MAP[k] || {}, map[k]); });
     },
     bank: () => bankJob || (bankJob = script(`data/bank.js?v=${IDX.built}-${IDX.papers.length}`).then(() => window.QC_BANK, (e) => { bankJob = null; throw e; })),
-    schools: () => schoolsJob || (schoolsJob = script(`data/schools.js?v=${IDX.built}-${IDX.papers.length}-1`).then(() => window.QC_SCHOOLS, (e) => { schoolsJob = null; throw e; })),
+    schools: () => schoolsJob || (schoolsJob = script(`data/schools.js?v=${IDX.built}-${IDX.papers.length}-2`).then(() => window.QC_SCHOOLS, (e) => { schoolsJob = null; throw e; })),
     // 直接用 <script> 引入、还没写进索引的新试卷：补加载总配图文件，保证照常可用
     ready: () => (extra ? ["illustrations-g7.js", "illustrations-g8.js", "illustrations-g9.js", "illustrations-phy9.js", "illustrations-zk-sit.js", "illustrations-hd-overrides.js"].reduce((j, f) => j.then(() => script(f)), Promise.resolve()).then(() => { list.forEach((p) => { if (p._extra) window.QCCore.normalizePaper(p); }); }).catch(() => {}) : Promise.resolve())
   };
