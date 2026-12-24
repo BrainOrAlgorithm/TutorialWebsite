@@ -774,8 +774,11 @@
         <dl class="sc-kv hs-zp-kv">
           <div><dt>计划与范围</dt><dd>${esc(zp.scope)}</dd></div>
           <div><dt>报考门槛</dt><dd>${esc(zp.threshold)}</dd></div>
-          <div><dt>考核方式</dt><dd>${esc(zp.examFormat)}</dd></div>
+          <div><dt>考核方式</dt><dd>${esc(zp.examFormat || "5月中旬笔试+面试（录取即免中考）")}</dd></div>
+          ${zp.writtenSubjects ? `<div><dt>笔试内容</dt><dd>${esc(zp.writtenSubjects)}</dd></div>` : ""}
+          ${zp.interviewFormat ? `<div><dt>面试形式</dt><dd>${esc(zp.interviewFormat)}</dd></div>` : ""}
         </dl>
+        <div style="margin-top:12px"><a class="btn btn-primary btn-sm" href="#/zongping?target=${encodeURIComponent(sc.id)}">测算本校推荐生/综评通过把握与备考方案 →</a></div>
       </section>` : ""}
 
       ${hsGaokaoPanelHTML(sc)}
@@ -934,7 +937,7 @@
     return `<div class="hs-path-box is-zongping" id="hsZongpingBox">
       <div class="hs-path-h">
         <h3>④ 免中考提前直升通道：2026 综合评价招生试点（原推荐生）</h3>
-        <span class="sc-acc is-exact">5 月提前考核 · 录取即免中考</span>
+        <a class="btn btn-primary btn-sm" href="#/zongping?score=${encodeURIComponent(PATH.score)}">打开「推荐生」独立专属频道 →</a>
       </div>
       <p class="sc-p">${esc(ZP_INFO ? ZP_INFO.policySummary : "自2026年起济南市正式将原“推荐生”转型为「普通高中综合评价招生试点」，首批12所试点高中共招1392人（比2025年841人扩招65.5%），5月中旬笔试+面试录取后免参加6月中考。")}</p>
       <div class="hs-zp-stats">
