@@ -8,6 +8,7 @@
   const D = window.QCData, E = window.QuanchengExamEngine;
   const PAPERS = window.JINAN_PAPERS || [];
   const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  const arr = (v) => (Array.isArray(v) ? v : []);
 
   const DISTRICTS = ["历下区", "市中区", "槐荫区", "天桥区", "历城区", "高新区", "章丘区", "长清区"];
   const ZONES = ["市区统招", "章丘区招生", "长清区招生", "面向全市"];
@@ -81,7 +82,7 @@
 
   function hasC9or985Bases(sc) {
     const g = sc && sc.gaokao;
-    return Boolean(g && ((g.c9Bases && g.c9Bases.length) || (g.key985Bases && g.key985Bases.length) || g.boyaOrTsinghua));
+    return Boolean(g && (arr(g.c9Bases).length || arr(g.key985Bases).length || g.boyaOrTsinghua));
   }
 
   function hasGaokaoHighlight(sc) {
@@ -100,10 +101,10 @@
       const o = Object.assign({}, x);
       const gk = o.gaokao || {};
       o._hay = [
-        o.name, o.shortName, ...(o.aliases || []), o.district, (o.district || "").replace(/[区县]$/, ""),
-        o.subArea, o.admissionZone, o.nature, o.group, o.tier, o.address, ...(o.campuses || []),
-        ...(o.tags || []), ...(o.honors || []), o.summary,
-        gk.boyaOrTsinghua, ...(gk.c9Bases || []), ...(gk.key985Bases || []), ...(gk.otherKeyBases || [])
+        o.name, o.shortName, ...arr(o.aliases), o.district, (o.district || "").replace(/[区县]$/, ""),
+        o.subArea, o.admissionZone, o.nature, o.group, o.tier, o.address, ...arr(o.campuses),
+        ...arr(o.tags), ...arr(o.honors), o.summary,
+        gk.boyaOrTsinghua, ...arr(gk.c9Bases), ...arr(gk.key985Bases), ...arr(gk.otherKeyBases)
       ].filter(Boolean).join(" ").toLowerCase();
       return o;
     });
@@ -382,7 +383,7 @@
       ${extra ? `<small>${esc(extra)}</small>` : ""}
     </div>`;
     const rank26 = sc.rank2026 ? `位次 ${sc.rank2026}` : (!isNormal660(sc) ? "加试综合分" : (s.y2026 != null ? `超线 +${s.y2026 - GUIDE.y2026}` : ""));
-    const baseCnt = (gk.c9Bases ? gk.c9Bases.length : 0) + (gk.key985Bases ? gk.key985Bases.length : 0);
+    const baseCnt = arr(gk.c9Bases).length + arr(gk.key985Bases).length;
     return `<article class="sc-card hs-card${isFocused ? " is-focused" : ""}">
       <div class="sc-card-top">
         <div class="sc-card-name">
@@ -494,7 +495,7 @@
             <tbody>
               ${items.map((sc) => {
                 const s = sc.scores || {}, norm = isNormal660(sc), zp = sc.zongping2026, gk = sc.gaokao || {};
-                const baseCnt = (gk.c9Bases ? gk.c9Bases.length : 0) + (gk.key985Bases ? gk.key985Bases.length : 0);
+                const baseCnt = arr(gk.c9Bases).length + arr(gk.key985Bases).length;
                 return `<tr>
                   <td class="hs-td-name">
                     <a href="#/schools/hs/${esc(sc.id)}"><b>${esc(sc.name)}</b></a>
@@ -578,8 +579,8 @@
   // ==================== 高中学府详情页：官方高考拔尖与名校通道面板 ====================
   function hsGaokaoPanelHTML(sc) {
     const gk = sc.gaokao || {};
-    const c9 = gk.c9Bases || [], k985 = gk.key985Bases || [], oth = gk.otherKeyBases || [];
-    const bRecs = gk.baosongRecords || [], oRecs = gk.olympiadRecords || [], chs = gk.specialChannels || [];
+    const c9 = arr(gk.c9Bases), k985 = arr(gk.key985Bases), oth = arr(gk.otherKeyBases);
+    const bRecs = arr(gk.baosongRecords), oRecs = arr(gk.olympiadRecords), chs = arr(gk.specialChannels);
     const y26 = GK_LINES.y2026 || {}, y25 = GK_LINES.y2025 || {}, y24 = GK_LINES.y2024 || {};
     const hasBases = Boolean(gk.boyaOrTsinghua || c9.length || k985.length || oth.length);
 
