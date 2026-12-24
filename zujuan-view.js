@@ -17,7 +17,7 @@
   const GRADES = ["七年级", "八年级", "九年级"];
   const EXAM_TYPES = [["", "全部类型"], ["zk", "中考真题"], ["mock", "一模二模"], ["final", "期末"], ["mid", "期中"], ["other", "月考/单元"]];
   const DISTRICTS = ["历下区", "市中区", "槐荫区", "天桥区", "历城区", "高新区", "章丘区", "长清区", "济南市统考"];
-  const QTYPE_ORDER = ["单选题", "多选题", "填空题", "填空与默写", "积累与简答", "实验与探究", "作图与实验", "解答与计算", "材料分析与简答", "阅读理解", "完形填空", "七选五", "语法/阅读填空", "补全对话/情景运用", "词汇与句子", "古诗文与名著", "现代文阅读", "综合性学习", "作文与书面表达"];
+  const QTYPE_ORDER = ["单选题", "多选题", "填空题", "填空与默写", "积累与简答", "实验与探究", "作图与实验", "解答与计算", "材料分析与简答", "阅读理解", "完形填空", "七选五", "语法/阅读填空", "补全对话", "情景运用（看图写话）", "词汇与句子", "古诗文与名著", "现代文阅读", "综合性学习", "作文与书面表达"];
   const CN_NUM = ["一", "二", "三", "四", "五", "六", "七", "八", "九", "十", "十一", "十二"];
   const PAGE_SIZE = 10;
 
@@ -35,7 +35,7 @@
   ];
   const EN_GROUPS = [
     ["阅读与完形", ["阅读理解", "完形填空", "还原选句（七选五）"]],
-    ["语篇与交际", ["阅读填空", "补全对话", "情景运用"]],
+    ["语篇与交际", ["阅读填空", "补全对话", "情景运用（看图写话）"]],
     ["词汇与写作", ["词汇与句子", "书面表达（作文）"]]
   ];
   const HIS_GROUPS = [
@@ -58,7 +58,7 @@
     "物理": [
       { name: "随堂精练（12 题）", desc: "6 单选 + 2 多选 + 2 填空 + 2 实验，约 35 分钟", counts: { "单选题": 6, "多选题": 2, "填空题": 2, "实验与探究": 2 } },
       { name: "济南中考标准卷（19 题）", desc: "10 单选 + 4 多选 + 2 填空 + 2 实验 + 1 计算", counts: { "单选题": 10, "多选题": 4, "填空题": 2, "实验与探究": 2, "解答与计算": 1 } },
-      { name: "实验与计算突破（8 题）", desc: "5 实验探究 + 3 解答计算，冲刺高分", counts: { "实验与探究": 5, "解答与计算": 3 } }
+      { name: "实验与作图突破（8 题）", desc: "1 作图与实验 + 4 实验探究 + 3 解答计算，冲刺高分", counts: { "作图与实验": 1, "实验与探究": 4, "解答与计算": 3 } }
     ],
     "化学": [
       { name: "随堂小测（13 题）", desc: "8 单选 + 3 多选 + 2 实验/综合，约 30 分钟", counts: { "单选题": 8, "多选题": 3, "实验与探究": 1, "解答与计算": 1 } },
@@ -67,8 +67,9 @@
     ],
     "英语": [
       { name: "阅读完形精练（4 篇）", desc: "2 篇阅读理解 + 1 篇完形填空 + 1 篇七选五", counts: { "阅读理解": 2, "完形填空": 1, "七选五": 1 } },
-      { name: "考前读写全套卷（7 篇）", desc: "3 阅读 + 1 完形 + 1 七选五 + 1 阅读填空 + 1 作文", counts: { "阅读理解": 3, "完形填空": 1, "七选五": 1, "语法/阅读填空": 1, "作文与书面表达": 1 } },
-      { name: "语篇语法冲刺（4 篇）", desc: "2 篇语法/阅读填空 + 1 补全对话 + 1 情景运用", counts: { "语法/阅读填空": 2, "补全对话/情景运用": 2 } }
+      { name: "考前读写全套卷（8 篇）", desc: "3 阅读 + 1 完形 + 1 七选五 + 1 阅读填空 + 1 情景运用（看图写话） + 1 作文", counts: { "阅读理解": 3, "完形填空": 1, "七选五": 1, "语法/阅读填空": 1, "情景运用（看图写话）": 1, "作文与书面表达": 1 } },
+      { name: "情景运用（看图写话）专练（3 套）", desc: "3 套共 15 幅看图写句真题，专攻济南必考拉分题", counts: { "情景运用（看图写话）": 3 } },
+      { name: "语篇与交际冲刺（4 篇）", desc: "2 篇语法/阅读填空 + 1 补全对话 + 1 情景运用（看图写话）", counts: { "语法/阅读填空": 2, "补全对话": 1, "情景运用（看图写话）": 1 } }
     ],
     "语文": [
       { name: "基础与古诗文小测", desc: "4 单选 + 2 默写 + 2 古诗文与名著", counts: { "单选题": 4, "填空与默写": 2, "古诗文与名著": 2 } },
@@ -112,6 +113,7 @@
     randSeed: 1,
     page: 1,
     openAns: new Set(),
+    openFull: new Set(),
     autoCounts: {},
     autoPreferNew: true,
     autoPreferSol: false,
@@ -506,7 +508,7 @@
       const v = C.getQuestionVisualId(p, s, q), a = C.getAnswerVisualId(p, s, q), o = C.getOptionVisualMap(p, s, q);
       if (v) c.imageId = v;
       if (a) c.answerVisual = a;
-      if (o) c._optionVisuals = o;
+      if (o) c._optionVisuals = Object.assign({}, o);
       return c;
     };
 
@@ -528,15 +530,17 @@
           const wk = `${p.id}|${s.id}`;
           if (usedWhole.has(wk)) return;
           usedWhole.add(wk);
+          const sv = C.getSectionVisualId(p, s) || ((s.questions && s.questions[0]) ? C.getQuestionVisualId(p, s, s.questions[0]) : "");
           secs.push(Object.assign({}, s, {
             id: `z${secs.length}`,
             title: `${nextRoman()}、${qt}（${E.cleanPaperTitle(p.shortTitle || p.title)}）`,
-            visualId: C.getSectionVisualId(p, s) || undefined
+            visualId: sv || undefined
           }));
           return;
         }
 
-        const qs = (s.questions || []).filter((q) => q.mode !== "draw" && String(q.answer || "").trim());
+        // 保留所有有效题目（含 mode:"draw" 解答/作图/实验/语文简答题，绝不漏题）
+        const qs = (s.questions || []).filter((q) => q && (String(q.answer || "").trim() || q.mode === "draw"));
         const isWhole = it.isWhole || Boolean(s.passage || s.optionBank || C.getSectionVisualId(p, s)) || p.subject === "英语";
 
         if (isWhole) {
@@ -750,7 +754,35 @@
     </aside>`;
   }
 
-  // ==================== 中栏：自由选题预览卡片渲染 ====================
+  // ==================== 中栏：自由选题预览卡片渲染（100% 完整展示题干、配图、选项图与情景运用全图） ====================
+  const GEN_OPT_CAP = /^(?:[A-D]|(?:图|图示|标志|标识|图标|方案|模型|装置|实验装置|光路图|杠杆示意图|成像示意图|波形图|运动图像|指纹形状|轨迹|实验|电路图|示意图|截面图|卡通人物)\s*[A-D]|图\s*[A-D]\s*\S{1,4}|（?见?图[A-D]?）?|\[图\])$/i;
+  function stripSpoiler(stem, hasPic) {
+    return hasPic ? String(stem || "").replace(/^【图片情景：[^】]+】\s*/u, "") : String(stem || "");
+  }
+  function figHTML(visId, title, maxW, extraCls) {
+    const html = visId && E.getIllustrationSVG(visId);
+    if (!html) return "";
+    return `<figure class="x-fig zj-fig${extraCls ? ` ${extraCls}` : ""}" style="--fw:${maxW || 460}px" data-zj-zoom="${esc(visId)}" data-zj-ztitle="${esc(title || "题目配图")}"><div class="x-fig-in">${html}</div><button type="button" class="x-fig-z" aria-label="放大查看配图">${E.ICO.zoom}</button></figure>`;
+  }
+  function optsHTML(p, s, q, rt) {
+    const opts = Array.isArray(q && q.options) ? q.options : [];
+    if (!opts.length) return "";
+    const optVis = C.getOptionVisualMap(p, s, q) || {};
+    const hasPic = Object.keys(optVis).some((k) => Boolean(E.getIllustrationSVG(optVis[k])));
+    const showCap = hasPic && ["物理", "化学", "历史", "道法", "地理", "生物"].includes(p.subject);
+    return `<div class="zj-opts${hasPic ? " is-pic" : ""}">${opts.map((o) => {
+      const letter = typeof o === "string" ? C.getOptionLetter(o) : String(o.key || o.label || "").trim().toUpperCase();
+      const bodyTxt = typeof o === "string" ? C.getOptionBody(o) : String(o.text || "");
+      const vid = letter && optVis[letter];
+      const opic = vid && E.getIllustrationSVG(vid);
+      if (opic) {
+        const cap = showCap && bodyTxt && !GEN_OPT_CAP.test(bodyTxt.trim()) ? bodyTxt.trim() : "";
+        return `<div class="zj-opt"><div class="zj-opt-img" data-zj-zoom="${esc(vid)}" data-zj-ztitle="第 ${esc(q.num)} 题选项 ${esc(letter)} 配图"><b>${esc(letter)}</b>${opic}${cap ? `<span class="zj-opt-cap">${rt(cap)}</span>` : ""}</div></div>`;
+      }
+      return `<div class="zj-opt">${letter ? `<b>${esc(letter)}.</b> ${rt(bodyTxt)}` : rt(typeof o === "string" ? o : bodyTxt)}</div>`;
+    }).join("")}</div>`;
+  }
+
   function renderSinglePreviewCard(it, inBasket) {
     const p = D.get(it.paperId);
     const s = p && (p.sections || []).find((x) => x.id === it.secId);
@@ -763,51 +795,113 @@
 
     const rt = (txt) => E.renderRichText(txt || "");
     const open = S.openAns.has(it.key);
+    const full = S.openFull.has(it.key);
     let bodyHTML = "";
     let ansHTML = "";
 
     if (s.type === "writing" || s.type === "essay") {
       const q0 = (s.questions && s.questions[0]) || {};
       const sv = C.getSectionVisualId(p, s);
-      const pic = sv && E.getIllustrationSVG(sv);
+      const qv = q0 && C.getQuestionVisualId(p, s, q0);
+      const seenV = new Set();
+      const pics = [sv, qv].filter((id) => id && !seenV.has(id) && seenV.add(id)).map((id) => figHTML(id, `${it.paperTitle} · 写作配图`, 520)).join("");
+      const stemTxt = s.passage || q0.stem || "";
       bodyHTML = `${s.instruction ? `<p class="zj-inst">${rt(s.instruction)}</p>` : ""}
-        ${s.passage ? `<div class="zj-passage">${rt(s.passage)}</div>` : ""}
-        ${q0.stem ? `<div class="x-stem">${rt(q0.stem)}</div>` : ""}
-        ${pic ? `<div class="x-fig" style="width:min(100%,460px)" data-zj-zoom="${esc(sv)}"><div class="x-fig-in">${pic}</div></div>` : ""}`;
+        ${pics}
+        ${stemTxt ? `<div class="zj-passage${p.subject === "英语" ? " is-en" : ""}">${rt(stemTxt)}</div>` : ""}`;
       if (open) {
-        const essayTxt = s.essay ? `${s.essay.title || ""}\n${(s.essay.paras || []).map((x) => x[0]).join("\n")}` : (s.modelEssay || "详见原卷写作指导与参考范文");
-        ansHTML = `<div class="x-ana"><div class="x-ans"><span>范文参考</span></div><div class="x-para"><p>${rt(essayTxt.slice(0, 600))}${essayTxt.length > 600 ? "……（进入在线作答或下载 Word 查看完整范文与点评）" : ""}</p></div></div>`;
+        const essayTxt = s.essay ? `${s.essay.title || ""}\n${(s.essay.paras || []).map((x) => x[0]).join("\n")}` : (s.modelEssay || q0.sampleAnswer || q0.answer || "详见原卷写作指导与参考范文");
+        ansHTML = `<div class="x-ana"><div class="x-ans"><span>范文参考</span></div><div class="x-para"><p>${rt(essayTxt)}</p></div></div>`;
       }
     } else if (it.isWhole || s.passage || s.optionBank) {
-      const qs = (s.questions || []).filter((q) => q.mode !== "draw");
+      // 绝不过滤 mode:"draw"，确保所有主观大题、情景运用（看图写话）与图文阅读全部完整显示
+      const qs = (s.questions || []).filter((q) => q && (String(q.stem || "").trim() || C.getQuestionVisualId(p, s, q) || (q.options && q.options.length)));
       const sv = C.getSectionVisualId(p, s);
-      const pic = sv && E.getIllustrationSVG(sv);
+      const secFig = sv ? figHTML(sv, `${it.paperTitle} · 大题配图`, 560) : "";
       const plainP = s.passage ? C.plainPassage(s) : "";
-      bodyHTML = `<div class="zj-whole-meta">本大题为整篇套题（含 <b>${qs.length}</b> 小题），加入试题篮后自动整篇打包并重编号</div>
-        ${pic ? `<div class="x-fig" style="width:min(100%,480px)" data-zj-zoom="${esc(sv)}"><div class="x-fig-in">${pic}</div></div>` : ""}
-        ${plainP ? `<div class="zj-passage${p.subject === "英语" ? " is-en" : ""}">${rt(plainP.slice(0, 520))}${plainP.length > 520 ? "……" : ""}</div>` : ""}
-        ${s.optionBank && s.optionBank.length ? `<div class="zj-bank-prev">${s.optionBank.slice(0, 5).map((o) => `<span>${rt(o)}</span>`).join("")}</div>` : ""}
-        <div class="zj-subq-list">${qs.slice(0, 3).map((q) => `<div class="zj-subq"><b>${esc(q.num)}.</b> ${rt(q.stem || "")}</div>`).join("")}${qs.length > 3 ? `<div class="zj-subq-more">…… 共 ${qs.length} 小题</div>` : ""}</div>`;
+      const isSit = it.qType === "情景运用（看图写话）" || /情景|情境|看图写|看图补全|看图问答|看图完成对话/.test(s.title || "");
+      const hasSubVisual = qs.some((q) => Boolean(C.getQuestionVisualId(p, s, q) || C.getOptionVisualMap(p, s, q)));
+      const needPassageExpand = plainP.length > 720 && !full;
+      const showLimit = full ? qs.length : (isSit || qs.length <= 6 ? qs.length : 5);
+      const shownQs = qs.slice(0, showLimit);
+      const needMoreQs = qs.length > showLimit;
+
+      let subqHTML = "";
+      if (isSit) {
+        // 情景运用（看图写话）：每题独立图文卡片，全部 5 幅原卷高清图 + 对话题干一览无余！
+        subqHTML = `<div class="zj-sit-grid">${shownQs.map((q) => {
+          const qv = C.getQuestionVisualId(p, s, q);
+          const qFig = qv ? figHTML(qv, `第 ${q.num} 题看图写话原图`, 320, "is-sit") : "";
+          const qStem = stripSpoiler(q.stem || "", Boolean(qFig));
+          return `<div class="zj-sit-item">
+            <div class="zj-sit-h"><b>第 ${esc(q.num)} 题</b>${q.knowledgePoint ? `<span>${esc(q.knowledgePoint)}</span>` : ""}</div>
+            ${qFig}
+            <div class="zj-sit-stem">${rt(qStem)}</div>
+            ${optsHTML(p, s, q, rt)}
+          </div>`;
+        }).join("")}</div>`;
+      } else {
+        const showOpts = qs.length <= 6 || hasSubVisual;
+        subqHTML = `<div class="zj-subq-list">${shownQs.map((q) => {
+          const qv = C.getQuestionVisualId(p, s, q);
+          const qFig = qv && qv !== sv ? figHTML(qv, `第 ${q.num} 题配图`, q.wideVisual ? 520 : 380) : "";
+          const qStem = stripSpoiler(q.stem || "", Boolean(qFig));
+          const qOpts = (showOpts || Boolean(C.getOptionVisualMap(p, s, q))) ? optsHTML(p, s, q, rt) : "";
+          return `<div class="zj-subq">
+            <div class="zj-subq-t"><b>${esc(q.num)}.</b> ${rt(qStem)}</div>
+            ${qFig}
+            ${qOpts}
+          </div>`;
+        }).join("")}</div>`;
+      }
+
+      const expandBtn = (needPassageExpand || needMoreQs)
+        ? `<button type="button" class="btn-link zj-exp-btn" data-zj-full="${esc(it.key)}">${needPassageExpand && needMoreQs ? `展开全文与全部 ${qs.length} 小题` : needMoreQs ? `展开其余 ${qs.length - showLimit} 道小题（共 ${qs.length} 题）` : "展开完整阅读全文"}${E.ICO.chev}</button>`
+        : (full && (plainP.length > 720 || qs.length > 6) ? `<button type="button" class="btn-link zj-exp-btn on" data-zj-full="${esc(it.key)}">收起部分内容${E.ICO.chev}</button>` : "");
+
+      bodyHTML = `<div class="zj-whole-meta">${isSit ? `看图写话 / 情景运用整套（共 <b>${qs.length}</b> 幅图 · <b>${qs.length}</b> 小题），点击任意图片可放大细看` : `整篇套题（含 <b>${qs.length}</b> 小题${s.title ? ` · ${esc(E.cleanPaperTitle(s.title))}` : ""}），加入试题篮后自动整篇打包并重编号`}</div>
+        ${s.instruction ? `<p class="zj-inst">${rt(s.instruction)}</p>` : ""}
+        ${secFig}
+        ${plainP ? `<div class="zj-passage${p.subject === "英语" ? " is-en" : ""}">${rt(needPassageExpand ? plainP.slice(0, 720) + "……" : plainP)}</div>` : ""}
+        ${s.optionBank && s.optionBank.length ? `<div class="zj-bank-prev">${s.optionBank.map((o) => `<span>${rt(o)}</span>`).join("")}</div>` : ""}
+        ${subqHTML}
+        ${expandBtn}`;
+
       if (open) {
-        ansHTML = `<div class="x-ana"><div class="x-ans"><span>参考答案</span><strong>${qs.map((q) => `${esc(q.num)}. ${esc(String(q.answer || "").split("|")[0])}`).join("　")}</strong></div></div>`;
+        if (isSit || p.subject !== "英语") {
+          ansHTML = `<div class="zj-whole-ans">${qs.map((q) => {
+            const panel = E.renderAnswerFor(p.id, s.id, q.num);
+            return panel
+              ? `<div class="zj-wa-item"><div class="zj-wa-num">第 ${esc(q.num)} 题</div>${panel}</div>`
+              : `<div class="x-ana"><div class="x-ans"><span>第 ${esc(q.num)} 题</span><strong>${rt(String(q.answer || "").split("|")[0])}</strong></div>${q.analysis ? `<div class="x-para"><p>${rt(q.analysis)}</p></div>` : ""}</div>`;
+          }).join("")}</div>`;
+        } else {
+          ansHTML = `<div class="x-ana"><div class="x-ans"><span>参考答案</span><strong>${qs.map((q) => `${esc(q.num)}. ${esc(String(q.answer || "").split("|")[0])}`).join("　")}</strong></div></div>`;
+        }
       }
     } else {
+      // 独立单题（含多小问 21(1)(2)(3) 与所有 mode:"draw" 解答/作图/实验题）：大题共享图 + 每小问独立配图 + 选项图 100% 全渲染！
       const b = baseNum(it.qNum || it.origNum);
       const fam = (s.questions || []).filter((q) => baseNum(q.num) === b);
-      const q0 = fam[0];
-      if (!q0) return "";
-      const v = C.getQuestionVisualId(p, s, q0);
-      const pic = v && E.getIllustrationSVG(v);
-      const opts = q0.options || [];
-      const optVis = C.getOptionVisualMap(p, s, q0) || {};
-      bodyHTML = `${fam.map((q, idx) => `<div class="x-stem${idx > 0 ? " zj-sub-stem" : ""}">${fam.length > 1 ? `<b>(${idx + 1}) </b>` : ""}${rt(q.stem || "")}</div>`).join("")}
-        ${pic ? `<div class="x-fig" style="width:min(100%,420px)" data-zj-zoom="${esc(v)}"><div class="x-fig-in">${pic}</div></div>` : ""}
-        ${opts.length ? `<div class="zj-opts${Object.keys(optVis).length ? " is-pic" : ""}">${opts.map((o) => {
-          const text = typeof o === "string" ? o : `${o.key || o.label || ""}. ${o.text || ""}`;
-          const letter = (typeof o === "string" ? (o.match(/^\s*([A-F])/i) || [])[1] : (o.key || o.label || "")) || "";
-          const opic = letter && optVis[letter] && E.getIllustrationSVG(optVis[letter]);
-          return `<div class="zj-opt">${opic ? `<div class="zj-opt-img"><b>${esc(letter)}</b>${opic}</div>` : rt(text)}</div>`;
-        }).join("")}</div>` : ""}`;
+      if (!fam.length) return "";
+      const sv = C.getSectionVisualId(p, s);
+      const seenV = new Set();
+      let secFig = "";
+      if (sv) { seenV.add(sv); secFig = figHTML(sv, `${it.paperTitle} · 公共配图`, 520); }
+      bodyHTML = `${secFig}${fam.map((q, idx) => {
+        const qv = C.getQuestionVisualId(p, s, q);
+        let qFig = "";
+        if (qv && !seenV.has(qv)) {
+          seenV.add(qv);
+          qFig = figHTML(qv, `第 ${q.num} 题配图`, q.wideVisual ? 540 : 420);
+        }
+        const qStem = stripSpoiler(q.stem || "", Boolean(qFig || secFig));
+        return `<div class="zj-fam-part${idx > 0 ? " is-sub" : ""}">
+          <div class="x-stem">${fam.length > 1 ? `<b>(${idx + 1}) </b>` : ""}${rt(qStem)}</div>
+          ${qFig}
+          ${optsHTML(p, s, q, rt)}
+        </div>`;
+      }).join("")}`;
       if (open) {
         ansHTML = fam.map((q) => E.renderAnswerFor(p.id, s.id, q.num) || `<div class="x-ana"><div class="x-ans"><span>答案</span><strong>${rt(String(q.answer || "").split("|")[0])}</strong></div>${q.analysis ? `<div class="x-para"><p>${rt(q.analysis)}</p></div>` : ""}</div>`).join("");
       }
@@ -980,7 +1074,7 @@
           <div class="sc-title-row"><h1>智能组卷中心</h1><span class="sc-stage-pill"><span class="sc-stage-dot"></span><b>全 9 科济南真题库</b><i>${ITEMS.length.toLocaleString("en-US")} 题/篇</i></span></div>
           <p>像组卷网一样自由按学科、年级、多选知识点、精确题型与历年区考来源挑题或一键智能组卷；组好后支持直接在线作答自动批改，或一键导出印刷级 Word（原卷 / 原题＋精讲）。</p>
         </div>
-        <div class="sc-mode-tabs" role="tablist" aria-label="组卷模式切换">
+        <div class="sc-mode-tabs zj-mode-tabs" role="tablist" aria-label="组卷模式切换">
           <button type="button" class="sc-mode-tab${S.tab === "pick" ? " on" : ""}" data-zj-tab="pick">自由选题组卷</button>
           <button type="button" class="sc-mode-tab is-accent${S.tab === "auto" ? " on" : ""}" data-zj-tab="auto">一键智能组卷</button>
           <button type="button" class="sc-mode-tab${S.tab === "saved" ? " on" : ""}" data-zj-tab="saved">我的组卷 <i>${savedPapers.length}</i></button>
@@ -1104,12 +1198,25 @@
 
     document.addEventListener("click", async (e) => {
       if (!rootEl || !rootEl.contains(e.target)) return;
-      const zm = e.target.closest("[data-zj-zoom]");
-      if (zm) { E.openZoomModal(zm.dataset.zjZoom, "题目配图", zm); return; }
+      const zm = e.target.closest("[data-zj-zoom], [data-zoom-svg], [data-zoom-sol]");
+      if (zm) {
+        if (zm.dataset.zoomSol) E.openZoomModal("", zm.dataset.zoomTitle || "解题图解", zm, zm.innerHTML);
+        else E.openZoomModal(zm.dataset.zjZoom || zm.dataset.zoomSvg, zm.dataset.zjZtitle || zm.dataset.zoomTitle || "题目配图", zm);
+        return;
+      }
 
       const b = e.target.closest("button");
       if (!b) return;
       const d = b.dataset;
+
+      if ("zjFull" in d) {
+        const k = d.zjFull;
+        S.openFull.has(k) ? S.openFull.delete(k) : S.openFull.add(k);
+        const it = BY_KEY.get(k);
+        const card = rootEl.querySelector(`[data-zj-card="${CSS.escape(k)}"]`);
+        if (it && card) card.outerHTML = renderSinglePreviewCard(it, getBasket().items.includes(k));
+        return;
+      }
 
       if ("zjTab" in d) { S.tab = d.zjTab; renderAll(); return; }
       if ("zjSub" in d) {
