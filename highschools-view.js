@@ -805,7 +805,7 @@
           <h2>填写当前情况</h2>
           <div class="hs-field">
             <label for="pathJSearch">1. 当前 / 意向初中（可选，共 220 所）</label>
-            <input type="search" id="pathJSearch" class="hs-inp" value="${esc(PATH.juniorQuery)}" placeholder="输入校名或区名快速筛选，如：燕山 / 育英 / 稼轩 / 历下" autocomplete="off" />
+            <input type="search" id="pathJSearch" class="hs-inp" value="${esc(PATH.juniorQuery)}" placeholder="搜校名或区名，如：燕山 / 育英 / 稼轩" autocomplete="off" />
             <select id="pathJunior" class="sel hs-sel" aria-label="选择初中学校">
               <option value="">不指定具体初中（按市区通用口径）</option>
               ${curJunior && !jOpts.some((x) => x.id === curJunior.id) ? `<option value="${esc(curJunior.id)}" selected>${esc(curJunior.district)} · ${esc(curJunior.name)}（${esc(curJunior.nature)}）</option>` : ""}

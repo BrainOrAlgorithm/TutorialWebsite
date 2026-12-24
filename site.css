@@ -107,7 +107,7 @@ img, svg { max-width: 100%; }
 .lhead { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px; color: var(--ink2); font-size: 14.5px; }
 .lhead b { color: var(--ink); font-variant-numeric: tabular-nums; }
 .lhead .btn-link { margin-left: 10px; }
-.lhead select, .vb-toolbar select, .vb-card select, .vb-pop-select, .sel { height: 34px; padding: 0 28px 0 10px; border: 1px solid var(--line2); border-radius: 8px; font-size: 14px; appearance: none; background: var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='none' stroke='%237a8394' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M3 4.5l3 3 3-3'/%3E%3C/svg%3E") no-repeat right 9px center; }
+.lhead select, .vb-toolbar select, .vb-card select, .vb-pop-select, .sel { height: 34px; padding: 0 28px 0 10px; border: 1px solid var(--line2); border-radius: 8px; font-size: 14px; -webkit-appearance: none; appearance: none; background: var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='none' stroke='%237a8394' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M3 4.5l3 3 3-3'/%3E%3C/svg%3E") no-repeat right 9px center; }
 .month { margin: 26px 0 8px; color: var(--ink3); font-size: 13.5px; font-weight: 500; }
 .month:first-child { margin-top: 0; }
 .plist { background: var(--card); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); overflow: hidden; }
@@ -469,7 +469,9 @@ mark.kx { padding: 1px 4px 1px 2px; border-radius: 4px; background: var(--k0, no
 .sc-stats { margin-bottom: 16px; }
 .sc-search { margin: 18px 0 4px; }
 .sc-filters { margin: 12px 0 22px; }
-[data-sc-sort] { -webkit-appearance: none; appearance: none; }
+.sc-filters .frow { grid-template-columns: 72px 1fr; }
+.sc-filters .frow > span { white-space: nowrap; }
+[data-sc-sort], [data-hs-sort], .hs-sel { -webkit-appearance: none; appearance: none; }
 
 /* 3D 济南学府地图舞台 */
 .sc-atlas { padding: 0; overflow: hidden; margin-bottom: 4px; }
@@ -740,7 +742,8 @@ mark.kx { padding: 1px 4px 1px 2px; border-radius: 4px; background: var(--k0, no
 .hs-mini-scores b { font-size: 15.5px; color: var(--ink); font-variant-numeric: tabular-nums; }
 
 .hs-score-panel { margin-bottom: 16px; }
-.hs-score-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+.hs-score-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; flex-wrap: nowrap; margin-bottom: 16px; }
+.hs-score-head .sc-acc { flex: none; margin-top: 2px; }
 .hs-score-head h2 { font-size: 18px; }
 .hs-score-head p { margin-top: 4px; color: var(--ink3); font-size: 13.5px; }
 .hs-bars { display: grid; gap: 14px; }
@@ -852,6 +855,8 @@ mark.kx { padding: 1px 4px 1px 2px; border-radius: 4px; background: var(--k0, no
   .hs-tier-3 { grid-template-columns: 1fr; }
 }
 @media (max-width: 720px) {
+  .sc-filters .frow { grid-template-columns: 1fr; }
+  .hs-score-head { flex-wrap: wrap; }
   .sc-mode-tabs { width: 100%; display: grid; grid-template-columns: repeat(3, 1fr); }
   .sc-mode-tab { justify-content: center; padding: 0 6px; font-size: 13px; }
   .sc-mode-tab i { display: none; }
