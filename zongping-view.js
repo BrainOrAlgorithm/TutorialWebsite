@@ -529,6 +529,10 @@
               ${z.prepAdvice ? `<div><dt>备考攻略</dt><dd>${esc(z.prepAdvice)}</dd></div>` : ""}
             </dl>
             ${arr(z.focusTraits).length ? `<div class="sc-tags">${arr(z.focusTraits).map((x) => `<span>${esc(x)}</span>`).join("")}</div>` : ""}
+            ${sc.id === "hs-jnfls" ? `<div class="zp-fls-banner">
+              <b>全国 16 校 · 山东唯一 144 外语类保送资格（2026 清北 9 / C9 55 / 985 131）</b>
+              高中可主修英语或零基础选修德/法/日/俄/西小语种，两条路均可冲全年级前 144 名免高考保送；2024 起除北外/上外/外交外主要保送大学小语种专业且不可转专业。<a href="#/schools/hs/hs-jnfls">点看 4 阶段对照表与「小雨」保送全解 →</a>
+            </div>` : ""}
             <div class="zp-sc-foot">
               <div style="display:flex;gap:6px;flex-wrap:wrap">
                 <button type="button" class="sc-loc-btn" data-zp-locate="${esc(sc.id)}">3D 地图定位</button>

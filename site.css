@@ -1061,6 +1061,27 @@ mark.kx { padding: 1px 4px 1px 2px; border-radius: 4px; background: var(--k0, no
 .pol-yr-card > b { display: block; font-size: 14.5px; color: var(--ink); margin-bottom: 4px; }
 .pol-yr-card p { font-size: 13px; line-height: 1.58; color: var(--ink2); }
 
+/* 济外 144 保送与小语种政策全解专用排版 */
+.jnfls-ctx-banner { padding: 12px 15px; border-radius: 11px; background: color-mix(in srgb, var(--part-w) 68%, var(--card)); border: 1px solid color-mix(in srgb, var(--part) 34%, var(--line)); border-left: 4px solid var(--part); font-size: 13.5px; line-height: 1.68; color: var(--ink2); margin-bottom: 14px; }
+.jnfls-ctx-banner b { color: var(--ink); }
+.jnfls-ctx-banner a { color: var(--brand); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+
+.fls-tbl-box { margin-bottom: 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); overflow: hidden; }
+.fls-tbl-cap { padding: 11px 16px; background: var(--soft); border-bottom: 1px solid var(--line); display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.fls-tbl-cap h3 { font-size: 15px; color: var(--ink); margin: 0; }
+.fls-tbl-cap span { font-size: 12px; color: var(--ink3); }
+.fls-stage-tbl { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.fls-stage-tbl th { padding: 10px 15px; text-align: left; font-size: 12.5px; font-weight: 600; color: var(--ink3); background: color-mix(in srgb, var(--soft) 70%, var(--card)); border-bottom: 1px solid var(--line); }
+.fls-stage-tbl td { padding: 12px 15px; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.68; color: var(--ink2); }
+.fls-stage-tbl td:first-child { width: 162px; font-weight: 600; color: var(--ink); background: color-mix(in srgb, var(--soft) 45%, var(--card)); border-right: 1px solid var(--line); }
+.fls-stage-tbl .fls-st-pill { display: inline-block; padding: 2px 8px; border-radius: 99px; background: var(--brand-w); color: var(--brand); font-size: 11.5px; font-weight: 600; margin-bottom: 4px; }
+.fls-stage-tbl .fls-st-title { display: block; font-size: 14px; color: var(--ink); font-weight: 600; }
+.fls-stage-tbl tbody tr:last-child td { border-bottom: 0; }
+
+.zp-fls-banner { padding: 11px 13px; border-radius: 10px; background: color-mix(in srgb, var(--ok-w) 45%, var(--card)); border: 1px solid var(--ok-l); font-size: 12.8px; line-height: 1.62; color: var(--ink2); }
+.zp-fls-banner > b { display: block; font-size: 13.5px; color: var(--ok); margin-bottom: 3px; }
+.zp-fls-banner a { color: var(--brand); font-weight: 600; }
+
 @media (max-width: 960px) {
   .zp-intro-3, .zp-timeline, .zp-eval-grid, .zp-dossier-grid, .zp-intensity-3, .zp-iv-grid, .pol-paths, .pol-compare-2, .pol-steps-4, .pol-year-grid { grid-template-columns: minmax(0, 1fr); }
   .pol-score-6 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -1069,6 +1090,13 @@ mark.kx { padding: 1px 4px 1px 2px; border-radius: 4px; background: var(--k0, no
   .hs-tier-3, .hs-sub-diag, .hs-week-grid, .hs-sdgk-grid, .hs-zp-stats { grid-template-columns: 1fr; }
 }
 @media (max-width: 720px) {
+  .fls-stage-tbl thead { display: none; }
+  .fls-stage-tbl, .fls-stage-tbl tbody, .fls-stage-tbl tr, .fls-stage-tbl td { display: block; width: 100%; }
+  .fls-stage-tbl tr { border-bottom: 1px solid var(--line); }
+  .fls-stage-tbl tr:last-child { border-bottom: 0; }
+  .fls-stage-tbl td { border: 0; padding: 8px 13px 12px; }
+  .fls-stage-tbl td:first-child { width: 100%; border-right: 0; padding: 10px 13px 4px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .fls-stage-tbl .fls-st-pill { margin-bottom: 0; }
   .zp-prob-grid { grid-template-columns: minmax(0, 1fr); }
   .zp-sc-kv > div { grid-template-columns: 1fr; gap: 2px; }
   .pol-score-6 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
