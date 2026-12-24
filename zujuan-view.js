@@ -599,7 +599,7 @@
       title: finalTitle,
       shortTitle: finalTitle,
       subject: sub,
-      grade: grades.length === 1 ? grades[0] : (S.grade || items[0].grade || "初中"),
+      grade: grades.length === 1 ? grades[0] : (S.grade || "初中"),
       district: "泉城题库自主组卷",
       year: String(new Date().getFullYear()),
       examType: "自主组卷",
