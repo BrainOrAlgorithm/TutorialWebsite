@@ -68,8 +68,15 @@
   function bestPaperQuery(sc, sp) {
     const kws = Array.isArray(sc.paperKeywords) ? sc.paperKeywords.filter(Boolean) : [];
     if (!kws.length || !sp.length) return sc.shortName || sc.name;
-    let best = kws[0], bestN = -1;
-    kws.forEach((k) => {
+    const spIds = new Set(sp.map((p) => p.id));
+    const cands = kws.slice();
+    const stem = String(sc.shortName || "").replace(/（[^）]*）|\([^)]*\)|初级中学$|中学$|实验学校$|学校$|初中部$/g, "").trim();
+    if (stem.length >= 2 && !cands.includes(stem)) {
+      const allHits = PAPERS.filter((p) => `${p.title || ""} ${p.shortTitle || ""}`.includes(stem));
+      if (allHits.length === sp.length && allHits.every((p) => spIds.has(p.id))) cands.unshift(stem);
+    }
+    let best = cands[0], bestN = -1;
+    cands.forEach((k) => {
       const n = sp.filter((p) => `${p.title || ""} ${p.shortTitle || ""}`.includes(k)).length;
       if (n > bestN || (n === bestN && k.length < best.length)) { best = k; bestN = n; }
     });
@@ -573,14 +580,16 @@
       <i>济南主八区 · ${juniorAll.length} 所</i>
     </div>`;
 
-    el.innerHTML = `<div class="page-t">
-        <div><h1>济南初中学府</h1><p>聚焦济南历下、市中、槐荫、天桥、历城、高新、章丘、长清 ${distCount} 大核心区全部初中学校（小学、高中分版独立整理，绝不混杂），配官方精准 3D 区域地图，按综合关注度与办学梯度通透呈现。</p></div>
-        ${stageBadge}
+    el.innerHTML = `<div class="page-t sc-page-t">
+        <div>
+          <div class="sc-title-row"><h1>济南初中学府</h1>${stageBadge}</div>
+          <p>聚焦济南历下、市中、槐荫、天桥、历城、高新、章丘、长清 ${distCount} 大核心区全部初中学校（小学、高中独立分版），配官方精准 3D 区域地图，按综合关注度与办学梯度通透呈现。</p>
+        </div>
       </div>
       <div class="stats sc-stats">
         <div><b>${juniorAll.length}</b><span>收录初中学府</span></div>
         <div><b>${distCount} / 8</b><span>济南主八区全覆盖</span></div>
-        <div><b>${withOwnPapers} 所</b><span>直连本校真题（${ownPaperSet.size} 套）</span></div>
+        <div><b>${withOwnPapers} 所</b><span>含本校真题 ${ownPaperSet.size} 套</span></div>
         <div><b>${PAPERS.length} 套</b><span>全站济南真题联动</span></div>
       </div>
       ${atlasPanelHTML()}
