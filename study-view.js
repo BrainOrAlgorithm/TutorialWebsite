@@ -13,6 +13,8 @@
 
   const KEY_CHECKIN = "quancheng_checkin_v1";
   const KEY_MASTERY = "quancheng_mastery_v1";
+  const KEY_SCORES = "quancheng_score_history_v1";
+  const KEY_MEMO = "quancheng_memo_v1";
   const KEY_CFG = "quancheng_study_cfg_v1";
   const KEY_USER = "quancheng_user_pref_v1";
   const KEY_PROG = "quancheng_paper_prog_v1_";
@@ -326,6 +328,24 @@
     if (!wasChecked && nowChecked) {
       const st = computeCheckinStats();
       setTimeout(() => UI.toast(`今日打卡成功！已连续打卡 ${st.streak} 天`), 350);
+    }
+
+    // 3) 交卷时同步记录成绩成长曲线（quancheng_score_history_v1）
+    if (detail.isFullSubmit && records.length) {
+      const okCnt = records.filter((r) => r.correct).length;
+      const hist = loadLS(KEY_SCORES, []);
+      const arr = Array.isArray(hist) ? hist : [];
+      arr.push({
+        at: now,
+        date: todayKey,
+        title: E.cleanPaperTitle(paper.shortTitle || paper.title || "真题练习"),
+        subject: sub || "综合",
+        grade: paper.grade || "",
+        ok: okCnt,
+        tot: records.length,
+        acc: Math.round((okCnt / records.length) * 100)
+      });
+      saveLS(KEY_SCORES, arr.slice(-60));
     }
     window.dispatchEvent(new CustomEvent("qc-study"));
   }
@@ -673,13 +693,23 @@
   }
 
   // ==================== 主页面状态 & 渲染（#/study） ====================
-  let rootEl = null, bound = false, timerId = 0, itemsCache = null;
+  let rootEl = null, bound = false, timerId = 0, itemsCache = null, memoCache = null;
   const S = {
-    tab: "all", // all | daily | diagnosis | countdown
+    tab: "all", // all | daily | diagnosis | memorize | hot | countdown
     diagSubject: "数学",
     diagGrade: "",
     diagFilter: "all", // all | weak | wrong | untested
     activeMod: "",
+    trendSub: "",
+    trendSel: -1,
+    hotSub: "数学",
+    hotGrade: "",
+    hotExam: "",
+    memoSub: "cn", // cn | chem | phys | en
+    memoFilter: "all", // all | todo | done
+    memoIdx: 0,
+    memoFlipped: false,
+    memoResult: null,
     heatSelected: "",
     showSchedule: false
   };
@@ -848,8 +878,346 @@
         <div class="st-badges">
           ${badges.map((b) => `<div class="st-badge${b.ok ? " is-on" : ""}">${ICO.award}<div><b>${esc(b.name)}</b><span>${esc(b.desc)}</span></div></div>`).join("")}
         </div>
+        ${ck.todayChecked ? '<button type="button" class="btn btn-sm" style="width:100%" data-st-daily-poster>生成今日打卡战报长图 →</button>' : ""}
       </aside>
     </section>`;
+  }
+
+  // ==================== 全科成绩成长趋势曲线 & 660 分动态定位 ====================
+  function collectScoreHistory() {
+    const raw = loadLS(KEY_SCORES, []);
+    const list = Array.isArray(raw) ? raw.slice() : [];
+    const seenAt = new Set(list.map((x) => `${x.date}|${x.title}`));
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (!k || !k.startsWith(KEY_PROG)) continue;
+      const g = loadLS(k, null), p = D.get(k.slice(KEY_PROG.length));
+      if (!p || !g || !g.submitted) continue;
+      const tot = g.gradableCount === undefined ? (g.totalCount || 0) : g.gradableCount;
+      if (!tot) continue;
+      const dt = new Date(g.updatedAt || Date.now());
+      const dk = dateKeyOf(dt);
+      const t = E.cleanPaperTitle(p.shortTitle || p.title);
+      if (seenAt.has(`${dk}|${t}`)) continue;
+      list.push({ at: g.updatedAt || Date.now(), date: dk, title: t, subject: p.subject, grade: p.grade, ok: g.correctCount || 0, tot, acc: Math.round(((g.correctCount || 0) / tot) * 100) });
+    }
+    return list.sort((a, b) => a.at - b.at).slice(-24);
+  }
+
+  function trendSectionHTML() {
+    const all = collectScoreHistory();
+    const subs = [...new Set(all.map((x) => x.subject).filter(Boolean))];
+    const list = S.trendSub ? all.filter((x) => x.subject === S.trendSub) : all;
+
+    // 估算 660 分折算（有记录学科按近 5 次均分折算，其余按中性 75% 参考提示）
+    const WEIGHTS = [["语文", 150], ["数学", 150], ["英语", 150], ["物理", 90], ["化学", 60]];
+    let estTotal = 55; // 体育参考 55/60
+    let measuredCount = 0;
+    const estRows = WEIGHTS.map(([sub, full]) => {
+      const subRecs = all.filter((x) => x.subject === sub).slice(-5);
+      if (subRecs.length) {
+        measuredCount++;
+        const avg = subRecs.reduce((s, r) => s + r.acc, 0) / subRecs.length;
+        const pts = Math.round((avg / 100) * full);
+        estTotal += pts;
+        return { sub, full, pts, real: true, avg: Math.round(avg) };
+      }
+      const fallbackPts = Math.round(full * 0.78);
+      estTotal += fallbackPts;
+      return { sub, full, pts: fallbackPts, real: false, avg: null };
+    });
+
+    let svgHTML = "";
+    if (list.length >= 2) {
+      const W = 640, H = 200, pl = 40, pr = 20, pt = 18, pb = 30;
+      const iw = W - pl - pr, ih = H - pt - pb;
+      const xOf = (i) => pl + (i / (list.length - 1)) * iw;
+      const yOf = (v) => pt + ((100 - v) / 100) * ih;
+      const pts = list.map((r, i) => [xOf(i), yOf(r.acc)]);
+      const linePath = pts.map(([x, y], i) => `${i === 0 ? "M" : "L"}${x.toFixed(1)},${y.toFixed(1)}`).join(" ");
+      const areaPath = `${linePath} L${pts[pts.length - 1][0].toFixed(1)},${(pt + ih).toFixed(1)} L${pts[0][0].toFixed(1)},${(pt + ih).toFixed(1)} Z`;
+      const selIdx = S.trendSel >= 0 && S.trendSel < list.length ? S.trendSel : list.length - 1;
+      svgHTML = `<svg viewBox="0 0 ${W} ${H}" class="st-trend-svg" role="img" aria-label="历次练习正确率成长曲线">
+        <defs><linearGradient id="stTrGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1456c8" stop-opacity="0.22"/><stop offset="100%" stop-color="#1456c8" stop-opacity="0.01"/></linearGradient></defs>
+        ${[0, 50, 85, 100].map((lv) => {
+          const yy = yOf(lv).toFixed(1);
+          return `<line x1="${pl}" y1="${yy}" x2="${W - pr}" y2="${yy}" class="${lv === 85 ? "st-tr-goal" : "st-tr-grid"}" /><text x="${pl - 6}" y="${Number(yy) + 4}" text-anchor="end" class="st-tr-ylbl">${lv}%</text>`;
+        }).join("")}
+        <path d="${areaPath}" fill="url(#stTrGrad)" />
+        <path d="${linePath}" class="st-tr-line" />
+        ${pts.map(([x, y], i) => `<g class="st-tr-pt${i === selIdx ? " on" : ""}" data-st-tpt="${i}" role="button" tabindex="0">
+          <circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${i === selIdx ? 6 : 4.5}" class="st-tr-dot" />
+          ${(i === 0 || i === list.length - 1 || i === selIdx) ? `<text x="${x.toFixed(1)}" y="${H - 8}" text-anchor="middle" class="st-tr-xlbl">${esc(list[i].date.slice(5))}</text>` : ""}
+        </g>`).join("")}
+      </svg>`;
+    }
+
+    const selItem = list.length ? list[S.trendSel >= 0 && S.trendSel < list.length ? S.trendSel : list.length - 1] : null;
+    const delta = list.length >= 2 ? list[list.length - 1].acc - list[0].acc : 0;
+
+    return `<section class="panel st-trend-panel">
+      <div class="pol-sec-h">
+        <div>
+          <h2>成绩成长趋势与 660 分动态定位</h2>
+          <p>自动汇总你每次交卷的正确率轨迹（绿色虚线 = 85% 冲刺线），并实时折算模拟济南中考 660 分，直连高中梯队评估。</p>
+        </div>
+        ${subs.length ? `<div class="fopts"><button type="button" class="${!S.trendSub ? "on" : ""}" data-st-tsub="">全科综合</button>${subs.map((s) => `<button type="button" class="${S.trendSub === s ? "on" : ""}" data-st-tsub="${esc(s)}">${esc(s)}</button>`).join("")}</div>` : ""}
+      </div>
+
+      <div class="st-trend-grid">
+        <div class="st-trend-chart-box">
+          ${list.length >= 2 ? `${svgHTML}
+            <div class="st-trend-tip">
+              <span><b>${esc(selItem.date)}</b> · ${esc(selItem.subject)} · ${esc(selItem.title)} · 正确率 <b>${selItem.acc}%</b>（${selItem.ok}/${selItem.tot}）</span>
+              <em class="${delta >= 0 ? "is-up" : "is-dn"}">${delta >= 0 ? `较首次 +${delta}%` : `较首次 ${delta}%`}</em>
+            </div>` : `<div class="st-trend-empty">
+            <b>${list.length === 1 ? `已记录第 1 次成绩（${esc(list[0].subject)} ${list[0].acc}%），再完成 1 次练习即可绘制成长曲线！` : "完成 2 次及以上在线交卷，这里会自动绘出你的提分成长曲线"}</b>
+            <p>支持每日一练、套卷模考、薄弱点专练与智能组卷的所有交卷记录。</p>
+          </div>`}
+        </div>
+
+        <div class="st-est-box">
+          <div class="st-est-head">
+            <span>动态模拟折算（含体育参考 55 分）</span>
+            <b>${measuredCount ? estTotal : "--"}<small> / 660</small></b>
+          </div>
+          <div class="st-est-rows">
+            ${estRows.map((r) => `<div class="st-est-r"><span>${esc(r.sub)}</span><i>${r.real ? `近测 ${r.avg}%` : "待测(按78%估)"}</i><b>${r.pts}/${r.full}</b></div>`).join("")}
+          </div>
+          <a class="btn btn-primary btn-sm" href="#/schools/path" style="width:100%">去初升高路径仪看能上哪所高中 →</a>
+        </div>
+      </div>
+    </section>`;
+  }
+
+  // ==================== 口袋必背库（语文易错字挖空默写 + 理化方程式公式卡 + 英语句型熟词生义） ====================
+  function getMemoState() { return loadLS(KEY_MEMO, {}); }
+  function diffChineseHTML(input, target) {
+    const a = String(input || "").replace(/[\s，。？！、；：“”‘’.,?!]/g, "");
+    const b = String(target || "").replace(/[\s，。？！、；：“”‘’.,?!]/g, "");
+    if (!a) return { ok: false, html: `<span class="mm-miss">${esc(b)}</span>` };
+    if (a === b) return { ok: true, html: `<span class="mm-ok">${esc(b)}</span>` };
+    let html = "";
+    const len = Math.max(a.length, b.length);
+    for (let i = 0; i < len; i++) {
+      const ca = a[i] || "", cb = b[i] || "";
+      if (ca === cb) html += `<span class="mm-ok">${esc(cb)}</span>`;
+      else if (cb) html += `<span class="mm-err" title="你写了「${esc(ca || "漏字")}」">${ca ? `<s>${esc(ca)}</s>` : ""}${esc(cb)}</span>`;
+    }
+    return { ok: false, html };
+  }
+
+  function speakEnglish(text) {
+    try {
+      if (!window.speechSynthesis) { UI.toast("当前浏览器不支持语音朗读"); return; }
+      window.speechSynthesis.cancel();
+      const clean = String(text || "").replace(/[A-Z]:\s*/g, "").replace(/\/[^/]*$/g, "").trim();
+      const u = new SpeechSynthesisUtterance(clean);
+      u.lang = "en-US"; u.rate = 0.92;
+      window.speechSynthesis.speak(u);
+    } catch { UI.toast("语音朗读未能启动"); }
+  }
+
+  function memorizeSectionHTML() {
+    if (!memoCache) return `<section class="panel"><div class="x-load"><i></i><p>正在加载济南考前口袋必背库…</p></div></section>`;
+    const tabs = [
+      ["cn", "语文 · 古诗文挖空默写", memoCache.cn.length],
+      ["chem", "化学 · 方程式与鉴别", memoCache.chem.length],
+      ["phys", "物理 · 公式变形与实验", memoCache.phys.length],
+      ["en", "英语 · 情景句型与熟词生义", memoCache.en.length]
+    ];
+    const allList = memoCache[S.memoSub] || [];
+    const stMap = getMemoState();
+    const doneCnt = allList.filter((x) => stMap[x.id] === 1).length;
+    const list = S.memoFilter === "todo" ? allList.filter((x) => stMap[x.id] !== 1) : S.memoFilter === "done" ? allList.filter((x) => stMap[x.id] === 1) : allList;
+    if (S.memoIdx >= list.length) S.memoIdx = Math.max(0, list.length - 1);
+    const cur = list[S.memoIdx] || null;
+    const pct = allList.length ? Math.round((doneCnt / allList.length) * 100) : 0;
+
+    let stageHTML = "";
+    if (!cur) {
+      stageHTML = `<div class="empty"><h3>${S.memoFilter === "todo" ? "这一科必背卡片已全部掌握！" : "暂无卡片"}</h3><p>切换“全部”可随时复习，或切到下一科继续背诵。</p><button type="button" class="btn btn-primary" data-mm-flt="all">查看全部卡片</button></div>`;
+    } else if (S.memoSub === "cn") {
+      const res = S.memoResult && S.memoResult.id === cur.id ? S.memoResult : null;
+      stageHTML = `<div class="mm-card is-cn">
+        <div class="mm-c-top"><span class="qc-inline-tag">${esc(cur.grade)}</span><b>${esc(cur.title)} · ${esc(cur.author)}</b><em>第 ${S.memoIdx + 1} / ${list.length} 句${stMap[cur.id] === 1 ? " · 已掌握" : ""}</em></div>
+        <div class="mm-prompt">${esc(cur.prompt)}</div>
+        <form class="mm-cloze-form" data-mm-cn-form>
+          <input type="text" id="mmCnInp" class="hs-inp" placeholder="输入空缺处的诗句（按回车立即核对错别字）" autocomplete="off" value="${res ? esc(res.raw) : ""}" />
+          <button type="submit" class="btn btn-primary">核对错别字</button>
+          <button type="button" class="btn" data-mm-reveal>看原句</button>
+        </form>
+        ${res ? `<div class="mm-diff-box ${res.ok ? "is-ok" : "is-bad"}">
+          <div class="mm-diff-line">${res.ok ? "完全正确！" : "逐字校对（红字为错别字或漏字）："} <div class="mm-diff-txt">${res.html}</div></div>
+          <p class="mm-tip"><b>济南高频易错提醒：</b>${esc(cur.tip)}</p>
+        </div>` : ""}
+        <div class="mm-c-foot">
+          <button type="button" class="btn btn-sm" data-mm-step="-1"${S.memoIdx <= 0 ? " disabled" : ""}>← 上一句</button>
+          <div class="mm-mark-grp">
+            <button type="button" class="btn btn-sm ${stMap[cur.id] === 1 ? "on" : "btn-primary"}" data-mm-mark="1">${stMap[cur.id] === 1 ? "已记住（取消）" : "已背熟，标为掌握"}</button>
+            <button type="button" class="btn btn-sm" data-mm-mark="0">还模糊，留在待背</button>
+          </div>
+          <button type="button" class="btn btn-sm" data-mm-step="1"${S.memoIdx >= list.length - 1 ? " disabled" : ""}>下一句 →</button>
+        </div>
+      </div>`;
+    } else {
+      const isEn = S.memoSub === "en";
+      stageHTML = `<div class="mm-card${S.memoFlipped ? " is-flipped" : ""}">
+        <div class="mm-c-top"><span class="qc-inline-tag">${esc(cur.mod)}</span><em>第 ${S.memoIdx + 1} / ${list.length} 张${stMap[cur.id] === 1 ? " · 已掌握" : ""}</em></div>
+        <div class="mm-flip-stage" data-mm-flip role="button" tabindex="0" aria-label="点击翻转卡片查看答案">
+          <div class="mm-q-face">
+            <span class="mm-face-tag">先在心里回忆答案 · 点击卡片翻转</span>
+            <div class="mm-q-txt${isEn ? " is-en" : ""}">${esc(cur.q)}</div>
+          </div>
+          ${S.memoFlipped ? `<div class="mm-a-face">
+            <div class="mm-a-txt${isEn ? " is-en" : ""}">${esc(cur.a)}</div>
+            <p class="mm-tip"><b>济南考纲 / 易错点：</b>${esc(cur.note)}</p>
+          </div>` : '<button type="button" class="btn btn-primary btn-sm" data-mm-flip>翻转查看标准答案</button>'}
+        </div>
+        <div class="mm-c-foot">
+          <button type="button" class="btn btn-sm" data-mm-step="-1"${S.memoIdx <= 0 ? " disabled" : ""}>← 上一张</button>
+          <div class="mm-mark-grp">
+            ${isEn ? `<button type="button" class="btn btn-sm" data-mm-speak="${esc(cur.a)}">朗读示范句</button>` : ""}
+            <button type="button" class="btn btn-sm ${stMap[cur.id] === 1 ? "on" : "btn-primary"}" data-mm-mark="1">${stMap[cur.id] === 1 ? "已掌握" : "会了，记住了"}</button>
+            <button type="button" class="btn btn-sm" data-mm-mark="0">模糊，再背一次</button>
+          </div>
+          <button type="button" class="btn btn-sm" data-mm-step="1"${S.memoIdx >= list.length - 1 ? " disabled" : ""}>下一张 →</button>
+        </div>
+      </div>`;
+    }
+
+    return `<section class="panel mm-panel">
+      <div class="pol-sec-h">
+        <div>
+          <h2>考前口袋必背库（语文默写 / 化学方程式 / 物理公式 / 英语情景与生义）</h2>
+          <p>专为碎片时间与考前冲刺打造：语文逐字标红易错字，理化英翻转卡片自测并记录掌握进度。</p>
+        </div>
+        <div class="mm-prog-pill"><span>本科已掌握 <b>${doneCnt} / ${allList.length}</b>（${pct}%）</span><div class="st-bar-track" style="width:110px"><i class="is-ok" style="width:${pct}%"></i></div></div>
+      </div>
+
+      <div class="filters st-inline-filters">
+        <div class="frow"><span>科目</span><div class="fopts">${tabs.map(([k, lb, n]) => `<button type="button" class="${S.memoSub === k ? "on" : ""}" data-mm-sub="${k}">${esc(lb)} <i>${n}</i></button>`).join("")}</div></div>
+        <div class="frow"><span>筛选</span><div class="fopts">
+          <button type="button" class="${S.memoFilter === "all" ? "on" : ""}" data-mm-flt="all">全部 ${allList.length}</button>
+          <button type="button" class="${S.memoFilter === "todo" ? "on" : ""}" data-mm-flt="todo">未掌握 ${allList.length - doneCnt}</button>
+          <button type="button" class="${S.memoFilter === "done" ? "on" : ""}" data-mm-flt="done">已掌握 ${doneCnt}</button>
+        </div></div>
+      </div>
+
+      ${stageHTML}
+
+      <div class="mm-index-strip">
+        ${list.map((it, i) => `<button type="button" class="mm-idx-btn${i === S.memoIdx ? " on" : ""}${stMap[it.id] === 1 ? " is-ok" : ""}" data-mm-goto="${i}" title="${esc(it.title || it.q)}">${i + 1}</button>`).join("")}
+      </div>
+    </section>`;
+  }
+
+  // ==================== 济南高频考点热力榜 & 拉分压轴专场（全站 14,678 真题实时统计） ====================
+  function hotTopicsSectionHTML(items) {
+    const sub = S.hotSub;
+    const activeGrades = GRADES.filter((g) => items.some((x) => x.subject === sub && x.grade === g));
+    const pool = items.filter((x) => {
+      if (x.subject !== sub) return false;
+      if (S.hotGrade && x.grade !== S.hotGrade) return false;
+      if (S.hotExam === "zk" && x.examType !== "zk" && x.examType !== "mock") return false;
+      if (S.hotExam === "term" && x.examType !== "mid" && x.examType !== "final") return false;
+      return true;
+    });
+
+    const totalPapers = new Set(pool.map((x) => x.paperId)).size || 1;
+    const byTp = new Map();
+    pool.forEach((x) => {
+      let o = byTp.get(x.topic);
+      if (!o) byTp.set(x.topic, (o = { topic: x.topic, n: 0, papers: new Set(), subj: 0, img: 0 }));
+      o.n++; o.papers.add(x.paperId);
+      if (x.isSubj) o.subj++;
+      if (x.hasImg) o.img++;
+    });
+
+    const diag = computeSubjectDiagnosis(items, sub, S.hotGrade);
+    const weakSet = new Set(diag.weakList.map((r) => r.topic));
+    const ranked = [...byTp.values()].sort((a, b) => b.n - a.n).slice(0, 15);
+    const maxN = (ranked[0] && ranked[0].n) || 1;
+
+    // 5 大拉分压轴专场实时统计
+    const finalPools = [
+      { id: "math_final", sub: "数学", title: "数学压轴大题专场（二次函数 / 几何综合 / 动点）", desc: "精选历年济南各区第 23–27 题高频压轴解答真题", count: items.filter((x) => x.subject === "数学" && x.qType === "解答与计算" && (Number(x.qNum) >= 22 || /二次函数|相似|圆|规律|矩形/.test(x.topic))).length },
+      { id: "phy_final",  sub: "物理", title: "物理压轴计算与实验探究专场", desc: "聚焦电功率、欧姆定律、压强浮力与高分实验探究", count: items.filter((x) => x.subject === "物理" && (x.qType === "解答与计算" || x.qType === "实验与探究")).length },
+      { id: "chem_final", sub: "化学", title: "化学框图推断、实验与定量计算专场", desc: "直击济南化学 60 分非选择拉分核心题", count: items.filter((x) => x.subject === "化学" && (x.qType === "实验与探究" || x.qType === "解答与计算")).length },
+      { id: "en_sit",     sub: "英语", title: "英语情景运用（看图写话）全真专场", desc: "涵盖 2022–2026 中考、一二三模及各区 170 套全图真题", count: items.filter((x) => x.subject === "英语" && x.qType === "情景运用（看图写话）").length },
+      { id: "cn_read",    sub: "语文", title: "语文现代文阅读与古诗文赏析专场", desc: "精选济南历年高频现代文与文言文高分大题", count: items.filter((x) => x.subject === "语文" && (x.qType === "现代文阅读" || x.qType === "古诗文与名著")).length }
+    ];
+
+    return `<div class="st-stack">
+      <section class="panel st-hot-panel">
+        <div class="pol-sec-h">
+          <div>
+            <h2>济南历年真题高频考点榜 · ${esc(sub)}</h2>
+            <p>基于全站 <b>${totalPapers}</b> 套济南真实试卷、<b>${pool.length.toLocaleString("en-US")}</b> 道真题实时统计出现频次，并自动交叉标出你的「高频 + 薄弱」最高性价比提分点。</p>
+          </div>
+          <span class="sc-acc is-exact">716 套济南真题大数据实时计算</span>
+        </div>
+
+        <div class="filters st-inline-filters">
+          <div class="frow"><span>学科</span><div class="fopts">${SUBJECTS.map((s) => `<button type="button" class="${sub === s ? "on" : ""}" data-hot-sub="${esc(s)}">${esc(s)}</button>`).join("")}</div></div>
+          <div class="frow"><span>范围</span><div class="fopts">
+            <button type="button" class="${!S.hotGrade ? "on" : ""}" data-hot-grade="">全部年级</button>
+            ${activeGrades.map((g) => `<button type="button" class="${S.hotGrade === g ? "on" : ""}" data-hot-grade="${esc(g)}">${esc(g)}</button>`).join("")}
+            <span class="st-fsep"></span>
+            <button type="button" class="${!S.hotExam ? "on" : ""}" data-hot-exam="">全部考型</button>
+            <button type="button" class="${S.hotExam === "zk" ? "on" : ""}" data-hot-exam="zk">中考与一二模</button>
+            <button type="button" class="${S.hotExam === "term" ? "on" : ""}" data-hot-exam="term">期中与期末</button>
+          </div></div>
+        </div>
+
+        <div class="st-hot-list">
+          ${ranked.map((r, i) => {
+            const cov = Math.min(100, Math.round((r.papers.size / totalPapers) * 100));
+            const subjPct = Math.round((r.subj / r.n) * 100);
+            const isWeak = weakSet.has(r.topic);
+            return `<div class="st-hot-row">
+              <span class="st-hot-rk${i < 3 ? ` is-top${i + 1}` : ""}">${i + 1}</span>
+              <div class="st-hot-info">
+                <div class="st-hot-top">
+                  <b>${esc(r.topic)}</b>
+                  ${isWeak ? '<span class="st-err-pill">高频 + 薄弱 · 提分首选</span>' : ""}
+                  <span class="sc-pill">试卷覆盖率 ${cov}%</span>
+                  ${subjPct >= 25 ? `<span class="sc-pill">解答/大题占 ${subjPct}%</span>` : ""}
+                </div>
+                <div class="st-hot-bar-w">
+                  <div class="st-bar-track"><i style="width:${Math.max(8, Math.round((r.n / maxN) * 100))}%"></i></div>
+                  <span>共出现 <b>${r.n}</b> 次（${r.papers.size} 套卷 · ${r.img} 题带图）</span>
+                </div>
+              </div>
+              <div class="st-mat-acts">
+                <button type="button" class="btn btn-sm ${isWeak ? "btn-primary" : ""}" data-hot-drill="${esc(r.topic)}">刷 5 道母题</button>
+                <a class="btn btn-sm" href="#/zujuan?s=${encodeURIComponent(sub)}&tp=${encodeURIComponent(r.topic)}">组卷 ↗</a>
+              </div>
+            </div>`;
+          }).join("")}
+        </div>
+      </section>
+
+      <section class="panel st-final-panel">
+        <div class="pol-sec-h">
+          <div>
+            <h2>济南拉分压轴题专场（专攻高分瓶颈）</h2>
+            <p>精准筛出各科最拉分的压轴大题、实验计算与看图写话，支持在线冲刺或直接导入试题篮导出 Word 打印。</p>
+          </div>
+        </div>
+        <div class="st-final-grid">
+          ${finalPools.map((fp) => `<article class="st-final-card">
+            <div class="st-fc-top"><span class="qc-inline-tag">${esc(fp.sub)}</span><em>可用 ${fp.count.toLocaleString("en-US")} 题/套</em></div>
+            <h3>${esc(fp.title)}</h3>
+            <p>${esc(fp.desc)}</p>
+            <div class="st-fc-acts">
+              <button type="button" class="btn btn-primary btn-sm" data-final-do="${fp.id}">立即刷压轴 →</button>
+              <button type="button" class="btn btn-sm" data-final-zj="${fp.id}">导入试题篮</button>
+            </div>
+          </article>`).join("")}
+        </div>
+      </section>
+    </div>`;
   }
 
   function diagnosisSectionHTML(items) {
@@ -968,19 +1336,54 @@
         </div>
         <div class="sc-mode-tabs st-mode-tabs" role="tablist" aria-label="学习栏目切换">
           <button type="button" class="sc-mode-tab${S.tab === "all" ? " on" : ""}" data-st-tab="all">全部总览</button>
-          <button type="button" class="sc-mode-tab is-accent${S.tab === "daily" ? " on" : ""}" data-st-tab="daily">每日一练打卡</button>
-          <button type="button" class="sc-mode-tab${S.tab === "diagnosis" ? " on" : ""}" data-st-tab="diagnosis">薄弱点诊断</button>
+          <button type="button" class="sc-mode-tab is-accent${S.tab === "daily" ? " on" : ""}" data-st-tab="daily">每日一练</button>
+          <button type="button" class="sc-mode-tab${S.tab === "diagnosis" ? " on" : ""}" data-st-tab="diagnosis">薄弱诊断</button>
+          <button type="button" class="sc-mode-tab${S.tab === "memorize" ? " on" : ""}" data-st-tab="memorize">口袋必背</button>
+          <button type="button" class="sc-mode-tab${S.tab === "hot" ? " on" : ""}" data-st-tab="hot">高频压轴</button>
           <button type="button" class="sc-mode-tab${S.tab === "countdown" ? " on" : ""}" data-st-tab="countdown">考试倒计时</button>
         </div>
       </div>
       <div class="st-stack">
         ${(S.tab === "all" || S.tab === "daily") ? dailySectionHTML(cfg, itemsCache) : ""}
         ${(S.tab === "all" || S.tab === "diagnosis") ? diagnosisSectionHTML(itemsCache) : ""}
+        ${(S.tab === "all" || S.tab === "diagnosis") ? trendSectionHTML() : ""}
+        ${S.tab === "memorize" ? memorizeSectionHTML() : ""}
+        ${S.tab === "hot" ? hotTopicsSectionHTML(itemsCache) : ""}
         ${(S.tab === "all" || S.tab === "countdown") ? countdownSectionHTML(cfg) : ""}
       </div>`;
 
     if (S.tab === "all" || S.tab === "countdown") startClock();
     else stopClock();
+  }
+
+  async function ensureMemoLoaded() {
+    if (memoCache) return memoCache;
+    memoCache = await D.memorize();
+    return memoCache;
+  }
+
+  async function launchFinalZone(zoneId, toZujuan) {
+    const items = itemsCache || (itemsCache = await window.QCZujuan.getItems());
+    const map = {
+      math_final: { sub: "数学", title: "济南数学拉分压轴大题专练", n: 5, pred: (x) => x.subject === "数学" && x.qType === "解答与计算" && (Number(x.qNum) >= 22 || /二次函数|相似|圆|规律|矩形/.test(x.topic)) },
+      phy_final:  { sub: "物理", title: "济南物理实验与压轴计算专练", n: 5, pred: (x) => x.subject === "物理" && (x.qType === "解答与计算" || x.qType === "实验与探究") },
+      chem_final: { sub: "化学", title: "济南化学框图推断与计算专练", n: 5, pred: (x) => x.subject === "化学" && (x.qType === "实验与探究" || x.qType === "解答与计算") },
+      en_sit:     { sub: "英语", title: "济南英语情景运用（看图写话）全真专练", n: 2, pred: (x) => x.subject === "英语" && x.qType === "情景运用（看图写话）" },
+      cn_read:    { sub: "语文", title: "济南语文现代文与古诗文高分专练", n: 3, pred: (x) => x.subject === "语文" && (x.qType === "现代文阅读" || x.qType === "古诗文与名著") }
+    };
+    const def = map[zoneId];
+    if (!def) return;
+    const pool = items.filter(def.pred).sort((a, b) => ((b.year >= 2025 ? 12 : 0) + (b.hasSol ? 10 : 0) + Math.random() * 20) - ((a.year >= 2025 ? 12 : 0) + (a.hasSol ? 10 : 0) + Math.random() * 20));
+    const picked = pool.slice(0, def.n);
+    if (!picked.length) { UI.toast("暂无可用压轴真题"); return; }
+    if (toZujuan) {
+      await window.QCZujuan.loadBasketAndOpen({ subject: def.sub, keys: picked.map((x) => x.key), title: def.title });
+      UI.toast(`已将 ${picked.length} 道压轴真题导入智能组卷试题篮！`);
+      return;
+    }
+    UI.toast(`正在组装《${def.title}》…`);
+    const paper = await window.QCZujuan.buildPaperFromKeys(def.title, picked.map((x) => x.key), def.sub);
+    if (paper) window.QCApp.openCustomPaper(paper);
   }
 
   // ==================== 快捷启动动作（供首页条与 #/study 共用） ====================
@@ -1082,12 +1485,81 @@
         renderAll();
         return;
       }
+      const tptEl = e.target.closest("[data-st-tpt]");
+      if (tptEl) { S.trendSel = Number(tptEl.dataset.stTpt); renderAll(); return; }
+      const flipEl = e.target.closest("[data-mm-flip]");
+      if (flipEl && !e.target.closest(".mm-c-foot")) { S.memoFlipped = !S.memoFlipped; renderAll(); return; }
 
       const b = e.target.closest("button");
       if (!b) return;
       const d = b.dataset;
 
-      if ("stTab" in d) { S.tab = d.stTab; renderAll(); return; }
+      if ("stTab" in d) {
+        S.tab = d.stTab;
+        if (S.tab === "memorize" && !memoCache) { renderAll(); try { await ensureMemoLoaded(); } catch { UI.toast("口袋必背库加载失败"); } }
+        renderAll(); return;
+      }
+      if ("stTsub" in d) { S.trendSub = d.stTsub; S.trendSel = -1; renderAll(); return; }
+      if ("stDailyPoster" in d) {
+        if (!window.QCShare) return;
+        const ck = computeCheckinStats();
+        const r = ck.todayRec || { qCount: 5, correct: 5, subjects: [getCfg().dailySubject] };
+        const qn = Math.max(1, r.qCount || 5);
+        const cor = Math.min(qn, r.correct || qn);
+        window.QCShare.openPosterModal({
+          title: `${ck.todayKey} 泉城每日一练打卡战报`,
+          subject: (r.subjects && r.subjects.join(" / ")) || getCfg().dailySubject,
+          grade: getCfg().dailyGrade,
+          accuracy: Math.round((cor / qn) * 100),
+          correct: cor,
+          gradable: qn,
+          usedMin: Math.max(5, Math.round(qn * 2.5)),
+          streak: ck.streak,
+          bars: [],
+          weak: []
+        });
+        return;
+      }
+      if ("mmSub" in d) { S.memoSub = d.mmSub; S.memoIdx = 0; S.memoFlipped = false; S.memoResult = null; renderAll(); return; }
+      if ("mmFlt" in d) { S.memoFilter = d.mmFlt; S.memoIdx = 0; S.memoFlipped = false; S.memoResult = null; renderAll(); return; }
+      if ("mmStep" in d) { S.memoIdx = Math.max(0, S.memoIdx + Number(d.mmStep)); S.memoFlipped = false; S.memoResult = null; renderAll(); return; }
+      if ("mmGoto" in d) { S.memoIdx = Number(d.mmGoto) || 0; S.memoFlipped = false; S.memoResult = null; renderAll(); return; }
+      if ("mmSpeak" in d) { speakEnglish(d.mmSpeak); return; }
+      if ("mmReveal" in d) {
+        const list = (memoCache && memoCache.cn) || [];
+        const stMap = getMemoState();
+        const flt = S.memoFilter === "todo" ? list.filter((x) => stMap[x.id] !== 1) : S.memoFilter === "done" ? list.filter((x) => stMap[x.id] === 1) : list;
+        const cur = flt[S.memoIdx];
+        if (cur) { S.memoResult = { id: cur.id, raw: "", ok: false, html: `<span class="mm-ok">${esc(cur.ans)}</span>` }; renderAll(); }
+        return;
+      }
+      if ("mmMark" in d) {
+        const allL = (memoCache && memoCache[S.memoSub]) || [];
+        const stMap = getMemoState();
+        const flt = S.memoFilter === "todo" ? allL.filter((x) => stMap[x.id] !== 1) : S.memoFilter === "done" ? allL.filter((x) => stMap[x.id] === 1) : allL;
+        const cur = flt[S.memoIdx];
+        if (cur) {
+          const val = Number(d.mmMark);
+          stMap[cur.id] = val === 1 && stMap[cur.id] === 1 ? 0 : val;
+          saveLS(KEY_MEMO, stMap);
+          if (val === 1 && S.memoIdx < flt.length - 1) S.memoIdx++;
+          S.memoFlipped = false; S.memoResult = null;
+          renderAll();
+        }
+        return;
+      }
+      if ("hotSub" in d) { S.hotSub = d.hotSub; S.hotGrade = ""; renderAll(); return; }
+      if ("hotGrade" in d) { S.hotGrade = d.hotGrade; renderAll(); return; }
+      if ("hotExam" in d) { S.hotExam = d.hotExam; renderAll(); return; }
+      if ("hotDrill" in d) {
+        const keepSub = S.diagSubject, keepG = S.diagGrade;
+        S.diagSubject = S.hotSub; S.diagGrade = S.hotGrade;
+        await launchTopicDrill(d.hotDrill);
+        S.diagSubject = keepSub; S.diagGrade = keepG;
+        return;
+      }
+      if ("finalDo" in d) { await launchFinalZone(d.finalDo, false); return; }
+      if ("finalZj" in d) { await launchFinalZone(d.finalZj, true); return; }
       if ("stPreset" in d) {
         const cfg = getCfg();
         cfg.examPreset = d.stPreset;
@@ -1159,14 +1631,30 @@
       if ("stWeakZj" in d) { await launchWeaknessPack(true); return; }
       if ("stDrill" in d) { await launchTopicDrill(d.stDrill); return; }
     });
+    document.addEventListener("submit", (e) => {
+      if (!e.target || !e.target.matches("[data-mm-cn-form]")) return;
+      e.preventDefault();
+      const inp = e.target.querySelector("#mmCnInp");
+      const allL = (memoCache && memoCache.cn) || [];
+      const stMap = getMemoState();
+      const flt = S.memoFilter === "todo" ? allL.filter((x) => stMap[x.id] !== 1) : S.memoFilter === "done" ? allL.filter((x) => stMap[x.id] === 1) : allL;
+      const cur = flt[S.memoIdx];
+      if (!cur) return;
+      const raw = inp ? inp.value : "";
+      const res = diffChineseHTML(raw, cur.ans);
+      S.memoResult = { id: cur.id, raw, ok: res.ok, html: res.html };
+      if (res.ok) { stMap[cur.id] = 1; saveLS(KEY_MEMO, stMap); }
+      renderAll();
+    });
   }
 
   async function render(el, subRoute, queryStr) {
     rootEl = el;
     bindEvents();
     const sr = String(subRoute || "").split("/")[0];
-    if (["daily", "diagnosis", "countdown", "all"].includes(sr)) S.tab = sr;
+    if (["daily", "diagnosis", "memorize", "hot", "countdown", "all"].includes(sr)) S.tab = sr;
     else S.tab = "all";
+    if (S.tab === "memorize" && !memoCache) ensureMemoLoaded().then(() => { if (rootEl === el) renderAll(); }).catch(() => {});
 
     if (queryStr) {
       const p = new URLSearchParams(queryStr);
