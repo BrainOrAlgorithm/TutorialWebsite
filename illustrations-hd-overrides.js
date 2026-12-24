@@ -13154,4 +13154,56 @@
   setImg('v-gx9acm26-q17',   'assets/papers/jn-9-chem-a-gaoxin-mid-2026/q17.png',   '第17题图：两组分混合物含量测定思维模型、分离液态空气微观示意图、拉瓦锡汞测氧（图1）、红磷测氧装置与氧气含量曲线（图2、图3）及铜粉测氧装置（图4）', 660);
   setImg('v-gx9acm26-q18',   'assets/papers/jn-9-chem-a-gaoxin-mid-2026/q18.png',   '第18题图：实验室气体制备与收集装置A～E、简易供氧器（图1）与洗气瓶对比（图2）、研究物质组成的化合/分解思路图及U形管电解水与氢气/硫粉燃烧装置', 660);
   setImg('v-gx9acm26-q20',   'assets/papers/jn-9-chem-a-gaoxin-mid-2026/q20.png',   '第20题图：卢瑟福α粒子散射实验装置（图1）与不同偏转角度粒子数量统计曲线（图2），以及洗气瓶吸收CO₂称量示意图', 640);
+
+  // =========================================================================
+  // Paper #726: 2025年11月济南市长清区八年级上学期期中数学真题卷（2025-2026学年）
+  // 15幅纯白底无水印原卷精裁配图 (jn-8-math-a-changqing-mid-2025)
+  // =========================================================================
+  setImg('math8a_changqing_mid_25_q7',   'assets/papers/jn-8-math-a-changqing-mid-2025/q7.png',   '第7题图：数轴上直角三角形OBC绕原点O旋转至点A示意图', 360);
+  setImg('math8a_changqing_mid_25_q8',   'assets/papers/jn-8-math-a-changqing-mid-2025/q8.png',   '第8题图：一次函数y=kx+b经过第一、二、三象限的图象', 180);
+  setImg('math8a_changqing_mid_25_q8_a', 'assets/papers/jn-8-math-a-changqing-mid-2025/q8_a.png', '第8题选项A图：直线经过第一、二、三象限', 160);
+  setImg('math8a_changqing_mid_25_q8_b', 'assets/papers/jn-8-math-a-changqing-mid-2025/q8_b.png', '第8题选项B图：直线经过第一、三、四象限', 160);
+  setImg('math8a_changqing_mid_25_q8_c', 'assets/papers/jn-8-math-a-changqing-mid-2025/q8_c.png', '第8题选项C图：直线经过第一、二、四象限', 160);
+  setImg('math8a_changqing_mid_25_q8_d', 'assets/papers/jn-8-math-a-changqing-mid-2025/q8_d.png', '第8题选项D图：直线经过第二、三、四象限', 160);
+  setImg('math8a_changqing_mid_25_q9',   'assets/papers/jn-8-math-a-changqing-mid-2025/q9.png',   '第9题图：杆秤杠杆结构与提钮、秤钩、秤砣示意图', 480);
+  setImg('math8a_changqing_mid_25_q10',  'assets/papers/jn-8-math-a-changqing-mid-2025/q10.png',  '第10题图：等腰直角三角形ABC与半角45度及外点F几何图', 260);
+  setImg('math8a_changqing_mid_25_q13',  'assets/papers/jn-8-math-a-changqing-mid-2025/q13.png',  '第13题图：红军长征路线网格坐标示意图（标有吴起镇会师、会宁会师、瑞金等）', 290);
+  setImg('math8a_changqing_mid_25_q14',  'assets/papers/jn-8-math-a-changqing-mid-2025/q14.png',  '第14题图：一次函数y=-3/4x+3与x轴交于A、y轴交于B及动点C连线BC图', 260);
+  setImg('math8a_changqing_mid_25_q15',  'assets/papers/jn-8-math-a-changqing-mid-2025/q15.png',  '第15题图：坐标系中矩形递推与过原点直线l1、l2、l3规律示意图', 310);
+  setImg('math8a_changqing_mid_25_q19',  'assets/papers/jn-8-math-a-changqing-mid-2025/q19.png',  '第19题图：平面直角坐标系网格中的三角形ABC及对称轴直线l（x=-1）', 320);
+  setImg('math8a_changqing_mid_25_q22',  'assets/papers/jn-8-math-a-changqing-mid-2025/q22.png',  '第22题图：放风筝情境插图与测量风筝离地垂直高度AD的直角三角形抽象模型', 420);
+  setImg('math8a_changqing_mid_25_q23',  'assets/papers/jn-8-math-a-changqing-mid-2025/q23.png',  '第23题图：用于绘制函数y=|x|-2图象的平面直角坐标系网格图', 330);
+  setImg('math8a_changqing_mid_25_q25',  'assets/papers/jn-8-math-a-changqing-mid-2025/q25.png',  '第25题图：直线y=-2x+8与直线y=kx交于点C及竖直线段MN示意图', 220);
+
+  // =========================================================================
+  // Paper #727: 2026年11月济南市章丘区七年级（上）期中数学真题卷（2026-2027学年）
+  // 27幅纯白底无水印原卷精裁配图 (jn-7-math-a-zhangqiu-mid-2026)
+  // =========================================================================
+  setImg('math7a_zhangqiu_mid_26_q2_a', 'assets/papers/jn-7-math-a-zhangqiu-mid-2026/q2_a.png', '第2题选项A：直线MN与射线QP示意图', 165);
+  setImg('math7a_zhangqiu_mid_26_q2_b', 'assets/papers/jn-7-math-a-zhangqiu-mid-2026/q2_b.png', '第2题选项B：射线MN与线段PQ示意图', 165);
+  setImg('math7a_zhangqiu_mid_26_q2_c', 'assets/papers/jn-7-math-a-zhangqiu-mid-2026/q2_c.png', '第2题选项C：线段MN与射线PQ示意图', 165);
+  setImg('math7a_zhangqiu_mid_26_q2_d', 'assets/papers/jn-7-math-a-zhangqiu-mid-2026/q2_d.png', '第2题选项D：线段MN与射线QP示意图', 165);
+  setImg('math7a_zhangqiu_mid_26_q4_stem', 'assets/papers/jn-7-math-a-zhangqiu-mid-2026/q4_stem.png', '第4题图：顶面为圆、正面为三角形、右面为正方形的正方体示意图', 150);
+  setImg('math7a_zhangqiu_mid_26_q4_a', 'assets/papers/jn-7-math-a-zhangqiu-mid-2026/q4_a.png', '第4题选项A：正方体展开图（三角形与正方形相对）', 160);
+  setImg('math7a_zhangqiu_mid_26_q4_b', 'assets/papers/jn-7-math-a-zhangqiu-mid-2026/q4_b.png', '第4题选项B：正方体展开图（圆与三角形相对）', 160);
+  setImg('math7a_zhangqiu_mid_26_q4_c', 'assets/papers/jn-7-math-a-zhangqiu-mid-2026/q4_c.png', '第4题选项C：正方体展开图（圆居中、正方形居右、三角形居下朝上）', 160);
+  setImg('math7a_zhangqiu_mid_26_q4_d', 'assets/papers/jn-7-math-a-zhangqiu-mid-2026/q4_d.png', '第4题选项D：正方体展开图（三角形与圆相对）', 160);
+  setImg('math7a_zhangqiu_mid_26_q5', 'assets/papers/jn-7-math-a-zhangqiu-mid-2026/q5.png', '第5题图：数轴上标有A、B、C、D四个点的位置示意图', 310);
+  setImg('math7a_zhangqiu_mid_26_q8', 'assets/papers/jn-7-math-a-zhangqiu-mid-2026/q8.png', '第8题图：带中点小圆孔M、N的两根木条AB与CD示意图', 560);
+  setImg('math7a_zhangqiu_mid_26_q9', 'assets/papers/jn-7-math-a-zhangqiu-mid-2026/q9.png', '第9题图：数轴上点c、a、0、b位置示意图', 360);
+  setImg('math7a_zhangqiu_mid_26_q10_stem', 'assets/papers/jn-7-math-a-zhangqiu-mid-2026/q10_stem.png', '第10题图：图1古代“上二下五”算盘结构图（档、框、梁）与图2十六进制数(61)16示意图', 360);
+  setImg('math7a_zhangqiu_mid_26_q10_a', 'assets/papers/jn-7-math-a-zhangqiu-mid-2026/q10_a.png', '第10题选项A：算盘两档表示十六进制数(50)16示意图', 140);
+  setImg('math7a_zhangqiu_mid_26_q10_b', 'assets/papers/jn-7-math-a-zhangqiu-mid-2026/q10_b.png', '第10题选项B：算盘两档表示十六进制数(80)16示意图', 140);
+  setImg('math7a_zhangqiu_mid_26_q10_c', 'assets/papers/jn-7-math-a-zhangqiu-mid-2026/q10_c.png', '第10题选项C：算盘两档表示十六进制数(58)16示意图', 140);
+  setImg('math7a_zhangqiu_mid_26_q10_d', 'assets/papers/jn-7-math-a-zhangqiu-mid-2026/q10_d.png', '第10题选项D：算盘两档表示左档8、右档6示意图', 140);
+  setImg('math7a_zhangqiu_mid_26_q11', 'assets/papers/jn-7-math-a-zhangqiu-mid-2026/q11.png', '第11题图：标有2、3、4、x、y的“1-3-2”型正方体展开图', 200);
+  setImg('math7a_zhangqiu_mid_26_q13', 'assets/papers/jn-7-math-a-zhangqiu-mid-2026/q13.png', '第13题图：线段AB延长线上点C及AC中点M示意图', 300);
+  setImg('math7a_zhangqiu_mid_26_q14', 'assets/papers/jn-7-math-a-zhangqiu-mid-2026/q14.png', '第14题图：边长为a的正方形ABCD及阴影四边形示意图（右上空白直角边为4和b）', 210);
+  setImg('math7a_zhangqiu_mid_26_q15', 'assets/papers/jn-7-math-a-zhangqiu-mid-2026/q15.png', '第15题图：图1至图4数轴上下方块规律排列示意图', 560);
+  setImg('math7a_zhangqiu_mid_26_q17', 'assets/papers/jn-7-math-a-zhangqiu-mid-2026/q17.png', '第17题图：9个小立方块搭成的几何体及从正面看、从左面看、从上面看三组4×4空白虚线方格图', 580);
+  setImg('math7a_zhangqiu_mid_26_q18', 'assets/papers/jn-7-math-a-zhangqiu-mid-2026/q18.png', '第18题图：标有整数-6至6的数轴示意图', 520);
+  setImg('math7a_zhangqiu_mid_26_q20', 'assets/papers/jn-7-math-a-zhangqiu-mid-2026/q20.png', '第20题图：线段AB上依次标有点D、E、C的示意图', 320);
+  setImg('math7a_zhangqiu_mid_26_q23', 'assets/papers/jn-7-math-a-zhangqiu-mid-2026/q23.png', '第23题图：长方形ABCD（BC=3cm，CD=4cm）示意图', 180);
+  setImg('math7a_zhangqiu_mid_26_q24', 'assets/papers/jn-7-math-a-zhangqiu-mid-2026/q24.png', '第24题图：图1与图2边长为1的正方形逐次对半分割示意图', 480);
+  setImg('math7a_zhangqiu_mid_26_q25', 'assets/papers/jn-7-math-a-zhangqiu-mid-2026/q25.png', '第25题图：图1（A、E、C、B）、图2（M、N）及图3与备用图（A=-40、B=60与向左运动的P）数轴组合图', 600);
 })();
