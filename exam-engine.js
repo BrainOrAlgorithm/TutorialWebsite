@@ -2286,15 +2286,17 @@
 
   // ==================== 下载试卷 ====================
   function openExportModal(paperId) {
-    const paper = window.QCData.get(paperId) || engineState.paper;
+    const isObj = paperId && typeof paperId === "object" && Array.isArray(paperId.sections);
+    const paper = isObj ? paperId : (window.QCData.get(paperId) || engineState.paper);
     if (!paper) return;
     engineState.exportPaperId = paper.id;
+    engineState.exportPaperObj = isObj ? paper : null;
     const modal = document.getElementById("exportModal");
     const sub = document.getElementById("exportModalSubtitle");
     const wrongBtn = document.getElementById("exportWrongBtn");
     if (sub) sub.textContent = cleanPaperTitle(paper.title);
     if (wrongBtn) {
-      const prog = loadPaperProgress(paper.id);
+      const prog = isObj ? null : loadPaperProgress(paper.id);
       wrongBtn.classList.toggle("hidden", !(prog && prog.submitted && prog.correctCount < (prog.gradableCount === undefined ? prog.totalCount : prog.gradableCount)));
     }
     modal.classList.remove("hidden");
@@ -2410,11 +2412,12 @@
   function asPaper(paper, f) { const keep = engineState.paper; engineState.paper = paper; try { return f(); } finally { engineState.paper = keep; } }
 
   async function downloadPaperWord(paperOrId, mode) {
+    const isObj = paperOrId && typeof paperOrId === "object" && Array.isArray(paperOrId.sections);
     const pid = typeof paperOrId === "string" ? paperOrId : paperOrId && paperOrId.id;
     UI.toast("正在生成 Word，请稍等");
-    let paper = engineState.paper && engineState.paper.id === pid ? engineState.paper : null;
+    let paper = isObj ? paperOrId : (engineState.paper && engineState.paper.id === pid ? engineState.paper : null);
     try { if (!paper) paper = await window.QCData.load(pid); await loadDocx(); } catch { UI.toast("没有加载出来，请检查网络后再试"); return; }
-    const cur = engineState.paper && engineState.paper.id === paper.id, saved = cur ? null : loadPaperProgress(paper.id);
+    const cur = !isObj && engineState.paper && engineState.paper.id === paper.id, saved = (cur || isObj) ? null : loadPaperProgress(paper.id);
     const html = asPaper(paper, () => docPaper(paper, mode, cur ? engineState.answers : (saved && saved.answers) || {}, cur ? engineState.selfMarks : (saved && saved.selfMarks) || {}));
     const kind = docKind(paper, mode);
     try { await window.QCDocx.save(html, cleanPaperTitle(paper.title), kind); } catch { UI.toast("Word 没有生成出来，请再试一次"); return; }
@@ -2444,7 +2447,7 @@
     if (!e.target || !e.target.closest) return;
     if (e.target.closest("#closeExportModal") || e.target.id === "exportModal") closeExportModal();
     const b = e.target.closest("[data-export-mode]");
-    if (b) { closeExportModal(); downloadPaperWord(engineState.exportPaperId || engineState.paper, b.dataset.exportMode); }
+    if (b) { const obj = engineState.exportPaperObj; engineState.exportPaperObj = null; closeExportModal(); downloadPaperWord(obj || engineState.exportPaperId || engineState.paper, b.dataset.exportMode); }
   });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeExportModal(); });
 
@@ -2460,7 +2463,7 @@
   window.QuanchengExamEngine = {
     renderAnswerFor,
     getPaperProvenance, openPaper, openVirtual, closePaper, refreshIfOpen, getCurrentPaper, openPaperAt,
-    downloadPaperWord, downloadWrongBookWord, loadDocx, wordHTML: (paper, mode) => asPaper(paper, () => docPaper(paper, mode, {}, {})), openExportModal, getPaperMetaCounts, loadPaperProgress,
+    downloadPaperWord, downloadWrongBookWord, loadDocx, loadKatex, wordHTML: (paper, mode) => asPaper(paper, () => docPaper(paper, mode, {}, {})), openExportModal, getPaperMetaCounts, loadPaperProgress,
     getWrongBook, saveWrongBook, removeWrongItem, clearWrongBook, getIllustrationSVG, openZoomModal,
     renderRichText, cleanPaperTitle, ICO,
     getPrefs: () => engineState.prefs,
