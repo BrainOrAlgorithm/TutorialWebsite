@@ -2039,13 +2039,16 @@
       if (p.has("s") && SUBJECTS.includes(p.get("s"))) { S.diagSubject = p.get("s"); S.activeMod = ""; }
       if (p.has("g") && GRADES.includes(p.get("g"))) S.diagGrade = p.get("g");
       if (p.has("pk")) {
-        const parts = String(p.get("pk") || "").split("-").map((n) => parseInt(n, 10));
+        const rawPk = String(p.get("pk") || "");
+        const parts = rawPk.split("-").map((n) => parseInt(n, 10));
         if (parts.length >= 3 && !parts.some(Number.isNaN)) {
           const pkG = GRADES[parts[0]] || "九年级";
           const pkS = SUBJECTS[parts[1]] || "数学";
           const peerAcc = Math.max(0, Math.min(100, parts[2]));
           const peerStreak = Math.max(1, Math.min(999, parts[3] || 1));
-          S.pkChallenge = { grade: pkG, subject: pkS, peerAcc, peerStreak, myAcc: null, finished: false };
+          if (!S.pkChallenge || S.pkChallenge.raw !== rawPk) {
+            S.pkChallenge = { raw: rawPk, grade: pkG, subject: pkS, peerAcc, peerStreak, myAcc: null, finished: false };
+          }
           const cfg = getCfg();
           cfg.dailyGrade = pkG;
           cfg.dailySubject = pkS;

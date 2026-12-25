@@ -926,7 +926,7 @@
       <div class="sh-mode-tabs" role="tablist" aria-label="切换海报风格">
         <button type="button" class="${style === "progress" ? "on" : ""}" data-ps-style="progress">打卡成长战报</button>
         <button type="button" class="${style === "pk" ? "on" : ""}" data-ps-style="pk">同桌 PK 挑战书</button>
-        <button type="button" class="${style === "cert" ? "on" : ""}" data-ps-style="cert">${certOk ? "金色荣誉证书" : "荣誉证书（预览）"}</button>
+        <button type="button" class="${style === "cert" ? "on" : ""}" data-ps-style="cert">${certOk ? "金色荣誉证书" : "荣誉证书预览"}</button>
       </div>
       <div class="sh-poster-prev"><img id="qcPosterImg" src="${url}" alt="泉城题库飞速进步朋友圈打卡海报" /></div>
       <div class="sh-qr-hint" id="qcPosterHint">${hintHtmlOf()}</div>
