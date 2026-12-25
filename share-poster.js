@@ -106,7 +106,7 @@
       const ac = v[6];
       for (let i = 0; i < ac.length; i++) for (let j = 0; j < ac.length; j++) {
         const r = ac[i], c = ac[j];
-        if (isFn[r][c]) continue;
+        if ((r <= 8 && c <= 8) || (r <= 8 && c >= size - 8) || (r >= size - 8 && c <= 8)) continue;
         for (let dr = -2; dr <= 2; dr++) for (let dc = -2; dc <= 2; dc++) setFn(r + dr, c + dc, Math.max(Math.abs(dr), Math.abs(dc)) !== 1);
       }
       for (let i = 0; i <= 8; i++) { if (!isFn[8][i]) setFn(8, i, 0); if (!isFn[i][8]) setFn(i, 8, 0); }
