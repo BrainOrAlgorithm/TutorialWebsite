@@ -1,0 +1,1 @@
+QCData.vis({"cn8b_hy_fin_25_poster":"<img src=\"assets/exams/cn8b-hy-fin-25/q4_5_poster.webp\" width=\"840\" height=\"920\" alt=\"“人与自然，和谐之美”主题宣传海报：上方为相互紧握的手环绕中国版图与树木房屋，下方为林立的城市楼宇\" loading=\"lazy\" decoding=\"async\">"},{});
