@@ -8,6 +8,28 @@
   const WRONG_BOOK_KEY = "quancheng_wrong_book_v1";
   const FAV_Q_KEY = "quancheng_fav_q_v1";
   const PREFS_KEY = "quancheng_exam_prefs_v1";
+  const HISTORY_LOG_KEY = "quancheng_history_log_v1";
+
+  function getHistoryLog() {
+    const list = loadJSON(HISTORY_LOG_KEY, []);
+    return Array.isArray(list) ? list : [];
+  }
+
+  function saveHistoryLog(list) {
+    saveJSON(HISTORY_LOG_KEY, Array.isArray(list) ? list.slice(0, 500) : []);
+  }
+
+  function appendHistoryLog(entry) {
+    if (!entry) return;
+    const list = getHistoryLog();
+    const row = Object.assign({
+      id: `h_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
+      updatedAt: Date.now()
+    }, entry);
+    list.unshift(row);
+    saveHistoryLog(list);
+    return row;
+  }
 
   function loadJSON(key, fallback) {
     try {
@@ -2477,6 +2499,35 @@
     stopSpeech();
     pauseListeningAudio();
     recordWrongQuestions(paper, undefined, undefined, true);
+    if (paper && paper.virtual) {
+      const st = computePaperStats(paper, engineState.answers);
+      const seenItem = new Set();
+      const items = [];
+      (paper.sections || []).forEach((sec) => {
+        (sec.questions || []).forEach((q) => {
+          const fr = q && q.from;
+          if (!fr || !fr.paperId) return;
+          const k = `${fr.paperId}|${fr.secId || ""}|${fr.num || ""}`;
+          if (seenItem.has(k)) return;
+          seenItem.add(k);
+          if (items.length < 60) items.push({ paperId: fr.paperId, secId: fr.secId || "", num: fr.num || "" });
+        });
+      });
+      appendHistoryLog({
+        kind: "virtual",
+        title: cleanPaperTitle(paper.title || "专项练习"),
+        subject: paper.subject || "",
+        grade: paper.grade || "",
+        answeredCount: st.answered,
+        totalCount: st.total,
+        gradableCount: st.gradable,
+        correctCount: st.correct,
+        elapsedSec: engineState.elapsedSec || 0,
+        submitted: true,
+        updatedAt: Date.now(),
+        items
+      });
+    }
     savePaperProgress();
     closeOverlays();
     renderExamWorkspace();
@@ -2486,7 +2537,25 @@
 
   async function retryFullPaper() {
     const has = Object.values(engineState.answers).some((v) => String(v || "").trim());
-    if (has && !(await UI.confirm({ title: "清空本卷的作答，从头再做一遍？", body: "已填的答案和用时会清空，作文草稿和错题本会保留。", ok: "清空重做", cancel: "取消", danger: true }))) return;
+    if (has && !(await UI.confirm({ title: "清空本卷的作答，从头再做一遍？", body: "之前的作答记录会自动归档保存到「做题历史」，作文草稿和错题本也会保留。", ok: "清空重做", cancel: "取消", danger: true }))) return;
+    if (engineState.paper && !engineState.paper.virtual) {
+      const st = computePaperStats(engineState.paper, engineState.answers);
+      if (st.answered > 0 || engineState.submitted) {
+        const prev = loadPaperProgress(engineState.paper.id);
+        appendHistoryLog({
+          kind: "paper",
+          archived: true,
+          paperId: engineState.paper.id,
+          answeredCount: st.answered,
+          totalCount: st.total,
+          gradableCount: st.gradable,
+          correctCount: st.correct,
+          elapsedSec: engineState.elapsedSec || 0,
+          submitted: Boolean(engineState.submitted),
+          updatedAt: (prev && prev.updatedAt) || Date.now()
+        });
+      }
+    }
     stopSpeech();
     stopListeningAudio();
     Object.assign(engineState, { answers: {}, selfMarks: {}, submitted: false, wrongOnly: false, mock: null, showAllHandouts: false, transMode: {}, elapsedSec: 0, activeSectionId: "all" });
@@ -3292,6 +3361,7 @@
     downloadPaperWord, downloadWrongBookWord, downloadFavQuestionsWord, loadDocx, loadKatex, wordHTML: (paper, mode) => asPaper(paper, () => docPaper(paper, mode, {}, {})), openExportModal, getPaperMetaCounts, loadPaperProgress,
     getWrongBook, saveWrongBook, removeWrongItem, clearWrongBook, isIdInWrongBook, addWrongFromSnapshot,
     getFavQuestions, saveFavQuestions, removeFavQuestion, updateFavQuestionNote, clearFavQuestions, isIdFavQuestion,
+    getHistoryLog, saveHistoryLog, appendHistoryLog,
     getIllustrationSVG, openZoomModal,
     renderRichText, cleanPaperTitle, ICO,
     getPrefs: () => engineState.prefs,

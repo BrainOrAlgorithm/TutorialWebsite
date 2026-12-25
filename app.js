@@ -130,13 +130,283 @@
     for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.startsWith(KEY.prog)) { const p = D.get(k.slice(KEY.prog.length)), g = load(k, null); if (p && g && !g.submitted && g.answeredCount > 0) l.push([p, g]); } }
     return l.sort((a, b) => (b[1].updatedAt || 0) - (a[1].updatedAt || 0)).slice(0, 3);
   }
+  const pad2 = (n) => String(n).padStart(2, "0");
+  const WEEK_ZH = ["周日", "周一", "周二", "周三", "周四", "周五", "周六"];
+  function fmtShortTime(ts) {
+    if (!ts) return "";
+    const d = new Date(ts), now = new Date();
+    const hm = `${pad2(d.getHours())}:${pad2(d.getMinutes())}`;
+    if (d.getFullYear() === now.getFullYear() && d.getMonth() === now.getMonth() && d.getDate() === now.getDate()) return `今天 ${hm}`;
+    const yest = new Date(now.getFullYear(), now.getMonth(), now.getDate() - 1);
+    if (d.getFullYear() === yest.getFullYear() && d.getMonth() === yest.getMonth() && d.getDate() === yest.getDate()) return `昨天 ${hm}`;
+    return d.getFullYear() === now.getFullYear() ? `${pad2(d.getMonth() + 1)}-${pad2(d.getDate())} ${hm}` : `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())} ${hm}`;
+  }
+  function fmtFullDateTime(ts) {
+    if (!ts) return "未记录时间";
+    const d = new Date(ts);
+    return `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())} ${pad2(d.getHours())}:${pad2(d.getMinutes())}`;
+  }
+  function dayKeyOf(ts) {
+    if (!ts) return "0000-00-00";
+    const d = new Date(ts);
+    return `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}`;
+  }
+  function dayLabelOf(key) {
+    if (key === "0000-00-00") return "更早记录（未记录具体时间）";
+    const [y, m, dd] = key.split("-").map(Number);
+    const d = new Date(y, m - 1, dd), now = new Date();
+    const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    const diffDays = Math.round((today - d) / 86400000);
+    const prefix = diffDays === 0 ? "今天 · " : diffDays === 1 ? "昨天 · " : diffDays === 2 ? "前天 · " : "";
+    return `${prefix}${y} 年 ${m} 月 ${dd} 日（${WEEK_ZH[d.getDay()]}）`;
+  }
+  function fmtRelHint(ts) {
+    if (!ts) return "";
+    const diff = Date.now() - ts;
+    if (diff < 0) return "";
+    if (diff < 60000) return "刚刚";
+    if (diff < 3600000) return `${Math.floor(diff / 60000)} 分钟前`;
+    if (diff < 86400000) return `${Math.floor(diff / 3600000)} 小时前`;
+    return "";
+  }
+  function collectHistory() {
+    const list = [];
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (!k || !k.startsWith(KEY.prog)) continue;
+      const pid = k.slice(KEY.prog.length), p = D.get(pid), g = load(k, null);
+      if (!p || !started(g)) continue;
+      const m = info(p);
+      list.push({
+        uid: `live:${pid}`,
+        kind: "paper",
+        archived: false,
+        paperId: pid,
+        paper: p,
+        title: m.title,
+        subject: p.subject || "",
+        grade: p.grade || "",
+        district: p.district || "",
+        answeredCount: g.answeredCount || 0,
+        totalCount: g.totalCount || (p.n ? p.n[0] : 0),
+        gradableCount: g.gradableCount,
+        correctCount: g.correctCount || 0,
+        elapsedSec: g.elapsedSec || 0,
+        submitted: Boolean(g.submitted),
+        updatedAt: Number(g.updatedAt) || 0
+      });
+    }
+    const logs = E.getHistoryLog ? E.getHistoryLog() : [];
+    logs.forEach((it) => {
+      if (!it) return;
+      if (it.kind === "virtual") {
+        list.push({
+          uid: `log:${it.id}`,
+          logId: it.id,
+          kind: "virtual",
+          archived: false,
+          paperId: "",
+          title: it.title || "专项练习",
+          subject: it.subject || "",
+          grade: it.grade || "",
+          district: "",
+          answeredCount: it.answeredCount || 0,
+          totalCount: it.totalCount || 0,
+          gradableCount: it.gradableCount,
+          correctCount: it.correctCount || 0,
+          elapsedSec: it.elapsedSec || 0,
+          submitted: Boolean(it.submitted),
+          updatedAt: Number(it.updatedAt) || 0,
+          items: Array.isArray(it.items) ? it.items : []
+        });
+      } else if (it.paperId) {
+        const p = D.get(it.paperId);
+        if (!p) return;
+        const m = info(p);
+        list.push({
+          uid: `log:${it.id}`,
+          logId: it.id,
+          kind: "paper",
+          archived: true,
+          paperId: it.paperId,
+          paper: p,
+          title: m.title,
+          subject: p.subject || "",
+          grade: p.grade || "",
+          district: p.district || "",
+          answeredCount: it.answeredCount || 0,
+          totalCount: it.totalCount || (p.n ? p.n[0] : 0),
+          gradableCount: it.gradableCount,
+          correctCount: it.correctCount || 0,
+          elapsedSec: it.elapsedSec || 0,
+          submitted: Boolean(it.submitted),
+          updatedAt: Number(it.updatedAt) || 0
+        });
+      }
+    });
+    return list.sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0));
+  }
+  const CLOCK_ICO = '<svg class="i" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3.2 2"/></svg>';
   function drawPapers() {
     const g = going();
+    const histAll = collectHistory();
+    const cards = g.length
+      ? g.map(([p, x]) => {
+          const tStr = fmtShortTime(x.updatedAt);
+          const ratio = x.totalCount ? Math.min(100, Math.round((x.answeredCount / x.totalCount) * 100)) : 0;
+          return `<a href="#/p/${esc(p.id)}"><b>${esc(info(p).title)}</b><div class="x-track"><i style="width:${ratio}%"></i></div><span>已答 ${x.answeredCount}/${x.totalCount}${tStr ? ` · ${esc(tStr)}` : ""}<em>继续</em></span></a>`;
+        })
+      : histAll.slice(0, 3).map((it) => {
+          const tStr = fmtShortTime(it.updatedAt);
+          const ratio = it.totalCount ? Math.min(100, Math.round((it.answeredCount / it.totalCount) * 100)) : 100;
+          const acc = pct(it);
+          const lbl = it.submitted ? (acc === null ? "已交卷" : `已交卷 · ${acc}%`) : `已答 ${it.answeredCount}/${it.totalCount}`;
+          const href = it.kind === "paper" ? `#/p/${esc(it.paperId)}` : "#/history";
+          return `<a href="${href}"><b>${esc(it.title)}</b><div class="x-track"><i style="width:${ratio}%"></i></div><span>${esc(lbl)}${tStr ? ` · ${esc(tStr)}` : ""}<em>${it.kind === "paper" ? (it.submitted ? "回顾" : "继续") : "查看"}</em></span></a>`;
+        });
+    const moreCard = `<a class="cont-more" href="#/history" aria-label="查看全部 ${histAll.length} 条做题历史">${CLOCK_ICO}<div><b>更多历史</b><span>全部 ${histAll.length} 条记录<em>查看 →</em></span></div></a>`;
     view.innerHTML = `<h1 class="sr">济南初中真题</h1>
       <div class="search">${SEARCH}<input type="search" id="q" value="${esc(F.q)}" placeholder="搜试卷，比如：历下 八下 物理 期中" autocomplete="off" enterkeyhint="search" aria-label="搜索试卷" /><button type="button" class="x-ic ${F.q ? "" : "hidden"}" data-clearq aria-label="清空搜索">${E.ICO.x}</button></div>
       <div class="filters" id="filters">${filterHTML()}</div>
-      ${g.length ? `<section id="going"><h2 class="sec-h">接着做</h2><div class="cont">${g.map(([p, x]) => `<a href="#/p/${esc(p.id)}"><b>${esc(info(p).title)}</b><div class="x-track"><i style="width:${Math.round((x.answeredCount / x.totalCount) * 100)}%"></i></div><span>已答 ${x.answeredCount}/${x.totalCount}<em>继续</em></span></a>`).join("")}</div></section>` : ""}
+      ${histAll.length ? `<section id="going"><div class="sec-h-row"><h2 class="sec-h">${g.length ? "接着做" : "最近做过"}<small>共 ${histAll.length} 条记录</small></h2><a class="sec-more-link" href="#/history">更多历史 →</a></div><div class="cont has-more cont-n-${cards.length}">${cards.join("")}${moreCard}</div></section>` : ""}
       <div id="list">${listHTML()}</div>`;
+  }
+
+  // ==================== 完整做题历史时间轴（#/history） ====================
+  const H = { status: "", subject: "", q: "", sort: "new", n: 50 };
+  function drawHistory() {
+    const all = collectHistory();
+    const goingCnt = all.filter((x) => !x.submitted && !x.archived).length;
+    const doneCnt = all.filter((x) => x.submitted).length;
+    const virtCnt = all.filter((x) => x.kind === "virtual").length;
+    const totalAns = all.reduce((n, x) => n + (x.answeredCount || 0), 0);
+    const subs = [...new Set(all.map((x) => x.subject).filter(Boolean))].sort((a, b) => {
+      const ia = SUBJECTS.indexOf(a), ib = SUBJECTS.indexOf(b);
+      return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
+    });
+    const kw = H.q.trim().toLowerCase();
+    const filtered = all.filter((it) => {
+      if (H.status === "going" && (it.submitted || it.archived)) return false;
+      if (H.status === "done" && !it.submitted) return false;
+      if (H.status === "virtual" && it.kind !== "virtual") return false;
+      if (H.subject && it.subject !== H.subject) return false;
+      if (kw) {
+        const hay = `${it.title} ${it.subject} ${it.grade} ${it.district} ${fmtFullDateTime(it.updatedAt)} ${dayLabelOf(dayKeyOf(it.updatedAt))}`.toLowerCase();
+        if (!hay.includes(kw)) return false;
+      }
+      return true;
+    });
+    if (H.sort === "old") filtered.sort((a, b) => (a.updatedAt || 0) - (b.updatedAt || 0));
+
+    const shown = filtered.slice(0, H.n);
+    const groups = [];
+    shown.forEach((it) => {
+      const dk = dayKeyOf(it.updatedAt);
+      if (!groups.length || groups[groups.length - 1].key !== dk) groups.push({ key: dk, items: [] });
+      groups[groups.length - 1].items.push(it);
+    });
+    const hasFilter = Boolean(H.status || H.subject || H.q.trim());
+
+    const rowHTML = (it) => {
+      const acc = pct(it);
+      const ratio = it.totalCount ? Math.min(100, Math.round((it.answeredCount / it.totalCount) * 100)) : (it.submitted ? 100 : 0);
+      const d = it.updatedAt ? new Date(it.updatedAt) : null;
+      const hm = d ? `${pad2(d.getHours())}:${pad2(d.getMinutes())}` : "--:--";
+      const rel = fmtRelHint(it.updatedAt);
+      const min = it.elapsedSec ? Math.max(1, Math.round(it.elapsedSec / 60)) : 0;
+      const dotCls = it.archived ? "is-arch" : it.submitted ? "is-done" : "is-going";
+      const stBadge = it.kind === "virtual"
+        ? `<span class="hist-st is-virt">专项练习${acc !== null ? ` · 正确率 ${acc}%` : ""}</span>`
+        : it.archived
+          ? `<span class="hist-st is-arch">${it.submitted ? `历史已交卷${acc !== null ? ` · ${acc}%` : ""}` : "历史重做前记录"}</span>`
+          : it.submitted
+            ? `<span class="hist-st is-done">已交卷${acc !== null ? ` · 正确率 ${acc}%` : ""}</span>`
+            : `<span class="hist-st is-going">进行中 · ${ratio}%</span>`;
+      const subjCls = it.subject ? ` s-${esc(it.subject)}` : "";
+      const titleNode = it.kind === "paper"
+        ? `<h3><a href="#/p/${esc(it.paperId)}">${esc(it.title)}</a></h3>`
+        : `<h3><button type="button" class="hist-title-btn" data-h-replay="${esc(it.logId)}">${esc(it.title)}</button></h3>`;
+      const primaryAct = it.kind === "paper"
+        ? `<a class="btn btn-primary btn-sm" href="#/p/${esc(it.paperId)}">${it.archived ? "打开本卷 →" : it.submitted ? "查看解析 →" : "继续做题 →"}</a>`
+        : `<button type="button" class="btn btn-primary btn-sm" data-h-replay="${esc(it.logId)}">再做这套题 →</button>`;
+      const redoAct = it.kind === "paper"
+        ? `<button type="button" class="btn btn-sm" data-h-redo="${esc(it.paperId)}">重新做一遍</button>`
+        : "";
+      const delAct = it.logId
+        ? `<button type="button" class="x-ic hist-del" data-h-del="${esc(it.logId)}" title="删除此条历史记录" aria-label="删除此条历史记录">${E.ICO.x}</button>`
+        : "";
+      return `<li class="hist-item ${dotCls}${subjCls}">
+        <div class="hist-time" title="${esc(fmtFullDateTime(it.updatedAt))}">
+          <span class="hist-dot" aria-hidden="true"></span>
+          <time>${hm}</time>
+          ${rel ? `<em>${esc(rel)}</em>` : ""}
+        </div>
+        <div class="hist-card">
+          <div class="hist-main">
+            <div class="hist-badges">
+              ${it.subject ? `<span class="hist-subj">${esc(it.subject)}</span>` : ""}
+              ${it.grade ? `<span class="hist-meta-pill">${esc(it.grade)}</span>` : ""}
+              ${it.district ? `<span class="hist-meta-pill">${esc(it.district)}</span>` : ""}
+              ${stBadge}
+            </div>
+            ${titleNode}
+            <div class="hist-prog-row">
+              <div class="x-track"><i style="width:${ratio}%"></i></div>
+              <span class="hist-prog-txt">已答 <b>${it.answeredCount}/${it.totalCount}</b> 题${min ? ` · 用时 ${min} 分钟` : ""} · ${esc(fmtFullDateTime(it.updatedAt))}</span>
+            </div>
+          </div>
+          <div class="hist-acts">${primaryAct}${redoAct}${delAct}</div>
+        </div>
+      </li>`;
+    };
+
+    view.innerHTML = `<div class="page-t hist-head">
+        <div>
+          <a class="hist-back" href="#/">← 返回试卷首页</a>
+          <h1>做题历史</h1>
+          <p>按具体日期与时间竖向记录你做过的每一套试卷和专项练习，点击任意记录即可继续作答、查看解析或重新再做。</p>
+        </div>
+      </div>
+      <div class="stats hist-stats">
+        <div><b>${all.length}</b><span>全部做题记录</span></div>
+        <div><b>${goingCnt}</b><span>进行中（待续）</span></div>
+        <div><b>${doneCnt}</b><span>已完成交卷</span></div>
+        <div><b>${totalAns.toLocaleString("en-US")}</b><span>累计答过题数</span></div>
+      </div>
+      ${all.length ? `
+        <div class="hist-bar panel">
+          <div class="hist-search-wrap">
+            ${SEARCH}
+            <input type="search" id="hSearch" value="${esc(H.q)}" placeholder="搜试卷名、学科、区县或日期（如：物理、历下、2026-12）" autocomplete="off" />
+            <button type="button" class="x-ic ${H.q ? "" : "hidden"}" data-h-clearq aria-label="清空搜索">${E.ICO.x}</button>
+          </div>
+          <div class="hist-filters">
+            <div class="fopts" role="group" aria-label="状态筛选">
+              <button type="button" class="${!H.status ? "on" : ""}" data-h="status" data-v="">全部(${all.length})</button>
+              <button type="button" class="${H.status === "going" ? "on" : ""}" data-h="status" data-v="going">进行中(${goingCnt})</button>
+              <button type="button" class="${H.status === "done" ? "on" : ""}" data-h="status" data-v="done">已交卷(${doneCnt})</button>
+              ${virtCnt ? `<button type="button" class="${H.status === "virtual" ? "on" : ""}" data-h="status" data-v="virtual">专项练习(${virtCnt})</button>` : ""}
+            </div>
+            ${subs.length > 1 ? `<div class="fopts" role="group" aria-label="学科筛选">
+              <button type="button" class="${!H.subject ? "on" : ""}" data-h="subject" data-v="">全部学科</button>
+              ${subs.map((s) => `<button type="button" class="${H.subject === s ? "on" : ""}" data-h="subject" data-v="${esc(s)}">${esc(s)}</button>`).join("")}
+            </div>` : ""}
+            <div class="hist-sort-box">
+              <select data-h-sort aria-label="时间排序">
+                <option value="new"${H.sort === "new" ? " selected" : ""}>最新时间在前</option>
+                <option value="old"${H.sort === "old" ? " selected" : ""}>最早时间在前</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        ${groups.length ? `<div class="hist-timeline">${groups.map((g) => `
+          <section class="hist-day">
+            <div class="hist-day-hd"><h2>${esc(dayLabelOf(g.key))}</h2><span>${g.items.length} 条记录</span></div>
+            <ol class="hist-list">${g.items.map(rowHTML).join("")}</ol>
+          </section>`).join("")}</div>
+          ${filtered.length > H.n ? `<div class="more"><button type="button" class="btn btn-lg" data-h-more>加载更多历史（还有 ${filtered.length - H.n} 条）</button></div>` : ""}`
+        : `<div class="empty"><h3>没有符合条件的做题记录</h3><p>换个筛选条件或关键词试试。</p>${hasFilter ? '<button type="button" class="btn btn-primary" data-h-reset>查看全部历史</button>' : ""}</div>`}
+      ` : `<div class="empty"><h3>还没有做题历史</h3><p>开始做任意一套济南真题或专项练习后，系统会自动按日期和时间记录你的每一步进度。</p><a class="btn btn-primary" href="#/">去挑一套真题开刷 →</a></div>`}`;
   }
   const refreshList = (filters) => { const l = $("#list"); if (!l) return; if (filters !== false) { const f = $("#filters"), pos = [...f.querySelectorAll(".fopts")].map((x) => x.scrollLeft); f.innerHTML = filterHTML(); f.querySelectorAll(".fopts").forEach((x, i) => { x.scrollLeft = pos[i]; }); } l.innerHTML = listHTML(); };
 
@@ -435,7 +705,7 @@
       ${window.QCStudy ? window.QCStudy.renderMeSummary() : ""}
       <h2 class="sec-h">收藏的试卷<small>${fv.length ? `${fv.length} 套` : ""} · <a href="#/fav">打开收藏题库（已藏 ${E.getFavQuestions().length} 道好题）→</a></small></h2>
       ${fv.length ? `<ul class="plist">${fv.map(row).join("")}</ul>` : '<div class="panel">还没有收藏。在试卷列表里点星星，就会出现在这里。</div>'}
-      ${done.length ? `<h2 class="sec-h">最近做过</h2><ul class="plist">${done.slice(0, 8).map((x) => row(x[0])).join("")}</ul>` : ""}
+      ${done.length ? `<h2 class="sec-h">最近做过<small>共 ${collectHistory().length} 条记录 · <a href="#/history">查看完整做题历史时间轴 →</a></small></h2><ul class="plist">${done.slice(0, 8).map((x) => row(x[0])).join("")}</ul>` : ""}
       <h2 class="sec-h" id="set">设置</h2><div class="panel">
         <div class="setr"><span>我的年级</span>${opt("grade", [["", "不限"], ...GRADES.slice(0, 3).map((g) => [g, g]), ["高一", "高一"]])}</div>
         <div class="setr"><span>我的地区</span>${opt("district", [["", "不限"], ...DISTRICTS.filter((d) => PAPERS.some((p) => info(p).ds.includes(d))).map((d) => [d, d])])}</div>
@@ -483,7 +753,8 @@
   let base = "#/";
   function drawNav() {
     const w = E.getWrongBook().filter((x) => !x.ok).length, fq = E.getFavQuestions().length + favs.size, v = window.QuanchengVocab ? window.QuanchengVocab.count() : 0, z = window.QCZujuan ? window.QCZujuan.count() : 0;
-    $("#nav").innerHTML = NAV.map(([h, t, mt, d]) => { const n = h === "#/wrong" ? w : h === "#/fav" ? fq : h === "#/vocab" ? v : h === "#/zujuan" ? z : 0; return `<a href="${h}" class="${base === h ? "on" : ""}"${base === h ? ' aria-current="page"' : ""}>${svg(d, 23)}<span class="nav-d">${t}</span><span class="nav-m">${mt}</span>${n ? `<i>${n > 999 ? "999+" : n}</i>` : ""}</a>`; }).join("");
+    const activeBase = base === "#/history" ? "#/" : base;
+    $("#nav").innerHTML = NAV.map(([h, t, mt, d]) => { const n = h === "#/wrong" ? w : h === "#/fav" ? fq : h === "#/vocab" ? v : h === "#/zujuan" ? z : 0; return `<a href="${h}" class="${activeBase === h ? "on" : ""}"${activeBase === h ? ' aria-current="page"' : ""}>${svg(d, 23)}<span class="nav-d">${t}</span><span class="nav-m">${mt}</span>${n ? `<i>${n > 999 ? "999+" : n}</i>` : ""}</a>`; }).join("");
     $("#prefChip").innerHTML = `${[me.grade, me.district].filter(Boolean).join(" · ") || "选年级和地区"}${E.ICO.chev}`;
   }
   const go = (h) => { if (location.hash === h) route(); else location.hash = h; };
@@ -503,15 +774,15 @@
     }
     if (parts[0] === "do") { if (virtual) { E.openVirtual(virtual); return; } history.replaceState(null, "", "#/practice"); cur = "#/practice"; parts[0] = "practice"; }
     if (E.getCurrentPaper() || document.body.classList.contains("exam-mode-active")) E.closePaper(true);
-    base = { knowledge: "#/knowledge", practice: "#/practice", zujuan: "#/zujuan", schools: "#/schools", zongping: "#/zongping", study: "#/study", wrong: "#/wrong", fav: "#/fav", vocab: "#/vocab", me: "#/me" }[parts[0]] || "#/";
+    base = { history: "#/history", knowledge: "#/knowledge", practice: "#/practice", zujuan: "#/zujuan", schools: "#/schools", zongping: "#/zongping", study: "#/study", wrong: "#/wrong", fav: "#/fav", vocab: "#/vocab", me: "#/me" }[parts[0]] || "#/";
     if (base === "#/" && h.includes("?")) { const q = new URLSearchParams(h.split("?")[1]); [["q", "q"], ["g", "grade"], ["s", "subject"], ["d", "district"], ["t", "type"], ["y", "year"]].forEach(([a, b]) => { F[b] = q.get(a) || ""; }); F.n = PAGE; }
     if (base === "#/practice" && h.includes("?")) { const q = new URLSearchParams(h.split("?")[1]); const qs = q.get("s"), qg = q.get("g"); if (qs && SUBJECTS.includes(qs)) R.subject = qs; if (qg && GRADES.includes(qg)) R.grade = qg; }
     const voc = base === "#/vocab";
     view.classList.toggle("hidden", voc); vocabView.classList.toggle("hidden", !voc);
     drawNav();
-    ({ "#/": drawPapers, "#/knowledge": () => window.QCKnowledge && window.QCKnowledge.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/practice": drawPractice, "#/zujuan": () => window.QCZujuan && window.QCZujuan.render(view, h.includes("?") ? h.split("?")[1] : ""), "#/schools": () => window.QCSchools && window.QCSchools.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/zongping": () => window.QCZongping && window.QCZongping.render(view, h.includes("?") ? h.split("?")[1] : ""), "#/study": () => window.QCStudy && window.QCStudy.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/wrong": drawWrong, "#/fav": drawFav, "#/me": drawMe, "#/vocab": () => window.QuanchengVocab.render() })[base]();
+    ({ "#/": drawPapers, "#/history": drawHistory, "#/knowledge": () => window.QCKnowledge && window.QCKnowledge.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/practice": drawPractice, "#/zujuan": () => window.QCZujuan && window.QCZujuan.render(view, h.includes("?") ? h.split("?")[1] : ""), "#/schools": () => window.QCSchools && window.QCSchools.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/zongping": () => window.QCZongping && window.QCZongping.render(view, h.includes("?") ? h.split("?")[1] : ""), "#/study": () => window.QCStudy && window.QCStudy.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/wrong": drawWrong, "#/fav": drawFav, "#/me": drawMe, "#/vocab": () => window.QuanchengVocab.render() })[base]();
     const navHit = NAV.find((n) => n[0] === base);
-    document.title = base === "#/" ? TITLE : navHit ? `${navHit[1]} - 泉城题库` : "备考冲刺与诊断 - 泉城题库";
+    document.title = base === "#/" ? TITLE : base === "#/history" ? "做题历史 - 泉城题库" : navHit ? `${navHit[1]} - 泉城题库` : "备考冲刺与诊断 - 泉城题库";
     if (base === "#/vocab" && pendingVocabReturn) {
       const vr = pendingVocabReturn;
       pendingVocabReturn = null;
@@ -542,9 +813,20 @@
   };
 
   // ==================== 操作 ====================
-  let qT = 0, fvT = 0;
+  let qT = 0, fvT = 0, hT = 0;
   document.addEventListener("input", (e) => {
     if (e.target.id === "q") { F.q = e.target.value; F.n = PAGE; $("[data-clearq]").classList.toggle("hidden", !F.q); clearTimeout(qT); qT = setTimeout(() => { refreshList(); const g = $("#going"); if (g) g.hidden = Boolean(F.q); }, 140); }
+    if (e.target.id === "hSearch") {
+      H.q = e.target.value; H.n = 50;
+      const clr = $("[data-h-clearq]"); if (clr) clr.classList.toggle("hidden", !H.q);
+      clearTimeout(hT);
+      hT = setTimeout(() => {
+        const pos = e.target.selectionStart;
+        drawHistory();
+        const inp = $("#hSearch");
+        if (inp) { inp.focus({ preventScroll: true }); try { inp.setSelectionRange(pos, pos); } catch {} }
+      }, 150);
+    }
     if (e.target.id === "fvSearch") {
       FV.q = e.target.value; FV.n = 30;
       const clr = $("[data-fv-clearq]"); if (clr) clr.classList.toggle("hidden", !FV.q);
@@ -558,7 +840,10 @@
     }
   });
   document.addEventListener("keydown", (e) => { if (e.key === "Enter" && e.target.id === "q") e.target.blur(); if (e.key === "/" && !/INPUT|TEXTAREA|SELECT/.test(e.target.tagName) && $("#q")) { e.preventDefault(); $("#q").focus(); } });
-  document.addEventListener("change", (e) => { if (e.target.matches("[data-sort]")) { F.sort = e.target.value; F.n = PAGE; refreshList(false); } });
+  document.addEventListener("change", (e) => {
+    if (e.target.matches("[data-sort]")) { F.sort = e.target.value; F.n = PAGE; refreshList(false); }
+    if (e.target.matches("[data-h-sort]")) { H.sort = e.target.value; H.n = 50; drawHistory(); }
+  });
   document.addEventListener("click", async (e) => {
     const b = e.target.closest("button, [data-wzoom]");
     if (!b || $("#examWorkspace").contains(b)) return;
@@ -570,6 +855,53 @@
     if ("fmore" in d) return b.closest(".filters").classList.toggle("open");
     if ("reset" in d) { Object.assign(F, { q: "", grade: "", subject: "", type: "", district: "", year: "", n: PAGE }); $("#q").value = ""; $("[data-clearq]").classList.add("hidden"); return refreshList(); }
     if ("clearq" in d) { F.q = ""; $("#q").value = ""; b.classList.add("hidden"); refreshList(); return $("#q").focus(); }
+    if ("h" in d) { H[d.h] = H[d.h] === d.v ? "" : d.v; H.n = 50; return drawHistory(); }
+    if ("hReset" in d) { Object.assign(H, { status: "", subject: "", q: "", n: 50 }); return drawHistory(); }
+    if ("hClearq" in d) { H.q = ""; H.n = 50; drawHistory(); const inp = $("#hSearch"); if (inp) inp.focus(); return; }
+    if ("hMore" in d) { const y = window.scrollY; H.n += 50; drawHistory(); return window.scrollTo({ top: y, behavior: "instant" }); }
+    if ("hRedo" in d) {
+      const pid = d.hRedo, p = D.get(pid), g = progOf(pid);
+      if (!p) return;
+      if (g && started(g)) {
+        const msg = g.submitted
+          ? "你之前交卷的记录会自动归档保留在「做题历史」中，并为你开启全新作答。"
+          : `这套卷子你已答 ${g.answeredCount}/${g.totalCount} 题，重做前会自动把当前进度归档保存到「做题历史」，不会丢失。`;
+        if (!(await UI.confirm({ title: `重新做一遍《${info(p).title}》？`, body: msg, ok: "归档并重做", cancel: "取消" }))) return;
+        if (E.appendHistoryLog) {
+          E.appendHistoryLog({
+            kind: "paper",
+            archived: true,
+            paperId: pid,
+            answeredCount: g.answeredCount || 0,
+            totalCount: g.totalCount || (p.n ? p.n[0] : 0),
+            gradableCount: g.gradableCount,
+            correctCount: g.correctCount || 0,
+            elapsedSec: g.elapsedSec || 0,
+            submitted: Boolean(g.submitted),
+            updatedAt: g.updatedAt || Date.now()
+          });
+        }
+        try { localStorage.removeItem(KEY.prog + pid); } catch {}
+      }
+      return go(`#/p/${encodeURIComponent(pid)}`);
+    }
+    if ("hReplay" in d) {
+      const logs = E.getHistoryLog ? E.getHistoryLog() : [];
+      const it = logs.find((x) => x && x.id === d.hReplay);
+      if (!it || !Array.isArray(it.items) || !it.items.length) return UI.toast("这套临时练习没有保留题目清单");
+      const slow = setTimeout(() => UI.toast("正在为你还原这套练习题"), 500);
+      virtual = await buildVirtual(it.title || "专项练习重做", it.items, { only: true });
+      clearTimeout(slow);
+      if (!virtual) return UI.toast("题目加载失败，请检查网络后再试");
+      return go("#/do");
+    }
+    if ("hDel" in d) {
+      if (!(await UI.confirm({ title: "删除这条历史记录？", body: "删除后仅移除这条归档记录，不影响试卷当前进度和错题本。", ok: "删除", cancel: "取消", danger: true }))) return;
+      const logs = (E.getHistoryLog ? E.getHistoryLog() : []).filter((x) => x && x.id !== d.hDel);
+      if (E.saveHistoryLog) E.saveHistoryLog(logs);
+      const y = window.scrollY; drawHistory(); window.scrollTo({ top: y, behavior: "instant" });
+      return UI.toast("已删除该条历史记录");
+    }
     if ("more" in d) { const y = window.scrollY; F.n += PAGE; refreshList(false); return window.scrollTo({ top: y, behavior: "instant" }); }
     if ("r" in d) { R[d.r] = d.r === "size" ? +d.v : d.v; if (d.r === "subject" && !PAPERS.some((p) => p.grade === R.grade && p.subject === R.subject)) R.grade = GRADES.find((g) => PAPERS.some((p) => p.grade === g && p.subject === R.subject)); return drawPractice(); }
     if ("retryPr" in d) return drawPractice();

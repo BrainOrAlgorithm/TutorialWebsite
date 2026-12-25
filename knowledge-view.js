@@ -70,17 +70,22 @@
 
   function renderMathHTML(str) {
     const raw = C && C.typo ? C.typo(str == null ? "" : String(str), "数学") : String(str ?? "");
-    return raw.split(/(\$\$[\s\S]+?\$\$|\$[^$]+?\$)/).map((part) => {
+    const tokens = [];
+    const masked = raw.replace(/\$\$[\s\S]+?\$\$|\$[^$]+?\$/g, (part) => {
+      const idx = tokens.length;
       if (/^\$\$[\s\S]+\$\$$/.test(part)) {
         const tex = part.slice(2, -2);
-        return `<span class="mx mx-display" data-tex="${esc(tex)}">${esc(tex)}</span>`;
-      }
-      if (/^\$[^$]+\$$/.test(part)) {
+        tokens.push(`<span class="mx mx-display" data-tex="${esc(tex)}">${esc(tex)}</span>`);
+      } else {
         const tex = part.slice(1, -1);
-        return `<span class="mx" data-tex="${esc(tex)}">${esc(tex)}</span>`;
+        tokens.push(`<span class="mx" data-tex="${esc(tex)}">${esc(tex)}</span>`);
       }
-      return esc(part).replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>").replace(/\n/g, "<br>");
-    }).join("");
+      return `\u0001KM${idx}\u0002`;
+    });
+    return esc(masked)
+      .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+      .replace(/\n/g, "<br>")
+      .replace(/\u0001KM(\d+)\u0002/g, (_, i) => tokens[Number(i)] || "");
   }
 
   function loadScript(src) {
@@ -373,9 +378,9 @@
         </div>
 
         <div class="kn-bridge">
-          <span><b>前置基石：</b>${esc(st.prereq)}</span>
+          <span><b>前置基石：</b>${renderMathHTML(st.prereq)}</span>
           <span class="kn-bridge-arr" aria-hidden="true">→</span>
-          <span><b>向上进阶：</b>${esc(st.nextLink)}</span>
+          <span><b>向上进阶：</b>${renderMathHTML(st.nextLink)}</span>
         </div>
 
         <div class="kn-quick-bar">
@@ -394,7 +399,7 @@
           <div class="kn-sec">
             <h4><span class="kn-sec-no">01</span>核心知识体系与定理精讲</h4>
             <div class="kn-concepts">
-              ${(st.concepts || []).map((c) => `<div class="kn-c-item"><b>${esc(c.name)}</b><p>${renderMathHTML(c.detail)}</p></div>`).join("")}
+              ${(st.concepts || []).map((c) => `<div class="kn-c-item"><b>${renderMathHTML(c.name)}</b><p>${renderMathHTML(c.detail)}</p></div>`).join("")}
             </div>
           </div>
 
