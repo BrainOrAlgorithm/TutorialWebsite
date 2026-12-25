@@ -2459,7 +2459,7 @@
     pill.className = "vb-ret-pill";
     pill.setAttribute("role", "region");
     pill.setAttribute("aria-label", "返回单词本");
-    pill.innerHTML = `<span class="vb-rp-txt">正在溯源 <b>${escapeHTML(ctx.word)}</b> 的真题出处</span>
+    pill.innerHTML = `<span class="vb-rp-txt"><span class="hide-m">正在</span>溯源 <b>${escapeHTML(ctx.word)}</b><span class="hide-m"> 的真题出处</span></span>
       <button type="button" class="btn btn-primary btn-xs" data-vb-rp-go>${ctx.fromReview ? "← 返回继续背词" : "← 返回单词本该词"}</button>
       <button type="button" class="vb-rp-x" data-vb-rp-x aria-label="留在本卷" title="留在本卷做题">${ICO.x}</button>`;
     pill.addEventListener("click", (e) => {
@@ -2548,7 +2548,7 @@
     const norm = (t) => String(t || "").replace(/[’‘ʼ]/g, "'").replace(/[“”]/g, '"').replace(/[—–]/g, "-").replace(/\s*-+\s*/g, "-").replace(/…|\.{3}/g, "").replace(/\s+/g, " ").trim().toLowerCase();
     const wordRe = o.word ? new RegExp(`(?<![a-z])${String(o.word).trim().toLowerCase().slice(0, Math.max(3, String(o.word).trim().length - 1)).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`, "i") : null;
 
-    setTimeout(() => {
+    const alignToTrace = (doMark) => {
       const secEl = document.getElementById(`sec_${secId}`) || document.querySelector("#examWorkspace .exam-section-card");
       if (!secEl) return;
       let target = null;
@@ -2580,10 +2580,33 @@
       }
       if (!target) target = secEl;
 
-      target.classList.add("vb-trace-hit");
-      if (o.word) markTargetWordInEl(target.querySelector(".tr-en") || target, o.word);
-      target.scrollIntoView({ block: "center", behavior: "smooth" });
-    }, 140);
+      if (doMark) {
+        target.classList.add("vb-trace-hit");
+        if (o.word) markTargetWordInEl(target.querySelector(".tr-en") || target, o.word);
+      }
+
+      // 精确两级定位：左文右题分栏时先将大题滚到视口顶部，再将左侧内部滚动栏居中到目标句；否则直接将目标句精确居中到主视口
+      const splitLeft = target.closest(".exam-split-left");
+      const splitScrollable = splitLeft && splitLeft.scrollHeight > splitLeft.clientHeight + 8 && getComputedStyle(splitLeft).overflowY !== "visible";
+      if (splitScrollable) {
+        const secTop = Math.max(0, secEl.getBoundingClientRect().top + window.scrollY - 68);
+        window.scrollTo({ top: secTop, behavior: "instant" });
+        const tRect = target.getBoundingClientRect();
+        const lRect = splitLeft.getBoundingClientRect();
+        const nextInner = Math.max(0, splitLeft.scrollTop + (tRect.top - lRect.top) - Math.round((splitLeft.clientHeight - Math.min(tRect.height, splitLeft.clientHeight * 0.6)) / 2));
+        splitLeft.scrollTop = nextInner;
+      } else {
+        const tRect = target.getBoundingClientRect();
+        const topY = Math.max(0, tRect.top + window.scrollY - Math.round((window.innerHeight - Math.min(tRect.height, window.innerHeight * 0.55)) / 2));
+        window.scrollTo({ top: topY, behavior: "instant" });
+      }
+    };
+
+    requestAnimationFrame(() => {
+      alignToTrace(true);
+      setTimeout(() => alignToTrace(false), 180);
+      setTimeout(() => alignToTrace(false), 420);
+    });
   }
 
   // ==================== 下载试卷 ====================
