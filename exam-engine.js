@@ -61,6 +61,7 @@
     timerRunning: false,
     timerHandle: null,
     exportPaperId: null,
+    vocabReturn: null,
     prefs: Object.assign({}, defaultPrefs, loadJSON(PREFS_KEY, {}))
   };
 
@@ -1904,7 +1905,9 @@
 
     root.innerHTML = `
       <div class="x-bar"><div class="x-wrap">
-        <button type="button" class="x-ic" id="examBackBtn" aria-label="返回">${ICO.back}</button>
+        ${S.vocabReturn
+          ? `<button type="button" class="vb-bar-ret" data-vb-return="1" title="${S.vocabReturn.fromReview ? "返回背单词继续当前词卡" : "返回单词本并定位到该单词"}">${ICO.back}<span>${S.vocabReturn.fromReview ? "返回背词" : "返回单词本"}「${escapeHTML(S.vocabReturn.word)}」</span></button>`
+          : `<button type="button" class="x-ic" id="examBackBtn" aria-label="返回">${ICO.back}</button>`}
         <div class="x-bar-t"><b>${escapeHTML(paper.shortTitle || paper.title)}</b><span class="exam-sticky-prog">${progressText(stats)}</span></div>
         ${time}
         <div class="x-bar-r">
@@ -2149,7 +2152,12 @@
     // data-xxx 属性名 → 动作；按最内层元素优先
     const names = Object.keys(actions), sel = names.map((n) => `[data-${n.replace(/[A-Z]/g, (c) => "-" + c.toLowerCase())}]`).join(",");
     root.onclick = (e) => {
-      if (e.target.id === "examBackBtn" || e.target.closest("#examBackBtn")) { getBridge().leaveExam ? getBridge().leaveExam() : closePaper(); return; }
+      if (e.target.closest("[data-vb-return]")) { returnToVocabNow(); return; }
+      if (e.target.id === "examBackBtn" || e.target.closest("#examBackBtn")) {
+        if (set.vocabReturn) { returnToVocabNow(); return; }
+        getBridge().leaveExam ? getBridge().leaveExam() : closePaper();
+        return;
+      }
       if (e.target.classList.contains("x-drawer")) { closeOverlays(); return; }
       const b = e.target.closest(sel);
       if (!b || !root.contains(b)) { if (!e.target.closest(".x-pop")) root.querySelectorAll(".x-pop:not([hidden])").forEach(() => closeOverlays()); return; }
@@ -2432,8 +2440,39 @@
     if (getBridge().onExamOpened) getBridge().onExamOpened(paper);
   }
 
+  function hideVocabReturnPill() {
+    const p = document.getElementById("vbReturnPill");
+    if (p) p.remove();
+  }
+  function returnToVocabNow() {
+    const ctx = engineState.vocabReturn ? Object.assign({}, engineState.vocabReturn) : null;
+    engineState.vocabReturn = null;
+    hideVocabReturnPill();
+    if (getBridge().returnToVocab) getBridge().returnToVocab(ctx);
+    else { closePaper(); if (window.QuanchengVocab && window.QuanchengVocab.openView) window.QuanchengVocab.openView(); }
+  }
+  function showVocabReturnPill(ctx) {
+    hideVocabReturnPill();
+    if (!ctx || !ctx.word) return;
+    const pill = document.createElement("div");
+    pill.id = "vbReturnPill";
+    pill.className = "vb-ret-pill";
+    pill.setAttribute("role", "region");
+    pill.setAttribute("aria-label", "返回单词本");
+    pill.innerHTML = `<span class="vb-rp-txt">正在溯源 <b>${escapeHTML(ctx.word)}</b> 的真题出处</span>
+      <button type="button" class="btn btn-primary btn-xs" data-vb-rp-go>${ctx.fromReview ? "← 返回继续背词" : "← 返回单词本该词"}</button>
+      <button type="button" class="vb-rp-x" data-vb-rp-x aria-label="留在本卷" title="留在本卷做题">${ICO.x}</button>`;
+    pill.addEventListener("click", (e) => {
+      if (e.target.closest("[data-vb-rp-go]")) { returnToVocabNow(); return; }
+      if (e.target.closest("[data-vb-rp-x]")) { engineState.vocabReturn = null; hideVocabReturnPill(); const b = document.querySelector("#examWorkspace .vb-bar-ret"); if (b) b.outerHTML = `<button type="button" class="x-ic" id="examBackBtn" aria-label="返回">${ICO.back}</button>`; }
+    });
+    document.body.appendChild(pill);
+  }
+
   function closePaper(silent) {
     openTicket++;
+    engineState.vocabReturn = null;
+    hideVocabReturnPill();
     closeScratchpad();
     closeZoomModal();
     stopSpeech();
@@ -2462,38 +2501,89 @@
     return engineState.paper;
   }
 
-  // 单词本“回到原文”：打开试卷 → 展开该大题的逐句翻译（作文则展开范文）→ 滚动并高亮例句
-  async function openPaperAt(paperId, secId, sentenceEn) {
+  // 单词本“溯源至原卷”：打开试卷 → 自动展开逐句翻译/范文/解析 → 精确滚动并高亮原句与目标词 → 显示一键返回原词浮条
+  function markTargetWordInEl(el, word) {
+    if (!el || !word) return;
+    try {
+      const rawW = String(word).trim();
+      if (!rawW) return;
+      const toks = rawW.split(/\s+/).filter((t) => t.length >= 2);
+      const escRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      const pat = toks.length > 1
+        ? new RegExp(`(${escRe(rawW)}|${toks.map((t) => escRe(t.length > 4 ? t.slice(0, -1) : t) + "[a-z']*").join("\\s+(?:\\w+\\s+){0,2}")})`, "gi")
+        : new RegExp(`(?<![A-Za-z])(${escRe(rawW.length > 4 ? rawW.slice(0, -1) : rawW)}[A-Za-z'’]*)(?![A-Za-z])`, "gi");
+      const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+      const nodes = [];
+      let nd;
+      while ((nd = walker.nextNode())) {
+        if (nd.nodeValue && pat.test(nd.nodeValue)) { pat.lastIndex = 0; nodes.push(nd); }
+        pat.lastIndex = 0;
+      }
+      nodes.slice(0, 3).forEach((tn) => {
+        const span = document.createElement("span");
+        span.innerHTML = escapeHTML(tn.nodeValue).replace(pat, '<mark class="vb-trace-word">$1</mark>');
+        tn.parentNode.replaceChild(span, tn);
+      });
+    } catch (e) { /* ignore regex edge cases */ }
+  }
+
+  async function openPaperAt(paperId, secId, sentenceEn, opts) {
+    const o = (opts && typeof opts === "object") ? opts : {};
+    const retCtx = o.fromVocab ? { word: o.word || "", wordId: o.wordId || "", fromReview: Boolean(o.fromReview) } : null;
     if (!(await openPaper(paperId))) return;
     const paper = engineState.paper;
     if (!paper || paper.id !== paperId) return;
+    engineState.vocabReturn = retCtx;
     const secIdx = (paper.sections || []).findIndex((x) => x.id === secId);
     const sec = secIdx >= 0 ? paper.sections[secIdx] : null;
     if (sec) {
       if (sec.type === "writing") engineState.openEssaySections.add(sec.id);
       else if (hasTranslation(sec)) engineState.transMode[sec.id] = "on";
       else if (sec.handout) engineState.peekedHandouts.add(sec.id);
-      renderExamWorkspace();
+      if (o.qNum) engineState.openQuestionKeys.add(qKey(sec.id, o.qNum));
     }
-    const norm = (t) => String(t || "").replace(/[’‘ʼ]/g, "'").replace(/[“”]/g, '"').replace(/[—–]/g, "-").replace(/\s*-+\s*/g, "-").replace(/…/g, "...").replace(/\s+/g, " ").trim().toLowerCase();
+    renderExamWorkspace();
+    if (retCtx) showVocabReturnPill(retCtx);
+
+    const norm = (t) => String(t || "").replace(/[’‘ʼ]/g, "'").replace(/[“”]/g, '"').replace(/[—–]/g, "-").replace(/\s*-+\s*/g, "-").replace(/…|\.{3}/g, "").replace(/\s+/g, " ").trim().toLowerCase();
+    const wordRe = o.word ? new RegExp(`(?<![a-z])${String(o.word).trim().toLowerCase().slice(0, Math.max(3, String(o.word).trim().length - 1)).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`, "i") : null;
+
     setTimeout(() => {
-      const secEl = document.getElementById(`sec_${secId}`);
+      const secEl = document.getElementById(`sec_${secId}`) || document.querySelector("#examWorkspace .exam-section-card");
       if (!secEl) return;
-      let target = secEl;
-      const want = norm(sentenceEn).slice(0, 48);
+      let target = null;
+      const want = norm(sentenceEn).slice(0, 42);
+      // 1) 优先在逐句翻译 .tr-sent 中精确匹配原句
       if (want) {
-        const hit = Array.from(secEl.querySelectorAll(".tr-sent")).find((n) => {
+        target = Array.from(secEl.querySelectorAll(".tr-sent")).find((n) => {
           const en = n.querySelector(".tr-en");
           return en && norm(en.textContent).includes(want);
-        });
-        if (hit) {
-          target = hit;
-          hit.classList.add("vb-flash");
-          setTimeout(() => hit.classList.remove("vb-flash"), 3200);
-        }
+        }) || null;
       }
+      // 2) 若带题号，定位到该题卡片
+      if (!target && o.qNum) {
+        target = document.getElementById(`qcard_${qKey(secId, o.qNum)}`);
+      }
+      // 3) 按目标词在逐句翻译中匹配
+      if (!target && wordRe) {
+        target = Array.from(secEl.querySelectorAll(".tr-sent")).find((n) => {
+          const en = n.querySelector(".tr-en");
+          return en && wordRe.test(norm(en.textContent));
+        }) || null;
+      }
+      // 4) 回退到原文段落或题干
+      if (!target && (want || wordRe)) {
+        target = Array.from(secEl.querySelectorAll(".exam-passage p, .x-stem, .model-essay-body p")).find((n) => {
+          const nt = norm(n.textContent);
+          return (want && nt.includes(want.slice(0, 26))) || (wordRe && wordRe.test(nt));
+        }) || null;
+      }
+      if (!target) target = secEl;
+
+      target.classList.add("vb-trace-hit");
+      if (o.word) markTargetWordInEl(target.querySelector(".tr-en") || target, o.word);
       target.scrollIntoView({ block: "center", behavior: "smooth" });
-    }, 120);
+    }, 140);
   }
 
   // ==================== 下载试卷 ====================

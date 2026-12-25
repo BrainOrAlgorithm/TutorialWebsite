@@ -1966,3 +1966,53 @@ a.st-hs-cell:hover { border-color: color-mix(in srgb, var(--brand) 38%, var(--li
   .vb-sp-zh { font-size: 18px; }
   .vb-sp-inp { font-size: 18px; }
 }
+
+/* ==================== 单词本 ⇄ 真题原卷 双向溯源与一键返回 ==================== */
+.vb-word.is-traceable { cursor: pointer; transition: color .14s; text-align: left; }
+.vb-word.is-traceable:hover { color: var(--brand); text-decoration: underline; text-decoration-thickness: 1.8px; text-underline-offset: 4px; }
+.vb-trace-bar { margin-top: 10px; padding: 9px 13px; border-radius: 10px; background: color-mix(in srgb, var(--brand-w) 45%, var(--card)); border: 1px solid color-mix(in srgb, var(--brand) 22%, var(--line)); display: grid; gap: 7px; }
+.vb-tr-main { display: flex; align-items: center; gap: 8px 10px; flex-wrap: wrap; }
+.vb-tr-tag { flex: none; padding: 2px 8px; border-radius: 99px; font-size: 11.5px; font-weight: 600; background: var(--ok-w); color: var(--ok); white-space: nowrap; }
+.vb-tr-tag.is-mine { background: var(--brand); color: var(--on-brand); }
+.vb-tr-info { flex: 1 1 200px; min-width: 0; font-size: 13.2px; color: var(--ink2); line-height: 1.45; }
+.vb-tr-info b { color: var(--ink); font-weight: 600; }
+.vb-tr-go { flex: none; border-color: color-mix(in srgb, var(--brand) 38%, var(--line)); color: var(--brand); background: var(--card); font-weight: 600; }
+.vb-tr-go:hover { background: var(--brand); border-color: var(--brand); color: var(--on-brand); }
+.vb-tr-more { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; padding-top: 6px; border-top: 1px dashed color-mix(in srgb, var(--brand) 18%, var(--line)); font-size: 12.2px; color: var(--ink3); }
+.vb-tr-chip { padding: 2px 9px; border-radius: 7px; background: var(--card); border: 1px solid var(--line2); font-size: 12.2px; color: var(--ink2); transition: border-color .12s, color .12s, background .12s; }
+.vb-tr-chip:hover { border-color: var(--brand); color: var(--brand); background: var(--brand-w); }
+.vb-rv-trace { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; padding: 9px 13px; border-radius: 10px; background: color-mix(in srgb, var(--brand-w) 45%, var(--card)); border: 1px solid color-mix(in srgb, var(--brand) 22%, var(--line)); font-size: 13px; color: var(--ink2); text-align: left; }
+.vb-rv-trace b { color: var(--ink); }
+
+/* 原卷顶栏 & 悬浮底栏：一键返回单词本该词 */
+.vb-bar-ret { display: inline-flex; align-items: center; gap: 5px; min-height: 36px; padding: 0 13px 0 9px; border-radius: 99px; background: var(--brand); color: var(--on-brand); font-size: 13.5px; font-weight: 600; white-space: nowrap; flex: none; transition: background .12s; }
+.vb-bar-ret:hover { background: var(--brand-d); }
+.vb-bar-ret svg { width: 17px; height: 17px; }
+.vb-ret-pill { position: fixed; left: 50%; bottom: calc(22px + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 64; display: flex; align-items: center; gap: 10px; max-width: calc(100vw - 24px); padding: 8px 10px 8px 16px; border-radius: 99px; background: color-mix(in srgb, var(--card) 96%, transparent); backdrop-filter: blur(10px); border: 1.5px solid color-mix(in srgb, var(--brand) 42%, var(--line)); box-shadow: var(--pop); }
+.vb-rp-txt { font-size: 13.5px; color: var(--ink2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.vb-rp-txt b { font-family: var(--en); color: var(--brand); font-size: 15px; }
+.vb-rp-x { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; color: var(--ink3); flex: none; }
+.vb-rp-x:hover { background: var(--hover); color: var(--ink); }
+
+/* 原卷内精确溯源句高亮 & 目标词脉冲高亮 */
+.vb-trace-hit { background: color-mix(in srgb, var(--brand-w) 68%, var(--card)) !important; box-shadow: inset 3px 0 0 var(--brand), 0 0 0 1px color-mix(in srgb, var(--brand) 28%, var(--line)); border-radius: 10px; padding: 10px 14px !important; transition: background .25s; }
+mark.vb-trace-word { background: var(--mark) !important; color: var(--ink) !important; font-weight: 700; padding: 1px 4px; border-radius: 5px; box-shadow: 0 0 0 2px color-mix(in srgb, var(--part) 36%, transparent); animation: vbWordPulse 1.8s ease 2; }
+@keyframes vbWordPulse { 0%, 100% { box-shadow: 0 0 0 2px color-mix(in srgb, var(--part) 36%, transparent); } 50% { box-shadow: 0 0 0 5px color-mix(in srgb, var(--part) 48%, transparent); } }
+
+/* 返回单词本后，精准滚动并脉冲聚焦目标单词卡片 */
+.vb-card.vb-card-return { background: color-mix(in srgb, var(--brand-w) 55%, var(--card)); box-shadow: inset 4px 0 0 var(--brand); animation: vbCardBack 2.4s ease; }
+@keyframes vbCardBack { 0%, 40% { background: color-mix(in srgb, var(--brand-w) 85%, var(--card)); } 100% { background: transparent; } }
+
+@media (max-width: 1020px) {
+  .vb-ret-pill { bottom: calc(74px + env(safe-area-inset-bottom)); }
+}
+@media (max-width: 720px) {
+  .vb-bar-ret { max-width: 58vw; padding: 0 10px 0 7px; font-size: 12.5px; }
+  .vb-bar-ret span { overflow: hidden; text-overflow: ellipsis; }
+  .vb-ret-pill { padding: 7px 8px 7px 12px; gap: 7px; }
+  .vb-rp-txt { font-size: 12.5px; max-width: 40vw; }
+  .vb-tr-main { gap: 6px; }
+  .vb-tr-go { width: 100%; justify-content: center; }
+  .vb-rv-trace { flex-direction: column; align-items: stretch; }
+  .vb-rv-trace .vb-tr-go { width: 100%; justify-content: center; }
+}
