@@ -536,7 +536,8 @@
             id: `z${secs.length}`,
             title: `${nextRoman()}、${qt}（${E.cleanPaperTitle(p.shortTitle || p.title)}）`,
             plainTitle: undefined,
-            visualId: sv || undefined
+            visualId: sv || undefined,
+            fromPaper: { paperId: p.id, secId: s.id, title: p.shortTitle || p.title, secTitle: s.title }
           }));
           return;
         }
@@ -563,7 +564,8 @@
             passage: re(s.passage),
             visualId: C.getSectionVisualId(p, s) || undefined,
             translation: (s.translation || []).map((x) => Object.assign({}, x, { en: String(x.en || "").replace(/\[\[(\d+)\|/g, (m, n) => (map[n] ? `[[${map[n]}|` : m)) })),
-            handout: null
+            handout: null,
+            fromPaper: { paperId: p.id, secId: s.id, title: p.shortTitle || p.title, secTitle: s.title }
           }));
           return;
         }

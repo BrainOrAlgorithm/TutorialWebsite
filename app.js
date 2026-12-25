@@ -187,7 +187,7 @@
         if (!pick.length) return;
         const map = {}, qq = pick.map((q) => { const c = clone(p, s, q); map[String(q.num)] = c.num; return c; });
         const re = (t) => (typeof t === "string" ? t.replace(/_{2,}(\d+)_{2,}/g, (m, n) => (map[n] ? `__${map[n]}__` : opt && opt.only ? "______" : m)).replace(/\((\d+)\)(\s*_{3,})/g, (m, n, r) => (map[n] ? `(${map[n]})${r}` : m)).replace(/(^|\s)(\d+)\.(\s*_{3,})/g, (m, a, n, r) => (map[n] ? `${a}${map[n]}.${r}` : m)) : t);
-        secs.push(Object.assign({}, s, { id: `v${secs.length}`, title: C.getShortSectionTitle(s.title), instruction: "", questions: qq, passage: re(s.passage), visualId: C.getSectionVisualId(p, s) || undefined, translation: opt && opt.only && Object.keys(map).length < qs.length ? null : (s.translation || []).map((x) => Object.assign({}, x, { en: String(x.en || "").replace(/\[\[(\d+)\|/g, (m, n) => (map[n] ? `[[${map[n]}|` : m)) })), handout: null }));
+        secs.push(Object.assign({}, s, { id: `v${secs.length}`, title: C.getShortSectionTitle(s.title), instruction: "", questions: qq, passage: re(s.passage), visualId: C.getSectionVisualId(p, s) || undefined, translation: opt && opt.only && Object.keys(map).length < qs.length ? null : (s.translation || []).map((x) => Object.assign({}, x, { en: String(x.en || "").replace(/\[\[(\d+)\|/g, (m, n) => (map[n] ? `[[${map[n]}|` : m)) })), handout: null, fromPaper: { paperId: p.id, secId: s.id, title: p.shortTitle || p.title, secTitle: s.title } }));
         return;
       }
       // 理科大题的 (1)(2)(3) 小问要连着题干一起出
@@ -356,7 +356,7 @@
   }
   const go = (h) => { if (location.hash === h) route(); else location.hash = h; };
   const scrollAt = {};
-  let cur = null, internal = 0;
+  let cur = null, internal = 0, pendingVocabReturn = null;
   function route() {
     const h = location.hash || "#/", parts = h.slice(2).split("?")[0].split("/").map((x) => { try { return decodeURIComponent(x); } catch { return x; } });
     if (cur && !cur.startsWith("#/p/") && cur !== "#/do") scrollAt[cur] = window.scrollY;
@@ -380,6 +380,12 @@
     ({ "#/": drawPapers, "#/practice": drawPractice, "#/zujuan": () => window.QCZujuan && window.QCZujuan.render(view, h.includes("?") ? h.split("?")[1] : ""), "#/schools": () => window.QCSchools && window.QCSchools.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/zongping": () => window.QCZongping && window.QCZongping.render(view, h.includes("?") ? h.split("?")[1] : ""), "#/study": () => window.QCStudy && window.QCStudy.render(view, parts.slice(1).join("/"), h.includes("?") ? h.split("?")[1] : ""), "#/wrong": drawWrong, "#/me": drawMe, "#/vocab": () => window.QuanchengVocab.render() })[base]();
     const navHit = NAV.find((n) => n[0] === base);
     document.title = base === "#/" ? TITLE : navHit ? `${navHit[1]} - 泉城题库` : "备考冲刺与诊断 - 泉城题库";
+    if (base === "#/vocab" && pendingVocabReturn) {
+      const vr = pendingVocabReturn;
+      pendingVocabReturn = null;
+      requestAnimationFrame(() => { if (window.QuanchengVocab && window.QuanchengVocab.returnFromTrace) window.QuanchengVocab.returnFromTrace(vr); });
+      return;
+    }
     const y = from && (from.startsWith("#/p/") || from === "#/do" || (base === "#/schools" && !parts[1] && from.startsWith("#/schools/"))) ? scrollAt[h] || 0 : 0;
     requestAnimationFrame(() => window.scrollTo({ top: y, behavior: "instant" }));
   }
@@ -393,6 +399,13 @@
     setView: (v) => go(v === "vocab" ? "#/vocab" : "#/"),
     onExamOpened: (p) => { document.title = `${C.typo(E.cleanPaperTitle(p.title))} - 泉城题库`; const h = `#/p/${p.id}`; if (!p.virtual && location.hash !== h && !location.hash.startsWith(h + "/")) { history.pushState(null, "", h); cur = h; internal++; } },
     onExamClosed: () => {}, onProgressChanged: () => {}, onWrongBookChanged: () => drawNav(),
+    returnToVocab: (ctx) => {
+      internal = 0;
+      pendingVocabReturn = ctx || {};
+      if (E.getCurrentPaper() || document.body.classList.contains("exam-mode-active")) E.closePaper(true);
+      if (location.hash === "#/vocab") route();
+      else location.hash = "#/vocab";
+    },
     leaveExam: () => { if (internal > 0) { internal = 0; const back = base; history.back(); setTimeout(() => { if (/^#\/(p\/|do)/.test(location.hash)) go(back); }, 250); } else go("#/"); }
   };
 

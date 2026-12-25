@@ -29,7 +29,8 @@
     pack: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7.5L12 3l8 4.5v9L12 21l-8-4.5z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>',
     note: '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>',
     play: '<svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M7 5.5v13l11-6.5z"/></svg>',
-    pause: '<svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>'
+    pause: '<svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>',
+    trace: '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M10 14L20 4"/><path d="M20 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h5"/></svg>'
   };
 
   // 济南中考精选核心词包（供一键导入体验科学抗遗忘记词）
@@ -265,11 +266,13 @@
   }
   const matched = (en, w) => [...highlight(en, w).matchAll(/<mark>(.*?)<\/mark>/g)].map((m) => m[1].replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, "&"));
 
-  // ==================== 词典（9,723 条济南真题词汇）& 智能用法/词族拆解 ====================
+  // ==================== 词典（9,723 条济南真题词汇）& 真题原卷溯源索引（168 套英语真题） ====================
   let dict = null;
   let dictArr = null;
   let dictJob = null;
+  let srcJob = null;
   const insightCache = new Map();
+  const provCache = new Map();
 
   function ensureDict() {
     return dictJob || (dictJob = new Promise((ok) => {
@@ -284,6 +287,100 @@
       sc.onerror = () => { dictJob = null; ok(); };
       document.head.appendChild(sc);
     }));
+  }
+  function ensureSources() {
+    return srcJob || (srcJob = new Promise((ok) => {
+      if (window.QC_WORD_SOURCES) { ok(); return; }
+      const sc = document.createElement("script");
+      sc.src = "data/word-sources.js?v=1";
+      sc.onload = () => { provCache.clear(); ok(); };
+      sc.onerror = () => { srcJob = null; ok(); };
+      document.head.appendChild(sc);
+    }));
+  }
+
+  // 解析单条真题溯源列表：优先展示用户「收藏原卷」，自动补足全站 168 套济南英语真题出处（最多 3 套）
+  function getProvenanceList(entry) {
+    if (!entry) return [];
+    const out = [];
+    const seenPid = new Set();
+    (entry.examples || []).forEach((x) => {
+      if (!x || !x.paperId) return;
+      const p = paperById(x.paperId);
+      if (!p) return;
+      const key = `${p.id}|${x.secId || ""}`;
+      if (seenPid.has(key)) return;
+      seenPid.add(key);
+      out.push({
+        paperId: p.id,
+        paperTitle: x.paperTitle || p.shortTitle || p.title,
+        secId: x.secId || "",
+        secTitle: x.secTitle || "",
+        en: x.en || "",
+        zh: x.zh || "",
+        q: x.q || "",
+        mine: true
+      });
+    });
+
+    const ws = window.QC_WORD_SOURCES;
+    if (ws && ws.m && ws.t && out.length < 3) {
+      let cached = provCache.get(entry.key);
+      if (!cached) {
+        cached = [];
+        const keys = lemmas(entry.w);
+        const usedIdx = new Set();
+        for (const k of keys) {
+          const arr = ws.m[k];
+          if (!arr) continue;
+          for (const si of arr) {
+            if (usedIdx.has(si)) continue;
+            usedIdx.add(si);
+            const rec = ws.t[si];
+            if (!rec) continue;
+            const pid = ws.p[rec[0]];
+            const p = paperById(pid);
+            if (!p) continue;
+            cached.push({
+              paperId: pid,
+              paperTitle: p.shortTitle || p.title,
+              secId: rec[1] || "",
+              secTitle: ws.s[rec[2]] || "",
+              en: rec[3] || "",
+              zh: rec[4] || "",
+              q: "",
+              mine: false
+            });
+            if (cached.length >= 4) break;
+          }
+          if (cached.length >= 4) break;
+        }
+        provCache.set(entry.key, cached);
+      }
+      for (const item of cached) {
+        if (out.length >= 3) break;
+        if (out.some((u) => u.paperId === item.paperId)) continue;
+        out.push(item);
+      }
+    }
+    return out;
+  }
+
+  function resolveRealPaperSource(paper, sec, qNum) {
+    if (!paper) return null;
+    if (!paper.virtual && paperById(paper.id)) {
+      return { paperId: paper.id, paperTitle: paper.shortTitle || paper.title, secId: (sec && sec.id) || "", secTitle: shortSecTitle(sec && sec.title), q: qNum || "" };
+    }
+    if (sec && sec.fromPaper && paperById(sec.fromPaper.paperId)) {
+      const fp = sec.fromPaper;
+      const qHit = qNum ? (sec.questions || []).find((q) => String(q.num) === String(qNum) && q.from) : null;
+      return { paperId: fp.paperId, paperTitle: fp.title, secId: fp.secId, secTitle: shortSecTitle(fp.secTitle), q: qHit ? String(qHit.from.num || "") : "" };
+    }
+    const qHit = (sec && sec.questions || []).find((q) => (qNum ? String(q.num) === String(qNum) : true) && q.from && paperById(q.from.paperId));
+    if (qHit && qHit.from) {
+      return { paperId: qHit.from.paperId, paperTitle: qHit.from.title, secId: qHit.from.secId, secTitle: shortSecTitle(qHit.from.secTitle), q: String(qHit.from.num || "") };
+    }
+    return { paperId: "", paperTitle: paper.shortTitle || paper.title, secId: (sec && sec.id) || "", secTitle: shortSecTitle(sec && sec.title), q: qNum || "" };
   }
   function buildDictIndex() {
     if (dict) return;
@@ -521,14 +618,15 @@
     const paper = eng && eng.getCurrentPaper ? eng.getCurrentPaper() : null;
     const secId = btn.dataset.vbSec || "";
     const sec = paper && (paper.sections || []).find((s) => s.id === secId);
+    const realSrc = resolveRealPaperSource(paper, sec, btn.dataset.vbQ || "");
     let en = btn.dataset.vbEn || "", enzh = btn.dataset.vbEnzh || "";
     if (!en && paper) {
-      const hit = findExample(paper.id, secId, btn.dataset.vbW);
+      const hit = findExample((realSrc && realSrc.paperId) || paper.id, (realSrc && realSrc.secId) || secId, btn.dataset.vbW);
       if (hit) { en = cleanEn(hit.en); enzh = hit.zh || ""; }
     }
     return {
       w: btn.dataset.vbW, pos: btn.dataset.vbPos || "", zh: btn.dataset.vbZh || "",
-      ex: paper ? { en, zh: enzh, wzh: btn.dataset.vbZh || "", q: btn.dataset.vbQ || "", paperId: paper.id, paperTitle: paper.shortTitle || paper.title, secId, secTitle: shortSecTitle(sec && sec.title), at: Date.now() } : null,
+      ex: realSrc ? { en, zh: enzh, wzh: btn.dataset.vbZh || "", q: realSrc.q || "", paperId: realSrc.paperId, paperTitle: realSrc.paperTitle, secId: realSrc.secId, secTitle: realSrc.secTitle, at: Date.now() } : null,
       paper
     };
   }
@@ -655,7 +753,8 @@
     } else {
       en = sentenceAround(range, node);
     }
-    const item = findExample(paper.id, secId, text, en);
+    const realSrc = resolveRealPaperSource(paper, sec, "");
+    const item = findExample((realSrc && realSrc.paperId) || paper.id, (realSrc && realSrc.secId) || secId, text, en);
     if (item) {
       const itemEn = cleanEn(item.en);
       if (!en || (en && normKey(itemEn).includes(normKey(en).slice(0, 40)))) en = itemEn;
@@ -664,7 +763,7 @@
       if (wd) { zh = wd.zh; pos = wd.pos || ""; }
     }
     if (!zh) { const d = lookup(text); if (d) { zh = d.zh; pos = pos || d.pos; } }
-    return { w: text, pos, zh, ex: { en, zh: enzh, wzh: zh, paperId: paper.id, paperTitle: paper.shortTitle || paper.title, secId, secTitle: shortSecTitle(sec && sec.title), at: Date.now() }, paper };
+    return { w: text, pos, zh, ex: { en, zh: enzh, wzh: zh, q: (realSrc && realSrc.q) || "", paperId: (realSrc && realSrc.paperId) || "", paperTitle: (realSrc && realSrc.paperTitle) || paper.shortTitle || paper.title, secId: (realSrc && realSrc.secId) || secId, secTitle: (realSrc && realSrc.secTitle) || shortSecTitle(sec && sec.title), at: Date.now() }, paper };
   }
   function onSelectionEnd() {
     setTimeout(() => {
@@ -794,23 +893,44 @@
     </div>`;
   }
 
+  function traceAttrs(p, e, fromReview) {
+    return `data-vb-open="${esc(p.paperId)}" data-vb-osec="${esc(p.secId || "")}" data-vb-oen="${esc(p.en || "")}" data-vb-oq="${esc(p.q || "")}" data-vb-ow="${esc(e.w)}" data-vb-oid="${esc(e.id)}"${fromReview ? ' data-vb-from-rv="1"' : ""}`;
+  }
+
   function cardHTML(e) {
-    const ex = e.examples[0];
-    const more = e.examples.slice(1);
+    const prov = getProvenanceList(e);
+    const primaryProv = prov[0] || null;
+    const savedEx = e.examples[0] || null;
+    const displayEx = (savedEx && savedEx.en) ? savedEx : (primaryProv && primaryProv.en ? primaryProv : savedEx);
+    const more = e.examples.slice(1).filter((x) => x && x.en);
     const st = dueLabel(e);
+
     const exHTML = (x) => `
       <div class="vb-ex">
         ${x.en ? `<div class="vb-ex-en">${highlight(noLead(x.en), e.w)}${saySentHTML(x)}</div>` : ""}
         ${x.zh ? `<div class="vb-ex-zh">${highlightZh(noLead(x.zh), x.wzh || e.zh)}</div>` : ""}
         ${x.wzh && x.wzh !== e.zh ? `<div class="vb-ex-wzh">本处释义：${esc(x.wzh)}</div>` : ""}
-        ${x.paperId ? `<div class="vb-src"><span>来自：${esc(x.paperTitle || "")}${x.secTitle ? ` · ${esc(x.secTitle)}` : ""}</span>
-          <button type="button" class="vb-link" data-vb-open="${esc(x.paperId)}" data-vb-osec="${esc(x.secId || "")}" data-vb-oen="${esc(x.en || "")}" data-vb-oq="${esc(x.q || "")}">${x.q ? `回到第 ${esc(x.q)} 题` : "回到原文"}</button></div>` : (x.paperTitle ? `<div class="vb-src"><span>来源：${esc(x.paperTitle)}</span></div>` : "")}
+        ${x.paperId && paperById(x.paperId) && (!primaryProv || x.paperId !== primaryProv.paperId || x.secId !== primaryProv.secId)
+          ? `<div class="vb-src"><span>来自：${esc(x.paperTitle || "")}${x.secTitle ? ` · ${esc(x.secTitle)}` : ""}</span><button type="button" class="vb-link" ${traceAttrs(x, e, false)}>${x.q ? `溯源第 ${esc(x.q)} 题 ↗` : "溯源至原卷 ↗"}</button></div>`
+          : ""}
       </div>`;
+
+    const traceBarHTML = primaryProv ? `<div class="vb-trace-bar">
+      <div class="vb-tr-main">
+        <span class="vb-tr-tag${primaryProv.mine ? " is-mine" : ""}">${primaryProv.mine ? "收藏原卷" : "真题出处"}</span>
+        <span class="vb-tr-info"><b>${esc(primaryProv.paperTitle)}</b>${primaryProv.secTitle ? ` · ${esc(primaryProv.secTitle)}` : ""}${primaryProv.q ? ` · 第 ${esc(primaryProv.q)} 题` : ""}</span>
+        <button type="button" class="btn btn-xs vb-tr-go" ${traceAttrs(primaryProv, e, false)}>${ICO.trace}溯源看原卷</button>
+      </div>
+      ${prov.length > 1 ? `<div class="vb-tr-more"><span>全站另见真题：</span>${prov.slice(1).map((p2) => `<button type="button" class="vb-tr-chip" ${traceAttrs(p2, e, false)}>${esc(p2.paperTitle)}${p2.secTitle ? ` · ${esc(p2.secTitle)}` : ""} ↗</button>`).join("")}</div>` : ""}
+    </div>` : "";
+
     return `
       <article class="vb-card${e.status === "known" ? " is-known" : ""}" data-vb-id="${esc(e.id)}">
         <div class="vb-card-top">
           <div class="vb-word-line">
-            <span class="vb-word">${esc(e.w)}</span>${e.pos ? `<span class="vb-pos">${esc(e.pos)}</span>` : ""}
+            ${primaryProv
+              ? `<button type="button" class="vb-word is-traceable" ${traceAttrs(primaryProv, e, false)} title="点击直接溯源至原卷出处（${esc(primaryProv.paperTitle)}）">${esc(e.w)}</button>`
+              : `<span class="vb-word">${esc(e.w)}</span>`}${e.pos ? `<span class="vb-pos">${esc(e.pos)}</span>` : ""}
             ${sayWordHTML(e, "vb-say-word")}
             <span class="vb-srs-pill ${st.cls}">${esc(st.text)}</span>
             ${stageBarsHTML(e.stage)}
@@ -826,9 +946,10 @@
           </div>
         </div>
         <div class="vb-mean"><span class="vb-mean-k">释义</span>${esc(e.zh || "（未填写释义）")}</div>
-        ${ex ? exHTML(ex) : ""}
+        ${displayEx ? exHTML(displayEx) : ""}
+        ${traceBarHTML}
         ${insightsHTML(e, true)}
-        ${more.length ? `<details class="vb-more"><summary>另见 ${more.length} 处真题例句</summary>${more.map(exHTML).join("")}</details>` : ""}
+        ${more.length ? `<details class="vb-more"><summary>另见 ${more.length} 处收藏例句</summary>${more.map(exHTML).join("")}</details>` : ""}
       </article>`;
   }
 
@@ -941,6 +1062,9 @@
     if (!root) return;
     ensureDict().then(() => {
       if (isViewVisible() && !render._dictRendered) { render._dictRendered = true; render(); }
+    });
+    ensureSources().then(() => {
+      if (isViewVisible() && !render._srcRendered) { render._srcRendered = true; render(); }
     });
     if (!bookById(ui.bookId) && ui.bookId !== "all") ui.bookId = "all";
     const all = store.entries;
@@ -1137,10 +1261,7 @@
     if (sp) { speak(sp.dataset.vbSpeak); return; }
     const op = t.closest("[data-vb-open]");
     if (op) {
-      const eng = window.QuanchengExamEngine;
-      if (!paperById(op.dataset.vbOpen)) { toast("这套试卷暂时不可用"); return; }
-      if (op.dataset.vbOq) { location.hash = `#/p/${op.dataset.vbOpen}/${op.dataset.vbOsec}/${encodeURIComponent(op.dataset.vbOq)}`; return; }
-      if (eng && eng.openPaperAt) eng.openPaperAt(op.dataset.vbOpen, op.dataset.vbOsec, op.dataset.vbOen);
+      jumpToSourceFromEl(op);
       return;
     }
     const startBtn = t.closest("[data-vb-start]");
@@ -1195,9 +1316,81 @@
     if (e.key === "Enter" && e.target.matches && e.target.matches("[data-vb-add-w],[data-vb-add-zh],[data-vb-add-ex]")) { const ok = viewEl() && viewEl().querySelector("[data-vb-add-submit]"); if (ok) { e.preventDefault(); ok.click(); } }
   });
 
-  // ==================== 5 大科学记词沉浸式学习仓（#vbReview） ====================
+  // ==================== 5 大科学记词沉浸式学习仓（#vbReview）& 双向溯源 ====================
   let rv = null;
+  let pausedReview = null;
   let listenTimer = 0;
+
+  function jumpToSourceFromEl(op) {
+    const eng = window.QuanchengExamEngine;
+    const pid = op.dataset.vbOpen || "";
+    if (!paperById(pid)) { toast("这套试卷暂时不可用"); return; }
+    const fromReview = op.dataset.vbFromRv === "1";
+    if (fromReview && rv) {
+      pausedReview = rv;
+      closeReview(true);
+    }
+    if (eng && eng.openPaperAt) {
+      eng.openPaperAt(pid, op.dataset.vbOsec || "", op.dataset.vbOen || "", {
+        qNum: op.dataset.vbOq || "",
+        word: op.dataset.vbOw || "",
+        wordId: op.dataset.vbOid || "",
+        fromVocab: true,
+        fromReview
+      });
+    }
+  }
+
+  function returnFromTrace(ctx) {
+    const c = ctx || {};
+    if (c.fromReview && pausedReview) {
+      rv = pausedReview;
+      pausedReview = null;
+      mountReviewModal();
+      drawReview();
+      if (rv.mode === "listen" && rv.listenPlaying) {
+        const cur = currentItem();
+        if (cur) startListenCycle(cur.entry);
+      }
+      return;
+    }
+    pausedReview = null;
+    if (c.wordId) {
+      const targetEntry = store.entries.find((x) => x.id === c.wordId);
+      if (targetEntry) {
+        if (ui.bookId !== "all" && targetEntry.bookId !== ui.bookId) ui.bookId = "all";
+        if (ui.search && !filteredEntries().some((x) => x.id === c.wordId)) ui.search = "";
+        if (ui.filter !== "all" && !filteredEntries().some((x) => x.id === c.wordId)) ui.filter = "all";
+      }
+    }
+    render();
+    if (c.wordId) {
+      setTimeout(() => {
+        const card = document.querySelector(`#vocabView .vb-card[data-vb-id="${CSS.escape(c.wordId)}"]`);
+        if (card) {
+          card.scrollIntoView({ block: "center", behavior: "smooth" });
+          card.classList.remove("vb-card-return");
+          void card.offsetWidth;
+          card.classList.add("vb-card-return");
+          setTimeout(() => card.classList.remove("vb-card-return"), 3200);
+        }
+      }, 90);
+    }
+  }
+
+  function mountReviewModal() {
+    closeReview(true);
+    const m = document.createElement("div");
+    m.className = "vb-review";
+    m.id = "vbReview";
+    m.setAttribute("role", "dialog");
+    m.setAttribute("aria-modal", "true");
+    m.setAttribute("aria-label", "科学抗遗忘背单词");
+    document.body.appendChild(m);
+    document.body.classList.add("vb-review-open");
+    m.addEventListener("click", onReviewClick);
+    m.addEventListener("submit", onReviewSubmit);
+  }
 
   function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 
@@ -1281,7 +1474,8 @@
   }
 
   async function openStudyStudio(bookId, mode, onlyIds) {
-    await ensureDict();
+    await Promise.all([ensureDict(), ensureSources()]);
+    pausedReview = null;
     const scope = entriesOf(bookId);
     if (!scope.length) { toast("当前单词本里还没有单词，先添加或导入核心词包吧"); return; }
 
@@ -1322,17 +1516,7 @@
       uniqueTotal: pool.length
     };
 
-    closeReview(true);
-    const m = document.createElement("div");
-    m.className = "vb-review";
-    m.id = "vbReview";
-    m.setAttribute("role", "dialog");
-    m.setAttribute("aria-modal", "true");
-    m.setAttribute("aria-label", "科学抗遗忘背单词");
-    document.body.appendChild(m);
-    document.body.classList.add("vb-review-open");
-    m.addEventListener("click", onReviewClick);
-    m.addEventListener("submit", onReviewSubmit);
+    mountReviewModal();
     prepareCurrentCard();
     drawReview();
   }
@@ -1501,7 +1685,12 @@
     const cur = currentItem();
     if (!cur) return;
     const { slot, entry: e, task } = cur;
-    const x = e.examples[0] || {};
+    const prov = getProvenanceList(e);
+    const primaryProv = prov[0] || null;
+    const x = (e.examples[0] && e.examples[0].en) ? e.examples[0] : (primaryProv || e.examples[0] || {});
+    const rvTraceHTML = primaryProv
+      ? `<div class="vb-rv-trace"><span>${primaryProv.mine ? "收藏原卷" : "真题出处"}：<b>${esc(primaryProv.paperTitle)}</b>${primaryProv.secTitle ? ` · ${esc(primaryProv.secTitle)}` : ""}</span><button type="button" class="btn btn-xs vb-tr-go" ${traceAttrs(primaryProv, e, true)}>${ICO.trace}溯源看原卷</button></div>`
+      : "";
     const pct = Math.min(100, Math.round((rv.i / rv.queue.length) * 100));
     const taskLabel = { card: "听音闪卡", quiz: "四选一识义", spell: "语境拼写", listen: "磨耳朵连播" }[task];
 
@@ -1517,7 +1706,7 @@
           <div class="vb-rv-mean">${esc(e.zh || "（未填写释义）")}</div>
           ${x.en ? `<div class="vb-rv-ex">${highlight(noLead(x.en), e.w)}${saySentHTML(x)}${x.zh ? `<div class="vb-ex-zh">${highlightZh(noLead(x.zh), x.wzh || e.zh)}</div>` : ""}</div>` : ""}
           ${insightsHTML(e, false)}
-          ${x.paperTitle ? `<div class="vb-rv-src">来自：${esc(x.paperTitle)}${x.secTitle ? ` · ${esc(x.secTitle)}` : ""}</div>` : ""}
+          ${rvTraceHTML}
           <div class="vb-rv-rate">
             <button type="button" class="btn vb-r-again" data-rv-rate="again"><b>不认识</b><small>马上回炉重考</small></button>
             <button type="button" class="btn vb-r-hard" data-rv-rate="hard"><b>有点模糊</b><small>本轮尾再测 · 1天</small></button>
@@ -1550,6 +1739,7 @@
         </div>
         ${answered ? `
           ${insightsHTML(e, false)}
+          ${rvTraceHTML}
           <div class="vb-rv-actions">
             ${isRight
               ? `<button type="button" class="btn btn-primary" data-rv-rate="good">答对升阶，下一词 →（回车）</button><button type="button" class="btn" data-rv-rate="master">太熟了·直接斩词</button>`
@@ -1578,6 +1768,7 @@
             <div class="mm-diff-line"><span>${res.ok ? "拼写完全正确！" : `逐字母核对（标准拼写：<b>${esc(e.w)}</b>）：`}</span><div class="mm-diff-txt" style="font-family:var(--en)">${res.html}</div></div>
           </div>
           ${insightsHTML(e, false)}
+          ${rvTraceHTML}
           <div class="vb-rv-actions">
             ${res.ok
               ? `<button type="button" class="btn btn-primary" data-rv-rate="${rv.spellHintLen >= 2 ? "hard" : "good"}">${rv.spellHintLen >= 2 ? "用了提示 · 巩固 1 天，下一词 →" : "拼写过关升阶，下一词 →（回车）"}</button>`
@@ -1592,6 +1783,7 @@
         <div class="vb-rv-mean${rv.show ? "" : " is-dim"}">${rv.show ? esc(e.zh || "（未填写释义）") : "正在朗读，请先在脑中回想词义…"}</div>
         ${x.en ? `<div class="vb-rv-ex">${highlight(noLead(x.en), e.w)}${saySentHTML(x)}${rv.show && x.zh ? `<div class="vb-ex-zh">${highlightZh(noLead(x.zh), x.wzh || e.zh)}</div>` : ""}</div>` : ""}
         ${rv.show ? insightsHTML(e, false) : ""}
+        ${rv.show ? rvTraceHTML : ""}
         <div class="vb-ls-ctrl">
           <button type="button" class="btn" data-rv-ls-step="-1">← 上一词</button>
           <button type="button" class="btn btn-primary" data-rv-ls-toggle>${rv.listenPlaying ? `${ICO.pause}暂停连播` : `${ICO.play}继续连播`}</button>
@@ -1639,7 +1831,9 @@
 
   function onReviewClick(ev) {
     const t = ev.target;
-    if (t.closest("[data-rv-close]") || t.id === "vbReview") { closeReview(); return; }
+    const op = t.closest("[data-vb-open]");
+    if (op) { jumpToSourceFromEl(op); return; }
+    if (t.closest("[data-rv-close]") || t.id === "vbReview") { pausedReview = null; closeReview(); return; }
     if (t.closest("[data-rv-autospeak]")) { store.prefs.autoSpeak = !store.prefs.autoSpeak; save(); drawReview(); return; }
     if (t.closest("[data-rv-replay]")) { const c = currentItem(); if (c) playWordNow(c.entry); return; }
     if (t.closest("[data-rv-blind]")) { rv.blindAudio = !rv.blindAudio; drawReview(); return; }
@@ -1736,7 +1930,8 @@
     count: () => store.entries.length,
     openView,
     lookup,
-    openStudyStudio
+    openStudyStudio,
+    returnFromTrace
   };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", updateBadges); else updateBadges();
 })();
