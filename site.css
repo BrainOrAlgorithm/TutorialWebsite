@@ -1187,12 +1187,44 @@ mark.kx { padding: 1px 4px 1px 2px; border-radius: 4px; background: var(--k0, no
 .fls-mm-ex:not(.is-pass) .fls-mm-ex-math strong { background: color-mix(in srgb, var(--bad) 14%, var(--card)); color: var(--bad); }
 .fls-mm-ex p { font-size: 14px; line-height: 1.75; color: var(--ink2); margin: 0; text-wrap: pretty; }
 
+.fls-trio-wrap { margin-top: 2px; padding: 18px 20px; border-radius: 13px; background: var(--card); border: 1.5px solid color-mix(in srgb, var(--brand) 22%, var(--line)); }
+.fls-trio-h { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+.fls-trio-h h4 { font-size: 16.5px; color: var(--ink); margin: 0 0 5px; line-height: 1.45; }
+.fls-trio-h p { font-size: 13.8px; color: var(--ink2); margin: 0; line-height: 1.7; text-wrap: pretty; }
+.fls-exam-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.fls-ex-card { padding: 15px 16px; border-radius: 12px; background: var(--soft); border: 1.5px solid var(--line); border-top-width: 4px; display: flex; flex-direction: column; min-width: 0; }
+.fls-ex-card.is-pub { border-top-color: var(--brand); background: color-mix(in srgb, var(--brand-w) 30%, var(--card)); }
+.fls-ex-card.is-intl { border-top-color: #d97706; background: color-mix(in srgb, #fef3c7 34%, var(--card)); }
+.fls-ex-card.is-zp { border-top-color: var(--ok); background: color-mix(in srgb, var(--ok-w) 30%, var(--card)); }
+.fls-ex-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+.fls-ex-badge { display: inline-block; padding: 2px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; }
+.fls-ex-card.is-pub .fls-ex-badge { background: var(--brand-w); color: var(--brand); }
+.fls-ex-card.is-intl .fls-ex-badge { background: #fef3c7; color: #b45309; }
+.fls-ex-card.is-zp .fls-ex-badge { background: var(--ok-w); color: var(--ok); }
+.fls-ex-top strong { font-size: 14.5px; font-variant-numeric: tabular-nums; color: var(--ink); }
+.fls-ex-card h5 { font-size: 16px; color: var(--ink); margin: 0 0 3px; line-height: 1.35; }
+.fls-ex-sub { font-size: 12.5px; color: var(--ink3); margin-bottom: 11px; padding-bottom: 9px; border-bottom: 1px dashed var(--line2); }
+.fls-ex-kv { margin: 0; display: grid; gap: 8px; }
+.fls-ex-kv > div { display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 8px; align-items: baseline; font-size: 13.5px; line-height: 1.68; }
+.fls-ex-kv dt { font-weight: 600; color: var(--ink); font-size: 12.8px; }
+.fls-ex-kv dd { margin: 0; color: var(--ink2); text-wrap: pretty; }
+.fls-warn-box { margin-top: 14px; padding: 14px 16px; border-radius: 11px; background: color-mix(in srgb, var(--bad) 9%, var(--card)); border: 1.5px solid color-mix(in srgb, var(--bad) 42%, var(--line)); }
+.fls-warn-box > b { display: block; font-size: 14.8px; color: var(--bad); margin-bottom: 5px; line-height: 1.45; }
+.fls-warn-box > p { margin: 0; font-size: 13.8px; line-height: 1.75; color: var(--ink2); text-wrap: pretty; }
+.fls-prep-grid { margin-top: 14px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 11px; }
+.fls-prep-it { padding: 12px 13px; border-radius: 10px; background: var(--soft); border: 1px solid var(--line); min-width: 0; }
+.fls-prep-it > b { display: block; font-size: 13.8px; color: var(--ink); margin-bottom: 4px; }
+.fls-prep-it > p { margin: 0; font-size: 13px; line-height: 1.66; color: var(--ink2); text-wrap: pretty; }
+[data-theme="dark"] .fls-ex-card.is-intl { background: color-mix(in srgb, #78350f 24%, var(--card)); }
+[data-theme="dark"] .fls-ex-card.is-intl .fls-ex-badge { background: rgba(245, 158, 11, .2); color: #fbbf24; }
+
 @media (max-width: 960px) {
   .fls-mm-tree { grid-template-columns: minmax(0, 1fr); gap: 12px; }
   .fls-mm-svg { display: none; }
   .fls-mm-branches { padding-left: 12px; border-left: 2.5px solid color-mix(in srgb, var(--brand) 38%, var(--line)); }
   .fls-mm-leaves-6 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .fls-mm-leaves-4, .fls-mm-ex2 { grid-template-columns: minmax(0, 1fr); }
+  .fls-mm-leaves-4, .fls-mm-ex2, .fls-exam-3 { grid-template-columns: minmax(0, 1fr); }
+  .fls-prep-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .zp-intro-3, .zp-timeline, .zp-eval-grid, .zp-dossier-grid, .zp-intensity-3, .zp-iv-grid, .pol-paths, .pol-compare-2, .pol-steps-4, .pol-year-grid { grid-template-columns: minmax(0, 1fr); }
   .pol-score-6 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .hs-path-grid { grid-template-columns: minmax(0, 1fr); }
@@ -1204,6 +1236,8 @@ mark.kx { padding: 1px 4px 1px 2px; border-radius: 4px; background: var(--k0, no
   .fls-eq-pill { min-width: 0; flex: 1 1 110px; padding: 8px 10px; }
   .fls-eq-pill strong { font-size: 17px; }
   .fls-mm-leaves-6 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fls-prep-grid { grid-template-columns: minmax(0, 1fr); }
+  .fls-ex-kv > div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
   .fls-sc-row { grid-template-columns: minmax(0, 1fr); gap: 5px; }
   .fls-sc-val { text-align: left; display: flex; align-items: baseline; gap: 8px; }
   .fls-stage-tbl thead { display: none; }
