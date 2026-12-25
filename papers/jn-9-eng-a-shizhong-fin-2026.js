@@ -18,9 +18,9 @@ window.JINAN_PAPERS.push({
   "sections": [
     {
       "id": "sec-0",
-      "title": "第一部分 听力（1–20 题，暂无录音和答案）",
+      "title": "第一部分 听力",
       "type": "mcq",
-      "subtitle": "共四节20小题，每小题1.5分，满分30分。1–5 题选出所听到的句子；6–10 题每题一段对话；11–15 题围绕 Jiayi 和 Tianyu 的同一段对话；16–20 题围绕“智能学生证”的同一段材料。本站暂未附录音与官方答案，本节不判分。",
+      "subtitle": "共四节20小题，每小题1.5分，满分30分。1–5 题选出所听到的句子；6–10 题每题一段对话；11–15 题围绕 Jiayi 和 Tianyu 的同一段对话；16–20 题围绕“智能学生证”的同一段材料。已附原卷真实听力录音、逐句听力原文及逐题核定答案解析，支持拖拽与倍速播放。",
       "questions": [
         {
           "id": "1",
@@ -39,10 +39,10 @@ window.JINAN_PAPERS.push({
               "text": "I think they're fun to watch."
             }
           ],
-          "answer": "",
+          "answer": "C",
           "score": 1.5,
           "knowledgePoint": "听辨句子 · 谓语动词与时态",
-          "analysis": "**① 读题预测**：本题要求选出所听到的句子。三个选项都以 I 开头，区别在谓语和时态：A. I felt lucky to be alive（一般过去时，felt 是 feel 的过去式，“我觉得能活下来很幸运”）；B. I'm trying to keep my cool（现在进行时，keep one's cool 意为“保持冷静”）；C. I think they're fun to watch（一般现在时，“我觉得它们看起来很有趣”）。\n**② 听音要点**：抓 I 后面的第一个动词：felt / I'm trying / think，三者发音差别明显；再用句末关键词 alive、cool、watch 确认。注意 felt 与 fell（摔倒）发音相近，要连着后面的 lucky 一起听。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "录音朗读原句为 \"I think they are fun to watch.\"（我觉得它们看起来很有趣），与选项 C（I think they're fun to watch.）完全一致，故选 C。",
           "handout": {
             "core": "先比较选项差异：I 后面的谓语动词（felt / 'm trying / think）。",
             "trap": "felt 与 fell 发音相近，要结合后面的 lucky 判断。",
@@ -70,10 +70,10 @@ window.JINAN_PAPERS.push({
               "text": "What did you see that night?"
             }
           ],
-          "answer": "",
+          "answer": "B",
           "score": 1.5,
           "knowledgePoint": "听辨句子 · 特殊疑问句（疑问词 + 时态）",
-          "analysis": "**① 读题预测**：三个选项都是特殊疑问句：A. What do you remember?（一般现在时，“你记得什么？”）；B. Who was it invented by?（一般过去时的被动语态，“它是谁发明的？”）；C. What did you see that night?（一般过去时，“那天晚上你看到了什么？”）。\n**② 听音要点**：先听句首疑问词：听到 Who 即可锁定 B；若是 What，再听助动词是 do 还是 did，并用 remember 或 see that night 确认。B 项句末的 invented by 是被动语态的标志。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "录音朗读原句为 \"Who was it invented by?\"（它是谁发明的？），句首疑问词为 Who，句末为 invented by，与选项 B 完全一致，故选 B。",
           "handout": {
             "core": "疑问词 Who / What 先排除一项，再听 do / did。",
             "trap": "do 与 did 读音接近，要结合 remember、that night 判断。",
@@ -101,10 +101,10 @@ window.JINAN_PAPERS.push({
               "text": "Don't be hard on yourself."
             }
           ],
-          "answer": "",
+          "answer": "A",
           "score": 1.5,
           "knowledgePoint": "听辨句子 · 否定祈使句（Never / Don't）",
-          "analysis": "**① 读题预测**：三个选项都是否定祈使句：A. Never talk to strangers!（永远不要和陌生人说话！）；B. Don't use paper napkins.（不要用纸巾。）；C. Don't be hard on yourself.（别对自己太苛刻。）\n**② 听音要点**：先听句首是 Never 还是 Don't，听到 Never 即可锁定 A；若是 Don't，再分辨后面是 use paper napkins 还是 be hard on yourself。strangers、napkins、yourself 都是很好的确认词。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "录音朗读原句为 \"Never talk to strangers!\"（永远不要和陌生人说话！），句首为 Never 且关键词为 strangers，与选项 A 完全一致，故选 A。",
           "handout": {
             "core": "先听 Never / Don't，再听后面的动词短语。",
             "trap": "B、C 都以 Don't 开头，不能只听第一个词。",
@@ -132,10 +132,10 @@ window.JINAN_PAPERS.push({
               "text": "What a great jacket!"
             }
           ],
-          "answer": "",
+          "answer": "A",
           "score": 1.5,
           "knowledgePoint": "听辨句子 · 感叹句（What a ... / How ...）",
-          "analysis": "**① 读题预测**：三个选项都是感叹句：A. What a cool story!（多酷的故事啊！）；B. How time flies!（时间过得真快啊！）；C. What a great jacket!（多棒的夹克啊！）。A、C 是“What a + 形容词 + 名词”，B 是“How + 主语 + 谓语”。\n**② 听音要点**：先听开头是 What a 还是 How，听到 How 即可锁定 B；若是 What a，再分辨 cool story 还是 great jacket——形容词和名词都要听清。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "录音朗读原句为 \"What a cool story!\"（多酷的故事啊！），结构为 What a + cool story，与选项 A 完全一致，故选 A。",
           "handout": {
             "core": "感叹句先分 What a / How，再听形容词 + 名词。",
             "trap": "A、C 结构完全相同，story 和 jacket 才是区分点。",
@@ -163,10 +163,10 @@ window.JINAN_PAPERS.push({
               "text": "Do you remember Mr. Hunt?"
             }
           ],
-          "answer": "",
+          "answer": "C",
           "score": 1.5,
           "knowledgePoint": "听辨句子 · 一般疑问句（Did / Can / Do）",
-          "analysis": "**① 读题预测**：三个选项都是一般疑问句，句首助动词不同：A. Did you oversleep?（你睡过头了吗？）；B. Can medicine help the king?（药能治好国王吗？）；C. Do you remember Mr. Hunt?（你记得 Hunt 先生吗？）\n**② 听音要点**：先听句首 Did / Can / Do，可直接区分三项；再用 oversleep、medicine / king、Mr. Hunt 确认。注意 Did 与 Do 读音接近，但 A、C 后面的 oversleep 和 remember 差别明显。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "录音朗读原句为 \"Do you remember Mr. Hunt?\"（你记得 Hunt 先生吗？），句首助动词为 Do，关键词为 remember Mr. Hunt，与选项 C 完全一致，故选 C。",
           "handout": {
             "core": "句首助动词 Did / Can / Do 是第一区分点。",
             "trap": "Did 与 Do 读音相近，要听后面的动词。",
@@ -194,10 +194,10 @@ window.JINAN_PAPERS.push({
               "text": "Walking."
             }
           ],
-          "answer": "",
+          "answer": "A",
           "score": 1.5,
           "knowledgePoint": "短对话 · 日常活动（锻炼方式）",
-          "analysis": "**① 读题预测**：题干问 Wang Lei 每天做什么运动来锻炼身体，三个选项是三种运动：跑步、游泳、散步。对话中很可能提到不止一种运动。\n**② 听音要点**：抓住题干中的 every day（每天），区分“每天做的”和“偶尔做 / 以前做 / 打算做的”；注意 but、now、usually 等词后面的信息。running、swimming、walking 都以 -ing 结尾，要听清前面的词根。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "对话中男士根据智能手表上的跑步记录判断：\"Wang Lei runs every day, so it might be his.\"（王磊每天都跑步，所以这可能是他的）。因此王磊每天做的运动是跑步（Running），故选 A。",
           "handout": {
             "core": "抓住 every day，区分“每天做的”和其他时间做的。",
             "trap": "对话中最先出现的运动不一定就是答案。",
@@ -225,10 +225,10 @@ window.JINAN_PAPERS.push({
               "text": "Surprised."
             }
           ],
-          "answer": "",
+          "answer": "B",
           "score": 1.5,
           "knowledgePoint": "短对话 · 推断人物情绪",
-          "analysis": "**① 读题预测**：题干问 Peter 现在最可能是什么感受，most likely 说明答案要根据对话内容推断，录音里不一定直接说出情绪词。三个选项：兴奋、失望、惊讶。\n**② 听音要点**：重点听 Peter 遇到了什么事（好事还是坏事、是否出乎意料），以及他的语气；注意题干中的 now——如果情绪前后有变化，以“现在”为准。一般来说，Really? / I can't believe it 多与惊讶有关，missed、lost、couldn't 等多与失望有关。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "Peter 低落地说：\"Oh, I just saw the final score of the basketball game. Our team lost by one point.\"（我刚看了篮球赛的最终比分，我们队以一分之差输了）。球队一分惜败，由此可推断 Peter 现在最可能感到失望（Disappointed），故选 B。",
           "handout": {
             "core": "情绪推断题：听事件 + 听语气，以 now 时的情绪为准。",
             "trap": "不要把另一位说话人的情绪当成 Peter 的情绪。",
@@ -256,10 +256,10 @@ window.JINAN_PAPERS.push({
               "text": "Folk."
             }
           ],
-          "answer": "",
+          "answer": "C",
           "score": 1.5,
           "knowledgePoint": "短对话 · 喜好（音乐类型）",
-          "analysis": "**① 读题预测**：题干问哪种音乐能帮助 Linda 放松，三个选项是三种音乐类型：流行乐、摇滚乐、民谣。\n**② 听音要点**：注意 relax（放松）这个关键词——对话可能提到 Linda 喜欢不止一种音乐，要找“让她放松”的那一种；还要分清说话人：另一方喜欢的音乐类型可能是干扰项。pop、rock 都很短，要听清。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "男士问看起来很放松的 Linda 在听什么，Linda 回答：\"Just some traditional Chinese dizi music. It always makes me feel peaceful after a busy day.\"（一些中国传统笛子音乐，总能让我在忙碌一天后感到平静）。中国传统笛子乐属于民族音乐（Folk），故选 C。",
           "handout": {
             "core": "抓 relax：找“能让她放松”的那种音乐。",
             "trap": "注意分清 Linda 与另一位说话人的喜好。",
@@ -288,10 +288,10 @@ window.JINAN_PAPERS.push({
               "text": "The woman shouldn't fight with her friend."
             }
           ],
-          "answer": "",
+          "answer": "B",
           "score": 1.5,
           "knowledgePoint": "短对话 · 理解说话人的意图",
-          "analysis": "**① 读题预测**：题干问男士的话是什么意思，属于“言外之意”题。三个选项都和女士与朋友的关系有关：A. 女士应该保持安静；B. 女士可以先和朋友谈谈；C. 女士不应该和朋友吵架。可以预测场景：女士和朋友之间出了问题，男士给出看法或建议。\n**② 听音要点**：重点听男士的回应，尤其是 Why not ...? / You'd better ... / How about ...? 等提建议的句型；男士可能不会说出选项原话，要把他的话和选项进行同义转换。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "女士因昨天发生不愉快、好朋友今天没理自己而烦恼，男士回应：\"For best friends, I think who talks first is not so important.\"（对好朋友来说，我觉得谁先开口并不那么重要），言外之意是建议女士可以先主动和朋友谈谈（talk to her friend first），故选 B。",
           "handout": {
             "core": "意图题：听男士的建议句型，再做同义转换。",
             "trap": "选项内容可能都在对话中出现过，要看男士真正的意思。",
@@ -319,10 +319,10 @@ window.JINAN_PAPERS.push({
               "text": "Boring."
             }
           ],
-          "answer": "",
+          "answer": "A",
           "score": 1.5,
           "knowledgePoint": "短对话 · 描述学习方法",
-          "analysis": "**① 读题预测**：题干问 Tina 的学习方法是什么样的，三个选项是形容词：有创意的、困难的、无聊的。对话中很可能先描述具体做法，再要求我们概括成一个形容词。\n**② 听音要点**：听清 Tina 具体怎样学习，再判断这种方法的特点；留意说话人的评价词，如 interesting、new、special 往往与 creative 对应，hard 与 difficult 对应；boring 有时会以否定形式出现（not boring at all），要特别小心。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "被问及如何记忆语法规则时，Tina 说：\"I always connect them with interesting stories or songs. It works well.\"（我总是把它们和有趣的故事或歌曲联系起来，效果很好）。这种记忆方法颇具创意（Creative）；注意 difficult 是男士形容自己学英语的感受，属干扰项，故选 A。",
           "handout": {
             "core": "先听具体做法，再概括成形容词。",
             "trap": "注意否定句：not boring 恰好不是 boring。",
@@ -350,10 +350,10 @@ window.JINAN_PAPERS.push({
               "text": "By taxi."
             }
           ],
-          "answer": "",
+          "answer": "B",
           "score": 1.5,
           "knowledgePoint": "长对话 · 交通方式",
-          "analysis": "**① 读题预测**：11—15 题题干都围绕 Jiayi 和 Tianyu，涉及泉城广场、大明湖、山东博物馆、午餐，可预测是两人计划在济南游玩的同一段长对话。本题问两人从泉城广场到大明湖怎么去：地铁、公交还是出租车。\n**② 听音要点**：交通方式题常有“先提出一种、再改变主意”的情况，要以最后的决定为准；注意 take the subway / take a bus / take a taxi 以及 by subway / bus / taxi 等说法，以及否定某种方式的理由（太远、太贵、太慢等）。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "Tianyu 在规划上午行程时明确说到：\"Let's meet at Quancheng Square at 9:00 a.m. We will take a bus to Daming Lake.\"（我们上午九点在泉城广场集合，乘公交去大明湖）。乘出租车（taxi）是下午去九如山的交通方式，属干扰项，故选 B。",
           "handout": {
             "core": "交通方式以最后的决定为准。",
             "trap": "最先提到的交通方式往往会被否定。",
@@ -382,10 +382,10 @@ window.JINAN_PAPERS.push({
               "text": "Ancient inventions."
             }
           ],
-          "answer": "",
+          "answer": "C",
           "score": 1.5,
           "knowledgePoint": "长对话 · 细节（展览主题）",
-          "analysis": "**① 读题预测**：题干问山东博物馆的展览是关于什么的：现代艺术、济南历史还是古代发明。\n**② 听音要点**：抓 Shandong Museum 和 show 附近的内容；三个选项差别明显，听到 modern art、history、ancient inventions 等关键词即可判断；不要把对话中顺带提到的其他内容当成展览主题。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "Jiayi 提到山东博物馆的展览时说：\"we can go to Shandong Museum. There's a great show about ancient Chinese inventions.\"（那里有一场关于中国古代发明的精彩展览），对应选项 C（Ancient inventions），故选 C。",
           "handout": {
             "core": "定位 Shandong Museum + show，听展览主题。",
             "trap": "history、ancient 都与“过去”有关，要听清是“济南历史”还是“古代发明”。",
@@ -414,10 +414,10 @@ window.JINAN_PAPERS.push({
               "text": "Dumplings."
             }
           ],
-          "answer": "",
+          "answer": "A",
           "score": 1.5,
           "knowledgePoint": "长对话 · 细节（午餐食物）",
-          "analysis": "**① 读题预测**：题干问他们午餐打算尝试什么：把子肉（济南特色菜）、火锅还是饺子。\n**② 听音要点**：抓 lunch 和 try（尝试）这两个词；对话可能提到几种食物，要分清“打算午饭尝试的”和“其他时间吃的 / 被否定的”。Ba Zi Rou 是汉语拼音，听起来与英文单词不同，比较好辨认。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "Tianyu 安排餐饮时说：\"For lunch, we'll have Ba Zi Rou and some You Xuan... And we'll eat dumplings for dinner.\"（午餐吃把子肉和油旋……晚餐吃饺子）。题目问午餐（for lunch），饺子是晚餐干扰项，故选 A。",
           "handout": {
             "core": "抓 lunch + try，找午饭要尝试的食物。",
             "trap": "晚饭吃的或被否定的食物是常见干扰项。",
@@ -445,10 +445,10 @@ window.JINAN_PAPERS.push({
               "text": "It may be closed."
             }
           ],
-          "answer": "",
+          "answer": "B",
           "score": 1.5,
           "knowledgePoint": "长对话 · 原因（担心的理由）",
-          "analysis": "**① 读题预测**：题干问 Tianyu 为什么担心下午的行程：可能下雪、可能人多、可能关门。三个选项都用 may，说明担心的是“可能发生的情况”。\n**② 听音要点**：听 worry / worried / afraid 后面的内容，以及 because 引出的理由；snow 可能与天气预报有关，crowded 可能与周末、游客多有关，closed 可能与开放时间有关，三类信息都要留意，但只有 Tianyu 担心的那一个才是答案。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "Jiayi 提议下午去九如山看雪路后，Tianyu 担忧地说：\"But what if it's too crowded? The traffic was bad last year.\"（但如果人太多太拥挤怎么办？去年交通就很堵）。因此他担心的是太拥挤（It may be crowded），故选 B。",
           "handout": {
             "core": "原因题：听 worried / afraid 后面以及 because 引出的理由。",
             "trap": "对话中提到的天气、人多等信息不一定都是 Tianyu 担心的原因。",
@@ -476,10 +476,10 @@ window.JINAN_PAPERS.push({
               "text": "Just be himself."
             }
           ],
-          "answer": "",
+          "answer": "C",
           "score": 1.5,
           "knowledgePoint": "长对话 · 建议（advise sb to do）",
-          "analysis": "**① 读题预测**：题干问 Jiayi 建议 Tianyu 和 James 相处时怎么做：多走路、说英语慢一点，还是做自己就好。从选项 B 看，James 可能是说英语的朋友，Tianyu 也许对和他相处有些担心。\n**② 听音要点**：听 Jiayi 给出建议的句子，如 You should ... / Why not ...? / Just ...；“Just be yourself.”是常见的鼓励语，意思是“做你自己就好、不用紧张”。也要注意区分：Tianyu 自己的打算或担心不等于 Jiayi 的建议。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "Tianyu 表示带外国朋友逛济南有点紧张，Jiayi 安慰并建议道：\"Don't worry. Just be yourself. He will love the real Jinan.\"（别担心，做你自己就好，他会喜欢真实的济南）。对应选项 C（Just be himself），故选 C。",
           "handout": {
             "core": "建议题：听 Jiayi 说的 You should / Just ... 句型。",
             "trap": "Tianyu 自己提出的想法不一定是 Jiayi 的建议。",
@@ -507,10 +507,10 @@ window.JINAN_PAPERS.push({
               "text": "It is big and heavy."
             }
           ],
-          "answer": "",
+          "answer": "A",
           "score": 1.5,
           "knowledgePoint": "短文理解 · 细节（外观特点）",
-          "analysis": "**① 读题预测**：16—20 题题干都围绕“智能学生证”（smart student ID card），可预测是同一段介绍这种新卡的材料。本题问新卡外观上和普通卡有什么不同：稍厚一点、有彩色屏幕，还是又大又重。\n**② 听音要点**：抓 look different / normal card 附近的比较信息；注意比较级 thicker、bigger、heavier 和 color screen；如果听到“看起来和普通卡差不多，只是……”，“只是”后面的部分才是区别。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "短文介绍智能学生证外观时说：\"It looks just like our normal school card, but it's a little bit thicker because it has a tiny computer inside.\"（它看起来和普通校园卡一样，但因为内置微型芯片/电脑而稍微厚一点），对应选项 A（It is a little thicker），故选 A。",
           "handout": {
             "core": "抓与 normal card 比较的句子，注意比较级。",
             "trap": "“和普通卡一样”的部分不是答案，“不同”的部分才是。",
@@ -539,10 +539,10 @@ window.JINAN_PAPERS.push({
               "text": "In Beijing."
             }
           ],
-          "answer": "",
+          "answer": "A",
           "score": 1.5,
           "knowledgePoint": "短文理解 · 细节（地点）",
-          "analysis": "**① 读题预测**：题干问智能学生证是在哪里制造的：济南、上海还是北京。\n**② 听音要点**：抓 be made in（在……制造）这一被动结构；材料中可能提到不止一个城市（如在哪里使用、在哪里研发、在哪里制造），要分清哪个是“制造地”。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "短文明确交代产地：\"It's made right here in Jinan, in a local technology company.\"（它就在我们济南本地的一家科技公司制造），对应选项 A（In Jinan），故选 A。",
           "handout": {
             "core": "抓 be made in + 地点。",
             "trap": "使用地、研发地可能是干扰项。",
@@ -570,10 +570,10 @@ window.JINAN_PAPERS.push({
               "text": "It shows a map on the phone."
             }
           ],
-          "answer": "",
+          "answer": "B",
           "score": 1.5,
           "knowledgePoint": "短文理解 · 细节（功能）",
-          "analysis": "**① 读题预测**：题干问这张卡怎样帮你找到丢失的水杯，三个选项：给老师打电话、让 paper 响起来（ring 在这里作动词，意为“发出铃声”）、在手机上显示地图。可以预测材料会介绍卡片的“寻物”功能。\n**② 听音要点**：抓 lost / find / water bottle 附近的内容，听清卡片具体是怎么做的（打电话、响铃还是显示位置）；map、phone、ring、teacher 都是关键词。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "短文说明寻物功能：可以在书包或水杯上贴一张特制的可发声小纸片（a small, special piece of paper that can ring），\"Then, use your smart card to make it ring, so you can find it easily.\"（然后用智能卡让纸片响起来，轻松找到），对应选项 B（It makes the paper ring），故选 B。",
           "handout": {
             "core": "定位 water bottle，听卡片“怎么帮你找”。",
             "trap": "三个选项都可能与“找东西”沾边，要听清具体做法。",
@@ -601,10 +601,10 @@ window.JINAN_PAPERS.push({
               "text": "Three."
             }
           ],
-          "answer": "",
+          "answer": "C",
           "score": 1.5,
           "knowledgePoint": "短文理解 · 数字（统计用途数量）",
-          "analysis": "**① 读题预测**：题干问材料提到了这张卡的几个主要用途：一个、两个还是三个。这是统计题，需要边听边数。\n**② 听音要点**：注意 First / Second / Also / Besides / What's more 等列举信号词，每听到一个用途就在草稿纸上记一笔；外观特点（第 16 题）不属于“用途”，不要多数。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "短文按顺序介绍了三大主要用途：① \"First, it's your key\"（当门禁钥匙和借书卡）；② \"Second, it's your health helper\"（体育课监测心率和计步的健康助手）；③ \"the most popular use... it helps you find lost things\"（寻找丢失物品）。共提到三种主要用途（Three），故选 C。",
           "handout": {
             "core": "统计题边听边记，抓 First / Second / Also 等列举词。",
             "trap": "外观特点不算“用途”，不要多数。",
@@ -632,10 +632,10 @@ window.JINAN_PAPERS.push({
               "text": "It makes life better."
             }
           ],
-          "answer": "",
+          "answer": "C",
           "score": 1.5,
           "knowledgePoint": "短文理解 · 观点态度",
-          "analysis": "**① 读题预测**：题干问班主任（head teacher）对智能卡的看法：太贵、只是个玩具，还是让生活更美好。A、B 是负面评价，C 是正面评价。\n**② 听音要点**：观点题的信息通常在材料结尾，抓 head teacher says / thinks 后面的内容；注意 but 之后的态度变化——即使先提到价格或“像玩具”，转折后的才是真正观点。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "短文结尾引用班主任评价：\"Our head teacher says this smart card will make our school life safer, healthier, and more organized.\"（班主任说这张智能卡会让我们的校园生活更安全、更健康、更有条理），即让生活更美好（It makes life better），故选 C。",
           "handout": {
             "core": "观点题听结尾，抓 head teacher 的原话。",
             "trap": "but 之前的说法往往不是最终观点。",
@@ -674,7 +674,10 @@ window.JINAN_PAPERS.push({
           "head teacher 班主任"
         ],
         "tips": "放音前用一分钟浏览题干和选项，在差异词下画线；对话中出现 but / actually / changed my mind 时，后面的信息才是最终答案。"
-      }
+      },
+      "audio": "audio/l/jn-9-eng-a-shizhong-fin-2026.opus",
+      "audioDuration": 1094,
+      "transcript": "第一节 听录音，从每组句子中选出一个你所听到的句子。每个句子读一遍。\n1. I think they are fun to watch.\n2. Who was it invented by?\n3. Never talk to strangers!\n4. What a cool story!\n5. Do you remember Mr. Hunt?\n\n第二节 在录音中，你将听到五段对话，每段对话后有一个小题，从每小题A、B、C中选出能回答所给问题的正确答案。每段对话读两遍。\n6.\nW: Look, there's a smart watch on the desk. Whose could it be?\nM: Well, it shows today's running record. Wang Lei runs every day, so it might be his.\n\n7.\nW: Peter, what did you do just now?\nM: Oh, I just saw the final score of the basketball game. Our team lost by one point.\n\n8.\nM: You look really relaxed, Linda. What are you listening to?\nW: Just some traditional Chinese dizi music. It always makes me feel peaceful after a busy day.\n\n9.\nW: Something bad happened between my best friend and me yesterday. She didn't talk to me today.\nM: For best friends, I think who talks first is not so important.\n\n10.\nM: I find it difficult to learn English. How do you remember grammar rules, Tina?\nW: I always connect them with interesting stories or songs. It works well.\n\n第三节 在录音中，你将听到一段对话，对话后有五个小题，从每小题A、B、C中选出能回答所给问题的正确答案。对话读两遍。\n（11–15 题）\nTianyu: Hey, Jiayi, are you free this Saturday? My pen pal James from the UK is coming. I want to show him around Jinan. Can you join us?\nJiayi: Sure. What's the plan?\nTianyu: Let's meet at Quancheng Square at 9:00 a.m. We will take a bus to Daming Lake. He really wants to see Chaoran Tower.\nJiayi: Good idea! After that, we can go to Shandong Museum. There's a great show about ancient Chinese inventions.\nTianyu: Sounds good. For lunch, we'll have Ba Zi Rou and some You Xuan. I'm sure James has never tasted them. And we'll eat dumplings for dinner.\nJiayi: Haha, that will be fine. In the afternoon, we can take a taxi to Jiuru Mountain. The snowy roads are beautiful.\nTianyu: But what if it's too crowded? The traffic was bad last year.\nJiayi: Then let's leave early. And remember to wear comfortable shoes. We will walk a lot.\nTianyu: Thanks. I'm a little nervous about showing a foreign friend around.\nJiayi: Don't worry. Just be yourself. He will love the real Jinan.\nTianyu: Thanks, Jiayi. See you on Saturday.\nJiayi: See you, Tianyu.\n\n第四节 在录音中，你将听到一篇短文，短文后有五个小题，从每小题A、B、C中选出能回答所给问题的正确答案。短文读两遍。\n（16–20 题）\nHello, everyone! Our school science festival is next week. Today, I want to introduce a new invention that might come to our school soon: a smart student ID card.\nLook! It looks just like our normal school card, but it's a little bit thicker because it has a tiny computer inside. It's made right here in Jinan, in a local technology company.\nThis smart card can do many useful things. First, it's your key. You just touch it on the reader to open the classroom door or borrow books from the school library. No more forgetting keys or library cards! Second, it's your health helper. When you run during PE class, it can check how fast your heart beats and count your steps. Your parents can see the results on their phone to know how well you did. But the most popular use for us students might be this: it helps you find lost things. If you can't find your schoolbag or water bottle in the classroom, you can put a small, special piece of paper that can ring on it. Then, use your smart card to make it ring, so you can find it easily. No more wasting time searching!\nOur head teacher says this smart card will make our school life safer, healthier, and more organized. I think it's pretty cool. What do you think?"
     },
     {
       "id": "sec-1-g0",
@@ -8720,5 +8723,7 @@ window.JINAN_PAPERS.push({
         "tips": "数据必须和图一致，不要随意加 about；solve / ask / deal with / try 轮换使用，避免重复。your idea 一定要配一个简短的亲身事例，这是这篇作文拉开分差的地方。"
       }
     }
-  ]
+  ],
+  "listeningAudio": "audio/l/jn-9-eng-a-shizhong-fin-2026.opus",
+  "listeningDuration": 1094
 });

@@ -52,12 +52,12 @@
     m = { month: dm, type: typeOf(p), ds: districtsOf(p), title: rowTitle(p) };
     const g = p.grade, gi = GRADES.indexOf(g), num = ["7", "8", "9"][gi] || "", cn = ["七", "八", "九"][gi] || g, cz = ["初一", "初二", "初三"][gi] || g;
     const down = mo >= 2 && mo <= 7, term = down ? "下" : "上", yy = String(y).slice(2);
-    const base = [p.title, p.shortTitle, p.schoolYear, p.examDate, p.examType, p.term, p.subject, p.subject === "道法" ? "道德与法治 政治" : "", g, m.ds.join(" "), m.ds.map((d) => d.replace(/[区县]$/, "")).join(" "), cz, `${cn}${term}`, `${cz}${term}`, `${num}${term}`, `${g}${term}学期`, `${y}年${mo}月`, `${y}.${mo}`, `${yy}.${mo}`, `${y}.${String(mo).padStart(2, "0")}`, `${yy}.${String(mo).padStart(2, "0")}`, `${y}年`, (TYPES.find((t) => t[0] === m.type) || [])[1]].join(" ").toLowerCase();
+    const base = [p.title, p.shortTitle, p.schoolYear, p.examDate, p.examType, p.term, p.subject, p.subject === "道法" ? "道德与法治 政治" : "", (p.f || "").includes("l") ? "含听力 听力录音" : "", g, m.ds.join(" "), m.ds.map((d) => d.replace(/[区县]$/, "")).join(" "), cz, `${cn}${term}`, `${cz}${term}`, `${num}${term}`, `${g}${term}学期`, `${y}年${mo}月`, `${y}.${mo}`, `${yy}.${mo}`, `${y}.${String(mo).padStart(2, "0")}`, `${yy}.${String(mo).padStart(2, "0")}`, `${y}年`, (TYPES.find((t) => t[0] === m.type) || [])[1]].join(" ").toLowerCase();
     m.hay = base + " " + base.replace(/[\s·\-—_,，、。()（）\[\]【】]/g, "");
     meta.set(p.id, m);
     return m;
   }
-  const WORDS = /历下|市中|槐荫|天桥|历城|高新|章丘|莱芜|商河|济阳|长清|钢城|平阴|育英|稼轩|东南片区|济南|[七八九]年级|[七八九][上下]|初[一二三][上下]?|高[一二三]|[上下]学期|[上下]册|英语|数学|物理|语文|化学|生物|地理|历史|道德与法治|道法|政治|期中|期末|[一二三]模|模拟|适应性|中考|月考|统考|单元|u\d+|(?:20)?2\d\.\d{1,2}|20\d\d年?|\d{1,2}月/g;
+  const WORDS = /历下|市中|槐荫|天桥|历城|高新|章丘|莱芜|商河|济阳|长清|钢城|平阴|育英|稼轩|东南片区|济南|[七八九]年级|[七八九][上下]|初[一二三][上下]?|高[一二三]|[上下]学期|[上下]册|英语|数学|物理|语文|化学|生物|地理|历史|道德与法治|道法|政治|含?听力(?:录音)?|期中|期末|[一二三]模|模拟|适应性|中考|月考|统考|单元|u\d+|(?:20)?2\d\.\d{1,2}|20\d\d年?|\d{1,2}月/g;
   function matches(hay, kw) {
     const norm = kw.toLowerCase().replace(/([789])(?=年级|上|下)/g, (m) => ({ 7: "七", 8: "八", 9: "九" }[m])).replace(/初中|真题|试题|试卷|卷子/g, " ");
     return norm.split(/[\s,，、+/]+/).filter(Boolean).every((tk) => {
@@ -90,10 +90,10 @@
   }
   function row(p) {
     const m = info(p), [q, w] = p.n || [C.getPaperMetaCounts(p).qCount, 0], fav = favs.has(p.id), f = p.f || "";
-    const tags = [f.includes("s") ? (p.subject === "语文" ? "逐题精讲" : "分步解答") : "", f.includes("t") ? "逐句翻译" : "", f.includes("p") ? "部分答案待补" : ""].filter(Boolean);
+    const tags = [f.includes("l") ? { t: "含听力", c: "tag-listen" } : null, f.includes("s") ? { t: p.subject === "语文" ? "逐题精讲" : "分步解答" } : null, f.includes("t") ? { t: "逐句翻译" } : null, f.includes("p") ? { t: "部分答案待补" } : null].filter(Boolean);
     return `<li class="prow s-${esc(p.subject)}"><span class="subj">${esc(p.subject)}</span>
       <div><h3><a href="#/p/${esc(p.id)}">${esc(m.title)}</a></h3>
-        <p class="meta"><span>${q} 题${w ? "，含作文" : ""}</span>${p.duration ? `<span>${p.duration} 分钟</span>` : ""}${p.totalScore ? `<span>${p.totalScore} 分</span>` : ""}${tags.map((t) => `<em>${t}</em>`).join("")}</p></div>
+        <p class="meta"><span>${q} 题${w ? "，含作文" : ""}</span>${p.duration ? `<span>${p.duration} 分钟</span>` : ""}${p.totalScore ? `<span>${p.totalScore} 分</span>` : ""}${tags.map((x) => `<em${x.c ? ` class="${x.c}"` : ""}>${x.t}</em>`).join("")}</p></div>
       <div class="pst">${status(p)}<button type="button" class="x-ic" data-dl="${esc(p.id)}" aria-label="下载《${esc(m.title)}》" title="下载 Word">${E.ICO.down}</button><button type="button" class="x-ic ${fav ? "fav" : ""}" data-fav="${esc(p.id)}" aria-pressed="${fav}" aria-label="${fav ? "取消收藏" : "收藏"}《${esc(m.title)}》" title="${fav ? "取消收藏" : "收藏"}">${E.ICO.star}</button></div></li>`;
   }
   const pass = (p, skip) => {
@@ -453,7 +453,7 @@
     ["#/", "试卷", "试卷", '<path d="M6 3.5h8.5L19 8v12.5H6zM14 3.5V8.5h5M9 12.5h7M9 16.5h5"/>'],
     ["#/practice", "专项练习", "专项", '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".6"/>'],
     ["#/zujuan", "智能组卷", "组卷", '<path d="M9 5h10M9 10h10M9 15h6M5 5h.01M5 10h.01M5 15h.01M17 16v6M14 19h6"/>'],
-    ["#/study", "每日一练", "打卡", '<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8.5 3v4M15.5 3v4M4 9.5h16M9.2 14.8l2 2 3.8-3.8"/>'],
+    ["#/study", "飞速进步", "进步", '<path d="M4 17l5.5-5.5 3.5 3.5L20 7.5M14.5 7.5H20V13"/>'],
     ["#/schools", "济南学府", "学府", '<path d="M3 9.5L12 5l9 4.5-9 4.5-9-4.5zM6 11.5V17c0 1.4 2.7 2.5 6 2.5s6-1.1 6-2.5v-5.5"/>'],
     ["#/zongping", "推荐生", "推荐", '<circle cx="12" cy="9" r="5.2"/><path d="M9.2 13.5L7.8 21l4.2-2.2L16.2 21l-1.4-7.5"/>'],
     ["#/wrong", "错题本", "错题", '<path d="M5 4.5h14v15.5H5zM9.5 9.5l5 5M14.5 9.5l-5 5"/>'],

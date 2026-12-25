@@ -1,1 +1,1 @@
-QCData.vis({"cn9a_ssef_sep_25_q4_postcard":"\u003cimg src=\"assets/papers/jn-9-cn-a-shanshief-sep-2025/q4_postcard.png?v=uhd6\" width=\"376\" height=\"236\" alt=\"第4题：AI生成的李清照《如梦令》明信片示例图\" loading=\"lazy\" decoding=\"async\"\u003e"},{});
+QCData.vis({"cn9a_ssef_sep_25_q4_postcard":"<img src=\"assets/papers/jn-9-cn-a-shanshief-sep-2025/q4_postcard.png?v=uhd6\" width=\"376\" height=\"236\" alt=\"第4题：AI生成的李清照《如梦令》明信片示例图\" loading=\"lazy\" decoding=\"async\">"},{});

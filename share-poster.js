@@ -1,11 +1,210 @@
 /**
- * 泉城题库 · 组卷分享短链编解码 & 成绩诊断战报长图生成（零后端、纯本地 Retina Canvas）
+ * 泉城题库 · 组卷分享短链编解码、纯本地 ISO-18004 真二维码生成 & 朋友圈战报海报长图
  * 1) 支持将智能组卷试题篮压缩为短 URL（#/share/...），老师/家长一键发群，学生点开即做
- * 2) 支持交卷后一键生成高清 1080px 成绩诊断战报 PNG 长图，清晰展示正确率、分知识点得分与连续打卡天数
+ * 2) 内置零依赖 ISO/IEC 18004 二维码编码器（ECC Level M），微信长按 2 秒识别直达网站
+ * 3) 支持《飞速进步》朋友圈打卡海报（炫耀战报 / 同桌 PK 挑战双模板）与交卷成绩诊断长图
  */
 (function () {
   const UI = window.QCUI;
+  const SITE_BASE = "https://brainoralgorithm.github.io/TutorialWebsite/";
   const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+
+  // ==================== 纯 JS ISO/IEC 18004 二维码编码器（Byte 模式 · ECC Level M · V1–V10） ====================
+  const encodeQR = (() => {
+    const EXP = new Uint8Array(512), LOG = new Uint8Array(256);
+    let x = 1;
+    for (let i = 0; i < 255; i++) { EXP[i] = x; LOG[x] = i; x <<= 1; if (x & 0x100) x ^= 0x11d; }
+    for (let i = 255; i < 512; i++) EXP[i] = EXP[i - 255];
+    const gfMul = (a, b) => (a && b) ? EXP[LOG[a] + LOG[b]] : 0;
+
+    const VERS = [
+      null,
+      [26,  10, 1, 16, 0, 0, []],
+      [44,  16, 1, 28, 0, 0, [6, 18]],
+      [70,  26, 1, 44, 0, 0, [6, 22]],
+      [100, 18, 2, 32, 0, 0, [6, 26]],
+      [134, 24, 2, 43, 0, 0, [6, 30]],
+      [172, 16, 4, 27, 0, 0, [6, 34]],
+      [196, 18, 4, 31, 0, 0, [6, 22, 38]],
+      [242, 22, 2, 38, 2, 39, [6, 24, 42]],
+      [292, 22, 3, 36, 2, 37, [6, 26, 46]],
+      [346, 26, 4, 43, 1, 44, [6, 28, 50]]
+    ];
+    const FMT_M = [0x5412, 0x5125, 0x5E7C, 0x5B4B, 0x45F9, 0x40CE, 0x4F97, 0x4AA0];
+    const VER_INFO = { 7: 0x07C94, 8: 0x085BC, 9: 0x09A99, 10: 0x0A4D3 };
+
+    function rsGen(deg) {
+      let p = [1];
+      for (let i = 0; i < deg; i++) {
+        const next = new Array(p.length + 1).fill(0);
+        const r = EXP[i];
+        for (let j = 0; j < p.length; j++) { next[j] ^= p[j]; next[j + 1] ^= gfMul(p[j], r); }
+        p = next;
+      }
+      return p;
+    }
+    function rsEncode(data, ecLen) {
+      const gen = rsGen(ecLen);
+      const out = new Uint8Array(ecLen);
+      for (let i = 0; i < data.length; i++) {
+        const factor = data[i] ^ out[0];
+        for (let j = 0; j < ecLen - 1; j++) out[j] = out[j + 1];
+        out[ecLen - 1] = 0;
+        for (let j = 0; j < ecLen; j++) out[j] ^= gfMul(gen[j + 1], factor);
+      }
+      return out;
+    }
+
+    return function (text) {
+      const bytes = new TextEncoder().encode(String(text || SITE_BASE));
+      let ver = 1;
+      for (; ver <= 10; ver++) {
+        const v = VERS[ver];
+        const cap = v[2] * v[3] + v[4] * v[5];
+        if (4 + (ver < 10 ? 8 : 16) + bytes.length * 8 <= cap * 8) break;
+      }
+      if (ver > 10) ver = 10;
+      const v = VERS[ver], size = ver * 4 + 17;
+      const dataCap = v[2] * v[3] + v[4] * v[5];
+
+      const bits = [];
+      const pushBits = (val, len) => { for (let i = len - 1; i >= 0; i--) bits.push((val >> i) & 1); };
+      pushBits(4, 4);
+      pushBits(bytes.length, ver < 10 ? 8 : 16);
+      for (let i = 0; i < bytes.length; i++) pushBits(bytes[i], 8);
+      for (let i = 0; i < 4 && bits.length < dataCap * 8; i++) bits.push(0);
+      while (bits.length % 8) bits.push(0);
+      const cw = [];
+      for (let i = 0; i < bits.length; i += 8) {
+        let b = 0; for (let j = 0; j < 8; j++) b = (b << 1) | bits[i + j]; cw.push(b);
+      }
+      for (let pad = 0; cw.length < dataCap; pad++) cw.push(pad % 2 === 0 ? 0xEC : 0x11);
+
+      const dBlocks = [], eBlocks = [];
+      let off = 0;
+      for (let b = 0; b < v[2]; b++) { const d = cw.slice(off, off + v[3]); off += v[3]; dBlocks.push(d); eBlocks.push(rsEncode(d, v[1])); }
+      for (let b = 0; b < v[4]; b++) { const d = cw.slice(off, off + v[5]); off += v[5]; dBlocks.push(d); eBlocks.push(rsEncode(d, v[1])); }
+      const finalBytes = [];
+      const maxD = Math.max(v[3], v[5]);
+      for (let i = 0; i < maxD; i++) for (let b = 0; b < dBlocks.length; b++) if (i < dBlocks[b].length) finalBytes.push(dBlocks[b][i]);
+      for (let i = 0; i < v[1]; i++) for (let b = 0; b < eBlocks.length; b++) finalBytes.push(eBlocks[b][i]);
+
+      const mod = Array.from({ length: size }, () => new Int8Array(size));
+      const isFn = Array.from({ length: size }, () => new Uint8Array(size));
+      const setFn = (r, c, val) => { if (r >= 0 && r < size && c >= 0 && c < size) { mod[r][c] = val ? 1 : 0; isFn[r][c] = 1; } };
+
+      const finder = (tr, tc) => {
+        for (let dr = -1; dr <= 7; dr++) for (let dc = -1; dc <= 7; dc++) {
+          const r = tr + dr, c = tc + dc;
+          if (r < 0 || r >= size || c < 0 || c >= size) continue;
+          const on = (dr >= 0 && dr <= 6 && dc >= 0 && dc <= 6) && (dr === 0 || dr === 6 || dc === 0 || dc === 6 || (dr >= 2 && dr <= 4 && dc >= 2 && dc <= 4));
+          setFn(r, c, on);
+        }
+      };
+      finder(0, 0); finder(0, size - 7); finder(size - 7, 0);
+      for (let i = 8; i < size - 8; i++) { setFn(6, i, i % 2 === 0); setFn(i, 6, i % 2 === 0); }
+      const ac = v[6];
+      for (let i = 0; i < ac.length; i++) for (let j = 0; j < ac.length; j++) {
+        const r = ac[i], c = ac[j];
+        if (isFn[r][c]) continue;
+        for (let dr = -2; dr <= 2; dr++) for (let dc = -2; dc <= 2; dc++) setFn(r + dr, c + dc, Math.max(Math.abs(dr), Math.abs(dc)) !== 1);
+      }
+      for (let i = 0; i <= 8; i++) { if (!isFn[8][i]) setFn(8, i, 0); if (!isFn[i][8]) setFn(i, 8, 0); }
+      for (let i = 0; i < 8; i++) { setFn(8, size - 1 - i, 0); setFn(size - 1 - i, 8, 0); }
+      setFn(size - 8, 8, 1);
+      if (ver >= 7) {
+        const vi = VER_INFO[ver];
+        for (let i = 0; i < 18; i++) {
+          const bit = (vi >> i) & 1, r = Math.floor(i / 3), c = size - 11 + (i % 3);
+          setFn(r, c, bit); setFn(c, r, bit);
+        }
+      }
+
+      let bi = 0;
+      const totalBits = finalBytes.length * 8;
+      for (let right = size - 1; right >= 1; right -= 2) {
+        if (right === 6) right = 5;
+        const up = (((size - 1 - right) / 2) | 0) % 2 === 0;
+        for (let step = 0; step < size; step++) {
+          const r = up ? size - 1 - step : step;
+          for (let k = 0; k < 2; k++) {
+            const c = right - k;
+            if (!isFn[r][c]) {
+              mod[r][c] = bi < totalBits ? (finalBytes[bi >> 3] >> (7 - (bi & 7))) & 1 : 0;
+              bi++;
+            }
+          }
+        }
+      }
+
+      const maskFn = [
+        (r, c) => (r + c) % 2 === 0,
+        (r) => r % 2 === 0,
+        (r, c) => c % 3 === 0,
+        (r, c) => (r + c) % 3 === 0,
+        (r, c) => (Math.floor(r / 2) + Math.floor(c / 3)) % 2 === 0,
+        (r, c) => ((r * c) % 2 + (r * c) % 3) === 0,
+        (r, c) => (((r * c) % 2 + (r * c) % 3) % 2) === 0,
+        (r, c) => (((r + c) % 2 + (r * c) % 3) % 2) === 0
+      ];
+      const applyFmt = (g, mId) => {
+        const f = FMT_M[mId];
+        for (let i = 0; i <= 5; i++) g[8][i] = (f >> (14 - i)) & 1;
+        g[8][7] = (f >> 8) & 1; g[8][8] = (f >> 7) & 1; g[7][8] = (f >> 6) & 1;
+        for (let i = 9; i < 15; i++) g[14 - i][8] = (f >> (14 - i)) & 1;
+        for (let i = 0; i < 8; i++) g[8][size - 1 - i] = (f >> i) & 1;
+        for (let i = 0; i < 7; i++) g[size - 1 - i][8] = (f >> (14 - i)) & 1;
+      };
+      const penalty = (g) => {
+        let p = 0, dark = 0;
+        for (let r = 0; r < size; r++) {
+          let rr = 1, rc = 1;
+          for (let c = 0; c < size; c++) {
+            if (g[r][c]) dark++;
+            if (c > 0) {
+              if (g[r][c] === g[r][c - 1]) { rr++; if (rr === 5) p += 3; else if (rr > 5) p++; } else rr = 1;
+              if (g[c][r] === g[c - 1][r]) { rc++; if (rc === 5) p += 3; else if (rc > 5) p++; } else rc = 1;
+            }
+            if (r < size - 1 && c < size - 1 && g[r][c] === g[r][c + 1] && g[r][c] === g[r + 1][c] && g[r][c] === g[r + 1][c + 1]) p += 3;
+          }
+        }
+        return p + Math.floor(Math.abs((dark * 100) / (size * size) - 50) / 5) * 10;
+      };
+
+      let best = null, bestP = Infinity;
+      for (let mId = 0; mId < 8; mId++) {
+        const g = mod.map((row, r) => row.map((val, c) => (!isFn[r][c] && maskFn[mId](r, c)) ? val ^ 1 : val));
+        applyFmt(g, mId);
+        const pen = penalty(g);
+        if (pen < bestP) { bestP = pen; best = g; }
+      }
+      return { size, ver, grid: best };
+    };
+  })();
+
+  function drawQRCode(ctx, url, x, y, boxPx) {
+    const qr = encodeQR(url);
+    const quiet = 3;
+    const totalMods = qr.size + quiet * 2;
+    const cell = Math.floor(boxPx / totalMods);
+    const actual = cell * totalMods;
+    const ox = Math.round(x + (boxPx - actual) / 2);
+    const oy = Math.round(y + (boxPx - actual) / 2);
+    roundRect(ctx, x, y, boxPx, boxPx, 14);
+    ctx.fillStyle = "#ffffff";
+    ctx.fill();
+    ctx.lineWidth = 2;
+    ctx.strokeStyle = "#dbe4f0";
+    ctx.stroke();
+    ctx.fillStyle = "#111827";
+    for (let r = 0; r < qr.size; r++) {
+      for (let c = 0; c < qr.size; c++) {
+        if (qr.grid[r][c]) {
+          ctx.fillRect(ox + (c + quiet) * cell, oy + (r + quiet) * cell, cell, cell);
+        }
+      }
+    }
+  }
 
   // ==================== UTF-8 安全 Base64URL 编解码 ====================
   function toB64Url(str) {
@@ -21,15 +220,10 @@
     for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
     return new TextDecoder().decode(bytes);
   }
-
-  function encodeSharePayload(obj) {
-    return toB64Url(JSON.stringify(obj));
-  }
+  function encodeSharePayload(obj) { return toB64Url(JSON.stringify(obj)); }
   function decodeSharePayload(code) {
-    try {
-      const obj = JSON.parse(fromB64Url(String(code || "").trim()));
-      return (obj && typeof obj === "object") ? obj : null;
-    } catch { return null; }
+    try { const obj = JSON.parse(fromB64Url(String(code || "").trim())); return (obj && typeof obj === "object") ? obj : null; }
+    catch { return null; }
   }
 
   async function copyText(txt, okMsg) {
@@ -47,7 +241,7 @@
     }
   }
 
-  // ==================== 分享弹窗 ====================
+  // ==================== 组卷分享弹窗 ====================
   function openShareModal({ title, subject, grade, count, estMin, url }) {
     const old = document.getElementById("qcShareModal");
     if (old) old.remove();
@@ -97,7 +291,7 @@
     document.addEventListener("keydown", onKey);
   }
 
-  // ==================== Canvas 高清成绩诊断战报长图（1080px Retina PNG） ====================
+  // ==================== Canvas 绘制工具 ====================
   function roundRect(ctx, x, y, w, h, r) {
     ctx.beginPath();
     ctx.moveTo(x + r, y);
@@ -107,7 +301,6 @@
     ctx.arcTo(x, y, x + w, y, r);
     ctx.closePath();
   }
-
   function wrapLines(ctx, text, maxW) {
     const chars = [...String(text || "")];
     const lines = [];
@@ -120,13 +313,55 @@
     return lines;
   }
 
+  function paperCountLabel() {
+    const n = (window.QC_INDEX && window.QC_INDEX.papers && window.QC_INDEX.papers.length) || 728;
+    return `${n} 套`;
+  }
+
+  // 底部通用「真二维码扫码区」（微信长按 2 秒识别直达网站）
+  function drawFooterQRBlock(ctx, pad, cardW, y, targetUrl, subtitle) {
+    const fontUi = '"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif';
+    const boxH = 224;
+    roundRect(ctx, pad + 36, y, cardW - 72, boxH, 20);
+    ctx.fillStyle = "#f4f8ff";
+    ctx.fill();
+    ctx.lineWidth = 1.5;
+    ctx.strokeStyle = "#d5e3f8";
+    ctx.stroke();
+
+    const qrSize = 186;
+    const qrX = pad + cardW - 36 - qrSize - 22;
+    const qrY = y + Math.round((boxH - qrSize) / 2);
+    drawQRCode(ctx, targetUrl, qrX, qrY, qrSize);
+
+    const tx = pad + 64;
+    const maxW = qrX - tx - 24;
+    ctx.textAlign = "left";
+    ctx.fillStyle = "#1456c8";
+    ctx.font = `700 28px ${fontUi}`;
+    ctx.fillText("长按 2 秒识别二维码 · 直达泉城题库", tx, y + 66, maxW);
+
+    ctx.fillStyle = "#1b2130";
+    ctx.font = `600 22px ${fontUi}`;
+    ctx.fillText(subtitle || `济南 ${paperCountLabel()}初中各区真题免费刷 · 含原卷听力`, tx, y + 114, maxW);
+
+    ctx.fillStyle = "#5c667a";
+    ctx.font = `500 20px ${fontUi}`;
+    ctx.fillText("薄弱点靶向提分 · 历年高频考点全覆盖 · 无需注册即开即做", tx, y + 154, maxW);
+
+    ctx.fillStyle = "#1456c8";
+    ctx.font = `600 18px ${fontUi}`;
+    ctx.fillText("brainoralgorithm.github.io/TutorialWebsite", tx, y + 190, maxW);
+    return y + boxH;
+  }
+
+  // ==================== 1) 交卷成绩诊断战报长图（含真二维码） ====================
   function buildPosterDataURL(info) {
     const W = 1080;
     const bars = (info.bars || []).slice(0, 8);
     const weak = (info.weak || []).slice(0, 3);
-    const titleLinesMax = 2;
-    const baseH = 540 + (bars.length ? 90 + bars.length * 56 : 0) + (weak.length ? 120 + weak.length * 46 : 96) + 120;
-    const H = Math.max(760, baseH);
+    const baseH = 520 + (bars.length ? 90 + bars.length * 54 : 0) + (weak.length ? 120 + weak.length * 44 : 96) + 310;
+    const H = Math.max(1020, baseH);
 
     const canvas = document.createElement("canvas");
     canvas.width = W;
@@ -134,59 +369,52 @@
     const ctx = canvas.getContext("2d");
     const fontUi = '"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif';
 
-    // 明亮柔和背景底板
     const bgGrad = ctx.createLinearGradient(0, 0, 0, H);
-    bgGrad.addColorStop(0, "#eef4fd");
-    bgGrad.addColorStop(0.28, "#f7f9fc");
-    bgGrad.addColorStop(1, "#f2f5fa");
+    bgGrad.addColorStop(0, "#ebf3fe");
+    bgGrad.addColorStop(0.35, "#f7f9fc");
+    bgGrad.addColorStop(1, "#eef3fa");
     ctx.fillStyle = bgGrad;
     ctx.fillRect(0, 0, W, H);
 
-    // 主卡片白底
-    const pad = 48;
-    const cardW = W - pad * 2;
-    roundRect(ctx, pad, 44, cardW, H - 120, 28);
+    const pad = 44, cardW = W - pad * 2;
+    roundRect(ctx, pad, 40, cardW, H - 96, 28);
     ctx.fillStyle = "#ffffff";
     ctx.fill();
     ctx.lineWidth = 2;
-    ctx.strokeStyle = "#e2e8f2";
+    ctx.strokeStyle = "#e1e8f2";
     ctx.stroke();
 
-    // 顶部清爽蓝色顶栏
-    roundRect(ctx, pad, 44, cardW, 132, 28);
+    roundRect(ctx, pad, 40, cardW, 132, 28);
     ctx.fillStyle = "#1456c8";
     ctx.fill();
-    ctx.fillRect(pad, 140, cardW, 36);
+    ctx.fillRect(pad, 136, cardW, 36);
 
     ctx.fillStyle = "rgba(255,255,255,0.88)";
     ctx.font = `600 22px ${fontUi}`;
-    ctx.fillText("泉城题库 · 济南初中真题成绩诊断战报", pad + 40, 96);
+    ctx.fillText("泉城题库 · 济南初中真题成绩诊断战报", pad + 40, 92);
 
     ctx.fillStyle = "#ffffff";
     ctx.font = `700 32px ${fontUi}`;
     const todayStr = new Date().toLocaleDateString("zh-CN", { year: "numeric", month: "2-digit", day: "2-digit" });
-    ctx.fillText(info.subject ? `${info.subject}${info.grade ? ` · ${info.grade}` : ""} 练习战报` : "真题练习战报", pad + 40, 145);
+    ctx.fillText(info.subject ? `${info.subject}${info.grade ? ` · ${info.grade}` : ""} 提分战报` : "真题练习战报", pad + 40, 142);
 
     ctx.textAlign = "right";
-    ctx.fillStyle = "rgba(255,255,255,0.86)";
+    ctx.fillStyle = "rgba(255,255,255,0.88)";
     ctx.font = `500 22px ${fontUi}`;
-    ctx.fillText(todayStr, W - pad - 40, 96);
+    ctx.fillText(todayStr, W - pad - 40, 92);
     if (info.streak > 0) {
       ctx.fillStyle = "#ffe58f";
-      ctx.font = `600 24px ${fontUi}`;
-      ctx.fillText(`连续打卡第 ${info.streak} 天`, W - pad - 40, 145);
+      ctx.font = `700 24px ${fontUi}`;
+      ctx.fillText(`连续飞速进步第 ${info.streak} 天`, W - pad - 40, 142);
     }
     ctx.textAlign = "left";
 
-    // 试卷标题
-    let y = 224;
+    let y = 222;
     ctx.fillStyle = "#1b2130";
     ctx.font = `700 32px ${fontUi}`;
-    const tLines = wrapLines(ctx, info.title || "泉城题库真题练习", cardW - 80).slice(0, titleLinesMax);
-    tLines.forEach((ln) => { ctx.fillText(ln, pad + 40, y); y += 44; });
+    wrapLines(ctx, info.title || "泉城题库真题练习", cardW - 80).slice(0, 2).forEach((ln) => { ctx.fillText(ln, pad + 40, y); y += 44; });
 
-    // 核心得分环 + 指标卡片
-    y += 12;
+    y += 10;
     const cx = pad + 132, cy = y + 96, rad = 82;
     const acc = Math.max(0, Math.min(100, Number(info.accuracy) || 0));
     ctx.beginPath(); ctx.arc(cx, cy, rad, 0, Math.PI * 2); ctx.lineWidth = 16; ctx.strokeStyle = "#e8edf5"; ctx.stroke();
@@ -204,14 +432,12 @@
     ctx.fillText("正确率", cx, cy + 44);
     ctx.textAlign = "left";
 
-    // 右侧三项统计
     const sx = pad + 260;
-    const statsList = [
+    [
       ["答对题数", `${info.correct || 0} / ${info.gradable || 0} 题`],
       ["本次用时", `${info.usedMin || 1} 分钟`],
       ["综合评价", acc >= 90 ? "优秀 · 冲刺尖子" : acc >= 80 ? "良好 · 稳步提升" : acc >= 60 ? "达标 · 精准补弱" : "摸底 · 靶向突破"]
-    ];
-    statsList.forEach(([k, v], i) => {
+    ].forEach(([k, v], i) => {
       const sy = y + 26 + i * 60;
       roundRect(ctx, sx, sy - 26, cardW - 300, 48, 12);
       ctx.fillStyle = "#f6f8fb";
@@ -227,8 +453,6 @@
     });
 
     y += 224;
-
-    // 分知识点/题型条形图
     if (bars.length) {
       ctx.fillStyle = "#1b2130";
       ctx.font = `700 26px ${fontUi}`;
@@ -239,62 +463,322 @@
         const barX = pad + 310, barW = cardW - 460;
         ctx.fillStyle = "#475063";
         ctx.font = `500 22px ${fontUi}`;
-        const nm = b.t.length > 11 ? b.t.slice(0, 10) + "…" : b.t;
-        ctx.fillText(nm, pad + 40, y + 6);
-
-        roundRect(ctx, barX, y - 10, barW, 18, 9);
-        ctx.fillStyle = "#ebeff5";
-        ctx.fill();
-
+        ctx.fillText(b.t.length > 11 ? b.t.slice(0, 10) + "…" : b.t, pad + 40, y + 6);
+        roundRect(ctx, barX, y - 10, barW, 18, 9); ctx.fillStyle = "#ebeff5"; ctx.fill();
         roundRect(ctx, barX, y - 10, Math.max(18, Math.round((barW * pct) / 100)), 18, 9);
-        ctx.fillStyle = pct >= 85 ? "#0f7a55" : pct >= 60 ? "#1456c8" : "#c2352b";
-        ctx.fill();
-
-        ctx.textAlign = "right";
-        ctx.fillStyle = "#1b2130";
-        ctx.font = `600 22px ${fontUi}`;
-        ctx.fillText(`${b.ok}/${b.n}`, W - pad - 42, y + 6);
-        ctx.textAlign = "left";
+        ctx.fillStyle = pct >= 85 ? "#0f7a55" : pct >= 60 ? "#1456c8" : "#c2352b"; ctx.fill();
+        ctx.textAlign = "right"; ctx.fillStyle = "#1b2130"; ctx.font = `600 22px ${fontUi}`;
+        ctx.fillText(`${b.ok}/${b.n}`, W - pad - 42, y + 6); ctx.textAlign = "left";
         y += 52;
       });
-      y += 18;
+      y += 14;
     }
 
-    // 提分建议 / 全对通关块
     if (weak.length) {
-      roundRect(ctx, pad + 40, y, cardW - 80, 74 + weak.length * 42, 16);
-      ctx.fillStyle = "#fdf4f3";
-      ctx.fill();
-      ctx.lineWidth = 1.5;
-      ctx.strokeStyle = "#f2c6c0";
-      ctx.stroke();
-
-      ctx.fillStyle = "#c2352b";
-      ctx.font = `700 24px ${fontUi}`;
-      ctx.fillText("下一步优先攻克薄弱点（点每题红圈 ✕ 可收入错题本）：", pad + 66, y + 42);
+      const wh = 74 + weak.length * 42;
+      roundRect(ctx, pad + 36, y, cardW - 72, wh, 16);
+      ctx.fillStyle = "#fdf4f3"; ctx.fill();
+      ctx.lineWidth = 1.5; ctx.strokeStyle = "#f2c6c0"; ctx.stroke();
+      ctx.fillStyle = "#c2352b"; ctx.font = `700 24px ${fontUi}`;
+      ctx.fillText("下一步优先攻克薄弱点（点红圈 ✕ 收录错题本）：", pad + 62, y + 42);
       weak.forEach((w, idx) => {
-        ctx.fillStyle = "#1b2130";
-        ctx.font = `500 22px ${fontUi}`;
-        ctx.fillText(`${idx + 1}. ${w.t}（本次 ${w.ok}/${w.n} 题，建议去“每日一练 → 薄弱诊断”靶向巩固）`, pad + 66, y + 84 + idx * 42, cardW - 132);
+        ctx.fillStyle = "#1b2130"; ctx.font = `500 22px ${fontUi}`;
+        ctx.fillText(`${idx + 1}. ${w.t}（本次 ${w.ok}/${w.n} 题，已自动进入「飞速进步」靶向推题）`, pad + 62, y + 84 + idx * 42, cardW - 124);
       });
+      y += wh + 26;
     } else {
-      roundRect(ctx, pad + 40, y, cardW - 80, 82, 16);
-      ctx.fillStyle = "#e9f6f0";
-      ctx.fill();
-      ctx.lineWidth = 1.5;
-      ctx.strokeStyle = "#a9dac6";
-      ctx.stroke();
-      ctx.fillStyle = "#0f7a55";
-      ctx.font = `700 26px ${fontUi}`;
-      ctx.fillText("本次练习全对通关！基础非常扎实，继续保持每日打卡习惯。", pad + 66, y + 50);
+      roundRect(ctx, pad + 36, y, cardW - 72, 82, 16);
+      ctx.fillStyle = "#e9f6f0"; ctx.fill();
+      ctx.lineWidth = 1.5; ctx.strokeStyle = "#a9dac6"; ctx.stroke();
+      ctx.fillStyle = "#0f7a55"; ctx.font = `700 26px ${fontUi}`;
+      ctx.fillText("本次练习全对通关！基础扎实，继续保持飞速进步节奏。", pad + 62, y + 50);
+      y += 108;
     }
 
-    // 底部品牌角标
-    ctx.textAlign = "center";
-    ctx.fillStyle = "#6f7889";
-    ctx.font = `500 21px ${fontUi}`;
-    ctx.fillText("泉城题库 · 济南 716 套初中真题在线练习、智能组卷与薄弱诊断", W / 2, H - 30);
+    drawFooterQRBlock(ctx, pad, cardW, Math.max(y, H - 304), `${SITE_BASE}#/study`, `济南 ${paperCountLabel()}初中各区真题免费刷 · 含原卷听力`);
     return canvas.toDataURL("image/png");
+  }
+
+  // ==================== 2) 《飞速进步》专属朋友圈打卡海报（炫耀战报 / 同桌 PK 挑战） ====================
+  function buildProgressPosterURL(info, style) {
+    const isPk = style === "pk";
+    const W = 1080, H = 1480;
+    const canvas = document.createElement("canvas");
+    canvas.width = W;
+    canvas.height = H;
+    const ctx = canvas.getContext("2d");
+    const fontUi = '"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif';
+
+    // 柔和渐变画布背景
+    const bg = ctx.createLinearGradient(0, 0, W, H);
+    if (isPk) {
+      bg.addColorStop(0, "#102854");
+      bg.addColorStop(0.5, "#19438f");
+      bg.addColorStop(1, "#0d2247");
+    } else {
+      bg.addColorStop(0, "#e8f1fd");
+      bg.addColorStop(0.45, "#f5f8fc");
+      bg.addColorStop(1, "#e9f3f0");
+    }
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, W, H);
+
+    const pad = 46, cardW = W - pad * 2;
+    roundRect(ctx, pad, 44, cardW, H - 88, 32);
+    ctx.fillStyle = "#ffffff";
+    ctx.fill();
+    ctx.lineWidth = 2;
+    ctx.strokeStyle = isPk ? "rgba(255,255,255,0.25)" : "#dce5f2";
+    ctx.stroke();
+
+    // 顶部横幅
+    const hdH = 264;
+    roundRect(ctx, pad, 44, cardW, hdH, 32);
+    const hdGrad = ctx.createLinearGradient(pad, 44, pad + cardW, 44 + hdH);
+    if (isPk) {
+      hdGrad.addColorStop(0, "#0f2d6b");
+      hdGrad.addColorStop(1, "#1e56c2");
+    } else {
+      hdGrad.addColorStop(0, "#1456c8");
+      hdGrad.addColorStop(1, "#1c7c6e");
+    }
+    ctx.fillStyle = hdGrad;
+    ctx.fill();
+    ctx.fillRect(pad, 44 + hdH - 34, cardW, 34);
+
+    // 装饰光晕圆
+    ctx.save();
+    ctx.globalAlpha = 0.1;
+    ctx.fillStyle = "#ffffff";
+    ctx.beginPath(); ctx.arc(pad + cardW - 90, 98, 130, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.arc(pad + cardW - 210, 260, 72, 0, Math.PI * 2); ctx.fill();
+    ctx.restore();
+
+    // 段位胶囊
+    const rankLabel = info.rankTitle || "Lv.1 泉城启程";
+    roundRect(ctx, pad + 42, 76, 250, 44, 22);
+    ctx.fillStyle = "rgba(255,255,255,0.18)";
+    ctx.fill();
+    ctx.fillStyle = "#ffe58f";
+    ctx.font = `700 22px ${fontUi}`;
+    ctx.fillText(`★ ${rankLabel}`, pad + 62, 106);
+
+    ctx.textAlign = "right";
+    ctx.fillStyle = "rgba(255,255,255,0.88)";
+    ctx.font = `600 22px ${fontUi}`;
+    ctx.fillText(info.dateKey || new Date().toISOString().slice(0, 10), W - pad - 42, 106);
+    ctx.textAlign = "left";
+
+    // 主标题
+    ctx.fillStyle = "#ffffff";
+    ctx.font = `800 48px ${fontUi}`;
+    ctx.fillText(isPk ? "飞速进步 · 同桌 PK 挑战书" : "泉城题库 · 飞速进步打卡", pad + 42, 184);
+
+    ctx.fillStyle = "rgba(255,255,255,0.92)";
+    ctx.font = `500 24px ${fontUi}`;
+    const subLine = isPk
+      ? `我刚在${info.grade || "初中"}${info.subject || "数学"}拿到 ${info.accuracy || 100}% 正确率，不服扫码来战！`
+      : `${info.grade || "初中"} · ${info.subject || "数学"} · 每天精准攻克薄弱点与高频必考点`;
+    ctx.fillText(subLine, pad + 42, 236, cardW - 84);
+
+    // 连续打卡超级大数字 + 正确率得分环
+    let y = 350;
+    roundRect(ctx, pad + 38, y, cardW - 76, 220, 24);
+    ctx.fillStyle = "#f6f9fe";
+    ctx.fill();
+    ctx.lineWidth = 1.5;
+    ctx.strokeStyle = "#dfe8f6";
+    ctx.stroke();
+
+    // 左：连续打卡天数
+    ctx.fillStyle = "#5b657a";
+    ctx.font = `600 23px ${fontUi}`;
+    ctx.fillText("已连续飞速进步", pad + 78, y + 62);
+    ctx.fillStyle = "#1456c8";
+    ctx.font = `800 84px ${fontUi}`;
+    const streakNum = String(Math.max(1, Number(info.streak) || 1));
+    ctx.fillText(streakNum, pad + 78, y + 162);
+    const numW = ctx.measureText(streakNum).width;
+    ctx.fillStyle = "#1b2130";
+    ctx.font = `700 32px ${fontUi}`;
+    ctx.fillText("天", pad + 88 + numW, y + 158);
+    ctx.fillStyle = "#0f7a55";
+    ctx.font = `600 21px ${fontUi}`;
+    ctx.fillText(`累计刷真题 ${info.totalQs || 5} 题 · 累计打卡 ${Math.max(1, info.totalDays || 1)} 天`, pad + 78, y + 200);
+
+    // 右：正确率得分环
+    const cx = pad + cardW - 180, cy = y + 110, rad = 74;
+    const acc = Math.max(0, Math.min(100, Number(info.accuracy) || 0));
+    ctx.beginPath(); ctx.arc(cx, cy, rad, 0, Math.PI * 2); ctx.lineWidth = 15; ctx.strokeStyle = "#e3ebf6"; ctx.stroke();
+    ctx.beginPath(); ctx.arc(cx, cy, rad, -Math.PI / 2, -Math.PI / 2 + (Math.PI * 2 * acc) / 100);
+    ctx.lineWidth = 15; ctx.lineCap = "round";
+    ctx.strokeStyle = acc >= 85 ? "#0f7a55" : acc >= 60 ? "#1456c8" : "#d97706";
+    ctx.stroke();
+    ctx.textAlign = "center";
+    ctx.fillStyle = "#1b2130";
+    ctx.font = `800 40px ${fontUi}`;
+    ctx.fillText(`${acc}%`, cx, cy + 12);
+    ctx.fillStyle = "#5b657a";
+    ctx.font = `600 19px ${fontUi}`;
+    ctx.fillText("今日正确率", cx, cy + 42);
+    ctx.textAlign = "left";
+
+    // 三大进步指标卡片
+    y += 248;
+    const covPct = Math.max(0, Math.min(100, Number(info.coveragePct) || 0));
+    const cards = [
+      { lb: "今日刷题", val: `${info.todayQs || 5} 题`, sub: `答对 ${info.todayCorrect || 5} 题`, col: "#1456c8" },
+      { lb: `${info.subject || "学科"}考点覆盖`, val: `${covPct}%`, sub: `已练 ${info.coveredTopics || 0}/${info.totalTopics || 0} 考点`, col: "#0f7a55" },
+      { lb: "成长段位经验", val: `${info.xp || 50} XP`, sub: info.nextRankGap > 0 ? `距升级差 ${info.nextRankGap}` : "已达最高段位", col: "#b45309" }
+    ];
+    const cw = Math.floor((cardW - 76 - 32) / 3);
+    cards.forEach((c, idx) => {
+      const x0 = pad + 38 + idx * (cw + 16);
+      roundRect(ctx, x0, y, cw, 152, 20);
+      ctx.fillStyle = "#f8fafd";
+      ctx.fill();
+      ctx.lineWidth = 1.5;
+      ctx.strokeStyle = "#e4ebf5";
+      ctx.stroke();
+      ctx.fillStyle = "#647084";
+      ctx.font = `600 21px ${fontUi}`;
+      ctx.fillText(c.lb, x0 + 24, y + 42);
+      ctx.fillStyle = c.col;
+      ctx.font = `800 40px ${fontUi}`;
+      ctx.fillText(c.val, x0 + 24, y + 98);
+      ctx.fillStyle = "#5c667a";
+      ctx.font = `500 19px ${fontUi}`;
+      ctx.fillText(c.sub, x0 + 24, y + 132, cw - 40);
+    });
+
+    // 知识点覆盖进度条 + 今日突破点
+    y += 182;
+    roundRect(ctx, pad + 38, y, cardW - 76, 160, 20);
+    ctx.fillStyle = "#ffffff";
+    ctx.fill();
+    ctx.lineWidth = 1.5;
+    ctx.strokeStyle = "#e2e9f4";
+    ctx.stroke();
+
+    ctx.fillStyle = "#1b2130";
+    ctx.font = `700 24px ${fontUi}`;
+    ctx.fillText(`${info.grade || ""}${info.subject || ""} · 全知识点渐进覆盖进度`, pad + 64, y + 46);
+    ctx.textAlign = "right";
+    ctx.fillStyle = "#0f7a55";
+    ctx.font = `700 24px ${fontUi}`;
+    ctx.fillText(`已扎实掌握 ${info.masteredTopics || 0} 个 · 覆盖 ${covPct}%`, W - pad - 64, y + 46);
+    ctx.textAlign = "left";
+
+    const barX = pad + 64, barW = cardW - 128;
+    roundRect(ctx, barX, y + 68, barW, 20, 10);
+    ctx.fillStyle = "#eaeff6";
+    ctx.fill();
+    if (covPct > 0) {
+      roundRect(ctx, barX, y + 68, Math.max(20, Math.round((barW * covPct) / 100)), 20, 10);
+      const bGrad = ctx.createLinearGradient(barX, 0, barX + barW, 0);
+      bGrad.addColorStop(0, "#1456c8");
+      bGrad.addColorStop(1, "#0f7a55");
+      ctx.fillStyle = bGrad;
+      ctx.fill();
+    }
+    const topicsLine = (info.todayTopics && info.todayTopics.length)
+      ? `今日靶向攻克：${info.todayTopics.slice(0, 4).join(" · ")}`
+      : "算法每日自动配齐「薄弱突破 + 高频必考 + 新考点扫盲」";
+    ctx.fillStyle = "#4d576a";
+    ctx.font = `500 21px ${fontUi}`;
+    ctx.fillText(topicsLine, pad + 64, y + 130, barW);
+
+    // 本周 7 天打卡轨迹 + 励志寄语
+    y += 188;
+    const week = Array.isArray(info.week) && info.week.length === 7 ? info.week : [];
+    if (week.length) {
+      ctx.fillStyle = "#1b2130";
+      ctx.font = `700 23px ${fontUi}`;
+      ctx.fillText("本周飞速进步足迹", pad + 42, y + 26);
+      const gap = 16, bw = Math.floor((cardW - 84 - gap * 6) / 7);
+      week.forEach((w, i) => {
+        const bx = pad + 42 + i * (bw + gap);
+        roundRect(ctx, bx, y + 44, bw, 86, 16);
+        ctx.fillStyle = w.done ? "#e7f6ef" : w.isToday ? "#ebf2fe" : "#f5f7fb";
+        ctx.fill();
+        ctx.lineWidth = w.isToday ? 2 : 1;
+        ctx.strokeStyle = w.done ? "#8dd2b6" : w.isToday ? "#1456c8" : "#e3e8f0";
+        ctx.stroke();
+        ctx.textAlign = "center";
+        ctx.fillStyle = "#647084";
+        ctx.font = `600 18px ${fontUi}`;
+        ctx.fillText(`周${w.label}`, bx + bw / 2, y + 72);
+        ctx.fillStyle = w.done ? "#0f7a55" : w.isToday ? "#1456c8" : "#9aa3b2";
+        ctx.font = `800 24px ${fontUi}`;
+        ctx.fillText(w.done ? "✓" : String(w.dayNum), bx + bw / 2, y + 110);
+      });
+      ctx.textAlign = "left";
+      y += 156;
+    }
+
+    // 底部二维码区（微信长按 2 秒直达泉城题库）
+    drawFooterQRBlock(ctx, pad, cardW, Math.max(y + 10, H - 294), `${SITE_BASE}#/study`, isPk ? "扫码接受挑战 · 测测你的济南真题正确率！" : `济南 ${paperCountLabel()}初中各区真题免费刷 · 含原卷听力`);
+    return canvas.toDataURL("image/png");
+  }
+
+  function openProgressPosterModal(info, onShared) {
+    const old = document.getElementById("qcPosterModal");
+    if (old) old.remove();
+    let style = "progress";
+    const renderImg = () => buildProgressPosterURL(info, style);
+    let url = "";
+    try { url = renderImg(); } catch { UI.toast("朋友圈海报生成失败，请重试"); return; }
+
+    const buildCaption = () => style === "pk"
+      ? `我在【泉城题库 · 飞速进步】刷完今日${info.grade || ""}${info.subject || ""}靶向真题，拿下 ${info.accuracy || 100}% 正确率，已连续进步第 ${Math.max(1, info.streak || 1)} 天！同桌不服长按图片二维码来战 → ${SITE_BASE}#/study`
+      : `泉城题库【飞速进步】第 ${Math.max(1, info.streak || 1)} 天打卡完成！今日攻克${info.subject || ""}薄弱与高频考点（覆盖率已达 ${info.coveragePct || 0}%），长按图里二维码就能免费刷济南各区初中真题～`;
+
+    const box = document.createElement("div");
+    box.id = "qcPosterModal";
+    box.className = "modal-backdrop";
+    box.setAttribute("role", "dialog");
+    box.setAttribute("aria-modal", "true");
+    box.setAttribute("aria-labelledby", "qcPosterTitle");
+    box.innerHTML = `<div class="modal-card sh-poster-modal">
+      <div class="modal-h">
+        <div>
+          <h3 id="qcPosterTitle">生成朋友圈打卡海报（含直达二维码）</h3>
+          <p>微信发朋友圈后，好友长按海报右下角二维码 2 秒即可直接进入泉城题库！</p>
+        </div>
+        <button type="button" class="x-ic" data-ps-close aria-label="关闭"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      </div>
+      <div class="sh-mode-tabs" role="tablist" aria-label="切换海报风格">
+        <button type="button" class="on" data-ps-style="progress">打卡成长战报</button>
+        <button type="button" data-ps-style="pk">同桌 PK 挑战书</button>
+      </div>
+      <div class="sh-poster-prev"><img id="qcPosterImg" src="${url}" alt="泉城题库飞速进步朋友圈打卡海报" /></div>
+      <div class="sh-qr-hint">保存或分享打卡海报，每周可领 <b>1 张连签护盾</b>（漏打一天不断签）+ <b>30 成长经验</b>！</div>
+      <div class="sh-acts">
+        <a id="qcPosterDl" class="btn btn-primary" href="${url}" download="泉城题库-飞速进步-第${Math.max(1, info.streak || 1)}天.png">保存高清海报发朋友圈</a>
+        <button type="button" class="btn" data-ps-copy>复制朋友圈配文</button>
+        <button type="button" class="btn" data-ps-close>关闭</button>
+      </div>
+    </div>`;
+    document.body.appendChild(box);
+    let rewarded = false;
+    const rewardOnce = () => { if (!rewarded && typeof onShared === "function") { rewarded = true; onShared(); } };
+    box.addEventListener("click", (e) => {
+      if (e.target === box || e.target.closest("[data-ps-close]")) { box.remove(); return; }
+      const stBtn = e.target.closest("[data-ps-style]");
+      if (stBtn) {
+        style = stBtn.dataset.psStyle;
+        box.querySelectorAll("[data-ps-style]").forEach((x) => x.classList.toggle("on", x === stBtn));
+        url = renderImg();
+        const img = box.querySelector("#qcPosterImg"), dl = box.querySelector("#qcPosterDl");
+        if (img) img.src = url;
+        if (dl) { dl.href = url; dl.download = `泉城题库-飞速进步-${style === "pk" ? "PK挑战" : `第${Math.max(1, info.streak || 1)}天`}.png`; }
+        return;
+      }
+      if (e.target.closest("#qcPosterDl")) { rewardOnce(); return; }
+      if (e.target.closest("[data-ps-copy]")) { copyText(buildCaption(), "朋友圈配文已复制，配上海报去发圈吧！"); rewardOnce(); }
+    });
+    const onKey = (e) => { if (e.key === "Escape") { box.remove(); document.removeEventListener("keydown", onKey); } };
+    document.addEventListener("keydown", onKey);
   }
 
   function openPosterModal(info) {
@@ -310,7 +794,7 @@
     box.setAttribute("aria-labelledby", "qcPosterTitle");
     box.innerHTML = `<div class="modal-card sh-poster-modal">
       <div class="modal-h">
-        <div><h3 id="qcPosterTitle">成绩诊断战报长图</h3><p>高清 1080px PNG，可直接保存发给老师或家长群。</p></div>
+        <div><h3 id="qcPosterTitle">成绩诊断战报长图（含直达二维码）</h3><p>高清 1080px PNG，保存发朋友圈或家长群，长按 2 秒识别二维码即可直达泉城题库。</p></div>
         <button type="button" class="x-ic" data-ps-close aria-label="关闭"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
       </div>
       <div class="sh-poster-prev"><img src="${url}" alt="泉城题库成绩诊断战报图" /></div>
@@ -325,5 +809,5 @@
     document.addEventListener("keydown", onKey);
   }
 
-  window.QCShare = { encodeSharePayload, decodeSharePayload, openShareModal, openPosterModal, copyText };
+  window.QCShare = { encodeSharePayload, decodeSharePayload, openShareModal, openPosterModal, openProgressPosterModal, encodeQR, copyText };
 })();

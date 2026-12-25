@@ -21,7 +21,7 @@ window.JINAN_PAPERS.push({
       "id": "sec-0",
       "title": "第一部分 听力（1–20 题）",
       "type": "mcq",
-      "subtitle": "共20小题，每小题1.5分，满分30分。1–5 题选出所听到的句子（每个句子听一遍）；6–20 题听对话或短文回答问题。本站暂未附录音。",
+      "subtitle": "共20小题，每小题1.5分，满分30分。1–5 题选出所听到的句子（每个句子听一遍）；6–20 题听对话或短文回答问题。已附原卷真实听力录音，支持拖拽与倍速播放。",
       "questions": [
         {
           "id": "1",
@@ -675,7 +675,9 @@ window.JINAN_PAPERS.push({
           "teamwork 团队合作"
         ],
         "tips": "选句子题每句只读一遍，要在播音前圈出三个选项的差异点；对话题中第一个出现的时间、地点、日期往往是干扰项；数字题 -teen 重读、-ty 轻读；感悟题听结尾总结句。"
-      }
+      },
+      "audio": "audio/l/jn-9-eng-b-zhangqiu-mock1-apr2026.opus",
+      "audioDuration": 921
     },
     {
       "id": "sec-1-g0",
@@ -7676,5 +7678,7 @@ window.JINAN_PAPERS.push({
         "tips": "100 词只写一种问题并写透最稳：问题写出影响，办法写具体并写出效果，经验和建议各一两句。标题已给出、不计入词数，正文以 90–110 词为宜（本范文 105 词）；不出现真实的人名、校名。"
       }
     }
-  ]
+  ],
+  "listeningAudio": "audio/l/jn-9-eng-b-zhangqiu-mock1-apr2026.opus",
+  "listeningDuration": 921
 });

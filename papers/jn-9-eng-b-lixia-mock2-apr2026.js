@@ -20,7 +20,7 @@ window.JINAN_PAPERS.push({
       "id": "sec-0",
       "title": "第一部分 听力（1–20 题）",
       "type": "mcq",
-      "subtitle": "共20小题，每小题1.5分，满分30分。1–5 题选出所听句子；6–10 题为短对话；11–15 题围绕 Judy 去兰州；16–20 题围绕 John 养宠物与 Ms. Jones。本站暂未附录音。",
+      "subtitle": "共20小题，每小题1.5分，满分30分。1–5 题选出所听句子；6–10 题为短对话；11–15 题围绕 Judy 去兰州；16–20 题围绕 John 养宠物与 Ms. Jones。已附原卷真实听力录音，支持拖拽与倍速播放。",
       "questions": [
         {
           "id": "1",
@@ -669,7 +669,9 @@ window.JINAN_PAPERS.push({
           "warm-hearted 热心的"
         ],
         "tips": "听力中第一次出现的人名、时间往往是干扰项；原因题注意 because / so，借东西的题分清 lend（借出）和 borrow（借入）的方向；主旨或性格题不要被某一个细节带偏。"
-      }
+      },
+      "audio": "audio/l/jn-9-eng-b-lixia-mock2-apr2026.opus",
+      "audioDuration": 951
     },
     {
       "id": "sec-1-g0",
@@ -8465,5 +8467,7 @@ window.JINAN_PAPERS.push({
         "tips": "只选一种家风来写，故事要和这种家风一一对应（写诚实就写说实话的事）。要点 3 要同时回应“文明家庭”和“传承家风”两个关键词。正文以 90–110 词为宜（标题不计入）。"
       }
     }
-  ]
+  ],
+  "listeningAudio": "audio/l/jn-9-eng-b-lixia-mock2-apr2026.opus",
+  "listeningDuration": 951
 });

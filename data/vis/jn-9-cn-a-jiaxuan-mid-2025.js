@@ -1,1 +1,1 @@
-QCData.vis({"cn9a_jx_mid_25_m1_poster":"\u003cimg src=\"assets/papers/jn-9-cn-a-jiaxuan-mid-2025/m1_poster.png?v=uhd6\" width=\"426\" height=\"501\" alt=\"四（一）材料一：2024年“中国航天日”宣传海报（极目楚天·共襄星汉）\" loading=\"lazy\" decoding=\"async\"\u003e"},{});
+QCData.vis({"cn9a_jx_mid_25_m1_poster":"<img src=\"assets/papers/jn-9-cn-a-jiaxuan-mid-2025/m1_poster.png?v=uhd6\" width=\"426\" height=\"501\" alt=\"四（一）材料一：2024年“中国航天日”宣传海报（极目楚天·共襄星汉）\" loading=\"lazy\" decoding=\"async\">"},{});

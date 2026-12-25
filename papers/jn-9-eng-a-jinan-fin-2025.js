@@ -1,8 +1,6 @@
 // 2025年1月济南市九年级上学期期末统考英语真题卷（2024-2025学年）
 // 命题来源：2024—2025学年第一学期九年级期末学业质量监测英语试题（济南市）
 // 全卷满分 150 分 / 120 分钟：听力 1–20（30分，附官方答案，原卷未附录音）+ 阅读理解 21–40（40分）+ 阅读七选五 41–45（10分）+ 补全对话 46–50（5分）+ 完形填空 51–65（15分）+ 阅读填空 66–75（15分）+ 情境运用 76–80（10分）+ 作文（25分）
-// 配套全套 5 幅纯白底无水印原卷精裁插图（情境运用 76–80）
-
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   "id": "jn-9-eng-a-jinan-fin-2025",
@@ -36,7 +34,7 @@ window.JINAN_PAPERS.push({
   "sections": [
     {
       "id": "sec-listening",
-      "title": "第一部分 听力（1–20 题，附官方答案，原卷未附录音）",
+      "title": "第一部分 听力（1–20 题，附官方答案）",
       "subtitle": "共四节20小题，每小题1.5分，满分30分。第一节1–5题听句子选原句（听一遍）；第二节6–10题短对话理解（听两遍）；第三节11–15题长对话围绕Victor的大学生活与摇滚乐队（听两遍）；第四节16–20题短文围绕Tom的火车旅途感悟（听两遍）。已录入全部20题官方参考答案。",
       "type": "mcq",
       "questions": [
@@ -480,7 +478,9 @@ window.JINAN_PAPERS.push({
           "knowledgePoint": "短文理解 · 故事寓意主旨归纳",
           "analysis": "短文借火车虽频繁停靠却始终朝终点前行的意象，启示人们朝着目标不断前行（Keep moving to our goal）。官方答案为 B（原卷未附听力录音）。"
         }
-      ]
+      ],
+      "audio": "audio/l/jn-9-eng-a-jinan-fin-2025.opus",
+      "audioDuration": 1014
     },
     {
       "id": "sec-read-a",
@@ -1969,5 +1969,7 @@ window.JINAN_PAPERS.push({
       "passage": "假设你是李华，与之前的外教 Mr. White 一直保持联系。他来信询问你的近况，请根据以下提示回复一封邮件。\n1. 简要介绍自己的学习和生活；\n2. 分享 10 月 27 日参加济南马拉松比赛的经历；\n3. 邀请他来济南玩。\n\n注意：\n1. 词数不少于 100；\n2. 可适当加入细节，使内容充实、行文连贯；\n3. 开头已给出，不计入总词数。\n\n参考词汇：马拉松 marathon\n\nDear Mr. White,\n    I'm very glad to hear from you.",
       "modelEssay": "Dear Mr. White,\n\n    I'm very glad to hear from you. Everything is going well with me, though my life in Grade 9 is quite busy. I study hard every day to prepare for the coming high school entrance exam, and I also make time to exercise after school to keep healthy and relaxed.\n\n    What excited me most recently was taking part in the Jinan Marathon on October 27th. It was my first time joining such a big running event. Thousands of runners gathered early in the morning, and local people stood along the streets cheering warmly for us. Running past the clear springs and colorful autumn trees made me forget all my tiredness. When I finally crossed the finish line, I felt proud of myself and realized how meaningful persistence is.\n\n    Jinan has become even more beautiful than before. I sincerely invite you to visit Jinan when you are free. I would love to show you around Baotu Spring and Daming Lake and treat you to some delicious local food. Looking forward to your reply!\n\nYours,\nLi Hua"
     }
-  ]
+  ],
+  "listeningAudio": "audio/l/jn-9-eng-a-jinan-fin-2025.opus",
+  "listeningDuration": 1014
 });

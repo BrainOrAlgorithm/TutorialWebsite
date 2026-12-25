@@ -1,9 +1,4 @@
-/**
- * 泉城题库 PRO · 2026年1月济南市莱芜区九年级上学期期末英语真题卷（2025-2026学年）
- * 严格依据《2025—2026学年度第一学期期末质量检测九年级英语试题（A卷）》（济南市莱芜区）笔试部分120分真题（略去听力第1–20题）1:1逐字录入。
- * 配齐7幅纯白底无水印1:1原卷无损PNG插图（阅读A篇2025中国体育赛事海报 + 情景运用第76–80题5幅看图写话原图 + 作文《课余时间如何放松自己》调查柱状图）、
- * 全卷逐题参考答案与精析、十大板块专题讲义、全篇双语句句对照译文与核心词汇表、情景运用逐块拆解及作文高分范文与分步写作指导。
- */
+// 2026年1月济南市莱芜区九年级上学期期末英语真题卷（2025-2026学年，含完整150分真题 + 原卷真实听力录音与官方原文答案）
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   "id": "jn-9-eng-a-laiwu-fin-2026",
@@ -20,11 +15,462 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市莱芜区教研室",
   "examDate": "2026年1月 · 九年级第一学期期末质量检测（A卷）",
   "examType": "区期末统考",
-  "totalScore": 120,
-  "duration": 100,
-  "examTime": "笔试 100 分钟（原卷含听力共 150 分 / 120 分钟）",
+  "totalScore": 150,
+  "duration": 120,
+  "examTime": "120 分钟（含听力，满分 150 分）",
   "summary": "完整收录《2025—2026学年度第一学期期末质量检测九年级英语试题（A卷）》（济南市莱芜区九年级上学期期末统考）笔试全部120分真题（略去听力第1–20题）：阅读A篇2025年中国四大体育赛事海报（成都世运会、上海青少年体育周、宁夏沙漠探险挑战赛、西安全国传统体育运动会）、B篇英国交换生在北京的六个月留学与汉语成长经历、C篇科学家Jessica Kendall-Bar揭秘象海豹深海“落叶式”螺旋睡眠之谜、D篇虚拟现实（VR）与触觉反馈技术的演进及社会影响；七选五“科学减盐与食品行业行动”；补全对话校园菜园种植向日葵与蔬菜；完形填空“校园研学旅行的收获、挑战与行前准备”；阅读填空中国象棋历史、规则与特级大师胡荣华的棋道精神；情景运用5幅1:1原卷看图写话（覆盖一般将来时 / Whose所属询问 / 过去进行时 / How long现在完成时 / There be问路句型）及柱状图作文《课余时间如何放松自己》。配齐7幅1:1原卷插图、全卷专题讲义、逐题详解与高分范文写作指导。",
   "sections": [
+    {
+      "id": "sec-listening",
+      "title": "第一部分 听力（1–20 题）",
+      "subtitle": "共四节 20 小题，每小题 1.5 分，满分 30 分。已附原卷真实听力录音、完整官方听力原文与官方答案，支持倍速与拖拽播放。",
+      "type": "mcq",
+      "audio": "audio/l/jn-9-eng-a-laiwu-fin-2026.opus",
+      "audioDuration": 957,
+      "transcript": "第一节 听录音，在每组句子中选出一个你所听到的句子。每个句子听一遍。\n1. Never give up easily.\n2. He didn't stay up late.\n3. Does she like art?\n4. What beautiful flowers!\n5. Why does she like science?\n第二节 在录音中，你将听到五段对话，每段对话后有一个小题，从每小题 A、B、C 中选出能回答所给问题的正确答案。每段对话听两遍。\n6. W: Jack, look at the sun. It's shining brightly. / M: We'd better stay indoors.\n7. W: Bill, when were you born? / M: I was born in 2010. What about you, Alice? / W: I'm two years older than you.\n8. W: I'm afraid to make mistakes, so I never speak to foreigners. / M: Be brave, Anna. No matter how bad your English is, they will want to talk with you!\n9. W: Hi, Paul! What are you going to do this weekend? / M: I'm going to watch a football match. What about you, Grace? / W: I'm going to Qingdao with my family.\n10. W: Could you help me buy some salt back, Tom? I'm busy washing clothes. / M: Sure. I'll go to the supermarket as soon as I finish making the bed.\n第三节 在录音中，你将听到一段对话，对话后有五个小题。对话听两遍。\nM: Hi, Lucy. Long time no see. / W: Hello, Jack. I'm busy learning English.\nM: How long have you been studying English? / W: For about six years. I started when I was twelve. My teacher was from America. He was a good teacher. I enjoyed studying English with him.\nM: Are you still studying English? / W: Yes. I go to an evening school now.\nM: How often do you have classes? / W: Twice a week usually.\nM: Do you find English difficult? / W: Yes, it's kind of difficult, I think. Do I make many mistakes?\nM: No, your English is very good. Do you often listen to the radio? / W: Yes, I listen to the radio every night.\nM: Do you enjoy reading English books? / W: Yes, I read a lot of English books. But I prefer conversations. I like talking to others.\n第四节 在录音中，你将听到一篇短文，短文后有五个小题。短文听两遍。\nMichael is a 13-year-old boy. He is shy and nervous. He is so afraid of making mistakes that he always checks his work too many times. Nothing changed until a new math teacher, Miss White, came to our class. She was young and pretty, and she loved children.\nOne morning, all the students were working on math problems on the blackboard. Everything went well, suddenly, Michael cried. Everyone was looking at him and wondered why. He was afraid of making mistakes, so he copied the problems very carefully. As a result, he missed writing down the third problem.\nFinding out what happened, Miss White got a box of pencils and put them on his desk. \"See these pencils, Michael?\" she asked. \"They belong to me. Can you see the dirty erasers on the pencils? That's because I make lots of mistakes. But I correct the mistakes and try again. That's what you must learn to do, too.\"\nShe smiled at him, stood up and said, \"I'll leave one pencil to you, so you'll remember that everybody makes mistakes, even teachers.\" Holding the pencil in his hand, Michael looked at Miss White with love in his eyes. The pencil became his special gift.",
+      "questions": [
+        {
+          "id": "1",
+          "num": 1,
+          "points": 1.5,
+          "stem": "听录音，选出你所听到的句子。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Never give up easily."
+            },
+            {
+              "key": "B",
+              "text": "Let's play football."
+            },
+            {
+              "key": "C",
+              "text": "Listen to him carefully."
+            }
+          ],
+          "answer": "A",
+          "analysis": "录音原文为 “Never give up easily.”，故选 A。"
+        },
+        {
+          "id": "2",
+          "num": 2,
+          "points": 1.5,
+          "stem": "听录音，选出你所听到的句子。",
+          "options": [
+            {
+              "key": "A",
+              "text": "She doesn't like coffee."
+            },
+            {
+              "key": "B",
+              "text": "They haven't been to Jinan."
+            },
+            {
+              "key": "C",
+              "text": "He didn't stay up late."
+            }
+          ],
+          "answer": "C",
+          "analysis": "录音原文为 “He didn't stay up late.”，故选 C。"
+        },
+        {
+          "id": "3",
+          "num": 3,
+          "points": 1.5,
+          "stem": "听录音，选出你所听到的句子。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Have you seen pandas?"
+            },
+            {
+              "key": "B",
+              "text": "Does she like art?"
+            },
+            {
+              "key": "C",
+              "text": "Will they be free tomorrow?"
+            }
+          ],
+          "answer": "B",
+          "analysis": "录音原文为 “Does she like art?”，故选 B。"
+        },
+        {
+          "id": "4",
+          "num": 4,
+          "points": 1.5,
+          "stem": "听录音，选出你所听到的句子。",
+          "options": [
+            {
+              "key": "A",
+              "text": "What beautiful flowers!"
+            },
+            {
+              "key": "B",
+              "text": "How kind they are!"
+            },
+            {
+              "key": "C",
+              "text": "What a happy girl!"
+            }
+          ],
+          "answer": "A",
+          "analysis": "录音原文为 “What beautiful flowers!”，故选 A。"
+        },
+        {
+          "id": "5",
+          "num": 5,
+          "points": 1.5,
+          "stem": "听录音，选出你所听到的句子。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Where are they going?"
+            },
+            {
+              "key": "B",
+              "text": "Who did you go with?"
+            },
+            {
+              "key": "C",
+              "text": "Why does she like science?"
+            }
+          ],
+          "answer": "C",
+          "analysis": "录音原文为 “Why does she like science?”，故选 C。"
+        },
+        {
+          "id": "6",
+          "num": 6,
+          "points": 1.5,
+          "stem": "How's the weather now?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Sunny."
+            },
+            {
+              "key": "B",
+              "text": "Windy."
+            },
+            {
+              "key": "C",
+              "text": "Cloudy."
+            }
+          ],
+          "answer": "A",
+          "analysis": "女士说 “Look at the sun. It's shining brightly.”（阳光明媚），故天气晴朗，选 A。"
+        },
+        {
+          "id": "7",
+          "num": 7,
+          "points": 1.5,
+          "stem": "When was Alice born?",
+          "options": [
+            {
+              "key": "A",
+              "text": "In 2008."
+            },
+            {
+              "key": "B",
+              "text": "In 2010."
+            },
+            {
+              "key": "C",
+              "text": "In 2012."
+            }
+          ],
+          "answer": "A",
+          "analysis": "Bill 生于 2010 年，Alice 说 “I'm two years older than you.”（比你大两岁），2010 − 2 = 2008 年，故选 A。"
+        },
+        {
+          "id": "8",
+          "num": 8,
+          "points": 1.5,
+          "stem": "What does the man encourage Anna to do?",
+          "options": [
+            {
+              "key": "A",
+              "text": "He encourages her to eat healthy food."
+            },
+            {
+              "key": "B",
+              "text": "He encourages her to talk to foreigners."
+            },
+            {
+              "key": "C",
+              "text": "He encourages her to study hard."
+            }
+          ],
+          "answer": "B",
+          "analysis": "Anna 说不敢和外国人说话，男士鼓励她 “Be brave, Anna. ... they will want to talk with you!”，故选 B。"
+        },
+        {
+          "id": "9",
+          "num": 9,
+          "points": 1.5,
+          "stem": "What are the two speakers talking about?",
+          "options": [
+            {
+              "key": "A",
+              "text": "A football match."
+            },
+            {
+              "key": "B",
+              "text": "School trips."
+            },
+            {
+              "key": "C",
+              "text": "Weekend plans."
+            }
+          ],
+          "answer": "C",
+          "analysis": "双方互相询问 “What are you going to do this weekend?”，Paul 看球赛、Grace 去青岛，共同主题为周末计划，故选 C。"
+        },
+        {
+          "id": "10",
+          "num": 10,
+          "points": 1.5,
+          "stem": "What's the relationship between the two speakers?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mother and son."
+            },
+            {
+              "key": "B",
+              "text": "Classmates."
+            },
+            {
+              "key": "C",
+              "text": "Teacher and student."
+            }
+          ],
+          "answer": "A",
+          "analysis": "女士忙着洗衣服让 Tom 去买盐，Tom 说铺完床就去超市，属于典型的母子家庭日常对话，故选 A。"
+        },
+        {
+          "id": "11",
+          "num": 11,
+          "points": 1.5,
+          "stem": "What's Lucy busy doing?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Doing her English homework."
+            },
+            {
+              "key": "B",
+              "text": "Learning English."
+            },
+            {
+              "key": "C",
+              "text": "Studying for an English test."
+            }
+          ],
+          "answer": "B",
+          "analysis": "对话开头 Lucy 回答 “I'm busy learning English.”，故选 B。"
+        },
+        {
+          "id": "12",
+          "num": 12,
+          "points": 1.5,
+          "stem": "Where was Lucy's English teacher from?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The US."
+            },
+            {
+              "key": "B",
+              "text": "Australia."
+            },
+            {
+              "key": "C",
+              "text": "The UK."
+            }
+          ],
+          "answer": "A",
+          "analysis": "Lucy 说 “My teacher was from America.”，America 即 The US，故选 A。"
+        },
+        {
+          "id": "13",
+          "num": 13,
+          "points": 1.5,
+          "stem": "How often does Lucy have English classes?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Once a week."
+            },
+            {
+              "key": "B",
+              "text": "Often."
+            },
+            {
+              "key": "C",
+              "text": "Twice a week."
+            }
+          ],
+          "answer": "C",
+          "analysis": "被问及上课频率时，Lucy 回答 “Twice a week usually.”，故选 C。"
+        },
+        {
+          "id": "14",
+          "num": 14,
+          "points": 1.5,
+          "stem": "What does Lucy think of English?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Very easy."
+            },
+            {
+              "key": "B",
+              "text": "Kind of difficult."
+            },
+            {
+              "key": "C",
+              "text": "Interesting but difficult."
+            }
+          ],
+          "answer": "B",
+          "analysis": "Lucy 明确回答 “Yes, it's kind of difficult, I think.”，故选 B。"
+        },
+        {
+          "id": "15",
+          "num": 15,
+          "points": 1.5,
+          "stem": "How many ways of learning English are mentioned?",
+          "options": [
+            {
+              "key": "A",
+              "text": "2."
+            },
+            {
+              "key": "B",
+              "text": "3."
+            },
+            {
+              "key": "C",
+              "text": "4."
+            }
+          ],
+          "answer": "B",
+          "analysis": "对话后半段提到三种学英语的方式：① listen to the radio（听广播）；② read English books（读英文书）；③ conversations / talking to others（与他人交谈），共 3 种，故选 B。"
+        },
+        {
+          "id": "16",
+          "num": 16,
+          "points": 1.5,
+          "stem": "What's Michael like?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Outgoing and hard-working."
+            },
+            {
+              "key": "B",
+              "text": "Shy and nervous."
+            },
+            {
+              "key": "C",
+              "text": "Friendly and kind."
+            }
+          ],
+          "answer": "B",
+          "analysis": "短文首段直接交代 “He is shy and nervous.”，故选 B。"
+        },
+        {
+          "id": "17",
+          "num": 17,
+          "points": 1.5,
+          "stem": "What subject does Miss White teach?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Math."
+            },
+            {
+              "key": "B",
+              "text": "Physics."
+            },
+            {
+              "key": "C",
+              "text": "English."
+            }
+          ],
+          "answer": "A",
+          "analysis": "原文提到 “until a new math teacher, Miss White, came to our class.”，故选 A。"
+        },
+        {
+          "id": "18",
+          "num": 18,
+          "points": 1.5,
+          "stem": "Which problem did Michael miss?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The first."
+            },
+            {
+              "key": "B",
+              "text": "The second."
+            },
+            {
+              "key": "C",
+              "text": "The third."
+            }
+          ],
+          "answer": "C",
+          "analysis": "原文提到 “As a result, he missed writing down the third problem.”，故选 C。"
+        },
+        {
+          "id": "19",
+          "num": 19,
+          "points": 1.5,
+          "stem": "Where did the teacher put the box of pencils?",
+          "options": [
+            {
+              "key": "A",
+              "text": "In Michael's hands."
+            },
+            {
+              "key": "B",
+              "text": "In Michael's schoolbag."
+            },
+            {
+              "key": "C",
+              "text": "On Michael's desk."
+            }
+          ],
+          "answer": "C",
+          "analysis": "原文提到 “Miss White got a box of pencils and put them on his desk.”，故选 C。"
+        },
+        {
+          "id": "20",
+          "num": 20,
+          "points": 1.5,
+          "stem": "How did Michael feel after he heard Miss White's words?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Relaxed."
+            },
+            {
+              "key": "B",
+              "text": "Excited."
+            },
+            {
+              "key": "C",
+              "text": "Embarrassed."
+            }
+          ],
+          "answer": "A",
+          "analysis": "Miss White 用铅笔上用脏的橡皮告诉他连老师都会犯错、改正再试即可，原本紧张害怕犯错的 Michael 眼里满含爱意、如释重负（Relaxed），官方答案选 A。"
+        }
+      ]
+    },
     {
       "id": "sec-read-a",
       "title": "第二部分 阅读 · 第一节 A篇（2025年中国四大体育赛事海报）",
@@ -62,10 +508,22 @@ window.JINAN_PAPERS.push({
           "num": 21,
           "stem": "How long did Chengdu World Games last?",
           "options": [
-            { "key": "A", "text": "8 days." },
-            { "key": "B", "text": "9 days." },
-            { "key": "C", "text": "11 days." },
-            { "key": "D", "text": "31 days." }
+            {
+              "key": "A",
+              "text": "8 days."
+            },
+            {
+              "key": "B",
+              "text": "9 days."
+            },
+            {
+              "key": "C",
+              "text": "11 days."
+            },
+            {
+              "key": "D",
+              "text": "31 days."
+            }
           ],
           "answer": "C",
           "score": 2,
@@ -92,10 +550,22 @@ window.JINAN_PAPERS.push({
           "num": 22,
           "stem": "Which of the following events can offer free training courses?",
           "options": [
-            { "key": "A", "text": "Chengdu World Games." },
-            { "key": "B", "text": "Shanghai Youth Sports Week." },
-            { "key": "C", "text": "Desert Adventure Challenge." },
-            { "key": "D", "text": "National Traditional Games." }
+            {
+              "key": "A",
+              "text": "Chengdu World Games."
+            },
+            {
+              "key": "B",
+              "text": "Shanghai Youth Sports Week."
+            },
+            {
+              "key": "C",
+              "text": "Desert Adventure Challenge."
+            },
+            {
+              "key": "D",
+              "text": "National Traditional Games."
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -122,10 +592,22 @@ window.JINAN_PAPERS.push({
           "num": 23,
           "stem": "What sports can you experience in Desert Adventure Challenge?",
           "options": [
-            { "key": "A", "text": "Flying disc." },
-            { "key": "B", "text": "Swimming." },
-            { "key": "C", "text": "Sand boarding." },
-            { "key": "D", "text": "Dragon boat racing." }
+            {
+              "key": "A",
+              "text": "Flying disc."
+            },
+            {
+              "key": "B",
+              "text": "Swimming."
+            },
+            {
+              "key": "C",
+              "text": "Sand boarding."
+            },
+            {
+              "key": "D",
+              "text": "Dragon boat racing."
+            }
           ],
           "answer": "C",
           "score": 2,
@@ -153,10 +635,22 @@ window.JINAN_PAPERS.push({
           "num": 24,
           "stem": "What can we know about the events?",
           "options": [
-            { "key": "A", "text": "They were held in five cities." },
-            { "key": "B", "text": "They all focused on the modern sports." },
-            { "key": "C", "text": "They were all held for adults." },
-            { "key": "D", "text": "They all took place in China in 2025." }
+            {
+              "key": "A",
+              "text": "They were held in five cities."
+            },
+            {
+              "key": "B",
+              "text": "They all focused on the modern sports."
+            },
+            {
+              "key": "C",
+              "text": "They were all held for adults."
+            },
+            {
+              "key": "D",
+              "text": "They all took place in China in 2025."
+            }
           ],
           "answer": "D",
           "score": 2,
@@ -183,10 +677,22 @@ window.JINAN_PAPERS.push({
           "num": 25,
           "stem": "What is the text?",
           "options": [
-            { "key": "A", "text": "A poster." },
-            { "key": "B", "text": "A diary." },
-            { "key": "C", "text": "A speech." },
-            { "key": "D", "text": "A novel." }
+            {
+              "key": "A",
+              "text": "A poster."
+            },
+            {
+              "key": "B",
+              "text": "A diary."
+            },
+            {
+              "key": "C",
+              "text": "A speech."
+            },
+            {
+              "key": "D",
+              "text": "A novel."
+            }
           ],
           "answer": "A",
           "score": 2,
@@ -217,7 +723,11 @@ window.JINAN_PAPERS.push({
           "en": "2025 is a great year for sports lovers!",
           "zh": "2025年对体育爱好者来说是精彩的一年！",
           "words": [
-            { "w": "lover", "pos": "n.", "zh": "爱好者" }
+            {
+              "w": "lover",
+              "pos": "n.",
+              "zh": "爱好者"
+            }
           ]
         },
         {
@@ -225,8 +735,16 @@ window.JINAN_PAPERS.push({
           "en": "There are many fun events, like basketball training, robot games, and traditional Chinese sports.",
           "zh": "这里有许多有趣的赛事活动，比如篮球训练、机器人比赛和中国传统体育项目。",
           "words": [
-            { "w": "event", "pos": "n.", "zh": "赛事；活动" },
-            { "w": "traditional", "pos": "adj.", "zh": "传统的" }
+            {
+              "w": "event",
+              "pos": "n.",
+              "zh": "赛事；活动"
+            },
+            {
+              "w": "traditional",
+              "pos": "adj.",
+              "zh": "传统的"
+            }
           ]
         },
         {
@@ -234,8 +752,16 @@ window.JINAN_PAPERS.push({
           "en": "Whether you like swimming, technology, or adventures(冒险), there's something for everyone.",
           "zh": "无论你喜欢游泳、科技还是冒险，每个人都能找到适合自己的项目。",
           "words": [
-            { "w": "whether", "pos": "conj.", "zh": "无论；是否" },
-            { "w": "adventure", "pos": "n.", "zh": "冒险；奇遇" }
+            {
+              "w": "whether",
+              "pos": "conj.",
+              "zh": "无论；是否"
+            },
+            {
+              "w": "adventure",
+              "pos": "n.",
+              "zh": "冒险；奇遇"
+            }
           ]
         },
         {
@@ -243,7 +769,11 @@ window.JINAN_PAPERS.push({
           "en": "Let's learn more about these exciting events in China!",
           "zh": "让我们进一步了解中国这些激动人心的赛事吧！",
           "words": [
-            { "w": "learn more about", "pos": "phr.", "zh": "进一步了解" }
+            {
+              "w": "learn more about",
+              "pos": "phr.",
+              "zh": "进一步了解"
+            }
           ]
         },
         {
@@ -258,8 +788,16 @@ window.JINAN_PAPERS.push({
           "en": "August 7-17, 2025. Chengdu. SPORTS: 35 non-Olympic sports like flying disc (飞盘). 4,000+players from 100+countries.",
           "zh": "2025年8月7日至17日。成都。运动项目：35项非奥林匹克运动，如飞盘。来自100多个国家的4000多名运动员。",
           "words": [
-            { "w": "non-Olympic", "pos": "adj.", "zh": "非奥运的" },
-            { "w": "flying disc", "pos": "phr.", "zh": "飞盘" }
+            {
+              "w": "non-Olympic",
+              "pos": "adj.",
+              "zh": "非奥运的"
+            },
+            {
+              "w": "flying disc",
+              "pos": "phr.",
+              "zh": "飞盘"
+            }
           ]
         },
         {
@@ -268,7 +806,11 @@ window.JINAN_PAPERS.push({
           "en": "Shanghai Youth Sports Week",
           "zh": "上海青少年体育周",
           "words": [
-            { "w": "youth", "pos": "n.", "zh": "青少年；青春" }
+            {
+              "w": "youth",
+              "pos": "n.",
+              "zh": "青少年；青春"
+            }
           ]
         },
         {
@@ -276,9 +818,21 @@ window.JINAN_PAPERS.push({
           "en": "June 10-17, 2025. Shanghai Stadium. Free training courses for teenagers in basketball and swimming. Healthy Lifestyles for the Next Generation(一代人).",
           "zh": "2025年6月10日至17日。上海体育场。为青少年提供免费的篮球和游泳培训课程。主题：为了下一代的健康生活方式。",
           "words": [
-            { "w": "stadium", "pos": "n.", "zh": "体育场" },
-            { "w": "course", "pos": "n.", "zh": "课程" },
-            { "w": "lifestyle", "pos": "n.", "zh": "生活方式" }
+            {
+              "w": "stadium",
+              "pos": "n.",
+              "zh": "体育场"
+            },
+            {
+              "w": "course",
+              "pos": "n.",
+              "zh": "课程"
+            },
+            {
+              "w": "lifestyle",
+              "pos": "n.",
+              "zh": "生活方式"
+            }
           ]
         },
         {
@@ -287,8 +841,16 @@ window.JINAN_PAPERS.push({
           "en": "Desert Adventure Challenge",
           "zh": "沙漠探险挑战赛",
           "words": [
-            { "w": "desert", "pos": "n.", "zh": "沙漠" },
-            { "w": "challenge", "pos": "n.", "zh": "挑战" }
+            {
+              "w": "desert",
+              "pos": "n.",
+              "zh": "沙漠"
+            },
+            {
+              "w": "challenge",
+              "pos": "n.",
+              "zh": "挑战"
+            }
           ]
         },
         {
@@ -296,9 +858,21 @@ window.JINAN_PAPERS.push({
           "en": "October 10-18, 2025. Gobi Desert, Ningxia. SPORTS: Sand boarding, camel (骆驼) racing, wild life skills competitions. 1,200 adventurers from 50 countries.",
           "zh": "2025年10月10日至18日。宁夏戈壁沙漠。运动项目：滑沙、赛骆驼、野外生存技能竞赛。来自50个国家的1200名探险者。",
           "words": [
-            { "w": "sand boarding", "pos": "phr.", "zh": "滑沙" },
-            { "w": "competition", "pos": "n.", "zh": "竞赛；比赛" },
-            { "w": "adventurer", "pos": "n.", "zh": "探险者" }
+            {
+              "w": "sand boarding",
+              "pos": "phr.",
+              "zh": "滑沙"
+            },
+            {
+              "w": "competition",
+              "pos": "n.",
+              "zh": "竞赛；比赛"
+            },
+            {
+              "w": "adventurer",
+              "pos": "n.",
+              "zh": "探险者"
+            }
           ]
         },
         {
@@ -307,7 +881,11 @@ window.JINAN_PAPERS.push({
           "en": "National Traditional Games",
           "zh": "全国传统体育运动会",
           "words": [
-            { "w": "national", "pos": "adj.", "zh": "全国的；国家的" }
+            {
+              "w": "national",
+              "pos": "adj.",
+              "zh": "全国的；国家的"
+            }
           ]
         },
         {
@@ -315,8 +893,16 @@ window.JINAN_PAPERS.push({
           "en": "A full December, 2025. Xi'an. First time including ancient Chinese sports like jianzi and dragon boat racing. Traditional Games Meet Modern Culture.",
           "zh": "2025年整个12月。西安。首次纳入毽子、赛龙舟等中国古代传统体育项目。主题：传统运动遇见现代文化。",
           "words": [
-            { "w": "ancient", "pos": "adj.", "zh": "古代的；古老的" },
-            { "w": "including", "pos": "prep.", "zh": "包括" }
+            {
+              "w": "ancient",
+              "pos": "adj.",
+              "zh": "古代的；古老的"
+            },
+            {
+              "w": "including",
+              "pos": "prep.",
+              "zh": "包括"
+            }
           ]
         }
       ]
@@ -357,10 +943,22 @@ window.JINAN_PAPERS.push({
           "num": 26,
           "stem": "Where is the writer from?",
           "options": [
-            { "key": "A", "text": "England." },
-            { "key": "B", "text": "America." },
-            { "key": "C", "text": "France." },
-            { "key": "D", "text": "Norway." }
+            {
+              "key": "A",
+              "text": "England."
+            },
+            {
+              "key": "B",
+              "text": "America."
+            },
+            {
+              "key": "C",
+              "text": "France."
+            },
+            {
+              "key": "D",
+              "text": "Norway."
+            }
           ],
           "answer": "A",
           "score": 2,
@@ -387,10 +985,22 @@ window.JINAN_PAPERS.push({
           "num": 27,
           "stem": "Why did the writer go to Beijing?",
           "options": [
-            { "key": "A", "text": "To learn about Chinese history." },
-            { "key": "B", "text": "To study as an exchange student." },
-            { "key": "C", "text": "To practice speaking Chinese." },
-            { "key": "D", "text": "To visit a good Chinese friend." }
+            {
+              "key": "A",
+              "text": "To learn about Chinese history."
+            },
+            {
+              "key": "B",
+              "text": "To study as an exchange student."
+            },
+            {
+              "key": "C",
+              "text": "To practice speaking Chinese."
+            },
+            {
+              "key": "D",
+              "text": "To visit a good Chinese friend."
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -417,10 +1027,22 @@ window.JINAN_PAPERS.push({
           "num": 28,
           "stem": "What does the underlined word \"it\" in paragraph 4 refer to?",
           "options": [
-            { "key": "A", "text": "An adventure." },
-            { "key": "B", "text": "Learning manners." },
-            { "key": "C", "text": "Visiting restaurants." },
-            { "key": "D", "text": "Eating Chinese food." }
+            {
+              "key": "A",
+              "text": "An adventure."
+            },
+            {
+              "key": "B",
+              "text": "Learning manners."
+            },
+            {
+              "key": "C",
+              "text": "Visiting restaurants."
+            },
+            {
+              "key": "D",
+              "text": "Eating Chinese food."
+            }
           ],
           "answer": "D",
           "score": 2,
@@ -447,10 +1069,22 @@ window.JINAN_PAPERS.push({
           "num": 29,
           "stem": "Which paragraphs tell us how the writer learned Chinese?",
           "options": [
-            { "key": "A", "text": "Paragraph 1 and paragraph 2." },
-            { "key": "B", "text": "Paragraph 2 and paragraph 3." },
-            { "key": "C", "text": "Paragraph 3 and paragraph 4." },
-            { "key": "D", "text": "Paragraph 1 and paragraph 4." }
+            {
+              "key": "A",
+              "text": "Paragraph 1 and paragraph 2."
+            },
+            {
+              "key": "B",
+              "text": "Paragraph 2 and paragraph 3."
+            },
+            {
+              "key": "C",
+              "text": "Paragraph 3 and paragraph 4."
+            },
+            {
+              "key": "D",
+              "text": "Paragraph 1 and paragraph 4."
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -477,10 +1111,22 @@ window.JINAN_PAPERS.push({
           "num": 30,
           "stem": "What is the text mainly about?",
           "options": [
-            { "key": "A", "text": "The ways of learning Chinese." },
-            { "key": "B", "text": "Places of interest in Beijing." },
-            { "key": "C", "text": "An exchange student's experience in China." },
-            { "key": "D", "text": "Differences between Chinese and Western customs." }
+            {
+              "key": "A",
+              "text": "The ways of learning Chinese."
+            },
+            {
+              "key": "B",
+              "text": "Places of interest in Beijing."
+            },
+            {
+              "key": "C",
+              "text": "An exchange student's experience in China."
+            },
+            {
+              "key": "D",
+              "text": "Differences between Chinese and Western customs."
+            }
           ],
           "answer": "C",
           "score": 2,
@@ -509,8 +1155,16 @@ window.JINAN_PAPERS.push({
           "en": "From an early age, I began to like Chinese culture a lot.",
           "zh": "从小时候起，我就开始非常喜欢中国文化。",
           "words": [
-            { "w": "from an early age", "pos": "phr.", "zh": "从小时候起" },
-            { "w": "culture", "pos": "n.", "zh": "文化" }
+            {
+              "w": "from an early age",
+              "pos": "phr.",
+              "zh": "从小时候起"
+            },
+            {
+              "w": "culture",
+              "pos": "n.",
+              "zh": "文化"
+            }
           ]
         },
         {
@@ -518,9 +1172,21 @@ window.JINAN_PAPERS.push({
           "en": "When there was a chance to study in Beijing as an exchange student, I took it at once.",
           "zh": "当有作为交换生到北京学习的机会时，我立刻抓住了它。",
           "words": [
-            { "w": "chance", "pos": "n.", "zh": "机会" },
-            { "w": "exchange student", "pos": "phr.", "zh": "交换生" },
-            { "w": "at once", "pos": "phr.", "zh": "立刻；马上" }
+            {
+              "w": "chance",
+              "pos": "n.",
+              "zh": "机会"
+            },
+            {
+              "w": "exchange student",
+              "pos": "phr.",
+              "zh": "交换生"
+            },
+            {
+              "w": "at once",
+              "pos": "phr.",
+              "zh": "立刻；马上"
+            }
           ]
         },
         {
@@ -528,7 +1194,11 @@ window.JINAN_PAPERS.push({
           "en": "In my first 24 hours in Beijing, I felt very nervous.",
           "zh": "在北京的头24小时里，我感到非常紧张。",
           "words": [
-            { "w": "nervous", "pos": "adj.", "zh": "紧张的" }
+            {
+              "w": "nervous",
+              "pos": "adj.",
+              "zh": "紧张的"
+            }
           ]
         },
         {
@@ -536,7 +1206,11 @@ window.JINAN_PAPERS.push({
           "en": "I didn't see one foreigner.",
           "zh": "我一个外国人都没见到。",
           "words": [
-            { "w": "foreigner", "pos": "n.", "zh": "外国人" }
+            {
+              "w": "foreigner",
+              "pos": "n.",
+              "zh": "外国人"
+            }
           ]
         },
         {
@@ -544,7 +1218,11 @@ window.JINAN_PAPERS.push({
           "en": "But on my first day of school, I was greeted by many foreign faces.",
           "zh": "但在开学第一天，我受到了许多外国面孔的欢迎。",
           "words": [
-            { "w": "greet", "pos": "v.", "zh": "打招呼；迎接" }
+            {
+              "w": "greet",
+              "pos": "v.",
+              "zh": "打招呼；迎接"
+            }
           ]
         },
         {
@@ -552,7 +1230,11 @@ window.JINAN_PAPERS.push({
           "en": "The students came from all over the world.",
           "zh": "这些学生来自世界各地。",
           "words": [
-            { "w": "all over the world", "pos": "phr.", "zh": "世界各地" }
+            {
+              "w": "all over the world",
+              "pos": "phr.",
+              "zh": "世界各地"
+            }
           ]
         },
         {
@@ -560,7 +1242,11 @@ window.JINAN_PAPERS.push({
           "en": "I would be in a class with Chelsea from Norway and Charlie from my motherland-the UK.",
           "zh": "我会和来自挪威的切尔西，以及来自我的祖国英国的查理在同一个班。",
           "words": [
-            { "w": "motherland", "pos": "n.", "zh": "祖国" }
+            {
+              "w": "motherland",
+              "pos": "n.",
+              "zh": "祖国"
+            }
           ]
         },
         {
@@ -568,7 +1254,11 @@ window.JINAN_PAPERS.push({
           "en": "None of us had studied Chinese before, but our language skills improved quickly.",
           "zh": "我们之前都没学过汉语，但我们的语言能力提高得很快。",
           "words": [
-            { "w": "improve", "pos": "v.", "zh": "提高；进步" }
+            {
+              "w": "improve",
+              "pos": "v.",
+              "zh": "提高；进步"
+            }
           ]
         },
         {
@@ -576,8 +1266,16 @@ window.JINAN_PAPERS.push({
           "en": "By the end of the first month, we could all make simple sentences.",
           "zh": "到第一个月底时，我们全都能造简单的句子了。",
           "words": [
-            { "w": "by the end of", "pos": "phr.", "zh": "到……结束时" },
-            { "w": "sentence", "pos": "n.", "zh": "句子" }
+            {
+              "w": "by the end of",
+              "pos": "phr.",
+              "zh": "到……结束时"
+            },
+            {
+              "w": "sentence",
+              "pos": "n.",
+              "zh": "句子"
+            }
           ]
         },
         {
@@ -585,7 +1283,11 @@ window.JINAN_PAPERS.push({
           "en": "Some of these sentences, though, were quite funny.",
           "zh": "不过，其中一些句子相当滑稽。",
           "words": [
-            { "w": "though", "pos": "adv.", "zh": "不过；然而" }
+            {
+              "w": "though",
+              "pos": "adv.",
+              "zh": "不过；然而"
+            }
           ]
         },
         {
@@ -593,7 +1295,11 @@ window.JINAN_PAPERS.push({
           "en": "We often sent our language teacher Sophie into wild laughter.",
           "zh": "我们常常把我们的语言老师索菲逗得捧腹大笑。",
           "words": [
-            { "w": "laughter", "pos": "n.", "zh": "笑声" }
+            {
+              "w": "laughter",
+              "pos": "n.",
+              "zh": "笑声"
+            }
           ]
         },
         {
@@ -607,7 +1313,11 @@ window.JINAN_PAPERS.push({
           "en": "The first month was very tiring.",
           "zh": "第一个月非常累人。",
           "words": [
-            { "w": "tiring", "pos": "adj.", "zh": "累人的；令人疲倦的" }
+            {
+              "w": "tiring",
+              "pos": "adj.",
+              "zh": "累人的；令人疲倦的"
+            }
           ]
         },
         {
@@ -621,8 +1331,16 @@ window.JINAN_PAPERS.push({
           "en": "Thankfully, our school organized many events for students.",
           "zh": "幸好，我们学校为学生组织了很多活动。",
           "words": [
-            { "w": "thankfully", "pos": "adv.", "zh": "幸亏；感激地" },
-            { "w": "organize", "pos": "v.", "zh": "组织" }
+            {
+              "w": "thankfully",
+              "pos": "adv.",
+              "zh": "幸亏；感激地"
+            },
+            {
+              "w": "organize",
+              "pos": "v.",
+              "zh": "组织"
+            }
           ]
         },
         {
@@ -630,7 +1348,11 @@ window.JINAN_PAPERS.push({
           "en": "We talked a lot about cultural differences and our future plans.",
           "zh": "我们聊了很多关于文化差异和我们未来计划的话题。",
           "words": [
-            { "w": "difference", "pos": "n.", "zh": "差异；不同" }
+            {
+              "w": "difference",
+              "pos": "n.",
+              "zh": "差异；不同"
+            }
           ]
         },
         {
@@ -638,7 +1360,11 @@ window.JINAN_PAPERS.push({
           "en": "It was a great chance for us to practice speaking Chinese.",
           "zh": "这对我们来说是练习说汉语的绝佳机会。",
           "words": [
-            { "w": "practice", "pos": "v.", "zh": "练习" }
+            {
+              "w": "practice",
+              "pos": "v.",
+              "zh": "练习"
+            }
           ]
         },
         {
@@ -646,7 +1372,11 @@ window.JINAN_PAPERS.push({
           "en": "In October, my Chinese friend Zhen Hua showed me around the city.",
           "zh": "十月，我的中国朋友振华带我参观了这座城市。",
           "words": [
-            { "w": "show sb. around", "pos": "phr.", "zh": "带某人四处参观" }
+            {
+              "w": "show sb. around",
+              "pos": "phr.",
+              "zh": "带某人四处参观"
+            }
           ]
         },
         {
@@ -660,7 +1390,11 @@ window.JINAN_PAPERS.push({
           "en": "Chinese table manners were very different from those in the West.",
           "zh": "中国的餐桌礼仪与西方的非常不同。",
           "words": [
-            { "w": "table manners", "pos": "phr.", "zh": "餐桌礼仪" }
+            {
+              "w": "table manners",
+              "pos": "phr.",
+              "zh": "餐桌礼仪"
+            }
           ]
         },
         {
@@ -668,7 +1402,11 @@ window.JINAN_PAPERS.push({
           "en": "Eating Chinese food was like an adventure, and it became my favorite part about living in Beijing.",
           "zh": "吃中国菜就像一场冒险，它成了我在北京生活最喜欢的部分。",
           "words": [
-            { "w": "adventure", "pos": "n.", "zh": "冒险；奇遇" }
+            {
+              "w": "adventure",
+              "pos": "n.",
+              "zh": "冒险；奇遇"
+            }
           ]
         },
         {
@@ -676,7 +1414,11 @@ window.JINAN_PAPERS.push({
           "en": "My six-month stay in China made me excited.",
           "zh": "我在中国六个月的停留让我感到很兴奋。",
           "words": [
-            { "w": "stay", "pos": "n.", "zh": "停留；逗留" }
+            {
+              "w": "stay",
+              "pos": "n.",
+              "zh": "停留；逗留"
+            }
           ]
         },
         {
@@ -684,7 +1426,11 @@ window.JINAN_PAPERS.push({
           "en": "I want to visit China again to look for more adventures.",
           "zh": "我想再次游览中国，去寻找更多的奇遇。",
           "words": [
-            { "w": "look for", "pos": "phr.", "zh": "寻找" }
+            {
+              "w": "look for",
+              "pos": "phr.",
+              "zh": "寻找"
+            }
           ]
         }
       ]
@@ -726,10 +1472,22 @@ window.JINAN_PAPERS.push({
           "num": 31,
           "stem": "How does the writer start the text?",
           "options": [
-            { "key": "A", "text": "By asking a question." },
-            { "key": "B", "text": "By telling a story." },
-            { "key": "C", "text": "By comparing two places." },
-            { "key": "D", "text": "By listing numbers." }
+            {
+              "key": "A",
+              "text": "By asking a question."
+            },
+            {
+              "key": "B",
+              "text": "By telling a story."
+            },
+            {
+              "key": "C",
+              "text": "By comparing two places."
+            },
+            {
+              "key": "D",
+              "text": "By listing numbers."
+            }
           ],
           "answer": "A",
           "score": 2,
@@ -756,10 +1514,22 @@ window.JINAN_PAPERS.push({
           "num": 32,
           "stem": "What does paragraph 2 mainly tell us?",
           "options": [
-            { "key": "A", "text": "The daily life of elephant seals." },
-            { "key": "B", "text": "The reasons elephant seals dive deep." },
-            { "key": "C", "text": "The food elephant seals like." },
-            { "key": "D", "text": "Different places elephant seals stay in." }
+            {
+              "key": "A",
+              "text": "The daily life of elephant seals."
+            },
+            {
+              "key": "B",
+              "text": "The reasons elephant seals dive deep."
+            },
+            {
+              "key": "C",
+              "text": "The food elephant seals like."
+            },
+            {
+              "key": "D",
+              "text": "Different places elephant seals stay in."
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -787,10 +1557,22 @@ window.JINAN_PAPERS.push({
           "num": 33,
           "stem": "What information did the scientists collect about elephant seals?\n① brain activities  ② heart rates  ③ sleep time  ④ the ways of looking for food",
           "options": [
-            { "key": "A", "text": "①②③" },
-            { "key": "B", "text": "②③④" },
-            { "key": "C", "text": "①②④" },
-            { "key": "D", "text": "①③④" }
+            {
+              "key": "A",
+              "text": "①②③"
+            },
+            {
+              "key": "B",
+              "text": "②③④"
+            },
+            {
+              "key": "C",
+              "text": "①②④"
+            },
+            {
+              "key": "D",
+              "text": "①③④"
+            }
           ],
           "answer": "A",
           "score": 2,
@@ -818,10 +1600,22 @@ window.JINAN_PAPERS.push({
           "num": 34,
           "stem": "What does the underlined word \"shallower\" in paragraph 4 mean?",
           "options": [
-            { "key": "A", "text": "Safer to sleep in." },
-            { "key": "B", "text": "More dangerous for seals." },
-            { "key": "C", "text": "Better for finding food." },
-            { "key": "D", "text": "Closer to the surface." }
+            {
+              "key": "A",
+              "text": "Safer to sleep in."
+            },
+            {
+              "key": "B",
+              "text": "More dangerous for seals."
+            },
+            {
+              "key": "C",
+              "text": "Better for finding food."
+            },
+            {
+              "key": "D",
+              "text": "Closer to the surface."
+            }
           ],
           "answer": "D",
           "score": 2,
@@ -849,10 +1643,22 @@ window.JINAN_PAPERS.push({
           "num": 35,
           "stem": "What can we infer from the text?",
           "options": [
-            { "key": "A", "text": "The special cap was mainly used to keep elephant seals safe." },
-            { "key": "B", "text": "Elephant seals sleep more in the ocean than they do on land." },
-            { "key": "C", "text": "The study helps people learn about elephant seals' sleep in water." },
-            { "key": "D", "text": "Elephant seals never sleep when they are swimming in the sea." }
+            {
+              "key": "A",
+              "text": "The special cap was mainly used to keep elephant seals safe."
+            },
+            {
+              "key": "B",
+              "text": "Elephant seals sleep more in the ocean than they do on land."
+            },
+            {
+              "key": "C",
+              "text": "The study helps people learn about elephant seals' sleep in water."
+            },
+            {
+              "key": "D",
+              "text": "Elephant seals never sleep when they are swimming in the sea."
+            }
           ],
           "answer": "C",
           "score": 2,
@@ -881,8 +1687,16 @@ window.JINAN_PAPERS.push({
           "en": "If you've ever seen elephant seals (象海豹) lying on a beach, you might think that they're always sleeping.",
           "zh": "如果你曾见过象海豹躺在沙滩上，你可能会以为它们总是在睡觉。",
           "words": [
-            { "w": "lie", "pos": "v.", "zh": "躺；位于（现在分词 lying）" },
-            { "w": "beach", "pos": "n.", "zh": "海滩；沙滩" }
+            {
+              "w": "lie",
+              "pos": "v.",
+              "zh": "躺；位于（现在分词 lying）"
+            },
+            {
+              "w": "beach",
+              "pos": "n.",
+              "zh": "海滩；沙滩"
+            }
           ]
         },
         {
@@ -890,8 +1704,16 @@ window.JINAN_PAPERS.push({
           "en": "But in fact, they spend about seven months of the year in the ocean.",
           "zh": "但事实上，它们一年中大约有七个月都在海洋里度过。",
           "words": [
-            { "w": "in fact", "pos": "phr.", "zh": "事实上" },
-            { "w": "ocean", "pos": "n.", "zh": "海洋" }
+            {
+              "w": "in fact",
+              "pos": "phr.",
+              "zh": "事实上"
+            },
+            {
+              "w": "ocean",
+              "pos": "n.",
+              "zh": "海洋"
+            }
           ]
         },
         {
@@ -905,7 +1727,11 @@ window.JINAN_PAPERS.push({
           "en": "Even though elephant seals are large animals, they have to be careful in the ocean.",
           "zh": "尽管象海豹是大型动物，它们在海洋里也必须小心谨慎。",
           "words": [
-            { "w": "even though", "pos": "conj.", "zh": "尽管；即使" }
+            {
+              "w": "even though",
+              "pos": "conj.",
+              "zh": "尽管；即使"
+            }
           ]
         },
         {
@@ -913,9 +1739,21 @@ window.JINAN_PAPERS.push({
           "en": "Near the surface, some dangerous animals like sharks might attack them.",
           "zh": "在海面附近，鲨鱼等一些危险动物可能会攻击它们。",
           "words": [
-            { "w": "surface", "pos": "n.", "zh": "表面；水面" },
-            { "w": "shark", "pos": "n.", "zh": "鲨鱼" },
-            { "w": "attack", "pos": "v.", "zh": "攻击；袭击" }
+            {
+              "w": "surface",
+              "pos": "n.",
+              "zh": "表面；水面"
+            },
+            {
+              "w": "shark",
+              "pos": "n.",
+              "zh": "鲨鱼"
+            },
+            {
+              "w": "attack",
+              "pos": "v.",
+              "zh": "攻击；袭击"
+            }
           ]
         },
         {
@@ -923,8 +1761,16 @@ window.JINAN_PAPERS.push({
           "en": "So elephant seals spend most of their time diving (下潜) deep underwater, looking for food.",
           "zh": "所以象海豹把大部分时间都花在潜入水下深处寻找食物上。",
           "words": [
-            { "w": "dive", "pos": "v.", "zh": "下潜；潜水" },
-            { "w": "underwater", "pos": "adv.", "zh": "在水下" }
+            {
+              "w": "dive",
+              "pos": "v.",
+              "zh": "下潜；潜水"
+            },
+            {
+              "w": "underwater",
+              "pos": "adv.",
+              "zh": "在水下"
+            }
           ]
         },
         {
@@ -932,8 +1778,16 @@ window.JINAN_PAPERS.push({
           "en": "To find out how they sleep in the deep, a scientist named Jessica Kendall-Bar created a special cap.",
           "zh": "为了弄清它们在深海里是怎么睡觉的，一位名叫杰西卡·肯德尔-巴的科学家制作了一种特殊的帽子。",
           "words": [
-            { "w": "find out", "pos": "phr.", "zh": "查明；弄清楚" },
-            { "w": "create", "pos": "v.", "zh": "创造；制作" }
+            {
+              "w": "find out",
+              "pos": "phr.",
+              "zh": "查明；弄清楚"
+            },
+            {
+              "w": "create",
+              "pos": "v.",
+              "zh": "创造；制作"
+            }
           ]
         },
         {
@@ -941,7 +1795,11 @@ window.JINAN_PAPERS.push({
           "en": "She and her team put the caps on thirteen female young elephant seals.",
           "zh": "她和她的团队把这些帽子戴在了十三只年轻的雌性象海豹头上。",
           "words": [
-            { "w": "female", "pos": "adj.", "zh": "雌性的；女性的" }
+            {
+              "w": "female",
+              "pos": "adj.",
+              "zh": "雌性的；女性的"
+            }
           ]
         },
         {
@@ -949,8 +1807,16 @@ window.JINAN_PAPERS.push({
           "en": "The caps recorded the elephant seals' brain activities.",
           "zh": "这些帽子记录了象海豹的脑部活动。",
           "words": [
-            { "w": "record", "pos": "v.", "zh": "记录" },
-            { "w": "brain", "pos": "n.", "zh": "大脑" }
+            {
+              "w": "record",
+              "pos": "v.",
+              "zh": "记录"
+            },
+            {
+              "w": "brain",
+              "pos": "n.",
+              "zh": "大脑"
+            }
           ]
         },
         {
@@ -958,7 +1824,11 @@ window.JINAN_PAPERS.push({
           "en": "They also collected information on the elephant seals' heart rates (心率), how their bodies were moving, and how deep they were.",
           "zh": "它们还收集了关于象海豹心率、身体如何移动以及下潜深度的信息。",
           "words": [
-            { "w": "collect", "pos": "v.", "zh": "收集" }
+            {
+              "w": "collect",
+              "pos": "v.",
+              "zh": "收集"
+            }
           ]
         },
         {
@@ -972,7 +1842,11 @@ window.JINAN_PAPERS.push({
           "en": "They only sleep for about 10 minutes at a time.",
           "zh": "它们每次只睡大约10分钟。",
           "words": [
-            { "w": "at a time", "pos": "phr.", "zh": "每次；一次" }
+            {
+              "w": "at a time",
+              "pos": "phr.",
+              "zh": "每次；一次"
+            }
           ]
         },
         {
@@ -980,7 +1854,11 @@ window.JINAN_PAPERS.push({
           "en": "As they begin to sleep, the elephant seals can control their bodies.",
           "zh": "刚入睡时，象海豹还能控制自己的身体。",
           "words": [
-            { "w": "control", "pos": "v.", "zh": "控制" }
+            {
+              "w": "control",
+              "pos": "v.",
+              "zh": "控制"
+            }
           ]
         },
         {
@@ -988,8 +1866,16 @@ window.JINAN_PAPERS.push({
           "en": "But when they are deeply asleep, they simply begin to fall, spinning (快速旋转) in a circle \"like a falling leaf\".",
           "zh": "但当它们熟睡后，就会直接开始下坠，像“一片落叶一样”转着圈快速旋转。",
           "words": [
-            { "w": "asleep", "pos": "adj.", "zh": "睡着的" },
-            { "w": "spin", "pos": "v.", "zh": "快速旋转" }
+            {
+              "w": "asleep",
+              "pos": "adj.",
+              "zh": "睡着的"
+            },
+            {
+              "w": "spin",
+              "pos": "v.",
+              "zh": "快速旋转"
+            }
           ]
         },
         {
@@ -997,7 +1883,11 @@ window.JINAN_PAPERS.push({
           "en": "The elephant seals wake up in time to go up for more air.",
           "zh": "象海豹会及时醒来，游回水面呼吸更多空气。",
           "words": [
-            { "w": "in time", "pos": "phr.", "zh": "及时" }
+            {
+              "w": "in time",
+              "pos": "phr.",
+              "zh": "及时"
+            }
           ]
         },
         {
@@ -1005,8 +1895,16 @@ window.JINAN_PAPERS.push({
           "en": "In shallower areas, the elephant seals sometimes wake up on the seafloor.",
           "zh": "在较浅的海域，象海豹有时会在海底醒来。",
           "words": [
-            { "w": "shallow", "pos": "adj.", "zh": "浅的" },
-            { "w": "seafloor", "pos": "n.", "zh": "海底" }
+            {
+              "w": "shallow",
+              "pos": "adj.",
+              "zh": "浅的"
+            },
+            {
+              "w": "seafloor",
+              "pos": "n.",
+              "zh": "海底"
+            }
           ]
         },
         {
@@ -1014,8 +1912,16 @@ window.JINAN_PAPERS.push({
           "en": "Using the information they collected from the cap-wearing elephant seals, the scientists made a computer program to study older records of elephant seal trips.",
           "zh": "利用从戴帽子的象海豹身上收集到的信息，科学家们编写了一个计算机程序来研究以往象海豹出行的记录。",
           "words": [
-            { "w": "program", "pos": "n.", "zh": "程序；项目" },
-            { "w": "record", "pos": "n.", "zh": "记录" }
+            {
+              "w": "program",
+              "pos": "n.",
+              "zh": "程序；项目"
+            },
+            {
+              "w": "record",
+              "pos": "n.",
+              "zh": "记录"
+            }
           ]
         },
         {
@@ -1029,7 +1935,11 @@ window.JINAN_PAPERS.push({
           "en": "That means that the rest on land is very important for them.",
           "zh": "这意味着陆地上的休息对它们来说非常重要。",
           "words": [
-            { "w": "rest", "pos": "n.", "zh": "休息" }
+            {
+              "w": "rest",
+              "pos": "n.",
+              "zh": "休息"
+            }
           ]
         },
         {
@@ -1043,7 +1953,11 @@ window.JINAN_PAPERS.push({
           "en": "The scientists hope that their work will help to protect the places where elephant seals sleep when they're on land.",
           "zh": "科学家们希望他们的研究能帮助保护象海豹在陆地上睡觉的栖息地。",
           "words": [
-            { "w": "protect", "pos": "v.", "zh": "保护" }
+            {
+              "w": "protect",
+              "pos": "v.",
+              "zh": "保护"
+            }
           ]
         }
       ]
@@ -1085,10 +1999,22 @@ window.JINAN_PAPERS.push({
           "num": 36,
           "stem": "What is Google Cardboard?",
           "options": [
-            { "key": "A", "text": "A smart phone." },
-            { "key": "B", "text": "A kind of headset." },
-            { "key": "C", "text": "A website." },
-            { "key": "D", "text": "A board game." }
+            {
+              "key": "A",
+              "text": "A smart phone."
+            },
+            {
+              "key": "B",
+              "text": "A kind of headset."
+            },
+            {
+              "key": "C",
+              "text": "A website."
+            },
+            {
+              "key": "D",
+              "text": "A board game."
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -1115,10 +2041,22 @@ window.JINAN_PAPERS.push({
           "num": 37,
           "stem": "How does haptic feedback improve VR experience?",
           "options": [
-            { "key": "A", "text": "It adds the sense of touch to VR." },
-            { "key": "B", "text": "It lowers the cost of VR headsets." },
-            { "key": "C", "text": "It makes VR stories more interesting." },
-            { "key": "D", "text": "It allows VR to be used without a phone." }
+            {
+              "key": "A",
+              "text": "It adds the sense of touch to VR."
+            },
+            {
+              "key": "B",
+              "text": "It lowers the cost of VR headsets."
+            },
+            {
+              "key": "C",
+              "text": "It makes VR stories more interesting."
+            },
+            {
+              "key": "D",
+              "text": "It allows VR to be used without a phone."
+            }
           ],
           "answer": "A",
           "score": 2,
@@ -1146,10 +2084,22 @@ window.JINAN_PAPERS.push({
           "num": 38,
           "stem": "Which of the following can be used to describe paragraph 5?",
           "options": [
-            { "key": "A", "text": "Never too old to learn." },
-            { "key": "B", "text": "Seeing is believing." },
-            { "key": "C", "text": "Practice makes perfect." },
-            { "key": "D", "text": "Every coin has two sides." }
+            {
+              "key": "A",
+              "text": "Never too old to learn."
+            },
+            {
+              "key": "B",
+              "text": "Seeing is believing."
+            },
+            {
+              "key": "C",
+              "text": "Practice makes perfect."
+            },
+            {
+              "key": "D",
+              "text": "Every coin has two sides."
+            }
           ],
           "answer": "D",
           "score": 2,
@@ -1176,10 +2126,22 @@ window.JINAN_PAPERS.push({
           "num": 39,
           "stem": "According to the last paragraph, what can we infer?",
           "options": [
-            { "key": "A", "text": "The writer advised people not to use VR." },
-            { "key": "B", "text": "The future of VR depends on how we use it." },
-            { "key": "C", "text": "VR will not change human connections." },
-            { "key": "D", "text": "Only the army should develop VR further." }
+            {
+              "key": "A",
+              "text": "The writer advised people not to use VR."
+            },
+            {
+              "key": "B",
+              "text": "The future of VR depends on how we use it."
+            },
+            {
+              "key": "C",
+              "text": "VR will not change human connections."
+            },
+            {
+              "key": "D",
+              "text": "Only the army should develop VR further."
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -1206,10 +2168,22 @@ window.JINAN_PAPERS.push({
           "num": 40,
           "stem": "What is the text mainly about?",
           "options": [
-            { "key": "A", "text": "The future of VR." },
-            { "key": "B", "text": "The disadvantages of VR." },
-            { "key": "C", "text": "The introduction and influence of VR." },
-            { "key": "D", "text": "The types of VR." }
+            {
+              "key": "A",
+              "text": "The future of VR."
+            },
+            {
+              "key": "B",
+              "text": "The disadvantages of VR."
+            },
+            {
+              "key": "C",
+              "text": "The introduction and influence of VR."
+            },
+            {
+              "key": "D",
+              "text": "The types of VR."
+            }
           ],
           "answer": "C",
           "score": 2,
@@ -1239,7 +2213,11 @@ window.JINAN_PAPERS.push({
           "en": "Some people don't simply want to watch a story or even choose what happens next.",
           "zh": "有些人不只是想观看一个故事，甚至不满足于选择接下来发生什么。",
           "words": [
-            { "w": "simply", "pos": "adv.", "zh": "仅仅；简单地" }
+            {
+              "w": "simply",
+              "pos": "adv.",
+              "zh": "仅仅；简单地"
+            }
           ]
         },
         {
@@ -1253,7 +2231,11 @@ window.JINAN_PAPERS.push({
           "en": "Virtual reality (VR) uses computers to create a world that feels real.",
           "zh": "虚拟现实（VR）利用计算机创造出一个感觉真实的世界。",
           "words": [
-            { "w": "virtual reality", "pos": "phr.", "zh": "虚拟现实" }
+            {
+              "w": "virtual reality",
+              "pos": "phr.",
+              "zh": "虚拟现实"
+            }
           ]
         },
         {
@@ -1261,7 +2243,11 @@ window.JINAN_PAPERS.push({
           "en": "A headset (头戴设备) provides the sights and sounds.",
           "zh": "头戴设备提供画面和声音。",
           "words": [
-            { "w": "provide", "pos": "v.", "zh": "提供" }
+            {
+              "w": "provide",
+              "pos": "v.",
+              "zh": "提供"
+            }
           ]
         },
         {
@@ -1269,7 +2255,11 @@ window.JINAN_PAPERS.push({
           "en": "The cheapest choice, Google Cardboard, can cost less than $15.",
           "zh": "最便宜的选择是谷歌纸盒眼镜，价格不到15美元。",
           "words": [
-            { "w": "cost", "pos": "v.", "zh": "花费" }
+            {
+              "w": "cost",
+              "pos": "v.",
+              "zh": "花费"
+            }
           ]
         },
         {
@@ -1295,9 +2285,21 @@ window.JINAN_PAPERS.push({
           "en": "Along with a headset, they have special gloves that make it feel as though you are touching and moving real objects.",
           "zh": "除了头戴设备之外，它们还配有特制手套，让你感觉仿佛正在触摸和移动真实物体。",
           "words": [
-            { "w": "along with", "pos": "phr.", "zh": "连同；除了……之外" },
-            { "w": "as though", "pos": "conj.", "zh": "仿佛；好像" },
-            { "w": "object", "pos": "n.", "zh": "物体" }
+            {
+              "w": "along with",
+              "pos": "phr.",
+              "zh": "连同；除了……之外"
+            },
+            {
+              "w": "as though",
+              "pos": "conj.",
+              "zh": "仿佛；好像"
+            },
+            {
+              "w": "object",
+              "pos": "n.",
+              "zh": "物体"
+            }
           ]
         },
         {
@@ -1317,7 +2319,11 @@ window.JINAN_PAPERS.push({
           "en": "Right now, VR that makes you feel several senses is expensive.",
           "zh": "目前，能让你体验多种感官的VR设备价格昂贵。",
           "words": [
-            { "w": "sense", "pos": "n.", "zh": "感官；感觉" }
+            {
+              "w": "sense",
+              "pos": "n.",
+              "zh": "感官；感觉"
+            }
           ]
         },
         {
@@ -1337,7 +2343,11 @@ window.JINAN_PAPERS.push({
           "en": "One important part of VR is haptic feedback.",
           "zh": "VR的一个重要组成部分是触觉反馈。",
           "words": [
-            { "w": "haptic feedback", "pos": "phr.", "zh": "触觉反馈" }
+            {
+              "w": "haptic feedback",
+              "pos": "phr.",
+              "zh": "触觉反馈"
+            }
           ]
         },
         {
@@ -1345,8 +2355,16 @@ window.JINAN_PAPERS.push({
           "en": "This adds the sense of touch to your experience.",
           "zh": "这为你的体验增添了触觉。",
           "words": [
-            { "w": "add ... to ...", "pos": "phr.", "zh": "把……添加到……中" },
-            { "w": "sense of touch", "pos": "phr.", "zh": "触觉" }
+            {
+              "w": "add ... to ...",
+              "pos": "phr.",
+              "zh": "把……添加到……中"
+            },
+            {
+              "w": "sense of touch",
+              "pos": "phr.",
+              "zh": "触觉"
+            }
           ]
         },
         {
@@ -1360,7 +2378,11 @@ window.JINAN_PAPERS.push({
           "en": "You can feel shapes and texture (质地).",
           "zh": "你能感受到物体的形状和质地。",
           "words": [
-            { "w": "shape", "pos": "n.", "zh": "形状" }
+            {
+              "w": "shape",
+              "pos": "n.",
+              "zh": "形状"
+            }
           ]
         },
         {
@@ -1368,7 +2390,11 @@ window.JINAN_PAPERS.push({
           "en": "You might feel pain, heat and cold.",
           "zh": "你甚至可能会感受到疼痛、炎热和寒冷。",
           "words": [
-            { "w": "pain", "pos": "n.", "zh": "疼痛" }
+            {
+              "w": "pain",
+              "pos": "n.",
+              "zh": "疼痛"
+            }
           ]
         },
         {
@@ -1376,7 +2402,11 @@ window.JINAN_PAPERS.push({
           "en": "A bodysuit with VR and haptic feedback lets a person feel things all over the body.",
           "zh": "配有VR和触觉反馈的全身传感服能让人全身都感受到触觉刺激。",
           "words": [
-            { "w": "all over", "pos": "phr.", "zh": "遍及；全身" }
+            {
+              "w": "all over",
+              "pos": "phr.",
+              "zh": "遍及；全身"
+            }
           ]
         },
         {
@@ -1384,7 +2414,11 @@ window.JINAN_PAPERS.push({
           "en": "The army uses these suits for training now.",
           "zh": "军队目前使用这些装备来进行训练。",
           "words": [
-            { "w": "army", "pos": "n.", "zh": "军队" }
+            {
+              "w": "army",
+              "pos": "n.",
+              "zh": "军队"
+            }
           ]
         },
         {
@@ -1392,7 +2426,11 @@ window.JINAN_PAPERS.push({
           "en": "Someday they might be commonly used for fun.",
           "zh": "有朝一日，它们可能会被普遍用于娱乐。",
           "words": [
-            { "w": "commonly", "pos": "adv.", "zh": "普遍地；通常地" }
+            {
+              "w": "commonly",
+              "pos": "adv.",
+              "zh": "普遍地；通常地"
+            }
           ]
         },
         {
@@ -1400,8 +2438,16 @@ window.JINAN_PAPERS.push({
           "en": "The haptics industry has grown quickly and is now valued at over $19 billion.",
           "zh": "触觉技术产业发展迅速，目前估值已超过190亿美元。",
           "words": [
-            { "w": "industry", "pos": "n.", "zh": "产业；工业" },
-            { "w": "value", "pos": "v.", "zh": "估值；重视" }
+            {
+              "w": "industry",
+              "pos": "n.",
+              "zh": "产业；工业"
+            },
+            {
+              "w": "value",
+              "pos": "v.",
+              "zh": "估值；重视"
+            }
           ]
         },
         {
@@ -1409,7 +2455,11 @@ window.JINAN_PAPERS.push({
           "en": "Haptic VR devices may become as common as smart phones.",
           "zh": "触觉VR设备将来可能会像智能手机一样普及。",
           "words": [
-            { "w": "device", "pos": "n.", "zh": "设备；装置" }
+            {
+              "w": "device",
+              "pos": "n.",
+              "zh": "设备；装置"
+            }
           ]
         },
         {
@@ -1417,7 +2467,11 @@ window.JINAN_PAPERS.push({
           "en": "Some people say VR separates us from our real lives.",
           "zh": "有人说VR把我们与现实生活隔离开了。",
           "words": [
-            { "w": "separate ... from ...", "pos": "phr.", "zh": "使……与……隔离" }
+            {
+              "w": "separate ... from ...",
+              "pos": "phr.",
+              "zh": "使……与……隔离"
+            }
           ]
         },
         {
@@ -1425,8 +2479,16 @@ window.JINAN_PAPERS.push({
           "en": "For example, that can be of some help to you if you're stuck in a dentist's chair.",
           "zh": "例如，如果你正坐在牙医的诊疗椅上动弹不得，这可能会帮上一点忙。",
           "words": [
-            { "w": "be stuck in", "pos": "phr.", "zh": "被困在……中" },
-            { "w": "dentist", "pos": "n.", "zh": "牙医" }
+            {
+              "w": "be stuck in",
+              "pos": "phr.",
+              "zh": "被困在……中"
+            },
+            {
+              "w": "dentist",
+              "pos": "n.",
+              "zh": "牙医"
+            }
           ]
         },
         {
@@ -1440,7 +2502,11 @@ window.JINAN_PAPERS.push({
           "en": "Maybe it will just change the way humans connect.",
           "zh": "也许它只是会改变人类彼此联结的方式。",
           "words": [
-            { "w": "connect", "pos": "v.", "zh": "联结；联系" }
+            {
+              "w": "connect",
+              "pos": "v.",
+              "zh": "联结；联系"
+            }
           ]
         },
         {
@@ -1454,7 +2520,11 @@ window.JINAN_PAPERS.push({
           "en": "As with most things, it likely depends on how the technology is used.",
           "zh": "如同大多数事物一样，这很可能取决于这项技术是如何被使用的。",
           "words": [
-            { "w": "depend on", "pos": "phr.", "zh": "取决于" }
+            {
+              "w": "depend on",
+              "pos": "phr.",
+              "zh": "取决于"
+            }
           ]
         }
       ]
@@ -1619,7 +2689,11 @@ window.JINAN_PAPERS.push({
           "en": "Chinese people are eating too much salt.",
           "zh": "中国人正在摄入过多的盐。",
           "words": [
-            { "w": "salt", "pos": "n.", "zh": "盐" }
+            {
+              "w": "salt",
+              "pos": "n.",
+              "zh": "盐"
+            }
           ]
         },
         {
@@ -1627,8 +2701,16 @@ window.JINAN_PAPERS.push({
           "en": "On average, people in China eat about 10.5g of salt each day, much higher than the 6g suggested by Chinese Dietary Guidelines.",
           "zh": "平均而言，中国人每天摄入约10.5克盐，远高于《中国居民膳食指南》建议的6克。",
           "words": [
-            { "w": "on average", "pos": "phr.", "zh": "平均来说" },
-            { "w": "suggest", "pos": "v.", "zh": "建议" }
+            {
+              "w": "on average",
+              "pos": "phr.",
+              "zh": "平均来说"
+            },
+            {
+              "w": "suggest",
+              "pos": "v.",
+              "zh": "建议"
+            }
           ]
         },
         {
@@ -1636,9 +2718,21 @@ window.JINAN_PAPERS.push({
           "en": "[[41|To deal with this, China had the first salt guide for its food industry.]]",
           "zh": "为了应对这一问题，中国出台了首个食品工业减盐指南。",
           "words": [
-            { "w": "deal with", "pos": "phr.", "zh": "应对；处理" },
-            { "w": "guide", "pos": "n.", "zh": "指南；指导" },
-            { "w": "industry", "pos": "n.", "zh": "行业；工业" }
+            {
+              "w": "deal with",
+              "pos": "phr.",
+              "zh": "应对；处理"
+            },
+            {
+              "w": "guide",
+              "pos": "n.",
+              "zh": "指南；指导"
+            },
+            {
+              "w": "industry",
+              "pos": "n.",
+              "zh": "行业；工业"
+            }
           ]
         },
         {
@@ -1646,8 +2740,16 @@ window.JINAN_PAPERS.push({
           "en": "If the guide is followed properly, the average salt intake (摄入量) for Chinese people will drop by 20 percent by 2030.",
           "zh": "如果该指南得到妥善落实，到2030年中国人的平均盐摄入量将下降20%。",
           "words": [
-            { "w": "properly", "pos": "adv.", "zh": "妥善地；恰当地" },
-            { "w": "drop by", "pos": "phr.", "zh": "下降了……" }
+            {
+              "w": "properly",
+              "pos": "adv.",
+              "zh": "妥善地；恰当地"
+            },
+            {
+              "w": "drop by",
+              "pos": "phr.",
+              "zh": "下降了……"
+            }
           ]
         },
         {
@@ -1655,8 +2757,16 @@ window.JINAN_PAPERS.push({
           "en": "[[42|The guide calls for food companies to put less salt in their products.]]",
           "zh": "该指南呼吁食品企业在产品中少放盐。",
           "words": [
-            { "w": "call for", "pos": "phr.", "zh": "呼吁；号召" },
-            { "w": "product", "pos": "n.", "zh": "产品" }
+            {
+              "w": "call for",
+              "pos": "phr.",
+              "zh": "呼吁；号召"
+            },
+            {
+              "w": "product",
+              "pos": "n.",
+              "zh": "产品"
+            }
           ]
         },
         {
@@ -1664,8 +2774,16 @@ window.JINAN_PAPERS.push({
           "en": "So companies have taken action to improve their production methods and change flavors (风味).",
           "zh": "因此，各企业已采取行动改进生产方法并调整风味。",
           "words": [
-            { "w": "take action", "pos": "phr.", "zh": "采取行动" },
-            { "w": "method", "pos": "n.", "zh": "方法" }
+            {
+              "w": "take action",
+              "pos": "phr.",
+              "zh": "采取行动"
+            },
+            {
+              "w": "method",
+              "pos": "n.",
+              "zh": "方法"
+            }
           ]
         },
         {
@@ -1673,8 +2791,16 @@ window.JINAN_PAPERS.push({
           "en": "[[43|The salt we take in mainly comes from the processed food.]]",
           "zh": "我们摄入的盐主要来自加工食品。",
           "words": [
-            { "w": "take in", "pos": "phr.", "zh": "摄入" },
-            { "w": "processed food", "pos": "phr.", "zh": "加工食品" }
+            {
+              "w": "take in",
+              "pos": "phr.",
+              "zh": "摄入"
+            },
+            {
+              "w": "processed food",
+              "pos": "phr.",
+              "zh": "加工食品"
+            }
           ]
         },
         {
@@ -1682,7 +2808,11 @@ window.JINAN_PAPERS.push({
           "en": "For example, a 104g bag of Lay's classic potato chips has about 0.66g of salt.",
           "zh": "例如，一袋104克的乐事经典薯片约含0.66克盐。",
           "words": [
-            { "w": "potato chips", "pos": "phr.", "zh": "薯片" }
+            {
+              "w": "potato chips",
+              "pos": "phr.",
+              "zh": "薯片"
+            }
           ]
         },
         {
@@ -1690,7 +2820,11 @@ window.JINAN_PAPERS.push({
           "en": "A 100g bag of Kangshifu instant noodles has nearly 2g of salt.",
           "zh": "一袋100克的康师傅方便面含有近2克盐。",
           "words": [
-            { "w": "instant noodles", "pos": "phr.", "zh": "方便面" }
+            {
+              "w": "instant noodles",
+              "pos": "phr.",
+              "zh": "方便面"
+            }
           ]
         },
         {
@@ -1698,7 +2832,11 @@ window.JINAN_PAPERS.push({
           "en": "A small amount of salt makes food taste better and is important for good health.",
           "zh": "少量的盐能让食物更美味，而且对身体健康很重要。",
           "words": [
-            { "w": "a small amount of", "pos": "phr.", "zh": "少量的" }
+            {
+              "w": "a small amount of",
+              "pos": "phr.",
+              "zh": "少量的"
+            }
           ]
         },
         {
@@ -1706,8 +2844,16 @@ window.JINAN_PAPERS.push({
           "en": "[[44|However, too much salt can surely cause some problems.]]",
           "zh": "然而，摄入过多的盐肯定会引起一些问题。",
           "words": [
-            { "w": "surely", "pos": "adv.", "zh": "肯定；无疑" },
-            { "w": "cause", "pos": "v.", "zh": "引起；导致" }
+            {
+              "w": "surely",
+              "pos": "adv.",
+              "zh": "肯定；无疑"
+            },
+            {
+              "w": "cause",
+              "pos": "v.",
+              "zh": "引起；导致"
+            }
           ]
         },
         {
@@ -1715,9 +2861,21 @@ window.JINAN_PAPERS.push({
           "en": "If people eat too much salt, it will increase the risk of high blood pressure, heart disease and other health problems.",
           "zh": "如果人们吃盐过多，就会增加患高血压、心脏病及其他健康问题的风险。",
           "words": [
-            { "w": "increase", "pos": "v.", "zh": "增加" },
-            { "w": "risk", "pos": "n.", "zh": "风险" },
-            { "w": "high blood pressure", "pos": "phr.", "zh": "高血压" }
+            {
+              "w": "increase",
+              "pos": "v.",
+              "zh": "增加"
+            },
+            {
+              "w": "risk",
+              "pos": "n.",
+              "zh": "风险"
+            },
+            {
+              "w": "high blood pressure",
+              "pos": "phr.",
+              "zh": "高血压"
+            }
           ]
         },
         {
@@ -1725,8 +2883,16 @@ window.JINAN_PAPERS.push({
           "en": "[[45|All in all, less salt leads to better health.]]",
           "zh": "总而言之，少吃盐会带来更健康的身体。",
           "words": [
-            { "w": "all in all", "pos": "phr.", "zh": "总而言之" },
-            { "w": "lead to", "pos": "phr.", "zh": "导致；带来" }
+            {
+              "w": "all in all",
+              "pos": "phr.",
+              "zh": "总而言之"
+            },
+            {
+              "w": "lead to",
+              "pos": "phr.",
+              "zh": "导致；带来"
+            }
           ]
         },
         {
@@ -1734,7 +2900,11 @@ window.JINAN_PAPERS.push({
           "en": "And there's no need to worry that food will be less tasty in the future.",
           "zh": "而且没必要担心食物以后会变淡不好吃。",
           "words": [
-            { "w": "tasty", "pos": "adj.", "zh": "美味的；可口的" }
+            {
+              "w": "tasty",
+              "pos": "adj.",
+              "zh": "美味的；可口的"
+            }
           ]
         },
         {
@@ -1742,7 +2912,11 @@ window.JINAN_PAPERS.push({
           "en": "A study in the US found that it's easy for people to cut down their salt intake.",
           "zh": "美国的一项研究发现，人们减少盐摄入量其实很容易。",
           "words": [
-            { "w": "cut down", "pos": "phr.", "zh": "减少；削减" }
+            {
+              "w": "cut down",
+              "pos": "phr.",
+              "zh": "减少；削减"
+            }
           ]
         },
         {
@@ -1750,8 +2924,16 @@ window.JINAN_PAPERS.push({
           "en": "Although you may think your food is not salty enough at first, your taste buds (味蕾) will slowly get used to it and you will feel that your food tastes the same as it did before.",
           "zh": "虽然一开始你可能会觉得食物不够咸，但你的味蕾会慢慢适应，你会觉得食物尝起来和以前一样美味。",
           "words": [
-            { "w": "salty", "pos": "adj.", "zh": "咸的" },
-            { "w": "get used to", "pos": "phr.", "zh": "习惯于" }
+            {
+              "w": "salty",
+              "pos": "adj.",
+              "zh": "咸的"
+            },
+            {
+              "w": "get used to",
+              "pos": "phr.",
+              "zh": "习惯于"
+            }
           ]
         }
       ]
@@ -1797,10 +2979,22 @@ window.JINAN_PAPERS.push({
           "num": 46,
           "stem": "补全第 46 处对话：",
           "options": [
-            { "key": "A", "text": "I'm heading to the school garden." },
-            { "key": "B", "text": "I'm going to the library." },
-            { "key": "C", "text": "I'm going to the sports field." },
-            { "key": "D", "text": "I will finish my homework." }
+            {
+              "key": "A",
+              "text": "I'm heading to the school garden."
+            },
+            {
+              "key": "B",
+              "text": "I'm going to the library."
+            },
+            {
+              "key": "C",
+              "text": "I'm going to the sports field."
+            },
+            {
+              "key": "D",
+              "text": "I will finish my homework."
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -1826,10 +3020,22 @@ window.JINAN_PAPERS.push({
           "num": 47,
           "stem": "补全第 47 处对话：",
           "options": [
-            { "key": "A", "text": "When will you finish?" },
-            { "key": "B", "text": "What are they doing?" },
-            { "key": "C", "text": "What are you going to plant this time?" },
-            { "key": "D", "text": "How do you go to the garden?" }
+            {
+              "key": "A",
+              "text": "When will you finish?"
+            },
+            {
+              "key": "B",
+              "text": "What are they doing?"
+            },
+            {
+              "key": "C",
+              "text": "What are you going to plant this time?"
+            },
+            {
+              "key": "D",
+              "text": "How do you go to the garden?"
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -1855,10 +3061,22 @@ window.JINAN_PAPERS.push({
           "num": 48,
           "stem": "补全第 48 处对话：",
           "options": [
-            { "key": "A", "text": "I'm not sure yet." },
-            { "key": "B", "text": "No, it's boring." },
-            { "key": "C", "text": "Yes, I am." },
-            { "key": "D", "text": "Yes, I do enjoy it." }
+            {
+              "key": "A",
+              "text": "I'm not sure yet."
+            },
+            {
+              "key": "B",
+              "text": "No, it's boring."
+            },
+            {
+              "key": "C",
+              "text": "Yes, I am."
+            },
+            {
+              "key": "D",
+              "text": "Yes, I do enjoy it."
+            }
           ],
           "answer": "D",
           "score": 1,
@@ -1884,10 +3102,22 @@ window.JINAN_PAPERS.push({
           "num": 49,
           "stem": "补全第 49 处对话：",
           "options": [
-            { "key": "A", "text": "I agree with you." },
-            { "key": "B", "text": "I don't think so." },
-            { "key": "C", "text": "Maybe next time." },
-            { "key": "D", "text": "That's easy for you." }
+            {
+              "key": "A",
+              "text": "I agree with you."
+            },
+            {
+              "key": "B",
+              "text": "I don't think so."
+            },
+            {
+              "key": "C",
+              "text": "Maybe next time."
+            },
+            {
+              "key": "D",
+              "text": "That's easy for you."
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -1913,10 +3143,22 @@ window.JINAN_PAPERS.push({
           "num": 50,
           "stem": "补全第 50 处对话：",
           "options": [
-            { "key": "A", "text": "You're welcome." },
-            { "key": "B", "text": "Hope you can join us!" },
-            { "key": "C", "text": "You're always so busy." },
-            { "key": "D", "text": "See you tomorrow!" }
+            {
+              "key": "A",
+              "text": "You're welcome."
+            },
+            {
+              "key": "B",
+              "text": "Hope you can join us!"
+            },
+            {
+              "key": "C",
+              "text": "You're always so busy."
+            },
+            {
+              "key": "D",
+              "text": "See you tomorrow!"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -1950,7 +3192,11 @@ window.JINAN_PAPERS.push({
           "en": "Julie: Hi, Mike! [[46|I'm heading to the school garden.]] There's a lot of planting work waiting for me.",
           "zh": "朱莉：嗨，迈克！我正要去学校花园。有很多种植工作在等着我。",
           "words": [
-            { "w": "head to", "pos": "phr.", "zh": "前往" }
+            {
+              "w": "head to",
+              "pos": "phr.",
+              "zh": "前往"
+            }
           ]
         },
         {
@@ -1964,7 +3210,11 @@ window.JINAN_PAPERS.push({
           "en": "Julie: We're planting sunflowers and some vegetables.",
           "zh": "朱莉：我们正在种向日葵和一些蔬菜。",
           "words": [
-            { "w": "sunflower", "pos": "n.", "zh": "向日葵" }
+            {
+              "w": "sunflower",
+              "pos": "n.",
+              "zh": "向日葵"
+            }
           ]
         },
         {
@@ -1972,7 +3222,11 @@ window.JINAN_PAPERS.push({
           "en": "Mike: Wow, that's quite a task, but it must be really interesting. Do you enjoy spending time in the garden?",
           "zh": "迈克：哇，那真是一项不小的任务，不过一定很有趣。你喜欢在花园里度过时光吗？",
           "words": [
-            { "w": "task", "pos": "n.", "zh": "任务" }
+            {
+              "w": "task",
+              "pos": "n.",
+              "zh": "任务"
+            }
           ]
         },
         {
@@ -1980,8 +3234,16 @@ window.JINAN_PAPERS.push({
           "en": "Julie: [[48|Yes, I do enjoy it.]] It's hard work, but it's fantastic to watch the plants grow day by day.",
           "zh": "朱莉：是的，我确实很喜欢。虽然很辛苦，但看着植物一天天长大真是太棒了。",
           "words": [
-            { "w": "fantastic", "pos": "adj.", "zh": "极好的；了不起的" },
-            { "w": "day by day", "pos": "phr.", "zh": "一天天地" }
+            {
+              "w": "fantastic",
+              "pos": "adj.",
+              "zh": "极好的；了不起的"
+            },
+            {
+              "w": "day by day",
+              "pos": "phr.",
+              "zh": "一天天地"
+            }
           ]
         },
         {
@@ -1995,8 +3257,16 @@ window.JINAN_PAPERS.push({
           "en": "Julie: [[49|I agree with you.]] Besides, it's a great chance to learn about nature and work together as a team.",
           "zh": "朱莉：我同意你的看法。此外，这也是了解自然和团队合作的好机会。",
           "words": [
-            { "w": "agree with", "pos": "phr.", "zh": "同意" },
-            { "w": "besides", "pos": "adv.", "zh": "此外" }
+            {
+              "w": "agree with",
+              "pos": "phr.",
+              "zh": "同意"
+            },
+            {
+              "w": "besides",
+              "pos": "adv.",
+              "zh": "此外"
+            }
           ]
         },
         {
@@ -2004,8 +3274,16 @@ window.JINAN_PAPERS.push({
           "en": "Mike: I can imagine how beautiful our school garden looks with all the effort you put in.",
           "zh": "迈克：我可以想象，在你们投入这么多努力之后，我们学校的花园看起来有多美。",
           "words": [
-            { "w": "imagine", "pos": "v.", "zh": "想象" },
-            { "w": "effort", "pos": "n.", "zh": "努力" }
+            {
+              "w": "imagine",
+              "pos": "v.",
+              "zh": "想象"
+            },
+            {
+              "w": "effort",
+              "pos": "n.",
+              "zh": "努力"
+            }
           ]
         },
         {
@@ -2019,7 +3297,11 @@ window.JINAN_PAPERS.push({
           "en": "Mike: I will be there after finishing the project.",
           "zh": "迈克：我完成这个项目之后就会去那儿。",
           "words": [
-            { "w": "project", "pos": "n.", "zh": "项目；课题" }
+            {
+              "w": "project",
+              "pos": "n.",
+              "zh": "项目；课题"
+            }
           ]
         }
       ]
@@ -2060,10 +3342,22 @@ window.JINAN_PAPERS.push({
           "num": 51,
           "stem": "51.",
           "options": [
-            { "key": "A", "text": "minutes" },
-            { "key": "B", "text": "hours" },
-            { "key": "C", "text": "days" },
-            { "key": "D", "text": "months" }
+            {
+              "key": "A",
+              "text": "minutes"
+            },
+            {
+              "key": "B",
+              "text": "hours"
+            },
+            {
+              "key": "C",
+              "text": "days"
+            },
+            {
+              "key": "D",
+              "text": "months"
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -2089,10 +3383,22 @@ window.JINAN_PAPERS.push({
           "num": 52,
           "stem": "52.",
           "options": [
-            { "key": "A", "text": "spend" },
-            { "key": "B", "text": "take" },
-            { "key": "C", "text": "share" },
-            { "key": "D", "text": "save" }
+            {
+              "key": "A",
+              "text": "spend"
+            },
+            {
+              "key": "B",
+              "text": "take"
+            },
+            {
+              "key": "C",
+              "text": "share"
+            },
+            {
+              "key": "D",
+              "text": "save"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -2118,10 +3424,22 @@ window.JINAN_PAPERS.push({
           "num": 53,
           "stem": "53.",
           "options": [
-            { "key": "A", "text": "difficult" },
-            { "key": "B", "text": "normal" },
-            { "key": "C", "text": "exciting" },
-            { "key": "D", "text": "necessary" }
+            {
+              "key": "A",
+              "text": "difficult"
+            },
+            {
+              "key": "B",
+              "text": "normal"
+            },
+            {
+              "key": "C",
+              "text": "exciting"
+            },
+            {
+              "key": "D",
+              "text": "necessary"
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -2147,10 +3465,22 @@ window.JINAN_PAPERS.push({
           "num": 54,
           "stem": "54.",
           "options": [
-            { "key": "A", "text": "clearly" },
-            { "key": "B", "text": "quietly" },
-            { "key": "C", "text": "luckily" },
-            { "key": "D", "text": "gradually" }
+            {
+              "key": "A",
+              "text": "clearly"
+            },
+            {
+              "key": "B",
+              "text": "quietly"
+            },
+            {
+              "key": "C",
+              "text": "luckily"
+            },
+            {
+              "key": "D",
+              "text": "gradually"
+            }
           ],
           "answer": "D",
           "score": 1,
@@ -2177,10 +3507,22 @@ window.JINAN_PAPERS.push({
           "num": 55,
           "stem": "55.",
           "options": [
-            { "key": "A", "text": "easier" },
-            { "key": "B", "text": "closer" },
-            { "key": "C", "text": "worse" },
-            { "key": "D", "text": "harder" }
+            {
+              "key": "A",
+              "text": "easier"
+            },
+            {
+              "key": "B",
+              "text": "closer"
+            },
+            {
+              "key": "C",
+              "text": "worse"
+            },
+            {
+              "key": "D",
+              "text": "harder"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -2206,10 +3548,22 @@ window.JINAN_PAPERS.push({
           "num": 56,
           "stem": "56.",
           "options": [
-            { "key": "A", "text": "change" },
-            { "key": "B", "text": "collect" },
-            { "key": "C", "text": "protect" },
-            { "key": "D", "text": "create" }
+            {
+              "key": "A",
+              "text": "change"
+            },
+            {
+              "key": "B",
+              "text": "collect"
+            },
+            {
+              "key": "C",
+              "text": "protect"
+            },
+            {
+              "key": "D",
+              "text": "create"
+            }
           ],
           "answer": "D",
           "score": 1,
@@ -2235,10 +3589,22 @@ window.JINAN_PAPERS.push({
           "num": 57,
           "stem": "57.",
           "options": [
-            { "key": "A", "text": "experiences" },
-            { "key": "B", "text": "habits" },
-            { "key": "C", "text": "opinions" },
-            { "key": "D", "text": "solutions" }
+            {
+              "key": "A",
+              "text": "experiences"
+            },
+            {
+              "key": "B",
+              "text": "habits"
+            },
+            {
+              "key": "C",
+              "text": "opinions"
+            },
+            {
+              "key": "D",
+              "text": "solutions"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -2265,10 +3631,22 @@ window.JINAN_PAPERS.push({
           "num": 58,
           "stem": "58.",
           "options": [
-            { "key": "A", "text": "accidents" },
-            { "key": "B", "text": "challenges" },
-            { "key": "C", "text": "secrets" },
-            { "key": "D", "text": "advantages" }
+            {
+              "key": "A",
+              "text": "accidents"
+            },
+            {
+              "key": "B",
+              "text": "challenges"
+            },
+            {
+              "key": "C",
+              "text": "secrets"
+            },
+            {
+              "key": "D",
+              "text": "advantages"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -2294,10 +3672,22 @@ window.JINAN_PAPERS.push({
           "num": 59,
           "stem": "59.",
           "options": [
-            { "key": "A", "text": "happy" },
-            { "key": "B", "text": "worried" },
-            { "key": "C", "text": "warm" },
-            { "key": "D", "text": "amazed" }
+            {
+              "key": "A",
+              "text": "happy"
+            },
+            {
+              "key": "B",
+              "text": "worried"
+            },
+            {
+              "key": "C",
+              "text": "warm"
+            },
+            {
+              "key": "D",
+              "text": "amazed"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -2323,10 +3713,22 @@ window.JINAN_PAPERS.push({
           "num": 60,
           "stem": "60.",
           "options": [
-            { "key": "A", "text": "explain" },
-            { "key": "B", "text": "recommend" },
-            { "key": "C", "text": "keep" },
-            { "key": "D", "text": "send" }
+            {
+              "key": "A",
+              "text": "explain"
+            },
+            {
+              "key": "B",
+              "text": "recommend"
+            },
+            {
+              "key": "C",
+              "text": "keep"
+            },
+            {
+              "key": "D",
+              "text": "send"
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -2352,10 +3754,22 @@ window.JINAN_PAPERS.push({
           "num": 61,
           "stem": "61.",
           "options": [
-            { "key": "A", "text": "and" },
-            { "key": "B", "text": "but" },
-            { "key": "C", "text": "so" },
-            { "key": "D", "text": "or" }
+            {
+              "key": "A",
+              "text": "and"
+            },
+            {
+              "key": "B",
+              "text": "but"
+            },
+            {
+              "key": "C",
+              "text": "so"
+            },
+            {
+              "key": "D",
+              "text": "or"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -2381,10 +3795,22 @@ window.JINAN_PAPERS.push({
           "num": 62,
           "stem": "62.",
           "options": [
-            { "key": "A", "text": "herself" },
-            { "key": "B", "text": "himself" },
-            { "key": "C", "text": "myself" },
-            { "key": "D", "text": "yourself" }
+            {
+              "key": "A",
+              "text": "herself"
+            },
+            {
+              "key": "B",
+              "text": "himself"
+            },
+            {
+              "key": "C",
+              "text": "myself"
+            },
+            {
+              "key": "D",
+              "text": "yourself"
+            }
           ],
           "answer": "D",
           "score": 1,
@@ -2409,10 +3835,22 @@ window.JINAN_PAPERS.push({
           "num": 63,
           "stem": "63.",
           "options": [
-            { "key": "A", "text": "as" },
-            { "key": "B", "text": "after" },
-            { "key": "C", "text": "since" },
-            { "key": "D", "text": "unless" }
+            {
+              "key": "A",
+              "text": "as"
+            },
+            {
+              "key": "B",
+              "text": "after"
+            },
+            {
+              "key": "C",
+              "text": "since"
+            },
+            {
+              "key": "D",
+              "text": "unless"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -2438,10 +3876,22 @@ window.JINAN_PAPERS.push({
           "num": 64,
           "stem": "64.",
           "options": [
-            { "key": "A", "text": "rules" },
-            { "key": "B", "text": "news" },
-            { "key": "C", "text": "menus" },
-            { "key": "D", "text": "plans" }
+            {
+              "key": "A",
+              "text": "rules"
+            },
+            {
+              "key": "B",
+              "text": "news"
+            },
+            {
+              "key": "C",
+              "text": "menus"
+            },
+            {
+              "key": "D",
+              "text": "plans"
+            }
           ],
           "answer": "D",
           "score": 1,
@@ -2467,10 +3917,22 @@ window.JINAN_PAPERS.push({
           "num": 65,
           "stem": "65.",
           "options": [
-            { "key": "A", "text": "creating" },
-            { "key": "B", "text": "growing" },
-            { "key": "C", "text": "winning" },
-            { "key": "D", "text": "inventing" }
+            {
+              "key": "A",
+              "text": "creating"
+            },
+            {
+              "key": "B",
+              "text": "growing"
+            },
+            {
+              "key": "C",
+              "text": "winning"
+            },
+            {
+              "key": "D",
+              "text": "inventing"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -2498,8 +3960,16 @@ window.JINAN_PAPERS.push({
           "en": "During school holidays, many students look forward to joining school trips that usually last from several [[51|days]] to a whole week.",
           "zh": "在学校假期期间，许多学生期待参加通常持续几天到整整一周的学校旅行。",
           "words": [
-            { "w": "look forward to", "pos": "phr.", "zh": "期待；盼望" },
-            { "w": "last", "pos": "v.", "zh": "持续" }
+            {
+              "w": "look forward to",
+              "pos": "phr.",
+              "zh": "期待；盼望"
+            },
+            {
+              "w": "last",
+              "pos": "v.",
+              "zh": "持续"
+            }
           ]
         },
         {
@@ -2507,8 +3977,16 @@ window.JINAN_PAPERS.push({
           "en": "You'll [[52|spend]] time with classmates and teachers, explore new places, and try fun and [[53|exciting]] activities!",
           "zh": "你会和同学老师一起度过时光，探索新地方，并尝试有趣又令人兴奋的活动！",
           "words": [
-            { "w": "explore", "pos": "v.", "zh": "探索" },
-            { "w": "exciting", "pos": "adj.", "zh": "令人兴奋的" }
+            {
+              "w": "explore",
+              "pos": "v.",
+              "zh": "探索"
+            },
+            {
+              "w": "exciting",
+              "pos": "adj.",
+              "zh": "令人兴奋的"
+            }
           ]
         },
         {
@@ -2516,7 +3994,11 @@ window.JINAN_PAPERS.push({
           "en": "Why join a school trip? School trips bring great benefits!",
           "zh": "为什么要参加学校旅行？学校旅行能带来很大的益处！",
           "words": [
-            { "w": "benefit", "pos": "n.", "zh": "益处；好处" }
+            {
+              "w": "benefit",
+              "pos": "n.",
+              "zh": "益处；好处"
+            }
           ]
         },
         {
@@ -2524,9 +4006,21 @@ window.JINAN_PAPERS.push({
           "en": "They help you become independent, and build confidence [[54|gradually]].",
           "zh": "它们帮助你变得独立，并逐渐建立起自信。",
           "words": [
-            { "w": "independent", "pos": "adj.", "zh": "独立的" },
-            { "w": "confidence", "pos": "n.", "zh": "自信；信心" },
-            { "w": "gradually", "pos": "adv.", "zh": "逐渐地" }
+            {
+              "w": "independent",
+              "pos": "adj.",
+              "zh": "独立的"
+            },
+            {
+              "w": "confidence",
+              "pos": "n.",
+              "zh": "自信；信心"
+            },
+            {
+              "w": "gradually",
+              "pos": "adv.",
+              "zh": "逐渐地"
+            }
           ]
         },
         {
@@ -2534,8 +4028,16 @@ window.JINAN_PAPERS.push({
           "en": "You may also develop [[55|closer]] relationships with your classmates and teachers.",
           "zh": "你还可以与同学和老师发展出更亲密的关系。",
           "words": [
-            { "w": "develop", "pos": "v.", "zh": "发展；培养" },
-            { "w": "relationship", "pos": "n.", "zh": "关系" }
+            {
+              "w": "develop",
+              "pos": "v.",
+              "zh": "发展；培养"
+            },
+            {
+              "w": "relationship",
+              "pos": "n.",
+              "zh": "关系"
+            }
           ]
         },
         {
@@ -2543,8 +4045,16 @@ window.JINAN_PAPERS.push({
           "en": "At the same time, you will [[56|create]] amazing memories that may stay with you for your whole life.",
           "zh": "与此同时，你会创造出可能伴随你一生的精彩回忆。",
           "words": [
-            { "w": "at the same time", "pos": "phr.", "zh": "同时" },
-            { "w": "memory", "pos": "n.", "zh": "回忆；记忆" }
+            {
+              "w": "at the same time",
+              "pos": "phr.",
+              "zh": "同时"
+            },
+            {
+              "w": "memory",
+              "pos": "n.",
+              "zh": "回忆；记忆"
+            }
           ]
         },
         {
@@ -2552,8 +4062,16 @@ window.JINAN_PAPERS.push({
           "en": "Besides, school trips often offer new [[57|experiences]] like climbing, surfing and other outdoor activities.",
           "zh": "此外，学校旅行经常提供攀岩、冲浪和其他户外活动等全新体验。",
           "words": [
-            { "w": "experience", "pos": "n.", "zh": "体验；经历" },
-            { "w": "outdoor", "pos": "adj.", "zh": "户外的" }
+            {
+              "w": "experience",
+              "pos": "n.",
+              "zh": "体验；经历"
+            },
+            {
+              "w": "outdoor",
+              "pos": "adj.",
+              "zh": "户外的"
+            }
           ]
         },
         {
@@ -2567,7 +4085,11 @@ window.JINAN_PAPERS.push({
           "en": "They can also come with small [[58|challenges]].",
           "zh": "它们也可能伴随着小小的挑战。",
           "words": [
-            { "w": "challenge", "pos": "n.", "zh": "挑战" }
+            {
+              "w": "challenge",
+              "pos": "n.",
+              "zh": "挑战"
+            }
           ]
         },
         {
@@ -2575,7 +4097,11 @@ window.JINAN_PAPERS.push({
           "en": "Missing your family, staying in a new place, and trying new things can all make you feel [[59|worried]].",
           "zh": "想念家人、待在一个陌生的地方以及尝试新事物，都可能让你感到担心。",
           "words": [
-            { "w": "worried", "pos": "adj.", "zh": "担心的" }
+            {
+              "w": "worried",
+              "pos": "adj.",
+              "zh": "担心的"
+            }
           ]
         },
         {
@@ -2583,7 +4109,11 @@ window.JINAN_PAPERS.push({
           "en": "It's common. Don't be stressed!",
           "zh": "这很常见。不要感到焦虑！",
           "words": [
-            { "w": "stressed", "pos": "adj.", "zh": "有压力的；焦虑的" }
+            {
+              "w": "stressed",
+              "pos": "adj.",
+              "zh": "有压力的；焦虑的"
+            }
           ]
         },
         {
@@ -2591,7 +4121,11 @@ window.JINAN_PAPERS.push({
           "en": "\"Try not to worry about being the only one who's nervous. You're definitely not!\" says the child therapist (治疗专家) Laura Gwill.",
           "zh": "“尽量不要担心自己是唯一一个紧张的人。你绝对不是！”儿童治疗专家劳拉·格威尔说道。",
           "words": [
-            { "w": "definitely", "pos": "adv.", "zh": "绝对；肯定" }
+            {
+              "w": "definitely",
+              "pos": "adv.",
+              "zh": "绝对；肯定"
+            }
           ]
         },
         {
@@ -2605,7 +4139,11 @@ window.JINAN_PAPERS.push({
           "en": "\"Try not to [[60|keep]] your worries to yourself.\"",
           "zh": "“尽量不要把你的担忧憋在心里。”",
           "words": [
-            { "w": "keep ... to oneself", "pos": "phr.", "zh": "把……藏在心里" }
+            {
+              "w": "keep ... to oneself",
+              "pos": "phr.",
+              "zh": "把……藏在心里"
+            }
           ]
         },
         {
@@ -2613,7 +4151,11 @@ window.JINAN_PAPERS.push({
           "en": "\"Ask for help, [[61|and]] adults are always there to support you.\"",
           "zh": "“主动求助，大人们总会随时支持你。”",
           "words": [
-            { "w": "support", "pos": "v.", "zh": "支持" }
+            {
+              "w": "support",
+              "pos": "v.",
+              "zh": "支持"
+            }
           ]
         },
         {
@@ -2621,7 +4163,11 @@ window.JINAN_PAPERS.push({
           "en": "How can you prepare [[62|yourself]] before the trip?",
           "zh": "旅行前你该如何让自己做好准备？",
           "words": [
-            { "w": "prepare", "pos": "v.", "zh": "准备" }
+            {
+              "w": "prepare",
+              "pos": "v.",
+              "zh": "准备"
+            }
           ]
         },
         {
@@ -2629,8 +4175,16 @@ window.JINAN_PAPERS.push({
           "en": "First, ask your school for a packing list and check things [[63|as]] you pack.",
           "zh": "首先，向学校要一份行李清单，并在收拾行李的同时逐一核对物品。",
           "words": [
-            { "w": "packing list", "pos": "phr.", "zh": "行李清单" },
-            { "w": "pack", "pos": "v.", "zh": "打包；收拾行李" }
+            {
+              "w": "packing list",
+              "pos": "phr.",
+              "zh": "行李清单"
+            },
+            {
+              "w": "pack",
+              "pos": "v.",
+              "zh": "打包；收拾行李"
+            }
           ]
         },
         {
@@ -2638,8 +4192,16 @@ window.JINAN_PAPERS.push({
           "en": "Before the trip, learn about the daily [[64|plans]] and look at photos of the place you are heading for.",
           "zh": "出发前，了解每日行程安排，并看看你要去的地方的照片。",
           "words": [
-            { "w": "daily", "pos": "adj.", "zh": "每日的；日常的" },
-            { "w": "head for", "pos": "phr.", "zh": "前往" }
+            {
+              "w": "daily",
+              "pos": "adj.",
+              "zh": "每日的；日常的"
+            },
+            {
+              "w": "head for",
+              "pos": "phr.",
+              "zh": "前往"
+            }
           ]
         },
         {
@@ -2647,7 +4209,11 @@ window.JINAN_PAPERS.push({
           "en": "If allowed, bring a small toy or photo from home to make you feel safe.",
           "zh": "如果允许，从家里带一个小玩具或一张照片，让自己感到安心。",
           "words": [
-            { "w": "allow", "pos": "v.", "zh": "允许" }
+            {
+              "w": "allow",
+              "pos": "v.",
+              "zh": "允许"
+            }
           ]
         },
         {
@@ -2655,7 +4221,11 @@ window.JINAN_PAPERS.push({
           "en": "Going on a school trip is not only about having fun with others, but also about learning, [[65|growing]], and making friends.",
           "zh": "参加学校旅行不仅是为了和大家玩得开心，更是为了学习、成长和交朋友。",
           "words": [
-            { "w": "not only ... but also ...", "pos": "phr.", "zh": "不仅……而且……" }
+            {
+              "w": "not only ... but also ...",
+              "pos": "phr.",
+              "zh": "不仅……而且……"
+            }
           ]
         },
         {
@@ -2663,7 +4233,11 @@ window.JINAN_PAPERS.push({
           "en": "Get ready and you'll have an amazing adventure and create unforgettable memories!",
           "zh": "做好准备，你就会拥有一场精彩的奇遇，并创造出难忘的回忆！",
           "words": [
-            { "w": "unforgettable", "pos": "adj.", "zh": "难忘的" }
+            {
+              "w": "unforgettable",
+              "pos": "adj.",
+              "zh": "难忘的"
+            }
           ]
         }
       ]
@@ -2703,7 +4277,9 @@ window.JINAN_PAPERS.push({
           "num": 66,
           "stem": "Chinese chess, also known as <i>xiangqi</i>, ______ (be) a traditional board game that has been enjoyed for centuries.",
           "answer": "is",
-          "accept": ["is"],
+          "accept": [
+            "is"
+          ],
           "score": 1.5,
           "knowledgePoint": "主谓一致与时态 · 一般现在时单数（is）",
           "analysis": "句子主语为 <b>Chinese chess</b>（中国象棋，视为单数概念），中间的 also known as <i>xiangqi</i> 为插入语不影响主谓一致；陈述客观事实用一般现在时，故 be 动词填 is。答案：is。",
@@ -2722,7 +4298,9 @@ window.JINAN_PAPERS.push({
           "num": 67,
           "stem": "It is ______ two-player game played on a board.",
           "answer": "a",
-          "accept": ["a"],
+          "accept": [
+            "a"
+          ],
           "score": 1.5,
           "knowledgePoint": "不定冠词 · 辅音音素开头用 a",
           "analysis": "空后为单数可数名词短语 <b>two-player game</b>（双人游戏），此处表泛指“一种在棋盘上进行的双人游戏”，且 two-player 以辅音音素 /t/ 开头，故填不定冠词 a。答案：a。",
@@ -2740,7 +4318,9 @@ window.JINAN_PAPERS.push({
           "num": 68,
           "stem": "It was developed ______ (rapid) during the Song Dynasty.",
           "answer": "rapidly",
-          "accept": ["rapidly"],
+          "accept": [
+            "rapidly"
+          ],
           "score": 1.5,
           "knowledgePoint": "词性转换 · 形容词变副词修饰动词（rapid → rapidly）",
           "analysis": "设空处修饰谓语动词短语 <b>was developed</b>（得到发展），表示“在宋代迅速发展”，须将形容词 rapid 变为副词 rapidly。答案：rapidly。",
@@ -2759,7 +4339,9 @@ window.JINAN_PAPERS.push({
           "num": 69,
           "stem": "Chinese chess ______ (play) with \"red\" and \"black\" pieces.",
           "answer": "is played",
-          "accept": ["is played"],
+          "accept": [
+            "is played"
+          ],
           "score": 1.5,
           "knowledgePoint": "一般现在时被动语态 · 棋类规则陈述（is played）",
           "analysis": "主语 <b>Chinese chess</b>（中国象棋，单数）与动词 play 之间构成被动关系（象棋是被用红黑棋子来下的），本段介绍象棋基本规则用一般现在时，故填一般现在时被动语态 is played。答案：is played。",
@@ -2777,7 +4359,9 @@ window.JINAN_PAPERS.push({
           "num": 70,
           "stem": "There are 32 pieces in total, and the player holding the red pieces ______ (go) first.",
           "answer": "goes",
-          "accept": ["goes"],
+          "accept": [
+            "goes"
+          ],
           "score": 1.5,
           "knowledgePoint": "主谓一致 · 去除后置定语识别单数主语（goes）",
           "analysis": "本分句的真正主语是单数名词 <b>the player</b>，holding the red pieces 是现在分词短语作后置定语（意为“执红棋的一方”）；介绍象棋“红先黑后”的通用规则用一般现在时，故谓语动词 go 须用第三人称单数形式 goes。答案：goes。",
@@ -2796,7 +4380,9 @@ window.JINAN_PAPERS.push({
           "num": 71,
           "stem": "The <i>shuai</i> or <i>jiang</i> is the most important piece on both sides, ______ the side whose <i>shuai</i> or <i>jiang</i> is taken loses the game.",
           "answer": "and",
-          "accept": ["and"],
+          "accept": [
+            "and"
+          ],
           "score": 1.5,
           "knowledgePoint": "并列连词 · 前后分句顺承衔接（and）",
           "analysis": "前分句说明“帅或将是双方最重要的棋子”，后分句顺承说明“帅或将被吃掉的一方就输掉比赛”。两句为顺承递进的并列关系，无提示词处填并列连词 and。答案：and。",
@@ -2815,7 +4401,9 @@ window.JINAN_PAPERS.push({
           "num": 72,
           "stem": "Throughout history, there have always been some excellent ______ (player) who can play <i>xiangqi</i> well.",
           "answer": "players",
-          "accept": ["players"],
+          "accept": [
+            "players"
+          ],
           "score": 1.5,
           "knowledgePoint": "名词单复数 · some 后接可数名词复数（players）",
           "analysis": "空前有 there have always been 和 <b>some excellent</b>，player 为可数名词，意为“一些优秀的棋手”，须变复数形式 players。答案：players。",
@@ -2834,7 +4422,9 @@ window.JINAN_PAPERS.push({
           "num": 73,
           "stem": "Hu Ronghua, a great master in modern China, is one of ______ (they).",
           "answer": "them",
-          "accept": ["them"],
+          "accept": [
+            "them"
+          ],
           "score": 1.5,
           "knowledgePoint": "代词格转换 · 介词 of 后接人称代词宾格（them）",
           "analysis": "结构为“one of + 宾格代词/复数名词”，介词 <b>of</b> 后不能用主格 they，须变为人称代词宾格 them，指代前句提到的优秀棋手。答案：them。",
@@ -2852,7 +4442,9 @@ window.JINAN_PAPERS.push({
           "num": 74,
           "stem": "He was born in Shanghai in 1945, and he ______ (win) the 14th national Championship in 2000.",
           "answer": "won",
-          "accept": ["won"],
+          "accept": [
+            "won"
+          ],
           "score": 1.5,
           "knowledgePoint": "一般过去时 · 不规则动词过去式（win → won）",
           "analysis": "句末有明确的过去时间状语 <b>in 2000</b>（在 2000 年），且前分句 was born 也为一般过去时，故谓语动词 win 须用过去式 won。答案：won。",
@@ -2871,7 +4463,9 @@ window.JINAN_PAPERS.push({
           "num": 75,
           "stem": "In the game, it's easy ______ (find) appreciation for each other.",
           "answer": "to find",
-          "accept": ["to find"],
+          "accept": [
+            "to find"
+          ],
           "score": 1.5,
           "knowledgePoint": "非谓语动词 · 固定句型 It's + adj. + to do sth.",
           "analysis": "句型 <b>It's + 形容词 + to do sth.</b> 中 it 为形式主语，动词不定式作真正的主语，意为“在棋局中，很容易发现彼此之间的欣赏”。故填 to find。答案：to find。",
@@ -2892,9 +4486,21 @@ window.JINAN_PAPERS.push({
           "en": "Chinese chess, also known as xiangqi, [[66|is]] a traditional board game that has been enjoyed for centuries.",
           "zh": "中国象棋，又称“象棋”，是一种传承了数个世纪的传统棋盘游戏。",
           "words": [
-            { "w": "be known as", "pos": "phr.", "zh": "被称为" },
-            { "w": "board game", "pos": "phr.", "zh": "棋盘游戏" },
-            { "w": "century", "pos": "n.", "zh": "世纪" }
+            {
+              "w": "be known as",
+              "pos": "phr.",
+              "zh": "被称为"
+            },
+            {
+              "w": "board game",
+              "pos": "phr.",
+              "zh": "棋盘游戏"
+            },
+            {
+              "w": "century",
+              "pos": "n.",
+              "zh": "世纪"
+            }
           ]
         },
         {
@@ -2908,7 +4514,11 @@ window.JINAN_PAPERS.push({
           "en": "It is believed that xiangqi first appeared in the Warring States Period (战国时期).",
           "zh": "人们认为象棋最早出现在战国时期。",
           "words": [
-            { "w": "appear", "pos": "v.", "zh": "出现" }
+            {
+              "w": "appear",
+              "pos": "v.",
+              "zh": "出现"
+            }
           ]
         },
         {
@@ -2916,8 +4526,16 @@ window.JINAN_PAPERS.push({
           "en": "It was developed [[68|rapidly]] during the Song Dynasty.",
           "zh": "它在宋朝时期得到了迅速发展。",
           "words": [
-            { "w": "develop", "pos": "v.", "zh": "发展" },
-            { "w": "rapidly", "pos": "adv.", "zh": "迅速地" }
+            {
+              "w": "develop",
+              "pos": "v.",
+              "zh": "发展"
+            },
+            {
+              "w": "rapidly",
+              "pos": "adv.",
+              "zh": "迅速地"
+            }
           ]
         },
         {
@@ -2931,7 +4549,11 @@ window.JINAN_PAPERS.push({
           "en": "Chinese chess [[69|is played]] with \"red\" and \"black\" pieces.",
           "zh": "中国象棋是用“红”棋子和“黑”棋子来下的。",
           "words": [
-            { "w": "piece", "pos": "n.", "zh": "棋子" }
+            {
+              "w": "piece",
+              "pos": "n.",
+              "zh": "棋子"
+            }
           ]
         },
         {
@@ -2939,7 +4561,11 @@ window.JINAN_PAPERS.push({
           "en": "There are 32 pieces in total, and the player holding the red pieces [[70|goes]] first.",
           "zh": "总共有32枚棋子，执红棋的棋手先走。",
           "words": [
-            { "w": "in total", "pos": "phr.", "zh": "总共" }
+            {
+              "w": "in total",
+              "pos": "phr.",
+              "zh": "总共"
+            }
           ]
         },
         {
@@ -2947,7 +4573,11 @@ window.JINAN_PAPERS.push({
           "en": "Both players take turns making moves across the board each time until the winner is decided.",
           "zh": "双方每次轮流在棋盘上走棋，直到决出胜者。",
           "words": [
-            { "w": "take turns", "pos": "phr.", "zh": "轮流" }
+            {
+              "w": "take turns",
+              "pos": "phr.",
+              "zh": "轮流"
+            }
           ]
         },
         {
@@ -2961,7 +4591,11 @@ window.JINAN_PAPERS.push({
           "en": "But mastering it is not easy.",
           "zh": "但要精通它并不容易。",
           "words": [
-            { "w": "master", "pos": "v.", "zh": "精通；掌握" }
+            {
+              "w": "master",
+              "pos": "v.",
+              "zh": "精通；掌握"
+            }
           ]
         },
         {
@@ -2969,8 +4603,16 @@ window.JINAN_PAPERS.push({
           "en": "Throughout history, there have always been some excellent [[72|players]] who can play xiangqi well.",
           "zh": "纵观历史，一直都有一些象棋下得很好的优秀棋手。",
           "words": [
-            { "w": "throughout", "pos": "prep.", "zh": "贯穿；遍及" },
-            { "w": "excellent", "pos": "adj.", "zh": "优秀的" }
+            {
+              "w": "throughout",
+              "pos": "prep.",
+              "zh": "贯穿；遍及"
+            },
+            {
+              "w": "excellent",
+              "pos": "adj.",
+              "zh": "优秀的"
+            }
           ]
         },
         {
@@ -2978,7 +4620,11 @@ window.JINAN_PAPERS.push({
           "en": "Hu Ronghua, a great master in modern China, is one of [[73|them]].",
           "zh": "当代中国特级大师胡荣华就是他们中的一员。",
           "words": [
-            { "w": "master", "pos": "n.", "zh": "大师" }
+            {
+              "w": "master",
+              "pos": "n.",
+              "zh": "大师"
+            }
           ]
         },
         {
@@ -2986,7 +4632,11 @@ window.JINAN_PAPERS.push({
           "en": "He was born in Shanghai in 1945, and he [[74|won]] the 14th national Championship in 2000.",
           "zh": "他1945年出生于上海，并于2000年赢得了第14次全国象棋冠军。",
           "words": [
-            { "w": "championship", "pos": "n.", "zh": "锦标赛；冠军赛" }
+            {
+              "w": "championship",
+              "pos": "n.",
+              "zh": "锦标赛；冠军赛"
+            }
           ]
         },
         {
@@ -2994,8 +4644,16 @@ window.JINAN_PAPERS.push({
           "en": "He said his understanding of \"the characteristics of a good chess player\" is to appreciate(欣赏) the one playing against you, with all one's strength during the game and to be good friends after the game.",
           "zh": "他说，他对“优秀棋手品质”的理解是在对弈中全力以赴地欣赏你的对手，并在赛后成为好朋友。",
           "words": [
-            { "w": "characteristic", "pos": "n.", "zh": "品质；特点" },
-            { "w": "strength", "pos": "n.", "zh": "力量；全力" }
+            {
+              "w": "characteristic",
+              "pos": "n.",
+              "zh": "品质；特点"
+            },
+            {
+              "w": "strength",
+              "pos": "n.",
+              "zh": "力量；全力"
+            }
           ]
         },
         {
@@ -3003,7 +4661,11 @@ window.JINAN_PAPERS.push({
           "en": "In the game, it's easy [[75|to find]] appreciation for each other.",
           "zh": "在棋局中，很容易发现彼此之间的欣赏。",
           "words": [
-            { "w": "appreciation", "pos": "n.", "zh": "欣赏；赏识" }
+            {
+              "w": "appreciation",
+              "pos": "n.",
+              "zh": "欣赏；赏识"
+            }
           ]
         }
       ]
@@ -3461,9 +5123,21 @@ window.JINAN_PAPERS.push({
           "en": "Recently, our school English newspaper did a survey among Grade 9 students on how to relax in their free time.",
           "zh": "最近，我们校英文报社在九年级学生中开展了一项关于课余时间如何放松自己的调查。",
           "words": [
-            { "w": "recently", "pos": "adv.", "zh": "最近" },
-            { "w": "do a survey", "pos": "phr.", "zh": "做调查" },
-            { "w": "relax", "pos": "v.", "zh": "放松" }
+            {
+              "w": "recently",
+              "pos": "adv.",
+              "zh": "最近"
+            },
+            {
+              "w": "do a survey",
+              "pos": "phr.",
+              "zh": "做调查"
+            },
+            {
+              "w": "relax",
+              "pos": "v.",
+              "zh": "放松"
+            }
           ]
         },
         {
@@ -3471,9 +5145,21 @@ window.JINAN_PAPERS.push({
           "en": "According to the chart, 40% of the students choose to do sports, which is the most popular way.",
           "zh": "根据图表，40%的学生选择做运动，这是最受欢迎的方式。",
           "words": [
-            { "w": "according to", "pos": "phr.", "zh": "根据" },
-            { "w": "chart", "pos": "n.", "zh": "图表" },
-            { "w": "popular", "pos": "adj.", "zh": "受欢迎的" }
+            {
+              "w": "according to",
+              "pos": "phr.",
+              "zh": "根据"
+            },
+            {
+              "w": "chart",
+              "pos": "n.",
+              "zh": "图表"
+            },
+            {
+              "w": "popular",
+              "pos": "adj.",
+              "zh": "受欢迎的"
+            }
           ]
         },
         {
@@ -3481,8 +5167,16 @@ window.JINAN_PAPERS.push({
           "en": "Twenty percent prefer listening to music, while 15% like playing games.",
           "zh": "20%的学生更喜欢听音乐，而15%的学生喜欢玩游戏。",
           "words": [
-            { "w": "prefer", "pos": "v.", "zh": "更喜欢" },
-            { "w": "while", "pos": "conj.", "zh": "而；然而" }
+            {
+              "w": "prefer",
+              "pos": "v.",
+              "zh": "更喜欢"
+            },
+            {
+              "w": "while",
+              "pos": "conj.",
+              "zh": "而；然而"
+            }
           ]
         },
         {
@@ -3490,8 +5184,16 @@ window.JINAN_PAPERS.push({
           "en": "Besides, 10% chat with friends and another 10% talk with teachers or parents.",
           "zh": "此外，10%的学生与朋友聊天，另有10%的学生与老师或家长交流。",
           "words": [
-            { "w": "besides", "pos": "adv.", "zh": "此外" },
-            { "w": "chat with", "pos": "phr.", "zh": "与……聊天" }
+            {
+              "w": "besides",
+              "pos": "adv.",
+              "zh": "此外"
+            },
+            {
+              "w": "chat with",
+              "pos": "phr.",
+              "zh": "与……聊天"
+            }
           ]
         },
         {
@@ -3499,7 +5201,11 @@ window.JINAN_PAPERS.push({
           "en": "Only 5% relax in other ways.",
           "zh": "只有5%的学生通过其他方式放松。",
           "words": [
-            { "w": "in other ways", "pos": "phr.", "zh": "以其他方式" }
+            {
+              "w": "in other ways",
+              "pos": "phr.",
+              "zh": "以其他方式"
+            }
           ]
         },
         {
@@ -3507,7 +5213,11 @@ window.JINAN_PAPERS.push({
           "en": "As for me, doing sports is my favorite way to relax.",
           "zh": "对我来说，做运动是我最喜欢的放松方式。",
           "words": [
-            { "w": "as for me", "pos": "phr.", "zh": "至于我；对我来说" }
+            {
+              "w": "as for me",
+              "pos": "phr.",
+              "zh": "至于我；对我来说"
+            }
           ]
         },
         {
@@ -3515,8 +5225,16 @@ window.JINAN_PAPERS.push({
           "en": "After a long day of study, running or playing basketball helps me clear my mind and reduce stress.",
           "zh": "经过一整天的学习之后，跑步或打篮球帮助我清空思绪、减轻压力。",
           "words": [
-            { "w": "clear one's mind", "pos": "phr.", "zh": "清空思绪；头脑清醒" },
-            { "w": "reduce stress", "pos": "phr.", "zh": "减轻压力" }
+            {
+              "w": "clear one's mind",
+              "pos": "phr.",
+              "zh": "清空思绪；头脑清醒"
+            },
+            {
+              "w": "reduce stress",
+              "pos": "phr.",
+              "zh": "减轻压力"
+            }
           ]
         },
         {
@@ -3524,7 +5242,11 @@ window.JINAN_PAPERS.push({
           "en": "It also keeps me healthy and full of energy for study.",
           "zh": "它还让我保持健康，为学习充满活力。",
           "words": [
-            { "w": "full of energy", "pos": "phr.", "zh": "充满活力" }
+            {
+              "w": "full of energy",
+              "pos": "phr.",
+              "zh": "充满活力"
+            }
           ]
         }
       ],
@@ -3535,7 +5257,10 @@ window.JINAN_PAPERS.push({
           "person": "引出调查与介绍结果用第三人称（our school English newspaper, the students）；谈个人选择与理由用第一人称（I, me, my）",
           "tense": "引出“近期开展了调查”用一般过去时（did a survey）；描述调查结果与个人日常放松方式均用一般现在时（choose, prefer, helps, keeps）",
           "wordLimit": "词数 100 左右，建议控制在 90–115 词之间",
-          "limit": [90, 115],
+          "limit": [
+            90,
+            115
+          ],
           "given": [],
           "points": [
             {
@@ -3765,5 +5490,7 @@ window.JINAN_PAPERS.push({
         }
       ]
     }
-  ]
+  ],
+  "listeningAudio": "audio/l/jn-9-eng-a-laiwu-fin-2026.opus",
+  "listeningDuration": 957
 });

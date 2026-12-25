@@ -53,6 +53,7 @@
     mock: null,
     transMode: {},
     openEssaySections: new Set(),
+    openTranscripts: new Set(),
     collapsedHandouts: new Set(),
     peekedHandouts: new Set(),
     speakingKey: null,
@@ -481,6 +482,8 @@
     zoom: svgI('<circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5M10.5 8v5M8 10.5h5"/>', 15),
     chev: svgI('<path d="M7 10l5 5 5-5"/>', 15),
     sound: svgI('<path d="M5 9.5v5h3.200L13 18.5v-13L8.200 9.5zM16.5 9a4.200 4.200 0 010 6"/>', 16),
+    headphones: svgI('<path d="M4 13a8 8 0 0116 0"/><rect x="3" y="13" width="3.5" height="6" rx="1.5"/><rect x="17.5" y="13" width="3.5" height="6" rx="1.5"/>', 16),
+    script: svgI('<path d="M6 4h9l4 4v12H6z"/><path d="M15 4v4h4M9 12h6M9 16h4"/>', 15),
     x: svgI('<path d="M6 6l12 12M18 6L6 18"/>', 20)
   };
 
@@ -1088,6 +1091,197 @@
       startTimer();
     }
   }
+
+  // ==================== 真题听力音频播放器 ====================
+  const LA_RATES = [0.75, 1, 1.15, 1.25];
+  const LA = { url: "", resolved: "", audio: null, rate: 1, loading: false, playing: false, cur: 0, dur: 0, err: "" };
+
+  function getSectionAudioUrl(sec) {
+    if (!sec) return "";
+    if (sec.audio) return String(sec.audio);
+    const p = engineState.paper;
+    if (p && p.listeningAudio && (/听力/.test(String(sec.title || "")) || /listen/i.test(String(sec.id || "")))) {
+      return String(p.listeningAudio);
+    }
+    return "";
+  }
+
+  function fmtAudioTime(s) {
+    if (!Number.isFinite(s) || s < 0) return "--:--";
+    const t = Math.floor(s), m = Math.floor(t / 60), r = t % 60;
+    return `${String(m).padStart(2, "0")}:${String(r).padStart(2, "0")}`;
+  }
+
+  function pauseListeningAudio() {
+    if (LA.audio && !LA.audio.paused) {
+      try { LA.audio.pause(); } catch { /* ignore */ }
+    }
+    LA.playing = false;
+    syncListenBarUI();
+  }
+
+  function stopListeningAudio() {
+    if (LA.audio) {
+      try { LA.audio.pause(); LA.audio.removeAttribute("src"); LA.audio.load(); } catch { /* ignore */ }
+      LA.audio = null;
+    }
+    LA.url = ""; LA.resolved = ""; LA.loading = false; LA.playing = false; LA.cur = 0; LA.dur = 0; LA.err = "";
+    syncListenBarUI();
+  }
+
+  function syncListenBarUI() {
+    document.querySelectorAll("#examWorkspace .x-listen-bar").forEach((bar) => {
+      const url = bar.dataset.laUrl || "";
+      const active = url && LA.url === url;
+      const playBtn = bar.querySelector("[data-la-toggle]");
+      const seek = bar.querySelector("[data-la-seek]");
+      const timeEl = bar.querySelector(".x-la-time");
+      const rateBtn = bar.querySelector("[data-la-rate]");
+      const stEl = bar.querySelector(".x-la-status");
+      const cur = active ? LA.cur : 0;
+      const dur = active && LA.dur > 0 ? LA.dur : Number(bar.dataset.laDur) || 0;
+      const pct = dur > 0 ? Math.min(100, Math.max(0, (cur / dur) * 100)) : 0;
+      bar.classList.toggle("is-playing", Boolean(active && LA.playing));
+      bar.classList.toggle("is-loading", Boolean(active && LA.loading));
+      if (playBtn) {
+        const playing = Boolean(active && LA.playing);
+        playBtn.innerHTML = playing ? ICO.pause : ICO.play;
+        playBtn.setAttribute("aria-label", playing ? "暂停听力录音" : "播放听力录音");
+        playBtn.title = playing ? "暂停" : "播放";
+      }
+      if (seek) {
+        if (document.activeElement !== seek) seek.value = String(Math.round(pct * 10));
+        seek.style.setProperty("--la-pct", `${pct.toFixed(2)}%`);
+        seek.disabled = !active || !dur;
+      }
+      if (timeEl) {
+        timeEl.textContent = `${fmtAudioTime(cur)} / ${dur > 0 ? fmtAudioTime(dur) : "--:--"}`;
+      }
+      if (rateBtn) {
+        rateBtn.textContent = `${LA.rate.toFixed(LA.rate === 1 ? 1 : 2).replace(/0$/, "")}×`;
+      }
+      if (stEl) {
+        if (active && LA.err) stEl.textContent = LA.err;
+        else if (active && LA.loading) stEl.textContent = "正在加载录音…";
+        else if (active && LA.playing) stEl.textContent = "正在播放原卷听力";
+        else stEl.textContent = "原卷真实听力录音";
+      }
+    });
+  }
+
+  function ensureListeningAudio(url) {
+    if (LA.audio && LA.url === url) return Promise.resolve(LA.audio);
+    stopListeningAudio();
+    LA.url = url;
+    LA.loading = true;
+    LA.err = "";
+    syncListenBarUI();
+    const resolve = window.QCAudio && window.QCAudio.resolveAudioUrl ? window.QCAudio.resolveAudioUrl(url) : Promise.resolve(url);
+    return resolve.then((src) => {
+      if (LA.url !== url) return null;
+      const a = new Audio();
+      a.preload = "auto";
+      a.src = src;
+      a.playbackRate = LA.rate;
+      a.addEventListener("loadedmetadata", () => { if (LA.audio === a) { LA.dur = Number.isFinite(a.duration) ? a.duration : 0; LA.loading = false; syncListenBarUI(); } });
+      a.addEventListener("canplay", () => { if (LA.audio === a) { LA.loading = false; syncListenBarUI(); } });
+      a.addEventListener("timeupdate", () => { if (LA.audio === a) { LA.cur = a.currentTime || 0; if (!LA.dur && Number.isFinite(a.duration)) LA.dur = a.duration; syncListenBarUI(); } });
+      a.addEventListener("play", () => { if (LA.audio === a) { LA.playing = true; LA.loading = false; LA.err = ""; syncListenBarUI(); } });
+      a.addEventListener("pause", () => { if (LA.audio === a) { LA.playing = false; syncListenBarUI(); } });
+      a.addEventListener("ended", () => { if (LA.audio === a) { LA.playing = false; LA.cur = LA.dur || a.currentTime || 0; syncListenBarUI(); } });
+      a.addEventListener("error", () => { if (LA.audio === a) { LA.loading = false; LA.playing = false; LA.err = "录音加载失败，请检查网络后重试"; syncListenBarUI(); } });
+      LA.audio = a;
+      LA.resolved = src;
+      return a;
+    }).catch(() => {
+      if (LA.url === url) { LA.loading = false; LA.playing = false; LA.err = "录音解码失败，请重试"; syncListenBarUI(); }
+      return null;
+    });
+  }
+
+  function toggleListeningPlay(url) {
+    if (!url) return;
+    if (LA.audio && LA.url === url && !LA.audio.paused) {
+      pauseListeningAudio();
+      return;
+    }
+    stopSpeech();
+    if (window.QCAudio && window.QCAudio.stop) window.QCAudio.stop();
+    ensureListeningAudio(url).then((a) => {
+      if (!a || LA.url !== url) return;
+      a.playbackRate = LA.rate;
+      const p = a.play();
+      if (p && p.catch) p.catch(() => { if (LA.audio === a) { LA.loading = false; LA.playing = false; LA.err = "浏览器拦截了播放，请再点一次"; syncListenBarUI(); } });
+    });
+  }
+
+  function seekListening(val1000) {
+    if (!LA.audio || !LA.dur) return;
+    const target = Math.max(0, Math.min(LA.dur, (Number(val1000) / 1000) * LA.dur));
+    try { LA.audio.currentTime = target; LA.cur = target; } catch { /* ignore */ }
+    syncListenBarUI();
+  }
+
+  function nudgeListening(deltaSec) {
+    if (!LA.audio) { UI.toast("请先点击播放听力录音"); return; }
+    const dur = LA.dur || (Number.isFinite(LA.audio.duration) ? LA.audio.duration : 0);
+    const next = Math.max(0, dur ? Math.min(dur, (LA.audio.currentTime || 0) + deltaSec) : (LA.audio.currentTime || 0) + deltaSec);
+    try { LA.audio.currentTime = next; LA.cur = next; } catch { /* ignore */ }
+    syncListenBarUI();
+  }
+
+  function cycleListeningRate() {
+    const idx = LA_RATES.indexOf(LA.rate);
+    LA.rate = LA_RATES[(idx + 1) % LA_RATES.length];
+    if (LA.audio) LA.audio.playbackRate = LA.rate;
+    syncListenBarUI();
+    UI.toast(`听力倍速已切换为 ${LA.rate}×`);
+  }
+
+  function formatTranscriptHTML(raw) {
+    const text = String(raw || "").trim();
+    if (!text) return "";
+    return text.split(/\n+/).map((line) => {
+      const s = line.trim();
+      if (!s) return "";
+      if (/^第[一二三四五六]节/.test(s)) return `<h4 class="x-la-sh">${escapeHTML(s)}</h4>`;
+      return `<p>${escapeHTML(s)}</p>`;
+    }).filter(Boolean).join("");
+  }
+
+  function renderListeningPlayerHTML(sec) {
+    const url = getSectionAudioUrl(sec);
+    const hasScript = Boolean(sec && String(sec.transcript || "").trim());
+    if (!url && !hasScript) return "";
+    const showScriptBtn = hasScript && !locked();
+    const scriptOpen = showScriptBtn && engineState.openTranscripts.has(sec.id);
+    const durHint = Number(sec.audioDuration || (engineState.paper && engineState.paper.listeningDuration) || 0) || 0;
+    return `
+      <div class="x-listen-wrap">
+        ${url ? `
+        <div class="x-listen-bar" data-la-url="${escapeHTML(url)}" data-la-dur="${durHint}" role="region" aria-label="真题听力播放器">
+          <button type="button" class="x-la-play" data-la-toggle="${escapeHTML(url)}" aria-label="播放听力录音" title="播放">${ICO.play}</button>
+          <div class="x-la-nudge">
+            <button type="button" class="x-la-btn" data-la-skip="-5" title="后退 5 秒" aria-label="后退 5 秒">-5s</button>
+            <button type="button" class="x-la-btn" data-la-skip="5" title="前进 5 秒" aria-label="前进 5 秒">+5s</button>
+          </div>
+          <div class="x-la-mid">
+            <div class="x-la-top">
+              <span class="x-la-badge">${ICO.headphones}<span class="x-la-status">原卷真实听力录音</span></span>
+              <span class="x-la-time">00:00 / ${durHint > 0 ? fmtAudioTime(durHint) : "--:--"}</span>
+            </div>
+            <input type="range" class="x-la-seek" data-la-seek="1" min="0" max="1000" step="1" value="0" aria-label="听力播放进度" />
+          </div>
+          <div class="x-la-r">
+            <button type="button" class="x-la-btn x-la-rate" data-la-rate="1" title="切换倍速" aria-label="切换播放倍速">1.0×</button>
+            ${showScriptBtn ? `<button type="button" class="x-la-btn x-la-script-btn ${scriptOpen ? "on" : ""}" data-la-script="${escapeHTML(sec.id)}">${ICO.script}<span>${scriptOpen ? "收起原文" : "听力原文"}</span></button>` : ""}
+          </div>
+        </div>` : (showScriptBtn ? `<div class="x-listen-bar is-script-only"><span class="x-la-badge">${ICO.script}<span>本节附原卷听力文字原文</span></span><button type="button" class="x-la-btn x-la-script-btn ${scriptOpen ? "on" : ""}" data-la-script="${escapeHTML(sec.id)}">${scriptOpen ? "收起听力原文" : "查看听力原文"}</button></div>` : "")}
+        ${scriptOpen ? `<div class="x-listen-script">${formatTranscriptHTML(sec.transcript)}</div>` : ""}
+      </div>`;
+  }
+
+  window.addEventListener("qc-audio-start", () => pauseListeningAudio());
 
   // ==================== 英文原文与范文语音朗读 ====================
   function stopSpeech() {
@@ -2006,6 +2200,7 @@
           <div><h2>${escapeHTML(typo(t.title))}</h2>${t.note || t.ins ? `<p>${t.note ? escapeHTML(typo(t.note)) : ""}${t.note && t.ins ? "<br>" : ""}${t.ins ? renderRichText(t.ins) : ""}</p>` : ""}</div>
           <div class="x-sec-r"><span data-sec-prog="${escapeHTML(sec.id)}">${secProgress(sec)}</span>${sec.type !== "writing" && secHasAuto(sec) && !engineState.submitted && !engineState.mock ? `<button type="button" class="btn btn-sm" data-check-sec="${escapeHTML(sec.id)}">${graded ? "继续作答" : "核对本大题"}</button>` : ""}</div>
         </header>
+        ${renderListeningPlayerHTML(sec)}
         ${split ? `<div class="exam-split-grid"><div class="exam-split-left">${secFig}${passage}${renderOptionBank(sec)}</div><div class="exam-split-resizer" data-split-resizer="1" role="separator" aria-orientation="vertical" aria-label="拖动调节左右宽度"><span class="split-resizer-tip"></span></div><div class="exam-split-right">${body}</div></div>` : `${secFig}${passage}${renderOptionBank(sec)}${body}`}
         ${renderSectionHandoutHTML(sec)}
         ${single ? `<nav class="x-secnav">${prev ? `<button type="button" class="btn" data-sec-tab="${escapeHTML(prev.id)}">上一题型</button>` : "<span></span>"}${next ? `<button type="button" class="btn btn-primary" data-sec-tab="${escapeHTML(next.id)}">下一题型：${escapeHTML(getShortSectionTitle(next.plainTitle || next.title))}</button>` : `<button type="button" class="btn btn-primary" data-sec-tab="all">回到全卷</button>`}</nav>` : ""}
@@ -2175,6 +2370,7 @@
       <div class="x-drawer" data-drawer="disp" hidden><div class="x-drawer-c"><div class="x-sheet-h"><h3>显示与下载</h3><button type="button" class="x-ic" data-close-sheet="1" aria-label="关闭">${ICO.x}</button></div>${disp}</div></div>`;
     bindExamWorkspaceEvents(root);
     if (S.readAll) updateReadAllUI();
+    syncListenBarUI();
   }
 
   // ==================== 局部更新：点哪题只更新哪题，不重画整页 ====================
@@ -2230,6 +2426,7 @@
     const i = engineState.paper.sections.findIndex((s) => s.id === secId), node = document.getElementById(`sec_${secId}`);
     if (i < 0 || !node) { renderExamWorkspace(); return; }
     keepPlace(anchor || node, () => { node.outerHTML = renderSectionCardHTML(engineState.paper.sections[i], i); });
+    syncListenBarUI();
     patchChrome();
   }
 
@@ -2278,6 +2475,7 @@
     engineState.timerRunning = false;
     stopTimerHandle();
     stopSpeech();
+    pauseListeningAudio();
     recordWrongQuestions(paper, undefined, undefined, true);
     savePaperProgress();
     closeOverlays();
@@ -2290,6 +2488,7 @@
     const has = Object.values(engineState.answers).some((v) => String(v || "").trim());
     if (has && !(await UI.confirm({ title: "清空本卷的作答，从头再做一遍？", body: "已填的答案和用时会清空，作文草稿和错题本会保留。", ok: "清空重做", cancel: "取消", danger: true }))) return;
     stopSpeech();
+    stopListeningAudio();
     Object.assign(engineState, { answers: {}, selfMarks: {}, submitted: false, wrongOnly: false, mock: null, showAllHandouts: false, transMode: {}, elapsedSec: 0, activeSectionId: "all" });
     [engineState.checkedSections, engineState.openQuestionKeys, engineState.closedKeys, engineState.flags].forEach((x) => x.clear());
     savePaperProgress();
@@ -2422,6 +2621,10 @@
       toggleEssay: (v) => { set.openEssaySections.has(v) ? set.openEssaySections.delete(v) : set.openEssaySections.add(v); patchSection(v); },
       speakPassage: (v, b) => { const s = set.paper.sections.find((x) => x.id === v); if (s && s.passage) toggleSpeakText(b.dataset.speakKey, s.passage, b); },
       speakEssay: (v, b) => { const s = set.paper.sections.find((x) => x.id === v); if (s && s.modelEssay) toggleSpeakText(b.dataset.speakKey, s.modelEssay, b); },
+      laToggle: (v) => toggleListeningPlay(v),
+      laSkip: (v) => nudgeListening(Number(v) || 0),
+      laRate: () => cycleListeningRate(),
+      laScript: (v) => { set.openTranscripts.has(v) ? set.openTranscripts.delete(v) : set.openTranscripts.add(v); patchSection(v); },
       zoomSol: (v, b) => openZoomModal("", b.dataset.zoomTitle, b, b.innerHTML),
       zoomSvg: (v, b) => openZoomModal(v, b.dataset.zoomTitle, b)
     };
@@ -2449,6 +2652,8 @@
       root.querySelectorAll("[data-pref-family]").forEach((b) => b.classList.toggle("on", b.dataset.prefFamily === currentFont(set.paper)));
     };
     root.oninput = (e) => {
+      const laSeek = e.target.closest("[data-la-seek]");
+      if (laSeek) { seekListening(Number(laSeek.value)); return; }
       const range = e.target.closest("[data-pref-range]");
       if (range) { setSize(Number(range.value)); return; }
       const fill = e.target.closest("[data-fill-q]");
@@ -2752,6 +2957,8 @@
     closeScratchpad();
     closeZoomModal();
     stopSpeech();
+    stopListeningAudio();
+    engineState.openTranscripts.clear();
     stopTimerHandle();
     engineState.timerRunning = false;
     if (engineState.paper) savePaperProgress();

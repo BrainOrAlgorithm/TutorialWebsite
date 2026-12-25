@@ -16,8 +16,86 @@
   const KEY_SCORES = "quancheng_score_history_v1";
   const KEY_MEMO = "quancheng_memo_v1";
   const KEY_CFG = "quancheng_study_cfg_v1";
+  const KEY_SEEN = "quancheng_progress_seen_v1";
+  const KEY_REWARD = "quancheng_progress_reward_v1";
   const KEY_USER = "quancheng_user_pref_v1";
   const KEY_PROG = "quancheng_paper_prog_v1_";
+
+  const RANKS = [
+    { lv: 1, name: "泉城启程", min: 0 },
+    { lv: 2, name: "渐入佳境", min: 120 },
+    { lv: 3, name: "稳扎稳打", min: 300 },
+    { lv: 4, name: "破浪提分", min: 600 },
+    { lv: 5, name: "考点收割者", min: 1000 },
+    { lv: 6, name: "泉城尖子生", min: 1600 },
+    { lv: 7, name: "冲刺领跑者", min: 2400 },
+    { lv: 8, name: "泉城学霸王", min: 3600 }
+  ];
+  function getSeenMap() {
+    const raw = loadLS(KEY_SEEN, null);
+    return (raw && typeof raw === "object" && !Array.isArray(raw)) ? raw : {};
+  }
+  function getRewardState() {
+    const raw = loadLS(KEY_REWARD, null);
+    return Object.assign({ shields: 0, earnedMilestones: [], lastShareWeek: "", shareXp: 0, usedShieldDays: [] }, (raw && typeof raw === "object") ? raw : {});
+  }
+  function weekStamp(d) {
+    const dt = d || new Date();
+    const dow = (dt.getDay() + 6) % 7;
+    return dateKeyOf(addDays(dt, -dow));
+  }
+  function computeRankAndRewards(ck) {
+    const rw = getRewardState();
+    const mastery = getMastery();
+    let masteredAll = 0, totalCorrectAll = 0;
+    Object.values(mastery).forEach((v) => {
+      if (v && v.a > 0) {
+        totalCorrectAll += (v.c || 0);
+        if (((v.c + 0.5 * (v.p || 0)) / v.a) >= 0.82) masteredAll++;
+      }
+    });
+    // 每满 7 天连打自动发放 1 张连签护盾
+    const milestoneStep = Math.floor((ck.bestStreak || 0) / 7);
+    let rwChanged = false;
+    for (let k = 1; k <= milestoneStep; k++) {
+      const mKey = `streak_${k * 7}`;
+      if (!rw.earnedMilestones.includes(mKey)) {
+        rw.earnedMilestones.push(mKey);
+        rw.shields = (rw.shields || 0) + 1;
+        rwChanged = true;
+      }
+    }
+    if (rwChanged) saveLS(KEY_REWARD, rw);
+    const xp = (ck.totalQs || 0) * 10 + totalCorrectAll * 5 + (ck.totalDays || 0) * 30 + masteredAll * 40 + (rw.shareXp || 0);
+    let cur = RANKS[0], next = RANKS[1] || null;
+    for (let i = 0; i < RANKS.length; i++) {
+      if (xp >= RANKS[i].min) { cur = RANKS[i]; next = RANKS[i + 1] || null; }
+    }
+    const pct = next ? Math.max(4, Math.min(100, Math.round(((xp - cur.min) / (next.min - cur.min)) * 100))) : 100;
+    const gap = next ? Math.max(0, next.min - xp) : 0;
+    const yestKey = dateKeyOf(addDays(new Date(), -1));
+    const dayBeforeKey = dateKeyOf(addDays(new Date(), -2));
+    const daysObj = (getCheckin().days || {});
+    const isDoneRec = (r) => Boolean(r && (r.checked || (r.qCount || 0) >= 5));
+    const canRepairYesterday = !isDoneRec(daysObj[yestKey]) && isDoneRec(daysObj[dayBeforeKey]) && (rw.shields || 0) > 0;
+    return { xp, rank: cur, nextRank: next, rankPct: pct, nextRankGap: gap, shields: rw.shields || 0, masteredAll, canRepairYesterday, yestKey };
+  }
+  function grantShareReward() {
+    const rw = getRewardState();
+    const wk = weekStamp(new Date());
+    if (rw.lastShareWeek === wk) {
+      UI.toast("本周朋友圈分享奖励已领取，继续加油打卡！");
+      return false;
+    }
+    rw.lastShareWeek = wk;
+    rw.shields = (rw.shields || 0) + 1;
+    rw.shareXp = (rw.shareXp || 0) + 30;
+    saveLS(KEY_REWARD, rw);
+    UI.toast("分享奖励到账：连签护盾 +1、成长经验 +30 XP！");
+    window.dispatchEvent(new CustomEvent("qc-study"));
+    if (rootEl && itemsCache) renderAll();
+    return true;
+  }
 
   const SUBJECTS = ["数学", "英语", "物理", "化学", "语文", "历史", "道法", "地理", "生物"];
   const GRADES = ["七年级", "八年级", "九年级"];
@@ -303,6 +381,21 @@
       saveLS(KEY_MASTERY, m);
     }
 
+    // 记录已刷过的题目键，用于《飞速进步》跨天轮换与全知识点覆盖不重复
+    if (records.length && sub) {
+      const sm = getSeenMap();
+      const arr = Array.isArray(sm[sub]) ? sm[sub] : [];
+      const set = new Set(arr);
+      records.forEach((r) => {
+        if (r && r.paperId && r.secId) {
+          const bNum = String(r.qNum || "").match(/^\d+/)?.[0] || String(r.qNum || "");
+          set.add(`${r.paperId}|${r.secId}|${bNum}`);
+        }
+      });
+      sm[sub] = [...set].slice(-600);
+      saveLS(KEY_SEEN, sm);
+    }
+
     // 2) 更新今日刷题与每日打卡记录（quancheng_checkin_v1）
     const ck = getCheckin();
     const prevRec = ck.days[todayKey] || { qCount: 0, correct: 0, subjects: [], dailyDone: false, checked: false, updatedAt: 0 };
@@ -335,7 +428,7 @@
     const nowChecked = Boolean(prevRec.checked || prevRec.qCount >= 5);
     if (!wasChecked && nowChecked) {
       const st = computeCheckinStats();
-      setTimeout(() => UI.toast(`今日打卡成功！已连续打卡 ${st.streak} 天`), 350);
+      setTimeout(() => UI.toast(`今日飞速进步打卡成功！已连续进步 ${st.streak} 天（+30 XP）`), 350);
     }
 
     // 3) 交卷或交卷后主观题自评时，同步记录/更新成绩成长曲线（quancheng_score_history_v1）
@@ -512,11 +605,22 @@
     return { subject, grade, topicRows, radarAxes, weakList, midList, strongList, untestedList, activeWrongTotal, totalAttempts, priorityTopics };
   }
 
-  // ==================== 确定性每日一练抽题算法 ====================
+  // ==================== 《飞速进步》三层智能提分抽题算法（薄弱突破 + 高频必考 + 全知识点轮动扫盲） ====================
   function hashSeed(str) {
     let h = 2166136261 >>> 0;
     for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; }
     return h;
+  }
+
+  function computeCoverageStats(diag) {
+    const valid = (diag && diag.topicRows || []).filter((r) => r.bankCount > 0);
+    const totalTopics = valid.length;
+    const coveredTopics = valid.filter((r) => r.attempts > 0).length;
+    const masteredTopics = valid.filter((r) => r.tier === "strong").length;
+    const weakTopics = valid.filter((r) => r.tier === "weak" || r.tier === "mid").length;
+    const coveragePct = totalTopics ? Math.round((coveredTopics / totalTopics) * 100) : 0;
+    const masteryPct = totalTopics ? Math.round((masteredTopics / totalTopics) * 100) : 0;
+    return { totalTopics, coveredTopics, masteredTopics, weakTopics, coveragePct, masteryPct };
   }
 
   function pickDailyItems(items, cfg, dateKey) {
@@ -526,59 +630,101 @@
     const saltKey = `${dateKey}|${sub}|${grade}`;
     const salt = Number((cfg.dailySalt && cfg.dailySalt[saltKey]) || 0);
 
-    let pool = (items || []).filter((x) => x.subject === sub && (!grade || x.grade === grade));
-    if (pool.length < 5) pool = (items || []).filter((x) => x.subject === sub);
+    let pool = (items || []).filter((x) => x.subject === sub && (!grade || x.grade === grade) && x.qType !== "作文与书面表达");
+    if (pool.length < 5) pool = (items || []).filter((x) => x.subject === sub && x.qType !== "作文与书面表达");
     if (!pool.length) return [];
 
-    // 结合个人薄弱知识点做加权
-    const diag = cfg.mixWeak ? computeSubjectDiagnosis(items, sub, grade) : null;
-    const weakSet = new Set(diag ? [...diag.weakList, ...diag.midList].map((r) => r.topic) : []);
+    // 1) 实时统计本学科在济南历年真题中的真实高频考点权重
+    const freqMap = new Map();
+    pool.forEach((x) => freqMap.set(x.topic, (freqMap.get(x.topic) || 0) + 1));
+    const maxFreq = Math.max(1, ...freqMap.values());
+    const highFreqRanked = [...freqMap.entries()].sort((a, b) => b[1] - a[1]);
+    const topHotSet = new Set(highFreqRanked.slice(0, Math.max(4, Math.ceil(highFreqRanked.length * 0.4))).map((e) => e[0]));
 
-    const scoreFor = (x) => {
+    // 2) 融合薄弱诊断 & 已刷题记录，避开近期已做题并按需全考点轮动
+    const diag = computeSubjectDiagnosis(items, sub, grade);
+    const weakRank = new Map();
+    [...diag.weakList, ...diag.midList].forEach((r, idx) => weakRank.set(r.topic, 100 - (r.score ?? 50) + (r.activeWrong || 0) * 14 - idx * 2));
+    const untestedSet = new Set(diag.untestedList.map((r) => r.topic));
+    const strongSet = new Set(diag.strongList.map((r) => r.topic));
+    const seenSet = new Set(getSeenMap()[sub] || []);
+
+    const baseScore = (x) => {
       const h = (hashSeed(`${dateKey}|${salt}|${x.key}`) % 1000) / 1000;
-      let w = h * 24;
+      const freqBoost = ((freqMap.get(x.topic) || 1) / maxFreq) * 20;
+      let w = h * 18 + freqBoost;
+      if (!seenSet.has(x.key)) w += 26; // 强优先推送未做过的新真题，杜绝机械重复
       if (x.year >= 2025) w += 14;
-      if (x.hasSol) w += 10;
-      if (x.hasImg) w += 6;
-      if (u.district && x.districts && x.districts.includes(u.district)) w += 12;
-      if (weakSet.has(x.topic)) w += 15;
+      if (x.hasSol) w += 12;
+      if (x.hasImg) w += 5;
+      if (u.district && x.districts && x.districts.includes(u.district)) w += 10;
+      if (strongSet.has(x.topic)) w -= 10; // 已完全掌握的降权，让位给待提分考点
       return w;
     };
 
-    const sorted = pool.slice().sort((a, b) => scoreFor(b) - scoreFor(a));
+    const decorate = (x, reason, reasonCls) => Object.assign({}, x, { pickReason: reason, pickCls: reasonCls });
 
     if (sub === "英语") {
+      const sorted = pool.slice().sort((a, b) => {
+        const wa = baseScore(a) + (cfg.mixWeak && weakRank.has(a.topic) ? 28 : 0);
+        const wb = baseScore(b) + (cfg.mixWeak && weakRank.has(b.topic) ? 28 : 0);
+        return wb - wa;
+      });
       const sitPool = sorted.filter((x) => x.qType === "情景运用（看图写话）");
-      const readPool = sorted.filter((x) => x.qType === "阅读理解" || x.qType === "完形填空" || x.qType === "七选五");
+      const readPool = sorted.filter((x) => x.qType === "阅读理解" || x.qType === "完形填空" || x.qType === "七选五" || x.qType === "阅读填空");
       const picked = [];
-      if (cfg.enDual && readPool.length) picked.push(readPool[0]);
-      if (sitPool.length) picked.push(sitPool[0]);
-      else if (sorted.length && !picked.length) picked.push(sorted[0]);
+      const tagOf = (x) => weakRank.has(x.topic) ? ["薄弱突破", "is-weak"] : untestedSet.has(x.topic) ? ["新考点扫盲", "is-cov"] : ["高频必考", "is-hot"];
+      if (cfg.enDual && readPool.length) { const [r, c] = tagOf(readPool[0]); picked.push(decorate(readPool[0], r, c)); }
+      if (sitPool.length) { const [r, c] = tagOf(sitPool[0]); picked.push(decorate(sitPool[0], r, c)); }
+      else if (sorted.length && !picked.length) { const [r, c] = tagOf(sorted[0]); picked.push(decorate(sorted[0], r, c)); }
       return picked;
     }
 
-    // 理科 & 文科：每日精选 5 题（覆盖不同考点，3 客观/基础 + 1 带图/核心 + 1 解答/实验/材料提升）
+    // 理科 & 文科 5 题黄金配比：
+    // 槽位 1–2：薄弱点精准突破（未测过时自动切换高频核心）
+    // 槽位 3–4：济南高频必考真题（含 1 道带图/解答大题提升）
+    // 槽位 5：全知识点轮动扫盲（优先未测/覆盖率最低考点，确保长期刷出 100% 考点全覆盖）
     const picked = [];
     const usedTopics = new Set();
     const usedKeys = new Set();
-    const takeOne = (pred) => {
-      let hit = sorted.find((x) => !usedKeys.has(x.key) && !usedTopics.has(x.topic) && pred(x));
-      if (!hit) hit = sorted.find((x) => !usedKeys.has(x.key) && pred(x));
-      if (hit) { picked.push(hit); usedKeys.add(hit.key); usedTopics.add(hit.topic); }
+
+    const pickBy = (pred, scorer, reason, reasonCls) => {
+      const cands = pool.filter((x) => !usedKeys.has(x.key) && pred(x)).sort((a, b) => scorer(b) - scorer(a));
+      const hit = cands.find((x) => !usedTopics.has(x.topic)) || cands[0];
+      if (hit) {
+        picked.push(decorate(hit, reason, reasonCls));
+        usedKeys.add(hit.key);
+        usedTopics.add(hit.topic);
+        return true;
+      }
+      return false;
     };
 
-    // 1 道薄弱考点或带图核心单选
-    takeOne((x) => weakSet.has(x.topic) && !x.isSubj && x.qType !== "作文与书面表达");
-    // 2 道客观题（单选/多选/填空）
-    takeOne((x) => (x.qType === "单选题" || x.qType === "多选题") && x.hasImg);
-    takeOne((x) => x.qType === "单选题" || x.qType === "填空题" || x.qType === "填空与默写");
-    takeOne((x) => x.qType === "填空题" || x.qType === "单选题" || x.qType === "多选题" || x.qType === "积累与简答");
-    // 1 道综合提升/实验/解答/材料大题
-    takeOne((x) => (x.qType === "解答与计算" || x.qType === "实验与探究" || x.qType === "作图与实验" || x.qType === "材料分析与简答" || x.qType === "古诗文与名著" || x.qType === "现代文阅读") && x.qType !== "作文与书面表达");
-    // 补足到 5 题
-    while (picked.length < 5 && picked.length < sorted.length) {
-      takeOne((x) => x.qType !== "作文与书面表达");
-      if (picked.length === usedKeys.size && !sorted.some((x) => !usedKeys.has(x.key) && x.qType !== "作文与书面表达")) break;
+    const weakScorer = (x) => baseScore(x) + (weakRank.get(x.topic) || 0) * 1.4;
+    const hotScorer = (x) => baseScore(x) + ((freqMap.get(x.topic) || 1) / maxFreq) * 32;
+    const covScorer = (x) => baseScore(x) + (untestedSet.has(x.topic) ? 40 : 0) + ((freqMap.get(x.topic) || 1) / maxFreq) * 18;
+
+    // 1–2 槽位：薄弱突破
+    if (cfg.mixWeak && weakRank.size > 0) {
+      pickBy((x) => weakRank.has(x.topic) && !x.isSubj, weakScorer, "薄弱突破", "is-weak");
+      if (weakRank.size >= 2) pickBy((x) => weakRank.has(x.topic), weakScorer, "薄弱突破", "is-weak");
+    }
+    // 补高频必考（含带图/核心题）
+    while (picked.length < 3) {
+      if (!pickBy((x) => topHotSet.has(x.topic) && !x.isSubj, hotScorer, "高频必考", "is-hot")) break;
+    }
+    // 第 4 槽位：高频综合提升大题（解答/实验/材料/阅读）
+    if (picked.length < 4) {
+      const okBig = pickBy((x) => (x.qType === "解答与计算" || x.qType === "实验与探究" || x.qType === "作图与实验" || x.qType === "材料分析与简答" || x.qType === "古诗文与名著" || x.qType === "现代文阅读"), (x) => hotScorer(x) + (cfg.mixWeak && weakRank.has(x.topic) ? 18 : 0), cfg.mixWeak && weakRank.size ? "拉分提升" : "高频必考", "is-hot");
+      if (!okBig) pickBy(() => true, hotScorer, "高频必考", "is-hot");
+    }
+    // 第 5 槽位：新考点全覆盖扫盲（优先从未刷过的考点）
+    if (picked.length < 5) {
+      const okCov = pickBy((x) => untestedSet.has(x.topic), covScorer, "新考点扫盲", "is-cov");
+      if (!okCov) pickBy(() => true, hotScorer, "高频必考", "is-hot");
+    }
+    while (picked.length < 5 && picked.length < pool.length) {
+      if (!pickBy(() => true, baseScore, "高频必考", "is-hot")) break;
     }
     return picked;
   }
@@ -681,10 +827,10 @@
       <div class="st-hs-cell is-daily">
         <span class="st-hs-ico${ck.todayChecked ? " is-done" : ""}">${ICO.flame}</span>
         <div class="st-hs-body">
-          <div class="st-hs-top"><span>每日一练 · ${esc(cfg.dailySubject)}</span><em>${ck.streak > 0 ? `已连打 ${ck.streak} 天` : "开启第 1 天打卡"}</em></div>
+          <div class="st-hs-top"><span>飞速进步 · ${esc(cfg.dailySubject)}</span><em>${ck.streak > 0 ? `已连打 ${ck.streak} 天` : "开启第 1 天进步"}</em></div>
           <div class="st-hs-subrow">
-            <span class="st-hs-stat${ck.todayChecked ? " is-ok" : ""}">${ck.todayChecked ? `今日已打卡（${ck.todayRec.qCount || 5} 题）` : "今日 5 道精选真题待完成"}</span>
-            <button type="button" class="btn btn-primary btn-xs" data-st-quick-daily>${ck.todayChecked ? "今日加练 →" : "开始一练 →"}</button>
+            <span class="st-hs-stat${ck.todayChecked ? " is-ok" : ""}">${ck.todayChecked ? `今日已打卡（${ck.todayRec.qCount || 5} 题）` : "今日 5 道靶向提分题待刷"}</span>
+            <button type="button" class="btn btn-primary btn-xs" data-st-quick-daily>${ck.todayChecked ? "今日加练 →" : "开始进步 →"}</button>
           </div>
         </div>
       </div>
@@ -708,11 +854,11 @@
     return `<section class="panel st-me-card">
       <div class="st-me-head">
         <div>
-          <h3>每日一练与诊断档案 · 连续打卡 <b>${ck.streak} 天</b></h3>
+          <h3>飞速进步与诊断档案 · 连续打卡 <b>${ck.streak} 天</b></h3>
           <p>${ck.todayChecked ? `今日已完成打卡（累计 ${ck.totalDays} 天 · 刷题 ${ck.totalQs} 题）` : `今日尚未打卡（历史最长连续 ${ck.bestStreak} 天）`} · 当前待消灭错题 ${todoWrong} 题</p>
         </div>
         <div class="st-me-acts">
-          <a class="btn btn-primary btn-sm" href="#/study/daily">去每日一练 →</a>
+          <a class="btn btn-primary btn-sm" href="#/study/daily">去飞速进步 →</a>
           <a class="btn btn-sm" href="#/study/diagnosis">薄弱知识点诊断</a>
           <a class="btn btn-sm" href="#/study/countdown">考试倒计时</a>
         </div>
@@ -853,14 +999,17 @@
 
   function dailySectionHTML(cfg, items) {
     const ck = computeCheckinStats();
+    const rk = computeRankAndRewards(ck);
     const dailyList = pickDailyItems(items, cfg, ck.todayKey);
+    const diag = computeSubjectDiagnosis(items, cfg.dailySubject, cfg.dailyGrade);
+    const cov = computeCoverageStats(diag);
     const activeGrades = GRADES.filter((g) => items.some((x) => x.subject === cfg.dailySubject && x.grade === g));
     const u = getUserPref();
     const badges = [
-      { ok: ck.totalDays >= 1, name: "起步打卡", desc: "完成首日学习打卡" },
-      { ok: ck.bestStreak >= 3, name: "习惯养成", desc: "连续打卡满 3 天" },
-      { ok: ck.bestStreak >= 7, name: "周冠坚持", desc: "连续打卡满 7 天" },
-      { ok: ck.totalQs >= 100 || ck.bestStreak >= 21, name: "泉城冲刺", desc: "累计刷题 100 题或连打 21 天" }
+      { ok: ck.totalDays >= 1, name: "起步破冰", desc: "完成首日飞速进步打卡" },
+      { ok: ck.bestStreak >= 3, name: "三日成势", desc: "连续打卡满 3 天" },
+      { ok: ck.bestStreak >= 7, name: "周冠护盾", desc: "连打 7 天赠 1 张连签护盾" },
+      { ok: ck.totalQs >= 100 || ck.bestStreak >= 21 || cov.coveragePct >= 60, name: "泉城冲刺", desc: "刷满 100 题或考点覆盖 ≥60%" }
     ];
     const selDay = S.heatSelected || ck.todayKey;
     const selRec = (getCheckin().days || {})[selDay];
@@ -869,17 +1018,28 @@
       <article class="panel st-daily-main">
         <div class="pol-sec-h">
           <div>
-            <h2>今日每日一练 · ${esc(ck.todayKey)}</h2>
-            <p>每天 15 分钟精选济南高频真题${u.district ? `（已优先匹配 <b>${esc(u.district)}</b> 真题）` : ""}，交卷满 5 题自动完成今日打卡并同步更新薄弱点雷达。</p>
+            <h2>今日飞速进步 · ${esc(ck.todayKey)}</h2>
+            <p>智能算法按 <b>薄弱突破 + 济南高频必考 + 全考点轮动扫盲</b> 精准配题${u.district ? `（优先 <b>${esc(u.district)}</b> 真题）` : ""}，让你每天肉眼可见地补齐短板、横扫全科知识点。</p>
           </div>
           <span class="sc-acc ${ck.todayChecked ? "is-exact" : "is-area"}">${ck.todayChecked ? "今日已打卡" : "今日待打卡"}</span>
+        </div>
+
+        <div class="st-cov-box">
+          <div class="st-cov-top">
+            <span><b>${esc(cfg.dailyGrade || "")}${esc(cfg.dailySubject)}</b> 核心知识点覆盖进度：已练 <b>${cov.coveredTopics} / ${cov.totalTopics}</b> 个（<b>${cov.coveragePct}%</b>）</span>
+            <em>扎实掌握 ${cov.masteredTopics} 个${cov.weakTopics ? ` · 待突破薄弱点 ${cov.weakTopics} 个` : ""}</em>
+          </div>
+          <div class="st-cov-bar" role="progressbar" aria-valuenow="${cov.coveragePct}" aria-valuemin="0" aria-valuemax="100">
+            <i class="is-cov" style="width:${cov.coveragePct}%"></i>
+            <i class="is-ok" style="width:${cov.masteryPct}%"></i>
+          </div>
         </div>
 
         <div class="filters st-inline-filters">
           <div class="frow"><span>学科</span><div class="fopts">${SUBJECTS.map((s) => `<button type="button" class="${cfg.dailySubject === s ? "on" : ""}" data-st-dsub="${esc(s)}">${esc(s)}</button>`).join("")}</div></div>
           <div class="frow"><span>年级</span><div class="fopts">${activeGrades.map((g) => `<button type="button" class="${cfg.dailyGrade === g ? "on" : ""}" data-st-dgrade="${esc(g)}">${esc(g)}</button>`).join("")}</div></div>
-          <div class="frow"><span>策略</span><div class="fopts">
-            <button type="button" class="${cfg.mixWeak ? "on" : ""}" data-st-mixweak>融入个人薄弱考点</button>
+          <div class="frow"><span>算法</span><div class="fopts">
+            <button type="button" class="${cfg.mixWeak ? "on" : ""}" data-st-mixweak>靶向优先薄弱点 + 高频全覆盖</button>
             ${cfg.dailySubject === "英语" ? `<button type="button" class="${!cfg.enDual ? "on" : ""}" data-st-endual="0">看图写话精练（5 图）</button><button type="button" class="${cfg.enDual ? "on" : ""}" data-st-endual="1">读写双拼（阅读 + 看图写话）</button>` : ""}
           </div></div>
         </div>
@@ -889,6 +1049,7 @@
             <span class="st-pack-idx">${idx + 1}</span>
             <div class="st-pack-info">
               <div class="st-pack-tags">
+                ${it.pickReason ? `<span class="st-pick-tag ${it.pickCls || ""}">${esc(it.pickReason)}</span>` : ""}
                 <span class="qc-inline-tag">${esc(it.qType)}</span>
                 <b>${esc(it.topic)}</b>
                 ${it.hasImg ? '<span class="sc-acc is-area">含配图</span>' : ""}
@@ -897,13 +1058,13 @@
               <small>${esc(it.paperTitle)}${it.qNum ? ` · 第 ${esc(it.qNum)} 题` : " · 整套真题"}</small>
             </div>
             <a class="btn-link" href="#/p/${esc(it.paperId)}/${esc(it.secId)}${it.origNum ? `/${encodeURIComponent(it.origNum)}` : ""}">看原卷 ↗</a>
-          </div>`).join("") : '<div class="empty"><h3>该条件下暂无匹配题目</h3><p>切换学科或年级即可立即生成今日一练。</p></div>'}
+          </div>`).join("") : '<div class="empty"><h3>该条件下暂无匹配题目</h3><p>切换学科或年级即可立即生成今日提分方案。</p></div>'}
         </div>
 
         <div class="st-daily-acts">
-          <button type="button" class="btn btn-primary btn-lg" data-st-start-daily${!dailyList.length ? " disabled" : ""}>${ck.todayChecked ? "开启今日加练 →" : "立即开始今日一练 →"}</button>
+          <button type="button" class="btn btn-primary btn-lg" data-st-start-daily${!dailyList.length ? " disabled" : ""}>${ck.todayChecked ? "继续加练冲刺 →" : "开始今日飞速进步 →"}</button>
           <button type="button" class="btn" data-st-word-daily${!dailyList.length ? " disabled" : ""}>${E.ICO.down}下载今日 Word</button>
-          <button type="button" class="btn" data-st-swap-daily>换一套题</button>
+          <button type="button" class="btn" data-st-swap-daily>换一组提分题</button>
           ${!ck.todayChecked ? '<button type="button" class="btn-link" data-st-manual-ck>已完成纸质版 · 补录打卡</button>' : ""}
         </div>
       </article>
@@ -911,16 +1072,28 @@
       <aside class="panel st-checkin-side">
         <div class="st-ck-head">
           <div>
-            <h3>打卡记录与热力图</h3>
-            <span>每天做完今日一练或任意真题满 5 题自动点亮</span>
+            <h3>成长段位与打卡激励</h3>
+            <span>每天做完今日 5 题自动点亮 · 每连打 7 天送连签护盾</span>
           </div>
           <span class="st-streak-pill">${ICO.flame}<b>${ck.streak}</b> 天连打</span>
+        </div>
+
+        <div class="st-rank-bar">
+          <div class="st-rank-top">
+            <span class="st-rank-badge">Lv.${rk.rank.lv} ${esc(rk.rank.name)}</span>
+            <em><b>${rk.xp}</b> XP${rk.nextRank ? ` · 距 ${esc(rk.nextRank.name)} 差 ${rk.nextRankGap}` : " · 已登顶"}</em>
+          </div>
+          <div class="st-bar-track"><i class="is-ok" style="width:${rk.rankPct}%"></i></div>
+          <div class="st-shield-row">
+            <span>连签护盾：<b>${rk.shields}</b> 张（漏打 1 天可保连胜）</span>
+            ${rk.canRepairYesterday ? '<button type="button" class="btn btn-xs btn-primary" data-st-use-shield>用护盾补签昨日</button>' : ""}
+          </div>
         </div>
 
         <div class="st-ck-kpis">
           <div><b>${ck.totalDays}</b><span>累计打卡天</span></div>
           <div><b>${ck.bestStreak}</b><span>最长连续天</span></div>
-          <div><b>${ck.totalQs}</b><span>累计打卡题</span></div>
+          <div><b>${ck.totalQs}</b><span>累计提分题</span></div>
         </div>
 
         <div class="st-week-strip">
@@ -931,7 +1104,7 @@
         </div>
 
         <div class="st-heat-wrap">
-          <div class="st-heat-h"><span>近 10 周学习足迹（70 天）</span><div class="st-heat-leg">少 <i class="lv0"></i><i class="lv1"></i><i class="lv2"></i><i class="lv3"></i> 多</div></div>
+          <div class="st-heat-h"><span>近 10 周飞速进步足迹（70 天）</span><div class="st-heat-leg">少 <i class="lv0"></i><i class="lv1"></i><i class="lv2"></i><i class="lv3"></i> 多</div></div>
           <div class="st-heat-grid" role="grid" aria-label="近 70 天打卡热力图">
             ${ck.heatCols.map((col) => `<div class="st-heat-col">${col.map((c) => c.lv < 0
               ? '<span class="st-hc is-fut"></span>'
@@ -945,7 +1118,7 @@
         <div class="st-badges">
           ${badges.map((b) => `<div class="st-badge${b.ok ? " is-on" : ""}">${ICO.award}<div><b>${esc(b.name)}</b><span>${esc(b.desc)}</span></div></div>`).join("")}
         </div>
-        ${ck.todayChecked ? '<button type="button" class="btn btn-sm" style="width:100%" data-st-daily-poster>生成今日打卡战报长图 →</button>' : ""}
+        <button type="button" class="btn btn-primary btn-sm st-poster-cta" data-st-daily-poster>生成朋友圈炫耀海报（含扫码直达 · 领护盾）→</button>
       </aside>
     </section>`;
   }
@@ -1436,12 +1609,12 @@
 
     rootEl.innerHTML = `<div class="page-t sc-page-t">
         <div>
-          <div class="sc-title-row"><h1>每日一练与薄弱诊断</h1><span class="sc-stage-pill"><span class="sc-stage-dot"></span><b>${ck.todayChecked ? "今日已打卡" : "今日 5 题待打卡"}</b><i>连打 ${ck.streak} 天</i></span></div>
-          <p>全年级九科通用：每天 15 分钟精选真题打卡、多维知识点掌握度雷达与一键补短板组卷，并可按需切换期末/会考/中考倒计时。</p>
+          <div class="sc-title-row"><h1>飞速进步 · 智能提分与薄弱诊断</h1><span class="sc-stage-pill"><span class="sc-stage-dot"></span><b>${ck.todayChecked ? "今日已打卡" : "今日 5 题待突破"}</b><i>连打 ${ck.streak} 天</i></span></div>
+          <p>全年级九科智能提分引擎：精准靶向薄弱考点 + 济南中考高频考点全覆盖 + 每日打卡段位晋升与朋友圈扫码战报。</p>
         </div>
         <div class="sc-mode-tabs st-mode-tabs" role="tablist" aria-label="学习栏目切换">
           <button type="button" class="sc-mode-tab${S.tab === "all" ? " on" : ""}" data-st-tab="all">全部总览</button>
-          <button type="button" class="sc-mode-tab${S.tab === "daily" ? " on" : ""}" data-st-tab="daily">每日一练</button>
+          <button type="button" class="sc-mode-tab${S.tab === "daily" ? " on" : ""}" data-st-tab="daily">飞速进步</button>
           <button type="button" class="sc-mode-tab${S.tab === "diagnosis" ? " on" : ""}" data-st-tab="diagnosis">薄弱诊断</button>
           <button type="button" class="sc-mode-tab${S.tab === "memorize" ? " on" : ""}" data-st-tab="memorize">口袋必背</button>
           <button type="button" class="sc-mode-tab${S.tab === "hot" ? " on" : ""}" data-st-tab="hot">高频压轴</button>
@@ -1499,7 +1672,7 @@
     const todayKey = dateKeyOf(new Date());
     const picked = pickDailyItems(items, cfg, todayKey);
     if (!picked.length) { UI.toast("当前学科/年级暂无可用真题，请切换学科再试"); return; }
-    const title = `${todayKey} 每日一练 · ${cfg.dailyGrade}${cfg.dailySubject}`;
+    const title = `${todayKey} 飞速进步 · ${cfg.dailyGrade}${cfg.dailySubject}`;
     const paper = await window.QCZujuan.buildPaperFromKeys(title, picked.map((x) => x.key), cfg.dailySubject, {
       dailyMeta: { dateKey: todayKey, subject: cfg.dailySubject, grade: cfg.dailyGrade }
     });
@@ -1605,24 +1778,59 @@
         renderAll(); return;
       }
       if ("stTsub" in d) { S.trendSub = d.stTsub; S.trendSel = -1; renderAll(); return; }
+      if ("stUseShield" in d) {
+        const ck = computeCheckinStats();
+        const rk = computeRankAndRewards(ck);
+        if (!rk.canRepairYesterday) { UI.toast("当前无需补签或护盾不足"); return; }
+        const rw = getRewardState();
+        rw.shields = Math.max(0, (rw.shields || 0) - 1);
+        rw.usedShieldDays = [...(rw.usedShieldDays || []), rk.yestKey];
+        saveLS(KEY_REWARD, rw);
+        const ckObj = getCheckin();
+        ckObj.days[rk.yestKey] = Object.assign({ qCount: 5, correct: 5, subjects: [getCfg().dailySubject], dailyDone: true }, ckObj.days[rk.yestKey] || {}, { checked: true, shielded: true, updatedAt: Date.now() });
+        saveLS(KEY_CHECKIN, ckObj);
+        const st2 = computeCheckinStats();
+        UI.toast(`已消耗 1 张连签护盾补签昨日！成功保住 ${st2.streak} 天连打！`);
+        window.dispatchEvent(new CustomEvent("qc-study"));
+        renderAll();
+        return;
+      }
       if ("stDailyPoster" in d) {
         if (!window.QCShare) return;
+        const cfg = getCfg();
         const ck = computeCheckinStats();
-        const r = ck.todayRec || { qCount: 5, correct: 5, subjects: [getCfg().dailySubject] };
+        const rk = computeRankAndRewards(ck);
+        const diag = computeSubjectDiagnosis(itemsCache || [], cfg.dailySubject, cfg.dailyGrade);
+        const cov = computeCoverageStats(diag);
+        const dailyList = pickDailyItems(itemsCache || [], cfg, ck.todayKey);
+        const r = ck.todayRec || { qCount: dailyList.length || 5, correct: dailyList.length || 5, subjects: [cfg.dailySubject] };
         const qn = Math.max(1, r.qCount || 5);
         const cor = Math.min(qn, r.correct || qn);
-        window.QCShare.openPosterModal({
-          title: `${ck.todayKey} 泉城每日一练打卡战报`,
-          subject: (r.subjects && r.subjects.join(" / ")) || getCfg().dailySubject,
-          grade: getCfg().dailyGrade,
+        const fn = window.QCShare.openProgressPosterModal || window.QCShare.openPosterModal;
+        fn({
+          dateKey: ck.todayKey,
+          title: `${ck.todayKey} 泉城飞速进步打卡战报`,
+          subject: cfg.dailySubject,
+          grade: cfg.dailyGrade,
           accuracy: Math.round((cor / qn) * 100),
+          todayQs: qn,
+          todayCorrect: cor,
           correct: cor,
           gradable: qn,
           usedMin: Math.max(5, Math.round(qn * 2.5)),
           streak: ck.streak,
-          bars: [],
-          weak: []
-        });
+          totalDays: ck.totalDays,
+          totalQs: ck.totalQs,
+          rankTitle: `Lv.${rk.rank.lv} ${rk.rank.name}`,
+          xp: rk.xp,
+          nextRankGap: rk.nextRankGap,
+          coveragePct: cov.coveragePct,
+          coveredTopics: cov.coveredTopics,
+          totalTopics: cov.totalTopics,
+          masteredTopics: cov.masteredTopics,
+          todayTopics: dailyList.map((x) => x.topic),
+          week: ck.week
+        }, grantShareReward);
         return;
       }
       if ("mmSub" in d) { S.memoSub = d.mmSub; S.memoIdx = 0; S.memoFlipped = false; S.memoResult = null; renderAll(); return; }
@@ -1691,7 +1899,7 @@
           cfg.dailyGrade = g;
           saveCfg(cfg);
           if (window.QCApp && window.QCApp.setUserGrade) window.QCApp.setUserGrade(g);
-          UI.toast(`已将全站默认年级设为「${g}」，首页、每日一练与考试倒计时已同步`);
+          UI.toast(`已将全站默认年级设为「${g}」，首页、飞速进步与考试倒计时已同步`);
           renderAll();
         }
         return;
@@ -1799,9 +2007,9 @@
     }
 
     if (!itemsCache) {
-      el.innerHTML = `<div class="page-t"><div><h1>每日一练与薄弱诊断</h1><p>正在加载全站 9 学科、14,678 道济南真题索引…</p></div></div><div class="x-load"><i></i></div>`;
+      el.innerHTML = `<div class="page-t"><div><h1>飞速进步 · 智能提分与薄弱诊断</h1><p>正在加载全站 9 学科济南真题索引…</p></div></div><div class="x-load"><i></i></div>`;
       try { itemsCache = await window.QCZujuan.getItems(); } catch {
-        el.innerHTML = `<div class="page-t"><h1>每日一练与薄弱诊断</h1></div><div class="empty"><h3>真题索引没有加载出来</h3><p>请检查网络连接后重试。</p><button type="button" class="btn btn-primary" onclick="location.reload()">重新加载</button></div>`;
+        el.innerHTML = `<div class="page-t"><h1>飞速进步 · 智能提分与薄弱诊断</h1></div><div class="empty"><h3>真题索引没有加载出来</h3><p>请检查网络连接后重试。</p><button type="button" class="btn btn-primary" onclick="location.reload()">重新加载</button></div>`;
         return;
       }
     }
@@ -1809,7 +2017,7 @@
     if (S.hotGrade && !itemsCache.some((x) => x.subject === S.hotSub && x.grade === S.hotGrade)) S.hotGrade = "";
     if (rootEl !== el) return;
     renderAll();
-    document.title = "每日一练 - 泉城题库";
+    document.title = "飞速进步 - 泉城题库";
   }
 
   bindEvents();

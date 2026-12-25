@@ -15,11 +15,441 @@ window.JINAN_PAPERS.push({
   "sourceOrg": "济南市市中区教研室",
   "examDate": "2026年4月 · 九年级学业质量检测（一模）",
   "examType": "区一模真题",
-  "totalScore": 120,
-  "duration": 100,
-  "examTime": "笔试 100 分钟（原卷含听力共 150 分 / 120 分钟）",
+  "totalScore": 150,
+  "duration": 120,
+  "examTime": "120 分钟（含听力，满分 150 分）",
   "summary": "2026年4月济南市市中区九年级中考一模英语真题（含官方参考答案与1:1全彩插图）：阅读理解 4 篇、阅读七选五、补全对话、完形填空、阅读填空、情景运用、书面表达，共 60 道小题及作文。每道小题附官方答案与分步推理解析；阅读、完形等语篇附逐句对照翻译与逐句生词；作文附参考范文及逐句译文。",
   "sections": [
+    {
+      "id": "sec-listening",
+      "title": "第一部分 听力（1–20 题）",
+      "subtitle": "共四节 20 小题，每小题 1.5 分，满分 30 分。1–5 题选出所听到的句子（听一遍）；6–10 题听五段短对话（听两遍）；11–15 题听长对话（纸飞机比赛，听两遍）；16–20 题听短文（Alice 在济南的生活，听两遍）。已附原卷真实听力录音与官方参考答案。",
+      "type": "mcq",
+      "audio": "audio/l/jn-9-shizhong-ym1-2026.opus",
+      "audioDuration": 1007,
+      "questions": [
+        {
+          "id": "1",
+          "num": 1,
+          "points": 1.5,
+          "stem": "听录音，选出你所听到的句子。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Hope things work out."
+            },
+            {
+              "key": "B",
+              "text": "Here comes the bus."
+            },
+            {
+              "key": "C",
+              "text": "Listen carefully, please."
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "id": "2",
+          "num": 2,
+          "points": 1.5,
+          "stem": "听录音，选出你所听到的句子。",
+          "options": [
+            {
+              "key": "A",
+              "text": "I drink milk for breakfast."
+            },
+            {
+              "key": "B",
+              "text": "Tom studies with a group."
+            },
+            {
+              "key": "C",
+              "text": "Mom is watering flowers."
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "id": "3",
+          "num": 3,
+          "points": 1.5,
+          "stem": "听录音，选出你所听到的句子。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Could I speak to Cindy?"
+            },
+            {
+              "key": "B",
+              "text": "Does Lily walk to work?"
+            },
+            {
+              "key": "C",
+              "text": "Have you read this book?"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "4",
+          "num": 4,
+          "points": 1.5,
+          "stem": "听录音，选出你所听到的句子。",
+          "options": [
+            {
+              "key": "A",
+              "text": "Where is the post office?"
+            },
+            {
+              "key": "B",
+              "text": "Which jacket is Ella's?"
+            },
+            {
+              "key": "C",
+              "text": "Who made the coffee?"
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "id": "5",
+          "num": 5,
+          "points": 1.5,
+          "stem": "听录音，选出你所听到的句子。",
+          "options": [
+            {
+              "key": "A",
+              "text": "How lucky you are!"
+            },
+            {
+              "key": "B",
+              "text": "How quickly time passes!"
+            },
+            {
+              "key": "C",
+              "text": "What a wonderful party!"
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "6",
+          "num": 6,
+          "points": 1.5,
+          "stem": "Who is looking for Linda?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mary."
+            },
+            {
+              "key": "B",
+              "text": "Steve."
+            },
+            {
+              "key": "C",
+              "text": "Helen."
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "7",
+          "num": 7,
+          "points": 1.5,
+          "stem": "Why does Dave like AI classroom?",
+          "options": [
+            {
+              "key": "A",
+              "text": "It's big and bright."
+            },
+            {
+              "key": "B",
+              "text": "It's easy to get online."
+            },
+            {
+              "key": "C",
+              "text": "It makes learning fun."
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "id": "8",
+          "num": 8,
+          "points": 1.5,
+          "stem": "How much will the man pay for three kilos of apples?",
+          "options": [
+            {
+              "key": "A",
+              "text": "5 yuan."
+            },
+            {
+              "key": "B",
+              "text": "10 yuan."
+            },
+            {
+              "key": "C",
+              "text": "15 yuan."
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "id": "9",
+          "num": 9,
+          "points": 1.5,
+          "stem": "What does the man mean?",
+          "options": [
+            {
+              "key": "A",
+              "text": "They should wait a moment."
+            },
+            {
+              "key": "B",
+              "text": "They can take photos now."
+            },
+            {
+              "key": "C",
+              "text": "They'll stop to have a rest."
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "10",
+          "num": 10,
+          "points": 1.5,
+          "stem": "How has Tony's brother changed?",
+          "options": [
+            {
+              "key": "A",
+              "text": "He became shorter."
+            },
+            {
+              "key": "B",
+              "text": "He became more outgoing."
+            },
+            {
+              "key": "C",
+              "text": "He became quieter."
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "id": "11",
+          "num": 11,
+          "points": 1.5,
+          "stem": "When will the paper plane contest be held?",
+          "options": [
+            {
+              "key": "A",
+              "text": "This Friday morning."
+            },
+            {
+              "key": "B",
+              "text": "This Friday afternoon."
+            },
+            {
+              "key": "C",
+              "text": "This Saturday afternoon."
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "id": "12",
+          "num": 12,
+          "points": 1.5,
+          "stem": "What kind of paper must be used?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The school's A4 paper."
+            },
+            {
+              "key": "B",
+              "text": "Paper with glue and tape."
+            },
+            {
+              "key": "C",
+              "text": "Any colorful paper."
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "13",
+          "num": 13,
+          "points": 1.5,
+          "stem": "How many students can each class enter for the contest?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Two."
+            },
+            {
+              "key": "B",
+              "text": "Three."
+            },
+            {
+              "key": "C",
+              "text": "Four."
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "id": "14",
+          "num": 14,
+          "points": 1.5,
+          "stem": "What are the two speakers mainly talking about?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The rules of a school contest."
+            },
+            {
+              "key": "B",
+              "text": "How to make paper planes."
+            },
+            {
+              "key": "C",
+              "text": "Prizes and practice plans."
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "15",
+          "num": 15,
+          "points": 1.5,
+          "stem": "How does Peter probably feel about the contest?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Bored and upset."
+            },
+            {
+              "key": "B",
+              "text": "Interested but worried."
+            },
+            {
+              "key": "C",
+              "text": "Excited and ready to try."
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "id": "16",
+          "num": 16,
+          "points": 1.5,
+          "stem": "Where does Alice come from?",
+          "options": [
+            {
+              "key": "A",
+              "text": "China."
+            },
+            {
+              "key": "B",
+              "text": "The UK."
+            },
+            {
+              "key": "C",
+              "text": "Canada."
+            }
+          ],
+          "answer": "B"
+        },
+        {
+          "id": "17",
+          "num": 17,
+          "points": 1.5,
+          "stem": "What happened to Alice at lunchtime?",
+          "options": [
+            {
+              "key": "A",
+              "text": "She had a fight with Sofia."
+            },
+            {
+              "key": "B",
+              "text": "She ate too many dumplings."
+            },
+            {
+              "key": "C",
+              "text": "She couldn't use chopsticks well."
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "id": "18",
+          "num": 18,
+          "points": 1.5,
+          "stem": "What is Alice's hobby?",
+          "options": [
+            {
+              "key": "A",
+              "text": "Painting."
+            },
+            {
+              "key": "B",
+              "text": "Flying kites."
+            },
+            {
+              "key": "C",
+              "text": "Playing jianzi."
+            }
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "19",
+          "num": 19,
+          "points": 1.5,
+          "stem": "Which does Alice think is the funniest part?",
+          "options": [
+            {
+              "key": "A",
+              "text": "The Chinese class mistake."
+            },
+            {
+              "key": "B",
+              "text": "The lunch accident."
+            },
+            {
+              "key": "C",
+              "text": "The PE class moment."
+            }
+          ],
+          "answer": "C"
+        },
+        {
+          "id": "20",
+          "num": 20,
+          "points": 1.5,
+          "stem": "What can we know about Alice's life in Jinan?",
+          "options": [
+            {
+              "key": "A",
+              "text": "She has trouble living her life there."
+            },
+            {
+              "key": "B",
+              "text": "She is starting to enjoy her life there."
+            },
+            {
+              "key": "C",
+              "text": "She misses home and wants to leave."
+            }
+          ],
+          "answer": "B"
+        }
+      ]
+    },
     {
       "id": "sec-read-a",
       "title": "第二部分 阅读 · 第一节 A篇",
@@ -8149,5 +8579,7 @@ window.JINAN_PAPERS.push({
         "wordCount": "正文 99 词（不含题目已给出的部分）"
       }
     }
-  ]
+  ],
+  "listeningAudio": "audio/l/jn-9-shizhong-ym1-2026.opus",
+  "listeningDuration": 1007
 });
