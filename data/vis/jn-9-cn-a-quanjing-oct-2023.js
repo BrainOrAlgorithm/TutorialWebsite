@@ -1,1 +1,1 @@
-QCData.vis({"cn9a_quanjing_oct_23_q5":"\u003cimg src=\"assets/papers/jn-9-cn-a-quanjing-oct-2023/q5.png?v=uhd6\" width=\"658\" height=\"917\" alt=\"第5题原卷配图：杭州第19届亚运会会徽“潮涌”主题海报（含扇面、钱塘江、钱江潮头、赛道、互联网符号及亚奥理事会太阳图形）\" loading=\"lazy\" decoding=\"async\"\u003e"},{});
+QCData.vis({"cn9a_quanjing_oct_23_q5":"<img src=\"assets/papers/jn-9-cn-a-quanjing-oct-2023/q5.png?v=uhd6\" width=\"658\" height=\"917\" alt=\"第5题原卷配图：杭州第19届亚运会会徽“潮涌”主题海报（含扇面、钱塘江、钱江潮头、赛道、互联网符号及亚奥理事会太阳图形）\" loading=\"lazy\" decoding=\"async\">"},{});

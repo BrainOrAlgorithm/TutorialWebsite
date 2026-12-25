@@ -2,7 +2,6 @@
 // 命题来源：2026-2027学年九年级英语上册开学摸底卷（山东济南专用 · 人教版）
 // 全卷满分 150 分 / 120 分钟：听力 1–20（30分，含官方听力原文与答案）+ 阅读理解 21–40（40分）+ 阅读七选五 41–45（10分）+ 补全对话 46–50（5分）+ 完形填空 51–65（15分）+ 阅读填空 66–75（15分）+ 情境运用 76–80（10分）+ 作文 81（25分）
 // 配套全套 11 幅纯白底无水印原卷插图（阅读C篇雨燕图、第34题结构图A/B/C、阅读D篇《汤姆·索亚历险记》目录图、阅读填空重阳节插图、情境运用76–80）
-
 window.JINAN_PAPERS = window.JINAN_PAPERS || [];
 window.JINAN_PAPERS.push({
   "id": "jn-9-eng-a-jinan-modi-2026",
@@ -35,8 +34,8 @@ window.JINAN_PAPERS.push({
   "sections": [
     {
       "id": "sec-listening",
-      "title": "第一部分 听力（1–20 题，含官方听力原文与答案，暂无录音）",
-      "subtitle": "共四节20小题，每小题1.5分，满分30分。1–5题听句子选应答语；6–10题每题一段短对话；11–15题围绕Sue海南度假与周末活动的一段长对话（读两遍）；16–20题围绕Warm Home志愿者招募的一篇短文（听两遍）。原卷未附录音音频，已收录全部官方听力原文与答案。",
+      "title": "第一部分 听力",
+      "subtitle": "共四节20小题，每小题1.5分，满分30分。1–5题听句子选应答语；6–10题每题一段短对话；11–15题围绕Sue海南度假与周末活动的一段长对话（读两遍）；16–20题围绕Warm Home志愿者招募的一篇短文（听两遍）。已附原卷真实听力录音、全部官方听力原文与答案，支持拖拽与倍速播放。",
       "type": "mcq",
       "transcript": "第一节 1. Hello, may I speak to Miss Smith please? 2. M: How long have you been a volunteer at the animal hospital? 3. What were you doing when I called you last night? 4. Thanks for your great idea. It worked out fine. 5. What do you think of having a yard sale?\n第二节 6. A: What do you usually have for lunch? B: I often eat rice, vegetables, meat and fish, but I ate some bread today. 7. A: Don't smoke here. Look at that sign. It's against the rules. B: Oh, I'm sorry, I didn't see that. 8. W: Good morning, sir. Can I help you? M: Yes, thank you. I'd like to buy a toy plane for my son. 9. A: Hi, Tom. Have you seen Lucy? B: No, I haven't. But don't worry, Linda. You may ask Sue. 10. A: Sir, what should Mike do now? B: He needs to take the medicine and drink much hot water.\n第三节 M: Hi, Sue. Did you have a good vacation? W: Yes, I did. Thanks. I went to Hainan. M: Oh, Really? How is the weather? W: Not good. It rained every day. M: Oh that's too bad. How was the traffic? W: It was terrible. M: You said you had a good vacation but had an awful time. W: No I didn't. I went shopping every day. The fruits were very nice. M: Weekend is coming. What do you often do on weekends? W: I often surf the Internet. M: Do you read news on the Internet? W: No, I like playing games and listening to music. What about you? M: I often watch TV.\n第四节 Are you looking for a meaningful way to spend your free time? Join us at Warm Home to be a volunteer! We welcome people from 10-55 years of age. You can help children learn to read or write. You can also help to take care of children when their parents are busy. Animal lovers can look after homeless dogs and cats. Hospitals also need volunteers to cheer the sick people up. If you enjoy spending time with old people, you can talk and play games with them at the Old People's Home. Do you love nature? You can teach people how to look after trees and flowers. There is always something for everyone. Every action helps create a better world. Are you ready to join? Please call us at 692-7642, or visit our website: www.volunteer.com.",
       "questions": [
@@ -44,9 +43,18 @@ window.JINAN_PAPERS.push({
           "id": "1",
           "stem": "第一节：听句子，从每题所给的 A、B、C 三个选项中选出恰当的应答语。",
           "options": [
-            { "key": "A", "text": "Good idea." },
-            { "key": "B", "text": "Please hold on." },
-            { "key": "C", "text": "How can I help?" }
+            {
+              "key": "A",
+              "text": "Good idea."
+            },
+            {
+              "key": "B",
+              "text": "Please hold on."
+            },
+            {
+              "key": "C",
+              "text": "How can I help?"
+            }
           ],
           "answer": "B",
           "score": 1.5,
@@ -57,9 +65,18 @@ window.JINAN_PAPERS.push({
           "id": "2",
           "stem": "第一节：听句子，从每题所给的 A、B、C 三个选项中选出恰当的应答语。",
           "options": [
-            { "key": "A", "text": "Since 2023." },
-            { "key": "B", "text": "Every Saturday morning." },
-            { "key": "C", "text": "Last year." }
+            {
+              "key": "A",
+              "text": "Since 2023."
+            },
+            {
+              "key": "B",
+              "text": "Every Saturday morning."
+            },
+            {
+              "key": "C",
+              "text": "Last year."
+            }
           ],
           "answer": "A",
           "score": 1.5,
@@ -70,9 +87,18 @@ window.JINAN_PAPERS.push({
           "id": "3",
           "stem": "第一节：听句子，从每题所给的 A、B、C 三个选项中选出恰当的应答语。",
           "options": [
-            { "key": "A", "text": "I did my homework." },
-            { "key": "B", "text": "I was watching TV." },
-            { "key": "C", "text": "I am sleeping." }
+            {
+              "key": "A",
+              "text": "I did my homework."
+            },
+            {
+              "key": "B",
+              "text": "I was watching TV."
+            },
+            {
+              "key": "C",
+              "text": "I am sleeping."
+            }
           ],
           "answer": "B",
           "score": 1.5,
@@ -83,9 +109,18 @@ window.JINAN_PAPERS.push({
           "id": "4",
           "stem": "第一节：听句子，从每题所给的 A、B、C 三个选项中选出恰当的应答语。",
           "options": [
-            { "key": "A", "text": "I'm sorry." },
-            { "key": "B", "text": "I see." },
-            { "key": "C", "text": "You're welcome." }
+            {
+              "key": "A",
+              "text": "I'm sorry."
+            },
+            {
+              "key": "B",
+              "text": "I see."
+            },
+            {
+              "key": "C",
+              "text": "You're welcome."
+            }
           ],
           "answer": "C",
           "score": 1.5,
@@ -96,9 +131,18 @@ window.JINAN_PAPERS.push({
           "id": "5",
           "stem": "第一节：听句子，从每题所给的 A、B、C 三个选项中选出恰当的应答语。",
           "options": [
-            { "key": "A", "text": "I think so." },
-            { "key": "B", "text": "It is perfect." },
-            { "key": "C", "text": "Tomorrow morning." }
+            {
+              "key": "A",
+              "text": "I think so."
+            },
+            {
+              "key": "B",
+              "text": "It is perfect."
+            },
+            {
+              "key": "C",
+              "text": "Tomorrow morning."
+            }
           ],
           "answer": "B",
           "score": 1.5,
@@ -109,9 +153,18 @@ window.JINAN_PAPERS.push({
           "id": "6",
           "stem": "What did the man have for lunch today?",
           "options": [
-            { "key": "A", "text": "Rice." },
-            { "key": "B", "text": "Fish." },
-            { "key": "C", "text": "Bread." }
+            {
+              "key": "A",
+              "text": "Rice."
+            },
+            {
+              "key": "B",
+              "text": "Fish."
+            },
+            {
+              "key": "C",
+              "text": "Bread."
+            }
           ],
           "answer": "C",
           "score": 1.5,
@@ -122,9 +175,18 @@ window.JINAN_PAPERS.push({
           "id": "7",
           "stem": "What does the sign mean?",
           "options": [
-            { "key": "A", "text": "No parking." },
-            { "key": "B", "text": "No smoking." },
-            { "key": "C", "text": "No shouting." }
+            {
+              "key": "A",
+              "text": "No parking."
+            },
+            {
+              "key": "B",
+              "text": "No smoking."
+            },
+            {
+              "key": "C",
+              "text": "No shouting."
+            }
           ],
           "answer": "B",
           "score": 1.5,
@@ -135,9 +197,18 @@ window.JINAN_PAPERS.push({
           "id": "8",
           "stem": "Where does the conversation probably happen?",
           "options": [
-            { "key": "A", "text": "At home." },
-            { "key": "B", "text": "In a shop." },
-            { "key": "C", "text": "At school." }
+            {
+              "key": "A",
+              "text": "At home."
+            },
+            {
+              "key": "B",
+              "text": "In a shop."
+            },
+            {
+              "key": "C",
+              "text": "At school."
+            }
           ],
           "answer": "B",
           "score": 1.5,
@@ -148,9 +219,18 @@ window.JINAN_PAPERS.push({
           "id": "9",
           "stem": "Who is looking for Lucy?",
           "options": [
-            { "key": "A", "text": "Linda." },
-            { "key": "B", "text": "Sue." },
-            { "key": "C", "text": "Tom." }
+            {
+              "key": "A",
+              "text": "Linda."
+            },
+            {
+              "key": "B",
+              "text": "Sue."
+            },
+            {
+              "key": "C",
+              "text": "Tom."
+            }
           ],
           "answer": "A",
           "score": 1.5,
@@ -161,9 +241,18 @@ window.JINAN_PAPERS.push({
           "id": "10",
           "stem": "Where does the conversation probably take place?",
           "options": [
-            { "key": "A", "text": "In a bank." },
-            { "key": "B", "text": "In a classroom." },
-            { "key": "C", "text": "In a hospital." }
+            {
+              "key": "A",
+              "text": "In a bank."
+            },
+            {
+              "key": "B",
+              "text": "In a classroom."
+            },
+            {
+              "key": "C",
+              "text": "In a hospital."
+            }
           ],
           "answer": "C",
           "score": 1.5,
@@ -174,9 +263,18 @@ window.JINAN_PAPERS.push({
           "id": "11",
           "stem": "Where did Sue go for her vacation?",
           "options": [
-            { "key": "A", "text": "Beijing." },
-            { "key": "B", "text": "Hangzhou." },
-            { "key": "C", "text": "Hainan." }
+            {
+              "key": "A",
+              "text": "Beijing."
+            },
+            {
+              "key": "B",
+              "text": "Hangzhou."
+            },
+            {
+              "key": "C",
+              "text": "Hainan."
+            }
           ],
           "answer": "C",
           "score": 1.5,
@@ -187,9 +285,18 @@ window.JINAN_PAPERS.push({
           "id": "12",
           "stem": "How was the weather?",
           "options": [
-            { "key": "A", "text": "It was sunny." },
-            { "key": "B", "text": "It was rainy." },
-            { "key": "C", "text": "It was windy." }
+            {
+              "key": "A",
+              "text": "It was sunny."
+            },
+            {
+              "key": "B",
+              "text": "It was rainy."
+            },
+            {
+              "key": "C",
+              "text": "It was windy."
+            }
           ],
           "answer": "B",
           "score": 1.5,
@@ -200,9 +307,18 @@ window.JINAN_PAPERS.push({
           "id": "13",
           "stem": "Why did Sue go shopping every day?",
           "options": [
-            { "key": "A", "text": "The fruits were nice there." },
-            { "key": "B", "text": "To make friends there." },
-            { "key": "C", "text": "To buy some books there." }
+            {
+              "key": "A",
+              "text": "The fruits were nice there."
+            },
+            {
+              "key": "B",
+              "text": "To make friends there."
+            },
+            {
+              "key": "C",
+              "text": "To buy some books there."
+            }
           ],
           "answer": "A",
           "score": 1.5,
@@ -213,9 +329,18 @@ window.JINAN_PAPERS.push({
           "id": "14",
           "stem": "What does Tom often do on weekends?",
           "options": [
-            { "key": "A", "text": "Surf the Internet." },
-            { "key": "B", "text": "Watch TV." },
-            { "key": "C", "text": "Go shopping." }
+            {
+              "key": "A",
+              "text": "Surf the Internet."
+            },
+            {
+              "key": "B",
+              "text": "Watch TV."
+            },
+            {
+              "key": "C",
+              "text": "Go shopping."
+            }
           ],
           "answer": "B",
           "score": 1.5,
@@ -226,9 +351,18 @@ window.JINAN_PAPERS.push({
           "id": "15",
           "stem": "What does Sue like to do on the Internet?",
           "options": [
-            { "key": "A", "text": "Watch movies." },
-            { "key": "B", "text": "Read news." },
-            { "key": "C", "text": "Listen to music." }
+            {
+              "key": "A",
+              "text": "Watch movies."
+            },
+            {
+              "key": "B",
+              "text": "Read news."
+            },
+            {
+              "key": "C",
+              "text": "Listen to music."
+            }
           ],
           "answer": "C",
           "score": 1.5,
@@ -239,9 +373,18 @@ window.JINAN_PAPERS.push({
           "id": "16",
           "stem": "Who can volunteer at Warm Home?",
           "options": [
-            { "key": "A", "text": "People aged 8-50." },
-            { "key": "B", "text": "People aged 10-55." },
-            { "key": "C", "text": "People aged 10-65." }
+            {
+              "key": "A",
+              "text": "People aged 8-50."
+            },
+            {
+              "key": "B",
+              "text": "People aged 10-55."
+            },
+            {
+              "key": "C",
+              "text": "People aged 10-65."
+            }
           ],
           "answer": "B",
           "score": 1.5,
@@ -252,9 +395,18 @@ window.JINAN_PAPERS.push({
           "id": "17",
           "stem": "What do hospitals need volunteers to do?",
           "options": [
-            { "key": "A", "text": "Help clean the hospital rooms." },
-            { "key": "B", "text": "Give away toys to sick kids." },
-            { "key": "C", "text": "Cheer the sick people up." }
+            {
+              "key": "A",
+              "text": "Help clean the hospital rooms."
+            },
+            {
+              "key": "B",
+              "text": "Give away toys to sick kids."
+            },
+            {
+              "key": "C",
+              "text": "Cheer the sick people up."
+            }
           ],
           "answer": "C",
           "score": 1.5,
@@ -265,9 +417,18 @@ window.JINAN_PAPERS.push({
           "id": "18",
           "stem": "Where can volunteers play games with old people?",
           "options": [
-            { "key": "A", "text": "At the Old People's Home." },
-            { "key": "B", "text": "At parks." },
-            { "key": "C", "text": "At schools." }
+            {
+              "key": "A",
+              "text": "At the Old People's Home."
+            },
+            {
+              "key": "B",
+              "text": "At parks."
+            },
+            {
+              "key": "C",
+              "text": "At schools."
+            }
           ],
           "answer": "A",
           "score": 1.5,
@@ -278,9 +439,18 @@ window.JINAN_PAPERS.push({
           "id": "19",
           "stem": "What can nature lovers teach people?",
           "options": [
-            { "key": "A", "text": "How to draw plants." },
-            { "key": "B", "text": "How to look after trees and flowers." },
-            { "key": "C", "text": "How to recycle waste things." }
+            {
+              "key": "A",
+              "text": "How to draw plants."
+            },
+            {
+              "key": "B",
+              "text": "How to look after trees and flowers."
+            },
+            {
+              "key": "C",
+              "text": "How to recycle waste things."
+            }
           ],
           "answer": "B",
           "score": 1.5,
@@ -291,16 +461,27 @@ window.JINAN_PAPERS.push({
           "id": "20",
           "stem": "How can you get in touch with Warm Home?",
           "options": [
-            { "key": "A", "text": "Send an email." },
-            { "key": "B", "text": "Visit their office." },
-            { "key": "C", "text": "Call 692-7642." }
+            {
+              "key": "A",
+              "text": "Send an email."
+            },
+            {
+              "key": "B",
+              "text": "Visit their office."
+            },
+            {
+              "key": "C",
+              "text": "Call 692-7642."
+            }
           ],
           "answer": "C",
           "score": 1.5,
           "knowledgePoint": "短文理解 · 联系方式定位",
           "analysis": "短文末尾说明“Please call us at 692-7642, or visit our website: www.volunteer.com.”，可直接拨打电话 692-7642 联系，故选 C。"
         }
-      ]
+      ],
+      "audio": "audio/l/jn-9-eng-a-jinan-modi-2026.opus",
+      "audioDuration": 510
     },
     {
       "id": "sec-read-a",
@@ -319,9 +500,18 @@ window.JINAN_PAPERS.push({
           "id": "21",
           "stem": "Why do most people find it hard to make their travel dream come true?",
           "options": [
-            { "key": "A", "text": "Because they can hardly afford hotels." },
-            { "key": "B", "text": "Because the food is not healthy." },
-            { "key": "C", "text": "Because the cost of travel is high." }
+            {
+              "key": "A",
+              "text": "Because they can hardly afford hotels."
+            },
+            {
+              "key": "B",
+              "text": "Because the food is not healthy."
+            },
+            {
+              "key": "C",
+              "text": "Because the cost of travel is high."
+            }
           ],
           "answer": "C",
           "score": 2,
@@ -332,9 +522,18 @@ window.JINAN_PAPERS.push({
           "id": "22",
           "stem": "What does the underlined word \"<u>**generous**</u>\" mean in Chinese?",
           "options": [
-            { "key": "A", "text": "吝啬的" },
-            { "key": "B", "text": "友善的" },
-            { "key": "C", "text": "慷慨的" }
+            {
+              "key": "A",
+              "text": "吝啬的"
+            },
+            {
+              "key": "B",
+              "text": "友善的"
+            },
+            {
+              "key": "C",
+              "text": "慷慨的"
+            }
           ],
           "answer": "C",
           "score": 2,
@@ -345,9 +544,18 @@ window.JINAN_PAPERS.push({
           "id": "23",
           "stem": "It is known from the passage that Laura and Tanbay paid for their trips by ________.",
           "options": [
-            { "key": "A", "text": "staying in the houses for free" },
-            { "key": "B", "text": "looking after pets for rich house owners" },
-            { "key": "C", "text": "going to Australia and other countries" }
+            {
+              "key": "A",
+              "text": "staying in the houses for free"
+            },
+            {
+              "key": "B",
+              "text": "looking after pets for rich house owners"
+            },
+            {
+              "key": "C",
+              "text": "going to Australia and other countries"
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -358,9 +566,18 @@ window.JINAN_PAPERS.push({
           "id": "24",
           "stem": "According to the passage, Taylor is a photographer who shares her photos ________.",
           "options": [
-            { "key": "A", "text": "on the Internet" },
-            { "key": "B", "text": "during her travel" },
-            { "key": "C", "text": "with hundreds of followers" }
+            {
+              "key": "A",
+              "text": "on the Internet"
+            },
+            {
+              "key": "B",
+              "text": "during her travel"
+            },
+            {
+              "key": "C",
+              "text": "with hundreds of followers"
+            }
           ],
           "answer": "A",
           "score": 2,
@@ -371,9 +588,18 @@ window.JINAN_PAPERS.push({
           "id": "25",
           "stem": "The best word to describe the way of realizing the travel dream is ________.",
           "options": [
-            { "key": "A", "text": "special" },
-            { "key": "B", "text": "creative" },
-            { "key": "C", "text": "rich" }
+            {
+              "key": "A",
+              "text": "special"
+            },
+            {
+              "key": "B",
+              "text": "creative"
+            },
+            {
+              "key": "C",
+              "text": "rich"
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -400,10 +626,22 @@ window.JINAN_PAPERS.push({
           "id": "26",
           "stem": "What does the underlined word \"<u>**consume**</u>\" in Paragraph 1 mean?",
           "options": [
-            { "key": "A", "text": "cook" },
-            { "key": "B", "text": "cut" },
-            { "key": "C", "text": "enjoy" },
-            { "key": "D", "text": "buy" }
+            {
+              "key": "A",
+              "text": "cook"
+            },
+            {
+              "key": "B",
+              "text": "cut"
+            },
+            {
+              "key": "C",
+              "text": "enjoy"
+            },
+            {
+              "key": "D",
+              "text": "buy"
+            }
           ],
           "answer": "C",
           "score": 2,
@@ -414,10 +652,22 @@ window.JINAN_PAPERS.push({
           "id": "27",
           "stem": "Why does the Fox talk to the Bird?",
           "options": [
-            { "key": "A", "text": "He wants the Bird to sing a song." },
-            { "key": "B", "text": "He prepares to make the Bird stop." },
-            { "key": "C", "text": "He needs the Bird to open her mouth." },
-            { "key": "D", "text": "He wants to make friends with the birds." }
+            {
+              "key": "A",
+              "text": "He wants the Bird to sing a song."
+            },
+            {
+              "key": "B",
+              "text": "He prepares to make the Bird stop."
+            },
+            {
+              "key": "C",
+              "text": "He needs the Bird to open her mouth."
+            },
+            {
+              "key": "D",
+              "text": "He wants to make friends with the birds."
+            }
           ],
           "answer": "C",
           "score": 2,
@@ -428,10 +678,22 @@ window.JINAN_PAPERS.push({
           "id": "28",
           "stem": "How does the Bird feel about the words from the Fox?",
           "options": [
-            { "key": "A", "text": "Healthy." },
-            { "key": "B", "text": "Happy." },
-            { "key": "C", "text": "Beautiful." },
-            { "key": "D", "text": "Bored." }
+            {
+              "key": "A",
+              "text": "Healthy."
+            },
+            {
+              "key": "B",
+              "text": "Happy."
+            },
+            {
+              "key": "C",
+              "text": "Beautiful."
+            },
+            {
+              "key": "D",
+              "text": "Bored."
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -442,10 +704,22 @@ window.JINAN_PAPERS.push({
           "id": "29",
           "stem": "What does the Fox really want?",
           "options": [
-            { "key": "A", "text": "The beef." },
-            { "key": "B", "text": "The chance." },
-            { "key": "C", "text": "The instrument." },
-            { "key": "D", "text": "The tree." }
+            {
+              "key": "A",
+              "text": "The beef."
+            },
+            {
+              "key": "B",
+              "text": "The chance."
+            },
+            {
+              "key": "C",
+              "text": "The instrument."
+            },
+            {
+              "key": "D",
+              "text": "The tree."
+            }
           ],
           "answer": "A",
           "score": 2,
@@ -456,10 +730,22 @@ window.JINAN_PAPERS.push({
           "id": "30",
           "stem": "What can we learn from the story?",
           "options": [
-            { "key": "A", "text": "Foxes are smart." },
-            { "key": "B", "text": "Birds enjoy singing." },
-            { "key": "C", "text": "Be careful of nice words." },
-            { "key": "D", "text": "Animals always trust each other." }
+            {
+              "key": "A",
+              "text": "Foxes are smart."
+            },
+            {
+              "key": "B",
+              "text": "Birds enjoy singing."
+            },
+            {
+              "key": "C",
+              "text": "Be careful of nice words."
+            },
+            {
+              "key": "D",
+              "text": "Animals always trust each other."
+            }
           ],
           "answer": "C",
           "score": 2,
@@ -486,9 +772,18 @@ window.JINAN_PAPERS.push({
           "id": "31",
           "stem": "How long can swifts keep away from the ground?",
           "options": [
-            { "key": "A", "text": "2 or 3 hours." },
-            { "key": "B", "text": "48 or 72 hours." },
-            { "key": "C", "text": "2 or 3 weeks." }
+            {
+              "key": "A",
+              "text": "2 or 3 hours."
+            },
+            {
+              "key": "B",
+              "text": "48 or 72 hours."
+            },
+            {
+              "key": "C",
+              "text": "2 or 3 weeks."
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -499,9 +794,18 @@ window.JINAN_PAPERS.push({
           "id": "32",
           "stem": "What makes swifts fly at a high speed?",
           "options": [
-            { "key": "A", "text": "Their special wing shape." },
-            { "key": "B", "text": "Their sticky mouth saliva." },
-            { "key": "C", "text": "Their strong sharp claws." }
+            {
+              "key": "A",
+              "text": "Their special wing shape."
+            },
+            {
+              "key": "B",
+              "text": "Their sticky mouth saliva."
+            },
+            {
+              "key": "C",
+              "text": "Their strong sharp claws."
+            }
           ],
           "answer": "A",
           "score": 2,
@@ -512,9 +816,18 @@ window.JINAN_PAPERS.push({
           "id": "33",
           "stem": "What stops swifts from living on the ground for long?",
           "options": [
-            { "key": "A", "text": "Their feathers." },
-            { "key": "B", "text": "Their short feet." },
-            { "key": "C", "text": "Their strong claws." }
+            {
+              "key": "A",
+              "text": "Their feathers."
+            },
+            {
+              "key": "B",
+              "text": "Their short feet."
+            },
+            {
+              "key": "C",
+              "text": "Their strong claws."
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -525,9 +838,21 @@ window.JINAN_PAPERS.push({
           "id": "34",
           "stem": "How does the passage run? (①stands for Paragraph 1)",
           "options": [
-            { "key": "A", "text": "", "visual": "eng9a_jn_md_26_q34_a" },
-            { "key": "B", "text": "", "visual": "eng9a_jn_md_26_q34_b" },
-            { "key": "C", "text": "", "visual": "eng9a_jn_md_26_q34_c" }
+            {
+              "key": "A",
+              "text": "",
+              "visual": "eng9a_jn_md_26_q34_a"
+            },
+            {
+              "key": "B",
+              "text": "",
+              "visual": "eng9a_jn_md_26_q34_b"
+            },
+            {
+              "key": "C",
+              "text": "",
+              "visual": "eng9a_jn_md_26_q34_c"
+            }
           ],
           "answer": "C",
           "score": 2,
@@ -538,9 +863,18 @@ window.JINAN_PAPERS.push({
           "id": "35",
           "stem": "Why does the writer write this passage?",
           "options": [
-            { "key": "A", "text": "To compare different kinds of birds." },
-            { "key": "B", "text": "To introduce typical features of swifts." },
-            { "key": "C", "text": "To show ways to protect small animals." }
+            {
+              "key": "A",
+              "text": "To compare different kinds of birds."
+            },
+            {
+              "key": "B",
+              "text": "To introduce typical features of swifts."
+            },
+            {
+              "key": "C",
+              "text": "To show ways to protect small animals."
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -565,9 +899,18 @@ window.JINAN_PAPERS.push({
           "id": "36",
           "stem": "What kind of book is The Adventures of Tom Sawyer?",
           "options": [
-            { "key": "A", "text": "A history book." },
-            { "key": "B", "text": "A science book." },
-            { "key": "C", "text": "A children's story." }
+            {
+              "key": "A",
+              "text": "A history book."
+            },
+            {
+              "key": "B",
+              "text": "A science book."
+            },
+            {
+              "key": "C",
+              "text": "A children's story."
+            }
           ],
           "answer": "C",
           "score": 2,
@@ -578,9 +921,18 @@ window.JINAN_PAPERS.push({
           "id": "37",
           "stem": "What do the words in the box mainly tell us?",
           "options": [
-            { "key": "A", "text": "Why Tom hates painting the fence." },
-            { "key": "B", "text": "How Tom gets his apple back from Ben." },
-            { "key": "C", "text": "How Tom tricks his friends into painting the fence." }
+            {
+              "key": "A",
+              "text": "Why Tom hates painting the fence."
+            },
+            {
+              "key": "B",
+              "text": "How Tom gets his apple back from Ben."
+            },
+            {
+              "key": "C",
+              "text": "How Tom tricks his friends into painting the fence."
+            }
           ],
           "answer": "C",
           "score": 2,
@@ -591,9 +943,18 @@ window.JINAN_PAPERS.push({
           "id": "38",
           "stem": "Which chapter are the words in the box taken from?",
           "options": [
-            { "key": "A", "text": "Chapter 2." },
-            { "key": "B", "text": "Chapter 3." },
-            { "key": "C", "text": "Chapter 4." }
+            {
+              "key": "A",
+              "text": "Chapter 2."
+            },
+            {
+              "key": "B",
+              "text": "Chapter 3."
+            },
+            {
+              "key": "C",
+              "text": "Chapter 4."
+            }
           ],
           "answer": "A",
           "score": 2,
@@ -604,9 +965,18 @@ window.JINAN_PAPERS.push({
           "id": "39",
           "stem": "What can we infer about Tom Sawyer from the story?",
           "options": [
-            { "key": "A", "text": "He is always afraid of his aunt Polly." },
-            { "key": "B", "text": "He is clever and good at solving problems." },
-            { "key": "C", "text": "He is so lazy that he can't do any work well." }
+            {
+              "key": "A",
+              "text": "He is always afraid of his aunt Polly."
+            },
+            {
+              "key": "B",
+              "text": "He is clever and good at solving problems."
+            },
+            {
+              "key": "C",
+              "text": "He is so lazy that he can't do any work well."
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -617,9 +987,18 @@ window.JINAN_PAPERS.push({
           "id": "40",
           "stem": "What's the main subject of the book?",
           "options": [
-            { "key": "A", "text": "School life." },
-            { "key": "B", "text": "Growing up." },
-            { "key": "C", "text": "Saying no to bully." }
+            {
+              "key": "A",
+              "text": "School life."
+            },
+            {
+              "key": "B",
+              "text": "Growing up."
+            },
+            {
+              "key": "C",
+              "text": "Saying no to bully."
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -642,13 +1021,34 @@ window.JINAN_PAPERS.push({
         "____45____ If you don't finish your homework at school, think about how much you have left. It's a good idea to make a homework plan, especially when you want to enjoy sports or other activities."
       ],
       "sharedOptions": [
-        { "key": "A", "text": "Be sure you understand the homework." },
-        { "key": "B", "text": "Use some time to do homework at school." },
-        { "key": "C", "text": "It's the best way to review what you have learned in class." },
-        { "key": "D", "text": "Make a plan." },
-        { "key": "E", "text": "Take a break." },
-        { "key": "F", "text": "It's necessary for you to do more homework at home." },
-        { "key": "G", "text": "Stay up to do most homework." }
+        {
+          "key": "A",
+          "text": "Be sure you understand the homework."
+        },
+        {
+          "key": "B",
+          "text": "Use some time to do homework at school."
+        },
+        {
+          "key": "C",
+          "text": "It's the best way to review what you have learned in class."
+        },
+        {
+          "key": "D",
+          "text": "Make a plan."
+        },
+        {
+          "key": "E",
+          "text": "Take a break."
+        },
+        {
+          "key": "F",
+          "text": "It's necessary for you to do more homework at home."
+        },
+        {
+          "key": "G",
+          "text": "Stay up to do most homework."
+        }
       ],
       "questions": [
         {
@@ -718,10 +1118,22 @@ window.JINAN_PAPERS.push({
           "id": "46",
           "stem": "补全第 46 处对话：",
           "options": [
-            { "key": "A", "text": "What's wrong?" },
-            { "key": "B", "text": "How are you?" },
-            { "key": "C", "text": "How's it going?" },
-            { "key": "D", "text": "What about you?" }
+            {
+              "key": "A",
+              "text": "What's wrong?"
+            },
+            {
+              "key": "B",
+              "text": "How are you?"
+            },
+            {
+              "key": "C",
+              "text": "How's it going?"
+            },
+            {
+              "key": "D",
+              "text": "What about you?"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -732,10 +1144,22 @@ window.JINAN_PAPERS.push({
           "id": "47",
           "stem": "补全第 47 处对话：",
           "options": [
-            { "key": "A", "text": "I am sorry." },
-            { "key": "B", "text": "It doesn't matter." },
-            { "key": "C", "text": "With pleasure." },
-            { "key": "D", "text": "That's right." }
+            {
+              "key": "A",
+              "text": "I am sorry."
+            },
+            {
+              "key": "B",
+              "text": "It doesn't matter."
+            },
+            {
+              "key": "C",
+              "text": "With pleasure."
+            },
+            {
+              "key": "D",
+              "text": "That's right."
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -746,10 +1170,22 @@ window.JINAN_PAPERS.push({
           "id": "48",
           "stem": "补全第 48 处对话：",
           "options": [
-            { "key": "A", "text": "Of course." },
-            { "key": "B", "text": "Me, too." },
-            { "key": "C", "text": "I hope not." },
-            { "key": "D", "text": "So do I." }
+            {
+              "key": "A",
+              "text": "Of course."
+            },
+            {
+              "key": "B",
+              "text": "Me, too."
+            },
+            {
+              "key": "C",
+              "text": "I hope not."
+            },
+            {
+              "key": "D",
+              "text": "So do I."
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -760,10 +1196,22 @@ window.JINAN_PAPERS.push({
           "id": "49",
           "stem": "补全第 49 处对话：",
           "options": [
-            { "key": "A", "text": "That's too bad!" },
-            { "key": "B", "text": "I have no idea about it." },
-            { "key": "C", "text": "That's all." },
-            { "key": "D", "text": "You do have a point." }
+            {
+              "key": "A",
+              "text": "That's too bad!"
+            },
+            {
+              "key": "B",
+              "text": "I have no idea about it."
+            },
+            {
+              "key": "C",
+              "text": "That's all."
+            },
+            {
+              "key": "D",
+              "text": "You do have a point."
+            }
           ],
           "answer": "D",
           "score": 1,
@@ -774,10 +1222,22 @@ window.JINAN_PAPERS.push({
           "id": "50",
           "stem": "补全第 50 处对话：",
           "options": [
-            { "key": "A", "text": "That's impossible." },
-            { "key": "B", "text": "Sure." },
-            { "key": "C", "text": "It's hard to say." },
-            { "key": "D", "text": "I disagree." }
+            {
+              "key": "A",
+              "text": "That's impossible."
+            },
+            {
+              "key": "B",
+              "text": "Sure."
+            },
+            {
+              "key": "C",
+              "text": "It's hard to say."
+            },
+            {
+              "key": "D",
+              "text": "I disagree."
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -803,9 +1263,18 @@ window.JINAN_PAPERS.push({
           "id": "51",
           "stem": "51.",
           "options": [
-            { "key": "A", "text": "carving" },
-            { "key": "B", "text": "dancing" },
-            { "key": "C", "text": "reading" }
+            {
+              "key": "A",
+              "text": "carving"
+            },
+            {
+              "key": "B",
+              "text": "dancing"
+            },
+            {
+              "key": "C",
+              "text": "reading"
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -816,9 +1285,18 @@ window.JINAN_PAPERS.push({
           "id": "52",
           "stem": "52.",
           "options": [
-            { "key": "A", "text": "herself" },
-            { "key": "B", "text": "myself" },
-            { "key": "C", "text": "yourself" }
+            {
+              "key": "A",
+              "text": "herself"
+            },
+            {
+              "key": "B",
+              "text": "myself"
+            },
+            {
+              "key": "C",
+              "text": "yourself"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -829,9 +1307,18 @@ window.JINAN_PAPERS.push({
           "id": "53",
           "stem": "53.",
           "options": [
-            { "key": "A", "text": "guiding" },
-            { "key": "B", "text": "following" },
-            { "key": "C", "text": "finding" }
+            {
+              "key": "A",
+              "text": "guiding"
+            },
+            {
+              "key": "B",
+              "text": "following"
+            },
+            {
+              "key": "C",
+              "text": "finding"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -842,9 +1329,18 @@ window.JINAN_PAPERS.push({
           "id": "54",
           "stem": "54.",
           "options": [
-            { "key": "A", "text": "picture" },
-            { "key": "B", "text": "article" },
-            { "key": "C", "text": "character" }
+            {
+              "key": "A",
+              "text": "picture"
+            },
+            {
+              "key": "B",
+              "text": "article"
+            },
+            {
+              "key": "C",
+              "text": "character"
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -855,9 +1351,18 @@ window.JINAN_PAPERS.push({
           "id": "55",
           "stem": "55.",
           "options": [
-            { "key": "A", "text": "put" },
-            { "key": "B", "text": "crashed" },
-            { "key": "C", "text": "developed" }
+            {
+              "key": "A",
+              "text": "put"
+            },
+            {
+              "key": "B",
+              "text": "crashed"
+            },
+            {
+              "key": "C",
+              "text": "developed"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -868,9 +1373,18 @@ window.JINAN_PAPERS.push({
           "id": "56",
           "stem": "56.",
           "options": [
-            { "key": "A", "text": "modern" },
-            { "key": "B", "text": "crowded" },
-            { "key": "C", "text": "faraway" }
+            {
+              "key": "A",
+              "text": "modern"
+            },
+            {
+              "key": "B",
+              "text": "crowded"
+            },
+            {
+              "key": "C",
+              "text": "faraway"
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -881,9 +1395,18 @@ window.JINAN_PAPERS.push({
           "id": "57",
           "stem": "57.",
           "options": [
-            { "key": "A", "text": "chances" },
-            { "key": "B", "text": "developed" },
-            { "key": "C", "text": "troubles" }
+            {
+              "key": "A",
+              "text": "chances"
+            },
+            {
+              "key": "B",
+              "text": "developed"
+            },
+            {
+              "key": "C",
+              "text": "troubles"
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -894,9 +1417,18 @@ window.JINAN_PAPERS.push({
           "id": "58",
           "stem": "58.",
           "options": [
-            { "key": "A", "text": "relax" },
-            { "key": "B", "text": "survive" },
-            { "key": "C", "text": "hide" }
+            {
+              "key": "A",
+              "text": "relax"
+            },
+            {
+              "key": "B",
+              "text": "survive"
+            },
+            {
+              "key": "C",
+              "text": "hide"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -907,9 +1439,18 @@ window.JINAN_PAPERS.push({
           "id": "59",
           "stem": "59.",
           "options": [
-            { "key": "A", "text": "tools" },
-            { "key": "B", "text": "books" },
-            { "key": "C", "text": "gifts" }
+            {
+              "key": "A",
+              "text": "tools"
+            },
+            {
+              "key": "B",
+              "text": "books"
+            },
+            {
+              "key": "C",
+              "text": "gifts"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -920,9 +1461,18 @@ window.JINAN_PAPERS.push({
           "id": "60",
           "stem": "60.",
           "options": [
-            { "key": "A", "text": "if" },
-            { "key": "B", "text": "because" },
-            { "key": "C", "text": "though" }
+            {
+              "key": "A",
+              "text": "if"
+            },
+            {
+              "key": "B",
+              "text": "because"
+            },
+            {
+              "key": "C",
+              "text": "though"
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -933,9 +1483,18 @@ window.JINAN_PAPERS.push({
           "id": "61",
           "stem": "61.",
           "options": [
-            { "key": "A", "text": "Nearly" },
-            { "key": "B", "text": "Finally" },
-            { "key": "C", "text": "Closely" }
+            {
+              "key": "A",
+              "text": "Nearly"
+            },
+            {
+              "key": "B",
+              "text": "Finally"
+            },
+            {
+              "key": "C",
+              "text": "Closely"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -946,9 +1505,18 @@ window.JINAN_PAPERS.push({
           "id": "62",
           "stem": "62.",
           "options": [
-            { "key": "A", "text": "changed" },
-            { "key": "B", "text": "worried" },
-            { "key": "C", "text": "moved" }
+            {
+              "key": "A",
+              "text": "changed"
+            },
+            {
+              "key": "B",
+              "text": "worried"
+            },
+            {
+              "key": "C",
+              "text": "moved"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -959,9 +1527,18 @@ window.JINAN_PAPERS.push({
           "id": "63",
           "stem": "63.",
           "options": [
-            { "key": "A", "text": "wished" },
-            { "key": "B", "text": "ordered" },
-            { "key": "C", "text": "encouraged" }
+            {
+              "key": "A",
+              "text": "wished"
+            },
+            {
+              "key": "B",
+              "text": "ordered"
+            },
+            {
+              "key": "C",
+              "text": "encouraged"
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -972,9 +1549,18 @@ window.JINAN_PAPERS.push({
           "id": "64",
           "stem": "64.",
           "options": [
-            { "key": "A", "text": "avoided" },
-            { "key": "B", "text": "remembered" },
-            { "key": "C", "text": "invited" }
+            {
+              "key": "A",
+              "text": "avoided"
+            },
+            {
+              "key": "B",
+              "text": "remembered"
+            },
+            {
+              "key": "C",
+              "text": "invited"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -985,9 +1571,18 @@ window.JINAN_PAPERS.push({
           "id": "65",
           "stem": "65.",
           "options": [
-            { "key": "A", "text": "strong" },
-            { "key": "B", "text": "lazy" },
-            { "key": "C", "text": "caring" }
+            {
+              "key": "A",
+              "text": "strong"
+            },
+            {
+              "key": "B",
+              "text": "lazy"
+            },
+            {
+              "key": "C",
+              "text": "caring"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -1014,7 +1609,9 @@ window.JINAN_PAPERS.push({
           "id": "66",
           "stem": "People ______ (celebrate) the festival since the Tang Dynasty by climbing mountains, drinking chrysanthemum wine (菊花酒) or wearing zhuyu (茱萸).",
           "answer": "have celebrated",
-          "accept": ["have celebrated"],
+          "accept": [
+            "have celebrated"
+          ],
           "score": 1.5,
           "knowledgePoint": "动词时态 · 现在完成时（since 引导时间状语）",
           "analysis": "由时间状语“since the Tang Dynasty（自唐朝以来）”可知须用现在完成时，主语 People 为复数概念，故填 have celebrated。"
@@ -1023,7 +1620,9 @@ window.JINAN_PAPERS.push({
           "id": "67",
           "stem": "The ______ (reason) for these things are told in a beautiful story about a brave young man, Heng Jing.",
           "answer": "reasons",
-          "accept": ["reasons"],
+          "accept": [
+            "reasons"
+          ],
           "score": 1.5,
           "knowledgePoint": "名词单复数 · 主谓一致",
           "analysis": "句子谓语动词为复数形式 are told，且修饰 these things，主语名词 reason 须用复数形式 reasons。"
@@ -1032,7 +1631,9 @@ window.JINAN_PAPERS.push({
           "id": "68",
           "stem": "About 2,000 years ago, in the River Ru there lived ______ devil (魔鬼).",
           "answer": "a",
-          "accept": ["a"],
+          "accept": [
+            "a"
+          ],
           "score": 1.5,
           "knowledgePoint": "冠词用法 · 不定冠词表泛指",
           "analysis": "此处首次提及“一个魔鬼”，表泛指，单数可数名词 devil 以辅音音素 /d/ 开头，故填不定冠词 a。"
@@ -1041,7 +1642,9 @@ window.JINAN_PAPERS.push({
           "id": "69",
           "stem": "He went deep into the mountains to study kung fu and made ______ (he) strong.",
           "answer": "himself",
-          "accept": ["himself"],
+          "accept": [
+            "himself"
+          ],
           "score": 1.5,
           "knowledgePoint": "代词转换 · 反身代词作宾语",
           "analysis": "主语与宾语指代同一人恒景，意为“使他自己变得强壮”，应将主格 he 变为反身代词 himself。"
@@ -1050,7 +1653,9 @@ window.JINAN_PAPERS.push({
           "id": "70",
           "stem": "He ______ (lead) the people from his village up a mountain.",
           "answer": "led",
-          "accept": ["led"],
+          "accept": [
+            "led"
+          ],
           "score": 1.5,
           "knowledgePoint": "动词时态 · 一般过去时（不规则变化）",
           "analysis": "本段叙述约两千年前的民间传说，全文故事用一般过去时，不规则动词 lead 的过去式为 led。"
@@ -1059,7 +1664,9 @@ window.JINAN_PAPERS.push({
           "id": "71",
           "stem": "He asked them ______ (carry) zhuyu and drink some chrysanthemum wine.",
           "answer": "to carry",
-          "accept": ["to carry"],
+          "accept": [
+            "to carry"
+          ],
           "score": 1.5,
           "knowledgePoint": "非谓语动词 · ask sb. to do sth.",
           "analysis": "固定搭配 ask sb. to do sth. 表示“要求/让某人做某事”，故此处填入动词不定式 to carry。"
@@ -1068,7 +1675,9 @@ window.JINAN_PAPERS.push({
           "id": "72",
           "stem": "And ______ (final), Heng Jing killed the devil.",
           "answer": "finally",
-          "accept": ["finally"],
+          "accept": [
+            "finally"
+          ],
           "score": 1.5,
           "knowledgePoint": "词性转换 · 副词修饰整个句子",
           "analysis": "此处位于逗号前作状语修饰整个句子，意为“最终”，应将形容词 final 变为副词 finally。"
@@ -1077,7 +1686,9 @@ window.JINAN_PAPERS.push({
           "id": "73",
           "stem": "The whole village celebrated, ______ they were saved by the brave young man.",
           "answer": "because",
-          "accept": ["because"],
+          "accept": [
+            "because"
+          ],
           "score": 1.5,
           "knowledgePoint": "连词用法 · 原因状语从句",
           "analysis": "全村人庆祝是因为他们被勇敢的恒景救了下来，前后句为因果关系（前果后因），故填连词 because。"
@@ -1086,7 +1697,9 @@ window.JINAN_PAPERS.push({
           "id": "74",
           "stem": "It's a day to show respect for elderly people and wish them a much ______ (long) and healthier life.",
           "answer": "longer",
-          "accept": ["longer"],
+          "accept": [
+            "longer"
+          ],
           "score": 1.5,
           "knowledgePoint": "形容词比较级 · much 修饰比较级与并列结构",
           "analysis": "空前有修饰比较级的副词 much，且与后文 and healthier 构成并列，故填 long 的比较级 longer。"
@@ -1095,7 +1708,9 @@ window.JINAN_PAPERS.push({
           "id": "75",
           "stem": "Respecting elderly people can be shown not only ______ this special day but also in daily life.",
           "answer": "on",
-          "accept": ["on"],
+          "accept": [
+            "on"
+          ],
           "score": 1.5,
           "knowledgePoint": "时间介词 · 具体某一天用 on",
           "analysis": "表示“在具体某一天（this special day）”，英文中必须使用时间介词 on。"
@@ -1218,5 +1833,7 @@ window.JINAN_PAPERS.push({
       "passage": "81. 假设你是张伟，你的英国笔友弗兰克（Frank）来信告诉你，他因长时间打游戏与父母发生了争吵，他现在很难过。请你根据以下要点及要求，给他写一封英文回信。\n\n要点：\n1. 长时间打游戏是错的，父母是对的；\n2. 打游戏浪费时间，伤害眼睛，不利于学习；\n3. 理解尊重父母，与他们好好相处；\n4. 向父母道歉，与他们沟通；\n5. 不打游戏，努力学习，帮父母做家务。\n\n要求：\n1. 必须包括以上所有要点，并可适当发挥；\n2. 词数 80 左右。",
       "modelEssay": "Dear Frank,\n\nI'm sorry to hear that you argued with your parents.\n\nIn my opinion, playing games for too long is wrong and your parents are right. It wastes time, hurts your eyes and is bad for your study. You should understand and respect your parents' love for you. Why not say sorry to them and have a good talk? Also, you can stop playing games, study harder and help with housework.\n\nI hope you can get along well with your parents soon. Everything will be fine!\n\nYours,\nZhang Wei"
     }
-  ]
+  ],
+  "listeningAudio": "audio/l/jn-9-eng-a-jinan-modi-2026.opus",
+  "listeningDuration": 510
 });

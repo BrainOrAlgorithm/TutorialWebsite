@@ -92,6 +92,7 @@ const index = all.map((p) => {
     + (secs.some((s) => (s.translation || []).length) ? "t" : "")                         // 逐句翻译
     + (secs.some((s) => (s.translation || []).some((x) => (x.grammar || []).length)) ? "g" : "")
     + (secs.some((s) => s.writingGuide) ? "w" : "")
+    + (p.listeningAudio || secs.some((s) => s.audio) ? "l" : "")                         // 原卷真实听力录音
     + (secs.some((s) => (s.questions || []).some((q) => String(q.answer || "").trim() === "" && s.type !== "writing" && q.mode !== "draw")) ? "p" : "");
   m.src = src; m.v = hash(body + visJS); if (visJS) m.vis = 1;
   T.tagPaper(p).forEach((r) => bank.push([p.id, ...r]));

@@ -20,7 +20,7 @@ window.JINAN_PAPERS.push({
       "id": "sec-0",
       "title": "I. 听力测试（1–20 题）",
       "type": "mcq",
-      "subtitle": "共20小题，每小题1.5分，满分30分。1–5 题选出所听到的句子；6–15 题听对话回答问题；16–20 题听短文回答问题。本站暂未附录音。",
+      "subtitle": "共20小题，每小题1.5分，满分30分。1–5 题选出所听到的句子；6–15 题听对话回答问题；16–20 题听短文回答问题。已附原卷真实听力录音，支持倍速与拖拽播放。",
       "questions": [
         {
           "id": "1",
@@ -664,7 +664,9 @@ window.JINAN_PAPERS.push({
           "lunchtime 午餐时间"
         ],
         "tips": "听前抓紧 40 秒读题时间：划出题干中的否定词、时间限定（last Sunday / now / in the end）、楼层序数词（second floor）和近似选项（baseball/basketball、answer/ask）。"
-      }
+      },
+      "audio": "audio/l/jn-9-eng-b-changqing-mock2-2025.opus",
+      "audioDuration": 734
     },
     {
       "id": "sec-1-g0",
@@ -5989,5 +5991,7 @@ window.JINAN_PAPERS.push({
         "tips": "注意不可数名词 food、paper、waste 不能加 -s；remember to do 与 before doing 搭配要准确；卷面整洁无涂改可避免扣 1–2 分卷面分。"
       }
     }
-  ]
+  ],
+  "listeningAudio": "audio/l/jn-9-eng-b-changqing-mock2-2025.opus",
+  "listeningDuration": 734
 });

@@ -21,7 +21,7 @@ window.JINAN_PAPERS.push({
       "id": "sec-0",
       "title": "I. 听力测试（1–20 题）",
       "type": "mcq",
-      "subtitle": "共20小题，每小题1.5分，满分30分。1–5 题选出所听到的句子；6–20 题听对话或短文回答问题。本站暂未附录音。",
+      "subtitle": "共20小题，每小题1.5分，满分30分。1–5 题选出所听到的句子；6–20 题听对话或短文回答问题。已附原卷真实听力录音，支持倍速与拖拽播放。",
       "questions": [
         {
           "id": "1",
@@ -662,7 +662,9 @@ window.JINAN_PAPERS.push({
           "dislike 不喜欢"
         ],
         "tips": "听力中第一次出现的人名、数字往往是干扰项；数字题注意换算和累加；回答原因题时同时确认“是谁”的原因。"
-      }
+      },
+      "audio": "audio/l/jn-9-eng-b-licheng-mock2-2025.opus",
+      "audioDuration": 787
     },
     {
       "id": "sec-1-g0",
@@ -8037,5 +8039,7 @@ window.JINAN_PAPERS.push({
         "tips": "活动记叙文的经过要“按时间走”：出发 → 途中 → 结束，每个环节一句话，再配一个细节（风景、故事、困难）。感受不要只写 happy，要说清这次活动让你收获了什么、对黄河有什么新的认识。正文以 90–110 词为宜（标题不计入）。"
       }
     }
-  ]
+  ],
+  "listeningAudio": "audio/l/jn-9-eng-b-licheng-mock2-2025.opus",
+  "listeningDuration": 787
 });

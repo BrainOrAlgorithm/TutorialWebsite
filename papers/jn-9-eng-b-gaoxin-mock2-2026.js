@@ -20,7 +20,7 @@ window.JINAN_PAPERS.push({
       "id": "sec-0",
       "title": "I. 听力测试（1–20 题）",
       "type": "mcq",
-      "subtitle": "共20小题，每小题1.5分，满分30分。1–5 题选出所听到的句子；6–15 题听对话回答问题；16–20 题听短文回答问题。本卷未附录音、听力原文与官方答案，本部分暂不判分，可用于听前预测练习。",
+      "subtitle": "共20小题，每小题1.5分，满分30分。1–5 题选出所听到的句子；6–15 题听对话回答问题；16–20 题听短文回答问题。已附原卷真实听力录音、逐句听力原文及逐题核定答案解析，支持拖拽与倍速播放。",
       "questions": [
         {
           "id": "1",
@@ -39,10 +39,10 @@ window.JINAN_PAPERS.push({
               "text": "Sad movies make me cry."
             }
           ],
-          "answer": "",
+          "answer": "C",
           "score": 1.5,
           "knowledgePoint": "听辨句子 · 主语与核心动词短语",
-          "analysis": "**① 读题预测**：本题要求选出所听到的句子。三个句子完全不同：A 项主语 He + 过去式 climbed over（爬过），B 项 It's time to ...（该……了），C 项主语 Sad movies + make me cry（让我哭）。\n**② 听音要点**：先抓句首：He、It's 还是 Sad movies；再用核心动词短语确认：climbed over the wall / have breakfast / make me cry。climbed 的词尾 -ed 读音很轻，要连同 over the wall 一起听。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "录音朗读的句子为“Sad movies make me cry.”（悲伤的电影让我哭泣），与 C 项完全一致，故选 C。",
           "handout": {
             "core": "整句辨听：句首主语 + 核心动词短语两处对上即可。",
             "trap": "climbed 中的 b 不发音，读作 /klaɪmd/，不要因为陌生读音而犹豫。",
@@ -70,10 +70,10 @@ window.JINAN_PAPERS.push({
               "text": "Let's have some juice."
             }
           ],
-          "answer": "",
+          "answer": "A",
           "score": 1.5,
           "knowledgePoint": "听辨句子 · 祈使句的三种形式",
-          "analysis": "**① 读题预测**：三个选项都是祈使句，但开头不同：A 项否定祈使句 Don't be ...（别……），B 项动词原形开头 Open the door, please.（请开门），C 项 Let's ...（我们……吧）。\n**② 听音要点**：重点听句首第一个词：Don't、Open 还是 Let's；再用后面的关键词确认：shy in public（在公共场合害羞）/ the door / some juice。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "录音朗读的句子为“Don't be shy in public.”（在公共场合不要害羞），与 A 项完全一致，故选 A。",
           "handout": {
             "core": "祈使句看句首：Don't / 动词原形 / Let's。",
             "trap": "Don't be 和 Open 开头读音差别大，但 Let's 的 /s/ 很轻，要靠后面的 have some juice 确认。",
@@ -101,10 +101,10 @@ window.JINAN_PAPERS.push({
               "text": "Can I have your attention please?"
             }
           ],
-          "answer": "",
+          "answer": "B",
           "score": 1.5,
           "knowledgePoint": "听辨句子 · 一般疑问句的句首助动词",
-          "analysis": "**① 读题预测**：三个选项都是一般疑问句，区别在句首：A 项 Did you ...（过去时，带 yesterday），B 项 Is there anything wrong with ...（……有什么问题吗），C 项 Can I have your attention ...（请大家注意）。\n**② 听音要点**：抓句首助动词 Did / Is there / Can I，再用句尾信息确认：yesterday、with me、please。enjoy yourselves 意为“玩得开心”，yourselves 是复数反身代词。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "录音朗读的句子为“Is there anything wrong with me?”（我有什么问题吗？），与 B 项完全一致，故选 B。",
           "handout": {
             "core": "一般疑问句先听句首：Did / Is there / Can。",
             "trap": "Can I have your attention, please? 是广播、讲话开头的常用语“请注意”，不是“我能拿走你的注意力吗”。",
@@ -132,10 +132,10 @@ window.JINAN_PAPERS.push({
               "text": "Who does this scarf belong to?"
             }
           ],
-          "answer": "",
+          "answer": "A",
           "score": 1.5,
           "knowledgePoint": "听辨句子 · 特殊疑问词",
-          "analysis": "**① 读题预测**：三个选项都是问句，开头的疑问词不同：A 项 Why not ...?（为什么不……，表建议），B 项 How do you ...?（你怎样……），C 项 Who does ... belong to?（……是谁的）。\n**② 听音要点**：第一个词就是区分点：Why、How 还是 Who。Why not 后面直接接动词原形 enjoy；belong to 意为“属于”，听到 scarf（围巾）和 belong to 也可确认 C。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "录音朗读的句子为“Why not enjoy the sunshine?”（为什么不享受一下阳光呢？），与 A 项完全一致，故选 A。",
           "handout": {
             "core": "特殊疑问句听开头的疑问词。",
             "trap": "Who 与 How 开头都是 /h/ 音，要听清后面的元音 /uː/ 与 /aʊ/。",
@@ -164,10 +164,10 @@ window.JINAN_PAPERS.push({
               "text": "I haven't finished my homework."
             }
           ],
-          "answer": "",
+          "answer": "A",
           "score": 1.5,
           "knowledgePoint": "听辨句子 · 否定缩写与时态",
-          "analysis": "**① 读题预测**：三个选项都是否定句，主语和时态都不同：A 项 The little boy isn't ...（一般现在时），B 项 She didn't ...（一般过去时），C 项 I haven't finished ...（现在完成时）。\n**② 听音要点**：先听主语 The little boy / She / I，再抓否定缩写 isn't / didn't / haven't，最后用宾语确认：late for school、the competition、my homework。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "录音朗读的句子为“The little boy isn't late for school.”（这个小男孩上学没有迟到），与 A 项完全一致，故选 A。",
           "handout": {
             "core": "否定句辨听：主语 + 否定缩写（isn't / didn't / haven't）。",
             "trap": "didn't 与 haven't 读音都短，要配合后面的 win（原形）和 finished（过去分词）判断。",
@@ -195,10 +195,10 @@ window.JINAN_PAPERS.push({
               "text": "Fruit and vegetables."
             }
           ],
-          "answer": "",
+          "answer": "C",
           "score": 1.5,
           "knowledgePoint": "短对话 · 细节（饮食选择）",
-          "analysis": "**① 读题预测**：问女士今晚想吃什么。A、B 两项都有 beef（牛肉），说明对话里可能出现多种食物，需要分清最后决定吃的是哪两样；C 项是 fruit and vegetables（水果和蔬菜）。\n**② 听音要点**：注意说话人：问的是 the woman，不是男士的建议。留意 but、how about、I'd rather、instead 等改变主意的信号词，以最后确定的两样食物为准。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "女士先让准备给丹尼尔叔叔吃的鱼和鸡肉，被问及自己晚饭想吃什么时明确回答“I don't want meat for supper. Just get me some fruit and vegetables.”（我晚饭不想吃肉，给我拿些水果和蔬菜就行），对应 C 项（Fruit and vegetables.）。",
           "handout": {
             "core": "饮食题：分清“谁想吃”和“最后决定吃什么”。",
             "trap": "男士提出的建议不一定被女士接受，beef 同时出现在 A、B 中，只听到 beef 不能下结论。",
@@ -226,10 +226,10 @@ window.JINAN_PAPERS.push({
               "text": "Upset."
             }
           ],
-          "answer": "",
+          "answer": "C",
           "score": 1.5,
           "knowledgePoint": "短对话 · 推断人物情绪",
-          "analysis": "**① 读题预测**：题干有 probably，说明女孩不会直接说出自己的感受，要根据她讲的事情推断。选项 Sleepy（困倦的）、Excited（兴奋的）、Upset（难过的）分别对应三种不同的经历。\n**② 听音要点**：听女孩遇到了什么事和她的语气：熬夜、睡得晚等对应 sleepy；好消息、要去旅行、得奖等对应 excited；丢东西、考砸、和朋友吵架等对应 upset。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "女孩说自己不想上哈里老师的口语课，原因是“I'm not good at speaking English, and my deskmate always laughs at my pronunciation.”（我不擅长说英语，而且同桌总是嘲笑我的发音），由此可推断她感到沮丧难过，故选 C（Upset.）。",
           "handout": {
             "core": "情绪推断题：事件 + 语气 → 情绪。",
             "trap": "不要只凭一个词判断，要听清事情的结果是好是坏。",
@@ -257,10 +257,10 @@ window.JINAN_PAPERS.push({
               "text": "90 minutes."
             }
           ],
-          "answer": "",
+          "answer": "A",
           "score": 1.5,
           "knowledgePoint": "短对话 · 数字与时长计算",
-          "analysis": "**① 读题预测**：问两人已经等了多久，选项是 30、60、90 分钟，呈 30 分钟递进，很可能需要换算或计算。\n**② 听音要点**：注意时长的不同说法：half an hour = 30 分钟，an hour = 60 分钟，an hour and a half = 90 分钟；如果对话给出开始等待的时刻和现在的时刻，要自己做减法。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "女士说亨利约定 8 点到，但现在已经 8 点半了（“He told me he would be here at 8 o'clock, and it's already half past 8.”），从 8:00 到 8:30 共等了 30 分钟，故选 A（30 minutes.）。",
           "handout": {
             "core": "时长题：边听边记数字，注意 half an hour 等换算。",
             "trap": "对话中出现的第一个数字往往不是答案，可能还要加上“又等了多久”。",
@@ -288,10 +288,10 @@ window.JINAN_PAPERS.push({
               "text": "To look for his bag."
             }
           ],
-          "answer": "",
+          "answer": "C",
           "score": 1.5,
           "knowledgePoint": "短对话 · 打电话的目的",
-          "analysis": "**① 读题预测**：问女士为什么给男士打电话。三个选项：A 项请求搭车（ask for a lift），B 项发出邀请（make an invitation），C 项找他的包（look for his bag）。\n**② 听音要点**：打电话的目的一般在开头几句说明。听表达方式：Could you give me a lift / ride? 对应 A；Would you like to come to ...? 对应 B；Did you see / leave your bag ...? 对应 C。注意 C 项说的是 his bag（他的包）。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "女士 Flora 打电话给 Tom 问道“Did I leave my handbag in your car yesterday?”（我昨天是不是把手提包落在你车里了？），说明她打电话是为了寻找自己的包（原卷 C 项 his 为印刷笔误，实指女士的手提包），A（搭便车）、B（邀请）均未提及，故选 C。",
           "handout": {
             "core": "目的题：抓开头的请求、邀请或询问句型。",
             "trap": "对话里可能同时提到包和搭车，要分清哪一件是她打电话的真正原因。",
@@ -319,10 +319,10 @@ window.JINAN_PAPERS.push({
               "text": "At a birthday party."
             }
           ],
-          "answer": "",
+          "answer": "B",
           "score": 1.5,
           "knowledgePoint": "短对话 · 推断地点",
-          "analysis": "**① 读题预测**：题干有 probably，地点要根据场景词推断。选项：邮局（post office）、面包店（bread shop）、生日聚会（birthday party）。\n**② 听音要点**：抓场景关键词：send a letter / parcel、stamp（邮票）指向邮局；bread、cake、How much 等购物用语指向面包店；Happy birthday、present、make a wish 指向生日聚会。注意“买生日蛋糕”这类信息可能同时涉及两个场景，要看说话人此刻在做什么。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "男士点单“I'd like some bread, two bags of cookies, and that birthday cake.”（我要一些面包、两袋饼干和那个生日蛋糕），店员报出总价“They are 30 dollars in total.”并询问是否需要送货上门，可见两人正身处面包店，故选 B（At a bread shop.）。",
           "handout": {
             "core": "地点题：用场景关键词判断说话人此刻所在的地方。",
             "trap": "提到 birthday 不一定就在生日聚会上，也可能是在店里买蛋糕。",
@@ -350,10 +350,10 @@ window.JINAN_PAPERS.push({
               "text": "A house with only one bathroom."
             }
           ],
-          "answer": "",
+          "answer": "A",
           "score": 1.5,
           "knowledgePoint": "长对话 · 细节（房子的特点）",
-          "analysis": "**① 读题预测**：11–15 题是一段长对话，几个题干都围绕 Susan 看房子展开：房子类型 → 喜欢厨房的哪一点 → 担心什么 → 说话人关系 → 下一步。本题问房子是什么样的：带大花园、两间卧室、只有一个卫生间。\n**② 听音要点**：数量词是区分点：large garden / two bedrooms / only one bathroom。边听边记 bedroom、bathroom 的数量，注意二者读音相近；也要留意 only 表示“只有”，常伴随说话人的抱怨。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "对话中明确提到房子有“three bedrooms and two bathrooms”（三间卧室、两间浴室），排除 B、C；男士接着说“and the garden is very big”（而且花园很大），与 A 项（A house with a large garden.）相符，故选 A。",
           "handout": {
             "core": "看房对话：边听边记房间的数量和特点。",
             "trap": "bedroom 与 bathroom 读音接近，数字 two 也可能对应别的房间。",
@@ -381,10 +381,10 @@ window.JINAN_PAPERS.push({
               "text": "Its fridge."
             }
           ],
-          "answer": "",
+          "answer": "B",
           "score": 1.5,
           "knowledgePoint": "长对话 · 细节（喜欢的原因）",
-          "analysis": "**① 读题预测**：问 Susan 喜欢厨房的哪一点：光线（light）、大小（size）、冰箱（fridge）。\n**② 听音要点**：听到 kitchen 时集中注意力，抓 Susan 的评价词：bright、sunny、lots of light 对应 A；big、large、enough space 对应 B；new fridge 对应 C。要分清是 Susan 说喜欢的，还是另一个人提到的。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "Susan 夸赞光线好（“The light is amazing.”）说的是餐厅（dining room），且厨房目前还没有冰箱（“We only need to buy a fridge.”），排除 A、C；关于厨房她说“the kitchen is pretty big and comfortable. It has so much space.”（厨房很大很舒适，空间非常充足），即喜欢它的大小，故选 B（Its size.）。",
           "handout": {
             "core": "听到 kitchen 后抓 Susan 的评价词。",
             "trap": "对话可能提到厨房的多个方面，题干问的是 Susan 喜欢的那一点。",
@@ -413,10 +413,10 @@ window.JINAN_PAPERS.push({
               "text": "It's far from her workplace."
             }
           ],
-          "answer": "",
+          "answer": "C",
           "score": 1.5,
           "knowledgePoint": "长对话 · 细节（担忧）",
-          "analysis": "**① 读题预测**：问 Susan 对这座房子的担忧：邻居吵（noisy neighbor）、价格太高（price too high）、离工作地点远（far from her workplace）。\n**② 听音要点**：担忧通常跟在 but、I'm worried about、the only problem is 后面。抓关键词：noisy / expensive, cost / far, take a long time to get to work。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "当被问到为何只说“几乎完美”时，Susan 表示担心上下班通勤：“I work far from the house. It takes me at least half an hour on the road to my workplace.”（我上班离这房子很远，去工作地点在路上至少要半小时），且男士后文说房子并不贵，故选 C（It's far from her workplace.）。",
           "handout": {
             "core": "担忧题听 but / worried / problem 之后的内容。",
             "trap": "另一方可能会安慰她“价格不算高”或“邻居很安静”，被否定的内容不是她的担忧。",
@@ -444,10 +444,10 @@ window.JINAN_PAPERS.push({
               "text": "Father and daughter."
             }
           ],
-          "answer": "",
+          "answer": "B",
           "score": 1.5,
           "knowledgePoint": "长对话 · 推断人物关系",
-          "analysis": "**① 读题预测**：问两人最可能的关系：朋友、夫妻、父女。一起看房、商量买房，三种关系都有可能，要靠称呼和谈话内容判断。\n**② 听音要点**：抓称呼：Dad 指向父女；honey、dear 或谈到 our children、our house 指向夫妻；直接叫名字、谈到“你的新家”则多为朋友。还要注意谁来决定、谁付钱等细节。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "两人在商量共同买房，男士提到“Our children will be happy to play around.”（我们的孩子会开心地到处玩耍）和“for our family”（给我们一家人），可明确推断两人是夫妻关系，故选 B（Husband and wife.）。",
           "handout": {
             "core": "关系题：称呼 + 谈话内容（our house / your house）。",
             "trap": "直接叫名字不一定就是朋友，夫妻之间也常互称名字。",
@@ -475,10 +475,10 @@ window.JINAN_PAPERS.push({
               "text": "Ask someone for advice."
             }
           ],
-          "answer": "",
+          "answer": "B",
           "score": 1.5,
           "knowledgePoint": "长对话 · 推断下一步行动",
-          "analysis": "**① 读题预测**：问他们接下来可能做什么：再看更多房子、付钱买下这座房子、向别人征求意见。\n**② 听音要点**：“下一步”题一般听对话最后两三句：Let's look at some other houses 对应 A；Let's take it / pay for it 对应 B；Let's ask ... for advice 对应 C。结合 13 题的担忧来理解他们是否会马上买下。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "男士劝说道“Honestly, I think it would be a pity if we don't buy it.”（老实说，如果不买就太可惜了），Susan 最终同意“OK. Let's decide on it.”（好吧，就定这套了），由此可推断他们接下来会付款买下这套房子，故选 B（Pay for the house.）。",
           "handout": {
             "core": "下一步做什么：重点听对话的最后几句。",
             "trap": "对话中间提到的打算可能被后面的话推翻，以最后的决定为准。",
@@ -506,10 +506,10 @@ window.JINAN_PAPERS.push({
               "text": "Saturday."
             }
           ],
-          "answer": "",
+          "answer": "B",
           "score": 1.5,
           "knowledgePoint": "短文理解 · 细节（时间）",
-          "analysis": "**① 读题预测**：16–20 题是一篇介绍学校社团的短文，题干依次提到读书俱乐部、自行车俱乐部、音乐俱乐部，以及社团数量和获取信息的途径。本题问读书俱乐部的成员在星期几聚会：星期三、星期四、星期六。\n**② 听音要点**：听到 reading club 时立刻注意星期几；要把星期与社团一一对应，其他社团的活动日期可能成为干扰。get together 可能被说成 meet。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "短文介绍读书社团时指出“Every Thursday afternoon, the reading club members gather together to share their ideas on books with each other.”（每周四下午，读书社成员聚在一起互相分享对书籍的想法），故选 B（Thursday.）。",
           "handout": {
             "core": "听到社团名称后，马上记下它对应的星期。",
             "trap": "几个社团的活动日期可能都会提到，不要张冠李戴。",
@@ -538,10 +538,10 @@ window.JINAN_PAPERS.push({
               "text": "Learn to fix the bike."
             }
           ],
-          "answer": "",
+          "answer": "C",
           "score": 1.5,
           "knowledgePoint": "短文理解 · 细节（NOT 题）",
-          "analysis": "**① 读题预测**：问在自行车俱乐部“不能”做什么，是 NOT 题。选项：欣赏美丽的自然风光、锻炼身体、学习修自行车。\n**② 听音要点**：边听边把提到的内容划掉：enjoy nature / beautiful views、exercise / keep fit、fix / repair bikes，三项中没有提到的就是答案。注意 fix 的同义说法 repair。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "关于自行车社团，短文提到“you can not only see the beauty of nature, but can also get some great exercise.”（不仅能欣赏自然之美，还能得到很好的锻炼），分别对应 A、B 两项；全文未提及学习修自行车，故选 C（Learn to fix the bike.）。",
           "handout": {
             "core": "NOT 题：把听到的选项逐一划掉，剩下的就是答案。",
             "trap": "fix 可能被说成 repair，exercise your body 可能被说成 keep fit，同义转述也算提到。",
@@ -569,10 +569,10 @@ window.JINAN_PAPERS.push({
               "text": "To raise money for the school."
             }
           ],
-          "answer": "",
+          "answer": "B",
           "score": 1.5,
           "knowledgePoint": "短文理解 · 细节（目的）",
-          "analysis": "**① 读题预测**：问音乐俱乐部为什么举办公开演出：展示高超的音乐技能、让学生更自信、为学校筹款。\n**② 听音要点**：目的常用 to do、so that、because、in order to 引出。抓关键词：show、skills / confident / raise money。注意区分“演出的结果”和“演出的目的”。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "短文明确指出“In order to build up students' confidence, the music club always gives musical performances in front of the public.”（为了增强学生的自信心，音乐社经常面向公众进行音乐演出），build up students' confidence 与 B 项“To make students more confident.”同义，故选 B。",
           "handout": {
             "core": "目的题听 to do / so that / because 后的内容。",
             "trap": "演出可能确实展示了技能，但题干问的是举办演出的目的。",
@@ -600,10 +600,10 @@ window.JINAN_PAPERS.push({
               "text": "Four."
             }
           ],
-          "answer": "",
+          "answer": "B",
           "score": 1.5,
           "knowledgePoint": "短文理解 · 数量统计",
-          "analysis": "**① 读题预测**：问短文一共提到了几个社团。题干中已经出现读书俱乐部、自行车俱乐部、音乐俱乐部三个，所以答案取决于短文里是否还有别的社团。\n**② 听音要点**：边听边计数：每听到一个 ... club 就记一笔，例如在草稿上写 R、B、M……；注意最后是否补充了其他社团。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "短文具体介绍了读书社（reading club）、自行车社（bicycle club）和音乐社（music club）共 3 个社团，随后说明今天时间有限不再介绍其他社团，故选 B（Three.）。",
           "handout": {
             "core": "数量题：边听边记，不要只凭题干猜。",
             "trap": "题干出现的社团不一定是全部，短文可能还介绍了其他社团。",
@@ -631,10 +631,10 @@ window.JINAN_PAPERS.push({
               "text": "From the notice board."
             }
           ],
-          "answer": "",
+          "answer": "A",
           "score": 1.5,
           "knowledgePoint": "短文理解 · 细节（信息来源）",
-          "analysis": "**① 读题预测**：问学生从哪里可以获得更多社团信息：学校网站、学生中心、布告栏。\n**② 听音要点**：这类信息一般在短文结尾出现，常用 For more information, ...、You can visit / check ... 引出。抓关键词 website / student center / notice board。\n本卷未收录听力原文与官方答案，本题暂不判分。",
+          "analysis": "短文结尾说明“For more information, please go to the school website: www.zhaoyangmiddleschool.com.”（欲了解更多信息，请访问学校网站），对应 A 项（From the school website.），故选 A。",
           "handout": {
             "core": "信息来源题：听结尾的 For more information ...。",
             "trap": "短文中可能提到几个地点，要找与“获取更多信息”对应的那一个。",
@@ -673,7 +673,10 @@ window.JINAN_PAPERS.push({
           "notice board 布告栏"
         ],
         "tips": "听前用 1 分钟浏览题干和选项，圈出差异点；题干有 probably 的是推断题，有 can't / NOT 的要找没有提到的内容；数字题注意 half an hour、an hour and a half 等换算。"
-      }
+      },
+      "audio": "audio/l/jn-9-eng-b-gaoxin-mock2-2026.opus",
+      "audioDuration": 967,
+      "transcript": "第一节（A）听录音，从每组句子中选出一个你所听到的句子。每个句子听一遍。\n1. Sad movies make me cry.\n2. Don't be shy in public.\n3. Is there anything wrong with me?\n4. Why not enjoy the sunshine?\n5. The little boy isn't late for school.\n\n第二节（B）在录音中，你将听到五段对话，每段对话后有一个小题，从每小题 A、B、C 中选出能回答所给问题的正确答案。每段对话听两遍。\n6. W: Please prepare fish and chicken for Uncle Daniel.\n   M: OK. What would you like for dinner? Beef, chicken, or fish?\n   W: I don't want meat for supper. Just get me some fruit and vegetables.\n7. W: I don't want to take Mr. Harry's speaking class.\n   M: Why? It's nice.\n   W: Yeah, but I'm not good at speaking English, and my deskmate always laughs at my pronunciation.\n8. M: I wonder if Henry is coming.\n   W: He told me he would be here at 8 o'clock, and it's already half past 8.\n   M: Perhaps something is wrong with him.\n9. W: Hey, Tom. It's Flora here. Did I leave my handbag in your car yesterday?\n   M: Yeah. I will bring it to you when I go to work tomorrow.\n   W: Thank you so much. Bye.\n10. M: I'd like some bread, two bags of cookies, and that birthday cake.\n    W: OK. They are 30 dollars in total. Do you want me to send the cake to your home?\n    M: No, thanks.\n\n第三节（C）在录音中，你将听到一段对话，对话后有五个小题，从每小题 A、B、C 中选出能回答所给问题的正确答案。对话读两遍。\nM: Do you like this house, Susan?\nW: It's almost perfect. It has three bedrooms and two bathrooms, just like we wanted.\nM: Yes, and the garden is very big. Our children will be happy to play around. Also, there is a very large dining room where we can have big dinners for our family.\nW: Yes, I love the dining room. The light is amazing. And the kitchen is pretty big and comfortable. It has so much space. We only need to buy a fridge.\nM: Well, it sounds like we love the house. So why do you say it's almost perfect?\nW: I'm just a little worried about the way to work from this neighborhood.\nM: What do you mean?\nW: I mean, I work far from the house. It takes me at least half an hour on the road to my workplace.\nM: I understand what you're saying, but this is the nicest house we've looked at, and it's not expensive. Honestly, I think it would be a pity if we don't buy it.\nW: OK. Let's decide on it.\n\n第四节（D）在录音中，你将听到一篇短文，短文后有五个小题，从每小题 A、B、C 中选出能回答所给问题的正确答案。短文听两遍。\nToday, I'd like to tell you a bit about the student clubs in our school.\nLet's begin with our reading club. It was first started in 1968 and has 90 members now. Every Thursday afternoon, the reading club members gather together to share their ideas on books with each other. Anyone is welcome to join and share in the discussion.\nFor those who enjoy outdoor sports, the bicycle club might be a good choice. Trips are usually organized on Wednesdays and last at least two hours. With 50 other members, you can not only see the beauty of nature, but can also get some great exercise.\nIf you are a music lover, you might want to try out our music club. This club has a total of 85 members and usually meets on Saturday. In order to build up students' confidence, the music club always gives musical performances in front of the public.\nThere are many other clubs in our school, but that's all we have time for today. For more information, please go to the school website: www.zhaoyangmiddleschool.com."
     },
     {
       "id": "sec-1-g0",
@@ -8054,5 +8057,7 @@ window.JINAN_PAPERS.push({
         "tips": "观点一定要正面回答话题（有必要 / 没必要），理由用 First / Second / Besides 分层，建议必须针对理由。全文 90–110 词，不要出现真实的人名、校名。"
       }
     }
-  ]
+  ],
+  "listeningAudio": "audio/l/jn-9-eng-b-gaoxin-mock2-2026.opus",
+  "listeningDuration": 967
 });

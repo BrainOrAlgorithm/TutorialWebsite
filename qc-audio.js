@@ -143,6 +143,7 @@
   // 同一个 <audio> 元素依次换源播放：手机浏览器只要第一下是用户点击，后面的句子就能接着自动播放。
   function playSequence(items, opts) {
     stop();
+    try { window.dispatchEvent(new CustomEvent("qc-audio-start")); } catch (e) { /* ignore */ }
     const list = (items || []).filter((x) => x && (x.url || x.text));
     if (!list.length) return false;
     const audio = new Audio();
@@ -190,6 +191,7 @@
     const same = btn && curBtn === btn;
     stop();
     if (same) return;                                   // 再点一次 = 停止
+    try { window.dispatchEvent(new CustomEvent("qc-audio-start")); } catch (e) { /* ignore */ }
     setBtn(btn);
     if (!url) { speakFallback(fallbackText, btn); return; }
     const a = new Audio();
@@ -219,5 +221,10 @@
     else playSentence(b.getAttribute("data-say-s"), b.getAttribute("data-say-p"), b);
   }, true);
 
-  window.QCAudio = { wordUrl, sentenceUrl, playWord, playSentence, playSequence, stopSequence, sequenceActive, stop, wordBtnHTML, sentenceBtnHTML, cleanEn, fnv8, normSentence, slug, wordKeys };
+  function resolveAudioUrl(url) {
+    if (!url) return Promise.reject(new Error("no url"));
+    return needsDecode(url) ? decoded(url) : Promise.resolve(url);
+  }
+
+  window.QCAudio = { wordUrl, sentenceUrl, playWord, playSentence, playSequence, stopSequence, sequenceActive, stop, resolveAudioUrl, wordBtnHTML, sentenceBtnHTML, cleanEn, fnv8, normSentence, slug, wordKeys };
 })();
