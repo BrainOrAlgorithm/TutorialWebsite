@@ -1365,16 +1365,23 @@
     }
     render();
     if (c.wordId) {
-      setTimeout(() => {
+      const centerWordCard = (flash) => {
         const card = document.querySelector(`#vocabView .vb-card[data-vb-id="${CSS.escape(c.wordId)}"]`);
-        if (card) {
-          card.scrollIntoView({ block: "center", behavior: "smooth" });
+        if (!card) return;
+        const r = card.getBoundingClientRect();
+        const y = Math.max(0, r.top + window.scrollY - Math.round((window.innerHeight - Math.min(r.height, window.innerHeight * 0.55)) / 2));
+        window.scrollTo({ top: y, behavior: "instant" });
+        if (flash) {
           card.classList.remove("vb-card-return");
           void card.offsetWidth;
           card.classList.add("vb-card-return");
           setTimeout(() => card.classList.remove("vb-card-return"), 3200);
         }
-      }, 90);
+      };
+      requestAnimationFrame(() => {
+        centerWordCard(true);
+        setTimeout(() => centerWordCard(false), 140);
+      });
     }
   }
 
