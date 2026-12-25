@@ -499,8 +499,171 @@
     return canvas.toDataURL("image/png");
   }
 
-  // ==================== 2) 《飞速进步》专属朋友圈打卡海报（炫耀战报 / 同桌 PK 挑战） ====================
+  // ==================== 2) 《飞速进步》专属朋友圈打卡海报（炫耀战报 / 同桌 PK 挑战 / 金色荣誉证书） ====================
+  const PK_GRADES = ["七年级", "八年级", "九年级"];
+  const PK_SUBS = ["数学", "英语", "物理", "化学", "语文", "历史", "道法", "地理", "生物"];
+  function buildPkUrl(info) {
+    const gi = Math.max(0, PK_GRADES.indexOf(info.grade || "九年级"));
+    const si = Math.max(0, PK_SUBS.indexOf(info.subject || "数学"));
+    const acc = Math.max(0, Math.min(100, Math.round(Number(info.accuracy) || 0)));
+    const st = Math.max(1, Math.min(999, Math.round(Number(info.streak) || 1)));
+    return `${SITE_BASE}#/study?pk=${gi}-${si}-${acc}-${st}`;
+  }
+  function isCertUnlocked(info) {
+    return (Number(info.bestStreak || info.streak) || 0) >= 7
+      || (Number(info.totalQs) || 0) >= 50
+      || (Number(info.coveragePct) || 0) >= 50;
+  }
+
+  function buildHonorCertPosterURL(info) {
+    const W = 1080, H = 1480;
+    const canvas = document.createElement("canvas");
+    canvas.width = W; canvas.height = H;
+    const ctx = canvas.getContext("2d");
+    const fontUi = '"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif';
+    const fontSerif = '"Songti SC","STSong","SimSun",Georgia,serif';
+    const unlocked = isCertUnlocked(info);
+
+    // 皇家深蓝金边底纹
+    const bg = ctx.createLinearGradient(0, 0, W, H);
+    bg.addColorStop(0, "#0b1a38");
+    bg.addColorStop(0.5, "#122952");
+    bg.addColorStop(1, "#09152c");
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, W, H);
+
+    // 外金框 + 内细金线 + 暖象牙证书纸面
+    const pad = 42, cardW = W - pad * 2, cardH = H - 84;
+    roundRect(ctx, pad, 42, cardW, cardH, 28);
+    ctx.fillStyle = "#fdfaf2";
+    ctx.fill();
+    const goldGrad = ctx.createLinearGradient(pad, 42, pad + cardW, 42 + cardH);
+    goldGrad.addColorStop(0, "#e6c36a");
+    goldGrad.addColorStop(0.5, "#b98522");
+    goldGrad.addColorStop(1, "#efd07d");
+    ctx.lineWidth = 6;
+    ctx.strokeStyle = goldGrad;
+    ctx.stroke();
+
+    roundRect(ctx, pad + 20, 62, cardW - 40, cardH - 40, 20);
+    ctx.lineWidth = 1.6;
+    ctx.strokeStyle = "rgba(185,133,34,0.45)";
+    ctx.stroke();
+
+    // 顶部金色勋章徽记
+    const cx = W / 2;
+    ctx.save();
+    ctx.beginPath(); ctx.arc(cx, 168, 58, 0, Math.PI * 2);
+    const medalG = ctx.createLinearGradient(cx - 58, 110, cx + 58, 226);
+    medalG.addColorStop(0, "#f7dc88"); medalG.addColorStop(0.5, "#d49b2a"); medalG.addColorStop(1, "#a97316");
+    ctx.fillStyle = medalG; ctx.fill();
+    ctx.beginPath(); ctx.arc(cx, 168, 46, 0, Math.PI * 2);
+    ctx.lineWidth = 2; ctx.strokeStyle = "rgba(255,255,255,0.75)"; ctx.stroke();
+    ctx.textAlign = "center";
+    ctx.fillStyle = "#ffffff";
+    ctx.font = `800 30px ${fontSerif}`;
+    ctx.fillText("泉城", cx, 164);
+    ctx.font = `700 17px ${fontUi}`;
+    ctx.fillText("HONOR", cx, 190);
+    ctx.restore();
+
+    // 证书主标题
+    ctx.textAlign = "center";
+    ctx.fillStyle = "#8f6211";
+    ctx.font = `700 22px ${fontUi}`;
+    ctx.fillText("QUANCHENG TIKU · JINAN MIDDLE SCHOOL HONORS", cx, 268);
+
+    ctx.fillStyle = "#14264a";
+    ctx.font = `800 60px ${fontSerif}`;
+    ctx.fillText("泉城学霸荣誉证书", cx, 344);
+
+    // 金色分隔装饰线
+    ctx.fillStyle = "#d49b2a";
+    ctx.fillRect(cx - 180, 372, 360, 3);
+
+    // 授予段位称号徽章
+    const rankTitle = info.rankTitle || "Lv.3 稳扎稳打";
+    roundRect(ctx, cx - 220, 404, 440, 62, 31);
+    ctx.fillStyle = "#14264a"; ctx.fill();
+    ctx.lineWidth = 2; ctx.strokeStyle = "#d49b2a"; ctx.stroke();
+    ctx.fillStyle = "#f7dc88";
+    ctx.font = `800 30px ${fontUi}`;
+    ctx.fillText(`★ 授予称号：${rankTitle} ★`, cx, 446);
+
+    // 正文嘉奖词
+    ctx.fillStyle = "#2b364d";
+    ctx.font = `500 27px ${fontUi}`;
+    ctx.fillText(`兹表彰在【泉城题库 · 飞速进步】${info.grade || "初中"}${info.subject || "全科"}自主提分计划中`, cx, 530);
+    ctx.fillText(`坚持每日真题打卡、靶向攻克薄弱考点的泉城优秀学子：`, cx, 574);
+
+    // 四项硬核战绩金框
+    const boxY = 626, boxGap = 20, boxW = Math.floor((cardW - 120 - boxGap * 3) / 4);
+    const kpis = [
+      { v: `${Math.max(1, info.bestStreak || info.streak || 1)}天`, l: "最长连续打卡" },
+      { v: `${Math.max(5, info.totalQs || 5)}题`, l: "累计真题训练" },
+      { v: `${info.coveragePct || 0}%`, l: `${info.subject || "学科"}考点覆盖` },
+      { v: `${info.xp || 100}`, l: "成长荣誉 XP" }
+    ];
+    kpis.forEach((k, i) => {
+      const bx = pad + 60 + i * (boxW + boxGap);
+      roundRect(ctx, bx, boxY, boxW, 152, 18);
+      ctx.fillStyle = "#ffffff"; ctx.fill();
+      ctx.lineWidth = 1.6; ctx.strokeStyle = "#e3cb8f"; ctx.stroke();
+      ctx.textAlign = "center";
+      ctx.fillStyle = "#9c6b12";
+      ctx.font = `800 40px ${fontUi}`;
+      ctx.fillText(k.v, bx + boxW / 2, boxY + 76);
+      ctx.fillStyle = "#5c6475";
+      ctx.font = `600 20px ${fontUi}`;
+      ctx.fillText(k.l, bx + boxW / 2, boxY + 120);
+    });
+
+    // 颁发落款与红色电子印章
+    ctx.textAlign = "left";
+    ctx.fillStyle = "#4c566a";
+    ctx.font = `600 23px ${fontUi}`;
+    ctx.fillText(`颁发机构：泉城题库 · 济南初中真题提分中心`, pad + 72, 868);
+    ctx.fillText(`荣誉编号：QC-${String(info.dateKey || "2026-01-01").replace(/-/g, "")}-${String(Math.max(100, (info.xp || 100) % 999)).padStart(3, "0")}`, pad + 72, 910);
+    ctx.fillText(`颁发日期：${info.dateKey || new Date().toISOString().slice(0, 10)}`, pad + 72, 952);
+
+    // 印章
+    const sx = pad + cardW - 165, sy = 905;
+    ctx.save();
+    ctx.translate(sx, sy); ctx.rotate(-0.16);
+    ctx.beginPath(); ctx.arc(0, 0, 66, 0, Math.PI * 2);
+    ctx.lineWidth = 4; ctx.strokeStyle = "rgba(196,42,42,0.78)"; ctx.stroke();
+    ctx.beginPath(); ctx.arc(0, 0, 56, 0, Math.PI * 2);
+    ctx.lineWidth = 1.5; ctx.strokeStyle = "rgba(196,42,42,0.58)"; ctx.stroke();
+    ctx.textAlign = "center";
+    ctx.fillStyle = "rgba(196,42,42,0.82)";
+    ctx.font = `700 20px ${fontSerif}`;
+    ctx.fillText("泉城题库", 0, -14);
+    ctx.font = `800 26px ${fontSerif}`;
+    ctx.fillText("★", 0, 14);
+    ctx.font = `700 17px ${fontSerif}`;
+    ctx.fillText("飞速进步认证", 0, 38);
+    ctx.restore();
+
+    // 底部二维码区
+    ctx.textAlign = "left";
+    drawFooterQRBlock(ctx, pad + 18, cardW - 36, H - 322, `${SITE_BASE}#/study`, `扫码开启你的【飞速进步】· 连续 7 天解锁专属荣誉证书`);
+
+    // 未解锁时叠加轻柔预览斜印（激发连续打卡解锁动力！）
+    if (!unlocked) {
+      ctx.save();
+      ctx.translate(W / 2, H / 2 - 60);
+      ctx.rotate(-0.34);
+      ctx.textAlign = "center";
+      ctx.fillStyle = "rgba(180, 120, 20, 0.16)";
+      ctx.font = `800 72px ${fontUi}`;
+      ctx.fillText("预览样张 · 达标解锁正式版", 0, 0);
+      ctx.restore();
+    }
+    return canvas.toDataURL("image/png");
+  }
+
   function buildProgressPosterURL(info, style) {
+    if (style === "cert") return buildHonorCertPosterURL(info);
     const isPk = style === "pk";
     const W = 1080, H = 1480;
     const canvas = document.createElement("canvas");
@@ -716,22 +879,35 @@
       y += 156;
     }
 
-    // 底部二维码区（微信长按 2 秒直达泉城题库）
-    drawFooterQRBlock(ctx, pad, cardW, Math.max(y + 10, H - 294), `${SITE_BASE}#/study`, isPk ? "扫码接受挑战 · 测测你的济南真题正确率！" : `济南 ${paperCountLabel()}初中各区真题免费刷 · 含原卷听力`);
+    // 底部二维码区（微信长按 2 秒直达泉城题库；PK 战帖直链自动弹出好友战绩对决！）
+    const qrTarget = isPk ? buildPkUrl(info) : `${SITE_BASE}#/study`;
+    drawFooterQRBlock(ctx, pad, cardW, Math.max(y + 10, H - 294), qrTarget, isPk ? "扫码自动载入我的战绩 · 不服来做这 5 道真题！" : `济南 ${paperCountLabel()}初中各区真题免费刷 · 含原卷听力`);
     return canvas.toDataURL("image/png");
   }
 
-  function openProgressPosterModal(info, onShared) {
+  function openProgressPosterModal(info, onShared, initialStyle) {
     const old = document.getElementById("qcPosterModal");
     if (old) old.remove();
-    let style = "progress";
+    let style = (initialStyle === "pk" || initialStyle === "cert") ? initialStyle : "progress";
+    const certOk = isCertUnlocked(info);
+    const needDays = Math.max(0, 7 - (Number(info.bestStreak || info.streak) || 0));
+    const needQs = Math.max(0, 50 - (Number(info.totalQs) || 0));
     const renderImg = () => buildProgressPosterURL(info, style);
     let url = "";
     try { url = renderImg(); } catch { UI.toast("朋友圈海报生成失败，请重试"); return; }
 
+    const pkUrl = buildPkUrl(info);
     const buildCaption = () => style === "pk"
-      ? `我在【泉城题库 · 飞速进步】刷完今日${info.grade || ""}${info.subject || ""}靶向真题，拿下 ${info.accuracy || 100}% 正确率，已连续进步第 ${Math.max(1, info.streak || 1)} 天！同桌不服长按图片二维码来战 → ${SITE_BASE}#/study`
+      ? `我在【泉城题库 · 飞速进步】刷完今日${info.grade || ""}${info.subject || ""}靶向真题，拿下 ${info.accuracy || 100}% 正确率，已连续进步第 ${Math.max(1, info.streak || 1)} 天！同桌不服长按图片二维码扫码来战 → ${pkUrl}`
+      : style === "cert"
+      ? `荣获【泉城题库 · 飞速进步】「${info.rankTitle || "稳扎稳打"}」荣誉证书！累计刷真题 ${info.totalQs || 5} 题、${info.subject || ""}考点覆盖 ${info.coveragePct || 0}%，长按图里二维码一起冲刺济南中考 → ${SITE_BASE}#/study`
       : `泉城题库【飞速进步】第 ${Math.max(1, info.streak || 1)} 天打卡完成！今日攻克${info.subject || ""}薄弱与高频考点（覆盖率已达 ${info.coveragePct || 0}%），长按图里二维码就能免费刷济南各区初中真题～`;
+
+    const hintHtmlOf = () => style === "cert" && !certOk
+      ? `当前为荣誉证书预览样张：再连续打卡 <b>${needDays} 天</b>（或累计再刷 <b>${needQs} 题</b>）即可解锁无水印正式版！`
+      : style === "pk"
+      ? `同桌微信长按此图二维码 2 秒，将直接弹出你的 <b>${info.accuracy || 100}% 战绩挑战条</b> 并决出胜负！每周分享还领 <b>1 张连签护盾 + 30 XP</b>！`
+      : `保存或分享打卡海报，每周可领 <b>1 张连签护盾</b>（漏打一天不断签）+ <b>30 成长经验</b>！`;
 
     const box = document.createElement("div");
     box.id = "qcPosterModal";
@@ -748,13 +924,14 @@
         <button type="button" class="x-ic" data-ps-close aria-label="关闭"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
       </div>
       <div class="sh-mode-tabs" role="tablist" aria-label="切换海报风格">
-        <button type="button" class="on" data-ps-style="progress">打卡成长战报</button>
-        <button type="button" data-ps-style="pk">同桌 PK 挑战书</button>
+        <button type="button" class="${style === "progress" ? "on" : ""}" data-ps-style="progress">打卡成长战报</button>
+        <button type="button" class="${style === "pk" ? "on" : ""}" data-ps-style="pk">同桌 PK 挑战书</button>
+        <button type="button" class="${style === "cert" ? "on" : ""}" data-ps-style="cert">${certOk ? "金色荣誉证书" : "荣誉证书（预览）"}</button>
       </div>
       <div class="sh-poster-prev"><img id="qcPosterImg" src="${url}" alt="泉城题库飞速进步朋友圈打卡海报" /></div>
-      <div class="sh-qr-hint">保存或分享打卡海报，每周可领 <b>1 张连签护盾</b>（漏打一天不断签）+ <b>30 成长经验</b>！</div>
+      <div class="sh-qr-hint" id="qcPosterHint">${hintHtmlOf()}</div>
       <div class="sh-acts">
-        <a id="qcPosterDl" class="btn btn-primary" href="${url}" download="泉城题库-飞速进步-第${Math.max(1, info.streak || 1)}天.png">保存高清海报发朋友圈</a>
+        <a id="qcPosterDl" class="btn btn-primary" href="${url}" download="泉城题库-飞速进步-${style === "pk" ? "PK挑战" : style === "cert" ? "荣誉证书" : `第${Math.max(1, info.streak || 1)}天`}.png">保存高清海报发朋友圈</a>
         <button type="button" class="btn" data-ps-copy>复制朋友圈配文</button>
         <button type="button" class="btn" data-ps-close>关闭</button>
       </div>
@@ -769,9 +946,10 @@
         style = stBtn.dataset.psStyle;
         box.querySelectorAll("[data-ps-style]").forEach((x) => x.classList.toggle("on", x === stBtn));
         url = renderImg();
-        const img = box.querySelector("#qcPosterImg"), dl = box.querySelector("#qcPosterDl");
+        const img = box.querySelector("#qcPosterImg"), dl = box.querySelector("#qcPosterDl"), hint = box.querySelector("#qcPosterHint");
         if (img) img.src = url;
-        if (dl) { dl.href = url; dl.download = `泉城题库-飞速进步-${style === "pk" ? "PK挑战" : `第${Math.max(1, info.streak || 1)}天`}.png`; }
+        if (hint) hint.innerHTML = hintHtmlOf();
+        if (dl) { dl.href = url; dl.download = `泉城题库-飞速进步-${style === "pk" ? "PK挑战" : style === "cert" ? "荣誉证书" : `第${Math.max(1, info.streak || 1)}天`}.png`; }
         return;
       }
       if (e.target.closest("#qcPosterDl")) { rewardOnce(); return; }

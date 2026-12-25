@@ -2362,3 +2362,43 @@ mark.vb-trace-word { background: var(--mark) !important; color: var(--ink) !impo
   font-size: 13px;
   color: var(--ink);
 }
+.st-pk-banner {
+  margin-bottom: 14px;
+  padding: 14px 18px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, color-mix(in srgb, var(--brand) 12%, var(--card)), color-mix(in srgb, #6366f1 8%, var(--card)));
+  border: 1.5px solid color-mix(in srgb, var(--brand) 34%, transparent);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.st-pk-banner.is-win {
+  background: linear-gradient(135deg, color-mix(in srgb, var(--ok, #0f7a55) 14%, var(--card)), var(--card));
+  border-color: color-mix(in srgb, var(--ok, #0f7a55) 38%, transparent);
+}
+.st-pk-banner.is-lose {
+  background: linear-gradient(135deg, color-mix(in srgb, #d97706 12%, var(--card)), var(--card));
+  border-color: color-mix(in srgb, #d97706 34%, transparent);
+}
+.st-pk-main { display: flex; align-items: flex-start; gap: 12px; flex: 1; min-width: 240px; }
+.st-pk-tag {
+  flex: none;
+  padding: 3px 10px;
+  border-radius: 99px;
+  background: var(--brand);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  margin-top: 2px;
+}
+.st-pk-banner.is-win .st-pk-tag { background: #0f7a55; }
+.st-pk-banner.is-lose .st-pk-tag { background: #d97706; }
+.st-pk-main b { display: block; font-size: 15px; color: var(--ink); line-height: 1.45; }
+.st-pk-main p { margin: 2px 0 0; font-size: 13px; color: var(--ink2); line-height: 1.5; }
+.st-pk-acts { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+@media (max-width: 640px) {
+  .sh-mode-tabs { width: 100%; display: grid; grid-template-columns: repeat(3, 1fr); }
+  .sh-mode-tabs button { padding: 0 6px; font-size: 12.5px; }
+}
