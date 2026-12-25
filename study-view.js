@@ -359,6 +359,7 @@
     const detail = (e && e.detail) || {};
     const records = Array.isArray(detail.records) ? detail.records : [];
     const paper = detail.paper || {};
+    const sub = paper.subject || (records[0] && records[0].subject) || "";
     const now = Date.now();
     const todayKey = dateKeyOf(new Date());
 
@@ -400,7 +401,6 @@
     const ck = getCheckin();
     const prevRec = ck.days[todayKey] || { qCount: 0, correct: 0, subjects: [], dailyDone: false, checked: false, updatedAt: 0 };
     const wasChecked = Boolean(prevRec.checked || prevRec.qCount >= 5);
-    const sub = paper.subject || (records[0] && records[0].subject) || "";
 
     // 去重计数：同一天同一道原题反复核对不重复刷屏虚增题数
     const seenToday = new Set(prevRec.seenIds || []);
@@ -455,6 +455,13 @@
         if (existIdx >= 0) arr[existIdx] = recObj;
         else arr.push(recObj);
         saveLS(KEY_SCORES, arr.slice(-60));
+        // 若正在接受好友 PK 挑战，立即结算 PK 胜负结果！
+        if (S.pkChallenge && (!S.pkChallenge.subject || S.pkChallenge.subject === sub)) {
+          S.pkChallenge.myAcc = recObj.acc;
+          S.pkChallenge.finished = true;
+          const diff = recObj.acc - S.pkChallenge.peerAcc;
+          setTimeout(() => UI.toast(diff > 0 ? `PK 胜利！你以 ${recObj.acc}% 击败同桌的 ${S.pkChallenge.peerAcc}%！` : diff === 0 ? `PK 战平！双双拿下 ${recObj.acc}% 正确率！` : `PK 惜败（${recObj.acc}% vs ${S.pkChallenge.peerAcc}%），再冲一组赢回来！`), 520);
+        }
       }
     }
     window.dispatchEvent(new CustomEvent("qc-study"));
@@ -888,7 +895,8 @@
     memoResult: null,
     heatSelected: "",
     showSchedule: false,
-    gradeSynced: false
+    gradeSynced: false,
+    pkChallenge: null
   };
 
   function stopClock() { if (timerId) { clearInterval(timerId); timerId = 0; } }
@@ -1013,8 +1021,32 @@
     ];
     const selDay = S.heatSelected || ck.todayKey;
     const selRec = (getCheckin().days || {})[selDay];
+    const pk = S.pkChallenge;
+    let pkBannerHTML = "";
+    if (pk) {
+      const done = pk.finished && pk.myAcc !== null;
+      const diff = done ? (pk.myAcc - pk.peerAcc) : 0;
+      const cls = !done ? "" : diff > 0 ? " is-win" : diff === 0 ? " is-draw" : " is-lose";
+      pkBannerHTML = `<div class="st-pk-banner${cls}">
+        <div class="st-pk-main">
+          <span class="st-pk-tag">${done ? (diff > 0 ? "PK 胜利" : diff === 0 ? "旗鼓相当" : "PK 惜败") : "好友 PK 战帖"}</span>
+          <div>
+            <b>${done
+              ? (diff > 0 ? `你以 ${pk.myAcc}% 击败同桌的 ${pk.peerAcc}%（高出 ${diff}%）！` : diff === 0 ? `你与同桌双双拿下 ${pk.myAcc}% 正确率，平分秋色！` : `本次 ${pk.myAcc}% 暂落后同桌 ${pk.peerAcc}%（仅差 ${Math.abs(diff)}%），再来一组反超！`)
+              : `你的同桌刚在【${esc(pk.grade)}${esc(pk.subject)} · 飞速进步】拿下 ${pk.peerAcc}% 正确率（连打 ${pk.peerStreak} 天）！`}</b>
+            <p>${done ? "一键生成「同桌 PK 挑战书」回发朋友圈或微信群，把战帖甩回去！" : "点击右侧立即接受挑战，做完今日靶向 5 题系统自动判定双人 PK 胜负。"}</p>
+          </div>
+        </div>
+        <div class="st-pk-acts">
+          ${done
+            ? `<button type="button" class="btn btn-primary btn-sm" data-st-pk-counter>生成反击 PK 海报 →</button><button type="button" class="btn btn-sm" data-st-start-daily>再刷一组</button>`
+            : `<button type="button" class="btn btn-primary btn-sm" data-st-start-daily>接受挑战 · 立即开刷 →</button>`}
+          <button type="button" class="btn-link" data-st-pk-close>收起</button>
+        </div>
+      </div>`;
+    }
 
-    return `<section class="st-daily-grid">
+    return `${pkBannerHTML}<section class="st-daily-grid">
       <article class="panel st-daily-main">
         <div class="pol-sec-h">
           <div>
@@ -1795,7 +1827,7 @@
         renderAll();
         return;
       }
-      if ("stDailyPoster" in d) {
+      if ("stDailyPoster" in d || "stPkCounter" in d) {
         if (!window.QCShare) return;
         const cfg = getCfg();
         const ck = computeCheckinStats();
@@ -1812,13 +1844,14 @@
           title: `${ck.todayKey} 泉城飞速进步打卡战报`,
           subject: cfg.dailySubject,
           grade: cfg.dailyGrade,
-          accuracy: Math.round((cor / qn) * 100),
+          accuracy: (S.pkChallenge && S.pkChallenge.finished && "stPkCounter" in d) ? S.pkChallenge.myAcc : Math.round((cor / qn) * 100),
           todayQs: qn,
           todayCorrect: cor,
           correct: cor,
           gradable: qn,
           usedMin: Math.max(5, Math.round(qn * 2.5)),
           streak: ck.streak,
+          bestStreak: ck.bestStreak,
           totalDays: ck.totalDays,
           totalQs: ck.totalQs,
           rankTitle: `Lv.${rk.rank.lv} ${rk.rank.name}`,
@@ -1830,9 +1863,10 @@
           masteredTopics: cov.masteredTopics,
           todayTopics: dailyList.map((x) => x.topic),
           week: ck.week
-        }, grantShareReward);
+        }, grantShareReward, "stPkCounter" in d ? "pk" : "progress");
         return;
       }
+      if ("stPkClose" in d) { S.pkChallenge = null; renderAll(); return; }
       if ("mmSub" in d) { S.memoSub = d.mmSub; S.memoIdx = 0; S.memoFlipped = false; S.memoResult = null; renderAll(); return; }
       if ("mmGrade" in d) { S.memoGrade = d.mmGrade; S.memoIdx = 0; S.memoFlipped = false; S.memoResult = null; renderAll(); return; }
       if ("mmFlt" in d) { S.memoFilter = d.mmFlt; S.memoIdx = 0; S.memoFlipped = false; S.memoResult = null; renderAll(); return; }
@@ -2004,6 +2038,21 @@
       const p = new URLSearchParams(queryStr);
       if (p.has("s") && SUBJECTS.includes(p.get("s"))) { S.diagSubject = p.get("s"); S.activeMod = ""; }
       if (p.has("g") && GRADES.includes(p.get("g"))) S.diagGrade = p.get("g");
+      if (p.has("pk")) {
+        const parts = String(p.get("pk") || "").split("-").map((n) => parseInt(n, 10));
+        if (parts.length >= 3 && !parts.some(Number.isNaN)) {
+          const pkG = GRADES[parts[0]] || "九年级";
+          const pkS = SUBJECTS[parts[1]] || "数学";
+          const peerAcc = Math.max(0, Math.min(100, parts[2]));
+          const peerStreak = Math.max(1, Math.min(999, parts[3] || 1));
+          S.pkChallenge = { grade: pkG, subject: pkS, peerAcc, peerStreak, myAcc: null, finished: false };
+          const cfg = getCfg();
+          cfg.dailyGrade = pkG;
+          cfg.dailySubject = pkS;
+          saveCfg(cfg);
+          S.tab = "daily";
+        }
+      }
     }
 
     if (!itemsCache) {
