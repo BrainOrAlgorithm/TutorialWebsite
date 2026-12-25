@@ -1411,7 +1411,7 @@
           <h4>可执行周度提分节奏（站内闭环刷题法）</h4>
           <div class="hs-week-grid">
             <div><b>周一至周四 · 晚间 40 分钟</b><p>围绕 <b>${esc(top1Name)}、${esc(top2Name)}</b> 在 <a href="#/practice?s=${encodeURIComponent(top1Name)}&g=${encodeURIComponent("九年级")}">专项练习</a> 每日精刷 1 组高频薄弱考点（10 题），英语配合 <a href="#/vocab">单词本</a> 每日背 15 个真题高频词。</p></div>
-            <div><b>周五晚 + 周六 · 限时真题实战</b><p>从上方推荐清单中选 2 套 <b>${esc(top1Name)} / ${esc(top3Name)}</b> 真题按中考限时在线作答，提交后逐题看分步精讲并自动收入错题本。</p></div>
+            <div><b>周五晚 + 周六 · 限时真题实战</b><p>从上方推荐清单中选 2 套 <b>${esc(top1Name)} / ${esc(top3Name)}</b> 真题按中考限时在线作答，提交后逐题看分步精讲，并将错题点红圈 ✕ 收入错题本。</p></div>
             <div><b>周日 · 错题清零 + 体育打卡</b><p>打开 <a href="#/wrong">错题本</a> 将本周错题全部“重做过关”，整理易错规律；同步坚持 30 分钟中考体育达标训练，守住 58–60 分满分红利。</p></div>
           </div>
         </div>

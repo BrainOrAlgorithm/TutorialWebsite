@@ -6,6 +6,7 @@
 (function () {
   const PROGRESS_PREFIX = "quancheng_paper_prog_v1_";
   const WRONG_BOOK_KEY = "quancheng_wrong_book_v1";
+  const FAV_Q_KEY = "quancheng_fav_q_v1";
   const PREFS_KEY = "quancheng_exam_prefs_v1";
 
   function loadJSON(key, fallback) {
@@ -74,7 +75,8 @@
 
   const { typo: typoRaw, getPaperProvenance, getSectionVisualId, getQuestionVisualId, getOptionVisualMap, getAnswerVisualId, getIllustrationSVG, getOptionLetter, getOptionBody, getPaperMetaCounts, getShortSectionTitle } = window.QCCore;
 
-  const subjectNow = () => (engineState.paper && engineState.paper.subject) || "";
+  let _subOverride = "";
+  const subjectNow = () => _subOverride || (engineState.paper && engineState.paper.subject) || "";
   const typo = (s, sub) => typoRaw(s, sub || subjectNow());
 
   // 数学、物理题干里的简单分数写成上下结构，变量与点名用数学斜体，与解析里的公式和印刷试卷保持一致
@@ -135,7 +137,12 @@
     return t.replace(/\s{2,}/g, " ").trim() || String(raw || "");
   }
 
-  function renderRichText(str) {
+  function renderRichText(str, sub) {
+    if (sub) {
+      const prev = _subOverride;
+      _subOverride = sub;
+      try { return renderRichText(str); } finally { _subOverride = prev; }
+    }
     if (subjectNow() === "数学" && str != null && String(str).indexOf("$") !== -1) {
       const stash = [];
       const masked = String(str).replace(/\$\$[\s\S]+?\$\$|\$[^$\n]+?\$/g, (m) => {
@@ -460,6 +467,8 @@
     back: svgI('<path d="M15 5l-7 7 7 7"/>', 20),
     check: svgI('<path d="M5 12.5l4.5 4.5L19 7.5"/>', 16),
     cross: svgI('<path d="M6 6l12 12M18 6L6 18"/>', 16),
+    judgeOk: '<svg class="i" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.2 12.6l4.6 4.6L18.8 7.6"/></svg>',
+    judgeBad: '<svg class="i" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.8 6.8l10.4 10.4M17.2 6.8L6.8 17.2"/></svg>',
     star: svgI('<path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.6 9.7l5.8-.8z"/>', 18),
     flag: svgI('<path d="M6 21V4m0 0h11l-2.4 4L17 12H6"/>', 15),
     sheet: svgI('<rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/>', 20),
@@ -566,30 +575,242 @@
     getBridge().onProgressChanged();
   }
 
+  let _wrongActiveCache = null;
+  let _favQIdCache = null;
+
   function getWrongBook() {
     const list = loadJSON(WRONG_BOOK_KEY, []);
     return Array.isArray(list) ? list : [];
   }
 
   function saveWrongBook(list) {
+    _wrongActiveCache = null;
     saveJSON(WRONG_BOOK_KEY, list);
     getBridge().onWrongBookChanged();
+  }
+
+  function isIdInWrongBook(id) {
+    if (!_wrongActiveCache) {
+      _wrongActiveCache = new Set(getWrongBook().filter((it) => !it.ok).map((it) => it.id));
+    }
+    return _wrongActiveCache.has(id);
   }
 
   function removeWrongItem(id) {
     const next = getWrongBook().filter((item) => item.id !== id);
     saveWrongBook(next);
+    const parts = String(id || "").split("::");
+    if (parts.length >= 3) {
+      const pid = parts[0], key = qKey(parts[1], parts.slice(2).join("::"));
+      const saved = loadPaperProgress(pid);
+      if (saved && saved.selfMarks && saved.selfMarks[key] === "wrong") {
+        delete saved.selfMarks[key];
+        saveJSON(getProgressStorageKey(pid), saved);
+      }
+      if (engineState.paper && engineState.paper.id === pid && engineState.selfMarks[key] === "wrong") {
+        delete engineState.selfMarks[key];
+      }
+    }
   }
 
   function clearWrongBook() {
     saveWrongBook([]);
   }
 
-  // 收错题：只收做了但没做对的题（空着的不算错题）；结合艾宾浩斯遗忘曲线（1→3→7→15天）周期巩固，同时广播本次判题结果（qc-graded）
+  function getFavQuestions() {
+    const list = loadJSON(FAV_Q_KEY, []);
+    return Array.isArray(list) ? list : [];
+  }
+
+  function saveFavQuestions(list) {
+    _favQIdCache = null;
+    saveJSON(FAV_Q_KEY, list);
+    window.dispatchEvent(new CustomEvent("qc-favq", { detail: { count: list.length } }));
+  }
+
+  function isIdFavQuestion(id) {
+    if (!_favQIdCache) {
+      _favQIdCache = new Set(getFavQuestions().map((it) => it.id));
+    }
+    return _favQIdCache.has(id);
+  }
+
+  function questionIdentity(paper, sec, q) {
+    const f = q.from || { paperId: paper.id, secId: sec.id, num: q.num };
+    const src = window.QCData.get(f.paperId) || paper;
+    const id = `${f.paperId}::${f.secId}::${f.num}`;
+    const topic = q._zjTopic || (window.QCTopics ? window.QCTopics.tagQuestion(src, sec, q).t : "");
+    return { f, src, id, topic };
+  }
+
+  function buildQuestionSnapshot(paper, sec, q) {
+    const { f, src, id, topic } = questionIdentity(paper, sec, q);
+    return {
+      id,
+      paperId: f.paperId,
+      paperTitle: src.shortTitle || src.title,
+      grade: src.grade || paper.grade || "",
+      subject: src.subject || paper.subject || "",
+      district: src.district || "",
+      year: src.year || "",
+      secId: f.secId,
+      secTitle: getShortSectionTitle(q.from ? q.from.secTitle || sec.title : sec.title),
+      secType: sec.type,
+      qNum: f.num,
+      stem: q.stem,
+      options: q.options || [],
+      answer: q.answer,
+      analysis: q.analysis || "",
+      keyPoint: [q.keyPoint, q.trap].filter(Boolean).join("\n"),
+      topic,
+      visualId: getQuestionVisualId(q.from ? src : paper, sec, q),
+      optionVisuals: getOptionVisualMap(q.from ? src : paper, sec, q)
+    };
+  }
+
+  function isQuestionInWrongBook(paper, sec, q) {
+    return isIdInWrongBook(questionIdentity(paper, sec, q).id);
+  }
+
+  function isFavQuestion(paper, sec, q) {
+    return isIdFavQuestion(questionIdentity(paper, sec, q).id);
+  }
+
+  function toggleFavQuestion(paper, sec, q) {
+    const list = getFavQuestions();
+    const { id } = questionIdentity(paper, sec, q);
+    const idx = list.findIndex((it) => it.id === id);
+    if (idx >= 0) {
+      list.splice(idx, 1);
+      saveFavQuestions(list);
+      UI.toast("已取消收藏本题");
+      return false;
+    }
+    const snap = buildQuestionSnapshot(paper, sec, q);
+    list.unshift(Object.assign(snap, { note: "", addedAt: Date.now() }));
+    saveFavQuestions(list);
+    UI.toast("已收藏本题，可在顶部「收藏」查看");
+    return true;
+  }
+
+  function removeFavQuestion(id) {
+    saveFavQuestions(getFavQuestions().filter((it) => it.id !== id));
+  }
+
+  function updateFavQuestionNote(id, note) {
+    const list = getFavQuestions();
+    const hit = list.find((it) => it.id === id);
+    if (!hit) return;
+    hit.note = String(note || "").trim();
+    saveFavQuestions(list);
+  }
+
+  function clearFavQuestions() {
+    saveFavQuestions([]);
+  }
+
+  // 手动点击红圈 ✕ 才收录错题本（严格遵循：交卷批改不自动塞题，只有主动点红圈 ✕ 才进错题本）
   const SRS_DAYS = [1, 3, 7, 15];
+  function addManualWrong(paper, sec, q) {
+    const list = getWrongBook();
+    const map = new Map(list.map((it) => [it.id, it]));
+    const now = Date.now();
+    const snap = buildQuestionSnapshot(paper, sec, q);
+    const old = map.get(snap.id);
+    const userVal = String(engineState.answers[qKey(sec.id, q.num)] || "").trim();
+    map.set(snap.id, Object.assign(snap, {
+      userWrongAnswer: userVal || "手动标错",
+      stage: 0,
+      nextReviewAt: now + SRS_DAYS[0] * 86400000,
+      wrongCount: !old ? 1 : (old.wrongCount || 1) + (!old.ok && now - (old.addedAt || 0) < 6 * 3600e3 ? 0 : 1),
+      addedAt: now,
+      ok: false,
+      manualAdded: true
+    }));
+    saveWrongBook([...map.values()].sort((a, b) => (b.addedAt || 0) - (a.addedAt || 0)));
+    window.dispatchEvent(new CustomEvent("qc-graded", {
+      detail: {
+        paper,
+        records: [{ id: snap.id, paperId: snap.paperId, secId: snap.secId, qNum: String(snap.qNum), subject: snap.subject, grade: snap.grade, topic: snap.topic, correct: false, partial: false }],
+        isFullSubmit: false,
+        onlySecId: sec.id,
+        selfPaperStats: engineState.submitted ? computePaperStats(paper, engineState.answers) : null
+      }
+    }));
+  }
+
+  function addWrongFromSnapshot(snap) {
+    if (!snap || !snap.id) return false;
+    const map = new Map(getWrongBook().map((it) => [it.id, it]));
+    const now = Date.now();
+    const old = map.get(snap.id);
+    if (old && !old.ok) {
+      map.delete(snap.id);
+      saveWrongBook([...map.values()].sort((a, b) => (b.addedAt || 0) - (a.addedAt || 0)));
+      return false;
+    }
+    map.set(snap.id, Object.assign({}, snap, {
+      userWrongAnswer: (old && old.userWrongAnswer) || "从收藏题库加入",
+      stage: 0,
+      nextReviewAt: now + SRS_DAYS[0] * 86400000,
+      wrongCount: old ? (old.wrongCount || 1) + 1 : 1,
+      addedAt: now,
+      ok: false,
+      manualAdded: true
+    }));
+    saveWrongBook([...map.values()].sort((a, b) => (b.addedAt || 0) - (a.addedAt || 0)));
+    return true;
+  }
+
+  function resolveManualWrong(paper, sec, q, mode) {
+    const { id, f, src, topic } = questionIdentity(paper, sec, q);
+    const list = getWrongBook();
+    const idx = list.findIndex((it) => it.id === id);
+    const now = Date.now();
+    let srsUp = 0, srsDone = 0;
+    if (idx >= 0) {
+      const old = list[idx];
+      if (mode === "remove") {
+        list.splice(idx, 1);
+        saveWrongBook(list);
+      } else if (mode === "right") {
+        const recentUndo = !paper.srsReview && !old.ok && (old.wrongCount || 1) <= 1 && (now - (old.addedAt || 0) < 10 * 60 * 1000);
+        if (recentUndo) {
+          list.splice(idx, 1);
+        } else if (!old.ok) {
+          if (paper.srsReview) {
+            const nextStage = (Number(old.stage) || 0) + 1;
+            old.stage = Math.min(3, nextStage);
+            old.lastReviewedAt = now;
+            if (nextStage >= 3) { old.ok = true; old.okAt = now; old.nextReviewAt = 0; srsDone++; }
+            else { old.nextReviewAt = now + SRS_DAYS[old.stage] * 86400000; srsUp++; }
+          } else {
+            old.stage = 3; old.ok = true; old.okAt = now; old.nextReviewAt = 0;
+          }
+        }
+        saveWrongBook(list);
+      }
+    }
+    if (srsDone || srsUp) {
+      setTimeout(() => UI.toast(srsDone ? "抗遗忘通关毕业！" : "抗遗忘通关，已排入下一巩固周期"), 420);
+    }
+    if (mode === "right") {
+      window.dispatchEvent(new CustomEvent("qc-graded", {
+        detail: {
+          paper,
+          records: [{ id, paperId: f.paperId, secId: f.secId, qNum: String(f.num), subject: src.subject || paper.subject || "", grade: src.grade || paper.grade || "", topic, correct: true, partial: false }],
+          isFullSubmit: false,
+          onlySecId: sec.id,
+          selfPaperStats: engineState.submitted ? computePaperStats(paper, engineState.answers) : null
+        }
+      }));
+    }
+  }
+
+  // 交卷批改 / 核对本大题：仅统计判题广播（驱动薄弱诊断雷达、打卡与成绩走势）并在抗遗忘复习卷中推进已掌握进度，绝不自动向错题本塞入新错题！
   function recordWrongQuestions(paper, onlySecId, onlyNum, isFullSubmit, selfPaperStats) {
     const map = new Map(getWrongBook().map((it) => [it.id, it]));
-    let added = 0, touched = false, srsUp = 0, srsDone = 0;
+    let touched = false, srsUp = 0, srsDone = 0;
     const now = Date.now();
     const graded = [];
     (paper.sections || []).forEach((sec) => {
@@ -599,10 +820,8 @@
         const userVal = String(engineState.answers[qKey(sec.id, q.num)] || "").trim();
         const res = evaluateQuestion(sec, q, userVal);
         if (res.pending || !res.answered) return;
-        const f = q.from || { paperId: paper.id, secId: sec.id, num: q.num };
-        const src = window.QCData.get(f.paperId) || paper;
-        const id = `${f.paperId}::${f.secId}::${f.num}`, old = map.get(id);
-        const topic = q._zjTopic || (window.QCTopics ? window.QCTopics.tagQuestion(src, sec, q).t : "");
+        const { f, src, id, topic } = questionIdentity(paper, sec, q);
+        const old = map.get(id);
         graded.push({
           id,
           paperId: f.paperId,
@@ -614,56 +833,40 @@
           correct: Boolean(res.correct),
           partial: Boolean(res.partial)
         });
-        if (res.correct) {
-          if (old && !old.ok) {
-            const curStage = Number(old.stage) || 0;
-            const isSrsRun = Boolean(paper.srsReview);
-            if (isSrsRun) {
-              const nextStage = curStage + 1;
-              old.stage = Math.min(3, nextStage);
-              old.lastReviewedAt = now;
-              if (nextStage >= 3) {
-                old.ok = true;
-                old.okAt = now;
-                old.nextReviewAt = 0;
-                srsDone++;
-              } else {
-                old.nextReviewAt = now + SRS_DAYS[old.stage] * 86400000;
-                srsUp++;
-              }
-            } else {
-              old.stage = 3;
+        if (res.correct && old && !old.ok) {
+          const curStage = Number(old.stage) || 0;
+          const isSrsRun = Boolean(paper.srsReview);
+          if (isSrsRun) {
+            const nextStage = curStage + 1;
+            old.stage = Math.min(3, nextStage);
+            old.lastReviewedAt = now;
+            if (nextStage >= 3) {
               old.ok = true;
               old.okAt = now;
               old.nextReviewAt = 0;
+              srsDone++;
+            } else {
+              old.nextReviewAt = now + SRS_DAYS[old.stage] * 86400000;
+              srsUp++;
             }
-            touched = true;
+          } else {
+            old.stage = 3;
+            old.ok = true;
+            old.okAt = now;
+            old.nextReviewAt = 0;
           }
-          return;
+          touched = true;
         }
-        map.set(id, {
-          id, paperId: f.paperId, paperTitle: src.shortTitle || src.title, grade: src.grade, subject: src.subject, district: src.district, year: src.year,
-          secId: f.secId, secTitle: getShortSectionTitle(q.from ? q.from.secTitle || sec.title : sec.title), secType: sec.type, qNum: f.num,
-          stem: q.stem, options: q.options || [], answer: q.answer, analysis: q.analysis || "", keyPoint: [q.keyPoint, q.trap].filter(Boolean).join("\n"),
-          topic,
-          userWrongAnswer: userVal || (res.partial ? "自评：对了一部分" : "自评：没做对"),
-          visualId: getQuestionVisualId(q.from ? src : paper, sec, q), optionVisuals: getOptionVisualMap(q.from ? src : paper, sec, q),
-          stage: 0,
-          nextReviewAt: now + SRS_DAYS[0] * 86400000,
-          // 先核对大题、再交卷，是同一次作答，不重复计数
-          wrongCount: !old ? 1 : (old.wrongCount || 1) + (!old.ok && old.userWrongAnswer === (userVal || old.userWrongAnswer) && now - (old.addedAt || 0) < 6 * 3600e3 ? 0 : 1), addedAt: now, ok: false
-        });
-        added += 1;
       });
     });
-    if (added || touched) saveWrongBook([...map.values()].sort((a, b) => (b.addedAt || 0) - (a.addedAt || 0)));
+    if (touched) saveWrongBook([...map.values()].sort((a, b) => (b.addedAt || 0) - (a.addedAt || 0)));
     if (srsDone || srsUp) {
       setTimeout(() => UI.toast(srsDone ? `抗遗忘毕业 ${srsDone} 题${srsUp ? `，另有 ${srsUp} 题进入下一巩固周期` : ""}！` : `抗遗忘通关 ${srsUp} 题，已自动排入下一次复习周期`), 550);
     }
     if (graded.length || isFullSubmit || (selfPaperStats && selfPaperStats.gradable > 0)) {
       window.dispatchEvent(new CustomEvent("qc-graded", { detail: { paper, records: graded, isFullSubmit: Boolean(isFullSubmit), onlySecId: onlySecId || "", selfPaperStats: selfPaperStats || null } }));
     }
-    return added;
+    return 0;
   }
 
   function savePrefs() {
@@ -709,13 +912,28 @@
   function evaluateQuestion(sec, q, userVal, ctx) {
     const raw = String(userVal || "").trim();
     const paper = (ctx && ctx.paper) || engineState.paper;
+    if (q._subj === undefined) q._subj = q.mode === "draw" || Boolean(paper && window.QCTopics && window.QCTopics.isSubjective(paper, sec, q));
+    const marksMap = (ctx && ctx.marks) || engineState.selfMarks;
+    const m = marksMap ? marksMap[qKey(sec.id, q.num)] : undefined;
+    if (m === "right" || m === "wrong" || m === "half") {
+      const pts = q.points || 4;
+      return {
+        answered: true,
+        self: Boolean(q._subj),
+        manual: true,
+        pending: false,
+        correct: m === "right",
+        partial: m === "half",
+        partialPts: m === "right" ? pts : m === "half" ? Math.round(pts / 2) : 0,
+        maxPts: pts,
+        caseHint: false
+      };
+    }
     if (isAnswerPending(q)) {
       return { answered: Boolean(raw), correct: false, pending: true, partial: false, partialPts: 0, maxPts: q.points || 4, caseHint: false };
     }
-    if (q._subj === undefined) q._subj = q.mode === "draw" || Boolean(paper && window.QCTopics && window.QCTopics.isSubjective(paper, sec, q));
     if (q._subj) {
-      const m = ((ctx && ctx.marks) || engineState.selfMarks)[qKey(sec.id, q.num)], pts = q.points || 4;
-      return { answered: Boolean(raw || m), self: true, pending: !m, correct: m === "right", partial: m === "half", partialPts: m === "right" ? pts : m === "half" ? Math.round(pts / 2) : 0, maxPts: pts, caseHint: false };
+      return { answered: Boolean(raw), self: true, pending: true, correct: false, partial: false, partialPts: 0, maxPts: q.points || 4, caseHint: false };
     }
     if (!raw) return { answered: false, correct: false, partial: false, partialPts: 0, maxPts: q.points || 4, caseHint: false };
 
@@ -1372,12 +1590,9 @@
     const disabled = engineState.submitted ? " disabled" : "";
 
     if (q.mode === "draw" || res.self) {
-      const mark = engineState.selfMarks[key];
-      const seen = isAnaOpen(sec, key, res);
-      const btn = (v, t) => `<button type="button" class="x-self-b is-${v} ${mark === v ? "on" : ""}" data-self="${escapeHTML(key)}" data-self-v="${v}">${t}</button>`;
-      return `
-        ${onlyDraw(q) ? '<p class="x-hint">在草稿纸上作图，再打开解析对照参考图。</p>' : `<textarea class="x-area" rows="2" data-fill-q="${escapeHTML(key)}" placeholder="${/语文|英语/.test(subjectNow()) ? "把答案写在这里，会自动保存" : "在草稿纸上写出过程，也可以把关键步骤或结果记在这里"}"${disabled}>${escapeHTML(userVal)}</textarea>`}
-        ${engineState.mock && !engineState.submitted ? "" : seen || mark ? `<div class="x-self"><span>对照答案，给自己判一下：</span>${btn("right", "做对了")}${btn("half", "对了一部分")}${btn("wrong", "没做对")}</div>` : ""}`;
+      return onlyDraw(q)
+        ? '<p class="x-hint">在草稿纸上作图，查看解析后点击下方 绿圈 ✓ 或 红圈 ✕ 自主批改。</p>'
+        : `<textarea class="x-area" rows="2" data-fill-q="${escapeHTML(key)}" placeholder="${/语文|英语/.test(subjectNow()) ? "把答案写在这里，会自动保存" : "在草稿纸上写出过程，也可以把关键步骤或结果记在这里（点下方 ✓ / ✕ 自主批改）"}"${disabled}>${escapeHTML(userVal)}</textarea>`;
     }
     if (sec.type === "gap75") {
       const letters = (opts.length ? opts : ["A", "B", "C", "D", "E", "F", "G"]).map(getOptionLetter);
@@ -1463,13 +1678,24 @@
     const open = isAnaOpen(sec, key, res);
     const listenOnly = isListeningNoScript(sec);
     const hideAna = engineState.mock && !engineState.submitted;
+    const mark = engineState.selfMarks[key];
+    const inWrong = isQuestionInWrongBook(engineState.paper, sec, q);
+    const isOkOn = mark === "right";
+    const isBadOn = mark === "wrong" && inWrong;
+    const isFavQ = isFavQuestion(engineState.paper, sec, q);
     let st = "", badge = "";
-    if (graded) {
-      if (res.self && res.pending) badge = '<span class="x-st is-wait">看答案后自评</span>';
+    if (isOkOn) {
+      st = "is-ok";
+      badge = `<span class="x-st is-ok">${ICO.check}已判对</span>`;
+    } else if (isBadOn) {
+      st = "is-bad";
+      badge = `<span class="x-st is-bad">${ICO.cross}已入错题本</span>`;
+    } else if (graded) {
+      if (res.self && res.pending) badge = '<span class="x-st is-wait">看解析后点 ✓ / ✕ 自评</span>';
       else if (res.pending) badge = '<span class="x-st is-wait">答案待补录</span>';
       else if (res.correct) { st = "is-ok"; badge = `<span class="x-st is-ok">${ICO.check}正确</span>`; }
       else if (res.partial) { st = "is-part"; badge = `<span class="x-st is-part">${res.self ? "部分正确" : `漏选，得 ${res.partialPts} 分`}</span>`; }
-      else if (res.answered) { st = "is-bad"; badge = `<span class="x-st is-bad">${ICO.cross}错误</span>`; }
+      else if (res.answered) { st = "is-bad"; badge = `<span class="x-st is-bad">${ICO.cross}答错（点 ✕ 收错题）</span>`; }
       else { st = "is-none"; badge = '<span class="x-st is-none">未作答</span>'; }
     }
     const visId = getQuestionVisualId(engineState.paper, sec, q);
@@ -1478,6 +1704,10 @@
     const stem = (open ? (x) => kStem(q, x) : renderRichText)(fig ? stripPictureSpoiler(q.stem) : q.stem);
     const zh = open && q.stemZh ? `<div class="q-stem-zh">${renderRichText(q.stemZh)}</div>` : "";
     const src = q.from ? `<button type="button" class="x-from" data-goto-src="${escapeHTML(`${q.from.paperId}::${q.from.secId}::${q.from.num}`)}">${escapeHTML(q.from.title)} · 第 ${escapeHTML(String(q.from.num))} 题</button>` : "";
+    const judgeGrp = `<div class="x-judge-grp" role="group" aria-label="自主批改与收藏">
+      ${hideAna ? "" : `<button type="button" class="x-jbtn is-ok-btn ${isOkOn ? "on" : ""}" data-judge-ok="${escapeHTML(key)}" aria-pressed="${isOkOn}" aria-label="标记第 ${escapeHTML(String(q.num))} 题做对了" title="${isOkOn ? "取消做对标记" : "标记为做对了"}">${ICO.judgeOk}</button><button type="button" class="x-jbtn is-bad-btn ${isBadOn ? "on" : ""}" data-judge-bad="${escapeHTML(key)}" aria-pressed="${isBadOn}" aria-label="标记第 ${escapeHTML(String(q.num))} 题做错了并收入错题本" title="${isBadOn ? "取消错题标记并移出错题本" : "标记为错题并收入错题本"}">${ICO.judgeBad}</button>`}
+      <button type="button" class="x-jbtn is-fav-btn ${isFavQ ? "on" : ""}" data-fav-q="${escapeHTML(key)}" aria-pressed="${isFavQ}" aria-label="${isFavQ ? "取消收藏第" : "收藏第"} ${escapeHTML(String(q.num))} 题" title="${isFavQ ? "取消收藏本题" : "收藏本题到收藏题库"}">${ICO.star}<span class="x-jbtn-t">${isFavQ ? "已收藏" : "收藏"}</span></button>
+    </div>`;
     return `
       <article class="exam-q-card x-q ${st} ${flagged ? "is-flag" : ""}" id="qcard_${escapeHTML(key)}" data-qcard-key="${escapeHTML(key)}">
         <div class="x-q-n">${escapeHTML(q.num).replace(/^(\d+)\s*([(（].+)$/, "$1<small>$2</small>")}</div>
@@ -1488,6 +1718,7 @@
           </div>
           <div class="x-q-f">
             ${hideAna ? "" : `<button type="button" class="x-link ${open ? "on" : ""}" data-toggle-q-ana="${escapeHTML(key)}" aria-expanded="${open}">${open ? `收起${listenOnly ? "答案" : "解析"}` : `查看${listenOnly ? "答案" : "解析"}`}${ICO.chev}</button>`}
+            ${judgeGrp}
             <button type="button" class="x-link is-q ${flagged ? "flag" : ""}" data-flag-q="${escapeHTML(key)}" aria-pressed="${flagged}">${ICO.flag}${flagged ? "已标记" : "标记"}</button>
             ${src}${badge}
           </div>
@@ -1790,12 +2021,12 @@
       const graded = isSectionGraded(sec.id);
       return `<div class="x-sg"><h4>${name}</h4><div class="x-sg-n ${(sec.questions || []).some((q) => /[(（]/.test(q.num) || String(q.num).length > 3) ? "is-wide" : ""}">${(sec.questions || []).map((q) => {
         const key = qKey(sec.id, q.num), r = evaluateQuestion(sec, q, engineState.answers[key]);
-        const c = graded && !r.pending ? (r.correct ? "ok" : r.partial ? "part" : r.answered ? "bad" : "none") : r.answered ? "on" : "";
+        const c = (graded || r.manual) && !r.pending ? (r.correct ? "ok" : r.partial ? "part" : r.answered ? "bad" : "none") : r.answered ? "on" : "";
         const n = String(q.num).replace(/\(([^)]+)\)/, (_, s) => sub[s] || "." + s);
         return `<button type="button" class="${c} ${engineState.flags.has(key) ? "flag" : ""}" data-sheet-jump="${escapeHTML(sec.id)}::${escapeHTML(key)}" aria-label="第 ${escapeHTML(q.num)} 题">${escapeHTML(n)}</button>`;
       }).join("")}</div></div>`;
     }).join("");
-    const graded = engineState.submitted || engineState.checkedSections.size;
+    const graded = engineState.submitted || engineState.checkedSections.size || Object.values(engineState.selfMarks).some(Boolean);
     const pct = stats.total ? Math.round((stats.answered / stats.total) * 100) : 0;
     return `
       <div class="x-sheet-p"><span>已答 <b>${stats.answered}</b> / ${stats.total}</span>${engineState.flags.size ? `<span>标记 <b>${engineState.flags.size}</b></span>` : ""}</div>
@@ -1847,14 +2078,14 @@
     const dur = Number(paper.duration || paper.timeLimit) || Number((String(paper.examTime || "").match(/(\d+)\s*分钟/) || [])[1]) || 0;
     const used = Math.max(1, Math.round(engineState.elapsedSec / 60));
     const canDrill = (t) => !["听力", "作文"].includes(t);
-    if (!stats.gradable) return `<section class="x-report"><h2>已交卷，作答已保存</h2><p class="x-rep-s">${self ? `本卷的 ${self} 道题需要对照答案自己判断。展开每题的解析后，点“做对了”或“没做对”，这里就会算出正确率。` : "这套试卷的官方答案还没有补录，暂时不能批改。"}</p><div class="x-rep-a"><button type="button" class="btn btn-primary" data-toggle-all-ana="1">展开全部答案</button><button type="button" class="btn" data-exam-retry="1">清空重做</button></div></section>`;
+    if (!stats.gradable) return `<section class="x-report"><h2>已交卷，作答已保存</h2><p class="x-rep-s">${self ? `本卷的 ${self} 道题可对照解析，点击每题下方的绿圈 ✓ 或红圈 ✕ 自主批改（点红圈 ✕ 才会收入错题本）。` : "这套试卷的官方答案还没有补录，暂时不能批改。"}</p><div class="x-rep-a"><button type="button" class="btn btn-primary" data-toggle-all-ana="1">展开全部答案</button><button type="button" class="btn" data-exam-retry="1">清空重做</button></div></section>`;
     return `
       <section class="x-report">
         <div class="x-rep-top">
           <div class="x-ring" style="--p:${stats.accuracy}"><b>${stats.accuracy}<small>%</small></b><span>正确率</span></div>
           <div class="x-rep-t">
             <h2>${wrong ? `答对 ${stats.correct} 题${wrong - blank > 0 ? `，答错 ${wrong - blank} 题` : ""}` : self ? "交卷完成" : "全部答对"}</h2>
-            <p class="x-rep-s">用时 ${used} 分钟${dur ? `（考试时间 ${dur} 分钟）` : ""}${blank > 0 ? `，${blank} 题没有作答，按未得分计算` : ""}${self ? `，还有 ${self} 道解答题等你对照答案自评` : ""}。${wrong ? `${wrong - blank > 0 ? "答错的题已收进错题本，" : ""}下面已展开没做对的题的解析。` : ""}</p>
+            <p class="x-rep-s">用时 ${used} 分钟${dur ? `（考试时间 ${dur} 分钟）` : ""}${blank > 0 ? `，${blank} 题没有在线作答` : ""}${self ? `，还有 ${self} 道解答题可对照解析自主批改` : ""}。交卷不会自动塞入错题本，需要收录的题请点击每题下方的红圈 ✕，好题可点小星星收藏。</p>
             <div class="x-rep-a">${wrong ? `<button type="button" class="btn btn-primary" data-wrong-only="1">${engineState.wrongOnly ? "查看全卷" : "只看错题"}</button>${paper.virtual ? "" : '<button type="button" class="btn" data-dl-wrong="1">下载错题 Word</button>'}` : ""}<button type="button" class="btn" data-export-poster="1">生成成绩战报图</button><button type="button" class="btn" data-exam-retry="1">清空重做</button></div>
           </div>
         </div>
@@ -2035,7 +2266,7 @@
     const before = computePaperStats(paper, engineState.answers);
     const left = before.total - before.answered;
     if (!auto && left > 0) {
-      const ok = await UI.confirm({ title: `还有 ${left} 题没有作答`, body: "交卷后会立即批改并显示解析。没有作答的题按未得分计算，但不会放进错题本。", ok: "交卷批改", cancel: "继续作答" });
+      const ok = await UI.confirm({ title: `还有 ${left} 题没有作答`, body: "交卷后会立即核对答案并显示解析。交卷不会自动塞入错题本，需要收录的题请点击每题下方的红圈 ✕。", ok: "交卷批改", cancel: "继续作答" });
       if (!ok) return;
     }
     engineState.submitted = true;
@@ -2116,8 +2347,8 @@
           const done = qs.filter((q) => String(set.answers[qKey(v, q.num)] || "").trim() || set.selfMarks[qKey(v, q.num)]).length;
           if (!done) { UI.toast("这一大题还没有作答，先做几道再核对"); return; }
           set.checkedSections.add(v);
-          const n = recordWrongQuestions(set.paper, v);
-          UI.toast(n ? `已核对，${n} 道错题收进错题本` : "已核对");
+          recordWrongQuestions(set.paper, v);
+          UI.toast("已核对本大题（需要收录错题的请点红圈 ✕）");
         }
         savePaperProgress();
         patchSection(v);
@@ -2126,13 +2357,58 @@
       sheetSec: (v) => jumpToQuestion(v, ""),
       secTab: (v) => { closeOverlays(); set.activeSectionId = v; renderExamWorkspace(); const t = root.querySelector(".x-tabs"); const on = t.querySelector(".on"); if (on) t.scrollLeft = on.offsetLeft - 40; if (window.scrollY > t.offsetTop - 60) scrollToEl(t); },
       flagQ: (v) => { set.flags.has(v) ? set.flags.delete(v) : set.flags.add(v); savePaperProgress(); patchQuestion(v, { passage: false }); },
+      judgeOk: (v) => {
+        const hit = findQ(v);
+        if (!hit) return;
+        const wasOk = set.selfMarks[v] === "right";
+        if (wasOk) {
+          delete set.selfMarks[v];
+          UI.toast("已取消做对标记");
+        } else {
+          set.selfMarks[v] = "right";
+          resolveManualWrong(set.paper, hit.sec, hit.q, "right");
+          UI.toast("已标记为做对");
+        }
+        savePaperProgress();
+        patchQuestion(v);
+        const rep = root.querySelector(".x-report");
+        if (rep) keepPlace(document.getElementById(`qcard_${v}`), () => { rep.outerHTML = renderReport(set.paper, computePaperStats(set.paper, set.answers)); });
+      },
+      judgeBad: (v) => {
+        const hit = findQ(v);
+        if (!hit) return;
+        const wasBad = set.selfMarks[v] === "wrong" && isQuestionInWrongBook(set.paper, hit.sec, hit.q);
+        if (wasBad) {
+          delete set.selfMarks[v];
+          resolveManualWrong(set.paper, hit.sec, hit.q, "remove");
+          UI.toast("已取消错题标记并移出错题本");
+        } else {
+          set.selfMarks[v] = "wrong";
+          addManualWrong(set.paper, hit.sec, hit.q);
+          UI.toast("已标错并收入错题本");
+        }
+        savePaperProgress();
+        patchQuestion(v);
+        const rep = root.querySelector(".x-report");
+        if (rep) keepPlace(document.getElementById(`qcard_${v}`), () => { rep.outerHTML = renderReport(set.paper, computePaperStats(set.paper, set.answers)); });
+      },
+      favQ: (v) => {
+        const hit = findQ(v);
+        if (!hit) return;
+        toggleFavQuestion(set.paper, hit.sec, hit.q);
+        patchQuestion(v, { passage: false });
+      },
       toggleMultiQ: (v, b) => { const cur = new Set(parseMultiLetters(set.answers[v])), l = b.dataset.chooseVal; cur.has(l) ? cur.delete(l) : cur.add(l); set.answers[v] = [...cur].sort().join(""); afterAnswer(v); },
       chooseQ: (v, b) => { const l = b.dataset.chooseVal; set.answers[v] = set.answers[v] === l ? "" : l; afterAnswer(v); },
       self: (v, b) => {
-        set.selfMarks[v] = set.selfMarks[v] === b.dataset.selfV ? undefined : b.dataset.selfV;
-        const hit = findQ(v); set.openQuestionKeys.add(v); set.closedKeys.delete(v);
-        const stNow = set.submitted ? computePaperStats(set.paper, set.answers) : null;
-        if (set.selfMarks[v]) recordWrongQuestions(set.paper, hit.sec.id, hit.q.num, false, stNow);
+        const hit = findQ(v);
+        if (!hit) return;
+        const nextV = set.selfMarks[v] === b.dataset.selfV ? undefined : b.dataset.selfV;
+        if (nextV) set.selfMarks[v] = nextV; else delete set.selfMarks[v];
+        set.openQuestionKeys.add(v); set.closedKeys.delete(v);
+        if (nextV === "wrong") addManualWrong(set.paper, hit.sec, hit.q);
+        else if (nextV === "right") resolveManualWrong(set.paper, hit.sec, hit.q, "right");
+        else resolveManualWrong(set.paper, hit.sec, hit.q, "remove");
         afterAnswer(v);
         const rep = root.querySelector(".x-report"); if (rep) keepPlace(document.getElementById(`qcard_${v}`), () => { rep.outerHTML = renderReport(set.paper, computePaperStats(set.paper, set.answers)); });
       },
@@ -2767,6 +3043,24 @@
     UI.toast(`已下载错题本，共 ${list.length} 题`);
   }
 
+  async function downloadFavQuestionsWord(items) {
+    const src = Array.isArray(items) && items.length ? items : getFavQuestions(), kinds = [...new Set(src.map((x) => x.subject || "其他"))], list = kinds.flatMap((s) => src.filter((x) => (x.subject || "其他") === s));
+    if (!list.length) { UI.toast("收藏题库还是空的"); return; }
+    UI.toast("正在生成 Word，请稍等");
+    const papers = {};
+    await Promise.all([...new Set(list.map((it) => it.paperId))].map((id) => window.QCData.load(id).then((p) => { papers[id] = p; }).catch(() => null)));
+    try { await loadDocx(); } catch { UI.toast("没有加载出来，请检查网络后再试"); return; }
+    const html = `<h1>收藏好题本</h1><p class="sub-meta">共 ${list.length} 题${kinds.length > 1 ? "　" + kinds.map((s) => `${s} ${list.filter((x) => (x.subject || "其他") === s).length} 题`).join("　") : ""}</p>${list.map((it, i) => {
+      const head = kinds.length > 1 && (!i || (list[i - 1].subject || "其他") !== (it.subject || "其他")) ? `<h2>${escapeHTML(it.subject || "其他")}</h2>` : "";
+      const p = papers[it.paperId], sec = p && (p.sections || []).find((s) => s.id === it.secId || s.title === it.secTitle && (s.questions || []).some((q) => String(q.num) === String(it.qNum))), q = sec && (sec.questions || []).find((x) => String(x.num) === String(it.qNum));
+      const S = sec || { type: it.secType }, Q = q || { num: it.qNum, stem: it.stem, options: it.options, answer: it.answer, analysis: it.analysis, keyPoint: it.keyPoint };
+      const noteRow = it.note ? `<div class="x-step"><b class="x-lab">我的笔记</b><div><p>${escapeHTML(it.note)}</p></div></div>` : "";
+      return head + asPaper(p || engineState.paper || { subject: it.subject || "", sections: [] }, () => `<p class="q-stem" data-keep="1"><b>${i + 1}.</b> <span class="dim">${escapeHTML(it.paperTitle)}　第 ${escapeHTML(it.qNum)} 题</span></p><p data-keep="1">${renderRichText(it.visualId ? stripPictureSpoiler(Q.stem) : Q.stem)}</p>${docPicP(it.visualId, it.visualId ? docPicW(it.visualId) : 260)}${docOptions(S, Q, it.optionVisuals)}${docAnswer(S, Q, noteRow)}`);
+    }).join("")}<p class="footer-note">泉城题库　brainoralgorithm.github.io/TutorialWebsite</p>`;
+    try { await window.QCDocx.save(html, `收藏好题本（${list.length} 题）`); } catch { UI.toast("Word 没有生成出来，请再试一次"); return; }
+    UI.toast(`已下载收藏好题本，共 ${list.length} 题`);
+  }
+
   // ==================== 下载弹窗 ====================
   document.addEventListener("click", (e) => {
     if (!e.target || !e.target.closest) return;
@@ -2786,10 +3080,12 @@
   }
 
   window.QuanchengExamEngine = {
-    renderAnswerFor,
+    renderAnswerFor, typesetMath,
     getPaperProvenance, openPaper, openVirtual, closePaper, refreshIfOpen, getCurrentPaper, openPaperAt,
-    downloadPaperWord, downloadWrongBookWord, loadDocx, loadKatex, wordHTML: (paper, mode) => asPaper(paper, () => docPaper(paper, mode, {}, {})), openExportModal, getPaperMetaCounts, loadPaperProgress,
-    getWrongBook, saveWrongBook, removeWrongItem, clearWrongBook, getIllustrationSVG, openZoomModal,
+    downloadPaperWord, downloadWrongBookWord, downloadFavQuestionsWord, loadDocx, loadKatex, wordHTML: (paper, mode) => asPaper(paper, () => docPaper(paper, mode, {}, {})), openExportModal, getPaperMetaCounts, loadPaperProgress,
+    getWrongBook, saveWrongBook, removeWrongItem, clearWrongBook, isIdInWrongBook, addWrongFromSnapshot,
+    getFavQuestions, saveFavQuestions, removeFavQuestion, updateFavQuestionNote, clearFavQuestions, isIdFavQuestion,
+    getIllustrationSVG, openZoomModal,
     renderRichText, cleanPaperTitle, ICO,
     getPrefs: () => engineState.prefs,
     setPref: (k, v) => { engineState.prefs[k] = v; savePrefs(); document.documentElement.dataset.theme = engineState.prefs.theme || "light"; }
