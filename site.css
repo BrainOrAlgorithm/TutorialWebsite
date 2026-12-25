@@ -2400,5 +2400,5 @@ mark.vb-trace-word { background: var(--mark) !important; color: var(--ink) !impo
 .st-pk-acts { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 @media (max-width: 640px) {
   .sh-mode-tabs { width: 100%; display: grid; grid-template-columns: repeat(3, 1fr); }
-  .sh-mode-tabs button { padding: 0 6px; font-size: 12.5px; }
+  .sh-mode-tabs button { min-height: 34px; height: auto; padding: 6px 4px; font-size: 12px; line-height: 1.25; white-space: nowrap; }
 }
