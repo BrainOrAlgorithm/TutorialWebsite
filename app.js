@@ -283,13 +283,14 @@
       ${open && w.userWrongAnswer ? `<p class="wb-mine">上次作答：${esc(w.userWrongAnswer)}</p>` : ""}
       <div class="wb-a"><button type="button" class="x-link ${open ? "on" : ""}" data-w-open="${esc(w.id)}">${open ? "收起解析" : "查看解析"}${E.ICO.chev}</button><a class="x-link" href="#/p/${esc(w.paperId)}/${esc(w.secId)}/${encodeURIComponent(w.qNum)}">回到原卷做这题</a><button type="button" class="x-link is-q" data-w-ok="${esc(w.id)}">${w.ok ? "改回没掌握" : "标为已掌握"}</button><button type="button" class="x-link is-q" data-w-del="${esc(w.id)}">移除</button></div></article>`;
   }
+  const picW = (h) => { const m = h.match(/<img[^>]*?width="(\d+)"/); return m ? Math.min(420, Math.max(150, Math.round(+m[1] / 1.4))) : 360; };
   async function fillPics(items) {
     for (const w of items) {
       if (!w.visualId) continue;
       if (!E.getIllustrationSVG(w.visualId)) await D.load(w.paperId).catch(() => null);
       const box = document.querySelector(`[data-wid="${CSS.escape(w.id)}"] .wpic`);
       const h = E.getIllustrationSVG(w.visualId);
-      if (box && h && !box.firstChild) box.innerHTML = `<div class="x-fig" style="width:min(100%,420px)" data-wzoom="${esc(w.visualId)}"><div class="x-fig-in">${h}</div></div>`;
+      if (box && h && !box.firstChild) box.innerHTML = `<div class="x-fig" style="width:min(100%,${picW(h)}px)" data-wzoom="${esc(w.visualId)}"><div class="x-fig-in">${h}</div></div>`;
     }
   }
 
@@ -346,7 +347,7 @@
       if (it.visualId) {
         const box = card.querySelector(".wpic");
         const h = E.getIllustrationSVG(it.visualId);
-        if (box && h && !box.firstChild) box.innerHTML = `<div class="x-fig" style="width:min(100%,420px)" data-wzoom="${esc(it.visualId)}"><div class="x-fig-in">${h}</div></div>`;
+        if (box && h && !box.firstChild) box.innerHTML = `<div class="x-fig" style="width:min(100%,${picW(h)}px)" data-wzoom="${esc(it.visualId)}"><div class="x-fig-in">${h}</div></div>`;
       }
       if (ov) {
         card.querySelectorAll("[data-opic]").forEach((el) => {
