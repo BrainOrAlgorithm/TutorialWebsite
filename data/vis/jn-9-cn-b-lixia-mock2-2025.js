@@ -1,0 +1,1 @@
+QCData.vis({"cn9b_lx_mock2_25_q4_clep":"<img src=\"assets/exams/cn9b-lx-mock2-2025/fig_q4_clep.webp\" width=\"760\" height=\"591\" alt=\"中国探月工程标志“月亮之上”（CLEP）及落笔和平鸽局部细节图\" loading=\"lazy\" decoding=\"async\">"},{});
