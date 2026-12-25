@@ -271,7 +271,7 @@
 
       ctx.fillStyle = "#c2352b";
       ctx.font = `700 24px ${fontUi}`;
-      ctx.fillText("下一步优先攻克薄弱点（已自动收进错题本）：", pad + 66, y + 42);
+      ctx.fillText("下一步优先攻克薄弱点（点每题红圈 ✕ 可收入错题本）：", pad + 66, y + 42);
       weak.forEach((w, idx) => {
         ctx.fillStyle = "#1b2130";
         ctx.font = `500 22px ${fontUi}`;
