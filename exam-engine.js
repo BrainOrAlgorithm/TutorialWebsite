@@ -1719,13 +1719,23 @@
     return isSectionGraded(sec.id) && !res.correct;
   }
 
+  function figMulti(html) {
+    const imgs = html.match(/<img\b/gi);
+    const svgs = html.match(/<svg\b/gi);
+    return (imgs && imgs.length > 1) || (svgs && svgs.length > 1) || /grid-template-columns|qc-fig-grid/i.test(html);
+  }
   function figRatio(html) {
+    if (figMulti(html)) return 2.4;
     const m = html.match(/<img[^>]*?width="(\d+)" height="(\d+)"/);
     if (m) return +m[1] / +m[2];
     const v = html.match(/viewBox="[\d.\s-]*?([\d.]+)\s+([\d.]+)"/);
     return v ? +v[1] / +v[2] : 0;
   }
   function figWidth(html, max) {
+    if (figMulti(html)) {
+      const mw = html.match(/max-width\s*:\s*(\d+)px/i);
+      return mw ? Math.min(760, Math.max(460, +mw[1])) : Math.max(max, 680);
+    }
     const m = html.match(/<img[^>]*?width="(\d+)"/);
     return m ? Math.min(max, Math.max(120, Math.round(+m[1] / 1.6))) : max;
   }
