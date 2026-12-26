@@ -1,0 +1,7 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1130.74it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 27048.09it/s]
+jn-8-eng-b-yuying-mid-2025: 172 clips, 164 pass at once
+  seed 1: 8 tried, 2 now pass
+  seed 2: 6 tried, 0 now pass
+  seed 3: 6 tried, 0 now pass
+LISTEN jn-8-eng-b-yuying-mid-2025: clips 172 first 164 other seed 4 left 0
