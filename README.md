@@ -2,7 +2,15 @@
 
 网址：https://brainoralgorithm.github.io/TutorialWebsite/ （由 gh-pages 分支发布）
 
-377 套济南各区真题（数学 122、英语 118、物理 94、语文 37、化学 3、历史/地理/生物各 1），共 15,858 题。在线作答、自动批改、逐题解析、错题重做、专项练习、单词本、Word 下载。
+377 套济南各区真题（数学 122、英语 118、物理 94、语文 37、化学 3、历史/地理/生物各 1），共 15,870 题。在线作答、自动批改、逐题解析、错题重做、专项练习、单词本、Word 下载。
+
+## 接手这个网站先看这里
+
+`docs/handoff/` 是完整的交接说明书：版面、字体、颜色、数据格式，每一科每一种题型怎么写精讲（都有真实范例），上线步骤，可以直接复制的提示词。
+
+- `交接说明书.md` 给 AI 读；`交接说明书.docx`、`交接说明书.pdf` 是同样的内容。
+- 改 `docs/handoff/src/*.md`，再运行 `node docs/handoff/build.js` 重新生成（本机要先起 `python3 -m http.server 8123`）。
+- 各科写作规范在 `tools/en_guide.md`、`tools/analysis_guide_*.md`、`tools/sit_guide.md`、`tools/guides/`；英语工具在 `tools/en/`，画图在 `tools/figure/`，语法说明在 `tools/grammar/`，发布用 `tools/publish.sh`、`tools/live.sh`，截图用 `tools/shot.js`，查 Word 用 `tools/word_check.js`。
 
 ## 新增或修改试卷后必须做的两步
 
