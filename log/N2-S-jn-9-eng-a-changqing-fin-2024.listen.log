@@ -1,0 +1,7 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1596.21it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 16021.34it/s]
+jn-9-eng-a-changqing-fin-2024: 127 clips, 117 pass at once
+  seed 1: 10 tried, 0 now pass
+  seed 2: 10 tried, 2 now pass
+  seed 3: 8 tried, 0 now pass
+LISTEN jn-9-eng-a-changqing-fin-2024: clips 127 first 117 other seed 2 left 0
