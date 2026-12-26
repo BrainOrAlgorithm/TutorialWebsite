@@ -1,0 +1,40 @@
+{
+"id": "jn-7-eng-b-huaiyin-mid-2025",
+"clips": [
+{
+"kind": "s",
+"key": "3d86b667",
+"text": "We sing “Let It Go” and play Elsa and Anna.",
+"ps": "wˌi sˈɪŋ “ lˈɛt ˌɪt ɡˌO ” ænd plˈA ˈɛlsə ænd ˈænə .",
+"ok": false,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"We sing Let It Go and play Elsa and Anna."
+],
+"said": "w iː s ɪ ŋ l ɛ ɾ ɪ t ɡ oʊ æ n d p l eɪ ɛ l s ɚ ɹ æ n d æ n ɐ",
+"diff": [
+[
+"ˈɛlsə",
+3,
+"+",
+"ɹ",
+-0.0
+]
+],
+"weak": -0.0,
+"bad": [],
+"dur": 2.79,
+"peak": -1.8,
+"level": -22.9,
+"head": -64.2,
+"tail": -88.9,
+"floor": -93.4,
+"pause": 0.26,
+"click": 16.5,
+"blip": 0
+}
+],
+"alt": {}
+}
