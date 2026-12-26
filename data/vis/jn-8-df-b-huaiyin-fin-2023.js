@@ -1,0 +1,1 @@
+QCData.vis({"df8b_hy_fin23_q11":"<img src=\"assets/exams/df8b-hy-fin-23/q11.webp\" width=\"850\" height=\"618\" alt=\"第11题漫画《纾困解难》：下方写有“金融支持”字样的人民币符号卡通形象撑在两侧高台之间，上方拟人化方块形象正从其上方跨越而过，左侧配有对话气泡\" loading=\"lazy\" decoding=\"async\">"},{});

@@ -1,0 +1,1 @@
+QCData.vis({"cn9b_gx_m2_23_q5_logo":"<img src=\"assets/exams/cn9b-gx-m2-23/q5_logo.webp\" width=\"600\" height=\"622\" alt=\"第5(1)题泉城济南徽标设计图：上方为粉红色盛开的荷花图案，中部为绿色与蓝色卷曲涌动的泉水图案，下方印有中文“泉城济南”与英文“Jinan The City Of Springs”\" loading=\"lazy\" decoding=\"async\">"},{});
