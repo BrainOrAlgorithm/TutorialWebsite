@@ -1,0 +1,84 @@
+{
+"id": "jn-7-eng-b-yuxiu-mid-2024",
+"clips": [
+{
+"kind": "s",
+"key": "894aacf3",
+"text": "Dark blue jackets. Striped ties. Gray trousers.",
+"ps": "dˈɑɹk blˈu ʤˈækəts . stɹˈIpt tˈIz . ɡɹˈA tɹˈWzəɹz .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"dark blue jackets, striped ties, gray trousers."
+],
+"said": "d ɑːɹ k b l uː dʒ æ k ɪ t s s t ɹ aɪ p t aɪ z ɡ ɹ eɪ t ɹ aʊ z ɚ z",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 3.4,
+"peak": -6.1,
+"level": -22.0,
+"head": -59.1,
+"tail": -84.7,
+"floor": -94.4,
+"pause": 0.22,
+"click": 35.6,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "e1232a93",
+"text": "Lenders said that a uniform was about making students look tidy.",
+"ps": "lˈɛndəɹz sˈɛd ðæt ɐ jˈunəfˌɔɹm wʌz əbˈWt mˈAkɪŋ stˈudᵊnts lˈʊk tˈIdi .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Lenders said that a uniform was about making students look tidy."
+],
+"said": "l ɛ n d ɚ s ɛ d ð æ ɾ ɐ j uː n ɪ f ɔːɹ m w ʌ z ɐ b aʊ t m eɪ k ɪ ŋ s t uː d ə n t s l ʊ k t aɪ d i",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 3.99,
+"peak": -5.7,
+"level": -21.8,
+"head": -63.3,
+"tail": -85.0,
+"floor": -86.6,
+"pause": 0.28,
+"click": 20.4,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "47ae6a25",
+"text": "On Tuesday night and Sunday night, I have to learn to draw pictures. It is not easy for me.",
+"ps": "ˌɔn tˈuzdˌA nˈIt ænd sˈʌndˌA nˈIt , ˌI hæv tə lˈɜɹn tə dɹˈɔ pˈɪkʧəɹz . ˌɪt ɪz nˌɑt ˈizi fɔɹ mˌi .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"On Tuesday night and Sunday night, I have to learn to draw pictures. It is not easy for me."
+],
+"said": "ɔ n t uː z d eɪ n aɪ t æ n d s ʌ n d eɪ n aɪ t aɪ h æ f t ə l ɜː n t ə d ɹ ɑː p ɪ k ʃ ɚ z ɪ ɾ ɪ z n ɑː t iː z i f ɚ m i",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 5.75,
+"peak": -3.6,
+"level": -21.9,
+"head": -69.1,
+"tail": -87.2,
+"floor": -92.5,
+"pause": 0.48,
+"click": 14.3,
+"blip": 0
+}
+],
+"alt": {}
+}
