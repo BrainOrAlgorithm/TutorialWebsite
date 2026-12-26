@@ -1,0 +1,120 @@
+{
+"id": "jn-8-eng-b-shizhong-27z-mid-2024",
+"clips": [
+{
+"kind": "s",
+"key": "09b78ec5",
+"text": "Sandy: Hmm... That was not nice. Why not say sorry to him?",
+"ps": "sˈændi : hmm . . . ðˈæt wʌz nˌɑt nˈIs . wˌI nˌɑt sˈA sˈɔɹi tə hˌɪm ?",
+"ok": false,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Sandy, hmm, that was not nice. Why not say sorry to him?"
+],
+"said": "s æ n d i h ʊ m ð æ t w ʌ z n ɑː t n aɪ s w aɪ n ɑː t s eɪ s ɔː ɹ i t ə h ɪ m",
+"diff": [
+[
+"hmm",
+1,
+"m",
+"ʊ",
+-7.0
+]
+],
+"weak": 7.0,
+"bad": [],
+"dur": 3.63,
+"peak": -4.2,
+"level": -22.1,
+"head": -72.6,
+"tail": -86.5,
+"floor": -89.5,
+"pause": 0.24,
+"click": 15.4,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "ed1e817b",
+"text": "In daily life, Zhao also wants to help more disabled people.",
+"ps": "ɪn dˈAli lˈIf , ʤˈW ˈɔlsO wˈɑnts tə hˈɛlp mˈɔɹ dəsˈAbəld pˈipᵊl .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"In daily life, Zhao also wants to help more disabled people."
+],
+"said": "ɪ n d eɪ l i l aɪ f dʒ aʊ aʊ l s oʊ w a n t s t ə h ɛ l p m oːɹ d ɪ s eɪ b əl d p iː p əl",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 3.78,
+"peak": -6.5,
+"level": -21.9,
+"head": -70.7,
+"tail": -84.2,
+"floor": -90.0,
+"pause": 0.3,
+"click": 27.2,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "8b6eaaea",
+"text": "She did a survey about the disabled people's trips.",
+"ps": "ʃˌi dˈɪd ɐ sˈɜɹvˌA əbˈWt ðə dəsˈAbəld pˈipᵊlz tɹˈɪps .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"She did a survey about the disabled people's trips."
+],
+"said": "ʃ iː d ɪ d ɐ s ɜː v eɪ ɐ b aʊ ð ə d ɪ s eɪ b əl d p iː p əl z t ɹ ɪ p s",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 3.01,
+"peak": -4.5,
+"level": -22.0,
+"head": -70.7,
+"tail": -86.2,
+"floor": -92.0,
+"pause": 0.12,
+"click": 32.7,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "978f9dbd",
+"text": "Lucky is the name of a \"dog helper\". He makes a great difference to my life.",
+"ps": "lˈʌki ɪz ðə nˈAm ʌv ɐ “ dˈɔɡ hˈɛlpəɹ ” . hˌi mˌAks ɐ ɡɹˈAt dˈɪfəɹəns tə mI lˈIf .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Lucky is the name of a dog helper. He makes a great difference to my life."
+],
+"said": "l ʌ k i ɪ z ð ə n eɪ m ʌ v ɐ d ɑː ɡ h ɛ l p ɚ h iː m eɪ k s ɐ ɡ ɹ eɪ t d ɪ f ɹ ə n s t ə m aɪ l aɪ f",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 4.42,
+"peak": -4.8,
+"level": -21.9,
+"head": -63.1,
+"tail": -85.9,
+"floor": -89.1,
+"pause": 0.44,
+"click": 19.3,
+"blip": 0
+}
+],
+"alt": {
+"s:09b78ec5": 3
+}
+}
