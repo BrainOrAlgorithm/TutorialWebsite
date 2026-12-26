@@ -41,11 +41,11 @@ window.JINAN_PAPERS.push({
           "<b>ea 的两种常见读音</b>：ea 多数情况读长元音 <b>/iː/</b>（meat、seat、teach），但在 bread / head / sweater 等常见词中读短元音 <b>/e/</b>。"
         ],
         "vocabulary": [
-          "name /neɪm/ n. 名字",
-          "bus /bʌs/ n. 公共汽车",
-          "work /wɜːk/ v.&n. 工作",
-          "bike /baɪk/ n. 自行车",
-          "bread /bred/ n. 面包"
+          "name n. 名字",
+          "bus n. 公共汽车",
+          "work v.&n. 工作",
+          "bike n. 自行车",
+          "bread n. 面包"
         ],
         "tips": "语音辨音题先判断元音字母所在的是开音节还是闭音节，再牢记高频特例（w 后的 or 读 /ɜː/、put 里的 u 读 /ʊ/、bread 里的 ea 读 /e/），就能稳拿 5 分。"
       },
@@ -948,14 +948,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "① See all kinds of small animals.    ② Make cakes.    ③ Pick vegetables and fruit.",
-          "zh": "① 看各种各样的小动物。 ② 做蛋糕。 ③ 采摘蔬菜和水果。",
+          "en": "① See all kinds of small animals.",
+          "zh": "① 看各种各样的小动物。",
           "words": [
             {
               "w": "all kinds of",
               "pos": "phr.",
               "zh": "各种各样的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "② Make cakes.",
+          "zh": "② 做蛋糕。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "③ Pick vegetables and fruit.",
+          "zh": "③ 采摘蔬菜和水果。",
+          "words": [
             {
               "w": "pick",
               "pos": "v.",
@@ -965,14 +978,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "④ Go fishing in the river.    ⑤ Cook by yourself and enjoy the food.",
-          "zh": "④ 在河里钓鱼。 ⑤ 自己做饭并享用美食。",
+          "en": "④ Go fishing in the river.",
+          "zh": "④ 在河里钓鱼。",
           "words": [
             {
               "w": "go fishing",
               "pos": "phr.",
               "zh": "去钓鱼"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "⑤ Cook by yourself and enjoy the food.",
+          "zh": "⑤ 自己做饭并享用美食。",
+          "words": [
             {
               "w": "by yourself",
               "pos": "phr.",
@@ -988,7 +1008,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "① Don't feed animals with your own(自己的) food.",
+          "en": "① Don't <u>feed</u> animals with your own(自己的) food.",
           "zh": "① 不要用你自己的食物喂养动物。",
           "words": [
             {
@@ -1069,7 +1089,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Tel: (480) 892-5874    E-mail: childrentar@hotrai.com",
+          "en": "Tel: (480) 892-5874 E-mail: childrentar@hotrai.com",
           "zh": "电话：(480) 892-5874    电子邮箱：childrentar@hotrai.com",
           "words": []
         }
@@ -2133,7 +2153,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "*\"Oliver was awake at midnight.",
+          "en": "\"Oliver was awake at midnight.",
           "zh": "“奥利弗半夜醒来。”",
           "words": [
             {
@@ -2179,7 +2199,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "He walked over and tapped on the door......\"*",
+          "en": "He walked over and tapped on the door......\"",
           "zh": "“他走过去，轻轻敲了敲门……”",
           "words": [
             {
@@ -2274,7 +2294,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "*\"Hello!",
+          "en": "\"Hello!",
           "zh": "“你好！”",
           "words": []
         },
@@ -2298,7 +2318,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Please write more!\"*",
+          "en": "Please write more!\"",
           "zh": "“请接着多写一点吧！”",
           "words": []
         },
@@ -2376,7 +2396,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "*\"How about starting a writing group?",
+          "en": "\"How about starting a writing group?",
           "zh": "“办一个写作小组怎么样？”",
           "words": [
             {
@@ -2388,7 +2408,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Let's meet here on Wednesday after lunch.\"*",
+          "en": "Let's meet here on Wednesday after lunch.\"",
           "zh": "“我们周三午饭后在这里见吧。”",
           "words": []
         },

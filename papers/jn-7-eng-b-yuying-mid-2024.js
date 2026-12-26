@@ -35,8 +35,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "David lives in a small city. It's a Monday morning.",
-          "zh": "大卫住在一座小城市里。这是一个周一的早晨。",
+          "en": "David lives in a small city.",
+          "zh": "大卫住在一座小城市里。",
           "words": [
             {
               "w": "live in",
@@ -47,14 +47,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "His boss Mr. Brown says to him, \"David, I want you to go to London to see my friend. Here is the address (地址).\"",
-          "zh": "他的老板布朗先生对他说：“大卫，我想让你去伦敦看望我的一位朋友。这是地址。”",
+          "en": "It's a Monday morning.",
+          "zh": "这是一个周一的早晨。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "His boss Mr. Brown says to him, \"David, I want you to go to London to see my friend.",
+          "zh": "他的老板布朗先生对他说：“大卫，我想让你去伦敦看望我的一位朋友。",
           "words": [
             {
               "w": "boss",
               "pos": "n.",
               "zh": "老板"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Here is the address (地址).\"",
+          "zh": "这是地址。”",
+          "words": [
             {
               "w": "address",
               "pos": "n.",
@@ -64,14 +77,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "David goes to London by train. He goes out of the station and thinks, \"The hospital is near the station. I can find it easily.\"",
-          "zh": "大卫乘火车去伦敦。他走出车站，心想：“医院就在车站附近，我可以很容易就找到它。”",
+          "en": "David goes to London by train.",
+          "zh": "大卫乘火车去伦敦。",
           "words": [
             {
               "w": "by train",
               "pos": "phr.",
               "zh": "乘火车"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He goes out of the station and thinks, \"The hospital is near the station. I can find it easily.\"",
+          "zh": "他走出车站，心想：“医院就在车站附近，我可以很容易就找到它。”",
+          "words": [
             {
               "w": "easily",
               "pos": "adv.",
@@ -81,8 +101,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "But after an hour, David is still looking for the hospital. He stops and asks an old woman.",
-          "zh": "但过了一个小时，大卫仍在寻找那家医院。他停下来向一位老妇人问路。",
+          "en": "But after an hour, David is still looking for the hospital.",
+          "zh": "但过了一个小时，大卫仍在寻找那家医院。",
           "words": [
             {
               "w": "look for",
@@ -90,6 +110,12 @@ window.JINAN_PAPERS.push({
               "zh": "寻找"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "He stops and asks an old woman.",
+          "zh": "他停下来向一位老妇人问路。",
+          "words": []
         },
         {
           "para": 2,
@@ -120,8 +146,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "David thanks her and soon he finds the hospital. It's old but beautiful.",
-          "zh": "大卫向她道谢，很快找到了那家医院。它虽古老却很漂亮。",
+          "en": "David thanks her and soon he finds the hospital.",
+          "zh": "大卫向她道谢，很快找到了那家医院。",
           "words": [
             {
               "w": "soon",
@@ -131,9 +157,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "It's old but beautiful.",
+          "zh": "它虽古老却很漂亮。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "A week later, David goes to London again, but again he can't find that hospital. So he asks someone the way. He asks an old woman too.",
-          "zh": "一周后，大卫再次去伦敦，但他又找不到那家医院了。于是他向人问路，问的又是一位老妇人。",
+          "en": "A week later, David goes to London again, but again he can't find that hospital.",
+          "zh": "一周后，大卫再次去伦敦，但他又找不到那家医院了。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "So he asks someone the way. He asks an old woman too.",
+          "zh": "于是他向人问路，问的又是一位老妇人。",
           "words": [
             {
               "w": "ask the way",
@@ -144,14 +182,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "It is the same woman! She is very surprised and asks, \"Are you still looking for that place?\"",
-          "zh": "竟然是同一位老妇人！她非常惊讶地问道：“你还在找那个地方吗？”",
+          "en": "It is the same woman!",
+          "zh": "竟然是同一位老妇人！",
           "words": [
             {
               "w": "the same",
               "pos": "phr.",
               "zh": "同一个；相同的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "She is very surprised and asks, \"Are you still looking for <u>that place</u>?\"",
+          "zh": "她非常惊讶地问道：“你还在找那个地方吗？”",
+          "words": [
             {
               "w": "surprised",
               "pos": "adj.",
@@ -407,14 +452,27 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "There are four clubs in our school: sports, music, art, and reading. Which one suits you best? Try to answer these questions and you will know.",
-          "zh": "我们学校有四个社团：体育、音乐、美术和阅读社团。哪一个最适合你？试着回答下面这些问题，你就会知道了。",
+          "en": "There are four clubs in our school: sports, music, art, and reading.",
+          "zh": "我们学校有四个社团：体育、音乐、美术和阅读社团。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Which one suits you best?",
+          "zh": "哪一个最适合你？",
           "words": [
             {
               "w": "suit",
               "pos": "v.",
               "zh": "适合"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Try to answer these questions and you will know.",
+          "zh": "试着回答下面这些问题，你就会知道了。",
+          "words": [
             {
               "w": "try to do sth.",
               "pos": "phr.",
@@ -437,14 +495,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "a. Always. I love playing sports. / b. Not really. I like to listen to music and relax. / c. Not really. I usually draw and paint in my free time. / d. Never. I like to read books and exercise my mind.",
-          "zh": "a. 总是很充足，我喜欢做运动。/ b. 不算充足，我喜欢听音乐放松。/ c. 不算充足，我空闲时通常画画涂色。/ d. 从不锻炼，我喜欢读书并锻炼思维。",
+          "en": "a. Always. I love playing sports.",
+          "zh": "a. 总是很充足，我喜欢做运动。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "b. Not really. I like to listen to music and relax.",
+          "zh": "/ b. 不算充足，我喜欢听音乐放松。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "c. Not really. I usually draw and paint in my free time.",
+          "zh": "/ c. 不算充足，我空闲时通常画画涂色。",
           "words": [
             {
               "w": "in one's free time",
               "pos": "phr.",
               "zh": "在某人空闲时"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "d. Never. I like to read books and exercise my mind.",
+          "zh": "/ d. 从不锻炼，我喜欢读书并锻炼思维。",
+          "words": [
             {
               "w": "mind",
               "pos": "n.",
@@ -467,20 +544,39 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "a. P.E. I like to be active. / b. Music. I like to play an instrument (乐器). / c. Art. I love to draw and paint. / d. English and Chinese. I enjoy reading and writing.",
-          "zh": "a. 体育，我喜欢保持活跃。/ b. 音乐，我喜欢演奏乐器。/ c. 美术，我喜欢素描和绘画。/ d. 英语和语文，我喜欢阅读和写作。",
+          "en": "a. P.E. I like to be <u>active</u>. b.",
+          "zh": "a. 体育，我喜欢保持活跃。",
           "words": [
             {
               "w": "active",
               "pos": "adj.",
               "zh": "活跃的；好动的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Music. I like to play an instrument (乐器). c.",
+          "zh": "/ b. 音乐，我喜欢演奏乐器。",
+          "words": [
             {
               "w": "instrument",
               "pos": "n.",
               "zh": "乐器"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "Art. I love to draw and paint. d.",
+          "zh": "/ c. 美术，我喜欢素描和绘画。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "English and Chinese. I enjoy reading and writing.",
+          "zh": "/ d. 英语和语文，我喜欢阅读和写作。",
+          "words": []
         },
         {
           "para": 4,
@@ -497,8 +593,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "a. I can't sit quietly. I must do something active inside. / b. I stay in my room and listen to music or play an instrument. / c. I paint or draw a picture. / d. I read a book or write a story.",
-          "zh": "a. 我静不下来，必须在室内做些充满活力的事。/ b. 我待在房间里听音乐或演奏乐器。/ c. 我画一幅画。/ d. 我读一本书或写一个故事。",
+          "en": "a. I can't sit quietly. I must do something active inside.",
+          "zh": "a. 我静不下来，必须在室内做些充满活力的事。",
           "words": [
             {
               "w": "quietly",
@@ -511,6 +607,24 @@ window.JINAN_PAPERS.push({
               "zh": "在室内；在里面"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "b. I stay in my room and listen to music or play an instrument.",
+          "zh": "/ b. 我待在房间里听音乐或演奏乐器。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "c. I paint or draw a picture.",
+          "zh": "/ c. 我画一幅画。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "d. I read a book or write a story.",
+          "zh": "/ d. 我读一本书或写一个故事。",
+          "words": []
         },
         {
           "para": 5,
@@ -527,7 +641,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "a. Running shoes. I can't go anywhere without them. / b. A music player. I can't live without music. / c. Some paper and a pencil. I can draw on the way. / d. A good book. I will be bored without a book.",
+          "en": "a. Running shoes. I can't go anywhere without <u>them</u>. b. A music player. I can't live without music. c. Some paper and a pencil. I can draw on the way. d. A good book. I will be bored without a book.",
           "zh": "a. 跑鞋，没有它们我哪儿也去不了。/ b. 一台音乐播放器，没有音乐我活不了。/ c. 一些纸和一支铅笔，我可以在路上画画。/ d. 一本好书，没有书我会觉得无聊。（注：原卷扫描件此处将 book 误印为 luck）",
           "words": [
             {
@@ -551,14 +665,45 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "3 or more \"a\" — sports | 3 or more \"b\" — music | 3 or more \"c\" — art | 3 or more \"d\" — reading. Or maybe you are in the middle! For example, 2 \"a\" + 2 \"b\" — sports and music.",
-          "zh": "3 个或更多“a”——体育社团 ｜ 3 个或更多“b”——音乐社团 ｜ 3 个或更多“c”——美术社团 ｜ 3 个或更多“d”——阅读社团。或者你可能处于中间地带！例如，2 个“a”+ 2 个“b”——体育与音乐社团。",
+          "en": "3 or more \"a\" — sports",
+          "zh": "3 个或更多“a”——体育",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "3 or more \"b\" — music",
+          "zh": "3 个或更多“b”——音乐",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "3 or more \"c\" — art",
+          "zh": "3 个或更多“c”——美术",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "3 or more \"d\" — reading",
+          "zh": "3 个或更多“d”——阅读",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Or maybe you are in the middle!",
+          "zh": "也可能你处在两者之间！",
           "words": [
             {
               "w": "in the middle",
               "pos": "phr.",
               "zh": "在中间"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "For example, 2 \"a\" + 2 \"b\" — sports and music",
+          "zh": "例如，2 个“a”+ 2 个“b”——体育和音乐",
+          "words": [
             {
               "w": "for example",
               "pos": "phr.",
@@ -812,8 +957,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "As we know, children around the world have all kinds of ways to go to school. Mostly they go to school by bus, by bike or by subway.",
-          "zh": "众所周知，世界各地的孩子有各种各样的上学方式。大多数情况下，他们乘公交车、骑自行车或乘地铁去上学。",
+          "en": "As we know, children around the world have all kinds of ways to go to school.",
+          "zh": "众所周知，世界各地的孩子有各种各样的上学方式。",
           "words": [
             {
               "w": "as we know",
@@ -829,8 +974,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "However, in some places, children have to climb mountains or cross rivers to reach their schools. Let's have a look.",
-          "zh": "然而，在一些地方，孩子们不得不翻山越岭或渡河才能到达学校。让我们一起看一看。",
+          "en": "Mostly they go to school by bus, by bike or by subway.",
+          "zh": "大多数情况下，他们乘公交车、骑自行车或乘地铁去上学。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "However, in some places, children have to climb mountains or cross rivers to reach their schools.",
+          "zh": "然而，在一些地方，孩子们不得不翻山越岭或渡河才能到达学校。",
           "words": [
             {
               "w": "cross",
@@ -843,6 +994,12 @@ window.JINAN_PAPERS.push({
               "zh": "到达"
             }
           ]
+        },
+        {
+          "para": 1,
+          "en": "Let's have a look.",
+          "zh": "让我们一起看一看。",
+          "words": []
         },
         {
           "para": 2,
@@ -858,8 +1015,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The road is 100 km long and it usually takes children about four days. They and their parents have to go on this journey twice a year to reach their boarding school (寄宿学校).",
-          "zh": "这条路长 100 公里，通常需要花费孩子们大约四天时间。他们和父母每年必须走两次这段路程，才能到达他们的寄宿学校。",
+          "en": "The road is 100 km long and it usually takes children about four days.",
+          "zh": "这条路长 100 公里，通常需要花费孩子们大约四天时间。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "They and their parents have to go on this journey twice a year to reach their boarding school (寄宿学校).",
+          "zh": "他们和父母每年必须走两次这段路程，才能到达他们的寄宿学校。",
           "words": [
             {
               "w": "journey",
@@ -880,14 +1043,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "In Tunkhel, Mongolia, children have to travel 10 km of icy roads to reach school. To get there faster, they have to ride a horse.",
-          "zh": "在蒙古国通克赫勒，孩子们必须走过 10 公里结冰的道路去上学。为了更快到达那里，他们不得不骑马。",
+          "en": "In Tunkhel, Mongolia, children have to travel 10 km of icy roads to reach school.",
+          "zh": "在蒙古国通克赫勒，孩子们必须走过 10 公里结冰的道路去上学。",
           "words": [
             {
               "w": "icy",
               "pos": "adj.",
               "zh": "结冰的；冰冷的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "To get there faster, they have to ride a horse.",
+          "zh": "为了更快到达那里，他们不得不骑马。",
+          "words": [
             {
               "w": "ride a horse",
               "pos": "phr.",
@@ -897,14 +1067,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "On the snowy roads, they always have to be careful while riding. Also, they have to watch out for wild dogs on the way.",
-          "zh": "在积雪的道路上，他们骑马时总是要十分小心。此外，他们一路上还要提防野狗。",
+          "en": "On the snowy roads, they always have to be careful while riding.",
+          "zh": "在积雪的道路上，他们骑马时总是要十分小心。",
           "words": [
             {
               "w": "be careful",
               "pos": "phr.",
               "zh": "小心；当心"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Also, they have to watch out for wild dogs on the way.",
+          "zh": "此外，他们一路上还要提防野狗。",
+          "words": [
             {
               "w": "watch out for",
               "pos": "phr.",
@@ -926,14 +1103,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The three sisters Julia, Yulissa and Kenya live in a village of Nicaragua. It often rains there. Every morning they climb into their boat to row to school.",
-          "zh": "朱莉娅、尤丽莎和肯尼亚三姐妹住在尼加拉瓜的一个村庄里。那里经常下雨。每天早上她们爬进小船，划船去上学。",
+          "en": "The three sisters Julia, Yulissa and Kenya live in a village of Nicaragua.",
+          "zh": "朱莉娅、尤丽莎和肯尼亚三姐妹住在尼加拉瓜的一个村庄里。",
           "words": [
             {
               "w": "village",
               "pos": "n.",
               "zh": "村庄"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "It often rains there.",
+          "zh": "那里经常下雨。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Every morning they climb into their boat to row to school.",
+          "zh": "每天早上她们爬进小船，划船去上学。",
+          "words": [
             {
               "w": "row",
               "pos": "v.",
@@ -943,8 +1133,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "They have to watch out for snakes hiding in the trees over the river. They also have to make sure that the boat does not fill up with water—because it has many holes and could sink (沉没) at any time.",
-          "zh": "她们必须提防藏在河上方树里的蛇。她们还得确保小船不要灌满水——因为船上有许多破洞，随时可能沉没。",
+          "en": "They have to watch out for snakes hiding in the trees over the river.",
+          "zh": "她们必须提防藏在河上方树里的蛇。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "They also have to make sure that the boat does not fill up with water—because it has many holes and could sink (沉没) at any time.",
+          "zh": "她们还得确保小船不要灌满水——因为船上有许多破洞，随时可能沉没。",
           "words": [
             {
               "w": "make sure",
@@ -970,8 +1166,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Although in these places, it's dangerous and difficult for children to go to school, they don't give up. For them, it's the only way to have a better future.",
-          "zh": "尽管在这些地方上学既危险又艰难，但孩子们从不放弃。对他们而言，这是拥有更美好未来的唯一途径。",
+          "en": "Although in these places, it's dangerous and difficult for children to go to school, they don't give up.",
+          "zh": "尽管在这些地方上学既危险又艰难，但孩子们从不放弃。",
           "words": [
             {
               "w": "although",
@@ -982,7 +1178,14 @@ window.JINAN_PAPERS.push({
               "w": "give up",
               "pos": "phr.",
               "zh": "放弃"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "For them, it's the only way to have a better future.",
+          "zh": "对他们而言，这是拥有更美好未来的唯一途径。",
+          "words": [
             {
               "w": "future",
               "pos": "n.",
@@ -1236,8 +1439,8 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "heading": true,
-          "en": "To: Tom | From: Lucy | Subject: New Hobby (爱好) Ideas",
-          "zh": "收件人：汤姆 ｜ 发件人：露西 ｜ 主题：新爱好点子",
+          "en": "To: Tom · From: Lucy · Subject: New Hobby (爱好) Ideas",
+          "zh": "收件人：汤姆；发件人：露西；主题：新爱好点子",
           "words": [
             {
               "w": "subject",
@@ -1260,8 +1463,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Last time you told me that you didn't know what to do in the free time. Here I would like to tell you some new hobby ideas.",
-          "zh": "上次你告诉我，你不知道空闲时间该做些什么。在这里我想给你介绍一些新爱好的主意。",
+          "en": "Last time you told me that you didn't know what to do in the free time.",
+          "zh": "上次你告诉我，你不知道空闲时间该做些什么。",
           "words": [
             {
               "w": "free time",
@@ -1271,9 +1474,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "Here I would like to tell you some new hobby ideas.",
+          "zh": "在这里我想给你介绍一些新爱好的主意。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "Art. Adding hobbies about art to your life can help relax yourself after study.",
-          "zh": "艺术类。在生活中增添艺术方面的爱好，可以帮助你在学习之余放松自己。",
+          "en": "Art.",
+          "zh": "艺术类。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Adding hobbies about art to your life can help relax yourself after study.",
+          "zh": "在生活中增添艺术方面的爱好，可以帮助你在学习之余放松自己。",
           "words": [
             {
               "w": "add ... to ...",
@@ -1289,8 +1504,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "There are many art hobbies to start with, such as painting, model building, or postcard making. You can join a class to learn some of the skills connected with the hobby.",
-          "zh": "有很多艺术爱好可以入手，比如绘画、模型制作或明信片制作。你可以报一个班，学习一些与这个爱好相关的技能。",
+          "en": "There are many art hobbies to start with, such as painting, model building, or postcard making.",
+          "zh": "有很多艺术爱好可以入手，比如绘画、模型制作或明信片制作。",
           "words": [
             {
               "w": "start with",
@@ -1301,7 +1516,14 @@ window.JINAN_PAPERS.push({
               "w": "model building",
               "pos": "n. phr.",
               "zh": "模型制作"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "You can join a class to learn some of the skills connected with the hobby.",
+          "zh": "你可以报一个班，学习一些与这个爱好相关的技能。",
+          "words": [
             {
               "w": "be connected with",
               "pos": "phr.",
@@ -1311,18 +1533,25 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "______ Playing an instrument or learning a kind of dance can also be good ideas. And there are plenty of instruments that you can learn, such as guitar, piano, and so on.",
-          "zh": "______ 演奏乐器或学习一种舞蹈也是不错的主意。你可以学习的乐器非常多，比如吉他、钢琴等等。",
+          "en": "______ Playing an instrument or learning a kind of dance can also be good ideas.",
+          "zh": "______ 演奏乐器或学习一种舞蹈也是不错的主意。",
+          "words": [
+            {
+              "w": "and so on",
+              "pos": "phr.",
+              "zh": "等等"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "And there are plenty of instruments that you can learn, such as guitar, piano, and so on.",
+          "zh": "你可以学习的乐器非常多，比如吉他、钢琴等等。",
           "words": [
             {
               "w": "plenty of",
               "pos": "phr.",
               "zh": "大量的；许多的"
-            },
-            {
-              "w": "and so on",
-              "pos": "phr.",
-              "zh": "等等"
             }
           ]
         },
@@ -1350,14 +1579,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Team sports. One good thing of a new hobby is meeting new people and making friends. So how about joining a team?",
-          "zh": "团队运动。新爱好的一个好处就是结识新朋友。那么加入一个运动队怎么样？",
+          "en": "Team sports.",
+          "zh": "团队运动。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "One good thing of a new hobby is meeting new people and making friends.",
+          "zh": "新爱好的一个好处就是结识新朋友。",
           "words": [
             {
               "w": "make friends",
               "pos": "phr.",
               "zh": "交朋友"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "So how about joining a team?",
+          "zh": "那么加入一个运动队怎么样？",
+          "words": [
             {
               "w": "how about",
               "pos": "phr.",
@@ -1367,8 +1609,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "You can play football, basketball, tennis, table tennis or volleyball. There might be more in the sports center.",
-          "zh": "你可以踢足球、打篮球、打网球、打乒乓球或打排球。体育中心里可能还有更多项目。",
+          "en": "You can play football, basketball, tennis, table tennis or volleyball.",
+          "zh": "你可以踢足球、打篮球、打网球、打乒乓球或打排球。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "There might be more in the sports center.",
+          "zh": "体育中心里可能还有更多项目。",
           "words": [
             {
               "w": "sports center",
@@ -1391,14 +1639,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "Do you want to try any of these hobbies? Go ahead! I'm sure you will have fun.",
-          "zh": "你想尝试这些爱好中的哪一种吗？大胆去做吧！我确信你会玩得很开心。",
+          "en": "Do you want to try any of these hobbies?",
+          "zh": "你想尝试这些爱好中的哪一种吗？",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "Go ahead!",
+          "zh": "大胆去做吧！",
           "words": [
             {
               "w": "go ahead",
               "pos": "phr.",
               "zh": "尽管去做；开始吧"
-            },
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "I'm sure you will have fun.",
+          "zh": "我确信你会玩得很开心。",
+          "words": [
             {
               "w": "have fun",
               "pos": "phr.",
@@ -1700,14 +1961,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Exams are important to students, but some schools give their students too many exams. Study takes too much of their time and many students don't have time to exercise.",
-          "zh": "考试对学生很重要，但一些学校给学生安排了太多考试。学习占用了他们太多时间，许多学生没有时间锻炼。",
+          "en": "Exams are important to students, but some schools give their students too many exams.",
+          "zh": "考试对学生很重要，但一些学校给学生安排了太多考试。",
           "words": [
             {
               "w": "exam",
               "pos": "n.",
               "zh": "考试"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Study takes too much of their time and many students don't have time to exercise.",
+          "zh": "学习占用了他们太多时间，许多学生没有时间锻炼。",
+          "words": [
             {
               "w": "too much",
               "pos": "phr.",
@@ -1722,8 +1990,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "[[41|It is not good for their health.]] To make students have a happy and healthy life, China makes some rules for schools.",
-          "zh": "这对他们的健康没有好处。为了让学生过上快乐健康的生活，中国为学校制定了一些规定。",
+          "en": "[[41|It is not good for their health.]]",
+          "zh": "这对他们的健康没有好处。",
           "words": [
             {
               "w": "be good for",
@@ -1734,7 +2002,14 @@ window.JINAN_PAPERS.push({
               "w": "health",
               "pos": "n.",
               "zh": "健康"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "To make students have a happy and healthy life, China makes some rules for schools.",
+          "zh": "为了让学生过上快乐健康的生活，中国为学校制定了一些规定。",
+          "words": [
             {
               "w": "make rules",
               "pos": "phr.",
@@ -1744,14 +2019,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Under the rules, students in Grades One and Two don't need to take written (书面的) exams. [[42|Students in Grades Three to Six only have one exam a term.]]",
-          "zh": "根据这些规定，一、二年级的学生不需要参加书面考试。三至六年级的学生每学期只有一次考试。",
+          "en": "Under the rules, students in Grades One and Two don't need to take written (书面的) exams.",
+          "zh": "根据这些规定，一、二年级的学生不需要参加书面考试。",
           "words": [
             {
               "w": "written",
               "pos": "adj.",
               "zh": "书面的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "[[42|Students in Grades Three to Six only have one exam a term.]]",
+          "zh": "三至六年级的学生每学期只有一次考试。",
+          "words": [
             {
               "w": "term",
               "pos": "n.",
@@ -1761,14 +2043,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Students like the rules. They make them feel relaxed. [[43|Many parents think the rules are good, too.]] Their children now have a lot of time to play sports and join some clubs.",
-          "zh": "学生们喜欢这些规定，它们让学生感到轻松。许多家长也认为这些规定很好。他们的孩子现在有很多时间做运动和参加一些社团。",
+          "en": "Students like the rules. They make them feel relaxed.",
+          "zh": "学生们喜欢这些规定，它们让学生感到轻松。",
           "words": [
             {
               "w": "relaxed",
               "pos": "adj.",
               "zh": "感到放松的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "[[43|Many parents think the rules are good, too.]]",
+          "zh": "许多家长也认为这些规定很好。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Their children now have a lot of time to play sports and join some clubs.",
+          "zh": "他们的孩子现在有很多时间做运动和参加一些社团。",
+          "words": [
             {
               "w": "play sports",
               "pos": "phr.",
@@ -1778,8 +2073,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "[[44|There are many other rules for China's schools.]] For example, teachers can't give homework to children in the first grade.",
-          "zh": "中国的学校还有许多其他规定。例如，老师不能给一年级的孩子布置家庭作业。",
+          "en": "[[44|There are many other rules for China's schools.]]",
+          "zh": "中国的学校还有许多其他规定。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "For example, teachers can't give homework to children in the first grade.",
+          "zh": "例如，老师不能给一年级的孩子布置家庭作业。",
           "words": [
             {
               "w": "for example",
@@ -1790,14 +2091,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Tutoring institutions (辅导机构) can't teach school subjects. Schools have free after-school classes and students can finish their homework at school.",
-          "zh": "校外辅导机构不能教授学校学科课程。学校提供免费的课后托管班，学生可以在学校完成作业。",
+          "en": "Tutoring institutions (辅导机构) can't teach school subjects.",
+          "zh": "校外辅导机构不能教授学校学科课程。",
           "words": [
             {
               "w": "tutoring institution",
               "pos": "n. phr.",
               "zh": "辅导机构"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Schools have free after-school classes and students can finish their homework at school.",
+          "zh": "学校提供免费的课后托管班，学生可以在学校完成作业。",
+          "words": [
             {
               "w": "after-school",
               "pos": "adj.",
@@ -1807,14 +2115,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "[[45|China hopes these rules can do children good.]] What do you think of the rules?",
-          "zh": "中国希望这些规定能对孩子们有益。你觉得这些规定怎么样？",
+          "en": "[[45|China hopes these rules can do children good.]]",
+          "zh": "中国希望这些规定能对孩子们有益。",
           "words": [
             {
               "w": "do sb. good",
               "pos": "phr.",
               "zh": "对某人有好处"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "What do you think of the rules?",
+          "zh": "你觉得这些规定怎么样？",
+          "words": [
             {
               "w": "What do you think of...?",
               "pos": "phr.",
@@ -2312,14 +2627,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Tony lives in a big house, and his family is rich. He has a bad [[51|habit]]. He always wastes (浪费) food.",
-          "zh": "托尼住在一栋大房子里，他家境富裕。他有一个坏习惯：他总是浪费食物。",
+          "en": "Tony lives in a big house, and his family is rich.",
+          "zh": "托尼住在一栋大房子里，他家境富裕。",
           "words": [
             {
               "w": "rich",
               "pos": "adj.",
               "zh": "富有的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "He has a bad [[51|habit]]. He always wastes (浪费) food.",
+          "zh": "他有一个坏习惯：他总是浪费食物。",
+          "words": [
             {
               "w": "habit",
               "pos": "n.",
@@ -2368,8 +2690,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "He thinks his father has a lot of money, so it's not a big thing. \"My mother is too strict [[55|with]] me,\" he says.",
-          "zh": "他觉得爸爸有很多钱，所以这没什么大不了的。“我妈妈对我太严格了，”他说。",
+          "en": "He thinks his father has a lot of money, so it's not a big thing.",
+          "zh": "他觉得爸爸有很多钱，所以这没什么大不了的。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "\"My mother is too strict [[55|with]] me,\" he says.",
+          "zh": "“我妈妈对我太严格了，”他说。",
           "words": [
             {
               "w": "be strict with sb.",
@@ -2380,14 +2708,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "He doesn't like exercising, [[56|either]]. His home is not far from school, but he never walks [[57|or]] rides a bike to school.",
-          "zh": "他也不喜欢锻炼。他家离学校不远，但他从不步行或骑自行车去上学。",
+          "en": "He doesn't like exercising, [[56|either]].",
+          "zh": "他也不喜欢锻炼。",
           "words": [
             {
               "w": "either",
               "pos": "adv.",
               "zh": "也（用于否定句末）"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "His home is not far from school, but he never walks [[57|or]] rides a bike to school.",
+          "zh": "他家离学校不远，但他从不步行或骑自行车去上学。",
+          "words": [
             {
               "w": "far from",
               "pos": "phr.",
@@ -2397,8 +2732,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "He asks his mother to take him to school in the [[58|car]]. He says to his mother, \"We have a car, so [[59|why]] do I need to ride a bike or walk to school? Walking [[60|makes]] me tired.\"",
-          "zh": "他让妈妈开车送他去学校。他对妈妈说：“我们有汽车，那我为什么还要骑车或走路上学呢？走路让我很累。”",
+          "en": "He asks his mother to take him to school in the [[58|car]].",
+          "zh": "他让妈妈开车送他去学校。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "He says to his mother, \"We have a car, so [[59|why]] do I need to ride a bike or walk to school?",
+          "zh": "他对妈妈说：“我们有汽车，那我为什么还要骑车或走路上学呢？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Walking [[60|makes]] me tired.\"",
+          "zh": "走路让我很累。”",
           "words": [
             {
               "w": "tired",
@@ -2426,8 +2773,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Many [[62|children]] have no food to eat there. Their teacher asks them to [[63|save]] money and do something to help them.",
-          "zh": "那里许多孩子没有食物吃。老师要求他们节约钱，并做点事情来帮助那些孩子。",
+          "en": "Many [[62|children]] have no food to eat there.",
+          "zh": "那里许多孩子没有食物吃。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Their teacher asks them to [[63|save]] money and do something to help them.",
+          "zh": "老师要求他们节约钱，并做点事情来帮助那些孩子。",
           "words": [
             {
               "w": "save money",
@@ -2438,14 +2791,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Tony feels [[64|sorry]] for what he does. He knows what his mother does is to help [[65|him]] have good habits.",
-          "zh": "托尼对自己之前的所作所为感到愧疚。他明白了妈妈所做的一切都是为了帮助他养成好习惯。",
+          "en": "Tony feels [[64|sorry]] for what he does.",
+          "zh": "托尼对自己之前的所作所为感到愧疚。",
           "words": [
             {
               "w": "feel sorry for",
               "pos": "phr.",
               "zh": "为……感到抱歉/愧疚"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He knows what his mother does is to help [[65|him]] have good habits.",
+          "zh": "他明白了妈妈所做的一切都是为了帮助他养成好习惯。",
+          "words": [
             {
               "w": "good habits",
               "pos": "n. phr.",
@@ -3102,14 +3462,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "How's it going? Now I'd like to tell you about a day in my smart city.",
-          "zh": "近来怎么样？现在我想给你讲讲我在智慧城市里的一天。",
+          "en": "How's it going?",
+          "zh": "近来怎么样？",
           "words": [
             {
               "w": "How's it going?",
               "pos": "phr.",
               "zh": "近况如何？"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Now I'd like to tell you about a day in my smart city.",
+          "zh": "现在我想给你讲讲我在智慧城市里的一天。",
+          "words": [
             {
               "w": "smart city",
               "pos": "n. phr.",
@@ -3119,8 +3486,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "After breakfast, I usually go to school by bike. But on [[66|rainy]] days, I take a self-driving taxi (自动驾驶出租车) to school.",
-          "zh": "早饭后，我通常骑自行车去上学。但在下雨天，我会乘自动驾驶出租车去学校。",
+          "en": "After breakfast, I usually go to school by bike.",
+          "zh": "早饭后，我通常骑自行车去上学。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "But on [[66|rainy]] days, I take a self-driving taxi (自动驾驶出租车) to school.",
+          "zh": "但在下雨天，我会乘自动驾驶出租车去学校。",
           "words": [
             {
               "w": "rainy",
@@ -3136,14 +3509,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "It also helps me get to school [[67|easily]] and quickly. The taxi always arrives [[68|on]] time.",
-          "zh": "它还能帮助我轻松快捷地到达学校。出租车总是准时到达。",
+          "en": "It also helps me get to school [[67|easily]] and quickly.",
+          "zh": "它还能帮助我轻松快捷地到达学校。",
           "words": [
             {
               "w": "easily",
               "pos": "adv.",
               "zh": "容易地；轻松地"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "The taxi always arrives [[68|on]] time.",
+          "zh": "出租车总是准时到达。",
+          "words": [
             {
               "w": "on time",
               "pos": "phr.",
@@ -3153,8 +3533,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "On my way to school, many cars run on the streets. But at every [[69|crossing]] at my home, the traffic lights are smart.",
-          "zh": "在我上学的路上，街上行驶着许多汽车。但在我家附近的每一个十字路口，交通信号灯都很智能。",
+          "en": "On my way to school, many cars run on the streets.",
+          "zh": "在我上学的路上，街上行驶着许多汽车。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "But at every [[69|crossing]] at my home, the traffic lights are smart.",
+          "zh": "但在我家附近的每一个十字路口，交通信号灯都很智能。",
           "words": [
             {
               "w": "crossing",
@@ -3199,14 +3585,39 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "You know what? The running lane (跑道) in the park is smart, too! How far do I run? How much time do I spend? The smart lane helps [[72|me]] to \"remember\" these things.",
-          "zh": "你知道吗？公园里的跑道也很智能！我跑了多远？花了多少时间？智能跑道会帮我“记住”这些信息。",
+          "en": "You know what?",
+          "zh": "你知道吗？",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "The running lane (跑道) in the park is smart, too!",
+          "zh": "公园里的跑道也很智能！",
           "words": [
             {
               "w": "running lane",
               "pos": "n. phr.",
               "zh": "跑道"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "How far do I run?",
+          "zh": "我跑了多远？",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "How much time do I spend?",
+          "zh": "花了多少时间？",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "The smart lane helps [[72|me]] to \"remember\" these things.",
+          "zh": "智能跑道会帮我“记住”这些信息。",
+          "words": [
             {
               "w": "remember",
               "pos": "v.",
@@ -3216,14 +3627,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Then, the day turns into the night and I walk home. There [[73|is]] another interesting thing.",
-          "zh": "接着，天色渐晚进入黑夜，我步行回家。还有另一件有趣的事情。",
+          "en": "Then, the day turns into the night and I walk home.",
+          "zh": "接着，天色渐晚进入黑夜，我步行回家。",
           "words": [
             {
               "w": "turn into",
               "pos": "phr.",
               "zh": "变成"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "There [[73|is]] another interesting thing.",
+          "zh": "还有另一件有趣的事情。",
+          "words": [
             {
               "w": "another",
               "pos": "det.",
@@ -3233,8 +3651,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "When I go past the street lights, they turn on all by themselves! When no one is around, they dim (变暗). It's a smart way [[74|to save]] energy (能源), right?",
-          "zh": "当我走过路灯时，它们会自动全部亮起来！当周围没有人时，它们又会变暗。这是一种节约能源的聪明办法，对吧？",
+          "en": "When I go past the street lights, they turn on all by themselves!",
+          "zh": "当我走过路灯时，它们会自动全部亮起来！",
           "words": [
             {
               "w": "go past",
@@ -3250,7 +3668,20 @@ window.JINAN_PAPERS.push({
               "w": "by oneself",
               "pos": "phr.",
               "zh": "独自；自动地"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "When no one is around, they dim (变暗).",
+          "zh": "当周围没有人时，它们又会变暗。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "It's a smart way [[74|to save]] energy (能源), right?",
+          "zh": "这是一种节约能源的聪明办法，对吧？",
+          "words": [
             {
               "w": "save energy",
               "pos": "phr.",

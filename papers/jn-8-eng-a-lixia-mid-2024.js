@@ -381,7 +381,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Opening time: Monday ~ Saturday 10:00 a.m. to 5:30 p.m.; Sunday Closed.",
+          "en": "Opening time: Monday ~ Saturday 10:00 a.m. to 5:30 p.m. Sunday Closed",
           "zh": "营业时间：周一至周六上午 10:00 至下午 5:30；周日闭店。",
           "words": []
         },
@@ -449,7 +449,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Opening time: Tuesday ~ Saturday 10:30 a.m. to 5:00 p.m.; Sunday ~ Monday Closed.",
+          "en": "Opening time: Tuesday ~ Saturday 10:30 a.m. to 5:00 p.m. Sunday ~ Monday Closed",
           "zh": "营业时间：周二至周六上午 10:30 至下午 5:00；周日至周一闭店。",
           "words": []
         }
@@ -1447,7 +1447,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Donate to an animals' home.",
+          "en": "<u>Donate</u> to an animals' home.",
           "zh": "向动物收容所捐赠善款吧。",
           "words": [
             {
@@ -3937,7 +3937,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Linda and I kept in touch [[68|through]]letters, and we saw each other on special time—like my wedding (婚礼) and [[69|Linda's]].",
+          "en": "Linda and I kept in touch [[68|through]] letters, and we saw each other on special time—like my wedding (婚礼) and [[69|Linda's]].",
           "zh": "琳达和我通过书信保持联系，并且我们会在特别的日子里相见——比如我的婚礼和琳达的婚礼。",
           "words": [
             {
@@ -4014,7 +4014,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "One day I was reading [[73|a]]newspaper when I noticed a photo of a young woman who looked like Linda very much.",
+          "en": "One day I was reading [[73|a]] newspaper when I noticed a photo of a young woman who looked like Linda very much.",
           "zh": "有一天我正在看报纸，突然注意到一张年轻女子的照片，她长得非常像琳达。",
           "words": [
             {

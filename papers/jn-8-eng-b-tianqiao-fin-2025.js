@@ -351,7 +351,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Design a uniform for the future (Ages 7 to 11): Design a uniform for the railway workers of the future.",
+          "en": "Design a uniform for the future · Ages 7 to 11 · Design a uniform for the railway workers of the future.",
           "zh": "设计未来制服（7 至 11 岁）：为未来的铁路工作人员设计一套制服。",
           "words": [
             {
@@ -385,7 +385,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Winner's Prize: A real uniform made according to your winning design, and first class train tickets for you and your family.",
+          "en": "Winner's Prize · A real uniform made according to your winning design, and first class train tickets for you and your family.",
           "zh": "获胜者奖品：一件根据你的获奖设计制作而成的真实制服，以及供你和家人使用的一等座火车票。",
           "words": [
             {
@@ -402,7 +402,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Design a train for the future (Ages 12 to 17): Design a train for the future.",
+          "en": "Design a train for the future · Ages 12 to 17 · Design a train for the future.",
           "zh": "设计未来列车（12 至 17 岁）：为未来设计一列火车。",
           "words": []
         },
@@ -425,7 +425,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Winner's Prize: A golden ticket to visit a real train factory!",
+          "en": "Winner's Prize · A golden ticket to visit a real train factory!",
           "zh": "获胜者奖品：一张参观真实火车制造厂的金色入场券！",
           "words": [
             {
@@ -461,8 +461,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Visit www.railwaytrack.com to learn more information and submit (提交) your design. Good luck!",
-          "zh": "访问 www.railwaytrack.com 了解更多信息并提交你的设计作品。祝你好运！",
+          "en": "Visit www.railwaytrack.com to learn more information and submit (提交) your design.",
+          "zh": "访问 www.railwaytrack.com 了解更多信息并提交你的设计作品。",
           "words": [
             {
               "w": "submit",
@@ -470,6 +470,12 @@ window.JINAN_PAPERS.push({
               "zh": "提交"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "Good luck!",
+          "zh": "祝你好运！",
+          "words": []
         }
       ]
     },
@@ -855,8 +861,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"The other children laughed at you. Do you remember why?\"",
-          "zh": "“其他孩子嘲笑你。你还记得为什么吗？”",
+          "en": "\"The other children laughed at you.",
+          "zh": "“其他孩子嘲笑你。",
           "words": [
             {
               "w": "laugh at",
@@ -864,6 +870,12 @@ window.JINAN_PAPERS.push({
               "zh": "嘲笑"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "Do you remember why?\"",
+          "zh": "你还记得为什么吗？”",
+          "words": []
         },
         {
           "para": 5,
@@ -1343,7 +1355,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "As the poem says, \"On a fine spring day, on a galloping horse, one riding high could enjoy all flowers in Chang'an in one day.\"",
+          "en": "As the poem says, \"On a fine spring day, on a <u>galloping</u> horse, one riding high could enjoy all flowers in Chang'an in one day.\"",
           "zh": "正如诗中所写：“春风得意马蹄疾，一日看尽长安花。”",
           "words": [
             {
@@ -2334,8 +2346,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "How many do you have left? How many of these people are good friends?",
-          "zh": "你还剩下多少人？这些人里又有多少是好朋友呢？",
+          "en": "How many do you have left?",
+          "zh": "你还剩下多少人？",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "How many of these people are good friends?",
+          "zh": "这些人里又有多少是好朋友呢？",
           "words": []
         },
         {
@@ -3425,8 +3443,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "We both sat there for over an hour quietly. I was reading. He was watching the video making.",
-          "zh": "我们俩都在那儿安安静静地坐了一个多小时。我在看书，他在看拍视频。",
+          "en": "We both sat there for over an hour quietly. I was reading.",
+          "zh": "我们俩都在那儿安安静静地坐了一个多小时。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "He was watching the video making.",
+          "zh": "我在看书，他在看拍视频。",
           "words": []
         },
         {
@@ -3443,14 +3467,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "In a little trembling (颤抖的) but clear [[58|voice]], he said, \"Thank you!\" I looked up at him [[59|in surprise]].",
-          "zh": "他用略带颤抖却清晰的声音说：“谢谢你！”我惊讶地抬头看着他。",
+          "en": "In a little trembling (颤抖的) but clear [[58|voice]], he said, \"Thank you!\"",
+          "zh": "他用略带颤抖却清晰的声音说：“谢谢你！”",
           "words": [
             {
               "w": "voice",
               "pos": "n.",
               "zh": "嗓音；声音"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "I looked up at him [[59|in surprise]].",
+          "zh": "我惊讶地抬头看着他。",
+          "words": [
             {
               "w": "in surprise",
               "pos": "phr.",
@@ -3466,14 +3497,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "He looked at the ground, \"Usually, people won't even look at me, let alone sit by me. Thank you for treating (对待) me as a [[60|man]].\"",
-          "zh": "他低头看着地面说：“平时，人们连看都不会看我一眼，更别说坐我旁边了。谢谢你把我当成一个普通人看待。”",
+          "en": "He looked at the ground, \"Usually, people won't even look at me, let alone sit by me.",
+          "zh": "他低头看着地面说：“平时，人们连看都不会看我一眼，更别说坐我旁边了。",
           "words": [
             {
               "w": "let alone",
               "pos": "phr.",
               "zh": "更不用说"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Thank you for treating (对待) me as a [[60|man]].\"",
+          "zh": "谢谢你把我当成一个普通人看待。”",
+          "words": [
             {
               "w": "treat",
               "pos": "v.",
@@ -3835,8 +3873,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Physical activity became even [[68|more important]] in my life. So why not make it enjoyable?",
-          "zh": "体育活动在我的生活中变得更加重要。那么何不让它充满乐趣呢？",
+          "en": "Physical activity became even [[68|more important]] in my life.",
+          "zh": "体育活动在我的生活中变得更加重要。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "So why not make it enjoyable?",
+          "zh": "那么何不让它充满乐趣呢？",
           "words": [
             {
               "w": "enjoyable",
@@ -3924,8 +3968,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "They were so friendly that we wanted to be part of it. This club was amazing.",
-          "zh": "她们非常友好，让我们也想加入其中。这家俱乐部棒极了。",
+          "en": "They were so friendly that we wanted to be part of it.",
+          "zh": "她们非常友好，让我们也想加入其中。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "This club was amazing.",
+          "zh": "这家俱乐部棒极了。",
           "words": []
         },
         {

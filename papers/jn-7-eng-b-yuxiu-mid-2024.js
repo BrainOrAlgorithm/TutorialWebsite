@@ -54,14 +54,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "I see a movie these days. I learn a lot from it. It is about a young man named David.",
-          "zh": "这些天我看了一部电影，从中学到了很多。这部电影讲述了一个名叫大卫的年轻人的故事。",
+          "en": "I see a movie these days. I learn a lot from it.",
+          "zh": "这些天我看了一部电影，从中学到了很多。",
           "words": [
             {
               "w": "learn ... from ...",
               "pos": "phr.",
               "zh": "从……中学到……"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "It is about a young man named David.",
+          "zh": "这部电影讲述了一个名叫大卫的年轻人的故事。",
+          "words": [
             {
               "w": "named",
               "pos": "adj.",
@@ -233,7 +240,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Suddenly, an old man comes and says, \"Young man, I have seen what you did to the [[33|woman]].\"",
+          "en": "Suddenly, an old man comes and says, \"Young man, I have seen what you did to the [[33|woman]].",
           "zh": "突然，一位老人走过来对他说：“年轻人，我刚才看见了你为那位女士所做的一切。”",
           "words": [
             {
@@ -245,14 +252,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"I am the manager (经理) of a big company. I need a good young man like you. Would you like to [[34|work]] for me?\"",
-          "zh": "“我是一家大公司的经理，我正需要像你这样善良的好青年。你愿意为我工作吗？”",
+          "en": "I am the manager (经理) of a big company. I need a good young man like you.",
+          "zh": "“我是一家大公司的经理，我正需要像你这样善良的好青年。",
           "words": [
             {
               "w": "manager",
               "pos": "n.",
               "zh": "经理"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Would you like to [[34|work]] for me?\"",
+          "zh": "你愿意为我工作吗？”",
+          "words": [
             {
               "w": "would like to do sth.",
               "pos": "phr.",
@@ -1230,14 +1244,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Sam comes home from school and puts down his schoolbag on the sofa. He looks upset.",
-          "zh": "山姆放学回到家，把书包放在沙发上。他看起来很沮丧。",
+          "en": "Sam comes home from school and puts down his schoolbag on the sofa.",
+          "zh": "山姆放学回到家，把书包放在沙发上。",
           "words": [
             {
               "w": "put down",
               "pos": "phr.",
               "zh": "放下"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "He looks <u>upset</u>.",
+          "zh": "他看起来很沮丧。",
+          "words": [
             {
               "w": "upset",
               "pos": "adj.",
@@ -1247,8 +1268,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "\"Dear, are you OK?\" asks Mrs. Fisher. She's making chicken soup.",
-          "zh": "“亲爱的，你还好吗？”费舍尔太太问道。她正在做鸡汤。",
+          "en": "\"Dear, are you OK?\" asks Mrs. Fisher.",
+          "zh": "“亲爱的，你还好吗？”费舍尔太太问道。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "She's making chicken soup.",
+          "zh": "她正在做鸡汤。",
           "words": [
             {
               "w": "chicken soup",
@@ -1259,8 +1286,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Sam says he has too much homework to do. Mrs. Fisher says, \"But it's Friday today. You've got two days to do your homework.\"",
-          "zh": "山姆说他有太多作业要做。费舍尔太太说：“可今天是星期五呀，你有两天时间做作业呢。”",
+          "en": "Sam says he has too much homework to do.",
+          "zh": "山姆说他有太多作业要做。",
           "words": [
             {
               "w": "too much",
@@ -1270,9 +1297,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "Mrs. Fisher says, \"But it's Friday today. You've got two days to do your homework.\"",
+          "zh": "费舍尔太太说：“可今天是星期五呀，你有两天时间做作业呢。”",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "\"No, Mom. I must stay up late to do it tonight,\" Sam says.",
-          "zh": "“不行，妈妈。我今晚必须熬夜把它做完，”山姆说。",
+          "en": "\"No, Mom.",
+          "zh": "“不行，妈妈。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "I must stay up late to do it tonight,\" Sam says.",
+          "zh": "我今晚必须熬夜把它做完，”山姆说。",
           "words": [
             {
               "w": "stay up late",
@@ -1283,7 +1322,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"Bill has a ping-pong game next Tuesday. He wants me to practice it with him tomorrow.\"",
+          "en": "\"Bill has a ping-pong game next Tuesday. He wants me to practice it with him tomorrow.",
           "zh": "“比尔下周二有一场乒乓球比赛，他想让我明天陪他练习。”",
           "words": [
             {
@@ -1295,8 +1334,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"Toby's birthday is next Monday and he asks me to help him tidy up his house on Sunday. I really don't have time for my homework.\"",
-          "zh": "“托比的生日在下周一，他让我周日去帮他收拾房子。我真没时间写作业了。”",
+          "en": "Toby's birthday is next Monday and he asks me to help him tidy up his house on Sunday.",
+          "zh": "“托比的生日在下周一，他让我周日去帮他收拾房子。",
           "words": [
             {
               "w": "tidy up",
@@ -1304,6 +1343,12 @@ window.JINAN_PAPERS.push({
               "zh": "收拾；整理"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "I really don't have time for my homework.\"",
+          "zh": "我真没时间写作业了。”",
+          "words": []
         },
         {
           "para": 5,
@@ -1319,8 +1364,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Sam knows his mother is right. He says, \"Maybe I can tell Bill that I can only practice with him tomorrow morning. And I can help Toby with the cleaning tomorrow afternoon. Mom, do you think they will get angry?\"",
-          "zh": "山姆知道妈妈说得对，他说：“也许我可以告诉比尔我明天上午才能陪他练球，明天下午再去帮托比打扫卫生。妈妈，你觉得他们会生气吗？”",
+          "en": "Sam knows his mother is right. He says, \"Maybe I can tell Bill that I can only practice with him tomorrow morning. And I can help Toby with the cleaning tomorrow afternoon.",
+          "zh": "山姆知道妈妈说得对，他说：“也许我可以告诉比尔我明天上午才能陪他练球，明天下午再去帮托比打扫卫生。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Mom, do you think they will get angry?\"",
+          "zh": "妈妈，你觉得他们会生气吗？”",
           "words": [
             {
               "w": "get angry",
@@ -1331,8 +1382,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "\"Dear, they're your friends. Tell them that you need time for homework. I'm sure they will understand (理解).\"",
-          "zh": "“亲爱的，他们是你的朋友。告诉他们你需要时间写作业，我相信他们会理解的。”",
+          "en": "\"Dear, they're your friends.",
+          "zh": "“亲爱的，他们是你的朋友。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "Tell them that you need time for homework. I'm sure they will understand (理解).\"",
+          "zh": "告诉他们你需要时间写作业，我相信他们会理解的。”",
           "words": [
             {
               "w": "understand",
@@ -1343,8 +1400,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 8,
-          "en": "Hearing this, Sam calls his friends. When he puts down the phone, he says happily, \"Mom, thanks. I think I will have a great weekend.\"",
-          "zh": "听了这话，山姆给朋友们打了电话。放下电话后，他开心地说：“谢谢你，妈妈。我想我会度过一个很棒的周末。”",
+          "en": "Hearing this, Sam calls his friends.",
+          "zh": "听了这话，山姆给朋友们打了电话。",
+          "words": []
+        },
+        {
+          "para": 8,
+          "en": "When he puts down the phone, he says happily, \"Mom, thanks.",
+          "zh": "放下电话后，他开心地说：“谢谢你，妈妈。",
           "words": [
             {
               "w": "happily",
@@ -1352,6 +1415,12 @@ window.JINAN_PAPERS.push({
               "zh": "开心地；高兴地"
             }
           ]
+        },
+        {
+          "para": 8,
+          "en": "I think I will have a great weekend.\"",
+          "zh": "我想我会度过一个很棒的周末。”",
+          "words": []
         }
       ],
       "questions": [
@@ -1589,8 +1658,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Can you swim? Do you like kids? Can you help them with swimming on weekends?",
-          "zh": "你会游泳吗？你喜欢孩子吗？你能在周末教他们游泳吗？",
+          "en": "Can you swim?",
+          "zh": "你会游泳吗？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Do you like kids?",
+          "zh": "你喜欢孩子吗？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Can you help them with swimming on weekends?",
+          "zh": "你能在周末教他们游泳吗？",
           "words": [
             {
               "w": "help sb. with sth.",
@@ -1606,8 +1687,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Come and join us. Call Jane at 0538-322-5847 for more information. E-mail address: jane7203@126.com",
-          "zh": "快来加入我们吧。请致电 0538-322-5847 联系简了解更多信息。电子邮箱：jane7203@126.com。",
+          "en": "Come and join us.",
+          "zh": "快来加入我们吧。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Call Jane at 0538-322-5847 for more information.",
+          "zh": "请致电 0538-322-5847 联系简了解更多信息。",
           "words": [
             {
               "w": "call sb. at ...",
@@ -1622,6 +1709,12 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "E-mail address: jane7203@126.com",
+          "zh": "电子邮箱：jane7203@126.com。",
+          "words": []
+        },
+        {
           "para": 2,
           "heading": true,
           "en": "Chess Club",
@@ -1630,8 +1723,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Do you like to play chess? Do you want to play chess well? Mr. Zhang can teach you. You can come here on Friday afternoon.",
-          "zh": "你喜欢下国际象棋吗？你想下好国际象棋吗？张老师可以教你。你可以在周五下午来这里。",
+          "en": "Do you like to play chess?",
+          "zh": "你喜欢下国际象棋吗？",
           "words": [
             {
               "w": "play chess",
@@ -1642,8 +1735,26 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Tel: 0538-876-6352 | Address: Room 102 in school's P.E. Building | Price: $9/hour",
-          "zh": "电话：0538-876-6352 | 地址：学校体育楼 102 室 | 费用：每小时 9 美元",
+          "en": "Do you want to play chess well?",
+          "zh": "你想下好国际象棋吗？",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Mr. Zhang can teach you.",
+          "zh": "张老师可以教你。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "You can come here on Friday afternoon.",
+          "zh": "你可以在周五下午来这里。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Tel: 0538-876-6352 · Address: Room 102 in school's P.E. Building · Price: $9/hour",
+          "zh": "电话：0538-876-6352；地址：学校体育楼 102 室；费用：每小时 9 美元",
           "words": [
             {
               "w": "address",
@@ -1666,14 +1777,26 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Can you speak English? Do you want to learn English? Join the English club now.",
-          "zh": "你会说英语吗？你想学英语吗？现在就加入英语社团吧。",
+          "en": "Can you speak English?",
+          "zh": "你会说英语吗？",
           "words": []
         },
         {
           "para": 3,
-          "en": "Time: 9:00 a.m.-11:30 a.m. (from Monday to Friday) | Call Henry at 0538-399-9998. | Price: $10/hour",
-          "zh": "时间：上午 9:00—11:30（周一至周五）| 请致电 0538-399-9998 联系亨利。| 费用：每小时 10 美元",
+          "en": "Do you want to learn English?",
+          "zh": "你想学英语吗？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Join the English club now.",
+          "zh": "现在就加入英语社团吧。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Time: 9:00 a.m.-11:30 a.m. (from Monday to Friday) · Call Henry at 0538-399-9998. Price: $10/hour",
+          "zh": "时间：上午 9:00—11:30（周一至周五）；请致电 0538-399-9998 联系亨利。费用：每小时 10 美元",
           "words": [
             {
               "w": "from ... to ...",
@@ -1691,8 +1814,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Are you good at playing basketball? Please join our basketball club. You can learn more about basketball. You can play with other boys and girls. You can also have many new friends.",
-          "zh": "你擅长打篮球吗？请加入我们的篮球社团。你可以了解更多关于篮球的知识，和其他男生女生一起打球，还可以结交许多新朋友。",
+          "en": "Are you good at playing basketball?",
+          "zh": "你擅长打篮球吗？",
           "words": [
             {
               "w": "be good at doing sth.",
@@ -1703,8 +1826,26 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Call Dave at 697-5821. | E-mail address: dave5525@163.com | Time: 3:00-6:00, on Sunday afternoons | Price: $8/hour",
-          "zh": "请致电 697-5821 联系戴夫。| 电子邮箱：dave5525@163.com | 时间：周日下午 3:00—6:00 | 费用：每小时 8 美元",
+          "en": "Please join our basketball club.",
+          "zh": "请加入我们的篮球社团。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "You can learn more about basketball. You can play with other boys and girls. You can also have many new friends.",
+          "zh": "你可以了解更多关于篮球的知识，和其他男生女生一起打球，还可以结交许多新朋友。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Call Dave at 697-5821.",
+          "zh": "请致电 697-5821 联系戴夫。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "E-mail address: dave5525@163.com · Time: 3:00-6:00, on Sunday afternoons · Price: $8/hour",
+          "zh": "电子邮箱：dave5525@163.com；时间：周日下午 3:00—6:00；费用：每小时 8 美元",
           "words": []
         }
       ],
@@ -1958,8 +2099,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "However, over the past few years, many of them have started using paper (纸) ones. Are paper straws really better than plastic straws?",
-          "zh": "然而，在过去几年里，其中许多商家已经开始改用纸吸管。纸吸管真的比塑料吸管更好吗？",
+          "en": "However, over the past few years, many of them have started using paper (纸) ones.",
+          "zh": "然而，在过去几年里，其中许多商家已经开始改用纸吸管。",
           "words": [
             {
               "w": "however",
@@ -1974,15 +2115,28 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "Are paper straws really better than plastic straws?",
+          "zh": "纸吸管真的比塑料吸管更好吗？",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "A plastic straw usually takes more than 200 years to break down (分解). It slowly turns into smaller and smaller pieces of plastic.",
-          "zh": "一根塑料吸管通常需要 200 多年才能分解。它会慢慢变成越来越小的塑料碎片。",
+          "en": "A plastic straw usually takes more than 200 years to break down (分解).",
+          "zh": "一根塑料吸管通常需要 200 多年才能分解。",
           "words": [
             {
               "w": "break down",
               "pos": "phr.",
               "zh": "分解；降解"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "It slowly turns into smaller and smaller pieces of plastic.",
+          "zh": "它会慢慢变成越来越小的塑料碎片。",
+          "words": [
             {
               "w": "turn into",
               "pos": "phr.",
@@ -1992,14 +2146,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "If they fall into the sea, seabirds and fish will think the pieces are food for them to eat. It is bad for their health and may even kill them.",
-          "zh": "如果它们掉进海里，海鸟和鱼会把这些碎片当成食物吃掉。这对它们的健康有害，甚至可能致其死亡。",
+          "en": "If they fall into the sea, seabirds and fish will think the pieces are food for them to eat.",
+          "zh": "如果它们掉进海里，海鸟和鱼会把这些碎片当成食物吃掉。",
           "words": [
             {
               "w": "fall into",
               "pos": "phr.",
               "zh": "落入；掉进"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "It is bad for their health and may even kill them.",
+          "zh": "这对它们的健康有害，甚至可能致其死亡。",
+          "words": [
             {
               "w": "be bad for",
               "pos": "phr.",
@@ -2014,8 +2175,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Paper straws are quite different. They start to break down within just three days. They are much safer for animals and better for the environment (环境).",
-          "zh": "纸吸管则截然不同。它们只需三天就开始分解，对动物安全得多，也更有利于环境。",
+          "en": "Paper straws are quite different.",
+          "zh": "纸吸管则截然不同。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "They start to break down within just three days. They are much safer for animals and better for the environment (环境).",
+          "zh": "它们只需三天就开始分解，对动物安全得多，也更有利于环境。",
           "words": [
             {
               "w": "within",
@@ -2031,8 +2198,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "However, some people still don't like paper straws. They think that using a paper straw will affect (影响) the taste of the drink.",
-          "zh": "然而，仍有一些人不喜欢纸吸管。他们认为使用纸吸管会影响饮品的口感。",
+          "en": "However, some people still don't like paper straws.",
+          "zh": "然而，仍有一些人不喜欢纸吸管。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "They think that using a paper straw will affect (影响) the taste of the drink.",
+          "zh": "他们认为使用纸吸管会影响饮品的口感。",
           "words": [
             {
               "w": "affect",
@@ -2048,8 +2221,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "If you are one of them, here are some other things you can use. For example, glass straws are easy to clean and can be used for a long time.",
-          "zh": "如果你也是其中之一，这里还有一些其他可以使用的替代品。例如，玻璃吸管容易清洗，而且可以使用很长时间。",
+          "en": "If you are one of them, here are some other things you can use.",
+          "zh": "如果你也是其中之一，这里还有一些其他可以使用的替代品。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "For example, glass straws are easy to clean and can be used for a long time.",
+          "zh": "例如，玻璃吸管容易清洗，而且可以使用很长时间。",
           "words": [
             {
               "w": "for example",
@@ -2065,14 +2244,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "You can even use straws made from real straws. That's what many people did in the 1800s—before plastic straws were invented (发明).",
-          "zh": "你甚至可以用真正的麦秆制成的吸管。那正是 19 世纪（1800 年代）塑料吸管发明之前许多人的做法。",
+          "en": "You can even use straws made from real straws.",
+          "zh": "你甚至可以用真正的麦秆制成的吸管。",
           "words": [
             {
               "w": "be made from",
               "pos": "phr.",
               "zh": "由……制成"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "That's what many people did in the 1800s—before plastic straws were invented (发明).",
+          "zh": "那正是 19 世纪（1800 年代）塑料吸管发明之前许多人的做法。",
+          "words": [
             {
               "w": "invent",
               "pos": "v.",
@@ -2319,8 +2505,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Dark blue jackets. Stripped ties (条纹领带). Gray trousers. Blue dresses. These things are all too usual to students at Australia's Kingswood College—they are part of the school uniform.",
-          "zh": "深蓝色西装外套、条纹领带、灰色长裤、蓝色连衣裙。这些东西对澳大利亚金斯伍德学院的学生来说再平常不过——它们都是校服的一部分。",
+          "en": "Dark blue jackets. Stripped ties (条纹领带). Gray trousers.",
+          "zh": "深蓝色西装外套、条纹领带、灰色长裤、蓝色连衣裙。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Blue dresses. These things are all too usual to students at Australia's Kingswood College—they are part of the school uniform.",
+          "zh": "这些东西对澳大利亚金斯伍德学院的学生来说再平常不过——它们都是校服的一部分。",
           "words": [
             {
               "w": "usual",
@@ -2359,8 +2551,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Elisabeth Lenders is the headmaster of the school. She said the difference started about three years ago.",
-          "zh": "伊丽莎白·伦德斯是这所学校的校长。她说这一变化大约始于三年前。",
+          "en": "Elisabeth Lenders is the headmaster of the school.",
+          "zh": "伊丽莎白·伦德斯是这所学校的校长。",
           "words": [
             {
               "w": "headmaster",
@@ -2371,7 +2563,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "By replacing (取代) its old uniform with active wear, the school wants to help students to exercise more.",
+          "en": "She said the difference started about three years ago.",
+          "zh": "她说这一变化大约始于三年前。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "By replacing (取代) its old uniform with <u>active wear</u>, the school wants to help students to exercise more.",
           "zh": "通过用运动服取代旧式校服，学校希望帮助学生多多锻炼身体。",
           "words": [
             {
@@ -2405,8 +2603,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Fewer activities and longer phone time are making young people unhappy and unhealthy. It's found at Kingswood College that having to wear a uniform is difficult to do sports.",
-          "zh": "更少的运动和更长的看手机时间正让年轻人变得既不开心又不健康。金斯伍德学院发现，不得不穿传统校服让人很难开展体育运动。",
+          "en": "Fewer activities and longer phone time are making young people unhappy and unhealthy.",
+          "zh": "更少的运动和更长的看手机时间正让年轻人变得既不开心又不健康。",
           "words": [
             {
               "w": "unhealthy",
@@ -2416,15 +2614,28 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 4,
+          "en": "It's found at Kingswood College that having to wear a uniform is difficult to do sports.",
+          "zh": "金斯伍德学院发现，不得不穿传统校服让人很难开展体育运动。",
+          "words": []
+        },
+        {
           "para": 5,
-          "en": "Lender said that a uniform was about making students look tidy. In the 21st century, it's more important for students to be comfortable and healthy.",
-          "zh": "伦德斯说，过去校服主要是为了让学生看起来整洁。而在 21 世纪，让学生感到舒适和健康更为重要。",
+          "en": "Lender said that a uniform was about making students look tidy.",
+          "zh": "伦德斯说，过去校服主要是为了让学生看起来整洁。",
           "words": [
             {
               "w": "tidy",
               "pos": "adj.",
               "zh": "整洁的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "In the 21st century, it's more important for students to be comfortable and healthy.",
+          "zh": "而在 21 世纪，让学生感到舒适和健康更为重要。",
+          "words": [
             {
               "w": "comfortable",
               "pos": "adj.",
@@ -2434,14 +2645,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "With the new \"uniform\", students can exercise whenever they want to, not only in their P.E. class. They don't need to get dressed in their sportswear and take off after P.E. class.",
-          "zh": "穿上这套新“校服”，学生们想运动时随时都能锻炼，而不仅限于体育课上。他们不必在上体育课前换穿运动服，也不必课后再脱下来。",
+          "en": "With the new \"uniform\", students can exercise whenever they want to, not only in their P.E. class.",
+          "zh": "穿上这套新“校服”，学生们想运动时随时都能锻炼，而不仅限于体育课上。",
           "words": [
             {
               "w": "whenever",
               "pos": "conj.",
               "zh": "无论何时；每当"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "They don't need to get dressed in their sportswear and take off after P.E. class.",
+          "zh": "他们不必在上体育课前换穿运动服，也不必课后再脱下来。",
+          "words": [
             {
               "w": "sportswear",
               "pos": "n.",
@@ -2456,8 +2674,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Most students and their parents welcome the new \"uniform\". Kylie MacCorriston has four sons at the school.",
-          "zh": "大多数学生和家长都很欢迎这套新“校服”。凯莉·麦科里斯顿有四个儿子在这所学校上学。",
+          "en": "Most students and their parents welcome the new \"uniform\".",
+          "zh": "大多数学生和家长都很欢迎这套新“校服”。",
           "words": [
             {
               "w": "welcome",
@@ -2465,6 +2683,12 @@ window.JINAN_PAPERS.push({
               "zh": "欢迎；乐于接受"
             }
           ]
+        },
+        {
+          "para": 6,
+          "en": "Kylie MacCorriston has four sons at the school.",
+          "zh": "凯莉·麦科里斯顿有四个儿子在这所学校上学。",
+          "words": []
         },
         {
           "para": 6,
@@ -2714,14 +2938,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Dear Sophia, There are many rules at my home. I have to be at home on school nights.",
-          "zh": "亲爱的索菲亚：我家里有很多规矩。上学日的晚上我必须待在家里。",
+          "en": "Dear Sophia, There are many rules at my home.",
+          "zh": "亲爱的索菲亚：我家里有很多规矩。",
           "words": [
             {
               "w": "rule",
               "pos": "n.",
               "zh": "规则；规章"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "I have to be at home on school nights.",
+          "zh": "上学日的晚上我必须待在家里。",
+          "words": [
             {
               "w": "on school nights",
               "pos": "phr.",
@@ -2731,8 +2962,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "From Monday to Wednesday night, I have to practice the piano. I can play computer games for only twenty minutes on Wednesday night.",
-          "zh": "从周一到周三晚上，我都必须练钢琴。周三晚上我只能玩二十分钟电脑游戏。",
+          "en": "From Monday to Wednesday night, I have to practice the piano.",
+          "zh": "从周一到周三晚上，我都必须练钢琴。",
           "words": [
             {
               "w": "practice the piano",
@@ -2740,6 +2971,12 @@ window.JINAN_PAPERS.push({
               "zh": "练习弹钢琴"
             }
           ]
+        },
+        {
+          "para": 1,
+          "en": "I can play computer games for only twenty minutes on Wednesday night.",
+          "zh": "周三晚上我只能玩二十分钟电脑游戏。",
+          "words": []
         },
         {
           "para": 1,
@@ -2755,8 +2992,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "I can't watch TV from Monday to Friday. I can go out with my friends on Saturday night, but I have to come back home before 9:00 p.m.",
-          "zh": "周一到周五我不能看电视。周六晚上我可以和朋友出去玩，但必须在晚上 9 点前回家。",
+          "en": "I can't watch TV from Monday to Friday.",
+          "zh": "周一到周五我不能看电视。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "I can go out with my friends on Saturday night, but I have to come back home before 9:00 p.m.",
+          "zh": "周六晚上我可以和朋友出去玩，但必须在晚上 9 点前回家。",
           "words": [
             {
               "w": "go out",
@@ -2772,8 +3015,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Are there any rules at your home? Write and tell me about them. — Molly",
-          "zh": "你家里有什么规矩吗？写信告诉我吧。——莫莉",
+          "en": "Are there any rules at your home?",
+          "zh": "你家里有什么规矩吗？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Write and tell me about them.",
+          "zh": "写信告诉我吧。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Molly",
+          "zh": "——莫莉",
           "words": []
         },
         {
@@ -2785,8 +3040,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Dear Molly, There are also many rules at my home. On school nights, I can't go out, either.",
-          "zh": "亲爱的莫莉：我家里也有很多规矩。上学日的晚上我也不能出门。",
+          "en": "Dear Molly, There are also many rules at my home.",
+          "zh": "亲爱的莫莉：我家里也有很多规矩。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "On school nights, I can't go out, either.",
+          "zh": "上学日的晚上我也不能出门。",
           "words": [
             {
               "w": "either",
@@ -2797,14 +3058,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "I have to practice the violin on Monday night and Thursday night. I can watch TV for only half an hour on Tuesday night.",
-          "zh": "我必须在周一和周四晚上练小提琴。周二晚上我只能看半小时电视。",
+          "en": "I have to practice the violin on Monday night and Thursday night.",
+          "zh": "我必须在周一和周四晚上练小提琴。",
           "words": [
             {
               "w": "practice the violin",
               "pos": "phr.",
               "zh": "练习拉小提琴"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "I can watch TV for only half an hour on Tuesday night.",
+          "zh": "周二晚上我只能看半小时电视。",
+          "words": [
             {
               "w": "half an hour",
               "pos": "n. phr.",
@@ -2820,8 +3088,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "On Saturday, I can go shopping with my friends, but I can only buy some school things. My parents buy the other things for me. — Sophia",
-          "zh": "周六我可以和朋友们去购物，但只能买一些学习用品，其他东西都由父母帮我买。——索菲亚",
+          "en": "On Saturday, I can go shopping with my friends, but I can only buy some school things. My parents buy the other things for me.",
+          "zh": "周六我可以和朋友们去购物，但只能买一些学习用品，其他东西都由父母帮我买。",
           "words": [
             {
               "w": "go shopping",
@@ -2834,6 +3102,12 @@ window.JINAN_PAPERS.push({
               "zh": "学习用品"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "Sophia",
+          "zh": "——索菲亚",
+          "words": []
         }
       ],
       "questions": [
@@ -3291,8 +3565,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "My name is Sarah. I'm from London. Today I want [[71|to tell]] you something about my cousin, Rose.",
-          "zh": "我叫莎拉，来自伦敦。今天我想给你讲讲关于我表妹露丝的一些事情。",
+          "en": "My name is Sarah. I'm from London.",
+          "zh": "我叫莎拉，来自伦敦。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Today I want [[71|to tell]] you something about my cousin, Rose.",
+          "zh": "今天我想给你讲讲关于我表妹露丝的一些事情。",
           "words": [
             {
               "w": "want to do sth.",
@@ -3308,8 +3588,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Rose is nine years old. She is an [[72|American]] girl. Now she lives in Jinan with [[73|her]] parents.",
-          "zh": "露丝九岁了，她是一名美国女孩。现在她和父母一起住在济南。",
+          "en": "Rose is nine years old. She is an [[72|American]] girl.",
+          "zh": "露丝九岁了，她是一名美国女孩。",
           "words": [
             {
               "w": "American",
@@ -3320,8 +3600,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Her parents work in Jinan. Her mother isn't a [[74|musician]], but she can sing very well.",
-          "zh": "她的父母在济南工作。她的妈妈不是音乐家，但她唱歌唱得非常好。",
+          "en": "Now she lives in Jinan with [[73|her]] parents.",
+          "zh": "现在她和父母一起住在济南。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Her parents work in Jinan.",
+          "zh": "她的父母在济南工作。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Her mother isn't a [[74|musician]], but she can sing very well.",
+          "zh": "她的妈妈不是音乐家，但她唱歌唱得非常好。",
           "words": [
             {
               "w": "musician",
@@ -3344,14 +3636,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "She studies in No. 1 Primary School. She likes music and she is really good at [[76|singing]] English songs.",
-          "zh": "她在第一小学上学。她喜欢音乐，而且非常擅长唱英文歌。",
+          "en": "She studies in No. 1 Primary School.",
+          "zh": "她在第一小学上学。",
           "words": [
             {
               "w": "primary school",
               "pos": "n. phr.",
               "zh": "小学"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "She likes music and she is really good at [[76|singing]] English songs.",
+          "zh": "她喜欢音乐，而且非常擅长唱英文歌。",
+          "words": [
             {
               "w": "be good at doing sth.",
               "pos": "phr.",
@@ -3373,14 +3672,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "She is [[78|friendly]] and she has many Chinese friends now. But sometimes she [[79|misses]] her friends in America.",
-          "zh": "她很友好，现在交了许多中国朋友。不过有时她会想念在美国的朋友。",
+          "en": "She is [[78|friendly]] and she has many Chinese friends now.",
+          "zh": "她很友好，现在交了许多中国朋友。",
           "words": [
             {
               "w": "friendly",
               "pos": "adj.",
               "zh": "友好的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "But sometimes she [[79|misses]] her friends in America.",
+          "zh": "不过有时她会想念在美国的朋友。",
+          "words": [
             {
               "w": "miss",
               "pos": "v.",
@@ -3390,8 +3696,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Today is Saturday. Rose doesn't have to go to school. What are they doing now?",
-          "zh": "今天是星期六，露丝不用去上学。她们现在正在做什么呢？",
+          "en": "Today is Saturday. Rose doesn't have to go to school.",
+          "zh": "今天是星期六，露丝不用去上学。",
           "words": [
             {
               "w": "have to",
@@ -3399,6 +3705,12 @@ window.JINAN_PAPERS.push({
               "zh": "必须；不得不"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "What are they doing now?",
+          "zh": "她们现在正在做什么呢？",
+          "words": []
         },
         {
           "para": 4,
@@ -3646,19 +3958,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Do you often go to the theater? Most people think it is a great place to enjoy the latest films with others. [[81|Here are some tips on how to be a good movie-goer.]]",
-          "zh": "你经常去电影院吗？大多数人认为那里是和大家一起欣赏最新电影的好地方。下面是一些关于如何成为一名文明观影者的小贴士。",
+          "en": "Do you often go to the theater?",
+          "zh": "你经常去电影院吗？",
           "words": [
             {
               "w": "theater",
               "pos": "n.",
               "zh": "电影院；戏院"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Most people think it is a great place to enjoy the latest films with others.",
+          "zh": "大多数人认为那里是和大家一起欣赏最新电影的好地方。",
+          "words": [
             {
               "w": "latest",
               "pos": "adj.",
               "zh": "最新的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "[[81|Here are some tips on how to be a good movie-goer.]]",
+          "zh": "下面是一些关于如何成为一名文明观影者的小贴士。",
+          "words": [
             {
               "w": "tip",
               "pos": "n.",
@@ -3668,8 +3994,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Don't be late. You may disturb (打扰) others if you go into the theater when the film is already playing.",
-          "zh": "不要迟到。如果在电影已经开始放映时才走进影厅，你可能会打扰到其他人。",
+          "en": "Don't be late.",
+          "zh": "不要迟到。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "You may disturb (打扰) others if you go into the theater when the film is already playing.",
+          "zh": "如果在电影已经开始放映时才走进影厅，你可能会打扰到其他人。",
           "words": [
             {
               "w": "disturb",
@@ -3702,8 +4034,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Don't talk or sing. You may have some thoughts about the film and want to share with your parents or friends.",
-          "zh": "不要交谈或唱歌。你可能对电影有些想法，想和父母或朋友分享。",
+          "en": "Don't talk or sing.",
+          "zh": "不要交谈或唱歌。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "You may have some thoughts about the film and want to share with your parents or friends.",
+          "zh": "你可能对电影有些想法，想和父母或朋友分享。",
           "words": [
             {
               "w": "thought",
@@ -3719,8 +4057,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "[[83|But you have to stay quiet during the film.]] The theater is for everyone, so it is important not to talk.",
-          "zh": "但是在观影期间你必须保持安静。电影院是大家的公共场所，所以不说话非常重要。",
+          "en": "[[83|But you have to stay quiet during the film.]]",
+          "zh": "但是在观影期间你必须保持安静。",
           "words": [
             {
               "w": "stay quiet",
@@ -3730,15 +4068,28 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "The theater is for everyone, so it is important not to talk.",
+          "zh": "电影院是大家的公共场所，所以不说话非常重要。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "Don't use your phone or other mobile devices (移动设备). Put your mobile devices into silent mode (静音模式) during the movie.",
-          "zh": "不要使用手机或其他移动设备。观影期间请把移动设备调成静音模式。",
+          "en": "Don't use your phone or other mobile devices (移动设备).",
+          "zh": "不要使用手机或其他移动设备。",
           "words": [
             {
               "w": "mobile device",
               "pos": "n. phr.",
               "zh": "移动设备"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Put your mobile devices into silent mode (静音模式) during the movie.",
+          "zh": "观影期间请把移动设备调成静音模式。",
+          "words": [
             {
               "w": "silent mode",
               "pos": "n. phr.",
@@ -3748,8 +4099,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "[[84|Also, don't use them while the movie is on.]] The light from the screens can be very bright in the dark theater.",
-          "zh": "此外，电影放映期间也不要使用它们。屏幕发出的光在昏暗的影厅里会非常刺眼。",
+          "en": "[[84|Also, don't use them while the movie is on.]]",
+          "zh": "此外，电影放映期间也不要使用它们。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "The light from the screens can be very bright in the dark theater.",
+          "zh": "屏幕发出的光在昏暗的影厅里会非常刺眼。",
           "words": [
             {
               "w": "screen",
@@ -3782,20 +4139,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Don't eat or drink noisily. [[85|It's fine to eat and drink during a film.]] But you have to do it quietly. No one wants to hear your food crunching (吱嘎吱嘎地咀嚼).",
-          "zh": "不要发出声响地吃喝。看电影时吃喝本身是可以的，但你必须安静地吃喝。没人想听见你嚼食物发出的吱嘎声。",
+          "en": "Don't eat or drink noisily.",
+          "zh": "不要发出声响地吃喝。",
           "words": [
             {
               "w": "noisily",
               "pos": "adv.",
               "zh": "吵闹地；大声地"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "[[85|It's fine to eat and drink during a film.]] But you have to do it quietly.",
+          "zh": "看电影时吃喝本身是可以的，但你必须安静地吃喝。",
+          "words": [
             {
               "w": "quietly",
               "pos": "adv.",
               "zh": "安静地"
             }
           ]
+        },
+        {
+          "para": 6,
+          "en": "No one wants to hear your food crunching (吱嘎吱嘎地咀嚼).",
+          "zh": "没人想听见你嚼食物发出的吱嘎声。",
+          "words": []
         }
       ],
       "sharedOptions": [

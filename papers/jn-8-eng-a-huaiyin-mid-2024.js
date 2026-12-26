@@ -57,7 +57,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "● 20:00 World News — The latest (最新的) news from around the world.",
+          "en": "20:00 World News — The latest (最新的) news from around the world.",
           "zh": "20:00 《世界新闻》—— 来自世界各地的最新新闻。",
           "words": [
             {
@@ -74,8 +74,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "● 20:30 Teen Dreams — Listen to 15 teenagers from different places in Asia talking about their dreams for the future. What's the most important for them—money, family, or love?",
-          "zh": "20:30 《青少年梦想》—— 倾听来自亚洲不同地区的 15 名青少年畅谈他们对未来的梦想。对他们来说最重要的是什么——金钱、家庭还是爱情？",
+          "en": "20:30 Teen Dreams — Listen to 15 teenagers from different places in Asia talking about their dreams for the future.",
+          "zh": "20:30 《青少年梦想》—— 倾听来自亚洲不同地区的 15 名青少年畅谈他们对未来的梦想。",
           "words": [
             {
               "w": "teenager",
@@ -96,7 +96,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "● 21:10 Play for Today — Today's play is about a young Chinese who doesn't know how to choose between following his heart to become a pop star and following his parents who are both doctors.",
+          "en": "What's the most important for them—money, family, or love?",
+          "zh": "对他们来说最重要的是什么——金钱、家庭还是爱情？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "21:10 Play for Today — Today's play is about a young Chinese who doesn't know how to choose between following his heart to become a pop star and following his parents who are both doctors.",
           "zh": "21:10 《今日剧场》—— 今天的广播剧讲述了一位中国年轻人的故事，他不知道该如何在追随内心成为流行歌星和听从同为医生的父母之间做出选择。",
           "words": [
             {
@@ -118,8 +124,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "● 21:40 Problem—What Problem? — Phone in to ask Aunt Vera for advice if you have a problem with your parents, friends or love. She will tell you what she thinks.",
-          "zh": "21:40 《烦恼——什么烦恼？》—— 如果你与父母、朋友或感情方面遇到困扰，可以打进电话向维拉阿姨寻求建议。她会告诉你她的想法。",
+          "en": "21:40 Problem—What Problem? — Phone in to ask Aunt Vera for advice if you have a problem with your parents, friends or love.",
+          "zh": "21:40 《烦恼——什么烦恼？》—— 如果你与父母、朋友或感情方面遇到困扰，可以打进电话向维拉阿姨寻求建议。",
           "words": [
             {
               "w": "phone in",
@@ -135,7 +141,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "● 22:30 English Club — Make your English better by listening to tonight's stories about Chinese history.",
+          "en": "She will tell you what she thinks.",
+          "zh": "她会告诉你她的想法。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "22:30 English Club — Make your English better by listening to tonight's stories about Chinese history.",
           "zh": "22:30 《英语俱乐部》—— 通过收听今晚关于中国历史的故事来提升你的英语水平。",
           "words": [
             {
@@ -147,7 +159,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "● 22:50 Sports News — Bring you news, stories and results of games from all over the world.",
+          "en": "22:50 Sports News — Bring you news, stories and results of games from all over the world.",
           "zh": "22:50 《体育新闻》—— 为你带来世界各地的体育新闻、故事和比赛结果。",
           "words": [
             {
@@ -164,7 +176,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "● 23:00 Talk Talk — Yuko Tucker talks with three movie stars about their lives.",
+          "en": "23:00 Talk Talk — Yuko Tucker talks with three movie stars about their lives.",
           "zh": "23:00 《侃侃而谈》—— 优子·塔克与三位电影明星畅聊他们的生活。",
           "words": [
             {
@@ -548,8 +560,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "So I shouted \"Fire! Fire!\"",
-          "zh": "于是我大喊：“着火了！着火了！”",
+          "en": "So I shouted \"Fire!",
+          "zh": "于是我大喊：“着火了！",
           "words": [
             {
               "w": "shout",
@@ -557,6 +569,12 @@ window.JINAN_PAPERS.push({
               "zh": "大喊"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "Fire!\"",
+          "zh": "着火了！”",
+          "words": []
         },
         {
           "para": 2,
@@ -1577,7 +1595,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "★ One big change was bifocal (双光眼镜) in 1784.",
+          "en": "One big change was bifocal (双光眼镜) in 1784.",
           "zh": "★ 一项重大变化是 1784 年出现的双光眼镜。",
           "words": [
             {
@@ -2423,9 +2441,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "heading": true,
           "en": "Completing the Dialogue · Going to the Movies",
-          "zh": "下班相约看电影",
+          "zh": "补全对话 · 去看电影",
           "words": [
             {
               "w": "comedy",
@@ -3817,8 +3834,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "He said to his friends, \"What a big and heavy elephant! Can you tell me [[68|how]]to weigh (称重) it?\"",
-          "zh": "他对朋友们说：“多么又大又重的大象啊！你们能告诉我怎么称它的重量吗？”",
+          "en": "He said to his friends, \"What a big and heavy elephant!",
+          "zh": "他对朋友们说：“多么又大又重的大象啊！",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Can you tell me [[68|how]] to weigh (称重) it?\"",
+          "zh": "你们能告诉我怎么称它的重量吗？”",
           "words": [
             {
               "w": "weigh",
@@ -3829,7 +3852,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "They thought carefully, [[69|but]]nobody could think of a good way.",
+          "en": "They thought carefully, [[69|but]] nobody could think of a good way.",
           "zh": "大家仔细思考，但是谁也想不出一个好办法。",
           "words": [
             {
@@ -3922,7 +3945,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Cao Chong asked other persons to put some stones [[73|into]]the boat instead of the elephant.",
+          "en": "Cao Chong asked other persons to put some stones [[73|into]] the boat instead of the elephant.",
           "zh": "曹冲让其他人往船里放了一些石头来代替大象。",
           "words": [
             {
@@ -3986,7 +4009,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "What [[75|an]]interesting story!",
+          "en": "What [[75|an]] interesting story!",
           "zh": "多么有趣的一个故事啊！",
           "words": []
         }

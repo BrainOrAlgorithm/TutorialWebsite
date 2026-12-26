@@ -1514,8 +1514,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Aron moved to a big city to start a new job. He had never lived in a big city before.",
-          "zh": "阿伦搬到一座大城市开始一份新工作。他以前从未在大城市生活过。",
+          "en": "Aron moved to a big city to start a new job.",
+          "zh": "阿伦搬到一座大城市开始一份新工作。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "He had never lived in a big city before.",
+          "zh": "他以前从未在大城市生活过。",
           "words": []
         },
         {
@@ -1537,8 +1543,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "It all weighed on him and he felt like [[22|giving up]]. He found no joy in anything.",
-          "zh": "这一切都沉重地压在他心头，他想要放弃。他在任何事情中都找不到乐趣。",
+          "en": "It all weighed on him and he felt like [[22|giving up]].",
+          "zh": "这一切都沉重地压在他心头，他想要放弃。",
           "words": [
             {
               "w": "weigh on",
@@ -1553,9 +1559,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "He found no joy in anything.",
+          "zh": "他在任何事情中都找不到乐趣。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "But one day, on his way to work, he [[23|saw]] a homeless man on the street. He'd never seen a homeless person before.",
-          "zh": "但有一天，在上班路上，他在街上看见了一位流浪汉。他以前从未见过无家可归的人。",
+          "en": "But one day, on his way to work, he [[23|saw]] a homeless man on the street.",
+          "zh": "但有一天，在上班路上，他在街上看见了一位流浪汉。",
           "words": [
             {
               "w": "homeless",
@@ -1563,6 +1575,12 @@ window.JINAN_PAPERS.push({
               "zh": "无家可归的"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "He'd never seen a homeless person before.",
+          "zh": "他以前从未见过无家可归的人。",
+          "words": []
         },
         {
           "para": 2,
@@ -1590,8 +1608,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The man looked at him and listened to him [[26|carefully]] the whole time. Then Aron asked him a question.",
-          "zh": "那人看着他，全程认真地听他倾诉。接着阿伦问了他一个问题。",
+          "en": "The man looked at him and listened to him [[26|carefully]] the whole time.",
+          "zh": "那人看着他，全程认真地听他倾诉。",
           "words": [
             {
               "w": "carefully",
@@ -1599,6 +1617,12 @@ window.JINAN_PAPERS.push({
               "zh": "认真地"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "Then Aron asked him a question.",
+          "zh": "接着阿伦问了他一个问题。",
+          "words": []
         },
         {
           "para": 3,
@@ -1619,14 +1643,38 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"I was in a war. Many of my friends died. My legs got hurt badly.",
-          "zh": "“我参加过一场战争。我的许多朋友牺牲了，我的双腿也受了重伤。",
+          "en": "\"I was in a war.",
+          "zh": "“我参加过一场战争。",
           "words": []
         },
         {
           "para": 3,
-          "en": "[[28|When]] I came home, I couldn't find a job. My wife left me. I lost [[29|everything]]. Life hurt a lot,\" the man said.",
-          "zh": "当我回到家时，我找不到工作。妻子离开了我。我失去了一切。生活给了我很大的伤痛。”那人说道。",
+          "en": "Many of my friends died. My legs got hurt badly.",
+          "zh": "我的许多朋友牺牲了，我的双腿也受了重伤。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "[[28|When]] I came home, I couldn't find a job.",
+          "zh": "当我回到家时，我找不到工作。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "My wife left me.",
+          "zh": "妻子离开了我。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I lost [[29|everything]].",
+          "zh": "我失去了一切。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Life hurt a lot,\" the man said.",
+          "zh": "生活给了我很大的伤痛。”那人说道。",
           "words": []
         },
         {
@@ -1643,7 +1691,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "I still feel [[31|lucky]] for each day that I'm alive.\"",
+          "en": "I still feel [[31|lucky]] for each day that I'm alive (活着的).\"",
           "zh": "对于活着的每一天，我依然感到幸运。”",
           "words": [
             {
@@ -1655,7 +1703,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Compared to losing one's [[32|friends]] in a war, getting hurt and becoming disabled, Aron found his own problems seemed [[33|less difficult]] to deal with.",
+          "en": "Compared to losing one's [[32|friends]] in a war, getting hurt and becoming disabled, Aron found his own problems seemed [[33|less difficult]] to deal with (处理).",
           "zh": "与在战争中失去朋友、负伤致残相比，阿伦发现自己的问题似乎没那么难处理了。",
           "words": [
             {
@@ -2309,14 +2357,26 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "It's great to hear that you can come and stay with us for the summer. Let me tell you something about our house.",
-          "zh": "听说你暑假能来和我们一起住真是太好了。让我给你介绍一下我们的房子吧。",
+          "en": "It's great to hear that you can come and stay with us for the summer.",
+          "zh": "听说你暑假能来和我们一起住真是太好了。",
           "words": []
         },
         {
           "para": 2,
-          "en": "Well, it's not very big, but it's really nice. There are two bedrooms and a bathroom upstairs.",
-          "zh": "嗯，它不是很大，但真的很舒适。楼上有两间卧室和一间浴室。",
+          "en": "Let me tell you something about our house.",
+          "zh": "让我给你介绍一下我们的房子吧。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Well, it's not very big, but it's really nice.",
+          "zh": "嗯，它不是很大，但真的很舒适。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "There are two bedrooms and a bathroom upstairs.",
+          "zh": "楼上有两间卧室和一间浴室。",
           "words": [
             {
               "w": "upstairs",
@@ -2327,8 +2387,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "There is a living room, a dining room and a kitchen downstairs. There is a small garden behind our house.",
-          "zh": "楼下有一间客厅、一间餐厅和一间厨房。我们房子后面还有一个小花园。",
+          "en": "There is a living room, a dining room and a kitchen downstairs.",
+          "zh": "楼下有一间客厅、一间餐厅和一间厨房。",
           "words": [
             {
               "w": "downstairs",
@@ -2338,15 +2398,33 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 3,
-          "en": "Glenford is a small town but there are lots of places to go to. There is a supermarket. It's not too far away from our house.",
-          "zh": "格伦福德是个小镇，但有很多可去的地方。有一家超市，离我们家不太远。",
+          "para": 2,
+          "en": "There is a small garden behind our house.",
+          "zh": "我们房子后面还有一个小花园。",
           "words": []
         },
         {
           "para": 3,
-          "en": "Do you like French food? Well, there is a great French restaurant on the right of the supermarket.",
-          "zh": "你喜欢法国菜吗？超市右边就有一家很棒的法国餐厅。",
+          "en": "Glenford is a small town but there are lots of places to go to.",
+          "zh": "格伦福德是个小镇，但有很多可去的地方。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "There is a supermarket. It's not too far away from our house.",
+          "zh": "有一家超市，离我们家不太远。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Do you like French food?",
+          "zh": "你喜欢法国菜吗？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Well, there is a great French restaurant on the right of the supermarket.",
+          "zh": "超市右边就有一家很棒的法国餐厅。",
           "words": [
             {
               "w": "on the right of",
@@ -2357,14 +2435,32 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "I know you like reading. Well, there is a library near our house.",
-          "zh": "我知道你喜欢阅读。我们家附近就有一座图书馆。",
+          "en": "I know you like reading.",
+          "zh": "我知道你喜欢阅读。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Well, there is a library near our house.",
+          "zh": "我们家附近就有一座图书馆。",
           "words": []
         },
         {
           "para": 4,
-          "en": "Well, that's all for now. I know you will arrive next month. Please tell me the date and the time. I will meet you at the airport.",
-          "zh": "好了，就先说到这里吧。我知道你下个月就到了。请告诉我具体日期和时间，我会去机场接你。",
+          "en": "Well, that's all for now.",
+          "zh": "好了，就先说到这里吧。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "I know you will arrive next month.",
+          "zh": "我知道你下个月就到了。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Please tell me the date and the time. I will meet you at the airport.",
+          "zh": "请告诉我具体日期和时间，我会去机场接你。",
           "words": [
             {
               "w": "airport",
@@ -2637,8 +2733,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "With the development of modern technology, robots are going into many fields of human beings. They can be ordered to do different jobs and finish them well.",
-          "zh": "随着现代科技的发展，机器人正走进人类生活的众多领域。它们可以被指令去完成不同的工作，并且完成得非常出色。",
+          "en": "With the development of modern technology, robots are going into many fields of human beings.",
+          "zh": "随着现代科技的发展，机器人正走进人类生活的众多领域。",
           "words": [
             {
               "w": "development",
@@ -2653,9 +2749,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "They can be ordered to do different jobs and finish them well.",
+          "zh": "它们可以被指令去完成不同的工作，并且完成得非常出色。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "Robot Alexander: 2.32 m with a handsome face, designed in China. Price: $9,900 per robot.",
-          "zh": "亚历山大机器人：身高2.32米，面容英俊，中国设计。售价：每台9900美元。",
+          "en": "Robot Alexander · 2.32 m with a handsome face, designed in China.",
+          "zh": "亚历山大机器人：身高2.32米，面容英俊，中国设计。",
           "words": [
             {
               "w": "design",
@@ -2666,8 +2768,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "He helps build cars and does simple jobs over and over again. Fewer people will do such boring jobs, but Alexander will never get bored.",
-          "zh": "他协助制造汽车，并反复做着简单的工作。越来越少的人愿意做这类枯燥的活儿，但亚历山大永远不会感到厌倦。",
+          "en": "Price: $9,900 per robot.",
+          "zh": "售价：每台9900美元。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "He helps build cars and does simple jobs over and over again.",
+          "zh": "他协助制造汽车，并反复做着简单的工作。",
           "words": [
             {
               "w": "over and over again",
@@ -2677,21 +2785,40 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 3,
-          "en": "Robot Joanna: A middle-aged lady who is 1.67 m, designed in India. Price: $10,100 per robot.",
-          "zh": "乔安娜机器人：一位身高1.67米的中年女士形象，印度设计。售价：每台10100美元。",
+          "para": 2,
+          "en": "Fewer people will do such boring jobs, but Alexander will never get bored.",
+          "zh": "越来越少的人愿意做这类枯燥的活儿，但亚历山大永远不会感到厌倦。",
           "words": []
         },
         {
           "para": 3,
-          "en": "Joanna is easy-going and acts like a lovely housewife. She does a lot of housework, such as cooking, washing and keeping the house clean and tidy.",
-          "zh": "乔安娜性格随和，举止像一位可爱的家庭主妇。她会做很多家务，比如做饭、洗衣，以及保持家里干净整洁。",
+          "en": "Robot Joanna · A middle-aged lady who is 1.67 m, designed in India.",
+          "zh": "乔安娜机器人：一位身高1.67米的中年女士形象，印度设计。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Price: $10,100 per robot.",
+          "zh": "售价：每台10100美元。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Joanna is easy-going and acts like a lovely housewife.",
+          "zh": "乔安娜性格随和，举止像一位可爱的家庭主妇。",
           "words": [
             {
               "w": "easy-going",
               "pos": "adj.",
               "zh": "随和的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "She does a lot of housework, such as cooking, washing and keeping the house clean and tidy.",
+          "zh": "她会做很多家务，比如做饭、洗衣，以及保持家里干净整洁。",
+          "words": [
             {
               "w": "tidy",
               "pos": "adj.",
@@ -2701,20 +2828,32 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Robot Susan: Only 1.10 m, a pretty girl coming from France. She can sing many songs and dance to music.",
-          "zh": "苏珊机器人：仅高1.10米，是一位来自法国的漂亮女孩。她会唱许多歌，还会伴着音乐跳舞。",
+          "en": "Robot Susan · Only 1.10 m, a pretty girl coming from France.",
+          "zh": "苏珊机器人：仅高1.10米，是一位来自法国的漂亮女孩。",
           "words": []
         },
         {
           "para": 4,
-          "en": "If you're tired from study and work, Susan will tell you funny stories and keep you laughing a lot. Price: $13,700 per robot.",
-          "zh": "如果你因为学习和工作而感到疲惫，苏珊会给你讲有趣的故事，逗得你开怀大笑。售价：每台13700美元。",
+          "en": "She can sing many songs and dance to music.",
+          "zh": "她会唱许多歌，还会伴着音乐跳舞。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "If you're tired from study and work, Susan will tell you funny stories and keep you laughing a lot.",
+          "zh": "如果你因为学习和工作而感到疲惫，苏珊会给你讲有趣的故事，逗得你开怀大笑。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Price: $13,700 per robot.",
+          "zh": "售价：每台13700美元。",
           "words": []
         },
         {
           "para": 5,
-          "en": "Robot Charles: A snake-shaped robot, designed in Australia, less than 1 meter long. Price: $9,760 per robot.",
-          "zh": "查尔斯机器人：一款蛇形机器人，澳大利亚设计，身长不足1米。售价：每台9760美元。",
+          "en": "Robot Charles · A snake-shaped robot, designed in Australia, less than 1 meter long.",
+          "zh": "查尔斯机器人：一款蛇形机器人，澳大利亚设计，身长不足1米。",
           "words": [
             {
               "w": "snake-shaped",
@@ -2722,6 +2861,12 @@ window.JINAN_PAPERS.push({
               "zh": "蛇形的"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "Price: $9,760 per robot.",
+          "zh": "售价：每台9760美元。",
+          "words": []
         },
         {
           "para": 5,
@@ -2996,8 +3141,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "China is a country in East Asia. It is large in more than one way.",
-          "zh": "中国是东亚的一个国家。它的“大”体现在不止一个方面。",
+          "en": "China is a country in East Asia.",
+          "zh": "中国是东亚的一个国家。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "It is large in more than one way.",
+          "zh": "它的“大”体现在不止一个方面。",
           "words": []
         },
         {
@@ -3031,26 +3182,38 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "This large country has many different kinds of land. It has some very low areas of land.",
-          "zh": "这个幅员辽阔的国家拥有许多不同类型的地形。它有一些非常低洼的地区。",
+          "en": "This large country has many different kinds of land.",
+          "zh": "这个幅员辽阔的国家拥有许多不同类型的地形。",
           "words": []
         },
         {
           "para": 2,
-          "en": "In fact, the sixth lowest point on Earth is in China. It is Ayding Lake in the Turpan Depression.",
+          "en": "It has some very low areas of land.",
+          "zh": "它有一些非常低洼的地区。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "In fact, the sixth lowest point on Earth is in China. It is Ayding Lake in the Turpan Depression (吐鲁番盆地).",
           "zh": "事实上，地球上第六低点就在中国，它是位于吐鲁番盆地的艾丁湖。",
           "words": []
         },
         {
           "para": 2,
-          "en": "Other parts of China have mountains. For example, part of the Himalayan mountain is in the west part of the country. This area has some of the highest mountains in the world.",
-          "zh": "中国其他地区还有高山。例如，喜马拉雅山脉的一部分就在中国的西部，这一区域拥有世界上一些最高的山峰。",
+          "en": "Other parts of China have mountains.",
+          "zh": "中国其他地区还有高山。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "For example, part of the Himalayan mountain is in the west part of the country. This area has some of the highest mountains in the world.",
+          "zh": "例如，喜马拉雅山脉的一部分就在中国的西部，这一区域拥有世界上一些最高的山峰。",
           "words": []
         },
         {
           "para": 3,
-          "en": "The snow in the mountains is a source of many rivers. In fact, the snow makes two of China's most important rivers. They are the Yellow River and the Yangtze River.",
-          "zh": "高山上的积雪是许多河流的源头。事实上，这些积雪孕育了中国最重要的两条河流——黄河与长江。",
+          "en": "The snow in the mountains is a source (源头) of many rivers.",
+          "zh": "高山上的积雪是许多河流的源头。",
           "words": [
             {
               "w": "source",
@@ -3061,8 +3224,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The Yellow River is China's second longest river. It is very special to the Chinese people, as it was the birthplace of Chinese civilization.",
-          "zh": "黄河是中国第二长河。它对中国人民意义非凡，因为它是中华文明的发源地。",
+          "en": "In fact, the snow makes two of China's most important rivers. They are the Yellow River and the Yangtze River.",
+          "zh": "事实上，这些积雪孕育了中国最重要的两条河流——黄河与长江。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "The Yellow River is China's second longest river.",
+          "zh": "黄河是中国第二长河。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "It is very special to the Chinese people, as it was the birthplace of Chinese civilization (文明).",
+          "zh": "它对中国人民意义非凡，因为它是中华文明的发源地。",
           "words": [
             {
               "w": "birthplace",
@@ -3096,7 +3271,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "So visitors can enjoy diverse landscapes in this country!",
+          "en": "So visitors can enjoy <u>diverse</u> landscapes (景色) in this country!",
           "zh": "因此，游客在这个国家可以欣赏到多种多样的自然风光！",
           "words": [
             {
@@ -3379,7 +3554,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Their conversation soon turned to complaining about the stress in their work and life.",
+          "en": "Their conversation soon turned to complaining (抱怨) about the stress in their work and life.",
           "zh": "他们的谈话很快转到了抱怨工作和生活中的压力上。",
           "words": [
             {
@@ -3391,8 +3566,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "The teacher went to the kitchen and returned with a large pot of coffee and many cups. Some of the cups are expensive and lovely, but some are cheap and not beautiful. The teacher told them to help themselves to the coffee.",
-          "zh": "老师走进厨房，端出一大壶咖啡和许多杯子。有些杯子昂贵精致，有些则廉价普通。老师让他们自便倒咖啡喝。",
+          "en": "The teacher went to the kitchen and returned with a large pot of coffee and many cups.",
+          "zh": "老师走进厨房，端出一大壶咖啡和许多杯子。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Some of the cups are expensive and lovely, but some are cheap and not beautiful.",
+          "zh": "有些杯子又贵又好看，但有些既便宜又不漂亮。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "The teacher told them to help themselves to the coffee.",
+          "zh": "老师让他们自便倒咖啡喝。",
           "words": [
             {
               "w": "help oneself to",
@@ -3403,7 +3590,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "When all the students had a cup of coffee in hand, the teacher said, \"Have you noticed all the nice-looking expensive cups were taken, leaving behind the cheap ones?\"",
+          "en": "When all the students had a cup of coffee in hand, the teacher said, \"Have you noticed all the nice-looking expensive cups were taken, leaving behind the cheap ones?",
           "zh": "当所有学生手里都端着一杯咖啡时，老师说：“你们注意到所有好看又昂贵的杯子都被拿走了，只剩下便宜的吗？”",
           "words": [
             {
@@ -3415,7 +3602,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "\"It's OK for you to want only the best for yourselves, but that is why you have the stress in your work and life even if you're very successful now.\"",
+          "en": "It's OK for you to want only the best for yourselves, but that is why you have the stress in your work and life even if you're very successful now.\"",
           "zh": "“只想要给自己最好的无可厚非，但这正是你们如今即使很成功、在工作和生活中却依然充满压力的原因。”",
           "words": []
         },
@@ -3433,14 +3620,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"Now think about this, life is the coffee, and money and position in society are the cups. They are just tools to hold life. They do not change the quality of life.\"",
-          "zh": "“现在想一想：生活就像咖啡，而金钱和社会地位只是杯子。它们只是盛放生活的容器，并不能改变生活本身的质量。”",
+          "en": "\"Now think about this, life is the coffee, and money and position in society are the cups.",
+          "zh": "“现在想一想：生活就像咖啡，而金钱和社会地位只是杯子。",
           "words": [
             {
               "w": "position",
               "pos": "n.",
               "zh": "地位"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "They are just tools to hold life. They do not change the quality (质量) of life.",
+          "zh": "它们只是盛放生活的容器，并不能改变生活本身的质量。”",
+          "words": [
             {
               "w": "quality",
               "pos": "n.",
@@ -3450,8 +3644,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"Sometimes, we just care about the cups, and we fail to enjoy the coffee. So, don't let the cups drive you, enjoy the coffee instead.\"",
-          "zh": "“有时，我们只顾着在意杯子，反而没能好好品尝咖啡。所以，不要让杯子牵着鼻子走，而要去享受咖啡吧。”",
+          "en": "Sometimes, we just care about the cups, and we fail to enjoy the coffee.",
+          "zh": "“有时，我们只顾着在意杯子，反而没能好好品尝咖啡。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "So, don't let the cups drive you, enjoy the coffee instead.\"",
+          "zh": "所以，不要让杯子牵着鼻子走，而要去享受咖啡吧。”",
           "words": [
             {
               "w": "drive",
@@ -3855,8 +4055,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Yesterday was [[68|a]] terrible day. My alarm didn't go off so I woke up late.",
-          "zh": "昨天真是糟糕的一天。我的闹钟没响，所以我起晚了。",
+          "en": "Yesterday was [[68|a]] terrible day.",
+          "zh": "昨天真是糟糕的一天。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "My alarm didn't go off so I woke up late.",
+          "zh": "我的闹钟没响，所以我起晚了。",
           "words": [
             {
               "w": "go off",
@@ -3867,8 +4073,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "It was seven thirty when I woke up, and I needed to be at school by eight! I [[69|ran]] to the bus stop. But, I still missed the bus.",
-          "zh": "我醒来时已经七点半了，而我必须在八点前到校！我跑向公交车站，但还是错过了公交车。",
+          "en": "It was seven thirty when I woke up, and I needed to be at school by eight!",
+          "zh": "我醒来时已经七点半了，而我必须在八点前到校！",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "I [[69|ran]] to the bus stop. But, I still missed the bus.",
+          "zh": "我跑向公交车站，但还是错过了公交车。",
           "words": [
             {
               "w": "miss",
@@ -3879,14 +4091,26 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "It was eight thirty [[70|when]] I got to school. My teacher was angry and I felt bad all day.",
-          "zh": "当我到达学校时已经八点半了。老师很生气，我一整天心情都很糟。",
+          "en": "It was eight thirty [[70|when]] I got to school.",
+          "zh": "当我到达学校时已经八点半了。",
           "words": []
         },
         {
           "para": 1,
-          "en": "At four thirty, it was time [[71|to go]] home. I was waiting for the bus when... all of a sudden... it began to rain [[72|heavily]].",
-          "zh": "四点半时到了放学回家的时间。我正等着公交车，突然下起了瓢泼大雨。",
+          "en": "My teacher was angry and I felt bad all day.",
+          "zh": "老师很生气，我一整天心情都很糟。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "At four thirty, it was time [[71|to go]] home.",
+          "zh": "四点半时到了放学回家的时间。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "I was waiting for the bus when... all of a sudden... it began to rain [[72|heavily]].",
+          "zh": "我正等着公交车，突然下起了瓢泼大雨。",
           "words": [
             {
               "w": "all of a sudden",
@@ -3902,8 +4126,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "It was like... a really crazy rainstorm! I thought I had an umbrella in [[73|my]] school bag, so I kept trying to look for it.",
-          "zh": "那简直像一场疯狂的暴风雨！我以为书包里装着一把雨伞，便一直翻找着。",
+          "en": "It was like... a really crazy rainstorm!",
+          "zh": "那简直像一场疯狂的暴风雨！",
           "words": [
             {
               "w": "rainstorm",
@@ -3911,6 +4135,12 @@ window.JINAN_PAPERS.push({
               "zh": "暴风雨"
             }
           ]
+        },
+        {
+          "para": 1,
+          "en": "I thought I had an umbrella in [[73|my]] school bag, so I kept trying to look for it.",
+          "zh": "我以为书包里装着一把雨伞，便一直翻找着。",
+          "words": []
         },
         {
           "para": 1,
@@ -3926,8 +4156,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "I was waiting like that... completely wet... for maybe almost an hour. Finally, the bus came and brought me home.",
-          "zh": "我就那样浑身湿透地等了将近一个小时。最后，公交车终于来了，载着我回到家。",
+          "en": "I was waiting like that... completely wet... for maybe almost an hour.",
+          "zh": "我就那样浑身湿透地等了将近一个小时。",
           "words": [
             {
               "w": "completely",
@@ -3938,8 +4168,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "I took a hot shower and ate some warm [[75|dumplings]]. It felt so good to be home.",
-          "zh": "我洗了个热水澡，吃了一些热腾腾的饺子。回到家的感觉真好啊。",
+          "en": "Finally, the bus came and brought me home.",
+          "zh": "最后，公交车终于来了，载着我回到家。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "I took a hot shower and ate some warm [[75|dumplings]].",
+          "zh": "我洗了个热水澡，吃了一些热腾腾的饺子。",
           "words": [
             {
               "w": "dumpling",
@@ -3947,6 +4183,12 @@ window.JINAN_PAPERS.push({
               "zh": "饺子"
             }
           ]
+        },
+        {
+          "para": 1,
+          "en": "It felt so good to be home.",
+          "zh": "回到家的感觉真好啊。",
+          "words": []
         }
       ]
     },
@@ -4267,8 +4509,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Being successful is not easy. However, a study shows that successful people have similar habits. For example, starting a day right is very important to them. [[76|Here are some good habits to start a day right.]]",
-          "zh": "取得成功并不容易。然而，一项研究表明成功人士都有相似的习惯。例如，以正确的方式开启一天对他们而言非常重要。这里有一些能让你以正确方式开启一天的好习惯。",
+          "en": "Being successful is not easy.",
+          "zh": "取得成功并不容易。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "However, a study shows that successful people have similar habits.",
+          "zh": "然而，一项研究表明成功人士都有相似的习惯。",
           "words": [
             {
               "w": "similar",
@@ -4278,9 +4526,45 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "For example, starting a day right is very important to them.",
+          "zh": "例如，以正确的方式开启一天对他们而言非常重要。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "[[76|Here are some good habits to start a day right.]]",
+          "zh": "这里有一些能让你以正确方式开启一天的好习惯。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "• Get up an hour early. Getting up an hour early is a good way to start the day. [[77|Studies show that the morning is the best part of a day.]] Benjamin Franklin would probably agree. He once said, \"Early to bed, early to rise, makes a man healthy, wealthy and wise.\"",
-          "zh": "• 早起一小时。早起一小时是开启一天的好办法。研究表明早晨是一天中最美好的时光。本杰明·富兰克林大概也会赞同。他曾说过：“早睡早起使人健康、富有又明智。”",
+          "en": "Get up an hour early.",
+          "zh": "早起一小时。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Getting up an hour early is a good way to start the day.",
+          "zh": "早起一小时是开启一天的好办法。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "[[77|Studies show that the morning is the best part of a day.]]",
+          "zh": "研究表明早晨是一天中最美好的时光。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Benjamin Franklin would probably agree.",
+          "zh": "本杰明·富兰克林大概也会赞同。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "He once said, \"Early to bed, early to rise, makes a man healthy, wealthy and wise.\"",
+          "zh": "他曾说过：“早睡早起使人健康、富有又明智。”",
           "words": [
             {
               "w": "wealthy",
@@ -4296,8 +4580,26 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "• [[78|Drink a glass of water with lemon juice.]] After brushing your teeth, drink a glass of water with lemon juice. Why? Health experts say that this drink can jump-start your body's cells, and keep them moving throughout the day.",
-          "zh": "• 喝一杯柠檬水。刷完牙后，喝一杯加了柠檬汁的水。为什么呢？健康专家表示，这种饮品可以激活你体内的细胞，让它们一整天都保持活力。",
+          "en": "[[78|Drink a glass of water with lemon juice.]]",
+          "zh": "喝一杯柠檬水。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "After brushing your teeth, drink a glass of water with lemon juice.",
+          "zh": "刷完牙后，喝一杯加了柠檬汁的水。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Why?",
+          "zh": "为什么呢？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Health experts (专家) say that this drink can jump-start (推动) your body's cells (细胞), and keep them moving throughout the day.",
+          "zh": "健康专家表示，这种饮品可以激活你体内的细胞，让它们一整天都保持活力。",
           "words": [
             {
               "w": "jump-start",
@@ -4313,8 +4615,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "• Don't jump into social media as soon as you wake up. [[79|You wake up in the morning.]] You decide to open up your Weibo. Well, don't. Why? Because it may bring unhealthy feelings.",
-          "zh": "• 别一醒来就扎进社交媒体。你在早晨醒来，决定打开微博。好吧，别这么做。为什么？因为它可能会带来不健康的情绪。",
+          "en": "Don't jump into social media (社交媒体) as soon as you wake up.",
+          "zh": "别一醒来就扎进社交媒体。",
           "words": [
             {
               "w": "social media",
@@ -4325,8 +4627,38 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "You see a Weibo post about some society problems and the heated discussion pulls you in. Before you know it, an hour has passed, and you're angry with people you don't even know.",
-          "zh": "你看到一条关于社会问题的微博，激烈的讨论把你卷了进去。不知不觉一个小时过去了，你还对着素不相识的人一肚子火。",
+          "en": "[[79|You wake up in the morning.]]",
+          "zh": "你早上醒来。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "You decide to open up your Weibo.",
+          "zh": "你决定打开你的微博。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Well, don't.",
+          "zh": "嗯，别打开。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Why?",
+          "zh": "为什么呢？",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Because it may bring unhealthy feelings.",
+          "zh": "因为它可能会带来不健康的情绪。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "You see a Weibo post about some society problems and the heated discussion pulls you in.",
+          "zh": "你看到一条关于社会问题的微博，激烈的讨论把你卷了进去。",
           "words": [
             {
               "w": "heated discussion",
@@ -4336,9 +4668,27 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 4,
+          "en": "Before you know it, an hour has passed, and you're angry with people you don't even know.",
+          "zh": "不知不觉一个小时过去了，你还对着素不相识的人一肚子火。",
+          "words": []
+        },
+        {
           "para": 5,
-          "en": "• Exercise! The middle of the day is a busy time for most people. By the end of the day, you may not have the time or energy to exercise. Exercising in the morning stops that from happening.",
-          "zh": "• 锻炼身体！一天中的正午时分对大多数人来说都很忙碌。到了傍晚，你可能又没有时间或精力去锻炼了。在早晨锻炼能避免这种情况发生。",
+          "en": "Exercise!",
+          "zh": "锻炼身体！",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "The middle of the day is a busy time for most people.",
+          "zh": "一天中的正午时分对大多数人来说都很忙碌。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "By the end of the day, you may not have the time or energy to exercise.",
+          "zh": "到了傍晚，你可能又没有时间或精力去锻炼了。",
           "words": [
             {
               "w": "energy",
@@ -4348,9 +4698,27 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 5,
+          "en": "Exercising in the morning stops that from happening.",
+          "zh": "在早晨锻炼能避免这种情况发生。",
+          "words": []
+        },
+        {
           "para": 6,
-          "en": "Isabel Smith, one of the experts, said, \"[[80|To feel better during the day, I tried the healthy morning exercise for a month.]] The result was amazing.\" She also said that she would try her best to keep doing it.",
-          "zh": "专家之一伊莎贝尔·史密斯说：“为了白天感觉更好，我尝试了一个月的健康晨练。结果令人惊叹。”她还表示自己会尽力坚持下去。",
+          "en": "Isabel Smith, one of the experts, said, \"[[80|To feel better during the day, I tried the healthy morning exercise for a month.]]",
+          "zh": "专家之一伊莎贝尔·史密斯说：“为了白天感觉更好，我尝试了一个月的健康晨练。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "The result was amazing.\"",
+          "zh": "结果令人惊叹。”",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "She also said that she would try her best to keep doing it.",
+          "zh": "她还表示自己会尽力坚持下去。",
           "words": [
             {
               "w": "try one's best",

@@ -721,8 +721,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "The summer vacation is coming. It's time to relax. Come to join us!",
-          "zh": "暑假即将到来。是时候放松一下了。快来加入我们吧！",
+          "en": "The summer vacation is coming.",
+          "zh": "暑假即将到来。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "It's time to relax.",
+          "zh": "是时候放松一下了。",
           "words": [
             {
               "w": "relax",
@@ -730,6 +736,12 @@ window.JINAN_PAPERS.push({
               "zh": "放松"
             }
           ]
+        },
+        {
+          "para": 1,
+          "en": "Come to join us!",
+          "zh": "快来加入我们吧！",
+          "words": []
         },
         {
           "para": 2,
@@ -809,7 +821,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "HOW MUCH TO PAY: Local teenagers: $125 each person; Teenagers from other Asian-Pacific countries: $170 each person.",
+          "en": "HOW MUCH TO PAY: Local teenagers: $125 each person · Teenagers from other Asian-Pacific countries: $170 each person",
           "zh": "费用说明：本地青少年每人 125 美元；来自其他亚太国家的青少年每人 170 美元。",
           "words": [
             {
@@ -1694,7 +1706,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "④ Besides monitoring creatures in real time, AI can be used to model the impacts of human activities on the environment and rebuild historical changes.",
+          "en": "④ Besides monitoring creatures in real time, AI can be used to model the <u>impacts</u> of human activities on the environment and rebuild historical changes.",
           "zh": "④ 除了实时监测生物外，人工智能还可以用来模拟人类活动对环境的影响，并重建历史变迁过程。",
           "words": [
             {

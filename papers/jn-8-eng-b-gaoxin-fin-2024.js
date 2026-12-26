@@ -263,7 +263,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "☆ Who are we?",
+          "en": "Who are we?",
           "zh": "☆ 我们是谁？",
           "words": []
         },
@@ -293,7 +293,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "☆ What do we do?",
+          "en": "What do we do?",
           "zh": "☆ 我们做什么？",
           "words": []
         },
@@ -333,7 +333,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "☆ What do we offer?",
+          "en": "What do we offer?",
           "zh": "☆ 我们提供什么？",
           "words": []
         },
@@ -391,7 +391,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "☆ What do we want?",
+          "en": "What do we want?",
           "zh": "☆ 我们需要什么？",
           "words": []
         },
@@ -438,7 +438,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "This is what you can give back to your community.",
+          "en": "<u>This</u> is what you can give back to your community.",
           "zh": "这就是你能回馈社区的方式。",
           "words": [
             {
@@ -1250,7 +1250,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "\"If you throw it away, it goes with other rubbish to become landfill.",
+          "en": "\"If you throw it away, it goes with other rubbish to become <u>landfill</u>.",
           "zh": "“如果你把它扔掉，它就会和其他垃圾一起进入垃圾填埋场。",
           "words": [
             {
@@ -1830,7 +1830,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "★ When my computer doesn't work, I don't have an IT person to turn to.",
+          "en": "When my computer doesn't work, I don't have an IT person to turn to.",
           "zh": "★ 当我的电脑出故障时，我没有信息技术人员可以求助。",
           "words": [
             {
@@ -3927,7 +3927,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Why is walking good [[67|for]]you?",
+          "en": "Why is walking good [[67|for]] you?",
           "zh": "为什么步行对你有好处？",
           "words": [
             {
@@ -4043,7 +4043,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "What's more, walking along pavements (人行道) is [[72|a]]chance to practice road safety skills and make you know better about traffic rules.",
+          "en": "What's more, walking along pavements (人行道) is [[72|a]] chance to practice road safety skills and make you know better about traffic rules.",
           "zh": "此外，沿着人行道行走是一次练习道路安全技能并让你更了解交通规则的机会。",
           "words": [
             {

@@ -68,8 +68,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "• Beijing roast duck — ¥86: Our most popular dish served with pancakes and sauce.",
-          "zh": "• 北京烤鸭（86 元）：我们最受欢迎的菜品，配薄饼和酱料。",
+          "en": "Beijing roast duck — ¥86 · Our most popular dish served with pancakes and sauce.",
+          "zh": "北京烤鸭（86 元）：我们最受欢迎的菜品，配薄饼和酱料。",
           "words": [
             {
               "w": "popular",
@@ -90,8 +90,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "• Gongbao chicken — ¥36: Spicy (辛辣的) chicken with peanuts and vegetables. Great for spice fans!",
-          "zh": "• 宫保鸡丁（36 元）：香辣鸡丁配花生和蔬菜，爱吃辣的人的绝佳选择！",
+          "en": "Gongbao chicken — ¥36 · Spicy (辛辣的) chicken with peanuts and vegetables. Great for spice fans!",
+          "zh": "宫保鸡丁（36 元）：香辣鸡丁配花生和蔬菜，爱吃辣的人的绝佳选择！",
           "words": [
             {
               "w": "spicy",
@@ -119,8 +119,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "• Mutton dumplings — ¥22: Soft dumplings filled with mutton and onions. A filling choice!",
-          "zh": "• 羊肉饺子（22 元）：皮软馅足的羊肉洋葱饺子，很顶饱的选择！",
+          "en": "Mutton dumplings — ¥22 · Soft dumplings filled with mutton and onions. A filling choice!",
+          "zh": "羊肉饺子（22 元）：皮软馅足的羊肉洋葱饺子，很顶饱的选择！",
           "words": [
             {
               "w": "mutton",
@@ -136,8 +136,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "• Beef noodles — ¥16: Soft noodles with beef and cabbage in rich soup. Perfect for cold days!",
-          "zh": "• 牛肉面（16 元）：筋道软面配牛肉、卷心菜与浓郁汤底，寒冷天气的绝配！",
+          "en": "Beef noodles — ¥16 · Soft noodles with beef and cabbage in rich soup. Perfect for cold days!",
+          "zh": "牛肉面（16 元）：筋道软面配牛肉、卷心菜与浓郁汤底，寒冷天气的绝配！",
           "words": [
             {
               "w": "cabbage",
@@ -165,7 +165,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Desserts: Fruit salad (¥20, Sweet sauce with bananas, strawberries, apples and grapes.); Ice cream (¥8); Cake (¥24, Chocolate or strawberry.).",
+          "en": "Desserts · Fruit salad — ¥20 · Sweet sauce with bananas, strawberries, apples and grapes. Ice cream — ¥8 · Cake — ¥24 · Chocolate or strawberry.",
           "zh": "甜点：水果沙拉（20 元，香蕉、草莓、苹果和葡萄配甜酱）；冰淇淋（8 元）；蛋糕（24 元，巧克力味或草莓味）。",
           "words": [
             {
@@ -182,7 +182,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Sale: Any juice with a cake is ¥25 at tea time, from 2:00 p.m. to 4:00 p.m. Half-price Roast Duck every Monday. Buy one get one free for all ice cream.",
+          "en": "Sale · Any juice with a cake is ¥25 at tea time, from 2:00 p.m. to 4:00 p.m. Half-price Roast Duck every Monday. Buy one get one free for all ice cream.",
           "zh": "优惠活动：下午茶时段（下午 2:00 至 4:00）任意果汁配一份蛋糕仅需 25 元；每周一烤鸭半价；所有冰淇淋买一送一。",
           "words": [
             {
@@ -199,7 +199,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "Open Daily: 11:00 AM – 9:00 PM. Address: No. 56 Sunshine Street. Tel: 8765-4321.",
+          "en": "Open Daily: 11:00 AM – 9:00 PM. Address: No. 56 Sunshine Street · Tel: 8765-4321",
           "zh": "每日营业时间：上午 11:00 至晚上 9:00。地址：阳光街 56 号。电话：8765-4321。",
           "words": [
             {
@@ -2930,7 +2930,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "They are on TV, and their story becomes a movie called *Oddball*.",
+          "en": "They are on TV, and their story becomes a movie called Oddball.",
           "zh": "它们登上了电视，它们的故事还被拍成了一部名为《Oddball》的电影。",
           "words": []
         },
@@ -3603,7 +3603,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "[[66|In]]2008, it becomes an intangible cultural heritage (非物质文化遗产) of Kunming.",
+          "en": "[[66|In]] 2008, it becomes an intangible cultural heritage (非物质文化遗产) of Kunming.",
           "zh": "2008 年，它成为昆明的非物质文化遗产。",
           "words": [
             {
@@ -3627,7 +3627,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "There is [[68|a]]sweet story behind this dish.",
+          "en": "There is [[68|a]] sweet story behind this dish.",
           "zh": "这道菜背后有一个温馨的故事。",
           "words": [
             {
@@ -3761,7 +3761,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "[[73|When]]her husband tastes it, he asks, \"What is this delicious dish called?\"",
+          "en": "[[73|When]] her husband tastes it, he asks, \"What is this delicious dish called?\"",
           "zh": "当丈夫品尝它时，他问道：“这道美味的菜叫什么名字？”",
           "words": [
             {

@@ -281,8 +281,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "#1 Gym Team: Do you love moving? Why not join our team and jump, dance and move your body?",
-          "zh": "#1 体操队：你喜欢运动吗？为什么不加入我们队，一起跳跃、跳舞、动起身体呢？",
+          "en": "#1 Gym Team · Do you love moving?",
+          "zh": "#1 体操队：你喜欢运动吗？",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Why not join our team and jump, dance and move your body?",
+          "zh": "为什么不加入我们队，一起跳跃、跳舞、动起身体呢？",
           "words": [
             {
               "w": "why not do",
@@ -293,8 +299,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Come with us and dance in exciting competitions. Get stronger and make new friends at the same time.",
-          "zh": "来和我们一起在激动人心的比赛中起舞吧。在变得更强壮的同时结交新朋友。",
+          "en": "Come with us and dance in exciting competitions.",
+          "zh": "来和我们一起在激动人心的比赛中起舞吧。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Get stronger and make new friends at the same time.",
+          "zh": "在变得更强壮的同时结交新朋友。",
           "words": [
             {
               "w": "at the same time",
@@ -317,8 +329,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "#2 Gardening Team: Do you hate being inside all day? Are you interested in the environment? Then why not come and help us?",
-          "zh": "#2 园艺队：你讨厌整天待在室内吗？你对环境感兴趣吗？那为什么不来帮帮我们呢？",
+          "en": "#2 Gardening Team · Do you hate being inside all day?",
+          "zh": "#2 园艺队：你讨厌整天待在室内吗？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Are you interested in the environment?",
+          "zh": "你对环境感兴趣吗？",
           "words": [
             {
               "w": "be interested in",
@@ -334,14 +352,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "We meet two lunchtimes a week and work hard to grow amazing plants. They have won many prizes in the past years.",
-          "zh": "我们每周利用两个午餐时间聚会，辛勤培育令人惊叹的植物。它们在过去几年赢得了诸多奖项。",
+          "en": "Then why not come and help us?",
+          "zh": "那为什么不来帮帮我们呢？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "We meet two lunchtimes a week and work hard to grow amazing plants.",
+          "zh": "我们每周利用两个午餐时间聚会，辛勤培育令人惊叹的植物。",
           "words": [
             {
               "w": "amazing",
               "pos": "adj.",
               "zh": "令人惊叹的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "<u>They</u> have won many prizes in the past years.",
+          "zh": "它们在过去几年赢得了诸多奖项。",
+          "words": [
             {
               "w": "prize",
               "pos": "n.",
@@ -351,8 +382,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Last year we won a prize in a fruit competition for growing a really big watermelon! We meet at 1 pm on Tuesdays and Thursdays. The fruit and vegetable competitions are usually in summer.",
-          "zh": "去年我们在水果比赛中凭着种出一个超大的西瓜获了奖！我们每周二和周四下午 1 点集合。果蔬比赛通常在夏天举行。",
+          "en": "Last year we won a prize in a fruit competition for growing a really big watermelon!",
+          "zh": "去年我们在水果比赛中凭着种出一个超大的西瓜获了奖！",
           "words": [
             {
               "w": "watermelon",
@@ -362,9 +393,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "We meet at 1 pm on Tuesdays and Thursdays.",
+          "zh": "我们每周二和周四下午 1 点集合。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "The fruit and vegetable competitions are usually in summer.",
+          "zh": "果蔬比赛通常在夏天举行。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "#3 ________: Are you interested in taking photos and learning how to paint pictures? Do you love drawing and choosing colors?",
-          "zh": "#3 ________：你对拍照和学习画画感兴趣吗？你喜欢绘画和挑选色彩吗？",
+          "en": "#3 ________: Are you interested in taking photos and learning how to paint pictures?",
+          "zh": "#3 ________：你对拍照和学习画画感兴趣吗？",
           "words": [
             {
               "w": "take photos",
@@ -375,8 +418,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Then come and have fun with cameras and paint. Make beautiful posters and take amazing photos to win competitions.",
-          "zh": "那就来尽情玩转相机和颜料吧。制作精美海报、拍出惊艳照片去赢得比赛。",
+          "en": "Do you love drawing and choosing colors?",
+          "zh": "你喜欢绘画和挑选色彩吗？",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Then come and have fun with cameras and paint.",
+          "zh": "那就来尽情玩转相机和颜料吧。",
           "words": [
             {
               "w": "have fun with",
@@ -387,8 +436,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "We meet at 5 pm on Wednesdays. We always have a \"best-picture-of-the-week\" competition that you can take part in.",
-          "zh": "我们每周三下午 5 点集合。我们总有一场“每周最佳图片”比赛供你参加。",
+          "en": "Make beautiful posters and take amazing photos to win competitions.",
+          "zh": "制作精美海报、拍出惊艳照片去赢得比赛。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "We meet at 5 pm on Wednesdays.",
+          "zh": "我们每周三下午 5 点集合。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "We always have a \"best-picture-of-the-week\" competition that you can take part in.",
+          "zh": "我们总有一场“每周最佳图片”比赛供你参加。",
           "words": [
             {
               "w": "take part in",
@@ -682,8 +743,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Because of their SMA, the twins only spent two years in the school. However, they didn't think of this as a big loss.",
-          "zh": "由于患有脊髓性肌萎缩症，双胞胎姐妹只在学校读了两年书。不过，她们并未把这视作多大的损失。",
+          "en": "Because of their SMA, the twins only spent two years in the school.",
+          "zh": "由于患有脊髓性肌萎缩症，双胞胎姐妹只在学校读了两年书。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "However, they didn't think of this as a big loss.",
+          "zh": "不过，她们并未把这视作多大的损失。",
           "words": [
             {
               "w": "think of ... as",
@@ -711,14 +778,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The twins' father encouraged them in reading and travelling. He believed that reading and experiencing the world were more important than grades.",
-          "zh": "双胞胎的父亲鼓励她们阅读与旅行。他认为，阅读和体验世界比成绩更重要。",
+          "en": "The twins' father encouraged them in reading and travelling.",
+          "zh": "双胞胎的父亲鼓励她们阅读与旅行。",
           "words": [
             {
               "w": "encourage",
               "pos": "v.",
               "zh": "鼓励"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "He believed that reading and experiencing the world were more important than grades.",
+          "zh": "他认为，阅读和体验世界比成绩更重要。",
+          "words": [
             {
               "w": "grade",
               "pos": "n.",
@@ -728,8 +802,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "From 2017 to 2019, the family went on trips across China. Their vehicle was modified (改进) so that they could lie down and sleep during the long trips.",
-          "zh": "2017 年至 2019 年，一家人踏上了游历中国的旅程。他们的车经过了改装，好让姐妹俩在长途旅行中能够躺下睡觉。",
+          "en": "From 2017 to 2019, the family went on trips across China.",
+          "zh": "2017 年至 2019 年，一家人踏上了游历中国的旅程。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Their vehicle was modified (改进) so that they could lie down and sleep during the long trips.",
+          "zh": "他们的车经过了改装，好让姐妹俩在长途旅行中能够躺下睡觉。",
           "words": [
             {
               "w": "vehicle",
@@ -745,8 +825,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "During the family's trips, they gave away books to children living in poor areas. They hope to share their love for reading. But they felt it wasn't enough and wanted to do more and do it better.",
-          "zh": "在全家旅行期间，她们向贫困地区的孩子们赠书，希望分享对阅读的热爱。但她们觉得这还不够，想做得更多、更好。",
+          "en": "During the family's trips, they gave away books to children living in poor areas. They hope to share their love for reading.",
+          "zh": "在全家旅行期间，她们向贫困地区的孩子们赠书，希望分享对阅读的热爱。",
           "words": [
             {
               "w": "give away",
@@ -756,9 +836,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 4,
+          "en": "But they felt it wasn't enough and wanted to do more and do it better.",
+          "zh": "但她们觉得这还不够，想做得更多、更好。",
+          "words": []
+        },
+        {
           "para": 5,
-          "en": "The twins had been thinking about opening their own library for several years. Recently, the twins decided to put their plans into action, changing their living room into a mini-library.",
-          "zh": "姐妹俩筹划开办自己的图书馆已有几年。最近，她们决定把计划付诸行动，把客厅改造成了一座迷你图书馆。",
+          "en": "The twins had been thinking about opening their own library for several years.",
+          "zh": "姐妹俩筹划开办自己的图书馆已有几年。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Recently, the twins decided to put their plans into action, changing their living room into a mini-library.",
+          "zh": "最近，她们决定把计划付诸行动，把客厅改造成了一座迷你图书馆。",
           "words": [
             {
               "w": "put ... into action",
@@ -791,14 +883,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "\"Living with SMA hasn't been easy, but we are full of hope and never give up when facing any difficulties in life. We want to pass this hope on to others,\" said Zhao Wenjing.",
-          "zh": "“带着脊髓性肌萎缩症生活并不容易，但我们满怀希望，面对生活中的任何困难都永不放弃。我们想把这份希望传递给他人，”赵文静说。",
+          "en": "\"Living with SMA hasn't been easy, but we are full of hope and never give up when facing any difficulties in life.",
+          "zh": "“带着脊髓性肌萎缩症生活并不容易，但我们满怀希望，面对生活中的任何困难都永不放弃。",
           "words": [
             {
               "w": "be full of",
               "pos": "phr.",
               "zh": "充满"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "We want to pass this hope on to others,\" said Zhao Wenjing.",
+          "zh": "我们想把这份希望传递给他人，”赵文静说。",
+          "words": [
             {
               "w": "pass ... on to",
               "pos": "phr.",
@@ -808,8 +907,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "\"Just like healthy people, we have rich feelings and big dreams too. We're different, yet the same,\" said Zhao Yajing.",
-          "zh": "“就像健康人一样，我们也有丰富的情感和远大的梦想。我们与众不同，却又并无二致，”赵雅静说。",
+          "en": "\"Just like healthy people, we have rich feelings and big dreams too.",
+          "zh": "“就像健康人一样，我们也有丰富的情感和远大的梦想。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "We're different, yet the same,\" said Zhao Yajing.",
+          "zh": "我们与众不同，却又并无二致，”赵雅静说。",
           "words": [
             {
               "w": "yet",
@@ -1071,14 +1176,27 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "You've probably heard about Japan's wild fruit market. There a single bunch (串) of grapes can cost over 70 dollars. Although the prices are so high, the fruits are greatly enjoyable in taste.",
-          "zh": "你可能听说过日本令人惊叹的高端水果市场。在那里，一串葡萄就可能卖到 70 多美元。尽管价格高昂，这些水果吃起来却十分美味。",
+          "en": "You've probably heard about Japan's wild fruit market.",
+          "zh": "你可能听说过日本令人惊叹的高端水果市场。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "There a single bunch (串) of grapes can cost over 70 dollars.",
+          "zh": "在那里，一串葡萄就可能卖到 70 多美元。",
           "words": [
             {
               "w": "bunch",
               "pos": "n.",
               "zh": "串；束"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Although the prices are so high, the fruits are greatly enjoyable in taste.",
+          "zh": "尽管价格高昂，这些水果吃起来却十分美味。",
+          "words": [
             {
               "w": "enjoyable",
               "pos": "adj.",
@@ -1088,8 +1206,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Recently, farmers in Japan have produced a wholly new fruit. It is round, juicy, and sweet like a melon but a little bit sour like a lemon. When people hear about it, they can't help how their mouths water.",
-          "zh": "最近，日本农民培育出了一种全新的水果。它浑圆多汁，像甜瓜一样甜，又带有一丝柠檬般的微酸。人们一听说它，就忍不住垂涎欲滴。",
+          "en": "Recently, farmers in Japan have produced a wholly new fruit.",
+          "zh": "最近，日本农民培育出了一种全新的水果。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "It is round, juicy, and sweet like a melon but a little bit sour like a lemon.",
+          "zh": "它浑圆多汁，像甜瓜一样甜，又带有一丝柠檬般的微酸。",
           "words": [
             {
               "w": "juicy",
@@ -1104,9 +1228,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "When people hear about it, they can't help how their mouths water.",
+          "zh": "人们一听说它，就忍不住垂涎欲滴。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "The new fruit is called the Lemon Melon. And it is being grown by five farmers in the city of Furano, Hokkaido. It has the same shape as a watermelon. But the outside has no familiar stripes (条纹), and the inside is white.",
-          "zh": "这种新水果名叫“柠檬瓜”，由北海道富良野市的五位农民种植。它和西瓜形状相同，但表皮没有熟悉的条纹，里面的果肉是白色的。",
+          "en": "The new fruit is called the Lemon Melon. And it is being grown by five farmers in the city of Furano, Hokkaido.",
+          "zh": "这种新水果名叫“柠檬瓜”，由北海道富良野市的五位农民种植。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "It has the same shape as a watermelon. But the outside has no familiar stripes (条纹), and the inside is white.",
+          "zh": "它和西瓜形状相同，但表皮没有熟悉的条纹，里面的果肉是白色的。",
           "words": [
             {
               "w": "the same ... as",
@@ -1122,8 +1258,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Suntory Flowers, the Japanese company that developed the Lemon Melon, said they produced it from a type of melon from abroad. They have been working to improve it over the last five years.",
-          "zh": "研发出柠檬瓜的日本公司三得利花卉表示，他们是以国外的一种甜瓜为原料培育而成的。过去五年里，他们一直致力于改良这一品种。",
+          "en": "Suntory Flowers, the Japanese company that developed the Lemon Melon, said they produced it from a type of melon from abroad.",
+          "zh": "研发出柠檬瓜的日本公司三得利花卉表示，他们是以国外的一种甜瓜为原料培育而成的。",
           "words": [
             {
               "w": "develop",
@@ -1139,6 +1275,12 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
+          "en": "They have been working to improve it over the last five years.",
+          "zh": "过去五年里，他们一直致力于改良这一品种。",
+          "words": []
+        },
+        {
+          "para": 4,
           "en": "The mix of lemon and melon is the result of very many experiments and studies. And this is the first year that they are able to sell the new fruit.",
           "zh": "柠檬与甜瓜风味的融合是大量实验与研究的成果，而今年是他们第一年能够出售这种新水果。",
           "words": [
@@ -1151,14 +1293,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "At one supermarket, Lemon Melons were selling for 22 dollars each. Someone who was able to try some said, \"It's really refreshing. I like it. It has a good balance of sweet and sour and I think it would be the perfect fruit for a hot day.\"",
-          "zh": "在一家超市，柠檬瓜售价为每个 22 美元。一位有幸品尝过的人说：“它真的很清爽。我喜欢它。它的酸甜平衡得很好，我觉得它是炎热天气里的完美水果。”",
+          "en": "At one supermarket, Lemon Melons were selling for 22 dollars each.",
+          "zh": "在一家超市，柠檬瓜售价为每个 22 美元。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Someone who was able to try some said, \"It's really <u>refreshing</u>.",
+          "zh": "一位有幸品尝过的人说：“它真的很清爽。",
           "words": [
             {
               "w": "refreshing",
               "pos": "adj.",
               "zh": "清爽的；提神的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "I like it.",
+          "zh": "我喜欢它。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "It has a good balance of sweet and sour and I think it would be the perfect fruit for a hot day.\"",
+          "zh": "它的酸甜平衡得很好，我觉得它是炎热天气里的完美水果。”",
+          "words": [
             {
               "w": "balance",
               "pos": "n.",
@@ -1168,8 +1329,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Though Lemon Melons sound delicious, don't expect to get your hands on one any time soon. Only about 3,800 of the new fruit are being produced for the season.",
-          "zh": "尽管柠檬瓜听起来很美味，但别指望很快就能买到一个。本季这种新水果仅出产约 3,800 个。",
+          "en": "Though Lemon Melons sound delicious, don't expect to get your hands on one any time soon.",
+          "zh": "尽管柠檬瓜听起来很美味，但别指望很快就能买到一个。",
           "words": [
             {
               "w": "get one's hands on",
@@ -1180,14 +1341,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "If Lemon Melons become a success, they may become part of Japan's expensive fruit market in the long run. At present, one can only dream of their special sweet and sour taste.",
-          "zh": "如果柠檬瓜大获成功，从长远来看它们可能会成为日本高端水果市场的一员。目前，人们只能梦想着它独特的酸甜滋味了。",
+          "en": "Only about 3,800 of the new fruit are being produced for the season.",
+          "zh": "本季这种新水果仅出产约 3,800 个。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "If Lemon Melons become a success, they may become part of Japan's expensive fruit market in the long run.",
+          "zh": "如果柠檬瓜大获成功，从长远来看它们可能会成为日本高端水果市场的一员。",
           "words": [
             {
               "w": "in the long run",
               "pos": "phr.",
               "zh": "从长远来看"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "At present, one can only dream of their special sweet and sour taste.",
+          "zh": "目前，人们只能梦想着它独特的酸甜滋味了。",
+          "words": [
             {
               "w": "at present",
               "pos": "phr.",
@@ -1447,14 +1621,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "A new video series (系列) called Escape from the British Museum came out on August 30th, 2023. It has caused heated discussions in China's social media recently.",
-          "zh": "一部名为《逃出大英博物馆》的新短剧系列于 2023 年 8 月 30 日上线。它近期在中国社交媒体上引发了热烈讨论。",
+          "en": "A new video series (系列) called Escape from the British Museum came out on August 30th, 2023.",
+          "zh": "一部名为《逃出大英博物馆》的新短剧系列于 2023 年 8 月 30 日上线。",
           "words": [
             {
               "w": "come out",
               "pos": "phr.",
               "zh": "上映；出版；推出"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "It has caused heated discussions in China's social media recently.",
+          "zh": "它近期在中国社交媒体上引发了热烈讨论。",
+          "words": [
             {
               "w": "heated discussion",
               "pos": "n.",
@@ -1464,8 +1645,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The three-part series was created by two Chinese video vloggers. It features a woman who plays the role of an ancient jade teapot, a beautiful piece of China's history.",
-          "zh": "这部三集短剧由两位中国视频博主创作。剧中由一名女性扮演一把古代玉壶——中国历史的精美见证。",
+          "en": "The three-part series was created by two Chinese video vloggers.",
+          "zh": "这部三集短剧由两位中国视频博主创作。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "It features a woman who plays the role of an ancient jade teapot, a beautiful piece of China's history.",
+          "zh": "剧中由一名女性扮演一把古代玉壶——中国历史的精美见证。",
           "words": [
             {
               "w": "feature",
@@ -1481,8 +1668,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Her partner is a reporter who helps the jade teapot return to China. Together, they tell a tale of how the teapot, a symbol of Chinese artistry, escapes from the British Museum and finds its way back to China.",
-          "zh": "她的搭档是一名记者，帮助玉壶回到中国。两人共同讲述了这件象征中国精湛工艺的玉壶如何逃离大英博物馆、踏上归乡之路的故事。",
+          "en": "Her partner is a reporter who helps the jade teapot return to China.",
+          "zh": "她的搭档是一名记者，帮助玉壶回到中国。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Together, they tell a tale of how the teapot, a symbol of Chinese artistry, escapes from the British Museum and finds its way back to China.",
+          "zh": "两人共同讲述了这件象征中国精湛工艺的玉壶如何逃离大英博物馆、踏上归乡之路的故事。",
           "words": [
             {
               "w": "symbol",
@@ -1498,8 +1691,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The videos were inspired (赋予灵感) by an Internet friend. He suggested making a video to record the hard way of Chinese cultural relics (文物) returning home from the UK to celebrate the Chinese Lunar New Year and to raise awareness about the importance of cultural heritage (遗产).",
-          "zh": "这些视频的灵感来自一位网友。他建议拍摄一部视频，记录中国文物从英国历经艰辛回家欢度中国农历新年的历程，并借此提升人们对文化遗产重要性的认识。",
+          "en": "The videos were inspired (赋予灵感) by an Internet friend.",
+          "zh": "这些视频的灵感来自一位网友。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "He suggested making a video to record the hard way of Chinese cultural relics (文物) returning home from the UK to celebrate the Chinese Lunar New Year and to raise awareness about the importance of cultural heritage (遗产).",
+          "zh": "他建议拍摄一部视频，记录中国文物从英国历经艰辛回家欢度中国农历新年的历程，并借此提升人们对文化遗产重要性的认识。",
           "words": [
             {
               "w": "raise awareness about",
@@ -1549,8 +1748,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "The British Museum is known to have a total of 23,000 Chinese relics, while about 2,000 Chinese relics are on long-term display. The Chinese objects, from the New Stone Age to the present, include paintings, prints, jades and so on.",
-          "zh": "众所周知，大英博物馆共藏有 23,000 件中国文物，其中约 2,000 件长期展出。这些从新石器时代延续至今的中国藏品涵盖绘画、版画、玉器等。",
+          "en": "The British Museum is known to have a total of 23,000 Chinese relics, while about 2,000 Chinese relics are on long-term display.",
+          "zh": "众所周知，大英博物馆共藏有 23,000 件中国文物，其中约 2,000 件长期展出。",
           "words": [
             {
               "w": "a total of",
@@ -1565,15 +1764,28 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 5,
+          "en": "The Chinese objects, from the New Stone Age to the present, include paintings, prints, jades and so on.",
+          "zh": "这些从新石器时代延续至今的中国藏品涵盖绘画、版画、玉器等。",
+          "words": []
+        },
+        {
           "para": 6,
-          "en": "For long, the British has said that the cultural relics are safer and better protected at the British Museum, to refuse their return. But the British Museum was reported to have lost some cultural relics, which has caused a lot of concern around the world.",
-          "zh": "长期以来，英方一直声称文物在大英博物馆更安全、受保护更好，借此拒绝归还。然而据报道大英博物馆遗失了部分文物，这在全世界引发了极大担忧。",
+          "en": "For long, the British has said that the cultural relics are safer and better protected at the British Museum, to refuse their return.",
+          "zh": "长期以来，英方一直声称文物在大英博物馆更安全、受保护更好，借此拒绝归还。",
           "words": [
             {
               "w": "refuse",
               "pos": "v.",
               "zh": "拒绝"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "But the British Museum was reported to have lost some cultural relics, which has caused a lot of concern around the world.",
+          "zh": "然而据报道大英博物馆遗失了部分文物，这在全世界引发了极大担忧。",
+          "words": [
             {
               "w": "concern",
               "pos": "n.",
@@ -1583,8 +1795,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "The videos are not only fun to watch but also serve as a reminder of the rich history and culture of China. The creators of the series hope that their work will inspire a love for Chinese heritage.",
-          "zh": "这些视频不仅有趣耐看，还提醒着人们中华悠久灿烂的历史文化。短剧主创们希望他们的作品能激发人们对中华文化遗产的热爱。",
+          "en": "The videos are not only fun to watch but also serve as a reminder of the rich history and culture of China.",
+          "zh": "这些视频不仅有趣耐看，还提醒着人们中华悠久灿烂的历史文化。",
           "words": [
             {
               "w": "serve as",
@@ -1597,6 +1809,12 @@ window.JINAN_PAPERS.push({
               "zh": "提醒物；提示"
             }
           ]
+        },
+        {
+          "para": 7,
+          "en": "The creators of the series hope that their work will inspire a love for Chinese heritage.",
+          "zh": "短剧主创们希望他们的作品能激发人们对中华文化遗产的热爱。",
+          "words": []
         },
         {
           "para": 8,
@@ -1775,14 +1993,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "How do you usually decide where to go on vacation? Will you decide where to travel because of the local landmarks (地标)? ____41____ Recently, a new way of travelling — \"food tourism\" has become popular.",
-          "zh": "你平时通常怎么决定去哪儿度假？你会因为当地地标决定旅游目的地吗？【41】或者你会根据美食来选择去处吗？近来，一种全新的旅行方式——“美食旅游”流行起来。",
+          "en": "How do you usually decide where to go on vacation?",
+          "zh": "你平时通常怎么决定去哪儿度假？",
           "words": [
             {
               "w": "go on vacation",
               "pos": "phr.",
               "zh": "去度假"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Will you decide where to travel because of the local landmarks (地标)?",
+          "zh": "你会因为当地的地标来决定去哪里旅行吗？",
+          "words": [
             {
               "w": "landmark",
               "pos": "n.",
@@ -1791,9 +2016,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "[[41|Or do you choose where to go according to the food?]]",
+          "zh": "或者你会根据美食来选择去处吗？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Recently, a new way of travelling — \"food tourism\" has become popular.",
+          "zh": "近来，一种全新的旅行方式——“美食旅游”流行起来。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "\"Food tourism\" means that people travel to new places to try the local food. ____42____ For example, you can try street food, visit food markets, or eat at local restaurants.",
-          "zh": "“美食旅游”是指人们去新地方品尝当地食物。【42】你可以通过不同的方式品尝美食。例如，你可以尝尝街头小吃、逛美食市集，或在当地餐馆吃饭。",
+          "en": "\"Food tourism\" means that people travel to new places to try the local food.",
+          "zh": "“美食旅游”是指人们去新地方品尝当地食物。",
           "words": [
             {
               "w": "local",
@@ -1804,8 +2041,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "And a 2023 survey from Hello Fresh found that 74% of Americans who have travelled in the last five years went for the food. The top four countries that Americans said they want to visit for their food are Italy, France, Spain and Japan.",
-          "zh": "Hello Fresh 2023 年的一项调查发现，过去五年出游的美国人中有 74% 是为了美食而去。美国人表示最想为了美食造访的前四个国家是意大利、法国、西班牙和日本。",
+          "en": "[[42|You can try the food in different ways.]]",
+          "zh": "你可以通过不同的方式品尝美食。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "For example, you can try street food, visit food markets, or eat at local restaurants.",
+          "zh": "例如，你可以尝尝街头小吃、逛美食市集，或在当地餐馆吃饭。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "And a 2023 survey from Hello Fresh found that 74% of Americans who have travelled in the last five years went for the food.",
+          "zh": "Hello Fresh 2023 年的一项调查发现，过去五年出游的美国人中有 74% 是为了美食而去。",
           "words": [
             {
               "w": "survey",
@@ -1815,9 +2064,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "The top four countries that Americans said they want to visit for their food are Italy, France, Spain and Japan.",
+          "zh": "美国人表示最想为了美食造访的前四个国家是意大利、法国、西班牙和日本。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "____43____ A 2022 survey by Eurostar asked 2,000 people in Britain what their main reason was for choosing where to go on vacation.",
-          "zh": "【43】对英国人而言，美食同样是假期的重要组成部分。欧洲之星 2022 年的一项调查询问了 2,000 名英国人选择度假地的主要原因。",
+          "en": "[[43|Food is an important part of vacations for British people, too.]]",
+          "zh": "对英国人而言，美食同样是假期的重要组成部分。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "A 2022 survey by Eurostar asked 2,000 people in Britain what their main reason was for choosing where to go on vacation.",
+          "zh": "欧洲之星 2022 年的一项调查询问了 2,000 名英国人选择度假地的主要原因。",
           "words": [
             {
               "w": "main reason",
@@ -1828,14 +2089,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "61% of people said \"the food\" and 41% of people said they would travel hundreds of kilometers to find the perfect meal. Some people even like to take part in the cooking themselves. ____44____",
-          "zh": "61% 的人回答“美食”，41% 的人表示愿意奔波数百公里去寻找完美的一餐。有些人甚至喜欢亲自参与烹饪。【44】46% 的人表示他们在旅行时参加过烹饪课程。",
+          "en": "61% of people said \"the food\" and 41% of people said they would travel hundreds of kilometers to find the perfect meal.",
+          "zh": "61% 的人回答“美食”，41% 的人表示愿意奔波数百公里去寻找完美的一餐。",
           "words": [
             {
               "w": "hundreds of",
               "pos": "phr.",
               "zh": "数百的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Some people even like to take part in the cooking themselves.",
+          "zh": "有些人甚至喜欢亲自参与烹饪。",
+          "words": [
             {
               "w": "take part in",
               "pos": "phr.",
@@ -1844,9 +2112,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "[[44|46% of people said they have taken part in cooking lessons when travelling.]]",
+          "zh": "46% 的人表示他们在旅行时参加过烹饪课程。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "The survey also found that British people like to try new and different foods when they are travelling. Nearly half of people believe that they are more adventurous (大胆的) with what they eat when they are away from home.",
-          "zh": "调查还发现，英国人在旅行时喜欢尝试新奇多样的食物。近一半人认为自己在离家外出时在饮食上更大胆。",
+          "en": "The survey also found that British people like to try new and different foods when they are travelling.",
+          "zh": "调查还发现，英国人在旅行时喜欢尝试新奇多样的食物。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Nearly half of people believe that they are more adventurous (大胆的) with what they eat when they are away from home.",
+          "zh": "近一半人认为自己在离家外出时在饮食上更大胆。",
           "words": [
             {
               "w": "adventurous",
@@ -1862,8 +2142,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "____45____ Another survey from 2023 said that Italy, Spain and France are the top three European countries that they'd like to choose.",
-          "zh": "【45】说到美食，他们有自己最喜欢前往的国家。2023 年的另一项调查显示，意大利、西班牙和法国是他们最想选择的欧洲前三名国家。",
+          "en": "[[45|About the food, they have their favorite countries to go to.]]",
+          "zh": "说到美食，他们有自己最喜欢前往的国家。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Another survey from 2023 said that Italy, Spain and France are the top three European countries that they'd like to choose.",
+          "zh": "2023 年的另一项调查显示，意大利、西班牙和法国是他们最想选择的欧洲前三名国家。",
           "words": [
             {
               "w": "European",
@@ -2123,8 +2409,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "B: Hello, Mike. ____46____",
-          "zh": "B：你好，迈克。【46】那是什么？",
+          "en": "B: Hello, Mike. [[46|What's that?]]",
+          "zh": "B：你好，迈克。那是什么？",
           "words": []
         },
         {
@@ -2159,8 +2445,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "B: ____47____ Do you have any ideas on the new topic?",
-          "zh": "B：【47】听起来很棒。你对新主题有什么想法吗？",
+          "en": "B: [[47|That sounds great.]] Do you have any ideas on the new topic?",
+          "zh": "B：听起来很棒。你对新主题有什么想法吗？",
           "words": [
             {
               "w": "topic",
@@ -2177,8 +2463,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 8,
-          "en": "B: ____48____ We just learned something about light in our physics class.",
-          "zh": "B：【48】这是个很有趣的主题。我们物理课刚学了关于光的知识。",
+          "en": "B: [[48|It's an interesting topic.]] We just learned something about light in our physics class.",
+          "zh": "B：这是个很有趣的主题。我们物理课刚学了关于光的知识。",
           "words": []
         },
         {
@@ -2195,8 +2481,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 10,
-          "en": "B: So exciting! I can't wait to start. ____49____",
-          "zh": "B：太让人兴奋了！我都迫不及待要开始了。【49】我们可以怎么做呢？",
+          "en": "B: So exciting! I can't wait to start. [[49|How can we do that?]]",
+          "zh": "B：太让人兴奋了！我都迫不及待要开始了。我们可以怎么做呢？",
           "words": [
             {
               "w": "can't wait to do",
@@ -2219,8 +2505,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 12,
-          "en": "B: I see. ____50____ When I get some, I'll give you a call.",
-          "zh": "B：我明白了。【50】我去网上找些资料。找到后我就给你打电话。",
+          "en": "B: I see. [[50|I'll find some information on the Internet.]] When I get some, I'll give you a call.",
+          "zh": "B：我明白了。我去网上找些资料。找到后我就给你打电话。",
           "words": [
             {
               "w": "give sb. a call",
@@ -2243,7 +2529,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 14,
-          "en": "B: OK. See you then. / A: See you.",
+          "en": "B: OK. See you then. A: See you.",
           "zh": "B：好的，回头见。/ A：再见。",
           "words": []
         }
@@ -2429,7 +2715,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "knowledgePoint": "介词搭配 · 体育赛事高频短语（play against 与……对阵）",
           "keyPoint": "介词搭配 · 体育赛事高频短语（play against 与……对阵）",
-          "analysis": "网球女单决赛是一对一较量，表示“同某对手比赛、与……对阵”固定用 **play against**（`played against the world No. 1 Sabarenka` 与世界第一萨巴伦卡交手）。选 D。参考答案：D。",
+          "analysis": "网球女单决赛是一对一较量，表示“同某对手比赛、与……对阵”固定用 **play against**（`played against the world No. 1 Sabalenka` 与世界第一萨巴伦卡交手）。选 D。参考答案：D。",
           "handout": {
             "core": "体育比赛中“与某人对阵”固定搭配 play against → 选 D。",
             "trap": "不要受中文“和……打球”影响误选 with（A），竞技对抗须用 against。",
@@ -2918,8 +3204,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "The women's singles final of the 2024 Australian Open ended. 21-year-old Chinese player Zheng Qinwen lost the final game but won the second place.",
-          "zh": "2024 年澳大利亚网球公开赛女单决赛落下帷幕。21 岁的中国选手郑钦文在决赛中落败，获得亚军。",
+          "en": "The women's singles final of the 2024 Australian Open ended.",
+          "zh": "2024 年澳大利亚网球公开赛女单决赛落下帷幕。",
           "words": [
             {
               "w": "final",
@@ -2930,14 +3216,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "____51____ she didn't get the first place, she still made history. She became the second Chinese woman after Li Na to ____52____ a Grand Slam (大满贯) singles final.",
-          "zh": "【51】尽管没有拿到冠军，她仍然创造了历史。她成为继李娜之后第二位【52】闯入大满贯单打决赛的中国女选手。",
+          "en": "21-year-old Chinese player Zheng Qinwen lost the final game but won the second place.",
+          "zh": "21 岁的中国选手郑钦文在决赛中落败，获得亚军。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "[[51|Though]] she didn't get the first place, she still made history.",
+          "zh": "尽管没有拿到冠军，她仍然创造了历史。",
           "words": [
             {
               "w": "make history",
               "pos": "phr.",
               "zh": "创造历史"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "She became the second Chinese woman after Li Na to [[52|reach]] a Grand Slam (大满贯) singles final.",
+          "zh": "她成为继李娜之后第二位闯入大满贯单打决赛的中国女选手。",
+          "words": [
             {
               "w": "reach",
               "pos": "v.",
@@ -2947,8 +3246,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Zheng's good performance greatly ____53____ Chinese tennis lovers. \"That was the first time I had played ____54____ the world No. 1 Sabarenka, so I really wanted to catch this chance. I could know about her level and test myself,\" said Zheng.",
-          "zh": "郑钦文的优异表现极大地【53】鼓舞了中国网球爱好者。“那是我第一次【54】对阵世界第一萨巴伦卡，所以我很想抓住这次机会。我可以了解她的水平并检验自己，”郑钦文说。",
+          "en": "Zheng's good performance greatly [[53|encouraged]] Chinese tennis lovers.",
+          "zh": "郑钦文的优异表现极大地鼓舞了中国网球爱好者。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "\"That was the first time I had played [[54|against]] the world No. 1 Sabalenka, so I really wanted to catch this chance.",
+          "zh": "“那是我第一次对阵世界第一萨巴伦卡，所以我很想抓住这次机会。",
           "words": [
             {
               "w": "play against",
@@ -2964,14 +3269,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "She was cheered on by ____55____ Chinese crowd on-site. Her good job also ____56____ a wild celebration from the local Chinese community in Melbourne as well as the fans at home.",
-          "zh": "现场【55】狂热的中国观众为她呐喊助威。她的精彩表现也【56】引发了墨尔本当地华人社区和国内球迷的热烈庆祝。",
+          "en": "I could know about her level and test myself,\" said Zheng.",
+          "zh": "我可以了解她的水平并检验自己，”郑钦文说。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "She was cheered on by [[55|crazy]] Chinese crowd on-site.",
+          "zh": "现场狂热的中国观众为她呐喊助威。",
           "words": [
             {
               "w": "cheer on",
               "pos": "phr.",
               "zh": "为……加油喝彩"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Her good job also [[56|caused]] a wild celebration from the local Chinese community in Melbourne as well as the fans at home.",
+          "zh": "她的精彩表现也引发了墨尔本当地华人社区和国内球迷的热烈庆祝。",
+          "words": [
             {
               "w": "as well as",
               "pos": "phr.",
@@ -2981,14 +3299,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "\"Considering Zheng Qinwen's performances in this year's French Open, she's ____57____ a true fighter,\" sports commentator (评论员) Han Qiaosheng wrote on Weibo. Zheng's achievement has made ____58____ get a top-10 place on the WTA rankings (排名).",
-          "zh": "“考虑到郑钦文今年在法网的表现，她【57】无疑是一位真正的斗士，”体育评论员韩乔生在微博上写道。郑钦文的成绩让【58】她闯入了 WTA 排名前十。",
+          "en": "\"Considering Zheng Qinwen's performances in this year's French Open, she's [[57|certainly]] a true fighter,\" sports commentator (评论员) Han Qiaosheng wrote on Weibo.",
+          "zh": "“考虑到郑钦文今年在法网的表现，她无疑是一位真正的斗士，”体育评论员韩乔生在微博上写道。",
           "words": [
             {
               "w": "considering",
               "pos": "prep.",
               "zh": "考虑到；鉴于"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Zheng's achievement has made [[58|her]] get a top-10 place on the WTA rankings (排名).",
+          "zh": "郑钦文的成绩让她闯入了 WTA 排名前十。",
+          "words": [
             {
               "w": "achievement",
               "pos": "n.",
@@ -2998,8 +3323,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "____59____ the final, it was really hard for Zheng. Sabarenka was so strong that few ____60____ were given to Zheng to win. The Chinese star still has a long way to go before reaching the very top of the game in both her skills and ____61____.",
-          "zh": "【59】回顾这场决赛，对郑钦文来说确实非常艰难。萨巴伦卡如此强大，留给郑钦文赢球的【60】机会微乎其微。这位中国之星在技术和【61】心态上距离站上这项运动的最高峰仍有很长的路要走。",
+          "en": "[[59|Looking back at]] the final, it was really hard for Zheng.",
+          "zh": "回顾这场决赛，对郑钦文来说确实非常艰难。",
           "words": [
             {
               "w": "look back at",
@@ -3009,9 +3334,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "Sabalenka was so strong that few [[60|chances]] were given to Zheng to win.",
+          "zh": "萨巴伦卡如此强大，留给郑钦文赢球的机会微乎其微。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "The Chinese star still has a long way to go before reaching the very top of the game in both her skills and [[61|mind]].",
+          "zh": "这位中国之星在技术和心态上距离站上这项运动的最高峰仍有很长的路要走。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "\"It's a pity but that's how it was,\" a(n) ____62____ Zheng said after the final. \"I'd like to express my thanks to all the fans for coming here to watch me and thank my team for helping me.\"",
-          "zh": "“很遗憾，但结果就是如此，”【62】难掩失望的郑钦文在赛后说，“我想感谢所有到场观赛的球迷，并感谢团队对我的帮助。”",
+          "en": "\"It's a pity but that's how it was,\" a(n) [[62|disappointed]] Zheng said after the final. \"I'd like to express my thanks to all the fans for coming here to watch me and thank my team for helping me.",
+          "zh": "“很遗憾，但结果就是如此，”难掩失望的郑钦文在赛后说，“我想感谢所有到场观赛的球迷，并感谢团队对我的帮助。”",
           "words": [
             {
               "w": "express one's thanks",
@@ -3022,8 +3359,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"I ____63____ playing in the Australian Open. It's a ____64____ experience for me. I'm sure there will be more such experiences in the future.\"",
-          "zh": "“我【63】享受在澳网打球。这对我来说是一次【64】美妙的经历。我确信未来还会有更多这样的经历。”",
+          "en": "I [[63|enjoy]] playing in the Australian Open.",
+          "zh": "“我享受在澳网打球。",
           "words": [
             {
               "w": "enjoy doing",
@@ -3033,9 +3370,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "It's a [[64|wonderful]] experience for me.",
+          "zh": "这对我来说是一次美妙的经历。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I'm sure there will be more such experiences in the future.\"",
+          "zh": "我确信未来还会有更多这样的经历。”",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "Zheng is still young and she has much ____65____ for development. Give her enough time.",
-          "zh": "郑钦文还很年轻，她还有很大的发展【65】空间。请给她足够的时间。",
+          "en": "Zheng is still young and she has much [[65|space]] for development.",
+          "zh": "郑钦文还很年轻，她还有很大的发展空间。",
           "words": [
             {
               "w": "development",
@@ -3043,9 +3392,15 @@ window.JINAN_PAPERS.push({
               "zh": "发展；成长"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "Give her enough time.",
+          "zh": "请给她足够的时间。",
+          "words": []
         }
       ],
-      "passage": "The women's singles final of the 2024 Australian Open ended. 21-year-old Chinese player Zheng Qinwen lost the final game but won the second place. ____51____ she didn't get the first place, she still made history. She became the second Chinese woman after Li Na to ____52____ a Grand Slam (大满贯) singles final. Zheng's good performance greatly ____53____ Chinese tennis lovers. \"That was the first time I had played ____54____ the world No. 1 Sabarenka, so I really wanted to catch this chance. I could know about her level and test myself,\" said Zheng. She was cheered on by ____55____ Chinese crowd on-site. Her good job also ____56____ a wild celebration from the local Chinese community in Melbourne as well as the fans at home. \"Considering Zheng Qinwen's performances in this year's French Open, she's ____57____ a true fighter,\" sports commentator (评论员) Han Qiaosheng wrote on Weibo. Zheng's achievement has made ____58____ get a top-10 place on the WTA rankings (排名).\n\n____59____ the final, it was really hard for Zheng. Sabarenka was so strong that few ____60____ were given to Zheng to win. The Chinese star still has a long way to go before reaching the very top of the game in both her skills and ____61____.\n\n\"It's a pity but that's how it was,\" a(n) ____62____ Zheng said after the final. \"I'd like to express my thanks to all the fans for coming here to watch me and thank my team for helping me. I ____63____ playing in the Australian Open. It's a ____64____ experience for me. I'm sure there will be more such experiences in the future.\"\n\nZheng is still young and she has much ____65____ for development. Give her enough time."
+      "passage": "The women's singles final of the 2024 Australian Open ended. 21-year-old Chinese player Zheng Qinwen lost the final game but won the second place. ____51____ she didn't get the first place, she still made history. She became the second Chinese woman after Li Na to ____52____ a Grand Slam (大满贯) singles final. Zheng's good performance greatly ____53____ Chinese tennis lovers. \"That was the first time I had played ____54____ the world No. 1 Sabalenka, so I really wanted to catch this chance. I could know about her level and test myself,\" said Zheng. She was cheered on by ____55____ Chinese crowd on-site. Her good job also ____56____ a wild celebration from the local Chinese community in Melbourne as well as the fans at home. \"Considering Zheng Qinwen's performances in this year's French Open, she's ____57____ a true fighter,\" sports commentator (评论员) Han Qiaosheng wrote on Weibo. Zheng's achievement has made ____58____ get a top-10 place on the WTA rankings (排名).\n\n____59____ the final, it was really hard for Zheng. Sabalenka was so strong that few ____60____ were given to Zheng to win. The Chinese star still has a long way to go before reaching the very top of the game in both her skills and ____61____.\n\n\"It's a pity but that's how it was,\" a(n) ____62____ Zheng said after the final. \"I'd like to express my thanks to all the fans for coming here to watch me and thank my team for helping me. I ____63____ playing in the Australian Open. It's a ____64____ experience for me. I'm sure there will be more such experiences in the future.\"\n\nZheng is still young and she has much ____65____ for development. Give her enough time."
     },
     {
       "id": "sec-fill",
@@ -3305,14 +3660,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "With its special beauty, Harbin has become more and more popular on social media. Among these wonderful sights are a group of eleven (66)______ (love) children from Nanning, Guangxi Zhuang Autonomous Region.",
-          "zh": "凭借独特的魅力，哈尔滨在社交媒体上越来越受欢迎。在这些美好风景之中，有一支来自广西壮族自治区南宁市、由十一名可爱的孩子组成的小队。",
+          "en": "With its special beauty, Harbin has become more and more popular on social media.",
+          "zh": "凭借独特的魅力，哈尔滨在社交媒体上越来越受欢迎。",
           "words": [
             {
               "w": "social media",
               "pos": "n.",
               "zh": "社交媒体"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Among these wonderful sights are a group of eleven [[66|lovely]] children from Nanning, Guangxi Zhuang Autonomous Region.",
+          "zh": "在这些美好风景之中，有一支来自广西壮族自治区南宁市、由十一名可爱的孩子组成的小队。",
+          "words": [
             {
               "w": "sight",
               "pos": "n.",
@@ -3322,7 +3684,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "They bravely started an educational trip (67)______ Harbin, immediately winning the hearts of online communities.",
+          "en": "They bravely started an educational trip [[67|to]] Harbin, immediately winning the hearts of online communities.",
           "zh": "他们勇敢地开启了前往哈尔滨的研学之旅，迅速赢得了网友们的心。",
           "words": [
             {
@@ -3339,14 +3701,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Wearing bright orange clothes, they are known as \"Little Oranges\". This nickname (68)______ (stand) for their cute orange clothing and the famous oranges production in Guangxi.",
-          "zh": "身穿亮橙色衣裳，他们被称为“小砂糖橘”。这个昵称代表着他们可爱的橙色衣着和广西著名的柑橘生产。",
+          "en": "Wearing bright orange clothes, they are known as \"Little Oranges\".",
+          "zh": "身穿亮橙色衣裳，他们被称为“小砂糖橘”。",
           "words": [
             {
               "w": "be known as",
               "pos": "phr.",
               "zh": "被称为；以……著称"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "This nickname [[68|stands]] for their cute orange clothing and the famous oranges production in Guangxi.",
+          "zh": "这个昵称代表着他们可爱的橙色衣着和广西著名的柑橘生产。",
+          "words": [
             {
               "w": "stand for",
               "pos": "phr.",
@@ -3356,14 +3725,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Each day, their interesting trip is watched by thousands of people. Wherever they go, they are warmly welcomed by the (69)______ (local).",
-          "zh": "每天都有成千上万人关注他们有趣的旅程。无论走到哪里，他们都受到当地人的热烈欢迎。",
+          "en": "Each day, their interesting trip is watched by thousands of people.",
+          "zh": "每天都有成千上万人关注他们有趣的旅程。",
           "words": [
             {
               "w": "thousands of",
               "pos": "phr.",
               "zh": "成千上万的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Wherever they go, they are warmly welcomed by the [[69|locals]].",
+          "zh": "无论走到哪里，他们都受到当地人的热烈欢迎。",
+          "words": [
             {
               "w": "wherever",
               "pos": "conj.",
@@ -3373,14 +3749,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "In Harbin, they tasted the delicious local food and watched a firework show in the Ice and Snow World. At the northernmost police station of China, they (70)______ (sing) the national anthem (国歌) with the soldiers, marking an important part of their educational trip.",
-          "zh": "在哈尔滨，他们品尝了美味的当地食物，并在冰雪大世界观看了烟花表演。在中国最北端的派出所，他们与官兵一同高唱国歌，这成为此次研学之行的重要一课。",
+          "en": "In Harbin, they tasted the delicious local food and watched a firework show in the Ice and Snow World.",
+          "zh": "在哈尔滨，他们品尝了美味的当地食物，并在冰雪大世界观看了烟花表演。",
           "words": [
             {
               "w": "firework",
               "pos": "n.",
               "zh": "烟花"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "At the northernmost police station of China, they [[70|sang]] the national anthem (国歌) with the soldiers, marking an important part of their educational trip.",
+          "zh": "在中国最北端的派出所，他们与官兵一同高唱国歌，这成为此次研学之行的重要一课。",
+          "words": [
             {
               "w": "northernmost",
               "pos": "adj.",
@@ -3390,8 +3773,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "A parent of one of the children expressed thanks for the support and attention by friends from Northeast China. The use of orange coats worn by the children (71)______ (choose) mainly for safety reasons.",
-          "zh": "一位孩子的家长对东北朋友们的支持与关爱表达了感谢。给孩子们选用橙色外套主要是出于安全原因。",
+          "en": "A parent of one of the children expressed thanks for the support and attention by friends from Northeast China.",
+          "zh": "一位孩子的家长对东北朋友们的支持与关爱表达了感谢。",
           "words": [
             {
               "w": "express thanks for",
@@ -3402,7 +3785,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Such action of care have (72)______ (true) provided the parents with peace of mind.",
+          "en": "The use of orange coats worn by the children [[71|was chosen]] mainly for safety reasons.",
+          "zh": "给孩子们选用橙色外套主要是出于安全原因。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Such action of care have [[72|truly]] provided the parents with peace of mind.",
           "zh": "这样的贴心关怀确实让家长们倍感安心。",
           "words": [
             {
@@ -3414,7 +3803,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "This activity provides children with a life experience which makes them (73)______ (strong) and more confident.",
+          "en": "This activity provides children with a life experience which makes them [[73|stronger]] and more confident.",
           "zh": "这项活动为孩子们带来了宝贵的人生经历，使他们变得更加坚强和自信。",
           "words": [
             {
@@ -3426,8 +3815,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "During the trip, they may need (74)______ (face) many problems such as language problems and transportation difficulties. Getting over these problems by (75)______ (they) can make them more independent and face the future life better.",
-          "zh": "旅途中，他们可能需要面对语言问题和交通困难等诸多难题。靠自己克服这些问题能够使他们更加独立，更好地面对未来生活。",
+          "en": "During the trip, they may need [[74|to face]] many problems such as language problems and transportation difficulties.",
+          "zh": "旅途中，他们可能需要面对语言问题和交通困难等诸多难题。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Getting over these problems by [[75|themselves]] can make them more independent and face the future life better.",
+          "zh": "靠自己克服这些问题能够使他们更加独立，更好地面对未来生活。",
           "words": [
             {
               "w": "get over",

@@ -141,14 +141,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 8,
-          "en": "Please look after the books well. If you lost them, you must pay for them.",
-          "zh": "请好好爱护书籍。如果你弄丢了，就必须照价赔偿。",
+          "en": "Please look after the books well.",
+          "zh": "请好好爱护书籍。",
           "words": [
             {
               "w": "look after",
               "pos": "phr.",
               "zh": "照看；爱护"
-            },
+            }
+          ]
+        },
+        {
+          "para": 8,
+          "en": "If you lost them, you must <u>pay for</u> them.",
+          "zh": "如果你弄丢了，就必须照价赔偿。",
+          "words": [
             {
               "w": "pay for",
               "pos": "phr.",
@@ -404,7 +411,7 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Did you see the film *Ne Zha 2* during the Spring Festival?",
+          "en": "Did you see the film Ne Zha 2 during the Spring Festival?",
           "zh": "你在春节期间看过电影《哪吒 2》吗？",
           "words": [
             {
@@ -438,7 +445,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "*Ne Zha 2* continues the story of the brave young hero who fights to protect his family and friends.",
+          "en": "Ne Zha 2 continues the story of the brave young hero who fights to protect his family and friends.",
           "zh": "《哪吒 2》延续了这位勇敢少年英雄为保护家人和朋友而战的故事。",
           "words": [
             {
@@ -482,7 +489,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Now, in *Ne Zha 2*, he faces even greater dangers and learns more about his powers.",
+          "en": "Now, in Ne Zha 2, he faces even greater dangers and learns more about his powers.",
           "zh": "如今在《哪吒 2》中，他面临更大的危险，也进一步了解了自己的力量。",
           "words": [
             {
@@ -570,7 +577,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "*Ne Zha 2* is also a great way to learn about Chinese culture.",
+          "en": "Ne Zha 2 is also a great way to learn about Chinese culture.",
           "zh": "《哪吒 2》也是了解中华文化的绝佳途径。",
           "words": [
             {
@@ -880,7 +887,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Have you ever wished for a smart assistant that could answer questions, help with homework, or even write stories?",
+          "en": "Have you ever wished for a smart <u>assistant</u> that could answer questions, help with homework, or even write stories?",
           "zh": "你是否曾希望拥有一个聪明的助手，既能回答问题、辅导作业，甚至还能写故事？",
           "words": [
             {
@@ -1015,7 +1022,7 @@ window.JINAN_PAPERS.push({
           "para": 5,
           "heading": true,
           "en": "• How Can DeepSeek Help You?",
-          "zh": "• DeepSeek 能如何帮助你？",
+          "zh": "DeepSeek 能如何帮助你？",
           "words": []
         },
         {
@@ -1042,14 +1049,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Writing Assistant: Need ideas for an article? It can help brainstorm and even check grammar.",
-          "zh": "写作助手：写文章需要灵感吗？它能帮你头脑风暴，甚至检查语法。",
+          "en": "Writing Assistant: Need ideas for an article?",
+          "zh": "写作助手：写文章需要灵感吗？",
           "words": [
             {
               "w": "article",
               "pos": "n.",
               "zh": "文章"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "It can help brainstorm and even check grammar.",
+          "zh": "它能帮你头脑风暴，甚至检查语法。",
+          "words": [
             {
               "w": "brainstorm",
               "pos": "v.",
@@ -1105,7 +1119,7 @@ window.JINAN_PAPERS.push({
           "para": 6,
           "heading": true,
           "en": "• Why is DeepSeek Special?",
-          "zh": "• 为什么 DeepSeek 如此特别？",
+          "zh": "为什么 DeepSeek 如此特别？",
           "words": []
         },
         {
@@ -1146,8 +1160,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "Would you like an AI study partner? Try DeepSeek—it might just become your new favorite learning tool!",
-          "zh": "你想拥有一位 AI 学习伙伴吗？试试 DeepSeek 吧——它也许就会成为你最喜爱的新学习工具！",
+          "en": "Would you like an AI study partner?",
+          "zh": "你想拥有一位 AI 学习伙伴吗？",
           "words": [
             {
               "w": "study partner",
@@ -1155,6 +1169,12 @@ window.JINAN_PAPERS.push({
               "zh": "学习伙伴"
             }
           ]
+        },
+        {
+          "para": 7,
+          "en": "Try DeepSeek—it might just become your new favorite learning tool!",
+          "zh": "试试 DeepSeek 吧——它也许就会成为你最喜爱的新学习工具！",
+          "words": []
         }
       ],
       "questions": [
@@ -1470,8 +1490,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Doing sports is very important for us. [[36|It can make us strong and healthy.]]",
-          "zh": "做运动对我们非常重要。它能使我们强壮又健康。",
+          "en": "Doing sports is very important for us.",
+          "zh": "做运动对我们非常重要。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "[[36|It can make us strong and healthy.]]",
+          "zh": "它能使我们强壮又健康。",
           "words": []
         },
         {
@@ -1493,19 +1519,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "[[37|Running can help us improve our heart-lung function.]] Swimming is good for our muscle development. Playing basketball is a great way to build teamwork.",
-          "zh": "跑步能帮助我们提升心肺功能。游泳有益于肌肉发育。打篮球是培养团队合作的好方式。",
+          "en": "[[37|Running can help us improve our heart-lung function.]]",
+          "zh": "跑步能帮助我们提升心肺功能。",
           "words": [
             {
               "w": "improve",
               "pos": "v.",
               "zh": "提高；改善"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Swimming is good for our muscle development.",
+          "zh": "游泳有益于肌肉发育。",
+          "words": [
             {
               "w": "muscle",
               "pos": "n.",
               "zh": "肌肉"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Playing basketball is a great way to build teamwork.",
+          "zh": "打篮球是培养团队合作的好方式。",
+          "words": [
             {
               "w": "teamwork",
               "pos": "n.",
@@ -1515,8 +1555,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "For students, sports can also help us study better. When we exercise, our brains get more oxygen. [[38|This can help us think more clearly in class.]]",
-          "zh": "对学生而言，运动还能帮助我们学得更好。当我们锻炼时，大脑会获得更多氧气。这能帮助我们在课堂上更清晰地思考。",
+          "en": "For students, sports can also help us study better.",
+          "zh": "对学生而言，运动还能帮助我们学得更好。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "When we exercise, our brains get more oxygen.",
+          "zh": "当我们锻炼时，大脑会获得更多氧气。",
           "words": [
             {
               "w": "brain",
@@ -1527,7 +1573,14 @@ window.JINAN_PAPERS.push({
               "w": "oxygen",
               "pos": "n.",
               "zh": "氧气"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "[[38|This can help us think more clearly in class.]]",
+          "zh": "这能帮助我们在课堂上更清晰地思考。",
+          "words": [
             {
               "w": "clearly",
               "pos": "adv.",
@@ -1537,14 +1590,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "In schools, there are more sports activities than before. [[39|Some schools hold sports meetings every month.]] Students can choose the sports they like to take part in.",
-          "zh": "在学校里，体育活动比以前更多了。一些学校每个月都举办运动会。学生们可以选择自己喜欢的运动项目参加。",
+          "en": "In schools, there are more sports activities than before.",
+          "zh": "在学校里，体育活动比以前更多了。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "[[39|Some schools hold sports meetings every month.]]",
+          "zh": "一些学校每个月都举办运动会。",
           "words": [
             {
               "w": "sports meeting",
               "pos": "phr.",
               "zh": "运动会"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Students can choose the sports they like to take part in.",
+          "zh": "学生们可以选择自己喜欢的运动项目参加。",
+          "words": [
             {
               "w": "take part in",
               "pos": "phr.",
@@ -1554,8 +1620,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "There are also more sports clubs. For example, many students join the football clubs and the badminton clubs.",
-          "zh": "体育社团也增多了。例如，许多学生加入了足球社团和羽毛球社团。",
+          "en": "There are also more sports clubs.",
+          "zh": "体育社团也增多了。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "For example, many students join the football clubs and the badminton clubs.",
+          "zh": "例如，许多学生加入了足球社团和羽毛球社团。",
           "words": [
             {
               "w": "badminton",
@@ -1566,8 +1638,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "To make this activity more successful, the government has built more sports centers in cities and towns. [[40|People can go there to exercise for free.]]",
-          "zh": "为了让这项活动更加成功，政府在城市和乡镇建设了更多体育中心。人们可以免费去那里锻炼。",
+          "en": "To make this activity more successful, the government has built more sports centers in cities and towns.",
+          "zh": "为了让这项活动更加成功，政府在城市和乡镇建设了更多体育中心。",
           "words": [
             {
               "w": "government",
@@ -1578,7 +1650,14 @@ window.JINAN_PAPERS.push({
               "w": "sports center",
               "pos": "phr.",
               "zh": "体育中心"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "[[40|People can go there to exercise for free.]]",
+          "zh": "人们可以免费去那里锻炼。",
+          "words": [
             {
               "w": "for free",
               "pos": "phr.",
@@ -1742,8 +1821,20 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "[[41|Healthy school lunch]] Harris has lunch at school. He likes eating fish, rice and vegetables very much. Because he doesn't want to be fat. He doesn't eat ice cream or desserts after lunch. Instead, he has milk and some fruit.",
-          "zh": "【健康的学校午餐】哈里斯在学校吃午饭。他非常喜欢吃鱼、米饭和蔬菜，因为他不想变胖。午饭后他不吃冰淇淋或甜点，而是喝牛奶并吃一些水果。",
+          "en": "[[41|Healthy school lunch]] Harris has lunch at school.",
+          "zh": "【健康的学校午餐】哈里斯在学校吃午饭。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "He likes eating fish, rice and vegetables very much. Because he doesn't want to be fat.",
+          "zh": "他非常喜欢吃鱼、米饭和蔬菜，因为他不想变胖。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "He doesn't eat ice cream or desserts after lunch. Instead, he has milk and some fruit.",
+          "zh": "午饭后他不吃冰淇淋或甜点，而是喝牛奶并吃一些水果。",
           "words": [
             {
               "w": "dessert",
@@ -1759,14 +1850,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "[[42|Warm up]] It is important to warm up before you exercise. You need to stretch your legs, arms, back and neck before you do any difficult activities like running.",
-          "zh": "【热身运动】锻炼前热身非常重要。在进行跑步等强度较大的活动之前，你需要拉伸双腿、双臂、背部和颈部。",
+          "en": "[[42|Warm up]] It is important to warm up before you exercise.",
+          "zh": "【热身运动】锻炼前热身非常重要。",
           "words": [
             {
               "w": "warm up",
               "pos": "phr.",
               "zh": "热身"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "You need to stretch your legs, arms, back and neck before you do any difficult activities like running.",
+          "zh": "在进行跑步等强度较大的活动之前，你需要拉伸双腿、双臂、背部和颈部。",
+          "words": [
             {
               "w": "stretch",
               "pos": "v.",
@@ -1776,14 +1874,39 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "[[43|Rules for school]] You can't be late for class. You should put the books and other things on the desk. Please listen carefully when your teacher is speaking. Don't eat in your classroom. Don't bring your smart phone to school.",
-          "zh": "【学校规则】上课不能迟到。你应该把书和其他物品放在课桌上。老师讲课时请认真听讲。不要在教室里吃东西。不要把智能手机带到学校。",
+          "en": "[[43|Rules for school]] You can't be late for class.",
+          "zh": "【学校规则】上课不能迟到。",
           "words": [
             {
               "w": "be late for",
               "pos": "phr.",
               "zh": "迟到"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "You should put the books and other things on the desk.",
+          "zh": "你应该把书和其他物品放在课桌上。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Please listen carefully when your teacher is speaking.",
+          "zh": "老师讲课时请认真听讲。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Don't eat in your classroom.",
+          "zh": "不要在教室里吃东西。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Don't bring your smart phone to school.",
+          "zh": "不要把智能手机带到学校。",
+          "words": [
             {
               "w": "smart phone",
               "pos": "n.",
@@ -1793,19 +1916,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "[[44|Big sale]] We have all kinds of fruits! The fruits in our shop are very cheap! Oranges are 3 yuan a kilo. Apples are yuan a kilo. Pears are only 2 yuan a kilo. Come to Mr Cool's Fruit Shop!",
-          "zh": "【大减价促销】我们店里有各种各样的水果！店里的水果非常便宜！橙子每公斤 3 元，苹果每公斤（原卷此处漏印价格数字）元，梨每公斤只要 2 元。欢迎光临酷先生水果店！",
+          "en": "[[44|Big sale]] We have all kinds of fruits!",
+          "zh": "【大减价促销】我们店里有各种各样的水果！",
           "words": [
             {
               "w": "all kinds of",
               "pos": "phr.",
               "zh": "各种各样的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "The fruits in our shop are very cheap!",
+          "zh": "店里的水果非常便宜！",
+          "words": [
             {
               "w": "cheap",
               "pos": "adj.",
               "zh": "便宜的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Oranges are 3 yuan a kilo. Apples are yuan a kilo. Pears are only 2 yuan a kilo.",
+          "zh": "橙子每公斤 3 元，苹果每公斤（原卷此处漏印价格数字）元，梨每公斤只要 2 元。",
+          "words": [
             {
               "w": "kilo",
               "pos": "n.",
@@ -1814,9 +1951,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 4,
+          "en": "Come to Mr Cool's Fruit Shop!",
+          "zh": "欢迎光临酷先生水果店！",
+          "words": []
+        },
+        {
           "para": 5,
-          "en": "[[45|The penguins]] They live on the South Pole. It is always very cold there. They are black and white. They have very short legs. They can walk on the ice and swim in the sea. They are big birds, but they can't fly. They eat fish. Can you guess what animals they are?",
-          "zh": "【企鹅】它们生活在南极，那里总是非常寒冷。它们通体黑白相间，长着很短的腿，能在冰上行走，也能在海里游泳。它们是大型鸟类却不会飞，以鱼为食。你能猜出它们是什么动物吗？",
+          "en": "[[45|The penguins]] They live on the South Pole. It is always very cold there.",
+          "zh": "【企鹅】它们生活在南极，那里总是非常寒冷。",
           "words": [
             {
               "w": "the South Pole",
@@ -1829,6 +1972,24 @@ window.JINAN_PAPERS.push({
               "zh": "企鹅"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "They are black and white. They have very short legs. They can walk on the ice and swim in the sea.",
+          "zh": "它们通体黑白相间，长着很短的腿，能在冰上行走，也能在海里游泳。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "They are big birds, but they can't fly. They eat fish.",
+          "zh": "它们是大型鸟类却不会飞，以鱼为食。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Can you guess what animals they are?",
+          "zh": "你能猜出它们是什么动物吗？",
+          "words": []
         }
       ],
       "questions": [
@@ -2399,8 +2560,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "I am afraid of my neighbour, Mrs. White. She looks unfriendly. Everyone says that she doesn't like the children.",
-          "zh": "我很害怕我的邻居怀特夫人。她看起来不太友善，大家都说她不喜欢孩子。",
+          "en": "I am afraid of my neighbour, Mrs. White.",
+          "zh": "我很害怕我的邻居怀特夫人。",
           "words": [
             {
               "w": "be afraid of",
@@ -2411,7 +2572,14 @@ window.JINAN_PAPERS.push({
               "w": "neighbour",
               "pos": "n.",
               "zh": "邻居"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "She looks unfriendly. Everyone says that she doesn't like the children.",
+          "zh": "她看起来不太友善，大家都说她不喜欢孩子。",
+          "words": [
             {
               "w": "unfriendly",
               "pos": "adj.",
@@ -2433,19 +2601,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "I walk into her garden slowly. I am nervous (紧张的). Suddenly I see a tall woman walking to me. It is Mrs. White. I feel worried when I see her.",
-          "zh": "我慢慢走进她的花园，心里非常紧张。突然我看见一位高个子女士朝我走来，正是怀特夫人。看见她时我感到很担心。",
+          "en": "I walk into her garden slowly. I am nervous (紧张的).",
+          "zh": "我慢慢走进她的花园，心里非常紧张。",
           "words": [
             {
               "w": "nervous",
               "pos": "adj.",
               "zh": "紧张的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Suddenly I see a tall woman walking to me. It is Mrs. White.",
+          "zh": "突然我看见一位高个子女士朝我走来，正是怀特夫人。",
+          "words": [
             {
               "w": "suddenly",
               "pos": "adv.",
               "zh": "突然"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "I feel worried when I see her.",
+          "zh": "看见她时我感到很担心。",
+          "words": [
             {
               "w": "worried",
               "pos": "adj.",
@@ -2455,20 +2637,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "\"Is this your basketball?\" she asks. I say yes and we'll never do it again.",
-          "zh": "“这是你们的篮球吗？”她问道。我说是的，并保证以后再也不会这样了。",
+          "en": "\"Is this your basketball?\" she asks.",
+          "zh": "“这是你们的篮球吗？”她问道。",
           "words": []
         },
         {
           "para": 2,
-          "en": "To my [[56|surprise]], Mrs. White says, \"Why don't you kids [[57|play]] here? This hoop (球架) here is better than [[58|yours]].\"",
-          "zh": "令我惊讶的是，怀特夫人说：“你们这些孩子为什么不在这里打球呢？这里的篮球架比你们的更好。”",
+          "en": "I say yes and we'll never do it again.",
+          "zh": "我说是的，并保证以后再也不会这样了。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "To my [[56|surprise]], Mrs. White says, \"Why don't you kids [[57|play]] here?",
+          "zh": "令我惊讶的是，怀特夫人说：“你们这些孩子为什么不在这里打球呢？",
           "words": [
             {
               "w": "to one's surprise",
               "pos": "phr.",
               "zh": "令某人惊讶的是"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "This hoop (球架) here is better than [[58|yours]].\"",
+          "zh": "这里的篮球架比你们的更好。”",
+          "words": [
             {
               "w": "hoop",
               "pos": "n.",
@@ -2478,8 +2673,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"Wow! We are so glad to hear that Mrs. White is [[59|asking]] us to play in her garden!\"",
-          "zh": "“哇！听说怀特夫人邀请我们在她花园里打球，我们真是太高兴了！”",
+          "en": "\"Wow!",
+          "zh": "“哇！",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "We are so glad to hear that Mrs. White is [[59|asking]] us to play in her garden!\"",
+          "zh": "听说怀特夫人邀请我们在她花园里打球，我们真是太高兴了！”",
           "words": [
             {
               "w": "glad",

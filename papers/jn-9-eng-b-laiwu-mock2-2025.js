@@ -4354,7 +4354,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "When he [[69|was asked]] the secret of his success, he replied, \"There is no 'I', [[70|but]]only 'we'.",
+          "en": "When he [[69|was asked]] the secret of his success, he replied, \"There is no 'I', [[70|but]] only 'we'.",
           "zh": "当被问及成功的秘诀时，他回答：“这里没有‘我’，只有‘我们’。”",
           "words": [
             {
@@ -4371,7 +4371,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "My teammates are international students coming [[71|from]]different countries.",
+          "en": "My teammates are international students coming [[71|from]] different countries.",
           "zh": "“我的队友都是来自不同国家的国际学生。”",
           "words": [
             {
@@ -4422,7 +4422,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "We did not know [[72|what]]the problem was.",
+          "en": "We did not know [[72|what]] the problem was.",
           "zh": "我们不知道问题出在哪里。",
           "words": []
         },
@@ -4457,7 +4457,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Before each race, the team would stand in [[73|a]]circle and cheer loudly.",
+          "en": "Before each race, the team would stand in [[73|a]] circle and cheer loudly.",
           "zh": "每场比赛前，全队都会围成一个圆圈，大声加油欢呼。",
           "words": [
             {

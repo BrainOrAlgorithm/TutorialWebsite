@@ -1785,14 +1785,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "[[38|Work with others.]] You can do better when you do something with your classmates or group members. Many problems can be easier to work out when you discuss with each other.",
-          "zh": "【与他人合作】当你和同学或小组成员一起做事时，你会做得更好。当你们互相讨论时，许多问题会更容易解决。",
+          "en": "[[38|Work with others.]] You can do better when you do something with your classmates or group members.",
+          "zh": "【与他人合作】当你和同学或小组成员一起做事时，你会做得更好。",
           "words": [
             {
               "w": "work out",
               "pos": "phr.",
               "zh": "解决；算出"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Many problems can be easier to work out when you discuss with each other.",
+          "zh": "当你们互相讨论时，许多问题会更容易解决。",
+          "words": [
             {
               "w": "discuss",
               "pos": "v.",
@@ -1802,14 +1809,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "[[39|Join social groups.]] Social groups can give help. They may be sports teams, art or music groups. The people in the group can give advice and can help each other in difficult times. And an active mind is a healthy mind.",
-          "zh": "【加入社交团体】社交团体能提供帮助。它们可以是运动队、艺术社团或音乐团体。团体里的成员可以给出建议，在困难时期互相帮助。活跃的头脑就是健康的头脑。",
+          "en": "[[39|Join social groups.]] Social groups can give help.",
+          "zh": "【加入社交团体】社交团体能提供帮助。",
           "words": [
             {
               "w": "social group",
               "pos": "phr.",
               "zh": "社交团体"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "They may be sports teams, art or music groups.",
+          "zh": "它们可以是运动队、艺术社团或音乐团体。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "The people in the group can give advice and can help each other in difficult times.",
+          "zh": "团体里的成员可以给出建议，在困难时期互相帮助。",
+          "words": [
             {
               "w": "advice",
               "pos": "n.",
@@ -1818,15 +1838,28 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "And an active mind is a healthy mind.",
+          "zh": "活跃的头脑就是健康的头脑。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "[[40|Eat junk food on special days.]] Junk food is not healthy, but that does not mean that you can never eat it. When you have a birthday party or other important days, it's OK to treat yourself to a large hamburger or some ice cream.",
-          "zh": "【在特别的日子吃点垃圾食品】垃圾食品不健康，但这并不意味着你永远不能吃。当你过生日派对或其他重要日子时，犒劳自己吃一个大汉堡或一些冰淇淋是可以的。",
+          "en": "[[40|Eat junk food on special days.]] Junk food is not healthy, but that does not mean that you can never eat it.",
+          "zh": "【在特别的日子吃点垃圾食品】垃圾食品不健康，但这并不意味着你永远不能吃。",
           "words": [
             {
               "w": "junk food",
               "pos": "phr.",
               "zh": "垃圾食品"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "When you have a birthday party or other important days, it's OK to treat yourself to a large hamburger or some ice cream.",
+          "zh": "当你过生日派对或其他重要日子时，犒劳自己吃一个大汉堡或一些冰淇淋是可以的。",
+          "words": [
             {
               "w": "treat oneself to",
               "pos": "phr.",
@@ -1836,14 +1869,45 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "[[41|What do animals eat?]] Different animals usually eat different kinds of food. Pandas eat bamboos. Do lions eat them, too? No, they eat meat. They eat other animals. Elephants don't eat meat. They usually eat plants.",
-          "zh": "【动物吃什么？】不同的动物通常吃不同种类的食物。熊猫吃竹子。狮子也吃竹子吗？不，它们吃肉，捕食其他动物。大象不吃肉，它们通常吃植物。",
+          "en": "[[41|What do animals eat?]]",
+          "zh": "【动物吃什么？",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Different animals usually eat different kinds of food.",
+          "zh": "】不同的动物通常吃不同种类的食物。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Pandas eat bamboos.",
+          "zh": "熊猫吃竹子。",
           "words": [
             {
               "w": "bamboo",
               "pos": "n.",
               "zh": "竹子"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Do lions eat them, too?",
+          "zh": "狮子也吃竹子吗？",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "No, they eat meat. They eat other animals.",
+          "zh": "不，它们吃肉，捕食其他动物。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Elephants don't eat meat. They usually eat plants.",
+          "zh": "大象不吃肉，它们通常吃植物。",
+          "words": [
             {
               "w": "plant",
               "pos": "n.",
@@ -1853,19 +1917,39 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "[[42|The Black-and-White Swimmers.]] Penguins are black and white birds in Antarctica. They can't fly but swim fast! Parents take turns to keep eggs warm. Their thick feathers can block (阻挡) cold wind.",
-          "zh": "【黑白相间的游泳健将】企鹅是生活在南极洲的黑白相间的鸟类。它们不会飞，但游得很快！企鹅父母轮流给蛋保暖。它们厚厚的羽毛能阻挡寒风。",
+          "en": "[[42|The Black-and-White Swimmers.]] Penguins are black and white birds in Antarctica.",
+          "zh": "【黑白相间的游泳健将】企鹅是生活在南极洲的黑白相间的鸟类。",
           "words": [
             {
               "w": "Antarctica",
               "pos": "n.",
               "zh": "南极洲"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "They can't fly but swim fast!",
+          "zh": "它们不会飞，但游得很快！",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Parents take turns to keep eggs warm.",
+          "zh": "企鹅父母轮流给蛋保暖。",
+          "words": [
             {
               "w": "take turns",
               "pos": "phr.",
               "zh": "轮流"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Their thick feathers can block (阻挡) cold wind.",
+          "zh": "它们厚厚的羽毛能阻挡寒风。",
+          "words": [
             {
               "w": "block",
               "pos": "v.",
@@ -2577,7 +2661,7 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Chinese dumplings, or <i>jiaozi</i>, are a traditional Chinese food with a long history.",
+          "en": "Chinese dumplings, or jiaozi, are a traditional Chinese food with a long history.",
           "zh": "中国饺子（jiaozi）是一种历史悠久的中国传统食物。",
           "words": [
             {
@@ -2611,7 +2695,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Dumplings are a symbol of wealth (财富) because they look like <i>yuanbao</i>, an ancient Chinese currency (货币).",
+          "en": "Dumplings are a symbol of wealth (财富) because they look like yuanbao, an ancient Chinese currency (货币).",
           "zh": "饺子是财富的象征，因为它们看起来像中国古代货币——元宝。",
           "words": [
             {

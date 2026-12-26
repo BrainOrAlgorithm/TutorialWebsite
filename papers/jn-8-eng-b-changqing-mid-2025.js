@@ -87,7 +87,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Cough Medicine — Shake it well before use.",
+          "en": "Cough Medicine · Shake it well before use.",
           "zh": "止咳药 —— 服用前请充分摇匀。",
           "words": [
             {
@@ -111,7 +111,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Dose (一次服用量): Over 14: 2 teaspoonfuls; 8—13: 1 teaspoonful; 4—7: 1/2 teaspoonful.",
+          "en": "Dose (一次服用量) · Over 14: 2 teaspoonfuls · 8—13: 1 teaspoonful · 4—7: 1/2 teaspoonful",
           "zh": "一次服用量：14岁以上：2茶匙；8—13岁：1茶匙；4—7岁：半茶匙。",
           "words": [
             {
@@ -140,8 +140,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Put it in a cold place. Use it before December 1st, 2022.",
-          "zh": "请置于阴凉冷藏处保存。请在 2022 年 12 月 1 日前服用。",
+          "en": "Put it in a cold place.",
+          "zh": "请置于阴凉冷藏处保存。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Use it before December 1st, 2022.",
+          "zh": "请在 2022 年 12 月 1 日前服用。",
           "words": []
         }
       ],
@@ -428,8 +434,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Then, in 2002, he did it. That is the beginning of the Chinese Etymology (汉字字源) website.",
-          "zh": "随后在 2002 年，他做到了。这就是“汉字字源”网站的开端。",
+          "en": "Then, in 2002, he did it.",
+          "zh": "随后在 2002 年，他做到了。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "That is the beginning of the Chinese Etymology (汉字字源) website.",
+          "zh": "这就是“汉字字源”网站的开端。",
           "words": [
             {
               "w": "website",
@@ -440,14 +452,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "\"My website did not get much attention for the next few years. Until one day in 2011, it suddenly got a lot of attention.",
-          "zh": "“接下来的几年里，我的网站并没有获得太多关注。直到 2011 年的一天，它突然受到了大量关注。”",
+          "en": "\"My website did not get much attention for the next few years.",
+          "zh": "“接下来的几年里，我的网站并没有获得太多关注。",
           "words": [
             {
               "w": "attention",
               "pos": "n.",
               "zh": "关注；注意"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Until one day in 2011, it suddenly got a lot of attention.",
+          "zh": "直到 2011 年的一天，它突然受到了大量关注。”",
+          "words": [
             {
               "w": "suddenly",
               "pos": "adv.",
@@ -469,8 +488,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Hanzi means Chinese characters. He has put more than 96,000 ancient Chinese characters onto the website.",
-          "zh": "“汉字”意思是中国文字。他已经把超过 96,000 个古汉字上传到了这个网站上。",
+          "en": "Hanzi means Chinese characters.",
+          "zh": "“汉字”意思是中国文字。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "He has put more than 96,000 ancient Chinese characters onto the website.",
+          "zh": "他已经把超过 96,000 个古汉字上传到了这个网站上。",
           "words": []
         },
         {
@@ -505,8 +530,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"However, you can hear English in many places in China now. Chinese language and culture were mysterious and not known by people in most countries then, but now, more and more people in the world are learning Chinese, even Chinese history, traditional Chinese medicine and so on,\" Sears added.",
-          "zh": "“然而，现在你在中国许多地方都能听到英语。那时候中华语言和文化对大多数国家的人来说还很神秘、鲜为人知，但如今，世界上越来越多的人正在学习中文，甚至学习中国历史、中医等等。”西尔斯补充道。",
+          "en": "\"However, you can hear English in many places in China now.",
+          "zh": "“然而，现在你在中国许多地方都能听到英语。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Chinese language and culture were mysterious and not known by people in most countries then, but now, more and more people in the world are learning Chinese, even Chinese history, traditional Chinese medicine and so on,\" Sears added.",
+          "zh": "那时候中华语言和文化对大多数国家的人来说还很神秘、鲜为人知，但如今，世界上越来越多的人正在学习中文，甚至学习中国历史、中医等等。”西尔斯补充道。",
           "words": [
             {
               "w": "mysterious",
@@ -534,8 +565,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"When I die, I hope my website will live on, and I'm planning to write a book about my research. This will be my gift to China,\" he said.",
-          "zh": "“当我去世后，我希望我的网站能继续存续下去，而且我正计划写一本关于我研究的书。这将是我送给中国的礼物。”他说。",
+          "en": "\"When I die, I hope my website will live on, and I'm planning to write a book about my research.",
+          "zh": "“当我去世后，我希望我的网站能继续存续下去，而且我正计划写一本关于我研究的书。",
           "words": [
             {
               "w": "live on",
@@ -548,6 +579,12 @@ window.JINAN_PAPERS.push({
               "zh": "研究"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "This will be my gift to China,\" he said.",
+          "zh": "这将是我送给中国的礼物。”他说。",
+          "words": []
         }
       ],
       "questions": [
@@ -875,8 +912,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "And it's not just the bottles that get thrown away. If a guest doesn't use up the body wash in the bottle, the rest goes to waste.",
-          "zh": "被丢弃的不仅仅是瓶子本身。如果客人没有把瓶里的沐浴露用完，剩下的也会白白浪费。",
+          "en": "And it's not just the bottles that get thrown away.",
+          "zh": "被丢弃的不仅仅是瓶子本身。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "If a guest doesn't use up the body wash in the bottle, the rest goes to waste.",
+          "zh": "如果客人没有把瓶里的沐浴露用完，剩下的也会白白浪费。",
           "words": [
             {
               "w": "use up",
@@ -892,7 +935,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "So these people advise people to get used to refillable bottles at hotels or bring their own toiletries when staying at hotels.",
+          "en": "So these people advise people to get used to <u>refillable</u> bottles at hotels or bring their own toiletries when staying at hotels.",
           "zh": "因此这些人建议大家在酒店习惯使用可续装的瓶子，或者住酒店时自带洗漱用品。",
           "words": [
             {
@@ -909,8 +952,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "But some people don't think this advice is good. Because they think with single-use bottles, they can know that no one else used the products before.",
-          "zh": "但有些人认为这个建议并不好。因为他们觉得使用一次性小瓶时，能够确定之前没有别人用过里面的用品。",
+          "en": "But some people don't think this advice is good.",
+          "zh": "但有些人认为这个建议并不好。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Because they think with single-use bottles, they can know that no one else used the products before.",
+          "zh": "因为他们觉得使用一次性小瓶时，能够确定之前没有别人用过里面的用品。",
           "words": []
         },
         {
@@ -927,8 +976,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"I don't want to share toiletries with other people I don't know. The only other way is to bring my own toiletries, but carrying them with me isn't always easy,\" someone who often needs to stay in hotels because of work says.",
-          "zh": "“我不想和陌生人共用洗漱用品。唯一的另一个办法就是自带洗漱用品，但随身携带它们并不总是很方便。”一位常因工作住酒店的人士说道。",
+          "en": "\"I don't want to share toiletries with other people I don't know.",
+          "zh": "“我不想和陌生人共用洗漱用品。",
           "words": [
             {
               "w": "share ... with ...",
@@ -936,6 +985,12 @@ window.JINAN_PAPERS.push({
               "zh": "与……共用/分享"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "The only other way is to bring my own toiletries, but carrying them with me isn't always easy,\" someone who often needs to stay in hotels because of work says.",
+          "zh": "唯一的另一个办法就是自带洗漱用品，但随身携带它们并不总是很方便。”一位常因工作住酒店的人士说道。",
+          "words": []
         },
         {
           "para": 3,
@@ -2257,8 +2312,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "The 18th birthday is one of a child's most important moments. To Katherine, it also [[51|meant]] a lot.",
-          "zh": "18 岁生日是孩子人生中最重要的时刻之一。对凯瑟琳来说，它也意义重大。",
+          "en": "The 18th birthday is one of a child's most important moments.",
+          "zh": "18 岁生日是孩子人生中最重要的时刻之一。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "To Katherine, it also [[51|meant]] a lot.",
+          "zh": "对凯瑟琳来说，它也意义重大。",
           "words": [
             {
               "w": "mean a lot",
@@ -2305,8 +2366,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "It read, \"Your adventure (冒险) begins at the place you love most. Go to the place where we've [[55|celebrated]] every milestone (里程碑). — Mom & Dad\"",
-          "zh": "纸条上写着：“你的冒险从你最爱的地方开始。去那个我们曾一起庆祝每一个人生里程碑的地方吧。——爸爸妈妈”",
+          "en": "It read, \"Your adventure (冒险) begins at the place you love most.",
+          "zh": "纸条上写着：“你的冒险从你最爱的地方开始。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Go to the place where we've [[55|celebrated]] every milestone (里程碑). — Mom & Dad\"",
+          "zh": "去那个我们曾一起庆祝每一个人生里程碑的地方吧。——爸爸妈妈”",
           "words": [
             {
               "w": "celebrate",
@@ -2363,14 +2430,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "She reached the cliffside as soon as she could. Her friends and family [[60|suddenly]] jumped out from their hiding places, shouting, \"Surprise!\"",
-          "zh": "她以最快的速度赶到悬崖边。她的朋友和家人突然从藏身处跳了出来，齐声喊道：“惊喜！”",
+          "en": "She reached the cliffside as soon as she could.",
+          "zh": "她以最快的速度赶到悬崖边。",
           "words": [
             {
               "w": "as soon as one can",
               "pos": "phr.",
               "zh": "尽快"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Her friends and family [[60|suddenly]] jumped out from their hiding places, shouting, \"Surprise!\"",
+          "zh": "她的朋友和家人突然从藏身处跳了出来，齐声喊道：“惊喜！”",
+          "words": [
             {
               "w": "suddenly",
               "pos": "adv.",
@@ -2380,8 +2454,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Balloons and banners (横幅) were around the area and a banner read, \"Welcome to Adulthood, Katherine!\" Her parents hugged (拥抱) her, and their eyes were shining with [[61|happiness]].",
-          "zh": "四周挂满了气球和横幅，其中一条横幅上写着：“欢迎步入成年，凯瑟琳！”她的父母拥抱着她，眼中闪烁着幸福的光芒。",
+          "en": "Balloons and banners (横幅) were around the area and a banner read, \"Welcome to Adulthood, Katherine!\"",
+          "zh": "四周挂满了气球和横幅，其中一条横幅上写着：“欢迎步入成年，凯瑟琳！”",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Her parents hugged (拥抱) her, and their eyes were shining with [[61|happiness]].",
+          "zh": "她的父母拥抱着她，眼中闪烁着幸福的光芒。",
           "words": [
             {
               "w": "happiness",
@@ -2404,8 +2484,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The true gift wasn't the surprise party but the [[63|love]] from those around her. The people she loved and the people who loved her always gave her the best.",
-          "zh": "真正的礼物并不是这场惊喜派对，而是来自身边人的爱。她所爱的人以及爱她的人总是把最好的给予她。",
+          "en": "The true gift wasn't the surprise party but the [[63|love]] from those around her.",
+          "zh": "真正的礼物并不是这场惊喜派对，而是来自身边人的爱。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "The people she loved and the people who loved her always gave her the best.",
+          "zh": "她所爱的人以及爱她的人总是把最好的给予她。",
           "words": []
         },
         {
@@ -3101,8 +3187,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Her words went round and round in Zhong's mind. He made a(n) [[69|decision]] to follow her.",
-          "zh": "她的话在钟聪蓉脑海里不断回响。他决定向她学习。",
+          "en": "Her words went round and round in Zhong's mind.",
+          "zh": "她的话在钟聪蓉脑海里不断回响。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "He made a(n) [[69|decision]] to follow her.",
+          "zh": "他决定向她学习。",
           "words": [
             {
               "w": "make a decision",
@@ -3142,14 +3234,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "[[71|Why]] would a rich man volunteer to pick up rubbish every day? People thought he just meant [[72|to get]] more attention (注意).",
-          "zh": "为什么一个有钱人要志愿每天捡垃圾呢？人们起初以为他只是想博取更多关注。",
+          "en": "[[71|Why]] would a rich man volunteer to pick up rubbish every day?",
+          "zh": "为什么一个有钱人要志愿每天捡垃圾呢？",
           "words": [
             {
               "w": "volunteer to do sth.",
               "pos": "phr.",
               "zh": "志愿做某事"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "People thought he just meant [[72|to get]] more attention (注意).",
+          "zh": "人们起初以为他只是想博取更多关注。",
+          "words": [
             {
               "w": "mean to do sth.",
               "pos": "phr.",
@@ -3159,14 +3258,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "But as time went by, people changed their minds. They noticed their neighborhood getting cleaner thanks [[73|to]] Zhong.",
-          "zh": "但随着时间推移，人们改变了看法。他们发现多亏了钟聪蓉，自己的社区变得越来越干净了。",
+          "en": "But as time went by, people changed their minds.",
+          "zh": "但随着时间推移，人们改变了看法。",
           "words": [
             {
               "w": "change one's mind",
               "pos": "phr.",
               "zh": "改变主意"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "They noticed their neighborhood getting cleaner thanks [[73|to]] Zhong.",
+          "zh": "他们发现多亏了钟聪蓉，自己的社区变得越来越干净了。",
+          "words": [
             {
               "w": "thanks to",
               "pos": "phr.",
@@ -3176,8 +3282,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "More and more people joined his team to help make Chongqing beautiful. Zhong's work also shows that everyone can make [[74|a]] difference.",
-          "zh": "越来越多的人加入他的队伍，一起让重庆变得更美丽。钟聪蓉的行动也证明了每个人都能带来改变。",
+          "en": "More and more people joined his team to help make Chongqing beautiful.",
+          "zh": "越来越多的人加入他的队伍，一起让重庆变得更美丽。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Zhong's work also shows that everyone can make [[74|a]] difference.",
+          "zh": "钟聪蓉的行动也证明了每个人都能带来改变。",
           "words": [
             {
               "w": "make a difference",

@@ -190,8 +190,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "At last when the dog [[27|returned]] empty-handed, the hunter was angry and blamed (责备) it, \"How [[28|useless]]! Unable to catch an injured rabbit! No dinner for you.\"",
-          "zh": "最后，当猎狗空手而归时，猎人非常生气并责备它：“真没用！连一只受伤的兔子都抓不住！今晚没晚饭吃。”",
+          "en": "At last when the dog [[27|returned]] empty-handed, the hunter was angry and blamed (责备) it, \"How [[28|useless]]!",
+          "zh": "最后，当猎狗空手而归时，猎人非常生气并责备它：“真没用！",
           "words": [
             {
               "w": "return",
@@ -214,6 +214,18 @@ window.JINAN_PAPERS.push({
               "zh": "无用的；没用的"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "Unable to catch an injured rabbit!",
+          "zh": "连一只受伤的兔子都抓不住！",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "No dinner for you.\"",
+          "zh": "今晚没晚饭吃。”",
+          "words": []
         },
         {
           "para": 2,
@@ -251,8 +263,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "They couldn't wait to ask, \"[[31|How]] did you succeed in running away when the dog almost caught you? It's unbelievable!\"",
-          "zh": "它们迫不及待地问：“猎狗几乎都要抓住你了，你是怎么成功逃掉的？真令人难以置信！”",
+          "en": "They couldn't wait to ask, \"[[31|How]] did you succeed in running away when the dog almost caught you?",
+          "zh": "它们迫不及待地问：“猎狗几乎都要抓住你了，你是怎么成功逃掉的？",
           "words": [
             {
               "w": "can't wait to do sth.",
@@ -263,7 +275,14 @@ window.JINAN_PAPERS.push({
               "w": "succeed in doing sth.",
               "pos": "phr.",
               "zh": "成功做成某事"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "It's unbelievable!\"",
+          "zh": "真令人难以置信！”",
+          "words": [
             {
               "w": "unbelievable",
               "pos": "adj.",
@@ -302,8 +321,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "I would surely lose my life [[34|if]] I was caught. So I had to go all out (竭尽全力)!\"",
-          "zh": "如果我被抓住了，我肯定会丢掉性命。所以我必须竭尽全力！”",
+          "en": "I would surely lose my life [[34|if]] I was caught.",
+          "zh": "如果我被抓住了，我肯定会丢掉性命。",
           "words": [
             {
               "w": "surely",
@@ -316,6 +335,12 @@ window.JINAN_PAPERS.push({
               "zh": "丧命；失去生命"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "So I had to go all out (竭尽全力)!\"",
+          "zh": "所以我必须竭尽全力！”",
+          "words": []
         },
         {
           "para": 4,
@@ -1410,18 +1435,37 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "But early in the next morning, her son ran in and shouted, \"Mom! Mom! Come quickly! Our neighbor's duck is eating our vegetables in the garden.\"",
-          "zh": "可是第二天一大早，她的儿子跑进屋大喊：“妈妈！妈妈！快来！邻居家的鸭子正在菜园里吃我们的蔬菜呢！”",
+          "en": "But early in the next morning, her son ran in and shouted, \"Mom!",
+          "zh": "可是第二天一大早，她的儿子跑进屋大喊：“妈妈！",
+          "words": [
+            {
+              "w": "shout",
+              "pos": "v.",
+              "zh": "大喊"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Mom!",
+          "zh": "妈妈！",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Come quickly!",
+          "zh": "快来！",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Our neighbor's duck is eating our vegetables in the garden.\"",
+          "zh": "邻居家的鸭子正在菜园里吃我们的蔬菜呢！”",
           "words": [
             {
               "w": "neighbor",
               "pos": "n.",
               "zh": "邻居"
-            },
-            {
-              "w": "shout",
-              "pos": "v.",
-              "zh": "大喊"
             }
           ]
         },
@@ -1755,7 +1799,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Business Hours: June & July — Weekdays (Monday to Friday) 10:30—21:30; Weekends (Saturday and Sunday) 10:00—21:30.",
+          "en": "Business Hours · June & July: Weekdays (Monday to Friday) 10:30—21:30; Weekends (Saturday and Sunday) 10:00—21:30",
           "zh": "营业时间：6 月和 7 月——工作日（周一至周五）10:30—21:30；周末（周六和周日）10:00—21:30。",
           "words": [
             {
@@ -1772,13 +1816,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "August — Weekdays (Monday to Friday) 10:30—17:30; Weekends (Saturday and Sunday) 10:00—18:00.",
+          "en": "August: Weekdays (Monday to Friday) 10:30—17:30; Weekends (Saturday and Sunday) 10:00—18:00",
           "zh": "8 月——工作日（周一至周五）10:30—17:30；周末（周六和周日）10:00—18:00。",
           "words": []
         },
         {
           "para": 2,
-          "en": "The water park will be closed from September to May.",
+          "en": "★ The water park will be closed from September to May.",
           "zh": "本水上乐园每年 9 月至次年 5 月闭园。",
           "words": [
             {
@@ -1790,7 +1834,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "One-day Ticket: Ticketing time 9:40—16:00; Full-price ticket 180 yuan/person; Child ticket 130 yuan/person (1.1m—1.4m tall children), Free (children under 1.1m); Senior ticket 130 yuan/person (over the age of 65).",
+          "en": "One-day Ticket · Ticketing time: 9:40—16:00 · Full-price ticket: 180 yuan/person · Child ticket: 130 yuan/person (1.1m—1.4m tall children); Free (children under 1.1m) · Senior ticket: 130 yuan/person (over the age of 65)",
           "zh": "一日票：售票时间 9:40—16:00；全价票 180 元/人；儿童票 130 元/人（身高 1.1 米—1.4 米儿童），身高 1.1 米以下儿童免费；长者票 130 元/人（65 周岁以上）。",
           "words": [
             {
@@ -1807,7 +1851,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Free ticket holders must be brought by adults with full-price tickets. Each adult ticket holder is allowed to bring only one free ticket holder.",
+          "en": "★ Free ticket holders must be brought by adults with full-price tickets. Each adult ticket holder is allowed to bring only one free ticket holder.",
           "zh": "免票儿童须由持全价票的成人陪同入园，每位持全价票的成人限带一名免票儿童。",
           "words": [
             {
@@ -1824,7 +1868,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Tourists can also buy tickets through the Fangte Travel App, Fangte WeChat official account (公众号), Fangte Douyin, Meituan and other online ways.",
+          "en": "★ Tourists can also buy tickets through the Fangte Travel App, Fangte WeChat official account (公众号), Fangte Douyin, Meituan and other online ways.",
           "zh": "游客也可通过方特旅游 App、方特微信公众号、方特抖音、美团及其他线上渠道购票。",
           "words": [
             {
@@ -1841,7 +1885,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Delicious Food: In our water park, you can enjoy traditional Chinese food like noodles and dumplings.",
+          "en": "Delicious Food · In our water park, you can enjoy traditional Chinese food like noodles and dumplings.",
           "zh": "美食天地：在我们的水上乐园里，您可以品尝面条、饺子等传统中式美食。",
           "words": [
             {
@@ -2144,8 +2188,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Perhaps the video will be your choice. Over the past few years, watching videos online has become a part of many people's daily lives.",
-          "zh": "也许你会选择视频。在过去几年里，在线观看视频已成为许多人日常生活的一部分。",
+          "en": "Perhaps the video will be your choice.",
+          "zh": "也许你会选择视频。",
           "words": [
             {
               "w": "perhaps",
@@ -2153,6 +2197,12 @@ window.JINAN_PAPERS.push({
               "zh": "也许；大概"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "Over the past few years, watching videos online has become a part of many people's daily lives.",
+          "zh": "在过去几年里，在线观看视频已成为许多人日常生活的一部分。",
+          "words": []
         },
         {
           "para": 2,
@@ -2173,14 +2223,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Some people fear that videos will one day take the place of text. But in my opinion, this isn't going to happen.",
-          "zh": "有些人担心视频总有一天会取代文字。但在我看来，这绝不会发生。",
+          "en": "Some people fear that videos will one day take the place of text.",
+          "zh": "有些人担心视频总有一天会取代文字。",
           "words": [
             {
               "w": "take the place of",
               "pos": "phr.",
               "zh": "取代；代替"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "But in my opinion, this isn't going to happen.",
+          "zh": "但在我看来，这绝不会发生。",
+          "words": [
             {
               "w": "in one's opinion",
               "pos": "phr.",
@@ -2190,14 +2247,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Videos can in fact help us learn new information more quickly. However, can they help us fully learn about the ancient world?",
-          "zh": "事实上，视频确实能帮助我们更快地获取新信息。然而，它们能帮助我们全面了解古代世界吗？",
+          "en": "Videos can in fact help us learn new information more quickly.",
+          "zh": "事实上，视频确实能帮助我们更快地获取新信息。",
           "words": [
             {
               "w": "in fact",
               "pos": "phr.",
               "zh": "事实上"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "However, can they help us fully learn about the ancient world?",
+          "zh": "然而，它们能帮助我们全面了解古代世界吗？",
+          "words": [
             {
               "w": "ancient",
               "pos": "adj.",
@@ -2236,7 +2300,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Short videos are a type of \"instant culture\". They come into and leave our minds like flying cars.",
+          "en": "Short videos are a type of \"<u>instant</u> culture\". They come into and leave our minds like flying cars.",
           "zh": "短视频是一种“快餐/即时文化”，它们像疾驰的汽车一样飞快地掠过我们的脑海。",
           "words": [
             {
@@ -2277,14 +2341,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "When we read a long article patiently, we often pay close attention to the contents. What's more, texts allow us to use our imagination, while videos don't.",
-          "zh": "当我们耐心阅读一篇长文章时，我们往往会全神贯注于内容。而且，文字允许我们发挥想象力，而视频却不能。",
+          "en": "When we read a long article patiently, we often pay close attention to the contents.",
+          "zh": "当我们耐心阅读一篇长文章时，我们往往会全神贯注于内容。",
           "words": [
             {
               "w": "pay close attention to",
               "pos": "phr.",
               "zh": "密切关注"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "What's more, texts allow us to use our imagination, while videos don't.",
+          "zh": "而且，文字允许我们发挥想象力，而视频却不能。",
+          "words": [
             {
               "w": "imagination",
               "pos": "n.",
@@ -2576,8 +2647,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Do you believe that \"Every cloud has a silver lining.\" and that things mostly turn out for the best? Do you believe \"Whatever will be, it will be.\"?",
-          "zh": "你相信“黑暗中总有一线光明”并且事情大多会向好的方向发展吗？你相信“顺其自然，该来的总会来”吗？",
+          "en": "Do you believe that \"Every cloud has a silver lining.\" and that things mostly turn out for the best?",
+          "zh": "你相信“黑暗中总有一线光明”并且事情大多会向好的方向发展吗？",
           "words": [
             {
               "w": "turn out",
@@ -2585,6 +2656,12 @@ window.JINAN_PAPERS.push({
               "zh": "结果是；证明是"
             }
           ]
+        },
+        {
+          "para": 1,
+          "en": "Do you believe \"Whatever will be, it will be.\"?",
+          "zh": "你相信“顺其自然，该来的总会来”吗？",
+          "words": []
         },
         {
           "para": 1,
@@ -2605,14 +2682,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "But things don't always turn out for the best. For example, you may believe \"When one door closes, another door opens.\"",
-          "zh": "但事情并不总是如人所愿。比如，你或许相信“当一扇门关闭时，另一扇门会打开”。",
+          "en": "But things don't always turn out for the best.",
+          "zh": "但事情并不总是如人所愿。",
           "words": []
         },
         {
           "para": 2,
-          "en": "However, in the real life, sometimes when one door closes, another door slams (砰地关上) in your face. Then what would you think?",
-          "zh": "然而，在现实生活中，有时一扇门关上了，另一扇门却也在你面前砰地关上。那时候你会怎么想呢？",
+          "en": "For example, you may believe \"When one door closes, another door opens.\"",
+          "zh": "比如，你或许相信“当一扇门关闭时，另一扇门会打开”。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "However, in the real life, sometimes when one door closes, another door slams (砰地关上) in your face.",
+          "zh": "然而，在现实生活中，有时一扇门关上了，另一扇门却也在你面前砰地关上。",
           "words": [
             {
               "w": "slam",
@@ -2622,15 +2705,28 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "Then what would you think?",
+          "zh": "那时候你会怎么想呢？",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "Now a book called The Positive Power of Defensive Pessimism has come out. It believes that defensive pessimism (防御性的悲观主义) can lead to good results.",
-          "zh": "如今一本名为《防御性悲观主义的积极力量》的书出版了。它认为防御性悲观主义能够带来良好的结果。",
+          "en": "Now a book called The Positive Power of Defensive Pessimism has come out.",
+          "zh": "如今一本名为《防御性悲观主义的积极力量》的书出版了。",
           "words": [
             {
               "w": "come out",
               "pos": "phr.",
               "zh": "出版；发行"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "It believes that defensive pessimism (防御性的悲观主义) can lead to good results.",
+          "zh": "它认为防御性悲观主义能够带来良好的结果。",
+          "words": [
             {
               "w": "lead to",
               "pos": "phr.",
@@ -2640,14 +2736,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Defensive pessimism is a way to manage fear and worry. Defensive pessimists prepare for things by setting low goals for themselves.",
-          "zh": "防御性悲观主义是一种管理恐惧与焦虑的方法。防御性悲观主义者通过为自己设定较低的目标来为事情做准备。",
+          "en": "Defensive pessimism is a way to manage fear and worry.",
+          "zh": "防御性悲观主义是一种管理恐惧与焦虑的方法。",
           "words": [
             {
               "w": "manage",
               "pos": "v.",
               "zh": "管理；应对"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Defensive pessimists prepare for things by setting low goals for themselves.",
+          "zh": "防御性悲观主义者通过为自己设定较低的目标来为事情做准备。",
+          "words": [
             {
               "w": "goal",
               "pos": "n.",
@@ -2657,14 +2760,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "They carefully think about everything that may go wrong and plan for ways to do with these problems. And this gives them a sense of control.",
-          "zh": "他们会仔细思考所有可能出错的地方，并制定应对这些问题的方案。这能带给他们掌控感。",
+          "en": "They carefully think about everything that may go wrong and plan for ways to do with these problems.",
+          "zh": "他们会仔细思考所有可能出错的地方，并制定应对这些问题的方案。",
           "words": [
             {
               "w": "go wrong",
               "pos": "phr.",
               "zh": "出错；出故障"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "And this gives them a sense of control.",
+          "zh": "这能带给他们掌控感。",
+          "words": [
             {
               "w": "a sense of control",
               "pos": "phr.",
@@ -2674,8 +2784,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Lawrence Sanno, a psychology professor (心理学教授), says, \"What's interesting about defensive pessimists is that they may also turn out to be very successful people. This is because they use their low opinion of the situation's results to encourage themselves to perform better.\"",
-          "zh": "心理学教授劳伦斯·桑诺说：“防御性悲观主义者有趣的地方在于，他们最终也可能成为非常成功的人。这是因为他们利用自己对局势结果的低预期，激励自己表现得更好。”",
+          "en": "Lawrence Sanno, a psychology professor (心理学教授), says, \"What's interesting about defensive pessimists is that they may also turn out to be very successful people.",
+          "zh": "心理学教授劳伦斯·桑诺说：“防御性悲观主义者有趣的地方在于，他们最终也可能成为非常成功的人。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "This is because they use their low opinion of the situation's results to encourage themselves to perform better.\"",
+          "zh": "这是因为他们利用自己对局势结果的低预期，激励自己表现得更好。”",
           "words": [
             {
               "w": "encourage",
@@ -2691,8 +2807,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Why is it likely for defensive pessimists to be successful? This is not rocket science.",
-          "zh": "为什么防御性悲观主义者有可能成功呢？这道理并不难懂。",
+          "en": "Why is it likely for defensive pessimists to be successful?",
+          "zh": "为什么防御性悲观主义者有可能成功呢？",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "<u>This is not rocket science.</u>",
+          "zh": "这道理并不难懂。",
           "words": [
             {
               "w": "rocket science",
@@ -2703,8 +2825,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Defensive pessimists always prepare carefully and think about what might go wrong. They have a back-up plan.",
-          "zh": "防御性悲观主义者总是周密准备，思考哪里可能会出岔子。他们总有备用方案。",
+          "en": "Defensive pessimists always prepare carefully and think about what might go wrong.",
+          "zh": "防御性悲观主义者总是周密准备，思考哪里可能会出岔子。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "They have a back-up plan.",
+          "zh": "他们总有备用方案。",
           "words": [
             {
               "w": "back-up plan",
@@ -2715,8 +2843,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "There are many sayings in English which ask people to have a back-up plan. For example, \"Don't put all your eggs in one basket.\" and \"Don't count your chickens until they hatch.\"",
-          "zh": "英语中有许多谚语告诫人们要准备后备计划。例如“不要把所有鸡蛋放在同一个篮子里”以及“小鸡未孵出前别先数鸡（切莫过早乐观）”。",
+          "en": "There are many sayings in English which ask people to have a back-up plan.",
+          "zh": "英语中有许多谚语告诫人们要准备后备计划。",
           "words": [
             {
               "w": "saying",
@@ -2726,9 +2854,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 4,
+          "en": "For example, \"Don't put all your eggs in one basket.\" and \"Don't count your chickens until they hatch.\"",
+          "zh": "例如“不要把所有鸡蛋放在同一个篮子里”以及“小鸡未孵出前别先数鸡（切莫过早乐观）”。",
+          "words": []
+        },
+        {
           "para": 5,
-          "en": "Each coin has two sides. Whether you're an optimist or a pessimist, there are advantages (有利条件) and disadvantages.",
-          "zh": "凡事都有两面性。无论你是乐观主义者还是悲观主义者，都各有利弊。",
+          "en": "Each coin has two sides.",
+          "zh": "凡事都有两面性。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Whether you're an optimist or a pessimist, there are advantages (有利条件) and disadvantages.",
+          "zh": "无论你是乐观主义者还是悲观主义者，都各有利弊。",
           "words": [
             {
               "w": "advantage",
@@ -2744,14 +2884,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Don't feel bad if you see the glass half empty. You are just a realist (现实主义者). Cheer up and be a defensive pessimist. You're also likely to be as successful as an optimist.",
-          "zh": "如果你看到半空的水杯，也不必难过。你只是一名现实主义者。振作起来，做一名防御性悲观主义者吧，你同样有可能像乐观主义者一样成功。",
+          "en": "Don't feel bad if you see the glass half empty.",
+          "zh": "如果你看到半空的水杯，也不必难过。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "You are just a realist (现实主义者).",
+          "zh": "你只是一名现实主义者。",
           "words": [
             {
               "w": "realist",
               "pos": "n.",
               "zh": "现实主义者"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Cheer up and be a defensive pessimist. You're also likely to be as successful as an optimist.",
+          "zh": "振作起来，做一名防御性悲观主义者吧，你同样有可能像乐观主义者一样成功。",
+          "words": [
             {
               "w": "cheer up",
               "pos": "phr.",
@@ -3041,8 +3194,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "One evening, on their way to [[62|a]] university, Einstein said, \"I'm so tired. I wish I could avoid giving my lecture (讲座) tonight, Hans, but I don't want to make my listeners disappointed.\"",
-          "zh": "一天晚上，在前往一所大学的路上，爱因斯坦说：“汉斯，我太累了。真希望今晚能不用做这场讲座，但我又不想让听众们失望。”",
+          "en": "One evening, on their way to [[62|a]] university, Einstein said, \"I'm so tired.",
+          "zh": "一天晚上，在前往一所大学的路上，爱因斯坦说：“汉斯，我太累了。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I wish I could avoid giving my lecture (讲座) tonight, Hans, but I don't want to make my listeners disappointed.\"",
+          "zh": "真希望今晚能不用做这场讲座，但我又不想让听众们失望。”",
           "words": [
             {
               "w": "avoid doing sth.",
@@ -3063,7 +3222,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"I know what to do,\" said Hans. \"I can give the lecture for you. You can trust [[63|me]].\"",
+          "en": "\"I know what to do,\" said Hans. \"I can give the lecture for you. You can trust [[63|me]].",
           "zh": "“我知道该怎么办，”汉斯说，“我可以替您去作讲座，您可以信任我。”",
           "words": [
             {
@@ -3075,14 +3234,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"I've listened to your lecture so many times that I've learned it by heart. No one knows you at this university, so they [[64|won't find]] out.\"",
-          "zh": "“您的讲座我听过太多次，早就背得滚瓜烂熟了。这所大学里没人认识您，所以他们不会发现的。”",
+          "en": "I've listened to your lecture so many times that I've learned it by heart.",
+          "zh": "“您的讲座我听过太多次，早就背得滚瓜烂熟了。",
           "words": [
             {
               "w": "learn ... by heart",
               "pos": "phr.",
               "zh": "熟记；背下来"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "No one knows you at this university, so they [[64|won't find]] out.\"",
+          "zh": "这所大学里没人认识您，所以他们不会发现的。”",
+          "words": [
             {
               "w": "find out",
               "pos": "phr.",
@@ -3092,8 +3258,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "So, they changed places. At the university, Hans was led to the front of the hall.",
-          "zh": "于是，他们互换了身份。到了大学，汉斯被领到了礼堂讲台前。",
+          "en": "So, they changed places.",
+          "zh": "于是，他们互换了身份。",
           "words": [
             {
               "w": "change places",
@@ -3101,6 +3267,12 @@ window.JINAN_PAPERS.push({
               "zh": "互换位置/身份"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "At the university, Hans was led to the front of the hall.",
+          "zh": "到了大学，汉斯被领到了礼堂讲台前。",
+          "words": []
         },
         {
           "para": 5,
@@ -3145,14 +3317,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "Einstein turned pale. \"Oh no!\" he thought. \"Now we're in trouble.\"",
-          "zh": "爱因斯坦脸色煞白。“糟了！”他心里想，“这下我们有麻烦了。”",
+          "en": "Einstein turned pale.",
+          "zh": "爱因斯坦脸色煞白。",
           "words": [
             {
               "w": "turn pale",
               "pos": "phr.",
               "zh": "脸色变白"
-            },
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "\"Oh no!\" he thought. \"Now we're in trouble.\"",
+          "zh": "“糟了！”他心里想，“这下我们有麻烦了。”",
+          "words": [
             {
               "w": "in trouble",
               "pos": "phr.",
@@ -3162,8 +3341,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "[[68|But]] Hans just laughed and said, \"That's such an easy question that even my driver can answer it. Hans, please ...\"",
-          "zh": "但汉斯却只是大笑着说：“这个问题太简单了，连我的司机都能回答。汉斯，请……”",
+          "en": "[[68|But]] Hans just laughed and said, \"That's such an easy question that even my driver can answer it.",
+          "zh": "但汉斯却只是大笑着说：“这个问题太简单了，连我的司机都能回答。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "Hans, please ...\"",
+          "zh": "汉斯，请……”",
           "words": []
         },
         {
@@ -3180,8 +3365,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 8,
-          "en": "They left the university, with Einstein driving. A little later, Hans [[70|offered]] to drive.",
-          "zh": "他们离开了大学，由爱因斯坦开着车。过了一会儿，汉斯主动提出由自己来开车。",
+          "en": "They left the university, with Einstein driving.",
+          "zh": "他们离开了大学，由爱因斯坦开着车。",
+          "words": []
+        },
+        {
+          "para": 8,
+          "en": "A little later, Hans [[70|offered]] to drive.",
+          "zh": "过了一会儿，汉斯主动提出由自己来开车。",
           "words": [
             {
               "w": "offer to do sth.",
@@ -3450,8 +3641,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Take exercise. You have worked hard most of the time so far.",
-          "zh": "参加体育锻炼。到目前为止，你们大部分时间都在刻苦学习。",
+          "en": "Take exercise.",
+          "zh": "参加体育锻炼。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "You have worked hard most of the time so far.",
+          "zh": "到目前为止，你们大部分时间都在刻苦学习。",
           "words": [
             {
               "w": "so far",
@@ -3508,8 +3705,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "One day, you will live alone. As a result, you can't depend on your family any longer.",
-          "zh": "总有一天你会独自生活。因此，你不能再一直依赖家人了。",
+          "en": "One day, you will live alone.",
+          "zh": "总有一天你会独自生活。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "As a result, you can't depend on your family any longer.",
+          "zh": "因此，你不能再一直依赖家人了。",
           "words": [
             {
               "w": "as a result",
@@ -3542,14 +3745,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Go for a journey. Travel to places of interest.",
-          "zh": "出门旅行。去名胜古迹游览一番。",
+          "en": "Go for a journey.",
+          "zh": "出门旅行。",
           "words": [
             {
               "w": "journey",
               "pos": "n.",
               "zh": "旅行；旅程"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Travel to places of interest.",
+          "zh": "去名胜古迹游览一番。",
+          "words": [
             {
               "w": "places of interest",
               "pos": "phr.",
@@ -3576,14 +3786,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Beautiful scenery can also make you relaxed. Imagine that you are lying on the warm beach in bright sunshine, with light sea wind gently blowing. Isn't it enjoyable and comfortable?",
-          "zh": "美丽的风景也能让你放松身心。想象一下，你沐浴在明媚的阳光下躺在温暖的沙滩上，微风轻拂着海面，这难道不惬意舒适吗？",
+          "en": "Beautiful scenery can also make you relaxed.",
+          "zh": "美丽的风景也能让你放松身心。",
           "words": [
             {
               "w": "scenery",
               "pos": "n.",
               "zh": "风景；景色"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Imagine that you are lying on the warm beach in bright sunshine, with light sea wind gently blowing. Isn't it enjoyable and comfortable?",
+          "zh": "想象一下，你沐浴在明媚的阳光下躺在温暖的沙滩上，微风轻拂着海面，这难道不惬意舒适吗？",
+          "words": [
             {
               "w": "gently",
               "pos": "adv.",
@@ -3593,8 +3810,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Enjoy family time. Home is the place in which you can rest, receive love and care from family members.",
-          "zh": "享受家庭时光。家是可以让你休息、收获家人爱与关怀的港湾。",
+          "en": "Enjoy family time.",
+          "zh": "享受家庭时光。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Home is the place in which you can rest, receive love and care from family members.",
+          "zh": "家是可以让你休息、收获家人爱与关怀的港湾。",
           "words": []
         },
         {
@@ -3657,8 +3880,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "Today is the beginning of a new life. [[75|Your summer vacation must be full of joy and success.]] Wish you a wonderful time!",
-          "zh": "今天就是新生活的开端。你的暑假一定会充满欢乐与收获。祝你度过一段美妙的时光！",
+          "en": "Today is the beginning of a new life.",
+          "zh": "今天就是新生活的开端。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "[[75|Your summer vacation must be full of joy and success.]]",
+          "zh": "你的暑假一定会充满欢乐与收获。",
           "words": [
             {
               "w": "be full of",
@@ -3666,6 +3895,12 @@ window.JINAN_PAPERS.push({
               "zh": "充满"
             }
           ]
+        },
+        {
+          "para": 7,
+          "en": "Wish you a wonderful time!",
+          "zh": "祝你度过一段美妙的时光！",
+          "words": []
         }
       ],
       "sharedOptions": [

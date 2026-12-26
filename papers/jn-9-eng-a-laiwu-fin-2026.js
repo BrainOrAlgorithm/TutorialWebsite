@@ -785,8 +785,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "August 7-17, 2025. Chengdu. SPORTS: 35 non-Olympic sports like flying disc (飞盘). 4,000+players from 100+countries.",
-          "zh": "2025年8月7日至17日。成都。运动项目：35项非奥林匹克运动，如飞盘。来自100多个国家的4000多名运动员。",
+          "en": "August 7-17, 2025.",
+          "zh": "2025年8月7日至17日。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Chengdu.",
+          "zh": "成都。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "SPORTS: 35 non-Olympic sports like flying disc (飞盘)",
+          "zh": "运动项目：35项非奥林匹克运动，如飞盘。",
           "words": [
             {
               "w": "non-Olympic",
@@ -799,6 +811,12 @@ window.JINAN_PAPERS.push({
               "zh": "飞盘"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "4,000+players from 100+countries.",
+          "zh": "来自100多个国家的4000多名运动员。",
+          "words": []
         },
         {
           "para": 3,
@@ -815,19 +833,39 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "June 10-17, 2025. Shanghai Stadium. Free training courses for teenagers in basketball and swimming. Healthy Lifestyles for the Next Generation(一代人).",
-          "zh": "2025年6月10日至17日。上海体育场。为青少年提供免费的篮球和游泳培训课程。主题：为了下一代的健康生活方式。",
+          "en": "June 10-17, 2025.",
+          "zh": "2025年6月10日至17日。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Shanghai Stadium.",
+          "zh": "上海体育场。",
           "words": [
             {
               "w": "stadium",
               "pos": "n.",
               "zh": "体育场"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Free training courses for teenagers in basketball and swimming.",
+          "zh": "为青少年提供免费的篮球和游泳培训课程。",
+          "words": [
             {
               "w": "course",
               "pos": "n.",
               "zh": "课程"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Healthy Lifestyles for the Next Generation(一代人).",
+          "zh": "主题：为了下一代的健康生活方式。",
+          "words": [
             {
               "w": "lifestyle",
               "pos": "n.",
@@ -855,8 +893,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "October 10-18, 2025. Gobi Desert, Ningxia. SPORTS: Sand boarding, camel (骆驼) racing, wild life skills competitions. 1,200 adventurers from 50 countries.",
-          "zh": "2025年10月10日至18日。宁夏戈壁沙漠。运动项目：滑沙、赛骆驼、野外生存技能竞赛。来自50个国家的1200名探险者。",
+          "en": "October 10-18, 2025.",
+          "zh": "2025年10月10日至18日。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Gobi Desert, Ningxia.",
+          "zh": "宁夏戈壁沙漠。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "SPORTS: Sand boarding, camel (骆驼) racing, wild life skills competitions",
+          "zh": "运动项目：滑沙、赛骆驼、野外生存技能竞赛。",
           "words": [
             {
               "w": "sand boarding",
@@ -867,7 +917,14 @@ window.JINAN_PAPERS.push({
               "w": "competition",
               "pos": "n.",
               "zh": "竞赛；比赛"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "1,200 adventurers from 50 countries.",
+          "zh": "来自50个国家的1200名探险者。",
+          "words": [
             {
               "w": "adventurer",
               "pos": "n.",
@@ -890,8 +947,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "A full December, 2025. Xi'an. First time including ancient Chinese sports like jianzi and dragon boat racing. Traditional Games Meet Modern Culture.",
-          "zh": "2025年整个12月。西安。首次纳入毽子、赛龙舟等中国古代传统体育项目。主题：传统运动遇见现代文化。",
+          "en": "A full December, 2025.",
+          "zh": "2025年整个12月。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Xi'an.",
+          "zh": "西安。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "First time including ancient Chinese sports like jianzi and dragon boat racing.",
+          "zh": "首次纳入毽子、赛龙舟等中国古代传统体育项目。",
           "words": [
             {
               "w": "ancient",
@@ -904,6 +973,12 @@ window.JINAN_PAPERS.push({
               "zh": "包括"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "Traditional Games Meet Modern Culture.",
+          "zh": "主题：传统运动遇见现代文化。",
+          "words": []
         }
       ]
     },
@@ -914,7 +989,7 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "B · My Six-Month Stay in Beijing as an Exchange Student",
       "passage": [
-        "From an early age, I began to like Chinese culture a lot. When there was a chance to study in Beijing as an exchange student, I took it at once. In my first 24 hours in Beijing, I felt very nervous. I didn't see one foreigner. But on my first day of school, I was greeted by many foreign faces. The students came from all over the world. I would be in a class with Chelsea from Norway and Charlie from my motherland-the UK.",
+        "From an early age, I began to like Chinese culture a lot. When there was a chance to study in Beijing as an exchange student, I took it at once. In my first 24 hours in Beijing, I felt very nervous. I didn't see one foreigner. But on my first day of school, I was greeted by many foreign faces. The students came from all over the world. I would be in a class with Chelsea from Norway and Charlie from my motherland—the UK.",
         "None of us had studied Chinese before, but our language skills improved quickly. By the end of the first month, we could all make simple sentences. Some of these sentences, though, were quite funny. We often sent our language teacher Sophie into wild laughter. We had a happy time together.",
         "The first month was very tiring. There were so many new things to learn. Thankfully, our school organized many events for students. We talked a lot about cultural differences and our future plans. It was a great chance for us to practice speaking Chinese.",
         "In October, my Chinese friend Zhen Hua showed me around the city. He took me to some of his favorite restaurants. Chinese table manners were very different from those in the West. Eating Chinese food was like an adventure, and <u>it</u> became my favorite part about living in Beijing.",
@@ -923,7 +998,7 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "阅读理解 B 篇专题讲义 · 人物经历记叙文“时间线索 + 代词回指 + 段落归类”",
         "corePoints": [
-          "地理国名关联常识（第26题）：第一段末句写明“Charlie from my motherland-the UK”，选项中未出现 the UK 而给出 <b>England</b>（英国/英格兰），准确识别 the UK 与 England 的对应关系即可秒定 A 项。",
+          "地理国名关联常识（第26题）：第一段末句写明“Charlie from my motherland—the UK”，选项中未出现 the UK 而给出 <b>England</b>（英国/英格兰），准确识别 the UK 与 England 的对应关系即可秒定 A 项。",
           "代词指代题解题铁律（第28题）：看到并列句“Eating Chinese food was like an adventure, and <u>it</u> became my favorite part about living in Beijing.”，立即往前半句找主语 <b>Eating Chinese food</b>（吃中餐），切忌误指表语 an adventure。",
           "段落内容归类与主旨提炼（第29–30题）：逐段梳理结构——第1段（赴京缘由与初见同学）、第2段（课堂学汉语进步快）、第3段（学校活动助力练口语）、第4段（游北京尝美食）、第5段（六个月总结与期盼再访），由此迅速锁死学汉语对应第2、3段，全文主旨为“一位交换生在中国的经历”。"
         ],
@@ -962,10 +1037,10 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "A",
           "score": 2,
-          "knowledgePoint": "细节定位 · 国籍信息提取（motherland-the UK）",
-          "analysis": "第一段末句明确交待：“I would be in a class with Chelsea from Norway and Charlie from my motherland-the UK.”（我和来自挪威的切尔西以及来自我的祖国英国的查理在同一个班）。可知作者来自英国，对应选项中的 A 项 England。D 项 Norway 是同学 Chelsea 的国家。答案：A。",
+          "knowledgePoint": "细节定位 · 国籍信息提取（motherland—the UK）",
+          "analysis": "第一段末句明确交待：“I would be in a class with Chelsea from Norway and Charlie from my motherland—the UK.”（我和来自挪威的切尔西以及来自我的祖国英国的查理在同一个班）。可知作者来自英国，对应选项中的 A 项 England。D 项 Norway 是同学 Chelsea 的国家。答案：A。",
           "handout": {
-            "core": "my motherland-the UK → 作者来自英国（England，A）。",
+            "core": "my motherland—the UK → 作者来自英国（England，A）。",
             "trap": "Norway 是同学 Chelsea 的国籍，切勿看混人名。",
             "vocab": [
               "motherland n. 祖国",
@@ -1239,7 +1314,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "I would be in a class with Chelsea from Norway and Charlie from my motherland-the UK.",
+          "en": "I would be in a class with Chelsea from Norway and Charlie from my motherland—the UK.",
           "zh": "我会和来自挪威的切尔西，以及来自我的祖国英国的查理在同一个班。",
           "words": [
             {
@@ -1399,7 +1474,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Eating Chinese food was like an adventure, and it became my favorite part about living in Beijing.",
+          "en": "Eating Chinese food was like an adventure, and <u>it</u> became my favorite part about living in Beijing.",
           "zh": "吃中国菜就像一场冒险，它成了我在北京生活最喜欢的部分。",
           "words": [
             {
@@ -1892,7 +1967,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "In shallower areas, the elephant seals sometimes wake up on the seafloor.",
+          "en": "In <u>shallower</u> areas, the elephant seals sometimes wake up on the seafloor.",
           "zh": "在较浅的海域，象海豹有时会在海底醒来。",
           "words": [
             {
@@ -3991,8 +4066,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Why join a school trip? School trips bring great benefits!",
-          "zh": "为什么要参加学校旅行？学校旅行能带来很大的益处！",
+          "en": "Why join a school trip?",
+          "zh": "为什么要参加学校旅行？",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "School trips bring great benefits!",
+          "zh": "学校旅行能带来很大的益处！",
           "words": [
             {
               "w": "benefit",
@@ -4106,8 +4187,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "It's common. Don't be stressed!",
-          "zh": "这很常见。不要感到焦虑！",
+          "en": "It's common.",
+          "zh": "这很常见。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Don't be stressed!",
+          "zh": "不要感到焦虑！",
           "words": [
             {
               "w": "stressed",
@@ -4118,8 +4205,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"Try not to worry about being the only one who's nervous. You're definitely not!\" says the child therapist (治疗专家) Laura Gwill.",
-          "zh": "“尽量不要担心自己是唯一一个紧张的人。你绝对不是！”儿童治疗专家劳拉·格威尔说道。",
+          "en": "\"Try not to worry about being the only one who's nervous.",
+          "zh": "“尽量不要担心自己是唯一一个紧张的人。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "You're definitely not!\" says the child therapist (治疗专家) Laura Gwill.",
+          "zh": "你绝对不是！”儿童治疗专家劳拉·格威尔说道。",
           "words": [
             {
               "w": "definitely",
@@ -4130,13 +4223,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"It's okay to feel both excited and worried.\"",
+          "en": "\"It's okay to feel both excited and worried.",
           "zh": "“同时感到兴奋和担心是很正常的。”",
           "words": []
         },
         {
           "para": 3,
-          "en": "\"Try not to [[60|keep]] your worries to yourself.\"",
+          "en": "Try not to [[60|keep]] your worries to yourself.",
           "zh": "“尽量不要把你的担忧憋在心里。”",
           "words": [
             {
@@ -4148,7 +4241,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"Ask for help, [[61|and]] adults are always there to support you.\"",
+          "en": "Ask for help, [[61|and]] adults are always there to support you.\"",
           "zh": "“主动求助，大人们总会随时支持你。”",
           "words": [
             {

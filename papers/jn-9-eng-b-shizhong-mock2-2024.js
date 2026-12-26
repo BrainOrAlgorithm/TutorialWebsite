@@ -276,8 +276,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Do you want to improve your health? Healthy Life can help!",
-          "zh": "你想改善自己的健康状况吗？《健康生活》能帮到你！",
+          "en": "Do you want to improve your health?",
+          "zh": "你想改善自己的健康状况吗？",
           "words": [
             {
               "w": "improve",
@@ -285,6 +285,12 @@ window.JINAN_PAPERS.push({
               "zh": "改善；提高"
             }
           ]
+        },
+        {
+          "para": 1,
+          "en": "Healthy Life can help!",
+          "zh": "《健康生活》能帮到你！",
+          "words": []
         },
         {
           "para": 1,
@@ -305,7 +311,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Reasons for subscribing (订阅) the magazine: If you subscribe, you'll get 12 Healthy Life magazines for one year so that you can get help every month and you can enjoy:",
+          "en": "★ Reasons for subscribing (订阅) the magazine: If you subscribe, you'll get 12 Healthy Life magazines for one year so that you can get help every month and you can enjoy:",
           "zh": "订阅这本杂志的理由：如果你订阅，一年将收到 12 期《健康生活》杂志，让你每个月都能获得帮助并享受到：",
           "words": [
             {
@@ -322,7 +328,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Clear and helpful advice from the health professionals.",
+          "en": "☑ Clear and helpful advice from the health professionals.",
           "zh": "来自健康专业人士清晰且有益的建议。",
           "words": [
             {
@@ -334,7 +340,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Healthier diets for all the families.",
+          "en": "☑ Healthier diets for all the families.",
           "zh": "适合全家人的更健康饮食。",
           "words": [
             {
@@ -346,13 +352,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Plans for living a healthier life every day.",
+          "en": "☑ Plans for living a healthier life every day.",
           "zh": "每天过上更健康生活的计划。",
           "words": []
         },
         {
           "para": 2,
-          "en": "Ways to make the best diet choice by your body condition.",
+          "en": "☑ Ways to make the best diet choice by your body condition.",
           "zh": "根据你的身体状况做出最佳饮食选择的方法。",
           "words": [
             {
@@ -364,8 +370,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Time and price of subscribing the magazine: From July 1st to August 20th — Book your health! Only ¥ 40 for each! Sale! Get 20% off from July 1st to July 10th.",
-          "zh": "订阅杂志的时间与价格：7 月 1 日至 8 月 20 日——预订你的健康！每本仅售 40 元！特惠！7 月 1 日至 7 月 10 日立减 20%（打八折）。",
+          "en": "★ Time and price of subscribing the magazine: From July 1st to August 20th — Book your health!",
+          "zh": "订阅杂志的时间与价格：7 月 1 日至 8 月 20 日——预订你的健康！",
           "words": [
             {
               "w": "book",
@@ -380,9 +386,33 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "Only ¥ 40 for each!",
+          "zh": "每本仅售 40 元！",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Sale!",
+          "zh": "特惠！",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Get 20% off from July 1st to July 10th.",
+          "zh": "7 月 1 日至 7 月 10 日立减 20%（打八折）。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "How can you subscribe the magazine? http://www.healthylifeonline.com | 618-1238-9976. If you are interested in this, you can come to the bookstore!",
-          "zh": "如何订阅这本杂志？网址 http://www.healthylifeonline.com，电话 618-1238-9976。如果你对此感兴趣，也可以来书店！",
+          "en": "How can you subscribe the magazine? http://www.healthylifeonline.com; 618-1238-9976.",
+          "zh": "如何订阅这本杂志？网址 http://www.healthylifeonline.com，电话 618-1238-9976。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "If you are interested in this, you can come to the bookstore!",
+          "zh": "如果你对此感兴趣，也可以来书店！",
           "words": [
             {
               "w": "be interested in",
@@ -769,8 +799,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"During this process, I found that this paper art handicraft can show the features of both painting and different design elements (元素). I hope to find new developments in this handicraft,\" Shao said.",
-          "zh": "“在这个过程中，我发现这项纸艺手工艺能够兼具绘画特点和不同设计元素。我希望在这项手工艺中探索出新的发展方向，”邵陆杰说。",
+          "en": "\"During this process, I found that this paper art handicraft can show the features of both painting and different design elements (元素).",
+          "zh": "“在这个过程中，我发现这项纸艺手工艺能够兼具绘画特点和不同设计元素。",
           "words": [
             {
               "w": "feature",
@@ -783,6 +813,12 @@ window.JINAN_PAPERS.push({
               "zh": "元素"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "I hope to find new developments in this handicraft,\" Shao said.",
+          "zh": "我希望在这项手工艺中探索出新的发展方向，”邵陆杰说。",
+          "words": []
         },
         {
           "para": 3,
@@ -1218,8 +1254,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Katmai National Park is famous in Alaska. There are seven cameras in the park. ___▲___",
-          "zh": "卡特迈国家公园在阿拉斯加很有名。公园里安装了七台摄像头。___▲___",
+          "en": "Katmai National Park is famous in Alaska.",
+          "zh": "卡特迈国家公园在阿拉斯加很有名。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "There are seven cameras in the park. ___▲___",
+          "zh": "公园里安装了七台摄像头。___▲___",
           "words": []
         },
         {
@@ -1602,8 +1644,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"I've been running models to study the ocean color. The models have been telling me for years that these changes in ocean color are going to happen,\" said Stephanie Dutkiewicz, one of the study's writers.",
-          "zh": "“我一直在运行模型研究海洋颜色。多年来，这些模型一直在告诉我海洋颜色的这些变化将会发生，”该研究的作者之一斯蒂芬妮·杜特凯维奇说。",
+          "en": "\"I've been running models to study the ocean color.",
+          "zh": "“我一直在运行模型研究海洋颜色。",
           "words": [
             {
               "w": "run a model",
@@ -1614,14 +1656,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"To actually see it happening for real is not surprising. But I am scared that these changes are probably caused by human's activities.\"",
-          "zh": "“亲眼看到它真实发生并不令人惊讶。但我感到担忧和害怕的是，这些变化很可能是人类活动造成的。”",
+          "en": "The models have been telling me for years that these changes in ocean color are going to happen,\" said Stephanie Dutkiewicz, one of the study's writers.",
+          "zh": "多年来，这些模型一直在告诉我海洋颜色的这些变化将会发生，”该研究的作者之一斯蒂芬妮·杜特凯维奇说。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "\"To actually see it happening for real is not surprising.",
+          "zh": "“亲眼看到它真实发生并不令人惊讶。",
           "words": [
             {
               "w": "for real",
               "pos": "phr.",
               "zh": "真实地"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "But I am scared that these changes are probably caused by human's activities.\"",
+          "zh": "但我感到担忧和害怕的是，这些变化很可能是人类活动造成的。”",
+          "words": [
             {
               "w": "scared",
               "pos": "adj.",
@@ -1631,8 +1686,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The ocean's color shows the life that lives in the water. Deep blue water usually has very little life.",
-          "zh": "海洋的颜色反映着水中栖息的生命。深蓝色的海水通常几乎没有生命。",
+          "en": "The ocean's color shows the life that lives in the water.",
+          "zh": "海洋的颜色反映着水中栖息的生命。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Deep blue water usually has very little life.",
+          "zh": "深蓝色的海水通常几乎没有生命。",
           "words": []
         },
         {
@@ -1671,7 +1732,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "This will greatly impact the sea life and humans who depend on fish for food.",
+          "en": "This will greatly <u>impact</u> the sea life and humans who depend on fish for food.",
           "zh": "这将极大地影响海洋生物以及依赖鱼类为食的人类。",
           "words": [
             {
@@ -1688,8 +1749,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"The color of our oceans has changed,\" said Dutkiewicz. \"And we can't say how. But we can say that changes in color show changes in plankton communities.\"",
-          "zh": "“我们海洋的颜色已经改变了，”杜特凯维奇说，“我们还无法确切说出它是如何改变的。但我们可以确定，颜色的变化反映出浮游生物群落的变化。”",
+          "en": "\"The color of our oceans has changed,\" said Dutkiewicz. \"And we can't say how.",
+          "zh": "“我们海洋的颜色已经改变了，”杜特凯维奇说，“我们还无法确切说出它是如何改变的。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "But we can say that changes in color show changes in plankton communities.",
+          "zh": "但我们可以确定，颜色的变化反映出浮游生物群落的变化。”",
           "words": [
             {
               "w": "community",
@@ -1700,8 +1767,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"Plankton communities are the foundation (基础) of everything that feeds on plankton. So, we hope people take this seriously.\"",
-          "zh": "“浮游生物群落是一切以浮游生物为食的生命的基础。因此，我们希望人们认真对待这件事。”",
+          "en": "Plankton communities are the foundation (基础) of everything that feeds on plankton.",
+          "zh": "“浮游生物群落是一切以浮游生物为食的生命的基础。",
           "words": [
             {
               "w": "foundation",
@@ -1712,7 +1779,14 @@ window.JINAN_PAPERS.push({
               "w": "feed on",
               "pos": "phr.",
               "zh": "以……为食"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "So, we hope people take this seriously.\"",
+          "zh": "因此，我们希望人们认真对待这件事。”",
+          "words": [
             {
               "w": "take ... seriously",
               "pos": "phr.",
@@ -1910,8 +1984,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Last week, I received many letters from young readers. ____41____ Here are some tips.",
-          "zh": "上周，我收到了许多年轻读者的来信。【41】在信中，他们问我如何写作并成为一名优秀的作家。以下是一些建议。",
+          "en": "Last week, I received many letters from young readers.",
+          "zh": "上周，我收到了许多年轻读者的来信。",
           "words": [
             {
               "w": "receive",
@@ -1921,9 +1995,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "[[41|In the letter, they asked me how to write and become an excellent writer.]]",
+          "zh": "在信中，他们问我如何写作并成为一名优秀的作家。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Here are some tips.",
+          "zh": "以下是一些建议。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "Create a successful checklist: To make sure you don't forget anything important, create a list of things that you'd like to include in your writing. ____42____",
-          "zh": "制定一份有效的核对清单：为了确保你不会忘记任何重要内容，请列一份你想写进文章里的事项清单。【42】拥有一份清单能帮助你更好地完成作品。",
+          "en": "Create a successful checklist · To make sure you don't forget anything important, create a list of things that you'd like to include in your writing.",
+          "zh": "制定一份有效的核对清单：为了确保你不会忘记任何重要内容，请列一份你想写进文章里的事项清单。",
           "words": [
             {
               "w": "checklist",
@@ -1938,9 +2024,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "[[42|Having a list can help you achieve your work better.]]",
+          "zh": "拥有一份清单能帮助你更好地完成作品。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "Go with the flow (流), then go back: When you have lots of ideas to write down, you can just let them flow quickly onto the paper. ____43____",
-          "zh": "顺着思路挥洒，再回头审阅：当你有很多想法要写下来时，只管让它们快速流淌到纸上。【43】然后你可以仔细通读你的作品并进行复查。",
+          "en": "Go with the flow (流), then go back · When you have lots of ideas to write down, you can just let them flow quickly onto the paper.",
+          "zh": "顺着思路挥洒，再回头审阅：当你有很多想法要写下来时，只管让它们快速流淌到纸上。",
           "words": [
             {
               "w": "go with the flow",
@@ -1951,14 +2043,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "This is when you can decide which bits need to be cut out, added, corrected, changed or improved. You can mark your bright ideas on the page with a colored pen.",
-          "zh": "正是在这时候，你可以决定哪些片段需要删掉、补充、纠正、修改或完善。你可以用彩笔在纸上标出自己精彩的想法。",
+          "en": "[[43|Then you can read over your work carefully and review it.]]",
+          "zh": "然后你可以仔细通读你的作品并进行复查。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "This is when you can decide which bits need to be cut out, added, corrected, changed or improved.",
+          "zh": "正是在这时候，你可以决定哪些片段需要删掉、补充、纠正、修改或完善。",
           "words": [
             {
               "w": "cut out",
               "pos": "phr.",
               "zh": "删去；剪除"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "You can mark your bright ideas on the page with a colored pen.",
+          "zh": "你可以用彩笔在纸上标出自己精彩的想法。",
+          "words": [
             {
               "w": "bright idea",
               "pos": "n.",
@@ -1968,7 +2073,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Get another opinion: When we read something written by ourselves, it's hard to find something wrong or parts that don't make sense.",
+          "en": "Get another opinion · When we read something written by ourselves, it's hard to find something wrong or parts that don't make sense.",
           "zh": "听取他人的意见：当我们读自己写的东西时，很难发现出错的地方或不通顺的部分。",
           "words": [
             {
@@ -1980,14 +2085,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "A great way to reflect on your written work is to get a friend or an adult to read it. ____44____ You can share your list with them so that they understand what you are trying to achieve.",
-          "zh": "反思自己书面作品的好办法是请朋友或成年人来读一读。【44】这样你就能收获关于作品的不同想法。你可以把清单分享给他们，以便他们明白你想实现的目标。",
+          "en": "A great way to reflect on your written work is to get a friend or an adult to read it.",
+          "zh": "反思自己书面作品的好办法是请朋友或成年人来读一读。",
           "words": [
             {
               "w": "reflect on",
               "pos": "phr.",
               "zh": "反思；思考"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "[[44|Then you can get different thoughts about your work.]]",
+          "zh": "这样你就能收获关于作品的不同想法。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "You can share your list with them so that they understand what you are trying to achieve.",
+          "zh": "你可以把清单分享给他们，以便他们明白你想实现的目标。",
+          "words": [
             {
               "w": "achieve",
               "pos": "v.",
@@ -1997,7 +2115,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Redraft and proofread: Don't stop yourself from rewriting again if you think you need to, but remember to be kind to yourself.",
+          "en": "Redraft and proofread · Don't stop yourself from rewriting again if you think you need to, but remember to be kind to yourself.",
           "zh": "重写草稿与校对：如果你认为有必要，不要阻止自己再次重写，但记得善待自己。",
           "words": [
             {
@@ -2014,14 +2132,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Then you can proofread it by yourself. ____45____ Only in this way can you make further progress and write good works.",
-          "zh": "接着你可以自己校对一遍。【45】这意味着仔细阅读你的作品以查找错误。只有通过这种方式，你才能取得更大进步，写出佳作。",
+          "en": "Then you can proofread it by yourself.",
+          "zh": "接着你可以自己校对一遍。",
           "words": [
             {
               "w": "proofread",
               "pos": "v.",
               "zh": "校对"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "[[45|This means reading your work carefully to look for mistakes.]]",
+          "zh": "这意味着仔细阅读你的作品以查找错误。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Only in this way can you make further progress and write good works.",
+          "zh": "只有通过这种方式，你才能取得更大进步，写出佳作。",
+          "words": [
             {
               "w": "make further progress",
               "pos": "phr.",
@@ -2283,8 +2414,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "A: Wow, Amy! What a nice Chinese painting! ____46____",
-          "zh": "A：哇，艾米！多漂亮的一幅中国画！【46】这是你画的吗？",
+          "en": "A: Wow, Amy! What a nice Chinese painting! [[46|Was it painted by you?]]",
+          "zh": "A：哇，艾米！多漂亮的一幅中国画！这是你画的吗？",
           "words": [
             {
               "w": "Chinese painting",
@@ -2301,8 +2432,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "A: ____47____",
-          "zh": "A：【47】他上过绘画课吗？",
+          "en": "A: [[47|Has he had any painting courses?]]",
+          "zh": "A：他上过绘画课吗？",
           "words": [
             {
               "w": "course",
@@ -2325,8 +2456,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "A: Really? He's so talented in painting. ____48____",
-          "zh": "A：真的吗？他在绘画上太有天赋了。【48】我真希望自己也能像他一样有天赋。",
+          "en": "A: Really? He's so talented in painting. [[48|I wish I had a gift like him.]]",
+          "zh": "A：真的吗？他在绘画上太有天赋了。我真希望自己也能像他一样有天赋。",
           "words": [
             {
               "w": "talented",
@@ -2366,8 +2497,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 8,
-          "en": "B: Sounds great! ____49____",
-          "zh": "B：听起来真棒！【49】你的演讲是关于什么的？",
+          "en": "B: Sounds great! [[49|What's your speech about?]]",
+          "zh": "B：听起来真棒！你的演讲是关于什么的？",
           "words": []
         },
         {
@@ -2390,8 +2521,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 11,
-          "en": "A: ____50____ I think we should get on well with them.",
-          "zh": "A：【50】英雄所见略同。我认为我们应该和它们友好相处。",
+          "en": "A: [[50|Great minds think alike.]] I think we should get on well with them.",
+          "zh": "A：英雄所见略同。我认为我们应该和它们友好相处。",
           "words": [
             {
               "w": "get on well with",
@@ -3097,8 +3228,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "\"I got the idea when I saw my grandmother, in her seventies, working hard to harvest lotus roots ____51____ the hot sun,\" Yang said.",
-          "zh": "“当我看到年过七旬的奶奶【51】在烈日下辛苦采藕时，我就萌生了这个想法，”杨俊傲说。",
+          "en": "\"I got the idea when I saw my grandmother, in her seventies, working hard to harvest lotus roots [[51|under]] the hot sun,\" Yang said.",
+          "zh": "“当我看到年过七旬的奶奶在烈日下辛苦采藕时，我就萌生了这个想法，”杨俊傲说。",
           "words": [
             {
               "w": "in one's seventies",
@@ -3109,8 +3240,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Sometimes, his grandmother would ____52____ hurt her fingers while using her harvesting tools. So Yang decided to do something for her.",
-          "zh": "有时，奶奶在使用采藕工具时会把手指弄伤得很【52】严重。于是杨俊傲决定为她做点什么。",
+          "en": "Sometimes, his grandmother would [[52|badly]] hurt her fingers while using her harvesting tools.",
+          "zh": "有时，奶奶在使用采藕工具时会把手指弄伤得很严重。",
           "words": [
             {
               "w": "tool",
@@ -3120,15 +3251,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 3,
-          "en": "To make things ____53____ for his grandmother, Yang thought of creating a machine that could harvest lotus roots without people doing ____54____ in the field.",
-          "zh": "为了让奶奶更【53】轻松，杨俊傲想到造一台机器，不需要人们在田里做【54】任何事就能采收莲藕。",
+          "para": 2,
+          "en": "So Yang decided to do something for her.",
+          "zh": "于是杨俊傲决定为她做点什么。",
           "words": []
         },
         {
           "para": 3,
-          "en": "He told his physics teacher about his idea, and the teacher ____55____ him to have a try.",
-          "zh": "他把想法告诉了物理老师，老师【55】鼓励他试一试。",
+          "en": "To make things [[53|easier]] for his grandmother, Yang thought of creating a machine that could harvest lotus roots without people doing [[54|anything]] in the field.",
+          "zh": "为了让奶奶更轻松，杨俊傲想到造一台机器，不需要人们在田里做任何事就能采收莲藕。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "He told his physics teacher about his idea, and the teacher [[55|encouraged]] him to have a try.",
+          "zh": "他把想法告诉了物理老师，老师鼓励他试一试。",
           "words": [
             {
               "w": "have a try",
@@ -3139,8 +3276,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "With the help of his teacher, Yang spent nearly a year building a ____56____ of the machine.",
-          "zh": "在老师的帮助下，杨俊傲花了近一年时间搭建出这台机器的【56】模型。",
+          "en": "With the help of his teacher, Yang spent nearly a year building a [[56|model]] of the machine.",
+          "zh": "在老师的帮助下，杨俊傲花了近一年时间搭建出这台机器的模型。",
           "words": [
             {
               "w": "with the help of",
@@ -3151,14 +3288,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The robot moves on its own through the field. It uses image recognition (识别) to find roots that are ripe (成熟的) by looking at the ____57____ of the lotus leaves.",
-          "zh": "机器人在田间自主行进。它通过观察荷叶的【57】颜色，利用图像识别技术找到成熟的莲藕。",
+          "en": "The robot moves on its own through the field.",
+          "zh": "机器人在田间自主行进。",
           "words": [
             {
               "w": "on its own",
               "pos": "phr.",
               "zh": "独自地；自主地"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "It uses image recognition (识别) to find roots that are ripe (成熟的) by looking at the [[57|color]] of the lotus leaves.",
+          "zh": "它通过观察荷叶的颜色，利用图像识别技术找到成熟的莲藕。",
+          "words": [
             {
               "w": "ripe",
               "pos": "adj.",
@@ -3168,14 +3312,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The robot's arm then ____58____ the lotus roots growing with yellow leaves without hurting ____59____.",
-          "zh": "接着机械臂会【58】割断长着黄叶的莲藕，同时不损伤【59】它们。",
+          "en": "The robot's arm then [[58|cuts]] the lotus roots growing with yellow leaves without hurting [[59|them]].",
+          "zh": "接着机械臂会割断长着黄叶的莲藕，同时不损伤它们。",
           "words": []
         },
         {
           "para": 4,
-          "en": "During the invention process, Yang faced ____60____ like collecting parts for the model, putting them together and using a hot glue gun for bonding (焊接).",
-          "zh": "在发明过程中，杨俊傲面临着许多【60】挑战，比如收集模型零件、组装零件以及用热熔胶枪进行焊接。",
+          "en": "During the invention process, Yang faced [[60|challenges]] like collecting parts for the model, putting them together and using a hot glue gun for bonding (焊接).",
+          "zh": "在发明过程中，杨俊傲面临着许多挑战，比如收集模型零件、组装零件以及用热熔胶枪进行焊接。",
           "words": [
             {
               "w": "put ... together",
@@ -3198,8 +3342,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "____61____, he planned to use rotating blades (旋转叶片) for harvesting lotus roots, but it was hard to find them, so he used more common blades ____62____.",
-          "zh": "【61】起初，他计划用旋转叶片采收莲藕，但这种叶片很难找，于是他改用了更常见的叶片来【62】替代。",
+          "en": "[[61|At first]], he planned to use rotating blades (旋转叶片) for harvesting lotus roots, but it was hard to find them, so he used more common blades [[62|instead]].",
+          "zh": "起初，他计划用旋转叶片采收莲藕，但这种叶片很难找，于是他改用了更常见的叶片来替代。",
           "words": [
             {
               "w": "common",
@@ -3210,8 +3354,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "When Yang showed the machine to his grandmother, she was ____63____ and gave helpful advice for improvement.",
-          "zh": "当杨俊傲把机器展示给奶奶看时，她十分【63】开心，并提出了有益的改进建议。",
+          "en": "When Yang showed the machine to his grandmother, she was [[63|happy]] and gave helpful advice for improvement.",
+          "zh": "当杨俊傲把机器展示给奶奶看时，她十分开心，并提出了有益的改进建议。",
           "words": [
             {
               "w": "improvement",
@@ -3239,8 +3383,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"My grandmother's advice ____64____ me that any technological invention must be practical to have true value,\" said Yang.",
-          "zh": "“奶奶的建议【64】提醒了我，任何科技发明都必须实用，才能拥有真正的价值，”杨俊傲说。",
+          "en": "\"My grandmother's advice [[64|reminded]] me that any technological invention must be practical to have true value,\" said Yang.",
+          "zh": "“奶奶的建议提醒了我，任何科技发明都必须实用，才能拥有真正的价值，”杨俊傲说。",
           "words": [
             {
               "w": "practical",
@@ -3256,8 +3400,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "____65____ Yang still needs to make improvement, like finding cheaper ways to make the machines, his creative thinking and behavior of helping his hometown were praised by people around.",
-          "zh": "【65】尽管杨俊傲仍需要做出改进，比如寻找更省钱的制造方式，但他富有创造力的思维和助力家乡的行为受到了周围人的称赞。",
+          "en": "[[65|Although]] Yang still needs to make improvement, like finding cheaper ways to make the machines, his creative thinking and behavior of helping his hometown were praised by people around.",
+          "zh": "尽管杨俊傲仍需要做出改进，比如寻找更省钱的制造方式，但他富有创造力的思维和助力家乡的行为受到了周围人的称赞。",
           "words": [
             {
               "w": "praise",
@@ -3537,8 +3681,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "\"Yes. But I'll be watching you from high above, making sure you turn in these (66)______ (paper) on time!\"",
-          "zh": "“是的。但我会在高空看着你们，确保你们按时交上这些论文！”",
+          "en": "\"Yes.",
+          "zh": "“是的。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "But I'll be watching you from high above, making sure you turn in these [[66|papers]] on time!\"",
+          "zh": "但我会在高空看着你们，确保你们按时交上这些论文！”",
           "words": [
             {
               "w": "make sure",
@@ -3560,8 +3710,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "As China made public names of its three astronauts, one of them, a man wearing glasses, drew (67)______ (everyone) attention. His name is Gui Haichao. He worked as a college professor.",
-          "zh": "当中国公布三名航天员的名单时，其中一位戴着眼镜的男子吸引了所有人的目光。他叫桂海潮，曾是一名大学教授。",
+          "en": "As China made public names of its three astronauts, one of them, a man wearing glasses, drew [[67|everyone's]] attention.",
+          "zh": "当中国公布三名航天员的名单时，其中一位戴着眼镜的男子吸引了所有人的目光。",
           "words": [
             {
               "w": "make public",
@@ -3576,15 +3726,28 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "His name is Gui Haichao. He worked as a college professor.",
+          "zh": "他叫桂海潮，曾是一名大学教授。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "Gui showed a strong interest in science (68)______ an early age. One of his favorite books was The Encyclopedia for Children and Teenagers. He learned a lot about space from it.",
-          "zh": "桂海潮从小就对科学表现出浓厚的兴趣。他最喜欢的书之一是《少年儿童百科全书》，他从中学习了许多太空知识。",
+          "en": "Gui showed a strong interest in science [[68|from]] an early age.",
+          "zh": "桂海潮从小就对科学表现出浓厚的兴趣。",
           "words": [
             {
               "w": "from an early age",
               "pos": "phr.",
               "zh": "从小"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "One of his favorite books was The Encyclopedia for Children and Teenagers. He learned a lot about space from it.",
+          "zh": "他最喜欢的书之一是《少年儿童百科全书》，他从中学习了许多太空知识。",
+          "words": [
             {
               "w": "encyclopedia",
               "pos": "n.",
@@ -3594,8 +3757,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "In 2003, Yang Liwei became the first Chinese man (69)______ (travel) into space. Gui was excited about the news. And he dreamed of going into space (70)______ (he) one day.",
-          "zh": "2003 年，杨利伟成为第一位遨游太空的中国人。桂海潮听到消息非常激动，并梦想有一天自己也能亲自登上太空。",
+          "en": "In 2003, Yang Liwei became the first Chinese man [[69|to travel]] into space.",
+          "zh": "2003 年，杨利伟成为第一位遨游太空的中国人。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Gui was excited about the news. And he dreamed of going into space [[70|himself]] one day.",
+          "zh": "桂海潮听到消息非常激动，并梦想有一天自己也能亲自登上太空。",
           "words": [
             {
               "w": "dream of doing",
@@ -3606,8 +3775,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "With this dream in mind, Gui (71)______ (study) harder. Two years later, he entered Beihang University to study space science (72)______ (success).",
-          "zh": "怀揣这个梦想，桂海潮学习更加刻苦。两年后，他成功考入北京航空航天大学攻读空间科学。",
+          "en": "With this dream in mind, Gui [[71|studied]] harder.",
+          "zh": "怀揣这个梦想，桂海潮学习更加刻苦。",
           "words": [
             {
               "w": "with ... in mind",
@@ -3618,8 +3787,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "His strong wish to explore the unknown pushed him to keep moving forward. In 2017, at the age of 31, he became one of the (73)______ (young) space science professors.",
-          "zh": "探索未知的强烈愿望促使他不断前行。2017 年，31 岁的他成为最年轻的空间科学教授之一。",
+          "en": "Two years later, he entered Beihang University to study space science [[72|successfully]].",
+          "zh": "两年后，他成功考入北京航空航天大学攻读空间科学。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "His strong wish to explore the unknown pushed him to keep moving forward.",
+          "zh": "探索未知的强烈愿望促使他不断前行。",
           "words": [
             {
               "w": "explore the unknown",
@@ -3634,9 +3809,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 5,
+          "en": "In 2017, at the age of 31, he became one of the [[73|youngest]] space science professors.",
+          "zh": "2017 年，31 岁的他成为最年轻的空间科学教授之一。",
+          "words": []
+        },
+        {
           "para": 6,
-          "en": "Gui never forgot his dream of going into space. When China opened its astronaut recruitment (招募) to college researchers in 2018, Gui signed up without thinking too much.",
-          "zh": "桂海潮从未忘记登上太空的梦想。2018 年中国面向高校科研人员启动航天员招募时，桂海潮毫不犹豫地报了名。",
+          "en": "Gui never forgot his dream of going into space.",
+          "zh": "桂海潮从未忘记登上太空的梦想。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "When China opened its astronaut recruitment (招募) to college researchers in 2018, Gui signed up without thinking too much.",
+          "zh": "2018 年中国面向高校科研人员启动航天员招募时，桂海潮毫不犹豫地报了名。",
           "words": [
             {
               "w": "recruitment",
@@ -3652,7 +3839,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "The training was hard, (74)______ nothing could stop him from following his lifelong dream.",
+          "en": "The training was hard, [[74|but]] nothing could stop him from following his lifelong dream.",
           "zh": "训练非常艰苦，但没有什么能阻挡他追随毕生的梦想。",
           "words": [
             {
@@ -3669,8 +3856,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "Are you interested in the unknown? Maybe one day, you (75)______ (be) watching your friends from high above!",
-          "zh": "你对未知世界感兴趣吗？也许有一天，你也会从高空注视着你的朋友们！",
+          "en": "Are you interested in the unknown?",
+          "zh": "你对未知世界感兴趣吗？",
           "words": [
             {
               "w": "be interested in",
@@ -3678,6 +3865,12 @@ window.JINAN_PAPERS.push({
               "zh": "对……感兴趣"
             }
           ]
+        },
+        {
+          "para": 7,
+          "en": "Maybe one day, you [[75|will be]] watching your friends from high above!",
+          "zh": "也许有一天，你也会从高空注视着你的朋友们！",
+          "words": []
         }
       ],
       "passage": "\"Professor, will you be away on business for five months?\"\n\n\"Yes. But I'll be watching you from high above, making sure you turn in these (66)______ (paper) on time!\"\n\nThis conversation was from a real event, not a joke. As China made public names of its three astronauts, one of them, a man wearing glasses, drew (67)______ (everyone) attention. His name is Gui Haichao. He worked as a college professor.\n\nGui showed a strong interest in science (68)______ an early age. One of his favorite books was *The Encyclopedia for Children and Teenagers*. He learned a lot about space from it. In 2003, Yang Liwei became the first Chinese man (69)______ (travel) into space. Gui was excited about the news. And he dreamed of going into space (70)______ (he) one day.\n\nWith this dream in mind, Gui (71)______ (study) harder. Two years later, he entered Beihang University to study space science (72)______ (success). His strong wish to explore the unknown pushed him to keep moving forward. In 2017, at the age of 31, he became one of the (73)______ (young) space science professors.\n\nGui never forgot his dream of going into space. When China opened its astronaut recruitment (招募) to college researchers in 2018, Gui signed up without thinking too much. The training was hard, (74)______ nothing could stop him from following his lifelong dream.\n\nAre you interested in the unknown? Maybe one day, you (75)______ (be) watching your friends from high above!"

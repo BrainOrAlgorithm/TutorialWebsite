@@ -656,8 +656,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"Why? There's a couple of thousand yuan in my bag.\" Andy said, \"Why would they do this? Why would they give this to me?\"",
-          "zh": "“怎么回事？我的袋子里有好几千元钱。”Andy 说，“他们为什么要这么做？为什么要把这个给我？”",
+          "en": "\"Why?",
+          "zh": "“怎么回事？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "There's a couple of thousand yuan in my bag.\" Andy said, \"Why would they do this?",
+          "zh": "我的袋子里有好几千元钱。”Andy 说，“他们为什么要这么做？",
           "words": [
             {
               "w": "a couple of",
@@ -665,6 +671,12 @@ window.JINAN_PAPERS.push({
               "zh": "几个；一对"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "Why would they give this to me?\"",
+          "zh": "为什么要把这个给我？”",
+          "words": []
         },
         {
           "para": 3,
@@ -761,8 +773,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "\"The workers were just all hugging me and thanking me. I got such a great feeling of pride when I saw the look of joy on their faces,\" he said.",
-          "zh": "“店员们都在拥抱我、感谢我。当我看到他们脸上喜悦的表情时，我产生了一种强烈的自豪感，”他说。",
+          "en": "\"The workers were just all hugging me and thanking me.",
+          "zh": "“店员们都在拥抱我、感谢我。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "I got such a great feeling of pride when I saw the look of joy on their faces,\" he said.",
+          "zh": "当我看到他们脸上喜悦的表情时，我产生了一种强烈的自豪感，”他说。",
           "words": [
             {
               "w": "pride",
@@ -1143,7 +1161,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The participants watched videos of people with neutral (中性的) expressions walking toward them.",
+          "en": "The <u>participants</u> watched videos of people with neutral (中性的) expressions walking toward them.",
           "zh": "这些参与者观看了面带中性表情的人向他们走来的视频。",
           "words": [
             {
@@ -1628,7 +1646,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The researchers used eye-tracking equipment and a brain scanner to watch how people reacted to several paintings.",
+          "en": "<u> ① </u> The researchers used eye-tracking equipment and a brain scanner to watch how people reacted to several paintings.",
           "zh": "研究人员使用眼动追踪设备和脑部扫描仪，观察人们对几幅画作的反应。",
           "words": [
             {
@@ -1667,7 +1685,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "It was shown that their emotional reactions (反应) were 10 times stronger when they looked at the real paintings.",
+          "en": "<u> ② </u> It was shown that their emotional reactions (反应) were 10 times stronger when they looked at the real paintings.",
           "zh": "结果显示，当他们观看真迹画作时，情绪反应强烈了 10 倍。",
           "words": [
             {
@@ -1701,13 +1719,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "How did that happen?",
+          "en": "<u> ③ </u> How did that happen?",
           "zh": "这是如何发生的呢？",
           "words": []
         },
         {
           "para": 5,
-          "en": "By study, people may experience something called a \"sustained attentional loop\" when they watched a certain painting.",
+          "en": "By study, people may experience something called a \"<u>sustained attentional loop</u>\" when they watched a certain painting.",
           "zh": "通过研究发现，人们在观看特定画作时，可能会经历一种被称为“持续注意循环”的现象。",
           "words": [
             {
@@ -1809,7 +1827,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "The director of the Mauritshuis, Martine Gosselink, said that the study shows how important it is to go and see art in real life, whether it's paintings, photography or dancing.",
+          "en": "<u> ④ </u> The director of the Mauritshuis, Martine Gosselink, said that the study shows how important it is to go and see art in real life, whether it's paintings, photography or dancing.",
           "zh": "莫瑞泰斯皇家美术馆馆长 Martine Gosselink 表示，这项研究表明在现实生活中亲眼欣赏艺术是多么重要，无论是绘画、摄影还是舞蹈。",
           "words": [
             {
@@ -2158,8 +2176,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "It is an easy one! Make handmade gifts on this day!",
-          "zh": "这很简单！就在这一天亲手制作礼物吧！",
+          "en": "It is an easy one!",
+          "zh": "这很简单！",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Make handmade gifts on this day!",
+          "zh": "就在这一天亲手制作礼物吧！",
           "words": []
         },
         {
@@ -2193,8 +2217,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Don't have a DIY skill? Start learning from today.",
-          "zh": "没有手工制作技能？从今天开始学吧。",
+          "en": "Don't have a DIY skill?",
+          "zh": "没有手工制作技能？",
           "words": [
             {
               "w": "skill",
@@ -2202,6 +2226,12 @@ window.JINAN_PAPERS.push({
               "zh": "技能；技巧"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "Start learning from today.",
+          "zh": "从今天开始学吧。",
+          "words": []
         },
         {
           "para": 5,

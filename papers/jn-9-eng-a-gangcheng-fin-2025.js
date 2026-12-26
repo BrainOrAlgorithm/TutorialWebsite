@@ -1093,8 +1093,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "SKYLINE HOTEL, NEW YORK PARK (Five Stars) — 790 8th Ave, New York, 10018, the United States of America | 800-874-8547 | Our lowest price: $285",
-          "zh": "纽约公园天际线酒店（五星级）——美国纽约第八大道790号，邮编10018｜电话：800-874-8547｜最低价：285美元",
+          "en": "SKYLINE HOTEL, NEW YORK PARK (Five Stars) — 790 8th Ave, New York, 10018, the United States of America; 800-874-8547; Our lowest price: $285",
+          "zh": "纽约公园天际线酒店（五星级）——美国纽约第八大道790号，邮编10018；电话：800-874-8547；最低价：285美元",
           "words": [
             {
               "w": "lowest price",
@@ -1105,13 +1105,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Hotel size: This hotel has 861 rooms. This hotel has over 21 floors.",
+          "en": "Hotel size: This hotel has 861 rooms; This hotel has over 21 floors.",
           "zh": "酒店规模：本酒店有861间客房，超过21层楼。",
           "words": []
         },
         {
           "para": 2,
-          "en": "Arriving/Leaving: Check-in time starts at 4 pm. Check-out time is at noon.",
+          "en": "Arriving/Leaving: Check-in time starts at 4 pm; Check-out time is at noon.",
           "zh": "入住/退房：入住时间从下午4点开始，退房时间为中午12点。",
           "words": [
             {
@@ -1133,7 +1133,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Required at check-in: Credit card deposit; Government-issued ID card; Minimum check-in age is 20.",
+          "en": "Required at check-in: · Credit card deposit (信用卡押金) · Government-issued ID card · Minimum check-in age is 20",
           "zh": "入住必备：信用卡押金；政府签发的身份证件；最低入住年龄为20岁。",
           "words": [
             {
@@ -1150,8 +1150,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Children (≤10 years old) stay free when taking the parent's room or the guardian's room, using existing bedding. Pets are not allowed.",
-          "zh": "10岁及以下儿童使用现有床铺与父母或监护人同住可免费。禁止携带宠物。",
+          "en": "Children (≤10 years old) stay free when taking the parent's room or the guardian's room, using existing bedding.",
+          "zh": "10岁及以下儿童使用现有床铺与父母或监护人同住可免费。",
           "words": [
             {
               "w": "guardian",
@@ -1164,6 +1164,12 @@ window.JINAN_PAPERS.push({
               "zh": "现有的"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "Pets are not allowed.",
+          "zh": "禁止携带宠物。",
+          "words": []
         },
         {
           "para": 4,
@@ -1445,8 +1451,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "I had arrived at the airport about 30 minutes before check-in. It had been a very busy three days for me with lots of meetings.",
-          "zh": "我在办理登机手续前大约30分钟到达机场。这三天对我来说非常忙碌，会议不断。",
+          "en": "I had arrived at the airport about 30 minutes before check-in.",
+          "zh": "我在办理登机手续前大约30分钟到达机场。",
           "words": [
             {
               "w": "check-in",
@@ -1457,7 +1463,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "But then I was told the flight had been delayed because there was a problem with the plane.",
+          "en": "It had been a very busy three days for me with lots of meetings.",
+          "zh": "这三天对我来说非常忙碌，会议不断。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "But then I was told the flight had been delayed (延误) because there was a problem with the plane.",
           "zh": "但随后我被告知，因为飞机出现了故障，航班延误了。",
           "words": [
             {
@@ -1469,7 +1481,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "As I sat waiting for my flight to be called, I reflected on my last meeting for the day.",
+          "en": "As I sat waiting for my flight to be called, I reflected (思考) on my last meeting for the day.",
           "zh": "当我坐着等待航班登机广播时，我回想起当天的最后一次会面。",
           "words": [
             {
@@ -1481,8 +1493,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "It was a very enjoyable lunch with an old business friend. We had not seen each other for over 12 years.",
-          "zh": "那是与一位老商界朋友共进的一顿十分愉快的午餐。我们已有十二年多未曾见面。",
+          "en": "It was a very enjoyable lunch with an old business friend.",
+          "zh": "那是与一位老商界朋友共进的一顿十分愉快的午餐。",
           "words": [
             {
               "w": "enjoyable",
@@ -1493,14 +1505,26 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "At the end of our time together, we both said how much we had enjoyed it and that we must do it again.",
+          "en": "We had not seen each other for over 12 years.",
+          "zh": "我们已有十二年多未曾见面。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "At the end of our time together, we both said how much we had enjoyed <u>it</u> and that we must do it again.",
           "zh": "在相聚时光结束时，我们俩都表示非常享受这段时光，以后一定要再聚。",
           "words": []
         },
         {
           "para": 3,
-          "en": "It was great to think about all that we had talked about. I realized just how important it is to have reminders of the good times in your life.",
-          "zh": "回味我们聊过的一切真好。我意识到，生活中拥有能勾起美好时光回忆的事物是多么重要。",
+          "en": "It was great to think about all that we had talked about.",
+          "zh": "回味我们聊过的一切真好。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I realized just how important it is to have reminders of the good times in your life.",
+          "zh": "我意识到，生活中拥有能勾起美好时光回忆的事物是多么重要。",
           "words": [
             {
               "w": "reminder",
@@ -1523,8 +1547,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "It was like looking at an old photo album stored away in a cupboard in your house. There before your eyes are lots of wonderful memories that take you back to times and places, and to those people who are in the photos.",
-          "zh": "那就像翻看家里橱柜中珍藏的旧相册。眼前浮现出无数美好回忆，将你带回昔日的时光、地点和照片中的故人身边。",
+          "en": "It was like looking at an old photo album stored away in a cupboard in your house.",
+          "zh": "那就像翻看家里橱柜中珍藏的旧相册。",
           "words": [
             {
               "w": "photo album",
@@ -1539,9 +1563,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "There before your eyes are lots of wonderful memories that take you back to times and places, and to those people who are in the photos.",
+          "zh": "眼前浮现出无数美好回忆，将你带回昔日的时光、地点和照片中的故人身边。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "My flight home was finally called three hours later. I smiled as I boarded the plane and realized that I was not at all upset about the delay in the flight, as I had been able to spend the time reflecting on the good times from days gone by.",
-          "zh": "三个小时后，我回家的航班终于广播登机。我微笑着登上飞机，意识到自己对航班延误丝毫没有恼火，因为我得以用这段时间细细回味过去的美好岁月。",
+          "en": "My flight home was finally called three hours later.",
+          "zh": "三个小时后，我回家的航班终于广播登机。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "I smiled as I boarded (登机) the plane and realized that I was not at all upset about the delay in the flight, as I had been able to spend the time reflecting on the good times from days gone by.",
+          "zh": "我微笑着登上飞机，意识到自己对航班延误丝毫没有恼火，因为我得以用这段时间细细回味过去的美好岁月。",
           "words": [
             {
               "w": "board",
@@ -1839,8 +1875,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Don't worry if we haven't learned well how to save or spend money. The following life lessons about money can help us form good spending habits.",
-          "zh": "如果我们还没学好怎么存钱或花钱也不必担心。以下关于金钱的人生课能帮我们养成良好的消费习惯。",
+          "en": "Don't worry if we haven't learned well how to save or spend money.",
+          "zh": "如果我们还没学好怎么存钱或花钱也不必担心。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "The following life lessons about money can help us form good spending habits.",
+          "zh": "以下关于金钱的人生课能帮我们养成良好的消费习惯。",
           "words": [
             {
               "w": "form a habit",
@@ -1851,8 +1893,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Money doesn't grow on trees. As kids, we don't often think about where money comes from. We need to know that our parents work hard to make money, and that it may be used up one day.",
-          "zh": "钱不是从树上长出来的。作为孩子，我们很少思考钱从何而来。我们要明白父母辛苦工作才赚来钱，而且钱总有一天可能花光。",
+          "en": "Money doesn't grow on trees.",
+          "zh": "钱不是从树上长出来的。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "As kids, we don't often think about where money comes from.",
+          "zh": "作为孩子，我们很少思考钱从何而来。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "We need to know that our parents work hard to make money, and that it may be used up one day.",
+          "zh": "我们要明白父母辛苦工作才赚来钱，而且钱总有一天可能花光。",
           "words": [
             {
               "w": "use up",
@@ -1875,19 +1929,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "We shouldn't spend all our money in one go. It's important for us to have a budget. In other words, we need to think about how much money we have and what we really want to spend it on.",
-          "zh": "我们不应一口气花光所有的钱。做好预算很重要。换句话说，我们需要考虑自己有多少钱以及真正想花在何处。",
+          "en": "We shouldn't spend all our money in one go.",
+          "zh": "我们不应一口气花光所有的钱。",
           "words": [
             {
               "w": "in one go",
               "pos": "phr.",
               "zh": "一口气；一次性"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "It's important for us to have a budget.",
+          "zh": "做好预算很重要。",
+          "words": [
             {
               "w": "budget",
               "pos": "n.",
               "zh": "预算"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "In other words, we need to think about how much money we have and what we really want to spend it on.",
+          "zh": "换句话说，我们需要考虑自己有多少钱以及真正想花在何处。",
+          "words": [
             {
               "w": "in other words",
               "pos": "phr.",
@@ -1914,8 +1982,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "We should set a clear goal and watch our money grow. If we wish to own a new bicycle but can't afford it, we can save our pocket money.",
-          "zh": "我们应该设定明确目标，看着存款增长。如果想拥有一辆新自行车却买不起，可以攒下零花钱。",
+          "en": "We should set a clear goal and watch our money grow.",
+          "zh": "我们应该设定明确目标，看着存款增长。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "If we wish to own a new bicycle but can't afford it, we can save our pocket money.",
+          "zh": "如果想拥有一辆新自行车却买不起，可以攒下零花钱。",
           "words": [
             {
               "w": "afford",
@@ -1926,8 +2000,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Write down how much money we have in a notebook and watch it grow. After we have enough, we can buy that wonderful bicycle we've dreamed about! Reaching our goal will greatly satiate us.",
-          "zh": "在笔记本上记下自己有多少钱，看着它一点点增长。存够后就能买下梦寐以求的漂亮自行车！实现目标会让我们感到极大的满足。",
+          "en": "Write down how much money we have in a notebook and watch it grow.",
+          "zh": "在笔记本上记下自己有多少钱，看着它一点点增长。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "After we have enough, we can buy that wonderful bicycle we've dreamed about!",
+          "zh": "存够后就能买下梦寐以求的漂亮自行车！",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Reaching our goal will greatly <u>satiate</u> us.",
+          "zh": "实现目标会让我们感到极大的满足。",
           "words": [
             {
               "w": "satiate",
@@ -1938,8 +2024,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "We can talk with our parents about how money is used and where money goes. Do you know what a bank account is? If not, communicate with our parents. We can also go to the supermarket with our parents to experience how money is spent in the real world.",
-          "zh": "我们可以和父母探讨钱如何使用、流向何方。你知道银行账户是什么吗？如果不知道，就和父母沟通。还可以跟着父母逛超市，体验金钱在现实中如何花销。",
+          "en": "We can talk with our parents about how money is used and where money goes.",
+          "zh": "我们可以和父母探讨钱如何使用、流向何方。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Do you know what a bank account is?",
+          "zh": "你知道银行账户是什么吗？",
           "words": [
             {
               "w": "bank account",
@@ -1949,15 +2041,40 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 5,
+          "en": "If not, communicate with our parents.",
+          "zh": "如果不知道，就和父母沟通。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "We can also go to the supermarket with our parents to experience how money is spent in the real world.",
+          "zh": "还可以跟着父母逛超市，体验金钱在现实中如何花销。",
+          "words": []
+        },
+        {
           "para": 6,
-          "en": "Without doubt, we should treat money in a right way. Actually, learning about money isn't a hard job. From these lessons, we can get a sense of money management and right money values step by step!",
-          "zh": "毫无疑问，我们应以正确方式对待金钱。其实学习理财并非难事。通过这些课程，我们能一步步建立起理财意识和正确的金钱观！",
+          "en": "Without doubt, we should treat money in a right way.",
+          "zh": "毫无疑问，我们应以正确方式对待金钱。",
           "words": [
             {
               "w": "without doubt",
               "pos": "phr.",
               "zh": "毫无疑问"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Actually, learning about money isn't a hard job.",
+          "zh": "其实学习理财并非难事。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "From these lessons, we can get a sense of money management and right money values step by step!",
+          "zh": "通过这些课程，我们能一步步建立起理财意识和正确的金钱观！",
+          "words": [
             {
               "w": "money value",
               "pos": "phr.",
@@ -2228,14 +2345,32 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Has a person ever warmly held a door open for you? How do you feel after playing with friends? And what would you say is your favourite family memory?",
-          "zh": "曾有人热情地为你扶住门吗？和朋友玩耍后你感觉如何？你会说自己最喜爱的家庭记忆是什么？",
+          "en": "Has a person ever warmly held a door open for you?",
+          "zh": "曾有人热情地为你扶住门吗？",
           "words": []
         },
         {
           "para": 1,
-          "en": "These questions have one thing in common: they're all about connecting with people. \"Let's Connect\" is the theme of this year's Children's Mental Health Week. It improves mental health by building healthy social connections.",
-          "zh": "这些问题有一个共同点：都与和人建立联系有关。“让我们建立联系”是今年儿童心理健康周的主题，它通过建立健康的社会联系来改善心理健康。",
+          "en": "How do you feel after playing with friends?",
+          "zh": "和朋友玩耍后你感觉如何？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "And what would you say is your favourite family memory?",
+          "zh": "你会说自己最喜爱的家庭记忆是什么？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "These questions have one thing in common: they're all about connecting with people.",
+          "zh": "这些问题有一个共同点：都与和人建立联系有关。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "\"Let's Connect\" is the theme of this year's Children's Mental (心理的) Health Week. It improves mental health by building healthy social connections.",
+          "zh": "“让我们建立联系”是今年儿童心理健康周的主题，它通过建立健康的社会联系来改善心理健康。",
           "words": [
             {
               "w": "theme",
@@ -2251,14 +2386,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Humans naturally connect with others, whether that's family, friends or people in our community. Healthy connections give people energy and support—we all need people to celebrate and share our worries with.",
-          "zh": "人类天生就会与他人建立联系，无论是家人、朋友还是社区里的人。健康的联系给予人们能量与支持——我们都需要有人一起庆祝、分担忧愁。",
+          "en": "Humans naturally connect with others, whether that's family, friends or people in our community.",
+          "zh": "人类天生就会与他人建立联系，无论是家人、朋友还是社区里的人。",
           "words": [
             {
               "w": "community",
               "pos": "n.",
               "zh": "社区"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Healthy connections give people energy and support—we all need people to celebrate and share our worries with.",
+          "zh": "健康的联系给予人们能量与支持——我们都需要有人一起庆祝、分担忧愁。",
+          "words": [
             {
               "w": "support",
               "pos": "n.",
@@ -2268,14 +2410,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Social connections aren't just about mental health; they improve physical health too, helping us to live a long life. Research suggests being lonely can slowly harm your health.",
-          "zh": "社会联系不仅关乎心理健康，还能增进身体健康，助我们长寿。研究表明孤独会慢慢损害你的健康。",
+          "en": "Social connections aren't just about mental health; they improve physical health too, helping us to live a long life.",
+          "zh": "社会联系不仅关乎心理健康，还能增进身体健康，助我们长寿。",
           "words": [
             {
               "w": "physical health",
               "pos": "phr.",
               "zh": "身体健康"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Research suggests being lonely can slowly harm your health.",
+          "zh": "研究表明孤独会慢慢损害你的健康。",
+          "words": [
             {
               "w": "harm",
               "pos": "v.",
@@ -2297,8 +2446,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Then how to connect with others? \"You can reach out and connect with people in so many different ways,\" says Julia Clements of Place2Be, the organizer behind Children's Mental Health Week.",
-          "zh": "那么该如何与他人建立联系呢？儿童心理健康周主办方 Place2Be 的朱莉娅·克莱门茨说：“你可以通过许多不同方式主动走出去与人联结。”",
+          "en": "Then how to connect with others?",
+          "zh": "那么该如何与他人建立联系呢？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "\"You can reach out and connect with people in so many different ways,\" says Julia Clements of Place2Be, the organizer behind Children's Mental Health Week.",
+          "zh": "儿童心理健康周主办方 Place2Be 的朱莉娅·克莱门茨说：“你可以通过许多不同方式主动走出去与人联结。”",
           "words": [
             {
               "w": "reach out",
@@ -2314,8 +2469,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "You can connect in person or online, with your friends, parents, teachers or classmates. It's not just people, either. \"Some people feel connected with their pets or in nature,\" says Clements.",
-          "zh": "你可以面对面或在线上与朋友、父母、老师或同学联系。而且不止于人，克莱门茨说：“有些人会感到与宠物或自然心意相通。”",
+          "en": "You can connect in person or online, with your friends, parents, teachers or classmates.",
+          "zh": "你可以面对面或在线上与朋友、父母、老师或同学联系。",
           "words": [
             {
               "w": "in person",
@@ -2326,8 +2481,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "She advises making time to build more connections through actions as well as words. Being kind, listening to others and trying new experiences are all good tools.",
-          "zh": "她建议腾出时间，用行动和言语去建立更多联系。心怀善意、倾听他人和尝试新体验都是好方法。",
+          "en": "It's not just people, either. \"Some people feel connected with their pets or in nature,\" says Clements.",
+          "zh": "而且不止于人，克莱门茨说：“有些人会感到与宠物或自然心意相通。”",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "She advises making time to build more connections through actions as well as words.",
+          "zh": "她建议腾出时间，用行动和言语去建立更多联系。",
           "words": [
             {
               "w": "as well as",
@@ -2337,9 +2498,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "Being kind, listening to others and trying new experiences are all good tools.",
+          "zh": "心怀善意、倾听他人和尝试新体验都是好方法。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "Everybody may feel lonely sometimes and refuse to talk to others. Keep in mind that connections change—some become stronger, while others stop.",
-          "zh": "每个人有时都会感到孤独并拒绝与人交谈。请记住人际联系会发生变化——有的愈发紧密，有的则会中止。",
+          "en": "Everybody may feel lonely sometimes and refuse to talk to others.",
+          "zh": "每个人有时都会感到孤独并拒绝与人交谈。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Keep in mind that connections change—some become stronger, while others stop.",
+          "zh": "请记住人际联系会发生变化——有的愈发紧密，有的则会中止。",
           "words": [
             {
               "w": "keep in mind",
@@ -2350,14 +2523,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"Remember that there are always people that care for you,\" advises Clements. She says it's important to tell someone you trust about how you are feeling, or safe organizations such as Childline or Shout. They can help, whether you're looking to form new connections or repair a strained relationship that is important to you.",
-          "zh": "克莱门茨提醒道：“记住，总有人关心着你。”她说把感受告诉信任的人或 Childline、Shout 等安全机构十分重要。无论你想建立新联系还是修复一段珍贵而紧张的关系，他们都能提供帮助。",
+          "en": "\"Remember that there are always people that care for you,\" advises Clements.",
+          "zh": "克莱门茨提醒道：“记住，总有人关心着你。”",
           "words": [
             {
               "w": "care for",
               "pos": "phr.",
               "zh": "关心；照顾"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "She says it's important to tell someone you trust about how you are feeling, or safe organizations such as Childline or Shout.",
+          "zh": "她说把感受告诉信任的人或 Childline、Shout 等安全机构十分重要。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "They can help, whether you're looking to form new connections or repair a strained (紧张) relationship that is important to you.",
+          "zh": "无论你想建立新联系还是修复一段珍贵而紧张的关系，他们都能提供帮助。",
+          "words": [
             {
               "w": "strained",
               "pos": "adj.",
@@ -2710,14 +2896,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Research shows that eating lots of fruit, vegetables and proteins improves memory. [[41|Try to avoid sugary foods such as cakes and milk chocolate.]] Eating oily fish or dark chocolate (with over 70% cocoa) and taking Vitamin D3 can also help make your memory stronger.",
-          "zh": "研究表明，多吃水果、蔬菜和蛋白质可改善记忆。尽量避免蛋糕和牛奶巧克力等高糖食物。吃富脂鱼类、可可含量超70%的黑巧克力及补充维生素D3也能增强记忆力。",
+          "en": "Research shows that eating lots of fruit, vegetables and proteins (蛋白质) improves memory.",
+          "zh": "研究表明，多吃水果、蔬菜和蛋白质可改善记忆。",
           "words": [
             {
               "w": "protein",
               "pos": "n.",
               "zh": "蛋白质"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "[[41|Try to avoid sugary foods such as cakes and milk chocolate.]]",
+          "zh": "尽量避免蛋糕和牛奶巧克力等高糖食物。",
+          "words": [
             {
               "w": "avoid",
               "pos": "v.",
@@ -2726,15 +2919,34 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "Eating oily fish or dark chocolate (with over 70% cocoa) and taking Vitamin D3 can also help make your memory stronger.",
+          "zh": "吃富脂鱼类、可可含量超70%的黑巧克力及补充维生素D3也能增强记忆力。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "[[42|The role of exercise is really important too.]] A 2011 study showed that regular exercise actually increases brain size. Another study found that exercise improved memory in some older people; surprisingly it found that one single training period had the same effect on memory as regular, long exercise period!",
-          "zh": "锻炼的作用同样很重要。2011年一项研究表明规律运动能增大脑容量。另一项研究发现运动能改善部分老年人的记忆力，且单次训练竟与长期规律锻炼效果相当！",
+          "en": "[[42|The role of exercise is really important too.]]",
+          "zh": "锻炼的作用同样很重要。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "A 2011 study showed that regular exercise actually increases brain size.",
+          "zh": "2011年一项研究表明规律运动能增大脑容量。",
           "words": [
             {
               "w": "increase",
               "pos": "v.",
               "zh": "增加；增大"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Another study found that exercise improved memory in some older people; surprisingly it found that one single training period had the same effect on memory as regular, long exercise period!",
+          "zh": "另一项研究发现运动能改善部分老年人的记忆力，且单次训练竟与长期规律锻炼效果相当！",
+          "words": [
             {
               "w": "training period",
               "pos": "phr.",
@@ -2744,14 +2956,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "One study found that eight weeks of short, daily meditation improved memory. Other ways to relax can also improve our short-term memory. Try taking 5-10 minutes of your day to meditate or listen to music. [[43|Or even just take a shower!]]",
-          "zh": "一项研究发现连续八周每天短暂默想可改善记忆。其他放松方式也能提升短期记忆。试着每天花5到10分钟默想或听音乐，或者甚至冲个澡！",
+          "en": "One study found that eight weeks of short, daily meditation (默想) improved memory.",
+          "zh": "一项研究发现连续八周每天短暂默想可改善记忆。",
           "words": [
             {
               "w": "meditation",
               "pos": "n.",
               "zh": "默想；冥想"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Other ways to relax can also improve our short-term memory.",
+          "zh": "其他放松方式也能提升短期记忆。",
+          "words": [
             {
               "w": "short-term memory",
               "pos": "phr.",
@@ -2760,9 +2979,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 4,
+          "en": "Try taking 5-10 minutes of your day to meditate or listen to music. [[43|Or even just take a shower!]]",
+          "zh": "试着每天花5到10分钟默想或听音乐，或者甚至冲个澡！",
+          "words": []
+        },
+        {
           "para": 5,
-          "en": "Experts say that age reduces our ability to learn, but sleep can help. [[44|For your brain to work well, 7-9 hours of sleep is necessary.]] A 2019 study found that students learned things better before and after a short sleep!",
-          "zh": "专家表示年龄增长会降低学习能力，但睡眠有所帮助。要让大脑良好运转，7至9小时睡眠必不可少。2019年研究发现学生在小睡前后学得更好！",
+          "en": "Experts say that age reduces our ability to learn, but sleep can help.",
+          "zh": "专家表示年龄增长会降低学习能力，但睡眠有所帮助。",
           "words": [
             {
               "w": "reduce",
@@ -2772,9 +2997,27 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 5,
+          "en": "[[44|For your brain to work well, 7-9 hours of sleep is necessary.]]",
+          "zh": "要让大脑良好运转，7至9小时睡眠必不可少。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "A 2019 study found that students learned things better before and after a short sleep!",
+          "zh": "2019年研究发现学生在小睡前后学得更好！",
+          "words": []
+        },
+        {
           "para": 6,
-          "en": "[[45|To keep your brain in good condition, you need to use it.]] Try to memorize information like phone numbers and addresses rather than putting the information in your phone. You could also learn a language or do brain training like crosswords.",
-          "zh": "要让大脑保持良好状态，你就得用它。试着记住电话号码和地址而非存进手机，也可以学习语言或玩填字游戏锻炼大脑。",
+          "en": "[[45|To keep your brain in good condition, you need to use it.]]",
+          "zh": "要让大脑保持良好状态，你就得用它。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Try to memorize information like phone numbers and addresses rather than putting the information in your phone. You could also learn a language or do brain training like crosswords (填字游戏).",
+          "zh": "试着记住电话号码和地址而非存进手机，也可以学习语言或玩填字游戏锻炼大脑。",
           "words": [
             {
               "w": "rather than",
@@ -3715,14 +3958,27 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Claire had always been a perfectionist. No matter what she did, whether it was organizing [[51|her]] own birthday party or working on a science project, everything had to be done [[52|perfectly]] to the last detail. If her work did not turn out well, she would get very [[53|upset]] for days.",
-          "zh": "克莱尔一直是个完美主义者。无论做什么，不管是筹办自己的生日派对还是做科学项目，每件事都必须完美到最后一个细节。要是事情结果不理想，她就会连续几天非常沮丧。",
+          "en": "Claire had always been a perfectionist.",
+          "zh": "克莱尔一直是个完美主义者。",
           "words": [
             {
               "w": "perfectionist",
               "pos": "n.",
               "zh": "完美主义者"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "No matter what she did, whether it was organizing [[51|her]] own birthday party or working on a science project, everything had to be done [[52|perfectly]] to the last detail (细节).",
+          "zh": "无论做什么，不管是筹办自己的生日派对还是做科学项目，每件事都必须完美到最后一个细节。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "If her work did not turn out well, she would get very [[53|upset]] for days.",
+          "zh": "要是事情结果不理想，她就会连续几天非常沮丧。",
+          "words": [
             {
               "w": "turn out",
               "pos": "phr.",
@@ -3732,14 +3988,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "When Claire heard about the singing [[54|competition]] organized by the community centre, she was very excited to [[55|take part in]] it. Claire made up her mind to win the first prize. She had never come in second before in any of the competitions she joined. \"It must be a [[56|wonderful]] experience!\" she thought.",
-          "zh": "当克莱尔听说社区中心举办歌唱比赛时，她非常兴奋地报了名。克莱尔下定决心要赢一等奖，此前她参加的所有比赛从未得过第二名。“这一定是一次美妙的经历！”她心想。",
+          "en": "When Claire heard about the singing [[54|competition]] organized by the community centre, she was very excited to [[55|take part in]] it.",
+          "zh": "当克莱尔听说社区中心举办歌唱比赛时，她非常兴奋地报了名。",
           "words": [
             {
               "w": "take part in",
               "pos": "phr.",
               "zh": "参加"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Claire made up her mind to win the first prize. She had never come in second before in any of the competitions she joined.",
+          "zh": "克莱尔下定决心要赢一等奖，此前她参加的所有比赛从未得过第二名。",
+          "words": [
             {
               "w": "make up one's mind",
               "pos": "phr.",
@@ -3749,8 +4012,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "As usual, Claire made sure she was well prepared. Not only did she spend long time choosing a [[57|song]], she also put in a lot of effort to sing each note correctly.",
-          "zh": "一如既往，克莱尔确保自己准备充分。她不仅花很长时间选歌，还投入极大精力唱准每一个音符。",
+          "en": "\"It must be a [[56|wonderful]] experience!\" she thought.",
+          "zh": "“这一定是一次美妙的经历！”她心想。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "As usual, Claire made sure she was well prepared.",
+          "zh": "一如既往，克莱尔确保自己准备充分。",
           "words": [
             {
               "w": "as usual",
@@ -3760,15 +4029,34 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "Not only did she spend long time choosing a [[57|song]], she also put in a lot of effort to sing each note correctly.",
+          "zh": "她不仅花很长时间选歌，还投入极大精力唱准每一个音符。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "At the beginning of her performance, Claire was doing perfectly fine. [[58|However]], when she got to the chorus, for some reason, she could not [[59|remember]] a whole line of the lyrics. Not knowing what to do, Claire just passed over that [[60|line]] completely.",
-          "zh": "演出开头克莱尔表现得无可挑剔。然而唱到副歌时，不知为何她一整句歌词都想不起来了。不知所措之下，克莱尔只好彻底跳过了那一句。",
+          "en": "At the beginning of her performance, Claire was doing perfectly fine.",
+          "zh": "演出开头克莱尔表现得无可挑剔。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "[[58|However]], when she got to the chorus (副歌), for some reason, she could not [[59|remember]] a whole line of the lyrics.",
+          "zh": "然而唱到副歌时，不知为何她一整句歌词都想不起来了。",
           "words": [
             {
               "w": "chorus",
               "pos": "n.",
               "zh": "副歌"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Not knowing what to do, Claire just passed over that [[60|line]] completely.",
+          "zh": "不知所措之下，克莱尔只好彻底跳过了那一句。",
+          "words": [
             {
               "w": "pass over",
               "pos": "phr.",
@@ -3778,8 +4066,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "She was very upset with herself and nearly cried. \"What a silly [[61|mistake]] I made!\" she thought. In the prize-giving ceremony, when one of the judges announced that she had taken the second place, Claire burst into tears on stage.",
-          "zh": "她对自己懊恼不已，差点哭出来。“我犯了个多么愚蠢的错误！”她想。在颁奖典礼上，当一位评委宣布她获得第二名时，克莱尔在舞台上失声痛哭。",
+          "en": "She was very upset with herself and nearly cried.",
+          "zh": "她对自己懊恼不已，差点哭出来。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "\"What a silly [[61|mistake]] I made!\" she thought.",
+          "zh": "“我犯了个多么愚蠢的错误！”她想。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "In the prize-giving ceremony, when one of the judges announced that she had taken the second place, Claire burst into tears on stage.",
+          "zh": "在颁奖典礼上，当一位评委宣布她获得第二名时，克莱尔在舞台上失声痛哭。",
           "words": [
             {
               "w": "judge",
@@ -3795,8 +4095,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Claire's mother comforted her [[62|after]] the ceremony. She said, \"It's perfectly all right to make mistakes. That's [[63|how]] we learn.\" Claire had never thought of it that way. She dried her tears and agreed. \"Maybe it is not that bad to [[64|lose]].\"",
-          "zh": "典礼结束后，妈妈安慰她说：“犯错完全没关系，我们正是这样学习的。”克莱尔从未这样想过。她擦干眼泪表示赞同：“也许输一次也没那么糟。”",
+          "en": "Claire's mother comforted her [[62|after]] the ceremony. She said, \"It's perfectly all right to make mistakes. That's [[63|how]] we learn.\"",
+          "zh": "典礼结束后，妈妈安慰她说：“犯错完全没关系，我们正是这样学习的。”克莱尔从未这样想过。",
           "words": [
             {
               "w": "comfort",
@@ -3807,14 +4107,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Back home, she put up the plaque on the wall in her room. It would [[65|remind]] her how mistakes could help her to learn and improve.",
-          "zh": "回到家，她把奖牌挂在房间墙上。它会提醒她错误如何能帮助自己学习与进步。",
+          "en": "Claire had never thought of it that way. She dried her tears and agreed. \"Maybe it is not that bad to [[64|lose]].\"",
+          "zh": "她擦干眼泪表示赞同：“也许输一次也没那么糟。”",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Back home, she put up the plaque (奖牌) on the wall in her room.",
+          "zh": "回到家，她把奖牌挂在房间墙上。",
           "words": [
             {
               "w": "plaque",
               "pos": "n.",
               "zh": "奖牌；牌匾"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "It would [[65|remind]] her how mistakes could help her to learn and improve.",
+          "zh": "它会提醒她错误如何能帮助自己学习与进步。",
+          "words": [
             {
               "w": "remind",
               "pos": "v.",
@@ -4088,8 +4401,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Westwood National Park is a very huge national park. It is well-known [[66|for]] its fascinating scenes and many kinds of animals, especially bears. It is one of my favorite [[67|places]] to take photos.",
-          "zh": "韦斯特伍德国家公园是一座非常大的国家公园。它以迷人的风景和多种动物，尤其是熊而闻名。这是我最喜欢拍照的地方之一。",
+          "en": "Westwood National Park is a very huge national park.",
+          "zh": "韦斯特伍德国家公园是一座非常大的国家公园。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "It is well-known [[66|for]] its fascinating scenes and many kinds of animals, especially bears.",
+          "zh": "它以迷人的风景和多种动物，尤其是熊而闻名。",
           "words": [
             {
               "w": "be well-known for",
@@ -4104,9 +4423,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "It is one of my favorite [[67|places]] to take photos.",
+          "zh": "这是我最喜欢拍照的地方之一。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "I will never forget that afternoon. Birds flew over the [[68|peaceful]] lake. The mountains [[69|were covered]] with white snow.",
-          "zh": "我永远不会忘记那个下午。鸟儿飞过宁静的湖面，群山覆盖着白雪。",
+          "en": "I will never forget that afternoon.",
+          "zh": "我永远不会忘记那个下午。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Birds flew over the [[68|peaceful]] lake. The mountains [[69|were covered]] with white snow.",
+          "zh": "鸟儿飞过宁静的湖面，群山覆盖着白雪。",
           "words": [
             {
               "w": "peaceful",
@@ -4122,8 +4453,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "With the camera held to my eye, I was recording the amazing picture. All of a sudden, I found two baby bears far away running after each other [[70|happily]].",
-          "zh": "我把相机举在眼前记录这幅绝美画面。突然，我看到远处两只小熊正欢快地追逐嬉戏。",
+          "en": "With the camera held to my eye, I was recording the amazing picture.",
+          "zh": "我把相机举在眼前记录这幅绝美画面。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "All of a sudden, I found two baby bears far away running after each other [[70|happily]].",
+          "zh": "突然，我看到远处两只小熊正欢快地追逐嬉戏。",
           "words": [
             {
               "w": "all of a sudden",
@@ -4134,14 +4471,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Sometimes they stopped to look around; sometimes one rubbed against the other's back. They had a lot of fun playing in [[71|the]] sun.",
-          "zh": "有时它们停下四处张望，有时一只蹭蹭另一只的背。它们在阳光下玩得非常开心。",
+          "en": "Sometimes they stopped to look around; sometimes one rubbed (蹭) against the other's back.",
+          "zh": "有时它们停下四处张望，有时一只蹭蹭另一只的背。",
           "words": [
             {
               "w": "rub",
               "pos": "v.",
               "zh": "摩擦；蹭"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "They had a lot of fun playing in [[71|the]] sun.",
+          "zh": "它们在阳光下玩得非常开心。",
+          "words": [
             {
               "w": "in the sun",
               "pos": "phr.",
@@ -4151,14 +4495,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "At that moment, I completely lost myself in the sweet environment. How I wished that time could stand still! I really hoped [[72|to catch]] the warm scene with my camera and I did it.",
-          "zh": "那一刻，我完全沉醉在这温馨的氛围中。我多么希望时间能静止！我真心想用相机拍下这温暖的一幕，并且做到了。",
+          "en": "At that moment, I completely lost myself in the sweet environment.",
+          "zh": "那一刻，我完全沉醉在这温馨的氛围中。",
           "words": [
             {
               "w": "lose oneself in",
               "pos": "phr.",
               "zh": "沉醉于……之中"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "How I wished that time could stand still!",
+          "zh": "我多么希望时间能静止！",
+          "words": [
             {
               "w": "stand still",
               "pos": "phr.",
@@ -4168,8 +4519,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "After a while, I [[73|heard]] a loud roar from the mother bear. The two baby bears stood up quickly [[74|and]] ran back to the forest. I was so lucky that I could take such a picture.",
-          "zh": "过了一会儿，我听到熊妈妈的一声大吼。两只熊宝宝迅速起身跑回森林。能拍到这样的照片我太幸运了。",
+          "en": "I really hoped [[72|to catch]] the warm scene with my camera and I did it.",
+          "zh": "我真心想用相机拍下这温暖的一幕，并且做到了。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "After a while, I [[73|heard]] a loud roar (吼叫) from the mother bear.",
+          "zh": "过了一会儿，我听到熊妈妈的一声大吼。",
           "words": [
             {
               "w": "roar",
@@ -4177,6 +4534,18 @@ window.JINAN_PAPERS.push({
               "zh": "吼叫"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "The two baby bears stood up quickly [[74|and]] ran back to the forest.",
+          "zh": "两只熊宝宝迅速起身跑回森林。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "I was so lucky that I could take such a picture.",
+          "zh": "能拍到这样的照片我太幸运了。",
+          "words": []
         },
         {
           "para": 3,

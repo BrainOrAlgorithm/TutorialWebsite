@@ -823,14 +823,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Mr. Brown is from New York, America. And he is in Beijing now. He is [[21|an]] English teacher in a middle school.",
-          "zh": "布朗先生来自美国纽约，现在他在北京。他是一所中学的一名英语老师。",
+          "en": "Mr. Brown is from New York, America. And he is in Beijing now.",
+          "zh": "布朗先生来自美国纽约，现在他在北京。",
           "words": [
             {
               "w": "be from",
               "pos": "phr.",
               "zh": "来自"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "He is [[21|an]] English teacher in a middle school.",
+          "zh": "他是一所中学的一名英语老师。",
+          "words": [
             {
               "w": "middle school",
               "pos": "n.",
@@ -840,14 +847,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "He likes to live [[22|in]] China because he has a lot of fun here. Chinese people are very nice and friendly.",
-          "zh": "他喜欢住在中国，因为他在这里过得很开心。中国人非常和善友好。",
+          "en": "He likes to live [[22|in]] China because he has a lot of fun here.",
+          "zh": "他喜欢住在中国，因为他在这里过得很开心。",
           "words": [
             {
               "w": "live in",
               "pos": "phr.",
               "zh": "居住在（大地点）"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Chinese people are very nice and friendly.",
+          "zh": "中国人非常和善友好。",
+          "words": [
             {
               "w": "friendly",
               "pos": "adj.",
@@ -857,14 +871,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "He likes Chinese [[23|food]] very much. Jiaozi is his favorite for sure. He [[24|wants]] to learn to make jiaozi, too. He thinks it's delicious.",
-          "zh": "他非常喜欢中国食物。饺子无疑是他的最爱。他也想要学习包饺子。他觉得它很美味。",
+          "en": "He likes Chinese [[23|food]] very much.",
+          "zh": "他非常喜欢中国食物。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Jiaozi is his favorite for sure.",
+          "zh": "饺子无疑是他的最爱。",
           "words": [
             {
               "w": "for sure",
               "pos": "phr.",
               "zh": "无疑；肯定"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "He [[24|wants]] to learn to make jiaozi, too.",
+          "zh": "他也想要学习包饺子。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "He thinks it's delicious.",
+          "zh": "他觉得它很美味。",
+          "words": [
             {
               "w": "delicious",
               "pos": "adj.",
@@ -874,19 +907,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "In his free time, he travels (旅行) a lot! He thinks the Great Wall is a good place to go to! He takes many beautiful photos of the Great Wall and has a [[25|good]] trip.",
-          "zh": "在空闲时间里，他经常去旅行！他觉得长城是一个值得去的好地方！他拍了很多美丽的长城照片，并度过了一次愉快的旅行。",
+          "en": "In his free time, he travels (旅行) a lot!",
+          "zh": "在空闲时间里，他经常去旅行！",
           "words": [
             {
               "w": "in one's free time",
               "pos": "phr.",
               "zh": "在某人的空闲时间"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "He thinks the Great Wall is a good place to go to!",
+          "zh": "他觉得长城是一个值得去的好地方！",
+          "words": [
             {
               "w": "the Great Wall",
               "pos": "n.",
               "zh": "长城"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "He takes many beautiful photos of the Great Wall and has a [[25|good]] trip.",
+          "zh": "他拍了很多美丽的长城照片，并度过了一次愉快的旅行。",
+          "words": [
             {
               "w": "have a good trip",
               "pos": "phr.",
@@ -896,8 +943,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Mr. Brown likes his students and the school life here. There are forty students in his class, eighteen boys and twenty-two girls. He teaches [[26|them]] English.",
-          "zh": "布朗先生喜欢他的学生和这里的校园生活。他班上有四十名学生，十八名男生和二十二名女生。他教他们英语。",
+          "en": "Mr. Brown likes his students and the school life here.",
+          "zh": "布朗先生喜欢他的学生和这里的校园生活。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "There are forty students in his class, eighteen boys and twenty-two girls.",
+          "zh": "他班上有四十名学生，十八名男生和二十二名女生。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "He teaches [[26|them]] English.",
+          "zh": "他教他们英语。",
           "words": [
             {
               "w": "teach sb. sth.",
@@ -908,8 +967,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Mr. Brown is great fun and his English [[27|classes]] are interesting. Students always [[28|ask]] him some questions after class. Mr. Brown is busy, [[29|but]] he is very kind to answer them.",
-          "zh": "布朗先生很有趣，他的英语课很生动。学生们下课后总是问他一些问题。布朗先生很忙，但他总是很热心地回答他们。",
+          "en": "Mr. Brown is great fun and his English [[27|classes]] are interesting.",
+          "zh": "布朗先生很有趣，他的英语课很生动。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Students always [[28|ask]] him some questions after class.",
+          "zh": "学生们下课后总是问他一些问题。",
           "words": [
             {
               "w": "ask sb. questions",
@@ -925,14 +990,39 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Some students think English is [[30|difficult]], so Mr. Brown helps them a lot. They are good friends. After school he plays sports [[31|with]] them. They [[32|always]] play baseball or tennis.",
-          "zh": "有些学生觉得英语很难，所以布朗先生帮了他们很多。他们是好朋友。放学后他和他们一起做运动。他们总是打棒球或网球。",
+          "en": "Mr. Brown is busy, [[29|but]] he is very kind to answer them.",
+          "zh": "布朗先生很忙，但他总是很热心地回答他们。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Some students think English is [[30|difficult]], so Mr. Brown helps them a lot.",
+          "zh": "有些学生觉得英语很难，所以布朗先生帮了他们很多。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "They are good friends.",
+          "zh": "他们是好朋友。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "After school he plays sports [[31|with]] them.",
+          "zh": "放学后他和他们一起做运动。",
           "words": [
             {
               "w": "play sports with sb.",
               "pos": "phr.",
               "zh": "和某人一起做运动"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "They [[32|always]] play baseball or tennis.",
+          "zh": "他们总是打棒球或网球。",
+          "words": [
             {
               "w": "baseball",
               "pos": "n.",
@@ -942,20 +1032,39 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "They have an English [[33|festival]] and a school trip every year. On the English festival, they can [[34|watch]] many interesting shows. The school trip is in October. They really have a great time at school!",
-          "zh": "他们每年都有一次英语节和一次学校旅行。在英语节上，他们可以观看许多有趣的表演。学校旅行在十月。他们在学校玩得非常开心！",
+          "en": "They have an English [[33|festival]] and a school trip every year.",
+          "zh": "他们每年都有一次英语节和一次学校旅行。",
           "words": [
             {
               "w": "festival",
               "pos": "n.",
               "zh": "节日；节庆"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "On the English festival, they can [[34|watch]] many interesting shows.",
+          "zh": "在英语节上，他们可以观看许多有趣的表演。",
+          "words": [
             {
               "w": "watch shows",
               "pos": "phr.",
               "zh": "观看演出"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "The school trip is in October.",
+          "zh": "学校旅行在十月。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "They really have a great time at school!",
+          "zh": "他们在学校玩得非常开心！",
+          "words": []
         },
         {
           "para": 3,
@@ -1990,14 +2099,27 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Hello, I'm Dale Smith. I'm a sports star in our school. I like playing basketball and ping-pong. I have three basketballs and two ping-pong bats.",
-          "zh": "大家好，我是戴尔·史密斯。我是我们学校的体育明星。我喜欢打篮球和打乒乓球。我有三个篮球和两只乒乓球拍。",
+          "en": "Hello, I'm Dale Smith.",
+          "zh": "大家好，我是戴尔·史密斯。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "I'm a sports star in our school.",
+          "zh": "我是我们学校的体育明星。",
           "words": [
             {
               "w": "sports star",
               "pos": "n.",
               "zh": "体育明星"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "I like playing basketball and ping-pong.",
+          "zh": "我喜欢打篮球和打乒乓球。",
+          "words": [
             {
               "w": "ping-pong bat",
               "pos": "n.",
@@ -2007,14 +2129,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "I always play basketball with Paul after class from Monday to Friday. We go to the same school. For ping-pong, I only play it with my cousin on Saturdays. It's easy for me.",
-          "zh": "周一到周五下课后，我总是和保罗一起打篮球。我们在同一所学校上学。至于乒乓球，我只在周六和我的表哥/表弟一起打。这对我来说很简单。",
+          "en": "I have three basketballs and two ping-pong bats.",
+          "zh": "我有三个篮球和两只乒乓球拍。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "I always play basketball with Paul after class from Monday to Friday.",
+          "zh": "周一到周五下课后，我总是和保罗一起打篮球。",
           "words": [
             {
               "w": "from ... to ...",
               "pos": "phr.",
               "zh": "从……到……"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "We go to the same school.",
+          "zh": "我们在同一所学校上学。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "For ping-pong, I only play it with my cousin on Saturdays.",
+          "zh": "至于乒乓球，我只在周六和我的表哥/表弟一起打。",
+          "words": [
             {
               "w": "cousin",
               "pos": "n.",
@@ -2024,14 +2165,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Because I play sports every day, my mom says I need to have good eating habits. Here is my menu (菜单) for this week.",
-          "zh": "因为我每天都做运动，我妈妈说我需要养成良好的饮食习惯。这是我本周的菜单。",
+          "en": "It's easy for me.",
+          "zh": "这对我来说很简单。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Because I play sports every day, my mom says I need to have good eating habits.",
+          "zh": "因为我每天都做运动，我妈妈说我需要养成良好的饮食习惯。",
           "words": [
             {
               "w": "eating habit",
               "pos": "n.",
               "zh": "饮食习惯"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Here is my menu (菜单) for this week.",
+          "zh": "这是我本周的菜单。",
+          "words": [
             {
               "w": "menu",
               "pos": "n.",
@@ -2041,8 +2195,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "7:00 a.m.: two eggs, some bread and milk, an apple or a banana | 10:00 a.m.: one orange | 11:30 a.m.: rice or noodles, chicken, vegetable salad, tomato and egg soup | 2:30 p.m.: ______ | 5:30 p.m.: rice or bread, one carrot, chicken | 9:30 p.m.: milk",
-          "zh": "上午 7:00：两个鸡蛋、一些面包和牛奶、一个苹果或一根香蕉｜上午 10:00：一个橙子｜上午 11:30：米饭或面条、鸡肉、蔬菜沙拉、西红柿鸡蛋汤｜下午 2:30：______｜下午 5:30：米饭或面包、一根胡萝卜、鸡肉｜晚上 9:30：牛奶",
+          "en": "7:00 a.m. two eggs, some bread and milk, an apple or a banana — 10:00 a.m. one orange — 11:30 a.m. rice or noodles, chicken, vegetable salad, tomato and egg soup — 2:30 p.m. ______ — 5:30 p.m. rice or bread, one carrot, chicken — 9:30 p.m. milk",
+          "zh": "上午 7:00：两个鸡蛋、一些面包和牛奶、一个苹果或一根香蕉；上午 10:00：一个橙子；上午 11:30：米饭或面条、鸡肉、蔬菜沙拉、西红柿鸡蛋汤；下午 2:30：______；下午 5:30：米饭或面包、一根胡萝卜、鸡肉；晚上 9:30：牛奶",
           "words": [
             {
               "w": "vegetable salad",
@@ -2680,8 +2834,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "It is easy to see red in Chinese rooms. It is my favorite color. It means (意味着) happiness (幸福). But if your bedroom is red, you may not sleep well. It's an active color and makes us want to play sports.",
-          "zh": "在中国的房间里很容易见到红色。它是我最喜欢的颜色，意味着幸福。但如果你的卧室是红色的，你可能睡不好。它是一种活跃的颜色，会让我们想做运动。",
+          "en": "It is easy to see red in Chinese rooms.",
+          "zh": "在中国的房间里很容易见到红色。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "It is my favorite color. It means (意味着) happiness (幸福).",
+          "zh": "它是我最喜欢的颜色，意味着幸福。",
           "words": [
             {
               "w": "mean",
@@ -2692,7 +2852,20 @@ window.JINAN_PAPERS.push({
               "w": "happiness",
               "pos": "n.",
               "zh": "幸福；快乐"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "But if your bedroom is red, you may not sleep well.",
+          "zh": "但如果你的卧室是红色的，你可能睡不好。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "It's an active color and makes us want to play sports.",
+          "zh": "它是一种活跃的颜色，会让我们想做运动。",
+          "words": [
             {
               "w": "active",
               "pos": "adj.",
@@ -2702,8 +2875,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Orange is a good choice (选择) for dining room. People like having dinner and talking together in an orange room.",
-          "zh": "橙色是餐厅的绝佳选择。人们喜欢在橙色的房间里一起吃晚餐、聊天。",
+          "en": "Orange is a good choice (选择) for dining room.",
+          "zh": "橙色是餐厅的绝佳选择。",
           "words": [
             {
               "w": "choice",
@@ -2718,9 +2891,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "People like having dinner and talking together in an orange room.",
+          "zh": "人们喜欢在橙色的房间里一起吃晚餐、聊天。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "If you are a student, ask your parents to paint your study (书房) yellow. Yellow can help you think faster. You may be more confident (自信的).",
-          "zh": "如果你是一名学生，让父母把你的书房漆成黄色吧。黄色能帮你思考得更快，你也会更加自信。",
+          "en": "If you are a student, ask your parents to paint your study (书房) yellow.",
+          "zh": "如果你是一名学生，让父母把你的书房漆成黄色吧。",
           "words": [
             {
               "w": "paint",
@@ -2731,7 +2910,14 @@ window.JINAN_PAPERS.push({
               "w": "study",
               "pos": "n.",
               "zh": "书房"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Yellow can help you think faster. You may be more confident (自信的).",
+          "zh": "黄色能帮你思考得更快，你也会更加自信。",
+          "words": [
             {
               "w": "confident",
               "pos": "adj.",
@@ -2741,14 +2927,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "You probably don't know that many of the walls of the rooms in the hospitals are blue. Why? Because blue can make sick (生病的) people feel quiet. They can have a good rest (休息) and become well soon. So use <u>it</u> in your bedroom and you can have a good sleep.",
-          "zh": "你可能不知道，医院里许多房间的墙都是蓝色的。为什么？因为蓝色能让生病的人感到安静。他们可以好好休息并很快康复。所以在你的卧室里用上它，你就能睡个好觉。",
+          "en": "You probably don't know that many of the walls of the rooms in the hospitals are blue.",
+          "zh": "你可能不知道，医院里许多房间的墙都是蓝色的。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Why?",
+          "zh": "为什么？",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Because blue can make sick (生病的) people feel quiet.",
+          "zh": "因为蓝色能让生病的人感到安静。",
           "words": [
             {
               "w": "sick",
               "pos": "adj.",
               "zh": "生病的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "They can have a good rest (休息) and become well soon.",
+          "zh": "他们可以好好休息并很快康复。",
+          "words": [
             {
               "w": "have a good rest",
               "pos": "phr.",
@@ -2760,6 +2965,12 @@ window.JINAN_PAPERS.push({
               "zh": "康复；变好"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "So use <u>it</u> in your bedroom and you can have a good sleep.",
+          "zh": "所以在你的卧室里用上它，你就能睡个好觉。",
+          "words": []
         }
       ],
       "handout": {
@@ -3018,14 +3229,33 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Today is Sunday. Bob is reading a book under a tree. Grandfather, an 80-year-old man, is sitting in the sun. Grandfather sees a model plane in the tree and asks him, \"What's that in the tree, Bob?\"",
-          "zh": "今天是星期天。鲍勃正在树下看书。八十岁的爷爷正坐在阳光下。爷爷看见树上有架模型飞机，问他：“鲍勃，树上那是什么？”",
+          "en": "Today is Sunday.",
+          "zh": "今天是星期天。",
           "words": [
             {
               "w": "in the sun",
               "pos": "phr.",
               "zh": "在阳光下"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Bob is reading a book under a tree.",
+          "zh": "鲍勃正在树下看书。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Grandfather, an 80-year-old man, is sitting in the sun.",
+          "zh": "八十岁的爷爷正坐在阳光下。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Grandfather sees a model plane in the tree and asks him, \"What's that in the tree, Bob?\"",
+          "zh": "爷爷看见树上有架模型飞机，问他：“鲍勃，树上那是什么？”",
+          "words": [
             {
               "w": "model plane",
               "pos": "n.",
@@ -3041,14 +3271,26 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Then Grandfather asks him again, \"What's that in the tree, Bob?\" \"It's a model plane,\" Bob tells him again.",
-          "zh": "接着爷爷又问他：“鲍勃，树上那是什么？”“是一架模型飞机。”鲍勃再次告诉他。",
+          "en": "Then Grandfather asks him again, \"What's that in the tree, Bob?\"",
+          "zh": "接着爷爷又问他：“鲍勃，树上那是什么？”",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "\"It's a model plane,\" Bob tells him again.",
+          "zh": "“是一架模型飞机。”鲍勃再次告诉他。",
           "words": []
         },
         {
           "para": 4,
-          "en": "Later, Grandfather asks him that question again. Bob is <u>annoyed</u> and says loudly (大声地) to Grandfather, \"It's a model plane!\"",
-          "zh": "过了一会儿，爷爷又问了那个问题。鲍勃很生气，大声对爷爷喊道：“是一架模型飞机！”",
+          "en": "Later, Grandfather asks him that question again.",
+          "zh": "过了一会儿，爷爷又问了那个问题。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Bob is <u>annoyed</u> and says loudly (大声地) to Grandfather, \"It's a model plane!\"",
+          "zh": "鲍勃很生气，大声对爷爷喊道：“是一架模型飞机！”",
           "words": [
             {
               "w": "annoyed",
@@ -3064,14 +3306,51 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Grandfather doesn't say a word. He goes into the house and then comes out with an old diary (日记) in his hand. Then he reads, \"Wednesday, August 15. Today, my little Bob sees a thing in a tree and asks me what it is. I tell him that it's a model plane. He asks me many times (次数) and I tell him many times. I am really glad to see his happy face...\"",
-          "zh": "爷爷没有说一句话。他走进屋里，随后手里拿着一本旧日记走了出来。接着他读道：“8月15日，星期三。今天，我的小鲍勃看到树上有个东西，问我是什么。我告诉他那是模型飞机。他问了我很多次，我就告诉了他很多次。看到他开心的脸庞，我真高兴……”",
+          "en": "Grandfather doesn't say a word.",
+          "zh": "爷爷没有说一句话。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "He goes into the house and then comes out with an old diary (日记) in his hand.",
+          "zh": "他走进屋里，随后手里拿着一本旧日记走了出来。",
           "words": [
             {
               "w": "diary",
               "pos": "n.",
               "zh": "日记"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Then he reads, \"Wednesday, August 15.",
+          "zh": "接着他读道：“8月15日，星期三。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Today, my little Bob sees a thing in a tree and asks me what it is.",
+          "zh": "今天，我的小鲍勃看到树上有个东西，问我是什么。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "I tell him that it's a model plane.",
+          "zh": "我告诉他那是模型飞机。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "He asks me many times (次数) and I tell him many times.",
+          "zh": "他问了我很多次，我就告诉了他很多次。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "I am really glad to see his happy face...\"",
+          "zh": "看到他开心的脸庞，我真高兴……”",
+          "words": [
             {
               "w": "glad",
               "pos": "adj.",
@@ -3081,20 +3360,39 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "After hearing (听到) that, Bob's face turns red. He comes to Grandfather and hugs (拥抱) him. He knows he should be patient (耐心的) with his grandfather. He will be old one day.",
-          "zh": "听完那段话，鲍勃的脸红了。他走上前去拥抱了爷爷。他明白自己应当对爷爷保持耐心。他终有一天也会变老。",
+          "en": "After hearing (听到) that, Bob's face turns red.",
+          "zh": "听完那段话，鲍勃的脸红了。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "He comes to Grandfather and hugs (拥抱) him.",
+          "zh": "他走上前去拥抱了爷爷。",
           "words": [
             {
               "w": "hug",
               "pos": "v.",
               "zh": "拥抱"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "He knows he should be patient (耐心的) with his grandfather.",
+          "zh": "他明白自己应当对爷爷保持耐心。",
+          "words": [
             {
               "w": "be patient with",
               "pos": "phr.",
               "zh": "对……有耐心"
             }
           ]
+        },
+        {
+          "para": 6,
+          "en": "He will be old one day.",
+          "zh": "他终有一天也会变老。",
+          "words": []
         }
       ],
       "handout": {
@@ -3346,8 +3644,20 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Hello, my name [[61|is]] Li Ming. I have a good friend David. He is [[62|an]] American boy but he is in China now. This is his second year in China.",
-          "zh": "你好，我的名字是李明。我有一个好朋友叫大卫。他是一个美国男孩，但现在他在中国。这是他在中国的第二年。",
+          "en": "Hello, my name [[61|is]] Li Ming.",
+          "zh": "你好，我的名字是李明。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "I have a good friend David.",
+          "zh": "我有一个好朋友叫大卫。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "He is [[62|an]] American boy but he is in China now.",
+          "zh": "他是一个美国男孩，但现在他在中国。",
           "words": [
             {
               "w": "American",
@@ -3358,14 +3668,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Do you want [[63|to know]] more about him? Let me tell you. He likes playing baseball and he can play it [[64|well]].",
-          "zh": "你想更多地了解他吗？让我告诉你吧。他喜欢打棒球，而且他能打得很好。",
+          "en": "This is his second year in China.",
+          "zh": "这是他在中国的第二年。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Do you want [[63|to know]] more about him?",
+          "zh": "你想更多地了解他吗？",
           "words": [
             {
               "w": "want to do sth.",
               "pos": "phr.",
               "zh": "想要做某事"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Let me tell you.",
+          "zh": "让我告诉你吧。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "He likes playing baseball and he can play it [[64|well]].",
+          "zh": "他喜欢打棒球，而且他能打得很好。",
+          "words": [
             {
               "w": "play ... well",
               "pos": "phr.",
@@ -3375,14 +3704,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "He also has a good eating habit. Every morning, he eats eggs and milk [[65|for]] breakfast. He thinks they are [[66|healthy]] food.",
-          "zh": "他也有良好的饮食习惯。每天早上，他早餐吃鸡蛋、喝牛奶。他认为它们是健康食物。",
+          "en": "He also has a good eating habit.",
+          "zh": "他也有良好的饮食习惯。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Every morning, he eats eggs and milk [[65|for]] breakfast.",
+          "zh": "每天早上，他早餐吃鸡蛋、喝牛奶。",
           "words": [
             {
               "w": "for breakfast",
               "pos": "phr.",
               "zh": "作为早餐"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "He thinks they are [[66|healthy]] food.",
+          "zh": "他认为它们是健康食物。",
+          "words": [
             {
               "w": "healthy",
               "pos": "adj.",
@@ -3392,8 +3734,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Then he quickly goes to school. The first class begins at 8:00. There are many [[67|subjects]] in his school. And [[68|his]] favorite subject is math.",
-          "zh": "然后他迅速去上学。第一节课 8:00 开始。他学校里有很多学科，而他最喜欢的学科是数学。",
+          "en": "Then he quickly goes to school.",
+          "zh": "然后他迅速去上学。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "The first class begins at 8:00.",
+          "zh": "第一节课 8:00 开始。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "There are many [[67|subjects]] in his school. And [[68|his]] favorite subject is math.",
+          "zh": "他学校里有很多学科，而他最喜欢的学科是数学。",
           "words": [
             {
               "w": "subject",
@@ -3404,8 +3758,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Why? That is [[69|because]] he likes his math teacher. His last class [[70|finishes]] at 5:00 in the afternoon.",
-          "zh": "为什么？那是因为他喜欢他的数学老师。他的最后一节课下午 5:00 结束。",
+          "en": "Why?",
+          "zh": "为什么？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "That is [[69|because]] he likes his math teacher.",
+          "zh": "那是因为他喜欢他的数学老师。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "His last class [[70|finishes]] at 5:00 in the afternoon.",
+          "zh": "他的最后一节课下午 5:00 结束。",
           "words": [
             {
               "w": "finish",
@@ -4000,8 +4366,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Do you want to watch TV? Do you want to play sports? You may have your ideas. I hope you can have a nice vacation.",
-          "zh": "你想看电视吗？你想做运动吗？你可能有自己的想法。我希望你能度过一个愉快的假期。",
+          "en": "Do you want to watch TV?",
+          "zh": "你想看电视吗？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Do you want to play sports?",
+          "zh": "你想做运动吗？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "You may have your ideas.",
+          "zh": "你可能有自己的想法。",
           "words": [
             {
               "w": "idea",
@@ -4009,6 +4387,12 @@ window.JINAN_PAPERS.push({
               "zh": "想法；主意"
             }
           ]
+        },
+        {
+          "para": 1,
+          "en": "I hope you can have a nice vacation.",
+          "zh": "我希望你能度过一个愉快的假期。",
+          "words": []
         },
         {
           "para": 1,
@@ -4024,8 +4408,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "**About study**\nStudy comes the first for students. You will have a lot of free time for three things. First, read one or two books every day.",
-          "zh": "**关于学习**\n学习对学生来说排在第一位。你会有大量空闲时间来做三件事。第一，每天读一两本书。",
+          "en": "About study · Study comes the first for students.",
+          "zh": "关于学习 · 学习对学生来说排在第一位。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "You will have a lot of free time for three things.",
+          "zh": "你会有大量空闲时间来做三件事。",
           "words": [
             {
               "w": "free time",
@@ -4033,6 +4423,12 @@ window.JINAN_PAPERS.push({
               "zh": "空闲时间"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "First, read one or two books every day.",
+          "zh": "第一，每天读一两本书。",
+          "words": []
         },
         {
           "para": 2,
@@ -4054,8 +4450,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "**About food**\n[[74|What you eat is very important (重要的) to health.]]",
-          "zh": "**关于饮食**\n你吃什么对健康非常重要。",
+          "en": "About food · [[74|What you eat is very important (重要的) to health.]]",
+          "zh": "关于饮食 · 你吃什么对健康非常重要。",
           "words": [
             {
               "w": "important",
@@ -4066,14 +4462,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "You may be ill when you do not eat well. When you see so much good food in the New Year, you must not eat too much. You should have some vegetables and fruit every day.",
-          "zh": "如果你吃得不好就可能会生病。过年看到那么多美食时，一定不要吃太多。你应该每天吃些蔬菜和水果。",
+          "en": "You may be ill when you do not eat well.",
+          "zh": "如果你吃得不好就可能会生病。",
           "words": [
             {
               "w": "ill",
               "pos": "adj.",
               "zh": "生病的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "When you see so much good food in the New Year, you must not eat too much.",
+          "zh": "过年看到那么多美食时，一定不要吃太多。",
+          "words": [
             {
               "w": "too much",
               "pos": "phr.",
@@ -4082,9 +4485,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "You should have some vegetables and fruit every day.",
+          "zh": "你应该每天吃些蔬菜和水果。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "**About sports**\nEating is a good thing. [[75|But after that, you must do some sports.]]",
-          "zh": "**关于运动**\n吃是件好事。但在那之后，你必须做些运动。",
+          "en": "About sports · Eating is a good thing.",
+          "zh": "关于运动 · 吃是件好事。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "[[75|But after that, you must do some sports.]]",
+          "zh": "但在那之后，你必须做些运动。",
           "words": [
             {
               "w": "do some sports",
@@ -4095,8 +4510,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Winter vacation is a good time to make your body strong. Just go out and play sports with your family or friends for fun and health. It can help you make new friends, too.",
-          "zh": "寒假是让身体强壮起来的好时机。就走出去和家人或朋友一起运动，既收获乐趣又收获健康，还能帮你结交新朋友。",
+          "en": "Winter vacation is a good time to make your body strong.",
+          "zh": "寒假是让身体强壮起来的好时机。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Just go out and play sports with your family or friends for fun and health. It can help you make new friends, too.",
+          "zh": "就走出去和家人或朋友一起运动，既收获乐趣又收获健康，还能帮你结交新朋友。",
           "words": [
             {
               "w": "make new friends",

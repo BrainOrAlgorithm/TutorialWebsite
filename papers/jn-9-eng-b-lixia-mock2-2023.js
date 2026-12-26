@@ -855,14 +855,27 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "For my 56th birthday, my daughter Beth bought me two beautiful wooden butterflies. I hung them on my wall so that I can see them during the day. They often remind me of love.",
-          "zh": "在我 56 岁生日那天，女儿贝丝给我买了两只漂亮的木制蝴蝶。我把它们挂在墙上，以便白天能看见。它们常常让我想起爱。",
+          "en": "For my 56th birthday, my daughter Beth bought me two beautiful wooden butterflies.",
+          "zh": "在我 56 岁生日那天，女儿贝丝给我买了两只漂亮的木制蝴蝶。",
           "words": [
             {
               "w": "wooden",
               "pos": "adj.",
               "zh": "木制的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "I hung them on my wall so that I can see them during the day.",
+          "zh": "我把它们挂在墙上，以便白天能看见。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "They often remind me of [[21|love]].",
+          "zh": "它们常常让我想起爱。",
+          "words": [
             {
               "w": "remind sb. of",
               "pos": "phr.",
@@ -872,14 +885,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Our love of butterflies goes back many years. My mom died of cancer when I was only 25 years old. Beth was only a baby at that time and had no memories of her grandma.",
-          "zh": "我们对蝴蝶的喜爱可以追溯到很多年前。我 25 岁那年妈妈因癌症去世，那时贝丝还是个婴儿，对外婆没有任何记忆。",
+          "en": "Our love of butterflies goes [[22|back]] many years.",
+          "zh": "我们对蝴蝶的喜爱可以追溯到很多年前。",
           "words": [
             {
               "w": "go back",
               "pos": "phr.",
               "zh": "追溯到"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "My mom died of cancer (癌症) when I was only 25 years old. Beth was only a baby at that time and had no memories of her [[23|grandma]].",
+          "zh": "我 25 岁那年妈妈因癌症去世，那时贝丝还是个婴儿，对外婆没有任何记忆。",
+          "words": [
             {
               "w": "die of",
               "pos": "phr.",
@@ -889,14 +909,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "I try to make up for it by telling stories of my mom to her. But each time I told, Beth looked a little sad, for I could always see tears in her eyes.",
-          "zh": "我试着通过给她讲妈妈的故事来弥补。但每次讲起时，贝丝看起来都有点难过，因为我总能看见她眼里的泪水。",
+          "en": "I try to make up for it by telling stories of my mom to her.",
+          "zh": "我试着通过给她讲妈妈的故事来弥补。",
           "words": [
             {
               "w": "make up for",
               "pos": "phr.",
               "zh": "弥补"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "But each time I told, Beth looked a little [[24|sad]], for I could always see tears (眼泪) in her eyes.",
+          "zh": "但每次讲起时，贝丝看起来都有点难过，因为我总能看见她眼里的泪水。",
+          "words": [
             {
               "w": "tear",
               "pos": "n.",
@@ -906,7 +933,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "One day when we were at the playground, Beth suddenly said how much she wished to have her grandma around, seeing other happy kids with grandmas.",
+          "en": "One day when we were at the playground, Beth suddenly said how much she [[25|wished]] to have her grandma around, seeing other happy kids with grandmas.",
           "zh": "有一天我们在游乐场，看到其他孩子在外婆陪伴下十分开心，贝丝突然说她多么希望外婆也能在身边。",
           "words": [
             {
@@ -918,8 +945,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "This time I told her how much her grandma loved her. I said grandma was watching over her from Heaven and maybe she was even taking a ride on the back of a butterfly to come down.",
-          "zh": "这一次我告诉她外婆有多爱她。我说外婆正在天堂守护着她，说不定还会骑在蝴蝶背上飞下来。",
+          "en": "This time I told her how much her grandma loved her.",
+          "zh": "这一次我告诉她外婆有多爱她。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "I said grandma was [[26|watching]] over her from Heaven (天堂) and maybe she was even taking a [[27|ride]] on the back of a butterfly to come down.",
+          "zh": "我说外婆正在天堂守护着她，说不定还会骑在蝴蝶背上飞下来。",
           "words": [
             {
               "w": "watch over",
@@ -935,8 +968,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "At that very moment, a butterfly appeared, flying around Beth's face and then it flew away. Then we both laughed with our hearts full of love and joy.",
-          "zh": "就在那一刻，一只蝴蝶出现了，绕着贝丝的脸飞了一圈后飞走了。随后我们都笑了起来，心里装满了爱与喜悦。",
+          "en": "At that very moment, a butterfly [[28|appeared]], flying around Beth's face and then it flew away.",
+          "zh": "就在那一刻，一只蝴蝶出现了，绕着贝丝的脸飞了一圈后飞走了。",
           "words": [
             {
               "w": "at that very moment",
@@ -951,15 +984,34 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "Then we both laughed with our [[29|hearts]] full of love and joy.",
+          "zh": "随后我们都笑了起来，心里装满了爱与喜悦。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "Since then, both Beth and I have seemed to attract butterflies like flowers. Whenever we stay outside, they would fly down to us. As they circle around us, Beth always reaches out hands and dances with them.",
-          "zh": "从那以后，贝丝和我似乎像花朵一样吸引蝴蝶。每当我们在户外时，它们就会飞落下来。当蝴蝶绕着我们盘旋时，贝丝总是伸出双手与它们共舞。",
+          "en": "Since then, both Beth and I have seemed to attract (吸引) butterflies like flowers.",
+          "zh": "从那以后，贝丝和我似乎像花朵一样吸引蝴蝶。",
           "words": [
             {
               "w": "attract",
               "pos": "v.",
               "zh": "吸引"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "[[30|Whenever]] we stay outside, they would fly down to us.",
+          "zh": "每当我们在户外时，它们就会飞落下来。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "As they [[31|circle]] around us, Beth always reaches out hands and dances with them.",
+          "zh": "当蝴蝶绕着我们盘旋时，贝丝总是伸出双手与它们共舞。",
+          "words": [
             {
               "w": "circle",
               "pos": "v.",
@@ -969,14 +1021,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "And each time we are reminded of my mom's love as if she never left. The only time this doesn't happen is during the coldest months of the year because few insects can get through freezing weather.",
-          "zh": "每一次我们都会想起妈妈的爱，仿佛她从未离开。唯有在一年中最冷的月份不会发生这种情况，因为几乎没有昆虫能熬过严寒天气。",
+          "en": "And each time we are reminded of my mom's love as if she never [[32|left]].",
+          "zh": "每一次我们都会想起妈妈的爱，仿佛她从未离开。",
           "words": [
             {
               "w": "as if",
               "pos": "conj.",
               "zh": "好像；仿佛"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "The only time this doesn't happen is during the coldest months of the year because [[33|few]] insects can get through freezing weather.",
+          "zh": "唯有在一年中最冷的月份不会发生这种情况，因为几乎没有昆虫能熬过严寒天气。",
+          "words": [
             {
               "w": "get through",
               "pos": "phr.",
@@ -986,8 +1045,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Now during those times I can take a look at the two butterflies my daughter bought me. We all need reminders that we are loved by those who have passed away and those who are still with us.",
-          "zh": "现在在那些寒冷的月份里，我可以看看女儿送我的两只木蝴蝶。我们都需要这样的提醒：我们被已经离世的亲人和仍然陪伴在身边的亲人深爱着。",
+          "en": "Now during those times I can take a look at the two butterflies my daughter bought [[34|me]].",
+          "zh": "现在在那些寒冷的月份里，我可以看看女儿送我的两只木蝴蝶。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "We all need reminders that we are loved by those who have passed away and those who are still [[35|with]] us.",
+          "zh": "我们都需要这样的提醒：我们被已经离世的亲人和仍然陪伴在身边的亲人深爱着。",
           "words": [
             {
               "w": "reminder",
@@ -1912,14 +1977,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Mr. Black and Mr. White were two very famous artists in the city. Their drawings were so great and popular that people who could get a drawing would be very proud.",
-          "zh": "布莱克先生和怀特先生是城里两位非常有名的画家。他们的画作极其出色且广受欢迎，能得到他们一幅画的人都会感到非常自豪。",
+          "en": "Mr. Black and Mr. White were two very famous artists in the city.",
+          "zh": "布莱克先生和怀特先生是城里两位非常有名的画家。",
           "words": [
             {
               "w": "artist",
               "pos": "n.",
               "zh": "画家；艺术家"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Their drawings were so great and popular that people who could get a drawing would be very proud.",
+          "zh": "他们的画作极其出色且广受欢迎，能得到他们一幅画的人都会感到非常自豪。",
+          "words": [
             {
               "w": "proud",
               "pos": "adj.",
@@ -1941,14 +2013,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "One day they asked an old man to be the judge. Mr. Black drew an apple tree. He put his picture in the field. Soon the birds came and tried to eat the apples.",
-          "zh": "一天，他们请一位老人担任裁判。布莱克先生画了一棵苹果树并放到田野里，很快小鸟飞来试图啄食画上的苹果。",
+          "en": "One day they asked an old man to be the judge.",
+          "zh": "一天，他们请一位老人担任裁判。",
           "words": [
             {
               "w": "judge",
               "pos": "n.",
               "zh": "裁判；评委"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Mr. Black drew an apple tree. He put his picture in the field. Soon the birds came and tried to eat the apples.",
+          "zh": "布莱克先生画了一棵苹果树并放到田野里，很快小鸟飞来试图啄食画上的苹果。",
+          "words": [
             {
               "w": "field",
               "pos": "n.",
@@ -1970,14 +2049,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "They went to Mr. White's house. There were nothing but red beautiful curtains on the wall. The old man asked, \"Where is your picture, Mr. White?\" With a smile, Mr. White said, \"Lift the curtains, and you will find my picture.\"",
-          "zh": "他们来到怀特先生家，墙上只有漂亮的红窗帘。老人问：“怀特先生，你的画在哪儿？”怀特先生微笑着说：“掀开窗帘，你就会看到我的画。”",
+          "en": "They went to Mr. White's house. There were nothing but red beautiful curtains (窗帘) on the wall.",
+          "zh": "他们来到怀特先生家，墙上只有漂亮的红窗帘。",
           "words": [
             {
               "w": "nothing but",
               "pos": "phr.",
               "zh": "只有；只不过"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "The old man asked, \"Where is your picture, Mr. White?\" With a smile, Mr. White said, \"Lift the curtains, and you will find my picture.\"",
+          "zh": "老人问：“怀特先生，你的画在哪儿？”怀特先生微笑着说：“掀开窗帘，你就会看到我的画。”",
+          "words": [
             {
               "w": "lift",
               "pos": "v.",
@@ -1987,8 +2073,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The old man reached out hands to lift the curtains but found that they were drawn there. They were Mr. White's picture. The old man said, \"Birds thought the apples were real. Men thought the curtains were real. So Mr. White won. His picture is the best one.\"",
-          "zh": "老人伸手去掀窗帘，却发现窗帘是画在墙上的——它们正是怀特先生的画。老人说道：“鸟儿以为苹果是真的，而人以为窗帘是真的。因此怀特先生赢了，他的画是最棒的。”",
+          "en": "The old man reached out hands to lift the curtains but found that they were drawn there. They were Mr. White's picture.",
+          "zh": "老人伸手去掀窗帘，却发现窗帘是画在墙上的——它们正是怀特先生的画。",
           "words": [
             {
               "w": "reach out",
@@ -2001,6 +2087,18 @@ window.JINAN_PAPERS.push({
               "zh": "真实的"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "The old man said, \"Birds thought the apples were real. Men thought the curtains were real.",
+          "zh": "老人说道：“鸟儿以为苹果是真的，而人以为窗帘是真的。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "So Mr. White won. His picture is the best one.\"",
+          "zh": "因此怀特先生赢了，他的画是最棒的。”",
+          "words": []
         }
       ],
       "questions": [
@@ -2252,14 +2350,27 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "What is your dream job, a pilot or a singer? What do you hope your job is like? Here are some jobs called testers. Would you like to join?",
-          "zh": "你梦想的工作是什么，飞行员还是歌手？你希望你的工作是什么样的？下面是一些叫作测试员的工作，你想加入吗？",
+          "en": "What is your dream job, a pilot or a singer?",
+          "zh": "你梦想的工作是什么，飞行员还是歌手？",
           "words": [
             {
               "w": "pilot",
               "pos": "n.",
               "zh": "飞行员"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "What do you hope your job is like?",
+          "zh": "你希望你的工作是什么样的？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Here are some jobs called testers. Would you like to join?",
+          "zh": "下面是一些叫作测试员的工作，你想加入吗？",
+          "words": [
             {
               "w": "tester",
               "pos": "n.",
@@ -2269,14 +2380,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The Sweetest Job: Will you come and be a sweet tester in our candy factory? When a new sweet is invented, it will be sent to you. What you need to do is to eat it and write a report about it. Then a decision is made about whether to produce it or not. You will be paid 100 dollars each time, but not sure how often. Call us at 349-9878.",
-          "zh": "最甜蜜的工作：你愿意来我们糖果厂做糖果测试员吗？每当研发出新糖果，就会寄给你。你需要品尝它并写一份报告，然后工厂决定是否生产。每次报酬 100 美元，频次不固定。致电 349-9878。",
+          "en": "The Sweetest Job · Will you come and be a sweet tester in our candy factory?",
+          "zh": "最甜蜜的工作：你愿意来我们糖果厂做糖果测试员吗？",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "When a new sweet is invented, it will be sent to you.",
+          "zh": "每当研发出新糖果，就会寄给你。",
           "words": [
             {
               "w": "invent",
               "pos": "v.",
               "zh": "发明；研发"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "What you need to do is to eat it and write a report about it. Then a decision is made about whether to produce it or not.",
+          "zh": "你需要品尝它并写一份报告，然后工厂决定是否生产。",
+          "words": [
             {
               "w": "produce",
               "pos": "v.",
@@ -2285,20 +2409,58 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "You will be paid 100 dollars each time, but not sure how often.",
+          "zh": "每次报酬 100 美元，频次不固定。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Call us at 349-9878.",
+          "zh": "致电 349-9878。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "Lonely Island Job: Do you wish to live on a beautiful island and get paid? Here is such a job that you have to stay on an island on your own in a small house. You spend every day (30 days in total) swimming, exploring and hiking. Then you have to write a report to show if the island is good enough to develop tourism. You will be paid 150 dollars a day. Email us at lonelyisland@yy.com with your name and hobbies.",
-          "zh": "孤岛工作：你想住在美丽的海岛上还能领薪水吗？这份工作要求你独自住在岛上的小屋里，每天（共 30 天）游泳、探索和徒步，然后写一份报告说明该岛是否适合发展旅游业。日薪 150 美元，请将姓名与爱好发邮件至 lonelyisland@yy.com。",
+          "en": "Lonely Island Job",
+          "zh": "孤岛工作",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Do you wish to live on a beautiful island and get paid?",
+          "zh": "你希望住在一座美丽的岛上，同时还能拿工资吗？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Here is such a job that you have to stay on an island on your own in a small house.",
+          "zh": "这里就有这样一份工作：你得独自一人待在岛上的一座小房子里。",
           "words": [
             {
               "w": "on one's own",
               "pos": "phr.",
               "zh": "独自"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "You spend every day (30 days in total) swimming, exploring (探索) and hiking.",
+          "zh": "你每天（一共 30 天）都在游泳、探索和徒步中度过。",
+          "words": [
             {
               "w": "explore",
               "pos": "v.",
               "zh": "探索"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Then you have to write a report to show if the island is good enough to develop tourism.",
+          "zh": "然后你得写一份报告，说明这座岛是否足够好、适合发展旅游业。",
+          "words": [
             {
               "w": "tourism",
               "pos": "n.",
@@ -2307,9 +2469,27 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "You will be paid 150 dollars a day.",
+          "zh": "你每天会得到 150 美元的报酬。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Email us at lonelyisland@yy.com with your name and hobbies.",
+          "zh": "请把你的姓名和爱好发邮件到 lonelyisland@yy.com。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "Sleeping on the Job: Usually sleeping on the job would make you lose your job. But here you will be paid to sleep. You need to test expensive beds by sleeping on one bed eight hours a day, every day for a week. In the end, you have to write a report about the beds about if they make a good sleep. You will be paid 20 dollars an hour. Call us at 562-8814.",
-          "zh": "上班睡觉的工作：平时上班睡觉会丢工作，但这里付钱让你睡觉。你需要连续一周、每天在一张高档床上睡 8 小时来测试床具，最后写一份关于床是否舒适助眠的报告。时薪 20 美元，致电 562-8814。",
+          "en": "Sleeping on the Job · Usually sleeping on the job would make you lose your job. But here you will be paid to sleep.",
+          "zh": "上班睡觉的工作：平时上班睡觉会丢工作，但这里付钱让你睡觉。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "You need to test expensive beds by sleeping on one bed eight hours a day, every day for a week. In the end, you have to write a report about the beds about if they make a good sleep.",
+          "zh": "你需要连续一周、每天在一张高档床上睡 8 小时来测试床具，最后写一份关于床是否舒适助眠的报告。",
           "words": [
             {
               "w": "expensive",
@@ -2322,6 +2502,12 @@ window.JINAN_PAPERS.push({
               "zh": "最后"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "You will be paid 20 dollars an hour. Call us at 562-8814.",
+          "zh": "时薪 20 美元，致电 562-8814。",
+          "words": []
         }
       ],
       "questions": [
@@ -2572,14 +2758,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "March 14 is Pi (π) Day, the yearly celebration of a never-ending number — π (3.14159...). The tradition began on March 14, 1988, when a scientist, called Larry Shaw, connected March 14 (3.14) with the number of (3.14159...) and asked his teammates to mark the day by eating pies.",
-          "zh": "3 月 14 日是圆周率（π）日，是一年一度庆祝无限不循环小数 π（3.14159……）的节日。这一传统始于 1988 年 3 月 14 日，当时科学家拉里·肖将 3 月 14 日（3.14）与数字 3.14159…… 联系起来，请同事通过吃派来纪念这一天。",
+          "en": "March 14 is Pi (π) Day, the yearly celebration of a never-ending number — π (3.14159...).",
+          "zh": "3 月 14 日是圆周率（π）日，是一年一度庆祝无限不循环小数 π（3.14159……）的节日。",
           "words": [
             {
               "w": "celebration",
               "pos": "n.",
               "zh": "庆祝活动"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "The tradition began on March 14, 1988, when a scientist, called Larry Shaw, connected March 14 (3.14) with the number of (3.14159...) and asked his teammates to mark the day by eating pies.",
+          "zh": "这一传统始于 1988 年 3 月 14 日，当时科学家拉里·肖将 3 月 14 日（3.14）与数字 3.14159……联系起来，请同事通过吃派来纪念这一天。",
+          "words": [
             {
               "w": "connect ... with ...",
               "pos": "phr.",
@@ -2589,8 +2782,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Later, more and more people began to celebrate Pi Day each year, and in 2009 the US lawmakers announced Pi Day an official holiday. Pi Day has been noticed in different ways by different groups of people in America.",
-          "zh": "后来每年庆祝圆周率日的人越来越多，2009 年美国立法机构宣布圆周率日为官方节日。在美国，不同群体以各种方式关注着这一节日。",
+          "en": "Later, more and more people began to celebrate Pi Day each year, and in 2009 the US lawmakers announced Pi Day an official holiday.",
+          "zh": "后来每年庆祝圆周率日的人越来越多，2009 年美国立法机构宣布圆周率日为官方节日。",
           "words": [
             {
               "w": "lawmaker",
@@ -2605,9 +2798,27 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "Pi Day has been noticed in different ways by different groups of people in America.",
+          "zh": "在美国，不同群体以各种方式关注着这一节日。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "Restaurants celebrate Pi Day with special selling of pies. Blaze Pizza has continued its tradition by offering a kind of pizza for just $3.14. Blaze Pizza's boss Jim Mizes said, \"We guessed that we would serve as many as a quarter-million pizzas at $3.14 and even more on Pi Day of this year. We think Blaze fans across the US and Canada would come in to celebrate with us.\"",
-          "zh": "餐厅以特价售卖派来庆祝圆周率日。布雷兹披萨延续传统，以 3.14 美元推出一款披萨。老板吉姆·米泽斯表示：“我们预计今年圆周率日将售出多达 25 万甚至更多张 3.14 美元披萨，相信全美和加拿大的粉丝都会来店里共庆。”",
+          "en": "Restaurants celebrate Pi Day with special selling of pies.",
+          "zh": "餐厅以特价售卖派来庆祝圆周率日。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Blaze Pizza has continued its tradition by offering a kind of pizza for just $3.14.",
+          "zh": "布雷兹披萨延续传统，以 3.14 美元推出一款披萨。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Blaze Pizza's boss Jim Mizes said, \"We guessed that we would serve as many as a quarter-million pizzas at $3.14 and even more on Pi Day of this year. We think Blaze fans across the US and Canada would come in to celebrate with us.\"",
+          "zh": "老板吉姆·米泽斯表示：“我们预计今年圆周率日将售出多达 25 万甚至更多张 3.14 美元披萨，相信全美和加拿大的粉丝都会来店里共庆。”",
           "words": [
             {
               "w": "a quarter-million",
@@ -2623,8 +2834,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Some women scientists also celebrate Pi Day. Since 2015, to encourage more girls to work on science, technology, engineering and mathematics, some women scientists have been wearing purple on Pi Day. They also ask women of all ages and backgrounds to join them by wearing the same color on March 13-14.",
-          "zh": "部分女科学家也庆祝圆周率日。自 2015 年起，为了鼓励更多女孩投身科学、技术、工程和数学领域，一些女科学家会在圆周率日穿紫色衣服，并号召各年龄与背景的女性在 3 月 13—14 日穿同色服装参与。",
+          "en": "Some women scientists also celebrate Pi Day.",
+          "zh": "部分女科学家也庆祝圆周率日。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Since 2015, to encourage more girls to work on science, technology, engineering and mathematics, some women scientists have been wearing purple on Pi Day. They also ask women of all ages and backgrounds to join them by wearing the same color on March 13-14.",
+          "zh": "自 2015 年起，为了鼓励更多女孩投身科学、技术、工程和数学领域，一些女科学家会在圆周率日穿紫色衣服，并号召各年龄与背景的女性在 3 月 13—14 日穿同色服装参与。",
           "words": [
             {
               "w": "encourage sb. to do",
@@ -2640,14 +2857,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "NASA's Jet Propulsion Laboratory will join in the fun with their yearly \"Pi in the Sky\" challenge. The fun activities are designed to encourage students from 5th to 12th grade to help NASA scientists solve real-world problems using π. Each year, many students take the \"Pi in the Sky\" challenge to help NASA scientists with their scientific research, which greatly **<u>benefits</u>** students in their future study.",
-          "zh": "NASA 喷气推进实验室则以一年一度的“太空中的 π”挑战赛加入庆祝，旨在鼓励五至十二年级学生用 π 解决实际难题。每年大批学生参与挑战协助科研，这对他们未来的学习大有裨益。",
+          "en": "NASA's Jet Propulsion Laboratory will join in the fun with their yearly \"Pi in the Sky\" challenge.",
+          "zh": "美国国家航空航天局（NASA）的喷气推进实验室也会加入这场欢乐的活动，举办一年一度的“天空中的 π”挑战赛。",
           "words": [
             {
               "w": "challenge",
               "pos": "n.",
               "zh": "挑战"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "The fun activities are designed to encourage students from 5th to 12th grade to help NASA scientists solve real-world problems using π.",
+          "zh": "这些有趣的活动是为了鼓励五年级到十二年级的学生用 π 帮助 NASA 的科学家解决现实世界中的问题。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Each year, many students take the \"Pi in the Sky\" challenge to help NASA scientists with their scientific research, which greatly <u>benefits</u> students in their future study.",
+          "zh": "每年都有许多学生参加“天空中的 π”挑战赛，帮助 NASA 的科学家做科学研究，这对学生们将来的学习大有好处。",
+          "words": [
             {
               "w": "benefit",
               "pos": "v.",
@@ -2657,8 +2887,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Though Pi Day celebrations are rather new, π has been around for thousands of years. 4,000 years ago, Babylonians calculated the area of a circle, giving π a value of 3. The ancient Egyptians came closer to the real number with 3.165 in 1650 BC. Archimedes of Syracuse (287-212 BC) was the first to calculate it mathematically. The Greek scientist gave his number between 3+(1/7) and 3+(10/71), which is much closer to \"3.14159...\".",
-          "zh": "尽管圆周率日庆祝活动较新，但 π 已经存在了数千年。四千年前巴比伦人算圆面积时取 π 为 3；公元前 1650 年古埃及人得出 3.165；叙拉古的阿基米德首次用数学方法推算，将数值定在 3+(1/7) 与 3+(10/71) 之间，更逼近“3.14159……”。",
+          "en": "Though Pi Day celebrations are rather new, π has been around for thousands of years.",
+          "zh": "虽然圆周率日的庆祝活动相当新，但 π 已经存在几千年了。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "4,000 years ago, Babylonians calculated (计算) the area of a circle, giving π a value of 3.",
+          "zh": "4000 年前，巴比伦人计算圆的面积时，把 π 的值取为 3。",
           "words": [
             {
               "w": "calculate",
@@ -2671,6 +2907,24 @@ window.JINAN_PAPERS.push({
               "zh": "数值"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "The ancient Egyptians came closer to the real number with 3.165 in 1650 BC.",
+          "zh": "公元前 1650 年，古埃及人得出 3.165，更接近真实的数值。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Archimedes of Syracuse (287-212 BC) was the first to calculate it mathematically.",
+          "zh": "叙拉古的阿基米德（公元前 287—前 212 年）是第一个用数学方法计算它的人。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "The Greek scientist gave his number between 3+(1/7) and 3+(10/71), which is much closer to \"3.14159...\".",
+          "zh": "这位希腊科学家给出的数值在 3+(1/7) 和 3+(10/71) 之间，与“3.14159……”接近得多。",
+          "words": []
         }
       ],
       "questions": [
@@ -2925,7 +3179,7 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "If you ever run into Brad Pitt, chances are he won't recognize you the second time around. That's because the famous actor has face blindness.",
+          "en": "If you ever run into Brad Pitt, chances are he won't recognize (识别) you the second time around. That's because the famous actor has face blindness (脸盲症).",
           "zh": "如果你哪天偶遇布拉德·皮特，他第二次见到你时很可能认不出来，因为这位著名演员患有脸盲症。",
           "words": [
             {
@@ -2947,14 +3201,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Face blindness is the inability to recognize or remember faces, including one's own. It can cause problems in relationships and in the workplace. Some people with face blindness also have difficulty recognizing animals and telling the differences between objects, such as cars. Others have a much harder time and experience nervousness, depression and fear of social situations.",
-          "zh": "脸盲症是指无法识别或记住人脸（包括自己的脸）的能力缺失。它会在人际关系和职场中引发问题。一些患者还难以识别动物、区分汽车等物体；另一些人处境更艰难，会在社交场合经历紧张、抑郁和恐惧。",
+          "en": "Face blindness is the inability to recognize or remember faces, including one's own.",
+          "zh": "脸盲症是指无法识别或记住人脸（包括自己的脸）的能力缺失。",
           "words": [
             {
               "w": "inability",
               "pos": "n.",
               "zh": "无能；不能"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "It can cause problems in relationships and in the workplace.",
+          "zh": "它会在人际关系和职场中引发问题。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Some people with face blindness also have difficulty recognizing animals and telling the differences between objects, such as cars. Others have a much harder time and experience nervousness, depression and fear of social situations.",
+          "zh": "一些患者还难以识别动物、区分汽车等物体；另一些人处境更艰难，会在社交场合经历紧张、抑郁和恐惧。",
+          "words": [
             {
               "w": "depression",
               "pos": "n.",
@@ -2964,8 +3231,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "There are two main kinds of face blindness. Acquired face blindness is caused by brain damage. Harm to the right side of the brain is more likely to influence your ability to recognize faces you used to know. It is lesser-known and may take a turn for the better.",
-          "zh": "脸盲症主要有两种类型。获得性脸盲症由脑损伤导致，右脑受损更有可能影响辨认熟人面孔的能力；它较为鲜为人知，且可能会出现好转。",
+          "en": "There are two main kinds of face blindness.",
+          "zh": "脸盲症主要有两种类型。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Acquired face blindness is caused by brain damage (损伤). Harm to the right side of the brain is more likely to influence your ability to recognize faces you used to know. It is lesser-known and may take a turn for the better.",
+          "zh": "获得性脸盲症由脑损伤导致，右脑受损更有可能影响辨认熟人面孔的能力；它较为鲜为人知，且可能会出现好转。",
           "words": [
             {
               "w": "acquired",
@@ -2981,14 +3254,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The other main kind of face blindness is born with or developmental, which is much more common. Although it was considered hard-to-find before, scientists now estimate as much as 2.5 percent of Americans may be developing it. The cause of developmental face blindness is still unknown, but it does appear to run in families. A person with the second kind of face blindness never fully develops the ability to recognize faces.",
-          "zh": "另一种主要类型是先天性或发育性脸盲症，要常见得多。虽曾被认为罕见，科学家如今估计高达 2.5% 的美国人可能患有此症。其病因尚不明确，但确实呈现家族遗传倾向，这类患者永远无法完全形成识脸能力。",
+          "en": "The other main kind of face blindness is born with or developmental, which is much more common.",
+          "zh": "另一种主要类型是先天性或发育性脸盲症，要常见得多。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Although it was considered hard-to-find before, scientists now estimate (估计) as much as 2.5 percent of Americans may be developing it.",
+          "zh": "虽曾被认为罕见，科学家如今估计高达 2.5% 的美国人可能患有此症。",
           "words": [
             {
               "w": "estimate",
               "pos": "v.",
               "zh": "估计"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "The cause of developmental face blindness is still unknown, but it does appear to run in families. A person with the second kind of face blindness never fully develops the ability to recognize faces.",
+          "zh": "其病因尚不明确，但确实呈现家族遗传倾向，这类患者永远无法完全形成识脸能力。",
+          "words": [
             {
               "w": "run in families",
               "pos": "phr.",
@@ -3015,7 +3301,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Children with the illness may have trouble making friends, since they can't easily recognize others. They usually befriend people with easily recognizable features. They may also find it difficult to tell family members apart according to sight or tell the differences between characters in movies.",
+          "en": "Children with the illness may have trouble making friends, since they can't easily recognize others. They usually befriend people with easily recognizable features (特征). They may also find it difficult to tell family members apart according to sight or tell the differences between characters in movies.",
           "zh": "患病儿童因为不易认出他人，交友可能有困难，他们通常会和具有明显易辨识特征的人交朋友，也可能难以靠长相区分家人或分辨电影里的角色。",
           "words": [
             {
@@ -3032,20 +3318,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "At present, there is no treatment for face blindness. However, there are training programs to help these people, such as focusing on the voice, hairstyle and clothing. It may help to make a list of features in mind, such as tall, brown hair, blue eyes, and remember them rather than trying to recall the face. Sometimes it's the easiest to simply let people know that you have trouble with faces.",
-          "zh": "目前脸盲症尚无治愈方法，但有训练项目能帮助患者，比如关注声音、发型和衣着。在脑中列出高个、棕发、蓝眼等特征清单来记忆而非硬记面孔，或许很有帮助。有时干脆告知别人自己认脸困难反而最省事。",
+          "en": "At present, there is no treatment for face blindness. However, there are training programs to help these people, such as focusing on the voice, hairstyle and clothing.",
+          "zh": "目前脸盲症尚无治愈方法，但有训练项目能帮助患者，比如关注声音、发型和衣着。",
           "words": [
             {
               "w": "treatment",
               "pos": "n.",
               "zh": "治疗；疗法"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "It may help to make a list of features in mind, such as tall, brown hair, blue eyes, and remember them rather than trying to recall the face.",
+          "zh": "在脑中列出高个、棕发、蓝眼等特征清单来记忆而非硬记面孔，或许很有帮助。",
+          "words": [
             {
               "w": "recall",
               "pos": "v.",
               "zh": "回忆；记起"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "Sometimes it's the easiest to simply let people know that you have trouble with faces.",
+          "zh": "有时干脆告知别人自己认脸困难反而最省事。",
+          "words": []
         }
       ],
       "questions": [
@@ -3315,14 +3614,9 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Last year, Sam Chee worked on a very different kind of farm, in the center of Toronto. He grew fruit, vegetables and herbs. But not many people knew the farm was on top of a building, fifty meters above the ground.",
-          "zh": "去年，萨姆·奇在多伦多市中心一座截然不同的农场工作。他种植水果、蔬菜和香草，但很少有人知道这座农场建在离地面 50 米高的楼顶上。",
+          "en": "Last year, Sam Chee [[61|worked]] on a very different kind of farm, in the center of Toronto.",
+          "zh": "去年，萨姆·奇在多伦多市中心一座截然不同的农场工作。",
           "words": [
-            {
-              "w": "herb",
-              "pos": "n.",
-              "zh": "香草；草本植物"
-            },
             {
               "w": "on top of",
               "pos": "phr.",
@@ -3331,15 +3625,34 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "He grew fruit, vegetables and herbs. But not many people knew the farm was on top of a building, fifty [[62|meters]] above the ground.",
+          "zh": "他种植水果、蔬菜和香草，但很少有人知道这座农场建在离地面 50 米高的楼顶上。",
+          "words": [
+            {
+              "w": "herb",
+              "pos": "n.",
+              "zh": "香草；草本植物"
+            }
+          ]
+        },
+        {
           "para": 3,
-          "en": "The tops of buildings are often just wasted space, but Sam can use this space to grow food. He tells us how it works. \"We grow everything in big pots and boxes — there are hundreds of them. We save rain to water the plants when the weather is dry.\"",
-          "zh": "楼顶常常只是闲置浪费的空间，但萨姆能利用这片空间种植食物。他告诉我们农场的运作方式：“我们把作物种在几百个大花盆和种植箱里，还收集雨水在天干时浇灌植物。”",
+          "en": "The tops of buildings are often just wasted space, [[63|but]] Sam can use this space to grow food. He tells us [[64|how]] it works.",
+          "zh": "楼顶常常只是闲置浪费的空间，但萨姆能利用这片空间种植食物。",
           "words": [
             {
               "w": "wasted",
               "pos": "adj.",
               "zh": "被浪费的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "\"We grow everything in big pots and boxes — there are hundreds of them. We save rain [[65|to water]] the plants when the weather is dry.\"",
+          "zh": "他告诉我们农场的运作方式：“我们把作物种在几百个大花盆和种植箱里，还收集雨水在天干时浇灌植物。”",
+          "words": [
             {
               "w": "water",
               "pos": "v.",
@@ -3349,8 +3662,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The rooftop farm belongs to a restaurant called Green Garden. About half the restaurant's vegetables are produced there. It is the rooftop farm that makes Green Garden special. Sam and his workmates don't need to buy vegetables from anywhere.",
-          "zh": "这座屋顶农场属于一家名为“绿园”的餐厅，餐厅约一半的蔬菜都在这里出产。正是这座屋顶农场让“绿园”显得与众不同，萨姆和同事不必再到处采购蔬菜。",
+          "en": "The rooftop farm belongs to a restaurant called Green Garden. About half the restaurant's vegetables [[66|are produced]] there.",
+          "zh": "这座屋顶农场属于一家名为“绿园”的餐厅，餐厅约一半的蔬菜都在这里出产。",
           "words": [
             {
               "w": "belong to",
@@ -3365,21 +3678,52 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 4,
+          "en": "It is the rooftop farm that makes Green Garden special. Sam and his workmates don't need to buy vegetables from anywhere.",
+          "zh": "正是这座屋顶农场让“绿园”显得与众不同，萨姆和同事不必再到处采购蔬菜。",
+          "words": []
+        },
+        {
           "para": 5,
-          "en": "The food from the rooftop farm is really fresh, too. \"When the fruit and vegetables are ready, we can pick and use them right away. They taste much better than those from normal farms,\" says Sam. \"I hope that there will be more rooftop farms in the city soon. It could be the farming of the future.\"",
-          "zh": "屋顶农场的食材也非常新鲜。“果蔬成熟时我们可以立刻采摘使用，尝起来比普通农场种的美味得多，”萨姆说，“我希望不久后城市里会有更多屋顶农场，这可能是未来的农业。”",
+          "en": "The food from the rooftop farm is [[67|really]] fresh, too.",
+          "zh": "来自屋顶农场的食物也非常新鲜。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "\"When the fruit and vegetables are ready, we can pick and use [[68|them]] right away.",
+          "zh": "“水果和蔬菜一成熟，我们就能马上采摘下来使用。",
           "words": [
             {
               "w": "right away",
               "pos": "phr.",
               "zh": "立刻；马上"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "They taste much [[69|better]] than those from normal farms,\" says Sam.",
+          "zh": "它们尝起来比普通农场的好吃得多，”萨姆说。",
+          "words": [
             {
               "w": "normal",
               "pos": "adj.",
               "zh": "普通的；正常的"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "\"I hope that there [[70|will be]] more rooftop farms in the city soon.",
+          "zh": "“我希望这座城市里很快会有更多的屋顶农场。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "It could be the farming of the future.\"",
+          "zh": "这可能就是未来的农业。”",
+          "words": []
         }
       ],
       "questions": [
@@ -3673,8 +4017,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "An old saying goes \"Laughter is the best medicine\", and doctors have found that it's really true. They don't know why, but laughter is good for our heart, our blood circulation, and our immune system. So, next time you are getting stress from your school work, you know what you could do: Try to laugh a lot, develop a sense of humour and watch funny films.",
-          "zh": "古话说“笑是最好的良药”，医生也发现确实如此。虽然不明白具体机理，但笑有益于心脏、血液循环和免疫系统。因此下次学业压力大时，你知道该怎么做了：试着多笑一笑、培养幽默感，看看搞笑电影。",
+          "en": "An old saying goes \"Laughter is the best medicine\", and doctors have found that it's really true.",
+          "zh": "古话说“笑是最好的良药”，医生也发现确实如此。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "They don't know why, but laughter is good for our heart, our blood circulation, and our immune system.",
+          "zh": "虽然不明白具体机理，但笑有益于心脏、血液循环和免疫系统。",
           "words": [
             {
               "w": "blood circulation",
@@ -3689,15 +4039,28 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "So, next time you are getting stress from your school work, you know what you could do: [[71|Try to laugh a lot, develop a sense of humour and watch funny films.]]",
+          "zh": "因此下次学业压力大时，你知道该怎么做了：试着多笑一笑、培养幽默感，看看搞笑电影。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "The Comic Relief, a group that helps people in need, uses laughter to raise money. Every two years in spring, many English people put on a red nose, make a fool of themselves. They also do \"silly things\" to make themselves and others laugh. Examples of \"silly things\" you can do are:",
-          "zh": "帮扶困难人群的组织“喜剧救济”通过欢笑来筹款。每隔两年的春天，许多英国人会戴上红鼻子故意出丑，还会做些“傻事”逗乐自己和他人。你可以做的“傻事”包括：",
+          "en": "The Comic Relief, a group that helps people in need, uses laughter to raise money.",
+          "zh": "帮扶困难人群的组织“喜剧救济”通过欢笑来筹款。",
           "words": [
             {
               "w": "in need",
               "pos": "phr.",
               "zh": "处于困境中的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Every two years in spring, many English people put on a red nose, make a fool of themselves. [[72|They also do \"silly things\" to make themselves and others laugh.]]",
+          "zh": "每隔两年的春天，许多英国人会戴上红鼻子故意出丑，还会做些“傻事”逗乐自己和他人。",
+          "words": [
             {
               "w": "make a fool of oneself",
               "pos": "phr.",
@@ -3707,8 +4070,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Invite friends round to your house to watch funny films. They have to pay to watch the films — those with the most comfortable chairs pay more — and for food and drinks.",
-          "zh": "邀请朋友来家里看搞笑电影。他们必须付钱观影——坐最舒服椅子的人出钱更多——还要为食物和饮品付费。",
+          "en": "Examples of \"silly things\" you can do are:",
+          "zh": "你可以做的“傻事”包括：",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Invite friends round to your house to watch funny films.",
+          "zh": "邀请朋友来家里看搞笑电影。",
           "words": [
             {
               "w": "invite ... round",
@@ -3719,7 +4088,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Hold a talent show at school and ask your friends, classmates and teachers to sing, dance or tell jokes. Sell tickets for the show to the rest of the school.",
+          "en": "They have to pay to watch the films — those with the most comfortable chairs pay more — and for food and drinks.",
+          "zh": "他们必须付钱观影——坐最舒服椅子的人出钱更多——还要为食物和饮品付费。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Hold a talent show at school and ask your friends, classmates and teachers to sing, dance or tell jokes. [[73|Sell tickets for the show to the rest of the school.]]",
           "zh": "在学校举办一场才艺秀，请朋友、同学和老师唱歌、跳舞或讲笑话，并把演出门票卖给全校其余师生。",
           "words": [
             {
@@ -3736,8 +4111,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Have a \"red nose party\" at your house. All your friends come dressed in red — including red nose — and you serve red food and drinks. If they don't wear red to the party, they'll be punished to pay.",
-          "zh": "在家举办一场“红鼻子派对”。所有朋友穿红衣戴红鼻子而来，你准备红色食物与饮品。如果有人没穿红衣参加派对，就会被罚出钱。",
+          "en": "Have a \"red nose party\" at your house.",
+          "zh": "在家举办一场“红鼻子派对”。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "All your friends come dressed in red — including red nose — and you serve red food and drinks.",
+          "zh": "所有朋友穿红衣戴红鼻子而来，你准备红色食物与饮品。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "[[74|If they don't wear red to the party, they'll be punished to pay.]]",
+          "zh": "如果有人没穿红衣参加派对，就会被罚出钱。",
           "words": [
             {
               "w": "be punished to do",
@@ -3748,8 +4135,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The group has helped people for more than 30 years now. And how much money have they raised since the first Red Nose Day? More than 1 billion pounds! The idea of Red Nose Day has travelled to other countries, too. In New Zealand, for example, people have made big red noses which they put on the fronts of cars and even buildings.",
-          "zh": "该组织至今已助人逾 30 年。自首届红鼻子日以来他们共筹集了多少钱？超过 10 亿英镑！红鼻子日的创意也传播到了其他国家，例如在新西兰，人们把大红鼻子装在汽车车头甚至建筑物正面。",
+          "en": "The group has helped people for more than 30 years now.",
+          "zh": "该组织至今已助人逾 30 年。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "[[75|And how much money have they raised since the first Red Nose Day?]]",
+          "zh": "自首届红鼻子日以来他们共筹集了多少钱？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "More than 1 billion pounds!",
+          "zh": "超过 10 亿英镑！",
           "words": [
             {
               "w": "billion",
@@ -3762,6 +4161,12 @@ window.JINAN_PAPERS.push({
               "zh": "英镑"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "The idea of Red Nose Day has travelled to other countries, too. In New Zealand, for example, people have made big red noses which they put on the fronts of cars and even buildings.",
+          "zh": "红鼻子日的创意也传播到了其他国家，例如在新西兰，人们把大红鼻子装在汽车车头甚至建筑物正面。",
+          "words": []
         }
       ],
       "questions": [

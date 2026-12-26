@@ -1511,14 +1511,27 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "When Anne was young, she was a little heavy. [[21|Nobody]] liked to make friends with her because of it and some children often liked making fun of her. This made Anne [[22|shy]], sad and lonely.",
-          "zh": "安妮小时候有点胖。正因为如此，没有人愿意和她交朋友，一些孩子还经常喜欢取笑她。这让安妮变得害羞、难过又孤独。",
+          "en": "When Anne was young, she was a little heavy.",
+          "zh": "安妮小时候有点胖。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "[[21|Nobody]] liked to make friends with her because of it and some children often liked making fun of her.",
+          "zh": "正因为如此，没有人愿意和她交朋友，一些孩子还经常喜欢取笑她。",
           "words": [
             {
               "w": "make fun of",
               "pos": "phr.",
               "zh": "取笑；嘲弄"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "This made Anne [[22|shy]], sad and lonely.",
+          "zh": "这让安妮变得害羞、难过又孤独。",
+          "words": [
             {
               "w": "lonely",
               "pos": "adj.",
@@ -1528,8 +1541,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "She stayed away from these children and [[23|hardly]] talked with them. As time went by, Anne had a habit of laughing and [[24|talking]] to herself.",
-          "zh": "她远离这些孩子，几乎不和他们说话。随着时间推移，安妮养成了自己发笑和自言自语的习惯。",
+          "en": "She stayed away from these children and [[23|hardly]] talked with them.",
+          "zh": "她远离这些孩子，几乎不和他们说话。",
           "words": [
             {
               "w": "stay away from",
@@ -1545,8 +1558,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "At the same time, Anne learned to make herself happy [[25|with]] candies, ice creams, and chocolate. When she was a university student, she was over 90kg, which made [[26|other]] people laugh at her more.",
-          "zh": "与此同时，安妮学会了用糖果、冰淇淋和巧克力让自己开心。上大学时，她的体重超过了90公斤，这让其他人更加嘲笑她。",
+          "en": "As time went by, Anne had a habit of laughing and [[24|talking]] to herself.",
+          "zh": "随着时间推移，安妮养成了自己发笑和自言自语的习惯。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "At the same time, Anne learned to make herself happy [[25|with]] candies, ice creams, and chocolate.",
+          "zh": "与此同时，安妮学会了用糖果、冰淇淋和巧克力让自己开心。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "When she was a university student, she was over 90kg, which made [[26|other]] people laugh at her more.",
+          "zh": "上大学时，她的体重超过了90公斤，这让其他人更加嘲笑她。",
           "words": [
             {
               "w": "laugh at",
@@ -1557,14 +1582,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Anne knew very well that her classmates often laughed at her behind her back and [[27|called]] her weirdo (怪咖). But she didn't care. One day, Anne saw a video of a popular comedy star. The video interested her so much that she kept [[28|watching]] it again and again.",
-          "zh": "安妮非常清楚，同学们经常在背后嘲笑她，叫她“怪咖”。但她并不在意。一天，安妮看到了一位受欢迎的喜剧明星的视频。这段视频太吸引她了，以至于她一遍又一遍地观看。",
+          "en": "Anne knew very well that her classmates often laughed at her behind her back and [[27|called]] her weirdo (怪咖).",
+          "zh": "安妮非常清楚，同学们经常在背后嘲笑她，叫她“怪咖”。",
           "words": [
             {
               "w": "behind one's back",
               "pos": "phr.",
               "zh": "在某人背后"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "But she didn't care.",
+          "zh": "但她并不在意。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "One day, Anne saw a video of a popular comedy star.",
+          "zh": "一天，安妮看到了一位受欢迎的喜剧明星的视频。",
+          "words": [
             {
               "w": "comedy",
               "pos": "n.",
@@ -1573,15 +1611,28 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "The video interested her so much that she kept [[28|watching]] it again and again.",
+          "zh": "这段视频太吸引她了，以至于她一遍又一遍地观看。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "Later on, Anne joined in a [[29|comedy]] competition in her university. After walking onto the stage (舞台), she began to speak, \"I know you have been laughing [[30|behind]] my back for years. Today I can make you all laugh in front of me. Well, that's [[31|why]] I am here.\"",
-          "zh": "后来，安妮参加了大学里的一场喜剧比赛。走上舞台后，她开始说道：“我知道这些年来你们一直在我背后嘲笑我。今天我能让你们当着我的面大笑。嗯，这就是我站在这里的原因。”",
+          "en": "Later on, Anne joined in a [[29|comedy]] competition in her university.",
+          "zh": "后来，安妮参加了大学里的一场喜剧比赛。",
           "words": [
             {
               "w": "competition",
               "pos": "n.",
               "zh": "比赛；竞赛"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "After walking onto the stage (舞台), she began to speak, \"I know you have been laughing [[30|behind]] my back for years.",
+          "zh": "走上舞台后，她开始说道：“我知道这些年来你们一直在我背后嘲笑我。",
+          "words": [
             {
               "w": "stage",
               "pos": "n.",
@@ -1591,14 +1642,45 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Hearing this, everyone was [[32|surprised]]. Then Anne began to laugh loudly and soon everyone followed her. And Anne went on to make them [[33|laugh]] by playing jokes on herself. In the end, Anne [[34|won]] the comedy competition and all the people stood up, giving her a big hand.",
-          "zh": "听到这话，每个人都很惊讶。随后安妮大声笑了起来，很快大家都跟着笑起来。安妮接着通过拿自己开玩笑把大家逗得哈哈大笑。最后，安妮赢得了这场喜剧比赛，所有人起立为她热烈鼓掌。",
+          "en": "Today I can make you all laugh in front of me.",
+          "zh": "今天我能让你们当着我的面大笑。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Well, that's [[31|why]] I am here.\"",
+          "zh": "嗯，这就是我站在这里的原因。”",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Hearing this, everyone was [[32|surprised]].",
+          "zh": "听到这话，每个人都很惊讶。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Then Anne began to laugh loudly and soon everyone followed her.",
+          "zh": "随后安妮大声笑了起来，很快大家都跟着笑起来。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "And Anne went on to make them [[33|laugh]] by playing jokes on herself.",
+          "zh": "安妮接着通过拿自己开玩笑把大家逗得哈哈大笑。",
           "words": [
             {
               "w": "play jokes on",
               "pos": "phr.",
               "zh": "开……的玩笑"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "In the end, Anne [[34|won]] the comedy competition and all the people stood up, giving her a big hand.",
+          "zh": "最后，安妮赢得了这场喜剧比赛，所有人起立为她热烈鼓掌。",
+          "words": [
             {
               "w": "give sb. a big hand",
               "pos": "phr.",
@@ -1957,7 +2039,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 11,
-          "en": "A: Great! See you soon! / B: See you!",
+          "en": "A: Great! See you soon! B: See you!",
           "zh": "A：太棒了！一会儿见！／B：一会儿见！",
           "words": []
         }
@@ -2242,8 +2324,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Grace Bruce, a little princess. Born on Monday, Jan 28, 2023. Time: 10:40 am.",
-          "zh": "格蕾丝·布鲁斯，一位小公主。出生于2023年1月28日星期一，时间：上午10:40。",
+          "en": "Grace Bruce, a little princess",
+          "zh": "格蕾丝·布鲁斯，一位小公主。",
           "words": [
             {
               "w": "princess",
@@ -2253,9 +2335,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "Born on Monday, Jan 28, 2023 Time: 10:40 am",
+          "zh": "出生于2023年1月28日星期一，时间：上午10:40。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "Help us celebrate a new chapter with our first daughter. Wednesday, Jan 28, 2024, 4:00 in the afternoon.",
-          "zh": "请与我们一同庆祝我们第一个女儿开启的人生新篇章。时间：2024年1月28日星期三下午4:00。",
+          "en": "Help us celebrate a new chapter with our first daughter",
+          "zh": "请与我们一同庆祝我们第一个女儿开启的人生新篇章。",
           "words": [
             {
               "w": "chapter",
@@ -2266,8 +2354,26 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Dinner from 7 pm. $8 each person. Free cakes and juice offered before 8 pm.",
-          "zh": "晚餐自晚上7点开始。每人8美元。晚上8点前免费提供蛋糕和果汁。",
+          "en": "Wednesday, Jan 28, 2024 4:00 in the afternoon",
+          "zh": "时间：2024年1月28日星期三下午4:00。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Dinner from 7 pm",
+          "zh": "晚餐自晚上7点开始。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "$8 each person.",
+          "zh": "每人8美元。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Free cakes and juice offered before 8 pm.",
+          "zh": "晚上8点前免费提供蛋糕和果汁。",
           "words": [
             {
               "w": "offer",
@@ -2278,8 +2384,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Call 3467467 to join us. The Oakwood Resort Toronto, Canada.",
-          "zh": "请致电 3467467 加入我们。地点：加拿大，多伦多，奥克伍德度假村。",
+          "en": "Call 3467467 to join us",
+          "zh": "请致电 3467467 加入我们。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "The Oakwood Resort Toronto, Canada",
+          "zh": "地点：加拿大，多伦多，奥克伍德度假村。",
           "words": [
             {
               "w": "resort",
@@ -2546,14 +2658,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "There will be a kind of new cars in the future. The car is as small as a bike. But it can carry two people in it.",
-          "zh": "未来将会有一种新型汽车。这种汽车像自行车一样小，但里面可以载两个人。",
+          "en": "There will be a kind of new cars in the future.",
+          "zh": "未来将会有一种新型汽车。",
           "words": [
             {
               "w": "in the future",
               "pos": "phr.",
               "zh": "在未来"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "The car is as small as a bike. But it can carry two people in it.",
+          "zh": "这种汽车像自行车一样小，但里面可以载两个人。",
+          "words": [
             {
               "w": "carry",
               "pos": "v.",
@@ -2563,8 +2682,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "People will like this kind of small cars better than the big ones. Everybody can drive the car easily, just like riding a bike. Even children and old people can drive them to schools or parks.",
-          "zh": "人们会比大汽车更喜欢这种小汽车。每个人都能像骑自行车一样轻松驾驶它，甚至孩子和老人都能开着它们去学校或公园。",
+          "en": "People will like this kind of small cars better than the big ones.",
+          "zh": "人们会比大汽车更喜欢这种小汽车。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Everybody can drive the car easily, just like riding a bike. Even children and old people can drive them to schools or parks.",
+          "zh": "每个人都能像骑自行车一样轻松驾驶它，甚至孩子和老人都能开着它们去学校或公园。",
           "words": [
             {
               "w": "easily",
@@ -2575,14 +2700,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "If everyone drives such cars in the future, there will be less pollution in the air. There will be more space for all the cars in cities, and there will also be more space for people to walk in the streets.",
-          "zh": "如果未来每个人都开这种汽车，空气中的污染就会减少。城市里将有更多空间停放所有汽车，人们在街道上行走也将有更多空间。",
+          "en": "If everyone drives such cars in the future, there will be less pollution in the air.",
+          "zh": "如果未来每个人都开这种汽车，空气中的污染就会减少。",
           "words": [
             {
               "w": "pollution",
               "pos": "n.",
               "zh": "污染"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "There will be more space for all the cars in cities, and there will also be more space for people to walk in the streets.",
+          "zh": "城市里将有更多空间停放所有汽车，人们在街道上行走也将有更多空间。",
+          "words": [
             {
               "w": "space",
               "pos": "n.",
@@ -2592,14 +2724,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The little cars of the future will cost less money to buy and to drive. These little cars can go only 65 kilometers an hour, so driving will be safer. The cars of the future will be fine for going around the city but they will not be useful for a long trip.",
-          "zh": "未来的小汽车买起来和开起来花钱都更少。这些小汽车每小时只能开65公里，所以驾驶会更安全。未来的汽车在城里代步很好，但不适用于长途旅行。",
+          "en": "The little cars of the future will cost less money to buy and to drive.",
+          "zh": "未来的小汽车买起来和开起来花钱都更少。",
           "words": [
             {
               "w": "cost",
               "pos": "v.",
               "zh": "花费"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "These little cars can go only 65 kilometers an hour, so driving will be safer.",
+          "zh": "这些小汽车每小时只能开65公里，所以驾驶会更安全。",
+          "words": [
             {
               "w": "safe",
               "pos": "adj.",
@@ -2608,9 +2747,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "The cars of the future will be fine for going around the city but they will not be useful for a long trip.",
+          "zh": "未来的汽车在城里代步很好，但不适用于长途旅行。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "This kind of cars can save a lot of gas (汽油). They will go 450 kilometers, then they have to stop for more gas. They are nice cars, aren't they?",
-          "zh": "这种汽车能节省大量汽油。它们行驶450公里后才需要停下来加更多汽油。它们真是不错的汽车，不是吗？",
+          "en": "This kind of cars can save a lot of gas (汽油).",
+          "zh": "这种汽车能节省大量汽油。",
           "words": [
             {
               "w": "save",
@@ -2623,6 +2768,18 @@ window.JINAN_PAPERS.push({
               "zh": "汽油"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "They will go 450 kilometers, then they have to stop for more gas.",
+          "zh": "它们行驶450公里后才需要停下来加更多汽油。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "They are nice cars, aren't they?",
+          "zh": "它们真是不错的汽车，不是吗？",
+          "words": []
         }
       ]
     },
@@ -2896,8 +3053,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Gottfried Junior's grandpa has to stay in hospital because he is very sick. Grandpa hates being in hospital. He wants to go back to his old home. But no one will let him out of the hospital.",
-          "zh": "小戈特弗里德的爷爷因为病得很重不得不住院。爷爷讨厌待在医院，想回到自己的老家，但没人肯让他出院。",
+          "en": "Gottfried Junior's grandpa has to stay in hospital because he is very sick.",
+          "zh": "小戈特弗里德的爷爷因为病得很重不得不住院。",
           "words": [
             {
               "w": "stay in hospital",
@@ -2908,8 +3065,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "He gets angry easily. Because of that, even Gottfried's dad is tired of visiting the hospital. Others think he is a \"difficult\" man.",
-          "zh": "他很容易发脾气。正因如此，连戈特弗里德的爸爸都厌倦了去医院探望。别人都觉得他是个“难相处”的人。",
+          "en": "Grandpa hates being in hospital. He wants to go back to his old home. But no one will let him out of the hospital.",
+          "zh": "爷爷讨厌待在医院，想回到自己的老家，但没人肯让他出院。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "He gets angry easily.",
+          "zh": "他很容易发脾气。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Because of that, even Gottfried's dad is tired of visiting the hospital.",
+          "zh": "正因如此，连戈特弗里德的爸爸都厌倦了去医院探望。",
           "words": [
             {
               "w": "be tired of",
@@ -2919,9 +3088,27 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "Others think he is a \"difficult\" man.",
+          "zh": "别人都觉得他是个“难相处”的人。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "Gottfried sees all this. He has a kind heart and wants to make his grandpa happy. The boy tells his parents that he must stay out for one night because of a training camp. However, he goes to the hospital and helps Grandpa get back to the old house where he lived with Grandma before she died.",
-          "zh": "戈特弗里德把这一切都看在眼里。他心地善良，想让爷爷开心。男孩告诉父母自己因为训练营必须在外面过一夜。然而，他去了医院，帮爷爷回到了奶奶去世前两人共同生活过的老房子。",
+          "en": "Gottfried sees all this.",
+          "zh": "戈特弗里德把这一切都看在眼里。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "He has a kind heart and wants to make his grandpa happy.",
+          "zh": "他心地善良，想让爷爷开心。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "The boy tells his parents that he must stay out for one night because of a training camp.",
+          "zh": "男孩告诉父母自己因为训练营必须在外面过一夜。",
           "words": [
             {
               "w": "training camp",
@@ -2931,9 +3118,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "However, he goes to the hospital and helps Grandpa get back to the old house where he lived with Grandma before she died.",
+          "zh": "然而，他去了医院，帮爷爷回到了奶奶去世前两人共同生活过的老房子。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "Back home for one night, Grandpa feels very happy. He puts on his old clothes, tastes Grandma's last jar of lingonberry jam (越橘酱), and says goodbye to his old life.",
-          "zh": "回到家过了一晚，爷爷非常开心。他穿上旧衣服，品尝了奶奶留下的最后一罐越橘酱，并向自己的旧日生活道别。",
+          "en": "Back home for one night, Grandpa feels very happy.",
+          "zh": "回到家过了一晚，爷爷非常开心。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "He puts on his old clothes, tastes Grandma's last jar of lingonberry jam (越橘酱), and says goodbye to his old life.",
+          "zh": "他穿上旧衣服，品尝了奶奶留下的最后一罐越橘酱，并向自己的旧日生活道别。",
           "words": [
             {
               "w": "put on",
@@ -2949,20 +3148,39 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "The book The Runaways tells us a great story of how much a boy cares about his grandfather. He does everything he can to help his grandfather to be happy as he is nearing the end of his life. The story will make your eyes water. Also, it shows us how three generations (一代人) do with growing old. Don't miss the book!",
-          "zh": "《逃跑者》这本书讲述了一个男孩是多么关爱爷爷的动人故事。在爷爷接近生命终点之际，他尽一切努力让爷爷快乐。这个故事会让你热泪盈眶，同时也展现了三代人如何面对衰老。不要错过这本书！",
+          "en": "The book The Runaways tells us a great story of how much a boy cares about his grandfather.",
+          "zh": "《逃跑者》这本书讲述了一个男孩是多么关爱爷爷的动人故事。",
           "words": [
             {
               "w": "care about",
               "pos": "phr.",
               "zh": "关心；在乎"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "He does everything he can to help his grandfather to be happy as he is nearing the end of his life.",
+          "zh": "在爷爷接近生命终点之际，他尽一切努力让爷爷快乐。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "The story will make your eyes water. Also, it shows us how three generations (一代人) do with growing old.",
+          "zh": "这个故事会让你热泪盈眶，同时也展现了三代人如何面对衰老。",
+          "words": [
             {
               "w": "generation",
               "pos": "n.",
               "zh": "一代人"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "Don't miss the book!",
+          "zh": "不要错过这本书！",
+          "words": []
         }
       ]
     },
@@ -3223,14 +3441,27 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Friends are important for everyone, but it's not easy to find friends. For most students, true friends are harder to find. If you have some good friends, you should do your best to keep your friendships.",
-          "zh": "朋友对每个人都很重要，但找到朋友并不容易。对大多数学生而言，真正的朋友更难找到。如果你有一些好朋友，就应该尽全力维系你们的友谊。",
+          "en": "Friends are important for everyone, but it's not easy to find friends.",
+          "zh": "朋友对每个人都很重要，但找到朋友并不容易。",
           "words": [
             {
               "w": "friendship",
               "pos": "n.",
               "zh": "友谊"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "For most students, true friends are harder to find.",
+          "zh": "对大多数学生而言，真正的朋友更难找到。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "If you have some good friends, you should do your best to keep your friendships.",
+          "zh": "如果你有一些好朋友，就应该尽全力维系你们的友谊。",
+          "words": [
             {
               "w": "do one's best",
               "pos": "phr.",
@@ -3240,14 +3471,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "It's the easiest to make friends and keep friendships with people who have the similar hobbies as you. You can spend happy and relaxing time together, and share your feelings about your interests.",
-          "zh": "与和你有相似爱好的人交朋友并维系友谊是最容易的。你们可以一起度过快乐放松的时光，分享对各自爱好的感受。",
+          "en": "It's the easiest to make friends and keep friendships with people who have the similar hobbies as you.",
+          "zh": "与和你有相似爱好的人交朋友并维系友谊是最容易的。",
           "words": [
             {
               "w": "similar",
               "pos": "adj.",
               "zh": "相似的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "You can spend happy and relaxing time together, and share your feelings about your interests.",
+          "zh": "你们可以一起度过快乐放松的时光，分享对各自爱好的感受。",
+          "words": [
             {
               "w": "interest",
               "pos": "n.",
@@ -3257,14 +3495,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "However, sometimes it's not necessary for you to be the same. You may have different ideas and habits. Then trying to understand and respect (尊重) each other seems to be more important.",
-          "zh": "然而，有时候你们没必要完全一样。你们可能有不同的想法和习惯。这时努力互相理解和尊重似乎更重要。",
+          "en": "However, sometimes it's not necessary for you to be the same.",
+          "zh": "然而，有时候你们没必要完全一样。",
           "words": [
             {
               "w": "necessary",
               "pos": "adj.",
               "zh": "必要的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "You may have different ideas and habits.",
+          "zh": "你们可能有不同的想法和习惯。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Then trying to understand and respect (尊重) each other seems to be more important.",
+          "zh": "这时努力互相理解和尊重似乎更重要。",
+          "words": [
             {
               "w": "respect",
               "pos": "v.",
@@ -3274,8 +3525,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The way you talk with your friends is important. When you talk with them, ask questions to help them start and keep talking. But don't ask personal questions, such as their parents' jobs and salaries (薪水).",
-          "zh": "你和朋友聊天的方式很重要。与他们交谈时，提些问题帮助他们打开话匣子、持续交流。但不要问私人问题，比如他们父母的工作和薪水。",
+          "en": "The way you talk with your friends is important.",
+          "zh": "你和朋友聊天的方式很重要。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "When you talk with them, ask questions to help them start and keep talking.",
+          "zh": "与他们交谈时，提些问题帮助他们打开话匣子、持续交流。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "But don't ask personal questions, such as their parents' jobs and salaries (薪水).",
+          "zh": "但不要问私人问题，比如他们父母的工作和薪水。",
           "words": [
             {
               "w": "personal",
@@ -3291,8 +3554,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "These questions will make them feel unhappy. They may dislike talking with you and try to walk away. In that way, you may lose some friends and your friends will be fewer and fewer.",
-          "zh": "这些问题会让他们感到不开心。他们可能会讨厌和你说话并试图疏远你。那样一来，你可能会失去一些朋友，朋友变得越来越少。",
+          "en": "These questions will make them feel unhappy.",
+          "zh": "这些问题会让他们感到不开心。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "They may dislike talking with you and try to walk away.",
+          "zh": "他们可能会讨厌和你说话并试图疏远你。",
           "words": [
             {
               "w": "walk away",
@@ -3302,15 +3571,34 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "In that way, you may lose some friends and your friends will be fewer and fewer.",
+          "zh": "那样一来，你可能会失去一些朋友，朋友变得越来越少。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "Another important thing is listening. Listen carefully to what your friend is talking about, and respond in the right way. It doesn't have to be with words. Body language can be enough to show that you're listening. Talk about your ideas after your friend finishes his talking.",
-          "zh": "另一件重要的事是倾听。认真听朋友在说什么，并用恰当的方式作出回应。回应不一定非要用语言，肢体语言就足以表明你在倾听。等朋友讲完后再谈你的看法。",
+          "en": "Another important thing is listening.",
+          "zh": "另一件重要的事是倾听。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Listen carefully to what your friend is talking about, and <u>respond</u> in the right way.",
+          "zh": "认真听朋友在说什么，并用恰当的方式作出回应。",
           "words": [
             {
               "w": "respond",
               "pos": "v.",
               "zh": "回应；答复"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "It doesn't have to be with words. Body language can be enough to show that you're listening.",
+          "zh": "回应不一定非要用语言，肢体语言就足以表明你在倾听。",
+          "words": [
             {
               "w": "body language",
               "pos": "n.",
@@ -3319,9 +3607,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 4,
+          "en": "Talk about your ideas after your friend finishes his talking.",
+          "zh": "等朋友讲完后再谈你的看法。",
+          "words": []
+        },
+        {
           "para": 5,
-          "en": "In short, we should do our best to keep friendships long. Friends and friendships help make our life more wonderful.",
-          "zh": "简而言之，我们应该竭尽全力让友谊长存。朋友和友谊能让我们的生活更加精彩。",
+          "en": "In short, we should do our best to keep friendships long.",
+          "zh": "简而言之，我们应该竭尽全力让友谊长存。",
           "words": [
             {
               "w": "in short",
@@ -3329,6 +3623,12 @@ window.JINAN_PAPERS.push({
               "zh": "简而言之"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "Friends and friendships help make our life more wonderful.",
+          "zh": "朋友和友谊能让我们的生活更加精彩。",
+          "words": []
         }
       ]
     },
@@ -3608,8 +3908,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Liu [[61|comes]] from a small village in Pizhou, Jiangsu. When he was a child, he was [[62|interested]] in martial arts. At the age of 6, he tried to learn it by [[63|himself]].",
-          "zh": "刘龙来自江苏邳州的一个小村庄。小时候，他对武术很感兴趣。六岁时，他试着自己学习武术。",
+          "en": "Liu [[61|comes]] from a small village in Pizhou, Jiangsu.",
+          "zh": "刘龙来自江苏邳州的一个小村庄。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "When he was a child, he was [[62|interested]] in martial arts.",
+          "zh": "小时候，他对武术很感兴趣。",
           "words": [
             {
               "w": "be interested in",
@@ -3620,8 +3926,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Later, his parents knew his love for it and they decided [[64|to send]] him to a martial arts school. Liu studied hard and did well at school, but he has to leave school early because of his poor family. He didn't do a job about martial arts, but the love for it was still in his heart.",
-          "zh": "后来，他的父母知道了他的热爱，决定送他去武术学校。刘龙在学校学习努力、成绩优异，但因为家境贫寒不得不早早辍学。他没有从事武术相关工作，但对武术的热爱依然留在他心里。",
+          "en": "At the age of 6, he tried to learn it by [[63|himself]].",
+          "zh": "六岁时，他试着自己学习武术。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Later, his parents knew his love for it and they decided [[64|to send]] him to a martial arts school.",
+          "zh": "后来，他的父母知道了他的热爱，决定送他去武术学校。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Liu studied hard and did well at school, but he has to leave school early because of his poor family.",
+          "zh": "刘龙在学校学习努力、成绩优异，但因为家境贫寒不得不早早辍学。",
           "words": [
             {
               "w": "do well",
@@ -3631,9 +3949,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "He didn't do a job about martial arts, but the love for it was still in his heart.",
+          "zh": "他没有从事武术相关工作，但对武术的热爱依然留在他心里。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "One day, when Liu was practicing martial arts, he [[65|found]] that his three sons were imitating (模仿) his action. \"Hey, boys! I [[66|will teach]] you if you love the martial arts.\" Hearing this, the boys were excited.",
-          "zh": "一天，刘龙正在练武时，发现他的三个儿子正在模仿他的动作。“嘿，孩子们！如果你们喜欢武术，我就教你们。”听到这话，男孩们很兴奋。",
+          "en": "One day, when Liu was practicing martial arts, he [[65|found]] that his three sons were imitating (模仿) his action.",
+          "zh": "一天，刘龙正在练武时，发现他的三个儿子正在模仿他的动作。",
           "words": [
             {
               "w": "imitate",
@@ -3644,14 +3968,39 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Then some [[67|villagers]] also send their children to learn martial arts. As more and more children came to learn [[68|from]] him, Liu started a martial arts class.",
-          "zh": "后来一些村民也把孩子送来学武术。随着越来越多的孩子来向他学习，刘龙开办了一个武术班。",
+          "en": "\"Hey, boys!",
+          "zh": "“嘿，孩子们！",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I [[66|will teach]] you if you love the martial arts.\"",
+          "zh": "如果你们喜欢武术，我就教你们。”",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Hearing this, the boys were excited.",
+          "zh": "听到这话，男孩们很兴奋。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Then some [[67|villagers]] also send their children to learn martial arts.",
+          "zh": "后来一些村民也把孩子送来学武术。",
           "words": [
             {
               "w": "villager",
               "pos": "n.",
               "zh": "村民"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "As more and more children came to learn [[68|from]] him, Liu started a martial arts class.",
+          "zh": "随着越来越多的孩子来向他学习，刘龙开办了一个武术班。",
+          "words": [
             {
               "w": "learn from",
               "pos": "phr.",
@@ -3661,8 +4010,26 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "In Liu's mind, practicing martial arts is a great way to keep healthy. \"The more the children practice martial arts, the [[69|healthier]] they will be,\" said Liu. He hopes the children will grow up healthily and [[70|happily]]. \"Martial arts could become their lifelong hobby,\" added Liu.",
-          "zh": "在刘龙看来，练武是保持健康的好办法。“孩子们练武越多，身体就会越健康。”刘龙说。他希望孩子们健康快乐地成长。“武术可以成为他们的终身爱好。”刘龙补充道。",
+          "en": "In Liu's mind, practicing martial arts is a great way to keep healthy.",
+          "zh": "在刘龙看来，练武是保持健康的好办法。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "\"The more the children practice martial arts, the [[69|healthier]] they will be,\" said Liu.",
+          "zh": "“孩子们练武越多，身体就会越健康。”刘龙说。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "He hopes the children will grow up healthily and [[70|happily]].",
+          "zh": "他希望孩子们健康快乐地成长。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "\"Martial arts could become their lifelong hobby,\" added Liu.",
+          "zh": "“武术可以成为他们的终身爱好。”刘龙补充道。",
           "words": [
             {
               "w": "lifelong",
@@ -3993,8 +4360,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "In China, choosing a New Year gift for children can show your good wishes to them. Do you know how to choose gifts? [[71|Here are some popular gifts for children.]]",
-          "zh": "在中国，给孩子挑选一份新年礼物可以向他们表达美好的祝愿。你知道怎样挑选礼物吗？以下是一些受孩子欢迎的礼物。",
+          "en": "In China, choosing a New Year gift for children can show your good wishes to them.",
+          "zh": "在中国，给孩子挑选一份新年礼物可以向他们表达美好的祝愿。",
           "words": [
             {
               "w": "good wishes",
@@ -4004,9 +4371,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "Do you know how to choose gifts?",
+          "zh": "你知道怎样挑选礼物吗？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "[[71|Here are some popular gifts for children.]]",
+          "zh": "以下是一些受孩子欢迎的礼物。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "Candy: Take some candy with you during Chinese New Year when you visit a family with children. [[72|The children must be happy when they get the candy.]] However lots of parents don't want their children to eat too much candy because it's not good for their teeth.",
-          "zh": "糖果：春节期间拜访有孩子的家庭时带上一些糖果。孩子们拿到糖果一定会很开心。然而许多家长不想让孩子吃太多糖，因为这对他们的牙齿不好。",
+          "en": "Candy · Take some candy with you during Chinese New Year when you visit a family with children.",
+          "zh": "糖果：春节期间拜访有孩子的家庭时带上一些糖果。",
           "words": [
             {
               "w": "tooth",
@@ -4016,9 +4395,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "[[72|The children must be happy when they get the candy.]]",
+          "zh": "孩子们拿到糖果一定会很开心。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "However lots of parents don't want their children to eat too much candy because it's not good for their teeth.",
+          "zh": "然而许多家长不想让孩子吃太多糖，因为这对他们的牙齿不好。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "[[73|Red packets (hongbao)]]: If your Chinese friends have children, do not forget to prepare some red packets when you visit your friends during Chinese New Year. Giving red packets to kids during the Spring Festival is to send good wishes and luck to them.",
-          "zh": "红包：如果你的中国朋友有孩子，春节拜访朋友时别忘了准备一些红包。春节期间给孩子发红包是为了把美好祝愿和好运送给他们。",
+          "en": "[[73|Red packets (hongbao)]] · If your Chinese friends have children, do not forget to prepare some red packets when you visit your friends during Chinese New Year.",
+          "zh": "红包：如果你的中国朋友有孩子，春节拜访朋友时别忘了准备一些红包。",
           "words": [
             {
               "w": "prepare",
@@ -4033,15 +4424,34 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "Giving red packets to kids during the Spring Festival is to send good wishes and luck to them.",
+          "zh": "春节期间给孩子发红包是为了把美好祝愿和好运送给他们。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "School supplies: You can visit your Chinese friends with some school supplies if they have children. [[74|You can buy something like a pen or a school notebook.]] If the child loves painting, he must be happy to get a nice box of painting brushes.",
-          "zh": "学习用品：如果你的中国朋友有孩子，你可以带些学习用品去拜访他们。你可以买一支钢笔或一本学校笔记本之类的东西。如果孩子喜欢画画，他收到一盒漂亮的画笔一定会很高兴。",
+          "en": "School supplies · You can visit your Chinese friends with some school supplies if they have children.",
+          "zh": "学习用品：如果你的中国朋友有孩子，你可以带些学习用品去拜访他们。",
           "words": [
             {
               "w": "school supplies",
               "pos": "n.",
               "zh": "学习用品"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "[[74|You can buy something like a pen or a school notebook.]]",
+          "zh": "你可以买一支钢笔或一本学校笔记本之类的东西。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "If the child loves painting, he must be happy to get a nice box of painting brushes.",
+          "zh": "如果孩子喜欢画画，他收到一盒漂亮的画笔一定会很高兴。",
+          "words": [
             {
               "w": "painting brush",
               "pos": "n.",
@@ -4051,8 +4461,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Toys: [[75|A good-quality toy is a nice gift for children]], such as a Barbie doll for a little girl, and a remote control (遥控) car for a little boy. A chess set is also a good gift for teenagers.",
-          "zh": "玩具：一件高质量的玩具对孩子来说是不错的礼物，比如给小女孩的芭比娃娃、给小男孩的遥控汽车。一副国际象棋对青少年来说也是很好的礼物。",
+          "en": "Toys · [[75|A good-quality toy is a nice gift for children]], such as a Barbie doll for a little girl, and a remote control (遥控) car for a little boy.",
+          "zh": "玩具：一件高质量的玩具对孩子来说是不错的礼物，比如给小女孩的芭比娃娃、给小男孩的遥控汽车。",
           "words": [
             {
               "w": "good-quality",
@@ -4065,6 +4475,12 @@ window.JINAN_PAPERS.push({
               "zh": "遥控"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "A chess set is also a good gift for teenagers.",
+          "zh": "一副国际象棋对青少年来说也是很好的礼物。",
+          "words": []
         }
       ]
     },

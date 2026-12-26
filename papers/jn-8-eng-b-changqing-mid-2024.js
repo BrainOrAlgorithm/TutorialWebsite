@@ -1059,7 +1059,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "He remembered what his teacher told him in his first aid class.",
+          "en": "He remembered what his teacher told him in his <u>first aid</u> class.",
           "zh": "他记起了老师在急救课上告诉他的话。",
           "words": [
             {
@@ -1475,7 +1475,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "And these are just the things that we can see from the Earth.",
+          "en": "And <u>these</u> are just the things that we can see from the Earth.",
           "zh": "而这些还只是我们从地球上能够看到的物体。",
           "words": []
         },
@@ -3186,8 +3186,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "My friends noticed this and [[60|told]] me: \"Come on, Kevin! You can do this!\"",
-          "zh": "朋友们注意到了这一点，对我说：“加油，凯文！你能做到！”",
+          "en": "My friends noticed this and [[60|told]] me: \"Come on, Kevin!",
+          "zh": "朋友们注意到了这一点，对我说：“加油，凯文！",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "You can do this!\"",
+          "zh": "你能做到！”",
           "words": []
         },
         {

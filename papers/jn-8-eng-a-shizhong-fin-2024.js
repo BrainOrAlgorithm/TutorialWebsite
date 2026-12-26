@@ -1552,14 +1552,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "But the hedgehog [[22|picked up]] the stick. \"Perhaps I can make good use of it,\" he thought.",
-          "zh": "但刺猬捡起了这根枝条。“也许我能好好利用它。”他想。",
+          "en": "But the hedgehog [[22|picked up]] the stick.",
+          "zh": "但刺猬捡起了这根枝条。",
           "words": [
             {
               "w": "pick up",
               "pos": "phr.",
               "zh": "捡起"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "\"Perhaps I can make good use of it,\" he thought.",
+          "zh": "“也许我能好好利用它。”他想。",
+          "words": [
             {
               "w": "make good use of",
               "pos": "phr.",
@@ -1569,8 +1576,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "After a while, they came to a [[23|river]]. \"I can't swim. How can I reach the other side?\" said the hedgehog.",
-          "zh": "过了一会儿，他们来到一条河边。“我不会游泳。怎么才能到达对岸呢？”刺猬说。",
+          "en": "After a while, they came to a [[23|river]].",
+          "zh": "过了一会儿，他们来到一条河边。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "\"I can't swim.",
+          "zh": "“我不会游泳。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "How can I reach the other side?\" said the hedgehog.",
+          "zh": "怎么才能到达对岸呢？”刺猬说。",
           "words": [
             {
               "w": "reach",
@@ -1581,14 +1600,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "\"Ha! It's not [[24|hard]],\" said the rabbit. After saying that, he [[25|jumped]] over the water easily.",
-          "zh": "“哈！这不难。”兔子说。说完，他轻松地跳过了水面。",
+          "en": "\"Ha!",
+          "zh": "“哈！",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "It's not [[24|hard]],\" said the rabbit.",
+          "zh": "这不难。”兔子说。",
           "words": [
             {
               "w": "hard",
               "pos": "adj.",
               "zh": "困难的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "After saying that, he [[25|jumped]] over the water easily.",
+          "zh": "说完，他轻松地跳过了水面。",
+          "words": [
             {
               "w": "easily",
               "pos": "adv.",
@@ -1598,8 +1630,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "At the same time, the hedgehog was putting the stick into the water. \"Put the stick aside. Why don't you try to jump [[26|like]] me?\" said the rabbit.",
-          "zh": "与此同时，刺猬正把枝条插进水里。“把枝条放一边吧。你为什么不试着像我一样跳呢？”兔子说。",
+          "en": "At the same time, the hedgehog was putting the stick into the water.",
+          "zh": "与此同时，刺猬正把枝条插进水里。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "\"Put the stick aside.",
+          "zh": "“把枝条放一边吧。",
           "words": [
             {
               "w": "put ... aside",
@@ -1607,6 +1645,12 @@ window.JINAN_PAPERS.push({
               "zh": "把……放一边"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "Why don't you try to jump [[26|like]] me?\" said the rabbit.",
+          "zh": "你为什么不试着像我一样跳呢？”兔子说。",
+          "words": []
         },
         {
           "para": 2,
@@ -1622,8 +1666,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Then they came to a large area of wet land. The rabbit happened to [[28|fall into]] it and was unable to move.",
-          "zh": "接着他们来到一大片湿地。兔子碰巧掉进了湿地里，动弹不得。",
+          "en": "Then they came to a large area of wet land.",
+          "zh": "接着他们来到一大片湿地。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "The rabbit happened to [[28|fall into]] it and was unable to move.",
+          "zh": "兔子碰巧掉进了湿地里，动弹不得。",
           "words": [
             {
               "w": "happen to do",
@@ -1656,8 +1706,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The rabbit never thought the stick would be so [[30|useful]]. \"Luckily, you picked it up,\" he said to the hedgehog.",
-          "zh": "兔子从未想到这根枝条会如此有用。“幸好你把它捡起来了。”他对刺猬说。",
+          "en": "The rabbit never thought the stick would be so [[30|useful]].",
+          "zh": "兔子从未想到这根枝条会如此有用。",
           "words": [
             {
               "w": "useful",
@@ -1667,9 +1717,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "\"Luckily, you picked it up,\" he said to the hedgehog.",
+          "zh": "“幸好你把它捡起来了。”他对刺猬说。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "At that moment, a fox suddenly ran towards the rabbit. But when the fox got [[31|closer]], the hedgehog waved the stick and beat the fox on the head.",
-          "zh": "就在那时，一只狐狸突然朝兔子跑来。但当狐狸靠得更近时，刺猬挥舞枝条打在了狐狸头上。",
+          "en": "At that moment, a fox suddenly ran towards the rabbit.",
+          "zh": "就在那时，一只狐狸突然朝兔子跑来。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "But when the fox got [[31|closer]], the hedgehog waved the stick and beat the fox on the head.",
+          "zh": "但当狐狸靠得更近时，刺猬挥舞枝条打在了狐狸头上。",
           "words": [
             {
               "w": "wave",
@@ -1697,8 +1759,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "When it was dark, they [[33|finally]] made their way back home. The hedgehog gave the stick to the rabbit because he thought the rabbit might [[34|need]] it.",
-          "zh": "天黑时，他们终于踏上了回家的路。刺猬把枝条给了兔子，因为他觉得兔子可能需要它。",
+          "en": "When it was dark, they [[33|finally]] made their way back home.",
+          "zh": "天黑时，他们终于踏上了回家的路。",
           "words": [
             {
               "w": "finally",
@@ -1713,6 +1775,12 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 5,
+          "en": "The hedgehog gave the stick to the rabbit because he thought the rabbit might [[34|need]] it.",
+          "zh": "刺猬把枝条给了兔子，因为他觉得兔子可能需要它。",
+          "words": []
+        },
+        {
           "para": 6,
           "en": "\"[[35|Thank you]],\" said the rabbit. \"But how about you?\"",
           "zh": "“谢谢你，”兔子说，“那你呢？”",
@@ -1720,8 +1788,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "\"It doesn't matter. What's really helpful is wisdom (智慧),\" said the hedgehog.",
-          "zh": "“没关系。真正有帮助的是智慧。”刺猬说。",
+          "en": "\"It doesn't matter.",
+          "zh": "“没关系。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "What's really helpful is wisdom (智慧),\" said the hedgehog.",
+          "zh": "真正有帮助的是智慧。”刺猬说。",
           "words": [
             {
               "w": "wisdom",
@@ -2354,8 +2428,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Today is Monday, January 15th. Betty already received a pile of invitation cards at school. Here is one from Sarah.",
-          "zh": "今天是1月15日，星期一。贝蒂已经在学校收到了一大摞邀请卡。这是来自萨拉的一张。",
+          "en": "Today is Monday, January 15th.",
+          "zh": "今天是1月15日，星期一。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Betty already received a pile of invitation cards at school.",
+          "zh": "贝蒂已经在学校收到了一大摞邀请卡。",
           "words": [
             {
               "w": "a pile of",
@@ -2368,6 +2448,12 @@ window.JINAN_PAPERS.push({
               "zh": "邀请卡"
             }
           ]
+        },
+        {
+          "para": 1,
+          "en": "Here is one from Sarah.",
+          "zh": "这是来自萨拉的一张。",
+          "words": []
         },
         {
           "para": 2,
@@ -2383,8 +2469,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "I love this new class. I felt love from everyone in our class. The party games were interesting. I like Tony's song and Carson's swing dance best.",
-          "zh": "我爱这个新班级，我感受到了班里每个人的爱。派对游戏很有趣。我最喜欢托尼的歌和卡森的摇摆舞。",
+          "en": "I love this new class. I felt love from everyone in our class. ♥",
+          "zh": "我爱这个新班级，我感受到了班里每个人的爱。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "The party games were interesting.",
+          "zh": "派对游戏很有趣。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "I like Tony's song and Carson's swing dance best. ☺",
+          "zh": "我最喜欢托尼的歌和卡森的摇摆舞。",
           "words": [
             {
               "w": "swing dance",
@@ -2395,14 +2493,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "My family are planning a housewarming party on January 20th. Come and fill our new home with wonderful friends, family and memories.",
-          "zh": "我们家打算在1月20日举办一场乔迁派对。来用美好的朋友、家人和回忆填满我们的新家吧。",
+          "en": "My family are planning a housewarming party on January 20th.",
+          "zh": "我们家打算在1月20日举办一场乔迁派对。",
           "words": [
             {
               "w": "housewarming party",
               "pos": "phr.",
               "zh": "乔迁派对"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Come and fill our new home with wonderful friends, family and memories.",
+          "zh": "来用美好的朋友、家人和回忆填满我们的新家吧。",
+          "words": [
             {
               "w": "memory",
               "pos": "n.",
@@ -2412,7 +2517,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Home address: 123 Mulberry Lane Houston TX123. Can you come to the party? If so, please email me by Thursday. — Sarah",
+          "en": "Home address: 123 Mulberry Lane Houston TX123 · Can you come to the party? If so, please email me by Thursday. Sarah",
           "zh": "家庭住址：休斯敦桑树巷123号 TX123。你能来参加派对吗？如果可以，请在星期四之前给我发邮件。——萨拉",
           "words": [
             {
@@ -2682,14 +2787,27 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "It was a hot day. Mark and Tony were glad that they weren't lugging (用力拖) cans today. It was Wednesday yesterday, and it took hours to get all of the cans they had saved to the recycling (回收) center.",
-          "zh": "天气很热。马克和托尼很高兴今天不用再费力拖着易拉罐了。昨天是星期三，他们花了好几个小时才把攒下来的所有易拉罐送到回收中心。",
+          "en": "It was a hot day.",
+          "zh": "天气很热。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Mark and Tony were glad that they weren't lugging (用力拖) cans today.",
+          "zh": "马克和托尼很高兴今天不用再费力拖着易拉罐了。",
           "words": [
             {
               "w": "lug",
               "pos": "v.",
               "zh": "用力拖；费力拉"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "It was Wednesday yesterday, and it took hours to get all of the cans they had saved to the recycling (回收) center.",
+          "zh": "昨天是星期三，他们花了好几个小时才把攒下来的所有易拉罐送到回收中心。",
+          "words": [
             {
               "w": "recycling center",
               "pos": "phr.",
@@ -2699,8 +2817,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Today, the boys had to know how much money they got and what to do with it. They talked about bikes and basketballs. They dreamed about rockets and hot air balloons (气球).",
-          "zh": "今天，两个男孩要弄清楚他们得到了多少钱以及该怎么花。他们谈论着自行车和篮球，还梦想着火箭和热气球。",
+          "en": "Today, the boys had to know how much money they got and what to do with it.",
+          "zh": "今天，两个男孩要弄清楚他们得到了多少钱以及该怎么花。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "They talked about bikes and basketballs. They dreamed about rockets and hot air balloons (气球).",
+          "zh": "他们谈论着自行车和篮球，还梦想着火箭和热气球。",
           "words": [
             {
               "w": "hot air balloon",
@@ -2711,14 +2835,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "As they walked, Mark bent over and picked up a can without even thinking about it. When he saw the can in his hand, he laughed. \"Old habits die hard,\" Tony said. \"Maybe we had better buy more rubbish (垃圾) bags!\"",
-          "zh": "他们走着走着，马克想都没想就弯腰捡起了一个易拉罐。看到手里的罐子，他笑了起来。“老习惯难改啊，”托尼说，“也许我们最好多买些垃圾袋！”",
+          "en": "As they walked, Mark bent over and picked up a can without even thinking about it.",
+          "zh": "他们走着走着，马克想都没想就弯腰捡起了一个易拉罐。",
           "words": [
             {
               "w": "bend over",
               "pos": "phr.",
               "zh": "弯腰"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "When he saw the can in his hand, he laughed.",
+          "zh": "看到手里的罐子，他笑了起来。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "\"Old habits die hard,\" Tony said. \"Maybe we had better buy more rubbish (垃圾) bags!\"",
+          "zh": "“老习惯难改啊，”托尼说，“也许我们最好多买些垃圾袋！”",
+          "words": [
             {
               "w": "Old habits die hard",
               "pos": "phr.",
@@ -2752,14 +2889,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Mr. Thomas seemed pleased to see them. \"Well, I'm on my way to help at the food pantry (食品柜).\"",
-          "zh": "托马斯先生见到他们似乎很高兴。“嗯，我正在去食品救济站帮忙的路上。”",
+          "en": "Mr. Thomas seemed pleased to see them.",
+          "zh": "托马斯先生见到他们似乎很高兴。",
           "words": [
             {
               "w": "pleased",
               "pos": "adj.",
               "zh": "高兴的；愉快的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "\"Well, I'm on my way to help at the food pantry (食品柜).\"",
+          "zh": "“嗯，我正在去食品救济站帮忙的路上。”",
+          "words": [
             {
               "w": "food pantry",
               "pos": "phr.",
@@ -2798,8 +2942,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 9,
-          "en": "\"Not enough money for food?\" said the boys together. They looked at each other and agreed.",
-          "zh": "“没有足够的钱买食物？”男孩们齐声说道。他们相视一眼，达成了一致。",
+          "en": "\"Not enough money for food?\" said the boys together.",
+          "zh": "“没有足够的钱买食物？”男孩们齐声说道。",
+          "words": []
+        },
+        {
+          "para": 9,
+          "en": "They looked at each other and agreed.",
+          "zh": "他们相视一眼，达成了一致。",
           "words": []
         },
         {
@@ -3070,8 +3220,20 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "China is a big country. Are the north and the south very different? Three students from different cities are giving their opinions on this topic.",
-          "zh": "中国是一个大国。北方和南方有很大不同吗？来自不同城市的三名学生正在就这个话题发表自己的看法。",
+          "en": "China is a big country.",
+          "zh": "中国是一个大国。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Are the north and the south very different?",
+          "zh": "北方和南方有很大不同吗？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Three students from different cities are giving their opinions on this topic.",
+          "zh": "来自不同城市的三名学生正在就这个话题发表自己的看法。",
           "words": [
             {
               "w": "opinion",
@@ -3087,8 +3249,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "I think the biggest difference is the language. Each place in China has its own dialect (方言). For example, people in my hometown, Xiamen, speak Minnan dialect.",
-          "zh": "我认为最大的差异是语言。中国每个地方都有自己的方言。例如，我家乡厦门的人们说闽南语。",
+          "en": "I think the biggest difference is the language.",
+          "zh": "我认为最大的差异是语言。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Each place in China has its own dialect (方言).",
+          "zh": "中国每个地方都有自己的方言。",
           "words": [
             {
               "w": "dialect",
@@ -3099,8 +3267,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "But it's hard for people from the north to understand it while talking with each other! Luckily, China has done a good job in teaching people Putonghua, which makes it easy for people in different places to communicate well with each other.",
-          "zh": "但北方人在互相交谈时很难听懂它！幸运的是，中国在教授普通话方面做得很好，这让不同地方的人很容易彼此顺畅交流。",
+          "en": "For example, people in my hometown, Xiamen, speak Minnan dialect.",
+          "zh": "例如，我家乡厦门的人们说闽南语。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "But it's hard for people from the north to understand it while talking with each other!",
+          "zh": "但北方人在互相交谈时很难听懂它！",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Luckily, China has done a good job in teaching people Putonghua, which makes it easy for people in different places to <u>communicate</u> well with each other.",
+          "zh": "幸运的是，中国在教授普通话方面做得很好，这让不同地方的人很容易彼此顺畅交流。",
           "words": [
             {
               "w": "communicate",
@@ -3111,8 +3291,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "I think the food in the north is different from that in the south. I grew up in Jinan, a northern city. Jinan is famous for youxuan and tianmo.",
-          "zh": "我认为北方的食物和南方不同。我在北方城市济南长大。济南以油旋和甜沫而闻名。",
+          "en": "I think the food in the north is different from that in the south.",
+          "zh": "我认为北方的食物和南方不同。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I grew up in Jinan, a northern city.",
+          "zh": "我在北方城市济南长大。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Jinan is famous for youxuan and tianmo.",
+          "zh": "济南以油旋和甜沫而闻名。",
           "words": [
             {
               "w": "be famous for",
@@ -3123,14 +3315,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Last year, I visited Hunan. I was surprised by the rice there. It was not as sweet as that in the north. This is because of the difference in rain and heat. And people in different parts have different tastes.",
-          "zh": "去年我去了湖南，那里的米饭让我很惊讶——不像北方的米饭那么甜。这是因为雨水和热量的差异。而且不同地区的人口味也不同。",
+          "en": "Last year, I visited Hunan. I was surprised by the rice there. It was not as sweet as that in the north.",
+          "zh": "去年我去了湖南，那里的米饭让我很惊讶——不像北方的米饭那么甜。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "This is because of the difference in rain and heat.",
+          "zh": "这是因为雨水和热量的差异。",
           "words": [
             {
               "w": "heat",
               "pos": "n.",
               "zh": "热量；高温"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "And people in different parts have different tastes.",
+          "zh": "而且不同地区的人口味也不同。",
+          "words": [
             {
               "w": "taste",
               "pos": "n.",
@@ -3140,8 +3345,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "You can find differences in old Chinese poems. I live in Hangzhou. China's poet Su Shi once wrote about the West Lake here: \"The brimming waves delight the eye on sunny days; The dimming hills present a rare view in rainy haze.\" (水光潋滟晴方好，山色空蒙雨亦奇。)",
-          "zh": "你在古诗词中也能发现差异。我住在杭州。中国诗人苏轼曾这样描写这里的西湖：“水光潋滟晴方好，山色空蒙雨亦奇。”",
+          "en": "You can find differences in old Chinese poems.",
+          "zh": "你在古诗词中也能发现差异。",
           "words": [
             {
               "w": "poet",
@@ -3152,14 +3357,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "But if you read poems about the north, you'll find that \"In boundless desert lonely smoke rises straight\" (大漠孤烟直). Quite different scenes, aren't they?",
-          "zh": "但如果你读描写北方的诗句，就会看到“大漠孤烟直”。截然不同的景象，不是吗？",
+          "en": "I live in Hangzhou.",
+          "zh": "我住在杭州。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "China's poet Su Shi once wrote about the West Lake here: \"The brimming waves delight the eye on sunny days; The dimming hills present a rare view in rainy haze.\" (水光潋滟晴方好，山色空蒙雨亦奇。)",
+          "zh": "中国诗人苏轼曾这样描写这里的西湖：“水光潋滟晴方好，山色空蒙雨亦奇。”",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "But if you read poems about the north, you'll find that \"In boundless desert lonely smoke rises straight\" (大漠孤烟直).",
+          "zh": "但如果你读描写北方的诗句，就会看到“大漠孤烟直”。",
           "words": [
             {
               "w": "desert",
               "pos": "n.",
               "zh": "沙漠"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Quite different scenes, aren't they?",
+          "zh": "截然不同的景象，不是吗？",
+          "words": [
             {
               "w": "scene",
               "pos": "n.",
@@ -3430,8 +3654,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Long ago, there was a man called Sessa. He invented (发明) a new game to make his friend, the king, happy. He called it \"chess\".",
-          "zh": "很久以前，有一个名叫塞萨的人。他发明了一种新游戏来让他的朋友——国王——开心。他把它叫做“国际象棋”。",
+          "en": "Long ago, there was a man called Sessa.",
+          "zh": "很久以前，有一个名叫塞萨的人。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "He invented (发明) a new game to make his friend, the king, happy.",
+          "zh": "他发明了一种新游戏来让他的朋友——国王——开心。",
           "words": [
             {
               "w": "invent",
@@ -3442,8 +3672,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "The king loved it and decided to give him anything he liked. However, Sessa told the king he only wanted some grains of wheat (小麦粒).",
-          "zh": "国王非常喜爱它，决定赏赐他任何喜欢的东西。然而，塞萨告诉国王他只想要一些小麦粒。",
+          "en": "He called it \"chess\".",
+          "zh": "他把它叫做“国际象棋”。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "The king loved it and decided to give him anything he liked.",
+          "zh": "国王非常喜爱它，决定赏赐他任何喜欢的东西。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "However, Sessa told the king he only wanted some grains of wheat (小麦粒).",
+          "zh": "然而，塞萨告诉国王他只想要一些小麦粒。",
           "words": [
             {
               "w": "grain of wheat",
@@ -3460,8 +3702,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"Since you enjoy my chessboard so much, just give me a grain of wheat on the first square (方格) of the chessboard, two grains on the second square, four for the third, and so on. Each square doubles the amount (数量) of the last,\" replied Sessa.",
-          "zh": "“既然您如此喜欢我的棋盘，就在棋盘第一格给我一粒小麦，第二格两粒，第三格四粒，依此类推。每一格都是前一格数量的两倍。”塞萨回答。",
+          "en": "\"Since you enjoy my chessboard so much, just give me a grain of wheat on the first square (方格) of the chessboard, two grains on the second square, four for the third, and so on.",
+          "zh": "“既然您如此喜欢我的棋盘，就在棋盘第一格给我一粒小麦，第二格两粒，第三格四粒，依此类推。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Each square doubles the amount (数量) of the last,\" replied Sessa.",
+          "zh": "每一格都是前一格数量的两倍。”塞萨回答。",
           "words": [
             {
               "w": "double",
@@ -3495,14 +3743,26 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "The second day, he got two. The ninth day, Sessa received 256 grains. It took Sessa 16 days to get enough wheat to fill a large bag, but only one more day to get two bags.",
-          "zh": "第二天他拿到两粒。第九天，塞萨收到256粒。塞萨花了16天攒够装满一大袋的小麦，但只多花了一天就装满了两大袋。",
+          "en": "The second day, he got two.",
+          "zh": "第二天他拿到两粒。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "The ninth day, Sessa received 256 grains.",
+          "zh": "第九天，塞萨收到256粒。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "It took Sessa 16 days to get enough wheat to fill a large bag, but only one more day to get two bags.",
+          "zh": "塞萨花了16天攒够装满一大袋的小麦，但只多花了一天就装满了两大袋。",
           "words": []
         },
         {
           "para": 7,
-          "en": "By the end of the month, wagons (马车) filled with grains were moving into Sessa's house. The prime minister was very worried and went to see the king.",
-          "zh": "到了月底，满载麦粒的马车正源源不断开进塞萨家。丞相非常焦急，前去面见国王。",
+          "en": "By the end of the month, wagons (马车) filled with grains were moving into Sessa's house.",
+          "zh": "到了月底，满载麦粒的马车正源源不断开进塞萨家。",
           "words": [
             {
               "w": "wagon",
@@ -3512,9 +3772,27 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 7,
+          "en": "The prime minister was very worried and went to see the king.",
+          "zh": "丞相非常焦急，前去面见国王。",
+          "words": []
+        },
+        {
           "para": 8,
-          "en": "\"Dear king! Sessa has now collected nearly all our wheat! If we continue, our wheat will soon be empty!\" he said.",
-          "zh": "“尊敬的国王！塞萨现在几乎收走了我们全部的小麦！如果继续下去，我们的麦子很快就会见底！”他说。",
+          "en": "\"Dear king!",
+          "zh": "“尊敬的国王！",
+          "words": []
+        },
+        {
+          "para": 8,
+          "en": "Sessa has now collected nearly all our wheat!",
+          "zh": "塞萨现在几乎收走了我们全部的小麦！",
+          "words": []
+        },
+        {
+          "para": 8,
+          "en": "If we continue, our wheat will soon be empty!\" he said.",
+          "zh": "如果继续下去，我们的麦子很快就会见底！”他说。",
           "words": [
             {
               "w": "empty",
@@ -3525,8 +3803,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 9,
-          "en": "\"Impossible!\" said the king. But after he checked and double-checked, he found that by the 64th square, he should give Sessa a total of 18,446,744,073,709,551,615 grains of wheat!",
-          "zh": "“不可能！”国王说。但反复核实后，他发现到第64格时，他一共要给塞萨18,446,744,073,709,551,615粒小麦！",
+          "en": "\"Impossible!\" said the king.",
+          "zh": "“不可能！”国王说。",
+          "words": []
+        },
+        {
+          "para": 9,
+          "en": "But after he checked and double-checked, he found that by the 64th square, he should give Sessa a total of 18,446,744,073,709,551,615 grains of wheat!",
+          "zh": "但反复核实后，他发现到第64格时，他一共要给塞萨18,446,744,073,709,551,615粒小麦！",
           "words": [
             {
               "w": "double-check",
@@ -3549,7 +3833,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 11,
-          "en": "Sessa replied with a smile, \"I won't ask you for the second half of the chessboard.\"",
+          "en": "Sessa replied with a smile, \"<u>I won't ask you for the second half of the chessboard.</u>\"",
           "zh": "塞萨微笑着回答：“我不会向您要棋盘后半部分的麦子了。”",
           "words": []
         },
@@ -4259,8 +4543,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "We watched an [[68|action]] movie on TV at first. At about 4 o'clock, we played Frisbee (飞盘) in the living room.",
-          "zh": "起初我们在电视上看了一部动作片。大约四点钟，我们在客厅里玩飞盘。",
+          "en": "We watched an [[68|action]] movie on TV at first.",
+          "zh": "起初我们在电视上看了一部动作片。",
           "words": [
             {
               "w": "action movie",
@@ -4271,8 +4555,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "I was so [[69|careless]] that the Frisbee hit the photo of my family. It fell down from the wall and [[70|broke]].",
-          "zh": "我太粗心了，飞盘打中了我的全家福。它从墙上掉下来摔碎了。",
+          "en": "At about 4 o'clock, we played Frisbee (飞盘) in the living room.",
+          "zh": "大约四点钟，我们在客厅里玩飞盘。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "I was so [[69|careless]] that the Frisbee hit the photo of my family.",
+          "zh": "我太粗心了，飞盘打中了我的全家福。",
           "words": [
             {
               "w": "careless",
@@ -4280,6 +4570,12 @@ window.JINAN_PAPERS.push({
               "zh": "粗心的"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "It fell down from the wall and [[70|broke]].",
+          "zh": "它从墙上掉下来摔碎了。",
+          "words": []
         },
         {
           "para": 2,
@@ -4295,8 +4591,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "I didn't go home [[71|until]] my parents came back. When they asked me what had happened, \"I don't know,\" I replied, \"Maybe it fell off [[72|itself]].\"",
-          "zh": "直到父母回来我才回家。当他们问我发生了什么事时，“我不知道，”我回答，“也许它自己掉下来的。”",
+          "en": "I didn't go home [[71|until]] my parents came back.",
+          "zh": "直到父母回来我才回家。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "When they asked me what had happened, \"I don't know,\" I replied, \"Maybe it fell off [[72|itself]].\"",
+          "zh": "当他们问我发生了什么事时，“我不知道，”我回答，“也许它自己掉下来的。”",
           "words": [
             {
               "w": "fall off",
@@ -4307,14 +4609,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "They seemed to believe me, but I felt upset. I kept thinking, \"If I tell my parents the truth, they [[73|will be]] very angry.\"",
-          "zh": "他们似乎相信了我，但我心里很难过。我一直在想：“如果我告诉父母真相，他们会非常生气的。”",
+          "en": "They seemed to believe me, but I felt upset.",
+          "zh": "他们似乎相信了我，但我心里很难过。",
           "words": [
             {
               "w": "upset",
               "pos": "adj.",
               "zh": "难过的；不安的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I kept thinking, \"If I tell my parents the truth, they [[73|will be]] very angry.\"",
+          "zh": "我一直在想：“如果我告诉父母真相，他们会非常生气的。”",
+          "words": [
             {
               "w": "tell the truth",
               "pos": "phr.",
@@ -4324,8 +4633,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The next day, I telephoned Mike [[74|to ask]] for some advice. He advised me to talk with my parents. In the end, I said sorry to my parents for what I had done.",
-          "zh": "第二天，我给迈克打电话征求建议。他建议我和父母谈谈。最终，我为自己所做的事向父母道了歉。",
+          "en": "The next day, I telephoned Mike [[74|to ask]] for some advice.",
+          "zh": "第二天，我给迈克打电话征求建议。",
           "words": [
             {
               "w": "advise sb. to do",
@@ -4333,6 +4642,18 @@ window.JINAN_PAPERS.push({
               "zh": "建议某人做某事"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "He advised me to talk with my parents.",
+          "zh": "他建议我和父母谈谈。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "In the end, I said sorry to my parents for what I had done.",
+          "zh": "最终，我为自己所做的事向父母道了歉。",
+          "words": []
         },
         {
           "para": 4,
@@ -4348,14 +4669,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "I'm lucky I have a loving family. My parents are really understanding. No matter what happens, I know they will always stand [[75|by]] me.",
-          "zh": "我很幸运有一个充满爱的家庭。我的父母真的很善解人意。无论发生什么，我知道他们永远都会支持我。",
+          "en": "I'm lucky I have a loving family.",
+          "zh": "我很幸运有一个充满爱的家庭。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "My parents are really understanding.",
+          "zh": "我的父母真的很善解人意。",
           "words": [
             {
               "w": "understanding",
               "pos": "adj.",
               "zh": "善解人意的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "No matter what happens, I know they will always stand [[75|by]] me.",
+          "zh": "无论发生什么，我知道他们永远都会支持我。",
+          "words": [
             {
               "w": "stand by",
               "pos": "phr.",
@@ -4682,8 +5016,20 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Exams are a fact of school life for most people. [[76|Almost everyone worries about exams.]] Although they have prepared well, they still have a lot of stress (压力).",
-          "zh": "对大多数人来说，考试是校园生活的常态。几乎每个人都会担心考试。尽管他们准备得很充分，但依然承受着很大压力。",
+          "en": "Exams are a fact of school life for most people.",
+          "zh": "对大多数人来说，考试是校园生活的常态。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "[[76|Almost everyone worries about exams.]]",
+          "zh": "几乎每个人都会担心考试。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Although they have prepared well, they still have a lot of stress (压力).",
+          "zh": "尽管他们准备得很充分，但依然承受着很大压力。",
           "words": [
             {
               "w": "stress",
@@ -4694,8 +5040,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "A little stress caused by the exams is sometimes useful. But too much stress can stop you working to the best of your abilities. [[77|Here are some ideas to help you.]]",
-          "zh": "考试带来的一点压力有时是有益的。但过多的压力会妨碍你发挥出最佳能力。这里有一些能帮到你的建议。",
+          "en": "A little stress caused by the exams is sometimes useful.",
+          "zh": "考试带来的一点压力有时是有益的。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "But too much stress can stop you working to the best of your abilities.",
+          "zh": "但过多的压力会妨碍你发挥出最佳能力。",
           "words": [
             {
               "w": "ability",
@@ -4703,6 +5055,12 @@ window.JINAN_PAPERS.push({
               "zh": "能力"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "[[77|Here are some ideas to help you.]]",
+          "zh": "这里有一些能帮到你的建议。",
+          "words": []
         },
         {
           "para": 3,
@@ -4723,8 +5081,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "If you can, find a copy of the syllabus (教学大纲) for each subject. [[78|This tells you what you need to know and gives you the topics for revision.]]",
-          "zh": "如果可以，为每门学科找一份教学大纲。这会告诉你你需要掌握的内容，并为你提供复习的主题。",
+          "en": "If you can, find a copy of the syllabus (教学大纲) for each subject.",
+          "zh": "如果可以，为每门学科找一份教学大纲。",
           "words": [
             {
               "w": "syllabus",
@@ -4734,9 +5092,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 4,
+          "en": "[[78|This tells you what you need to know and gives you the topics for revision.]]",
+          "zh": "这会告诉你你需要掌握的内容，并为你提供复习的主题。",
+          "words": []
+        },
+        {
           "para": 5,
-          "en": "About 12 weeks before your first exam, record the dates and times for each of your exams in your diary. [[79|And it's better to make a copy to put on your wall at home.]]",
-          "zh": "在第一场考试前大约12周，在日记本里记下每门考试的日期和时间。而且最好复印一份贴在家里的墙上。",
+          "en": "About 12 weeks before your first exam, record the dates and times for each of your exams in your diary.",
+          "zh": "在第一场考试前大约12周，在日记本里记下每门考试的日期和时间。",
           "words": [
             {
               "w": "record",
@@ -4746,9 +5110,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 5,
+          "en": "[[79|And it's better to make a copy to put on your wall at home.]]",
+          "zh": "而且最好复印一份贴在家里的墙上。",
+          "words": []
+        },
+        {
           "para": 6,
-          "en": "During your exam period, if you want your brain to work at its best, try to go to bed early so you get enough sleep. If you have difficulty answering a question, leave it and move on to the next one. Tell yourself \"Everything is going to be OK.\"",
-          "zh": "在考试期间，如果想让大脑保持最佳状态，尽量早睡保证充足睡眠。如果某道题回答有困难，先放一放继续下一题。告诉自己：“一切都会好起来的。”",
+          "en": "During your exam period, if you want your brain to work at its best, try to go to bed early so you get enough sleep.",
+          "zh": "在考试期间，如果想让大脑保持最佳状态，尽量早睡保证充足睡眠。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "If you have difficulty answering a question, leave it and move on to the next one.",
+          "zh": "如果某道题回答有困难，先放一放继续下一题。",
           "words": [
             {
               "w": "have difficulty doing",
@@ -4763,9 +5139,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 6,
+          "en": "Tell yourself \"Everything is going to be OK.\"",
+          "zh": "告诉自己：“一切都会好起来的。”",
+          "words": []
+        },
+        {
           "para": 7,
-          "en": "[[80|You are not by yourself while facing the stress.]] Call psychological (心理的) hotline to share your worries and get help from others going through the same experience.",
-          "zh": "面对压力时，你并不是孤单一人。拨打心理热线分享你的担忧，并从经历同样处境的人那里获得帮助。",
+          "en": "[[80|You are not by yourself while facing the stress.]]",
+          "zh": "面对压力时，你并不是孤单一人。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "Call psychological (心理的) hotline to share your worries and get help from others going through the same experience.",
+          "zh": "拨打心理热线分享你的担忧，并从经历同样处境的人那里获得帮助。",
           "words": [
             {
               "w": "psychological",
@@ -4781,8 +5169,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "Remember that there is life after exams. Things may feel stressful right now, but it won't last forever. And then the rest of your life will still be there.",
-          "zh": "记住，考试之后还有生活。眼下可能让人觉得压力重重，但它不会永远持续下去。之后，你余下的人生依然在前方。",
+          "en": "Remember that there is life after exams.",
+          "zh": "记住，考试之后还有生活。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "Things may feel stressful right now, but it won't last forever.",
+          "zh": "眼下可能让人觉得压力重重，但它不会永远持续下去。",
           "words": [
             {
               "w": "last",
@@ -4790,6 +5184,12 @@ window.JINAN_PAPERS.push({
               "zh": "持续"
             }
           ]
+        },
+        {
+          "para": 7,
+          "en": "And then the rest of your life will still be there.",
+          "zh": "之后，你余下的人生依然在前方。",
+          "words": []
         }
       ]
     },
@@ -4811,7 +5211,7 @@ window.JINAN_PAPERS.push({
           "look like 看起来像",
           "policeman / police officer 警察",
           "cut up 切碎（现在分词 cutting up）",
-          "Wednesday the 23rd 23号，星期三",
+          "Wednesday the 23rd 星期三，23 号",
           "tomato—tomatoes 西红柿",
           "sandwich—sandwiches 三明治",
           "How do you like ...? = What do you think of ...? 你觉得……怎么样？"

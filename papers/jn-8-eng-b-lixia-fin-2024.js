@@ -821,7 +821,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "● It doesn't have wheels.",
+          "en": "It doesn't have wheels.",
           "zh": "● 它没有轮子。",
           "words": [
             {
@@ -833,13 +833,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "● It can fly for 10 to 32 minutes each time.",
+          "en": "It can fly for 10 to 32 minutes each time.",
           "zh": "● 它每次可以飞行 10 到 32 分钟。",
           "words": []
         },
         {
           "para": 2,
-          "en": "● It flies at 240 km/h.",
+          "en": "It flies at 240 km/h.",
           "zh": "● 它的飞行速度为每小时 240 公里。",
           "words": []
         },
@@ -851,13 +851,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "● It can fly more than 4500 meters high.",
+          "en": "It can fly more than 4500 meters high.",
           "zh": "● 它可以飞到 4500 多米高。",
           "words": []
         },
         {
           "para": 2,
-          "en": "● There is a screen on it.",
+          "en": "There is a screen on it.",
           "zh": "● 它上面装有一块屏幕。",
           "words": [
             {
@@ -1363,7 +1363,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "For example, by playing pop music and classical music with some ancient instruments, it tries to combine the ancient with the modern, as well as the Chinese with the Western.",
+          "en": "For example, by playing pop music and classical music with some ancient instruments, it tries to <u>combine</u> the ancient with the modern, as well as the Chinese with the Western.",
           "zh": "例如，通过用一些古代乐器演奏流行音乐和古典音乐，乐团试图把古代与现代结合起来，也把中国与西方结合起来。",
           "words": [
             {
@@ -1883,7 +1883,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "This shift leads to a more positive (积极的) view on life and can finally lead to greater happiness.",
+          "en": "This <u>shift</u> leads to a more positive (积极的) view on life and can finally lead to greater happiness.",
           "zh": "这种转变会带来更加积极的人生观，并最终带来更大的幸福。",
           "words": [
             {
@@ -3864,7 +3864,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "[[67|Although]]he is deaf, he never complains (抱怨).",
+          "en": "[[67|Although]] he is deaf, he never complains (抱怨).",
           "zh": "尽管他失聪，但他从不抱怨。",
           "words": [
             {
@@ -3916,7 +3916,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "[[68|On]]the day Jim turned 60, the school gave him a very special surprise.",
+          "en": "[[68|On]] the day Jim turned 60, the school gave him a very special surprise.",
           "zh": "在吉姆年满 60 岁的那一天，学校给了他一个非常特别的惊喜。",
           "words": [
             {
@@ -4004,7 +4004,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The school shared [[73|the]]birthday video online and it became [[74|more popular]] than any other video of the school.",
+          "en": "The school shared [[73|the]] birthday video online and it became [[74|more popular]] than any other video of the school.",
           "zh": "学校把这段生日视频分享到了网上，它变得比学校其他任何视频都更受欢迎。",
           "words": [
             {

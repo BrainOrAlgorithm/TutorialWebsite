@@ -872,7 +872,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "As a young ____21____, I was well protected in the forest.",
+          "en": "As a young [[21|tree]], I was well protected in the forest.",
           "zh": "作为一棵小树，我在森林里受到很好的保护。",
           "words": [
             {
@@ -884,7 +884,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "I used to ____22____ a good time with my friends under the blue sky and ____23____ the river.",
+          "en": "I used to [[22|have]] a good time with my friends under the blue sky and [[23|along]] the river.",
           "zh": "过去我常和朋友们在蓝天下、河岸边度过快乐时光。",
           "words": [
             {
@@ -913,7 +913,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "My pal, Tim, often said, \"All I ask for is to be ____24____ the whole day.\"",
+          "en": "My pal, Tim, often said, \"All I ask for is to be [[24|happy]] the whole day.\"",
           "zh": "我的伙伴蒂姆常说：“我只求一整天都开开心心的。”",
           "words": [
             {
@@ -937,7 +937,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Until one day, our ____25____ birthday, people came, moved us from the ____26____ and put us on their trucks.",
+          "en": "Until one day, our [[25|first]] birthday, people came, moved us from the [[26|earth]] and put us on their trucks.",
           "zh": "直到有一天——我们一岁生日那天，人们来了，把我们从泥土里移出来装上了卡车。",
           "words": [
             {
@@ -960,7 +960,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "After a long journey, we arrived in a completely different place with ____27____ green.",
+          "en": "After a long journey, we arrived in a completely different place with [[27|nothing]] green.",
           "zh": "经过漫长的旅途，我们到达了一个截然不同、毫无绿意的地方。",
           "words": [
             {
@@ -989,7 +989,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "____28____ the wind blew strongly, I could not even open my eyes to see Tim ____29____ beside me.",
+          "en": "[[28|Because]] the wind blew strongly, I could not even open my eyes to see Tim [[29|clearly]] beside me.",
           "zh": "因为风刮得非常猛烈，我甚至睁不开眼睛看清身旁的蒂姆。",
           "words": [
             {
@@ -1006,7 +1006,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "So we needed enough water to grow thicker and higher to ____30____ the wind.",
+          "en": "So we needed enough water to grow thicker and higher to [[30|stop]] the wind.",
           "zh": "因此我们需要充足的水分，长得更粗壮、更高大来阻挡狂风。",
           "words": [
             {
@@ -1018,7 +1018,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "As time went by, we finally ____31____ much stronger.",
+          "en": "As time went by, we finally [[31|became]] much stronger.",
           "zh": "随着时间流逝，我们终于变得强壮多了。",
           "words": [
             {
@@ -1030,8 +1030,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "I could keep my eyes open in the wind! I even found the blue sky was back!",
-          "zh": "我能在风中睁开眼睛了！我甚至发现蓝天又回来了！",
+          "en": "I could keep my eyes open in the wind!",
+          "zh": "我能在风中睁开眼睛了！",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "I even found the blue sky was back!",
+          "zh": "我甚至发现蓝天又回来了！",
           "words": []
         },
         {
@@ -1048,7 +1054,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "A man took a picture of us with his ____32____.",
+          "en": "A man took a picture of us with his [[32|camera]].",
           "zh": "一位男士用相机给我们拍了张照。",
           "words": [
             {
@@ -1060,8 +1066,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "\"Thank you. We can enjoy clear days ____33____ worrying about sand storms.\"",
-          "zh": "“谢谢你们。我们终于可以享受晴朗的日子，不必再担心沙尘暴了。”",
+          "en": "\"Thank you.",
+          "zh": "“谢谢你们。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "We can enjoy clear days [[33|without]] worrying about sand storms.\"",
+          "zh": "我们终于可以享受晴朗的日子，不必再担心沙尘暴了。”",
           "words": [
             {
               "w": "worry about",
@@ -1077,7 +1089,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "A young girl jumping up and down came over and ____34____ me.",
+          "en": "A young girl jumping up and down came over and [[34|hugged]] me.",
           "zh": "一个欢快蹦跳的小女孩走过来拥抱了我。",
           "words": [
             {
@@ -1106,8 +1118,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "Tim and I smiled at each other, feeling ____35____. The sun was shining brightly in the bluer sky.",
-          "zh": "蒂姆和我相视一笑，心里满是自豪。阳光在更蔚蓝的天空中灿烂地照耀着。",
+          "en": "Tim and I smiled at each other, feeling [[35|proud]].",
+          "zh": "蒂姆和我相视一笑，心里满是自豪。",
           "words": [
             {
               "w": "proud",
@@ -1115,6 +1127,12 @@ window.JINAN_PAPERS.push({
               "zh": "自豪的；骄傲的"
             }
           ]
+        },
+        {
+          "para": 7,
+          "en": "The sun was shining brightly in the bluer sky.",
+          "zh": "阳光在更蔚蓝的天空中灿烂地照耀着。",
+          "words": []
         }
       ],
       "questions": [
@@ -2012,8 +2030,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Tom was from a poor family. His father was a poor worker. His mother had no job and she was often ill.",
-          "zh": "汤姆来自一个贫困家庭。他的父亲是一名穷苦工人，母亲没有工作而且经常生病。",
+          "en": "Tom was from a poor family.",
+          "zh": "汤姆来自一个贫困家庭。",
           "words": [
             {
               "w": "ill",
@@ -2021,6 +2039,12 @@ window.JINAN_PAPERS.push({
               "zh": "生病的"
             }
           ]
+        },
+        {
+          "para": 1,
+          "en": "His father was a poor worker. His mother had no job and she was often ill.",
+          "zh": "他的父亲是一名穷苦工人，母亲没有工作而且经常生病。",
+          "words": []
         },
         {
           "para": 1,
@@ -2077,14 +2101,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The winner would get a prize of $10,000. Tom thought about it and decided to take part in the competition.",
-          "zh": "获胜者将获得一万美元奖金。汤姆考虑后决定参加这次比赛。",
+          "en": "The winner would get a prize of $10,000.",
+          "zh": "获胜者将获得一万美元奖金。",
           "words": [
             {
               "w": "prize",
               "pos": "n.",
               "zh": "奖金；奖品"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Tom thought about it and decided to take part in the competition.",
+          "zh": "汤姆考虑后决定参加这次比赛。",
+          "words": [
             {
               "w": "take part in",
               "pos": "phr.",
@@ -2112,14 +2143,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Finally, the day of the competition came. Tom finished his drawing quickly.",
-          "zh": "终于，比赛的日子来了。汤姆很快完成了画作。",
+          "en": "Finally, the day of the competition came.",
+          "zh": "终于，比赛的日子来了。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Tom finished his drawing quickly.",
+          "zh": "汤姆很快完成了画作。",
           "words": []
         },
         {
           "para": 4,
-          "en": "After two weeks, Tom got a letter. He was too afraid to open it. At last, he opened it slowly.",
-          "zh": "两周后，汤姆收到一封信。他太害怕而不敢拆开，最后还是慢慢拆开了。",
+          "en": "After two weeks, Tom got a letter.",
+          "zh": "两周后，汤姆收到一封信。",
           "words": [
             {
               "w": "too ... to ...",
@@ -2130,8 +2167,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Just as he read the first sentence, he began crying. However, they were not tears of sadness. They were tears of happiness!",
-          "zh": "刚读完第一句话他就哭了起来。然而那并非悲伤的泪水，而是幸福喜悦的泪水！",
+          "en": "He was too afraid to open it. At last, he opened it slowly.",
+          "zh": "他太害怕而不敢拆开，最后还是慢慢拆开了。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Just as he read the first sentence, he began crying.",
+          "zh": "刚读完第一句话他就哭了起来。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "However, they were not tears of sadness. They were tears of happiness!",
+          "zh": "然而那并非悲伤的泪水，而是幸福喜悦的泪水！",
           "words": [
             {
               "w": "tear",
@@ -2393,8 +2442,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Apps can teach you things or let you have fun. The following are some apps that you may use in daily lives.",
-          "zh": "应用程序能教你知识，也能让你享受乐趣。下面是一些你在日常生活中可能会用到的应用。",
+          "en": "Apps can teach you things or let you have fun.",
+          "zh": "应用程序能教你知识，也能让你享受乐趣。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "The following are some apps that you may use in daily lives.",
+          "zh": "下面是一些你在日常生活中可能会用到的应用。",
           "words": [
             {
               "w": "daily life",
@@ -2405,8 +2460,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Kindle: Do you love to read? Do you wish that you could bring all of your books with you everywhere you go? Kindle allows you to do so.",
-          "zh": "Kindle：你爱读书吗？你希望走到哪儿都能带上所有的书吗？Kindle 能让你实现这个愿望。",
+          "en": "Kindle · Do you love to read?",
+          "zh": "Kindle：你爱读书吗？",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Do you wish that you could bring all of your books with you everywhere you go?",
+          "zh": "你希望走到哪儿都能带上所有的书吗？",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Kindle allows you to do so.",
+          "zh": "Kindle 能让你实现这个愿望。",
           "words": [
             {
               "w": "allow sb. to do",
@@ -2417,14 +2484,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "This app has over a million free e-books to download. With Kindle, you can read anything from comic books and novels to magazines and newspapers.",
-          "zh": "这款应用有超过一百万本免费电子书可供下载。用 Kindle 可以阅读从漫画、小说到杂志、报纸在内的各类读物。",
+          "en": "This app has over a million free e-books to download.",
+          "zh": "这款应用有超过一百万本免费电子书可供下载。",
           "words": [
             {
               "w": "download",
               "pos": "v.",
               "zh": "下载"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "With Kindle, you can read anything from comic books and novels to magazines and newspapers.",
+          "zh": "用 Kindle 可以阅读从漫画、小说到杂志、报纸在内的各类读物。",
+          "words": [
             {
               "w": "comic book",
               "pos": "n.",
@@ -2434,8 +2508,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Calm: Calm is an app that can help you relax and sleep better. It has a lot of features to help you relax. For example, it has calming sounds like ocean waves and rain.",
-          "zh": "Calm：Calm 是一款帮助你放松并睡得更好的应用。它有很多助放松的功能，比如海浪声、雨声等舒缓声音。",
+          "en": "Calm · Calm is an app that can help you relax and sleep better.",
+          "zh": "Calm：Calm 是一款帮助你放松并睡得更好的应用。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "It has a lot of features to help you relax. For example, it has calming sounds like ocean waves (波浪) and rain.",
+          "zh": "它有很多助放松的功能，比如海浪声、雨声等舒缓声音。",
           "words": [
             {
               "w": "feature",
@@ -2451,8 +2531,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "RunKeeper: Sometimes the hardest part of exercising is getting started. If you want to get started, you'd better try RunKeeper.",
-          "zh": "RunKeeper：有时锻炼最难的是开始行动。如果你想开启锻炼，最好试试 RunKeeper。",
+          "en": "RunKeeper · Sometimes the hardest part of exercising is getting started.",
+          "zh": "RunKeeper：有时锻炼最难的是开始行动。",
           "words": [
             {
               "w": "get started",
@@ -2463,13 +2543,31 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "It is a good app that can help you exercise. Are you ready to start? If so, RunKeeper will always be with you.",
-          "zh": "它是一款能帮你锻炼的好应用。你准备好开始了吗？如果准备好了，RunKeeper 会一直陪伴你。",
+          "en": "If you want to get started, you'd better try RunKeeper.",
+          "zh": "如果你想开启锻炼，最好试试 RunKeeper。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "It is a good app that can help you exercise.",
+          "zh": "它是一款能帮你锻炼的好应用。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Are you ready to start?",
+          "zh": "你准备好开始了吗？",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "If so, RunKeeper will always be with you.",
+          "zh": "如果准备好了，RunKeeper 会一直陪伴你。",
           "words": []
         },
         {
           "para": 5,
-          "en": "Pocket: If you don't have enough time to read news stories or watch videos, Pocket can help you save all of them online. Then you can read them or watch them when you are free.",
+          "en": "Pocket · If you don't have enough time to read news stories or watch videos, Pocket can help you save all of them online. Then you can read them or watch them when you are free.",
           "zh": "Pocket：如果你没足够时间读新闻或看视频，Pocket 可以帮你把它们都在线保存，等你空闲时再阅读或观看。",
           "words": [
             {
@@ -2744,14 +2842,27 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Walk or drive to work? Which way is lower in carbon (碳)? To be friendly to the environment, you may choose to walk.",
-          "zh": "步行还是开车上班？哪种方式碳排放更低？为了对环境友好，你可能会选择步行。",
+          "en": "Walk or drive to work?",
+          "zh": "步行还是开车上班？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Which way is lower in carbon (碳)?",
+          "zh": "哪种方式碳排放更低？",
           "words": [
             {
               "w": "carbon",
               "pos": "n.",
               "zh": "碳"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "To be friendly to the environment, you may choose to walk.",
+          "zh": "为了对环境友好，你可能会选择步行。",
+          "words": [
             {
               "w": "be friendly to",
               "pos": "phr.",
@@ -2896,7 +3007,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Plant-based diets can give us the same health **<u>benefits</u>** in a much greener way.",
+          "en": "Plant-based diets can give us the same health <u>benefits</u> in a much greener way.",
           "zh": "植物性饮食能够以更加环保的方式为我们带来同样的健康益处。",
           "words": [
             {
@@ -3303,8 +3414,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Although it is difficult, China will make every effort to take on this plan. It is hoped to be completed by 2030 as a part of China's Belt and Road Initiative (一带一路的倡议).",
-          "zh": "尽管困难重重，中国将竭尽全力推进这一计划。作为中国“一带一路”倡议的一部分，它有望于 2030 年完工。",
+          "en": "Although it is difficult, China will make every effort to take on this plan.",
+          "zh": "尽管困难重重，中国将竭尽全力推进这一计划。",
           "words": [
             {
               "w": "make every effort to",
@@ -3317,6 +3428,12 @@ window.JINAN_PAPERS.push({
               "zh": "承担；接受（挑战）"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "It is hoped to be completed by 2030 as a part of China's Belt and Road Initiative (一带一路的倡议).",
+          "zh": "作为中国“一带一路”倡议的一部分，它有望于 2030 年完工。",
+          "words": []
         },
         {
           "para": 4,
@@ -3337,8 +3454,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "So this convenience should improve the development within (在……内) and out of China. No doubt, it will also bring the people of the country closer together, and in time bring about deep social changes.",
-          "zh": "因此这种便利将促进中国国内外的共同发展。毫无疑问，它还将让全国人民联系更紧密，并终将带来深远的社会变革。",
+          "en": "So this convenience should improve the development within (在……内) and out of China.",
+          "zh": "因此这种便利将促进中国国内外的共同发展。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "No doubt, it will also bring the people of the country closer together, and in time bring about deep social changes.",
+          "zh": "毫无疑问，它还将让全国人民联系更紧密，并终将带来深远的社会变革。",
           "words": [
             {
               "w": "no doubt",
@@ -3598,7 +3721,7 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Logan Ober (61)______ (be) a 17-year-old high school student. He lives in California.",
+          "en": "Logan Ober [[61|is]] a 17-year-old high school student. He lives in California.",
           "zh": "洛根·奥伯是一名 17 岁的高中生，住在加利福尼亚州。",
           "words": [
             {
@@ -3610,8 +3733,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Last year, Logan surprised his computer teacher, Kristi McWilliams. Logan asked his teacher if he could try fixing some broken computers.",
-          "zh": "去年，洛根令计算机老师克里斯蒂·麦克威廉姆斯刮目相看。他问老师自己能否试着修一些坏电脑。",
+          "en": "Last year, Logan surprised his computer teacher, Kristi McWilliams.",
+          "zh": "去年，洛根令计算机老师克里斯蒂·麦克威廉姆斯刮目相看。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Logan asked his teacher if he could try fixing some broken computers.",
+          "zh": "他问老师自己能否试着修一些坏电脑。",
           "words": [
             {
               "w": "fix",
@@ -3622,8 +3751,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "She said yes. But she did not think he would be able (62)______ (do) it. She was wrong.",
-          "zh": "老师答应了，但她并不认为他能做到。她想错了。",
+          "en": "She said yes. But she did not think he would be able [[62|to do]] it.",
+          "zh": "老师答应了，但她并不认为他能做到。",
           "words": [
             {
               "w": "be able to",
@@ -3634,7 +3763,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Logan returned several days later. He had fixed three (63)______ (computer)!",
+          "en": "She was wrong.",
+          "zh": "她想错了。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Logan returned several days later. He had fixed three [[63|computers]]!",
           "zh": "几天后洛根回来了，他修好了三台电脑！",
           "words": [
             {
@@ -3646,8 +3781,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"It's amazing,\" McWilliams said. She said Logan might know (64)______ (much) about fixing computers than she did.",
-          "zh": "“太惊人了，”麦克威廉姆斯说。她说洛根在修电脑方面懂得可能比她还多。",
+          "en": "\"It's amazing,\" McWilliams said.",
+          "zh": "“太惊人了，”麦克威廉姆斯说。",
           "words": [
             {
               "w": "amazing",
@@ -3657,9 +3792,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "She said Logan might know [[64|more]] about fixing computers than she did.",
+          "zh": "她说洛根在修电脑方面懂得可能比她还多。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "Logan keeps fixing broken computers. After he fixes a computer, he gives it away.",
-          "zh": "洛根持续修理坏电脑。每修好一台，他就把电脑赠送出去。",
+          "en": "Logan keeps fixing broken computers.",
+          "zh": "洛根持续修理坏电脑。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "After he fixes a computer, he gives it away.",
+          "zh": "每修好一台，他就把电脑赠送出去。",
           "words": [
             {
               "w": "give away",
@@ -3670,7 +3817,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "He gives some of the computers to people who need (65)______ (they). He gives some of them to non-profit groups.",
+          "en": "He gives some of the computers to people who need [[65|them]]. He gives some of them to non-profit groups.",
           "zh": "他把一些电脑送给需要它们的人，还把一些捐给非营利组织。",
           "words": [
             {
@@ -3682,14 +3829,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "He (66)______ (give) away more than thirty computers so far. Logan says fixing computers stops e-waste.",
-          "zh": "到目前为止，他已经捐赠了三十多台电脑。洛根说修电脑能遏制电子垃圾。",
+          "en": "He [[66|has given]] away more than thirty computers so far.",
+          "zh": "到目前为止，他已经捐赠了三十多台电脑。",
           "words": [
             {
               "w": "so far",
               "pos": "phr.",
               "zh": "到目前为止"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Logan says fixing computers stops e-waste.",
+          "zh": "洛根说修电脑能遏制电子垃圾。",
+          "words": [
             {
               "w": "e-waste",
               "pos": "n.",
@@ -3699,14 +3853,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "E-waste comes (67)______ old computers and other devices (设备). These devices must be thrown away (68)______ (correct). If they aren't, they could hurt the environment.",
-          "zh": "电子垃圾来自旧电脑和其他设备。这些设备必须得到妥善处理，否则可能会伤害环境。",
+          "en": "E-waste comes [[67|from]] old computers and other devices (设备).",
+          "zh": "电子垃圾来自旧电脑和其他设备。",
           "words": [
             {
               "w": "device",
               "pos": "n.",
               "zh": "设备"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "These devices must be thrown away [[68|correctly]]. If they aren't, they could hurt the environment.",
+          "zh": "这些设备必须得到妥善处理，否则可能会伤害环境。",
+          "words": [
             {
               "w": "throw away",
               "pos": "phr.",
@@ -3716,7 +3877,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Next year, Logan will go to college and he (69)______ (study) computer science there.",
+          "en": "Next year, Logan will go to college and he [[69|will study]] computer science there.",
           "zh": "明年洛根将上大学，并在那里学习计算机科学。",
           "words": [
             {
@@ -3728,7 +3889,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "McWilliams is excited to see what Logan does. She hopes he will open (70)______ computer repair shop someday.",
+          "en": "McWilliams is excited to see what Logan does. She hopes he will open [[70|a]] computer repair shop someday.",
           "zh": "麦克威廉姆斯很期待看到洛根的作为，希望他有朝一日能开一家电脑维修店。",
           "words": [
             {
@@ -4030,8 +4191,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Sleep is a physical and mental (精神的) need. We all need to sleep, though the sleep hours are different from person to person.",
-          "zh": "睡眠是生理和精神上的需求。尽管每个人的睡眠时长不同，我们都需要睡眠。",
+          "en": "Sleep is a physical and mental (精神的) need.",
+          "zh": "睡眠是生理和精神上的需求。",
           "words": [
             {
               "w": "physical and mental",
@@ -4042,20 +4203,39 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Doctors do not know why we need sleep, but they all agree that sleep is very important to us. ____71____",
-          "zh": "医生们不知道我们为何需要睡眠，但都同意睡眠非常重要。【71】",
+          "en": "We all need to sleep, though the sleep hours are different from person to person.",
+          "zh": "尽管每个人的睡眠时长不同，我们都需要睡眠。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Doctors do not know why we need sleep, but they all agree that sleep is very important to us.",
+          "zh": "医生们不知道我们为何需要睡眠，但都同意睡眠非常重要。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "[[71|Without enough sleep, the body may be weak.]]",
+          "zh": "如果没有足够的睡眠，身体可能会变虚弱。",
           "words": []
         },
         {
           "para": 2,
-          "en": "One third of adults have sleeplessness. There are over 80 kinds of sleep-related disorders (失调). ____72____",
-          "zh": "三分之一的成年人受失眠困扰，与睡眠相关的失调症超过 80 种。【72】",
+          "en": "One third of adults have sleeplessness.",
+          "zh": "三分之一的成年人失眠。",
           "words": [
             {
               "w": "sleeplessness",
               "pos": "n.",
               "zh": "失眠"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "There are over 80 kinds of sleep-related disorders (失调).",
+          "zh": "与睡眠有关的失调症有 80 多种。",
+          "words": [
             {
               "w": "disorder",
               "pos": "n.",
@@ -4065,8 +4245,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "They sleep as soon as their heads hit the pillows (枕头). Do you sleep well? If you have sleeplessness, here are a few suggestions.",
-          "zh": "他们头一沾枕头就睡着了。你睡得好吗？如果你失眠，这里有几条建议。",
+          "en": "[[72|However, other adults are lucky and have no sleeping problems.]]",
+          "zh": "然而，其他成年人则很幸运，没有睡眠问题。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "They sleep as soon as their heads hit the pillows (枕头).",
+          "zh": "他们头一沾枕头就睡着了。",
           "words": [
             {
               "w": "pillow",
@@ -4076,9 +4262,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "Do you sleep well?",
+          "zh": "你睡得好吗？",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "If you have sleeplessness, here are a few suggestions.",
+          "zh": "如果你失眠，这里有几条建议。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "1. Make a timetable, and stick to it. ____73____",
-          "zh": "1. 制定时间表并坚持执行。【73】",
+          "en": "1. Make a timetable, and stick to it.",
+          "zh": "制定时间表并坚持执行。",
           "words": [
             {
               "w": "timetable",
@@ -4091,6 +4289,12 @@ window.JINAN_PAPERS.push({
               "zh": "坚持"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "[[73|We need to sleep at regular times.]]",
+          "zh": "我们需要在规律的时间睡眠。",
+          "words": []
         },
         {
           "para": 3,
@@ -4118,8 +4322,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "2. ____74____ \"The best sleep tip you can give somebody is to get up,\" sleep expert Grandner said.",
-          "zh": "2.【74】“你能给别人的最佳睡眠建议就是起床，”睡眠专家格兰德纳说。",
+          "en": "2. [[74|Don't lie in bed awake.]]",
+          "zh": "2.不要清醒地躺在床上。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "\"The best sleep tip you can give somebody is to get up,\" sleep expert Grandner said.",
+          "zh": "“你能给别人的最佳睡眠建议就是起床，”睡眠专家格兰德纳说。",
           "words": [
             {
               "w": "tip",
@@ -4130,8 +4340,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"Whether it's the beginning of the night or the middle of the night, if you've been awake for 20 or 30 minutes, get up and reset (重新调整). Maybe you just need five minutes to get sleepy, or maybe an hour, but don't spend that time awake in bed.\"",
-          "zh": "“无论是入睡之初还是半夜，只要清醒了二三十分钟，就起身重新调整。也许五分钟就能犯困，也许需要一小时，但别清醒地耗在床上。”",
+          "en": "\"Whether it's the beginning of the night or the middle of the night, if you've been awake for 20 or 30 minutes, get up and reset (重新调整).",
+          "zh": "“无论是入睡之初还是半夜，只要清醒了二三十分钟，就起身重新调整。",
           "words": [
             {
               "w": "awake",
@@ -4146,15 +4356,34 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 4,
+          "en": "Maybe you just need five minutes to get sleepy, or maybe an hour, but don't spend that time awake in bed.\"",
+          "zh": "也许五分钟就能犯困，也许需要一小时，但别清醒地耗在床上。”",
+          "words": []
+        },
+        {
           "para": 5,
-          "en": "3. Change your thinking about sleep. \"Many people regard sleeping as the final thing they have to do for daily activities. They would like to work or watch TV very late rather than sleep on time. ____75____\" Grandner said.",
-          "zh": "3. 改变你对睡眠的看法。“许多人把睡觉当成日常活动中最后才不得不做的事，宁愿熬夜工作或看电视也不按时睡觉。【75】”格兰德纳说。",
+          "en": "3. Change your thinking about sleep.",
+          "zh": "3. 改变你对睡眠的看法。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "\"Many people regard sleeping as the final thing they have to do for daily activities.",
+          "zh": "“许多人把睡觉看作日常活动中最后才要做的事。",
           "words": [
             {
               "w": "regard ... as ...",
               "pos": "phr.",
               "zh": "把……视作……"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "They would like to work or watch TV very late rather than sleep on time.",
+          "zh": "他们宁愿工作或看电视到很晚，也不愿按时睡觉。",
+          "words": [
             {
               "w": "rather than",
               "pos": "conj.",
@@ -4164,8 +4393,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"Don't see your sleep as the time you have left in your day,\" he advised. \"See your sleep as the time you need in order to prepare yourself for an energetic tomorrow.\" \"It may sound like a small change in thinking, but it's an important one,\" Grandner added.",
-          "zh": "“别把睡眠看成一天剩余的时间，”他建议，“把它看成你为精力充沛的明天做好准备所需的时间。”“这听起来像个小小的观念改变，却十分重要。”他补充道。",
+          "en": "[[75|That thinking needs to be changed.]]\" Grandner said.",
+          "zh": "那种想法需要改变。”格兰德纳说。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "\"Don't see your sleep as the time you have left in your day,\" he advised.",
+          "zh": "“不要把睡眠看成你一天中剩下的时间，”他建议道。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "\"See your sleep as the time you need in order to prepare yourself for an energetic tomorrow.\"",
+          "zh": "“要把睡眠看成你为了精力充沛的明天做准备所需要的时间。”",
           "words": [
             {
               "w": "energetic",
@@ -4173,6 +4414,12 @@ window.JINAN_PAPERS.push({
               "zh": "精力充沛的"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "\"It may sound like a small change in thinking, but it's an important one,\" Grandner added.",
+          "zh": "“这听起来也许只是想法上的一个小改变，但却是一个重要的改变。”格兰德纳补充道。",
+          "words": []
         }
       ],
       "questions": [

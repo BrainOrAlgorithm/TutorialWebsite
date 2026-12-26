@@ -907,13 +907,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "When & Where: Every Saturday in April, 10:00 a.m.–4:00 p.m.; Uncle Bob's farm, 102 Green Road.",
+          "en": "When & Where · Every Saturday in April, 10:00 a.m.–4:00 p.m. Uncle Bob's farm, 102 Green Road",
           "zh": "时间与地点：四月的每个周六，上午 10:00 至下午 4:00；格林路 102 号鲍勃叔叔的农场。",
           "words": []
         },
         {
           "para": 4,
-          "en": "How much: $24 for an adult and a kid; $5 more for each another person.",
+          "en": "How much · $24 for an adult and a kid · $5 more for each another person",
           "zh": "费用：一名成人和一名儿童 24 美元；每增加一人另加 5 美元。",
           "words": [
             {
@@ -925,7 +925,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "How to join: Bring a parent to the Uncle Bob's office and sign up.",
+          "en": "How to join · Bring a parent to the Uncle Bob's office and sign up (报名).",
           "zh": "报名方式：带一位家长到鲍勃叔叔的办公室报名。",
           "words": [
             {
@@ -937,7 +937,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "What to wear: Jeans and a T-shirt.",
+          "en": "What to wear · Jeans and a T-shirt",
           "zh": "着装要求：牛仔裤和 T 恤衫。",
           "words": [
             {
@@ -1244,14 +1244,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "When I was a little boy, I used to be very quiet. At that time my parents were busy with their work. I had to live with my grandparents. It seemed that nobody cared much about me.",
-          "zh": "我小时候非常安静。那时父母忙于工作，我只得和祖父母住在一起，似乎没人太在意我。",
+          "en": "When I was a little boy, I used to be very quiet.",
+          "zh": "我小时候非常安静。",
           "words": [
             {
               "w": "used to be",
               "pos": "phr.",
               "zh": "过去常常是"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "At that time my parents were busy with their work. I had to live with my grandparents. It seemed that nobody cared much about me.",
+          "zh": "那时父母忙于工作，我只得和祖父母住在一起，似乎没人太在意我。",
+          "words": [
             {
               "w": "be busy with",
               "pos": "phr.",
@@ -1266,8 +1273,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "One day, a friend of mine, Martin, came in with a nice new watch. It was shiny brightly in the sun and I knew I wanted it. I took it out of Martin's pocket.",
-          "zh": "一天，我的朋友马丁戴着一块漂亮的新手表进来。它在阳光下闪闪发亮，我心里很想要，便从马丁口袋里拿走了它。",
+          "en": "One day, a friend of mine, Martin, came in with a nice new watch.",
+          "zh": "一天，我的朋友马丁戴着一块漂亮的新手表进来。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "It was shiny brightly in the sun and I knew I wanted it. I took it out of Martin's pocket.",
+          "zh": "它在阳光下闪闪发亮，我心里很想要，便从马丁口袋里拿走了它。",
           "words": [
             {
               "w": "shiny",
@@ -1283,8 +1296,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Shortly later, Martin noticed that his watch was missing and immediately told you about it. You told the class that whoever took it, he should return it. I didn't give it back.",
-          "zh": "没过多久，马丁发现手表不见了，立刻告诉了您。您对全班说不管谁拿了都应该归还，但我没有交出来。",
+          "en": "Shortly later, Martin noticed that his watch was missing and immediately told you about it.",
+          "zh": "没过多久，马丁发现手表不见了，立刻告诉了您。",
           "words": [
             {
               "w": "missing",
@@ -1295,7 +1308,14 @@ window.JINAN_PAPERS.push({
               "w": "immediately",
               "pos": "adv.",
               "zh": "立刻"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "You told the class that whoever took it, he should return it. I didn't give it back.",
+          "zh": "您对全班说不管谁拿了都应该归还，但我没有交出来。",
+          "words": [
             {
               "w": "whoever",
               "pos": "pron.",
@@ -1305,8 +1325,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "You closed the door and told us all to stand up and form a circle. You were going to search our pockets. However, you asked us to close our eyes because you would only look for his watch if we all had our eyes closed.",
-          "zh": "您关上门，叫我们全部起立围成一个圈，准备搜大家的口袋。然而您要求我们闭上眼睛，因为只有大家都闭上眼，您才会去找那块手表。",
+          "en": "You closed the door and told us all to stand up and form a circle. You were going to search our pockets.",
+          "zh": "您关上门，叫我们全部起立围成一个圈，准备搜大家的口袋。",
           "words": [
             {
               "w": "form a circle",
@@ -1321,9 +1341,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 5,
+          "en": "However, you asked us to close our eyes because you would only look for his watch if we all had our eyes closed.",
+          "zh": "然而您要求我们闭上眼睛，因为只有大家都闭上眼，您才会去找那块手表。",
+          "words": []
+        },
+        {
           "para": 6,
-          "en": "You searched my pocket and found the watch there. You kept searching everyone's pockets and when you were done, you said, \"We have the watch.\" You never said who took the watch to save my dignity forever.",
-          "zh": "您搜到我口袋并找到了手表，但您依然搜完了每个人的口袋，结束后才说“手表找到了”。您从未说出是谁拿的，永远保住了我的尊严。",
+          "en": "You searched my pocket and found the watch there. You kept searching everyone's pockets and when you were done, you said, \"We have the watch.\"",
+          "zh": "您搜到我口袋并找到了手表，但您依然搜完了每个人的口袋，结束后才说“手表找到了”。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "You never said who took the watch to save my dignity (尊严) forever.",
+          "zh": "您从未说出是谁拿的，永远保住了我的尊严。",
           "words": [
             {
               "w": "dignity",
@@ -1334,20 +1366,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "But it was the greatest shame of my life. You never said anything. You never shouted at me or took me aside to give me a lesson. I received your message clearly.",
-          "zh": "可那是我一生中最大的羞愧。您什么都没说，没吼我，也没把我拉到一旁训斥。我清清楚楚地领会了您的用意。",
+          "en": "But it was the greatest shame of my life.",
+          "zh": "可那是我一生中最大的羞愧。",
           "words": [
             {
               "w": "shame",
               "pos": "n.",
               "zh": "羞愧"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "You never said anything. You never shouted at me or took me aside to give me a lesson.",
+          "zh": "您什么都没说，没吼我，也没把我拉到一旁训斥。",
+          "words": [
             {
               "w": "take sb. aside",
               "pos": "phr.",
               "zh": "把某人拉到一旁"
             }
           ]
+        },
+        {
+          "para": 6,
+          "en": "I received your message clearly.",
+          "zh": "我清清楚楚地领会了您的用意。",
+          "words": []
         },
         {
           "para": 7,
@@ -1654,7 +1699,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "The research was published in the journal *Ecology*.",
+          "en": "The research was published in the journal Ecology.",
           "zh": "这项研究发表在《生态学》期刊上。",
           "words": [
             {
@@ -2393,7 +2438,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "**<u>Intrigued</u>** by the mystery, Justman's journey with the Shu Road system began in 2001.",
+          "en": "<u>Intrigued</u> by the mystery, Justman's journey with the Shu Road system began in 2001.",
           "zh": "被这份神秘深深吸引，贾和普与古蜀道的情缘始于 2001 年。",
           "words": [
             {
@@ -2446,7 +2491,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "In 2007, Justman published her book, *Guide to Hiking China's Old Road to Shu*.",
+          "en": "In 2007, Justman published her book, Guide to Hiking China's Old Road to Shu.",
           "zh": "2007 年，贾和普出版了著作《中国古蜀道徒步指南》。",
           "words": [
             {
@@ -2955,8 +3000,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "____41____ They make models of their old homes where they grew up.",
-          "zh": "【41】他们把自己成长过的老房子做成微缩模型。",
+          "en": "[[41|But for some, they choose to remember it in another way.]]",
+          "zh": "但对一些人来说，他们选择用另一种方式来铭记它。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "They make models of their old homes where they grew up.",
+          "zh": "他们把自己成长过的老房子做成微缩模型。",
           "words": [
             {
               "w": "grow up",
@@ -3032,8 +3083,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "____42____",
-          "zh": "【42】",
+          "en": "[[42|Today, he has over 200,000 followers online.]]",
+          "zh": "如今，他在网上拥有超过 20 万粉丝。",
           "words": []
         },
         {
@@ -3079,8 +3130,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "____43____ He can spend the whole week studying one building, trying to understand the story, shapes and colors.",
-          "zh": "【43】他会花整整一周研究一座建筑，努力体悟它的故事、形制与色彩。",
+          "en": "[[43|He often visits the villages to take a closer look at the details.]]",
+          "zh": "他经常走访村庄，更仔细地观察细节。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "He can spend the whole week studying one building, trying to understand the story, shapes and colors.",
+          "zh": "他会花整整一周研究一座建筑，努力体悟它的故事、形制与色彩。",
           "words": [
             {
               "w": "shape",
@@ -3103,8 +3160,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "____44____\" Du says.",
-          "zh": "【44】”杜毅说。",
+          "en": "[[44|If they are good, the work will come to life.]]",
+          "zh": "如果细节做得好，作品就会栩栩如生。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "\" Du says.",
+          "zh": "”杜毅说。",
           "words": []
         },
         {
@@ -3133,8 +3196,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "____45____ Twigs (细枝) became swords, old cloth turned into kites, and empty cans transformed into little cars.",
-          "zh": "【45】细枝变成宝剑，旧布化作风筝，空罐头变成小汽车。",
+          "en": "[[45|Grandfather taught me how to make toys from things around us.]]",
+          "zh": "爷爷曾教我用身边的东西做玩具。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Twigs (细枝) became swords, old cloth turned into kites, and empty cans transformed into little cars.",
+          "zh": "细枝变成宝剑，旧布化作风筝，空罐头变成小汽车。",
           "words": [
             {
               "w": "twig",
@@ -3730,7 +3799,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "My body began to ____51____, and my heart was beating so loudly that as if it was going to jump out of my chest.",
+          "en": "My body began to [[51|shake]], and my heart was beating so loudly that as if it was going to jump out of my chest.",
           "zh": "我的身体开始发抖，心跳剧烈得仿佛要跳出胸膛。",
           "words": [
             {
@@ -3747,7 +3816,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "____52____ many years have passed, I still recall the day I visited the zoo ____53____ a child.",
+          "en": "[[52|Although]] many years have passed, I still recall the day I visited the zoo [[53|as]] a child.",
           "zh": "尽管许多年过去了，我依然记得小时候去动物园的那一天。",
           "words": [
             {
@@ -3759,7 +3828,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "One zookeeper was holding a python (蟒蛇) and ____54____ people to take pictures with it.",
+          "en": "One zookeeper was holding a python (蟒蛇) and [[54|inviting]] people to take pictures with it.",
           "zh": "一位饲养员正抱着一条蟒蛇，邀请游客和它合影。",
           "words": [
             {
@@ -3781,7 +3850,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "It never ____55____ my mind that he would drop the snake on me.",
+          "en": "It never [[55|crossed]] my mind that he would drop the snake on me.",
           "zh": "我从未想过他会把蛇放到我身上。",
           "words": [
             {
@@ -3805,7 +3874,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The large, long animal was ____56____ but felt like a burning fire.",
+          "en": "The large, long animal was [[56|cold]] but felt like a burning fire.",
           "zh": "这条又大又长的动物冰凉凉的，却感觉像一团燃烧的火焰。",
           "words": [
             {
@@ -3829,7 +3898,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "I didn't know ____57____ to do then.",
+          "en": "I didn't know [[57|what]] to do then.",
           "zh": "那时我完全不知道该怎么办。",
           "words": [
             {
@@ -3853,7 +3922,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "____58____, most of them eat mice and birds.",
+          "en": "[[58|Generally]], most of them eat mice and birds.",
           "zh": "一般来说，它们大多吃老鼠和鸟类。",
           "words": [
             {
@@ -3877,7 +3946,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Scientists say we're born with a ____59____ of snakes.",
+          "en": "Scientists say we're born with a [[59|fear]] of snakes.",
           "zh": "科学家说我们天生就对蛇心怀恐惧。",
           "words": [
             {
@@ -3889,7 +3958,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "And my ____60____ prove (证实) it.",
+          "en": "And my [[60|experiences]] prove (证实) it.",
           "zh": "而我的亲身经历证实了这一点。",
           "words": [
             {
@@ -3923,7 +3992,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "It stared at ____61____.",
+          "en": "It stared at [[61|me]].",
           "zh": "它死死盯着我。",
           "words": [
             {
@@ -3947,7 +4016,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Although I had never seen a snake ____62____ before, I could tell that it was an unfriendly animal that I should stay away from.",
+          "en": "Although I had never seen a snake [[62|in person]] before, I could tell that it was an unfriendly animal that I should stay away from.",
           "zh": "虽然以前从未亲眼见过蛇，但我一眼就能看出那是一种我该远离的不友善动物。",
           "words": [
             {
@@ -3964,7 +4033,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Snakes are often seen a symbol of evil in many cultures, but they aren't always ____63____ to humans.",
+          "en": "Snakes are often seen a symbol of evil in many cultures, but they aren't always [[63|harmful]] to humans.",
           "zh": "蛇在许多文化中常被视为邪恶的象征，但它们对人类并不总是有害的。",
           "words": [
             {
@@ -3981,7 +4050,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "After I calmed down, I smiled at the ____64____ as the python slowly moved over my arms.",
+          "en": "After I calmed down, I smiled at the [[64|camera]] as the python slowly moved over my arms.",
           "zh": "冷静下来后，当蟒蛇缓缓爬过我的手臂时，我对着镜头露出了微笑。",
           "words": [
             {
@@ -3993,7 +4062,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "My parents took a photo of me with the snake on my shoulders, showing that what we fear may not be as ____65____ as it seems.",
+          "en": "My parents took a photo of me with the snake on my shoulders, showing that what we fear may not be as [[65|bad]] as it seems.",
           "zh": "父母拍下了我肩扛蟒蛇的照片，这说明我们所恐惧的事物也许并不像看上去那么糟糕。",
           "words": [
             {
@@ -4690,7 +4759,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "So he expected that his university gift would be even (66)______ (big).",
+          "en": "So he expected that his university gift would be even [[66|bigger]].",
           "zh": "因此他期待大学毕业礼物会更贵重、更大件。",
           "words": [
             {
@@ -4744,7 +4813,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "That night, the young man (67)______ (call) into the living room by his father.",
+          "en": "That night, the young man [[67|was called]] into the living room by his father.",
           "zh": "那天晚上，年轻人被父亲叫进了客厅。",
           "words": [
             {
@@ -4756,7 +4825,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"Son, do you know how I would read you stories from your favorite book when you were a little boy?\" the father said, \"Well, it took me a few (68)______ (day) of searching, but I finally found that book.",
+          "en": "\"Son, do you know how I would read you stories from your favorite book when you were a little boy?\" the father said, \"Well, it took me a few [[68|days]] of searching, but I finally found that book.",
           "zh": "“儿子，你还记得小时候我常从你最爱的书里给你读故事吗？”父亲说，“我找了好几天，终于找到了那本书。”",
           "words": [
             {
@@ -4768,7 +4837,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "I (69)______ (get) it cleaned, fixed up and a new cover put on it.",
+          "en": "I [[69|have got]] it cleaned, fixed up and a new cover put on it.",
           "zh": "“我找人把它清理干净、修补好，还换上了新封面。”",
           "words": [
             {
@@ -4791,7 +4860,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "His father had a tear in his eye when he (70)______ (hug) his son.",
+          "en": "His father had a tear in his eye when he [[70|was hugging]] his son.",
           "zh": "父亲拥抱儿子时，眼里噙着泪花。",
           "words": [
             {
@@ -4803,7 +4872,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The young man, who loved his father very much, (71)______ (sudden) felt guilty.",
+          "en": "The young man, who loved his father very much, [[71|suddenly]] felt guilty.",
           "zh": "深爱着父亲的年轻人突然感到一阵愧疚。",
           "words": [
             {
@@ -4820,7 +4889,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "He could see that he was just being greedy (贪婪的) by hoping for (72)______ expensive graduation gift.",
+          "en": "He could see that he was just being greedy (贪婪的) by hoping for [[72|an]] expensive graduation gift.",
           "zh": "他意识到自己期盼昂贵毕业礼物的想法太贪婪了。",
           "words": [
             {
@@ -4862,7 +4931,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Maybe one day I (73)______ (give) it to my son or daughter.\"",
+          "en": "Maybe one day I [[73|will give]] it to my son or daughter.\"",
           "zh": "“也许有一天我会把它送给我的儿子或女儿。”",
           "words": []
         },
@@ -4892,7 +4961,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "His mother said with a smile, \"You know, my favorite story is the last one (74)______ the book.",
+          "en": "His mother said with a smile, \"You know, my favorite story is the last one [[74|of]] the book.",
           "zh": "母亲微笑着说：“你知道吗，我最喜欢的是这本书里的最后一个故事。”",
           "words": []
         },
@@ -4957,7 +5026,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "The lesson he learned that day made him (75)______ (value) it even more.",
+          "en": "The lesson he learned that day made him [[75|value]] it even more.",
           "zh": "那天学到的这一课让他更加珍惜这份礼物。",
           "words": [
             {

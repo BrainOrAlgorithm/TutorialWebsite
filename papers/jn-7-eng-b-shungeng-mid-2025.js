@@ -946,14 +946,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "3. Don't litter. If you break the rule, you'll have to do some cleaning on the farm.",
-          "zh": "3. 不要乱扔垃圾。如果你违反这条规则，就得在农场做清洁。",
+          "en": "3. Don't litter.",
+          "zh": "3. 不要乱扔垃圾。",
           "words": [
             {
               "w": "litter",
               "pos": "v.",
               "zh": "乱扔垃圾"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "If you break the rule, you'll have to do some cleaning on the farm.",
+          "zh": "如果你违反这条规则，就得在农场做清洁。",
+          "words": [
             {
               "w": "break the rule",
               "pos": "phr.",
@@ -963,14 +970,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "4. Do not pick any plants without permission (允许). It's important to respect the farmers.",
-          "zh": "4. 未经允许不要采摘任何植物。尊重农民很重要。",
+          "en": "4. Do not pick any plants without permission (允许).",
+          "zh": "4. 未经允许不要采摘任何植物。",
           "words": [
             {
               "w": "permission",
               "pos": "n.",
               "zh": "允许；许可"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "It's important to respect the farmers.",
+          "zh": "尊重农民很重要。",
+          "words": [
             {
               "w": "respect",
               "pos": "v.",
@@ -1286,14 +1300,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "At night, Ben lies in his bed and thinks, “Don't do this, and don't do that! I don't want any rules. They're terrible!”",
-          "zh": "晚上，本躺在床上想：“别做这个，别做那个！我不要任何规则，它们太讨厌了！”",
+          "en": "At night, Ben lies in his bed and thinks, “Don't do this, and don't do that!",
+          "zh": "晚上，本躺在床上想：“别做这个，别做那个！",
           "words": [
             {
               "w": "lie",
               "pos": "v.",
               "zh": "躺"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I don't want any rules. They're terrible!”",
+          "zh": "我不要任何规则，它们太讨厌了！”",
+          "words": [
             {
               "w": "terrible",
               "pos": "adj.",
@@ -1303,8 +1324,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Suddenly, Ben is in his classroom. The classroom is noisy. Some students are eating. Some are running. But the teachers don't say anything.",
-          "zh": "突然，本置身于自己的教室里。教室里很吵闹，有些学生在吃东西，有些在奔跑，但老师们什么也不说。",
+          "en": "Suddenly, Ben is in his classroom. The classroom is noisy.",
+          "zh": "突然，本置身于自己的教室里。",
           "words": [
             {
               "w": "suddenly",
@@ -1320,14 +1341,26 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "“Ha ha, it's so great!” Ben says. “There are no rules! Now I can go out to play!”",
-          "zh": "“哈哈，太棒了！”本说，“没有规则！现在我可以出去玩了！”",
+          "en": "Some students are eating. Some are running. But the teachers don't say anything.",
+          "zh": "教室里很吵闹，有些学生在吃东西，有些在奔跑，但老师们什么也不说。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "“Ha ha, it's so great!” Ben says. “There are no rules!",
+          "zh": "“哈哈，太棒了！”本说，“没有规则！",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Now I can go out to play!”",
+          "zh": "现在我可以出去玩了！”",
           "words": []
         },
         {
           "para": 5,
-          "en": "Ben goes to the cinema, and his favorite movie is on. But people talk a lot and walk here and there.",
-          "zh": "本去了电影院，正在上映他最喜欢的电影。但人们不停说话、四处走动。",
+          "en": "Ben goes to the cinema, and his favorite movie is on.",
+          "zh": "本去了电影院，正在上映他最喜欢的电影。",
           "words": [
             {
               "w": "be on",
@@ -1338,8 +1371,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Ben can't see or hear the movie well. He asks them to stop, but no one listens because there are no rules.",
-          "zh": "本既看不清也听不清电影。他请大家停下来，但因为没有规则，没有人听他的。",
+          "en": "But people talk a lot and walk here and there.",
+          "zh": "但人们不停说话、四处走动。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Ben can't see or hear the movie well.",
+          "zh": "本既看不清也听不清电影。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "He asks them to stop, but no one listens because there are no rules.",
+          "zh": "他请大家停下来，但因为没有规则，没有人听他的。",
           "words": [
             {
               "w": "no one",
@@ -1350,8 +1395,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Ben goes to the zoo to watch animals. Many people feed food to animals there. Ben feels bad.",
-          "zh": "本去动物园看动物。许多人在那里给动物投喂食物，本心里很难受。",
+          "en": "Ben goes to the zoo to watch animals.",
+          "zh": "本去动物园看动物。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Many people feed food to animals there. Ben feels bad.",
+          "zh": "许多人在那里给动物投喂食物，本心里很难受。",
           "words": [
             {
               "w": "feed ... to ...",
@@ -1362,14 +1413,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Suddenly a bear runs at him. There are no rules in the zoo and someone let it out! Ben is very afraid and he runs away.",
-          "zh": "突然一只熊朝他跑来。动物园没有规则，有人把熊放出来了！本吓坏了，拔腿就跑。",
+          "en": "Suddenly a bear runs at him.",
+          "zh": "突然一只熊朝他跑来。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "There are no rules in the zoo and someone let <u>it</u> out!",
+          "zh": "动物园没有规则，有人把熊放出来了！",
           "words": [
             {
               "w": "let ... out",
               "pos": "phr.",
               "zh": "把……放出来"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Ben is very afraid and he runs away.",
+          "zh": "本吓坏了，拔腿就跑。",
+          "words": [
             {
               "w": "run away",
               "pos": "phr.",
@@ -1644,8 +1708,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Do you know farm animals? Let's get to know some of them together.",
-          "zh": "你了解农场动物吗？让我们一起来认识其中几种吧。",
+          "en": "Do you know farm animals?",
+          "zh": "你了解农场动物吗？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Let's get to know some of them together.",
+          "zh": "让我们一起来认识其中几种吧。",
           "words": [
             {
               "w": "get to know",
@@ -1656,8 +1726,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "People keep pigs on farms for meat. Pigs like to stay in mud (泥) because it helps them to keep cool.",
-          "zh": "人们在农场养猪获取猪肉。猪喜欢待在泥里，因为这有助于它们保持凉爽。",
+          "en": "People keep pigs on farms for meat.",
+          "zh": "人们在农场养猪获取猪肉。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Pigs like to stay in mud (泥) because it helps them to keep cool.",
+          "zh": "猪喜欢待在泥里，因为这有助于它们保持凉爽。",
           "words": [
             {
               "w": "mud",
@@ -1673,8 +1749,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Pigs live in the mud but they are very clean animals. Pigs are smarter than most dogs. They can learn to dance and swim quickly.",
-          "zh": "猪生活在泥里，但它们其实是非常干净的动物。猪比大多数狗更聪明，它们能很快学会跳舞和游泳。",
+          "en": "Pigs live in the mud but they are very clean animals.",
+          "zh": "猪生活在泥里，但它们其实是非常干净的动物。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Pigs are smarter than most dogs. They can learn to dance and swim quickly.",
+          "zh": "猪比大多数狗更聪明，它们能很快学会跳舞和游泳。",
           "words": [
             {
               "w": "smart",
@@ -1690,8 +1772,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "People keep sheep on farms for their meat and milk. Sheep are happy when they live together in a group.",
-          "zh": "人们在农场养绵羊获取肉和奶。绵羊群居生活在一起时很开心。",
+          "en": "People keep sheep on farms for their meat and milk.",
+          "zh": "人们在农场养绵羊获取肉和奶。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Sheep are happy when they live together in a group.",
+          "zh": "绵羊群居生活在一起时很开心。",
           "words": [
             {
               "w": "in a group",
@@ -1714,8 +1802,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Cows give us milk that we buy from the shops. People use milk to make ice cream and other kinds of food.",
-          "zh": "奶牛为我们提供从商店买来的牛奶。人们用牛奶制作冰淇淋和其他各类食品。",
+          "en": "Cows give us milk that we buy from the shops.",
+          "zh": "奶牛为我们提供从商店买来的牛奶。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "People use milk to make ice cream and other kinds of food.",
+          "zh": "人们用牛奶制作冰淇淋和其他各类食品。",
           "words": [
             {
               "w": "other kinds of",
@@ -1726,20 +1820,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Cows like eating grass. They can drink a lot of water in one day.",
-          "zh": "奶牛喜欢吃草。它们一天能喝很多水。",
+          "en": "Cows like eating grass.",
+          "zh": "奶牛喜欢吃草。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "They can drink a lot of water in one day.",
+          "zh": "它们一天能喝很多水。",
           "words": []
         },
         {
           "para": 5,
-          "en": "Horses are working animals that live and work on farms. ______. You can see people ride them in the shows or at the races.",
-          "zh": "马是在农场生活和工作的役用动物。______。你可以在表演或赛马中看到人们骑马。",
+          "en": "Horses are working animals that live and work on farms. ______.",
+          "zh": "马是在农场生活和工作的役用动物。______。",
           "words": [
             {
               "w": "working animal",
               "pos": "n.",
               "zh": "役用动物；工作动物"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "You can see people ride them in the shows or at the races.",
+          "zh": "你可以在表演或赛马中看到人们骑马。",
+          "words": [
             {
               "w": "race",
               "pos": "n.",
@@ -1749,8 +1856,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "People keep chickens on farms for their eggs and meat. A female chicken is called a hen and a male chicken is called a rooster.",
-          "zh": "人们在农场养鸡获取鸡蛋和鸡肉。母鸡叫 hen，公鸡叫 rooster。",
+          "en": "People keep chickens on farms for their eggs and meat.",
+          "zh": "人们在农场养鸡获取鸡蛋和鸡肉。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "A female chicken is called a hen and a male chicken is called a rooster.",
+          "zh": "母鸡叫 hen，公鸡叫 rooster。",
           "words": [
             {
               "w": "female",
@@ -2034,14 +2147,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Do you know that gardening is good for you? Planting seeds (播种) and caring for them can give you fresh vegetables and flowers.",
-          "zh": "你知道园艺对你有好处吗？播种和照料它们可以为你带来新鲜的蔬菜和鲜花。",
+          "en": "Do you know that gardening is good for you?",
+          "zh": "你知道园艺对你有好处吗？",
           "words": [
             {
               "w": "gardening",
               "pos": "n.",
               "zh": "园艺"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Planting seeds (播种) and caring for them can give you fresh vegetables and flowers.",
+          "zh": "播种和照料它们可以为你带来新鲜的蔬菜和鲜花。",
+          "words": [
             {
               "w": "plant seeds",
               "pos": "phr.",
@@ -2056,14 +2176,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "It's also good for your mind. More teenagers get their hands dirty in the garden.",
-          "zh": "它对你的精神也很有益。越来越多的青少年在花园里动手干起园艺活。",
+          "en": "It's also good for your mind.",
+          "zh": "它对你的精神也很有益。",
           "words": [
             {
               "w": "mind",
               "pos": "n.",
               "zh": "头脑；心灵"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "More teenagers <u>get their hands dirty</u> in the garden.",
+          "zh": "越来越多的青少年在花园里动手干起园艺活。",
+          "words": [
             {
               "w": "get one's hands dirty",
               "pos": "phr.",
@@ -2107,8 +2234,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "A study shows that spending a few hours in the garden can cheer you up. After a busy day at school, you'll feel much better planting seeds or watering your plants.",
-          "zh": "一项研究表明，在花园里待上几个小时能让你振奋起来。在学校忙碌一天后，播种或给植物浇水会让你感觉舒服得多。",
+          "en": "A study shows that spending a few hours in the garden can cheer you up.",
+          "zh": "一项研究表明，在花园里待上几个小时能让你振奋起来。",
           "words": [
             {
               "w": "cheer sb. up",
@@ -2116,6 +2243,12 @@ window.JINAN_PAPERS.push({
               "zh": "使某人振奋/开心起来"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "After a busy day at school, you'll feel much better planting seeds or watering your plants.",
+          "zh": "在学校忙碌一天后，播种或给植物浇水会让你感觉舒服得多。",
+          "words": []
         },
         {
           "para": 3,
@@ -2148,14 +2281,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "When we see our plants growing taller or see fresh vegetables coming out, we feel happy. This feeling makes us keep going. And with each day we spend in the garden, a new habit slowly builds.",
-          "zh": "当我们看到植物长得更高或新鲜蔬菜长出来时，我们会感到开心。这种愉悦感促使我们坚持下去。随着每天在花园里度过的时光，一个新习惯就慢慢养成了。",
+          "en": "When we see our plants growing taller or see fresh vegetables coming out, we feel happy.",
+          "zh": "当我们看到植物长得更高或新鲜蔬菜长出来时，我们会感到开心。",
           "words": [
             {
               "w": "come out",
               "pos": "phr.",
               "zh": "长出；显现"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "This feeling makes us keep going.",
+          "zh": "这种愉悦感促使我们坚持下去。",
+          "words": [
             {
               "w": "keep going",
               "pos": "phr.",
@@ -2164,9 +2304,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "And with each day we spend in the garden, a new habit slowly builds.",
+          "zh": "随着每天在花园里度过的时光，一个新习惯就慢慢养成了。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "Gardening isn't just about getting your hands dirty. It's not only a good habit to stay healthy, but also a great way to relax and forget our worries.",
-          "zh": "园艺并不仅仅意味着把手弄脏。它不仅是保持健康的好习惯，也是放松身心、忘却烦恼的绝佳途径。",
+          "en": "Gardening isn't just about getting your hands dirty.",
+          "zh": "园艺并不仅仅意味着把手弄脏。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "It's not only a good habit to stay healthy, but also a great way to relax and forget our worries.",
+          "zh": "它不仅是保持健康的好习惯，也是放松身心、忘却烦恼的绝佳途径。",
           "words": [
             {
               "w": "not only ... but also ...",
@@ -2194,8 +2346,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "So, why not give gardening a try? It will be your new healthy habit.",
-          "zh": "那么，为什么不尝试一下园艺呢？它将成为你全新的健康习惯。",
+          "en": "So, why not give gardening a try?",
+          "zh": "那么，为什么不尝试一下园艺呢？",
           "words": [
             {
               "w": "give ... a try",
@@ -2203,6 +2355,12 @@ window.JINAN_PAPERS.push({
               "zh": "试一试……"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "It will be your new healthy habit.",
+          "zh": "它将成为你全新的健康习惯。",
+          "words": []
         }
       ],
       "handout": {
@@ -2494,8 +2652,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Do you want to eat delicious food in the world? Then do you watch the popular show A Bite of China (舌尖上的中国)?",
-          "zh": "你想品尝世界上的美味佳肴吗？那你看过热门节目《舌尖上的中国》吗？",
+          "en": "Do you want to eat delicious food in the world?",
+          "zh": "你想品尝世界上的美味佳肴吗？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Then do you watch the popular show A Bite of China (舌尖上的中国)?",
+          "zh": "那你看过热门节目《舌尖上的中国》吗？",
           "words": [
             {
               "w": "popular",
@@ -2506,8 +2670,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "[[41|It's a CCTV show about Chinese delicious food.]] Here are some traditional Chinese foods.",
-          "zh": "这是一档关于中国美食的央视节目。下面介绍一些中国传统美食。",
+          "en": "[[41|It's a CCTV show about Chinese delicious food.]]",
+          "zh": "这是一档关于中国美食的央视节目。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Here are some traditional Chinese foods.",
+          "zh": "下面介绍一些中国传统美食。",
           "words": [
             {
               "w": "traditional",
@@ -2518,14 +2688,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "[[42|Noodles are a symbol (象征) of long life in Chinese culture.]] They are part of Chinese birthday celebrations like a birthday cake with candles in many Western countries.",
-          "zh": "面条在中国文化中是长寿的象征。它们是中国人生日庆祝活动的一部分，就像许多西方国家插着蜡烛的生日蛋糕一样。",
+          "en": "[[42|Noodles are a symbol (象征) of long life in Chinese culture.]]",
+          "zh": "面条在中国文化中是长寿的象征。",
           "words": [
             {
               "w": "symbol",
               "pos": "n.",
               "zh": "象征"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "They are part of Chinese birthday celebrations like a birthday cake with candles in many Western countries.",
+          "zh": "它们是中国人生日庆祝活动的一部分，就像许多西方国家插着蜡烛的生日蛋糕一样。",
+          "words": [
             {
               "w": "celebration",
               "pos": "n.",
@@ -2552,14 +2729,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Western people sometimes may be very sorry to see fish on the plate. [[43|But in China the fish is a symbol of richness.]]",
-          "zh": "西方人有时看到盘子里的鱼会觉得很难过。但在中国，鱼是富裕的象征。",
+          "en": "Western people sometimes may be very sorry to see fish on the plate.",
+          "zh": "西方人有时看到盘子里的鱼会觉得很难过。",
           "words": [
             {
               "w": "plate",
               "pos": "n.",
               "zh": "盘子"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "[[43|But in China the fish is a symbol of richness.]]",
+          "zh": "但在中国，鱼是富裕的象征。",
+          "words": [
             {
               "w": "richness",
               "pos": "n.",
@@ -2569,14 +2753,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The fish has a special meaning because the Chinese word for “fish”, “yu”, sounds like the word for richness. [[44|People think that eating fish will help their dreams come true.]]",
-          "zh": "鱼有特殊的寓意，因为中文里的“鱼”和表示富足/有余的词读音相似。人们认为吃鱼有助于梦想成真。",
+          "en": "The fish has a special meaning because the Chinese word for \"fish\", \"yu\", sounds like the word for richness.",
+          "zh": "鱼有特殊的寓意，因为中文里的“鱼”和表示富足/有余的词读音相似。",
           "words": [
             {
               "w": "sound like",
               "pos": "phr.",
               "zh": "听起来像"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "[[44|People think that eating fish will help their dreams come true.]]",
+          "zh": "人们认为吃鱼有助于梦想成真。",
+          "words": [
             {
               "w": "come true",
               "pos": "phr.",
@@ -2586,14 +2777,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "A very popular food during the Dragon Boat Festival is zongzi. [[45|It is made of rice with meat, peanuts (花生) or other delicious food.]]",
-          "zh": "端午节期间非常受欢迎的一种食物是粽子。它由米饭配肉、花生或其他美味食材制成。",
+          "en": "A very popular food during the Dragon Boat Festival is zongzi.",
+          "zh": "端午节期间非常受欢迎的一种食物是粽子。",
           "words": [
             {
               "w": "Dragon Boat Festival",
               "pos": "n.",
               "zh": "端午节"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "[[45|It is made of rice with meat, peanuts (花生) or other delicious food.]]",
+          "zh": "它由米饭配肉、花生或其他美味食材制成。",
+          "words": [
             {
               "w": "be made of",
               "pos": "phr.",
@@ -3101,14 +3299,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "A lot of families keep pets in their houses. Most pets are [[51|small]] animals, such as cats, dogs, fish, birds and so on.",
-          "zh": "许多家庭在家里养宠物。大多数宠物是小动物，例如猫、狗、鱼、鸟等等。",
+          "en": "A lot of families keep pets in their houses.",
+          "zh": "许多家庭在家里养宠物。",
           "words": [
             {
               "w": "keep pets",
               "pos": "phr.",
               "zh": "养宠物"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Most pets are [[51|small]] animals, such as cats, dogs, fish, birds and so on.",
+          "zh": "大多数宠物是小动物，例如猫、狗、鱼、鸟等等。",
+          "words": [
             {
               "w": "such as",
               "pos": "phr.",
@@ -3118,8 +3323,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "One of our favorites is cats. People usually think of them as our family members.",
-          "zh": "我们最喜欢的宠物之一是猫。人们通常把它们看作自己的家庭成员。",
+          "en": "One of our favorites is cats.",
+          "zh": "我们最喜欢的宠物之一是猫。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "People usually think of them as our family members.",
+          "zh": "人们通常把它们看作自己的家庭成员。",
           "words": [
             {
               "w": "think of ... as ...",
@@ -3135,8 +3346,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "We let them wear beautiful clothes, eat nice [[52|food]] and have nice names. We keep [[53|them]] clean every day.",
-          "zh": "我们让它们穿漂亮的衣服，吃美味的食物，起好听的名字。我们每天都让它们保持干净。",
+          "en": "We let them wear beautiful clothes, eat nice [[52|food]] and have nice names.",
+          "zh": "我们让它们穿漂亮的衣服，吃美味的食物，起好听的名字。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "We keep [[53|them]] clean every day.",
+          "zh": "我们每天都让它们保持干净。",
           "words": [
             {
               "w": "keep ... clean",
@@ -3147,8 +3364,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Cats are really cute and beautiful animals, [[54|so]] many people like them. Bing Xin, [[55|a]] great writer (作家) in China, has a very nice white [[56|cat]].",
-          "zh": "猫真的是可爱又漂亮的动物，所以很多人喜欢它们。中国伟大作家冰心就养了一只非常漂亮的白猫。",
+          "en": "Cats are really cute and beautiful animals, [[54|so]] many people like them.",
+          "zh": "猫真的是可爱又漂亮的动物，所以很多人喜欢它们。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Bing Xin, [[55|a]] great writer (作家) in China, has a very nice white [[56|cat]].",
+          "zh": "中国伟大作家冰心就养了一只非常漂亮的白猫。",
           "words": [
             {
               "w": "writer",
@@ -3159,14 +3382,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Bing Xin loves the cat a lot. She is just [[57|like]] a mother to it. She calls it “Mimi” and [[58|always]] looks after it very well.",
-          "zh": "冰心非常喜爱这只猫，对它就像母亲一样。她叫它“咪咪”，并且总是把它照顾得无微不至。",
+          "en": "Bing Xin loves the cat a lot. She is just [[57|like]] a mother to it.",
+          "zh": "冰心非常喜爱这只猫，对它就像母亲一样。",
           "words": [
             {
               "w": "be like",
               "pos": "phr.",
               "zh": "像……一样"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "She calls it \"Mimi\" and [[58|always]] looks after it very well.",
+          "zh": "她叫它“咪咪”，并且总是把它照顾得无微不至。",
+          "words": [
             {
               "w": "look after",
               "pos": "phr.",
@@ -3176,8 +3406,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "When she reads books, she often takes Mimi in her arms. The cat likes being with her, too. You can [[59|see]] Mimi in many of her photos!",
-          "zh": "读书时，她常常把咪咪抱在怀里。小猫也喜欢陪着她。在她的许多照片中你都能看到咪咪！",
+          "en": "When she reads books, she often takes Mimi in her arms.",
+          "zh": "读书时，她常常把咪咪抱在怀里。",
           "words": [
             {
               "w": "take ... in one's arms",
@@ -3187,9 +3417,27 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 4,
+          "en": "The cat likes being with her, too.",
+          "zh": "小猫也喜欢陪着她。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "You can [[59|see]] Mimi in many of her photos!",
+          "zh": "在她的许多照片中你都能看到咪咪！",
+          "words": []
+        },
+        {
           "para": 5,
-          "en": "Bing Xin [[60|writes]] many interesting stories about Mimi. One day, Mimi is lost and she is very worried. She looks for it everywhere.",
-          "zh": "冰心写了许多关于咪咪的有趣故事。有一天咪咪走丢了，她十分焦急，到处寻找它。",
+          "en": "Bing Xin [[60|writes]] many interesting stories about Mimi.",
+          "zh": "冰心写了许多关于咪咪的有趣故事。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "One day, Mimi is lost and she is very worried. She looks for it everywhere.",
+          "zh": "有一天咪咪走丢了，她十分焦急，到处寻找它。",
           "words": [
             {
               "w": "be lost",
@@ -3205,14 +3453,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Luckily (幸运地), she finds it at last. Many people also like Mimi because of these [[61|stories]], and some of them even want to come to see Mimi.",
-          "zh": "幸运的是，她最终找到了它。许多人也因为这些故事而喜欢上了咪咪，其中一些人甚至想来看望咪咪。",
+          "en": "Luckily (幸运地), she finds it at last.",
+          "zh": "幸运的是，她最终找到了它。",
           "words": [
             {
               "w": "at last",
               "pos": "phr.",
               "zh": "终于；最后"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Many people also like Mimi because of these [[61|stories]], and some of them even want to come to see Mimi.",
+          "zh": "许多人也因为这些故事而喜欢上了咪咪，其中一些人甚至想来看望咪咪。",
+          "words": [
             {
               "w": "because of",
               "pos": "phr.",
@@ -3222,8 +3477,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "With Bing Xin's help, Mimi can [[62|live]] a good life. But after she dies, Mimi is never [[63|happy]]. It stays in the writer's room all day. And it doesn't eat or drink. Only some days later, it dies, too.",
-          "zh": "在冰心的照料下，咪咪过着幸福的生活。但冰心离世后，咪咪再也没有快乐过。它整天待在作家的房间里，不吃不喝，没过几天也去世了。",
+          "en": "With Bing Xin's help, Mimi can [[62|live]] a good life.",
+          "zh": "在冰心的照料下，咪咪过着幸福的生活。",
           "words": [
             {
               "w": "live a good life",
@@ -3233,9 +3488,27 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 6,
+          "en": "But after she dies, Mimi is never [[63|happy]].",
+          "zh": "但冰心离世后，咪咪再也没有快乐过。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "It stays in the writer's room all day. And it doesn't eat or drink. Only some days later, it dies, too.",
+          "zh": "它整天待在作家的房间里，不吃不喝，没过几天也去世了。",
+          "words": []
+        },
+        {
           "para": 7,
-          "en": "Animals are [[64|our]] good friends. They can [[65|bring]] us happiness (快乐) and make our life colorful. We should love them and let them go into our life.",
-          "zh": "动物是我们的好朋友。它们能为我们带来快乐，让我们的生活丰富多彩。我们应该爱护它们，让它们走进我们的生活。",
+          "en": "Animals are [[64|our]] good friends.",
+          "zh": "动物是我们的好朋友。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "They can [[65|bring]] us happiness (快乐) and make our life colorful.",
+          "zh": "它们能为我们带来快乐，让我们的生活丰富多彩。",
           "words": [
             {
               "w": "bring sb. sth.",
@@ -3248,6 +3521,12 @@ window.JINAN_PAPERS.push({
               "zh": "丰富多彩的"
             }
           ]
+        },
+        {
+          "para": 7,
+          "en": "We should love them and let them go into our life.",
+          "zh": "我们应该爱护它们，让它们走进我们的生活。",
+          "words": []
         }
       ],
       "handout": {
@@ -3922,8 +4201,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Hi, my name is Danielle. My favorite [[66|animals]] (animal) are rabbits and I have a pet rabbit, Guus.",
-          "zh": "嗨，我叫达妮埃尔。我最喜欢的动物是兔子，我有一只宠物兔叫 Guus。",
+          "en": "Hi, my name is Danielle.",
+          "zh": "嗨，我叫达妮埃尔。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "My favorite [[66|animals]] (animal) are rabbits and I have a pet rabbit, Guus.",
+          "zh": "我最喜欢的动物是兔子，我有一只宠物兔叫 Guus。",
           "words": [
             {
               "w": "pet rabbit",
@@ -3934,8 +4219,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "He is 3 years old. He looks really big and he is heavy. Guus is not afraid of people like other rabbits.",
-          "zh": "他 3 岁了。他看起来很大，体重也不轻。Guus 不像其他兔子那样害怕人。",
+          "en": "He is 3 years old.",
+          "zh": "他 3 岁了。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "He looks really big and he is heavy.",
+          "zh": "他看起来很大，体重也不轻。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Guus is not afraid of people like other rabbits.",
+          "zh": "Guus 不像其他兔子那样害怕人。",
           "words": [
             {
               "w": "be afraid of",
@@ -3946,14 +4243,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "He is cute and [[67|friendly]] (friend). So many people stop to play with Guus when I take [[68|a]] walk with him.",
-          "zh": "他又可爱又友好。所以当我带他散步时，许多人会停下来和 Guus 玩。",
+          "en": "He is cute and [[67|friendly]] (friend).",
+          "zh": "他又可爱又友好。",
           "words": [
             {
               "w": "friendly",
               "pos": "adj.",
               "zh": "友好的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "So many people stop to play with Guus when I take [[68|a]] walk with him.",
+          "zh": "所以当我带他散步时，许多人会停下来和 Guus 玩。",
+          "words": [
             {
               "w": "take a walk",
               "pos": "phr.",
@@ -3963,8 +4267,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "It's not difficult to take care [[69|of]] Guus. Every morning he goes out and plays. Then he comes back and has breakfast with me.",
-          "zh": "照顾 Guus 并不难。每天早上他都出去玩耍，然后回来和我一起吃早餐。",
+          "en": "It's not difficult to take care [[69|of]] Guus.",
+          "zh": "照顾 Guus 并不难。",
           "words": [
             {
               "w": "take care of",
@@ -3975,8 +4279,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "I only need to clean [[70|his]] (he) place on weekends. Sometimes I play with him.",
-          "zh": "我只需要在周末清理他的小窝。有时我会和他一起玩。",
+          "en": "Every morning he goes out and plays. Then he comes back and has breakfast with me.",
+          "zh": "每天早上他都出去玩耍，然后回来和我一起吃早餐。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "I only need to clean [[70|his]] (he) place on weekends.",
+          "zh": "我只需要在周末清理他的小窝。",
           "words": [
             {
               "w": "on weekends",
@@ -3987,8 +4297,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Guus does well in many games, [[71|so]] I think he is smart. Guus' legs are short, but he can [[72|run]] (run) quickly.",
-          "zh": "Guus 擅长很多游戏，所以我觉得他很聪明。Guus 的腿很短，但他能跑得很快。",
+          "en": "Sometimes I play with him.",
+          "zh": "有时我会和他一起玩。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Guus does well in many games, [[71|so]] I think he is smart.",
+          "zh": "Guus 擅长很多游戏，所以我觉得他很聪明。",
           "words": [
             {
               "w": "do well in",
@@ -3999,8 +4315,26 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Now, he is sleeping in my room. There are also two lovely cats at my home. Guus always runs after them, just [[73|for]] fun. The cats like to play with him, too.",
-          "zh": "现在他正在我的房间里睡觉。我家还有两只可爱的猫。Guus 总是追着它们跑，只是为了好玩。猫咪们也很喜欢和他玩。",
+          "en": "Guus' legs are short, but he can [[72|run]] (run) quickly.",
+          "zh": "Guus 的腿很短，但他能跑得很快。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Now, he is sleeping in my room.",
+          "zh": "现在他正在我的房间里睡觉。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "There are also two lovely cats at my home.",
+          "zh": "我家还有两只可爱的猫。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Guus always runs after them, just [[73|for]] fun.",
+          "zh": "Guus 总是追着它们跑，只是为了好玩。",
           "words": [
             {
               "w": "run after",
@@ -4015,9 +4349,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "The cats like to play with him, too.",
+          "zh": "猫咪们也很喜欢和他玩。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "It's easy for me [[74|to forget]] (forget) the bad things when my pets stay with me. I love [[75|them]] (they) very much.",
-          "zh": "当宠物陪伴在我身边时，我很容易忘记烦恼的事。我非常爱它们。",
+          "en": "It's easy for me [[74|to forget]] (forget) the bad things when my pets stay with me.",
+          "zh": "当宠物陪伴在我身边时，我很容易忘记烦恼的事。",
           "words": [
             {
               "w": "forget",
@@ -4025,6 +4365,12 @@ window.JINAN_PAPERS.push({
               "zh": "忘记"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "I love [[75|them]] (they) very much.",
+          "zh": "我非常爱它们。",
+          "words": []
         }
       ],
       "handout": {

@@ -1099,7 +1099,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Our brains are highly skilled at distinguishing the differences in muscle movements.",
+          "en": "Our brains are highly skilled at <u>distinguishing</u> the differences in muscle movements.",
           "zh": "我们的大脑非常擅长分辨肌肉运动的细微差别。",
           "words": [
             {

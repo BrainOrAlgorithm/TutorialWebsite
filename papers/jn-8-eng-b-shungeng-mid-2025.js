@@ -56,8 +56,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "They come from many different places. Some have gone to school, others have not. Some are ill, some are not.",
-          "zh": "他们来自许多不同的地方。有些人上过学，有些人没有。有些人身患疾病，有些人则很健康。",
+          "en": "They come from many different places.",
+          "zh": "他们来自许多不同的地方。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Some have gone to school, others have not.",
+          "zh": "有些人上过学，有些人没有。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Some are ill, some are not.",
+          "zh": "有些人身患疾病，有些人则很健康。",
           "words": [
             {
               "w": "ill",
@@ -68,8 +80,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "In other words, they're all different, but they do have one thing in common: they don't have a good place to live. They need our love most.",
-          "zh": "换句话说，他们各不相同，但他们确实有一个共同点：没有一个像样的住处。他们最需要我们的关爱。",
+          "en": "In other words, they're all different, but they do have one thing in common: they don't have a good place to live.",
+          "zh": "换句话说，他们各不相同，但他们确实有一个共同点：没有一个像样的住处。",
           "words": [
             {
               "w": "in other words",
@@ -82,6 +94,12 @@ window.JINAN_PAPERS.push({
               "zh": "共同；共有"
             }
           ]
+        },
+        {
+          "para": 1,
+          "en": "They need our love most.",
+          "zh": "他们最需要我们的关爱。",
+          "words": []
         },
         {
           "para": 2,
@@ -139,7 +157,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "● Collect food or fruit and take everything to a shelter.",
+          "en": "Collect food or fruit and take everything to a shelter.",
           "zh": "● 收集食物或水果，全部送到收容所。",
           "words": [
             {
@@ -151,19 +169,19 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "● Ask your parents if you can give some of your old clothes to homeless children.",
+          "en": "Ask your parents if you can give some of your old clothes to homeless children.",
           "zh": "● 询问父母是否可以把你的一些旧衣服送给无家可归的孩子。",
           "words": []
         },
         {
           "para": 3,
-          "en": "● Collect toys from your friends for homeless kids.",
+          "en": "Collect toys from your friends for homeless kids.",
           "zh": "● 向朋友们募集玩具送给无家可归的孩子们。",
           "words": []
         },
         {
           "para": 3,
-          "en": "● Have a bake sale and give away the money you make to a shelter.",
+          "en": "Have a bake sale and give away the money you make to a shelter.",
           "zh": "● 举办烘焙义卖活动，并把赚到的钱捐赠给收容所。",
           "words": [
             {
@@ -180,8 +198,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "● If you're old enough, volunteer to help at a homeless shelter. You can read, help with homework or just play games with children.",
-          "zh": "● 如果你年龄足够大，可以去收容所做志愿者。你可以陪孩子们读书、辅导作业，或者只是和他们一起做游戏。",
+          "en": "If you're old enough, volunteer to help at a homeless shelter.",
+          "zh": "● 如果你年龄足够大，可以去收容所做志愿者。",
           "words": [
             {
               "w": "volunteer",
@@ -189,6 +207,12 @@ window.JINAN_PAPERS.push({
               "zh": "自愿做；做志愿者"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "You can read, help with homework or just play games with children.",
+          "zh": "你可以陪孩子们读书、辅导作业，或者只是和他们一起做游戏。",
+          "words": []
         }
       ],
       "questions": [
@@ -488,8 +512,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "In fact, no children really enjoy being looked after by their parents all the time. No parents would be happy to know that.",
-          "zh": "事实上，没有哪个孩子真的喜欢一直被父母无微不至地照管。没有父母会乐意听到这一点。",
+          "en": "In fact, no children really enjoy being looked after by their parents all the time.",
+          "zh": "事实上，没有哪个孩子真的喜欢一直被父母无微不至地照管。",
           "words": [
             {
               "w": "in fact",
@@ -502,6 +526,12 @@ window.JINAN_PAPERS.push({
               "zh": "照顾"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "No parents would be happy to know that.",
+          "zh": "没有父母会乐意听到这一点。",
+          "words": []
         },
         {
           "para": 3,
@@ -529,7 +559,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Too much care spoils their fun and independence when they are growing up.",
+          "en": "Too much care <u>spoils</u> their fun and independence when they are growing up.",
           "zh": "过多的关爱会破坏他们成长过程中的乐趣与独立性。",
           "words": [
             {
@@ -792,8 +822,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "The taxi stopped for a woman and a baby. She was a foreigner.",
-          "zh": "出租车停下来载了一位女士和一名婴儿。她是一位外国人。",
+          "en": "The taxi stopped for a woman and a baby.",
+          "zh": "出租车停下来载了一位女士和一名婴儿。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "She was a foreigner.",
+          "zh": "她是一位外国人。",
           "words": [
             {
               "w": "foreigner",
@@ -804,7 +840,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "She told the driver to open the boot of the taxi so she could put the baby car in.",
+          "en": "She told the driver to open the <u>boot</u> of the taxi so she could put the baby car in.",
           "zh": "她让司机打开出租车的后备箱，好把婴儿推车放进去。",
           "words": [
             {
@@ -821,8 +857,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Then she got into the taxi with the baby in her arms. \"Take me to the Bank of China Building, please,\" she said.",
-          "zh": "然后她抱着婴儿上了车。“请送我去中银大厦。”她说。",
+          "en": "Then she got into the taxi with the baby in her arms.",
+          "zh": "然后她抱着婴儿上了车。",
           "words": [
             {
               "w": "in one's arms",
@@ -833,8 +869,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "The driver, Mr. Chen, knew some English. He drove them to the Central. During the ride the woman and the baby were very quiet.",
-          "zh": "司机陈师傅懂一些英语，他开车把她们送往中环。乘车途中，这位女士和婴儿都非常安静。",
+          "en": "\"Take me to the Bank of China Building, please,\" she said.",
+          "zh": "“请送我去中银大厦。”她说。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "The driver, Mr. Chen, knew some English. He drove them to the Central.",
+          "zh": "司机陈师傅懂一些英语，他开车把她们送往中环。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "During the ride the woman and the baby were very quiet.",
+          "zh": "乘车途中，这位女士和婴儿都非常安静。",
           "words": [
             {
               "w": "during",
@@ -862,8 +910,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "She went to the back of the taxi. The driver waited for her to take out the baby car and close the boot again. Then he drove off.",
-          "zh": "她走到车尾。司机等她取出婴儿推车并重新关上后备箱后，便开车驶离了。",
+          "en": "She went to the back of the taxi.",
+          "zh": "她走到车尾。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "The driver waited for her to take out the baby car and close the boot again. Then he drove off.",
+          "zh": "司机等她取出婴儿推车并重新关上后备箱后，便开车驶离了。",
           "words": [
             {
               "w": "drive off",
@@ -874,8 +928,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "After a while, a man standing in Garden Road stopped Mr. Chen's car. When he wanted to get into the taxi, he saw a baby sleeping peacefully at the back.",
-          "zh": "过了一会儿，一名站在花园道的男子拦下了陈师傅的车。当他准备上车时，看见后座上有一个婴儿正在安详地熟睡。",
+          "en": "After a while, a man standing in Garden Road stopped Mr. Chen's car.",
+          "zh": "过了一会儿，一名站在花园道的男子拦下了陈师傅的车。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "When he wanted to get into the taxi, he saw a baby sleeping peacefully at the back.",
+          "zh": "当他准备上车时，看见后座上有一个婴儿正在安详地熟睡。",
           "words": [
             {
               "w": "peacefully",
@@ -886,8 +946,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"You have already got a passenger!\" he said. Mr. Chen checked and saw the foreign woman's baby was still in his car.",
-          "zh": "“你车上已经有乘客了！”他说。陈师傅一看，发现那位外国女士的婴儿竟然还在车里。",
+          "en": "\"You have already got a passenger!\" he said.",
+          "zh": "“你车上已经有乘客了！”他说。",
           "words": [
             {
               "w": "passenger",
@@ -895,6 +955,12 @@ window.JINAN_PAPERS.push({
               "zh": "乘客"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "Mr. Chen checked and saw the foreign woman's baby was still in his car.",
+          "zh": "陈师傅一看，发现那位外国女士的婴儿竟然还在车里。",
+          "words": []
         },
         {
           "para": 3,
@@ -922,20 +988,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "A woman police officer picked up the baby girl and took care of her. Her mother had reported losing her earlier. After an hour she came to the police station to get the baby back.",
-          "zh": "一位女警官抱起女婴照料起来。孩子的母亲早些时候已经报了案。一小时后，她来到警察局把孩子领了回去。",
+          "en": "A woman police officer picked up the baby girl and took care of her.",
+          "zh": "一位女警官抱起女婴照料起来。",
           "words": [
             {
               "w": "pick up",
               "pos": "phr.",
               "zh": "抱起；捡起"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Her mother had reported losing her earlier.",
+          "zh": "孩子的母亲早些时候已经报了案。",
+          "words": [
             {
               "w": "report",
               "pos": "v.",
               "zh": "报告；报案"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "After an hour she came to the police station to get the baby back.",
+          "zh": "一小时后，她来到警察局把孩子领了回去。",
+          "words": []
         }
       ],
       "questions": [
@@ -1162,14 +1241,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "My best friend Larry is exceptionally (极其) small. Although his body is small, Larry is big at heart.",
-          "zh": "我最好的朋友拉里个子极其矮小。虽然他身材娇小，但内心却非常强大。",
+          "en": "My best friend Larry is exceptionally (极其) small.",
+          "zh": "我最好的朋友拉里个子极其矮小。",
           "words": [
             {
               "w": "exceptionally",
               "pos": "adv.",
               "zh": "极其；非常"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Although his body is small, Larry is big at heart.",
+          "zh": "虽然他身材娇小，但内心却非常强大。",
+          "words": [
             {
               "w": "big at heart",
               "pos": "phr.",
@@ -1179,14 +1265,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "When some smart mouth calls him Dopey, Sleepy or Bashful, Larry just laughs. Larry loves sports, especially baseball.",
-          "zh": "当有些爱耍嘴皮子的人叫他“糊涂蛋”“瞌睡虫”或“害羞鬼”时，拉里只是笑一笑。拉里热爱运动，尤其是棒球。",
+          "en": "When some smart mouth calls him Dopey, Sleepy or Bashful, Larry just laughs.",
+          "zh": "当有些爱耍嘴皮子的人叫他“糊涂蛋”“瞌睡虫”或“害羞鬼”时，拉里只是笑一笑。",
           "words": [
             {
               "w": "smart mouth",
               "pos": "phr.",
               "zh": "爱耍嘴皮子的人"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Larry loves sports, especially baseball.",
+          "zh": "拉里热爱运动，尤其是棒球。",
+          "words": [
             {
               "w": "especially",
               "pos": "adv.",
@@ -1196,14 +1289,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "I remember when he first came to try out for our Little League team. The coach (教练) took one look and shook his head.",
-          "zh": "我还记得他第一次来参加我们少年棒球联盟选拔时的情景。教练只看了一眼就摇了摇头。",
+          "en": "I remember when he first came to try out for our Little League team.",
+          "zh": "我还记得他第一次来参加我们少年棒球联盟选拔时的情景。",
           "words": [
             {
               "w": "try out for",
               "pos": "phr.",
               "zh": "参加……选拔"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "The coach (教练) took one look and shook his head.",
+          "zh": "教练只看了一眼就摇了摇头。",
+          "words": [
             {
               "w": "coach",
               "pos": "n.",
@@ -1213,8 +1313,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "\"No, I'm sorry, but we need big, strong players, not a batboy (球童)!\" Larry just smiled and said, \"Give me a chance to try out. If you still think I'm a weak player, I'll be the best batboy you have ever had!\"",
-          "zh": "“不行，抱歉，我们需要高大强壮的队员，而不是球童！”拉里只是笑着说：“给我一次试训的机会吧。如果您之后仍然觉得我太弱，我就当您见过的最棒的球童！”",
+          "en": "\"No, I'm sorry, but we need big, strong players, not a batboy (球童)!\" Larry just smiled and said. \"Give me a chance to try out.",
+          "zh": "“不行，抱歉，我们需要高大强壮的队员，而不是球童！”拉里只是笑着说：“给我一次试训的机会吧。",
           "words": [
             {
               "w": "batboy",
@@ -1227,6 +1327,12 @@ window.JINAN_PAPERS.push({
               "zh": "机会"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "If you still think I'm a weak player, I'll be the best batboy you have ever had!\"",
+          "zh": "如果您之后仍然觉得我太弱，我就当您见过的最棒的球童！”",
+          "words": []
         },
         {
           "para": 2,
@@ -1247,8 +1353,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "We had a winning season, and yesterday was our final game. We were tied (打成平手) with the Comets for the championship (冠军).",
-          "zh": "我们迎来了一个胜率颇高的赛季，昨天就是决赛。我们和彗星队在冠军争夺战中打成了平手。",
+          "en": "We had a winning season, and yesterday was our final game.",
+          "zh": "我们迎来了一个胜率颇高的赛季，昨天就是决赛。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "We were tied (打成平手) with the Comets for the championship (冠军).",
+          "zh": "我们和彗星队在冠军争夺战中打成了平手。",
           "words": [
             {
               "w": "be tied with",
@@ -1281,8 +1393,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "I heard him and jumped up, ready to give Matt a punch (拳击), when Larry stepped between us. \"Cut it out!\" he yelled, pushing me away from Matt. \"I can fight for myself.\"",
-          "zh": "我听见后跳了起来，准备给马特一拳，这时拉里站到了我们中间。“住手！”他大喊着把我推离马特，“我能靠自己迎战。”",
+          "en": "I heard him and jumped up, ready to give Matt a punch (拳击), when Larry stepped between us.",
+          "zh": "我听见后跳了起来，准备给马特一拳，这时拉里站到了我们中间。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "\"Cut it out!\" he yelled, pushing me away from Matt. \"I can fight for myself.\"",
+          "zh": "“住手！”他大喊着把我推离马特，“我能靠自己迎战。”",
           "words": [
             {
               "w": "cut it out",
@@ -1298,14 +1416,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Thanks to Larry, we beat them and became the champion (冠军). We took turns putting Larry on our shoulders and marching (行进) around the field.",
-          "zh": "多亏了拉里，我们打败了他们，夺得了冠军。我们轮流把拉里扛在肩上，绕场行进庆祝。",
+          "en": "Thanks to Larry, we beat them and became the champion (冠军).",
+          "zh": "多亏了拉里，我们打败了他们，夺得了冠军。",
           "words": [
             {
               "w": "thanks to",
               "pos": "phr.",
               "zh": "多亏了"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "We took turns putting Larry on our shoulders and marching (行进) around the field.",
+          "zh": "我们轮流把拉里扛在肩上，绕场行进庆祝。",
+          "words": [
             {
               "w": "take turns doing",
               "pos": "phr.",
@@ -1315,8 +1440,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "When we passed Matt, Larry said, \"Put me down for a minute.\" He walked over to Matt, with his hand wide open again for the handshake that Matt had refused earlier. \"It was a good game,\" Larry said, \"and you came closer to win it.\"",
-          "zh": "经过马特身旁时，拉里说：“放我下来一下。”他走向马特，再次大大方方地伸出手，去握之前被马特拒绝过的手。“这场比赛打得很精彩，”拉里说，“你们差一点就赢了。”",
+          "en": "When we passed Matt, Larry said, \"Put me down for a minute.\"",
+          "zh": "经过马特身旁时，拉里说：“放我下来一下。”",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "He walked over to Matt, with his hand wide open again for the handshake that Matt had refused earlier.",
+          "zh": "他走向马特，再次大大方方地伸出手，去握之前被马特拒绝过的手。",
           "words": [
             {
               "w": "refuse",
@@ -1331,9 +1462,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 4,
+          "en": "\"It was a good game,\" Larry said, \"and you came closer to win it.\"",
+          "zh": "“这场比赛打得很精彩，”拉里说，“你们差一点就赢了。”",
+          "words": []
+        },
+        {
           "para": 5,
-          "en": "Matt looked at Larry for what seemed like a long time, but finally Matt took Larry's hand and shook it. \"You may be a shrimp,\" he said, \"but you're no chicken. You deserved (值得) to win.\"",
-          "zh": "马特看着拉里似乎过了很久，但最终握住拉里的手摇了摇。“你也许个子像只小虾米，”他说，“但你绝不是懦夫。你们配得上这场胜利。”",
+          "en": "Matt looked at Larry for what seemed like a long time, but finally Matt took Larry's hand and shook it.",
+          "zh": "马特看着拉里似乎过了很久，但最终握住拉里的手摇了摇。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "\"You may be a shrimp,\" he said, \"but you're no chicken.",
+          "zh": "“你也许个子像只小虾米，”他说，“但你绝不是懦夫。",
           "words": [
             {
               "w": "shrimp",
@@ -1344,7 +1487,14 @@ window.JINAN_PAPERS.push({
               "w": "chicken",
               "pos": "n.",
               "zh": "懦夫；胆小鬼"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "You deserved (值得) to win.\"",
+          "zh": "你们配得上这场胜利。”",
+          "words": [
             {
               "w": "deserve",
               "pos": "v.",
@@ -1354,8 +1504,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "I was proud to have Larry as a friend. Like I said, he's really big at heart.",
-          "zh": "我为有拉里这样的朋友感到自豪。正如我所说，他真的内心强大。",
+          "en": "I was proud to have Larry as a friend.",
+          "zh": "我为有拉里这样的朋友感到自豪。",
           "words": [
             {
               "w": "be proud to",
@@ -1363,6 +1513,12 @@ window.JINAN_PAPERS.push({
               "zh": "为……感到自豪"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "Like I said, he's really big at heart.",
+          "zh": "正如我所说，他真的内心强大。",
+          "words": []
         }
       ],
       "questions": [
@@ -1602,14 +1758,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Some people succeed, while others may not. This is because some people own some qualities, which others do not.",
-          "zh": "有些人获得了成功，而另一些人却未必如此。这是因为有些人拥有另一些人不具备的品质。",
+          "en": "Some people succeed, while others may not.",
+          "zh": "有些人获得了成功，而另一些人却未必如此。",
           "words": [
             {
               "w": "succeed",
               "pos": "v.",
               "zh": "成功"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "This is because some people own some qualities, which others do not.",
+          "zh": "这是因为有些人拥有另一些人不具备的品质。",
+          "words": [
             {
               "w": "own",
               "pos": "v.",
@@ -1631,8 +1794,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The first thing you must remember is that in order to succeed, you must be optimistic (乐观的). If you don't expect to win, you will not try as hard as those who do expect to win.",
-          "zh": "你必须记住的第一件事是：为了取得成功，你必须保持乐观。如果你不期待胜利，你就不会像那些期待胜利的人一样拼命努力。",
+          "en": "The first thing you must remember is that in order to succeed, you must be optimistic (乐观的).",
+          "zh": "你必须记住的第一件事是：为了取得成功，你必须保持乐观。",
           "words": [
             {
               "w": "in order to",
@@ -1645,6 +1808,12 @@ window.JINAN_PAPERS.push({
               "zh": "乐观的"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "If you don't expect to win, you will not try as hard as those who do expect to win.",
+          "zh": "如果你不期待胜利，你就不会像那些期待胜利的人一样拼命努力。",
+          "words": []
         },
         {
           "para": 2,
@@ -1712,8 +1881,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Think about some successful people you know. They might be successful with a little creativity, but the most successful people are the most creative ones.",
-          "zh": "想想你所知道的成功人士。拥有一点创造力或许也能成功，但最成功的人往往是最富创造力的人。",
+          "en": "Think about some successful people you know.",
+          "zh": "想想你所知道的成功人士。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "They might be successful with a little creativity, but the most successful people are the most creative ones.",
+          "zh": "拥有一点创造力或许也能成功，但最成功的人往往是最富创造力的人。",
           "words": [
             {
               "w": "creative",
@@ -1742,14 +1917,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "If you want to learn how to set up a successful business, you should read books about people like Bill Gates and Jerry Yang. The two people have achieved amazing success in the areas of business.",
-          "zh": "如果你想学习如何创办一家成功的企业，你应该阅读关于比尔·盖茨和杨致远这类人物的书籍。这两位人士都在商业领域取得了惊人的成就。",
+          "en": "If you want to learn how to set up a successful business, you should read books about people like Bill Gates and Jerry Yang.",
+          "zh": "如果你想学习如何创办一家成功的企业，你应该阅读关于比尔·盖茨和杨致远这类人物的书籍。",
           "words": [
             {
               "w": "set up",
               "pos": "phr.",
               "zh": "创办；建立"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "The two people have achieved amazing success in the areas of business.",
+          "zh": "这两位人士都在商业领域取得了惊人的成就。",
+          "words": [
             {
               "w": "amazing",
               "pos": "adj.",
@@ -1771,14 +1953,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "There is a saying that \"practice makes perfect.\" Practice every day at whatever career you are in, and by doing so, you will see yourself, your business and your self-confidence begin to grow.",
-          "zh": "俗话说“熟能生巧”。无论你从事什么职业，都要坚持每天练习，这样做你会看到自己、你的事业和自信心开始成长。",
+          "en": "There is a saying that \"practice makes perfect.\"",
+          "zh": "俗话说“熟能生巧”。",
           "words": [
             {
               "w": "practice makes perfect",
               "pos": "phr.",
               "zh": "熟能生巧"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Practice every day at whatever career you are in, and by doing so, you will see yourself, your business and your self-confidence begin to grow.",
+          "zh": "无论你从事什么职业，都要坚持每天练习，这样做你会看到自己、你的事业和自信心开始成长。",
+          "words": [
             {
               "w": "self-confidence",
               "pos": "n.",
@@ -1788,14 +1977,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "If you feel confident about what you do, this confidence will make other people believe in you as well. Your team members will be happy to work with you, and your boss will give you more trust.",
-          "zh": "如果你对自己所做的事情充满信心，这份自信也会让别人相信你。你的团队成员会乐于与你共事，你的老板也会给予你更多信任。",
+          "en": "If you feel confident about what you do, this confidence will make other people believe in you as well.",
+          "zh": "如果你对自己所做的事情充满信心，这份自信也会让别人相信你。",
           "words": [
             {
               "w": "believe in",
               "pos": "phr.",
               "zh": "信任；相信"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Your team members will be happy to work with you, and your boss will give you more trust.",
+          "zh": "你的团队成员会乐于与你共事，你的老板也会给予你更多信任。",
+          "words": [
             {
               "w": "trust",
               "pos": "n.",
@@ -1805,14 +2001,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Finally, if you're a successful person, you will be able to look people in the eye and smile confidently. Follow these steps and the success will be waiting for you in the near future.",
-          "zh": "最后，如果你是一个成功的人，你就能直视他人的眼睛并自信微笑。遵循这些步骤，成功就会在不远的将来等待着你。",
+          "en": "Finally, if you're a successful person, you will be able to look people in the eye and smile confidently.",
+          "zh": "最后，如果你是一个成功的人，你就能直视他人的眼睛并自信微笑。",
           "words": [
             {
               "w": "confidently",
               "pos": "adv.",
               "zh": "自信地"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Follow these steps and the success will be waiting for you in the near future.",
+          "zh": "遵循这些步骤，成功就会在不远的将来等待着你。",
+          "words": [
             {
               "w": "in the near future",
               "pos": "phr.",
@@ -2299,8 +2502,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Steven lost an arm after a traffic accident years ago. On that day, he was [[51|hit]] by a car badly.",
-          "zh": "多年前，史蒂文在一场交通事故后失去了一只手臂。那天，他被一辆汽车狠狠撞倒。",
+          "en": "Steven lost an arm after a traffic accident years ago.",
+          "zh": "多年前，史蒂文在一场交通事故后失去了一只手臂。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "On that day, he was [[51|hit]] by a car badly.",
+          "zh": "那天，他被一辆汽车狠狠撞倒。",
           "words": [
             {
               "w": "hit",
@@ -2316,8 +2525,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "His left arm bone (骨头) was smashed (撞碎). \"I can't feel my hand!\" Steven kept shouting [[52|when]] he woke up in the hospital.",
-          "zh": "他的左臂骨头被撞碎了。“我感觉不到我的手了！”史蒂文在医院醒来时不停地呼喊。",
+          "en": "His left arm bone (骨头) was smashed (撞碎).",
+          "zh": "他的左臂骨头被撞碎了。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "\"I can't feel my hand!\"",
+          "zh": "“我感觉不到我的手了！”",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Steven kept shouting [[52|when]] he woke up in the hospital.",
+          "zh": "史蒂文在医院醒来时不停地呼喊。",
           "words": [
             {
               "w": "wake up",
@@ -2328,8 +2549,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "It was the only way he could think of to stop the thing from getting [[53|worse]], though it was no use at all. That was really the hardest time for him.",
-          "zh": "这是他当时能想到的阻止情况恶化的唯一办法，尽管根本无济于事。那对他来说确实是最艰难的时期。",
+          "en": "It was the only way he could think of to stop the thing from getting [[53|worse]], though it was no use at all.",
+          "zh": "这是他当时能想到的阻止情况恶化的唯一办法，尽管根本无济于事。",
           "words": [
             {
               "w": "stop ... from doing",
@@ -2344,15 +2565,28 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "That was really the hardest time for him.",
+          "zh": "那对他来说确实是最艰难的时期。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "Life still went on. Steven [[54|spent]] the next two years in the hospital.",
-          "zh": "生活仍在继续。史蒂文在医院里度过了接下来的两年。",
+          "en": "Life still went on.",
+          "zh": "生活仍在继续。",
           "words": [
             {
               "w": "go on",
               "pos": "phr.",
               "zh": "继续"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Steven [[54|spent]] the next two years in the hospital.",
+          "zh": "史蒂文在医院里度过了接下来的两年。",
+          "words": [
             {
               "w": "spend",
               "pos": "v.",
@@ -2362,14 +2596,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "At first, he couldn't even tie his shoes, open a bottle of water or cut his fingernails (指甲) by himself. Later he knew he had to face all the [[55|difficulties]].",
-          "zh": "起初，他甚至连系鞋带、拧开水瓶或自己剪指甲都做不到。后来他明白，自己必须直面所有的困难。",
+          "en": "At first, he couldn't even tie his shoes, open a bottle of water or cut his fingernails (指甲) by himself.",
+          "zh": "起初，他甚至连系鞋带、拧开水瓶或自己剪指甲都做不到。",
           "words": [
             {
               "w": "tie one's shoes",
               "pos": "phr.",
               "zh": "系鞋带"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Later he knew he had to face all the [[55|difficulties]].",
+          "zh": "后来他明白，自己必须直面所有的困难。",
+          "words": [
             {
               "w": "difficulty",
               "pos": "n.",
@@ -2408,8 +2649,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Steven knew [[58|nothing]] about playing the violin and there was no one to ask for help. So, he made [[59|slow]] progress (进步). Then he met Lam, an amateur (业余的) [[60|violinist]].",
-          "zh": "史蒂文对拉小提琴一无所知，也没有人可以请教，因此他进步缓慢。后来，他遇到了业余小提琴手拉姆。",
+          "en": "Steven knew [[58|nothing]] about playing the violin and there was no one to ask for help. So, he made [[59|slow]] progress (进步).",
+          "zh": "史蒂文对拉小提琴一无所知，也没有人可以请教，因此他进步缓慢。",
           "words": [
             {
               "w": "make progress",
@@ -2424,9 +2665,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "Then he met Lam, an amateur (业余的) [[60|violinist]].",
+          "zh": "后来，他遇到了业余小提琴手拉姆。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "Steven became Lam's first student. Then Steven kept practicing playing the violin [[61|with]] the help of Lam.",
-          "zh": "史蒂文成了拉姆的第一个学生。之后，在拉姆的帮助下，史蒂文坚持练习拉小提琴。",
+          "en": "Steven became Lam's first student.",
+          "zh": "史蒂文成了拉姆的第一个学生。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Then Steven kept practicing playing the violin [[61|with]] the help of Lam.",
+          "zh": "之后，在拉姆的帮助下，史蒂文坚持练习拉小提琴。",
           "words": [
             {
               "w": "with the help of",
@@ -2437,14 +2690,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Sometimes he also played [[62|in public]]. When he played on the street, people looked up to [[63|him]].",
-          "zh": "有时他也会在公共场合演奏。当他在街头拉琴时，人们都对他钦佩不已。",
+          "en": "Sometimes he also played [[62|in public]].",
+          "zh": "有时他也会在公共场合演奏。",
           "words": [
             {
               "w": "in public",
               "pos": "phr.",
               "zh": "在公共场合；公开地"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "When he played on the street, people looked up to [[63|him]].",
+          "zh": "当他在街头拉琴时，人们都对他钦佩不已。",
+          "words": [
             {
               "w": "look up to",
               "pos": "phr.",
@@ -2460,8 +2720,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "However, he won't [[65|give up]]. And he will never stop trying different new things in his life.",
-          "zh": "然而，他不会放弃。他将永远不会停止在生活中尝试各种新事物。",
+          "en": "However, he won't [[65|give up]].",
+          "zh": "然而，他不会放弃。",
           "words": [
             {
               "w": "give up",
@@ -2469,6 +2729,12 @@ window.JINAN_PAPERS.push({
               "zh": "放弃"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "And he will never stop trying different new things in his life.",
+          "zh": "他将永远不会停止在生活中尝试各种新事物。",
+          "words": []
         }
       ],
       "questions": [
@@ -3101,8 +3367,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "My name is Sandy. I work in a middle school. It is pleasant for me to plant something in my free time.",
-          "zh": "我叫桑迪，在一所中学工作。在空闲时间种点东西对我来说是一件很愉快的事。",
+          "en": "My name is Sandy. I work in a middle school.",
+          "zh": "我叫桑迪，在一所中学工作。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "It is pleasant for me to plant something in my free time.",
+          "zh": "在空闲时间种点东西对我来说是一件很愉快的事。",
           "words": [
             {
               "w": "pleasant",
@@ -3113,8 +3385,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "At the beginning of the school year, I had [[66|a]] useful idea — what if my students used a classroom garden [[67|to grow]] vegetables for our school lunches? The students could also learn about planting science.",
-          "zh": "学年伊始，我有了一个很有用的主意——如果让我的学生利用教室菜园为学校午餐种植蔬菜会怎么样呢？学生们还能借此学习种植科学。",
+          "en": "At the beginning of the school year, I had [[66|a]] useful idea — what if my students used a classroom garden [[67|to grow]] vegetables for our school lunches?",
+          "zh": "学年伊始，我有了一个很有用的主意——如果让我的学生利用教室菜园为学校午餐种植蔬菜会怎么样呢？",
           "words": [
             {
               "w": "at the beginning of",
@@ -3129,9 +3401,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "The students could also learn about planting science.",
+          "zh": "学生们还能借此学习种植科学。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "I asked my head teacher whether I could start a new plant lab garden or not. I was only in my [[68|second]] year of teaching, but she agreed.",
-          "zh": "我询问校长我是否可以新建一个植物实验菜园。当时我才教书第二年，但她同意了。",
+          "en": "I asked my head teacher whether I could start a new plant lab garden or not.",
+          "zh": "我询问校长我是否可以新建一个植物实验菜园。",
           "words": [
             {
               "w": "whether ... or not",
@@ -3146,15 +3424,28 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "I was only in my [[68|second]] year of teaching, but she agreed.",
+          "zh": "当时我才教书第二年，但她同意了。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "As soon as my students went into the classroom, they got [[69|excited]]. They all wanted to learn how to grow vegetables in this way of indoor gardening called hydroponics (水培).",
-          "zh": "我的学生们一走进教室就兴奋不已。他们都想学习如何用这种叫做“水培”的室内种植方式来种蔬菜。",
+          "en": "As soon as my students went into the classroom, they got [[69|excited]].",
+          "zh": "我的学生们一走进教室就兴奋不已。",
           "words": [
             {
               "w": "as soon as",
               "pos": "conj.",
               "zh": "一……就……"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "They all wanted to learn how to grow vegetables in this way of indoor gardening called hydroponics (水培).",
+          "zh": "他们都想学习如何用这种叫做“水培”的室内种植方式来种蔬菜。",
+          "words": [
             {
               "w": "indoor gardening",
               "pos": "phr.",
@@ -3188,8 +3479,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "[[71|Although]] the students failed for the first time, none of them gave up. They [[72|kept]] on trying until they finally succeeded.",
-          "zh": "尽管学生们第一次失败了，但没有一个人放弃。他们坚持不断尝试，直到最终获得成功。",
+          "en": "[[71|Although]] the students failed for the first time, none of them gave up.",
+          "zh": "尽管学生们第一次失败了，但没有一个人放弃。",
           "words": [
             {
               "w": "fail",
@@ -3204,9 +3495,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 4,
+          "en": "They [[72|kept]] on trying until they finally succeeded.",
+          "zh": "他们坚持不断尝试，直到最终获得成功。",
+          "words": []
+        },
+        {
           "para": 5,
-          "en": "It was interesting for [[73|them]] to watch the vegetables grow everyday. And they all smiled [[74|happily]] when seeing students in other classes eat the vegetables they grew.",
-          "zh": "对他们来说，每天看着蔬菜生长非常有趣。看到其他班的同学吃着自己种的蔬菜时，大家都开心地笑了。",
+          "en": "It was interesting for [[73|them]] to watch the vegetables grow everyday.",
+          "zh": "对他们来说，每天看着蔬菜生长非常有趣。",
           "words": [
             {
               "w": "watch ... do",
@@ -3214,6 +3511,12 @@ window.JINAN_PAPERS.push({
               "zh": "观看……做某事"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "And they all smiled [[74|happily]] when seeing students in other classes eat the vegetables they grew.",
+          "zh": "看到其他班的同学吃着自己种的蔬菜时，大家都开心地笑了。",
+          "words": []
         },
         {
           "para": 6,

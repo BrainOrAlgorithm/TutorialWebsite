@@ -1336,7 +1336,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "They help out the rulers, who become kings because of them.",
+          "en": "They help out the rulers, who become kings because of <u>them</u>.",
           "zh": "它们辅佐统治者，而这些统治者正是凭借它们的帮助才成为了君王。",
           "words": [
             {
@@ -1926,7 +1926,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "As a result, you become more attuned to your environment.",
+          "en": "As a result, you <u>become more attuned to</u> your environment.",
           "zh": "因此，你对周围环境的感知和把握会更敏锐透彻。",
           "words": [
             {
@@ -3689,8 +3689,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"Where are my headphones? You can't just take my things! Or I'll take yours!\"",
-          "zh": "“我的耳机在哪儿？你不能随便拿我的东西！不然我也拿你的！”",
+          "en": "\"Where are my headphones?",
+          "zh": "“我的耳机在哪儿？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "You can't just take my things!",
+          "zh": "你不能随便拿我的东西！",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Or I'll take yours!\"",
+          "zh": "不然我也拿你的！”",
           "words": []
         },
         {
@@ -3783,8 +3795,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "In a calm (平静的) voice, he said, \"I [[63|know]] what I did was bad. I'm sorry, Andy.",
-          "zh": "他用平静的声音说：“我知道我刚才做得不好。对不起，安迪。”",
+          "en": "In a calm (平静的) voice, he said, \"I [[63|know]] what I did was bad.",
+          "zh": "他用平静的声音说：“我知道我刚才做得不好。",
           "words": [
             {
               "w": "calm",
@@ -3792,6 +3804,12 @@ window.JINAN_PAPERS.push({
               "zh": "平静的"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "I'm sorry, Andy.",
+          "zh": "对不起，安迪。”",
+          "words": []
         },
         {
           "para": 5,

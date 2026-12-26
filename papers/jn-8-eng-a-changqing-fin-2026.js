@@ -258,8 +258,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Should friends be different or the same? We asked some people what they thought.",
-          "zh": "朋友应该不同还是相同？我们问了一些人他们的看法。",
+          "en": "Should friends be different or the same?",
+          "zh": "朋友应该不同还是相同？",
           "words": [
             {
               "w": "different",
@@ -272,6 +272,12 @@ window.JINAN_PAPERS.push({
               "zh": "相同的"
             }
           ]
+        },
+        {
+          "para": 1,
+          "en": "We asked some people what they thought.",
+          "zh": "我们问了一些人他们的看法。",
+          "words": []
         },
         {
           "para": 2,
@@ -306,8 +312,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "There are some differences, though I'm smarter than David. He's stronger than me.",
-          "zh": "我们之间也有一些不同，比如我比戴维聪明。他比我强壮。",
+          "en": "There are some differences, though I'm smarter than David.",
+          "zh": "我们之间也有一些不同，比如我比戴维聪明。",
           "words": [
             {
               "w": "difference",
@@ -318,7 +324,14 @@ window.JINAN_PAPERS.push({
               "w": "smart",
               "pos": "adj.",
               "zh": "聪明的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He's stronger than me.",
+          "zh": "他比我强壮。",
+          "words": [
             {
               "w": "strong",
               "pos": "adj.",
@@ -383,8 +396,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "He always beats me at tennis. Also, I'm quieter than he is.",
-          "zh": "他打网球总是赢我。而且，我比他文静。",
+          "en": "He always beats me at tennis.",
+          "zh": "他打网球总是赢我。",
           "words": [
             {
               "w": "beat",
@@ -399,6 +412,12 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "Also, I'm quieter than he is.",
+          "zh": "而且，我比他文静。",
+          "words": []
+        },
+        {
           "para": 4,
           "heading": true,
           "en": "Tilly Smith",
@@ -407,8 +426,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "I don't really care. My best friend is Carol.",
-          "zh": "我其实不太在意。我最好的朋友是卡罗尔。",
+          "en": "I don't really care.",
+          "zh": "我其实不太在意。",
           "words": [
             {
               "w": "care",
@@ -416,6 +435,12 @@ window.JINAN_PAPERS.push({
               "zh": "在意；关心"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "My best friend is Carol.",
+          "zh": "我最好的朋友是卡罗尔。",
+          "words": []
         },
         {
           "para": 4,
@@ -1266,8 +1291,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "This base will be a home for astronauts and scientists. They will live there to study the moon and do experiments.",
-          "zh": "这座基地将成为宇航员和科学家的家园。他们会住在那里研究月球并开展实验。",
+          "en": "This base will be a home for astronauts and scientists.",
+          "zh": "这座基地将成为宇航员和科学家的家园。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "They will live there to study the moon and do experiments.",
+          "zh": "他们会住在那里研究月球并开展实验。",
           "words": [
             {
               "w": "experiment",
@@ -1687,8 +1718,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Red squirrels have lived in the UK for about 10,000 years. But today, only around 160,000 are left.",
-          "zh": "红松鼠已经在英国生活了大约一万年。但如今只剩下大约十六万只。",
+          "en": "Red squirrels have lived in the UK for about 10,000 years.",
+          "zh": "红松鼠已经在英国生活了大约一万年。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "But today, only around 160,000 are left.",
+          "zh": "但如今只剩下大约十六万只。",
           "words": [
             {
               "w": "left",
@@ -1699,8 +1736,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "They used to live in many forests all over the country. Now, they mostly live in northern England and Scotland.",
-          "zh": "它们过去生活在全国各地的许多森林里。现在，它们主要生活在英格兰北部和苏格兰。",
+          "en": "They used to live in many forests all over the country.",
+          "zh": "它们过去生活在全国各地的许多森林里。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Now, they mostly live in northern England and Scotland.",
+          "zh": "现在，它们主要生活在英格兰北部和苏格兰。",
           "words": [
             {
               "w": "mostly",
@@ -1745,8 +1788,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Grey squirrels are bigger than red squirrels. They are better at finding food and taking over places to live.",
-          "zh": "灰松鼠比红松鼠体型更大。它们更擅长寻找食物和抢占栖息地。",
+          "en": "Grey squirrels are bigger than red squirrels.",
+          "zh": "灰松鼠比红松鼠体型更大。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "They are better at finding food and taking over places to live.",
+          "zh": "它们更擅长寻找食物和抢占栖息地。",
           "words": [
             {
               "w": "take over",
@@ -1757,8 +1806,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "They also carry a disease called Squirrelpox. This disease does not hurt grey squirrels, but it is very dangerous to red squirrels.",
-          "zh": "它们还携带一种叫作“松鼠痘”的疾病。这种病不会伤害灰松鼠，但对红松鼠却极其危险。",
+          "en": "They also carry a disease called Squirrelpox.",
+          "zh": "它们还携带一种叫作“松鼠痘”的疾病。",
           "words": [
             {
               "w": "carry",
@@ -1771,6 +1820,12 @@ window.JINAN_PAPERS.push({
               "zh": "疾病"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "This disease does not hurt grey squirrels, but it is very dangerous to red squirrels.",
+          "zh": "这种病不会伤害灰松鼠，但对红松鼠却极其危险。",
+          "words": []
         },
         {
           "para": 4,
@@ -1791,14 +1846,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "It uses artificial intelligence (AI). The tool can distinguish between red and grey squirrels.",
-          "zh": "它运用了人工智能技术。这个工具能够区分红松鼠和灰松鼠。",
+          "en": "It uses artificial intelligence (AI).",
+          "zh": "它运用了人工智能技术。",
           "words": [
             {
               "w": "artificial intelligence",
               "pos": "phr.",
               "zh": "人工智能"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "The tool can <u>distinguish</u> between red and grey squirrels.",
+          "zh": "这个工具能够区分红松鼠和灰松鼠。",
+          "words": [
             {
               "w": "distinguish",
               "pos": "v.",
@@ -1820,8 +1882,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The tool helps red squirrels get to special feeding boxes. They can eat safely there.",
-          "zh": "这个工具帮助红松鼠进入专门的喂食箱。它们可以在那里安全地进食。",
+          "en": "The tool helps red squirrels get to special feeding boxes.",
+          "zh": "这个工具帮助红松鼠进入专门的喂食箱。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "They can eat safely there.",
+          "zh": "它们可以在那里安全地进食。",
           "words": [
             {
               "w": "safely",
@@ -1832,8 +1900,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "For grey squirrels, it gives a different kind of food. The food stops them from having babies.",
-          "zh": "对于灰松鼠，它会提供另一种食物。这种食物能阻止它们繁衍幼崽。",
+          "en": "For grey squirrels, it gives a different kind of food.",
+          "zh": "对于灰松鼠，它会提供另一种食物。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "The food stops them from having babies.",
+          "zh": "这种食物能阻止它们繁衍幼崽。",
           "words": []
         },
         {
@@ -1850,8 +1924,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Scientists believe they can help these special animals. Maybe one day, red squirrels will live in all UK forests again.",
-          "zh": "科学家相信他们能够帮助这些特别的动物。也许有一天，红松鼠会再次生活在全英国的森林里。",
+          "en": "Scientists believe they can help these special animals.",
+          "zh": "科学家相信他们能够帮助这些特别的动物。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Maybe one day, red squirrels will live in all UK forests again.",
+          "zh": "也许有一天，红松鼠会再次生活在全英国的森林里。",
           "words": []
         }
       ]
@@ -2051,8 +2131,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "[[41|But many people don't know how to communicate well.]] Here are some useful tips to improve your communication skills.",
-          "zh": "但许多人不知道如何好好沟通。这里有一些提升沟通技巧的实用建议。",
+          "en": "[[41|But many people don't know how to communicate well.]]",
+          "zh": "但许多人不知道如何好好沟通。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Here are some useful tips to improve your communication skills.",
+          "zh": "这里有一些提升沟通技巧的实用建议。",
           "words": [
             {
               "w": "improve",
@@ -2063,8 +2149,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "First, be a good listener. [[42|It's as important as speaking.]]",
-          "zh": "第一，做一个好的倾听者。它和说话一样重要。",
+          "en": "First, be a good listener.",
+          "zh": "第一，做一个好的倾听者。",
           "words": [
             {
               "w": "listener",
@@ -2072,6 +2158,12 @@ window.JINAN_PAPERS.push({
               "zh": "倾听者；听众"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "[[42|It's as important as speaking.]]",
+          "zh": "它和说话一样重要。",
+          "words": []
         },
         {
           "para": 2,
@@ -2104,8 +2196,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Second, express your ideas clearly. Don't use words that are too hard to understand.",
-          "zh": "第二，清晰地表达你的想法。不要使用太难理解的词语。",
+          "en": "Second, express your ideas clearly.",
+          "zh": "第二，清晰地表达你的想法。",
           "words": [
             {
               "w": "express",
@@ -2113,6 +2205,12 @@ window.JINAN_PAPERS.push({
               "zh": "表达"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "Don't use words that are too hard to understand.",
+          "zh": "不要使用太难理解的词语。",
+          "words": []
         },
         {
           "para": 3,
@@ -2140,8 +2238,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Third, pay attention to your body language. [[44|Body language can say more than words sometimes.]]",
-          "zh": "第三，注意你的肢体语言。肢体语言有时比言语更能说明问题。",
+          "en": "Third, pay attention to your body language.",
+          "zh": "第三，注意你的肢体语言。",
           "words": [
             {
               "w": "pay attention to",
@@ -2154,6 +2252,12 @@ window.JINAN_PAPERS.push({
               "zh": "肢体语言"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "[[44|Body language can say more than words sometimes.]]",
+          "zh": "肢体语言有时比言语更能说明问题。",
+          "words": []
         },
         {
           "para": 4,
@@ -2186,8 +2290,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Always remember to be polite. Everyone has different opinions.",
-          "zh": "始终记得要有礼貌。每个人都有不同的观点。",
+          "en": "Always remember to be polite.",
+          "zh": "始终记得要有礼貌。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Everyone has different opinions.",
+          "zh": "每个人都有不同的观点。",
           "words": [
             {
               "w": "opinion",
@@ -2198,8 +2308,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "When you disagree with someone, don't argue with them loudly. Instead, try to understand their ideas first and then explain yours calmly.",
-          "zh": "当你和别人意见不合时，不要大声争吵。相反，先试着理解对方的想法，再冷静地解释你的看法。",
+          "en": "When you disagree with someone, don't argue with them loudly.",
+          "zh": "当你和别人意见不合时，不要大声争吵。",
           "words": [
             {
               "w": "disagree",
@@ -2210,7 +2320,14 @@ window.JINAN_PAPERS.push({
               "w": "argue",
               "pos": "v.",
               "zh": "争吵；争论"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Instead, try to understand their ideas first and then explain yours calmly.",
+          "zh": "相反，先试着理解对方的想法，再冷静地解释你的看法。",
+          "words": [
             {
               "w": "calmly",
               "pos": "adv.",
@@ -2220,8 +2337,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Communication is not just about talking. [[45|It's about connecting with others.]]",
-          "zh": "沟通不只是说话。它是关于与他人建立联系。",
+          "en": "Communication is not just about talking.",
+          "zh": "沟通不只是说话。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "[[45|It's about connecting with others.]]",
+          "zh": "它是关于与他人建立联系。",
           "words": [
             {
               "w": "connect",
@@ -3216,8 +3339,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "The year of 2026 is the Year of the Horse in the Chinese zodiac (生肖). So what do you know about horses?",
-          "zh": "2026年是中国生肖中的马年。那么你对马了解多少呢？",
+          "en": "The year of 2026 is the Year of the Horse in the Chinese zodiac (生肖).",
+          "zh": "2026年是中国生肖中的马年。",
           "words": [
             {
               "w": "zodiac",
@@ -3225,6 +3348,12 @@ window.JINAN_PAPERS.push({
               "zh": "生肖；黄道十二宫"
             }
           ]
+        },
+        {
+          "para": 1,
+          "en": "So what do you know about horses?",
+          "zh": "那么你对马了解多少呢？",
+          "words": []
         },
         {
           "para": 2,
@@ -3379,14 +3508,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Horses are also social animals and like to live in groups. They can [[60|communicate with]] each other through body language and sounds.",
-          "zh": "马也是群居动物，喜欢成群生活。它们能通过肢体语言和声音彼此交流。",
+          "en": "Horses are also social animals and like to live in groups.",
+          "zh": "马也是群居动物，喜欢成群生活。",
           "words": [
             {
               "w": "social",
               "pos": "adj.",
               "zh": "群居的；社交的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "They can [[60|communicate with]] each other through body language and sounds.",
+          "zh": "它们能通过肢体语言和声音彼此交流。",
+          "words": [
             {
               "w": "communicate with",
               "pos": "phr.",
@@ -3437,8 +3573,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "As the saying goes, \"An old hand is a good guide.\" That means a(n) [[64|old]] horse knows the way back.",
-          "zh": "俗话说：“老手是好向导。”意思就是老马识途。",
+          "en": "As the saying goes, \"An old hand is a good guide.\"",
+          "zh": "俗话说：“老手是好向导。”",
           "words": [
             {
               "w": "saying",
@@ -3451,6 +3587,12 @@ window.JINAN_PAPERS.push({
               "zh": "向导"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "That means a(n) [[64|old]] horse knows the way back.",
+          "zh": "意思就是老马识途。",
+          "words": []
         },
         {
           "para": 6,
@@ -3471,8 +3613,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "They are not only strong and beautiful but also kind and intelligent. It is sure that we can have these friends for more years.",
-          "zh": "它们不仅强壮美丽，而且善良聪明。相信未来很多年我们都能拥有这些好朋友。",
+          "en": "They are not only strong and beautiful but also kind and intelligent.",
+          "zh": "它们不仅强壮美丽，而且善良聪明。",
           "words": [
             {
               "w": "intelligent",
@@ -3480,6 +3622,12 @@ window.JINAN_PAPERS.push({
               "zh": "聪明的；有智慧的"
             }
           ]
+        },
+        {
+          "para": 6,
+          "en": "It is sure that we can have these friends for more years.",
+          "zh": "相信未来很多年我们都能拥有这些好朋友。",
+          "words": []
         }
       ]
     },
@@ -3722,14 +3870,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "It was summertime. The ant and the grasshopper (蟋蟀) were in the farmer's field.",
-          "zh": "那时正值夏季。蚂蚁和蟋蟀在农夫的田地里。",
+          "en": "It was summertime.",
+          "zh": "那时正值夏季。",
           "words": [
             {
               "w": "summertime",
               "pos": "n.",
               "zh": "夏季；夏天"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "The ant and the grasshopper (蟋蟀) were in the farmer's field.",
+          "zh": "蚂蚁和蟋蟀在农夫的田地里。",
+          "words": [
             {
               "w": "field",
               "pos": "n.",
@@ -3739,8 +3894,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "The ant was busy collecting corn. The grasshopper was relaxing in the sun.",
-          "zh": "蚂蚁正忙着收集玉米。蟋蟀则在太阳下悠闲地休息。",
+          "en": "The ant was busy collecting corn.",
+          "zh": "蚂蚁正忙着收集玉米。",
           "words": [
             {
               "w": "collect",
@@ -3753,6 +3908,12 @@ window.JINAN_PAPERS.push({
               "zh": "玉米；谷物"
             }
           ]
+        },
+        {
+          "para": 1,
+          "en": "The grasshopper was relaxing in the sun.",
+          "zh": "蟋蟀则在太阳下悠闲地休息。",
+          "words": []
         },
         {
           "para": 1,
@@ -3773,8 +3934,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "\"No, thanks. I have to take this corn home. I'm preparing [[67|for]] the winter.\"",
-          "zh": "“不了，谢谢。我得把这些玉米搬回家。我正在为冬天做准备。”",
+          "en": "\"No, thanks.",
+          "zh": "“不了，谢谢。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "I have to take this corn home.",
+          "zh": "我得把这些玉米搬回家。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "I'm preparing [[67|for]] the winter.\"",
+          "zh": "我正在为冬天做准备。”",
           "words": [
             {
               "w": "prepare for",
@@ -3820,14 +3993,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"No,\" replied the ant. \"I'm going to get more corn. Why don't you join me? You should [[69|plan]] for the winter.\"",
-          "zh": "“不，”蚂蚁回答说，“我打算去搬更多玉米。你为什么不加入我呢？你应该为冬天做好打算。”",
+          "en": "\"No,\" replied the ant. \"I'm going to get more corn.",
+          "zh": "“不，”蚂蚁回答说，“我打算去搬更多玉米。",
           "words": [
             {
               "w": "reply",
               "pos": "v.",
               "zh": "回答；答复"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Why don't you join me?",
+          "zh": "你为什么不加入我呢？",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "You should [[69|plan]] for the winter.\"",
+          "zh": "你应该为冬天做好打算。”",
+          "words": [
             {
               "w": "plan",
               "pos": "v.",
@@ -3837,8 +4023,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "\"But the winter is so far away! Your work looks so boring! Come with me. Let's have [[70|a]] picnic!\"",
-          "zh": "“可是冬天还早着呢！你的工作看起来太无聊了！跟我来吧，咱们去野餐！”",
+          "en": "\"But the winter is so far away!",
+          "zh": "“可是冬天还早着呢！",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Your work looks so boring!",
+          "zh": "你的工作看起来太无聊了！",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Come with me. Let's have [[70|a]] picnic!\"",
+          "zh": "跟我来吧，咱们去野餐！”",
           "words": [
             {
               "w": "picnic",
@@ -3849,8 +4047,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "\"No, thanks, Grasshopper. I'm going to continue with my boring work.\"",
-          "zh": "“不了，谢谢你，蟋蟀。我打算继续我这件无聊的工作。”",
+          "en": "\"No, thanks, Grasshopper.",
+          "zh": "“不了，谢谢你，蟋蟀。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "I'm going to continue with my boring work.\"",
+          "zh": "我打算继续我这件无聊的工作。”",
           "words": []
         },
         {
@@ -3901,8 +4105,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 9,
-          "en": "The grasshopper ran around the farm singing songs. The poor ant had to fight her way through the wind.",
-          "zh": "蟋蟀在农场里边跑边唱歌。可怜的蚂蚁不得不顶着寒风艰难前行。",
+          "en": "The grasshopper ran around the farm singing songs.",
+          "zh": "蟋蟀在农场里边跑边唱歌。",
+          "words": []
+        },
+        {
+          "para": 9,
+          "en": "The poor ant had to fight her way through the wind.",
+          "zh": "可怜的蚂蚁不得不顶着寒风艰难前行。",
           "words": [
             {
               "w": "fight one's way",
@@ -3925,14 +4135,26 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 10,
-          "en": "\"Ant, today is too windy to work!\" said the grasshopper. \"Come and have a rest with me! We can sing together!\"",
-          "zh": "“蚂蚁，今天风太大了没法干活！”蟋蟀说，“过来和我一起歇会儿吧！我们可以一起唱歌！”",
+          "en": "\"Ant, today is too windy to work!\" said the grasshopper. \"Come and have a rest with me!",
+          "zh": "“蚂蚁，今天风太大了没法干活！”蟋蟀说，“过来和我一起歇会儿吧！",
+          "words": []
+        },
+        {
+          "para": 10,
+          "en": "We can sing together!\"",
+          "zh": "我们可以一起唱歌！”",
           "words": []
         },
         {
           "para": 11,
-          "en": "\"No, thanks, Grasshopper. If I rest and sing with you now, I [[75|will spend]] the winter with nothing but cold wind.\"",
-          "zh": "“不了，谢谢你，蟋蟀。如果我现在和你一起休息唱歌，我就只能伴着寒风度过冬天了。”",
+          "en": "\"No, thanks, Grasshopper.",
+          "zh": "“不了，谢谢你，蟋蟀。",
+          "words": []
+        },
+        {
+          "para": 11,
+          "en": "If I rest and sing with you now, I [[75|will spend]] the winter with nothing but cold wind.\"",
+          "zh": "如果我现在和你一起休息唱歌，我就只能伴着寒风度过冬天了。”",
           "words": [
             {
               "w": "spend",
@@ -3948,8 +4170,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 12,
-          "en": "Then the cold winter came. The ant sat at home by her fire, enjoying some lovely corn soup.",
-          "zh": "后来寒冷的冬天来了。蚂蚁坐在家里火炉旁，享用着美味的玉米汤。",
+          "en": "Then the cold winter came.",
+          "zh": "后来寒冷的冬天来了。",
+          "words": []
+        },
+        {
+          "para": 12,
+          "en": "The ant sat at home by her fire, enjoying some lovely corn soup.",
+          "zh": "蚂蚁坐在家里火炉旁，享用着美味的玉米汤。",
           "words": [
             {
               "w": "soup",

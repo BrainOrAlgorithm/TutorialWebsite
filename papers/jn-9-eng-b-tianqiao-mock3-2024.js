@@ -276,8 +276,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Grade A: Water · Unsweetened teas · Milk with no fat | < 1% sugar · < 0.7% saturated fat",
-          "zh": "A 级：水 · 无糖茶 · 脱脂牛奶 | 含糖量 < 1% · 饱和脂肪 < 0.7%",
+          "en": "Grade A: Water · Unsweetened teas · Milk with no fat; < 1% sugar · < 0.7% saturated fat",
+          "zh": "A 级：水 · 无糖茶 · 脱脂牛奶；含糖量 < 1% · 饱和脂肪 < 0.7%",
           "words": [
             {
               "w": "unsweetened",
@@ -293,8 +293,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Grade B: Low-fat milk · Diet drinks such as Diet Coke | 1–5% sugar · < 1.2% saturated fat",
-          "zh": "B 级：低脂牛奶 · 无糖/低卡饮料（如健怡可乐）| 含糖量 1%–5% · 饱和脂肪 < 1.2%",
+          "en": "Grade B: Low-fat milk · Diet drinks such as Diet Coke; 1–5% sugar · < 1.2% saturated fat",
+          "zh": "B 级：低脂牛奶 · 无糖/低卡饮料（如健怡可乐）；含糖量 1%–5% · 饱和脂肪 < 1.2%",
           "words": [
             {
               "w": "low-fat",
@@ -310,8 +310,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Grade C: Full-fat milk · Flavor-added milk · Sweetened tea drinks | 5–10% sugar · < 2.8% saturated fat",
-          "zh": "C 级：全脂牛奶 · 调味牛奶 · 含糖茶饮料 | 含糖量 5%–10% · 饱和脂肪 < 2.8%",
+          "en": "Grade C: Full-fat milk · Flavor-added milk · Sweetened tea drinks; 5–10% sugar · < 2.8% saturated fat",
+          "zh": "C 级：全脂牛奶 · 调味牛奶 · 含糖茶饮料；含糖量 5%–10% · 饱和脂肪 < 2.8%",
           "words": [
             {
               "w": "full-fat",
@@ -332,8 +332,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Grade D: Most soft drinks · Energy drinks · Juices | > 10% sugar · > 2.8% saturated fat",
-          "zh": "D 级：大多数软饮料 · 能量饮料 · 果汁 | 含糖量 > 10% · 饱和脂肪 > 2.8%",
+          "en": "Grade D: Most soft drinks · Energy drinks · Juices; > 10% sugar · > 2.8% saturated fat",
+          "zh": "D 级：大多数软饮料 · 能量饮料 · 果汁；含糖量 > 10% · 饱和脂肪 > 2.8%",
           "words": [
             {
               "w": "soft drink",
@@ -1780,7 +1780,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The new agreement now makes this feasible.",
+          "en": "The new agreement now makes this <u>feasible</u>.",
           "zh": "如今这项新协议让这一目标变得切实可行。",
           "words": [
             {

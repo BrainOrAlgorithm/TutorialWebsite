@@ -313,14 +313,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "• Free Butterflies specimens show",
-          "zh": "• 免费蝴蝶标本展",
+          "en": "Free Butterflies specimens show",
+          "zh": "免费蝴蝶标本展",
           "words": []
         },
         {
           "para": 3,
-          "en": "• Free Speeches on the living habits of butterflies",
-          "zh": "• 免费蝴蝶生活习性专题讲座",
+          "en": "Free Speeches on the living habits of butterflies",
+          "zh": "免费蝴蝶生活习性专题讲座",
           "words": [
             {
               "w": "speech",
@@ -331,14 +331,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "• Free 5G videos before 3:00 p.m.",
-          "zh": "• 下午 3:00 前免费观看 5G 视频",
+          "en": "Free 5G videos before 3:00 p.m.",
+          "zh": "下午 3:00 前免费观看 5G 视频",
           "words": []
         },
         {
           "para": 3,
-          "en": "• Butterfly theme sales (postcards, notebooks, T-shirts, toys...)",
-          "zh": "• 蝴蝶主题纪念品售卖（明信片、笔记本、T 恤衫、玩具等）",
+          "en": "Butterfly theme sales (postcards, notebooks, T-shirts, toys...)",
+          "zh": "蝴蝶主题纪念品售卖（明信片、笔记本、T 恤衫、玩具等）",
           "words": [
             {
               "w": "theme",
@@ -1029,7 +1029,7 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Do you see the film *Ne Zha 2*?",
+          "en": "Do you see the film Ne Zha 2?",
           "zh": "你看过电影《哪吒 2》吗？",
           "words": [
             {
@@ -1058,7 +1058,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "*Ne Zha 2* continues the story of the brave young hero who fights to protect his family and friends.",
+          "en": "Ne Zha 2 continues the story of the brave young hero who fights to protect his family and friends.",
           "zh": "《哪吒 2》延续了这位勇敢少年英雄为保护家人和朋友而战的故事。",
           "words": [
             {
@@ -1102,7 +1102,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Now, in *Ne Zha 2*, he faces even greater dangers and learns more about his powers.",
+          "en": "Now, in Ne Zha 2, he faces even greater dangers and learns more about his powers.",
           "zh": "如今在《哪吒 2》中，他面临更大的危险，也更加了解自己的力量。",
           "words": [
             {
@@ -1185,7 +1185,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "*Ne Zha 2* is also a great way to learn about Chinese culture.",
+          "en": "Ne Zha 2 is also a great way to learn about Chinese culture.",
           "zh": "《哪吒 2》也是了解中国文化的绝佳途径。",
           "words": [
             {
@@ -1760,14 +1760,33 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "[[38|My favourite animal]] Do you like animals? What animals do you like best? Today my parents and I go to the zoo together. There are many animals in it, but I like pandas best. I think they are really funny and cute.",
-          "zh": "【我最喜欢的动物】你喜欢动物吗？你最喜欢什么动物？今天我和父母一起去动物园。里面有很多动物，但我最喜欢熊猫。我觉得它们既有趣又可爱。",
+          "en": "[[38|My favourite animal]] Do you like animals?",
+          "zh": "【我最喜欢的动物】你喜欢动物吗？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "What animals do you like best?",
+          "zh": "你最喜欢什么动物？",
           "words": [
             {
               "w": "like ... best",
               "pos": "phr.",
               "zh": "最喜欢……"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Today my parents and I go to the zoo together.",
+          "zh": "今天我和父母一起去动物园。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "There are many animals in it, but I like pandas best.",
+          "zh": "里面有很多动物，但我最喜欢熊猫。",
+          "words": [
             {
               "w": "panda",
               "pos": "n.",
@@ -1776,15 +1795,40 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "I think they are really funny and cute.",
+          "zh": "我觉得它们既有趣又可爱。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "[[39|My school trip]] How do you usually go to school? Do you enjoy your school trip? I usually walk to school. On my school way, I can talk with my classmates. I can also watch the scenery (风景) of the city. My school trip is very interesting.",
-          "zh": "【我的上学路途】你通常怎么去上学？你喜欢你的上学路途吗？我通常步行去上学。在上学路上，我可以和同学们聊天，还可以欣赏城市的风景。我的上学路途非常有趣。",
+          "en": "[[39|My school trip]] How do you usually go to school?",
+          "zh": "【我的上学路途】你通常怎么去上学？",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Do you enjoy your school trip?",
+          "zh": "你喜欢你的上学路途吗？",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "I usually walk to school.",
+          "zh": "我通常步行去上学。",
           "words": [
             {
               "w": "walk to school",
               "pos": "phr.",
               "zh": "步行去上学"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "On my school way, I can talk with my classmates. I can also watch the scenery (风景) of the city.",
+          "zh": "在上学路上，我可以和同学们聊天，还可以欣赏城市的风景。",
+          "words": [
             {
               "w": "scenery",
               "pos": "n.",
@@ -1793,20 +1837,52 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "My school trip is very interesting.",
+          "zh": "我的上学路途非常有趣。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "[[40|Family photo]] Here is a picture of my family. We are all at home. I am doing my homework. My parents are watching TV in the living room. My sister is talking on the phone.",
-          "zh": "【全家福】这是我家的一张照片。我们都在家里。我正在做作业。我父母正在客厅里看电视。我妹妹正在打电话。",
+          "en": "[[40|Family photo]] Here is a picture of my family.",
+          "zh": "【全家福】这是我家的一张照片。",
           "words": [
             {
               "w": "a picture of",
               "pos": "phr.",
               "zh": "一张……的照片"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "We are all at home.",
+          "zh": "我们都在家里。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I am doing my homework.",
+          "zh": "我正在做作业。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "My parents are watching TV in the living room.",
+          "zh": "我父母正在客厅里看电视。",
+          "words": [
             {
               "w": "living room",
               "pos": "phr.",
               "zh": "客厅"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "My sister is talking on the phone.",
+          "zh": "我妹妹正在打电话。",
+          "words": [
             {
               "w": "talk on the phone",
               "pos": "phr.",
@@ -1816,8 +1892,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "[[41|Family rules]] I'm not happy because there are too many rules at home. Every morning, I have to get up at 6 o'clock. After school, I can't play with my friends or watch TV because I must do my homework. Rules! Rules! Rules!",
-          "zh": "【家规】我不开心，因为家里规矩太多了。每天早上我必须 6 点起床。放学后我不能和朋友玩，也不能看电视，因为我必须写作业。规矩！规矩！全是规矩！",
+          "en": "[[41|Family rules]] I'm not happy because there are too many rules at home.",
+          "zh": "【家规】我不开心，因为家里规矩太多了。",
           "words": [
             {
               "w": "too many",
@@ -1832,9 +1908,39 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 4,
+          "en": "Every morning, I have to get up at 6 o'clock.",
+          "zh": "每天早上我必须 6 点起床。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "After school, I can't play with my friends or watch TV because I must do my homework.",
+          "zh": "放学后我不能和朋友玩，也不能看电视，因为我必须写作业。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Rules!",
+          "zh": "规矩！",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Rules!",
+          "zh": "规矩！",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Rules!",
+          "zh": "全是规矩！",
+          "words": []
+        },
+        {
           "para": 5,
-          "en": "[[42|My school days]] On weekdays, I often get up at 6:30 a.m. Then I eat a quick breakfast. In the morning, I have four classes. I eat lunch at school. In the afternoon, I have three classes. After school, I sometimes play basketball with my friends.",
-          "zh": "【我的校园生活】在工作日，我经常 6:30 起床，然后匆匆吃一顿早餐。上午我有四节课。我在学校吃午饭。下午我有三节课。放学后，我有时和朋友们一起打篮球。",
+          "en": "[[42|My school days]] On weekdays, I often get up at 6:30 a.m. Then I eat a quick breakfast.",
+          "zh": "【我的校园生活】在工作日，我经常 6:30 起床，然后匆匆吃一顿早餐。",
           "words": [
             {
               "w": "on weekdays",
@@ -1847,6 +1953,30 @@ window.JINAN_PAPERS.push({
               "zh": "快速的"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "In the morning, I have four classes.",
+          "zh": "上午我有四节课。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "I eat lunch at school.",
+          "zh": "我在学校吃午饭。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "In the afternoon, I have three classes.",
+          "zh": "下午我有三节课。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "After school, I sometimes play basketball with my friends.",
+          "zh": "放学后，我有时和朋友们一起打篮球。",
+          "words": []
         }
       ]
     },

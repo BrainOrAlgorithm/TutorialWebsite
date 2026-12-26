@@ -1065,7 +1065,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Do: submit pictures taken after 2021; take photos in natural situations without interference; put wildlife welfare first.",
+          "en": "Do: submit pictures taken after 2021 · take photos in natural situations without interference · put wildlife welfare first",
           "zh": "应当：提交 2021 年之后拍摄的照片；在无干扰的自然状态下拍摄；把野生动物福祉放在首位。",
           "words": [
             {
@@ -1082,7 +1082,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Don't: submit AI-generated images; feature farm animals, family pets or cultivated plants; injure or frighten an animal or damage its habitat to secure a photograph; break any of the ethical obligations (义务) set out in the competition rules.",
+          "en": "Don't: submit AI-generated images · feature farm animals, family pets or cultivated plants · injure or frighten an animal or damage its habitat to secure a photograph · break any of the ethical obligations (义务) set out in the competition rules",
           "zh": "不得：提交 AI 生成的图像；以农场动物、家庭宠物或栽培植物为题材；为拍到照片而伤害或惊吓动物、破坏其栖息地；违反比赛规则中规定的任何伦理义务。",
           "words": [
             {
@@ -4423,7 +4423,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Over the past few months, some users have joked that mastering the \"Shanshen Step\" could help them squeeze into a packed rush-hour subway train, while others have turned the move into playful routines, [[58|which]] mock (模仿) the idea of sneaking away from work.",
-          "zh": "过去几个月里，一些网友开玩笑说，学会“闪身步”能帮他们挤进拥挤的早高峰地铁；另一些人则把这个动作变成好玩的固定套路，（58）用来调侃“溜号”的想法。",
+          "zh": "过去几个月里，一些网友开玩笑说，学会“闪身步”能帮他们挤进高峰时段拥挤的地铁；另一些人则把这个动作编成了好玩的固定套路，用来调侃上班时偷偷溜走的想法。",
           "words": [
             {
               "w": "squeeze into",
@@ -4460,13 +4460,6 @@ window.JINAN_PAPERS.push({
               "pos": "phr.",
               "zh": "悄悄溜走〔同义：slip away, escape〕"
             }
-          ],
-          "grammar": [
-            {
-              "g": "非限制性定语从句·which",
-              "part": "playful routines, which mock the idea of sneaking away from work",
-              "note": "先行词为物（playful routines），逗号后不能用 that，故填 which 在从句中作主语。"
-            }
           ]
         },
         {
@@ -4500,8 +4493,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "But the move is no internet invention. It was filmed years ago as part of teaching materials.",
-          "zh": "但这个动作并非网络发明。它多年前就作为教学素材被拍摄下来。",
+          "en": "But the move is no internet invention.",
+          "zh": "但这个动作并非网络发明。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "It was filmed years ago as part of teaching materials.",
+          "zh": "它多年前就作为教学素材被拍摄下来。",
           "words": []
         },
         {

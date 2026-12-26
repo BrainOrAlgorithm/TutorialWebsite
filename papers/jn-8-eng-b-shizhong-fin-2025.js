@@ -329,7 +329,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Parents: You got an F in your maths test. I'm very disappointed with you.",
+          "en": "Parents: You got an F in your maths test. I'm very <u>disappointed</u> with you.",
           "zh": "父母：你数学考试得了 F。我对你非常失望。",
           "words": [
             {
@@ -382,7 +382,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Some results of a survey: About 18% of the kids talk to their parents when they have problems.",
+          "en": "Some results of a survey · About 18% of the kids talk to their parents when they have problems.",
           "zh": "调查的部分结果：大约 18% 的孩子在遇到问题时会与父母沟通。",
           "words": [
             {
@@ -412,7 +412,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Some suggestions from experts: Talk with your kids in a friendly way.",
+          "en": "Some suggestions from experts · Talk with your kids in a friendly way.",
           "zh": "来自专家的一些建议：用友好的方式和你的孩子交谈。",
           "words": [
             {
@@ -1864,8 +1864,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 8,
-          "en": "Clearly, there's no right answer. Whether to follow trends or not depends on how they go with your values (价值观), spending, and sense of self.",
-          "zh": "显然，这并没有唯一正确的答案。是否追随潮流取决于它们与你的价值观、消费水平以及自我认知是否契合。",
+          "en": "Clearly, there's no right answer.",
+          "zh": "显然，这并没有唯一正确的答案。",
+          "words": []
+        },
+        {
+          "para": 8,
+          "en": "Whether to follow trends or not depends on how they go with your values (价值观), spending, and sense of self.",
+          "zh": "是否追随潮流取决于它们与你的价值观、消费水平以及自我认知是否契合。",
           "words": [
             {
               "w": "depend on",
@@ -2217,8 +2223,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Maybe they need your help. In fact, you can do a lot for them.",
-          "zh": "也许他们需要你的帮助。事实上，你能为他们做很多事。",
+          "en": "Maybe they need your help.",
+          "zh": "也许他们需要你的帮助。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "In fact, you can do a lot for them.",
+          "zh": "事实上，你能为他们做很多事。",
           "words": []
         },
         {

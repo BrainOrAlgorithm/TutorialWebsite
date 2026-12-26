@@ -92,7 +92,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "● Beidou — first satellite system coming into use",
+          "en": "Beidou — first satellite system coming into use",
           "zh": "● 北斗 —— 首个卫星系统投入使用",
           "words": [
             {
@@ -109,13 +109,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "● first joining WTO (世贸组织)",
+          "en": "first joining WTO (世贸组织)",
           "zh": "● 首次加入世界贸易组织（世贸组织）",
           "words": []
         },
         {
           "para": 2,
-          "en": "● Shenzhou-V — first manned spaceship",
+          "en": "Shenzhou-V — first manned spaceship",
           "zh": "● 神舟五号 —— 第一艘载人飞船",
           "words": [
             {
@@ -127,7 +127,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "● Chang'e-III — Chang'e-III first landing on the moon",
+          "en": "Chang'e-III — Chang'e-III first landing on the moon",
           "zh": "● 嫦娥三号 —— 嫦娥三号首次登陆月球",
           "words": [
             {
@@ -139,7 +139,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "● first China-Europe Railway Express on the Belt and Road",
+          "en": "first China-Europe Railway Express on the Belt and Road",
           "zh": "● “一带一路”首趟中欧班列",
           "words": [
             {
@@ -151,7 +151,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "● The Shandong — first aircraft carrier (航空母舰)",
+          "en": "The Shandong — first aircraft carrier (航空母舰)",
           "zh": "● 山东舰 —— 首艘国产航空母舰",
           "words": [
             {
@@ -163,7 +163,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "● Zhurong — Zhurong first landing on Mars",
+          "en": "Zhurong — Zhurong first landing on Mars",
           "zh": "● 祝融号 —— 祝融号首次登陆火星",
           "words": [
             {
@@ -175,7 +175,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "● DeepSeek — No.1 in global downloads",
+          "en": "DeepSeek — No.1 in global downloads",
           "zh": "● DeepSeek —— 全球下载量第一",
           "words": [
             {
@@ -420,7 +420,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "heading": true,
-          "en": "Is AI Bad for New Music?",
+          "en": "Is AI bad for new music?",
           "zh": "人工智能对新音乐有害吗？",
           "words": [
             {
@@ -679,14 +679,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 8,
-          "en": "Now that you've read something about it, tell us what you think. We'll publish the result next week.",
-          "zh": "既然你已经阅读了相关内容，请告诉我们你的想法。我们将在下周公布结果。",
+          "en": "Now that you've read something about it, tell us what you think.",
+          "zh": "既然你已经阅读了相关内容，请告诉我们你的想法。",
           "words": [
             {
               "w": "now that",
               "pos": "conj.",
               "zh": "既然"
-            },
+            }
+          ]
+        },
+        {
+          "para": 8,
+          "en": "We'll publish the result next week.",
+          "zh": "我们将在下周公布结果。",
+          "words": [
             {
               "w": "publish",
               "pos": "v.",
@@ -963,8 +970,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "\"For the rent (房租).\" Mama would say, counting out the big silver pieces.",
-          "zh": "“这是交房租的。”妈妈一边数出大枚银币一边说道。",
+          "en": "\"For the rent (房租).\"",
+          "zh": "“这是交房租的。”",
           "words": [
             {
               "w": "rent",
@@ -974,9 +981,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "Mama would say, counting out the big silver pieces.",
+          "zh": "妈妈一边数出大枚银币一边说道。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "\"For the food.\" Another pile of coins.",
-          "zh": "“这是买食物的。”又分出另一堆硬币。",
+          "en": "\"For the food.\"",
+          "zh": "“这是买食物的。”",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Another pile of coins.",
+          "zh": "又分出另一堆硬币。",
           "words": [
             {
               "w": "pile",
@@ -1004,8 +1023,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "At last, Papa would ask, \"Is that all?\" Mama would nod, look up and smile.",
-          "zh": "最后，爸爸会问：“这就够了吗？”妈妈会点点头，抬起头微笑。",
+          "en": "At last, Papa would ask, \"Is that all?\"",
+          "zh": "最后，爸爸会问：“这就够了吗？”",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Mama would nod, look up and smile.",
+          "zh": "妈妈会点点头，抬起头微笑。",
           "words": [
             {
               "w": "nod",
@@ -1092,8 +1117,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "\"We have a Bank Account.\" Mama comforted (安慰) me calmly, and suddenly I would feel safe.",
-          "zh": "“我们有银行账户呢。”妈妈平静地安慰我，刹那间我便觉得安心了。",
+          "en": "\"We have a Bank Account.\"",
+          "zh": "“我们有银行账户呢。”",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "Mama comforted (安慰) me calmly, and suddenly I would feel safe.",
+          "zh": "妈妈平静地安慰我，刹那间我便觉得安心了。",
           "words": [
             {
               "w": "comfort",
@@ -1209,8 +1240,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 10,
-          "en": "\"You will go with me, Katrin? But...\" Mama stopped for a moment and looked at me.",
-          "zh": "“你会陪我一起去吗，凯特琳？可是……”妈妈停顿了一下，望着我。",
+          "en": "<u>\"You will go with me, Katrin?",
+          "zh": "“你会陪我一起去吗，凯特琳？",
+          "words": []
+        },
+        {
+          "para": 10,
+          "en": "But...\"</u>",
+          "zh": "可是……”",
+          "words": []
+        },
+        {
+          "para": 10,
+          "en": "Mama stopped for a moment and looked at me.",
+          "zh": "妈妈停顿了一下，望着我。",
           "words": []
         },
         {
@@ -1719,7 +1762,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Try to take more time to wind down by taking a warm bath, or listening to music for at least 10 minutes before you go to sleep.",
+          "en": "Try to take more time to <u>wind down</u> by taking a warm bath, or listening to music for at least 10 minutes before you go to sleep.",
           "zh": "试着在睡前多花些时间放松下来，比如洗个热水澡，或者至少听 10 分钟音乐。",
           "words": [
             {
@@ -2952,8 +2995,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"Oh, I'm sorry! That must be really hard!\"",
-          "zh": "“哦，真抱歉！那一定非常艰难吧！”",
+          "en": "\"Oh, I'm sorry!",
+          "zh": "“哦，真抱歉！",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "That must be really hard!\"",
+          "zh": "那一定非常艰难吧！”",
           "words": []
         },
         {
@@ -4013,7 +4062,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "As a volunteer, I was so lucky that I could make a difference [[74|to]]other people's life.",
+          "en": "As a volunteer, I was so lucky that I could make a difference [[74|to]] other people's life.",
           "zh": "作为一名志愿者，我非常幸运能够对他人的生活产生积极影响。",
           "words": [
             {
@@ -4123,7 +4172,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "[[79|Although]]the snowstorm brought the travelers so much trouble, they got good care and felt comfortable.",
+          "en": "[[79|Although]] the snowstorm brought the travelers so much trouble, they got good care and felt comfortable.",
           "zh": "尽管暴风雪给旅客们带来了极大困扰，但他们得到了妥善照顾，感到十分舒心。",
           "words": [
             {

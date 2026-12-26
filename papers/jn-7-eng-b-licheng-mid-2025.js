@@ -822,8 +822,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The bottle has a flip-open cap (翻盖). My name is Molly. Call me at 4223-8785. Thank you.",
-          "zh": "杯子带有一个翻盖。我叫莫莉。请拨打 4223-8785 联系我。谢谢。",
+          "en": "The bottle has a flip-open cap (翻盖).",
+          "zh": "杯子带有一个翻盖。",
           "words": [
             {
               "w": "flip-open cap",
@@ -831,6 +831,24 @@ window.JINAN_PAPERS.push({
               "zh": "翻盖"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "My name is Molly.",
+          "zh": "我叫莫莉。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Call me at 4223-8785.",
+          "zh": "请拨打 4223-8785 联系我。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Thank you.",
+          "zh": "谢谢。",
+          "words": []
         },
         {
           "para": 5,
@@ -847,8 +865,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "The glasses are round and black. I lost them in the dining hall.",
-          "zh": "这副眼镜是圆形黑框的。我把它们弄丢在餐厅里了。",
+          "en": "The glasses are round and black.",
+          "zh": "这副眼镜是圆形黑框的。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "I lost them in the dining hall.",
+          "zh": "我把它们弄丢在餐厅里了。",
           "words": [
             {
               "w": "dining hall",
@@ -859,8 +883,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Please email me at Kerry8783@gmail.com or call me at 4334-8546. Thank you.",
-          "zh": "请发邮件至 Kerry8783@gmail.com 或致电 4334-8546 联系我。谢谢。",
+          "en": "Please email me at Kerry8783@gmail.com or call me at 4334-8546.",
+          "zh": "请发邮件至 Kerry8783@gmail.com 或致电 4334-8546 联系我。",
           "words": [
             {
               "w": "email",
@@ -868,6 +892,12 @@ window.JINAN_PAPERS.push({
               "zh": "给……发电子邮件"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "Thank you.",
+          "zh": "谢谢。",
+          "words": []
         }
       ]
     },
@@ -1740,7 +1770,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "People think snakes can access all three parts of the world.",
+          "en": "People think snakes can <u>access</u> all three parts of the world.",
           "zh": "人们认为蛇能够通达世界的全部三个部分。",
           "words": [
             {
@@ -3550,7 +3580,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "63. I can't even rest at weekends [[63|because]]I have too much homework to do.",
+          "en": "63. I can't even rest at weekends [[63|because]] I have too much homework to do.",
           "zh": "63. 我甚至周末都不能休息，因为我有太多作业要做。",
           "words": [
             {
@@ -3613,7 +3643,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "67. Nezha is quite [[67|a]]funny movie. People of all ages love it.",
+          "en": "67. Nezha is quite [[67|a]] funny movie. People of all ages love it.",
           "zh": "67. 《哪吒》是一部相当有趣的电影。各个年龄段的人都喜爱它。",
           "words": [
             {
@@ -3630,7 +3660,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "68. Remember to turn [[68|off]]the lights when you leave the classroom, Emma.",
+          "en": "68. Remember to turn [[68|off]] the lights when you leave the classroom, Emma.",
           "zh": "68. 艾玛，离开教室时记得关灯。",
           "words": [
             {

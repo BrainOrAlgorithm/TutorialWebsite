@@ -1404,7 +1404,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Shops selling these products are springing up around the country.",
+          "en": "Shops selling these products are <u>springing up</u> around the country.",
           "zh": "售卖这些产品的商店正在全国各地迅速涌现。",
           "words": [
             {
@@ -2123,7 +2123,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "However, many people still doubt its reliability.",
+          "en": "However, many people still doubt its <u>reliability</u>.",
           "zh": "然而，许多人仍然怀疑它的可靠性。",
           "words": [
             {

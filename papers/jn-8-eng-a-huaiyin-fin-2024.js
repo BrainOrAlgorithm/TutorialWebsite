@@ -1496,19 +1496,39 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "It was a beautiful spring day in a forest. High up in a tree, a mother bird was watching [[21|her]] six baby birds come out of the eggs. Five of them were strong. They chirped(吱喳叫) loudly. But the [[22|last]] one that came out was not strong at all. The mother bird called the last one Little Six. He was weak and quiet. He was not [[23|fast]] enough to get the worms(虫子) Mama Bird brought back. Little Six ate [[24|little]] food, so he was always hungry. And he didn't like that.",
-          "zh": "那是森林里一个美丽的春日。在高高的树梢上，一只鸟妈妈正看着她的六只雏鸟破壳而出。其中五只都很强壮，它们大声地吱喳叫着。但最后出来的那一只却一点也不强壮。鸟妈妈给最后这只取名叫“小六”。他既弱小又安静。他动作不够快，抢不到鸟妈妈带回来的虫子。小六吃到的食物很少，所以他总是饿着肚子。而他并不喜欢这样。",
+          "en": "It was a beautiful spring day in a forest.",
+          "zh": "那是森林里一个美丽的春日。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "High up in a tree, a mother bird was watching [[21|her]] six baby birds come out of the eggs.",
+          "zh": "在高高的树梢上，一只鸟妈妈正看着她的六只雏鸟破壳而出。",
           "words": [
             {
               "w": "come out of",
               "pos": "phr.",
               "zh": "从……中出来"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Five of them were strong. They chirped(吱喳叫) loudly.",
+          "zh": "其中五只都很强壮，它们大声地吱喳叫着。",
+          "words": [
             {
               "w": "chirp",
               "pos": "v.",
               "zh": "（鸟）吱喳叫"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "But the [[22|last]] one that came out was not strong at all.",
+          "zh": "但最后出来的那一只却一点也不强壮。",
+          "words": [
             {
               "w": "not ... at all",
               "pos": "phr.",
@@ -1517,15 +1537,58 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "The mother bird called the last one Little Six.",
+          "zh": "鸟妈妈给最后这只取名叫“小六”。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "He was weak and quiet.",
+          "zh": "他既弱小又安静。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "He was not [[23|fast]] enough to get the worms(虫子) Mama Bird brought back.",
+          "zh": "他动作不够快，抢不到鸟妈妈带回来的虫子。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Little Six ate [[24|little]] food, so he was always hungry.",
+          "zh": "小六吃到的食物很少，所以他总是饿着肚子。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "And he didn't like that.",
+          "zh": "而他并不喜欢这样。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "Little Six didn't have a strong body, [[25|but]] he had a strong will(意志). He [[26|hoped]] to get stronger. He did exercises and flapped the wings(拍动翅膀) every day.",
-          "zh": "小六没有强壮的身体，但他有着坚强的意志。他希望能变得更强壮。他每天都坚持锻炼并拍动翅膀。",
+          "en": "Little Six didn't have a strong body, [[25|but]] he had a strong will(意志).",
+          "zh": "小六没有强壮的身体，但他有着坚强的意志。",
           "words": [
             {
               "w": "will",
               "pos": "n.",
               "zh": "意志；决心"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He [[26|hoped]] to get stronger.",
+          "zh": "他希望能变得更强壮。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "He did exercises and flapped the wings(拍动翅膀) every day.",
+          "zh": "他每天都坚持锻炼并拍动翅膀。",
+          "words": [
             {
               "w": "flap the wings",
               "pos": "phr.",
@@ -1535,14 +1598,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Every morning, Little Six got up before the [[27|sun]] even came up. When his brothers and sisters woke, Little Six had already finished all his [[28|exercises]]. Morning after morning, he flapped his wings, and they were getting stronger and stronger. He always got the first worms Mama brought back home.",
-          "zh": "每天清晨，太阳还没升起，小六就起床了。当哥哥姐姐们醒来时，小六早已完成了所有的锻炼。日复一日的清晨，他不停拍动翅膀，翅膀变得越来越强壮。他总是能抢到妈妈带回家的第一批虫子。",
+          "en": "Every morning, Little Six got up before the [[27|sun]] even came up.",
+          "zh": "每天清晨，太阳还没升起，小六就起床了。",
           "words": [
             {
               "w": "come up",
               "pos": "phr.",
               "zh": "（太阳）升起"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "When his brothers and sisters woke, Little Six had already finished all his [[28|exercises]].",
+          "zh": "当哥哥姐姐们醒来时，小六早已完成了所有的锻炼。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Morning after morning, he flapped his wings, and they were getting stronger and stronger.",
+          "zh": "日复一日的清晨，他不停拍动翅膀，翅膀变得越来越强壮。",
+          "words": [
             {
               "w": "stronger and stronger",
               "pos": "phr.",
@@ -1551,15 +1627,34 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "He always got the first worms Mama brought back home.",
+          "zh": "他总是能抢到妈妈带回家的第一批虫子。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "During the spring, Little Six woke up [[29|earlier]] than his brothers and sisters. Week after week, he worked harder than they did. He could eat big meals and did not go [[30|hungry]] any more.",
-          "zh": "整个春天，小六都比哥哥姐姐们起得更早。一周又一周，他比他们更加刻苦努力。他能吃上饱饭，再也不用挨饿了。",
+          "en": "During the spring, Little Six woke up [[29|earlier]] than his brothers and sisters.",
+          "zh": "整个春天，小六都比哥哥姐姐们起得更早。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Week after week, he worked harder than they did.",
+          "zh": "一周又一周，他比他们更加刻苦努力。",
           "words": [
             {
               "w": "week after week",
               "pos": "phr.",
               "zh": "一周又一周"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "He could eat big meals and did not go [[30|hungry]] any more.",
+          "zh": "他能吃上饱饭，再也不用挨饿了。",
+          "words": [
             {
               "w": "go hungry",
               "pos": "phr.",
@@ -1569,14 +1664,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "After a few months, all the baby birds grew well. Mama Bird got them together and taught them to [[31|fly]]. Nobody believed Little Six could make it. To everyone's [[32|surprise]], he was the first to start flying!",
-          "zh": "几个月后，所有雏鸟都长得很好。鸟妈妈把它们聚在一起教它们飞翔。没人相信小六能做到。令大家惊讶的是，他是第一个开始起飞的！",
+          "en": "After a few months, all the baby birds grew well.",
+          "zh": "几个月后，所有雏鸟都长得很好。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Mama Bird got them together and taught them to [[31|fly]].",
+          "zh": "鸟妈妈把它们聚在一起教它们飞翔。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Nobody believed Little Six could make it.",
+          "zh": "没人相信小六能做到。",
           "words": [
             {
               "w": "make it",
               "pos": "phr.",
               "zh": "做到；获得成功"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "To everyone's [[32|surprise]], he was the first to start flying!",
+          "zh": "令大家惊讶的是，他是第一个开始起飞的！",
+          "words": [
             {
               "w": "to everyone's surprise",
               "pos": "phr.",
@@ -1586,8 +1700,26 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "\"Chirp! Chirp! [[33|Look]] at me!\" Little Six cried [[34|happily]]. While his brothers and sisters still practiced hard, he was able to fly [[35|up]].",
-          "zh": "“吱喳！吱喳！快看我！”小六开心地喊道。当哥哥姐姐们仍在刻苦练习时，他已经能够展翅高飞了。",
+          "en": "\"Chirp!",
+          "zh": "“吱喳！",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Chirp!",
+          "zh": "吱喳！",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "[[33|Look]] at me!\" Little Six cried [[34|happily]].",
+          "zh": "快看我！”小六开心地喊道。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "While his brothers and sisters still practiced hard, he was able to fly [[35|up]].",
+          "zh": "当哥哥姐姐们仍在刻苦练习时，他已经能够展翅高飞了。",
           "words": [
             {
               "w": "be able to",
@@ -2217,8 +2349,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Sunshine Club\nCome and have fun together!",
-          "zh": "阳光俱乐部\n一起来共享欢乐吧！",
+          "en": "Sunshine Club: Come and have fun together!",
+          "zh": "阳光俱乐部 · 一起来共享欢乐吧！",
           "words": [
             {
               "w": "have fun",
@@ -2229,8 +2361,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Time\nSundays and Saturdays: 5:00 p.m. - 7:00 p.m.\nMondays, Tuesdays and Thursdays: 5:00 p.m. - 6:00 p.m.\nWednesdays and Fridays: 4:10 p.m. - 6:00 p.m.\n*Please book(预定) before 2:00 p.m. on the day.",
-          "zh": "时间：\n周日和周六：下午5:00 - 晚上7:00\n周一、周二和周四：下午5:00 - 6:00\n周三和周五：下午4:10 - 6:00\n*请于当天下午2:00前预定。",
+          "en": "Time: Sundays and Saturdays: 5:00 p.m. - 7:00 p.m.; Mondays, Tuesdays and Thursdays: 5:00 p.m. - 6:00 p.m.; Wednesdays and Fridays: 4:10 p.m. - 6:00 p.m. Please book(预定) before 2:00 p.m. on the day.",
+          "zh": "时间：周日和周六：下午5:00 - 晚上7:00 · 周一、周二和周四：下午5:00 - 6:00 · 周三和周五：下午4:10 - 6:00 · *请于当天下午2:00前预定。",
           "words": [
             {
               "w": "book",
@@ -2241,8 +2373,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Places\nSundays and Saturdays: You can use all of the rooms.\nMondays, Tuesdays and Thursdays: Room 202 and Room 203.\nWednesdays and Fridays: Room 203.",
-          "zh": "地点：\n周日和周六：你可以使用所有房间。\n周一、周二和周四：202室和203室。\n周三和周五：203室。",
+          "en": "Places: Sundays and Saturdays: You can use all of the rooms.",
+          "zh": "地点：周日和周六：你可以使用所有房间。",
           "words": [
             {
               "w": "all of",
@@ -2252,9 +2384,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "Mondays, Tuesdays and Thursdays: Room 202 and Room 203.",
+          "zh": "周一、周二和周四：202室和203室。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Wednesdays and Fridays: Room 203.",
+          "zh": "周三和周五：203室。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "Activities\nCooking  Playing games  Telling stories\nPainting  Practicing English",
-          "zh": "活动：\n烹饪  玩游戏  讲故事\n绘画  练习英语",
+          "en": "Activities: Cooking; Playing games; Telling stories; Painting; Practicing English",
+          "zh": "活动：烹饪  玩游戏  讲故事 · 绘画  练习英语",
           "words": [
             {
               "w": "practice English",
@@ -2265,8 +2409,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Fees(费用)\n4:10 p.m. - 6:00 p.m.  $3\n6:00 p.m. - 7:00 p.m.  $5\n*Free fruit and drinks.",
-          "zh": "费用：\n下午4:10 - 6:00  3美元\n下午6:00 - 7:00  5美元\n*免费提供水果和饮品。",
+          "en": "Fees(费用): 4:10 p.m. - 6:00 p.m.: $3; 6:00 p.m. - 7:00 p.m.: $5. Free fruit and drinks.",
+          "zh": "费用：下午4:10 - 6:00  3美元 · 下午6:00 - 7:00  5美元 · *免费提供水果和饮品。",
           "words": [
             {
               "w": "fee",
@@ -2282,14 +2426,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Tips(建议)\nTwelve students for each room.\nBring the things you need for the activity.\nIf you want to be one of us, please email us at sunshineclub@163.com.",
-          "zh": "建议：\n每个房间限12名学生。\n请自带活动所需物品。\n如果你想成为我们的一员，请发送邮件至 sunshineclub@163.com。",
+          "en": "Tips(建议) Twelve students for each room.",
+          "zh": "建议：每个房间限12名学生。",
           "words": [
             {
               "w": "tip",
               "pos": "n.",
               "zh": "建议；提示"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Bring the things you need for the activity.",
+          "zh": "请自带活动所需物品。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "If you want to be one of us, please email us at sunshineclub@163.com.",
+          "zh": "如果你想成为我们的一员，请发送邮件至 sunshineclub@163.com。",
+          "words": [
             {
               "w": "email",
               "pos": "v.",
@@ -2550,14 +2707,45 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "\"I can't believe the robot can make delicious food. I had two dishes and I only spent 15 yuan,\" says Aunt Wang. She just finished her breakfast at the AI restaurant. The restaurant is about 130m². It's on Hongqiao Road in Shanghai, and it opened on July 19th this year. The opening hours of the restaurant are from 7:00 a.m. to 7:00 p.m. every day. A meat dish here costs only 8 yuan and a vegetable dish costs 3.5 yuan. Food and other dishes are 6-10 yuan.",
-          "zh": "“真不敢相信机器人能做出这么美味的饭菜。我点了两道菜，只花了15元！”王阿姨说道。她刚刚在人工智能（AI）餐厅吃完了早餐。这家餐厅面积约130平方米，位于上海虹桥路，于今年7月19日开业。餐厅每天的营业时间为早上7:00至晚上7:00。这里一道荤菜只需8元，一道素菜只需3.5元。主食和其他菜品价格在6至10元之间。",
+          "en": "\"I can't believe the robot can make delicious food.",
+          "zh": "“真不敢相信机器人能做出这么美味的饭菜。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "I had two dishes and I only spent 15 yuan,\" says Aunt Wang.",
+          "zh": "我点了两道菜，只花了15元！”王阿姨说道。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "She just finished her breakfast at the AI restaurant.",
+          "zh": "她刚刚在人工智能（AI）餐厅吃完了早餐。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "The restaurant is about 130m². It's on Hongqiao Road in Shanghai, and it opened on July 19th this year.",
+          "zh": "这家餐厅面积约130平方米，位于上海虹桥路，于今年7月19日开业。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "The opening hours of the restaurant are from 7:00 a.m. to 7:00 p.m. every day.",
+          "zh": "餐厅每天的营业时间为早上7:00至晚上7:00。",
           "words": [
             {
               "w": "opening hours",
               "pos": "n.",
               "zh": "营业时间"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A meat dish here costs only 8 yuan and a vegetable dish costs 3.5 yuan.",
+          "zh": "这里一道荤菜只需8元，一道素菜只需3.5元。",
+          "words": [
             {
               "w": "cost",
               "pos": "v.",
@@ -2566,20 +2754,58 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "Food and other dishes are 6-10 yuan.",
+          "zh": "主食和其他菜品价格在6至10元之间。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "It's the first AI restaurant in our country. About 300 customers(顾客) come to the restaurant every day. First, customers order dishes on a screen. If they aren't sure what they want to eat, the AI system(系统) can even give them some advice. The robots then cook all kinds of dishes. They can also prepare the dishes for customers to take away. Before eating, customers put their dishes on the smart desks and the system in it will show them the price of the meal. They can use their mobile phone to pay, or they can just show their faces or fingerprints(指纹). It's easy.",
-          "zh": "这是我国第一家AI餐厅，每天约有300名顾客前来就餐。首先，顾客在屏幕上点餐。如果他们不确定想吃什么，AI系统甚至还能给他们提供一些建议。随后机器人会烹饪各式菜肴，还可以为顾客准备好外带餐品。就餐前，顾客把菜放到智能餐桌上，餐桌内置的系统便会显示这顿饭的价格。他们可以用手机付款，也可以直接刷脸或按指纹支付，十分便捷。",
+          "en": "It's the first AI restaurant in our country. About 300 customers(顾客) come to the restaurant every day.",
+          "zh": "这是我国第一家AI餐厅，每天约有300名顾客前来就餐。",
           "words": [
             {
               "w": "customer",
               "pos": "n.",
               "zh": "顾客"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "First, customers order dishes on a screen.",
+          "zh": "首先，顾客在屏幕上点餐。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "If they aren't sure what they want to eat, the AI system(系统) can even give them some advice.",
+          "zh": "如果他们不确定想吃什么，AI系统甚至还能给他们提供一些建议。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "The robots then cook all kinds of dishes. They can also prepare the dishes for customers to take away.",
+          "zh": "随后机器人会烹饪各式菜肴，还可以为顾客准备好外带餐品。",
+          "words": [
             {
               "w": "take away",
               "pos": "phr.",
               "zh": "外带；打包"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Before eating, customers put their dishes on the smart desks and the system in it will show them the price of the meal.",
+          "zh": "就餐前，顾客把菜放到智能餐桌上，餐桌内置的系统便会显示这顿饭的价格。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "They can use their mobile phone to pay, or they can just show their faces or fingerprints(指纹). It's easy.",
+          "zh": "他们可以用手机付款，也可以直接刷脸或按指纹支付，十分便捷。",
+          "words": [
             {
               "w": "fingerprint",
               "pos": "n.",
@@ -2859,14 +3085,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Once there was a manager(经理) who had a team of around 40 hardworking members. Everything seemed great. But one thing worried him: the group had a hard time communicating(交流) and sharing information with each other.",
-          "zh": "从前有一位经理，手下有一支约40名勤奋成员组成的团队。一切看似都很出色，但有一件事令他担忧：团队成员彼此之间很难交流和共享信息。",
+          "en": "Once there was a manager(经理) who had a team of around 40 hardworking members.",
+          "zh": "从前有一位经理，手下有一支约40名勤奋成员组成的团队。",
           "words": [
             {
               "w": "manager",
               "pos": "n.",
               "zh": "经理"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Everything seemed great. But one thing worried him: the group had a hard time communicating(交流) and sharing information with each other.",
+          "zh": "一切看似都很出色，但有一件事令他担忧：团队成员彼此之间很难交流和共享信息。",
+          "words": [
             {
               "w": "communicate",
               "pos": "v.",
@@ -2876,8 +3109,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Then one day, the manager had an idea. He decided to take his group to play games together, and he prepared 3 rounds(轮次) of games carefully.",
-          "zh": "后来有一天，经理想到一个主意。他决定带团队一起玩游戏，并精心准备了三轮游戏。",
+          "en": "Then one day, the manager had an idea.",
+          "zh": "后来有一天，经理想到一个主意。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "He decided to take his group to play games together, and he prepared 3 rounds(轮次) of games carefully.",
+          "zh": "他决定带团队一起玩游戏，并精心准备了三轮游戏。",
           "words": [
             {
               "w": "round",
@@ -2888,14 +3127,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "During the first round, the manager told everyone to blow a balloon and write their names without breaking it. And soon the team members did it successfully.",
-          "zh": "在第一轮中，经理让每个人吹起一个气球，并在不弄破气球的情况下写上自己的名字。团队成员很快便顺利完成了。",
+          "en": "During the first round, the manager told everyone to blow a balloon and write their names without breaking it.",
+          "zh": "在第一轮中，经理让每个人吹起一个气球，并在不弄破气球的情况下写上自己的名字。",
           "words": [
             {
               "w": "blow",
               "pos": "v.",
               "zh": "吹"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "And soon the team members did it successfully.",
+          "zh": "团队成员很快便顺利完成了。",
+          "words": [
             {
               "w": "successfully",
               "pos": "adv.",
@@ -2905,8 +3151,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "After that, the leader told them to wait outside for the next round. When they went into the room again, they saw many more balloons without names around the room.",
-          "zh": "之后，经理让他们到房间外等候下一轮。当他们再次走进房间时，发现满屋子多出了许许多多没有写名字的气球。",
+          "en": "After that, the leader told them to wait outside for the next round.",
+          "zh": "之后，经理让他们到房间外等候下一轮。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "When they went into the room again, they saw many more balloons without names around the room.",
+          "zh": "当他们再次走进房间时，发现满屋子多出了许许多多没有写名字的气球。",
           "words": [
             {
               "w": "without",
@@ -2917,14 +3169,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "The manager told them to look for the balloon with his or her name on it. The first to bring him the balloon would win, while those who broke the balloon would be out of the game.",
-          "zh": "经理让他们去寻找写有自己名字的气球。第一个把气球交给经理的人获胜，而弄破气球的人将被淘汰。",
+          "en": "The manager told them to look for the balloon with his or her name on it.",
+          "zh": "经理让他们去寻找写有自己名字的气球。",
           "words": [
             {
               "w": "look for",
               "pos": "phr.",
               "zh": "寻找"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "The first to bring him the balloon would win, while those who broke the balloon would be out of the game.",
+          "zh": "第一个把气球交给经理的人获胜，而弄破气球的人将被淘汰。",
+          "words": [
             {
               "w": "be out of",
               "pos": "phr.",
@@ -2934,8 +3193,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "15 minutes passed and no one was able to find his balloon, and then the manager decided to go on to the third round. For the third round, the manager told his group to pick any balloons from the room and give it to the person whose name was on it.",
-          "zh": "15分钟过去了，没有一个人找到自己的气球，于是经理决定进入第三轮。在第三轮中，经理让团队成员在房间里随便捡起任何一个气球，然后把它交给气球上写着名字的那个人。",
+          "en": "15 minutes passed and no one was able to find his balloon, and then the manager decided to go on to the third round.",
+          "zh": "15分钟过去了，没有一个人找到自己的气球，于是经理决定进入第三轮。",
           "words": [
             {
               "w": "go on to",
@@ -2945,9 +3204,27 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 6,
+          "en": "For the third round, the manager told his group to pick any balloons from the room and give it to the person whose name was on it.",
+          "zh": "在第三轮中，经理让团队成员在房间里随便捡起任何一个气球，然后把它交给气球上写着名字的那个人。",
+          "words": []
+        },
+        {
           "para": 7,
-          "en": "Within just a few minutes, everyone had his balloon with his own name. The manager was very happy and discussed with his group about the reason why they didn't find their balloons in the second round. That was because everyone paid too much attention(注意力) to his own target(目标). However, in just a short time, they could make it in the third round because of the power of teamwork and sharing with each other.",
-          "zh": "仅仅几分钟之内，每个人都拿到了写着自己名字的气球。经理非常高兴，并和团队一起讨论第二轮没能找到气球的原因。那是因为每个人都过于关注自己的目标；然而，在第三轮里他们却在很短的时间内做到了，这正是源于团队合作与彼此分享的力量。",
+          "en": "Within just a few minutes, everyone had his balloon with his own name.",
+          "zh": "仅仅几分钟之内，每个人都拿到了写着自己名字的气球。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "The manager was very happy and discussed with his group about the reason why they didn't find their balloons in the second round.",
+          "zh": "经理非常高兴，并和团队一起讨论第二轮没能找到气球的原因。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "That was because everyone paid too much attention(注意力) to his own target(目标). However, in just a short time, they could make it in the third round because of the power of teamwork and sharing with each other.",
+          "zh": "那是因为每个人都过于关注自己的目标；然而，在第三轮里他们却在很短的时间内做到了，这正是源于团队合作与彼此分享的力量。",
           "words": [
             {
               "w": "pay attention to",
@@ -3224,8 +3501,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Are you someone who enjoys listening to music? If so, you're doing something good for your mind and body.",
-          "zh": "你是一个喜欢听音乐的人吗？如果是的话，你正在做一件有益身心健康的事情。",
+          "en": "Are you someone who enjoys listening to music?",
+          "zh": "你是一个喜欢听音乐的人吗？",
           "words": [
             {
               "w": "enjoy doing sth.",
@@ -3235,15 +3512,40 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "If so, you're doing something good for your mind and body.",
+          "zh": "如果是的话，你正在做一件有益身心健康的事情。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "Scientists believe that music has something to do with people's feelings. Valorie N. Salimpoor has studied music and the human brain(大脑) at McGill University. She has found that listening to beautiful music makes people excited, happy and relaxed. Experts in Germany have found that listening to music can boost a person's mood.",
-          "zh": "科学家们认为音乐与人们的情感息息相关。麦吉尔大学的瓦莱丽·N·萨利姆普尔一直致力于研究音乐与人类大脑。她发现聆听美妙的音乐能让人感到兴奋、快乐和放松。德国的专家也发现，听音乐能够改善一个人的情绪。",
+          "en": "Scientists believe that music has something to do with people's feelings.",
+          "zh": "科学家们认为音乐与人们的情感息息相关。",
           "words": [
             {
               "w": "have something to do with",
               "pos": "phr.",
               "zh": "与……有关"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Valorie N. Salimpoor has studied music and the human brain(大脑) at McGill University.",
+          "zh": "麦吉尔大学的瓦莱丽·N·萨利姆普尔一直致力于研究音乐与人类大脑。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "She has found that listening to beautiful music makes people excited, happy and relaxed.",
+          "zh": "她发现聆听美妙的音乐能让人感到兴奋、快乐和放松。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Experts in Germany have found that listening to music can boost a person's mood.",
+          "zh": "德国的专家也发现，听音乐能够改善一个人的情绪。",
+          "words": [
             {
               "w": "boost a person's mood",
               "pos": "phr.",
@@ -3253,14 +3555,9 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Music is also good for your body. For example, a study called \"From Music-Beat(节拍) to Heart-Beat\" showed that music can lower blood pressure(血压), which is good for your health. What's more, music gets the blood pumping(血液循环) when you exercise. A group of scientists have found that people run faster and longer when they listen to music. They studied bikers who listened to music with a fast beat. While riding, the faster the beat was, the faster the bikers rode.",
-          "zh": "音乐对你的身体同样大有裨益。例如，一项名为“从音乐节拍到心跳节拍”的研究表明，音乐能够降低血压，这对你的健康很有好处。此外，当你运动时，音乐能促进血液循环。一组科学家发现，人们听着音乐跑步时会跑得更快、更久。他们研究了听着快节奏音乐的骑行者——骑行过程中，节拍越快，骑行者骑得就越快。",
+          "en": "Music is also good for your body.",
+          "zh": "音乐对你的身体同样大有裨益。",
           "words": [
-            {
-              "w": "lower blood pressure",
-              "pos": "phr.",
-              "zh": "降低血压"
-            },
             {
               "w": "the + 比较级, the + 比较级",
               "pos": "phr.",
@@ -3269,15 +3566,64 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "For example, a study called \"From Music-Beat(节拍) to Heart-Beat\" showed that music can lower blood pressure(血压), which is good for your health.",
+          "zh": "例如，一项名为“从音乐节拍到心跳节拍”的研究表明，音乐能够降低血压，这对你的健康很有好处。",
+          "words": [
+            {
+              "w": "lower blood pressure",
+              "pos": "phr.",
+              "zh": "降低血压"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "What's more, music gets the blood pumping(血液循环) when you exercise.",
+          "zh": "此外，当你运动时，音乐能促进血液循环。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "A group of scientists have found that people run faster and longer when they listen to music.",
+          "zh": "一组科学家发现，人们听着音乐跑步时会跑得更快、更久。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "They studied bikers who listened to music with a fast beat. While riding, the faster the beat was, the faster the bikers rode.",
+          "zh": "他们研究了听着快节奏音乐的骑行者——骑行过程中，节拍越快，骑行者骑得就越快。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "How else is music good for your health? According to a study called \"Music Improves Sleep Quality in Students\", it can help you get better sleep. This study showed college students had a difficult time sleeping. Some of the students were told to listen to relaxing classical music before bedtime. Those students slept better and even felt happier.",
-          "zh": "音乐还有哪些益处能增进健康呢？根据一项名为“音乐改善学生睡眠质量”的研究，它能帮助你睡得更好。这项研究表明大学生们存在入睡困难的问题。其中一部分学生被安排在睡前聆听舒缓的古典音乐，结果这些学生睡得更香，甚至感觉更开心了。",
+          "en": "How else is music good for your health?",
+          "zh": "音乐还有哪些益处能增进健康呢？",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "According to a study called \"Music Improves Sleep Quality in Students\", it can help you get better sleep.",
+          "zh": "根据一项名为“音乐改善学生睡眠质量”的研究，它能帮助你睡得更好。",
           "words": [
             {
               "w": "according to",
               "pos": "phr.",
               "zh": "根据；按照"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "This study showed college students had a difficult time sleeping.",
+          "zh": "这项研究表明大学生们存在入睡困难的问题。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Some of the students were told to listen to relaxing classical music before bedtime. Those students slept better and even felt happier.",
+          "zh": "其中一部分学生被安排在睡前聆听舒缓的古典音乐，结果这些学生睡得更香，甚至感觉更开心了。",
+          "words": [
             {
               "w": "classical music",
               "pos": "n.",
@@ -3287,14 +3633,15 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Scientists in England have shown that music helps students learn. Listening to music can help you when you're learning something new. It can also help you better remember what you've learned. It can even help when you take a test. Students who listened to background(背景的) music during a test answered more test questions. They got more correct answers, too.",
-          "zh": "英国的科学家已经证明音乐有助于学生学习。当你学习新知识时，听音乐能助你一臂之力；它还能帮助你更好地记住学过的内容；甚至在你参加考试时也能发挥作用。考试期间听背景音乐的学生答完了更多考题，并且答对的题目也更多。",
+          "en": "Scientists in England have shown that music helps students learn.",
+          "zh": "英国的科学家已经证明音乐有助于学生学习。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Listening to music can help you when you're learning something new. It can also help you better remember what you've learned. It can even help when you take a test.",
+          "zh": "当你学习新知识时，听音乐能助你一臂之力；它还能帮助你更好地记住学过的内容；甚至在你参加考试时也能发挥作用。",
           "words": [
-            {
-              "w": "background music",
-              "pos": "n.",
-              "zh": "背景音乐"
-            },
             {
               "w": "take a test",
               "pos": "phr.",
@@ -3303,21 +3650,52 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 5,
+          "en": "Students who listened to background(背景的) music during a test answered more test questions. They got more correct answers, too.",
+          "zh": "考试期间听背景音乐的学生答完了更多考题，并且答对的题目也更多。",
+          "words": [
+            {
+              "w": "background music",
+              "pos": "n.",
+              "zh": "背景音乐"
+            }
+          ]
+        },
+        {
           "para": 6,
-          "en": "Music is more than a beautiful art. It can make your lives better. It can improve your mood, your health, and even your grades. In short, it's good for you. So make time for music, and you won't be sorry!",
-          "zh": "音乐不仅仅是一门优美的艺术，它还能让我们的生活更美好。它能改善你的情绪、增进你的健康，甚至提升你的成绩。简而言之，音乐对你有益。所以抽出时间听听音乐吧，你绝不会后悔！",
+          "en": "Music is more than a beautiful art. It can make your lives better.",
+          "zh": "音乐不仅仅是一门优美的艺术，它还能让我们的生活更美好。",
           "words": [
             {
               "w": "more than",
               "pos": "phr.",
               "zh": "不仅仅；多于"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "It can improve your mood, your health, and even your grades.",
+          "zh": "它能改善你的情绪、增进你的健康，甚至提升你的成绩。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "In short, it's good for you.",
+          "zh": "简而言之，音乐对你有益。",
+          "words": [
             {
               "w": "in short",
               "pos": "phr.",
               "zh": "简而言之"
             }
           ]
+        },
+        {
+          "para": 6,
+          "en": "So make time for music, and you won't be sorry!",
+          "zh": "所以抽出时间听听音乐吧，你绝不会后悔！",
+          "words": []
         }
       ]
     },
@@ -3576,19 +3954,69 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Surprise parties are very popular because many people would like to give [[61|their]] family and friends a great surprise when a big day comes. However, do you know what a surprise party is like? Let me give you [[62|an]] example. It was half past six [[63|on]] Sunday evening. Bob invited his father Mr. Green [[64|to play]] chess. When Mr. Green [[65|opened]] the door, he found the room was dark. He couldn't see [[66|clearly]]. Suddenly, a lion caught him. He was a little afraid. Then the light was on. He found the lion was Bob! Behind Bob, Mr. Green saw his wife and a few [[67|guests]]. All of them said to Mr. Green, \"Happy birthday!\" Mr. Green smiled happily.",
-          "zh": "惊喜派对非常受欢迎，因为许多人都想在重要日子到来时给家人和朋友一个大惊喜。不过，你知道惊喜派对是什么样的吗？让我给你举个例子。那是一个周日晚上六点半。鲍勃邀请父亲格林先生一起下国际象棋。当格林先生推开门时，他发现房间里漆黑一片，看不清楚。突然，一只“狮子”抓住了他，他吓了一跳。接着灯光亮起，他发现那只狮子竟是鲍勃！在鲍勃身后，格林先生看到了自己的妻子和几位客人。所有人齐声对格林先生说：“生日快乐！”格林先生开心地笑了。",
+          "en": "Surprise parties are very popular because many people would like to give [[61|their]] family and friends a great surprise when a big day comes.",
+          "zh": "惊喜派对非常受欢迎，因为许多人都想在重要日子到来时给家人和朋友一个大惊喜。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "However, do you know what a surprise party is like?",
+          "zh": "不过，你知道惊喜派对是什么样的吗？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Let me give you [[62|an]] example.",
+          "zh": "让我给你举个例子。",
           "words": [
             {
               "w": "give sb. an example",
               "pos": "phr.",
               "zh": "给某人举个例子"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "It was half past six [[63|on]] Sunday evening.",
+          "zh": "那是一个周日晚上六点半。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Bob invited his father Mr. Green [[64|to play]] chess.",
+          "zh": "鲍勃邀请父亲格林先生一起下国际象棋。",
+          "words": [
             {
               "w": "invite sb. to do sth.",
               "pos": "phr.",
               "zh": "邀请某人做某事"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "When Mr. Green [[65|opened]] the door, he found the room was dark. He couldn't see [[66|clearly]].",
+          "zh": "当格林先生推开门时，他发现房间里漆黑一片，看不清楚。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Suddenly, a lion caught him. He was a little afraid.",
+          "zh": "突然，一只“狮子”抓住了他，他吓了一跳。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Then the light was on. He found the lion was Bob!",
+          "zh": "接着灯光亮起，他发现那只狮子竟是鲍勃！",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Behind Bob, Mr. Green saw his wife and a few [[67|guests]].",
+          "zh": "在鲍勃身后，格林先生看到了自己的妻子和几位客人。",
+          "words": [
             {
               "w": "guest",
               "pos": "n.",
@@ -3597,15 +4025,34 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "All of them said to Mr. Green, \"Happy birthday!\" Mr. Green smiled happily.",
+          "zh": "所有人齐声对格林先生说：“生日快乐！”格林先生开心地笑了。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "You think a gift is good, but in fact, to your family, a surprise party is much [[68|better]]. We hope that a surprise party [[69|will make]] them feel they are the happiest people in the world. Finally, if the party [[70|is]] successful, you will feel glad.",
-          "zh": "你也许觉得送一件礼物很不错，但事实上，对你的家人来说，一场惊喜派对要好得多。我们希望惊喜派对能让他们觉得自己是世界上最幸福的人。最后，如果这场派对办得很成功，你也会感到十分欣喜。",
+          "en": "You think a gift is good, but in fact, to your family, a surprise party is much [[68|better]].",
+          "zh": "你也许觉得送一件礼物很不错，但事实上，对你的家人来说，一场惊喜派对要好得多。",
           "words": [
             {
               "w": "in fact",
               "pos": "phr.",
               "zh": "事实上"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "We hope that a surprise party [[69|will make]] them feel they are the happiest people in the world.",
+          "zh": "我们希望惊喜派对能让他们觉得自己是世界上最幸福的人。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Finally, if the party [[70|is]] successful, you will feel glad.",
+          "zh": "最后，如果这场派对办得很成功，你也会感到十分欣喜。",
+          "words": [
             {
               "w": "successful",
               "pos": "adj.",
@@ -3928,14 +4375,45 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "These days, students are trying a new kind of traveling. In the past, they could only go to the museums. That was boring for the teenagers. They often went there by bus. Many of them felt sleepy in the museum. They hardly ever had fun during the trip. But now they can go outdoors and take some outdoor activities. [[71|They can go to factories, villages and many other places they like.]] They explore(探索) the great outdoors and learn from the society(社会) and some of them even go to faraway places.",
-          "zh": "如今，学生们正在尝试一种全新的旅行方式。过去，他们只能去博物馆，这对青少年来说很无聊。他们常常乘公交车前往，许多人在博物馆里昏昏欲睡，旅途中几乎毫无乐趣。但现在他们可以走出户外，参加各种户外活动。他们可以去工厂、乡村以及许多其他自己喜欢的地方。他们探索广阔的大自然、向社会学习，其中一些人甚至会前往遥远的地方。",
+          "en": "These days, students are trying a new kind of traveling.",
+          "zh": "如今，学生们正在尝试一种全新的旅行方式。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "In the past, they could only go to the museums. That was boring for the teenagers.",
+          "zh": "过去，他们只能去博物馆，这对青少年来说很无聊。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "They often went there by bus. Many of them felt sleepy in the museum. They hardly ever had fun during the trip.",
+          "zh": "他们常常乘公交车前往，许多人在博物馆里昏昏欲睡，旅途中几乎毫无乐趣。",
           "words": [
             {
               "w": "hardly ever",
               "pos": "phr.",
               "zh": "几乎从不"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "But now they can go outdoors and take some outdoor activities.",
+          "zh": "但现在他们可以走出户外，参加各种户外活动。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "[[71|They can go to factories, villages and many other places they like.]]",
+          "zh": "他们可以去工厂、乡村以及许多其他自己喜欢的地方。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "They explore(探索) the great outdoors and learn from the society(社会) and some of them even go to faraway places.",
+          "zh": "他们探索广阔的大自然、向社会学习，其中一些人甚至会前往遥远的地方。",
+          "words": [
             {
               "w": "explore",
               "pos": "v.",
@@ -3950,14 +4428,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Experiential(体验式的) education is now very popular in many countries. [[72|It is also becoming more and more popular in China.]] Just look at the China International Travel Service Ltd, China's biggest travel agency(机构). It has more than 300 different travel programs for students and schools. [[73|More than 33 schools took part in the programs in 2023.]]",
-          "zh": "体验式教育如今在许多国家都非常流行。它在中国也正变得越来越受欢迎。看看中国最大的旅游机构——中国国际旅行社总社就知道了，它为学生和学校提供了超过300个不同的旅行项目。2023年有超过33所学校参与了这些项目。",
+          "en": "Experiential(体验式的) education is now very popular in many countries.",
+          "zh": "体验式教育如今在许多国家都非常流行。",
           "words": [
             {
               "w": "experiential",
               "pos": "adj.",
               "zh": "体验式的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "[[72|It is also becoming more and more popular in China.]]",
+          "zh": "它在中国也正变得越来越受欢迎。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Just look at the China International Travel Service Ltd, China's biggest travel agency(机构). It has more than 300 different travel programs for students and schools.",
+          "zh": "看看中国最大的旅游机构——中国国际旅行社总社就知道了，它为学生和学校提供了超过300个不同的旅行项目。",
+          "words": [
             {
               "w": "travel agency",
               "pos": "n.",
@@ -3966,15 +4457,46 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "[[73|More than 33 schools took part in the programs in 2023.]]",
+          "zh": "2023年有超过33所学校参与了这些项目。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "Where are the students going? They travel to fishing villages and farming villages in China. Some even go to English classes in England. Wherever they go, these travel programs help students get around. What's more, they can learn a lot from traveling. [[74|By doing so, they can learn how to care about others.]] It's an experience that students will never forget.",
-          "zh": "学生们都去哪里呢？他们前往中国的渔村和农庄，有些人甚至前往英国上英语课。无论走到哪里，这些旅行项目都能帮助学生们四处走走看看。更重要的是，他们能从旅行中学到很多东西。通过这样做，他们可以学会如何关爱他人。这是学生们永生难忘的经历。",
+          "en": "Where are the students going?",
+          "zh": "学生们都去哪里呢？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "They travel to fishing villages and farming villages in China. Some even go to English classes in England.",
+          "zh": "他们前往中国的渔村和农庄，有些人甚至前往英国上英语课。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Wherever they go, these travel programs help students get around.",
+          "zh": "无论走到哪里，这些旅行项目都能帮助学生们四处走走看看。",
           "words": [
             {
               "w": "get around",
               "pos": "phr.",
               "zh": "四处走动；到处游览"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "What's more, they can learn a lot from traveling.",
+          "zh": "更重要的是，他们能从旅行中学到很多东西。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "[[74|By doing so, they can learn how to care about others.]]",
+          "zh": "通过这样做，他们可以学会如何关爱他人。",
+          "words": [
             {
               "w": "care about",
               "pos": "phr.",
@@ -3983,15 +4505,40 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "It's an experience that students will never forget.",
+          "zh": "这是学生们永生难忘的经历。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "[[75|Traveling is also good for the farmers and fishermen.]] Fishing and farming villagers have a hard time in some places. It was not easy for them to make enough money. But now many people come to visit their villages. Visitors and groups of students' coming every year bring them a lot of income(收入) and a better life.",
-          "zh": "旅行对农民和渔民同样大有好处。在一些地方，渔民和农民过着艰难的生活，赚到足够的钱并不容易。但现在许多人前来参观他们的村庄。每年络绎不绝的游客和学生团体为他们带来了可观的收入和更美好的生活。",
+          "en": "[[75|Traveling is also good for the farmers and fishermen.]]",
+          "zh": "旅行对农民和渔民同样大有好处。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Fishing and farming villagers have a hard time in some places. It was not easy for them to make enough money.",
+          "zh": "在一些地方，渔民和农民过着艰难的生活，赚到足够的钱并不容易。",
           "words": [
             {
               "w": "have a hard time",
               "pos": "phr.",
               "zh": "过着艰难的日子"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "But now many people come to visit their villages.",
+          "zh": "但现在许多人前来参观他们的村庄。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Visitors and groups of students' coming every year bring them a lot of income(收入) and a better life.",
+          "zh": "每年络绎不绝的游客和学生团体为他们带来了可观的收入和更美好的生活。",
+          "words": [
             {
               "w": "income",
               "pos": "n.",

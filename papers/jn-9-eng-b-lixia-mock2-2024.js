@@ -441,8 +441,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"Everyone in our restaurant tries to help others. That's what we should do. I will keep doing this,\" Li Dan says.",
-          "zh": "“我们餐馆里的每个人都尽力去帮助别人。那是我们应该做的。我会一直这样做下去，”李丹说道。",
+          "en": "\"Everyone in our restaurant tries to help others.",
+          "zh": "“我们餐馆里的每个人都尽力去帮助别人。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "That's what we should do.",
+          "zh": "那是我们应该做的。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "I will keep doing this,\" Li Dan says.",
+          "zh": "我会一直这样做下去，”李丹说道。",
           "words": [
             {
               "w": "keep doing",
@@ -706,14 +718,27 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "MUSIC FESTIVAL: Enjoy days of music and performances! JUNE 23, THURSDAY — JUNE 26, SUNDAY. CONCERTS YOU CAN'T MISS!",
-          "zh": "音乐节：尽享数日音乐与精彩演出！6 月 23 日（周四）至 6 月 26 日（周日）。不容错过的音乐会！",
+          "en": "MUSIC FESTIVAL · Enjoy days of music and performances!",
+          "zh": "音乐节：尽享数日音乐与精彩演出！",
           "words": [
             {
               "w": "performance",
               "pos": "n.",
               "zh": "表演；演出"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "JUNE 23, THURSDAY — JUNE 26, SUNDAY",
+          "zh": "6 月 23 日（周四）至 6 月 26 日（周日）。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "CONCERTS YOU CAN'T MISS!",
+          "zh": "不容错过的音乐会！",
+          "words": [
             {
               "w": "concert",
               "pos": "n.",
@@ -723,7 +748,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "COUNTRY MUSIC — Time: Thursday 7:00 p.m. — 9:00 p.m.; Place: the Central Square; Price: $10/an adult, $5/a child.",
+          "en": "COUNTRY MUSIC · Time: Thursday 7:00 p.m. — 9:00 p.m. Place: the Central Square · Price: $10/an adult; $5/a child",
           "zh": "乡村音乐——时间：周四晚上 7:00—9:00；地点：中央广场；票价：成人 10 美元/人，儿童 5 美元/人。",
           "words": [
             {
@@ -740,7 +765,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "ROCK — Time: Sunday 7:00 p.m. — 9:00 p.m.; Place: the Sports Center; Price: $20/an adult, $10/a child.",
+          "en": "ROCK · Time: Sunday 7:00 p.m. — 9:00 p.m. Place: the Sports Center · Price: $20/an adult; $10/a child",
           "zh": "摇滚音乐——时间：周日晚上 7:00—9:00；地点：体育中心；票价：成人 20 美元/人，儿童 10 美元/人。",
           "words": [
             {
@@ -769,7 +794,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "JAZZ — Time: Saturday 6:00 p.m. — 8:00 p.m.; Place: the Riverside Music Hall; Price: $25/an adult, $10/a child.",
+          "en": "JAZZ · Time: Saturday 6:00 p.m. — 8:00 p.m. Place: the Riverside Music Hall · Price: $25/an adult; $10/a child",
           "zh": "爵士音乐——时间：周六晚上 6:00—8:00；地点：河畔音乐厅；票价：成人 25 美元/人，儿童 10 美元/人。",
           "words": [
             {
@@ -781,7 +806,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "For more information, please contact Katie at 5463-7943 or Katie@musicfest.com.",
+          "en": "For more information, please contact Katie at 5463-7943 or Katie@musicfest.com",
           "zh": "如需了解更多信息，请致电 5463-7943 或发送邮件至 Katie@musicfest.com 联系凯蒂。",
           "words": [
             {
@@ -1094,7 +1119,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "People with the fixed one believe that intelligence and skills are innate — it's something that we're born with and there is no room for change.",
+          "en": "People with the fixed one believe that intelligence and skills are <u>innate</u> — it's something that we're born with and there is no room for change.",
           "zh": "拥有固定型思维的人认为智力和技能是天生的——这是我们与生俱来的，没有改变的余地。",
           "words": [
             {
@@ -1962,8 +1987,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "____41____",
-          "zh": "【41】变色龙以其变色能力而闻名。",
+          "en": "[[41|Chameleons are famous for their ability to change colors.]]",
+          "zh": "变色龙以其变色能力而闻名。",
           "words": []
         },
         {
@@ -2026,8 +2051,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "____42____",
-          "zh": "【42】那么，如果颜色不是用来躲避危险的，变色龙是如何保证安全的呢？",
+          "en": "[[42|So if colors are not for hiding from danger, how do chameleons stay safe?]]",
+          "zh": "那么，如果颜色不是用来躲避危险的，变色龙是如何保证安全的呢？",
           "words": []
         },
         {
@@ -2055,8 +2080,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "____43____",
-          "zh": "【43】相反，那让它看起来更像一片在风中摇曳的树叶。",
+          "en": "[[43|Instead, that makes it look more like a leaf swinging in the wind.]]",
+          "zh": "相反，那让它看起来更像一片在风中摇曳的树叶。",
           "words": []
         },
         {
@@ -2090,8 +2115,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "____44____",
-          "zh": "【44】然后它突然伸出舌头抓住那只昆虫。",
+          "en": "[[44|Then it shoots out its tongue to catch the insect all of a sudden.]]",
+          "zh": "然后它突然伸出舌头抓住那只昆虫。",
           "words": []
         },
         {
@@ -2144,8 +2169,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Chameleons are amazing animals. But like many other animals, they're in trouble.",
-          "zh": "变色龙是神奇的动物。但像许多其他动物一样，它们正身处困境。",
+          "en": "Chameleons are amazing animals.",
+          "zh": "变色龙是神奇的动物。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "But like many other animals, they're in trouble.",
+          "zh": "但像许多其他动物一样，它们正身处困境。",
           "words": [
             {
               "w": "in trouble",
@@ -2156,8 +2187,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "____45____",
-          "zh": "【45】目前许多种类的变色龙都处于濒危状态。",
+          "en": "[[45|Many kinds of chameleons are endangered at present.]]",
+          "zh": "目前许多种类的变色龙都处于濒危状态。",
           "words": []
         },
         {
@@ -2450,8 +2481,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "B: Sure, Tom. ____46____",
-          "zh": "B：当然可以，汤姆。【46】发生什么事了？",
+          "en": "B: Sure, Tom. [[46|What happened?]]",
+          "zh": "B：当然可以，汤姆。发生什么事了？",
           "words": []
         },
         {
@@ -2485,8 +2516,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "A: ____47____",
-          "zh": "A：【47】我应该早到还是稍微晚一点到？",
+          "en": "A: [[47|Should I arrive early or a little late?]]",
+          "zh": "A：我应该早到还是稍微晚一点到？",
           "words": []
         },
         {
@@ -2515,14 +2546,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 8,
-          "en": "B: Well. ____48____ Flowers may be a good choice.",
-          "zh": "B：嗯。【48】那样会很好。鲜花或许是不错的选择。",
+          "en": "B: Well. [[48|That would be nice.]] Flowers may be a good choice.",
+          "zh": "B：嗯。那样会很好。鲜花或许是不错的选择。",
           "words": []
         },
         {
           "para": 9,
-          "en": "A: Great! ____49____",
-          "zh": "A：太棒了！【49】那餐桌礼仪呢？",
+          "en": "A: Great! [[49|What about table manners?]]",
+          "zh": "A：太棒了！那餐桌礼仪呢？",
           "words": []
         },
         {
@@ -2544,8 +2575,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 11,
-          "en": "A: That's great. ____50____",
-          "zh": "A：太好了。【50】谢谢你的帮助。",
+          "en": "A: That's great. [[50|Thank you for your help.]]",
+          "zh": "A：太好了。谢谢你的帮助。",
           "words": []
         },
         {
@@ -3255,8 +3286,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "I had questioned whether or not I should ____51____ the meet.",
-          "zh": "我曾怀疑自己是否应该【51】参加这场运动会。",
+          "en": "I had questioned whether or not I should [[51|attend]] the meet.",
+          "zh": "我曾怀疑自己是否应该参加这场运动会。",
           "words": [
             {
               "w": "question",
@@ -3272,8 +3303,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "But there I was ready ____52____ the 3,000-meter run.",
-          "zh": "但我还是站在那里，准备好了【52】参加 3000 米长跑。",
+          "en": "But there I was ready [[52|for]] the 3,000-meter run.",
+          "zh": "但我还是站在那里，准备好了参加 3000 米长跑。",
           "words": [
             {
               "w": "be ready for",
@@ -3284,14 +3315,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "\"Ready... set...\" The gun sounded and we were off.",
-          "zh": "“各就各位……预备……”发令枪响，我们冲了出去。",
+          "en": "\"Ready... set...\"",
+          "zh": "“各就各位……预备……”",
           "words": []
         },
         {
           "para": 2,
-          "en": "Soon, I began to feel ashamed (羞愧的) ____53____ I fell farther and farther behind.",
-          "zh": "很快，【53】随着我落得越来越远，我开始感到羞愧。",
+          "en": "The gun sounded and we were off.",
+          "zh": "发令枪响，我们冲了出去。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Soon, I began to feel ashamed (羞愧的) [[53|as]] I fell farther and farther behind.",
+          "zh": "很快，随着我落得越来越远，我开始感到羞愧。",
           "words": [
             {
               "w": "ashamed",
@@ -3307,14 +3344,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"Hooray!\" The crowd shouted. It was the loudest cheer I had ever ____54____ at a meet.",
-          "zh": "“好耶！”人群高喊起来。那是我在运动会上曾经【54】听过的最响亮的欢呼声。",
+          "en": "\"Hooray!\" The crowd shouted.",
+          "zh": "“好耶！”人群高喊起来。",
           "words": [
             {
               "w": "crowd",
               "pos": "n.",
               "zh": "人群"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "It was the loudest cheer I had ever [[54|heard]] at a meet.",
+          "zh": "那是我在运动会上曾经听过的最响亮的欢呼声。",
+          "words": [
             {
               "w": "cheer",
               "pos": "n.",
@@ -3324,8 +3368,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The first-place runner was two laps (圈) ____55____ me when she crossed the finish line.",
-          "zh": "当第一名选手冲过终点线时，她【55】领先我两圈。",
+          "en": "The first-place runner was two laps (圈) [[55|ahead of]] me when she crossed the finish line.",
+          "zh": "当第一名选手冲过终点线时，她领先我两圈。",
           "words": [
             {
               "w": "ahead of",
@@ -3341,8 +3385,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"Maybe I should give up,\" I thought as I ran. However, I ____56____ going.",
-          "zh": "“也许我该放弃了，”我边跑边想。然而，我还是【56】继续跑了下去。",
+          "en": "\"Maybe I should give up,\" I thought as I ran.",
+          "zh": "“也许我该放弃了，”我边跑边想。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "However, I [[56|continued]] going.",
+          "zh": "然而，我还是继续跑了下去。",
           "words": [
             {
               "w": "continue doing",
@@ -3353,8 +3403,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "During the last two laps, I ran in pain and decided not to race next year, even if my ____57____ would be healed by then.",
-          "zh": "在最后两圈里，我忍痛奔跑，决定明年不再参赛，即使到那时我的【57】脚已经痊愈。",
+          "en": "During the last two laps, I ran in pain and decided not to race next year, even if my [[57|foot]] would be healed by then.",
+          "zh": "在最后两圈里，我忍痛奔跑，决定明年不再参赛，即使到那时我的脚已经痊愈。",
           "words": [
             {
               "w": "in pain",
@@ -3365,8 +3415,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "When I finished, I heard ____58____ cheers.",
-          "zh": "当我跑完时，我听到了【58】更响亮的欢呼声。",
+          "en": "When I finished, I heard [[58|louder]] cheers.",
+          "zh": "当我跑完时，我听到了更响亮的欢呼声。",
           "words": []
         },
         {
@@ -3383,8 +3433,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "\"They ____59____ be cheering for the boys,\" I was quite sure about it.",
-          "zh": "“他们【59】一定是在为男生们加油，”我对此十分笃定。",
+          "en": "\"They [[59|must]] be cheering for the boys,\" I was quite sure about it.",
+          "zh": "“他们一定是在为男生们加油，”我对此十分笃定。",
           "words": []
         },
         {
@@ -3401,8 +3451,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "\"Wow, you've shown a lot of ____60____!\" One of them told me. \"We were cheering for you. Did you hear ____61____?\"",
-          "zh": "“哇，你展现了莫大的【60】勇气！”其中一人对我说，“我们是在为你加油，你听见【61】我们了吗？”",
+          "en": "\"Wow, you've shown a lot of [[60|courage]]!\" One of them told me. \"We were cheering for you. Did you hear [[61|us]]?\"",
+          "zh": "“哇，你展现了莫大的勇气！”其中一人对我说，“我们是在为你加油，你听见我们了吗？”",
           "words": [
             {
               "w": "courage",
@@ -3413,8 +3463,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 8,
-          "en": "At that time, I was filled with hope and decided to ____62____ the run next year.",
-          "zh": "那一刻，我心中充满希望，决定明年【62】坚持参加这项长跑。",
+          "en": "At that time, I was filled with hope and decided to [[62|stick to]] the run next year.",
+          "zh": "那一刻，我心中充满希望，决定明年坚持参加这项长跑。",
           "words": [
             {
               "w": "be filled with",
@@ -3430,8 +3480,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 8,
-          "en": "I realized that people aren't always measured (衡量) in medals or victories, but in the ____63____ we overcome.",
-          "zh": "我意识到，衡量人并不总是凭奖牌或胜利，而是凭我们克服的【63】困难。",
+          "en": "I realized that people aren't always measured (衡量) in medals or victories, but in the [[63|difficulties]] we overcome.",
+          "zh": "我意识到，衡量人并不总是凭奖牌或胜利，而是凭我们克服的困难。",
           "words": [
             {
               "w": "measure",
@@ -3447,14 +3497,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 8,
-          "en": "The strongest people are not always those who win, but those who don't give up, ____64____ when they are losing.",
-          "zh": "最强大的人并不总是获胜的人，而是那些不放弃的人，【64】即使在落败时也绝不放弃。",
+          "en": "The strongest people are not always those who win, but those who don't give up, [[64|even]] when they are losing.",
+          "zh": "最强大的人并不总是获胜的人，而是那些不放弃的人，即使在落败时也绝不放弃。",
           "words": []
         },
         {
           "para": 8,
-          "en": "Sometimes loss can also be a(n) ____65____.",
-          "zh": "有时候，失败也可以是一种【65】成功。",
+          "en": "Sometimes loss can also be a(n) [[65|success]].",
+          "zh": "有时候，失败也可以是一种成功。",
           "words": [
             {
               "w": "loss",
@@ -3724,8 +3774,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "During the Warring States Period, there was (66)______ man called Ban from the State of Lu.",
-          "zh": "战国时期，鲁国有一位【66】名叫班的男子。",
+          "en": "During the Warring States Period, there was [[66|a]] man called Ban from the State of Lu.",
+          "zh": "战国时期，鲁国有一位名叫班的男子。",
           "words": [
             {
               "w": "the Warring States Period",
@@ -3742,8 +3792,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "He (67)______ (know) as the most excellent carpenter (木匠) then.",
-          "zh": "当时他【67】被誉为最杰出的木匠。",
+          "en": "He [[67|was known]] as the most excellent carpenter (木匠) then.",
+          "zh": "当时他被誉为最杰出的木匠。",
           "words": [
             {
               "w": "be known as",
@@ -3771,8 +3821,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "It was so lifelike that it flew (68)______ the sky for three days.",
-          "zh": "它如此逼真，以至于【68】在天空中飞了三天。",
+          "en": "It was so lifelike that it flew [[68|in]] the sky for three days.",
+          "zh": "它如此逼真，以至于在天空中飞了三天。",
           "words": [
             {
               "w": "lifelike",
@@ -3789,14 +3839,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "He (69)______ (hold) up his ax and said, \"I am a great carpenter. No matter what kind of wood it is, I can make it into anything.\"",
-          "zh": "他【69】举起斧头说：“我是一名伟大的木匠。无论是什么木头，我都能把它做成任何东西。”",
+          "en": "He [[69|held]] up his ax and said, \"I am a great carpenter.",
+          "zh": "他举起斧头说：“我是一名伟大的木匠。",
           "words": [
             {
               "w": "hold up",
               "pos": "phr.",
               "zh": "举起"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "No matter what kind of wood it is, I can make it into anything.\"",
+          "zh": "无论是什么木头，我都能把它做成任何东西。”",
+          "words": [
             {
               "w": "no matter what",
               "pos": "phr.",
@@ -3812,8 +3869,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "\"This young carpenter (70)______ (talk) big now,\" they thought.",
-          "zh": "“这个年轻木匠现在【70】正在吹牛呢，”他们心想。",
+          "en": "\"This young carpenter [[70|is talking]] big now,\" they thought.",
+          "zh": "“这个年轻木匠现在正在吹牛呢，”他们心想。",
           "words": [
             {
               "w": "talk big",
@@ -3824,8 +3881,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "One of them pointed to the big red door behind him and said, \"Young man, can you make a (71)______ (good) door than this one?\"",
-          "zh": "其中一人指着他身后的大红门说：“年轻人，你能做出一扇比这扇【71】更好的门吗？”",
+          "en": "One of them pointed to the big red door behind him and said, \"Young man, can you make a [[71|better]] door than this one?\"",
+          "zh": "其中一人指着他身后的大红门说：“年轻人，你能做出一扇比这扇更好的门吗？”",
           "words": [
             {
               "w": "point to",
@@ -3836,8 +3893,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The young carpenter raised his head high (72)______ (show) his confidence.",
-          "zh": "年轻木匠高高扬起头【72】以显示他的自信。",
+          "en": "The young carpenter raised his head high [[72|to show]] his confidence.",
+          "zh": "年轻木匠高高扬起头以显示他的自信。",
           "words": [
             {
               "w": "confidence",
@@ -3848,20 +3905,38 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Then he said, \"No problem! I used to be a student of Lu Ban.\"",
-          "zh": "接着他说：“没问题！我曾经是鲁班的徒弟。”",
+          "en": "Then he said, \"No problem!",
+          "zh": "接着他说：“没问题！",
           "words": []
         },
         {
           "para": 2,
-          "en": "The crowd laughed again. Someone said, \"This is Lu Ban's home. He made this door (73)______ (he).\"",
-          "zh": "人群又大笑起来。有人说：“这就是鲁班的家。这扇门是他【73】亲自做的。”",
+          "en": "I used to be a student of Lu Ban.\"",
+          "zh": "我曾经是鲁班的徒弟。”",
           "words": []
         },
         {
           "para": 2,
-          "en": "The young carpenter's face turned red and he ran away (74)______ (quick).",
-          "zh": "年轻木匠的脸涨得通红，【74】飞快地跑开了。",
+          "en": "The crowd laughed again.",
+          "zh": "人群又大笑起来。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Someone said, \"This is Lu Ban's home.",
+          "zh": "有人说：“这就是鲁班的家。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "He made this door [[73|himself]].\"",
+          "zh": "这扇门是他亲自做的。”",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "The young carpenter's face turned red and he ran away [[74|quickly]].",
+          "zh": "年轻木匠的脸涨得通红，飞快地跑开了。",
           "words": [
             {
               "w": "run away",
@@ -3884,8 +3959,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "It means showing off slight (微不足道的) (75)______ (skill) in front of an expert.",
-          "zh": "它指的是在行家面前卖弄微不足道的【75】本领。",
+          "en": "It means showing off slight (微不足道的) [[75|skills]] in front of an expert.",
+          "zh": "它指的是在行家面前卖弄微不足道的本领。",
           "words": [
             {
               "w": "show off",

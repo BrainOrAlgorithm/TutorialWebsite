@@ -894,7 +894,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Job duties: ① Teaching primary school students Chinese, English, and Mathematics; ② Preparing teaching materials; ③ Answering parents' and students' questions.",
+          "en": "Job duties (工作职责): ① Teaching primary school students Chinese, English, and Mathematics ② · Preparing teaching materials ③ · Answering parents' and students' questions",
           "zh": "工作职责：① 教授小学生语文、英语和数学；② 准备教学资料；③ 解答家长与学生的问题。",
           "words": [
             {
@@ -911,7 +911,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Location: City Centre. Requirement: University graduate. Please contact Miss Cheng at 331-538526 on or before 16 August.",
+          "en": "Location: City Centre · Requirement: University graduate · Please contact Miss Cheng at 331-538526 on or before 16 August.",
           "zh": "地点：市中心。要求：大学毕业生。请于 8 月 16 日或之前致电 331-538526 联系程小姐。",
           "words": [
             {
@@ -928,8 +928,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Fashion Designer — KIDS' WORLD. Responsibilities: Designing kids' clothing; Doing research on the latest fashion styles; Communicating with customers.",
-          "zh": "服装设计师 —— 儿童世界。岗位职责：设计童装；研究最新时尚潮流；与顾客沟通交流。",
+          "en": "Fashion Designer — KIDS' WORLD · Responsibilities:",
+          "zh": "服装设计师 —— 儿童世界。",
           "words": [
             {
               "w": "designer",
@@ -945,14 +945,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Job requirements: At least three years' experience in the fashion industry; Creative and hard-working. If you are interested, you may send your resume to Mr. Zhang, Room 402, Sunshine Building, 17 Green Road.",
-          "zh": "任职要求：至少三年服装行业经验；富有创造力且勤奋刻苦。如有意向，可将简历寄至格林路 17 号阳光大厦 402 室张先生收。",
+          "en": "◇ Designing kids' clothing ◇ · Doing research on the latest fashion styles ◇ · Communicating with customers",
+          "zh": "岗位职责：设计童装；研究最新时尚潮流；与顾客沟通交流。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Job requirements: ◇ At least three years' experience in the fashion industry ◇ · Creative and hard-working",
+          "zh": "任职要求：至少三年服装行业经验；富有创造力且勤奋刻苦。",
           "words": [
             {
               "w": "experience",
               "pos": "n.",
               "zh": "经验"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "If you are interested, you may send your resume (简历) to: Mr. Zhang · Room 402, Sunshine Building, 17 Green Road",
+          "zh": "如有意向，可将简历寄至格林路 17 号阳光大厦 402 室张先生收。",
+          "words": [
             {
               "w": "resume",
               "pos": "n.",
@@ -962,8 +975,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Secret Corner Cafe: Are you cheerful, polite, detail-minded and responsible? If yes, join us!",
-          "zh": "秘密角落咖啡馆：你开朗、有礼貌、注重细节且有责任心吗？如果是，欢迎加入我们！",
+          "en": "Secret Corner Cafe · Are you cheerful, polite, detail-minded and responsible?",
+          "zh": "秘密角落咖啡馆：你开朗、有礼貌、注重细节且有责任心吗？",
           "words": [
             {
               "w": "cheerful",
@@ -979,14 +992,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "We are located in Seaside Town. Our customers love the peaceful and relaxing environment here. We are now looking for a shopkeeper, who needs to help keep the cafe clean and tidy, keep good relationships with our customers and sell our food and drinks. Working on public holidays is required.",
-          "zh": "我们位于海滨小镇，顾客很喜欢这里宁静放松的环境。现招聘一名店长，需负责保持咖啡馆整洁、与顾客维系良好关系并售卖食品与饮品。需在法定节假日上班。",
+          "en": "If yes, join us!",
+          "zh": "如果是，欢迎加入我们！",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "We are located in Seaside Town. Our customers love the peaceful and relaxing environment here.",
+          "zh": "我们位于海滨小镇，顾客很喜欢这里宁静放松的环境。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "We are now looking for a shopkeeper, who needs to help keep the cafe clean and tidy, keep good relationships with our customers and sell our food and drinks.",
+          "zh": "现招聘一名店长，需负责保持咖啡馆整洁、与顾客维系良好关系并售卖食品与饮品。",
           "words": [
             {
               "w": "shopkeeper",
               "pos": "n.",
               "zh": "店长；店主"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Working on public holidays is required.",
+          "zh": "需在法定节假日上班。",
+          "words": [
             {
               "w": "public holiday",
               "pos": "n.",
@@ -996,8 +1028,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Would you like to work with us? Please send an email to Mr. Li at sccafe@gmail.com.",
-          "zh": "你愿意和我们一起工作吗？请发邮件至 sccafe@gmail.com 联系李先生。",
+          "en": "Would you like to work with us?",
+          "zh": "你愿意和我们一起工作吗？",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Please send an email to Mr. Li at sccafe@gmail.com",
+          "zh": "请发邮件至 sccafe@gmail.com 联系李先生。",
           "words": []
         }
       ],
@@ -2846,8 +2884,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "\"I feel my heart beating, my eyes widen and almost automatically (自动地), I start to smile,\" Prayitno Goenarto said. ____41____",
-          "zh": "“我感到心跳加速，双眼睁大，几乎不由自主地露出微笑，”普拉伊特诺·戈纳托说。【41】",
+          "en": "\"I feel my heart beating, my eyes widen and almost automatically (自动地), I start to smile,\" Prayitno Goenarto said.",
+          "zh": "“我感到心跳加速，双眼睁大，几乎不由自主地露出微笑，”普拉伊特诺·戈纳托说。",
           "words": [
             {
               "w": "automatically",
@@ -2860,6 +2898,12 @@ window.JINAN_PAPERS.push({
               "zh": "睁大；变宽"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "[[41|This is how he feels when he sees a new kind of bird.]]",
+          "zh": "这就是他看到一种新鸟类时的感受。",
+          "words": []
         },
         {
           "para": 3,
@@ -2886,8 +2930,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "When he became sick in college, his doctor asked him to go out more often for sunlight, exercise and fresh air. ____42____",
-          "zh": "他在大学期间生病时，医生嘱咐他多出去晒太阳、锻炼和呼吸新鲜空气。【42】",
+          "en": "When he became sick in college, his doctor asked him to go out more often for sunlight, exercise and fresh air.",
+          "zh": "他在大学期间生病时，医生嘱咐他多出去晒太阳、锻炼和呼吸新鲜空气。",
           "words": [
             {
               "w": "fresh air",
@@ -2895,6 +2939,12 @@ window.JINAN_PAPERS.push({
               "zh": "新鲜空气"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "[[42|That's when he started watching birds.]]",
+          "zh": "他就是从那时开始观鸟的。",
+          "words": []
         },
         {
           "para": 4,
@@ -2934,8 +2984,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "____43____ He might get lost.",
-          "zh": "【43】他可能会迷路。",
+          "en": "[[43|It can be dangerous.]]",
+          "zh": "这可能会很危险。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "He might get lost.",
+          "zh": "他可能会迷路。",
           "words": [
             {
               "w": "get lost",
@@ -3005,8 +3061,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "____44____ This helps more people learn about birds and take action to protect them.",
-          "zh": "【44】这能帮助更多人了解鸟类并采取行动保护它们。",
+          "en": "[[44|Moreover, he catches wonderful moments of birds.]]",
+          "zh": "此外，他还捕捉鸟类的精彩瞬间。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "This helps more people learn about birds and take action to protect them.",
+          "zh": "这能帮助更多人了解鸟类并采取行动保护它们。",
           "words": [
             {
               "w": "take action",
@@ -3023,8 +3085,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "____45____ They study and protect the rare birds.",
-          "zh": "【45】他们研究并保护珍稀鸟类。",
+          "en": "[[45|In China, there are lots of birdwatchers like Goenarto.]]",
+          "zh": "在中国，有很多像戈纳托一样的观鸟者。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "They study and protect the rare birds.",
+          "zh": "他们研究并保护珍稀鸟类。",
           "words": []
         },
         {
@@ -3601,8 +3669,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Like other people looking after babies, he is ____51____.",
-          "zh": "像其他照顾宝宝的人一样，他很【51】疲惫。",
+          "en": "Like other people looking after babies, he is [[51|tired]].",
+          "zh": "像其他照顾宝宝的人一样，他很疲惫。",
           "words": [
             {
               "w": "look after",
@@ -3631,8 +3699,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Mishak is a ____52____ from an elephant rescue (救援) center.",
-          "zh": "米沙克是一家大象救援中心的【52】饲养员。",
+          "en": "Mishak is a [[52|keeper]] from an elephant rescue (救援) center.",
+          "zh": "米沙克是一家大象救援中心的饲养员。",
           "words": [
             {
               "w": "keeper",
@@ -3648,8 +3716,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "____53____, many elephants meet problems, so they need rescuing here.",
-          "zh": "【53】不幸的是，许多大象遇到了麻烦，所以它们需要在这里得到救援。",
+          "en": "[[53|Unluckily]], many elephants meet problems, so they need rescuing here.",
+          "zh": "不幸的是，许多大象遇到了麻烦，所以它们需要在这里得到救援。",
           "words": [
             {
               "w": "unluckily",
@@ -3660,8 +3728,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "For one thing, hunters ____54____ elephants for their ivory.",
-          "zh": "一方面，偷猎者为了象牙而【54】猎杀大象。",
+          "en": "For one thing, hunters [[54|kill]] elephants for their ivory.",
+          "zh": "一方面，偷猎者为了象牙而猎杀大象。",
           "words": [
             {
               "w": "for one thing",
@@ -3677,8 +3745,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "For another, people build homes and plant fields where ____55____ used to live.",
-          "zh": "另一方面，人们在曾经是【55】大象居住的地方盖房子、种庄稼。",
+          "en": "For another, people build homes and plant fields where [[55|elephants]] used to live.",
+          "zh": "另一方面，人们在曾经是大象居住的地方盖房子、种庄稼。",
           "words": [
             {
               "w": "for another",
@@ -3695,8 +3763,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "They often cause serious damage (破坏), so farmers kill ____56____.",
-          "zh": "它们常常造成严重破坏，所以农民会捕杀【56】它们。",
+          "en": "They often cause serious damage (破坏), so farmers kill [[56|them]].",
+          "zh": "它们常常造成严重破坏，所以农民会捕杀它们。",
           "words": [
             {
               "w": "damage",
@@ -3724,8 +3792,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "When a baby elephant ____57____ its mother, it's also in great danger.",
-          "zh": "当一头小象【57】失去母亲时，它也处于极大危险中。",
+          "en": "When a baby elephant [[57|loses]] its mother, it's also in great danger.",
+          "zh": "当一头小象失去母亲时，它也处于极大危险中。",
           "words": [
             {
               "w": "in great danger",
@@ -3742,8 +3810,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "____58____ this milk, the baby has little chance to live.",
-          "zh": "【58】没有这种奶，小象几乎没有存活的机会。",
+          "en": "[[58|Without]] this milk, the baby has little chance to live.",
+          "zh": "没有这种奶，小象几乎没有存活的机会。",
           "words": [
             {
               "w": "have little chance to do",
@@ -3754,8 +3822,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Research shows that elephants, like people, have ____59____.",
-          "zh": "研究表明，大象像人类一样有【59】感情。",
+          "en": "Research shows that elephants, like people, have [[59|feelings]].",
+          "zh": "研究表明，大象像人类一样有感情。",
           "words": [
             {
               "w": "feeling",
@@ -3772,8 +3840,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The center's job is to raise these baby elephants and send them back to the ____60____ step by step.",
-          "zh": "救援中心的工作是抚养这些小象，并一步步把它们送回【60】野外。",
+          "en": "The center's job is to raise these baby elephants and send them back to the [[60|wild]] step by step.",
+          "zh": "救援中心的工作是抚养这些小象，并一步步把它们送回野外。",
           "words": [
             {
               "w": "step by step",
@@ -3789,8 +3857,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "First, keepers take turns looking after the baby elephants ____61____ they don't want an elephant to depend on one of the keepers too much.",
-          "zh": "首先，饲养员轮流照顾小象，【61】因为他们不想让小象过度依赖其中某一位饲养员。",
+          "en": "First, keepers take turns looking after the baby elephants [[61|because]] they don't want an elephant to depend on one of the keepers too much.",
+          "zh": "首先，饲养员轮流照顾小象，因为他们不想让小象过度依赖其中某一位饲养员。",
           "words": [
             {
               "w": "take turns doing",
@@ -3812,8 +3880,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "This is a(n) ____62____ part of the process because the elephants learn how to eat in the wild and communicate with others.",
-          "zh": "这是整个过程中【62】重要的一部分，因为大象会学习如何在野外觅食并与同伴交流。",
+          "en": "This is a(n) [[62|important]] part of the process because the elephants learn how to eat in the wild and communicate with others.",
+          "zh": "这是整个过程中重要的一部分，因为大象会学习如何在野外觅食并与同伴交流。",
           "words": [
             {
               "w": "process",
@@ -3829,8 +3897,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "When an elephant is four and no longer needs ____63____, keepers move it to the wild.",
-          "zh": "当一头大象满四岁、不再需要【63】奶时，饲养员就把它转移到野外。",
+          "en": "When an elephant is four and no longer needs [[63|milk]], keepers move it to the wild.",
+          "zh": "当一头大象满四岁、不再需要奶时，饲养员就把它转移到野外。",
           "words": [
             {
               "w": "no longer",
@@ -3841,8 +3909,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "This makes elephants become ____64____.",
-          "zh": "这会让大象变得【64】勇敢。",
+          "en": "This makes elephants become [[64|brave]].",
+          "zh": "这会让大象变得勇敢。",
           "words": [
             {
               "w": "brave",
@@ -3865,8 +3933,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "At bedtime, Mishak has to lie down and ____65____ with his baby elephant.",
-          "zh": "到了睡觉时间，米沙克必须躺下来和他的小象一起【65】睡觉。",
+          "en": "At bedtime, Mishak has to lie down and [[65|sleep]] with his baby elephant.",
+          "zh": "到了睡觉时间，米沙克必须躺下来和他的小象一起睡觉。",
           "words": [
             {
               "w": "bedtime",
@@ -4590,8 +4658,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "(66)______ 26-year-old pastry chef (面点师) from Shandong works from morning to night as people from across the country order her huabobo.",
-          "zh": "【66】这位来自山东的 26 岁面点师从早忙到晚，因为全国各地的人们都在订购她的花饽饽。",
+          "en": "[[66|The]] 26-year-old pastry chef (面点师) from Shandong works from morning to night as people from across the country order her huabobo.",
+          "zh": "这位来自山东的 26 岁面点师从早忙到晚，因为全国各地的人们都在订购她的花饽饽。",
           "words": [
             {
               "w": "pastry chef",
@@ -4607,8 +4675,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Huabobo has been a treat at many folk activities, such as celebrations and (67)______ (festival).",
-          "zh": "花饽饽一直是许多民俗活动中的美味点心，比如庆典和【67】节日。",
+          "en": "Huabobo has been a treat at many folk activities, such as celebrations and [[67|festivals]].",
+          "zh": "花饽饽一直是许多民俗活动中的美味点心，比如庆典和节日。",
           "words": [
             {
               "w": "folk",
@@ -4624,8 +4692,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "This year, Zang's huabobo, in the shape of a rabbit dressed in a lion-dance costume is one of (68)______ (popular) products.",
-          "zh": "今年，臧钗媛做的穿舞狮服装的小兔造型花饽饽是【68】最受欢迎的产品之一。",
+          "en": "This year, Zang's huabobo, in the shape of a rabbit dressed in a lion-dance costume is one of [[68|the most popular]] products.",
+          "zh": "今年，臧钗媛做的穿舞狮服装的小兔造型花饽饽是最受欢迎的产品之一。",
           "words": [
             {
               "w": "in the shape of",
@@ -4653,8 +4721,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "(69)______ her parents were against her decision, she stood her ground.",
-          "zh": "【69】尽管父母反对她的决定，她依然坚持了自己的立场。",
+          "en": "[[69|Although]] her parents were against her decision, she stood her ground.",
+          "zh": "尽管父母反对她的决定，她依然坚持了自己的立场。",
           "words": [
             {
               "w": "be against",
@@ -4682,8 +4750,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "My grandmother used to make huabobo for me (70)______ all kinds of shapes, which were very beautiful,\" Zang said.",
-          "zh": "奶奶过去常给我做【70】各种形状的花饽饽，它们非常漂亮，”臧钗媛说。",
+          "en": "My grandmother used to make huabobo for me [[70|in]] all kinds of shapes, which were very beautiful,\" Zang said.",
+          "zh": "奶奶过去常给我做各种形状的花饽饽，它们非常漂亮，”臧钗媛说。",
           "words": [
             {
               "w": "all kinds of",
@@ -4694,8 +4762,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Zang first (71)______ (learn) the basic skills from an experienced huabobo master and then practiced over and over again on her own.",
-          "zh": "臧钗媛起初向一位经验丰富的花饽饽师傅【71】学习基本功，然后自己一遍又一遍地练习。",
+          "en": "Zang first [[71|learned]] the basic skills from an experienced huabobo master and then practiced over and over again on her own.",
+          "zh": "臧钗媛起初向一位经验丰富的花饽饽师傅学习基本功，然后自己一遍又一遍地练习。",
           "words": [
             {
               "w": "experienced",
@@ -4711,8 +4779,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "After many tries, she (72)______ (final) learned the skill.",
-          "zh": "经过多次尝试，她【72】终于掌握了这门手艺。",
+          "en": "After many tries, she [[72|finally]] learned the skill.",
+          "zh": "经过多次尝试，她终于掌握了这门手艺。",
           "words": [
             {
               "w": "finally",
@@ -4740,8 +4808,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "(73)______ (she) products have made their way to customers from cities including Beijing, Shanghai and Hangzhou.",
-          "zh": "【73】她的产品已经走进北京、上海和杭州等城市的顾客手中。",
+          "en": "[[73|Her]] products have made their way to customers from cities including Beijing, Shanghai and Hangzhou.",
+          "zh": "她的产品已经走进北京、上海和杭州等城市的顾客手中。",
           "words": [
             {
               "w": "make one's way to",
@@ -4764,8 +4832,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "To let more people learn about huabobo, Zang (74)______ (hold) training classes at her shops and shot a video recently.",
-          "zh": "为了让更多人了解花饽饽，臧钗媛最近在店里【74】举办了培训班并拍摄了一段视频。",
+          "en": "To let more people learn about huabobo, Zang [[74|has held]] training classes at her shops and shot a video recently.",
+          "zh": "为了让更多人了解花饽饽，臧钗媛最近在店里举办了培训班并拍摄了一段视频。",
           "words": [
             {
               "w": "training class",
@@ -4793,8 +4861,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"I love traditional Chinese culture and I believe that this art work is worth (75)______ (spread).\"",
-          "zh": "“我热爱中国传统文化，我相信这件艺术作品值得【75】传播。”",
+          "en": "\"I love traditional Chinese culture and I believe that this art work is worth [[75|spreading]].\"",
+          "zh": "“我热爱中国传统文化，我相信这件艺术作品值得传播。”",
           "words": [
             {
               "w": "traditional",

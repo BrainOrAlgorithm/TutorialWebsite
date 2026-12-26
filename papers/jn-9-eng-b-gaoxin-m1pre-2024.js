@@ -1936,7 +1936,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "\"Be careful with that,\" Grandma said as Mark picked up one of her bowls.",
+          "en": "\"Be careful with <u>that</u>,\" Grandma said as Mark picked up one of her bowls.",
           "zh": "当马克拿起奶奶做的一个碗时，奶奶说：“小心那个。”",
           "words": [
             {
@@ -2032,8 +2032,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Mark was happy when he looked at his work. \"Thanks,\" he said to Grandma.",
-          "zh": "马克看着自己的作品开心极了。“谢谢您，”他对奶奶说。",
+          "en": "Mark was happy when he looked at his work.",
+          "zh": "马克看着自己的作品开心极了。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "\"Thanks,\" he said to Grandma.",
+          "zh": "“谢谢您，”他对奶奶说。",
           "words": []
         },
         {
@@ -2044,8 +2050,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"You're great. Remember not to give up easily no matter what you do in the future,\" she said.",
-          "zh": "“你真棒。记住，以后无论做什么事，都不要轻易放弃，”她说。",
+          "en": "\"You're great.",
+          "zh": "“你真棒。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Remember not to give up easily no matter what you do in the future,\" she said.",
+          "zh": "记住，以后无论做什么事，都不要轻易放弃，”她说。",
           "words": [
             {
               "w": "give up",
@@ -2440,7 +2452,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"So if you know there's an area with a lot of glass, you probably can ignore that.",
+          "en": "\"So if you know there's an area with a lot of glass, you probably can <u>ignore</u> that.",
           "zh": "“所以如果你知道某片区域有大量玻璃，大概率可以先忽略它。",
           "words": [
             {
@@ -2837,7 +2849,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Fresh water rivers may be only a few feet deeper than the girth of a whale's body.",
+          "en": "Fresh water rivers may be only a few feet deeper than the <u>girth</u> of a whale's body.",
           "zh": "淡水河流的深度可能只比鲸鱼身体的粗度多出几英尺。",
           "words": [
             {

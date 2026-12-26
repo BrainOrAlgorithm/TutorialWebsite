@@ -2059,7 +2059,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "With richer soundscapes, they felt more mindful and positive during the tours.",
+          "en": "With richer soundscapes, they felt more <u>mindful</u> and positive during the tours.",
           "zh": "在更丰富的声音环境中，他们在游览期间感到更加专注当下、心态更加积极。",
           "words": [
             {

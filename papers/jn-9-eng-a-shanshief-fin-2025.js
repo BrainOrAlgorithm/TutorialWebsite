@@ -54,9 +54,18 @@ window.JINAN_PAPERS.push({
           "num": 1,
           "stem": "听句子，选出能对句子做出适当反应的答语。",
           "options": [
-            { "key": "A", "text": "Sure. That's my dream." },
-            { "key": "B", "text": "Sorry, I don't know him." },
-            { "key": "C", "text": "It's kind of you." }
+            {
+              "key": "A",
+              "text": "Sure. That's my dream."
+            },
+            {
+              "key": "B",
+              "text": "Sorry, I don't know him."
+            },
+            {
+              "key": "C",
+              "text": "It's kind of you."
+            }
           ],
           "answer": "A",
           "score": 1.5,
@@ -82,9 +91,18 @@ window.JINAN_PAPERS.push({
           "num": 2,
           "stem": "听句子，选出能对句子做出适当反应的答语。",
           "options": [
-            { "key": "A", "text": "Wow! Beautiful music!" },
-            { "key": "B", "text": "I can play the violin." },
-            { "key": "C", "text": "Can you hear it?" }
+            {
+              "key": "A",
+              "text": "Wow! Beautiful music!"
+            },
+            {
+              "key": "B",
+              "text": "I can play the violin."
+            },
+            {
+              "key": "C",
+              "text": "Can you hear it?"
+            }
           ],
           "answer": "A",
           "score": 1.5,
@@ -109,9 +127,18 @@ window.JINAN_PAPERS.push({
           "num": 3,
           "stem": "听句子，选出能对句子做出适当反应的答语。",
           "options": [
-            { "key": "A", "text": "It's very useful." },
-            { "key": "B", "text": "It's used for cooking." },
-            { "key": "C", "text": "I can use it well." }
+            {
+              "key": "A",
+              "text": "It's very useful."
+            },
+            {
+              "key": "B",
+              "text": "It's used for cooking."
+            },
+            {
+              "key": "C",
+              "text": "I can use it well."
+            }
           ],
           "answer": "B",
           "score": 1.5,
@@ -137,9 +164,18 @@ window.JINAN_PAPERS.push({
           "num": 4,
           "stem": "听句子，选出能对句子做出适当反应的答语。",
           "options": [
-            { "key": "A", "text": "Yes, I know." },
-            { "key": "B", "text": "Sorry, I'm new here, too." },
-            { "key": "C", "text": "No, you can't." }
+            {
+              "key": "A",
+              "text": "Yes, I know."
+            },
+            {
+              "key": "B",
+              "text": "Sorry, I'm new here, too."
+            },
+            {
+              "key": "C",
+              "text": "No, you can't."
+            }
           ],
           "answer": "B",
           "score": 1.5,
@@ -164,9 +200,18 @@ window.JINAN_PAPERS.push({
           "num": 5,
           "stem": "听句子，选出能对句子做出适当反应的答语。",
           "options": [
-            { "key": "A", "text": "London." },
-            { "key": "B", "text": "Paris." },
-            { "key": "C", "text": "Beijing." }
+            {
+              "key": "A",
+              "text": "London."
+            },
+            {
+              "key": "B",
+              "text": "Paris."
+            },
+            {
+              "key": "C",
+              "text": "Beijing."
+            }
           ],
           "answer": "C",
           "score": 1.5,
@@ -191,9 +236,21 @@ window.JINAN_PAPERS.push({
           "num": 6,
           "stem": "What are they talking about?",
           "options": [
-            { "key": "A", "text": "", "visual": "eng9a_ssef_fin_25_q6_a" },
-            { "key": "B", "text": "", "visual": "eng9a_ssef_fin_25_q6_b" },
-            { "key": "C", "text": "", "visual": "eng9a_ssef_fin_25_q6_c" }
+            {
+              "key": "A",
+              "text": "",
+              "visual": "eng9a_ssef_fin_25_q6_a"
+            },
+            {
+              "key": "B",
+              "text": "",
+              "visual": "eng9a_ssef_fin_25_q6_b"
+            },
+            {
+              "key": "C",
+              "text": "",
+              "visual": "eng9a_ssef_fin_25_q6_c"
+            }
           ],
           "answer": "C",
           "score": 1.5,
@@ -219,9 +276,21 @@ window.JINAN_PAPERS.push({
           "num": 7,
           "stem": "What belongs to Linda?",
           "options": [
-            { "key": "A", "text": "", "visual": "eng9a_ssef_fin_25_q7_a" },
-            { "key": "B", "text": "", "visual": "eng9a_ssef_fin_25_q7_b" },
-            { "key": "C", "text": "", "visual": "eng9a_ssef_fin_25_q7_c" }
+            {
+              "key": "A",
+              "text": "",
+              "visual": "eng9a_ssef_fin_25_q7_a"
+            },
+            {
+              "key": "B",
+              "text": "",
+              "visual": "eng9a_ssef_fin_25_q7_b"
+            },
+            {
+              "key": "C",
+              "text": "",
+              "visual": "eng9a_ssef_fin_25_q7_c"
+            }
           ],
           "answer": "A",
           "score": 1.5,
@@ -247,9 +316,18 @@ window.JINAN_PAPERS.push({
           "num": 8,
           "stem": "What time did Helen get to the movie theatre?",
           "options": [
-            { "key": "A", "text": "At 2:00." },
-            { "key": "B", "text": "At 4:00." },
-            { "key": "C", "text": "At 5:00." }
+            {
+              "key": "A",
+              "text": "At 2:00."
+            },
+            {
+              "key": "B",
+              "text": "At 4:00."
+            },
+            {
+              "key": "C",
+              "text": "At 5:00."
+            }
           ],
           "answer": "B",
           "score": 1.5,
@@ -275,9 +353,18 @@ window.JINAN_PAPERS.push({
           "num": 9,
           "stem": "What's near the school?",
           "options": [
-            { "key": "A", "text": "A river." },
-            { "key": "B", "text": "A supermarket." },
-            { "key": "C", "text": "A factory." }
+            {
+              "key": "A",
+              "text": "A river."
+            },
+            {
+              "key": "B",
+              "text": "A supermarket."
+            },
+            {
+              "key": "C",
+              "text": "A factory."
+            }
           ],
           "answer": "A",
           "score": 1.5,
@@ -304,9 +391,18 @@ window.JINAN_PAPERS.push({
           "num": 10,
           "stem": "How long did it take Alice to finish the exam?",
           "options": [
-            { "key": "A", "text": "Half an hour." },
-            { "key": "B", "text": "An hour." },
-            { "key": "C", "text": "Two hours." }
+            {
+              "key": "A",
+              "text": "Half an hour."
+            },
+            {
+              "key": "B",
+              "text": "An hour."
+            },
+            {
+              "key": "C",
+              "text": "Two hours."
+            }
           ],
           "answer": "B",
           "score": 1.5,
@@ -332,9 +428,18 @@ window.JINAN_PAPERS.push({
           "num": 11,
           "stem": "What did they use to do after school when they were in primary school?",
           "options": [
-            { "key": "A", "text": "To have fun for a long time." },
-            { "key": "B", "text": "To study for tests." },
-            { "key": "C", "text": "To do their homework." }
+            {
+              "key": "A",
+              "text": "To have fun for a long time."
+            },
+            {
+              "key": "B",
+              "text": "To study for tests."
+            },
+            {
+              "key": "C",
+              "text": "To do their homework."
+            }
           ],
           "answer": "A",
           "score": 1.5,
@@ -361,9 +466,18 @@ window.JINAN_PAPERS.push({
           "num": 12,
           "stem": "Does Jack need to think about what to wear every day?",
           "options": [
-            { "key": "A", "text": "Yes, he does." },
-            { "key": "B", "text": "No, he doesn't." },
-            { "key": "C", "text": "We don't know." }
+            {
+              "key": "A",
+              "text": "Yes, he does."
+            },
+            {
+              "key": "B",
+              "text": "No, he doesn't."
+            },
+            {
+              "key": "C",
+              "text": "We don't know."
+            }
           ],
           "answer": "B",
           "score": 1.5,
@@ -389,9 +503,18 @@ window.JINAN_PAPERS.push({
           "num": 13,
           "stem": "When does Alice exercise every day?",
           "options": [
-            { "key": "A", "text": "After the first class." },
-            { "key": "B", "text": "After the second class." },
-            { "key": "C", "text": "After the third class." }
+            {
+              "key": "A",
+              "text": "After the first class."
+            },
+            {
+              "key": "B",
+              "text": "After the second class."
+            },
+            {
+              "key": "C",
+              "text": "After the third class."
+            }
           ],
           "answer": "B",
           "score": 1.5,
@@ -416,9 +539,18 @@ window.JINAN_PAPERS.push({
           "num": 14,
           "stem": "How far is it from Alice's home to her school?",
           "options": [
-            { "key": "A", "text": "About 5 miles away." },
-            { "key": "B", "text": "About 10 miles away." },
-            { "key": "C", "text": "About 15 miles away." }
+            {
+              "key": "A",
+              "text": "About 5 miles away."
+            },
+            {
+              "key": "B",
+              "text": "About 10 miles away."
+            },
+            {
+              "key": "C",
+              "text": "About 15 miles away."
+            }
           ],
           "answer": "C",
           "score": 1.5,
@@ -444,9 +576,18 @@ window.JINAN_PAPERS.push({
           "num": 15,
           "stem": "Why does Alice have to stay up late every night?",
           "options": [
-            { "key": "A", "text": "Because she has much housework to do." },
-            { "key": "B", "text": "Because she has much homework to do." },
-            { "key": "C", "text": "Because the TV shows make her crazy." }
+            {
+              "key": "A",
+              "text": "Because she has much housework to do."
+            },
+            {
+              "key": "B",
+              "text": "Because she has much homework to do."
+            },
+            {
+              "key": "C",
+              "text": "Because the TV shows make her crazy."
+            }
           ],
           "answer": "B",
           "score": 1.5,
@@ -473,9 +614,18 @@ window.JINAN_PAPERS.push({
           "num": 16,
           "stem": "What's the speaker's best day of the week at school?",
           "options": [
-            { "key": "A", "text": "Wednesday." },
-            { "key": "B", "text": "Thursday." },
-            { "key": "C", "text": "Friday." }
+            {
+              "key": "A",
+              "text": "Wednesday."
+            },
+            {
+              "key": "B",
+              "text": "Thursday."
+            },
+            {
+              "key": "C",
+              "text": "Friday."
+            }
           ],
           "answer": "C",
           "score": 1.5,
@@ -500,9 +650,18 @@ window.JINAN_PAPERS.push({
           "num": 17,
           "stem": "Where does the speaker practice the drums at lunchtime?",
           "options": [
-            { "key": "A", "text": "In the hall." },
-            { "key": "B", "text": "In the music room." },
-            { "key": "C", "text": "On the sports field." }
+            {
+              "key": "A",
+              "text": "In the hall."
+            },
+            {
+              "key": "B",
+              "text": "In the music room."
+            },
+            {
+              "key": "C",
+              "text": "On the sports field."
+            }
           ],
           "answer": "B",
           "score": 1.5,
@@ -528,9 +687,18 @@ window.JINAN_PAPERS.push({
           "num": 18,
           "stem": "What are the students doing in the English class?",
           "options": [
-            { "key": "A", "text": "Reading English." },
-            { "key": "B", "text": "Writing projects." },
-            { "key": "C", "text": "Having a discussion." }
+            {
+              "key": "A",
+              "text": "Reading English."
+            },
+            {
+              "key": "B",
+              "text": "Writing projects."
+            },
+            {
+              "key": "C",
+              "text": "Having a discussion."
+            }
           ],
           "answer": "B",
           "score": 1.5,
@@ -556,9 +724,18 @@ window.JINAN_PAPERS.push({
           "num": 19,
           "stem": "Which team is going to have a match on Saturday?",
           "options": [
-            { "key": "A", "text": "The soccer team." },
-            { "key": "B", "text": "The tennis team." },
-            { "key": "C", "text": "The basketball team." }
+            {
+              "key": "A",
+              "text": "The soccer team."
+            },
+            {
+              "key": "B",
+              "text": "The tennis team."
+            },
+            {
+              "key": "C",
+              "text": "The basketball team."
+            }
           ],
           "answer": "A",
           "score": 1.5,
@@ -584,9 +761,18 @@ window.JINAN_PAPERS.push({
           "num": 20,
           "stem": "What does the speaker think of the cooking class?",
           "options": [
-            { "key": "A", "text": "Boring." },
-            { "key": "B", "text": "Difficult." },
-            { "key": "C", "text": "Interesting." }
+            {
+              "key": "A",
+              "text": "Boring."
+            },
+            {
+              "key": "B",
+              "text": "Difficult."
+            },
+            {
+              "key": "C",
+              "text": "Interesting."
+            }
           ],
           "answer": "C",
           "score": 1.5,
@@ -639,10 +825,22 @@ window.JINAN_PAPERS.push({
           "num": 21,
           "stem": "*The Battle at Lake Changjin*, ________ Chinese historical film, has become one of ________ most popular topics on social platforms.",
           "options": [
-            { "key": "A", "text": "an; the" },
-            { "key": "B", "text": "a; the" },
-            { "key": "C", "text": "an; a" },
-            { "key": "D", "text": "a; an" }
+            {
+              "key": "A",
+              "text": "an; the"
+            },
+            {
+              "key": "B",
+              "text": "a; the"
+            },
+            {
+              "key": "C",
+              "text": "an; a"
+            },
+            {
+              "key": "D",
+              "text": "a; an"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -669,10 +867,22 @@ window.JINAN_PAPERS.push({
           "num": 22,
           "stem": "— How did you fix up the broken bicycle?\n— It's easy. I just followed the ______.",
           "options": [
-            { "key": "A", "text": "instructions" },
-            { "key": "B", "text": "instruments" },
-            { "key": "C", "text": "interviews" },
-            { "key": "D", "text": "inventions" }
+            {
+              "key": "A",
+              "text": "instructions"
+            },
+            {
+              "key": "B",
+              "text": "instruments"
+            },
+            {
+              "key": "C",
+              "text": "interviews"
+            },
+            {
+              "key": "D",
+              "text": "inventions"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -700,10 +910,22 @@ window.JINAN_PAPERS.push({
           "num": 23,
           "stem": "Nowadays robots are ________ used in many places, such as libraries, hospitals and even people's homes.",
           "options": [
-            { "key": "A", "text": "exactly" },
-            { "key": "B", "text": "badly" },
-            { "key": "C", "text": "heavily" },
-            { "key": "D", "text": "widely" }
+            {
+              "key": "A",
+              "text": "exactly"
+            },
+            {
+              "key": "B",
+              "text": "badly"
+            },
+            {
+              "key": "C",
+              "text": "heavily"
+            },
+            {
+              "key": "D",
+              "text": "widely"
+            }
           ],
           "answer": "D",
           "score": 1,
@@ -730,10 +952,22 @@ window.JINAN_PAPERS.push({
           "num": 24,
           "stem": "—________ the government, the last 98.99 million people were helped out of absolute poverty (绝对贫困).\n—You are right. China had achieved a \"complete victory\" in fighting against poverty by the end of 2020.",
           "options": [
-            { "key": "A", "text": "Instead of" },
-            { "key": "B", "text": "In order to" },
-            { "key": "C", "text": "Thanks to" },
-            { "key": "D", "text": "According to" }
+            {
+              "key": "A",
+              "text": "Instead of"
+            },
+            {
+              "key": "B",
+              "text": "In order to"
+            },
+            {
+              "key": "C",
+              "text": "Thanks to"
+            },
+            {
+              "key": "D",
+              "text": "According to"
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -761,10 +995,22 @@ window.JINAN_PAPERS.push({
           "num": 25,
           "stem": "— Would you like to tell me something about Yuan Longping?\n— He's called the \"Father of Hybrid Rice\" and he helped save ________ China ________ the world from hunger.",
           "options": [
-            { "key": "A", "text": "not only; but also" },
-            { "key": "B", "text": "either; or" },
-            { "key": "C", "text": "neither; nor" },
-            { "key": "D", "text": "not; but" }
+            {
+              "key": "A",
+              "text": "not only; but also"
+            },
+            {
+              "key": "B",
+              "text": "either; or"
+            },
+            {
+              "key": "C",
+              "text": "neither; nor"
+            },
+            {
+              "key": "D",
+              "text": "not; but"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -791,10 +1037,22 @@ window.JINAN_PAPERS.push({
           "num": 26,
           "stem": "—Mum, could I help you take out the rubbish?\n—Sure. But it ________ into different kinds for recycling first.",
           "options": [
-            { "key": "A", "text": "separates" },
-            { "key": "B", "text": "should separate" },
-            { "key": "C", "text": "was separated" },
-            { "key": "D", "text": "should be separated" }
+            {
+              "key": "A",
+              "text": "separates"
+            },
+            {
+              "key": "B",
+              "text": "should separate"
+            },
+            {
+              "key": "C",
+              "text": "was separated"
+            },
+            {
+              "key": "D",
+              "text": "should be separated"
+            }
           ],
           "answer": "D",
           "score": 1,
@@ -822,10 +1080,22 @@ window.JINAN_PAPERS.push({
           "num": 27,
           "stem": "—About the Chinese Dream, could you please tell us ________, Mr. Wang?\n—By pulling together.",
           "options": [
-            { "key": "A", "text": "how can we make it come true" },
-            { "key": "B", "text": "how we can make it come true" },
-            { "key": "C", "text": "when can we make it come true" },
-            { "key": "D", "text": "when we can make it come true" }
+            {
+              "key": "A",
+              "text": "how can we make it come true"
+            },
+            {
+              "key": "B",
+              "text": "how we can make it come true"
+            },
+            {
+              "key": "C",
+              "text": "when can we make it come true"
+            },
+            {
+              "key": "D",
+              "text": "when we can make it come true"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -852,10 +1122,22 @@ window.JINAN_PAPERS.push({
           "num": 28,
           "stem": "Abing's *Erquan Yingyue* is a piece of music ________ has become one of China's national treasures.",
           "options": [
-            { "key": "A", "text": "who" },
-            { "key": "B", "text": "whose" },
-            { "key": "C", "text": "which" },
-            { "key": "D", "text": "what" }
+            {
+              "key": "A",
+              "text": "who"
+            },
+            {
+              "key": "B",
+              "text": "whose"
+            },
+            {
+              "key": "C",
+              "text": "which"
+            },
+            {
+              "key": "D",
+              "text": "what"
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -882,10 +1164,22 @@ window.JINAN_PAPERS.push({
           "num": 29,
           "stem": "When my mother came into my room, I was just lying in bed and waiting for the alarm to _________.",
           "options": [
-            { "key": "A", "text": "put off" },
-            { "key": "B", "text": "take off" },
-            { "key": "C", "text": "turn off" },
-            { "key": "D", "text": "go off" }
+            {
+              "key": "A",
+              "text": "put off"
+            },
+            {
+              "key": "B",
+              "text": "take off"
+            },
+            {
+              "key": "C",
+              "text": "turn off"
+            },
+            {
+              "key": "D",
+              "text": "go off"
+            }
           ],
           "answer": "D",
           "score": 1,
@@ -913,10 +1207,22 @@ window.JINAN_PAPERS.push({
           "num": 30,
           "stem": "— Do you like the present, Cindy?\n— Oh, I've been thirsty ________ such a dictionary. I'm really thankful to you.",
           "options": [
-            { "key": "A", "text": "for" },
-            { "key": "B", "text": "with" },
-            { "key": "C", "text": "about" },
-            { "key": "D", "text": "to" }
+            {
+              "key": "A",
+              "text": "for"
+            },
+            {
+              "key": "B",
+              "text": "with"
+            },
+            {
+              "key": "C",
+              "text": "about"
+            },
+            {
+              "key": "D",
+              "text": "to"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -943,10 +1249,22 @@ window.JINAN_PAPERS.push({
           "num": 31,
           "stem": "—I wonder if Li Hua ________ to the hospital to receive vaccinations (疫苗接种).\n—I'm sure he will if he has time.",
           "options": [
-            { "key": "A", "text": "goes" },
-            { "key": "B", "text": "will go" },
-            { "key": "C", "text": "can go" },
-            { "key": "D", "text": "has gone" }
+            {
+              "key": "A",
+              "text": "goes"
+            },
+            {
+              "key": "B",
+              "text": "will go"
+            },
+            {
+              "key": "C",
+              "text": "can go"
+            },
+            {
+              "key": "D",
+              "text": "has gone"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -973,10 +1291,22 @@ window.JINAN_PAPERS.push({
           "num": 32,
           "stem": "The speech about Double Reduction Policy is worth ________. Please tell John not to be late.",
           "options": [
-            { "key": "A", "text": "attend" },
-            { "key": "B", "text": "to attend" },
-            { "key": "C", "text": "attended" },
-            { "key": "D", "text": "attending" }
+            {
+              "key": "A",
+              "text": "attend"
+            },
+            {
+              "key": "B",
+              "text": "to attend"
+            },
+            {
+              "key": "C",
+              "text": "attended"
+            },
+            {
+              "key": "D",
+              "text": "attending"
+            }
           ],
           "answer": "D",
           "score": 1,
@@ -1004,10 +1334,22 @@ window.JINAN_PAPERS.push({
           "num": 33,
           "stem": "—Hi, Ann. Do you know where your English teacher Mr. Liu is?\n—He ________ be in the classroom. It's the English class now.",
           "options": [
-            { "key": "A", "text": "can" },
-            { "key": "B", "text": "must" },
-            { "key": "C", "text": "may" },
-            { "key": "D", "text": "can't" }
+            {
+              "key": "A",
+              "text": "can"
+            },
+            {
+              "key": "B",
+              "text": "must"
+            },
+            {
+              "key": "C",
+              "text": "may"
+            },
+            {
+              "key": "D",
+              "text": "can't"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -1033,10 +1375,22 @@ window.JINAN_PAPERS.push({
           "num": 34,
           "stem": "— The final exam is coming. All of us are working so hard.\n— ________. Just believe in yourself.",
           "options": [
-            { "key": "A", "text": "Take it easy" },
-            { "key": "B", "text": "Congratulations" },
-            { "key": "C", "text": "Don't mention it" },
-            { "key": "D", "text": "You are welcome" }
+            {
+              "key": "A",
+              "text": "Take it easy"
+            },
+            {
+              "key": "B",
+              "text": "Congratulations"
+            },
+            {
+              "key": "C",
+              "text": "Don't mention it"
+            },
+            {
+              "key": "D",
+              "text": "You are welcome"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -1063,10 +1417,22 @@ window.JINAN_PAPERS.push({
           "num": 35,
           "stem": "Keep on dancing, and you'll be better at it. ________.",
           "options": [
-            { "key": "A", "text": "It never rains but it pours" },
-            { "key": "B", "text": "Burn the candle at both ends" },
-            { "key": "C", "text": "Practice makes perfect" },
-            { "key": "D", "text": "A friend in need is a friend indeed" }
+            {
+              "key": "A",
+              "text": "It never rains but it pours"
+            },
+            {
+              "key": "B",
+              "text": "Burn the candle at both ends"
+            },
+            {
+              "key": "C",
+              "text": "Practice makes perfect"
+            },
+            {
+              "key": "D",
+              "text": "A friend in need is a friend indeed"
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -1129,10 +1495,22 @@ window.JINAN_PAPERS.push({
           "num": 36,
           "stem": "36.",
           "options": [
-            { "key": "A", "text": "dream" },
-            { "key": "B", "text": "lesson" },
-            { "key": "C", "text": "treat" },
-            { "key": "D", "text": "choice" }
+            {
+              "key": "A",
+              "text": "dream"
+            },
+            {
+              "key": "B",
+              "text": "lesson"
+            },
+            {
+              "key": "C",
+              "text": "treat"
+            },
+            {
+              "key": "D",
+              "text": "choice"
+            }
           ],
           "answer": "B",
           "score": 1.5,
@@ -1158,10 +1536,22 @@ window.JINAN_PAPERS.push({
           "num": 37,
           "stem": "37.",
           "options": [
-            { "key": "A", "text": "teach" },
-            { "key": "B", "text": "expect" },
-            { "key": "C", "text": "warn" },
-            { "key": "D", "text": "invite" }
+            {
+              "key": "A",
+              "text": "teach"
+            },
+            {
+              "key": "B",
+              "text": "expect"
+            },
+            {
+              "key": "C",
+              "text": "warn"
+            },
+            {
+              "key": "D",
+              "text": "invite"
+            }
           ],
           "answer": "D",
           "score": 1.5,
@@ -1186,10 +1576,22 @@ window.JINAN_PAPERS.push({
           "num": 38,
           "stem": "38.",
           "options": [
-            { "key": "A", "text": "agreed" },
-            { "key": "B", "text": "laughed" },
-            { "key": "C", "text": "cheered" },
-            { "key": "D", "text": "nodded" }
+            {
+              "key": "A",
+              "text": "agreed"
+            },
+            {
+              "key": "B",
+              "text": "laughed"
+            },
+            {
+              "key": "C",
+              "text": "cheered"
+            },
+            {
+              "key": "D",
+              "text": "nodded"
+            }
           ],
           "answer": "C",
           "score": 1.5,
@@ -1215,10 +1617,22 @@ window.JINAN_PAPERS.push({
           "num": 39,
           "stem": "39.",
           "options": [
-            { "key": "A", "text": "put up" },
-            { "key": "B", "text": "showed up" },
-            { "key": "C", "text": "took up" },
-            { "key": "D", "text": "looked up" }
+            {
+              "key": "A",
+              "text": "put up"
+            },
+            {
+              "key": "B",
+              "text": "showed up"
+            },
+            {
+              "key": "C",
+              "text": "took up"
+            },
+            {
+              "key": "D",
+              "text": "looked up"
+            }
           ],
           "answer": "B",
           "score": 1.5,
@@ -1245,10 +1659,22 @@ window.JINAN_PAPERS.push({
           "num": 40,
           "stem": "40.",
           "options": [
-            { "key": "A", "text": "quickly" },
-            { "key": "B", "text": "easily" },
-            { "key": "C", "text": "politely" },
-            { "key": "D", "text": "bravely" }
+            {
+              "key": "A",
+              "text": "quickly"
+            },
+            {
+              "key": "B",
+              "text": "easily"
+            },
+            {
+              "key": "C",
+              "text": "politely"
+            },
+            {
+              "key": "D",
+              "text": "bravely"
+            }
           ],
           "answer": "A",
           "score": 1.5,
@@ -1274,10 +1700,22 @@ window.JINAN_PAPERS.push({
           "num": 41,
           "stem": "41.",
           "options": [
-            { "key": "A", "text": "anywhere" },
-            { "key": "B", "text": "somewhere" },
-            { "key": "C", "text": "nowhere" },
-            { "key": "D", "text": "everywhere" }
+            {
+              "key": "A",
+              "text": "anywhere"
+            },
+            {
+              "key": "B",
+              "text": "somewhere"
+            },
+            {
+              "key": "C",
+              "text": "nowhere"
+            },
+            {
+              "key": "D",
+              "text": "everywhere"
+            }
           ],
           "answer": "D",
           "score": 1.5,
@@ -1302,10 +1740,22 @@ window.JINAN_PAPERS.push({
           "num": 42,
           "stem": "42.",
           "options": [
-            { "key": "A", "text": "chances" },
-            { "key": "B", "text": "relationships" },
-            { "key": "C", "text": "activities" },
-            { "key": "D", "text": "feelings" }
+            {
+              "key": "A",
+              "text": "chances"
+            },
+            {
+              "key": "B",
+              "text": "relationships"
+            },
+            {
+              "key": "C",
+              "text": "activities"
+            },
+            {
+              "key": "D",
+              "text": "feelings"
+            }
           ],
           "answer": "D",
           "score": 1.5,
@@ -1330,10 +1780,22 @@ window.JINAN_PAPERS.push({
           "num": 43,
           "stem": "43.",
           "options": [
-            { "key": "A", "text": "sad" },
-            { "key": "B", "text": "happy" },
-            { "key": "C", "text": "excited" },
-            { "key": "D", "text": "disappointed" }
+            {
+              "key": "A",
+              "text": "sad"
+            },
+            {
+              "key": "B",
+              "text": "happy"
+            },
+            {
+              "key": "C",
+              "text": "excited"
+            },
+            {
+              "key": "D",
+              "text": "disappointed"
+            }
           ],
           "answer": "A",
           "score": 1.5,
@@ -1358,10 +1820,22 @@ window.JINAN_PAPERS.push({
           "num": 44,
           "stem": "44.",
           "options": [
-            { "key": "A", "text": "story" },
-            { "key": "B", "text": "joke" },
-            { "key": "C", "text": "role" },
-            { "key": "D", "text": "game" }
+            {
+              "key": "A",
+              "text": "story"
+            },
+            {
+              "key": "B",
+              "text": "joke"
+            },
+            {
+              "key": "C",
+              "text": "role"
+            },
+            {
+              "key": "D",
+              "text": "game"
+            }
           ],
           "answer": "B",
           "score": 1.5,
@@ -1386,10 +1860,22 @@ window.JINAN_PAPERS.push({
           "num": 45,
           "stem": "45.",
           "options": [
-            { "key": "A", "text": "calm" },
-            { "key": "B", "text": "nervous" },
-            { "key": "C", "text": "proud" },
-            { "key": "D", "text": "afraid" }
+            {
+              "key": "A",
+              "text": "calm"
+            },
+            {
+              "key": "B",
+              "text": "nervous"
+            },
+            {
+              "key": "C",
+              "text": "proud"
+            },
+            {
+              "key": "D",
+              "text": "afraid"
+            }
           ],
           "answer": "C",
           "score": 1.5,
@@ -1414,64 +1900,180 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Turkey was proud of his looks. Every time he walked past the other animals, he would show off his feathers and say, \"I am so beautiful. Move out of my way!\"",
-          "zh": "火鸡很为自己的外表感到骄傲。每次从其他动物身边走过时，他都会炫耀自己的羽毛说：“我太美了，快给我让开！”",
+          "en": "Turkey was proud of his looks.",
+          "zh": "火鸡很为自己的外表感到骄傲。",
           "words": [
-            { "w": "be proud of", "pos": "phr.", "zh": "为……感到骄傲" },
-            { "w": "show off", "pos": "phr.", "zh": "炫耀" }
+            {
+              "w": "be proud of",
+              "pos": "phr.",
+              "zh": "为……感到骄傲"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Every time he walked past the other animals, he would show off his feathers (羽毛) and say, \"I am so beautiful. Move out of my way!\"",
+          "zh": "每次从其他动物身边走过时，他都会炫耀自己的羽毛说：“我太美了，快给我让开！”",
+          "words": [
+            {
+              "w": "show off",
+              "pos": "phr.",
+              "zh": "炫耀"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "The other animals thought Turkey was too proud. They decided to give him a [[36|lesson]], so Fox wrote a note to [[37|invite]] Turkey to a dance party.",
-          "zh": "其他动物觉得火鸡太骄傲了。他们决定给他一个教训，于是狐狸写了张纸条邀请火鸡参加舞会。",
+          "en": "The other animals thought Turkey was too proud.",
+          "zh": "其他动物觉得火鸡太骄傲了。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "They decided to give him a [[36|lesson]], so Fox wrote a note to [[37|invite]] Turkey to a dance party.",
+          "zh": "他们决定给他一个教训，于是狐狸写了张纸条邀请火鸡参加舞会。",
           "words": [
-            { "w": "give sb. a lesson", "pos": "phr.", "zh": "给某人一个教训" },
-            { "w": "invite", "pos": "v.", "zh": "邀请" }
+            {
+              "w": "give sb. a lesson",
+              "pos": "phr.",
+              "zh": "给某人一个教训"
+            },
+            {
+              "w": "invite",
+              "pos": "v.",
+              "zh": "邀请"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "Turkey was so pleased. When the sun went down, he got to Fox's home. Seeing Turkey, all the animals bowed and [[38|cheered]].",
-          "zh": "火鸡开心极了。太阳落山时，他来到狐狸家。一见到火鸡，所有动物都鞠躬欢呼起来。",
+          "en": "Turkey was so pleased.",
+          "zh": "火鸡开心极了。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "When the sun went down, he got to Fox's home.",
+          "zh": "太阳落山时，他来到狐狸家。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Seeing Turkey, all the animals bowed and [[38|cheered]].",
+          "zh": "一见到火鸡，所有动物都鞠躬欢呼起来。",
           "words": [
-            { "w": "bow", "pos": "v.", "zh": "鞠躬" },
-            { "w": "cheer", "pos": "v.", "zh": "欢呼" }
+            {
+              "w": "bow",
+              "pos": "v.",
+              "zh": "鞠躬"
+            },
+            {
+              "w": "cheer",
+              "pos": "v.",
+              "zh": "欢呼"
+            }
           ]
         },
         {
           "para": 3,
-          "en": "Just at that time, a beautiful peacock [[39|showed up]]. When Turkey saw the beautiful feathers of the peacock, he became speechless.",
-          "zh": "就在那时，一只美丽的孔雀出现了。当火鸡看到孔雀华丽的羽毛时，他说不出话来。",
+          "en": "Just at that time, a beautiful peacock (孔雀) [[39|showed up]].",
+          "zh": "就在那时，一只美丽的孔雀出现了。",
           "words": [
-            { "w": "show up", "pos": "phr.", "zh": "出现；露面" },
-            { "w": "speechless", "pos": "adj.", "zh": "说不出话的" }
+            {
+              "w": "show up",
+              "pos": "phr.",
+              "zh": "出现；露面"
+            }
           ]
         },
         {
           "para": 3,
-          "en": "The other animals began to laugh. \"I look like a fool,\" thought Turkey. He ran out of the house as [[40|quickly]] as he could.",
-          "zh": "其他动物笑了起来。“我看起来像个傻瓜，”火鸡想。他以最快的速度跑出了屋子。",
+          "en": "When Turkey saw the beautiful feathers of the peacock, he became speechless.",
+          "zh": "当火鸡看到孔雀华丽的羽毛时，他说不出话来。",
           "words": [
-            { "w": "fool", "pos": "n.", "zh": "傻瓜；蠢人" }
+            {
+              "w": "speechless",
+              "pos": "adj.",
+              "zh": "说不出话的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "The other animals began to laugh.",
+          "zh": "其他动物笑了起来。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "\"I look like a fool,\" thought Turkey.",
+          "zh": "“我看起来像个傻瓜，”火鸡想。",
+          "words": [
+            {
+              "w": "fool",
+              "pos": "n.",
+              "zh": "傻瓜；蠢人"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "He ran out of the house as [[40|quickly]] as he could.",
+          "zh": "他以最快的速度跑出了屋子。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "And then, no one saw Turkey for several days.",
+          "zh": "那之后，好几天没人见到火鸡。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Everyone began to feel bad about what they did.",
+          "zh": "大家开始为自己的所作所为感到内疚。",
+          "words": [
+            {
+              "w": "feel bad about",
+              "pos": "phr.",
+              "zh": "为……感到难过/内疚"
+            }
           ]
         },
         {
           "para": 4,
-          "en": "And then, no one saw Turkey for several days. Everyone began to feel bad about what they did. They looked for Turkey [[41|everywhere]].",
-          "zh": "那之后，好几天没人见到火鸡。大家开始为自己的所作所为感到内疚。他们到处寻找火鸡。",
+          "en": "They looked for Turkey [[41|everywhere]].",
+          "zh": "他们到处寻找火鸡。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "They just wanted to teach him to be humble. They didn't want to hurt his [[42|feelings]].",
+          "zh": "他们只是想教他学会谦虚，并不想伤害他的感情。",
           "words": [
-            { "w": "feel bad about", "pos": "phr.", "zh": "为……感到难过/内疚" }
+            {
+              "w": "humble",
+              "pos": "adj.",
+              "zh": "谦虚的"
+            },
+            {
+              "w": "hurt one's feelings",
+              "pos": "phr.",
+              "zh": "伤害某人的感情"
+            }
           ]
         },
         {
           "para": 4,
-          "en": "They just wanted to teach him to be humble. They didn't want to hurt his [[42|feelings]]. Finally, they found Turkey in an old tree. He looked quite [[43|sad]].",
-          "zh": "他们只是想教他学会谦虚，并不想伤害他的感情。最后，他们在一棵老树上找到了火鸡。他看起来很伤心。",
-          "words": [
-            { "w": "humble", "pos": "adj.", "zh": "谦虚的" },
-            { "w": "hurt one's feelings", "pos": "phr.", "zh": "伤害某人的感情" }
-          ]
+          "en": "Finally, they found Turkey in an old tree.",
+          "zh": "最后，他们在一棵老树上找到了火鸡。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "He looked quite [[43|sad]].",
+          "zh": "他看起来很伤心。",
+          "words": []
         },
         {
           "para": 5,
@@ -1484,7 +2086,11 @@ window.JINAN_PAPERS.push({
           "en": "\"We are sorry for the [[44|joke]] we played on you, Turkey,\" the animals said.",
           "zh": "“火鸡，我们为对你开的玩笑道歉，”动物们说。",
           "words": [
-            { "w": "play a joke on", "pos": "phr.", "zh": "开……的玩笑；捉弄……" }
+            {
+              "w": "play a joke on",
+              "pos": "phr.",
+              "zh": "开……的玩笑；捉弄……"
+            }
           ]
         },
         {
@@ -1536,10 +2142,22 @@ window.JINAN_PAPERS.push({
           "num": 46,
           "stem": "What will you see in Achievement Hall?",
           "options": [
-            { "key": "A", "text": "A book." },
-            { "key": "B", "text": "Some volunteers." },
-            { "key": "C", "text": "Many inventions." },
-            { "key": "D", "text": "A painting show." }
+            {
+              "key": "A",
+              "text": "A book."
+            },
+            {
+              "key": "B",
+              "text": "Some volunteers."
+            },
+            {
+              "key": "C",
+              "text": "Many inventions."
+            },
+            {
+              "key": "D",
+              "text": "A painting show."
+            }
           ],
           "answer": "D",
           "score": 3,
@@ -1566,10 +2184,22 @@ window.JINAN_PAPERS.push({
           "num": 47,
           "stem": "Who will tell you something about the book *Xun Xiu Ji* on Jan. 30th, 2022?",
           "options": [
-            { "key": "A", "text": "Zhang Shulin." },
-            { "key": "B", "text": "Linda." },
-            { "key": "C", "text": "Fan Deng." },
-            { "key": "D", "text": "Yuan Longping." }
+            {
+              "key": "A",
+              "text": "Zhang Shulin."
+            },
+            {
+              "key": "B",
+              "text": "Linda."
+            },
+            {
+              "key": "C",
+              "text": "Fan Deng."
+            },
+            {
+              "key": "D",
+              "text": "Yuan Longping."
+            }
           ],
           "answer": "C",
           "score": 3,
@@ -1595,10 +2225,22 @@ window.JINAN_PAPERS.push({
           "num": 48,
           "stem": "What kind of inventions can you see on the invention show?",
           "options": [
-            { "key": "A", "text": "On saving food." },
-            { "key": "B", "text": "On growing rice." },
-            { "key": "C", "text": "On inventing hybrid rice." },
-            { "key": "D", "text": "On cooking delicious food." }
+            {
+              "key": "A",
+              "text": "On saving food."
+            },
+            {
+              "key": "B",
+              "text": "On growing rice."
+            },
+            {
+              "key": "C",
+              "text": "On inventing hybrid rice."
+            },
+            {
+              "key": "D",
+              "text": "On cooking delicious food."
+            }
           ],
           "answer": "A",
           "score": 3,
@@ -1624,10 +2266,22 @@ window.JINAN_PAPERS.push({
           "num": 49,
           "stem": "If Zhang Wei is a volunteer in the community, what should he do?",
           "options": [
-            { "key": "A", "text": "He should get vaccinated." },
-            { "key": "B", "text": "He should help people to reduce the worries." },
-            { "key": "C", "text": "He should invent something new to save food." },
-            { "key": "D", "text": "He should lay out the paintings from 100 students." }
+            {
+              "key": "A",
+              "text": "He should get vaccinated."
+            },
+            {
+              "key": "B",
+              "text": "He should help people to reduce the worries."
+            },
+            {
+              "key": "C",
+              "text": "He should invent something new to save food."
+            },
+            {
+              "key": "D",
+              "text": "He should lay out the paintings from 100 students."
+            }
           ],
           "answer": "B",
           "score": 3,
@@ -1655,10 +2309,22 @@ window.JINAN_PAPERS.push({
           "num": 50,
           "stem": "The Greens will come to your city on Feb. 10th, 2022. What can they see?",
           "options": [
-            { "key": "A", "text": "Embroidery works." },
-            { "key": "B", "text": "Painting works." },
-            { "key": "C", "text": "New inventions on saving food." },
-            { "key": "D", "text": "Father of Hybrid Rice." }
+            {
+              "key": "A",
+              "text": "Embroidery works."
+            },
+            {
+              "key": "B",
+              "text": "Painting works."
+            },
+            {
+              "key": "C",
+              "text": "New inventions on saving food."
+            },
+            {
+              "key": "D",
+              "text": "Father of Hybrid Rice."
+            }
           ],
           "answer": "B",
           "score": 3,
@@ -1684,46 +2350,133 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Your winter vacation is coming. The following activities in your city can help you to have a colorful vacation.",
-          "zh": "寒假即将到来。以下本市举办的活动可以帮助你度过一个丰富多彩的假期。",
+          "en": "Your winter vacation is coming.",
+          "zh": "寒假即将到来。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "The following activities in your city can help you to have a colorful vacation.",
+          "zh": "以下本市举办的活动可以帮助你度过一个丰富多彩的假期。",
           "words": [
-            { "w": "colorful", "pos": "adj.", "zh": "丰富多彩的" }
+            {
+              "w": "colorful",
+              "pos": "adj.",
+              "zh": "丰富多彩的"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "The book Xun Xiu Ji has been named China's most beautiful book. Zhang Shulin is the writer of it. We have invited Fan Deng to introduce it to us. For more information, call Linda at 679-8871, please.",
-          "zh": "《寻绣记》一书被评为“中国最美的书”。张书林是它的作者。我们邀请了樊登来为我们介绍它。如需了解更多信息，请致电琳达：679-8871。",
+          "en": "The book Xun Xiu Ji has been named China's most beautiful book.",
+          "zh": "《寻绣记》一书被评为“中国最美的书”。",
           "words": [
-            { "w": "be named", "pos": "phr.", "zh": "被评为；被命名为" },
-            { "w": "embroidery", "pos": "n.", "zh": "刺绣" }
+            {
+              "w": "be named",
+              "pos": "phr.",
+              "zh": "被评为；被命名为"
+            },
+            {
+              "w": "embroidery",
+              "pos": "n.",
+              "zh": "刺绣"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Zhang Shulin is the writer of it.",
+          "zh": "张书林是它的作者。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "We have invited Fan Deng to introduce it to us.",
+          "zh": "我们邀请了樊登来为我们介绍它。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "For more information, call Linda at 679-8871, please.",
+          "zh": "如需了解更多信息，请致电琳达：679-8871。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "To keep away from infectious diseases, we'd better get vaccinated (接种疫苗).",
+          "zh": "为了远离传染病，我们最好接种疫苗。",
+          "words": [
+            {
+              "w": "keep away from",
+              "pos": "phr.",
+              "zh": "远离"
+            }
           ]
         },
         {
           "para": 3,
-          "en": "To keep away from infectious diseases, we'd better get vaccinated. But many people in our community are afraid of it. Please work for our community to tell them the importance of getting vaccinated and help to reduce the worries.",
-          "zh": "为了远离传染病，我们最好接种疫苗。但我们社区里的很多人对此感到害怕。请为社区服务，告诉他们接种疫苗的重要性，并帮助减少担忧。",
+          "en": "But many people in our community are afraid of it.",
+          "zh": "但我们社区里的很多人对此感到害怕。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Please work for our community to tell them the importance of getting vaccinated and help to reduce (减少) the worries.",
+          "zh": "请为社区服务，告诉他们接种疫苗的重要性，并帮助减少担忧。",
           "words": [
-            { "w": "keep away from", "pos": "phr.", "zh": "远离" },
-            { "w": "reduce", "pos": "v.", "zh": "减少" }
+            {
+              "w": "reduce",
+              "pos": "v.",
+              "zh": "减少"
+            }
           ]
         },
         {
           "para": 4,
-          "en": "Great changes have taken place in China in the past years. To show love for our great country, 100 students from different schools will use their brushes to show you the great changes.",
-          "zh": "过去几年中国发生了巨大变化。为了表达对伟大祖国的热爱，来自不同学校的100名学生将用画笔向你展示这些巨大变化。",
+          "en": "Great changes have taken place in China in the past years.",
+          "zh": "过去几年中国发生了巨大变化。",
           "words": [
-            { "w": "take place", "pos": "phr.", "zh": "发生" },
-            { "w": "brush", "pos": "n.", "zh": "画笔" }
+            {
+              "w": "take place",
+              "pos": "phr.",
+              "zh": "发生"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "To show love for our great country, 100 students from different schools will use their brushes to show you the great changes.",
+          "zh": "为了表达对伟大祖国的热爱，来自不同学校的100名学生将用画笔向你展示这些巨大变化。",
+          "words": [
+            {
+              "w": "brush",
+              "pos": "n.",
+              "zh": "画笔"
+            }
           ]
         },
         {
           "para": 5,
-          "en": "To memorize Yuan Longping, Father of Hybrid Rice, people in our city will show you their greatest inventions on saving food. In the show, you can see a lot of new inventions from people at different ages. Guides will stay with you from the beginning to the end.",
-          "zh": "为了纪念“杂交水稻之父”袁隆平，我市市民将向大家展示他们在节约粮食方面最出色的发明。展览上你可以看到各年龄段人们的许多新发明，导览员将全程陪伴。",
+          "en": "To memorize Yuan Longping, Father of Hybrid Rice, people in our city will show you their greatest inventions on saving food.",
+          "zh": "为了纪念“杂交水稻之父”袁隆平，我市市民将向大家展示他们在节约粮食方面最出色的发明。",
           "words": [
-            { "w": "memorize", "pos": "v.", "zh": "纪念；铭记" },
-            { "w": "guide", "pos": "n.", "zh": "导览员；向导" }
+            {
+              "w": "memorize",
+              "pos": "v.",
+              "zh": "纪念；铭记"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "In the show, you can see a lot of new inventions from people at different ages. Guides will stay with you from the beginning to the end.",
+          "zh": "展览上你可以看到各年龄段人们的许多新发明，导览员将全程陪伴。",
+          "words": [
+            {
+              "w": "guide",
+              "pos": "n.",
+              "zh": "导览员；向导"
+            }
           ]
         }
       ]
@@ -1765,10 +2518,22 @@ window.JINAN_PAPERS.push({
           "num": 51,
           "stem": "During a \"time out\", a child is told to ________.",
           "options": [
-            { "key": "A", "text": "stay outside" },
-            { "key": "B", "text": "make a promise" },
-            { "key": "C", "text": "sit alone and reflect" },
-            { "key": "D", "text": "return to school" }
+            {
+              "key": "A",
+              "text": "stay outside"
+            },
+            {
+              "key": "B",
+              "text": "make a promise"
+            },
+            {
+              "key": "C",
+              "text": "sit alone and reflect"
+            },
+            {
+              "key": "D",
+              "text": "return to school"
+            }
           ],
           "answer": "C",
           "score": 3,
@@ -1795,10 +2560,22 @@ window.JINAN_PAPERS.push({
           "num": 52,
           "stem": "In the writer's opinion, a \"time out\" ________.",
           "options": [
-            { "key": "A", "text": "is becoming more popular" },
-            { "key": "B", "text": "doesn't always work" },
-            { "key": "C", "text": "should be parents' first choice" },
-            { "key": "D", "text": "takes too much time" }
+            {
+              "key": "A",
+              "text": "is becoming more popular"
+            },
+            {
+              "key": "B",
+              "text": "doesn't always work"
+            },
+            {
+              "key": "C",
+              "text": "should be parents' first choice"
+            },
+            {
+              "key": "D",
+              "text": "takes too much time"
+            }
           ],
           "answer": "B",
           "score": 3,
@@ -1825,10 +2602,22 @@ window.JINAN_PAPERS.push({
           "num": 53,
           "stem": "When a child has done something wrong, the writer suggests that ________.",
           "options": [
-            { "key": "A", "text": "both teachers and parents discuss how to solve the problem" },
-            { "key": "B", "text": "parents try something called \"time in\" instead of \"time out\"" },
-            { "key": "C", "text": "the child say sorry to his or her parents and learn from mistakes" },
-            { "key": "D", "text": "the child stay at home and reflect until he never makes mistakes" }
+            {
+              "key": "A",
+              "text": "both teachers and parents discuss how to solve the problem"
+            },
+            {
+              "key": "B",
+              "text": "parents try something called \"time in\" instead of \"time out\""
+            },
+            {
+              "key": "C",
+              "text": "the child say sorry to his or her parents and learn from mistakes"
+            },
+            {
+              "key": "D",
+              "text": "the child stay at home and reflect until he never makes mistakes"
+            }
           ],
           "answer": "B",
           "score": 3,
@@ -1855,10 +2644,22 @@ window.JINAN_PAPERS.push({
           "num": 54,
           "stem": "Which of the following is NOT true about \"time in\"?",
           "options": [
-            { "key": "A", "text": "It can save time to solve the problem." },
-            { "key": "B", "text": "Kids can learn something from mistakes." },
-            { "key": "C", "text": "Kids can build their emotional and social skills." },
-            { "key": "D", "text": "It can improve the relationship between parents and kids." }
+            {
+              "key": "A",
+              "text": "It can save time to solve the problem."
+            },
+            {
+              "key": "B",
+              "text": "Kids can learn something from mistakes."
+            },
+            {
+              "key": "C",
+              "text": "Kids can build their emotional and social skills."
+            },
+            {
+              "key": "D",
+              "text": "It can improve the relationship between parents and kids."
+            }
           ],
           "answer": "A",
           "score": 3,
@@ -1885,10 +2686,22 @@ window.JINAN_PAPERS.push({
           "num": 55,
           "stem": "Which one can be the best title for the passage?",
           "options": [
-            { "key": "A", "text": "Why Not \"Time in\"?" },
-            { "key": "B", "text": "Learn from Mistakes" },
-            { "key": "C", "text": "\"Time out\" or \"Time in\"?" },
-            { "key": "D", "text": "No Violence at Home" }
+            {
+              "key": "A",
+              "text": "Why Not \"Time in\"?"
+            },
+            {
+              "key": "B",
+              "text": "Learn from Mistakes"
+            },
+            {
+              "key": "C",
+              "text": "\"Time out\" or \"Time in\"?"
+            },
+            {
+              "key": "D",
+              "text": "No Violence at Home"
+            }
           ],
           "answer": "A",
           "score": 3,
@@ -1916,68 +2729,186 @@ window.JINAN_PAPERS.push({
           "en": "For as long as we can remember, one of the most popular ways parents use to punish their children has been the \"time out\".",
           "zh": "从我们记事起，父母惩罚孩子最常见的方式之一就是“暂停反思（time out）”。",
           "words": [
-            { "w": "punish", "pos": "v.", "zh": "惩罚" }
+            {
+              "w": "punish",
+              "pos": "v.",
+              "zh": "惩罚"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "It seems that it is a good idea: the child sits on his/her own to reflect on what he/she has done. Then, when the time is up, he/she will apologize and learn from the mistake.",
-          "zh": "这听起来似乎是个好主意：孩子独自坐着反思自己做过的事。然后时间到了，他/她就会道歉并从错误中吸取教训。",
+          "en": "It seems that it is a good idea: the child sits on his/her own to reflect (反思) on what he/she has done.",
+          "zh": "这听起来似乎是个好主意：孩子独自坐着反思自己做过的事。",
           "words": [
-            { "w": "reflect on", "pos": "phr.", "zh": "反思" },
-            { "w": "apologize", "pos": "v.", "zh": "道歉" }
+            {
+              "w": "reflect on",
+              "pos": "phr.",
+              "zh": "反思"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Then, when the time is up, he/she will apologize and learn from the mistake.",
+          "zh": "然后时间到了，他/她就会道歉并从错误中吸取教训。",
+          "words": [
+            {
+              "w": "apologize",
+              "pos": "v.",
+              "zh": "道歉"
+            }
           ]
         },
         {
           "para": 3,
-          "en": "However, just because it's something that's been done for years, that doesn't mean it is the right thing to do. In fact, very often, children don't sit nicely and think about what they've done. Instead, they need to be told a few (or many) times to go back to their places and stay quiet.",
-          "zh": "然而，仅仅因为这种做法沿用了多年，并不意味着它就是正确的。事实上，很多时候孩子并不会乖乖坐着反思，反而需要被提醒几次甚至很多次才肯回到原位保持安静。",
+          "en": "However, just because it's something that's been done for years, that doesn't mean it is the right thing to do.",
+          "zh": "然而，仅仅因为这种做法沿用了多年，并不意味着它就是正确的。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "In fact, very often, children don't sit nicely and think about what they've done. Instead, they need to be told a few (or many) times to go back to their places and stay quiet.",
+          "zh": "事实上，很多时候孩子并不会乖乖坐着反思，反而需要被提醒几次甚至很多次才肯回到原位保持安静。",
           "words": [
-            { "w": "stay quiet", "pos": "phr.", "zh": "保持安静" }
+            {
+              "w": "stay quiet",
+              "pos": "phr.",
+              "zh": "保持安静"
+            }
           ]
         },
         {
           "para": 3,
-          "en": "They're not reflecting on why they are in the \"time out\" at all. More likely than not, they're probably just really angry, and \"so\" are the parents. In the end, both the parents and the children make each other unhappy, or even angry.",
-          "zh": "他们根本没有反思为什么自己要接受“time out”。十有八九，他们只是非常生气，父母也同样如此。最终，父母和孩子只会彼此不快，甚至大发脾气。",
+          "en": "They're not reflecting on why they are in the \"time out\" at all.",
+          "zh": "他们根本没有反思为什么自己要接受“time out”。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "More likely than not, they're probably just really angry, and \"so\" are the parents.",
+          "zh": "十有八九，他们只是非常生气，父母也同样如此。",
           "words": [
-            { "w": "more likely than not", "pos": "phr.", "zh": "十有八九；很可能" }
+            {
+              "w": "more likely than not",
+              "pos": "phr.",
+              "zh": "十有八九；很可能"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "In the end, both the parents and the children make each other unhappy, or even angry.",
+          "zh": "最终，父母和孩子只会彼此不快，甚至大发脾气。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "What can parents do to change this situation?",
+          "zh": "父母可以做些什么来改变这种局面？",
+          "words": [
+            {
+              "w": "parenting",
+              "pos": "n.",
+              "zh": "育儿；养育方式"
+            }
           ]
         },
         {
           "para": 4,
-          "en": "What can parents do to change this situation? You may have already heard of things like peaceful parenting and gentle parenting. These focus on the relationship between parent and child through building trust and love.",
-          "zh": "父母可以做些什么来改变这种局面？你可能听说过“平和育儿”和“温和育儿”。这些理念通过建立信任与爱来关注亲子关系。",
+          "en": "You may have already heard of things like peaceful parenting (育儿) and gentle parenting.",
+          "zh": "你可能听说过“平和育儿”和“温和育儿”。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "These focus on the relationship between parent and child through building trust and love.",
+          "zh": "这些理念通过建立信任与爱来关注亲子关系。",
           "words": [
-            { "w": "parenting", "pos": "n.", "zh": "育儿；养育方式" },
-            { "w": "focus on", "pos": "phr.", "zh": "专注于；聚焦于" }
+            {
+              "w": "focus on",
+              "pos": "phr.",
+              "zh": "专注于；聚焦于"
+            }
           ]
         },
         {
           "para": 4,
-          "en": "So, instead of starting a \"time out\", try something called \"time in\". A \"time in\" needs both parent and child to stay close until both get calm. After that, the parent and child can discuss what happened and solve the problem together. If the child can make changes, everyone can then move on.",
-          "zh": "因此，与其开启“time out”，不如试试“time in”。“time in”需要父母与孩子待在一起直到双方平静下来，然后共同讨论经过并解决问题。只要孩子能做出改变，大家就能继续前行。",
+          "en": "So, instead of starting a \"time out\", try something called \"time in\".",
+          "zh": "因此，与其开启“time out”，不如试试“time in”。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "A \"time in\" needs both parent and child to stay close until both get calm. After that, the parent and child can discuss what happened and solve the problem together.",
+          "zh": "“time in”需要父母与孩子待在一起直到双方平静下来，然后共同讨论经过并解决问题。",
           "words": [
-            { "w": "get calm", "pos": "phr.", "zh": "冷静下来" },
-            { "w": "move on", "pos": "phr.", "zh": "翻篇；继续前行" }
+            {
+              "w": "get calm",
+              "pos": "phr.",
+              "zh": "冷静下来"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "If the child can make changes, everyone can then move on.",
+          "zh": "只要孩子能做出改变，大家就能继续前行。",
+          "words": [
+            {
+              "w": "move on",
+              "pos": "phr.",
+              "zh": "翻篇；继续前行"
+            }
           ]
         },
         {
           "para": 5,
-          "en": "As we all know, punishment and violence seldom work and will never teach the children what the right way to act is. A \"time in\" can be the great time for the children to learn through mistakes.",
-          "zh": "众所周知，惩罚和暴力很少奏效，也永远无法教会孩子正确的处事之道。“time in”则是孩子从错误中学习的绝佳契机。",
+          "en": "As we all know, punishment and violence (暴力) seldom work and will never teach the children what the right way to act is.",
+          "zh": "众所周知，惩罚和暴力很少奏效，也永远无法教会孩子正确的处事之道。",
           "words": [
-            { "w": "violence", "pos": "n.", "zh": "暴力" }
+            {
+              "w": "violence",
+              "pos": "n.",
+              "zh": "暴力"
+            }
           ]
         },
         {
           "para": 5,
-          "en": "Kids learn how to build their emotional and social skills through difficult situations. So, instead of punishing them for acting their age, we can use chances to teach and guide them to a place of learning. A \"time in\" may take more time, but it does work.",
-          "zh": "孩子们在困难情境中学习培养情绪与社交能力。因此，与其因孩子表现出符合年龄的举动而惩罚他们，不如把握机会去教导和引导他们学习。“time in”也许更费时间，但它确实行之有效。",
+          "en": "A \"time in\" can be the great time for the children to learn through mistakes.",
+          "zh": "“time in”则是孩子从错误中学习的绝佳契机。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Kids learn how to build their emotional and social skills through difficult situations.",
+          "zh": "孩子们在困难情境中学习培养情绪与社交能力。",
           "words": [
-            { "w": "emotional", "pos": "adj.", "zh": "情绪的；情感的" },
-            { "w": "guide", "pos": "v.", "zh": "引导；指导" }
+            {
+              "w": "emotional",
+              "pos": "adj.",
+              "zh": "情绪的；情感的"
+            }
           ]
+        },
+        {
+          "para": 5,
+          "en": "So, instead of punishing them for acting their age, we can use chances to teach and guide them to a place of learning.",
+          "zh": "因此，与其因孩子表现出符合年龄的举动而惩罚他们，不如把握机会去教导和引导他们学习。",
+          "words": [
+            {
+              "w": "guide",
+              "pos": "v.",
+              "zh": "引导；指导"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "A \"time in\" may take more time, but it does work.",
+          "zh": "“time in”也许更费时间，但它确实行之有效。",
+          "words": []
         }
       ]
     },
@@ -2018,7 +2949,9 @@ window.JINAN_PAPERS.push({
           "num": 56,
           "stem": "You might think that ______ (waste) a little bit of food isn't a big deal.",
           "answer": "wasting",
-          "accept": ["wasting"],
+          "accept": [
+            "wasting"
+          ],
           "score": 1.5,
           "knowledgePoint": "非谓语动词 · 动名词作宾语从句主语（wasting）",
           "analysis": "分析宾语从句结构 `____ a little bit of food isn't a big deal`，谓语为单数系动词 **isn't**，空处应作从句的主语，动词原形不能直接作主语，应用动名词形式 **wasting**。参考答案：wasting。",
@@ -2037,7 +2970,9 @@ window.JINAN_PAPERS.push({
           "num": 57,
           "stem": "At Hengyang No. 1 Middle School in Hunan Province, students ______ (tell) to take no more food than they need.",
           "answer": "are told",
-          "accept": ["are told"],
+          "accept": [
+            "are told"
+          ],
           "score": 1.5,
           "knowledgePoint": "被动语态 · 一般现在时被动语态（are told）",
           "analysis": "主语 **students** 与动词 **tell** 之间为被动关系（学生被告知按需取餐），且上下文陈述该校食堂当前的常态做法（starts / there is / is down），用一般现在时；主语为复数，故填 **are told**。参考答案：are told。",
@@ -2056,7 +2991,9 @@ window.JINAN_PAPERS.push({
           "num": 58,
           "stem": "But now, the amount (数量) of waste is down ______ (quick) by 75 percent.",
           "answer": "quickly",
-          "accept": ["quickly"],
+          "accept": [
+            "quickly"
+          ],
           "score": 1.5,
           "knowledgePoint": "词性转换 · 形容词变副词（quick → quickly）",
           "analysis": "句意：“但现在，浪费量迅速下降了 75%。”空处修饰动词/状态表达 **is down**（下降），需将形容词 quick 变为副词 **quickly**。参考答案：quickly。",
@@ -2075,7 +3012,9 @@ window.JINAN_PAPERS.push({
           "num": 59,
           "stem": "In China, people waste 35 ______ (million) tons of food each year.",
           "answer": "million",
-          "accept": ["million"],
+          "accept": [
+            "million"
+          ],
           "score": 1.5,
           "knowledgePoint": "数词用法 · 具体数字 + million 不加 s",
           "analysis": "hundred、thousand、million 等大数词前面有具体基数词（如 **35**）修饰时，一律用单数原形，后面不加 s 也不加 of；只有泛指“数以百万计的”才用 millions of。故填 **million**。参考答案：million。",
@@ -2094,7 +3033,9 @@ window.JINAN_PAPERS.push({
           "num": 60,
           "stem": "That is enough ______ (feed) the whole country of South Korea for a year!",
           "answer": "to feed",
-          "accept": ["to feed"],
+          "accept": [
+            "to feed"
+          ],
           "score": 1.5,
           "knowledgePoint": "非谓语动词 · 固定句型 be enough to do sth.",
           "analysis": "固定结构 **be enough to do sth.** 表示“足够做某事”，空处应用动词不定式 **to feed**（足够养活整个韩国一整年）。参考答案：to feed。",
@@ -2113,7 +3054,9 @@ window.JINAN_PAPERS.push({
           "num": 61,
           "stem": "Li, together with his 10 classmates ______ (make) a volunteer group to call on people to join in the \"Clean Your Plate Campaign\" (光盘行动).",
           "answer": "made",
-          "accept": ["made"],
+          "accept": [
+            "made"
+          ],
           "score": 1.5,
           "knowledgePoint": "动词时态 · 一般过去时叙述寒假往事（make → made）",
           "analysis": "承接前句“Li Tao ... **was** quite busy **over the past winter vacation**”以及下段“went / told”，本段叙述李涛上个寒假的志愿活动经历，应用一般过去时；make 的过去式为不规则变化 **made**。参考答案：made。",
@@ -2133,7 +3076,10 @@ window.JINAN_PAPERS.push({
           "num": 62,
           "stem": "And \"Please ______ (not waste) food!\" is their appeal (呼吁).",
           "answer": "don't waste",
-          "accept": ["don't waste", "do not waste"],
+          "accept": [
+            "don't waste",
+            "do not waste"
+          ],
           "score": 1.5,
           "knowledgePoint": "祈使句 · 否定祈使句结构（Please don't + 动词原形）",
           "analysis": "引号内为直接呼吁口号“请不要浪费食物！”，属于祈使句的否定形式，固定构成为 **Don't / Do not + 动词原形**；前面已有 Please，故填 **don't waste**（或 do not waste）。参考答案：don't waste。",
@@ -2151,7 +3097,9 @@ window.JINAN_PAPERS.push({
           "num": 63,
           "stem": "The 11 students went to many restaurants and told people the ______ (important) of saving food.",
           "answer": "importance",
-          "accept": ["importance"],
+          "accept": [
+            "importance"
+          ],
           "score": 1.5,
           "knowledgePoint": "词性转换 · 形容词变名词（important → importance）",
           "analysis": "空处位于 **the ____ of ...** 所属结构之间，应填名词作 told 的直接宾语，表示“节约粮食的重要性”；形容词 important 对应的名词为 **importance**。参考答案：importance。",
@@ -2169,7 +3117,12 @@ window.JINAN_PAPERS.push({
           "num": 64,
           "stem": "\"Excuse me, do you know that a large number of people around the world still ______ (not get) enough to eat so far?\"",
           "answer": "haven't got|haven't gotten",
-          "accept": ["haven't got", "haven't gotten", "have not got", "have not gotten"],
+          "accept": [
+            "haven't got",
+            "haven't gotten",
+            "have not got",
+            "have not gotten"
+          ],
           "score": 1.5,
           "knowledgePoint": "现在完成时 · so far 标志词与复数主语否定（haven't got / haven't gotten）",
           "analysis": "从句句末出现现在完成时的典型标志词 **so far**（到目前为止）；主语 **a large number of people**（大量人口）为复数概念，否定助动词用 **haven't**（或 have not），get 的过去分词在英式与美式英语中分别为 **got** 和 **gotten**，均正确。参考答案：haven't got / haven't gotten。",
@@ -2188,7 +3141,9 @@ window.JINAN_PAPERS.push({
           "num": 65,
           "stem": "And we should ask ______ (us) the same question, \"Did you finish your meals today?\"",
           "answer": "ourselves",
-          "accept": ["ourselves"],
+          "accept": [
+            "ourselves"
+          ],
           "score": 1.5,
           "knowledgePoint": "代词转换 · 反身代词（us → ourselves）",
           "analysis": "句意：“我们也应该问**我们自己**同样的问题：‘你今天把饭吃完了吗？’”主语 **we** 与动作对象指代同一群人，宾语应使用第一人称复数反身代词 **ourselves**。参考答案：ourselves。",
@@ -2206,26 +3161,56 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "We all love food. But when you can't finish your meal, how do you feel? You might think that [[56|wasting]] a little bit of food isn't a big deal.",
-          "zh": "我们都热爱美食。但当你吃不完饭时，你是什么感受？你可能会觉得浪费一点点食物算不上大事。",
+          "en": "We all love food.",
+          "zh": "我们都热爱美食。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "But when you can't finish your meal, how do you feel?",
+          "zh": "但当你吃不完饭时，你是什么感受？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "You might think that [[56|wasting]] a little bit of food isn't a big deal.",
+          "zh": "你可能会觉得浪费一点点食物算不上大事。",
           "words": [
-            { "w": "a big deal", "pos": "phr.", "zh": "大事；要紧的事" }
+            {
+              "w": "a big deal",
+              "pos": "phr.",
+              "zh": "大事；要紧的事"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "But when a whole school starts to save food in their dining hall, there is a big change. At Hengyang No. 1 Middle School in Hunan Province, students [[57|are told]] to take no more food than they need.",
-          "zh": "但当一整所学校开始在食堂节约粮食时，巨大的变化就发生了。在湖南省衡阳市第一中学，学生们被要求取餐不超过自己所需。",
+          "en": "But when a whole school starts to save food in their dining hall, there is a big change.",
+          "zh": "但当一整所学校开始在食堂节约粮食时，巨大的变化就发生了。",
           "words": [
-            { "w": "dining hall", "pos": "phr.", "zh": "食堂；餐厅" }
+            {
+              "w": "dining hall",
+              "pos": "phr.",
+              "zh": "食堂；餐厅"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "There used to be 100 kg of food waste every day. But now, the amount of waste is down [[58|quickly]] by 75 percent.",
+          "en": "At Hengyang No. 1 Middle School in Hunan Province, students [[57|are told]] to take no more food than they need.",
+          "zh": "在湖南省衡阳市第一中学，学生们被要求取餐不超过自己所需。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "There used to be 100 kg of food waste every day. But now, the amount (数量) of waste is down [[58|quickly]] by 75 percent.",
           "zh": "过去那里每天会产生100公斤食物浪费，而现在浪费量迅速减少了75%。",
           "words": [
-            { "w": "the amount of", "pos": "phr.", "zh": "……的数量" }
+            {
+              "w": "the amount of",
+              "pos": "phr.",
+              "zh": "……的数量"
+            }
           ]
         },
         {
@@ -2233,34 +3218,76 @@ window.JINAN_PAPERS.push({
           "en": "In China, people waste 35 [[59|million]] tons of food each year. That is enough [[60|to feed]] the whole country of South Korea for a year!",
           "zh": "在中国，人们每年浪费3500万吨食物，这足以养活整个韩国一整年！",
           "words": [
-            { "w": "feed", "pos": "v.", "zh": "养活；喂养" }
+            {
+              "w": "feed",
+              "pos": "v.",
+              "zh": "养活；喂养"
+            }
           ]
         },
         {
           "para": 4,
-          "en": "Li Tao, a Junior 1 student, was quite busy over the past winter vacation but not just with homework. Li, together with his 10 classmates [[61|made]] a volunteer group to call on people to join in the \"Clean Your Plate Campaign\" and \"Please [[62|don't waste]] food!\" is their appeal.",
+          "en": "Li Tao, a Junior 1 student, was quite busy over the past winter vacation but not just with homework. Li, together with his 10 classmates [[61|made]] a volunteer group to call on people to join in the \"Clean Your Plate Campaign\" (光盘行动) and \"Please [[62|don't waste]] food!\" is their appeal (呼吁).",
           "zh": "初一学生李涛在过去的寒假里很忙，而且不只是忙于作业。他和10位同学组建了一个志愿者小组，号召大家加入“光盘行动”，“请不要浪费食物！”是他们的呼吁。",
           "words": [
-            { "w": "call on", "pos": "phr.", "zh": "号召；呼吁" },
-            { "w": "appeal", "pos": "n.", "zh": "呼吁；倡议" }
+            {
+              "w": "call on",
+              "pos": "phr.",
+              "zh": "号召；呼吁"
+            },
+            {
+              "w": "appeal",
+              "pos": "n.",
+              "zh": "呼吁；倡议"
+            }
           ]
         },
         {
           "para": 5,
-          "en": "The 11 students went to many restaurants and told people the [[63|importance]] of saving food. \"Excuse me, do you know that a large number of people around the world still [[64|haven't got]] enough to eat so far?\" They would say that hundreds of times every day.",
-          "zh": "这11名学生走访了许多餐馆，告诉人们节约粮食的重要性。“打扰一下，您知道至今世界上仍有大量人口没有足够食物吃吗？”他们每天都会把这句话说上几百遍。",
+          "en": "The 11 students went to many restaurants and told people the [[63|importance]] of saving food.",
+          "zh": "这11名学生走访了许多餐馆，告诉人们节约粮食的重要性。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "\"Excuse me, do you know that a large number of people around the world still [[64|haven't got]] enough to eat so far?\" They would say that hundreds of times every day.",
+          "zh": "“打扰一下，您知道至今世界上仍有大量人口没有足够食物吃吗？”他们每天都会把这句话说上几百遍。",
           "words": [
-            { "w": "a large number of", "pos": "phr.", "zh": "大量的" },
-            { "w": "so far", "pos": "phr.", "zh": "到目前为止" }
+            {
+              "w": "a large number of",
+              "pos": "phr.",
+              "zh": "大量的"
+            },
+            {
+              "w": "so far",
+              "pos": "phr.",
+              "zh": "到目前为止"
+            }
           ]
         },
         {
           "para": 6,
-          "en": "To reduce food waste is a big task, and it needs time. It's important for everyone to do their bit, just like Li. And we should ask [[65|ourselves]] the same question, \"Did you finish your meals today?\"",
-          "zh": "减少食物浪费是一项艰巨的任务，需要时间。像李涛一样每个人都尽自己的一份力非常重要。我们也应该问自己同样的问题：“你今天吃完饭了吗？”",
+          "en": "To reduce food waste is a big task, and it needs time.",
+          "zh": "减少食物浪费是一项艰巨的任务，需要时间。",
           "words": [
-            { "w": "do one's bit", "pos": "phr.", "zh": "尽自己的一份力" }
+            {
+              "w": "do one's bit",
+              "pos": "phr.",
+              "zh": "尽自己的一份力"
+            }
           ]
+        },
+        {
+          "para": 6,
+          "en": "It's important for everyone to do their bit, just like Li.",
+          "zh": "像李涛一样每个人都尽自己的一份力非常重要。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "And we should ask [[65|ourselves]] the same question, \"Did you finish your meals today?\"",
+          "zh": "我们也应该问自己同样的问题：“你今天吃完饭了吗？”",
+          "words": []
         }
       ]
     },
@@ -2560,62 +3587,165 @@ window.JINAN_PAPERS.push({
           "en": "Waving her 5-year-old daughter goodbye, Wang Yaping, together with Zhai Zhigang and Ye Guangfu, went into space aboard the Shenzhou XIII on Oct. 16, 2021.",
           "zh": "2021年10月16日，挥别5岁的女儿，王亚平与翟志刚、叶光富一同搭乘神舟十三号进入太空。",
           "words": [
-            { "w": "wave goodbye", "pos": "phr.", "zh": "挥手告别" },
-            { "w": "aboard", "pos": "prep.", "zh": "在（船、飞机、飞船）上" }
+            {
+              "w": "wave goodbye",
+              "pos": "phr.",
+              "zh": "挥手告别"
+            },
+            {
+              "w": "aboard",
+              "pos": "prep.",
+              "zh": "在（船、飞机、飞船）上"
+            }
           ]
         },
         {
           "para": 1,
-          "en": "During their six-month stay, they will do experiments and set up robotic arms. On Nov. 17, 2021, Wang Yaping completed a spacewalk. She has become the first woman in Chinese history to walk in space.",
-          "zh": "在为期六个月的驻留期间，他们将开展实验并安装机械臂。2021年11月17日，王亚平完成太空行走，成为中国历史上首位太空行走的女性。",
+          "en": "During their six-month stay, they will do experiments and set up robotic arms.",
+          "zh": "在为期六个月的驻留期间，他们将开展实验并安装机械臂。",
           "words": [
-            { "w": "robotic arm", "pos": "phr.", "zh": "机械臂" },
-            { "w": "spacewalk", "pos": "n.", "zh": "太空行走" }
+            {
+              "w": "robotic arm",
+              "pos": "phr.",
+              "zh": "机械臂"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "On Nov. 17, 2021, Wang Yaping completed a spacewalk. She has become the first woman in Chinese history to walk in space.",
+          "zh": "2021年11月17日，王亚平完成太空行走，成为中国历史上首位太空行走的女性。",
+          "words": [
+            {
+              "w": "spacewalk",
+              "pos": "n.",
+              "zh": "太空行走"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "Wang's space dream started in 2003, when China sent its first astronaut Yang Liwei into space. She told herself, \"China now has a man astronaut. When will there be a woman one?\"",
-          "zh": "王亚平的太空梦始于2003年中国将首位航天员杨利伟送入太空之时。她告诉自己：“中国现在有了男航天员，什么时候会有女航天员呢？”",
+          "en": "Wang's space dream started in 2003, when China sent its first astronaut Yang Liwei into space.",
+          "zh": "王亚平的太空梦始于2003年中国将首位航天员杨利伟送入太空之时。",
           "words": [
-            { "w": "astronaut", "pos": "n.", "zh": "航天员；宇航员" }
+            {
+              "w": "astronaut",
+              "pos": "n.",
+              "zh": "航天员；宇航员"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "At that time, Wang was a pilot in the Chinese army. In order to be an astronaut, she pushed herself hard and got the same training as men. \"The space environment won't change because you are a woman,\" she told Xinhua.",
-          "zh": "那时王亚平是中国军队的一名飞行员。为了成为航天员，她刻苦磨砺自己，接受和男性一样的训练。“太空环境不会因为你是女性而改变，”她告诉新华社。",
+          "en": "She told herself, \"China now has a man astronaut. When will there be a woman one?\"",
+          "zh": "她告诉自己：“中国现在有了男航天员，什么时候会有女航天员呢？”",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "At that time, Wang was a pilot in the Chinese army.",
+          "zh": "那时王亚平是中国军队的一名飞行员。",
           "words": [
-            { "w": "pilot", "pos": "n.", "zh": "飞行员" },
-            { "w": "training", "pos": "n.", "zh": "训练" }
+            {
+              "w": "pilot",
+              "pos": "n.",
+              "zh": "飞行员"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "That strong spirit finally led to realizing her dream in 2013. She joined the team for the Shenzhou X mission. Wang said that as astronauts, women have their own advantages.",
-          "zh": "这种坚韧精神最终让她在2013年圆梦，加入了神舟十号飞行乘组。王亚平表示，作为航天员，女性有自己的优势。",
+          "en": "In order to be an astronaut, she pushed herself hard and got the same training as men.",
+          "zh": "为了成为航天员，她刻苦磨砺自己，接受和男性一样的训练。",
           "words": [
-            { "w": "lead to", "pos": "phr.", "zh": "导致；通向" },
-            { "w": "advantage", "pos": "n.", "zh": "优势；优点" }
+            {
+              "w": "training",
+              "pos": "n.",
+              "zh": "训练"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "\"Women might be more patient and can better deal with loneliness. Women's hearts are also easier to adapt to the weightless environment, making them more suitable for long-term missions.\"",
-          "zh": "“女性可能更有耐心，也更能应对孤独。女性的心脏也更容易适应失重环境，这使她们更适合长期任务。”",
+          "en": "\"The space environment won't change because you are a woman,\" she told Xinhua.",
+          "zh": "“太空环境不会因为你是女性而改变，”她告诉新华社。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "That strong spirit finally led to realizing her dream in 2013. She joined the team for the Shenzhou X mission (任务).",
+          "zh": "这种坚韧精神最终让她在2013年圆梦，加入了神舟十号飞行乘组。",
           "words": [
-            { "w": "deal with", "pos": "phr.", "zh": "处理；应对" },
-            { "w": "adapt to", "pos": "phr.", "zh": "适应" },
-            { "w": "weightless", "pos": "adj.", "zh": "失重的" }
+            {
+              "w": "lead to",
+              "pos": "phr.",
+              "zh": "导致；通向"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Wang said that as astronauts, women have their own advantages.",
+          "zh": "王亚平表示，作为航天员，女性有自己的优势。",
+          "words": [
+            {
+              "w": "advantage",
+              "pos": "n.",
+              "zh": "优势；优点"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "\"Women might be more patient and can better deal with loneliness.",
+          "zh": "“女性可能更有耐心，也更能应对孤独。",
+          "words": [
+            {
+              "w": "deal with",
+              "pos": "phr.",
+              "zh": "处理；应对"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Women's hearts are also easier to adapt to (适应) the weightless environment, making them more suitable for long-term missions.\"",
+          "zh": "女性的心脏也更容易适应失重环境，这使她们更适合长期任务。”",
+          "words": [
+            {
+              "w": "adapt to",
+              "pos": "phr.",
+              "zh": "适应"
+            },
+            {
+              "w": "weightless",
+              "pos": "adj.",
+              "zh": "失重的"
+            }
           ]
         },
         {
           "para": 3,
-          "en": "NASA astronaut Coleman sent a greeting to Wang before the Shenzhou XIII trip. She said: \"When you look out of the window and see the stars and the earth, billions of women will be looking out that window with you.\" Wang carries the spirit of every young woman who dreams of something big.",
-          "zh": "NASA宇航员科尔曼在神舟十三号启程前向王亚平发来问候：“当你望向窗外的星辰与地球时，数十亿女性正与你一同眺望。”王亚平承载着每一位怀揣远大梦想的年轻女性的精神。",
+          "en": "NASA astronaut Coleman sent a greeting to Wang before the Shenzhou XIII trip. She said: \"When you look out of the window and see the stars and the earth, billions of women will be looking out that window with you.\"",
+          "zh": "NASA宇航员科尔曼在神舟十三号启程前向王亚平发来问候：“当你望向窗外的星辰与地球时，数十亿女性正与你一同眺望。”",
           "words": [
-            { "w": "greeting", "pos": "n.", "zh": "问候；祝福" },
-            { "w": "dream of", "pos": "phr.", "zh": "梦想；向往" }
+            {
+              "w": "greeting",
+              "pos": "n.",
+              "zh": "问候；祝福"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Wang carries the spirit of every young woman who dreams of something big.",
+          "zh": "王亚平承载着每一位怀揣远大梦想的年轻女性的精神。",
+          "words": [
+            {
+              "w": "dream of",
+              "pos": "phr.",
+              "zh": "梦想；向往"
+            }
           ]
         }
       ]
@@ -2653,7 +3783,11 @@ window.JINAN_PAPERS.push({
           "en": "Dear editors, I am a big fan of the English programs of our school radio stations.",
           "zh": "亲爱的编辑们：我是我们学校广播站英语节目的忠实粉丝。",
           "words": [
-            { "w": "a big fan of", "pos": "phr.", "zh": "……的忠实粉丝" }
+            {
+              "w": "a big fan of",
+              "pos": "phr.",
+              "zh": "……的忠实粉丝"
+            }
           ]
         },
         {
@@ -2661,7 +3795,11 @@ window.JINAN_PAPERS.push({
           "en": "Among all the hosts, I like the hostess Alice best.",
           "zh": "在所有主持人中，我最喜欢女主持人爱丽丝。",
           "words": [
-            { "w": "hostess", "pos": "n.", "zh": "女主持人" }
+            {
+              "w": "hostess",
+              "pos": "n.",
+              "zh": "女主持人"
+            }
           ]
         },
         {
@@ -2669,8 +3807,16 @@ window.JINAN_PAPERS.push({
           "en": "First, her voice sounds sweet, making me feel relaxed whenever I listen to her program.",
           "zh": "首先，她的声音听起来很甜美，每当我收听她的节目时，都会感到非常放松。",
           "words": [
-            { "w": "relaxed", "pos": "adj.", "zh": "感到放松的" },
-            { "w": "whenever", "pos": "conj.", "zh": "每当；无论何时" }
+            {
+              "w": "relaxed",
+              "pos": "adj.",
+              "zh": "感到放松的"
+            },
+            {
+              "w": "whenever",
+              "pos": "conj.",
+              "zh": "每当；无论何时"
+            }
           ]
         },
         {
@@ -2678,7 +3824,11 @@ window.JINAN_PAPERS.push({
           "en": "Second, she speaks clearly with standard pronunciation, so it is easy for us to understand her.",
           "zh": "其次，她口齿清晰、发音标准，因此我们很容易听懂她所说的内容。",
           "words": [
-            { "w": "standard pronunciation", "pos": "phr.", "zh": "标准发音" }
+            {
+              "w": "standard pronunciation",
+              "pos": "phr.",
+              "zh": "标准发音"
+            }
           ]
         },
         {
@@ -2686,8 +3836,16 @@ window.JINAN_PAPERS.push({
           "en": "However, I have two suggestions. First, could you update the English news more often?",
           "zh": "不过，我有两个建议。第一，你们能更频繁地更新英语新闻吗？",
           "words": [
-            { "w": "suggestion", "pos": "n.", "zh": "建议" },
-            { "w": "update", "pos": "v.", "zh": "更新" }
+            {
+              "w": "suggestion",
+              "pos": "n.",
+              "zh": "建议"
+            },
+            {
+              "w": "update",
+              "pos": "v.",
+              "zh": "更新"
+            }
           ]
         },
         {
@@ -2695,7 +3853,11 @@ window.JINAN_PAPERS.push({
           "en": "Second, it would be helpful to share useful ways to learn English.",
           "zh": "第二，如果能分享一些实用的英语学习方法，那将非常有帮助。",
           "words": [
-            { "w": "helpful", "pos": "adj.", "zh": "有帮助的" }
+            {
+              "w": "helpful",
+              "pos": "adj.",
+              "zh": "有帮助的"
+            }
           ]
         },
         {
@@ -2703,8 +3865,16 @@ window.JINAN_PAPERS.push({
           "en": "All in all, I hope our English programs will become better and better.",
           "zh": "总而言之，我希望我们的英语节目越办越好。",
           "words": [
-            { "w": "all in all", "pos": "phr.", "zh": "总而言之" },
-            { "w": "better and better", "pos": "phr.", "zh": "越来越好" }
+            {
+              "w": "all in all",
+              "pos": "phr.",
+              "zh": "总而言之"
+            },
+            {
+              "w": "better and better",
+              "pos": "phr.",
+              "zh": "越来越好"
+            }
           ]
         }
       ],
@@ -2725,7 +3895,10 @@ window.JINAN_PAPERS.push({
           "person": "主体用第一人称（I, we）陈述个人看法，介绍主持人时用第三人称单数（she, her）",
           "tense": "评价主持人工作特点与现状用一般现在时；表达未来祝愿用一般将来时（will become）",
           "wordLimit": "正文 80 词左右（开头与结尾不计入总词数），建议控制在 75–95 词之间",
-          "limit": [75, 95],
+          "limit": [
+            75,
+            95
+          ],
           "given": [
             "Dear editors,\nI am a big fan of the English programs of our school radio stations.",
             "Yours,\nLi Ming"

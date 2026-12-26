@@ -1990,7 +1990,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Ignore them and just walk away.",
+          "en": "<u>Ignore</u> them and just walk away.",
           "zh": "不要理会他们，直接走开就行。",
           "words": [
             {
@@ -2327,7 +2327,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Finally I said, \"Now that we've finished with your lists, do you have questions of your own about science?\"",
+          "en": "Finally I said, \"Now that we've finished with <u>your lists</u>, do you have questions of your own about science?\"",
           "zh": "最后我说：“既然你们清单上的问题都问完了，你们自己还有关于科学的问题吗？”",
           "words": [
             {
@@ -2339,8 +2339,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "After a long wait, a boy put up his hand, \"Have you ever seen a rabbit eat? When I try eating grass like that, I get ill. Why?\"",
-          "zh": "等了很久之后，一个男孩举起手问：“您见过兔子吃东西吗？我试着像那样吃草时会生病，为什么呢？”",
+          "en": "After a long wait, a boy put up his hand, \"Have you ever seen a rabbit eat?",
+          "zh": "等了很久之后，一个男孩举起手问：“您见过兔子吃东西吗？",
           "words": [
             {
               "w": "put up one's hand",
@@ -2348,6 +2348,12 @@ window.JINAN_PAPERS.push({
               "zh": "举手"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "When I try eating grass like that, I get ill. Why?\"",
+          "zh": "我试着像那样吃草时会生病，为什么呢？”",
+          "words": []
         },
         {
           "para": 3,
@@ -2840,14 +2846,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The old woman opened the book and understood at once. She said, \"You must stop smoking right now.\"",
-          "zh": "老妇人翻开书，立刻明白了过来。她说：“你必须马上戒烟。”",
+          "en": "The old woman opened the book and understood at once.",
+          "zh": "老妇人翻开书，立刻明白了过来。",
           "words": [
             {
               "w": "at once",
               "pos": "phr.",
               "zh": "立刻；马上"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "She said, \"You must stop smoking right now.\"",
+          "zh": "她说：“你必须马上戒烟。”",
+          "words": [
             {
               "w": "stop smoking",
               "pos": "phr.",
@@ -2857,8 +2870,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"I began to smoke when I was nine, you know. How can I do that?\"",
-          "zh": "“你知道的，我九岁就开始抽烟了。我怎么戒得掉呢？”",
+          "en": "\"I began to smoke when I was nine, you know.",
+          "zh": "“你知道的，我九岁就开始抽烟了。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "How can I do that?\"",
+          "zh": "我怎么戒得掉呢？”",
           "words": []
         },
         {
@@ -2916,8 +2935,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 12,
-          "en": "\"Yes. Your lungs are turning black. How can I see any shadows?\"",
-          "zh": "“是真的。您的肺都在变黑了，我怎么还看得见什么阴影呢？”",
+          "en": "\"Yes.",
+          "zh": "“是真的。",
+          "words": []
+        },
+        {
+          "para": 12,
+          "en": "Your lungs are turning black. How can I see any shadows?\"",
+          "zh": "您的肺都在变黑了，我怎么还看得见什么阴影呢？”",
           "words": [
             {
               "w": "turn black",
@@ -4183,8 +4208,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Ted, aged 12, said, \"[[78|Sometimes it's hard to say sorry.]] However, we have to try to do it if we want to make something better.\"",
-          "zh": "12 岁的泰德说：“有时候说出‘对不起’很难。但如果我们想让事情变好，就必须试着去道歉。”",
+          "en": "Ted, aged 12, said, \"[[78|Sometimes it's hard to say sorry.]]",
+          "zh": "12 岁的泰德说：“有时候说出‘对不起’很难。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "However, we have to try to do it if we want to make something better.\"",
+          "zh": "但如果我们想让事情变好，就必须试着去道歉。”",
           "words": []
         },
         {

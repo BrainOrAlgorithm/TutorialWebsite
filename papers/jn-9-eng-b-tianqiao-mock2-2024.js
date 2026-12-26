@@ -249,7 +249,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "heading": true,
-          "en": "Teen Writing Competition",
+          "en": "Teen writing competition",
           "zh": "青少年英语写作大赛",
           "words": [
             {
@@ -261,8 +261,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Do you love writing? Do you want to share your colorful life with others? Then we have a competition just for you!",
-          "zh": "你热爱写作吗？你想和别人分享你丰富多彩的生活吗？那么我们有一场专为你准备的比赛！",
+          "en": "Do you love writing?",
+          "zh": "你热爱写作吗？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Do you want to share your colorful life with others?",
+          "zh": "你想和别人分享你丰富多彩的生活吗？",
           "words": [
             {
               "w": "share ... with ...",
@@ -275,6 +281,12 @@ window.JINAN_PAPERS.push({
               "zh": "丰富多彩的"
             }
           ]
+        },
+        {
+          "para": 1,
+          "en": "Then we have a competition just for you!",
+          "zh": "那么我们有一场专为你准备的比赛！",
+          "words": []
         },
         {
           "para": 1,
@@ -325,8 +337,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "④ The competition will start on May 30, 2024. You should email your passage and the form to 2024teenwritingcompetition@ew.com no later than June 30th, 2024, the closing date.",
-          "zh": "④ 比赛将于 2024 年 5 月 30 日启动。你应在 2024 年 6 月 30 日（截稿日期）之前将文章和报名表发送至 2024teenwritingcompetition@ew.com。",
+          "en": "④ The competition will start on May 30, 2024.",
+          "zh": "④ 比赛将于 2024 年 5 月 30 日启动。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "You should email your passage and the form to 2024teenwritingcompetition@ew.com no later than June 30th, 2024, the closing date.",
+          "zh": "你应在 2024 年 6 月 30 日（截稿日期）之前将文章和报名表发送至 2024teenwritingcompetition@ew.com。",
           "words": [
             {
               "w": "no later than",
@@ -360,7 +378,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Prizes: 1st place (1 in number): 3,000 yuan, a trophy, a book; 2nd place (2 in number): 1,000 yuan, a trophy, a book; 3rd place (4 in number): 500 yuan, a trophy, a book; Other writers: a book.",
+          "en": "Prizes: - 1st place (1 in number): 3,000 yuan, A trophy (奖杯), A book · 2nd place (2 in number): 1,000 yuan, A trophy, A book · 3rd place (4 in number): 500 yuan, A trophy, A book · Other writers: A book",
           "zh": "奖项设置：一等奖（1 名）：3,000 元、奖杯一座、书一本；二等奖（2 名）：1,000 元、奖杯一座、书一本；三等奖（4 名）：500 元、奖杯一座、书一本；其他参赛作者：书一本。",
           "words": [
             {
@@ -672,8 +690,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "\"Of course.\" Cheng replied without hesitation (犹豫). It was 68 yuan.",
-          "zh": "“当然可以。”程师傅毫不犹豫地回答道。车费一共是 68 元。",
+          "en": "\"Of course.\" Cheng replied without hesitation (犹豫).",
+          "zh": "“当然可以。”程师傅毫不犹豫地回答道。",
           "words": [
             {
               "w": "without hesitation",
@@ -681,6 +699,12 @@ window.JINAN_PAPERS.push({
               "zh": "毫不犹豫地"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "It was 68 yuan.",
+          "zh": "车费一共是 68 元。",
+          "words": []
         },
         {
           "para": 3,
@@ -708,7 +732,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "However, since the money was gone, the kid would probably drop out.",
+          "en": "However, since the money was gone, the kid would probably <u>drop out</u>.",
           "zh": "然而，既然钱丢了，这孩子很可能会因此辍学。",
           "words": [
             {
@@ -745,7 +769,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "In the following years, he also sponsored another five students, but these stories about him were never known by others until October, 2022.",
-          "zh": "在接下来的十几年里，他又陆续资助了另外五名学生，但关于他的这些故事直到 2022 年 10 月才被人知晓。",
+          "zh": "在接下来的几年里，他还资助了另外五名学生，但这些关于他的故事直到 2022 年 10 月才被别人知道。",
           "words": [
             {
               "w": "not ... until ...",
@@ -1068,8 +1092,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "We can also connect circles with beautiful eyes, babies' round faces. All these things make us feel happy and warm.",
-          "zh": "我们还会把圆形与美丽的眼睛、婴儿圆嘟嘟的脸庞联系起来。所有这些事物都让我们感到快乐和温暖。",
+          "en": "We can also connect circles with beautiful eyes, babies' round faces.",
+          "zh": "我们还会把圆形与美丽的眼睛、婴儿圆嘟嘟的脸庞联系起来。",
           "words": [
             {
               "w": "connect ... with ...",
@@ -1077,6 +1101,12 @@ window.JINAN_PAPERS.push({
               "zh": "把……与……联系起来"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "All these things make us feel happy and warm.",
+          "zh": "所有这些事物都让我们感到快乐和温暖。",
+          "words": []
         },
         {
           "para": 2,
@@ -1131,8 +1161,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "These shapes show the characters' personalities. Carl is stubborn and lonely, while Russell is lovely and full of energy.",
-          "zh": "这些形状展现了角色的性格。卡尔固执而孤僻，而罗素可爱且充满活力。",
+          "en": "These shapes show the characters' personalities.",
+          "zh": "这些形状展现了角色的性格。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Carl is stubborn and lonely, while Russell is lovely and full of energy.",
+          "zh": "卡尔固执而孤僻，而罗素可爱且充满活力。",
           "words": [
             {
               "w": "stubborn",
@@ -1148,8 +1184,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The angriest shape is the triangle. Every kid who draws a monster with sharp teeth draws a row of triangles, don't they?",
-          "zh": "最具怒气的形状是三角形。每个画尖牙怪兽的孩子都会画上一排三角形，不是吗？",
+          "en": "The angriest shape is the triangle.",
+          "zh": "最具怒气的形状是三角形。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Every kid who draws a monster with sharp teeth draws a row of triangles, don't they?",
+          "zh": "每个画尖牙怪兽的孩子都会画上一排三角形，不是吗？",
           "words": [
             {
               "w": "monster",
@@ -1194,14 +1236,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "And triangles are stable and don't easily fall down. In films, this feature makes bad people difficult to deal with.",
-          "zh": "而且三角形非常稳固，不易倾倒。在电影中，这一特性也让反派人物显得很难对付。",
+          "en": "And triangles are stable and don't easily fall down.",
+          "zh": "而且三角形非常稳固，不易倾倒。",
           "words": [
             {
               "w": "stable",
               "pos": "adj.",
               "zh": "稳固的；稳定的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "In films, this feature makes bad people difficult to deal with.",
+          "zh": "在电影中，这一特性也让反派人物显得很难对付。",
+          "words": [
             {
               "w": "deal with",
               "pos": "phr.",
@@ -1471,13 +1520,19 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Do you like music? Can you play any musical instrument?",
-          "zh": "你喜欢音乐吗？你会演奏某种乐器吗？",
+          "en": "Do you like music?",
+          "zh": "你喜欢音乐吗？",
           "words": []
         },
         {
           "para": 1,
-          "en": "Last year, a music school in the UK reported that there had been an 80% decline in young people playing the recorder (竖笛).",
+          "en": "Can you play any musical instrument?",
+          "zh": "你会演奏某种乐器吗？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Last year, a music school in the UK reported that there had been an 80% <u>decline</u> in young people playing the recorder (竖笛).",
           "zh": "去年，英国一所音乐学校报告称，学习吹奏竖笛的年轻人数量下降了 80%。",
           "words": [
             {
@@ -1529,8 +1584,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "For this reason, and many others, some people think that every child should play a musical instrument. Other people say that's silly because not everyone wants to play or has any talent for it. So what do you think?",
-          "zh": "出于这个以及其他许多原因，有些人认为每个孩子都应该学一种乐器。另一些人则说这很荒谬，因为并非人人都想学或有音乐天赋。那么你怎么看呢？",
+          "en": "For this reason, and many others, some people think that every child should play a musical instrument.",
+          "zh": "出于这个以及其他许多原因，有些人认为每个孩子都应该学一种乐器。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Other people say that's silly because not everyone wants to play or has any talent for it.",
+          "zh": "另一些人则说这很荒谬，因为并非人人都想学或有音乐天赋。",
           "words": [
             {
               "w": "talent",
@@ -1538,6 +1599,12 @@ window.JINAN_PAPERS.push({
               "zh": "天赋；才能"
             }
           ]
+        },
+        {
+          "para": 1,
+          "en": "So what do you think?",
+          "zh": "那么你怎么看呢？",
+          "words": []
         },
         {
           "para": 2,
@@ -1559,8 +1626,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Many young people simply aren't interested in music or aren't very good at playing an instrument. If they are forced to try, lessons become a chore and they'll be put off music for life.",
-          "zh": "许多年轻人压根对音乐不感兴趣，也不太擅长演奏乐器。如果强迫他们尝试，音乐课就会变成苦差事，他们可能会一辈子对音乐失去兴趣。",
+          "en": "Many young people simply aren't interested in music or aren't very good at playing an instrument.",
+          "zh": "许多年轻人压根对音乐不感兴趣，也不太擅长演奏乐器。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "If they are forced to try, lessons become a chore and they'll be put off music for life.",
+          "zh": "如果强迫他们尝试，音乐课就会变成苦差事，他们可能会一辈子对音乐失去兴趣。",
           "words": [
             {
               "w": "chore",
@@ -1576,8 +1649,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Playing the violin or flute isn't a life skill like maths or English. For that reason, children should be allowed to do something they enjoy or are good at instead.",
-          "zh": "拉小提琴或吹长笛并不像数学或英语那样是必备的生活技能。因此，应当允许孩子们去做自己喜欢或擅长的事情作为替代。",
+          "en": "Playing the violin or flute isn't a life skill like maths or English.",
+          "zh": "拉小提琴或吹长笛并不像数学或英语那样是必备的生活技能。",
           "words": [
             {
               "w": "flute",
@@ -1592,9 +1665,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "For that reason, children should be allowed to do something they enjoy or are good at instead.",
+          "zh": "因此，应当允许孩子们去做自己喜欢或擅长的事情作为替代。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "However, others think differently. Studies show that children who play an instrument get lots of benefits (好处).",
-          "zh": "然而，另一些人看法不同。研究表明，演奏乐器的孩子能收获诸多益处。",
+          "en": "However, others think differently.",
+          "zh": "然而，另一些人看法不同。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Studies show that children who play an instrument get lots of benefits (好处).",
+          "zh": "研究表明，演奏乐器的孩子能收获诸多益处。",
           "words": [
             {
               "w": "benefit",
@@ -1915,14 +2000,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Some think that the proverb is a warning for people who keep moving and never settle down. If these people \"gather no moss (苔藓)\", then it means they haven't achieved anything.",
-          "zh": "一些人认为这条谚语是在告诫那些不停奔波、从不定居的人。如果这些人“不生苔藓”，那就意味着他们一事无成。",
+          "en": "Some think that the proverb is a warning for people who keep moving and never settle down.",
+          "zh": "一些人认为这条谚语是在告诫那些不停奔波、从不定居的人。",
           "words": [
             {
               "w": "settle down",
               "pos": "phr.",
               "zh": "定居；安顿下来"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "If these people \"gather no moss (苔藓)\", then it means they haven't achieved anything.",
+          "zh": "如果这些人“不生苔藓”，那就意味着他们一事无成。",
+          "words": [
             {
               "w": "achieve",
               "pos": "v.",
@@ -3086,8 +3178,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "\"Oh, my god!\" cried Mrs. White. She [[56|reminded]] Mr. White that they hammered the nail to hang up a photo two months ago.",
-          "zh": "“天哪！”怀特太太惊呼道。她提醒怀特先生，两个月前他们曾敲这颗钉子来挂照片。",
+          "en": "\"Oh, my god!\" cried Mrs. White.",
+          "zh": "“天哪！”怀特太太惊呼道。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "She [[56|reminded]] Mr. White that they hammered the nail to hang up a photo two months ago.",
+          "zh": "她提醒怀特先生，两个月前他们曾敲这颗钉子来挂照片。",
           "words": [
             {
               "w": "remind",
@@ -3122,8 +3220,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The son, Ray, [[58|suddenly]] shouted, \"Dad, dad, look here! A lizard!\"",
-          "zh": "儿子雷突然喊道：“爸爸，爸爸，看这里！一只蜥蜴！”",
+          "en": "The son, Ray, [[58|suddenly]] shouted, \"Dad, dad, look here!",
+          "zh": "儿子雷突然喊道：“爸爸，爸爸，看这里！",
           "words": [
             {
               "w": "suddenly",
@@ -3131,6 +3229,12 @@ window.JINAN_PAPERS.push({
               "zh": "突然"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "A lizard!\"",
+          "zh": "一只蜥蜴！”",
+          "words": []
         },
         {
           "para": 4,
@@ -3170,8 +3274,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "It was [[62|hard]] to believe! Both lizards had never-ending hope for each other and carried their hearts with love and care!",
-          "zh": "真是难以置信！两只蜥蜴对彼此都怀有永不熄灭的希望，心中充满爱与关怀！",
+          "en": "It was [[62|hard]] to believe!",
+          "zh": "真是难以置信！",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Both lizards had never-ending hope for each other and carried their hearts with love and care!",
+          "zh": "两只蜥蜴对彼此都怀有永不熄灭的希望，心中充满爱与关怀！",
           "words": [
             {
               "w": "never-ending",
@@ -3182,8 +3292,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "The little lizard was blessed to carry such a wonderful heart. [[63|Why]] can't we humans always carry that kind of love in our hearts?",
-          "zh": "这只小蜥蜴有幸怀有一颗如此美好的心。为什么我们人类不能始终在心中怀揣那样的爱呢？",
+          "en": "The little lizard was blessed to carry such a wonderful heart.",
+          "zh": "这只小蜥蜴有幸怀有一颗如此美好的心。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "[[63|Why]] can't we humans always carry that kind of love in our hearts?",
+          "zh": "为什么我们人类不能始终在心中怀揣那样的爱呢？",
           "words": []
         },
         {
@@ -3205,8 +3321,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "What we can do is to give our hand to the one in [[65|need]] and share our love. Sharing is caring.",
-          "zh": "我们所能做的就是向需要帮助的人伸出援手、分享我们的爱。分享即关怀。",
+          "en": "What we can do is to give our hand to the one in [[65|need]] and share our love.",
+          "zh": "我们所能做的就是向需要帮助的人伸出援手、分享我们的爱。",
           "words": [
             {
               "w": "in need",
@@ -3214,6 +3330,12 @@ window.JINAN_PAPERS.push({
               "zh": "需要帮助的；在困境中"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "Sharing is caring.",
+          "zh": "分享即关怀。",
+          "words": []
         }
       ]
     },
@@ -3472,14 +3594,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "What a [[66|careless]] driver! And the car couldn't move any longer!",
-          "zh": "多么粗心的司机啊！而且那辆车再也动弹不得了！",
+          "en": "What a [[66|careless]] driver!",
+          "zh": "多么粗心的司机啊！",
           "words": [
             {
               "w": "careless",
               "pos": "adj.",
               "zh": "粗心的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "And the car couldn't move any longer!",
+          "zh": "而且那辆车再也动弹不得了！",
+          "words": [
             {
               "w": "not ... any longer",
               "pos": "phr.",
@@ -3578,14 +3707,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Jessie thought of the toolbox in her car. She had something in it that could help get the door open. So she got the box [[72|quickly]].",
-          "zh": "杰西想起了自己车里的工具箱，里面有能帮忙撬开车门的工具。于是她迅速拿来了箱子。",
+          "en": "Jessie thought of the toolbox in her car. She had something in it that could help get the door open.",
+          "zh": "杰西想起了自己车里的工具箱，里面有能帮忙撬开车门的工具。",
           "words": [
             {
               "w": "toolbox",
               "pos": "n.",
               "zh": "工具箱"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "So she got the box [[72|quickly]].",
+          "zh": "于是她迅速拿来了箱子。",
+          "words": [
             {
               "w": "quickly",
               "pos": "adv.",
@@ -3595,14 +3731,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "As Jessie [[73|was working]] on the door, the father said, \"Not many people would [[74|do]] what you're doing. You are brave and great. Thank you so much.\"",
-          "zh": "就在杰西用力撬车门时，那位父亲说：“没有多少人愿意做你正在做的事。你既勇敢又伟大，太感谢你了。”",
+          "en": "As Jessie [[73|was working]] on the door, the father said, \"Not many people would [[74|do]] what you're doing.",
+          "zh": "就在杰西用力撬车门时，那位父亲说：“没有多少人愿意做你正在做的事。",
           "words": [
             {
               "w": "work on",
               "pos": "phr.",
               "zh": "设法弄开；致力于"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "You are brave and great. Thank you so much.\"",
+          "zh": "你既勇敢又伟大，太感谢你了。”",
+          "words": [
             {
               "w": "brave",
               "pos": "adj.",

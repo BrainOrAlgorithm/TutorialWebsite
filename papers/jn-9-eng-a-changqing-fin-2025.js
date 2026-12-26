@@ -1081,8 +1081,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Shark Swimming School\nWeekend Schedule (时间表)",
-          "zh": "鲨鱼游泳学校\n周末课程时间表",
+          "en": "Shark Swimming School · Weekend Schedule",
+          "zh": "鲨鱼游泳学校 · 周末课程时间表",
           "words": [
             {
               "w": "weekend schedule",
@@ -1093,8 +1093,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Time | Class | Coach\n- 08:00—09:30 | Kids Beginner | Coach: Dolly Finn\n- 10:30—12:00 | Kids Mid-level | Coach: Greg Wale\n- 13:00—14:30 | Adults (成人) High level | Coach: Cee Tuttle\n- 15:00—16:30 | Kids Mid-level | Coach: Manny Tee\n- 17:00—18:30 | Kids High level | Coach: Otto Puss",
-          "zh": "时间｜课程级别｜教练\n- 08:00—09:30｜儿童初级班｜Dolly Finn\n- 10:30—12:00｜儿童中级班｜Greg Wale\n- 13:00—14:30｜成人高级班｜Cee Tuttle\n- 15:00—16:30｜儿童中级班｜Manny Tee\n- 17:00—18:30｜儿童高级班｜Otto Puss",
+          "en": "Time; Class; Coach · 08:00—09:30; Kids Beginner; Coach: Dolly Finn · 10:30—12:00; Kids Mid-level; Coach: Greg Wale · 13:00—14:30; Adults (成人) High level; Coach: Cee Tuttle · 15:00—16:30; Kids Mid-level; Coach: Manny Tee · 17:00—18:30; Kids High level; Coach: Otto Puss",
+          "zh": "时间；课程级别；教练 · - 08:00—09:30；儿童初级班；Dolly Finn · - 10:30—12:00；儿童中级班；Greg Wale · - 13:00—14:30；成人高级班；Cee Tuttle · - 15:00—16:30；儿童中级班；Manny Tee · - 17:00—18:30；儿童高级班；Otto Puss",
           "words": [
             {
               "w": "beginner",
@@ -1115,8 +1115,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Rules & Notice\n- Students must sign up (报名) for classes at least a week in advance (提前)\n- Students should prepare all the things needed for class.\n- Any student without the right skills for the level may be asked to change to another level.\n- Any student not able to make the class must tell the school at least a day before the class.\n- Lockers (寄存柜) are provided, but students should prepare their own locks.",
-          "zh": "报名与上课须知\n- 学员必须至少提前一周报名课程。\n- 学员应自行准备好上课所需的全部物品。\n- 若学员不具备对应级别的游泳技能，可能会被要求调整至其他级别。\n- 无法按时上课的学员必须至少提前一天告知学校。\n- 学校提供寄存柜，但学员需自备挂锁。",
+          "en": "Rules & Notice · Students must sign up (报名) for classes at least a week in advance (提前)",
+          "zh": "报名与上课须知 · - 学员必须至少提前一周报名课程。",
           "words": [
             {
               "w": "sign up for",
@@ -1127,7 +1127,32 @@ window.JINAN_PAPERS.push({
               "w": "in advance",
               "pos": "phr.",
               "zh": "提前；预先"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Students should prepare all the things needed for class.",
+          "zh": "学员应自行准备好上课所需的全部物品。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Any student without the right skills for the level may be asked to change to another level.",
+          "zh": "若学员不具备对应级别的游泳技能，可能会被要求调整至其他级别。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Any student not able to make the class must tell the school at least a day before the class.",
+          "zh": "无法按时上课的学员必须至少提前一天告知学校。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Lockers (寄存柜) are provided, but students should prepare their own locks.",
+          "zh": "学校提供寄存柜，但学员需自备挂锁。",
+          "words": [
             {
               "w": "locker",
               "pos": "n.",
@@ -1399,8 +1424,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Zhu Lihua was born in 1957. She is a blind massage therapist (按摩治疗师) and a member of the Communist Party of China (CPC) for 29 years.",
-          "zh": "朱丽华出生于1957年。她是一名盲人按摩治疗师，也是一名有着29年党龄的中国共产党党员。",
+          "en": "Zhu Lihua was born in 1957.",
+          "zh": "朱丽华出生于1957年。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "She is a blind massage therapist (按摩治疗师) and a member of the Communist Party of China (CPC) for 29 years.",
+          "zh": "她是一名盲人按摩治疗师，也是一名有着29年党龄的中国共产党党员。",
           "words": [
             {
               "w": "massage therapist",
@@ -1416,24 +1447,51 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Zhu lost her sight (视力) when she was 18 in a medical accident. At first, she was depressed. But in 1983, she heard the story of Zhang Haidi on the radio. Then Zhu regained her confidence and took part in the first traditional Chinese medicine (TCM) massage training for blind people in Zhejiang Province in 1985. After three years of training, she began to work at a local orphanage (孤儿院) and helped many children with cerebral palsy (脑瘫) improve their conditions.",
-          "zh": "18岁时，朱丽华因一次医疗事故失去视力。起初她一度十分消沉。但1983年，她在广播里听到了张海迪的故事。此后她重拾信心，并于1985年参加了浙江省首期盲人中医按摩培训班。经过三年培训，她开始在当地一家孤儿院工作，帮助许多脑瘫儿童改善了身体状况。",
+          "en": "Zhu lost her sight (视力) when she was 18 in a medical accident.",
+          "zh": "18岁时，朱丽华因一次医疗事故失去视力。",
           "words": [
             {
               "w": "lose one's sight",
               "pos": "phr.",
               "zh": "失明；失去视力"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "At first, she was depressed.",
+          "zh": "起初她一度十分消沉。",
+          "words": [
             {
               "w": "depressed",
               "pos": "adj.",
               "zh": "沮丧的；消沉的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "But in 1983, she heard the story of Zhang Haidi on the radio.",
+          "zh": "但1983年，她在广播里听到了张海迪的故事。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Then Zhu regained her confidence and took part in the first traditional Chinese medicine (TCM) massage training for blind people in Zhejiang Province in 1985.",
+          "zh": "此后她重拾信心，并于1985年参加了浙江省首期盲人中医按摩培训班。",
+          "words": [
             {
               "w": "regain confidence",
               "pos": "phr.",
               "zh": "重拾信心"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "After three years of training, she began to work at a local orphanage (孤儿院) and helped many children with cerebral palsy (脑瘫) improve their conditions.",
+          "zh": "经过三年培训，她开始在当地一家孤儿院工作，帮助许多脑瘫儿童改善了身体状况。",
+          "words": [
             {
               "w": "improve one's condition",
               "pos": "phr.",
@@ -1443,14 +1501,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "As a native of Jiaxing city, Zhu has been affected by the Red Boat spirit since childhood and joined the CPC in 1994. Driven by the Red Boat spirit of creativity, hard work and devotion, Zhu started a massage clinic in Jiaxing in 2008. It only hired (雇佣) and trained the blind. Zhu has not only given treatment to plenty of patients over the past few years, but also taught massage skills to more than 100 blind people.",
-          "zh": "作为嘉兴本地人，朱丽华从小就深受红船精神的影响，并于1994年加入中国共产党。在“创新、奋斗、奉献”的红船精神激励下，朱丽华于2008年在嘉兴创办了一家按摩诊所，只雇佣并培训盲人员工。过去几年里，朱丽华不仅为大量患者提供了治疗，还向100多名盲人传授了按摩技能。",
+          "en": "As a native of Jiaxing city, Zhu has been affected by the Red Boat spirit since childhood and joined the CPC in 1994.",
+          "zh": "作为嘉兴本地人，朱丽华从小就深受红船精神的影响，并于1994年加入中国共产党。",
           "words": [
             {
               "w": "native",
               "pos": "n.",
               "zh": "本地人"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Driven by the Red Boat spirit of creativity, hard work and devotion, Zhu started a massage clinic in Jiaxing in 2008. It only hired (雇佣) and trained the blind.",
+          "zh": "在“创新、奋斗、奉献”的红船精神激励下，朱丽华于2008年在嘉兴创办了一家按摩诊所，只雇佣并培训盲人员工。",
+          "words": [
             {
               "w": "devotion",
               "pos": "n.",
@@ -1469,20 +1534,46 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "Zhu has not only given treatment to plenty of patients over the past few years, but also taught massage skills to more than 100 blind people.",
+          "zh": "过去几年里，朱丽华不仅为大量患者提供了治疗，还向100多名盲人传授了按摩技能。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "Where there are difficulties, there are helping hands from Zhu. In 2008, Zhu gave 100,000 yuan to the hard-hit area of the Wenchuan earthquake. She has donated (捐赠) over five million yuan to Project Hope so far. She has treated over 4,000 servicemen freely since 1989.",
-          "zh": "哪里有困难，哪里就有朱丽华伸出的援手。2008年，朱丽华向汶川地震重灾区捐款10万元。截至目前，她已向希望工程累计捐赠超过500万元。自1989年起，她还免费为4000多名军人提供过理疗服务。",
+          "en": "Where there are difficulties, there are helping hands from Zhu.",
+          "zh": "哪里有困难，哪里就有朱丽华伸出的援手。",
           "words": [
             {
               "w": "helping hands",
               "pos": "phr.",
               "zh": "援手；帮助"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "In 2008, Zhu gave 100,000 yuan to the hard-hit area of the Wenchuan earthquake.",
+          "zh": "2008年，朱丽华向汶川地震重灾区捐款10万元。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "She has donated (捐赠) over five million yuan to Project Hope so far.",
+          "zh": "截至目前，她已向希望工程累计捐赠超过500万元。",
+          "words": [
             {
               "w": "donate ... to ...",
               "pos": "phr.",
               "zh": "向……捐赠……"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "She has treated over 4,000 servicemen freely since 1989.",
+          "zh": "自1989年起，她还免费为4000多名军人提供过理疗服务。",
+          "words": [
             {
               "w": "serviceman",
               "pos": "n.",
@@ -1492,7 +1583,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "When Zhu was honored as the \"Touching China 2019 Person of the Year\", the award committee said, \"Although the disability closed her door, Zhu opened a window of hope for others.\"",
+          "en": "When Zhu was honored as the \"Touching China 2019 Person of the Year\", the award committee said, \"<u>Although the disability closed her door, Zhu opened a window of hope for others.</u>\"",
           "zh": "当朱丽华荣获“感动中国2019年度人物”称号时，组委会颁奖词写道：“虽然残疾为她关上了一扇门，但她却为他人打开了一扇希望之窗。”",
           "words": [
             {
@@ -1769,14 +1860,27 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "In the eyes of many foreigners, Chinese are the best hosts and the worst guests in the world. They're not really bad guests, but because the guest-host relationship in China is much different than in some western countries, it appears they are not nice guests. And western guests sometimes look rude (粗鲁的) in the eyes of Chinese guests.",
-          "zh": "在许多外国人眼中，中国人是世界上最好的主人，却也是最糟糕的客人。其实他们并非真的不礼貌，只是因为中国的宾主关系与一些西方国家截然不同，因此在外人看来显得不够合宜。而西方客人在中国主人眼中，有时也会显得有些粗鲁。",
+          "en": "In the eyes of many foreigners, Chinese are the best hosts and the worst guests in the world.",
+          "zh": "在许多外国人眼中，中国人是世界上最好的主人，却也是最糟糕的客人。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "They're not really bad guests, but because the guest-host relationship in China is much different than in some western countries, it appears they are not nice guests.",
+          "zh": "其实他们并非真的不礼貌，只是因为中国的宾主关系与一些西方国家截然不同，因此在外人看来显得不够合宜。",
           "words": [
             {
               "w": "guest-host relationship",
               "pos": "phr.",
               "zh": "宾主关系"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "And western guests sometimes look rude (粗鲁的) in the eyes of Chinese guests.",
+          "zh": "而西方客人在中国主人眼中，有时也会显得有些粗鲁。",
+          "words": [
             {
               "w": "rude",
               "pos": "adj.",
@@ -1786,8 +1890,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "In China, guests are almost like gods. Whenever I enter a Chinese person's home, there is always fruit on the table for me, and someone is quick to bring me a cup of tea or water. In the west, generally the guest is not a god. Acting according to the host's way of doing things is usual behavior for a guest.",
-          "zh": "在中国，客人几乎像神明一样备受礼遇。每当我走进中国人家中，桌上总会摆好水果招待我，马上也会有人热情地端来一杯茶或水。而在西方，客人通常并非“神明”，顺从主人的生活习惯行事才是客人应有的常规礼仪。",
+          "en": "In China, guests are almost like gods.",
+          "zh": "在中国，客人几乎像神明一样备受礼遇。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Whenever I enter a Chinese person's home, there is always fruit on the table for me, and someone is quick to bring me a cup of tea or water.",
+          "zh": "每当我走进中国人家中，桌上总会摆好水果招待我，马上也会有人热情地端来一杯茶或水。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "In the west, generally the guest is not a god. Acting according to the host's way of doing things is usual behavior for a guest.",
+          "zh": "而在西方，客人通常并非“神明”，顺从主人的生活习惯行事才是客人应有的常规礼仪。",
           "words": [
             {
               "w": "according to",
@@ -1803,14 +1919,51 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "My wife's mother, a very kind elderly Chinese lady, doesn't smoke. When I see some of her guests smoking in her house, as a non-smoker, I feel unhappy. Usually I want to stop them directly, but I must realize that in China, to be a good host, she must not do that. In most North American homes, if you are a guest, and the hosts are not smokers, you should not smoke in their house. At the very least, you could ask, \"Is it OK if I smoke?\" But, don't be surprised if they say, \"No, you can't smoke.\" In our culture, if you smoke in their home, you are a bad guest, but if they don't allow you to smoke in their house, they are not a rude host.",
-          "zh": "我妻子的母亲是一位非常善良的中国老太太，她不抽烟。每当我看到有客人在她家里抽烟时，作为一名不抽烟者，我心里很不舒服。我常常想直接制止他们，但我必须明白，在中国，为了做一个好主人，她绝不能这么做。而在大多数北美家庭里，如果你来做客且主人不抽烟，你就不该在人家屋里抽烟。至少你应该先问一句：“我在这里抽烟可以吗？”但如果主人回答“不行，不能抽烟”，也别感到惊讶。在我们的文化里，在对方家里擅自抽烟就是失礼的客人；反之，主人禁止客人在家抽烟却并不算粗鲁的主人。",
+          "en": "My wife's mother, a very kind elderly Chinese lady, doesn't smoke.",
+          "zh": "我妻子的母亲是一位非常善良的中国老太太，她不抽烟。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "When I see some of her guests smoking in her house, as a non-smoker, I feel unhappy.",
+          "zh": "每当我看到有客人在她家里抽烟时，作为一名不抽烟者，我心里很不舒服。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Usually I want to stop them directly, but I must realize that in China, to be a good host, she must not do that.",
+          "zh": "我常常想直接制止他们，但我必须明白，在中国，为了做一个好主人，她绝不能这么做。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "In most North American homes, if you are a guest, and the hosts are not smokers, you should not smoke in their house.",
+          "zh": "而在大多数北美家庭里，如果你来做客且主人不抽烟，你就不该在人家屋里抽烟。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "At the very least, you could ask, \"Is it OK if I smoke?\"",
+          "zh": "至少你应该先问一句：“我在这里抽烟可以吗？”",
           "words": [
             {
               "w": "at the very least",
               "pos": "phr.",
               "zh": "起码；至少"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "But, don't be surprised if they say, \"No, you can't smoke.\"",
+          "zh": "但如果主人回答“不行，不能抽烟”，也别感到惊讶。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "In our culture, if you smoke in their home, you are a bad guest, but if they don't allow you to smoke in their house, they are not a rude host.",
+          "zh": "在我们的文化里，在对方家里擅自抽烟就是失礼的客人；反之，主人禁止客人在家抽烟却并不算粗鲁的主人。",
+          "words": [
             {
               "w": "allow sb. to do sth.",
               "pos": "phr.",
@@ -1820,25 +1973,57 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Guests in China also have special habits. Some western people may not adapt to these habits very soon. Thankfully my wife is Chinese, so whenever we visit a Chinese family she tells me to buy them a gift. However, giving a gift to a host is not always necessary in my country. So, if you invite international guests to your home, don't be too surprised if they don't bring you a gift. In China, you probably won't need to change the guest-host relationship very much because you will probably only be the host, and Chinese are naturally very good hosts. If western hosts invite you to their house, try not to be too surprised if their style of treating you is not what you have expected.",
-          "zh": "中国的客人在做客时也有特别的风俗习惯，一些西方人可能无法很快适应。幸好我的妻子是中国人，所以每次去中国家庭拜访，她都会提醒我买份礼物。但在我的祖国，给主人带礼物并非总是必需的。因此，如果你邀请外国朋友来家里做客，他们没带礼物时请别太惊讶。在中国，你或许不必刻意改变宾主相处方式，因为你大概率只会扮演主人的角色，而中国人天生就是极好的主人。但如果有西方主人邀请你去他们家做客，当他们的待客方式与你预期不同时，尽量不要过于惊讶。",
+          "en": "Guests in China also have special habits. Some western people may not <u>adapt to</u> these habits very soon.",
+          "zh": "中国的客人在做客时也有特别的风俗习惯，一些西方人可能无法很快适应。",
           "words": [
             {
               "w": "adapt to",
               "pos": "phr.",
               "zh": "适应；习惯于"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Thankfully my wife is Chinese, so whenever we visit a Chinese family she tells me to buy them a gift.",
+          "zh": "幸好我的妻子是中国人，所以每次去中国家庭拜访，她都会提醒我买份礼物。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "However, giving a gift to a host is not always necessary in my country.",
+          "zh": "但在我的祖国，给主人带礼物并非总是必需的。",
+          "words": [
             {
               "w": "necessary",
               "pos": "adj.",
               "zh": "必需的；必要的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "So, if you invite international guests to your home, don't be too surprised if they don't bring you a gift.",
+          "zh": "因此，如果你邀请外国朋友来家里做客，他们没带礼物时请别太惊讶。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "In China, you probably won't need to change the guest-host relationship very much because you will probably only be the host, and Chinese are naturally very good hosts.",
+          "zh": "在中国，你或许不必刻意改变宾主相处方式，因为你大概率只会扮演主人的角色，而中国人天生就是极好的主人。",
+          "words": [
             {
               "w": "naturally",
               "pos": "adv.",
               "zh": "天生地；自然地"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "If western hosts invite you to their house, try not to be too surprised if their style of treating you is not what you have expected.",
+          "zh": "但如果有西方主人邀请你去他们家做客，当他们的待客方式与你预期不同时，尽量不要过于惊讶。",
+          "words": []
         }
       ]
     },
@@ -2106,14 +2291,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Do you know about triangles? A triangle is a shape which has three straight sides. We learn this beautiful shape in math. In fact, you can find many things in the shape of triangles around us, such as sandwiches.",
-          "zh": "你了解三角形吗？三角形是一种拥有三条直边的几何图形。我们在数学课上学过这种优美的图形。事实上，在日常生活中，我们身边能发现许多呈三角形的事物，比如三明治。",
+          "en": "Do you know about triangles?",
+          "zh": "你了解三角形吗？",
           "words": [
             {
               "w": "triangle",
               "pos": "n.",
               "zh": "三角形"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A triangle is a shape which has three straight sides.",
+          "zh": "三角形是一种拥有三条直边的几何图形。",
+          "words": [
             {
               "w": "in the shape of",
               "pos": "phr.",
@@ -2122,15 +2314,82 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "We learn this beautiful shape in math.",
+          "zh": "我们在数学课上学过这种优美的图形。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "In fact, you can find many things in the shape of triangles around us, such as sandwiches.",
+          "zh": "事实上，在日常生活中，我们身边能发现许多呈三角形的事物，比如三明治。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "Triangles are useful in our daily life. For example, we use lots of triangles when we build bridges. People and cars go across the bridge. The bridge carries a lot of weight. They are also useful for heavy buildings. Think about the Eiffel Tower in France, standing at 324 meters tall. What shape do you see there? Yes! You see triangles. Why do people use triangles to build heavy and tall buildings? It's not an accident. Each of the three sides supports the other two, so a triangle will not change shape unless its sides are broken. A triangle can bear weight and is not easy to change, so it can hold a lot of weight. It can keep its shape over time and give support to these buildings to stay standing for years to come.",
-          "zh": "三角形在我们的日常生活中十分有用。例如，我们在建造桥梁时会用到大量三角形。行人和车辆从桥上通过，桥梁要承受巨大的重量。三角形在大型厚重建筑中同样发挥着重要作用。想想法国324米高的埃菲尔铁塔，你在上面能看到什么图形？没错，正是三角形！为什么人们用三角形来建造又重又高的建筑呢？这绝非偶然。三角形的三条边相互支撑，除非某条边折断，否则它不会发生形变。三角形既能承重又不易变形，因此能够承受很大的重量，长久保持形态稳定，支撑这些建筑矗立多年。",
+          "en": "Triangles are useful in our daily life.",
+          "zh": "三角形在我们的日常生活中十分有用。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "For example, we use lots of triangles when we build bridges.",
+          "zh": "例如，我们在建造桥梁时会用到大量三角形。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "People and cars go across the bridge. The bridge carries a lot of weight.",
+          "zh": "行人和车辆从桥上通过，桥梁要承受巨大的重量。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "They are also useful for heavy buildings.",
+          "zh": "三角形在大型厚重建筑中同样发挥着重要作用。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Think about the Eiffel Tower in France, standing at 324 meters tall. What shape do you see there?",
+          "zh": "想想法国324米高的埃菲尔铁塔，你在上面能看到什么图形？",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Yes! You see triangles.",
+          "zh": "没错，正是三角形！",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Why do people use triangles to build heavy and tall buildings?",
+          "zh": "为什么人们用三角形来建造又重又高的建筑呢？",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "It's not an accident.",
+          "zh": "这绝非偶然。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Each of the three sides supports the other two, so a triangle will not change shape unless its sides are broken.",
+          "zh": "三角形的三条边相互支撑，除非某条边折断，否则它不会发生形变。",
           "words": [
             {
               "w": "support",
               "pos": "v./n.",
               "zh": "支撑；支持"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "A triangle can bear weight and is not easy to change, so it can hold a lot of weight. It can keep its shape over time and give support to these buildings to stay standing for years to come.",
+          "zh": "三角形既能承重又不易变形，因此能够承受很大的重量，长久保持形态稳定，支撑这些建筑矗立多年。",
+          "words": [
             {
               "w": "bear weight",
               "pos": "phr.",
@@ -2145,19 +2404,63 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Are triangles always useful? If there is a big earthquake, what do you do? Hide under a table or in the toilet? Someone says people should stay next to a tall and heavy thing. When the ceiling (天花板) falls on that thing, they will make a triangle-shaped space for people to stay in. He calls it the \"Triangle of life\". However, some scientists don't agree with him. They believe that it's difficult to know where the triangles will be, because things move during earthquakes. Also, it's not safe to stay next to heavy things. Studies show heavy things falling kills more people than ceilings do. When considering the use of triangles, we should also think about the conditions.",
-          "zh": "三角形在任何情况下都有用吗？如果发生大地震，你会怎么做？躲在桌子底下还是卫生间里？有人说人们应该待在高大沉重的物体旁边，当天花板砸落到物体上时，会形成一个三角形空间供人藏身，他称之为“生命三角”。然而，一些科学家并不同意这种说法。他们认为，由于地震发生时物体会剧烈移动，很难预判三角形空间会出现在哪里。此外，待在重物旁边也并不安全，研究表明倒塌的重物致死的人数甚至多于天花板坍塌。因此，在考虑运用三角形时，我们还必须结合具体条件来判断。",
+          "en": "Are triangles always useful?",
+          "zh": "三角形在任何情况下都有用吗？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "If there is a big earthquake, what do you do?",
+          "zh": "如果发生大地震，你会怎么做？",
           "words": [
             {
               "w": "earthquake",
               "pos": "n.",
               "zh": "地震"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Hide under a table or in the toilet?",
+          "zh": "躲在桌子底下还是卫生间里？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Someone says people should stay next to a tall and heavy thing. When the ceiling (天花板) falls on that thing, they will make a triangle-shaped space for people to stay in. He calls it the \"Triangle of life\".",
+          "zh": "有人说人们应该待在高大沉重的物体旁边，当天花板砸落到物体上时，会形成一个三角形空间供人藏身，他称之为“生命三角”。",
+          "words": [
             {
               "w": "ceiling",
               "pos": "n.",
               "zh": "天花板"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "However, some scientists don't agree with him.",
+          "zh": "然而，一些科学家并不同意这种说法。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "They believe that it's difficult to know where the triangles will be, because things move during earthquakes.",
+          "zh": "他们认为，由于地震发生时物体会剧烈移动，很难预判三角形空间会出现在哪里。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Also, it's not safe to stay next to heavy things. Studies show heavy things falling kills more people than ceilings do.",
+          "zh": "此外，待在重物旁边也并不安全，研究表明倒塌的重物致死的人数甚至多于天花板坍塌。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "When considering the use of triangles, we should also think about the conditions.",
+          "zh": "因此，在考虑运用三角形时，我们还必须结合具体条件来判断。",
+          "words": [
             {
               "w": "condition",
               "pos": "n.",
@@ -2167,20 +2470,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "After all, we should make good use of triangles, maybe just little things. Think about the last time you stood on a moving bus. Did you stand with your feet apart (分开)? Then, you just made yourself a triangle!",
-          "zh": "归根结底，我们应当善用三角形，哪怕只是生活中的小事。回想一下上次你站在行驶的公交车上时，是不是把双脚分开了？其实，那一刻你就把自己变成了一个稳固的三角形！",
+          "en": "After all, we should make good use of triangles, maybe just little things.",
+          "zh": "归根结底，我们应当善用三角形，哪怕只是生活中的小事。",
           "words": [
             {
               "w": "make good use of",
               "pos": "phr.",
               "zh": "充分利用；善用"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Think about the last time you stood on a moving bus. Did you stand with your feet apart (分开)?",
+          "zh": "回想一下上次你站在行驶的公交车上时，是不是把双脚分开了？",
+          "words": [
             {
               "w": "stand with one's feet apart",
               "pos": "phr.",
               "zh": "双脚分开站立"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "Then, you just made yourself a triangle!",
+          "zh": "其实，那一刻你就把自己变成了一个稳固的三角形！",
+          "words": []
         }
       ]
     },
@@ -2545,19 +2861,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "[[43|Cyberbullying brings a lot of influence.]] People might start to feel nervous and unsafe about what people say to them. They may feel isolated (被孤立的) from the people they love and trust. Sometimes, cyberbullying will lead to self-harm when people feel they can't get away.",
-          "zh": "网络暴力会带来很大的负面影响。人们可能会因为别人的言论开始感到紧张和缺乏安全感，可能会觉得自己被亲爱和信任的人孤立。有时，当人们觉得无处可逃时，网络暴力甚至会导致自我伤害。",
+          "en": "[[43|Cyberbullying brings a lot of influence.]]",
+          "zh": "网络暴力会带来很大的负面影响。",
           "words": [
             {
               "w": "influence",
               "pos": "n.",
               "zh": "影响"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "People might start to feel nervous and unsafe about what people say to them. They may feel isolated (被孤立的) from the people they love and trust.",
+          "zh": "人们可能会因为别人的言论开始感到紧张和缺乏安全感，可能会觉得自己被亲爱和信任的人孤立。",
+          "words": [
             {
               "w": "isolated",
               "pos": "adj.",
               "zh": "被孤立的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Sometimes, cyberbullying will lead to self-harm when people feel they can't get away.",
+          "zh": "有时，当人们觉得无处可逃时，网络暴力甚至会导致自我伤害。",
+          "words": [
             {
               "w": "self-harm",
               "pos": "n.",
@@ -2567,25 +2897,63 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "What to do to stop it? [[44|Why not start with not caring about the wrong things others say to you?]] You can also use block sender technology (屏蔽技术) to prevent the bad ones from finding you again. It might be useful to save some evidence (证据). The police can be of some help. Telling trusted adults or your school will be a good choice. Remember there is always someone like them willing to help you. [[45|They will always support and help you when you need.]]",
-          "zh": "如何制止网络暴力？何不从不在意别人对你的恶意言论开始呢？你也可以使用屏蔽发送者技术，防止施暴者再次找到你。保存一些证据可能会很有帮助，警方也能提供一定协助。告诉值得信赖的成年人或学校会是个好选择。请记住，总有像他们一样的人愿意帮助你。在你需要时，他们会一直支持和帮助你。",
+          "en": "What to do to stop it?",
+          "zh": "如何制止网络暴力？",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "[[44|Why not start with not caring about the wrong things others say to you?]]",
+          "zh": "何不从不在意别人对你的恶意言论开始呢？",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "You can also use block sender technology (屏蔽技术) to prevent the bad ones from finding you again.",
+          "zh": "你也可以使用屏蔽发送者技术，防止施暴者再次找到你。",
           "words": [
             {
               "w": "prevent ... from doing",
               "pos": "phr.",
               "zh": "阻止……做某事"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "It might be useful to save some evidence (证据). The police can be of some help.",
+          "zh": "保存一些证据可能会很有帮助，警方也能提供一定协助。",
+          "words": [
             {
               "w": "evidence",
               "pos": "n.",
               "zh": "证据"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Telling trusted adults or your school will be a good choice.",
+          "zh": "告诉值得信赖的成年人或学校会是个好选择。",
+          "words": [
             {
               "w": "be willing to do",
               "pos": "phr.",
               "zh": "愿意做某事"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "Remember there is always someone like them willing to help you.",
+          "zh": "请记住，总有像他们一样的人愿意帮助你。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "[[45|They will always support and help you when you need.]]",
+          "zh": "在你需要时，他们会一直支持和帮助你。",
+          "words": []
         }
       ]
     },
@@ -3520,14 +3888,33 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Bruce loves music because it makes him feel easy. He is shy, and making friends has been [[51|hard]] for him. That's why his mother asked him to take the [[52|bus]] this year.\" You'd better not sit there with your headphones on,\" she told him.",
-          "zh": "布鲁斯热爱音乐，因为音乐能让他感到自在。他性格害羞，交朋友对他来说一直很难。正因如此，今年妈妈让他坐公交车去上学。“你最好别戴着耳机干坐在那儿。”妈妈嘱咐他。",
+          "en": "Bruce loves music because it makes him feel easy.",
+          "zh": "布鲁斯热爱音乐，因为音乐能让他感到自在。",
           "words": [
             {
               "w": "feel easy",
               "pos": "phr.",
               "zh": "感到自在放松"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "He is shy, and making friends has been [[51|hard]] for him.",
+          "zh": "他性格害羞，交朋友对他来说一直很难。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "That's why his mother asked him to take the [[52|bus]] this year.\"",
+          "zh": "正因如此，今年妈妈让他坐公交车去上学。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "You'd better not sit there with your headphones on,\" she told him.",
+          "zh": "“你最好别戴着耳机干坐在那儿。”妈妈嘱咐他。",
+          "words": [
             {
               "w": "headphones",
               "pos": "n.",
@@ -3537,8 +3924,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Bruce nodded. But the moment he sat on the bus, he [[53|put on]] his headphones and closed his eyes. He was soon lost in a song of his favorite band, the Blue-Bob. [[54|Suddenly]], he sensed someone around him. He opened his eyes and saw a boy from his [[55|grade]].",
-          "zh": "布鲁斯点了点头。可刚一坐上公交车，他就戴上耳机闭上了眼睛。很快，他便沉浸在自己最喜欢的乐队“蓝鲍勃”的歌声中。突然，他察觉到身边有人。他睁开眼睛，看见一个同年级男生。",
+          "en": "Bruce nodded.",
+          "zh": "布鲁斯点了点头。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "But the moment he sat on the bus, he [[53|put on]] his headphones and closed his eyes.",
+          "zh": "可刚一坐上公交车，他就戴上耳机闭上了眼睛。",
           "words": [
             {
               "w": "the moment",
@@ -3549,7 +3942,20 @@ window.JINAN_PAPERS.push({
               "w": "be lost in",
               "pos": "phr.",
               "zh": "沉浸于；陶醉于"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He was soon lost in a song of his favorite band, the Blue-Bob.",
+          "zh": "很快，他便沉浸在自己最喜欢的乐队“蓝鲍勃”的歌声中。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "[[54|Suddenly]], he sensed someone around him.",
+          "zh": "突然，他察觉到身边有人。",
+          "words": [
             {
               "w": "sense",
               "pos": "v.",
@@ -3558,9 +3964,27 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "He opened his eyes and saw a boy from his [[55|grade]].",
+          "zh": "他睁开眼睛，看见一个同年级男生。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "\"Hey, Bruce? I'm Mike,\" the boy said.\" I think we both take the music class. Did I hear [[56|you]] singing a song by the Blue-Bob just now?\"",
-          "zh": "“嘿，布鲁斯？我是迈克，”那男孩说，“我觉得我们都上同一门音乐课。我刚才是不是听到你在唱‘蓝鲍勃’的歌？”",
+          "en": "\"Hey, Bruce?",
+          "zh": "“嘿，布鲁斯？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I'm Mike,\" the boy said.\" I think we both take the music class.",
+          "zh": "我是迈克，”那男孩说，“我觉得我们都上同一门音乐课。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Did I hear [[56|you]] singing a song by the Blue-Bob just now?\"",
+          "zh": "我刚才是不是听到你在唱‘蓝鲍勃’的歌？”",
           "words": [
             {
               "w": "hear sb. doing sth.",
@@ -3571,8 +3995,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"Uh, no,\" Bruce's face turned red, \"That wasn't me.\" Mike looked a little [[57|surprised]]. Without saying anything, he went away.",
-          "zh": "“呃，没、没有，”布鲁斯脸一红，“那不是我。”迈克看起来有点惊讶，什么也没说就走开了。",
+          "en": "\"Uh, no,\" Bruce's face turned red, \"That wasn't me.\"",
+          "zh": "“呃，没、没有，”布鲁斯脸一红，“那不是我。”",
           "words": [
             {
               "w": "turn red",
@@ -3582,15 +4006,40 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 4,
+          "en": "Mike looked a little [[57|surprised]]. Without saying anything, he went away.",
+          "zh": "迈克看起来有点惊讶，什么也没说就走开了。",
+          "words": []
+        },
+        {
           "para": 5,
-          "en": "For the next few days, Bruce kept asking himself [[58|why]] he had lied to Mike.\" Maybe he also loves the Blue-Bob. Maybe he was just being [[59|friendly]],\"he thought. So when they saw each other on the bus the next day, Bruce managed to [[60|wear]] a smile on his face.",
-          "zh": "接下来的几天，布鲁斯一直问自己为什么要对迈克撒谎。“也许他也喜欢‘蓝鲍勃’乐队，也许他只是想表示友好呢。”他暗自思忖。于是，第二天在公交车上再次见到彼此，布鲁斯努力在脸上挤出一丝微笑。",
+          "en": "For the next few days, Bruce kept asking himself [[58|why]] he had lied to Mike.\"",
+          "zh": "接下来的几天，布鲁斯一直问自己为什么要对迈克撒谎。",
           "words": [
             {
               "w": "lie to sb.",
               "pos": "phr.",
               "zh": "对某人撒谎"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Maybe he also loves the Blue-Bob.",
+          "zh": "“也许他也喜欢‘蓝鲍勃’乐队，也许他只是想表示友好呢。”",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Maybe he was just being [[59|friendly]],\"he thought.",
+          "zh": "他暗自思忖。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "So when they saw each other on the bus the next day, Bruce managed to [[60|wear]] a smile on his face.",
+          "zh": "于是，第二天在公交车上再次见到彼此，布鲁斯努力在脸上挤出一丝微笑。",
+          "words": [
             {
               "w": "manage to do sth.",
               "pos": "phr.",
@@ -3617,14 +4066,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "Bruce's eyes lit up.\" Don't you think the songs are too [[62|old]]?\" he asked.\" Not at all,\" Mike answered.\" I love songs of the past too. My grandpa is really into music, and he has [[63|taught]] me to sing many of them.\"",
-          "zh": "布鲁斯眼前一亮。“你不觉得这些歌太老了吗？”他问。“一点也不，”迈克答道，“我也喜欢老歌。我爷爷特别迷音乐，他教我唱过好多首呢。”",
+          "en": "Bruce's eyes lit up.\"",
+          "zh": "布鲁斯眼前一亮。",
           "words": [
             {
               "w": "light up",
               "pos": "phr.",
               "zh": "（眼睛）亮起来"
-            },
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "Don't you think the songs are too [[62|old]]?\" he asked.\"",
+          "zh": "“你不觉得这些歌太老了吗？”他问。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "Not at all,\" Mike answered.\" I love songs of the past too.",
+          "zh": "“一点也不，”迈克答道，“我也喜欢老歌。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "My grandpa is really into music, and he has [[63|taught]] me to sing many of them.\"",
+          "zh": "我爷爷特别迷音乐，他教我唱过好多首呢。”",
+          "words": [
             {
               "w": "be into",
               "pos": "phr.",
@@ -3634,8 +4102,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 8,
-          "en": "Bruce listened as Mike talked about his favorite songs. And they shared the headphones, singing softly along with the music [[64|until]] Bruce got off at his stop.",
-          "zh": "布鲁斯听着迈克聊起自己最喜爱的歌曲。两人共用一副耳机，伴着音乐轻声哼唱，直到布鲁斯到站下车。",
+          "en": "Bruce listened as Mike talked about his favorite songs.",
+          "zh": "布鲁斯听着迈克聊起自己最喜爱的歌曲。",
+          "words": []
+        },
+        {
+          "para": 8,
+          "en": "And they shared the headphones, singing softly along with the music [[64|until]] Bruce got off at his stop.",
+          "zh": "两人共用一副耳机，伴着音乐轻声哼唱，直到布鲁斯到站下车。",
           "words": [
             {
               "w": "sing along with",
@@ -3652,8 +4126,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 10,
-          "en": "Bruce waved goodbye.\" I must tell Mom how I [[65|met]] Mike and we had the best time... with headphones on,\" he smiled to himself.",
-          "zh": "布鲁斯挥手道别。“我一定要告诉妈妈我是怎么认识迈克的，而且我们还戴着耳机度过了最棒的时光。”他会心地对自己笑了。",
+          "en": "Bruce waved goodbye.\"",
+          "zh": "布鲁斯挥手道别。",
           "words": [
             {
               "w": "wave goodbye",
@@ -3661,6 +4135,12 @@ window.JINAN_PAPERS.push({
               "zh": "挥手道别"
             }
           ]
+        },
+        {
+          "para": 10,
+          "en": "I must tell Mom how I [[65|met]] Mike and we had the best time... with headphones on,\" he smiled to himself.",
+          "zh": "“我一定要告诉妈妈我是怎么认识迈克的，而且我们还戴着耳机度过了最棒的时光。”他会心地对自己笑了。",
+          "words": []
         }
       ]
     },
@@ -3955,8 +4435,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "[[66|A]] company called Paboco has been working with many large companies to develop paper bottles. Paper bottles have many benefits. Perhaps [[67|the most important]] is that they can be easily recycled. These companies are creating their own bottle designs.",
-          "zh": "一家名为帕博科（Paboco）的公司一直与多家大企业合作开发纸瓶。纸瓶有许多优点，其中或许最重要的是它们易于回收利用。这些公司正在设计各自的纸瓶方案。",
+          "en": "[[66|A]] company called Paboco has been working with many large companies to develop paper bottles.",
+          "zh": "一家名为帕博科（Paboco）的公司一直与多家大企业合作开发纸瓶。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Paper bottles have many benefits. Perhaps [[67|the most important]] is that they can be easily recycled.",
+          "zh": "纸瓶有许多优点，其中或许最重要的是它们易于回收利用。",
           "words": [
             {
               "w": "benefit",
@@ -3971,9 +4457,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "These companies are creating their own bottle designs.",
+          "zh": "这些公司正在设计各自的纸瓶方案。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "Clearly, one of the biggest [[68|challenges]] is keeping a paper bottle from leaking (渗漏). The inside of the bottle [[69|needs]] a special liner (内衬) to make sure the liquid doesn't leak through. Many companies are lining their bottles with thin plastic.",
-          "zh": "显然，最大的挑战之一是防止纸瓶渗漏。瓶子内部需要一层特殊内衬，以确保液体不会渗出。许多公司正用薄塑料作为纸瓶内衬。",
+          "en": "Clearly, one of the biggest [[68|challenges]] is keeping a paper bottle from leaking (渗漏).",
+          "zh": "显然，最大的挑战之一是防止纸瓶渗漏。",
           "words": [
             {
               "w": "challenge",
@@ -3984,13 +4476,26 @@ window.JINAN_PAPERS.push({
               "w": "keep ... from doing",
               "pos": "phr.",
               "zh": "防止……做某事"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "The inside of the bottle [[69|needs]] a special liner (内衬) to make sure the liquid doesn't leak through.",
+          "zh": "瓶子内部需要一层特殊内衬，以确保液体不会渗出。",
+          "words": [
             {
               "w": "liquid",
               "pos": "n.",
               "zh": "液体"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "Many companies are lining their bottles with thin plastic.",
+          "zh": "许多公司正用薄塑料作为纸瓶内衬。",
+          "words": []
         },
         {
           "para": 4,
@@ -4011,14 +4516,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "A Danish beer company called Carlsberg is working with Paboco [[72|on]] a kind of paper bottles called the \"Green Fiber Bottle\". Now the bottle uses a plastic liner. In the future the company hopes to use a \"bio-plastic (生物塑料)\" that will break down [[73|naturally]] over time.",
-          "zh": "丹麦一家名为嘉士伯（Carlsberg）的啤酒公司正与帕博科合作研发一种名为“绿色纤维瓶”的纸瓶。目前这种瓶子仍使用塑料内衬。该公司希望未来能使用一种随时间推移可自然降解的“生物塑料”。",
+          "en": "A Danish beer company called Carlsberg is working with Paboco [[72|on]] a kind of paper bottles called the \"Green Fiber Bottle\".",
+          "zh": "丹麦一家名为嘉士伯（Carlsberg）的啤酒公司正与帕博科合作研发一种名为“绿色纤维瓶”的纸瓶。",
           "words": [
             {
               "w": "work on",
               "pos": "phr.",
               "zh": "致力于；从事于"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Now the bottle uses a plastic liner.",
+          "zh": "目前这种瓶子仍使用塑料内衬。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "In the future the company hopes to use a \"bio-plastic (生物塑料)\" that will break down [[73|naturally]] over time.",
+          "zh": "该公司希望未来能使用一种随时间推移可自然降解的“生物塑料”。",
+          "words": [
             {
               "w": "break down",
               "pos": "phr.",
@@ -4028,8 +4546,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "But even without the plastic, paper bottles aren't perfect. Most paper bottles use wood pulp (木浆). That could lead to the loss of forests.",
-          "zh": "但即便没有塑料内衬，纸瓶也并非十全十美。大多数纸瓶使用木浆制成，这可能会导致森林资源流失。",
+          "en": "But even without the plastic, paper bottles aren't perfect.",
+          "zh": "但即便没有塑料内衬，纸瓶也并非十全十美。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Most paper bottles use wood pulp (木浆). That could lead to the loss of forests.",
+          "zh": "大多数纸瓶使用木浆制成，这可能会导致森林资源流失。",
           "words": [
             {
               "w": "lead to",
@@ -4040,8 +4564,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "Frugalpac, a company from the United Kingdom, [[74|has created]] bottles made of recycled paper so far, so no trees need to be cut down. Frugalpac still uses plastic liners, though.",
-          "zh": "到目前为止，英国的 Frugalpac 公司已经打造出由再生纸制成的纸瓶，因此无需砍伐树木。不过，Frugalpac 目前仍在使用塑料内衬。",
+          "en": "Frugalpac, a company from the United Kingdom, [[74|has created]] bottles made of recycled paper so far, so no trees need to be cut down.",
+          "zh": "到目前为止，英国的 Frugalpac 公司已经打造出由再生纸制成的纸瓶，因此无需砍伐树木。",
           "words": [
             {
               "w": "recycled paper",
@@ -4054,6 +4578,12 @@ window.JINAN_PAPERS.push({
               "zh": "砍倒；砍伐"
             }
           ]
+        },
+        {
+          "para": 7,
+          "en": "Frugalpac still uses plastic liners, though.",
+          "zh": "不过，Frugalpac 目前仍在使用塑料内衬。",
+          "words": []
         },
         {
           "para": 8,

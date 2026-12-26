@@ -1445,7 +1445,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The host will, however, probably show friends around their new home.",
+          "en": "The <u>host</u> will, however, probably show friends around their new home.",
           "zh": "不过，房主很可能会带着朋友们参观一下他们的新家。",
           "words": [
             {
@@ -2381,8 +2381,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"Fiona, my dear. [[43|It's not an easy thing.]]\" answers her mother.",
-          "zh": "“菲奥娜，亲爱的。这可不是一件容易的事。”妈妈回答说。",
+          "en": "\"Fiona, my dear.",
+          "zh": "“菲奥娜，亲爱的。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "[[43|It's not an easy thing.]]\" answers her mother.",
+          "zh": "这可不是一件容易的事。”妈妈回答说。",
           "words": []
         },
         {
@@ -3621,7 +3627,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "When Helen gets to the shelter for the [[59|first]] time, she asks herself, \"[[60|What]] should I do?\"",
+          "en": "When Helen gets to the shelter for the [[59|first]] time, she asks herself, \"[[60|what]] should I do?\"",
           "zh": "当海伦第一次来到收容所时，她问自己：“我该做什么呢？”",
           "words": [
             {
