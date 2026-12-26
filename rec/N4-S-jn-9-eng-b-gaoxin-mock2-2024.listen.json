@@ -1,0 +1,42 @@
+{
+"id": "jn-9-eng-b-gaoxin-mock2-2024",
+"clips": [
+{
+"kind": "s",
+"key": "7de3dab9",
+"text": "Garrison's Story on a Kenyan Farm.",
+"ps": "ɡˈɛɹəsᵊnz stˈɔɹi ˌɔn ɐ kˈɛnjən fˈɑɹm .",
+"ok": false,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Garrison's story on a Kenyan farm."
+],
+"said": "ɡ æ ɹ ɪ s ə n s t oːɹ ɹ i ɔ n ɐ k ɛ n j ə n f ɑːɹ m",
+"diff": [
+[
+"ɡˈɛɹəsᵊnz",
+7,
+"z",
+"-",
+-6.1
+]
+],
+"weak": 6.1,
+"bad": [],
+"dur": 2.11,
+"peak": -7.0,
+"level": -22.0,
+"head": -61.7,
+"tail": -83.8,
+"floor": -100.7,
+"pause": 0.03,
+"click": 14.4,
+"blip": 0
+}
+],
+"alt": {
+"s:7de3dab9": "L3"
+}
+}
