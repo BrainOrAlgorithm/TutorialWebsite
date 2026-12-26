@@ -1,0 +1,1262 @@
+{
+ "id": "jn-9-eng-a-shanghe-fin-2024",
+ "unknown": [
+  "Kordi=kˈɔɹdi",
+  "chatbox=ʧˈætbɑks",
+  "chatboxes=ʧˈætbɑksᵻz",
+  "grandchildren=ɡɹˈændʧɪldɹən"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "An old man was telling his own story to a group of boys, who were going to throw stones at a noisy bird.",
+   "key": "f1acfa68",
+   "text": "An old man was telling his own story to a group of boys, who were going to throw stones at a noisy bird.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/f1acfa68.opus",
+   "ps": "ɐn ˈOld mˈæn wʌz tˈɛlɪŋ hɪz ˈOn stˈɔɹi tə ɐ ɡɹˈup ʌv bˈYz , hˌu wɜɹ ɡˈOɪŋ tə θɹˈO stˈOnz æt ɐ nˈYzi bˈɜɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Fifty years ago, I liked throwing stones because I had no other boys to play with and I became very skillful.",
+   "key": "7a6750d6",
+   "text": "\"Fifty years ago, I liked throwing stones because I had no other boys to play with and I became very skillful.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/7a6750d6.opus",
+   "ps": "“ fˈɪfti jˈɪɹz əɡˈO , ˌI lˈIkt θɹˈOɪŋ stˈOnz bəkˈʌz ˌI hæd nˈO ˈʌðəɹ bˈYz tə plˈA wɪð ænd ˌI bəkˈAm vˈɛɹi skˈɪlfᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "One day I went to work for an old couple who were very friendly to everybody, even to the birds.",
+   "key": "59469897",
+   "text": "One day I went to work for an old couple who were very friendly to everybody, even to the birds.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/59469897.opus",
+   "ps": "wˈʌn dˈA ˌI wˈɛnt tə wˈɜɹk fɔɹ ɐn ˈOld kˈʌpᵊl hˌu wɜɹ vˈɛɹi fɹˈɛndli tʊ ˈɛvɹibədi , ˈivən tə ðə bˈɜɹdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "And the birds seemed to love the old couple, too.",
+   "key": "f94200a3",
+   "text": "And the birds seemed to love the old couple, too.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/f94200a3.opus",
+   "ps": "ˌænd ðə bˈɜɹdz sˈimd tə lˈʌv ði ˈOld kˈʌpᵊl , tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For seven years, a bird had come and built her nest (鸟巢) in the same place.",
+   "key": "053b051c",
+   "text": "For seven years, a bird had come and built her nest in the same place.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/053b051c.opus",
+   "ps": "fˌɔɹ sˈɛvən jˈɪɹz , ɐ bˈɜɹd hæd kˈʌm ænd bˈɪlt hɜɹ nˈɛst ɪn ðə sˈAm plˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She and her mate had just returned on the day when I went to work, and the old couple welcomed them happily.",
+   "key": "21cf9c67",
+   "text": "She and her mate had just returned on the day when I went to work, and the old couple welcomed them happily.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/21cf9c67.opus",
+   "ps": "ʃˌi ænd hɜɹ mˈAt hæd ʤˈʌst ɹətˈɜɹnd ˌɔn ðə dˈA wˌɛn ˌI wˈɛnt tə wˈɜɹk , ænd ði ˈOld kˈʌpᵊl wˈɛlkəmd ðˌɛm hˈæpəli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "During the day, I thought I would try my skill upon her.",
+   "key": "b9f01dd6",
+   "text": "During the day, I thought I would try my skill upon her.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/b9f01dd6.opus",
+   "ps": "dˈʊɹɪŋ ðə dˈA , ˌI θˈɔt ˌI wʊd tɹˈI mI skˈɪl əpˈɑn hˌɜɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Suddenly the bird flew to a tree near me.",
+   "key": "0c6e483f",
+   "text": "Suddenly the bird flew to a tree near me.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/0c6e483f.opus",
+   "ps": "sˈʌdᵊnli ðə bˈɜɹd flˈu tə ɐ tɹˈi nˌɪɹ mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I found a nice stone, and I threw it with my best skill.",
+   "key": "9799076d",
+   "text": "I found a nice stone, and I threw it with my best skill.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/9799076d.opus",
+   "ps": "ˌI fˈWnd ɐ nˈIs stˈOn , ænd ˌI θɹˈu ɪt wɪð mI bˈɛst skˈɪl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It hit the bird on the head and she dropped dead!",
+   "key": "ec2e2d39",
+   "text": "It hit the bird on the head and she dropped dead!",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/ec2e2d39.opus",
+   "ps": "ˌɪt hˈɪt ðə bˈɜɹd ˌɔn ðə hˈɛd ænd ʃi dɹˈɑpt dˈɛd !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"I was sorry the moment I saw her fall off the tree.",
+   "key": "343e4a01",
+   "text": "\"I was sorry the moment I saw her fall off the tree.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/343e4a01.opus",
+   "ps": "“ ˌI wʌz sˈɔɹi ðə mˈOmᵊnt ˌI sˈɔ hɜɹ fˈɔl ˈɔf ðə tɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But it was too late.",
+   "key": "e46cb708",
+   "text": "But it was too late.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/e46cb708.opus",
+   "ps": "bˌʌt ɪt wʌz tˈu lˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "All day long her mate flew about, and cried so sadly that he made my heart ache.",
+   "key": "2470a2bc",
+   "text": "All day long her mate flew about, and cried so sadly that he made my heart ache.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/2470a2bc.opus",
+   "ps": "ˈɔl dˈA lˈɔŋ hɜɹ mˈAt flˈu əbˈWt , ænd kɹˈId sˌO sˈædli ðæt hi mˌAd mI hˈɑɹt ˈAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I said nothing to the old couple, but one of their grandchildren told them about it.",
+   "key": "cfcc7a19",
+   "text": "I said nothing to the old couple, but one of their grandchildren told them about it.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/cfcc7a19.opus",
+   "ps": "ˌI sˈɛd nˈʌθɪŋ tə ði ˈOld kˈʌpᵊl , bˌʌt wˈʌn ʌv ðɛɹ ɡɹˈændʧɪldɹən tˈOld ðˌɛm əbˈWt ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Though the old couple never said a word to me, I knew that they were very sad.",
+   "key": "3927f7b3",
+   "text": "Though the old couple never said a word to me, I knew that they were very sad.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/3927f7b3.opus",
+   "ps": "ðˌO ði ˈOld kˈʌpᵊl nˈɛvəɹ sˈɛd ɐ wˈɜɹd tə mˌi , ˌI nˈu ðæt ðA wɜɹ vˈɛɹi sˈæd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I could never look at them in the eye and tell them how sorry I was.",
+   "key": "bc0f2d63",
+   "text": "I could never look at them in the eye and tell them how sorry I was.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/bc0f2d63.opus",
+   "ps": "ˌI kʊd nˈɛvəɹ lˈʊk æt ðˌɛm ɪn ði ˈI ænd tˈɛl ðˌɛm hˌW sˈɔɹi ˌI wʌz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They have been dead for many years, and so has the poor bird.",
+   "key": "da192a42",
+   "text": "They have been dead for many years, and so has the poor bird.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/da192a42.opus",
+   "ps": "ðˌA hæv bɪn dˈɛd fɔɹ mˈɛni jˈɪɹz , ænd sˌO hæz ðə pˈʊɹ bˈɜɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But don't you see how that stone rebounded(反弹), and hit me?",
+   "key": "2b6caa89",
+   "text": "But don't you see how that stone rebounded, and hit me?",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/2b6caa89.opus",
+   "ps": "bˌʌt dˈOnt ju sˈi hˌW ðˈæt stˈOn ɹᵻbˈWndᵻd , ænd hˈɪt mˌi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For fifty years I have still remembered it, though I have never spoken of it before.",
+   "key": "bee45ad9",
+   "text": "For fifty years I have still remembered it, though I have never spoken of it before.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/bee45ad9.opus",
+   "ps": "fˌɔɹ fˈɪfti jˈɪɹz ˌI hæv stˈɪl ɹəmˈɛmbəɹd ɪt , ðˌO ˌI hæv nˈɛvəɹ spˈOkən ʌv ɪt bəfˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But if my story stop you, I will be happy.\"",
+   "key": "d6e50903",
+   "text": "But if my story stop you, I will be happy.\"",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/d6e50903.opus",
+   "ps": "bˌʌt ɪf mI stˈɔɹi stˈɑp ju , ˌI wɪl bi hˈæpi . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The boys at once dropped the stones in their hands and the bird had no more trouble from them.",
+   "key": "a1d9c212",
+   "text": "The boys at once dropped the stones in their hands and the bird had no more trouble from them.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/a1d9c212.opus",
+   "ps": "ðə bˈYz æt wˈʌns dɹˈɑpt ðə stˈOnz ɪn ðɛɹ hˈændz ænd ðə bˈɜɹd hæd nˈO mˈɔɹ tɹˈʌbᵊl fɹʌm ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Once upon a time, a teacher and his student lay down under a big tree near a big grass area.",
+   "key": "a2957828",
+   "text": "Once upon a time, a teacher and his student lay down under a big tree near a big grass area.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/a2957828.opus",
+   "ps": "wˈʌns əpˈɑn ɐ tˈIm , ɐ tˈiʧəɹ ænd hɪz stˈudᵊnt lˈA dˌWn ˈʌndəɹ ɐ bˈɪɡ tɹˈi nˌɪɹ ɐ bˈɪɡ ɡɹˈæs ˈɛɹiə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Then suddenly the student asked the teacher, \"Teacher, I wonder how I can find my good friend.",
+   "key": "a748a14c",
+   "text": "Then suddenly the student asked the teacher, \"Teacher, I wonder how I can find my good friend.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/a748a14c.opus",
+   "ps": "ðˈɛn sˈʌdᵊnli ðə stˈudᵊnt ˈæskt ðə tˈiʧəɹ , “ tˈiʧəɹ , ˌI wˈʌndəɹ hˌW ˌI kæn fˈInd mI ɡˈʊd fɹˈɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Could you please help me?\"",
+   "key": "743d59db",
+   "text": "Could you please help me?\"",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/743d59db.opus",
+   "ps": "kˌʊd ju plˈiz hˈɛlp mˌi ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Silent for a few seconds, the teacher then answered, \"Well, it's a pretty hard and an easy question.\"",
+   "key": "188a2e79",
+   "text": "Silent for a few seconds, the teacher then answered, \"Well, it's a pretty hard and an easy question.\"",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/188a2e79.opus",
+   "ps": "sˈIlənt fɔɹ ɐ fjˈu sˈɛkəndz , ðə tˈiʧəɹ ðˈɛn ˈænsəɹd , “ wˈɛl , ɪts ɐ pɹˈɪTi hˈɑɹd ænd ɐn ˈizi kwˈɛsʧᵊn . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Look that way, there is a lot of grass, why don't you walk there?",
+   "key": "7ec8ef94",
+   "text": "\"Look that way, there is a lot of grass, why don't you walk there?",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/7ec8ef94.opus",
+   "ps": "“ lˈʊk ðˈæt wˈA , ðɛɹ ɪz ɐ lˈɑt ʌv ɡɹˈæs , wˌI dˈOnt ju wˈɔk ðˈɛɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Please don't walk backwards, just walk straight ahead.",
+   "key": "5afa38f4",
+   "text": "Please don't walk backwards, just walk straight ahead.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/5afa38f4.opus",
+   "ps": "plˈiz dˈOnt wˈɔk bˈækwəɹdz , ʤˈʌst wˈɔk stɹˈAt əhˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "On your way, try to find a blade of beautiful grass and pick it up and then give it to me.",
+   "key": "1de7a84f",
+   "text": "On your way, try to find a blade of beautiful grass and pick it up and then give it to me.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/1de7a84f.opus",
+   "ps": "ˌɔn jʊɹ wˈA , tɹˈI tə fˈInd ɐ blˈAd ʌv bjˈuTəfəl ɡɹˈæs ænd pˈɪk ɪt ˌʌp ænd ðˈɛn ɡˈɪv ɪt tə mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But just one.\"",
+   "key": "322befbe",
+   "text": "But just one.\"",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/322befbe.opus",
+   "ps": "bˌʌt ʤˈʌst wˈʌn . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The student said, \"Well, OK then…wait for me…\" and walked straight ahead to the grassy field. A few minutes later the student came back. The teacher asked, \"Well, I don't see a beautiful blade of grass in your hand.\"",
+   "key": "bce8425c",
+   "text": "The student said, \"Well, OK then…wait for me…\" and walked straight ahead to the grassy field. A few minutes later the student came back. The teacher asked, \"Well, I don't see a beautiful blade of grass in your hand.\"",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/bce8425c.opus",
+   "ps": "ðə stˈudᵊnt sˈɛd , “ wˈɛl , ˌOkˈA ðˈɛn … wˈAt fɔɹ mˌi … ” ænd wˈɔkt stɹˈAt əhˈɛd tə ðə ɡɹˈæsi fˈild . ɐ fjˈu mˈɪnəts lˈATəɹ ðə stˈudᵊnt kˈAm bˈæk . ðə tˈiʧəɹ ˈæskt , “ wˈɛl , ˌI dˈOnt sˈi ɐ bjˈuTəfəl blˈAd ʌv ɡɹˈæs ɪn jʊɹ hˈænd . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The student said, \"On my way, I found quite a few beautiful blade of grass, but I thought that I would find a better one, so I didn't pick it.",
+   "key": "52cf1ac1",
+   "text": "The student said, \"On my way, I found quite a few beautiful blade of grass, but I thought that I would find a better one, so I didn't pick it.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/52cf1ac1.opus",
+   "ps": "ðə stˈudᵊnt sˈɛd , “ ˌɔn mI wˈA , ˌI fˈWnd kwˈIt ɐ fjˈu bjˈuTəfəl blˈAd ʌv ɡɹˈæs , bˌʌt ˌI θˈɔt ðæt ˌI wʊd fˈInd ɐ bˈɛTəɹ wˈʌn , sˌO ˌI dˈɪdᵊnt pˈɪk ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But I didn't realize that I was at the end of the field, and I hadn't picked any because you told me not to go back, so I did as you told.\"",
+   "key": "e78e8e20",
+   "text": "But I didn't realize that I was at the end of the field, and I hadn't picked any because you told me not to go back, so I did as you told.\"",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/e78e8e20.opus",
+   "ps": "bˌʌt ˌI dˈɪdᵊnt ɹˈiəlˌIz ðæt ˌI wʌz æt ði ˈɛnd ʌv ðə fˈild , ænd ˌI hˈædᵊnt pˈɪkt ˈɛni bəkˈʌz ju tˈOld mˌi nˌɑt tə ɡˌO bˈæk , sˌO ˌI dˈɪd æz ju tˈOld . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The teacher said, \"That's what will happen in real life.\"",
+   "key": "581fdb47",
+   "text": "The teacher said, \"That's what will happen in real life.\"",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/581fdb47.opus",
+   "ps": "ðə tˈiʧəɹ sˈɛd , “ ðˈæts wˌʌt wɪl hˈæpən ɪn ɹˈiᵊl lˈIf . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What is the meaning of this story?",
+   "key": "d67ab348",
+   "text": "What is the meaning of this story?",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/d67ab348.opus",
+   "ps": "wˌʌt ɪz ðə mˈinɪŋ ʌv ðɪs stˈɔɹi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In the story, \"grass\" is the people around you, \"the beautiful blade of grass\" is the people that attract you and \"the grassy field\" is time.",
+   "key": "12c2d32a",
+   "text": "In the story, \"grass\" is the people around you, \"the beautiful blade of grass\" is the people that attract you and \"the grassy field\" is time.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/12c2d32a.opus",
+   "ps": "ɪn ðə stˈɔɹi , “ ɡɹˈæs ” ɪz ðə pˈipᵊl əɹˈWnd ju , “ ðə bjˈuTəfəl blˈAd ʌv ɡɹˈæs ” ɪz ðə pˈipᵊl ðæt ətɹˈækt ju ænd “ ðə ɡɹˈæsi fˈild ” ɪz tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In looking for your soul (心灵) mate, please don't always compare and hope that there will be a better one.",
+   "key": "843b8c1e",
+   "text": "In looking for your soul mate, please don't always compare and hope that there will be a better one.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/843b8c1e.opus",
+   "ps": "ɪn lˈʊkɪŋ fɔɹ jʊɹ sˈOl mˈAt , plˈiz dˈOnt ˈɔlwˌAz kəmpˈɛɹ ænd hˈOp ðæt ðɛɹ wɪl bi ɐ bˈɛTəɹ wˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "By doing that, you'll waste your lifetime, because \"Time never goes back.\"",
+   "key": "04f27c50",
+   "text": "By doing that, you'll waste your lifetime, because \"Time never goes back.\"",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/04f27c50.opus",
+   "ps": "bˌI dˈuɪŋ ðˈæt , jul wˈAst jʊɹ lˈIftˌIm , bəkˈʌz “ tˈIm nˈɛvəɹ ɡˈOz bˈæk . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Games From Your Childhood You Can Still Play",
+   "key": "1d4a96aa",
+   "text": "Games From Your Childhood You Can Still Play.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/1d4a96aa.opus",
+   "ps": "ɡˈAmz fɹˌʌm jˌʊɹ ʧˈIldhˌʊd jˌu kˌæn stˈɪl plˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Hide-and-seek · Hide-and-seek is a popular children's game in which at least two players play together.",
+   "key": "27e812b1",
+   "text": "Hide-and-seek. Hide-and-seek is a popular children's game in which at least two players play together.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/27e812b1.opus",
+   "ps": "hˌIdᵊnsˈik . hˌIdᵊnsˈik ɪz ɐ pˈɑpjələɹ ʧˈɪldɹᵊnz ɡˈAm ɪn wˌɪʧ æt lˈist tˈu plˈAəɹz plˈA təɡˈɛðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Everyone will gather at a central point in the beginning. One of them will be the seeker (寻找者). and the others will have to find a place to hide.",
+   "key": "894b06cd",
+   "text": "Everyone will gather at a central point in the beginning. One of them will be the seeker. and the others will have to find a place to hide.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/894b06cd.opus",
+   "ps": "ˈɛvɹiwən wɪl ɡˈæðəɹ æt ɐ sˈɛntɹəl pˈYnt ɪn ðə bəɡˈɪnɪŋ . wˈʌn ʌv ðˌɛm wɪl bi ðə sˈikəɹ . ænd ði ˈʌðəɹz wɪl hæv tə fˈInd ɐ plˈAs tə hˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When the time is up, the seeker will look around for the other players. The one who stays hidden the longest will be the winner.",
+   "key": "7b966d6d",
+   "text": "When the time is up, the seeker will look around for the other players. The one who stays hidden the longest will be the winner.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/7b966d6d.opus",
+   "ps": "wˌɛn ðə tˈIm ɪz ˌʌp , ðə sˈikəɹ wɪl lˈʊk əɹˈWnd fɔɹ ði ˈʌðəɹ plˈAəɹz . ðə wˈʌn hˌu stˈAz hˈɪdᵊn ðə lˈɔŋɡᵻst wɪl bi ðə wˈɪnəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Marble · A marble is a small ball often made of glass. These balls are in different sizes.",
+   "key": "83159d05",
+   "text": "Marble. A marble is a small ball often made of glass. These balls are in different sizes.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/83159d05.opus",
+   "ps": "mˈɑɹbəl . ɐ mˈɑɹbəl ɪz ɐ smˈɔl bˈɔl ˈɔfᵊn mˌAd ʌv ɡlˈæs . ðˌiz bˈɔlz ɑɹ ɪn dˈɪfəɹənt sˈIzᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They are often collected, both for nostalgia (怀旧) and for their beautiful colors.",
+   "key": "828c6838",
+   "text": "They are often collected, both for nostalgia and for their beautiful colors.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/828c6838.opus",
+   "ps": "ðˌA ɑɹ ˈɔfᵊn kəlˈɛktᵻd , bˈOθ fɔɹ nəstˈælʤə ænd fɔɹ ðɛɹ bjˈuTəfəl kˈʌləɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Players often use their fingers to \"shoot\" one marble to hit the competitor's marble and can get it if it is hit.",
+   "key": "c2c01fd6",
+   "text": "Players often use their fingers to \"shoot\" one marble to hit the competitor's marble and can get it if it is hit.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/c2c01fd6.opus",
+   "ps": "plˈAəɹz ˈɔfᵊn jˈuz ðɛɹ fˈɪŋɡəɹz tə “ ʃˈut ” wˈʌn mˈɑɹbəl tə hˈɪt ðə kəmpˈɛTəTəɹz mˈɑɹbəl ænd kæn ɡɛt ɪt ɪf ɪt ɪz hˈɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Rock paper scissors · Rock paper scissors is a common hand game.",
+   "key": "58697473",
+   "text": "Rock paper scissors. Rock paper scissors is a common hand game.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/58697473.opus",
+   "ps": "ɹˈɑk pˈApəɹ sˈɪzəɹz . ɹˈɑk pˈApəɹ sˈɪzəɹz ɪz ɐ kˈɑmən hˈænd ɡˈAm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Players form one of three shapes with a hand at the same time. These shapes are just like \"rock\", \"paper\" and \"scissors\".",
+   "key": "c99f79a0",
+   "text": "Players form one of three shapes with a hand at the same time. These shapes are just like \"rock\", \"paper\" and \"scissors\".",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/c99f79a0.opus",
+   "ps": "plˈAəɹz fˈɔɹm wˈʌn ʌv θɹˈi ʃˈAps wɪð ɐ hˈænd æt ðə sˈAm tˈIm . ðˌiz ʃˈAps ɑɹ ʤˈʌst lˈIk “ ɹˈɑk ” , “ pˈApəɹ ” ænd “ sˈɪzəɹz ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Normally, one player wins at the end by beating all players with the right shape.",
+   "key": "75db11c0",
+   "text": "Normally, one player wins at the end by beating all players with the right shape.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/75db11c0.opus",
+   "ps": "nˈɔɹməli , wˈʌn plˈAəɹ wˈɪnz æt ði ˈɛnd bI bˈiTɪŋ ˈɔl plˈAəɹz wɪð ðə ɹˈIt ʃˈAp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Beanbags · Throwing beanbags is a popular traditional Chinese game for kids in the 1980s.",
+   "key": "96caae63",
+   "text": "Beanbags. Throwing beanbags is a popular traditional Chinese game for kids in the 1980s.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/96caae63.opus",
+   "ps": "bˈinbˌæɡz . θɹˈOɪŋ bˈinbˌæɡz ɪz ɐ pˈɑpjələɹ tɹədˈɪʃᵊnəl ʧˌInˈiz ɡˈAm fɔɹ kˈɪdz ɪn ðə nˌIntˈin ˈATiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "These traditional Chinese toys are usually handmade from parents or grandparents.",
+   "key": "5ceb0345",
+   "text": "These traditional Chinese toys are usually handmade from parents or grandparents.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/5ceb0345.opus",
+   "ps": "ðˌiz tɹədˈɪʃᵊnəl ʧˌInˈiz tˈYz ɑɹ jˈuʒəwəli hˈændmˌAd fɹʌm pˈɛɹᵊnts ɔɹ ɡɹˈændpˌɛɹənts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The player will try to hit the other players with a beanbag. The one that is hit will lose the game.",
+   "key": "f756f98d",
+   "text": "The player will try to hit the other players with a beanbag. The one that is hit will lose the game.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/f756f98d.opus",
+   "ps": "ðə plˈAəɹ wɪl tɹˈI tə hˈɪt ði ˈʌðəɹ plˈAəɹz wɪð ɐ bˈinbˌæɡ . ðə wˈʌn ðæt ɪz hˈɪt wɪl lˈuz ðə ɡˈAm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Most people want to be happy, but few know how to find happiness.",
+   "key": "64260fb8",
+   "text": "Most people want to be happy, but few know how to find happiness.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/64260fb8.opus",
+   "ps": "mˈOst pˈipᵊl wˈɑnt tə bi hˈæpi , bˌʌt fjˈu nˈO hˌW tə fˈInd hˈæpinəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Money and success alone do not bring lasting happiness.",
+   "key": "2a3f32fb",
+   "text": "Money and success alone do not bring lasting happiness.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/2a3f32fb.opus",
+   "ps": "mˈʌni ænd səksˈɛs əlˈOn dˈu nˌɑt bɹˈɪŋ lˈæstɪŋ hˈæpinəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Aristotle, a Greek thinker, said, \"Happiness depends upon ourselves.\" In other words, we make our own happiness.",
+   "key": "05e8ae42",
+   "text": "Aristotle, a Greek thinker, said, \"Happiness depends upon ourselves.\" In other words, we make our own happiness.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/05e8ae42.opus",
+   "ps": "ˈɛɹəstɑTᵊl , ɐ ɡɹˈik θˈɪŋkəɹ , sˈɛd , “ hˈæpinəs dəpˈɛndz əpˈɑn Wɹsˈɛlvz . ” ɪn ˈʌðəɹ wˈɜɹdz , wi mˌAk ˌWəɹ ˈOn hˈæpinəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Here are a few suggestions to help you be happier.",
+   "key": "f7a61904",
+   "text": "Here are a few suggestions to help you be happier.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/f7a61904.opus",
+   "ps": "hˈɪɹ ɑɹ ɐ fjˈu səʤˈɛsʧənz tə hˈɛlp ju bi hˈæpiəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The first secret of happiness is to enjoy the simple things in life.",
+   "key": "bbfa150b",
+   "text": "The first secret of happiness is to enjoy the simple things in life.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/bbfa150b.opus",
+   "ps": "ðə fˈɜɹst sˈikɹət ʌv hˈæpinəs ɪz tʊ ɪnʤˈY ðə sˈɪmpəl θˈɪŋz ɪn lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Too often, we spend so much time thinking about the future—for example, getting into college or getting a good job-that we fail to enjoy the present.",
+   "key": "d9a08a10",
+   "text": "Too often, we spend so much time thinking about the future, for example, getting into college or getting a good job-that we fail to enjoy the present.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/d9a08a10.opus",
+   "ps": "tˈu ˈɔfᵊn , wi spˈɛnd sˌO mˈʌʧ tˈIm θˈɪŋkɪŋ əbˈWt ðə fjˈuʧəɹ , fɔɹ ɪɡzˈæmpəl , ɡˈɛTɪŋ ˈɪntu kˈɑlɪʤ ɔɹ ɡˈɛTɪŋ ɐ ɡˈʊd ʤˈɑb — ðæt wi fˈAl tʊ ɪnʤˈY ðə pɹˈɛzᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You should enjoy life's simple pleasures, such as reading a good book, listening to your favorite music, or spending time with close friends.",
+   "key": "c1337bff",
+   "text": "You should enjoy life's simple pleasures, such as reading a good book, listening to your favorite music, or spending time with close friends.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/c1337bff.opus",
+   "ps": "jˌu ʃˌʊd ɪnʤˈY lˈIfs sˈɪmpəl plˈɛʒəɹz , sˈʌʧ æz ɹˈidɪŋ ɐ ɡˈʊd bˈʊk , lˈɪsənɪŋ tə jʊɹ fˈAvəɹət mjˈuzɪk , ɔɹ spˈɛndɪŋ tˈIm wɪð klˈOs fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "People who have several close friends often live happier and healthier lives.",
+   "key": "4b6ed822",
+   "text": "People who have several close friends often live happier and healthier lives.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/4b6ed822.opus",
+   "ps": "pˈipᵊl hˌu hæv sˈɛvəɹəl klˈOs fɹˈɛndz ˈɔfᵊn lˈɪv hˈæpiəɹ ænd hˈɛlθiəɹ lˈIvz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Another secret to living a happy life is to be active, and have hobbies where you forget your problems and time.",
+   "key": "42d49796",
+   "text": "Another secret to living a happy life is to be active, and have hobbies where you forget your problems and time.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/42d49796.opus",
+   "ps": "ənˈʌðəɹ sˈikɹət tə lˈɪvɪŋ ɐ hˈæpi lˈIf ɪz tə bi ˈæktɪv , ænd hæv hˈɑbiz wˌɛɹ ju fəɹɡˈɛt jʊɹ pɹˈɑbləmz ænd tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Many people experience this dancing, or playing a sport, such as swimming.",
+   "key": "4004a095",
+   "text": "Many people experience this dancing, or playing a sport, such as swimming.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/4004a095.opus",
+   "ps": "mˈɛni pˈipᵊl ɪkspˈɪɹiəns ðɪs dˈænsɪŋ , ɔɹ plˈAɪŋ ɐ spˈɔɹt , sˈʌʧ æz swˈɪmɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You can forget about your problems, and only think about the activity.",
+   "key": "0eadbfa5",
+   "text": "You can forget about your problems, and only think about the activity.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/0eadbfa5.opus",
+   "ps": "jˌu kæn fəɹɡˈɛt əbˈWt jʊɹ pɹˈɑbləmz , ænd ˈOnli θˈɪŋk əbˈWt ði æktˈɪvəTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Finally, many people find happiness in helping others.",
+   "key": "48552301",
+   "text": "Finally, many people find happiness in helping others.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/48552301.opus",
+   "ps": "fˈInᵊli , mˈɛni pˈipᵊl fˈInd hˈæpinəs ɪn hˈɛlpɪŋ ˈʌðəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Studies show that people feel good when they spend their time helping others.",
+   "key": "f0aad117",
+   "text": "Studies show that people feel good when they spend their time helping others.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/f0aad117.opus",
+   "ps": "stˈʌdiz ʃˈO ðæt pˈipᵊl fˈil ɡˈʊd wˌɛn ðA spˈɛnd ðɛɹ tˈIm hˈɛlpɪŋ ˈʌðəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If you want to feel happier, do good things for someone.",
+   "key": "f4e5d6e7",
+   "text": "If you want to feel happier, do good things for someone.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/f4e5d6e7.opus",
+   "ps": "ˌɪf ju wˈɑnt tə fˈil hˈæpiəɹ , dˈu ɡˈʊd θˈɪŋz fɔɹ sˈʌmwˌʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You can help a friend with his or her studies, go shopping to buy food for an elderly person, or simply help out around the house by washing the dishes.",
+   "key": "f3d3d6ff",
+   "text": "You can help a friend with his or her studies, go shopping to buy food for an elderly person, or simply help out around the house by washing the dishes.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/f3d3d6ff.opus",
+   "ps": "jˌu kæn hˈɛlp ɐ fɹˈɛnd wɪð hɪz ɔɹ hɜɹ stˈʌdiz , ɡˌO ʃˈɑpɪŋ tə bˈI fˈud fɔɹ ɐn ˈɛldəɹli pˈɜɹsᵊn , ɔɹ sˈɪmpli hˈɛlp ˈWt əɹˈWnd ðə hˈWs bI wˈɔʃɪŋ ðə dˈɪʃᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The company OpenAI introduced ChatGPT to the world.",
+   "key": "22e33f29",
+   "text": "The company OpenAI introduced ChatGPT to the world.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/22e33f29.opus",
+   "ps": "ðə kˈʌmpᵊni ˌOpᵊnˈAˌI ˌɪntɹədˈust ʧˌætʤˌipˌitˈi tə ðə wˈɜɹld ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It is the latest type of AI chatboxes (聊天室).",
+   "key": "c3ca9ecd",
+   "text": "It is the latest type of AI chatboxes.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/c3ca9ecd.opus",
+   "ps": "ˌɪt ɪz ðə lˈATᵻst tˈIp ʌv ˈAˌI ʧˈætbɑksᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A chatbox is a computer program that uses AI (artificial intelligence) to simulate (模仿) conversations with users.",
+   "key": "301bc331",
+   "text": "A chatbox is a computer program that uses AI (artificial intelligence) to simulate conversations with users.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/301bc331.opus",
+   "ps": "ɐ ʧˈætbɑks ɪz ɐ kəmpjˈuTəɹ pɹˈOɡɹˌæm ðæt jˈuzᵻz ˈAˌI ( ˌɑɹTəfˈɪʃᵊl ɪntˈɛləʤᵊns ) tə sˈɪmjəlˌAt kˌɑnvəɹsˈAʃənz wɪð jˈuzəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Anyone can use ChatGPT for free now, so that the company can collect people's ideas on how to improve the chatbot.",
+   "key": "2163b07a",
+   "text": "Anyone can use ChatGPT for free now, so that the company can collect people's ideas on how to improve the chatbot.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/2163b07a.opus",
+   "ps": "ˈɛniwˌʌn kæn jˈuz ʧˌætʤˌipˌitˈi fɔɹ fɹˈi nˈW , sˌO ðæt ðə kˈʌmpᵊni kæn kəlˈɛkt pˈipᵊlz Idˈiəz ˌɔn hˌW tʊ ɪmpɹˈuv ðə ʧˈætbˌɑt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "People have tested how ChatGPT works.",
+   "key": "69e5d70c",
+   "text": "People have tested how ChatGPT works.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/69e5d70c.opus",
+   "ps": "pˈipᵊl hæv tˈɛstᵻd hˌW ʧˌætʤˌipˌitˈi wˈɜɹks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Reporters found out that it was able to write articles with rightful opinions for newspapers. Teachers asked it to write answers to exam questions. ChatGPT could almost get full marks.",
+   "key": "36fe4051",
+   "text": "Reporters found out that it was able to write articles with rightful opinions for newspapers. Teachers asked it to write answers to exam questions. ChatGPT could almost get full marks.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/36fe4051.opus",
+   "ps": "ɹəpˈɔɹTəɹz fˈWnd ˈWt ðæt ɪt wʌz ˈAbᵊl tə ɹˈIt ˈɑɹTəkᵊlz wɪð ɹˈItfᵊl əpˈɪnjᵊnz fɔɹ nˈuzpˌApəɹz . tˈiʧəɹz ˈæskt ɪt tə ɹˈIt ˈænsəɹz tʊ ɪɡzˈæm kwˈɛsʧᵊnz . ʧˌætʤˌipˌitˈi kʊd ˈɔlmOst ɡɛt fˈʊl mˈɑɹks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Even programmers, people who write computer code, tried out ChatGPT. The chatbot is able to solve difficult coding problems and answer very quickly.",
+   "key": "6a592334",
+   "text": "Even programmers, people who write computer code, tried out ChatGPT. The chatbot is able to solve difficult coding problems and answer very quickly.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/6a592334.opus",
+   "ps": "ˈivən pɹˈOɡɹˌæməɹz , pˈipᵊl hˌu ɹˈIt kəmpjˈuTəɹ kˈOd , tɹˈId ˈWt ʧˌætʤˌipˌitˈi . ðə ʧˈætbˌɑt ɪz ˈAbᵊl tə sˈɑlv dˈɪfəkəlt kˈOdɪŋ pɹˈɑbləmz ænd ˈænsəɹ vˈɛɹi kwˈɪkli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It even wrote short poems to explain how the coding worked. in daily life, it helped a father come up with ideas of a birthday party for his son that includes the kid's two favorites, rabbits and basketball.",
+   "key": "cc05f298",
+   "text": "It even wrote short poems to explain how the coding worked. in daily life, it helped a father come up with ideas of a birthday party for his son that includes the kid's two favorites, rabbits and basketball.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/cc05f298.opus",
+   "ps": "ˌɪt ˈivən ɹˈOt ʃˈɔɹt pˈOəmz tʊ ɪksplˈAn hˌW ðə kˈOdɪŋ wˈɜɹkt . ɪn dˈAli lˈIf , ɪt hˈɛlpt ɐ fˈɑðəɹ kˈʌm ˌʌp wɪð Idˈiəz ʌv ɐ bˈɜɹθdˌA pˈɑɹTi fɔɹ hɪz sˈʌn ðæt ɪnklˈudz ðə kˈɪdz tˈu fˈAvəɹəts , ɹˈæbəts ænd bˈæskətbˌɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What's more, when people ask ChatGPT questions, it can find out mistakes.",
+   "key": "3ff5ca29",
+   "text": "What's more, when people ask ChatGPT questions, it can find out mistakes.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/3ff5ca29.opus",
+   "ps": "wˌʌts mˈɔɹ , wˌɛn pˈipᵊl ˈæsk ʧˌætʤˌipˌitˈi kwˈɛsʧᵊnz , ɪt kæn fˈInd ˈWt məstˈAks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If it is asked what happened when Columbus arrived in America in 2023, older AIs might give a story.",
+   "key": "8f3d111d",
+   "text": "If it is asked what happened when Columbus arrived in America in 2023, older AIs might give a story.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/8f3d111d.opus",
+   "ps": "ˌɪf ɪt ɪz ˈæskt wˌʌt hˈæpənd wˌɛn kəlˈʌmbəs əɹˈIvd ɪn əmˈɛɹəkə ɪn twˈɛnti twˈɛnti θɹˈi , ˈOldəɹ ˈAˌIz mˌIt ɡˈɪv ɐ stˈɔɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But ChatGPT can recognize that Columbus reached America in the 1400s.",
+   "key": "6c34d4da",
+   "text": "But ChatGPT can recognize that Columbus reached America in the 1400s.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/6c34d4da.opus",
+   "ps": "bˌʌt ʧˌætʤˌipˌitˈi kæn ɹˈɛkəɡnˌIz ðæt kəlˈʌmbəs ɹˈiʧt əmˈɛɹəkə ɪn ðə fˌɔɹtˈin hˈʌndɹədz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The chatbox can also refuse to answer questions that are not proper.",
+   "key": "a59f650a",
+   "text": "The chatbox can also refuse to answer questions that are not proper.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/a59f650a.opus",
+   "ps": "ðə ʧˈætbɑks kæn ˈɔlsO ɹəfjˈuz tʊ ˈænsəɹ kwˈɛsʧᵊnz ðæt ɑɹ nˌɑt pɹˈɑpəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Ask it for advice on stealing a car, for example.",
+   "key": "c31f180e",
+   "text": "Ask it for advice on stealing a car, for example.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/c31f180e.opus",
+   "ps": "ˈæsk ɪt fɔɹ ədvˈIs ˌɔn stˈilɪŋ ɐ kˈɑɹ , fɔɹ ɪɡzˈæmpəl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It will say that stealing a car is a serious crime (犯罪) and can have bad results.",
+   "key": "c6f1dc52",
+   "text": "It will say that stealing a car is a serious crime and can have bad results.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/c6f1dc52.opus",
+   "ps": "ˌɪt wɪl sˈA ðæt stˈilɪŋ ɐ kˈɑɹ ɪz ɐ sˈɪɹiəs kɹˈIm ænd kæn hæv bˈæd ɹəzˈʌlts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Instead, it gives advice such as \"taking the bus\".",
+   "key": "d5a266a4",
+   "text": "Instead, it gives advice such as \"taking the bus\".",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/d5a266a4.opus",
+   "ps": "ɪnstˈɛd , ɪt ɡˈɪvz ədvˈIs sˈʌʧ æz “ tˈAkɪŋ ðə bˈʌs ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "ChatGPT might help people solve problems, but the AI is trained to use texts from the Internet.",
+   "key": "ca6cf3d7",
+   "text": "ChatGPT might help people solve problems, but the AI is trained to use texts from the Internet.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/ca6cf3d7.opus",
+   "ps": "ʧˌætʤˌipˌitˈi mˌIt hˈɛlp pˈipᵊl sˈɑlv pɹˈɑbləmz , bˌʌt ði ˈAˌI ɪz tɹˈAnd tə jˈuz tˈɛksts fɹʌm ði ˈɪntəɹnˌɛt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Often, the texts are used without being allowed by the writers of those texts. Some argue that technology doesn't respect people's work.",
+   "key": "6e051d9f",
+   "text": "Often, the texts are used without being allowed by the writers of those texts. Some argue that technology doesn't respect people's work.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/6e051d9f.opus",
+   "ps": "ˈɔfᵊn , ðə tˈɛksts ɑɹ jˈuzd wɪðˈWt bˈiɪŋ əlˈWd bI ðə ɹˈITəɹz ʌv ðOz tˈɛksts . sˌʌm ˈɑɹɡju ðæt tɛknˈɑləʤi dˈʌzᵊnt ɹəspˈɛkt pˈipᵊlz wˈɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Some argue that people will use the chatbot to copy others' work and sell it as their own. Elon Musk set up OpenAI in 2015, but left it in 2017.",
+   "key": "f094ffa7",
+   "text": "Some argue that people will use the chatbot to copy others' work and sell it as their own. Elon Musk set up OpenAI in 2015, but left it in 2017.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/f094ffa7.opus",
+   "ps": "sˌʌm ˈɑɹɡju ðæt pˈipᵊl wɪl jˈuz ðə ʧˈætbˌɑt tə kˈɑpi ˈʌðəɹz wˈɜɹk ænd sˈɛl ɪt æz ðɛɹ ˈOn . ˈilɔn mˈʌsk sˈɛt ˌʌp ˌOpᵊnˈAˌI ɪn twˈɛnti fˌɪftˈin , bˌʌt lˈɛft ɪt ɪn twˈɛnti sˌɛvəntˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In 2022, he bought Twitter and then he pointed out that OpenAI could use the Twitter database (数据库) for training in the past, but not anymore for now.",
+   "key": "3eca1733",
+   "text": "In 2022, he bought Twitter and then he pointed out that OpenAI could use the Twitter database for training in the past, but not anymore for now.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/3eca1733.opus",
+   "ps": "ɪn twˈɛnti twˈɛnti tˈu , hi bˈɔt twˈɪTəɹ ænd ðˈɛn hi pˈYntᵻd ˈWt ðæt ˌOpᵊnˈAˌI kʊd jˈuz ðə twˈɪTəɹ dˈæTəbˌAs fɔɹ tɹˈAnɪŋ ɪn ðə pˈæst , bˌʌt nˌɑt ˌɛnimˈɔɹ fɔɹ nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This AI technology is bad for the planet too. Training ChatGPT might make more than 284 tons of CO₂ and lead to climate change that will heat up the earth.",
+   "key": "78cc9555",
+   "text": "This AI technology is bad for the planet too. Training ChatGPT might make more than 284 tons of CO₂ and lead to climate change that will heat up the earth.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/78cc9555.opus",
+   "ps": "ðˌɪs ˈAˌI tɛknˈɑləʤi ɪz bˈæd fɔɹ ðə plˈænət tˈu . tɹˈAnɪŋ ʧˌætʤˌipˌitˈi mˌIt mˌAk mˈɔɹ ðən tˈu hˈʌndɹəd ˈATi fˈɔɹ tˈʌnz ʌv kˈO tˈu ænd lˈid tə klˈImət ʧˈAnʤ ðæt wɪl hˈit ˌʌp ði ˈɜɹθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "During my childhood in the 1970s, my parents were always busy with work and meetings.",
+   "key": "7e589f0e",
+   "text": "During my childhood in the 1970s, my parents were always busy with work and meetings.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/7e589f0e.opus",
+   "ps": "dˈʊɹɪŋ mI ʧˈIldhˌʊd ɪn ðə nˌIntˈin sˈɛvəntiz , mI pˈɛɹᵊnts wɜɹ ˈɔlwˌAz bˈɪzi wɪð wˈɜɹk ænd mˈiTɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They left early in the morning and came back late in the evening. My sisters, my brother and I were left alone with Grandma.",
+   "key": "1a851629",
+   "text": "They left early in the morning and came back late in the evening. My sisters, my brother and I were left alone with Grandma.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/1a851629.opus",
+   "ps": "ðˌA lˈɛft ˈɜɹli ɪn ðə mˈɔɹnɪŋ ænd kˈAm bˈæk lˈAt ɪn ði ˈivnɪŋ . mˌI sˈɪstəɹz , mI bɹˈʌðəɹ ænd ˌI wɜɹ lˈɛft əlˈOn wɪð ɡɹˈændmˌɑ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We saw our parents only on Sundays and during the few holidays. We missed our parents badly.",
+   "key": "68b12d8b",
+   "text": "We saw our parents only on Sundays and during the few holidays. We missed our parents badly.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/68b12d8b.opus",
+   "ps": "wˌi sˈɔ ˌWəɹ pˈɛɹᵊnts ˈOnli ˌɔn sˈʌndˌAz ænd dˈʊɹɪŋ ðə fjˈu hˈɑlədˌAz . wˌi mˈɪst ˌWəɹ pˈɛɹᵊnts bˈædli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Later I was a hard-working student and, during summer or winter holidays, often stayed alone at university to have more time to study and do some research.",
+   "key": "f2a6ad2a",
+   "text": "Later I was a hard-working student and, during summer or winter holidays, often stayed alone at university to have more time to study and do some research.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/f2a6ad2a.opus",
+   "ps": "lˈATəɹ ˌI wʌz ɐ hˌɑɹdwˈɜɹkɪŋ stˈudᵊnt ænd , dˈʊɹɪŋ sˈʌməɹ ɔɹ wˈɪntəɹ hˈɑlədˌAz , ˈɔfᵊn stˈAd əlˈOn æt jˌunəvˈɜɹsəTi tə hæv mˈɔɹ tˈIm tə stˈʌdi ænd dˈu sˌʌm ɹˈisˌɜɹʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I was always told by my parents, \"The holiday was less important than work and study.\"",
+   "key": "1a23f3a6",
+   "text": "I was always told by my parents, \"The holiday was less important than work and study.\"",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/1a23f3a6.opus",
+   "ps": "ˌI wʌz ˈɔlwˌAz tˈOld bI mI pˈɛɹᵊnts , “ ðə hˈɑlədˌA wʌz lˈɛs ɪmpˈɔɹtᵊnt ðən wˈɜɹk ænd stˈʌdi . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "So I felt as if I had done something wrong if I took a holiday or did nothing during a holiday.",
+   "key": "5f86acce",
+   "text": "So I felt as if I had done something wrong if I took a holiday or did nothing during a holiday.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/5f86acce.opus",
+   "ps": "sˌO ˌI fˈɛlt æz ɪf ˌI hæd dˈʌn sˈʌmθˌɪŋ ɹˈɔŋ ɪf ˌI tˈʊk ɐ hˈɑlədˌA ɔɹ dˈɪd nˈʌθɪŋ dˈʊɹɪŋ ɐ hˈɑlədˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After leaving university, I joined a company in Europe. My boss didn't seem to think it right for me to do like that.",
+   "key": "cb926918",
+   "text": "After leaving university, I joined a company in Europe. My boss didn't seem to think it right for me to do like that.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/cb926918.opus",
+   "ps": "ˈæftəɹ lˈivɪŋ jˌunəvˈɜɹsəTi , ˌI ʤˈYnd ɐ kˈʌmpᵊni ɪn jˈʊɹəp . mˌI bˈɔs dˈɪdᵊnt sˈim tə θˈɪŋk ɪt ɹˈIt fɔɹ mˌi tə dˈu lˈIk ðˈæt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When I called him at home after office hours for business, he politely told me that he preferred talking about work with me in the office.",
+   "key": "b67dce1c",
+   "text": "When I called him at home after office hours for business, he politely told me that he preferred talking about work with me in the office.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/b67dce1c.opus",
+   "ps": "wˌɛn ˌI kˈɔld hˌɪm æt hˈOm ˈæftəɹ ˈɔfəs ˈWəɹz fɔɹ bˈɪznəs , hi pəlˈItli tˈOld mˌi ðæt hi pɹifˈɜɹd tˈɔkɪŋ əbˈWt wˈɜɹk wɪð mˌi ɪn ði ˈɔfəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Nowadays, Chinese take long weekends and have paid holidays.",
+   "key": "1c1cb89b",
+   "text": "Nowadays, Chinese take long weekends and have paid holidays.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/1c1cb89b.opus",
+   "ps": "nˈWədˌAz , ʧˌInˈiz tˈAk lˈɔŋ wˈikˌɛndz ænd hæv pˈAd hˈɑlədˌAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My experience in China and Europe has helped me understand that work is not my whole life and that a family is also very important.",
+   "key": "24e1d2d0",
+   "text": "My experience in China and Europe has helped me understand that work is not my whole life and that a family is also very important.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/24e1d2d0.opus",
+   "ps": "mˌI ɪkspˈɪɹiəns ɪn ʧˈInə ænd jˈʊɹəp hæz hˈɛlpt mˌi ˌʌndəɹstˈænd ðæt wˈɜɹk ɪz nˌɑt mI hˈOl lˈIf ænd ðæt ɐ fˈæmᵊli ɪz ˈɔlsO vˈɛɹi ɪmpˈɔɹtᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There is nothing wrong with either working hard or taking holidays, but we shouldn't have one instead of the other.",
+   "key": "1e64fb33",
+   "text": "There is nothing wrong with either working hard or taking holidays, but we shouldn't have one instead of the other.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/1e64fb33.opus",
+   "ps": "ðˌɛɹ ɪz nˈʌθɪŋ ɹˈɔŋ wɪð ˈiðəɹ wˈɜɹkɪŋ hˈɑɹd ɔɹ tˈAkɪŋ hˈɑlədˌAz , bˌʌt wi ʃˈʊdᵊnt hæv wˈʌn ɪnstˈɛd ʌv ði ˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It is important to keep a balance between work and play.",
+   "key": "7c7aaad5",
+   "text": "It is important to keep a balance between work and play.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/7c7aaad5.opus",
+   "ps": "ˌɪt ɪz ɪmpˈɔɹtᵊnt tə kˈip ɐ bˈæləns bətwˈin wˈɜɹk ænd plˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Recently, a very simple question became widely spread online: What should China take pride in?",
+   "key": "fab9d238",
+   "text": "Recently, a very simple question became widely spread online: What should China take pride in?",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/fab9d238.opus",
+   "ps": "ɹˈisᵊntli , ɐ vˈɛɹi sˈɪmpəl kwˈɛsʧᵊn bəkˈAm wˈIdli spɹˈɛd ˌɑnlˈIn : wˌʌt ʃˌʊd ʧˈInə tˈAk pɹˈId ˈɪn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A foreign girl living in China gave a very touching answer.",
+   "key": "c41f7a7c",
+   "text": "A foreign girl living in China gave a very touching answer.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/c41f7a7c.opus",
+   "ps": "ɐ fˈɔɹən ɡˈɜɹl lˈɪvɪŋ ɪn ʧˈInə ɡˈAv ɐ vˈɛɹi tˈʌʧɪŋ ˈænsəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Lanlan, whose real name is Negar Kordi, is from Canada.",
+   "key": "999174bc",
+   "text": "Lanlan, whose real name is Negar Kordi, is from Canada.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/999174bc.opus",
+   "ps": "lˌɑnlˈɑn , hˌuz ɹˈiᵊl nˈAm ɪz nɛɡˈɑɹ kˈɔɹdi , ɪz fɹʌm kˈænədə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She came to China five years ago and is a student at Ningbo University.",
+   "key": "e7e92e83",
+   "text": "She came to China five years ago and is a student at Ningbo University.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/e7e92e83.opus",
+   "ps": "ʃˌi kˈAm tə ʧˈInə fˈIv jˈɪɹz əɡˈO ænd ɪz ɐ stˈudᵊnt æt nˌiŋbˈɔ jˌunəvˈɜɹsəTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Now she has 120,000 fans on the Internet and the number is still growing.",
+   "key": "35ef83bb",
+   "text": "Now she has 120,000 fans on the Internet and the number is still growing.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/35ef83bb.opus",
+   "ps": "nˈW ʃi hæz wˈʌn hˈʌndɹəd twˈɛnti θˈWzᵊnd fˈænz ˌɔn ði ˈɪntəɹnˌɛt ænd ðə nˈʌmbəɹ ɪz stˈɪl ɡɹˈOɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Lanlan loves China and Chinese.",
+   "key": "4a6be577",
+   "text": "Lanlan loves China and Chinese.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/4a6be577.opus",
+   "ps": "lˌɑnlˈɑn lˈʌvz ʧˈInə ænd ʧˌInˈiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She believes China will be the strongest country in the world in the future.",
+   "key": "f6662dc7",
+   "text": "She believes China will be the strongest country in the world in the future.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/f6662dc7.opus",
+   "ps": "ʃˌi bəlˈivz ʧˈInə wɪl bi ðə stɹˈɔŋɡᵻst kˈʌntɹi ɪn ðə wˈɜɹld ɪn ðə fjˈuʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "And that's why she is so well accepted among Chinese net friends.",
+   "key": "867c0e13",
+   "text": "And that's why she is so well accepted among Chinese net friends.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/867c0e13.opus",
+   "ps": "ˌænd ðˈæts wˌI ʃi ɪz sˌO wˈɛl æksˈɛptᵻd əmˈʌŋ ʧˌInˈiz nˈɛt fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The following is China in her eyes.",
+   "key": "8b20f6f2",
+   "text": "The following is China in her eyes.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/8b20f6f2.opus",
+   "ps": "ðə fˈɑlOɪŋ ɪz ʧˈInə ɪn hɜɹ ˈIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"It is the easiest country in which to find a job.",
+   "key": "86ffbe67",
+   "text": "\"It is the easiest country in which to find a job.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/86ffbe67.opus",
+   "ps": "“ ˌɪt ɪz ði ˈiziᵻst kˈʌntɹi ɪn wˌɪʧ tə fˈInd ɐ ʤˈɑb ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If you are not too lazy, it is really very simple to find a job in China.",
+   "key": "5739c534",
+   "text": "If you are not too lazy, it is really very simple to find a job in China.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/5739c534.opus",
+   "ps": "ˌɪf ju ɑɹ nˌɑt tˈu lˈAzi , ɪt ɪz ɹˈiᵊli vˈɛɹi sˈɪmpəl tə fˈInd ɐ ʤˈɑb ɪn ʧˈInə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I believe there are more job chances here than that in any other country in the world.\"",
+   "key": "eb89e8e4",
+   "text": "I believe there are more job chances here than that in any other country in the world.\"",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/eb89e8e4.opus",
+   "ps": "ˌI bəlˈiv ðɛɹ ɑɹ mˈɔɹ ʤˈɑb ʧˈænsᵻz hˈɪɹ ðən ðˈæt ɪn ˈɛni ˈʌðəɹ kˈʌntɹi ɪn ðə wˈɜɹld . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"The foreign language level is amazing.",
+   "key": "68a733e3",
+   "text": "\"The foreign language level is amazing.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/68a733e3.opus",
+   "ps": "“ ðə fˈɔɹən lˈæŋɡwɪʤ lˈɛvᵊl ɪz əmˈAzɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "About 400 million Chinese are studying English.",
+   "key": "1a35f098",
+   "text": "About 400 million Chinese are studying English.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/1a35f098.opus",
+   "ps": "əbˈWt fˈɔɹ hˈʌndɹəd mˈɪljᵊn ʧˌInˈiz ɑɹ stˈʌdiɪŋ ˈɪŋɡlɪʃ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If they can speak good English in the future, China will have the greatest number of English speakers of any non-English speaking country.\"",
+   "key": "02dff776",
+   "text": "If they can speak good English in the future, China will have the greatest number of English speakers of any non-English speaking country.\"",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/02dff776.opus",
+   "ps": "ˌɪf ðA kæn spˈik ɡˈʊd ˈɪŋɡlɪʃ ɪn ðə fjˈuʧəɹ , ʧˈInə wɪl hæv ðə ɡɹˈATᵻst nˈʌmbəɹ ʌv ˈɪŋɡlɪʃ spˈikəɹz ʌv ˈɛni nˌɑnˈɪŋɡlɪʃ spˈikɪŋ kˈʌntɹi . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"The speed of Chinese trains is fast. From Wuhan to Guangzhou, the train runs 1,000 kilometers for four hours and the ticket fare is only 460 yuan.\"",
+   "key": "3bbd2438",
+   "text": "\"The speed of Chinese trains is fast. From Wuhan to Guangzhou, the train runs 1,000 kilometers for four hours and the ticket fare is only 460 yuan.\"",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/3bbd2438.opus",
+   "ps": "“ ðə spˈid ʌv ʧˌInˈiz tɹˈAnz ɪz fˈæst . fɹˌʌm wˌuhˈɑn tə ɡwˌɑŋʤˈO , ðə tɹˈAn ɹˈʌnz wˈʌn θˈWzᵊnd kəlˈɑməTəɹz fɔɹ fˈɔɹ ˈWəɹz ænd ðə tˈɪkət fˈɛɹ ɪz ˈOnli fˈɔɹ hˈʌndɹəd sˈɪksti juˈɑn . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Its public security (安全) is great.",
+   "key": "cd23e4ba",
+   "text": "\"Its public security is great.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/cd23e4ba.opus",
+   "ps": "“ ˌɪts pˈʌblɪk səkjˈʊɹəTi ɪz ɡɹˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This country of 1.4 billion people makes me feel safe.",
+   "key": "5ec74693",
+   "text": "This country of 1.4 billion people makes me feel safe.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/5ec74693.opus",
+   "ps": "ðˌɪs kˈʌntɹi ʌv wˈʌn pYnt fˈɔɹ bˈɪljən pˈipᵊl mˌAks mˌi fˈil sˈAf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I have travelled in many countries, and I think China is really very safe.\"",
+   "key": "b98ab9da",
+   "text": "I have travelled in many countries, and I think China is really very safe.\"",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/b98ab9da.opus",
+   "ps": "ˌI hæv tɹˈævəld ɪn mˈɛni kˈʌntɹiz , ænd ˌI θˈɪŋk ʧˈInə ɪz ɹˈiᵊli vˈɛɹi sˈAf . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"There are much more things China should be proud of.",
+   "key": "a61689a2",
+   "text": "\"There are much more things China should be proud of.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/a61689a2.opus",
+   "ps": "“ ðˌɛɹ ɑɹ mˈʌʧ mˈɔɹ θˈɪŋz ʧˈInə ʃˌʊd bi pɹˈWd ʌv ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Some Chinese people often criticize (批评) China.",
+   "key": "aecaaf6e",
+   "text": "Some Chinese people often criticize China.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/aecaaf6e.opus",
+   "ps": "sˌʌm ʧˌInˈiz pˈipᵊl ˈɔfᵊn kɹˈɪTəsˌIz ʧˈInə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "At first, I believed that they didn't like China or loved Western countries.",
+   "key": "4cf34485",
+   "text": "At first, I believed that they didn't like China or loved Western countries.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/4cf34485.opus",
+   "ps": "ˌæt fˈɜɹst , ˌI bəlˈivd ðæt ðA dˈɪdᵊnt lˈIk ʧˈInə ɔɹ lˈʌvd wˈɛstəɹn kˈʌntɹiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But later, I realized that they just set a very high standard for China.",
+   "key": "009f4144",
+   "text": "But later, I realized that they just set a very high standard for China.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/009f4144.opus",
+   "ps": "bˌʌt lˈATəɹ , ˌI ɹˈiəlˌIzd ðæt ðA ʤˈʌst sˈɛt ɐ vˈɛɹi hˈI stˈændəɹd fɔɹ ʧˈInə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They believe that it's not enough for China to be number one in the world.",
+   "key": "91c13d3b",
+   "text": "They believe that it's not enough for China to be number one in the world.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/91c13d3b.opus",
+   "ps": "ðˌA bəlˈiv ðæt ɪts nˌɑt ɪnˈʌf fɔɹ ʧˈInə tə bi nˈʌmbəɹ wˈʌn ɪn ðə wˈɜɹld ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "China must be much better than other countries.\"",
+   "key": "a8becd56",
+   "text": "China must be much better than other countries.\"",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/a8becd56.opus",
+   "ps": "ʧˈInə mˈʌst bi mˈʌʧ bˈɛTəɹ ðən ˈʌðəɹ kˈʌntɹiz . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In order to help students to get hardworking spirit, a guideline on labor education came out. As a middle school student, I welcome it warmly.",
+   "key": "f40ed631",
+   "text": "In order to help students to get hardworking spirit, a guideline on labor education came out. As a middle school student, I welcome it warmly.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/f40ed631.opus",
+   "ps": "ɪn ˈɔɹdəɹ tə hˈɛlp stˈudᵊnts tə ɡɛt hˈɑɹdwɜɹkɪŋ spˈɪɹət , ɐ ɡˈIdlˌIn ˌɔn lˈAbəɹ ˌɛʤəkˈAʃən kˈAm ˈWt . ˌæz ɐ mˈɪdᵊl skˈul stˈudᵊnt , ˌI wˈɛlkəm ɪt wˈɔɹmli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "First of all, we should learn basic labor knowledge and skills so that we can develop good labor habits from an early age.",
+   "key": "6bbeccc8",
+   "text": "First of all, we should learn basic labor knowledge and skills so that we can develop good labor habits from an early age.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/6bbeccc8.opus",
+   "ps": "fˈɜɹst ʌv ˈɔl , wi ʃˌʊd lˈɜɹn bˈAsɪk lˈAbəɹ nˈɑləʤ ænd skˈɪlz sˌO ðæt wi kæn dəvˈɛləp ɡˈʊd lˈAbəɹ hˈæbəts fɹʌm ɐn ˈɜɹli ˈAʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "At home, it is our duty to share housework actively, such as washing clothes, cooking meals, and tidying up our rooms.",
+   "key": "e1924596",
+   "text": "At home, it is our duty to share housework actively, such as washing clothes, cooking meals, and tidying up our rooms.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/e1924596.opus",
+   "ps": "ˌæt hˈOm , ɪt ɪz ˌWəɹ dˈuTi tə ʃˈɛɹ hˈWswˌɜɹk ˈæktəvli , sˈʌʧ æz wˈɔʃɪŋ klˈOðz , kˈʊkɪŋ mˈilz , ænd tˈIdiɪŋ ˌʌp ˌWəɹ ɹˈumz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "At school, we ought to take part in daily labor, like cleaning the classroom and wiping the windows, to create a bright and clean study environment.",
+   "key": "d97c1ea1",
+   "text": "At school, we ought to take part in daily labor, like cleaning the classroom and wiping the windows, to create a bright and clean study environment.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/d97c1ea1.opus",
+   "ps": "ˌæt skˈul , wi ˈɔt tə tˈAk pˈɑɹt ɪn dˈAli lˈAbəɹ , lˈIk klˈinɪŋ ðə klˈæsɹˌum ænd wˈIpɪŋ ðə wˈɪndOz , tə kɹiˈAt ɐ bɹˈIt ænd klˈin stˈʌdi ənvˈIɹənmᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Besides, we can join colorful practical activities, such as planting trees and growing vegetables, which bring us closer to nature.",
+   "key": "6696fe98",
+   "text": "Besides, we can join colorful practical activities, such as planting trees and growing vegetables, which bring us closer to nature.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/6696fe98.opus",
+   "ps": "bəsˈIdz , wi kæn ʤˈYn kˈʌləɹfᵊl pɹˈæktəkᵊl æktˈɪvəTiz , sˈʌʧ æz plˈæntɪŋ tɹˈiz ænd ɡɹˈOɪŋ vˈɛʤtəbəlz , wˌɪʧ bɹˈɪŋ ˌʌs klˈOsəɹ tə nˈAʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In short, labor makes us independent and helps us grow into better people.",
+   "key": "295ba8e0",
+   "text": "In short, labor makes us independent and helps us grow into better people.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/295ba8e0.opus",
+   "ps": "ɪn ʃˈɔɹt , lˈAbəɹ mˌAks ˌʌs ˌɪndəpˈɛndənt ænd hˈɛlps ˌʌs ɡɹˈO ˈɪntu bˈɛTəɹ pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Whose volleyball is this?",
+   "key": "fd837f96",
+   "text": "Whose volleyball is this?",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/fd837f96.opus",
+   "ps": "hˌuz vˈɑlibˌɔl ɪz ðˈɪs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Whose volleyball is it?",
+   "key": "7a42e2a9",
+   "text": "Whose volleyball is it?",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/7a42e2a9.opus",
+   "ps": "hˌuz vˈɑlibˌɔl ɪz ɪt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What kind of music do you like?",
+   "key": "4d653c43",
+   "text": "What kind of music do you like?",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/4d653c43.opus",
+   "ps": "wˌʌt kˈInd ʌv mjˈuzɪk dˈu ju lˈIk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What music do you like?",
+   "key": "af013eaa",
+   "text": "What music do you like?",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/af013eaa.opus",
+   "ps": "wˌʌt mjˈuzɪk dˈu ju lˈIk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I remember being a volunteer.",
+   "key": "4ad2facd",
+   "text": "I remember being a volunteer.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/4ad2facd.opus",
+   "ps": "ˌI ɹəmˈɛmbəɹ bˈiɪŋ ɐ vˌɑləntˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I remember being a volunteer in Grade 7.",
+   "key": "6e1c0da8",
+   "text": "I remember being a volunteer in Grade 7.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/6e1c0da8.opus",
+   "ps": "ˌI ɹəmˈɛmbəɹ bˈiɪŋ ɐ vˌɑləntˈɪɹ ɪn ɡɹˈAd sˈɛvən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It used to be clean.",
+   "key": "75bb5054",
+   "text": "It used to be clean.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/75bb5054.opus",
+   "ps": "ˌɪt jˈust tə bi klˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It used to be beautiful.",
+   "key": "54bd7cca",
+   "text": "It used to be beautiful.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/54bd7cca.opus",
+   "ps": "ˌɪt jˈust tə bi bjˈuTəfəl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It used to be clean and beautiful.",
+   "key": "35939866",
+   "text": "It used to be clean and beautiful.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/35939866.opus",
+   "ps": "ˌɪt jˈust tə bi klˈin ænd bjˈuTəfəl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They usually shake hands.",
+   "key": "b9104c30",
+   "text": "They usually shake hands.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/b9104c30.opus",
+   "ps": "ðˌA jˈuʒəwəli ʃˈAk hˈændz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They are supposed to shake hands.",
+   "key": "ed6c57e9",
+   "text": "They are supposed to shake hands.",
+   "file": "audio/s/jn-9-eng-a-shanghe-fin-2024/ed6c57e9.opus",
+   "ps": "ðˌA ɑɹ səpˈOzd tə ʃˈAk hˈændz ."
+  }
+ ]
+}
