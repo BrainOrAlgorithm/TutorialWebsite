@@ -1,0 +1,13 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1123.78it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 22076.93it/s]
+jn-9-eng-b-tianqiao-ym1-2024: 179 clips, 172 pass at once
+  seed 1: 7 tried, 0 now pass
+  seed 2: 7 tried, 0 now pass
+  seed 3: 7 tried, 0 now pass
+  seed 4: 3 tried, 0 now pass
+  seed 5: 3 tried, 0 now pass
+  seed 6: 3 tried, 0 now pass
+  seed 7: 3 tried, 0 now pass
+  seed 8: 3 tried, 0 now pass
+  seed L0: 3 tried, 3 now pass
+LISTEN jn-9-eng-b-tianqiao-ym1-2024: clips 179 first 172 other seed 3 left 0
