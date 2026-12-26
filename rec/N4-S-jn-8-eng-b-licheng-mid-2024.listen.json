@@ -1,0 +1,32 @@
+{
+"id": "jn-8-eng-b-licheng-mid-2024",
+"clips": [
+{
+"kind": "s",
+"key": "00c0494f",
+"text": "Also, intrapersonal communication helps you to keep an eye on your thoughts and feelings.",
+"ps": "ˈɔlsO , ˌɪntɹʌpˈɜɹsənᵊl kəmjˌunəkˈAʃən hˈɛlps ju tə kˈip ɐn ˈI ˌɔn jʊɹ θˈɔts ænd fˈilɪŋz .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Also, intrapersonal communication helps you to keep an eye on your thoughts and feelings."
+],
+"said": "ɔː l s oʊ ɪ n t ɹ ə p ɜː s ə n əl k ə m j uː n ɪ k eɪ ʃ ə n h ɛ l p s j uː t ə k iː p ɐ n aɪ ɔ n ɲ j ɔːɹ θ ɑː t s æ n d f iː l ɪ ŋ z",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 5.52,
+"peak": -5.8,
+"level": -21.9,
+"head": -70.2,
+"tail": -85.0,
+"floor": -86.5,
+"pause": 0.37,
+"click": 17.9,
+"blip": 0
+}
+],
+"alt": {}
+}
