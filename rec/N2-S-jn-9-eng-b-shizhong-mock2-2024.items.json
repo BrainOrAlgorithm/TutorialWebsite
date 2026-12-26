@@ -1,0 +1,1382 @@
+{
+ "id": "jn-9-eng-b-shizhong-mock2-2024",
+ "unknown": [
+  "Dutkiewicz=dˈʌtkjuˌɪkz",
+  "Katmai=kˈætmI",
+  "Stephanie=stˈɛfəni",
+  "cellphone=sˈɛlfOn",
+  "fattest=fˈæTɪst",
+  "hometown=hˈOmtWn",
+  "www=dˌʌbᵊljˌudˌʌbᵊljˌudˈʌbᵊljˌu"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Do you want to improve your health?",
+   "key": "2d9d4598",
+   "text": "Do you want to improve your health?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/2d9d4598.opus",
+   "ps": "dˈu ju wˈɑnt tʊ ɪmpɹˈuv jʊɹ hˈɛlθ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Healthy Life can help!",
+   "key": "c671fbc4",
+   "text": "Healthy Life can help!",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/c671fbc4.opus",
+   "ps": "hˈɛlθi lˈIf kæn hˈɛlp !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Each month, you can get helpful advice from this magazine to help you live a healthier life.",
+   "key": "584e3cf3",
+   "text": "Each month, you can get helpful advice from this magazine to help you live a healthier life.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/584e3cf3.opus",
+   "ps": "ˈiʧ mˈʌnθ , ju kæn ɡɛt hˈɛlpfᵊl ədvˈIs fɹʌm ðɪs mˈæɡəzˌin tə hˈɛlp ju lˈɪv ɐ hˈɛlθiəɹ lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "★ Reasons for subscribing (订阅) the magazine: If you subscribe, you'll get 12 Healthy Life magazines for one year so that you can get help every month and you can enjoy:",
+   "key": "af936ddb",
+   "text": "Reasons for subscribing the magazine: If you subscribe, you'll get 12 Healthy Life magazines for one year so that you can get help every month and you can enjoy.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/af936ddb.opus",
+   "ps": "ɹˈizᵊnz fɔɹ səbskɹˈIbɪŋ ðə mˈæɡəzˌin : ˌɪf ju səbskɹˈIb , jul ɡɛt twˈɛlv hˈɛlθi lˈIf mˈæɡəzˌinz fɔɹ wˈʌn jˈɪɹ sˌO ðæt ju kæn ɡɛt hˈɛlp ˈɛvəɹi mˈʌnθ ænd ju kæn ɪnʤˈY ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "☑ Clear and helpful advice from the health professionals.",
+   "key": "606dd16f",
+   "text": "Clear and helpful advice from the health professionals.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/606dd16f.opus",
+   "ps": "klˈɪɹ ænd hˈɛlpfᵊl ədvˈIs fɹʌm ðə hˈɛlθ pɹəfˈɛʃᵊnəlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "☑ Healthier diets for all the families.",
+   "key": "dfebe1e2",
+   "text": "Healthier diets for all the families.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/dfebe1e2.opus",
+   "ps": "hˈɛlθiəɹ dˈIəts fɔɹ ˈɔl ðə fˈæmᵊliz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "☑ Plans for living a healthier life every day.",
+   "key": "390bb69c",
+   "text": "Plans for living a healthier life every day.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/390bb69c.opus",
+   "ps": "plˈænz fɔɹ lˈɪvɪŋ ɐ hˈɛlθiəɹ lˈIf ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "☑ Ways to make the best diet choice by your body condition.",
+   "key": "8331abd6",
+   "text": "Ways to make the best diet choice by your body condition.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/8331abd6.opus",
+   "ps": "wˈAz tə mˌAk ðə bˈɛst dˈIət ʧˈYs bI jʊɹ bˈɑdi kəndˈɪʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "★ Time and price of subscribing the magazine: From July 1st to August 20th — Book your health!",
+   "key": "de13d4b1",
+   "text": "Time and price of subscribing the magazine: From July 1st to August 20th, Book your health!",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/de13d4b1.opus",
+   "ps": "tˈIm ænd pɹˈIs ʌv səbskɹˈIbɪŋ ðə mˈæɡəzˌin : fɹˌʌm ʤəlˈI fˈɜɹst tʊ ˈɔɡəst twˈɛntiəθ , bˈʊk jʊɹ hˈɛlθ !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Only ¥ 40 for each!",
+   "key": "6111682f",
+   "text": "Only 40 yuan for each!",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/6111682f.opus",
+   "ps": "ˈOnli fˈɔɹTi juˈɑn fɔɹ ˈiʧ !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Sale!",
+   "key": "80d2726d",
+   "text": "Sale!",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/80d2726d.opus",
+   "ps": "sˈAl !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Get 20% off from July 1st to July 10th.",
+   "key": "8982fbdd",
+   "text": "Get 20% off from July 1st to July 10th.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/8982fbdd.opus",
+   "ps": "ɡˌɛt twˈɛnti pəɹsˈɛnt ˈɔf fɹʌm ʤəlˈI fˈɜɹst tə ʤəlˈI tˈɛnθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "How can you subscribe the magazine? http://www.healthylifeonline.com; 618-1238-9976.",
+   "key": "89cbad91",
+   "text": "How can you subscribe the magazine? www dot healthy life online dot com; six one eight, one two three eight, nine nine seven six.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/89cbad91.opus",
+   "ps": "hˌW kæn ju səbskɹˈIb ðə mˈæɡəzˌin ? dˌʌbᵊljˌudˌʌbᵊljˌudˈʌbᵊljˌu dˈɑt hˈɛlθi lˈIf ˌɑnlˈIn dˈɑt kˈɑm ; sˈɪks wˈʌn ˈAt , wˈʌn tˈu θɹˈi ˈAt , nˈIn nˈIn sˈɛvən sˈɪks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If you are interested in this, you can come to the bookstore!",
+   "key": "4a80720b",
+   "text": "If you are interested in this, you can come to the bookstore!",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/4a80720b.opus",
+   "ps": "ˌɪf ju ɑɹ ˈɪntɹəstᵻd ɪn ðˈɪs , ju kæn kˈʌm tə ðə bˈʊkstˌɔɹ !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Look at the works of art in the picture.",
+   "key": "0c0fdace",
+   "text": "Look at the works of art in the picture.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/0c0fdace.opus",
+   "ps": "lˈʊk æt ðə wˈɜɹks ʌv ˈɑɹt ɪn ðə pˈɪkʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Shao Lujie, a 29-year-old craftsman (手艺人) from Zhejiang, created them for the 19th Asian Games, 2023.",
+   "key": "856aed8c",
+   "text": "Shao Lujie, a 29-year-old craftsman from Zhejiang, created them for the 19th Asian Games, 2023.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/856aed8c.opus",
+   "ps": "ʃˈW lˌuʤjˈɛ , ɐ twˈɛnti nˈIn jˈɪɹ ˈOld kɹˈæftsmᵊn fɹʌm ʤˌʌʤiˈɑŋ , kɹiˈATᵻd ðˌɛm fɔɹ ðə nˌIntˈinθ ˈAʒən ɡˈAmz , twˈɛnti twˈɛnti θɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Shao's craft is known as quilling (盘纸), which has a long history.",
+   "key": "c8960a18",
+   "text": "Shao's craft is known as quilling, which has a long history.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/c8960a18.opus",
+   "ps": "ʃˈWz kɹˈæft ɪz nˈOn æz kwˈɪlɪŋ , wˌɪʧ hæz ɐ lˈɔŋ hˈɪstəɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It is a form of art that uses long thin strips (条) of paper that are rolled, shaped and glued together to create artworks.",
+   "key": "3000cac2",
+   "text": "It is a form of art that uses long thin strips of paper that are rolled, shaped and glued together to create artworks.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/3000cac2.opus",
+   "ps": "ˌɪt ɪz ɐ fˈɔɹm ʌv ˈɑɹt ðæt jˈuzᵻz lˈɔŋ θˈɪn stɹˈɪps ʌv pˈApəɹ ðæt ɑɹ ɹˈOld , ʃˈApt ænd ɡlˈud təɡˈɛðəɹ tə kɹiˈAt ˈɑɹtwˌɜɹks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Since Shao was a child, he has loved painting and handicrafts.",
+   "key": "18f1aabb",
+   "text": "Since Shao was a child, he has loved painting and handicrafts.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/18f1aabb.opus",
+   "ps": "sˈɪns ʃˈW wʌz ɐ ʧˈIld , hi hæz lˈʌvd pˈAntɪŋ ænd hˈændikɹˌæfts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Having learned quilling in 2016 from a master of the art, Shao has been devoting himself completely to the craft.",
+   "key": "0b864c0d",
+   "text": "Having learned quilling in 2016 from a master of the art, Shao has been devoting himself completely to the craft.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/0b864c0d.opus",
+   "ps": "hˈævɪŋ lˈɜɹnd kwˈɪlɪŋ ɪn twˈɛnti sˌɪkstˈin fɹʌm ɐ mˈæstəɹ ʌv ði ˈɑɹt , ʃˈW hæz bɪn dɪvˈOTɪŋ hɪmsˈɛlf kəmplˈitli tə ðə kɹˈæft ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Shao started his own business after a two-year apprenticeship (学徒期) when he was 23.",
+   "key": "61586587",
+   "text": "Shao started his own business after a two-year apprenticeship when he was 23.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/61586587.opus",
+   "ps": "ʃˈW stˈɑɹTᵻd hɪz ˈOn bˈɪznəs ˈæftəɹ ɐ tˌujˈɪɹ əpɹˈɛntəsʃˌɪp wˌɛn hi wʌz twˈɛnti θɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He began by imitating the works of his teachers, but before long, he learned how to create his own works with new methods.",
+   "key": "aba12734",
+   "text": "He began by imitating the works of his teachers, but before long, he learned how to create his own works with new methods.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/aba12734.opus",
+   "ps": "hˌi bəɡˈæn bI ˈɪmᵻtˌATɪŋ ðə wˈɜɹks ʌv hɪz tˈiʧəɹz , bˌʌt bəfˈɔɹ lˈɔŋ , hi lˈɜɹnd hˌW tə kɹiˈAt hɪz ˈOn wˈɜɹks wɪð nˈu mˈɛθədz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"During this process, I found that this paper art handicraft can show the features of both painting and different design elements (元素).",
+   "key": "92c54a83",
+   "text": "\"During this process, I found that this paper art handicraft can show the features of both painting and different design elements.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/92c54a83.opus",
+   "ps": "“ dˈʊɹɪŋ ðɪs pɹˈɑsˌɛs , ˌI fˈWnd ðæt ðɪs pˈApəɹ ˈɑɹt hˈændikɹˌæft kæn ʃˈO ðə fˈiʧəɹz ʌv bˈOθ pˈAntɪŋ ænd dˈɪfəɹənt dəzˈIn ˈɛləmənts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I hope to find new developments in this handicraft,\" Shao said.",
+   "key": "ccfe7671",
+   "text": "I hope to find new developments in this handicraft,\" Shao said.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/ccfe7671.opus",
+   "ps": "ˌI hˈOp tə fˈInd nˈu dəvˈɛləpmənts ɪn ðɪs hˈændikɹˌæft , ” ʃˈW sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Shao's works mainly feature flowers and other plants.",
+   "key": "f66fd83d",
+   "text": "Shao's works mainly feature flowers and other plants.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/f66fd83d.opus",
+   "ps": "ʃˈWz wˈɜɹks mˈAnli fˈiʧəɹ flˈWəɹz ænd ˈʌðəɹ plˈænts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In recent years, Shao has worked hard to develop cultural and creative products with local characteristics, hoping to make more progress in quilling.",
+   "key": "b0d56ec2",
+   "text": "In recent years, Shao has worked hard to develop cultural and creative products with local characteristics, hoping to make more progress in quilling.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/b0d56ec2.opus",
+   "ps": "ɪn ɹˈisᵊnt jˈɪɹz , ʃˈW hæz wˈɜɹkt hˈɑɹd tə dəvˈɛləp kˈʌlʧəɹəl ænd kɹiˈATɪv pɹˈɑdˌʌkts wɪð lˈOkəl kˌɛɹəktəɹˈɪstɪks , hˈOpɪŋ tə mˌAk mˈɔɹ pɹˈɑɡɹəs ɪn kwˈɪlɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Quilling is not well-known nationwide, and it can only be seen in a few places in Jiangsu and Zhejiang provinces,\" Shao said.",
+   "key": "e5d1048b",
+   "text": "\"Quilling is not well-known nationwide, and it can only be seen in a few places in Jiangsu and Zhejiang provinces,\" Shao said.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/e5d1048b.opus",
+   "ps": "“ kwˈɪlɪŋ ɪz nˌɑt wˌɛlnˈOn nˌAʃənwˈId , ænd ɪt kæn ˈOnli bi sˈin ɪn ɐ fjˈu plˈAsᵻz ɪn ʤiˌɑŋsˈu ænd ʤˌʌʤiˈɑŋ pɹˈɑvᵊnsᵻz , ” ʃˈW sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "To get more young people interested in quilling, Shao has gone online.",
+   "key": "57292d92",
+   "text": "To get more young people interested in quilling, Shao has gone online.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/57292d92.opus",
+   "ps": "tə ɡɛt mˈɔɹ jˈʌŋ pˈipᵊl ˈɪntɹəstᵻd ɪn kwˈɪlɪŋ , ʃˈW hæz ɡɔn ˌɑnlˈIn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Usually I like to write articles about this art and post pictures of my latest works on social media,\" he said.",
+   "key": "8b6c5f17",
+   "text": "\"Usually I like to write articles about this art and post pictures of my latest works on social media,\" he said.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/8b6c5f17.opus",
+   "ps": "“ jˈuʒəwəli ˌI lˈIk tə ɹˈIt ˈɑɹTəkᵊlz əbˈWt ðɪs ˈɑɹt ænd pˈOst pˈɪkʧəɹz ʌv mI lˈATᵻst wˈɜɹks ˌɔn sˈOʃᵊl mˈidiə , ” hi sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He hopes to open an exhibition (展览) hall in the future so that more people can learn about the craft and pass it down to future generations.",
+   "key": "afb65a7c",
+   "text": "He hopes to open an exhibition hall in the future so that more people can learn about the craft and pass it down to future generations.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/afb65a7c.opus",
+   "ps": "hˌi hˈOps tʊ ˈOpᵊn ɐn ˌɛksəbˈɪʃən hˈɔl ɪn ðə fjˈuʧəɹ sˌO ðæt mˈɔɹ pˈipᵊl kæn lˈɜɹn əbˈWt ðə kɹˈæft ænd pˈæs ɪt dˌWn tə fjˈuʧəɹ ʤˌɛnəɹˈAʃənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "On September 5, 2023, several people were watching live videos from Dumpling Mountain in Katmai National Park.",
+   "key": "8a3e0871",
+   "text": "On September 5, 2023, several people were watching live videos from Dumpling Mountain in Katmai National Park.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/8a3e0871.opus",
+   "ps": "ˌɔn sɛptˈɛmbəɹ fˈIv , twˈɛnti twˈɛnti θɹˈi , sˈɛvəɹəl pˈipᵊl wɜɹ wˈɑʧɪŋ lˈIv vˈɪdiOz fɹʌm dˈʌmplɪŋ mˈWntᵊn ɪn kˈætmI nˈæʃənᵊl pˈɑɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They were probably hoping to see bears.",
+   "key": "b6c81835",
+   "text": "They were probably hoping to see bears.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/b6c81835.opus",
+   "ps": "ðˌA wɜɹ pɹˈɑbəbli hˈOpɪŋ tə sˈi bˈɛɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Unexpectedly, around 3:15 p.m. they saw a man who looked cold and wet walk up to the camera and make a gesture.",
+   "key": "b8d52e23",
+   "text": "Unexpectedly, around three fifteen p.m. they saw a man who looked cold and wet walk up to the camera and make a gesture.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/b8d52e23.opus",
+   "ps": "ˌʌnəkspˈɛktədli , əɹˈWnd θɹˈi fˌɪftˈin pˌiˈɛm ðA sˈɔ ɐ mˈæn hˌu lˈʊkt kˈOld ænd wˈɛt wˈɔk ˌʌp tə ðə kˈæməɹə ænd mˌAk ɐ ʤˈɛsʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A few minutes later, the man returned and spoke to the camera.",
+   "key": "9a68ace7",
+   "text": "A few minutes later, the man returned and spoke to the camera.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/9a68ace7.opus",
+   "ps": "ɐ fjˈu mˈɪnəts lˈATəɹ , ðə mˈæn ɹətˈɜɹnd ænd spˈOk tə ðə kˈæməɹə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Because it was windy, the sound was not clear, but the man seemed to be saying the words \"lost\" and \"help me\".",
+   "key": "53118223",
+   "text": "Because it was windy, the sound was not clear, but the man seemed to be saying the words \"lost\" and \"help me\".",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/53118223.opus",
+   "ps": "bəkˈʌz ɪt wʌz wˈɪndi , ðə sˈWnd wʌz nˌɑt klˈɪɹ , bˌʌt ðə mˈæn sˈimd tə bi sˈAɪŋ ðə wˈɜɹdz “ lˈɔst ” ænd “ hˈɛlp mˌi ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The area has no cellphone signal, and the weather was bad that day, with wind, rain and fog.",
+   "key": "421cf1de",
+   "text": "The area has no cellphone signal, and the weather was bad that day, with wind, rain and fog.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/421cf1de.opus",
+   "ps": "ði ˈɛɹiə hæz nˈO sˈɛlfOn sˈɪɡnᵊl , ænd ðə wˈɛðəɹ wʌz bˈæd ðˈæt dˈA , wɪð wˈɪnd , ɹˈAn ænd fˈɔɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "People watching the video on a website posted words saying the man was in trouble, and the staff (工作人员) at the website then got in touch with the National Park Service.",
+   "key": "bf068a04",
+   "text": "People watching the video on a website posted words saying the man was in trouble, and the staff at the website then got in touch with the National Park Service.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/bf068a04.opus",
+   "ps": "pˈipᵊl wˈɑʧɪŋ ðə vˈɪdiO ˌɔn ɐ wˈɛbsˌIt pˈOstᵻd wˈɜɹdz sˈAɪŋ ðə mˈæn wʌz ɪn tɹˈʌbᵊl , ænd ðə stˈæf æt ðə wˈɛbsˌIt ðˈɛn ɡɑt ɪn tˈʌʧ wɪð ðə nˈæʃənᵊl pˈɑɹk sˈɜɹvəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The park sent a team to look for the hiker, and by 6:48 p.m. they found him—still near the camera—and they took him safely off the mountain.",
+   "key": "7a41e7f5",
+   "text": "The park sent a team to look for the hiker, and by six forty-eight p.m. they found him, still near the camera, and they took him safely off the mountain.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/7a41e7f5.opus",
+   "ps": "ðə pˈɑɹk sˈɛnt ɐ tˈim tə lˈʊk fɔɹ ðə hˈIkəɹ , ænd bI sˈɪks fˈɔɹTiˌAt pˌiˈɛm ðA fˈWnd hˌɪm , stˈɪl nˌɪɹ ðə kˈæməɹə , ænd ðA tˈʊk hˌɪm sˈAfli ˈɔf ðə mˈWntᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Katmai National Park is famous in Alaska.",
+   "key": "4a83460b",
+   "text": "Katmai National Park is famous in Alaska.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/4a83460b.opus",
+   "ps": "kˈætmI nˈæʃənᵊl pˈɑɹk ɪz fˈAməs ɪn əlˈæskə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There are seven cameras in the park. ___▲___",
+   "key": "2eb2b2c6",
+   "text": "There are seven cameras in the park. blank.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/2eb2b2c6.opus",
+   "ps": "ðˌɛɹ ɑɹ sˈɛvən kˈæməɹəz ɪn ðə pˈɑɹk . blˈæŋk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "People often watch the videos to see the park's bears, with over 2,000 of the animals believed to live in the park.",
+   "key": "10c81736",
+   "text": "People often watch the videos to see the park's bears, with over 2,000 of the animals believed to live in the park.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/10c81736.opus",
+   "ps": "pˈipᵊl ˈɔfᵊn wˈɑʧ ðə vˈɪdiOz tə sˈi ðə pˈɑɹks bˈɛɹz , wɪð ˈOvəɹ tˈu θˈWzᵊnd ʌv ði ˈænəmᵊlz bəlˈivd tə lˈɪv ɪn ðə pˈɑɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The park is also known for its Fat Bear Week, an online competition held every October, in which people vote (投票) for the fattest bear of the year.",
+   "key": "a5b29692",
+   "text": "The park is also known for its Fat Bear Week, an online competition held every October, in which people vote for the fattest bear of the year.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/a5b29692.opus",
+   "ps": "ðə pˈɑɹk ɪz ˈɔlsO nˈOn fɔɹ ɪts fˈæt bˈɛɹ wˈik , ɐn ˌɑnlˈIn kˌɑmpətˈɪʃən hˈɛld ˈɛvəɹi ɑktˈObəɹ , ɪn wˌɪʧ pˈipᵊl vˈOt fɔɹ ðə fˈæTɪst bˈɛɹ ʌv ðə jˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Bears need to get fat before winter, and at this time of year people enjoy watching live videos of the bears catching fish to eat.",
+   "key": "d83fb403",
+   "text": "Bears need to get fat before winter, and at this time of year people enjoy watching live videos of the bears catching fish to eat.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/d83fb403.opus",
+   "ps": "bˈɛɹz nˈid tə ɡɛt fˈæt bəfˈɔɹ wˈɪntəɹ , ænd æt ðɪs tˈIm ʌv jˈɪɹ pˈipᵊl ɪnʤˈY wˈɑʧɪŋ lˈIv vˈɪdiOz ʌv ðə bˈɛɹz kˈæʧɪŋ fˈɪʃ tʊ ˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, the day the hiker got lost was in early September.",
+   "key": "18d5cbe8",
+   "text": "However, the day the hiker got lost was in early September.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/18d5cbe8.opus",
+   "ps": "hWˈɛvəɹ , ðə dˈA ðə hˈIkəɹ ɡɑt lˈɔst wʌz ɪn ˈɜɹli sɛptˈɛmbəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He was very lucky because there were still a few people watching when he spoke to the camera.",
+   "key": "02937ba9",
+   "text": "He was very lucky because there were still a few people watching when he spoke to the camera.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/02937ba9.opus",
+   "ps": "hˌi wʌz vˈɛɹi lˈʌki bəkˈʌz ðɛɹ wɜɹ stˈɪl ɐ fjˈu pˈipᵊl wˈɑʧɪŋ wˌɛn hi spˈOk tə ðə kˈæməɹə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "New research studying 20 years of ocean information has found that our oceans have changed the color.",
+   "key": "9f6f393e",
+   "text": "New research studying 20 years of ocean information has found that our oceans have changed the color.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/9f6f393e.opus",
+   "ps": "nˈu ɹˈisˌɜɹʧ stˈʌdiɪŋ twˈɛnti jˈɪɹz ʌv ˈOʃən ˌɪnfəɹmˈAʃən hæz fˈWnd ðæt ˌWəɹ ˈOʃənz hæv ʧˈAnʤd ðə kˈʌləɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This also means a great change in the ecosystems (生态系统) of the oceans that is likely caused by human activities.",
+   "key": "1d470cff",
+   "text": "This also means a great change in the ecosystems of the oceans that is likely caused by human activities.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/1d470cff.opus",
+   "ps": "ðˌɪs ˈɔlsO mˈinz ɐ ɡɹˈAt ʧˈAnʤ ɪn ði ˈikOsˌɪstəmz ʌv ði ˈOʃənz ðæt ɪz lˈIkli kˈɔzd bI hjˈumən æktˈɪvəTiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For tens of years, satellites (卫星) have been watching the color of Earth's oceans and collecting information on the color of light reflecting (反射) off the water.",
+   "key": "5295c2e3",
+   "text": "For tens of years, satellites have been watching the color of Earth's oceans and collecting information on the color of light reflecting off the water.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/5295c2e3.opus",
+   "ps": "fˌɔɹ tˈɛnz ʌv jˈɪɹz , sˈæTᵊlˌIts hæv bɪn wˈɑʧɪŋ ðə kˈʌləɹ ʌv ˈɜɹθs ˈOʃənz ænd kəlˈɛktɪŋ ˌɪnfəɹmˈAʃən ˌɔn ðə kˈʌləɹ ʌv lˈIt ɹᵻflˈɛktɪŋ ˈɔf ðə wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Especially one of the satellites, the Aqua satellite has recently completed 20 years of collecting high-quality global ocean-color information.",
+   "key": "a3b792bf",
+   "text": "Especially one of the satellites, the Aqua satellite has recently completed 20 years of collecting high-quality global ocean-color information.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/a3b792bf.opus",
+   "ps": "əspˈɛʃəli wˈʌn ʌv ðə sˈæTᵊlˌIts , ði ˈɑkwə sˈæTᵊlˌIt hæz ɹˈisᵊntli kəmplˈiTᵻd twˈɛnti jˈɪɹz ʌv kəlˈɛktɪŋ hˌIkwˈɑləTi ɡlˈObᵊl ˌOʃənkˈʌləɹ ˌɪnfəɹmˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A new study has examined this information and found changes in ocean color over the past 20 years that cannot be explained by natural, year-to-year variability (可变性) alone.",
+   "key": "c32f1c01",
+   "text": "A new study has examined this information and found changes in ocean color over the past 20 years that cannot be explained by natural, year-to-year variability alone.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/c32f1c01.opus",
+   "ps": "ɐ nˈu stˈʌdi hæz ɪɡzˈæmənd ðɪs ˌɪnfəɹmˈAʃən ænd fˈWnd ʧˈAnʤᵻz ɪn ˈOʃən kˈʌləɹ ˈOvəɹ ðə pˈæst twˈɛnti jˈɪɹz ðæt kənˈɑt bi ɪksplˈAnd bI nˈæʧəɹᵊl , jˈɪɹtəjˈɪɹ vˌɛɹiəbˈɪləTi əlˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"I've been running models to study the ocean color.",
+   "key": "b73ef2dd",
+   "text": "\"I've been running models to study the ocean color.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/b73ef2dd.opus",
+   "ps": "“ ˌIv bɪn ɹˈʌnɪŋ mˈɑdᵊlz tə stˈʌdi ði ˈOʃən kˈʌləɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The models have been telling me for years that these changes in ocean color are going to happen,\" said Stephanie Dutkiewicz, one of the study's writers.",
+   "key": "28bd8dd0",
+   "text": "The models have been telling me for years that these changes in ocean color are going to happen,\" said Stephanie Dutkiewicz, one of the study's writers.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/28bd8dd0.opus",
+   "ps": "ðə mˈɑdᵊlz hæv bɪn tˈɛlɪŋ mˌi fɔɹ jˈɪɹz ðæt ðiz ʧˈAnʤᵻz ɪn ˈOʃən kˈʌləɹ ɑɹ ɡˈOɪŋ tə hˈæpən , ” sˈɛd stˈɛfəni dˈʌtkjuˌɪkz , wˈʌn ʌv ðə stˈʌdiz ɹˈITəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"To actually see it happening for real is not surprising.",
+   "key": "712f36eb",
+   "text": "\"To actually see it happening for real is not surprising.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/712f36eb.opus",
+   "ps": "“ tʊ ˈækʧəwəli sˈi ɪt hˈæpᵊnɪŋ fɔɹ ɹˈiᵊl ɪz nˌɑt səɹpɹˈIzɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But I am scared that these changes are probably caused by human's activities.\"",
+   "key": "21019029",
+   "text": "But I am scared that these changes are probably caused by human's activities.\"",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/21019029.opus",
+   "ps": "bˌʌt ˌI ɐm skˈɛɹd ðæt ðiz ʧˈAnʤᵻz ɑɹ pɹˈɑbəbli kˈɔzd bI hjˈumənz æktˈɪvəTiz . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The ocean's color shows the life that lives in the water.",
+   "key": "73ff9da5",
+   "text": "The ocean's color shows the life that lives in the water.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/73ff9da5.opus",
+   "ps": "ði ˈOʃənz kˈʌləɹ ʃˈOz ðə lˈIf ðæt lˈɪvz ɪn ðə wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Deep blue water usually has very little life.",
+   "key": "10a87cbf",
+   "text": "Deep blue water usually has very little life.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/10a87cbf.opus",
+   "ps": "dˈip blˈu wˈɔTəɹ jˈuʒəwəli hæz vˈɛɹi lˈɪTᵊl lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, greener water means the presence of ecosystems, mainly plankton (浮游生物).",
+   "key": "dba8af32",
+   "text": "However, greener water means the presence of ecosystems, mainly plankton.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/dba8af32.opus",
+   "ps": "hWˈɛvəɹ , ɡɹˈinəɹ wˈɔTəɹ mˈinz ðə pɹˈɛzᵊns ʌv ˈikOsˌɪstəmz , mˈAnli plˈæŋktᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Without plankton, many oceanic food webs would break down.",
+   "key": "f533ff7a",
+   "text": "Without plankton, many oceanic food webs would break down.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/f533ff7a.opus",
+   "ps": "wɪðˈWt plˈæŋktᵊn , mˈɛni ˌOʃiˈænɪk fˈud wˈɛbz wʊd bɹˈAk dˌWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This will greatly impact the sea life and humans who depend on fish for food.",
+   "key": "ad6f7640",
+   "text": "This will greatly impact the sea life and humans who depend on fish for food.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/ad6f7640.opus",
+   "ps": "ðˌɪs wɪl ɡɹˈAtli ˈɪmpˌækt ðə sˈi lˈIf ænd hjˈumənz hˌu dəpˈɛnd ˌɔn fˈɪʃ fɔɹ fˈud ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"The color of our oceans has changed,\" said Dutkiewicz. \"And we can't say how.",
+   "key": "edf311d6",
+   "text": "\"The color of our oceans has changed,\" said Dutkiewicz. \"And we can't say how.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/edf311d6.opus",
+   "ps": "“ ðə kˈʌləɹ ʌv ˌWəɹ ˈOʃənz hæz ʧˈAnʤd , ” sˈɛd dˈʌtkjuˌɪkz . “ ˌænd wi kˈænt sˈA hˌW ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But we can say that changes in color show changes in plankton communities.",
+   "key": "e9831ba4",
+   "text": "But we can say that changes in color show changes in plankton communities.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/e9831ba4.opus",
+   "ps": "bˌʌt wi kæn sˈA ðæt ʧˈAnʤᵻz ɪn kˈʌləɹ ʃˈO ʧˈAnʤᵻz ɪn plˈæŋktᵊn kəmjˈunəTiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Plankton communities are the foundation (基础) of everything that feeds on plankton.",
+   "key": "2c4e8208",
+   "text": "Plankton communities are the foundation of everything that feeds on plankton.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/2c4e8208.opus",
+   "ps": "plˈæŋktᵊn kəmjˈunəTiz ɑɹ ðə fWndˈAʃən ʌv ˈɛvəɹiθˌɪŋ ðæt fˈidz ˌɔn plˈæŋktᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "So, we hope people take this seriously.\"",
+   "key": "2f7cfa56",
+   "text": "So, we hope people take this seriously.\"",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/2f7cfa56.opus",
+   "ps": "sˌO , wi hˈOp pˈipᵊl tˈAk ðɪs sˈɪɹiəsli . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Next up, Dutkiewicz will try to better understand the color changes in different ocean areas, as well as looking into what might be causing them.",
+   "key": "b52d5ffe",
+   "text": "Next up, Dutkiewicz will try to better understand the color changes in different ocean areas, as well as looking into what might be causing them.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/b52d5ffe.opus",
+   "ps": "nˈɛkst ˌʌp , dˈʌtkjuˌɪkz wɪl tɹˈI tə bˈɛTəɹ ˌʌndəɹstˈænd ðə kˈʌləɹ ʧˈAnʤᵻz ɪn dˈɪfəɹənt ˈOʃən ˈɛɹiəz , æz wˈɛl æz lˈʊkɪŋ ˈɪntu wˌʌt mˌIt bi kˈɔzɪŋ ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dear readers,",
+   "key": "1ba493f3",
+   "text": "Dear readers.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/1ba493f3.opus",
+   "ps": "dˈɪɹ ɹˈidəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Last week, I received many letters from young readers.",
+   "key": "2ce7cd0f",
+   "text": "Last week, I received many letters from young readers.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/2ce7cd0f.opus",
+   "ps": "lˈæst wˈik , ˌI ɹəsˈivd mˈɛni lˈɛTəɹz fɹʌm jˈʌŋ ɹˈidəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In the letter, they asked me how to write and become an excellent writer.",
+   "key": "06e20f27",
+   "text": "In the letter, they asked me how to write and become an excellent writer.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/06e20f27.opus",
+   "ps": "ɪn ðə lˈɛTəɹ , ðA ˈæskt mˌi hˌW tə ɹˈIt ænd bəkˈʌm ɐn ˈɛksᵊlənt ɹˈITəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Here are some tips.",
+   "key": "fef7a07f",
+   "text": "Here are some tips.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/fef7a07f.opus",
+   "ps": "hˈɪɹ ɑɹ sˌʌm tˈɪps ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Create a successful checklist · To make sure you don't forget anything important, create a list of things that you'd like to include in your writing.",
+   "key": "86bd477f",
+   "text": "Create a successful checklist. To make sure you don't forget anything important, create a list of things that you'd like to include in your writing.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/86bd477f.opus",
+   "ps": "kɹiˈAt ɐ səksˈɛsfᵊl ʧˈɛklˌɪst . tə mˌAk ʃˈʊɹ ju dˈOnt fəɹɡˈɛt ˈɛniθˌɪŋ ɪmpˈɔɹtᵊnt , kɹiˈAt ɐ lˈɪst ʌv θˈɪŋz ðæt jud lˈIk tʊ ɪnklˈud ɪn jʊɹ ɹˈITɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Having a list can help you achieve your work better.",
+   "key": "23edbe62",
+   "text": "Having a list can help you achieve your work better.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/23edbe62.opus",
+   "ps": "hˈævɪŋ ɐ lˈɪst kæn hˈɛlp ju əʧˈiv jʊɹ wˈɜɹk bˈɛTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Go with the flow (流), then go back · When you have lots of ideas to write down, you can just let them flow quickly onto the paper.",
+   "key": "361ee87d",
+   "text": "Go with the flow, then go back. When you have lots of ideas to write down, you can just let them flow quickly onto the paper.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/361ee87d.opus",
+   "ps": "ɡˌO wɪð ðə flˈO , ðˈɛn ɡˌO bˈæk . wˌɛn ju hæv lˈɑts ʌv Idˈiəz tə ɹˈIt dˌWn , ju kæn ʤˈʌst lˈɛt ðˌɛm flˈO kwˈɪkli ˈɑntˌu ðə pˈApəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Then you can read over your work carefully and review it.",
+   "key": "041c72c0",
+   "text": "Then you can read over your work carefully and review it.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/041c72c0.opus",
+   "ps": "ðˈɛn ju kæn ɹˈid ˈOvəɹ jʊɹ wˈɜɹk kˈɛɹfᵊli ænd ɹəvjˈu ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This is when you can decide which bits need to be cut out, added, corrected, changed or improved.",
+   "key": "68b9f4a5",
+   "text": "This is when you can decide which bits need to be cut out, added, corrected, changed or improved.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/68b9f4a5.opus",
+   "ps": "ðˌɪs ɪz wˌɛn ju kæn dəsˈId wˌɪʧ bˈɪts nˈid tə bi kˈʌt ˈWt , ˈædᵻd , kəɹˈɛktᵻd , ʧˈAnʤd ɔɹ ɪmpɹˈuvd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You can mark your bright ideas on the page with a colored pen.",
+   "key": "d610524f",
+   "text": "You can mark your bright ideas on the page with a colored pen.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/d610524f.opus",
+   "ps": "jˌu kæn mˈɑɹk jʊɹ bɹˈIt Idˈiəz ˌɔn ðə pˈAʤ wɪð ɐ kˈʌləɹd pˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Get another opinion · When we read something written by ourselves, it's hard to find something wrong or parts that don't make sense.",
+   "key": "a8074b3e",
+   "text": "Get another opinion. When we read something written by ourselves, it's hard to find something wrong or parts that don't make sense.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/a8074b3e.opus",
+   "ps": "ɡˌɛt ənˈʌðəɹ əpˈɪnjᵊn . wˌɛn wi ɹˈid sˈʌmθˌɪŋ ɹˈɪtᵊn bI Wɹsˈɛlvz , ɪts hˈɑɹd tə fˈInd sˈʌmθˌɪŋ ɹˈɔŋ ɔɹ pˈɑɹts ðæt dˈOnt mˌAk sˈɛns ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A great way to reflect on your written work is to get a friend or an adult to read it.",
+   "key": "9d8dbde2",
+   "text": "A great way to reflect on your written work is to get a friend or an adult to read it.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/9d8dbde2.opus",
+   "ps": "ɐ ɡɹˈAt wˈA tə ɹəflˈɛkt ˌɔn jʊɹ ɹˈɪtᵊn wˈɜɹk ɪz tə ɡɛt ɐ fɹˈɛnd ɔɹ ɐn ədˈʌlt tə ɹˈid ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Then you can get different thoughts about your work.",
+   "key": "eeab41cd",
+   "text": "Then you can get different thoughts about your work.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/eeab41cd.opus",
+   "ps": "ðˈɛn ju kæn ɡɛt dˈɪfəɹənt θˈɔts əbˈWt jʊɹ wˈɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You can share your list with them so that they understand what you are trying to achieve.",
+   "key": "f53a2cdf",
+   "text": "You can share your list with them so that they understand what you are trying to achieve.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/f53a2cdf.opus",
+   "ps": "jˌu kæn ʃˈɛɹ jʊɹ lˈɪst wɪð ðˌɛm sˌO ðæt ðA ˌʌndəɹstˈænd wˌʌt ju ɑɹ tɹˈIɪŋ tʊ əʧˈiv ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Redraft and proofread · Don't stop yourself from rewriting again if you think you need to, but remember to be kind to yourself.",
+   "key": "ffb38419",
+   "text": "Redraft and proofread. Don't stop yourself from rewriting again if you think you need to, but remember to be kind to yourself.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/ffb38419.opus",
+   "ps": "ɹˌidɹˈæft ænd pɹˈufɹˌid . dˈOnt stˈɑp jəɹsˈɛlf fɹʌm ɹiɹˈITɪŋ əɡˈɛn ɪf ju θˈɪŋk ju nˈid tu , bˌʌt ɹəmˈɛmbəɹ tə bi kˈInd tə jəɹsˈɛlf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Then you can proofread it by yourself.",
+   "key": "21faec8e",
+   "text": "Then you can proofread it by yourself.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/21faec8e.opus",
+   "ps": "ðˈɛn ju kæn pɹˈufɹˌid ɪt bI jəɹsˈɛlf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This means reading your work carefully to look for mistakes.",
+   "key": "be180e82",
+   "text": "This means reading your work carefully to look for mistakes.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/be180e82.opus",
+   "ps": "ðˌɪs mˈinz ɹˈidɪŋ jʊɹ wˈɜɹk kˈɛɹfᵊli tə lˈʊk fɔɹ məstˈAks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Only in this way can you make further progress and write good works.",
+   "key": "97552812",
+   "text": "Only in this way can you make further progress and write good works.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/97552812.opus",
+   "ps": "ˈOnli ɪn ðɪs wˈA kæn ju mˌAk fˈɜɹðəɹ pɹˈɑɡɹəs ænd ɹˈIt ɡˈʊd wˈɜɹks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Yours, Holly King",
+   "key": "27a925ac",
+   "text": "Yours, Holly King.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/27a925ac.opus",
+   "ps": "jˈɔɹz , hˈɑli kˈɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Wow, Amy! What a nice Chinese painting! Was it painted by you?",
+   "key": "0c5475e5",
+   "text": "A: Wow, Amy! What a nice Chinese painting! Was it painted by you?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/0c5475e5.opus",
+   "ps": "ˈA : wˈW , ˈAmi ! wˌʌt ɐ nˈIs ʧˌInˈiz pˈAntɪŋ ! wˌʌz ɪt pˈAntᵻd bI ju ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: No, not me. My brother painted it.",
+   "key": "b9967c67",
+   "text": "B: No, not me. My brother painted it.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/b9967c67.opus",
+   "ps": "bˈi : nˈO , nˌɑt mˌi . mˌI bɹˈʌðəɹ pˈAntᵻd ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Has he had any painting courses?",
+   "key": "e7404d1d",
+   "text": "A: Has he had any painting courses?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/e7404d1d.opus",
+   "ps": "ˈA : hˌæz hi hæd ˈɛni pˈAntɪŋ kˈɔɹsᵻz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: No, he hasn't. He learns it on his own.",
+   "key": "63665378",
+   "text": "B: No, he hasn't. He learns it on his own.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/63665378.opus",
+   "ps": "bˈi : nˈO , hi hˈæzᵊnt . hˌi lˈɜɹnz ɪt ˌɔn hɪz ˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Really? He's so talented in painting. I wish I had a gift like him.",
+   "key": "454051a1",
+   "text": "A: Really? He's so talented in painting. I wish I had a gift like him.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/454051a1.opus",
+   "ps": "ˈA : ɹˈiᵊli ? hˌiz sˌO tˈæləntᵻd ɪn pˈAntɪŋ . ˌI wˈɪʃ ˌI hæd ɐ ɡˈɪft lˈIk hˌɪm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: You do have. You are good at making speeches.",
+   "key": "c41d3e85",
+   "text": "B: You do have. You are good at making speeches.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/c41d3e85.opus",
+   "ps": "bˈi : jˌu dˈu hˈæv . jˌu ɑɹ ɡˈʊd æt mˈAkɪŋ spˈiʧᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Thanks. Actually I have signed up a speech competition next week.",
+   "key": "2354a3e5",
+   "text": "A: Thanks. Actually I have signed up a speech competition next week.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/2354a3e5.opus",
+   "ps": "ˈA : θˈæŋks . ˈækʧəwəli ˌI hæv sˈInd ˌʌp ɐ spˈiʧ kˌɑmpətˈɪʃən nˈɛkst wˈik ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Sounds great! What's your speech about?",
+   "key": "76f524fa",
+   "text": "B: Sounds great! What's your speech about?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/76f524fa.opus",
+   "ps": "bˈi : sˈWndz ɡɹˈAt ! wˌʌts jʊɹ spˈiʧ əbˈWt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: It's about animal protection. I want to call on people to protect animals.",
+   "key": "5edbddee",
+   "text": "A: It's about animal protection. I want to call on people to protect animals.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/5edbddee.opus",
+   "ps": "ˈA : ˌɪts əbˈWt ˈænəmᵊl pɹətˈɛkʃən . ˌI wˈɑnt tə kˈɔl ˌɔn pˈipᵊl tə pɹətˈɛkt ˈænəmᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Animals are our friends. We should do something nice for them.",
+   "key": "e4c6a02b",
+   "text": "B: Animals are our friends. We should do something nice for them.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/e4c6a02b.opus",
+   "ps": "bˈi : ˈænəmᵊlz ɑɹ ˌWəɹ fɹˈɛndz . wˌi ʃˌʊd dˈu sˈʌmθˌɪŋ nˈIs fɔɹ ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Great minds think alike. I think we should get on well with them.",
+   "key": "ccdd0649",
+   "text": "A: Great minds think alike. I think we should get on well with them.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/ccdd0649.opus",
+   "ps": "ˈA : ɡɹˈAt mˈIndz θˈɪŋk əlˈIk . ˌI θˈɪŋk wi ʃˌʊd ɡɛt ˌɔn wˈɛl wɪð ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: I can't agree more.",
+   "key": "3d233f36",
+   "text": "B: I can't agree more.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/3d233f36.opus",
+   "ps": "bˈi : ˌI kˈænt əɡɹˈi mˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Yang Jun'ao, a 16-year-old student from No. 1 High School in Nanxian County, Hunan Province, invented a \"lotus root harvesting robot (采藕机器人)\".",
+   "key": "ac2965df",
+   "text": "Yang Jun'ao, a 16-year-old student from number 1 High School in Nanxian County, Hunan Province, invented a \"lotus root harvesting robot\".",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/ac2965df.opus",
+   "ps": "jˈɑŋ ʤjˌunˈW , ɐ sˌɪkstˈin jˈɪɹ ˈOld stˈudᵊnt fɹʌm nˈʌmbəɹ wˈʌn hˈI skˈul ɪn nˌɑnʃjˈɛn kˈWnti , hˌunˈɑn pɹˈɑvᵊns , ɪnvˈɛntᵻd ɐ “ lˈOTəs ɹˈut hˈɑɹvɪstɪŋ ɹˈObˌɑt ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"I got the idea when I saw my grandmother, in her seventies, working hard to harvest lotus roots under the hot sun,\" Yang said.",
+   "key": "6420f907",
+   "text": "\"I got the idea when I saw my grandmother, in her seventies, working hard to harvest lotus roots under the hot sun,\" Yang said.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/6420f907.opus",
+   "ps": "“ ˌI ɡɑt ði Idˈiə wˌɛn ˌI sˈɔ mI ɡɹˈændmˌʌðəɹ , ɪn hɜɹ sˈɛvəntiz , wˈɜɹkɪŋ hˈɑɹd tə hˈɑɹvəst lˈOTəs ɹˈuts ˈʌndəɹ ðə hˈɑt sˈʌn , ” jˈɑŋ sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Sometimes, his grandmother would badly hurt her fingers while using her harvesting tools.",
+   "key": "0752ae0d",
+   "text": "Sometimes, his grandmother would badly hurt her fingers while using her harvesting tools.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/0752ae0d.opus",
+   "ps": "sˈʌmtˌImz , hɪz ɡɹˈændmˌʌðəɹ wʊd bˈædli hˈɜɹt hɜɹ fˈɪŋɡəɹz wˌIl jˈuzɪŋ hɜɹ hˈɑɹvɪstɪŋ tˈulz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "So Yang decided to do something for her.",
+   "key": "9aa9af68",
+   "text": "So Yang decided to do something for her.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/9aa9af68.opus",
+   "ps": "sˌO jˈɑŋ dəsˈIdᵻd tə dˈu sˈʌmθˌɪŋ fɔɹ hˌɜɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "To make things easier for his grandmother, Yang thought of creating a machine that could harvest lotus roots without people doing anything in the field.",
+   "key": "6e4dadef",
+   "text": "To make things easier for his grandmother, Yang thought of creating a machine that could harvest lotus roots without people doing anything in the field.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/6e4dadef.opus",
+   "ps": "tə mˌAk θˈɪŋz ˈiziəɹ fɔɹ hɪz ɡɹˈændmˌʌðəɹ , jˈɑŋ θˈɔt ʌv kɹiˈATɪŋ ɐ məʃˈin ðæt kʊd hˈɑɹvəst lˈOTəs ɹˈuts wɪðˈWt pˈipᵊl dˈuɪŋ ˈɛniθˌɪŋ ɪn ðə fˈild ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He told his physics teacher about his idea, and the teacher encouraged him to have a try.",
+   "key": "382fc394",
+   "text": "He told his physics teacher about his idea, and the teacher encouraged him to have a try.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/382fc394.opus",
+   "ps": "hˌi tˈOld hɪz fˈɪzɪks tˈiʧəɹ əbˈWt hɪz Idˈiə , ænd ðə tˈiʧəɹ ɪnkˈɜɹɪʤd hˌɪm tə hæv ɐ tɹˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "With the help of his teacher, Yang spent nearly a year building a model of the machine.",
+   "key": "fe6dc1a7",
+   "text": "With the help of his teacher, Yang spent nearly a year building a model of the machine.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/fe6dc1a7.opus",
+   "ps": "wˌɪð ðə hˈɛlp ʌv hɪz tˈiʧəɹ , jˈɑŋ spˈɛnt nˈɪɹli ɐ jˈɪɹ bˈɪldɪŋ ɐ mˈɑdᵊl ʌv ðə məʃˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The robot moves on its own through the field.",
+   "key": "7d22af4f",
+   "text": "The robot moves on its own through the field.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/7d22af4f.opus",
+   "ps": "ðə ɹˈObˌɑt mˈuvz ˌɔn ɪts ˈOn θɹu ðə fˈild ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It uses image recognition (识别) to find roots that are ripe (成熟的) by looking at the color of the lotus leaves.",
+   "key": "15cb228e",
+   "text": "It uses image recognition to find roots that are ripe by looking at the color of the lotus leaves.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/15cb228e.opus",
+   "ps": "ˌɪt jˈuzᵻz ˈɪmɪʤ ɹˌɛkəɡnˈɪʃən tə fˈInd ɹˈuts ðæt ɑɹ ɹˈIp bI lˈʊkɪŋ æt ðə kˈʌləɹ ʌv ðə lˈOTəs lˈivz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The robot's arm then cuts the lotus roots growing with yellow leaves without hurting them.",
+   "key": "6ba13523",
+   "text": "The robot's arm then cuts the lotus roots growing with yellow leaves without hurting them.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/6ba13523.opus",
+   "ps": "ðə ɹˈObˌɑts ˈɑɹm ðˈɛn kˈʌts ðə lˈOTəs ɹˈuts ɡɹˈOɪŋ wɪð jˈɛlO lˈivz wɪðˈWt hˈɜɹTɪŋ ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "During the invention process, Yang faced challenges like collecting parts for the model, putting them together and using a hot glue gun for bonding (焊接).",
+   "key": "203ff3f6",
+   "text": "During the invention process, Yang faced challenges like collecting parts for the model, putting them together and using a hot glue gun for bonding.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/203ff3f6.opus",
+   "ps": "dˈʊɹɪŋ ði ɪnvˈɛnʃən pɹˈɑsˌɛs , jˈɑŋ fˈAst ʧˈælənʤᵻz lˈIk kəlˈɛktɪŋ pˈɑɹts fɔɹ ðə mˈɑdᵊl , pˈʊTɪŋ ðˌɛm təɡˈɛðəɹ ænd jˈuzɪŋ ɐ hˈɑt ɡlˈu ɡˈʌn fɔɹ bˈɑndɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"The first time I used a hot glue gun, my hands were shaking,\" Yang laughed.",
+   "key": "2e8dc6a7",
+   "text": "\"The first time I used a hot glue gun, my hands were shaking,\" Yang laughed.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/2e8dc6a7.opus",
+   "ps": "“ ðə fˈɜɹst tˈIm ˌI jˈuzd ɐ hˈɑt ɡlˈu ɡˈʌn , mI hˈændz wɜɹ ʃˈAkɪŋ , ” jˈɑŋ lˈæft ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "At first, he planned to use rotating blades (旋转叶片) for harvesting lotus roots, but it was hard to find them, so he used more common blades instead.",
+   "key": "b87daece",
+   "text": "At first, he planned to use rotating blades for harvesting lotus roots, but it was hard to find them, so he used more common blades instead.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/b87daece.opus",
+   "ps": "ˌæt fˈɜɹst , hi plˈænd tə jˈuz ɹˈOtˌATɪŋ blˈAdz fɔɹ hˈɑɹvɪstɪŋ lˈOTəs ɹˈuts , bˌʌt ɪt wʌz hˈɑɹd tə fˈInd ðˌɛm , sˌO hi jˈuzd mˈɔɹ kˈɑmən blˈAdz ɪnstˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When Yang showed the machine to his grandmother, she was happy and gave helpful advice for improvement.",
+   "key": "75f5ee9c",
+   "text": "When Yang showed the machine to his grandmother, she was happy and gave helpful advice for improvement.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/75f5ee9c.opus",
+   "ps": "wˌɛn jˈɑŋ ʃˈOd ðə məʃˈin tə hɪz ɡɹˈændmˌʌðəɹ , ʃi wʌz hˈæpi ænd ɡˈAv hˈɛlpfᵊl ədvˈIs fɔɹ ɪmpɹˈuvmənt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She suggested using the audio player to show the machine's location in lotus leaves.",
+   "key": "1af93ce9",
+   "text": "She suggested using the audio player to show the machine's location in lotus leaves.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/1af93ce9.opus",
+   "ps": "ʃˌi səɡʤˈɛstᵻd jˈuzɪŋ ði ˈɔdiO plˈAəɹ tə ʃˈO ðə məʃˈinz lOkˈAʃən ɪn lˈOTəs lˈivz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"My grandmother's advice reminded me that any technological invention must be practical to have true value,\" said Yang.",
+   "key": "5b3bafc0",
+   "text": "\"My grandmother's advice reminded me that any technological invention must be practical to have true value,\" said Yang.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/5b3bafc0.opus",
+   "ps": "“ mˌI ɡɹˈændmˌʌðəɹz ədvˈIs ɹəmˈIndᵻd mˌi ðæt ˈɛni tˌɛknəlˈɑʤəkᵊl ɪnvˈɛnʃən mˈʌst bi pɹˈæktəkᵊl tə hæv tɹˈu vˈælju , ” sˈɛd jˈɑŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Although Yang still needs to make improvement, like finding cheaper ways to make the machines, his creative thinking and behavior of helping his hometown were praised by people around.",
+   "key": "dbea1f4d",
+   "text": "Although Yang still needs to make improvement, like finding cheaper ways to make the machines, his creative thinking and behavior of helping his hometown were praised by people around.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/dbea1f4d.opus",
+   "ps": "ɔlðˈO jˈɑŋ stˈɪl nˈidz tə mˌAk ɪmpɹˈuvmənt , lˈIk fˈIndɪŋ ʧˈipəɹ wˈAz tə mˌAk ðə məʃˈinz , hɪz kɹiˈATɪv θˈɪŋkɪŋ ænd bəhˈAvjəɹ ʌv hˈɛlpɪŋ hɪz hˈOmtWn wɜɹ pɹˈAzd bI pˈipᵊl əɹˈWnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Professor, will you be away on business for five months?\"",
+   "key": "caf28dfc",
+   "text": "\"Professor, will you be away on business for five months?\"",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/caf28dfc.opus",
+   "ps": "“ pɹəfˈɛsəɹ , wɪl ju bi əwˈA ˌɔn bˈɪznəs fɔɹ fˈIv mˈʌnθs ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Yes.",
+   "key": "30827d5a",
+   "text": "\"Yes.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/30827d5a.opus",
+   "ps": "“ jˈɛs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But I'll be watching you from high above, making sure you turn in these papers on time!\"",
+   "key": "b5944276",
+   "text": "But I'll be watching you from high above, making sure you turn in these papers on time!\"",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/b5944276.opus",
+   "ps": "bˌʌt ˌIl bi wˈɑʧɪŋ ju fɹʌm hˈI əbˈʌv , mˈAkɪŋ ʃˈʊɹ ju tˈɜɹn ɪn ðiz pˈApəɹz ˌɔn tˈIm ! ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This conversation was from a real event, not a joke.",
+   "key": "76f84dbd",
+   "text": "This conversation was from a real event, not a joke.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/76f84dbd.opus",
+   "ps": "ðˌɪs kˌɑnvəɹsˈAʃən wʌz fɹʌm ɐ ɹˈiᵊl əvˈɛnt , nˌɑt ɐ ʤˈOk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "As China made public names of its three astronauts, one of them, a man wearing glasses, drew everyone's attention.",
+   "key": "709aecdf",
+   "text": "As China made public names of its three astronauts, one of them, a man wearing glasses, drew everyone's attention.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/709aecdf.opus",
+   "ps": "ˌæz ʧˈInə mˌAd pˈʌblɪk nˈAmz ʌv ɪts θɹˈi ˈæstɹənˌɔts , wˈʌn ʌv ðˌɛm , ɐ mˈæn wˈɛɹɪŋ ɡlˈæsᵻz , dɹˈu ˈɛvɹiwənz ətˈɛnʧən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "His name is Gui Haichao. He worked as a college professor.",
+   "key": "842e8bd4",
+   "text": "His name is Gui Haichao. He worked as a college professor.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/842e8bd4.opus",
+   "ps": "hˌɪz nˈAm ɪz ɡwˈA hˌIʧˈW . hˌi wˈɜɹkt æz ɐ kˈɑlɪʤ pɹəfˈɛsəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Gui showed a strong interest in science from an early age.",
+   "key": "abf2bde0",
+   "text": "Gui showed a strong interest in science from an early age.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/abf2bde0.opus",
+   "ps": "ɡwˈA ʃˈOd ɐ stɹˈɔŋ ˈɪntɹəst ɪn sˈIəns fɹʌm ɐn ˈɜɹli ˈAʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "One of his favorite books was The Encyclopedia for Children and Teenagers. He learned a lot about space from it.",
+   "key": "8f9a6acb",
+   "text": "One of his favorite books was The Encyclopedia for Children and Teenagers. He learned a lot about space from it.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/8f9a6acb.opus",
+   "ps": "wˈʌn ʌv hɪz fˈAvəɹət bˈʊks wʌz ði ɪnsˌIkləpˈidiə fɔɹ ʧˈɪldɹᵊn ænd tˈinˌAʤəɹz . hˌi lˈɜɹnd ɐ lˈɑt əbˈWt spˈAs fɹʌm ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In 2003, Yang Liwei became the first Chinese man to travel into space.",
+   "key": "12a247be",
+   "text": "In 2003, Yang Liwei became the first Chinese man to travel into space.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/12a247be.opus",
+   "ps": "ɪn tˈu θˈWzᵊnd θɹˈi , jˈɑŋ lˌiwˈA bəkˈAm ðə fˈɜɹst ʧˌInˈiz mˈæn tə tɹˈævᵊl ˈɪntu spˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Gui was excited about the news. And he dreamed of going into space himself one day.",
+   "key": "ef19ef8f",
+   "text": "Gui was excited about the news. And he dreamed of going into space himself one day.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/ef19ef8f.opus",
+   "ps": "ɡwˈA wʌz ɪksˈITᵻd əbˈWt ðə nˈuz . ˌænd hi dɹˈimd ʌv ɡˈOɪŋ ˈɪntu spˈAs hɪmsˈɛlf wˈʌn dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "With this dream in mind, Gui studied harder.",
+   "key": "c125577c",
+   "text": "With this dream in mind, Gui studied harder.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/c125577c.opus",
+   "ps": "wˌɪð ðɪs dɹˈim ɪn mˈInd , ɡwˈA stˈʌdid hˈɑɹdəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Two years later, he entered Beihang University to study space science successfully.",
+   "key": "6fef25f0",
+   "text": "Two years later, he entered Beihang University to study space science successfully.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/6fef25f0.opus",
+   "ps": "tˈu jˈɪɹz lˈATəɹ , hi ˈɛntəɹd bˌAhˈɑŋ jˌunəvˈɜɹsəTi tə stˈʌdi spˈAs sˈIəns səksˈɛsfəli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "His strong wish to explore the unknown pushed him to keep moving forward.",
+   "key": "43be2dea",
+   "text": "His strong wish to explore the unknown pushed him to keep moving forward.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/43be2dea.opus",
+   "ps": "hˌɪz stɹˈɔŋ wˈɪʃ tʊ ɪksplˈɔɹ ði ˌʌnnˈOn pˈʊʃt hˌɪm tə kˈip mˈuvɪŋ fˈɔɹwəɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In 2017, at the age of 31, he became one of the youngest space science professors.",
+   "key": "5b3d726e",
+   "text": "In 2017, at the age of 31, he became one of the youngest space science professors.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/5b3d726e.opus",
+   "ps": "ɪn twˈɛnti sˌɛvəntˈin , æt ði ˈAʤ ʌv θˈɜɹTi wˈʌn , hi bəkˈAm wˈʌn ʌv ðə jˈʌŋɡᵻst spˈAs sˈIəns pɹəfˈɛsəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Gui never forgot his dream of going into space.",
+   "key": "75cf166b",
+   "text": "Gui never forgot his dream of going into space.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/75cf166b.opus",
+   "ps": "ɡwˈA nˈɛvəɹ fəɹɡˈɑt hɪz dɹˈim ʌv ɡˈOɪŋ ˈɪntu spˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When China opened its astronaut recruitment (招募) to college researchers in 2018, Gui signed up without thinking too much.",
+   "key": "9c46aae8",
+   "text": "When China opened its astronaut recruitment to college researchers in 2018, Gui signed up without thinking too much.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/9c46aae8.opus",
+   "ps": "wˌɛn ʧˈInə ˈOpᵊnd ɪts ˈæstɹənˌɔt ɹəkɹˈutmᵊnt tə kˈɑlɪʤ ɹəsˈɜɹʧəɹz ɪn twˈɛnti ˌAtˈin , ɡwˈA sˈInd ˌʌp wɪðˈWt θˈɪŋkɪŋ tˈu mˈʌʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The training was hard, but nothing could stop him from following his lifelong dream.",
+   "key": "b2d23ec9",
+   "text": "The training was hard, but nothing could stop him from following his lifelong dream.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/b2d23ec9.opus",
+   "ps": "ðə tɹˈAnɪŋ wʌz hˈɑɹd , bˌʌt nˈʌθɪŋ kʊd stˈɑp hˌɪm fɹʌm fˈɑlOɪŋ hɪz lˈIflˌɔŋ dɹˈim ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Are you interested in the unknown?",
+   "key": "2b0ef5d6",
+   "text": "Are you interested in the unknown?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/2b0ef5d6.opus",
+   "ps": "ˌɑɹ ju ˈɪntɹəstᵻd ɪn ði ˌʌnnˈOn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Maybe one day, you will be watching your friends from high above!",
+   "key": "1773b58c",
+   "text": "Maybe one day, you will be watching your friends from high above!",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/1773b58c.opus",
+   "ps": "mˈAbi wˈʌn dˈA , ju wɪl bi wˈɑʧɪŋ jʊɹ fɹˈɛndz fɹʌm hˈI əbˈʌv !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A talk with my mother",
+   "key": "3dbf3e5b",
+   "text": "A talk with my mother.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/3dbf3e5b.opus",
+   "ps": "ɐ tˈɔk wɪð mI mˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Communication is an important bridge between people.",
+   "key": "13eda7d4",
+   "text": "Communication is an important bridge between people.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/13eda7d4.opus",
+   "ps": "kəmjˌunəkˈAʃən ɪz ɐn ɪmpˈɔɹtᵊnt bɹˈɪʤ bətwˈin pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Last month, I had a meaningful talk with my mother that changed me a lot.",
+   "key": "b2fec0ca",
+   "text": "Last month, I had a meaningful talk with my mother that changed me a lot.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/b2fec0ca.opus",
+   "ps": "lˈæst mˈʌnθ , ˌI hæd ɐ mˈinɪŋfᵊl tˈɔk wɪð mI mˈʌðəɹ ðæt ʧˈAnʤd mˌi ɐ lˈɑt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After doing poorly in a math exam, I felt upset and worried about letting my parents down.",
+   "key": "b328cb91",
+   "text": "After doing poorly in a math exam, I felt upset and worried about letting my parents down.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/b328cb91.opus",
+   "ps": "ˈæftəɹ dˈuɪŋ pˈʊɹli ɪn ɐ mˈæθ ɪɡzˈæm , ˌI fˈɛlt ˌʌpsˈɛt ænd wˈɜɹid əbˈWt lˈɛTɪŋ mI pˈɛɹᵊnts dˌWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Noticing my silence, my mother invited me to walk in the park after dinner.",
+   "key": "e1d2aef9",
+   "text": "Noticing my silence, my mother invited me to walk in the park after dinner.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/e1d2aef9.opus",
+   "ps": "nˈOTɪsɪŋ mI sˈIləns , mI mˈʌðəɹ ɪnvˈITᵻd mˌi tə wˈɔk ɪn ðə pˈɑɹk ˈæftəɹ dˈɪnəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Walking side by side, we talked calmly and honestly about my pressure.",
+   "key": "0497634d",
+   "text": "Walking side by side, we talked calmly and honestly about my pressure.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/0497634d.opus",
+   "ps": "wˈɔkɪŋ sˈId bI sˈId , wi tˈɔkt kˈɑmli ænd ˈɑnəstli əbˈWt mI pɹˈɛʃəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Instead of blaming me, she listened patiently and shared how she once overcame difficulties.",
+   "key": "f3ab7f6e",
+   "text": "Instead of blaming me, she listened patiently and shared how she once overcame difficulties.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/f3ab7f6e.opus",
+   "ps": "ɪnstˈɛd ʌv blˈAmɪŋ mˌi , ʃi lˈɪsᵊnd pˈAʃᵊntli ænd ʃˈɛɹd hˌW ʃi wˈʌns ˌOvəɹkˈAm dˈɪfəkəltiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "That heart-to-heart talk lifted a heavy weight off my shoulders.",
+   "key": "b0268a7d",
+   "text": "That heart-to-heart talk lifted a heavy weight off my shoulders.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/b0268a7d.opus",
+   "ps": "ðˈæt hˌɑɹttəhˈɑɹt tˈɔk lˈɪftᵻd ɐ hˈɛvi wˈAt ˈɔf mI ʃˈOldəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It taught me to face failure bravely and showed me that open communication always brings understanding, love and strength.",
+   "key": "827d5286",
+   "text": "It taught me to face failure bravely and showed me that open communication always brings understanding, love and strength.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/827d5286.opus",
+   "ps": "ˌɪt tˈɔt mˌi tə fˈAs fˈAljəɹ bɹˈAvli ænd ʃˈOd mˌi ðæt ˈOpᵊn kəmjˌunəkˈAʃən ˈɔlwˌAz bɹˈɪŋz ˌʌndəɹstˈændɪŋ , lˈʌv ænd stɹˈɛŋθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They both have long hair.",
+   "key": "634e7d6c",
+   "text": "They both have long hair.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/634e7d6c.opus",
+   "ps": "ðˌA bˈOθ hæv lˈɔŋ hˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Both of them have long hair.",
+   "key": "95e00a61",
+   "text": "Both of them have long hair.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/95e00a61.opus",
+   "ps": "bˈOθ ʌv ðˌɛm hæv lˈɔŋ hˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They have long hair in common.",
+   "key": "80f34d1d",
+   "text": "They have long hair in common.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/80f34d1d.opus",
+   "ps": "ðˌA hæv lˈɔŋ hˈɛɹ ɪn kˈɑmən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They have long hair.",
+   "key": "1850f595",
+   "text": "They have long hair.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/1850f595.opus",
+   "ps": "ðˌA hæv lˈɔŋ hˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Is Judy's bag cheaper than Angela's?",
+   "key": "7e0cbddb",
+   "text": "Is Judy's bag cheaper than Angela's?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/7e0cbddb.opus",
+   "ps": "ˌɪz ʤˈudiz bˈæɡ ʧˈipəɹ ðən ˈænʤələz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Is Judy's bag cheaper than Angela's bag?",
+   "key": "0d885fa9",
+   "text": "Is Judy's bag cheaper than Angela's bag?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/0d885fa9.opus",
+   "ps": "ˌɪz ʤˈudiz bˈæɡ ʧˈipəɹ ðən ˈænʤələz bˈæɡ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "How heavy is the bag of rice?",
+   "key": "3fefa8ae",
+   "text": "How heavy is the bag of rice?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/3fefa8ae.opus",
+   "ps": "hˌW hˈɛvi ɪz ðə bˈæɡ ʌv ɹˈIs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "How heavy is this bag of rice?",
+   "key": "4b660547",
+   "text": "How heavy is this bag of rice?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/4b660547.opus",
+   "ps": "hˌW hˈɛvi ɪz ðɪs bˈæɡ ʌv ɹˈIs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "How heavy is that bag of rice?",
+   "key": "978e7f40",
+   "text": "How heavy is that bag of rice?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/978e7f40.opus",
+   "ps": "hˌW hˈɛvi ɪz ðˈæt bˈæɡ ʌv ɹˈIs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He was posting a letter.",
+   "key": "74e5c0b4",
+   "text": "He was posting a letter.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/74e5c0b4.opus",
+   "ps": "hˌi wʌz pˈOstɪŋ ɐ lˈɛTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Don't drop litter.",
+   "key": "b9a95dbc",
+   "text": "Don't drop litter.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/b9a95dbc.opus",
+   "ps": "dˈOnt dɹˈɑp lˈɪTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Don't drop litter, please.",
+   "key": "f3ffe32a",
+   "text": "Don't drop litter, please.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2024/f3ffe32a.opus",
+   "ps": "dˈOnt dɹˈɑp lˈɪTəɹ , plˈiz ."
+  }
+ ]
+}
