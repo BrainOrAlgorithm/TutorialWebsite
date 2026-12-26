@@ -1,0 +1,61 @@
+{
+"id": "jn-8-eng-b-tianqiao-fin-2024",
+"clips": [
+{
+"kind": "s",
+"key": "950dea28",
+"text": "I'm Mei Xiang, a panda mother.",
+"ps": "ˌIm mˈA ʃjˈɑŋ , ɐ pˈændə mˈʌðəɹ .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"I'm Meixiang, a panda mother."
+],
+"said": "aɪ m eɪ ʃ j ɔ ŋ ɐ p æ n d ə m ʌ ð ɚ",
+"diff": [],
+"weak": 4.0,
+"bad": [],
+"dur": 2.0,
+"peak": -5.5,
+"level": -22.1,
+"head": -62.2,
+"tail": -85.2,
+"floor": -100.8,
+"pause": 0.13,
+"click": 15.3,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "1be0f842",
+"text": "Whenever the borrower finishes reading, he or she needs to put the books back into the bag, turn the address card around and put it into a postbox so that the books can be returned to the library.",
+"ps": "wənˈɛvəɹ ðə bˈɑɹOəɹ fˈɪnəʃᵻz ɹˈidɪŋ , hi ɔɹ ʃi nˈidz tə pˌʊt ðə bˈʊks bˈæk ˈɪntu ðə bˈæɡ , tˈɜɹn ði ədɹˈɛs kˈɑɹd əɹˈWnd ænd pˌʊt ɪt ˈɪntu ɐ pˈOstbˌɑks sˌO ðæt ðə bˈʊks kæn bi ɹətˈɜɹnd tə ðə lˈIbɹˌɛɹi .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Whenever the borrower finishes reading, he or she needs to put the books back into the bag, turn the address card around and put it into a post box so that the books can be returned to the library."
+],
+"said": "w ɛ n ɛ v ɚ ð ə b ɑːɹ t w ɚ f ɪ n ɪ ʃ ᵻ z ɹ iː d ɪ ŋ h iː ɔːɹ ʃ iː n iː d z t ə p ʊ t ð ə b ʊ k s b æ k ɪ n t ə ð ə b æ ɡ t ɜː n ð ɪ ɐ d ɹ ɛ s k ɑːɹ d ɐ ɹ aʊ n d æ n d p ʊ ɾ ɪ ɾ ɪ n t uː ɐ p oʊ s t b ɑː k s s oʊ ð æ ð ə b ʊ k s k æ n b iː ɹ ᵻ t ɜː n d t ə ð ə l aɪ b ɹ ɛ ɹ i",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 11.11,
+"peak": -5.8,
+"level": -21.9,
+"head": -60.4,
+"tail": -85.0,
+"floor": -85.1,
+"pause": 0.43,
+"click": 27.9,
+"blip": 0
+}
+],
+"alt": {
+"s:950dea28": 30,
+"s:1be0f842": 28
+}
+}
