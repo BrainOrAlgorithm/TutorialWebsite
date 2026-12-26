@@ -1,0 +1,17 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1334.77it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 29970.42it/s]
+jn-8-eng-b-lixia-fin-2025: 194 clips, 183 pass at once
+  seed 1: 11 tried, 1 now pass
+  seed 2: 10 tried, 0 now pass
+  seed 3: 10 tried, 0 now pass
+  seed 4: 3 tried, 0 now pass
+  seed 5: 3 tried, 0 now pass
+  seed 6: 3 tried, 0 now pass
+  seed 7: 3 tried, 0 now pass
+  seed 8: 3 tried, 0 now pass
+  seed L0: 3 tried, 1 now pass
+  seed L1: 1 tried, 0 now pass
+  seed L2: 1 tried, 0 now pass
+  seed L3: 1 tried, 0 now pass
+LISTEN jn-8-eng-b-lixia-fin-2025: clips 194 first 183 other seed 5 left 1
+LEFT s 01426900 | Simon: Neither of them. This year I want to do something different. | Simon, neither of them. This year I want to do something different. | s aɪ m ə n n aɪ ð ɚ ɹ ʌ v ð ɛ m ð ɪ s j ɪɹ ɹ aɪ w ʌ n t ə d uː s ʌ m θ ɪ ŋ d ɪ f ɹ ə n t | [('nˈiðəɹ', 1, 'i', 'aɪ', -6.5)] 0.0 []

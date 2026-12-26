@@ -1,0 +1,1766 @@
+{
+ "id": "jn-8-eng-b-lixia-fin-2025",
+ "unknown": [
+  "Emily=ˈɛmᵻli",
+  "Herzing=hˈɜɹzɪŋ",
+  "Kylie's=kˈIliz",
+  "Kylie=kˈIli",
+  "Lapinski=læpˈɪnski",
+  "Nairn=nˈɛɹn",
+  "Nicola=nˈɪkələ",
+  "Penfold=pˈɛnfOld",
+  "Simon=sˈImən",
+  "Strangeworlds=stɹˈAnʤjuˌɜɹldz",
+  "Wakling=wˈæklɪŋ",
+  "Wilbur=wˈɪlbɜɹ",
+  "www=dˌʌbᵊljˌudˌʌbᵊljˌudˈʌbᵊljˌu"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Where the World Turns Wild: a search in the beauty and danger of nature",
+   "key": "d517e4da",
+   "text": "Where the World Turns Wild: a search in the beauty and danger of nature.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/d517e4da.opus",
+   "ps": "wˌɛɹ ðə wˈɜɹld tˈɜɹnz wˈIld : ɐ sˈɜɹʧ ɪn ðə bjˈuTi ænd dˈAnʤəɹ ʌv nˈAʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "352 pages",
+   "key": "7dade755",
+   "text": "352 pages.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/7dade755.opus",
+   "ps": "θɹˈi hˈʌndɹəd fˈɪfti tˈu pˈAʤᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Writer: Nicola Penfold",
+   "key": "c1650924",
+   "text": "Writer: Nicola Penfold.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/c1650924.opus",
+   "ps": "ɹˈITəɹ : nˈɪkələ pˈɛnfOld ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Little girl Juniper lives in a walled city and nature has been destroyed because of a deadly illness.",
+   "key": "08e467b5",
+   "text": "Little girl Juniper lives in a walled city and nature has been destroyed because of a deadly illness.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/08e467b5.opus",
+   "ps": "lˈɪTᵊl ɡˈɜɹl ʤˈunəpəɹ lˈɪvz ɪn ɐ wˈɔld sˈɪTi ænd nˈAʧəɹ hæz bɪn dəstɹˈYd bəkˈʌz ʌv ɐ dˈɛdli ˈɪlnəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "While most people seem happy to live there, Juniper and Bear have often dreamed of running away from the city to where their mother is.",
+   "key": "0e2d9ee0",
+   "text": "While most people seem happy to live there, Juniper and Bear have often dreamed of running away from the city to where their mother is.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/0e2d9ee0.opus",
+   "ps": "wˌIl mˈOst pˈipᵊl sˈim hˈæpi tə lˈɪv ðˈɛɹ , ʤˈunəpəɹ ænd bˈɛɹ hæv ˈɔfᵊn dɹˈimd ʌv ɹˈʌnɪŋ əwˈA fɹʌm ðə sˈɪTi tə wˌɛɹ ðɛɹ mˈʌðəɹ ɪz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "So they go on a journey into the wild...",
+   "key": "dc9bc09e",
+   "text": "So they go on a journey into the wild...",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/dc9bc09e.opus",
+   "ps": "sˌO ðA ɡˌO ˌɔn ɐ ʤˈɜɹni ˈɪntu ðə wˈIld . . ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The Strangeworlds Travel Agency: a magical adventure (冒险) in unknown worlds",
+   "key": "7ce91736",
+   "text": "The Strangeworlds Travel Agency: a magical adventure in unknown worlds.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/7ce91736.opus",
+   "ps": "ðə stɹˈAnʤjuˌɜɹldz tɹˈævᵊl ˈAʤənsi : ɐ mˈæʤəkəl ədvˈɛnʧəɹ ɪn ˌʌnnˈOn wˈɜɹldz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "384 pages",
+   "key": "f8baaae6",
+   "text": "384 pages.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/f8baaae6.opus",
+   "ps": "θɹˈi hˈʌndɹəd ˈATi fˈɔɹ pˈAʤᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Writer: L. D. Lapinski",
+   "key": "6006a0d3",
+   "text": "Writer: L. D. Lapinski.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/6006a0d3.opus",
+   "ps": "ɹˈITəɹ : ˈɛl dˈi læpˈɪnski ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When 12-year-old Flick gets into an old shop, she finds a fantastic secret (秘密): there are hundreds of other worlds that just step away from ours.",
+   "key": "66535d82",
+   "text": "When 12-year-old Flick gets into an old shop, she finds a fantastic secret: there are hundreds of other worlds that just step away from ours.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/66535d82.opus",
+   "ps": "wˌɛn twˈɛlv jˈɪɹ ˈOld flˈɪk ɡɛts ˈɪntu ɐn ˈOld ʃˈɑp , ʃi fˈIndz ɐ fæntˈæstɪk sˈikɹət : ðɛɹ ɑɹ hˈʌndɹədz ʌv ˈʌðəɹ wˈɜɹldz ðæt ʤˈʌst stˈɛp əwˈA fɹʌm ˈWəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "With the owner Jonathan, she jumps into the right boxes to visit the different worlds...",
+   "key": "f6c093b2",
+   "text": "With the owner Jonathan, she jumps into the right boxes to visit the different worlds...",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/f6c093b2.opus",
+   "ps": "wˌɪð ði ˈOnəɹ ʤˈɑnəθən , ʃi ʤˈʌmps ˈɪntu ðə ɹˈIt bˈɑksᵻz tə vˈɪzət ðə dˈɪfəɹənt wˈɜɹldz . . ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Cloudburst: the first book in the Jack Courtney series",
+   "key": "d3edba0d",
+   "text": "Cloudburst: the first book in the Jack Courtney series.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/d3edba0d.opus",
+   "ps": "klˈWdbˌɜɹst : ðə fˈɜɹst bˈʊk ɪn ðə ʤˈæk kˈɔɹtni sˈɪɹiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "400 pages",
+   "key": "3944ad03",
+   "text": "400 pages.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/3944ad03.opus",
+   "ps": "fˈɔɹ hˈʌndɹəd pˈAʤᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Writer: Wilbur Smith, Chris Wakling",
+   "key": "35dc1ba8",
+   "text": "Writer: Wilbur Smith, Chris Wakling.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/35dc1ba8.opus",
+   "ps": "ɹˈITəɹ : wˈɪlbɜɹ smˈɪθ , kɹˈɪs wˈæklɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This summer, Jack is going to Africa for an animal meeting with his parents.",
+   "key": "15c70f2e",
+   "text": "This summer, Jack is going to Africa for an animal meeting with his parents.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/15c70f2e.opus",
+   "ps": "ðˌɪs sˈʌməɹ , ʤˈæk ɪz ɡˈOɪŋ tʊ ˈæfɹəkə fɔɹ ɐn ˈænəmᵊl mˈiTɪŋ wɪð hɪz pˈɛɹᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Things go wrong when they are missing in the rainforest.",
+   "key": "0ec7fb1a",
+   "text": "Things go wrong when they are missing in the rainforest.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/0ec7fb1a.opus",
+   "ps": "θˈɪŋz ɡˌO ɹˈɔŋ wˌɛn ðA ɑɹ mˈɪsɪŋ ɪn ðə ɹˈAnfˌɔɹəst ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "And 14-year-old Jack, together with two friends, needs to find out what has happened to save his parents...",
+   "key": "f308a622",
+   "text": "And 14-year-old Jack, together with two friends, needs to find out what has happened to save his parents...",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/f308a622.opus",
+   "ps": "ˌænd fˌɔɹtˈin jˈɪɹ ˈOld ʤˈæk , təɡˈɛðəɹ wɪð tˈu fɹˈɛndz , nˈidz tə fˈInd ˈWt wˌʌt hæz hˈæpənd tə sˈAv hɪz pˈɛɹᵊnts . . ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The Sea House: a magical story of hope",
+   "key": "4d803a6a",
+   "text": "The Sea House: a magical story of hope.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/4d803a6a.opus",
+   "ps": "ðə sˈi hˈWs : ɐ mˈæʤəkəl stˈɔɹi ʌv hˈOp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "114 pages",
+   "key": "fc0b08d9",
+   "text": "114 pages.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/fc0b08d9.opus",
+   "ps": "wˈʌn hˈʌndɹəd fˌɔɹtˈin pˈAʤᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Writer: Lucy Owen",
+   "key": "f18bd9a8",
+   "text": "Writer: Lucy Owen.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/f18bd9a8.opus",
+   "ps": "ɹˈITəɹ : lˈusi ˈOɪn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Coral, aged 9, cries so much that one night she fills her house with tears and wakes to find a magical underwater world with exciting sea lives, right inside her own home!",
+   "key": "ab50a446",
+   "text": "Coral, aged 9, cries so much that one night she fills her house with tears and wakes to find a magical underwater world with exciting sea lives, right inside her own home!",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/ab50a446.opus",
+   "ps": "kˈɔɹəl , ˈAʤd nˈIn , kɹˈIz sˌO mˈʌʧ ðæt wˈʌn nˈIt ʃi fˈɪlz hɜɹ hˈWs wɪð tˈɪɹz ænd wˈAks tə fˈInd ɐ mˈæʤəkəl ˌʌndəɹwˈɔTəɹ wˈɜɹld wɪð ɪksˈITɪŋ sˈi lˈIvz , ɹˈIt ɪnsˈId hɜɹ ˈOn hˈOm !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But some are scary too.",
+   "key": "49feefb2",
+   "text": "But some are scary too.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/49feefb2.opus",
+   "ps": "bˌʌt sˌʌm ɑɹ skˈɛɹi tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Coral needs to be brave...",
+   "key": "95ad47af",
+   "text": "Coral needs to be brave...",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/95ad47af.opus",
+   "ps": "kˈɔɹəl nˈidz tə bi bɹˈAv . . ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For more information, please click https://www.readingzone.com.",
+   "key": "126bd94e",
+   "text": "For more information, please click www dot reading zone dot com.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/126bd94e.opus",
+   "ps": "fˌɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən , plˈiz klˈɪk dˌʌbᵊljˌudˌʌbᵊljˌudˈʌbᵊljˌu dˈɑt ɹˈidɪŋ zˈOn dˈɑt kˈɑm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dean's First Antique Journey",
+   "key": "5b7fdfb4",
+   "text": "Dean's First Antique Journey.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/5b7fdfb4.opus",
+   "ps": "dˈinz fˈɜɹst æntˈik ʤˈɜɹni ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dean recently fell in love with antiques (古董).",
+   "key": "8eaec3f0",
+   "text": "Dean recently fell in love with antiques.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/8eaec3f0.opus",
+   "ps": "dˈin ɹˈisᵊntli fˈɛl ɪn lˈʌv wɪð æntˈiks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Maybe it's because of all kinds of TV antique shows, or maybe it's because someone sold an ancient vase (花瓶) for 100,000 dollars.",
+   "key": "23b5bd56",
+   "text": "Maybe it's because of all kinds of TV antique shows, or maybe it's because someone sold an ancient vase for 100,000 dollars.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/23b5bd56.opus",
+   "ps": "mˈAbi ɪts bəkˈʌz ʌv ˈɔl kˈIndz ʌv tˌivˈi æntˈik ʃˈOz , ɔɹ mˈAbi ɪts bəkˈʌz sˈʌmwˌʌn sˈOld ɐn ˈAnʧənt vˈAs fɔɹ wˈʌn hˈʌndɹəd θˈWzᵊnd dˈɑləɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "No matter what, Dean became crazy about the idea of becoming a real collector.",
+   "key": "02c765fd",
+   "text": "No matter what, Dean became crazy about the idea of becoming a real collector.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/02c765fd.opus",
+   "ps": "nˈO mˈæTəɹ wˌʌt , dˈin bəkˈAm kɹˈAzi əbˈWt ði Idˈiə ʌv bəkˈʌmɪŋ ɐ ɹˈiᵊl kəlˈɛktəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "So, starting one Saturday, he decided to visit a small town along Highway 117.",
+   "key": "23cfea40",
+   "text": "So, starting one Saturday, he decided to visit a small town along Highway 117.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/23cfea40.opus",
+   "ps": "sˌO , stˈɑɹTɪŋ wˈʌn sˈæTəɹdˌA , hi dəsˈIdᵻd tə vˈɪzət ɐ smˈɔl tˈWn əlˈɔŋ hˈIwˌA wˈʌn hˈʌndɹəd sˌɛvəntˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He stopped whenever he saw a sign that said ANTIQUES.",
+   "key": "15391145",
+   "text": "He stopped whenever he saw a sign that said ANTIQUES.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/15391145.opus",
+   "ps": "hˌi stˈɑpt wənˈɛvəɹ hi sˈɔ ɐ sˈIn ðæt sˈɛd æntˈiks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dean was excited as he searched for the treasure he felt he was sure to find.",
+   "key": "87e9669e",
+   "text": "Dean was excited as he searched for the treasure he felt he was sure to find.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/87e9669e.opus",
+   "ps": "dˈin wʌz ɪksˈITᵻd æz hi sˈɜɹʧt fɔɹ ðə tɹˈɛʒəɹ hi fˈɛlt hi wʌz ʃˈʊɹ tə fˈInd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There were so many old objects—European artworks, Chinese paintings, teapots and even some Indian vases.",
+   "key": "c5e4c29e",
+   "text": "There were so many old objects, European artworks, Chinese paintings, teapots and even some Indian vases.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/c5e4c29e.opus",
+   "ps": "ðˌɛɹ wɜɹ sˌO mˈɛni ˈOld ˈɑbʤəkts , jˌʊɹəpˈiən ˈɑɹtwˌɜɹks , ʧˌInˈiz pˈAntɪŋz , tˈipˌɑts ænd ˈivən sˌʌm ˈɪndiən vˈAsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He didn't know which to pick.",
+   "key": "139ab9fa",
+   "text": "He didn't know which to pick.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/139ab9fa.opus",
+   "ps": "hˌi dˈɪdᵊnt nˈO wˌɪʧ tə pˈɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "As a new collector, he was interested in all of them.",
+   "key": "106c2475",
+   "text": "As a new collector, he was interested in all of them.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/106c2475.opus",
+   "ps": "ˌæz ɐ nˈu kəlˈɛktəɹ , hi wʌz ˈɪntɹəstᵻd ɪn ˈɔl ʌv ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Finally, he bought an Indian vase, a Chinese tea set, a European painting and some Canadian coins.",
+   "key": "f5ea446d",
+   "text": "Finally, he bought an Indian vase, a Chinese tea set, a European painting and some Canadian coins.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/f5ea446d.opus",
+   "ps": "fˈInᵊli , hi bˈɔt ɐn ˈɪndiən vˈAs , ɐ ʧˌInˈiz tˈi sˈɛt , ɐ jˌʊɹəpˈiən pˈAntɪŋ ænd sˌʌm kənˈAdiən kˈYnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "As soon as he got them, he couldn't wait to invite his friends to share the joy of his collection.",
+   "key": "f67a5968",
+   "text": "As soon as he got them, he couldn't wait to invite his friends to share the joy of his collection.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/f67a5968.opus",
+   "ps": "ˌæz sˈun æz hi ɡɑt ðˌɛm , hi kˌʊdᵊnt wˈAt tʊ ɪnvˈIt hɪz fɹˈɛndz tə ʃˈɛɹ ðə ʤˈY ʌv hɪz kəlˈɛkʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Among his friends, one had been collecting antiques for years.",
+   "key": "509c384c",
+   "text": "Among his friends, one had been collecting antiques for years.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/509c384c.opus",
+   "ps": "əmˈʌŋ hɪz fɹˈɛndz , wˈʌn hæd bɪn kəlˈɛktɪŋ æntˈiks fɔɹ jˈɪɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When he looked at Dean's treasures, he laughed and told Dean that five out of six of his objects were new. They were not antiques!",
+   "key": "7a6d8165",
+   "text": "When he looked at Dean's treasures, he laughed and told Dean that five out of six of his objects were new. They were not antiques!",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/7a6d8165.opus",
+   "ps": "wˌɛn hi lˈʊkt æt dˈinz tɹˈɛʒəɹz , hi lˈæft ænd tˈOld dˈin ðæt fˈIv ˈWt ʌv sˈɪks ʌv hɪz ˈɑbʤəkts wɜɹ nˈu . ðˌA wɜɹ nˌɑt æntˈiks !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He then said that a collector must have knowledge (知识) of history, art, and much more.",
+   "key": "c4a717b2",
+   "text": "He then said that a collector must have knowledge of history, art, and much more.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/c4a717b2.opus",
+   "ps": "hˌi ðˈɛn sˈɛd ðæt ɐ kəlˈɛktəɹ mˈʌst hæv nˈɑləʤ ʌv hˈɪstəɹi , ˈɑɹt , ænd mˈʌʧ mˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It's the right knowledge and a pair of bright eyes that make one an antique collector.",
+   "key": "be42a122",
+   "text": "It's the right knowledge and a pair of bright eyes that make one an antique collector.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/be42a122.opus",
+   "ps": "ˌɪts ðə ɹˈIt nˈɑləʤ ænd ɐ pˈɛɹ ʌv bɹˈIt ˈIz ðæt mˌAk wˈʌn ɐn æntˈik kəlˈɛktəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Moreover, each piece has a story behind it.",
+   "key": "3e1a1af8",
+   "text": "Moreover, each piece has a story behind it.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/3e1a1af8.opus",
+   "ps": "mɔɹˈOvəɹ , ˈiʧ pˈis hæz ɐ stˈɔɹi bəhˈInd ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It's never like the experience of shopping at a mall.",
+   "key": "cbd8472b",
+   "text": "It's never like the experience of shopping at a mall.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/cbd8472b.opus",
+   "ps": "ˌɪts nˈɛvəɹ lˈIk ði ɪkspˈɪɹiəns ʌv ʃˈɑpɪŋ æt ɐ mˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dean was a bit upset when he heard the words.",
+   "key": "345a06c0",
+   "text": "Dean was a bit upset when he heard the words.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/345a06c0.opus",
+   "ps": "dˈin wʌz ɐ bˈɪt ˌʌpsˈɛt wˌɛn hi hˈɜɹd ðə wˈɜɹdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He made up his mind to learn more and continue his journey.",
+   "key": "f50e59d4",
+   "text": "He made up his mind to learn more and continue his journey.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/f50e59d4.opus",
+   "ps": "hˌi mˌAd ˌʌp hɪz mˈInd tə lˈɜɹn mˈɔɹ ænd kəntˈɪnju hɪz ʤˈɜɹni ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He still hopes to find an amazing piece one day.",
+   "key": "83835871",
+   "text": "He still hopes to find an amazing piece one day.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/83835871.opus",
+   "ps": "hˌi stˈɪl hˈOps tə fˈInd ɐn əmˈAzɪŋ pˈis wˈʌn dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Kylie, the Dolphin Who Speaks Like Porpoises",
+   "key": "9c42fc72",
+   "text": "Kylie, the Dolphin Who Speaks Like Porpoises.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/9c42fc72.opus",
+   "ps": "kˈIli , ðə dˈɑlfən hˌu spˈiks lˈIk pˈɔɹpəsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "On the west seaside of Scotland, there's a special place called the Firth of Clyde.",
+   "key": "ec2ce3e9",
+   "text": "On the west seaside of Scotland, there's a special place called the Firth of Clyde.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/ec2ce3e9.opus",
+   "ps": "ˌɔn ðə wˈɛst sˈisˌId ʌv skˈɑtlənd , ðɛɹz ɐ spˈɛʃᵊl plˈAs kˈɔld ðə fˈɜɹθ ʌv klˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It's a large, beautiful home to thousands of porpoises (鼠海豚).",
+   "key": "0f0c1420",
+   "text": "It's a large, beautiful home to thousands of porpoises.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/0f0c1420.opus",
+   "ps": "ˌɪts ɐ lˈɑɹʤ , bjˈuTəfəl hˈOm tə θˈWzᵊndz ʌv pˈɔɹpəsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Among them lives a dolphin named Kylie.",
+   "key": "da67df32",
+   "text": "Among them lives a dolphin named Kylie.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/da67df32.opus",
+   "ps": "əmˈʌŋ ðˌɛm lˈɪvz ɐ dˈɑlfən nˈAmd kˈIli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For as long as 14 years, people haven't seen Kylie swimming with other common dolphins.",
+   "key": "308f4a95",
+   "text": "For as long as 14 years, people haven't seen Kylie swimming with other common dolphins.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/308f4a95.opus",
+   "ps": "fˌɔɹ æz lˈɔŋ æz fˌɔɹtˈin jˈɪɹz , pˈipᵊl hˈævᵊnt sˈin kˈIli swˈɪmɪŋ wɪð ˈʌðəɹ kˈɑmən dˈɑlfənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But she's not alone at all.",
+   "key": "c657ca2e",
+   "text": "But she's not alone at all.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/c657ca2e.opus",
+   "ps": "bˌʌt ʃiz nˌɑt əlˈOn æt ˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "On clear days, visitors near the water are lucky enough to see Kylie playing with porpoises.",
+   "key": "d1c5f009",
+   "text": "On clear days, visitors near the water are lucky enough to see Kylie playing with porpoises.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/d1c5f009.opus",
+   "ps": "ˌɔn klˈɪɹ dˈAz , vˈɪzəTəɹz nˌɪɹ ðə wˈɔTəɹ ɑɹ lˈʌki ɪnˈʌf tə sˈi kˈIli plˈAɪŋ wɪð pˈɔɹpəsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "These porpoises are much smaller, about two-thirds the size of Kylie.",
+   "key": "4ef75a16",
+   "text": "These porpoises are much smaller, about two-thirds the size of Kylie.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/4ef75a16.opus",
+   "ps": "ðˌiz pˈɔɹpəsᵻz ɑɹ mˈʌʧ smˈɔləɹ , əbˈWt tˌuθˈɜɹdz ðə sˈIz ʌv kˈIli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "New research brings us surprising findings.",
+   "key": "b3c9d95f",
+   "text": "New research brings us surprising findings.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/b3c9d95f.opus",
+   "ps": "nˈu ɹˈisˌɜɹʧ bɹˈɪŋz ˌʌs səɹpɹˈIzɪŋ fˈIndɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It turns out that Kylie's relation with porpoises is closer than scientists ever imagined.",
+   "key": "93b8f145",
+   "text": "It turns out that Kylie's relation with porpoises is closer than scientists ever imagined.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/93b8f145.opus",
+   "ps": "ˌɪt tˈɜɹnz ˈWt ðæt kˈIliz ɹəlˈAʃən wɪð pˈɔɹpəsᵻz ɪz klˈOsəɹ ðən sˈIəntɪsts ˈɛvəɹ ɪmˈæʤᵊnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Usually, common dolphins can make many different sounds, like clicks (咔嗒声) and whistles (吹口哨).",
+   "key": "39413740",
+   "text": "Usually, common dolphins can make many different sounds, like clicks and whistles.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/39413740.opus",
+   "ps": "jˈuʒəwəli , kˈɑmən dˈɑlfənz kæn mˌAk mˈɛni dˈɪfəɹənt sˈWndz , lˈIk klˈɪks ænd wˈɪsᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, Kylie is different—she never whistles.",
+   "key": "bd760aeb",
+   "text": "However, Kylie is different, she never whistles.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/bd760aeb.opus",
+   "ps": "hWˈɛvəɹ , kˈIli ɪz dˈɪfəɹənt , ʃi nˈɛvəɹ wˈɪsᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Instead, she \"talks\" just like porpoises, using short, high clicks to communicate.",
+   "key": "952bd988",
+   "text": "Instead, she \"talks\" just like porpoises, using short, high clicks to communicate.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/952bd988.opus",
+   "ps": "ɪnstˈɛd , ʃi “ tˈɔks ” ʤˈʌst lˈIk pˈɔɹpəsᵻz , jˈuzɪŋ ʃˈɔɹt , hˈI klˈɪks tə kəmjˈunəkˌAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dolphin expert Denise Herzing said, \"Kylie might be talking to the porpoises, or at least she's trying to.",
+   "key": "95a41916",
+   "text": "Dolphin expert Denise Herzing said, \"Kylie might be talking to the porpoises, or at least she's trying to.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/95a41916.opus",
+   "ps": "dˈɑlfən ˈɛkspˌɜɹt dənˈis hˈɜɹzɪŋ sˈɛd , “ kˈIli mˌIt bi tˈɔkɪŋ tə ðə pˈɔɹpəsᵻz , ɔɹ æt lˈist ʃiz tɹˈIɪŋ tu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This study shows us that different dolphin species interact (互动) more in the wild than we thought before.\"",
+   "key": "7746f3ea",
+   "text": "This study shows us that different dolphin species interact more in the wild than we thought before.\"",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/7746f3ea.opus",
+   "ps": "ðˌɪs stˈʌdi ʃˈOz ˌʌs ðæt dˈɪfəɹənt dˈɑlfən spˈiʃiz ˌɪntəɹˈækt mˈɔɹ ɪn ðə wˈIld ðən wi θˈɔt bəfˈɔɹ . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "To understand Kylie better, scientists used a special tool to record her sounds and those of the porpoises from 2016 to 2018.",
+   "key": "df45d12c",
+   "text": "To understand Kylie better, scientists used a special tool to record her sounds and those of the porpoises from 2016 to 2018.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/df45d12c.opus",
+   "ps": "tʊ ˌʌndəɹstˈænd kˈIli bˈɛTəɹ , sˈIəntɪsts jˈuzd ɐ spˈɛʃᵊl tˈul tə ɹəkˈɔɹd hɜɹ sˈWndz ænd ðOz ʌv ðə pˈɔɹpəsᵻz fɹʌm twˈɛnti sˌɪkstˈin tə twˈɛnti ˌAtˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Nairn, a sea biologist, said, \"Kylie truly acts as a porpoise.",
+   "key": "16fed395",
+   "text": "Nairn, a sea biologist, said, \"Kylie truly acts as a porpoise.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/16fed395.opus",
+   "ps": "nˈɛɹn , ɐ sˈi bIˈɑləʤɪst , sˈɛd , “ kˈIli tɹˈuli ˈækts æz ɐ pˈɔɹpəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She's just like a porpoise now.\"",
+   "key": "0cb11164",
+   "text": "She's just like a porpoise now.\"",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/0cb11164.opus",
+   "ps": "ʃˌiz ʤˈʌst lˈIk ɐ pˈɔɹpəs nˈW . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The researchers also carefully studied thousands of clicks from the recordings.",
+   "key": "271f9029",
+   "text": "The researchers also carefully studied thousands of clicks from the recordings.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/271f9029.opus",
+   "ps": "ðə ɹəsˈɜɹʧəɹz ˈɔlsO kˈɛɹfᵊli stˈʌdid θˈWzᵊndz ʌv klˈɪks fɹʌm ðə ɹəkˈɔɹdɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They found that dolphins often whistle, but porpoises always use special quite fast clicks called NBHF clicks.",
+   "key": "21877ffa",
+   "text": "They found that dolphins often whistle, but porpoises always use special quite fast clicks called NBHF clicks.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/21877ffa.opus",
+   "ps": "ðˌA fˈWnd ðæt dˈɑlfənz ˈɔfᵊn wˈɪsᵊl , bˌʌt pˈɔɹpəsᵻz ˈɔlwˌAz jˈuz spˈɛʃᵊl kwˈIt fˈæst klˈɪks kˈɔld ˌɛnbˌiˌAʧˈɛf klˈɪks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "To hear these NBHF clicks clearly, you have to play the recordings 100 times slower.",
+   "key": "6e73c264",
+   "text": "To hear these NBHF clicks clearly, you have to play the recordings 100 times slower.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/6e73c264.opus",
+   "ps": "tə hˈɪɹ ðiz ˌɛnbˌiˌAʧˈɛf klˈɪks klˈɪɹli , ju hæv tə plˈA ðə ɹəkˈɔɹdɪŋz wˈʌn hˈʌndɹəd tˈImz slˈOəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Sadly, ever since February 2021, Kylie has been missing.",
+   "key": "e61eb84b",
+   "text": "Sadly, ever since February 2021, Kylie has been missing.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/e61eb84b.opus",
+   "ps": "sˈædli , ˈɛvəɹ sˈɪns fˈɛbjəwˌɛɹi twˈɛnti twˈɛnti wˈʌn , kˈIli hæz bɪn mˈɪsɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Nairn and his team worry about her every day.",
+   "key": "7b038475",
+   "text": "Nairn and his team worry about her every day.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/7b038475.opus",
+   "ps": "nˈɛɹn ænd hɪz tˈim wˈɜɹi əbˈWt hɜɹ ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They can't wait for the spring field (春季野外) study season to start.",
+   "key": "43a8b079",
+   "text": "They can't wait for the spring field study season to start.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/43a8b079.opus",
+   "ps": "ðˌA kˈænt wˈAt fɔɹ ðə spɹˈɪŋ fˈild stˈʌdi sˈizᵊn tə stˈɑɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They want to search for Kylie, listen to her sounds, and learn more from her.",
+   "key": "8ff11fdb",
+   "text": "They want to search for Kylie, listen to her sounds, and learn more from her.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/8ff11fdb.opus",
+   "ps": "ðˌA wˈɑnt tə sˈɜɹʧ fɔɹ kˈIli , lˈɪsᵊn tə hɜɹ sˈWndz , ænd lˈɜɹn mˈɔɹ fɹʌm hˌɜɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They believe Kylie still has many interesting stories to tell us about how different animals can be friends.",
+   "key": "7b0573cc",
+   "text": "They believe Kylie still has many interesting stories to tell us about how different animals can be friends.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/7b0573cc.opus",
+   "ps": "ðˌA bəlˈiv kˈIli stˈɪl hæz mˈɛni ˈɪntɹəstɪŋ stˈɔɹiz tə tˈɛl ˌʌs əbˈWt hˌW dˈɪfəɹənt ˈænəmᵊlz kæn bi fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Wang Hanlin: Bringing Joy to Older People Through Music Therapy",
+   "key": "e8681fb1",
+   "text": "Wang Hanlin: Bringing Joy to Older People Through Music Therapy.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/e8681fb1.opus",
+   "ps": "wˈɑŋ hˌɑnlˈin : bɹˈɪŋɪŋ ʤˈY tʊ ˈOldəɹ pˈipᵊl θɹˌu mjˈuzɪk θˈɛɹəpi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "2025 is Wang Hanlin's 11th year working with older people.",
+   "key": "962e6f50",
+   "text": "2025 is Wang Hanlin's 11th year working with older people.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/962e6f50.opus",
+   "ps": "twˈɛnti twˈɛnti fˈIv ɪz wˈɑŋ hˌɑnlˈinz əlˈɛvənθ jˈɪɹ wˈɜɹkɪŋ wɪð ˈOldəɹ pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Now, he works as a music therapist (治疗师) at an older people's home in Beijing.",
+   "key": "dd5730c0",
+   "text": "Now, he works as a music therapist at an older people's home in Beijing.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/dd5730c0.opus",
+   "ps": "nˈW , hi wˈɜɹks æz ɐ mjˈuzɪk θˈɛɹəpɪst æt ɐn ˈOldəɹ pˈipᵊlz hˈOm ɪn bˌAʤˈɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Wang Hanlin chose \"music therapy\" at the university.",
+   "key": "0f3a8896",
+   "text": "Wang Hanlin chose \"music therapy\" at the university.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/0f3a8896.opus",
+   "ps": "wˈɑŋ hˌɑnlˈin ʧˈOz “ mjˈuzɪk θˈɛɹəpi ” æt ðə jˌunəvˈɜɹsəTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "During his second year at university, he learned about using music therapy for older people in a class.",
+   "key": "9b173fb1",
+   "text": "During his second year at university, he learned about using music therapy for older people in a class.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/9b173fb1.opus",
+   "ps": "dˈʊɹɪŋ hɪz sˈɛkənd jˈɪɹ æt jˌunəvˈɜɹsəTi , hi lˈɜɹnd əbˈWt jˈuzɪŋ mjˈuzɪk θˈɛɹəpi fɔɹ ˈOldəɹ pˈipᵊl ɪn ɐ klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The first time he visited an older people's home, he knew it was the right job for him.",
+   "key": "34212688",
+   "text": "The first time he visited an older people's home, he knew it was the right job for him.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/34212688.opus",
+   "ps": "ðə fˈɜɹst tˈIm hi vˈɪzɪTᵻd ɐn ˈOldəɹ pˈipᵊlz hˈOm , hi nˈu ɪt wʌz ðə ɹˈIt ʤˈɑb fɔɹ hˌɪm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"I felt so comfortable being with older people.",
+   "key": "0e332b97",
+   "text": "\"I felt so comfortable being with older people.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/0e332b97.opus",
+   "ps": "“ ˌI fˈɛlt sˌO kˈʌmfəɹTəbᵊl bˈiɪŋ wɪð ˈOldəɹ pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This feeling was something I never experienced when working with children or other groups of people.\" he said.",
+   "key": "dcacc578",
+   "text": "This feeling was something I never experienced when working with children or other groups of people.\" he said.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/dcacc578.opus",
+   "ps": "ðˌɪs fˈilɪŋ wʌz sˈʌmθˌɪŋ ˌI nˈɛvəɹ ɪkspˈɪɹiənst wˌɛn wˈɜɹkɪŋ wɪð ʧˈɪldɹᵊn ɔɹ ˈʌðəɹ ɡɹˈups ʌv pˈipᵊl . ” hi sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After that, he continued learning how to help older people using music.",
+   "key": "90716c16",
+   "text": "After that, he continued learning how to help older people using music.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/90716c16.opus",
+   "ps": "ˈæftəɹ ðˈæt , hi kəntˈɪnjud lˈɜɹnɪŋ hˌW tə hˈɛlp ˈOldəɹ pˈipᵊl jˈuzɪŋ mjˈuzɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He decided to work with older people after finishing his studies.",
+   "key": "7d6b55e3",
+   "text": "He decided to work with older people after finishing his studies.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/7d6b55e3.opus",
+   "ps": "hˌi dəsˈIdᵻd tə wˈɜɹk wɪð ˈOldəɹ pˈipᵊl ˈæftəɹ fˈɪnɪʃɪŋ hɪz stˈʌdiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Working as a music therapist in an older people's home is very different from working in a hospital.",
+   "key": "d97b06ee",
+   "text": "Working as a music therapist in an older people's home is very different from working in a hospital.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/d97b06ee.opus",
+   "ps": "wˈɜɹkɪŋ æz ɐ mjˈuzɪk θˈɛɹəpɪst ɪn ɐn ˈOldəɹ pˈipᵊlz hˈOm ɪz vˈɛɹi dˈɪfəɹənt fɹʌm wˈɜɹkɪŋ ɪn ɐ hˈɑspˌɪTᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Here, music therapists are not just helpers for health but also like social workers.",
+   "key": "b252874b",
+   "text": "Here, music therapists are not just helpers for health but also like social workers.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/b252874b.opus",
+   "ps": "hˈɪɹ , mjˈuzɪk θˈɛɹəpɪsts ɑɹ nˌɑt ʤˈʌst hˈɛlpəɹz fɔɹ hˈɛlθ bˌʌt ˈɔlsO lˈIk sˈOʃᵊl wˈɜɹkəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Every week, Wang Hanlin teaches a \"relaxation class\" to help older people improve sleep health.",
+   "key": "3aa2231c",
+   "text": "Every week, Wang Hanlin teaches a \"relaxation class\" to help older people improve sleep health.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/3aa2231c.opus",
+   "ps": "ˈɛvəɹi wˈik , wˈɑŋ hˌɑnlˈin tˈiʧᵻz ɐ “ ɹəlˌæksˈAʃən klˈæs ” tə hˈɛlp ˈOldəɹ pˈipᵊl ɪmpɹˈuv slˈip hˈɛlθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After each session, many of them go into a relaxed condition, with some even falling asleep.",
+   "key": "af04a6ba",
+   "text": "After each session, many of them go into a relaxed condition, with some even falling asleep.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/af04a6ba.opus",
+   "ps": "ˈæftəɹ ˈiʧ sˈɛʃən , mˈɛni ʌv ðˌɛm ɡˌO ˈɪntu ɐ ɹəlˈækst kəndˈɪʃən , wɪð sˌʌm ˈivən fˈɔlɪŋ əslˈip ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They also do fun things like playing music together, forming music groups, and helping them sing and play instruments (乐器).",
+   "key": "b7986102",
+   "text": "They also do fun things like playing music together, forming music groups, and helping them sing and play instruments.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/b7986102.opus",
+   "ps": "ðˌA ˈɔlsO dˈu fˈʌn θˈɪŋz lˈIk plˈAɪŋ mjˈuzɪk təɡˈɛðəɹ , fˈɔɹmɪŋ mjˈuzɪk ɡɹˈups , ænd hˈɛlpɪŋ ðˌɛm sˈɪŋ ænd plˈA ˈɪnstɹəmənts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Wang Hanlin also leads group music meetings, using songwriting to help older people who have memory problems.",
+   "key": "514eeed5",
+   "text": "Wang Hanlin also leads group music meetings, using songwriting to help older people who have memory problems.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/514eeed5.opus",
+   "ps": "wˈɑŋ hˌɑnlˈin ˈɔlsO lˈidz ɡɹˈup mjˈuzɪk mˈiTɪŋz , jˈuzɪŋ sˈɔŋɹˌITɪŋ tə hˈɛlp ˈOldəɹ pˈipᵊl hˌu hæv mˈɛməɹi pɹˈɑbləmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When he learned that some people were experiencing unhappiness, he encouraged them to write their uncomfortable feelings into a song, helping them let out and express their feelings.",
+   "key": "bd72d7c1",
+   "text": "When he learned that some people were experiencing unhappiness, he encouraged them to write their uncomfortable feelings into a song, helping them let out and express their feelings.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/bd72d7c1.opus",
+   "ps": "wˌɛn hi lˈɜɹnd ðæt sˌʌm pˈipᵊl wɜɹ ɪkspˈɪɹiənsɪŋ ˌʌnhˈæpinəs , hi ɪnkˈɜɹɪʤd ðˌɛm tə ɹˈIt ðɛɹ ˌʌnkˈʌmfəɹTəbᵊl fˈilɪŋz ˈɪntu ɐ sˈɔŋ , hˈɛlpɪŋ ðˌɛm lˈɛt ˈWt ænd ɪkspɹˈɛs ðɛɹ fˈilɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For many older people, the care provided by a music therapist holds an important and special meaning.",
+   "key": "5ef2a1b6",
+   "text": "For many older people, the care provided by a music therapist holds an important and special meaning.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/5ef2a1b6.opus",
+   "ps": "fˌɔɹ mˈɛni ˈOldəɹ pˈipᵊl , ðə kˈɛɹ pɹəvˈIdᵻd bI ɐ mjˈuzɪk θˈɛɹəpɪst hˈOldz ɐn ɪmpˈɔɹtᵊnt ænd spˈɛʃᵊl mˈinɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Wang Hanlin believes choosing music therapy means you truly want to help others.",
+   "key": "87a107a9",
+   "text": "Wang Hanlin believes choosing music therapy means you truly want to help others.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/87a107a9.opus",
+   "ps": "wˈɑŋ hˌɑnlˈin bəlˈivz ʧˈuzɪŋ mjˈuzɪk θˈɛɹəpi mˈinz ju tɹˈuli wˈɑnt tə hˈɛlp ˈʌðəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Without really loving this work, you might not do it well and you would also miss the joy it brings.",
+   "key": "2e73219e",
+   "text": "Without really loving this work, you might not do it well and you would also miss the joy it brings.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/2e73219e.opus",
+   "ps": "wɪðˈWt ɹˈiᵊli lˈʌvɪŋ ðɪs wˈɜɹk , ju mˌIt nˌɑt dˈu ɪt wˈɛl ænd ju wʊd ˈɔlsO mˈɪs ðə ʤˈY ɪt bɹˈɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Being with older people aged 60 and above, spending time with them in their later years, and making close relations push you go forward,\" he said.",
+   "key": "de13ba15",
+   "text": "\"Being with older people aged 60 and above, spending time with them in their later years, and making close relations push you go forward,\" he said.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/de13ba15.opus",
+   "ps": "“ bˈiɪŋ wɪð ˈOldəɹ pˈipᵊl ˈAʤd sˈɪksti ænd əbˈʌv , spˈɛndɪŋ tˈIm wɪð ðˌɛm ɪn ðɛɹ lˈATəɹ jˈɪɹz , ænd mˈAkɪŋ klˈOs ɹəlˈAʃənz pˈʊʃ ju ɡˌO fˈɔɹwəɹd , ” hi sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"This kind of treasure is more important than money.\"",
+   "key": "d2a4470b",
+   "text": "\"This kind of treasure is more important than money.\"",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/d2a4470b.opus",
+   "ps": "“ ðˌɪs kˈInd ʌv tɹˈɛʒəɹ ɪz mˈɔɹ ɪmpˈɔɹtᵊnt ðən mˈʌni . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Buying Things or Buying Experiences?",
+   "key": "be64407d",
+   "text": "Buying Things or Buying Experiences?",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/be64407d.opus",
+   "ps": "bˈIɪŋ θˈɪŋz ɔɹ bˈIɪŋ ɪkspˈɪɹiənsᵻz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What's best: a new phone or a day out with friends?",
+   "key": "b9d6b1c6",
+   "text": "What's best: a new phone or a day out with friends?",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/b9d6b1c6.opus",
+   "ps": "wˌʌts bˈɛst : ɐ nˈu fˈOn ɔɹ ɐ dˈA ˈWt wɪð fɹˈɛndz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Is it better to spend money buying things or doing things?",
+   "key": "414d210c",
+   "text": "Is it better to spend money buying things or doing things?",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/414d210c.opus",
+   "ps": "ˌɪz ɪt bˈɛTəɹ tə spˈɛnd mˈʌni bˈIɪŋ θˈɪŋz ɔɹ dˈuɪŋ θˈɪŋz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A study showed that six in ten people would like to pay for something to do instead of something to have.",
+   "key": "2b50097d",
+   "text": "A study showed that six in ten people would like to pay for something to do instead of something to have.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/2b50097d.opus",
+   "ps": "ɐ stˈʌdi ʃˈOd ðæt sˈɪks ɪn tˈɛn pˈipᵊl wʊd lˈIk tə pˈA fɔɹ sˈʌmθˌɪŋ tə dˈu ɪnstˈɛd ʌv sˈʌmθˌɪŋ tə hˈæv ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For example, young people enjoy spending the most on fun activities.",
+   "key": "187cf749",
+   "text": "For example, young people enjoy spending the most on fun activities.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/187cf749.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , jˈʌŋ pˈipᵊl ɪnʤˈY spˈɛndɪŋ ðə mˈOst ˌɔn fˈʌn æktˈɪvəTiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Many people think that material possessions (物质财产) can last for many years, while experiences are short.",
+   "key": "a492372f",
+   "text": "Many people think that material possessions can last for many years, while experiences are short.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/a492372f.opus",
+   "ps": "mˈɛni pˈipᵊl θˈɪŋk ðæt mətˈɪɹiəl pəzˈɛʃənz kæn lˈæst fɔɹ mˈɛni jˈɪɹz , wˌIl ɪkspˈɪɹiənsᵻz ɑɹ ʃˈɔɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This, however, might be the wrong way to look at things.",
+   "key": "4dfc635c",
+   "text": "This, however, might be the wrong way to look at things.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/4dfc635c.opus",
+   "ps": "ðˈɪs , hWˈɛvəɹ , mˌIt bi ðə ɹˈɔŋ wˈA tə lˈʊk æt θˈɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Professor Gilovich found that the happiness that objects provide can disappear quickly.",
+   "key": "c14e93df",
+   "text": "Professor Gilovich found that the happiness that objects provide can disappear quickly.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/c14e93df.opus",
+   "ps": "pɹəfˈɛsəɹ ɡˈɪləvɪʧ fˈWnd ðæt ðə hˈæpinəs ðæt ˈɑbʤəkts pɹəvˈId kæn dˌɪsəpˈɪɹ kwˈɪkli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We are used to having new things, so instead of being something we are excited about, they just become our new normal.",
+   "key": "7cda4198",
+   "text": "We are used to having new things, so instead of being something we are excited about, they just become our new normal.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/7cda4198.opus",
+   "ps": "wˌi ɑɹ jˈust tə hˈævɪŋ nˈu θˈɪŋz , sˌO ɪnstˈɛd ʌv bˈiɪŋ sˈʌmθˌɪŋ wi ɑɹ ɪksˈITᵻd əbˈWt , ðA ʤˈʌst bəkˈʌm ˌWəɹ nˈu nˈɔɹmᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Our feelings can also be affected (影响) by others.",
+   "key": "ca231957",
+   "text": "Our feelings can also be affected by others.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/ca231957.opus",
+   "ps": "ˌWəɹ fˈilɪŋz kæn ˈɔlsO bi əfˈɛktᵻd bI ˈʌðəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We often compare what we have with other people.",
+   "key": "d01d99c7",
+   "text": "We often compare what we have with other people.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/d01d99c7.opus",
+   "ps": "wˌi ˈɔfᵊn kəmpˈɛɹ wˌʌt wi hæv wɪð ˈʌðəɹ pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "So if someone else has better things, we may no longer like what we own.",
+   "key": "1f589978",
+   "text": "So if someone else has better things, we may no longer like what we own.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/1f589978.opus",
+   "ps": "sˌO ɪf sˈʌmwˌʌn ˈɛls hæz bˈɛTəɹ θˈɪŋz , wi mˈA nˈO lˈɔŋɡəɹ lˈIk wˌʌt wi ˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A holiday may be short, but the happiness can last much longer.",
+   "key": "6ff2164b",
+   "text": "A holiday may be short, but the happiness can last much longer.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/6ff2164b.opus",
+   "ps": "ɐ hˈɑlədˌA mˈA bi ʃˈɔɹt , bˌʌt ðə hˈæpinəs kæn lˈæst mˈʌʧ lˈɔŋɡəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Waiting for something from online shopping may be boring, but waiting for an event brings great excitement.",
+   "key": "55dc75a3",
+   "text": "Waiting for something from online shopping may be boring, but waiting for an event brings great excitement.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/55dc75a3.opus",
+   "ps": "wˈATɪŋ fɔɹ sˈʌmθˌɪŋ fɹʌm ˌɑnlˈIn ʃˈɑpɪŋ mˈA bi bˈɔɹɪŋ , bˌʌt wˈATɪŋ fɔɹ ɐn əvˈɛnt bɹˈɪŋz ɡɹˈAt ɪksˈItmənt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Experiences are often shared, so we get joy from social events with other people.",
+   "key": "26b96e7e",
+   "text": "Experiences are often shared, so we get joy from social events with other people.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/26b96e7e.opus",
+   "ps": "ɪkspˈɪɹiənsᵻz ɑɹ ˈɔfᵊn ʃˈɛɹd , sˌO wi ɡɛt ʤˈY fɹʌm sˈOʃᵊl əvˈɛnts wɪð ˈʌðəɹ pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Memories of our experiences become part of our life.",
+   "key": "25112bd9",
+   "text": "Memories of our experiences become part of our life.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/25112bd9.opus",
+   "ps": "mˈɛməɹiz ʌv ˌWəɹ ɪkspˈɪɹiənsᵻz bəkˈʌm pˈɑɹt ʌv ˌWəɹ lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "An object gets worse over time, while sweet memories always stay.",
+   "key": "8c7c1f97",
+   "text": "An object gets worse over time, while sweet memories always stay.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/8c7c1f97.opus",
+   "ps": "ɐn ˈɑbʤəkt ɡɛts wˈɜɹs ˈOvəɹ tˈIm , wˌIl swˈit mˈɛməɹiz ˈɔlwˌAz stˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Of course, it's not always that simple.",
+   "key": "e7dabdb9",
+   "text": "Of course, it's not always that simple.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/e7dabdb9.opus",
+   "ps": "ˌʌv kˈɔɹs , ɪts nˌɑt ˈɔlwˌAz ðˈæt sˈɪmpəl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Other studies have shown that happiness from experiences might depend on your personality (性格), and how many possessions you already have.",
+   "key": "6c3b14d3",
+   "text": "Other studies have shown that happiness from experiences might depend on your personality, and how many possessions you already have.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/6c3b14d3.opus",
+   "ps": "ˈʌðəɹ stˈʌdiz hæv ʃˈOn ðæt hˈæpinəs fɹʌm ɪkspˈɪɹiənsᵻz mˌIt dəpˈɛnd ˌɔn jʊɹ pˌɜɹsᵊnˈæləTi , ænd hˌW mˈɛni pəzˈɛʃənz ju ˌɔlɹˈɛdi hˈæv ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A shy person may get less joy from social activities.",
+   "key": "e44e67d3",
+   "text": "A shy person may get less joy from social activities.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/e44e67d3.opus",
+   "ps": "ɐ ʃˈI pˈɜɹsᵊn mˈA ɡɛt lˈɛs ʤˈY fɹʌm sˈOʃᵊl æktˈɪvəTiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "And those with few possessions may get greater joy from objects.",
+   "key": "c31561f3",
+   "text": "And those with few possessions may get greater joy from objects.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/c31561f3.opus",
+   "ps": "ˌænd ðOz wɪð fjˈu pəzˈɛʃənz mˈA ɡɛt ɡɹˈATəɹ ʤˈY fɹʌm ˈɑbʤəkts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, for many of us, it could be that we'll be more likely to spend on something to do.",
+   "key": "c6c531d3",
+   "text": "However, for many of us, it could be that we'll be more likely to spend on something to do.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/c6c531d3.opus",
+   "ps": "hWˈɛvəɹ , fɔɹ mˈɛni ʌv ˌʌs , ɪt kʊd bi ðæt wil bi mˈɔɹ lˈIkli tə spˈɛnd ˌɔn sˈʌmθˌɪŋ tə dˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A Meaningful Birthday Plan",
+   "key": "86b559ae",
+   "text": "A Meaningful Birthday Plan.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/86b559ae.opus",
+   "ps": "ɐ mˈinɪŋfᵊl bˈɜɹθdˌA plˈæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Amy: Simon, how are you going to celebrate your birthday? Having a party or having a trip?",
+   "key": "586360bd",
+   "text": "Amy: Simon, how are you going to celebrate your birthday? Having a party or having a trip?",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/586360bd.opus",
+   "ps": "ˈAmi : sˈImən , hˌW ɑɹ ju ɡˈOɪŋ tə sˈɛləbɹˌAt jʊɹ bˈɜɹθdˌA ? hˈævɪŋ ɐ pˈɑɹTi ɔɹ hˈævɪŋ ɐ tɹˈɪp ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Simon: Neither of them. This year I want to do something different.",
+   "key": "01426900",
+   "text": "Simon: Neither of them. This year I want to do something different.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/01426900.opus",
+   "ps": "sˈImən : nˈiðəɹ ʌv ðˌɛm . ðˌɪs jˈɪɹ ˌI wˈɑnt tə dˈu sˈʌmθˌɪŋ dˈɪfəɹənt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Amy: Really? What do you decide to do?",
+   "key": "59980ac3",
+   "text": "Amy: Really? What do you decide to do?",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/59980ac3.opus",
+   "ps": "ˈAmi : ɹˈiᵊli ? wˌʌt dˈu ju dəsˈId tə dˈu ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Simon: I decide to give away my old things to a children's hospital.",
+   "key": "af292add",
+   "text": "Simon: I decide to give away my old things to a children's hospital.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/af292add.opus",
+   "ps": "sˈImən : ˌI dəsˈId tə ɡˈɪv əwˈA mI ˈOld θˈɪŋz tə ɐ ʧˈɪldɹᵊnz hˈɑspˌɪTᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Amy: What a great idea! Will you give away all your toys?",
+   "key": "d265d458",
+   "text": "Amy: What a great idea! Will you give away all your toys?",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/d265d458.opus",
+   "ps": "ˈAmi : wˌʌt ɐ ɡɹˈAt Idˈiə ! wˌɪl ju ɡˈɪv əwˈA ˈɔl jʊɹ tˈYz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Simon: No, I'll keep a few of my favorites such as my favorite toy car.",
+   "key": "8c96ee6d",
+   "text": "Simon: No, I'll keep a few of my favorites such as my favorite toy car.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/8c96ee6d.opus",
+   "ps": "sˈImən : nˈO , ˌIl kˈip ɐ fjˈu ʌv mI fˈAvəɹəts sˈʌʧ æz mI fˈAvəɹət tˈY kˈɑɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Amy: How long have you had it?",
+   "key": "42b68176",
+   "text": "Amy: How long have you had it?",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/42b68176.opus",
+   "ps": "ˈAmi : hˌW lˈɔŋ hæv ju hæd ɪt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Simon: I have had it since my fourth birthday. My grandpa gave it to me.",
+   "key": "bcf6dd21",
+   "text": "Simon: I have had it since my fourth birthday. My grandpa gave it to me.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/bcf6dd21.opus",
+   "ps": "sˈImən : ˌI hæv hæd ɪt sˈɪns mI fˈɔɹθ bˈɜɹθdˌA . mˌI ɡɹˈændpˌɑ ɡˈAv ɪt tə mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Amy: It must keep sweet memories for you.",
+   "key": "d9a24c70",
+   "text": "Amy: It must keep sweet memories for you.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/d9a24c70.opus",
+   "ps": "ˈAmi : ˌɪt mˈʌst kˈip swˈit mˈɛməɹiz fɔɹ ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Simon: Of course. By the way, would you like to join me?",
+   "key": "c5c2a319",
+   "text": "Simon: Of course. By the way, would you like to join me?",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/c5c2a319.opus",
+   "ps": "sˈImən : ˌʌv kˈɔɹs . bˌI ðə wˈA , wʊd ju lˈIk tə ʤˈYn mˌi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Amy: Sure, I'd love to. I can give away some old toys, too.",
+   "key": "cbc02846",
+   "text": "Amy: Sure, I'd love to. I can give away some old toys, too.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/cbc02846.opus",
+   "ps": "ˈAmi : ʃˈʊɹ , ˌId lˈʌv tu . ˌI kæn ɡˈɪv əwˈA sˌʌm ˈOld tˈYz , tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Simon: We will go to the children's hospital on my birthday, next Friday.",
+   "key": "0bffdd24",
+   "text": "Simon: We will go to the children's hospital on my birthday, next Friday.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/0bffdd24.opus",
+   "ps": "sˈImən : wˌi wɪl ɡˌO tə ðə ʧˈɪldɹᵊnz hˈɑspˌɪTᵊl ˌɔn mI bˈɜɹθdˌA , nˈɛkst fɹˈIdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Amy: OK, catch you next Friday.",
+   "key": "372565fc",
+   "text": "Amy: OK, catch you next Friday.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/372565fc.opus",
+   "ps": "ˈAmi : ˌOkˈA , kˈæʧ ju nˈɛkst fɹˈIdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Brainstorming a New Robot Navigation System",
+   "key": "e668b706",
+   "text": "Brainstorming a New Robot Navigation System.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/e668b706.opus",
+   "ps": "bɹˈAnstˌɔɹmɪŋ ɐ nˈu ɹˈObˌɑt nˌævəɡˈAʃən sˈɪstəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "One day, robotics club students from Greenfield High School told Mr. Carter, their science teacher, about a big problem.",
+   "key": "17864d41",
+   "text": "One day, robotics club students from Greenfield High School told Mr. Carter, their science teacher, about a big problem.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/17864d41.opus",
+   "ps": "wˈʌn dˈA , ɹObˈɑTɪks klˈʌb stˈudᵊnts fɹʌm ɡɹˈinfˌild hˈI skˈul tˈOld mˈɪstəɹ kˈɑɹTəɹ , ðɛɹ sˈIəns tˈiʧəɹ , əbˈWt ɐ bˈɪɡ pɹˈɑbləm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They were preparing for a robotics competition, but their robot's navigation system (导航系统) still didn't work.",
+   "key": "74e1c21c",
+   "text": "They were preparing for a robotics competition, but their robot's navigation system still didn't work.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/74e1c21c.opus",
+   "ps": "ðˌA wɜɹ pɹɪpˈɛɹɪŋ fɔɹ ɐ ɹObˈɑTɪks kˌɑmpətˈɪʃən , bˌʌt ðɛɹ ɹˈObˌɑts nˌævəɡˈAʃən sˈɪstəm stˈɪl dˈɪdᵊnt wˈɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It often went off course and missed targets (目标).",
+   "key": "c360fea0",
+   "text": "It often went off course and missed targets.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/c360fea0.opus",
+   "ps": "ˌɪt ˈɔfᵊn wˈɛnt ˈɔf kˈɔɹs ænd mˈɪst tˈɑɹɡəts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "With the competition near, the team felt really upset.",
+   "key": "a442c63c",
+   "text": "With the competition near, the team felt really upset.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/a442c63c.opus",
+   "ps": "wˌɪð ðə kˌɑmpətˈɪʃən nˌɪɹ , ðə tˈim fˈɛlt ɹˈiᵊli ˌʌpsˈɛt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Emily, the team leader, told Mr. Carter, \"We've tried everything, but nothing works.",
+   "key": "28a8a5c6",
+   "text": "Emily, the team leader, told Mr. Carter, \"We've tried everything, but nothing works.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/28a8a5c6.opus",
+   "ps": "ˈɛmᵻli , ðə tˈim lˈidəɹ , tˈOld mˈɪstəɹ kˈɑɹTəɹ , “ wˌiv tɹˈId ˈɛvəɹiθˌɪŋ , bˌʌt nˈʌθɪŋ wˈɜɹks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We may not be ready in time.\"",
+   "key": "efad84f1",
+   "text": "We may not be ready in time.\"",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/efad84f1.opus",
+   "ps": "wˌi mˈA nˌɑt bi ɹˈɛdi ɪn tˈIm . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mr. Carter listened carefully.",
+   "key": "e2e965d4",
+   "text": "Mr. Carter listened carefully.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/e2e965d4.opus",
+   "ps": "mˈɪstəɹ kˈɑɹTəɹ lˈɪsᵊnd kˈɛɹfᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "His eyes showed both worry and excitement.",
+   "key": "6d36df70",
+   "text": "His eyes showed both worry and excitement.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/6d36df70.opus",
+   "ps": "hˌɪz ˈIz ʃˈOd bˈOθ wˈɜɹi ænd ɪksˈItmənt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Let's think differently,\" he said. \"Good ideas can come from anywhere.\"",
+   "key": "7ff667e8",
+   "text": "\"Let's think differently,\" he said. \"Good ideas can come from anywhere.\"",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/7ff667e8.opus",
+   "ps": "“ lˈɛts θˈɪŋk dˈɪfəɹəntli , ” hi sˈɛd . “ ɡˈʊd Idˈiəz kæn kˈʌm fɹʌm ˈɛniwˌɛɹ . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In the lab, Mr. Carter took out a white board.",
+   "key": "557c7b67",
+   "text": "In the lab, Mr. Carter took out a white board.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/557c7b67.opus",
+   "ps": "ɪn ðə lˈæb , mˈɪstəɹ kˈɑɹTəɹ tˈʊk ˈWt ɐ wˈIt bˈɔɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Let's brainstorm,\" he said, drawing a circle in the middle and writing \"Navigation System\" inside it.",
+   "key": "bbdaa86a",
+   "text": "\"Let's brainstorm,\" he said, drawing a circle in the middle and writing \"Navigation System\" inside it.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/bbdaa86a.opus",
+   "ps": "“ lˈɛts bɹˈAnstˌɔɹm , ” hi sˈɛd , dɹˈɔɪŋ ɐ sˈɜɹkᵊl ɪn ðə mˈɪdᵊl ænd ɹˈITɪŋ “ nˌævəɡˈAʃən sˈɪstəm ” ɪnsˈId ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Think about daily navigation, like how lost people or flying birds find their way.\"",
+   "key": "85cb3965",
+   "text": "\"Think about daily navigation, like how lost people or flying birds find their way.\"",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/85cb3965.opus",
+   "ps": "“ θˈɪŋk əbˈWt dˈAli nˌævəɡˈAʃən , lˈIk hˌW lˈɔst pˈipᵊl ɔɹ flˈIɪŋ bˈɜɹdz fˈInd ðɛɹ wˈA . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The students started to share ideas, and Mr. Carter wrote them all down.",
+   "key": "f4e65cfa",
+   "text": "The students started to share ideas, and Mr. Carter wrote them all down.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/f4e65cfa.opus",
+   "ps": "ðə stˈudᵊnts stˈɑɹTᵻd tə ʃˈɛɹ Idˈiəz , ænd mˈɪstəɹ kˈɑɹTəɹ ɹˈOt ðˌɛm ˈɔl dˌWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Emily talked about GPS, Jake recommended using landmarks, and Sarah advised to use machine learning.",
+   "key": "e087a293",
+   "text": "Emily talked about GPS, Jake recommended using landmarks, and Sarah advised to use machine learning.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/e087a293.opus",
+   "ps": "ˈɛmᵻli tˈɔkt əbˈWt ʤˌipˌiˈɛs , ʤˈAk ɹˌɛkəmˈɛndᵻd jˈuzɪŋ lˈændmˌɑɹks , ænd sˈɛɹə ədvˈIzd tə jˈuz məʃˈin lˈɜɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Soon, the white board was full of different thoughts.",
+   "key": "4e9dc7ce",
+   "text": "Soon, the white board was full of different thoughts.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/4e9dc7ce.opus",
+   "ps": "sˈun , ðə wˈIt bˈɔɹd wʌz fˈʊl ʌv dˈɪfəɹənt θˈɔts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mr. Carter stepped back and smiled. \"See?",
+   "key": "73cf3900",
+   "text": "Mr. Carter stepped back and smiled. \"See?",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/73cf3900.opus",
+   "ps": "mˈɪstəɹ kˈɑɹTəɹ stˈɛpt bˈæk ænd smˈIld . “ sˈi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You already have all the parts to solve the problem.",
+   "key": "525c9b9c",
+   "text": "You already have all the parts to solve the problem.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/525c9b9c.opus",
+   "ps": "jˌu ˌɔlɹˈɛdi hæv ˈɔl ðə pˈɑɹts tə sˈɑlv ðə pɹˈɑbləm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Now, we just need to put them together in a/an new way.\"",
+   "key": "80eab750",
+   "text": "Now, we just need to put them together in a, an new way.\"",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/80eab750.opus",
+   "ps": "nˈW , wi ʤˈʌst nˈid tə pˌʊt ðˌɛm təɡˈɛðəɹ ˈɪn ɐ , ɐn nˈu wˈA . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He pointed at the idea of using landmarks. \"What if we teach the robot to notice special marks and use them to move?\"",
+   "key": "03a6be3e",
+   "text": "He pointed at the idea of using landmarks. \"What if we teach the robot to notice special marks and use them to move?\"",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/03a6be3e.opus",
+   "ps": "hˌi pˈYntᵻd æt ði Idˈiə ʌv jˈuzɪŋ lˈændmˌɑɹks . “ wˌʌt ɪf wi tˈiʧ ðə ɹˈObˌɑt tə nˈOTəs spˈɛʃᵊl mˈɑɹks ænd jˈuz ðˌɛm tə mˈuv ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Guided by Mr. Carter, the team members made a new plan and got busy.",
+   "key": "80e996fc",
+   "text": "Guided by Mr. Carter, the team members made a new plan and got busy.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/80e996fc.opus",
+   "ps": "ɡˈIdᵻd bI mˈɪstəɹ kˈɑɹTəɹ , ðə tˈim mˈɛmbəɹz mˌAd ɐ nˈu plˈæn ænd ɡɑt bˈɪzi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They tested and improved the robot again and again.",
+   "key": "78fb3c11",
+   "text": "They tested and improved the robot again and again.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/78fb3c11.opus",
+   "ps": "ðˌA tˈɛstᵻd ænd ɪmpɹˈuvd ðə ɹˈObˌɑt əɡˈɛn ænd əɡˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Finally, on the competition day, their robot worked perfectly.",
+   "key": "e321d865",
+   "text": "Finally, on the competition day, their robot worked perfectly.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/e321d865.opus",
+   "ps": "fˈInᵊli , ˌɔn ðə kˌɑmpətˈɪʃən dˈA , ðɛɹ ɹˈObˌɑt wˈɜɹkt pˈɜɹfəktli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It quickly found targets and finished tasks successfully.",
+   "key": "a97a458c",
+   "text": "It quickly found targets and finished tasks successfully.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/a97a458c.opus",
+   "ps": "ˌɪt kwˈɪkli fˈWnd tˈɑɹɡəts ænd fˈɪnəʃt tˈæsks səksˈɛsfəli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Because of the most wonderful performance, the team won the first place!",
+   "key": "8174fe43",
+   "text": "Because of the most wonderful performance, the team won the first place!",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/8174fe43.opus",
+   "ps": "bəkˈʌz ʌv ðə mˈOst wˈʌndəɹfᵊl pəɹfˈɔɹməns , ðə tˈim wˈʌn ðə fˈɜɹst plˈAs !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This experience clearly showed that working together and thinking creatively are the keys to solving difficult problems.",
+   "key": "a8c41320",
+   "text": "This experience clearly showed that working together and thinking creatively are the keys to solving difficult problems.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/a8c41320.opus",
+   "ps": "ðˌɪs ɪkspˈɪɹiəns klˈɪɹli ʃˈOd ðæt wˈɜɹkɪŋ təɡˈɛðəɹ ænd θˈɪŋkɪŋ kɹiˈATəvli ɑɹ ðə kˈiz tə sˈɑlvɪŋ dˈɪfəkəlt pɹˈɑbləmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A Visit to a Clay Figurine Workshop in Jinan",
+   "key": "cce8407f",
+   "text": "A Visit to a Clay Figurine Workshop in Jinan.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/cce8407f.opus",
+   "ps": "ɐ vˈɪzət tə ɐ klˈA fˌɪɡjəɹˈin wˈɜɹkʃˌɑp ɪn ʤˌinˈɑn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Last month, my family visited a clay figurine (面塑) workshop in Jinan.",
+   "key": "30e65f70",
+   "text": "Last month, my family visited a clay figurine workshop in Jinan.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/30e65f70.opus",
+   "ps": "lˈæst mˈʌnθ , mI fˈæmᵊli vˈɪzɪTᵻd ɐ klˈA fˌɪɡjəɹˈin wˈɜɹkʃˌɑp ɪn ʤˌinˈɑn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I had heard of clay figurines before, but seeing them amazed me.",
+   "key": "9bc392f2",
+   "text": "I had heard of clay figurines before, but seeing them amazed me.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/9bc392f2.opus",
+   "ps": "ˌI hæd hˈɜɹd ʌv klˈA fˌɪɡjəɹˈinz bəfˈɔɹ , bˌʌt sˈiɪŋ ðˌɛm əmˈAzd mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The master, Mr. Li, has made these small figures for over 30 years.",
+   "key": "990e5d5e",
+   "text": "The master, Mr. Li, has made these small figures for over 30 years.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/990e5d5e.opus",
+   "ps": "ðə mˈæstəɹ , mˈɪstəɹ lˈi , hæz mˌAd ðiz smˈɔl fˈɪɡjəɹz fɔɹ ˈOvəɹ θˈɜɹTi jˈɪɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He showed us tools like small knives and brushes.",
+   "key": "b8442f90",
+   "text": "He showed us tools like small knives and brushes.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/b8442f90.opus",
+   "ps": "hˌi ʃˈOd ˌʌs tˈulz lˈIk smˈɔl nˈIvz ænd bɹˈʌʃᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Each tool has its job,\" he said with a smile, his eyes shining with pride (自豪).",
+   "key": "5e55bc9f",
+   "text": "\"Each tool has its job,\" he said with a smile, his eyes shining with pride.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/5e55bc9f.opus",
+   "ps": "“ ˈiʧ tˈul hæz ɪts ʤˈɑb , ” hi sˈɛd wɪð ɐ smˈIl , hɪz ˈIz ʃˈInɪŋ wɪð pɹˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We came to learn how to shape clay.",
+   "key": "b009c77b",
+   "text": "We came to learn how to shape clay.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/b009c77b.opus",
+   "ps": "wˌi kˈAm tə lˈɜɹn hˌW tə ʃˈAp klˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Master Li taught us, \"Press slowly to make a rabbit's ear.\"",
+   "key": "1eb2e1cc",
+   "text": "Master Li taught us, \"Press slowly to make a rabbit's ear.\"",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/1eb2e1cc.opus",
+   "ps": "mˈæstəɹ lˈi tˈɔt ˌʌs , “ pɹˈɛs slˈOli tə mˌAk ɐ ɹˈæbəts ˈɪɹ . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Shaping the clay was difficult for me, so I wanted to give up at first.",
+   "key": "0bd091e7",
+   "text": "Shaping the clay was difficult for me, so I wanted to give up at first.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/0bd091e7.opus",
+   "ps": "ʃˈApɪŋ ðə klˈA wʌz dˈɪfəkəlt fɔɹ mˌi , sˌO ˌI wˈɑntᵻd tə ɡˈɪv ˌʌp æt fˈɜɹst ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But Master Li said, \"Patience is the most important part — just like making these figurines, good things take time.\"",
+   "key": "0e929869",
+   "text": "But Master Li said, \"Patience is the most important part, just like making these figurines, good things take time.\"",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/0e929869.opus",
+   "ps": "bˌʌt mˈæstəɹ lˈi sˈɛd , “ pˈAʃəns ɪz ðə mˈOst ɪmpˈɔɹtᵊnt pˈɑɹt , ʤˈʌst lˈIk mˈAkɪŋ ðiz fˌɪɡjəɹˈinz , ɡˈʊd θˈɪŋz tˈAk tˈIm . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "His words made me try again.",
+   "key": "a53825a4",
+   "text": "His words made me try again.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/a53825a4.opus",
+   "ps": "hˌɪz wˈɜɹdz mˌAd mˌi tɹˈI əɡˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Slowly, a cute rabbit took shape.",
+   "key": "c363c3df",
+   "text": "Slowly, a cute rabbit took shape.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/c363c3df.opus",
+   "ps": "slˈOli , ɐ kjˈut ɹˈæbət tˈʊk ʃˈAp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My sister's work was as creative as mine.",
+   "key": "ee580afb",
+   "text": "My sister's work was as creative as mine.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/ee580afb.opus",
+   "ps": "mˌI sˈɪstəɹz wˈɜɹk wʌz æz kɹiˈATɪv æz mˈIn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This experience made me realize clay figurines aren't just toys — they carry Jinan's stories and traditional culture.",
+   "key": "1b871eaf",
+   "text": "This experience made me realize clay figurines aren't just toys, they carry Jinan's stories and traditional culture.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/1b871eaf.opus",
+   "ps": "ðˌɪs ɪkspˈɪɹiəns mˌAd mˌi ɹˈiəlˌIz klˈA fˌɪɡjəɹˈinz ˌɑɹnt ʤˈʌst tˈYz , ðA kˈɛɹi ʤˌinˈɑnz stˈɔɹiz ænd tɹədˈɪʃᵊnəl kˈʌlʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I hope more people will learn about Jinan's intangible cultural heritage (非物质文化遗产), because it's a treasure of our city and a symbol of the great craftsmanship (技艺) of our nation.",
+   "key": "6bffe73e",
+   "text": "I hope more people will learn about Jinan's intangible cultural heritage, because it's a treasure of our city and a symbol of the great craftsmanship of our nation.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/6bffe73e.opus",
+   "ps": "ˌI hˈOp mˈɔɹ pˈipᵊl wɪl lˈɜɹn əbˈWt ʤˌinˈɑnz ɪntˈænʤəbᵊl kˈʌlʧəɹəl hˈɛɹəTɪʤ , bəkˈʌz ɪts ɐ tɹˈɛʒəɹ ʌv ˌWəɹ sˈɪTi ænd ɐ sˈɪmbᵊl ʌv ðə ɡɹˈAt kɹˈæftsmᵊnʃˌɪp ʌv ˌWəɹ nˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We should love these traditions and help carry them forward, so the world can see the beauty of our culture.",
+   "key": "6d377faa",
+   "text": "We should love these traditions and help carry them forward, so the world can see the beauty of our culture.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/6d377faa.opus",
+   "ps": "wˌi ʃˌʊd lˈʌv ðiz tɹədˈɪʃənz ænd hˈɛlp kˈɛɹi ðˌɛm fˈɔɹwəɹd , sˌO ðə wˈɜɹld kæn sˈi ðə bjˈuTi ʌv ˌWəɹ kˈʌlʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Grow with Difficulties",
+   "key": "ec054a73",
+   "text": "Grow with Difficulties.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/ec054a73.opus",
+   "ps": "ɡɹˈO wɪð dˈɪfəkəltiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Life is full of difficulties, and overcoming them helps us grow stronger.",
+   "key": "95c11f3d",
+   "text": "Life is full of difficulties, and overcoming them helps us grow stronger.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/95c11f3d.opus",
+   "ps": "lˈIf ɪz fˈʊl ʌv dˈɪfəkəltiz , ænd ˌOvəɹkˈʌmɪŋ ðˌɛm hˈɛlps ˌʌs ɡɹˈO stɹˈɔŋɡəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Last term, I faced a big challenge in the 800-meter running test.",
+   "key": "1f92ce30",
+   "text": "Last term, I faced a big challenge in the 800-meter running test.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/1f92ce30.opus",
+   "ps": "lˈæst tˈɜɹm , ˌI fˈAst ɐ bˈɪɡ ʧˈælənʤ ɪn ði ˈAt hˈʌndɹəd mˈiTəɹ ɹˈʌnɪŋ tˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I always fell behind and felt so upset that I almost gave up.",
+   "key": "38e6e08f",
+   "text": "I always fell behind and felt so upset that I almost gave up.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/38e6e08f.opus",
+   "ps": "ˌI ˈɔlwˌAz fˈɛl bəhˈInd ænd fˈɛlt sˌO ˌʌpsˈɛt ðæt ˌI ˈɔlmOst ɡˈAv ˌʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Seeing my trouble, my PE teacher encouraged me warmly.",
+   "key": "c3b8fc47",
+   "text": "Seeing my trouble, my PE teacher encouraged me warmly.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/c3b8fc47.opus",
+   "ps": "sˈiɪŋ mI tɹˈʌbᵊl , mI pˌi ˈi tˈiʧəɹ ɪnkˈɜɹɪʤd mˌi wˈɔɹmli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He advised me to practice step by step and run for twenty minutes every evening.",
+   "key": "b9f91d3d",
+   "text": "He advised me to practice step by step and run for twenty minutes every evening.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/b9f91d3d.opus",
+   "ps": "hˌi ədvˈIzd mˌi tə pɹˈæktəs stˈɛp bI stˈɛp ænd ɹˈʌn fɔɹ twˈɛnti mˈɪnəts ˈɛvəɹi ˈivnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My best friend also ran beside me and cheered me on whenever I felt tired.",
+   "key": "6ac460dd",
+   "text": "My best friend also ran beside me and cheered me on whenever I felt tired.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/6ac460dd.opus",
+   "ps": "mˌI bˈɛst fɹˈɛnd ˈɔlsO ɹˈæn bəsˈId mˌi ænd ʧˈɪɹd mˌi ˌɔn wənˈɛvəɹ ˌI fˈɛlt tˈIəɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "With their help and my daily effort, I finally passed the test with a good grade.",
+   "key": "640c8e3e",
+   "text": "With their help and my daily effort, I finally passed the test with a good grade.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/640c8e3e.opus",
+   "ps": "wˌɪð ðɛɹ hˈɛlp ænd mI dˈAli ˈɛfəɹt , ˌI fˈInᵊli pˈæst ðə tˈɛst wɪð ɐ ɡˈʊd ɡɹˈAd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This experience has taught me never to give up easily.",
+   "key": "0dc31c24",
+   "text": "This experience has taught me never to give up easily.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/0dc31c24.opus",
+   "ps": "ðˌɪs ɪkspˈɪɹiəns hæz tˈɔt mˌi nˈɛvəɹ tə ɡˈɪv ˌʌp ˈizᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Difficulties are stepping stones that push us to become better.",
+   "key": "3057fe09",
+   "text": "Difficulties are stepping stones that push us to become better.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/3057fe09.opus",
+   "ps": "dˈɪfəkəltiz ɑɹ stˈɛpɪŋ stˈOnz ðæt pˈʊʃ ˌʌs tə bəkˈʌm bˈɛTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Could you please take the dog for a walk, Lingling?",
+   "key": "7efbb8b3",
+   "text": "Could you please take the dog for a walk, Lingling?",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/7efbb8b3.opus",
+   "ps": "kˌʊd ju plˈiz tˈAk ðə dˈɔɡ fɔɹ ɐ wˈɔk , lˌiŋlˈiŋ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Could you please walk the dog, Lingling?",
+   "key": "0352a2f8",
+   "text": "Could you please walk the dog, Lingling?",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/0352a2f8.opus",
+   "ps": "kˌʊd ju plˈiz wˈɔk ðə dˈɔɡ , lˌiŋlˈiŋ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Would you mind taking the dog for a walk, Lingling?",
+   "key": "fc4fac9e",
+   "text": "Would you mind taking the dog for a walk, Lingling?",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/fc4fac9e.opus",
+   "ps": "wˌʊd ju mˈInd tˈAkɪŋ ðə dˈɔɡ fɔɹ ɐ wˈɔk , lˌiŋlˈiŋ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He was getting an X-ray in the hospital.",
+   "key": "46068a5d",
+   "text": "He was getting an X-ray in the hospital.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/46068a5d.opus",
+   "ps": "hˌi wʌz ɡˈɛTɪŋ ɐn ˈɛksɹˌA ɪn ðə hˈɑspˌɪTᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He was seeing a dentist in the hospital.",
+   "key": "4704cf10",
+   "text": "He was seeing a dentist in the hospital.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/4704cf10.opus",
+   "ps": "hˌi wʌz sˈiɪŋ ɐ dˈɛntɪst ɪn ðə hˈɑspˌɪTᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Have you ever been to Xueye Lake?",
+   "key": "fb6273ab",
+   "text": "Have you ever been to Xueye Lake?",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/fb6273ab.opus",
+   "ps": "hˌæv ju ˈɛvəɹ bɪn tə ʃwˌɛjˈɛ lˈAk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Have you been to Xueye Lake?",
+   "key": "111d7773",
+   "text": "Have you been to Xueye Lake?",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/111d7773.opus",
+   "ps": "hˌæv ju bɪn tə ʃwˌɛjˈɛ lˈAk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Have you ever visited Xueye Lake?",
+   "key": "061a5eae",
+   "text": "Have you ever visited Xueye Lake?",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/061a5eae.opus",
+   "ps": "hˌæv ju ˈɛvəɹ vˈɪzɪTᵻd ʃwˌɛjˈɛ lˈAk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He shot the suns.",
+   "key": "77fe26e6",
+   "text": "He shot the suns.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/77fe26e6.opus",
+   "ps": "hˌi ʃˈɑt ðə sˈʌnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Hou Yi shot the suns.",
+   "key": "dd36036d",
+   "text": "Hou Yi shot the suns.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/dd36036d.opus",
+   "ps": "hˈO jˈi ʃˈɑt ðə sˈʌnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He shot the sun.",
+   "key": "505e61bb",
+   "text": "He shot the sun.",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/505e61bb.opus",
+   "ps": "hˌi ʃˈɑt ðə sˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "How long have you had this bread maker?",
+   "key": "54113e5c",
+   "text": "How long have you had this bread maker?",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/54113e5c.opus",
+   "ps": "hˌW lˈɔŋ hæv ju hæd ðɪs bɹˈɛd mˈAkəɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "How long have you owned the bread maker?",
+   "key": "5b8a792b",
+   "text": "How long have you owned the bread maker?",
+   "file": "audio/s/jn-8-eng-b-lixia-fin-2025/5b8a792b.opus",
+   "ps": "hˌW lˈɔŋ hæv ju ˈOnd ðə bɹˈɛd mˈAkəɹ ?"
+  }
+ ]
+}
