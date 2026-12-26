@@ -1,0 +1,1531 @@
+{
+ "id": "jn-8-eng-a-shizhong-fin-2024",
+ "unknown": [
+  "Betty=bˈɛTi",
+  "Linda=lˈɪndə",
+  "hometown=hˈOmtWn"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "One day, a rabbit and a hedgehog (刺猬) were walking when the rabbit tripped over (被……绊倒) a stick (枝条).",
+   "key": "b3c69c67",
+   "text": "One day, a rabbit and a hedgehog were walking when the rabbit tripped over a stick.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/b3c69c67.opus",
+   "ps": "wˈʌn dˈA , ɐ ɹˈæbət ænd ɐ hˈɛʤhˌɔɡ wɜɹ wˈɔkɪŋ wˌɛn ðə ɹˈæbət tɹˈɪpt ˈOvəɹ ɐ stˈɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The rabbit got angry and kicked the stick away.",
+   "key": "6122d11e",
+   "text": "The rabbit got angry and kicked the stick away.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/6122d11e.opus",
+   "ps": "ðə ɹˈæbət ɡɑt ˈæŋɡɹi ænd kˈɪkt ðə stˈɪk əwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But the hedgehog picked up the stick.",
+   "key": "75fe51ac",
+   "text": "But the hedgehog picked up the stick.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/75fe51ac.opus",
+   "ps": "bˌʌt ðə hˈɛʤhˌɔɡ pˈɪkt ˌʌp ðə stˈɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Perhaps I can make good use of it,\" he thought.",
+   "key": "98dc000b",
+   "text": "\"Perhaps I can make good use of it,\" he thought.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/98dc000b.opus",
+   "ps": "“ pəɹhˈæps ˌI kæn mˌAk ɡˈʊd jˈus ʌv ɪt , ” hi θˈɔt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After a while, they came to a river.",
+   "key": "e8a65a1b",
+   "text": "After a while, they came to a river.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/e8a65a1b.opus",
+   "ps": "ˈæftəɹ ɐ wˌIl , ðA kˈAm tə ɐ ɹˈɪvəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"I can't swim.",
+   "key": "2dade133",
+   "text": "\"I can't swim.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/2dade133.opus",
+   "ps": "“ ˌI kˈænt swˈɪm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "How can I reach the other side?\" said the hedgehog.",
+   "key": "56d03a07",
+   "text": "How can I reach the other side?\" said the hedgehog.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/56d03a07.opus",
+   "ps": "hˌW kæn ˌI ɹˈiʧ ði ˈʌðəɹ sˈId ? ” sˈɛd ðə hˈɛʤhˌɔɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Ha!",
+   "key": "de446359",
+   "text": "\"Ha!",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/de446359.opus",
+   "ps": "“ hˈɑ !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It's not hard,\" said the rabbit.",
+   "key": "5a2916ce",
+   "text": "It's not hard,\" said the rabbit.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/5a2916ce.opus",
+   "ps": "ˌɪts nˌɑt hˈɑɹd , ” sˈɛd ðə ɹˈæbət ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After saying that, he jumped over the water easily.",
+   "key": "6f46005c",
+   "text": "After saying that, he jumped over the water easily.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/6f46005c.opus",
+   "ps": "ˈæftəɹ sˈAɪŋ ðæt , hi ʤˈʌmpt ˈOvəɹ ðə wˈɔTəɹ ˈizᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "At the same time, the hedgehog was putting the stick into the water.",
+   "key": "b8cd5e97",
+   "text": "At the same time, the hedgehog was putting the stick into the water.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/b8cd5e97.opus",
+   "ps": "ˌæt ðə sˈAm tˈIm , ðə hˈɛʤhˌɔɡ wʌz pˈʊTɪŋ ðə stˈɪk ˈɪntu ðə wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Put the stick aside.",
+   "key": "91647655",
+   "text": "\"Put the stick aside.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/91647655.opus",
+   "ps": "“ pˌʊt ðə stˈɪk əsˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Why don't you try to jump like me?\" said the rabbit.",
+   "key": "8a711cb4",
+   "text": "Why don't you try to jump like me?\" said the rabbit.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/8a711cb4.opus",
+   "ps": "wˌI dˈOnt ju tɹˈI tə ʤˈʌmp lˈIk mˌi ? ” sˈɛd ðə ɹˈæbət ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The next second, however, the hedgehog lifted himself with the stick and flew over the river.",
+   "key": "605b4b26",
+   "text": "The next second, however, the hedgehog lifted himself with the stick and flew over the river.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/605b4b26.opus",
+   "ps": "ðə nˈɛkst sˈɛkənd , hWˈɛvəɹ , ðə hˈɛʤhˌɔɡ lˈɪftᵻd hɪmsˈɛlf wɪð ðə stˈɪk ænd flˈu ˈOvəɹ ðə ɹˈɪvəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Then they came to a large area of wet land.",
+   "key": "cd3b84fc",
+   "text": "Then they came to a large area of wet land.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/cd3b84fc.opus",
+   "ps": "ðˈɛn ðA kˈAm tə ɐ lˈɑɹʤ ˈɛɹiə ʌv wˈɛt lˈænd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The rabbit happened to fall into it and was unable to move.",
+   "key": "5431b075",
+   "text": "The rabbit happened to fall into it and was unable to move.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/5431b075.opus",
+   "ps": "ðə ɹˈæbət hˈæpənd tə fˈɔl ˈɪntu ɪt ænd wʌz ˌʌnˈAbᵊl tə mˈuv ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "With the help of the stick, the hedgehog pulled him out in time, or he would lose his life there.",
+   "key": "4e99cd9f",
+   "text": "With the help of the stick, the hedgehog pulled him out in time, or he would lose his life there.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/4e99cd9f.opus",
+   "ps": "wˌɪð ðə hˈɛlp ʌv ðə stˈɪk , ðə hˈɛʤhˌɔɡ pˈʊld hˌɪm ˈWt ɪn tˈIm , ɔɹ hi wʊd lˈuz hɪz lˈIf ðˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The rabbit never thought the stick would be so useful.",
+   "key": "9d0097a8",
+   "text": "The rabbit never thought the stick would be so useful.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/9d0097a8.opus",
+   "ps": "ðə ɹˈæbət nˈɛvəɹ θˈɔt ðə stˈɪk wʊd bi sˌO jˈusfᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Luckily, you picked it up,\" he said to the hedgehog.",
+   "key": "b8b7e304",
+   "text": "\"Luckily, you picked it up,\" he said to the hedgehog.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/b8b7e304.opus",
+   "ps": "“ lˈʌkəli , ju pˈɪkt ɪt ˌʌp , ” hi sˈɛd tə ðə hˈɛʤhˌɔɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "At that moment, a fox suddenly ran towards the rabbit.",
+   "key": "99493931",
+   "text": "At that moment, a fox suddenly ran towards the rabbit.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/99493931.opus",
+   "ps": "ˌæt ðˈæt mˈOmᵊnt , ɐ fˈɑks sˈʌdᵊnli ɹˈæn tˈɔɹdz ðə ɹˈæbət ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But when the fox got closer, the hedgehog waved the stick and beat the fox on the head.",
+   "key": "ee4b807f",
+   "text": "But when the fox got closer, the hedgehog waved the stick and beat the fox on the head.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/ee4b807f.opus",
+   "ps": "bˌʌt wˌɛn ðə fˈɑks ɡɑt klˈOsəɹ , ðə hˈɛʤhˌɔɡ wˈAvd ðə stˈɪk ænd bˈit ðə fˈɑks ˌɔn ðə hˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The fox was scared and ran away.",
+   "key": "dffddaac",
+   "text": "The fox was scared and ran away.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/dffddaac.opus",
+   "ps": "ðə fˈɑks wʌz skˈɛɹd ænd ɹˈæn əwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When it was dark, they finally made their way back home.",
+   "key": "5d3d471e",
+   "text": "When it was dark, they finally made their way back home.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/5d3d471e.opus",
+   "ps": "wˌɛn ɪt wʌz dˈɑɹk , ðA fˈInᵊli mˌAd ðɛɹ wˈA bˈæk hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The hedgehog gave the stick to the rabbit because he thought the rabbit might need it.",
+   "key": "cfe290dc",
+   "text": "The hedgehog gave the stick to the rabbit because he thought the rabbit might need it.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/cfe290dc.opus",
+   "ps": "ðə hˈɛʤhˌɔɡ ɡˈAv ðə stˈɪk tə ðə ɹˈæbət bəkˈʌz hi θˈɔt ðə ɹˈæbət mˌIt nˈid ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Thank you,\" said the rabbit. \"But how about you?\"",
+   "key": "08a992ee",
+   "text": "\"Thank you,\" said the rabbit. \"But how about you?\"",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/08a992ee.opus",
+   "ps": "“ θˈæŋk ju , ” sˈɛd ðə ɹˈæbət . “ bˌʌt hˌW əbˈWt ju ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"It doesn't matter.",
+   "key": "dfd419b3",
+   "text": "\"It doesn't matter.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/dfd419b3.opus",
+   "ps": "“ ˌɪt dˈʌzᵊnt mˈæTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What's really helpful is wisdom (智慧),\" said the hedgehog.",
+   "key": "bb33efc0",
+   "text": "What's really helpful is wisdom,\" said the hedgehog.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/bb33efc0.opus",
+   "ps": "wˌʌts ɹˈiᵊli hˈɛlpfᵊl ɪz wˈɪzdəm , ” sˈɛd ðə hˈɛʤhˌɔɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Hello? This is Linda.",
+   "key": "66ac4eb7",
+   "text": "A: Hello? This is Linda.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/66ac4eb7.opus",
+   "ps": "ˈA : həlˈO ? ðˌɪs ɪz lˈɪndə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Hi, Linda. It's Ted here. What's up?",
+   "key": "4af957f6",
+   "text": "B: Hi, Linda. It's Ted here. What's up?",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/4af957f6.opus",
+   "ps": "bˈi : hˈI , lˈɪndə . ˌɪts tˈɛd hˈɪɹ . wˌʌts ˌʌp ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Not much, just watching TV. How about with you?",
+   "key": "75a53438",
+   "text": "A: Not much, just watching TV. How about with you?",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/75a53438.opus",
+   "ps": "ˈA : nˌɑt mˈʌʧ , ʤˈʌst wˈɑʧɪŋ tˌivˈi . hˌW əbˈWt wɪð ju ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Well, I'm calling to ask for help. My daughter Amy is going to spend her vacation in your city.",
+   "key": "ac397021",
+   "text": "B: Well, I'm calling to ask for help. My daughter Amy is going to spend her vacation in your city.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/ac397021.opus",
+   "ps": "bˈi : wˈɛl , ˌIm kˈɔlɪŋ tʊ ˈæsk fɔɹ hˈɛlp . mˌI dˈɔTəɹ ˈAmi ɪz ɡˈOɪŋ tə spˈɛnd hɜɹ vAkˈAʃən ɪn jʊɹ sˈɪTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Great! How long will she stay?",
+   "key": "1bcee8ea",
+   "text": "A: Great! How long will she stay?",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/1bcee8ea.opus",
+   "ps": "ˈA : ɡɹˈAt ! hˌW lˈɔŋ wɪl ʃi stˈA ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: For two weeks.",
+   "key": "d4c56695",
+   "text": "B: For two weeks.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/d4c56695.opus",
+   "ps": "bˈi : fˌɔɹ tˈu wˈiks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Well, I remember I met Amy two years ago. What does she look like now?",
+   "key": "11c317cf",
+   "text": "A: Well, I remember I met Amy two years ago. What does she look like now?",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/11c317cf.opus",
+   "ps": "ˈA : wˈɛl , ˌI ɹəmˈɛmbəɹ ˌI mˈɛt ˈAmi tˈu jˈɪɹz əɡˈO . wˌʌt dˈʌz ʃi lˈʊk lˈIk nˈW ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: She is tall and has long hair now.",
+   "key": "8a3353cf",
+   "text": "B: She is tall and has long hair now.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/8a3353cf.opus",
+   "ps": "bˈi : ʃˌi ɪz tˈɔl ænd hæz lˈɔŋ hˈɛɹ nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: By the way, when is she arriving?",
+   "key": "02e2855a",
+   "text": "A: By the way, when is she arriving?",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/02e2855a.opus",
+   "ps": "ˈA : bˌI ðə wˈA , wˌɛn ɪz ʃi əɹˈIvɪŋ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: On the afternoon of January 26th. Can you meet her at the train station?",
+   "key": "394edac4",
+   "text": "B: On the afternoon of January 26th. Can you meet her at the train station?",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/394edac4.opus",
+   "ps": "bˈi : ˌɔn ði ˌæftəɹnˈun ʌv ʤˈænjəwˌɛɹi twˈɛnti sˈɪksθ . kˌæn ju mˈit hɜɹ æt ðə tɹˈAn stˈAʃən ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: No problem. I'll drive there to meet her then.",
+   "key": "467509ca",
+   "text": "A: No problem. I'll drive there to meet her then.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/467509ca.opus",
+   "ps": "ˈA : nˈO pɹˈɑbləm . ˌIl dɹˈIv ðɛɹ tə mˈit hɜɹ ðˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Thank you, Linda.",
+   "key": "3479f48c",
+   "text": "B: Thank you, Linda.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/3479f48c.opus",
+   "ps": "bˈi : θˈæŋk ju , lˈɪndə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: My pleasure.",
+   "key": "4b22c1cf",
+   "text": "A: My pleasure.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/4b22c1cf.opus",
+   "ps": "ˈA : mˌI plˈɛʒəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Today is Monday, January 15th.",
+   "key": "71c32428",
+   "text": "Today is Monday, January 15th.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/71c32428.opus",
+   "ps": "tədˈA ɪz mˈʌndˌA , ʤˈænjəwˌɛɹi fˌɪftˈinθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Betty already received a pile of invitation cards at school.",
+   "key": "13d24667",
+   "text": "Betty already received a pile of invitation cards at school.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/13d24667.opus",
+   "ps": "bˈɛTi ˌɔlɹˈɛdi ɹəsˈivd ɐ pˈIl ʌv ˌɪnvətˈAʃən kˈɑɹdz æt skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Here is one from Sarah.",
+   "key": "085b32ba",
+   "text": "Here is one from Sarah.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/085b32ba.opus",
+   "ps": "hˈɪɹ ɪz wˈʌn fɹʌm sˈɛɹə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dear Betty, I'm writing to thank you for planning the special party for me last Friday.",
+   "key": "1c7d96f0",
+   "text": "Dear Betty, I'm writing to thank you for planning the special party for me last Friday.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/1c7d96f0.opus",
+   "ps": "dˈɪɹ bˈɛTi , ˌIm ɹˈITɪŋ tə θˈæŋk ju fɔɹ plˈænɪŋ ðə spˈɛʃᵊl pˈɑɹTi fɔɹ mˌi lˈæst fɹˈIdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I love this new class. I felt love from everyone in our class. ♥",
+   "key": "0c53a2f0",
+   "text": "I love this new class. I felt love from everyone in our class. ♥.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/0c53a2f0.opus",
+   "ps": "ˌI lˈʌv ðɪs nˈu klˈæs . ˌI fˈɛlt lˈʌv fɹʌm ˈɛvɹiwən ɪn ˌWəɹ klˈæs . hˈɑɹt sˈut ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The party games were interesting.",
+   "key": "c50b31f8",
+   "text": "The party games were interesting.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/c50b31f8.opus",
+   "ps": "ðə pˈɑɹTi ɡˈAmz wɜɹ ˈɪntɹəstɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I like Tony's song and Carson's swing dance best. ☺",
+   "key": "3a9a4e5a",
+   "text": "I like Tony's song and Carson's swing dance best. ☺.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/3a9a4e5a.opus",
+   "ps": "ˌI lˈIk tˈOniz sˈɔŋ ænd kˈɑɹsənz swˈɪŋ dˈæns bˈɛst . smˈIlɪŋ fˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My family are planning a housewarming party on January 20th.",
+   "key": "596e783d",
+   "text": "My family are planning a housewarming party on January 20th.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/596e783d.opus",
+   "ps": "mˌI fˈæmᵊli ɑɹ plˈænɪŋ ɐ hˈWswˌɔɹmɪŋ pˈɑɹTi ˌɔn ʤˈænjəwˌɛɹi twˈɛntiəθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Come and fill our new home with wonderful friends, family and memories.",
+   "key": "e96fdd19",
+   "text": "Come and fill our new home with wonderful friends, family and memories.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/e96fdd19.opus",
+   "ps": "kˈʌm ænd fˈɪl ˌWəɹ nˈu hˈOm wɪð wˈʌndəɹfᵊl fɹˈɛndz , fˈæmᵊli ænd mˈɛməɹiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Home address: 123 Mulberry Lane Houston TX123 · Can you come to the party? If so, please email me by Thursday. Sarah",
+   "key": "031bf852",
+   "text": "Home address: 123 Mulberry Lane Houston TX123. Can you come to the party? If so, please email me by Thursday. Sarah.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/031bf852.opus",
+   "ps": "hˈOm ədɹˈɛs : wˈʌn hˈʌndɹəd twˈɛnti θɹˈi mˈʌlbˌɛɹi lˈAn hjˈustᵊn tˌiˈɛks wˈʌn twˈɛnti θɹˈi . kˌæn ju kˈʌm tə ðə pˈɑɹTi ? ˌɪf sˌO , plˈiz ˈimˌAl mˌi bI θˈɜɹzdˌA . sˈɛɹə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It was a hot day.",
+   "key": "60756b13",
+   "text": "It was a hot day.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/60756b13.opus",
+   "ps": "ˌɪt wʌz ɐ hˈɑt dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mark and Tony were glad that they weren't lugging (用力拖) cans today.",
+   "key": "b0588c2b",
+   "text": "Mark and Tony were glad that they weren't lugging cans today.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/b0588c2b.opus",
+   "ps": "mˈɑɹk ænd tˈOni wɜɹ ɡlˈæd ðæt ðA wˌɜɹnt lˈʌɡɪŋ kænz tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It was Wednesday yesterday, and it took hours to get all of the cans they had saved to the recycling (回收) center.",
+   "key": "f2d713e0",
+   "text": "It was Wednesday yesterday, and it took hours to get all of the cans they had saved to the recycling center.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/f2d713e0.opus",
+   "ps": "ˌɪt wʌz wˈɛnzdˌA jˈɛstəɹdˌA , ænd ɪt tˈʊk ˈWəɹz tə ɡɛt ˈɔl ʌv ðə kænz ðA hæd sˈAvd tə ðə ɹisˈIkᵊlɪŋ sˈɛntəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Today, the boys had to know how much money they got and what to do with it.",
+   "key": "ea06d220",
+   "text": "Today, the boys had to know how much money they got and what to do with it.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/ea06d220.opus",
+   "ps": "tədˈA , ðə bˈYz hæd tə nˈO hˌW mˈʌʧ mˈʌni ðA ɡɑt ænd wˌʌt tə dˈu wɪð ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They talked about bikes and basketballs. They dreamed about rockets and hot air balloons (气球).",
+   "key": "aaf85259",
+   "text": "They talked about bikes and basketballs. They dreamed about rockets and hot air balloons.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/aaf85259.opus",
+   "ps": "ðˌA tˈɔkt əbˈWt bˈIks ænd bˈæskətbˌɔlz . ðˌA dɹˈimd əbˈWt ɹˈɑkəts ænd hˈɑt ˈɛɹ bəlˈunz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "As they walked, Mark bent over and picked up a can without even thinking about it.",
+   "key": "e71e1f90",
+   "text": "As they walked, Mark bent over and picked up a can without even thinking about it.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/e71e1f90.opus",
+   "ps": "ˌæz ðA wˈɔkt , mˈɑɹk bˈɛnt ˈOvəɹ ænd pˈɪkt ˌʌp ɐ kæn wɪðˈWt ˈivən θˈɪŋkɪŋ əbˈWt ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When he saw the can in his hand, he laughed.",
+   "key": "d7e86b9b",
+   "text": "When he saw the can in his hand, he laughed.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/d7e86b9b.opus",
+   "ps": "wˌɛn hi sˈɔ ðə kæn ɪn hɪz hˈænd , hi lˈæft ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Old habits die hard,\" Tony said. \"Maybe we had better buy more rubbish (垃圾) bags!\"",
+   "key": "b49b78c8",
+   "text": "\"Old habits die hard,\" Tony said. \"Maybe we had better buy more rubbish bags!\"",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/b49b78c8.opus",
+   "ps": "“ ˈOld hˈæbəts dˈI hˈɑɹd , ” tˈOni sˈɛd . “ mˈAbi wi hæd bˈɛTəɹ bˈI mˈɔɹ ɹˈʌbɪʃ bˈæɡz ! ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mark and Tony were still laughing about picking up cans when they caught up with Mr. Thomas.",
+   "key": "d25ef751",
+   "text": "Mark and Tony were still laughing about picking up cans when they caught up with Mr. Thomas.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/d25ef751.opus",
+   "ps": "mˈɑɹk ænd tˈOni wɜɹ stˈɪl lˈæfɪŋ əbˈWt pˈɪkɪŋ ˌʌp kænz wˌɛn ðA kˈɔt ˌʌp wɪð mˈɪstəɹ tˈɑməs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Hi, Mr. Thomas,\" smiled Tony, \"Where are you heading?\"",
+   "key": "61a65d0e",
+   "text": "\"Hi, Mr. Thomas,\" smiled Tony, \"Where are you heading?\"",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/61a65d0e.opus",
+   "ps": "“ hˈI , mˈɪstəɹ tˈɑməs , ” smˈIld tˈOni , “ wˌɛɹ ɑɹ ju hˈɛdɪŋ ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mr. Thomas seemed pleased to see them.",
+   "key": "01a554b5",
+   "text": "Mr. Thomas seemed pleased to see them.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/01a554b5.opus",
+   "ps": "mˈɪstəɹ tˈɑməs sˈimd plˈizd tə sˈi ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Well, I'm on my way to help at the food pantry (食品柜).\"",
+   "key": "aebb0a4c",
+   "text": "\"Well, I'm on my way to help at the food pantry.\"",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/aebb0a4c.opus",
+   "ps": "“ wˈɛl , ˌIm ˌɔn mI wˈA tə hˈɛlp æt ðə fˈud pˈæntɹi . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"What goes on there?\" Mark asked.",
+   "key": "f1b4df06",
+   "text": "\"What goes on there?\" Mark asked.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/f1b4df06.opus",
+   "ps": "“ wˌʌt ɡˈOz ˌɔn ðˈɛɹ ? ” mˈɑɹk ˈæskt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Oh, they always need to help pack or unpack cans of food,\" Mr. Thomas answered. \"The pantry helps those people who don't have enough money to buy food.\"",
+   "key": "cdbb1d1d",
+   "text": "\"Oh, they always need to help pack or unpack cans of food,\" Mr. Thomas answered. \"The pantry helps those people who don't have enough money to buy food.\"",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/cdbb1d1d.opus",
+   "ps": "“ ˈO , ðA ˈɔlwˌAz nˈid tə hˈɛlp pˈæk ɔɹ ˌʌnpˈæk kænz ʌv fˈud , ” mˈɪstəɹ tˈɑməs ˈænsəɹd . “ ðə pˈæntɹi hˈɛlps ðOz pˈipᵊl hˌu dˈOnt hæv ɪnˈʌf mˈʌni tə bˈI fˈud . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Not enough money for food?\" said the boys together.",
+   "key": "5f4efdf3",
+   "text": "\"Not enough money for food?\" said the boys together.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/5f4efdf3.opus",
+   "ps": "“ nˌɑt ɪnˈʌf mˈʌni fɔɹ fˈud ? ” sˈɛd ðə bˈYz təɡˈɛðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They looked at each other and agreed.",
+   "key": "d8ace128",
+   "text": "They looked at each other and agreed.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/d8ace128.opus",
+   "ps": "ðˌA lˈʊkt æt ˈiʧ ˈʌðəɹ ænd əɡɹˈid ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Can we come along, Mr. Thomas?\" Tony asked. \"I think we just found out what to do with our recycling money.\"",
+   "key": "48eff121",
+   "text": "\"Can we come along, Mr. Thomas?\" Tony asked. \"I think we just found out what to do with our recycling money.\"",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/48eff121.opus",
+   "ps": "“ kˌæn wi kˈʌm əlˈɔŋ , mˈɪstəɹ tˈɑməs ? ” tˈOni ˈæskt . “ ˌI θˈɪŋk wi ʤˈʌst fˈWnd ˈWt wˌʌt tə dˈu wɪð ˌWəɹ ɹisˈIkᵊlɪŋ mˈʌni . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "China is a big country.",
+   "key": "01d11b63",
+   "text": "China is a big country.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/01d11b63.opus",
+   "ps": "ʧˈInə ɪz ɐ bˈɪɡ kˈʌntɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Are the north and the south very different?",
+   "key": "61853b3c",
+   "text": "Are the north and the south very different?",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/61853b3c.opus",
+   "ps": "ˌɑɹ ðə nˈɔɹθ ænd ðə sˈWθ vˈɛɹi dˈɪfəɹənt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Three students from different cities are giving their opinions on this topic.",
+   "key": "c79d63d4",
+   "text": "Three students from different cities are giving their opinions on this topic.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/c79d63d4.opus",
+   "ps": "θɹˈi stˈudᵊnts fɹʌm dˈɪfəɹənt sˈɪTiz ɑɹ ɡˈɪvɪŋ ðɛɹ əpˈɪnjᵊnz ˌɔn ðɪs tˈɑpɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I think the biggest difference is the language.",
+   "key": "8b57e4dc",
+   "text": "I think the biggest difference is the language.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/8b57e4dc.opus",
+   "ps": "ˌI θˈɪŋk ðə bˈɪɡᵻst dˈɪfəɹəns ɪz ðə lˈæŋɡwɪʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Each place in China has its own dialect (方言).",
+   "key": "a6ae522f",
+   "text": "Each place in China has its own dialect.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/a6ae522f.opus",
+   "ps": "ˈiʧ plˈAs ɪn ʧˈInə hæz ɪts ˈOn dˈIəlˌɛkt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For example, people in my hometown, Xiamen, speak Minnan dialect.",
+   "key": "16a7ed38",
+   "text": "For example, people in my hometown, Xiamen, speak Minnan dialect.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/16a7ed38.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , pˈipᵊl ɪn mI hˈOmtWn , ʃjˌɑmˈʌn , spˈik mˌinnˈɑn dˈIəlˌɛkt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But it's hard for people from the north to understand it while talking with each other!",
+   "key": "3580aa63",
+   "text": "But it's hard for people from the north to understand it while talking with each other!",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/3580aa63.opus",
+   "ps": "bˌʌt ɪts hˈɑɹd fɔɹ pˈipᵊl fɹʌm ðə nˈɔɹθ tʊ ˌʌndəɹstˈænd ɪt wˌIl tˈɔkɪŋ wɪð ˈiʧ ˈʌðəɹ !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Luckily, China has done a good job in teaching people Putonghua, which makes it easy for people in different places to communicate well with each other.",
+   "key": "b44cf7ec",
+   "text": "Luckily, China has done a good job in teaching people Putonghua, which makes it easy for people in different places to communicate well with each other.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/b44cf7ec.opus",
+   "ps": "lˈʌkəli , ʧˈInə hæz dˈʌn ɐ ɡˈʊd ʤˈɑb ɪn tˈiʧɪŋ pˈipᵊl pˌutˌɔŋhwˈɑ , wˌɪʧ mˌAks ɪt ˈizi fɔɹ pˈipᵊl ɪn dˈɪfəɹənt plˈAsᵻz tə kəmjˈunəkˌAt wˈɛl wɪð ˈiʧ ˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I think the food in the north is different from that in the south.",
+   "key": "cb1fb435",
+   "text": "I think the food in the north is different from that in the south.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/cb1fb435.opus",
+   "ps": "ˌI θˈɪŋk ðə fˈud ɪn ðə nˈɔɹθ ɪz dˈɪfəɹənt fɹʌm ðˈæt ɪn ðə sˈWθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I grew up in Jinan, a northern city.",
+   "key": "3fd9194f",
+   "text": "I grew up in Jinan, a northern city.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/3fd9194f.opus",
+   "ps": "ˌI ɡɹˈu ˌʌp ɪn ʤˌinˈɑn , ɐ nˈɔɹðəɹn sˈɪTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jinan is famous for youxuan and tianmo.",
+   "key": "4082c8ef",
+   "text": "Jinan is famous for youxuan and tianmo.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/4082c8ef.opus",
+   "ps": "ʤˌinˈɑn ɪz fˈAməs fɔɹ jˌOʃwˈɛn ænd tjˌɛnmˈɔ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Last year, I visited Hunan. I was surprised by the rice there. It was not as sweet as that in the north.",
+   "key": "c88159f0",
+   "text": "Last year, I visited Hunan. I was surprised by the rice there. It was not as sweet as that in the north.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/c88159f0.opus",
+   "ps": "lˈæst jˈɪɹ , ˌI vˈɪzɪTᵻd hˌunˈɑn . ˌI wʌz səɹpɹˈIzd bI ðə ɹˈIs ðˈɛɹ . ˌɪt wʌz nˌɑt æz swˈit æz ðˈæt ɪn ðə nˈɔɹθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This is because of the difference in rain and heat.",
+   "key": "fb3e1558",
+   "text": "This is because of the difference in rain and heat.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/fb3e1558.opus",
+   "ps": "ðˌɪs ɪz bəkˈʌz ʌv ðə dˈɪfəɹəns ɪn ɹˈAn ænd hˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "And people in different parts have different tastes.",
+   "key": "682f47d0",
+   "text": "And people in different parts have different tastes.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/682f47d0.opus",
+   "ps": "ˌænd pˈipᵊl ɪn dˈɪfəɹənt pˈɑɹts hæv dˈɪfəɹənt tˈAsts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You can find differences in old Chinese poems.",
+   "key": "86e06df8",
+   "text": "You can find differences in old Chinese poems.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/86e06df8.opus",
+   "ps": "jˌu kæn fˈInd dˈɪfəɹənsᵻz ɪn ˈOld ʧˌInˈiz pˈOəmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I live in Hangzhou.",
+   "key": "a57e75a9",
+   "text": "I live in Hangzhou.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/a57e75a9.opus",
+   "ps": "ˌI lˈɪv ɪn hæŋʤˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "China's poet Su Shi once wrote about the West Lake here: \"The brimming waves delight the eye on sunny days; The dimming hills present a rare view in rainy haze.\" (水光潋滟晴方好，山色空蒙雨亦奇。)",
+   "key": "aee8d473",
+   "text": "China's poet Su Shi once wrote about the West Lake here: \"The brimming waves delight the eye on sunny days; The dimming hills present a rare view in rainy haze.\"",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/aee8d473.opus",
+   "ps": "ʧˈInəz pˈOət sˈu ʃˈɜɹ wˈʌns ɹˈOt əbˈWt ðə wˈɛst lˈAk hˈɪɹ : “ ðə bɹˈɪmɪŋ wˈAvz dəlˈIt ði ˈI ˌɔn sˈʌni dˈAz ; ðə dˈɪmɪŋ hˈɪlz pɹizˈɛnt ɐ ɹˈɛɹ vjˈu ɪn ɹˈAni hˈAz . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But if you read poems about the north, you'll find that \"In boundless desert lonely smoke rises straight\" (大漠孤烟直).",
+   "key": "7f17c3f4",
+   "text": "But if you read poems about the north, you'll find that \"In boundless desert lonely smoke rises straight\".",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/7f17c3f4.opus",
+   "ps": "bˌʌt ɪf ju ɹˈid pˈOəmz əbˈWt ðə nˈɔɹθ , jul fˈInd ðæt “ ɪn bˈWndləs dˈɛzəɹt lˈOnli smˈOk ɹˈIzᵻz stɹˈAt ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Quite different scenes, aren't they?",
+   "key": "c9f7da8d",
+   "text": "Quite different scenes, aren't they?",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/c9f7da8d.opus",
+   "ps": "kwˈIt dˈɪfəɹənt sˈinz , ˌɑɹnt ðA ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Long ago, there was a man called Sessa.",
+   "key": "9d93a820",
+   "text": "Long ago, there was a man called Sessa.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/9d93a820.opus",
+   "ps": "lˈɔŋ əɡˈO , ðɛɹ wʌz ɐ mˈæn kˈɔld sˈɛsə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He invented (发明) a new game to make his friend, the king, happy.",
+   "key": "ae3caa9b",
+   "text": "He invented a new game to make his friend, the king, happy.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/ae3caa9b.opus",
+   "ps": "hˌi ɪnvˈɛntᵻd ɐ nˈu ɡˈAm tə mˌAk hɪz fɹˈɛnd , ðə kˈɪŋ , hˈæpi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He called it \"chess\".",
+   "key": "e46fa2fe",
+   "text": "He called it \"chess\".",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/e46fa2fe.opus",
+   "ps": "hˌi kˈɔld ɪt “ ʧˈɛs ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The king loved it and decided to give him anything he liked.",
+   "key": "983bbba5",
+   "text": "The king loved it and decided to give him anything he liked.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/983bbba5.opus",
+   "ps": "ðə kˈɪŋ lˈʌvd ɪt ænd dəsˈIdᵻd tə ɡˈɪv hˌɪm ˈɛniθˌɪŋ hi lˈIkt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, Sessa told the king he only wanted some grains of wheat (小麦粒).",
+   "key": "8ebea7e8",
+   "text": "However, Sessa told the king he only wanted some grains of wheat.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/8ebea7e8.opus",
+   "ps": "hWˈɛvəɹ , sˈɛsə tˈOld ðə kˈɪŋ hi ˈOnli wˈɑntᵻd sˌʌm ɡɹˈAnz ʌv wˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"What?!\" said the king, greatly surprised.",
+   "key": "69fd7c59",
+   "text": "\"What?!\" said the king, greatly surprised.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/69fd7c59.opus",
+   "ps": "“ wˌʌt ? ! ” sˈɛd ðə kˈɪŋ , ɡɹˈAtli səɹpɹˈIzd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Since you enjoy my chessboard so much, just give me a grain of wheat on the first square (方格) of the chessboard, two grains on the second square, four for the third, and so on.",
+   "key": "48a5aeea",
+   "text": "\"Since you enjoy my chessboard so much, just give me a grain of wheat on the first square of the chessboard, two grains on the second square, four for the third, and so on.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/48a5aeea.opus",
+   "ps": "“ sˈɪns ju ɪnʤˈY mI ʧˈɛsbˌɔɹd sˌO mˈʌʧ , ʤˈʌst ɡˈɪv mˌi ɐ ɡɹˈAn ʌv wˈit ˌɔn ðə fˈɜɹst skwˈɛɹ ʌv ðə ʧˈɛsbˌɔɹd , tˈu ɡɹˈAnz ˌɔn ðə sˈɛkənd skwˈɛɹ , fˈɔɹ fɔɹ ðə θˈɜɹd , ænd sˌO ˌɔn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Each square doubles the amount (数量) of the last,\" replied Sessa.",
+   "key": "b553a775",
+   "text": "Each square doubles the amount of the last,\" replied Sessa.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/b553a775.opus",
+   "ps": "ˈiʧ skwˈɛɹ dˈʌbᵊlz ði əmˈWnt ʌv ðə lˈæst , ” ɹᵻplˈId sˈɛsə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Very well!\" the king told his prime minister (丞相), \"give it to him!\"",
+   "key": "ff794a96",
+   "text": "\"Very well!\" the king told his prime minister, \"give it to him!\"",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/ff794a96.opus",
+   "ps": "“ vˈɛɹi wˈɛl ! ” ðə kˈɪŋ tˈOld hɪz pɹˈIm mˈɪnəstəɹ , “ ɡˈɪv ɪt tə hˌɪm ! ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The first day, when the prime minister gave Sessa a grain of wheat, everyone laughed loudly.",
+   "key": "7b406a1b",
+   "text": "The first day, when the prime minister gave Sessa a grain of wheat, everyone laughed loudly.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/7b406a1b.opus",
+   "ps": "ðə fˈɜɹst dˈA , wˌɛn ðə pɹˈIm mˈɪnəstəɹ ɡˈAv sˈɛsə ɐ ɡɹˈAn ʌv wˈit , ˈɛvɹiwən lˈæft lˈWdli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The second day, he got two.",
+   "key": "24863a31",
+   "text": "The second day, he got two.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/24863a31.opus",
+   "ps": "ðə sˈɛkənd dˈA , hi ɡɑt tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The ninth day, Sessa received 256 grains.",
+   "key": "511d41f4",
+   "text": "The ninth day, Sessa received 256 grains.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/511d41f4.opus",
+   "ps": "ðə nˈInθ dˈA , sˈɛsə ɹəsˈivd tˈu hˈʌndɹəd fˈɪfti sˈɪks ɡɹˈAnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It took Sessa 16 days to get enough wheat to fill a large bag, but only one more day to get two bags.",
+   "key": "e70d8eae",
+   "text": "It took Sessa 16 days to get enough wheat to fill a large bag, but only one more day to get two bags.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/e70d8eae.opus",
+   "ps": "ˌɪt tˈʊk sˈɛsə sˌɪkstˈin dˈAz tə ɡɛt ɪnˈʌf wˈit tə fˈɪl ɐ lˈɑɹʤ bˈæɡ , bˌʌt ˈOnli wˈʌn mˈɔɹ dˈA tə ɡɛt tˈu bˈæɡz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "By the end of the month, wagons (马车) filled with grains were moving into Sessa's house.",
+   "key": "b22e2feb",
+   "text": "By the end of the month, wagons filled with grains were moving into Sessa's house.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/b22e2feb.opus",
+   "ps": "bˌI ði ˈɛnd ʌv ðə mˈʌnθ , wˈæɡᵊnz fˈɪld wɪð ɡɹˈAnz wɜɹ mˈuvɪŋ ˈɪntu sˈɛsəz hˈWs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The prime minister was very worried and went to see the king.",
+   "key": "92eca914",
+   "text": "The prime minister was very worried and went to see the king.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/92eca914.opus",
+   "ps": "ðə pɹˈIm mˈɪnəstəɹ wʌz vˈɛɹi wˈɜɹid ænd wˈɛnt tə sˈi ðə kˈɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Dear king!",
+   "key": "0e7b2683",
+   "text": "\"Dear king!",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/0e7b2683.opus",
+   "ps": "“ dˈɪɹ kˈɪŋ !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Sessa has now collected nearly all our wheat!",
+   "key": "1c6f6e53",
+   "text": "Sessa has now collected nearly all our wheat!",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/1c6f6e53.opus",
+   "ps": "sˈɛsə hæz nˈW kəlˈɛktᵻd nˈɪɹli ˈɔl ˌWəɹ wˈit !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If we continue, our wheat will soon be empty!\" he said.",
+   "key": "34aaa088",
+   "text": "If we continue, our wheat will soon be empty!\" he said.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/34aaa088.opus",
+   "ps": "ˌɪf wi kəntˈɪnju , ˌWəɹ wˈit wɪl sˈun bi ˈɛmpti ! ” hi sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Impossible!\" said the king.",
+   "key": "8db7f3c4",
+   "text": "\"Impossible!\" said the king.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/8db7f3c4.opus",
+   "ps": "“ ɪmpˈɑsəbᵊl ! ” sˈɛd ðə kˈɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But after he checked and double-checked, he found that by the 64th square, he should give Sessa a total of 18,446,744,073,709,551,615 grains of wheat!",
+   "key": "bd46d6cf",
+   "text": "But after he checked and double-checked, he found that by the 64th square, he should give Sessa a total of 18,446,744,073,709,551,615 grains of wheat!",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/bd46d6cf.opus",
+   "ps": "bˌʌt ˈæftəɹ hi ʧˈɛkt ænd dˌʌbᵊlʧˈɛkt , hi fˈWnd ðæt bI ðə sˈɪksti fˈɔɹθ skwˈɛɹ , hi ʃˌʊd ɡˈɪv sˈɛsə ɐ tˈOTᵊl ʌv ˌAtˈin kwɪntˈɪljən fˈɔɹ hˈʌndɹəd fˈɔɹTi sˈɪks kwɑdɹˈɪljən sˈɛvən hˈʌndɹəd fˈɔɹTi fˈɔɹ tɹˈɪljən sˈɛvənti θɹˈi bˈɪljən sˈɛvən hˈʌndɹəd nˈIn mˈɪljᵊn fˈIv hˈʌndɹəd fˈɪfti wˈʌn θˈWzᵊnd sˈɪks hˈʌndɹəd fˌɪftˈin ɡɹˈAnz ʌv wˈit !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The king had to call in Sessa and take back his words.",
+   "key": "4dac8e93",
+   "text": "The king had to call in Sessa and take back his words.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/4dac8e93.opus",
+   "ps": "ðə kˈɪŋ hæd tə kˈɔl ɪn sˈɛsə ænd tˈAk bˈæk hɪz wˈɜɹdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Sessa replied with a smile, \"I won't ask you for the second half of the chessboard.\"",
+   "key": "14ccba01",
+   "text": "Sessa replied with a smile, \"I won't ask you for the second half of the chessboard.\"",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/14ccba01.opus",
+   "ps": "sˈɛsə ɹᵻplˈId wɪð ɐ smˈIl , “ ˌI wOnt ˈæsk ju fɔɹ ðə sˈɛkənd hˈæf ʌv ðə ʧˈɛsbˌɔɹd . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "With that, the king and Sessa were still best friends and Sessa got what he wanted—a wiser king.",
+   "key": "aa9c74d8",
+   "text": "With that, the king and Sessa were still best friends and Sessa got what he wanted, a wiser king.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/aa9c74d8.opus",
+   "ps": "wˌɪð ðˈæt , ðə kˈɪŋ ænd sˈɛsə wɜɹ stˈɪl bˈɛst fɹˈɛndz ænd sˈɛsə ɡɑt wˌʌt hi wˈɑntᵻd , ɐ wˈIzəɹ kˈɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My cousin Mike came to my home last Sunday when my parents went out.",
+   "key": "9cd560e3",
+   "text": "My cousin Mike came to my home last Sunday when my parents went out.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/9cd560e3.opus",
+   "ps": "mˌI kˈʌzᵊn mˈIk kˈAm tə mI hˈOm lˈæst sˈʌndˌA wˌɛn mI pˈɛɹᵊnts wˈɛnt ˈWt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We watched an action movie on TV at first.",
+   "key": "f5b83d7a",
+   "text": "We watched an action movie on TV at first.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/f5b83d7a.opus",
+   "ps": "wˌi wˈɑʧt ɐn ˈækʃən mˈuvi ˌɔn tˌivˈi æt fˈɜɹst ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "At about 4 o'clock, we played Frisbee (飞盘) in the living room.",
+   "key": "63471845",
+   "text": "At about 4 o'clock, we played Frisbee in the living room.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/63471845.opus",
+   "ps": "ˌæt əbˈWt fˈɔɹ əklˈɑk , wi plˈAd fɹˈɪzbˌi ɪn ðə lˈɪvɪŋ ɹˈum ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I was so careless that the Frisbee hit the photo of my family.",
+   "key": "b355425a",
+   "text": "I was so careless that the Frisbee hit the photo of my family.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/b355425a.opus",
+   "ps": "ˌI wʌz sˌO kˈɛɹləs ðæt ðə fɹˈɪzbˌi hˈɪt ðə fˈOTˌO ʌv mI fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It fell down from the wall and broke.",
+   "key": "07703268",
+   "text": "It fell down from the wall and broke.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/07703268.opus",
+   "ps": "ˌɪt fˈɛl dˌWn fɹʌm ðə wˈɔl ænd bɹˈOk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I was too afraid to tell my parents. So Mike and I hurried to go out and hung about in the street.",
+   "key": "49584394",
+   "text": "I was too afraid to tell my parents. So Mike and I hurried to go out and hung about in the street.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/49584394.opus",
+   "ps": "ˌI wʌz tˈu əfɹˈAd tə tˈɛl mI pˈɛɹᵊnts . sˌO mˈIk ænd ˌI hˈɜɹid tə ɡˌO ˈWt ænd hˈʌŋ əbˈWt ɪn ðə stɹˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I didn't go home until my parents came back.",
+   "key": "68dd0d3f",
+   "text": "I didn't go home until my parents came back.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/68dd0d3f.opus",
+   "ps": "ˌI dˈɪdᵊnt ɡˌO hˈOm ˌʌntˈɪl mI pˈɛɹᵊnts kˈAm bˈæk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When they asked me what had happened, \"I don't know,\" I replied, \"Maybe it fell off itself.\"",
+   "key": "9b9be9f7",
+   "text": "When they asked me what had happened, \"I don't know,\" I replied, \"Maybe it fell off itself.\"",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/9b9be9f7.opus",
+   "ps": "wˌɛn ðA ˈæskt mˌi wˌʌt hæd hˈæpənd , “ ˌI dˈOnt nˈO , ” ˌI ɹᵻplˈId , “ mˈAbi ɪt fˈɛl ˈɔf ɪtsˈɛlf . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They seemed to believe me, but I felt upset.",
+   "key": "d050be2d",
+   "text": "They seemed to believe me, but I felt upset.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/d050be2d.opus",
+   "ps": "ðˌA sˈimd tə bəlˈiv mˌi , bˌʌt ˌI fˈɛlt ˌʌpsˈɛt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I kept thinking, \"If I tell my parents the truth, they will be very angry.\"",
+   "key": "e74af372",
+   "text": "I kept thinking, \"If I tell my parents the truth, they will be very angry.\"",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/e74af372.opus",
+   "ps": "ˌI kˈɛpt θˈɪŋkɪŋ , “ ˌɪf ˌI tˈɛl mI pˈɛɹᵊnts ðə tɹˈuθ , ðA wɪl bi vˈɛɹi ˈæŋɡɹi . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The next day, I telephoned Mike to ask for some advice.",
+   "key": "1669f707",
+   "text": "The next day, I telephoned Mike to ask for some advice.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/1669f707.opus",
+   "ps": "ðə nˈɛkst dˈA , ˌI tˈɛləfˌOnd mˈIk tʊ ˈæsk fɔɹ sˌʌm ədvˈIs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He advised me to talk with my parents.",
+   "key": "026646ec",
+   "text": "He advised me to talk with my parents.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/026646ec.opus",
+   "ps": "hˌi ədvˈIzd mˌi tə tˈɔk wɪð mI pˈɛɹᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In the end, I said sorry to my parents for what I had done.",
+   "key": "cb611458",
+   "text": "In the end, I said sorry to my parents for what I had done.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/cb611458.opus",
+   "ps": "ɪn ði ˈɛnd , ˌI sˈɛd sˈɔɹi tə mI pˈɛɹᵊnts fɔɹ wˌʌt ˌI hæd dˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "To my surprise, my mom said she sometimes made mistakes herself and my dad told me I could share any problems with them.",
+   "key": "68d76504",
+   "text": "To my surprise, my mom said she sometimes made mistakes herself and my dad told me I could share any problems with them.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/68d76504.opus",
+   "ps": "tə mI səɹpɹˈIz , mI mˈɑm sˈɛd ʃi sˈʌmtˌImz mˌAd məstˈAks həɹsˈɛlf ænd mI dˈæd tˈOld mˌi ˌI kʊd ʃˈɛɹ ˈɛni pɹˈɑbləmz wɪð ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I'm lucky I have a loving family.",
+   "key": "a95cace1",
+   "text": "I'm lucky I have a loving family.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/a95cace1.opus",
+   "ps": "ˌIm lˈʌki ˌI hæv ɐ lˈʌvɪŋ fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My parents are really understanding.",
+   "key": "58e9aaf1",
+   "text": "My parents are really understanding.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/58e9aaf1.opus",
+   "ps": "mˌI pˈɛɹᵊnts ɑɹ ɹˈiᵊli ˌʌndəɹstˈændɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "No matter what happens, I know they will always stand by me.",
+   "key": "bd5c91b4",
+   "text": "No matter what happens, I know they will always stand by me.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/bd5c91b4.opus",
+   "ps": "nˈO mˈæTəɹ wˌʌt hˈæpənz , ˌI nˈO ðA wɪl ˈɔlwˌAz stˈænd bI mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Exams are a fact of school life for most people.",
+   "key": "d37ce718",
+   "text": "Exams are a fact of school life for most people.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/d37ce718.opus",
+   "ps": "ɪɡzˈæmz ɑɹ ɐ fˈækt ʌv skˈul lˈIf fɔɹ mˈOst pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Almost everyone worries about exams.",
+   "key": "28be740e",
+   "text": "Almost everyone worries about exams.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/28be740e.opus",
+   "ps": "ˈɔlmOst ˈɛvɹiwən wˈɜɹiz əbˈWt ɪɡzˈæmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Although they have prepared well, they still have a lot of stress (压力).",
+   "key": "2634eace",
+   "text": "Although they have prepared well, they still have a lot of stress.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/2634eace.opus",
+   "ps": "ɔlðˈO ðA hæv pɹipˈɛɹd wˈɛl , ðA stˈɪl hæv ɐ lˈɑt ʌv stɹˈɛs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A little stress caused by the exams is sometimes useful.",
+   "key": "124b00f1",
+   "text": "A little stress caused by the exams is sometimes useful.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/124b00f1.opus",
+   "ps": "ɐ lˈɪTᵊl stɹˈɛs kˈɔzd bI ði ɪɡzˈæmz ɪz sˈʌmtˌImz jˈusfᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But too much stress can stop you working to the best of your abilities.",
+   "key": "674d6cd3",
+   "text": "But too much stress can stop you working to the best of your abilities.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/674d6cd3.opus",
+   "ps": "bˌʌt tˈu mˈʌʧ stɹˈɛs kæn stˈɑp ju wˈɜɹkɪŋ tə ðə bˈɛst ʌv jʊɹ əbˈɪləTiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Here are some ideas to help you.",
+   "key": "3c17b292",
+   "text": "Here are some ideas to help you.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/3c17b292.opus",
+   "ps": "hˈɪɹ ɑɹ sˌʌm Idˈiəz tə hˈɛlp ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The keys to being prepared for exams and keeping away from unnecessary exam stress are knowing what you need to know, planning and preparing for your revision (复习), and giving yourself enough time to do it.",
+   "key": "96b47a1c",
+   "text": "The keys to being prepared for exams and keeping away from unnecessary exam stress are knowing what you need to know, planning and preparing for your revision, and giving yourself enough time to do it.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/96b47a1c.opus",
+   "ps": "ðə kˈiz tə bˈiɪŋ pɹipˈɛɹd fɔɹ ɪɡzˈæmz ænd kˈipɪŋ əwˈA fɹʌm ˌʌnnˈɛsəsˌɛɹi ɪɡzˈæm stɹˈɛs ɑɹ nˈOɪŋ wˌʌt ju nˈid tə nˈO , plˈænɪŋ ænd pɹɪpˈɛɹɪŋ fɔɹ jʊɹ ɹəvˈɪʒᵊn , ænd ɡˈɪvɪŋ jəɹsˈɛlf ɪnˈʌf tˈIm tə dˈu ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If you can, find a copy of the syllabus (教学大纲) for each subject.",
+   "key": "02fdbc7f",
+   "text": "If you can, find a copy of the syllabus for each subject.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/02fdbc7f.opus",
+   "ps": "ˌɪf ju kˈæn , fˈInd ɐ kˈɑpi ʌv ðə sˈɪləbəs fɔɹ ˈiʧ sˈʌbʤɛkt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This tells you what you need to know and gives you the topics for revision.",
+   "key": "b1ac4ef8",
+   "text": "This tells you what you need to know and gives you the topics for revision.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/b1ac4ef8.opus",
+   "ps": "ðˌɪs tˈɛlz ju wˌʌt ju nˈid tə nˈO ænd ɡˈɪvz ju ðə tˈɑpɪks fɔɹ ɹəvˈɪʒᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "About 12 weeks before your first exam, record the dates and times for each of your exams in your diary.",
+   "key": "32c42206",
+   "text": "About 12 weeks before your first exam, record the dates and times for each of your exams in your diary.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/32c42206.opus",
+   "ps": "əbˈWt twˈɛlv wˈiks bəfˈɔɹ jʊɹ fˈɜɹst ɪɡzˈæm , ɹəkˈɔɹd ðə dˈAts ænd tˈImz fɔɹ ˈiʧ ʌv jʊɹ ɪɡzˈæmz ɪn jʊɹ dˈIəɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "And it's better to make a copy to put on your wall at home.",
+   "key": "7d456fbe",
+   "text": "And it's better to make a copy to put on your wall at home.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/7d456fbe.opus",
+   "ps": "ˌænd ɪts bˈɛTəɹ tə mˌAk ɐ kˈɑpi tə pˌʊt ˌɔn jʊɹ wˈɔl æt hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "During your exam period, if you want your brain to work at its best, try to go to bed early so you get enough sleep.",
+   "key": "6c5f6b98",
+   "text": "During your exam period, if you want your brain to work at its best, try to go to bed early so you get enough sleep.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/6c5f6b98.opus",
+   "ps": "dˈʊɹɪŋ jʊɹ ɪɡzˈæm pˈɪɹiəd , ɪf ju wˈɑnt jʊɹ bɹˈAn tə wˈɜɹk æt ɪts bˈɛst , tɹˈI tə ɡˌO tə bˈɛd ˈɜɹli sˌO ju ɡɛt ɪnˈʌf slˈip ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If you have difficulty answering a question, leave it and move on to the next one.",
+   "key": "938ac6ed",
+   "text": "If you have difficulty answering a question, leave it and move on to the next one.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/938ac6ed.opus",
+   "ps": "ˌɪf ju hæv dˈɪfəkəlti ˈænsəɹɪŋ ɐ kwˈɛsʧᵊn , lˈiv ɪt ænd mˈuv ˌɔn tə ðə nˈɛkst wˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tell yourself \"Everything is going to be OK.\"",
+   "key": "618bd962",
+   "text": "Tell yourself \"Everything is going to be OK.\"",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/618bd962.opus",
+   "ps": "tˈɛl jəɹsˈɛlf “ ˈɛvəɹiθˌɪŋ ɪz ɡˈOɪŋ tə bi ˌOkˈA . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You are not by yourself while facing the stress.",
+   "key": "ca627def",
+   "text": "You are not by yourself while facing the stress.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/ca627def.opus",
+   "ps": "jˌu ɑɹ nˌɑt bI jəɹsˈɛlf wˌIl fˈAsɪŋ ðə stɹˈɛs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Call psychological (心理的) hotline to share your worries and get help from others going through the same experience.",
+   "key": "e96975f0",
+   "text": "Call psychological hotline to share your worries and get help from others going through the same experience.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/e96975f0.opus",
+   "ps": "kˈɔl sˌIkəlˈɑʤəkᵊl hˈɑtlˌIn tə ʃˈɛɹ jʊɹ wˈɜɹiz ænd ɡɛt hˈɛlp fɹʌm ˈʌðəɹz ɡˈOɪŋ θɹu ðə sˈAm ɪkspˈɪɹiəns ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Remember that there is life after exams.",
+   "key": "c022bc59",
+   "text": "Remember that there is life after exams.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/c022bc59.opus",
+   "ps": "ɹəmˈɛmbəɹ ðæt ðɛɹ ɪz lˈIf ˈæftəɹ ɪɡzˈæmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Things may feel stressful right now, but it won't last forever.",
+   "key": "98ceacc2",
+   "text": "Things may feel stressful right now, but it won't last forever.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/98ceacc2.opus",
+   "ps": "θˈɪŋz mˈA fˈil stɹˈɛsfᵊl ɹˈIt nˈW , bˌʌt ɪt wOnt lˈæst fəɹˈɛvəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "And then the rest of your life will still be there.",
+   "key": "97d11a87",
+   "text": "And then the rest of your life will still be there.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/97d11a87.opus",
+   "ps": "ˌænd ðˈɛn ðə ɹˈɛst ʌv jʊɹ lˈIf wɪl stˈɪl bi ðˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dear Ben, How is everything going? Are you enjoying your Christmas holiday? I'm writing to tell you something about our New Year's Party.",
+   "key": "bcd8f7ee",
+   "text": "Dear Ben, How is everything going? Are you enjoying your Christmas holiday? I'm writing to tell you something about our New Year's Party.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/bcd8f7ee.opus",
+   "ps": "dˈɪɹ bˈɛn , hˌW ɪz ˈɛvəɹiθˌɪŋ ɡˈOɪŋ ? ˌɑɹ ju ɛnʤˈYɪŋ jʊɹ kɹˈɪsməs hˈɑlədˌA ? ˌIm ɹˈITɪŋ tə tˈɛl ju sˈʌmθˌɪŋ əbˈWt ˌWəɹ nˈu jˈɪɹz pˈɑɹTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We held the party in our classroom on December 29th, and all the teachers and students in my class took part in it.",
+   "key": "22d79b7e",
+   "text": "We held the party in our classroom on December 29th, and all the teachers and students in my class took part in it.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/22d79b7e.opus",
+   "ps": "wˌi hˈɛld ðə pˈɑɹTi ɪn ˌWəɹ klˈæsɹˌum ˌɔn disˈɛmbəɹ twˈɛnti nˈInθ , ænd ˈɔl ðə tˈiʧəɹz ænd stˈudᵊnts ɪn mI klˈæs tˈʊk pˈɑɹt ɪn ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "During the party, we enjoyed wonderful talent shows, including singing, dancing, and magic tricks. We also played exciting games like guessing riddles.",
+   "key": "37becece",
+   "text": "During the party, we enjoyed wonderful talent shows, including singing, dancing, and magic tricks. We also played exciting games like guessing riddles.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/37becece.opus",
+   "ps": "dˈʊɹɪŋ ðə pˈɑɹTi , wi ɪnʤˈYd wˈʌndəɹfᵊl tˈælənt ʃˈOz , ɪnklˈudɪŋ sˈɪŋɪŋ , dˈænsɪŋ , ænd mˈæʤɪk tɹˈɪks . wˌi ˈɔlsO plˈAd ɪksˈITɪŋ ɡˈAmz lˈIk ɡˈɛsɪŋ ɹˈɪdᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What interested me most was a funny short play performed by my classmates and our English teacher. Everyone laughed happily and felt truly relaxed.",
+   "key": "99652d40",
+   "text": "What interested me most was a funny short play performed by my classmates and our English teacher. Everyone laughed happily and felt truly relaxed.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/99652d40.opus",
+   "ps": "wˌʌt ˈɪntɹəstᵻd mˌi mˈOst wʌz ɐ fˈʌni ʃˈɔɹt plˈA pəɹfˈɔɹmd bI mI klˈæsmˌAts ænd ˌWəɹ ˈɪŋɡlɪʃ tˈiʧəɹ . ˈɛvɹiwən lˈæft hˈæpəli ænd fˈɛlt tɹˈuli ɹəlˈækst ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "By the way, our school will hold an Art and Sports Festival during the spring break in April. Would you like to come and join us then? I'm looking forward to your reply.",
+   "key": "a0d6f3de",
+   "text": "By the way, our school will hold an Art and Sports Festival during the spring break in April. Would you like to come and join us then? I'm looking forward to your reply.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/a0d6f3de.opus",
+   "ps": "bˌI ðə wˈA , ˌWəɹ skˈul wɪl hˈOld ɐn ˈɑɹt ænd spˈɔɹts fˈɛstəvᵊl dˈʊɹɪŋ ðə spɹˈɪŋ bɹˈAk ɪn ˈApɹəl . wˌʊd ju lˈIk tə kˈʌm ænd ʤˈYn ˌʌs ðˈɛn ? ˌIm lˈʊkɪŋ fˈɔɹwəɹd tə jʊɹ ɹəplˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Yours, Li Hua",
+   "key": "6057e532",
+   "text": "Yours, Li Hua.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/6057e532.opus",
+   "ps": "jˈɔɹz , lˈi hwˈɑ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Linda washes her clothes by hand once a week.",
+   "key": "a9d1a3a9",
+   "text": "Linda washes her clothes by hand once a week.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/a9d1a3a9.opus",
+   "ps": "lˈɪndə wˈɔʃᵻz hɜɹ klˈOðz bI hˈænd wˈʌns ɐ wˈik ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I want to be a scientist when I grow up.",
+   "key": "318e3092",
+   "text": "I want to be a scientist when I grow up.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/318e3092.opus",
+   "ps": "ˌI wˈɑnt tə bi ɐ sˈIəntɪst wˌɛn ˌI ɡɹˈO ˌʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There will be more trees and cities will be less polluted.",
+   "key": "feaec14b",
+   "text": "There will be more trees and cities will be less polluted.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/feaec14b.opus",
+   "ps": "ðˌɛɹ wɪl bi mˈɔɹ tɹˈiz ænd sˈɪTiz wɪl bi lˈɛs pəlˈuTᵻd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "How many kinds of parties do we have?",
+   "key": "20a74e54",
+   "text": "How many kinds of parties do we have?",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/20a74e54.opus",
+   "ps": "hˌW mˈɛni kˈIndz ʌv pˈɑɹTiz dˈu wi hˈæv ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Are you sitting comfortably? Then I'll begin.",
+   "key": "4b91ce6f",
+   "text": "Are you sitting comfortably? Then I'll begin.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/4b91ce6f.opus",
+   "ps": "ˌɑɹ ju sˈɪTɪŋ kˈʌmfəɹTəbli ? ðˈɛn ˌIl bəɡˈɪn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What will you do if you visit an old people's home?",
+   "key": "a53f5875",
+   "text": "What will you do if you visit an old people's home?",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/a53f5875.opus",
+   "ps": "wˌʌt wɪl ju dˈu ɪf ju vˈɪzət ɐn ˈOld pˈipᵊlz hˈOm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Thanksgiving Day in the USA is a holiday on the fourth Thursday of November.",
+   "key": "2b2abc57",
+   "text": "Thanksgiving Day in the USA is a holiday on the fourth Thursday of November.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/2b2abc57.opus",
+   "ps": "θˌæŋksɡˈɪvɪŋ dˈA ɪn ðə jˌuˌɛsˈA ɪz ɐ hˈɑlədˌA ˌɔn ðə fˈɔɹθ θˈɜɹzdˌA ʌv nOvˈɛmbəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It looked like a policeman.",
+   "key": "47e4b3a2",
+   "text": "It looked like a policeman.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/47e4b3a2.opus",
+   "ps": "ˌɪt lˈʊkt lˈIk ɐ pəlˈismᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It looked like a police officer.",
+   "key": "2dfff704",
+   "text": "It looked like a police officer.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/2dfff704.opus",
+   "ps": "ˌɪt lˈʊkt lˈIk ɐ pəlˈis ˈɔfəsəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He's cutting up a banana.",
+   "key": "3c7152bb",
+   "text": "He's cutting up a banana.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/3c7152bb.opus",
+   "ps": "hˌiz kˈʌTɪŋ ˌʌp ɐ bənˈænə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He's cutting up the banana.",
+   "key": "be28258b",
+   "text": "He's cutting up the banana.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/be28258b.opus",
+   "ps": "hˌiz kˈʌTɪŋ ˌʌp ðə bənˈænə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He's cutting up the bananas.",
+   "key": "1ced1936",
+   "text": "He's cutting up the bananas.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/1ced1936.opus",
+   "ps": "hˌiz kˈʌTɪŋ ˌʌp ðə bənˈænəz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It's Wednesday the 23rd.",
+   "key": "37bacb8c",
+   "text": "It's Wednesday the 23rd.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/37bacb8c.opus",
+   "ps": "ˌɪts wˈɛnzdˌA ðə twˈɛnti θˈɜɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Today is Wednesday the 23rd.",
+   "key": "e0aed748",
+   "text": "Today is Wednesday the 23rd.",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/e0aed748.opus",
+   "ps": "tədˈA ɪz wˈɛnzdˌA ðə twˈɛnti θˈɜɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "How many tomatoes do you need?",
+   "key": "fd25fbf1",
+   "text": "How many tomatoes do you need?",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/fd25fbf1.opus",
+   "ps": "hˌW mˈɛni təmˈATOz dˈu ju nˈid ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "How many tomatoes do we need?",
+   "key": "5fb40a94",
+   "text": "How many tomatoes do we need?",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/5fb40a94.opus",
+   "ps": "hˌW mˈɛni təmˈATOz dˈu wi nˈid ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "How do you like sandwiches?",
+   "key": "ec13c2ce",
+   "text": "How do you like sandwiches?",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/ec13c2ce.opus",
+   "ps": "hˌW dˈu ju lˈIk sˈændwˌɪʧᵻz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What do you think of sandwiches?",
+   "key": "fd488542",
+   "text": "What do you think of sandwiches?",
+   "file": "audio/s/jn-8-eng-a-shizhong-fin-2024/fd488542.opus",
+   "ps": "wˌʌt dˈu ju θˈɪŋk ʌv sˈændwˌɪʧᵻz ?"
+  }
+ ]
+}
