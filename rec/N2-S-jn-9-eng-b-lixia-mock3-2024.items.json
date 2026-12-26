@@ -1,0 +1,1438 @@
+{
+ "id": "jn-9-eng-b-lixia-mock3-2024",
+ "unknown": [
+  "Alexandra=ˌælɪɡzˈændɹə",
+  "Bodi=bˈOdi",
+  "Catherine=kˈæθɹɪn",
+  "Gylling=ʤˈɪlɪŋ",
+  "Larsen=lˈɑɹsən",
+  "Laszlo=lˈæszlO",
+  "broccoli=bɹˈɑkəli",
+  "phonecards=fˈOŋkɑɹdz",
+  "www=dˌʌbᵊljˌudˌʌbᵊljˌudˈʌbᵊljˌu"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A man made his living by collecting coconuts (椰子).",
+   "key": "796e5e22",
+   "text": "A man made his living by collecting coconuts.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/796e5e22.opus",
+   "ps": "ɐ mˈæn mˌAd hɪz lˈɪvɪŋ bI kəlˈɛktɪŋ kˈOkənˌʌts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "By the end of the day, his wagon (马车) was filled with coconuts.",
+   "key": "df2c9501",
+   "text": "By the end of the day, his wagon was filled with coconuts.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/df2c9501.opus",
+   "ps": "bˌI ði ˈɛnd ʌv ðə dˈA , hɪz wˈæɡᵊn wʌz fˈɪld wɪð kˈOkənˌʌts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He decided to go to his friend's home.",
+   "key": "2e56ead5",
+   "text": "He decided to go to his friend's home.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/2e56ead5.opus",
+   "ps": "hˌi dəsˈIdᵻd tə ɡˌO tə hɪz fɹˈɛndz hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He wished he could arrive there before darkness fell.",
+   "key": "76747b24",
+   "text": "He wished he could arrive there before darkness fell.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/76747b24.opus",
+   "ps": "hˌi wˈɪʃt hi kʊd əɹˈIv ðɛɹ bəfˈɔɹ dˈɑɹknəs fˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He saw an old man along the road and stopped to ask for directions.",
+   "key": "bd17e524",
+   "text": "He saw an old man along the road and stopped to ask for directions.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/bd17e524.opus",
+   "ps": "hˌi sˈɔ ɐn ˈOld mˈæn əlˈɔŋ ðə ɹˈOd ænd stˈɑpt tʊ ˈæsk fɔɹ dəɹˈɛkʃənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Hi, old man,\" he said, \"It's late and I must get home soon.",
+   "key": "abb1f9d3",
+   "text": "\"Hi, old man,\" he said, \"It's late and I must get home soon.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/abb1f9d3.opus",
+   "ps": "“ hˈI , ˈOld mˈæn , ” hi sˈɛd , “ ˌɪts lˈAt ænd ˌI mˈʌst ɡɛt hˈOm sˈun ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "How long will it take me to get to Carson from here?\"",
+   "key": "86804216",
+   "text": "How long will it take me to get to Carson from here?\"",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/86804216.opus",
+   "ps": "hˌW lˈɔŋ wɪl ɪt tˈAk mˌi tə ɡɛt tə kˈɑɹsən fɹʌm hˈɪɹ ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The old man answered, \"If you go slowly, it will take only a short time.",
+   "key": "adfa737a",
+   "text": "The old man answered, \"If you go slowly, it will take only a short time.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/adfa737a.opus",
+   "ps": "ði ˈOld mˈæn ˈænsəɹd , “ ˌɪf ju ɡˌO slˈOli , ɪt wɪl tˈAk ˈOnli ɐ ʃˈɔɹt tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But if you go quickly, it will take a long time and you will not get there until late at night.\"",
+   "key": "4f6f5a56",
+   "text": "But if you go quickly, it will take a long time and you will not get there until late at night.\"",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/4f6f5a56.opus",
+   "ps": "bˌʌt ɪf ju ɡˌO kwˈɪkli , ɪt wɪl tˈAk ɐ lˈɔŋ tˈIm ænd ju wɪl nˌɑt ɡɛt ðɛɹ ˌʌntˈɪl lˈAt æt nˈIt . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"What a funny answer!\" the man thought.",
+   "key": "408e80a7",
+   "text": "\"What a funny answer!\" the man thought.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/408e80a7.opus",
+   "ps": "“ wˌʌt ɐ fˈʌni ˈænsəɹ ! ” ðə mˈæn θˈɔt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He didn't listen to the old man.",
+   "key": "ec5f8814",
+   "text": "He didn't listen to the old man.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/ec5f8814.opus",
+   "ps": "hˌi dˈɪdᵊnt lˈɪsᵊn tə ði ˈOld mˈæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He hit his horse to make it run as fast as possible.",
+   "key": "4bdc985a",
+   "text": "He hit his horse to make it run as fast as possible.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/4bdc985a.opus",
+   "ps": "hˌi hˈɪt hɪz hˈɔɹs tə mˌAk ɪt ɹˈʌn æz fˈæst æz pˈɑsəbᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But soon, some coconuts began to fall from the wagon.",
+   "key": "b8b12089",
+   "text": "But soon, some coconuts began to fall from the wagon.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/b8b12089.opus",
+   "ps": "bˌʌt sˈun , sˌʌm kˈOkənˌʌts bəɡˈæn tə fˈɔl fɹʌm ðə wˈæɡᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Each time, the man had to get off to pick them up.",
+   "key": "902fe6a8",
+   "text": "Each time, the man had to get off to pick them up.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/902fe6a8.opus",
+   "ps": "ˈiʧ tˈIm , ðə mˈæn hæd tə ɡɛt ˈɔf tə pˈɪk ðˌɛm ˌʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The faster his horse ran, the more coconuts fell, and the more times he had to pick them up.",
+   "key": "0523e57a",
+   "text": "The faster his horse ran, the more coconuts fell, and the more times he had to pick them up.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/0523e57a.opus",
+   "ps": "ðə fˈæstəɹ hɪz hˈɔɹs ɹˈæn , ðə mˈɔɹ kˈOkənˌʌts fˈɛl , ænd ðə mˈɔɹ tˈImz hi hæd tə pˈɪk ðˌɛm ˌʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When he finally got to his friend's home, it was already midnight.",
+   "key": "c60ad94d",
+   "text": "When he finally got to his friend's home, it was already midnight.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/c60ad94d.opus",
+   "ps": "wˌɛn hi fˈInᵊli ɡɑt tə hɪz fɹˈɛndz hˈOm , ɪt wʌz ˌɔlɹˈɛdi mˈɪdnˌIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "As the old man said, he should go slowly and it would take only a short time.",
+   "key": "12319982",
+   "text": "As the old man said, he should go slowly and it would take only a short time.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/12319982.opus",
+   "ps": "ˌæz ði ˈOld mˈæn sˈɛd , hi ʃˌʊd ɡˌO slˈOli ænd ɪt wʊd tˈAk ˈOnli ɐ ʃˈɔɹt tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Are you thinking about traveling to China but worrying about the plans?",
+   "key": "95ca83ba",
+   "text": "Are you thinking about traveling to China but worrying about the plans?",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/95ca83ba.opus",
+   "ps": "ˌɑɹ ju θˈɪŋkɪŋ əbˈWt tɹˈævᵊlɪŋ tə ʧˈInə bˌʌt wˈɜɹiɪŋ əbˈWt ðə plˈænz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Come to us!",
+   "key": "fadbe9b1",
+   "text": "Come to us!",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/fadbe9b1.opus",
+   "ps": "kˈʌm tʊ ˌʌs !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tours below may give an idea to experience China better.",
+   "key": "9ee21537",
+   "text": "Tours below may give an idea to experience China better.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/9ee21537.opus",
+   "ps": "tˈʊɹz bəlˈO mˈA ɡˈɪv ɐn Idˈiə tʊ ɪkspˈɪɹiəns ʧˈInə bˈɛTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "China Discovery: 11-day family tour in China. Spend time with your kids in a fun way.",
+   "key": "2ff4cb46",
+   "text": "China Discovery: 11-day family tour in China. Spend time with your kids in a fun way.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/2ff4cb46.opus",
+   "ps": "ʧˈInə dəskˈʌvəɹi : əlˈɛvᵊn dˈA fˈæmᵊli tˈʊɹ ɪn ʧˈInə . spˈɛnd tˈIm wɪð jʊɹ kˈɪdz ɪn ɐ fˈʌn wˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Alexandra: Everything is amazing from booking to the trip. Marco is the best guide and he offers great service which makes our trip the best experience. I am happy that my kids could feel the beauty of China.",
+   "key": "bbc28982",
+   "text": "Alexandra: Everything is amazing from booking to the trip. Marco is the best guide and he offers great service which makes our trip the best experience. I am happy that my kids could feel the beauty of China.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/bbc28982.opus",
+   "ps": "ˌælɪɡzˈændɹə : ˈɛvəɹiθˌɪŋ ɪz əmˈAzɪŋ fɹʌm bˈʊkɪŋ tə ðə tɹˈɪp . mˈɑɹkO ɪz ðə bˈɛst ɡˈId ænd hi ˈɔfəɹz ɡɹˈAt sˈɜɹvəs wˌɪʧ mˌAks ˌWəɹ tɹˈɪp ðə bˈɛst ɪkspˈɪɹiəns . ˌI ɐm hˈæpi ðæt mI kˈɪdz kʊd fˈil ðə bjˈuTi ʌv ʧˈInə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Classic Wonders: 3-week China tour of Silk Road. Visit cities and places of Silk Road.",
+   "key": "d90fd0a1",
+   "text": "Classic Wonders: 3-week China tour of Silk Road. Visit cities and places of Silk Road.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/d90fd0a1.opus",
+   "ps": "klˈæsɪk wˈʌndəɹz : θɹˈi wˈik ʧˈInə tˈʊɹ ʌv sˈɪlk ɹˈOd . vˈɪzət sˈɪTiz ænd plˈAsᵻz ʌv sˈɪlk ɹˈOd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Catherine: My husband and I had an unforgettable time with Helen as our guide. Silk Road is amazing and China is a magical land. This tour helps me learn more history of China. We'll be back!",
+   "key": "0fb3485b",
+   "text": "Catherine: My husband and I had an unforgettable time with Helen as our guide. Silk Road is amazing and China is a magical land. This tour helps me learn more history of China. We'll be back!",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/0fb3485b.opus",
+   "ps": "kˈæθɹɪn : mˌI hˈʌzbᵊnd ænd ˌI hæd ɐn ˌʌnfəɹɡˈɛTəbᵊl tˈIm wɪð hˈɛlən æz ˌWəɹ ɡˈId . sˈɪlk ɹˈOd ɪz əmˈAzɪŋ ænd ʧˈInə ɪz ɐ mˈæʤəkəl lˈænd . ðˌɪs tˈʊɹ hˈɛlps mˌi lˈɜɹn mˈɔɹ hˈɪstəɹi ʌv ʧˈInə . wˌil bi bˈæk !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Panda Time: 5-day Chengdu tour. Get close to pandas and feed them.",
+   "key": "1dae0c35",
+   "text": "Panda Time: 5-day Chengdu tour. Get close to pandas and feed them.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/1dae0c35.opus",
+   "ps": "pˈændə tˈIm : fˈIv dˈA ʧˌʌŋdˈu tˈʊɹ . ɡˌɛt klˈOs tə pˈændəz ænd fˈid ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Megan: I am crazy about pandas. This tour helps me know pandas better and I love China. The tour was planned well. I had a good experience.",
+   "key": "4b9f063e",
+   "text": "Megan: I am crazy about pandas. This tour helps me know pandas better and I love China. The tour was planned well. I had a good experience.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/4b9f063e.opus",
+   "ps": "mˈAɡən : ˌI ɐm kɹˈAzi əbˈWt pˈændəz . ðˌɪs tˈʊɹ hˈɛlps mˌi nˈO pˈændəz bˈɛTəɹ ænd ˌI lˈʌv ʧˈInə . ðə tˈʊɹ wʌz plˈænd wˈɛl . ˌI hæd ɐ ɡˈʊd ɪkspˈɪɹiəns ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We also have Natural Wonders, A Taste of China and many other tours for you.",
+   "key": "5b6ee170",
+   "text": "We also have Natural Wonders, A Taste of China and many other tours for you.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/5b6ee170.opus",
+   "ps": "wˌi ˈɔlsO hæv nˈæʧəɹᵊl wˈʌndəɹz , ɐ tˈAst ʌv ʧˈInə ænd mˈɛni ˈʌðəɹ tˈʊɹz fɔɹ ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "To know more China tours, click on https://www.chinahighlights.com/",
+   "key": "ae4fd835",
+   "text": "To know more China tours, click on www dot China highlights dot com.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/ae4fd835.opus",
+   "ps": "tə nˈO mˈɔɹ ʧˈInə tˈʊɹz , klˈɪk ˌɔn dˌʌbᵊljˌudˌʌbᵊljˌudˈʌbᵊljˌu dˈɑt ʧˈInə hˈIlˌIts dˈɑt kˈɑm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Start your China tour now and we'll help you make it the best one!",
+   "key": "4655e91a",
+   "text": "Start your China tour now and we'll help you make it the best one!",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/4655e91a.opus",
+   "ps": "stˈɑɹt jʊɹ ʧˈInə tˈʊɹ nˈW ænd wil hˈɛlp ju mˌAk ɪt ðə bˈɛst wˈʌn !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You are out and about, and you're thirsty.",
+   "key": "ea0c955b",
+   "text": "You are out and about, and you're thirsty.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/ea0c955b.opus",
+   "ps": "jˌu ɑɹ ˈWt ænd əbˈWt , ænd jʊɹ θˈɜɹsti ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "So, you go into a store to get a drink.",
+   "key": "496d0756",
+   "text": "So, you go into a store to get a drink.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/496d0756.opus",
+   "ps": "sˌO , ju ɡˌO ˈɪntu ɐ stˈɔɹ tə ɡɛt ɐ dɹˈɪŋk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You're not alone.",
+   "key": "59e3ea54",
+   "text": "You're not alone.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/59e3ea54.opus",
+   "ps": "jˌʊɹ nˌɑt əlˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Customers worldwide buy more than 1.4 trillion bottled drinks a year.",
+   "key": "4c88abd2",
+   "text": "Customers worldwide buy more than 1.4 trillion bottled drinks a year.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/4c88abd2.opus",
+   "ps": "kˈʌstəməɹz wˈɜɹᵊldwˌId bˈI mˈɔɹ ðən wˈʌn pYnt fˈɔɹ tɹˈɪljən bˈɑTəld dɹˈɪŋks ɐ jˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But the big question is: What do you do with that bottle when you drink up?",
+   "key": "9c5dba54",
+   "text": "But the big question is: What do you do with that bottle when you drink up?",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/9c5dba54.opus",
+   "ps": "bˌʌt ðə bˈɪɡ kwˈɛsʧᵊn ɪz : wˌʌt dˈu ju dˈu wɪð ðˈæt bˈɑTəl wˌɛn ju dɹˈɪŋk ˌʌp ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If it's not recycled properly, it will become one of billions that spread across rivers, oceans and rubbish bins.",
+   "key": "27fa27c4",
+   "text": "If it's not recycled properly, it will become one of billions that spread across rivers, oceans and rubbish bins.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/27fa27c4.opus",
+   "ps": "ˌɪf ɪts nˌɑt ɹisˈIkᵊld pɹˈɑpəɹli , ɪt wɪl bəkˈʌm wˈʌn ʌv bˈɪljənz ðæt spɹˈɛd əkɹˈɔs ɹˈɪvəɹz , ˈOʃənz ænd ɹˈʌbɪʃ bˈɪnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Rather than dropping that container in a rubbish bin, save it for a reverse vending machine (RVM).",
+   "key": "c972ca73",
+   "text": "Rather than dropping that container in a rubbish bin, save it for a reverse vending machine (RVM).",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/c972ca73.opus",
+   "ps": "ɹˈæðəɹ ðən dɹˈɑpɪŋ ðˈæt kəntˈAnəɹ ɪn ɐ ɹˈʌbɪʃ bˈɪn , sˈAv ɪt fɔɹ ɐ ɹəvˈɜɹs vˈɛndɪŋ məʃˈin ( ˌɑɹvˌiˈɛm ) ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They're showing up in parks, schools, airports and supermarkets, so they are easy to find.",
+   "key": "88b10ce7",
+   "text": "They're showing up in parks, schools, airports and supermarkets, so they are easy to find.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/88b10ce7.opus",
+   "ps": "ðˌɛɹ ʃˈOɪŋ ˌʌp ɪn pˈɑɹks , skˈulz , ˈɛɹpˌɔɹts ænd sˈupəɹmˌɑɹkəts , sˌO ðA ɑɹ ˈizi tə fˈInd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "RVMs take used, empty bottles or cans and the user can get an award.",
+   "key": "57e18236",
+   "text": "RVMs take used, empty bottles or cans and the user can get an award.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/57e18236.opus",
+   "ps": "ˌɑɹvˌiˈɛmz tˈAk jˈuzd , ˈɛmpti bˈɑTəlz ɔɹ kænz ænd ðə jˈuzəɹ kæn ɡɛt ɐn əwˈɔɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "These rewards could be subway tickets, phonecards and more.",
+   "key": "13cb29a9",
+   "text": "These rewards could be subway tickets, phonecards and more.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/13cb29a9.opus",
+   "ps": "ðˌiz ɹəwˈɔɹdz kʊd bi sˈʌbwˌA tˈɪkəts , fˈOŋkɑɹdz ænd mˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "RVMs in some stores, such as 7-Eleven, offer shopping credits (积分) that can be used in that store.",
+   "key": "4223933d",
+   "text": "RVMs in some stores, such as 7-Eleven, offer shopping credits that can be used in that store.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/4223933d.opus",
+   "ps": "ˌɑɹvˌiˈɛmz ɪn sˌʌm stˈɔɹz , sˈʌʧ æz sˈɛvən əlˈɛvᵊn , ˈɔfəɹ ʃˈɑpɪŋ kɹˈɛdəts ðæt kæn bi jˈuzd ɪn ðˈæt stˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Another kind of RVM, the ECOCO machine, can be found in some countries.",
+   "key": "45a7e545",
+   "text": "Another kind of RVM, the ECOCO machine, can be found in some countries.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/45a7e545.opus",
+   "ps": "ənˈʌðəɹ kˈInd ʌv ˌɑɹvˌiˈɛm , ði ikˈOkO məʃˈin , kæn bi fˈWnd ɪn sˌʌm kˈʌntɹiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It gives credits for using in partner stores.",
+   "key": "2afaff70",
+   "text": "It gives credits for using in partner stores.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/2afaff70.opus",
+   "ps": "ˌɪt ɡˈɪvz kɹˈɛdəts fɔɹ jˈuzɪŋ ɪn pˈɑɹtnəɹ stˈɔɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The first RVM, which only accepted plastic bottles, was made in Sweden in the 1950s.",
+   "key": "aaa22091",
+   "text": "The first RVM, which only accepted plastic bottles, was made in Sweden in the 1950s.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/aaa22091.opus",
+   "ps": "ðə fˈɜɹst ˌɑɹvˌiˈɛm , wˌɪʧ ˈOnli æksˈɛptᵻd plˈæstɪk bˈɑTəlz , wʌz mˌAd ɪn swˈidᵊn ɪn ðə nˌIntˈin fˈɪftiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It was improved in the 60s to accept other recyclable materials.",
+   "key": "fc30ac81",
+   "text": "It was improved in the 60s to accept other recyclable materials.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/fc30ac81.opus",
+   "ps": "ˌɪt wʌz ɪmpɹˈuvd ɪn ðə sˈɪkstiz tʊ æksˈɛpt ˈʌðəɹ ɹisˈIkləbᵊl mətˈɪɹiəlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It was also changed to accept more than one bottle at a time.",
+   "key": "72fc59e8",
+   "text": "It was also changed to accept more than one bottle at a time.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/72fc59e8.opus",
+   "ps": "ˌɪt wʌz ˈɔlsO ʧˈAnʤd tʊ æksˈɛpt mˈɔɹ ðən wˈʌn bˈɑTəl æt ɐ tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The machine works by reading the Universal Product Code (UPC) on a received object.",
+   "key": "caf12eed",
+   "text": "The machine works by reading the Universal Product Code (UPC) on a received object.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/caf12eed.opus",
+   "ps": "ðə məʃˈin wˈɜɹks bI ɹˈidɪŋ ðə jˌunəvˈɜɹsᵊl pɹˈɑdˌʌkt kˈOd ( jˌupˌisˈi ) ˌɔn ɐ ɹəsˈivd ˈɑbʤəkt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It then adds the UPC to a database that records the number of objects someone is recycling.",
+   "key": "721e9457",
+   "text": "It then adds the UPC to a database that records the number of objects someone is recycling.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/721e9457.opus",
+   "ps": "ˌɪt ðˈɛn ˈædz ðə jˌupˌisˈi tə ɐ dˈæTəbˌAs ðæt ɹəkˈɔɹdz ðə nˈʌmbəɹ ʌv ˈɑbʤəkts sˈʌmwˌʌn ɪz ɹisˈIkᵊlɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Next, the containers are broken into pieces.",
+   "key": "f84ddc91",
+   "text": "Next, the containers are broken into pieces.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/f84ddc91.opus",
+   "ps": "nˈɛkst , ðə kəntˈAnəɹz ɑɹ bɹˈOkən ˈɪntu pˈisᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Once the machine can't hold more containers, the containers are returned to the correct recycling companies.",
+   "key": "e4337b62",
+   "text": "Once the machine can't hold more containers, the containers are returned to the correct recycling companies.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/e4337b62.opus",
+   "ps": "wˈʌns ðə məʃˈin kˈænt hˈOld mˈɔɹ kəntˈAnəɹz , ðə kəntˈAnəɹz ɑɹ ɹətˈɜɹnd tə ðə kəɹˈɛkt ɹisˈIkᵊlɪŋ kˈʌmpᵊniz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "RVMs reduce the need for raw materials to make new containers.",
+   "key": "9bd66050",
+   "text": "RVMs reduce the need for raw materials to make new containers.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/9bd66050.opus",
+   "ps": "ˌɑɹvˌiˈɛmz ɹədˈus ðə nˈid fɔɹ ɹˈɔ mətˈɪɹiəlz tə mˌAk nˈu kəntˈAnəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Besides, the objects are separated by machine rather than by hand.",
+   "key": "46c225cd",
+   "text": "Besides, the objects are separated by machine rather than by hand.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/46c225cd.opus",
+   "ps": "bəsˈIdz , ði ˈɑbʤəkts ɑɹ sˈɛpəɹˌATᵻd bI məʃˈin ɹˈæðəɹ ðən bI hˈænd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "And although the machines are not huge, they hold a lot before needing to be emptied.",
+   "key": "b14ada67",
+   "text": "And although the machines are not huge, they hold a lot before needing to be emptied.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/b14ada67.opus",
+   "ps": "ˌænd ɔlðˈO ðə məʃˈinz ɑɹ nˌɑt hjˈuʤ , ðA hˈOld ɐ lˈɑt bəfˈɔɹ nˈidɪŋ tə bi ˈɛmptid ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Enjoy your drink, recycle and get something back at an RVM!",
+   "key": "b0479d80",
+   "text": "Enjoy your drink, recycle and get something back at an RVM!",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/b0479d80.opus",
+   "ps": "ɪnʤˈY jʊɹ dɹˈɪŋk , ɹisˈIkᵊl ænd ɡɛt sˈʌmθˌɪŋ bˈæk æt ɐn ˌɑɹvˌiˈɛm !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Many kids say they don't like the taste of brassicas (芥属植物) — a group of vegetables that includes broccoli and cabbage.",
+   "key": "cc9db29f",
+   "text": "Many kids say they don't like the taste of brassicas, a group of vegetables that includes broccoli and cabbage.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/cc9db29f.opus",
+   "ps": "mˈɛni kˈɪdz sˈA ðA dˈOnt lˈIk ðə tˈAst ʌv bɹˈæsəkəz , ɐ ɡɹˈup ʌv vˈɛʤtəbəlz ðæt ɪnklˈudz bɹˈɑkəli ænd kˈæbɪʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Now scientists think that there could be a good reason for those so-called \"picky\" eating habits of kids that drive mothers crazy.",
+   "key": "3f9ad1ea",
+   "text": "Now scientists think that there could be a good reason for those so-called \"picky\" eating habits of kids that drive mothers crazy.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/3f9ad1ea.opus",
+   "ps": "nˈW sˈIəntɪsts θˈɪŋk ðæt ðɛɹ kʊd bi ɐ ɡˈʊd ɹˈizᵊn fɔɹ ðOz sˌOkˈɔld “ pˈɪki ” ˈiTɪŋ hˈæbəts ʌv kˈɪdz ðæt dɹˈIv mˈʌðəɹz kɹˈAzi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When chemicals in brassicas mix with some people's saliva (唾液), they give out bad-smelling smells in the mouth.",
+   "key": "3ed58724",
+   "text": "When chemicals in brassicas mix with some people's saliva, they give out bad-smelling smells in the mouth.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/3ed58724.opus",
+   "ps": "wˌɛn kˈɛməkᵊlz ɪn bɹˈæsəkəz mˈɪks wɪð sˌʌm pˈipᵊlz səlˈIvə , ðA ɡˈɪv ˈWt bˌædsmˈɛlɪŋ smˈɛlz ɪn ðə mˈWθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The study found that the more bad-smelling smells a child's mouth produces, the more they dislike the food.",
+   "key": "bc490240",
+   "text": "The study found that the more bad-smelling smells a child's mouth produces, the more they dislike the food.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/bc490240.opus",
+   "ps": "ðə stˈʌdi fˈWnd ðæt ðə mˈɔɹ bˌædsmˈɛlɪŋ smˈɛlz ɐ ʧˈIldz mˈWθ pɹədˈusᵻz , ðə mˈɔɹ ðA dɪslˈIk ðə fˈud ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But why do some people's mouths make more of these smells than other people's mouths?",
+   "key": "4a03747c",
+   "text": "But why do some people's mouths make more of these smells than other people's mouths?",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/4a03747c.opus",
+   "ps": "bˌʌt wˌI dˈu sˌʌm pˈipᵊlz mˈWðz mˌAk mˈɔɹ ʌv ðiz smˈɛlz ðən ˈʌðəɹ pˈipᵊlz mˈWðz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "To find out, the team collected saliva samples from 98 pairs of parents and children.",
+   "key": "72197eb9",
+   "text": "To find out, the team collected saliva samples from 98 pairs of parents and children.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/72197eb9.opus",
+   "ps": "tə fˈInd ˈWt , ðə tˈim kəlˈɛktᵻd səlˈIvə sˈæmpᵊlz fɹʌm nˈInti ˈAt pˈɛɹz ʌv pˈɛɹᵊnts ænd ʧˈɪldɹᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Every person's saliva has a microbiome (菌群) in it.",
+   "key": "dec7d6f1",
+   "text": "Every person's saliva has a microbiome in it.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/dec7d6f1.opus",
+   "ps": "ˈɛvəɹi pˈɜɹsᵊnz səlˈIvə hæz ɐ mˈIkɹObˌIˌOm ɪn ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The researchers believe this determines how much of the gases are given out when a person eats the vegetables.",
+   "key": "ce962b36",
+   "text": "The researchers believe this determines how much of the gases are given out when a person eats the vegetables.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/ce962b36.opus",
+   "ps": "ðə ɹəsˈɜɹʧəɹz bəlˈiv ðɪs dətˈɜɹmənz hˌW mˈʌʧ ʌv ðə ɡˈæsᵻz ɑɹ ɡˈɪvən ˈWt wˌɛn ɐ pˈɜɹsᵊn ˈits ðə vˈɛʤtəbəlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Maybe our picky eaters are simply those who have the microbiome that increases smell of chemicals.",
+   "key": "1f8bdfea",
+   "text": "Maybe our picky eaters are simply those who have the microbiome that increases smell of chemicals.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/1f8bdfea.opus",
+   "ps": "mˈAbi ˌWəɹ pˈɪki ˈiTəɹz ɑɹ sˈɪmpli ðOz hˌu hæv ðə mˈIkɹObˌIˌOm ðæt ɪnkɹˈisᵻz smˈɛl ʌv kˈɛməkᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The team mixed samples of the adults' and children's saliva with powdered (研成粉的) broccoli.",
+   "key": "f7e517cf",
+   "text": "The team mixed samples of the adults' and children's saliva with powdered broccoli.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/f7e517cf.opus",
+   "ps": "ðə tˈim mˈɪkst sˈæmpᵊlz ʌv ði ədˈʌlts ænd ʧˈɪldɹᵊnz səlˈIvə wɪð pˈWdəɹd bɹˈɑkəli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They found that people who were related to each other produced almost the same amounts of the smelly chemicals.",
+   "key": "c649039a",
+   "text": "They found that people who were related to each other produced almost the same amounts of the smelly chemicals.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/c649039a.opus",
+   "ps": "ðˌA fˈWnd ðæt pˈipᵊl hˌu wɜɹ ɹəlˈATᵻd tʊ ˈiʧ ˈʌðəɹ pɹədˈust ˈɔlmOst ðə sˈAm əmˈWnts ʌv ðə smˈɛli kˈɛməkᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Though parents and their children tended to produce similar levels, the parents didn't mind the taste of brassicas as much as their kids did.",
+   "key": "705b1bb5",
+   "text": "Though parents and their children tended to produce similar levels, the parents didn't mind the taste of brassicas as much as their kids did.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/705b1bb5.opus",
+   "ps": "ðˌO pˈɛɹᵊnts ænd ðɛɹ ʧˈɪldɹᵊn tˈɛndᵻd tə pɹədˈus sˈɪmᵊləɹ lˈɛvᵊlz , ðə pˈɛɹᵊnts dˈɪdᵊnt mˈInd ðə tˈAst ʌv bɹˈæsəkəz æz mˈʌʧ æz ðɛɹ kˈɪdz dˈɪd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The adults may have gotten used to it over time.",
+   "key": "f9f14ca5",
+   "text": "The adults may have gotten used to it over time.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/f9f14ca5.opus",
+   "ps": "ði ədˈʌlts mˈA hæv ɡˈɑtᵊn jˈust tʊ ɪt ˈOvəɹ tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Experts suggest many food dislikes can be overcome with repeated exposure.",
+   "key": "d91aceef",
+   "text": "Experts suggest many food dislikes can be overcome with repeated exposure.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/d91aceef.opus",
+   "ps": "ˈɛkspˌɜɹts səɡʤˈɛst mˈɛni fˈud dɪslˈIks kæn bi ˌOvəɹkˈʌm wɪð ɹəpˈiTᵻd ɪkspˈOʒəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This means a picky eater may come to enjoy food they avoid if they try it enough times.",
+   "key": "130c1b7c",
+   "text": "This means a picky eater may come to enjoy food they avoid if they try it enough times.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/130c1b7c.opus",
+   "ps": "ðˌɪs mˈinz ɐ pˈɪki ˈiTəɹ mˈA kˈʌm tʊ ɪnʤˈY fˈud ðA əvˈYd ɪf ðA tɹˈI ɪt ɪnˈʌf tˈImz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Say your child hates cabbage — if you offer them cabbage enough times, in different forms, they may come to enjoy it in the end.",
+   "key": "d53ed768",
+   "text": "Say your child hates cabbage, if you offer them cabbage enough times, in different forms, they may come to enjoy it in the end.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/d53ed768.opus",
+   "ps": "sˈA jʊɹ ʧˈIld hˈAts kˈæbɪʤ , ɪf ju ˈɔfəɹ ðˌɛm kˈæbɪʤ ɪnˈʌf tˈImz , ɪn dˈɪfəɹənt fˈɔɹmz , ðA mˈA kˈʌm tʊ ɪnʤˈY ɪt ɪn ði ˈɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What's more, children learn by observation.",
+   "key": "136c1e5c",
+   "text": "What's more, children learn by observation.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/136c1e5c.opus",
+   "ps": "wˌʌts mˈɔɹ , ʧˈɪldɹᵊn lˈɜɹn bI ˌɑbzəɹvˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If they see you eating a balanced mix of healthy foods, they'll be more likely to follow.",
+   "key": "295e670f",
+   "text": "If they see you eating a balanced mix of healthy foods, they'll be more likely to follow.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/295e670f.opus",
+   "ps": "ˌɪf ðA sˈi ju ˈiTɪŋ ɐ bˈælənst mˈɪks ʌv hˈɛlθi fˈudz , ðAl bi mˈɔɹ lˈIkli tə fˈɑlO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, watching you eating lots of soda, snack foods, and dessert will make them wonder why they can't do the same.",
+   "key": "e618851b",
+   "text": "However, watching you eating lots of soda, snack foods, and dessert will make them wonder why they can't do the same.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/e618851b.opus",
+   "ps": "hWˈɛvəɹ , wˈɑʧɪŋ ju ˈiTɪŋ lˈɑts ʌv sˈOdə , snˈæk fˈudz , ænd dəzˈɜɹt wɪl mˌAk ðˌɛm wˈʌndəɹ wˌI ðA kˈænt dˈu ðə sˈAm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Many people love to listen to music while driving.",
+   "key": "bde18899",
+   "text": "Many people love to listen to music while driving.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/bde18899.opus",
+   "ps": "mˈɛni pˈipᵊl lˈʌv tə lˈɪsᵊn tə mjˈuzɪk wˌIl dɹˈIvɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Thanks to the musical roads around the world, drivers now don't need to turn the radio on.",
+   "key": "20e0061d",
+   "text": "Thanks to the musical roads around the world, drivers now don't need to turn the radio on.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/20e0061d.opus",
+   "ps": "θˈæŋks tə ðə mjˈuzəkᵊl ɹˈOdz əɹˈWnd ðə wˈɜɹld , dɹˈIvəɹz nˈW dˈOnt nˈid tə tˈɜɹn ðə ɹˈAdiO ˌɔn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But they can also enjoy music while taking road trips.",
+   "key": "798c111a",
+   "text": "But they can also enjoy music while taking road trips.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/798c111a.opus",
+   "ps": "bˌʌt ðA kæn ˈɔlsO ɪnʤˈY mjˈuzɪk wˌIl tˈAkɪŋ ɹˈOd tɹˈɪps ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A musical road can create music when a car's tires go over grooves (凹槽) on the road.",
+   "key": "453a1304",
+   "text": "A musical road can create music when a car's tires go over grooves on the road.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/453a1304.opus",
+   "ps": "ɐ mjˈuzəkᵊl ɹˈOd kæn kɹiˈAt mjˈuzɪk wˌɛn ɐ kˈɑɹz tˈIəɹz ɡˌO ˈOvəɹ ɡɹˈuvz ˌɔn ðə ɹˈOd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "To produce beautiful music, drivers must pass over the grooves at a certain speed.",
+   "key": "7dde876a",
+   "text": "To produce beautiful music, drivers must pass over the grooves at a certain speed.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/7dde876a.opus",
+   "ps": "tə pɹədˈus bjˈuTəfəl mjˈuzɪk , dɹˈIvəɹz mˈʌst pˈæs ˈOvəɹ ðə ɡɹˈuvz æt ɐ sˈɜɹtᵊn spˈid ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Signs often tell drivers the right speed.",
+   "key": "dd0dbc21",
+   "text": "Signs often tell drivers the right speed.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/dd0dbc21.opus",
+   "ps": "sˈInz ˈɔfᵊn tˈɛl dɹˈIvəɹz ðə ɹˈIt spˈid ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The first musical road was created in Gylling, Denmark, in 1995.",
+   "key": "3f4c7799",
+   "text": "The first musical road was created in Gylling, Denmark, in 1995.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/3f4c7799.opus",
+   "ps": "ðə fˈɜɹst mjˈuzəkᵊl ɹˈOd wʌz kɹiˈATᵻd ɪn ʤˈɪlɪŋ , dˈɛnmˌɑɹk , ɪn nˌIntˈin nˈInti fˈIv ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Since the mid-1990s, musical roads have appeared in many different countries.",
+   "key": "27ee1fb5",
+   "text": "Since the mid-1990s, musical roads have appeared in many different countries.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/27ee1fb5.opus",
+   "ps": "sˈɪns ðə mˈɪd nˌIntˈin nˈIntiz , mjˈuzəkᵊl ɹˈOdz hæv əpˈɪɹd ɪn mˈɛni dˈɪfəɹənt kˈʌntɹiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For example, in China, there are many musical roads throughout the country.",
+   "key": "fa49fc14",
+   "text": "For example, in China, there are many musical roads throughout the country.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/fa49fc14.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , ɪn ʧˈInə , ðɛɹ ɑɹ mˈɛni mjˈuzəkᵊl ɹˈOdz θɹuˈWt ðə kˈʌntɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "To warn drivers to the incoming music, all the roads are marked by colored musical notes that are painted on these roads.",
+   "key": "a2e415e2",
+   "text": "To warn drivers to the incoming music, all the roads are marked by colored musical notes that are painted on these roads.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/a2e415e2.opus",
+   "ps": "tə wˈɔɹn dɹˈIvəɹz tə ði ˈɪnkˌʌmɪŋ mjˈuzɪk , ˈɔl ðə ɹˈOdz ɑɹ mˈɑɹkt bI kˈʌləɹd mjˈuzəkᵊl nˈOts ðæt ɑɹ pˈAntᵻd ˌɔn ðiz ɹˈOdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Drivers can decide whether to go over the grooves or not because they are set on the side of the road.",
+   "key": "6d4f9b51",
+   "text": "Drivers can decide whether to go over the grooves or not because they are set on the side of the road.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/6d4f9b51.opus",
+   "ps": "dɹˈIvəɹz kæn dəsˈId wˈɛðəɹ tə ɡˌO ˈOvəɹ ðə ɡɹˈuvz ɔɹ nˌɑt bəkˈʌz ðA ɑɹ sˈɛt ˌɔn ðə sˈId ʌv ðə ɹˈOd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In Hungary, there is a musical road in honor of one of the country's most popular musical performers — Laszlo Bodi.",
+   "key": "7e163ccf",
+   "text": "In Hungary, there is a musical road in honor of one of the country's most popular musical performers, Laszlo Bodi.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/7e163ccf.opus",
+   "ps": "ɪn hˈʌŋɡəɹi , ðɛɹ ɪz ɐ mjˈuzəkᵊl ɹˈOd ɪn ˈɑnəɹ ʌv wˈʌn ʌv ðə kˈʌntɹiz mˈOst pˈɑpjələɹ mjˈuzəkᵊl pəɹfˈɔɹməɹz , lˈæszlO bˈOdi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Bodi was the lead singer for the band.",
+   "key": "ca2cd3f2",
+   "text": "Bodi was the lead singer for the band.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/ca2cd3f2.opus",
+   "ps": "bˈOdi wʌz ðə lˈid sˈɪŋəɹ fɔɹ ðə bˈænd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Formed in 1990, the group is one of Hungary's biggest acts and is still active today.",
+   "key": "de28a319",
+   "text": "Formed in 1990, the group is one of Hungary's biggest acts and is still active today.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/de28a319.opus",
+   "ps": "fˈɔɹmd ɪn nˌIntˈin nˈInti , ðə ɡɹˈup ɪz wˈʌn ʌv hˈʌŋɡəɹiz bˈɪɡᵻst ˈækts ænd ɪz stˈɪl ˈæktɪv tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Sadly, Bodi passed away in 2013.",
+   "key": "1307ce3d",
+   "text": "Sadly, Bodi passed away in 2013.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/1307ce3d.opus",
+   "ps": "sˈædli , bˈOdi pˈæst əwˈA ɪn twˈɛnti θˌɜɹtˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But people still remember him as there's a road where drivers can hear 30 seconds of the song \"Road 67\".",
+   "key": "95335021",
+   "text": "But people still remember him as there's a road where drivers can hear 30 seconds of the song \"Road 67\".",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/95335021.opus",
+   "ps": "bˌʌt pˈipᵊl stˈɪl ɹəmˈɛmbəɹ hˌɪm æz ðɛɹz ɐ ɹˈOd wˌɛɹ dɹˈIvəɹz kæn hˈɪɹ θˈɜɹTi sˈɛkəndz ʌv ðə sˈɔŋ “ ɹˈOd sˈɪksti sˈɛvən ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Musical roads help ensure the safety of drivers as well.",
+   "key": "713ce55c",
+   "text": "Musical roads help ensure the safety of drivers as well.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/713ce55c.opus",
+   "ps": "mjˈuzəkᵊl ɹˈOdz hˈɛlp ɪnʃˈʊɹ ðə sˈAfti ʌv dɹˈIvəɹz æz wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In Indonesia, a road plays the first six notes of \"Happy Birthday\".",
+   "key": "9fdae6dc",
+   "text": "In Indonesia, a road plays the first six notes of \"Happy Birthday\".",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/9fdae6dc.opus",
+   "ps": "ɪn ˌɪndənˈiʒə , ɐ ɹˈOd plˈAz ðə fˈɜɹst sˈɪks nˈOts ʌv “ hˈæpi bˈɜɹθdˌA ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The fifth note is a little out of tune, though.",
+   "key": "97402096",
+   "text": "The fifth note is a little out of tune, though.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/97402096.opus",
+   "ps": "ðə fˈɪfθ nˈOt ɪz ɐ lˈɪTᵊl ˈWt ʌv tˈun , ðˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This \"mistake\" keeps drivers awake, and it has reduced the number of traffic accidents.",
+   "key": "17af78e9",
+   "text": "This \"mistake\" keeps drivers awake, and it has reduced the number of traffic accidents.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/17af78e9.opus",
+   "ps": "ðˌɪs “ məstˈAk ” kˈips dɹˈIvəɹz əwˈAk , ænd ɪt hæz ɹədˈust ðə nˈʌmbəɹ ʌv tɹˈæfɪk ˈæksədᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Such is the power of music and musical roads.",
+   "key": "4ac88a08",
+   "text": "Such is the power of music and musical roads.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/4ac88a08.opus",
+   "ps": "sˈʌʧ ɪz ðə pˈWəɹ ʌv mjˈuzɪk ænd mjˈuzəkᵊl ɹˈOdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Nothing seems to brighten up a room faster than flowers.",
+   "key": "60437b12",
+   "text": "Nothing seems to brighten up a room faster than flowers.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/60437b12.opus",
+   "ps": "nˈʌθɪŋ sˈimz tə bɹˈItᵊn ˌʌp ɐ ɹˈum fˈæstəɹ ðən flˈWəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "While bringing a touch of nature inside, fresh flowers make a room look and smell better.",
+   "key": "9d7ff127",
+   "text": "While bringing a touch of nature inside, fresh flowers make a room look and smell better.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/9d7ff127.opus",
+   "ps": "wˌIl bɹˈɪŋɪŋ ɐ tˈʌʧ ʌv nˈAʧəɹ ɪnsˈId , fɹˈɛʃ flˈWəɹz mˌAk ɐ ɹˈum lˈʊk ænd smˈɛl bˈɛTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Perhaps that's why people who are in the hospital rooms like them so much.",
+   "key": "48e56d84",
+   "text": "Perhaps that's why people who are in the hospital rooms like them so much.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/48e56d84.opus",
+   "ps": "pəɹhˈæps ðˈæts wˌI pˈipᵊl hˌu ɑɹ ɪn ðə hˈɑspˌɪTᵊl ɹˈumz lˈIk ðˌɛm sˌO mˈʌʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Larsen Jay experienced this for himself.",
+   "key": "0a5877c9",
+   "text": "Larsen Jay experienced this for himself.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/0a5877c9.opus",
+   "ps": "lˈɑɹsən ʤˈA ɪkspˈɪɹiənst ðɪs fɔɹ hɪmsˈɛlf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After falling from a building in 2007, Jay was in hospital for weeks.",
+   "key": "7a8172a7",
+   "text": "After falling from a building in 2007, Jay was in hospital for weeks.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/7a8172a7.opus",
+   "ps": "ˈæftəɹ fˈɔlɪŋ fɹʌm ɐ bˈɪldɪŋ ɪn tˈu θˈWzᵊnd sˈɛvən , ʤˈA wʌz ɪn hˈɑspˌɪTᵊl fɔɹ wˈiks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He faced many surgeries and began losing hope.",
+   "key": "2fd85e4f",
+   "text": "He faced many surgeries and began losing hope.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/2fd85e4f.opus",
+   "ps": "hˌi fˈAst mˈɛni sˈɜɹʤəɹiz ænd bəɡˈæn lˈuzɪŋ hˈOp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jay's friends and family members came and sent fresh flowers each day and something great happened.",
+   "key": "43f1e5a7",
+   "text": "Jay's friends and family members came and sent fresh flowers each day and something great happened.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/43f1e5a7.opus",
+   "ps": "ʤˈAz fɹˈɛndz ænd fˈæmᵊli mˈɛmbəɹz kˈAm ænd sˈɛnt fɹˈɛʃ flˈWəɹz ˈiʧ dˈA ænd sˈʌmθˌɪŋ ɡɹˈAt hˈæpənd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jay's mood began to improve, and he looked forward to the future with growing hope.",
+   "key": "a9f84cb9",
+   "text": "Jay's mood began to improve, and he looked forward to the future with growing hope.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/a9f84cb9.opus",
+   "ps": "ʤˈAz mˈud bəɡˈæn tʊ ɪmpɹˈuv , ænd hi lˈʊkt fˈɔɹwəɹd tə ðə fjˈuʧəɹ wɪð ɡɹˈOɪŋ hˈOp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He soon realized that others around him weren't receiving the same kind of support.",
+   "key": "759510e7",
+   "text": "He soon realized that others around him weren't receiving the same kind of support.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/759510e7.opus",
+   "ps": "hˌi sˈun ɹˈiəlˌIzd ðæt ˈʌðəɹz əɹˈWnd hˌɪm wˌɜɹnt ɹᵻsˈivɪŋ ðə sˈAm kˈInd ʌv səpˈɔɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This drove him to go from room to room, giving away his flowers every day.",
+   "key": "fa7a749e",
+   "text": "This drove him to go from room to room, giving away his flowers every day.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/fa7a749e.opus",
+   "ps": "ðˌɪs dɹˈOv hˌɪm tə ɡˌO fɹʌm ɹˈum tə ɹˈum , ɡˈɪvɪŋ əwˈA hɪz flˈWəɹz ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The results were amazing!",
+   "key": "c3a1b42f",
+   "text": "The results were amazing!",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/c3a1b42f.opus",
+   "ps": "ðə ɹəzˈʌlts wɜɹ əmˈAzɪŋ !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He found that people's sadness quickly turned to happiness.",
+   "key": "ec674289",
+   "text": "He found that people's sadness quickly turned to happiness.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/ec674289.opus",
+   "ps": "hˌi fˈWnd ðæt pˈipᵊlz sˈædnəs kwˈɪkli tˈɜɹnd tə hˈæpinəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After leaving the hospital, Jay couldn't forget the power of his flowers.",
+   "key": "f4fbe6a0",
+   "text": "After leaving the hospital, Jay couldn't forget the power of his flowers.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/f4fbe6a0.opus",
+   "ps": "ˈæftəɹ lˈivɪŋ ðə hˈɑspˌɪTᵊl , ʤˈA kˌʊdᵊnt fəɹɡˈɛt ðə pˈWəɹ ʌv hɪz flˈWəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Six months later, he came up with the idea for Random Acts of Flowers.",
+   "key": "c78dc844",
+   "text": "Six months later, he came up with the idea for Random Acts of Flowers.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/c78dc844.opus",
+   "ps": "sˈɪks mˈʌnθs lˈATəɹ , hi kˈAm ˌʌp wɪð ði Idˈiə fɔɹ ɹˈændəm ˈækts ʌv flˈWəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Random Acts of Flowers accepts used flowers, often from weddings.",
+   "key": "7bf1f71f",
+   "text": "Random Acts of Flowers accepts used flowers, often from weddings.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/7bf1f71f.opus",
+   "ps": "ɹˈændəm ˈækts ʌv flˈWəɹz æksˈɛpts jˈuzd flˈWəɹz , ˈɔfᵊn fɹʌm wˈɛdɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The flowers are reused and given to people in hospitals.",
+   "key": "027408c4",
+   "text": "The flowers are reused and given to people in hospitals.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/027408c4.opus",
+   "ps": "ðə flˈWəɹz ɑɹ ɹijˈuzd ænd ɡˈɪvən tə pˈipᵊl ɪn hˈɑspˌɪTᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In their first year, they only served fewer than 100 people.",
+   "key": "4bafb8e0",
+   "text": "In their first year, they only served fewer than 100 people.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/4bafb8e0.opus",
+   "ps": "ɪn ðɛɹ fˈɜɹst jˈɪɹ , ðA ˈOnli sˈɜɹvd fjˈuəɹ ðən wˈʌn hˈʌndɹəd pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But by 2018 they had given out close to 300,000 bouquets.",
+   "key": "25ef7296",
+   "text": "But by 2018 they had given out close to 300,000 bouquets.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/25ef7296.opus",
+   "ps": "bˌʌt bI twˈɛnti ˌAtˈin ðA hæd ɡˈɪvən ˈWt klˈOs tə θɹˈi hˈʌndɹəd θˈWzᵊnd bOkˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A study found that a patient with flowers had a shorter hospital stay and a lower level of pain.",
+   "key": "b6351350",
+   "text": "A study found that a patient with flowers had a shorter hospital stay and a lower level of pain.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/b6351350.opus",
+   "ps": "ɐ stˈʌdi fˈWnd ðæt ɐ pˈAʃənt wɪð flˈWəɹz hæd ɐ ʃˈɔɹTəɹ hˈɑspˌɪTᵊl stˈA ænd ɐ lˈOəɹ lˈɛvᵊl ʌv pˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Time in hospitals is hard.",
+   "key": "5aa4888d",
+   "text": "Time in hospitals is hard.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/5aa4888d.opus",
+   "ps": "tˈIm ɪn hˈɑspˌɪTᵊlz ɪz hˈɑɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But groups like Random Acts of Flowers are making a difference.",
+   "key": "06eb7e63",
+   "text": "But groups like Random Acts of Flowers are making a difference.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/06eb7e63.opus",
+   "ps": "bˌʌt ɡɹˈups lˈIk ɹˈændəm ˈækts ʌv flˈWəɹz ɑɹ mˈAkɪŋ ɐ dˈɪfəɹəns ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They use flowers to spread kindness.",
+   "key": "a2596e31",
+   "text": "They use flowers to spread kindness.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/a2596e31.opus",
+   "ps": "ðˌA jˈuz flˈWəɹz tə spɹˈɛd kˈIndnəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Back in 2001, Ben and I traveled to the North Pole.",
+   "key": "08dc6f43",
+   "text": "Back in 2001, Ben and I traveled to the North Pole.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/08dc6f43.opus",
+   "ps": "bˈæk ɪn tˈu θˈWzᵊnd wˈʌn , bˈɛn ænd ˌI tɹˈævəld tə ðə nˈɔɹθ pˈOl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "One morning we'd just taken down our tent and started skiing.",
+   "key": "81b283eb",
+   "text": "One morning we'd just taken down our tent and started skiing.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/81b283eb.opus",
+   "ps": "wˈʌn mˈɔɹnɪŋ wid ʤˈʌst tˈAkən dˌWn ˌWəɹ tˈɛnt ænd stˈɑɹTᵻd skˈiɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Soon I got a strange feeling that something was behind us.",
+   "key": "ea5811e2",
+   "text": "Soon I got a strange feeling that something was behind us.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/ea5811e2.opus",
+   "ps": "sˈun ˌI ɡɑt ɐ stɹˈAnʤ fˈilɪŋ ðæt sˈʌmθˌɪŋ wʌz bəhˈInd ˌʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I stopped, looked back and saw a polar bear.",
+   "key": "6e54e275",
+   "text": "I stopped, looked back and saw a polar bear.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/6e54e275.opus",
+   "ps": "ˌI stˈɑpt , lˈʊkt bˈæk ænd sˈɔ ɐ pˈOləɹ bˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It was walking towards us!",
+   "key": "e52efd55",
+   "text": "It was walking towards us!",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/e52efd55.opus",
+   "ps": "ˌɪt wʌz wˈɔkɪŋ tˈɔɹdz ˌʌs !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Ben and I planned to stay where we were and frighten it away.",
+   "key": "e47bd9ef",
+   "text": "Ben and I planned to stay where we were and frighten it away.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/e47bd9ef.opus",
+   "ps": "bˈɛn ænd ˌI plˈænd tə stˈA wˌɛɹ wi wɜɹ ænd fɹˈItᵊn ɪt əwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Ben had a gun that we'd bought in Russia.",
+   "key": "7cefba35",
+   "text": "Ben had a gun that we'd bought in Russia.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/7cefba35.opus",
+   "ps": "bˈɛn hæd ɐ ɡˈʌn ðæt wid bˈɔt ɪn ɹˈʌʃə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He raised the gun and fired into the air.",
+   "key": "e461d503",
+   "text": "He raised the gun and fired into the air.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/e461d503.opus",
+   "ps": "hˌi ɹˈAzd ðə ɡˈʌn ænd fˈIəɹd ˈɪntu ði ˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, it didn't work.",
+   "key": "36e96f27",
+   "text": "However, it didn't work.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/36e96f27.opus",
+   "ps": "hWˈɛvəɹ , ɪt dˈɪdᵊnt wˈɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I thought hopelessly, \"We will be eaten.\"",
+   "key": "4cc6052f",
+   "text": "I thought hopelessly, \"We will be eaten.\"",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/4cc6052f.opus",
+   "ps": "ˌI θˈɔt hˈOpləsli , “ wˌi wɪl bi ˈitᵊn . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Ben tried over and over again.",
+   "key": "10751abd",
+   "text": "Ben tried over and over again.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/10751abd.opus",
+   "ps": "bˈɛn tɹˈId ˈOvəɹ ænd ˈOvəɹ əɡˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Bang!",
+   "key": "cbb5b2f6",
+   "text": "Bang!",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/cbb5b2f6.opus",
+   "ps": "bˈæŋ !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The gun suddenly went off in the air.",
+   "key": "34a66093",
+   "text": "The gun suddenly went off in the air.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/34a66093.opus",
+   "ps": "ðə ɡˈʌn sˈʌdᵊnli wˈɛnt ˈɔf ɪn ði ˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There was a big cloud of smoke that I thought surprised Ben and me more than it surprised the bear.",
+   "key": "605917f3",
+   "text": "There was a big cloud of smoke that I thought surprised Ben and me more than it surprised the bear.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/605917f3.opus",
+   "ps": "ðˌɛɹ wʌz ɐ bˈɪɡ klˈWd ʌv smˈOk ðæt ˌI θˈɔt səɹpɹˈIzd bˈɛn ænd mˌi mˈɔɹ ðən ɪt səɹpɹˈIzd ðə bˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The animal looked up, looked down, turned around and walked off.",
+   "key": "7b966e4e",
+   "text": "The animal looked up, looked down, turned around and walked off.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/7b966e4e.opus",
+   "ps": "ði ˈænəmᵊl lˈʊkt ˌʌp , lˈʊkt dˌWn , tˈɜɹnd əɹˈWnd ænd wˈɔkt ˈɔf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Ben turned round and said, \"Quick, get the camera and take photos,\" and that was when suddenly I felt really scared.",
+   "key": "442e38f0",
+   "text": "Ben turned round and said, \"Quick, get the camera and take photos,\" and that was when suddenly I felt really scared.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/442e38f0.opus",
+   "ps": "bˈɛn tˈɜɹnd ɹˈWnd ænd sˈɛd , “ kwˈɪk , ɡɛt ðə kˈæməɹə ænd tˈAk fˈOTˌOz , ” ænd ðˈæt wʌz wˌɛn sˈʌdᵊnli ˌI fˈɛlt ɹˈiᵊli skˈɛɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I couldn't even open the zipper on our bag.",
+   "key": "062e9948",
+   "text": "I couldn't even open the zipper on our bag.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/062e9948.opus",
+   "ps": "ˌI kˌʊdᵊnt ˈivən ˈOpᵊn ðə zˈɪpəɹ ˌɔn ˌWəɹ bˈæɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "That was the morning of the second day of this journey.",
+   "key": "a18a2801",
+   "text": "That was the morning of the second day of this journey.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/a18a2801.opus",
+   "ps": "ðˈæt wʌz ðə mˈɔɹnɪŋ ʌv ðə sˈɛkənd dˈA ʌv ðɪs ʤˈɜɹni ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We were there for two months—fifty-nine days, but we never saw another bear that close.",
+   "key": "29a47d26",
+   "text": "We were there for two months, fifty-nine days, but we never saw another bear that close.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/29a47d26.opus",
+   "ps": "wˌi wɜɹ ðɛɹ fɔɹ tˈu mˈʌnθs , fˈɪftinˌIn dˈAz , bˌʌt wi nˈɛvəɹ sˈɔ ənˈʌðəɹ bˈɛɹ ðæt klˈOs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A student named Li Hua won a scholarship for her excellent performance at junior high school.",
+   "key": "076304d4",
+   "text": "A student named Li Hua won a scholarship for her excellent performance at junior high school.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/076304d4.opus",
+   "ps": "ɐ stˈudᵊnt nˈAmd lˈi hwˈɑ wˈʌn ɐ skˈɑləɹʃˌɪp fɔɹ hɜɹ ˈɛksᵊlənt pəɹfˈɔɹməns æt ʤˈunjəɹ hˈI skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Instead of spending the money on fun, she made two meaningful decisions.",
+   "key": "53a9b027",
+   "text": "Instead of spending the money on fun, she made two meaningful decisions.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/53a9b027.opus",
+   "ps": "ɪnstˈɛd ʌv spˈɛndɪŋ ðə mˈʌni ˌɔn fˈʌn , ʃi mˌAd tˈu mˈinɪŋfᵊl dəsˈɪʒᵊnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "First, she decided to use part of it for her further education, which will help her gain deeper knowledge and achieve bigger dreams.",
+   "key": "15914b83",
+   "text": "First, she decided to use part of it for her further education, which will help her gain deeper knowledge and achieve bigger dreams.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/15914b83.opus",
+   "ps": "fˈɜɹst , ʃi dəsˈIdᵻd tə jˈuz pˈɑɹt ʌv ɪt fɔɹ hɜɹ fˈɜɹðəɹ ˌɛʤəkˈAʃən , wˌɪʧ wɪl hˈɛlp hɜɹ ɡˈAn dˈipəɹ nˈɑləʤ ænd əʧˈiv bˈɪɡəɹ dɹˈimz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Second, she donated the rest to a charity program aimed at protecting and repairing ancient buildings.",
+   "key": "b21b5178",
+   "text": "Second, she donated the rest to a charity program aimed at protecting and repairing ancient buildings.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/b21b5178.opus",
+   "ps": "sˈɛkənd , ʃi dˈOnˌATᵻd ðə ɹˈɛst tə ɐ ʧˈɛɹəTi pɹˈOɡɹˌæm ˈAmd æt pɹətˈɛktɪŋ ænd ɹᵻpˈɛɹɪŋ ˈAnʧənt bˈɪldɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This generous act helps keep traditional culture alive for future generations.",
+   "key": "ebc76d39",
+   "text": "This generous act helps keep traditional culture alive for future generations.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/ebc76d39.opus",
+   "ps": "ðˌɪs ʤˈɛnəɹəs ˈækt hˈɛlps kˈip tɹədˈɪʃᵊnəl kˈʌlʧəɹ əlˈIv fɔɹ fjˈuʧəɹ ʤˌɛnəɹˈAʃənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In my view, students should use scholarships wisely by balancing self-improvement with kindness.",
+   "key": "66b5fe2f",
+   "text": "In my view, students should use scholarships wisely by balancing self-improvement with kindness.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/66b5fe2f.opus",
+   "ps": "ɪn mI vjˈu , stˈudᵊnts ʃˌʊd jˈuz skˈɑləɹʃˌɪps wˈIzli bI bˈælənsɪŋ sˌɛlfəmpɹˈuvmənt wɪð kˈIndnəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Buying useful books or taking courses supports personal growth, while sharing with those in need spreads warmth across society.",
+   "key": "9d6aa82c",
+   "text": "Buying useful books or taking courses supports personal growth, while sharing with those in need spreads warmth across society.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/9d6aa82c.opus",
+   "ps": "bˈIɪŋ jˈusfᵊl bˈʊks ɔɹ tˈAkɪŋ kˈɔɹsᵻz səpˈɔɹts pˈɜɹsᵊnəl ɡɹˈOθ , wˌIl ʃˈɛɹɪŋ wɪð ðOz ɪn nˈid spɹˈɛdz wˈɔɹmθ əkɹˈɔs səsˈIəTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After all, a scholarship is not just a reward, but also a power to make the world better.",
+   "key": "c4d2e85c",
+   "text": "After all, a scholarship is not just a reward, but also a power to make the world better.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/c4d2e85c.opus",
+   "ps": "ˈæftəɹ ˈɔl , ɐ skˈɑləɹʃˌɪp ɪz nˌɑt ʤˈʌst ɐ ɹəwˈɔɹd , bˌʌt ˈɔlsO ɐ pˈWəɹ tə mˌAk ðə wˈɜɹld bˈɛTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He rode a horse last week.",
+   "key": "8fdbccbe",
+   "text": "He rode a horse last week.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/8fdbccbe.opus",
+   "ps": "hˌi ɹˈOd ɐ hˈɔɹs lˈæst wˈik ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He rode a horse.",
+   "key": "dbc27552",
+   "text": "He rode a horse.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/dbc27552.opus",
+   "ps": "hˌi ɹˈOd ɐ hˈɔɹs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dave rode a horse last week.",
+   "key": "fe77d77f",
+   "text": "Dave rode a horse last week.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/fe77d77f.opus",
+   "ps": "dˈAv ɹˈOd ɐ hˈɔɹs lˈæst wˈik ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She is thinner than before.",
+   "key": "7b9988f1",
+   "text": "She is thinner than before.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/7b9988f1.opus",
+   "ps": "ʃˌi ɪz θˈɪnəɹ ðən bəfˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She is thinner.",
+   "key": "cca25757",
+   "text": "She is thinner.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/cca25757.opus",
+   "ps": "ʃˌi ɪz θˈɪnəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She looks thinner than before.",
+   "key": "62234053",
+   "text": "She looks thinner than before.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/62234053.opus",
+   "ps": "ʃˌi lˈʊks θˈɪnəɹ ðən bəfˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He will get to Harbin by train.",
+   "key": "f3ac51c6",
+   "text": "He will get to Harbin by train.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/f3ac51c6.opus",
+   "ps": "hˌi wɪl ɡɛt tə hˈɑɹbɪn bI tɹˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He will get there by train.",
+   "key": "a365558b",
+   "text": "He will get there by train.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/a365558b.opus",
+   "ps": "hˌi wɪl ɡɛt ðɛɹ bI tɹˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He will take the train to Harbin.",
+   "key": "67b652e3",
+   "text": "He will take the train to Harbin.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/67b652e3.opus",
+   "ps": "hˌi wɪl tˈAk ðə tɹˈAn tə hˈɑɹbɪn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He will take the train.",
+   "key": "e8507b26",
+   "text": "He will take the train.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/e8507b26.opus",
+   "ps": "hˌi wɪl tˈAk ðə tɹˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "How much are the chopsticks?",
+   "key": "7fa14a09",
+   "text": "How much are the chopsticks?",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/7fa14a09.opus",
+   "ps": "hˌW mˈʌʧ ɑɹ ðə ʧˈɑpstˌɪks ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "How much are these chopsticks?",
+   "key": "fd5d3a2d",
+   "text": "How much are these chopsticks?",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/fd5d3a2d.opus",
+   "ps": "hˌW mˈʌʧ ɑɹ ðiz ʧˈɑpstˌɪks ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "How much is a pair of chopsticks?",
+   "key": "c1fe2d46",
+   "text": "How much is a pair of chopsticks?",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/c1fe2d46.opus",
+   "ps": "hˌW mˈʌʧ ɪz ɐ pˈɛɹ ʌv ʧˈɑpstˌɪks ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When was the bridge built?",
+   "key": "2fabe985",
+   "text": "When was the bridge built?",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/2fabe985.opus",
+   "ps": "wˌɛn wʌz ðə bɹˈɪʤ bˈɪlt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When was this bridge built?",
+   "key": "36e95856",
+   "text": "When was this bridge built?",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/36e95856.opus",
+   "ps": "wˌɛn wʌz ðɪs bɹˈɪʤ bˈɪlt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When was the stone bridge built?",
+   "key": "f937a69c",
+   "text": "When was the stone bridge built?",
+   "file": "audio/s/jn-9-eng-b-lixia-mock3-2024/f937a69c.opus",
+   "ps": "wˌɛn wʌz ðə stˈOn bɹˈɪʤ bˈɪlt ?"
+  }
+ ]
+}
