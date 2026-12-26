@@ -1,0 +1,42 @@
+{
+"id": "jn-8-eng-a-tianqiao-fin-2024",
+"clips": [
+{
+"kind": "s",
+"key": "2a360f43",
+"text": "Later, his parents knew his love for it and they decided to send him to a martial arts school.",
+"ps": "lˈATəɹ , hɪz pˈɛɹᵊnts nˈu hɪz lˈʌv fɔɹ ɪt ænd ðA dəsˈIdᵻd tə sˈɛnd hˌɪm tə ɐ mˈɑɹʃəl ˈɑɹts skˈul .",
+"ok": false,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Later, his parents knew his love for it, and they decided to send him to a martial arts school."
+],
+"said": "l eɪ ɾ ɚ h ɪ z p ɛ ɹ ə n t s n uː h ɪ z l ʌ v f ɔːɹ ɹ ɪ t æ n d ð eɪ d ᵻ s aɪ d ᵻ d t ə s ɛ n d h ɪ m t ʊ ɐ m ɑːɹ ʃ əl l ɑːɹ t s k uː l",
+"diff": [
+[
+"ˈɑɹts",
+2,
+"s",
+"t",
+-5.2
+]
+],
+"weak": 5.2,
+"bad": [],
+"dur": 5.41,
+"peak": -5.4,
+"level": -22.0,
+"head": -60.5,
+"tail": -85.3,
+"floor": -82.0,
+"pause": 0.45,
+"click": 19.3,
+"blip": 0
+}
+],
+"alt": {
+"s:2a360f43": 9
+}
+}
