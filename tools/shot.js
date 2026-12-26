@@ -1,10 +1,10 @@
 /* 把一道题（解析展开）拍成图片，用来亲眼检查。需要本机起着网站：python3 -m http.server 8123
-   node tools/shot.js <试卷 id> <题号|大题 id> <输出.png> [phone] [dark|paper]
+   node tools/shot.js <试卷 id> <题号|大题 id> <输出.png> [phone|宽度，如 1920] [dark|paper]
    题号写网页上显示的，如 24(1)②；写大题 id（如 sec-writing）就拍整个大题。 */
 const { chromium, devices } = require("playwright"), BASE = process.env.BASE || "http://127.0.0.1:8123", [, , id, num, out, ...opt] = process.argv;
 (async () => {
   const b = await chromium.launch(), errs = [];
-  const c = await b.newContext(opt.includes("phone") ? { ...devices["iPhone 13"] } : { viewport: { width: 1360, height: 900 } }), p = await c.newPage();
+  const c = await b.newContext(opt.includes("phone") ? { ...devices["iPhone 13"] } : { viewport: { width: Number(opt.find((x) => /^\d{3,4}$/.test(x))) || 1360, height: 900 } }), p = await c.newPage();
   p.on("pageerror", (e) => errs.push(e.message)); p.on("response", (r) => r.status() >= 400 && errs.push(`${r.status()} ${r.url()}`));
   const theme = opt.includes("dark") ? "dark" : opt.includes("paper") ? "paper" : ""; if (theme) await p.addInitScript((t) => { const go = () => document.documentElement && document.documentElement.setAttribute("data-theme", t); go(); document.addEventListener("DOMContentLoaded", go); setTimeout(go, 1500); }, theme);
   await p.goto(`${BASE}/#/p/${id}`); await p.waitForSelector("[data-qcard-key]", { timeout: 20000 });
