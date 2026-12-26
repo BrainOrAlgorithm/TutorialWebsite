@@ -1,0 +1,258 @@
+{
+"id": "jn-8-eng-b-tianqiao-fin-2024",
+"clips": [
+{
+"kind": "s",
+"key": "950dea28",
+"text": "I'm Mei Xiang, a panda mother.",
+"ps": "ˌIm mˈA ʃjˈɑŋ , ɐ pˈændə mˈʌðəɹ .",
+"ok": false,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"I'm Meixiang, a panda mother."
+],
+"said": "aɪ m eɪ ʃ j ɔ ŋ ɐ p æ n d ə m ʌ ð ɚ",
+"diff": [
+[
+"ˌIm",
+1,
+"m",
+"-",
+-4.2
+]
+],
+"weak": 4.2,
+"bad": [],
+"dur": 2.0,
+"peak": -5.0,
+"level": -22.1,
+"head": -61.8,
+"tail": -85.8,
+"floor": -100.4,
+"pause": 0.13,
+"click": 15.8,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "1e743902",
+"text": "A little stream ran down from a high mountain through many villages and forests.",
+"ps": "ɐ lˈɪTᵊl stɹˈim ɹˈæn dˌWn fɹʌm ɐ hˈI mˈWntᵊn θɹu mˈɛni vˈɪlɪʤᵻz ænd fˈɔɹəsts .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"A little stream ran down from a high mountain through many villages and forests."
+],
+"said": "ɐ l ɪ ɾ əl s t ɹ iː m ɹ æ n d aʊ n f ɹ ʌ m ɐ h aɪ m aʊ n t ə n θ ɹ uː m ɛ n i v ɪ l ɪ dʒ ᵻ z æ n d f oːɹ ɹ ɪ s t s",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 4.47,
+"peak": -4.1,
+"level": -21.9,
+"head": -72.7,
+"tail": -86.7,
+"floor": -88.0,
+"pause": 0.34,
+"click": 9.8,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "489be551",
+"text": "The library then finds these books, puts them into the mailing bag, fills in the address of the borrower on the other side of the card and waits for a postman to pick up the bag.",
+"ps": "ðə lˈIbɹˌɛɹi ðˈɛn fˈIndz ðiz bˈʊks , pˌʊts ðˌɛm ˈɪntu ðə mˈAlɪŋ bˈæɡ , fˈɪlz ɪn ði ədɹˈɛs ʌv ðə bˈɑɹəwəɹ ˌɔn ði ˈʌðəɹ sˈId ʌv ðə kˈɑɹd ænd wˈAts fɔɹ ɐ pˈOstmᵊn tə pˈɪk ˌʌp ðə bˈæɡ .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"The library then finds these books, puts them into the mailing bag, fills in the address of the borrower on the other side of the card, and waits for a postman to pick up the bag."
+],
+"said": "ð ə l aɪ b ɹ ɛ ɹ i ð ɛ n f aɪ n d z ð iː z b ʊ k s p ʊ t s ð ɛ m ɪ n t ə ð ə m eɪ l ɪ ŋ b æ ɡ f ɪ l z ɪ n ð ɪ ɐ d ɹ ɛ s ʌ v ð ə b ɑːɹ ɹ oʊ ɚ ɔ n ð i ʌ ð ɚ s aɪ d ʌ v ð ə k ɑːɹ d æ n d w eɪ t s f ɜː ɹ ɐ p oʊ s t m ə n t ə p ɪ k ʌ p ð ə b æ ɡ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 9.81,
+"peak": -4.3,
+"level": -22.0,
+"head": -65.1,
+"tail": -86.4,
+"floor": -83.1,
+"pause": 0.41,
+"click": 33.6,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "1be0f842",
+"text": "Whenever the borrower finishes reading, he or she needs to put the books back into the bag, turn the address card around and put it into a postbox so that the books can be returned to the library.",
+"ps": "wənˈɛvəɹ ðə bˈɑɹəwəɹ fˈɪnəʃᵻz ɹˈidɪŋ , hi ɔɹ ʃi nˈidz tə pˌʊt ðə bˈʊks bˈæk ˈɪntu ðə bˈæɡ , tˈɜɹn ði ədɹˈɛs kˈɑɹd əɹˈWnd ænd pˌʊt ɪt ˈɪntu ɐ pˈOstbˌɑks sˌO ðæt ðə bˈʊks kæn bi ɹətˈɜɹnd tə ðə lˈIbɹˌɛɹi .",
+"ok": false,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Whenever the borrower finishes reading, he or she needs to put the books back into the bag, turn the address card around and put it into a post box so that the books can be returned to the library."
+],
+"said": "w ɛ n ɛ v ɚ ð ə b ɑːɹ ɹ oʊ ɚ f ɪ n ɪ ʃ ᵻ z ɹ iː d ɪ ŋ h iː ɔːɹ ʃ iː n iː d z t ə p ʊ t t ə b ʊ k s b æ k ɪ n t ə ð ə b æ ɡ t ɜː n ð ɪ ɐ d ɹ ɛ s k ɑːɹ d ɐ ɹ aʊ n d æ n d p ʊ ɾ ɪ ɾ ɪ n t uː ɐ p oʊ s t b ɑː k s s oʊ ð æ t ð ə b ʊ k s k æ n b iː ɹ ᵻ t ɜː n d t ə ð ə l aɪ b ɹ ɛ ɹ i",
+"diff": [
+[
+"bˈɑɹəwəɹ",
+3,
+"ə",
+"oʊ",
+-4.3
+]
+],
+"weak": 4.3,
+"bad": [],
+"dur": 11.21,
+"peak": -5.9,
+"level": -21.9,
+"head": -60.6,
+"tail": -84.9,
+"floor": -86.4,
+"pause": 0.45,
+"click": 26.8,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "f8d7142a",
+"text": "John answered, \"Our value depends on how much we add to it.\"",
+"ps": "ʤˈɑn ˈænsəɹd , “ ˌWəɹ vˈælju dəpˈɛndz ˌɔn hˌW mˈʌʧ wi ˈæd tʊ ɪt . ”",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"John answered, our value depends on how much we add to it."
+],
+"said": "dʒ ɑː n æ n s ɚ d ɑːɹ v æ l j uː d ᵻ p ɛ n d z ɔ n h aʊ m ʌ tʃ w iː æ d t uː ɪ t",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 3.61,
+"peak": -4.2,
+"level": -22.0,
+"head": -67.4,
+"tail": -86.5,
+"floor": -87.5,
+"pause": 0.38,
+"click": 20.8,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "d44c8000",
+"text": "One night, she asked her mother in bed, \"Where will people go after they die?\"",
+"ps": "wˈʌn nˈIt , ʃi ˈæskt hɜɹ mˈʌðəɹ ɪn bˈɛd , “ wˌɛɹ wɪl pˈipᵊl ɡˌO ˈæftəɹ ðA dˈI ? ”",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"One night, she asked her mother in bed, where will people go after they die?"
+],
+"said": "w ʌ n n aɪ t ʃ iː æ s t h ɚ m ʌ ð ɚ ɹ ɪ n b ɛ d w ɜː w ɪ l p iː p əl ɡ oʊ æ f t ɚ ð eɪ d aɪ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 4.18,
+"peak": -5.1,
+"level": -21.9,
+"head": -67.2,
+"tail": -85.7,
+"floor": -86.9,
+"pause": 0.38,
+"click": 22.6,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "cc729b37",
+"text": "\"All of them will go to heaven.\"",
+"ps": "“ ˈɔl ʌv ðˌɛm wɪl ɡˌO tə hˈɛvᵊn . ”",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"All of them will go to heaven."
+],
+"said": "ɑː l ʌ v ð ɛ m w ɪ l ɡ oʊ t ə h ɛ v ə n",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 1.69,
+"peak": -7.6,
+"level": -21.9,
+"head": -54.1,
+"tail": -83.2,
+"floor": -100.9,
+"pause": 0.01,
+"click": 12.2,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "58fe998b",
+"text": "\"Mom, after you die, you'll go to heaven.",
+"ps": "“ mˈɑm , ˈæftəɹ ju dˈI , jul ɡˌO tə hˈɛvᵊn .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Mom, after you die, you'll go to heaven."
+],
+"said": "m ɑː m æ f t ɚ j uː d aɪ j uː l ɡ oʊ ɾ ə h ɛ v ə n",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 2.41,
+"peak": -2.3,
+"level": -22.0,
+"head": -59.7,
+"tail": -88.4,
+"floor": -97.7,
+"pause": 0.15,
+"click": 15.0,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "b20e1c21",
+"text": "And after I die, I'll go to heaven, too.",
+"ps": "ˌænd ˈæftəɹ ˌI dˈI , ˌIl ɡˌO tə hˈɛvᵊn , tˈu .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"And after I die, I'll go to heaven too."
+],
+"said": "æ n d æ f t ɚ ɹ aɪ d aɪ aʊ l ɡ oʊ ɾ ə h ɛ v ə n t uː",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 2.38,
+"peak": -2.3,
+"level": -22.0,
+"head": -70.7,
+"tail": -88.4,
+"floor": -97.9,
+"pause": 0.22,
+"click": 13.0,
+"blip": 0
+}
+],
+"alt": {
+"s:950dea28": 5
+}
+}
