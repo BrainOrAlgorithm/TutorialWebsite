@@ -1,0 +1,7 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 953.97it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 33791.61it/s]
+jn-12-eng-a-shiyan-3zhen-2026: 132 clips, 123 pass at once
+  seed 1: 9 tried, 1 now pass
+  seed 2: 8 tried, 0 now pass
+  seed 3: 8 tried, 1 now pass
+LISTEN jn-12-eng-a-shiyan-3zhen-2026: clips 132 first 123 other seed 2 left 0
