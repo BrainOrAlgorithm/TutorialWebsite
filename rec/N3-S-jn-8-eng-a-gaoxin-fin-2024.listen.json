@@ -1,0 +1,182 @@
+{
+"id": "jn-8-eng-a-gaoxin-fin-2024",
+"clips": [
+{
+"kind": "s",
+"key": "aaa2c494",
+"text": "They would grind the beans into powder and mix it with ingredients to create a bitter drink.",
+"ps": "ðˌA wʊd ɡɹˈInd ðə bˈinz ˈɪntu pˈWdəɹ ænd mˈɪks ɪt wɪð ɪnɡɹˈidiənts tə kɹiˈAt ɐ bˈɪTəɹ dɹˈɪŋk .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"They would grind the beans into powder and mix it with ingredients to create a bitter drink."
+],
+"said": "ð eɪ w ʊ d ɡ ɹ aɪ n d ð ə b iː n z ɪ n t ə p aʊ d ɚ æ n d m ɪ k s ɪ t w ɪ θ ɪ ŋ ɡ ɹ iː d iː ə n t s t ə k ɹ iː eɪ ɾ ɐ b ɪ ɾ ɚ d ɹ ɪ ŋ k",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 4.85,
+"peak": -4.9,
+"level": -21.9,
+"head": -61.5,
+"tail": -85.9,
+"floor": -85.0,
+"pause": 0.41,
+"click": 27.4,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "59fad548",
+"text": "Kevin: Sure, I'd love to. When and where shall we meet?",
+"ps": "kˈɛvɪn : ʃˈʊɹ , ˌId lˈʌv tu . wˌɛn ænd wˌɛɹ ʃˌæl wi mˈit ?",
+"ok": false,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Kevin, sure, I'd love to. When and where shall we meet?"
+],
+"said": "k ɛ v ə n ʃ ɔːɹ ɹ aɪ d l ʌ v t uː w ɛ n æ n d w ɜː ʃ ɑː l w iː m iː t",
+"diff": [
+[
+"ʃˌæl",
+1,
+"æ",
+"ɑː",
+-4.3
+]
+],
+"weak": 4.3,
+"bad": [],
+"dur": 3.04,
+"peak": -5.7,
+"level": -22.1,
+"head": -72.5,
+"tail": -85.1,
+"floor": -88.6,
+"pause": 0.14,
+"click": 15.7,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "efc0cece",
+"text": "\"Choosing second-hand gives people a way to take action,\" said Lorna Fallon. \"Shopping this way sends a clear message that people want and expect things to change.\"",
+"ps": "“ ʧˈuzɪŋ sˈɛkəndhˌænd ɡˈɪvz pˈipᵊl ɐ wˈA tə tˈAk ˈækʃən , ” sˈɛd lˈɔɹnə fˈælən . “ ʃˈɑpɪŋ ðɪs wˈA sˈɛndz ɐ klˈɪɹ mˈɛsɪʤ ðæt pˈipᵊl wˈɑnt ænd ɪkspˈɛkt θˈɪŋz tə ʧˈAnʤ . ”",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Choosing secondhand gives people a way to take action,\" said Lorna Fallon. Shopping this way sends a clear message that people want and expect things to change."
+],
+"said": "tʃ uː z ɪ ŋ s ɛ k ə n d h æ n d ɡ ɪ v z p iː p əl l ɐ w eɪ ɾ ə t eɪ k æ k ʃ ə n s ɛ d l oːɹ n ɐ f æ l ə n ʃ ɑː p ɪ ŋ ð ɪ s w eɪ s ɛ n d z ɐ k l iː m ɛ s ɪ dʒ ð æ t p iː p əl w ɑː n t æ n d ɛ k s p ɛ k t θ ɪ ŋ z t ə tʃ eɪ n dʒ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 9.64,
+"peak": -1.4,
+"level": -21.9,
+"head": -72.1,
+"tail": -89.3,
+"floor": -87.2,
+"pause": 0.63,
+"click": 26.9,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "c57fd3bd",
+"text": "Mother Ella Karin and Father Andi Cahya Saputra welcomed their second child in November.",
+"ps": "mˈʌðəɹ ˈɛlə kˈæɹɪn ænd fˈɑðəɹ ˈændi ʧˈɑjə səpˈutɹə wˈɛlkəmd ðɛɹ sˈɛkənd ʧˈIld ɪn nOvˈɛmbəɹ .",
+"ok": false,
+"heard": false,
+"by": "",
+"near": 0.103,
+"asr": [
+"Mother Ella Karen and Father Andy Chaya Saputra welcomed their second child in November.",
+"Mother Ella Karen and Father Andy Chaya Saputra welcomed their second child in November."
+],
+"said": "m ʌ ð ɚ ɹ ɛ l ə k ɛ ɹ ə n æ n d f ɑː ð ɚ ɹ æ n d i tʃ aɪ ɐ s ə p uː t ɹ ə w ɛ l k ə m d ð ɛ s ɛ k ə n t tʃ aɪ l d ɪ n oʊ v ɛ m b ɚ",
+"diff": [
+[
+"ʧˈɑjə",
+1,
+"ɑ",
+"aɪ",
+-5.5
+]
+],
+"weak": 5.5,
+"bad": [],
+"dur": 5.66,
+"peak": -2.5,
+"level": -21.8,
+"head": -68.0,
+"tail": -88.2,
+"floor": -82.9,
+"pause": 0.41,
+"click": 22.6,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "e49450cf",
+"text": "That's important. Here are another three reasons that you might not know.",
+"ps": "ðˈæts ɪmpˈɔɹtᵊnt . hˈɪɹ ɑɹ ənˈʌðəɹ θɹˈi ɹˈizᵊnz ðæt ju mˌIt nˌɑt nˈO .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"That's important. Here are another three reasons that you might not know."
+],
+"said": "ð æ t s ɪ m p ɔːɹ t ə n t h iː ɹ ɑːɹ ɹ ɐ n ʌ ð ɚ θ ɹ iː ɹ iː z ə n z ð æ t d j uː m aɪ t n ɑː t n oʊ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 3.95,
+"peak": -7.6,
+"level": -22.0,
+"head": -64.8,
+"tail": -83.1,
+"floor": -90.3,
+"pause": 0.38,
+"click": 16.0,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "ba5aef14",
+"text": "Exercise gives you a healthy heart, so you should exercise.",
+"ps": "ˈɛksəɹsˌIz ɡˈɪvz ju ɐ hˈɛlθi hˈɑɹt , sˌO ju ʃˌʊd ˈɛksəɹsˌIz .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Exercise gives you a healthy heart, so you should exercise."
+],
+"said": "ɛ k s ɚ s aɪ z ɡ ɪ v z j uː ɐ h ɛ l θ i h ɑːɹ t s oʊ j uː ʃ ʊ d ɛ k s ɚ s aɪ z",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 3.47,
+"peak": -2.0,
+"level": -23.4,
+"head": -71.8,
+"tail": -88.7,
+"floor": -92.0,
+"pause": 0.27,
+"click": 16.1,
+"blip": 0
+}
+],
+"alt": {
+"s:59fad548": "L3",
+"s:c57fd3bd": 4
+}
+}

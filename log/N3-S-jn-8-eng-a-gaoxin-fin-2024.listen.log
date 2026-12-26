@@ -1,0 +1,26 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1329.13it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 20993.55it/s]
+jn-8-eng-a-gaoxin-fin-2024: 6 clips, 4 pass at once
+  seed 1: 2 tried, 0 now pass
+  seed 2: 2 tried, 0 now pass
+  seed 3: 2 tried, 0 now pass
+  seed 4: 2 tried, 0 now pass
+  seed 5: 2 tried, 0 now pass
+  seed 6: 2 tried, 0 now pass
+  seed 7: 2 tried, 0 now pass
+  seed 8: 2 tried, 0 now pass
+  seed 9: 2 tried, 0 now pass
+  seed 10: 2 tried, 0 now pass
+  seed 11: 2 tried, 0 now pass
+  seed 12: 2 tried, 0 now pass
+  seed 13: 2 tried, 0 now pass
+  seed 14: 2 tried, 0 now pass
+  seed 15: 2 tried, 0 now pass
+  seed 16: 2 tried, 0 now pass
+  seed L0: 2 tried, 0 now pass
+  seed L1: 2 tried, 0 now pass
+  seed L2: 2 tried, 0 now pass
+  seed L3: 2 tried, 0 now pass
+LISTEN jn-8-eng-a-gaoxin-fin-2024: clips 6 first 4 other seed 2 left 2
+LEFT s 59fad548 | Kevin: Sure, I'd love to. When and where shall we meet? | Kevin, sure, I'd love to. When and where shall we meet? | k ɛ v ə n ʃ ɔːɹ ɹ aɪ d l ʌ v t uː w ɛ n æ n d w ɜː ʃ ɑː l w iː m iː t | [('ʃˌæl', 1, 'æ', 'ɑː', -4.3)] 0.0 []
+LEFT s c57fd3bd | Mother Ella Karin and Father Andi Cahya Saputra welcomed their second child in November. | Mother Ella Karen and Father Andy Chaya Saputra welcomed their second child in November. / Mother Ella Karen and Father Andy Chaya Saputra welcomed their second child in November. | m ʌ ð ɚ ɹ ɛ l ə k ɛ ɹ ə n æ n d f ɑː ð ɚ ɹ æ n d i tʃ aɪ ɐ s ə p uː t ɹ ə w ɛ l k ə m d ð ɛ s ɛ k ə n t tʃ aɪ l d ɪ n oʊ v ɛ m b ɚ | [('ʧˈɑjə', 1, 'ɑ', 'aɪ', -5.5)] 0.103 []
