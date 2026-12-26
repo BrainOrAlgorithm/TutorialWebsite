@@ -1,0 +1,58 @@
+{
+"id": "jn-12-eng-a-shiyan-3zhen-2026",
+"clips": [
+{
+"kind": "s",
+"key": "0c5ca1a4",
+"text": "What began as a friendly bet between Staten Island deli co-owner Wail Alselwi and a 12-year-old student has grown into a widely recognized grassroots academic incentive program.",
+"ps": "wˌʌt bəɡˈæn æz ɐ fɹˈɛndli bˈɛt bətwˈin stˈætᵊn ˈIlənd dˈɛli kˌOˈOnəɹ wˈAl ˈælsɛlwi ænd ɐ twˈɛlv jˈɪɹ ˈOld stˈudᵊnt hæz ɡɹˈOn ˈɪntu ɐ wˈIdli ɹˈɛkəɡnˌIzd ɡɹˈæsɹˌuts ˌækədˈɛmɪk ɪnsˈɛntɪv pɹˈOɡɹˌæm .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"What began as a friendly bet between Staten Island Deli co-owner Wael Alselwe and a 12-year-old student has grown into a widely recognized grassroots academic incentive program."
+],
+"said": "w ʌ t b ɪ ɡ æ n æ z ɐ f ɹ ɛ n l i b ɛ t b ɪ t w iː n s t æ t ə n aɪ l ə n d d ɛ l i k oʊ oʊ n ɚ w eɪ l aʊ l s ɛ l w i æ n d ɐ t w ɛ l v j ɪɹ ɹ oʊ l d s t uː d ə n t h ɐ z ɡ ɹ oʊ n ɪ n t uː ɐ w aɪ d l i ɹ ɛ k ə ɡ n aɪ z d ɡ ɹ æ s ɹ uː t s æ k ə d ɛ m ɪ k ɪ n s ɛ n t ɪ v p ɹ oʊ ɡ ɹ æ m",
+"diff": [],
+"weak": 3.4,
+"bad": [],
+"dur": 11.81,
+"peak": -2.5,
+"level": -21.8,
+"head": -61.8,
+"tail": -88.2,
+"floor": -77.7,
+"pause": 0.52,
+"click": 21.0,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "438da61f",
+"text": "The initiative has attracted children from beyond Staten Island, including a fourth grader from Pennsylvania who traveled to collect his reward after achieving a 97% average.",
+"ps": "ði ɪnˈɪʃəTɪv hæz ətɹˈæktᵻd ʧˈɪldɹᵊn fɹʌm bijˈɑnd stˈætᵊn ˈIlənd , ɪnklˈudɪŋ ɐ fˈɔɹθ ɡɹˈAdəɹ fɹʌm pˌɛnsəlvˈAnjə hˌu tɹˈævəld tə kəlˈɛkt hɪz ɹəwˈɔɹd ˈæftəɹ əʧˈivɪŋ ɐ nˈInti sˈɛvən pəɹsˈɛnt ˈævəɹɪʤ .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"The initiative has attracted children from beyond Staten Island, including a fourth grader from Pennsylvania who traveled to collect his reward after achieving a 97 percent average."
+],
+"said": "ð ɪ ɪ n ɪ ʃ ə ɾ ɪ v h æ z ɐ t ɹ æ k t ᵻ d tʃ ɪ l d ɹ ə n f ɹ ʌ m b ɪ ɑː n d s t æ t ə n aɪ l ə n d ɪ ŋ k l uː d ɪ ŋ ɐ f ɔːɹ θ ɡ ɹ eɪ ɾ ɚ f ɹ ʌ m p ɛ n s əl v eɪ n j ɐ h uː t ɹ æ v əl d t ə k ə l ɛ k t h ɪ z ɹ ᵻ w oːɹ d æ f t ɚ ɹ ɐ tʃ iː v ɪ ŋ ɐ n aɪ n t i s ɛ v ə n p ɚ s ɛ n t æ v ɹ ɪ dʒ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 11.81,
+"peak": -1.9,
+"level": -22.6,
+"head": -72.8,
+"tail": -88.8,
+"floor": -84.3,
+"pause": 0.49,
+"click": 26.6,
+"blip": 0
+}
+],
+"alt": {}
+}
