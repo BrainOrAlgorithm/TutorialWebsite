@@ -1,0 +1,17 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1336.90it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 29532.94it/s]
+jn-9-eng-a-changqing-fin-2025: 138 clips, 127 pass at once
+  seed 1: 11 tried, 0 now pass
+  seed 2: 11 tried, 0 now pass
+  seed 3: 11 tried, 0 now pass
+  seed 4: 1 tried, 0 now pass
+  seed 5: 1 tried, 0 now pass
+  seed 6: 1 tried, 0 now pass
+  seed 7: 1 tried, 0 now pass
+  seed 8: 1 tried, 0 now pass
+  seed L0: 1 tried, 0 now pass
+  seed L1: 1 tried, 0 now pass
+  seed L2: 1 tried, 0 now pass
+  seed L3: 1 tried, 0 now pass
+LISTEN jn-9-eng-a-changqing-fin-2025: clips 138 first 127 other seed 2 left 1
+LEFT s 3c314323 | And they shared the headphones, singing softly along with the music until Bruce got off at his stop. | and they shared the headphones, singing softly along with the music until Bruce got off at his stop. | æ n ð eɪ ʃ ɛɹ d ð ə h ɛ d f oʊ n z s ɪ ŋ ɪ ŋ s ɑː f t l i ɐ l ɑː ŋ w ɪ ð ə m j uː z ɪ k ɐ n t ɪ l b ɹ uː s ɡ ɑː ɾ ɑː f æ ɾ ɐ s t ɑː p | [('hɪz', 0, 'h', 'ɾ', -10.3)] 0.0 []
