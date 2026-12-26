@@ -1,0 +1,13 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 949.15it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 23413.05it/s]
+jn-9-eng-a-yuxiu-dec-2026: 137 clips, 127 pass at once
+  seed 1: 10 tried, 1 now pass
+  seed 2: 9 tried, 0 now pass
+  seed 3: 9 tried, 0 now pass
+  seed 4: 1 tried, 0 now pass
+  seed 5: 1 tried, 0 now pass
+  seed 6: 1 tried, 0 now pass
+  seed 7: 1 tried, 0 now pass
+  seed 8: 1 tried, 0 now pass
+  seed L0: 1 tried, 1 now pass
+LISTEN jn-9-eng-a-yuxiu-dec-2026: clips 137 first 127 other seed 3 left 0
