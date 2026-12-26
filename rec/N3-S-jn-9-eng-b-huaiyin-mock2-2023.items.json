@@ -1,0 +1,152 @@
+{
+ "id": "jn-9-eng-b-huaiyin-mock2-2023",
+ "unknown": [
+  "Smithsonian=smɪθsˈOniən"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mike: Hi, Julia. Long time no see.",
+   "key": "9f18ad66",
+   "text": "Mike: Hi, Julia. Long time no see.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/9f18ad66.opus",
+   "ps": "mˈIk : hˈI , ʤˈuljə . lˈɔŋ tˈIm nˈO sˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Julia: Hi, Mike. You look so strong.",
+   "key": "645a5746",
+   "text": "Julia: Hi, Mike. You look so strong.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/645a5746.opus",
+   "ps": "ʤˈuljə : hˈI , mˈIk . jˌu lˈʊk sˌO stɹˈɔŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mike: Well, I play sports every day.",
+   "key": "86b5f1ce",
+   "text": "Mike: Well, I play sports every day.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/86b5f1ce.opus",
+   "ps": "mˈIk : wˈɛl , ˌI plˈA spˈɔɹts ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Julia: Where do you play sports?",
+   "key": "55a7f81f",
+   "text": "Julia: Where do you play sports?",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/55a7f81f.opus",
+   "ps": "ʤˈuljə : wˌɛɹ dˈu ju plˈA spˈɔɹts ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mike: In the park. It really helps a lot.",
+   "key": "4467498b",
+   "text": "Mike: In the park. It really helps a lot.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/4467498b.opus",
+   "ps": "mˈIk : ɪn ðə pˈɑɹk . ˌɪt ɹˈiᵊli hˈɛlps ɐ lˈɑt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Julia: Sounds wonderful. I think I should take exercise, too.",
+   "key": "fbd287fc",
+   "text": "Julia: Sounds wonderful. I think I should take exercise, too.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/fbd287fc.opus",
+   "ps": "ʤˈuljə : sˈWndz wˈʌndəɹfᵊl . ˌI θˈɪŋk ˌI ʃˌʊd tˈAk ˈɛksəɹsˌIz , tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mike: You are right. Why not join me tomorrow?",
+   "key": "6da13ed7",
+   "text": "Mike: You are right. Why not join me tomorrow?",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/6da13ed7.opus",
+   "ps": "mˈIk : jˌu ɑɹ ɹˈIt . wˌI nˌɑt ʤˈYn mˌi təmˈɑɹO ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Julia: Good idea! But I will have a test tomorrow. How about this Sunday?",
+   "key": "fd5b7e87",
+   "text": "Julia: Good idea! But I will have a test tomorrow. How about this Sunday?",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/fd5b7e87.opus",
+   "ps": "ʤˈuljə : ɡˈʊd Idˈiə ! bˌʌt ˌI wɪl hæv ɐ tˈɛst təmˈɑɹO . hˌW əbˈWt ðɪs sˈʌndˌA ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mike: That's OK. Let's meet at the gate of the park at 6 o'clock, shall we?",
+   "key": "88904809",
+   "text": "Mike: That's OK. Let's meet at the gate of the park at 6 o'clock, shall we?",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/88904809.opus",
+   "ps": "mˈIk : ðˈæts ˌOkˈA . lˈɛts mˈit æt ðə ɡˈAt ʌv ðə pˈɑɹk æt sˈɪks əklˈɑk , ʃˌæl wi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Julia: OK. I'll arrive there on time. See you then.",
+   "key": "3e675138",
+   "text": "Julia: OK. I'll arrive there on time. See you then.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/3e675138.opus",
+   "ps": "ʤˈuljə : ˌOkˈA . ˌIl əɹˈIv ðɛɹ ˌɔn tˈIm . sˈi ju ðˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mike: See you.",
+   "key": "72671fbf",
+   "text": "Mike: See you.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/72671fbf.opus",
+   "ps": "mˈIk : sˈi ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Go running,\" I say.",
+   "key": "176be2b4",
+   "text": "\"Go running,\" I say.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/176be2b4.opus",
+   "ps": "“ ɡˌO ɹˈʌnɪŋ , ” ˌI sˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Life is full of surprises as long as you try your best in the face of challenges.",
+   "key": "86f73030",
+   "text": "Life is full of surprises as long as you try your best in the face of challenges.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/86f73030.opus",
+   "ps": "lˈIf ɪz fˈʊl ʌv səɹpɹˈIzᵻz æz lˈɔŋ æz ju tɹˈI jʊɹ bˈɛst ɪn ðə fˈAs ʌv ʧˈælənʤᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They believe that it is because one side of the brain is more active. It forces us to stay awake on the first night in a new environment.",
+   "key": "261ce070",
+   "text": "They believe that it is because one side of the brain is more active. It forces us to stay awake on the first night in a new environment.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/261ce070.opus",
+   "ps": "ðˌA bəlˈiv ðæt ɪt ɪz bəkˈʌz wˈʌn sˈId ʌv ðə bɹˈAn ɪz mˈɔɹ ˈæktɪv . ˌɪt fˈɔɹsᵻz ˌʌs tə stˈA əwˈAk ˌɔn ðə fˈɜɹst nˈIt ɪn ɐ nˈu ənvˈIɹənmᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"At some level, the brain is continuing to analyze things, even though you can't realize it,\" US professor Jerome Siegel told Smithsonian Magazine, \"If something unusual happens—if a door opens or you hear a key in a lock—you can be alert (警觉的).\"",
+   "key": "d80ae4d7",
+   "text": "\"At some level, the brain is continuing to analyze things, even though you can't realize it,\" US professor Jerome Siegel told Smithsonian Magazine, \"If something unusual happens, if a door opens or you hear a key in a lock, you can be alert.\"",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/d80ae4d7.opus",
+   "ps": "“ ˌæt sˌʌm lˈɛvᵊl , ðə bɹˈAn ɪz kəntˈɪnjuɪŋ tʊ ˈænᵊlˌIz θˈɪŋz , ˈivən ðˌO ju kˈænt ɹˈiəlˌIz ɪt , ” jˌuˈɛs pɹəfˈɛsəɹ ʤəɹˈOm sˈiɡᵊl tˈOld smɪθsˈOniən mˈæɡəzˌin , “ ˌɪf sˈʌmθˌɪŋ ˌʌnjˈuʒəwəl hˈæpənz , ɪf ɐ dˈɔɹ ˈOpᵊnz ɔɹ ju hˈɪɹ ɐ kˈi ɪn ɐ lˈɑk , ju kæn bi əlˈɜɹt . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But winning trust is not as easy as we imagine.",
+   "key": "562ce805",
+   "text": "But winning trust is not as easy as we imagine.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/562ce805.opus",
+   "ps": "bˌʌt wˈɪnɪŋ tɹˈʌst ɪz nˌɑt æz ˈizi æz wi ɪmˈæʤən ."
+  }
+ ]
+}
