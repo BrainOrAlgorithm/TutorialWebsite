@@ -1,0 +1,7 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1324.10it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 25005.76it/s]
+jn-9-eng-b-changqing-mock2-2024: 178 clips, 153 pass at once
+  seed 1: 25 tried, 1 now pass
+  seed 2: 24 tried, 0 now pass
+  seed 3: 24 tried, 0 now pass
+LISTEN jn-9-eng-b-changqing-mock2-2024: clips 178 first 153 other seed 4 left 0
