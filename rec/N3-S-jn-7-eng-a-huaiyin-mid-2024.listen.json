@@ -1,0 +1,86 @@
+{
+"id": "jn-7-eng-a-huaiyin-mid-2024",
+"clips": [
+{
+"kind": "s",
+"key": "fc62ff91",
+"text": "Then he looks under the bed and finds the gift.",
+"ps": "ðˈɛn hi lˈʊks ˈʌndəɹ ðə bˈɛd ænd fˈIndz ðə ɡˈɪft .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Then he looks under the bed and finds the gift."
+],
+"said": "ð ɛ n h iː l ʊ k s ʌ n d ɚ ð ə b ɛ d æ n d f aɪ n d z ð ə ɡ ɪ f t",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 2.49,
+"peak": -6.8,
+"level": -21.8,
+"head": -58.8,
+"tail": -83.9,
+"floor": -97.7,
+"pause": 0.14,
+"click": 19.0,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "e06ded13",
+"text": "But be careful: you cannot drink water after you finish your exercise.",
+"ps": "bˌʌt bi kˈɛɹfᵊl : ju kənˈɑt dɹˈɪŋk wˈɔTəɹ ˈæftəɹ ju fˈɪnəʃ jʊɹ ˈɛksəɹsˌIz .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"But be careful, you cannot drink water after you finish your exercise."
+],
+"said": "b ʌ t b iː k ɛ f əl j uː k ə n ɑː t d ɹ ɪ ŋ k w ɑː ɾ ɚ æ f t ɚ j uː f ɪ n ɪ ʃ j ɔːɹ ɹ ɛ k s ɚ s aɪ z",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 4.16,
+"peak": -5.0,
+"level": -21.8,
+"head": -68.3,
+"tail": -85.8,
+"floor": -90.2,
+"pause": 0.43,
+"click": 22.7,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "cca69ab5",
+"text": "So outdoor activities like climbing hills, riding bikes and running or jogging are great fun.",
+"ps": "sˌO ˌWtdˈɔɹ æktˈɪvəTiz lˈIk klˈImɪŋ hˈɪlz , ɹˈIdɪŋ bˈIks ænd ɹˈʌnɪŋ ɔɹ ʤˈɑɡɪŋ ɑɹ ɡɹˈAt fˈʌn .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"So outdoor activities like climbing hills, riding bikes, and running or jogging are great fun."
+],
+"said": "s oʊ aʊ t d oːɹ ɹ æ k t ɪ v ɪ ɾ i z l aɪ k k l aɪ m ɪ ŋ h ɪ l z ɹ aɪ d ɪ ŋ b aɪ k s æ n ɹ ʌ n ɪ ŋ ɔːɹ dʒ ɑː ɡ ɪ ŋ ɑːɹ ɡ ɹ eɪ t f ʌ n",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 5.72,
+"peak": -4.0,
+"level": -21.9,
+"head": -70.4,
+"tail": -86.8,
+"floor": -80.3,
+"pause": 0.17,
+"click": 19.2,
+"blip": 0
+}
+],
+"alt": {
+"s:cca69ab5": "L0"
+}
+}
