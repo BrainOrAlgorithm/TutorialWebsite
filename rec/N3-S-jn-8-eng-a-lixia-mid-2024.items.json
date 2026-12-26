@@ -1,0 +1,28 @@
+{
+ "id": "jn-8-eng-a-lixia-mid-2024",
+ "unknown": [
+  "Evans=ˈɛvənz",
+  "Linda=lˈɪndə",
+  "bookshops=bˈʊkʃɑps"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The following are the four best bookshops of them.",
+   "key": "df98aa9b",
+   "text": "The following are the four best bookshops of them.",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/df98aa9b.opus",
+   "ps": "ðə fˈɑlOɪŋ ɑɹ ðə fˈɔɹ bˈɛst bˈʊkʃɑps ʌv ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Mrs Tobin!\" she said excitedly, \"Linda Evans is my mother.\"",
+   "key": "4e376e28",
+   "text": "\"Mrs Tobin!\" she said excitedly, \"Linda Evans is my mother.\"",
+   "file": "audio/s/jn-8-eng-a-lixia-mid-2024/4e376e28.opus",
+   "ps": "“ mˈɪsɪz tˈObɪn ! ” ʃi sˈɛd ɪksˈITədli , “ lˈɪndə ˈɛvənz ɪz mI mˈʌðəɹ . ”"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+"id": "jn-8-eng-a-lixia-mid-2024",
+"clips": [
+{
+"kind": "s",
+"key": "df98aa9b",
+"text": "The following are the four best bookshops of them.",
+"ps": "ðə fˈɑlOɪŋ ɑɹ ðə fˈɔɹ bˈɛst bˈʊkʃɑps ʌv ðˌɛm .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"The following are the four best bookshops of them."
+],
+"said": "ð ə f ɑː l oʊ ɪ ŋ ɑːɹ ð ə f oːɹ b ɛ s t b ʊ k ʃ a p s ʌ v ð ɛ m",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 2.62,
+"peak": -5.7,
+"level": -21.8,
+"head": -59.4,
+"tail": -85.1,
+"floor": -94.7,
+"pause": 0.06,
+"click": 23.8,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "4e376e28",
+"text": "\"Mrs Tobin!\" she said excitedly, \"Linda Evans is my mother.\"",
+"ps": "“ mˈɪsɪz tˈObɪn ! ” ʃi sˈɛd ɪksˈITədli , “ lˈɪndə ˈɛvənz ɪz mI mˈʌðəɹ . ”",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Mrs. Tobin, she said excitedly, Linda Evans is my mother."
+],
+"said": "m ɪ s ɪ z t oʊ b ə n ʃ iː s ɛ d ɛ k s aɪ ɾ ᵻ d l i l ɪ n d ə ɛ v ə n z ɪ z m aɪ m ʌ ð ɚ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 4.01,
+"peak": -3.0,
+"level": -22.0,
+"head": -63.7,
+"tail": -87.8,
+"floor": -88.2,
+"pause": 0.26,
+"click": 19.8,
+"blip": 0
+}
+],
+"alt": {}
+}
