@@ -1591,7 +1591,7 @@ window.JINAN_PAPERS.push({
         "Thanks to our government and the nice people, the villagers' dream has come true. There is a big and wide bridge over the river. And besides, the villagers have lived in the new buildings and worked in companies in our village.",
         "As for me, with the love and encouragement from kind people, I had no fear on the way to my dream. Last year I graduated from a university. To follow the call of rural revitalization (乡村振兴), I chose to build my hometown as an engineer with some of my friends. In fact, with Chinese Dream, great changes have taken place everywhere in China in the last few years. China has also got many achievements such as 5G, high-speed railway, Beidou Navigation.",
         "Now our government is carrying out a lot of projects such as urban-rural integration (城乡融合), ecological tourism (生态旅游) to increase people's income and improve the quality of their life. More and more people would like to return to their hometowns to do some meaningful things.",
-        "\"Where there are dreams, actions and union, there is a way.\" I believe Chinese will continue getting together and working hard to get more achievements in the near future."
+        "\"Where there are dreams, actions and union, there is a way.\" I believe the Chinese will continue getting together and working hard to get more achievements in the near future."
       ],
       "handout": {
         "title": "阅读理解 D 篇专题讲义 · 时代热点记叙议论文“举例识别 + 段落双层主旨 + 句意深解”",
@@ -1805,7 +1805,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "句意理解 · 格言含义与紧邻后句印证",
-          "analysis": "“Where there are dreams, actions and union, there is a way.”意为“哪里有梦想、行动与团结，哪里就有出路”。紧随其后的尾句直接给出了印证：“I believe Chinese will continue getting together and working hard to get more achievements in the near future.”（只要团结互助 `getting together` 并全力拼搏 `working hard`，就会取得成功 `get more achievements`），完美对应 D 项。B 项说“成功与团结无关”与原文截然相反；A、C 项均偏离句意。答案：D。",
+          "analysis": "“Where there are dreams, actions and union, there is a way.”意为“哪里有梦想、行动与团结，哪里就有出路”。紧随其后的尾句直接给出了印证：“I believe the Chinese will continue getting together and working hard to get more achievements in the near future.”（只要团结互助 `getting together` 并全力拼搏 `working hard`，就会取得成功 `get more achievements`），完美对应 D 项。B 项说“成功与团结无关”与原文截然相反；A、C 项均偏离句意。答案：D。",
           "handout": {
             "core": "actions（尽最大努力）+ union（团结互助）→ there is a way（走向成功）→ D。",
             "trap": "看清 B 项否定表达 has nothing to do with（与……无关），切忌粗心看反！",
@@ -2047,7 +2047,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "I believe Chinese will continue getting together and working hard to get more achievements in the near future.",
+          "en": "I believe the Chinese will continue getting together and working hard to get more achievements in the near future.",
           "zh": "我相信中国人民在不久的将来会继续团结一心、努力拼搏，取得更多成就。",
           "words": [
             {

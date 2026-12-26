@@ -487,7 +487,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "B · Climbing \"Mount Impossible\" One Step at a Time",
       "passage": [
         "There was once a wise old man named Derek. One day his young nephew (侄子) Gary came to visit him. Gary was sad about his little progress in learning the guitar. He tried hard, but he just couldn't improve.",
-        "Gary asked his uncle for some advice. \"Follow me,\" said Derek, leading Gary up to the high hills around the village. As they got higher, Derek said that he needed to go to the top of the highest hill where he had never been to. Gary couldn't believe his ears but decided to help his uncle.",
+        "Gary asked his uncle for some advice. \"Follow me,\" said Derek, leading Gary up to the high hills around the village. As they got higher, Derek said that he needed to go to the top of the highest hill where he had never been. Gary couldn't believe his ears but decided to help his uncle.",
         "With much difficulty, Gary helped his uncle climb the hill. Sometimes he even carried the old man on his back. At the top, sweating (流汗), he put his uncle back on the ground and laughed with joy.",
         "\"When you were a little boy, sometimes you returned home with tears in your eyes,\" said Derek. \"The other children laughed at you. Do you remember why?\"",
         "Gary looked around and nodded. He remembered that as a child he often played on the hills with other children. They called this hill \"Mount Impossible\", because small children couldn't reach its top. \"At that time I was unable to get there,\" said Gary. \"The bigger kids had no problem.\"",
@@ -561,7 +561,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "细节理解 · 习语情感推断（couldn't believe his ears → Surprised）",
-          "analysis": "定位第 2 段末两句：“Derek said that he needed to go to the top of the highest hill where he had never been to. Gary couldn't believe his ears but decided to help his uncle.”。短语 couldn't believe one's ears 意为“不敢相信自己的耳朵”，生动体现了 Gary 的惊讶之情，对应 B 项 Surprised。（注：原卷题干人名印刷误作 Gray，本题已校为 Gary。）官方答案：B。",
+          "analysis": "定位第 2 段末两句：“Derek said that he needed to go to the top of the highest hill where he had never been. Gary couldn't believe his ears but decided to help his uncle.”。短语 couldn't believe one's ears 意为“不敢相信自己的耳朵”，生动体现了 Gary 的惊讶之情，对应 B 项 Surprised。（注：原卷题干人名印刷误作 Gray，本题已校为 Gary。）官方答案：B。",
           "handout": {
             "core": "couldn't believe his ears（不敢相信自己的耳朵）→ Surprised（惊讶的，选 B）。",
             "trap": "注意识别英语常见情感习语 couldn't believe one's ears，不要误选 Worried。",
@@ -785,7 +785,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "As they got higher, Derek said that he needed to go to the top of the highest hill where he had never been to.",
+          "en": "As they got higher, Derek said that he needed to go to the top of the highest hill where he had never been.",
           "zh": "他们越走越高时，Derek 说，他需要到最高的那座山的山顶上去，那里他从来没有去过。",
           "words": []
         },
@@ -2721,7 +2721,7 @@ window.JINAN_PAPERS.push({
       "type": "cloze",
       "passageTitle": "Cloze · Sharing a Park Bench Equally",
       "passage": [
-        "It was 8:00 am. Some students got out of my car to make a ___51___ in the park. As the driver, my job was to stay nearby so that I could ___52___ them if they need.",
+        "It was 8:00 am. Some students got out of my car to make a ___51___ in the park. As the driver, my job was to stay nearby so that I could ___52___ them if they needed it.",
         "I could have two or three hours' free time, so I decided to go somewhere and do some ___53___. I found a beautiful park bench (长椅). A man was sitting on one end, but there was plenty of ___54___ for more than two more bodies. Walking over, I sat on it to have a rest.",
         "The man on the other end looked at me but didn't move. I quickly ___55___ that he may spend the night on the bench. His clothes were dirty, his hair was ___56___, and soon I caught a bad smell of body sweat. I looked at him and ___57___, and he smiled back with a mouth of blacked-out teeth.",
         "We both sat there for over an hour quietly. I was reading. He was watching the video making. He then stood up, walked in front of me and bowed. In a little trembling (颤抖的) but clear ___58___, he said, \"Thank you!\" I looked up at him ___59___.",
@@ -3348,7 +3348,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "As the driver, my job was to stay nearby so that I could [[52|help]] them if they need.",
+          "en": "As the driver, my job was to stay nearby so that I could [[52|help]] them if they needed it.",
           "zh": "作为司机，我的工作就是留在附近，以便在他们需要时能够帮忙。",
           "words": [
             {

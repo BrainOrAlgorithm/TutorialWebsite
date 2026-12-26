@@ -153,7 +153,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 8,
-          "en": "If you lost them, you must <u>pay for</u> them.",
+          "en": "If you lose them, you must <u>pay for</u> them.",
           "zh": "如果你弄丢了，就必须赔偿。",
           "words": [
             {
@@ -361,9 +361,9 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "词义猜测 · 结合上下文推断短语 pay for（赔偿）",
-          "analysis": "定位末句“Please look after the books well. If you lost them, you must pay for them.”（请好好保管书籍。如果把书弄丢了，就必须……）。书已经丢了就无法归还，结合 pay 的核心义“付款”，可知此处意为“照价赔偿”，故选 D。官方答案：D。",
+          "analysis": "定位末句“Please look after the books well. If you lose them, you must pay for them.”（请好好保管书籍。如果把书弄丢了，就必须……）。书已经丢了就无法归还，结合 pay 的核心义“付款”，可知此处意为“照价赔偿”，故选 D。官方答案：D。",
           "handout": {
-            "core": "look after well + If you lost them → 丢了书就要付款“赔偿”（选 D）。",
+            "core": "look after well + If you lose them → 丢了书就要付款“赔偿”（选 D）。",
             "trap": "书已经 lost（弄丢），不可能选 A（归还）。",
             "vocab": [
               "look after 照料；爱护",
@@ -377,7 +377,7 @@ window.JINAN_PAPERS.push({
         "corePoints": [
           "开放时间题（21 题）务必同时核对“每日起止时段”和“闭馆星期几”两个条件。",
           "规则细节题（22–24 题）区分两组易混动作：take from the shelf（从书架取阅，一次 1 本）与 borrow ... at a time（借出，每次 2 本、可借 2 周）。",
-          "词义猜测题（25 题）紧扣前文 If you lost them 推知 pay for 意为“赔偿”。"
+          "词义猜测题（25 题）紧扣前文 If you lose them 推知 pay for 意为“赔偿”。"
         ],
         "vocabulary": [
           "community n. 社区",
@@ -399,7 +399,7 @@ window.JINAN_PAPERS.push({
         "Everyone must use his/her own card to borrow books.",
         "You can borrow two books at a time.",
         "You can keep the books for two weeks.",
-        "Please look after the books well. If you lost them, you must <u>pay for</u> them."
+        "Please look after the books well. If you lose them, you must <u>pay for</u> them."
       ]
     },
     {
@@ -1958,7 +1958,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "[[45|The penguins]] They live on the South Pole. It is always very cold there.",
+          "en": "[[45|The penguins]] They live at the South Pole. It is always very cold there.",
           "zh": "【企鹅】它们生活在南极，那里总是非常寒冷。",
           "words": [
             {
@@ -2064,7 +2064,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "标题匹配 · 动物特征猜谜（South Pole + black and white + can't fly）",
-          "analysis": "本段描述一种动物：生活在南极（on the South Pole）、黑白相间（black and white）、短腿、会在冰上走和海里游、是不会飞的大鸟、爱吃鱼——这些都是企鹅（penguins）的典型特征，对应 A 项 The penguins。官方答案：A。",
+          "analysis": "本段描述一种动物：生活在南极（at the South Pole）、黑白相间（black and white）、短腿、会在冰上走和海里游、是不会飞的大鸟、爱吃鱼——这些都是企鹅（penguins）的典型特征，对应 A 项 The penguins。官方答案：A。",
           "handout": {
             "core": "South Pole + black and white + big birds, can't fly + eat fish → The penguins（选 A）。",
             "trap": "penguin 为七下 Unit 1 核心动物词汇。",
@@ -2099,7 +2099,7 @@ window.JINAN_PAPERS.push({
         "___42___ It is important to warm up before you exercise. You need to stretch your legs, arms, back and neck before you do any difficult activities like running.",
         "___43___ You can't be late for class. You should put the books and other things on the desk. Please listen carefully when your teacher is speaking. Don't eat in your classroom. Don't bring your smart phone to school.",
         "___44___ We have all kinds of fruits! The fruits in our shop are very cheap! Oranges are 3 yuan a kilo. Apples are yuan a kilo. Pears are only 2 yuan a kilo. Come to Mr Cool's Fruit Shop!",
-        "___45___ They live on the South Pole. It is always very cold there. They are black and white. They have very short legs. They can walk on the ice and swim in the sea. They are big birds, but they can't fly. They eat fish. Can you guess what animals they are?"
+        "___45___ They live at the South Pole. It is always very cold there. They are black and white. They have very short legs. They can walk on the ice and swim in the sea. They are big birds, but they can't fly. They eat fish. Can you guess what animals they are?"
       ]
     },
     {
@@ -2440,7 +2440,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "C",
-              "text": "What about go boating by the lake?"
+              "text": "What about going boating by the lake?"
             },
             {
               "key": "D",
@@ -2456,7 +2456,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "情景交际 · 提建议句型与备考语境呼应（coming PE test ↔ running at the sports center）",
-          "analysis": "下句 Emma 欣然答应：“That sounds great. We should do something for the coming PE test next month.”（听起来太棒了，我们应该为下个月即将到来的体育测试做点准备）。四个选项中只有 B 项“去体育中心跑步”属于体育锻炼且能备战体育测试；且 C 项 What about go boating 本身还存在介词 about 后未用动名词 going 的语法错误。故选 B。官方答案：B。",
+          "analysis": "下句 Emma 欣然答应：“That sounds great. We should do something for the coming PE test next month.”（听起来太棒了，我们应该为下个月即将到来的体育测试做点准备）。四个选项中只有 B 项“去体育中心跑步”属于体育锻炼且能备战体育测试；且 C 项 What about going boating 本身还存在介词 about 后未用动名词 going 的语法错误。故选 B。官方答案：B。",
           "handout": {
             "core": "下文 the coming PE test（即将到来的体育测试）→ 去体育中心跑步（running at the sports center，选 B）。",
             "trap": "记住 What about + doing sth.? 句型，介词 about 后必须接动词-ing 形式。",

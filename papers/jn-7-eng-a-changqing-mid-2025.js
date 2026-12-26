@@ -34,7 +34,7 @@ window.JINAN_PAPERS.push({
       "passage": [
         "<b>Tang Jun</b>\nHello! My name is Tang Jun. I'm eleven years old. I'm in Class 3, Grade 7, Mr. Wang's class. I have a good friend in my class. I often play football with him.",
         "<b>Liu Chang</b>\nHi! I'm Liu Chang. I'm twelve years old and I'm in Class 5, Grade 7. Mr. Wang is my class teacher. I have three good friends in my class. I like playing basketball.",
-        "<b>Zhao Dong</b>\nMy name is Zhao Dong. I'm fourteen years old. I'm in Class 1, Grade 8. My English teacher is Miss Zhang. I am new here. So I have no friends. I like playing ping-pong. Do you want to be my friends?",
+        "<b>Zhao Dong</b>\nMy name is Zhao Dong. I'm fourteen years old. I'm in Class 1, Grade 8. My English teacher is Miss Zhang. I am new here. So I have no friends. I like playing ping-pong. Do you want to be my friend?",
         "<b>Li Jing</b>\nGood morning! I'm Li Jing. I am twelve years old. I'm in Class 2, Grade 7. My English teacher is Miss Zhang. She is very nice. I have two good friends. I like playing tennis."
       ],
       "handout": {
@@ -450,7 +450,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Do you want to be my friends?",
+          "en": "Do you want to be my friend?",
           "zh": "你想成为我的朋友吗？",
           "words": []
         },
@@ -733,7 +733,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "D",
-              "text": "A New sweater"
+              "text": "A New Sweater"
             }
           ],
           "answer": "B",
@@ -742,7 +742,7 @@ window.JINAN_PAPERS.push({
           "analysis": "全文自始至终围绕“下周日奶奶过生日，四个孩子商量给奶奶准备哪些生日礼物和惊喜（唱歌、做贺卡、讲故事、画画、下棋）”展开，核心话题就是“奶奶的生日礼物”（Grandma's Birthday Gifts）。A、C 两项未能紧扣“筹备生日礼物”这一核心情节且奶奶并未在文中出场；D 项新毛衣只是被否决的提议，以偏概全。参考答案：B。",
           "handout": {
             "core": "全文都在讨论给奶奶准备什么生日礼物 → 选 B（Grandma's Birthday Gifts）。",
-            "trap": "不要选只占一小段的细节 D（A New sweater），也不要选过于宽泛的 C（A Great Day）。",
+            "trap": "不要选只占一小段的细节 D（A New Sweater），也不要选过于宽泛的 C（A Great Day）。",
             "vocab": [
               "title n. 标题",
               "birthday gift 生日礼物"
@@ -4500,7 +4500,7 @@ window.JINAN_PAPERS.push({
       "type": "writing",
       "score": 25,
       "passage": "61. 假如你是李明，你远在英国的笔友 Mike 下个月要来济南交流学习并住在你家。请写一封 e-mail，介绍你自己家庭成员和学校的情况。\n\n注意：\n1. 不少于 100 词，开头已给出，不计入词数；\n2. 可适当增加细节，以使行文连贯；\n3. 不得出现真实的人名、校名等相关信息。\n\nDear Mike,\n\n    Thanks for your email. _______________________________________________________\n_____________________________________________________________________________\n\nYours,\nLi Ming",
-      "modelEssay": "Dear Mike,\n\nThanks for your email. I am very happy to hear that you will come to Jinan next month and stay at my home. Let me tell you about my family and my school.\n\nThere are four people in my family: my parents, my little sister and me. My father is tall and kind, and he loves playing chess. My mother is a friendly teacher, and she cooks delicious food for us every day. My sister is ten years old. She likes drawing pictures. We often spend happy time together on weekends.\n\nMy school is big and modern. In the middle of it is a large sports field. Across from the sports field is our classroom building. Behind it is a quiet library with lots of great books. My teachers and classmates are all very nice, and I love my school life.\n\nI can't wait to meet you in Jinan!\n\nYours,\nLi Ming",
+      "modelEssay": "Dear Mike,\n\nThanks for your email. I am very happy to hear that you will come to Jinan next month and stay at my home. Let me tell you about my family and my school.\n\nThere are four people in my family: my parents, my little sister and me. My father is tall and kind, and he loves playing chess. My mother is a friendly teacher, and she cooks delicious food for us every day. My sister is ten years old. She likes drawing pictures. We often spend a happy time together on weekends.\n\nMy school is big and modern. In the middle of it is a large sports field. Across from the sports field is our classroom building. Behind it is a quiet library with lots of great books. My teachers and classmates are all very nice, and I love my school life.\n\nI can't wait to meet you in Jinan!\n\nYours,\nLi Ming",
       "handout": {
         "title": "长清七上期中邮件作文《介绍家庭成员与学校》高分攻略与评分参考",
         "corePoints": [
@@ -4605,7 +4605,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "We often spend happy time together on weekends.",
+          "en": "We often spend a happy time together on weekends.",
           "zh": "我们经常在周末一起度过快乐的时光。",
           "words": [
             {
@@ -4744,7 +4744,7 @@ window.JINAN_PAPERS.push({
                 "My father is tall and kind, and he loves playing chess.",
                 "My mother is a friendly teacher, and she cooks delicious food for us every day.",
                 "My sister is ten years old. She likes drawing pictures.",
-                "We often spend happy time together on weekends."
+                "We often spend a happy time together on weekends."
               ]
             },
             {
@@ -4808,7 +4808,7 @@ window.JINAN_PAPERS.push({
               "My father is tall and kind, and he loves playing chess.",
               "My mother is a friendly teacher, and she cooks delicious food for us every day.",
               "My sister is ten years old. She likes drawing pictures.",
-              "We often spend happy time together on weekends."
+              "We often spend a happy time together on weekends."
             ],
             "why": "从“总人数”到“个人特点”再到“家庭互动”，层次清楚，画面感十足。"
           },
@@ -4900,7 +4900,7 @@ window.JINAN_PAPERS.push({
             "w": "spend",
             "pos": "v.",
             "zh": "度过；花费",
-            "inEssay": "spend happy time together",
+            "inEssay": "spend a happy time together",
             "inEssayZh": "一起度过快乐的时光"
           },
           {

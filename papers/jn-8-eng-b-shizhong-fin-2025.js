@@ -42,7 +42,7 @@ window.JINAN_PAPERS.push({
       "questions": [
         {
           "id": "21",
-          "stem": "Who does Jerry's parents dislike Jerry being friends with?",
+          "stem": "Who do Jerry's parents dislike Jerry being friends with?",
           "options": [
             {
               "key": "A",
@@ -452,7 +452,7 @@ window.JINAN_PAPERS.push({
         "*Golden Childhood* was published by UK-based Balestier Press (出版公司). Chen Huifang, a folk artist from Jinshan area in Shanghai, drew 21 paintings for the book. The book clearly describes the countryside life in China.",
         "Born in Shanghai in 1970, Chen learned to paint from her father. During her 30-year career (职业) as an artist, Chen Huifang has created more than 400 paintings, many of which have received awards at national art shows. Her art piece, *Jiangnan Village* has received the highest praise at the Chinese Farmer Painting Excellent Works Exhibition.",
         "It was a meeting by accident with the writer Shen Yang in 2021 that led to the idea for the book. Being interested in the paintings, Shen decided to work together with Chen Huifang.",
-        "The illustration (插图) of the book describe the games that are popular with children in the Chinese countryside, such as sliding down straw (稻草) and riding straw horses. They also describe some Chinese New Year customs.",
+        "The illustrations (插图) of the book describe the games that are popular with children in the Chinese countryside, such as sliding down straw (稻草) and riding straw horses. They also describe some Chinese New Year customs.",
         "The book celebrates the simple pleasures of life, the joys of playing outdoors freely and enjoying nature, and connects with interesting Chinese culture and the old ways of living.",
         "It took more than one year for *Golden Childhood* to appear to foreign readers. However, it quickly caught their attention. \"The book not only clearly describes the countryside life, but also serves as a cultural bridge, showing China's rich history,\" some reviewers (评论家) said."
       ],
@@ -607,10 +607,10 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "写作手法判断 · 捕捉举例标志词 such as",
-          "analysis": "定位第 4 段：“The illustration (插图) of the book describe the games that are popular with children in the Chinese countryside, **such as** sliding down straw (稻草) and riding straw horses.”，标志短语 such as（例如）列举了滑稻草、骑草马两个具体乡村游戏，属于典型的举例子（Giving examples）。A 列数字、B 引谚语、D 提问题在第 4 段均未出现。官方答案：C。",
+          "analysis": "定位第 4 段：“The illustrations (插图) of the book describe the games that are popular with children in the Chinese countryside, **such as** sliding down straw (稻草) and riding straw horses.”，标志短语 such as（例如）列举了滑稻草、骑草马两个具体乡村游戏，属于典型的举例子（Giving examples）。A 列数字、B 引谚语、D 提问题在第 4 段均未出现。官方答案：C。",
           "handout": {
             "core": "第 4 段标志词 such as sliding down straw and riding straw horses → 举例子（Giving examples，选 C）。",
-            "trap": "确认段落序号：第 4 段以 The illustration (插图) of the book 开头，不要数错段落把第 2 段的数字当成第 4 段。",
+            "trap": "确认段落序号：第 4 段以 The illustrations (插图) of the book 开头，不要数错段落把第 2 段的数字当成第 4 段。",
             "vocab": [
               "writing skill 写作手法",
               "give examples 举例子",
@@ -798,7 +798,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The illustration (插图) of the book describe the games that are popular with children in the Chinese countryside, such as sliding down straw (稻草) and riding straw horses.",
+          "en": "The illustrations (插图) of the book describe the games that are popular with children in the Chinese countryside, such as sliding down straw (稻草) and riding straw horses.",
           "zh": "书中的插图描绘了深受中国乡村孩子喜爱的游戏，比如滑稻草堆和骑稻草马。",
           "words": [
             {
@@ -906,7 +906,7 @@ window.JINAN_PAPERS.push({
         "Some trees are repeatedly hit by lightning over their lifetime. But why can they hold on? Researchers don't know for sure. However, they think that trees will be heated less if they are more conductive (传导的). That means the energy (能量) from lightning is just moving to their neighbors, instead of staying in them. The strong power of the lightning can kill the parasitic vines (寄生藤蔓) on the trees. It can also kill some other trees nearby, which means there is less competition for the trees that survive.",
         "*Dipteryx oleifera*, a tree in Panama's forests, has probably been hit by lightning 10 times so far. But it stays safe and sound, while most of the neighboring trees were killed. If you go to the forest where it is, you will easily find out which tree it is because of its huge size and great height. \"We believe the trees in Panama's forests have five lightning strikes on average. But, you know, some of them obviously have a ton,\" said Evan Gora, a forest ecologist (生态学者).",
         "How long do these trees live? In tropical forests, people can't use tree ring dating to tell the age of the trees because they don't have continuous growth rings. But researchers think that many of these trees are hundreds of years old, or maybe even more than 1,000 years old.",
-        "What can we learn from this study? Sometimes, the hardest things can turn into good things, can they?"
+        "What can we learn from this study? Sometimes, the hardest things can turn into good things, can't they?"
       ],
       "questions": [
         {
@@ -1059,7 +1059,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "主旨启示 · 锁定末段总结句",
-          "analysis": "定位末段：“What can we learn from this study? Sometimes, the hardest things can turn into good things, can they?”（我们能从这项研究中学到什么？有时，最艰难的事情也能转化为好事，不是吗？），直接对应 A 项“Hard things can be good.”。（注：原卷第 34 题题号左侧数字“3”印刷缺损呈“. 4.”，本题已校正为 34。）官方答案：A。",
+          "analysis": "定位末段：“What can we learn from this study? Sometimes, the hardest things can turn into good things, can't they?”（我们能从这项研究中学到什么？有时，最艰难的事情也能转化为好事，不是吗？），直接对应 A 项“Hard things can be good.”。（注：原卷第 34 题题号左侧数字“3”印刷缺损呈“. 4.”，本题已校正为 34。）官方答案：A。",
           "handout": {
             "core": "末段点题：the hardest things can turn into good things → Hard things can be good（选 A）。",
             "trap": "C 项与本文核心观点（雷击能帮助部分大树清除寄生藤蔓和竞争者）正好相反。",
@@ -1393,7 +1393,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Sometimes, the hardest things can turn into good things, can they?",
+          "en": "Sometimes, the hardest things can turn into good things, can't they?",
           "zh": "有时，最艰难的事情也能转化为好事，不是吗？",
           "words": [
             {
@@ -4186,7 +4186,7 @@ window.JINAN_PAPERS.push({
           "id": "78",
           "stem": "A: Look, what are the pandas doing by the river?\nB: ____________________________________________.",
           "visual": "eng8b_sz_fin_25_q78",
-          "answer": "They are eating bamboos.",
+          "answer": "They are eating bamboo.",
           "accept": [
             "They are eating bamboos.",
             "They are eating bamboo.",
@@ -4199,8 +4199,8 @@ window.JINAN_PAPERS.push({
           "knowledgePoint": "情景运用 · 现在进行时应答（be + doing）与复数主语指代",
           "analysis": "图中两只大熊猫正坐在河边津津有味地啃食竹子（eat bamboo / bamboos）。A 用 Look 和现在进行时提问“what are the pandas doing by the river?”，B 须用复数代词 They（指代 the pandas）搭配现在进行时 are eating 作答：They are eating bamboos.。注：bamboo 作物质名词常为不可数（eating bamboo），指一根根竹子时也可用复数 bamboos，此处优先采用官方参考答案 They are eating bamboos.，作答 bamboo 亦予以判对。官方答案：They are eating bamboos.",
           "handout": {
-            "core": "what are the pandas doing?（复数 + 现在进行时）→ They are eating bamboos / bamboo.",
-            "trap": "① 切勿漏写 be 动词 are，写成 They eating bamboos；② 主语是复数 the pandas，答句用 They are，不要错用 It is。",
+            "core": "what are the pandas doing?（复数 + 现在进行时）→ They are eating bamboo.",
+            "trap": "① 切勿漏写 be 动词 are，写成 They eating bamboo；② 主语是复数 the pandas，答句用 They are，不要错用 It is。",
             "vocab": [
               "panda n. 大熊猫",
               "bamboo n. 竹子",
@@ -4208,10 +4208,10 @@ window.JINAN_PAPERS.push({
             ]
           },
           "sit": {
-            "en": "They are eating bamboos.",
+            "en": "They are eating bamboo.",
             "zh": "它们正在吃竹子。",
             "see": "图里有两只大熊猫坐在河边，手里拿着竹子正在大口啃着吃。",
-            "ask": "A 说 Look, what are the pandas doing by the river?（看，熊猫们在河边做什么呢？）问句里有 Look 和 are ... doing，说明问的是“此刻正在做的动作”，答句必须用现在进行时（be + 动词-ing）。\n问句里的 the pandas 是复数（不止一只熊猫），所以答句主语用 They（它们），be 动词配 are。\n图里熊猫正在吃竹子，吃是 eat，变成 eating，竹子是 bamboo（官方答案写作 bamboos）。",
+            "ask": "A 说 Look, what are the pandas doing by the river?（看，熊猫们在河边做什么呢？）问句里有 Look 和 are ... doing，说明问的是“此刻正在做的动作”，答句必须用现在进行时（be + 动词-ing）。\n问句里的 the pandas 是复数（不止一只熊猫），所以答句主语用 They（它们），be 动词配 are。\n图里熊猫正在吃竹子，吃是 eat，变成 eating，竹子是 bamboo。",
             "parts": [
               [
                 "They",
@@ -4239,7 +4239,7 @@ window.JINAN_PAPERS.push({
                 "直接用 The pandas 作主语，不换成代词 They"
               ]
             ],
-            "e": "最常扣分的地方是漏掉 be 动词，写成 They eating bamboos.，现在进行时一定要“be + 动词-ing”成对出现！也要注意不要用成单数 It is。",
+            "e": "最常扣分的地方是漏掉 be 动词，写成 They eating bamboo.，现在进行时一定要“be + 动词-ing”成对出现！也要注意不要用成单数 It is。",
             "k": "回答正在做什么（复数主语）：They are + 动词-ing + 宾语.",
             "w": [
               [

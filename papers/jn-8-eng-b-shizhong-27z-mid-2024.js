@@ -3644,7 +3644,7 @@ window.JINAN_PAPERS.push({
       "passage": [
         "Compared to most people with disabilities, Zhao Hongcheng is lucky. She is disabled, but her parents give her great support (支持) on her (68) ______ (educate). So nothing can stop her from learning. When she was twenty years old, she went into (69) ______ university in Shanghai and successfully finished her studies there.",
         "In 2019, the rising popularity of short videos inspired (激励) Zhao. Zhao wants to be a bridge (70) ______ the disabled and the rest of society. (71) ______ she began to make her own videos. Many people like her videos. Especially one video about how she got to work in a wheelchair made her even (72) ______ (popular). Now she has become a famous person who has over 84,000 followers on short videos.",
-        "In the daily life, Zhao also wants (73) ______ (help) more disabled people. She did a survey about the disabled people's tripping. She (74) ______ (find) their trips were not very smooth (平顺的), especially when they wanted to take buses. Zhao wrote down some suggestions to the local government. (75) ______ (luck), the government accepted her advice and helped more disabled people."
+        "In the daily life, Zhao also wants (73) ______ (help) more disabled people. She did a survey about the disabled people's trips. She (74) ______ (find) their trips were not very smooth (平顺的), especially when they wanted to take buses. Zhao wrote down some suggestions to the local government. (75) ______ (luck), the government accepted her advice and helped more disabled people."
       ],
       "translation": [
         {
@@ -3817,7 +3817,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "She did a survey about the disabled people's tripping.",
+          "en": "She did a survey about the disabled people's trips.",
           "zh": "她做了一项关于残障人士出行的调查。",
           "words": [
             {

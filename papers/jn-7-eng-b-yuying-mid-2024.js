@@ -1375,7 +1375,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "C",
-              "text": "have nothing to do but studying."
+              "text": "have nothing to do but study."
             },
             {
               "key": "D",
@@ -1487,7 +1487,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Adding hobbies about art to your life can help relax yourself after study.",
+          "en": "Adding hobbies about art to your life can help you relax after study.",
           "zh": "在生活中增添艺术方面的爱好，可以帮助你在学习之后放松自己。",
           "words": [
             {
@@ -1585,7 +1585,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "One good thing of a new hobby is meeting new people and making friends.",
+          "en": "One good thing about a new hobby is meeting new people and making friends.",
           "zh": "新爱好的一个好处就是认识新的人、交朋友。",
           "words": [
             {
@@ -1788,7 +1788,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "细节判断 · 反向排除（定位每类爱好对应的益处）",
-          "analysis": "逐项回原文核对：B 项正确，正文第 2 段 Art 中提到 painting 等艺术爱好“can help relax yourself after study”；D 项正确，正文第 2 段提到 model building 并说“join a class to learn some of the skills connected with the hobby”；C 项正确，正文第 4 段 Team sports 提到 basketball 等运动“meeting new people and making friends”；而 A 项说“跳舞让你喜欢团队合作”，原文第 3 段讲 dancing 时只提到向老师请教哪种舞蹈最适合自己，并未提及 group work（团队活动属于第 4 段的 Team sports）。故选 A。",
+          "analysis": "逐项回原文核对：B 项正确，正文第 2 段 Art 中提到 painting 等艺术爱好“can help you relax after study”；D 项正确，正文第 2 段提到 model building 并说“join a class to learn some of the skills connected with the hobby”；C 项正确，正文第 4 段 Team sports 提到 basketball 等运动“meeting new people and making friends”；而 A 项说“跳舞让你喜欢团队合作”，原文第 3 段讲 dancing 时只提到向老师请教哪种舞蹈最适合自己，并未提及 group work（团队活动属于第 4 段的 Team sports）。故选 A。",
           "handout": {
             "core": "B（Art → relax）、C（Team sports → make friends）、D（Art → learn skills）均在原文有据，唯独 A 把团队合作强加给 dancing（选 A）。",
             "trap": "看清题干否定词 Not True，把四项逐一放回对应段落核对即可。",
@@ -1908,9 +1908,9 @@ window.JINAN_PAPERS.push({
         "To: Tom\nFrom: Lucy\nSubject: New Hobby (爱好) Ideas",
         "Dear Tom,",
         "Last time you told me that you didn't know what to do in the free time. Here I would like to tell you some new hobby ideas.",
-        "Art. Adding hobbies about art to your life can help relax yourself after study. There are many art hobbies to start with, such as painting, model building, or postcard making. You can join a class to learn some of the skills connected with the hobby.",
+        "Art. Adding hobbies about art to your life can help you relax after study. There are many art hobbies to start with, such as painting, model building, or postcard making. You can join a class to learn some of the skills connected with the hobby.",
         "______ Playing an instrument or learning a kind of dance can also be good ideas. And there are plenty of instruments that you can learn, such as guitar, piano, and so on. For dancing, you can ask the school teachers for advice to find out what kind of dance fits you most.",
-        "Team sports. One good thing of a new hobby is meeting new people and making friends. So how about joining a team? You can play football, basketball, tennis, table tennis or volleyball. There might be more in the sports center. You can even start a group through your class and encourage other classmates to play together.",
+        "Team sports. One good thing about a new hobby is meeting new people and making friends. So how about joining a team? You can play football, basketball, tennis, table tennis or volleyball. There might be more in the sports center. You can even start a group through your class and encourage other classmates to play together.",
         "Do you want to try any of these hobbies? Go ahead! I'm sure you will have fun.",
         "Best wishes,\nLucy"
       ]
@@ -2255,7 +2255,7 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "A: Excuse me. I'm new here. I'm afraid I get lost. Could you help me?",
+          "en": "A: Excuse me. I'm new here. I'm afraid I'm lost. Could you help me?",
           "zh": "A：打扰一下，我是新来的，恐怕迷路了。你能帮帮我吗？",
           "words": [
             {
@@ -2604,7 +2604,7 @@ window.JINAN_PAPERS.push({
         "tips": "补全对话紧盯空白的下一句答语即可快速锁定问句类型，满分 5 分应力争全部拿下。"
       },
       "passage": [
-        "A: Excuse me. I'm new here. I'm afraid I get lost. Could you help me?",
+        "A: Excuse me. I'm new here. I'm afraid I'm lost. Could you help me?",
         "B: Of course. ___46___",
         "A: I'm going to Xinhua Bookstore.",
         "B: You can just walk along the street, then you can see it on your left. It's next to a hotel.",
@@ -3929,7 +3929,7 @@ window.JINAN_PAPERS.push({
           },
           "sit": {
             "fill": "crossing",
-            "en": "But at every crossing at my home, the traffic lights are smart.",
+            "en": "But at every crossing near my home, the traffic lights are smart.",
             "zh": "但在我家附近的每个十字路口，交通信号灯都很智能。",
             "ask": "空格前面是 at every（在每一个），后面缺一个表示地点的单数名词。\n后半句提到 traffic lights（交通信号灯），红绿灯装在十字路口，括号里的 cross（穿过）加上 ing 就能变成名词 crossing（十字路口）。\nevery（每一个）后面的名词要用单数，所以直接填 crossing，不加 s。",
             "parts": [

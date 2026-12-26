@@ -32,7 +32,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。阅读短文，从每题 A、B、C、D 四个选项中选出最佳答案。",
       "type": "mcq",
       "passageTitle": "A · A Warm-hearted Girl at the Noodle House",
-      "passageZh": "李丹是一名二十岁的女孩。她在西安的一家餐馆——面馆工作。最近，这家餐馆因为一张照片而出名。照片中，李丹正在搀扶一位老人。\n\n这位老人是王先生。他每周开车去面馆两次。每次他吃完饭，因为背部有毛病，李丹都会扶他上车。“王先生上车有困难，我尽量确保他的安全。”李丹说道。有一天，一位年轻女士看到了她的举动，拍了张照片发到了网上。这张照片立刻走红。看到照片的人都觉得李丹是个热心肠的女孩。\n\n也习惯在面馆吃饭的邓先生经常看到李丹帮助有需要的人。“她真是个好姑娘，”他说。\n\n“我们餐馆里的每个人都尽力去帮助别人。那是我们应该做的。我会一直坚持这样做下去，”李丹说道。",
       "handout": {
         "title": "阅读理解 A 篇讲义 · 暖心人物故事细节定位与同义转换",
         "corePoints": [
@@ -473,7 +472,6 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "visualId": "eng9b_lx_m2_24_read_b",
       "passageTitle": "B · Music Festival Poster",
-      "passageZh": "音乐节\n尽享数日音乐与精彩演出！\n6 月 23 日（周四）—— 6 月 26 日（周日）\n不容错过的音乐会！\n\n乡村音乐：时间 周四晚上 7:00—9:00；地点 中央广场；票价 成人 10 美元/人，儿童 5 美元/人。\n\n摇滚音乐：时间 周日晚上 7:00—9:00；地点 体育中心；票价 成人 20 美元/人，儿童 10 美元/人。\n\n民谣音乐：时间 周五下午 5:00—7:00；地点 大公园；票价 全体免费。\n\n爵士音乐：时间 周六晚上 6:00—8:00；地点 河畔音乐厅；票价 成人 25 美元/人，儿童 10 美元/人。\n\n如需了解更多信息，请致电 5463-7943 或发送邮件至 Katie@musicfest.com 联系凯蒂。",
       "handout": {
         "title": "阅读理解 B 篇讲义 · 演出海报信息定位、票价计算与日期推算",
         "corePoints": [
@@ -512,11 +510,11 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "C",
-              "text": "The Riverside Music House."
+              "text": "The Riverside Music Hall."
             },
             {
               "key": "D",
-              "text": "The Sports Centre."
+              "text": "The Sports Center."
             }
           ],
           "answer": "B",
@@ -826,7 +824,6 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "visualId": "eng9b_lx_m2_24_read_c",
       "passageTitle": "C · Growth Mindset vs. Fixed Mindset",
-      "passageZh": "拥有成长型思维形式的人相信，任何领域的智力或技能都可以通过努力来培养。从根本上说，他们相信任何人在任何事情上都能提升自己的能力。与成长型思维相对的是固定型思维。拥有固定型思维的人认为智力和技能是天生的——它是我们与生俱来的东西，没有改变的空间。\n\n我们所有人都是成长型思维和固定型思维的混合体。在生活的某些领域，我们用成长型思维行事，而在另一些领域则用固定型思维。大量研究表明，拥有成长型思维的人似乎比拥有固定型思维的人更成功。例如，一项研究发现，拥有成长型思维的学生在考试中名列前 20% 的可能性是其他人的三倍，而拥有固定型思维的学生落入后 20% 的可能性是四倍。另一项研究发现，参加成长型思维项目的七年级学生能够避免成绩下滑。\n\n拥有成长型思维的人更具韧性，这使他们能够应对充满挑战和困难的局面。因为他们把学习放在失败之上，并且不惧怕承担风险。另一方面，拥有固定型思维的人不愿挑战自己，因为在他们看来，一次失败就意味着永远失败。\n\n我们知道，大脑可以一直学习，直到生命的尽头。同样显而易见的是，人们要想成功，即使遇到困难也必须努力并坚持尝试。现在你知道为什么成长型思维如此重要了。请记住，培养成长型思维需要付出大量努力，而且要避免落入固定型思维始终是一场艰难的战斗。",
       "handout": {
         "title": "阅读理解 C 篇讲义 · 破折号词义猜测与心理学观点迁移",
         "corePoints": [
@@ -834,7 +831,7 @@ window.JINAN_PAPERS.push({
           "① **破折号释义猜词（第 31 题）**：`innate — it's something that we're born with and there is no room for change.`，破折号后直接解释 `born with`（与生俱来的、天生的），精准对应 **Natural**（B）；",
           "② **段落证据概括（第 32 题）**：第 2 段借“前 20% 概率高三倍”与“七年级生避免成绩下滑”两项研究，论证 `people with the growth mindset seem to be more successful` → **Growth mindset may help achieve more.**（B）；",
           "③ **观点情境迁移（第 33 题）**：第 3 段指出成长型思维者 `think about learning first over failure`，故面对“输掉比赛（losing a match）”，会将其视为一次**学习途径（A learning way，A）**；",
-          "④ **写作目的与出处（第 34–35 题）**：末段 `Now you know why the growth mindset is important. Keep in mind that it takes a lot of efforts to develop a growth mindset...` 意在**鼓励读者培养成长型思维**（D）；科普心理学研究文章出自**科学杂志（A science magazine，A）**。"
+          "④ **写作目的与出处（第 34–35 题）**：末段 `Now you know why the growth mindset is important. Keep in mind that it takes a lot of effort to develop a growth mindset...` 意在**鼓励读者培养成长型思维**（D）；科普心理学研究文章出自**科学杂志（A science magazine，A）**。"
         ],
         "vocabulary": [
           "growth mindset 成长型思维",
@@ -920,7 +917,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "knowledgePoint": "段落理解 · 主旨句概括与以偏概全排除",
           "keyPoint": "段落理解 · 主旨句概括与以偏概全排除",
-          "analysis": "**① 段落核心句**：第二段指出：“A lot of researches suggest that **people with the growth mindset seem to be more successful** than people with the fixed mindset.”，并列举考试前 20% 概率高三倍、七年级学生避免成绩下滑两个实例加以佐证。\n**② 干扰排除**：\n- A 项未比较“混合思维是否更聪明”；\n- C 项偷换概念，原文指拥有成长型思维的学生“进入前 20% 的可能性是三倍”，并非“20% 的学生拿到最高分”；\n- D 项以偏概全，原文仅限“参加了成长型思维项目的七年级学生”，并非所有七年级学生。\n**结论**：选 B（成长型思维可能有助于取得更大成就）。官方答案：B。",
+          "analysis": "**① 段落核心句**：第二段指出：“A lot of research suggest that **people with the growth mindset seem to be more successful** than people with the fixed mindset.”，并列举考试前 20% 概率高三倍、七年级学生避免成绩下滑两个实例加以佐证。\n**② 干扰排除**：\n- A 项未比较“混合思维是否更聪明”；\n- C 项偷换概念，原文指拥有成长型思维的学生“进入前 20% 的可能性是三倍”，并非“20% 的学生拿到最高分”；\n- D 项以偏概全，原文仅限“参加了成长型思维项目的七年级学生”，并非所有七年级学生。\n**结论**：选 B（成长型思维可能有助于取得更大成就）。官方答案：B。",
           "handout": {
             "core": "more successful + 成绩优异与稳步提升实例 → Growth mindset may help achieve more（B）。",
             "trap": "D 项漏掉限定定语 who took part in a growth mindset program，属于典型扩大范围陷阱！",
@@ -1008,7 +1005,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "knowledgePoint": "写作意图 · 结合结尾点题句把握深层目的",
           "keyPoint": "写作意图 · 结合结尾点题句把握深层目的",
-          "analysis": "**① 聚焦末段点题**：文章前几段对比两种思维方式是为了铺垫，末段直接点明写作目的：“**Now you know why the growth mindset is important. Keep in mind that it takes a lot of efforts to develop a growth mindset** and that it'll always be a hard fight to avoid falling into the fixed mindset.”。\n**② 辨析 C 与 D**：对比两种思维（C）只是论证手段，作者最终目的是**鼓励人们努力培养成长型思维（D）**。\n**结论**：选 D。官方答案：D。",
+          "analysis": "**① 聚焦末段点题**：文章前几段对比两种思维方式是为了铺垫，末段直接点明写作目的：“**Now you know why the growth mindset is important. Keep in mind that it takes a lot of effort to develop a growth mindset** and that it'll always be a hard fight to avoid falling into the fixed mindset.”。\n**② 辨析 C 与 D**：对比两种思维（C）只是论证手段，作者最终目的是**鼓励人们努力培养成长型思维（D）**。\n**结论**：选 D。官方答案：D。",
           "handout": {
             "core": "末段强调成长型思维的重要性并呼吁培养 → To encourage people to develop the growth mindset（D）。",
             "trap": "C 项容易作为强干扰项，但“对比”只是方法，“鼓励培养成长型思维”才是写作目的。",
@@ -1052,7 +1049,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "knowledgePoint": "文章出处判断 · 心理学科普说明文特征",
           "keyPoint": "文章出处判断 · 心理学科普说明文特征",
-          "analysis": "**① 文体与题材分析**：本文援引多项研究数据（`A lot of researches suggest`, `a study found`, `Another study found`）探讨人脑学习机制与心理学中的成长型/固定型思维模式，属于通俗心理科普文章。\n**② 选项筛选**：最可能刊登在**科学杂志（A science magazine）**上。B（科幻小说）、C（医学专著）、D（故事书）均不符合。\n**结论**：选 A。官方答案：A。",
+          "analysis": "**① 文体与题材分析**：本文援引多项研究数据（`A lot of research suggest`, `a study found`, `Another study found`）探讨人脑学习机制与心理学中的成长型/固定型思维模式，属于通俗心理科普文章。\n**② 选项筛选**：最可能刊登在**科学杂志（A science magazine）**上。B（科幻小说）、C（医学专著）、D（故事书）均不符合。\n**结论**：选 A。官方答案：A。",
           "handout": {
             "core": "心理学与大脑研究 + 实验统计数据 → A science magazine（A）。",
             "trap": "注意区分 science magazine（科学杂志）与 science fiction（科幻小说）。",
@@ -1154,7 +1151,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "A lot of researches suggest that people with the growth mindset seem to be more successful than people with the fixed mindset.",
+          "en": "A lot of research suggest that people with the growth mindset seem to be more successful than people with the fixed mindset.",
           "zh": "大量研究表明，拥有成长型思维的人似乎比拥有固定型思维的人更成功。",
           "words": [
             {
@@ -1286,7 +1283,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Keep in mind that it takes a lot of efforts to develop a growth mindset and that it'll always be a hard fight to avoid falling into the fixed mindset.",
+          "en": "Keep in mind that it takes a lot of effort to develop a growth mindset and that it'll always be a hard fight to avoid falling into the fixed mindset.",
           "zh": "请牢记，培养成长型思维需要付出大量努力，而避免陷入固定型思维始终是一场艰难的斗争。",
           "words": [
             {
@@ -1302,7 +1299,7 @@ window.JINAN_PAPERS.push({
           ]
         }
       ],
-      "passage": "People with the growth mindset (思维形式) believe that intelligence or skills, in any field, can be developed through efforts. Basically, they believe that anyone can develop their abilities in anything. The opposition of the growth mindset is the fixed mindset. People with the fixed one believe that intelligence and skills are <u>innate</u> — it's something that we're born with and there is no room for change.\n\nAll of us are a mixture of both the growth and fixed mindsets. In some areas of our lives, we work with the growth mindset while in others, the fixed mindset. A lot of researches suggest that people with the growth mindset seem to be more successful than people with the fixed mindset. For example, a study found that students with a growth mindset were three times more likely to score in the top 20% on the test, while students with a fixed mindset were four times more likely to score in the bottom 20%. Another study found that 7th graders who took part in a growth mindset program were able to avoid a drop in grades.\n\nPeople with the growth mindset are much more resilient (有韧性的), which allows them to deal with challenging and difficult situations. Because they think about learning first over failure and they are unafraid to take risks. On the other hand, people with the fixed mindset don't want to challenge themselves because to them, failure once means failure always.\n\nWe know that the brain can keep learning until the day we die. It also seems quite clear that if people want to be successful, they must work hard and keep trying even when they meet difficulties. Now you know why the growth mindset is important. Keep in mind that it takes a lot of efforts to develop a growth mindset and that it'll always be a hard fight to avoid falling into the fixed mindset."
+      "passage": "People with the growth mindset (思维形式) believe that intelligence or skills, in any field, can be developed through efforts. Basically, they believe that anyone can develop their abilities in anything. The opposition of the growth mindset is the fixed mindset. People with the fixed one believe that intelligence and skills are <u>innate</u> — it's something that we're born with and there is no room for change.\n\nAll of us are a mixture of both the growth and fixed mindsets. In some areas of our lives, we work with the growth mindset while in others, the fixed mindset. A lot of research suggest that people with the growth mindset seem to be more successful than people with the fixed mindset. For example, a study found that students with a growth mindset were three times more likely to score in the top 20% on the test, while students with a fixed mindset were four times more likely to score in the bottom 20%. Another study found that 7th graders who took part in a growth mindset program were able to avoid a drop in grades.\n\nPeople with the growth mindset are much more resilient (有韧性的), which allows them to deal with challenging and difficult situations. Because they think about learning first over failure and they are unafraid to take risks. On the other hand, people with the fixed mindset don't want to challenge themselves because to them, failure once means failure always.\n\nWe know that the brain can keep learning until the day we die. It also seems quite clear that if people want to be successful, they must work hard and keep trying even when they meet difficulties. Now you know why the growth mindset is important. Keep in mind that it takes a lot of effort to develop a growth mindset and that it'll always be a hard fight to avoid falling into the fixed mindset."
     },
     {
       "id": "sec-read-d",
@@ -1311,7 +1308,6 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "visualId": "eng9b_lx_m2_24_read_d",
       "passageTitle": "D · Natural Habitats Help Farms Benefit From Wild Birds",
-      "passageZh": "许多农民倾向于清除自然栖息地，以让野生鸟类及它们携带的任何细菌远离农田和庄稼。然而，2023 年发表的一项新研究表明，靠近自然栖息地的农场能从鸟类身上获得最多益处，包括更少的庄稼损害和更低的食品安全风险。\n\n这项研究表明，在决定农场从野生鸟类身上获得的好处是否大于害处方面，自然栖息地起着最重要的作用。如果周边没有自然栖息地，鸟类更有可能携带细菌并啄食水果。与此同时，不同的农耕措施也会影响鸟类给农场带来的益处与代价。\n\n这项研究在加利福尼亚州的 21 片草莓田里开展。结合 300 多项鸟类调查数据，加利福尼亚大学的科学家还研究了来自 55 种鸟类的 1000 份排泄样本。根据上述信息，他们查明了哪些鸟吃害虫、益虫和植物，以及哪些鸟携带细菌。利用这些数据，科学家随后对野生鸟类进行排序，以查看哪些鸟更有可能给农田带来益处或危害。例如，家燕在这项研究中获得了一颗“金星”。\n\n首席研究员克拉普说：“更好地理解鸟类在生态系统中的作用，可以帮助农民充分发挥农田附近野鸟的积极作用。”2020 年另一项类似研究发现，拥有自然栖息地的农场吸引了更多食虫鸟——以及更少食果鸟——从而使农民在农场上遭受的植物损害更少。“综合来看，这些研究表明，拥有自然栖息地的农场对植物和鸟类都有好处，”克拉普说。\n\n了解如何在减少危害的同时利用好这些益处至关重要。种植者可能会说，把鸟类彻底赶出农场是不可能的。那么，我们怎样才能充分利用鸟类提供的生态服务呢？",
       "handout": {
         "title": "阅读理解 D 篇讲义 · 生态科研说明文结构拆解与高频难点突破",
         "corePoints": [
@@ -1537,7 +1533,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "knowledgePoint": "细节与主旨综合 · 研究服务对象定位（farmers / growers）",
           "keyPoint": "细节与主旨综合 · 研究服务对象定位（farmers / growers）",
-          "analysis": "**① 原文定位**：第四段首席研究员克拉普直接点明：“A better understanding of the birds' roles in ecosystem **can help farmers bring out the best in the wild birds near their fields**.”；此外首段、第四段与末段也反复围绕 `farmers`（农民）和 `Growers`（种植者）如何减少农损、趋利避害展开。\n**结论**：这项研究主要旨在帮助农民，选 C。官方答案：C。",
+          "analysis": "**① 原文定位**：第四段首席研究员克拉普直接点明：“A better understanding of the birds' roles in the ecosystem **can help farmers bring out the best in the wild birds near their fields**.”；此外首段、第四段与末段也反复围绕 `farmers`（农民）和 `Growers`（种植者）如何减少农损、趋利避害展开。\n**结论**：这项研究主要旨在帮助农民，选 C。官方答案：C。",
           "handout": {
             "core": "第 4 段明言 help farmers bring out the best in the wild birds → the farmers（C）。",
             "trap": "科学家（scientists）是研究者，农民（farmers）才是研究要帮助的对象。",
@@ -1718,7 +1714,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The lead researcher, Krap said, \"A better understanding of the birds' roles in ecosystem can help farmers bring out the best in the wild birds near their fields.\"",
+          "en": "The lead researcher, Krap said, \"A better understanding of the birds' roles in the ecosystem can help farmers bring out the best in the wild birds near their fields.\"",
           "zh": "首席研究员克拉普说：“更好地了解鸟类在生态系统中的作用，能帮助农民充分发挥农田附近野鸟的最大益处。”",
           "words": [
             {
@@ -1804,7 +1800,7 @@ window.JINAN_PAPERS.push({
           ]
         }
       ],
-      "passage": "Many farmers prefer to remove natural habitats (栖息地) to keep wild birds, and any bacteria (细菌) they carry, away from their fields and crops. However, a new study published in 2023 shows that farms near natural habitats get the most benefits from birds, including less crop damage and lower food-safety risks.\n\nThe study showed that the natural habitats played the most important role in deciding whether a farm would get more benefits than harms from wild birds. Without neighboring natural habitats, birds were more likely to carry bacteria and eat fruit. At the same time, different farming actions influenced the benefits and costs that birds brought to the farms.\n\nThe study was done in 21 strawberry fields in California. Together with the data from more than 300 bird surveys, scientists from the University of California also studied 1,000 fecal samples (排泄样本) from 55 kinds of birds. According to the information above, they found out which birds ate pests, beneficial insects and plants, and carried bacteria. Using this data, the scientists then ranked (排序) wild birds to see which were more likely to bring benefits or harms to farmlands. Barn swallows, for example, got a \"gold star\" in the study.\n\nThe lead researcher, Krap said, \"A better understanding of the birds' roles in ecosystem can help farmers bring out the best in the wild birds near their fields.\" Another similar study in 2020 found that farms with natural habitats attracted more insect-eating birds — and fewer fruit-eating birds — so that farmers got less plant damage on farms. \"All together, these studies suggest that farms with natural habitats are good for both plants and birds,\" said Krap.\n\nIt is important to know how to take advantage of the benefits while reducing the harms. Growers may say it's impossible to keep birds off the farms. So how can we make full use of the services birds provide?"
+      "passage": "Many farmers prefer to remove natural habitats (栖息地) to keep wild birds, and any bacteria (细菌) they carry, away from their fields and crops. However, a new study published in 2023 shows that farms near natural habitats get the most benefits from birds, including less crop damage and lower food-safety risks.\n\nThe study showed that the natural habitats played the most important role in deciding whether a farm would get more benefits than harms from wild birds. Without neighboring natural habitats, birds were more likely to carry bacteria and eat fruit. At the same time, different farming actions influenced the benefits and costs that birds brought to the farms.\n\nThe study was done in 21 strawberry fields in California. Together with the data from more than 300 bird surveys, scientists from the University of California also studied 1,000 fecal samples (排泄样本) from 55 kinds of birds. According to the information above, they found out which birds ate pests, beneficial insects and plants, and carried bacteria. Using this data, the scientists then ranked (排序) wild birds to see which were more likely to bring benefits or harms to farmlands. Barn swallows, for example, got a \"gold star\" in the study.\n\nThe lead researcher, Krap said, \"A better understanding of the birds' roles in the ecosystem can help farmers bring out the best in the wild birds near their fields.\" Another similar study in 2020 found that farms with natural habitats attracted more insect-eating birds — and fewer fruit-eating birds — so that farmers got less plant damage on farms. \"All together, these studies suggest that farms with natural habitats are good for both plants and birds,\" said Krap.\n\nIt is important to know how to take advantage of the benefits while reducing the harms. Growers may say it's impossible to keep birds off the farms. So how can we make full use of the services birds provide?"
     },
     {
       "id": "sec-gap75",
@@ -1812,7 +1808,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。根据短文内容，从短文后的七个选项中选出五个最佳选项填入空白处（两项多余）。",
       "type": "gap75",
       "passageTitle": "Amazing Chameleons",
-      "passageZh": "全世界科学家已知的变色龙有 202 种，其中 42% 生活在马达加斯加。\n\n【41】变色龙以改变颜色的能力而闻名。科学家过去以为这些动物这么做是为了躲避危险，但现在他们知道主要原因是为了彼此交流。变色龙可以改变颜色来吸引其他变色龙的注意或警告它们走开，有时也用颜色表明自己生气或害怕。【42】那么，如果变色不是为了躲避危险，变色龙是如何保证安全的呢？原来，它们通过以一种奇特的方式前后晃动来保证安全。这样移动时，变色龙看起来就不太像一只在移动的动物。【43】相反，这让它看起来更像一片在风中摇曳的树叶。\n\n变色龙的舌头很长，移动速度极快。为了捕食，变色龙藏在树上直到一只昆虫经过。【44】然后它突然吐出舌头抓住昆虫。变色龙能够捕捉远至自身体长两倍距离的昆虫。它舌头的末端非常黏。当变色龙捕虫时，舌头高速向前弹出，昆虫一瞬间就被抓住了。\n\n变色龙是神奇的动物。但像许多其他动物一样，它们正陷入困境。【45】目前许多种类的变色龙都处于濒危状态。这是因为它们赖以生存的森林和其他区域正在消失或被人类改变。当栖息区域变化太大时，变色龙就难以在那里生存。科学家们正通过尽可能多地了解这些多彩的动物来努力救助濒危的变色龙。",
       "sharedOptions": [
         {
           "key": "A",
@@ -2230,7 +2225,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题1分，满分5分。阅读对话，从每题 A、B、C、D 四个选项中选出最佳答案完成对话。",
       "type": "mcq",
       "passageTitle": "Asking About Chinese Manners",
-      "passageZh": "A：嗨，珍。你能抽出一点时间吗？\nB：当然可以，汤姆。【46】发生什么事了？\nA：我受邀去中国朋友李雷家做客，但我不太了解礼仪。\nB：别紧张。也许我能帮你。\nA：【47】我应该早到还是晚一点到？\nB：你应该准时到达，千万不要太早也不要太晚。\nA：好的，我明白了。我应该带些礼物吗？\nB：嗯。【48】那样会很好。鲜花也许是不错的选择。\nA：太好了！【49】那餐桌礼仪呢？\nB：你最好试着用筷子。但如果你不会用，要刀叉也没关系。\nA：那太棒了。【50】谢谢你的帮助。\nB：祝你晚餐愉快。",
       "handout": {
         "title": "补全对话讲义 · 中西方做客与餐桌礼仪交际配对",
         "corePoints": [
@@ -2594,7 +2588,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共15小题，每小题1分，满分15分。校园运动会励志成长记叙文，综合考查动词、名词、介词短语、情态动词与前后照应。",
       "type": "cloze",
       "passageTitle": "Sometimes Loss Can Also Be a Success",
-      "passageZh": "那是学校运动会。我脚上之前受的伤还没有痊愈。我曾怀疑自己到底该不该参加这次运动会，但我还是站在了 3000 米长跑的起跑线上做好了准备。\n\n“各就各位……预备……”发令枪响，我们冲了出去。很快，随着我落得越来越远，我开始感到羞愧。\n\n“好耶！”人群欢呼起来。那是我在运动会上听到过的最响亮的欢呼声。\n\n第一名冲过终点线时，已经领先我整整两圈了。\n\n“也许我该放弃了，”我一边跑一边想。然而，我继续跑了下去。在最后两圈，我忍着疼痛奔跑，暗自决定明年再也不参赛了，即便到那时我的脚已经痊愈。\n\n当我跑过终点时，我听到了更响亮的欢呼声。我转过身，看到男生们正准备开始他们的比赛。“他们一定是在给男生加油，”我对此十分笃定。\n\n我正要离开赛场时，几个女生向我走来。“哇，你展现了莫大的勇气！”其中一人对我说，“我们刚才是在为你加油，你听见我们了吗？”\n\n那一刻，我心中充满了希望，决定明年继续坚持这项长跑。我意识到，衡量一个人并不总是看奖牌或胜利，而是看我们所克服的困难。最强大的人并不总是获胜的人，而是那些永不放弃的人，即便在落败之时也是如此。有时候，失败也可以是一种成功。",
       "handout": {
         "title": "完形填空讲义 · 心理转折线索 + 前后原词照应 + 励志主旨升华",
         "corePoints": [
@@ -3523,7 +3516,6 @@ window.JINAN_PAPERS.push({
       "type": "fill",
       "visualId": "eng9b_lx_m2_24_fill",
       "passageTitle": "The Proverb \"Ban Men Nong Fu\"",
-      "passageZh": "战国时期，鲁国有一位名叫班的人，人们通常称他为鲁班。当时他被誉为最杰出的木匠。据说他曾用木头做了一只鸟，栩栩如生，竟然在天空中飞了三天。\n\n有一天，一名年轻木匠来到一户有着红色大门的人家门前。他举起斧头说：“我是一名了不起的木匠。无论是什么木头，我都能把它做成任何东西。”听到这话，周围的人都笑了。“这个年轻木匠现在正在吹大牛呢，”他们心想。其中一人指着他身后的大红门说：“年轻人，你能做出一扇比这扇更好的门吗？”年轻木匠高高扬起头以显示自己的自信。接着他说：“没问题！我曾经是鲁班的徒弟。”人群又大笑起来。有人说道：“这就是鲁班的家。这扇门就是他亲自做的。”年轻木匠羞红了脸，飞快地跑掉了。\n\n成语“班门弄斧”便由此而来。它指的是在行家面前卖弄微不足道的本领。",
       "handout": {
         "title": "阅读填空讲义 · 传统文化成语故事（一般过去时/被动/现在进行时/非谓语/反身代词）",
         "corePoints": [

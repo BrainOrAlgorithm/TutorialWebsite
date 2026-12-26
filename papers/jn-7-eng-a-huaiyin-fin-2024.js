@@ -819,7 +819,6 @@ window.JINAN_PAPERS.push({
       "type": "cloze",
       "passageTitle": "Mr. Brown's Life in China",
       "passage": "Mr. Brown is from New York, America. And he is in Beijing now. He is ____21____ English teacher in a middle school. He likes to live ____22____ China because he has a lot of fun here. Chinese people are very nice and friendly. He likes Chinese ____23____ very much. Jiaozi is his favorite for sure. He ____24____ to learn to make jiaozi, too. He thinks it's delicious. In his free time, he travels (旅行) a lot! He thinks the Great Wall is a good place to go to! He takes many beautiful photos of the Great Wall and has a ____25____ trip.\n\nMr. Brown likes his students and the school life here. There are forty students in his class, eighteen boys and twenty-two girls. He teaches ____26____ English. Mr. Brown is great fun and his English ____27____ are interesting. Students always ____28____ him some questions after class. Mr. Brown is busy, ____29____ he is very kind to answer them. Some students think English is ____30____, so Mr. Brown helps them a lot. They are good friends. After school he plays sports ____31____ them. They ____32____ play baseball or tennis. They have an English ____33____ and a school trip every year. On the English festival, they can ____34____ many interesting shows. The school trip is in October. They really have a great time at school!\n\nMr. Brown loves ____35____ life in China and lives a very happy life.",
-      "passageZh": "布朗先生来自美国纽约，现在他在北京。他是一所中学的一名英语老师。他喜欢住在中国，因为他在这里过得很开心。中国人非常善良友好。他非常喜欢中国食物，饺子无疑是他的最爱。他也想学包饺子，他觉得饺子很美味。在空闲时间里，他经常去旅行！他觉得长城是一个值得去的好地方！他拍了许多美丽的长城照片，度过了一次愉快的旅行。\n\n布朗先生喜欢他的学生和这里的校园生活。他的班里有四十名学生，十八名男生和二十二名女生。他教他们英语。布朗先生非常有趣，他的英语课生动好玩。学生们下课后总是问他一些问题。布朗先生很忙，但他总是很友善地回答他们。有些学生觉得英语很难，所以布朗先生给了他们很多帮助。他们是好朋友。放学后他和他们一起做运动，他们总是打棒球或打网球。他们每年都会举办一次英语节和一次学校旅行。在英语节上，他们可以观看许多有趣的演出。学校旅行在十月举行。他们在学校过得非常开心！\n\n布朗先生热爱他在中国的生活，过着非常幸福的日子。",
       "translation": [
         {
           "para": 1,
@@ -1103,7 +1102,6 @@ window.JINAN_PAPERS.push({
           "id": "21",
           "num": 21,
           "stem": "请选择填入第 21 空的最佳选项：",
-          "stemZh": "He is ___ English teacher in a middle school.",
           "options": [
             {
               "key": "A",
@@ -1145,7 +1143,6 @@ window.JINAN_PAPERS.push({
           "id": "22",
           "num": 22,
           "stem": "请选择填入第 22 空的最佳选项：",
-          "stemZh": "He likes to live ___ China because he has a lot of fun here.",
           "options": [
             {
               "key": "A",
@@ -1187,7 +1184,6 @@ window.JINAN_PAPERS.push({
           "id": "23",
           "num": 23,
           "stem": "请选择填入第 23 空的最佳选项：",
-          "stemZh": "He likes Chinese ___ very much. Jiaozi is his favorite for sure.",
           "options": [
             {
               "key": "A",
@@ -1230,7 +1226,6 @@ window.JINAN_PAPERS.push({
           "id": "24",
           "num": 24,
           "stem": "请选择填入第 24 空的最佳选项：",
-          "stemZh": "He ___ to learn to make jiaozi, too.",
           "options": [
             {
               "key": "A",
@@ -1273,7 +1268,6 @@ window.JINAN_PAPERS.push({
           "id": "25",
           "num": 25,
           "stem": "请选择填入第 25 空的最佳选项：",
-          "stemZh": "He takes many beautiful photos of the Great Wall and has a ___ trip.",
           "options": [
             {
               "key": "A",
@@ -1316,7 +1310,6 @@ window.JINAN_PAPERS.push({
           "id": "26",
           "num": 26,
           "stem": "请选择填入第 26 空的最佳选项：",
-          "stemZh": "There are forty students in his class... He teaches ___ English.",
           "options": [
             {
               "key": "A",
@@ -1358,7 +1351,6 @@ window.JINAN_PAPERS.push({
           "id": "27",
           "num": 27,
           "stem": "请选择填入第 27 空的最佳选项：",
-          "stemZh": "Mr. Brown is great fun and his English ___ are interesting.",
           "options": [
             {
               "key": "A",
@@ -1401,7 +1393,6 @@ window.JINAN_PAPERS.push({
           "id": "28",
           "num": 28,
           "stem": "请选择填入第 28 空的最佳选项：",
-          "stemZh": "Students always ___ him some questions after class.",
           "options": [
             {
               "key": "A",
@@ -1445,7 +1436,6 @@ window.JINAN_PAPERS.push({
           "id": "29",
           "num": 29,
           "stem": "请选择填入第 29 空的最佳选项：",
-          "stemZh": "Mr. Brown is busy, ___ he is very kind to answer them.",
           "options": [
             {
               "key": "A",
@@ -1487,7 +1477,6 @@ window.JINAN_PAPERS.push({
           "id": "30",
           "num": 30,
           "stem": "请选择填入第 30 空的最佳选项：",
-          "stemZh": "Some students think English is ___, so Mr. Brown helps them a lot.",
           "options": [
             {
               "key": "A",
@@ -1530,7 +1519,6 @@ window.JINAN_PAPERS.push({
           "id": "31",
           "num": 31,
           "stem": "请选择填入第 31 空的最佳选项：",
-          "stemZh": "After school he plays sports ___ them.",
           "options": [
             {
               "key": "A",
@@ -1573,7 +1561,6 @@ window.JINAN_PAPERS.push({
           "id": "32",
           "num": 32,
           "stem": "请选择填入第 32 空的最佳选项：",
-          "stemZh": "They ___ play baseball or tennis.",
           "options": [
             {
               "key": "A",
@@ -1616,7 +1603,6 @@ window.JINAN_PAPERS.push({
           "id": "33",
           "num": 33,
           "stem": "请选择填入第 33 空的最佳选项：",
-          "stemZh": "They have an English ___ and a school trip every year.",
           "options": [
             {
               "key": "A",
@@ -1659,7 +1645,6 @@ window.JINAN_PAPERS.push({
           "id": "34",
           "num": 34,
           "stem": "请选择填入第 34 空的最佳选项：",
-          "stemZh": "On the English festival, they can ___ many interesting shows.",
           "options": [
             {
               "key": "A",
@@ -1702,7 +1687,6 @@ window.JINAN_PAPERS.push({
           "id": "35",
           "num": 35,
           "stem": "请选择填入第 35 空的最佳选项：",
-          "stemZh": "Mr. Brown loves ___ life in China and lives a very happy life.",
           "options": [
             {
               "key": "A",
@@ -1749,7 +1733,6 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "Helen & Gina",
       "passage": "A: Hi, Gina. ____36____\nB: I'm fine, Helen. ____37____\nA: Yes, it is. My brother bought it for me.\nB: Oh, he is so nice.\nA: And I like the color very much. ____38____\nB: Well, I like purple a lot. Look, I have a purple schoolbag.\nA: It looks great, too.\nB: Oh, it's about 11:50. ____39____\nA: Yes. What do you like for lunch?\nB: I like rice with fish and vegetables. ____40____\nA: Well, I like rice with chicken.\nB: Great! Let's go now.",
-      "passageZh": "A（海伦）：嗨，吉娜。你好吗？\nB（吉娜）：我很好，海伦。这是你的新书包吗？\nA：是的，它是。是我哥哥给我买的。\nB：哦，他真好。\nA：而且我非常喜欢这个颜色。你喜欢什么颜色？\nB：嗯，我非常喜欢紫色。看，我有一个紫色的书包。\nA：它看起来也很棒。\nB：哦，快 11:50 了。你想吃午饭吗？\nA：想。你午饭喜欢吃什么？\nB：我喜欢米饭配鱼和蔬菜。你呢？\nA：嗯，我喜欢米饭配鸡肉。\nB：太好了！我们现在就走吧。",
       "translation": [
         {
           "para": 1,
@@ -1874,7 +1857,6 @@ window.JINAN_PAPERS.push({
           "id": "36",
           "num": 36,
           "stem": "请选择填入第 36 空的最佳句子：",
-          "stemZh": "下句答：I'm fine, Helen.（我很好，海伦。）",
           "options": [
             {
               "key": "A",
@@ -1916,7 +1898,6 @@ window.JINAN_PAPERS.push({
           "id": "37",
           "num": 37,
           "stem": "请选择填入第 37 空的最佳句子：",
-          "stemZh": "下句答：Yes, it is. My brother bought it for me.",
           "options": [
             {
               "key": "A",
@@ -1958,7 +1939,6 @@ window.JINAN_PAPERS.push({
           "id": "38",
           "num": 38,
           "stem": "请选择填入第 38 空的最佳句子：",
-          "stemZh": "下句答：Well, I like purple a lot.",
           "options": [
             {
               "key": "A",
@@ -2001,7 +1981,6 @@ window.JINAN_PAPERS.push({
           "id": "39",
           "num": 39,
           "stem": "请选择填入第 39 空的最佳句子：",
-          "stemZh": "上句说：Oh, it's about 11:50. 下句答：Yes. What do you like for lunch?",
           "options": [
             {
               "key": "A",
@@ -2043,7 +2022,6 @@ window.JINAN_PAPERS.push({
           "id": "40",
           "num": 40,
           "stem": "请选择填入第 40 空的最佳句子：",
-          "stemZh": "上句说：I like rice with fish and vegetables. 下句答：Well, I like rice with chicken.",
           "options": [
             {
               "key": "A",
@@ -2095,7 +2073,6 @@ window.JINAN_PAPERS.push({
         "Hello, I'm Dale Smith. I'm a sports star in our school. I like playing basketball and ping-pong. I have three basketballs and two ping-pong bats. I always play basketball with Paul after class from Monday to Friday. We go to the same school. For ping-pong, I only play it with my cousin on Saturdays. It's easy for me. Because I play sports every day, my mom says I need to have good eating habits. Here is my menu (菜单) for this week.",
         "| Time | Food |\n| --- | --- |\n| 7:00 a.m. | two eggs, some bread and milk, an apple or a banana |\n| 10:00 a.m. | one orange |\n| 11:30 a.m. | rice or noodles, chicken, vegetable salad, tomato and egg soup |\n| 2:30 p.m. | ______ |\n| 5:30 p.m. | rice or bread, one carrot, chicken |\n| 9:30 p.m. | milk |"
       ],
-      "passageZh": "大家好，我是戴尔·史密斯。我是我们学校的体育明星。我喜欢打篮球和打乒乓球。我有三个篮球和两副乒乓球拍。周一到周五下课后我总是和保罗一起打篮球，我们在同一所学校上学。至于乒乓球，我只在周六和表弟/表哥一起打，对我来说很简单。因为我每天都做运动，妈妈说我需要养成良好的饮食习惯。这是我本周的菜单：\n7:00 a.m.：两个鸡蛋、一些面包和牛奶、一个苹果或一根香蕉；\n10:00 a.m.：一个橙子；\n11:30 a.m.：米饭或面条、鸡肉、蔬菜沙拉、西红柿鸡蛋汤；\n2:30 p.m.：______；\n5:30 p.m.：米饭或面包、一根胡萝卜、鸡肉；\n9:30 p.m.：牛奶。",
       "translation": [
         {
           "para": 1,
@@ -2464,10 +2441,9 @@ window.JINAN_PAPERS.push({
         "**Cindy:** I like to eat delicious food, but I think music is my favorite. I like listening to English songs. I need to relax (放松) after a day's work. So I often listen to my favorite music after dinner.",
         "**Mary:** I like music, too. But I only listen to Chinese songs. I also like painting. Maybe I can be a great painter when I grow up (长大). I like reading, too. Reading makes me happy.",
         "**Tom:** I don't like playing computer games or watching TV. They are a waste (浪费) of time, I think. I am a good basketball player. I can help our school team (队) win (获胜). Don't you think it is cool?",
-        "**John:** I am not a good basketball player. But I play volleyball well. Playing volleyball makes me strong. I feel great when I am on the volleyball field. I play volleyball for an hour every day.",
+        "**John:** I am not a good basketball player. But I play volleyball well. Playing volleyball makes me strong. I feel great when I am on the volleyball court. I play volleyball for an hour every day.",
         "**Alan:** I don't like sports. I just think reading is my favorite. I can learn a lot from books, and I read books for an hour every day."
       ],
-      "passageZh": "一些学生正在网上开心地聊天。\n辛迪：我喜欢吃美味的食物，但我觉得音乐是我的最爱。我喜欢听英文歌。一天的工作/学习结束后我需要放松，所以我经常在晚饭后听我最喜欢的音乐。\n玛丽：我也喜欢音乐，但我只听中文歌。我还喜欢画画，也许我长大后能成为一名伟大的画家。我也喜欢阅读，阅读让我快乐。\n汤姆：我不喜欢玩电脑游戏或看电视，我觉得那是在浪费时间。我是一名优秀的篮球运动员，我能帮助我们校队获胜。你不觉得这很酷吗？\n约翰：我不是一名好的篮球运动员，但我排球打得很好。打排球让我强壮，在排球场上时我感觉棒极了。我每天打一小时排球。\n艾伦：我不喜欢运动，我只觉得阅读是我的最爱。我能从书中学到很多知识，我每天看一小时书。",
       "translation": [
         {
           "para": 1,
@@ -2539,11 +2515,11 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "John: I am not a good basketball player. But I play volleyball well. Playing volleyball makes me strong. I feel great when I am on the volleyball field. I play volleyball for an hour every day.",
+          "en": "John: I am not a good basketball player. But I play volleyball well. Playing volleyball makes me strong. I feel great when I am on the volleyball court. I play volleyball for an hour every day.",
           "zh": "约翰：我不是个优秀的篮球运动员，但我排球打得很好。打排球让我变强壮。在排球场上时我感觉棒极了。我每天打一小时排球。",
           "words": [
             {
-              "w": "volleyball field",
+              "w": "volleyball court",
               "pos": "n.",
               "zh": "排球场"
             },
@@ -2571,7 +2547,7 @@ window.JINAN_PAPERS.push({
         "title": "阅读理解 B 篇（多人物观点信息配对）解题讲义",
         "corePoints": [
           "多人并列语篇做题口诀：先按人名划块（Cindy / Mary / Tom / John / Alan），看清题干问的是哪一位或哪几位，直接跳转对应段落核对。",
-          "情感态度推理（第 48 题）：约翰说 “Playing volleyball makes me strong. I feel great when I am on the volleyball field. I play volleyball for an hour every day.”，由 `feel great` 和每天坚持打一小时可推知他觉得打排球很有趣（Fun）。",
+          "情感态度推理（第 48 题）：约翰说 “Playing volleyball makes me strong. I feel great when I am on the volleyball court. I play volleyball for an hour every day.”，由 `feel great` 和每天坚持打一小时可推知他觉得打排球很有趣（Fun）。",
           "主旨概括（第 50 题）：五位同学通篇围绕 `music is my favorite`、`like painting/reading`、`basketball/volleyball`、`reading is my favorite` 展开，核心共同话题是各自的喜爱之事（Favorites）。"
         ],
         "vocabulary": [
@@ -2703,9 +2679,9 @@ window.JINAN_PAPERS.push({
           "score": 2,
           "knowledgePoint": "推理判断 · 人物情感与态度推断",
           "keyPoint": "John 说在排球场上感觉棒极了（feel great）且每天坚持打一小时 → 觉得打排球很有趣（Fun）",
-          "analysis": "**① 原文定位**：找到 **John** 一段：“Playing volleyball makes me strong. **I feel great when I am on the volleyball field.** I play volleyball for an hour every day.”\n**② 观点推断**：在球场上感觉很棒（`feel great`）且每天主动打一小时，充分说明约翰十分喜爱排球、觉得它充满乐趣（**Fun**）。\n**③ 排除干扰**：C（无聊）与 D（困难）为消极评价，直接排除；B（容易）文中并未提及（打得好 `play well` 不等于认为它简单 `easy`，而是从 `feel great` 体现出享受乐趣 `Fun`）。\n**结论**：选 A。答案：A。",
+          "analysis": "**① 原文定位**：找到 **John** 一段：“Playing volleyball makes me strong. **I feel great when I am on the volleyball court.** I play volleyball for an hour every day.”\n**② 观点推断**：在球场上感觉很棒（`feel great`）且每天主动打一小时，充分说明约翰十分喜爱排球、觉得它充满乐趣（**Fun**）。\n**③ 排除干扰**：C（无聊）与 D（困难）为消极评价，直接排除；B（容易）文中并未提及（打得好 `play well` 不等于认为它简单 `easy`，而是从 `feel great` 体现出享受乐趣 `Fun`）。\n**结论**：选 A。答案：A。",
           "handout": {
-            "core": "I feel great on the volleyball field + 每天打一小时 → Fun（A）。",
+            "core": "I feel great on the volleyball court + 每天打一小时 → Fun（A）。",
             "trap": "B 项 Easy 是强干扰项，文中并无 easy 语义，核心情感词是 feel great（享受乐趣）。",
             "vocab": [
               "think of 认为",
@@ -2807,17 +2783,16 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "C · Colors and Our Rooms",
       "passage": [
-        "Colors can affect (影响) our feeling (感受), so knowing something about colors can help us find the right colors in our rooms.",
+        "Colors can affect (影响) our feelings (感受), so knowing something about colors can help us find the right colors in our rooms.",
         "It is easy to see red in Chinese rooms. It is my favorite color. It means (意味着) happiness (幸福). But if your bedroom is red, you may not sleep well. It's an active color and makes us want to play sports.",
-        "Orange is a good choice (选择) for dining room. People like having dinner and talking together in an orange room.",
+        "Orange is a good choice (选择) for the dining room. People like having dinner and talking together in an orange room.",
         "If you are a student, ask your parents to paint your study (书房) yellow. Yellow can help you think faster. You may be more confident (自信的).",
         "You probably don't know that many of the walls of the rooms in the hospitals are blue. Why? Because blue can make sick (生病的) people feel quiet. They can have a good rest (休息) and become well soon. So use <u>it</u> in your bedroom and you can have a good sleep."
       ],
-      "passageZh": "①颜色会影响我们的感受，因此了解一些关于颜色的知识可以帮助我们为房间选对颜色。\n②在中国的房间里很容易看到红色。它是我最喜欢的颜色，意味着幸福。但如果你的卧室是红色的，你可能睡不好觉，因为它是一种充满活力的颜色，会让我们想要做运动。\n③橙色是餐厅的好选择，人们喜欢在橙色的房间里一起吃晚饭和聊天。\n④如果你是一名学生，请父母把你的书房粉刷成黄色吧。黄色能帮助你思考得更快，你也可能会变得更自信。\n⑤你可能不知道，医院里许多房间的墙壁都是蓝色的。为什么呢？因为蓝色能让生病的人感到安静，他们可以好好休息并很快康复。所以在你的卧室里使用它（蓝色），你就能睡个好觉。",
       "translation": [
         {
           "para": 1,
-          "en": "Colors can affect (影响) our feeling (感受), so knowing something about colors can help us find the right colors in our rooms.",
+          "en": "Colors can affect (影响) our feelings (感受), so knowing something about colors can help us find the right colors in our rooms.",
           "zh": "颜色可以影响我们的感受，所以了解一些有关颜色的知识能帮助我们为房间选到合适的颜色。",
           "words": [
             {
@@ -2875,7 +2850,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Orange is a good choice (选择) for dining room.",
+          "en": "Orange is a good choice (选择) for the dining room.",
           "zh": "橙色是餐厅的好选择。",
           "words": [
             {
@@ -3225,7 +3200,6 @@ window.JINAN_PAPERS.push({
         "Grandfather doesn't say a word. He goes into the house and then comes out with an old diary (日记) in his hand. Then he reads, \"Wednesday, August 15. Today, my little Bob sees a thing in a tree and asks me what it is. I tell him that it's a model plane. He asks me many times (次数) and I tell him many times. I am really glad to see his happy face...\"",
         "After hearing (听到) that, Bob's face turns red. He comes to Grandfather and hugs (拥抱) him. He knows he should be patient (耐心的) with his grandfather. He will be old one day."
       ],
-      "passageZh": "今天是星期日。鲍勃正在树下看书。八十岁的爷爷正坐在阳光下。爷爷看见树上有一架模型飞机，便问他：“鲍勃，树上那是什么？”\n“是一架模型飞机。”鲍勃回答。\n过了一会儿，爷爷又问了一遍：“鲍勃，树上那是什么？”“是一架模型飞机。”鲍勃又告诉了他一次。\n后来，爷爷又问了那个问题。鲍勃很生气，大声对爷爷说：“是一架模型飞机！”\n爷爷一言不发。他走进屋里，然后手里拿着一本日记走了出来。接着他读道：“8月15日，星期三。今天，我的小鲍勃看到树上有个东西，问我那是什么。我告诉他那是一架模型飞机。他问了我很多次，我就告诉了他很多次。看到他开心的笑脸，我真的很高兴……”\n听完这些话，鲍勃的脸红了。他走到爷爷身边拥抱了他。他明白自己应该对爷爷有耐心，自己终有一天也会变老。",
       "translation": [
         {
           "para": 1,
@@ -3640,7 +3614,6 @@ window.JINAN_PAPERS.push({
       "passage": [
         "Hello, my name ____61____ (be) Li Ming. I have a good friend David. He is ____62____ American boy but he is in China now. This is his second year in China. Do you want ____63____ (know) more about him? Let me tell you. He likes playing baseball and he can play it ____64____ (good). He also has a good eating habit. Every morning, he eats eggs and milk ____65____ breakfast. He thinks they are ____66____ (health) food. Then he quickly goes to school. The first class begins at 8:00. There are many ____67____ (subject) in his school. And ____68____ (he) favorite subject is math. Why? That is ____69____ he likes his math teacher. His last class ____70____ (finish) at 5:00 in the afternoon."
       ],
-      "passageZh": "你好，我的名字叫李明。我有一个好朋友叫大卫。他是一个美国男孩，但他现在在中国。这是他在中国的第二年。你想更多地了解他吗？让我来告诉你吧。他喜欢打棒球，而且他打得很好。他也有一个良好的饮食习惯。每天早上，他早餐吃鸡蛋、喝牛奶。他认为它们是健康的食物。然后他迅速去上学。第一节课在 8:00 开始。他们学校有很多学科，而他最喜欢的学科是数学。为什么？那是因为他喜欢他的数学老师。他最后一节课在下午 5:00 结束。",
       "translation": [
         {
           "para": 1,
@@ -4306,8 +4279,7 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。根据短文内容，从短文后的七个选项中选出能填入空白处的最佳选项，其中有两项为多余选项。",
       "type": "gap75",
       "passageTitle": "Tips for a Great Winter Vacation",
-      "passage": "The winter vacation (假期) this year is coming. ____71____ Do you want to watch TV? Do you want to play sports? You may have your ideas. I hope you can have a nice vacation. ____72____\n\n**About study**\nStudy comes the first for students. You will have a lot of free time for three things. First, read one or two books every day. ____73____ Last, do your homework for two hours a day.\n\n**About food**\n____74____ You may be ill when you do not eat well. When you see so much good food in the New Year, you must not eat too much. You should have some vegetables and fruit every day.\n\n**About sports**\nEating is a good thing. ____75____ Winter vacation is a good time to make your body strong. Just go out and play sports with your family or friends for fun and health. It can help you make new friends, too.\n\nWith these good tips, I think you will have a great winter vacation.",
-      "passageZh": "今年的寒假就要到了。你在假期里想做什么呢？你想看电视吗？你想做运动吗？你可能有自己的想法。我希望你能度过一个愉快的假期。这里有一些给你的建议。\n\n【关于学习】学习对学生来说是第一位的。你有很多空闲时间来做三件事。第一，每天读一两本书。第二，预习一些下学期的新课。最后，每天做两小时作业。\n\n【关于饮食】你吃什么对健康非常重要。吃得不好你可能会生病。当你在新年里看到那么多美食时，一定不要吃得太多。你应该每天吃一些蔬菜和水果。\n\n【关于运动】吃美食是件好事，但在那之后，你必须做些运动。寒假是强身健体的好时机。就走出去和家人或朋友一起运动吧，既有趣又健康，还能帮你结交新朋友。\n\n有了这些好建议，我想你会度过一个很棒的寒假。",
+      "passage": "The winter vacation (假期) this year is coming. ____71____ Do you want to watch TV? Do you want to play sports? You may have your ideas. I hope you can have a nice vacation. ____72____\n\n**About study**\nStudy comes first for students. You will have a lot of free time for three things. First, read one or two books every day. ____73____ Last, do your homework for two hours a day.\n\n**About food**\n____74____ You may be ill when you do not eat well. When you see so much good food in the New Year, you must not eat too much. You should have some vegetables and fruit every day.\n\n**About sports**\nEating is a good thing. ____75____ Winter vacation is a good time to make your body strong. Just go out and play sports with your family or friends for fun and health. It can help you make new friends, too.\n\nWith these good tips, I think you will have a great winter vacation.",
       "sharedOptions": [
         {
           "key": "A",
@@ -4408,7 +4380,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "About study · Study comes the first for students.",
+          "en": "About study · Study comes first for students.",
           "zh": "关于学习 · 学习对学生来说排在第一位。",
           "words": []
         },

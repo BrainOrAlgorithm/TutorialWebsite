@@ -517,7 +517,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "名词辨析 · 后句代词指代与场景常识（the station is full of people）",
-          "analysis": "后句紧接“They are all waiting to buy tickets of the last train.”（他们都在等着买末班火车的票），说明火车站里挤满了候车的人（people）。books、animals 不可能买票，students 范围过窄。故选 C。",
+          "analysis": "后句紧接“They are all waiting to buy tickets for the last train.”（他们都在等着买末班火车的票），说明火车站里挤满了候车的人（people）。books、animals 不可能买票，students 范围过窄。故选 C。",
           "handout": {
             "core": "火车站 + They are all waiting to buy tickets → 挤满了人 people（选 C）。",
             "trap": "无。",
@@ -1074,7 +1074,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "D",
-              "text": "I don't like there."
+              "text": "I don't like it there."
             }
           ],
           "answer": "B",
@@ -2482,11 +2482,11 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "D · A New \"Uniform\" for Healthier School Lives",
       "passage": [
-        "Dark blue jackets. Stripped ties (条纹领带). Gray trousers. Blue dresses. These things are all too usual to students at Australia's Kingswood College—they are part of the school uniform. But the 130-year-old middle school has something different now.",
+        "Dark blue jackets. Striped ties (条纹领带). Gray trousers. Blue dresses. These things are all too usual to students at Australia's Kingswood College—they are part of the school uniform. But the 130-year-old middle school has something different now.",
         "From the beginning of 2021, its students started to wear polo shirts, shorts and tights (紧身裤) to school.",
         "Elisabeth Lenders is the headmaster of the school. She said the difference started about three years ago. By replacing (取代) its old uniform with <u>active wear</u>, the school wants to help students to exercise more.",
         "According to the World Health Organization, 90% of young Australians are not getting enough (足够的) physical activity. Fewer activities and longer phone time are making young people unhappy and unhealthy. It's found at Kingswood College that having to wear a uniform is difficult to do sports.",
-        "Lender said that a uniform was about making students look tidy. In the 21st century, it's more important for students to be comfortable and healthy. With the new \"uniform\", students can exercise whenever they want to, not only in their P.E. class. They don't need to get dressed in their sportswear and take off after P.E. class.",
+        "Lenders said that a uniform was about making students look tidy. In the 21st century, it's more important for students to be comfortable and healthy. With the new \"uniform\", students can exercise whenever they want to, not only in their P.E. class. They don't need to get dressed in their sportswear and take off after P.E. class.",
         "Most students and their parents welcome the new \"uniform\". Kylie MacCorriston has four sons at the school. \"I've watched them climbing on the monkey bars (攀爬架) with their ties getting in the way (妨碍). They also played football wearing a jacket. It looked very uncomfortable,\" she said. The mother believes the new \"uniform\" will help her sons have happier and healthier school lives."
       ],
       "translation": [
@@ -2505,7 +2505,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Dark blue jackets. Stripped ties (条纹领带). Gray trousers.",
+          "en": "Dark blue jackets. Striped ties (条纹领带). Gray trousers.",
           "zh": "深蓝色西装外套。条纹领带。灰色长裤。",
           "words": []
         },
@@ -2621,7 +2621,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Lender said that a uniform was about making students look tidy.",
+          "en": "Lenders said that a uniform was about making students look tidy.",
           "zh": "伦德斯说，过去校服主要是为了让学生看起来整洁。",
           "words": [
             {
@@ -2721,7 +2721,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "B",
-              "text": "Stripped ties."
+              "text": "Striped ties."
             },
             {
               "key": "C",
@@ -2741,7 +2741,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "细节理解 · 区分旧校服与新校服清单",
-          "analysis": "定位第 1 段旧校服清单：“Dark blue jackets. **Stripped ties**. **Gray trousers**. **Blue dresses**... they are part of the school uniform.”可知 A、B、C 三项均属于旧校服。第 2 段介绍从 2021 年起改穿的新款式：“**polo shirts**, shorts and tights”，因此 Polo shirts（马球衫）不属于旧校服，选 D。",
+          "analysis": "定位第 1 段旧校服清单：“Dark blue jackets. **Striped ties**. **Gray trousers**. **Blue dresses**... they are part of the school uniform.”可知 A、B、C 三项均属于旧校服。第 2 段介绍从 2021 年起改穿的新款式：“**polo shirts**, shorts and tights”，因此 Polo shirts（马球衫）不属于旧校服，选 D。",
           "handout": {
             "core": "第 1 段旧校服：jackets / ties / trousers / dresses；第 2 段新校服：polo shirts / shorts / tights → 选 D。",
             "trap": "看清题干否定词 not the old uniforms。",
@@ -2925,7 +2925,7 @@ window.JINAN_PAPERS.push({
       "visualId": "eng7b_yx_mid24_sec5_table",
       "passageTitle": "Letters · Rules at Home (Molly & Sophia)",
       "passage": [
-        "**Letter 1 · From Molly to Sophia**\nDear Sophia,\nThere are many rules at my home. I have to be at home on school nights. From Monday to Wednesday night, I have to practice the piano. I can play computer games for only twenty minutes on Wednesday night. On Tuesday night and Sunday night, I have to learn to draw pictures, it is not easy for me. I can't watch TV from Monday to Friday. I can go out with my friends on Saturday night, but I have to come back home before 9:00 p.m.\nAre there any rules at your home? Write and tell me about them.\nMolly",
+        "**Letter 1 · From Molly to Sophia**\nDear Sophia,\nThere are many rules at my home. I have to be at home on school nights. From Monday to Wednesday night, I have to practice the piano. I can play computer games for only twenty minutes on Wednesday night. On Tuesday night and Sunday night, I have to learn to draw pictures. It is not easy for me. I can't watch TV from Monday to Friday. I can go out with my friends on Saturday night, but I have to come back home before 9:00 p.m.\nAre there any rules at your home? Write and tell me about them.\nMolly",
         "**Letter 2 · From Sophia to Molly**\nDear Molly,\nThere are also many rules at my home. On school nights, I can't go out, either. I have to practice the violin on Monday night and Thursday night. I can watch TV for only half an hour on Tuesday night. On Wednesday night, I can play computer games for twenty minutes, but I must finish my homework first. On Saturday, I can go shopping with my friends, but I can only buy some school things. My parents buy the other things for me.\nSophia"
       ],
       "translation": [
@@ -2980,7 +2980,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "On Tuesday night and Sunday night, I have to learn to draw pictures, it is not easy for me.",
+          "en": "On Tuesday night and Sunday night, I have to learn to draw pictures. It is not easy for me.",
           "zh": "周二晚上和周日晚上，我必须学画画，这对我来说不容易。",
           "words": [
             {
@@ -3930,7 +3930,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-gap75",
-      "title": "VIII. 阅读理解七选五（文明观影指南：如何做一名文明观影者）",
+      "title": "VIII. 阅读理解七选五（观影指南：如何做一名好的观影者）",
       "subtitle": "根据短文内容，从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。共5小题，每小题2分，满分10分。",
       "type": "gap75",
       "passageTitle": "Gap-fill · Tips for Movie-Goers",

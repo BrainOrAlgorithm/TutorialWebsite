@@ -83,7 +83,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "22",
           "num": 22,
-          "stem": "Sam went to Hunter Valley with his wife and five-year old son. How much did it cost?",
+          "stem": "Sam went to Hunter Valley with his wife and five-year-old son. How much did it cost?",
           "options": [
             {
               "key": "A",
@@ -2049,7 +2049,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "key": "F",
-          "text": "This led to the invention of special kind of robots.",
+          "text": "This led to the invention of a special kind of robot.",
           "zh": "这促成了一种特殊机器人的发明。"
         },
         {
@@ -2100,10 +2100,10 @@ window.JINAN_PAPERS.push({
           "stem": "请选择填入第 43 空的最佳选项：",
           "answer": "F",
           "score": 2,
-          "knowledgePoint": "七选五 · 词汇呼应与因果引出新事物（special kind of robots ↔ These special robots）",
-          "analysis": "前两句写科学家调研农民遇到的问题及解决办法；空后紧接着出现指代词特指：“**These special robots** move around on farms.”（这些特殊的机器人在农场上移动）。由此反推第 43 空必须首次引出“特殊机器人”这一概念！F 项“**This led to the invention of special kind of robots.**”（这促成了一种特殊机器人的发明）与下句 These special robots 精准衔接。官方答案：F。",
+          "knowledgePoint": "七选五 · 词汇呼应与因果引出新事物（a special kind of robot ↔ These special robots）",
+          "analysis": "前两句写科学家调研农民遇到的问题及解决办法；空后紧接着出现指代词特指：“**These special robots** move around on farms.”（这些特殊的机器人在农场上移动）。由此反推第 43 空必须首次引出“特殊机器人”这一概念！F 项“**This led to the invention of a special kind of robot.**”（这促成了一种特殊机器人的发明）与下句 These special robots 精准衔接。官方答案：F。",
           "handout": {
-            "core": "后句出现 These special robots → 前空必先引出 special kind of robots（选 F）。",
+            "core": "后句出现 These special robots → 前空必先引出 a special kind of robot（选 F）。",
             "trap": "紧盯后句指示代词 These special robots，顺藤摸瓜寻找首次提到 robots 的 F 项。",
             "vocab": [
               "lead to 导致；促成",
@@ -2251,7 +2251,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "[[43|This led to the invention of special kind of robots.]]",
+          "en": "[[43|This led to the invention of a special kind of robot.]]",
           "zh": "这促成了一种特殊机器人的发明。",
           "words": [
             {
@@ -2386,7 +2386,7 @@ window.JINAN_PAPERS.push({
         "Mark: I agree. ___49___",
         "John: Yes. I am in a running club, and we often run together. Would you like to join us?",
         "Mark: ___50___ But I'm afraid it's too difficult for me.",
-        "John: Don't worry. Rome isn't built in one day."
+        "John: Don't worry. Rome wasn't built in a day."
       ],
       "questions": [
         {
@@ -2578,13 +2578,13 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "情景交际 · 委婉回应邀请（Would you like to join us? → I'd love to. But ...）",
-          "analysis": "上句约翰发出邀请：“**Would you like to join us?**”（你愿意加入我们吗？），空后马克用转折词 **But** 表达顾虑：“**But** I'm afraid it's too difficult for me.”（但我怕对我来说太难了），约翰随即鼓励“Don't worry. Rome isn't built in one day.”。由此可见空处先表愿意参加，再转折说出担心，最地道搭配为 B 项“**I'd love to.**”（我很乐意）。A、C、D 均为直接拒绝，与后句 But 逻辑矛盾。官方答案：B。",
+          "analysis": "上句约翰发出邀请：“**Would you like to join us?**”（你愿意加入我们吗？），空后马克用转折词 **But** 表达顾虑：“**But** I'm afraid it's too difficult for me.”（但我怕对我来说太难了），约翰随即鼓励“Don't worry. Rome wasn't built in a day.”。由此可见空处先表愿意参加，再转折说出担心，最地道搭配为 B 项“**I'd love to.**”（我很乐意）。A、C、D 均为直接拒绝，与后句 But 逻辑矛盾。官方答案：B。",
           "handout": {
             "core": "Would you like to join us? + 后接 But I'm afraid... → 先表乐意 I'd love to.（选 B）。",
             "trap": "看到空后转折连词 But，说明前半句语义必须与“怕太难”相反，排除直接拒绝的 A、C、D。",
             "vocab": [
               "I'd love to. 我很乐意。",
-              "Rome isn't built in one day. 罗马不是一天建成的。"
+              "Rome wasn't built in a day. 罗马不是一天建成的。"
             ]
           },
           "optionsZh": {
@@ -2725,11 +2725,11 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 13,
-          "en": "John: Don't worry. Rome isn't built in one day.",
+          "en": "John: Don't worry. Rome wasn't built in a day.",
           "zh": "约翰：别担心。罗马不是一天建成的（万事循序渐进）。",
           "words": [
             {
-              "w": "Rome isn't built in one day.",
+              "w": "Rome wasn't built in a day.",
               "pos": "phr.",
               "zh": "罗马不是一天建成的（冰冻三尺非一日之寒）。"
             }
@@ -4106,7 +4106,7 @@ window.JINAN_PAPERS.push({
           "第 76 题（Unit 1 就医建议）：问句 <b>Maybe I have a fever. What should I do?</b> + 图示体温计 → <b>You should take your temperature.</b>（牢记固定短语 take one's temperature）。",
           "第 77 题（Unit 3 礼貌请求做家务）：答句 <b>Sure, mom.</b> + 图示女孩叠衣服 → <b>could you (please) fold your clothes?</b>（注意题干横线前已印出 <b>Linda,</b>，开头用小写 could 且句末带问号）。",
           "第 78 题（Unit 5 过去进行时）：问句 <b>What was Amy doing when the rainstorm came?</b> + 图示女孩在公交站牌旁等车 → <b>She was waiting for the bus (at the bus stop).</b>。",
-          "第 79 题（Unit 4 提建议化解矛盾）：问句 <b>What should Sam do when he fought with his friend?</b> + 图示信封、“Dear Friend,”信纸与铅笔 → <b>He should write him/her a letter (to say sorry).</b> 或 <b>He should write a letter to him/her (and say sorry / so that he can say sorry).</b>。",
+          "第 79 题（Unit 4 提建议化解矛盾）：问句 <b>What should Sam do when he fights with his friend?</b> + 图示信封、“Dear Friend,”信纸与铅笔 → <b>He should write him/her a letter (to say sorry).</b> 或 <b>He should write a letter to him/her (and say sorry / so that he can say sorry).</b>。",
           "第 80 题（Unit 2 志愿服务一般将来时）：问句 <b>What will they help to do on the weekend?</b> + 图示“城市公园”男女生拿扫帚扫落叶 → <b>They will help (to) clean up the city park(s).</b>。"
         ],
         "vocabulary": [
@@ -4346,7 +4346,7 @@ window.JINAN_PAPERS.push({
           "points": 2,
           "score": 2,
           "visual": "eng8b_gx_mid_25_q79",
-          "stem": "A: What should Sam do when he fought with his friend?\nB: ____________________________________________",
+          "stem": "A: What should Sam do when he fights with his friend?\nB: ____________________________________________",
           "answer": "He should write him a letter.",
           "accept": [
             "He should write him a letter.",
@@ -4369,7 +4369,7 @@ window.JINAN_PAPERS.push({
             "He should write a letter to her so that he can say sorry."
           ],
           "knowledgePoint": "情境运用 · 化解冲突提建议（write sb. a letter / write a letter to sb. + to say sorry / so that ...）",
-          "analysis": "图中画着一个信封、一支铅笔和一张写有“Dear Friend,”并带笑脸的信纸，对应八下 Unit 4 核心课文建议表达 **write sb. a letter / write a letter to sb.**（给某人写信）。问句问“What **should** Sam do when he fought with his friend?”（萨姆和朋友吵架后应该做什么？），答句用 **He should + 动词原形** 提建议，还可补充目的或并列动作（and say sorry / to say sorry / so that he can say sorry）。官方答案：He should write her / him a letter / write a letter to her / him (and say sorry). / He should write her / him a letter / write a letter to her / him to say sorry. / He should write her / him a letter / write a letter to her / him so that he can say sorry.",
+          "analysis": "图中画着一个信封、一支铅笔和一张写有“Dear Friend,”并带笑脸的信纸，对应八下 Unit 4 核心课文建议表达 **write sb. a letter / write a letter to sb.**（给某人写信）。问句问“What **should** Sam do when he fights with his friend?”（萨姆和朋友吵架后应该做什么？），答句用 **He should + 动词原形** 提建议，还可补充目的或并列动作（and say sorry / to say sorry / so that he can say sorry）。官方答案：He should write her / him a letter / write a letter to her / him (and say sorry). / He should write her / him a letter / write a letter to her / him to say sorry. / He should write her / him a letter / write a letter to her / him so that he can say sorry.",
           "handout": {
             "core": "What should Sam do? + 信封与“Dear Friend,”信纸 → He should write him/her a letter (to say sorry).",
             "trap": "注意双宾语结构转换：write him a letter = write a letter to him，绝不能写成 write to him a letter；人称代词宾格用 him 或 her（不要误用主格 he/she）。",
@@ -4384,7 +4384,7 @@ window.JINAN_PAPERS.push({
             "en": "He should write him a letter to say sorry.",
             "zh": "他应该给他写一封信来道歉。",
             "see": "图里有一个带斜纹边框的信封、一支削好的铅笔，还有一张开头写着 Dear Friend, 的信纸。",
-            "ask": "A 问 What should Sam do when he fought with his friend（萨姆和朋友吵架后应该做什么），所以 B 要用 He should（他应该）给建议。\n图里的信封、铅笔和信纸提示“写信”，用八下第四单元句型 write him/her a letter 或 write a letter to him/her，后面还可以加上 to say sorry（来道歉）。",
+            "ask": "A 问 What should Sam do when he fights with his friend（萨姆和朋友吵架后应该做什么），所以 B 要用 He should（他应该）给建议。\n图里的信封、铅笔和信纸提示“写信”，用八下第四单元句型 write him/her a letter 或 write a letter to him/her，后面还可以加上 to say sorry（来道歉）。",
             "parts": [
               [
                 "He should",

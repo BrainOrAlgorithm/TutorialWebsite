@@ -4723,7 +4723,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "He was born in Shanghai in 1945, and he [[74|won]] the 14th national Championship in 2000.",
-          "zh": "他1945年出生于上海，并于2000年赢得了第14次全国象棋冠军。",
+          "zh": "他1945年出生于上海，并于2000年第14次赢得全国象棋冠军。",
           "words": [
             {
               "w": "championship",

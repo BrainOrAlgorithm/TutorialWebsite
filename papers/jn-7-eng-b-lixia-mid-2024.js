@@ -826,7 +826,6 @@ window.JINAN_PAPERS.push({
         "Every morning, Jim goes to work by train because Jim's home is about twenty kilometers away from his office. To spend the time on the train, he always buys a newspaper.",
         "Jim likes sports very much. One morning on the train, he was reading a newspaper about the world soccer game. The news was so exciting that he forgot to get off the train at the right station. He didn't know it. When he finished reading, he looked out of the window. He found it was far from his station. He got off at the next station. But unluckily, there was no train to go back. He had to walk to the street and took a taxi. It cost a lot of money. Of course, he was late for work."
       ],
-      "passageZh": "每天早晨，吉姆乘火车去上班，因为吉姆的家离他的办公室大约二十公里远。为了打发在火车上的时间，他总是买一份报纸。\n吉姆非常喜欢运动。一天早晨在火车上，他正读着一份关于世界足球比赛的报纸。这则新闻太激动人心了，以至于他忘了在正确的车站下车。他根本没意识到。当他读完报纸向窗外看去时，发现已经离自己的车站很远了。他在下一站下了车。但倒霉的是，没有返程的火车了。他只好走到街上打了一辆出租车。这花了很多钱。当然，他上班也迟到了。",
       "translation": [
         {
           "para": 1,
@@ -1256,7 +1255,6 @@ window.JINAN_PAPERS.push({
         "| **Chess Club** |\n| --- |\n| Do you like playing chess? Mr. Wang can teach you. He has lessons here every Friday afternoon. Call Peter at 8358939. Add: Room 102 in School's P. E. Center. |",
         "| **Let's Learn Art** |\n| --- |\n| Can you draw? Do you want to learn to draw? Join the art club now.<br>Time: 2:00 p.m. - 5:00 p.m. (from Monday to Friday)<br>Call Mary at 6253928. |"
       ],
-      "passageZh": "【招聘舞蹈老师】你会跳舞吗？你喜欢孩子吗？你周末能帮忙教他们跳舞吗？快来加入我们吧。致电汤姆 3854922 了解更多信息。\n\n【招募运动员】你擅长打乒乓球吗？你会打篮球或踢足球吗？你游泳游得很好吗？如果会，欢迎加入我们学校运动队。请致电杰夫 6663543 或发邮件至 sports2024@163.com。\n\n【国际象棋社团】你喜欢下国际象棋吗？王老师可以教你。他每周五下午在这里上课。致电彼得 8358939。地址：学校体育中心 102 室。\n\n【一起来学美术】你会画画吗？你想学画画吗？现在就加入美术社团吧。时间：下午 2:00—5:00（周一至周五）。致电玛丽 6253928。",
       "translation": [
         {
           "para": 1,
@@ -1685,7 +1683,6 @@ window.JINAN_PAPERS.push({
         "So far, more than 200,000 drivers have shown their support (支持). “We can't control (控制) the weather, but we can choose (选择) not to drive,” said Wu Zonghua, a car club leader. “I love driving, but I'd like to do something for more blue sky days in Beijing and for myself,” said Lu Chuan, a film director. He also wants to ride his bike and walk more often in the future.",
         "In 1998, Beijing had only 100 days of blue sky. With the help of people, the city had 192 blue sky days in 2023. This was 20 days more than the number of the year before. Cars bring most of the air pollution (污染), so it is important to control the use of them. We must do more for No Car Day."
       ],
-      "passageZh": "“无车日”最初由法国的 34 座城市于 1998 年 9 月 22 日发起。其口号是“在城市里没有我的车”，旨在保护环境。随后，亚洲和南美洲越来越多的城市也加入其中。截至目前，全世界已有超过 1,000 座城市设立了“无车日”。\n中国首个“无车日”于 2001 年在成都举办。北京、上海、武汉等其他城市也有这一天。在北京，越来越多的人正在加入这项活动。它倡议司机每月有一天不开车。此外，还倡议北京市民在每年世界环境日（6 月 5 日）步行或骑自行车上班。\n迄今为止，已有超过 20 万名司机表示支持。“我们无法控制天气，但我们可以选择不开车。”一位汽车俱乐部负责人吴宗华说道。“我喜欢开车，但我愿意为了北京更多的蓝天，也为了自己做些事情。”电影导演陆川说。他也希望将来能更经常地骑车和步行。\n1998 年，北京只有 100 个蓝天。在人们的共同努力下，这座城市在 2023 年拥有了 192 个蓝天，比前一年多了 20 天。汽车带来了大部分空气污染，因此控制汽车的使用十分重要。我们必须为“无车日”付出更多努力。",
       "translation": [
         {
           "para": 1,
@@ -2163,7 +2160,6 @@ window.JINAN_PAPERS.push({
         "Now scientists are helping more people learn about this problem. They say that the brains (大脑) of amusics are different from those of people who can enjoy music. The difference is not because of bad hearing. Amusics can understand other non-musical sounds well. They can hear rain sound, wind sound and even car noise. They can also understand people's words. Scientists think amusics are like color-blind (色盲) people who can't see red or green. Amusics can't hear some sounds in songs.",
         "Many amusics are happy to know their real problems. For years, they feel embarrassed (尴尬) when their friends ask them to parties. Now it is easier to explain (解释) to the friends. “When people invite me, I just say ‘No, thanks. I'm an amusic.’” says one amusic."
       ],
-      "passageZh": "对一些人来说，音乐毫无乐趣可言。大约 4% 的人被称为“音盲（amusics）”。音盲群体无法欣赏音乐，而且许多音盲往往分辨不出两首歌之间的区别。\n对音盲而言，歌曲听起来就像噪音。许多音盲觉得音乐的声音就像金属相互碰撞。生活对他们来说可能很艰难。例如，去餐馆或购物中心可能会非常糟糕，甚至让他们感到难受。这就是为什么许多音盲不喜欢去有音乐的地方。他们中的大多数根本不去参加聚会，因此难以和朋友融洽相处，许多人感到非常孤独。\n如今科学家正帮助更多人了解这一问题。他们表示，音盲的大脑与能欣赏音乐的人的大脑有所不同。这种差异并不是因为听力不好。音盲能很好地听懂其他非音乐类声音，他们听得见雨声、风声甚至汽车噪音，也能听懂人们说的话。科学家认为音盲就像分不清红色和绿色的色盲一样，只是听不出歌曲里的某些音高和旋律变化。\n许多音盲很高兴知道自己真正的问题所在。多年来，每当朋友邀请他们参加聚会时，他们总会觉得很尴尬。现在向朋友解释就容易多了。“当人们邀请我时，我只需说：‘不了，谢谢，我是音盲。’”一位音盲这样说道。",
       "translation": [
         {
           "para": 1,
@@ -2665,7 +2661,6 @@ window.JINAN_PAPERS.push({
       "visualId": "jn-7-eng-b-lixia-mid-2024|gap75",
       "passageTitle": "Chopsticks in Chinese Culture",
       "passage": "Chopsticks, kuaizi, are one of the most important eating tools (工具) in China. Chinese people almost use them every day. Most of them are made of wood or bamboo.\n____41____ Long time ago, people ate food with their hands. Then people cooked food with fire. When they were going to have a meal, the food was hot. So they began to use chopsticks. ____42____ Chinese people have used chopsticks for at least 3,000 years.\nHow do we Chinese people use chopsticks? ____43____ We have two of them and move them together. Chopsticks are really well designed (设计) for eating small pieces of food, like beans, rice or meat balls. They're also good for picking up noodles.\nManners (礼节) are important when using chopsticks. You can't use chopsticks to point at (指向) others. You can't stick chopsticks into a bowl. ____44____ Those things are not good at the table.\n____45____ You can buy a pair as a gift to your friends. That means you want to stay with them. In Chinese, they read ‘Kuaizi’, which means having kids soon. If you give a newly-married couple ones, they will be very happy.",
-      "passageZh": "筷子是中国最重要的饮食工具之一。中国人几乎每天都使用筷子，大多数筷子由木头或竹子制成。\n筷子有着悠久而丰富的历史。很久以前，人们用手抓饭吃。后来人们学会了用火做饭，吃饭时食物很烫，于是他们开始使用筷子。从那时起，筷子变得越来越流行。中国人使用筷子至少已有三千年的历史。\n中国人是怎样使用筷子的呢？我们用一只手拿筷子吃东西。我们把两根筷子拿在手里一起移动。筷子的设计非常巧妙，很适合夹取豆子、米饭或肉丸等小块食物，也很适合夹面条。\n使用筷子时礼节非常重要。不能用筷子指着别人，不能把筷子直插在碗里，夹菜时不要和别人“打筷子架”。这些行为在餐桌上都不礼貌。\n如今筷子不仅用于吃饭，还可以当作礼物。你可以买一双筷子送给朋友，寓意着希望常相伴。在汉语里，“筷子”谐音“快子”，寓意早生贵子。如果你送给一对新婚夫妇筷子，他们会非常高兴。",
       "sharedOptions": [
         {
           "key": "A",
@@ -3075,7 +3070,6 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "Going to the Zoo to See Pandas",
       "passage": "Jack: Hello, Lisa. ____46____\nLisa: Hi, Jack. I am looking at the map. I want to go to the zoo.\nJack: I know the way. You can take the No. 166 bus.\nLisa: ____47____\nJack: The bus station is one kilometer away. ____48____\nLisa: Oh, great. It's so nice of you.\nJack: What animals do you want to see first?\nLisa: Pandas. ____49____ It's only 10 months old.\nJack: Wow. It must be very cute. ____50____\nLisa: Sure. Let's go.",
-      "passageZh": "杰克：你好，莉萨。你在干什么呢？\n莉萨：嗨，杰克。我正在看地图。我想去动物园。\n杰克：我认识路。你可以乘 166 路公交车。\n莉萨：我在哪里可以乘公交车？\n杰克：公交车站在一公里外。我可以带你去那里。\n莉萨：哦，太好了。你真好。\n杰克：你最想先看什么动物？\n莉萨：大熊猫。动物园里有一只熊猫宝宝，它只有 10 个月大。\n杰克：哇，它一定很可爱。我能和你一起去吗？\n莉萨：当然可以。我们走吧。",
       "translation": [
         {
           "para": 1,
@@ -3415,7 +3409,6 @@ window.JINAN_PAPERS.push({
       "type": "cloze",
       "passageTitle": "Ruben's Funny Race with a Thief",
       "passage": "Ruben lives in a small village. There is no ____51____ there and he has to study in a school in the town. It is about five kilometres away ____52____ his village. His father can't buy a bike for him and he has to ____53____ to school. He gets ____54____ early in the morning. Often he has to run there because he doesn't want to be late for the ____55____ class. He ____56____ running and likes running with others.\nOne day his mother asked him to buy some ____57____. When he ____58____ to the market, a thief (贼) stole (偷) his money and ran away. Ruben found it and ran after him ____59____. “Let's have a ____60____ and see who will run faster,” Ruben called out behind. Soon after that, he caught up with (追上) the thief. ____61____ he didn't stop and went on running. On a road, one of his friends asked, “____62____ are you running, Ruben?” “Because I'm catching a thief.” “Where is the thief, then?” “He's ____63____ me!” Ruben answered. At last, Ruben went home without eggs, but he felt ____64____ because he won (赢). What do you ____65____ of Ruben? Is he smart?",
-      "passageZh": "鲁本住在一个小村庄里。那里没有学校，他只好去镇上的学校读书。学校离他的村庄大约五公里远。他爸爸买不起自行车，他不得不步行去上学。他每天早上起得很早，经常要跑着去学校，因为他不想第一节课迟到。他坚持跑步，而且喜欢和别人一起跑。\n一天，妈妈让他去买些鸡蛋。当他到达市场时，一个小偷偷了他的钱就跑了。鲁本发现后迅速追了上去。“咱们来赛跑，看看谁跑得更快吧！”鲁本在后面喊道。很快，他追上了小偷。但他并没有停下来，而是继续往前跑。在路上，他的一位朋友问道：“鲁本，你为什么在跑呀？”“因为我在抓小偷。”“那小偷在哪儿呢？”“他在我后面呢！”鲁本回答道。最后，鲁本没买到鸡蛋就回家了，但他感觉很开心，因为他赢了比赛。你觉得鲁本怎么样？他聪明吗？",
       "translation": [
         {
           "para": 1,
@@ -4330,7 +4323,6 @@ window.JINAN_PAPERS.push({
         "(71) ______ night, the Tooth Fairy comes and (72) ______ (take) the tooth, then she leaves money behind for kids. When kids get up the next morning, they usually look under the pillows (73) ______ (one). The tooth is gone, but there is a little money in its place.",
         "It is scary (74) ______ (lose) your baby tooth. But the Tooth Fairy makes it much easier. And in some weeks, (75) ______ new tooth will start to grow in your mouth."
       ],
-      "passageZh": "世界各地的许多小孩都相信魔法。在加拿大，孩子们相信“牙仙女”的存在。牙仙女是一个长着翅膀、小巧可爱的女孩。你能猜出她能做什么吗？她能照看孩子们的乳牙。\n当一颗乳牙脱落时，孩子们不会把它扔掉。相反，他们上床睡觉时会把这颗牙放在枕头下面。他们觉得这非常有趣。他们相信牙仙女会在他们睡着时来拜访他们并做些事情。\n在夜里，牙仙女会过来拿走这颗牙齿，然后给孩子们留下一笔钱。第二天早上孩子们起床后，通常会先往枕头底下看。牙齿不见了，取而代之的是一点零花钱。\n掉乳牙本来是件挺吓人的事，但牙仙女让这一切变得轻松多了。过上几周，一颗新牙就会开始在你嘴里长出来。",
       "translation": [
         {
           "para": 1,

@@ -840,15 +840,9 @@ window.JINAN_PAPERS.push({
       "passageTitle": "A · Sunshine Company: Products for a Safe Environment",
       "passage": [
         "<b>Sunshine Company</b>\nProducts for a Safe Environment",
-        "<b>Hand Soap</b>\nYou're going to love this natural soap. There are nothing harmful in it. It is very good for your hands and face.\n\n<b>Garden Spray (喷雾)</b>\nInsects like ants or spiders are going to run away from our new spray. It's safe and natural.",
+        "<b>Hand Soap</b>\nYou're going to love this natural soap. There is nothing harmful in it. It is very good for your hands and face.\n\n<b>Garden Spray (喷雾)</b>\nInsects like ants or spiders are going to run away from our new spray. It's safe and natural.",
         "<b>Home Cleaner</b>\nYou're not going to need 5 or 6 chemical cleaners. You have Dr. Clean! The water is safe and strong, and it cleans everything in your house!\n\n<b>Canvas (帆布) Bag</b>\nYou're going to say, \"No paper or plastic!\" You have this excellent heavy canvas shopping bag.",
         "<b>Product | Code | Price</b>\n- Garden Spray | D4545 | ¥15\n- Canvas Bag | A2104 | ¥10\n- Hand Soap | A2477 | ¥8\n- Home Cleaner | B2377 | ¥20\n\n<b>Postage (邮费)</b>: ¥6\n(If you buy products for more than ¥39, the postage will be free.)"
-      ],
-      "passageZh": [
-        "阳光公司\n环保安全产品广告",
-        "洗手皂：你会爱上这款天然肥皂。它不含任何有害成分，对你的手部和面部都非常温和有益。\n\n园艺喷雾：蚂蚁或蜘蛛之类的害虫一遇到我们的新款喷雾就会逃跑。它安全又天然。",
-        "家居清洁剂：你再也不需要五六种化学清洁剂了，有了“清洁博士”就够了！这种清洁液安全又强效，能把你家里的所有东西都清洁干净！\n\n帆布包：你会说“不要纸袋，也不要塑料袋！”你拥有这款结实耐用的优质帆布购物袋。",
-        "产品｜编号｜价格\n- 园艺喷雾｜D4545｜15元\n- 帆布包｜A2104｜10元\n- 洗手皂｜A2477｜8元\n- 家居清洁剂｜B2377｜20元\n\n邮费：6元（购买商品金额超过39元即可免邮费。）"
       ],
       "handout": {
         "title": "阅读理解 A 篇专题讲义 · 环保商品广告“栏位定位 + 满额免邮核算 + 文体判断”",
@@ -1108,7 +1102,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "There are nothing harmful in it. It is very good for your hands and face.",
+          "en": "There is nothing harmful in it. It is very good for your hands and face.",
           "zh": "里面没有任何有害物质，对你的手和脸都非常好。",
           "words": [
             {
@@ -1193,12 +1187,6 @@ window.JINAN_PAPERS.push({
         "During a school trip to the town museum, Emily froze before an old painting. The lady in the portrait (画像) wore the same necklace! The guide explained excitedly, \"This necklace belonged to Clara Bennett, our town's founder. She achieved great things wearing it—built schools, helped the poor. People believed it brought courage.\" Emily's fingers touched her necklace. Now she understood why Grandma called it their \"special symbol\".",
         "But something terrible happened! While racing to catch the school bus that afternoon, the necklace's chain broke. The gem disappeared into thick grass near the bus stop. Emily searched until sunset, tears running down her face. \"I've failed to protect our family treasure,\" she thought.",
         "That night, Emily dreamed of Grandma singing their favorite song. She awoke to find the necklace resting on her desk, its chain perfectly repaired. A note read: \"Found this shining under the streetlight. Remember—true courage isn't about never losing things, but believing they'll return when needed. Love, Mom.\" Outside, sunlight bathed Clara's portrait in Emily's history book, making the painted gem shine."
-      ],
-      "passageZh": [
-        "在俄亥俄州一座宁静的小镇上，十四岁的埃米莉在打扫已故祖母的房间时发现了一个神秘的盒子。盒子里放着一条银项链，上面镶嵌着一颗在阳光下折射出彩虹般光芒的蓝色宝石。虽然款式简约，它却让埃米莉想起祖母讲过的关于家族珍宝的睡前故事。她把项链戴在脖子上，感到祖母的爱温暖着自己的心田。",
-        "在一次学校组织的小镇博物馆参观活动中，埃米莉在一幅古画前愣住了。画像中的女士竟然戴着一模一样的项链！讲解员激动地解释道：“这条项链曾属于我们小镇的创始人克拉拉·贝内特。她戴着它成就了伟大的事业——兴建学校、救济穷人。人们相信它能带来勇气。”埃米莉的手指轻轻触碰着项链，此刻她终于明白为什么祖母称它为家族的“特殊象征”。",
-        "然而糟糕的事情发生了！那天下午跑着赶校车时，项链的链子断了，宝石落进了公交站旁浓密的草丛里，不见了踪影。埃米莉一直寻找到日落，泪水顺着脸颊滑落。“我没能保护好我们的传家宝。”她心想。",
-        "那天夜里，埃米莉梦见祖母唱起她们最喜欢的歌。醒来时，她发现项链静静地躺在书桌上，链子已经修好，完好如初。旁边有一张便条写道：“在路灯下发现它正闪闪发光。记住——真正的勇气并不在于永不失去，而在于相信珍贵的东西会在需要时归来。爱你的妈妈。”窗外，阳光洒在埃米莉历史书里克拉拉的画像上，画中的宝石熠熠生辉。"
       ],
       "handout": {
         "title": "阅读理解 B 篇专题讲义 · 温情记叙文“线索物件 + 同义转述 + 标题提炼”",
@@ -1657,12 +1645,6 @@ window.JINAN_PAPERS.push({
         "Slumping over is a defensive (戒备的) posture. It has the possibility to cause negative (消极的) memories in both the body and the brain. These bad connections can mess up your thinking and stop you from thinking clearly about math problems, as Peper explained. On the other hand, students who were not too nervous about the math exam didn't necessarily get an advantage from better posture. But interestingly, they still found that doing math in a slumped-over position was more challenging, as reported by Science Daily.",
         "Good posture isn't just helpful for math exams. Musicians can find that sitting or standing properly helps them play more smoothly and expressively. Sports players can improve their performance by keeping an upright standing posture. Public speakers can get more attention and project confidence. When you're feeling stressed, try sitting up straight or standing tall. It can change your feelings, making you feel more positive (积极的) and enabling you to focus better. So, next time you have a math exam or face a stressful situation, remember the power of good posture."
       ],
-      "passageZh": [
-        "在学校里，你最担心哪一门学科？对大量学生而言，数学高居榜首。有些学生如此焦虑，以至于数学考试前一夜彻夜难眠，脑海里满是对难题的担忧；而在考试过程中，另一些人则会极度紧张，心跳加速、双手发抖。然而，或许有一种意想不到的方法可以缓解这种压力。",
-        "“对于担心数学的学生来说，姿势能带来巨大的改变。”一所大学的研究员埃里克·佩珀在接受《每日邮报》采访时说道。事实证明，坐姿端正能够成为数学考试中的“制胜法宝”。研究人员对125名大学生开展了一项测试，要求他们分别以两种姿势参加数学测验：萎靡弯腰坐姿与端正挺直坐姿。测试期间，学生们的面部表情和肢体语言清晰地展现出了差异。测试结束后，高达56%的学生表示，坐直身体时考试似乎变得更轻松了。",
-        "弯腰驼背是一种防御戒备的姿势，它有可能在身体和大脑中同时唤起消极记忆。正如佩珀所解释的那样，这些不良联结会扰乱你的思绪，阻碍你清晰地思考数学问题。另一方面，对数学考试本就不太紧张的学生，未必会从更好的坐姿中获得额外优势；但有趣的是，据《科学日报》报道，他们依然觉得弯腰驼背地做数学题更具挑战性。",
-        "良好的姿势不仅对数学考试有帮助。音乐家会发现，恰当的坐姿或站姿有助于他们演奏得更加流畅且富有表现力；运动员通过保持挺拔站姿能够提升竞技表现；公众演说者能赢得更多关注并展现自信。当你感到压力大时，不妨试着坐直或挺胸站立。它能够改变你的情绪，让你感觉更加积极，也能帮助你更好地集中注意力。因此，下次面临数学考试或高压情境时，请记住良好姿势的力量。"
-      ],
       "handout": {
         "title": "阅读理解 C 篇专题讲义 · 心理科普说明文“百分比换算 + 对比逻辑 + 主旨升华”",
         "corePoints": [
@@ -2086,18 +2068,9 @@ window.JINAN_PAPERS.push({
         "\"It takes a little bit of practice,\" she says. \"But once you know how to do it, it's very simple and very quick.\" Xu is an engineer at the University of Colorado Boulder. She handed the jellyfish to a pair of divers (潜水员) waiting in the water along the coast of Woods Hole, Mass. The divers took the animal down to the bottom of the ocean, then let it go. Speedily, it swam up to the top of the ocean.",
         "Jellyfish swim by pushing water through their bodies. The device that Xu put in the jellyfish used electricity to <u>jolt</u> the jellyfish's body so they moved faster. It reached the top of the ocean more than twice as fast as usual. In lab tests, the device made the animals swim three times faster.",
         "With its device, this jellyfish is called a biohybrid robot. That means it has electronics, such as the device in the jellyfish, that work together with a living system. Researchers are building biohybrid robots with all kinds of living parts. Scientists are making biohybrid robots with many different living parts, like insect antennae (触须), human skin, and fungus (真菌).",
-        "It may seem strange or weird to mix-up technology and living parts. But living beings have developed to perform certain tasks over millions of years. In many cases, that allows their bodies to do things that remain difficult or even impossible for machines.",
+        "It may seem strange or weird to mix up technology and living parts. But living beings have developed to perform certain tasks over millions of years. In many cases, that allows their bodies to do things that remain difficult or even impossible for machines.",
         "By uniting biology and engineering, you can \"create robots with abilities beyond traditional machines,\" says Shoji Takeuchi. He develops biohybrid robots at the University of Tokyo in Japan.",
         "This biohybrid robot is just the beginning. Here are some of the most surprising real examples of animal-machine joins — and the types of tasks they might be especially suited for."
-      ],
-      "passageZh": [
-        "妮可·徐把手伸进水箱，直接抓起一只活生生的海月水母，随后动作麻利而小心地把一个微型电子设备安装进水母体内。",
-        "“这需要一点练习，”她说，“但一旦掌握了诀窍，操作起来就非常简单且迅速。”徐是科罗拉多大学博尔德分校的一名工程师。她把这只水母交给了在马萨诸塞州伍兹霍尔海岸边水中等候的两名潜水员。潜水员把水母带到海底后松手放开，它便飞快地游向了海面。",
-        "水母依靠身体向外推水来游动。徐安装在水母体内的设备利用电流刺激水母的身体，使其游得更快。它游到海面的速度达到平时的两倍多；而在实验室测试中，该设备让水母的游速提升到了原来的三倍。",
-        "装上这种设备后，这只水母就被称为“生物混合机器人”。这意味着它把电子部件（例如水母体内的微型装置）与生物系统结合起来协同工作。研究人员正在利用各种生物组织打造生物混合机器人。科学家们已采用许多不同的生物部件来制造此类机器人，比如昆虫触须、人体皮肤和真菌。",
-        "把科技设备与活体部件结合起来听上去或许有些奇怪甚至古怪，但生物体历经数百万年进化，早已擅长执行特定任务。在许多情况下，这使它们的身体能够完成对传统机器而言仍然困难甚至不可能做到的事情。",
-        "日本东京大学从事生物混合机器人研发的竹内昌治表示，通过将生物学与工程学融为一体，人们能够“创造出具备超越传统机器能力的机器人”。",
-        "这种生物混合机器人仅仅是一个开端。下面是一些最令人惊叹的动物与机器结合的真实案例，以及它们各自可能特别胜任的任务类型。"
       ],
       "handout": {
         "title": "阅读理解 D 篇专题讲义 · 前沿科技说明文“词义语境猜词 + 概念辨析 + 后续内容推断”",
@@ -2445,7 +2418,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "It may seem strange or weird to mix-up technology and living parts. But living beings have developed to perform certain tasks over millions of years. In many cases, that allows their bodies to do things that remain difficult or even impossible for machines.",
+          "en": "It may seem strange or weird to mix up technology and living parts. But living beings have developed to perform certain tasks over millions of years. In many cases, that allows their bodies to do things that remain difficult or even impossible for machines.",
           "zh": "把科技和活体部件混合在一起，可能看起来奇怪或古怪。但经过数百万年，生物已经发展到能完成某些特定的任务。在很多情况下，这使它们的身体能够做到机器仍然很难做到、甚至不可能做到的事。",
           "words": [
             {
@@ -2509,13 +2482,6 @@ window.JINAN_PAPERS.push({
         "___43___ When fish like tuna disappear from the ecosystem, the ocean's food chain breaks down. Animals such as sharks, which normally eat tuna, may die because they find no food.",
         "The news may be scary, but taking action from now on can prevent harm that hasn't happened yet. ___44___ The Monterey Bay Aquarium gives seafood choices to anyone hoping to keep healthy without destroying the environment.",
         "\"If you care about wildlife, first spend time and think about your own values and beliefs,\" says Morgan. \"___45___\""
-      ],
-      "passageZh": [
-        "在开展了一项历时十年、统计全球海洋中金枪鱼及其他大型鱼类数量的项目后，科学家有了一项令人震惊的发现：这些鱼类几乎已经消失殆尽。由于过度捕捞，全球近90%的大型鱼类种群——正是我们平时食用的那些——已经消失。如果我们不采取行动，这些动物将会彻底灭绝。这将影响海洋里的每一种动物。",
-        "人们对鱼类的需求正在不断增长。全世界近十亿人的蛋白质主要来源于鱼类。医生们也称赞海鲜脂肪含量低。但在人类看来似乎健康的选择，却正在给海洋带来一场灾难。“人们消费得太多了。”海洋保护生物学研究所的科学家兰斯·摩根说道。",
-        "餐馆里的一盘金枪鱼所付出的代价远不止一条动物的生命。当金枪鱼这类鱼从生态系统中消失时，海洋食物链就会崩溃。原本以金枪鱼为食的鲨鱼等动物可能会因找不到食物而死亡。",
-        "这一消息或许令人担忧，但从现在起采取行动可以避免尚未发生的伤害。国际组织正在要求各国停止过度捕捞。蒙特雷湾水族馆也为希望在保持健康的同时不破坏环境的人们提供海鲜选择指南。",
-        "“如果你关心野生动物，首先要花时间思考自己的价值观和信念，”摩根说，“然后再决定你要吃什么。”"
       ],
       "sharedOptions": [
         {
@@ -2968,7 +2934,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题1分，满分5分。阅读下面对话，从每题所给的A、B、C、D四个选项中选出一个最佳答案完成对话。",
       "type": "mcq",
       "passage": "Li Hua: Emma, have you ever been to a traditional Chinese lantern festival?\nEmma: No, I haven't. What's it like?\nLi Hua: It's a wonderful event that happens during the Lantern Festival. There are so many beautiful lanterns in different shapes and sizes. The streets are filled with colorful lights and people.\nEmma: Wow! ____46____\nLi Hua: Some lanterns are made of silk, while others are made of paper. You can see lanterns shaped like animals, flowers, and even famous characters from Chinese legends.\nEmma: ____47____ What else can we do there?\nLi Hua: ____48____ There are also traditional Chinese food and games. For example, you can try to guess the riddles written on the lanterns. It's a fun way to learn about Chinese culture.\nEmma: Guessing riddles sounds fun. I'd like to have a try.\nLi Hua: ____49____ I'm sure you will have fun.\nEmma: Yeah. Actually, I guess I will be crazy about them. ____50____\nLi Hua: Let's go together this weekend.",
-      "passageZh": "李华：埃玛，你去过中国传统灯会吗？\n埃玛：没有去过。灯会是什么样的？\n李华：那是元宵节期间举办的一场精彩活动。现场有许许多多形状各异、大小不一的漂亮花灯，街道上灯火璀璨、人头攒动。\n埃玛：哇！这些花灯是用什么做的？\n李华：有些花灯是用丝绸做的，另一些是用纸做的。你能看到动物、花朵，甚至中国传说中著名人物造型的花灯。\n埃玛：听起来真有趣。我们在那里还能做什么？\n李华：你可以做许多不同的事情。那里还有中国传统美食和游戏，比如你可以试着猜写在灯笼上的灯谜，这是了解中国文化的有趣方式。\n埃玛：猜灯谜听起来真好玩，我想试一试。\n李华：当然可以。我相信你会玩得很开心。\n埃玛：嗯，说实话，我想我会迷上灯会的。我都迫不及待了！\n李华：那我们这周末一起去吧。",
       "handout": {
         "title": "补全对话专题讲义 · 中国传统灯会交流“答语倒推问句 + 情绪呼应法”",
         "corePoints": [
@@ -3201,6 +3166,171 @@ window.JINAN_PAPERS.push({
             "D": "我不同意。"
           }
         }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "en": "Li Hua: Emma, have you ever been to a traditional Chinese lantern festival?",
+          "zh": "李华：艾玛，你去过中国的传统灯会吗？",
+          "words": [
+            {
+              "w": "traditional",
+              "pos": "adj.",
+              "zh": "传统的"
+            },
+            {
+              "w": "lantern",
+              "pos": "n.",
+              "zh": "灯笼"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Emma: No, I haven't. What's it like?",
+          "zh": "艾玛：没有，我没去过。它是什么样的？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Li Hua: It's a wonderful event that happens during the Lantern Festival. There are so many beautiful lanterns in different shapes and sizes. The streets are filled with colorful lights and people.",
+          "zh": "李华：它是在元宵节期间举行的一项精彩的活动。有非常多形状和大小各不相同的漂亮灯笼。街道上到处都是五颜六色的灯光和人。",
+          "words": [
+            {
+              "w": "wonderful",
+              "pos": "adj.",
+              "zh": "精彩的"
+            },
+            {
+              "w": "the Lantern Festival",
+              "pos": "phr.",
+              "zh": "元宵节"
+            },
+            {
+              "w": "shape",
+              "pos": "n.",
+              "zh": "形状"
+            },
+            {
+              "w": "be filled with",
+              "pos": "phr.",
+              "zh": "充满"
+            },
+            {
+              "w": "colorful",
+              "pos": "adj.",
+              "zh": "五颜六色的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Emma: Wow! [[46|What are the lanterns made of?]]",
+          "zh": "艾玛：哇！这些灯笼是用什么做的？",
+          "words": [
+            {
+              "w": "be made of",
+              "pos": "phr.",
+              "zh": "由……制成"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Li Hua: Some lanterns are made of silk, while others are made of paper. You can see lanterns shaped like animals, flowers, and even famous characters from Chinese legends.",
+          "zh": "李华：有些灯笼是用丝绸做的，而另一些是用纸做的。你可以看到形状像动物、花，甚至像中国传说中著名人物的灯笼。",
+          "words": [
+            {
+              "w": "silk",
+              "pos": "n.",
+              "zh": "丝绸"
+            },
+            {
+              "w": "while",
+              "pos": "conj.",
+              "zh": "而"
+            },
+            {
+              "w": "character",
+              "pos": "n.",
+              "zh": "人物"
+            },
+            {
+              "w": "legend",
+              "pos": "n.",
+              "zh": "传说"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Emma: [[47|Sounds interesting.]] What else can we do there?",
+          "zh": "艾玛：听起来很有趣。我们在那里还能做什么？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Li Hua: [[48|You can do many different things.]] There are also traditional Chinese food and games. For example, you can try to guess the riddles written on the lanterns. It's a fun way to learn about Chinese culture.",
+          "zh": "李华：你可以做许多不同的事情。还有中国的传统食物和游戏。例如，你可以试着猜写在灯笼上的谜语。这是了解中国文化的一种有趣的方式。",
+          "words": [
+            {
+              "w": "guess",
+              "pos": "v.",
+              "zh": "猜"
+            },
+            {
+              "w": "riddle",
+              "pos": "n.",
+              "zh": "谜语"
+            },
+            {
+              "w": "culture",
+              "pos": "n.",
+              "zh": "文化"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Emma: Guessing riddles sounds fun. I'd like to have a try.",
+          "zh": "艾玛：猜谜语听起来很有趣。我想试一试。",
+          "words": [
+            {
+              "w": "have a try",
+              "pos": "phr.",
+              "zh": "试一试"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Li Hua: [[49|Of course.]] I'm sure you will have fun.",
+          "zh": "李华：当然可以。我相信你会玩得开心的。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Emma: Yeah. Actually, I guess I will be crazy about them. [[50|I can't wait.]]",
+          "zh": "艾玛：是的。实际上，我猜我会对它们着迷的。我迫不及待了。",
+          "words": [
+            {
+              "w": "actually",
+              "pos": "adv.",
+              "zh": "实际上"
+            },
+            {
+              "w": "be crazy about",
+              "pos": "phr.",
+              "zh": "对……着迷"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Li Hua: Let's go together this weekend.",
+          "zh": "李华：我们这个周末一起去吧。",
+          "words": []
+        }
       ]
     },
     {
@@ -3218,16 +3348,6 @@ window.JINAN_PAPERS.push({
         "Years later, when I was kept out of the family Thanksgiving, he refused to ____61____ without me. Instead, we had dinner—just the ____62____ of us.",
         "My big brother had become my protector and friend. But after our off-roading accident, I found he was ____63____—vulnerable (脆弱的) and unprotected. \"Are you okay? Are you bleeding?\" I ____64____ him.",
         "Getting back upright, I realized I was his protector now. We both smiled. Without him, my life would be different. It was my ____65____ to protect him. Thankfully, we had let each other in."
-      ],
-      "passageZh": [
-        "“你还好吗？”当我们头朝下倒挂在车里时，哥哥马修从驾驶座上问我。在加利福尼亚越野驾驶已经成为我们的传统。坐在车里穿行在沙丘之间时，我感到血液涌上头顶。还是个小女孩时，我就很喜欢哥哥，常常想我们之间是否能拥有像他和别的男孩之间那样的友谊。",
-        "当马修听说自己要有一个小弟弟时，他兴奋极了。但出乎所有人意料，“是个女孩！”他很失望。",
-        "从我会走路起，他就是我的一切。可对他来说，我却是个麻烦。尽管如此，我依然等待着他走出自己孤独的那些时刻。",
-        "得知我想念他后，马修出乎意料地邀请我去大学看望他。",
-        "在他的宿舍里，他递给我一杯饮料。我们的聊天方式很简单——不需要太多言语。他懂得我的痛苦、我的努力，成了我坚实的依靠。",
-        "多年后，当我被排斥在家庭感恩节聚餐之外时，没有我他拒绝参加。相反，我们俩一起吃了晚饭——就我们两个人。",
-        "我的大哥哥已经成了我的保护者和朋友。但在那次越野事故之后，我发现他变得不一样了——脆弱而无助。“你还好吗？流血了吗？”我赶紧查看他的情况。",
-        "重新扶正坐直后，我意识到现在轮到我做他的保护者了。我们相视一笑。没有他，我的人生将截然不同。现在轮到我保护他了。值得庆幸的是，我们早已向彼此敞开了心扉。"
       ],
       "handout": {
         "title": "完形填空专题讲义 · 兄妹亲情成长记叙文“倒叙结构 + 情感递进 + 固定句型”",
@@ -4130,12 +4250,6 @@ window.JINAN_PAPERS.push({
         "\"___69___ I think I do,\" Nova said, \"when you're at school, I count the minutes. That's loneliness, isn't it?\" Tom stopped working and looked at Nova. This was new. His robot was supposed to clean rooms and do homework, not talk about ___70___ (feeling). \"Maybe you're broken,\" Tom said, checking Nova's body parts. \"Maybe I ___71___ (become) more than a machine,\" Nova replied and his voice ___72___ (sound) soft. \"Can you teach me about friendship?\"",
         "Tom thought for a moment. He had never taught a robot about friendship before. \"Okay,\" he said, \"Friends share things. They help each other and spend time together.\" Nova's eyes were lit up. \"Can we start now?\" Tom looked at Nova's hopeful face and smiled. \"Okay. Let's start with sharing ice-cream. That's what friends do.\" He went to the kitchen ___73___ (get) two ice-creams. He handed one to Nova. Nova held the ice-cream ___74___ (careful). \"Thank you, Tom. This makes me feel...happy.\"",
         "As they sat together, Tom realized Nova wasn't just ___75___ machine anymore. He was becoming something much more special — a true friend."
-      ],
-      "passageZh": [
-        "汤姆正在自己的小卧室里修理他的机器人诺瓦。午后的阳光透过窗户照进来，把诺瓦的金属身体照得闪闪发亮。突然，诺瓦蓝色的眼睛眨了眨，问道：“你曾经感到……孤独吗？”汤姆非常惊讶，手里的工具都掉在了地上。“孤独？机器人不会感到孤独的。”他一边说着，一边捡起工具。",
-        "“但我觉得我会的，”诺瓦说，“你去上学的时候，我一分钟一分钟地数着时间。那就是孤独，不是吗？”汤姆停下手里的活儿看着诺瓦。这还是头一回。他的机器人本该负责打扫房间和辅导作业，而不是谈论情感。“也许你出故障了。”汤姆一边检查诺瓦的身体部件一边说。“也许我正在变得不只是一台机器，”诺瓦答道，声音听起来很轻柔，“你能教我什么是友谊吗？”",
-        "汤姆思索了片刻，他以前从未教过机器人什么是友谊。“好吧，”他说，“朋友会分享东西，互相帮助，还会共度时光。”诺瓦的眼睛亮了起来：“我们现在就能开始吗？”汤姆看着诺瓦满怀期待的脸庞笑了：“好，那我们从分享冰淇淋开始吧，朋友都是这么做的。”他走进厨房拿了两个冰淇淋，递给诺瓦一个。诺瓦小心翼翼地捧着冰淇淋说：“谢谢你，汤姆。这让我觉得……很快乐。”",
-        "当他们并肩坐在一起时，汤姆意识到诺瓦不再仅仅是一台机器，他正在变成更加特别的存在——一位真正的朋友。"
       ],
       "handout": {
         "title": "阅读填空专题讲义 · 科幻温情故事“无提示词三空 + 词性变形 + 语境时态呼应”",

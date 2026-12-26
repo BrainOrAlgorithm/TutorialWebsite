@@ -954,8 +954,8 @@ window.JINAN_PAPERS.push({
       "passageTitle": "C · Chinese Calligraphy in Modern Life",
       "passage": [
         "Before losing herself in the enjoyment of writing Chinese calligraphy(书法) for hours, Ma Huiyan makes a pot of tea using a beautiful tea set. She says it's the perfect way to relax after a busy week. In today's fast-paced world, a growing number of Chinese are turning to calligraphy as a way to quiet the mind. Ma Huiyan, a 32-year-old office worker in Shanghai, rediscovered her childhood love for this art. Though she also enjoys playing the violin or painting, calligraphy is where she finds spiritual peace. \"Focusing on every stroke(笔画) clears my mind. Finishing a piece gives me great pride,\" she says. Sometimes, when she completes a piece, she shares it on Douyin and tons of viewers post their works following the video and exchange opinions on how their works look.",
-        "At a time when people use a computer keyboard for writing, the ancient Chinese art of writing with a history of several thousand years still leaves a lasting mark on people's lives, according to Fang Jianxun, a calligraphy researcher. He opened a calligraphy course at the university in 2019. \"<u>Writing calligraphy is not for practical use.</u> The movements of the brush on paper are like a dance performance. The process includes a perfect match of one's hands and mind. It's a highbrow(高雅的) form of enjoying life in modern society,\" says Fang. He points out people can learn calligraphy at any age, as opposite to the opinion that calligraphy must be learned from childhood.",
-        "For Zhou Jinsheng, writing calligraphy is more like sports activity. The 75-year-old has been writing on the ground with a brush in parks for 10 years. He needs just a 1-meter-long brush and water. When the weather is good, he goes to a park and writes on the ground. \"Writing on the ground is very environmentally friendly. It requires the balance of my body and mind. Every time I finish my practice, I feel like finishing a set of tai chi exercises,\" says Zhou.",
+        "At a time when people use a computer keyboard for writing, the ancient Chinese art of writing with a history of several thousand years still leaves a lasting mark on people's lives, according to Fang Jianxun, a calligraphy researcher. He opened a calligraphy course at the university in 2019. \"<u>Writing calligraphy is not for practical use.</u> The movements of the brush on paper are like a dance performance. The process includes a perfect match of one's hands and mind. It's a highbrow(高雅的) form of enjoying life in modern society,\" says Fang. He points out people can learn calligraphy at any age, as opposed to the opinion that calligraphy must be learned from childhood.",
+        "For Zhou Jinsheng, writing calligraphy is more like a sports activity. The 75-year-old has been writing on the ground with a brush in parks for 10 years. He needs just a 1-meter-long brush and water. When the weather is good, he goes to a park and writes on the ground. \"Writing on the ground is very environmentally friendly. It requires the balance of my body and mind. Every time I finish my practice, I feel like finishing a set of tai chi exercises,\" says Zhou.",
         "Calligraphy's timeless charm remains strong even in the modern age. As Fang says, \"When most people type on keyboards, this ancient art helps modern hearts find peace.\""
       ],
       "questions": [
@@ -1108,9 +1108,9 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "写作意图 · 类比手法的作用（like sports activity / feel like tai chi）",
-          "analysis": "定位第三段首句“For Zhou Jinsheng, writing calligraphy is more like sports activity.”及末两句“It requires the balance of my body and mind. Every time I finish my practice, I feel like finishing a set of tai chi exercises”。周金生把地书比作体育运动，提到太极拳是为了说明两者在“需要身心平衡”这一点上的相似之处（To show the similarity），选 D。",
+          "analysis": "定位第三段首句“For Zhou Jinsheng, writing calligraphy is more like a sports activity.”及末两句“It requires the balance of my body and mind. Every time I finish my practice, I feel like finishing a set of tai chi exercises”。周金生把地书比作体育运动，提到太极拳是为了说明两者在“需要身心平衡”这一点上的相似之处（To show the similarity），选 D。",
           "handout": {
-            "core": "more like sports activity + feel like finishing a set of tai chi exercises → 说明相似之处（选 D）。",
+            "core": "more like a sports activity + feel like finishing a set of tai chi exercises → 说明相似之处（选 D）。",
             "trap": "B 项 compare the differences（比较差异）与原文 feel like（感觉像）恰好相反。",
             "vocab": [
               "balance n. 平衡",
@@ -1402,7 +1402,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "He points out people can learn calligraphy at any age, as opposite to the opinion that calligraphy must be learned from childhood.",
+          "en": "He points out people can learn calligraphy at any age, as opposed to the opinion that calligraphy must be learned from childhood.",
           "zh": "他指出，人们在任何年龄都可以学书法，这与“书法必须从小学习”的观点相反。",
           "words": [
             {
@@ -1419,7 +1419,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "For Zhou Jinsheng, writing calligraphy is more like sports activity.",
+          "en": "For Zhou Jinsheng, writing calligraphy is more like a sports activity.",
           "zh": "对周金生来说，写书法更像是一项体育活动。",
           "words": [
             {
@@ -1562,13 +1562,13 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "D",
-              "text": "People can not avoid ads in everyday lives."
+              "text": "People cannot avoid ads in everyday lives."
             }
           ],
           "answer": "D",
           "score": 2,
           "knowledgePoint": "细节理解 · 段落信息概括（there's no escape anywhere）",
-          "analysis": "定位第一段末句“It's everywhere you go—in newspapers and magazines, on TV, on radio, in cinemas, on websites...there's no escape anywhere.”，广告无处不在、无处可逃，即人们在日常生活中无法避开广告（People can not avoid ads in everyday lives），选 D。A、B、C 三项均未在第一段提及。",
+          "analysis": "定位第一段末句“It's everywhere you go—in newspapers and magazines, on TV, on radio, in cinemas, on websites...there's no escape anywhere.”，广告无处不在、无处可逃，即人们在日常生活中无法避开广告（People cannot avoid ads in everyday lives），选 D。A、B、C 三项均未在第一段提及。",
           "handout": {
             "core": "everywhere you go ... there's no escape anywhere → 日常生活中无法避开广告（选 D）。",
             "trap": "第一段只说无论企业大小都要打广告，并没有说广告帮企业变大（A）或某些企业更需要广告（B）。",

@@ -836,7 +836,6 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "Hurry Slows You Down（欲速则不达）",
       "passage": "A man made his living by collecting coconuts (椰子). By the end of the day, his wagon (马车) was filled with coconuts. He decided to go to his friend's home. He wished he could arrive there before darkness fell.\n\nHe saw an old man along the road and stopped to ask for directions.\n\n\"Hi, old man,\" he said, \"It's late and I must get home soon. How long will it take me to get to Carson from here?\"\n\nThe old man answered, \"If you go slowly, it will take only a short time. But if you go quickly, it will take a long time and you will not get there until late at night.\"\n\n\"What a funny answer!\" the man thought. He didn't listen to the old man. He hit his horse to make it run as fast as possible. But soon, some coconuts began to fall from the wagon. Each time, the man had to get off to pick them up. The faster his horse ran, the more coconuts fell, and the more times he had to pick them up. When he finally got to his friend's home, it was already midnight.\n\nAs the old man said, he should go slowly and it would take only a short time.",
-      "passageZh": "一名男子靠采摘椰子谋生。一天结束时，他的马车装满了椰子。他决定去朋友家，希望能赶在天黑之前到达。\n\n他在路边看到一位老人，便停下来问路。\n\n“喂，老人家，”他说，“天色已晚，我得赶紧赶路。从这儿到卡森要多久？”\n\n老人答道：“如果你慢慢走，只需很短的时间；但如果你走得太快，就会花很长时间，直到深夜才能到达。”\n\n“真是个好笑的回答！”男子心里想。他没听老人的话，抽打马匹让它尽可能快地奔跑。可没过多久，一些椰子就开始从马车上滚落。每次掉落，男子都不得不下车去捡。马跑得越快，掉下的椰子就越多，他停车捡拾的次数也越多。当他终于到达朋友家时，已经是午夜了。\n\n正如老人所言，他本该慢慢赶路，那样只需很短的时间就能到达。",
       "translation": [
         {
           "para": 1,
@@ -1277,7 +1276,6 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "Top 3 China Tours From China Highlights Travel",
       "passage": "Are you thinking about traveling to China but worrying about the plans? Come to us! Tours below may give an idea to experience China better.\n\n**Top 3 China Tours From China Highlights Travel**\n\n| Tour | Highlights | Reviews |\n| --- | --- | --- |\n| **China Discovery** | • 11-day family tour in China.<br>• Spend time with your kids in a fun way. | **Alexandra**<br>Everything is amazing from booking to the trip. Marco is the best guide and he offers great service which makes our trip the best experience. I am happy that my kids could feel the beauty of China. |\n| **Classic Wonders** | • 3-week China tour of Silk Road.<br>• Visit cities and places of Silk Road. | **Catherine**<br>My husband and I had an unforgettable time with Helen as our guide. Silk Road is amazing and China is a magical land. This tour helps me learn more history of China. We'll be back! |\n| **Panda Time** | • 5-day Chengdu tour.<br>• Get close to pandas and feed them. | **Megan**<br>I am crazy about pandas. This tour helps me know pandas better and I love China. The tour was planned well. I had a good experience. |\n\nWe also have Natural Wonders, A Taste of China and many other tours for you.\nTo know more China tours, click on https://www.chinahighlights.com/\nStart your China tour now and we'll help you make it the best one!",
-      "passageZh": "你正在考虑来中国旅游，却为规划行程发愁吗？来找我们吧！以下线路或许能为你提供更好体验中国的灵感。\n\n**桂林华程（China Highlights Travel）精选中国游前三强**\n- **中国探索之旅（China Discovery）**：11 天中国亲子游；以有趣的方式陪伴孩子共度时光。｜**Alexandra 评价**：从预订到出行一切都非常棒。导游 Marco 是最优秀的，他提供的一流服务让我们的旅程成为最棒的体验。我很高兴孩子们能感受到中国的美丽。\n- **经典奇观之旅（Classic Wonders）**：3 周中国丝绸之路游；探访丝绸之路沿线的城市与名胜。｜**Catherine 评价**：我和丈夫在导游 Helen 的陪伴下度过了难忘的时光。丝绸之路美极了，中国是一片神奇的土地。这次旅行帮我了解了更多中国历史。我们还会再来！\n- **熊猫时光之旅（Panda Time）**：5 天成都游；近距离接触大熊猫并亲手喂食。｜**Megan 评价**：我超爱大熊猫。这次旅行让我更了解大熊猫，我也爱上了中国。行程规划得很好，我的体验非常愉快。\n\n我们还提供自然奇观之旅（Natural Wonders）、舌尖上的中国（A Taste of China）以及更多旅游线路。\n了解更多中国游线路，请点击 https://www.chinahighlights.com/\n现在就开启你的中国之旅，我们将助你成就最棒的旅程！",
       "translation": [
         {
           "para": 1,
@@ -1661,7 +1659,6 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "Reverse Vending Machines (RVM)",
       "passage": "You are out and about, and you're thirsty. So, you go into a store to get a drink. You're not alone. Customers worldwide buy more than 1.4 trillion bottled drinks a year. But the big question is: What do you do with that bottle when you drink up? If it's not recycled properly, it will become one of billions that spread across rivers, oceans and rubbish bins.\n\nRather than dropping that container in a rubbish bin, save it for a reverse vending machine (RVM). They're showing up in parks, schools, airports and supermarkets, so they are easy to find.\n\nRVMs take used, empty bottles or cans and the user can get an award. These rewards could be subway tickets, phonecards and more. RVMs in some stores, such as 7-Eleven, offer shopping credits (积分) that can be used in that store. Another kind of RVM, the ECOCO machine, can be found in some countries. It gives credits for using in partner stores.\n\nThe first RVM, which only accepted plastic bottles, was made in Sweden in the 1950s. It was improved in the 60s to accept other recyclable materials. It was also changed to accept more than one bottle at a time.\n\nThe machine works by reading the Universal Product Code (UPC) on a received object. It then adds the UPC to a database that records the number of objects someone is recycling. Next, the containers are broken into pieces. Once the machine can't hold more containers, the containers are returned to the correct recycling companies.\n\nRVMs reduce the need for <u>raw</u> materials to make new containers. Besides, the objects are separated by machine rather than by hand. And although the machines are not huge, they hold a lot before needing to be emptied.\n\nEnjoy your drink, recycle and get something back at an RVM!",
-      "passageZh": "你正在外面逛街，觉得口渴，于是走进商店买了一瓶饮料。你并不是唯一这样做的人——全球消费者每年购买超过 1.4 万亿瓶装饮料。但关键问题是：喝完之后你会怎么处理那个瓶子？如果不妥善回收，它就会变成散布在河流、海洋和垃圾桶里的数十亿废瓶之一。\n\n与其把那个容器扔进垃圾桶，不如留着投进反向自动回收机（RVM）。它们正出现在公园、学校、机场和超市里，因此很容易找到。\n\nRVM 接收用过的空瓶或易拉罐，用户还可以获得奖励。这些奖励可能是地铁票、电话卡等。像 7-Eleven 这样的一些商店里的 RVM 会提供可在该店使用的购物积分。另一种叫 ECOCO 的 RVM 在一些国家也能见到，它提供可在合作门店使用的积分。\n\n第一台 RVM 于 20 世纪 50 年代在瑞典问世，当时只接收塑料瓶。60 年代经过改进后，它可以接收其他可回收材料，同时也升级为一次可以投入不止一个瓶子。\n\n这种机器通过读取所收物品上的通用产品条码（UPC）来工作，随后将条码加入数据库，记录某人回收的物品数量。接着，容器会被压碎成碎片。一旦机器装满，这些容器就会被送回对应的回收公司。\n\nRVM 减少了制造新容器对原材料的需求。此外，物品是由机器而非人工分拣的。而且尽管这些机器体积并不庞大，但在需要清空之前却能装下大量容器。\n\n尽情享用饮料，把空瓶投入 RVM 回收并收获回报吧！",
       "translation": [
         {
           "para": 1,
@@ -2192,7 +2189,6 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "Why Kids Dislike Broccoli and Cabbage",
       "passage": "Many kids say they don't like the taste of brassicas (芥属植物) — a group of vegetables that includes broccoli and cabbage. Now scientists think that there could be a good reason for those so-called \"picky\" eating habits of kids that drive mothers crazy.\n\nWhen chemicals in brassicas mix with some people's saliva (唾液), they give out bad-smelling smells in the mouth. The study found that the more bad-smelling smells a child's mouth produces, the more they dislike the food.\n\nBut why do some people's mouths make more of these smells than other people's mouths? To find out, the team collected saliva samples from 98 pairs of parents and children. Every person's saliva has a microbiome (菌群) in it. The researchers believe this determines how much of the gases are given out when a person eats the vegetables. Maybe our picky eaters are simply those who have the microbiome that increases smell of chemicals.\n\nThe team mixed samples of the adults' and children's saliva with powdered (研成粉的) broccoli. They found that people who were related to each other produced almost the same amounts of the smelly chemicals. Though parents and their children tended to produce similar levels, the parents didn't mind the taste of brassicas as much as their kids did. The adults may have gotten used to it over time.\n\nExperts suggest many food dislikes can be overcome with repeated exposure. This means a picky eater may come to enjoy food they avoid if they try it enough times. Say your child hates cabbage — if you offer them cabbage enough times, in different forms, they may come to enjoy it in the end.\n\nWhat's more, children learn by observation. If they see you eating a balanced mix of healthy foods, they'll be more likely to follow. However, watching you eating lots of soda, snack foods, and dessert will make them wonder why they can't do the same.",
-      "passageZh": "许多孩子说他们不喜欢芥属植物（如西兰花和卷心菜）的味道。如今，科学家认为，那些令妈妈们抓狂的所谓孩子“挑食”习惯，背后可能自有道理。\n\n当芥属植物中的化学物质与某些人的唾液混合时，会在口腔中释放出难闻的气味。研究发现，孩子口腔中产生的难闻气味越多，他们就越讨厌这种食物。\n\n可为什么有些人的口腔比其他人产生更多这类气味呢？为了弄清原因，研究团队采集了 98 对父母和孩子的唾液样本。每个人的唾液里都含有菌群。研究人员认为，正是这种菌群决定了一个人在吃这类蔬菜时会释放多少气体。或许那些挑食的孩子，只是恰巧拥有会增强化学物质气味的口腔菌群罢了。\n\n研究团队将成人和孩子的唾液样本与研成粉的西兰花混合。他们发现，有血缘关系的人产生的难闻化学物质含量几乎相同。尽管父母和孩子往往产生相近水平的气味，但父母并不像孩子那样介意芥属植物的味道——成年人可能随着时间推移已经习惯了。\n\n专家建议，许多饮食厌恶都可以通过反复接触来克服。这意味着，如果让挑食的孩子尝试足够多次，他们可能会渐渐喜欢上原本排斥的食物。比方说你的孩子讨厌卷心菜——如果你以不同形式足够多次地提供给他们，他们最终或许会爱上它。\n\n此外，孩子会通过观察来学习。如果他们看到你均衡摄入健康食物，就更有可能效仿。相反，如果他们看着你常喝大量汽水、吃零食和甜点，就会疑惑为什么自己不能这样做。",
       "translation": [
         {
           "para": 1,
@@ -2709,8 +2705,7 @@ window.JINAN_PAPERS.push({
       "subtitle": "共 5 小题，每小题 2 分，满分 10 分。从短文后的七个选项中选出五个能填入空白处的最佳选项（有两项多余）。介绍音乐公路的发声原理、1995 年丹麦首创历史及中国、匈牙利、印度尼西亚等国音乐公路的独特魅力与安全价值。",
       "type": "gap75",
       "passageTitle": "Musical Roads Around the World",
-      "passage": "Many people love to listen to music while driving. Thanks to the musical roads around the world, drivers now don't need to turn the radio on. ____41____\n\nA musical road can create music when a car's tires go over grooves (凹槽) on the road. To produce beautiful music, drivers must pass over the grooves at a certain speed. Signs often tell drivers the right speed.\n\n____42____ Since the mid-1990s, musical roads have appeared in many different countries. ____43____ To warn drivers to the incoming music, all the roads are marked by colored musical notes that are painted on these roads. Drivers can decide whether to go over the grooves or not because they are set on the side of the road.\n\nIn Hungary, there is a musical road in honor of one of the country's most popular musical performers — Laszlo Bodi. Bodi was the lead singer for the band. ____44____ Sadly, Bodi passed away in 2013. But people still remember him as there's a road where drivers can hear 30 seconds of the song \"Road 67\".\n\n____45____ In Indonesia, a road plays the first six notes of \"Happy Birthday\". The fifth note is a little out of tune, though. This \"mistake\" keeps drivers awake, and it has reduced the number of traffic accidents. Such is the power of music and musical roads.",
-      "passageZh": "许多人喜欢开车时听音乐。多亏世界各地的音乐公路，司机如今不用打开收音机，【41】但在公路旅行中依然能享受音乐。\n\n当汽车轮胎压过路面上的凹槽时，音乐公路就能奏出乐声。为了发出动听的音乐，司机必须以特定速度驶过凹槽，路标通常会提示正确的车速。\n\n【42】第一条音乐公路于 1995 年诞生于丹麦的于灵。自 20 世纪 90 年代中期以来，音乐公路已出现在许多不同的国家。【43】例如，在中国全国各地就有许多音乐公路。为了提醒司机前方即将响起音乐，所有这些公路都在路面上画上了彩色音符标记。由于凹槽设在道路一侧，司机可以自行决定是否压过去。\n\n在匈牙利，有一条音乐公路是为了纪念该国最受欢迎的音乐人之一——拉斯洛·博迪。博迪是这支乐队的主唱。【44】这支乐队成立于 1990 年，是匈牙利最知名的乐团之一，至今依然活跃。令人惋惜的是，博迪于 2013 年去世。但人们仍然怀念他，因为有一条公路能让司机听到《67 号公路》这首歌的 30 秒旋律。\n\n【45】音乐公路同样有助于保障司机的安全。在印度尼西亚，有一条公路会奏响《生日快乐》的前六个音符，不过第五个音符微微跑调。正是这个“小失误”让司机保持清醒，从而减少了交通事故的数量。这就是音乐和音乐公路的力量。",
+      "passage": "Many people love to listen to music while driving. Thanks to the musical roads around the world, drivers now don't need to turn the radio on. ____41____\n\nA musical road can create music when a car's tires go over grooves (凹槽) on the road. To produce beautiful music, drivers must pass over the grooves at a certain speed. Signs often tell drivers the right speed.\n\n____42____ Since the mid-1990s, musical roads have appeared in many different countries. ____43____ To warn drivers of the incoming music, all the roads are marked by colored musical notes that are painted on these roads. Drivers can decide whether to go over the grooves or not because they are set on the side of the road.\n\nIn Hungary, there is a musical road in honor of one of the country's most popular musical performers — Laszlo Bodi. Bodi was the lead singer for the band. ____44____ Sadly, Bodi passed away in 2013. But people still remember him as there's a road where drivers can hear 30 seconds of the song \"Road 67\".\n\n____45____ In Indonesia, a road plays the first six notes of \"Happy Birthday\". The fifth note is a little out of tune, though. This \"mistake\" keeps drivers awake, and it has reduced the number of traffic accidents. Such is the power of music and musical roads.",
       "sharedOptions": [
         {
           "key": "A",
@@ -2845,7 +2840,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "To warn drivers to the incoming music, all the roads are marked by colored musical notes that are painted on these roads.",
+          "en": "To warn drivers of the incoming music, all the roads are marked by colored musical notes that are painted on these roads.",
           "zh": "为了提醒司机即将到来的音乐，所有这些公路都通过画在路面上的彩色音符来标记。",
           "words": [
             {
@@ -3236,7 +3231,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共 5 小题，每小题 1 分，满分 5 分。阅读两人的日常对话，从每题所给 A、B、C、D 四个选项中选出最佳答案补全对话。",
       "type": "mcq",
       "passage": "A: I'm always feeling tired these days, Jane. I am so worried.\nB: You have spent all your time on your study. ____46____\nA: I agree. Do you have any advice?\nB: ____47____ But I don't know what movies are on now.\nA: Let me see. I'm afraid there are not any good movies recently.\nB: OK. ____48____\nA: I like to go out and see something different.\nB: Let's go to the new museum. My dad told me it's big and modern, and there are lots of high-tech products on show.\nA: ____49____ I'm interested in science and technology.\nB: We can go and see now, but we may get home late. ____50____\nA: You are right, my friend.\nB: Then let's give them a call right now.",
-      "passageZh": "A：简，我这几天总是觉得很累，我好担心。\nB：你把所有时间都花在学习上了。【46】你需要放松一下。\nA：我同意。你有什么建议吗？\nB：【47】去看电影怎么样？不过我不知道现在正在上映什么电影。\nA：我看看。恐怕最近没什么好电影。\nB：好吧。【48】你喜欢什么？\nA：我喜欢出去看看不一样的东西。\nB：咱们去新博物馆吧。我爸爸说它又大又现代，而且展出了很多高科技产品。\nA：【49】听起来太棒了。我对科学技术很感兴趣。\nB：咱们现在就可以去看看，不过回家可能会晚。【50】我们最好先告诉父母。\nA：你说得对，我的朋友。\nB：那咱们现在就给他们打个电话吧。",
       "handout": {
         "title": "补全对话精讲 · 上下文问答呼应、提议句型与代词指代",
         "corePoints": [
@@ -3465,6 +3459,174 @@ window.JINAN_PAPERS.push({
             "D": "我们最好先告诉父母。"
           }
         }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "en": "A: I'm always feeling tired these days, Jane. I am so worried.",
+          "zh": "A：这些天我总是感到疲惫，简。我很担心。",
+          "words": [
+            {
+              "w": "these days",
+              "pos": "phr.",
+              "zh": "这些天"
+            },
+            {
+              "w": "worried",
+              "pos": "adj.",
+              "zh": "担心的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "B: You have spent all your time on your study. [[46|You need to relax.]]",
+          "zh": "B：你把你所有的时间都花在了学习上。你需要放松一下。",
+          "words": [
+            {
+              "w": "spend time on",
+              "pos": "phr.",
+              "zh": "把时间花在……上"
+            },
+            {
+              "w": "relax",
+              "pos": "v.",
+              "zh": "放松"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: I agree. Do you have any advice?",
+          "zh": "A：我同意。你有什么建议吗？",
+          "words": [
+            {
+              "w": "agree",
+              "pos": "v.",
+              "zh": "同意"
+            },
+            {
+              "w": "advice",
+              "pos": "n.",
+              "zh": "建议（不可数）"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "B: [[47|How about going to the cinema?]] But I don't know what movies are on now.",
+          "zh": "B：去电影院看电影怎么样？但我不知道现在正在上映什么电影。",
+          "words": [
+            {
+              "w": "be on",
+              "pos": "phr.",
+              "zh": "（电影）正在上映"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: Let me see. I'm afraid there are not any good movies recently.",
+          "zh": "A：让我看看。恐怕最近没有什么好电影。",
+          "words": [
+            {
+              "w": "recently",
+              "pos": "adv.",
+              "zh": "最近"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "B: OK. [[48|What do you like?]]",
+          "zh": "B：好的。你喜欢什么？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "A: I like to go out and see something different.",
+          "zh": "A：我喜欢出去看看不一样的东西。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "B: Let's go to the new museum. My dad told me it's big and modern, and there are lots of high-tech products on show.",
+          "zh": "B：我们去那家新的博物馆吧。我爸爸告诉我，它又大又现代，而且有许多高科技产品正在展出。",
+          "words": [
+            {
+              "w": "modern",
+              "pos": "adj.",
+              "zh": "现代的"
+            },
+            {
+              "w": "high-tech",
+              "pos": "adj.",
+              "zh": "高科技的"
+            },
+            {
+              "w": "product",
+              "pos": "n.",
+              "zh": "产品"
+            },
+            {
+              "w": "on show",
+              "pos": "phr.",
+              "zh": "展出"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: [[49|That sounds great.]] I'm interested in science and technology.",
+          "zh": "A：听起来太棒了。我对科学技术感兴趣。",
+          "words": [
+            {
+              "w": "be interested in",
+              "pos": "phr.",
+              "zh": "对……感兴趣"
+            },
+            {
+              "w": "technology",
+              "pos": "n.",
+              "zh": "技术"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "B: We can go and see now, but we may get home late. [[50|We'd better tell our parents first.]]",
+          "zh": "B：我们现在就可以去看，但我们可能会很晚到家。我们最好先告诉父母。",
+          "words": [
+            {
+              "w": "had better do sth.",
+              "pos": "phr.",
+              "zh": "最好做某事"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: You are right, my friend.",
+          "zh": "A：你说得对，我的朋友。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "B: Then let's give them a call right now.",
+          "zh": "B：那我们现在就给他们打个电话吧。",
+          "words": [
+            {
+              "w": "give sb. a call",
+              "pos": "phr.",
+              "zh": "给某人打电话"
+            },
+            {
+              "w": "right now",
+              "pos": "phr.",
+              "zh": "现在；立刻"
+            }
+          ]
+        }
       ]
     },
     {
@@ -3474,7 +3636,6 @@ window.JINAN_PAPERS.push({
       "type": "cloze",
       "passageTitle": "Random Acts of Flowers",
       "passage": "Nothing seems to brighten up a room faster than ____51____. While bringing a touch of nature inside, fresh flowers make a room look and smell better. Perhaps that's ____52____ people who are in the hospital rooms like them so much.\n\nLarsen Jay ____53____ this for himself. After falling from a building in 2007, Jay was in hospital for weeks. He faced many surgeries and began losing ____54____. Jay's friends and family members came and sent fresh flowers each day and something ____55____ happened. Jay's mood began to improve, and he looked forward to the future ____56____ growing hope.\n\nHe soon realized that others around him weren't receiving the same kind of ____57____. This drove him to go from room to room, giving ____58____ his flowers every day. The results were ____59____! He found that people's sadness quickly turned to happiness.\n\nAfter leaving the ____60____, Jay couldn't forget the power of his flowers. Six months later, he came up with the idea for Random Acts of Flowers.\n\nRandom Acts of Flowers accepts used flowers, often from weddings. The flowers are ____61____ and given to people in hospitals. In their first year, they ____62____ served fewer than 100 people. But by 2018 they had given out close to 300,000 bouquets.\n\nA study found that a patient with flowers had a shorter hospital ____63____ and a lower level of pain. Time in hospitals is hard. But ____64____ like Random Acts of Flowers are making a difference. They use flowers to spread ____65____.",
-      "passageZh": "没有什么能比【51】鲜花更快地点亮一个房间了。鲜花在将一丝自然气息带入室内的同时，也让房间更赏心悦目、香气宜人。也许这就是【52】为什么住院的人们如此喜爱鲜花。\n\n拉森·杰伊亲身【53】经历了这一切。2007 年从建筑物坠落后，杰伊住院数周。他面临多次手术，开始失去【54】希望。杰伊的亲朋好友每天前来看望并送来鲜花，【55】奇妙美好的事情发生了。杰伊的心情开始好转，他怀着日益增长的希望【56】满怀期待地展望未来。\n\n他很快意识到，身边其他病友并没有得到同样的【57】关爱与支持。这驱使他每天一间病房接一间病房地走，将自己的鲜花【58】赠送出去。效果【59】令人惊叹！他发现人们的悲伤迅速化为了喜悦。\n\n离开【60】医院后，杰伊无法忘怀鲜花的力量。六个月后，他萌生了创办“随手送花”（Random Acts of Flowers）的想法。\n\n“随手送花”回收用过的鲜花，通常来自婚礼现场。这些鲜花经过【61】再利用，被送到住院病人手中。第一年，他们【62】只服务了不到 100 人。但到 2018 年，他们已经送出了近 30 万束鲜花。\n\n一项研究发现，身边有鲜花陪伴的患者住院【63】停留时间更短，疼痛感也更轻。住院的日子很艰难，但像“随手送花”这样的【64】公益团体正在带来改变。他们用鲜花传递【65】善意。",
       "translation": [
         {
           "para": 1,
@@ -4385,7 +4546,6 @@ window.JINAN_PAPERS.push({
       "type": "fill",
       "passageTitle": "A Close Encounter with a Polar Bear at the North Pole",
       "passage": "Back in 2001, Ben and I (66)______ (travel) to the North Pole. One morning we'd just taken down our tent and started skiing. Soon I got a strange feeling that something was (67)______ us. I stopped, looked back and saw a polar bear. It (68)______ (walk) towards us!\n\nBen and I planned (69)______ (stay) where we were and frighten it away. Ben had a gun that we'd bought in Russia. He raised the gun and fired into the air. However, it didn't work. I thought hopelessly, \"We will (70)______ (eat).\"\n\nBen tried over and over again. Bang! The gun suddenly went off in the air. There was a big cloud of smoke that I thought surprised Ben and (71)______ (I) more than it surprised the bear. The animal looked up, looked down, turned around and walked off. Ben turned round and said, \"Quick, get the camera and take (72)______ (photo),\" and that was when suddenly I felt really (73)______ (scare). I couldn't even open the zipper on our bag.\n\nThat was the morning of the (74)______ (two) day of this journey. We were there for two months—fifty-nine days, (75)______ we never saw another bear that close.",
-      "passageZh": "早在 2001 年，本和我前往北极旅行。一天早上，我们刚收起帐篷开始滑雪。很快，我有一种奇怪的感觉，似乎有什么东西就在我们身后。我停下来回头一看，发现了一只北极熊——它正朝我们走来！\n\n本和我打算待在原地并把它吓跑。本有一支我们在俄罗斯买的枪。他举起枪朝空中开火，然而没有响。我绝望地想：“我们要被吃掉了。”\n\n本一次又一次地尝试。砰！枪突然朝空中打响了。腾起一大团烟雾，我觉得这团烟把本和我自己吓得比那只熊还要厉害。那只动物抬头看看、低头瞧瞧，转身走开了。本转过身说：“快，拿相机拍照片！”就在那一刻，我突然感到非常害怕，甚至连背包的拉链都拉不开。\n\n那是这趟旅程第二天的早晨。我们在那里待了两个月——整整五十九天，但我们再也没有如此近距离地见过另一只北极熊。",
       "translation": [
         {
           "para": 1,

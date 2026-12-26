@@ -2394,7 +2394,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "Cloze · Hello from an Apple",
       "passage": [
         "Hello, everyone! Do you know ____51____ I am? Ha-ha, an apple! Are you right?",
-        "I have a red face and green leaves. I'm a kind of sweet ____52____. You can find me grow in many places of the world, but I can't ____53____ well in very hot places or very cold places.",
+        "I have a red face and green leaves. I'm a kind of sweet ____52____. You can find me growing in many places of the world, but I can't ____53____ well in very hot places or very cold places.",
         "I have ____54____ cousins. They are the ____55____ and the bananas. I am rounder than a pear. But a banana is longer than me. I am very delicious, ____56____ people all over the world like to eat me. They can usually eat me after ____57____ me. They can ____58____ me to make all kinds of food, too. Sometimes they put me in cans (罐子) to sell me ____59____ other places of the world. If you want to eat me, you can ____60____ me everywhere.",
         "As an old saying goes, “An apple a day keeps the doctor away.” I can also help you become ____61____. I have many vitamins (维生素) inside. They are ____62____ for you. Don't you think I'm great? I really hope to keep you happy and healthy. So don't forget to eat ____63____ every day.",
         "But I also need your ____64____. If you want to make me better, you must ____65____ me well. Thank you for your love. I hope we can be friends forever!"
@@ -2443,7 +2443,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "You can find me grow in many places of the world, but I can't [[53|grow]] well in very hot places or very cold places.",
+          "en": "You can find me growing in many places of the world, but I can't [[53|grow]] well in very hot places or very cold places.",
           "zh": "你可以发现我在世界上的许多地方生长，但我在非常炎热或非常寒冷的地方无法长好。",
           "words": [
             {
@@ -2737,10 +2737,10 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "动词辨析 · 同句原词复现（grow）",
-          "keyPoint": "前半句出现 find me grow，but 转折后复现 grow well",
+          "keyPoint": "前半句出现 find me growing，but 转折后复现 grow well",
           "analysis": "同句前半部分刚出现原词：“You can find me **grow** in many places of the world”，后半句由 but 转折说明生长气候限制：“but I can't **grow** well in very hot places or very cold places.”（但在极热或极冷的地方我长不好）。原词复现锁定 A。答案：A。",
           "handout": {
-            "core": "前半句 find me grow → 后半句转折 can't grow well（A）。",
+            "core": "前半句 find me growing → 后半句转折 can't grow well（A）。",
             "trap": "无。",
             "vocab": [
               "grow v. 生长",

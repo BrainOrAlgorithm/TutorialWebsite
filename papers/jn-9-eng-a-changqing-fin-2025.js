@@ -829,11 +829,6 @@ window.JINAN_PAPERS.push({
         "<b>Time | Class | Coach</b>\n- <b>08:00—09:30</b> | Kids Beginner | Coach: Dolly Finn\n- <b>10:30—12:00</b> | Kids Mid-level | Coach: Greg Wale\n- <b>13:00—14:30</b> | Adults (成人) High level | Coach: Cee Tuttle\n- <b>15:00—16:30</b> | Kids Mid-level | Coach: Manny Tee\n- <b>17:00—18:30</b> | Kids High level | Coach: Otto Puss",
         "<b>Rules & Notice</b>\n- Students must sign up (报名) for classes at least a week in advance (提前)\n- Students should prepare all the things needed for class.\n- Any student without the right skills for the level may be asked to change to another level.\n- Any student not able to make the class must tell the school at least a day before the class.\n- Lockers (寄存柜) are provided, but students should prepare their own locks."
       ],
-      "passageZh": [
-        "鲨鱼游泳学校\n周末课程时间表",
-        "时间｜课程级别｜教练\n- 08:00—09:30｜儿童初级班｜Dolly Finn\n- 10:30—12:00｜儿童中级班｜Greg Wale\n- 13:00—14:30｜成人高级班｜Cee Tuttle\n- 15:00—16:30｜儿童中级班｜Manny Tee\n- 17:00—18:30｜儿童高级班｜Otto Puss",
-        "报名与上课须知\n- 学员必须至少提前一周报名课程。\n- 学员应自行准备好上课所需的全部物品。\n- 若学员不具备对应级别的游泳技能，可能会被要求调整至其他级别。\n- 无法按时上课的学员必须至少提前一天告知学校。\n- 学校提供寄存柜，但学员需自备挂锁。"
-      ],
       "handout": {
         "title": "阅读理解 A 篇专题讲义 · 课程表应用文“栏位锁定 + 同义转述 + 细节排错”",
         "corePoints": [
@@ -1174,13 +1169,6 @@ window.JINAN_PAPERS.push({
         "As a native of Jiaxing city, Zhu has been affected by the Red Boat spirit since childhood and joined the CPC in 1994. Driven by the Red Boat spirit of creativity, hard work and devotion, Zhu started a massage clinic in Jiaxing in 2008. It only hired (雇佣) and trained the blind. Zhu has not only given treatment to plenty of patients over the past few years, but also taught massage skills to more than 100 blind people.",
         "Where there are difficulties, there are helping hands from Zhu. In 2008, Zhu gave 100,000 yuan to the hard-hit area of the Wenchuan earthquake. She has donated (捐赠) over five million yuan to Project Hope so far. She has treated over 4,000 servicemen freely since 1989.",
         "When Zhu was honored as the \"Touching China 2019 Person of the Year\", the award committee said, \"<u>Although the disability closed her door, Zhu opened a window of hope for others.</u>\""
-      ],
-      "passageZh": [
-        "朱丽华出生于1957年。她是一名盲人按摩治疗师，也是一名有着29年党龄的中国共产党党员。",
-        "18岁时，朱丽华因一次医疗事故失去视力。起初她一度十分消沉。但1983年，她在广播里听到了张海迪的故事。此后她重拾信心，并于1985年参加了浙江省首期盲人中医按摩培训班。经过三年培训，她开始在当地一家孤儿院工作，帮助许多脑瘫儿童改善了身体状况。",
-        "作为嘉兴本地人，朱丽华从小就深受红船精神的影响，并于1994年加入中国共产党。在“创新、奋斗、奉献”的红船精神激励下，朱丽华于2008年在嘉兴创办了一家按摩诊所，只雇佣并培训盲人员工。过去几年里，朱丽华不仅为大量患者提供了治疗，还向100多名盲人传授了按摩技能。",
-        "哪里有困难，哪里就有朱丽华伸出的援手。2008年，朱丽华向汶川地震重灾区捐款10万元。截至目前，她已向希望工程累计捐赠超过500万元。自1989年起，她还免费为4000多名军人提供过理疗服务。",
-        "当朱丽华荣获“感动中国2019年度人物”称号时，组委会颁奖词写道：“虽然残疾为她关上了一扇门，但她却为他人打开了一扇希望之窗。”"
       ],
       "handout": {
         "title": "阅读理解 B 篇专题讲义 · 人物传记类“年份推算 + 事件排序 + 隐喻句意理解”",
@@ -1607,16 +1595,10 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "C · Guest-Host Cultural Differences Between China and the West",
       "passage": [
-        "In the eyes of many foreigners, Chinese are the best hosts and the worst guests in the world. They're not really bad guests, but because the guest-host relationship in China is much different than in some western countries, it appears they are not nice guests. And western guests sometimes look rude (粗鲁的) in the eyes of Chinese guests.",
+        "In the eyes of many foreigners, Chinese are the best hosts and the worst guests in the world. They're not really bad guests, but because the guest-host relationship in China is much different than in some western countries, it appears they are not nice guests. And western guests sometimes look rude (粗鲁的) in the eyes of Chinese hosts.",
         "In China, guests are almost like gods. Whenever I enter a Chinese person's home, there is always fruit on the table for me, and someone is quick to bring me a cup of tea or water. In the west, generally the guest is not a god. Acting according to the host's way of doing things is usual behavior for a guest.",
         "My wife's mother, a very kind elderly Chinese lady, doesn't smoke. When I see some of her guests smoking in her house, as a non-smoker, I feel unhappy. Usually I want to stop them directly, but I must realize that in China, to be a good host, she must not do that. In most North American homes, if you are a guest, and the hosts are not smokers, you should not smoke in their house. At the very least, you could ask, \"Is it OK if I smoke?\" But, don't be surprised if they say, \"No, you can't smoke.\" In our culture, if you smoke in their home, you are a bad guest, but if they don't allow you to smoke in their house, they are not a rude host.",
         "Guests in China also have special habits. Some western people may not <u>adapt to</u> these habits very soon. Thankfully my wife is Chinese, so whenever we visit a Chinese family she tells me to buy them a gift. However, giving a gift to a host is not always necessary in my country. So, if you invite international guests to your home, don't be too surprised if they don't bring you a gift. In China, you probably won't need to change the guest-host relationship very much because you will probably only be the host, and Chinese are naturally very good hosts. If western hosts invite you to their house, try not to be too surprised if their style of treating you is not what you have expected."
-      ],
-      "passageZh": [
-        "在许多外国人眼中，中国人是世界上最好的主人，却也是最糟糕的客人。其实他们并非真的不礼貌，只是因为中国的宾主关系与一些西方国家截然不同，因此在外人看来显得不够合宜。而西方客人在中国主人眼中，有时也会显得有些粗鲁。",
-        "在中国，客人几乎像神明一样备受礼遇。每当我走进中国人家中，桌上总会摆好水果招待我，马上也会有人热情地端来一杯茶或水。而在西方，客人通常并非“神明”，顺从主人的生活习惯行事才是客人应有的常规礼仪。",
-        "我妻子的母亲是一位非常善良的中国老太太，她不抽烟。每当我看到有客人在她家里抽烟时，作为一名不抽烟者，我心里很不舒服。我常常想直接制止他们，但我必须明白，在中国，为了做一个好主人，她绝不能这么做。而在大多数北美家庭里，如果你来做客且主人不抽烟，你就不该在人家屋里抽烟。至少你应该先问一句：“我在这里抽烟可以吗？”但如果主人回答“不行，不能抽烟”，也别感到惊讶。在我们的文化里，在对方家里擅自抽烟就是失礼的客人；反之，主人禁止客人在家抽烟却并不算粗鲁的主人。",
-        "中国的客人在做客时也有特别的风俗习惯，一些西方人可能无法很快适应。幸好我的妻子是中国人，所以每次去中国家庭拜访，她都会提醒我买份礼物。但在我的祖国，给主人带礼物并非总是必需的。因此，如果你邀请外国朋友来家里做客，他们没带礼物时请别太惊讶。在中国，你或许不必刻意改变宾主相处方式，因为你大概率只会扮演主人的角色，而中国人天生就是极好的主人。但如果有西方主人邀请你去他们家做客，当他们的待客方式与你预期不同时，尽量不要过于惊讶。"
       ],
       "handout": {
         "title": "阅读理解 C 篇专题讲义 · 跨文化对比说明文“立场区分 + 词义猜测 + 态度主旨”",
@@ -1878,7 +1860,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "And western guests sometimes look rude (粗鲁的) in the eyes of Chinese guests.",
+          "en": "And western guests sometimes look rude (粗鲁的) in the eyes of Chinese hosts.",
           "zh": "而西方客人在中国主人眼中，有时也会显得有些粗鲁。",
           "words": [
             {
@@ -2038,12 +2020,6 @@ window.JINAN_PAPERS.push({
         "Triangles are useful in our daily life. For example, we use lots of triangles when we build bridges. People and cars go across the bridge. The bridge carries a lot of weight. They are also useful for heavy buildings. Think about the Eiffel Tower in France, standing at 324 meters tall. What shape do you see there? Yes! You see triangles. Why do people use triangles to build heavy and tall buildings? It's not an accident. Each of the three sides supports the other two, so a triangle will not change shape unless its sides are broken. A triangle can bear weight and is not easy to change, so it can hold a lot of weight. It can keep its shape over time and give support to these buildings to stay standing for years to come.",
         "Are triangles always useful? If there is a big earthquake, what do you do? Hide under a table or in the toilet? Someone says people should stay next to a tall and heavy thing. When the ceiling (天花板) falls on that thing, they will make a triangle-shaped space for people to stay in. He calls it the \"Triangle of life\". However, some scientists don't agree with him. They believe that it's difficult to know where the triangles will be, because things move during earthquakes. Also, it's not safe to stay next to heavy things. Studies show heavy things falling kills more people than ceilings do. When considering the use of triangles, we should also think about the conditions.",
         "After all, we should make good use of triangles, maybe just little things. Think about the last time you stood on a moving bus. Did you stand with your feet apart (分开)? Then, you just made yourself a triangle!"
-      ],
-      "passageZh": [
-        "你了解三角形吗？三角形是一种拥有三条直边的几何图形。我们在数学课上学过这种优美的图形。事实上，在日常生活中，我们身边能发现许多呈三角形的事物，比如三明治。",
-        "三角形在我们的日常生活中十分有用。例如，我们在建造桥梁时会用到大量三角形。行人和车辆从桥上通过，桥梁要承受巨大的重量。三角形在大型厚重建筑中同样发挥着重要作用。想想法国324米高的埃菲尔铁塔，你在上面能看到什么图形？没错，正是三角形！为什么人们用三角形来建造又重又高的建筑呢？这绝非偶然。三角形的三条边相互支撑，除非某条边折断，否则它不会发生形变。三角形既能承重又不易变形，因此能够承受很大的重量，长久保持形态稳定，支撑这些建筑矗立多年。",
-        "三角形在任何情况下都有用吗？如果发生大地震，你会怎么做？躲在桌子底下还是卫生间里？有人说人们应该待在高大沉重的物体旁边，当天花板砸落到物体上时，会形成一个三角形空间供人藏身，他称之为“生命三角”。然而，一些科学家并不同意这种说法。他们认为，由于地震发生时物体会剧烈移动，很难预判三角形空间会出现在哪里。此外，待在重物旁边也并不安全，研究表明倒塌的重物致死的人数甚至多于天花板坍塌。因此，在考虑运用三角形时，我们还必须结合具体条件来判断。",
-        "归根结底，我们应当善用三角形，哪怕只是生活中的小事。回想一下上次你站在行驶的公交车上时，是不是把双脚分开了？其实，那一刻你就把自己变成了一个稳固的三角形！"
       ],
       "handout": {
         "title": "阅读理解 D 篇专题讲义 · 科普说明文“因果定位 + 总分总结构图 + 写作目的”",
@@ -2512,12 +2488,6 @@ window.JINAN_PAPERS.push({
         "___43___ People might start to feel nervous and unsafe about what people say to them. They may feel isolated (被孤立的) from the people they love and trust. Sometimes, cyberbullying will lead to self-harm when people feel they can't get away.",
         "What to do to stop it? ___44___ You can also use block sender technology (屏蔽技术) to prevent the bad ones from finding you again. It might be useful to save some evidence (证据). The police can be of some help. Telling trusted adults or your school will be a good choice. Remember there is always someone like them willing to help you. ___45___"
       ],
-      "passageZh": [
-        "什么是网络暴力？发布或发送伤人的短信、邮件、图片或视频；在网上进行威胁；冒充他人去欺骗素不相识的人；拉帮结派、排挤他人；散布谣言或说别人坏话。",
-        "你知道吗？全球15至24岁的年轻网民中，有70.6%曾在网上遭受过刻薄或伤人的言语攻击。他们中许多人不止一次经历过网络暴力。女孩比男孩更容易遭受网络暴力，但只有十分之一的学生会向父母或成年人求助。",
-        "网络暴力会带来很大的负面影响。人们可能会因为别人的言论开始感到紧张和缺乏安全感，可能会觉得自己被亲爱和信任的人孤立。有时，当人们觉得无处可逃时，网络暴力甚至会导致自我伤害。",
-        "如何制止网络暴力？何不从不在意别人对你的恶意言论开始呢？你也可以使用屏蔽发送者技术，防止施暴者再次找到你。保存一些证据可能会很有帮助，警方也能提供一定协助。告诉值得信赖的成年人或学校会是个好选择。请记住，总有像他们一样的人愿意帮助你。在你需要时，他们会一直支持和帮助你。"
-      ],
       "sharedOptions": [
         {
           "key": "A",
@@ -2963,7 +2933,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题1分，满分5分。从每题A、B、C、D四个选项中，选出一个最佳答案完成对话。",
       "type": "mcq",
       "passage": "A: Hi, Tom! Tomorrow is Sunday. What are you going to do?\nB: I've no idea. ____46____\nA: I'm going to work on my uncle's farm. Would you like to come with me?\nB: ____47____ How far is it?\nA: About 10 kilometers.\nB: ____48____\nA: We can go there by bus.\nB: How long will it take us to get there?\nA: About half an hour.\nB: ____49____\nA: Let's meet at the bus stop at 7 o'clock.\nB: No problem. ____50____\nA: See you tomorrow.",
-      "passageZh": "A：嗨，汤姆！明天是周日。你打算做什么？\nB：我还没主意。你有什么计划？\nA：我打算去我叔叔的农场干活。你愿意和我一起去吗？\nB：好的，我很乐意。那里有多远？\nA：大约10公里。\nB：我们怎么去那里？\nA：我们可以坐公交车去。\nB：我们去那里要花多长时间？\nA：大约半小时。\nB：我们在哪里、什么时候见面？\nA：我们7点在公交车站见面吧。\nB：没问题。到时候见。\nA：明天见。",
       "handout": {
         "title": "补全对话专题讲义 · 周日农场出行邀约“问—答精准对应法”",
         "corePoints": [
@@ -3194,6 +3163,127 @@ window.JINAN_PAPERS.push({
             "D": "太晚了。"
           }
         }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "en": "A: Hi, Tom! Tomorrow is Sunday. What are you going to do?",
+          "zh": "A：嗨，汤姆！明天是星期日。你打算做什么？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "B: I've no idea. [[46|What's your plan?]]",
+          "zh": "B：我不知道。你有什么计划？",
+          "words": [
+            {
+              "w": "have no idea",
+              "pos": "phr.",
+              "zh": "不知道"
+            },
+            {
+              "w": "plan",
+              "pos": "n.",
+              "zh": "计划"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: I'm going to work on my uncle's farm. Would you like to come with me?",
+          "zh": "A：我打算去我叔叔的农场干活。你愿意和我一起去吗？",
+          "words": [
+            {
+              "w": "Would you like to do sth.?",
+              "pos": "phr.",
+              "zh": "你愿意做某事吗？"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "B: [[47|Yes, I'd love to.]] How far is it?",
+          "zh": "B：好的，我很乐意。它有多远？",
+          "words": [
+            {
+              "w": "How far",
+              "pos": "phr.",
+              "zh": "多远"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: About 10 kilometers.",
+          "zh": "A：大约 10 千米。",
+          "words": [
+            {
+              "w": "kilometer",
+              "pos": "n.",
+              "zh": "千米；公里"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "B: [[48|How can we go there?]]",
+          "zh": "B：我们怎么去那里？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "A: We can go there by bus.",
+          "zh": "A：我们可以坐公交车去那里。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "B: How long will it take us to get there?",
+          "zh": "B：我们到那里要花多长时间？",
+          "words": [
+            {
+              "w": "It takes sb. some time to do sth.",
+              "pos": "phr.",
+              "zh": "做某事花某人多少时间"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: About half an hour.",
+          "zh": "A：大约半个小时。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "B: [[49|Where and when shall we meet?]]",
+          "zh": "B：我们在哪里、什么时候见面？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "A: Let's meet at the bus stop at 7 o'clock.",
+          "zh": "A：我们 7 点在公交车站见面吧。",
+          "words": [
+            {
+              "w": "bus stop",
+              "pos": "phr.",
+              "zh": "公交车站"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "B: No problem. [[50|See you then.]]",
+          "zh": "B：没问题。到时候见。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "A: See you tomorrow.",
+          "zh": "A：明天见。",
+          "words": []
+        }
       ]
     },
     {
@@ -3213,18 +3303,6 @@ window.JINAN_PAPERS.push({
         "Bruce listened as Mike talked about his favorite songs. And they shared the headphones, singing softly along with the music ____64____ Bruce got off at his stop.",
         "\"See you tomorrow!\" Mike said.",
         "Bruce waved goodbye.\" I must tell Mom how I ____65____ Mike and we had the best time... with headphones on,\" he smiled to himself."
-      ],
-      "passageZh": [
-        "布鲁斯热爱音乐，因为音乐能让他感到自在。他性格害羞，交朋友对他来说一直很难。正因如此，今年妈妈让他坐公交车去上学。“你最好别戴着耳机干坐在那儿。”妈妈嘱咐他。",
-        "布鲁斯点了点头。可刚一坐上公交车，他就戴上耳机闭上了眼睛。很快，他便沉浸在自己最喜欢的乐队“蓝鲍勃”的歌声中。突然，他察觉到身边有人。他睁开眼睛，看见一个同年级男生。",
-        "“嘿，布鲁斯？我是迈克，”那男孩说，“我觉得我们都上同一门音乐课。我刚才是不是听到你在唱‘蓝鲍勃’的歌？”",
-        "“呃，没、没有，”布鲁斯脸一红，“那不是我。”迈克看起来有点惊讶，什么也没说就走开了。",
-        "接下来的几天，布鲁斯一直问自己为什么要对迈克撒谎。“也许他也喜欢‘蓝鲍勃’乐队，也许他只是想表示友好呢。”他暗自思忖。于是，第二天在公交车上再次见到彼此，布鲁斯努力在脸上挤出一丝微笑。",
-        "“嗨，布鲁斯，”迈克打招呼道，“我每天都能听到你放的音乐，你的品位真不错。”",
-        "布鲁斯眼前一亮。“你不觉得这些歌太老了吗？”他问。“一点也不，”迈克答道，“我也喜欢老歌。我爷爷特别迷音乐，他教我唱过好多首呢。”",
-        "布鲁斯听着迈克聊起自己最喜爱的歌曲。两人共用一副耳机，伴着音乐轻声哼唱，直到布鲁斯到站下车。",
-        "“明天见！”迈克说。",
-        "布鲁斯挥手道别。“我一定要告诉妈妈我是怎么认识迈克的，而且我们还戴着耳机度过了最棒的时光。”他会心地对自己笑了。"
       ],
       "handout": {
         "title": "完形填空专题讲义 · 校园成长记叙文“原词复现 + 情绪脉络 + 熟词生义”",
@@ -4160,16 +4238,6 @@ window.JINAN_PAPERS.push({
         "But even without the plastic, paper bottles aren't perfect. Most paper bottles use wood pulp (木浆). That could lead to the loss of forests.",
         "Frugalpac, a company from the United Kingdom, ___74___ (create) bottles made of recycled paper so far, so no trees need to be cut down. Frugalpac still uses plastic liners, though.",
         "But with so many companies working towards the same goal, we ___75___ (see) more paper bottles on store shelves in the near future."
-      ],
-      "passageZh": [
-        "几家大型企业已开始研发纸质瓶子，以替代玻璃瓶和塑料瓶。",
-        "一家名为帕博科（Paboco）的公司一直与多家大企业合作开发纸瓶。纸瓶有许多优点，其中或许最重要的是它们易于回收利用。这些公司正在设计各自的纸瓶方案。",
-        "显然，最大的挑战之一是防止纸瓶渗漏。瓶子内部需要一层特殊内衬，以确保液体不会渗出。许多公司正用薄塑料作为纸瓶内衬。",
-        "尽管制瓶商或许声称这种内衬可以拆下回收，但许多回收项目并没有合适的机器来处理这类内衬。",
-        "丹麦一家名为嘉士伯（Carlsberg）的啤酒公司正与帕博科合作研发一种名为“绿色纤维瓶”的纸瓶。目前这种瓶子仍使用塑料内衬。该公司希望未来能使用一种随时间推移可自然降解的“生物塑料”。",
-        "但即便没有塑料内衬，纸瓶也并非十全十美。大多数纸瓶使用木浆制成，这可能会导致森林资源流失。",
-        "到目前为止，英国的 Frugalpac 公司已经打造出由再生纸制成的纸瓶，因此无需砍伐树木。不过，Frugalpac 目前仍在使用塑料内衬。",
-        "但随着如此多的企业朝着同一目标共同努力，我们在不久的将来必将在商店货架上看到更多纸质瓶子。"
       ],
       "handout": {
         "title": "阅读填空专题讲义 · 环保科技类说明文“冠词连词 + 词性转换 + 三大时态标志词”",

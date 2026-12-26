@@ -1462,7 +1462,7 @@ window.JINAN_PAPERS.push({
           "options": [
             {
               "key": "A",
-              "text": "There is still a long way to go in developing autonomous vehicle."
+              "text": "There is still a long way to go in developing autonomous vehicles."
             },
             {
               "key": "B",
@@ -1808,7 +1808,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Humans are used to doing this—but designing an AI that can work like a human mind to make a decision quickly is very difficult.",
-          "zh": "人类早已习惯这样做——但设计出一个能像人类大脑一样快速做出决策的人工智能却非常困难。",
+          "zh": "人类习惯了这样做——但设计出一个能像人类大脑一样快速做出决策的人工智能却非常困难。",
           "words": [
             {
               "w": "be used to doing",
@@ -1930,7 +1930,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "七选五 · 上下文条件对比（haven't opened / whole ↔ have been cut open）",
-          "analysis": "空前说“If you **haven't opened** your watermelons... watermelons can be stored in room temperature.”（如果西瓜还没切开，可以在室温下存放）；空后紧接着说“Watermelons that **have been cut open** should be put in the fridge.”（已经切开的西瓜则应该放进冰箱）。两句以“完整未切开”与“已切开”形成鲜明对比，A 项“Do remember that **they must be whole**.”（务必记住它们必须是完整的）中 they 指代 watermelons，whole（完整的）与 haven't opened 和 cut open 完美衔接，选 A。官方答案：A。",
+          "analysis": "空前说“If you **haven't opened** your watermelons... watermelons can be stored at room temperature.”（如果西瓜还没切开，可以在室温下存放）；空后紧接着说“Watermelons that **have been cut open** should be put in the fridge.”（已经切开的西瓜则应该放进冰箱）。两句以“完整未切开”与“已切开”形成鲜明对比，A 项“Do remember that **they must be whole**.”（务必记住它们必须是完整的）中 they 指代 watermelons，whole（完整的）与 haven't opened 和 cut open 完美衔接，选 A。官方答案：A。",
           "handout": {
             "core": "未切开室温存放 ↔ 已切开放冰箱 → A 项 Do remember that they must be whole（选 A）。",
             "trap": "注意 whole（完整的）与后句 cut open（切开的）构成精准反义衔接。",
@@ -2189,7 +2189,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Research has shown that watermelons can be stored in room temperature.",
+          "en": "Research has shown that watermelons can be stored at room temperature.",
           "zh": "研究表明，西瓜可以在室温下保存。",
           "words": [
             {
@@ -2281,7 +2281,7 @@ window.JINAN_PAPERS.push({
         "___41___ The cold temperature will make it hard. If you have made sandwiches with the bread, then you can store them in it.",
         "We all love to have tomatoes. ___42___ The cold air in the fridge stops the ripening (成熟) process. And as we all know, ripening is what gives every tomato more taste. For best results, keep them out.",
         "___43___ It needs no help from us. Putting it in your fridge will in fact increase the speed of the crystallization (结晶). This will make honey harder or nearly impossible to use.",
-        "If you haven't opened your watermelons, then there's no need to put them in your fridge. Research has shown that watermelons can be stored in room temperature. ___44___ Watermelons that have been cut open should be put in the fridge. What's more, they should be covered.",
+        "If you haven't opened your watermelons, then there's no need to put them in your fridge. Research has shown that watermelons can be stored at room temperature. ___44___ Watermelons that have been cut open should be put in the fridge. What's more, they should be covered.",
         "Cucumber enjoys room temperature. ___45___ Cool temperature can make cucumber's skin (表皮) go bad faster, so find a dry and cool place at room temperature for your cucumber."
       ]
     },
@@ -2387,7 +2387,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "C",
-              "text": "Let's have a dinner."
+              "text": "Let's have dinner."
             },
             {
               "key": "D",
@@ -3914,7 +3914,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "All of us began working.",
+          "en": "All of them began working.",
           "zh": "我们所有人都开始干起活来。",
           "words": []
         },
@@ -3997,7 +3997,7 @@ window.JINAN_PAPERS.push({
       ],
       "passage": [
         "Do you want to be a volunteer? David and his classmates wanted to do something meaningful ___66___ (recent). Then they came up with a plan to visit the old people's home. They would like ___67___ (cheer) the old people up. They hoped the old people would know that people cared about them and wouldn't feel lonely anymore. On Sunday, David got up early ___68___ hurried out of his house without eating breakfast. He ___69___ (ride) to the school gate and there were already several classmates there.",
-        "___70___ 8:00 a.m., they got on the bus and left for the old people's home. They all felt ___71___ (excite). After they got there, their head teacher Lisa divided (划分) them into two groups. All of us began working. Even nearly 12 o'clock, some were still washing the clothes while others ___72___ (sweep) the floor.",
+        "___70___ 8:00 a.m., they got on the bus and left for the old people's home. They all felt ___71___ (excite). After they got there, their head teacher Lisa divided (划分) them into two groups. All of them began working. Even nearly 12 o'clock, some were still washing the clothes while others ___72___ (sweep) the floor.",
         "All of them were busy with their work and they made ___73___ difference to the old people's home. \"Thanks for changing ___74___ (we) rooms into new ones,\" one of the old people said. After finishing all the ___75___ (chore), David and his classmates felt very happy that day.",
         "Volunteering can make us understand why we should try to help others. Your acts will truly bring hope and sunshine to others from it."
       ]

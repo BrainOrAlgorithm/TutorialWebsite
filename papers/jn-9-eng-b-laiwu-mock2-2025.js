@@ -31,7 +31,7 @@ window.JINAN_PAPERS.push({
       "visualId": "eng9b_lw_m2_25_read_a",
       "passageTitle": "A · Witness Statement Report (Bank Robbery)",
       "passage": [
-        "Name of Witness (目击证人): Miss Susan Wong\nCrime Witnessed: Robbery (抢劫) at the bank on Holy Cros Road, Choi Hung\nDate of Crime: Friday, February 28, 2025\nTime of Crime: 4:30 p.m.",
+        "Name of Witness (目击证人): Miss Susan Wong\nCrime Witnessed: Robbery (抢劫) at the bank on Holy Cross Road, Choi Hung\nDate of Crime: Friday, February 28, 2025\nTime of Crime: 4:30 p.m.",
         "There were two robbers (抢劫者) in the bank. They were both men. The first man was about 30 years old, with big ears and long curly hair. He wore a mask, so I couldn't see his face. The other man was fat, with short straight hair. He wore gloves and carried a backpack.",
         "The man with the mask told us to give him all our money. There was an old lady in a dress. She was scared to tears. The robbers shouted \"Don't cry, old woman!\"",
         "The man in the gloves asked the staff to open the safe and took out the money. They did not listen to him, so the man hit them. It was terrible. I was afraid.",
@@ -277,7 +277,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Crime Witnessed: Robbery (抢劫) at the bank on Holy Cros Road, Choi Hung",
+          "en": "Crime Witnessed: Robbery (抢劫) at the bank on Holy Cross Road, Choi Hung",
           "zh": "目击罪行：彩虹圣十字路银行抢劫案",
           "words": [
             {
@@ -544,7 +544,7 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "B · Heroes on the Collapsed Bridge",
       "passage": [
-        "It was a rainy Friday night in northwestern China's Shanxi Province. A sudden rainstorm hit Zhazhou, Shanxi, and a part of the Shuiyange Bridge on Danning Expressway collapsed (倒塌).",
+        "It was a rainy Friday night in northwestern China's Shaanxi Province. A sudden rainstorm hit Zhashui, Shaanxi, and a part of the Shuiyang Bridge on Danning Expressway collapsed (倒塌).",
         "Xia Hui, a 50-year-old man, was driving from Xianyang to Wuhan with his wife, Xu Xuan. Xia Hui was driving on the slow lane (车道), and two cars were driving on the fast lane. After the first white car passed by, he suddenly couldn't see its taillights (尾灯). Knowing something was wrong, he stopped his car. Then, another fast black car was out of his sight.",
         "After getting out of their car, Xia Hui and his wife found that their car was only five meters away from the collapsed bridge.",
         "\"It was really dangerous. If I had driven faster, my car would have fallen down.\" said Xia Hui.",
@@ -578,7 +578,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "细节定位 · 事故起因提取",
-          "analysis": "定位第一段第二句：“A sudden rainstorm hit Zhazhou, Shanxi, and a part of the Shuiyange Bridge on Danning Expressway collapsed (倒塌).”可见引发桥梁垮塌事故的直接原因是一场突如其来的暴雨（A rainstorm）。官方答案：A。",
+          "analysis": "定位第一段第二句：“A sudden rainstorm hit Zhashui, Shaanxi, and a part of the Shuiyang Bridge on Danning Expressway collapsed (倒塌).”可见引发桥梁垮塌事故的直接原因是一场突如其来的暴雨（A rainstorm）。官方答案：A。",
           "handout": {
             "core": "A sudden rainstorm hit ... and a part of the ... Bridge collapsed → 选 A。",
             "trap": "无。",
@@ -778,8 +778,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "It was a rainy Friday night in northwestern China's Shanxi Province.",
-          "zh": "那是中国西北部陕西（原文印作 Shanxi）省一个下着雨的周五夜晚。",
+          "en": "It was a rainy Friday night in northwestern China's Shaanxi Province.",
+          "zh": "那是中国西北部陕西（原文印作 Shaanxi）省一个下着雨的周五夜晚。",
           "words": [
             {
               "w": "northwestern",
@@ -790,8 +790,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "A sudden rainstorm hit Zhazhou, Shanxi, and a part of the Shuiyange Bridge on Danning Expressway collapsed (倒塌).",
-          "zh": "一场突如其来的暴雨袭击了柞水（原文印作 Zhazhou），丹宁高速公路水阳段大桥（原文印作 Shuiyange Bridge）的一部分发生倒塌。",
+          "en": "A sudden rainstorm hit Zhashui, Shaanxi, and a part of the Shuiyang Bridge on Danning Expressway collapsed (倒塌).",
+          "zh": "一场突如其来的暴雨袭击了柞水（原文印作 Zhashui），丹宁高速公路水阳段大桥（原文印作 Shuiyang Bridge）的一部分发生倒塌。",
           "words": [
             {
               "w": "sudden",

@@ -911,7 +911,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "D",
-              "text": "Ways to ask for help in getting hurt."
+              "text": "Ways to ask for help when getting hurt."
             }
           ],
           "answer": "A",
@@ -971,7 +971,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "However, I live in my building with the other 238 families and we live with a similar system (系统) for years.",
+          "en": "However, I live in my building with the other 238 families and we have lived with a similar system (系统) for years.",
           "zh": "不过，我与同楼里的另外238户人家一起生活，我们已经用类似的系统生活好几年了。",
           "words": [
             {
@@ -1336,7 +1336,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "33",
-          "stem": "How long did people change their mind of garbage sorting?",
+          "stem": "How long did it take people to change their mind of garbage sorting?",
           "options": [
             {
               "key": "A",
@@ -1458,7 +1458,7 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passage": [
-        "Garbage sorting (垃圾分类) began on July 1, 2019. However, I live in my building with the other 238 families and we live with a similar system (系统) for years. Here, I'd like to talk about our experiences.",
+        "Garbage sorting (垃圾分类) began on July 1, 2019. However, I live in my building with the other 238 families and we have lived with a similar system (系统) for years. Here, I'd like to talk about our experiences.",
         "In October 2016, the government (政府) chose our neighborhood to be part of a pilot (试点的) program for garbage sorting. To help the program run successfully, we set up a volunteer team. I am one of the volunteers. However, several of us didn't know if we could lead people in the building to change their habits.",
         "We began with the usual ways. We handed out notices around the neighborhood. We also went door to door to tell people how to sort garbage. However, they made many mistakes. For example, many didn't know wet rubbish meant food waste. Instead, they thought it meant rubbish that was wet. Some even refused to sort their garbage.",
         "As a result, we volunteers had to do lots of sorting ourselves. At the same time, we went around explaining the rules. We kept talking to those people who refused to sort their garbage. We let them know we could help to sort garbage for them. It was a matter of time and patience. We believed they would finally change their mind.",
@@ -1611,7 +1611,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "When MSF choose a doctor for a task (任务), they have to go for at least six months.",
+          "en": "When MSF chooses a doctor for a task (任务), they have to go for at least six months.",
           "zh": "当无国界医生组织选派一名医生执行任务时，他们必须去至少六个月。",
           "words": [
             {
@@ -1645,7 +1645,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "But why would doctors leave a comfortable life and a good pay to join MSF?",
+          "en": "But why would doctors leave a comfortable life and good pay to join MSF?",
           "zh": "但为什么医生们愿意放弃舒适的生活和优厚的薪水加入无国界医生组织呢？",
           "words": [
             {
@@ -1804,7 +1804,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "细节理解 · 精准同义转述与绝对化陷阱辨析（at least six months = at least half a year）",
-          "analysis": "定位第 2 段：“They need to be ready to go to **almost anywhere in the world**... Most of MSF's work is in Africa. When MSF choose a doctor for a task, they have to go for **at least six months**.”其中 **at least six months** 等价于 B 项的 **at least half a year**（至少半年）。A 项存在两处错误：一是医生须奔赴世界各地而非只去非洲（Most 不等于全部），二是遗漏了限定词“至少（at least）”；C 项把 face difficulties 误改成了 suffer from disasters；D 项获奖的是组织而非每位医生个人。故正确答案应为 **B**。（勘误说明：原卷所附简化答案印作 A，但对照原文表述与时间限定词，B 项才是唯一严谨准确的答案。）",
+          "analysis": "定位第 2 段：“They need to be ready to go to **almost anywhere in the world**... Most of MSF's work is in Africa. When MSF chooses a doctor for a task, they have to go for **at least six months**.”其中 **at least six months** 等价于 B 项的 **at least half a year**（至少半年）。A 项存在两处错误：一是医生须奔赴世界各地而非只去非洲（Most 不等于全部），二是遗漏了限定词“至少（at least）”；C 项把 face difficulties 误改成了 suffer from disasters；D 项获奖的是组织而非每位医生个人。故正确答案应为 **B**。（勘误说明：原卷所附简化答案印作 A，但对照原文表述与时间限定词，B 项才是唯一严谨准确的答案。）",
           "handout": {
             "core": "原文 at least six months = B 项 at least half a year（至少半年）→ 选 B。",
             "trap": "A 项把“大部分工作在非洲（Most）”偷换为必去非洲，又丢掉了关键限定词 at least（至少）。",
@@ -1828,7 +1828,7 @@ window.JINAN_PAPERS.push({
           "options": [
             {
               "key": "A",
-              "text": "Because they can get a good pay."
+              "text": "Because they can get good pay."
             },
             {
               "key": "B",
@@ -1846,10 +1846,10 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "细节理解 · 精准归纳原因段落要点（help others + get experience）",
-          "analysis": "定位第 3 段设问句“But why would doctors leave a comfortable life and a good pay to join MSF?”：首先直接排除了 A（优厚薪水）和 B（舒适生活），因为医生正是**放弃**了这两项才加入 MSF；随后答道：“**the experience they have is a great help in their life**”以及“**they have made a difference to people's lives**”（获得宝贵人生经历并切实帮助他人），对应 C 项。D 项“带家人环游世界”无中生有。官方答案：C。",
+          "analysis": "定位第 3 段设问句“But why would doctors leave a comfortable life and good pay to join MSF?”：首先直接排除了 A（优厚薪水）和 B（舒适生活），因为医生正是**放弃**了这两项才加入 MSF；随后答道：“**the experience they have is a great help in their life**”以及“**they have made a difference to people's lives**”（获得宝贵人生经历并切实帮助他人），对应 C 项。D 项“带家人环游世界”无中生有。官方答案：C。",
           "handout": {
             "core": "第 3 段指出加入原因：获得宝贵经历（experience）+ 帮助他人改变生活（made a difference）→ 选 C。",
-            "trap": "A、B 项与原文 leave（放弃）a comfortable life and a good pay 恰好相反。",
+            "trap": "A、B 项与原文 leave（放弃）a comfortable life and good pay 恰好相反。",
             "vocab": [
               "leave a comfortable life 放弃舒适的生活",
               "make a difference 产生影响；发挥作用"
@@ -1881,7 +1881,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "D",
-              "text": "MSF send doctors to help people who have suffered from disasters."
+              "text": "MSF sends doctors to help people who have suffered from disasters."
             }
           ],
           "answer": "D",
@@ -1907,8 +1907,8 @@ window.JINAN_PAPERS.push({
       ],
       "passage": [
         "Chris is not a traditional explorer (探险家)—he usually works in an office for a large organization (组织). However, Chris' job can be just as exciting and dangerous as being an explorer. Chris works for MSF, an organization also known as Doctors Without Borders. In 1971, MSF began to send trained doctors all over the world to help people who have suffered from disasters such as wars and illness. Chris is a doctor from France who has traveled to many places to organize programs that help people.",
-        "At the moment, over 27,000 trained doctors took part in MSF projects. The organization received the Nobel Peace Prize (诺贝尔和平奖) in 1999. All kinds of doctors can volunteer for MSF. They need to be ready to go to almost anywhere in the world and, of course, they should face difficulties. Most of MSF's work is in Africa. When MSF choose a doctor for a task (任务), they have to go for at least six months. When doctors finish a few tasks, they might be sent to an emergency (紧急的) task after a disaster, such as an earthquake.",
-        "But why would doctors leave a comfortable life and a good pay to join MSF? According to Chris, the experience they have is a great help in their life. What's more, just like the explorers of the past, they need to keep an open mind and learn to get on well with the people they meet. One thing that they can say at the end of any task is that they have made a difference to people's lives."
+        "At the moment, over 27,000 trained doctors took part in MSF projects. The organization received the Nobel Peace Prize (诺贝尔和平奖) in 1999. All kinds of doctors can volunteer for MSF. They need to be ready to go to almost anywhere in the world and, of course, they should face difficulties. Most of MSF's work is in Africa. When MSF chooses a doctor for a task (任务), they have to go for at least six months. When doctors finish a few tasks, they might be sent to an emergency (紧急的) task after a disaster, such as an earthquake.",
+        "But why would doctors leave a comfortable life and good pay to join MSF? According to Chris, the experience they have is a great help in their life. What's more, just like the explorers of the past, they need to keep an open mind and learn to get on well with the people they meet. One thing that they can say at the end of any task is that they have made a difference to people's lives."
       ]
     },
     {

@@ -488,7 +488,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "D",
-              "text": "he hoped to get something as return"
+              "text": "he hoped to get something in return"
             }
           ],
           "answer": "B",
@@ -497,7 +497,7 @@ window.JINAN_PAPERS.push({
           "analysis": "定位第 4、5 段：Andy 说“Now I have to return it because I'm a good person, I guess”，随即把钱放回袋子、走进面馆把袋子交给了门口的店员，店员意识到他正是在归还他们苦苦寻找的钱（returning the money）。故他再次走进面馆是为了还钱，选 B。官方答案：B。",
           "handout": {
             "core": "return it → walked into the noodle house, he gave the bag to a worker → 为了还钱（选 B）。",
-            "trap": "注意区分 B 项 return the money（归还钱）与 D 项 get something as return（索要回报）。",
+            "trap": "注意区分 B 项 return the money（归还钱）与 D 项 get something in return（索要回报）。",
             "vocab": [
               "return v. 归还",
               "realize v. 意识到",
@@ -1887,7 +1887,7 @@ window.JINAN_PAPERS.push({
       "passage": [
         "Gifts are a way for people to show love. ___21___ The gift can be anything, your favourite CD, a book, clothes, delicious food and so on. Getting a gift can make you feel the love. A handmade gift is the best way to show your love. And on the day of making a gift, you can share that love with someone you care about.",
         "<i>Make a Gift Day</i> is on December 3. ___22___ The day is coming. If you don't know what to buy, why not make a gift on this day?",
-        "___23___ There was time, not all that long ago, when a handmade gift was the only kind of gift you could give. In the past, gift-givers would spend time making gifts for their friends. Whether it's a simple handmade wallet, a new skirt, or a baby bed for a soon-to-be baby, everything is handmade with love.",
+        "___23___ There was a time, not all that long ago, when a handmade gift was the only kind of gift you could give. In the past, gift-givers would spend time making gifts for their friends. Whether it's a simple handmade wallet, a new skirt, or a baby bed for a soon-to-be baby, everything is handmade with love.",
         "You may wonder how to celebrate <i>Make a Gift Day</i>. It is an easy one! Make handmade gifts on this day! Try your hand at making a gift, no matter what it is. ___24___ DIY some gifts with your friends.",
         "Don't have a DIY skill? Start learning from today. You can start making handmade gifts for your family and friends in the New Year. You all have the ability to make gifts for people you care about. ___25___ And write some sentences on it to express your love.",
         "There are so many kinds of gifts you can make and you need to think and create for yourself. People who get your gifts will know how much you love them."
@@ -1968,7 +1968,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "七选五 · 段首问句总起（history ↔ not all that long ago / In the past）",
-          "analysis": "第 3 段紧接空处回顾了手工礼物的过往：“There was time, not all that long ago... In the past, gift-givers would spend time making gifts...”，整段围绕历史展开。C 项“But do you know about its history?”（但你知道它的历史吗？）以设问形式精准总领全段。官方答案：C。",
+          "analysis": "第 3 段紧接空处回顾了手工礼物的过往：“There was a time, not all that long ago... In the past, gift-givers would spend time making gifts...”，整段围绕历史展开。C 项“But do you know about its history?”（但你知道它的历史吗？）以设问形式精准总领全段。官方答案：C。",
           "handout": {
             "core": "后文出现 not all that long ago / In the past（过去）→ 段首设问 its history（历史），选 C。",
             "trap": "无。",
@@ -2129,7 +2129,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "There was time, not all that long ago, when a handmade gift was the only kind of gift you could give.",
+          "en": "There was a time, not all that long ago, when a handmade gift was the only kind of gift you could give.",
           "zh": "就在不久之前，曾有一段时期，手工礼物是人们唯一能送出的礼物。",
           "words": []
         },
@@ -2312,14 +2312,14 @@ window.JINAN_PAPERS.push({
         "M: It's sunny and warm, isn't it?",
         "T: Yes, it is. I hope tomorrow will be fine, too.",
         "M: ___26___",
-        "T: That's right. It's my first trip to China. I've been to Shanghai before I came here.",
+        "T: That's right. It's my first trip to China. I had been to Shanghai before I came here.",
         "M: Oh! It's a little far from Shanghai to Beijing. ___27___",
         "T: I came here by plane.",
         "M: What do you think of Shanghai?",
         "T: Shanghai is a fantastic city. ___28___",
         "M: So do I. You said that you hoped it would be fine tomorrow. ___29___",
         "T: I'm going out to Tian'anmen Square and a Beijing Hutong.",
-        "M: Sounds good. You can see the flag-rising ceremony and enjoy the Beijing duck.",
+        "M: Sounds good. You can see the flag-raising ceremony and enjoy the Beijing duck.",
         "T: Yeah, eating is my favorite thing!",
         "M: The bus is coming! I must go. ___30___",
         "T: Thank you!"
@@ -2474,7 +2474,7 @@ window.JINAN_PAPERS.push({
             "core": "答语 Tian'anmen Square and a Beijing Hutong（参观地点）→ Where are you going to visit?，选 D。",
             "trap": "C 项此时游客还没提起 Tian'anmen Square，逻辑顺序不对。",
             "vocab": [
-              "flag-rising ceremony 升旗仪式",
+              "flag-raising ceremony 升旗仪式",
               "Beijing duck 北京烤鸭"
             ]
           },
@@ -2571,7 +2571,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "T: That's right. It's my first trip to China. I've been to Shanghai before I came here.",
+          "en": "T: That's right. It's my first trip to China. I had been to Shanghai before I came here.",
           "zh": "游客：没错。这是我第一次来中国旅行。来这儿之前我去过上海。",
           "words": []
         },
@@ -2625,11 +2625,11 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 12,
-          "en": "M: Sounds good. You can see the flag-rising ceremony and enjoy the Beijing duck.",
+          "en": "M: Sounds good. You can see the flag-raising ceremony and enjoy the Beijing duck.",
           "zh": "梅梅：听起来不错。你可以看升旗仪式，品尝北京烤鸭。",
           "words": [
             {
-              "w": "flag-rising ceremony",
+              "w": "flag-raising ceremony",
               "pos": "phr.",
               "zh": "升旗仪式"
             }

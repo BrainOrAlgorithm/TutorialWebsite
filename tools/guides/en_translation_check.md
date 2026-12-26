@@ -28,7 +28,7 @@
 拿不准一个词在这里的意思时，回到整篇文章想清楚作者在说什么，再下结论；还拿不准的写进 unsure，不要硬改。
 
 ## 改动写法（JSON 数组，存成 work/check/<试卷 id>/fix.json）
-写好后运行 `node tools/en/check_apply.js <试卷 id>`，显示 ✓ 才是写进去了；显示 ✓ 以后不能再运行第二次。
+写好后运行 `node tools/en/check_apply.js <试卷 id>`，显示 ✓ 才是写进去了；同一个 fix.json 不能写第二次。写进去以后又查出漏掉的，写成 fix2.json，运行 `node tools/en/check_apply.js <试卷 id> fix2.json`。
 `{"k":"sec-read-a/5","old":"现在译文里的一段原字","new":"换成的字","why":"英文哪个词，为什么不对"}`
 - old 必须一字不差，在这条译文里只出现一次，尽量短，但要带够前后的字；一条译文要改两处就写两条，old 不能重叠。
 - 改词性：`{"k":"sec-read-a/5/w1","pos":"adj.","why":"…"}`；删掉不该有的生词：`{"k":"sec-read-a/5/w1","del":true,"why":"…"}`；补一个真正该背却漏了的词：`{"k":"sec-read-a/5","add":["词","词性","中文"],"why":"…"}`（很少需要）。

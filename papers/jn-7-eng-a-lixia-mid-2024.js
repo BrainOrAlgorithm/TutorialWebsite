@@ -1115,10 +1115,10 @@ window.JINAN_PAPERS.push({
           },
           "answer": "A",
           "score": 2,
-          "knowledgePoint": "推理判断 · 依据派对氛围词判断情感态度（have a very great time）",
-          "analysis": "定位第 1 段：“The party is a time for friends and family to celebrate (庆祝)... All the people at the party have a very great time. It is a time to fill the new house with love and gifts.”（派对是亲友庆祝的时刻，所有人都玩得非常开心，充满了爱与礼物）。由此可推知人们在派对上感到喜悦、兴奋，对应 A 项 Excited.。C（担心的）、D（疲惫的）为消极词，B（幸运的）不合派对庆祝的常见心情。故选 A。官方答案：A。",
+          "knowledgePoint": "推理判断 · 依据派对氛围词判断情感态度（have a great time）",
+          "analysis": "定位第 1 段：“The party is a time for friends and family to celebrate (庆祝)... All the people at the party have a great time. It is a time to fill the new house with love and gifts.”（派对是亲友庆祝的时刻，所有人都玩得非常开心，充满了爱与礼物）。由此可推知人们在派对上感到喜悦、兴奋，对应 A 项 Excited.。C（担心的）、D（疲惫的）为消极词，B（幸运的）不合派对庆祝的常见心情。故选 A。官方答案：A。",
           "handout": {
-            "core": "celebrate + have a very great time + love and gifts → 氛围热烈愉悦 → Excited（选 A）。",
+            "core": "celebrate + have a great time + love and gifts → 氛围热烈愉悦 → Excited（选 A）。",
             "trap": "先用感情色彩排除消极词 Worried 和 Tired，再结合庆祝、玩得尽兴锁定 Excited。",
             "vocab": [
               "celebrate v. 庆祝",
@@ -1129,7 +1129,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "33",
           "num": 33,
-          "stem": "What should NOT Lucy bring as a gift if she goes to the housewarming party?",
+          "stem": "What should Lucy NOT bring as a gift if she goes to the housewarming party?",
           "stemZh": "如果露西去参加乔迁派对，她不应该带什么作为礼物？",
           "options": [
             {
@@ -1275,7 +1275,7 @@ window.JINAN_PAPERS.push({
         "tips": "说明文每一段往往围绕一个小主题展开，做完段落大意题后不妨把四段主题顺一遍，就能一眼看清 C 项是第 2 段、D 项是第 3 段，排除更踏实。"
       },
       "passage": [
-        "People often hold a housewarming party when they buy or move into a new house. The party is a time for friends and family to celebrate (庆祝). It also gives people a chance to see what the new home looks like. All the people at the party have a very great time. It is a time to fill the new house with love and gifts.",
+        "People often hold a housewarming party when they buy or move into a new house. The party is a time for friends and family to celebrate (庆祝). It also gives people a chance to see what the new home looks like. All the people at the party have a great time. It is a time to fill the new house with love and gifts.",
         "It is a tradition to bring a gift to a housewarming party. Some usual gifts are kitchen tools (工具) like knives and cups or anything useful around the house. A decoration (装饰) like a piece of art or a plant is also a good housewarming gift. People usually bring food and drinks to share with friends at the party. But they never give a cat or a dog as a gift, because keeping a pet takes so much time and care, and many people are not ready for a pet.",
         "There are usually no planned activities like games at a housewarming party. The <u>host</u> will, however, probably show friends around their new home. Sometimes, because a housewarming party happens shortly after people move into their new home, they may ask their friends to help unpack boxes (拆包). But this isn't usual.",
         "A long time ago, people would actually bring firewood to a new house as a gift to keep the house warm in winter. That is how the housewarming party got its name. Now homes have central heating (供暖) and don't use fires to keep warm."
@@ -1329,7 +1329,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "All the people at the party have a very great time.",
+          "en": "All the people at the party have a great time.",
           "zh": "参加派对的所有人都玩得非常开心。",
           "words": [
             {

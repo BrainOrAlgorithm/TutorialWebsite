@@ -251,7 +251,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Free Time Activities Survey (100 Students)",
-          "zh": "100 名学生课余活动调查结果",
+          "zh": "100 名学生课余活动调查",
           "words": [
             {
               "w": "free time",
@@ -744,7 +744,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "As they waited for the <u>paramedics</u> to arrive, the person who answered the phone taught Denzel CPR (心肺复苏).",
-          "zh": "在等待急救医护人员赶来的过程中，接听电话的工作人员在电话里教 Denzel 做心肺复苏。",
+          "zh": "在等待急救医护人员赶来的过程中，接电话的人教 Denzel 做心肺复苏。",
           "words": [
             {
               "w": "paramedic",
@@ -802,7 +802,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "But Denzel didn't really feel like a hero. He just did what he needed to do.",
-          "zh": "但 Denzel 并不觉得自己是什么英雄，他只是做了自己需要做的事。",
+          "zh": "但 Denzel 并不真的觉得自己像个英雄，他只是做了自己需要做的事。",
           "words": [
             {
               "w": "feel like",
@@ -865,9 +865,9 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "第 1 段的主要目的是什么？",
           "optionsZh": {
-            "A": "引出/介绍话题。",
+            "A": "介绍话题。",
             "B": "发起一场讨论。",
-            "C": "解释一个项目安排。",
+            "C": "解释一个项目。",
             "D": "展示一个社会问题。"
           }
         },
@@ -1009,7 +1009,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "B",
-              "text": "Oh-ohs are probably to have a bright future."
+              "text": "Oh-ohs are likely to have a bright future."
             },
             {
               "key": "C",
@@ -1128,7 +1128,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "They wonder how you will communicate with your teachers, friends, and family.",
-          "zh": "他们很疑惑你们将来要如何与老师、朋友和家人交流。",
+          "zh": "他们想知道你们将来要如何与老师、朋友和家人交流。",
           "words": [
             {
               "w": "communicate with",
@@ -1215,7 +1215,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Well, probably not.",
-          "zh": "其实，或许并不需要。",
+          "zh": "嗯，很可能不需要。",
           "words": [
             {
               "w": "probably",
@@ -1272,7 +1272,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "She was born in Pakistan (巴基斯坦) where women shouldn't read or write. But she stood out and fought for the girl's rights (权利) to go to school.",
+          "en": "She was born in Pakistan (巴基斯坦) where women shouldn't read or write. But she stood out and fought for girls' rights (权利) to go to school.",
           "zh": "她出生在巴基斯坦，在那里女性不应该读书写字。但她挺身而出，为女孩上学的权利而抗争。",
           "words": [
             {
@@ -1322,7 +1322,7 @@ window.JINAN_PAPERS.push({
         "Right? But what do other people think about your generation (一代)?",
         "Some adults (成年人) worry that you're more interested in the screen in front of you than the world around you. They think you are the \"face-down generation\" because you use your phone so much. They wonder how you will communicate with your teachers, friends, and family.",
         "Other adults worry that today's youth (青年) are spoilt (溺爱) and don't want to face the challenges (挑战) of adult life. Many children born in the 1990s and 2000s were raised by \"helicopter parents\". They were always there to guide and help their children with a busy program filled with homework and after-school activities such as dancing, drawing, or sports. With parents who do everything for them, it seems that today's youth like to live like teenagers even when they are in their 20s or 30s.",
-        "Does the face-down generation need a heads-up? Well, probably not. The fact is that many of today's teenagers are better educated and more creative than past generations. They seem to like becoming leaders (领导). More young people than ever volunteer to help the neighborhood. There are also excellent young people such as Malala Yousafzai who is the youngest Nobel Prize winner in history. She was born in Pakistan (巴基斯坦) where women shouldn't read or write. But she stood out and fought for the girl's rights (权利) to go to school.",
+        "Does the face-down generation need a heads-up? Well, probably not. The fact is that many of today's teenagers are better educated and more creative than past generations. They seem to like becoming leaders (领导). More young people than ever volunteer to help the neighborhood. There are also excellent young people such as Malala Yousafzai who is the youngest Nobel Prize winner in history. She was born in Pakistan (巴基斯坦) where women shouldn't read or write. But she stood out and fought for girls' rights (权利) to go to school.",
         "So if you're one of the oh-ohs, there are reasons to be hopeful about the future. Things are becoming better and better for your generation."
       ]
     },
@@ -1881,7 +1881,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "F",
           "text": "Weather sometimes plays an important role in our nose shape.",
-          "zh": "天气有时在我们的鼻形上起着重要作用。"
+          "zh": "天气有时对我们鼻子的形状起着重要作用。"
         },
         {
           "key": "G",
@@ -2137,7 +2137,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "[[45|Weather sometimes plays an important role in our nose shape.]]",
-          "zh": "天气有时在我们的鼻形上起着重要作用。",
+          "zh": "天气有时对我们鼻子的形状起着重要作用。",
           "words": [
             {
               "w": "play an important role in",
@@ -2355,7 +2355,7 @@ window.JINAN_PAPERS.push({
           },
           "optionsZh": {
             "A": "你什么时候锻炼？",
-            "B": "你吃早饭了吗？",
+            "B": "你吃早饭吗？",
             "C": "你几点钟跑步？",
             "D": "你和别人一起跑吗？"
           }
@@ -2385,13 +2385,13 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "情景交际 · 礼貌回应邀请与转折衔接（Would you like to join us? → I'd love to. But...）",
-          "analysis": "上句 A 发出热情邀请“**Would you like to join us?**”（你愿意加入我们吗？），空后 B 用转折连词 **But** 表达顾虑“**But** I'm afraid it's too difficult for me.”（但我怕这对我太难了），随后 A 安慰鼓励“Don't worry. Rome isn't built in one day.”（别担心，罗马不是一天建成的）。由 But 的转折逻辑可知前半句应表达愿意参加的积极意愿，对应经典礼貌应答 **I'd love to.**（我很乐意），选 B。A、C、D 均为直接拒绝，无法与后文 But 构成转折。官方答案：B。",
+          "analysis": "上句 A 发出热情邀请“**Would you like to join us?**”（你愿意加入我们吗？），空后 B 用转折连词 **But** 表达顾虑“**But** I'm afraid it's too difficult for me.”（但我怕这对我太难了），随后 A 安慰鼓励“Don't worry. Rome wasn't built in a day.”（别担心，罗马不是一天建成的）。由 But 的转折逻辑可知前半句应表达愿意参加的积极意愿，对应经典礼貌应答 **I'd love to.**（我很乐意），选 B。A、C、D 均为直接拒绝，无法与后文 But 构成转折。官方答案：B。",
           "handout": {
             "core": "Would you like to join us? + 后文转折 But I'm afraid it's too difficult → 前半句应先表意愿 I'd love to.（选 B）。",
             "trap": "切勿忽略空格后的 But！若选 A/C/D 拒绝语，与后面的 But 逻辑不通。",
             "vocab": [
               "I'd love to 我很乐意",
-              "Rome isn't built in one day 罗马非一日建成（冰冻三尺非一日之寒）"
+              "Rome wasn't built in a day 罗马非一日建成（冰冻三尺非一日之寒）"
             ]
           },
           "optionsZh": {
@@ -2526,7 +2526,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 13,
-          "en": "A: Don't worry. Rome isn't built in one day.",
+          "en": "A: Don't worry. Rome wasn't built in a day.",
           "zh": "A：别担心。罗马不是一天建成的。",
           "words": []
         }
@@ -2544,7 +2544,7 @@ window.JINAN_PAPERS.push({
         "B: I agree. ___49___",
         "A: Yes. I'm in a running club, and we often run together. Would you like to join us?",
         "B: ___50___ But I'm afraid it's too difficult for me.",
-        "A: Don't worry. Rome isn't built in one day."
+        "A: Don't worry. Rome wasn't built in a day."
       ]
     },
     {
@@ -3472,7 +3472,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Mishak says that when he leaves the babies, they cry.",
-          "zh": "米沙克说，只要他离开这些小象，它们就会哭泣。",
+          "zh": "米沙克说，当他离开这些小象，它们就会哭泣。",
           "words": []
         },
         {
@@ -3555,7 +3555,7 @@ window.JINAN_PAPERS.push({
               "be away from 离开；远离"
             ]
           },
-          "stemZh": "这是我第______ (one) 次长时间离开家。"
+          "stemZh": "这是我______ (one) 次长时间离开家。"
         },
         {
           "id": "68",
@@ -3723,7 +3723,7 @@ window.JINAN_PAPERS.push({
               "unhappiness n. 不开心；烦恼"
             ]
           },
-          "stemZh": "和他们在一起时，我可以忘掉所有的______ (difficulty) 与烦恼。"
+          "stemZh": "和他们在一起时，我可以忘掉所有的______ (difficulty) 与不开心。"
         }
       ],
       "translation": [
@@ -3737,7 +3737,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "I talked to my parents about nothing but family affairs (事情).",
-          "zh": "我和父母聊的尽是家里的琐事。",
+          "zh": "我和父母聊的尽是家里的事情。",
           "words": [
             {
               "w": "nothing but",
@@ -3748,6 +3748,11 @@ window.JINAN_PAPERS.push({
               "w": "affair",
               "pos": "n.",
               "zh": "事情；事务"
+            },
+            {
+              "w": "family affair",
+              "pos": "phr.",
+              "zh": "家事；家里的事情"
             }
           ]
         },
@@ -3913,7 +3918,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "When I am with them, I can forget all the [[75|difficulties]] and unhappiness.",
-          "zh": "和他们在一起时，我可以忘掉所有的困难与烦恼。",
+          "zh": "和他们在一起时，我可以忘掉所有的困难与不开心。",
           "words": [
             {
               "w": "difficulty",
@@ -4355,7 +4360,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "December 5th is International Volunteer Day.",
-          "zh": "12 月 5 日是世界志愿者日。",
+          "zh": "12 月 5 日是国际志愿者日。",
           "words": [
             {
               "w": "volunteer",

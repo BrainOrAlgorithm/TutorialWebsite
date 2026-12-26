@@ -373,7 +373,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "25",
-          "stem": "Which can best describe the panda Tian tian?",
+          "stem": "Which can best describe the panda Tian Tian?",
           "options": [
             {
               "key": "A",
@@ -389,7 +389,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "D",
-              "text": "An example for panda to learn from."
+              "text": "An example for pandas to learn from."
             }
           ],
           "answer": "B",
@@ -421,7 +421,7 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "B · The Little Stream and the Desert",
       "passage": [
-        "Little stream (小溪) ran down from a high mountain through many villages and forests. Then it reached a desert. \"I went through so many difficulties. I should have no problem crossing the desert,\" she thought. As she started, she found herself slowly disappearing into the sand. After many tries, she still failed.",
+        "A little stream (小溪) ran down from a high mountain through many villages and forests. Then it reached a desert. \"I went through so many difficulties. I should have no problem crossing the desert,\" she thought. As she started, she found herself slowly disappearing into the sand. After many tries, she still failed.",
         "\"Maybe I can't reach the ocean,\" she said sadly to herself.",
         "At this time, a deep voice said, \"If a breeze (微风) can cross the desert, so can a river.\" It was the voice of the desert. But the little stream answered, \"That's because a breeze can fly, but I cannot.\"",
         "\"That's because you can't give up what you are. Let yourself evaporate (蒸发) into the breeze, and it can take you across,\" said the desert. \"Give up what I am now? No! No!\" The little stream could not accept this idea. \"The breeze can carry the vapor (水蒸气) across the desert and let it leave as rain. The rain will form a river again,\" said the desert. \"And whether you're a river or vapor, your nature never changes.\" Hearing this, the little stream went into the open arms of the breeze. It carried her to the next stage of her life.",
@@ -448,7 +448,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Little stream (小溪) ran down from a high mountain through many villages and forests.",
+          "en": "A little stream (小溪) ran down from a high mountain through many villages and forests.",
           "zh": "一条小溪从高山上流下来，穿过许多村庄和森林。",
           "words": [
             {
@@ -893,7 +893,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "C",
-              "text": "Little stream and the desert."
+              "text": "The little stream and the desert."
             },
             {
               "key": "D",
@@ -2552,7 +2552,7 @@ window.JINAN_PAPERS.push({
         "John asked his cousin to draw a cute Mickey Mouse on the shirt. Soon it was sold to a little girl. She loved the ___60___ very much and she gave him $25.",
         "When John got home, his father handed him another old shirt and asked ___61___ he could sell it at $200. Surprisingly, John took the shirt ___62___ hesitation (犹豫).",
         "A famous movie star came to New York. John made his way ___63___ the crowd and asked her to sign on the shirt. Very quickly, a businessman bought the shirt at $1200.",
-        "Hearing the news, his father was ___64___ and asked, \"My boy, what did you learn from selling these old shirts?\" John answered, \"Our value depends ___65___ we add to it.\""
+        "Hearing the news, his father was ___64___ and asked, \"My boy, what did you learn from selling these old shirts?\" John answered, \"Our value depends on ___65___ we add to it.\""
       ],
       "translation": [
         {
@@ -2855,7 +2855,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 14,
-          "en": "John answered, \"Our value depends [[65|how much]] we add to it.\"",
+          "en": "John answered, \"Our value depends on [[65|how much]] we add to it.\"",
           "zh": "约翰回答说：“我们的价值取决于我们为它增添了多少（附加值）。”",
           "words": [
             {
@@ -3479,7 +3479,7 @@ window.JINAN_PAPERS.push({
         "The next morning Lisa (68) ______ (wake) and looked around, \"Mom, if you die, grandparents die and I die, too, how about this room? Will it be empty?\"",
         "\"Your baby can live in it,\" said her mother.",
         "Lisa seemed (69) ______ (understand), \"Oh, I see. After my baby dies, my baby's baby can live on in!\" She felt a sense of relief as her mother forced a smile.",
-        "Lisa grew (70) ______ (happy) as if she had forgotten this subject. At five, she continued that talk. One night, she asked her mother in the bed, \"Where will people go after they die?\"",
+        "Lisa grew (70) ______ (happy) as if she had forgotten this subject. At five, she continued that talk. One night, she asked her mother in bed, \"Where will people go after they die?\"",
         "\"All of (71) ______ (they) will go to the heaven.\"",
         "\"Mom, after you die, you'll go to the heaven. And after I die, I'll go to the heaven, too. We'll both become white (72) ______ (cloud), and we'll play in the sky together!\"",
         "\"But (73) ______ can you find me?\"",
@@ -3648,7 +3648,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "One night, she asked her mother in the bed, \"Where will people go after they die?\"",
+          "en": "One night, she asked her mother in bed, \"Where will people go after they die?\"",
           "zh": "一天晚上，她在床上问妈妈：“人们去世后都会去哪里呢？”",
           "words": []
         },

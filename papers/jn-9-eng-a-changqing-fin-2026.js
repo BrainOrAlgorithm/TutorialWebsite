@@ -974,7 +974,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "C · Voice Shopping and AI Assistants",
       "passage": [
         "Brooke wanted a dollhouse and some sugar cookies. So the 6-year-old girl asked Alexa to get them. Alexa wasn't her mom or sister. It was a voice-activated home assistant (语音助手) powered by artificial intelligence (AI). Alexa quickly made Brooke's wishes come true. A few days later, much to her parents' surprise, a $170 dollhouse and four pounds of cookies arrived at their house. (They ate the cookies and donated the dollhouse to a local hospital.) And that's not the end of the story. When a news reporter told the story of what happened on TV, Alexa devices in many listeners' homes woke up and tried to order dollhouses!",
-        "Alexa isn't the only AI ready to order up gifts for you. Apple HomePod has Siri, and Google Home has its Assistant. People who own these devices use them mainly for listening to music, checking the weather, and setting times. According to a report from The Information, voice shopping is not very common yet. People who do it mainly order simple things like paper towels. But many experts predict a boom (暴涨) in voice shopping in the near future. Is that a good thing?",
+        "Alexa isn't the only AI ready to order up gifts for you. Apple HomePod has Siri, and Google Home has its Assistant. People who own these devices use them mainly for listening to music, checking the weather, and setting timers. According to a report from The Information, voice shopping is not very common yet. People who do it mainly order simple things like paper towels. But many experts predict a boom (暴涨) in voice shopping in the near future. Is that a good thing?",
         "Convenience is the main advantage of voice shopping. You can shout out an order as soon as you think of it, even if you're cooking, cleaning, or driving. In addition, people with disabilities who are unable to use a keyboard or mouse can shop without others' help.",
         "But voice shopping also has its <u>**downsides**</u>. Unwanted dollhouses aren't the biggest problem. It's usually very easy to cancel an order or return items. The thing that worries some people is that these assistants are always listening. They have to be able to respond when you want them to. So they listen for \"Alexa\" or \"OK Google\" or another command. When they hear it, they start recording (录音) the conversation. Some have worried about what happens to these recordings. Will companies be allowed to use them to learn about people's shopping habits?"
       ],
@@ -1073,7 +1073,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "People who own these devices use them mainly for listening to music, checking the weather, and setting times.",
+          "en": "People who own these devices use them mainly for listening to music, checking the weather, and setting timers.",
           "zh": "拥有这些设备的人主要用它们来听音乐、查天气和定时。",
           "words": [
             {

@@ -1709,8 +1709,7 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passageTitle": "Two Wooden Butterflies",
-      "passage": "For my 56th birthday, my daughter Beth bought me two beautiful wooden butterflies. I hung them on my wall so that I can see them during the day. They often remind me of ____21____.\n\nOur love of butterflies goes ____22____ many years. My mom died of cancer (癌症) when I was only 25 years old. Beth was only a baby at that time and had no memories of her ____23____. I try to make up for it by telling stories of my mom to her. But each time I told, Beth looked a little ____24____, for I could always see tears (眼泪) in her eyes. One day when we were at the playground, Beth suddenly said how much she ____25____ to have her grandma around, seeing other happy kids with grandmas. This time I told her how much her grandma loved her. I said grandma was ____26____ over her from Heaven (天堂) and maybe she was even taking a ____27____ on the back of a butterfly to come down. At that very moment, a butterfly ____28____, flying around Beth's face and then it flew away. Then we both laughed with our ____29____ full of love and joy.\n\nSince then, both Beth and I have seemed to attract (吸引) butterflies like flowers. ____30____ we stay outside, they would fly down to us. As they ____31____ around us, Beth always reaches out hands and dances with them. And each time we are reminded of my mom's love as if she never ____32____. The only time this doesn't happen is during the coldest months of the year because ____33____ insects can get through freezing weather. Now during those times I can take a look at the two butterflies my daughter bought ____34____. We all need reminders that we are loved by those who have passed away and those who are still ____35____ us.",
-      "passageZh": "在我 56 岁生日那天，女儿贝丝给我买了两只精美的木制蝴蝶。我把它们挂在墙上，好让白天总能看见。它们常常让我回想起爱。\n\n我们对蝴蝶的喜爱可以追溯到很多年前。我 25 岁那年，妈妈因癌症去世了。那时贝丝还是个婴儿，对自己的外婆毫无记忆。我试着给她讲妈妈的故事来弥补这份遗憾。但每次讲起，贝丝看起来都有点难过，因为我总能看见她眼中的泪水。有一天在游乐场里，看着其他孩子在外婆陪伴下开心地玩耍，贝丝突然说她多么希望外婆也能陪在身边。这一次，我告诉她外婆有多爱她。我说外婆正从天堂守护着她，说不定还会乘在蝴蝶背上飞下来看她。就在那一刻，一只蝴蝶突然出现了，在贝丝脸庞旁盘旋飞舞后才飞走。那一瞬间我们都笑了，心中满溢着爱与喜悦。\n\n从那以后，贝丝和我仿佛像花朵一样总能吸引蝴蝶。每当我们在户外时，它们就会飞落到我们身旁。当蝴蝶在我们周围盘旋时，贝丝总是伸出双手和它们共舞。每一次，我们都会想起妈妈的爱，仿佛她从未离开过。唯有在一年中最寒冷的月份不会出现这种情景，因为很少有昆虫能熬过严寒天气。如今在那些寒冷的时节里，我便可以看看女儿送给我的这两只木蝴蝶。我们都需要这样的提醒：无论是已经离去的人，还是依然陪伴在我们身边的人，都在深深爱着我们。"
+      "passage": "For my 56th birthday, my daughter Beth bought me two beautiful wooden butterflies. I hung them on my wall so that I can see them during the day. They often remind me of ____21____.\n\nOur love of butterflies goes ____22____ many years. My mom died of cancer (癌症) when I was only 25 years old. Beth was only a baby at that time and had no memories of her ____23____. I try to make up for it by telling stories of my mom to her. But each time I told, Beth looked a little ____24____, for I could always see tears (眼泪) in her eyes. One day when we were at the playground, Beth suddenly said how much she ____25____ to have her grandma around, seeing other happy kids with grandmas. This time I told her how much her grandma loved her. I said grandma was ____26____ over her from Heaven (天堂) and maybe she was even taking a ____27____ on the back of a butterfly to come down. At that very moment, a butterfly ____28____, flying around Beth's face and then it flew away. Then we both laughed with our ____29____ full of love and joy.\n\nSince then, both Beth and I have seemed to attract (吸引) butterflies like flowers. ____30____ we stay outside, they would fly down to us. As they ____31____ around us, Beth always reaches out hands and dances with them. And each time we are reminded of my mom's love as if she never ____32____. The only time this doesn't happen is during the coldest months of the year because ____33____ insects can get through freezing weather. Now during those times I can take a look at the two butterflies my daughter bought ____34____. We all need reminders that we are loved by those who have passed away and those who are still ____35____ us."
     },
     {
       "id": "sec-dialogue",
@@ -1950,7 +1949,126 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passage": "A: Hi, James, it's good to see you again.\nB: Hi, Becky.\nA: ____36____\nB: Yes, I came here for some meetings.\nA: ____37____\nB: For four days. I'm going back on Friday. Well, how's your brother Josey?\nA: He's fine. Oh, he and I are getting together for dinner today. ____38____\nB: Yeah, that would be nice. I'll have a meeting in an hour. I can meet you later.\nA: That's fine. ____39____\nB: In Wanda Mall. I'll call you when it's over.\nA: All right. I'll pick you up there.\nB: OK. No problem.\nA: ____40____",
-      "passageZh": "A（贝基）：嗨，詹姆斯，很高兴再次见到你。\nB（詹姆斯）：嗨，贝基。\nA：【36】你是来这里出差工作的吗？\nB：是的，我来这里参加几个会议。\nA：【37】你要在这里待多久？\nB：待四天，周五回去。对了，你弟弟乔西最近怎么样？\nA：他挺好的。哦，我和他今天要一起吃晚饭。【38】你想加入我们吗？\nB：好呀，那太棒了。我一小时后还有个会，晚点可以和你们碰面。\nA：没问题。【39】你将在哪里开会？\nB：在万达广场。会议结束后我给你打电话。\nA：好的，我到时候去那儿接你。\nB：好的，没问题。\nA：【40】回头见。"
+      "translation": [
+        {
+          "para": 1,
+          "en": "A: Hi, James, it's good to see you again.",
+          "zh": "A：嗨，詹姆斯，很高兴再次见到你。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "B: Hi, Becky.",
+          "zh": "B：嗨，贝姬。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "A: [[36|Are you here for work?]]",
+          "zh": "A：你是来这里工作的吗？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "B: Yes, I came here for some meetings.",
+          "zh": "B：是的，我来这里参加一些会议。",
+          "words": [
+            {
+              "w": "meeting",
+              "pos": "n.",
+              "zh": "会议"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: [[37|How long will you stay here?]]",
+          "zh": "A：你要在这里待多久？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "B: For four days. I'm going back on Friday. Well, how's your brother Josey?",
+          "zh": "B：待四天。我星期五回去。对了，你的兄弟乔西怎么样？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "A: He's fine. Oh, he and I are getting together for dinner today. [[38|Do you want to join us?]]",
+          "zh": "A：他很好。噢，他和我今天要聚在一起吃晚饭。你想加入我们吗？",
+          "words": [
+            {
+              "w": "get together",
+              "pos": "phr.",
+              "zh": "聚在一起"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "B: Yeah, that would be nice. I'll have a meeting in an hour. I can meet you later.",
+          "zh": "B：好啊，那会很不错。我一个小时后要开会。我可以晚些时候和你们见面。",
+          "words": [
+            {
+              "w": "in an hour",
+              "pos": "phr.",
+              "zh": "一个小时后"
+            },
+            {
+              "w": "later",
+              "pos": "adv.",
+              "zh": "晚些时候；后来"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: That's fine. [[39|Where will you have the meeting?]]",
+          "zh": "A：那没问题。你将在哪里开会？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "B: In Wanda Mall. I'll call you when it's over.",
+          "zh": "B：在万达广场。会议结束时我会给你打电话。",
+          "words": [
+            {
+              "w": "mall",
+              "pos": "n.",
+              "zh": "购物中心"
+            },
+            {
+              "w": "be over",
+              "pos": "phr.",
+              "zh": "结束"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: All right. I'll pick you up there.",
+          "zh": "A：好的。我会去那里接你。",
+          "words": [
+            {
+              "w": "pick sb. up",
+              "pos": "phr.",
+              "zh": "（开车）接某人"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "B: OK. No problem.",
+          "zh": "B：好的。没问题。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "A: [[40|See you then.]]",
+          "zh": "A：到时候见。",
+          "words": []
+        }
+      ]
     },
     {
       "id": "sec-read-a",
@@ -2049,7 +2167,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "They went to Mr. White's house. There were nothing but red beautiful curtains (窗帘) on the wall.",
+          "en": "They went to Mr. White's house. There was nothing but red beautiful curtains (窗帘) on the wall.",
           "zh": "他们来到怀特先生家，墙上只有漂亮的红窗帘。",
           "words": [
             {
@@ -2323,8 +2441,7 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passageTitle": "Who Drew Best?",
-      "passage": "Mr. Black and Mr. White were two very famous artists in the city. Their drawings were so great and popular that people who could get a drawing would be very proud. People thought they drew as well as each other. But Mr. Black and Mr. White wanted to see who could draw the best picture.\n\nOne day they asked an old man to be the judge. Mr. Black drew an apple tree. He put his picture in the field. Soon the birds came and tried to eat the apples. The old man saw it and said excitedly, \"You have certainly won. Mr. White cannot draw so good a picture as yours. But we will go to see his picture.\"\n\nThey went to Mr. White's house. There were nothing but red beautiful curtains (窗帘) on the wall. The old man asked, \"Where is your picture, Mr. White?\" With a smile, Mr. White said, \"Lift the curtains, and you will find my picture.\" The old man reached out hands to lift the curtains but found that they were drawn there. They were Mr. White's picture. The old man said, \"Birds thought the apples were real. Men thought the curtains were real. So Mr. White won. His picture is the best one.\"",
-      "passageZh": "布莱克先生和怀特先生是城里两位非常有名的画家。他们的画作极其出色、广受欢迎，谁能得到一幅都会倍感自豪。人们觉得两人画艺难分伯仲，但布莱克先生和怀特先生却想比一比究竟谁画得最好。\n\n一天，他们请一位老人担任裁判。布莱克先生画了一棵苹果树，并把画放到田野里。很快，小鸟飞过来啄食画上的苹果。老人看到这一幕兴奋地说：“你肯定赢了。怀特先生不可能画出像你一样出色的画，不过我们还是去看看他的作品吧。”\n\n他们来到怀特先生家里，只见墙上除了漂亮的红窗帘外什么也没有。老人问道：“怀特先生，您的画在哪里呢？”怀特先生微笑着说：“掀开窗帘，您就会看到我的画了。”老人伸手去掀窗帘，却发现窗帘竟然是画在墙上的——那正是怀特先生的画作！老人赞叹道：“小鸟以为苹果是真的，而人以为窗帘是真的。因此怀特先生赢了，他的画才是最棒的。”"
+      "passage": "Mr. Black and Mr. White were two very famous artists in the city. Their drawings were so great and popular that people who could get a drawing would be very proud. People thought they drew as well as each other. But Mr. Black and Mr. White wanted to see who could draw the best picture.\n\nOne day they asked an old man to be the judge. Mr. Black drew an apple tree. He put his picture in the field. Soon the birds came and tried to eat the apples. The old man saw it and said excitedly, \"You have certainly won. Mr. White cannot draw so good a picture as yours. But we will go to see his picture.\"\n\nThey went to Mr. White's house. There was nothing but red beautiful curtains (窗帘) on the wall. The old man asked, \"Where is your picture, Mr. White?\" With a smile, Mr. White said, \"Lift the curtains, and you will find my picture.\" The old man reached out hands to lift the curtains but found that they were drawn there. They were Mr. White's picture. The old man said, \"Birds thought the apples were real. Men thought the curtains were real. So Mr. White won. His picture is the best one.\""
     },
     {
       "id": "sec-read-b",
@@ -2489,7 +2606,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "You need to test expensive beds by sleeping on one bed eight hours a day, every day for a week. In the end, you have to write a report about the beds about if they make a good sleep.",
+          "en": "You need to test expensive beds by sleeping on one bed eight hours a day, every day for a week. In the end, you have to write a report about whether the beds give you a good sleep.",
           "zh": "你需要测试昂贵的床：每天在一张床上睡 8 小时，连续一周天天如此。最后，你必须写一份关于这些床的报告，说明它们能不能让人睡个好觉。",
           "words": [
             {
@@ -2572,7 +2689,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "C",
-              "text": "Taste new sweet and write about them."
+              "text": "Taste new sweets and write about them."
             },
             {
               "key": "D",
@@ -2584,7 +2701,7 @@ window.JINAN_PAPERS.push({
           "keyPoint": "细节定位 · 工作职责准确核对",
           "analysis": "**① 原文定位**：`The Sweetest Job` 栏写明：“When a new sweet is invented, it will be sent to you. What you need to do is **to eat it and write a report about it**.”（品尝新糖果并撰写评测报告）。\n**② 干扰排除**：糖果会寄给你，无需每天去工厂（排除 A）；只品尝新研发的糖果而非工厂所有糖果（排除 B）；是否投产的决定由工厂作出（`a decision is made`，排除 D）。官方答案：C。",
           "handout": {
-            "core": "eat it（new sweet）and write a report about it → Taste new sweet and write about them（C）。",
+            "core": "eat it（new sweet）and write a report about it → Taste new sweets and write about them（C）。",
             "trap": "D 项偷换施动者：测试员只写报告，工厂再做生产决策。",
             "vocab": [
               "make a decision 做决定"
@@ -2731,8 +2848,7 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passageTitle": "Interesting Jobs Called Testers",
-      "passage": "What is your dream job, a pilot or a singer? What do you hope your job is like? Here are some jobs called testers. Would you like to join?\n\n**The Sweetest Job**\nWill you come and be a sweet tester in our candy factory? It is probably the best job you have ever heard. When a new sweet is invented, it will be sent to you. What you need to do is to eat it and write a report about it. Then a decision is made about whether to produce it or not.\n* You will be paid 100 dollars each time, but not sure how often.\n* Call us at 349-9878.\n\n**Lonely Island Job**\nDo you wish to live on a beautiful island and get paid? Here is such a job that you have to stay on an island on your own in a small house. You spend every day (30 days in total) swimming, exploring (探索) and hiking. Then you have to write a report to show if the island is good enough to develop tourism.\n* You will be paid 150 dollars a day.\n* Email us at lonelyisland@yy.com with your name and hobbies.\n\n**Sleeping on the Job**\nUsually sleeping on the job would make you lose your job. But here you will be paid to sleep. You need to test expensive beds by sleeping on one bed eight hours a day, every day for a week. In the end, you have to write a report about the beds about if they make a good sleep.\n* You will be paid 20 dollars an hour.\n* Call us at 562-8814.",
-      "passageZh": "你梦想中的职业是什么？飞行员还是歌手？你希望自己的工作是什么样的？下面介绍几份叫作“体验测试员”的工作，你想加入吗？\n\n**最甜蜜的工作**\n你愿意来我们糖果厂当一名糖果品鉴师吗？这大概是你听说过最棒的工作。每当研发出新糖果时，我们会寄给你。你要做的就是品尝它并写一份评测报告，然后工厂再决定是否投入生产。\n• 每次报酬 100 美元，但频次不固定。\n• 联系电话：349-9878。\n\n**孤岛体验工作**\n你想住在风景优美的海岛上还能领薪水吗？这份工作要求你独自住进岛上的一座小屋里，每天（共计 30 天）游泳、探索和徒步旅行，之后撰写一份报告，评估这座岛是否适合开发旅游业。\n• 报酬每天 150 美元。\n• 请将姓名和爱好发送邮件至 lonelyisland@yy.com。\n\n**上班睡觉的工作**\n平时上班睡觉会丢掉饭碗，但在这里睡觉就能拿薪水。你需要测试高档床具：连续一周，每天在一张床上睡满 8 小时，最后写一份报告说明这些床是否能带来良好的睡眠。\n• 报酬每小时 20 美元。\n• 联系电话：562-8814。"
+      "passage": "What is your dream job, a pilot or a singer? What do you hope your job is like? Here are some jobs called testers. Would you like to join?\n\n**The Sweetest Job**\nWill you come and be a sweet tester in our candy factory? It is probably the best job you have ever heard. When a new sweet is invented, it will be sent to you. What you need to do is to eat it and write a report about it. Then a decision is made about whether to produce it or not.\n* You will be paid 100 dollars each time, but not sure how often.\n* Call us at 349-9878.\n\n**Lonely Island Job**\nDo you wish to live on a beautiful island and get paid? Here is such a job that you have to stay on an island on your own in a small house. You spend every day (30 days in total) swimming, exploring (探索) and hiking. Then you have to write a report to show if the island is good enough to develop tourism.\n* You will be paid 150 dollars a day.\n* Email us at lonelyisland@yy.com with your name and hobbies.\n\n**Sleeping on the Job**\nUsually sleeping on the job would make you lose your job. But here you will be paid to sleep. You need to test expensive beds by sleeping on one bed eight hours a day, every day for a week. In the end, you have to write a report about whether the beds give you a good sleep.\n* You will be paid 20 dollars an hour.\n* Call us at 562-8814."
     },
     {
       "id": "sec-read-c",
@@ -3082,7 +3198,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "D",
-              "text": "Let down."
+              "text": "Lets down."
             }
           ],
           "answer": "B",
@@ -3151,8 +3267,7 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passageTitle": "Pi Day Around Us",
-      "passage": "March 14 is Pi (π) Day, the yearly celebration of a never-ending number — π (3.14159...). The tradition began on March 14, 1988, when a scientist, called Larry Shaw, connected March 14 (3.14) with the number of (3.14159...) and asked his teammates to mark the day by eating pies. Later, more and more people began to celebrate Pi Day each year, and in 2009 the US lawmakers announced Pi Day an official holiday. Pi Day has been noticed in different ways by different groups of people in America.\n\nRestaurants celebrate Pi Day with special selling of pies. Blaze Pizza has continued its tradition by offering a kind of pizza for just $3.14. Blaze Pizza's boss Jim Mizes said, \"We guessed that we would serve as many as a quarter-million pizzas at $3.14 and even more on Pi Day of this year. We think Blaze fans across the US and Canada would come in to celebrate with us.\"\n\nSome women scientists also celebrate Pi Day. Since 2015, to encourage more girls to work on science, technology, engineering and mathematics, some women scientists have been wearing purple on Pi Day. They also ask women of all ages and backgrounds to join them by wearing the same color on March 13-14.\n\nNASA's Jet Propulsion Laboratory will join in the fun with their yearly \"Pi in the Sky\" challenge. The fun activities are designed to encourage students from 5th to 12th grade to help NASA scientists solve real-world problems using π. Each year, many students take the \"Pi in the Sky\" challenge to help NASA scientists with their scientific research, which greatly **<u>benefits</u>** students in their future study.\n\nThough Pi Day celebrations are rather new, π has been around for thousands of years. 4,000 years ago, Babylonians calculated (计算) the area of a circle, giving π a value of 3. The ancient Egyptians came closer to the real number with 3.165 in 1650 BC. Archimedes of Syracuse (287-212 BC) was the first to calculate it mathematically. The Greek scientist gave his number between 3+(1/7) and 3+(10/71), which is much closer to \"3.14159...\".",
-      "passageZh": "3 月 14 日是圆周率（π）日，是一年一度庆祝无限不循环小数 π（3.14159……）的节日。这一传统始于 1988 年 3 月 14 日，当时科学家拉里·肖将 3 月 14 日（3.14）与数字 3.14159…… 联系起来，邀请同事们通过吃派来纪念这一天。后来，每年庆祝圆周率日的人越来越多，2009 年美国立法机构正式宣布圆周率日为官方节日。在美国，不同群体正以各自独特的方式关注并庆祝这一天。\n\n餐厅会通过特价派活动庆祝圆周率日。布雷兹披萨店延续传统，以仅 3.14 美元的价格推出一款披萨。该店老板吉姆·米泽斯表示：“我们预计今年圆周率日能以 3.14 美元卖出多达 25 万张披萨，甚至更多。我们相信全美和加拿大的布雷兹粉丝都会前来同庆。”\n\n一些女性科学家也在庆祝圆周率日。自 2015 年起，为鼓励更多女孩投身科学、技术、工程和数学领域，部分女科学家在圆周率日当天身穿紫色服装，并号召各年龄、各背景的女性在 3 月 13 日至 14 日穿同色服装共同响应。\n\n美国国家航空航天局（NASA）喷气推进实验室也通过一年一度的“太空中的 π”挑战赛加入这场盛事。这项趣味活动旨在鼓励五至十二年级学生运用 π 协助 NASA 科学家解决现实难题。每年众多学生参加挑战、助力科研，这对他们未来的学习大有裨益。\n\n虽然圆周率日的庆祝活动出现得相对较晚，但 π 已经存在了数千年。四千年前，巴比伦人计算圆的面积时将 π 取值为 3；公元前 1650 年古埃及人得出更接近真实值的 3.165；叙拉古的阿基米德（公元前 287—前 212 年）则是首位通过数学方法推算 π 的人，这位希腊科学家给出的区间介于 3+(1/7) 与 3+(10/71) 之间，更加接近“3.14159……”。"
+      "passage": "March 14 is Pi (π) Day, the yearly celebration of a never-ending number — π (3.14159...). The tradition began on March 14, 1988, when a scientist, called Larry Shaw, connected March 14 (3.14) with the number of (3.14159...) and asked his teammates to mark the day by eating pies. Later, more and more people began to celebrate Pi Day each year, and in 2009 the US lawmakers announced Pi Day an official holiday. Pi Day has been noticed in different ways by different groups of people in America.\n\nRestaurants celebrate Pi Day with special selling of pies. Blaze Pizza has continued its tradition by offering a kind of pizza for just $3.14. Blaze Pizza's boss Jim Mizes said, \"We guessed that we would serve as many as a quarter-million pizzas at $3.14 and even more on Pi Day of this year. We think Blaze fans across the US and Canada would come in to celebrate with us.\"\n\nSome women scientists also celebrate Pi Day. Since 2015, to encourage more girls to work on science, technology, engineering and mathematics, some women scientists have been wearing purple on Pi Day. They also ask women of all ages and backgrounds to join them by wearing the same color on March 13-14.\n\nNASA's Jet Propulsion Laboratory will join in the fun with their yearly \"Pi in the Sky\" challenge. The fun activities are designed to encourage students from 5th to 12th grade to help NASA scientists solve real-world problems using π. Each year, many students take the \"Pi in the Sky\" challenge to help NASA scientists with their scientific research, which greatly **<u>benefits</u>** students in their future study.\n\nThough Pi Day celebrations are rather new, π has been around for thousands of years. 4,000 years ago, Babylonians calculated (计算) the area of a circle, giving π a value of 3. The ancient Egyptians came closer to the real number with 3.165 in 1650 BC. Archimedes of Syracuse (287-212 BC) was the first to calculate it mathematically. The Greek scientist gave his number between 3+(1/7) and 3+(10/71), which is much closer to \"3.14159...\"."
     },
     {
       "id": "sec-read-d",
@@ -3529,7 +3644,7 @@ window.JINAN_PAPERS.push({
           "num": 60,
           "points": 2,
           "score": 2,
-          "stem": "Which of the following way is not used by the writer to introduce face blindness?",
+          "stem": "Which of the following ways is not used by the writer to introduce face blindness?",
           "options": [
             {
               "key": "A",
@@ -3570,8 +3685,7 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passageTitle": "Understanding Face Blindness",
-      "passage": "If you ever run into Brad Pitt, chances are he won't recognize (识别) you the second time around. That's because the famous actor has face blindness (脸盲症).\n\nFace blindness is the inability to recognize or remember faces, including one's own. It can cause problems in relationships and in the workplace. Some people with face blindness also have difficulty recognizing animals and telling the differences between objects, such as cars. Others have a much harder time and experience nervousness, depression and fear of social situations.\n\nThere are two main kinds of face blindness. Acquired face blindness is caused by brain damage (损伤). Harm to the right side of the brain is more likely to influence your ability to recognize faces you used to know. It is lesser-known and may take a turn for the better. The other main kind of face blindness is born with or developmental, which is much more common. Although it was considered hard-to-find before, scientists now estimate (估计) as much as 2.5 percent of Americans may be developing it. The cause of developmental face blindness is still unknown, but it does appear to run in families. A person with the second kind of face blindness never fully develops the ability to recognize faces.\n\nAdults with face blindness may not realize that other people can recognize and remember faces. They may think they are the \"normal\" ones. However, a person who develops face blindness following a damage may notice the loss of the ability right away. Children with the illness may have trouble making friends, since they can't easily recognize others. They usually befriend people with easily recognizable features (特征). They may also find it difficult to tell family members apart according to sight or tell the differences between characters in movies.\n\nAt present, there is no treatment for face blindness. However, there are training programs to help these people, such as focusing on the voice, hairstyle and clothing. It may help to make a list of features in mind, such as tall, brown hair, blue eyes, and remember them rather than trying to recall the face. Sometimes it's the easiest to simply let people know that you have trouble with faces.",
-      "passageZh": "如果你哪天偶遇布拉德·皮特，他第二次见到你时很可能认不出你，因为这位著名演员患有脸盲症。\n\n脸盲症是指无法识别或记住人脸（甚至包括自己的脸）的症状。它会在人际关系和职场中引发困扰。部分脸盲症患者还难以辨认动物以及区分汽车等物体，另一些人则更为痛苦，会在社交场合感到紧张、沮丧甚至恐惧。\n\n脸盲症主要有两种类型。获得性脸盲症由脑损伤引起，右脑受损更有可能影响辨认熟人面孔的能力；这一类型较少为人知，但存在好转的可能。另一种主要类型是先天性或发育性脸盲症，要常见得多。尽管过去认为这种病症很罕见，但科学家如今估计高达 2.5% 的美国人可能患有此类脸盲症。发育性脸盲症的病因尚不明确，但似乎具有家族遗传倾向，这类患者永远无法完全形成识别人脸的能力。\n\n患有脸盲症的成年人可能意识不到别人能够识别并记住面孔，反而以为自己才是“正常人”；然而，因脑损伤而患上脸盲症的人则会立刻察觉自己丧失了这项能力。患病儿童由于难以认出他人，交朋友时往往会遇到困难，他们通常会和那些外貌特征容易辨识的人交朋友，还可能难以凭长相区分家人，或分不清电影里的不同角色。\n\n目前脸盲症尚无治愈方法，但已有训练课程能为患者提供帮助，例如把注意力集中在声音、发型和衣着上。在脑海中列出对方的特征清单（如高个子、棕色头发、蓝眼睛）并加以记忆，而不是强迫自己回想长相，可能会很有帮助。有时，最省心的做法就是坦然告知对方自己记不住人脸。"
+      "passage": "If you ever run into Brad Pitt, chances are he won't recognize (识别) you the second time around. That's because the famous actor has face blindness (脸盲症).\n\nFace blindness is the inability to recognize or remember faces, including one's own. It can cause problems in relationships and in the workplace. Some people with face blindness also have difficulty recognizing animals and telling the differences between objects, such as cars. Others have a much harder time and experience nervousness, depression and fear of social situations.\n\nThere are two main kinds of face blindness. Acquired face blindness is caused by brain damage (损伤). Harm to the right side of the brain is more likely to influence your ability to recognize faces you used to know. It is lesser-known and may take a turn for the better. The other main kind of face blindness is born with or developmental, which is much more common. Although it was considered hard-to-find before, scientists now estimate (估计) as much as 2.5 percent of Americans may be developing it. The cause of developmental face blindness is still unknown, but it does appear to run in families. A person with the second kind of face blindness never fully develops the ability to recognize faces.\n\nAdults with face blindness may not realize that other people can recognize and remember faces. They may think they are the \"normal\" ones. However, a person who develops face blindness following a damage may notice the loss of the ability right away. Children with the illness may have trouble making friends, since they can't easily recognize others. They usually befriend people with easily recognizable features (特征). They may also find it difficult to tell family members apart according to sight or tell the differences between characters in movies.\n\nAt present, there is no treatment for face blindness. However, there are training programs to help these people, such as focusing on the voice, hairstyle and clothing. It may help to make a list of features in mind, such as tall, brown hair, blue eyes, and remember them rather than trying to recall the face. Sometimes it's the easiest to simply let people know that you have trouble with faces."
     },
     {
       "id": "sec-fill",
@@ -3951,8 +4065,7 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passageTitle": "A Rooftop Farm in Toronto",
-      "passage": "When we talk about food farming, we usually think of green fields in the countryside, far from the city.\n\nLast year, Sam Chee (61)______ (work) on a very different kind of farm, in the center of Toronto. He grew fruit, vegetables and herbs. But not many people knew the farm was on top of a building, fifty (62)______ (meter) above the ground.\n\nThe tops of buildings are often just wasted space, (63)______ Sam can use this space to grow food. He tells us (64)______ it works. \"We grow everything in big pots and boxes — there are hundreds of them. We save rain (65)______ (water) the plants when the weather is dry.\"\n\nThe rooftop farm belongs to a restaurant called Green Garden. About half the restaurant's vegetables (66)______ (produce) there. It is the rooftop farm that makes Green Garden special. Sam and his workmates don't need to buy vegetables from anywhere.\n\nThe food from the rooftop farm is (67)______ (real) fresh, too. \"When the fruit and vegetables are ready, we can pick and use (68)______ (they) right away. They taste much (69)______ (good) than those from normal farms,\" says Sam. \"I hope that there (70)______ (be) more rooftop farms in the city soon. It could be the farming of the future.\"",
-      "passageZh": "说起农业种植，我们通常会想到远离城市的乡村绿野。\n\n去年，萨姆·奇在多伦多市中心一座截然不同的农场工作。他种植水果、蔬菜和香草，但很少有人知道这座农场竟建在一栋距离地面 50 米高的楼顶上。\n\n楼顶往往只是被闲置浪费的空间，但萨姆却能利用这片空间种植食物。他向我们介绍了农场的运作方式：“我们把所有作物都种在大花盆和种植箱里——足足有好几百个。我们还会收集雨水，在天气干燥时用来浇灌植物。”\n\n这座屋顶农场隶属于一家名叫“绿园”的餐厅，餐厅大约一半的蔬菜都产自这里。正是这座屋顶农场让“绿园”与众不同，萨姆和同事们无需再到处采购蔬菜。\n\n屋顶农场的食材也非常新鲜。“果蔬成熟时，我们可以立刻采摘使用。它们尝起来比普通农场种的美味得多，”萨姆说，“我希望不久之后城市里会出现更多屋顶农场，这或许就是未来的农业模式。”"
+      "passage": "When we talk about food farming, we usually think of green fields in the countryside, far from the city.\n\nLast year, Sam Chee (61)______ (work) on a very different kind of farm, in the center of Toronto. He grew fruit, vegetables and herbs. But not many people knew the farm was on top of a building, fifty (62)______ (meter) above the ground.\n\nThe tops of buildings are often just wasted space, (63)______ Sam can use this space to grow food. He tells us (64)______ it works. \"We grow everything in big pots and boxes — there are hundreds of them. We save rain (65)______ (water) the plants when the weather is dry.\"\n\nThe rooftop farm belongs to a restaurant called Green Garden. About half the restaurant's vegetables (66)______ (produce) there. It is the rooftop farm that makes Green Garden special. Sam and his workmates don't need to buy vegetables from anywhere.\n\nThe food from the rooftop farm is (67)______ (real) fresh, too. \"When the fruit and vegetables are ready, we can pick and use (68)______ (they) right away. They taste much (69)______ (good) than those from normal farms,\" says Sam. \"I hope that there (70)______ (be) more rooftop farms in the city soon. It could be the farming of the future.\""
     },
     {
       "id": "sec-gap75",
@@ -4415,8 +4528,7 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passageTitle": "Red Nose Day: Laughter for Charity",
-      "passage": "An old saying goes \"Laughter is the best medicine\", and doctors have found that it's really true. They don't know why, but laughter is good for our heart, our blood circulation, and our immune system. So, next time you are getting stress from your school work, you know what you could do: ____71____\n\nThe Comic Relief, a group that helps people in need, uses laughter to raise money. Every two years in spring, many English people put on a red nose, make a fool of themselves. ____72____ Examples of \"silly things\" you can do are:\n* Invite friends round to your house to watch funny films. They have to pay to watch the films — those with the most comfortable chairs pay more — and for food and drinks.\n* Hold a talent show at school and ask your friends, classmates and teachers to sing, dance or tell jokes. ____73____\n* Have a \"red nose party\" at your house. All your friends come dressed in red — including red nose — and you serve red food and drinks. ____74____\n\nThe group has helped people for more than 30 years now. ____75____ More than 1 billion pounds! The idea of Red Nose Day has travelled to other countries, too. In New Zealand, for example, people have made big red noses which they put on the fronts of cars and even buildings.",
-      "passageZh": "古语有云“笑是最好的良药”，医生也证实这确实不假。尽管原因尚不完全明了，但大笑有益于心脏、血液循环和免疫系统。因此，下次你因为学业感到压力时，就知道该怎么做了：【71】试着多笑一笑、培养幽默感，看看搞笑电影。\n\n“喜剧救济”是一个帮扶困苦人群的慈善组织，它借助欢笑来筹集善款。每隔两年的春天，许多英国人都会戴上红鼻子、故意出丑逗乐。【72】他们还会做各种“傻事”逗自己和别人发笑。你可以尝试的“傻事”包括：\n• 邀请朋友来家里看搞笑电影。大家需要付钱观影——坐最舒服椅子的人出钱更多——还要为食物和饮品付费。\n• 在学校举办才艺表演，请朋友、同学和老师唱歌、跳舞或讲笑话。【73】向全校其余师生售卖演出门票。\n• 在家举办一场“红鼻子派对”。所有朋友都要穿红色衣服出场——包括戴上红鼻子——而你则提供红色食物和饮品。【74】如果有人没穿红衣赴约，就会被罚捐款。\n\n该组织帮扶大众至今已逾 30 年。【75】那么自首届红鼻子日以来，他们一共筹集了多少钱呢？超过 10 亿英镑！“红鼻子日”的创意也传播到了其他国家，例如在新西兰，人们甚至制作了巨型红鼻子装在汽车车头乃至建筑物外墙上。"
+      "passage": "An old saying goes \"Laughter is the best medicine\", and doctors have found that it's really true. They don't know why, but laughter is good for our heart, our blood circulation, and our immune system. So, next time you are getting stress from your school work, you know what you could do: ____71____\n\nThe Comic Relief, a group that helps people in need, uses laughter to raise money. Every two years in spring, many English people put on a red nose, make a fool of themselves. ____72____ Examples of \"silly things\" you can do are:\n* Invite friends round to your house to watch funny films. They have to pay to watch the films — those with the most comfortable chairs pay more — and for food and drinks.\n* Hold a talent show at school and ask your friends, classmates and teachers to sing, dance or tell jokes. ____73____\n* Have a \"red nose party\" at your house. All your friends come dressed in red — including red nose — and you serve red food and drinks. ____74____\n\nThe group has helped people for more than 30 years now. ____75____ More than 1 billion pounds! The idea of Red Nose Day has travelled to other countries, too. In New Zealand, for example, people have made big red noses which they put on the fronts of cars and even buildings."
     },
     {
       "id": "sec-situation",

@@ -989,7 +989,7 @@ window.JINAN_PAPERS.push({
           "num": 24,
           "points": 2,
           "score": 2,
-          "stem": "Which floor can you go if you want to know how heavy a cloud is?",
+          "stem": "Which floor can you go to if you want to know how heavy a cloud is?",
           "options": [
             {
               "key": "A",
@@ -1266,13 +1266,6 @@ window.JINAN_PAPERS.push({
             }
           ]
         }
-      ],
-      "passageZh": [
-        "每个人都知道书中藏着宝藏。今年儿童节，我们诚邀你来我们的书店寻宝！",
-        "日期：5月31日—6月2日｜时间：上午8点—下午6点书展期间，全场所有图书均享九折优惠（减价10%）。",
-        "漫画书：喜欢有趣的故事吗？想从无聊中喘口气吗？在寻找激动人心的读物吗？地点：二楼。6岁以下儿童免费赠送毛绒玩具。",
-        "科普书：我们为什么会打嗝？海洋动物如何找到回家的路？一朵云有多重？快来了解这些神奇的事实和更多奥秘吧！地点：三楼。免费赠送饮品！",
-        "冒险书：跟随最著名的探险家埃德·斯塔福德，踏上奇幻之地，邂逅令人难忘的角色！地点：四楼。埃德·斯塔福德系列图书的作者玛格达琳·斯托克顿将于5月31日亲临书展！购买任意一本埃德·斯塔福德图书即可获她亲笔签名！"
       ]
     },
     {
@@ -1796,13 +1789,6 @@ window.JINAN_PAPERS.push({
           "zh": "而且我们也很开心！”他们说。",
           "words": []
         }
-      ],
-      "passageZh": [
-        "“快点，我们走吧！我们要迟到了！”露比大声喊道。",
-        "机器人社团正在儿童科学中心参加全国机器人大赛。查理迅速把他们的机器人放进一个箱子里。保罗拎起箱子，三人一起上了公交车。",
-        "科学中心里有许多学校的参赛队伍。查理开始感到紧张。保罗找到他们学校的桌子，放下了箱子。在组装机器人时，露比突然意识到机器人少了一只手臂。他们三人又在箱子里翻找了一遍，却怎么也找不到。“查理，我觉得你把它落在学校了！我们该怎么办啊？”露比叫道。“对不起，”查理轻声说。保罗建议把书包倒空，看看能不能找到什么有用的东西。",
-        "露比拿起两把尺子，想出一个主意：他们可以用尺子给机器人做一只新手臂。接着，查理在书包里发现了一个乒乓球，说他们可以把它切成两半给机器人做一只手。三个孩子齐心协力做出了一只新手臂，并把它绑在了机器人上。很快，轮到他们上台展示。他们自豪地展示了自己的机器人。评委们很喜欢它，但他们最终没有赢得比赛。",
-        "在回家的路上，孩子们聊起这场竞赛，笑着打趣机器人那只新手臂。查理对自己赛前没有仔细复查箱子表示懊悔，觉得自己该为失利负责。令他既惊讶又欣慰的是，露比和保罗露出了微笑。“没关系，查理。我们尽了最大努力！而且我们也很开心！”他们说。"
       ]
     },
     {
@@ -1815,7 +1801,7 @@ window.JINAN_PAPERS.push({
         "Red is more than just a colour. It is also a symbol of traditional Chinese culture. When it comes to red, we have to mention a great dynasty in our history—the Tang Dynasty.",
         "Most women in the world have fallen in love with red makeup since ancient times, but the women of the Tang Dynasty were the only ones who took the preference for red makeup to the extreme (极致). The women of the Tang Dynasty were all beauty makeup masters. Many great makeup styles appeared. After thousands of years, the confidence of women in the age of red makeup can still be seen today.",
         "If we go beyond the times and come back to the red colour itself, we'll find that in our traditional culture, bright red is always a necessary and important colour in wedding ceremonies. \"Wearing red\", also known as \"wearing coloured silk\", as a custom full of the meaning of good luck, is not only an important custom in the history of ancient Chinese marriage ceremonies but also a custom that the ancients would follow on many important events.",
-        "Besides, our ancestor would also \"wear red\" on important events such as when the top scholars (学者) were announced as the \"first\" on the imperial examination (科举考试) rankings. As the poem says, \"On a fine spring day, on a <u>galloping</u> horse, one riding high could enjoy all flowers in Chang'an in one day.\" With the great joy of \"becoming famous overnight\", \"wearing red\" became one of the necessary parts of ceremony for them.",
+        "Besides, our ancestors would also \"wear red\" on important events such as when the top scholars (学者) were announced as the \"first\" on the imperial examination (科举考试) rankings. As the poem says, \"On a fine spring day, on a <u>galloping</u> horse, one riding high could enjoy all flowers in Chang'an in one day.\" With the great joy of \"becoming famous overnight\", \"wearing red\" became one of the necessary parts of ceremony for them.",
         "We've got so many colours on the land but the Chinese people's love for red is deep into the bone. Especially wherever our national flag is, there is a lighthouse of belief. If belief has a colour, it must be the Chinese red. We believe that every Chinese has a touch of proud Chinese red in his heart."
       ],
       "handout": {
@@ -2162,7 +2148,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Besides, our ancestor would also \"wear red\" on important events such as when the top scholars (学者) were announced as the \"first\" on the imperial examination (科举考试) rankings.",
+          "en": "Besides, our ancestors would also \"wear red\" on important events such as when the top scholars (学者) were announced as the \"first\" on the imperial examination (科举考试) rankings.",
           "zh": "此外，我们的祖先在重要的时刻也会“披红”，比如顶尖的学者在科举考试的榜上被宣布为“第一名”的时候。",
           "words": [
             {
@@ -2247,13 +2233,6 @@ window.JINAN_PAPERS.push({
             }
           ]
         }
-      ],
-      "passageZh": [
-        "红色不仅仅是一种颜色，它更是中国传统文化的象征。谈到红色，我们不得不提及中国历史上一个伟大的朝代——唐朝。",
-        "自古以来，世界各地的许多女性都钟爱红妆，但唯有唐代女性将对红妆的偏爱发挥到了极致。唐代女性个个都是美妆大师，涌现出许多精美的妆容样式。历经数千年，红妆时代女性的自信至今依然清晰可见。",
-        "如果我们跨越时代、回归红色本身，就会发现在中国传统文化中，大红始终是婚礼仪式上不可或缺的重要色彩。“披红”又称“披红挂彩”，作为一种蕴含吉祥寓意的习俗，不仅是中国古代婚仪史上的重要传统，也是古人在许多重要场合都会遵循的礼俗。",
-        "此外，我们的先祖在诸如科举考试发榜、揭晓状元等重大喜事上也会“披红”。正如诗云：“春风得意马蹄疾，一日看尽长安花。”伴随“一举成名”的巨大喜悦，“披红”成了他们庆典仪式中必不可少的环节。",
-        "这片土地上色彩斑斓，但中国人对红色的热爱早已深入骨髓。尤其是五星红旗飘扬之处，便有信仰的灯塔。如果信仰有颜色，那一定是中国红。我们相信，每个中国人心中都有一抹骄傲的中国红。"
       ]
     },
     {
@@ -2706,14 +2685,6 @@ window.JINAN_PAPERS.push({
             }
           ]
         }
-      ],
-      "passageZh": [
-        "一项新研究表明，公鸡能够在镜子中认出自己。",
-        "能在镜中认出自己的动物名单并不长，这种能力主要见于海豚、黑猩猩和大象等大脑容量较大的动物。直到最近，在所有鸟类中，只有公鸡展现出了这项特殊能力。",
-        "德国波恩大学的科学家近日对公鸡进行了“标记测试”。测试中，他们在公鸡胸前贴上一个粉色三角形，并允许它照镜子。如果公鸡似乎注意到了这个标记，科学家就认为它认出了自己。然而，当公鸡照镜子时，它们似乎并没有留意标记。科学家需要一种新方法来检验公鸡能否认出自己。",
-        "当有危险——比如头顶有老鹰盘旋——时，公鸡会发出响亮的叫声提醒附近的鸡群。但只有在其他鸡能听到时，公鸡才会鸣叫示警；如果它们独自一只，就会保持安静，以免被老鹰发现。科学家意识到，他们可以利用老鹰的影子来测试公鸡是否认为自己处于独处状态——即使它能在镜中看到“另一只”鸡。",
-        "首先，科学家让公鸡花时间适应身处封闭空间且周围有镜子的环境。接着，他们进行了多项测试，在公鸡上方投射老鹰影子并观察它的反应。没有镜子时，公鸡像往常一样作出反应。但当封闭空间周围放着镜子时，公鸡并没有被骗去以为有另一只公鸡。尽管看到了鹰影，它依然保持沉默——哪怕镜子后面其实藏着另一只公鸡也是如此。",
-        "科学家表示，结果表明公鸡知道镜中看到的是自己而非其他公鸡。他们相信这一发现将鼓励更多科研人员探索检测动物自我认知的更佳方法。"
       ]
     },
     {
@@ -3256,16 +3227,6 @@ window.JINAN_PAPERS.push({
             }
           ]
         }
-      ],
-      "passageZh": [
-        "你曾读过令人爱不释手的故事吗？",
-        "一个好故事需要三个要素：人物、背景和情节。人物是在故事中行动的人或动物。背景是故事发生的时间和地点。情节则是推动故事向前发展的行动。",
-        "人物的行动推动情节发展，故事设定的背景要同时符合人物和情节，而情节又囊括了人物与背景。这三个要素协同作用，共同构成一个好故事。",
-        "假设你的主角是一位热爱绘画的艺术家，生活在现代都市并在画室里工作。但她发现颜料不见了，于是四处寻找。也许颜料一直就在画室里，但那样故事会结束得太快，毫无“冲突”可言。",
-        "相反，不妨设定是有人偷了她的颜料，她必须找出那个人。结果发现那个人正是画家的姐妹。现在就有了冲突——也就是两个或更多角色想要或需要不同的东西。画家的姐妹为什么要偷颜料？这是第一次吗？姐妹俩总是吵架吗？通过这个情节，我们就能讲出许许多多不同类型的故事。",
-        "写故事有两件重要的事要牢记。首先，写故事意味着向读者承诺故事合乎逻辑，不要打破这一承诺。既然前面已经交代故事发生在现代日常，突然加入魔法或机器人就会显得不合情理。",
-        "其次，你的故事是虚构的并不意味着它是谎言。每个故事都蕴含一定的真实性，哪怕它并非真实发生。在上面的例子中，尽管这对姐妹并不存在，但姐妹之间偶尔争吵却是十分真实的。",
-        "如果你的故事足够精彩，还可以将它出版！看到自己的故事铅字印行是一种奇妙的体验。"
       ]
     },
     {
@@ -3628,8 +3589,7 @@ window.JINAN_PAPERS.push({
           "zh": "苏珊：好的，我买了。",
           "words": []
         }
-      ],
-      "passageZh": "店主：欢迎光临我们的服装店。我能为您做些什么？\n苏珊：我想为我的生日派对挑选一件汉服。\n店主：这些都是最新款式，请看一看。\n苏珊：蓝色这件看起来真不错。这是什么花？\n店主：荷花，它是纯洁的象征，在中国非常受欢迎。\n苏珊：那这些汉字呢？它们有特殊含义吗？\n店主：当然。“福”字在中文里意为“幸福与好运”。\n苏珊：听起来真棒。我能试穿一下吗？\n店主：当然可以。\n苏珊：哇，穿起来非常合身。\n店主：你穿这件蓝色的真漂亮。\n苏珊：谢谢。这件多少钱？\n店主：三百元。\n苏珊：好的，我买了。"
+      ]
     },
     {
       "id": "sec-cloze",
@@ -4460,16 +4420,6 @@ window.JINAN_PAPERS.push({
           "zh": "“学到了！”男孩说，“我知道了，我们的房子有黄金和钻石做的窗户。”",
           "words": []
         }
-      ],
-      "passageZh": [
-        "小女孩和男孩一起开心地吃完苹果并成了朋友之后，男孩向她打听起金色窗户的事。小女孩点了点头，说她全都知道，只是他找错了要寻找的那座房子。",
-        "“你完全走错方向啦！”她说，“跟我来，我指给你看那座长着金色窗户的房子。”",
-        "他们走向农舍后面隆起的一座小山时，小女孩向男孩解释说，金色的窗户只有在日落前后的特定时刻才能看到。",
-        "“是的，我知道！”男孩说。",
-        "到达山顶后，女孩转过身用手指着远方。就在那遥远的地方，矗立着一座镶着澄澈黄金与钻石般窗户的房子，正如他之前所见。当他们再仔细看时，男孩发现那正是他自己的家。",
-        "启程上路前，男孩送给她自己最珍爱的一颗鹅卵石——他已经在口袋里珍藏了一整年。他承诺以后会回来看望她。等男孩回到家时，夜幕已经降临。油灯和壁炉的光芒透过窗户照出来，让他的家几乎和他在山顶望见金窗户时一样明亮。他推开门时，妈妈迎上来亲吻他，小妹妹欢快地跑过来伸出双臂搂住他的脖子，爸爸也从壁炉旁的座位上抬起头露出微笑。",
-        "“今天过得开心吗？学到什么了吗？”爸爸问道。",
-        "“学到了！”男孩说，“我明白了，我们自己的家就有黄金和钻石般的窗户。”"
       ]
     },
     {
@@ -4896,14 +4846,6 @@ window.JINAN_PAPERS.push({
             }
           ]
         }
-      ],
-      "passageZh": [
-        "在一个安静的周一午后，餐馆里几乎空无一人。一位老人拄着拐杖慢慢走了进来。他陈旧的夹克和鞋子让他在其余衣着光鲜的客人们中间显得格外与众不同。",
-        "名叫玛丽的年轻女服务员看着他朝靠窗的桌子走去，便跑过去微笑着说：“先生，请这边来，让我帮您一把。”老人一言不发，朝她回以微笑。她把椅子从桌旁拉开，扶他坐下，然后把他的拐杖靠在桌边以便他随时能拿到。他轻柔而清晰地说：“谢谢你，小姐。”",
-        "“不客气，先生。”她答道，“我一会儿就回来，如果您需要什么，向我招手就行！”",
-        "老人吃得很满意。还没等他起身离开，玛丽就把找零送了过来，递上拐杖并一路陪他走到正门。她替他拉开门说：“先生，欢迎常来！”老人回过头微微一笑。",
-        "玛丽去收拾餐桌时大吃一惊。在盘子下面，她发现了一张名片、一张百元美钞和一张便条。纸条上写着：“亲爱的玛丽，我非常尊重你，你也很自重，这体现在你对待他人的方式中。你已经找到了幸福的秘诀。”",
-        "事实上，这位老人正是餐馆的老板，而这也是玛丽和其他女服务员第一次见到他。"
       ]
     },
     {

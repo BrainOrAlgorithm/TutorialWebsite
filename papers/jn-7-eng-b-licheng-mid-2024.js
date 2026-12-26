@@ -600,7 +600,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "30",
           "num": 30,
-          "stem": "Which of the followings can we do in the zoo?",
+          "stem": "Which of the following can we do in the zoo?",
           "options": [
             {
               "key": "A",
@@ -1512,7 +1512,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "But even with rolling bags, getting upstairs and buses is still a problem for children.",
+          "en": "But even with rolling bags, getting upstairs and on buses is still a problem for children.",
           "zh": "但即使有了拉杆书包，上楼梯和上公交车对孩子们来说仍然是个难题。",
           "words": []
         },
@@ -1600,7 +1600,7 @@ window.JINAN_PAPERS.push({
       ],
       "passage": [
         "Are you carrying (背) too much on your back at school? I'm sure lots of children of your age will say \"yes\". Not only do the students in China have this problem, but children in the US also have heavy schoolbags. Doctors worry that younger students are having back and neck problems because schoolbags are too heavy for them.",
-        "\"It's hard for me to go upstairs with my bag because it's so heavy,\" said Rick Hammond, an 11-year-old student in the US. Many other students choose rolling (有滚轮的) bags. But even with rolling bags, getting upstairs and buses is still a problem for children.",
+        "\"It's hard for me to go upstairs with my bag because it's so heavy,\" said Rick Hammond, an 11-year-old student in the US. Many other students choose rolling (有滚轮的) bags. But even with rolling bags, getting upstairs and on buses is still a problem for children.",
         "But how much is too much? Doctors say students should carry no more than 10% - 15% of their body weight (重量). Scott Bautch, a back doctor, said children under Grade 4 should stay with 10%. But it is also important that older children don't stay with over 15%, because their bodies are still growing. \"Children are losing their <u>balance</u> and falling down with their schoolbags,\" he said. Parents and teachers are starting to tell children to only take home library books they will be reading that night. Some teachers are using pieces of paper or thin workbooks for students to take home."
       ]
     },

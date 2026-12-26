@@ -845,7 +845,6 @@ window.JINAN_PAPERS.push({
         "Later on, Anne joined in a ____29____ competition in her university. After walking onto the stage (舞台), she began to speak, \"I know you have been laughing ____30____ my back for years. Today I can make you all laugh in front of me. Well, that's ____31____ I am here.\" Hearing this, everyone was ____32____. Then Anne began to laugh loudly and soon everyone followed her. And Anne went on to make them ____33____ by playing jokes on herself. In the end, Anne ____34____ the comedy competition and all the people stood up, giving her a big hand.",
         "Years later, Anne became a ____35____ comedy star, too, although she was still a little heavy."
       ],
-      "passageZh": "安妮小时候体型有点胖。正因如此，没有人愿意和她交朋友，一些孩子还经常喜欢取笑她。这让安妮变得害羞、难过又孤独。\n她远离这些孩子，几乎不和他们说话。随着时间推移，安妮养成了自己笑、自言自语的习惯。与此同时，安妮学会了用糖果、冰淇淋和巧克力来让自己开心。上大学时，她的体重超过了90公斤，这让其他人更加嘲笑她。安妮心里很清楚，同学们经常在背后嘲笑她，叫她“怪咖”。但她并不在意。有一天，安妮看到了一位受欢迎的喜剧明星的视频。这段视频太让她感兴趣了，以至于她一遍又一遍地反复观看。\n后来，安妮参加了大学里的一场喜剧比赛。走上舞台后，她开口说道：“我知道这些年来你们一直在我背后嘲笑我。今天，我能让你们当着我的面大笑。嗯，这就是我站在这里的原因。”听到这话，每个人都很惊讶。随后安妮大笑起来，很快所有人都跟着她一起笑。安妮接着拿自己开玩笑，把大家逗得哈哈大笑。最后，安妮赢得了喜剧比赛，全场观众起立为她热烈鼓掌。\n多年以后，安妮也成为了一位受欢迎的喜剧明星，尽管她仍然有点胖。",
       "handout": {
         "title": "完形填空专题讲义 · 励志人物故事“情感转折 + 固定搭配 + 前后照应”",
         "corePoints": [
@@ -1708,7 +1707,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题1分，满分5分。阅读对话，从每题A、B、C、D四个选项中，选出一个最佳答案完成对话。",
       "type": "mcq",
       "passage": "A: Hello! This is Sarah. May I speak to Lucy?\nB: ____36____\nA: Lucy, Let's go to Dream Clothes Store. They are on sale.\nB: ____37____ I'm busy now.\nA: What are you doing?\nB: ____38____\nA: Sounds nice! You are really good at cooking.\nB: Thank you. The pies will be ready in 20 minutes. ____39____\nA: Yes, I'd love to. Apple pies are my favourite, you know. I can't wait to eat them!\nB: Come now! ____40____\nA: Great! See you soon!\nB: See you!",
-      "passageZh": "A：你好！我是萨拉。请问我可以和露西通话吗？\nB：我就是露西。\nA：露西，我们去梦想服装店吧，那里正在打折。\nB：恐怕我不能去。我现在很忙。\nA：你在做什么呢？\nB：我正在做苹果派。\nA：听起来真不错！你真擅长烹饪。\nB：谢谢。派20分钟后就好了。你想来尝一些吗？\nA：是的，我很乐意。你知道的，苹果派是我的最爱。我等不及要吃了！\nB：现在就过来吧！你到的时候正好做好。\nA：太棒了！一会儿见！\nB：一会儿见！",
       "handout": {
         "title": "补全对话专题讲义 · 电话交际用语 + 问答衔接 + 邀请应答",
         "corePoints": [
@@ -2057,7 +2055,6 @@ window.JINAN_PAPERS.push({
         "Grace Bruce, a little princess\nBorn on Monday, Jan 28, 2023   Time: 10:40 am",
         "Help us celebrate a new chapter with our first daughter\nWednesday, Jan 28, 2024   4:00 in the afternoon\nDinner from 7 pm\n$8 each person.\nFree cakes and juice offered before 8 pm.\nCall 3467467 to join us\nThe Oakwood Resort Toronto, Canada"
       ],
-      "passageZh": "安娜·卡米拉与豪尔赫·布鲁斯\n布鲁斯一家诚邀您庆祝他们宝宝的诞生。\n格蕾丝·布鲁斯，一位小公主\n出生于2023年1月28日星期一  时间：上午10:40\n诚邀您与我们共同庆祝我们第一个女儿开启的人生新篇章\n2024年1月28日星期三  下午4:00\n晚餐自晚上7点开始\n每人8美元。\n晚上8点前免费提供蛋糕和果汁。\n致电 3467467 加入我们\n加拿大，多伦多，奥克伍德度假村",
       "handout": {
         "title": "阅读理解 A 篇专题讲义 · 英文邀请函“时间区分 + 费用计算 + 信息定位”",
         "corePoints": [
@@ -2272,7 +2269,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "D",
-              "text": "To have house warming party."
+              "text": "To have a house warming party."
             }
           ],
           "answer": "C",
@@ -2409,12 +2406,11 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "B · Little Cars of the Future",
       "passage": [
-        "There will be a kind of new cars in the future. The car is as small as a bike. But it can carry two people in it. People will like this kind of small cars better than the big ones. Everybody can drive the car easily, just like riding a bike. Even children and old people can drive them to schools or parks.",
+        "There will be a new kind of car in the future. The car is as small as a bike. But it can carry two people in it. People will like this kind of small car better than the big ones. Everybody can drive the car easily, just like riding a bike. Even children and old people can drive them to schools or parks.",
         "If everyone drives such cars in the future, there will be less pollution in the air. There will be more space for all the cars in cities, and there will also be more space for people to walk in the streets.",
         "The little cars of the future will cost less money to buy and to drive. These little cars can go only 65 kilometers an hour, so driving will be safer. The cars of the future will be fine for going around the city but they will not be useful for a long trip.",
-        "This kind of cars can save a lot of gas (汽油). They will go 450 kilometers, then they have to stop for more gas. They are nice cars, aren't they?"
+        "This kind of car can save a lot of gas (汽油). They will go 450 kilometers, then they have to stop for more gas. They are nice cars, aren't they?"
       ],
-      "passageZh": "未来将会有一种新型汽车。这种汽车像自行车一样小，但里面可以坐两个人。人们会比喜欢大型汽车更喜欢这种小型汽车。每个人都能像骑自行车一样轻松驾驶它，甚至孩子和老人都可以开着它去学校或公园。\n如果未来每个人都开这种汽车，空气污染将会减少。城市里将有更多空间停放所有汽车，人们在街上步行也会有更宽敞的空间。\n未来的这种小汽车购买和驾驶花费都更少。它们每小时只能行驶65公里，因此驾驶起来会更安全。未来的汽车适合在城里代步，但不适用于长途旅行。\n这种汽车能节省大量汽油。它们行驶450公里后才需要停下来加油。它们真是不错的汽车，不是吗？",
       "handout": {
         "title": "阅读理解 B 篇专题讲义 · 未来科技说明文“特征梳理 + 反向核查 + 出处判断”",
         "corePoints": [
@@ -2443,7 +2439,7 @@ window.JINAN_PAPERS.push({
           "options": [
             {
               "key": "A",
-              "text": "More faster."
+              "text": "Much faster."
             },
             {
               "key": "B",
@@ -2464,7 +2460,7 @@ window.JINAN_PAPERS.push({
           "analysis": "定位第一段第二句：“**The car is as small as a bike.**”（这种汽车像自行车一样小），可知比传统汽车小得多（**Much smaller**）。A 项语法错误且原文时速仅 65 公里并不更快；B 项与“cost less money”相反；C 项与“small”相反。官方答案：D。",
           "handout": {
             "core": "The car is as small as a bike → Much smaller（D）。",
-            "trap": "A 项 More faster 本身属错误比较级叠加，且与文意不符。",
+            "trap": "A 项 Much faster 本身属错误比较级叠加，且与文意不符。",
             "vocab": [
               "much smaller 小得多",
               "expensive adj. 昂贵的"
@@ -2587,7 +2583,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "D",
-              "text": "Save much parking lot."
+              "text": "Save much parking space."
             }
           ],
           "answer": "B",
@@ -2658,7 +2654,7 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "There will be a kind of new cars in the future.",
+          "en": "There will be a new kind of car in the future.",
           "zh": "未来将会有一种新型汽车。",
           "words": [
             {
@@ -2682,7 +2678,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "People will like this kind of small cars better than the big ones.",
+          "en": "People will like this kind of small car better than the big ones.",
           "zh": "人们会比大汽车更喜欢这种小汽车。",
           "words": []
         },
@@ -2754,7 +2750,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "This kind of cars can save a lot of gas (汽油).",
+          "en": "This kind of car can save a lot of gas (汽油).",
           "zh": "这种汽车能节省大量汽油。",
           "words": [
             {
@@ -2794,9 +2790,8 @@ window.JINAN_PAPERS.push({
         "Gottfried Junior's grandpa has to stay in hospital because he is very sick. Grandpa hates being in hospital. He wants to go back to his old home. But no one will let him out of the hospital. He gets angry easily. Because of that, even Gottfried's dad is tired of visiting the hospital. Others think he is a \"difficult\" man.",
         "Gottfried sees all this. He has a kind heart and wants to make his grandpa happy. The boy tells his parents that he must stay out for one night because of a training camp. However, he goes to the hospital and helps Grandpa get back to the old house where he lived with Grandma before she died.",
         "Back home for one night, Grandpa feels very happy. He puts on his old clothes, tastes Grandma's last jar of lingonberry jam (越橘酱), and says goodbye to his old life.",
-        "The book <i>The Runaways</i> tells us a great story of how much a boy cares about his grandfather. He does everything he can to help his grandfather to be happy as he is nearing the end of his life. The story will make your eyes water. Also, it shows us how three generations (一代人) do with growing old. Don't miss the book!"
+        "The book <i>The Runaways</i> tells us a great story of how much a boy cares about his grandfather. He does everything he can to help his grandfather to be happy as he is nearing the end of his life. The story will make your eyes water. Also, it shows us how three generations (一代人) deal with growing old. Don't miss the book!"
       ],
-      "passageZh": "《逃跑者》是乌尔夫·斯塔克创作的一部精彩儿童读物。它讲述了一个男孩帮助爷爷从医院“逃跑”的故事。\n小戈特弗里德的爷爷因为病得很重，不得不待在医院里。爷爷讨厌住院，他想回到自己的老房子。但没人愿意让他出院。他很容易发脾气，正因如此，连戈特弗里德的爸爸都厌倦了去医院探望。别人都觉得他是个“难相处”的人。\n戈特弗里德把这一切都看在眼里。他有一颗善良的心，想让爷爷开心。男孩告诉父母自己因为参加训练营必须在外面过一夜。然而，他去了医院，帮爷爷回到了奶奶去世前两人曾共同居住的老房子。\n回到家待了一晚，爷爷感到非常开心。他穿上旧衣服，品尝了奶奶留下的最后一罐越橘酱，向自己的旧日时光道别。\n《逃跑者》这本书向我们讲述了一个感人至深的故事，展现了一个男孩对爷爷深沉的关爱。在爷爷生命走到尽头之际，他竭尽所能让爷爷开心。这个故事会让你热泪盈眶，同时也向我们展现了三代人如何面对衰老。千万别错过这本书！",
       "handout": {
         "title": "阅读理解 C 篇专题讲义 · 文学书评“细节排查 + 组合选句 + 主旨升华”",
         "corePoints": [
@@ -3166,7 +3161,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "The story will make your eyes water. Also, it shows us how three generations (一代人) do with growing old.",
+          "en": "The story will make your eyes water. Also, it shows us how three generations (一代人) deal with growing old.",
           "zh": "这个故事会让你热泪盈眶，同时也展现了三代人如何面对衰老。",
           "words": [
             {
@@ -3192,12 +3187,11 @@ window.JINAN_PAPERS.push({
       "passageTitle": "D · How to Keep Your Friendships",
       "passage": [
         "Friends are important for everyone, but it's not easy to find friends. For most students, true friends are harder to find. If you have some good friends, you should do your best to keep your friendships.",
-        "It's the easiest to make friends and keep friendships with people who have the similar hobbies as you. You can spend happy and relaxing time together, and share your feelings about your interests. However, sometimes it's not necessary for you to be the same. You may have different ideas and habits. Then trying to understand and respect (尊重) each other seems to be more important.",
+        "It's the easiest to make friends and keep friendships with people who have similar hobbies to you. You can spend happy and relaxing time together, and share your feelings about your interests. However, sometimes it's not necessary for you to be the same. You may have different ideas and habits. Then trying to understand and respect (尊重) each other seems to be more important.",
         "The way you talk with your friends is important. When you talk with them, ask questions to help them start and keep talking. But don't ask personal questions, such as their parents' jobs and salaries (薪水). These questions will make them feel unhappy. They may dislike talking with you and try to walk away. In that way, you may lose some friends and your friends will be fewer and fewer.",
         "Another important thing is listening. Listen carefully to what your friend is talking about, and <u>respond</u> in the right way. It doesn't have to be with words. Body language can be enough to show that you're listening. Talk about your ideas after your friend finishes his talking.",
         "In short, we should do our best to keep friendships long. Friends and friendships help make our life more wonderful."
       ],
-      "passageZh": "朋友对每个人都很重要，但找到朋友并不容易。对大多数学生来说，真正的朋友更难寻觅。如果你拥有一些好朋友，就应当尽全力维系你们的友谊。\n与拥有相似爱好的人交朋友并维系友谊是最容易的。你们可以一起度过快乐轻松的时光，分享各自对兴趣爱好的感受。不过，有时你们并不一定非要完全相同，你们可能有不同的想法和习惯。这时，努力互相理解和尊重似乎更为重要。\n与朋友交谈的方式也很重要。聊天时，要多提问题帮助对方打开话匣子、持续交流。但不要问私人问题，比如对方父母的工作和薪水。这些问题会让他们感到不快，他们可能会不喜欢和你聊天并试图疏远你。那样一来，你可能会失去一些朋友，朋友会越来越少。\n另一件重要的事是倾听。认真听朋友在说什么，并以恰当的方式作出回应。回应不一定非得用语言，肢体语言就足以表明你在认真听。等朋友讲完之后再谈你自己的看法。\n简而言之，我们应当竭尽全力让友谊长存。朋友和友谊会让我们的生活更加精彩。",
       "handout": {
         "title": "阅读理解 D 篇专题讲义 · 总分总议论文“段首计数 + 词义猜测 + 事例迁移”",
         "corePoints": [
@@ -3289,9 +3283,9 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "knowledgePoint": "细节定位 · 同义表达对应（similar hobbies → same interests）",
           "keyPoint": "细节定位 · 同义表达对应（similar hobbies → same interests）",
-          "analysis": "定位第二段第一句：“It's the easiest to make friends and keep friendships with people **who have the similar hobbies as you**.”（与和你有相似爱好的人最容易交朋友），下句又提到 share your feelings about your **interests**，与 A 项 **have the same interests as you** 准确呼应。官方答案：A。",
+          "analysis": "定位第二段第一句：“It's the easiest to make friends and keep friendships with people **who have similar hobbies to you**.”（与和你有相似爱好的人最容易交朋友），下句又提到 share your feelings about your **interests**，与 A 项 **have the same interests as you** 准确呼应。官方答案：A。",
           "handout": {
-            "core": "have the similar hobbies as you → have the same interests as you（A）。",
+            "core": "have similar hobbies to you → have the same interests as you（A）。",
             "trap": "无。",
             "vocab": [
               "similar hobbies 相似的爱好",
@@ -3470,7 +3464,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "It's the easiest to make friends and keep friendships with people who have the similar hobbies as you.",
+          "en": "It's the easiest to make friends and keep friendships with people who have similar hobbies to you.",
           "zh": "与和你有相似爱好的人交朋友并维系友谊是最容易的。",
           "words": [
             {
@@ -3639,11 +3633,10 @@ window.JINAN_PAPERS.push({
       "passageTitle": "Liu Long's Village Martial Arts Class",
       "passage": [
         "Every morning before six o'clock, 35-year-old Liu Long gets up to practice martial arts (武术) with the children.",
-        "Liu ____61____ (come) from a small village in Pizhou, Jiangsu. When he was a child, he was ____62____ (interest) in martial arts. At the age of 6, he tried to learn it by ____63____ (him). Later, his parents knew his love for it and they decided ____64____ (send) him to a martial arts school. Liu studied hard and did well at school, but he has to leave school early because of his poor family. He didn't do a job about martial arts, but the love for it was still in his heart.",
+        "Liu ____61____ (come) from a small village in Pizhou, Jiangsu. When he was a child, he was ____62____ (interest) in martial arts. At the age of 6, he tried to learn it by ____63____ (him). Later, his parents knew his love for it and they decided ____64____ (send) him to a martial arts school. Liu studied hard and did well at school, but he had to leave school early because of his poor family. He didn't do a job about martial arts, but the love for it was still in his heart.",
         "One day, when Liu was practicing martial arts, he ____65____ (find) that his three sons were imitating (模仿) his action. \"Hey, boys! I ____66____ (teach) you if you love the martial arts.\" Hearing this, the boys were excited. Then some ____67____ (village) also send their children to learn martial arts. As more and more children came to learn ____68____ him, Liu started a martial arts class.",
         "In Liu's mind, practicing martial arts is a great way to keep healthy. \"The more the children practice martial arts, the ____69____ (healthy) they will be,\" said Liu. He hopes the children will grow up healthily and ____70____ (happy). \"Martial arts could become their lifelong hobby,\" added Liu."
       ],
-      "passageZh": "每天清晨六点前，35岁的刘龙就会起床和孩子们一起练武术。\n刘龙来自江苏邳州的一个小村庄。小时候，他对武术很感兴趣。六岁时，他试着自学武术。后来，父母知道了他的热爱，决定送他去武术学校。刘龙在学校学习刻苦、表现优异，但因为家境贫寒不得不早早辍学。虽然他没有从事与武术相关的工作，但对武术的热爱一直留在他心中。\n有一天，刘龙练武时，发现他的三个儿子正在模仿他的动作。“嘿，孩子们！如果你们喜欢武术，我就教你们。”听到这话，男孩们兴奋极了。后来，一些村民也把孩子送来学武术。随着越来越多的孩子来向他学习，刘龙开办了一个武术班。\n在刘龙看来，练习武术是保持健康的好方法。“孩子们练武越多，身体就会越健康。”刘龙说。他希望孩子们能健康快乐地成长。“武术可以成为他们终身的爱好。”刘龙补充道。",
       "handout": {
         "title": "阅读填词专题讲义 · 动词时态与非谓语 + 反身代词 + 词性转换与比较级",
         "corePoints": [
@@ -3937,7 +3930,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Liu studied hard and did well at school, but he has to leave school early because of his poor family.",
+          "en": "Liu studied hard and did well at school, but he had to leave school early because of his poor family.",
           "zh": "刘龙在学校学习努力、成绩优异，但因为家境贫寒不得不早早辍学。",
           "words": [
             {
@@ -4057,7 +4050,6 @@ window.JINAN_PAPERS.push({
         "<b>School supplies</b>\nYou can visit your Chinese friends with some school supplies if they have children. ____74____ If the child loves painting, he must be happy to get a nice box of painting brushes.",
         "<b>Toys</b>\n____75____, such as a Barbie doll for a little girl, and a remote control (遥控) car for a little boy. A chess set is also a good gift for teenagers."
       ],
-      "passageZh": "在中国，为孩子挑选一份新年礼物能够表达你对他们的美好祝愿。你知道该如何挑选礼物吗？以下是一些受孩子欢迎的礼物。\n糖果\n春节期间去拜访有孩子的家庭时，带上一些糖果吧。孩子们收到糖果一定会很开心。不过，很多家长不想让孩子吃太多糖，因为这对牙齿不好。\n红包\n如果你的中国朋友家里有孩子，春节拜访朋友时别忘了准备一些红包。春节期间给孩子发红包是为了送上美好的祝福和好运。\n学习用品\n如果你的中国朋友有孩子，你可以带一些学习用品去拜访他们。你可以买一支钢笔或一本学校笔记本之类的东西。如果孩子喜欢画画，他收到一盒精美的画笔一定会很高兴。\n玩具\n一件高质量的玩具对孩子来说是不错的礼物，比如送给小女孩的芭比娃娃、送给小男孩的遥控汽车。一副国际象棋对青少年来说也是很好的礼物。",
       "sharedOptions": [
         {
           "key": "A",

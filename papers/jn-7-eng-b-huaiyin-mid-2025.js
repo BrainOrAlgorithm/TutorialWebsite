@@ -1081,7 +1081,6 @@ window.JINAN_PAPERS.push({
         "| **Ice World** |\n| --- |\n| *Have fun skating here!*<br>$20/hour for children<br>$30/hour for adults (成人)<br>WeChat: IW8868798252 |",
         "| **Water World** |\n| --- |\n| *Come to Water World!*<br>Opening hours: 9:00 a.m.—9:00 p.m. every day<br>Adults: $10<br>Children (Aged 15 and under): $7<br>Tel: 215-1829<br>Two small pools for children<br>Two large pools for adults<br>Two restaurants |"
       ],
-      "passageZh": "你喜欢运动吗？你最喜欢的运动是什么？看看下面这些广告，它们或许能帮到你。\n\n【南希健身房】保持健康！减重塑形！每小时25美元；开放时间：周六、周日上午9:00—晚上9:00；邮箱：gym4556223@163.com。\n\n【冰雪世界】在这里尽情享受滑冰乐趣！儿童每小时20美元，成人每小时30美元；微信：IW8868798252。\n\n【水世界】欢迎来到水世界！开放时间：每天上午9:00—晚上9:00；成人：10美元；儿童（15岁及以下）：7美元；电话：215-1829；设施：两个儿童小泳池、两个成人大泳池、两家餐厅。",
       "translation": [
         {
           "para": 1,
@@ -1426,10 +1425,9 @@ window.JINAN_PAPERS.push({
         "“Is it the tomato? Here is one tomato,” Jane says. “Thanks,” says Grandma. “But it's not the tomato.”",
         "“It must be the egg,” says Jane and she gives Grandma two eggs. “Thanks. But they aren't,” says Grandma.",
         "“The noodles? I don't forget them,” says Jane, and she gives Grandma some noodles. “Thanks. But no. Now the noodles are OK. I ask you again. Would you like a bowl of tomato and egg noodles?” Grandma asks again. “Yes, please!” says Jane.",
-        "“Yes, it's the magic word ‘please’. It's the best thing to make delicious food and it's a good manner (礼仪),” says Grandma. Jane smiles and says yes.",
+        "“Yes, it's the magic word ‘please’. It's the best thing to make delicious food and it's good manners (礼仪),” says Grandma. Jane smiles and says yes.",
         "Then they enjoy the delicious noodles together."
       ],
-      "passageZh": "简和她的奶奶住在一起。她很喜欢帮奶奶做饭。午饭时间到了，简非常饿。\n“你想要一碗西红柿鸡蛋面吗？”奶奶问。“想！”简答道，然后拿来了午饭所需的全部食材。\n奶奶看着这些东西说：“我觉得你忘了点什么。”走进厨房时，简一直在想：她到底忘了什么呢？\n“是西红柿吗？这里有一个西红柿。”简说。“谢谢，不过不是西红柿。”奶奶说。\n“那一定是鸡蛋了。”简说着递给奶奶两个鸡蛋。“谢谢，但也不是它们。”奶奶说。\n“面条吗？我没忘呀。”简说着递给奶奶一些面条。“谢谢，但不是。现在面做好了，我再问你一遍：你想要一碗西红柿鸡蛋面吗？”奶奶又问了一次。“是的，请给我一碗！”简答道。\n“对啦，就是神奇的‘请’字。它是做出美味食物的最好调料，也是一种好礼仪。”奶奶说。简笑着点了点头。\n随后，祖孙俩一起享用了美味的面条。",
       "translation": [
         {
           "para": 1,
@@ -1617,7 +1615,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "It's the best thing to make delicious food and it's a good manner (礼仪),” says Grandma.",
+          "en": "It's the best thing to make delicious food and it's good manners (礼仪),” says Grandma.",
           "zh": "它是做出美味食物的最好东西，也是一种好礼仪。”奶奶说。",
           "words": [
             {
@@ -1650,8 +1648,8 @@ window.JINAN_PAPERS.push({
         "title": "阅读理解 B 篇（记叙文主旨与寓意题）解题讲义",
         "corePoints": [
           "记叙文常以“悬念—逐一排查—结尾点题”结构展开：本文奶奶说简忘了东西，简依次猜西红柿、鸡蛋、面条均不对，直到倒数第 2 段才揭示答案——神奇的礼貌用语 “please”。",
-          "寓意与主旨题（第 31、32 题）直奔文章结尾的点睛之句：“it's the magic word ‘please’... it's a good manner (礼仪)”。",
-          "注意关键词同义替换：a good manner（好礼仪）→ be polite to others（对他人有礼貌）。"
+          "寓意与主旨题（第 31、32 题）直奔文章结尾的点睛之句：“it's the magic word ‘please’... it's good manners (礼仪)”。",
+          "注意关键词同义替换：good manners（好礼仪）→ be polite to others（对他人有礼貌）。"
         ],
         "vocabulary": [
           "a bowl of 一碗……",
@@ -1782,9 +1780,9 @@ window.JINAN_PAPERS.push({
           "score": 2.5,
           "knowledgePoint": "推理判断 · 故事寓意提炼",
           "keyPoint": "good manner（好礼仪）→ be polite to others（对他人有礼貌）",
-          "analysis": "**① 原文定位**：第 7 段奶奶告诉简，“please” 是神奇的词，也是很好的礼仪（`it's a good manner`）。此外奶奶每次接过简递来的食材都会说 “Thanks”，言传身教示范礼貌。\n**② 寓意转化**：`a good manner` 对应 C 项 `It's nice to be polite to others.`（对他人有礼貌真好）。\n**③ 排除干扰**：A 项不整洁、B 项记事、D 项分享食物均非奶奶话语的中心。\n**结论**：选 C。官方答案：C。",
+          "analysis": "**① 原文定位**：第 7 段奶奶告诉简，“please” 是神奇的词，也是很好的礼仪（`it's good manners`）。此外奶奶每次接过简递来的食材都会说 “Thanks”，言传身教示范礼貌。\n**② 寓意转化**：`good manners` 对应 C 项 `It's nice to be polite to others.`（对他人有礼貌真好）。\n**③ 排除干扰**：A 项不整洁、B 项记事、D 项分享食物均非奶奶话语的中心。\n**结论**：选 C。官方答案：C。",
           "handout": {
-            "core": "a good manner（礼仪）→ It's nice to be polite to others.（C）。",
+            "core": "good manners（礼仪）→ It's nice to be polite to others.（C）。",
             "trap": "untidy（不整洁的）文中从未涉及，切勿脱离文本主观臆断。",
             "vocab": [
               "polite adj. 有礼貌的",
@@ -1826,7 +1824,7 @@ window.JINAN_PAPERS.push({
           "score": 2.5,
           "knowledgePoint": "主旨大意 · 核心主题词提炼",
           "keyPoint": "全文通过“忘记说 please”的小故事紧扣 manner（礼仪）",
-          "analysis": "**① 把握主旨**：全文虽然发生在简和奶奶做午饭的家庭场景中，但故事的冲突与高潮完全围绕“是否说礼貌用语 please”展开，且结尾直接点题 `it's a good manner (礼仪)`。\n**② 结论**：文章谈论的核心主题是礼仪（**Manners**），选 D。官方答案：D。",
+          "analysis": "**① 把握主旨**：全文虽然发生在简和奶奶做午饭的家庭场景中，但故事的冲突与高潮完全围绕“是否说礼貌用语 please”展开，且结尾直接点题 `it's good manners (礼仪)`。\n**② 结论**：文章谈论的核心主题是礼仪（**Manners**），选 D。官方答案：D。",
           "handout": {
             "core": "结尾原词点题 good manner → 主题词 Manners（D）。",
             "trap": "C 项 Families 只是故事背景而非核心主旨，要选点题最精准的 Manners。",
@@ -1852,7 +1850,6 @@ window.JINAN_PAPERS.push({
         "The group is also popular on Weibo, Bilibili and Xiaohongshu. “We want to use cats to share the culture of our school. We are a school with love and warmth. When we make money from these platforms (平台), we will use it to feed the cats and help with their illnesses.” he said.",
         "Zhou said they hope to add (增加) more cats near the school to Beiwai Cats. He also needs more cat lovers to join them. “We don't have much money, but we want to do our best to give every small life a home,” said Zhou."
       ],
-      "passageZh": "学生们或许想在校园里喂养流浪猫，但往往不知道它们在哪里。如今，在北京外国语大学，学生们可以用手机查找校园里的猫咪并了解它们。\n为了让校园里的猫过上更好的生活，该校学生开发了一款微信小程序——“北外猫”。在小程序上，学校里的每只猫都有一张“身份证”，上面展示着猫咪的照片和关于它们的故事。爱猫人士甚至可以在小程序上领养校园猫咪，让猫咪从中感受到温暖。\n20 岁的学生周恒霄参与了小程序的开发，他是北外爱猫协会的一员。他表示，这款小程序对学生和猫咪都有好处。有了“身份证”，学生可以更了解这些猫，从而避免被抓伤，猫咪也不会受到伤害。\n这个社团在微博、哔哩哔哩和小红书上也很受欢迎。“我们希望通过猫咪分享校园文化，我们是一所充满爱与温暖的学校。当我们在这些平台上获得收益时，我们会用来喂养猫咪并帮它们治病。”他说。\n周恒霄说，他们希望把学校附近的更多猫咪也加入到“北外猫”中，也需要更多爱猫人士加入团队。“我们没有很多钱，但我们想尽最大努力给每一个小生命一个家。”周恒霄说道。",
       "translation": [
         {
           "para": 1,
@@ -2285,7 +2282,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。阅读下面短文，从短文后的六个选项中选出可以填入空白处的最佳选项，其中有一项为多余选项。",
       "type": "gap75",
       "passage": "What do you like about holidays? For me, I really enjoy eating special festival (节日) food. ____38____ In the US, we often eat roasted turkey and mashed potatoes for Christmas (圣诞节). We also really like to drink eggnog. Eggnog is a special drink with milk, cream, sugar and eggs. Hot chocolate is also very popular in the US during winter. You can eat it as cookies or even make a gingerbread (姜饼) house! Gingerbread often smells sweet. ____39____\nI've lived in China for six years now. There is a holiday that I really like: Spring Festival! ____40____ It has its own special foods, like dumplings, fish, spring rolls and tangyuan. I love tangyuan most because they are so chewy and sweet.\n____41____ It not only tastes good but also makes you think of loved ones. Eating holiday food together can keep friendships and family ties strong. Even if you eat alone, it can make you think of home and feel happy.\nStill, there are many other holidays and places which celebrate with their own holiday food. ____42____ Which ones are your favorites?",
-      "passageZh": "关于节日你最喜欢什么？对我来说，我非常喜欢吃特别的节日食物。对许多人而言，食物是节日的重要组成部分。在美国，我们圣诞节常吃烤火鸡和土豆泥，也很喜欢喝蛋奶酒——那是一种由牛奶、奶油、糖和鸡蛋制成的特色饮品。热巧克力在美国冬季也很受欢迎。你还可以把姜饼当作饼干吃，甚至搭一座姜饼屋！姜饼通常闻起来香甜诱人。品尝姜饼总能让我想到圣诞节。\n我如今已经在中国生活了六年。有一个节日我特别喜欢：春节！这个节日里有许多美味的食物。它有自己独特的美食，比如饺子、鱼、春卷和汤圆。我最爱吃汤圆，因为它们既软糯又香甜。\n然而，节日美食有着更深层的意义。它不仅味道鲜美，还能让你想起挚爱的人。一起享用节日美食能够维系深厚的友情和亲情。哪怕独自品尝，它也能让你思念家乡并感到幸福。\n除此之外，还有许多其他节日和地方都会用各自的节日美食来庆祝。你还能想到其他节日或节日美食吗？哪些是你的最爱呢？",
       "sharedOptions": [
         {
           "key": "A",
@@ -2661,7 +2657,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。阅读下面五个语段，从给定的选项中选择一个最符合其主旨的标题。每个语段只对应一个最佳标题。",
       "type": "gap75",
       "passage": "43. Every Friday, I watch <i>Frozen</i> with my little sister. We sing “Let It Go” and play Elsa and Anna. The ice magic in the movie is amazing! Mom says it's good for my English because I can learn some new words from the movie. That's true! My English is much better than before.\n44. On weekends, my family drives to the beach. We swim in the blue water and enjoy the beauty of the sea. Dad teaches me to play sand volleyball, and Mom takes photos of the beautiful sea. At noon, we eat sandwiches at the beach. I really have a great time!\n45. I go to the art club every Thursday. The teacher shows us how to draw trees and animals. In today's class, I draw a beautiful white cat. My classmates say it looks really cute! Now I draw pictures for my grandma's birthday card. I hope I can make her happy with my pretty painting.\n46. Our school garden has many vegetables such as tomatoes, carrots, Chinese cabbages and so on. Every Wednesday, we help water the plants and take care of them. Sometimes we pick some and take them home. My mother often cooks soup with them! It tastes better than the supermarket's.\n47. Mrs. Wang lives next to my house. She is old and walks slowly. Every Tuesday, I help her carry bags from the shop. Sometimes we water her flowers or talk about her cat. She gives me candies and tells funny stories about the past. And I like to read newspapers to her. My mom says helping others is good.",
-      "passageZh": "43. 每周五我都和妹妹一起看《冰雪奇缘》。我们一起唱《Let It Go》，扮演艾莎和安娜。电影里的冰雪魔法太神奇了！妈妈说这对我的英语有好处，因为我能从电影里学到一些新单词。确实如此！我的英语比以前好多了。\n44. 周末，我们一家开车去海滩。我们在湛蓝的海水里游泳，欣赏大海的美景。爸爸教我打沙滩排球，妈妈给美丽的大海拍照。中午，我们在海滩吃三明治。我玩得真开心！\n45. 我每周四都去美术社团。老师教我们怎样画树和动物。在今天的课上，我画了一只漂亮的白猫，同学们说它看起来非常可爱！现在我正为奶奶的生日贺卡画画，希望能用我漂亮的画作让她开心。\n46. 我们的校园菜园种着许多蔬菜，比如西红柿、胡萝卜、大白菜等等。每周三，我们帮忙给植物浇水并照料它们。有时我们还会摘一些带回家，妈妈经常用它们煮汤！味道比超市买的还好。\n47. 王奶奶住在我家隔壁。她年纪大了，走得很慢。每周二，我帮她从商店提购物袋。有时我们一起给她的花浇水或聊聊她的猫。她会给我糖果，还给我讲过去有趣的故事。我也喜欢给她读报纸。妈妈说帮助别人是一件好事。",
       "sharedOptions": [
         {
           "key": "A",
@@ -3073,7 +3068,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题1分，满分5分。阅读下面对话，从每题所给的A、B、C、D四个选项中选出一个最佳答案完成对话。",
       "type": "mcq",
       "passage": "A: Hi, Dale! Do you like animals?\nB: Yes, and I like to go to the zoo.\nA: Wow! How often do you go to the zoo?\nB: ____48____\nA: So, which animal do you like best?\nB: ____49____ I like to see them first when I go to the zoo.\nA: ____50____\nB: Because they are so cute with their black and white fur.\nA: Pandas are very special animals. ____51____\nB: Yes. Pandas spend most of their time eating bamboo. They eat about 12 hours a day!\nA: That's so funny!\nB: ____52____ They can climb up high trees easily. It's a good way to relax by watching them climb trees. It's amazing!",
-      "passageZh": "A：嗨，戴尔！你喜欢动物吗？\nB：喜欢，而且我喜欢去动物园。\nA：哇！你多久去一次动物园？\nB：一个月一次。\nA：那么，你最喜欢哪种动物？\nB：大熊猫是我的最爱。我去动物园时总喜欢先看它们。\nA：你为什么喜欢它们？\nB：因为它们黑白相间的毛非常可爱。\nA：大熊猫是非常特别的动物。你知道它们吃什么吗？\nB：知道。大熊猫把大部分时间都花在吃竹子上，它们每天大约吃 12 个小时！\nA：真有趣！\nB：而且它们很擅长爬树。它们能轻松地爬上高树。看它们爬树是一种很好的放松方式，太神奇了！",
       "translation": [
         {
           "para": 1,
@@ -3440,7 +3434,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共8小题，每小题1分，满分8分。阅读下面短文，从每题所给的A、B、C、D四个选项中选出可以填入空白处的最佳选项。",
       "type": "cloze",
       "passage": "“How did you make it, Dad? How did you stop smoking (抽烟) when you were young?” I ask him when I know he was actually a heavy smoker 20 years ago.\nFor ____53____ health, he tells my mom he won't smoke any more after I am born (出生). Of course, my mother doesn't believe him because he says the same words so many times. She thinks he will start smoking again in just a few days. However, that never happens (发生).\n“I have a little poem (诗). I read it to myself four to five times a day,” my father says. “The words are a big ____54____. They tell me that it is not that ____55____ and I can make it.”\n“What poem?” I ask. “Nothing, ____56____ a little one.” My father says with a shy look on his face. Then he ____57____ me the poem. It is really easy but very beautiful. I don't know the name of the poem ____58____ I really like it.\nAbout a month ____59____ this talk with my father, I go to a bookstore. There I see a special calendar (日历). For each day of the year, there are some encouraging words, or smart sayings, or a wise poem.\nI quickly open the calendar to Nov. 10 to ____60____ what words are for me. I am so moved that tears run down my face. On that page, I see the same poem that helps my father for all those years! It is called <i>A Father's Love for a Daughter</i>.",
-      "passageZh": "“爸爸，你是怎么做到的？你年轻时是怎么戒掉烟的？”当我得知 20 年前他其实是个老烟民时，我这样问他。\n为了我的健康，他在我出生后告诉妈妈，他再也不抽烟了。当然，妈妈起初并不相信他，因为同样的话他已经说过太多次了。她觉得过不了几天他就会复吸。然而，那从未发生。\n“我有一首小诗，每天都会默读四五遍，”爸爸说，“那些话帮了大忙。它们告诉我，这并没有那么难，我能做到。”\n“什么诗呀？”我问。“没什么，只是一首小诗。”爸爸带着一丝害羞的神情说。接着他把那首诗拿给我看。它非常简单，却非常优美。我不知道这首诗的名字，但我真的很喜欢它。\n和爸爸那次谈话大约一个月后，我去了一家书店。在那里我看到一本日历，非常特别——一年中的每一天都配有一些鼓舞人心的话语、机智的格言，或一首充满智慧的小诗。\n我急忙把日历翻到 11 月 10 日（我的生日），想看看写给我的话是什么。我感动得热泪盈眶。在那一页上，我看到了陪伴并帮助父亲这么多年的同一首诗！它的名字叫《父亲对女儿的爱》。",
       "translation": [
         {
           "para": 1,

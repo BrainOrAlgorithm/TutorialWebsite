@@ -36,7 +36,7 @@ window.JINAN_PAPERS.push({
         "**Where the World Turns Wild**: a search in the beauty and danger of nature\n352 pages\nWriter: Nicola Penfold\nLittle girl Juniper lives in a walled city and nature has been destroyed because of a deadly illness. While most people seem happy to live there, Juniper and Bear have often dreamed of running away from the city to where their mother is. So they go on a journey into the wild...",
         "**The Strangeworlds Travel Agency**: a magical adventure (冒险) in unknown worlds\n384 pages\nWriter: L. D. Lapinski\nWhen 12-year-old Flick gets into an old shop, she finds a fantastic secret (秘密): there are hundreds of other worlds that just step away from ours. With the owner Jonathan, she jumps into the right boxes to visit the different worlds...",
         "**Cloudburst**: the first book in the Jack Courtney series\n400 pages\nWriter: Wilbur Smith, Chris Wakling\nThis summer, Jack is going to Africa for an animal meeting with his parents. Things go wrong when they are missing in the rainforest. And 14-year-old Jack, together with two friends, needs to find out what has happened to save his parents...",
-        "**The Sea House**: a magical story of hope\n114 pages\nWriter: Lucy Owen\nCoral, aged 9, cries so much that one night she fills her house with tears and wakes to find a magical underwater world with exciting sea lives, right inside her own home! But some are scary too. Coral needs to be brave...",
+        "**The Sea House**: a magical story of hope\n114 pages\nWriter: Lucy Owen\nCoral, aged 9, cries so much that one night she fills her house with tears and wakes to find a magical underwater world with exciting sea life, right inside her own home! But some are scary too. Coral needs to be brave...",
         "For more information, please click https://www.readingzone.com."
       ],
       "questions": [
@@ -483,7 +483,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Coral, aged 9, cries so much that one night she fills her house with tears and wakes to find a magical underwater world with exciting sea lives, right inside her own home!",
+          "en": "Coral, aged 9, cries so much that one night she fills her house with tears and wakes to find a magical underwater world with exciting sea life, right inside her own home!",
           "zh": "9 岁的 Coral 哭得太多了，以至于一天夜里她的眼泪灌满了自己的房子；醒来后，她发现了一个奇幻的水下世界，里面有令人兴奋的海洋生物，而这一切就在她自己的家里！",
           "words": [
             {
@@ -1580,7 +1580,7 @@ window.JINAN_PAPERS.push({
         "Wang Hanlin chose \"music therapy\" at the university. During his second year at university, he learned about using music therapy for older people in a class. The first time he visited an older people's home, he knew it was the right job for him. \"I felt so comfortable being with older people. This feeling was something I never experienced when working with children or other groups of people.\" he said. After that, he continued learning how to help older people using music. He decided to work with older people after finishing his studies.",
         "Working as a music therapist in an older people's home is very different from working in a hospital. Here, music therapists are not just helpers for health but also like social workers. Every week, Wang Hanlin teaches a \"relaxation class\" to help older people improve sleep health. After each <u>*session*</u>, many of them go into a relaxed condition, with some even falling asleep. They also do fun things like playing music together, forming music groups, and helping them sing and play instruments (乐器).",
         "Wang Hanlin also leads group music meetings, using songwriting to help older people who have memory problems. When he learned that some people were experiencing unhappiness, he encouraged them to write their uncomfortable feelings into a song, helping them let out and express their feelings. For many older people, the care provided by a music therapist holds an important and special meaning.",
-        "Wang Hanlin believes choosing music therapy means you truly want to help others. Without really loving this work, you might not do it well and you would also miss the joy it brings. \"Being with older people aged 60 and above, spending time with them in their later years, and making close relations push you go forward,\" he said. \"This kind of treasure is more important than money.\""
+        "Wang Hanlin believes choosing music therapy means you truly want to help others. Without really loving this work, you might not do it well and you would also miss the joy it brings. \"Being with older people aged 60 and above, spending time with them in their later years, and making close relations push you to go forward,\" he said. \"This kind of treasure is more important than money.\""
       ],
       "questions": [
         {
@@ -1735,10 +1735,10 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "观点态度 · 末段直接引语核心语义提炼",
-          "analysis": "定位第 5 段王汉林的原话：“'Being with older people aged 60 and above, spending time with them in their later years, and making close relations **push you go forward**,' he said. '**This kind of treasure is more important than money.**'”，与老人相伴不仅能推动自己不断前行成长（push you go forward），而且他将这种精神收获视作比金钱更珍贵的财富（treasure），精准对应 B 项“He treasures the personal growth of the job.”。A 成名、C 难以完成、D 更多了解音乐均与原话不符。官方答案：B。",
+          "analysis": "定位第 5 段王汉林的原话：“'Being with older people aged 60 and above, spending time with them in their later years, and making close relations **push you to go forward**,' he said. '**This kind of treasure is more important than money.**'”，与老人相伴不仅能推动自己不断前行成长（push you to go forward），而且他将这种精神收获视作比金钱更珍贵的财富（treasure），精准对应 B 项“He treasures the personal growth of the job.”。A 成名、C 难以完成、D 更多了解音乐均与原话不符。官方答案：B。",
           "handout": {
-            "core": "push you go forward + This kind of treasure is more important than money → 珍视工作带来的个人成长（选 B）。",
-            "trap": "准确理解隐喻词 treasure（此处作动词 treasure 表示“珍视”）与 push you go forward（个人成长）。",
+            "core": "push you to go forward + This kind of treasure is more important than money → 珍视工作带来的个人成长（选 B）。",
+            "trap": "准确理解隐喻词 treasure（此处作动词 treasure 表示“珍视”）与 push you to go forward（个人成长）。",
             "vocab": [
               "treasure v. 珍视 n. 财富",
               "personal growth 个人成长"
@@ -2051,7 +2051,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"Being with older people aged 60 and above, spending time with them in their later years, and making close relations push you go forward,\" he said.",
+          "en": "\"Being with older people aged 60 and above, spending time with them in their later years, and making close relations push you to go forward,\" he said.",
           "zh": "他说：“与 60 岁及以上的老人相处、陪伴他们度过晚年、建立亲密的关系，这些都会推动你不断前行。”",
           "words": [
             {

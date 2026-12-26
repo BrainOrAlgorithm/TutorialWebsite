@@ -247,9 +247,9 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passage": [
-        "You've just stepped into one of the world's greatest collection (收藏品) of art, covering centuries of human creativity from around the world. With thousands of works on show, you may wonder how to start your visit, but we are here to help. On the last page, you'll find directions (方向) to some must-see works in our collection — the \"don't miss\" list for the Art Museum. It's a great choice to start if you are new to the museum.",
+        "You've just stepped into one of the world's greatest collections (收藏品) of art, covering centuries of human creativity from around the world. With thousands of works on show, you may wonder how to start your visit, but we are here to help. On the last page, you'll find directions (方向) to some must-see works in our collection — the \"don't miss\" list for the Art Museum. It's a great choice to start if you are new to the museum.",
         "The following pages include a clear floor plan of the museum and its collections. But because we have several buildings, the overlook (鸟瞰图) below might be helpful. Enjoy your visit and feel free to ask for help and directions at any point during your stay.",
-        "**Overlook of the Art Museum**\n● **MICHIGAN AVENUE BUILDING** — Lower floor: photography | First floor: Asian art, African art, Indian art of the Americas, prints and drawings | Second floor: European painting\n● **THE MODERN WING** — All floors: 20th— and 21st—century painting, photography\n● **MCKINLOCK COURT** — Lower floor: Islamic (伊斯兰) art | First floor: Greek and Roman art\n● **RICE BUILDING** — All floors: American art | Second floor: special artworks\n● **THE \"BRIDGE\"** — First floors: Indian and Southeast Asian art | Second floor: Chinese art"
+        "**Overlook of the Art Museum**\n● **MICHIGAN AVENUE BUILDING** — Lower floor: photography | First floor: Asian art, African art, Indian art of the Americas, prints and drawings | Second floor: European painting\n● **THE MODERN WING** — All floors: 20th— and 21st—century painting, photography\n● **MCKINLOCK COURT** — Lower floor: Islamic (伊斯兰) art | First floor: Greek and Roman art\n● **RICE BUILDING** — All floors: American art | Second floor: special artworks\n● **THE \"BRIDGE\"** — First floor: Indian and Southeast Asian art | Second floor: Chinese art"
       ],
       "translation": [
         {
@@ -267,7 +267,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "You've just stepped into one of the world's greatest collection (收藏品) of art, covering centuries of human creativity from around the world.",
+          "en": "You've just stepped into one of the world's greatest collections (收藏品) of art, covering centuries of human creativity from around the world.",
           "zh": "你刚刚走进世界上最伟大的艺术收藏之一，这里汇集了来自世界各地数个世纪的人类创造力。",
           "words": [
             {
@@ -445,7 +445,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "THE \"BRIDGE\" — First floors: Indian and Southeast Asian art; Second floor: Chinese art",
+          "en": "THE \"BRIDGE\" — First floor: Indian and Southeast Asian art; Second floor: Chinese art",
           "zh": "● “连廊”馆（THE \"BRIDGE\"）—— 一层：印度与东南亚艺术；二层：中国艺术",
           "words": [
             {
@@ -1622,7 +1622,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "细节理解 · 严守限定段落定位信息（according to paragraph 1）",
-          "analysis": "题目明确限定“according to **paragraph 1**”。回看第 1 段首句：“People can travel **without much money** by staying in other people's house... This way of travelling is called couch surfing (冲浪).”可知沙发冲浪是一种花较少钱就能旅行的方式，精准对应 A 项。注意 B 项虽在原文出现，但那是第 2 段介绍 *Couch Surfing.org* 组织时的内容，不在第 1 段；C 项“靠沙发赚钱”与 for free 相反；D 项无中生有。官方答案：A。",
+          "analysis": "题目明确限定“according to **paragraph 1**”。回看第 1 段首句：“People can travel **without much money** by staying in other people's houses... This way of travelling is called couch surfing (冲浪).”可知沙发冲浪是一种花较少钱就能旅行的方式，精准对应 A 项。注意 B 项虽在原文出现，但那是第 2 段介绍 *Couch Surfing.org* 组织时的内容，不在第 1 段；C 项“靠沙发赚钱”与 for free 相反；D 项无中生有。官方答案：A。",
           "handout": {
             "core": "紧扣限定范围 paragraph 1：travel without much money → travel with less money（选 A）。",
             "trap": "B 项属于“跨段干扰项”（信息在第 2 段而非第 1 段），审题务必圈出 according to paragraph 1！",
@@ -1810,11 +1810,11 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passage": [
-        "People can travel without much money by staying in other people's house. Sometimes the travelers may sleep for a few nights on other people's couch (沙发) for free. This way of travelling is called couch surfing (冲浪).",
+        "People can travel without much money by staying in other people's houses. Sometimes the travelers may sleep for a few nights on other people's couch (沙发) for free. This way of travelling is called couch surfing (冲浪).",
         "*Couch Surfing.org* is an organization that connects (联系) travelers all around the world. Members of it can find a place to stay when they travel or share their homes and hometowns with travelers from other places. In this way strangers (陌生人) can help strangers in order to make the world a better place.",
         "The organization has millions of members in 238 different countries and it has changed the way of travel forever. Jamie from Australia has traveled in this way all over the world. \"When I travelled before, I used to find a cheap hotel to save money, now I stay in really nice houses and apartments. But the best thing isn't the free-living condition, it's the people you meet. A couch surfing host will usually cook you a meal which helps <u>break the ice</u>. Then they'll often introduce you to their friends and take you to the places they enjoy. Couch surfing allows you to experience a country and its culture.\"",
         "▲ Delphine, an experienced host from Paris, has an answer. \"They say that money makes the world go round but I try to help people go round the world without much money!\" she says with a smile. So far she has received more than 100 travelers. \"I enjoy meeting people from different cultures and I've made friends from all over the world,\" says Delphine, who is also a cook. \"And of course, I like sharing French food with them. Usually, my guests love trying it but I've had problems sometimes. Once I cooked roast lamb for a guest but unluckily, when she got here, she told me she was only used to eating vegetables!\"",
-        "The idea of travelling the world for free has even been made into a TV show. Alex and Zsolt from the US set out with no money at all. They depended on social networking websites like Facebook and Twitter to ask for help. They say, \"Wherever we went, we were always provided with food. All over the world, food is a common bond (纽带).\" They travelled sixteen different countries and the results were turned into the TV show *Around the World for Free*."
+        "The idea of travelling the world for free has even been made into a TV show. Alex and Zsolt from the US set out with no money at all. They depended on social networking websites like Facebook and Twitter to ask for help. They say, \"Wherever we went, we were always provided with food. All over the world, food is a common bond (纽带).\" They travelled to sixteen different countries and the results were turned into the TV show *Around the World for Free*."
       ],
       "translation": [
         {
@@ -1832,7 +1832,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "People can travel without much money by staying in other people's house.",
+          "en": "People can travel without much money by staying in other people's houses.",
           "zh": "人们可以通过借住在别人家里，不花太多钱就能去旅行。",
           "words": []
         },
@@ -2141,7 +2141,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "They travelled sixteen different countries and the results were turned into the TV show Around the World for Free.",
+          "en": "They travelled to sixteen different countries and the results were turned into the TV show Around the World for Free.",
           "zh": "他们游历了 16 个不同国家，并将这段经历拍成了电视节目《免费环游世界》。",
           "words": [
             {
@@ -2187,7 +2187,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "key": "F",
-          "text": "Remember to forget the unpleasant thing happened in the team.",
+          "text": "Remember to forget the unpleasant thing that happened in the team.",
           "zh": "记得忘掉团队中发生的不愉快的事情。"
         },
         {

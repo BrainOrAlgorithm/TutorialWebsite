@@ -1475,10 +1475,10 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "①/②③④/⑤（总—分—总）",
+            "A": "①/②③④/⑤",
             "B": "①/②③/④/⑤",
             "C": "①②/③④/⑤",
-            "D": "①/②③④⑤（总—分）"
+            "D": "①/②③④⑤"
           },
           "answer": "D",
           "score": 2,
@@ -1500,7 +1500,7 @@ window.JINAN_PAPERS.push({
           "options": [
             {
               "key": "A",
-              "text": "Why Scientific Researchers has Turned to AI."
+              "text": "Why Scientific Researchers have Turned to AI."
             },
             {
               "key": "B",
@@ -1512,7 +1512,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "D",
-              "text": "How Scientific Researches have Been Changed by AI."
+              "text": "How Scientific Research has Been Changed by AI."
             }
           ],
           "optionsZh": {
@@ -1986,8 +1986,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "For example, the Shanghai Research Institute of Sport Science opened its 1,000 km² green land to the public.",
-          "zh": "例如，上海体育科学研究所向公众开放了它 1,000 平方千米的绿地。",
+          "en": "For example, the Shanghai Research Institute of Sport Science opened its 1,000 m² green land to the public.",
+          "zh": "例如，上海体育科学研究所向公众开放了它 1,000 平方米的绿地。",
           "words": [
             {
               "w": "to the public",
@@ -2016,7 +2016,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "For one thing, parks have become a place to spread traditional Chinese cultural to the public, so visitors can watch Nanning's traditional Yong Opera.",
+          "en": "For one thing, parks have become a place to spread traditional Chinese culture to the public, so visitors can watch Nanning's traditional Yong Opera.",
           "zh": "一方面，公园已成为向公众传播中国传统文化的场所，所以游客可以在此观看南宁的传统邕剧。",
           "words": [
             {
@@ -2076,7 +2076,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The park has reached carbon-neutral (碳中和) since it was opened in 2020.",
+          "en": "The park has been carbon-neutral (碳中和) since it was opened in 2020.",
           "zh": "该公园自 2020 年开园以来已实现碳中和。",
           "words": [
             {
@@ -2136,8 +2136,8 @@ window.JINAN_PAPERS.push({
       "passage": [
         "Have you noticed that there are more parks in cities these days? From \"pocket parks\" between communities to forest parks in the outer cities, local governments have been making efforts to make China's cities greener.",
         "___41___ These leisure (休闲) spaces open up forests so that visitors can walk through nature and get closer to wildlife. The city will build more than 50 woodland parks by 2025.",
-        "In some cities, more companies and universities have chosen to \"open their gates\". For example, the Shanghai Research Institute of Sport Science opened its 1,000 km² green land to the public. The park is joined by historical buildings, ___42___ In Nanning, parks aren't just used for leisure. For one thing, parks have become a place to spread traditional Chinese cultural to the public, so visitors can watch Nanning's traditional Yong Opera. ___43___ That's why the new Nanning Flowers Park provides several yards for playing ball games, and it often holds fitness activities.",
-        "___44___ Take Beijing's Central Green Forest Park as an example. The park has reached carbon-neutral (碳中和) since it was opened in 2020. And it also fully reuses rainwater and creates green energy for the park.",
+        "In some cities, more companies and universities have chosen to \"open their gates\". For example, the Shanghai Research Institute of Sport Science opened its 1,000 m² green land to the public. The park is joined by historical buildings, ___42___ In Nanning, parks aren't just used for leisure. For one thing, parks have become a place to spread traditional Chinese culture to the public, so visitors can watch Nanning's traditional Yong Opera. ___43___ That's why the new Nanning Flowers Park provides several yards for playing ball games, and it often holds fitness activities.",
+        "___44___ Take Beijing's Central Green Forest Park as an example. The park has been carbon-neutral (碳中和) since it was opened in 2020. And it also fully reuses rainwater and creates green energy for the park.",
         "___45___ They are a people-centered idea and meet people's needs for a better living experience."
       ]
     },

@@ -2420,7 +2420,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "Completing the Dialogue · Going to the Movies",
       "passage": [
         "A: Jim, what do you plan to do after work?",
-        "B: I plan to go to movies after work.",
+        "B: I plan to go to the movies after work.",
         "A: ___46___",
         "B: I want to watch a movie with my brother.",
         "A: ___47___",
@@ -2465,11 +2465,11 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "B: I plan to go to movies after work.",
+          "en": "B: I plan to go to the movies after work.",
           "zh": "B：我下班后打算去看电影。",
           "words": [
             {
-              "w": "go to movies",
+              "w": "go to the movies",
               "pos": "phr.",
               "zh": "去看电影"
             }

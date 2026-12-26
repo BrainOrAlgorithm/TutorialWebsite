@@ -2265,7 +2265,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "D",
-              "text": "An egg pancake with meat, vegetables."
+              "text": "An egg pancake with meat and vegetables."
             }
           ],
           "optionsZh": {
@@ -2276,10 +2276,10 @@ window.JINAN_PAPERS.push({
           },
           "answer": "D",
           "score": 1,
-          "knowledgePoint": "情景交际 · 解释特色中华美食概念（What's that? → An egg pancake with meat, vegetables.）",
-          "analysis": "上句 B 说从未吃过蛋饼并提问“**What's that?**”（那是什么？），下句 A 补充评价“It's delicious and it's good for health.”。此处需要直接介绍蛋饼是什么食物，对应 D 项“An egg pancake with meat, vegetables.”（一种加肉和蔬菜的鸡蛋薄饼）。A 项是点餐用语、B 项介绍牛肉面、C 项提议动手做，均未回答“What's that?”。故选 D。",
+          "knowledgePoint": "情景交际 · 解释特色中华美食概念（What's that? → An egg pancake with meat and vegetables.）",
+          "analysis": "上句 B 说从未吃过蛋饼并提问“**What's that?**”（那是什么？），下句 A 补充评价“It's delicious and it's good for health.”。此处需要直接介绍蛋饼是什么食物，对应 D 项“An egg pancake with meat and vegetables.”（一种加肉和蔬菜的鸡蛋薄饼）。A 项是点餐用语、B 项介绍牛肉面、C 项提议动手做，均未回答“What's that?”。故选 D。",
           "handout": {
-            "core": "问 What's that?（蛋饼是什么）→ 定义解释 An egg pancake with meat, vegetables.（选 D）。",
+            "core": "问 What's that?（蛋饼是什么）→ 定义解释 An egg pancake with meat and vegetables.（选 D）。",
             "trap": "不要因为 A、C 两项出现了原词 dan bing 就草率误选，要看句子功能是否回答“它是什么”。",
             "vocab": [
               "pancake n. 薄饼；烙饼",
@@ -2454,7 +2454,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 10,
-          "en": "A: [[48|An egg pancake with meat, vegetables.]] It's delicious and it's good for health.",
+          "en": "A: [[48|An egg pancake with meat and vegetables.]] It's delicious and it's good for health.",
           "zh": "A：一种夹着肉和蔬菜的鸡蛋薄饼。它既美味又有益健康。",
           "words": [
             {
@@ -3109,7 +3109,7 @@ window.JINAN_PAPERS.push({
           },
           "answer": "D",
           "score": 1,
-          "knowledgePoint": "疑问词组辨析与主旨升华 · 结合动宾搭配与价值主题（add how much to it → Our value depends [on] how much we add to it）",
+          "knowledgePoint": "疑问词组辨析与主旨升华 · 结合动宾搭配与价值主题（add how much to it → Our value depends on how much we add to it）",
           "analysis": "纵观全文，同样一件 1 美元的旧衬衫，经过清洗变 2 美元、加上米老鼠图案变 25 美元、加上影星签名变 1200 美元。男孩由此悟出人生真谛：“我们的价值取决于我们为它增添了**多少（how much）**”。how much 作动词 add 的宾语（add how much to it），语义和结构均精准契合（注：规范搭配常写作 depends on how much we add to it，原卷省略了介词 on，选 D 项 how much 无疑）。how often 问频率、how long 问时长、how far 问距离，均不能作 add 的宾语。故选 D。",
           "handout": {
             "core": "句末点明增值主旨：“我们的价值取决于我们赋予了它多少”→ how much（选 D）。",
@@ -3384,7 +3384,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 15,
-          "en": "Hearing the news, his father was [[64|happy]] and asked, \"My boy, what did you learn from selling these old shirts?\" The boy answered, \"Our value depends [[65|how much]] we add to it.\"",
+          "en": "Hearing the news, his father was [[64|happy]] and asked, \"My boy, what did you learn from selling these old shirts?\" The boy answered, \"Our value depends on [[65|how much]] we add to it.\"",
           "zh": "听到这个消息，父亲非常开心，问道：“孩子，你从卖这些旧衬衫中学到了什么？”男孩回答道：“我们的价值取决于我们为它增添了多少。”",
           "words": [
             {
@@ -3415,7 +3415,7 @@ window.JINAN_PAPERS.push({
         "The boy asked his cousin to draw a cute Mickey Mouse on the shirt. Soon it was sold to a little girl. She loved the ___60___ very much and she gave him $25.",
         "When the boy got home, his father handed him another old shirt and asked ___61___ he could sell it at $200. Surprisingly, the boy took the shirt ___62___ hesitation (犹豫).",
         "A famous movie star came to New York. The boy made his way ___63___ the crowd and asked her to sign on the shirt. Very quickly, a businessman bought the shirt at $1200.",
-        "Hearing the news, his father was ___64___ and asked, \"My boy, what did you learn from selling these old shirts?\" The boy answered, \"Our value depends ___65___ we add to it.\""
+        "Hearing the news, his father was ___64___ and asked, \"My boy, what did you learn from selling these old shirts?\" The boy answered, \"Our value depends on ___65___ we add to it.\""
       ]
     },
     {

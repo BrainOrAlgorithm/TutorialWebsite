@@ -121,11 +121,11 @@ window.JINAN_PAPERS.push({
           "options": [
             {
               "key": "A",
-              "text": "People can get postcards for free on the exhibition."
+              "text": "People can get postcards for free at the exhibition."
             },
             {
               "key": "B",
-              "text": "People can see more than 2000 kinds of butterfly specimens on the exhibition."
+              "text": "People can see more than 2000 kinds of butterfly specimens at the exhibition."
             },
             {
               "key": "C",
@@ -145,9 +145,9 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2.5,
           "knowledgePoint": "细节判断 · 信息逐项比对（over = more than）",
-          "analysis": "逐项核对：A 项错误，明信片属于“Butterfly theme sales”（主题售卖），并非免费领取；B 项正确，原文开头说明“over 2000 kinds of butterflies specimens”（超过 2000 种蝴蝶标本），over 与 more than 意思一致；C 项错误，材料未给出电子邮箱；D 项错误，免费 5G 视频仅在下午 3:00 前播放（before 3:00 p.m.），且展馆下午 5:00 即闭馆。故选 B。",
+          "analysis": "逐项核对：A 项错误，明信片属于“Butterfly theme sales”（主题售卖），并非免费领取；B 项正确，原文开头说明“over 2000 kinds of butterfly specimens”（超过 2000 种蝴蝶标本），over 与 more than 意思一致；C 项错误，材料未给出电子邮箱；D 项错误，免费 5G 视频仅在下午 3:00 前播放（before 3:00 p.m.），且展馆下午 5:00 即闭馆。故选 B。",
           "handout": {
-            "core": "over 2000 kinds of butterflies specimens = more than 2000 kinds → 选 B。",
+            "core": "over 2000 kinds of butterfly specimens = more than 2000 kinds → 选 B。",
             "trap": "A 项把免费的展演和收费的 theme sales（明信片等售卖）混为一谈；D 项把 before 3:00 p.m. 错改成了 in the evening。",
             "vocab": [
               "over / more than 超过；多于",
@@ -175,7 +175,7 @@ window.JINAN_PAPERS.push({
         "tips": "阅读海报广告时先扫读加粗栏目标题（Date / Time / Place / Tickets / Activities / Contact），再带着题干关键词精准回查，又快又准。"
       },
       "passage": [
-        "How much do you know about butterflies? Did you see over 2000 kinds of butterflies specimens (标本) before? What are their living habits? Come to our exhibition and learn more about them.",
+        "How much do you know about butterflies? Did you see over 2000 kinds of butterfly specimens (标本) before? What are their living habits? Come to our exhibition and learn more about them.",
         "Date: 11th–15th July, 2023\nTime: 10:00 a.m.–5:00 p.m.\nPlace: Hall 3, the City Exhibition Center\nTickets: Free",
         "Activities:\n• Free Butterflies specimens show\n• Free Speeches on the living habits of butterflies\n• Free 5G videos before 3:00 p.m.\n• Butterfly theme sales (postcards, notebooks, T-shirts, toys...)",
         "Tell your family and friends about this exhibition. Come and have fun!\nContact (联系) us by: Tel: 322-8806 Or www.lovebutterflies.com"
@@ -213,7 +213,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Did you see over 2000 kinds of butterflies specimens (标本) before?",
+          "en": "Did you see over 2000 kinds of butterfly specimens (标本) before?",
           "zh": "你以前见过 2000 多种蝴蝶标本吗？",
           "words": [
             {
@@ -907,7 +907,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2.5,
           "knowledgePoint": "细节定位 · 直接查找修饰 the animation 的形容词",
-          "analysis": "定位第 2 段末句：“The animation (动画) is colourful, making fun experience for everyone.”（动画色彩丰富，给每个人带来有趣的体验），直接对应 A 项 Colourful.，故选 A。",
+          "analysis": "定位第 2 段末句：“The animation (动画) is colourful, making a fun experience for everyone.”（动画色彩丰富，给每个人带来有趣的体验），直接对应 A 项 Colourful.，故选 A。",
           "handout": {
             "core": "The animation is colourful → 选 A。",
             "trap": "无。",
@@ -1022,14 +1022,14 @@ window.JINAN_PAPERS.push({
         "tips": "本篇是 2025 年济南多区期中卷热门时事语篇，牢记 courage、overcome、challenge、tradition、value、culture 等文化与成长高频词，对阅读和写作都大有帮助。"
       },
       "passage": [
-        "Do you see the film *Ne Zha 2*? It is so popular that many Chinese people love to see it! *Ne Zha 2* continues the story of the brave young hero who fights to protect his family and friends. In the first movie, Ne Zha overcame (克服) many challenges (挑战) and proved that he could change his destiny (命运). Now, in *Ne Zha 2*, he faces even greater dangers and learns more about his powers.",
-        "The movie is not only exciting but also teaches important lessons about courage, friends, and never giving up. Ne Zha's journey encourages young people to believe in themselves and work hard to achieve their dreams. The animation (动画) is colourful, making fun experience for everyone.",
+        "Have you seen the film *Ne Zha 2*? It is so popular that many Chinese people love to see it! *Ne Zha 2* continues the story of the brave young hero who fights to protect his family and friends. In the first movie, Ne Zha overcame (克服) many challenges (挑战) and proved that he could change his destiny (命运). Now, in *Ne Zha 2*, he faces even greater dangers and learns more about his powers.",
+        "The movie is not only exciting but also teaches important lessons about courage, friends, and never giving up. Ne Zha's journey encourages young people to believe in themselves and work hard to achieve their dreams. The animation (动画) is colourful, making a fun experience for everyone.",
         "*Ne Zha 2* is also a great way to learn about Chinese culture. The story is based on ancient (古代的) Chinese legends (传说), and the characters (角色) are well-known in Chinese history. Watching the movie can help students understand more about Chinese traditions and values (价值)."
       ],
       "translation": [
         {
           "para": 1,
-          "en": "Do you see the film Ne Zha 2?",
+          "en": "Have you seen the film Ne Zha 2?",
           "zh": "你看过电影《哪吒 2》吗？",
           "words": [
             {
@@ -1168,7 +1168,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The animation (动画) is colourful, making fun experience for everyone.",
+          "en": "The animation (动画) is colourful, making a fun experience for everyone.",
           "zh": "影片的动画色彩丰富，为每个人带来有趣的体验。",
           "words": [
             {
@@ -1752,7 +1752,7 @@ window.JINAN_PAPERS.push({
       },
       "passage": [
         "___38___ Do you like animals? What animals do you like best? Today my parents and I go to the zoo together. There are many animals in it, but I like pandas best. I think they are really funny and cute.",
-        "___39___ How do you usually go to school? Do you enjoy your school trip? I usually walk to school. On my school way, I can talk with my classmates. I can also watch the scenery (风景) of the city. My school trip is very interesting.",
+        "___39___ How do you usually go to school? Do you enjoy your school trip? I usually walk to school. On my way to school, I can talk with my classmates. I can also watch the scenery (风景) of the city. My school trip is very interesting.",
         "___40___ Here is a picture of my family. We are all at home. I am doing my homework. My parents are watching TV in the living room. My sister is talking on the phone.",
         "___41___ I'm not happy because there are too many rules at home. Every morning, I have to get up at 6 o'clock. After school, I can't play with my friends or watch TV because I must do my homework. Rules! Rules! Rules!",
         "___42___ On weekdays, I often get up at 6:30 a.m. Then I eat a quick breakfast. In the morning, I have four classes. I eat lunch at school. In the afternoon, I have three classes. After school, I sometimes play basketball with my friends."
@@ -1826,7 +1826,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "On my school way, I can talk with my classmates. I can also watch the scenery (风景) of the city.",
+          "en": "On my way to school, I can talk with my classmates. I can also watch the scenery (风景) of the city.",
           "zh": "在上学路上，我可以和同学们聊天。我还可以看城市的风景。",
           "words": [
             {

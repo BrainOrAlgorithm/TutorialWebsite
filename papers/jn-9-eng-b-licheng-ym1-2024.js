@@ -286,7 +286,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "My mother is a nurse. She cares a lot of patients.",
+          "en": "My mother is a nurse. She cares a lot for patients.",
           "zh": "我妈妈是一名护士。她照料着很多病人。",
           "words": [
             {
@@ -408,7 +408,7 @@ window.JINAN_PAPERS.push({
       ],
       "passage": [
         "**Mrs. Smith**: Hello, boys and girls! Let's talk about your parents' jobs in this class!",
-        "**Edward**: My father is a basketball coach. He often teaches me how to play basketball in the gym. My mother is a nurse. She cares a lot of patients.",
+        "**Edward**: My father is a basketball coach. He often teaches me how to play basketball in the gym. My mother is a nurse. She cares a lot for patients.",
         "**Judy**: My father is a scientist. He works in a lab. I want to be a scientist like him. My mother is a middle school teacher. She loves her students very much.",
         "**Sally**: My father is a pilot. He takes people to different places. My mother is a TV reporter. They are very busy so they have little time to be with me. But still, I love them.",
         "**Alina**: My parents are cleaners. No matter how bad the weather is, they get outside early in the morning and clean the streets. Sometimes I prepare breakfast for them.",
@@ -1992,7 +1992,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "key": "F",
-          "text": "That's according to a new research published in JAMA Network Open, in May.",
+          "text": "That's according to a new piece of research published in JAMA Network Open, in May.",
           "zh": "这是根据五月发表在《美国医学会杂志网络开放版》上的一项新研究得出的。"
         },
         {
@@ -2007,10 +2007,10 @@ window.JINAN_PAPERS.push({
           "stem": "请选择填入第 41 空的最佳句子：",
           "answer": "F",
           "score": 2,
-          "knowledgePoint": "七选五 · 代词指代与研究出处衔接（a new research → It found that ...）",
-          "analysis": "空前提出观点：参与志愿服务的青少年不仅帮助社区，也可能在帮助自己；空后紧接“**It** found that volunteering ... is connected with better wellness”（它发现志愿服务与更好的身心健康有关）。这里的代词 It 必然指代空处刚提到的一项研究，F 项“That's according to **a new research** published in JAMA Network Open, in May.”恰好引出研究出处并与 It 严丝合缝，故选 F。官方答案：F。",
+          "knowledgePoint": "七选五 · 代词指代与研究出处衔接（a new piece of research → It found that ...）",
+          "analysis": "空前提出观点：参与志愿服务的青少年不仅帮助社区，也可能在帮助自己；空后紧接“**It** found that volunteering ... is connected with better wellness”（它发现志愿服务与更好的身心健康有关）。这里的代词 It 必然指代空处刚提到的一项研究，F 项“That's according to **a new piece of research** published in JAMA Network Open, in May.”恰好引出研究出处并与 It 严丝合缝，故选 F。官方答案：F。",
           "handout": {
-            "core": "空后主语 It found that... 指代新研究 → 选 F（a new research published in ...）。",
+            "core": "空后主语 It found that... 指代新研究 → 选 F（a new piece of research published in ...）。",
             "trap": "G 项虽也在解释志愿服务，但不能充当后句 It found 的逻辑主语。",
             "vocab": [
               "be connected with 与……有关",
@@ -2111,7 +2111,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "[[41|That's according to a new research published in JAMA Network Open, in May.]]",
+          "en": "[[41|That's according to a new piece of research published in JAMA Network Open, in May.]]",
           "zh": "这是根据五月发表在《美国医学会杂志网络开放版》上的一项新研究得出的。",
           "words": [
             {
@@ -2407,7 +2407,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "情景交际 · 由答句 Because 锁定原因提问（Why did you go there?）",
-          "analysis": "下句 Helen 回答“**Because** I want to honor Quyuan there.”（因为我想去那里纪念屈原。），答句以 Because 开头说明原因，故上句 Mark 必然用 Why 提问“你为什么去那里？”，对应 D 项 Why did you go there?。官方答案：D。",
+          "analysis": "下句 Helen 回答“**Because** I want to honor Qu Yuan there.”（因为我想去那里纪念屈原。），答句以 Because 开头说明原因，故上句 Mark 必然用 Why 提问“你为什么去那里？”，对应 D 项 Why did you go there?。官方答案：D。",
           "handout": {
             "core": "答句出现 Because ... → 问句用 Why 提问原因（选 D）。",
             "trap": "遇到 Because 答句，直接排查四个选项中的 Why 问句即可迅速锁定。",
@@ -2628,7 +2628,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Helen: Because I want to honor Quyuan there.",
+          "en": "Helen: Because I want to honor Qu Yuan there.",
           "zh": "海伦：因为我想去那里纪念屈原。",
           "words": [
             {
@@ -2711,7 +2711,7 @@ window.JINAN_PAPERS.push({
         "Mark: I haven't seen you for a long time. Where did you go during the Dragon Boat Festival?",
         "Helen: I went to Miluo city with my parents.",
         "Mark: Oh, surprising. ___46___",
-        "Helen: Because I want to honor Quyuan there.",
+        "Helen: Because I want to honor Qu Yuan there.",
         "Mark: ___47___",
         "Helen: I watched the dragon boat races and ate some delicious *zongzi*.",
         "Mark: Sounds good. How was the *zongzi* there?",
@@ -4307,7 +4307,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "80",
-          "stem": "A: ________________________________________________?\nB: For two years. My friend bought me as a gift.",
+          "stem": "A: ________________________________________________?\nB: For two years. My friend bought it for me as a gift.",
           "stemZh": "A：______？\nB：两年了。是我朋友买来送给我当礼物的。",
           "visual": "eng9b_lc_ym1_24_q80",
           "answer": "How long have you had the scarf?",
@@ -4349,7 +4349,7 @@ window.JINAN_PAPERS.push({
             "en": "How long have you had the scarf?",
             "zh": "你拥有这条围巾多久了？",
             "see": "图里画着一条冬日围巾，绕成一个圆环，两端自然垂下来。",
-            "ask": "B 回答 For two years.（两年了。），说的是持续了多久，所以 A 要用 How long（多久）来问。\nB 又说 My friend bought me as a gift.（朋友买来送给我当礼物的。），说的是从过去一直拥有到现在，要用现在完成时：have + 过去分词。\n注意 buy（买）不能持续两年，要换成表示“拥有、保存”的词 have（拥有），过去分词是 had。",
+            "ask": "B 回答 For two years.（两年了。），说的是持续了多久，所以 A 要用 How long（多久）来问。\nB 又说 My friend bought it for me as a gift.（朋友买来送给我当礼物的。），说的是从过去一直拥有到现在，要用现在完成时：have + 过去分词。\n注意 buy（买）不能持续两年，要换成表示“拥有、保存”的词 have（拥有），过去分词是 had。",
             "parts": [
               [
                 "How long",

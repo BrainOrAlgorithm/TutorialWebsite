@@ -38,7 +38,7 @@ window.JINAN_PAPERS.push({
         "Recently, the trend of \"traveling to a city for a concert\" has become popular in China, with more and more people enjoying live performances. What kinds of performances do they like, and what are the reasons behind this trend? Let's explore the findings from a report focusing on young people.",
         "**Popular performances that young people love**\n• Concerts　• Live house　• Dramas　• Cross-talk",
         "**What factors do young people consider important when it comes to performances?**\n• Performer: 63.11%　• Ticket price: 50.81%　• Personal interest: 46.58%\n• Venue (地点): 45.66%　• Artistic value: 31.90%　• Social need: 20.83%",
-        "**Purpose of going to offline performances**\n• To relax: 57.49%\n• To see favorite idols: 53.27%\n• Interest in the content: 41.12%\n• To get an immensive (沉浸式的) experience: 25.98%\n• To improve artistic taste: 19.68%"
+        "**Purpose of going to offline performances**\n• To relax: 57.49%\n• To see favorite idols: 53.27%\n• Interest in the content: 41.12%\n• To get an immersive (沉浸式的) experience: 25.98%\n• To improve artistic taste: 19.68%"
       ],
       "translation": [
         {
@@ -168,7 +168,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Purpose of going to offline performances: To relax: 57.49%; To see favorite idols: 53.27%; Interest in the content: 41.12%; To get an immersive (沉浸式的) experience: 25.98%; To improve artistic taste: 19.68%.",
-          "zh": "观看线下演出的目的：为了放松 57.49%；为了见到喜爱的偶像 53.27%；对演出内容感兴趣 41.12%；为了获得沉浸式体验 25.98%；为了提升艺术品位 19.68%。（注：原卷图表将 immersive 印作 immensive。）",
+          "zh": "观看线下演出的目的：为了放松 57.49%；为了见到喜爱的偶像 53.27%；对演出内容感兴趣 41.12%；为了获得沉浸式体验 25.98%；为了提升艺术品位 19.68%。（注：原卷图表将 immersive 印作 immersive。）",
           "words": [
             {
               "w": "purpose",
@@ -877,7 +877,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "C",
-              "text": "Differences between Olympics and Paralympic."
+              "text": "Differences between the Olympics and the Paralympics."
             },
             {
               "key": "D",
@@ -2297,7 +2297,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "Completing the Dialogue · After-School Plans & Hobbies",
       "passage": [
         "Li Mei: Hi, Tom. Where are you going after school?",
-        "Tom: ___46___ I'll try out for the school volley team. Could you come to cheer for me?",
+        "Tom: ___46___ I'll try out for the school volleyball team. Could you come to cheer for me?",
         "Li Mei: Sure. ___47___",
         "Tom: Because I love volleyball very much.",
         "Li Mei: Did you have a try last year?",
@@ -2323,7 +2323,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Tom: [[46|To the playground.]] I'll try out for the school volley team. Could you come to cheer for me?",
+          "en": "Tom: [[46|To the playground.]] I'll try out for the school volleyball team. Could you come to cheer for me?",
           "zh": "Tom：去操场。我要参加校排球队的选拔。你能来给我加油吗？",
           "words": [
             {
@@ -2486,9 +2486,9 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "情景交际 · 询问去向与运动场所匹配",
-          "analysis": "李梅问“放学后你要去哪儿？（Where are you going after school?）”，Tom 紧接说明要去参加校排球队选拔（try out for the school volley team），排球选拔场所自然是**操场（To the playground.）**。答案：A。",
+          "analysis": "李梅问“放学后你要去哪儿？（Where are you going after school?）”，Tom 紧接说明要去参加校排球队选拔（try out for the school volleyball team），排球选拔场所自然是**操场（To the playground.）**。答案：A。",
           "handout": {
-            "core": "Where are you going? + try out for the school volley team → To the playground.（A）。",
+            "core": "Where are you going? + try out for the school volleyball team → To the playground.（A）。",
             "trap": "无。",
             "vocab": [
               "try out for 参加……选拔",
@@ -2526,7 +2526,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "情景交际 · 由答语 Because 锁定 Why 特殊疑问句",
-          "analysis": "下句 Tom 回答“**Because** I love volleyball very much.”（因为我非常喜欢排球），由 `Because` 锁定原因疑问词 `Why`，且话题是加入校排球队（it = the school volley team），精准匹配 B 项 `Why do you want to join it?`。答案：B。",
+          "analysis": "下句 Tom 回答“**Because** I love volleyball very much.”（因为我非常喜欢排球），由 `Because` 锁定原因疑问词 `Why`，且话题是加入校排球队（it = the school volleyball team），精准匹配 B 项 `Why do you want to join it?`。答案：B。",
           "handout": {
             "core": "下句 Because I love volleyball very much. → Why do you want to join it?（B）。",
             "trap": "无。",

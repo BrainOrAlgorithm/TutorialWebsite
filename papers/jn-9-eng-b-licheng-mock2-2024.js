@@ -549,7 +549,7 @@ window.JINAN_PAPERS.push({
           },
           "answer": "B",
           "score": 2,
-          "knowledgePoint": "段落大意概括 · 提炼首段人物履历核心（famous climber / 7,800 miles / Adventure of the Year）",
+          "knowledgePoint": "段落大意概括 · 提炼首段人物履历核心（famous climber / 7,800 miles / Adventurer of the Year）",
           "analysis": "第 1 段依次介绍了杰里作为世界知名登山家所取得的辉煌成绩：攀登过世界多座高峰、2015 年起耗时两年完成 7800 英里南美探险、2018 年荣获知名地理杂志“年度探险人物”称号，且第 2 段首句直接呼应“Although Jerry had achieved great success”。由此可见第 1 段主要介绍杰里的成就，对应 B 项。官方答案：B。",
           "handout": {
             "core": "攀登多座高峰 + 7800 英里南美探险 + 获杂志年度荣誉 + 第 2 段首句 achieved great success → 杰里的成就（选 B）。",
@@ -603,7 +603,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "28",
-          "stem": "Why did Jerry set a team of top adventures?",
+          "stem": "Why did Jerry set up a team of top adventurers?",
           "stemZh": "杰里为什么要组建一支顶尖探险团队？",
           "options": [
             {
@@ -632,7 +632,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "细节理解 · 精准定位动作目的（collect samples for scientists）",
-          "analysis": "定位第 3 段原句：“Jerry thought himself could do something to help. He then came up with an idea. He set up a team of top adventures to collect samples for scientists.”（他组建了一支顶尖探险团队来为科学家采集样本）。可见他的目的是帮助科学家（To help scientists），研究植物是科学家拿到样本后做的事（排除 C）。官方答案：B。",
+          "analysis": "定位第 3 段原句：“Jerry thought he himself could do something to help. He then came up with an idea. He set up a team of top adventurers to collect samples for scientists.”（他组建了一支顶尖探险团队来为科学家采集样本）。可见他的目的是帮助科学家（To help scientists），研究植物是科学家拿到样本后做的事（排除 C）。官方答案：B。",
           "handout": {
             "core": "定位第 3 段“set up a team ... to collect samples for scientists”→ 选 B（To help scientists）。",
             "trap": "区分分工：探险队负责 collect samples（采集样本），科学家负责 study plants（研究植物），不要误选 C。",
@@ -690,7 +690,7 @@ window.JINAN_PAPERS.push({
           "options": [
             {
               "key": "A",
-              "text": "Dangerous Mountains Climbing."
+              "text": "Dangerous Mountain Climbing."
             },
             {
               "key": "B",
@@ -771,7 +771,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "He was even named Adventure of the Year by a famous geography magazine in 2018.",
+          "en": "He was even named Adventurer of the Year by a famous geography magazine in 2018.",
           "zh": "2018 年，他甚至被一家著名的地理杂志评为“年度探险人物”。",
           "words": [
             {
@@ -853,7 +853,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Jerry thought himself could do something to help.",
+          "en": "Jerry thought he himself could do something to help.",
           "zh": "杰里觉得自己可以帮上忙。",
           "words": []
         },
@@ -871,7 +871,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "He set up a team of top adventures to collect samples for scientists.",
+          "en": "He set up a team of top adventurers to collect samples for scientists.",
           "zh": "他组建了一支由顶尖探险者组成的团队，为科学家们采集样本。",
           "words": [
             {
@@ -906,7 +906,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The samples they brought back have helped scientists how plants live in extreme (极端的) conditions.",
+          "en": "The samples they brought back have helped scientists learn how plants live in extreme (极端的) conditions.",
           "zh": "他们带回的样本帮助科学家了解了植物如何在极端环境下生存。",
           "words": [
             {
@@ -959,10 +959,10 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passage": [
-        "Jerry is a world famous mountain climber. He has climbed many high mountains in the world. Starting in 2015, he and his friends spent two years on an adventure (探险) in South America, covering 7,800 miles. He was even named Adventure of the Year by a famous geography magazine in 2018.",
+        "Jerry is a world famous mountain climber. He has climbed many high mountains in the world. Starting in 2015, he and his friends spent two years on an adventure (探险) in South America, covering 7,800 miles. He was even named Adventurer of the Year by a famous geography magazine in 2018.",
         "Although Jerry had achieved great success, he didn't feel <u>fulfilled</u>. He asked himself, \"Is it enough to climb the highest mountains? Am I doing something helpful? How can I turn my adventures into something that can help the world?\"",
-        "Jerry learned that scientists need plants, rocks and water samples (样本) from the places far away to do research. But scientists can't get there themselves as such places are hard to reach—only the bravest adventurers can make it. Jerry thought himself could do something to help. He then came up with an idea. He set up a team of top adventures to collect samples for scientists. By studying the samples, scientists could know more about the earth and find ways to protect it.",
-        "Recently Jerry and his adventurer friends have discovered a special plant life of Mountain Qomolangma. The samples they brought back have helped scientists how plants live in extreme (极端的) conditions.",
+        "Jerry learned that scientists need plants, rocks and water samples (样本) from the places far away to do research. But scientists can't get there themselves as such places are hard to reach—only the bravest adventurers can make it. Jerry thought he himself could do something to help. He then came up with an idea. He set up a team of top adventurers to collect samples for scientists. By studying the samples, scientists could know more about the earth and find ways to protect it.",
+        "Recently Jerry and his adventurer friends have discovered a special plant life of Mountain Qomolangma. The samples they brought back have helped scientists learn how plants live in extreme (极端的) conditions.",
         "For Jerry, this kind of adventure is most satisfying. \"Such adventures had made us see life in a different way. Now, being the best climber isn't important for me, what matters is doing something helpful while climbing the mountains. There is still much more we can do.\" Jerry said to a newspaper."
       ]
     },
@@ -1342,7 +1342,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The time when the album came out, whales were often caught, killed and traded for money.",
+          "en": "At the time when the album came out, whales were often caught, killed and traded for money.",
           "zh": "在这张唱片问世之际，鲸鱼常常遭到捕捞、猎杀并被当作商品买卖。",
           "words": [
             {
@@ -1463,7 +1463,7 @@ window.JINAN_PAPERS.push({
         "The top-selling album (唱片), <i>Songs of the Humpback Whale</i>, was made public in 1970. This collection of nature recordings changed the way many people thought about whales, and it helped save thousands of whales' lives.",
         "The album might never have been made without a sound engineer named Frank Watlington. In the 1960s, Watlington was making underwater recordings when he noticed some strange, deep sounds. He realized they were coming from whales. Watlington played the recordings for a pair of scientists named Roger Payne and Katy Payne. When they listened, they fell in love with these beautiful voices at once.",
         "Katy Payne studied music as well as animals, and she was greatly surprised by how the whales communicated using sounds like an opera singer. She also noticed another interesting fact: the sounds had clear patterns. According to scientists, an animal sound with a repeating pattern is called a song. Some scientists even compared these singing animals to musicians.",
-        "The Paynes thought that other people should also hear the beauty of the whales' songs. So Roger made the recordings into an album. The time when the album came out, whales were often caught, killed and traded for money. Some kinds were even in danger of dying out. Most people had never thought that whales could communicate through songs. But after hearing the album, they began to think differently.",
+        "The Paynes thought that other people should also hear the beauty of the whales' songs. So Roger made the recordings into an album. At the time when the album came out, whales were often caught, killed and traded for money. Some kinds were even in danger of dying out. Most people had never thought that whales could communicate through songs. But after hearing the album, they began to think differently.",
         "The album led people to take action to save whales. Musicians began using whale songs in their music, and whales were included in movies and television shows. In 1982, a ban to stop deep-sea whaling was made. Before it, in the 1950s and 1960s, more than fifty thousand whales per year were killed. After it, the number went down below two thousand.",
         "It might seem impossible that just one album could help save the lives of so many whales. But this album told people secrets about whales that had long been hidden under the sea. It allowed whales to finally share their songs with the human world."
       ]
@@ -1698,7 +1698,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Recently, a research on how a new VR (虚拟现实) experience educated children about the fire disasters (灾害) was done.",
+          "en": "Recently, research on how a new VR (虚拟现实) experience educated children about the fire disasters (灾害) was done.",
           "zh": "最近，一项关于新型 VR（虚拟现实）体验如何教儿童了解火灾的研究完成了。",
           "words": [
             {
@@ -1892,7 +1892,7 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passage": [
-        "Recently, a research on how a new VR (虚拟现实) experience educated children about the fire disasters (灾害) was done. The new VR experience was developed by the University of South Australia, hoping to educate children to learn how to be safe in a fire. It presents a situation for children aged 10—12. In the situation, they are tasked to look after a friend's dog just before a fire event begins. They take part in a set of problem-solving activities to help save and protect themselves and the dog.",
+        "Recently, research on how a new VR (虚拟现实) experience educated children about the fire disasters (灾害) was done. The new VR experience was developed by the University of South Australia, hoping to educate children to learn how to be safe in a fire. It presents a situation for children aged 10—12. In the situation, they are tasked to look after a friend's dog just before a fire event begins. They take part in a set of problem-solving activities to help save and protect themselves and the dog.",
         "The findings showed that over 80% of the children could calmly tell the advantages and disadvantages of different choices. They also learned to make wise decisions to protect themselves from a fire. Children thought it especially important and meaningful, because 91% of them didn't have knowledge of fires at the beginning, and 67% had said that they were too young to make safety decisions in a fire.",
         "The researchers believed such VR experiences made it possible to <u>engage</u>, educate and empower the young. \"As children born in modern times, they are interested in such technology and they can experience events in a real situation yet within the safe environment,\" said Delene Weber, one of the researchers. \"Well-designed VR can provide children with surprisingly valuable learning tools.\" Meanwhile, because children have fewer life experiences, aren't as physically strong, and are less likely to have learned much about fire safety, they're often most at risk. However, the role that children play in the fire safety at their homes should not be underestimated (低估). \"Children don't need to be always waiting for help in disasters. With these VR experiences, we can make children understand the risks and realize they can help,\" said Weber."
       ]

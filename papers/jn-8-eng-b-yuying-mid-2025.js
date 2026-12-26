@@ -909,9 +909,9 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "细节理解 · 定位人物最初画石头的目的（do with anxiety following a hurricane）",
-          "analysis": "定位第 2 段首句：“Jen Justiniano began painting rocks as a way to do with anxiety (焦虑) following a hurricane (飓风), posting photos of her creations on Facebook.”。最初（in the first place）她画石头是为了应对飓风后的焦虑情绪，对应 D 项“To get out of after-hurricane anxiety.”。C 项“发照片”是附带动作而非最初目的；A 项“对抗大飓风”曲解了 following a hurricane（在飓风之后）；B 项是后来社群发展起来的效果。官方答案：D。",
+          "analysis": "定位第 2 段首句：“Jen Justiniano began painting rocks as a way to deal with anxiety (焦虑) following a hurricane (飓风), posting photos of her creations on Facebook.”。最初（in the first place）她画石头是为了应对飓风后的焦虑情绪，对应 D 项“To get out of after-hurricane anxiety.”。C 项“发照片”是附带动作而非最初目的；A 项“对抗大飓风”曲解了 following a hurricane（在飓风之后）；B 项是后来社群发展起来的效果。官方答案：D。",
           "handout": {
-            "core": "began painting rocks as a way to do with anxiety following a hurricane → 摆脱飓风后的焦虑（选 D）。",
+            "core": "began painting rocks as a way to deal with anxiety following a hurricane → 摆脱飓风后的焦虑（选 D）。",
             "trap": "注意问题里的 in the first place（最初），以及 following a hurricane 是“飓风过后”，不是“对抗飓风”。",
             "vocab": [
               "in the first place 最初；起初",
@@ -1098,7 +1098,7 @@ window.JINAN_PAPERS.push({
       ],
       "passage": [
         "What started as a small act of kindness between two women has grown into a successful online community with more than 40,000 members.",
-        "Jen Justiniano began painting rocks as a way to do with anxiety (焦虑) following a hurricane (飓风), posting photos of her creations on Facebook. At the same time, her friend Carrie Cerve was sharing positive messages on the platform, encouraging others to spread kindness.",
+        "Jen Justiniano began painting rocks as a way to deal with anxiety (焦虑) following a hurricane (飓风), posting photos of her creations on Facebook. At the same time, her friend Carrie Cerve was sharing positive messages on the platform, encouraging others to spread kindness.",
         "\"I just felt like today was the day to show some kindness, show some reminders (提醒) that you, as one person, can make a difference,\" Cerve told Florida Today.",
         "Finally, the two women decided to create a private Facebook group called Brevard Rocks FL. To their surprise, within weeks, the group grew to 1,000 members, and today, it has an amazing 41,500 members, with more people joining every day.",
         "The concept (概念) is simple yet powerful: members paint rocks with messages like \"Be kind\", \"Spread kindness\" and \"Love\", and then hide them around the community. Those who find the rocks often feel a strong sense of gratitude (感激), leading them to join the group ______▲______.",
@@ -1139,7 +1139,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Jen Justiniano began painting rocks as a way to do with anxiety (焦虑) following a hurricane (飓风), posting photos of her creations on Facebook.",
+          "en": "Jen Justiniano began painting rocks as a way to deal with anxiety (焦虑) following a hurricane (飓风), posting photos of her creations on Facebook.",
           "zh": "一场飓风过后，Jen Justiniano 开始通过画石头来应对焦虑，并把自己的作品照片发到脸书上。",
           "words": [
             {
@@ -1461,7 +1461,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "词义猜测 · 依托同位语解释线索（out of breath / heavy breathing）",
-          "analysis": "定位第 4 段画线/加粗词所在句：“While having fun together, they made **panting** sounds, **almost like they were out of breath**, which reminded Winkler of quiet laughter... They believe that laughter come from **heavy breathing** during play.”。紧随其后的 out of breath（上气不接下气）与句末 heavy breathing（急促呼吸）直接点明 panting 意为“气喘吁吁的；喘息的”，与 C 项 breathless（气喘吁吁的；喘不过气来的）意思最接近。D 项 calm-breathing（平静呼吸的）恰恰相反。官方答案：C。",
+          "analysis": "定位第 4 段画线/加粗词所在句：“While having fun together, they made **panting** sounds, **almost like they were out of breath**, which reminded Winkler of quiet laughter... They believe that laughter comes from **heavy breathing** during play.”。紧随其后的 out of breath（上气不接下气）与句末 heavy breathing（急促呼吸）直接点明 panting 意为“气喘吁吁的；喘息的”，与 C 项 breathless（气喘吁吁的；喘不过气来的）意思最接近。D 项 calm-breathing（平静呼吸的）恰恰相反。官方答案：C。",
           "handout": {
             "core": "panting sounds, almost like they were out of breath + heavy breathing → 气喘吁吁的（breathless，选 C）。",
             "trap": "千万别被同句里的 quiet laughter 带偏而误选 B（quiet），解释 panting 的紧邻线索是 out of breath。",
@@ -1539,7 +1539,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "D",
-              "text": "To suggest that human should train animals to laugh while playing."
+              "text": "To suggest that humans should train animals to laugh while playing."
             }
           ],
           "answer": "A",
@@ -1610,8 +1610,8 @@ window.JINAN_PAPERS.push({
         "People use laughter to communicate with others. It's how we tell friends that we find their jokes funny, or how kids in a park show that they are having fun. Humans laugh to express many kinds of feelings, from happy to sad, from like to hate and so on. But how about animals? Do they also laugh? If they do laugh, is there a connection between animals' laughing and playing?",
         "A study shows that not only humans but also some animals enjoy good laughter. Scientists at the University of California, Los Angeles (UCLA) suggested that a number of animals can laugh. Through their research, they found that 65 kinds or groups of animals laugh while playing. The animals that laugh the most include monkeys, rats and dolphins.",
         "Animal sound sometimes is like a short laughter, but scientists said that not all of these are connected to playing. After all, animals sometimes make sound as if they are laughing but in fact, they are in danger, or perhaps they are using it to fight with animals that may eat them.",
-        "Sasha Winkler, a scientist studying animal behavior, noticed that the small monkeys she worked with liked to play together by catching each other. While having fun together, they made **panting** sounds, almost like they were out of breath, which reminded Winkler of quiet laughter. In that sense, researchers pointed out very interesting ideas of laughter and panting. They believe that laughter come from heavy breathing during play.",
-        "Study suggests that many animals laugh so that their playing partner knows they are having fun. This is important because animal play can sometimes look like fighting. Laughter becomes a way for animals to stop harmful act when communicating with others. Some animals also make a \"play face\" like a smile to show that they are happy and not angry.",
+        "Sasha Winkler, a scientist studying animal behavior, noticed that the small monkeys she worked with liked to play together by catching each other. While having fun together, they made **panting** sounds, almost like they were out of breath, which reminded Winkler of quiet laughter. In that sense, researchers pointed out very interesting ideas of laughter and panting. They believe that laughter comes from heavy breathing during play.",
+        "A study suggests that many animals laugh so that their playing partner knows they are having fun. This is important because animal play can sometimes look like fighting. Laughter becomes a way for animals to stop harmful act when communicating with others. Some animals also make a \"play face\" like a smile to show that they are happy and not angry.",
         "One big difference between human laughter and animal laughter is that humans laugh much more loudly. Most sounds animals make during play are very quiet so they can only be heard by the animal they are playing with. But for humans, loud laughter is a sign that we're part of a group. \"It's really amazing that so many animals have a similar function (功能) of sound during play,\" said Winkler. \"These special parts of animal laughter will also be an important area for future study.\""
       ],
       "translation": [
@@ -1848,7 +1848,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "They believe that laughter come from heavy breathing during play.",
+          "en": "They believe that laughter comes from heavy breathing during play.",
           "zh": "他们认为笑声源于玩耍时急促的呼吸。",
           "words": [
             {
@@ -1860,7 +1860,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Study suggests that many animals laugh so that their playing partner knows they are having fun.",
+          "en": "A study suggests that many animals laugh so that their playing partner knows they are having fun.",
           "zh": "研究表明，许多动物发笑是为了让玩耍的伙伴知道它们玩得很开心。",
           "words": [
             {
@@ -3830,7 +3830,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "70",
-          "stem": "So his dad decided to visit the school and had a talk with him by ______ (he).",
+          "stem": "So his dad decided to visit the school and have a talk with him by ______ (he).",
           "answer": "himself",
           "accept": [
             "himself"
@@ -3953,11 +3953,11 @@ window.JINAN_PAPERS.push({
       ],
       "passage": [
         "There was a boy who was forced to a boarding school by his parents. Before being sent away, this boy used (66) ______ (be) the best student in his class. He was at the top in every (67) ______ (compete). (68) ______, things changed after he went to the new school. His grades started (69) ______ (drop). He hated being in a group. He was lonely all the time. He felt he was worthless and that no one loved him.",
-        "His parents began to worry about him, but they even did not know what was wrong with him. So his dad decided to visit the school and had a talk with him by (70) ______ (he).",
+        "His parents began to worry about him, but they even did not know what was wrong with him. So his dad decided to visit the school and have a talk with him by (70) ______ (he).",
         "They sat on the bench near the school. The father started asking him questions about his classes, teachers and sports with a smile on his face. After some time his dad said kindly, \"Do you know (71) ______ I am here today, my dear son?\"",
         "The boy answered back quickly, \"To check my grades.\"",
         "\"No, no,\" his dad replied calmly, \"I am here to make you understand that you are (72) ______ (importance) person for me. I want to see you happy. I don't care about grades. I care about you. (73) ______ (something) could be more valuable than your happiness. You are my life!\"",
-        "These words made the boy's eyes filled with tears. He hugged his dad happily. They didn't say anything to each other for a long time.",
+        "These words made the boy's eyes fill with tears. He hugged his dad happily. They didn't say anything to each other for a long time.",
         "Now the boy knew there was someone in the world who cared about him (74) ______ (deep). He (75) ______ (mean) the world to someone. From then on, the boy felt confident in his life again."
       ],
       "translation": [
@@ -4087,7 +4087,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "So his dad decided to visit the school and had a talk with him by [[70|himself]].",
+          "en": "So his dad decided to visit the school and have a talk with him by [[70|himself]].",
           "zh": "于是，他爸爸决定去学校看看，并亲自和他谈一谈。",
           "words": [
             {
@@ -4200,7 +4200,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "These words made the boy's eyes filled with tears.",
+          "en": "These words made the boy's eyes fill with tears.",
           "zh": "这些话让男孩热泪盈眶。",
           "words": [
             {

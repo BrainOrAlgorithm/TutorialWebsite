@@ -43,7 +43,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "B",
-              "text": "Because they likes the uniforms."
+              "text": "Because they like the uniforms."
             },
             {
               "key": "C",
@@ -57,7 +57,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "细节理解 · 第2段原因直接定位（make us look tidy）",
-          "analysis": "定位第 2 段：“First, we must wear school uniforms on school days. My teacher tells us Wearing uniforms **makes us look tidy**.”（老师告诉我们穿校服会让我们看起来整洁）。题干询问杰克学校的学生为什么要穿校服，直接对应 C 项“Because that can make them look tidy.”。A（便宜）、B（喜欢校服）、D（穿起来舒服）文中均未提及。官方答案：C。",
+          "analysis": "定位第 2 段：“First, we must wear school uniforms on school days. My teacher tells us wearing uniforms **makes us look tidy**.”（老师告诉我们穿校服会让我们看起来整洁）。题干询问杰克学校的学生为什么要穿校服，直接对应 C 项“Because that can make them look tidy.”。A（便宜）、B（喜欢校服）、D（穿起来舒服）文中均未提及。官方答案：C。",
           "handout": {
             "core": "定位第 2 段 Wearing uniforms makes us look tidy → 选 C。",
             "trap": "不要凭生活常识误选 D（舒服）或 A（便宜），必须回原文找老师的原话。",
@@ -207,7 +207,7 @@ window.JINAN_PAPERS.push({
           "options": [
             {
               "key": "A",
-              "text": "Jack think all his classmates are nice."
+              "text": "Jack thinks all his classmates are nice."
             },
             {
               "key": "B",
@@ -245,7 +245,7 @@ window.JINAN_PAPERS.push({
       ],
       "passage": [
         "Hello, I'm Jack. I study at Sunshine Middle School. Our school has many rules. All of us must follow them.",
-        "First, we must wear school uniforms on school days. My teacher tells us Wearing uniforms makes us look tidy.",
+        "First, we must wear school uniforms on school days. My teacher tells us wearing uniforms makes us look tidy.",
         "Second, we mustn't be late for school. Classes start at 8:00 a.m. every day. I usually get up early to catch the school bus. If we are late, we need to tell the teacher why.",
         "Third, students should keep the classrooms clean. We take turns to clean the classroom. Last week, Lucy forgot that. As a result, she had to do it alone the next day.",
         "Fourth, fighting is not allowed at school. I never fight with my classmates. I think we should get along well with each other and everyone in my class is nice.",
@@ -314,7 +314,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "My teacher tells us Wearing uniforms makes us look tidy.",
+          "en": "My teacher tells us wearing uniforms makes us look tidy.",
           "zh": "老师告诉我们穿校服会让我们看起来整洁。",
           "words": [
             {
@@ -997,7 +997,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "33",
           "num": 33,
-          "stem": "Which instrument we may not use when performing traditional Chinese opera?",
+          "stem": "Which instrument may we not use when performing traditional Chinese opera?",
           "options": [
             {
               "key": "A",
@@ -1463,7 +1463,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "D",
-              "text": "snakes can goes into the earth"
+              "text": "snakes can go into the earth"
             }
           ],
           "answer": "C",
@@ -1595,9 +1595,9 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "写作意图 · 全文主旨与首尾段呼应提炼",
-          "analysis": "纵观全文：第 1 段点明蛇在中国传统文化中极为重要，象征力量、新开端与人神桥梁；第 2–5 段依次从河南古石蛇、通达三界、蜕皮新生、十二生肖等角度阐释中华文化中蛇的深刻象征；末段总结“It's a magic symbol of change, new happy things and Chinese amazing story!”。可见作者写作意图在于向读者展示**蛇在中国文化中的含义与象征（show the meaning of snakes in China）**，选 C。A（呼吁保护蛇）全文未提；B（十二生肖故事）仅在第 5 段一笔带过；D（习性与栖息地）偏离文化象征核心。官方答案：C。",
+          "analysis": "纵观全文：第 1 段点明蛇在中国传统文化中极为重要，象征力量、新开端与人神桥梁；第 2–5 段依次从河南古石蛇、通达三界、蜕皮新生、十二生肖等角度阐释中华文化中蛇的深刻象征；末段总结“It's a magic symbol of change, new happy things and an amazing Chinese story!”。可见作者写作意图在于向读者展示**蛇在中国文化中的含义与象征（show the meaning of snakes in China）**，选 C。A（呼吁保护蛇）全文未提；B（十二生肖故事）仅在第 5 段一笔带过；D（习性与栖息地）偏离文化象征核心。官方答案：C。",
           "handout": {
-            "core": "首段 stand for ... + 末段 magic symbol of ... Chinese amazing story → 展示蛇在中国的文化寓意（选 C）。",
+            "core": "首段 stand for ... + 末段 magic symbol of ... an amazing Chinese story → 展示蛇在中国的文化寓意（选 C）。",
             "trap": "不要被第 5 段一句 12 animals 干扰选 B，也不要凭环保直觉误选 A。",
             "vocab": [
               "purpose n. 意图；目的",
@@ -1614,12 +1614,12 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passage": [
-        "This year is the Year of Snake. Snakes are one of the oldest animal friends on Earth. Now, a lot of people think snakes are scary, but in old China, people think snakes are very important. They stand for (代表) strong power, new starts, and a magic bridge between people and gods.",
+        "This year is the Year of the Snake. Snakes are one of the oldest animal friends on Earth. Now, a lot of people think snakes are scary, but in old China, people think snakes are very important. They stand for (代表) strong power, new starts, and a magic bridge between people and gods.",
         "More than 2,000 years ago, people think snakes are very important, so they make beautiful snake shapes to show their great respect for gods or nature. For example, in Henan, scientists find such a snake. People from long ago use 2148 blue-green stones to make this snake. Some people say it looks like a dragon, but maybe dragons come after snakes!",
         "About 160 BC, people believe the world has three parts --- the sky (home of gods), the earth (home of humans) and under the earth (where people go after they die). People think snakes can <u>**access**</u> all three parts of the world. This means they can walk between life and death (死亡).",
         "Snakes take off old \"coat\" and grow a new one. Long ago, people think snakes show how \"life can start again!\" People love watching snakes change --- it makes them feel like anything is possible!",
-        "Snakes live on earth for 100 million years. In China, people believe snakes help them talk to the gods. Snakes also join a special group of 12 animals, like tigers, rabbits and dragons.",
-        "Next time you see a snake, remember --- it's not just an animal. It's a magic symbol of change, new happy things and Chinese amazing story!"
+        "Snakes have lived on earth for 100 million years. In China, people believe snakes help them talk to the gods. Snakes also join a special group of 12 animals, like tigers, rabbits and dragons.",
+        "Next time you see a snake, remember --- it's not just an animal. It's a magic symbol of change, new happy things and an amazing Chinese story!"
       ],
       "translation": [
         {
@@ -1637,11 +1637,11 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "This year is the Year of Snake.",
+          "en": "This year is the Year of the Snake.",
           "zh": "今年是蛇年。",
           "words": [
             {
-              "w": "the Year of Snake",
+              "w": "the Year of the Snake",
               "pos": "n.",
               "zh": "蛇年"
             }
@@ -1830,7 +1830,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Snakes live on earth for 100 million years.",
+          "en": "Snakes have lived on earth for 100 million years.",
           "zh": "蛇在地球上已经生存了一亿年。",
           "words": [
             {
@@ -1872,7 +1872,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "It's a magic symbol of change, new happy things and Chinese amazing story!",
+          "en": "It's a magic symbol of change, new happy things and an amazing Chinese story!",
           "zh": "它是变化、新的快乐的事物和令人惊叹的中国故事的神奇象征！",
           "words": [
             {
@@ -1991,7 +1991,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "七选五 · 时间指代与情感承接（bad feelings → them / Because ...）",
-          "analysis": "空前说：“When we do something not successfully, we can have **bad feelings** very easily. And the **bad feelings** can be there and make us feel very sad.”（当我们没做好某事时，很容易产生坏情绪，让我们非常难过）；空后用 **Because** 解释原因：“Because sometimes happy life is letting bad feelings go.”（因为有时快乐的生活就是放下坏情绪）。D 项“**At that time, don't stay in them for too long.**”（在那时，不要在坏情绪里停留太久）中 `At that time` 紧承前句“感到非常难过之时”，`them` 回指 `bad feelings`，且自然引出后句的 Because 解释。官方答案：D。",
+          "analysis": "空前说：“When we don't do something successfully, we can have **bad feelings** very easily. And the **bad feelings** can be there and make us feel very sad.”（当我们没做好某事时，很容易产生坏情绪，让我们非常难过）；空后用 **Because** 解释原因：“Because sometimes happy life is letting bad feelings go.”（因为有时快乐的生活就是放下坏情绪）。D 项“**At that time, don't stay in them for too long.**”（在那时，不要在坏情绪里停留太久）中 `At that time` 紧承前句“感到非常难过之时”，`them` 回指 `bad feelings`，且自然引出后句的 Because 解释。官方答案：D。",
           "handout": {
             "core": "feel very sad → D 项 At that time, don't stay in them for too long → Because ... letting bad feelings go（选 D）。",
             "trap": "前后因果逻辑严密：为什么不要在坏情绪里待太久？Because 快乐生活需要放下坏情绪。",
@@ -2024,7 +2024,7 @@ window.JINAN_PAPERS.push({
         "**Learn from mistakes**",
         "Everyone makes mistakes, so when we are not doing something right, it's easy for us to be angry. Don't be angry! ___42___ Learning from mistakes can help us to be happy and better!",
         "___43___",
-        "When we do something not successfully, we can have bad feelings very easily. And the bad feelings can be there and make us feel very sad. ___44___ Because sometimes happy life is letting bad feelings go. Let them go and just see more good things in life.",
+        "When we don't do something successfully, we can have bad feelings very easily. And the bad feelings can be there and make us feel very sad. ___44___ Because sometimes happy life is letting bad feelings go. Let them go and just see more good things in life.",
         "**Be thankful**",
         "Being a happy person usually needs us to have a thankful heart. We must say \"thank you\" to the things and people around us. When someone gives us a real smile, we say \"thank you\"; when our mother makes us a good dinner, we say \"thank you\" .... ___45___ Just be thankful and happiness is just coming!"
       ],
@@ -2139,7 +2139,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "When we do something not successfully, we can have bad feelings very easily.",
+          "en": "When we don't do something successfully, we can have bad feelings very easily.",
           "zh": "当我们做某件事没有成功时，我们会很容易有坏情绪。",
           "words": [
             {

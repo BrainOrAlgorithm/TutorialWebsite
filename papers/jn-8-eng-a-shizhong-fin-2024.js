@@ -850,7 +850,6 @@ window.JINAN_PAPERS.push({
         "\"____35____,\" said the rabbit. \"But how about you?\"",
         "\"It doesn't matter. What's really helpful is wisdom (智慧),\" said the hedgehog."
       ],
-      "passageZh": "一天，一只兔子和一只刺猬正在走路，这时兔子被一根枝条绊倒了。兔子非常生气，一脚把枝条踢开。但刺猬把枝条捡了起来。“也许我能好好利用它。”他想。\n过了一会儿，他们来到一条河边。“我不会游泳，怎么才能到达对岸呢？”刺猬说。“哈！这不难。”兔子说。说完，他轻轻松松跳过了水面。与此同时，刺猬正把枝条插进水里。“把枝条放一边吧，你为什么不试着像我一样跳呢？”兔子说。然而下一秒，刺猬借着枝条撑起自己，飞跃过了小河。\n接着他们来到一大片湿地。兔子不小心掉进了湿地里，动弹不得。在枝条的帮助下，刺猬及时把他拉了出来，否则他就会在那里丢掉性命。兔子从未想过这根枝条会如此有用。“幸好你把它捡起来了。”他对刺猬说。\n就在这时，一只狐狸突然朝兔子扑来。但当狐狸靠得更近时，刺猬挥舞枝条狠狠打在了狐狸头上。狐狸吓坏了，逃跑了。\n天黑时，他们终于踏上了回家的路。刺猬把枝条送给了兔子，因为他觉得兔子可能需要它。\n“谢谢你，”兔子说，“那你怎么办呢？”\n“没关系。真正有用的是智慧。”刺猬说。",
       "handout": {
         "title": "完形填空专题讲义 · 寓言记叙文“前后文照应 + 情绪与动作链”",
         "corePoints": [
@@ -1812,7 +1811,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题1分，满分5分。阅读对话，从每题A、B、C、D四个选项中，选出一个最佳答案完成对话。",
       "type": "mcq",
       "passage": "A: Hello? This is Linda.\nB: Hi, Linda. It's Ted here. ____36____\nA: Not much, just watching TV. How about with you?\nB: Well, I'm calling to ask for help. My daughter Amy is going to spend her vacation in your city.\nA: Great! ____37____\nB: For two weeks.\nA: Well, I remember I met Amy two years ago. ____38____\nB: She is tall and has long hair now.\nA: By the way, when is she arriving?\nB: On the afternoon of January 26th. ____39____\nA: No problem. I'll drive there to meet her then.\nB: Thank you, Linda.\nA: ____40____",
-      "passageZh": "A：喂？我是琳达。\nB：嗨，琳达。我是泰德。最近怎么样？\nA：没什么大事，正在看电视。你那边怎么样？\nB：嗯，我打电话是想请你帮个忙。我女儿埃米打算到你的城市度假。\nA：太好了！她会待多久？\nB：两周。\nA：嗯，我记得两年前见过埃米。她现在长什么样？\nB：她现在长得很高，留着长发。\nA：顺便问一下，她什么时候到？\nB：1月26日下午。你能去火车站接她吗？\nA：没问题。我到时候开车去接她。\nB：谢谢你，琳达。\nA：不客气（我很乐意效劳）。",
       "handout": {
         "title": "补全对话专题讲义 · 电话交际高频问答与易混礼貌答语辨析",
         "corePoints": [
@@ -2187,7 +2185,6 @@ window.JINAN_PAPERS.push({
         "My family are planning a housewarming party on January 20th.\nCome and fill our new home with wonderful friends, family and memories.",
         "Home address: 123 Mulberry Lane Houston TX123\nCan you come to the party? If so, please email me by Thursday.\nSarah"
       ],
-      "passageZh": "今天是1月15日，星期一。贝蒂已经在学校收到了一大摞邀请卡。下面是来自萨拉的一张。\n亲爱的贝蒂：\n我写信是想感谢你上周五为我策划的那场特别的派对。我喜欢这个新班级，我感受到了班里每个人的爱。派对游戏非常有趣。我最喜欢托尼的歌曲和卡森的摇摆舞。\n我们家打算在1月20日举办一场乔迁派对。来和美好的朋友、家人一起，用温馨的回忆填满我们的新家吧。\n家庭住址：休斯敦桑树巷123号 TX123\n你能来参加派对吗？如果可以，请在星期四前给我发电子邮件。\n萨拉",
       "handout": {
         "title": "阅读理解 A 篇专题讲义 · 邀请卡应用文“日期推算 + 细节区分 + 性格归纳”",
         "corePoints": [
@@ -2547,7 +2544,6 @@ window.JINAN_PAPERS.push({
         "\"Not enough money for food?\" said the boys together. They looked at each other and agreed.",
         "\"Can we come along, Mr. Thomas?\" Tony asked. \"I think we just found out what to do with our recycling money.\""
       ],
-      "passageZh": "天气很热。马克和托尼很高兴今天不用再费力拖着易拉罐走了。昨天是星期三，他们花了好几个小时才把攒下来的所有易拉罐送到回收中心。\n今天，两个男孩得盘算一下卖了多少钱以及怎么花这笔钱。他们聊到了自行车和篮球，还幻想着火箭和热气球。\n走着走着，马克想都没想就弯腰捡起了一个易拉罐。看到手里的罐子，他笑了起来。“老习惯难改啊，”托尼说，“也许我们最好再多买些垃圾袋！”\n马克和托尼正笑着聊捡易拉罐的事，这时他们追上了托马斯先生。\n“嗨，托马斯先生，”托尼笑着问，“您正往哪儿去呢？”\n托马斯先生见到他们似乎很高兴。“嗯，我正在去食品救济站帮忙的路上。”\n“那里是做什么的？”马克问。\n“哦，那里总是需要人帮忙打包或拆箱罐头食品，”托马斯先生回答说，“食品救济站帮助那些没有足够钱买食物的人。”\n“没有足够的钱买食物？”两个男孩异口同声地说道。他们相视一眼，达成了默契。\n“托马斯先生，我们能一起去吗？”托尼问道，“我想我们刚刚找到这笔回收钱该怎么花了。”",
       "handout": {
         "title": "阅读理解 B 篇专题讲义 · 温暖记叙文“时间线推算 + 事件排序 + 结局推断”",
         "corePoints": [
@@ -2979,7 +2975,6 @@ window.JINAN_PAPERS.push({
         "I think the food in the north is different from that in the south. I grew up in Jinan, a northern city. Jinan is famous for youxuan and tianmo. Last year, I visited Hunan. I was surprised by the rice there. It was not as sweet as that in the north. This is because of the difference in rain and heat. And people in different parts have different tastes.",
         "You can find differences in old Chinese poems. I live in Hangzhou. China's poet Su Shi once wrote about the West Lake here: \"The brimming waves delight the eye on sunny days; The dimming hills present a rare view in rainy haze.\" (水光潋滟晴方好，山色空蒙雨亦奇。) But if you read poems about the north, you'll find that \"In boundless desert lonely smoke rises straight\" (大漠孤烟直). Quite different scenes, aren't they?"
       ],
-      "passageZh": "中国是一个大国。北方和南方有很大不同吗？来自不同城市的三名学生正在就这个话题发表看法。\n我认为最大的不同在于语言。中国的每个地方都有自己的方言。例如，我家乡厦门的人说闽南语。但北方人在互相交谈时很难听懂它！幸运的是，中国在推广普通话方面做得很好，这使得不同地方的人们很容易彼此顺畅交流。\n我认为北方的食物和南方的不同。我在北方城市济南长大。济南以油旋和甜沫闻名。去年我去了湖南，那里的米饭让我很惊讶——不像北方的米饭那样香甜。这是因为雨水和热量的差异。而且不同地区的人口味也不同。\n你在古诗词里也能发现差异。我住在杭州。中国诗人苏轼曾写过这里的西湖：“水光潋滟晴方好，山色空蒙雨亦奇。”但如果你读描写北方的诗句，你会读到“大漠孤烟直”。截然不同的景象，不是吗？",
       "handout": {
         "title": "阅读理解 C 篇专题讲义 · 文化对比说明文“语境猜词 + 地理常识 + 排除排查”",
         "corePoints": [
@@ -3413,7 +3408,6 @@ window.JINAN_PAPERS.push({
         "Sessa replied with a smile, \"<u><b>I won't ask you for the second half of the chessboard.</b></u>\"",
         "With that, the king and Sessa were still best friends and Sessa got what he wanted—a wiser king."
       ],
-      "passageZh": "很久以前，有一个名叫塞萨的人。他发明了一种新游戏，想让他的朋友——国王——开心。他把它称作“国际象棋”。国王非常喜爱这个游戏，决定赏赐他任何想要的东西。然而，塞萨告诉国王他只要一些小麦粒。\n“什么？！”国王大吃一惊。\n“既然您这么喜欢我的棋盘，就在棋盘的第一个方格放一粒麦子，第二个方格放两粒，第三个放四粒，依此类推。每个方格的数量都是上一个的两倍。”塞萨回答道。\n“很好！”国王吩咐丞相，“给他吧！”\n第一天，当丞相给塞萨一粒麦子时，所有人都大笑起来。\n第二天，他拿到两粒。第九天，塞萨收到了256粒。塞萨花了16天拿到足以装满一大袋的麦子，但只多花了一天就拿到了两大袋。\n到了月底，一辆辆装满麦粒的马车正开进塞萨家。丞相非常焦急，跑去见国王。\n“尊敬的国王！塞萨现在几乎把我们所有的麦子都领走了！如果继续下去，我们的麦子很快就会空了！”他说。\n“不可能！”国王说。但在反复核查后，他发现到第64个方格时，他一共要给塞萨18,446,744,073,709,551,615粒麦子！\n国王不得不召来塞萨收回自己的话。\n塞萨微笑着回答：“棋盘的后半部分我就不要您的了。”\n就这样，国王和塞萨依然是最好的朋友，而塞萨也得到了他真正想要的东西——一位更有智慧的国王。",
       "handout": {
         "title": "阅读理解 D 篇专题讲义 · 经典智慧故事“细节计算 + 句意深层理解”",
         "corePoints": [
@@ -4331,7 +4325,6 @@ window.JINAN_PAPERS.push({
         "The next day, I telephoned Mike ____74____ (ask) for some advice. He advised me to talk with my parents. In the end, I said sorry to my parents for what I had done. To my surprise, my mom said she sometimes made mistakes herself and my dad told me I could share any problems with them.",
         "I'm lucky I have a loving family. My parents are really understanding. No matter what happens, I know they will always stand ____75____ me."
       ],
-      "passageZh": "上周日我父母出门时，我的表哥迈克来我家玩。\n起初我们在电视上看了一部动作片。大约四点钟时，我们在客厅里玩飞盘。我太粗心了，飞盘打中了我家的全家福。照片从墙上掉下来摔碎了。我害怕得不敢告诉父母，于是迈克和我赶紧跑出去，在街上闲逛。\n直到父母回来我才回家。当他们问我发生了什么事时，“我不知道，”我回答道，“也许它自己掉下来的。”他们似乎相信了我，但我心里很难过。我一直在想：“如果我告诉父母真相，他们会非常生气的。”\n第二天，我给迈克打电话征求建议。他建议我和父母谈谈。最终，我为自己所做的事向父母道了歉。令我惊讶的是，妈妈说她自己有时也会犯错，爸爸告诉我任何问题都可以和他们分享。\n我很幸运有一个充满爱的家庭。我的父母真的很善解人意。无论发生什么，我知道他们永远都会支持我。",
       "handout": {
         "title": "阅读填空专题讲义 · 成长诚实记叙文“词性转换 + 三大核心句型 + 固定短语”（68–75 题）",
         "corePoints": [
@@ -4714,7 +4707,6 @@ window.JINAN_PAPERS.push({
         "During your exam period, if you want your brain to work at its best, try to go to bed early so you get enough sleep. If you have difficulty answering a question, leave it and move on to the next one. Tell yourself \"Everything is going to be OK.\"",
         "____80____ Call psychological (心理的) hotline to share your worries and get help from others going through the same experience. Remember that there is life after exams. Things may feel stressful right now, but it won't last forever. And then the rest of your life will still be there."
       ],
-      "passageZh": "考试对大多数人来说是校园生活的常态。几乎每个人都会担心考试。尽管他们已经做好了充分准备，但仍然背负着很大压力。\n考试带来的一点压力有时是有用的，但压力过大会妨碍你发挥出最佳水平。这里有一些可以帮助你的建议。\n做好备考准备、远离不必要考试压力的关键在于：明确自己需要掌握什么、规划并准备复习，以及给自己留出充足的时间去完成。\n如果可以的话，为每门学科找一份教学大纲。这会告诉你你需要掌握的内容，并为你提供复习的主题。\n在第一场考试前大约12周，在日记本上记下每门考试的日期和时间。而且最好复印一份贴在家里的墙上。\n在考试期间，如果你想让大脑保持最佳运转状态，尽量早睡以保证充足睡眠。如果某道题答不出来，先跳过它继续做下一题。告诉自己：“一切都会好起来的。”\n面对压力时，你并不是孤单一人。拨打心理热线分享你的担忧，从经历同样处境的人那里获得帮助。记住，考试之外还有生活。眼下事情可能让人倍感压力，但这一切不会永远持续下去，你余下的人生依然在前方等着你。",
       "sharedOptions": [
         {
           "key": "A",

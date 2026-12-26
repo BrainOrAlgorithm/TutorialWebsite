@@ -1062,7 +1062,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Each field trip connects students with the living environment.",
-          "zh": "每一次研学旅行都将学生与有生命的环境联系起来。",
+          "zh": "每一次研学旅行都将学生与充满生命的环境联系起来。",
           "words": [
             {
               "w": "field trip",
@@ -2202,13 +2202,46 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "These days, the term \"AI+\" (also known as the AI Plus Initiative) has become a key part of our country's development plans, and is frequently mentioned in official papers like government work reports.",
-          "zh": "如今，“AI+”（又称“人工智能+”行动）已成为我国发展规划的重要组成部分，在政府工作报告等官方文件中频频被提及。",
+          "heading": true,
+          "en": "AI+ Initiative",
+          "zh": "“人工智能+”行动",
           "words": [
+            {
+              "w": "initiative",
+              "pos": "n.",
+              "zh": "行动；倡议"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "These days, the term \"AI+\" (also known as the AI Plus Initiative) has become a key part of our country's development plans, and is frequently mentioned in official papers like government work reports.",
+          "zh": "如今，“AI+”（又称“人工智能+”行动）这个词已经成为我国发展规划的重要组成部分，并且在政府工作报告等官方文件中经常被提到。",
+          "words": [
+            {
+              "w": "term",
+              "pos": "n.",
+              "zh": "词语；术语"
+            },
+            {
+              "w": "be known as",
+              "pos": "phr.",
+              "zh": "被称为"
+            },
+            {
+              "w": "development",
+              "pos": "n.",
+              "zh": "发展"
+            },
             {
               "w": "frequently",
               "pos": "adv.",
               "zh": "频繁地"
+            },
+            {
+              "w": "mention",
+              "pos": "v.",
+              "zh": "提到"
             },
             {
               "w": "official",
@@ -2220,36 +2253,311 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "According to official explanations, AI+ means putting artificial intelligence technology into different traditional areas of life and work.",
-          "zh": "根据官方解释，“AI+”指的是将人工智能技术融入生活与工作的不同传统领域。",
+          "zh": "根据官方解释，“AI+”指的是把人工智能技术放进生活和工作的不同传统领域。",
           "words": [
             {
-              "w": "artificial intelligence",
+              "w": "according to",
+              "pos": "phr.",
+              "zh": "根据"
+            },
+            {
+              "w": "explanation",
               "pos": "n.",
+              "zh": "解释"
+            },
+            {
+              "w": "artificial intelligence",
+              "pos": "phr.",
               "zh": "人工智能"
+            },
+            {
+              "w": "traditional",
+              "pos": "adj.",
+              "zh": "传统的"
+            },
+            {
+              "w": "area",
+              "pos": "n.",
+              "zh": "领域"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "AI systems can collect and analyze (分析) large amounts of data quickly, and then make smart decisions or provide helpful services—that's what makes them \"intelligent\".",
+          "zh": "人工智能系统能够快速收集并分析大量数据，然后做出聪明的决定或提供有用的服务——这正是它们“智能”的原因。",
+          "words": [
+            {
+              "w": "collect",
+              "pos": "v.",
+              "zh": "收集"
+            },
+            {
+              "w": "large amounts of",
+              "pos": "phr.",
+              "zh": "大量的"
+            },
+            {
+              "w": "data",
+              "pos": "n.",
+              "zh": "数据"
+            },
+            {
+              "w": "make a decision",
+              "pos": "phr.",
+              "zh": "做决定"
+            },
+            {
+              "w": "provide",
+              "pos": "v.",
+              "zh": "提供"
+            },
+            {
+              "w": "intelligent",
+              "pos": "adj.",
+              "zh": "智能的；聪明的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "We can easily understand this idea with a simple formula: AI+ Traditional Area = Intelligent Improvement.",
+          "zh": "我们可以用一个简单的公式轻松地理解这个概念：AI + 传统领域 = 智能提升。",
+          "words": [
+            {
+              "w": "formula",
+              "pos": "n.",
+              "zh": "公式"
+            },
+            {
+              "w": "improvement",
+              "pos": "n.",
+              "zh": "提升；改进"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "This technology is changing our daily lives in many practical ways.",
+          "zh": "这项技术正在以许多实用的方式改变我们的日常生活。",
+          "words": [
+            {
+              "w": "practical",
+              "pos": "adj.",
+              "zh": "实用的"
+            },
+            {
+              "w": "daily life",
+              "pos": "phr.",
+              "zh": "日常生活"
             }
           ]
         },
         {
           "para": 2,
           "en": "AI+ is especially influential in education and daily life.",
-          "zh": "“AI+”在教育和日常生活中影响尤为显著。",
+          "zh": "“AI+”在教育和日常生活中特别有影响力。",
           "words": [
+            {
+              "w": "especially",
+              "pos": "adv.",
+              "zh": "特别；尤其"
+            },
             {
               "w": "influential",
               "pos": "adj.",
               "zh": "有影响力的"
+            },
+            {
+              "w": "education",
+              "pos": "n.",
+              "zh": "教育"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "For example, in schools, AI can quickly check students' homework and papers across all subjects.",
+          "zh": "例如，在学校里，人工智能可以快速检查学生各个学科的作业和试卷。",
+          "words": [
+            {
+              "w": "across",
+              "pos": "prep.",
+              "zh": "遍及"
+            },
+            {
+              "w": "subject",
+              "pos": "n.",
+              "zh": "学科"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "It finds grammar mistakes in language lessons, calculation mistakes in math and logical problems in argumentative essays, which helps us improve our learning efficiency greatly.",
+          "zh": "它会找出语文、英语等语言课上的语法错误、数学中的计算错误，以及议论文中的逻辑问题，这大大地帮助我们提高学习效率。",
+          "words": [
+            {
+              "w": "grammar",
+              "pos": "n.",
+              "zh": "语法"
+            },
+            {
+              "w": "calculation",
+              "pos": "n.",
+              "zh": "计算"
+            },
+            {
+              "w": "logical",
+              "pos": "adj.",
+              "zh": "逻辑的"
+            },
+            {
+              "w": "argumentative essay",
+              "pos": "phr.",
+              "zh": "议论文"
+            },
+            {
+              "w": "improve",
+              "pos": "v.",
+              "zh": "提高"
+            },
+            {
+              "w": "efficiency",
+              "pos": "n.",
+              "zh": "效率"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "AI+ also brings great convenience to our daily life.",
+          "zh": "“AI+”还给我们的日常生活带来了极大的便利。",
+          "words": [
+            {
+              "w": "convenience",
+              "pos": "n.",
+              "zh": "便利"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "AI-based campus systems can remind students of their class schedules and library book return dates, while AI-led traffic apps help people avoid rush-hour jams with real-time route updates.",
+          "zh": "以人工智能为基础的校园系统可以提醒学生课程安排和图书馆图书的归还日期，而由人工智能主导的交通应用程序则通过实时更新路线，帮助人们避开高峰时段的拥堵。",
+          "words": [
+            {
+              "w": "remind sb. of",
+              "pos": "phr.",
+              "zh": "提醒某人……"
+            },
+            {
+              "w": "schedule",
+              "pos": "n.",
+              "zh": "时间表；安排"
+            },
+            {
+              "w": "avoid",
+              "pos": "v.",
+              "zh": "避开；避免"
+            },
+            {
+              "w": "rush hour",
+              "pos": "phr.",
+              "zh": "高峰时段"
+            },
+            {
+              "w": "jam",
+              "pos": "n.",
+              "zh": "拥堵"
+            },
+            {
+              "w": "real-time",
+              "pos": "adj.",
+              "zh": "实时的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "These typical examples show how AI+ improves traditional tools and makes our study and life more convenient.",
+          "zh": "这些典型的例子表明了“AI+”怎样改进传统工具，并让我们的学习和生活更加便利。",
+          "words": [
+            {
+              "w": "typical",
+              "pos": "adj.",
+              "zh": "典型的"
+            },
+            {
+              "w": "convenient",
+              "pos": "adj.",
+              "zh": "便利的"
             }
           ]
         },
         {
           "para": 3,
           "en": "Besides, AI+ plays an important role in key national areas.",
-          "zh": "此外，“AI+”在国家重点领域也发挥着重要作用。",
+          "zh": "此外，“AI+”在国家的重点领域也发挥着重要作用。",
           "words": [
+            {
+              "w": "besides",
+              "pos": "adv.",
+              "zh": "此外"
+            },
+            {
+              "w": "play a role in",
+              "pos": "phr.",
+              "zh": "在……中起作用"
+            },
+            {
+              "w": "national",
+              "pos": "adj.",
+              "zh": "国家的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "It is widely used in smart manufacturing to find product problems automatically, helping factories improve product quality.",
+          "zh": "它被广泛用于智能制造，自动找出产品的问题，帮助工厂提高产品质量。",
+          "words": [
+            {
+              "w": "widely",
+              "pos": "adv.",
+              "zh": "广泛地"
+            },
             {
               "w": "manufacturing",
               "pos": "n.",
               "zh": "制造业"
+            },
+            {
+              "w": "automatically",
+              "pos": "adv.",
+              "zh": "自动地"
+            },
+            {
+              "w": "factory",
+              "pos": "n.",
+              "zh": "工厂"
+            },
+            {
+              "w": "quality",
+              "pos": "n.",
+              "zh": "质量"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "It helps in smart healthcare to improve doctors' diagnostic (诊断的) efficiency.",
+          "zh": "它在智能医疗中帮助提高医生的诊断效率。",
+          "words": [
+            {
+              "w": "healthcare",
+              "pos": "n.",
+              "zh": "医疗保健"
             },
             {
               "w": "diagnostic",
@@ -2259,14 +2567,166 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 4,
-          "en": "In short, AI+ is not a tool to take the place of humans. Instead, it is a smart assistant that supports people in both study and work.",
-          "zh": "简而言之，“AI+”并非取代人类的工具，而是支持人们学习与工作的智能助手。",
+          "para": 3,
+          "en": "It also works in environmental protection to watch pollution all the time.",
+          "zh": "它还在环境保护中发挥作用，全天候监测污染。",
           "words": [
+            {
+              "w": "environmental protection",
+              "pos": "phr.",
+              "zh": "环境保护"
+            },
+            {
+              "w": "pollution",
+              "pos": "n.",
+              "zh": "污染"
+            },
+            {
+              "w": "all the time",
+              "pos": "phr.",
+              "zh": "一直；始终"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "As said in official plans, the goal is to let AI+ cover over 70% of key areas by 2027, which will push our society towards smarter development.",
+          "zh": "正如官方规划中所说，目标是到 2027 年让“AI+”覆盖超过 70% 的重点领域，这将推动我们的社会走向更智能的发展。",
+          "words": [
+            {
+              "w": "goal",
+              "pos": "n.",
+              "zh": "目标"
+            },
+            {
+              "w": "cover",
+              "pos": "v.",
+              "zh": "覆盖"
+            },
+            {
+              "w": "push",
+              "pos": "v.",
+              "zh": "推动"
+            },
+            {
+              "w": "society",
+              "pos": "n.",
+              "zh": "社会"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "In short, AI+ is not a tool to take the place of humans.",
+          "zh": "简而言之，“AI+”不是用来取代人类的工具。",
+          "words": [
+            {
+              "w": "in short",
+              "pos": "phr.",
+              "zh": "简而言之"
+            },
             {
               "w": "take the place of",
               "pos": "phr.",
               "zh": "取代；代替"
+            },
+            {
+              "w": "human",
+              "pos": "n.",
+              "zh": "人类"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Instead, it is a smart assistant that supports people in both study and work.",
+          "zh": "相反，它是一个在学习和工作两方面都支持人们的智能助手。",
+          "words": [
+            {
+              "w": "instead",
+              "pos": "adv.",
+              "zh": "相反"
+            },
+            {
+              "w": "assistant",
+              "pos": "n.",
+              "zh": "助手"
+            },
+            {
+              "w": "support",
+              "pos": "v.",
+              "zh": "支持"
+            },
+            {
+              "w": "both … and …",
+              "pos": "phr.",
+              "zh": "……和……都"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Learning about AI+ can open up technological views and encourage people to keep learning new knowledge.",
+          "zh": "了解“AI+”能够打开科技视野，并鼓励人们不断学习新知识。",
+          "words": [
+            {
+              "w": "technological",
+              "pos": "adj.",
+              "zh": "科技的"
+            },
+            {
+              "w": "view",
+              "pos": "n.",
+              "zh": "视野"
+            },
+            {
+              "w": "encourage sb. to do sth.",
+              "pos": "phr.",
+              "zh": "鼓励某人做某事"
+            },
+            {
+              "w": "knowledge",
+              "pos": "n.",
+              "zh": "知识"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "While AI+ brings convenience, we also need to think about how to use it wisely.",
+          "zh": "虽然“AI+”带来了便利，但我们也需要思考怎样明智地使用它。",
+          "words": [
+            {
+              "w": "while",
+              "pos": "conj.",
+              "zh": "虽然"
+            },
+            {
+              "w": "wisely",
+              "pos": "adv.",
+              "zh": "明智地"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Let's welcome this intelligent age to get ready for a better future with AI+!",
+          "zh": "让我们迎接这个智能时代，和“AI+”一起为更美好的未来做好准备吧！",
+          "words": [
+            {
+              "w": "welcome",
+              "pos": "v.",
+              "zh": "迎接；欢迎"
+            },
+            {
+              "w": "age",
+              "pos": "n.",
+              "zh": "时代"
+            },
+            {
+              "w": "get ready for",
+              "pos": "phr.",
+              "zh": "为……做好准备"
             }
           ]
         }
@@ -2284,7 +2744,7 @@ window.JINAN_PAPERS.push({
         "Going to new places is also a great way to exercise our brains. ____42____ People who often visit new places or try new hobbies have better memory than others. Students can try this by taking a different way to school, watching different plants on the street or listening to different sounds in the morning.",
         "We can also train our brains by looking at things in a different way. When we see familiar things in a usual way, our brain knows them quickly without thinking. But if we turn these things upside down or put them in new places, our brain has to think more. ____43____",
         "Training our brains is just like building our body. It needs time and hard work. ____44____ If we keep doing small brain exercises every day, our thinking, memory and study skills will get much better slowly.",
-        "____45____ Even small changes in daily life can bring big progress. Start your brain training today and be patient. You will see a better yourself soon."
+        "____45____ Even small changes in daily life can bring big progress. Start your brain training today and be patient. You will see a better you soon."
       ],
       "sharedOptions": [
         {
@@ -2519,6 +2979,403 @@ window.JINAN_PAPERS.push({
           "keyPoint": "七选五尾段主旨总结（needs patience ↔ be patient）",
           "analysis": "尾段总结全文并呼吁“Start your brain training today and be patient.”。D项“记住大脑训练不难但需要耐心”与尾句 be patient 首尾呼应。故选 D。"
         }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "heading": true,
+          "en": "Train Your Brain",
+          "zh": "训练你的大脑",
+          "words": [
+            {
+              "w": "train",
+              "pos": "v.",
+              "zh": "训练"
+            },
+            {
+              "w": "brain",
+              "pos": "n.",
+              "zh": "大脑"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Everybody knows that doing exercise often helps us keep healthy.",
+          "zh": "每个人都知道，做运动常常有助于我们保持健康。",
+          "words": [
+            {
+              "w": "keep healthy",
+              "pos": "phr.",
+              "zh": "保持健康"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "In the same way, our brains need regular activities to stay sharp and work well.",
+          "zh": "同样地，我们的大脑也需要经常性的活动来保持敏锐并良好运转。",
+          "words": [
+            {
+              "w": "in the same way",
+              "pos": "phr.",
+              "zh": "同样地"
+            },
+            {
+              "w": "regular",
+              "pos": "adj.",
+              "zh": "经常的；有规律的"
+            },
+            {
+              "w": "stay",
+              "pos": "v.",
+              "zh": "保持"
+            },
+            {
+              "w": "sharp",
+              "pos": "adj.",
+              "zh": "敏锐的"
+            },
+            {
+              "w": "work well",
+              "pos": "phr.",
+              "zh": "运转良好"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A new study tells us that proper brain training can improve our memory and thinking ability, and prevent our brain from getting weak as we grow older.",
+          "zh": "一项新的研究告诉我们，恰当的大脑训练可以提高我们的记忆力和思维能力，并防止我们的大脑随着年龄增长而变弱。",
+          "words": [
+            {
+              "w": "proper",
+              "pos": "adj.",
+              "zh": "恰当的"
+            },
+            {
+              "w": "memory",
+              "pos": "n.",
+              "zh": "记忆力"
+            },
+            {
+              "w": "ability",
+              "pos": "n.",
+              "zh": "能力"
+            },
+            {
+              "w": "prevent … from doing",
+              "pos": "phr.",
+              "zh": "防止……做"
+            },
+            {
+              "w": "weak",
+              "pos": "adj.",
+              "zh": "弱的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "It's easy to train our brains by breaking our daily routines.",
+          "zh": "通过打破我们的日常惯例来训练大脑很容易。",
+          "words": [
+            {
+              "w": "break",
+              "pos": "v.",
+              "zh": "打破"
+            },
+            {
+              "w": "routine",
+              "pos": "n.",
+              "zh": "惯例；常规"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "When we do the same daily tasks repeatedly, such as studying with the same plan or walking the same way, our brains will gradually become less active.",
+          "zh": "当我们反复做同样的日常事务时，比如按同样的计划学习或走同样的路，我们的大脑会逐渐变得不那么活跃。",
+          "words": [
+            {
+              "w": "task",
+              "pos": "n.",
+              "zh": "任务"
+            },
+            {
+              "w": "repeatedly",
+              "pos": "adv.",
+              "zh": "反复地"
+            },
+            {
+              "w": "such as",
+              "pos": "phr.",
+              "zh": "例如"
+            },
+            {
+              "w": "gradually",
+              "pos": "adv.",
+              "zh": "逐渐地"
+            },
+            {
+              "w": "active",
+              "pos": "adj.",
+              "zh": "活跃的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "[[41|However, trying new and different activities can make our brains work actively.]]",
+          "zh": "然而，尝试新的、不同的活动能让我们的大脑积极运转。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "For example, getting up 30 minutes earlier every day to read a new book or draw a picture can make our brain smarter.",
+          "zh": "例如，每天早起 30 分钟读一本新书或画一幅画，可以让我们的大脑更聪明。",
+          "words": [
+            {
+              "w": "get up",
+              "pos": "phr.",
+              "zh": "起床"
+            },
+            {
+              "w": "smart",
+              "pos": "adj.",
+              "zh": "聪明的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "A study found that students who tried new habits twice a week got better scores in thinking and memory tests.",
+          "zh": "一项研究发现，每周尝试两次新习惯的学生，在思维和记忆测试中得到了更好的分数。",
+          "words": [
+            {
+              "w": "habit",
+              "pos": "n.",
+              "zh": "习惯"
+            },
+            {
+              "w": "twice a week",
+              "pos": "phr.",
+              "zh": "每周两次"
+            },
+            {
+              "w": "score",
+              "pos": "n.",
+              "zh": "分数"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Going to new places is also a great way to exercise our brains.",
+          "zh": "去新地方也是锻炼我们大脑的一个很好的方法。",
+          "words": [
+            {
+              "w": "exercise",
+              "pos": "v.",
+              "zh": "锻炼"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "[[42|Visiting new places can help us improve our memory a lot.]]",
+          "zh": "去新地方能大大帮助我们提升记忆力。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "People who often visit new places or try new hobbies have better memory than others.",
+          "zh": "经常去新地方或尝试新爱好的人，记忆力比别人更好。",
+          "words": [
+            {
+              "w": "hobby",
+              "pos": "n.",
+              "zh": "爱好"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Students can try this by taking a different way to school, watching different plants on the street or listening to different sounds in the morning.",
+          "zh": "学生可以这样来尝试：早上走一条不同的路去上学，看街上不同的植物，或者听不同的声音。",
+          "words": [
+            {
+              "w": "take a different way",
+              "pos": "phr.",
+              "zh": "走另一条路"
+            },
+            {
+              "w": "plant",
+              "pos": "n.",
+              "zh": "植物"
+            },
+            {
+              "w": "sound",
+              "pos": "n.",
+              "zh": "声音"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "We can also train our brains by looking at things in a different way.",
+          "zh": "我们还可以通过用不同的方式看事物来训练我们的大脑。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "When we see familiar things in a usual way, our brain knows them quickly without thinking.",
+          "zh": "当我们用平常的方式看熟悉的事物时，我们的大脑不用思考就能很快认出它们。",
+          "words": [
+            {
+              "w": "familiar",
+              "pos": "adj.",
+              "zh": "熟悉的"
+            },
+            {
+              "w": "usual",
+              "pos": "adj.",
+              "zh": "平常的"
+            },
+            {
+              "w": "without doing sth.",
+              "pos": "phr.",
+              "zh": "不做某事"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "But if we turn these things upside down or put them in new places, our brain has to think more.",
+          "zh": "但如果我们把这些东西倒过来，或者把它们放到新的地方，我们的大脑就不得不想得更多。",
+          "words": [
+            {
+              "w": "upside down",
+              "pos": "phr.",
+              "zh": "颠倒；倒过来"
+            },
+            {
+              "w": "have to",
+              "pos": "phr.",
+              "zh": "不得不"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "[[43|This simple change can make our brain more active and help it grow well.]]",
+          "zh": "这个简单的改变能让我们的大脑更活跃，并帮助它很好地成长。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Training our brains is just like building our body.",
+          "zh": "训练我们的大脑就像锻炼我们的身体。",
+          "words": [
+            {
+              "w": "just like",
+              "pos": "phr.",
+              "zh": "就像"
+            },
+            {
+              "w": "build",
+              "pos": "v.",
+              "zh": "使（身体）强健"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "It needs time and hard work.",
+          "zh": "它需要时间和努力。",
+          "words": [
+            {
+              "w": "hard work",
+              "pos": "phr.",
+              "zh": "努力"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "[[44|We can't get good results in a short time.]]",
+          "zh": "我们不可能在短时间内获得好结果。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "If we keep doing small brain exercises every day, our thinking, memory and study skills will get much better slowly.",
+          "zh": "如果我们每天坚持做小小的大脑练习，我们的思维、记忆力和学习能力都会慢慢变得好得多。",
+          "words": [
+            {
+              "w": "keep doing sth.",
+              "pos": "phr.",
+              "zh": "坚持做某事"
+            },
+            {
+              "w": "skill",
+              "pos": "n.",
+              "zh": "技能；能力"
+            },
+            {
+              "w": "slowly",
+              "pos": "adv.",
+              "zh": "慢慢地"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "[[45|Remember that brain training is not hard but needs patience.]]",
+          "zh": "记住，大脑训练并不难，但需要耐心。",
+          "words": [
+            {
+              "w": "patience",
+              "pos": "n.",
+              "zh": "耐心"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Even small changes in daily life can bring big progress.",
+          "zh": "即使是日常生活中的小改变，也能带来大进步。",
+          "words": [
+            {
+              "w": "even",
+              "pos": "adv.",
+              "zh": "即使；甚至"
+            },
+            {
+              "w": "progress",
+              "pos": "n.",
+              "zh": "进步"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Start your brain training today and be patient.",
+          "zh": "今天就开始你的大脑训练，并且要有耐心。",
+          "words": [
+            {
+              "w": "patient",
+              "pos": "adj.",
+              "zh": "有耐心的"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "You will see a better you soon.",
+          "zh": "你很快就会看到一个更好的自己。",
+          "words": []
+        }
       ]
     },
     {
@@ -2692,6 +3549,187 @@ window.JINAN_PAPERS.push({
             "C": "我不确定。",
             "D": "当然。"
           }
+        }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "en": "A: Hi, Alice. You look upset. What's the matter?",
+          "zh": "A：嗨，艾丽斯。你看起来不高兴。怎么了？",
+          "words": [
+            {
+              "w": "upset",
+              "pos": "adj.",
+              "zh": "不高兴的；难过的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "B: Hi, Eric. The junior high school will be over soon, you know.",
+          "zh": "B：嗨，埃里克。你知道的，初中生活很快就要结束了。",
+          "words": [
+            {
+              "w": "junior high school",
+              "pos": "phr.",
+              "zh": "初中"
+            },
+            {
+              "w": "be over",
+              "pos": "phr.",
+              "zh": "结束"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: That's true, Alice. [[46|How do you like your school life?]]",
+          "zh": "A：确实是这样，艾丽斯。你觉得你的校园生活怎么样？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "B: Wonderful. It has brought me a lot of good memories.",
+          "zh": "B：非常棒。它给我带来了许多美好的回忆。",
+          "words": [
+            {
+              "w": "memory",
+              "pos": "n.",
+              "zh": "回忆"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: Really? Would you like to tell me something about your special memories?",
+          "zh": "A：真的吗？你愿意给我讲讲你的特别的回忆吗？",
+          "words": [
+            {
+              "w": "special",
+              "pos": "adj.",
+              "zh": "特别的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "B: I'd love to. I remember that I had trouble learning English in Grade Seven. [[47|I was so worried that I felt unhappy every day.]]",
+          "zh": "B：我很乐意。我记得我七年级时学英语有困难。我非常担心，以至于每天都感到不开心。",
+          "words": [
+            {
+              "w": "have trouble doing sth.",
+              "pos": "phr.",
+              "zh": "做某事有困难"
+            },
+            {
+              "w": "so … that …",
+              "pos": "phr.",
+              "zh": "如此……以至于……"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: It was exactly a problem. Then how did you solve this problem in the end?",
+          "zh": "A：这的确是个问题。那你最后是怎么解决这个问题的？",
+          "words": [
+            {
+              "w": "exactly",
+              "pos": "adv.",
+              "zh": "的确；正是"
+            },
+            {
+              "w": "solve",
+              "pos": "v.",
+              "zh": "解决"
+            },
+            {
+              "w": "in the end",
+              "pos": "phr.",
+              "zh": "最后"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "B: [[48|Mr. King gave me much help.]] Thanks to his help, I found the secret to English learning. I am so thankful. What about you? Who is your favourite teacher?",
+          "zh": "B：金老师给了我很多帮助。多亏了他的帮助，我找到了学习英语的秘诀。我非常感激。你呢？你最喜欢的老师是谁？",
+          "words": [
+            {
+              "w": "thanks to",
+              "pos": "phr.",
+              "zh": "多亏；由于"
+            },
+            {
+              "w": "secret",
+              "pos": "n.",
+              "zh": "秘诀；秘密"
+            },
+            {
+              "w": "thankful",
+              "pos": "adj.",
+              "zh": "感激的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: Well, I like my math teacher best.",
+          "zh": "A：嗯，我最喜欢我的数学老师。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "B: Who is your math teacher?",
+          "zh": "B：你的数学老师是谁？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "A: Mr. Chen.",
+          "zh": "A：陈老师。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "B: [[49|Why do you like him?]]",
+          "zh": "B：你为什么喜欢他？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "A: He can always make his classes easy and interesting, so we all like his classes very much.",
+          "zh": "A：他总能让他的课变得简单又有趣，所以我们都非常喜欢他的课。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "B: That's why you are so good at math, I guess.",
+          "zh": "B：我猜，那就是你数学这么好的原因。",
+          "words": [
+            {
+              "w": "be good at",
+              "pos": "phr.",
+              "zh": "擅长"
+            },
+            {
+              "w": "guess",
+              "pos": "v.",
+              "zh": "猜"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: [[50|Of course.]] He is a perfect teacher in my heart.",
+          "zh": "A：当然。他在我心中是一位完美的老师。",
+          "words": [
+            {
+              "w": "perfect",
+              "pos": "adj.",
+              "zh": "完美的"
+            }
+          ]
         }
       ]
     },
@@ -3659,7 +4697,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 18,
           "en": "Take control of the problem only when it is [[65|small]].",
-          "zh": "趁问题还小时就掌控它。",
+          "zh": "只有趁问题还小的时候，才能控制住它。",
           "words": [
             {
               "w": "take control of",

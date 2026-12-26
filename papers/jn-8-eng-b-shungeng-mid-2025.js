@@ -81,7 +81,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "In other words, they're all different, but they do have one thing in common: they don't have a good place to live.",
-          "zh": "换句话说，他们各不相同，但他们确实有一个共同点：没有一个像样的住处。",
+          "zh": "换句话说，他们各不相同，但他们确实有一个共同点：没有一个好的住处。",
           "words": [
             {
               "w": "in other words",
@@ -577,7 +577,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "And when suddenly they can't depend on their parents, these children may be in great trouble.",
-          "zh": "而当有一天他们突然无法依赖父母时，这些孩子就可能陷入大麻烦。",
+          "zh": "而当他们突然无法依赖父母时，这些孩子就可能陷入大麻烦。",
           "words": [
             {
               "w": "in great trouble",
@@ -801,7 +801,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "孩子不需要爱。",
             "B": "孩子永远是孩子。",
-            "C": "孩子理解父母的爱。",
+            "C": "孩子知道父母的爱。",
             "D": "父母给了孩子过多的爱。"
           }
         }
@@ -870,7 +870,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "\"Take me to the Bank of China Building, please,\" she said.",
-          "zh": "“请送我去中银大厦。”她说。",
+          "zh": "“请送我去中国银行大厦。”她说。",
           "words": []
         },
         {
@@ -1234,7 +1234,7 @@ window.JINAN_PAPERS.push({
         "My best friend Larry is exceptionally (极其) small. Although his body is small, Larry is big at heart. When some smart mouth calls him Dopey, Sleepy or Bashful, Larry just laughs. Larry loves sports, especially baseball. I remember when he first came to try out for our Little League team. The coach (教练) took one look and shook his head.",
         "\"No, I'm sorry, but we need big, strong players, not a batboy (球童)!\" Larry just smiled and said. \"Give me a chance to try out. If you still think I'm a weak player, I'll be the best batboy you have ever had!\" The coach looked at him with respect, handed him a bat, and said, \"Okay, it's a deal.\"",
         "We had a winning season, and yesterday was our final game. We were tied (打成平手) with the Comets for the championship (冠军). As their pitcher (投手) Matt passed our bench on the way to the pitcher's mound (投球区土墩), he shouted at Larry, \"Why don't you go back to Snow White where you belong (属于)?\" I heard him and jumped up, ready to give Matt a punch (拳击), when Larry stepped between us. \"Cut it out!\" he yelled, pushing me away from Matt. \"I can fight for myself.\"",
-        "Thanks to Larry, we beat them and became the champion (冠军). We took turns putting Larry on our shoulders and marching (行进) around the field. When we passed Matt, Larry said, \"Put me down for a minute.\" He walked over to Matt, with his hand wide open again for the handshake that Matt had refused earlier. \"It was a good game,\" Larry said, \"and you came closer to win it.\"",
+        "Thanks to Larry, we beat them and became the champion (冠军). We took turns putting Larry on our shoulders and marching (行进) around the field. When we passed Matt, Larry said, \"Put me down for a minute.\" He walked over to Matt, with his hand wide open again for the handshake that Matt had refused earlier. \"It was a good game,\" Larry said, \"and you came close to winning it.\"",
         "Matt looked at Larry for what seemed like a long time, but finally Matt took Larry's hand and shook it. \"You may be a shrimp,\" he said, \"but you're no chicken. You deserved (值得) to win.\" I was proud to have Larry as a friend. Like I said, he's really big at heart."
       ],
       "passageTitle": "D · Big at Heart",
@@ -1447,7 +1447,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "He walked over to Matt, with his hand wide open again for the handshake that Matt had refused earlier.",
-          "zh": "他走向马特，再次大大方方地伸出手，去握之前被马特拒绝过的手。",
+          "zh": "他走向马特，再次张开手，想和他握手——之前马特拒绝过和他握手。",
           "words": [
             {
               "w": "refuse",
@@ -1463,8 +1463,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"It was a good game,\" Larry said, \"and you came closer to win it.\"",
-          "zh": "“这场比赛打得很精彩，”拉里说，“你们差一点就赢了。”",
+          "en": "\"It was a good game,\" Larry said, \"and you came close to winning it.\"",
+          "zh": "“这是一场好比赛，”拉里说，“你们差一点就赢了。”",
           "words": []
         },
         {
@@ -1510,7 +1510,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "be proud to",
               "pos": "phr.",
-              "zh": "为……感到自豪"
+              "zh": "因（做）……而自豪"
             }
           ]
         },
@@ -1555,7 +1555,7 @@ window.JINAN_PAPERS.push({
               "character n. 角色"
             ]
           },
-          "stemZh": "显然，Dopey、Sleepy 和 Bashful ______。",
+          "stemZh": "显然，糊涂蛋（Dopey）、瞌睡虫（Sleepy）和害羞鬼（Bashful） ______。",
           "optionsZh": {
             "A": "是一些优秀球童的名字",
             "B": "指的是《白雪公主》中的三个角色",
@@ -1723,7 +1723,7 @@ window.JINAN_PAPERS.push({
             "A": "配得上胜利",
             "B": "内心强大",
             "C": "史上最佳球童",
-            "D": "一场精彩的比赛"
+            "D": "一场好比赛"
           }
         }
       ]
@@ -1736,8 +1736,8 @@ window.JINAN_PAPERS.push({
       "passage": [
         "Some people succeed, while others may not. This is because some people own some qualities, which others do not. ___41___",
         "The first thing you must remember is that in order to succeed, you must be optimistic (乐观的). If you don't expect to win, you will not try as hard as those who do expect to win. You also need to have a clear purpose and a reason for doing something. ___42___ If you don't have a purpose, then you'll not try your best and pay attention to every detail.",
-        "___43___ They should be able to think about things in a different way and wondering how other people would do the same thing. Think about some successful people you know. They might be successful with a little creativity, but the most successful people are the most creative ones.",
-        "Reading is another to success. ___44___ If you want to learn how to set up a successful business, you should read books about people like Bill Gates and Jerry Yang. The two people have achieved amazing success in the areas of business.",
+        "___43___ They should be able to think about things in a different way and wonder how other people would do the same thing. Think about some successful people you know. They might be successful with a little creativity, but the most successful people are the most creative ones.",
+        "Reading is another key to success. ___44___ If you want to learn how to set up a successful business, you should read books about people like Bill Gates and Jerry Yang. The two people have achieved amazing success in the areas of business.",
         "___45___ There is a saying that \"practice makes perfect.\" Practice every day at whatever career you are in, and by doing so, you will see yourself, your business and your self-confidence begin to grow. If you feel confident about what you do, this confidence will make other people believe in you as well. Your team members will be happy to work with you, and your boss will give you more trust.",
         "Finally, if you're a successful person, you will be able to look people in the eye and smile confidently. Follow these steps and the success will be waiting for you in the near future."
       ],
@@ -1875,7 +1875,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "They should be able to think about things in a different way and wondering how other people would do the same thing.",
+          "en": "They should be able to think about things in a different way and wonder how other people would do the same thing.",
           "zh": "他们应当能够换一种方式思考问题，并琢磨别人会怎样处理同一件事。",
           "words": []
         },
@@ -1899,7 +1899,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Reading is another to success.",
+          "en": "Reading is another key to success.",
           "zh": "阅读是通往成功的另一条途径。",
           "words": []
         },
@@ -2038,7 +2038,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "C",
           "text": "What should you remember on the way to success?",
-          "zh": "在通往成功的路上，你应该记住什么？"
+          "zh": "在通往成功的路上，你应该记住些什么呢？"
         },
         {
           "key": "D",
@@ -2057,7 +2057,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "key": "G",
-          "text": "Don't keeping complaining about your life.",
+          "text": "Don't keep complaining about your life.",
           "zh": "不要一直抱怨你的生活。"
         }
       ],
@@ -3347,8 +3347,8 @@ window.JINAN_PAPERS.push({
         "My name is Sandy. I work in a middle school. It is pleasant for me to plant something in my free time. At the beginning of the school year, I had (66) ______ useful idea — what if my students used a classroom garden (67) ______ (grow) vegetables for our school lunches? The students could also learn about planting science.",
         "I asked my head teacher whether I could start a new plant lab garden or not. I was only in my (68) ______ (two) year of teaching, but she agreed.",
         "As soon as my students went into the classroom, they got (69) ______ (excite). They all wanted to learn how to grow vegetables in this way of indoor gardening called hydroponics (水培). This is great for areas (区域) that don't have much farmland. It helps people to grow healthy vegetables just about anywhere.",
-        "To grow 45 beds of green vegetables, we need many things (70) ______ growing cups, LED growing lights, fans and so on. (71) ______ the students failed for the first time, none of them gave up. They (72) ______ (keep) on trying until they finally succeeded.",
-        "It was interesting for (73) ______ (they) to watch the vegetables grow everyday. And they all smiled (74) ______ (happy) when seeing students in other classes eat the vegetables they grew.",
+        "To grow 45 beds of green vegetables, we need many things (70) ______ growing cups, LED growing lights, fans and so on. (71) ______ the students failed the first time, none of them gave up. They (72) ______ (keep) on trying until they finally succeeded.",
+        "It was interesting for (73) ______ (they) to watch the vegetables grow every day. And they all smiled (74) ______ (happy) when seeing students in other classes eat the vegetables they grew.",
         "My students' new goal is that our school (75) ______ (not need) to buy green vegetables anymore."
       ],
       "passageTitle": "A Classroom Hydroponic Vegetable Garden",
@@ -3387,7 +3387,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "At the beginning of the school year, I had [[66|a]] useful idea — what if my students used a classroom garden [[67|to grow]] vegetables for our school lunches?",
-          "zh": "学年伊始，我有了一个有用的主意——如果我的学生利用教室菜园为学校午餐种植蔬菜，会怎么样呢？",
+          "zh": "学年伊始，我有了一个有用的主意——如果我的学生利用教室菜园为我们学校的午餐种植蔬菜，会怎么样呢？",
           "words": [
             {
               "w": "at the beginning of",
@@ -3480,7 +3480,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "[[71|Although]] the students failed for the first time, none of them gave up.",
+          "en": "[[71|Although]] the students failed the first time, none of them gave up.",
           "zh": "尽管学生们第一次失败了，但没有一个人放弃。",
           "words": [
             {
@@ -3504,7 +3504,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "It was interesting for [[73|them]] to watch the vegetables grow everyday.",
+          "en": "It was interesting for [[73|them]] to watch the vegetables grow every day.",
           "zh": "对他们来说，每天看着蔬菜生长非常有趣。",
           "words": [
             {
@@ -3556,7 +3556,7 @@ window.JINAN_PAPERS.push({
               "a useful idea 一个有用的主意"
             ]
           },
-          "stemZh": "学年伊始，我有了______有用的主意……"
+          "stemZh": "学年伊始，我有了______有用的主意——如果我的学生利用教室菜园……"
         },
         {
           "id": "67",
@@ -3575,7 +3575,7 @@ window.JINAN_PAPERS.push({
               "use sth. to do sth. 用某物做某事"
             ]
           },
-          "stemZh": "……如果我的学生利用教室菜园为学校午餐______ (grow) 蔬菜，会怎么样呢？"
+          "stemZh": "……如果我的学生利用教室菜园为我们学校的午餐______ (grow) 蔬菜，会怎么样呢？"
         },
         {
           "id": "68",
@@ -3639,7 +3639,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "71",
-          "stem": "______ the students failed for the first time, none of them gave up.",
+          "stem": "______ the students failed the first time, none of them gave up.",
           "answer": "Although",
           "accept": [
             "Although",
@@ -3679,7 +3679,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "73",
-          "stem": "It was interesting for ______ (they) to watch the vegetables grow everyday.",
+          "stem": "It was interesting for ______ (they) to watch the vegetables grow every day.",
           "answer": "them",
           "accept": [
             "them"
@@ -4163,12 +4163,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "With our school's labor education course, students are encouraged to do chores.",
-          "zh": "随着学校开设劳动课程，同学们都受到鼓励去参与家务劳动。",
+          "zh": "随着学校开设劳动教育课程，同学们都受到鼓励去参与家务劳动。",
           "words": [
             {
               "w": "labor education course",
               "pos": "phr.",
-              "zh": "劳动课程"
+              "zh": "劳动教育课程"
             },
             {
               "w": "encourage",
@@ -4464,7 +4464,7 @@ window.JINAN_PAPERS.push({
           {
             "w": "labor education course",
             "pos": "phr.",
-            "zh": "劳动课程",
+            "zh": "劳动教育课程",
             "note": "题干明确给出的参考词汇，建议首段点题时自然使用",
             "inEssay": "With our school's labor education course",
             "inEssayZh": "随着我们学校的劳动课程开展"

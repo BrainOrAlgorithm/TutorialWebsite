@@ -1472,7 +1472,6 @@ window.JINAN_PAPERS.push({
         "\"I am sorry I was so ____45____,\" replied Turkey.",
         "\"I think we should have another dance party!\" said Fox, so they went towards Fox's home together."
       ],
-      "passageZh": "火鸡很为自己的外表感到骄傲。每次从其他动物身边走过时，他都会炫耀自己的羽毛说：“我太美了，快给我让开！”\n\n其他动物觉得火鸡太骄傲了。他们决定给他一个教训，于是狐狸写了张纸条邀请火鸡参加舞会。火鸡开心极了。太阳落山时，他来到狐狸家。一见到火鸡，所有动物都鞠躬欢呼起来。\n\n就在那时，一只美丽的孔雀出现了。看到孔雀华丽的羽毛，火鸡说不出话来。其他动物笑了起来。“我看起来像个傻瓜，”火鸡想。他以最快的速度跑出了屋子。\n\n那之后，好几天没人见到火鸡。大家开始为自己的所作所为感到内疚。他们到处寻找火鸡。他们只是想教他学会谦虚，并不想伤害他的感情。最后，他们在一棵老树上找到了火鸡。他看起来非常难过。\n\n孔雀飞到火鸡身边说：“你的朋友们都很担心你，他们为你感到抱歉。”\n\n“火鸡，我们为对你开的玩笑道歉，”动物们说。\n\n“对不起，我之前太骄傲了，”火鸡回答道。\n\n“我想我们应该再办一场舞会！”狐狸说，于是大家一起朝狐狸家走去。",
       "handout": {
         "title": "完形填空专题讲义 · 寓言故事《骄傲的火鸡》情感起伏与高频词组固定搭配",
         "corePoints": [
@@ -2118,9 +2117,8 @@ window.JINAN_PAPERS.push({
         "<b>A Book on Embroidery (刺绣)</b>\nThe book *Xun Xiu Ji* has been named China's most beautiful book. Zhang Shulin is the writer of it. We have invited Fan Deng to introduce it to us. For more information, call Linda at 679-8871, please.\nTime: 14:00~15:30 Jan. 30th, 2023\nPlace: School Hall",
         "<b>Volunteers</b>\nTo keep away from infectious diseases, we'd better get vaccinated (接种疫苗). But many people in our community are afraid of it. Please work for our community to tell them the importance of getting vaccinated and help to reduce (减少) the worries.\nTime: 13:30~15:00 Feb. 15th~24th, 2023\nPlace: Community Office",
         "<b>Paintings</b>\nGreat changes have taken place in China in the past years. To show love for our great country, 100 students from different schools will use their brushes to show you the great changes.\nTime: 10:00~15:00 Feb. 1st~15th, 2023\nClosed on Mondays\nPlace: Achievement Hall",
-        "<b>Inventions</b>\nTo memorize Yuan Longping, Father of Hybrid Rice, people in our city will show you their greatest inventions on saving food. In the show, you can see a lot of new inventions from people at different ages. Guides will stay with you from the beginning to the end.\nTime: 13:30~16:00 Jan. 10th~11th, 2023\nPlace: Sunshine Hall"
+        "<b>Inventions</b>\nTo remember Yuan Longping, Father of Hybrid Rice, people in our city will show you their greatest inventions on saving food. In the show, you can see a lot of new inventions from people of different ages. Guides will stay with you from the beginning to the end.\nTime: 13:30~16:00 Jan. 10th~11th, 2023\nPlace: Sunshine Hall"
       ],
-      "passageZh": "寒假即将到来。以下本市举办的活动可以帮助你度过一个丰富多彩的假期。\n\n**关于刺绣的书**\n《寻绣记》一书被评为中国最美的书。张书林是该书的作者。我们邀请了樊登来为我们介绍这本书。如需了解更多信息，请致电琳达：679-8871。\n时间：2023年1月30日 14:00~15:30\n地点：学校礼堂\n\n**志愿者**\n为了远离传染病，我们最好接种疫苗。但我们社区里的很多人对此感到害怕。请为我们的社区服务，告诉他们接种疫苗的重要性并帮助减少他们的担忧。\n时间：2023年2月15日~24日 13:30~15:00\n地点：社区办公室\n\n**绘画展**\n过去几年中国发生了巨大变化。为了表达对伟大祖国的热爱，来自不同学校的100名学生将用画笔向你展示这些巨变。\n时间：2023年2月1日~15日 10:00~15:00（周一闭馆）\n地点：成就馆\n\n**发明展**\n为了纪念“杂交水稻之父”袁隆平，我市市民将向大家展示他们在节约粮食方面最出色的发明。在展览上，你可以看到来自不同年龄段人们的许多新发明。导览员将全程陪伴你。\n时间：2023年1月10日~11日 13:30~16:00\n地点：阳光厅",
       "handout": {
         "title": "阅读理解 A 篇专题讲义 · 寒假活动公告栏“地点—人物—日期”精准查表法",
         "corePoints": [
@@ -2223,7 +2221,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "48",
           "num": 48,
-          "stem": "What kind of inventions can you see on the invention show?",
+          "stem": "What kind of inventions can you see at the invention show?",
           "options": [
             {
               "key": "A",
@@ -2245,7 +2243,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 3,
           "knowledgePoint": "细节理解 · 活动主题原词定位",
-          "analysis": "定位 **Inventions** 一栏首句：“To memorize Yuan Longping, Father of Hybrid Rice, people in our city will show you **their greatest inventions on saving food**.”（展示关于节约粮食的杰出发明）。切勿因看到 Yuan Longping 和 Hybrid Rice 就误选 B 或 C。参考答案：A。",
+          "analysis": "定位 **Inventions** 一栏首句：“To remember Yuan Longping, Father of Hybrid Rice, people in our city will show you **their greatest inventions on saving food**.”（展示关于节约粮食的杰出发明）。切勿因看到 Yuan Longping 和 Hybrid Rice 就误选 B 或 C。参考答案：A。",
           "handout": {
             "core": "原文直述：greatest inventions on saving food → On saving food（A）。",
             "trap": "B、C 项借“袁隆平/杂交水稻”设干扰，实际展品主题是“节约粮食（on saving food）”。",
@@ -2452,7 +2450,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "To memorize Yuan Longping, Father of Hybrid Rice, people in our city will show you their greatest inventions on saving food.",
+          "en": "To remember Yuan Longping, Father of Hybrid Rice, people in our city will show you their greatest inventions on saving food.",
           "zh": "为了纪念“杂交水稻之父”袁隆平，我市市民将向你展示他们在节约粮食方面最出色的发明。",
           "words": [
             {
@@ -2464,7 +2462,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "In the show, you can see a lot of new inventions from people at different ages. Guides will stay with you from the beginning to the end.",
+          "en": "In the show, you can see a lot of new inventions from people of different ages. Guides will stay with you from the beginning to the end.",
           "zh": "展览上你可以看到各年龄段人们的许多新发明，导览员会从头到尾陪着你。",
           "words": [
             {
@@ -2490,7 +2488,6 @@ window.JINAN_PAPERS.push({
         "What can parents do to change this situation? You may have already heard of things like peaceful parenting (育儿) and gentle parenting. These focus on the relationship between parent and child through building trust and love. So, instead of starting a \"time out\", try something called \"time in\". A \"time in\" needs both parent and child to stay close until both get calm. After that, the parent and child can discuss what happened and solve the problem together. If the child can make changes, everyone can then move on.",
         "As we all know, punishment and violence (暴力) seldom work and will never teach the children what the right way to act is. A \"time in\" can be the great time for the children to learn through mistakes. Kids learn how to build their emotional and social skills through difficult situations. So, instead of punishing them for acting their age, we can use chances to teach and guide them to a place of learning. A \"time in\" may take more time, but it does work."
       ],
-      "passageZh": "从我们记事起，父母惩罚孩子最常见的方式之一就是“暂停反思（time out）”。\n\n这听起来似乎是个好主意：孩子独自坐着反思自己做过的事。然后时间到了，他/她就会道歉并从错误中吸取教训。\n\n然而，仅仅因为这种做法沿用了很多年，并不意味着它就是正确的。事实上，很多时候孩子并不会乖乖坐着思考自己做错了什么。相反，他们需要被一次次（甚至很多次）提醒回到原位并保持安静。他们根本没有反思自己为什么被罚“time out”。十有八九，他们只是非常生气，父母也同样如此。最终，父母和孩子只会彼此不快，甚至大动肝火。\n\n父母该怎么做才能改变这种局面呢？你可能早就听说过“平和育儿”和“温和育儿”。这些理念注重通过建立信任与爱来维系亲子关系。因此，与其让孩子“time out”，不如试试被称为“陪伴沟通（time in）”的方法。“time in”需要父母和孩子待在一起，直到双方都冷静下来。之后，父母和孩子就可以讨论发生了什么并共同解决问题。如果孩子能够做出改变，大家便可以继续向前看。\n\n众所周知，惩罚和暴力很少奏效，也永远无法教会孩子什么是正确的行为方式。“time in”可以成为孩子从错误中学习的绝佳时机。孩子们在困难情境中学会培养情绪管理与社交能力。因此，与其因孩子表现出符合年龄的举动而惩罚他们，不如把握机会引导他们走向学习成长。“time in”或许会花更多时间，但它确实行之有效。",
       "handout": {
         "title": "阅读理解 B 篇专题讲义 · 议论文“破旧立新”结构解析（Time out → Time in）",
         "corePoints": [
@@ -2921,7 +2918,6 @@ window.JINAN_PAPERS.push({
         "The 11 students went to many restaurants and told people the ____63____ (important) of saving food. \"Excuse me, do you know that a large number of people around the world still ____64____ (not get) enough to eat so far?\" They would say that hundreds of times every day.",
         "To reduce food waste is a big task, and it needs time. It's important for everyone to do their bit, just like Li. And we should ask ____65____ (us) the same question, \"Did you finish your meals today?\""
       ],
-      "passageZh": "我们都热爱美食。但当你吃不完饭菜时，你是什么感受呢？你可能会认为浪费一点点食物没什么大不了。\n\n然而，当一整所学校开始在食堂节约粮食时，巨大的改变便发生了。在湖南省衡阳市第一中学，学生们被要求按需取餐、不超出食量。过去食堂每天有100公斤食物浪费，但现在浪费量迅速下降了75%。\n\n在中国，人们每年浪费3500万吨食物，这足以养活整个韩国一整年！\n\n初一学生李涛在刚刚过去的寒假里格外忙碌，而且不只是忙于作业。李涛和他的10位同学一起成立了一个志愿者小组，号召人们参与“光盘行动”，“请不要浪费食物！”是他们的呼吁。\n\n这11名学生走访了许多餐馆，向人们讲述节约粮食的重要性。“打扰一下，您知道至今世界上仍有大量人口吃不饱饭吗？”这句话他们每天都要重复几百遍。\n\n减少食物浪费是一项艰巨的任务，需要时间。每个人都像李涛那样尽自己的一份力非常重要。我们也应该问自己同样的问题：“你今天光盘了吗？”",
       "handout": {
         "title": "词汇应用专题讲义 · 动词六维变形 + 词性/数词/反身代词转换",
         "corePoints": [
@@ -3441,7 +3437,6 @@ window.JINAN_PAPERS.push({
         "Wang's space dream started in 2003, when China sent its first astronaut Yang Liwei into space. She told herself, \"China now has a man astronaut. When will there be a woman one?\" At that time, Wang was a pilot in the Chinese army. In order to be an astronaut, she pushed herself hard and got the same training as men. \"The space environment won't change because you are a woman,\" she told Xinhua. That strong spirit finally led to realizing her dream in 2013. She joined the team for the Shenzhou X mission (任务). Wang said that as astronauts, women have their own advantages. \"Women might be more patient and can better deal with loneliness. Women's hearts are also easier to adapt to (适应) the weightless environment, making them more suitable for long-term missions.\"",
         "NASA astronaut Coleman sent a greeting to Wang before the Shenzhou XIII trip. She said: \"When you look out of the window and see the stars and the earth, billions of women will be looking out that window with you.\" Wang carries the spirit of every young woman who dreams of something big."
       ],
-      "passageZh": "2021年10月16日，挥别5岁的女儿，王亚平与翟志刚、叶光富一同搭乘神舟十三号进入太空。在为期六个月的驻留期间，他们将开展科学实验并安装机械臂。2021年11月17日，王亚平完成了太空行走，成为中国历史上首位在太空行走的女性。\n\n王亚平的航天梦始于2003年，那一年中国将首位航天员杨利伟送入太空。她暗自问自己：“中国现在有了男航天员，什么时候会有女航天员呢？”当时王亚平是中国军队的一名飞行员。为了成为航天员，她刻苦磨砺自己，接受与男航天员同样严苛的训练。“太空环境不会因为你是女性而改变，”她对新华社说道。这种坚韧的精神最终使她在2013年圆梦，加入了神舟十号飞行乘组。王亚平表示，作为航天员，女性有自身的独特优势：“女性可能更有耐心，也更善于应对孤独；女性的心脏也更容易适应失重环境，这使她们更适合长期飞行任务。”\n\n美国国家航空航天局（NASA）宇航员科尔曼在神舟十三号启程前向王亚平发来祝福：“当你望向舷窗外的星辰与地球时，数十亿女性都将与你一同仰望星空。”王亚平承载着每一位怀揣远大梦想的年轻女性的精神力量。",
       "handout": {
         "title": "任务型阅读专题讲义 · 人物报道“时间推算 + 细节定位 + 开放评价”答题规范",
         "corePoints": [

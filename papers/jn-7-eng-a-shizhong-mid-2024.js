@@ -942,7 +942,7 @@ window.JINAN_PAPERS.push({
       "questions": [
         {
           "id": "41",
-          "stem": "What is Julia Jones?",
+          "stem": "What is Julie Jones?",
           "stemZh": "Julie（原卷题干印作 Julia）Jones 的职业是什么？",
           "options": [
             {
@@ -1176,7 +1176,7 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "D · Our Classroom",
       "passage": [
-        "Look! Our desks are in circle. When teaching, teachers stand in the middle. We students can have a free talk easily. You will also see that there are a lot of different activities and centers in the room. We have math and science centers, our own library and reading center, a computer center and area for hands-on activities area to challenge (挑战) us and make learning fun.",
+        "Look! Our desks are in a circle. When teaching, teachers stand in the middle. We students can have a free talk easily. You will also see that there are a lot of different activities and centers in the room. We have math and science centers, our own library and reading center, a computer center and area for hands-on activities to challenge (挑战) us and make learning fun.",
         "This is our class library where we read aloud. We have many nice books. As you can see we have our own fireplace for those cold days. Whether we are sitting in the rocking chair or on the sofa chairs, our classroom library is very comfortable and feels just like home.",
         "We use technology in our classroom. Our students learn how to use electronic encyclopedias (电子百科全书) for projects, as well as learn how to use office software (软件) for writing reports. We recently got access to the Internet from our classroom.",
         "Somewhere back there next to the door is our teacher's desk. But she does not use it much as she is moving about in class all the time!",
@@ -1191,7 +1191,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Our desks are in circle.",
+          "en": "Our desks are in a circle.",
           "zh": "我们的课桌摆成一个圆圈。",
           "words": [
             {
@@ -1249,7 +1249,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "We have math and science centers, our own library and reading center, a computer center and area for hands-on activities area to challenge (挑战) us and make learning fun.",
+          "en": "We have math and science centers, our own library and reading center, a computer center and area for hands-on activities to challenge (挑战) us and make learning fun.",
           "zh": "我们有数学和科学中心、我们自己的图书角和阅读中心、电脑中心以及动手实践活动区，用来挑战我们，并让学习变得有趣。",
           "words": [
             {
@@ -1450,10 +1450,10 @@ window.JINAN_PAPERS.push({
           },
           "answer": "A",
           "score": 2,
-          "knowledgePoint": "细节理解与图文转换 · 捕捉形状关键词（in circle）",
-          "analysis": "**① 读题**：选出展示教室课桌排列形状的示意图。\n**② 定位**：第 1 段开头写道“Look! Our desks are in circle. When teaching, teachers stand in the middle.”（看！我们的课桌围成一个圆圈，老师上课时站在中间）。\n**③ 推理**：circle 意为“圆形”，四个选项中只有 A 图的圆点围成了一个圆圈。\n**④ 排除**：B 图为横排、C 图为竖列、D 图为 U 形，均与 in circle 不符。故选 A。",
+          "knowledgePoint": "细节理解与图文转换 · 捕捉形状关键词（in a circle）",
+          "analysis": "**① 读题**：选出展示教室课桌排列形状的示意图。\n**② 定位**：第 1 段开头写道“Look! Our desks are in a circle. When teaching, teachers stand in the middle.”（看！我们的课桌围成一个圆圈，老师上课时站在中间）。\n**③ 推理**：circle 意为“圆形”，四个选项中只有 A 图的圆点围成了一个圆圈。\n**④ 排除**：B 图为横排、C 图为竖列、D 图为 U 形，均与 in a circle 不符。故选 A。",
           "handout": {
-            "core": "Our desks are in circle → 圆形排列示意图（选 A）。",
+            "core": "Our desks are in a circle → 圆形排列示意图（选 A）。",
             "trap": "熟记常见形状词：circle（圆形）、row（横排）、line/column（竖列）。",
             "vocab": [
               "circle n. 圆；圆圈",

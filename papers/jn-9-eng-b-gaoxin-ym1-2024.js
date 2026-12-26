@@ -1454,7 +1454,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "B",
-              "text": "We should trust every confident people without checking the facts."
+              "text": "We should trust every confident person without checking the facts."
             },
             {
               "key": "C",

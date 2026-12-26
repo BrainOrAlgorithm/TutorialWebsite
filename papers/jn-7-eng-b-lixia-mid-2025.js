@@ -894,7 +894,7 @@ window.JINAN_PAPERS.push({
         "Baduanjin, also known as Eight-Section Brocade, is an old Chinese exercise with a long history.",
         "A long time ago, there were big floods (洪水). Because of the wet and dirty water, many people got sick (生病). Then, a smart person made some special moves (动作) to help people. These moves were like a dance. Later, they became Baduanjin. The name \"Baduanjin\" first showed up in a book about 800 years ago, during the Song Dynasty. Since then, lots of people have loved it.",
         "Baduanjin has eight easy moves. Each move is easy to learn and good for different parts of our body. For example, the first move, \"Hands Holding Up to Heaven to Regulate the Triple Burner\", helps stretch (伸展) our bodies and is good for our necks, shoulders, and backs. The second one, \"Drawing the Bow Left and Right Like Shooting an Eagle\", can open up our lungs (肺) and make us breathe better.",
-        "Doing Baduanjin often is really good for us. It can make us feel relaxed. It helps us sleep well at night and makes us away from becoming sick. Also, we don't need any special things or a big place to do it. We can do it in the park, at home, or even in a small room.",
+        "Doing Baduanjin often is really good for us. It can make us feel relaxed. It helps us sleep well at night and keeps us away from becoming sick. Also, we don't need any special things or a big place to do it. We can do it in the park, at home, or even in a small room.",
         "Now, more and more people, both young and old, are trying Baduanjin. It's a great and popular way to keep our bodies and minds healthy. Why not give it a try?"
       ],
       "translation": [
@@ -1069,7 +1069,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "It helps us sleep well at night and makes us away from becoming sick.",
+          "en": "It helps us sleep well at night and keeps us away from becoming sick.",
           "zh": "它帮助我们夜间睡个好觉，让我们远离疾病。",
           "words": [
             {
@@ -1243,7 +1243,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "细节理解 · 组合排查多项信息（①②⑤）",
-          "analysis": "逐条核对第 4、5 段原文：①“It helps us sleep well at night”（帮助睡得好，正确）；②“It can make us feel relaxed”（让我们放松，正确）；③“跑得更快”与④“减肥”原文均未提及，排除；⑤“makes us away from becoming sick”及“keep our bodies and minds healthy”（保持健康，正确）。综上正确组合为 ①②⑤，选 A。",
+          "analysis": "逐条核对第 4、5 段原文：①“It helps us sleep well at night”（帮助睡得好，正确）；②“It can make us feel relaxed”（让我们放松，正确）；③“跑得更快”与④“减肥”原文均未提及，排除；⑤“keeps us away from becoming sick”及“keep our bodies and minds healthy”（保持健康，正确）。综上正确组合为 ①②⑤，选 A。",
           "handout": {
             "core": "原文明确提到 feel relaxed（②）、sleep well（①）、keep healthy（⑤）；未提 run faster（③）和 lose weight（④）→ 选 A。",
             "trap": "组合题最稳的做法是先划掉原文绝对没提到的 ③ 和 ④，一秒排除 B、C、D！",
@@ -1345,7 +1345,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "D · The Amazing Vegetable Orchestra",
       "passage": [
         "Have you ever seen instruments made of vegetables? Who says you can't play with your food? Or, play your food? For the Vegetable Orchestra (管弦乐队), vegetables are the start of a new kind of music.",
-        "The Vegetable Orchestra was started in Vienna, Australia, in 1998 and holds concerts around the world. Its members play carrots, bell peppers, tomatoes, sweet potatoes and pumpkins, all fresh from local markets.",
+        "The Vegetable Orchestra was started in Vienna, Austria, in 1998 and holds concerts around the world. Its members play carrots, bell peppers, tomatoes, sweet potatoes and pumpkins, all fresh from local markets.",
         "The day before a concert, the members are always busy the whole day. First, they carefully pick vegetables for their texture (质地), size and shape. All of these can cause changes of the sound. Next, they get to work with knives and other tools to cut, carve, and make holes in new instruments from a lot of mixed vegetables—almost 45 kg of them. The end results? They get their perfect instruments that can play some really fresh sounds. Once the instruments are ready, they are covered with damp cloths (湿布) to keep them from drying out.",
         "And then it's time to play! The orchestra plays their own kind of jazz music. Some of the orchestra's pieces are old, while others are improvised (即兴创作的), making each concert completely new. What happens to all these vegetable instruments after each concert? They are cut into pieces and cooked into soups for all to enjoy. So a cook and band member is quite needed.",
         "Besides the cook, other members also come from different walks of life, including musicians, artists, engineers, writers and doctors. They often give classes to teach children and adults how to make their own instruments from vegetables."
@@ -1400,7 +1400,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The Vegetable Orchestra was started in Vienna, Australia, in 1998 and holds concerts around the world.",
+          "en": "The Vegetable Orchestra was started in Vienna, Austria, in 1998 and holds concerts around the world.",
           "zh": "蔬菜管弦乐队于 1998 年在维也纳（注：原卷误印为 Australia，实为奥地利 Austria）创立，并在世界各地举办音乐会。",
           "words": [
             {
@@ -1831,7 +1831,7 @@ window.JINAN_PAPERS.push({
       "passage": [
         "The lion dance is a cultural bridge (桥梁). It brings together East and West, past and present. Many people share a love for its beauty and meaning.",
         "Just look at the 2024 World Lion Championship in Nanjing. ___41___ Tran was born in Sydney and his grandparents are from Guangdong. When he is little, his parents often take him to watch lion dance performances (表演). ___42___ At the age of eight, Tran enters the wonderful world of the lion dance himself. And his love for the lion dance never stops then. ___43___ \"Now we have over 70 team members, so it's quite a big team,\" Tran says. \"And it's getting more and more popular.\"",
-        "Hakim, from Malaysia, has a similar story to tell. ___44___ Still, he falls in love with the lion dance after watching a performance in his hometown twenty years ago. Hakim now runs a restaurant with his wife by day. After work, he practises lion dance three days a week. \"I've been doing this since I was kid,\" he says. \"It's my hobby. I want to do it every day.\"",
+        "Hakim, from Malaysia, has a similar story to tell. ___44___ Still, he falls in love with the lion dance after watching a performance in his hometown twenty years ago. Hakim now runs a restaurant with his wife by day. After work, he practises lion dance three days a week. \"I've been doing this since I was a kid,\" he says. \"It's my hobby. I want to do it every day.\"",
         "Among the people who are watching the competition (比赛), there is a 25-year-old Chinese woman named Kiki. ___45___ \"I think the lion dance belongs only to China in the past,\" she says. \"Now I know that's not true. Many countries have their own lion dance style.\""
       ],
       "translation": [
@@ -2077,7 +2077,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"I've been doing this since I was kid,\" he says.",
+          "en": "\"I've been doing this since I was a kid,\" he says.",
           "zh": "“我从小就一直在做这件事，”他说。",
           "words": []
         },
@@ -2282,10 +2282,10 @@ window.JINAN_PAPERS.push({
         "B: I play basketball three times a week.",
         "A: Cool! Maybe we can play together later.",
         "B: Great! Oh, I want something to drink. ___49___",
-        "B: Yes, there is orange juice.",
-        "A: OK! Let's enjoy our meal!",
-        "B: And remember, ___50___",
-        "A: Of course! We need a tidy place for meals."
+        "A: Yes, there is orange juice.",
+        "B: OK! Let's enjoy our meal!",
+        "A: And remember, ___50___",
+        "B: Of course! We need a tidy place for meals."
       ],
       "translation": [
         {
@@ -2367,20 +2367,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 9,
-          "en": "B: Yes, there is orange juice.",
-          "zh": "B（注：原卷此处标为 B）：有，有橙汁。",
+          "en": "A: Yes, there is orange juice.",
+          "zh": "A：有，有橙汁。",
           "words": []
         },
         {
           "para": 10,
-          "en": "A: OK! Let's enjoy our meal!",
-          "zh": "A：好的！让我们享用美食吧！",
+          "en": "B: OK! Let's enjoy our meal!",
+          "zh": "B：好的！让我们享用美食吧！",
           "words": []
         },
         {
           "para": 11,
-          "en": "B: And remember, [[50|no littering in the dining hall.]]",
-          "zh": "B：还要记住，餐厅里不要乱扔垃圾。",
+          "en": "A: And remember, [[50|no littering in the dining hall.]]",
+          "zh": "A：还要记住，餐厅里不要乱扔垃圾。",
           "words": [
             {
               "w": "litter",
@@ -2396,8 +2396,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 12,
-          "en": "A: Of course! We need a tidy place for meals.",
-          "zh": "A：那当然！我们需要一个整洁的就餐环境。",
+          "en": "B: Of course! We need a tidy place for meals.",
+          "zh": "B：那当然！我们需要一个整洁的就餐环境。",
           "words": [
             {
               "w": "tidy",
@@ -2602,7 +2602,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "情景交际 · 紧扣校园餐厅规则与下句线索（a tidy place for meals ↔ no littering）",
-          "analysis": "A 说“Let's enjoy our meal!”（咱们开吃吧！），B 提醒“And remember, ______”，A 紧接着回应“Of course! **We need a tidy place for meals.**”（当然！我们需要一个**整洁的**就餐环境）。能够保持餐厅干净整洁（tidy）的规则显然是“餐厅里不要乱扔垃圾（no littering in the dining hall）”，选 C。（注：网传手写版解析此处误作 B，B 项“礼貌排队”与保持就餐环境 tidy 无关，且此时二人已准备开吃，正确答案应为 C。）",
+          "analysis": "B 说“Let's enjoy our meal!”（咱们开吃吧！），A 提醒“And remember, ______”，B 紧接着回应“Of course! **We need a tidy place for meals.**”（当然！我们需要一个**整洁的**就餐环境）。能够保持餐厅干净整洁（tidy）的规则显然是“餐厅里不要乱扔垃圾（no littering in the dining hall）”，选 C。（注：网传手写版解析此处误作 B，B 项“礼貌排队”与保持就餐环境 tidy 无关，且此时二人已准备开吃，正确答案应为 C。）",
           "handout": {
             "core": "下句关键线索 We need a tidy place for meals（需要整洁的就餐环境）→ no littering in the dining hall（选 C）。",
             "trap": "紧盯关键词 tidy（整洁的），直接对应 no littering（禁止乱扔垃圾）；排队（B）与环境整洁无关。",
@@ -4416,7 +4416,7 @@ window.JINAN_PAPERS.push({
       "title": "第四部分 写作 · 第二节 书面表达（倡议书：Healthy Lifestyle, Bright Future）",
       "subtitle": "满分25分 · 词数100词左右（开头与落款已给出，不计入总词数）",
       "type": "writing",
-      "passage": "为响应国家卫健委提出的“体重管理年”计划，学校开展“健康生活向未来”（Healthy Lifestyle, Bright Future）为主题的活动，普及健康生活方式，假如你是校学生会主席李华，请就以上主题在学校英文报上发出一份英语倡议书。\n\n**内容包括：**\n1. 发出倡议的目的；\n2. 健康生活的建议（健康饮食、积极参加体育锻炼、充足睡眠等）；\n3. 发出倡议呼吁大家采取行动。\n\n**注意：**\n1. 词数 100 词，开头已给出，不计入总词数；\n2. 可以适当增加细节，以使行文连贯；\n3. 不得出现真实的人名、校名等相关信息。\n\n**Dear fellow students,**\n    It's widely known that healthy lifestyle is important. ____________________________________________\n\n**The Student's Union**",
+      "passage": "为响应国家卫健委提出的“体重管理年”计划，学校开展“健康生活向未来”（Healthy Lifestyle, Bright Future）为主题的活动，普及健康生活方式，假如你是校学生会主席李华，请就以上主题在学校英文报上发出一份英语倡议书。\n\n**内容包括：**\n1. 发出倡议的目的；\n2. 健康生活的建议（健康饮食、积极参加体育锻炼、充足睡眠等）；\n3. 发出倡议呼吁大家采取行动。\n\n**注意：**\n1. 词数 100 词，开头已给出，不计入总词数；\n2. 可以适当增加细节，以使行文连贯；\n3. 不得出现真实的人名、校名等相关信息。\n\n**Dear fellow students,**\n    It's widely known that healthy lifestyle is important. ____________________________________________\n\n**The Students' Union**",
       "handout": {
         "title": "2025历下七下期中英语倡议书《Healthy Lifestyle, Bright Future》写作指导与评分要点",
         "corePoints": [
@@ -4437,7 +4437,7 @@ window.JINAN_PAPERS.push({
         ],
         "tips": "写倡议书要兼顾“条理清晰”和“号召力”：主体建议段可以用简短有力的祈使句开头（First, eat well every day. / Second, do exercise often. / Third, get enough sleep.），再配一句具体做法或好处；结尾用 Let's take action right now! 呼吁行动，既朗朗上口又紧扣七下 Unit 3 Keep Fit 与 Unit 4 Eat Well 的核心单元词块！"
       },
-      "modelEssay": "Dear fellow students,\n\n    It's widely known that healthy lifestyle is important. To support the \"Weight Management Year\" plan and help everyone keep fit, our school is holding an activity called \"Healthy Lifestyle, Bright Future\". Here is some advice for all of us.\n    First, eat well every day. We should have more fresh vegetables, fruit and milk instead of fast food or sweet drinks. Second, do exercise often. Playing basketball, jogging or jumping rope for at least 30 minutes a day makes us strong and energetic. Third, get enough sleep. Going to bed early helps our bodies rest and keeps our minds clear in class.\n    Let's take action right now! Small healthy habits today will bring us a bright future.\n\nThe Student's Union",
+      "modelEssay": "Dear fellow students,\n\n    It's widely known that healthy lifestyle is important. To support the \"Weight Management Year\" plan and help everyone keep fit, our school is holding an activity called \"Healthy Lifestyle, Bright Future\". Here is some advice for all of us.\n    First, eat well every day. We should have more fresh vegetables, fruit and milk instead of fast food or sweet drinks. Second, do exercise often. Playing basketball, jogging or jumping rope for at least 30 minutes a day makes us strong and energetic. Third, get enough sleep. Going to bed early helps our bodies rest and keeps our minds clear in class.\n    Let's take action right now! Small healthy habits today will bring us a bright future.\n\nThe Students' Union",
       "translation": [
         {
           "para": 1,
@@ -4611,7 +4611,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "The Student's Union",
+          "en": "The Students' Union",
           "zh": "学生会",
           "words": []
         }
@@ -4671,7 +4671,7 @@ window.JINAN_PAPERS.push({
           "notes": [
             "题目明确给出了三个内容要点，尤其要点二括号里列出的健康饮食、体育锻炼、充足睡眠三项必须全部写到，并补上具体细节。",
             "倡议书面向全体同学，多用 we / our / Let's... 语气更有感染力，切勿写成生硬的命令口吻。",
-            "题目要求不得出现真实人名、校名，且落款已给出 The Student's Union，不要在结尾再重复署名 Li Hua。"
+            "题目要求不得出现真实人名、校名，且落款已给出 The Students' Union，不要在结尾再重复署名 Li Hua。"
           ]
         },
         "outline": [

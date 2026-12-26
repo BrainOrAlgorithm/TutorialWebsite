@@ -800,7 +800,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "C · Hidden Shapes and Character Features in Films",
       "passage": [
         "We can see circles, squares and triangles (三角形) everywhere in our daily life. Have you thought about their meanings in films? Much like colors, different shapes can show different features (特征) of characters in the scenes.",
-        "Circles represent (代表) things that are soft and natural. The round shape reminds us of things that appear in nature, like the sun, flowers, raindrops and so on. We can also connect circles with beautiful eyes, babies' round faces. All these things make us feel happy and warm. This is why so many cartoon characters' bodies — heroes, kids, good people — are round in shape, because circles represent goodness, happiness and friendliness.",
+        "Circles represent (代表) things that are soft and natural. The round shape reminds us of things that appear in nature, like the sun, flowers, raindrops and so on. We can also connect circles with beautiful eyes and babies' round faces. All these things make us feel happy and warm. This is why so many cartoon characters' bodies — heroes, kids, good people — are round in shape, because circles represent goodness, happiness and friendliness.",
         "Squares show things that are unnatural or man-made, or things that are boring or old-fashioned. In *Up* (《飞屋环游记》), Carl, an elderly man, has a square face and wears square glasses, while Russell, an 8-year-old boy with a round face, always wears round medals. These shapes show the characters' personalities. Carl is stubborn and lonely, while Russell is lovely and full of energy.",
         "The angriest shape is the triangle. Every kid who draws a monster with sharp teeth draws a row of triangles, don't they? That's because the shape represents fear, distrust and doubt in some way. Look at the bad guys in cartoons — they are all drawn with plenty of points and triangles, like Shengongbao in *Ne Zha*. And triangles are stable and don't easily fall down. In films, this feature makes bad people difficult to deal with.",
         "Not only in cartoons, but also in other kinds of films, different shapes are used for the same purpose. So, next time you see a film, try to find the hidden shapes and you will know what the characters are like."
@@ -1092,7 +1092,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "We can also connect circles with beautiful eyes, babies' round faces.",
+          "en": "We can also connect circles with beautiful eyes and babies' round faces.",
           "zh": "我们还会把圆形与美丽的眼睛、婴儿圆圆的脸庞联系起来。",
           "words": [
             {

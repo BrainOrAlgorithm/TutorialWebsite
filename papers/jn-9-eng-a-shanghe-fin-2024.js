@@ -841,12 +841,6 @@ window.JINAN_PAPERS.push({
         "\"I was sorry the moment I saw her ____29____ off the tree. But it was too late. All day long her mate flew about, and cried so ____30____ that he made my heart ache. I said nothing to the old couple, but one of their grandchildren told them about it. ____31____ the old couple never said a word to me, I knew that they were very sad. I could ____32____ look at them in the eye and tell them how ____33____ I was. They have been dead for many years, and so has the poor bird. But don't you see ____34____ that stone rebounded(反弹), and hit me? For fifty years I have still remembered it, though I have never spoken of it before. But if my story ____35____ you, I will be happy.\"",
         "The boys at once dropped the stones in their hands and the bird had no more trouble from them."
       ],
-      "passageZh": [
-        "一位老人正在给一群准备朝一只吵闹小鸟扔石头的男孩讲他自己的亲身经历。",
-        "“五十年前，我喜欢扔石头，因为没有其他男孩和我一起玩，所以我练得非常熟练。有一天，我去为一对老夫妇干活，他们对每个人都非常友善，甚至对鸟儿也是如此。而鸟儿似乎也很喜爱这对老夫妇。连续七年，一只鸟每年都会飞来在同一个地方筑巢。就在我去干活的那天，她和伴侣刚刚飞回来，老夫妇高兴地欢迎了它们。白天干活时，我想在她身上试试自己的绝活。突然，那只鸟飞到了我附近的一棵树上。我捡起一块趁手的石头，使出自己最精湛的技术扔了过去。石头击中了鸟儿的头部，她坠落身亡！",
-        "“看到她从树上掉下来的那一刻，我就后悔了。可一切为时已晚。一整天，她的伴侣在四周盘旋哀鸣，叫得那么凄惨，听得我心如刀绞。我没有对老夫妇提起这件事，但他们的一个孙子告诉了他们。虽然老夫妇从未对我说过一句责备的话，但我知道他们非常伤心。我再也无法直视他们的眼睛，告诉他们我有多么愧疚。如今老夫妇去世多年，那只可怜的小鸟也早已不在。可你们难道没看出来，当年那块石头是如何反弹回来击中了我自己吗？五十年来，我一直铭记在心，尽管此前从未向人说起过。但如果我的故事能阻止你们，我就会感到欣慰。”",
-        "男孩们立刻放下了手中的石头，那只小鸟再也没有受到他们的惊扰。"
-      ],
       "handout": {
         "title": "完形填空专题讲义 · 寓言成长记叙文“固定搭配 + 因果情绪线 + 隐喻点题”",
         "corePoints": [
@@ -1689,7 +1683,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题1分，满分5分。阅读对话，从每题A、B、C、D四个选项中，选出一个最佳答案完成对话。",
       "type": "mcq",
       "passage": "Alex: Hi, Kate! How was your weekend?\nKate: Awful. You know, Alex, I was busy taking after-school classes. ____36____\nAlex: Great. I went to the museum and had a lot of fun there. Have you ever been there before?\nKate: No, never. ____37____\nAlex: That sounds bad. I think you should relax yourself on weekends.\nKate: ____38____ Well, can you tell me something about the museum?\nAlex: It's hard to say... ____39____ I hope you can visit it some day.\nKate: Well, could you please go with me next Sunday morning?\nAlex: No problem. ____40____\nKate: OK. Let's meet at the subway station at eight o'clock.\nAlex: See you then.",
-      "passageZh": "亚历克斯：嗨，凯特！你周末过得怎么样？\n凯特：糟透了。你知道的，亚历克斯，我一直忙着上课外辅导班。你的周末怎么样呢？\n亚历克斯：棒极了。我去了博物馆，在那里玩得很开心。你以前去过那里吗？\n凯特：没有，从没去过。我周末总是很忙。\n亚历克斯：听起来真不好。我觉得你周末应该放松一下自己。\n凯特：我觉得你说得对。对了，你能给我讲讲那个博物馆的情况吗？\n亚历克斯：这很难三言两语说清……那里有太多值得看的东西。希望你改天能去参观一下。\n凯特：那下周日上午你能陪我一起去吗？\n亚历克斯：没问题。我们可以坐地铁去。\n凯特：好的。我们八点在地铁站碰面吧。\n亚历克斯：到时候见。",
       "handout": {
         "title": "补全对话专题讲义 · 周末博物馆邀约“上下句语境强关联法”",
         "corePoints": [
@@ -1919,6 +1912,120 @@ window.JINAN_PAPERS.push({
             "D": "我们可以坐地铁去。"
           }
         }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "en": "Alex: Hi, Kate! How was your weekend?",
+          "zh": "亚历克斯：嗨，凯特！你的周末过得怎么样？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Kate: Awful. You know, Alex, I was busy taking after-school classes. [[36|How about your weekend?]]",
+          "zh": "凯特：糟透了。你知道，亚历克斯，我当时忙着上课外班。你的周末怎么样？",
+          "words": [
+            {
+              "w": "awful",
+              "pos": "adj.",
+              "zh": "糟糕的"
+            },
+            {
+              "w": "be busy doing sth.",
+              "pos": "phr.",
+              "zh": "忙于做某事"
+            },
+            {
+              "w": "after-school",
+              "pos": "adj.",
+              "zh": "课后的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Alex: Great. I went to the museum and had a lot of fun there. Have you ever been there before?",
+          "zh": "亚历克斯：很棒。我去了博物馆，在那里玩得很开心。你以前去过那里吗？",
+          "words": [
+            {
+              "w": "have fun",
+              "pos": "phr.",
+              "zh": "玩得开心"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Kate: No, never. [[37|I'm always busy on weekends.]]",
+          "zh": "凯特：没有，从来没去过。我周末总是很忙。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Alex: That sounds bad. I think you should relax yourself on weekends.",
+          "zh": "亚历克斯：那听起来很糟糕。我认为你应该在周末放松一下自己。",
+          "words": [
+            {
+              "w": "relax",
+              "pos": "v.",
+              "zh": "放松"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Kate: [[38|I think you are right.]] Well, can you tell me something about the museum?",
+          "zh": "凯特：我觉得你说得对。嗯，你能给我讲讲这个博物馆吗？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Alex: It's hard to say... [[39|There is so much to see.]] I hope you can visit it some day.",
+          "zh": "亚历克斯：这很难说……那里有很多可看的东西。我希望有一天你能参观它。",
+          "words": [
+            {
+              "w": "some day",
+              "pos": "phr.",
+              "zh": "（将来）有一天"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Kate: Well, could you please go with me next Sunday morning?",
+          "zh": "凯特：嗯，下星期日上午你能和我一起去吗？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Alex: No problem. [[40|We can take the subway.]]",
+          "zh": "亚历克斯：没问题。我们可以坐地铁去。",
+          "words": [
+            {
+              "w": "subway",
+              "pos": "n.",
+              "zh": "地铁"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Kate: OK. Let's meet at the subway station at eight o'clock.",
+          "zh": "凯特：好的。我们八点在地铁站见面吧。",
+          "words": [
+            {
+              "w": "subway station",
+              "pos": "phr.",
+              "zh": "地铁站"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Alex: See you then.",
+          "zh": "亚历克斯：到时候见。",
+          "words": []
+        }
       ]
     },
     {
@@ -1932,18 +2039,9 @@ window.JINAN_PAPERS.push({
         "Silent for a few seconds, the teacher then answered, \"Well, it's a pretty hard and an easy question.\"",
         "\"Look that way, there is a lot of grass, why don't you walk there? Please don't walk backwards, just walk straight ahead. On your way, try to find a blade of beautiful grass and pick it up and then give it to me. But just one.\"",
         "The student said, \"Well, OK then…wait for me…\" and walked straight ahead to the grassy field. A few minutes later the student came back. The teacher asked, \"Well, I don't see a beautiful blade of grass in your hand.\"",
-        "The student said, \"On my way, I found quite a few beautiful blade of grass, but I thought that I would find a better one, so I didn't pick it. But I didn't realize that I was at the end of the field, and I hadn't picked any because you told me not to go back, so I did as you told.\"",
+        "The student said, \"On my way, I found quite a few beautiful blades of grass, but I thought that I would find a better one, so I didn't pick it. But I didn't realize that I was at the end of the field, and I hadn't picked any because you told me not to go back, so I did as you told.\"",
         "The teacher said, \"That's what will happen in real life.\"",
         "What is the meaning of this story? In the story, \"grass\" is the people around you, \"the beautiful blade of grass\" is the people that attract you and \"the grassy field\" is time. In looking for your soul (心灵) mate, please don't always compare and hope that there will be a better one. By doing that, you'll waste your lifetime, because \"Time never goes back.\""
-      ],
-      "passageZh": [
-        "从前，一位老师和他的学生躺在一大片草地旁的一棵大树下。突然，学生问老师：“老师，我想知道怎样才能找到自己的好朋友。您能帮帮我吗？”",
-        "沉默了几秒钟后，老师答道：“嗯，这既是个挺难的问题，也是个简单的问题。”",
-        "“朝那边看，有一大片草地，你何不走进去看看呢？请不要往回走，只管一直向前。在路上，试着寻找一棵漂亮的草，摘下来交给我。但只能摘一棵。”",
-        "学生说：“好吧，那您等我一会儿……”说完便径直走进了草地。几分钟后，学生回来了。老师问道：“咦，我怎么没看见你手里拿着漂亮的草呢？”",
-        "学生答道：“一路上，我看到了好几棵很漂亮的草，但总想着前面还会找到更好的一棵，所以就没摘。可我没意识到自己已经走到了草地尽头，而您叮嘱过不能回头，我就照您说的空手回来了。”",
-        "老师说：“这就是现实生活中会发生的事。”",
-        "这个故事有什么寓意呢？故事中，“草”代表你身边的人，“那棵漂亮的草”代表吸引你的人，而“草地”则象征着时间。在寻找知音挚友的过程中，请不要总是一味比较、寄希望于下一个会更好。那样做只会虚度一生，因为“时光一去不复返”。"
       ],
       "handout": {
         "title": "阅读理解 A 篇专题讲义 · 哲理寓言记叙文“象征义对应 + 寓意升华”",
@@ -2135,7 +2233,7 @@ window.JINAN_PAPERS.push({
             "A": "老师希望学生给他不止一棵漂亮的草。",
             "B": "学生回来时什么也没摘到。",
             "C": "在草地里找草时，学生可以往回走。",
-            "D": "学生没有照老师说的去做。"
+            "D": "学生没有像老师那样做。"
           }
         },
         {
@@ -2270,7 +2368,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "The student said, \"On my way, I found quite a few beautiful blade of grass, but I thought that I would find a better one, so I didn't pick it.",
+          "en": "The student said, \"On my way, I found quite a few beautiful blades of grass, but I thought that I would find a better one, so I didn't pick it.",
           "zh": "学生答道：“一路上，我看到了好几棵很漂亮的草，但我想我会找到一棵更好的，所以就没摘。",
           "words": [
             {
@@ -2350,23 +2448,16 @@ window.JINAN_PAPERS.push({
       "passageTitle": "B · Games From Your Childhood You Can Still Play",
       "passage": [
         "<b>Games From Your Childhood You Can Still Play</b>",
-        "<b>Hide-and-seek</b>\nHide-and-seek is a popular children's game in which at least two players play together. Everyone will gather at a central point in the beginning. One of them will be the seeker (寻找者). and the others will have to find a place to hide. When the time is up, the seeker will look around for the other players. The one who stays hidden the longest will be the winner.",
+        "<b>Hide-and-seek</b>\nHide-and-seek is a popular children's game in which at least two players play together. Everyone will gather at a central point in the beginning. One of them will be the seeker (寻找者), and the others will have to find a place to hide. When the time is up, the seeker will look around for the other players. The one who stays hidden the longest will be the winner.",
         "<b>Marble</b>\nA marble is a small ball often made of glass. These balls are in different sizes. They are often collected, both for nostalgia (怀旧) and for their beautiful colors. Players often use their fingers to \"shoot\" one marble to hit the competitor's marble and can get it if it is hit.",
         "<b>Rock paper scissors</b>\nRock paper scissors is a common hand game. Players form one of three shapes with a hand at the same time. These shapes are just like \"rock\", \"paper\" and \"scissors\". Normally, one player wins at the end by beating all players with the right shape.",
-        "<b>Beanbags</b>\nThrowing beanbags is a popular traditional Chinese game for kids in the 1980s. These traditional Chinese toys are usually handmade from parents or grandparents. The player will try to hit the other players with a beanbag. The one that is hit will lose the game."
-      ],
-      "passageZh": [
-        "如今依然可以玩的童年游戏",
-        "捉迷藏\n捉迷藏是一种深受喜爱的儿童游戏，至少需要两名玩家一起参与。游戏开始时，大家先聚集在一个中心点，其中一人担任寻找者，其他人则要找地方藏起来。时间一到，寻找者就开始四处搜寻其他玩家，藏得最久的人将成为获胜者。",
-        "打弹珠\n弹珠是一种通常由玻璃制成的小球，大小不一。人们常常收藏弹珠，既出于怀旧情结，也因为它们绚丽的色彩。玩的时候，玩家通常用手指“弹射”一颗弹珠去撞击对手的弹珠，若击中便可赢得对方的弹珠。",
-        "石头剪刀布\n石头剪刀布是一种常见的手部游戏。玩家们同时用手比出三种手势之一，这三种形状分别代表“石头”、“布”和“剪刀”。通常，通过出对克制手势击败所有对手的玩家最终获胜。",
-        "丢沙包\n丢沙包是二十世纪八十年代深受中国孩子喜爱的传统游戏。这些传统中国玩具通常由父母或祖父母手工缝制。玩家会试着用沙包去击中其他玩家，被击中的人就会输掉游戏。"
+        "<b>Beanbags</b>\nThrowing beanbags is a popular traditional Chinese game for kids in the 1980s. These traditional Chinese toys are usually handmade by parents or grandparents. The player will try to hit the other players with a beanbag. The one that is hit will lose the game."
       ],
       "handout": {
         "title": "阅读理解 B 篇专题讲义 · 分类说明文“小标题定位 + 图文匹配 + 细节排除”",
         "corePoints": [
           "扫读小标题速解计数与匹配题（第46、47题）：全文设 4 个清晰小标题——Hide-and-seek、Marble、Rock paper scissors、Beanbags（46 选 C）；第47题抓 Marble 描述 <b>small ball made of glass + use their fingers to 'shoot' one marble</b>，对应四图中伏地用手指弹击玻璃球的<b>图 B</b>（A 为石头剪刀布、C 为丢沙包、D 为捉迷藏类互动）。",
-          "警惕细节篡改与反义陷阱（第48题）：A 项把 <b>at least two</b>（至少两人）偷换为 only two；B 项把 <b>fingers</b>（手指）偷换为 feet（脚）；C 项把 <b>common</b>（常见）反义篡改为 unusual（不寻常）；D 项与 Beanbags 段 <b>handmade from parents or grandparents</b> 完全一致。",
+          "警惕细节篡改与反义陷阱（第48题）：A 项把 <b>at least two</b>（至少两人）偷换为 only two；B 项把 <b>fingers</b>（手指）偷换为 feet（脚）；C 项把 <b>common</b>（常见）反义篡改为 unusual（不寻常）；D 项与 Beanbags 段 <b>handmade by parents or grandparents</b> 完全一致。",
           "同义转换与跨段归纳（第49、50题）：第49题将 <b>stays hidden the longest</b>（藏得最久）同义转化为 <b>found the last</b>（最后被找到，选 D）；第50题结合两段关键词——Marble（use their <b>fingers</b>）与 Rock paper scissors（common <b>hand</b> game），锁定 D。"
         ],
         "vocabulary": [
@@ -2498,9 +2589,9 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "knowledgePoint": "细节正误辨析 · 核对限定词与身体部位",
           "keyPoint": "细节正误辨析 · 核对限定词与身体部位",
-          "analysis": "逐项比对原文：A 项错，捉迷藏是“**at least** two players”（至少两人），并非“只需要两人”；B 项错，打弹珠是用 **fingers**（手指）而非脚（feet）；C 项错，石头剪刀布是 **common**（常见）手部游戏而非 unusual（罕见）；D 项与 Beanbags 段“usually handmade from parents or grandparents”一致。故选 D。",
+          "analysis": "逐项比对原文：A 项错，捉迷藏是“**at least** two players”（至少两人），并非“只需要两人”；B 项错，打弹珠是用 **fingers**（手指）而非脚（feet）；C 项错，石头剪刀布是 **common**（常见）手部游戏而非 unusual（罕见）；D 项与 Beanbags 段“usually handmade by parents or grandparents”一致。故选 D。",
           "handout": {
-            "core": "handmade from parents or grandparents → D。",
+            "core": "handmade by parents or grandparents → D。",
             "trap": "A/B/C 均通过替换关键词（at least→only、fingers→feet、common→unusual）设置陷阱。",
             "vocab": [
               "at least 至少",
@@ -2630,7 +2721,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Everyone will gather at a central point in the beginning. One of them will be the seeker (寻找者). and the others will have to find a place to hide.",
+          "en": "Everyone will gather at a central point in the beginning. One of them will be the seeker (寻找者), and the others will have to find a place to hide.",
           "zh": "游戏开始时，大家先聚集在一个中心点，其中一人担任寻找者，其他人则要找地方藏起来。",
           "words": [
             {
@@ -2720,7 +2811,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "These traditional Chinese toys are usually handmade from parents or grandparents.",
+          "en": "These traditional Chinese toys are usually handmade by parents or grandparents.",
           "zh": "这些传统中国玩具通常由父母或祖父母手工制作。",
           "words": [
             {
@@ -2749,12 +2840,6 @@ window.JINAN_PAPERS.push({
         "The first secret of happiness is to enjoy the simple things in life. Too often, we spend so much time thinking about the future—for example, getting into college or getting a good job-that we fail to enjoy the present. You should enjoy life's simple pleasures, such as reading a good book, listening to your favorite music, or spending time with close friends. People who have several close friends often live happier and healthier lives.",
         "Another secret to living a happy life is to be active, and have hobbies where you forget your problems and time. Many people experience this dancing, or playing a sport, such as swimming. You can forget about your problems, and only think about the activity.",
         "Finally, many people find happiness in helping others. Studies show that people feel good when they spend their time helping others. If you want to feel happier, do good things for someone. You can help a friend with his or her studies, go shopping to buy food for an elderly person, or simply help out around the house by washing the dishes."
-      ],
-      "passageZh": [
-        "大多数人都想获得快乐，但很少有人知道如何寻找快乐。单靠金钱和成功并不能带来持久的幸福。古希腊思想家亚里士多德曾说：“幸福取决于我们自己。”换句话说，快乐是由我们自己创造的。以下有几条建议可以帮助你变得更快乐。",
-        "快乐的第一个秘诀是享受生活中的简单事物。我们常常把太多时间花在思考未来上——例如考上大学或找到好工作——以至于没能好好享受当下。你应该享受生活中的点滴乐趣，比如读一本好书、听喜爱的音乐，或是和亲密的朋友共度时光。拥有几位知心朋友的人往往生活得更快乐、更健康。",
-        "过上快乐生活的另一个秘诀是保持积极活跃，并培养能让你忘却烦恼与时间的爱好。许多人在跳舞或参加游泳等体育运动时都能体会到这种感受。你可以暂时抛开烦恼，全身心投入到活动之中。",
-        "最后，许多人在帮助他人中找到了快乐。研究表明，人们在花时间助人时会感到愉悦。如果你想感到更快乐，就为别人做些善事吧。你可以帮朋友辅导功课、去帮老人买菜购物，或者只是在家洗洗碗帮着分担家务。"
       ],
       "handout": {
         "title": "阅读理解 C 篇专题讲义 · 总分结构说明文“段首主题句速览法”",
@@ -3143,16 +3228,10 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "D · ChatGPT: Power and Concerns",
       "passage": [
-        "The company OpenAI introduced ChatGPT to the world. It is the latest type of AI chatboxes (聊天室). A chatbox is a computer program that uses AI (artificial intelligence) to simulate (模仿) conversations with users. Anyone can use ChatGPT for free now, so that the company can collect people's ideas on how to improve the <u><b>chatbot</b></u>.",
+        "The company OpenAI introduced ChatGPT to the world. It is the latest type of AI chatbots (聊天机器人). A chatbot is a computer program that uses AI (artificial intelligence) to simulate (模仿) conversations with users. Anyone can use ChatGPT for free now, so that the company can collect people's ideas on how to improve the <u><b>chatbot</b></u>.",
         "People have tested how ChatGPT works. Reporters found out that it was able to write articles with rightful opinions for newspapers. Teachers asked it to write answers to exam questions. ChatGPT could almost get full marks. Even programmers, people who write computer code, tried out ChatGPT. The chatbot is able to solve difficult coding problems and answer very quickly. It even wrote short poems to explain how the coding worked. in daily life, it helped a father come up with ideas of a birthday party for his son that includes the kid's two favorites, rabbits and basketball.",
-        "What's more, when people ask ChatGPT questions, it can find out mistakes. If it is asked what happened when Columbus arrived in America in 2023, older AIs might give a story. But ChatGPT can recognize that Columbus reached America in the 1400s. The chatbox can also refuse to answer questions that are not proper. Ask it for advice on stealing a car, for example. It will say that stealing a car is a serious crime (犯罪) and can have bad results. Instead, it gives advice such as \"taking the bus\".",
+        "What's more, when people ask ChatGPT questions, it can find out mistakes. If it is asked what happened when Columbus arrived in America in 2023, older AIs might give a story. But ChatGPT can recognize that Columbus reached America in the 1400s. The chatbot can also refuse to answer questions that are not proper. Ask it for advice on stealing a car, for example. It will say that stealing a car is a serious crime (犯罪) and can have bad results. Instead, it gives advice such as \"taking the bus\".",
         "ChatGPT might help people solve problems, but the AI is trained to use texts from the Internet. Often, the texts are used without being allowed by the writers of those texts. Some argue that technology doesn't respect people's work. Some argue that people will use the chatbot to copy others' work and sell it as their own. Elon Musk set up OpenAI in 2015, but left it in 2017. In 2022, he bought Twitter and then he pointed out that OpenAI could use the Twitter database (数据库) for training in the past, but not anymore for now. This AI technology is bad for the planet too. Training ChatGPT might make more than 284 tons of CO₂ and lead to climate change that will heat up the earth."
-      ],
-      "passageZh": [
-        "OpenAI 公司向全世界推出了 ChatGPT。它是最新型的人工智能聊天室（chatbox）。这种程序利用人工智能（AI）来模拟与用户的对话。目前任何人都可以免费使用 ChatGPT，以便该公司收集大家关于如何改进这一聊天机器人的想法。",
-        "人们已经测试了 ChatGPT 的工作能力。记者们发现，它能够为报纸撰写观点恰当的文章；老师们让它解答考试题目，ChatGPT 几乎能拿到满分；甚至连编写计算机代码的程序员也试用过 ChatGPT。这款聊天机器人能够快速解答高难度编程问题，甚至还能写短诗来解释代码的运行原理。在日常生活中，它还曾帮一位父亲为儿子构思生日派对方案，巧妙融合了孩子最喜欢的两种元素——兔子和篮球。",
-        "更重要的是，当人们向 ChatGPT 提问时，它还能识别其中的错误。如果问它“哥伦布在 2023 年抵达美洲后发生了什么”，早期的人工智能可能会编造一个故事，但 ChatGPT 能够识别出哥伦布是在 15 世纪抵达美洲的。它还会拒绝回答不恰当的问题。例如，向它询问如何偷车，它会指出偷车是严重犯罪行为并会带来恶果，转而给出“乘坐公交车”之类的建议。",
-        "ChatGPT 或许能帮人们解决问题，但这款人工智能是使用互联网上的文本训练而成的，而这些文本往往并未获得原作者的授权。有人认为这项技术不尊重他人的劳动成果；也有人担心人们会利用它抄袭他人作品并据为己有出售。埃隆·马斯克于 2015 年联合创立了 OpenAI，但于 2017 年离开。2022 年收购推特（Twitter）后，他指出 OpenAI 过去可以使用推特数据库进行训练，但现在不再允许。此外，这项人工智能技术对地球环境也不利：训练 ChatGPT 可能会产生超过 284 吨二氧化碳，引发气候变化并加剧地球变暖。"
       ],
       "handout": {
         "title": "阅读理解 D 篇专题讲义 · 科技前沿说明文“定义猜词 + 情境应用 + 分层结构图”",
@@ -3407,14 +3486,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "It is the latest type of AI chatboxes (聊天室).",
-          "zh": "它是最新型的人工智能聊天室（chatbox）。",
+          "en": "It is the latest type of AI chatbots (聊天机器人).",
+          "zh": "它是最新型的人工智能聊天机器人（chatbot）。",
           "words": []
         },
         {
           "para": 1,
-          "en": "A chatbox is a computer program that uses AI (artificial intelligence) to simulate (模仿) conversations with users.",
-          "zh": "聊天室（chatbox）是一种计算机程序，它利用人工智能（AI）来模拟与用户的对话。",
+          "en": "A chatbot is a computer program that uses AI (artificial intelligence) to simulate (模仿) conversations with users.",
+          "zh": "聊天机器人（chatbot）是一种计算机程序，它利用人工智能（AI）来模拟与用户的对话。",
           "words": [
             {
               "w": "artificial intelligence",
@@ -3502,8 +3581,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The chatbox can also refuse to answer questions that are not proper.",
-          "zh": "这个聊天室（chatbox）还能拒绝回答不恰当的问题。",
+          "en": "The chatbot can also refuse to answer questions that are not proper.",
+          "zh": "这个聊天机器人（chatbot）还能拒绝回答不恰当的问题。",
           "words": [
             {
               "w": "proper",
@@ -3591,12 +3670,6 @@ window.JINAN_PAPERS.push({
         "Later I was ____64____ hard-working student and, during summer or winter holidays, often stayed alone at university to have more time to study and do some research. I was always told by my parents, \"The holiday was ____65____ (important) than work and study.\" So I felt as if I had done something wrong if I took a holiday or did nothing during a holiday. After leaving university, I ____66____ (join) a company in Europe. My boss didn't seem to think it right for me to do like that. ____67____ I called him at home after office hours for business, he politely told me that he preferred talking about work with me in the office.",
         "Nowadays, Chinese take long ____68____ (weekend) and have paid holidays. My experience in China and Europe has helped me ____69____ (understand) that work is not my whole life and that a family is also very important.",
         "There is nothing wrong with either working hard or taking holidays, but we shouldn't have one instead of the ____70____. It is important to keep a balance between work and play."
-      ],
-      "passageZh": [
-        "在二十世纪七十年代我的童年时期，父母总是忙于工作和开会。他们每天早出晚归，我和姐姐、哥哥则被独自留给奶奶照看。我们只有在星期天和为数不多的假期里才能见到父母，因此非常想念他们。",
-        "后来，我成了一名勤奋刻苦的学生，寒暑假期间常常独自留在大学校园里，好腾出更多时间学习和做研究。父母总是告诉我：“假期不如工作和学习重要。”因此，如果我休假或在假期里什么都不做，就会觉得自己好像做错了事。大学毕业后，我加入了欧洲的一家公司，但我的老板似乎并不赞同我这种做法。当我下班后因公事往他家里打电话时，他礼貌地告诉我，他更愿意在办公室里和我谈工作。",
-        "如今，中国人有了长周末，也享有带薪假期。我在中国和欧洲的经历帮助我明白：工作并不是人生的全部，家庭同样至关重要。",
-        "努力工作或是休假放松本身都没有错，但我们不该厚此薄彼、顾此失彼。在工作与休闲之间保持平衡非常重要。"
       ],
       "handout": {
         "title": "阅读填空专题讲义 · 成长反思记叙文“被动语态 + 语境降级比较 + 固定搭配”",
@@ -3967,20 +4040,11 @@ window.JINAN_PAPERS.push({
       "passage": [
         "Recently, a very simple question became widely spread online: ____71____ A foreign girl living in China gave a very touching answer.",
         "Lanlan, whose real name is Negar Kordi, is from Canada. She came to China five years ago and is a student at Ningbo University. Now she has 120,000 fans on the Internet and the number is still growing. Lanlan loves China and Chinese. ____72____ And that's why she is so well accepted among Chinese net friends. The following is China in her eyes.",
-        "\"It is the easiest country in which to find a job. If you are not too lazy, it is really very simple to find a job in China. I believe there are more job chances here than that in any other country in the world.\"",
+        "\"It is the easiest country in which to find a job. If you are not too lazy, it is really very simple to find a job in China. I believe there are more job chances here than in any other country in the world.\"",
         "\"____73____ About 400 million Chinese are studying English. If they can speak good English in the future, China will have the greatest number of English speakers of any non-English speaking country.\"",
         "\"The speed of Chinese trains is fast. From Wuhan to Guangzhou, the train runs 1,000 kilometers for four hours and the ticket fare is only 460 yuan.\"",
         "\"Its public security (安全) is great. ____74____ I have travelled in many countries, and I think China is really very safe.\"",
-        "\"There are much more things China should be proud of. Some Chinese people often criticize (批评) China. At first, I believed that they didn't like China or loved Western countries. But later, I realized that they just set a very high standard for China. ____75____ China must be much better than other countries.\""
-      ],
-      "passageZh": [
-        "最近，一个非常朴素的问题在网上广为流传：中国应该以什么为傲？一位生活在中国的外国女孩给出了一个十分动人的回答。",
-        "兰兰的真名是内加尔·科尔迪，来自加拿大。她五年前来到中国，现就读于宁波大学。如今她在网上拥有十二万名粉丝，而且这一数字仍在增长。兰兰热爱中国和中国人。她相信中国将来会成为世界上最强大的国家。而这也正是她深受中国网友喜爱的原因。以下是她眼中的中国。",
-        "“中国是最容易找到工作的国家。只要你不太懒，在中国找份工作真的非常简单。我相信这里的工作机会比世界上任何其他国家都要多。”",
-        "“中国人的外语水平令人惊叹。大约有四亿中国人正在学习英语。如果他们将来都能说一口流利的英语，中国将成为所有非英语母语国家中英语使用者最多的国家。”",
-        "“中国火车的速度非常快。从武汉到广州，列车行驶一千公里只需四个小时，而票价仅需四百六十元。”",
-        "“中国的公共安全非常出色。这个拥有十四亿人口的国家让我感到安心。我去过许多国家旅游，我觉得中国真的非常安全。”",
-        "“中国值得骄傲的地方还有很多。一些中国人常常批评中国。起初，我以为他们不喜欢中国或更偏爱西方国家。但后来我意识到，他们只是对中国提出了极高的标准。他们认为，中国仅仅做到世界第一还不够。中国必须比其他国家优秀得多。”"
+        "\"There are many more things China should be proud of. Some Chinese people often criticize (批评) China. At first, I believed that they didn't like China or loved Western countries. But later, I realized that they just set a very high standard for China. ____75____ China must be much better than other countries.\""
       ],
       "sharedOptions": [
         {
@@ -4076,7 +4140,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "knowledgePoint": "七选五 · 冒号引出疑问句与后文同义复现（take pride in ↔ be proud of）",
           "keyPoint": "七选五 · 冒号引出疑问句与后文同义复现（take pride in ↔ be proud of）",
-          "analysis": "空前提示“一个非常简单的问题在网上广为流传：”，说明空处应为一个问句（候选 C、E）；结合后文通篇列举中国就业、外语、高铁、治安等优势以及末段首句“There are much more things China should **be proud of**.”，可知该问题是“中国应该以什么为傲？”。**take pride in** 与 **be proud of** 为高频同义短语。故选 C。",
+          "analysis": "空前提示“一个非常简单的问题在网上广为流传：”，说明空处应为一个问句（候选 C、E）；结合后文通篇列举中国就业、外语、高铁、治安等优势以及末段首句“There are many more things China should **be proud of**.”，可知该问题是“中国应该以什么为傲？”。**take pride in** 与 **be proud of** 为高频同义短语。故选 C。",
           "handout": {
             "core": "a simple question（疑问句）+ 呼应末段 be proud of → take pride in（C）。",
             "trap": "E 项虽为问句，但“如何学好英语”与全篇赞叹中国成就的主题不符。"
@@ -4354,7 +4418,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "I believe there are more job chances here than that in any other country in the world.\"",
+          "en": "I believe there are more job chances here than in any other country in the world.\"",
           "zh": "我相信这里的工作机会比世界上任何其他国家都要多。”",
           "words": [
             {
@@ -4426,7 +4490,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "\"There are much more things China should be proud of.",
+          "en": "\"There are many more things China should be proud of.",
           "zh": "“中国值得骄傲的地方还有很多。",
           "words": []
         },

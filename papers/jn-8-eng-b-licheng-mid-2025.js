@@ -1660,7 +1660,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "C",
-              "text": "Walking backward use less energy than walking forward."
+              "text": "Walking backward uses less energy than walking forward."
             },
             {
               "key": "D",
@@ -2748,7 +2748,7 @@ window.JINAN_PAPERS.push({
         "A: Terrible! I always feel upset.",
         "B: Oh, that's too bad. ___46___",
         "A: My parents always ask me to study hard before exams. However, ___47___",
-        "B: Don't worry. Why don't you log on the microblog to share your feelings with others?",
+        "B: Don't worry. Why don't you log on to the microblog to share your feelings with others?",
         "A: Really? ___48___",
         "B: Yes, I think so. It's very popular now. Many people can give you advice and it may make you feel better.",
         "A: But my mom doesn't let me use the Internet. ___49___",
@@ -2819,7 +2819,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "B: Don't worry. Why don't you log on the microblog to share your feelings with others?",
+          "en": "B: Don't worry. Why don't you log on to the microblog to share your feelings with others?",
           "zh": "B：别担心。你为什么不登录微博和别人分享一下你的感受呢？",
           "words": [
             {

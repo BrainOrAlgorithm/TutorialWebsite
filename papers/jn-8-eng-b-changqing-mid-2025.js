@@ -1444,7 +1444,7 @@ window.JINAN_PAPERS.push({
       "questions": [
         {
           "id": "36",
-          "stem": "What is the purpose of new AI tool?",
+          "stem": "What is the purpose of the new AI tool?",
           "options": [
             {
               "key": "A",

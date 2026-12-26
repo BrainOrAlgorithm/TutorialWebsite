@@ -897,7 +897,6 @@ window.JINAN_PAPERS.push({
       "title": "二、补全对话 · 七选五（新同学打听校园活动安排）",
       "subtitle": "共5小题，每小题1分，满分5分。阅读对话，从方框中选择最佳选项完成对话，有两个多余选项。",
       "type": "gap75",
-      "passageZh": "A：早上好，爱丽丝！\nB：早安，彼得。我是新来的。我可以问你几个问题吗？\nA：当然可以，爱丽丝。\nB：学校篮球赛是什么时候？\nA：哦，通常在九月。\nB：学校郊游是什么时候？\nA：在十月十二日和十三日。\nB：哇！十月是旅行的好月份。\nA：你说得对。我们在十月还有一次图书特卖会。\nB：真的吗？在哪里举行？\nA：在学校图书馆里。\nB：太棒了！谢谢你告诉我。",
       "translation": [
         {
           "para": 1,
@@ -1178,7 +1177,6 @@ window.JINAN_PAPERS.push({
       "title": "三、完形填空（旧铅笔盒背后的爱心攒钱故事）",
       "subtitle": "共10小题，每小题1分，满分10分。阅读短文，从每题 A、B、C、D 四个选项中，选出一个能填入文章中相应空白处的最佳答案。",
       "type": "cloze",
-      "passageZh": "大卫正看着他的新运动鞋。这是他这学期得到的第三双鞋了。第一双是红色的，第二双是蓝色的，现在他有了黑色的鞋子。“下次我想要白色的，”大卫心想。\n大卫的父母非常忙碌，没有多少时间陪伴大卫。他们对此感到愧疚，所以给他买了很多他想要的东西。接着，大卫看到了同学弗兰克的铅笔盒。弗兰克的父母工作很好，家境富裕。为什么弗兰克还在用一个旧铅笔盒呢？大卫不明白。\n“嘿，弗兰克，”大卫说，“你为什么不买个新铅笔盒呢？这个太旧了。”\n“嗯，这个还挺好用的，”弗兰克说，“而且我正在攒钱。”\n“为了什么攒钱？”大卫问。\n“我今年想攒 200 美元，用来帮助乡村里的一些孩子。”弗兰克说。\n大卫非常惊讶。弗兰克正在做一件非常了不起的事。接着他开始思考：自己真的需要那么多新鞋、新衣服和玩具吗？",
       "translation": [
         {
           "para": 1,
@@ -1836,7 +1834,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
       "type": "mcq",
       "visualId": "eng7a_sz_fin_2024_read_a",
-      "passageZh": "一月对玲玲来说是个忙碌的月份。我们来看看她的日程安排吧。\n• 1 月 1 日（元旦）：上午和爸爸、妈妈、妹妹/姐姐一起去祖父母家，举行新年聚会。\n• 1 月 5 日：在学校礼堂庆祝学校 60 周年校庆。\n• 1 月 10 日：下午去给表弟大东买一张 CD，本周四是他 12 岁生日。\n• 1 月 14 日：和好朋友梅梅一起去看一部关于历史的电影，然后在餐馆吃午饭。\n• 1 月 28 日：我的寒假开始了！\n• 1 月 31 日：一整天都在家帮妈妈打扫房子，迎接即将到来的春节。",
       "translation": [
         {
           "para": 1,
@@ -2206,7 +2203,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
       "type": "mcq",
       "visualId": "eng7a_sz_fin_2024_read_b",
-      "passageZh": "【新华书店 Xinhua Bookshop】\n地址：解放路 885 号\n营业时间：周一至周五 上午 8:00—下午 5:00；周六至周日 上午 9:00—下午 6:00\n促销活动：周六和周日买书可免费获赠一本笔记本。\n\n【高超食品店 Gaochao Food Shop】\n地址：山师路 184 号\n营业时间：周二至周五 上午 9:00—晚上 7:00；周六 上午 10:00—晚上 9:00\n附注：您可以致电或发送电子邮件订购食物。\n促销活动：周二和周六到店就餐可免费享用冰淇淋。\n\n【谢女士服装店 Ms. Xie's Clothes Shop】\n地址：光明路 18 号\n营业时间：周一至周五 上午 10:00—下午 5:00；周六至周日 上午 10:00—晚上 10:00\n促销活动：周五和周六服装特价促销；一次买两条裙子免费送一顶帽子。",
       "translation": [
         {
           "para": 1,
@@ -2330,7 +2326,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "41",
           "num": 41,
-          "stem": "When does the three shops all have sales promotion?",
+          "stem": "When do the three shops all have sales promotion?",
           "stemZh": "这三家商店什么时候都有促销活动？",
           "options": [
             {
@@ -2557,7 +2553,6 @@ window.JINAN_PAPERS.push({
       "title": "四、阅读理解 · C篇（校园体育之星尼克的运动与一周健康食谱）",
       "subtitle": "共5小题，每小题2分，满分10分。阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
       "type": "mcq",
-      "passageZh": "你好，我是尼克·史密斯。我是我们学校的体育之星。我喜欢打篮球和打乒乓球。我有三个篮球和两只乒乓球拍。我通常在上学日的课后和杰克打篮球，我们在同一所学校上学。至于乒乓球，我只在周六和爸爸打，对我来说很简单。因为我每天都做运动，妈妈说我需要吃得好。下面是我这周的菜单：\n• 7:00 a.m.：两个鸡蛋、一些面包和牛奶、一个苹果或一根香蕉\n• 10:00 a.m.：一个橙子\n• 11:30 a.m.：米饭或面条、鸡肉、蔬菜沙拉、西红柿鸡蛋汤\n• 2:30 p.m.：▲\n• 6:30 p.m.：米饭或面包、一根胡萝卜、鸡肉\n• 9:00 p.m.：牛奶",
       "translation": [
         {
           "para": 1,
@@ -2908,7 +2903,6 @@ window.JINAN_PAPERS.push({
       "title": "四、阅读理解 · D篇（温暖的“早餐俱乐部”改变内向学生尼古拉斯）",
       "subtitle": "共5小题，每小题2分，满分10分。阅读下列短文，从每题所给的 A、B、C、D 四个选项中选出最佳选项。",
       "type": "mcq",
-      "passageZh": "“你们早饭通常吃什么？”我问学生们，听到的回答却是：\n“我从不吃早饭。”\n“我没时间吃。”\n“我吃点面包就匆忙赶去学校。”\n有时我自己也不吃早饭，或者只买一杯咖啡，所以我想为自己和学生们做点什么。我创建了“早餐俱乐部”。我的想法是每天和一名学生一起吃早餐，并更多地了解他们。当我把新想法告诉全班时，大家都非常兴奋，纷纷讨论带什么食物来学校，以及谁会收到第一张邀请函。\n第二天，我把一张邀请函放在了尼古拉斯的课桌上。他经常迟到，觉得功课很吃力。当大多数同学开心地彼此交谈时，他总是独自一人，也不怎么笑。但当尼古拉斯看到邀请函时，脸上露出了灿烂的笑容。第二天早上，他是第一个到校的学生。我们坐在我的办公桌旁，一起吃了一顿面包和果汁。我了解到他养了两只狗，喜欢运动，周末还和爸爸一起踢足球。我们俩都很享受这顿早餐。第二天，我又把邀请函放到了另一张新课桌上。随着学生们轮流与我共进早餐，我看到了许多好处：没有人上学迟到了，大家学习更努力了，也更乐意和我以及其他老师交流了。",
       "translation": [
         {
           "para": 1,
@@ -2996,7 +2990,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "He is often late and find it difficult to do his schoolwork.",
+          "en": "He is often late and finds it difficult to do his schoolwork.",
           "zh": "他经常迟到，觉得完成功课很困难。",
           "words": [
             {
@@ -3322,7 +3316,7 @@ window.JINAN_PAPERS.push({
       "passage": [
         "“What do you usually have for breakfast?” I ask my students and hear the answers:\n“I never eat breakfast.”\n“I don't get time to eat.”\n“I eat some bread and hurry to school.”",
         "Sometimes I don't have my breakfast or just get a coffee, so I want to do something for myself and my students. I set up (创建) the Breakfast Club. My idea is to have breakfast with a student every day and know more about them. When I tell my class about my new idea, they are excited. They talk about what food to bring to school and who will get the first invitation (邀请).",
-        "The next day, I put an invitation on Nicholas's desk. He is often late and find it difficult to do his schoolwork. When most of my students talk happily with each other, he is always alone (独自一人). He doesn't smile a lot. But when Nicholas sees the invitation, there is a big smile on his face. The next morning, he is my first student to get to school. We sit at my desk and eat a meal of bread and juice. I learn that he has two dogs and he likes sports. He plays soccer with his father on weekends. We both enjoy the breakfast. The next day, I put an invitation on a new desk. I see many <u>benefits</u> as my students have their turn to eat breakfast with me. No one is late for school; they work harder in school; they are happy to talk with me and other teachers."
+        "The next day, I put an invitation on Nicholas's desk. He is often late and finds it difficult to do his schoolwork. When most of my students talk happily with each other, he is always alone (独自一人). He doesn't smile a lot. But when Nicholas sees the invitation, there is a big smile on his face. The next morning, he is my first student to get to school. We sit at my desk and eat a meal of bread and juice. I learn that he has two dogs and he likes sports. He plays soccer with his father on weekends. We both enjoy the breakfast. The next day, I put an invitation on a new desk. I see many <u>benefits</u> as my students have their turn to eat breakfast with me. No one is late for school; they work harder in school; they are happy to talk with me and other teachers."
       ]
     },
     {
@@ -3330,7 +3324,6 @@ window.JINAN_PAPERS.push({
       "title": "五、阅读还原 · 五选五（索菲亚与爸爸网上买毛衣送妈妈）",
       "subtitle": "共5小题，每小题2分，满分10分。根据短文内容，从短文后的选项中选出能填入空白处的最佳选项。",
       "type": "gap75",
-      "passageZh": "今天是 19 号星期五。妈妈的生日在下周三。索菲亚想给妈妈买一件毛衣作为生日礼物。这几天非常冷，索菲亚不想出门购物。\n索菲亚的爸爸知道她想要什么，于是告诉她可以帮她网购。索菲亚非常开心，因为不用出门就能买到毛衣。\n索菲亚的爸爸有一台电脑。这是索菲亚第一次在网上买衣服，所以爸爸帮她操作。网上有很多毛衣。\n“索菲亚，你想要什么颜色？”爸爸问。\n“红色是妈妈最喜欢的颜色。”索菲亚回答。\n爸爸和索菲亚挑选了一件漂亮的红毛衣并把它放进购物车。\n“它多少钱？”索菲亚想起了价格。\n“我看看，”爸爸说，“哦，现在正在打折！只要 100 元！”\n“哇，太棒了！爸爸，咱们买下它吧！”\n“好的，三天后你就能收到这件毛衣了。”\n“网购真是既简单又有趣！”索菲亚自言自语道。",
       "translation": [
         {
           "para": 1,
@@ -3430,7 +3423,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Father and Sophia choose a nice red sweater and puts it into the shopping cart (购物车).",
+          "en": "Father and Sophia choose a nice red sweater and put it into the shopping cart (购物车).",
           "zh": "爸爸和索菲亚选了一件漂亮的红毛衣并把它放进购物车。",
           "words": [
             {
@@ -3619,7 +3612,7 @@ window.JINAN_PAPERS.push({
           }
         }
       ],
-      "passage": "Today is Friday, the 19th. ____56____ Sophia wants to buy a sweater for her mother as her birthday present. It's very cold these days. Sophia doesn't want to go out for shopping.\nSophia's father knows what Sophia wants, so he tells Sophia that he can help her shop online. Sophia is very happy because she doesn't need to go out to buy the sweater.\n____57____ It's Sophia's first time to buy clothes online, so her father helps her. There are many sweaters online.\n“____58____” Father asks.\n“Red is Mom's favorite color,” Sophia answers.\nFather and Sophia choose a nice red sweater and puts it into the shopping cart (购物车).\n“____59____” Sophia thinks of the price.\n“Let me see,” says Father, “Oh, it's on sale now! It's only 100 yuan!”\n“Wow, that's great! Let's take it, Dad!”\n“OK. And after three days, you can get the sweater.”\n“____60____” Sophia says to herself.",
+      "passage": "Today is Friday, the 19th. ____56____ Sophia wants to buy a sweater for her mother as her birthday present. It's very cold these days. Sophia doesn't want to go out for shopping.\nSophia's father knows what Sophia wants, so he tells Sophia that he can help her shop online. Sophia is very happy because she doesn't need to go out to buy the sweater.\n____57____ It's Sophia's first time to buy clothes online, so her father helps her. There are many sweaters online.\n“____58____” Father asks.\n“Red is Mom's favorite color,” Sophia answers.\nFather and Sophia choose a nice red sweater and put it into the shopping cart (购物车).\n“____59____” Sophia thinks of the price.\n“Let me see,” says Father, “Oh, it's on sale now! It's only 100 yuan!”\n“Wow, that's great! Let's take it, Dad!”\n“OK. And after three days, you can get the sweater.”\n“____60____” Sophia says to herself.",
       "sharedOptions": [
         {
           "key": "A",
@@ -3949,7 +3942,6 @@ window.JINAN_PAPERS.push({
       "title": "六、语言运用 ·（二）阅读对话填空（66–70 题）",
       "subtitle": "共5小题，每小题1分，满分5分。阅读对话，根据对话内容完成句子。每空一词。",
       "type": "fill",
-      "passageZh": "A（约翰）：嗨，汤姆！咱们玩电脑游戏吧。\nB（汤姆）：听起来很有趣，约翰。你的电脑在哪里？\nA：我没有电脑。你有一台吗？\nB：不，我没有。但我有一个排球，咱们打排球吧。\nA：哦！排球对我来说不容易。\nB：那好吧，咱们打乒乓球。我有一个乒乓球。\nA：那很有趣。它在哪里？\nB：在沙发上。你有乒乓球拍吗？\nA：不，我没有。但我哥哥/弟弟吉姆有乒乓球拍。",
       "translation": [
         {
           "para": 1,
@@ -4287,7 +4279,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题1分，满分5分。阅读下面卡片正反面的信息，请根据卡片面上的内容完成句子。每空一词。",
       "type": "fill",
       "visualId": "eng7a_sz_fin_2024_bus_card",
-      "passageZh": "【正面 Side A · 编号 No. 293083】\n学生公交卡（Student Bus Card）\n姓名：Lilian | 有效期自：2024年4月1日 | 至：2024年6月30日 | 价格：20英镑（£20）\n学院：奇切斯特大学（University of Chichester）\n提示：仅限在英国（the UK）的 Stagecoach、Season、Goldrider 和 Busabout 公交公司使用方可生效。\n\n【反面 Side B · 编号 No. 293083】\n感谢您乘坐 Stagecoach 公交出行。如拾获本卡，请归还任意一位 Stagecoach 司机。",
       "translation": [
         {
           "para": 1,
@@ -4641,7 +4632,6 @@ window.JINAN_PAPERS.push({
       "title": "六、语言运用 ·（四）阅读短文填空（76–85 题：五班最受欢迎老师投票结果）",
       "subtitle": "共10小题，每小题1分，满分10分。阅读下面短文，在空白处填入一个适当的单词或括号内单词的正确形式。",
       "type": "fill",
-      "passageZh": "五班举行了一次投票，看看谁是他们最喜欢的老师。以下是投票结果：\n第一名——体育老师雅各布：雅各布很酷，经常和同学们一起玩各种运动。他每周给学生上两节体育课，但学生们希望每天都能上体育课。\n第二名——英语老师玛丽亚：玛丽亚希望所有学生都能学好英语。她经常要求学生努力学习，因为英语是一门有用的学科。每天上午的第四节课总是英语课。玛丽亚总是在课前和学生一起唱一首英文歌，那真的很有趣。\n第三名——地理老师史密斯先生：史密斯先生喜欢读书和旅行。每个假期他都会去一个新地方，见识非常广博。学生们很喜欢周一和周三的地理课。“我们喜欢在课堂上听他讲故事，我觉得他无所不知。上他的课对我来说很放松，我想成为像他一样的老师。”一名男生说道。",
       "translation": [
         {
           "para": 1,

@@ -1257,7 +1257,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "细节理解 · 定位方位线索（looks down the bed → Under the bed）",
-          "analysis": "定位第 4、5 段：托尼先排除了“not on the desk”和“not on the bed”，随后“Then he looks down the bed and finds the gift.”（接着他往床底下看，找到了礼物），即在床底下（Under the bed）。故选 C。",
+          "analysis": "定位第 4、5 段：托尼先排除了“not on the desk”和“not on the bed”，随后“Then he looks under the bed and finds the gift.”（接着他往床底下看，找到了礼物），即在床底下（Under the bed）。故选 C。",
           "handout": {
             "core": "not on the desk / not on the bed → looks down the bed and finds it → Under the bed（选 C）。",
             "trap": "床上（On the bed）放的是装卡片的盒子，真正的礼物在床底下。",
@@ -1315,7 +1315,7 @@ window.JINAN_PAPERS.push({
         "Tony runs to his room. On his bed he sees a box. He thinks, \"What's in the box?\" He opens it. There is nothing(没有什么) but a card in it!",
         "Tony takes it out and reads, \"Dear Tony, I'm your gift. My 1st letter(字母) is in 'way', but not in 'bay'. My 2nd letter is in 'cake', but not in 'coke'. My 3rd letter is in 'take', but not in 'lake'. My 5th letter is in 'have', but not in 'cave'. What am I?\"",
         "Tony thinks and then he smiles, \"Aha, I know what it is. But where is it?\" Tony looks for it in his room. \"Oh! It's not on the desk. Hmm...It's not on the bed.\"",
-        "Then he looks down the bed and finds the gift. \"Oh! Here it is! Thank you, mom and dad.\" Tony says happily."
+        "Then he looks under the bed and finds the gift. \"Oh! Here it is! Thank you, mom and dad.\" Tony says happily."
       ],
       "translation": [
         {
@@ -1519,7 +1519,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Then he looks down the bed and finds the gift.",
+          "en": "Then he looks under the bed and finds the gift.",
           "zh": "接着他往床底下看去，找到了礼物。",
           "words": []
         },
@@ -1772,9 +1772,9 @@ window.JINAN_PAPERS.push({
       ],
       "passage": [
         "Autumn is a good season to do sports, because the weather is nice. But you should be careful about your body. Your body works more slowly, so you shouldn't do lots of sports. Here are some suggestions(建议).",
-        "Drink water. It is often very dry(干燥的) in autumn and your body loses water easily. So it is good to drink 500 ml of water two hours before you exercise. But be careful you cannot drink water after you finish your exercise. Just do it about 15 minutes after that.",
+        "Drink water. It is often very dry(干燥的) in autumn and your body loses water easily. So it is good to drink 500 ml of water two hours before you exercise. But be careful: you cannot drink water after you finish your exercise. Just do it about 15 minutes after that.",
         "Warm up your body. Before you do any sports, remember to do some warming-up(热身) activities such as walking or morning exercises to get your body ready for the sport.",
-        "Have outdoor activities. It is cool outside and the air is much better. So outdoor activities like climbing hills, riding bikes and running or jogging are much fun. These can help you lose more fat(脂肪), get you relaxed(放松的) and help you work well.",
+        "Have outdoor activities. It is cool outside and the air is much better. So outdoor activities like climbing hills, riding bikes and running or jogging are great fun. These can help you lose more fat(脂肪), get you relaxed(放松的) and help you work well.",
         "Do not eat too much after the sport. If you eat too much food, it is better not to do any sports. You can have some fruit or vegetables if you really want to eat something."
       ],
       "translation": [
@@ -1881,7 +1881,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "But be careful you cannot drink water after you finish your exercise.",
+          "en": "But be careful: you cannot drink water after you finish your exercise.",
           "zh": "但要小心，运动结束后你不能喝水。",
           "words": [
             {
@@ -1952,7 +1952,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "So outdoor activities like climbing hills, riding bikes and running or jogging are much fun.",
+          "en": "So outdoor activities like climbing hills, riding bikes and running or jogging are great fun.",
           "zh": "因此爬山、骑自行车、跑步或慢跑等户外活动都很有乐趣。",
           "words": [
             {

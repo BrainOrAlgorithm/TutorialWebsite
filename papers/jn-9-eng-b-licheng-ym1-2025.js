@@ -33,9 +33,9 @@ window.JINAN_PAPERS.push({
       "passage": [
         "Do you like watching movies? If your answer is yes, here are some movies for you to enjoy in cinemas after a long week's learning at school.",
         "**Paddington in Peru** — Comedy, cartoon, family\nEnglish / 106 minutes\nTicket: 40.9 yuan (Wanda Cinema), 45 yuan (CGV Cinema)\nIn the movie, the kind and polite bear begins his new journey in Peru. It is a fun movie for the whole family to enjoy and will surely make you happy and feel warm.",
-        "**Mufasa· The Lion King** — Action, drama, musical\nEnglish / 119 minutes\nTicket: 40.9 yuan (Wanda Cinema), 39.9 yuan (Hollywood Cinema)\nThe story happens before the events of the \"Lion King\" (1994). It shows how Mufasa becomes the king after overcoming different kinds of challenges. It's very exciting.",
+        "**Mufasa: The Lion King** — Action, drama, musical\nEnglish / 119 minutes\nTicket: 40.9 yuan (Wanda Cinema), 39.9 yuan (Hollywood Cinema)\nThe story happens before the events of the \"Lion King\" (1994). It shows how Mufasa becomes the king after overcoming different kinds of challenges. It's very exciting.",
         "**Big World** — Family, drama\nChinese / 131 minutes\nTicket: 37.9 yuan (Oscar Cinema), 53 yuan (CGV IMAX Cinema)\nIt tells the story of a young man with a serious health problem. He works hard to realize his college dream. People can feel the power of love from it.",
-        "**Detective Conan 7** — Mystery, thriller\nJapanese / 107 minutes\nTicket: 39.9 yuan (Hollywood Cinema), 50 yuan (CGV IMAX Cinema)\nIn the movie, Conan and his friend race against the time to solve the mystery hidden in the ancient city. If you are a fan of Conan, never miss it!"
+        "**Detective Conan 7** — Mystery, thriller\nJapanese / 107 minutes\nTicket: 39.9 yuan (Hollywood Cinema), 50 yuan (CGV IMAX Cinema)\nIn the movie, Conan and his friend race against time to solve the mystery hidden in the ancient city. If you are a fan of Conan, never miss it!"
       ],
       "questions": [
         {
@@ -62,7 +62,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "细节定位 · 信息归类与去重计数",
-          "analysis": "逐栏核对四部电影的语言信息：《Paddington in Peru》为 **English**，《Mufasa· The Lion King》为 **English**，《Big World》为 **Chinese**，《Detective Conan 7》为 **Japanese**。合并重复的 English 后，共提及英语、汉语、日语 **3 种**语言。官方答案：C。",
+          "analysis": "逐栏核对四部电影的语言信息：《Paddington in Peru》为 **English**，《Mufasa: The Lion King》为 **English**，《Big World》为 **Chinese**，《Detective Conan 7》为 **Japanese**。合并重复的 English 后，共提及英语、汉语、日语 **3 种**语言。官方答案：C。",
           "handout": {
             "core": "English（两部）+ Chinese + Japanese = 3 种语言 → C（Three）。",
             "trap": "切勿数成“四部电影就是四种语言”，前两部都是 English，必须去重！",
@@ -89,7 +89,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "B",
-              "text": "Mufasa· The Lion King"
+              "text": "Mufasa: The Lion King"
             },
             {
               "key": "C",
@@ -172,7 +172,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "B",
-              "text": "Mufasa· The Lion King first came out in 1994 in China."
+              "text": "Mufasa: The Lion King first came out in 1994 in China."
             },
             {
               "key": "C",
@@ -186,7 +186,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "细节辨析 · 逐项比对排除法",
-          "analysis": "逐项核对原文：① A 错：《Paddington in Peru》片长 106 分钟，最短而非最长（最长为《Big World》131 分钟）；② B 错：原文说《Mufasa· The Lion King》的故事发生在 1994 年版《狮子王》事件之前，并非该片 1994 年在中国上映；③ C 错：《Big World》男主角有严重健康问题（with a serious health problem），并非 very healthy；④ D 对：《Detective Conan 7》票价明确写有 **39.9 yuan (Hollywood Cinema)**，可见可在好莱坞影院观看。官方答案：D。",
+          "analysis": "逐项核对原文：① A 错：《Paddington in Peru》片长 106 分钟，最短而非最长（最长为《Big World》131 分钟）；② B 错：原文说《Mufasa: The Lion King》的故事发生在 1994 年版《狮子王》事件之前，并非该片 1994 年在中国上映；③ C 错：《Big World》男主角有严重健康问题（with a serious health problem），并非 very healthy；④ D 对：《Detective Conan 7》票价明确写有 **39.9 yuan (Hollywood Cinema)**，可见可在好莱坞影院观看。官方答案：D。",
           "handout": {
             "core": "Detective Conan 7 → Ticket: 39.9 yuan (Hollywood Cinema) → D 项完全属实。",
             "trap": "B 项将“前传背景（1994 年《狮子王》之前）”偷换为“1994 年在中国首映”，审题务必看清 before the events of。",
@@ -355,7 +355,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Mufasa· The Lion King — Action, drama, musical",
+          "en": "Mufasa: The Lion King — Action, drama, musical",
           "zh": "《木法沙：狮子王》—— 动作、剧情、音乐剧",
           "words": [
             {
@@ -526,7 +526,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "In the movie, Conan and his friend race against the time to solve the mystery hidden in the ancient city.",
+          "en": "In the movie, Conan and his friend race against time to solve the mystery hidden in the ancient city.",
           "zh": "在电影中，柯南和他的朋友争分夺秒，解开隐藏在古城里的谜团。",
           "words": [
             {
@@ -2749,7 +2749,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-dialogue",
-      "title": "第三部分 语言运用 · 第一节 补全对话（校园二手书义卖活动与志愿协助）",
+      "title": "第三部分 语言运用 · 第一节 补全对话（校园二手书售卖活动与志愿协助）",
       "subtitle": "共5小题，每小题1分，满分5分",
       "type": "mcq",
       "passageTitle": "Completing the Dialogue · School Used Book Sale",
@@ -3148,7 +3148,7 @@ window.JINAN_PAPERS.push({
       "passage": [
         "Wang Xingxing, a young man from Ningbo, always believes technology could change lives, and his love ___51___ robotics has never gone away.",
         "At 18, he ___52___ an old bicycle motor into his first robot arm. His dormitory became a mini workshop. Friends often found him ___53___ through junkyards, collecting electronics that were thrown away. \"These parts still have ___54___,\" he thought. Teachers doubted his ability ___55___ he showed a robot that could sort recyclables.",
-        "In 2018, Wang faced his biggest ___56___ — creating a low cost robotic guide dog. For months, he ___57___ late into the night, testing sensors. One rainy evening, his robotic guide dog finally ___58___ to recognize (辨识出) roadside. \"That moment made all the ___59___ meaningful,\" he recalled.",
+        "In 2018, Wang faced his biggest ___56___ — creating a low cost robotic guide dog. For months, he ___57___ late into the night, testing sensors. One rainy evening, his robotic guide dog finally ___58___ to recognize (辨识出) the roadside. \"That moment made all the ___59___ meaningful,\" he recalled.",
         "When a technology company offered to buy his design, Wang refused. ___60___, he set up a startup to keep prices affordable. \"Robots should serve ___61___, not just laboratories,\" Wang said.",
         "Now, ___62___ robots help communities in nursing homes and schools. At a recent technology exhibition, a child hugged his creation, ___63___, \"This robot is my friend!\" Seeing this, Wang ___64___ — his childhood dream of blending technology with kindness had ___65___."
       ],
@@ -3932,7 +3932,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "One rainy evening, his robotic guide dog finally [[58|managed]] to recognize (辨识出) roadside.",
+          "en": "One rainy evening, his robotic guide dog finally [[58|managed]] to recognize (辨识出) the roadside.",
           "zh": "在一个雨夜，他的机器导盲犬终于成功辨识出了路边。",
           "words": [
             {
@@ -4543,7 +4543,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "When officers arrived, they killed the animal in the nearby house because it was [[75|dangerous]] to the family.",
-          "zh": "当警官赶到时，他们在附近的房子里击毙了这只动物，因为它对这家人来说是危险的。",
+          "zh": "当警官赶到时，他们在附近的房子里杀死了这只动物，因为它对这家人来说是危险的。",
           "words": [
             {
               "w": "officer",

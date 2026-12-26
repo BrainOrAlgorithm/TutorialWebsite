@@ -36,7 +36,7 @@ window.JINAN_PAPERS.push({
       "questions": [
         {
           "id": "21",
-          "stem": "How many grades are the drinks divided?",
+          "stem": "How many grades are the drinks divided into?",
           "stemZh": "这些饮品被分成了几个等级？",
           "options": [
             {
@@ -159,7 +159,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "24",
-          "stem": "In which country is the picture from?",
+          "stem": "Which country is the picture from?",
           "stemZh": "这张图片来自哪个国家？",
           "options": [
             {
@@ -528,11 +528,11 @@ window.JINAN_PAPERS.push({
         {
           "id": "30",
           "stem": "How will people feel after watching Li Youxi's videos?",
-          "stemZh": "看完李右溪的视频后，人们可能会有什么感受？",
+          "stemZh": "看完李右溪的视频后，人们会有什么感受？",
           "options": [
             {
               "key": "A",
-              "text": "Liu Yuxi was too young to study the script."
+              "text": "Li Youxi was too young to study the script."
             },
             {
               "key": "B",
@@ -544,7 +544,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "D",
-              "text": "The fans of Liu Yuxi will get fewer."
+              "text": "The fans of Li Youxi will get fewer."
             }
           ],
           "optionsZh": {
@@ -556,7 +556,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "合理推理 · 根据观众喜爱度与正面评价推断观后感受",
-          "analysis": "文章指出“Lots of people liked her stories.”、“Li Youxi's videos made these old stories exciting and new.”以及“Some publishers think her stories are really interesting.”，可见她的视频把甲骨文和商朝故事讲得生动有趣、广受欢迎，人们看完后自然会对中国传统文化更感兴趣（B 项）。C 项不是“感受（feel）”，A、D 与文意完全相反。（注：原卷 A、D 选项中“Li Youxi”印作“Liu Yuxi”，保留原卷题面。）官方答案：B。",
+          "analysis": "文章指出“Lots of people liked her stories.”、“Li Youxi's videos made these old stories exciting and new.”以及“Some publishers think her stories are really interesting.”，可见她的视频把甲骨文和商朝故事讲得生动有趣、广受欢迎，人们看完后自然会对中国传统文化更感兴趣（B 项）。C 项不是“感受（feel）”，A、D 与文意完全相反。（注：原卷 A、D 选项中“Li Youxi”印作“Li Youxi”，保留原卷题面。）官方答案：B。",
           "handout": {
             "core": "问 How will people feel（感受）+ 视频让古老故事 exciting and new、广受欢迎 → 对中国文化更感兴趣（选 B）。",
             "trap": "紧扣问句关键词 feel，C 项陈述内容而非感受，直接排除。",
@@ -703,7 +703,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "She wanted to show them why it's special.",
-          "zh": "她想向大家展示它为什么如此特别。",
+          "zh": "她想向大家展示它为什么特别。",
           "words": [
             {
               "w": "special",
@@ -739,7 +739,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Her videos also talked about people from the Shang Dynasty.",
-          "zh": "她的视频还讲述了商朝的历史人物。",
+          "zh": "她的视频还讲述了商朝的人。",
           "words": []
         },
         {
@@ -1082,7 +1082,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "We feel angry or unhappy about the things we did or did not achieve, about the things we cannot have, and many other things.",
-          "zh": "我们会因为做过或没做到的事、因为得不到的东西以及其他许多事情而感到愤怒或不开心。",
+          "zh": "我们会因为实现了或没有实现的事、因为得不到的东西以及其他许多事情而感到愤怒或不开心。",
           "words": [
             {
               "w": "achieve",
@@ -1183,7 +1183,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Why do we carry them for so long instead of putting them down?",
-          "zh": "为什么我们宁愿背着它们这么久，也不肯放下？",
+          "zh": "为什么我们背着它们这么久，而不把它们放下？",
           "words": [
             {
               "w": "instead of",
@@ -1514,7 +1514,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "新协议只试图保护鱼类。",
             "B": "所有国家都将停止在公海捕鱼。",
-            "C": "来自海洋的宝贵资源都将归富裕国家所有。",
+            "C": "来自海洋的有价值的东西将归富裕国家所有。",
             "D": "许多国家已经开始重视保护海洋。"
           },
           "answer": "D",
@@ -1665,7 +1665,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "But the oceans are in trouble.",
-          "zh": "但如今海洋正陷入困境。",
+          "zh": "但海洋正处于困境中。",
           "words": [
             {
               "w": "in trouble",
@@ -1706,7 +1706,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In 1982, an agreement described the \"high seas (公海)\", but it did not protect them.",
-          "zh": "1982 年，一项协议界定了“公海”，但并没有保护它们。",
+          "zh": "1982 年，一项协议描述了“公海”，但并没有保护它们。",
           "words": [
             {
               "w": "high seas",
@@ -1718,7 +1718,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In these areas, all countries have the right to fish, send ships, and do research.",
-          "zh": "在这些区域里，所有国家都有权捕鱼、航运和开展科研。",
+          "zh": "在这些区域里，所有国家都有权捕鱼、派遣船只和做研究。",
           "words": [
             {
               "w": "have the right to",
@@ -1817,7 +1817,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Businesses in some countries hope to make a lot of money by getting valuable things from the bottom of the sea.",
-          "zh": "一些国家的企业希望通过从海底获取有价值的资源来赚大钱。",
+          "zh": "一些国家的企业希望通过从海底获取有价值的东西来赚大钱。",
           "words": [
             {
               "w": "valuable",
@@ -1841,7 +1841,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Many of the disagreements were about how valuable things would be shared between rich countries and poor ones.",
-          "zh": "许多分歧集中在富裕国家与贫穷国家之间如何共享这些宝贵资源。",
+          "zh": "许多分歧集中在富裕国家与贫穷国家之间如何共享有价值的东西。",
           "words": [
             {
               "w": "disagreement",
@@ -1853,7 +1853,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Poor countries wanted to make sure that the valuable things would help everyone, not just people in rich countries.",
-          "zh": "贫穷国家希望确保这些宝贵资源能惠及所有人，而不仅仅是富裕国家的民众。",
+          "zh": "贫穷国家希望确保有价值的东西会帮助所有人，而不仅仅是富裕国家的民众。",
           "words": [
             {
               "w": "make sure",
@@ -2060,7 +2060,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "They take you to places where you can know the people's lives well and help you eat at small but great restaurants.",
-          "zh": "它们会带你去能深入了解当地人生活的地方，并帮你在小而精的餐馆里品尝美食。",
+          "zh": "它们会带你去能深入了解当地人生活的地方，并帮你在小但很棒的餐馆里吃饭。",
           "words": []
         },
         {
@@ -3489,7 +3489,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "\"Something is missing.",
-          "zh": "“确实少了点什么。",
+          "zh": "“少了点什么。",
           "words": []
         },
         {
@@ -3519,7 +3519,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "\"It's a (an) [[65|good]] thing you are really like your mother.\"",
-          "zh": "“你这么像你妈妈，真是一件好事。”",
+          "zh": "“你真的很像你妈妈，这是一件好事。”",
           "words": []
         }
       ]
@@ -3685,7 +3685,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "73",
           "stem": "Meiyu said, \"The more I know about China, the ______ (lucky) I feel to have been here.\"",
-          "stemZh": "美玉说：“我对中国了解得越多，就觉得自己来到这里______ (lucky)。”",
+          "stemZh": "美玉说：“我对中国了解得越多，就越觉得自己来到这里______ (lucky)。”",
           "answer": "luckier",
           "accept": [
             "luckier"
@@ -3831,7 +3831,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Since then, more Chinese have been visiting Turkey.",
-          "zh": "从那以后，越来越多的中国人前往土耳其旅游。",
+          "zh": "从那以后，有更多的中国人去土耳其旅游。",
           "words": [
             {
               "w": "since then",
@@ -3900,7 +3900,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Not only can kung fu help improve her health, but she is also interested in the history and culture behind it.",
-          "zh": "功夫不仅能帮助她强身健体，她还对其背后的历史与文化很感兴趣。",
+          "zh": "功夫不仅能帮助改善她的健康，她还对其背后的历史与文化很感兴趣。",
           "words": [
             {
               "w": "not only ... but also ...",
@@ -4424,7 +4424,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "First, we should take a break every 40 minutes and look at green trees far away.",
-          "zh": "首先，我们应该每隔 40 分钟休息一下，远眺远处的绿树。",
+          "zh": "首先，我们应该每隔 40 分钟休息一下，看看远处的绿树。",
           "words": [
             {
               "w": "take a break",
@@ -4691,7 +4691,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "First, we should take a break every 40 minutes and look at green trees far away.",
-            "zh": "首先，我们应该每隔 40 分钟休息一下，远眺远处的绿树。",
+            "zh": "首先，我们应该每隔 40 分钟休息一下，看看远处的绿树。",
             "pattern": "we should take a break every + 时间段 and ...",
             "note": "具体可操作的护眼建议，贴合校园日常作息。"
           },

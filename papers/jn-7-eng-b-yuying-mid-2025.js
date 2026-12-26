@@ -543,7 +543,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The music can make you exciting and run farther without feeling bored.",
+          "en": "The music can make you excited and run farther without feeling bored.",
           "zh": "音乐能让你感到振奋，跑得更远而不会觉得无聊。",
           "words": [
             {
@@ -590,7 +590,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "It's better to find a friend who runs a little faster than you. Then you can try to catch up him or her.",
+          "en": "It's better to find a friend who runs a little faster than you. Then you can try to catch up with him or her.",
           "zh": "最好找一位比你跑得稍快一点的朋友，这样你就能努力去追赶他或她。",
           "words": [
             {
@@ -714,7 +714,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "词义猜测 · 依托并列短语推断词义（changing your route and choose another street）",
-          "analysis": "定位第 3 段：“Always jog outdoors (户外). By changing your route and choose another street, you will always have something interesting to enjoy while you jog.” 后半句的“choose another street”（选择另一条街道）正是对 changing your route 的具体解释，由此推知 route 意为“路线”，故选 C。官方答案：C。",
+          "analysis": "定位第 3 段：“Always jog outdoors (户外). By changing your route and choosing another street, you will always have something interesting to enjoy while you jog.” 后半句的“choose another street”（选择另一条街道）正是对 changing your route 的具体解释，由此推知 route 意为“路线”，故选 C。官方答案：C。",
           "handout": {
             "core": "and choose another street（选另一条街）直接解释 changing your route → 路线（选 C）。",
             "trap": "遇到生词别慌，紧盯紧邻的 and 并列解释部分。",
@@ -735,11 +735,11 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "B",
-              "text": "By making us exciting and run farther."
+              "text": "By making us excited and run farther."
             },
             {
               "key": "C",
-              "text": "It can make us running faster."
+              "text": "It can make us run faster."
             },
             {
               "key": "D",
@@ -755,9 +755,9 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "细节理解 · 精准定位第 4 段音乐作用句",
-          "analysis": "定位第 4 段末句：“The music can make you exciting and run farther without feeling bored.”（音乐能让你振奋、跑得更远而不觉得无聊），与 B 项“By making us exciting and run farther.”完全一致，且以 By + doing 准确回答 How 引导的方式问句。C 项“跑得更快”文中未提（且 make sb. running 语法亦有误），故选 B。官方答案：B。",
+          "analysis": "定位第 4 段末句：“The music can make you excited and run farther without feeling bored.”（音乐能让你振奋、跑得更远而不觉得无聊），与 B 项“By making us excited and run farther.”完全一致，且以 By + doing 准确回答 How 引导的方式问句。C 项“跑得更快”文中未提（且 make sb. running 语法亦有误），故选 B。官方答案：B。",
           "handout": {
-            "core": "原文 make you exciting and run farther → 选 B。",
+            "core": "原文 make you excited and run farther → 选 B。",
             "trap": "注意区分 run farther（跑得更远）与 C 项 running faster（跑得更快）。",
             "vocab": [
               "farther adv. 更远地",
@@ -833,8 +833,8 @@ window.JINAN_PAPERS.push({
         "Jogging is good for us and helps us live longer and healthier lives. It's easy to do and free. You do not have to spend money jogging. You can do it in a park or even in your home. But many people find it boring after jogging for a while. Then how can we keep jogging fun? Here are some ideas to make your jogging more interesting.",
         "First, you should choose to wear your favorite sports clothes and shoes when you jog. They make you more comfortable (舒适的) and more likely to run.",
         "Always jog outdoors (户外). By changing your <u>route</u> and choose another street, you will always have something interesting to enjoy while you jog.",
-        "Take along your MP3 player and listen to your favorite songs when you jog. The music can make you exciting and run farther without feeling bored.",
-        "It's always more enjoyable with a friend. Make friends while jogging. Join a running club, find a new running partner, or invite an old friend to go jogging. It's better to find a friend who runs a little faster than you. Then you can try to catch up him or her."
+        "Take along your MP3 player and listen to your favorite songs when you jog. The music can make you excited and run farther without feeling bored.",
+        "It's always more enjoyable with a friend. Make friends while jogging. Join a running club, find a new running partner, or invite an old friend to go jogging. It's better to find a friend who runs a little faster than you. Then you can try to catch up with him or her."
       ]
     },
     {
@@ -977,7 +977,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "But if you choose to help with the housework with or before being asked to do so, you will be in control of your own time.",
+          "en": "But if you choose to help with the housework without or before being asked to do so, you will be in control of your own time.",
           "zh": "但如果你选择在被要求之前就帮忙做家务，你就能掌控自己的时间。",
           "words": [
             {
@@ -1345,7 +1345,7 @@ window.JINAN_PAPERS.push({
         "Do you have a good time in your family? Whether you do or not, these rules will help you.",
         "**1. ___△___**\nMost people value some privacy in their lives. If you expect your parents to knock before entering your room, you should do the same to remind them that it is important to do so.",
         "**2. Let parents know your plans**\nWhether your parents set some family rules for you or not, they want to be clear about your plans. If you go out, let them know when you'll come back and who you're with. Doing this can avoid some parental worries.",
-        "**3. Help with the housework**\nEveryone knows that the housework is far from fun, including your parents! But if you choose to help with the housework with or before being asked to do so, you will be in control of your own time. Of course, you are <u>selective</u> about what you do around the house. That means you can choose the housework that you prefer to do and avoid the housework you dislike most.",
+        "**3. Help with the housework**\nEveryone knows that the housework is far from fun, including your parents! But if you choose to help with the housework without or before being asked to do so, you will be in control of your own time. Of course, you are <u>selective</u> about what you do around the house. That means you can choose the housework that you prefer to do and avoid the housework you dislike most.",
         "**4. Be polite**\nThere is an expression <u>\"a little goes a long way\"</u> in English. It means that a small polite gesture can have a big influence. Most quarrels (争吵) can be avoided by talking with each other nicely.",
         "**5. Apologise**\nSometimes, when quarrels happen, we just can't get along well with each other. However, there must be someone who needs to calm down and apologise. Even if an apology is just \"I'm sorry that I fought with you\", it will work."
       ]
@@ -3949,7 +3949,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Ne Zha loves to play tricks, but he also dreams to become a hero.",
+          "en": "Ne Zha loves to play tricks, but he also dreams of becoming a hero.",
           "zh": "哪吒喜欢搞恶作剧，但他也梦想成为一名英雄。",
           "words": [
             {
@@ -4270,7 +4270,7 @@ window.JINAN_PAPERS.push({
       ],
       "passage": [
         "In the popular Chinese movie *Ne Zha*, a little hero's story touches millions of (52) ______ (heart). Ne Zha, Li Jing's son, is born with powerful magic but looks like a (53) ______ (play) demon (恶魔). People in Chentang fear him, (54) ______ his parents never give up on him.",
-        "Ne Zha's father (55) ______ (try) everything to help his son. He asks Master Taiyi Zhenren to teach Ne Zha magic. When Ne Zha trains, Master Taiyi watches (56) ______ (quiet), ready to give suggestions. Ne Zha loves to play tricks, but he also dreams to become a hero. One day, an evil dragon threatens the town. Instead of hiding, Ne Zha decides to fight it bravely.",
+        "Ne Zha's father (55) ______ (try) everything to help his son. He asks Master Taiyi Zhenren to teach Ne Zha magic. When Ne Zha trains, Master Taiyi watches (56) ______ (quiet), ready to give suggestions. Ne Zha loves to play tricks, but he also dreams of becoming a hero. One day, an evil dragon threatens the town. Instead of hiding, Ne Zha decides to fight it bravely.",
         "Master Taiyi Zhenren uses his magic brush (刷子) (57) ______ (draw) a magic ring to protect Ne Zha. During the war, Ne Zha shows great bravery. He shouts, \"My fate is decided by me!\" (58) ______ (win) the war isn't easy, but Ne Zha never gives up. The movie teaches us two lessons: Don't judge others by (59) ______ (they) looks, and always follow your heart. Ne Zha's spirit of never giving up makes him a real hero. Even today, the story still encourages young people around the world (60) ______ (work) hard for their dreams."
       ]
     },

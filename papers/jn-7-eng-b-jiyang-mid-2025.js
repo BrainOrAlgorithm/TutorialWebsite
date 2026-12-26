@@ -146,7 +146,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2.5,
           "knowledgePoint": "细节理解 · 评价词对应（looks great → Nice）",
-          "analysis": "定位 Sam 写给 Linda 的信首句：“I get this leaflet (宣传页) on my way to school this morning and I think the zoo looks great.”。great 意为“很棒的、极好的”，与 D 项 Nice 意思相近；文中未提及动物园新、大或干净，故选 D。",
+          "analysis": "定位 Sam 写给 Linda 的信首句：“I got this leaflet (宣传页) on my way to school this morning and I think the zoo looks great.”。great 意为“很棒的、极好的”，与 D 项 Nice 意思相近；文中未提及动物园新、大或干净，故选 D。",
           "handout": {
             "core": "I think the zoo looks great → Nice（选 D）。",
             "trap": "New / Big / Clean 文中均未出现，注意用 great 对接 Nice。",
@@ -320,7 +320,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "I get this leaflet (宣传页) on my way to school this morning and I think the zoo looks great.",
+          "en": "I got this leaflet (宣传页) on my way to school this morning and I think the zoo looks great.",
           "zh": "今天早上我在上学的路上拿到这张宣传页，我觉得这个动物园看起来很棒。",
           "words": [
             {
@@ -424,7 +424,7 @@ window.JINAN_PAPERS.push({
         "**Prices:** Adults (成年人): 10 dollars\nChildren (4~16): 6 dollars\n**Family (2 adults and 2 children):** 28 dollars\n**Phone:** 6878-4789\n**Website:** www.centralparkzoo.com",
         "---",
         "Dear Linda,",
-        "I get this leaflet (宣传页) on my way to school this morning and I think the zoo looks great. What do you think of it? Do you want to go there tomorrow afternoon? I know you also like animals.",
+        "I got this leaflet (宣传页) on my way to school this morning and I think the zoo looks great. What do you think of it? Do you want to go there tomorrow afternoon? I know you also like animals.",
         "If you want to go, you can look through (浏览) the website to see tomorrow's activities. I really want to be there for feeding time. My mum says she wants to go too. My dad wants to but he can't go because he will be busy working.",
         "See you later!\nSam"
       ]
@@ -1734,7 +1734,7 @@ window.JINAN_PAPERS.push({
           "stem": "请为第 41 段语段选择最佳小标题：",
           "answer": "A",
           "score": 2,
-          "knowledgePoint": "标题匹配 · 动物饮食枚举（Pandas eat bamboos / lions eat meat / Elephants eat plants → What do animals eat?）",
+          "knowledgePoint": "标题匹配 · 动物饮食枚举（Pandas eat bamboo / lions eat meat / Elephants eat plants → What do animals eat?）",
           "analysis": "本段首句点明“Different animals usually eat different kinds of food.”，随后依次介绍熊猫吃竹子、狮子吃肉、大象吃植物，整段都在回答“动物吃什么？”，精准对应 A 项 What do animals eat?，故选 A。",
           "handout": {
             "core": "Different animals usually eat different kinds of food → What do animals eat?（选 A）。",
@@ -1881,7 +1881,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Pandas eat bamboos.",
+          "en": "Pandas eat bamboo.",
           "zh": "熊猫吃竹子。",
           "words": [
             {
@@ -1962,7 +1962,7 @@ window.JINAN_PAPERS.push({
         "___38___ You can do better when you do something with your classmates or group members. Many problems can be easier to work out when you discuss with each other.",
         "___39___ Social groups can give help. They may be sports teams, art or music groups. The people in the group can give advice and can help each other in difficult times. And an active mind is a healthy mind.",
         "___40___ Junk food is not healthy, but that does not mean that you can never eat it. When you have a birthday party or other important days, it's OK to treat yourself to a large hamburger or some ice cream.",
-        "___41___ Different animals usually eat different kinds of food. Pandas eat bamboos. Do lions eat them, too? No, they eat meat. They eat other animals. Elephants don't eat meat. They usually eat plants.",
+        "___41___ Different animals usually eat different kinds of food. Pandas eat bamboo. Do lions eat them, too? No, they eat meat. They eat other animals. Elephants don't eat meat. They usually eat plants.",
         "___42___ Penguins are black and white birds in Antarctica. They can't fly but swim fast! Parents take turns to keep eggs warm. Their thick feathers can block (阻挡) cold wind."
       ]
     },

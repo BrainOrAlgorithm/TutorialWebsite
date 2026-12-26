@@ -1653,7 +1653,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "17",
-          "stem": "Which is NOT the wrong impressions that we often have about time according to the the website listing?",
+          "stem": "Which is NOT the wrong impressions that we often have about time according to the website listing?",
           "stemZh": "根据该网站列举的内容，下列哪一项不属于引发我们对时间产生错觉的因素？",
           "options": [
             {

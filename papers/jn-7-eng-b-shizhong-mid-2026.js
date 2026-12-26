@@ -2382,7 +2382,7 @@ window.JINAN_PAPERS.push({
         "B: It's great. The teachers are kind and the students are friendly.",
         "A: Wow! ___48___",
         "B: We must wear the school uniform. And we can't run in the hallways.",
-        "A: It's right. Can we play football in our free time?",
+        "A: That's right. Can we play football in our free time?",
         "B: Sure. Doing sport is good for our body and mind, isn't it?",
         "A: ___49___ I often play it on weekends!",
         "B: Me too!",
@@ -2439,7 +2439,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "A: It's right. Can we play football in our free time? B: Sure. Doing sport is good for our body and mind, isn't it?",
+          "en": "A: That's right. Can we play football in our free time? B: Sure. Doing sport is good for our body and mind, isn't it?",
           "zh": "A：确实如此。我们空闲时间可以踢足球吗？/ B：当然可以。运动对我们的身心都有好处，不是吗？",
           "words": [
             {

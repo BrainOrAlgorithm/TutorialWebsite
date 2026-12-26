@@ -1333,7 +1333,7 @@ window.JINAN_PAPERS.push({
       "passage": [
         "Mrs. Brown lives in a city. She likes growing all kinds of vegetables very much. There is a small garden behind her house. And in spring she usually plants some vegetables in it. Every day, she waters them and looks after them very carefully. When summer comes, they look very nice.",
         "One evening Mrs. Brown looked at her nice vegetables and said with a smile, \"Tomorrow I am going to pick them. Then I will have some delicious vegetables.\" After that she went into her house happily.",
-        "But early in the next morning, her son ran in and shouted, \"Mom! Mom! Come quickly! Our neighbor's duck is eating our vegetables in the garden.\"",
+        "But early the next morning, her son ran in and shouted, \"Mom! Mom! Come quickly! Our neighbor's duck is eating our vegetables in the garden.\"",
         "Mrs. Brown ran out quickly, but it was too late. All the vegetables were eaten up by the duck. Mrs. Brown sat on the ground and cried, and her neighbor was very sorry, but nothing could change the result.",
         "One day before Christmas, the neighbor brought Mrs. Brown a nice and fat duck, and on the duck's back was a piece of paper with the words: Enjoy your vegetables!"
       ],
@@ -1435,7 +1435,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "But early in the next morning, her son ran in and shouted, \"Mom!",
+          "en": "But early the next morning, her son ran in and shouted, \"Mom!",
           "zh": "可是第二天一大早，她的儿子跑进屋大喊：“妈妈！",
           "words": [
             {
@@ -1578,7 +1578,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "细节理解 · 定位第3段事件发现者（her son）",
-          "analysis": "定位第 3 段：“But early in the next morning, **her son** ran in and shouted, 'Mom! Mom! Come quickly! Our neighbor's duck is eating our vegetables in the garden.'”（第二天一大早，她的儿子跑进屋大喊邻居的鸭子正在吃菜），可知最先发现的是布朗太太的儿子，选 B。官方答案：B。",
+          "analysis": "定位第 3 段：“But early the next morning, **her son** ran in and shouted, 'Mom! Mom! Come quickly! Our neighbor's duck is eating our vegetables in the garden.'”（第二天一大早，她的儿子跑进屋大喊邻居的鸭子正在吃菜），可知最先发现的是布朗太太的儿子，选 B。官方答案：B。",
           "handout": {
             "core": "第 3 段 her son ran in and shouted → 布朗太太的儿子（选 B）。",
             "trap": "注意区分 Mrs. Brown's son 与 The neighbor's son。",
@@ -1728,7 +1728,7 @@ window.JINAN_PAPERS.push({
       "visualId": "eng8b_yx_mid24_read_b",
       "passageTitle": "B · Fangte Water Park Visitor Guide",
       "passage": [
-        "Fangte Water Park is a nice place for great water activities with a fresh and pleasant environment and excellent service (服务). It has a large number of well-known water projects — Aegean Bay, Big Horn, Small Horn, Bear Water Village and other 16 amusement equipment (游乐设备). Sun, sand, waves, water fun... Let's get away from the busy city life, and open a wonderful midsummer fun and cool trip!",
+        "Fangte Water Park is a nice place for great water activities with a fresh and pleasant environment and excellent service (服务). It has a large number of well-known water projects — Aegean Bay, Big Horn, Small Horn, Bear Water Village and 16 other pieces of amusement equipment (游乐设备). Sun, sand, waves, water fun... Let's get away from the busy city life, and open a wonderful midsummer fun and cool trip!",
         "**Business Hours**\n- **June & July**: Weekdays (Monday to Friday) 10:30—21:30 | Weekends (Saturday and Sunday) 10:00—21:30\n- **August**: Weekdays (Monday to Friday) 10:30—17:30 | Weekends (Saturday and Sunday) 10:00—18:00\n- ★ The water park will be closed from September to May.",
         "**One-day Ticket**\n- **Ticketing time**: 9:40—16:00\n- **Full-price ticket**: 180 yuan/person\n- **Child ticket**: 130 yuan/person (1.1m—1.4m tall children) | Free (children under 1.1m)\n- **Senior ticket**: 130 yuan/person (over the age of 65)\n- ★ Free ticket holders must be brought by adults with full-price tickets. Each adult ticket holder is allowed to bring only one free ticket holder.\n- ★ Tourists can also buy tickets through the Fangte Travel App, Fangte WeChat official account (公众号), Fangte Douyin, Meituan and other online ways.",
         "**Delicious Food**\nIn our water park, you can enjoy traditional Chinese food like noodles and dumplings. And lots of nice Western food like hamburgers and potato chips are waiting to meet your needs of different tastes."
@@ -1765,7 +1765,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "It has a large number of well-known water projects — Aegean Bay, Big Horn, Small Horn, Bear Water Village and other 16 amusement equipment (游乐设备).",
+          "en": "It has a large number of well-known water projects — Aegean Bay, Big Horn, Small Horn, Bear Water Village and 16 other pieces of amusement equipment (游乐设备).",
           "zh": "园区拥有众多知名水上项目——爱琴湾、大喇叭、小喇叭、熊出没水寨以及其他 16 项游乐设备。",
           "words": [
             {
@@ -2039,7 +2039,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "49",
-          "stem": "Which of the following way to book tickets is NOT talked about in the passage?",
+          "stem": "Which of the following ways to book tickets is NOT talked about in the passage?",
           "options": [
             {
               "key": "A",
@@ -2608,9 +2608,9 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "D · The Positive Power of Defensive Pessimism",
       "passage": [
-        "If there is a glass half-filled with water, do you see it as half full instead of seeing it as half empty? Do you believe that \"Every cloud has a silver lining.\" and that things mostly turn out for the best? Do you believe \"Whatever will be, it will be.\"? If you reply \"yes\" to all of these questions, then you are an optimist (乐观主义者). You may be more likely to be successful at work and study.",
+        "If there is a glass half-filled with water, do you see it as half full instead of seeing it as half empty? Do you believe that \"Every cloud has a silver lining.\" and that things mostly turn out for the best? Do you believe \"Whatever will be, will be.\"? If you reply \"yes\" to all of these questions, then you are an optimist (乐观主义者). You may be more likely to be successful at work and study.",
         "But things don't always turn out for the best. For example, you may believe \"When one door closes, another door opens.\" However, in the real life, sometimes when one door closes, another door slams (砰地关上) in your face. Then what would you think?",
-        "Now a book called *The Positive Power of Defensive Pessimism* has come out. It believes that defensive pessimism (防御性的悲观主义) can lead to good results. Defensive pessimism is a way to manage fear and worry. Defensive pessimists prepare for things by setting low goals for themselves. They carefully think about everything that may go wrong and plan for ways to do with these problems. And this gives them a sense of control. Lawrence Sanno, a psychology professor (心理学教授), says, \"What's interesting about defensive pessimists is that they may also turn out to be very successful people. This is because they use their low opinion of the situation's results to encourage themselves to perform better.\"",
+        "Now a book called *The Positive Power of Defensive Pessimism* has come out. It believes that defensive pessimism (防御性的悲观主义) can lead to good results. Defensive pessimism is a way to manage fear and worry. Defensive pessimists prepare for things by setting low goals for themselves. They carefully think about everything that may go wrong and plan for ways to deal with these problems. And this gives them a sense of control. Lawrence Sanno, a psychology professor (心理学教授), says, \"What's interesting about defensive pessimists is that they may also turn out to be very successful people. This is because they use their low opinion of the situation's results to encourage themselves to perform better.\"",
         "Why is it likely for defensive pessimists to be successful? **<u>This is not rocket science.</u>** Defensive pessimists always prepare carefully and think about what might go wrong. They have a back-up plan. There are many sayings in English which ask people to have a back-up plan. For example, \"Don't put all your eggs in one basket.\" and \"Don't count your chickens until they hatch.\"",
         "Each coin has two sides. Whether you're an optimist or a pessimist, there are advantages (有利条件) and disadvantages. Don't feel bad if you see the glass half empty. You are just a realist (现实主义者). Cheer up and be a defensive pessimist. You're also likely to be as successful as an optimist."
       ],
@@ -2659,7 +2659,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Do you believe \"Whatever will be, it will be.\"?",
+          "en": "Do you believe \"Whatever will be, will be.\"?",
           "zh": "你相信“顺其自然，该来的总会来”吗？",
           "words": []
         },
@@ -2760,7 +2760,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "They carefully think about everything that may go wrong and plan for ways to do with these problems.",
+          "en": "They carefully think about everything that may go wrong and plan for ways to deal with these problems.",
           "zh": "他们会仔细思考所有可能出错的地方，并制定应对这些问题的方案。",
           "words": [
             {

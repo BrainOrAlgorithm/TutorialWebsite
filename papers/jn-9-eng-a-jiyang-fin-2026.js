@@ -31,7 +31,7 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "A · International Day of Families",
       "passage": [
-        "<box><b>International Day of Families</b>\nThe International Day of Families is celebrated on May 15th every year. Its purpose is to raise people's attention to promote (促进) the harmony (和谐), happiness and progress of the family.\nTo celebrate the 33rd International Day of Families this year, Family Center will hold some family activities.\n\n<b>Activities for the families</b>\n★Family sports.\n★Reading a letter for your family.\n★A cooking competition among families.\nTime: 9:00 a.m.—17:00 p.m., on May 15th\nPlace: On the South International Square\n\n<b>Prize</b>\n1st prize—a five-day foreign tour;\n2nd prize—a seven-day domestic (国内的) tour;\n3rd prize—a four-day domestic tour.\n\n<b>Rules</b>\n1. Each family can choose two of three kinds of activities. When you sign up, you should make a decision.\n2. All the letters must be written by the families themselves. They will not be returned, so please keep a copy.\n3. Don't be late, or you'll not be allowed to take part in these activities. Families who want to take part in the activities must hand in their application forms (报名表) before May 5th, or you can call 2877-2197 to sign up before May 10th. And we will provide breakfast and lunch.\n\nFor further information: visit https://FamilyCenter.so.com</box>"
+        "<box><b>International Day of Families</b>\nThe International Day of Families is celebrated on May 15th every year. Its purpose is to raise people's attention to promote (促进) the harmony (和谐), happiness and progress of the family.\nTo celebrate the 33rd International Day of Families this year, Family Center will hold some family activities.\n\n<b>Activities for the families</b>\n★Family sports.\n★Reading a letter for your family.\n★A cooking competition among families.\nTime: 9:00 a.m.—5:00 p.m., on May 15th\nPlace: On the South International Square\n\n<b>Prize</b>\n1st prize—a five-day foreign tour;\n2nd prize—a seven-day domestic (国内的) tour;\n3rd prize—a four-day domestic tour.\n\n<b>Rules</b>\n1. Each family can choose two of three kinds of activities. When you sign up, you should make a decision.\n2. All the letters must be written by the families themselves. They will not be returned, so please keep a copy.\n3. Don't be late, or you'll not be allowed to take part in these activities. Families who want to take part in the activities must hand in their application forms (报名表) before May 5th, or you can call 2877-2197 to sign up before May 10th. And we will provide breakfast and lunch.\n\nFor further information: visit https://FamilyCenter.so.com</box>"
       ],
       "translation": [
         {
@@ -131,7 +131,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Time: 9:00 a.m.—17:00 p.m., on May 15th · Place: On the South International Square",
+          "en": "Time: 9:00 a.m.—5:00 p.m., on May 15th · Place: On the South International Square",
           "zh": "时间：5月15日上午9:00至下午17:00。地点：南方国际广场。",
           "words": [
             {

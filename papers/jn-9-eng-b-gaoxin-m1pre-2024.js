@@ -650,7 +650,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Everyone's childhood is full of joy and lessons, and so am I.",
+          "en": "Everyone's childhood is full of joy and lessons, and so is mine.",
           "zh": "每个人的童年都充满了欢乐与教训，我的童年也是如此。",
           "words": [
             {
@@ -727,7 +727,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "My brother was running to catch up with me.",
-          "zh": "弟弟一路小跑着追赶我。",
+          "zh": "弟弟正跑着追赶我。",
           "words": [
             {
               "w": "catch up with",
@@ -768,7 +768,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Silent and nervous, we walked and walked.",
-          "zh": "我们默不作声、满心紧张地走啊走。",
+          "zh": "我们默不作声、紧张地走啊走。",
           "words": [
             {
               "w": "silent",
@@ -804,7 +804,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "We were excited to see watermelons everywhere and couldn't wait to [[27|pick]] the nearest one.",
-          "zh": "看到满地都是西瓜，我们兴奋极了，迫不及待地去摘最近的那一个。",
+          "zh": "看到满地都是西瓜，我们很兴奋，迫不及待地去摘最近的那一个。",
           "words": [
             {
               "w": "can't wait to do",
@@ -874,7 +874,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Without thinking twice, I [[31|threw away]] the watermelon and took my brother by his hand.",
-          "zh": "我毫不犹豫地扔掉西瓜，一把拉住弟弟的手。",
+          "zh": "我毫不犹豫地扔掉西瓜，拉住弟弟的手。",
           "words": [
             {
               "w": "without thinking twice",
@@ -925,7 +925,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "We were all [[33|breathing]] as we ran back to the safety.",
+          "en": "We were all [[33|breathing]] as we ran back to safety.",
           "zh": "跑回安全地带时，我们都在喘着气。",
           "words": [
             {
@@ -977,12 +977,12 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passage": [
-        "Everyone's childhood is full of joy and lessons, and so am I. It was a very ___21___ summer day. My brother and I felt so thirsty that we decided to steal watermelons. I was the older and should have made a better ___22___.",
+        "Everyone's childhood is full of joy and lessons, and so is mine. It was a very ___21___ summer day. My brother and I felt so thirsty that we decided to steal watermelons. I was the older and should have made a better ___22___.",
         "To reach the watermelon field, we had to pass ___23___ a cornfield first. The corn was much higher than us so we were all scratched (划伤) while walking inside. My brother was running to catch up with me. He asked in fear ___24___ we would be discovered. I said the barking of dogs could remind ___25___ to leave quickly.",
         "Silent and nervous, we walked and walked. The field was ___26___ and our feet were covered with mud (泥土). About 20 minutes later, a watermelon field appeared in front of us. We were excited to see watermelons everywhere and couldn't wait to ___27___ the nearest one.",
         "It was then we heard a dog barking far away. I didn't want to ___28___ my brother. \"Take it easy, and go back now.\" I said to him ___29___, and turned around with a watermelon in my arms. My brother followed me with ___30___.",
         "Soon, the barking was getting closer and closer. I shouted, \"Run!\" Without thinking twice, I ___31___ the watermelon and took my brother by his hand. Hearing an old man ___32___ behind us, we ran as fast as possible. My brother was crying and we were just like headless flies.",
-        "Hurt by the corn leaves, but neither of us said a word. We were all ___33___ as we ran back to the safety. One of my shoes was gone. We knew that we would ___34___ steal anything again.",
+        "Hurt by the corn leaves, but neither of us said a word. We were all ___33___ as we ran back to safety. One of my shoes was gone. We knew that we would ___34___ steal anything again.",
         "Looking back at my childhood, I never thought it was a ___35___ but an interesting experience. I suddenly felt that the happiness of my life was in my childhood."
       ]
     },
@@ -1147,7 +1147,7 @@ window.JINAN_PAPERS.push({
             "core": "答句直接列举 Lions, elephants, tigers and koalas → 问看到了什么动物 What animals did you see there?（选 B）。",
             "trap": "无。",
             "vocab": [
-              "new-built adj. 新建的",
+              "newly-built adj. 新建的",
               "koala n. 考拉；树袋熊"
             ]
           }
@@ -1263,11 +1263,11 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 9,
-          "en": "Tom: I went to the new-built zoo with my friends.",
+          "en": "Tom: I went to the newly-built zoo with my friends.",
           "zh": "汤姆：我和朋友们去了新建的动物园。",
           "words": [
             {
-              "w": "new-built",
+              "w": "newly-built",
               "pos": "adj.",
               "zh": "新建的"
             }
@@ -1325,7 +1325,7 @@ window.JINAN_PAPERS.push({
         "Lucy: I went to Tian'anmen Square and visited the Palace Museum.",
         "Tom: ___38___",
         "Lucy: Yes, I had a good time. How about you? Where did you go?",
-        "Tom: I went to the new-built zoo with my friends.",
+        "Tom: I went to the newly-built zoo with my friends.",
         "Lucy: ___39___",
         "Tom: Lions, elephants, tigers and koalas. And there were two pandas there.",
         "Lucy: Really? ___40___",
@@ -1384,7 +1384,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "42",
-          "stem": "Which NUTRI-GRADE is the healthiest drinks?",
+          "stem": "Which NUTRI-GRADE has the healthiest drinks?",
           "stemZh": "哪一个营养等级的饮料是最健康的？",
           "options": [
             {
@@ -1604,7 +1604,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "So recently several Singaporean drink companies have already started to put these labels on every drink.",
-          "zh": "因此，最近多家新加坡饮料公司已经开始在每款饮品上印上这类标签。",
+          "zh": "因此，最近几家新加坡饮料公司已经开始在每款饮品上印上这类标签。",
           "words": []
         },
         {
@@ -1781,7 +1781,7 @@ window.JINAN_PAPERS.push({
             "A": "他拿不定主意要做什么。",
             "B": "他在工作室里感到不自在。",
             "C": "他两次都没能做出一个好碗。",
-            "D": "他不敢向奶奶求助，感到紧张。"
+            "D": "他对向奶奶请教感到紧张。"
           },
           "answer": "C",
           "score": 2,
@@ -1822,7 +1822,7 @@ window.JINAN_PAPERS.push({
             "A": "马克对陪伴奶奶失去了兴趣。",
             "B": "他们变得更亲密，也更加理解彼此。",
             "C": "他们开始更频繁地争吵、意见不合。",
-            "D": "奶奶对他的制陶手艺很不满意，感到失落。"
+            "D": "奶奶对他的制陶手艺不满意，感到失落。"
           },
           "answer": "B",
           "score": 2,
@@ -1908,7 +1908,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "He was excited, because Grandma didn't give her other grandsons such an invitation.",
-          "zh": "他非常兴奋，因为奶奶并没有给她的其他孙子发过这样的邀请。",
+          "zh": "他很兴奋，因为奶奶并没有给她的其他孙子发过这样的邀请。",
           "words": [
             {
               "w": "invitation",
@@ -1920,7 +1920,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "As soon as Mark stepped into the studio, he began to look forward to putting his hands into some wet clay (粘土) and placing his bowl into the hot kiln (窑).",
-          "zh": "马克一迈进工作室，就满心期待着把双手伸进湿润的粘土里，再把自己做的碗放进炽热的窑炉中。",
+          "zh": "马克一迈进工作室，就开始期待把双手伸进湿润的粘土里，再把自己做的碗放进炽热的窑炉中。",
           "words": [
             {
               "w": "as soon as",
@@ -2306,7 +2306,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Scanning Pollution Beneath the Sea",
-          "zh": "探测海底污染",
+          "zh": "扫描海底的污染",
           "words": []
         },
         {
@@ -2329,7 +2329,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The robot will help clean-up teams find the rubbish and give them a chance to remove the things that can cause the most harm to the environment.",
-          "zh": "这款机器人将帮助清理团队定位垃圾，让他们有机会清除那些对环境危害最大的物品。",
+          "zh": "这款机器人将帮助清理团队找到垃圾，让他们有机会清除那些对环境危害最大的物品。",
           "words": [
             {
               "w": "remove",
@@ -2488,7 +2488,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "It can avoid hurting the animals while the clean-up teams remove the rubbish.",
-          "zh": "这能避免清理团队在清除垃圾时伤害到海洋动物。",
+          "zh": "它能在清理团队清除垃圾时避免伤害这些动物。",
           "words": [
             {
               "w": "avoid",
@@ -2537,7 +2537,7 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "人类想为鲸鱼寻找更多栖息地。",
+            "A": "人类想为鲸鱼寻找更多地方。",
             "B": "人类想在海洋中寻找淡水。",
             "C": "鲸鱼在海里生活面临危险。",
             "D": "鲸鱼曾多次游入淡水流域。"
@@ -2878,7 +2878,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Many whales are migratory (迁徙的) animals by habit.",
-          "zh": "许多鲸鱼生性属于迁徙动物。",
+          "zh": "许多鲸鱼是有迁徙习性的动物。",
           "words": [
             {
               "w": "migratory",
@@ -3200,7 +3200,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "But it was difficult to take the wood out of the farm because the snow was too heavy.",
-          "zh": "但由于积雪太厚，要把木材运出林场十分困难。",
+          "zh": "但由于积雪太厚，要把木材运出林场很困难。",
           "words": []
         },
         {
@@ -3352,7 +3352,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "B",
           "text": "Speaking out the problem helps you to come out of the problem.",
-          "zh": "把问题说出来有助于你走出困境。"
+          "zh": "把问题说出来有助于你摆脱这个问题。"
         },
         {
           "key": "C",
@@ -3553,7 +3553,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "What most of us think is that our problems can be understood only by ourselves and that no talking is going to help.",
-          "zh": "我们大多数人以为，自己的问题只有自己能懂，说出来也没用。",
+          "zh": "我们大多数人以为，自己的问题只有自己能理解，怎么说都不会有帮助。",
           "words": []
         },
         {
@@ -3576,7 +3576,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[72|Speaking out the problem helps you to come out of the problem.]]",
-          "zh": "把问题说出来有助于你走出困境。",
+          "zh": "把问题说出来有助于你摆脱这个问题。",
           "words": []
         },
         {
@@ -3678,7 +3678,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Tell yourself: when they can deal with them, why can't I?",
-          "zh": "告诉自己：既然他们能解决那些难题，我为什么不能呢？",
+          "zh": "告诉自己：既然他们能应对那些问题，我为什么不能呢？",
           "words": []
         },
         {
@@ -4215,7 +4215,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "My best friend made it for me before moving to another city last autumn.",
-          "zh": "去年秋天，我最好的朋友在搬去另一座城市之前亲手为我做了它。",
+          "zh": "去年秋天，我最好的朋友在搬去另一座城市之前为我做了它。",
           "words": []
         },
         {

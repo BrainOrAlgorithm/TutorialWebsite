@@ -138,7 +138,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "3. Don't eat spicy food or fast food. And don't take a shower.",
-          "zh": "3. 不要吃辛辣食物或快餐，不要淋浴洗澡。",
+          "zh": "3. 不要吃辛辣食物或快餐。而且不要淋浴。",
           "words": [
             {
               "w": "spicy",
@@ -853,7 +853,7 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "C · Hair Standing on End in the Desert",
       "passage": [
-        "A video went popular on August 15, 2023. In the video, there was a group of tourists traveling in the desert in Turpan, Northwest China's Xinjiang Uygur autonomous region. Suddenly they found their hair standing on end, which scared everyone on the scene. According to the tourists, their hair returned to normal situation after they drove 3 kilometers down the road.",
+        "A video became popular on August 15, 2023. In the video, there was a group of tourists traveling in the desert in Turpan, Northwest China's Xinjiang Uygur autonomous region. Suddenly they found their hair standing on end, which scared everyone on the scene. According to the tourists, their hair returned to normal situation after they drove 3 kilometers down the road.",
         "Many people on the Internet said the phenomenon (现象) is a sign of a coming storm. They suggested that the group should have run away as soon as possible. However, Feng Minxue, an expert said that running away is not the best choice in such a situation.",
         "According to Feng, if a person's hair is dry and there is a little too much static electricity (静电), there is still time to leave. However, if the hair has already stood on end, running can be <u>fatal</u> because it may put the person in danger. The correct way is to lower one's body height. If they can't leave the mountain top in time, they should quickly crouch (蹲) down in that place, bring their feet as close together as possible and use their hands to protect their head, avoiding touching the ground.",
         "Wu Xueke, a professor, thinks that the clouds with electricity above the head of the tourists caused the situation. The electric field distortion (畸变) above their head became strong, and then it caused static electricity in their hair. In some serious cases, the person might be hit by lightning. Therefore, if people meet with such a situation outdoors, they should keep a clear mind and take action properly."
@@ -863,7 +863,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Hair Standing on End in the Desert",
-          "zh": "沙漠中头发直立的现象",
+          "zh": "头发在沙漠中直立",
           "words": [
             {
               "w": "stand on end",
@@ -874,7 +874,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "A video went popular on August 15, 2023.",
+          "en": "A video became popular on August 15, 2023.",
           "zh": "2023 年 8 月 15 日，一段视频走红网络。",
           "words": [
             {
@@ -1551,7 +1551,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "This can save money in the long run.",
-          "zh": "从长远来看，这可以节省资金。",
+          "zh": "从长远来看，这可以省钱。",
           "words": [
             {
               "w": "in the long run",
@@ -1563,7 +1563,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Since the machine is doing the building, fewer workers are needed, which also saves money.",
-          "zh": "由于建造工作由机器完成，所需工人更少，这也节省了成本。",
+          "zh": "由于建造工作由机器完成，所需工人更少，这也省钱。",
           "words": [
             {
               "w": "since",
@@ -1800,7 +1800,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "C",
-              "text": "The First Two-Story 3D-Printed House in US"
+              "text": "The First Two-Story 3D-Printed House in the US"
             },
             {
               "key": "D",
@@ -2299,7 +2299,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "A: Welcome! [[47|Have you ever joined in social service activities?]]",
-          "zh": "A：欢迎你！你以前参加过社会服务活动吗？",
+          "zh": "A：欢迎你！你曾经参加过社会服务活动吗？",
           "words": [
             {
               "w": "social service",
@@ -2328,7 +2328,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "A: [[48|What did you do there?]]",
-          "zh": "A：你在那里做了些什么？",
+          "zh": "A：你在那里做了什么？",
           "words": []
         },
         {
@@ -2393,7 +2393,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 12,
           "en": "B: OK. [[50|Can I give away books to them?]]",
-          "zh": "B：好的。我可以给他们捐赠一些书吗？",
+          "zh": "B：好的。我可以给他们捐赠书籍吗？",
           "words": [
             {
               "w": "give away",
@@ -3672,7 +3672,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It is easy for us to judge people by their looks, [[74|but]] we should always try to see the good of others.",
-          "zh": "我们很容易以貌取人，但我们应该始终努力看到他人的闪光点。",
+          "zh": "我们很容易以貌取人，但我们应该始终努力看到他人好的一面。",
           "words": [
             {
               "w": "judge",
@@ -3805,7 +3805,7 @@ window.JINAN_PAPERS.push({
               "bravely adv. 勇敢地"
             ]
           },
-          "stemZh": "……关于一个名叫奥古斯特、在学校勇敢______ (try) 面对困难的男孩的故事。"
+          "stemZh": "……关于一个名叫奥古斯特、在学校______ (try) 勇敢面对困难的男孩的故事。"
         },
         {
           "id": "70",
@@ -3905,7 +3905,7 @@ window.JINAN_PAPERS.push({
               "look n. 外貌；相貌"
             ]
           },
-          "stemZh": "我们很容易以貌取人，______我们应该始终努力看到他人的闪光点。"
+          "stemZh": "我们很容易以貌取人，______我们应该始终努力看到他人好的一面。"
         },
         {
           "id": "75",

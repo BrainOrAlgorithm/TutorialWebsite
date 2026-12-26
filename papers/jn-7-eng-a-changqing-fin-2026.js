@@ -415,7 +415,7 @@ window.JINAN_PAPERS.push({
         "<b>Diagram 1</b> What's your favourite subject?（见上方原卷柱状图）",
         "From Diagram 1, we can know that maths is the least popular (最不受欢迎的) subject in school. Why is that? We did a second survey and the results are shown in Diagram 2.",
         "<b>Diagram 2</b> Why don't you like maths?（见上方原卷饼状图）",
-        "Although maths is difficult, we still believe (相信) that it is a useful and important subject because everyone has to use maths each day. To make students be more interested in maths, the headmaster (校长) in No.2 Middle School even organizes (组织) some activities, such as calculation (计算) games and brain teaser (脑筋急转弯) games.",
+        "Although maths is difficult, we still believe (相信) that it is a useful and important subject because everyone has to use maths each day. To make students more interested in maths, the headmaster (校长) in No.2 Middle School even organizes (组织) some activities, such as calculation (计算) games and brain teaser (脑筋急转弯) games.",
         "\"Do you like maths? Is maths your favourite subject? Do you like to play with numbers? If so, please let more students enjoy learning maths! Because maths is really an important subject,\" said Mr Wang, the headmaster."
       ],
       "handout": {
@@ -752,7 +752,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "To make students be more interested in maths, the headmaster (校长) in No.2 Middle School even organizes (组织) some activities, such as calculation (计算) games and brain teaser (脑筋急转弯) games.",
+          "en": "To make students more interested in maths, the headmaster (校长) in No.2 Middle School even organizes (组织) some activities, such as calculation (计算) games and brain teaser (脑筋急转弯) games.",
           "zh": "为了让学生对数学更感兴趣，第二中学的校长甚至组织了一些活动，比如计算游戏和脑筋急转弯游戏。",
           "words": [
             {
@@ -1695,7 +1695,7 @@ window.JINAN_PAPERS.push({
         "<b>Prepare (准备) for the first school day.</b>",
         "Before going to bed, you should think about what you'll wear. Go to bed early the night before. Try to get a good night's sleep, even if you're very excited. ____23____. That way, you won't forget anything.",
         "<b>Eat breakfast.</b>",
-        "You need to get up early and you can have enough time to eat a big breakfast. ____24____. But don't eat too much or too less.",
+        "You need to get up early and you can have enough time to eat a big breakfast. ____24____. But don't eat too much or too little.",
         "<b>Try to be brave (勇敢).</b>",
         "Try to be brave at school and in class. Say \"Hi\" to your new classmates and new teachers bravely. Why not make new friends and talk with them at lunchtime? ____25____.",
         "I think after the first day of school, you will find the school life is interesting."
@@ -1704,7 +1704,7 @@ window.JINAN_PAPERS.push({
         "title": "阅读理解七选五 · 校园生活建议类衔接解题讲义",
         "corePoints": [
           "首段双空逻辑清晰（第21–22题）：第21空紧跟“you may have to find your new classroom...”并列列举开学挑战，选 D（And you may also have more subjects and homework）；第22空位于首段末尾、三条加粗小标题之前，必选引出建议的过渡句 C（Here are some tips (小贴士) that will help you）。",
-          "三大加粗小标题各对应一空（第23–25题）：① Prepare 栏紧扣空后“That way, you won't forget anything（那样你就不会忘带任何东西）”→ 选 A（Pack (整理) your schoolbag）；② Eat breakfast 栏紧扣“eat a big breakfast”→ 选具体早餐食物 G（You can eat an egg, some bread and a bottle of milk）；③ Try to be brave 栏紧扣“make new friends”→ 选 E（Take part in some school activities can also help you make more friends）。",
+          "三大加粗小标题各对应一空（第23–25题）：① Prepare 栏紧扣空后“That way, you won't forget anything（那样你就不会忘带任何东西）”→ 选 A（Pack (整理) your schoolbag）；② Eat breakfast 栏紧扣“eat a big breakfast”→ 选具体早餐食物 G（You can eat an egg, some bread and a bottle of milk）；③ Try to be brave 栏紧扣“make new friends”→ 选 E（Taking part in some school activities can also help you make more friends）。",
           "两条干扰项 B、F 精准排除：B 语气空泛且无段内逻辑落点；F（你可能会发现初中生活没意思）与尾句“you will find the school life is interesting”语义相反。"
         ],
         "vocabulary": [
@@ -1740,7 +1740,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "key": "E",
-          "text": "Take part in some school activities can also help you make more friends",
+          "text": "Taking part in some school activities can also help you make more friends",
           "zh": "参加一些学校活动也能帮助你交到更多朋友"
         },
         {
@@ -1824,7 +1824,7 @@ window.JINAN_PAPERS.push({
           "answer": "E",
           "score": 2,
           "knowledgePoint": "七选五 · 关键词呼应（make new friends ↔ make more friends）",
-          "analysis": "本节小标题为“Try to be brave (勇敢).”，空前句提议“Why not make new friends and talk with them at lunchtime?”（为什么不交新朋友并在午饭时和他们聊聊天呢？）。E 项“Take part in some school activities can also help you make more friends”用 also 补充另一条交朋友的途径，与前句 make new friends 紧密呼应。参考答案：E。",
+          "analysis": "本节小标题为“Try to be brave (勇敢).”，空前句提议“Why not make new friends and talk with them at lunchtime?”（为什么不交新朋友并在午饭时和他们聊聊天呢？）。E 项“Taking part in some school activities can also help you make more friends”用 also 补充另一条交朋友的途径，与前句 make new friends 紧密呼应。参考答案：E。",
           "handout": {
             "core": "前句 make new friends ↔ E 项 can also help you make more friends。",
             "trap": "注意排除含义负面的 F 项，以及与交友细节不直接相连的 B 项。",
@@ -1995,7 +1995,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "But don't eat too much or too less.",
+          "en": "But don't eat too much or too little.",
           "zh": "但不要吃得太多或太少。",
           "words": []
         },
@@ -2044,7 +2044,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "[[25|Take part in some school activities can also help you make more friends]].",
+          "en": "[[25|Taking part in some school activities can also help you make more friends]].",
           "zh": "参加一些学校活动也能帮助你交到更多朋友。",
           "words": [
             {
@@ -2069,7 +2069,7 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "Dialogue · Clubs, Daily Routine and Birthday Party",
       "passage": [
-        "A: Hi, Lily! ____26____\nB: I want to join the music club.\nA: Can you sing or dance?\nB: No, but I can play the guitar. ____27____\nA: I like drawing. So I want to join the art club.\nA: That's great. ____28____\nB: I usually get up at 6:30 a.m.\nA: That's too early. Oh, tomorrow is my birthday. ____29____\nB: Sure! I'll bring a small gift. ____30____\nA: Red. I love red so much. Thanks a lot!"
+        "A: Hi, Lily! ____26____\nB: I want to join the music club.\nA: Can you sing or dance?\nB: No, but I can play the guitar. ____27____\nA: I like drawing. So I want to join the art club.\nB: That's great. ____28____\nA: I usually get up at 6:30 a.m.\nB: That's too early. Oh, tomorrow is my birthday. ____29____\nA: Sure! I'll bring a small gift. ____30____\nB: Red. I love red so much. Thanks a lot!"
       ],
       "handout": {
         "title": "补全对话 · 七上高频交际问句一一对应讲义",
@@ -2189,7 +2189,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 1,
           "knowledgePoint": "情景交际 · 询问日常作息时间（What time ...）",
-          "analysis": "下句 B 回答“I usually get up at 6:30 a.m.”（我通常早上6点半起床），可知问句询问起床时间，直接对应 D 项“What time do you usually get up?”。参考答案：D。",
+          "analysis": "下句 A 回答“I usually get up at 6:30 a.m.”（我通常早上6点半起床），可知问句询问起床时间，直接对应 D 项“What time do you usually get up?”。参考答案：D。",
           "handout": {
             "core": "答语 I usually get up at 6:30 a.m. → What time do you usually get up?（D）。",
             "trap": "无。",
@@ -2229,7 +2229,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 1,
           "knowledgePoint": "情景交际 · 发出邀请与答应赴约（Can you come ...? / Sure!）",
-          "analysis": "空前 A 说“Oh, tomorrow is my birthday.”（哦，明天是我的生日），空后 B 欣然答应“Sure! I'll bring a small gift.”（当然可以！我会带一份小礼物）。可见 A 正在邀请 B 来参加自己的生日派对，选 B 项“Can you come to my birthday party?”。参考答案：B。",
+          "analysis": "空前 B 说“Oh, tomorrow is my birthday.”（哦，明天是我的生日），空后 A 欣然答应“Sure! I'll bring a small gift.”（当然可以！我会带一份小礼物）。可见 B 正在邀请 A 来参加自己的生日派对，选 B 项“Can you come to my birthday party?”。参考答案：B。",
           "handout": {
             "core": "tomorrow is my birthday + 答语 Sure! I'll bring a small gift → Can you come to my birthday party?（B）。",
             "trap": "A、C、D 均为特殊疑问句，无法用“Sure!”来回答。",
@@ -2269,7 +2269,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "情景交际 · 询问最喜欢的颜色",
-          "analysis": "下句 A 回答“Red. I love red so much. Thanks a lot!”（红色。我非常喜欢红色。太感谢了！），可见 B 为了挑选礼物询问 A 最喜欢的颜色，选 C 项“What's your favorite color?”。参考答案：C。",
+          "analysis": "下句 B 回答“Red. I love red so much. Thanks a lot!”（红色。我非常喜欢红色。太感谢了！），可见 B 为了挑选礼物询问 A 最喜欢的颜色，选 C 项“What's your favorite color?”。参考答案：C。",
           "handout": {
             "core": "答语 Red. I love red so much. → What's your favorite color?（C）。",
             "trap": "无。",
@@ -2325,26 +2325,26 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "A: That's great. [[28|What time do you usually get up?]]",
-          "zh": "A：那太棒了。你通常几点起床？",
+          "en": "B: That's great. [[28|What time do you usually get up?]]",
+          "zh": "B：那太棒了。你通常几点起床？",
           "words": []
         },
         {
           "para": 1,
-          "en": "B: I usually get up at 6:30 a.m.",
-          "zh": "B：我通常早上6点半起床。",
+          "en": "A: I usually get up at 6:30 a.m.",
+          "zh": "A：我通常早上6点半起床。",
           "words": []
         },
         {
           "para": 1,
-          "en": "A: That's too early. Oh, tomorrow is my birthday. [[29|Can you come to my birthday party?]]",
-          "zh": "A：那太早了。哦，明天是我的生日。你能来参加我的生日派对吗？",
+          "en": "B: That's too early. Oh, tomorrow is my birthday. [[29|Can you come to my birthday party?]]",
+          "zh": "B：那太早了。哦，明天是我的生日。你能来参加我的生日派对吗？",
           "words": []
         },
         {
           "para": 1,
-          "en": "B: Sure! I'll bring a small gift. [[30|What's your favorite color?]]",
-          "zh": "B：当然可以！我会带一份小礼物。你最喜欢的颜色是什么？",
+          "en": "A: Sure! I'll bring a small gift. [[30|What's your favorite color?]]",
+          "zh": "A：当然可以！我会带一份小礼物。你最喜欢的颜色是什么？",
           "words": [
             {
               "w": "gift",
@@ -2355,8 +2355,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "A: Red. I love red so much. Thanks a lot!",
-          "zh": "A：红色。我非常喜欢红色。非常感谢！",
+          "en": "B: Red. I love red so much. Thanks a lot!",
+          "zh": "B：红色。我非常喜欢红色。非常感谢！",
           "words": []
         }
       ]
@@ -2373,7 +2373,7 @@ window.JINAN_PAPERS.push({
         "\"____37____ can you talk?\" Leo asks in surprise.",
         "\"Because an angel (天使) does the ____38____ to give me life after you paint me.\" Andy says.",
         "Andy has the same ____39____ as Leo, he likes painting, too. They become good friends soon. With Andy's help, Leo practices painting day and night to become a(n) ____40____ painter. They become famous and have much money.",
-        "One night, a man wants to steal (偷) things in Leo's house. When he walks ____41____ the painting, Andy runs out of it and catches (抓住) him quickly. After that, all the ____42____ know about the magic painting and come to buy it, ____43____ Leo and Andy say no to all of them. In the end, they use all their money to ____44____ an art school, they want to help the children to improve their painting ____45____. The story shows that art makes wonders and friends bring a wonderful life."
+        "One night, a man wants to steal (偷) things in Leo's house. When he walks ____41____ the painting, Andy runs out of it and catches (抓住) him quickly. After that, all the ____42____ know about the magic painting and come to buy it, ____43____ Leo and Andy say no to all of them. In the end, they use all their money to ____44____ an art school, they want to help the children to improve their painting ____45____. The story shows that art works wonders and friends bring a wonderful life."
       ],
       "handout": {
         "title": "完形填空 · 记叙童话故事与七上高频核心搭配讲义",
@@ -3208,7 +3208,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "The story shows that art makes wonders and friends bring a wonderful life.",
+          "en": "The story shows that art works wonders and friends bring a wonderful life.",
           "zh": "这个故事表明，艺术创造奇迹，朋友带来美好的生活。",
           "words": [
             {

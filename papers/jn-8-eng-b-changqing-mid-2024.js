@@ -532,9 +532,9 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "主旨推理 · 综合第4、5段作者关于家庭教育的核心观点",
-          "analysis": "定位第 4、5 段作者评论：第 4 段指出“Parents are responsible for **telling children what are impolite and can't be accepted**. Only by pointing out their **small mistake**, parents can stop them from making bigger ones.”（父母有责任告诉孩子什么是无礼和不可接受的，指出小错才能防微杜渐）；第 5 段强调“it is necessary for them to **set examples themselves**. Also, they should **pass on these values** to their children.”（父母有必要以身作则并传递正确价值观）。综合两段即 B 项：父母应当教导孩子明辨是非并树立好榜样。A 项与 pass on these values 相反，C 项颠倒了身教与言传，D 项与原文“指出小错以防犯大错”相悖。官方答案：B。",
+          "analysis": "定位第 4、5 段作者评论：第 4 段指出“Parents are responsible for **telling children what is impolite and can't be accepted**. Only by pointing out their **small mistake**, parents can stop them from making bigger ones.”（父母有责任告诉孩子什么是无礼和不可接受的，指出小错才能防微杜渐）；第 5 段强调“it is necessary for them to **set examples themselves**. Also, they should **pass on these values** to their children.”（父母有必要以身作则并传递正确价值观）。综合两段即 B 项：父母应当教导孩子明辨是非并树立好榜样。A 项与 pass on these values 相反，C 项颠倒了身教与言传，D 项与原文“指出小错以防犯大错”相悖。官方答案：B。",
           "handout": {
-            "core": "第 4 段明辨是非（telling children what are impolite）+ 第 5 段以身作则（set examples themselves）→ 选 B。",
+            "core": "第 4 段明辨是非（telling children what is impolite）+ 第 5 段以身作则（set examples themselves）→ 选 B。",
             "trap": "D 项错在原文强调指出“小错（small mistake）”以防止大错，而不是只关注大错。",
             "vocab": [
               "be responsible for 对……负责",
@@ -670,7 +670,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Parents are responsible (负责的) for telling children what are impolite and can't be accepted.",
+          "en": "Parents are responsible (负责的) for telling children what is impolite and can't be accepted.",
           "zh": "父母有责任告诉孩子哪些行为是不礼貌且不可接受的。",
           "words": [
             {
@@ -692,7 +692,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Only by pointing out their small mistake, parents can stop them from making bigger ones.",
+          "en": "Only by pointing out their small mistakes can parents stop them from making bigger ones.",
           "zh": "只有指出孩子的小错误，父母才能阻止他们犯下更大的错误。",
           "words": [
             {
@@ -746,7 +746,7 @@ window.JINAN_PAPERS.push({
         "A viral (爆红) video showing a school girl first argued with and kicked (踢) her mother and then a passenger tried to stop her. This video has started an online discussion about children's upbringing (教养).",
         "It all started when the woman and her daughter took the wrong subway. They got off at a station after realizing that. Then the girl began to argue with her mother, though the mother was carrying their bags, the girl offering little or no help. During the argument, the girl kicked her mother six times.",
         "When the girl kicked her mother, the mother just stood there. And she wasn't angry with her daughter for kicking her at all.",
-        "Parents are responsible (负责的) for telling children what are impolite and can't be accepted. Only by pointing out their small mistake, parents can stop them from making bigger ones.",
+        "Parents are responsible (负责的) for telling children what is impolite and can't be accepted. Only by pointing out their small mistakes can parents stop them from making bigger ones.",
         "To be good parents, it is necessary for them to set examples themselves. Also, they should pass on these values (价值观) to their children."
       ]
     },
@@ -1012,7 +1012,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The 12-year-old Sun Xiao was riding home when a man suddenly jumped out from the roadside, stopped him and rode Sun Xiao's bike away.",
+          "en": "12-year-old Sun Xiao was riding home when a man suddenly jumped out from the roadside, stopped him and rode Sun Xiao's bike away.",
           "zh": "12 岁的孙肖正在骑车回家，突然一名男子从路边跳出来拦住他，并骑走了他的自行车。",
           "words": [
             {
@@ -1202,7 +1202,7 @@ window.JINAN_PAPERS.push({
       ],
       "passage": [
         "Teenager safety (安全) is becoming a serious problem these days. According to a survey, all kinds of accidents happen to teenagers in China every year.",
-        "The 12-year-old Sun Xiao was riding home when a man suddenly jumped out from the roadside, stopped him and rode Sun Xiao's bike away. Sun Xiao was really scared, but he didn't run after the robber (盗匪). Instead, he called the police quickly.",
+        "12-year-old Sun Xiao was riding home when a man suddenly jumped out from the roadside, stopped him and rode Sun Xiao's bike away. Sun Xiao was really scared, but he didn't run after the robber (盗匪). Instead, he called the police quickly.",
         "\"Safety is the most important,\" Sun Xiao said. He remembered what his teacher told him in his <u>first aid</u> class. \"It is not safe to run after a man who is much stronger than you.\"",
         "Sun Xiao is a junior school student. His school is one of the first to have first aid education in China. Junior 1 students at the school must take the class once a week. The first aid classes are to teach students skills so that they can save themselves in the dangerous situation.",
         "Students at his school often learn by role-playing in first aid classes. \"I acted as a stranger knocking (敲) at the door. A classmate stood inside the door and asked several questions before letting me in. Then we changed roles and did it again,\" Liu Lei said. \"We learned a lot while having fun at role-playing.\"",
@@ -1285,7 +1285,7 @@ window.JINAN_PAPERS.push({
           "knowledgePoint": "细节理解 · 定位第3段太空垃圾的危害（break satellites / dangerous to astronauts / crash）",
           "analysis": "定位第 3 段：“even a very small piece can **break important satellites or become dangerous to astronauts**. If the smallest piece of rubbish **crashed (碰撞) a spaceship**, something would go wrong.”（哪怕极小的碎片也会撞坏重要卫星或危及宇航员安全，撞上飞船就会出故障）。这正对应 D 项：它可能撞上其他航天器并造成损毁或人员伤亡。A 项是解决措施而非危害，B、C 两项文中均未提及。官方答案：D。",
           "handout": {
-            "core": "第 3 段 break important satellites / become dangerous to astronauts / crashed a spaceship → 选 D。",
+            "core": "第 3 段 break important satellites / become dangerous to astronauts / crashed into a spaceship → 选 D。",
             "trap": "不要混淆第 5 段的清理手段（burn up in the atmosphere）与太空垃圾造成危害的原因。",
             "vocab": [
               "satellite n. 卫星",
@@ -1544,7 +1544,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "For example, when a US satellite crashed an old Russian rocket in 2009, it broke into more than 2,000 pieces, increasing the amount of space rubbish.",
+          "en": "For example, when a US satellite crashed into an old Russian rocket in 2009, it broke into more than 2,000 pieces, increasing the amount of space rubbish.",
           "zh": "例如，2009 年一颗美国卫星撞上一枚俄罗斯旧火箭后，碎成了 2,000 多块碎片，增加了太空垃圾的数量。",
           "words": [
             {
@@ -1660,7 +1660,7 @@ window.JINAN_PAPERS.push({
         "Many people know that rubbish is a big problem on the planet Earth. What many people don't know is that rubbish has become a problem in outer space too.",
         "According to BBC News, there are more than 22,000 pieces of space rubbish around the Earth. And <u>these</u> are just the things that we can see from the Earth. There are also millions of smaller pieces of rubbish that we can't see.",
         "Things, like bits of old spaceships or satellites (卫星), move around the planet so fast that even a very small piece can break important satellites or become dangerous to astronauts. If the smallest piece of rubbish crashed (碰撞) a spaceship, something would go wrong.",
-        "To make things worse, when two things in space crash, they break into many smaller pieces. For example, when a US satellite crashed an old Russian rocket in 2009, it broke into more than 2,000 pieces, increasing the amount of space rubbish.",
+        "To make things worse, when two things in space crash, they break into many smaller pieces. For example, when a US satellite crashed into an old Russian rocket in 2009, it broke into more than 2,000 pieces, increasing the amount of space rubbish.",
         "To make space rubbish less, countries have agreed that all new space tools can only stay in space for 25 years at most. Each tool must be built to fall safely into the Earth's atmosphere (大气层) after that time. In the upper parts of the atmosphere, it will burn up.",
         "Many scientists also suggest different ways to clean up space rubbish. In England, scientists are testing a special net that can be sent into space. The net catches the rubbish and then pulls it into the Earth's atmosphere to burn up. The Germans are building robots that can collect pieces of space rubbish and bring them back to the Earth to make it safe.",
         "\"The problem is becoming more difficult because we're sending more things into space to help people use their mobile phones and computers,\" says Marco Castronuovo, an Italian space researcher.",
@@ -3433,7 +3433,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "75",
           "num": 75,
-          "stem": "It's a high time for us to show our ______ (kind) to others.",
+          "stem": "It's high time for us to show our ______ (kind) to others.",
           "answer": "kindness",
           "accept": [
             "kindness"
@@ -3616,7 +3616,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "It's a high time for us to show our [[75|kindness]] to others.",
+          "en": "It's high time for us to show our [[75|kindness]] to others.",
           "zh": "现在正是我们该向他人展现我们的善意的时候了。",
           "words": [
             {
@@ -3630,7 +3630,7 @@ window.JINAN_PAPERS.push({
       "passage": [
         "If an old man suddenly falls down in front of you, will you help him? Most of us would choose to help him (66) ______ we know it's the right thing to do. But others might refuse (67) ______ (do) so. In my opinion, we should not only think about (68) ______ (we) but others as well.",
         "I've had an experience like this before. I saw a woman walking with a baby in her arms while it (69) ______ (rain) heavily. They were both wet because they don't have (70) ______ umbrella. I held out my umbrella for them (71) ______ (quick). I walked several miles with them till they got home. The woman thanked me a lot for what I (72) ______ (do) for her. At that moment, I had such a strong feeling of satisfaction. Offering help to people (73) ______ trouble can make them feel really warm. And perhaps one day we'll become the one who needs help. So why don't we just reach out a helpful hand whenever we can. The more we trust and help each other, the (74) ______ (good) our world will be.",
-        "It's a high time for us to show our (75) ______ (kind) to others."
+        "It's high time for us to show our (75) ______ (kind) to others."
       ]
     },
     {

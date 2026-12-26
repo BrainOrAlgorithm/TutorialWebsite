@@ -2558,7 +2558,7 @@ window.JINAN_PAPERS.push({
           "num": 47,
           "points": 2,
           "score": 2,
-          "stem": "What can Susan do to help you relaxed?",
+          "stem": "What can Susan do to help you relax?",
           "options": [
             {
               "key": "A",
@@ -2890,7 +2890,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "C · The Geography of China",
       "passage": [
         "China is a country in East Asia. It is large in more than one way. More than 1.4 billion people live here. That's about a fifth of all the people on Earth! And China is the third or fourth largest country by total area in the world. It covers about 3.7 million square miles.",
-        "This large country has many different kinds of land. It has some very low areas of land. In fact, the sixth lowest point on Earth is in China. It is Ayding Lake in the Turpan Depression (吐鲁番盆地). Other parts of China have mountains. For example, part of the Himalayan mountain is in the west part of the country. This area has some of the highest mountains in the world.",
+        "This large country has many different kinds of land. It has some very low areas of land. In fact, the sixth lowest point on Earth is in China. It is Ayding Lake in the Turpan Depression (吐鲁番盆地). Other parts of China have mountains. For example, part of the Himalayan mountains is in the west part of the country. This area has some of the highest mountains in the world.",
         "The snow in the mountains is a source (源头) of many rivers. In fact, the snow makes two of China's most important rivers. They are the Yellow River and the Yangtze River. The Yellow River is China's second longest river. It is very special to the Chinese people, as it was the birthplace of Chinese civilization (文明). The Yangtze River is the longest river in Asia and the third longest river in the world!",
         "There are thousands of rivers in China. But there is still desert in the country. And rainforests are also in some areas of the country. So visitors can enjoy <u>diverse</u> landscapes (景色) in this country!"
       ],
@@ -2920,7 +2920,7 @@ window.JINAN_PAPERS.push({
           "num": 51,
           "points": 2,
           "score": 2,
-          "stem": "What can NOT we learn from the first paragraph about China?",
+          "stem": "What can we NOT learn from the first paragraph about China?",
           "options": [
             {
               "key": "A",
@@ -3062,7 +3062,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "B",
-              "text": "the Himalayan mountain"
+              "text": "the Himalayan mountains"
             },
             {
               "key": "C",
@@ -3206,7 +3206,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "For example, part of the Himalayan mountain is in the west part of the country. This area has some of the highest mountains in the world.",
+          "en": "For example, part of the Himalayan mountains is in the west part of the country. This area has some of the highest mountains in the world.",
           "zh": "例如，喜马拉雅山脉的一部分就在中国的西部，这个地区有一些世界上最高的山。",
           "words": []
         },
@@ -3295,7 +3295,7 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "D · Life Is the Coffee, Not the Cups",
       "passage": [
-        "A group of old classmates, who have succeeded in their work, got together to visit their teacher. Their conversation soon turned to complaining (抱怨) about the stress in their work and life. The teacher went to the kitchen and returned with a large pot of coffee and many cups. Some of the cups are expensive and lovely, but some are cheap and not beautiful. The teacher told them to help themselves to the coffee.",
+        "A group of old classmates, who have succeeded in their work, got together to visit their teacher. Their conversation soon turned to complaining (抱怨) about the stress in their work and life. The teacher went to the kitchen and returned with a large pot of coffee and many cups. Some of the cups were expensive and lovely, but some were cheap and not beautiful. The teacher told them to help themselves to the coffee.",
         "When all the students had a cup of coffee in hand, the teacher said, \"Have you noticed all the nice-looking expensive cups were taken, leaving behind the cheap ones? It's OK for you to want only the best for yourselves, but that is why you have the stress in your work and life even if you're very successful now.\"",
         "\"All of you really wanted the coffee, not the cups, but you chose the best cups and were eyeing each other's cups.\"",
         "\"Now think about this, life is the coffee, and money and position in society are the cups. They are just tools to hold life. They do not change the quality (质量) of life. Sometimes, we just care about the cups, and we fail to enjoy the coffee. So, don't let the cups drive you, enjoy the coffee instead.\""
@@ -3572,7 +3572,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Some of the cups are expensive and lovely, but some are cheap and not beautiful.",
+          "en": "Some of the cups were expensive and lovely, but some were cheap and not beautiful.",
           "zh": "有些杯子又贵又好看，但有些既便宜又不漂亮。",
           "words": []
         },
@@ -4202,7 +4202,7 @@ window.JINAN_PAPERS.push({
         "Being successful is not easy. However, a study shows that successful people have similar habits. For example, starting a day right is very important to them. ___76___",
         "<b>• Get up an hour early.</b>\nGetting up an hour early is a good way to start the day. ___77___ Benjamin Franklin would probably agree. He once said, \"Early to bed, early to rise, makes a man healthy, wealthy and wise.\"",
         "<b>• ___78___</b>\nAfter brushing your teeth, drink a glass of water with lemon juice. Why? Health experts (专家) say that this drink can jump-start (推动) your body's cells (细胞), and keep them moving throughout the day.",
-        "<b>• Don't jump into social media (社交媒体) as soon as you wake up.</b>\n___79___ You decide to open up your Weibo. Well, don't. Why? Because it may bring unhealthy feelings. You see a Weibo post about some society problems and the heated discussion pulls you in. Before you know it, an hour has passed, and you're angry with people you don't even know.",
+        "<b>• Don't jump into social media (社交媒体) as soon as you wake up.</b>\n___79___ You decide to open up your Weibo. Well, don't. Why? Because it may bring unhealthy feelings. You see a Weibo post about some social problems and the heated discussion pulls you in. Before you know it, an hour has passed, and you're angry with people you don't even know.",
         "<b>• Exercise!</b>\nThe middle of the day is a busy time for most people. By the end of the day, you may not have the time or energy to exercise. Exercising in the morning stops that from happening.",
         "Isabel Smith, one of the experts, said, \"___80___ The result was amazing.\" She also said that she would try her best to keep doing it."
       ],
@@ -4657,7 +4657,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "You see a Weibo post about some society problems and the heated discussion pulls you in.",
+          "en": "You see a Weibo post about some social problems and the heated discussion pulls you in.",
           "zh": "你看到一条关于一些社会问题的微博，激烈的讨论把你卷了进去。",
           "words": [
             {

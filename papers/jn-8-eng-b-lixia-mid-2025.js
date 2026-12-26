@@ -847,13 +847,12 @@ window.JINAN_PAPERS.push({
         "<b>WHO</b>: For any community (社区) member (must be over 18 years old), volunteer, teacher or parent who communicates with young people.",
         "<b>WHAT</b>: Youth Mental (心理的) Health First Aid is an 11-hour course that teaches those who take part in the course about young people's common mental health.",
         "<b>SUBJECTS</b>: How to help young people solve mental health problems.",
-        "<b>WHEN</b>:\n- <b>May 7th</b> • 5 p.m.—9 p.m.\n- <b>June 5th</b> • 9 a.m.—11:30 a.m. or 2:30 p.m.—5:00 p.m. (the same in the morning and in the afternoon)\n- <b>June 17th</b> • 8 a.m.—12:30 a.m.",
+        "<b>WHEN</b>:\n- <b>May 7th</b> • 5 p.m.—9 p.m.\n- <b>June 5th</b> • 9 a.m.—11:30 a.m. or 2:30 p.m.—5:00 p.m. (the same in the morning and in the afternoon)\n- <b>June 17th</b> • 8 a.m.—12:30 p.m.",
         "<b>Address</b>: Green Ave. Public Library-300N. Green Ave.",
         "If you would like to book (预定) the courses, you can visit our website: <u>Http://mentalhealth.com</u>\nOR send an email to <u>JessicaBrown@highschools.org</u>\nOR visit Ms. Brown's office—3500 Mountain Li Dr. Green Ave.",
         "<b>WHY</b>:\n1 in 10 persons in the community feels sad or hopeless every day for two weeks.\nYoung people who have an adult (成人) to ask for help are less possible to hurt themselves.",
         "<b>Thanks to the Project Mental Health, we offer the course for free.</b>"
       ],
-      "passageZh": "欢迎参加健康急救课程\n面向对象：年满18周岁的任何社区成员、志愿者、教师或与青少年交流的家长。\n课程简介：青少年心理健康急救是一门11小时的课程，向参与者讲授青少年常见的心理健康知识。\n课程主题：如何帮助青少年解决心理健康问题。\n上课时间：5月7日（下午5:00—9:00）；6月5日（上午9:00—11:30或下午2:30—5:00，上下午内容相同）；6月17日（上午8:00—12:30）。\n地点：格林大道公共图书馆（格林大道北300号）。\n预约方式：如需预定课程，可访问官网 Http://mentalhealth.com，或发送邮件至 JessicaBrown@highschools.org，或前往布朗女士的办公室（格林大道历山路3500号）。\n开设原因：社区中每10个人里就有1人连续两周每天感到悲伤或绝望；有成年人可求助的青少年更不容易伤害自己。\n感谢“心理健康项目”的支持，我们免费提供该课程。",
       "handout": {
         "title": "阅读理解 A 篇专题讲义 · 社区公告类应用文“限定条件核查 + 时间换算 + 渠道计数”",
         "corePoints": [
@@ -1155,7 +1154,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "WHEN: - May 7th • 5 p.m.—9 p.m. - June 5th • 9 a.m.—11:30 a.m. or 2:30 p.m.—5:00 p.m. (the same in the morning and in the afternoon) · June 17th • 8 a.m.—12:30 a.m.",
+          "en": "WHEN: - May 7th • 5 p.m.—9 p.m. - June 5th • 9 a.m.—11:30 a.m. or 2:30 p.m.—5:00 p.m. (the same in the morning and in the afternoon) · June 17th • 8 a.m.—12:30 p.m.",
           "zh": "课程时间：5月7日（17:00—21:00）；6月5日（9:00—11:30或14:30—17:00，上下午课程内容相同）；6月17日（上午8:00—12:30）。",
           "words": []
         },
@@ -1231,7 +1230,6 @@ window.JINAN_PAPERS.push({
         "Three hours later, when she was about to pass out (昏迷), the hotel doorkeeper finally opened the door. That day, she was amazingly saved from death. Later, she asked the doorkeeper how he came to open the door, as it was not part of his daily work. The doorkeeper explained, \"I have been working at this hotel for 20 years and hundreds of workers come in and out every day. You are one of the few people who say hi to me in the morning and say goodbye to me at night. Many people never noticed me. But today when you reported for work, you greeted me as usual with a 'Hi'. But this evening, I noticed that I didn't hear your usual 'Goodbye. See you tomorrow.' That's when I knew something was wrong and decided to check around. I always look forward to your 'Hi' and 'Goodbye' because they tell me that I'm an important person.\"",
         "We should be good to everyone we meet as they may be the ones to help us some day in the future."
       ],
-      "passageZh": "蒂娜是一位开朗的女士，在一家大酒店当厨师。一天结束日常工作后，她走进冷藏库检查第二天需要的肉。不幸的是，门在她身后自动关上了，把她锁在了里面。\n她吓坏了，大声呼喊并拼尽全力拍打库门，却没有人能听到她的呼救声。大多数员工已经下班离开，而且从外面根本听不到密闭冷藏库里传出的声音。\n三个小时后，就在她快要昏迷时，酒店门卫终于打开了门。那天，她奇迹般地死里逃生。后来她问门卫是怎么想到去开冷藏库门的，因为这并不是他的日常工作。门卫解释说：“我在这家酒店工作了20年，每天有几百名员工进进出出。你是极少数早上向我问好、晚上向我道别的人之一。许多人从未注意过我。可今天你来上班时照常对我说了‘嗨’，但傍晚我发现没听到你平时的那句‘再见，明天见’。那一刻我就知道出事了，于是决定四处查看。我一直期待着你的‘嗨’和‘再见’，因为它们让我觉得自己是一个重要的人。”\n我们应当善待遇到的每一个人，因为他们也许会在未来的某一天成为帮助我们的人。",
       "handout": {
         "title": "阅读理解 B 篇专题讲义 · 温情记叙文“反向审题 + 人物心理体察 + 尾段主旨升华”",
         "corePoints": [
@@ -1669,7 +1667,6 @@ window.JINAN_PAPERS.push({
         "Though every child is different in how they eat when bored, it is useful to know that how their parents give food might make a bad difference to this habit. Although it's easy to use food as a way to help children, using food for comfort might cause stronger food cravings (欲望) when they feel upset later. Parents and caregivers should remember that this quick fix could bring future problems.",
         "The team hopes to build on their findings by studying more other unhappy feelings in children, and provide good advice for families to work through the difficulties with children's eating habits in better ways."
       ],
-      "passageZh": "丽贝卡·斯通博士的一项新研究表明，与处于正常情绪时相比，年仅四岁的孩子在感到无聊时就会吃得更多。\n科学家们研究了哪些行为会让孩子在经历坏情绪时更容易进食。通常当孩子感到无聊或难过等负面情绪时，父母或照料者会用食物来让他们感觉好一些。然而，这种被称为“用食物安抚情绪”的习惯，似乎会让孩子在不开心的时刻更容易吃得过多。久而久之，进食过量会影响孩子的身心健康。\n斯通博士强调，经历负面情绪对培养孩子的自我意识和创造力至关重要，因此她并不认为孩子应该远离无聊。相反，她建议孩子学会在不靠吃东西来获得安慰的情况下体验无聊感。她还建议家长在孩子无聊时帮助他们专注于其他事情，或者改变家庭食物环境，降低孩子无聊时进食的可能性。\n尽管每个孩子在无聊时的进食表现各不相同，但了解父母给予食物的方式可能对这一习惯造成不良影响很有帮助。尽管用食物安抚孩子很容易做到，但这样做可能会让他们以后心烦时产生更强烈的食欲。父母和照料者应当牢记，这种权宜之计可能会带来未来的隐患。\n研究团队希望在现有发现的基础上，继续研究儿童的其他负面情绪，并为家庭提供良好建议，以便用更好的方式应对儿童饮食习惯方面的难题。",
       "handout": {
         "title": "阅读理解 C 篇专题讲义 · 科研科普文“首段抓主题 + 专家建议同义转换 + 末段看展望”",
         "corePoints": [
@@ -2093,7 +2090,6 @@ window.JINAN_PAPERS.push({
         "The challenge (挑战) for each of us is to not let the day go by without filling our Happiness Bottle. That takes some planning. Many of us probably need to pencil happiness activities into our schedule (日程表), or we will fill our schedule with those Necessary and Voluntary Tasks.",
         "This week, think about how your time is being spent. Are you doing enough activities that bring joy to your life? Or are the Necessary and Voluntary Tasks using up all your time? At the end of the day, hopefully, we've done all we can do to make sure that our Happiness Bottle is full."
       ],
-      "passageZh": "我们支配时间的方式可以归类为三个“瓶子”，分别是“必需任务瓶”、“志愿任务瓶”和“快乐瓶”。\n每天，我们都花时间用诸如赚钱、买食物、付账单这类实用的事情来填满“必需任务瓶”。接着，我们用“志愿任务”填满另一个瓶子。这些是我们为他人所做的事，也许并不喜欢，但还是会去做，比如送孩子去参加活动、为家人做饭、给家人洗衣服。这两个瓶子非常重要，因为如果每天不把它们装满就会出问题。\n然而，我们常常忘了装满第三个瓶子——“快乐瓶”。这个瓶子里装的是能让我们开心的活动。一天结束时，你的“快乐瓶”有时是空的吗？在忙完所有必需任务和志愿任务的间隙，时间飞逝而过，不知不觉间就到了睡觉时间。我们都有过这样的日子。\n这就是为什么每天我们都得花些心思去填满自己的“快乐瓶”。大多数日子里，我通过上舞蹈课来填满它，每次下课离开时总比进去时更开心。这周，我有幸参加了社区的一次吉他排练。我们展示了音乐才华，并为慈善活动排练音乐。那是一段充满乐趣、友谊和音乐创作的时光。傍晚结束时，我的“快乐瓶”满到了瓶口。\n对我们每个人而言，真正的挑战在于不让任何一天在“快乐瓶”空着的情况下溜走。这需要一定的规划。我们中的许多人可能需要把快乐活动提前写入日程表，否则日程表就会被必需任务和志愿任务塞满。\n这周不妨思考一下你的时间是怎么度过的。你做了足够多能给生活带来快乐的活动吗？还是必需任务和志愿任务耗尽了你的全部时间？希望在一天结束时，我们都已竭尽所能，让自己的“快乐瓶”装得满满当当。",
       "handout": {
         "title": "阅读理解 D 篇专题讲义 · 隐喻说理文“三瓶分类辨析 + 熟词指代 + 平衡观主旨”",
         "corePoints": [
@@ -2577,7 +2573,6 @@ window.JINAN_PAPERS.push({
         "British people love their traditions. For example, many still enjoy eating fish and chips on Friday nights. ____44____ Families might cook Japanese food one day, Chinese vegetables cooked in a pan another day, or even enjoy special meals as a weekend celebration.",
         "Dr. Emily Carter, a food expert, says: \"Long ago, British meals were simple and the same every day—like potatoes, boiled vegetables, and meat. Now, children enjoy foods from other countries! Trying new foods with old ones is fun and healthier. ____45____\""
       ],
-      "passageZh": "提到英国美食，你会想到什么？或许是炸鱼薯条，或是配有肉类和蔬菜的周日烤肉。尽管英国菜不如法国菜或意大利菜闻名，但英国正在培养更多顶尖电视大厨来改变这一现状。这些大厨已经成为真正的美食英雄。他们的烹饪节目让英国人尝试有趣且富有创意的烹饪方式。\n看完烹饪节目后，越来越多家庭不再局限于简单的“一肉两菜”或即食食品。有些人现在会买更新鲜优质的食材来做饭，比如新鲜蔬菜。另一些人则表示电视大厨帮助他们提升了厨艺。\n尤其是年轻人正在引领这一变化。大学里的烹饪课变得和体育或音乐社团一样受欢迎，学生们自豪地在网上分享自制美食的照片。\n英国人热爱传统。例如，许多人依然喜欢在周五晚上吃炸鱼薯条。但他们也常常在家尝试烹制世界各地的菜肴。家庭可能一天做日本料理，另一天炒中式蔬菜，甚至把特色大餐当作周末庆祝。\n食品专家艾米丽·卡特博士说：“很久以前，英国的饭菜既简单又千篇一律——比如土豆、水煮蔬菜和肉。如今，孩子们喜爱来自其他国家的美食！将新食物与传统食物结合起来既有趣又更健康，这也有助于英国人更多地了解世界！”",
       "sharedOptions": [
         {
           "key": "A",
@@ -3041,7 +3036,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题1分，满分5分。阅读下面对话，从每题所给的A、B、C、D四个选项中选出一个最佳答案完成对话。",
       "type": "mcq",
       "passage": "Alex: Hi, Lily! You missed school yesterday. What happened?\nLily: Oh, I was feeling under the weather. ____46____ My mom said I should rest and drink warm water.\nAlex: Sorry to hear that. Did you take any medicine?\nLily: Yeah. ____47____\nAlex: Oh, that's great! Don't forget our volunteer project. Can you come tomorrow?\nLily: Of course! ____48____\nAlex: I think we should make a plan first. I'd like to write down our ideas.\nLily: Um... ____49____ Teamwork makes the dream work!\nAlex: Good idea! I will call Max first. He seems to be preparing for the project.\nLily: Yes! ____50____ Hope more students can join us. Let's start now!",
-      "passageZh": "亚历克斯：嗨，莉莉！你昨天没来上学，怎么了？\n莉莉：哦，我身体有点不舒服。我昨天咳嗽得很厉害。妈妈说我应该休息并多喝温水。\n亚历克斯：真遗憾听到这个消息。你吃药了吗？\n莉莉：吃了。所以我现在感觉好多了。\n亚历克斯：哦，那太好了！别忘了我们的志愿项目。你明天能来吗？\n莉莉：当然！我们现在该做什么呢？\n亚历克斯：我觉得我们应该先制定一个计划。我想把我们的想法写下来。\n莉莉：嗯……为什么不再邀请10位同学呢？团队合作让梦想成真！\n亚历克斯：好主意！我先给马克斯打电话。他似乎已经在为这个项目做准备了。\n莉莉：是的！他总是主动帮忙。希望更多同学能加入我们。我们现在就开始吧！",
       "handout": {
         "title": "补全对话专题讲义 · 习语破题 + 问答逻辑咬合",
         "corePoints": [
@@ -3402,10 +3396,9 @@ window.JINAN_PAPERS.push({
         "Before school, Holly took Eco for his first morning ____53____. She felt very tired. It was really cold—and it was so early! But Eco didn't ____54____. He ran, stopped and ran again. It was late when she got back. She quickly ate a piece of bread, took her bag and ran to school. What a ____55____ morning! But that was not all for ____56____ a pet dog.",
         "When Holly walked Eco in the evening, it was quite dark outside. Holly felt nervous. She ran along the road with him, but it was difficult ____57____ Eco often stopped to study the plants and trees and he often tried to catch birds.",
         "A few days went by. One day, it was ____58____ outside. Eco came in and the trouble started. Eco's dirty paws (爪子) left prints (印) everywhere, on the floor, on the sofa... \"Come here, Eco!\" Holly shouted ____59____. She wanted to ____60____ him, but it didn't work.",
-        "She decided to teach Eco a lesson. So that night, Eco was kept in the green house alone. When Holly came to him the next morning, it was really a ____61____. Her mom's plants and flowers were lying on the floor. And the pots (花盆) were broken ____62____ a hundred pieces.",
-        "\"Oh, no,\" says Holly. She realized that it was time to ____63____ the dog. \"He needs to know the rules.\" Every day after school, Holly gave simple ____64____ over and over again to Eco. If he did right, he would get some snacks. For him, it was one ____65____ game. So Eco learned to sit when Holly said, \"Sit!\" He learned to come when Holly said, \"Come here!\" And he didn't get into trouble again!"
+        "She decided to teach Eco a lesson. So that night, Eco was kept in the greenhouse alone. When Holly came to him the next morning, it was really a ____61____. Her mom's plants and flowers were lying on the floor. And the pots (花盆) were broken ____62____ a hundred pieces.",
+        "\"Oh, no,\" said Holly. She realized that it was time to ____63____ the dog. \"He needs to know the rules.\" Every day after school, Holly gave simple ____64____ over and over again to Eco. If he did right, he would get some snacks. For him, it was one ____65____ game. So Eco learned to sit when Holly said, \"Sit!\" He learned to come when Holly said, \"Come here!\" And he didn't get into trouble again!"
       ],
-      "passageZh": "霍莉得到了一只宠物狗，她开心极了！“我想给他取名叫艾科。”霍莉说。\n“那只狗归你负责照料了，霍莉。”爸爸说。“没问题！”霍莉一口答应。\n上学前，霍莉带艾科去进行第一次晨间散步。她觉得很累，天又冷又早！但艾科毫不介意，跑跑停停又继续跑。回来时已经很晚了，她匆匆吃了片面包，抓起书包就往学校跑。真是一个忙碌的早晨！但这还不是照顾宠物狗的全部。\n晚上霍莉遛艾科时，外面很黑，她感到很紧张。她和艾科沿着马路跑，但这很困难，因为艾科总是停下来研究花草树木，还经常想去抓鸟。\n几天过去了。一天，外面下起了雨。艾科跑进屋，麻烦随之而来。他脏兮兮的爪子在地板上、沙发上到处留下脚印……“过来，艾科！”霍莉气呼呼地大喊。她想拦住他，但毫无作用。\n她决定给艾科一点教训，于是那天晚上把艾科独自关在温室里。第二天早上霍莉去看他时，里面真是一团糟：妈妈的花草倒在地上，花盆碎成了上百片。\n“哦，不！”霍莉说。她意识到该训练这只狗了。“他需要懂规矩。”每天放学后，霍莉一遍又一遍地给艾科下达简单的指令。如果他做对了，就能得到零食。对他来说，这是一场令人兴奋的游戏。于是当霍莉说“坐下！”时，艾科学会了坐下；说“过来！”时，他学会了走过来。从此他再也没有惹麻烦了！",
       "handout": {
         "title": "完形填空专题讲义 · 成长记叙文“因果线索 + 固定搭配 + 情感递进”",
         "corePoints": [
@@ -3885,7 +3878,7 @@ window.JINAN_PAPERS.push({
             "trap": "前段刚出现 teach Eco a lesson，不可受原词干扰误选 C。",
             "vocab": [
               "mess n. 杂乱；一团糟",
-              "green house 温室；花房"
+              "greenhouse 温室；花房"
             ]
           },
           "optionsZh": {
@@ -4232,7 +4225,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "She decided to teach Eco a lesson. So that night, Eco was kept in the green house alone.",
+          "en": "She decided to teach Eco a lesson. So that night, Eco was kept in the greenhouse alone.",
           "zh": "她决定给艾科一个教训，于是那天晚上把艾科独自关在温室里。",
           "words": [
             {
@@ -4256,7 +4249,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "\"Oh, no,\" says Holly.",
+          "en": "\"Oh, no,\" said Holly.",
           "zh": "“哦，不！”霍莉说。",
           "words": []
         },
@@ -4341,7 +4334,6 @@ window.JINAN_PAPERS.push({
         "Mrs. Lee checked Mary's throat and ears. \"We need to bring down her fever,\" she said. After Mary took the medicine, Mrs. Lee read stories ____73____ (help) her fall asleep. Then she noticed Emily didn't eat yet. \"Let's make dinner together,\" Mrs. Lee said, helping fix the burned pizza. ____74____ they cooked, Mrs. Lee talked about her days as a nurse.",
         "By morning, the rain stopped and Mary's fever was gone. When their mom came home, she cried and hugged Mrs. Lee. \"You're our hero,\" she said. Emily learned that ____75____ (kind) turns pressure into warmth."
       ],
-      "passageZh": "周三晚上大雨倾盆。十四岁的埃米莉正在厨房做晚饭。妈妈不得不加班到很晚，直到第二天早上才会回家。\n突然，她的小妹妹玛丽剧烈地咳嗽起来。埃米莉给她量了体温——高达39.2℃！“你发烧了。”埃米莉努力保持冷静地说。但家里一点药都不剩了。这时她想起邻居李女士以前当过护士。\n埃米莉穿上雨衣跑去隔壁。“玛丽病得很重！”她告诉李女士，“我不知道该怎么办！”李女士毫不犹豫，拿起医药箱就跟着埃米莉走了。\n李女士检查了玛丽的喉咙和耳朵。“我们需要帮她退烧。”她说。玛丽吃过药后，李女士给她读故事帮助她入睡。接着她注意到埃米莉还没吃晚饭。“咱们一起做晚饭吧。”李女士说着，帮忙补救烤焦的披萨。当她们做饭时，李女士讲起了自己以前当护士的日子。\n到了早晨，雨停了，玛丽的烧也退了。妈妈回到家时激动落泪，紧紧拥抱了李女士。“你是我们的英雄。”她说。埃米莉懂得了：善意能将压力化为温暖。",
       "handout": {
         "title": "阅读填空专题讲义 · 八下 Units 1–5 语法全覆盖（过去进行时 / 固定短语 / 词性转换）",
         "corePoints": [

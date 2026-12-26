@@ -1044,7 +1044,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "34",
           "num": 34,
-          "stem": "Who is the most probably to receive a \"yes\" from parents?",
+          "stem": "Who is the most likely to receive a \"yes\" from parents?",
           "options": [
             {
               "key": "A",
@@ -1066,7 +1066,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "推理判断 · 依据“成熟表现”标准筛选最可能获父母同意的人物",
-          "analysis": "定位第 4 段后两句：“Act like a mature (成熟的) one at home. **Finish your homework carefully in time, do chores as possible as you can, and keep the home clean.**”（在家表现得成熟些：按时认真完成作业、尽可能多做家务、保持家里整洁）。对比四人表现：A 项汤姆课后沉迷上网；B 项简很懒从不做家务；D 项佐伊房间不整洁令父母不满；唯有 C 项桑迪的父母从不用担心她的功课（对应认真按时完成作业的成熟表现），最有可能得到父母的同意，选 C。参考答案：C。",
+          "analysis": "定位第 4 段后两句：“Act like a mature (成熟的) one at home. **Finish your homework carefully in time, do chores as much as you can, and keep the home clean.**”（在家表现得成熟些：按时认真完成作业、尽可能多做家务、保持家里整洁）。对比四人表现：A 项汤姆课后沉迷上网；B 项简很懒从不做家务；D 项佐伊房间不整洁令父母不满；唯有 C 项桑迪的父母从不用担心她的功课（对应认真按时完成作业的成熟表现），最有可能得到父母的同意，选 C。参考答案：C。",
           "handout": {
             "core": "原文成熟表现：认真完成作业 + 做家务 + 保持整洁 → 仅 C 项桑迪学业令父母放心（正向表现），选 C。",
             "trap": "用排除法更稳：A 沉迷上网、B 从不做家务、D 房间杂乱均为负向习惯，一眼排除。",
@@ -1286,7 +1286,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Finish your homework carefully in time, do chores as possible as you can, and keep the home clean.",
+          "en": "Finish your homework carefully in time, do chores as much as you can, and keep the home clean.",
           "zh": "按时认真完成作业，尽可能多做家务，并保持家里干净整洁。",
           "words": [
             {
@@ -1316,7 +1316,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Is it because that there isn't enough space?",
+          "en": "Is it because there isn't enough space?",
           "zh": "是因为家里空间不够吗？",
           "words": []
         },
@@ -1337,8 +1337,8 @@ window.JINAN_PAPERS.push({
         "Parents don't want a pet at home for a number of reasons, such as there's just a lot of work to do to keep pets clean, healthy and happy. However, there are a lot of good sides of keeping a pet, too — it can add more family time you spend together, teach you to be responsible (负责任的) and make everyone a little happier to come home.",
         "Before you ask for keeping a pet, plan out your words and actions with the following steps.",
         "Look for information about how to look after the kind of pet you want. Read some books, search online, or ask friends who own a pet and know the information. Does it need lots of outdoor space? What about its eating habits? ______ The more you know about the pet, the more likely your parents may agree.",
-        "What's more, your parents need time to think about it and it may take a week or longer. If they refuse, keep silent about <u>it</u> for a few days. Changing your talking ways helps a lot. For example, change your words \"Mom, Dad, a cat is so cute\" into \"Cats are easier to look after than dogs. They are smaller and won't smell bad in the house\". Act like a mature (成熟的) one at home. Finish your homework carefully in time, do chores as possible as you can, and keep the home clean.",
-        "Last but not least, find out the reason why they don't let you have a pet. You may have an answer to their worry. Is it because that there isn't enough space? Start a clean-up!"
+        "What's more, your parents need time to think about it and it may take a week or longer. If they refuse, keep silent about <u>it</u> for a few days. Changing your talking ways helps a lot. For example, change your words \"Mom, Dad, a cat is so cute\" into \"Cats are easier to look after than dogs. They are smaller and won't smell bad in the house\". Act like a mature (成熟的) one at home. Finish your homework carefully in time, do chores as much as you can, and keep the home clean.",
+        "Last but not least, find out the reason why they don't let you have a pet. You may have an answer to their worry. Is it because there isn't enough space? Start a clean-up!"
       ]
     },
     {
@@ -1776,7 +1776,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "key": "C",
-          "text": "Humans have gone through many hard times last year.",
+          "text": "Humans went through many hard times last year.",
           "zh": "去年人类经历了许多艰难时刻。"
         },
         {
@@ -1827,7 +1827,7 @@ window.JINAN_PAPERS.push({
           "knowledgePoint": "七选五 · 因果关系与复数代词指代（Humans ↔ So they need...）",
           "analysis": "第 2 段空后紧接“**So they** need a peaceful future and to look after themselves... get away from the busy modern life.”，其中因果连词 **So** 表明空处是原因，复数代词 **they** 须在前句找到对应的复数人物主语。C 项“**Humans** have gone through many hard times last year.”（去年人类经历了许多艰难时刻）既提供先行词 Humans，又合理解释了“因此人们渴望和平的未来并照顾好自己”，逻辑严密。参考答案：C。",
           "handout": {
-            "core": "空后 So they need a peaceful future（因果 + 复数指代）→ C 项 Humans have gone through many hard times（选 C）。",
+            "core": "空后 So they need a peaceful future（因果 + 复数指代）→ C 项 Humans went through many hard times（选 C）。",
             "trap": "抓住连词 So 与代词 they，一步确认前句必须有复数名词 Humans 作因。",
             "vocab": [
               "go through 经历；经受",
@@ -1950,7 +1950,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "[[42|Humans have gone through many hard times last year.]]",
+          "en": "[[42|Humans went through many hard times last year.]]",
           "zh": "去年人类经历了许多艰难时刻。",
           "words": [
             {
@@ -3114,7 +3114,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "On this sad rainy night, he felt that there was [[51|nobody]] in the whole world cared whether he lived or died.",
+          "en": "On this sad rainy night, he felt that there was [[51|nobody]] in the whole world who cared whether he lived or died.",
           "zh": "在这个悲伤的雨夜里，他觉得全世界没有人在乎他是生是死。",
           "words": [
             {
@@ -3352,7 +3352,7 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passage": [
-        "Feeling quite hopeless, Jack walked down the streets, knowing he came to the end of life. In his fifties, Jack had never been married, experienced the happiness of having children or spent holidays with his family. On this sad rainy night, he felt that there was ___51___ in the whole world cared whether he lived or died.",
+        "Feeling quite hopeless, Jack walked down the streets, knowing he came to the end of life. In his fifties, Jack had never been married, experienced the happiness of having children or spent holidays with his family. On this sad rainy night, he felt that there was ___51___ in the whole world who cared whether he lived or died.",
         "At that time, I was sitting in my room watching the rain ___52___ my window. When I heard the doorbell ring, I jumped from my chair and ran out. But my mother was already at the ___53___. Opening it, she saw a very dirty-looking man with tears falling down his face. My mother was always ___54___ and warm-hearted, invited the man inside, and he sat with my parents in our living room.",
         "Wondering what the man looked like, I walked ___55___ secretly. The man holding his head in his hands and crying, made my heart ache. I ran back upstairs and took out my only half-dollar coin. Then I walked right into the living room. The three persons looked at me in surprise as I quickly made my way over the ___56___. I put the half-dollar coin in his hand and gave him a ___57___. Running back upstairs, I felt excited but happy.",
         "Downstairs, Jack sat quietly with tears falling down his face as he tightly held that coin. Finally ___58___ my parents, he said, \"I thought nobody cared. For the last twenty years, I have been so ___59___. That is the first hug I have ever got. It's hard to believe that somebody ___60___.\" Jack's life changed that night. When he left our house, he didn't want to die but to ___61___. We never saw Jack again, ___62___, we received letters from him from time to time, letting us know that he was doing fine.",

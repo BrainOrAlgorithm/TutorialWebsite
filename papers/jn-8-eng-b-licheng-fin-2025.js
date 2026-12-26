@@ -1282,7 +1282,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "27",
           "num": 27,
-          "stem": "Which of the following statement can be the best to put into ______ ?",
+          "stem": "Which of the following statements can be the best to put into ______ ?",
           "options": [
             {
               "key": "A",
@@ -1784,7 +1784,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "D",
-              "text": "Impatience and comparing always leads to success."
+              "text": "Impatience and comparing always lead to success."
             }
           ],
           "answer": "C",
@@ -4082,7 +4082,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "Reading A Traveler Sees No Boundaries",
       "passage": [
         "Have you ever read <i>A Traveler Sees No Boundaries</i> by Yu Qiuyu? It is a book ____66____ travel and culture. The book tells us about Yu's travels in over 96 famous cities. And it ____67____ (especial) shows the writer's great interest and his understanding of foreign cultures.",
-        "While I ____68____ (read) this book, I felt like I was traveling with the writer and seeing the beautiful places in each country. One of ____69____ (amazing) parts of the book is Yu's visit to Rome, known as one of the most romantic (浪漫的). ____70____, the trip didn't start well. When Yu arrived in Rome, he found that there were almost no people. Then after talking with ____71____ old couple, he found out most of the people there were on a long holiday. How interesting!",
+        "While I ____68____ (read) this book, I felt like I was traveling with the writer and seeing the beautiful places in each country. One of ____69____ (amazing) parts of the book is Yu's visit to Rome, known as one of the most romantic (浪漫的) cities. ____70____, the trip didn't start well. When Yu arrived in Rome, he found that there were almost no people. Then after talking with ____71____ old couple, he found out most of the people there were on a long holiday. How interesting!",
         "The book ____72____ (remind) the readers of the streets of Rome. Since centuries ago, modern buildings ____73____ (be) with ancient buildings, creating a mix of old and new. It also shows the similarities and ____74____ (difference) between Eastern and Western countries to add more beauty to his writing. All in all, the book ____75____ (it) is a great encouragement for us to look for what we haven't done before."
       ],
       "handout": {
@@ -4162,7 +4162,7 @@ window.JINAN_PAPERS.push({
           "num": 69,
           "points": 1.5,
           "score": 1.5,
-          "stem": "One of ______ (amazing) parts of the book is Yu's visit to Rome, known as one of the most romantic (浪漫的).",
+          "stem": "One of ______ (amazing) parts of the book is Yu's visit to Rome, known as one of the most romantic (浪漫的) cities.",
           "answer": "the most amazing",
           "accept": [
             "the most amazing"
@@ -4329,7 +4329,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "One of [[69|the most amazing]] parts of the book is Yu's visit to Rome, known as one of the most romantic (浪漫的).",
+          "en": "One of [[69|the most amazing]] parts of the book is Yu's visit to Rome, known as one of the most romantic (浪漫的) cities.",
           "zh": "书中最令人惊叹的部分之一是余秋雨游览罗马，罗马被称为最浪漫的城市之一。",
           "words": [
             {

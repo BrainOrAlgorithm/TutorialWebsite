@@ -847,7 +847,6 @@ window.JINAN_PAPERS.push({
         "The pet store owner was really surprised. \"I'm sorry. Tell me, did he ever say anything?\" he asked.",
         "\"Yes, right before he died,\" the woman answered, \"in a weak voice, he asked me, 'Don't they sell any food at that pet store?'\""
       ],
-      "passageZh": "一位女士在宠物店买了一只鹦鹉。然而第二天，她决定把鹦鹉退回店里。“这只鹦鹉不说话，”她告诉宠物店老板。“它的笼子里有镜子吗？”老板问，“鹦鹉喜欢镜子。”\n这位女士买了一面镜子离开了。第二天她又回来了，说这只鸟还是不说话。“那梯子呢？鹦鹉喜欢梯子，”老板说。女士买了一个梯子离开了。可第二天，她又回来了。\n“你的鹦鹉有秋千吗？没有？嗯，它一旦开始荡秋千，就会说很多话的，”老板说。于是女士买了一个秋千离开了。第二天当她走进店里时，她哭了起来。“鹦鹉死了，”她说。\n宠物店老板非常惊讶。“我很遗憾。告诉我，它曾经说过什么话吗？”他问道。\n“说过，就在它死前，”女士回答说，“它用微弱的声音问我：‘那家宠物店不卖食物吗？’”",
       "handout": {
         "title": "阅读理解 A 篇专题讲义 · 寓言故事“返店计数 + 幽默尾句推理 + 寓意提炼”",
         "corePoints": [
@@ -1268,7 +1267,6 @@ window.JINAN_PAPERS.push({
         "**Boarding Pass** (Economy Class)\n- **Flight**: SC1167\n- **Date**: April 28th\n- **Name**: Li Fang\n- **To**: Sydney\n- **Gate**: 24 | **Seat**: 33F | **Boarding time (登机时间)**: 19:15\n- **Notice**: Gates will be closed 10 minutes before departure.",
         "**PIZZA TIME · Discount voucher (折扣券)**\n- **Discount**: 50% off\n- **Valid**: April 20th, 2024 --- May 20th, 2024\n- **Rule**: Only available in the airport store.\n- **Call us at**: 123-444-888."
       ],
-      "passageZh": "上个月李芳在网上买机票时，获得了一张机场披萨店的折扣券。现在她正在机场等候飞往悉尼的航班。以下是她的登机牌和折扣券。\n【登机牌（经济舱）】航班号：SC1167；日期：4月28日；姓名：李芳；目的地：悉尼；登机口：24；座位号：33F；登机时间：19:15；提示：登机口将于起飞前10分钟关闭。\n【PIZZA TIME 折扣券】折扣：五折（减价50%）；有效期：2024年4月20日至2024年5月20日；仅限机场门店使用；联系电话：123-444-888。",
       "handout": {
         "title": "阅读理解 B 篇专题讲义 · 票券应用文“关键栏位定位 + 折扣计算 + 有效期核验”",
         "corePoints": [
@@ -1594,7 +1592,6 @@ window.JINAN_PAPERS.push({
         "The Shaanxi History Museum in Xi'an can only hold 12,000 people to visit each day. But its ticket booking app got over 600,000 clicks (点击) a day. To solve the problem, the museum gave up its Monday break, and opened 7 days a week during the winter vacation. It was also open for more hours on Sundays.",
         "\"Museums are bridges connecting (连接) the past, now and future,\" said Yang Chaoming, an expert at Shandong University. \"More and more people wish to learn more about traditional Chinese culture through museum visits. And that's what museums will work on in the future.\""
       ],
-      "passageZh": "在刚刚过去的寒假里，全国各地的博物馆都挤满了游客。对许多博物馆而言，以前从未迎来过如此庞大的客流。那么，这股“博物馆热”背后有什么原因呢？\n“部分原因在于人们——尤其是中国年轻人——对中国传统文化的兴趣日益浓厚，”曲阜孔子博物馆的郭思克说。他补充道，现代技术也发挥了重要作用，使人们能够以更讨喜、更生动的方式体验传统文化。\n二月的一个周日早晨，太原山西博物院开馆前门前就排起了长队。“这座博物馆太热门了，我们需要提前一周预约门票。这里展出了大量历史文物。”携家人从北京前来的游客王斌说，“参观之后，我的孩子将对山西省的悠久历史有更好的了解，这有助于丰富他的知识。”\n西安的陕西历史博物馆每天只能容纳12,000名游客参观，但它的门票预约应用每天收到超过600,000次点击。为了解决这一问题，该博物馆取消了周一闭馆休息，寒假期间每周开放7天，周日还延长了开放时间。\n“博物馆是连接过去、现在和未来的桥梁，”山东大学专家杨朝明说，“越来越多的人希望通过参观博物馆来进一步了解中国传统文化，这也正是博物馆未来努力的方向。”",
       "handout": {
         "title": "阅读理解 C 篇专题讲义 · 文化新闻类“观点计数 + 写作手法 + 篇章结构定位”",
         "corePoints": [
@@ -1992,7 +1989,6 @@ window.JINAN_PAPERS.push({
         "The number of pollinators was becoming smaller and smaller in the UK year by year, according to the Wildlife Trusts. It worried people a lot. Luckily, the idea of bee bus stops came out in time and it is working out fine. A study shows that the number of pollinators in the UK has stopped dropping over the last few years.",
         "As well as the pollinators like bees and butterflies <u>**benefit**</u>, the bus stops can also help to lower city temperature. Even though the gardens on their tops are small, together they add up to a much larger area. \"We are facing the problem of global warming (全球变暖) and we need to use everything we've got to help solve it. The bee bus stops are one of our solutions,\" says a worker of the Wildlife Trusts. \"Although bee bus stops are small, they can make a big difference.\""
       ],
-      "passageZh": "众所周知，蜜蜂和蝴蝶是传粉昆虫。但你知道蝴蝶和蜜蜂是如何传粉的吗？事实上，随着“蜜蜂公交站”开始在英国各城市和欧洲各地出现，它们正拥有自己的交通网络。蜜蜂公交站与我们今天看到的公交站相似，唯一的区别在于顶部建有小花园，花园里种满了供传粉昆虫采蜜的花朵。\n一家名为 Clear Channel 的公司正与英国野生动物保护组织 Wildlife Trusts 合作，在英国各地城市建立此类蜜蜂公交站。Clear Channel 希望在英国至少建成1,000座蜜蜂公交站。事实上，该公司已在欧洲多个国家启动了类似项目。乌得勒支是欧洲首个引入蜜蜂公交站的城市，如今已拥有300多座。\n据 Wildlife Trusts 称，英国的传粉昆虫数量曾逐年减少，这令人们十分担忧。幸运的是，蜜蜂公交站的创意及时出现且成效良好。一项研究表明，过去几年里英国传粉昆虫的数量已经停止下降。\n除了让蜜蜂和蝴蝶等传粉昆虫受益之外，这种公交站还有助于降低城市温度。尽管每座公交站顶部的花园不大，但汇聚在一起就形成了大得多的绿化面积。“我们正面临全球变暖问题，需要动用一切手段去帮助解决它。蜜蜂公交站就是我们的解决方案之一，”Wildlife Trusts 的一名工作人员说，“虽然蜜蜂公交站很小，却能发挥大作用。”",
       "handout": {
         "title": "阅读理解 D 篇专题讲义 · 环保科普文“图文匹配 + 主体甄别 + 词义猜测 + 信息排查”",
         "corePoints": [
@@ -2427,7 +2423,6 @@ window.JINAN_PAPERS.push({
         "**Finding nominal father (干爸)**\nAnother old tradition is to find a nominal father for little kids. Rain brings new lives to the earth. Parents in the past believed that finding a nominal father would give kids healthy growth. ____44____ This old tradition was popular in Sichuan.",
         "**Nutritious porridge (营养粥)**\nIt's thought that the wet air during Rain Water is bad for people's stomach. So a bowl of nutritious porridge with Chinese herb medicine is the best way to warm the body. ____45____ It is also good for people with certain illnesses."
       ],
-      "passageZh": "中国传统太阳历中有二十四节气，雨水是春季的节气之一。雨水到来后，降水会增多，天气也会渐渐变暖。以下是关于雨水你可能不知道的四件事。\n【春笋】雨水是一年中品尝新鲜春笋的最佳时节。据说品尝过春笋之后，才算真正尝到了春天的味道。因此在雨水节气期间，我们常能在市场上看到春笋。中国人烹饪竹笋的历史可追溯到两千多年前。\n【倒春寒】雨水期间，人们需要提防暮春时节的倒春寒。因为空气湿度上升很快，人们会遇到更冷的天气。出于这个原因，雨水期间最好继续穿着保暖的衣物。\n【拜干爸】另一项古老传统是给小孩子认干爸。雨水为大地带来新生命。过去的父母相信认干爸能让孩子健康成长，因此他们希望通过认干爸来寄托对孩子的美好祝愿。这一古老习俗曾在四川颇为流行。\n【营养粥】人们认为雨水时节潮湿的空气对肠胃不好，因此一碗加入中药材的营养粥是暖身的最佳方式。北京人在雨水节气常喝这种粥，它对患有某些疾病的人也很有益处。",
       "sharedOptions": [
         {
           "key": "A",
@@ -2899,7 +2894,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题1分，满分5分。阅读对话，从每题A、B、C、D四个选项中，选出一个最佳答案完成对话。",
       "type": "mcq",
       "passage": "A: Mom, the beef soup is so delicious. What a nice dinner!\nB: I'm happy you enjoy the food. Could you please help do the dishes later?\nA: ____46____ I'll do it right now, Mom.\nB: Thank you. A relaxing Friday evening! Do you have any plans for this weekend, Dingding?\nA: Yes. Could I go out with my friends tomorrow?\nB: Well. I guess so. But where are you going, dear?\nA: ____47____ A new action movie will be on. I can't wait to watch it.\nB: Sounds good. Is Li Hua going with you?\nA: ____48____ He has a soccer training tomorrow. I'm going with Wang Hao and Li Jun.\nB: I see. I remember they're talented in art and music, right?\nA: That's true. Well, mom, ____49____\nB: I'm going shopping. I need shoes for sports.\nA: Oh, there's no more fruit at home. Maybe you need to buy some.\nB: You're right. ____50____\nA: Any fruit is fine for me. It's up to you.\nB: All right then.",
-      "passageZh": "丁丁：妈妈，牛肉汤太好喝了。真是一顿丰盛的晚餐！\n妈妈：很高兴你喜欢这顿饭。待会儿你能帮忙洗一下碗吗？\n丁丁：当然，没问题。我现在就去洗，妈妈。\n妈妈：谢谢你。多么轻松的周五晚上！丁丁，你这个周末有什么计划吗？\n丁丁：有的。明天我能和朋友们出去吗？\n妈妈：嗯，我想可以。不过亲爱的，你们打算去哪儿？\n丁丁：去电影院。有一部新动作片要上映，我迫不及待想去看。\n妈妈：听起来不错。李华和你们一起去吗？\n丁丁：不，他不去。他明天有足球训练。我打算和王浩、李军一起去。\n妈妈：我明白了。我记得他们俩在美术和音乐方面很有天赋，对吧？\n丁丁：没错。对了，妈妈，你明天打算做什么呢？\n妈妈：我打算去购物，我需要买运动鞋。\n丁丁：哦，家里没有水果了，也许您需要买一些。\n妈妈：你说得对。苹果和香蕉怎么样？\n丁丁：什么水果对我来说都可以，由您决定。\n妈妈：那好吧。",
       "handout": {
         "title": "补全对话专题讲义 · 家庭日常问答“肯定应承 + 地点推断 + 将来时态对应”",
         "corePoints": [
@@ -3296,7 +3290,6 @@ window.JINAN_PAPERS.push({
         "Sam got a ____64____ snowball. He threw it as high as he could, straight up to the sky. \"When morning comes, she's going to ____65____ it so much!\"",
         "When morning came, she really did."
       ],
-      "passageZh": "当山姆正在揉雪球堆雪人时，爸爸正像小马一样拉着坐雪橇的三岁妹妹贝基。“小马！小马！”贝基朝爸爸喊着。\n山姆试了一遍又一遍，却搬不起雪球把它们叠在一起。“爸爸，这对我来说太重了！”山姆喊道。“我来了，”爸爸跑过去帮忙。\n趁他们忙着的时候，贝基爬上了雪人。他们还没来得及拦住她，贝基和雪人就一起摔倒在了地上。\n“贝基！”山姆大喊，“我整个下午都在堆那个雪人！”他抓起一个泄愤的雪球，用尽全力朝一棵树砸去。\n爸爸轻轻摸了摸他的头：“没什么大不了的，山姆。咱们把它重新拼起来。”\n几分钟后，山姆在爸爸的帮助下修补着雪人。就在他们干活的时候，贝基又爬到了雪人头上。雪人在她身下碎成了块，她也哭了起来。山姆又抓起一个生气的雪球，使劲往远处的树林扔去。\n“贝基该进屋暖和一下了，天黑了我得去做晚饭。”爸爸说，“山姆，如果你想在外面多待一会儿，我可以从厨房窗户看着你。”\n四周安静下来。山姆独自又开始揉雪球。或许他可以堆一个躺着睡觉的雪人？\n抬头一看，他发现贝基正从窗户望着他，眼里满是期待与兴奋。\n不！他有了一个更好的主意！堆一匹雪小马！\n“山姆！”爸爸在门口喊，“晚饭好了！”“马上就好！”山姆一边找东西当小马的眼睛一边应声，“爸爸，快看！这是给贝基骑着爬上去玩的！”\n“太棒了！雪过一夜会冻得更硬更结实，她就没那么容易弄坏了。”\n山姆揉了一个满怀喜悦的雪球，使劲笔直抛向高空。“明早醒来，她一定会非常喜欢它的！”\n第二天早晨到来时，她果真爱极了。",
       "handout": {
         "title": "完形填空专题讲义 · 温情成长记叙文“前后情感反差 + 教材核心短语 + 动作链推理”",
         "corePoints": [
@@ -4233,7 +4226,6 @@ window.JINAN_PAPERS.push({
         "The first thing was to become ____72____ (strong) than I used to. I had a strict eating rule and did exercise every day. Half a year later, I could finish the 1,000-meter race easily. A few ____73____ (month) later, I joined in a speech competition at my university. For the first time, I was able to share my story with many people. In the end, I got ____74____ big prize. How happy I was!",
         "After the competition, I made a new plan ____75____ started changing faster. When working on it, I will become a better person, I believe."
       ],
-      "passageZh": "大家好，我是路易莎。我不得不说以前我对自己很不满意。我不擅长体育运动，甚至跑不完400米赛跑。我还害怕向同学问简单的问题，不敢在众人面前讲话。我原以为自己一辈子都会这样。\n但有一天，我的朋友保罗建议我改变自己。他说：“如果你愿意试一试，你很可能会有所改变；只要你尝试，你的生活就会变得好得多。”于是我对自己说：“为什么不试一试呢？毕竟我没有什么可失去的。”\n第一件事就是变得比过去更强壮。我制定了严格的饮食规定并每天锻炼。半年后，我能轻松跑完1000米。几个月后，我参加了大学的演讲比赛。我第一次能够向许多人分享自己的故事，最终还获得了大奖。我多么开心啊！\n比赛结束后，我制定了新计划并开始更快地蜕变。我相信，只要按计划努力，我会成为一个更优秀的人。",
       "handout": {
         "title": "阅读填空专题讲义 · 成长励志文“固定搭配 + 主将从现 + 非谓语 + 比较级与复数”",
         "corePoints": [

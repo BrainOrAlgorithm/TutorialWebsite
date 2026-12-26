@@ -835,7 +835,6 @@ window.JINAN_PAPERS.push({
       "type": "cloze",
       "passageTitle": "From Forest to Desert: A Young Tree's Story",
       "passage": "Ever since \"Mother Nature\" gave me life, I expected to grow tall and big.\n\nAs a young ____21____, I was well protected in the forest. I used to ____22____ a good time with my friends under the blue sky and ____23____ the river. Our only purpose was to stand high. My pal, Tim, often said, \"All I ask for is to be ____24____ the whole day.\"\n\nMore than 300 days passed and we grew straight. Until one day, our ____25____ birthday, people came, moved us from the ____26____ and put us on their trucks. \"I don't want to go!\" Tim cried.\n\nAfter a long journey, we arrived in a completely different place with ____27____ green. Here we were planted in a line. ____28____ the wind blew strongly, I could not even open my eyes to see Tim ____29____ beside me. So we needed enough water to grow thicker and higher to ____30____ the wind.\n\nAs time went by, we finally ____31____ much stronger. I could keep my eyes open in the wind! I even found the blue sky was back!\n\nThis was no longer the no-man's-land, and hundreds of visitors came here. A man took a picture of us with his ____32____. \"Thank you. We can enjoy clear days ____33____ worrying about sand storms.\" A young girl jumping up and down came over and ____34____ me. \"Thank you,\" she said. \"It's you that have turned the desert into a green land!\"\n\nTim and I smiled at each other, feeling ____35____. The sun was shining brightly in the bluer sky.",
-      "passageZh": "自从“大自然母亲”赋予我生命以来，我就期盼着长得又高又大。\n\n作为一棵小树，我在森林里受到悉心呵护。过去我常和朋友们在蓝天下、小河边共度美好时光。我们唯一的目标就是挺拔矗立。我的伙伴蒂姆常说：“我只求整天都快快乐乐的。”\n\n三百多天过去了，我们长得笔直。直到有一天，就在我们一岁生日那天，人们走来，把我们从泥土里移出，装上了卡车。“我不想走！”蒂姆哭喊道。\n\n经过漫长的旅途，我们来到一个截然不同、寸草不生的地方。在这里我们被栽成一排。因为风刮得很猛烈，我甚至睁不开眼睛看清身旁的蒂姆。于是我们需要足够的水分，长得更粗壮、更高大，好去阻挡风沙。\n\n随着时间推移，我们终于变得强壮多了。我能在风中睁开眼睛了，甚至发现蓝天又回来了！\n\n这里不再是无人区，成百上千的游客来到这里。一位男士用相机给我们拍了照，说：“谢谢你们。我们终于可以享受晴朗的日子，不必再担心沙尘暴了。”一个蹦蹦跳跳的小女孩走过来拥抱了我。“谢谢你，”她说，“正是你们把沙漠变成了绿洲！”\n\n蒂姆和我相视一笑，心里满是自豪。阳光在更加蔚蓝的天空中灿烂地照耀着。",
       "handout": {
         "title": "完形填空专题讲义 · 第一人称拟人视角与跨段因果照应",
         "corePoints": [
@@ -1774,7 +1773,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题1分，满分5分。阅读对话，从每题A、B、C、D四个选项中，选出一个最佳答案完成对话。",
       "type": "mcq",
       "passage": "A: Excuse me. I'm new here. I'm afraid I get lost. Could you help me?\nB: Of course. ____36____\nA: I'm going to Changqing Garden Expo Park.\nB: You can go along Daxue Road and turn right when you see the supermarket.\nA: ____37____\nB: About half an hour.\nA: Well. ____38____\nB: Yes, bus No. 3 can take you there.\nA: Great. Is there a bus station near here?\nB: Let me see... Oh, the bus station is over there. ____39____\nA: It's very kind of you. Thank you very much.\nB: ____40____",
-      "passageZh": "A：打扰一下，我是新来这里的，恐怕我迷路了。你能帮帮我吗？\nB：当然可以。【36】你要去哪里？\nA：我要去长清园博园。\nB：你可以沿着大学路走，看到超市时向右转。\nA：【37】步行去那里要花多长时间？\nB：大约半小时。\nA：嗯。【38】我可以坐公交车去吗？\nB：可以，3 路公交车能带你去那里。\nA：太好了。这附近有公交车站吗？\nB：让我想想……哦，公交车站就在那边。【39】你可以跟我来。\nA：你真热心，非常感谢。\nB：【40】不客气。",
       "handout": {
         "title": "补全对话专题讲义 · 问路指路高频交际句型速配",
         "corePoints": [
@@ -2002,6 +2000,136 @@ window.JINAN_PAPERS.push({
             "D": "你说得对。"
           }
         }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "en": "A: Excuse me. I'm new here. I'm afraid I get lost. Could you help me?",
+          "zh": "A：打扰一下。我是新来这里的。恐怕我迷路了。您能帮帮我吗？",
+          "words": [
+            {
+              "w": "I'm afraid",
+              "pos": "phr.",
+              "zh": "恐怕"
+            },
+            {
+              "w": "get lost",
+              "pos": "phr.",
+              "zh": "迷路"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "B: Of course. [[36|Where are you going?]]",
+          "zh": "B：当然可以。你要去哪里？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "A: I'm going to Changqing Garden Expo Park.",
+          "zh": "A：我要去长清园博园。",
+          "words": [
+            {
+              "w": "expo",
+              "pos": "n.",
+              "zh": "博览会"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "B: You can go along Daxue Road and turn right when you see the supermarket.",
+          "zh": "B：您可以沿着大学路走，看到超市时向右转。",
+          "words": [
+            {
+              "w": "go along",
+              "pos": "phr.",
+              "zh": "沿着……走"
+            },
+            {
+              "w": "turn right",
+              "pos": "phr.",
+              "zh": "向右转"
+            },
+            {
+              "w": "supermarket",
+              "pos": "n.",
+              "zh": "超市"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: [[37|How long does it take to walk there?]]",
+          "zh": "A：步行去那里需要多长时间？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "B: About half an hour.",
+          "zh": "B：大约半个小时。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "A: Well. [[38|Can I take a bus?]]",
+          "zh": "A：嗯。我可以坐公交车吗？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "B: Yes, bus No. 3 can take you there.",
+          "zh": "B：可以，3 路公交车能带您到那里。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "A: Great. Is there a bus station near here?",
+          "zh": "A：太好了。这附近有公交车站吗？",
+          "words": [
+            {
+              "w": "bus station",
+              "pos": "phr.",
+              "zh": "公交车站"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "B: Let me see... Oh, the bus station is over there. [[39|You can follow me.]]",
+          "zh": "B：让我想想……噢，公交车站就在那边。你可以跟我来。",
+          "words": [
+            {
+              "w": "Let me see.",
+              "pos": "phr.",
+              "zh": "让我想想。"
+            },
+            {
+              "w": "follow",
+              "pos": "v.",
+              "zh": "跟随"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: It's very kind of you. Thank you very much.",
+          "zh": "A：您真是太好了。非常感谢您。",
+          "words": [
+            {
+              "w": "It's kind of you.",
+              "pos": "phr.",
+              "zh": "你真好。"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "B: [[40|You are welcome.]]",
+          "zh": "B：不客气。",
+          "words": []
+        }
       ]
     },
     {
@@ -2011,7 +2139,6 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "Tom's Drawing Dream",
       "passage": "Tom was from a poor family. His father was a poor worker. His mother had no job and she was often ill. Tom liked drawing pictures and he hoped to be an artist. But everybody said that it was impossible for him to be an artist and made fun of his dream. Tom was sad, but he didn't want to give up his dream.\n\nOne day, Tom heard that there was going to be a drawing competition the next month, and anyone aged over 13 was welcome. The winner would get a prize of $10,000. Tom thought about it and decided to take part in the competition.\n\nThat month seemed the longest month in Tom's life. Every day when he got home from school, a pencil and a piece of paper were the first things in his hands. Finally, the day of the competition came. Tom finished his drawing quickly.\n\nAfter two weeks, Tom got a letter. He was too afraid to open it. At last, he opened it slowly. Just as he read the first sentence, he began crying. However, they were not tears of sadness. They were tears of happiness!",
-      "passageZh": "汤姆出身贫寒。他的父亲是一名穷苦工人，母亲没有工作，还经常生病。汤姆喜欢画画，希望成为一名艺术家。但大家都说他不可能当上艺术家，还嘲笑他的梦想。汤姆很难过，但他不想放弃自己的梦想。\n\n有一天，汤姆听说下个月将举办一场绘画比赛，任何年满 13 岁以上的人都可以参加，获胜者将获得一万美元的奖金。汤姆考虑了一下，决定参加比赛。\n\n那个月仿佛是汤姆一生中最漫长的一个月。每天放学一回到家，他手里最先拿起的总是铅笔和白纸。终于，比赛的日子到了。汤姆很快完成了自己的画作。\n\n两周后，汤姆收到了一封信。他害怕得不敢拆开。最后，他慢慢拆开了信封。刚读完第一句话，他就哭了起来。然而，那不是伤心的泪水，而是喜悦的泪水！",
       "handout": {
         "title": "阅读 A 篇讲义 · 记叙文细节定位与言外之意推理",
         "corePoints": [
@@ -2422,7 +2549,6 @@ window.JINAN_PAPERS.push({
       "visualId": "eng9b_lc_m2_23_read_b",
       "passageTitle": "Useful Apps for Daily Life",
       "passage": "Apps can teach you things or let you have fun. The following are some apps that you may use in daily lives.\n\n**Kindle**\nDo you love to read? Do you wish that you could bring all of your books with you everywhere you go? Kindle allows you to do so. This app has over a million free e-books to download. With Kindle, you can read anything from comic books and novels to magazines and newspapers.\n\n**Calm**\nCalm is an app that can help you relax and sleep better. It has a lot of features to help you relax. For example, it has calming sounds like ocean waves (波浪) and rain.\n\n**RunKeeper**\nSometimes the hardest part of exercising is getting started. If you want to get started, you'd better try RunKeeper. It is a good app that can help you exercise. Are you ready to start? If so, RunKeeper will always be with you.\n\n**Pocket**\nIf you don't have enough time to read news stories or watch videos, Pocket can help you save all of them online. Then you can read them or watch them when you are free. You can view them offline, too. Besides, it can also help you organize the things you have saved.",
-      "passageZh": "手机应用既能教你知识，也能带来乐趣。以下是你在日常生活中可能会用到的一些应用。\n\n**Kindle**\n你热爱阅读吗？你希望无论走到哪里都能随身携带所有书籍吗？Kindle 可以帮你实现。这款应用提供超过一百万本免费电子书供下载。有了 Kindle，从漫画、小说到杂志和报纸，你什么都能读。\n\n**Calm**\nCalm 是一款能帮助你放松并改善睡眠的应用。它拥有许多助你放松的功能，例如海浪声、雨声等舒缓音效。\n\n**RunKeeper**\n有时锻炼最难的部分在于迈出第一步。如果你想开始运动，最好试试 RunKeeper。它是一款能帮你锻炼的好应用。你准备好开始了吗？如果准备好了，RunKeeper 将始终陪伴你。\n\n**Pocket**\n如果你没有足够的时间看新闻报道或看视频，Pocket 可以帮你把它们全部在线保存下来，等你空闲时再阅读或观看，甚至还能离线浏览。此外，它还能帮你整理已保存的内容。",
       "handout": {
         "title": "阅读 B 篇讲义 · 图表应用文信息归类与文章出处判断",
         "corePoints": [
@@ -2820,8 +2946,7 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。阅读短文，从每题A、B、C、D四个选项中，选出一个能回答所提问题或完成所给句子的最佳答案。",
       "type": "mcq",
       "passageTitle": "Low-Carbon Living Through Plant-Based Diets",
-      "passage": "Walk or drive to work? Which way is lower in carbon (碳)? To be friendly to the environment, you may choose to walk. Have you ever tried to live a low-carbon life through your diet (日常饮食)?\n\nA new study from the University of Oxford has looked into the health and environmental influences of 15 foods common in western diets. Among these, plant based (基于植物的) foods included fruits, vegetables, nuts and potatoes. It also studied animal-based foods, including red meat, chicken, milk products, eggs and fish.\n\nAccording to the study's lead researcher, Michael Clark, \"Choosing better and greener diets is one of the main ways people can improve their health and protect the environment.\" That is to say, plant-based diets are much healthier for us and kinder to the environment.\n\nTo get this result, researchers compared the influence of eating another portion (一份) of each food with the increased risk of a few illnesses. They also found out the environmental harm for each animal-based food and each plant-based food.\n\nBy using this method, the study found that red meats were the most unfriendly foods to the environment. Keeping farm animals produces a large number of methane (甲烷) that keeps 30 times more heat than CO2. As well as making the earth warmer, eating too much red meat is known to increase the risk of a few illnesses, such as heart trouble.\n\nPlant-based diets can give us the same health **<u>benefits</u>** in a much greener way. According to the study, without eating or using meat and milk products, global farmland use could be cut down by more than 75% and still feed the world.\n\nSpeaking to the Guardian (英国卫报), Tim Benton of Chatham House (英国皇家国际事务研究所) said, \"If we can give people reasonable official (官方的) advice of what a healthy and green diet is, the world and its people would be in a much better place.\"",
-      "passageZh": "步行还是开车去上班？哪种方式更低碳？为了保护环境，你或许会选择步行。可你有没有试过通过日常饮食来过上低碳生活呢？\n\n牛津大学的一项新研究调查了西方饮食中常见的 15 种食物对健康和环境的影响。其中，植物性食物包括水果、蔬菜、坚果和土豆；该研究还考察了动物性食物，包括红肉、鸡肉、奶制品、鸡蛋和鱼类。\n\n该研究的首席研究员迈克尔·克拉克表示：“选择更优质、更环保的饮食是人们改善健康和保护环境的主要途径之一。”也就是说，植物性饮食对我们的身体更健康，对环境也更友好。\n\n为了得出这一结论，研究人员将每多吃一份各类食物的影响与几种疾病风险上升进行了对比，同时也测算了每种动物性食物与植物性食物对环境造成的危害。\n\n通过这一方法，研究发现红肉是对环境最不友好的食物。饲养农场牲畜会产生大量甲烷，其吸热能力是二氧化碳的 30 倍。除了使地球变暖外，摄入过多红肉还已知会增加心脏病等几种疾病的发病风险。\n\n植物性饮食能以更环保的方式为我们带来同样的健康益处。研究表明，如果不食用或使用肉类和奶制品，全球农田使用量可减少 75% 以上，同时仍能养活全世界人口。\n\n英国皇家国际事务研究所的蒂姆·本顿在接受《英国卫报》采访时说：“如果我们能就什么是健康环保的饮食向人们提供合理的官方建议，这个世界和人类都会处于更好的境地。”",
+      "passage": "Walk or drive to work? Which way is lower in carbon (碳)? To be friendly to the environment, you may choose to walk. Have you ever tried to live a low-carbon life through your diet (日常饮食)?\n\nA new study from the University of Oxford has looked into the health and environmental influences of 15 foods common in western diets. Among these, plant based (基于植物的) foods included fruits, vegetables, nuts and potatoes. It also studied animal-based foods, including red meat, chicken, milk products, eggs and fish.\n\nAccording to the study's lead researcher, Michael Clark, \"Choosing better and greener diets is one of the main ways people can improve their health and protect the environment.\" That is to say, plant-based diets are much healthier for us and kinder to the environment.\n\nTo get this result, researchers compared the influence of eating another portion (一份) of each food with the increased risk of a few illnesses. They also found out the environmental harm for each animal-based food and each plant-based food.\n\nBy using this method, the study found that red meats were the most unfriendly foods to the environment. Keeping farm animals produces a large amount of methane (甲烷) that keeps 30 times more heat than CO2. As well as making the earth warmer, eating too much red meat is known to increase the risk of a few illnesses, such as heart trouble.\n\nPlant-based diets can give us the same health **<u>benefits</u>** in a much greener way. According to the study, without eating or using meat and milk products, global farmland use could be cut down by more than 75% and still feed the world.\n\nSpeaking to the Guardian (英国卫报), Tim Benton of Chatham House (英国皇家国际事务研究所) said, \"If we can give people reasonable official (官方的) advice of what a healthy and green diet is, the world and its people would be in a much better place.\"",
       "handout": {
         "title": "阅读 C 篇讲义 · 科普说明文分类对比、段落大意与词义猜测",
         "corePoints": [
@@ -2978,7 +3103,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Keeping farm animals produces a large number of methane (甲烷) that keeps 30 times more heat than CO2.",
+          "en": "Keeping farm animals produces a large amount of methane (甲烷) that keeps 30 times more heat than CO2.",
           "zh": "饲养农场牲畜会产生大量甲烷，它留住的热量是二氧化碳的 30 倍。",
           "words": [
             {
@@ -3166,7 +3291,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "knowledgePoint": "段落大意 · 并列维度整合概括（环境危害 + 疾病风险）",
           "keyPoint": "段落大意 · 并列维度整合概括（环境危害 + 疾病风险）",
-          "analysis": "**① 拆解第 5 段结构**：\n- 弊端一（环境）：`red meats were the most unfriendly foods to the environment. Keeping farm animals produces a large number of methane ... making the earth warmer`；\n- 弊端二（健康）：`As well as making the earth warmer, eating too much red meat is known to increase the risk of a few illnesses, such as heart trouble.`。\n**② 排除以偏概全项**：A 项 CO2 只是与甲烷作比较的对象，B 项心脏病仅是第二个弊端里的一个例子，C 项未提及；唯有 D 项全面概括红肉的两大坏处。\n**结论**：官方答案：D。",
+          "analysis": "**① 拆解第 5 段结构**：\n- 弊端一（环境）：`red meats were the most unfriendly foods to the environment. Keeping farm animals produces a large amount of methane ... making the earth warmer`；\n- 弊端二（健康）：`As well as making the earth warmer, eating too much red meat is known to increase the risk of a few illnesses, such as heart trouble.`。\n**② 排除以偏概全项**：A 项 CO2 只是与甲烷作比较的对象，B 项心脏病仅是第二个弊端里的一个例子，C 项未提及；唯有 D 项全面概括红肉的两大坏处。\n**结论**：官方答案：D。",
           "handout": {
             "core": "第 5 段通过 As well as 并列红肉的“变暖危害 + 致病风险” → Two disadvantages of red meats（D）。",
             "trap": "B 项只覆盖段落后半句的局部细节，犯了以偏概全的错误。",
@@ -3276,8 +3401,7 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。阅读短文，从每题A、B、C、D四个选项中，选出一个能回答所提问题或完成所给句子的最佳答案。",
       "type": "mcq",
       "passageTitle": "High Speed Rail within and out of China",
-      "passage": "China now has more than 30,000 kilometers of high speed track (轨道), and this is expected to increase to 38,000 kilometers by 2025, fully two thirds of the world's high speed rail (by length) is in China. Here, we track the exciting technological developments in high speed rail and consider their cultural influence.\n\nWhile the main advantage of the high speed rail lines is convenience for people to get from one city to another as quickly as possible, some of these high speed lines have become popular tourist attractions (places that many tourists visit). A good example of this is the Hefei-Fuzhou high speed line. Technically speaking, this was one of the most challenging high speed rail routes ever built: nearly 90% of the track was laid either on bridges or in tunnels (隧道). However, the amazing views are worth it, as the train goes through some of China's most beautiful mountainous areas, including the Huangshan and the Wuyi Mountains Ranges.\n\nAs China has gained skills and knowledge in high speed rail, it is trying to export (出口) its technology to other countries. Its first project on the international market was the line connecting Istanbul with Turkey's capital, Ankara, 530 kilometers away. This was followed by projects among other countries. Perhaps its most challenging project is a Trans Asian network (横贯亚洲铁路网) connecting China with Europe. Although it is difficult, China will make every effort to take on this plan. It is hoped to be completed by 2030 as a part of China's Belt and Road Initiative (一带一路的倡议).\n\nThanks to high speed rail, the travel time between main cities in China has already been reduced to only a few hours. So this convenience should improve the development within (在……内) and out of China. No doubt, it will also bring the people of the country closer together, and in time bring about deep social changes.",
-      "passageZh": "中国目前拥有超过 3 万公里的高铁轨道，预计到 2025 年将增至 3.8 万公里，按里程计算，全球整整三分之二的高铁都在中国。在这里，我们追踪高铁领域令人振奋的技术发展，并探讨其文化影响。\n\n虽然高铁线路的主要优势在于方便人们以最快的速度往来于城市之间，但其中一些高铁线路也已成为热门旅游胜地（许多游客造访的地方）。合福高铁就是一个绝佳例子。从技术层面讲，这是迄今修建的最具挑战性的高铁线路之一：近 90% 的轨道铺设在桥梁或隧道中。然而，沿途壮丽的风光完全值得付出这些努力，因为列车穿越了中国最秀美的一些山区，包括黄山和武夷山脉。\n\n随着中国在高铁领域积累了丰富的技术与经验，中国正努力向其他国家出口高铁技术。中国高铁在国际市场上的首个项目是连接伊斯坦布尔与 530 公里外土耳其首都安卡拉的铁路线，随后又在多国陆续展开项目。或许最具挑战性的项目是连接中国与欧洲的横贯亚洲铁路网。尽管困难重重，中国仍将全力以赴推进这项计划。作为中国“一带一路”倡议的一部分，它有望于 2030 年竣工。\n\n得益于高铁，中国主要城市之间的通行时间已缩短至短短数小时。这种便利将促进中国国内外的共同发展。毫无疑问，它还将拉近全国人民之间的距离，并终将带来深远的社会变革。",
+      "passage": "China now has more than 30,000 kilometers of high speed track (轨道), and this is expected to increase to 38,000 kilometers by 2025. Fully two thirds of the world's high speed rail (by length) is in China. Here, we track the exciting technological developments in high speed rail and consider their cultural influence.\n\nWhile the main advantage of the high speed rail lines is convenience for people to get from one city to another as quickly as possible, some of these high speed lines have become popular tourist attractions (places that many tourists visit). A good example of this is the Hefei-Fuzhou high speed line. Technically speaking, this was one of the most challenging high speed rail routes ever built: nearly 90% of the track was laid either on bridges or in tunnels (隧道). However, the amazing views are worth it, as the train goes through some of China's most beautiful mountainous areas, including the Huangshan and the Wuyi Mountain Range.\n\nAs China has gained skills and knowledge in high speed rail, it is trying to export (出口) its technology to other countries. Its first project on the international market was the line connecting Istanbul with Turkey's capital, Ankara, 530 kilometers away. This was followed by projects among other countries. Perhaps its most challenging project is a Trans Asian network (横贯亚洲铁路网) connecting China with Europe. Although it is difficult, China will make every effort to take on this plan. It is hoped to be completed by 2030 as a part of China's Belt and Road Initiative (一带一路的倡议).\n\nThanks to high speed rail, the travel time between main cities in China has already been reduced to only a few hours. So this convenience should improve the development within (在……内) and out of China. No doubt, it will also bring the people of the country closer together, and in time bring about deep social changes.",
       "handout": {
         "title": "阅读 D 篇讲义 · 科技人文说明文举例意图与全篇标题凝练",
         "corePoints": [
@@ -3297,7 +3421,7 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "China now has more than 30,000 kilometers of high speed track (轨道), and this is expected to increase to 38,000 kilometers by 2025, fully two thirds of the world's high speed rail (by length) is in China.",
+          "en": "China now has more than 30,000 kilometers of high speed track (轨道), and this is expected to increase to 38,000 kilometers by 2025. Fully two thirds of the world's high speed rail (by length) is in China.",
           "zh": "中国目前拥有 3 万多公里高铁轨道，预计到 2025 年将增至 3.8 万公里，按里程计全球整整三分之二的高铁都在中国。",
           "words": [
             {
@@ -3366,7 +3490,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "However, the amazing views are worth it, as the train goes through some of China's most beautiful mountainous areas, including the Huangshan and the Wuyi Mountains Ranges.",
+          "en": "However, the amazing views are worth it, as the train goes through some of China's most beautiful mountainous areas, including the Huangshan and the Wuyi Mountain Range.",
           "zh": "然而，令人惊叹的风景让这一切都值得，因为列车穿过了中国最美丽的一些山区，包括黄山和武夷山脉。",
           "words": [
             {
@@ -3702,7 +3826,6 @@ window.JINAN_PAPERS.push({
       "type": "fill",
       "passageTitle": "Fixing Computers to Stop E-Waste",
       "passage": "Logan Ober (61)______ (be) a 17-year-old high school student. He lives in California.\n\nLast year, Logan surprised his computer teacher, Kristi McWilliams. Logan asked his teacher if he could try fixing some broken computers. She said yes. But she did not think he would be able (62)______ (do) it. She was wrong. Logan returned several days later. He had fixed three (63)______ (computer)!\n\n\"It's amazing,\" McWilliams said. She said Logan might know (64)______ (much) about fixing computers than she did.\n\nLogan keeps fixing broken computers. After he fixes a computer, he gives it away. He gives some of the computers to people who need (65)______ (they). He gives some of them to non-profit groups. He (66)______ (give) away more than thirty computers so far. Logan says fixing computers stops e-waste. E-waste comes (67)______ old computers and other devices (设备). These devices must be thrown away (68)______ (correct). If they aren't, they could hurt the environment.\n\nNext year, Logan will go to college and he (69)______ (study) computer science there. McWilliams is excited to see what Logan does. She hopes he will open (70)______ computer repair shop someday.",
-      "passageZh": "洛根·奥伯是一名 17 岁的高中生，住在加利福尼亚州。\n\n去年，洛根让他的计算机老师克里斯蒂·麦克威廉姆斯大吃一惊。洛根问老师能否试试修理一些坏电脑。老师答应了，但她并不认为他真能修好。她错了。几天后洛根回来了，他竟然修好了三台电脑！\n\n“太了不起了，”麦克威廉姆斯说。她说洛根在修电脑方面懂得可能比她还多。\n\n洛根坚持修理坏电脑。每修好一台电脑，他都会免费赠送出去。他把一些电脑送给有需要的人，也把一些捐给非营利组织。到目前为止，他已经送出了三十多台电脑。洛根说修电脑可以减少电子垃圾。电子垃圾来源于旧电脑和其他设备。这些设备必须得到正确处理，否则就可能危害环境。\n\n明年，洛根将上大学，并在那里攻读计算机科学专业。麦克威廉姆斯很期待看到洛根的未来发展，她希望他有朝一日能开一家电脑维修店。",
       "handout": {
         "title": "阅读填空专题讲义 · 时态标志词 + 词性转换 + 固定搭配全覆盖",
         "corePoints": [
@@ -4134,7 +4257,6 @@ window.JINAN_PAPERS.push({
       "type": "gap75",
       "passageTitle": "Three Suggestions for Better Sleep",
       "passage": "Sleep is a physical and mental (精神的) need. We all need to sleep, though the sleep hours are different from person to person. Doctors do not know why we need sleep, but they all agree that sleep is very important to us. ____71____\n\nOne third of adults have sleeplessness. There are over 80 kinds of sleep-related disorders (失调). ____72____ They sleep as soon as their heads hit the pillows (枕头). Do you sleep well? If you have sleeplessness, here are a few suggestions.\n\n1. Make a timetable, and stick to it.\n____73____ If your bedtime and wake-up time change from day to day or on weekends, your sleep rhythms (节奏) aren't predicted and the body doesn't know how to act. So it's important to have a regular wake-up time, even on weekends, vacations or after a night of poor sleep.\n\n2. ____74____\n\"The best sleep tip you can give somebody is to get up,\" sleep expert Grandner said. \"Whether it's the beginning of the night or the middle of the night, if you've been awake for 20 or 30 minutes, get up and reset (重新调整). Maybe you just need five minutes to get sleepy, or maybe an hour, but don't spend that time awake in bed.\"\n\n3. Change your thinking about sleep.\n\"Many people regard sleeping as the final thing they have to do for daily activities. They would like to work or watch TV very late rather than sleep on time. ____75____\" Grandner said.\n\"Don't see your sleep as the time you have left in your day,\" he advised. \"See your sleep as the time you need in order to prepare yourself for an energetic tomorrow.\"\n\"It may sound like a small change in thinking, but it's an important one,\" Grandner added.",
-      "passageZh": "睡眠是生理和精神上的双重需求。虽然每个人的睡眠时长各不相同，但我们都需要睡眠。医生们尚不清楚人类为何需要睡眠，但他们一致认为睡眠对我们至关重要。【71】缺乏足够的睡眠，身体就会变得虚弱。\n\n三分之一的成年人患有失眠症，与睡眠相关的失调症多达 80 多种。【72】然而，另一些成年人则很幸运，完全没有睡眠困扰。他们头一沾枕头就能睡着。你睡得好吗？如果你有失眠烦恼，这里有几条建议。\n\n1. 制定作息时间表并严格遵守。\n【73】我们需要在规律的时间睡眠。如果你的就寝和起床时间天天变动或周末打乱，睡眠节律就难以预测，身体也不知道该如何运转。因此，即便在周末、假期或前晚没睡好的情况下，保持固定的起床时间也非常重要。\n\n2.【74】不要清醒地躺在床上。\n“你能给别人的最佳助眠建议就是起床，”睡眠专家格兰德纳说，“无论是刚入夜还是半夜，如果你已经清醒地躺了二三十分钟，就起身重新调整一下。也许只需五分钟就会犯困，也许要一小时，但切忌把这段清醒时间耗在床上。”\n\n3. 改变你对睡眠的观念。\n“许多人把睡觉当作日常活动最后才不得不做的事，宁愿工作或看电视到很晚也不愿按时睡觉。【75】这种观念需要改变。”格兰德纳说。\n“不要把睡眠视为一天里剩下的零碎时间，”他建议道，“要把它视为你为迎接精力充沛的明天而必须预留的准备时间。”\n“这听起来或许只是思维上的微小转变，但却意义重大。”格兰德纳补充道。",
       "sharedOptions": [
         {
           "key": "A",

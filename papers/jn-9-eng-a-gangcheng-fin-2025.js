@@ -843,20 +843,14 @@ window.JINAN_PAPERS.push({
         "<b>SKYLINE HOTEL, NEW YORK PARK (Five Stars)</b>\n790 8th Ave, New York, 10018, the United States of America | Tel: 800-874-8547 | Our lowest price: $285",
         "<b>Key facts</b>\n- <b>Hotel size</b>: This hotel has 861 rooms; This hotel has over 21 floors.\n- <b>Arriving/Leaving</b>: Check-in time starts at 4 pm; Check-out time is at noon.\n- <b>Required at check-in</b>:\n  · Credit card deposit (信用卡押金)\n  · Government-issued ID card\n  · Minimum check-in age is 20",
         "<b>Travelling with others</b>\n- <b>Children</b>: Children (≤10 years old) stay free when taking the parent's room or the guardian's (监护人的) room, using existing bedding.\n- <b>Pets</b>: Pets are not allowed.",
-        "<b>Other information</b>\n- <b>Internet</b>: Wi-Fi in public areas\n- <b>Parking</b>: Valet (代客) parking\n- <b>Smoking policy</b>: Smoker-free hotel (no smoking)"
-      ],
-      "passageZh": [
-        "纽约公园天际线酒店（五星级）\n地址：美国纽约第八大道790号，邮编10018｜电话：800-874-8547｜最低价：285美元",
-        "核心信息\n- 酒店规模：本酒店拥有861间客房，楼层超过21层。\n- 入住/退房：入住时间从下午4点开始；退房时间为中午12点。\n- 入住必备：\n  · 信用卡押金\n  · 政府签发的身份证件\n  · 最低入住年龄为20岁",
-        "同行规定\n- 儿童政策：10岁及以下儿童与父母或监护人同住一房且使用现有床铺时可免费入住。\n- 宠物政策：禁止携带宠物。",
-        "其他信息\n- 网络：公共区域提供Wi-Fi\n- 停车：代客泊车服务\n- 吸烟政策：无烟酒店（禁止吸烟）"
+        "<b>Other information</b>\n- <b>Internet</b>: Wi-Fi in public areas\n- <b>Parking</b>: Valet (代客) parking\n- <b>Smoking policy</b>: Smoke-free hotel (no smoking)"
       ],
       "handout": {
         "title": "阅读理解 A 篇专题讲义 · 酒店指南类信息表“数字核对 + 隐含细节防坑”",
         "corePoints": [
           "多数字信息精准区隔（第21题）：表头和正文同时出现 861（客房数）、800/874（电话号码片段）与 <b>$285</b>（最低房价 Our lowest price），看准题干所问对象即可避免数字错位。",
           "细节正误逐项排雷（第22、23题）：① 入住从 <b>4 pm</b> 开始（排除 12:00 am 午夜），需 <b>Credit card deposit</b>（排除 cash 现金），提供 <b>Valet parking</b>（排除 without cars），明确规定 <b>Pets are not allowed</b> → 选 <b>without pets</b>；② 第23题 A 项儿童免费上限是 ≤10 岁而非 12 岁，B 项最低入住年龄 20 岁故 21 岁可以入住，C 项仅说公共区域有 Wi-Fi 并未说免费（<b>for free</b> 属无中生有），唯有 D 项与 <b>Government-issued ID card</b> 严丝合缝！",
-          "构词法巧解标志含义（第24题）：英语后缀 <b>-free</b> 意为“无……的、免于……的”（如 sugar-free 无糖、duty-free 免税），结合括注 <b>(no smoking)</b>，<b>Smoker-free hotel</b> 即禁止吸烟的酒店。"
+          "构词法巧解标志含义（第24题）：英语后缀 <b>-free</b> 意为“无……的、免于……的”（如 sugar-free 无糖、duty-free 免税），结合括注 <b>(no smoking)</b>，<b>Smoke-free hotel</b> 即禁止吸烟的酒店。"
         ],
         "vocabulary": [
           "check-in / check-out 入住登记 / 退房结账",
@@ -1006,7 +1000,7 @@ window.JINAN_PAPERS.push({
           "num": 24,
           "points": 2,
           "score": 2,
-          "stem": "When we see the sign “Smoker-free hotel”, ________.",
+          "stem": "When we see the sign “Smoke-free hotel”, ________.",
           "options": [
             {
               "key": "A",
@@ -1028,16 +1022,16 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "knowledgePoint": "词义猜测与标志解读 · 构词后缀 -free 与括注定位",
           "keyPoint": "词义猜测与标志解读 · 构词后缀 -free 与括注定位",
-          "analysis": "定位 Other information 一栏：“**Smoker-free hotel (no smoking)**”。括号内已直接给出英文释义 **no smoking**（禁止吸烟），且英语合成后缀 **-free** 表示“无……的”，因此该标志意为酒店内禁止吸烟（smoking isn't allowed here），切忌望文生义误将 free 理解为“自由吸烟（smoke freely）”。参考答案：B。",
+          "analysis": "定位 Other information 一栏：“**Smoke-free hotel (no smoking)**”。括号内已直接给出英文释义 **no smoking**（禁止吸烟），且英语合成后缀 **-free** 表示“无……的”，因此该标志意为酒店内禁止吸烟（smoking isn't allowed here），切忌望文生义误将 free 理解为“自由吸烟（smoke freely）”。参考答案：B。",
           "handout": {
-            "core": "Smoker-free hotel (no smoking) → smoking isn't allowed here（B）。",
+            "core": "Smoke-free hotel (no smoking) → smoking isn't allowed here（B）。",
             "trap": "后缀 -free 在复合词中表“免除/禁止/不含”（如 smoke-free、sugar-free），绝不是“自由地”。",
             "vocab": [
               "sign n. 标志；指示牌",
               "be harmful to 对……有害"
             ]
           },
-          "stemZh": "当我们看到“Smoker-free hotel”这个标志时，________。",
+          "stemZh": "当我们看到“Smoke-free hotel”这个标志时，________。",
           "optionsZh": {
             "A": "它意味着我们可以在酒店里自由吸烟",
             "B": "它意味着这里不允许吸烟",
@@ -1173,7 +1167,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Internet: Wi-Fi in public areas. Valet parking. Smoker-free hotel (no smoking).",
+          "en": "Internet: Wi-Fi in public areas. Valet parking. Smoke-free hotel (no smoking).",
           "zh": "网络：公共区域提供Wi-Fi。代客泊车。无烟酒店（禁止吸烟）。",
           "words": [
             {
@@ -1201,12 +1195,6 @@ window.JINAN_PAPERS.push({
         "As I sat waiting for my flight to be called, I reflected (思考) on my last meeting for the day. It was a very enjoyable lunch with an old business friend. We had not seen each other for over 12 years. At the end of our time together, we both said how much we had enjoyed <u>it</u> and that we must do it again.",
         "It was great to think about all that we had talked about. I realized just how important it is to have reminders of the good times in your life. I was lucky enough to have the time to take a short break and reflect on the good things that had happened in my life over 12 years ago. It was like looking at an old photo album stored away in a cupboard in your house. There before your eyes are lots of wonderful memories that take you back to times and places, and to those people who are in the photos.",
         "My flight home was finally called three hours later. I smiled as I boarded (登机) the plane and realized that I was not at all upset about the delay in the flight, as I had been able to spend the time reflecting on the good times from days gone by."
-      ],
-      "passageZh": [
-        "我在开始办理登机手续前大约30分钟到达机场。这三天对我来说非常忙碌，会议接连不断。但随后我被告知，由于飞机出了故障，航班延误了。",
-        "当我坐着等待登机广播时，我回想起当天的最后一次会面。那是一顿与一位老商界朋友共进的非常愉快的午餐。我们已经十二年多没有见面了。在我们相聚时光结束时，我们俩都说非常享受这段时光，以后一定要再聚。",
-        "回味我们聊过的一切感觉真好。我意识到，在生活中拥有提醒我们想起美好时光的事物是多么重要。我很幸运能有时间稍作休息，回忆起十二年多以前发生在自己生命中的那些美好往事。那就像翻看家里橱柜中珍藏的一本旧相册。眼前浮现出无数美好的记忆，把你带回往昔的时光、地点，以及照片里的那些故人身边。",
-        "三个小时后，我回家的航班终于开始登机广播。我微笑着走上飞机，意识到自己对航班延误竟然一点儿也不沮丧，因为我得以利用这段时间，细细回味过去那些美好的日子。"
       ],
       "handout": {
         "title": "阅读理解 B 篇专题讲义 · 叙事感悟文“时间状语细节 + 代词就近指代 + 尾段点旨”",
@@ -1606,14 +1594,6 @@ window.JINAN_PAPERS.push({
         "We should set a clear goal and watch our money grow. If we wish to own a new bicycle but can't afford it, we can save our pocket money. How? Write down how much money we have in a notebook and watch it grow. After we have enough, we can buy that wonderful bicycle we've dreamed about! Reaching our goal will greatly <u>satiate</u> us.",
         "We can talk with our parents about how money is used and where money goes. Do you know what a bank account is? If not, communicate with our parents. We can also go to the supermarket with our parents to experience how money is spent in the real world.",
         "Without doubt, we should treat money in a right way. Actually, learning about money isn't a hard job. From these lessons, we can get a sense of money management and right money values step by step!"
-      ],
-      "passageZh": [
-        "从小时候起，我们就通过观察父母的消费习惯开始学习如何管理金钱。如果我们还没学好如何存钱或花钱也不必担心，下面这些关于金钱的人生课可以帮助我们养成良好的消费习惯。",
-        "钱不是从树上长出来的。作为孩子，我们不常思考钱从哪里来。我们需要知道，父母辛勤工作赚钱，而且钱总有一天会花完。去他们的工作场所看看他们如何劳作，是理解赚钱不易的好方法。",
-        "我们不应该一口气花光所有的钱。制定预算是很重要的。换句话说，我们需要考虑自己有多少钱，以及真正想把钱花在什么地方。意识到零花钱买不起我们想要的一切，我们就要做出明智的消费选择。",
-        "我们应该设定清晰的目标，看着自己的存款增长。如果我们想拥有一辆新自行车却买不起，就可以把零花钱存起来。怎么做呢？把我们有多少钱记在笔记本上，看着它一天天变多。攒够之后，我们就能买下梦寐以求的那辆漂亮自行车！实现目标会让我们感到极大的满足。",
-        "我们可以和父母聊聊钱是如何使用的以及花到哪里去了。你知道银行账户是什么吗？如果不知道，就和父母沟通交流。我们也可以跟着父母去超市，亲身体验金钱在现实生活中是如何花费的。",
-        "毫无疑问，我们应该以正确的方式对待金钱。其实，学习理财并不是件难事。从这些功课中，我们可以一步步培养起理财意识和正确的金钱观！"
       ],
       "handout": {
         "title": "阅读理解 C 篇专题讲义 · “总—分—总”说明文“首句提纲 + 语境猜词 + 标题归纳”",
@@ -2096,12 +2076,6 @@ window.JINAN_PAPERS.push({
         "Then how to connect with others? \"You can reach out and connect with people in so many different ways,\" says Julia Clements of Place2Be, the organizer behind Children's Mental Health Week. You can connect in person or online, with your friends, parents, teachers or classmates. It's not just people, either. \"Some people feel connected with their pets or in nature,\" says Clements. She advises making time to build more connections through actions as well as words. Being kind, listening to others and trying new experiences are all good tools.",
         "Everybody may feel lonely sometimes and refuse to talk to others. Keep in mind that connections change—some become stronger, while others stop. \"Remember that there are always people that care for you,\" advises Clements. She says it's important to tell someone you trust about how you are feeling, or safe organizations such as Childline or Shout. They can help, whether you're looking to form new connections or repair a strained (紧张) relationship that is important to you."
       ],
-      "passageZh": [
-        "曾有人热情地为你扶住门吗？和朋友玩耍后你感觉如何？你会说自己最喜爱的家庭记忆是什么？这些问题都有一个共同点：它们都与“和人建立联系”有关。“让我们建立联系”是今年儿童心理健康周的主题，它旨在通过建立健康的社会联系来改善心理健康。",
-        "人类天生就会与他人联结，无论是家人、朋友还是社区邻里。健康的联系赋予人们能量与支持——我们都需要有人一起庆祝喜悦、分担忧愁。社会联系不仅关乎心理健康，还能促进身体健康，帮助我们长寿。研究表明，孤独感会慢慢损害健康。每个人对社交联系的需求不尽相同，但重要的并非你拥有多少段关系，而是这些关系的质量有多好。",
-        "那么该如何与他人建立联系呢？儿童心理健康周主办方 Place2Be 的朱莉娅·克莱门茨说：“你可以通过许多不同的方式主动走出去与人建立联系。”你可以面对面或在线上与朋友、父母、老师或同学沟通。而且联系的对象不限于人。克莱门茨表示：“有些人会感到与宠物或大自然心意相通。”她建议抽出时间，用行动和言语建立更多联系。心怀善意、倾听他人、尝试新体验都是很好的方法。",
-        "每个人有时都可能感到孤独，不愿与人交谈。要记住，人际联系是动态变化的——有些会愈发牢固，另一些则会中止。克莱门茨建议：“记住，总有人关心着你。”她说，把自己的感受告诉信任的人，或向 Childline、Shout 等安全机构倾诉，这非常重要。无论你是想结交新联系，还是修复一段对你很重要但有些紧张的关系，他们都能提供帮助。"
-      ],
       "handout": {
         "title": "阅读理解 D 篇专题讲义 · 心理健康科普文“设问引题 + 段落主旨 + 目标读者推理”",
         "corePoints": [
@@ -2567,14 +2541,6 @@ window.JINAN_PAPERS.push({
         "Experts say that age reduces our ability to learn, but sleep can help. ___44___ A 2019 study found that students learned things better before and after a short sleep!",
         "___45___ Try to memorize information like phone numbers and addresses rather than putting the information in your phone. You could also learn a language or do brain training like crosswords (填字游戏)."
       ],
-      "passageZh": [
-        "我们大多数人都知道，随着年龄增长大脑体积会变小，但你知道饮食和生活方式会影响大脑运转的好坏吗？",
-        "研究表明，多吃水果、蔬菜和蛋白质有助于改善记忆力。尽量避免蛋糕和牛奶巧克力等高糖食物。食用富含油脂的鱼类或可可含量超过70%的黑巧克力，以及补充维生素D3，也有助于增强记忆力。",
-        "锻炼的作用同样非常重要。2011年的一项研究表明，规律运动实际上能增大脑容量。另一项研究发现运动改善了部分老年人的记忆力；令人惊讶的是，单次训练对记忆力的效果竟然与长期规律运动相当！",
-        "一项研究发现，连续八周每天进行短暂默想能够提升记忆力。其他放松方式同样可以改善我们的短期记忆。试着每天花5至10分钟默想或听听音乐。或者甚至只是冲个澡！",
-        "专家表示，年龄增长会削弱我们的学习能力，但睡眠能帮上忙。为了让大脑正常运转，7至9小时的睡眠是必不可少的。2019年的一项研究发现，学生在小睡前后学习新事物效果更好！",
-        "要让大脑保持良好状态，你就需要多动脑使用它。试着记住电话号码和地址等信息，而不是直接存进手机里。你也可以学习一门语言，或者做做填字游戏之类的脑力训练。"
-      ],
       "sharedOptions": [
         {
           "key": "A",
@@ -3039,18 +3005,17 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题1分，满分5分。阅读对话，从每小题四个选项中，选出一个能填入对话空白处的最佳答案。",
       "type": "mcq",
       "passage": "A: Hi, Eric! What are you going to do this Sunday?\nB: ____46____ I do this once a month.\nA: Wow, that's great! It's meaningful to help clean the community. ____47____\nB: Yes, you are surely welcome.\nA: Thank you. What can we help to do there?\nB: ____48____\nA: What should I prepare for it?\nB: Nothing but a good cleaning tool and a pair of gloves.\nA: OK. I think a clean environment is really important for people.\nB: ____49____ Everyone hopes to live in a clean environment.\nA: There have been six volunteers to help clean the community so far. They are so kind.\nB: I can't wait to help. ____50____\nA: It will start at 9:00 this Sunday. Let's meet at that time.\nB: OK! See you then.\nA: See you.",
-      "passageZh": "A：嗨，埃里克！这个周日你打算做什么？\nB：我打算去打扫社区卫生。我每个月都做一次。\nA：哇，太棒了！帮忙打扫社区非常有意义。我可以加入你们吗？\nB：当然，非常欢迎你。\nA：谢谢。我们在那里可以帮忙做些什么呢？\nB：我们可以帮忙捡垃圾。\nA：我需要为此准备什么？\nB：只需要一件好用的清洁工具和一副手套。\nA：好的。我觉得干净的环境对人们真的很重要。\nB：我再同意不过了。每个人都希望生活在干净的环境里。\nA：到目前为止已经有六名志愿者来帮忙打扫社区了。他们真热心。\nB：我迫不及待想帮忙了。活动什么时候开始？\nA：本周日上午9点开始。我们那时候见吧。\nB：好的！到时候见。\nA：到时候见。",
       "handout": {
         "title": "补全对话专题讲义 · 社区志愿交际“上下句无缝呼应 + 惯用应答”",
         "corePoints": [
           "第46题：紧扣上句一般将来时 <b>What are you going to do</b> 与下句关键词 <b>clean the community</b> → <b>I am going to clean the community.</b>（C）。",
           "第47、48题：答句 <b>Yes, you are surely welcome.</b> 对应请求加入的礼貌问句 <b>May I join you?</b>（A）；具体清洁任务（结合 cleaning tool 和 gloves）锁定 <b>pick up the rubbish</b>（B）。",
-          "第49、50题：<b>I can't agree any more.</b>（= I can't agree more.）是中考超高频交际习语，字面虽带否定词，实义为“<b>我完全同意/再赞同不过了</b>”；下句 <b>It will start at 9:00 this Sunday.</b> 精准锁定问开始时间的 <b>When will it start?</b>（D）。"
+          "第49、50题：<b>I can't agree more.</b>（= I can't agree more.）是中考超高频交际习语，字面虽带否定词，实义为“<b>我完全同意/再赞同不过了</b>”；下句 <b>It will start at 9:00 this Sunday.</b> 精准锁定问开始时间的 <b>When will it start?</b>（D）。"
         ],
         "vocabulary": [
           "clean the community 打扫社区卫生",
           "pick up the rubbish 捡垃圾",
-          "I can't agree any more. 我完全同意。",
+          "I can't agree more. 我完全同意。",
           "can't wait to do sth. 迫不及待做某事"
         ],
         "tips": "警惕第49题的“否定形式表强烈肯定”习语：I can't agree (any) more 意为“完全赞同”，千万不要当成否定句误排除！"
@@ -3193,7 +3158,7 @@ window.JINAN_PAPERS.push({
           "options": [
             {
               "key": "A",
-              "text": "I can't agree any more."
+              "text": "I can't agree more."
             },
             {
               "key": "B",
@@ -3209,14 +3174,14 @@ window.JINAN_PAPERS.push({
             }
           ],
           "answer": "A",
-          "knowledgePoint": "情景交际 · 强烈赞同习语（I can't agree any more.）",
-          "keyPoint": "情景交际 · 强烈赞同习语（I can't agree any more.）",
-          "analysis": "A 表达观点“我觉得干净的环境对人们真的很重要”，B 在空后补充“每个人都希望生活在干净的环境里”，显然完全赞同对方看法。**I can't agree any more.** 意为“我完全同意（再同意不过了）”；B、C 用于回应道歉或感谢，D 表示反对。参考答案：A。",
+          "knowledgePoint": "情景交际 · 强烈赞同习语（I can't agree more.）",
+          "keyPoint": "情景交际 · 强烈赞同习语（I can't agree more.）",
+          "analysis": "A 表达观点“我觉得干净的环境对人们真的很重要”，B 在空后补充“每个人都希望生活在干净的环境里”，显然完全赞同对方看法。**I can't agree more.** 意为“我完全同意（再同意不过了）”；B、C 用于回应道歉或感谢，D 表示反对。参考答案：A。",
           "handout": {
             "core": "强烈赞同观点 → I can't agree any more（A）。",
             "trap": "can't ... any more / can't ... more 在交际中表示“再……不过了”，实为强烈肯定。",
             "vocab": [
-              "I can't agree any more. 我完全同意。",
+              "I can't agree more. 我完全同意。",
               "environment n. 环境"
             ]
           },
@@ -3270,6 +3235,182 @@ window.JINAN_PAPERS.push({
             "D": "活动什么时候开始？"
           }
         }
+      ],
+      "translation": [
+        {
+          "para": 1,
+          "en": "A: Hi, Eric! What are you going to do this Sunday?",
+          "zh": "A：嗨，埃里克！这个星期日你打算做什么？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "B: [[46|I am going to clean the community.]] I do this once a month.",
+          "zh": "B：我打算去打扫社区卫生。我每个月做一次这件事。",
+          "words": [
+            {
+              "w": "community",
+              "pos": "n.",
+              "zh": "社区"
+            },
+            {
+              "w": "once a month",
+              "pos": "phr.",
+              "zh": "每月一次"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: Wow, that's great! It's meaningful to help clean the community. [[47|May I join you?]]",
+          "zh": "A：哇，那太棒了！帮忙打扫社区很有意义。我可以加入你们吗？",
+          "words": [
+            {
+              "w": "meaningful",
+              "pos": "adj.",
+              "zh": "有意义的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "B: Yes, you are surely welcome.",
+          "zh": "B：可以，当然欢迎你。",
+          "words": [
+            {
+              "w": "welcome",
+              "pos": "adj.",
+              "zh": "受欢迎的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: Thank you. What can we help to do there?",
+          "zh": "A：谢谢你。我们在那里能帮忙做什么呢？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "B: [[48|We can help pick up the rubbish.]]",
+          "zh": "B：我们可以帮忙捡垃圾。",
+          "words": [
+            {
+              "w": "pick up",
+              "pos": "phr.",
+              "zh": "捡起"
+            },
+            {
+              "w": "rubbish",
+              "pos": "n.",
+              "zh": "垃圾"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: What should I prepare for it?",
+          "zh": "A：我应该为它准备什么？",
+          "words": [
+            {
+              "w": "prepare for",
+              "pos": "phr.",
+              "zh": "为……作准备"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "B: Nothing but a good cleaning tool and a pair of gloves.",
+          "zh": "B：只需要一件好的清洁工具和一副手套。",
+          "words": [
+            {
+              "w": "nothing but",
+              "pos": "phr.",
+              "zh": "只有；仅仅"
+            },
+            {
+              "w": "tool",
+              "pos": "n.",
+              "zh": "工具"
+            },
+            {
+              "w": "a pair of",
+              "pos": "phr.",
+              "zh": "一副；一双"
+            },
+            {
+              "w": "glove",
+              "pos": "n.",
+              "zh": "手套"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: OK. I think a clean environment is really important for people.",
+          "zh": "A：好的。我认为干净的环境对人们来说真的很重要。",
+          "words": [
+            {
+              "w": "environment",
+              "pos": "n.",
+              "zh": "环境"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "B: [[49|I can't agree more.]] Everyone hopes to live in a clean environment.",
+          "zh": "B：我完全同意。每个人都希望生活在干净的环境里。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "A: There have been six volunteers to help clean the community so far. They are so kind.",
+          "zh": "A：到目前为止，已经有六名志愿者来帮忙打扫社区了。他们真善良。",
+          "words": [
+            {
+              "w": "so far",
+              "pos": "phr.",
+              "zh": "到目前为止"
+            },
+            {
+              "w": "volunteer",
+              "pos": "n.",
+              "zh": "志愿者"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "B: I can't wait to help. [[50|When will it start?]]",
+          "zh": "B：我迫不及待想去帮忙了。活动什么时候开始？",
+          "words": [
+            {
+              "w": "can't wait to do sth.",
+              "pos": "phr.",
+              "zh": "迫不及待做某事"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A: It will start at 9:00 this Sunday. Let's meet at that time.",
+          "zh": "A：它这个星期日 9:00 开始。我们到那时见面吧。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "B: OK! See you then.",
+          "zh": "B：好的！到时候见。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "A: See you.",
+          "zh": "A：再见。",
+          "words": []
+        }
       ]
     },
     {
@@ -3283,12 +3424,6 @@ window.JINAN_PAPERS.push({
         "When Claire heard about the singing ____54____ organized by the community centre, she was very excited to ____55____ it. Claire made up her mind to win the first prize. She had never come in second before in any of the competitions she joined. \"It must be a ____56____ experience!\" she thought. As usual, Claire made sure she was well prepared. Not only did she spend long time choosing a ____57____, she also put in a lot of effort to sing each note correctly.",
         "At the beginning of her performance, Claire was doing perfectly fine. ____58____, when she got to the chorus (副歌), for some reason, she could not ____59____ a whole line of the lyrics. Not knowing what to do, Claire just passed over that ____60____ completely. She was very upset with herself and nearly cried. \"What a silly ____61____ I made!\" she thought. In the prize-giving ceremony, when one of the judges announced that she had taken the second place, Claire burst into tears on stage.",
         "Claire's mother comforted her ____62____ the ceremony. She said, \"It's perfectly all right to make mistakes. That's ____63____ we learn.\" Claire had never thought of it that way. She dried her tears and agreed. \"Maybe it is not that bad to ____64____.\" Back home, she put up the plaque (奖牌) on the wall in her room. It would ____65____ her how mistakes could help her to learn and improve."
-      ],
-      "passageZh": [
-        "克莱尔一直是个完美主义者。无论做什么，无论是筹办自己的生日派对还是做科学项目，每件事都必须完美到最后一个细节。如果她的事情做得不够好，她就会一连几天非常沮丧。",
-        "当克莱尔听说社区中心举办歌唱比赛时，她非常兴奋地报名参加了。克莱尔下定决心要赢得一等奖。在她参加过的所有比赛中，她从未拿过第二名。“这一定是一次美妙的经历！”她心想。和往常一样，克莱尔确保自己做足了准备。她不仅花了很长时间选歌，还投入了大量精力确保唱准每一个音符。",
-        "演出一开始，克莱尔表现得无可挑剔。然而，唱到副歌部分时，不知为何，她一整句歌词都想不起来了。不知所措之下，克莱尔干脆彻底跳过了那一句。她对自己非常懊恼，几乎哭了出来。“我犯了一个多么愚蠢的错误啊！”她想。在颁奖典礼上，当一位评委宣布她获得第二名时，克莱尔在舞台上失声痛哭。",
-        "典礼结束后，克莱尔的妈妈安慰她道：“犯错完全没关系，我们正是这样学习的。”克莱尔从未这样想过。她擦干眼泪表示赞同：“也许输一次也没那么糟。”回到家，她把奖牌挂在自己房间的墙上。它会一直提醒她，错误是如何帮助她学习与进步的。"
       ],
       "handout": {
         "title": "完形填空专题讲义 · 成长叙事文“人物性格铺垫 + 同词复现 + 情感转折线”",
@@ -4148,11 +4283,6 @@ window.JINAN_PAPERS.push({
         "I will never forget that afternoon. Birds flew over the ___68___ (peace) lake. The mountains ___69___ (cover) with white snow. With the camera held to my eye, I was recording the amazing picture. All of a sudden, I found two baby bears far away running after each other ___70___ (happy). Sometimes they stopped to look around; sometimes one rubbed (蹭) against the other's back. They had a lot of fun playing in ___71___ sun. At that moment, I completely lost myself in the sweet environment. How I wished that time could stand still! I really hoped ___72___ (catch) the warm scene with my camera and I did it. After a while, I ___73___ (hear) a loud roar (吼叫) from the mother bear. The two baby bears stood up quickly ___74___ ran back to the forest. I was so lucky that I could take such a picture.",
         "The photo always reminds ___75___ (I) that the real beauty is \"nature\" in nature."
       ],
-      "passageZh": [
-        "韦斯特伍德国家公园是一座非常宏大的国家公园。它以迷人的风景和种类繁多的动物——尤其是熊——而闻名。它是我最喜欢拍照的地方之一。",
-        "我永远不会忘记那个下午。鸟儿飞过宁静的湖面。群山覆盖着皑皑白雪。我把相机举到眼前，正记录着这幅令人惊叹的画面。突然间，我发现远处有两只熊宝宝正欢快地互相追逐。有时它们停下来四处张望；有时一只会蹭蹭另一只的后背。它们在阳光下玩得非常开心。那一刻，我完全沉醉在这温馨的氛围中。我多么希望时间能够静止！我真心希望能用相机定格这温暖的一幕，而我也确实做到了。过了一会儿，我听到熊妈妈发出一声洪亮的吼叫。两只熊宝宝迅速站起身，跑回了森林。能拍下这样一张照片，我真是太幸运了。",
-        "这张照片总是提醒着我，真正的美就是大自然中的“自然”本色。"
-      ],
       "handout": {
         "title": "阅读填空专题讲义 · 生态摄影叙事“三无提示虚词 + 三大动词变形 + 词性/代词转换”",
         "corePoints": [
@@ -4853,11 +4983,11 @@ window.JINAN_PAPERS.push({
           "points": 2,
           "score": 2,
           "visual": "eng9a_gc_fin_25_q80",
-          "stem": "A: ______________________?\nB: I had it for eight years.",
+          "stem": "A: ______________________?\nB: I've had it for eight years.",
           "answer": "How long have you had the bike?|How long have you had the bicycle?|How long have you kept the bike?|How long have you kept the bicycle?|How long have you owned the bike?|How long have you owned the bicycle?",
           "knowledgePoint": "情境运用 · How long 引导现在完成时与延续性动词（have / keep / own）",
           "keyPoint": "情境运用 · How long 引导现在完成时与延续性动词（have / keep / own）",
-          "analysis": "答语出现时间段 **for eight years**（八年了），询问持续时长用特殊疑问词 **How long**；图中画着一辆自行车（bike / bicycle）。搭配 for + 时间段须使用现在完成时及延续性动词（have / keep / own），问句结构为 **How long have you had/kept/owned the bike/bicycle?**（注：原卷答句印作“I had it for eight years”，实际考查人教版九年级核心句型“How long have you had that bike?”）。参考答案：How long have you had/kept/owned the bike/bicycle?",
+          "analysis": "答语出现时间段 **for eight years**（八年了），询问持续时长用特殊疑问词 **How long**；图中画着一辆自行车（bike / bicycle）。搭配 for + 时间段须使用现在完成时及延续性动词（have / keep / own），问句结构为 **How long have you had/kept/owned the bike/bicycle?**（注：原卷答句印作“I've had it for eight years”，实际考查人教版九年级核心句型“How long have you had that bike?”）。参考答案：How long have you had/kept/owned the bike/bicycle?",
           "handout": {
             "core": "时间段 for eight years + 图示自行车 → How long have you had/kept/owned the bike/bicycle?",
             "trap": "绝对雷区：buy 是短暂性动词，不能与 How long / for eight years 连用，务必换成 had / kept / owned！",

@@ -835,7 +835,6 @@ window.JINAN_PAPERS.push({
         "After a few months, all the baby birds grew well. Mama Bird got them together and taught them to ____31____. Nobody believed Little Six could make it. To everyone's ____32____, he was the first to start flying!",
         "\"Chirp! Chirp! ____33____ at me!\" Little Six cried ____34____. While his brothers and sisters still practiced hard, he was able to fly ____35____."
       ],
-      "passageZh": "那是森林里一个美丽的春日。在高高的树梢上，一只鸟妈妈正看着她的六只雏鸟破壳而出。其中五只都很强壮，它们大声地吱喳叫着。但最后出来的那一只却一点也不强壮。鸟妈妈给最后这只取名叫“小六”。他既弱小又安静。他动作不够快，抢不到鸟妈妈带回来的虫子。小六吃到的食物很少，所以他总是饿着肚子。而他并不喜欢这样。\n小六没有强壮的身体，但他有着坚强的意志。他希望能变得更强壮。他每天都坚持锻炼并拍动翅膀。\n每天清晨，太阳还没升起，小六就起床了。当哥哥姐姐们醒来时，小六早已完成了所有的锻炼。日复一日的清晨，他不停拍动翅膀，翅膀变得越来越强壮。他总是能抢到妈妈带回家的第一批虫子。\n整个春天，小六都比哥哥姐姐们起得更早。一周又一周，他比他们更加刻苦努力。他能吃上饱饭，再也不用挨饿了。\n几个月后，所有雏鸟都长得很好。鸟妈妈把它们聚在一起教它们飞翔。没人相信小六能做到。令大家惊讶的是，他是第一个开始起飞的！\n“吱喳！吱喳！快看我！”小六开心地喊道。当哥哥姐姐们仍在刻苦练习时，他已经能够展翅高飞了。",
       "handout": {
         "title": "完形填空讲义 · 雏鸟“小六”逆袭记（原词复现 + 转折逻辑 + 比较级串联）",
         "corePoints": [
@@ -1741,7 +1740,6 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题1分，满分5分。阅读对话，从每题A、B、C、D四个选项中，选出一个最佳答案完成对话。",
       "type": "mcq",
       "passage": "A: Hello, Peter speaking.\nB: Hi, Peter. This is Rick. ____36____\nA: Not bad, thanks.\nB: ____37____\nA: I'm doing my homework.\nB: ____38____\nA: Sounds great! Which movie theater do you want to go to?\nB: Movie World. ____39____\nA: That's right.\nB: Shall we meet at seven?\nA: ____40____ It takes me at least forty minutes to get there by bike.\nB: OK. Let's meet at seven thirty.",
-      "passageZh": "A：你好，我是彼得。\nB：嗨，彼得。我是里克。最近怎么样？\nA：还不错，谢谢。\nB：你现在正在做什么？\nA：我正在写作业。\nB：你想去看电影吗？\nA：听起来很棒！你想去哪家电影院？\nB：电影世界。那里的音效最好。\nA：没错。\nB：我们七点见面好吗？\nA：恐怕我七点到不了那里。我骑自行车去那儿至少要花四十分钟。\nB：好的，那我们七点半见面吧。",
       "handout": {
         "title": "补全对话讲义 · 电话邀约与影院评价（八上 Units 4 & 9 交际高频句型）",
         "corePoints": [
@@ -2109,7 +2107,6 @@ window.JINAN_PAPERS.push({
         "<b>Fees(费用)</b><br/>4:10 p.m. - 6:00 p.m. &nbsp; $3<br/>6:00 p.m. - 7:00 p.m. &nbsp; $5<br/>*Free fruit and drinks.",
         "<b>Tips(建议)</b><br/>Twelve students for each room.<br/>Bring the things you need for the activity.<br/>If you want to be one of us, please email us at sunshineclub@163.com."
       ],
-      "passageZh": "阳光俱乐部\n一起来共享欢乐吧！\n时间：\n周日和周六：下午5:00 - 晚上7:00\n周一、周二和周四：下午5:00 - 6:00\n周三和周五：下午4:10 - 6:00\n*请于当天下午2:00前预定。\n地点：\n周日和周六：你可以使用所有房间。\n周一、周二和周四：202室和203室。\n周三和周五：203室。\n活动：\n烹饪  玩游戏  讲故事\n绘画  练习英语\n费用：\n下午4:10 - 6:00  3美元\n下午6:00 - 7:00  5美元\n*免费提供水果和饮品。\n建议：\n每个房间限12名学生。\n请自带活动所需物品。\n如果你想成为我们的一员，请发送邮件至 sunshineclub@163.com。",
       "handout": {
         "title": "阅读理解 A 篇讲义 · 俱乐部公告表分栏检索与交集排查",
         "corePoints": [
@@ -2467,7 +2464,6 @@ window.JINAN_PAPERS.push({
         "It's the first AI restaurant in our country. About 300 customers(顾客) come to the restaurant every day. First, customers order dishes on a screen. If they aren't sure what they want to eat, the AI system(系统) can even give them some advice. The robots then cook all kinds of dishes. They can also prepare the dishes for customers to take away. Before eating, customers put their dishes on the smart desks and the system in it will show them the price of the meal. They can use their mobile phone to pay, or they can just show their faces or fingerprints(指纹). It's easy.",
         "Now, more and more people go to the AI restaurant from faraway to have a meal."
       ],
-      "passageZh": "“真不敢相信机器人能做出这么美味的饭菜。我点了两道菜，只花了15元！”王阿姨说道。她刚刚在人工智能（AI）餐厅吃完了早餐。这家餐厅面积约130平方米，位于上海虹桥路，于今年7月19日开业。餐厅每天的营业时间为早上7:00至晚上7:00。这里一道荤菜只需8元，一道素菜只需3.5元。主食和其他菜品价格在6至10元之间。\n这是我国第一家AI餐厅，每天约有300名顾客前来就餐。首先，顾客在屏幕上点餐。如果他们不确定想吃什么，AI系统甚至还能给他们提供一些建议。随后机器人会烹饪各式菜肴，还可以为顾客准备好外带餐品。就餐前，顾客把菜放到智能餐桌上，餐桌内置的系统便会显示这顿饭的价格。他们可以用手机付款，也可以直接刷脸或按指纹支付，十分便捷。\n如今，越来越多的人从很远的地方慕名前来这家AI餐厅用餐。",
       "handout": {
         "title": "阅读理解 B 篇讲义 · 科技新闻细节定位、营业时长计算与末段趋势推理",
         "corePoints": [
@@ -2672,7 +2668,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "B",
-              "text": "There will be less AI restaurants in the future."
+              "text": "There will be fewer AI restaurants in the future."
             },
             {
               "key": "C",
@@ -2842,7 +2838,6 @@ window.JINAN_PAPERS.push({
         "15 minutes passed and no one was able to find his balloon, and then the manager decided to go on to the third round. For the third round, the manager told his group to pick any balloons from the room and give it to the person whose name was on it.",
         "Within just a few minutes, everyone had his balloon with his own name. The manager was very happy and discussed with his group about the reason why they didn't find their balloons in the second round. That was because everyone paid too much attention(注意力) to his own target(目标). However, in just a short time, they could make it in the third round because of the power of teamwork and sharing with each other."
       ],
-      "passageZh": "从前有一位经理，手下有一支约40名勤奋成员组成的团队。一切看似都很出色，但有一件事令他担忧：团队成员彼此之间很难交流和共享信息。\n后来有一天，经理想到一个主意。他决定带团队一起玩游戏，并精心准备了三轮游戏。\n在第一轮中，经理让每个人吹起一个气球，并在不弄破气球的情况下写上自己的名字。团队成员很快便顺利完成了。\n之后，经理让他们到房间外等候下一轮。当他们再次走进房间时，发现满屋子多出了许许多多没有写名字的气球。\n经理让他们去寻找写有自己名字的气球。第一个把气球交给经理的人获胜，而弄破气球的人将被淘汰。\n15分钟过去了，没有一个人找到自己的气球，于是经理决定进入第三轮。在第三轮中，经理让团队成员在房间里随便捡起任何一个气球，然后把它交给气球上写着名字的那个人。\n仅仅几分钟之内，每个人都拿到了写着自己名字的气球。经理非常高兴，并和团队一起讨论第二轮没能找到气球的原因。那是因为每个人都过于关注自己的目标；然而，在第三轮里他们却在很短的时间内做到了，这正是源于团队合作与彼此分享的力量。",
       "handout": {
         "title": "阅读理解 C 篇讲义 · 寓言式管理故事（对比论证 + 写作目的 + 人物性格评价）",
         "corePoints": [
@@ -3259,7 +3254,6 @@ window.JINAN_PAPERS.push({
         "Scientists in England have shown that music helps students learn. Listening to music can help you when you're learning something new. It can also help you better remember what you've learned. It can even help when you take a test. Students who listened to background(背景的) music during a test answered more test questions. They got more correct answers, too.",
         "Music is more than a beautiful art. It can make your lives better. It can improve your mood, your health, and even your grades. In short, it's good for you. So make time for music, and you won't be sorry!"
       ],
-      "passageZh": "你是一个喜欢听音乐的人吗？如果是的话，你正在做一件有益身心健康的事情。\n科学家们认为音乐与人们的情感息息相关。麦吉尔大学的瓦莱丽·N·萨利姆普尔一直致力于研究音乐与人类大脑。她发现聆听美妙的音乐能让人感到兴奋、快乐和放松。德国的专家也发现，听音乐能够改善一个人的情绪。\n音乐对你的身体同样大有裨益。例如，一项名为“从音乐节拍到心跳节拍”的研究表明，音乐能够降低血压，这对你的健康很有好处。此外，当你运动时，音乐能促进血液循环。一组科学家发现，人们听着音乐跑步时会跑得更快、更久。他们研究了听着快节奏音乐的骑行者——骑行过程中，节拍越快，骑行者骑得就越快。\n音乐还有哪些益处能增进健康呢？根据一项名为“音乐改善学生睡眠质量”的研究，它能帮助你睡得更好。这项研究表明大学生们存在入睡困难的问题。其中一部分学生被安排在睡前聆听舒缓的古典音乐，结果这些学生睡得更香，甚至感觉更开心了。\n英国的科学家已经证明音乐有助于学生学习。当你学习新知识时，听音乐能助你一臂之力；它还能帮助你更好地记住学过的内容；甚至在你参加考试时也能发挥作用。考试期间听背景音乐的学生答完了更多考题，并且答对的题目也更多。\n音乐不仅仅是一门优美的艺术，它还能让我们的生活更美好。它能改善你的情绪、增进你的健康，甚至提升你的成绩。简而言之，音乐对你有益。所以抽出时间听听音乐吧，你绝不会后悔！",
       "handout": {
         "title": "阅读理解 D 篇讲义 · 总—分—总科普说明文（词义猜测 + 论证手法 + 写作意图）",
         "corePoints": [
@@ -3709,7 +3703,6 @@ window.JINAN_PAPERS.push({
         "Surprise parties are very popular because many people would like to give ____61____ (they) family and friends a great surprise when a big day comes. However, do you know what a surprise party is like? Let me give you ____62____ example. It was half past six ____63____ Sunday evening. Bob invited his father Mr. Green ____64____ (play) chess. When Mr. Green ____65____ (open) the door, he found the room was dark. He couldn't see ____66____ (clear). Suddenly, a lion caught him. He was a little afraid. Then the light was on. He found the lion was Bob! Behind Bob, Mr. Green saw his wife and a few ____67____ (guest). All of them said to Mr. Green, \"Happy birthday!\" Mr. Green smiled happily.",
         "You think a gift is good, but in fact, to your family, a surprise party is much ____68____ (good). We hope that a surprise party ____69____ (make) them feel they are the happiest people in the world. Finally, if the party ____70____ (be) successful, you will feel glad."
       ],
-      "passageZh": "惊喜派对非常受欢迎，因为许多人都想在重要日子到来时给家人和朋友一个大惊喜。不过，你知道惊喜派对是什么样的吗？让我给你举个例子。那是一个周日晚上六点半。鲍勃邀请父亲格林先生一起下国际象棋。当格林先生推开门时，他发现房间里漆黑一片，看不清楚。突然，一只“狮子”抓住了他，他吓了一跳。接着灯光亮起，他发现那只狮子竟是鲍勃！在鲍勃身后，格林先生看到了自己的妻子和几位客人。所有人齐声对格林先生说：“生日快乐！”格林先生开心地笑了。\n你也许觉得送一件礼物很不错，但事实上，对你的家人来说，一场惊喜派对要好得多。我们希望惊喜派对能让他们觉得自己是世界上最幸福的人。最后，如果这场派对办得很成功，你也会感到十分欣喜。",
       "handout": {
         "title": "阅读填空讲义 · 惊喜派对温情故事（代词 + 冠词介词 + 动词时态非谓语 + 比较级 + 主将从现）",
         "corePoints": [
@@ -4074,7 +4067,6 @@ window.JINAN_PAPERS.push({
         "Where are the students going? They travel to fishing villages and farming villages in China. Some even go to English classes in England. Wherever they go, these travel programs help students get around. What's more, they can learn a lot from traveling. ___74___ It's an experience that students will never forget.",
         "___75___ Fishing and farming villagers have a hard time in some places. It was not easy for them to make enough money. But now many people come to visit their villages. Visitors and groups of students' coming every year bring them a lot of income(收入) and a better life."
       ],
-      "passageZh": "如今，学生们正在尝试一种全新的旅行方式。过去，他们只能去博物馆，这对青少年来说很无聊。他们常常乘公交车前往，许多人在博物馆里昏昏欲睡，旅途中几乎毫无乐趣。但现在他们可以走出户外，参加各种户外活动。他们可以去工厂、乡村以及许多其他自己喜欢的地方。他们探索广阔的大自然、向社会学习，其中一些人甚至会前往遥远的地方。\n体验式教育如今在许多国家都非常流行。它在中国也正变得越来越受欢迎。看看中国最大的旅游机构——中国国际旅行社总社就知道了，它为学生和学校提供了超过300个不同的旅行项目。2023年有超过33所学校参与了这些项目。\n学生们都去哪里呢？他们前往中国的渔村和农庄，有些人甚至前往英国上英语课。无论走到哪里，这些旅行项目都能帮助学生们四处走走看看。更重要的是，他们能从旅行中学到很多东西。通过这样做，他们可以学会如何关爱他人。这是学生们永生难忘的经历。\n旅行对农民和渔民同样大有好处。在一些地方，渔民和农民过着艰难的生活，赚到足够的钱并不容易。但现在许多人前来参观他们的村庄。每年络绎不绝的游客和学生团体为他们带来了可观的收入和更美好的生活。",
       "sharedOptions": [
         {
           "key": "A",

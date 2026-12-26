@@ -1409,11 +1409,11 @@ window.JINAN_PAPERS.push({
       ],
       "passage": [
         "Coming home from school, I opened the door of the living room. I was ____21____ by what I saw. Mother sat on the sofa and she was ____22____. I had never seen that.",
-        "\"Mother?\" I said. \"What happened?\" she wiped away tears (擦掉眼泪) and put on a weak smile. \"____23____ important. Just that I'm going to ____24____ the job at the radio station. I can't type (打字) fast enough.\"",
+        "\"Mother?\" I said. \"What happened?\" She wiped away tears (擦掉眼泪) and put on a weak smile. \"____23____ important. Just that I'm going to ____24____ the job at the radio station. I can't type (打字) fast enough.\"",
         "\"You have been practicing typing on your green typewriter ____25____ and I believe you'll catch on,\" I said. \"You always said you could do anything if you set your ____26____ to it.\"",
         "\"I think I can in most things, ____27____ I can't do this,\" she said. She put her face ____28____ my shoulder (肩膀). Finding Mother in tears, I began very slowly to ____29____ the pressure on her. She was still my mother, but she was also a ____30____ person like me, capable of (会……的) fear, hurt and failure.",
         "A week later, Mother took a ____31____ selling dry goods (商品、货物). But the evening practice on that green typewriter ____32____. I had a very ____33____ feeling now when I passed her door at night and heard her tapping away. I knew there was something more going on there than a woman learning to type.",
-        "Several years later, Mother ____34____ took up working as a newspaper reporter. The green typewriter sits in my office now, unrepaired. When I have trouble writing an article and think about ____35____, I will think of my mom, looking at the typewriter. What keeps in my mind then is not her failure, but her will to go ahead."
+        "Several years later, Mother ____34____ took up working as a newspaper reporter. The green typewriter sits in my office now, unrepaired. When I have trouble writing an article and think about ____35____, I will think of my mom, looking at the typewriter. What stays in my mind then is not her failure, but her will to go ahead."
       ],
       "translation": [
         {
@@ -1436,7 +1436,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "\"Mother?\" I said. \"What happened?\" she wiped away tears (擦掉眼泪) and put on a weak smile.",
+          "en": "\"Mother?\" I said. \"What happened?\" She wiped away tears (擦掉眼泪) and put on a weak smile.",
           "zh": "“妈妈？”我喊道，“发生什么事了？”她擦掉眼泪，勉强挤出一丝微笑。",
           "words": [
             {
@@ -1578,7 +1578,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "What keeps in my mind then is not her failure, but her will to go ahead.",
+          "en": "What stays in my mind then is not her failure, but her will to go ahead.",
           "zh": "那时留在我脑海中的不是她的失败，而是她继续前进的意志。",
           "words": [
             {
@@ -1898,7 +1898,7 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "阅读理解 A 篇专题讲义 · 温情寓言记叙文“细节速查 + 心理推断 + 末句定主旨”",
         "corePoints": [
-          "首段细节一扫即得（第41、42题）：首段明确交代农夫进城途中米袋从马上滑落（<b>the bag fell down from his horse</b>，41 B），因为太沉自己搬不动（<b>too heavy for him to lift it by himself</b>，42 C）。",
+          "首段细节一扫即得（第41、42题）：首段明确交代农夫进城途中米袋从马上滑落（<b>the bag fell down from his horse</b>，41 B），因为太沉自己搬不动（<b>too heavy for him to lift by himself</b>，42 C）。",
           "紧扣转折心理做推断（第43、44题）：第2段农夫看见来者是附近的大人物（<b>the great man</b>）便大失所望，只盼另一个普通农夫或穷人帮忙，言外之意他以为大人物不会帮自己（<b>couldn't help him</b>，43 D）；第3段出现惊喜反转，正是这位大人物立刻下马与他合力抬起米袋（<b>A great man</b>，44 A）。",
           "末段对话直接揭示主旨（第45题）：当农夫询问如何报答时，大人物微笑回答“<b>Wherever you see anyone in trouble, do the same for him.</b>”（无论在哪里见到有困难的人，都同样帮他一把），精准对应 <b>We should help the man who is in trouble.</b>（B）。"
         ],
@@ -1983,7 +1983,7 @@ window.JINAN_PAPERS.push({
           "knowledgePoint": "细节理解 · 因果关系直接定位（because）",
           "analysis": "定位第一段第三句：“He didn't know what to do about it **because it was too heavy for him to lift (举起) it by himself**.”（因为他自己搬不动，袋子太沉了）。官方答案：C。",
           "handout": {
-            "core": "because it was too heavy for him to lift it by himself → the bag was too heavy（C）。",
+            "core": "because it was too heavy for him to lift by himself → the bag was too heavy（C）。",
             "trap": "无。",
             "vocab": [
               "lift v. 举起；抬起",
@@ -3013,7 +3013,7 @@ window.JINAN_PAPERS.push({
           "看后文动作猜词 <b>staring</b>（第57题）：第2段写郑璇失聪听不见老师讲课，于是坐在第一排“<b><u>staring</u> at the teacher's mouth to read lips</b>”（看着老师的嘴型读唇语），自然推出 staring 意为“<b>盯着</b>”（B）。",
           "三所高校分工切勿张冠李戴（第58题）：本科就读 <b>Wuhan University</b>；研究生期间在 <b>Fudan University</b> 开展手语和聋人研究（<b>research about sign language</b> → 58 D）；现就职于 <b>Chongqing Normal University</b>。",
           "隐藏百分比心算题（第59题）：第4段交代过去10年她培养了近 <b>800</b> 名特殊教育毕业生，其中 <b>30 percent</b> 是聋人（<b>30 percent of whom are deaf</b>）。题干特问“多少名<b>聋人</b>特教毕业生（deaf special education graduates）”，列式 800 × 30% = <b>240</b>（Nearly 240，A），切勿直接选 D（800）！",
-          "首段一句高度凝练全文主旨（第60题）：开篇首句即亮明中心“Zheng Xuan, the first deaf doctor of linguistic in China, **is helping deaf students live a better life.**”，与 C 项 **Zheng Xuan did a lot to help deaf students.** 严丝合缝。"
+          "首段一句高度凝练全文主旨（第60题）：开篇首句即亮明中心“Zheng Xuan, the first deaf doctor of linguistics in China, **is helping deaf students live a better life.**”，与 C 项 **Zheng Xuan did a lot to help deaf students.** 严丝合缝。"
         ],
         "vocabulary": [
           "impaired hearing 听力受损",
@@ -3221,7 +3221,7 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "C",
           "knowledgePoint": "文章主旨大意 · 首尾呼应全面概括",
-          "analysis": "首段开宗明义：“Zheng Xuan, the first deaf doctor of linguistic in China, **is helping deaf students live a better life.**”后文先简要回溯她的励志求学路，接着重点讲述她将手语研究成果应用于聋人教育、十年来培养近800名特教人才、帮助聋哑孩子建立自信创造未来的不懈努力。A、B、D 项均只是某一段的局部事实，唯有 C 项全面涵盖全文核心主旨。官方答案：C。",
+          "analysis": "首段开宗明义：“Zheng Xuan, the first deaf doctor of linguistics in China, **is helping deaf students live a better life.**”后文先简要回溯她的励志求学路，接着重点讲述她将手语研究成果应用于聋人教育、十年来培养近800名特教人才、帮助聋哑孩子建立自信创造未来的不懈努力。A、B、D 项均只是某一段的局部事实，唯有 C 项全面涵盖全文核心主旨。官方答案：C。",
           "handout": {
             "core": "首段主旨句 is helping deaf students live a better life + 末段培养特教人才助聋生建自信 → C。",
             "trap": "A（第2段）、B（第3段前半）、D（第4段局部）均为以偏概全干扰项。",
@@ -3240,7 +3240,7 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passage": [
-        "Zheng Xuan, the first deaf doctor of linguistic (语言学) in China, is helping deaf students live a better life.",
+        "Zheng Xuan, the first deaf doctor of linguistics (语言学) in China, is helping deaf students live a better life.",
         "Like many people with impaired hearing (听力受损), Zheng, from Wuhan, Hubei Province, worked hard to be a \"normal\" person from early childhood. When she was two and a half years old, a medical accident made her fall into the world of silence. When Zheng entered primary school, she could not understand the teachers' words in class, so she had to follow what others were doing. But she never gave up. In class, she sat in the first row, <u>staring</u> at the teacher's mouth to read lips. After class, she borrowed notes from her classmates and studied really hard.",
         "In 1998, Zheng was one of the small group of deaf students who took part in Gaokao. She went to Wuhan University to study. Four years later, she did a lot of research about sign language and deaf people throughout her graduate study at Fudan University. But she was not satisfied. \"I wanted to make a difference,\" said Zheng. \"I wanted to apply (应用) my research results to deaf education. Most deaf students feel inferior (自卑的) because of poor communication.\" Zheng Xuan now works at the School of Educational Sciences at Chongqing Normal University.",
         "Over the past 10 years, she had trained nearly 800 special education graduates, 30 percent of whom are deaf. \"I want to train a group of special education teachers for deaf children,\" said Zheng. \"Deaf people can do anything but listen. We need to help them build confidence so that they can create their own future.\""
@@ -3248,7 +3248,7 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Zheng Xuan, the first deaf doctor of linguistic (语言学) in China, is helping deaf students live a better life.",
+          "en": "Zheng Xuan, the first deaf doctor of linguistics (语言学) in China, is helping deaf students live a better life.",
           "zh": "中国首位聋人语言学博士郑璇，正在帮助聋人学生过上更好的生活。",
           "words": [
             {

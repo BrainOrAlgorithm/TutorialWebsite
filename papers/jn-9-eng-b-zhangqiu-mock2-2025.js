@@ -477,7 +477,7 @@ window.JINAN_PAPERS.push({
         "Even though the teacher explained that this task was very special, Rita could not help feeling disappointed. However, she decided to do her best with her new job. She began to study and care for the ant, learning about its habitat (栖息地) and needs. She made the box a comfortable home for the ant, and it grew much bigger than anyone expected.",
         "Rita's efforts caught the attention of her science teacher, Mr. Thompson. He turned her work into a class project, and Rita became the class expert on ants. Her hard work helped the whole class learn about ant behavior and habitats. They even built a small ant farm in the classroom to observe (观察) the ant closely.",
         "Gradually, Rita's classmates became more and more interested in the ant project. They started asking her questions and observing the ant's behavior themselves. Rita organized a presentation where she shared her findings with the whole school during the science fair.",
-        "At the end of the year, Rita's class was recognized as the best of the year. Rita was as well praised for her hard work and how she turned a small task into something big. Rita learned that every task, no matter how small, could make a big difference. She also learned that sometimes the most unexpected things can lead to great success."
+        "At the end of the year, Rita's class was recognized as the best of the year. Rita was also praised for her hard work and how she turned a small task into something big. Rita learned that every task, no matter how small, could make a big difference. She also learned that sometimes the most unexpected things can lead to great success."
       ],
       "questions": [
         {
@@ -957,7 +957,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Rita was as well praised for her hard work and how she turned a small task into something big.",
+          "en": "Rita was also praised for her hard work and how she turned a small task into something big.",
           "zh": "Rita 也因为自己的努力，以及她把一项小任务变成大事的做法而受到表扬。",
           "words": [
             {
@@ -4144,7 +4144,7 @@ window.JINAN_PAPERS.push({
       "type": "fill",
       "passageTitle": "Shen Ji and Her Cultural Fridge Magnets",
       "passage": [
-        "Fridge magnets (冰箱贴) are a new business in the cultural tourism. They are popular among young people (66) ______ they are usually not too expensive, easy to carry and show local cultural characters.",
+        "Fridge magnets (冰箱贴) are a new business in cultural tourism. They are popular among young people (66) ______ they are usually not too expensive, easy to carry and show local cultural characters.",
         "Shen Ji, who graduated (67) ______ the University of Manchester in the UK with a Master's degree, gave up her job in Hangzhou, and returned to her hometown to design fridge magnets. Her mother is running a homestay (民宿). If Shen Ji likes, she can take over (68) ______ homestay. But Shen Ji started her fridge magnet business instead.",
         "In fact, Shen Ji is a fridge magnet lover (69) ______ (she). Wherever she travels, she will buy local fridge magnets. The double-door fridge at her home (70) ______ (cover) with fridge magnets of different sizes and shapes, leaving nearly no more space.",
         "Shen Ji's hometown, Moganshan, is a (71) ______ (wide) known tourist attraction in China. \"Cultural and creative (72) ______ (product) are needed in Moganshan, and fridge magnets are one kind of the products\", she says, \"but there are few people making fridge magnets of Moganshan.\" As a local, she (73) ______ (have) a deep understanding of her hometown culture. Therefore, designing fridge magnets for her hometown has become Shen Ji's life goal.",
@@ -4367,7 +4367,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Fridge magnets (冰箱贴) are a new business in the cultural tourism.",
+          "en": "Fridge magnets (冰箱贴) are a new business in cultural tourism.",
           "zh": "冰箱贴是文化旅游中的一项新兴业务。",
           "words": [
             {
@@ -5036,13 +5036,13 @@ window.JINAN_PAPERS.push({
       "title": "第四部分 写作 · 第二节 作文（科技周英文演讲稿：AI Makes Life Better）",
       "subtitle": "满分25分 · 词数100左右",
       "type": "writing",
-      "passage": "2025年4月19日，北京亦庄开发区承办了全球首个人形机器人半程马拉松赛事。由北京人形机器人创新中心研发的“Ultra”天工以2小时40分的成绩冲线，成为首个在半程马拉松赛事中夺冠的人形机器人。这场马拉松赛事展示了中国在人形机器人（humanoid robots）和人工智能（AI）方面的领先技术。随着中国经济的发展，科技的腾飞，人工智能（AI）已经应用于社会的方方面面。辅助医疗、无人驾驶、手机拍照等等，生活中各个领域都会发现人工智能的存在。假设你是李华，你学校要举办“科技周英文演讲比赛”，请你以“AI Makes Life Better”为题，写一篇演讲稿：\n1. 简述人工智能在现代生活中的重要性；\n2. 举例说明 1–2 个人工智能应用场景；\n3. 表达你对智能时代的美好期待。\n\n注意：\n1. 词数 100 左右，开头/结尾已给出，不计入总词数；\n2. 可以适当增加细节，以使行文连贯；\n3. 不得出现真实的人名、校名等信息。\n\n**AI Makes Life Better**\nDear teachers and classmates,\n    I'm Li Hua. I'm very glad to stand here and give you a short speech. __________________________________________________________________\nThanks for your listening.",
-      "modelEssay": "AI Makes Life Better\n\nDear teachers and classmates,\n    I'm Li Hua. I'm very glad to stand here and give you a short speech. Today, AI plays an important role in our modern lives. It helps us work faster, live more safely and solve problems easily. Without AI, many conveniences we enjoy today would be impossible.\n    Here are two examples of how AI improves our lives. First, AI in smartphones makes photography amazing. When we take pictures, it adjusts colors and light automatically so even beginners can take clear photos. Second, AI helps doctors examine patients quickly and find illnesses early, which saves more lives.\n    I believe AI will make our future even brighter. Maybe one day AI robots will assist teachers at school or help clean the oceans. Let's welcome the smart age with hope and wisdom!\nThanks for your listening.",
+      "passage": "2025年4月19日，北京亦庄开发区承办了全球首个人形机器人半程马拉松赛事。由北京人形机器人创新中心研发的“Ultra”天工以2小时40分的成绩冲线，成为首个在半程马拉松赛事中夺冠的人形机器人。这场马拉松赛事展示了中国在人形机器人（humanoid robots）和人工智能（AI）方面的领先技术。随着中国经济的发展，科技的腾飞，人工智能（AI）已经应用于社会的方方面面。辅助医疗、无人驾驶、手机拍照等等，生活中各个领域都会发现人工智能的存在。假设你是李华，你学校要举办“科技周英文演讲比赛”，请你以“AI Makes Life Better”为题，写一篇演讲稿：\n1. 简述人工智能在现代生活中的重要性；\n2. 举例说明 1–2 个人工智能应用场景；\n3. 表达你对智能时代的美好期待。\n\n注意：\n1. 词数 100 左右，开头/结尾已给出，不计入总词数；\n2. 可以适当增加细节，以使行文连贯；\n3. 不得出现真实的人名、校名等信息。\n\n**AI Makes Life Better**\nDear teachers and classmates,\n    I'm Li Hua. I'm very glad to stand here and give you a short speech. __________________________________________________________________\nThanks for listening.",
+      "modelEssay": "AI Makes Life Better\n\nDear teachers and classmates,\n    I'm Li Hua. I'm very glad to stand here and give you a short speech. Today, AI plays an important role in our modern lives. It helps us work faster, live more safely and solve problems easily. Without AI, many conveniences we enjoy today would be impossible.\n    Here are two examples of how AI improves our lives. First, AI in smartphones makes photography amazing. When we take pictures, it adjusts colors and light automatically so even beginners can take clear photos. Second, AI helps doctors examine patients quickly and find illnesses early, which saves more lives.\n    I believe AI will make our future even brighter. Maybe one day AI robots will assist teachers at school or help clean the oceans. Let's welcome the smart age with hope and wisdom!\nThanks for listening.",
       "handout": {
         "title": "2025章丘二模科技演讲稿《AI Makes Life Better》写作攻略与官方评分标准",
         "corePoints": [
           "审题紧扣三大必写要点：① 简述人工智能（AI）在现代生活中的重要性（plays an important role / makes a big difference）；② 举例说明 1–2 个具体应用场景（可从材料提示的辅助医疗、无人驾驶、手机拍照中任选两项写透细节）；③ 表达对智能时代的美好期待（make our future brighter / welcome the smart age）。",
-          "高分三段式演讲布局（正文约 110 词，不含题目已给的开头和结尾）：① 紧接已给首句切入主题，点明 AI 的重要地位与整体价值；② 以 First... Second... 清晰展开两个生活化场景（如手机拍照自动调色测光 + 医疗快速检查与早筛）；③ 展望未来愿景并向听众发出热情倡议，自然衔接到结尾句 Thanks for your listening.。",
+          "高分三段式演讲布局（正文约 110 词，不含题目已给的开头和结尾）：① 紧接已给首句切入主题，点明 AI 的重要地位与整体价值；② 以 First... Second... 清晰展开两个生活化场景（如手机拍照自动调色测光 + 医疗快速检查与早筛）；③ 展望未来愿景并向听众发出热情倡议，自然衔接到结尾句 Thanks for listening.。",
           "【章丘区官方评分标准（满分 25 分）】卷面书写潦草不工整、影响交际酌情扣 1–2 分；拼写错误每个扣 1 分（同样错误不重复扣）。共分五个等级：① 一档（21–25 分）：内容覆盖所有要点，能正确表达个人观点，语句通顺、语言丰富、书写工整，语法错误 3 处内，字数符合要求；② 二档（16–20 分）：基本覆盖所有要点，能基本正确表达观点，语句通顺、语言较丰富、书写工整，语法错误较少（4–6 处），字数符合要求；③ 三档（11–15 分）：基本覆盖要点，语句尚通顺、书写较工整，语法错误较多，字数基本符合要求；④ 四档（6–10 分）：要点不全，语句不够通顺，错误较多，字数不足；⑤ 五档（5 分以下）：明显遗漏要点或写无关内容，语法词汇错误较多，影响理解。"
         ],
         "vocabulary": [
@@ -5260,7 +5260,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Thanks for your listening.",
+          "en": "Thanks for listening.",
           "zh": "感谢大家的聆听。",
           "words": []
         }
@@ -5280,7 +5280,7 @@ window.JINAN_PAPERS.push({
             "AI Makes Life Better",
             "Dear teachers and classmates,",
             "I'm Li Hua. I'm very glad to stand here and give you a short speech.",
-            "Thanks for your listening."
+            "Thanks for listening."
           ],
           "points": [
             {
@@ -5370,7 +5370,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "title": "第三段：展望智能时代并发出演讲号召",
-            "detail": "用一般将来时表达对未来的期待：I believe AI will make our future even brighter. 再举一两个具体想象画面：Maybe one day AI robots will assist teachers at school or help clean the oceans. 最后用演讲最常用的祈使号召句 Let's welcome the smart age with hope and wisdom! 收束全场，自然过渡到已给结尾 Thanks for your listening.。",
+            "detail": "用一般将来时表达对未来的期待：I believe AI will make our future even brighter. 再举一两个具体想象画面：Maybe one day AI robots will assist teachers at school or help clean the oceans. 最后用演讲最常用的祈使号召句 Let's welcome the smart age with hope and wisdom! 收束全场，自然过渡到已给结尾 Thanks for listening.。",
             "write": [
               "I believe AI will make our future even brighter.",
               "Maybe one day AI robots will assist teachers at school or help clean the oceans.",

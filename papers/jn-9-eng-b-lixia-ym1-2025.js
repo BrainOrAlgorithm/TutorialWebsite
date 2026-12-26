@@ -32,7 +32,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "A · Sunshine Company — Products for a Safe Environment",
       "passage": [
         "**Sunshine Company · Products for a Safe Environment**",
-        "**Hand Soap**\nYou're going to love this natural soap. There are nothing harmful in it. It is very good for your hands and face.",
+        "**Hand Soap**\nYou're going to love this natural soap. There is nothing harmful in it. It is very good for your hands and face.",
         "**Garden Spray (喷雾)**\nInsects like ants or spiders are going to run away from our new spray. It's safe and natural.",
         "**Home Cleaner**\nYou're not going to need 5 or 6 chemical cleaners. You have Dr. Clean! The water is safe and strong, and it cleans everything in your house!",
         "**Canvas (帆布) Bag**\nYou're going to say, \"No paper or plastic!\" You have this excellent heavy canvas shopping bag.",
@@ -294,7 +294,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "There are nothing harmful in it.",
+          "en": "There is nothing harmful in it.",
           "zh": "里面没有任何有害物质。",
           "words": [
             {
@@ -1689,7 +1689,7 @@ window.JINAN_PAPERS.push({
         "\"It takes a little bit of practice,\" she says. \"But once you know how to do it, it's very simple and very quick.\" Xu is an engineer at the University of Colorado Boulder. She handed the jellyfish to a pair of divers (潜水员) waiting in the water along the coast of Woods Hole, Mass. The divers took the animal down to the bottom of the ocean, then let it go. Speedily, it swam up to the top of the ocean.",
         "Jellyfish swim by pushing water through their bodies. The device that Xu put in the jellyfish used electricity to <u>jolt</u> the jellyfish's body so they moved faster. It reached the top of the ocean more than twice as fast as usual. In lab tests, the device made the animals swim three times faster.",
         "With its device, this jellyfish is called a biohybrid robot. That means it has electronics, such as the device in the jellyfish, that work together with a living system. Researchers are building biohybrid robots with all kinds of living parts. Scientists are making biohybrid robots with many different living parts, like insect antennae, human skin, and fungus.",
-        "It may seem strange or weird to mix-up technology and living parts. But living beings have developed to perform certain tasks over millions of years. In many cases, that allows their bodies to do things that remain difficult or even impossible for machines.",
+        "It may seem strange or weird to mix up technology and living parts. But living beings have developed to perform certain tasks over millions of years. In many cases, that allows their bodies to do things that remain difficult or even impossible for machines.",
         "By uniting biology and engineering, you can \"create robots with abilities beyond traditional machines,\" says Shoji Takeuchi. He develops biohybrid robots at the University of Tokyo in Japan.",
         "This biohybrid robot is just the beginning. Here are some of the most surprising real examples of animal-machine joins — and the types of tasks they might be especially suited for."
       ],
@@ -2172,7 +2172,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "It may seem strange or weird to mix-up technology and living parts.",
+          "en": "It may seem strange or weird to mix up technology and living parts.",
           "zh": "把科技与生物部件结合在一起看起来可能奇怪或者古怪。",
           "words": [
             {

@@ -998,7 +998,7 @@ window.JINAN_PAPERS.push({
           "options": [
             {
               "key": "A",
-              "text": "An area of land where lots of rubbish are put."
+              "text": "An area of land where lots of rubbish is put."
             },
             {
               "key": "B",
@@ -1920,7 +1920,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "key": "E",
-          "text": "As we all know that the brain is the boss of the whole world in the future.",
+          "text": "As we all know, the brain is the boss of the whole world in the future.",
           "zh": "众所周知，大脑在未来是整个世界的主宰。"
         },
         {

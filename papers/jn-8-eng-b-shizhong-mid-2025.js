@@ -928,7 +928,7 @@ window.JINAN_PAPERS.push({
         "\"For the rent (房租).\" Mama would say, counting out the big silver pieces.",
         "\"For the food.\" Another pile of coins.",
         "My sister Christine, my brother Nels and me would watch with worry. At last, Papa would ask, \"Is that all?\" Mama would nod, look up and smile. \"Good. We do not have to go to the Bank in the city.\" We were all so proud of Mama's Bank Account (账户). It gave us such a safe feeling. No one else we knew had money in a big bank downtown.",
-        "I remember when the Jensens were put out because they didn't have money to pay for their rent. We children watched the big strange men carry out the furniture, paying no attention to the tears of Mrs. Jensen's.",
+        "I remember when the Jensens were put out because they didn't have money to pay for their rent. We children watched the big strange men carry out the furniture, paying no attention to the tears of Mrs. Jensen.",
         "\"Might this, could this, happen to us?\" I asked my parents.",
         "\"We have a Bank Account.\" Mama comforted (安慰) me calmly, and suddenly I would feel safe. Whatever happened, we always knew we still had the Bank to depend upon.",
         "That was twenty years ago. Last year, I sold my first story. When the check (支票) came, I rushed over to Mama's and put it on her lap. \"For you,\" I said, \"to put in your Bank Account.\" I noticed for the first time how old Mama and Papa looked. Papa seemed shorter, and Mama's hair was silver now.",
@@ -1094,7 +1094,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "We children watched the big strange men carry out the furniture, paying no attention to the tears of Mrs. Jensen's.",
+          "en": "We children watched the big strange men carry out the furniture, paying no attention to the tears of Mrs. Jensen.",
           "zh": "我们这些孩子眼看着那些高大的陌生男人把家具搬出去，他们对延森太太的眼泪毫不理会。",
           "words": [
             {
@@ -1380,7 +1380,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "33",
-          "stem": "Which is the right order of the following events according to the passage?\n① The writer knew they had the Bank to depend upon.\n② Papa brought money home once a week and Mama counted over it.\n③ Mama told the writer that there was no account actually.\n④ The writer told her Mama to put the money into the account.\n⑤ The writer sold her first story and get the money.",
+          "stem": "Which is the right order of the following events according to the passage?\n① The writer knew they had the Bank to depend upon.\n② Papa brought money home once a week and Mama counted over it.\n③ Mama told the writer that there was no account actually.\n④ The writer told her Mama to put the money into the account.\n⑤ The writer sold her first story and got the money.",
           "options": [
             {
               "key": "A",
@@ -3979,7 +3979,7 @@ window.JINAN_PAPERS.push({
         "This year, something really difficult happened on February 17th. On that day, the winds blew strongly and it snowed (73) ______ (heavy) in Gansu. The snow and ice made the roads very dangerous.",
         "Many cars couldn't move on the icy roads. Most of the people couldn't go out since it was very hard to see anything outside. Nearly 25000 travelers had to stay in the area of Guazhou County. As a volunteer, I was so lucky that I could make a difference (74) ______ other people's life.",
         "I offered (75) ______ (help) a man. He traveled to Gansu for vacation with his wife, mother and a 6-month-old baby. While they (76) ______ (stay) in the coldness, we found them. I helped the family get off the snowy roads. Also, a family there made immediate (77) ______ (decide) of providing a warm room and hot food for them. A young woman got (78) ______ (lose) because of the heavy snow so we helped her to the nearest hotel and contacted her families. What's more, many other people helped these travelers in different ways. (79) ______ the snowstorm brought the travelers so much trouble, they got good care and felt comfortable.",
-        "Because of the (80) ______ (kind) and contribution of all warm-hearted people, they were helped in time. It showed that even we were in the cold, we could still stay closer and warm each other's hearts."
+        "Because of the (80) ______ (kind) and contribution of all warm-hearted people, they were helped in time. It showed that even though we were in the cold, we could still stay closer and warm each other's hearts."
       ],
       "translation": [
         {
@@ -4211,7 +4211,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "It showed that even we were in the cold, we could still stay closer and warm each other's hearts.",
+          "en": "It showed that even though we were in the cold, we could still stay closer and warm each other's hearts.",
           "zh": "这件事证明，即使身处严寒之中，我们依然能够紧紧相依、温暖彼此的心灵。",
           "words": []
         }

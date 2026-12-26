@@ -246,7 +246,7 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passage": [
-        "Hay-on-Wye, a small town on the bank of River Wye, is famous as \"the town of books\". Now, the town has over 20 bookshops selling mostly used books. The followings are the four best bookshops of them.",
+        "Hay-on-Wye, a small town on the bank of River Wye, is famous as \"the town of books\". Now, the town has over 20 bookshops selling mostly used books. The following are the four best bookshops of them.",
         "| **Richard Booth's Bookshop** | **Murder and Mayhem** |\n| --- | --- |\n| This bookshop is filled with all kinds of books from near and far. People can sit down to relax while reading them. There's also a coffee shop and a film center inside.<br>**Opening time:**<br>Monday ~ Saturday 9:30 a.m. to 5:30 p.m.<br>Sunday 11:00 a.m. to 5:00 p.m. | As the UK is known across the world for its crime fiction (小说), this small bookshop attracts visitors from all over the world. It also has an area for some popular writers.<br>**Opening time:**<br>Monday ~ Saturday 10:00 a.m. to 5:30 p.m.<br>Sunday Closed |\n| **Hancock and Monks Music** | **Mostly Maps** |\n| It's a classical music shop selling new and used classical CDs, DVDs, second-hand sheet music (活页乐谱) and books on music, both in the store and on the Internet.<br>**Opening time:**<br>Monday ~ Sunday 10:30 a.m. to 4:30 p.m. | It sells maps and prints (版画) from the 16th to the 20th century. People come from afar to buy prints from the shop and those who cannot travel in person buy happily online at mostly maps.com!<br>**Opening time:**<br>Tuesday ~ Saturday 10:30 a.m. to 5:00 p.m.<br>Sunday ~ Monday Closed |"
       ],
       "translation": [
@@ -299,7 +299,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "The followings are the four best bookshops of them.",
+          "en": "The following are the four best bookshops of them.",
           "zh": "以下是其中最好的四家书店。",
           "words": []
         },
