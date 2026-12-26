@@ -1732,7 +1732,7 @@
   }
 
   // 网页上的配图宽度，单位是“几个字宽”（跟着正文字号一起变大变小）。
-  // data-fk 是事先量好的：让图里的字和题目的字差不多大，不用点开就看得清（tools/figsize.py 量，build_index.js 写进配图）
+  // data-fk 是事先量好的：让图里的字和题目的字差不多大，不用点开就看得清（量法见 tools/figsize/README.md，build_index.js 写进配图）
   function figK(html, cap) {
     const m = !figMulti(html) && html.match(/data-fk="([\d.]+)"/);
     if (m) return Math.min(cap, /data-nt=/.test(html) && cap <= 26 ? +m[1] * 0.56 : +m[1]);   // 选项里没有字的图形不用那么大
@@ -2320,7 +2320,7 @@
           <div class="x-sec-r"><span data-sec-prog="${escapeHTML(sec.id)}">${secProgress(sec)}</span>${sec.type !== "writing" && secHasAuto(sec) && !engineState.submitted && !engineState.mock ? `<button type="button" class="btn btn-sm" data-check-sec="${escapeHTML(sec.id)}">${graded ? "继续作答" : "核对本大题"}</button>` : ""}</div>
         </header>
         ${renderListeningPlayerHTML(sec)}
-        ${split || host ? `<div class="exam-split-grid">${host ? hostHTML : `<div class="exam-split-left">${secFig}${passage}${isSplitSec(sec) ? commonFigs(sec).map((o) => renderFigure(o.ids[0], `第 ${o.nums[0]}～${o.nums[o.nums.length - 1]} 题配图`, "section", "is-common")).join("") : ""}${renderOptionBank(sec)}</div>`}<div class="exam-split-resizer" data-split-resizer="1" role="separator" aria-orientation="vertical" aria-label="拖动调节左右宽度"><span class="split-resizer-tip"></span></div><div class="exam-split-right">${body}</div></div>` : wr ? `<div class="x-wr"><div class="x-wr-l">${passage}${secFig}</div>${wr.write}</div>${wr.model}` : `${secFig}${passage}${renderOptionBank(sec)}${body}`}
+        ${split || host ? `<div class="exam-split-grid"${secFig ? ` style="--sf:${(secFig.match(/data-k="([\d.]+)"/) || [0, 0])[1]}"` : ""}>${host ? hostHTML : `<div class="exam-split-left">${secFig}${passage}${isSplitSec(sec) ? commonFigs(sec).map((o) => renderFigure(o.ids[0], `第 ${o.nums[0]}～${o.nums[o.nums.length - 1]} 题配图`, "section", "is-common")).join("") : ""}${renderOptionBank(sec)}</div>`}<div class="exam-split-resizer" data-split-resizer="1" role="separator" aria-orientation="vertical" aria-label="拖动调节左右宽度"><span class="split-resizer-tip"></span></div><div class="exam-split-right">${body}</div></div>` : wr ? `<div class="x-wr"><div class="x-wr-l">${passage}${secFig}</div>${wr.write}</div>${wr.model}` : `${secFig}${passage}${renderOptionBank(sec)}${body}`}
         ${renderSectionHandoutHTML(sec)}
         ${single ? `<nav class="x-secnav">${prev ? `<button type="button" class="btn" data-sec-tab="${escapeHTML(prev.id)}">上一题型</button>` : "<span></span>"}${next ? `<button type="button" class="btn btn-primary" data-sec-tab="${escapeHTML(next.id)}">下一题型：${escapeHTML(getShortSectionTitle(next.plainTitle || next.title))}</button>` : `<button type="button" class="btn btn-primary" data-sec-tab="all">回到全卷</button>`}</nav>` : ""}
       </section>`;
@@ -2422,7 +2422,8 @@
     root.dataset.sheet = engineState.prefs.sheetCollapsed ? "collapsed" : "open";
     root.dataset.width = engineState.prefs.pageWidth === "mid" ? "mid" : "full";
     root.style.setProperty("--fs", fsValue());
-    root.style.setProperty("--exam-split-left", `${Math.min(66, Math.max(34, Number(engineState.prefs.splitRatio) || 50))}%`);
+    const sr = Number(engineState.prefs.splitRatio) || 50;       // 没拖动过就不写死，左边的图大时左栏自动宽一点
+    if (sr === 50) root.style.removeProperty("--exam-split-left"); else root.style.setProperty("--exam-split-left", `${Math.min(66, Math.max(34, sr))}%`);
     root.classList.toggle("hide-gram", engineState.prefs.showGrammar === false);
     root.classList.toggle("is-mock", Boolean(engineState.mock && !engineState.submitted));
     document.documentElement.dataset.theme = engineState.prefs.theme || "light";
@@ -2516,7 +2517,7 @@
     if (now) { const d = now.getBoundingClientRect().top - top; if (Math.abs(d) > 1) window.scrollBy({ top: d, behavior: "instant" }); }
   }
   // 宽屏一行两题时，哪些题自己占一行：两题一组固定不变；组里有一题展开了解析，或者最后剩一题，就占满一行，不留空格子。
-  // 写在纸上的题：图在半栏里能和题干并排的，照样一行两题；图大的占满一行，左边题干、右边图。
+  // 图大、半栏里放不开的题（is-fig）：占满一行，左边题干、选项、解析，右边是图，往下看解析时图一直在旁边。
   // 每次都先全部还原成一行两题再量高度，所以同样的内容、同样的宽度，结果一定一样，不会来回跳。
   function flowRows(card) {
     const list = card && card.querySelector(":scope > .exam-questions-list"); if (!list) return;
@@ -2525,18 +2526,19 @@
     const setRow = (c, on) => {
       if (has(c, "is-row") === on) return;
       c.classList.toggle("is-row", on);
-      if (isW(c)) return;
+      if (isW(c) || has(c, "is-fig")) return;
       const l = c.querySelector(".x-q-l"), rt = c.querySelector(".x-q-r"), m = c.querySelector(".x-side-m"), f = c.querySelector(".x-q-f");
       on ? rt.prepend(m, f) : (l.firstElementChild.append(m), l.append(f));
     };
-    cards.forEach((c) => setRow(c, false));
+    cards.forEach((c) => { setRow(c, false); c.classList.remove("is-fig"); });
     if (!wide) return;
     const h = (c, q) => { const e = c.querySelector(q); return e ? e.offsetHeight : 0; }, R = new Map(), row = new Set();
     cards.forEach((c) => {
       const g = c.querySelector(".x-side > .x-fig:not(.is-grp)"), fs = parseFloat(getComputedStyle(c.querySelector(".x-stem")).fontSize) || 17;
-      R.set(c, { cell: h(c, ".x-q-l"), row: Math.max(h(c, ".x-stem") + (g ? g.offsetHeight + 12 : 0), h(c, ".x-side-m") + 44), big: Boolean(isW(c) && g && Number(g.dataset.k) * fs + 28 + 21 * fs > half) });
+      R.set(c, { cell: h(c, ".x-q-l"), row: Math.max(h(c, ".x-stem") + (g ? g.offsetHeight + 12 : 0), h(c, ".x-side-m") + 44), big: Boolean(g && Number(g.dataset.k) * fs + (isW(c) ? 28 + 21 * fs : 0) > half * (isW(c) ? 1 : 1.04)) });
     });
     cards.filter(isW).forEach((c) => c.classList.add("is-row")); cards.filter(isW).forEach((c) => { R.get(c).row = h(c, ".x-q-l"); }); cards.filter(isW).forEach((c) => c.classList.remove("is-row"));
+    cards.forEach((c) => c.classList.toggle("is-fig", R.get(c).big));
     // 一长一短并排会空出一大块（差 300 像素以上）：两题都占满一行
     const uneven = (a, b) => { const p = R.get(a), q = R.get(b); return Math.abs(p.cell - q.cell) > 300 && p.row + q.row < Math.max(p.cell, q.cell) + 190; };
     const run = [], op = (c) => has(c, "is-open");
@@ -2546,7 +2548,7 @@
     [...list.children].forEach((c) => {
       if (!R.has(c)) { flush(); last = ""; return; }                                          // 题组：自己占一行
       const b = base(c); if (b && b !== last) flush(); last = b;                              // 一道大题的几个小问从新的一行开始
-      if (R.get(c).big && !op(c)) { flush(); row.add(c); } else run.push(c);
+      if (R.get(c).big) { flush(); if (!op(c)) row.add(c); } else run.push(c);
     });
     flush();
     row.forEach((c) => setRow(c, true));
@@ -2555,7 +2557,7 @@
   }
   const cardRO = window.ResizeObserver ? new ResizeObserver((es) => es.forEach((e) => flowRows(e.target))) : null;
   const leftRO = window.ResizeObserver ? new ResizeObserver((es) => es.forEach((e) => { const n = e.target, h = `${Math.ceil(n.offsetHeight)}px`; n.style.setProperty("--lh", h); if (n.classList.contains("x-q-l")) n.closest(".x-q").style.setProperty("--ql", h); })) : null;
-  const watchLeft = (box) => { if (!leftRO || !box) return; (box.matches(".exam-section-card") ? [box] : box.closest(".exam-section-card") ? [box.closest(".exam-section-card")] : [...box.querySelectorAll(".exam-section-card")]).forEach((c) => { flowRows(c); cardRO.observe(c); }); box.querySelectorAll(".x-q:is(.is-open, .is-row:not(.is-write)) :is(.x-q-l, .x-q-r), .model-essay-card, .x-wr-l").forEach((n) => leftRO.observe(n)); };
+  const watchLeft = (box) => { if (!leftRO || !box) return; (box.matches(".exam-section-card") ? [box] : box.closest(".exam-section-card") ? [box.closest(".exam-section-card")] : [...box.querySelectorAll(".exam-section-card")]).forEach((c) => { flowRows(c); cardRO.observe(c); }); box.querySelectorAll(".x-q:is(.is-open:not(.is-fig), .is-row:not(.is-write):not(.is-fig)) :is(.x-q-l, .x-q-r), .model-essay-card, .x-wr-l").forEach((n) => leftRO.observe(n)); };
   function firstVisibleCard() {
     return [...document.querySelectorAll("#examWorkspace .x-q")].find((c) => { const r = c.getBoundingClientRect(); return r.bottom > 120 && r.top < window.innerHeight; }) || null;
   }
@@ -2905,7 +2907,7 @@
       const onUp = () => { handle.classList.remove("is-dragging"); document.body.classList.remove("is-split-resizing"); window.removeEventListener("pointermove", onMove); window.removeEventListener("pointerup", onUp); window.removeEventListener("pointercancel", onUp); set.prefs.splitRatio = ratio; savePrefs(); };
       window.addEventListener("pointermove", onMove); window.addEventListener("pointerup", onUp); window.addEventListener("pointercancel", onUp);
     };
-    root.ondblclick = (e) => { if (e.target.closest("[data-split-resizer]")) { set.prefs.splitRatio = 50; savePrefs(); root.style.setProperty("--exam-split-left", "50%"); } };
+    root.ondblclick = (e) => { if (e.target.closest("[data-split-resizer]")) { set.prefs.splitRatio = 50; savePrefs(); root.style.removeProperty("--exam-split-left"); } };
   }
 
   // ==================== 悬浮演算草稿板 & 战报图导出 ====================

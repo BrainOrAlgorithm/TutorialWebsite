@@ -261,7 +261,7 @@ body.exam-mode-active .site-h, body.exam-mode-active .page, body.exam-mode-activ
 .x-secnav { display: flex; justify-content: space-between; gap: 10px; padding: 16px 28px; border-top: 1px solid var(--line); }
 .x-end { display: flex; justify-content: center; padding: 30px 0 10px; }
 /* 左文右题：左侧随页面停住、自己滚动 */
-.exam-split-grid { display: grid; grid-template-columns: minmax(0, var(--exam-split-left, 50%)) 13px minmax(0, 1fr); align-items: start; }
+.exam-split-grid { display: grid; grid-template-columns: minmax(0, var(--exam-split-left, min(60%, max(50%, calc(var(--fs, 17px) * var(--sf, 0) + 57px))))) 13px minmax(0, 1fr); align-items: start; }
 .exam-split-left { position: sticky; top: 58px; max-height: calc(100vh - 58px); overflow-y: auto; overscroll-behavior: auto; padding: 18px 18px 26px 28px; scrollbar-width: thin; scrollbar-color: var(--line2) transparent; }
 .exam-split-right { min-width: 0; } .exam-split-right .x-q { padding-inline: 18px 26px; }
 .exam-split-left .x-fig { margin-top: 0; } .exam-split-left .x-bank { margin-top: 16px; }
@@ -333,13 +333,15 @@ body.exam-mode-active .site-h, body.exam-mode-active .page, body.exam-mode-activ
   .exam-section-card:not(.is-split) > .exam-questions-list > .x-q { padding-right: 24px; border-top: 1px solid var(--line); }
   .exam-section-card:not(.is-split) > .exam-questions-list > :is(.is-open, .is-row, .x-grp) { grid-column: 1 / -1; position: relative; padding-right: 28px; background: var(--card); }
   .exam-section-card:not(.is-split) > .exam-questions-list > :last-child { border-bottom-left-radius: 15px; border-bottom-right-radius: 15px; }
-  .exam-section-card:not(.is-split) > .exam-questions-list > .x-q:is(.is-open, .is-row:not(.is-write)) .x-q-b { display: grid; grid-template-columns: calc(50cqi - 96px) minmax(0, 1fr); column-gap: 44px; }
-  .exam-section-card:not(.is-split) > .exam-questions-list > .x-q:is(.is-open, .is-row:not(.is-write)) :is(.x-q-l, .x-q-r) { align-self: start; position: sticky; top: min(78px, calc(100vh - var(--lh, 0px) - 18px)); }
-  .exam-section-card:not(.is-split) > .exam-questions-list > .x-q:is(.is-open, .is-row:not(.is-write)) .x-q-n { align-self: start; min-height: var(--ql, 0px); position: sticky; top: min(78px, calc(100vh - var(--ql, 0px) - 18px)); }
+  .exam-section-card:not(.is-split) > .exam-questions-list > .x-q:is(.is-open, .is-row:not(.is-write)):not(.is-fig) .x-q-b { display: grid; grid-template-columns: calc(50cqi - 96px) minmax(0, 1fr); column-gap: 44px; }
+  .exam-section-card:not(.is-split) > .exam-questions-list > .x-q:is(.is-open, .is-row:not(.is-write)):not(.is-fig) :is(.x-q-l, .x-q-r) { align-self: start; position: sticky; top: min(78px, calc(100vh - var(--lh, 0px) - 18px)); }
+  .exam-section-card:not(.is-split) > .exam-questions-list > .x-q:is(.is-open, .is-row:not(.is-write)):not(.is-fig) .x-q-n { align-self: start; min-height: var(--ql, 0px); position: sticky; top: min(78px, calc(100vh - var(--ql, 0px) - 18px)); }
   .exam-section-card:not(.is-split) .is-open .x-q-r > .x-ana { margin-top: 2px; }
-  .exam-section-card:not(.is-split) .is-row:not(.is-write) .x-opts { margin-top: -6px; } .exam-section-card:not(.is-split) .is-row:not(.is-write) .x-fill { margin-top: 0; }
+  .exam-section-card:not(.is-split) .is-row:not(.is-write):not(.is-fig) .x-opts { margin-top: -6px; } .exam-section-card:not(.is-split) .is-row:not(.is-write):not(.is-fig) .x-fill { margin-top: 0; }
   /* 写在纸上的题占满一行：一行字最多 50 个，图在右边 */
-  .is-row.is-write:not(.is-open) .x-side { column-gap: 44px; } .is-row.is-write:not(.is-open) .x-side > .x-fig { position: sticky; top: 78px; } .is-row.is-write:not(.is-open) .x-side > .x-stem { max-width: calc(var(--fs, 17px) * 50); } .is-row.is-write:not(.is-open) .x-side > .x-stem:has(> .x-st2) { max-width: none; } .is-row.is-write:not(.is-open) .x-st2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 44px; }
+  .is-row.is-write:not(.is-open):not(.is-fig) .x-side { column-gap: 44px; } .is-row.is-write:not(.is-open):not(.is-fig) .x-side > .x-fig { position: sticky; top: 78px; } .is-row.is-write:not(.is-open):not(.is-fig) .x-side > .x-stem { max-width: calc(var(--fs, 17px) * 50); } .is-row.is-write:not(.is-open):not(.is-fig) .x-side > .x-stem:has(> .x-st2) { max-width: none; } .is-row.is-write:not(.is-open):not(.is-fig) .x-st2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 44px; }
+  /* 图大的题占满一行：题干、选项、解析在左，图停在右 */
+  .exam-section-card:not(.is-split) .is-fig .x-q-b { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: repeat(4, auto) 1fr; column-gap: 40px; } .exam-section-card:not(.is-split) .is-fig :is(.x-q-l, .x-side) { display: contents; } .exam-section-card:not(.is-split) .is-fig :is(.x-stem, .x-side-m, .x-q-f, .x-q-r) { grid-column: 1; } .exam-section-card:not(.is-split) .is-fig .x-side > .x-fig { grid-column: 2; grid-row: 1 / -1; align-self: start; position: sticky; top: 78px; margin: 0; width: min(var(--fw), 57cqi); } .exam-section-card:not(.is-split) .is-fig.is-open .x-side > .x-fig { width: min(var(--fw), 50cqi); } .exam-section-card:not(.is-split) .is-fig .x-stem { max-width: calc(var(--fs, 17px) * 50); }
   /* 几个小问共用一张图：小问在左，图停在右 */
   .exam-section-card:not(.is-split) .x-grp { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 20px; padding-right: 28px; border-top: 1px solid var(--line); } .x-grp > .x-grp-l { min-width: 0; } .x-grp > .x-grp-l > .x-q { padding-right: 0; } .x-grp > .x-grp-l :is(.x-stem, .x-ana) { max-width: calc(var(--fs, 17px) * 52); }
   .x-grp > .x-grp-r { width: calc(50cqi - 38px); padding: 22px 0; } .x-grp > .x-grp-r:has(> .x-fig) { width: auto; min-width: 26cqi; max-width: calc(52cqi); } .x-grp > .x-grp-r > .x-fig { position: sticky; top: 78px; margin: 0 auto; max-width: 100%; } .x-fig.is-grp { display: none; }
