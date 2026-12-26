@@ -1,0 +1,1710 @@
+{
+ "id": "jn-8-eng-b-gaoxin-mid-2025",
+ "unknown": [
+  "Gliese=ɡlˈizə",
+  "Linda=lˈɪndə"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Trip 1 Four Days In The Mountains",
+   "key": "1ca76aba",
+   "text": "Trip 1 Four Days In The Mountains.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/1ca76aba.opus",
+   "ps": "tɹˈɪp wˈʌn fˈɔɹ dˈAz ɪn ðə mˈWntᵊnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Bring your strong shoes and warm clothes for this walk in Green Mountains.",
+   "key": "06d62751",
+   "text": "Bring your strong shoes and warm clothes for this walk in Green Mountains.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/06d62751.opus",
+   "ps": "bɹˈɪŋ jʊɹ stɹˈɔŋ ʃˈuz ænd wˈɔɹm klˈOðz fɔɹ ðɪs wˈɔk ɪn ɡɹˈin mˈWntᵊnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You may go hiking or climbing.",
+   "key": "d1e0ec27",
+   "text": "You may go hiking or climbing.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/d1e0ec27.opus",
+   "ps": "jˌu mˈA ɡˌO hˈIkɪŋ ɔɹ klˈImɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It's also a protection area (保护区) for wild animals.",
+   "key": "ba041ea0",
+   "text": "It's also a protection area for wild animals.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/ba041ea0.opus",
+   "ps": "ˌɪts ˈɔlsO ɐ pɹətˈɛkʃən ˈɛɹiə fɔɹ wˈIld ˈænəmᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Time: July 11-July 14 Tel: 84639818 · Adult: $110 Child: $55",
+   "key": "c15784eb",
+   "text": "Time: July 11 to July 14 Telephone: eight four six three nine eight one eight. Adult: $110 Child: $55.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/c15784eb.opus",
+   "ps": "tˈIm : ʤəlˈI əlˈɛvᵊn tə ʤəlˈI fˌɔɹtˈin tˈɛləfˌOn : ˈAt fˈɔɹ sˈɪks θɹˈi nˈIn ˈAt wˈʌn ˈAt . ədˈʌlt :  wˈʌn hˈʌndɹəd tˈɛn dˈɑləɹz ʧˈIld :  fˈɪfti fˈIv dˈɑləɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Trip 2 Three Days In The Country",
+   "key": "6e5d5e7b",
+   "text": "Trip 2 Three Days In The Country.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/6e5d5e7b.opus",
+   "ps": "tɹˈɪp tˈu θɹˈi dˈAz ɪn ðə kˈʌntɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There are many beautiful gardens.",
+   "key": "6324f48f",
+   "text": "There are many beautiful gardens.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/6324f48f.opus",
+   "ps": "ðˌɛɹ ɑɹ mˈɛni bjˈuTəfəl ɡˈɑɹdənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Take your camera and enjoy the wonderful sights in Hunter Valley.",
+   "key": "f5c5972b",
+   "text": "Take your camera and enjoy the wonderful sights in Hunter Valley.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/f5c5972b.opus",
+   "ps": "tˈAk jʊɹ kˈæməɹə ænd ɪnʤˈY ðə wˈʌndəɹfᵊl sˈIts ɪn hˈʌntəɹ vˈæli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It is a good place for fishing and horse riding.",
+   "key": "00e18c43",
+   "text": "It is a good place for fishing and horse riding.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/00e18c43.opus",
+   "ps": "ˌɪt ɪz ɐ ɡˈʊd plˈAs fɔɹ fˈɪʃɪŋ ænd hˈɔɹs ɹˈIdɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You can also find different kinds of flowers here.",
+   "key": "738ac3cb",
+   "text": "You can also find different kinds of flowers here.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/738ac3cb.opus",
+   "ps": "jˌu kæn ˈɔlsO fˈInd dˈɪfəɹənt kˈIndz ʌv flˈWəɹz hˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This is also a great walk for bird lovers.",
+   "key": "fce1b086",
+   "text": "This is also a great walk for bird lovers.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/fce1b086.opus",
+   "ps": "ðˌɪs ɪz ˈɔlsO ɐ ɡɹˈAt wˈɔk fɔɹ bˈɜɹd lˈʌvəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Time: July 20-July 22 Tel: 83986432 · Adult: $50 Child: $25",
+   "key": "3d7caea0",
+   "text": "Time: July 20 to July 22 Telephone: eight three nine eight six four three two. Adult: $50 Child: $25.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/3d7caea0.opus",
+   "ps": "tˈIm : ʤəlˈI twˈɛnti tə ʤəlˈI twˈɛnti tˈu tˈɛləfˌOn : ˈAt θɹˈi nˈIn ˈAt sˈɪks fˈɔɹ θɹˈi tˈu . ədˈʌlt :  fˈɪfti dˈɑləɹz ʧˈIld :  twˈɛnti fˈIv dˈɑləɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Trip 3 Five Days By The Sea",
+   "key": "905dd185",
+   "text": "Trip 3 Five Days By The Sea.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/905dd185.opus",
+   "ps": "tɹˈɪp θɹˈi fˈIv dˈAz bˌI ðə sˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Wear your sun hat and enjoy wonderful sunshine from morning to evening.",
+   "key": "55ee9eac",
+   "text": "Wear your sun hat and enjoy wonderful sunshine from morning to evening.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/55ee9eac.opus",
+   "ps": "wˈɛɹ jʊɹ sˈʌn hˈæt ænd ɪnʤˈY wˈʌndəɹfᵊl sˈʌnʃˌIn fɹʌm mˈɔɹnɪŋ tʊ ˈivnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Our hotel is next to the sea.",
+   "key": "3f5c69ab",
+   "text": "Our hotel is next to the sea.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/3f5c69ab.opus",
+   "ps": "ˌWəɹ hOtˈɛl ɪz nˈɛkst tə ðə sˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We have our own boats, too.",
+   "key": "075908a8",
+   "text": "We have our own boats, too.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/075908a8.opus",
+   "ps": "wˌi hæv ˌWəɹ ˈOn bˈOts , tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You can swim in the sea or in the swimming pool.",
+   "key": "d8788c83",
+   "text": "You can swim in the sea or in the swimming pool.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/d8788c83.opus",
+   "ps": "jˌu kæn swˈɪm ɪn ðə sˈi ɔɹ ɪn ðə swˈɪmɪŋ pˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Every day our boat will take you to different places for swimming.",
+   "key": "86deb80c",
+   "text": "Every day our boat will take you to different places for swimming.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/86deb80c.opus",
+   "ps": "ˈɛvəɹi dˈA ˌWəɹ bˈOt wɪl tˈAk ju tə dˈɪfəɹənt plˈAsᵻz fɔɹ swˈɪmɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Time: July 13-July 17 Tel: 83549679 · Adult: $80 Child: $40",
+   "key": "d5ab1d74",
+   "text": "Time: July 13 to July 17 Telephone: eight three five four nine six seven nine. Adult: $80 Child: $40.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/d5ab1d74.opus",
+   "ps": "tˈIm : ʤəlˈI θˌɜɹtˈin tə ʤəlˈI sˌɛvəntˈin tˈɛləfˌOn : ˈAt θɹˈi fˈIv fˈɔɹ nˈIn sˈɪks sˈɛvən nˈIn . ədˈʌlt :  ˈATi dˈɑləɹz ʧˈIld :  fˈɔɹTi dˈɑləɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A Kind Act on a Rainy Day",
+   "key": "48a6cfb3",
+   "text": "A Kind Act on a Rainy Day.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/48a6cfb3.opus",
+   "ps": "ɐ kˈInd ˈækt ˌɔn ɐ ɹˈAni dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I was reading my favorite book on the train.",
+   "key": "b95b3bae",
+   "text": "I was reading my favorite book on the train.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/b95b3bae.opus",
+   "ps": "ˌI wʌz ɹˈidɪŋ mI fˈAvəɹət bˈʊk ˌɔn ðə tɹˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The book was so interesting that I lost myself in it.",
+   "key": "bc51a2fe",
+   "text": "The book was so interesting that I lost myself in it.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/bc51a2fe.opus",
+   "ps": "ðə bˈʊk wʌz sˌO ˈɪntɹəstɪŋ ðæt ˌI lˈɔst mIsˈɛlf ɪn ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When it was time to get off the train, I stood up quickly and ran off the train.",
+   "key": "f05f8676",
+   "text": "When it was time to get off the train, I stood up quickly and ran off the train.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/f05f8676.opus",
+   "ps": "wˌɛn ɪt wʌz tˈIm tə ɡɛt ˈɔf ðə tɹˈAn , ˌI stˈʊd ˌʌp kwˈɪkli ænd ɹˈæn ˈɔf ðə tɹˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I had the book in my hand.",
+   "key": "27fb4701",
+   "text": "I had the book in my hand.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/27fb4701.opus",
+   "ps": "ˌI hæd ðə bˈʊk ɪn mI hˈænd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I didn't realize it was raining heavily until I got off the train.",
+   "key": "9f7068e7",
+   "text": "I didn't realize it was raining heavily until I got off the train.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/9f7068e7.opus",
+   "ps": "ˌI dˈɪdᵊnt ɹˈiəlˌIz ɪt wʌz ɹˈAnɪŋ hˈɛvəli ˌʌntˈɪl ˌI ɡɑt ˈɔf ðə tɹˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I was so worried about my book that I ran to the closest office.",
+   "key": "33d4b125",
+   "text": "I was so worried about my book that I ran to the closest office.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/33d4b125.opus",
+   "ps": "ˌI wʌz sˌO wˈɜɹid əbˈWt mI bˈʊk ðæt ˌI ɹˈæn tə ðə klˈOsɪst ˈɔfəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It was empty.",
+   "key": "f5fcd6fe",
+   "text": "It was empty.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/f5fcd6fe.opus",
+   "ps": "ˌɪt wʌz ˈɛmpti ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I felt a little nervous about running into the room in such an impolite way.",
+   "key": "d494ec2d",
+   "text": "I felt a little nervous about running into the room in such an impolite way.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/d494ec2d.opus",
+   "ps": "ˌI fˈɛlt ɐ lˈɪTᵊl nˈɜɹvəs əbˈWt ɹˈʌnɪŋ ˈɪntu ðə ɹˈum ɪn sˈʌʧ ɐn ˌɪmpəlˈIt wˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Later, a man came in.",
+   "key": "dc719fd9",
+   "text": "Later, a man came in.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/dc719fd9.opus",
+   "ps": "lˈATəɹ , ɐ mˈæn kˈAm ˈɪn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "To my surprise, he didn't feel angry about a stranger getting into his office and started talking to me in a friendly way.",
+   "key": "a176a4a8",
+   "text": "To my surprise, he didn't feel angry about a stranger getting into his office and started talking to me in a friendly way.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/a176a4a8.opus",
+   "ps": "tə mI səɹpɹˈIz , hi dˈɪdᵊnt fˈil ˈæŋɡɹi əbˈWt ɐ stɹˈAnʤəɹ ɡˈɛTɪŋ ˈɪntu hɪz ˈɔfəs ænd stˈɑɹTᵻd tˈɔkɪŋ tə mˌi ɪn ɐ fɹˈɛndli wˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"No umbrella, right?\" he asked.",
+   "key": "7e0dea6e",
+   "text": "\"No umbrella, right?\" he asked.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/7e0dea6e.opus",
+   "ps": "“ nˈO ˌʌmbɹˈɛlə , ɹˈIt ? ” hi ˈæskt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Mom told me to bring an umbrella this morning, but I didn't listen to her,\" I answered.",
+   "key": "c2d81ed6",
+   "text": "\"Mom told me to bring an umbrella this morning, but I didn't listen to her,\" I answered.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/c2d81ed6.opus",
+   "ps": "“ mˈɑm tˈOld mˌi tə bɹˈɪŋ ɐn ˌʌmbɹˈɛlə ðɪs mˈɔɹnɪŋ , bˌʌt ˌI dˈɪdᵊnt lˈɪsᵊn tə hˌɜɹ , ” ˌI ˈænsəɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"That's not good, young man.",
+   "key": "44f640ba",
+   "text": "\"That's not good, young man.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/44f640ba.opus",
+   "ps": "“ ðˈæts nˌɑt ɡˈʊd , jˈʌŋ mˈæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I'm sorry to say that I have only one,\" he said.",
+   "key": "46a6a25f",
+   "text": "I'm sorry to say that I have only one,\" he said.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/46a6a25f.opus",
+   "ps": "ˌIm sˈɔɹi tə sˈA ðæt ˌI hæv ˈOnli wˈʌn , ” hi sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Hearing this, I felt very sad.",
+   "key": "77f0398f",
+   "text": "Hearing this, I felt very sad.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/77f0398f.opus",
+   "ps": "hˈɪɹɪŋ ðˈɪs , ˌI fˈɛlt vˈɛɹi sˈæd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There was no way for me to go home in such heavy rain.",
+   "key": "597c225c",
+   "text": "There was no way for me to go home in such heavy rain.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/597c225c.opus",
+   "ps": "ðˌɛɹ wʌz nˈO wˈA fɔɹ mˌi tə ɡˌO hˈOm ɪn sˈʌʧ hˈɛvi ɹˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Then the man went on saying, \"But I will finish my work in 10 minutes.",
+   "key": "e40ec84a",
+   "text": "Then the man went on saying, \"But I will finish my work in 10 minutes.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/e40ec84a.opus",
+   "ps": "ðˈɛn ðə mˈæn wˈɛnt ˌɔn sˈAɪŋ , “ bˌʌt ˌI wɪl fˈɪnəʃ mI wˈɜɹk ɪn tˈɛn mˈɪnəts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If you don't mind, I can drive you home.\"",
+   "key": "07d49dcc",
+   "text": "If you don't mind, I can drive you home.\"",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/07d49dcc.opus",
+   "ps": "ˌɪf ju dˈOnt mˈInd , ˌI kæn dɹˈIv ju hˈOm . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You can guess how excited I was.",
+   "key": "338c985d",
+   "text": "You can guess how excited I was.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/338c985d.opus",
+   "ps": "jˌu kæn ɡˈɛs hˌW ɪksˈITᵻd ˌI wʌz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I kept saying thanks.",
+   "key": "2e1f0844",
+   "text": "I kept saying thanks.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/2e1f0844.opus",
+   "ps": "ˌI kˈɛpt sˈAɪŋ θˈæŋks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Finally, I arrived home safely.",
+   "key": "2553e4dd",
+   "text": "Finally, I arrived home safely.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/2553e4dd.opus",
+   "ps": "fˈInᵊli , ˌI əɹˈIvd hˈOm sˈAfli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I felt really thankful for the man's kind act.",
+   "key": "79857ff5",
+   "text": "I felt really thankful for the man's kind act.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/79857ff5.opus",
+   "ps": "ˌI fˈɛlt ɹˈiᵊli θˈæŋkfᵊl fɔɹ ðə mˈænz kˈInd ˈækt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Take Your First Step to Become a Volunteer",
+   "key": "5a9afc4c",
+   "text": "Take Your First Step to Become a Volunteer.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/5a9afc4c.opus",
+   "ps": "tˈAk jˌʊɹ fˈɜɹst stˈɛp tə bəkˈʌm ɐ vˌɑləntˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Volunteering makes you look at the world differently.",
+   "key": "7b3d694c",
+   "text": "\"Volunteering makes you look at the world differently.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/7b3d694c.opus",
+   "ps": "“ vˌɑləntˈɪɹɪŋ mˌAks ju lˈʊk æt ðə wˈɜɹld dˈɪfəɹəntli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You see how little things can change a person's life for the better, which makes everyone a better person.\" Mason, a volunteer said.",
+   "key": "b1ea184f",
+   "text": "You see how little things can change a person's life for the better, which makes everyone a better person.\" Mason, a volunteer said.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/b1ea184f.opus",
+   "ps": "jˌu sˈi hˌW lˈɪTᵊl θˈɪŋz kæn ʧˈAnʤ ɐ pˈɜɹsᵊnz lˈIf fɔɹ ðə bˈɛTəɹ , wˌɪʧ mˌAks ˈɛvɹiwən ɐ bˈɛTəɹ pˈɜɹsᵊn . ” mˈAsᵊn , ɐ vˌɑləntˈɪɹ sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "National Volunteer Week started in 1974 and is held every April.",
+   "key": "88964bcb",
+   "text": "National Volunteer Week started in 1974 and is held every April.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/88964bcb.opus",
+   "ps": "nˈæʃənᵊl vˌɑləntˈɪɹ wˈik stˈɑɹTᵻd ɪn nˌIntˈin sˈɛvənti fˈɔɹ ænd ɪz hˈɛld ˈɛvəɹi ˈApɹəl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It is a time to thank volunteers for their achievements.",
+   "key": "c76379e9",
+   "text": "It is a time to thank volunteers for their achievements.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/c76379e9.opus",
+   "ps": "ˌɪt ɪz ɐ tˈIm tə θˈæŋk vˌɑləntˈɪɹz fɔɹ ðɛɹ əʧˈivmᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It is also a perfect chance to encourage others to take their first step toward becoming a volunteer.",
+   "key": "268ce894",
+   "text": "It is also a perfect chance to encourage others to take their first step toward becoming a volunteer.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/268ce894.opus",
+   "ps": "ˌɪt ɪz ˈɔlsO ɐ pˈɜɹfəkt ʧˈæns tʊ ɪnkˈɜɹɪʤ ˈʌðəɹz tə tˈAk ðɛɹ fˈɜɹst stˈɛp tˈɔɹd bəkˈʌmɪŋ ɐ vˌɑləntˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Making the decision to take the first step can be the biggest problem, because they often wonder if they will be able to meet the organization's expectations (期望).",
+   "key": "7aa9ed11",
+   "text": "Making the decision to take the first step can be the biggest problem, because they often wonder if they will be able to meet the organization's expectations.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/7aa9ed11.opus",
+   "ps": "mˈAkɪŋ ðə dəsˈɪʒᵊn tə tˈAk ðə fˈɜɹst stˈɛp kæn bi ðə bˈɪɡᵻst pɹˈɑbləm , bəkˈʌz ðA ˈɔfᵊn wˈʌndəɹ ɪf ðA wɪl bi ˈAbᵊl tə mˈit ði ˌɔɹɡənəzˈAʃənz ˌɛkspˌɛktˈAʃənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Some people fear not knowing anyone else in the group.",
+   "key": "f53535be",
+   "text": "Some people fear not knowing anyone else in the group.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/f53535be.opus",
+   "ps": "sˌʌm pˈipᵊl fˈɪɹ nˌɑt nˈOɪŋ ˈɛniwˌʌn ˈɛls ɪn ðə ɡɹˈup ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Not having enough time also prevents some from sharing their abilities.",
+   "key": "c2b09610",
+   "text": "Not having enough time also prevents some from sharing their abilities.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/c2b09610.opus",
+   "ps": "nˌɑt hˈævɪŋ ɪnˈʌf tˈIm ˈɔlsO pɹivˈɛnts sˌʌm fɹʌm ʃˈɛɹɪŋ ðɛɹ əbˈɪləTiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The following tips can help if you have some of these worries.",
+   "key": "c689a7ed",
+   "text": "The following tips can help if you have some of these worries.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/c689a7ed.opus",
+   "ps": "ðə fˈɑlOɪŋ tˈɪps kæn hˈɛlp ɪf ju hæv sˌʌm ʌv ðiz wˈɜɹiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "◇ Start out slowly.",
+   "key": "562f13cf",
+   "text": "Start out slowly.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/562f13cf.opus",
+   "ps": "stˈɑɹt ˈWt slˈOli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Don't add too much pressure.",
+   "key": "08fc148a",
+   "text": "Don't add too much pressure.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/08fc148a.opus",
+   "ps": "dˈOnt ˈæd tˈu mˈʌʧ pɹˈɛʃəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Even a few hours a month can make a big difference in someone's life.",
+   "key": "e538f36b",
+   "text": "Even a few hours a month can make a big difference in someone's life.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/e538f36b.opus",
+   "ps": "ˈivən ɐ fjˈu ˈWəɹz ɐ mˈʌnθ kæn mˌAk ɐ bˈɪɡ dˈɪfəɹəns ɪn sˈʌmwˌʌnz lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "◇ Choose an organization with the same interests and common values.",
+   "key": "99c8ac90",
+   "text": "Choose an organization with the same interests and common values.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/99c8ac90.opus",
+   "ps": "ʧˈuz ɐn ˌɔɹɡənəzˈAʃən wɪð ðə sˈAm ˈɪntɹəsts ænd kˈɑmən vˈæljuz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "◇ Take part in a training meeting for new volunteers, even if it is not asked.",
+   "key": "dcf270f9",
+   "text": "Take part in a training meeting for new volunteers, even if it is not asked.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/dcf270f9.opus",
+   "ps": "tˈAk pˈɑɹt ɪn ɐ tɹˈAnɪŋ mˈiTɪŋ fɔɹ nˈu vˌɑləntˈɪɹz , ˈivən ɪf ɪt ɪz nˌɑt ˈæskt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "◇ Work with a veteran volunteer.",
+   "key": "c21c80a8",
+   "text": "Work with a veteran volunteer.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/c21c80a8.opus",
+   "ps": "wˈɜɹk wɪð ɐ vˈɛTəɹən vˌɑləntˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He volunteered a lot, so he can help you increase the confidence and completely understand the organization's expectations.",
+   "key": "10c5d3cd",
+   "text": "He volunteered a lot, so he can help you increase the confidence and completely understand the organization's expectations.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/10c5d3cd.opus",
+   "ps": "hˌi vˌɑləntˈɪɹd ɐ lˈɑt , sˌO hi kæn hˈɛlp ju ɪnkɹˈis ðə kˈɑnfədᵊns ænd kəmplˈitli ˌʌndəɹstˈænd ði ˌɔɹɡənəzˈAʃənz ˌɛkspˌɛktˈAʃənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "◇ Invite a friend or a family member to serve.",
+   "key": "e84f54bb",
+   "text": "Invite a friend or a family member to serve.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/e84f54bb.opus",
+   "ps": "ɪnvˈIt ɐ fɹˈɛnd ɔɹ ɐ fˈæmᵊli mˈɛmbəɹ tə sˈɜɹv ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It is a good experience to volunteer with them.",
+   "key": "8f7d28d1",
+   "text": "It is a good experience to volunteer with them.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/8f7d28d1.opus",
+   "ps": "ˌɪt ɪz ɐ ɡˈʊd ɪkspˈɪɹiəns tə vˌɑləntˈɪɹ wɪð ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "◇ Finally, it is the most important to enjoy the volunteer experience and remember that not all volunteer experiences are perfect.",
+   "key": "f6e410fb",
+   "text": "Finally, it is the most important to enjoy the volunteer experience and remember that not all volunteer experiences are perfect.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/f6e410fb.opus",
+   "ps": "fˈInᵊli , ɪt ɪz ðə mˈOst ɪmpˈɔɹtᵊnt tʊ ɪnʤˈY ðə vˌɑləntˈɪɹ ɪkspˈɪɹiəns ænd ɹəmˈɛmbəɹ ðæt nˌɑt ˈɔl vˌɑləntˈɪɹ ɪkspˈɪɹiənsᵻz ɑɹ pˈɜɹfəkt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If one experience doesn't work, don't give up and you'll surely find the right opportunity.",
+   "key": "c3c303e7",
+   "text": "If one experience doesn't work, don't give up and you'll surely find the right opportunity.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/c3c303e7.opus",
+   "ps": "ˌɪf wˈʌn ɪkspˈɪɹiəns dˈʌzᵊnt wˈɜɹk , dˈOnt ɡˈɪv ˌʌp ænd jul ʃˈʊɹli fˈInd ðə ɹˈIt ˌɑpəɹtˈunəTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Spend some time on volunteer work and you will see great changes in people's lives.",
+   "key": "3d2dee56",
+   "text": "Spend some time on volunteer work and you will see great changes in people's lives.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/3d2dee56.opus",
+   "ps": "spˈɛnd sˌʌm tˈIm ˌɔn vˌɑləntˈɪɹ wˈɜɹk ænd ju wɪl sˈi ɡɹˈAt ʧˈAnʤᵻz ɪn pˈipᵊlz lˈIvz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "As Mason discovered during his volunteer experience, \"Little things can change a person's life.\"",
+   "key": "2e81c1fd",
+   "text": "As Mason discovered during his volunteer experience, \"Little things can change a person's life.\"",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/2e81c1fd.opus",
+   "ps": "ˌæz mˈAsᵊn dəskˈʌvəɹd dˈʊɹɪŋ hɪz vˌɑləntˈɪɹ ɪkspˈɪɹiəns , “ lˈɪTᵊl θˈɪŋz kæn ʧˈAnʤ ɐ pˈɜɹsᵊnz lˈIf . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Looking for a New Earth in Space",
+   "key": "e96c1501",
+   "text": "Looking for a New Earth in Space.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/e96c1501.opus",
+   "ps": "lˈʊkɪŋ fɔɹ ɐ nˈu ˈɜɹθ ɪn spˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For thousands of years, humans have explored (探索) the Earth.",
+   "key": "2e23eb24",
+   "text": "For thousands of years, humans have explored the Earth.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/2e23eb24.opus",
+   "ps": "fˌɔɹ θˈWzᵊndz ʌv jˈɪɹz , hjˈumənz hæv ɪksplˈɔɹd ði ˈɜɹθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Nowadays, we are exploring space.",
+   "key": "b4390fed",
+   "text": "Nowadays, we are exploring space.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/b4390fed.opus",
+   "ps": "nˈWədˌAz , wi ɑɹ ɪksplˈɔɹɪŋ spˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Astronomers (天文学家) are the modern-day explorers.",
+   "key": "3f452b34",
+   "text": "Astronomers are the modern-day explorers.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/3f452b34.opus",
+   "ps": "əstɹˈɑnəməɹz ɑɹ ðə mˈɑdəɹndˌA ɪksplˈɔɹəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Now, many astronomers are looking for new planets and new places for humans to live in the future.",
+   "key": "027262ac",
+   "text": "Now, many astronomers are looking for new planets and new places for humans to live in the future.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/027262ac.opus",
+   "ps": "nˈW , mˈɛni əstɹˈɑnəməɹz ɑɹ lˈʊkɪŋ fɔɹ nˈu plˈænəts ænd nˈu plˈAsᵻz fɔɹ hjˈumənz tə lˈɪv ɪn ðə fjˈuʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But where do astronomers start exploring?",
+   "key": "2a248cb6",
+   "text": "But where do astronomers start exploring?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/2a248cb6.opus",
+   "ps": "bˌʌt wˌɛɹ dˈu əstɹˈɑnəməɹz stˈɑɹt ɪksplˈɔɹɪŋ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "First of all, astronomers look for a star.",
+   "key": "35fde4df",
+   "text": "First of all, astronomers look for a star.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/35fde4df.opus",
+   "ps": "fˈɜɹst ʌv ˈɔl , əstɹˈɑnəməɹz lˈʊk fɔɹ ɐ stˈɑɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "That's because our own Earth moves around a star—the Sun.",
+   "key": "f0784ed7",
+   "text": "That's because our own Earth moves around a star, the Sun.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/f0784ed7.opus",
+   "ps": "ðˈæts bəkˈʌz ˌWəɹ ˈOn ˈɜɹθ mˈuvz əɹˈWnd ɐ stˈɑɹ , ðə sˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "More importantly, it is neither too far from nor too near to the Sun for heat and light.",
+   "key": "8306a0e7",
+   "text": "More importantly, it is neither too far from nor too near to the Sun for heat and light.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/8306a0e7.opus",
+   "ps": "mˈɔɹ ɪmpˈɔɹTᵊntli , ɪt ɪz nˈiðəɹ tˈu fˈɑɹ fɹʌm nˈɔɹ tˈu nˌɪɹ tə ðə sˈʌn fɔɹ hˈit ænd lˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "So when astronomers have found the star, they look at the planets around it.",
+   "key": "ef9523ab",
+   "text": "So when astronomers have found the star, they look at the planets around it.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/ef9523ab.opus",
+   "ps": "sˌO wˌɛn əstɹˈɑnəməɹz hæv fˈWnd ðə stˈɑɹ , ðA lˈʊk æt ðə plˈænəts əɹˈWnd ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In recent years, astronomers have found nearly 400 new planets with stars.",
+   "key": "951e2e9b",
+   "text": "In recent years, astronomers have found nearly 400 new planets with stars.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/951e2e9b.opus",
+   "ps": "ɪn ɹˈisᵊnt jˈɪɹz , əstɹˈɑnəməɹz hæv fˈWnd nˈɪɹli fˈɔɹ hˈʌndɹəd nˈu plˈænəts wɪð stˈɑɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, many of these planets are either too near to the star or too far away.",
+   "key": "864ef6ee",
+   "text": "However, many of these planets are either too near to the star or too far away.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/864ef6ee.opus",
+   "ps": "hWˈɛvəɹ , mˈɛni ʌv ðiz plˈænəts ɑɹ ˈiðəɹ tˈu nˌɪɹ tə ðə stˈɑɹ ɔɹ tˈu fˈɑɹ əwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, if the planet is in a good place, astronomers look for three key things: water, air and rock.",
+   "key": "5c3016d9",
+   "text": "However, if the planet is in a good place, astronomers look for three key things: water, air and rock.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/5c3016d9.opus",
+   "ps": "hWˈɛvəɹ , ɪf ðə plˈænət ɪz ɪn ɐ ɡˈʊd plˈAs , əstɹˈɑnəməɹz lˈʊk fɔɹ θɹˈi kˈi θˈɪŋz : wˈɔTəɹ , ˈɛɹ ænd ɹˈɑk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Water is the most important because all life needs water.",
+   "key": "8c6fe4b5",
+   "text": "Water is the most important because all life needs water.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/8c6fe4b5.opus",
+   "ps": "wˈɔTəɹ ɪz ðə mˈOst ɪmpˈɔɹtᵊnt bəkˈʌz ˈɔl lˈIf nˈidz wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Humans can drink it and they can also grow plants with water.",
+   "key": "19d00d4a",
+   "text": "Humans can drink it and they can also grow plants with water.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/19d00d4a.opus",
+   "ps": "hjˈumənz kæn dɹˈɪŋk ɪt ænd ðA kæn ˈɔlsO ɡɹˈO plˈænts wɪð wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "And plants produce air for humans to breathe and food to eat.",
+   "key": "cfbf8edb",
+   "text": "And plants produce air for humans to breathe and food to eat.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/cfbf8edb.opus",
+   "ps": "ˌænd plˈænts pɹədˈus ˈɛɹ fɔɹ hjˈumənz tə bɹˈið ænd fˈud tʊ ˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Rock on a planet is also important.",
+   "key": "6934b375",
+   "text": "Rock on a planet is also important.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/6934b375.opus",
+   "ps": "ɹˈɑk ˌɔn ɐ plˈænət ɪz ˈɔlsO ɪmpˈɔɹtᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "That's because there is often water under the rock.",
+   "key": "ebc2683f",
+   "text": "That's because there is often water under the rock.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/ebc2683f.opus",
+   "ps": "ðˈæts bəkˈʌz ðɛɹ ɪz ˈɔfᵊn wˈɔTəɹ ˈʌndəɹ ðə ɹˈɑk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After many years of exploring, astronomers have found a planet like the Earth.",
+   "key": "d6f84e03",
+   "text": "After many years of exploring, astronomers have found a planet like the Earth.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/d6f84e03.opus",
+   "ps": "ˈæftəɹ mˈɛni jˈɪɹz ʌv ɪksplˈɔɹɪŋ , əstɹˈɑnəməɹz hæv fˈWnd ɐ plˈænət lˈIk ði ˈɜɹθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It's Gliese 581g and it's near a star.",
+   "key": "e28ee53b",
+   "text": "It's Gliese 581 grams and it's near a star.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/e28ee53b.opus",
+   "ps": "ˌɪts ɡlˈizə fˈIv hˈʌndɹəd ˈATi wˈʌn ɡɹˈæmz ænd ɪts nˌɪɹ ɐ stˈɑɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The astronomers think it has water and rock and the temperature is between -31 ℃ and -12 ℃.",
+   "key": "3762fdad",
+   "text": "The astronomers think it has water and rock and the temperature is between minus 31 degrees Celsius and minus 12 degrees Celsius.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/3762fdad.opus",
+   "ps": "ði əstɹˈɑnəməɹz θˈɪŋk ɪt hæz wˈɔTəɹ ænd ɹˈɑk ænd ðə tˈɛmpɹəʧəɹ ɪz bətwˈin mˈInəs θˈɜɹTi wˈʌn dəɡɹˈiz sˈɛlsiəs ænd mˈInəs twˈɛlv dəɡɹˈiz sˈɛlsiəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "That's cold, but not colder than Antarctica or the Arctic Circle, for example, Gliese 581g is bigger than the Earth.",
+   "key": "f1fa08d3",
+   "text": "That's cold, but not colder than Antarctica or the Arctic Circle, for example, Gliese 581 grams is bigger than the Earth.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/f1fa08d3.opus",
+   "ps": "ðˈæts kˈOld , bˌʌt nˌɑt kˈOldəɹ ðən æntˈɑɹktəkə ɔɹ ði ˈɑɹktɪk sˈɜɹkᵊl , fɔɹ ɪɡzˈæmpəl , ɡlˈizə fˈIv hˈʌndɹəd ˈATi wˈʌn ɡɹˈæmz ɪz bˈɪɡəɹ ðən ði ˈɜɹθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A year on Gliese 581g is only 37 Earth days, not 365 Earth days.",
+   "key": "8488ee13",
+   "text": "A year on Gliese 581 grams is only 37 Earth days, not 365 Earth days.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/8488ee13.opus",
+   "ps": "ɐ jˈɪɹ ˌɔn ɡlˈizə fˈIv hˈʌndɹəd ˈATi wˈʌn ɡɹˈæmz ɪz ˈOnli θˈɜɹTi sˈɛvən ˈɜɹθ dˈAz , nˌɑt θɹˈi hˈʌndɹəd sˈɪksti fˈIv ˈɜɹθ dˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But astronomers do not think these are big differences and some of them think Gliese 581g will be a new Earth.",
+   "key": "4d9ad1f2",
+   "text": "But astronomers do not think these are big differences and some of them think Gliese 581 grams will be a new Earth.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/4d9ad1f2.opus",
+   "ps": "bˌʌt əstɹˈɑnəməɹz dˈu nˌɑt θˈɪŋk ðiz ɑɹ bˈɪɡ dˈɪfəɹənsᵻz ænd sˌʌm ʌv ðˌɛm θˈɪŋk ɡlˈizə fˈIv hˈʌndɹəd ˈATi wˈʌn ɡɹˈæmz wɪl bi ɐ nˈu ˈɜɹθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, Gliese 581g is twenty light years from the Earth.",
+   "key": "feada9b5",
+   "text": "However, Gliese 581 grams is twenty light years from the Earth.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/feada9b5.opus",
+   "ps": "hWˈɛvəɹ , ɡlˈizə fˈIv hˈʌndɹəd ˈATi wˈʌn ɡɹˈæmz ɪz twˈɛnti lˈIt jˈɪɹz fɹʌm ði ˈɜɹθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Special Farm Robots Help Grow Food",
+   "key": "d9975f69",
+   "text": "Special Farm Robots Help Grow Food.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/d9975f69.opus",
+   "ps": "spˈɛʃᵊl fˈɑɹm ɹˈObˌɑts hˈɛlp ɡɹˈO fˈud ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The human population (人口) on Earth grows larger each year.",
+   "key": "3aa74d00",
+   "text": "The human population on Earth grows larger each year.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/3aa74d00.opus",
+   "ps": "ðə hjˈumən pˌɑpjəlˈAʃən ˌɔn ˈɜɹθ ɡɹˈOz lˈɑɹʤəɹ ˈiʧ jˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "As a result, people need to grow more food to feed everyone.",
+   "key": "20e21e3d",
+   "text": "As a result, people need to grow more food to feed everyone.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/20e21e3d.opus",
+   "ps": "ˌæz ɐ ɹəzˈʌlt , pˈipᵊl nˈid tə ɡɹˈO mˈɔɹ fˈud tə fˈid ˈɛvɹiwən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Because of climate (气候) change, growing more food is becoming even more difficult.",
+   "key": "d33c315b",
+   "text": "Because of climate change, growing more food is becoming even more difficult.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/d33c315b.opus",
+   "ps": "bəkˈʌz ʌv klˈImət ʧˈAnʤ , ɡɹˈOɪŋ mˈɔɹ fˈud ɪz bəkˈʌmɪŋ ˈivən mˈɔɹ dˈɪfəkəlt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When farmers tried to grow more food in the past, they would use farming skills that weren't good for the environment.",
+   "key": "c4445fd1",
+   "text": "When farmers tried to grow more food in the past, they would use farming skills that weren't good for the environment.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/c4445fd1.opus",
+   "ps": "wˌɛn fˈɑɹməɹz tɹˈId tə ɡɹˈO mˈɔɹ fˈud ɪn ðə pˈæst , ðA wʊd jˈuz fˈɑɹmɪŋ skˈɪlz ðæt wˌɜɹnt ɡˈʊd fɔɹ ði ənvˈIɹənmᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "To solve this problem, some scientists started a plan.",
+   "key": "da4ff96c",
+   "text": "To solve this problem, some scientists started a plan.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/da4ff96c.opus",
+   "ps": "tə sˈɑlv ðɪs pɹˈɑbləm , sˌʌm sˈIəntɪsts stˈɑɹTᵻd ɐ plˈæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They spent several years talking to farmers.",
+   "key": "ca320c0e",
+   "text": "They spent several years talking to farmers.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/ca320c0e.opus",
+   "ps": "ðˌA spˈɛnt sˈɛvəɹəl jˈɪɹz tˈɔkɪŋ tə fˈɑɹməɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They wanted to see what problems farmers were having and how they could solve these problems.",
+   "key": "56128970",
+   "text": "They wanted to see what problems farmers were having and how they could solve these problems.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/56128970.opus",
+   "ps": "ðˌA wˈɑntᵻd tə sˈi wˌʌt pɹˈɑbləmz fˈɑɹməɹz wɜɹ hˈævɪŋ ænd hˌW ðA kʊd sˈɑlv ðiz pɹˈɑbləmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This led to the invention of special kind of robots.",
+   "key": "c2e23e1c",
+   "text": "This led to the invention of special kind of robots.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/c2e23e1c.opus",
+   "ps": "ðˌɪs lˈɛd tə ði ɪnvˈɛnʃən ʌv spˈɛʃᵊl kˈInd ʌv ɹˈObˌɑts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "These special robots move around on farms.",
+   "key": "5e58ffa8",
+   "text": "These special robots move around on farms.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/5e58ffa8.opus",
+   "ps": "ðˌiz spˈɛʃᵊl ɹˈObˌɑts mˈuv əɹˈWnd ˌɔn fˈɑɹmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They can take pictures of plants and track (追踪) each plant's growth.",
+   "key": "85cc5542",
+   "text": "They can take pictures of plants and track each plant's growth.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/85cc5542.opus",
+   "ps": "ðˌA kæn tˈAk pˈɪkʧəɹz ʌv plˈænts ænd tɹˈæk ˈiʧ plˈænts ɡɹˈOθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In the past, farmers had information about the weather and the earth, but they couldn't track each plant.",
+   "key": "fae08620",
+   "text": "In the past, farmers had information about the weather and the earth, but they couldn't track each plant.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/fae08620.opus",
+   "ps": "ɪn ðə pˈæst , fˈɑɹməɹz hæd ˌɪnfəɹmˈAʃən əbˈWt ðə wˈɛðəɹ ænd ði ˈɜɹθ , bˌʌt ðA kˌʊdᵊnt tɹˈæk ˈiʧ plˈænt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Now, with these robots, they can make it possible.",
+   "key": "0d5f9b9d",
+   "text": "Now, with these robots, they can make it possible.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/0d5f9b9d.opus",
+   "ps": "nˈW , wɪð ðiz ɹˈObˌɑts , ðA kæn mˌAk ɪt pˈɑsəbᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "By getting information about plants, the robots can help farmers make predictions about how their plants will grow.",
+   "key": "38ea8b8e",
+   "text": "By getting information about plants, the robots can help farmers make predictions about how their plants will grow.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/38ea8b8e.opus",
+   "ps": "bˌI ɡˈɛTɪŋ ˌɪnfəɹmˈAʃən əbˈWt plˈænts , ðə ɹˈObˌɑts kæn hˈɛlp fˈɑɹməɹz mˌAk pɹidˈɪkʃənz əbˈWt hˌW ðɛɹ plˈænts wɪl ɡɹˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They can also help farmers grow plants well.",
+   "key": "551d1e36",
+   "text": "They can also help farmers grow plants well.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/551d1e36.opus",
+   "ps": "ðˌA kæn ˈɔlsO hˈɛlp fˈɑɹməɹz ɡɹˈO plˈænts wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For example, if the robots find out which plants get sick, farmers can quickly stop them influencing nearby plants.",
+   "key": "1b0d23ec",
+   "text": "For example, if the robots find out which plants get sick, farmers can quickly stop them influencing nearby plants.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/1b0d23ec.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , ɪf ðə ɹˈObˌɑts fˈInd ˈWt wˌɪʧ plˈænts ɡɛt sˈɪk , fˈɑɹməɹz kæn kwˈɪkli stˈɑp ðˌɛm ˈɪnfluənsɪŋ nˈɪɹbˌI plˈænts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "With the help of these robots, farmers can take better care of the plants in need.",
+   "key": "6cfeb599",
+   "text": "With the help of these robots, farmers can take better care of the plants in need.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/6cfeb599.opus",
+   "ps": "wˌɪð ðə hˈɛlp ʌv ðiz ɹˈObˌɑts , fˈɑɹməɹz kæn tˈAk bˈɛTəɹ kˈɛɹ ʌv ðə plˈænts ɪn nˈid ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Talking About Running and a Running Club",
+   "key": "c545b45a",
+   "text": "Talking About Running and a Running Club.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/c545b45a.opus",
+   "ps": "tˈɔkɪŋ əbˈWt ɹˈʌnɪŋ ænd ɐ ɹˈʌnɪŋ klˈʌb ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "John: Hi, Mark. How's it going?",
+   "key": "82626eb2",
+   "text": "John: Hi, Mark. How's it going?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/82626eb2.opus",
+   "ps": "ʤˈɑn : hˈI , mˈɑɹk . hˌWz ɪt ɡˈOɪŋ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mark: Hi, John. Everything goes well. What are you going to do?",
+   "key": "41b6fb15",
+   "text": "Mark: Hi, John. Everything goes well. What are you going to do?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/41b6fb15.opus",
+   "ps": "mˈɑɹk : hˈI , ʤˈɑn . ˈɛvəɹiθˌɪŋ ɡˈOz wˈɛl . wˌʌt ɑɹ ju ɡˈOɪŋ tə dˈu ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "John: I'm going to run.",
+   "key": "a9dc0ebd",
+   "text": "John: I'm going to run.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/a9dc0ebd.opus",
+   "ps": "ʤˈɑn : ˌIm ɡˈOɪŋ tə ɹˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mark: Are you sure? But it's windy outside.",
+   "key": "7ccc34df",
+   "text": "Mark: Are you sure? But it's windy outside.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/7ccc34df.opus",
+   "ps": "mˈɑɹk : ˌɑɹ ju ʃˈʊɹ ? bˌʌt ɪts wˈɪndi ˌWtsˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "John: I don't mind it. Because I really love running.",
+   "key": "70b3a3f9",
+   "text": "John: I don't mind it. Because I really love running.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/70b3a3f9.opus",
+   "ps": "ʤˈɑn : ˌI dˈOnt mˈInd ɪt . bəkˈʌz ˌI ɹˈiᵊli lˈʌv ɹˈʌnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mark: You are great! How far do you usually run?",
+   "key": "ffae2ced",
+   "text": "Mark: You are great! How far do you usually run?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/ffae2ced.opus",
+   "ps": "mˈɑɹk : jˌu ɑɹ ɡɹˈAt ! hˌW fˈɑɹ dˈu ju jˈuʒəwəli ɹˈʌn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "John: 5 kilometers.",
+   "key": "15b51dc6",
+   "text": "John: 5 kilometers.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/15b51dc6.opus",
+   "ps": "ʤˈɑn : fˈIv kəlˈɑməTəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mark: You must be very tired each time.",
+   "key": "caa68579",
+   "text": "Mark: You must be very tired each time.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/caa68579.opus",
+   "ps": "mˈɑɹk : jˌu mˈʌst bi vˈɛɹi tˈIəɹd ˈiʧ tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "John: Well, when it becomes a habit, it is easy for me.",
+   "key": "03e32d1c",
+   "text": "John: Well, when it becomes a habit, it is easy for me.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/03e32d1c.opus",
+   "ps": "ʤˈɑn : wˈɛl , wˌɛn ɪt bəkˈʌmz ɐ hˈæbət , ɪt ɪz ˈizi fɔɹ mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mark: I agree. Do you run with others?",
+   "key": "22be36ac",
+   "text": "Mark: I agree. Do you run with others?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/22be36ac.opus",
+   "ps": "mˈɑɹk : ˌI əɡɹˈi . dˈu ju ɹˈʌn wɪð ˈʌðəɹz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "John: Yes. I am in a running club, and we often run together. Would you like to join us?",
+   "key": "342661ba",
+   "text": "John: Yes. I am in a running club, and we often run together. Would you like to join us?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/342661ba.opus",
+   "ps": "ʤˈɑn : jˈɛs . ˌI ɐm ɪn ɐ ɹˈʌnɪŋ klˈʌb , ænd wi ˈɔfᵊn ɹˈʌn təɡˈɛðəɹ . wˌʊd ju lˈIk tə ʤˈYn ˌʌs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mark: I'd love to. But I'm afraid it's too difficult for me.",
+   "key": "6cc04ee6",
+   "text": "Mark: I'd love to. But I'm afraid it's too difficult for me.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/6cc04ee6.opus",
+   "ps": "mˈɑɹk : ˌId lˈʌv tu . bˌʌt ˌIm əfɹˈAd ɪts tˈu dˈɪfəkəlt fɔɹ mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "John: Don't worry. Rome isn't built in one day.",
+   "key": "38e9f8ca",
+   "text": "John: Don't worry. Rome isn't built in one day.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/38e9f8ca.opus",
+   "ps": "ʤˈɑn : dˈOnt wˈɜɹi . ɹˈOm ˈɪzᵊnt bˈɪlt ɪn wˈʌn dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A Young Boy's Self-Respect",
+   "key": "c1078561",
+   "text": "A Young Boy's Self-Respect.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/c1078561.opus",
+   "ps": "ɐ jˈʌŋ bˈYz sˌɛlfɹəspˈɛkt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I still remember that day.",
+   "key": "ab45224a",
+   "text": "I still remember that day.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/ab45224a.opus",
+   "ps": "ˌI stˈɪl ɹəmˈɛmbəɹ ðˈæt dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I was waiting to get some money for shopping in a bank.",
+   "key": "0a679b72",
+   "text": "I was waiting to get some money for shopping in a bank.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/0a679b72.opus",
+   "ps": "ˌI wʌz wˈATɪŋ tə ɡɛt sˌʌm mˈʌni fɔɹ ʃˈɑpɪŋ ɪn ɐ bˈæŋk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Among the crowd, I noticed a little boy carrying some sunglasses in one hand and a big bag in the other.",
+   "key": "f5fd2d88",
+   "text": "Among the crowd, I noticed a little boy carrying some sunglasses in one hand and a big bag in the other.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/f5fd2d88.opus",
+   "ps": "əmˈʌŋ ðə kɹˈWd , ˌI nˈOTəst ɐ lˈɪTᵊl bˈY kˈɛɹiɪŋ sˌʌm sˈʌnɡlˌæsᵻz ɪn wˈʌn hˈænd ænd ɐ bˈɪɡ bˈæɡ ɪn ði ˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The boy was about 10 years old.",
+   "key": "d8e8998e",
+   "text": "The boy was about 10 years old.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/d8e8998e.opus",
+   "ps": "ðə bˈY wʌz əbˈWt tˈɛn jˈɪɹz ˈOld ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He was walking around the people inside the bank and asked them to buy his sunglasses.",
+   "key": "edae6c88",
+   "text": "He was walking around the people inside the bank and asked them to buy his sunglasses.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/edae6c88.opus",
+   "ps": "hˌi wʌz wˈɔkɪŋ əɹˈWnd ðə pˈipᵊl ɪnsˈId ðə bˈæŋk ænd ˈæskt ðˌɛm tə bˈI hɪz sˈʌnɡlˌæsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But nobody would buy any from him.",
+   "key": "41a7836c",
+   "text": "But nobody would buy any from him.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/41a7836c.opus",
+   "ps": "bˌʌt nˈObˌɑdi wʊd bˈI ˈɛni fɹʌm hˌɪm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He tried from one person to another.",
+   "key": "19bf6c03",
+   "text": "He tried from one person to another.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/19bf6c03.opus",
+   "ps": "hˌi tɹˈId fɹʌm wˈʌn pˈɜɹsᵊn tʊ ənˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "From the look on his face, I knew he would not give up anyway.",
+   "key": "1b0ab5b5",
+   "text": "From the look on his face, I knew he would not give up anyway.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/1b0ab5b5.opus",
+   "ps": "fɹˌʌm ðə lˈʊk ˌɔn hɪz fˈAs , ˌI nˈu hi wʊd nˌɑt ɡˈɪv ˌʌp ˈɛniwˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Now, I decided to have a talk with him.",
+   "key": "b990be62",
+   "text": "Now, I decided to have a talk with him.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/b990be62.opus",
+   "ps": "nˈW , ˌI dəsˈIdᵻd tə hæv ɐ tˈɔk wɪð hˌɪm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I went up and asked, \"Do you go to school?\"",
+   "key": "276cb26a",
+   "text": "I went up and asked, \"Do you go to school?\"",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/276cb26a.opus",
+   "ps": "ˌI wˈɛnt ˌʌp ænd ˈæskt , “ dˈu ju ɡˌO tə skˈul ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He nodded his head.",
+   "key": "31050e1c",
+   "text": "He nodded his head.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/31050e1c.opus",
+   "ps": "hˌi nˈɑdᵻd hɪz hˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Then I continued, \"Why do you sell sunglasses?\"",
+   "key": "4903f49f",
+   "text": "Then I continued, \"Why do you sell sunglasses?\"",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/4903f49f.opus",
+   "ps": "ðˈɛn ˌI kəntˈɪnjud , “ wˌI dˈu ju sˈɛl sˈʌnɡlˌæsᵻz ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He said nothing.",
+   "key": "c1456a28",
+   "text": "He said nothing.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/c1456a28.opus",
+   "ps": "hˌi sˈɛd nˈʌθɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I gave him $20 and said that I was not in need of the sunglasses but he could keep the money.",
+   "key": "c7d0c40f",
+   "text": "I gave him $20 and said that I was not in need of the sunglasses but he could keep the money.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/c7d0c40f.opus",
+   "ps": "ˌI ɡˈAv hˌɪm  twˈɛnti dˈɑləɹz ænd sˈɛd ðæt ˌI wʌz nˌɑt ɪn nˈid ʌv ðə sˈʌnɡlˌæsᵻz bˌʌt hi kʊd kˈip ðə mˈʌni ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "To my surprise, his face changed a lot, which is still in my memory today.",
+   "key": "f7dfcd0e",
+   "text": "To my surprise, his face changed a lot, which is still in my memory today.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/f7dfcd0e.opus",
+   "ps": "tə mI səɹpɹˈIz , hɪz fˈAs ʧˈAnʤd ɐ lˈɑt , wˌɪʧ ɪz stˈɪl ɪn mI mˈɛməɹi tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I didn't know what to say next.",
+   "key": "276fd8d8",
+   "text": "I didn't know what to say next.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/276fd8d8.opus",
+   "ps": "ˌI dˈɪdᵊnt nˈO wˌʌt tə sˈA nˈɛkst ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Then he replied, \"Either you buy sunglasses or you take back the money.",
+   "key": "d3fb02c5",
+   "text": "Then he replied, \"Either you buy sunglasses or you take back the money.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/d3fb02c5.opus",
+   "ps": "ðˈɛn hi ɹᵻplˈId , “ ˈiðəɹ ju bˈI sˈʌnɡlˌæsᵻz ɔɹ ju tˈAk bˈæk ðə mˈʌni ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I don't need your pity.\"",
+   "key": "7a618987",
+   "text": "I don't need your pity.\"",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/7a618987.opus",
+   "ps": "ˌI dˈOnt nˈid jʊɹ pˈɪTi . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I felt very sorry for what I did, and I told him that I would buy two pairs.",
+   "key": "30e5b820",
+   "text": "I felt very sorry for what I did, and I told him that I would buy two pairs.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/30e5b820.opus",
+   "ps": "ˌI fˈɛlt vˈɛɹi sˈɔɹi fɔɹ wˌʌt ˌI dˈɪd , ænd ˌI tˈOld hˌɪm ðæt ˌI wʊd bˈI tˈu pˈɛɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I took these sunglasses home and kept asking myself, \"Did such a young boy need to do it for his self-respect (自尊)?\"",
+   "key": "c14578ef",
+   "text": "I took these sunglasses home and kept asking myself, \"Did such a young boy need to do it for his self-respect?\"",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/c14578ef.opus",
+   "ps": "ˌI tˈʊk ðiz sˈʌnɡlˌæsᵻz hˈOm ænd kˈɛpt ˈæskɪŋ mIsˈɛlf , “ dˈɪd sˈʌʧ ɐ jˈʌŋ bˈY nˈid tə dˈu ɪt fɔɹ hɪz sˌɛlfɹəspˈɛkt ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He could easily take the $20 and left.",
+   "key": "a33ba33e",
+   "text": "He could easily take the $20 and left.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/a33ba33e.opus",
+   "ps": "hˌi kʊd ˈizᵊli tˈAk ðə  twˈɛnti dˈɑləɹz ænd lˈɛft ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But he chose to sell his sunglasses and get the money not because of others' pity.",
+   "key": "be10d018",
+   "text": "But he chose to sell his sunglasses and get the money not because of others' pity.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/be10d018.opus",
+   "ps": "bˌʌt hi ʧˈOz tə sˈɛl hɪz sˈʌnɡlˌæsᵻz ænd ɡɛt ðə mˈʌni nˌɑt bəkˈʌz ʌv ˈʌðəɹz pˈɪTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I will remember this lesson forever.",
+   "key": "3aa33a3a",
+   "text": "I will remember this lesson forever.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/3aa33a3a.opus",
+   "ps": "ˌI wɪl ɹəmˈɛmbəɹ ðɪs lˈɛsən fəɹˈɛvəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The Last Leaf",
+   "key": "e5169f24",
+   "text": "The Last Leaf.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/e5169f24.opus",
+   "ps": "ðə lˈæst lˈif ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It was in autumn.",
+   "key": "7ebae0f0",
+   "text": "It was in autumn.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/7ebae0f0.opus",
+   "ps": "ˌɪt wʌz ɪn ˈɔTəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A woman was ill.",
+   "key": "9a1ff152",
+   "text": "A woman was ill.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/9a1ff152.opus",
+   "ps": "ɐ wˈʊmən wʌz ˈɪl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She stayed in hospital alone.",
+   "key": "c8f2c9af",
+   "text": "She stayed in hospital alone.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/c8f2c9af.opus",
+   "ps": "ʃˌi stˈAd ɪn hˈɑspˌɪTᵊl əlˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She had no daughters or sons.",
+   "key": "b7ca6d36",
+   "text": "She had no daughters or sons.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/b7ca6d36.opus",
+   "ps": "ʃˌi hæd nˈO dˈɔTəɹz ɔɹ sˈʌnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Her husband died ten years ago.",
+   "key": "6a7cb5f7",
+   "text": "Her husband died ten years ago.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/6a7cb5f7.opus",
+   "ps": "hˌɜɹ hˈʌzbᵊnd dˈId tˈɛn jˈɪɹz əɡˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "So nobody took care of her.",
+   "key": "f095b296",
+   "text": "So nobody took care of her.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/f095b296.opus",
+   "ps": "sˌO nˈObˌɑdi tˈʊk kˈɛɹ ʌv hˌɜɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She felt lonely.",
+   "key": "9c1114e5",
+   "text": "She felt lonely.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/9c1114e5.opus",
+   "ps": "ʃˌi fˈɛlt lˈOnli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There was a tree outside her room.",
+   "key": "2f31cdae",
+   "text": "There was a tree outside her room.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/2f31cdae.opus",
+   "ps": "ðˌɛɹ wʌz ɐ tɹˈi ˌWtsˈId hɜɹ ɹˈum ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She saw the leaves fall down.",
+   "key": "52624e40",
+   "text": "She saw the leaves fall down.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/52624e40.opus",
+   "ps": "ʃˌi sˈɔ ðə lˈivz fˈɔl dˌWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Day after day, there were fewer and fewer leaves on the tree.",
+   "key": "3ce87687",
+   "text": "Day after day, there were fewer and fewer leaves on the tree.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/3ce87687.opus",
+   "ps": "dˈA ˈæftəɹ dˈA , ðɛɹ wɜɹ fjˈuəɹ ænd fjˈuəɹ lˈivz ˌɔn ðə tɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The woman was very sad.",
+   "key": "d4c036bd",
+   "text": "The woman was very sad.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/d4c036bd.opus",
+   "ps": "ðə wˈʊmən wʌz vˈɛɹi sˈæd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She didn't want to eat or drink.",
+   "key": "8df61cdb",
+   "text": "She didn't want to eat or drink.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/8df61cdb.opus",
+   "ps": "ʃˌi dˈɪdᵊnt wˈɑnt tʊ ˈit ɔɹ dɹˈɪŋk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She became much worse day by day.",
+   "key": "0b6790b0",
+   "text": "She became much worse day by day.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/0b6790b0.opus",
+   "ps": "ʃˌi bəkˈAm mˈʌʧ wˈɜɹs dˈA bI dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She got a strong feeling of death.",
+   "key": "891889dc",
+   "text": "She got a strong feeling of death.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/891889dc.opus",
+   "ps": "ʃˌi ɡɑt ɐ stɹˈɔŋ fˈilɪŋ ʌv dˈɛθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "One day she said \"When the last leaf falls down, I will die.\"",
+   "key": "b8a6f9ee",
+   "text": "One day she said \"When the last leaf falls down, I will die.\"",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/b8a6f9ee.opus",
+   "ps": "wˈʌn dˈA ʃi sˈɛd “ wˌɛn ðə lˈæst lˈif fˈɔlz dˌWn , ˌI wɪl dˈI . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When an artist heard that, he came up with a good idea.",
+   "key": "31a77b2f",
+   "text": "When an artist heard that, he came up with a good idea.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/31a77b2f.opus",
+   "ps": "wˌɛn ɐn ˈɑɹTɪst hˈɜɹd ðæt , hi kˈAm ˌʌp wɪð ɐ ɡˈʊd Idˈiə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He volunteered to paint a green and yellow leaf and put it in the tree when all yellow leaves fell down on a cold night.",
+   "key": "3147436c",
+   "text": "He volunteered to paint a green and yellow leaf and put it in the tree when all yellow leaves fell down on a cold night.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/3147436c.opus",
+   "ps": "hˌi vˌɑləntˈɪɹd tə pˈAnt ɐ ɡɹˈin ænd jˈɛlO lˈif ænd pˌʊt ɪt ɪn ðə tɹˈi wˌɛn ˈɔl jˈɛlO lˈivz fˈɛl dˌWn ˌɔn ɐ kˈOld nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The next morning, when the woman looked out of the window, she noticed the last leaf was still there.",
+   "key": "a5b664d6",
+   "text": "The next morning, when the woman looked out of the window, she noticed the last leaf was still there.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/a5b664d6.opus",
+   "ps": "ðə nˈɛkst mˈɔɹnɪŋ , wˌɛn ðə wˈʊmən lˈʊkt ˈWt ʌv ðə wˈɪndO , ʃi nˈOTəst ðə lˈæst lˈif wʌz stˈɪl ðˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The woman was so surprised that she decided to live strongly like the leaf.",
+   "key": "372ee312",
+   "text": "The woman was so surprised that she decided to live strongly like the leaf.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/372ee312.opus",
+   "ps": "ðə wˈʊmən wʌz sˌO səɹpɹˈIzd ðæt ʃi dəsˈIdᵻd tə lˈɪv stɹˈɔŋli lˈIk ðə lˈif ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Finally, she gradually (逐渐地) got better.",
+   "key": "3cb71d94",
+   "text": "Finally, she gradually got better.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/3cb71d94.opus",
+   "ps": "fˈInᵊli , ʃi ɡɹˈæʤəwəli ɡɑt bˈɛTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dear Tom,",
+   "key": "a1fdd18f",
+   "text": "Dear Tom.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/a1fdd18f.opus",
+   "ps": "dˈɪɹ tˈɑm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I'm sorry to hear that you're in trouble these days.",
+   "key": "43e76014",
+   "text": "I'm sorry to hear that you're in trouble these days.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/43e76014.opus",
+   "ps": "ˌIm sˈɔɹi tə hˈɪɹ ðæt jʊɹ ɪn tɹˈʌbᵊl ðiz dˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Here is some advice that may help you.",
+   "key": "4db4af61",
+   "text": "Here is some advice that may help you.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/4db4af61.opus",
+   "ps": "hˈɪɹ ɪz sˌʌm ədvˈIs ðæt mˈA hˈɛlp ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "First, you should cut down on screen time and take an active part in sports, such as running or playing basketball.",
+   "key": "c5df416f",
+   "text": "First, you should cut down on screen time and take an active part in sports, such as running or playing basketball.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/c5df416f.opus",
+   "ps": "fˈɜɹst , ju ʃˌʊd kˈʌt dˌWn ˌɔn skɹˈin tˈIm ænd tˈAk ɐn ˈæktɪv pˈɑɹt ɪn spˈɔɹts , sˈʌʧ æz ɹˈʌnɪŋ ɔɹ plˈAɪŋ bˈæskətbˌɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Going to bed early will also help you develop healthy living habits and sleep better.",
+   "key": "04b57b45",
+   "text": "Going to bed early will also help you develop healthy living habits and sleep better.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/04b57b45.opus",
+   "ps": "ɡˈOɪŋ tə bˈɛd ˈɜɹli wɪl ˈɔlsO hˈɛlp ju dəvˈɛləp hˈɛlθi lˈɪvɪŋ hˈæbəts ænd slˈip bˈɛTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Second, why not do more meaningful things to enrich your free time?",
+   "key": "f8b46c82",
+   "text": "Second, why not do more meaningful things to enrich your free time?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/f8b46c82.opus",
+   "ps": "sˈɛkənd , wˌI nˌɑt dˈu mˈɔɹ mˈinɪŋfᵊl θˈɪŋz tʊ ɪnɹˈɪʧ jʊɹ fɹˈi tˈIm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For example, you could volunteer at a library or help clean up the city park, which will make you feel happier and more confident.",
+   "key": "a3fed020",
+   "text": "For example, you could volunteer at a library or help clean up the city park, which will make you feel happier and more confident.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/a3fed020.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , ju kʊd vˌɑləntˈɪɹ æt ɐ lˈIbɹˌɛɹi ɔɹ hˈɛlp klˈin ˌʌp ðə sˈɪTi pˈɑɹk , wˌɪʧ wɪl mˌAk ju fˈil hˈæpiəɹ ænd mˈɔɹ kˈɑnfədᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Finally, try to communicate openly with your parents and teachers about your stress, and share some housework like doing the dishes in your spare time.",
+   "key": "0e932d92",
+   "text": "Finally, try to communicate openly with your parents and teachers about your stress, and share some housework like doing the dishes in your spare time.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/0e932d92.opus",
+   "ps": "fˈInᵊli , tɹˈI tə kəmjˈunəkˌAt ˈOpᵊnli wɪð jʊɹ pˈɛɹᵊnts ænd tˈiʧəɹz əbˈWt jʊɹ stɹˈɛs , ænd ʃˈɛɹ sˌʌm hˈWswˌɜɹk lˈIk dˈuɪŋ ðə dˈɪʃᵻz ɪn jʊɹ spˈɛɹ tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Hope things work out.",
+   "key": "4b700d79",
+   "text": "Hope things work out.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/4b700d79.opus",
+   "ps": "hˈOp θˈɪŋz wˈɜɹk ˈWt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Yours, Li Hua",
+   "key": "6057e532",
+   "text": "Yours, Li Hua.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/6057e532.opus",
+   "ps": "jˈɔɹz , lˈi hwˈɑ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You should take your temperature.",
+   "key": "7a57b5cf",
+   "text": "You should take your temperature.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/7a57b5cf.opus",
+   "ps": "jˌu ʃˌʊd tˈAk jʊɹ tˈɛmpɹəʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Linda, could you please fold your clothes?",
+   "key": "a181d81a",
+   "text": "Linda, could you please fold your clothes?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/a181d81a.opus",
+   "ps": "lˈɪndə , kʊd ju plˈiz fˈOld jʊɹ klˈOðz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Linda, could you fold your clothes?",
+   "key": "2f9e5d9e",
+   "text": "Linda, could you fold your clothes?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/2f9e5d9e.opus",
+   "ps": "lˈɪndə , kʊd ju fˈOld jʊɹ klˈOðz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She was waiting for the bus at the bus stop.",
+   "key": "94544f35",
+   "text": "She was waiting for the bus at the bus stop.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/94544f35.opus",
+   "ps": "ʃˌi wʌz wˈATɪŋ fɔɹ ðə bˈʌs æt ðə bˈʌs stˈɑp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She was waiting for the bus.",
+   "key": "415098fd",
+   "text": "She was waiting for the bus.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/415098fd.opus",
+   "ps": "ʃˌi wʌz wˈATɪŋ fɔɹ ðə bˈʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Amy was waiting for the bus at the bus stop.",
+   "key": "73a467d0",
+   "text": "Amy was waiting for the bus at the bus stop.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/73a467d0.opus",
+   "ps": "ˈAmi wʌz wˈATɪŋ fɔɹ ðə bˈʌs æt ðə bˈʌs stˈɑp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He should write him a letter to say sorry.",
+   "key": "57e76156",
+   "text": "He should write him a letter to say sorry.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/57e76156.opus",
+   "ps": "hˌi ʃˌʊd ɹˈIt hˌɪm ɐ lˈɛTəɹ tə sˈA sˈɔɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He should write him a letter.",
+   "key": "61218731",
+   "text": "He should write him a letter.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/61218731.opus",
+   "ps": "hˌi ʃˌʊd ɹˈIt hˌɪm ɐ lˈɛTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He should write a letter to her and say sorry.",
+   "key": "429d9aa2",
+   "text": "He should write a letter to her and say sorry.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/429d9aa2.opus",
+   "ps": "hˌi ʃˌʊd ɹˈIt ɐ lˈɛTəɹ tə hɜɹ ænd sˈA sˈɔɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He should write a letter to him so that he can say sorry.",
+   "key": "a1be6faa",
+   "text": "He should write a letter to him so that he can say sorry.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/a1be6faa.opus",
+   "ps": "hˌi ʃˌʊd ɹˈIt ɐ lˈɛTəɹ tə hˌɪm sˌO ðæt hi kæn sˈA sˈɔɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They will help to clean up the city parks.",
+   "key": "0ed2568a",
+   "text": "They will help to clean up the city parks.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/0ed2568a.opus",
+   "ps": "ðˌA wɪl hˈɛlp tə klˈin ˌʌp ðə sˈɪTi pˈɑɹks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They will help clean up the city parks.",
+   "key": "8f9d3185",
+   "text": "They will help clean up the city parks.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/8f9d3185.opus",
+   "ps": "ðˌA wɪl hˈɛlp klˈin ˌʌp ðə sˈɪTi pˈɑɹks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They will help to clean up the city park.",
+   "key": "036ed687",
+   "text": "They will help to clean up the city park.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2025/036ed687.opus",
+   "ps": "ðˌA wɪl hˈɛlp tə klˈin ˌʌp ðə sˈɪTi pˈɑɹk ."
+  }
+ ]
+}
