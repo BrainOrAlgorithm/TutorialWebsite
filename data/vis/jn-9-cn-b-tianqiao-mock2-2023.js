@@ -1,0 +1,1 @@
+QCData.vis({"cn9b_tq_m2_23_q5_poster":"<img src=\"assets/exams/cn9b-tq-m2-23/q5_poster.webp\" width=\"800\" height=\"1198\" alt=\"第5(1)题“中国华服日”山东分会场宣传海报：云雾山水背景中央竖排毛笔书法大字“第五届 中国华服日”，右下角印有“山东分会场”与“锦绣华夏·海岱华裳”字样\" loading=\"lazy\" decoding=\"async\">"},{});

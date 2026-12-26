@@ -1,0 +1,1 @@
+QCData.vis({"cn9b_lx_m2_23_q5_table":"<img src=\"assets/exams/cn9b-lx-m2-23/q5_table.webp\" width=\"1539\" height=\"530\" alt=\"第5题汉字甲骨文对照表：左半部分为“朋”字的甲骨文图样及其解说“朋：像两串玉系在同一根绳子上，形成更大的一挂玉串，表达了‘朋’字平等的内涵。”；右半部分为“友”字的甲骨文演变图样及待补充解说栏\" loading=\"lazy\" decoding=\"async\">"},{});
