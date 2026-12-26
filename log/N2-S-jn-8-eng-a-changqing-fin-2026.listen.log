@@ -1,0 +1,14 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1628.22it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 30360.82it/s]
+jn-8-eng-a-changqing-fin-2026: 191 clips, 183 pass at once
+  seed 1: 8 tried, 0 now pass
+  seed 2: 8 tried, 1 now pass
+  seed 3: 7 tried, 0 now pass
+  seed 4: 2 tried, 0 now pass
+  seed 5: 2 tried, 0 now pass
+  seed 6: 2 tried, 0 now pass
+  seed 7: 2 tried, 0 now pass
+  seed 8: 2 tried, 0 now pass
+  seed L0: 2 tried, 1 now pass
+  seed L1: 1 tried, 0 now pass
+LISTEN jn-8-eng-a-changqing-fin-2026: clips 191 first 183 other seed 4 left 0
