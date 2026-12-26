@@ -275,6 +275,11 @@ def speech_text_sentence(en):
     s = re.sub(r"(?<=[a-z]{2})\((?=[A-Za-z0-9]{2})", " (", s)                  # Liu Yuxi(772-842)
     s = re.sub(r"(\d) mins?\b\.?", r"\1 minutes", s)
     s = re.sub(r"\bRd\.(?=\s+[A-Z])", "Road,", s)
+    s = re.sub(r"\bCO[2₂](?![\d₀-₉])", "C O two", s)                              # the formula, not "co two"
+    s = s.replace("Gliese 581g", "Gliese five eighty-one G")                  # a planet, not grams
+    s = re.sub(r"(\d) ins\b\.?(?= )", r"\1 inches.", s)
+    s = re.sub(r"\b((?:[A-Za-z]-){3,}[A-Za-z])\. (?=[A-Z])", r"\1; ", s)      # N-i-c-e-l-y. Q-u-i-c-k-l-y.: a pause between the spelled words
+    s = re.sub(r"\$(\d+);(?= \d)", lambda m: n2w(int(m.group(1))) + " dollars;", s)   # "$3; 6:00 p.m.": or "dollars" moves to the 6
     s = say_abbr(s)
     s = re.sub(r"[（(]([A-Z][A-Za-z]+(?: [A-Z][A-Za-z]+)*)[,，;；]?\s*[" + CJK + r"]+[)）]", r" (\1)", s)   # (BCI脑机接口): keep the English
     s = re.sub(r"\s*[（(][^()（）]*[" + CJK + r"][^()（）]*[)）](?=([A-Za-z0-9])?)", lambda m: " " if m.group(1) else "", s)   # (参与者) glosses
@@ -343,6 +348,7 @@ def speech_text_sentence(en):
     s = re.sub(r"(?<!\.m)([.!?:;])\s*,\s*", r"\1 ", s)
     s = re.sub(r"([ap]\.m\.)\.", r"\1", s)
     s = re.sub(r"(\b[ap]\.m\.|\betc\.)\s+(?=[A-Z])(?!(?:" + "|".join(list(DAYS.values()) + MONTH_NAMES) + r")\b)", r"\1 . ", s)   # sentence break after p.m.
+    s = re.sub(r"(\b[ap]\.m\.)\s+(?=(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day(?: to [A-Z][a-z]+day)?:)", r"\1 . ", s)   # "... 4 p.m. Sunday: 10 a.m. ...": the next line of a timetable
     s = re.sub(r",(\s*,)+", ",", s)
     s = re.sub(r"\s+", " ", s).strip(" ,;")
     s = re.sub(r"(?<=[!?])\.(?=\s|$)", "", re.sub(r"\s*:\.?$", "", s))          # "Tips:" was heard as "tipsa"; "overweight?." from 【…?】

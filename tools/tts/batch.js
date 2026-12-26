@@ -39,6 +39,7 @@ const commit = (T, msg) => { git(['add', '-A'], T); git(['commit', '-q', '-m', m
   ids.forEach((id, k) => { const d = out[k], h = haveS(id); if (!d.sentences.length) none.push(id);
     const miss = d.sentences.filter((x) => !h.has(fnv8(norm(x.en))) && /[A-Za-z]{2}/.test(x.en)); if (miss.length) { S.push([id, miss]); ns += miss.length; papers.add(id); }
     d.words.forEach((w) => { if (!recorded(w)) { const u = w.w + '|' + w.pos; if (!W.has(u)) W.set(u, w); papers.add(id); } }); });
+  if (process.argv.includes('--keys')) return console.log(JSON.stringify(S.flatMap(([id, m]) => m.map((x) => `audio/s/${id}/${fnv8(norm(x.en))}.opus`))));      // 给 collect.js 用
   console.log(`英语卷 ${ids.length} 套；缺录音：${S.length} 套的 ${ns} 句，单词和短语 ${W.size} 个`);
   if (none.length) console.log(`还没有逐句翻译（没有句子可录）：${none.length} 套\n  ${none.join(' ')}`);
   if (!push) return; if (!papers.size) return console.log('没有要录的');

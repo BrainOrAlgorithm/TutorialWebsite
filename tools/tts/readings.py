@@ -47,6 +47,11 @@ SAY = {
     "daxia": "dˌɑʃjˈɑ", "kuaizi": "kwˌIdzˈə", "youxuan": "jˌOʃwˈɛn", "tianmo": "tjˌɛnmˈɔ", "yuanbao": "jwˌɛnbˈW", "quyi": "ʧjˌujˈi", "hanfu": "hˌɑnfˈu", "hongbao": "hˌʊŋbˈW",
     "tangyuan": "tˌɑŋjwˈɛn", "shuai": "ʃwˈI", "guqin": "ɡˌuʧˈin", "zhongshan": "ʤˌʊŋʃˈɑn", "jiaxing": "ʤjˌɑʃˈiŋ", "liaoning": "ljˌWnˈiŋ", "nanning": "nˌɑnnˈiŋ",
     "dianping": "djˌɛnpˈiŋ", "xuelong": "ʃwˌɛlˈʊŋ", "dongfanghong": "dˌʊŋfˌɑŋhˈʊŋ",
+    # names the phoneme check cannot catch (2026-12-26): the wrong sound was made exactly as asked for
+    "beth": "bˈɛθ", "los": "lˌɔs", "angeles": "ˈænʤələs", "siegel": "sˈiɡᵊl", "jerome": "ʤəɹˈOm", "hwang": "hwˈɑŋ", "jama": "ʤˈæmə", "gould": "ɡˈuld", "eileen": "Ilˈin", "coleen": "kɑlˈin", "delphine": "dɛlfˈin", "dutkiewicz": "dˈʌtkəvɪʧ", "balanchine": "bˈælənʧˌin", "biscayne": "bɪskˈAn",
+    "johannes": "jOhˈɑnəs", "karin": "kˈæɹɪn", "kiki": "kˈiki", "kitt": "kˈɪt", "lech": "lˈɛk", "louisa": "luˈizə", "luisa": "luˈisə", "magdalene": "mˈæɡdəlˌin", "martine": "mɑɹtˈin", "macdonald": "məkdˈɑnᵊld", "nicolas": "nˈɪkələs", "palacio": "pəlˈɑsiO", "reif": "ɹˈIf", "schulz": "ʃˈʊlts",
+    "schrager": "ʃɹˈAɡəɹ", "staten": "stˈætᵊn", "takeuchi": "tˌɑkAˈuʧi", "tobin": "tˈObɪn", "triomphe": "tɹiˈɔmf", "suntory": "sˈʌntɔɹi", "wong": "wˈɔŋ", "zara": "zˈɑɹə", "subic": "sˈubɪk", "fallon": "fˈælən", "vinke": "vˈɪŋkə", "muntang": "mˈuntɑŋ", "goenarto": "ɡunˈɑɹtO", "danning": "dˌɑnnˈiŋ",
+    "strangeworlds": "stɹˈAnʤwˌɜɹldz", "busabout": "bˈʌsəbˌWt", "honesly": "ˈɑnəsli", "sabalenka": "sˌæbəlˈɛŋkə", "balestier": "bˌælɪstˈɪɹ", "malee": "mɑlˈi", "xizang": "ʃˌidzˈɑŋ", "st.": "sˌAnt",
 }
 # a single word read on its own: a clear t instead of the quick American one (liter / leader sound the same otherwise)
 ALONE = {"alternate": "ˈɔltəɹnˌAt", "export": "ɪkspˈɔɹt", "coating": "kˈOtɪŋ", "liter": "lˈitəɹ", "putting": "pˈʊttɪŋ", "petal": "pˈɛtᵊl", "seating": "sˈitɪŋ", "thinks": "θˈiŋks",
@@ -56,6 +61,7 @@ DEFAULT = {w: "v" for w in "compress decrease impress invite overcharge recall r
 DEFAULT["excuse"] = "n"
 
 CONTEXT = [
+    ("turn my *ME* TEAM", "mˈi"), ("into a *WE* TEAM", "wˈi"), ("Tang *Jun.*", "ʤjˈun."), ("Excuse me, *Sir.* Could", "sˌɜɹ."),
     ("holiday comes to a *close*", "klˈOz"), ("*close* unneeded browser tabs", "klˈOz"),
     ("species *live* in", "lˈɪv"), ("*live* something lives", "lˈɪv"), ("live something *lives*", "lˈIvz"),
     ("their *content* quality", "kˈɑntɛnt"), ("*contrast* A with", "kəntɹˈæst"), ("group *projects* much more", "pɹˈɑʤˌɛkts"),

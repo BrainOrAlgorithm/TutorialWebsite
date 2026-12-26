@@ -17,7 +17,10 @@ console.log(`这一批 ${rec}\n录完 ${done.length} / ${units.length} 份${fail
 const lf = [...tree.keys()].filter((f) => /^rec\/N\d+-.*\.listen\.json$/.test(f)).sort((a, b) => +a.match(/N(\d+)/)[1] - +b.match(/N(\d+)/)[1]), L = blobs(lf), clips = new Map(), alt = {};      // 同一段录过几批的，以最后一批为准
 for (const f of lf) { const d = JSON.parse(L.get(f)); for (const c of d.clips) clips.set(c.kind === 'w' ? `audio/w/${c.key}.opus` : `audio/s/${d.id}/${c.key}.opus`, c); Object.assign(alt, d.alt); }
 const approved = new Set(JSON.parse(fs.readFileSync(path.join(H, 'approved.json'), 'utf8'))), good = [], left = [];
-for (const [f, c] of clips) (c.ok || approved.has(f) ? good : left).push(f);
+// outdated.json：录好以后朗读规则改过的（原来按错的音标录的）。文本和音标都对得上旧的，就不收，batch.js 会把它们当成没录过，下一批重录
+const OF = path.join(H, 'outdated.json'), old = fs.existsSync(OF) ? JSON.parse(fs.readFileSync(OF, 'utf8')) : {}, stale = (c) => old[c.text] !== undefined && old[c.text] === c.ps.replace(/\s/g, ''); let redo = 0;
+for (const [f, c] of clips) { if (stale(c)) { redo++; continue; } (c.ok || approved.has(f) ? good : left).push(f); }
+if (redo) console.log(`读法已经改过、要在下一批重录的：${redo} 段`);
 global.window = {}; require(path.join(ROOT, 'audio', 'manifest.js')); const Q = window.QC_AUDIO, W = new Set(Q.w.split(' ')), S = new Map(Object.entries(Q.s).map(([k, v]) => [k, new Set(v.split(' '))]));
 const listed = (f) => { const p = f.slice(0, -5).split('/'); return p[1] === 'w' ? W.has(p[2]) : (S.get(p[2]) || new Set()).has(p[3]); };
 const open = left.filter((f) => !listed(f)); console.log(`录好并检查过 ${clips.size} 段：过关 ${good.length}，没过关 ${open.length}`);
@@ -25,6 +28,9 @@ if (open.length) { const t = open.map((f) => { const c = clips.get(f); return [f
   fs.mkdirSync(path.join(ROOT, 'work'), { recursive: true }); fs.writeFileSync(path.join(ROOT, 'work', 'audio-left.txt'), t.join('\n') + '\n'); console.log('没过关的写在 work/audio-left.txt'); }
 if (!take) process.exit(0);
 
+// 录的时候还在、后来英文改掉了的句子不收：试卷里已经没有这一句
+const need = new Set(JSON.parse(cp.execFileSync('node', [path.join(H, 'batch.js'), '--keys'], { encoding: 'utf8', maxBuffer: 1 << 28 }))), used = (f) => f.startsWith('audio/w/') || listed(f) || need.has(f), drop = good.filter((f) => !used(f)).length;
+if (drop) { console.log(`英文已经改掉、不再需要的句子：${drop} 段，不收`); good.splice(0, good.length, ...good.filter(used)); }
 const add = good.filter((f) => !fs.existsSync(path.join(ROOT, f)) && tree.has(f)); let n = 0;
 for (let i = 0; i < add.length; i += 2000) for (const [f, b] of blobs(add.slice(i, i + 2000))) { if (b.length < 300) { console.log('文件太小，不收', f); continue; } fs.mkdirSync(path.dirname(path.join(ROOT, f)), { recursive: true }); fs.writeFileSync(path.join(ROOT, f), b); n++; }
 for (const f of good) { if (!fs.existsSync(path.join(ROOT, f))) continue; const p = f.slice(0, -5).split('/'); if (p[1] === 'w') W.add(p[2]); else { if (!S.has(p[2])) S.set(p[2], new Set()); S.get(p[2]).add(p[3]); } }
