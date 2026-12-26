@@ -1,0 +1,1253 @@
+{
+ "id": "jn-9-eng-b-huaiyin-mock2-2023",
+ "unknown": [
+  "Jerome=ʤˈɛɹOm",
+  "Siegel=sˈiʤᵊl",
+  "café=kæfˈA",
+  "hometown=hˈOmtWn"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Many years ago, Dad worked as a farmhand (农场工人).",
+   "key": "8464c772",
+   "text": "Many years ago, Dad worked as a farmhand.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/8464c772.opus",
+   "ps": "mˈɛni jˈɪɹz əɡˈO , dˈæd wˈɜɹkt æz ɐ fˈɑɹmhˌænd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "At that time, he had a horse.",
+   "key": "66b3d374",
+   "text": "At that time, he had a horse.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/66b3d374.opus",
+   "ps": "ˌæt ðˈæt tˈIm , hi hæd ɐ hˈɔɹs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Every Saturday he rode it to the town after dinner and spent a few hours drinking, chatting, and playing cards with other farmhands in the café.",
+   "key": "796b1562",
+   "text": "Every Saturday he rode it to the town after dinner and spent a few hours drinking, chatting, and playing cards with other farmhands in the café.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/796b1562.opus",
+   "ps": "ˈɛvəɹi sˈæTəɹdˌA hi ɹˈOd ɪt tə ðə tˈWn ˈæftəɹ dˈɪnəɹ ænd spˈɛnt ɐ fjˈu ˈWəɹz dɹˈɪŋkɪŋ , ʧˈæTɪŋ , ænd plˈAɪŋ kˈɑɹdz wɪð ˈʌðəɹ fˈɑɹmhˌændz ɪn ðə kæfˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "On Saturday evenings, the café was crowded because many farmhands were there.",
+   "key": "42bffada",
+   "text": "On Saturday evenings, the café was crowded because many farmhands were there.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/42bffada.opus",
+   "ps": "ˌɔn sˈæTəɹdˌA ˈivnɪŋz , ðə kæfˈA wʌz kɹˈWdᵻd bəkˈʌz mˈɛni fˈɑɹmhˌændz wɜɹ ðˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Before midnight Dad returned home on his horse, quite satisfied with his life.",
+   "key": "c64a2dc5",
+   "text": "Before midnight Dad returned home on his horse, quite satisfied with his life.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/c64a2dc5.opus",
+   "ps": "bəfˈɔɹ mˈɪdnˌIt dˈæd ɹətˈɜɹnd hˈOm ˌɔn hɪz hˈɔɹs , kwˈIt sˈæTəsfˌId wɪð hɪz lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In his words, he never thought of changing his job.",
+   "key": "2f2578a6",
+   "text": "In his words, he never thought of changing his job.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/2f2578a6.opus",
+   "ps": "ɪn hɪz wˈɜɹdz , hi nˈɛvəɹ θˈɔt ʌv ʧˈAnʤɪŋ hɪz ʤˈɑb ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When Dad was 30, he married my mother who was a school teacher.",
+   "key": "390930dc",
+   "text": "When Dad was 30, he married my mother who was a school teacher.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/390930dc.opus",
+   "ps": "wˌɛn dˈæd wʌz θˈɜɹTi , hi mˈɛɹid mI mˈʌðəɹ hˌu wʌz ɐ skˈul tˈiʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In the following spring I came crying into the world.",
+   "key": "811065bb",
+   "text": "In the following spring I came crying into the world.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/811065bb.opus",
+   "ps": "ɪn ðə fˈɑlOɪŋ spɹˈɪŋ ˌI kˈAm kɹˈIɪŋ ˈɪntu ðə wˈɜɹld ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Life became hard, so my mother felt unsatisfied.",
+   "key": "924c8f4e",
+   "text": "Life became hard, so my mother felt unsatisfied.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/924c8f4e.opus",
+   "ps": "lˈIf bəkˈAm hˈɑɹd , sˌO mI mˈʌðəɹ fˈɛlt ˌʌnsˈæTəsfˌId ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She told Dad that they must make a change.",
+   "key": "6fd2bd5a",
+   "text": "She told Dad that they must make a change.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/6fd2bd5a.opus",
+   "ps": "ʃˌi tˈOld dˈæd ðæt ðA mˈʌst mˌAk ɐ ʧˈAnʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My mother had spoken of how some famous persons, especially Thomas Edison who was born in a poor family, fought against fate (命运) and achieved success and fame (名誉).",
+   "key": "f32281c0",
+   "text": "My mother had spoken of how some famous persons, especially Thomas Edison who was born in a poor family, fought against fate and achieved success and fame.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/f32281c0.opus",
+   "ps": "mˌI mˈʌðəɹ hæd spˈOkən ʌv hˌW sˌʌm fˈAməs pˈɜɹsᵊnz , əspˈɛʃəli tˈɑməs ˈɛdəsən hˌu wʌz bˈɔɹn ɪn ɐ pˈʊɹ fˈæmᵊli , fˈɔt əɡˈɛnst fˈAt ænd əʧˈivd səksˈɛs ænd fˈAm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "And she hoped that I would some day become a great leader ruling men or cities and Dad should be a successful businessman.",
+   "key": "f068252b",
+   "text": "And she hoped that I would some day become a great leader ruling men or cities and Dad should be a successful businessman.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/f068252b.opus",
+   "ps": "ˌænd ʃi hˈOpt ðæt ˌI wʊd sˌʌm dˈA bəkˈʌm ɐ ɡɹˈAt lˈidəɹ ɹˈulɪŋ mˈɛn ɔɹ sˈɪTiz ænd dˈæd ʃˌʊd bi ɐ səksˈɛsfᵊl bˈɪznəsmˌæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "So she advised Dad to give up his job as a farmhand, sell his horse and start a small business of his own.",
+   "key": "7c529157",
+   "text": "So she advised Dad to give up his job as a farmhand, sell his horse and start a small business of his own.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/7c529157.opus",
+   "ps": "sˌO ʃi ədvˈIzd dˈæd tə ɡˈɪv ˌʌp hɪz ʤˈɑb æz ɐ fˈɑɹmhˌænd , sˈɛl hɪz hˈɔɹs ænd stˈɑɹt ɐ smˈɔl bˈɪznəs ʌv hɪz ˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "And I went to high school and college.",
+   "key": "4b31e30c",
+   "text": "And I went to high school and college.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/4b31e30c.opus",
+   "ps": "ˌænd ˌI wˈɛnt tə hˈI skˈul ænd kˈɑlɪʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She even sent me abroad for higher education when I graduated from college.",
+   "key": "d07ecf39",
+   "text": "She even sent me abroad for higher education when I graduated from college.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/d07ecf39.opus",
+   "ps": "ʃˌi ˈivən sˈɛnt mˌi əbɹˈɔd fɔɹ hˈIəɹ ˌɛʤəkˈAʃən wˌɛn ˌI ɡɹˈæʤʊˌATᵻd fɹʌm kˈɑlɪʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Under the drive of my mother's hope, Dad and I achieved what we have today.",
+   "key": "763c6fc7",
+   "text": "Under the drive of my mother's hope, Dad and I achieved what we have today.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/763c6fc7.opus",
+   "ps": "ˈʌndəɹ ðə dɹˈIv ʌv mI mˈʌðəɹz hˈOp , dˈæd ænd ˌI əʧˈivd wˌʌt wi hæv tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dad runs a big international company and I am a successful lawyer enjoying great fame in my country, though not a leader as my mother expected.",
+   "key": "9b16be30",
+   "text": "Dad runs a big international company and I am a successful lawyer enjoying great fame in my country, though not a leader as my mother expected.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/9b16be30.opus",
+   "ps": "dˈæd ɹˈʌnz ɐ bˈɪɡ ˌɪntəɹnˈæʃᵊnəl kˈʌmpᵊni ænd ˌI ɐm ɐ səksˈɛsfᵊl lˈYəɹ ɛnʤˈYɪŋ ɡɹˈAt fˈAm ɪn mI kˈʌntɹi , ðˌO nˌɑt ɐ lˈidəɹ æz mI mˈʌðəɹ ɪkspˈɛktᵻd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dad said, without my mother, we wouldn't be what we are today; at least, he would remain a farmhand.",
+   "key": "484ed933",
+   "text": "Dad said, without my mother, we wouldn't be what we are today; at least, he would remain a farmhand.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/484ed933.opus",
+   "ps": "dˈæd sˈɛd , wɪðˈWt mI mˈʌðəɹ , wi wˈʊdᵊnt bi wˌʌt wi ɑɹ tədˈA ; æt lˈist , hi wʊd ɹəmˈAn ɐ fˈɑɹmhˌænd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "So he got a lesson of life—sometimes we really need drive from outside.",
+   "key": "b0edea5e",
+   "text": "So he got a lesson of life, sometimes we really need drive from outside.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/b0edea5e.opus",
+   "ps": "sˌO hi ɡɑt ɐ lˈɛsən ʌv lˈIf , sˈʌmtˌImz wi ɹˈiᵊli nˈid dɹˈIv fɹʌm ˌWtsˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I'm the father of a five-year-old boy.",
+   "key": "1db5a71b",
+   "text": "I'm the father of a five-year-old boy.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/1db5a71b.opus",
+   "ps": "ˌIm ðə fˈɑðəɹ ʌv ɐ fˈIvjˌɪɹˈOld bˈY ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We live in England.",
+   "key": "3a55d37d",
+   "text": "We live in England.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/3a55d37d.opus",
+   "ps": "wˌi lˈɪv ɪn ˈɪŋɡlənd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Daddy, where are you going?\" Dave asks me when I am putting on my running shoes on a cold Sunday morning.",
+   "key": "457f0dce",
+   "text": "\"Daddy, where are you going?\" Dave asks me when I am putting on my running shoes on a cold Sunday morning.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/457f0dce.opus",
+   "ps": "“ dˈædi , wˌɛɹ ɑɹ ju ɡˈOɪŋ ? ” dˈAv ˈæsks mˌi wˌɛn ˌI ɐm pˈʊTɪŋ ˌɔn mI ɹˈʌnɪŋ ʃˈuz ˌɔn ɐ kˈOld sˈʌndˌA mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Go running.\" I say.",
+   "key": "d58efc0e",
+   "text": "\"Go running.\" I say.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/d58efc0e.opus",
+   "ps": "“ ɡˌO ɹˈʌnɪŋ . ” ˌI sˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Why?\" He asks me in surprise.",
+   "key": "8f7f8d2d",
+   "text": "\"Why?\" He asks me in surprise.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/8f7f8d2d.opus",
+   "ps": "“ wˌI ? ” hˌi ˈæsks mˌi ɪn səɹpɹˈIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He is only five but it is a question that I can't easily answer.",
+   "key": "0ab83501",
+   "text": "He is only five but it is a question that I can't easily answer.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/0ab83501.opus",
+   "ps": "hˌi ɪz ˈOnli fˈIv bˌʌt ɪt ɪz ɐ kwˈɛsʧᵊn ðæt ˌI kˈænt ˈizᵊli ˈænsəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I often ask myself, \"Joe, why do you go running?\"",
+   "key": "ade91051",
+   "text": "I often ask myself, \"Joe, why do you go running?\"",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/ade91051.opus",
+   "ps": "ˌI ˈɔfᵊn ˈæsk mIsˈɛlf , “ ʤˈO , wˌI dˈu ju ɡˌO ɹˈʌnɪŋ ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I don't know, but something lets me go.",
+   "key": "632f7674",
+   "text": "I don't know, but something lets me go.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/632f7674.opus",
+   "ps": "ˌI dˈOnt nˈO , bˌʌt sˈʌmθˌɪŋ lˈɛts mˌi ɡˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "So I say to Dave, \"Something lets me go.\"",
+   "key": "4cb64106",
+   "text": "So I say to Dave, \"Something lets me go.\"",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/4cb64106.opus",
+   "ps": "sˌO ˌI sˈA tə dˈAv , “ sˈʌmθˌɪŋ lˈɛts mˌi ɡˌO . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The truth is that just before you run, it's still difficult to explain to someone why you run.",
+   "key": "90cb783f",
+   "text": "The truth is that just before you run, it's still difficult to explain to someone why you run.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/90cb783f.opus",
+   "ps": "ðə tɹˈuθ ɪz ðˈæt ʤˈʌst bəfˈɔɹ ju ɹˈʌn , ɪts stˈɪl dˈɪfəkəlt tʊ ɪksplˈAn tə sˈʌmwˌʌn wˌI ju ɹˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Of course, some people run to lose weight or to be healthy, and these are good reasons.",
+   "key": "a52120e9",
+   "text": "Of course, some people run to lose weight or to be healthy, and these are good reasons.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/a52120e9.opus",
+   "ps": "ˌʌv kˈɔɹs , sˌʌm pˈipᵊl ɹˈʌn tə lˈuz wˈAt ɔɹ tə bi hˈɛlθi , ænd ðiz ɑɹ ɡˈʊd ɹˈizᵊnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Running is difficult. You need to persist (坚持).",
+   "key": "a59d3694",
+   "text": "Running is difficult. You need to persist.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/a59d3694.opus",
+   "ps": "ɹˈʌnɪŋ ɪz dˈɪfəkəlt . jˌu nˈid tə pəɹsˈɪst ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Running is also easy to do. It's cheap and you can do it whenever you want.",
+   "key": "1e693d94",
+   "text": "Running is also easy to do. It's cheap and you can do it whenever you want.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/1e693d94.opus",
+   "ps": "ɹˈʌnɪŋ ɪz ˈɔlsO ˈizi tə dˈu . ˌɪts ʧˈip ænd ju kæn dˈu ɪt wənˈɛvəɹ ju wˈɑnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There are more than two million people running in England at least once a week.",
+   "key": "36351dcf",
+   "text": "There are more than two million people running in England at least once a week.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/36351dcf.opus",
+   "ps": "ðˌɛɹ ɑɹ mˈɔɹ ðən tˈu mˈɪljᵊn pˈipᵊl ɹˈʌnɪŋ ɪn ˈɪŋɡlənd æt lˈist wˈʌns ɐ wˈik ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I'm one of these two million runners.",
+   "key": "257fe3b3",
+   "text": "I'm one of these two million runners.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/257fe3b3.opus",
+   "ps": "ˌIm wˈʌn ʌv ðiz tˈu mˈɪljᵊn ɹˈʌnəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I run five kilometers every morning. I go running not to lose weight or to be healthy.",
+   "key": "e1178fb0",
+   "text": "I run five kilometers every morning. I go running not to lose weight or to be healthy.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/e1178fb0.opus",
+   "ps": "ˌI ɹˈʌn fˈIv kəlˈɑməTəɹz ˈɛvəɹi mˈɔɹnɪŋ . ˌI ɡˌO ɹˈʌnɪŋ nˌɑt tə lˈuz wˈAt ɔɹ tə bi hˈɛlθi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After my busy work, I usually go out to run, and I think it is the most wonderful time in a day.",
+   "key": "0294f54f",
+   "text": "After my busy work, I usually go out to run, and I think it is the most wonderful time in a day.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/0294f54f.opus",
+   "ps": "ˈæftəɹ mI bˈɪzi wˈɜɹk , ˌI jˈuʒəwəli ɡˌO ˈWt tə ɹˈʌn , ænd ˌI θˈɪŋk ɪt ɪz ðə mˈOst wˈʌndəɹfᵊl tˈIm ɪn ɐ dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I love running and I will keep running.",
+   "key": "4ced154f",
+   "text": "I love running and I will keep running.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/4ced154f.opus",
+   "ps": "ˌI lˈʌv ɹˈʌnɪŋ ænd ˌI wɪl kˈip ɹˈʌnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I hope more people love to run every day.",
+   "key": "8ad1c7d3",
+   "text": "I hope more people love to run every day.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/8ad1c7d3.opus",
+   "ps": "ˌI hˈOp mˈɔɹ pˈipᵊl lˈʌv tə ɹˈʌn ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Life is full of surprise as long as you try your best in the face of challenges.",
+   "key": "7e42c02d",
+   "text": "Life is full of surprise as long as you try your best in the face of challenges.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/7e42c02d.opus",
+   "ps": "lˈIf ɪz fˈʊl ʌv səɹpɹˈIz æz lˈɔŋ æz ju tɹˈI jʊɹ bˈɛst ɪn ðə fˈAs ʌv ʧˈælənʤᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I still remember my music teacher Ms. Smith, and her words \"Be a true winner in your own heart\" encourage me to improve myself in many ways.",
+   "key": "746ad6a1",
+   "text": "I still remember my music teacher Ms. Smith, and her words \"Be a true winner in your own heart\" encourage me to improve myself in many ways.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/746ad6a1.opus",
+   "ps": "ˌI stˈɪl ɹəmˈɛmbəɹ mI mjˈuzɪk tˈiʧəɹ mˈɪz smˈɪθ , ænd hɜɹ wˈɜɹdz “ bˌi ɐ tɹˈu wˈɪnəɹ ɪn jʊɹ ˈOn hˈɑɹt ” ɪnkˈɜɹɪʤ mˌi tʊ ɪmpɹˈuv mIsˈɛlf ɪn mˈɛni wˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I used to be a shy boy and I was anxious about taking part in school activities.",
+   "key": "d5904c12",
+   "text": "I used to be a shy boy and I was anxious about taking part in school activities.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/d5904c12.opus",
+   "ps": "ˌI jˈust tə bi ɐ ʃˈI bˈY ænd ˌI wʌz ˈæŋʃəs əbˈWt tˈAkɪŋ pˈɑɹt ɪn skˈul æktˈɪvəTiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Once, to make the performance colorful, I was told to show Chinese kung fu.",
+   "key": "eeb2b7be",
+   "text": "Once, to make the performance colorful, I was told to show Chinese kung fu.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/eeb2b7be.opus",
+   "ps": "wˈʌns , tə mˌAk ðə pəɹfˈɔɹməns kˈʌləɹfᵊl , ˌI wʌz tˈOld tə ʃˈO ʧˌInˈiz kˈʊŋ fˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Though I have learned it since four years ago, I was still worried about it.",
+   "key": "d32a82c8",
+   "text": "Though I have learned it since four years ago, I was still worried about it.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/d32a82c8.opus",
+   "ps": "ðˌO ˌI hæv lˈɜɹnd ɪt sˈɪns fˈɔɹ jˈɪɹz əɡˈO , ˌI wʌz stˈɪl wˈɜɹid əbˈWt ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After all, it was the first time for me to stand on stage (舞台) in front of so many teachers and students.",
+   "key": "cf01e4e8",
+   "text": "After all, it was the first time for me to stand on stage in front of so many teachers and students.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/cf01e4e8.opus",
+   "ps": "ˈæftəɹ ˈɔl , ɪt wʌz ðə fˈɜɹst tˈIm fɔɹ mˌi tə stˈænd ˌɔn stˈAʤ ɪn fɹˈʌnt ʌv sˌO mˈɛni tˈiʧəɹz ænd stˈudᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "At that moment, I worried that others would laugh at me if I couldn't do it perfectly.",
+   "key": "8dc69b8d",
+   "text": "At that moment, I worried that others would laugh at me if I couldn't do it perfectly.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/8dc69b8d.opus",
+   "ps": "ˌæt ðˈæt mˈOmᵊnt , ˌI wˈɜɹid ðæt ˈʌðəɹz wʊd lˈæf æt mˌi ɪf ˌI kˌʊdᵊnt dˈu ɪt pˈɜɹfəktli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "As soon as I stepped on the stage, I found Ms. Smith in the crowds, smiling and nodding to me.",
+   "key": "bcb4d51c",
+   "text": "As soon as I stepped on the stage, I found Ms. Smith in the crowds, smiling and nodding to me.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/bcb4d51c.opus",
+   "ps": "ˌæz sˈun æz ˌI stˈɛpt ˌɔn ðə stˈAʤ , ˌI fˈWnd mˈɪz smˈɪθ ɪn ðə kɹˈWdz , smˈIlɪŋ ænd nˈɑdɪŋ tə mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I became brave and careful.",
+   "key": "fef5329e",
+   "text": "I became brave and careful.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/fef5329e.opus",
+   "ps": "ˌI bəkˈAm bɹˈAv ænd kˈɛɹfᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Before the performance, I took a deep breath to relax myself.",
+   "key": "4d28c51f",
+   "text": "Before the performance, I took a deep breath to relax myself.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/4d28c51f.opus",
+   "ps": "bəfˈɔɹ ðə pəɹfˈɔɹməns , ˌI tˈʊk ɐ dˈip bɹˈɛθ tə ɹəlˈæks mIsˈɛlf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When the music was played, I imagined I was the best. Then I moved every step smoothly.",
+   "key": "3ec5fed4",
+   "text": "When the music was played, I imagined I was the best. Then I moved every step smoothly.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/3ec5fed4.opus",
+   "ps": "wˌɛn ðə mjˈuzɪk wʌz plˈAd , ˌI ɪmˈæʤᵊnd ˌI wʌz ðə bˈɛst . ðˈɛn ˌI mˈuvd ˈɛvəɹi stˈɛp smˈuðli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Hearing the cheers and applause (掌声) from the teachers and students, I knew I made it.",
+   "key": "7ed04edf",
+   "text": "Hearing the cheers and applause from the teachers and students, I knew I made it.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/7ed04edf.opus",
+   "ps": "hˈɪɹɪŋ ðə ʧˈɪɹz ænd əplˈɔz fɹʌm ðə tˈiʧəɹz ænd stˈudᵊnts , ˌI nˈu ˌI mˌAd ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When I finished my show, I ran towards Ms. Smith and gave her a big hug.",
+   "key": "9f149764",
+   "text": "When I finished my show, I ran towards Ms. Smith and gave her a big hug.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/9f149764.opus",
+   "ps": "wˌɛn ˌI fˈɪnəʃt mI ʃˈO , ˌI ɹˈæn tˈɔɹdz mˈɪz smˈɪθ ænd ɡˈAv hɜɹ ɐ bˈɪɡ hˈʌɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It was Ms. Smith that made me realize how strong I could be.",
+   "key": "cf3f45fc",
+   "text": "It was Ms. Smith that made me realize how strong I could be.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/cf3f45fc.opus",
+   "ps": "ˌɪt wʌz mˈɪz smˈɪθ ðæt mˌAd mˌi ɹˈiəlˌIz hˌW stɹˈɔŋ ˌI kʊd bˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The valuable experience did give me a great lesson. It encouraged me to keep challenging myself to be a better man.",
+   "key": "ab48c011",
+   "text": "The valuable experience did give me a great lesson. It encouraged me to keep challenging myself to be a better man.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/ab48c011.opus",
+   "ps": "ðə vˈæljəwəbᵊl ɪkspˈɪɹiəns dˈɪd ɡˈɪv mˌi ɐ ɡɹˈAt lˈɛsən . ˌɪt ɪnkˈɜɹɪʤd mˌi tə kˈip ʧˈælənʤɪŋ mIsˈɛlf tə bi ɐ bˈɛTəɹ mˈæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Once there were four children whose names were Peter, Susan, Edmund and Lucy.",
+   "key": "e9b7e9b4",
+   "text": "Once there were four children whose names were Peter, Susan, Edmund and Lucy.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/e9b7e9b4.opus",
+   "ps": "wˈʌns ðɛɹ wɜɹ fˈɔɹ ʧˈɪldɹᵊn hˌuz nˈAmz wɜɹ pˈiTəɹ , sˈuzən , ˈɛdmənd ænd lˈusi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This story is about something that happened to them when they left London during the war.",
+   "key": "674791f7",
+   "text": "This story is about something that happened to them when they left London during the war.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/674791f7.opus",
+   "ps": "ðˌɪs stˈɔɹi ɪz əbˈWt sˈʌmθˌɪŋ ðæt hˈæpənd tə ðˌɛm wˌɛn ðA lˈɛft lˈʌndən dˈʊɹɪŋ ðə wˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The children were sent to an old man's house in the countryside, ten miles from the nearest railway station and two miles from the nearest post office.",
+   "key": "cebd2b41",
+   "text": "The children were sent to an old man's house in the countryside, ten miles from the nearest railway station and two miles from the nearest post office.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/cebd2b41.opus",
+   "ps": "ðə ʧˈɪldɹᵊn wɜɹ sˈɛnt tə ɐn ˈOld mˈænz hˈWs ɪn ðə kˈʌntɹisˌId , tˈɛn mˈIlz fɹʌm ðə nˈɪɹᵻst ɹˈAlwˌA stˈAʃən ænd tˈu mˈIlz fɹʌm ðə nˈɪɹᵻst pˈOst ˈɔfəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The old man had untidy white hair which grew over most of his face.",
+   "key": "42c4926b",
+   "text": "The old man had untidy white hair which grew over most of his face.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/42c4926b.opus",
+   "ps": "ði ˈOld mˈæn hæd ˌʌntˈIdi wˈIt hˈɛɹ wˌɪʧ ɡɹˈu ˈOvəɹ mˈOst ʌv hɪz fˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "On the first evening, he went out to meet the children.",
+   "key": "74e8ea40",
+   "text": "On the first evening, he went out to meet the children.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/74e8ea40.opus",
+   "ps": "ˌɔn ðə fˈɜɹst ˈivnɪŋ , hi wˈɛnt ˈWt tə mˈit ðə ʧˈɪldɹᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He looked so strange that little Lucy was a bit afraid, but Edmund wanted to laugh and tried to hide it by blowing his nose.",
+   "key": "d308e47a",
+   "text": "He looked so strange that little Lucy was a bit afraid, but Edmund wanted to laugh and tried to hide it by blowing his nose.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/d308e47a.opus",
+   "ps": "hˌi lˈʊkt sˌO stɹˈAnʤ ðæt lˈɪTᵊl lˈusi wʌz ɐ bˈɪt əfɹˈAd , bˌʌt ˈɛdmənd wˈɑntᵻd tə lˈæf ænd tɹˈId tə hˈId ɪt bI blˈOɪŋ hɪz nˈOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After saying goodnight to the old man, they went upstairs.",
+   "key": "54bc9505",
+   "text": "After saying goodnight to the old man, they went upstairs.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/54bc9505.opus",
+   "ps": "ˈæftəɹ sˈAɪŋ ɡˌʊdnˈIt tə ði ˈOld mˈæn , ðA wˈɛnt ˌʌpstˈɛɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The house was so large with all those steps and rows of doors leading into empty rooms.",
+   "key": "b6d34de8",
+   "text": "The house was so large with all those steps and rows of doors leading into empty rooms.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/b6d34de8.opus",
+   "ps": "ðə hˈWs wʌz sˌO lˈɑɹʤ wɪð ˈɔl ðOz stˈɛps ænd ɹˈOz ʌv dˈɔɹz lˈidɪŋ ˈɪntu ˈɛmpti ɹˈumz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The boys went into the girls' room and they argued about the house and the old man.",
+   "key": "c2a1a6d3",
+   "text": "The boys went into the girls' room and they argued about the house and the old man.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/c2a1a6d3.opus",
+   "ps": "ðə bˈYz wˈɛnt ˈɪntu ðə ɡˈɜɹlz ɹˈum ænd ðA ˈɑɹɡjud əbˈWt ðə hˈWs ænd ði ˈOld mˈæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "While they were talking, there came a strange noise.",
+   "key": "dd5fb01c",
+   "text": "While they were talking, there came a strange noise.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/dd5fb01c.opus",
+   "ps": "wˌIl ðA wɜɹ tˈɔkɪŋ , ðɛɹ kˈAm ɐ stɹˈAnʤ nˈYz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The noise and the thought of the large house made Lucy feel even more scared.",
+   "key": "5d5b5729",
+   "text": "The noise and the thought of the large house made Lucy feel even more scared.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/5d5b5729.opus",
+   "ps": "ðə nˈYz ænd ðə θˈɔt ʌv ðə lˈɑɹʤ hˈWs mˌAd lˈusi fˈil ˈivən mˈɔɹ skˈɛɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"It's an owl (猫头鹰),\" said Peter. \"This is a wonderful place for birds.",
+   "key": "496f748f",
+   "text": "\"It's an owl,\" said Peter. \"This is a wonderful place for birds.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/496f748f.opus",
+   "ps": "“ ˌɪts ɐn ˈWl , ” sˈɛd pˈiTəɹ . “ ðˌɪs ɪz ɐ wˈʌndəɹfᵊl plˈAs fɔɹ bˈɜɹdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Let's go and explore (探险) tomorrow. You might find anything in a place like this.",
+   "key": "3f1197da",
+   "text": "Let's go and explore tomorrow. You might find anything in a place like this.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/3f1197da.opus",
+   "ps": "lˈɛts ɡˌO ænd ɪksplˈɔɹ təmˈɑɹO . jˌu mˌIt fˈInd ˈɛniθˌɪŋ ɪn ɐ plˈAs lˈIk ðˈɪs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Did you see those mountains and woods as we came along?\"",
+   "key": "eade4d36",
+   "text": "Did you see those mountains and woods as we came along?\"",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/eade4d36.opus",
+   "ps": "dˈɪd ju sˈi ðOz mˈWntᵊnz ænd wˈʊdz æz wi kˈAm əlˈɔŋ ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But the next morning, there was a rain falling, so heavy that you could see neither the mountains nor the woods.",
+   "key": "f2357424",
+   "text": "But the next morning, there was a rain falling, so heavy that you could see neither the mountains nor the woods.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/f2357424.opus",
+   "ps": "bˌʌt ðə nˈɛkst mˈɔɹnɪŋ , ðɛɹ wʌz ɐ ɹˈAn fˈɔlɪŋ , sˌO hˈɛvi ðæt ju kʊd sˈi nˈiðəɹ ðə mˈWntᵊnz nˈɔɹ ðə wˈʊdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After breakfast, they were upstairs in the room. Edmund started complaining (抱怨) about the weather. Susan suggested reading books in the room.",
+   "key": "bff62be2",
+   "text": "After breakfast, they were upstairs in the room. Edmund started complaining about the weather. Susan suggested reading books in the room.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/bff62be2.opus",
+   "ps": "ˈæftəɹ bɹˈɛkfəst , ðA wɜɹ ˌʌpstˈɛɹz ɪn ðə ɹˈum . ˈɛdmənd stˈɑɹTᵻd kəmplˈAnɪŋ əbˈWt ðə wˈɛðəɹ . sˈuzən səɡʤˈɛstᵻd ɹˈidɪŋ bˈʊks ɪn ðə ɹˈum ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Not for me,\" said Peter. \"I'm going to explore in the house.\"",
+   "key": "43525c8d",
+   "text": "\"Not for me,\" said Peter. \"I'm going to explore in the house.\"",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/43525c8d.opus",
+   "ps": "“ nˌɑt fɔɹ mˌi , ” sˈɛd pˈiTəɹ . “ ˌIm ɡˈOɪŋ tʊ ɪksplˈɔɹ ɪn ðə hˈWs . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Everyone agreed to this and that was how the adventures (冒险) began.",
+   "key": "72a56bd8",
+   "text": "Everyone agreed to this and that was how the adventures began.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/72a56bd8.opus",
+   "ps": "ˈɛvɹiwən əɡɹˈid tə ðɪs ænd ðˈæt wʌz hˌW ði ədvˈɛnʧəɹz bəɡˈæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Many of us have this experience: we lie down in a bed, not our own, maybe at a friend's house or in a hotel room, and find it difficult or impossible to fall asleep.",
+   "key": "ef25c660",
+   "text": "Many of us have this experience: we lie down in a bed, not our own, maybe at a friend's house or in a hotel room, and find it difficult or impossible to fall asleep.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/ef25c660.opus",
+   "ps": "mˈɛni ʌv ˌʌs hæv ðɪs ɪkspˈɪɹiəns : wi lˈI dˌWn ɪn ɐ bˈɛd , nˌɑt ˌWəɹ ˈOn , mˈAbi æt ɐ fɹˈɛndz hˈWs ɔɹ ɪn ɐ hOtˈɛl ɹˈum , ænd fˈInd ɪt dˈɪfəkəlt ɔɹ ɪmpˈɑsəbᵊl tə fˈɔl əslˈip ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Is it because the bed is uncomfortable?",
+   "key": "5eeabfec",
+   "text": "Is it because the bed is uncomfortable?",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/5eeabfec.opus",
+   "ps": "ˌɪz ɪt bəkˈʌz ðə bˈɛd ɪz ˌʌnkˈʌmfəɹTəbᵊl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Maybe, but perhaps there can be other reasons.",
+   "key": "b2663c8f",
+   "text": "Maybe, but perhaps there can be other reasons.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/b2663c8f.opus",
+   "ps": "mˈAbi , bˌʌt pəɹhˈæps ðɛɹ kæn bi ˈʌðəɹ ɹˈizᵊnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "According to a new study in Current Biology, an important reason is what the scientists call \"first night effect (效应)\".",
+   "key": "5a271e5a",
+   "text": "According to a new study in Current Biology, an important reason is what the scientists call \"first night effect\".",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/5a271e5a.opus",
+   "ps": "əkˈɔɹdɪŋ tə ɐ nˈu stˈʌdi ɪn kˈɜɹənt bIˈɑləʤi , ɐn ɪmpˈɔɹtᵊnt ɹˈizᵊn ɪz wˌʌt ðə sˈIəntɪsts kˈɔl “ fˈɜɹst nˈIt əfˈɛkt ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They believe that it is because one side of the brains is more active. It forces us to stay awake on the first night in a new environment.",
+   "key": "4d840bf1",
+   "text": "They believe that it is because one side of the brains is more active. It forces us to stay awake on the first night in a new environment.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/4d840bf1.opus",
+   "ps": "ðˌA bəlˈiv ðæt ɪt ɪz bəkˈʌz wˈʌn sˈId ʌv ðə bɹˈAnz ɪz mˈɔɹ ˈæktɪv . ˌɪt fˈɔɹsᵻz ˌʌs tə stˈA əwˈAk ˌɔn ðə fˈɜɹst nˈIt ɪn ɐ nˈu ənvˈIɹənmᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The effect acts as a \"night watch\" to protect us from potential (潜在的) danger.",
+   "key": "373e9b05",
+   "text": "The effect acts as a \"night watch\" to protect us from potential danger.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/373e9b05.opus",
+   "ps": "ði əfˈɛkt ˈækts æz ɐ “ nˈIt wˈɑʧ ” tə pɹətˈɛkt ˌʌs fɹʌm pətˈɛnʧᵊl dˈAnʤəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For the study, 35 young volunteers were asked to sleep in a sleep lab for several days. At the same time, researchers watched their brain activities.",
+   "key": "347304e7",
+   "text": "For the study, 35 young volunteers were asked to sleep in a sleep lab for several days. At the same time, researchers watched their brain activities.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/347304e7.opus",
+   "ps": "fˌɔɹ ðə stˈʌdi , θˈɜɹTi fˈIv jˈʌŋ vˌɑləntˈɪɹz wɜɹ ˈæskt tə slˈip ɪn ɐ slˈip lˈæb fɔɹ sˈɛvəɹəl dˈAz . ˌæt ðə sˈAm tˈIm , ɹəsˈɜɹʧəɹz wˈɑʧt ðɛɹ bɹˈAn æktˈɪvəTiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "According to the researchers, on their first night, the left brains were more active than the right brains and people had a hard time sleeping.",
+   "key": "92e9b4ca",
+   "text": "According to the researchers, on their first night, the left brains were more active than the right brains and people had a hard time sleeping.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/92e9b4ca.opus",
+   "ps": "əkˈɔɹdɪŋ tə ðə ɹəsˈɜɹʧəɹz , ˌɔn ðɛɹ fˈɜɹst nˈIt , ðə lˈɛft bɹˈAnz wɜɹ mˈɔɹ ˈæktɪv ðən ðə ɹˈIt bɹˈAnz ænd pˈipᵊl hæd ɐ hˈɑɹd tˈIm slˈipɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, left-brain activity reduced (减少) as days went by, falling even to the point of complete peace.",
+   "key": "233e663f",
+   "text": "However, left-brain activity reduced as days went by, falling even to the point of complete peace.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/233e663f.opus",
+   "ps": "hWˈɛvəɹ , lˌɛftbɹˈAn æktˈɪvəTi ɹədˈust æz dˈAz wˈɛnt bˈI , fˈɔlɪŋ ˈivən tə ðə pˈYnt ʌv kəmplˈit pˈis ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In this process, the volunteers got an increasingly better sleep experience.",
+   "key": "409b2649",
+   "text": "In this process, the volunteers got an increasingly better sleep experience.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/409b2649.opus",
+   "ps": "ɪn ðɪs pɹˈɑsˌɛs , ðə vˌɑləntˈɪɹz ɡɑt ɐn ɪnkɹˈisɪŋli bˈɛTəɹ slˈip ɪkspˈɪɹiəns ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"At some level, the brain is continuing to analyze things, even though you can't realize it,\" US professor Jerome Siegel told Smith Sonian Magazine, \"If something unusual happens—if a door opens or you hear a key in a lock—you can be alert (警觉的).\"",
+   "key": "9824a7b5",
+   "text": "\"At some level, the brain is continuing to analyze things, even though you can't realize it,\" US professor Jerome Siegel told Smith Sonian Magazine, \"If something unusual happens, if a door opens or you hear a key in a lock, you can be alert.\"",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/9824a7b5.opus",
+   "ps": "“ ˌæt sˌʌm lˈɛvᵊl , ðə bɹˈAn ɪz kəntˈɪnjuɪŋ tʊ ˈænᵊlˌIz θˈɪŋz , ˈivən ðˌO ju kˈænt ɹˈiəlˌIz ɪt , ” jˌuˈɛs pɹəfˈɛsəɹ ʤˈɛɹOm sˈiʤᵊl tˈOld smˈɪθ sˈOniən mˈæɡəzˌin , “ ˌɪf sˈʌmθˌɪŋ ˌʌnjˈuʒəwəl hˈæpənz , ɪf ɐ dˈɔɹ ˈOpᵊnz ɔɹ ju hˈɪɹ ɐ kˈi ɪn ɐ lˈɑk , ju kæn bi əlˈɜɹt . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It works to protect us in a dangerous environment.",
+   "key": "ed5d65fd",
+   "text": "It works to protect us in a dangerous environment.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/ed5d65fd.opus",
+   "ps": "ˌɪt wˈɜɹks tə pɹətˈɛkt ˌʌs ɪn ɐ dˈAnʤəɹəs ənvˈIɹənmᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "More surprisingly, this is similar to the way some animals sleep. Whales, dolphins, and many birds can sleep with half of their brain while the other half stays awake, with its one eye staying open.",
+   "key": "5269511d",
+   "text": "More surprisingly, this is similar to the way some animals sleep. Whales, dolphins, and many birds can sleep with half of their brain while the other half stays awake, with its one eye staying open.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/5269511d.opus",
+   "ps": "mˈɔɹ səɹpɹˈIzɪŋli , ðɪs ɪz sˈɪmᵊləɹ tə ðə wˈA sˌʌm ˈænəmᵊlz slˈip . wˈAlz , dˈɑlfənz , ænd mˈɛni bˈɜɹdz kæn slˈip wɪð hˈæf ʌv ðɛɹ bɹˈAn wˌIl ði ˈʌðəɹ hˈæf stˈAz əwˈAk , wɪð ɪts wˈʌn ˈI stˈAɪŋ ˈOpᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If you have ever had what you think is \"first night effect\", researchers suggest that you bring your own pillow (枕头) or sleep in a room similar to your bedroom next time you sleep away from home.",
+   "key": "2b1e82cd",
+   "text": "If you have ever had what you think is \"first night effect\", researchers suggest that you bring your own pillow or sleep in a room similar to your bedroom next time you sleep away from home.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/2b1e82cd.opus",
+   "ps": "ˌɪf ju hæv ˈɛvəɹ hæd wˌʌt ju θˈɪŋk ɪz “ fˈɜɹst nˈIt əfˈɛkt “ , ɹəsˈɜɹʧəɹz səɡʤˈɛst ðæt ju bɹˈɪŋ jʊɹ ˈOn pˈɪlO ɔɹ slˈip ɪn ɐ ɹˈum sˈɪmᵊləɹ tə jʊɹ bˈɛdɹˌum nˈɛkst tˈIm ju slˈip əwˈA fɹʌm hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Yuzuru Hanyu is a famous Japanese figure skater (花样滑冰运动员).",
+   "key": "a853b05b",
+   "text": "Yuzuru Hanyu is a famous Japanese figure skater.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/a853b05b.opus",
+   "ps": "jˈuzuɹˌu hˌɑnjˈu ɪz ɐ fˈAməs ʤˌæpənˈiz fˈɪɡjəɹ skˈATəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He was born in Japan in 1994 and is talented in skating.",
+   "key": "b82d6cdd",
+   "text": "He was born in Japan in 1994 and is talented in skating.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/b82d6cdd.opus",
+   "ps": "hˌi wʌz bˈɔɹn ɪn ʤəpˈæn ɪn nˌIntˈin nˈInti fˈɔɹ ænd ɪz tˈæləntᵻd ɪn skˈATɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "To stay healthy, his parents asked him to skate with his sister at the age of four.",
+   "key": "b146befe",
+   "text": "To stay healthy, his parents asked him to skate with his sister at the age of four.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/b146befe.opus",
+   "ps": "tə stˈA hˈɛlθi , hɪz pˈɛɹᵊnts ˈæskt hˌɪm tə skˈAt wɪð hɪz sˈɪstəɹ æt ði ˈAʤ ʌv fˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When he was eleven, Hanyu told others that his dream was to win an Olympic gold medal.",
+   "key": "09cecfae",
+   "text": "When he was eleven, Hanyu told others that his dream was to win an Olympic gold medal.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/09cecfae.opus",
+   "ps": "wˌɛn hi wʌz əlˈɛvᵊn , hˌɑnjˈu tˈOld ˈʌðəɹz ðæt hɪz dɹˈim wʌz tə wˈɪn ɐn əlˈɪmpɪk ɡˈOld mˈɛdᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In order to make his dream come true, he made great efforts.",
+   "key": "405e9520",
+   "text": "In order to make his dream come true, he made great efforts.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/405e9520.opus",
+   "ps": "ɪn ˈɔɹdəɹ tə mˌAk hɪz dɹˈim kˈʌm tɹˈu , hi mˌAd ɡɹˈAt ˈɛfəɹts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In 2011, a big earthquake happened in his hometown and the local rink (溜冰场) was destroyed. But that didn't stop him from practicing skating.",
+   "key": "ab005c2c",
+   "text": "In 2011, a big earthquake happened in his hometown and the local rink was destroyed. But that didn't stop him from practicing skating.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/ab005c2c.opus",
+   "ps": "ɪn twˈɛnti əlˈɛvᵊn , ɐ bˈɪɡ ˈɜɹθkwˌAk hˈæpənd ɪn hɪz hˈOmtWn ænd ðə lˈOkəl ɹˈɪŋk wʌz dəstɹˈYd . bˌʌt ðˈæt dˈɪdᵊnt stˈɑp hˌɪm fɹʌm pɹˈæktəsɪŋ skˈATɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He took every practice seriously and at the 2014 Sochi Winter Olympics, he got the first Olympic gold medal for Japan in the men's Figure Skating. He was the second youngest male figure skater to become the Olympic winner.",
+   "key": "76c3a0b8",
+   "text": "He took every practice seriously and at the 2014 Sochi Winter Olympics, he got the first Olympic gold medal for Japan in the men's Figure Skating. He was the second youngest male figure skater to become the Olympic winner.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/76c3a0b8.opus",
+   "ps": "hˌi tˈʊk ˈɛvəɹi pɹˈæktəs sˈɪɹiəsli ænd æt ðə twˈɛnti fˌɔɹtˈin sˈOʧi wˈɪntəɹ əlˈɪmpɪks , hi ɡɑt ðə fˈɜɹst əlˈɪmpɪk ɡˈOld mˈɛdᵊl fɔɹ ʤəpˈæn ɪn ðə mˈɛnz fˈɪɡjəɹ skˈATɪŋ . hˌi wʌz ðə sˈɛkənd jˈʌŋɡᵻst mˈAl fˈɪɡjəɹ skˈATəɹ tə bəkˈʌm ði əlˈɪmpɪk wˈɪnəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He has millions of fans in his country. They are hoping to see more wonderful performances from him in the future.",
+   "key": "3ce4301f",
+   "text": "He has millions of fans in his country. They are hoping to see more wonderful performances from him in the future.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/3ce4301f.opus",
+   "ps": "hˌi hæz mˈɪljənz ʌv fˈænz ɪn hɪz kˈʌntɹi . ðˌA ɑɹ hˈOpɪŋ tə sˈi mˈɔɹ wˈʌndəɹfᵊl pəɹfˈɔɹmənsᵻz fɹʌm hˌɪm ɪn ðə fjˈuʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"I often tell myself to try my best,\" said Hanyu. \"I really love to skate and I want to skate for everyone in the world, although sometimes I am so tired.",
+   "key": "a5904850",
+   "text": "\"I often tell myself to try my best,\" said Hanyu. \"I really love to skate and I want to skate for everyone in the world, although sometimes I am so tired.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/a5904850.opus",
+   "ps": "“ ˌI ˈɔfᵊn tˈɛl mIsˈɛlf tə tɹˈI mI bˈɛst , ” sˈɛd hˌɑnjˈu . “ ˌI ɹˈiᵊli lˈʌv tə skˈAt ænd ˌI wˈɑnt tə skˈAt fɔɹ ˈɛvɹiwən ɪn ðə wˈɜɹld , ɔlðˈO sˈʌmtˌImz ˌI ɐm sˌO tˈIəɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I have got a lot of support from many people, and that encourages me.\"",
+   "key": "1bbf5086",
+   "text": "I have got a lot of support from many people, and that encourages me.\"",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/1bbf5086.opus",
+   "ps": "ˌI hæv ɡɑt ɐ lˈɑt ʌv səpˈɔɹt fɹʌm mˈɛni pˈipᵊl , ænd ðˈæt ɪnkˈɜɹɪʤᵻz mˌi . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A true great skater would not just play well in one game, but keep playing well.",
+   "key": "3bbd041e",
+   "text": "A true great skater would not just play well in one game, but keep playing well.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/3bbd041e.opus",
+   "ps": "ɐ tɹˈu ɡɹˈAt skˈATəɹ wʊd nˌɑt ʤˈʌst plˈA wˈɛl ɪn wˈʌn ɡˈAm , bˌʌt kˈip plˈAɪŋ wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After getting gold medals in 2014 and 2018, Hanyu has been seen by many people as the best figure skater in history. Because of this, people call him the \"Ice Prince\".",
+   "key": "48931773",
+   "text": "After getting gold medals in 2014 and 2018, Hanyu has been seen by many people as the best figure skater in history. Because of this, people call him the \"Ice Prince\".",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/48931773.opus",
+   "ps": "ˈæftəɹ ɡˈɛTɪŋ ɡˈOld mˈɛdᵊlz ɪn twˈɛnti fˌɔɹtˈin ænd twˈɛnti ˌAtˈin , hˌɑnjˈu hæz bɪn sˈin bI mˈɛni pˈipᵊl æz ðə bˈɛst fˈɪɡjəɹ skˈATəɹ ɪn hˈɪstəɹi . bəkˈʌz ʌv ðˈɪs , pˈipᵊl kˈɔl hˌɪm ði “ ˈIs pɹˈɪns ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Trust has been seen as the basis (基础) of any relationship, including friendship.",
+   "key": "e4b28988",
+   "text": "Trust has been seen as the basis of any relationship, including friendship.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/e4b28988.opus",
+   "ps": "tɹˈʌst hæz bɪn sˈin æz ðə bˈAsɪs ʌv ˈɛni ɹəlˈAʃənʃˌɪp , ɪnklˈudɪŋ fɹˈɛndʃˌɪp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "No relationship can last long without trust.",
+   "key": "e1e0b42c",
+   "text": "No relationship can last long without trust.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/e1e0b42c.opus",
+   "ps": "nˈO ɹəlˈAʃənʃˌɪp kæn lˈæst lˈɔŋ wɪðˈWt tɹˈʌst ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But winning trust is not easy as we imagine.",
+   "key": "bf7c1417",
+   "text": "But winning trust is not easy as we imagine.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/bf7c1417.opus",
+   "ps": "bˌʌt wˈɪnɪŋ tɹˈʌst ɪz nˌɑt ˈizi æz wi ɪmˈæʤən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Sometimes, it takes years, even a whole life to make it.",
+   "key": "d17d2cb8",
+   "text": "Sometimes, it takes years, even a whole life to make it.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/d17d2cb8.opus",
+   "ps": "sˈʌmtˌImz , ɪt tˈAks jˈɪɹz , ˈivən ɐ hˈOl lˈIf tə mˌAk ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We certainly know who are the people we trust. However, how do we know if others trust us?",
+   "key": "18cfd0d6",
+   "text": "We certainly know who are the people we trust. However, how do we know if others trust us?",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/18cfd0d6.opus",
+   "ps": "wˌi sˈɜɹtᵊnli nˈO hˌu ɑɹ ðə pˈipᵊl wi tɹˈʌst . hWˈɛvəɹ , hˌW dˈu wi nˈO ɪf ˈʌðəɹz tɹˈʌst ˌʌs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Who would you like to share your secrets with?",
+   "key": "cc69dd95",
+   "text": "Who would you like to share your secrets with?",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/cc69dd95.opus",
+   "ps": "hˌu wʊd ju lˈIk tə ʃˈɛɹ jʊɹ sˈikɹəts wɪð ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You may first like to talk to the friends you trust most.",
+   "key": "530cba30",
+   "text": "You may first like to talk to the friends you trust most.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/530cba30.opus",
+   "ps": "jˌu mˈA fˈɜɹst lˈIk tə tˈɔk tə ðə fɹˈɛndz ju tɹˈʌst mˈOst ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It is the same with your friends.",
+   "key": "c0b44d4d",
+   "text": "It is the same with your friends.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/c0b44d4d.opus",
+   "ps": "ˌɪt ɪz ðə sˈAm wɪð jʊɹ fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Who do you ask for advice when you need it the most?",
+   "key": "c8bfba00",
+   "text": "Who do you ask for advice when you need it the most?",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/c8bfba00.opus",
+   "ps": "hˌu dˈu ju ˈæsk fɔɹ ədvˈIs wˌɛn ju nˈid ɪt ðə mˈOst ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Either your parents or your friends may first come into your mind.",
+   "key": "44f71c47",
+   "text": "Either your parents or your friends may first come into your mind.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/44f71c47.opus",
+   "ps": "ˈiðəɹ jʊɹ pˈɛɹᵊnts ɔɹ jʊɹ fɹˈɛndz mˈA fˈɜɹst kˈʌm ˈɪntu jʊɹ mˈInd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You only ask for advice from the people you really trust. You know they will never pass on a wrong suggestion.",
+   "key": "6b015720",
+   "text": "You only ask for advice from the people you really trust. You know they will never pass on a wrong suggestion.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/6b015720.opus",
+   "ps": "jˌu ˈOnli ˈæsk fɔɹ ədvˈIs fɹʌm ðə pˈipᵊl ju ɹˈiᵊli tɹˈʌst . jˌu nˈO ðA wɪl nˈɛvəɹ pˈæs ˌɔn ɐ ɹˈɔŋ səʤˈɛsʧən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "And so do they. The friends who trust you will go to you for help in the important decisions of their life.",
+   "key": "97ab3692",
+   "text": "And so do they. The friends who trust you will go to you for help in the important decisions of their life.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/97ab3692.opus",
+   "ps": "ˌænd sˌO dˈu ðA . ðə fɹˈɛndz hˌu tɹˈʌst ju wɪl ɡˌO tə ju fɔɹ hˈɛlp ɪn ði ɪmpˈɔɹtᵊnt dəsˈɪʒᵊnz ʌv ðɛɹ lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Different ideas and discussions are a part of every relationship, and this is also true for friendship.",
+   "key": "c5d8702f",
+   "text": "Different ideas and discussions are a part of every relationship, and this is also true for friendship.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/c5d8702f.opus",
+   "ps": "dˈɪfəɹənt Idˈiəz ænd dəskˈʌʃənz ɑɹ ɐ pˈɑɹt ʌv ˈɛvəɹi ɹəlˈAʃənʃˌɪp , ænd ðɪs ɪz ˈɔlsO tɹˈu fɔɹ fɹˈɛndʃˌɪp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Actually, two people can't always have the same opinions on a situation and they may share different suggestions.",
+   "key": "9247d070",
+   "text": "Actually, two people can't always have the same opinions on a situation and they may share different suggestions.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/9247d070.opus",
+   "ps": "ˈækʧəwəli , tˈu pˈipᵊl kˈænt ˈɔlwˌAz hæv ðə sˈAm əpˈɪnjᵊnz ˌɔn ɐ sˌɪʧəwˈAʃən ænd ðA mˈA ʃˈɛɹ dˈɪfəɹənt səʤˈɛsʧənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Sometimes some people find it hard to forgive (原谅) and forget. But for your true friends, there is no difficulty in it. It is because they trust you and believe that you will never cause any pain to them on purpose (故意地).",
+   "key": "fdb9404b",
+   "text": "Sometimes some people find it hard to forgive and forget. But for your true friends, there is no difficulty in it. It is because they trust you and believe that you will never cause any pain to them on purpose.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/fdb9404b.opus",
+   "ps": "sˈʌmtˌImz sˌʌm pˈipᵊl fˈInd ɪt hˈɑɹd tə fəɹɡˈɪv ænd fəɹɡˈɛt . bˌʌt fɔɹ jʊɹ tɹˈu fɹˈɛndz , ðɛɹ ɪz nˈO dˈɪfəkəlti ɪn ɪt . ˌɪt ɪz bəkˈʌz ðA tɹˈʌst ju ænd bəlˈiv ðæt ju wɪl nˈɛvəɹ kˈɔz ˈɛni pˈAn tə ðˌɛm ˌɔn pˈɜɹpəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There are times in life when you find yourself a lonely soldier.",
+   "key": "495888ab",
+   "text": "There are times in life when you find yourself a lonely soldier.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/495888ab.opus",
+   "ps": "ðˌɛɹ ɑɹ tˈImz ɪn lˈIf wˌɛn ju fˈInd jəɹsˈɛlf ɐ lˈOnli sˈOlʤəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, if you have true friends, you will never be alone in any trouble.",
+   "key": "7d49d5f5",
+   "text": "However, if you have true friends, you will never be alone in any trouble.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/7d49d5f5.opus",
+   "ps": "hWˈɛvəɹ , ɪf ju hæv tɹˈu fɹˈɛndz , ju wɪl nˈɛvəɹ bi əlˈOn ɪn ˈɛni tɹˈʌbᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Your friends will never let you down and will strongly stand for you when you need encouragement.",
+   "key": "ac444054",
+   "text": "Your friends will never let you down and will strongly stand for you when you need encouragement.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/ac444054.opus",
+   "ps": "jˌʊɹ fɹˈɛndz wɪl nˈɛvəɹ lˈɛt ju dˌWn ænd wɪl stɹˈɔŋli stˈænd fɔɹ ju wˌɛn ju nˈid ɪnkˈɜɹɪʤmᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If they side with you when you need them the most, you can know that they trust you.",
+   "key": "c55938cb",
+   "text": "If they side with you when you need them the most, you can know that they trust you.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/c55938cb.opus",
+   "ps": "ˌɪf ðA sˈId wɪð ju wˌɛn ju nˈid ðˌɛm ðə mˈOst , ju kæn nˈO ðæt ðA tɹˈʌst ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Ladies and gentlemen, it's my pleasure to talk about the culture in my hometown today.",
+   "key": "2504c37b",
+   "text": "Ladies and gentlemen, it's my pleasure to talk about the culture in my hometown today.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/2504c37b.opus",
+   "ps": "lˈAdiz ænd ʤˈɛntəlmɛn , ɪts mI plˈɛʒəɹ tə tˈɔk əbˈWt ðə kˈʌlʧəɹ ɪn mI hˈOmtWn tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My hometown is Jinan, a beautiful city famous as the \"City of Springs\" with a long history and rich culture.",
+   "key": "cb7e0875",
+   "text": "My hometown is Jinan, a beautiful city famous as the \"City of Springs\" with a long history and rich culture.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/cb7e0875.opus",
+   "ps": "mˌI hˈOmtWn ɪz ʤˌinˈɑn , ɐ bjˈuTəfəl sˈɪTi fˈAməs æz ðə “ sˈɪTi ʌv spɹˈɪŋz ” wɪð ɐ lˈɔŋ hˈɪstəɹi ænd ɹˈɪʧ kˈʌlʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Among all its traditions, two impress me most.",
+   "key": "9d99048f",
+   "text": "Among all its traditions, two impress me most.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/9d99048f.opus",
+   "ps": "əmˈʌŋ ˈɔl ɪts tɹədˈɪʃənz , tˈu ɪmpɹˈɛs mˌi mˈOst ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "First, Jinan is well-known for its natural springs, especially Baotu Spring. Last autumn, I visited it with my parents and watched clear spring water bubbling up.",
+   "key": "7781321b",
+   "text": "First, Jinan is well-known for its natural springs, especially Baotu Spring. Last autumn, I visited it with my parents and watched clear spring water bubbling up.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/7781321b.opus",
+   "ps": "fˈɜɹst , ʤˌinˈɑn ɪz wˌɛlnˈOn fɔɹ ɪts nˈæʧəɹᵊl spɹˈɪŋz , əspˈɛʃəli bˌWtˈu spɹˈɪŋ . lˈæst ˈɔTəm , ˌI vˈɪzɪTᵻd ɪt wɪð mI pˈɛɹᵊnts ænd wˈɑʧt klˈɪɹ spɹˈɪŋ wˈɔTəɹ bˈʌblɪŋ ˌʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Second, traditional paper-cutting is very popular here. During the Spring Festival, I learned from my grandma to cut red paper into lovely flowers and put them on windows for good luck.",
+   "key": "b38745a9",
+   "text": "Second, traditional paper-cutting is very popular here. During the Spring Festival, I learned from my grandma to cut red paper into lovely flowers and put them on windows for good luck.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/b38745a9.opus",
+   "ps": "sˈɛkənd , tɹədˈɪʃᵊnəl pˈApəɹkˌʌTɪŋ ɪz vˈɛɹi pˈɑpjələɹ hˈɪɹ . dˈʊɹɪŋ ðə spɹˈɪŋ fˈɛstəvᵊl , ˌI lˈɜɹnd fɹʌm mI ɡɹˈændmˌɑ tə kˈʌt ɹˈɛd pˈApəɹ ˈɪntu lˈʌvli flˈWəɹz ænd pˌʊt ðˌɛm ˌɔn wˈɪndOz fɔɹ ɡˈʊd lˈʌk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Traditional culture is the soul of our city. Let's cherish, protect, and pass it down together! Thank you for listening!",
+   "key": "bd5a0cec",
+   "text": "Traditional culture is the soul of our city. Let's cherish, protect, and pass it down together! Thank you for listening!",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/bd5a0cec.opus",
+   "ps": "tɹədˈɪʃᵊnəl kˈʌlʧəɹ ɪz ðə sˈOl ʌv ˌWəɹ sˈɪTi . lˈɛts ʧˈɛɹəʃ , pɹətˈɛkt , ænd pˈæs ɪt dˌWn təɡˈɛðəɹ ! θˈæŋk ju fɔɹ lˈɪsənɪŋ !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What color is the shirt?",
+   "key": "14e11398",
+   "text": "What color is the shirt?",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/14e11398.opus",
+   "ps": "wˌʌt kˈʌləɹ ɪz ðə ʃˈɜɹt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What colour is the shirt?",
+   "key": "87148d65",
+   "text": "What colour is the shirt?",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/87148d65.opus",
+   "ps": "wˌʌt kˈʌləɹ ɪz ðə ʃˈɜɹt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What color is this shirt?",
+   "key": "8ac4e9a1",
+   "text": "What color is this shirt?",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/8ac4e9a1.opus",
+   "ps": "wˌʌt kˈʌləɹ ɪz ðɪs ʃˈɜɹt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He is listening to music.",
+   "key": "0f0ab64f",
+   "text": "He is listening to music.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/0f0ab64f.opus",
+   "ps": "hˌi ɪz lˈɪsənɪŋ tə mjˈuzɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He's listening to music.",
+   "key": "917d2489",
+   "text": "He's listening to music.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/917d2489.opus",
+   "ps": "hˌiz lˈɪsənɪŋ tə mjˈuzɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The boy is listening to music.",
+   "key": "7a0f6ba3",
+   "text": "The boy is listening to music.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/7a0f6ba3.opus",
+   "ps": "ðə bˈY ɪz lˈɪsənɪŋ tə mjˈuzɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She wants to be a pianist.",
+   "key": "04d3f4ef",
+   "text": "She wants to be a pianist.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/04d3f4ef.opus",
+   "ps": "ʃˌi wˈɑnts tə bi ɐ pˈiənɪst ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She wants to be a pianist when she grows up.",
+   "key": "81d140da",
+   "text": "She wants to be a pianist when she grows up.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/81d140da.opus",
+   "ps": "ʃˌi wˈɑnts tə bi ɐ pˈiənɪst wˌɛn ʃi ɡɹˈOz ˌʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My sister wants to be a pianist.",
+   "key": "554982e3",
+   "text": "My sister wants to be a pianist.",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/554982e3.opus",
+   "ps": "mˌI sˈɪstəɹ wˈɑnts tə bi ɐ pˈiənɪst ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What size bowl of noodles would you like?",
+   "key": "cc2d8fd7",
+   "text": "What size bowl of noodles would you like?",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/cc2d8fd7.opus",
+   "ps": "wˌʌt sˈIz bˈOl ʌv nˈudᵊlz wʊd ju lˈIk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What size would you like?",
+   "key": "b780f662",
+   "text": "What size would you like?",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/b780f662.opus",
+   "ps": "wˌʌt sˈIz wʊd ju lˈIk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What size bowl of noodles do you want?",
+   "key": "9c437866",
+   "text": "What size bowl of noodles do you want?",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/9c437866.opus",
+   "ps": "wˌʌt sˈIz bˈOl ʌv nˈudᵊlz dˈu ju wˈɑnt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What size do you want?",
+   "key": "5508d275",
+   "text": "What size do you want?",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/5508d275.opus",
+   "ps": "wˌʌt sˈIz dˈu ju wˈɑnt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Have you ever been to the Great Wall?",
+   "key": "45b867e0",
+   "text": "Have you ever been to the Great Wall?",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/45b867e0.opus",
+   "ps": "hˌæv ju ˈɛvəɹ bɪn tə ðə ɡɹˈAt wˈɔl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Have you been to the Great Wall?",
+   "key": "1d5cda78",
+   "text": "Have you been to the Great Wall?",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/1d5cda78.opus",
+   "ps": "hˌæv ju bɪn tə ðə ɡɹˈAt wˈɔl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Have you ever been to Beijing?",
+   "key": "4d5b10ce",
+   "text": "Have you ever been to Beijing?",
+   "file": "audio/s/jn-9-eng-b-huaiyin-mock2-2023/4d5b10ce.opus",
+   "ps": "hˌæv ju ˈɛvəɹ bɪn tə bˌAʤˈɪŋ ?"
+  }
+ ]
+}
