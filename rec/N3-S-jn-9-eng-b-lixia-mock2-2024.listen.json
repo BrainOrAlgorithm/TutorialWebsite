@@ -1,0 +1,84 @@
+{
+"id": "jn-9-eng-b-lixia-mock2-2024",
+"clips": [
+{
+"kind": "s",
+"key": "e9329bc4",
+"text": "A lot of research suggests that people with the growth mindset seem to be more successful than people with the fixed mindset.",
+"ps": "ɐ lˈɑt ʌv ɹˈisˌɜɹʧ səɡʤˈɛsts ðæt pˈipᵊl wɪð ðə ɡɹˈOθ mˈIndsˌɛt sˈim tə bi mˈɔɹ səksˈɛsfᵊl ðən pˈipᵊl wɪð ðə fˈɪkst mˈIndsˌɛt .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"A lot of research suggests that people with the growth mindset seem to be more successful than people with the fixed mindset."
+],
+"said": "ɐ l ɑː ɾ ʌ v ɹ iː s ɜː tʃ s ə ɡ dʒ ɛ s t s ð æ t p iː p əl w ɪ ð ə ɡ ɹ oʊ θ m aɪ n s ɛ t s iː m t ə b i m oːɹ s ə k s ɛ s f əl ð ɛ n p iː p əl w ɪ ð ə f ɪ k s t m aɪ n s ɛ t",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 7.11,
+"peak": -6.0,
+"level": -21.9,
+"head": -68.6,
+"tail": -84.8,
+"floor": -78.2,
+"pause": 0.34,
+"click": 24.2,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "f5947dfc",
+"text": "Keep in mind that it takes a lot of effort to develop a growth mindset and that it'll always be a hard fight to avoid falling into the fixed mindset.",
+"ps": "kˈip ɪn mˈInd ðæt ɪt tˈAks ɐ lˈɑt ʌv ˈɛfəɹt tə dəvˈɛləp ɐ ɡɹˈOθ mˈIndsˌɛt ænd ðæt ˈɪTᵊl ˈɔlwˌAz bi ɐ hˈɑɹd fˈIt tʊ əvˈYd fˈɔlɪŋ ˈɪntu ðə fˈɪkst mˈIndsˌɛt .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Keep in mind that it takes a lot of effort to develop a growth mindset, and that it'll always be a hard fight to avoid falling into the fixed mindset."
+],
+"said": "k iː p ɪ n m aɪ n d ð æ ɾ ɪ t t eɪ k s ɐ l ɑː ɾ ʌ v ɛ f ɚ t t ə d ᵻ v ɛ l ə p ɐ ɡ ɹ oʊ θ m aɪ n s ɛ t æ n ð æ ɾ ɪ ɾ əl l ɔː l w eɪ z b iː ɐ h ɑːɹ d f aɪ t t ʊ ɐ v oɪ d f ɑː l ɪ ŋ ɪ n t ə ð ə f ɪ k s t m aɪ n s ɛ t",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 8.31,
+"peak": -3.6,
+"level": -21.8,
+"head": -69.5,
+"tail": -87.1,
+"floor": -77.4,
+"pause": 0.53,
+"click": 29.4,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "91760acd",
+"text": "The lead researcher, Krap said, \"A better understanding of the birds' roles in the ecosystem can help farmers bring out the best in the wild birds near their fields.\"",
+"ps": "ðə lˈid ɹəsˈɜɹʧəɹ , kɹˈæp sˈɛd , “ ɐ bˈɛTəɹ ˌʌndəɹstˈændɪŋ ʌv ðə bˈɜɹdz ɹˈOlz ɪn ði ˈikOsˌɪstəm kæn hˈɛlp fˈɑɹməɹz bɹˈɪŋ ˈWt ðə bˈɛst ɪn ðə wˈIld bˈɜɹdz nˌɪɹ ðɛɹ fˈildz . ”",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"The lead researcher, Crap said, a better understanding of the birds' roles in the ecosystem can help farmers bring out the best in the wild birds near their fields."
+],
+"said": "ð ə l iː d ɹ iː s ɜː tʃ ɚ k ɹ æ p s ɛ d ɐ b ɛ ɾ ɚ ʌ n d ɚ s t æ n d ɪ ŋ ʌ v ð ə b ɜː d z ɹ oʊ l z ɪ n ð ɪ iː k oʊ s ɪ s t ə m k æ n h ɛ l p f ɑːɹ m ɚ z b ɹ ɪ ŋ aʊ t ð ə b ɛ s t ɪ n ð ə w aɪ l d b ɚ d z n ɪɹ ð ɛ f iː l d z",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 9.74,
+"peak": -6.4,
+"level": -21.9,
+"head": -64.4,
+"tail": -84.4,
+"floor": -87.4,
+"pause": 0.53,
+"click": 29.5,
+"blip": 0
+}
+],
+"alt": {}
+}
