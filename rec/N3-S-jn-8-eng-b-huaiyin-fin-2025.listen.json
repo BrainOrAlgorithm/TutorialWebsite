@@ -1,0 +1,33 @@
+{
+"id": "jn-8-eng-b-huaiyin-fin-2025",
+"clips": [
+{
+"kind": "s",
+"key": "b7977c29",
+"text": "On a Sunday afternoon, Paul, a 24-year-old waiter, was working in a restaurant by the Lech River in Germany.",
+"ps": "ˌɔn ɐ sˈʌndˌA ˌæftəɹnˈun , pˈɔl , ɐ twˈɛnti fˈɔɹ jˈɪɹ ˈOld wˈATəɹ , wʌz wˈɜɹkɪŋ ɪn ɐ ɹˈɛstəɹənt bI ðə lˈɛk ɹˈɪvəɹ ɪn ʤˈɜɹməni .",
+"ok": true,
+"heard": true,
+"by": "medium",
+"near": 0.0,
+"asr": [
+"On a Sunday afternoon, Paul, a 24-year-old waiter, was working in a restaurant by the Leck River in Germany.",
+"On a Sunday afternoon, Paul, a 24-year-old waiter, was working in a restaurant by the Lech River in Germany."
+],
+"said": "ɔ n ɐ s ʌ n d eɪ æ f t ɚ n uː n p ɑː l ɐ t w ɛ n i f oːɹ j ɪɹ ɹ oʊ l d w eɪ ɾ ɚ w ʌ z w ɜː k ɪ ŋ ɪ n ɐ ɹ ɛ s t ɚ ɹ ə n t b aɪ ð ə l ɛ k ɹ ɪ v ɚ ɪ n dʒ ɜː m ə n i",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 7.05,
+"peak": -2.8,
+"level": -22.0,
+"head": -69.5,
+"tail": -88.0,
+"floor": -84.4,
+"pause": 0.41,
+"click": 24.4,
+"blip": 0
+}
+],
+"alt": {}
+}
