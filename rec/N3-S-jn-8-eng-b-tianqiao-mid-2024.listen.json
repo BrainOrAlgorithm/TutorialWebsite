@@ -1,0 +1,84 @@
+{
+"id": "jn-8-eng-b-tianqiao-mid-2024",
+"clips": [
+{
+"kind": "s",
+"key": "3c70a0cf",
+"text": "However, I live in my building with the other 238 families and we have lived with a similar system for years.",
+"ps": "hWˈɛvəɹ , ˌI lˈɪv ɪn mI bˈɪldɪŋ wɪð ði ˈʌðəɹ tˈu hˈʌndɹəd θˈɜɹTi ˈAt fˈæmᵊliz ænd wi hæv lˈɪvd wɪð ɐ sˈɪmᵊləɹ sˈɪstəm fɔɹ jˈɪɹz .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"However, I live in my building with the other 238 families, and we have lived with a similar system for years."
+],
+"said": "h aʊ ɛ v ɚ aɪ l ɪ v ɪ n m aɪ b ɪ l d ɪ ŋ w ɪ ð ɪ ʌ ð ɚ t uː h ʌ n d ɹ ᵻ d θ ɜː ɾ i eɪ t f æ m ə l i z æ n w iː h ʌ v l ɪ v d w ɪ ð ɐ s ɪ m ɪ l ɚ s ɪ s t ə m f ɜː j iː z",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 7.35,
+"peak": -5.0,
+"level": -21.9,
+"head": -70.0,
+"tail": -85.7,
+"floor": -84.0,
+"pause": 0.43,
+"click": 20.6,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "d7b0b088",
+"text": "When MSF chooses a doctor for a task, they have to go for at least six months.",
+"ps": "wˌɛn ˌɛmˌɛsˈɛf ʧˈuzᵻz ɐ dˈɑktəɹ fɔɹ ɐ tˈæsk , ðA hæv tə ɡˌO fɔɹ æt lˈist sˈɪks mˈʌnθs .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"When MSF chooses a doctor for a task, they have to go for at least six months."
+],
+"said": "w ɛ n ɛ m ɛ s ɛ f tʃ uː z ɪ z ɐ d ɑː k t ɚ f ɚ ɹ ɐ t æ s k ð eɪ h æ f t ə ɡ oʊ f ɔːɹ ɹ ɛ t l iː s t s ɪ k s m ʌ n t s",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 4.72,
+"peak": -6.3,
+"level": -21.9,
+"head": -58.1,
+"tail": -84.5,
+"floor": -84.8,
+"pause": 0.4,
+"click": 16.9,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "3c245aed",
+"text": "But why would doctors leave a comfortable life and good pay to join MSF?",
+"ps": "bˌʌt wˌI wʊd dˈɑktəɹz lˈiv ɐ kˈʌmfəɹTəbᵊl lˈIf ænd ɡˈʊd pˈA tə ʤˈYn ˌɛmˌɛsˈɛf ?",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"But why would doctors leave a comfortable life and good pay to join MSF?"
+],
+"said": "b ə t w aɪ w ʊ d d ɑː k t ɚ z l iː v ɐ k ʌ m f ɾ ə b əl l aɪ f æ n d ɡ ʊ d p eɪ t ə dʒ oɪ n ɛ m ɛ s ɛ f",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 4.52,
+"peak": -5.2,
+"level": -21.9,
+"head": -68.8,
+"tail": -85.6,
+"floor": -88.6,
+"pause": 0.36,
+"click": 20.9,
+"blip": 0
+}
+],
+"alt": {}
+}
