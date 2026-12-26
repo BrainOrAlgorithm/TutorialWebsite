@@ -1,0 +1,110 @@
+{
+"id": "jn-8-eng-b-shizhong-mid-2025",
+"clips": [
+{
+"kind": "s",
+"key": "a8c32065",
+"text": "My sister Christine, my brother Nels and I would watch with worry.",
+"ps": "mˌI sˈɪstəɹ kɹɪstˈin , mI bɹˈʌðəɹ nˈɛlz ænd ˌI wʊd wˈɑʧ wɪð wˈɜɹi .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"My sister Christine, my brother Nels and I would watch with worry."
+],
+"said": "m aɪ s ɪ s t ɚ k ɹ ɪ s t iː n m aɪ b ɹ ʌ ð ɚ n ɛ l z æ n d aɪ w ʊ d w ɑː tʃ w ɪ ð w ɜː ɹ i",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 3.79,
+"peak": -7.0,
+"level": -22.1,
+"head": -60.1,
+"tail": -83.8,
+"floor": -86.3,
+"pause": 0.35,
+"click": 29.8,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "72b6a4d3",
+"text": "We children watched the big strange men carry out the furniture, paying no attention to the tears of Mrs. Jensen.",
+"ps": "wˌi ʧˈɪldɹᵊn wˈɑʧt ðə bˈɪɡ stɹˈAnʤ mˈɛn kˈɛɹi ˈWt ðə fˈɜɹnəʧəɹ , pˈAɪŋ nˈO ətˈɛnʧən tə ðə tˈɪɹz ʌv mˈɪsɪz ʤˈɛnsən .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"We children watched the big strange men carry out the furniture, paying no attention to the tears of Mrs. Jensen."
+],
+"said": "w iː tʃ ɪ l d ɹ ə n w ɑː tʃ t ð ə b ɪ ɡ s t ɹ eɪ n dʒ m ɛ n k æ ɹ i aʊ t ð ə f ɜː n ɪ tʃ ɚ p eɪ ɪ ŋ n oʊ ɐ t ɛ n ʃ ə n t ə ð ə t iː z ʌ v m ɪ s ɪ z dʒ ɛ n s ə n",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 6.64,
+"peak": -4.9,
+"level": -21.9,
+"head": -67.5,
+"tail": -85.8,
+"floor": -81.4,
+"pause": 0.45,
+"click": 22.9,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "15736468",
+"text": "B: I was discussing visiting Jinan in spring with my friends. I was really excited about it.",
+"ps": "bˈi : ˌI wʌz dɪskˈʌsɪŋ vˈɪzɪTɪŋ ʤˌinˈɑn ɪn spɹˈɪŋ wɪð mI fɹˈɛndz . ˌI wʌz ɹˈiᵊli ɪksˈITᵻd əbˈWt ɪt .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"B. I was discussing visiting Jinan in spring with my friends. I was really excited about it."
+],
+"said": "b iː aɪ w ʌ z d ɪ s k ʌ s ɪ ŋ v ɪ z ɪ ɾ ɪ ŋ dʒ iː n ɑː n ɪ n s p ɹ ɪ ŋ w ɪ ð m aɪ f ɹ ɛ n d z aɪ w ʌ z ɹ iː l i ɛ k s aɪ ɾ ᵻ d ɐ b aʊ ɾ ɪ t",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 5.55,
+"peak": -2.7,
+"level": -22.1,
+"head": -66.0,
+"tail": -88.1,
+"floor": -81.8,
+"pause": 0.46,
+"click": 33.0,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "a1c0b791",
+"text": "It showed that even though we were in the cold, we could still stay closer and warm each other's hearts.",
+"ps": "ˌɪt ʃˈOd ðæt ˈivən ðˌO wi wɜɹ ɪn ðə kˈOld , wi kʊd stˈɪl stˈA klˈOsəɹ ænd wˈɔɹm ˈiʧ ˈʌðəɹz hˈɑɹts .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"It showed that even though we were in the cold, we could still stay closer and warm each other's hearts."
+],
+"said": "ɪ t ʃ oʊ d ð æ t iː v ə n ð oʊ w iː w ɜː ɹ ɪ n ð ə k oʊ l d w iː k ə d s t ɪ l s t eɪ k l oʊ s ɚ æ n d w oːɹ m iː tʃ ʌ ð ɚ z h ɑːɹ t s",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 5.79,
+"peak": -5.7,
+"level": -21.9,
+"head": -65.6,
+"tail": -85.1,
+"floor": -85.4,
+"pause": 0.44,
+"click": 15.1,
+"blip": 0
+}
+],
+"alt": {}
+}
