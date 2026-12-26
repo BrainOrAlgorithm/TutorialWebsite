@@ -1,0 +1,32 @@
+{
+"id": "jn-7-eng-b-licheng-mid-2024",
+"clips": [
+{
+"kind": "s",
+"key": "24bdc989",
+"text": "But even with rolling bags, getting upstairs and on buses is still a problem for children.",
+"ps": "bˌʌt ˈivən wɪð ɹˈOlɪŋ bˈæɡz , ɡˈɛTɪŋ ˌʌpstˈɛɹz ænd ˌɔn bˈʌsᵻz ɪz stˈɪl ɐ pɹˈɑbləm fɔɹ ʧˈɪldɹᵊn .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"But even with rolling bags, getting upstairs and on buses is still a problem for children."
+],
+"said": "b ʌ t iː v ə n w ɪ ð ɹ oʊ l ɪ ŋ b æ ɡ z ɡ ɛ ɾ ɪ ŋ ʌ p s t eɪ z æ n d ɔ n b ʌ s ᵻ z ɪ z s t ɪ l ɐ p ɹ ɑː b l ə m f ɚ tʃ ɪ l d ɹ ə n",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 5.42,
+"peak": -6.3,
+"level": -21.9,
+"head": -68.9,
+"tail": -84.4,
+"floor": -84.3,
+"pause": 0.37,
+"click": 21.0,
+"blip": 0
+}
+],
+"alt": {}
+}
