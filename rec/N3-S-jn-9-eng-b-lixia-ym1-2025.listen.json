@@ -1,0 +1,84 @@
+{
+"id": "jn-9-eng-b-lixia-ym1-2025",
+"clips": [
+{
+"kind": "s",
+"key": "6bf761cf",
+"text": "There is nothing harmful in it.",
+"ps": "ðˌɛɹ ɪz nˈʌθɪŋ hˈɑɹmfᵊl ɪn ɪt .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"There is nothing harmful in it."
+],
+"said": "ð ɛ ɹ ɪ z n ʌ θ ɪ ŋ h ɑːɹ m f əl l ɪ n ɪ t",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 1.64,
+"peak": -7.6,
+"level": -21.9,
+"head": -62.2,
+"tail": -83.1,
+"floor": -100.9,
+"pause": 0.05,
+"click": 17.6,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "9a0a66d9",
+"text": "It may seem strange or weird to mix up technology and living parts.",
+"ps": "ˌɪt mˈA sˈim stɹˈAnʤ ɔɹ wˈɪɹd tə mˈɪks ˌʌp tɛknˈɑləʤi ænd lˈɪvɪŋ pˈɑɹts .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"It may seem strange or weird to mix up technology and living parts."
+],
+"said": "ɪ t m eɪ s iː m s t ɹ eɪ n dʒ ɔːɹ w iː d t ə m ɪ k s ʌ p t ɛ k n ɑː l ə dʒ i æ n d l ɪ v ɪ ŋ p ɑːɹ t s",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 4.2,
+"peak": -5.2,
+"level": -22.0,
+"head": -68.1,
+"tail": -85.5,
+"floor": -90.6,
+"pause": 0.33,
+"click": 24.9,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "592621e4",
+"text": "By uniting biology and engineering, you can \"create robots with abilities beyond traditional machines,\" says Shoji Takeuchi.",
+"ps": "bˌI junˈITɪŋ bIˈɑləʤi ænd ˌɛnʤənˈɪɹɪŋ , ju kæn “ kɹiˈAt ɹˈObˌɑts wɪð əbˈɪləTiz bijˈɑnd tɹədˈɪʃᵊnəl məʃˈinz , ” sˈɛz ʃˈOʤi tˌɑkAˈuʧi .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"By uniting biology and engineering, you can create robots with abilities beyond traditional machines, says Shoji Takeuchi."
+],
+"said": "b aɪ j uː n aɪ ɾ ɪ ŋ b aɪ ɑː l ə dʒ i æ n d ɛ n dʒ ə n ɪ ɹ ɪ ŋ j uː k ʌ n k ɹ iː eɪ t ɹ oʊ b ɑː t s w ɪ ð ɐ b ɪ l ə ɾ i z b ɪ ɑː n d t ɹ ə d ɪ ʃ ə n əl m ə ʃ iː n z s ɛ z ʃ oʊ dʒ i t ɑː k j uː tʃ i",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 7.82,
+"peak": -6.6,
+"level": -21.9,
+"head": -64.4,
+"tail": -84.2,
+"floor": -91.3,
+"pause": 0.4,
+"click": 17.2,
+"blip": 0
+}
+],
+"alt": {}
+}
