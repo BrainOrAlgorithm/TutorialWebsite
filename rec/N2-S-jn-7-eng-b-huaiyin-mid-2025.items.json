@@ -1,0 +1,1593 @@
+{
+ "id": "jn-7-eng-b-huaiyin-mid-2025",
+ "unknown": [
+  "Bilibili=bIlˈɪbɪli",
+  "Elsa=ˈɛlsə"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Do you like sports?",
+   "key": "f0c9a9de",
+   "text": "Do you like sports?",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/f0c9a9de.opus",
+   "ps": "dˈu ju lˈIk spˈɔɹts ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Which is your favourite sport?",
+   "key": "88ff47a1",
+   "text": "Which is your favourite sport?",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/88ff47a1.opus",
+   "ps": "wˌɪʧ ɪz jʊɹ fˈAvəɹət spˈɔɹt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Look at the ads (广告), and they may help you.",
+   "key": "424f822c",
+   "text": "Look at the ads, and they may help you.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/424f822c.opus",
+   "ps": "lˈʊk æt ði ˈædz , ænd ðA mˈA hˈɛlp ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Nancy's Gym",
+   "key": "e609e79b",
+   "text": "Nancy's Gym.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/e609e79b.opus",
+   "ps": "nˈænsiz ʤˈɪm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Keep fit!",
+   "key": "a1387e92",
+   "text": "Keep fit!",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/a1387e92.opus",
+   "ps": "kˈip fˈɪt !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Lose weight!",
+   "key": "b7217c2b",
+   "text": "Lose weight!",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/b7217c2b.opus",
+   "ps": "lˈuz wˈAt !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "$25/hour",
+   "key": "23456971",
+   "text": "$25 per hour.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/23456971.opus",
+   "ps": " twˈɛnti fˈIv dˈɑləɹz pɜɹ ˈWəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Opening hours: 9:00 a.m.—9:00 p.m. on Saturday and Sunday",
+   "key": "ae06f08c",
+   "text": "Opening hours: nine a.m. to nine p.m. on Saturday and Sunday.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/ae06f08c.opus",
+   "ps": "ˈOpᵊnɪŋ ˈWəɹz : nˈIn ˌAˈɛm tə nˈIn pˌiˈɛm ˌɔn sˈæTəɹdˌA ænd sˈʌndˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "E-mail: gym4556223@163.com",
+   "key": "36c7a8d9",
+   "text": "E-mail: gym four five five six two two three at one six three dot com.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/36c7a8d9.opus",
+   "ps": "ˈimˌAl : ʤˈɪm fˈɔɹ fˈIv fˈIv sˈɪks tˈu tˈu θɹˈi æt wˈʌn sˈɪks θɹˈi dˈɑt kˈɑm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Ice World — Have fun skating here!",
+   "key": "46ae10bd",
+   "text": "Ice World, Have fun skating here!",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/46ae10bd.opus",
+   "ps": "ˈIs wˈɜɹld , hˌæv fˈʌn skˈATɪŋ hˈɪɹ !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "$20/hour for children; $30/hour for adults (成人)",
+   "key": "71a87cfa",
+   "text": "$20 per hour for children; $30 per hour for adults.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/71a87cfa.opus",
+   "ps": " twˈɛnti dˈɑləɹz pɜɹ ˈWəɹ fɔɹ ʧˈɪldɹᵊn ;  θˈɜɹTi dˈɑləɹz pɜɹ ˈWəɹ fɔɹ ədˈʌlts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "WeChat: IW8868798252",
+   "key": "0555e72a",
+   "text": "WeChat: I W, eight eight six eight seven nine eight two five two.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/0555e72a.opus",
+   "ps": "wˌiʧˈæt : ˈI dˈʌbᵊlju , ˈAt ˈAt sˈɪks ˈAt sˈɛvən nˈIn ˈAt tˈu fˈIv tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Water World — Come to Water World!",
+   "key": "51b9bb73",
+   "text": "Water World, Come to Water World!",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/51b9bb73.opus",
+   "ps": "wˈɔTəɹ wˈɜɹld , kˈʌm tə wˈɔTəɹ wˈɜɹld !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Opening hours: 9:00 a.m.—9:00 p.m. every day",
+   "key": "3fe3c134",
+   "text": "Opening hours: nine a.m. to nine p.m. every day.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/3fe3c134.opus",
+   "ps": "ˈOpᵊnɪŋ ˈWəɹz : nˈIn ˌAˈɛm tə nˈIn pˌiˈɛm ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Adults: $10; Children (Aged 15 and under): $7",
+   "key": "4faee441",
+   "text": "Adults: $10; Children (Aged 15 and under): $7.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/4faee441.opus",
+   "ps": "ədˈʌlts :  tˈɛn dˈɑləɹz ; ʧˈɪldɹᵊn ( ˈAʤd fˌɪftˈin ænd ˈʌndəɹ  :  sˈɛvən dˈɑləɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tel: 215-1829",
+   "key": "2e738e37",
+   "text": "Telephone: two one five, one eight two nine.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/2e738e37.opus",
+   "ps": "tˈɛləfˌOn : tˈu wˈʌn fˈIv , wˈʌn ˈAt tˈu nˈIn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Two small pools for children",
+   "key": "68f004a9",
+   "text": "Two small pools for children.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/68f004a9.opus",
+   "ps": "tˈu smˈɔl pˈulz fɔɹ ʧˈɪldɹᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Two large pools for adults",
+   "key": "7590871f",
+   "text": "Two large pools for adults.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/7590871f.opus",
+   "ps": "tˈu lˈɑɹʤ pˈulz fɔɹ ədˈʌlts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Two restaurants",
+   "key": "ab30bd75",
+   "text": "Two restaurants.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/ab30bd75.opus",
+   "ps": "tˈu ɹˈɛstəɹənts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jane lives with her grandma.",
+   "key": "e7ab2ad5",
+   "text": "Jane lives with her grandma.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/e7ab2ad5.opus",
+   "ps": "ʤˈAn lˈɪvz wɪð hɜɹ ɡɹˈændmˌɑ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She loves helping her grandma cook.",
+   "key": "0f604eb8",
+   "text": "She loves helping her grandma cook.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/0f604eb8.opus",
+   "ps": "ʃˌi lˈʌvz hˈɛlpɪŋ hɜɹ ɡɹˈændmˌɑ kˈʊk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It is lunch time and Jane is very hungry.",
+   "key": "b496f55d",
+   "text": "It is lunch time and Jane is very hungry.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/b496f55d.opus",
+   "ps": "ˌɪt ɪz lˈʌnʧ tˈIm ænd ʤˈAn ɪz vˈɛɹi hˈʌŋɡɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“Would you like a bowl (碗) of tomato and egg noodles?” asks Grandma.",
+   "key": "440cf560",
+   "text": "“Would you like a bowl of tomato and egg noodles?” asks Grandma.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/440cf560.opus",
+   "ps": "“ wˌʊd ju lˈIk ɐ bˈOl ʌv təmˈATO ænd ˈɛɡ nˈudᵊlz ? ” ˈæsks ɡɹˈændmˌɑ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“Yes!” says Jane.",
+   "key": "4d754997",
+   "text": "“Yes!” says Jane.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/4d754997.opus",
+   "ps": "“ jˈɛs ! ” sˈɛz ʤˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Then she gets all the things they need for lunch.",
+   "key": "9542c7c7",
+   "text": "Then she gets all the things they need for lunch.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/9542c7c7.opus",
+   "ps": "ðˈɛn ʃi ɡɛts ˈɔl ðə θˈɪŋz ðA nˈid fɔɹ lˈʌnʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Grandma looks at these things and says, “I think you forget (忘记) something.”",
+   "key": "628555e7",
+   "text": "Grandma looks at these things and says, “I think you forget something.”.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/628555e7.opus",
+   "ps": "ɡɹˈændmˌɑ lˈʊks æt ðiz θˈɪŋz ænd sˈɛz , “ ˌI θˈɪŋk ju fəɹɡˈɛt sˈʌmθˌɪŋ . ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "As they go into the kitchen, Jane keeps thinking.",
+   "key": "997e7392",
+   "text": "As they go into the kitchen, Jane keeps thinking.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/997e7392.opus",
+   "ps": "ˌæz ðA ɡˌO ˈɪntu ðə kˈɪʧᵊn , ʤˈAn kˈips θˈɪŋkɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What does she forget?",
+   "key": "bc389fa8",
+   "text": "What does she forget?",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/bc389fa8.opus",
+   "ps": "wˌʌt dˈʌz ʃi fəɹɡˈɛt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“Is it the tomato?",
+   "key": "d151a2f6",
+   "text": "“Is it the tomato?",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/d151a2f6.opus",
+   "ps": "“ ˌɪz ɪt ðə təmˈATO ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Here is one tomato,” Jane says.",
+   "key": "0d2104a3",
+   "text": "Here is one tomato,” Jane says.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/0d2104a3.opus",
+   "ps": "hˈɪɹ ɪz wˈʌn təmˈATO , ” ʤˈAn sˈɛz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“Thanks,” says Grandma. “But it's not the tomato.”",
+   "key": "2484bea4",
+   "text": "“Thanks,” says Grandma. “But it's not the tomato.”.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/2484bea4.opus",
+   "ps": "“ θˈæŋks , ” sˈɛz ɡɹˈændmˌɑ . “ bˌʌt ɪts nˌɑt ðə təmˈATO . ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“It must be the egg,” says Jane and she gives Grandma two eggs.",
+   "key": "8669ab85",
+   "text": "“It must be the egg,” says Jane and she gives Grandma two eggs.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/8669ab85.opus",
+   "ps": "“ ˌɪt mˈʌst bi ði ˈɛɡ , ” sˈɛz ʤˈAn ænd ʃi ɡˈɪvz ɡɹˈændmˌɑ tˈu ˈɛɡz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“Thanks. But they aren't,” says Grandma.",
+   "key": "f6ba7948",
+   "text": "“Thanks. But they aren't,” says Grandma.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/f6ba7948.opus",
+   "ps": "“ θˈæŋks . bˌʌt ðA ˌɑɹnt , ” sˈɛz ɡɹˈændmˌɑ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“The noodles?",
+   "key": "029a605d",
+   "text": "“The noodles?",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/029a605d.opus",
+   "ps": "“ ðə nˈudᵊlz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I don't forget them,” says Jane, and she gives Grandma some noodles.",
+   "key": "da112b54",
+   "text": "I don't forget them,” says Jane, and she gives Grandma some noodles.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/da112b54.opus",
+   "ps": "ˌI dˈOnt fəɹɡˈɛt ðˌɛm , ” sˈɛz ʤˈAn , ænd ʃi ɡˈɪvz ɡɹˈændmˌɑ sˌʌm nˈudᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“Thanks. But no.",
+   "key": "93db6a8e",
+   "text": "“Thanks. But no.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/93db6a8e.opus",
+   "ps": "“ θˈæŋks . bˌʌt nˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Now the noodles are OK.",
+   "key": "6ba7790a",
+   "text": "Now the noodles are OK.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/6ba7790a.opus",
+   "ps": "nˈW ðə nˈudᵊlz ɑɹ ˌOkˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I ask you again. Would you like a bowl of tomato and egg noodles?” Grandma asks again.",
+   "key": "8e3b826a",
+   "text": "I ask you again. Would you like a bowl of tomato and egg noodles?” Grandma asks again.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/8e3b826a.opus",
+   "ps": "ˌI ˈæsk ju əɡˈɛn . wˌʊd ju lˈIk ɐ bˈOl ʌv təmˈATO ænd ˈɛɡ nˈudᵊlz ? ” ɡɹˈændmˌɑ ˈæsks əɡˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“Yes, please!” says Jane.",
+   "key": "9cd7f97d",
+   "text": "“Yes, please!” says Jane.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/9cd7f97d.opus",
+   "ps": "“ jˈɛs , plˈiz ! ” sˈɛz ʤˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“Yes, it's the magic word ‘please’.",
+   "key": "cbaca983",
+   "text": "“Yes, it's the magic word ‘please’.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/cbaca983.opus",
+   "ps": "“ jˈɛs , ɪts ðə mˈæʤɪk wˈɜɹd “ plˈiz ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It's the best thing to make delicious food and it's a good manner (礼仪),” says Grandma.",
+   "key": "351645e5",
+   "text": "It's the best thing to make delicious food and it's a good manner,” says Grandma.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/351645e5.opus",
+   "ps": "ˌɪts ðə bˈɛst θˈɪŋ tə mˌAk dəlˈɪʃəs fˈud ænd ɪts ɐ ɡˈʊd mˈænəɹ , ” sˈɛz ɡɹˈændmˌɑ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jane smiles and says yes.",
+   "key": "140aec28",
+   "text": "Jane smiles and says yes.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/140aec28.opus",
+   "ps": "ʤˈAn smˈIlz ænd sˈɛz jˈɛs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Then they enjoy the delicious noodles together.",
+   "key": "c1b5558d",
+   "text": "Then they enjoy the delicious noodles together.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/c1b5558d.opus",
+   "ps": "ðˈɛn ðA ɪnʤˈY ðə dəlˈɪʃəs nˈudᵊlz təɡˈɛðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Students may want to feed street cats at school, but they may not know where the cats are.",
+   "key": "6d2fe0d3",
+   "text": "Students may want to feed street cats at school, but they may not know where the cats are.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/6d2fe0d3.opus",
+   "ps": "stˈudᵊnts mˈA wˈɑnt tə fˈid stɹˈit kˈæts æt skˈul , bˌʌt ðA mˈA nˌɑt nˈO wˌɛɹ ðə kˈæts ɑɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Now, at Beijing Foreign Studies University (BFSU), students can use their phones to find school cats and get to know them.",
+   "key": "380c2528",
+   "text": "Now, at Beijing Foreign Studies University (BFSU), students can use their phones to find school cats and get to know them.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/380c2528.opus",
+   "ps": "nˈW , æt bˌAʤˈɪŋ fˈɔɹən stˈʌdiz jˌunəvˈɜɹsəTi ( bˌiˌɛfˌɛsjˈu ) , stˈudᵊnts kæn jˈuz ðɛɹ fˈOnz tə fˈInd skˈul kˈæts ænd ɡɛt tə nˈO ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "To give school cats a better life, students of the school made a WeChat app—Beiwai Cats.",
+   "key": "e0779856",
+   "text": "To give school cats a better life, students of the school made a WeChat app, Beiwai Cats.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/e0779856.opus",
+   "ps": "tə ɡˈɪv skˈul kˈæts ɐ bˈɛTəɹ lˈIf , stˈudᵊnts ʌv ðə skˈul mˌAd ɐ wˌiʧˈæt ˈæp , bˌAwˈI kˈæts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "On it, every cat in the school has an “ID card”.",
+   "key": "106b4fc2",
+   "text": "On it, every cat in the school has an “ID card”.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/106b4fc2.opus",
+   "ps": "ˌɔn ɪt , ˈɛvəɹi kˈæt ɪn ðə skˈul hæz ɐn “ ˌIdˈi kˈɑɹd ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The cards show the cats' photos and also have stories about them.",
+   "key": "345502f8",
+   "text": "The cards show the cats' photos and also have stories about them.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/345502f8.opus",
+   "ps": "ðə kˈɑɹdz ʃˈO ðə kˈæts fˈOTˌOz ænd ˈɔlsO hæv stˈɔɹiz əbˈWt ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Cat lovers can even adopt school cats on the app and the cats can get warmth from it.",
+   "key": "71abea2f",
+   "text": "Cat lovers can even adopt school cats on the app and the cats can get warmth from it.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/71abea2f.opus",
+   "ps": "kˈæt lˈʌvəɹz kæn ˈivən ədˈɑpt skˈul kˈæts ˌɔn ði ˈæp ænd ðə kˈæts kæn ɡɛt wˈɔɹmθ fɹʌm ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Zhou Hengxiao, a 20-year-old student, helped make the app.",
+   "key": "c9b7aa5c",
+   "text": "Zhou Hengxiao, a 20-year-old student, helped make the app.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/c9b7aa5c.opus",
+   "ps": "ʤˈO hˌəŋʃjˈW , ɐ twˈɛnti jˈɪɹ ˈOld stˈudᵊnt , hˈɛlpt mˌAk ði ˈæp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He is a member of the BFSU Love Cats Group.",
+   "key": "2cd40739",
+   "text": "He is a member of the BFSU Love Cats Group.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/2cd40739.opus",
+   "ps": "hˌi ɪz ɐ mˈɛmbəɹ ʌv ðə bˌiˌɛfˌɛsjˈu lˈʌv kˈæts ɡɹˈup ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He said it is good for both the students and the cats.",
+   "key": "56e818f1",
+   "text": "He said it is good for both the students and the cats.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/56e818f1.opus",
+   "ps": "hˌi sˈɛd ɪt ɪz ɡˈʊd fɔɹ bˈOθ ðə stˈudᵊnts ænd ðə kˈæts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "With the “ID cards”, students can learn more about the cats. So they may not get scratched (被抓伤) and the cats may not get hurt.",
+   "key": "ed4d8434",
+   "text": "With the “ID cards”, students can learn more about the cats. So they may not get scratched and the cats may not get hurt.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/ed4d8434.opus",
+   "ps": "wˌɪð ði “ ˌIdˈi kˈɑɹdz ” , stˈudᵊnts kæn lˈɜɹn mˈɔɹ əbˈWt ðə kˈæts . sˌO ðA mˈA nˌɑt ɡɛt skɹˈæʧt ænd ðə kˈæts mˈA nˌɑt ɡɛt hˈɜɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The group is also popular on Weibo, Bilibili and Xiaohongshu.",
+   "key": "a7833adc",
+   "text": "The group is also popular on Weibo, Bilibili and Xiaohongshu.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/a7833adc.opus",
+   "ps": "ðə ɡɹˈup ɪz ˈɔlsO pˈɑpjələɹ ˌɔn wˌAbˈɔ , bIlˈɪbɪli ænd ʃjˌWhˌʊŋʃˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“We want to use cats to share the culture of our school.",
+   "key": "e05c5c42",
+   "text": "“We want to use cats to share the culture of our school.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/e05c5c42.opus",
+   "ps": "“ wˌi wˈɑnt tə jˈuz kˈæts tə ʃˈɛɹ ðə kˈʌlʧəɹ ʌv ˌWəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We are a school with love and warmth.",
+   "key": "50e961e0",
+   "text": "We are a school with love and warmth.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/50e961e0.opus",
+   "ps": "wˌi ɑɹ ɐ skˈul wɪð lˈʌv ænd wˈɔɹmθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When we make money from these platforms (平台), we will use it to feed the cats and help with their illnesses.” he said.",
+   "key": "a5e104a7",
+   "text": "When we make money from these platforms, we will use it to feed the cats and help with their illnesses.” he said.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/a5e104a7.opus",
+   "ps": "wˌɛn wi mˌAk mˈʌni fɹʌm ðiz plˈætfˌɔɹmz , wi wɪl jˈuz ɪt tə fˈid ðə kˈæts ænd hˈɛlp wɪð ðɛɹ ˈɪlnəsᵻz . ” hi sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Zhou said they hope to add (增加) more cats near the school to Beiwai Cats.",
+   "key": "7beea129",
+   "text": "Zhou said they hope to add more cats near the school to Beiwai Cats.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/7beea129.opus",
+   "ps": "ʤˈO sˈɛd ðA hˈOp tʊ ˈæd mˈɔɹ kˈæts nˌɪɹ ðə skˈul tə bˌAwˈI kˈæts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He also needs more cat lovers to join them.",
+   "key": "bd03f49f",
+   "text": "He also needs more cat lovers to join them.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/bd03f49f.opus",
+   "ps": "hˌi ˈɔlsO nˈidz mˈɔɹ kˈæt lˈʌvəɹz tə ʤˈYn ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“We don't have much money, but we want to do our best to give every small life a home,” said Zhou.",
+   "key": "11f0a82a",
+   "text": "“We don't have much money, but we want to do our best to give every small life a home,” said Zhou.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/11f0a82a.opus",
+   "ps": "“ wˌi dˈOnt hæv mˈʌʧ mˈʌni , bˌʌt wi wˈɑnt tə dˈu ˌWəɹ bˈɛst tə ɡˈɪv ˈɛvəɹi smˈɔl lˈIf ɐ hˈOm , ” sˈɛd ʤˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What do you like about holidays?",
+   "key": "125da749",
+   "text": "What do you like about holidays?",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/125da749.opus",
+   "ps": "wˌʌt dˈu ju lˈIk əbˈWt hˈɑlədˌAz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For me, I really enjoy eating special festival (节日) food.",
+   "key": "60c44e1b",
+   "text": "For me, I really enjoy eating special festival food.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/60c44e1b.opus",
+   "ps": "fˌɔɹ mˌi , ˌI ɹˈiᵊli ɪnʤˈY ˈiTɪŋ spˈɛʃᵊl fˈɛstəvᵊl fˈud ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Food is an important part of holidays for many people.",
+   "key": "6375c174",
+   "text": "Food is an important part of holidays for many people.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/6375c174.opus",
+   "ps": "fˈud ɪz ɐn ɪmpˈɔɹtᵊnt pˈɑɹt ʌv hˈɑlədˌAz fɔɹ mˈɛni pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In the US, we often eat roasted turkey and mashed potatoes for Christmas (圣诞节).",
+   "key": "6d53e8be",
+   "text": "In the US, we often eat roasted turkey and mashed potatoes for Christmas.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/6d53e8be.opus",
+   "ps": "ɪn ðə jˌuˈɛs , wi ˈɔfᵊn ˈit ɹˈOstᵻd tˈɜɹki ænd mˈæʃt pətˈATOz fɔɹ kɹˈɪsməs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We also really like to drink eggnog. Eggnog is a special drink with milk, cream, sugar and eggs.",
+   "key": "48d502cb",
+   "text": "We also really like to drink eggnog. Eggnog is a special drink with milk, cream, sugar and eggs.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/48d502cb.opus",
+   "ps": "wˌi ˈɔlsO ɹˈiᵊli lˈIk tə dɹˈɪŋk ˈɛɡnˌɔɡ . ˈɛɡnˌɔɡ ɪz ɐ spˈɛʃᵊl dɹˈɪŋk wɪð mˈɪlk , kɹˈim , ʃˈʊɡəɹ ænd ˈɛɡz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Hot chocolate is also very popular in the US during winter.",
+   "key": "889de9da",
+   "text": "Hot chocolate is also very popular in the US during winter.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/889de9da.opus",
+   "ps": "hˈɑt ʧˈɑkᵊlət ɪz ˈɔlsO vˈɛɹi pˈɑpjələɹ ɪn ðə jˌuˈɛs dˈʊɹɪŋ wˈɪntəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You can eat it as cookies or even make a gingerbread (姜饼) house!",
+   "key": "97a95c92",
+   "text": "You can eat it as cookies or even make a gingerbread house!",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/97a95c92.opus",
+   "ps": "jˌu kæn ˈit ɪt æz kˈʊkiz ɔɹ ˈivən mˌAk ɐ ʤˈɪnʤəɹbɹˌɛd hˈWs !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Gingerbread often smells sweet.",
+   "key": "0eef4dd3",
+   "text": "Gingerbread often smells sweet.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/0eef4dd3.opus",
+   "ps": "ʤˈɪnʤəɹbɹˌɛd ˈɔfᵊn smˈɛlz swˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tasting gingerbread always makes me think of Christmas.",
+   "key": "913ef754",
+   "text": "Tasting gingerbread always makes me think of Christmas.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/913ef754.opus",
+   "ps": "tˈAstɪŋ ʤˈɪnʤəɹbɹˌɛd ˈɔlwˌAz mˌAks mˌi θˈɪŋk ʌv kɹˈɪsməs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I've lived in China for six years now.",
+   "key": "ab1f57b7",
+   "text": "I've lived in China for six years now.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/ab1f57b7.opus",
+   "ps": "ˌIv lˈɪvd ɪn ʧˈInə fɔɹ sˈɪks jˈɪɹz nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There is a holiday that I really like: Spring Festival!",
+   "key": "b6ceb3b0",
+   "text": "There is a holiday that I really like: Spring Festival!",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/b6ceb3b0.opus",
+   "ps": "ðˌɛɹ ɪz ɐ hˈɑlədˌA ðæt ˌI ɹˈiᵊli lˈIk : spɹˈɪŋ fˈɛstəvᵊl !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There are many delicious foods in this festival.",
+   "key": "ac85530d",
+   "text": "There are many delicious foods in this festival.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/ac85530d.opus",
+   "ps": "ðˌɛɹ ɑɹ mˈɛni dəlˈɪʃəs fˈudz ɪn ðɪs fˈɛstəvᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It has its own special foods, like dumplings, fish, spring rolls and tangyuan.",
+   "key": "5daca1ef",
+   "text": "It has its own special foods, like dumplings, fish, spring rolls and tangyuan.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/5daca1ef.opus",
+   "ps": "ˌɪt hæz ɪts ˈOn spˈɛʃᵊl fˈudz , lˈIk dˈʌmplɪŋz , fˈɪʃ , spɹˈɪŋ ɹˈOlz ænd tˌɑŋjwˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I love tangyuan most because they are so chewy and sweet.",
+   "key": "33194e35",
+   "text": "I love tangyuan most because they are so chewy and sweet.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/33194e35.opus",
+   "ps": "ˌI lˈʌv tˌɑŋjwˈɛn mˈOst bəkˈʌz ðA ɑɹ sˌO ʧˈui ænd swˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, holiday food has more meanings.",
+   "key": "1497d268",
+   "text": "However, holiday food has more meanings.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/1497d268.opus",
+   "ps": "hWˈɛvəɹ , hˈɑlədˌA fˈud hæz mˈɔɹ mˈinɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It not only tastes good but also makes you think of loved ones.",
+   "key": "de643122",
+   "text": "It not only tastes good but also makes you think of loved ones.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/de643122.opus",
+   "ps": "ˌɪt nˌɑt ˈOnli tˈAsts ɡˈʊd bˌʌt ˈɔlsO mˌAks ju θˈɪŋk ʌv lˈʌvd wˈʌnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Eating holiday food together can keep friendships and family ties strong.",
+   "key": "fc8ab0f6",
+   "text": "Eating holiday food together can keep friendships and family ties strong.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/fc8ab0f6.opus",
+   "ps": "ˈiTɪŋ hˈɑlədˌA fˈud təɡˈɛðəɹ kæn kˈip fɹˈɛndʃˌɪps ænd fˈæmᵊli tˈIz stɹˈɔŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Even if you eat alone, it can make you think of home and feel happy.",
+   "key": "40208e5b",
+   "text": "Even if you eat alone, it can make you think of home and feel happy.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/40208e5b.opus",
+   "ps": "ˈivən ɪf ju ˈit əlˈOn , ɪt kæn mˌAk ju θˈɪŋk ʌv hˈOm ænd fˈil hˈæpi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Still, there are many other holidays and places which celebrate with their own holiday food.",
+   "key": "39d7397a",
+   "text": "Still, there are many other holidays and places which celebrate with their own holiday food.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/39d7397a.opus",
+   "ps": "stˈɪl , ðɛɹ ɑɹ mˈɛni ˈʌðəɹ hˈɑlədˌAz ænd plˈAsᵻz wˌɪʧ sˈɛləbɹˌAt wɪð ðɛɹ ˈOn hˈɑlədˌA fˈud ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Can you think of any other holidays or festival foods?",
+   "key": "ca94003f",
+   "text": "Can you think of any other holidays or festival foods?",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/ca94003f.opus",
+   "ps": "kˌæn ju θˈɪŋk ʌv ˈɛni ˈʌðəɹ hˈɑlədˌAz ɔɹ fˈɛstəvᵊl fˈudz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Which ones are your favorites?",
+   "key": "3f00f202",
+   "text": "Which ones are your favorites?",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/3f00f202.opus",
+   "ps": "wˌɪʧ wˈʌnz ɑɹ jʊɹ fˈAvəɹəts ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A. Helping My Neighbor (邻居)",
+   "key": "496d69b1",
+   "text": "A. Helping My Neighbor.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/496d69b1.opus",
+   "ps": "ˈA hˈɛlpɪŋ mˌI nˈAbəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B. Studying English with Songs",
+   "key": "06e440c2",
+   "text": "B. Studying English with Songs.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/06e440c2.opus",
+   "ps": "bˈi stˈʌdiɪŋ ˈɪŋɡlɪʃ wɪð sˈɔŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "C. A Visit to the Sea",
+   "key": "4e9596cd",
+   "text": "C. A Visit to the Sea.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/4e9596cd.opus",
+   "ps": "sˈi ˈA vˈɪzət tə ðə sˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "D. Learning to Draw",
+   "key": "98d92c12",
+   "text": "D. Learning to Draw.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/98d92c12.opus",
+   "ps": "dˈi lˈɜɹnɪŋ tə dɹˈɔ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "E. A Day in the School Garden",
+   "key": "a099dbd0",
+   "text": "E. A Day in the School Garden.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/a099dbd0.opus",
+   "ps": "ˈi ˈA dˈA ɪn ðə skˈul ɡˈɑɹdən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "43. Every Friday, I watch Frozen with my little sister.",
+   "key": "99279fae",
+   "text": "Every Friday, I watch Frozen with my little sister.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/99279fae.opus",
+   "ps": "ˈɛvəɹi fɹˈIdˌA , ˌI wˈɑʧ fɹˈOzən wɪð mI lˈɪTᵊl sˈɪstəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We sing “Let It Go” and play Elsa and Anna.",
+   "key": "3d86b667",
+   "text": "We sing “Let It Go” and play Elsa and Anna.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/3d86b667.opus",
+   "ps": "wˌi sˈɪŋ “ lˈɛt ˌɪt ɡˌO ” ænd plˈA ˈɛlsə ænd ˈænə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The ice magic in the movie is amazing!",
+   "key": "31e3422a",
+   "text": "The ice magic in the movie is amazing!",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/31e3422a.opus",
+   "ps": "ði ˈIs mˈæʤɪk ɪn ðə mˈuvi ɪz əmˈAzɪŋ !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mom says it's good for my English because I can learn some new words from the movie.",
+   "key": "c5e8d9c0",
+   "text": "Mom says it's good for my English because I can learn some new words from the movie.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/c5e8d9c0.opus",
+   "ps": "mˈɑm sˈɛz ɪts ɡˈʊd fɔɹ mI ˈɪŋɡlɪʃ bəkˈʌz ˌI kæn lˈɜɹn sˌʌm nˈu wˈɜɹdz fɹʌm ðə mˈuvi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "That's true!",
+   "key": "2a521f8d",
+   "text": "That's true!",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/2a521f8d.opus",
+   "ps": "ðˈæts tɹˈu !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My English is much better than before.",
+   "key": "5d2c0554",
+   "text": "My English is much better than before.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/5d2c0554.opus",
+   "ps": "mˌI ˈɪŋɡlɪʃ ɪz mˈʌʧ bˈɛTəɹ ðən bəfˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "44. On weekends, my family drives to the beach.",
+   "key": "28df847a",
+   "text": "On weekends, my family drives to the beach.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/28df847a.opus",
+   "ps": "ˌɔn wˈikˌɛndz , mI fˈæmᵊli dɹˈIvz tə ðə bˈiʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We swim in the blue water and enjoy the beauty of the sea.",
+   "key": "c9fb6ec6",
+   "text": "We swim in the blue water and enjoy the beauty of the sea.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/c9fb6ec6.opus",
+   "ps": "wˌi swˈɪm ɪn ðə blˈu wˈɔTəɹ ænd ɪnʤˈY ðə bjˈuTi ʌv ðə sˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dad teaches me to play sand volleyball, and Mom takes photos of the beautiful sea.",
+   "key": "ec6d7e73",
+   "text": "Dad teaches me to play sand volleyball, and Mom takes photos of the beautiful sea.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/ec6d7e73.opus",
+   "ps": "dˈæd tˈiʧᵻz mˌi tə plˈA sˈænd vˈɑlibˌɔl , ænd mˈɑm tˈAks fˈOTˌOz ʌv ðə bjˈuTəfəl sˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "At noon, we eat sandwiches at the beach. I really have a great time!",
+   "key": "345716c6",
+   "text": "At noon, we eat sandwiches at the beach. I really have a great time!",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/345716c6.opus",
+   "ps": "ˌæt nˈun , wi ˈit sˈændwˌɪʧᵻz æt ðə bˈiʧ . ˌI ɹˈiᵊli hæv ɐ ɡɹˈAt tˈIm !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "45. I go to the art club every Thursday.",
+   "key": "ca1c3f71",
+   "text": "I go to the art club every Thursday.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/ca1c3f71.opus",
+   "ps": "ˌI ɡˌO tə ði ˈɑɹt klˈʌb ˈɛvəɹi θˈɜɹzdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The teacher shows us how to draw trees and animals.",
+   "key": "d96a830c",
+   "text": "The teacher shows us how to draw trees and animals.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/d96a830c.opus",
+   "ps": "ðə tˈiʧəɹ ʃˈOz ˌʌs hˌW tə dɹˈɔ tɹˈiz ænd ˈænəmᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In today's class, I draw a beautiful white cat. My classmates say it looks really cute!",
+   "key": "bdf03aba",
+   "text": "In today's class, I draw a beautiful white cat. My classmates say it looks really cute!",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/bdf03aba.opus",
+   "ps": "ɪn tədˈAz klˈæs , ˌI dɹˈɔ ɐ bjˈuTəfəl wˈIt kˈæt . mˌI klˈæsmˌAts sˈA ɪt lˈʊks ɹˈiᵊli kjˈut !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Now I draw pictures for my grandma's birthday card. I hope I can make her happy with my pretty painting.",
+   "key": "82ae8282",
+   "text": "Now I draw pictures for my grandma's birthday card. I hope I can make her happy with my pretty painting.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/82ae8282.opus",
+   "ps": "nˈW ˌI dɹˈɔ pˈɪkʧəɹz fɔɹ mI ɡɹˈændmˌɑz bˈɜɹθdˌA kˈɑɹd . ˌI hˈOp ˌI kæn mˌAk hɜɹ hˈæpi wɪð mI pɹˈɪTi pˈAntɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "46. Our school garden has many vegetables such as tomatoes, carrots, Chinese cabbages and so on. Every Wednesday, we help water the plants and take care of them.",
+   "key": "b5c32899",
+   "text": "Our school garden has many vegetables such as tomatoes, carrots, Chinese cabbages and so on. Every Wednesday, we help water the plants and take care of them.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/b5c32899.opus",
+   "ps": "ˌWəɹ skˈul ɡˈɑɹdən hæz mˈɛni vˈɛʤtəbəlz sˈʌʧ æz təmˈATOz , kˈɛɹəts , ʧˌInˈiz kˈæbɪʤᵻz ænd sˌO ˌɔn . ˈɛvəɹi wˈɛnzdˌA , wi hˈɛlp wˈɔTəɹ ðə plˈænts ænd tˈAk kˈɛɹ ʌv ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Sometimes we pick some and take them home.",
+   "key": "a95f0921",
+   "text": "Sometimes we pick some and take them home.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/a95f0921.opus",
+   "ps": "sˈʌmtˌImz wi pˈɪk sˌʌm ænd tˈAk ðˌɛm hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My mother often cooks soup with them! It tastes better than the supermarket's.",
+   "key": "82f7718b",
+   "text": "My mother often cooks soup with them! It tastes better than the supermarket's.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/82f7718b.opus",
+   "ps": "mˌI mˈʌðəɹ ˈɔfᵊn kˈʊks sˈup wɪð ðˌɛm ! ˌɪt tˈAsts bˈɛTəɹ ðən ðə sˈupəɹmˌɑɹkəts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "47. Mrs. Wang lives next to my house.",
+   "key": "bd18c6e6",
+   "text": "Mrs. Wang lives next to my house.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/bd18c6e6.opus",
+   "ps": "mˈɪsɪz wˈɑŋ lˈɪvz nˈɛkst tə mI hˈWs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She is old and walks slowly.",
+   "key": "beb09761",
+   "text": "She is old and walks slowly.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/beb09761.opus",
+   "ps": "ʃˌi ɪz ˈOld ænd wˈɔks slˈOli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Every Tuesday, I help her carry bags from the shop.",
+   "key": "c6f36f5d",
+   "text": "Every Tuesday, I help her carry bags from the shop.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/c6f36f5d.opus",
+   "ps": "ˈɛvəɹi tˈuzdˌA , ˌI hˈɛlp hɜɹ kˈɛɹi bˈæɡz fɹʌm ðə ʃˈɑp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Sometimes we water her flowers or talk about her cat.",
+   "key": "56c7654e",
+   "text": "Sometimes we water her flowers or talk about her cat.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/56c7654e.opus",
+   "ps": "sˈʌmtˌImz wi wˈɔTəɹ hɜɹ flˈWəɹz ɔɹ tˈɔk əbˈWt hɜɹ kˈæt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She gives me candies and tells funny stories about the past.",
+   "key": "6dee9e2a",
+   "text": "She gives me candies and tells funny stories about the past.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/6dee9e2a.opus",
+   "ps": "ʃˌi ɡˈɪvz mˌi kˈændiz ænd tˈɛlz fˈʌni stˈɔɹiz əbˈWt ðə pˈæst ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "And I like to read newspapers to her.",
+   "key": "8588fee5",
+   "text": "And I like to read newspapers to her.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/8588fee5.opus",
+   "ps": "ˌænd ˌI lˈIk tə ɹˈid nˈuzpˌApəɹz tə hˌɜɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My mom says helping others is good.",
+   "key": "0a4be3d5",
+   "text": "My mom says helping others is good.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/0a4be3d5.opus",
+   "ps": "mˌI mˈɑm sˈɛz hˈɛlpɪŋ ˈʌðəɹz ɪz ɡˈʊd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Hi, Dale! Do you like animals?",
+   "key": "556e457d",
+   "text": "A: Hi, Dale! Do you like animals?",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/556e457d.opus",
+   "ps": "ˈA : hˈI , dˈAl ! dˈu ju lˈIk ˈænəmᵊlz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Yes, and I like to go to the zoo.",
+   "key": "fe2852e6",
+   "text": "B: Yes, and I like to go to the zoo.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/fe2852e6.opus",
+   "ps": "bˈi : jˈɛs , ænd ˌI lˈIk tə ɡˌO tə ðə zˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Wow! How often do you go to the zoo?",
+   "key": "d0a9ed35",
+   "text": "A: Wow! How often do you go to the zoo?",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/d0a9ed35.opus",
+   "ps": "ˈA : wˈW ! hˌW ˈɔfᵊn dˈu ju ɡˌO tə ðə zˈu ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Once a month.",
+   "key": "ab8a3b4f",
+   "text": "B: Once a month.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/ab8a3b4f.opus",
+   "ps": "bˈi : wˈʌns ɐ mˈʌnθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: So, which animal do you like best?",
+   "key": "b0cc6081",
+   "text": "A: So, which animal do you like best?",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/b0cc6081.opus",
+   "ps": "ˈA : sˌO , wˌɪʧ ˈænəmᵊl dˈu ju lˈIk bˈɛst ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Pandas are my favorite. I like to see them first when I go to the zoo.",
+   "key": "e4f300db",
+   "text": "B: Pandas are my favorite. I like to see them first when I go to the zoo.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/e4f300db.opus",
+   "ps": "bˈi : pˈændəz ɑɹ mI fˈAvəɹət . ˌI lˈIk tə sˈi ðˌɛm fˈɜɹst wˌɛn ˌI ɡˌO tə ðə zˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Why do you like them?",
+   "key": "65355186",
+   "text": "A: Why do you like them?",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/65355186.opus",
+   "ps": "ˈA : wˌI dˈu ju lˈIk ðˌɛm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Because they are so cute with their black and white fur.",
+   "key": "b2a67582",
+   "text": "B: Because they are so cute with their black and white fur.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/b2a67582.opus",
+   "ps": "bˈi : bəkˈʌz ðA ɑɹ sˌO kjˈut wɪð ðɛɹ blˈæk ænd wˈIt fˈɜɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Pandas are very special animals. Do you know what they eat?",
+   "key": "ceb43c67",
+   "text": "A: Pandas are very special animals. Do you know what they eat?",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/ceb43c67.opus",
+   "ps": "ˈA : pˈændəz ɑɹ vˈɛɹi spˈɛʃᵊl ˈænəmᵊlz . dˈu ju nˈO wˌʌt ðA ˈit ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Yes. Pandas spend most of their time eating bamboo. They eat about 12 hours a day!",
+   "key": "10d3f17f",
+   "text": "B: Yes. Pandas spend most of their time eating bamboo. They eat about 12 hours a day!",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/10d3f17f.opus",
+   "ps": "bˈi : jˈɛs . pˈændəz spˈɛnd mˈOst ʌv ðɛɹ tˈIm ˈiTɪŋ bˌæmbˈu . ðˌA ˈit əbˈWt twˈɛlv ˈWəɹz ɐ dˈA !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: That's so funny!",
+   "key": "d73a91ac",
+   "text": "A: That's so funny!",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/d73a91ac.opus",
+   "ps": "ˈA : ðˈæts sˌO fˈʌni !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: And they're good at climbing. They can climb up high trees easily. It's a good way to relax by watching them climb trees. It's amazing!",
+   "key": "ae87ec15",
+   "text": "B: And they're good at climbing. They can climb up high trees easily. It's a good way to relax by watching them climb trees. It's amazing!",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/ae87ec15.opus",
+   "ps": "bˈi : ˌænd ðɛɹ ɡˈʊd æt klˈImɪŋ . ðˌA kæn klˈIm ˌʌp hˈI tɹˈiz ˈizᵊli . ˌɪts ɐ ɡˈʊd wˈA tə ɹəlˈæks bI wˈɑʧɪŋ ðˌɛm klˈIm tɹˈiz . ˌɪts əmˈAzɪŋ !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“How did you make it, Dad?",
+   "key": "a9059f3e",
+   "text": "“How did you make it, Dad?",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/a9059f3e.opus",
+   "ps": "“ hˌW dˈɪd ju mˌAk ɪt , dˈæd ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "How did you stop smoking (抽烟) when you were young?”",
+   "key": "c636f909",
+   "text": "How did you stop smoking when you were young?”.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/c636f909.opus",
+   "ps": "hˌW dˈɪd ju stˈɑp smˈOkɪŋ wˌɛn ju wɜɹ jˈʌŋ ? ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I ask him when I know he was actually a heavy smoker 20 years ago.",
+   "key": "2eb5f052",
+   "text": "I ask him when I know he was actually a heavy smoker 20 years ago.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/2eb5f052.opus",
+   "ps": "ˌI ˈæsk hˌɪm wˌɛn ˌI nˈO hi wʌz ˈækʧəwəli ɐ hˈɛvi smˈOkəɹ twˈɛnti jˈɪɹz əɡˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For my health, he tells my mom he won't smoke any more after I am born (出生).",
+   "key": "cc2f8421",
+   "text": "For my health, he tells my mom he won't smoke any more after I am born.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/cc2f8421.opus",
+   "ps": "fˌɔɹ mI hˈɛlθ , hi tˈɛlz mI mˈɑm hi wOnt smˈOk ˈɛni mˈɔɹ ˈæftəɹ ˌI ɐm bˈɔɹn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Of course, my mother doesn't believe him because he says the same words so many times.",
+   "key": "b30229be",
+   "text": "Of course, my mother doesn't believe him because he says the same words so many times.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/b30229be.opus",
+   "ps": "ˌʌv kˈɔɹs , mI mˈʌðəɹ dˈʌzᵊnt bəlˈiv hˌɪm bəkˈʌz hi sˈɛz ðə sˈAm wˈɜɹdz sˌO mˈɛni tˈImz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She thinks he will start smoking again in just a few days.",
+   "key": "3d0d10ec",
+   "text": "She thinks he will start smoking again in just a few days.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/3d0d10ec.opus",
+   "ps": "ʃˌi θˈɪŋks hi wɪl stˈɑɹt smˈOkɪŋ əɡˈɛn ɪn ʤˈʌst ɐ fjˈu dˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, that never happens (发生).",
+   "key": "177fa3f1",
+   "text": "However, that never happens.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/177fa3f1.opus",
+   "ps": "hWˈɛvəɹ , ðæt nˈɛvəɹ hˈæpənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“I have a little poem (诗).",
+   "key": "d75e6fc3",
+   "text": "“I have a little poem.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/d75e6fc3.opus",
+   "ps": "“ ˌI hæv ɐ lˈɪTᵊl pˈOəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I read it to myself four to five times a day,” my father says. “The words are a big help.",
+   "key": "e47aba5e",
+   "text": "I read it to myself four to five times a day,” my father says. “The words are a big help.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/e47aba5e.opus",
+   "ps": "ˌI ɹˈid ɪt tə mIsˈɛlf fˈɔɹ tə fˈIv tˈImz ɐ dˈA , ” mI fˈɑðəɹ sˈɛz . “ ðə wˈɜɹdz ɑɹ ɐ bˈɪɡ hˈɛlp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They tell me that it is not that hard and I can make it.”",
+   "key": "3cf299ae",
+   "text": "They tell me that it is not that hard and I can make it.”.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/3cf299ae.opus",
+   "ps": "ðˌA tˈɛl mˌi ðæt ɪt ɪz nˌɑt ðæt hˈɑɹd ænd ˌI kæn mˌAk ɪt . ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“What poem?” I ask.",
+   "key": "46d2728d",
+   "text": "“What poem?” I ask.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/46d2728d.opus",
+   "ps": "“ wˌʌt pˈOəm ? ” ˌI ˈæsk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“Nothing, just a little one.” My father says with a shy look on his face.",
+   "key": "9260f965",
+   "text": "“Nothing, just a little one.” My father says with a shy look on his face.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/9260f965.opus",
+   "ps": "“ nˈʌθɪŋ , ʤˈʌst ɐ lˈɪTᵊl wˈʌn . ” mˌI fˈɑðəɹ sˈɛz wɪð ɐ ʃˈI lˈʊk ˌɔn hɪz fˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Then he shows me the poem.",
+   "key": "314b54b7",
+   "text": "Then he shows me the poem.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/314b54b7.opus",
+   "ps": "ðˈɛn hi ʃˈOz mˌi ðə pˈOəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It is really easy but very beautiful.",
+   "key": "7850f077",
+   "text": "It is really easy but very beautiful.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/7850f077.opus",
+   "ps": "ˌɪt ɪz ɹˈiᵊli ˈizi bˌʌt vˈɛɹi bjˈuTəfəl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I don't know the name of the poem but I really like it.",
+   "key": "38e5199b",
+   "text": "I don't know the name of the poem but I really like it.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/38e5199b.opus",
+   "ps": "ˌI dˈOnt nˈO ðə nˈAm ʌv ðə pˈOəm bˌʌt ˌI ɹˈiᵊli lˈIk ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "About a month after this talk with my father, I go to a bookstore.",
+   "key": "423135f4",
+   "text": "About a month after this talk with my father, I go to a bookstore.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/423135f4.opus",
+   "ps": "əbˈWt ɐ mˈʌnθ ˈæftəɹ ðɪs tˈɔk wɪð mI fˈɑðəɹ , ˌI ɡˌO tə ɐ bˈʊkstˌɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There I see a special calendar (日历).",
+   "key": "9af676e7",
+   "text": "There I see a special calendar.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/9af676e7.opus",
+   "ps": "ðˌɛɹ ˌI sˈi ɐ spˈɛʃᵊl kˈæləndəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For each day of the year, there are some encouraging words, or smart sayings, or a wise poem.",
+   "key": "f537fa6a",
+   "text": "For each day of the year, there are some encouraging words, or smart sayings, or a wise poem.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/f537fa6a.opus",
+   "ps": "fˌɔɹ ˈiʧ dˈA ʌv ðə jˈɪɹ , ðɛɹ ɑɹ sˌʌm ɪnkˈɜɹɪʤɪŋ wˈɜɹdz , ɔɹ smˈɑɹt sˈAɪŋz , ɔɹ ɐ wˈIz pˈOəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I quickly open the calendar to Nov. 10 to see what words are for me.",
+   "key": "52adb024",
+   "text": "I quickly open the calendar to November 10 to see what words are for me.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/52adb024.opus",
+   "ps": "ˌI kwˈɪkli ˈOpᵊn ðə kˈæləndəɹ tə nOvˈɛmbəɹ tˈɛn tə sˈi wˌʌt wˈɜɹdz ɑɹ fɔɹ mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I am so moved that tears run down my face.",
+   "key": "9bb3e2eb",
+   "text": "I am so moved that tears run down my face.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/9bb3e2eb.opus",
+   "ps": "ˌI ɐm sˌO mˈuvd ðæt tˈɪɹz ɹˈʌn dˌWn mI fˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "On that page, I see the same poem that helps my father for all those years!",
+   "key": "0d83d65f",
+   "text": "On that page, I see the same poem that helps my father for all those years!",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/0d83d65f.opus",
+   "ps": "ˌɔn ðˈæt pˈAʤ , ˌI sˈi ðə sˈAm pˈOəm ðæt hˈɛlps mI fˈɑðəɹ fɔɹ ˈɔl ðOz jˈɪɹz !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It is called A Father's Love for a Daughter.",
+   "key": "ff0634d8",
+   "text": "It is called A Father's Love for a Daughter.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/ff0634d8.opus",
+   "ps": "ˌɪt ɪz kˈɔld ɐ fˈɑðəɹz lˈʌv fɔɹ ɐ dˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Health is very important to us. As a middle school student, I try my best to live a healthy life.",
+   "key": "c5d488b8",
+   "text": "Health is very important to us. As a middle school student, I try my best to live a healthy life.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/c5d488b8.opus",
+   "ps": "hˈɛlθ ɪz vˈɛɹi ɪmpˈɔɹtᵊnt tʊ ˌʌs . ˌæz ɐ mˈɪdᵊl skˈul stˈudᵊnt , ˌI tɹˈI mI bˈɛst tə lˈɪv ɐ hˈɛlθi lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "First, I have good eating habits. I eat fresh vegetables and fruit every day, drink water instead of sweet drinks, and seldom eat fast food.",
+   "key": "8cf405e7",
+   "text": "First, I have good eating habits. I eat fresh vegetables and fruit every day, drink water instead of sweet drinks, and seldom eat fast food.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/8cf405e7.opus",
+   "ps": "fˈɜɹst , ˌI hæv ɡˈʊd ˈiTɪŋ hˈæbəts . ˌI ˈit fɹˈɛʃ vˈɛʤtəbəlz ænd fɹˈut ˈɛvəɹi dˈA , dɹˈɪŋk wˈɔTəɹ ɪnstˈɛd ʌv swˈit dɹˈɪŋks , ænd sˈɛldəm ˈit fˈæst fˈud ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Second, I exercise regularly. I jog every morning and play ping-pong three times a week to keep fit.",
+   "key": "cd5c2c63",
+   "text": "Second, I exercise regularly. I jog every morning and play ping-pong three times a week to keep fit.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/cd5c2c63.opus",
+   "ps": "sˈɛkənd , ˌI ˈɛksəɹsˌIz ɹˈɛɡjələɹli . ˌI ʤˈɑɡ ˈɛvəɹi mˈɔɹnɪŋ ænd plˈA pˈɪŋpˌɔŋ θɹˈi tˈImz ɐ wˈik tə kˈip fˈɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Third, I use a health app to count my steps and record my exercise progress. It encourages me to keep going.",
+   "key": "878343c7",
+   "text": "Third, I use a health app to count my steps and record my exercise progress. It encourages me to keep going.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/878343c7.opus",
+   "ps": "θˈɜɹd , ˌI jˈuz ɐ hˈɛlθ ˈæp tə kˈWnt mI stˈɛps ænd ɹəkˈɔɹd mI ˈɛksəɹsˌIz pɹˈɑɡɹəs . ˌɪt ɪnkˈɜɹɪʤᵻz mˌi tə kˈip ɡˈOɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Besides, I go to bed early to get enough sleep.",
+   "key": "2768b66e",
+   "text": "Besides, I go to bed early to get enough sleep.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/2768b66e.opus",
+   "ps": "bəsˈIdz , ˌI ɡˌO tə bˈɛd ˈɜɹli tə ɡɛt ɪnˈʌf slˈip ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Thanks to these healthy habits, I feel strong, happy, and full of energy every day!",
+   "key": "9cb1b4b7",
+   "text": "Thanks to these healthy habits, I feel strong, happy, and full of energy every day!",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/9cb1b4b7.opus",
+   "ps": "θˈæŋks tə ðiz hˈɛlθi hˈæbəts , ˌI fˈil stɹˈɔŋ , hˈæpi , ænd fˈʊl ʌv ˈɛnəɹʤi ˈɛvəɹi dˈA !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We can't kill animals because they are our friends.",
+   "key": "29d18ada",
+   "text": "We can't kill animals because they are our friends.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/29d18ada.opus",
+   "ps": "wˌi kˈænt kˈɪl ˈænəmᵊlz bəkˈʌz ðA ɑɹ ˌWəɹ fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Can you put on your seat belt?",
+   "key": "d7d221de",
+   "text": "Can you put on your seat belt?",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/d7d221de.opus",
+   "ps": "kˌæn ju pˌʊt ˌɔn jʊɹ sˈit bˈɛlt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I don't like snakes because they are dangerous.",
+   "key": "7c84bb0c",
+   "text": "I don't like snakes because they are dangerous.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/7c84bb0c.opus",
+   "ps": "ˌI dˈOnt lˈIk snˈAks bəkˈʌz ðA ɑɹ dˈAnʤəɹəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Do you think this good habit is common among young people?",
+   "key": "953f52d5",
+   "text": "Do you think this good habit is common among young people?",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/953f52d5.opus",
+   "ps": "dˈu ju θˈɪŋk ðɪs ɡˈʊd hˈæbət ɪz kˈɑmən əmˈʌŋ jˈʌŋ pˈipᵊl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Our English teacher feels really happy about our progress.",
+   "key": "3003791b",
+   "text": "Our English teacher feels really happy about our progress.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/3003791b.opus",
+   "ps": "ˌWəɹ ˈɪŋɡlɪʃ tˈiʧəɹ fˈilz ɹˈiᵊli hˈæpi əbˈWt ˌWəɹ pɹˈɑɡɹəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Every elephant counts.",
+   "key": "367ac197",
+   "text": "Every elephant counts.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/367ac197.opus",
+   "ps": "ˈɛvəɹi ˈɛləfənt kˈWnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There are many foxes in the picture.",
+   "key": "e945400f",
+   "text": "There are many foxes in the picture.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/e945400f.opus",
+   "ps": "ðˌɛɹ ɑɹ mˈɛni fˈɑksᵻz ɪn ðə pˈɪkʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This notebook is Helen's and this green pen is hers too.",
+   "key": "8c1ec993",
+   "text": "This notebook is Helen's and this green pen is hers too.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/8c1ec993.opus",
+   "ps": "ðˌɪs nˈOtbˌʊk ɪz hˈɛlənz ænd ðɪs ɡɹˈin pˈɛn ɪz hɜɹz tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My pet dog is quite friendly.",
+   "key": "acd4b155",
+   "text": "My pet dog is quite friendly.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/acd4b155.opus",
+   "ps": "mˌI pˈɛt dˈɔɡ ɪz kwˈIt fɹˈɛndli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Our English teacher encourages us to listen to some English songs every day.",
+   "key": "fd2a762d",
+   "text": "Our English teacher encourages us to listen to some English songs every day.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/fd2a762d.opus",
+   "ps": "ˌWəɹ ˈɪŋɡlɪʃ tˈiʧəɹ ɪnkˈɜɹɪʤᵻz ˌʌs tə lˈɪsᵊn tə sˌʌm ˈɪŋɡlɪʃ sˈɔŋz ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I don't like this way to go there, but I have no choice.",
+   "key": "f9d1201f",
+   "text": "I don't like this way to go there, but I have no choice.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/f9d1201f.opus",
+   "ps": "ˌI dˈOnt lˈIk ðɪs wˈA tə ɡˌO ðˈɛɹ , bˌʌt ˌI hæv nˈO ʧˈYs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "choices",
+   "key": "f796e83f",
+   "text": "choices.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/f796e83f.opus",
+   "ps": "ʧˈYsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Where are penguins from?",
+   "key": "e794c8c6",
+   "text": "Where are penguins from?",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/e794c8c6.opus",
+   "ps": "wˌɛɹ ɑɹ pˈɛŋɡwᵊnz fɹʌm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Where do penguins come from?",
+   "key": "5d09f13b",
+   "text": "Where do penguins come from?",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/5d09f13b.opus",
+   "ps": "wˌɛɹ dˈu pˈɛŋɡwᵊnz kˈʌm fɹʌm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I'd like a cup of tea.",
+   "key": "860c1572",
+   "text": "I'd like a cup of tea.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/860c1572.opus",
+   "ps": "ˌId lˈIk ɐ kˈʌp ʌv tˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I'd like some tea.",
+   "key": "17b97e8a",
+   "text": "I'd like some tea.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/17b97e8a.opus",
+   "ps": "ˌId lˈIk sˌʌm tˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I would like a cup of tea.",
+   "key": "abe1cfe8",
+   "text": "I would like a cup of tea.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/abe1cfe8.opus",
+   "ps": "ˌI wʊd lˈIk ɐ kˈʌp ʌv tˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Why do you like jumping rope?",
+   "key": "db10acb9",
+   "text": "Why do you like jumping rope?",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/db10acb9.opus",
+   "ps": "wˌI dˈu ju lˈIk ʤˈʌmpɪŋ ɹˈOp ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Why do you like to jump rope?",
+   "key": "4a8ef1d2",
+   "text": "Why do you like to jump rope?",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/4a8ef1d2.opus",
+   "ps": "wˌI dˈu ju lˈIk tə ʤˈʌmp ɹˈOp ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Why do you often jump rope?",
+   "key": "e5783856",
+   "text": "Why do you often jump rope?",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/e5783856.opus",
+   "ps": "wˌI dˈu ju ˈɔfᵊn ʤˈʌmp ɹˈOp ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Whose ping-pong bat is this?",
+   "key": "0970dc2a",
+   "text": "Whose ping-pong bat is this?",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/0970dc2a.opus",
+   "ps": "hˌuz pˈɪŋpˌɔŋ bˈæt ɪz ðˈɪs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Whose ping-pong bat is it?",
+   "key": "71d49c6d",
+   "text": "Whose ping-pong bat is it?",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/71d49c6d.opus",
+   "ps": "hˌuz pˈɪŋpˌɔŋ bˈæt ɪz ɪt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Whose ping-pong bat is that?",
+   "key": "a28c81f9",
+   "text": "Whose ping-pong bat is that?",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/a28c81f9.opus",
+   "ps": "hˌuz pˈɪŋpˌɔŋ bˈæt ɪz ðˈæt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Don't use the phone in class.",
+   "key": "431d1a8a",
+   "text": "Don't use the phone in class.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/431d1a8a.opus",
+   "ps": "dˈOnt jˈuz ðə fˈOn ɪn klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Don't bring our phones to class.",
+   "key": "c74d7d89",
+   "text": "Don't bring our phones to class.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/c74d7d89.opus",
+   "ps": "dˈOnt bɹˈɪŋ ˌWəɹ fˈOnz tə klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You mustn't use the phone at school.",
+   "key": "30c08469",
+   "text": "You mustn't use the phone at school.",
+   "file": "audio/s/jn-7-eng-b-huaiyin-mid-2025/30c08469.opus",
+   "ps": "jˌu mˈʌsᵊnt jˈuz ðə fˈOn æt skˈul ."
+  }
+ ]
+}
