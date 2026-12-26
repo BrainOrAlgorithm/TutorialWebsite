@@ -27,6 +27,7 @@ for (const f of fs.readdirSync(path.join(ROOT, "papers")).filter((x) => x.endsWi
 ["illustrations-g7.js", "illustrations-g8.js", "illustrations-g9.js", "illustrations-phy9.js", "illustrations-zk-sit.js", "illustrations-hd-overrides.js"].forEach(run);
 run("paper-core.js");
 const C = ctx.QCCore, T = require("../topics.js");
+const { withSize } = require("./figsize.js");                     // 配图显示多宽：按图里字的大小算
 // 给每张配图补上真实宽高（打开页面时不再跳动，并据此决定放在题干右侧还是下方），去掉写死的行内样式
 const dimCache = {};
 function dims(src) {
@@ -74,7 +75,7 @@ const index = all.map((p) => {
   // 图片说明在图没加载出来时会显示给学生看：选项图只写“第几题选项几的图”，题图说明里说破对错的也换成中性的
   const hideAnswer = (h, t) => (t ? h.replace(/(alt|aria-label)="([^"]*)"/g, (m, a, v) => (/选项/.test(t) || /正确|错误|答案|(?:轴|中心|非|双重)对称图/.test(v) ? `${a}="${t}"` : m)) : h);
   const ill = {};
-  ids.forEach((id) => { const h = id && C.getIllustrationSVG(id); if (h) ill[id] = ansIds.has(id) ? fixImg(h) : hideAnswer(fixImg(h), plainAlt[id]); });
+  ids.forEach((id) => { const h = id && C.getIllustrationSVG(id); if (h) ill[id] = withSize(ansIds.has(id) ? fixImg(h) : hideAnswer(fixImg(h), plainAlt[id])); });
   const visJS = Object.keys(ill).length || Object.keys(map).length ? `QCData.vis(${JSON.stringify(ill)},${JSON.stringify(map)});\n` : "";
   if (visJS) fs.writeFileSync(path.join(ROOT, "data/vis", p.id + ".js"), visJS);
   let src = fileOf[p.id], body;
