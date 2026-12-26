@@ -326,7 +326,7 @@ window.JINAN_PAPERS.push({
           "score": 1.5,
           "knowledgePoint": "长对话理解 · 价格计算与方案取舍（单价 × 次数 × 人数）",
           "keyPoint": "明确否定全天通票（No, it's not worth it），按单次计费：$2.5 × 2 次（往返）× 2 人 = $10",
-          "analysis": "**① 原文定位**：男士说明资费：“A **single ride is $2.5**, and a full-day pass is $10.” 女士问是否买全天通票，男士明确拒绝：“**No, it's not worth it.** We're only riding to the cinema and back. **That's two rides for each of us.**”\n**② 精确计算**：\n- 单次骑行：$2.5；\n- 每人往返骑行 2 次：`$2.5 × 2 = $5`/人；\n- 两人（`they` / `each of us`）合计：`$5 × 2 = $10`。\n**③ 勘误说明**：原网传打印版参考答案此处误印为 C（$20 对应两人各买 $10 全天通票的费用，但录音中男士明确说 `No, it's not worth it` 否定了通票方案）。经逐字核对原卷真实录音与原文，两人按单次租借共需花费 **$10**，本题正确答案为 **B**。\n**结论**：选 B。",
+          "analysis": "**① 原文定位**：男士说明资费：“A **single ride is $2.5**, and a full-day pass is $10.” 女士问是否买全天通票，男士明确拒绝：“**No, it's not worth it.** We're only riding to the cinema and back. **That's two rides for each of us.**”\n**② 精确计算**：\n- 单次骑行：$2.5；\n- 每人往返骑行 2 次：`$2.5 × 2 = $5`/人；\n- 两人（`they` / `each of us`）合计：`$5 × 2 = $10`。\n**③ 易错提醒**：不要选 C。$20 是两个人各买一张 $10 全天通票的钱，但是男士说 `No, it's not worth it`（不划算），没有买通票。\n**结论**：选 B。",
           "handout": {
             "core": "单次 $2.5 × 往返 2 次 × 2 人 = $10（选 B）；明确拒绝每人 $10（共 $20）的全天通票。",
             "trap": "① 漏乘“2 人”会误选 A（$5）；② 误按全天通票 $10 × 2 算会误选 C（$20）。",

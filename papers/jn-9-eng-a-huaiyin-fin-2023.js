@@ -21,7 +21,7 @@ window.JINAN_PAPERS.push({
   "duration": 120,
   "examTime": "120 分钟（含听力，满分 150 分）",
   "listeningAudio": "audio/l/jn-9-eng-a-huaiyin-fin-2023.opus",
-  "summary": "完整收录《2022-2023学年济南市槐荫区九年级上学期期末英语试题》（全卷150分、120分钟）及原卷原声听力录音、逐句校对完整听力原文与参考答案：第一部分听力测试（1–20题，含句子辨听、5段日常短对话、Tom与同学交流九年级学习与约打网球长对话、中国风筝历史与潍坊风筝节短文，已据原声录音订正第18题网传答案勘误）；第二部分完形填空（小查理在父母启发下一点一滴铲出雪中路径的成长哲理故事）；第三部分补全对话（Sally街头问路与乘5路公交车前往警察局）；第四部分阅读理解4篇（A篇芝加哥儿童博物馆展项与开放时间表、B篇冬奥滑雪冠军徐梦桃二十年追梦历程、C篇山脚夫妇四十载共享苹果派的暖心默契、D篇好奇心的实用益处与培养方法）；第五部分阅读填空（中西方起名寓意与文化探源）；第六部分阅读理解七选五（网络短视频的优势、隐忧与理性看待）；第七部分情境运用5幅看图写话及《槐荫英语日报》“My School Life”英语征文。配齐6幅高清矢量图卡、全卷专题讲义、逐题精析、双语精译与高分写作指导。",
+  "summary": "完整收录《2022-2023学年济南市槐荫区九年级上学期期末英语试题》（全卷150分、120分钟）及原卷原声听力录音、逐句校对完整听力原文与参考答案：第一部分听力测试（1–20题，含句子辨听、5段日常短对话、Tom与同学交流九年级学习与约打网球长对话、中国风筝历史与潍坊风筝节短文）；第二部分完形填空（小查理在父母启发下一点一滴铲出雪中路径的成长哲理故事）；第三部分补全对话（Sally街头问路与乘5路公交车前往警察局）；第四部分阅读理解4篇（A篇芝加哥儿童博物馆展项与开放时间表、B篇冬奥滑雪冠军徐梦桃二十年追梦历程、C篇山脚夫妇四十载共享苹果派的暖心默契、D篇好奇心的实用益处与培养方法）；第五部分阅读填空（中西方起名寓意与文化探源）；第六部分阅读理解七选五（网络短视频的优势、隐忧与理性看待）；第七部分情境运用5幅看图写话及《槐荫英语日报》“My School Life”英语征文。配齐6幅高清矢量图卡、全卷专题讲义、逐题精析、双语精译与高分写作指导。",
   "sourceNote": "济南市槐荫区 2022–2023 学年度第一学期九年级期末质量检测英语真题卷（2023.01，共10页原卷 + 原声听力音频 + 参考答案及解析）",
   "sections": [
     {
@@ -730,7 +730,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "knowledgePoint": "短文理解 · 制作材料与绘制图案区分（paint animals and lively characters）",
           "keyPoint": "短文理解 · 制作材料与绘制图案区分（paint animals and lively characters）",
-          "analysis": "短文先介绍风筝材质：“They are usually made of bamboo, paper or cloth.”（通常由竹子、纸或布制成），紧接着说明彩绘图案：“People often **paint pictures of animals and lively characters** on the kites.”（人们常在风筝上画动物和生动的人物形象）。题干问的是 **paint on the kites**（画在风筝上的内容），故应选 C。（注：部分网传参考答案误印为 A，核对原声录音确为 C。）",
+          "analysis": "短文先介绍风筝材质：“They are usually made of bamboo, paper or cloth.”（通常由竹子、纸或布制成），紧接着说明彩绘图案：“People often **paint pictures of animals and lively characters** on the kites.”（人们常在风筝上画动物和生动的人物形象）。题干问的是 **paint on the kites**（画在风筝上的内容），故应选 C。",
           "handout": {
             "core": "paint pictures of animals and lively characters → Animals and characters（C）。",
             "trap": "A 项 Bamboo 是风筝骨架材料（made of），而非绘制图案（paint on），切勿混淆！",

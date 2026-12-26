@@ -24,7 +24,7 @@ window.JINAN_PAPERS.push({
   "duration": 100,
   "examTime": "笔试 100 分钟（原卷含听力共 150 分 / 120 分钟）",
   "summary": "完整收录2024年3月济南市高新区九年级学考一轮复习诊断性测试（零模）英语真题卷笔试全部120分真题（保留原卷笔试题号21–80及25分作文）：完形填空童年夏日穿过玉米地偷西瓜的成长趣事；补全对话畅聊上周末北京天安门故宫游与新建动物园见闻；阅读理解A篇新加坡饮料营养等级标签NUTRI-GRADE图表、B篇马克在奶奶陶器工作室学做陶碗悟出坚持之道、C篇挪威科学家研发水下污染监测机器人、D篇海洋科普揭秘鲸鱼为何难以在淡水中久活；阅读填空中国“雪乡”伐木工人樊兆义开民宿带动冰雪旅游；阅读理解七选五心理调适与烦恼应对指南；情境运用5幅看图写话（黑色T恤衫、周末放风筝、拥有自行车三年、1946年发明电脑、昨天下雨）及命题作文《My Best Gift》。核对全部参考答案，配齐6幅配套图示、逐句双语精译、情境运用讲解卡与写作全指导。",
-  "sourceNote": "高新区2024年学考一轮复习诊断性测试九年级英语试题（2024.03，原卷含听力30分共150分；本在线版完整收录全部120分笔试真题，保留原卷笔试题号21–80及25分作文；原卷阅读D篇误印题号61–65已按参考答案还原为56–60，阅读填空61/67题已据语境与语法修正网传答案页笔误）",
+  "sourceNote": "高新区2024年学考一轮复习诊断性测试九年级英语试题（2024.03，原卷含听力30分共150分；本在线版完整收录全部120分笔试真题，保留原卷笔试题号21–80及25分作文；原卷阅读D篇误印题号61–65已按参考答案还原为56–60）",
   "sections": [
     {
       "id": "sec-cloze",
@@ -2975,7 +2975,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "一般过去时 · 时间状语 In the past 配不规则过去式（make → made）",
-          "analysis": "句首有明确的一般过去时时间状语“In the past”（在过去），且紧接其后的并列句“But it was difficult ... because the snow was too heavy ... Many workers had to ...”全部采用一般过去时，因此谓语动词 make 须用过去式 made，构成短语 make a living（谋生）。（注：网传答案页此处误印为原形 make，结合语境及语法规范正解应为 made。）参考答案：made。",
+          "analysis": "句首有明确的一般过去时时间状语“In the past”（在过去），且紧接其后的并列句“But it was difficult ... because the snow was too heavy ... Many workers had to ...”全部采用一般过去时，因此谓语动词 make 须用过去式 made，构成短语 make a living（谋生）。参考答案：made。",
           "handout": {
             "core": "句首 In the past + 下文 was / had to 均为过去时 → make 变过去式 made。",
             "trap": "牢记不规则动词变化 make – made – made，不可受前句 is 干扰误填原形。",
@@ -3094,7 +3094,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 1.5,
           "knowledgePoint": "数词转换 · 定冠词 the 后基数词变序数词（in the first year）",
-          "analysis": "空前已有定冠词 the，空后是单数可数名词 year，括号内提示词为基数词 one；表示“在第一年”须将基数词 one 变为序数词 first，构成“in the first year”。（注：网传答案页此处误印为 the，但原句空前已有 the 且提示词为 one，正解应为 first。）参考答案：first。",
+          "analysis": "空前已有定冠词 the，空后是单数可数名词 year，括号内提示词为基数词 one；表示“在第一年”须将基数词 one 变为序数词 first，构成“in the first year”。参考答案：first。",
           "handout": {
             "core": "in the + 序数词 + year + 提示词 (one) → one 变序数词 first。",
             "trap": "注意不规则序数词拼写：one → first，two → second，three → third。",

@@ -1886,7 +1886,7 @@
     const vocab = q.handout && Array.isArray(q.handout.vocab) ? q.handout.vocab.filter(Boolean) : [];
     const more = listenOnly || q.solution ? "" : [
       kp && !String(q.analysis || "").includes(kp) ? row("考点", `<p>${renderRichText(kp)}</p>`, "is-kp") : "",
-      core && !q.enx && !(en && String(q.analysis).length > 160) && core !== kp && !String(q.analysis || "").includes(core) ? row("讲解", `<p>${renderRichText(core)}</p>`) : "",
+      core && !q.enx && !(en && String(q.analysis).length > 160) && core !== kp && !String(q.analysis || "").includes(core) ? row("关键", `<p>${renderRichText(core)}</p>`) : "",
       trap && !kp.includes(trap) ? row("易错", `<p>${renderRichText(trap)}</p>`, "is-trap") : "",
       vocab.length && !q.enx && !hasTranslation(sec) ? row("积累", `<p class="x-voc">${vocab.map((v) => `<span>${renderRichText(String(v))}</span>`).join("")}</p>`) : ""
     ].join("");
@@ -1896,7 +1896,7 @@
     return `
       <div class="x-ana">
         <div class="x-ans ${!listenOnly && !pend && (res.self || String((q.solution && q.solution.answer) || q.answer || "").split("|")[0].length > 36) ? "is-long" : ""}"><span>${listenOnly ? "原卷答案" : "答案"}</span>${pend ? `<em>${listenOnly ? "原卷没有附听力答案" : "待补录"}</em>` : q.solution && q.solution.answer ? `<strong class="is-math">${/^[A-G]+$/.test(String(q.solution.answer).trim()) ? `${escapeHTML(q.solution.answer)}${ansBody(sec, q)}` : subjectNow() === "语文" ? cnAnswer(q.solution.answer) : renderMathText(q.solution.answer)}</strong>` : `<strong>${formatDisplayAnswer(q.answer)}</strong>${enOpt && getOptionBody(enOpt) ? `<span class="en-ansx"><span lang="en">${renderRichText(getOptionBody(enOpt))}</span>${enZh ? `<span class="en-gl">${escapeHTML(typo(enZh))}</span>` : ""}</span>` : ""}`}${wrongPick ? `<i>你的答案：${escapeHTML(userVal)}</i>` : ""}</div>
-        ${pend && !listenOnly ? '<p class="x-para">这道题的官方答案还没有补录，本题不计分，也不会进错题本。</p>' : ""}
+        ${pend && !listenOnly ? '<p class="x-para">这道题的参考答案还没有补录，本题不计分，也不会进错题本。</p>' : ""}
         ${ansVis ? `<div class="x-ansfig"><b class="x-lab">参考作图</b>${renderFigure(ansVis, `第 ${q.num} 题 · 参考作图`, "answer")}</div>` : ""}
         ${q.solution && !listenOnly ? renderMathSolutionHTML(q) : ""}
         ${en ? window.QCEn.render(sec, q, { sayWord: sayWordHTML, saySent: saySentHTML, vb: (w, pos, zh, en, enzh) => vbBtnHTML(sec, w, pos, zh, en, enzh, false, q.num), zhShown: !/^__/.test(key) && isTranslationOn(sec), rich: renderRichText, t: (x) => escapeHTML(typo(x)), check: `${ICO.check}<span class="sr">正确</span>`, cross: `${ICO.cross}<span class="sr">错误</span>` }) : q.analysis && !listenOnly && !q.solution ? renderAnalysis(q.analysis, q.answer) : ""}
@@ -2345,7 +2345,7 @@
     const dur = Number(paper.duration || paper.timeLimit) || Number((String(paper.examTime || "").match(/(\d+)\s*分钟/) || [])[1]) || 0;
     const used = Math.max(1, Math.round(engineState.elapsedSec / 60));
     const canDrill = (t) => !["听力", "作文"].includes(t);
-    if (!stats.gradable) return `<section class="x-report"><h2>已交卷，作答已保存</h2><p class="x-rep-s">${self ? `本卷的 ${self} 道题可对照解析，点击每题下方的绿圈 ✓ 或红圈 ✕ 自主批改（点红圈 ✕ 才会收入错题本）。` : "这套试卷的官方答案还没有补录，暂时不能批改。"}</p><div class="x-rep-a"><button type="button" class="btn btn-primary" data-toggle-all-ana="1">展开全部答案</button><button type="button" class="btn" data-exam-retry="1">清空重做</button></div></section>`;
+    if (!stats.gradable) return `<section class="x-report"><h2>已交卷，作答已保存</h2><p class="x-rep-s">${self ? `本卷的 ${self} 道题可对照解析，点击每题下方的绿圈 ✓ 或红圈 ✕ 自主批改（点红圈 ✕ 才会收入错题本）。` : "这套试卷的参考答案还没有补录，暂时不能批改。"}</p><div class="x-rep-a"><button type="button" class="btn btn-primary" data-toggle-all-ana="1">展开全部答案</button><button type="button" class="btn" data-exam-retry="1">清空重做</button></div></section>`;
     return `
       <section class="x-report">
         <div class="x-rep-top">

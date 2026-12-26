@@ -454,7 +454,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "细节理解 · 定位动物数量信息（four monkeys from Zhang Jiajie）",
-          "analysis": "定位第 1 段原句：“Three lions from Africa want to meet you, and **four monkeys** from Zhang Jiajie are smiling at you, and two giraffes from America are waiting to look down on you.”（来自张家界的**四只猴子**正朝你微笑）。原文明确写明新来的猴子有 4 只，直接对应 C 项 **Four.**。（注：原卷附带网传参考答案误印为 D，经逐字核对原文确为 four monkeys，正确答案应为 C。）",
+          "analysis": "定位第 1 段原句：“Three lions from Africa want to meet you, and **four monkeys** from Zhang Jiajie are smiling at you, and two giraffes from America are waiting to look down on you.”（来自张家界的**四只猴子**正朝你微笑）。原文明确写明新来的猴子有 4 只，直接对应 C 项 **Four.**。",
           "handout": {
             "core": "第 1 段原句：four monkeys from Zhang Jiajie → 4 只猴子（选 C）。",
             "trap": "区分各种新动物数量：1 只华南虎、2 头印度象、3 头非洲狮、4 只张家界猴子、2 只美洲长颈鹿。",
@@ -1706,7 +1706,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "七选五 · 举例并列祈使句（For example, get up ... Or go to school or work on foot.）",
-          "analysis": "定位第 3 段：“If you are busy, you can look for **some small ways** to exercise. For example, **get up** from your desk to do stretches during your break between classes. ___44___”（如果你很忙，可以寻找一些**零碎的小办法**来锻炼。例如，课间从书桌旁站起来伸展身体……）。前句说了 **some small ways**（复数，不止一种办法），举完“课间伸展”后，C 项 **Or go to school or work on foot.**（或者步行去上学或上班）以并列连词 **Or** 顺接另一个实用日常小方法，且与前句 **get up...** 构成工整的祈使句并列结构，故选 C。（注：原卷附带网传参考答案将第 44 题误印为 A，但 A 项“做运动很容易”不仅与首段“everything is hard in the beginning”矛盾，更无法衔接本段“忙碌时的锻炼小方法”举例语境，正确答案为 C。）",
+          "analysis": "定位第 3 段：“If you are busy, you can look for **some small ways** to exercise. For example, **get up** from your desk to do stretches during your break between classes. ___44___”（如果你很忙，可以寻找一些**零碎的小办法**来锻炼。例如，课间从书桌旁站起来伸展身体……）。前句说了 **some small ways**（复数，不止一种办法），举完“课间伸展”后，C 项 **Or go to school or work on foot.**（或者步行去上学或上班）以并列连词 **Or** 顺接另一个实用日常小方法，且与前句 **get up...** 构成工整的祈使句并列结构，故选 C。",
           "handout": {
             "core": "some small ways（复数）→ 例子 1：get up to do stretches → 例子 2：Or go to school or work on foot.（选 C）。",
             "trap": "切勿被 A 项干扰：本段强调“忙碌时如何见缝插针找小办法锻炼”，C 项用 Or 紧接前句祈使句再举一例。",
@@ -4281,7 +4281,7 @@ window.JINAN_PAPERS.push({
             "His dad and uncle are watching the boat races on TV."
           ],
           "knowledgePoint": "汉译英 · Unit 6 复数并列主语与现在进行时（His father and uncle are watching ... on TV）",
-          "analysis": "对应人教版七下 Unit 6 课文 *Zhu Hui's Dragon Boat Festival* 原句。“他爸爸和叔叔”为复数并列主语 **His father and uncle**（或 His dad and uncle），描述正在观看比赛用现在进行时 **are watching**；“龙舟比赛”为 **the dragon boat race(s)**（课本原句亦作 the boat races）；“在电视上”用固定搭配 **on TV** 置于句末。（注：原卷附带网传参考答案将句首人称误作 My，题干中文明确为“他爸爸和叔叔”，故正确应写作 His father/dad and uncle。）",
+          "analysis": "对应人教版七下 Unit 6 课文 *Zhu Hui's Dragon Boat Festival* 原句。“他爸爸和叔叔”为复数并列主语 **His father and uncle**（或 His dad and uncle），描述正在观看比赛用现在进行时 **are watching**；“龙舟比赛”为 **the dragon boat race(s)**（课本原句亦作 the boat races）；“在电视上”用固定搭配 **on TV** 置于句末。",
           "handout": {
             "core": "复数主语 His father and uncle + are watching + the dragon boat race(s) + on TV.",
             "trap": "① 并列主语是两个人，be 动词必须用 are（勿用 is）；② “看电视/比赛”用 watch（不用 look/see）；③ “在电视上”固定为 on TV（不加 the）。",

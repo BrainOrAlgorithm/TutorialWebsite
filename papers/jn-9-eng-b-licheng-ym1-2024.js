@@ -1043,7 +1043,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "推理判断 · 综合多段科学发现得出合理推断（cool down / notice things more quickly → good for people）",
-          "analysis": "逐项比对原文：A 项与第 2 段“everyone yawns in the same way”相反；B 项与末段“Scientists do not spend much time studying yawning. That is probably because yawning does not hurt.”相悖；C 项与第 4 段“yawning makes you notice things more quickly”相反；D 项正确，第 3 段指出科学家发现打哈欠能帮发热的大脑降温，第 4 段指出一些科学家认为打哈欠能拉伸肌肉与鼓膜、帮助人更敏捷地察觉周围事物，由此可合理推断一些科学家认为打哈欠对人体有益，故选 D。（注：网传部分文字版答案将本题误印为 B，但末段明确说明科学家并未在打哈欠研究上投入太多时间，据原文严谨校订为 D。）",
+          "analysis": "逐项比对原文：A 项与第 2 段“everyone yawns in the same way”相反；B 项与末段“Scientists do not spend much time studying yawning. That is probably because yawning does not hurt.”相悖；C 项与第 4 段“yawning makes you notice things more quickly”相反；D 项正确，第 3 段指出科学家发现打哈欠能帮发热的大脑降温，第 4 段指出一些科学家认为打哈欠能拉伸肌肉与鼓膜、帮助人更敏捷地察觉周围事物，由此可合理推断一些科学家认为打哈欠对人体有益，故选 D。",
           "handout": {
             "core": "第 3 段帮大脑降温 + 第 4 段帮助更快察觉事物 → 科学家认为打哈欠可能对人有益（选 D）。",
             "trap": "A、C 与原文直接相反；B 看似合理但与末段“Scientists do not spend much time studying yawning”矛盾。",
@@ -4336,7 +4336,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 现在完成时 + 延续性动词询问拥有时长（How long have you had/kept/owned the scarf?）",
-          "analysis": "图中是一条系好并垂下两端的冬日围巾（scarf）；B 回答“For two years.”（两年了），表示持续的时间段，因此 A 须用 How long 引导现在完成时提问，且动词必须选用延续性动词 have / keep / own 的过去分词 had / kept / owned（不能用非延续性动词 bought），故写 How long have you had/kept/owned the scarf?。（注：网传部分文字版答案将原图围巾误录为 hat，核对原卷扫描图片实为围巾 scarf，本系统同时兼容 scarf 与 hat 两种作答。）",
+          "analysis": "图中是一条系好并垂下两端的冬日围巾（scarf）；B 回答“For two years.”（两年了），表示持续的时间段，因此 A 须用 How long 引导现在完成时提问，且动词必须选用延续性动词 have / keep / own 的过去分词 had / kept / owned（不能用非延续性动词 bought），故写 How long have you had/kept/owned the scarf?。",
           "handout": {
             "core": "For two years（一段时间）→ How long + 现在完成时 + 延续性动词 had/kept/owned + the scarf。",
             "trap": "千万不能写成 How long have you bought ...，buy 是瞬间动词，不可与 for + 时间段连用。",

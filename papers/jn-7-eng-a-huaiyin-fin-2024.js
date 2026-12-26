@@ -610,7 +610,7 @@ window.JINAN_PAPERS.push({
           "score": 1.5,
           "knowledgePoint": "长对话理解 · 人物关系精准辨析",
           "keyPoint": "分清对话主角 Linda 与照片中的 Kate：Kate 和 Mike 是姐弟，Linda 和 Mike 同班（Classmates）",
-          "analysis": "**① 原文核实**：\n- 对话开头男生打招呼 “Hi, **Linda**.”，说明说话的女生 `I` 就是 **Linda**；\n- 接着 Linda 介绍照片里的女孩是新朋友 **Kate**，男孩是 Kate 的兄弟 **Mike**（`he is Kate's brother, Mike`），因此 **Kate 和 Mike** 是姐弟/兄妹；\n- 随后男生问是否在同一所学校，Linda 回答 “Oh, yes. You know, **Mike and I are in the same class**.”（迈克和我在同一个班），即 **Linda 和 Mike 是同班同学（Classmates）**。\n**② 勘误提示**：原网传打印版参考答案此处误印为 C（将题干中的 Linda 误看成 Kate），经逐字核对原卷真实录音，本题正确答案为 **A**。",
+          "analysis": "**① 原文核实**：\n- 对话开头男生打招呼 “Hi, **Linda**.”，说明说话的女生 `I` 就是 **Linda**；\n- 接着 Linda 介绍照片里的女孩是新朋友 **Kate**，男孩是 Kate 的兄弟 **Mike**（`he is Kate's brother, Mike`），因此 **Kate 和 Mike** 是姐弟/兄妹；\n- 随后男生问是否在同一所学校，Linda 回答 “Oh, yes. You know, **Mike and I are in the same class**.”（迈克和我在同一个班），即 **Linda 和 Mike 是同班同学（Classmates）**。\n**② 易错提醒**：题目问的是 Linda 和 Mike 的关系，不要看成 Kate。",
           "handout": {
             "core": "说话人 I = Linda；Mike and I are in the same class → Linda 和 Mike 是同班同学（A）。",
             "trap": "Kate 和 Mike 才是 Sister and brother，听题时一定要分清 Linda 与 Kate 两个名字！",

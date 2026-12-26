@@ -65,6 +65,23 @@
     const deep = (v) => (typeof v === "string" ? plain(v) : Array.isArray(v) ? v.map(deep) : v && typeof v === "object" ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, deep(x)])) : v);
     (p.sections || []).forEach((s) => { if (s.handout) s.handout = deep(s.handout); (s.questions || []).forEach((q) => { if (q.analysis) q.analysis = deep(q.analysis); }); });
   }
+  // 讲解里只讲题：不写答案、图片是从哪里来的。题目原文（题干、文章、选项、译文）不动
+  const NOSRC = [
+    [/原?官方(?=参考|标准|给出|并列|评分|评价|阅卷|采分|扣分|示例|解答|解析|详解|印刷|作图|意见|范文|例文|作文|译文|全篇|细则|逐分|辅助|红线|步骤|满分|双色|双口径|样题|括号|规范|详细|推荐|计算题|听力|五档|一档|等级|原版|电子|\d+ ?[页分])/g, ""],
+    [/官方答案|官答/g, "参考答案"], [/官方(?=亦|也|同样|同时|认可|接受|明确|规定)/g, "评分标准"],
+    [/原卷(?: ?4K)? ?扫描(?:件|版|卷)|原扫描(?:件|版|卷)/g, "原卷"], [/(?:纯白底?|高清|清晰|超清|洁净)?(?:无|去)水印/g, ""],
+  ];
+  const nosrc = (t) => (/官方|官答|扫描|水印/.test(t) ? NOSRC.reduce((x, [re, to]) => x.replace(re, to), t) : t);
+  const nosrcExam = (t) => (/官方评分|扫描/.test(t) ? t.replace(/官方(?=评分)/g, "").replace(NOSRC[3][0], "原卷") : t);
+  const EXAM = /^(?:id|passage|passages|material|materials|text|stem|options|translation|stemZh|optionsZh|shortTitle|sourceOrg|src|en|zh|w)$/;
+  function tidySource(p) {
+    const deep = (v) => { if (typeof v === "string") return nosrc(v); if (!v || typeof v !== "object") return v; Object.keys(v).forEach((k) => { if (!EXAM.test(k)) v[k] = deep(v[k]); else if (typeof v[k] === "string") v[k] = nosrcExam(v[k]); }); return v; };
+    deep(p.sections || []);
+    // 讲解最后再写一遍“参考答案：……”，和上面的答案一样的就去掉
+    const same = (x) => String(x || "").replace(/\*\*|\s|[。.]+$/g, "");
+    (p.sections || []).forEach((x) => (x.questions || []).forEach((q) => { if (typeof q.analysis === "string") q.analysis = q.analysis.replace(/([\s\S]{12})\s*(?:\*\*)?参考答案(?:\*\*)?\s*[：:]\s*([^\n：:]{1,90}?)\s*[。.]?\s*$/, (m, h, b) => (same(b) === same(String(q.answer || "").split("|")[0]) ? h : m)); }));
+    if (p.summary) p.summary = nosrc(p.summary); if (p.sourceNote) p.sourceNote = nosrc(p.sourceNote);
+  }
   function applyEn(p) {
     const a = (window.QC_EN || {})[p.id]; if (!a) return;
     (p.sections || []).forEach((s) => {
@@ -78,7 +95,7 @@
     if (p._full && (p._ready || p._extra)) { window.QCCore.normalizePaper(p); return Promise.resolve(p); }
     if (pending.has(id)) return pending.get(id);
     const job = Promise.all([p._full ? null : script(`${p.src}?v=${p.v}`), p.vis ? script(`data/vis/${id}.js?v=${p.v}`) : null, p.ana ? script(`analysis/${id}.js?v=${p.ana}`).catch(() => null) : null, p.en ? script(`data/en/${id}.js?v=${p.en}`).catch(() => null) : null])
-      .then(() => { if (!p._full) throw new Error("试卷内容为空"); p._ready = true; applyAna(p); window.QCCore.normalizePaper(p); if (/英语/.test(p.subject || "")) plainEn(p); applyEn(p); pending.delete(id); return p; })
+      .then(() => { if (!p._full) throw new Error("试卷内容为空"); p._ready = true; applyAna(p); window.QCCore.normalizePaper(p); if (/英语/.test(p.subject || "")) plainEn(p); applyEn(p); tidySource(p); pending.delete(id); return p; })
       .catch((e) => { pending.delete(id); throw e; });
     pending.set(id, job);
     return job;

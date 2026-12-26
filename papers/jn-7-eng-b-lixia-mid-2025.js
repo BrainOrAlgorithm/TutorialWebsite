@@ -2602,7 +2602,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "情景交际 · 紧扣校园餐厅规则与下句线索（a tidy place for meals ↔ no littering）",
-          "analysis": "B 说“Let's enjoy our meal!”（咱们开吃吧！），A 提醒“And remember, ______”，B 紧接着回应“Of course! **We need a tidy place for meals.**”（当然！我们需要一个**整洁的**就餐环境）。能够保持餐厅干净整洁（tidy）的规则显然是“餐厅里不要乱扔垃圾（no littering in the dining hall）”，选 C。（注：网传手写版解析此处误作 B，B 项“礼貌排队”与保持就餐环境 tidy 无关，且此时二人已准备开吃，正确答案应为 C。）",
+          "analysis": "B 说“Let's enjoy our meal!”（咱们开吃吧！），A 提醒“And remember, ______”，B 紧接着回应“Of course! **We need a tidy place for meals.**”（当然！我们需要一个**整洁的**就餐环境）。能够保持餐厅干净整洁（tidy）的规则显然是“餐厅里不要乱扔垃圾（no littering in the dining hall）”，选 C。",
           "handout": {
             "core": "下句关键线索 We need a tidy place for meals（需要整洁的就餐环境）→ no littering in the dining hall（选 C）。",
             "trap": "紧盯关键词 tidy（整洁的），直接对应 no littering（禁止乱扔垃圾）；排队（B）与环境整洁无关。",

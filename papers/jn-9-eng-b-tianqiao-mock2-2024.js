@@ -4131,7 +4131,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 一般过去时 be born 询问出生地（Where was Fubao born?）",
-          "analysis": "图中为一只大熊猫，左侧清楚标明信息“‘福宝’ 出生地：韩国 爱宝乐园”；B 回答地点“In Everland Zoo of South Korea.”（在韩国爱宝乐园动物园）。对“出生地点”提问须用 Where 引导的一般过去时固定表达“Where was ... born?”，大熊猫福宝为单数主语故用 was：Where was Fubao born?。（注：部分网传解析因原图模糊误看标注，写作 Where is the national treasure giant panda in Korea，核对高清原图文字“‘福宝’ 出生地：韩国 爱宝乐园”可知，本题准确考查 Where was Fubao born?。）",
+          "analysis": "图中为一只大熊猫，左侧清楚标明信息“‘福宝’ 出生地：韩国 爱宝乐园”；B 回答地点“In Everland Zoo of South Korea.”（在韩国爱宝乐园动物园）。对“出生地点”提问须用 Where 引导的一般过去时固定表达“Where was ... born?”，大熊猫福宝为单数主语故用 was：Where was Fubao born?。",
           "handout": {
             "core": "图注“福宝 / 出生地：韩国 爱宝乐园” + 答句 In Everland Zoo of South Korea. → Where was Fubao born?",
             "trap": "① “出生”必定发生在过去，be born 必须用过去式 was born，绝不能写成 Where is Fubao born?；② 不要把 born 漏写或误拼为 bear。",
