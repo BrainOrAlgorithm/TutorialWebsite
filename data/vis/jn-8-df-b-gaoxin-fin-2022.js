@@ -1,0 +1,1 @@
+QCData.vis({"df8b_gx_fin22_q6":"<img src=\"assets/exams/df8b-gx-fin-22/q6.webp\" width=\"900\" height=\"592\" alt=\"第6题漫画：左侧一位女士坐在椅子上手持打开的本子，右侧背着书包、左手提着写有“条例”字样文件的女孩伸出右手指向左侧，对话气泡中写有“妈，偷看别人日记犯法！”\" loading=\"lazy\" decoding=\"async\">"},{});
