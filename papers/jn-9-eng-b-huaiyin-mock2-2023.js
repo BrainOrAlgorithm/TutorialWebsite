@@ -894,7 +894,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "On Saturday evenings, the café was [[22|crowded]] because many farmhands were there.",
-          "zh": "周六晚上，因为许多农场工人都在那里，咖啡馆非常拥挤。",
+          "zh": "周六晚上，因为许多农场工人都在那里，咖啡馆很拥挤。",
           "words": [
             {
               "w": "crowded",
@@ -912,11 +912,6 @@ window.JINAN_PAPERS.push({
               "w": "be satisfied with",
               "pos": "phr.",
               "zh": "对……满意"
-            },
-            {
-              "w": "think of",
-              "pos": "phr.",
-              "zh": "考虑；想到"
             }
           ]
         },
@@ -924,7 +919,13 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "en": "In his words, he [[24|never]] thought of changing his job.",
           "zh": "用他的话说，他从未想过要换工作。",
-          "words": []
+          "words": [
+            {
+              "w": "think of",
+              "pos": "phr.",
+              "zh": "想到；考虑"
+            }
+          ]
         },
         {
           "para": 2,
@@ -988,7 +989,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "And she [[28|hoped]] that I would some day become a great leader ruling men or cities and Dad should be a successful businessman.",
-          "zh": "她希望有朝一日我能成为领导众人或城市的伟大领袖，而爸爸应该成为一名成功的商人。",
+          "zh": "而且她希望有朝一日我能成为领导众人或城市的伟大领袖，而爸爸应该成为一名成功的商人。",
           "words": [
             {
               "w": "rule",
@@ -1017,7 +1018,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "And I went to high school and college.",
-          "zh": "我读了高中和大学。",
+          "zh": "而我则读了高中和大学。",
           "words": []
         },
         {
@@ -2103,7 +2104,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Running is also easy to do. It's cheap and you can do it whenever you want.",
-          "zh": "但跑步也很容易做到：它花费低廉，随时随地都能跑。",
+          "zh": "跑步也很容易做到。它花钱少，而且你想什么时候跑就什么时候跑。",
           "words": [
             {
               "w": "whenever",
@@ -2115,7 +2116,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "There are more than two million people running in England at least once a week.",
-          "zh": "在英格兰有两百多万人每周至少跑一次步，我就是其中之一。",
+          "zh": "在英格兰，有两百多万人每周至少跑一次步。",
           "words": [
             {
               "w": "at least",
@@ -2127,13 +2128,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I'm one of these two million runners.",
-          "zh": "我每天早上跑五公里。",
+          "zh": "我就是这两百万跑步者中的一个。",
           "words": []
         },
         {
           "para": 3,
           "en": "I run five kilometers every morning. I go running not to lose weight or to be healthy.",
-          "zh": "我跑步不是为了减肥，也不是为了保持健康。",
+          "zh": "我每天早上跑五公里。我去跑步不是为了减肥，也不是为了健康。",
           "words": []
         },
         {
@@ -2325,7 +2326,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "关于乔，我们可以了解到什么？",
           "optionsZh": {
             "A": "他有一个六岁的儿子。",
-            "B": "他每周早上跑两次步。",
+            "B": "他每周有两次在早上跑步。",
             "C": "他每天早上跑五公里。",
             "D": "乔跑完步后很难做其他事情。"
           }
@@ -2486,7 +2487,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "As soon as I stepped on the stage, I found Ms. Smith in the crowds, smiling and nodding to me.",
-          "zh": "一踏上舞台，我就看见史密斯老师在人群中微笑着朝我点头。",
+          "zh": "一踏上舞台，我就看见史密斯女士在人群中微笑着朝我点头。",
           "words": []
         },
         {
@@ -2528,13 +2529,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "When I finished my show, I ran towards Ms. Smith and gave her a big hug.",
-          "zh": "演出结束后，我跑向史密斯老师给了她一个大大的拥抱。",
+          "zh": "演出结束后，我跑向史密斯女士给了她一个大大的拥抱。",
           "words": []
         },
         {
           "para": 4,
           "en": "It was Ms. Smith that made me realize how strong I could be.",
-          "zh": "正是史密斯老师让我意识到自己能有多强大。",
+          "zh": "正是史密斯女士让我意识到自己能有多强大。",
           "words": [
             {
               "w": "realize",
@@ -2592,7 +2593,7 @@ window.JINAN_PAPERS.push({
               "music teacher 音乐老师"
             ]
           },
-          "stemZh": "史密斯老师教什么学科？",
+          "stemZh": "史密斯女士教什么学科？",
           "optionsZh": {
             "A": "美术。",
             "B": "音乐。",
@@ -2833,7 +2834,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The old man had untidy white hair which grew over most of his face.",
-          "zh": "老人长着凌乱的白发和胡须，几乎遮住了大半张脸。",
+          "zh": "老人有一头凌乱的白发，长得盖住了他的大半张脸。",
           "words": [
             {
               "w": "untidy",
@@ -2881,7 +2882,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The boys went into the girls' room and they argued about the house and the old man.",
-          "zh": "男孩们走进女孩们的房间，讨论起这座房子和那位老人。",
+          "zh": "男孩们走进女孩们的房间，争论起这座房子和那位老人。",
           "words": []
         },
         {
@@ -3262,7 +3263,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They believe that it is because one side of the brains is more active. It forces us to stay awake on the first night in a new environment.",
-          "zh": "他们认为这是因为一侧大脑更活跃，迫使我们在新环境的头一晚保持警醒。",
+          "zh": "他们认为这是因为一侧大脑更活跃，迫使我们在新环境的头一晚保持清醒。",
           "words": [
             {
               "w": "stay awake",
@@ -3362,7 +3363,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "If you have ever had what you think is \"first night effect\", researchers suggest that you bring your own pillow (枕头) or sleep in a room similar to your bedroom next time you sleep away from home.",
-          "zh": "如果你曾经历过所谓的“首夜效应”，研究人员建议你下次离家过夜时带上自己的枕头，或者睡在与自己卧室相似的房间里。",
+          "zh": "如果你曾经历过你认为是“首夜效应”的情况，研究人员建议你下次离家过夜时带上自己的枕头，或者睡在与自己卧室相似的房间里。",
           "words": [
             {
               "w": "pillow",
@@ -3654,13 +3655,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "When he was eleven, Hanyu told others that his dream was to win an Olympic gold medal.",
-          "zh": "11 岁时，羽生说他的梦想是赢得奥运金牌。",
+          "zh": "11 岁时，羽生告诉别人，他的梦想是赢得奥运金牌。",
           "words": []
         },
         {
           "para": 2,
           "en": "In order to make his dream come true, he made great [[63|efforts]].",
-          "zh": "为圆梦，他付出了巨大努力。",
+          "zh": "为了让自己的梦想成真，他付出了巨大的努力。",
           "words": [
             {
               "w": "make great efforts",
@@ -3672,7 +3673,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In 2011, a big earthquake happened in his hometown and the local rink (溜冰场) [[64|was destroyed]]. But that didn't stop him from practicing skating.",
-          "zh": "2011 年家乡发生大地震，当地溜冰场被毁，但这未阻挡他训练。",
+          "zh": "2011 年，他的家乡发生了一场大地震，当地的溜冰场被毁了。但这并没有阻止他练习滑冰。",
           "words": [
             {
               "w": "destroy",
@@ -3684,7 +3685,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He took every practice [[65|seriously]] and at the 2014 Sochi Winter Olympics, he got the first Olympic gold medal for Japan in the men's Figure Skating. He was the second youngest male figure skater [[66|to become]] the Olympic winner.",
-          "zh": "他认真对待每一次练习，并在 2014 年索契冬奥会为日本夺得首枚男单花滑奥运金牌，成为第二年轻的男子花滑奥运冠军。",
+          "zh": "他认真对待每一次练习，在 2014 年索契冬奥会上，他为日本夺得了第一枚男子花样滑冰奥运金牌。他是第二年轻的获得奥运冠军的男子花样滑冰运动员。",
           "words": [
             {
               "w": "take ... seriously",
@@ -3702,7 +3703,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"I often tell [[67|myself]] to try my best,\" said Hanyu. \"I really love to skate and I want to skate for everyone in the world, [[68|although]] sometimes I am so tired.",
-          "zh": "“我常告诉自己全力以赴，”羽生说，“我真心爱滑冰，想为世上每个人而滑，尽管有时疲惫不堪。",
+          "zh": "“我常告诉自己要竭尽全力，”羽生说，“我真的热爱滑冰，我想为世界上的每一个人滑冰，尽管有时我很累。",
           "words": [
             {
               "w": "try one's best",
@@ -3714,7 +3715,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I [[69|have got]] a lot of support from many people, and that encourages me.\"",
-          "zh": "我已获得许多人的支持，这激励着我。”",
+          "zh": "我已经得到了许多人的大力支持，这激励着我。”",
           "words": [
             {
               "w": "support",
@@ -3726,13 +3727,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "A true great skater would not just play well in one game, but keep playing well.",
-          "zh": "真正伟大的滑冰运动员不只在一场比赛中发挥出色，更要持之以恒。",
+          "zh": "真正伟大的滑冰运动员不只在一场比赛中发挥出色，而且会一直发挥出色。",
           "words": []
         },
         {
           "para": 4,
           "en": "After getting gold medals in 2014 and 2018, Hanyu has been seen by many people as [[70|the best]] figure skater in history. Because of this, people call him the \"Ice Prince\".",
-          "zh": "在 2014 和 2018 年摘得金牌后，羽生被许多人视为史上最优秀的花滑选手，因此人们称他为“冰上王子”。",
+          "zh": "在 2014 和 2018 年摘得金牌后，羽生被许多人视为史上最优秀的花样滑冰运动员，因此人们称他为“冰上王子”。",
           "words": [
             {
               "w": "be seen as",
@@ -3768,7 +3769,7 @@ window.JINAN_PAPERS.push({
               "talented adj. 有才能的；有天赋的"
             ]
           },
-          "stemZh": "他 1994 年出生于日本，在滑冰方面极具天赋。"
+          "stemZh": "他 1994 年生于日本，在滑冰方面很______(talent)。"
         },
         {
           "id": "62",
@@ -3790,7 +3791,7 @@ window.JINAN_PAPERS.push({
               "at the age of 在……岁时"
             ]
           },
-          "stemZh": "为了保持健康，他的父母让他在四岁时和姐姐一起滑冰。"
+          "stemZh": "为保持健康，父母让他______四岁时随姐姐滑冰。"
         },
         {
           "id": "63",
@@ -3812,7 +3813,7 @@ window.JINAN_PAPERS.push({
               "make great efforts 付出巨大努力"
             ]
           },
-          "stemZh": "为了实现梦想，他付出了巨大的努力。"
+          "stemZh": "为了让自己的梦想成真，他付出了巨大的______(effort)。"
         },
         {
           "id": "64",
@@ -3834,7 +3835,7 @@ window.JINAN_PAPERS.push({
               "destroy v. 摧毁；毁坏"
             ]
           },
-          "stemZh": "2011 年，他的家乡发生了一场大地震，当地的溜冰场被摧毁了。"
+          "stemZh": "2011 年，他的家乡发生了一场大地震，当地的溜冰场______(destroy)了。"
         },
         {
           "id": "65",
@@ -3856,7 +3857,7 @@ window.JINAN_PAPERS.push({
               "take ... seriously 认真对待……"
             ]
           },
-          "stemZh": "他认真对待每一次训练，并在 2014 年索契冬奥会上为日本赢得了男子花样滑冰首枚奥运金牌。"
+          "stemZh": "他______(serious)对待每一次练习，在 2014 年索契冬奥会上，他为日本夺得了第一枚男子花样滑冰奥运金牌。"
         },
         {
           "id": "66",
@@ -3878,7 +3879,7 @@ window.JINAN_PAPERS.push({
               "Olympic winner 奥运冠军"
             ]
           },
-          "stemZh": "他是第二年轻的成为奥运冠军的男子花样滑冰运动员。"
+          "stemZh": "他是第二年轻的______(become)奥运冠军的男子花样滑冰运动员。"
         },
         {
           "id": "67",
@@ -3900,7 +3901,7 @@ window.JINAN_PAPERS.push({
               "tell oneself 告诉自己"
             ]
           },
-          "stemZh": "“我经常告诉自己要竭尽全力，”羽生说。"
+          "stemZh": "“我常告诉______(I)要竭尽全力，”羽生说。"
         },
         {
           "id": "68",
@@ -3925,7 +3926,7 @@ window.JINAN_PAPERS.push({
               "although / though conj. 尽管；虽然"
             ]
           },
-          "stemZh": "“我真的热爱滑冰，我想为全世界所有人滑冰，尽管有时我非常疲惫。”"
+          "stemZh": "“我真的热爱滑冰，我想为世界上的每一个人滑冰，______有时我很累。"
         },
         {
           "id": "69",
@@ -3948,7 +3949,7 @@ window.JINAN_PAPERS.push({
               "get support from 从……获得支持"
             ]
           },
-          "stemZh": "“我得到了许多人的大力支持，这激励着我。”"
+          "stemZh": "我______(get)了许多人的大力支持，这激励着我。”"
         },
         {
           "id": "70",
@@ -3970,7 +3971,7 @@ window.JINAN_PAPERS.push({
               "in history 在历史上"
             ]
           },
-          "stemZh": "在 2014 年和 2018 年斩获金牌后，羽生被许多人视为历史上最优秀的花样滑冰运动员。"
+          "stemZh": "在 2014 和 2018 年摘得金牌后，羽生被许多人视为史上______(good)花样滑冰运动员。"
         }
       ]
     },
@@ -4081,7 +4082,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[72|Who would you like to share your secrets with?]]",
-          "zh": "你愿意和谁分享秘密呢？",
+          "zh": "你愿意和谁分享你的秘密呢？",
           "words": []
         },
         {
@@ -4117,7 +4118,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "You only ask for advice from the people you really trust. You know they will never pass on a wrong suggestion.",
-          "zh": "你只会向真正信任的人征求意见，因为你知道他们绝不会给出错误建议。",
+          "zh": "你只会向真正信任的人征求意见。你知道他们绝不会给出错误的建议。",
           "words": [
             {
               "w": "pass on",
@@ -4129,7 +4130,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "And so do they. [[73|The friends who trust you will go to you for help in the important decisions of their life.]]",
-          "zh": "他们亦然——信任你的朋友会在人生重要决定时向你求助。",
+          "zh": "他们也是这样。信任你的朋友会在他们人生的重要决定中向你寻求帮助。",
           "words": []
         },
         {
@@ -4147,7 +4148,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Sometimes some people find it hard to forgive (原谅) and forget. [[74|But for your true friends, there is no difficulty in it.]] It is because they trust you and believe that you will never cause any pain to them on purpose (故意地).",
-          "zh": "有时有些人觉得原谅和忘怀很难，但对你真正的朋友而言这毫不费力，因为他们信任你，相信你绝不会故意伤害他们。",
+          "zh": "有时，有些人觉得原谅和忘怀很难。但对你真正的朋友来说，这毫不困难。这是因为他们信任你，相信你绝不会故意给他们造成任何痛苦。",
           "words": [
             {
               "w": "forgive",
@@ -4170,7 +4171,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[75|However, if you have true friends, you will never be alone in any trouble.]]",
-          "zh": "然而，若你拥有真正的朋友，在任何困境里都不会孤身一人。",
+          "zh": "然而，如果你有真正的朋友，你在任何困境中都不会孤单。",
           "words": []
         },
         {

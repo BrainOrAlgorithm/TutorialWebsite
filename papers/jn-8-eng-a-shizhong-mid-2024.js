@@ -124,7 +124,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "我其实并不在意这件事。",
             "B": "我受不了肥皂剧。",
-            "C": "我不知道发生了什么。"
+            "C": "我不知道发生什么事。"
           }
         },
         {
@@ -200,7 +200,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "选出你所听到的句子。",
           "optionsZh": {
-            "A": "他忍不住大笑起来。",
+            "A": "他笑个不停。",
             "B": "她不是更有创造力吗？",
             "C": "喝牛奶对我们有好处。"
           }
@@ -746,7 +746,7 @@ window.JINAN_PAPERS.push({
               "need work 有待提高"
             ]
           },
-          "stemZh": "播音员认为四班的表现怎么样？",
+          "stemZh": "说话人认为四班的表现怎么样？",
           "optionsZh": {
             "A": "非常棒。",
             "B": "有待提高。",
@@ -950,7 +950,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "What was more, Grace was gifted a collection of haggis and black pepper crisps for a year, and a ticket for a tour around the Taylors factory.",
-          "zh": "不仅如此，格蕾丝还获赠了一年份的羊杂黑胡椒薯片礼盒，以及一张参观泰勒工厂的门票。",
+          "zh": "不仅如此，格蕾丝还获赠了一批够吃一年的羊杂黑胡椒薯片，以及一张参观泰勒工厂的门票。",
           "words": [
             {
               "w": "what was more",
@@ -984,7 +984,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It really can make a big difference to a young child's life.\"",
-          "zh": "它真的能给一个年幼孩子的生活带来很大改变。”",
+          "zh": "它真的能给一个年幼孩子的生活带来很大影响。”",
           "words": [
             {
               "w": "make a big difference",
@@ -1242,7 +1242,7 @@ window.JINAN_PAPERS.push({
             "A": "格蕾丝的妈妈一点也不喜欢薯片。",
             "B": "格蕾丝的妈妈认为这次经历很有教育意义。",
             "C": "格蕾丝不在乎泰勒零食公司的承诺。",
-            "D": "格蕾丝一直确信自己能收到薯片。"
+            "D": "格蕾丝确信自己能一直收到薯片。"
           }
         }
       ]
@@ -1292,7 +1292,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "It's very easy—just write something about your colorful life!",
-          "zh": "非常简单——写点关于你多彩生活的事情吧！",
+          "zh": "非常简单——只要写点关于你多彩生活的事情吧！",
           "words": [
             {
               "w": "colorful",
@@ -1316,7 +1316,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "George: After attending a 7-day musical theater camp, I enjoyed my time reading the news on the train back.",
-          "zh": "乔治：参加完一个为期7天的音乐剧夏令营后，我在返程的火车上愉快地读了新闻。",
+          "zh": "乔治：参加完一个为期7天的音乐剧营后，我在返程的火车上愉快地读了新闻。",
           "words": [
             {
               "w": "attend",
@@ -1481,7 +1481,7 @@ window.JINAN_PAPERS.push({
               "camp n. 营地；夏令营"
             ]
           },
-          "stemZh": "乔治在音乐剧夏令营待了多久？",
+          "stemZh": "乔治在音乐剧营待了多久？",
           "optionsZh": {
             "A": "一天。",
             "B": "一周。",
@@ -1616,7 +1616,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "从文章中我们可以了解到什么？",
           "optionsZh": {
             "A": "鸟儿似乎不喜欢那个鸟浴盆。",
-            "B": "乔治是乘飞机从夏令营返回的。",
+            "B": "乔治是乘飞机从营地返回的。",
             "C": "伊丽莎和西耶娜在不同的学校学习。",
             "D": "这本杂志的名字叫《趣味与学习》。"
           }
@@ -1716,6 +1716,12 @@ window.JINAN_PAPERS.push({
           "para": 3,
           "en": "After 30 years, it was finished.",
           "zh": "30年后，它完工了。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "The building tells stories of wars.",
+          "zh": "这座建筑讲述着战争的故事。",
           "words": [
             {
               "w": "war",
@@ -1723,12 +1729,6 @@ window.JINAN_PAPERS.push({
               "zh": "战争"
             }
           ]
-        },
-        {
-          "para": 3,
-          "en": "The building tells stories of wars.",
-          "zh": "这座建筑讲述着战争的故事。",
-          "words": []
         },
         {
           "para": 3,
@@ -1808,6 +1808,12 @@ window.JINAN_PAPERS.push({
           "para": 5,
           "en": "Each of them has its own special taste.",
           "zh": "每一种都有自己独特的味道。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "You can eat them with salad, bread, or on their own.",
+          "zh": "你可以搭配沙拉、面包一起吃，或者单独吃。",
           "words": [
             {
               "w": "on one's own",
@@ -1815,12 +1821,6 @@ window.JINAN_PAPERS.push({
               "zh": "单独地；独自地"
             }
           ]
-        },
-        {
-          "para": 5,
-          "en": "You can eat them with salad, bread, or on their own.",
-          "zh": "你可以搭配沙拉、面包一起吃，或者单独吃。",
-          "words": []
         }
       ],
       "handout": {
@@ -2115,11 +2115,6 @@ window.JINAN_PAPERS.push({
               "w": "achievement",
               "pos": "n.",
               "zh": "成就"
-            },
-            {
-              "w": "compare ... to ...",
-              "pos": "phr.",
-              "zh": "把……比作……"
             }
           ]
         },
@@ -2127,7 +2122,13 @@ window.JINAN_PAPERS.push({
           "para": 2,
           "en": "Some people compare Bishop to a character from a television program, The Queen's Gambit (《女王的棋局》).",
           "zh": "有些人把毕晓普比作电视剧《女王的棋局》里的一个角色。",
-          "words": []
+          "words": [
+            {
+              "w": "compare ... to ...",
+              "pos": "phr.",
+              "zh": "把……比作……"
+            }
+          ]
         },
         {
           "para": 2,
@@ -2323,8 +2324,8 @@ window.JINAN_PAPERS.push({
           "stemZh": "毕晓普与电视剧中的角色有何不同？",
           "optionsZh": {
             "A": "他是一名清洁工。",
-            "B": "他赢得更多象棋比赛。",
-            "C": "他教更多的象棋选手。",
+            "B": "他赢得更多国际象棋比赛。",
+            "C": "他教更多的国际象棋选手。",
             "D": "他更喜欢教成年选手。"
           }
         },
@@ -2549,7 +2550,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "F",
           "text": "If not, you might need to move things around.",
-          "zh": "如果不是这样，你可能需要调整一下物品的位置。"
+          "zh": "如果不是这样，你可能需要把东西挪动一下位置。"
         },
         {
           "key": "G",
@@ -2665,7 +2666,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "You could even put some things in another, smaller bag.",
-          "zh": "你甚至可以把一些物品放进另一个小袋子里。",
+          "zh": "你甚至可以把一些物品放进另一个更小的袋子里。",
           "words": []
         },
         {
@@ -2750,7 +2751,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "[[45|If not, you might need to move things around.]]",
-          "zh": "如果不够舒服，你可能需要挪动调整一下里面的东西。",
+          "zh": "如果不是这样，你可能需要把东西挪动一下位置。",
           "words": [
             {
               "w": "move around",
@@ -3033,7 +3034,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Emily: Hello, Carlos. [[46|How's everything going?]]",
-          "zh": "埃米莉：你好，卡洛斯。近来一切都好吗？",
+          "zh": "埃米莉：你好，卡洛斯。一切都好吗？",
           "words": [
             {
               "w": "How's everything going?",
@@ -3069,7 +3070,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Emily: Here's the exciting news. She won the gold medal again at the 2024 Paris Olympic Games.",
-          "zh": "埃米莉：有个好消息。她在2024年巴黎奥运会上再次赢得了金牌。",
+          "zh": "埃米莉：有个令人激动的消息。她在2024年巴黎奥运会上再次赢得了金牌。",
           "words": [
             {
               "w": "gold medal",
@@ -3164,7 +3165,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Emily: [[50|Hope our dreams will come true!]]",
-          "zh": "埃米莉：祝愿我们的梦想都能成真！",
+          "zh": "埃米莉：希望我们的梦想都能成真！",
           "words": [
             {
               "w": "come true",
@@ -3436,25 +3437,26 @@ window.JINAN_PAPERS.push({
               "w": "traditional culture",
               "pos": "n.",
               "zh": "传统文化"
-            },
-            {
-              "w": "shoot",
-              "pos": "v.",
-              "zh": "拍摄（过去分词 shot）"
             }
           ]
         },
         {
           "para": 1,
           "en": "The Qiao's Grand Courtyard is a [[51|wonderful]] place with a long history.",
-          "zh": "乔家大院是一个历史悠久的绝妙去处。",
+          "zh": "乔家大院是一个历史悠久的极好的地方。",
           "words": []
         },
         {
           "para": 1,
           "en": "Many famous TV shows and [[52|movies]] were shot (拍摄) here.",
           "zh": "许多著名的电视剧和电影都是在这里拍摄的。",
-          "words": []
+          "words": [
+            {
+              "w": "shoot",
+              "pos": "v.",
+              "zh": "拍摄（过去分词 shot）"
+            }
+          ]
         },
         {
           "para": 2,
@@ -4313,7 +4315,7 @@ window.JINAN_PAPERS.push({
               "excited adj. 兴奋的"
             ]
           },
-          "stemZh": "汤姆兴奋的时候说话很大声。",
+          "stemZh": "汤姆兴奋的时候______ (loud) 说话。",
           "sit": {
             "fill": "loudly",
             "en": "Tom spoke loudly when he was excited.",
@@ -4378,7 +4380,7 @@ window.JINAN_PAPERS.push({
               "scary movie 恐怖片"
             ]
           },
-          "stemZh": "我不喜欢恐怖电影，因为它们毫无意义。",
+          "stemZh": "我不喜欢恐怖电影，因为它们______ (meaning)。",
           "sit": {
             "fill": "meaningless",
             "en": "I don't like scary movies because they are meaningless.",
@@ -4437,7 +4439,7 @@ window.JINAN_PAPERS.push({
               "anything pron. 任何东西；某事"
             ]
           },
-          "stemZh": "辛迪在北京给她妈妈买了什么东西吗？",
+          "stemZh": "辛迪在北京给她妈妈买______ (something) 了吗？",
           "sit": {
             "fill": "anything",
             "en": "Did Cindy buy anything for her mother in Beijing?",
@@ -4497,7 +4499,7 @@ window.JINAN_PAPERS.push({
               "shopping mall 购物中心"
             ]
           },
-          "stemZh": "这家购物中心在周末总是很拥挤。",
+          "stemZh": "这家购物中心在周末总是______ (crowd)。",
           "sit": {
             "fill": "crowded",
             "en": "The shopping mall is always crowded on weekends.",
@@ -4562,7 +4564,7 @@ window.JINAN_PAPERS.push({
               "make sb. laugh 让某人大笑"
             ]
           },
-          "stemZh": "我哥哥比我更风趣。他经常逗人们大笑。",
+          "stemZh": "我哥哥比我______ (funny)。他经常逗人们大笑。",
           "sit": {
             "fill": "funnier",
             "en": "My brother is funnier than me. He makes people laugh a lot.",
@@ -4627,7 +4629,7 @@ window.JINAN_PAPERS.push({
               "discussion n. 讨论"
             ]
           },
-          "stemZh": "我们在今天的英语课上进行了一场关于电视节目的讨论。",
+          "stemZh": "我们在今天的英语课上进行了一场关于电视节目的______ (discuss)。",
           "sit": {
             "fill": "discussion",
             "en": "We had a discussion about TV shows in today's English class.",
@@ -4697,7 +4699,7 @@ window.JINAN_PAPERS.push({
               "suddenly adv. 突然地"
             ]
           },
-          "stemZh": "这个年轻人听到这个好消息时突然站了起来。",
+          "stemZh": "这个年轻人听到这个好消息时突然______ (stand) 起来。",
           "sit": {
             "fill": "stood",
             "en": "The young man stood up suddenly when he heard the good news.",
@@ -4932,7 +4934,7 @@ window.JINAN_PAPERS.push({
               "disabled adj. 残疾的"
             ]
           },
-          "stemZh": "大约有4400名残疾人运动员参加了残奥会。"
+          "stemZh": "大约有4400名残疾人______ (play) 参加了残奥会。"
         },
         {
           "id": "74",
@@ -4955,7 +4957,7 @@ window.JINAN_PAPERS.push({
               "world award 世界奖项"
             ]
           },
-          "stemZh": "2022年，她赢得了她的第一个世界奖项。"
+          "stemZh": "2022年，她______ (win) 她的第一个世界奖项。"
         },
         {
           "id": "75",
@@ -4977,7 +4979,7 @@ window.JINAN_PAPERS.push({
               "the biggest dream 最大的梦想"
             ]
           },
-          "stemZh": "登上残奥会舞台是她最大的梦想。"
+          "stemZh": "参加残奥会是她______ (big) 梦想。"
         },
         {
           "id": "76",
@@ -5000,7 +5002,7 @@ window.JINAN_PAPERS.push({
               "brain n. 大脑"
             ]
           },
-          "stemZh": "施拉格的大脑有些问题，所以她很难像其他人一样自由活动。"
+          "stemZh": "施拉格的大脑有问题，所以她很难像其他人一样自由______ (move)。"
         },
         {
           "id": "77",
@@ -5023,7 +5025,7 @@ window.JINAN_PAPERS.push({
               "keep doing sth. 坚持做某事"
             ]
           },
-          "stemZh": "但她从未放弃，坚持刻苦训练。"
+          "stemZh": "______ 她从未放弃，一直刻苦训练。"
         },
         {
           "id": "78",
@@ -5046,7 +5048,7 @@ window.JINAN_PAPERS.push({
               "bring sb. sth. 带给某人某物"
             ]
           },
-          "stemZh": "“骑行给我带来了巨大的乐趣和幸福感，”施拉格说。"
+          "stemZh": "“骑行______ (bring) 我极大的乐趣和幸福感，”施拉格说。"
         },
         {
           "id": "79",
@@ -5068,7 +5070,7 @@ window.JINAN_PAPERS.push({
               "come true 实现"
             ]
           },
-          "stemZh": "她希望所有人都能拥有自己的梦想并努力让梦想成真。"
+          "stemZh": "她还希望所有人都能拥有______ (they) 梦想并努力让梦想成真。"
         },
         {
           "id": "80",
@@ -5091,7 +5093,7 @@ window.JINAN_PAPERS.push({
               "try one's best 竭尽全力"
             ]
           },
-          "stemZh": "“我很高兴能够参加2024年残奥会。在未来的生活中，我会一直为了梦想全力以赴，”施拉格说。"
+          "stemZh": "“我很高兴能够参加______ 2024年残奥会。在未来的生活中，我会一直为了梦想全力以赴，”施拉格说。"
         }
       ]
     },
@@ -5202,7 +5204,7 @@ window.JINAN_PAPERS.push({
               "go to the cinema 去电影院"
             ]
           },
-          "stemZh": "A：______？\nB：一个月一次。而且我昨天刚去过那里。",
+          "stemZh": "A：______？\nB：一个月一次。而且我昨天去过那里。",
           "sit": {
             "en": "How often do you go to the movies?",
             "zh": "你隔多久去看电影？",
@@ -5540,7 +5542,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The wonderful view made me forget all my tiredness.",
-          "zh": "山顶绝美的风景让我忘却了所有疲惫。",
+          "zh": "美妙的风景让我忘却了所有疲惫。",
           "words": [
             {
               "w": "view",
@@ -5751,19 +5753,19 @@ window.JINAN_PAPERS.push({
         "keySentences": [
           {
             "en": "My cousin shared her umbrella with me and encouraged me to keep going.",
-            "zh": "表姐和我共撑一把伞，并鼓励我继续前行。",
+            "zh": "表姐和我共撑一把伞，并鼓励我继续往前走。",
             "pattern": "share sth. with sb. and encourage sb. to do sth.",
             "note": "并列动作紧凑传神，自然体现人物间的关爱与支持。"
           },
           {
             "en": "The wonderful view made me forget all my tiredness.",
-            "zh": "绝美的风景让我忘却了所有疲惫。",
+            "zh": "美妙的风景让我忘却了所有疲惫。",
             "pattern": "sth. made me forget all my ...",
             "note": "用使役动词 make 表达内心愉悦，比 I was very happy 更生动。"
           },
           {
             "en": "From that day, I learned that we should never give up easily.",
-            "zh": "从那一天起，我懂得了我们绝不应轻言放弃。",
+            "zh": "从那一天起，我懂得了我们绝不应该轻言放弃。",
             "pattern": "From that day, I learned that ...",
             "note": "记叙文末段点题升华的清晰过渡句。"
           }

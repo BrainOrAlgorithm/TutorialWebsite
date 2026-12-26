@@ -94,7 +94,7 @@ window.JINAN_PAPERS.push({
           "id": "2",
           "num": 2,
           "stem": "Who is the speaker talking about?",
-          "stemZh": "说话人正在谈论的是哪位同学？",
+          "stemZh": "说话人正在谈论谁？",
           "options": [
             {
               "key": "A",
@@ -114,7 +114,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "读书",
-            "B": "在床上听收音机",
+            "B": "听收音机",
             "C": "用电脑上网"
           },
           "answer": "C",
@@ -176,7 +176,7 @@ window.JINAN_PAPERS.push({
           "id": "4",
           "num": 4,
           "stem": "What are they talking about?",
-          "stemZh": "他们正在谈论什么动物？",
+          "stemZh": "他们正在谈论什么？",
           "options": [
             {
               "key": "A",
@@ -393,7 +393,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "为了遛狗。",
             "B": "为了保持健康。",
-            "C": "为了呼吸新鲜空气。"
+            "C": "为了享受新鲜空气。"
           },
           "answer": "C",
           "score": 1.5,
@@ -696,7 +696,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "穿合适的鞋。",
-            "B": "做好身体热身准备。",
+            "B": "让身体做好准备。",
             "C": "喝足够的水。"
           },
           "answer": "A",
@@ -717,7 +717,7 @@ window.JINAN_PAPERS.push({
           "id": "18",
           "num": 18,
           "stem": "Which could be a right place for running?",
-          "stemZh": "哪一个可能是适合跑步的好地方？",
+          "stemZh": "哪里可能是适合跑步的地方？",
           "options": [
             {
               "key": "A",
@@ -794,7 +794,7 @@ window.JINAN_PAPERS.push({
           "id": "20",
           "num": 20,
           "stem": "How many pieces of advice does Mark give?",
-          "stemZh": "马克一共给出了几条建议？",
+          "stemZh": "马克给出了几条建议？",
           "options": [
             {
               "key": "A",
@@ -923,7 +923,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "1. Listen to the farmers and write important things in the notebook!",
-          "zh": "1. 认真听农民讲解，并把重要内容记在笔记本上！",
+          "zh": "1. 听农民讲解，并把重要内容记在笔记本上！",
           "words": [
             {
               "w": "notebook",
@@ -959,7 +959,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "If you break the rule, you'll have to do some cleaning on the farm.",
-          "zh": "如果你违反这条规则，就得在农场做清洁。",
+          "zh": "如果你违反这条规则，就得在农场做一些清洁工作。",
           "words": [
             {
               "w": "break the rule",
@@ -1161,7 +1161,7 @@ window.JINAN_PAPERS.push({
           "id": "24",
           "num": 24,
           "stem": "Children will do some cleaning if they break the rule ______.",
-          "stemZh": "如果孩子们违反了哪条规则，他们就必须做清洁？",
+          "stemZh": "如果孩子们违反“______”这条规则，就要做一些清洁工作。",
           "options": [
             {
               "key": "A",
@@ -1230,8 +1230,8 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "自由地四处奔跑。",
             "B": "大声喊叫招呼朋友。",
-            "C": "随意采摘喜欢的植物。",
-            "D": "听从农民并做笔记。"
+            "C": "采摘他们喜欢的任何植物。",
+            "D": "听农民讲解并做笔记。"
           },
           "answer": "D",
           "score": 2,
@@ -1313,7 +1313,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I don't want any rules. They're terrible!”",
-          "zh": "我不要任何规则，它们太讨厌了！”",
+          "zh": "我不要任何规则，它们糟透了！”",
           "words": [
             {
               "w": "terrible",
@@ -1325,7 +1325,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Suddenly, Ben is in his classroom. The classroom is noisy.",
-          "zh": "突然，本置身于自己的教室里。",
+          "zh": "突然，本在自己的教室里。教室里很吵闹。",
           "words": [
             {
               "w": "suddenly",
@@ -1342,7 +1342,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Some students are eating. Some are running. But the teachers don't say anything.",
-          "zh": "教室里很吵闹，有些学生在吃东西，有些在奔跑，但老师们什么也不说。",
+          "zh": "有些学生在吃东西，有些在奔跑，但老师们什么也不说。",
           "words": []
         },
         {
@@ -1372,7 +1372,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "But people talk a lot and walk here and there.",
-          "zh": "但人们不停说话、四处走动。",
+          "zh": "但人们说很多话，还四处走动。",
           "words": []
         },
         {
@@ -1420,7 +1420,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "There are no rules in the zoo and someone let <u>it</u> out!",
-          "zh": "动物园没有规则，有人把熊放出来了！",
+          "zh": "动物园没有规则，有人把它放出来了！",
           "words": [
             {
               "w": "let ... out",
@@ -1432,7 +1432,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Ben is very afraid and he runs away.",
-          "zh": "本吓坏了，拔腿就跑。",
+          "zh": "本非常害怕，他逃跑了。",
           "words": [
             {
               "w": "run away",
@@ -1750,7 +1750,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Pigs live in the mud but they are very clean animals.",
-          "zh": "猪生活在泥里，但它们其实是非常干净的动物。",
+          "zh": "猪生活在泥里，但它们是非常干净的动物。",
           "words": []
         },
         {
@@ -1803,13 +1803,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Cows give us milk that we buy from the shops.",
-          "zh": "奶牛为我们提供从商店买来的牛奶。",
+          "zh": "奶牛给我们提供牛奶，也就是我们从商店里买的牛奶。",
           "words": []
         },
         {
           "para": 4,
           "en": "People use milk to make ice cream and other kinds of food.",
-          "zh": "人们用牛奶制作冰淇淋和其他各类食品。",
+          "zh": "人们用牛奶制作冰淇淋和其他种类的食物。",
           "words": [
             {
               "w": "other kinds of",
@@ -1982,7 +1982,7 @@ window.JINAN_PAPERS.push({
             "A": "因为它们是肮脏的动物。",
             "B": "因为这有助于它们保持凉爽。",
             "C": "因为它们能在泥里找食物。",
-            "D": "因为它们喜欢泥土的味道。"
+            "D": "因为它们喜欢泥的气味。"
           },
           "answer": "B",
           "score": 2,
@@ -2160,7 +2160,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Planting seeds (播种) and caring for them can give you fresh vegetables and flowers.",
-          "zh": "播种和照料它们可以为你带来新鲜的蔬菜和鲜花。",
+          "zh": "播下种子并照料它们，可以为你带来新鲜的蔬菜和鲜花。",
           "words": [
             {
               "w": "plant seeds",
@@ -2189,12 +2189,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "More teenagers <u>get their hands dirty</u> in the garden.",
-          "zh": "越来越多的青少年在花园里动手干起园艺活。",
+          "zh": "更多的青少年在花园里亲自动手干活。",
           "words": [
             {
               "w": "get one's hands dirty",
               "pos": "phr.",
-              "zh": "亲自动手干活（尤指园艺劳作）"
+              "zh": "亲自动手干活"
             }
           ]
         },
@@ -2247,7 +2247,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "After a busy day at school, you'll feel much better planting seeds or watering your plants.",
-          "zh": "在学校忙碌一天后，播种或给植物浇水会让你感觉舒服得多。",
+          "zh": "在学校忙碌一天后，播种或给植物浇水会让你感觉好得多。",
           "words": []
         },
         {
@@ -2294,7 +2294,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "This feeling makes us keep going.",
-          "zh": "这种愉悦感促使我们坚持下去。",
+          "zh": "这种感觉让我们坚持下去。",
           "words": [
             {
               "w": "keep going",
@@ -2306,7 +2306,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "And with each day we spend in the garden, a new habit slowly builds.",
-          "zh": "随着每天在花园里度过的时光，一个新习惯就慢慢养成了。",
+          "zh": "随着我们在花园里度过的每一天，一个新习惯慢慢养成了。",
           "words": []
         },
         {
@@ -2318,7 +2318,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It's not only a good habit to stay healthy, but also a great way to relax and forget our worries.",
-          "zh": "它不仅是保持健康的好习惯，也是放松身心、忘却烦恼的绝佳途径。",
+          "zh": "它不仅是保持健康的好习惯，也是放松和忘记烦恼的极好方法。",
           "words": [
             {
               "w": "not only ... but also ...",
@@ -2359,7 +2359,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "It will be your new healthy habit.",
-          "zh": "它将成为你全新的健康习惯。",
+          "zh": "它将成为你新的健康习惯。",
           "words": []
         }
       ],
@@ -2471,7 +2471,7 @@ window.JINAN_PAPERS.push({
           "id": "38",
           "num": 38,
           "stem": "What BIG question does Paragraph 3 answer?",
-          "stemZh": "第 3 段回答了哪个核心问题？",
+          "stemZh": "第 3 段回答了哪个大问题？",
           "options": [
             {
               "key": "A",
@@ -2534,7 +2534,7 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "看到植物生长和新鲜蔬菜长出来。",
+            "A": "看到植物生长、新的蔬菜出现。",
             "B": "花很多钱买种子。",
             "C": "每天打扫花园。",
             "D": "买新的园艺工具。"
@@ -2557,7 +2557,7 @@ window.JINAN_PAPERS.push({
           "id": "40",
           "num": 40,
           "stem": "Why does the writer write this passage?",
-          "stemZh": "作者写这篇文章的目的是什么？",
+          "stemZh": "作者为什么写这篇文章？",
           "options": [
             {
               "key": "A",
@@ -2579,7 +2579,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "为了让我们对园艺产生兴趣。",
             "B": "为了告诉我们要保持好习惯。",
-            "C": "为了教我们如何照料植物。",
+            "C": "为了教我们照料植物。",
             "D": "为了让我们观察植物生长。"
           },
           "answer": "A",
@@ -2641,7 +2641,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "F",
           "text": "It is made of rice with meat, peanuts (花生) or other delicious food.",
-          "zh": "它由米饭配肉、花生或其他美味食材制成。"
+          "zh": "它由米加上肉、花生或其他美味食材制成。"
         },
         {
           "key": "G",
@@ -2659,7 +2659,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Then do you watch the popular show A Bite of China (舌尖上的中国)?",
-          "zh": "那你看过热门节目《舌尖上的中国》吗？",
+          "zh": "那你看热门节目《舌尖上的中国》吗？",
           "words": [
             {
               "w": "popular",
@@ -2730,7 +2730,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Western people sometimes may be very sorry to see fish on the plate.",
-          "zh": "西方人有时看到盘子里的鱼会觉得很难过。",
+          "zh": "西方人有时看到盘子里的鱼，可能会很难过。",
           "words": [
             {
               "w": "plate",
@@ -2754,7 +2754,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The fish has a special meaning because the Chinese word for \"fish\", \"yu\", sounds like the word for richness.",
-          "zh": "鱼有特殊的寓意，因为中文里的“鱼”和表示富足/有余的词读音相似。",
+          "zh": "鱼有特殊的寓意，因为中文里表示 fish 的词“鱼”（yu）听起来像表示富裕的词。",
           "words": [
             {
               "w": "sound like",
@@ -2766,7 +2766,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[44|People think that eating fish will help their dreams come true.]]",
-          "zh": "人们认为吃鱼有助于梦想成真。",
+          "zh": "人们认为吃鱼会帮助他们的梦想成真。",
           "words": [
             {
               "w": "come true",
@@ -2790,7 +2790,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[45|It is made of rice with meat, peanuts (花生) or other delicious food.]]",
-          "zh": "它由米饭配肉、花生或其他美味食材制成。",
+          "zh": "它由米加上肉、花生或其他美味食材制成。",
           "words": [
             {
               "w": "be made of",
@@ -2807,7 +2807,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The tradition of eating zongzi helps us think of a great man, Qu Yuan.",
-          "zh": "吃粽子的传统让我们想起一位伟大的人物——屈原。",
+          "zh": "吃粽子的传统帮助我们想起一位伟大的人物——屈原。",
           "words": [
             {
               "w": "think of",
@@ -3005,7 +3005,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "B: That's good. I like to see animals. [[49|Elephants are my favorite animals.]] And you?",
-          "zh": "B：太好了。我喜欢看动物。大象是我最喜欢的动物。你呢？",
+          "zh": "B：那很好。我喜欢看动物。大象是我最喜欢的动物。你呢？",
           "words": []
         },
         {
@@ -3096,9 +3096,9 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "我是杰克。（非电话用语）",
-            "B": "表达错误。",
-            "C": "我就是杰克。（电话标准用语）",
+            "A": "我是杰克。",
+            "B": "我是杰克在讲话。",
+            "C": "我就是杰克。",
             "D": "那是杰克。"
           },
           "answer": "C",
@@ -3265,7 +3265,7 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "我们需要乘公交车去那里。",
+            "A": "我们需要坐公交车去那儿。",
             "B": "我们骑自行车去那里。",
             "C": "我们可以步行去那里。",
             "D": "我们在你家碰面。"
@@ -3330,7 +3330,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "People usually think of them as our family members.",
-          "zh": "人们通常把它们看作自己的家庭成员。",
+          "zh": "人们通常把它们看作我们的家庭成员。",
           "words": [
             {
               "w": "think of ... as ...",
@@ -3371,7 +3371,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Bing Xin, [[55|a]] great writer (作家) in China, has a very nice white [[56|cat]].",
-          "zh": "中国伟大作家冰心就养了一只非常漂亮的白猫。",
+          "zh": "中国的一位伟大作家冰心有一只非常漂亮的白猫。",
           "words": [
             {
               "w": "writer",
@@ -3395,7 +3395,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "She calls it \"Mimi\" and [[58|always]] looks after it very well.",
-          "zh": "她叫它“咪咪”，并且总是把它照顾得无微不至。",
+          "zh": "她叫它“咪咪”，并且总是把它照顾得很好。",
           "words": [
             {
               "w": "look after",
@@ -3419,7 +3419,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The cat likes being with her, too.",
-          "zh": "小猫也喜欢陪着她。",
+          "zh": "这只猫也喜欢和她在一起。",
           "words": []
         },
         {
@@ -3437,7 +3437,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "One day, Mimi is lost and she is very worried. She looks for it everywhere.",
-          "zh": "有一天咪咪走丢了，她十分焦急，到处寻找它。",
+          "zh": "有一天，咪咪走丢了，她非常担心。她到处寻找它。",
           "words": [
             {
               "w": "be lost",
@@ -3466,7 +3466,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Many people also like Mimi because of these [[61|stories]], and some of them even want to come to see Mimi.",
-          "zh": "许多人也因为这些故事而喜欢上了咪咪，其中一些人甚至想来看望咪咪。",
+          "zh": "许多人也因为这些故事而喜欢咪咪，其中一些人甚至想来看咪咪。",
           "words": [
             {
               "w": "because of",
@@ -3478,7 +3478,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "With Bing Xin's help, Mimi can [[62|live]] a good life.",
-          "zh": "在冰心的照料下，咪咪过着幸福的生活。",
+          "zh": "在冰心的帮助下，咪咪能过上好生活。",
           "words": [
             {
               "w": "live a good life",
@@ -3496,7 +3496,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "It stays in the writer's room all day. And it doesn't eat or drink. Only some days later, it dies, too.",
-          "zh": "它整天待在作家的房间里，不吃不喝，没过几天也去世了。",
+          "zh": "它整天待在作家的房间里。它不吃也不喝。仅仅几天后，它也死了。",
           "words": []
         },
         {
@@ -3525,7 +3525,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "We should love them and let them go into our life.",
-          "zh": "我们应该爱护它们，让它们走进我们的生活。",
+          "zh": "我们应该爱它们，让它们走进我们的生活。",
           "words": []
         }
       ],
@@ -4226,7 +4226,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "He looks really big and he is heavy.",
-          "zh": "他看起来很大，体重也不轻。",
+          "zh": "他看起来真的很大，而且他很重。",
           "words": []
         },
         {
@@ -4286,7 +4286,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I only need to clean [[70|his]] (he) place on weekends.",
-          "zh": "我只需要在周末清理他的小窝。",
+          "zh": "我只需要在周末清理他的住处。",
           "words": [
             {
               "w": "on weekends",
@@ -4351,13 +4351,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The cats like to play with him, too.",
-          "zh": "猫咪们也很喜欢和他玩。",
+          "zh": "这两只猫也喜欢和他玩。",
           "words": []
         },
         {
           "para": 3,
           "en": "It's easy for me [[74|to forget]] (forget) the bad things when my pets stay with me.",
-          "zh": "当宠物陪伴在我身边时，我很容易忘记烦恼的事。",
+          "zh": "当宠物陪伴在我身边时，我很容易忘记不好的事情。",
           "words": [
             {
               "w": "forget",
@@ -4566,7 +4566,7 @@ window.JINAN_PAPERS.push({
           "id": "74",
           "num": 74,
           "stem": "It's easy for me ______ (forget) the bad things when my pets stay with me.",
-          "stemZh": "当我的宠物陪在身边时，我很容易______ (forget) 烦恼的事。",
+          "stemZh": "当我的宠物陪在身边时，我很容易______ (forget) 不好的事情。",
           "answer": "to forget",
           "accept": [
             "to forget"

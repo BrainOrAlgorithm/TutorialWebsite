@@ -254,11 +254,6 @@ window.JINAN_PAPERS.push({
               "w": "grade",
               "pos": "n.",
               "zh": "等级；级别"
-            },
-            {
-              "w": "saturated fat",
-              "pos": "n.",
-              "zh": "饱和脂肪"
             }
           ]
         },
@@ -556,7 +551,7 @@ window.JINAN_PAPERS.push({
             "A": "李右溪太年轻了，不适合研究甲骨文。",
             "B": "对中国文化更感兴趣。",
             "C": "这些视频更多地谈论商朝。",
-            "D": "李右溪的粉丝会越来越少。"
+            "D": "李右溪的粉丝会变少。"
           },
           "answer": "B",
           "score": 2,
@@ -596,7 +591,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Li Youxi, a young woman from Tonglu in China, got famous for using a very old kind of writing in her stories.",
-          "zh": "来自中国桐庐的年轻女孩李右溪，因在自己的故事中运用一种非常古老的文字而出名。",
+          "zh": "来自中国桐庐的年轻女子李右溪，因在自己的故事中运用一种非常古老的文字而出名。",
           "words": [
             {
               "w": "get famous for",
@@ -672,7 +667,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "She liked learning about stories and writing years ago.",
-          "zh": "几年前她就很喜欢学习故事和文字。",
+          "zh": "多年前她就喜欢学习故事和文字了。",
           "words": []
         },
         {
@@ -702,7 +697,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "She wanted to teach people about the old oracle bone script.",
-          "zh": "她想向人们科普古老的甲骨文。",
+          "zh": "她想教人们了解古老的甲骨文。",
           "words": []
         },
         {
@@ -750,7 +745,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "One was Fu Hao, a very important woman back then, who is the first female hero in Chinese history.",
-          "zh": "其中一位是妇好，她是当时一位非常重要的人物，也是中国历史上第一位女英雄。",
+          "zh": "其中一位是妇好，她是当时一位非常重要的女性，也是中国历史上第一位女英雄。",
           "words": [
             {
               "w": "back then",
@@ -1147,7 +1142,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "So you might ask yourself—is it possible to put down this heavy burden (负担) and give yourself a break?",
-          "zh": "因此你可能会问自己——有没有可能放下这个沉重的负担，给自己放个假呢？",
+          "zh": "因此你可能会问自己——有没有可能放下这个沉重的负担，让自己歇一歇呢？",
           "words": [
             {
               "w": "put down",
@@ -1635,7 +1630,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "It plans to protect 30% of the open oceans by 2030.",
-          "zh": "它计划到 2030 年保护 30% 的开放海域。",
+          "zh": "它计划到 2030 年保护 30% 的公海。",
           "words": [
             {
               "w": "open ocean",
@@ -1647,7 +1642,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Oceans cover about 71% of the Earth's surface and are home to hundreds of thousands of different kinds of animals and plants.",
-          "zh": "海洋覆盖了约 71% 的地球表面，是成千上万种不同动植物的家园。",
+          "zh": "海洋覆盖了约 71% 的地球表面，是几十万种不同动植物的家园。",
           "words": [
             {
               "w": "surface",
@@ -1834,7 +1829,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Other businesses hope to find plants or animals in the ocean that could lead to new discoveries and new medicines.",
-          "zh": "另一些企业则希望在海洋中发现能带来新突破和新药物的动植物。",
+          "zh": "另一些企业则希望在海洋中发现能带来新发现和新药物的动植物。",
           "words": [
             {
               "w": "lead to",
@@ -2007,18 +2002,12 @@ window.JINAN_PAPERS.push({
           "heading": true,
           "en": "Citywalk: A New Relaxing Way to Travel",
           "zh": "城市漫步：一种全新的轻松旅行方式",
-          "words": [
-            {
-              "w": "route",
-              "pos": "n.",
-              "zh": "路线"
-            }
-          ]
+          "words": []
         },
         {
           "para": 1,
           "en": "Forget about \"military-style (军事型) travel\" during which people want to visit as many places as possible by using the least time.",
-          "zh": "忘掉那种人们想用最少时间打卡尽可能多地方的“军事型（特种兵式）旅游”吧。",
+          "zh": "忘掉那种人们想用最少时间参观尽可能多地方的“军事型（特种兵式）旅游”吧。",
           "words": [
             {
               "w": "military-style",
@@ -2173,7 +2162,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Shanghai has planned Citywalk routes using bus routes to help visitors reach more far places.",
-          "zh": "上海还结合公交线路规划了城市漫步路线，帮助游客到达更远的地方。",
+          "zh": "上海利用公交线路规划了城市漫步路线，帮助游客到达更远的地方。",
           "words": []
         },
         {
@@ -2295,7 +2284,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "非常难。",
             "B": "有点无聊。",
-            "C": "太棒了/令人惊叹。",
+            "C": "太神奇了。",
             "D": "我不介意。"
           },
           "answer": "C",
@@ -2501,7 +2490,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "A: That sounds pretty cool. [[48|What else do you do online?]]",
-          "zh": "A：听起来酷极了。你在网上还做些什么？",
+          "zh": "A：听起来相当酷。你在网上还做些什么？",
           "words": [
             {
               "w": "what else",
@@ -3186,7 +3175,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Cassie Fixes the Water Tap",
-          "zh": "凯西亲手修好水龙头",
+          "zh": "凯西修好水龙头",
           "words": [
             {
               "w": "water tap",
@@ -3440,7 +3429,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Then she went to bed and fell asleep.",
-          "zh": "然后她上床睡觉，很快进入了梦乡。",
+          "zh": "然后她上床睡着了。",
           "words": [
             {
               "w": "fall asleep",
@@ -3470,7 +3459,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "He looked around and listened.",
-          "zh": "他环顾四周，侧耳倾听。",
+          "zh": "他环顾四周，听了听。",
           "words": [
             {
               "w": "look around",
@@ -3696,7 +3685,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "73",
           "stem": "Meiyu said, \"The more I know about China, the ______ (lucky) I feel to have been here.\"",
-          "stemZh": "美玉说：“我对中国了解得越多，就越感到自己来到过这里很______ (lucky)。”",
+          "stemZh": "美玉说：“我对中国了解得越多，就觉得自己来到这里______ (lucky)。”",
           "answer": "luckier",
           "accept": [
             "luckier"
@@ -3715,7 +3704,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "74",
           "stem": "But the ______ (true) is that fun and pain go together in the process of learning.",
-          "stemZh": "但______ (true) 是，在学习过程中快乐与艰辛总是相伴而行。",
+          "stemZh": "但______ (true) 是，在学习的过程中，乐趣和痛苦是相伴而行的。",
           "answer": "truth",
           "accept": [
             "truth"
@@ -3794,7 +3783,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "After high school, many people learned English or Japanese, [[66|but]] Meiyu decided to learn Chinese in university.",
-          "zh": "高中毕业后，很多人选择学习英语或日语，但美玉决定在大学里学习汉语。",
+          "zh": "高中毕业后，许多人学英语或日语，但美玉决定在大学里学汉语。",
           "words": [
             {
               "w": "decide to do",
@@ -3923,7 +3912,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Meiyu said, \"The more I know about China, the [[73|luckier]] I feel to have been here.",
-          "zh": "美玉说：“我对中国了解得越多，就越庆幸自己来到过这里。",
+          "zh": "美玉说：“我对中国了解得越多，就越觉得自己来到这里很幸运。",
           "words": [
             {
               "w": "lucky",
@@ -3935,7 +3924,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "But the [[74|truth]] is that fun and pain go together in the process of learning.\"",
-          "zh": "但事实是，学习的过程中总是快乐与艰辛并存。”",
+          "zh": "但事实是，在学习的过程中，乐趣和痛苦是相伴而行的。”",
           "words": [
             {
               "w": "truth",
@@ -4384,7 +4373,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Nowadays, more and more students suffer from poor eyesight, and many even wear glasses in primary school.",
-          "zh": "如今，越来越多的学生深受视力下降的困扰，许多人甚至从小学起就戴上了眼镜。",
+          "zh": "如今，越来越多的学生深受视力不好的困扰，许多人甚至在小学就戴眼镜。",
           "words": [
             {
               "w": "suffer from",
@@ -4429,7 +4418,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "To protect our eyes, we can follow some useful ways.",
-          "zh": "为了保护我们的眼睛，我们可以采取一些有效的方法。",
+          "zh": "为了保护我们的眼睛，我们可以采取一些有用的方法。",
           "words": []
         },
         {
@@ -4474,7 +4463,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Third, keeping a proper reading distance and eating fresh vegetables also protect our eyesight.",
-          "zh": "第三，保持恰当的阅读距离以及多吃新鲜蔬菜也能保护我们的视力。",
+          "zh": "第三，保持恰当的阅读距离以及吃新鲜蔬菜也能保护我们的视力。",
           "words": [
             {
               "w": "proper",

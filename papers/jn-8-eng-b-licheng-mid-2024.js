@@ -68,7 +68,7 @@ window.JINAN_PAPERS.push({
               "terrible adj. 糟糕的；可怕的"
             ]
           },
-          "stemZh": "作者为什么有一天感到非常难过？",
+          "stemZh": "作者为什么有一天感到难过？",
           "optionsZh": {
             "A": "因为他和朋友们打架了。",
             "B": "因为他在学校被人欺负了。",
@@ -156,7 +156,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "有用的东西。",
             "B": "重要的东西。",
-            "C": "糟糕/难听的东西。",
+            "C": "糟糕的东西。",
             "D": "美好的东西。"
           }
         },
@@ -286,7 +286,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "I told her, \"I was picked on (欺负) at school.",
-          "zh": "我告诉她：“我在学校被人欺负了。”",
+          "zh": "我告诉她：“我在学校被人欺负了。",
           "words": [
             {
               "w": "pick on",
@@ -298,7 +298,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "A girl kept saying terrible things to me.\"",
-          "zh": "一个女孩一直对我说很难听的话。",
+          "zh": "一个女孩一直对我说很难听的话。”",
           "words": [
             {
               "w": "keep doing",
@@ -315,7 +315,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "My grandmother looked at me with her loving eyes and said, \"Do you know that you have two magic pockets (口袋)?",
-          "zh": "奶奶用充满爱意的眼睛看着我说：“你知道你有两个魔法口袋吗？”",
+          "zh": "奶奶用充满爱意的眼睛看着我说：“你知道你有两个魔法口袋吗？",
           "words": [
             {
               "w": "loving",
@@ -368,7 +368,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "When you go to bed, take it out and enjoy it.\"",
-          "zh": "等你上床睡觉时，再拿出来细细回味。",
+          "zh": "等你上床睡觉时，把它拿出来，享受它。”",
           "words": [
             {
               "w": "take out",
@@ -386,7 +386,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "She smiled at me and said, \"If somebody says something bad to you, put it in the pocket with a hole.",
-          "zh": "她朝我微笑着说：“如果有人对你说了不好听的话，就把它放进那个有洞的口袋里。”",
+          "zh": "她朝我微笑着说：“如果有人对你说了不好听的话，就把它放进那个有洞的口袋里。",
           "words": []
         },
         {
@@ -404,7 +404,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The hole is for all the problems that you don't want.\"",
-          "zh": "那个洞就是用来放所有你不想要的烦恼的。",
+          "zh": "那个洞就是用来放所有你不想要的烦恼的。”",
           "words": []
         },
         {
@@ -1262,7 +1262,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "When you find that your mind is full of negative (消极的) thoughts and feelings, and they make you sad, you will try to cheer up and <u>get rid of</u> these bad thoughts and feelings.",
-          "zh": "当你发现自己脑海里充满了消极的想法和情绪，并因此感到难过时，你会努力振作起来，摆脱这些不良的想法和情绪。",
+          "zh": "当你发现自己的脑海里充满了消极的想法和感受，它们让你难过时，你会努力振作起来，摆脱这些不好的想法和感受。",
           "words": [
             {
               "w": "be full of",
@@ -1289,7 +1289,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "what's more",
               "pos": "phr.",
-              "zh": "此外；更有甚者"
+              "zh": "而且；此外"
             }
           ]
         },
@@ -1308,7 +1308,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Then, you can better understand and get on with them.",
-          "zh": "那样一来，你就能更好地理解和与他们相处。",
+          "zh": "那样一来，你就能更好地理解他们，并与他们相处。",
           "words": []
         }
       ],
@@ -1636,7 +1636,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Tesla, for example, has developed a driver-assistance system for its cars called Tesla Autopilot.",
-          "zh": "例如，特斯拉已为其汽车开发了一套名为“Tesla Autopilot”的驾驶辅助系统。",
+          "zh": "例如，特斯拉已为其汽车开发了一套名为“特斯拉自动辅助驾驶系统”（Tesla Autopilot）的驾驶辅助系统。",
           "words": [
             {
               "w": "develop",
@@ -1728,7 +1728,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Although companies are making great progress in developing AV, there is still a lot of work to be done.",
-          "zh": "尽管各公司在研发自动驾驶汽车方面取得了巨大进步，但仍有大量工作亟待完成。",
+          "zh": "尽管各公司在研发自动驾驶汽车方面取得了巨大进步，但仍有大量工作要做。",
           "words": [
             {
               "w": "make progress",
@@ -2079,7 +2079,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[42|But storing them in the fridge will cause them to lose the taste.]]",
-          "zh": "但是把它们放进冰箱储存会让它们失去原本的风味。",
+          "zh": "但是把它们放进冰箱储存会让它们失去风味。",
           "words": [
             {
               "w": "cause",
@@ -2120,7 +2120,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "For best results, keep them out.",
-          "zh": "为了获得最佳口感，请把它们放在冰箱外面。",
+          "zh": "为了获得最佳效果，请把它们放在冰箱外面。",
           "words": []
         },
         {
@@ -2138,13 +2138,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It needs no help from us.",
-          "zh": "它根本不需要我们帮忙保鲜。",
+          "zh": "它不需要我们帮忙。",
           "words": []
         },
         {
           "para": 4,
           "en": "Putting it in your fridge will in fact increase the speed of the crystallization (结晶).",
-          "zh": "把它放进冰箱实际上反而会加快结晶的速度。",
+          "zh": "把它放进冰箱实际上会加快结晶的速度。",
           "words": [
             {
               "w": "in fact",
@@ -2166,7 +2166,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "This will make honey harder or nearly impossible to use.",
-          "zh": "这会让蜂蜜变硬，甚至几乎无法取用。",
+          "zh": "这会让蜂蜜变得更硬，或者几乎没法使用。",
           "words": [
             {
               "w": "impossible",
@@ -2207,7 +2207,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "[[44|Do remember that they must be whole.]]",
-          "zh": "务必记住，它们必须是完整未切开的。",
+          "zh": "务必记住，它们必须是完整的。",
           "words": [
             {
               "w": "whole",
@@ -2231,7 +2231,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "What's more, they should be covered.",
-          "zh": "而且，它们还应该用保鲜膜盖好。",
+          "zh": "而且，它们还应该被盖好。",
           "words": [
             {
               "w": "cover",
@@ -2243,7 +2243,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Cucumber enjoys room temperature.",
-          "zh": "黄瓜适合放在室温下。",
+          "zh": "黄瓜喜欢室温。",
           "words": [
             {
               "w": "cucumber",
@@ -2594,7 +2594,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 11,
           "en": "Tom: I'll do it. Just enjoy the movie.",
-          "zh": "汤姆：我来买就好。你只管尽情欣赏电影吧。",
+          "zh": "汤姆：我来买就好。你只管欣赏电影吧。",
           "words": []
         },
         {
@@ -3250,7 +3250,7 @@ window.JINAN_PAPERS.push({
             "A": "令人感动的",
             "B": "有趣的",
             "C": "令人疲惫的",
-            "D": "乏味的；无聊的"
+            "D": "乏味的；无趣的"
           }
         }
       ],
@@ -3301,13 +3301,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "I'm not special!",
-          "zh": "我一点也不特别！",
+          "zh": "我不特别！",
           "words": []
         },
         {
           "para": 1,
           "en": "I'm boring!\" Susan [[52|shouted]] to her mother.",
-          "zh": "我真无聊！”苏珊朝妈妈大喊道。",
+          "zh": "我很无趣！”苏珊朝妈妈大喊道。",
           "words": [
             {
               "w": "shout",
@@ -3430,7 +3430,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I'm boring!\"",
-          "zh": "我真平庸！”",
+          "zh": "我很无趣！”",
           "words": []
         },
         {
@@ -3459,7 +3459,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "You are unique (独一无二) and special.",
-          "zh": "你是独一无二且特别的。”",
+          "zh": "你是独一无二且特别的。",
           "words": []
         },
         {
@@ -3494,7 +3494,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Now [[63|get up]] and get ready for school.\"",
-          "zh": "现在起床，准备去上学吧。",
+          "zh": "现在起床，准备去上学吧。”",
           "words": [
             {
               "w": "get up",
@@ -3506,7 +3506,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Susan went to school that day and looked at all the other kids in her class.",
-          "zh": "那天苏珊去上学，仔细打量了班里所有其他孩子。",
+          "zh": "那天苏珊去上学，看了看班里所有其他的孩子。",
           "words": []
         },
         {
@@ -3530,12 +3530,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "I am unique and I am not [[65|boring]]!\"",
-          "zh": "我独一无二，我一点也不无聊！”",
+          "zh": "我独一无二，我并不无趣！”",
           "words": [
             {
               "w": "boring",
               "pos": "adj.",
-              "zh": "乏味的；无聊的"
+              "zh": "乏味的；无趣的"
             }
           ]
         },
@@ -3601,7 +3601,7 @@ window.JINAN_PAPERS.push({
               "cheer sb. up 使某人开心/振作起来"
             ]
           },
-          "stemZh": "他们想要______ (cheer) 老人们开心起来。"
+          "stemZh": "他们想______ (cheer) 老人们开心起来。"
         },
         {
           "id": "68",
@@ -3621,7 +3621,7 @@ window.JINAN_PAPERS.push({
               "hurry out of 匆忙走出"
             ]
           },
-          "stemZh": "周日，大卫早早起床，______没吃早饭就匆忙出了家门。"
+          "stemZh": "星期天，大卫早早起床，______没吃早饭就匆匆出了门。"
         },
         {
           "id": "69",
@@ -3642,7 +3642,7 @@ window.JINAN_PAPERS.push({
               "several det. 几个；数个"
             ]
           },
-          "stemZh": "他______ (ride) 车来到学校门口，那里已经有几位同学在等着了。"
+          "stemZh": "他______ (ride) 车来到学校门口，那里已经有几位同学在了。"
         },
         {
           "id": "70",
@@ -3663,7 +3663,7 @@ window.JINAN_PAPERS.push({
               "leave for 动身前往"
             ]
           },
-          "stemZh": "______上午 8 点，他们登上公交车出发前往敬老院。"
+          "stemZh": "______上午 8 点，他们登上公交车，出发前往敬老院。"
         },
         {
           "id": "71",
@@ -3683,7 +3683,7 @@ window.JINAN_PAPERS.push({
               "excited adj. 兴奋的；激动的"
             ]
           },
-          "stemZh": "他们全都感到非常______ (excite)。"
+          "stemZh": "他们全都感到______ (excite)。"
         },
         {
           "id": "72",
@@ -3725,7 +3725,7 @@ window.JINAN_PAPERS.push({
               "be busy with 忙于……"
             ]
           },
-          "stemZh": "他们全都忙于手头的工作，为敬老院带来了______改变。"
+          "stemZh": "他们全都忙着干活，给敬老院带来了______改变。"
         },
         {
           "id": "74",
@@ -3745,7 +3745,7 @@ window.JINAN_PAPERS.push({
               "change ... into ... 把……变成……"
             ]
           },
-          "stemZh": "“感谢你们把______ (we) 房间变得焕然一新，”其中一位老人说道。"
+          "stemZh": "“谢谢你们把______ (we) 房间变得焕然一新，”其中一位老人说道。"
         },
         {
           "id": "75",
@@ -3766,7 +3766,7 @@ window.JINAN_PAPERS.push({
               "finish doing sth. 完成做某事"
             ]
           },
-          "stemZh": "做完所有的______ (chore) 之后，大卫和他的同学们那天感到非常开心。"
+          "stemZh": "做完所有的______ (chore) 后，大卫和他的同学们那天感到非常开心。"
         }
       ],
       "translation": [
@@ -3891,7 +3891,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They all felt [[71|excited]].",
-          "zh": "他们全都感到很兴奋。",
+          "zh": "他们全都感到兴奋。",
           "words": [
             {
               "w": "excited",
@@ -3933,7 +3933,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "All of them were busy with their work and they made [[73|a]] difference to the old people's home.",
-          "zh": "他们全都忙着干活，给敬老院带来了很大的变化。",
+          "zh": "他们全都忙着干活，给敬老院带来了改变。",
           "words": [
             {
               "w": "be busy with",
@@ -3950,7 +3950,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"Thanks for changing [[74|our]] rooms into new ones,\" one of the old people said.",
-          "zh": "“谢谢你们把我们的房间收拾得焕然一新，”其中一位老人说道。",
+          "zh": "“谢谢你们把我们的房间变得焕然一新，”其中一位老人说道。",
           "words": [
             {
               "w": "change ... into ...",
@@ -3980,7 +3980,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Your acts will truly bring hope and sunshine to others from it.",
-          "zh": "你的善举定会借此为他人带去希望和阳光。",
+          "zh": "你的行动真的会由此为他人带去希望和阳光。",
           "words": [
             {
               "w": "act",
@@ -4149,7 +4149,8 @@ window.JINAN_PAPERS.push({
                 "冒险"
               ]
             ]
-          }
+          },
+          "stemZh": "汉译英：Aron 习惯于冒险。"
         },
         {
           "id": "78",
@@ -4792,7 +4793,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "To Be a Good Traveler",
-          "zh": "做一名文明好游客",
+          "zh": "做一名好的旅行者",
           "words": [
             {
               "w": "traveler",
@@ -4821,7 +4822,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Here is some advice on how to be a good traveler.",
-          "zh": "以下是关于如何成为一名文明好游客的一些建议。",
+          "zh": "以下是关于如何成为一名好的旅行者的一些建议。",
           "words": [
             {
               "w": "advice",
@@ -4857,7 +4858,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Second, it is important to protect the environment.",
-          "zh": "其次，保护环境非常重要。",
+          "zh": "其次，保护环境很重要。",
           "words": [
             {
               "w": "protect the environment",
@@ -4881,7 +4882,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Taking reusable bags is also helpful.",
-          "zh": "自带可重复使用的环保袋也很有帮助。",
+          "zh": "自带可重复使用的袋子也很有帮助。",
           "words": [
             {
               "w": "reusable",
@@ -4949,7 +4950,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Let's make a difference together!",
-          "zh": "让我们一起行动起来，带来美好改变吧！",
+          "zh": "让我们一起带来改变吧！",
           "words": [
             {
               "w": "make a difference",

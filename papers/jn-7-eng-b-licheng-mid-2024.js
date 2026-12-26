@@ -405,7 +405,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I think I'm a lucky and happy dog, too.",
-          "zh": "我也觉得自己是一只幸运又快乐的狗。",
+          "zh": "我觉得我也是一只幸运又快乐的狗。",
           "words": [
             {
               "w": "lucky",
@@ -637,7 +637,7 @@ window.JINAN_PAPERS.push({
             "A": "靠近动物。",
             "B": "给动物喂食。",
             "C": "触摸动物。",
-            "D": "保持动物园干净整洁。"
+            "D": "保持动物园干净。"
           }
         }
       ],
@@ -646,13 +646,13 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "New Animals in Our Zoo",
-          "zh": "动物园新动物入驻公告",
+          "zh": "我们动物园里的新动物",
           "words": []
         },
         {
           "para": 1,
           "en": "Good news for you.",
-          "zh": "好消息来啦。",
+          "zh": "给你们的好消息。",
           "words": [
             {
               "w": "news",
@@ -664,19 +664,19 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Some new animals are in our zoo now.",
-          "zh": "一些新动物现在来到了我们的动物园。",
+          "zh": "现在我们的动物园里有一些新动物。",
           "words": []
         },
         {
           "para": 1,
           "en": "They want to meet you.",
-          "zh": "它们很想见见你。",
+          "zh": "它们想见见你。",
           "words": []
         },
         {
           "para": 1,
           "en": "Come and see the big South China tiger and two Indian elephants.",
-          "zh": "快来看看这只高大的华南虎和两头印度象吧。",
+          "zh": "来看看这只大华南虎和两头印度象吧。",
           "words": [
             {
               "w": "South China tiger",
@@ -693,7 +693,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Three lions from Africa want to meet you, and four monkeys from Zhang Jiajie are smiling at you, and two giraffes from America are waiting to look down on you.",
-          "zh": "三头来自非洲的狮子想见见你，四只来自张家界的猴子正朝你微笑，还有两只来自美洲的长颈鹿正等着低头看你呢。",
+          "zh": "三头来自非洲的狮子想见见你，四只来自张家界的猴子正朝你微笑，还有两只来自美国的长颈鹿正等着低头看你呢。",
           "words": [
             {
               "w": "giraffe",
@@ -744,7 +744,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Keep the zoo clean!",
-          "zh": "请保持动物园干净整洁！",
+          "zh": "请保持动物园干净！",
           "words": []
         },
         {
@@ -857,7 +857,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "吃红色食物能够______。",
           "optionsZh": {
-            "A": "帮助我们记忆良好",
+            "A": "帮助我们记得牢",
             "B": "帮助孩子变聪明",
             "C": "让我们的心脏健康",
             "D": "让我们的黑发变得五颜六色"
@@ -1013,7 +1013,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Do you eat healthy food?",
-          "zh": "你吃的是健康食物吗？",
+          "zh": "你吃健康的食物吗？",
           "words": []
         },
         {
@@ -1138,7 +1138,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Blue and purple help us remember things well. They are good for our eyes, too.",
-          "zh": "蓝色和紫色食物帮助我们把事情记得更牢，它们对眼睛也有益。",
+          "zh": "蓝色和紫色食物帮助我们把事情记得牢，它们对我们的眼睛也有益。",
           "words": [
             {
               "w": "purple",
@@ -1156,7 +1156,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Yellow and orange get us much Vitamin C.",
-          "zh": "黄色和橙色食物带给我们丰富的维生素 C。",
+          "zh": "黄色和橙色食物带给我们很多维生素 C。",
           "words": [
             {
               "w": "Vitamin C",
@@ -1174,7 +1174,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "You can take photos of your foods for some days.",
-          "zh": "你可以连续几天给自己的食物拍照片。",
+          "zh": "你可以用几天时间给自己的食物拍照片。",
           "words": [
             {
               "w": "take photos of",
@@ -1186,7 +1186,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Then you can use <u>them</u> to know clearly what you eat every day.",
-          "zh": "然后你就可以利用这些照片清楚地了解自己每天吃的是什么。",
+          "zh": "然后你就可以用它们清楚地了解自己每天吃的是什么。",
           "words": [
             {
               "w": "clearly",
@@ -1285,12 +1285,12 @@ window.JINAN_PAPERS.push({
               "rolling bag 拉杆书包；有滚轮的包"
             ]
           },
-          "stemZh": "为什么孩子们觉得上楼很吃力？",
+          "stemZh": "为什么孩子们觉得上楼很难？",
           "optionsZh": {
             "A": "因为他们年纪还太小。",
             "B": "因为他们的书包太重了。",
             "C": "因为他们不擅长运动。",
-            "D": "因为他们的身体长得太快了。"
+            "D": "因为他们的身体长得很快。"
           }
         },
         {
@@ -1425,7 +1425,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Schoolbags and Students' Health",
-          "zh": "书包重量与学生健康",
+          "zh": "书包与学生健康",
           "words": []
         },
         {
@@ -1484,7 +1484,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "\"It's hard for me to go upstairs with my bag because it's so heavy,\" said Rick Hammond, an 11-year-old student in the US.",
-          "zh": "“背着书包上楼对我来说太难了，因为它实在太重了，”一位 11 岁的美国学生里克·哈蒙德说道。",
+          "zh": "“背着书包上楼对我来说很难，因为它太重了，”一位 11 岁的美国学生里克·哈蒙德说道。",
           "words": [
             {
               "w": "go upstairs",
@@ -1548,7 +1548,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "But it is also important that older children don't stay with over 15%, because their bodies are still growing.",
-          "zh": "同样重要的是，年纪大一些的孩子也不应超过 15%，因为他们的身体仍在发育。",
+          "zh": "但同样重要的是，年纪大一些的孩子也不应超过 15%，因为他们的身体仍在发育。",
           "words": [
             {
               "w": "grow",
@@ -1818,7 +1818,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It should also be becoming healthier or feeling better.",
-          "zh": "它还应该是为了变得更健康或感觉更良好。",
+          "zh": "它还应该是为了变得更健康或感觉更好。",
           "words": []
         },
         {
@@ -1866,7 +1866,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "If you are busy, you can look for some small ways to exercise.",
-          "zh": "如果你很忙，你可以寻找一些零碎的小方法来锻炼。",
+          "zh": "如果你很忙，你可以寻找一些小方法来锻炼。",
           "words": [
             {
               "w": "look for",
@@ -1932,7 +1932,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Time waits for no man, so hurry up!",
-          "zh": "时间不等人，赶快行动起来！",
+          "zh": "时间不等人，所以赶快吧！",
           "words": [
             {
               "w": "hurry up",
@@ -2167,7 +2167,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Going to the Zoo",
-          "zh": "相约去动物园",
+          "zh": "去动物园",
           "words": []
         },
         {
@@ -2740,7 +2740,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The teacher is a great music lover.",
-          "zh": "这位老师是一位狂热的音乐爱好者。",
+          "zh": "这位老师是一位非常热爱音乐的人。",
           "words": [
             {
               "w": "music lover",
@@ -2805,7 +2805,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "She often says, \"Don't always [[56|think about]] how many pieces of music you can play.",
-          "zh": "她常说：“不要总想着你能弹多少首曲子。”",
+          "zh": "她常说：“不要总想着你能弹多少首曲子。",
           "words": [
             {
               "w": "think about",
@@ -2834,7 +2834,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "If you're not happy, you stop playing music.\"",
-          "zh": "如果不开心，你就停下来别弹了。",
+          "zh": "如果不开心，你就停下来别弹了。”",
           "words": []
         },
         {
@@ -2852,7 +2852,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I will go to another school far away from her place next year, [[59|but]] I still want to learn music from Emily.",
-          "zh": "明年我要去一所离她家很远的学校读书，但我仍然想向艾米丽学音乐。",
+          "zh": "明年我要去另一所离她家很远的学校，但我仍然想向艾米丽学音乐。",
           "words": [
             {
               "w": "far away from",
@@ -2972,7 +2972,7 @@ window.JINAN_PAPERS.push({
               "ask sb. to do sth. 让某人做某事"
             ]
           },
-          "stemZh": "我妈妈让我哥哥整理______ (he) 床铺。",
+          "stemZh": "我妈妈让我兄弟整理______ (he) 床铺。",
           "sit": {
             "fill": "his",
             "en": "My mom asks my brother to make his bed.",
@@ -3176,7 +3176,7 @@ window.JINAN_PAPERS.push({
               "in the room 在房间里"
             ]
           },
-          "stemZh": "别说话！你弟弟正在房间里______ (sleep)。",
+          "stemZh": "别说话！你兄弟正在房间里______ (sleep)。",
           "sit": {
             "fill": "is sleeping",
             "en": "Don't talk! Your brother is sleeping in the room.",
@@ -3551,7 +3551,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "62. My mom asks my brother to make [[62|his]] bed.",
-          "zh": "62. 我妈妈让我哥哥整理他的床铺。",
+          "zh": "62. 我妈妈让我兄弟整理他的床铺。",
           "words": [
             {
               "w": "make one's bed",
@@ -3563,7 +3563,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "63. She can [[63|draw]] very well, so she wants to join the art club.",
-          "zh": "63. 她画画非常好，所以她想加入美术社团。",
+          "zh": "63. 她画画画得很好，所以她想加入美术社团。",
           "words": [
             {
               "w": "art club",
@@ -3587,7 +3587,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "65. Don't talk! Your brother [[65|is sleeping]] in the room.",
-          "zh": "65. 别说话！你的弟弟正在房间里睡觉。",
+          "zh": "65. 别说话！你兄弟正在房间里睡觉。",
           "words": [
             {
               "w": "sleep",
@@ -4518,7 +4518,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "This club helps me a lot. I can speak English much better and make many new friends.",
-          "zh": "这个社团给了我很大的帮助。我现在英语说得更好了，还交了许多新朋友。",
+          "zh": "这个社团给了我很大的帮助。我的英语能说得好多了，还能交到许多新朋友。",
           "words": [
             {
               "w": "help sb. a lot",
@@ -4535,7 +4535,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "More importantly, I understand Chinese history and culture better.",
-          "zh": "更重要的是，我更深入地理解了中国历史和文化。",
+          "zh": "更重要的是，我更好地理解了中国历史和文化。",
           "words": [
             {
               "w": "more importantly",
@@ -4552,7 +4552,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Write to me soon!",
-          "zh": "请尽快给我回信！",
+          "zh": "请尽快给我写信！",
           "words": [
             {
               "w": "write to sb.",
@@ -4784,7 +4784,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "More importantly, I understand Chinese history and culture better.",
-            "zh": "更重要的是，我更深入地理解了中国历史和文化。",
+            "zh": "更重要的是，我更好地理解了中国历史和文化。",
             "pattern": "More importantly, I understand ... better.",
             "note": "由语言收获升华到历史文化认同，完美嵌入提示词 culture。"
           }

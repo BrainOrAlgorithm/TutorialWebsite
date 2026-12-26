@@ -332,7 +332,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I was angry.",
-          "zh": "我非常生气。",
+          "zh": "我很生气。",
           "words": []
         },
         {
@@ -362,7 +362,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "But I came to know that didn't help, because it was even helping the lion to see through the cowshed (牛棚).",
-          "zh": "但我渐渐发现这根本没用，因为火光甚至还帮狮子看清了牛棚里面。",
+          "zh": "但我后来知道那没有用，因为火光甚至还帮狮子看清了牛棚里面。",
           "words": [
             {
               "w": "see through",
@@ -433,7 +433,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "However, one night, I was walking around the cowshed with a flashlight.",
-          "zh": "然而，一天晚上，我拿着手电筒绕着牛棚巡视。",
+          "zh": "然而，一天晚上，我拿着手电筒绕着牛棚走。",
           "words": [
             {
               "w": "flashlight",
@@ -951,7 +951,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "它讲述的是清朝的兴起与强盛。",
             "B": "它讲述了贾宝玉和林黛玉圆满结局的爱情故事。",
-            "C": "这本中文原著篇幅宏大且人物众多。",
+            "C": "这本中文原著很长，而且人物众多。",
             "D": "这本中文原著总共有七个人物。"
           },
           "answer": "C",
@@ -1110,7 +1110,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "You must have read or heard of the sad love story between Jia Baoyu and Lin Daiyu.",
-          "zh": "你一定读过或听说过贾宝玉与林黛玉之间凄美的爱情故事。",
+          "zh": "你一定读过或听说过贾宝玉与林黛玉之间悲伤的爱情故事。",
           "words": [
             {
               "w": "hear of",
@@ -1163,7 +1163,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "After being performed in San Francisco, the US, the performance came to Beijing, Changsha and Wuhan in 2017.",
-          "zh": "在美国旧金山首演之后，该剧于 2017 年来到北京、长沙和武汉演出。",
+          "zh": "在美国旧金山演出之后，该剧于 2017 年来到北京、长沙和武汉演出。",
           "words": [
             {
               "w": "perform",
@@ -1233,7 +1233,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Hwang, a Chinese-American, focused on the love story between Jia and Lin and tried to write a tragedy (悲剧) that everyone would understand.",
-          "zh": "美籍华裔编剧黄哲伦聚焦于宝黛爱情故事，力图写出一部人人都能看懂的悲剧。",
+          "zh": "美籍华裔编剧黄哲伦聚焦于贾宝玉和林黛玉之间的爱情故事，力图写出一部人人都能看懂的悲剧。",
           "words": [
             {
               "w": "focus on",
@@ -1291,7 +1291,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "The creators considered the work of introducing a Chinese classic to foreigners was worth doing.",
-          "zh": "主创们认为，把一部中国名著介绍给外国观众是一件非常值得做的工作。",
+          "zh": "主创们认为，把一部中国名著介绍给外国观众是一件值得做的工作。",
           "words": [
             {
               "w": "be worth doing",
@@ -1303,7 +1303,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Hwang told China Daily he was happy to \"have made a contribution (贡献) to the land where my parents were born\".",
-          "zh": "黄哲伦在接受《中国日报》采访时表示，他很高兴“能为父母出生的土地作出一份贡献”。",
+          "zh": "黄哲伦在接受《中国日报》采访时表示，他很高兴自己“为我父母出生的土地作出了贡献”。",
           "words": [
             {
               "w": "make a contribution to",
@@ -1540,7 +1540,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Artificial Intelligence in Wildlife Research",
-          "zh": "人工智能助力野生生物研究与保护",
+          "zh": "野生动物研究中的人工智能",
           "words": [
             {
               "w": "artificial intelligence",
@@ -1574,7 +1574,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Unlike traditional methods that can damage the environment or require much time and physical work, AI has the ability to quickly and effectively deal with a large amount of data.",
-          "zh": "与可能破坏环境或需要耗费大量时间和体力劳动的传统方法不同，人工智能能够快速且高效地处理海量数据。",
+          "zh": "与可能破坏环境或需要耗费大量时间和体力劳动的传统方法不同，人工智能能够快速且有效地处理大量数据。",
           "words": [
             {
               "w": "physical work",
@@ -1642,7 +1642,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "\"We need skilled humans to design AI models and check and collect data.\"",
-          "zh": "“我们需要经验丰富的专业人员来设计人工智能模型，并核查和收集数据。”",
+          "zh": "“我们需要有技能的人来设计人工智能模型，并核查和收集数据。”",
           "words": [
             {
               "w": "skilled",
@@ -1907,13 +1907,7 @@ window.JINAN_PAPERS.push({
           "heading": true,
           "en": "Park Cities in China",
           "zh": "中国的“公园城市”",
-          "words": [
-            {
-              "w": "reality",
-              "pos": "n.",
-              "zh": "现实"
-            }
-          ]
+          "words": []
         },
         {
           "para": 1,
@@ -1993,7 +1987,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "For example, the Shanghai Research Institute of Sport Science opened its 1,000 km² green land to the public.",
-          "zh": "例如，上海体育科学研究所向公众开放了绿地空间。",
+          "zh": "例如，上海体育科学研究所向公众开放了它 1,000 平方千米的绿地。",
           "words": [
             {
               "w": "to the public",
@@ -2023,7 +2017,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "For one thing, parks have become a place to spread traditional Chinese cultural to the public, so visitors can watch Nanning's traditional Yong Opera.",
-          "zh": "一方面，公园已成为向公众传播中国传统文化的场所，游客可以在此欣赏南宁传统邕剧。",
+          "zh": "一方面，公园已成为向公众传播中国传统文化的场所，所以游客可以在此观看南宁的传统邕剧。",
           "words": [
             {
               "w": "spread",
@@ -2047,7 +2041,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "That's why the new Nanning Flowers Park provides several yards for playing ball games, and it often holds fitness activities.",
-          "zh": "正因如此，新建成的南宁花卉公园配备了多处球类运动场地，并经常举办健身活动。",
+          "zh": "正因如此，新建成的南宁花卉公园提供了几处球类运动场地，并经常举办健身活动。",
           "words": [
             {
               "w": "fitness",
@@ -2359,13 +2353,7 @@ window.JINAN_PAPERS.push({
           "heading": true,
           "en": "Junior High Class Reunion",
           "zh": "初中同学聚会",
-          "words": [
-            {
-              "w": "classmate",
-              "pos": "n.",
-              "zh": "同学"
-            }
-          ]
+          "words": []
         },
         {
           "para": 1,
@@ -2382,6 +2370,11 @@ window.JINAN_PAPERS.push({
               "w": "junior high school",
               "pos": "n.",
               "zh": "初中"
+            },
+            {
+              "w": "classmate",
+              "pos": "n.",
+              "zh": "同学"
             }
           ]
         },
@@ -2442,7 +2435,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "Lucy: Ms. Griffin. She encouraged me in English class. She always told me, \"You can do it!\"",
-          "zh": "露西：格里芬老师。她在英语课上一直鼓励我，总是对我说：“你能行！”",
+          "zh": "露西：格里芬老师。她在英语课上鼓励我，总是对我说：“你能行！”",
           "words": [
             {
               "w": "encourage",
@@ -3085,7 +3078,13 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Moham's First Restaurant Visit",
-          "zh": "莫哈姆在新社区的第一次餐馆点餐",
+          "zh": "莫哈姆第一次去餐馆",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "It was the first time Moham went to a restaurant in his new neighborhood.",
+          "zh": "这是莫哈姆第一次去他新社区里的一家餐馆。",
           "words": [
             {
               "w": "neighborhood",
@@ -3096,14 +3095,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "It was the first time Moham went to a restaurant in his new neighborhood.",
-          "zh": "这是莫哈姆第一次去他新社区里的一家餐馆。",
-          "words": []
-        },
-        {
-          "para": 1,
           "en": "He looked up at the menu board, and [[51|wondered]] how he could understand what all of these strange names meant.",
-          "zh": "他抬头看着菜单板，纳闷自己怎么才能弄懂这些陌生名称的意思。",
+          "zh": "他抬头看着菜单板，纳闷自己怎么才能弄懂所有这些陌生名称的意思。",
           "words": [
             {
               "w": "menu board",
@@ -3610,7 +3603,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "She thinks it's [[70|meaningful]] to the children when they grow up.",
-          "zh": "她认为等孩子们长大后，这段学习经历对他们而言将非常有意义。",
+          "zh": "她认为等孩子们长大后，这对他们来说是有意义的。",
           "words": [
             {
               "w": "meaningful",
@@ -3646,7 +3639,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "For example, learning dialects well can help children chat with friends.",
-          "zh": "例如，学好方言能帮助孩子们和朋友畅快聊天。",
+          "zh": "例如，学好方言能帮助孩子们和朋友聊天。",
           "words": [
             {
               "w": "chat with",
@@ -3687,7 +3680,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Luo told China Daily that spreading the use of putonghua and dialects is not opposite.",
-          "zh": "罗老师告诉《中国日报》，推广使用普通话与保护方言并不对立。",
+          "zh": "罗老师告诉《中国日报》，推广使用普通话和推广使用方言并不对立。",
           "words": [
             {
               "w": "opposite",
@@ -4202,7 +4195,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "At first, each of us worked alone and made little progress.",
-          "zh": "起初，我们每个人都独自埋头干活，进展甚微。",
+          "zh": "起初，我们每个人都独自做，进展甚微。",
           "words": [
             {
               "w": "make little progress",

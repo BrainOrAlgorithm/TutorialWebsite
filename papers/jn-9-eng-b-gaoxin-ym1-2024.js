@@ -263,7 +263,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Are you interested in a wild ride?",
-          "zh": "你对一场畅快淋漓的骑行感兴趣吗？",
+          "zh": "你对一次狂野的骑行感兴趣吗？",
           "words": [
             {
               "w": "be interested in",
@@ -352,7 +352,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[SAFETY RULES] Riding can bring you lots of fun if you do it right.",
-          "zh": "【安全规则】如果方法得当，骑行能给你带来无穷乐趣。",
+          "zh": "【安全规则】如果方法得当，骑行能给你带来很多乐趣。",
           "words": []
         },
         {
@@ -592,7 +592,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "中国的拔河比赛与其他国家有所不同。",
-            "B": "拔河现在仍然是奥运会比赛项目。",
+            "B": "拔河现在是奥运会比赛项目。",
             "C": "我们玩拔河时至少需要 8 名队员。",
             "D": "拔河通常在春天进行。"
           },
@@ -781,13 +781,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Each team stands at one end of the rope, holding it.",
-          "zh": "每支队伍站在绳子的一端，紧紧握住它。",
+          "zh": "每支队伍站在绳子的一端，握着它。",
           "words": []
         },
         {
           "para": 3,
           "en": "There's a white line in the middle of the field.",
-          "zh": "场地正中央画有一条白线。",
+          "zh": "场地中间有一条白线。",
           "words": [
             {
               "w": "field",
@@ -799,7 +799,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Then they try to pull (拉) the center of the rope to each of their own sides.",
-          "zh": "然后，双方奋力把绳子的中心点拉向各自的一侧。",
+          "zh": "然后，双方努力把绳子的中心点拉向各自的一侧。",
           "words": [
             {
               "w": "pull",
@@ -885,7 +885,7 @@ window.JINAN_PAPERS.push({
             "A": "把它当作一项爱好。",
             "B": "为了赢得五一劳动奖章。",
             "C": "为了帮助鹤岗的贫困家庭。",
-            "D": "利用农闲时间挣点钱。"
+            "D": "利用空闲时间挣钱。"
           },
           "answer": "D",
           "score": 2,
@@ -965,7 +965,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "通过将张硕与他人作对比。",
-            "B": "通过举一个具体例子。",
+            "B": "通过举一个例子。",
             "C": "通过按照时间顺序叙述。",
             "D": "通过给出原因。"
           },
@@ -985,7 +985,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "34",
           "stem": "What brings Zhang good reviews of his work?",
-          "stemZh": "是什么给张硕的工作带来了大量好评？",
+          "stemZh": "是什么给张硕的工作带来了好评？",
           "options": [
             {
               "key": "A",
@@ -1005,7 +1005,7 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "他注重细微之处的小事。",
+            "A": "他注重小事。",
             "B": "他每天工作 24 小时。",
             "C": "他要求团队员工表现更好。",
             "D": "他努力快速完成每一笔订单。"
@@ -1048,7 +1048,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "张硕赚更多钱的梦想",
             "B": "张硕对外卖骑手们的赞扬",
-            "C": "张硕自己过上更好生活的愿望",
+            "C": "张硕过上更好生活的愿望",
             "D": "张硕对未来的规划"
           },
           "answer": "D",
@@ -1071,13 +1071,7 @@ window.JINAN_PAPERS.push({
           "heading": true,
           "en": "Zhang Shuo: \"The Most Beautiful Worker\"",
           "zh": "“最美职工”张硕",
-          "words": [
-            {
-              "w": "honor",
-              "pos": "v.",
-              "zh": "授予……荣誉"
-            }
-          ]
+          "words": []
         },
         {
           "para": 1,
@@ -1088,6 +1082,11 @@ window.JINAN_PAPERS.push({
               "w": "title",
               "pos": "n.",
               "zh": "称号；头衔"
+            },
+            {
+              "w": "honor",
+              "pos": "v.",
+              "zh": "授予……荣誉"
             }
           ]
         },
@@ -1147,7 +1146,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"I just wanted to use the farm's off season to earn some money, and I didn't plan on it becoming a permanent (长久的) job,\" he says.",
-          "zh": "“我起初只是想利用农闲时间挣点钱，并没有打算把它当成一份长久的工作，”他说。",
+          "zh": "“我只是想利用农闲时间挣点钱，并没有打算把它当成一份长久的工作，”他说。",
           "words": [
             {
               "w": "permanent",
@@ -1159,7 +1158,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"I found the huge development space. So I decided to stay on and do better.\"",
-          "zh": "“但我看到了巨大的发展空间，于是决定留下来并把它做得更好。”",
+          "zh": "“我发现了巨大的发展空间，于是决定留下来并把它做得更好。”",
           "words": [
             {
               "w": "development",
@@ -1200,7 +1199,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "To prevent the food from getting cold, Zhang put the food into his coat.",
-          "zh": "为了防止饭菜变凉，张硕把外卖揣进了自己的棉大衣里。",
+          "zh": "为了防止饭菜变凉，张硕把外卖放进了自己的大衣里。",
           "words": [
             {
               "w": "prevent ... from",
@@ -1218,7 +1217,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Every time when Zhang finished an order, he would take away the rubbish outside his customer's door, which brought him lots of good reviews.",
-          "zh": "每次送完一笔订单，张硕都会顺手带走顾客家门外的垃圾，这为他赢得了大量好评。",
+          "zh": "每次送完一笔订单，张硕都会带走顾客家门外的垃圾，这为他赢得了大量好评。",
           "words": [
             {
               "w": "review",
@@ -1282,7 +1281,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "We will continue to provide good services for both the shopkeepers and their customers.",
-          "zh": "我们将继续为店主和顾客提供优质服务。”",
+          "zh": "我们将继续为店主和顾客提供优质服务。",
           "words": [
             {
               "w": "shopkeeper",
@@ -1294,7 +1293,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Moreover, I hope to lead more local people to a better life.\"",
-          "zh": "“此外，我希望能带领更多当地人过上更美好的生活。”",
+          "zh": "此外，我希望能带领更多当地人过上更美好的生活。”",
           "words": [
             {
               "w": "moreover",
@@ -1347,7 +1346,7 @@ window.JINAN_PAPERS.push({
             "A": "自信的。",
             "B": "兴奋的。",
             "C": "积极的。",
-            "D": "不确定的；犹豫的。"
+            "D": "不确定的。"
           },
           "answer": "D",
           "score": 2,
@@ -1510,8 +1509,8 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "建议人们自信地撒谎。",
             "B": "号召人们生活在周围的部落里。",
-            "C": "解释为什么我们容易信任自信的人。",
-            "D": "展示人们为什么喜欢和自信的人交朋友。"
+            "C": "解释为什么我们信任自信的人。",
+            "D": "展示人们为什么和自信的人交朋友。"
           },
           "answer": "C",
           "score": 2,
@@ -1532,7 +1531,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Why We Trust Confident People",
-          "zh": "为什么我们更容易信任自信的人",
+          "zh": "为什么我们信任自信的人",
           "words": [
             {
               "w": "confident",
@@ -1603,7 +1602,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"When two people are trying to make a decision but each person says different things, confidently expressed arguments (论点) are seen as passing on better information, which decides the decision.\"",
-          "zh": "“当两个人试图共同做决定却各执一词时，以自信方式表达出的论点往往会被视为传递了更可靠的信息，从而左右最终决定。”",
+          "zh": "“当两个人试图共同做决定却各执一词时，以自信方式表达出的论点往往会被视为传递了更好的信息，从而左右最终决定。”",
           "words": [
             {
               "w": "argument",
@@ -1638,7 +1637,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "In our ancient past, most of our information about the world came from our tribe (部落), in other words, the people around us.",
-          "zh": "在远古时期，我们对这个世界的大部分认知都来自我们的部落，换句话说，就是来自身边的人。",
+          "zh": "在远古时期，我们关于这个世界的大部分信息都来自我们的部落，换句话说，就是来自身边的人。",
           "words": [
             {
               "w": "tribe",
@@ -1679,7 +1678,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "When we are confident, it's for good reason.",
-          "zh": "当我们自己感到自信时，通常是有充分理由的。",
+          "zh": "当我们自己感到自信时，那是有充分理由的。",
           "words": [
             {
               "w": "for good reason",
@@ -1720,13 +1719,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "As Burnett wrote, we are living in a more and more different world.",
-          "zh": "正如伯内特所写，我们正生活在一个日益变化、截然不同的世界里。",
+          "zh": "正如伯内特所写，我们正生活在一个越来越不同的世界里。",
           "words": []
         },
         {
           "para": 6,
           "en": "Trusting very confident people without checking the facts can lead to \"unexpected results\".",
-          "zh": "不核实事实就盲目信任极度自信的人，可能会带来“意想不到的后果”。",
+          "zh": "不核实事实就信任非常自信的人，可能会带来“意想不到的后果”。",
           "words": [
             {
               "w": "lead to",
@@ -1775,7 +1774,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "D",
           "text": "The end of the Spring Festival is marked on the fifteenth day.",
-          "zh": "春节的尾声落在正月第十五天。"
+          "zh": "第十五天标志着春节的结束。"
         },
         {
           "key": "E",
@@ -1978,7 +1977,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The color red is everywhere during the Spring Festival.",
-          "zh": "春节期间到处洋溢着红色。",
+          "zh": "春节期间到处都是红色。",
           "words": []
         },
         {
@@ -1996,13 +1995,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[43|They think red will bring them happiness and a bright future.]]",
-          "zh": "他们认为红色能给自己带来幸福和光明的未来。",
+          "zh": "他们认为红色能给他们带来幸福和光明的未来。",
           "words": []
         },
         {
           "para": 3,
           "en": "On New Year's Eve, the family members get together and have a big meal.",
-          "zh": "在除夕夜，全家人欢聚一堂享用丰盛的年夜饭。",
+          "zh": "在除夕夜，全家人欢聚一堂吃一顿大餐。",
           "words": [
             {
               "w": "New Year's Eve",
@@ -2032,7 +2031,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The whole country bursts with the thundering (雷鸣般的) joyful noise of fire crackers (鞭炮) as every family joins.",
-          "zh": "随着家家户户加入庆祝，全国上下顿时响彻如雷鸣般欢快的鞭炮声。",
+          "zh": "随着家家户户加入庆祝，全国上下响彻如雷鸣般欢快的鞭炮声。",
           "words": [
             {
               "w": "burst with",
@@ -2049,7 +2048,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[44|The first days of the Spring Festival are spent visiting family and friends.]]",
-          "zh": "春节的头几天人们用来走亲访友。",
+          "zh": "春节的头几天用来走亲访友。",
           "words": []
         },
         {
@@ -2073,7 +2072,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[45|The end of the Spring Festival is marked on the fifteenth day.]]",
-          "zh": "正月第十五天标志着春节的尾声。",
+          "zh": "第十五天标志着春节的结束。",
           "words": []
         },
         {
@@ -2103,7 +2102,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Families will also light lanterns, which symbolize the brightness of spring.",
-          "zh": "家家户户还会点亮花灯，象征着春天的光明与希望。",
+          "zh": "家家户户还会点亮花灯，象征着春天的明亮。",
           "words": [
             {
               "w": "symbolize",
@@ -2353,13 +2352,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Amy: Next Tuesday is my birthday. I will have a party at eight that evening. [[47|Can you come and join us?]]",
-          "zh": "埃米：下周二是我的生日。那天晚上八点我要办一场派对。你能来参加吗？",
+          "zh": "埃米：下周二是我的生日。那天晚上八点我要办一场派对。你能来加入我们吗？",
           "words": []
         },
         {
           "para": 4,
           "en": "Rick: Of course. I'd love to. [[48|But I don't know where you live.]]",
-          "zh": "里克：当然可以，我很乐意。不过我不知道你住在哪里。",
+          "zh": "里克：当然可以，我很乐意。但我不知道你住在哪里。",
           "words": []
         },
         {
@@ -3073,7 +3072,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "My husband asked for a [[53|phone book]] and told the woman at the counter (柜台) that we were trying to find a hotel.",
-          "zh": "我丈夫借了一本电话簿，并告诉柜台后的女员工我们正在设法找一家旅馆。",
+          "zh": "我丈夫要了一本电话簿，并告诉柜台后的女员工我们正在设法找一家旅馆。",
           "words": [
             {
               "w": "phone book",
@@ -3119,7 +3118,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "When we reached their home, her husband [[57|greeted]] us.",
-          "zh": "当我们到达她家时，她的丈夫热情迎接了我们。",
+          "zh": "当我们到达她家时，她的丈夫迎接了我们。",
           "words": [
             {
               "w": "greet",
@@ -3214,7 +3213,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "We left [[63|touched]] by their spirit of hospitality and we were amazed that they would take in a family of total [[64|strangers]] from a different country.",
-          "zh": "离开时我们被他们热情好客的精神深深打动，同时也惊叹于他们竟愿意收留来自异国的一家素不相识的陌生人。",
+          "zh": "离开时我们被他们热情好客的精神打动，同时也惊叹于他们竟愿意收留来自异国的一家素不相识的陌生人。",
           "words": [
             {
               "w": "touched",
@@ -3382,7 +3381,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "71",
           "stem": "Every year in spring when Tomb-sweeping Day ______ (come), almost every household went out to fly the kite and had a picnic in sunny and windy days.",
-          "stemZh": "每年春天清明节______ (come) 时，几乎家家户户都会在晴朗微风的日子里外出放风筝、野餐。",
+          "stemZh": "每年春天清明节______ (come) 时，几乎家家户户都会在晴朗有风的日子里外出放风筝、野餐。",
           "answer": "came",
           "accept": [
             "came"
@@ -3422,7 +3421,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "73",
           "stem": "Nowadays, flying kites ______ (become) a popular form of pleasure and competition at home and abroad.",
-          "stemZh": "如今，放风筝已经______ (become) 国内外一种广受欢迎的娱乐与竞技形式。",
+          "stemZh": "如今，放风筝______ (become) 国内外一种广受欢迎的娱乐与竞技形式。",
           "answer": "has become",
           "accept": [
             "has become",
@@ -3603,7 +3602,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Every year in spring when Tomb-sweeping Day [[71|came]], almost every household went out to fly the kite and had a picnic in sunny and windy days.",
-          "zh": "每年春天清明节到来时，几乎家家户户都会在晴朗微风的日子里外出放风筝、野餐。",
+          "zh": "每年春天清明节到来时，几乎家家户户都会在晴朗有风的日子里外出放风筝、野餐。",
           "words": [
             {
               "w": "Tomb-sweeping Day",
@@ -4142,7 +4141,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "For example, we can turn off the taps and lights when we don't need them.",
-          "zh": "例如，不需要用水用电时，我们可以及时关掉水龙头和电灯。",
+          "zh": "例如，不需要用水用电时，我们可以关掉水龙头和电灯。",
           "words": [
             {
               "w": "turn off",
@@ -4205,7 +4204,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Besides, we can reuse paper on both sides and plant more trees to make our city greener.",
-          "zh": "此外，我们可以双面使用纸张并多植树，让我们的城市更加绿意盎然。",
+          "zh": "此外，我们可以双面使用纸张并多植树，让我们的城市更绿。",
           "words": [
             {
               "w": "reuse",
@@ -4229,7 +4228,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I hope everyone will take action right now to build a cleaner and greener earth.",
-          "zh": "我希望每个人现在就行动起来，共同建设一个更洁净、更绿色的地球。",
+          "zh": "我希望每个人现在就行动起来，建设一个更洁净、更绿色的地球。",
           "words": [
             {
               "w": "take action",
@@ -4451,7 +4450,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "Small actions make a big difference. I hope everyone will take action right now to build a cleaner and greener earth.",
-            "zh": "小小的行动也能带来巨大的改变。我希望每个人现在就行动起来，共同建设一个更洁净、更绿色的地球。",
+            "zh": "小小的行动也能带来巨大的改变。我希望每个人现在就行动起来，建设一个更洁净、更绿色的地球。",
             "pattern": "I hope + 从句 + to do（表目的）",
             "note": "短句蓄势加长句倡议，收尾积极有力。"
           }

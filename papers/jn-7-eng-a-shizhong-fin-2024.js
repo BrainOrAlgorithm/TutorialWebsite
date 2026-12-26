@@ -563,7 +563,7 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "李老师。",
+            "A": "李先生。",
             "B": "格林女士。",
             "C": "布朗小姐。"
           },
@@ -1372,7 +1372,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Then he starts thinking: Does he really need those new shoes, clothes and toys?",
-          "zh": "接着他开始反思：自己真的需要那些新鞋、新衣服和玩具吗？",
+          "zh": "接着他开始想：自己真的需要那些新鞋、新衣服和玩具吗？",
           "words": [
             {
               "w": "start doing",
@@ -1404,7 +1404,7 @@ window.JINAN_PAPERS.push({
           "id": "26",
           "num": 26,
           "stem": "请选择填入第 26 空的最佳选项：",
-          "stemZh": "They are the ___ pair he gets this term.",
+          "stemZh": "这是他这学期得到的______双鞋。",
           "options": [
             {
               "key": "A",
@@ -1447,7 +1447,7 @@ window.JINAN_PAPERS.push({
           "id": "27",
           "num": 27,
           "stem": "请选择填入第 27 空的最佳选项：",
-          "stemZh": "The first ___ is red and the second one is blue.",
+          "stemZh": "第一______是红色的，第二双是蓝色的。",
           "options": [
             {
               "key": "A",
@@ -1489,7 +1489,7 @@ window.JINAN_PAPERS.push({
           "id": "28",
           "num": 28,
           "stem": "请选择填入第 28 空的最佳选项：",
-          "stemZh": "David's parents are ___.",
+          "stemZh": "大卫的父母很______。",
           "options": [
             {
               "key": "A",
@@ -1532,7 +1532,7 @@ window.JINAN_PAPERS.push({
           "id": "29",
           "num": 29,
           "stem": "请选择填入第 29 空的最佳选项：",
-          "stemZh": "They don't have much time to be ___ David.",
+          "stemZh": "他们没有多少时间______大卫。",
           "options": [
             {
               "key": "A",
@@ -1574,7 +1574,7 @@ window.JINAN_PAPERS.push({
           "id": "30",
           "num": 30,
           "stem": "请选择填入第 30 空的最佳选项：",
-          "stemZh": "They feel sorry for that, ___ they buy a lot of things he wants for him.",
+          "stemZh": "他们对此感到抱歉，______给他买了很多他想要的东西。",
           "options": [
             {
               "key": "A",
@@ -1617,7 +1617,7 @@ window.JINAN_PAPERS.push({
           "id": "31",
           "num": 31,
           "stem": "请选择填入第 31 空的最佳选项：",
-          "stemZh": "Why does Frank use a(an) ___ pencil box?",
+          "stemZh": "为什么弗兰克却用一个______铅笔盒呢？",
           "options": [
             {
               "key": "A",
@@ -1660,7 +1660,7 @@ window.JINAN_PAPERS.push({
           "id": "32",
           "num": 32,
           "stem": "请选择填入第 32 空的最佳选项：",
-          "stemZh": "“Why don't you buy a new pencil box? ___ one is so old.”",
+          "stemZh": "“你为什么不买一个新铅笔盒呢？______太旧了。”",
           "options": [
             {
               "key": "A",
@@ -1703,7 +1703,7 @@ window.JINAN_PAPERS.push({
           "id": "33",
           "num": 33,
           "stem": "请选择填入第 33 空的最佳选项：",
-          "stemZh": "“For ___?” David asks.",
+          "stemZh": "“为了______？”大卫问。",
           "options": [
             {
               "key": "A",
@@ -1745,7 +1745,7 @@ window.JINAN_PAPERS.push({
           "id": "34",
           "num": 34,
           "stem": "请选择填入第 34 空的最佳选项：",
-          "stemZh": "“I ___ to save 200 dollars this year to help some children in villages,” Frank says.",
+          "stemZh": "“我今年______攒 200 美元去帮助乡村里的一些孩子。”弗兰克说。",
           "options": [
             {
               "key": "A",
@@ -1788,7 +1788,7 @@ window.JINAN_PAPERS.push({
           "id": "35",
           "num": 35,
           "stem": "请选择填入第 35 空的最佳选项：",
-          "stemZh": "Frank is doing a really great ___.",
+          "stemZh": "弗兰克正在做一件非常了不起的______。",
           "options": [
             {
               "key": "A",
@@ -1946,7 +1946,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Jan. 31st: Help Mom clean the house at home for the coming Spring Festival all day.",
-          "zh": "1 月 31 日：整天在家帮妈妈打扫房间，迎接即将到来的春节。",
+          "zh": "1 月 31 日：整天在家帮妈妈打扫房子，迎接即将到来的春节。",
           "words": [
             {
               "w": "clean the house",
@@ -2581,6 +2581,12 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "en": "I like playing basketball and ping-pong.",
           "zh": "我喜欢打篮球和乒乓球。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "I have three basketballs and two ping-pong bats.",
+          "zh": "我有三个篮球和两只乒乓球拍。",
           "words": [
             {
               "w": "ping-pong bat",
@@ -2588,12 +2594,6 @@ window.JINAN_PAPERS.push({
               "zh": "乒乓球拍"
             }
           ]
-        },
-        {
-          "para": 1,
-          "en": "I have three basketballs and two ping-pong bats.",
-          "zh": "我有三个篮球和两只乒乓球拍。",
-          "words": []
         },
         {
           "para": 1,
@@ -2967,7 +2967,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "When I tell my class about my new idea, they are excited.",
-          "zh": "当我把这个新想法告诉全班同学时，他们非常兴奋。",
+          "zh": "当我把这个新想法告诉全班同学时，他们很兴奋。",
           "words": [
             {
               "w": "excited",
@@ -3125,7 +3125,7 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "为了给学生做美味早餐。",
+            "A": "为了给学生做好的早餐。",
             "B": "为了让家长给孩子做早餐。",
             "C": "为了教学生自己做饭。",
             "D": "为了和学生共进早餐并更多地了解他们。"
@@ -3301,7 +3301,7 @@ window.JINAN_PAPERS.push({
             "A": "我们应该吃一顿好早餐。",
             "B": "早餐俱乐部对学生帮助很大。",
             "C": "学生可以在早餐时间交朋友。",
-            "D": "学生有不同的早餐食物。"
+            "D": "学生有不同种类的早餐食物。"
           },
           "answer": "B",
           "score": 2,
@@ -3639,7 +3639,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "D",
           "text": "Shopping online is really easy and interesting!",
-          "zh": "网购真是既简单又有趣！"
+          "zh": "网购真是又简单又有趣！"
         },
         {
           "key": "E",
@@ -4771,7 +4771,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The students love his class on Mondays and Wednesdays.",
-          "zh": "学生们喜爱周一和周三他的课。",
+          "zh": "学生们喜爱他在周一和周三的课。",
           "words": []
         },
         {
@@ -4834,7 +4834,7 @@ window.JINAN_PAPERS.push({
           "id": "76",
           "num": 76,
           "stem": "He gives the students two ____76____ (class) every week...",
-          "stemZh": "他每周给学生上两节______（课）……",
+          "stemZh": "他每周给学生上两节______ (class) ……",
           "answer": "classes",
           "accept": [
             "classes"
@@ -4878,7 +4878,7 @@ window.JINAN_PAPERS.push({
           "id": "77",
           "num": 77,
           "stem": "...but they want ____77____ (have) P.E. every day.",
-          "stemZh": "……但是他们想每天______（上）体育课。",
+          "stemZh": "……但是他们想每天______ (have) 体育课。",
           "answer": "to have",
           "accept": [
             "to have"
@@ -4923,7 +4923,7 @@ window.JINAN_PAPERS.push({
           "id": "78",
           "num": 78,
           "stem": "Maria wants all her students to learn English ____78____ (good).",
-          "stemZh": "玛丽亚希望所有学生都把英语学______（好）。",
+          "stemZh": "玛丽亚希望所有学生都把英语学______ (good)。",
           "answer": "well",
           "accept": [
             "well"
@@ -5013,7 +5013,7 @@ window.JINAN_PAPERS.push({
           "id": "80",
           "num": 80,
           "stem": "Always, the ____80____ (four) class every morning is English.",
-          "stemZh": "每天上午的______（第四）节课总是英语课。",
+          "stemZh": "每天上午的______ (four) 节课总是英语课。",
           "answer": "fourth",
           "accept": [
             "fourth"
@@ -5057,7 +5057,7 @@ window.JINAN_PAPERS.push({
           "id": "81",
           "num": 81,
           "stem": "That's ____81____ (real) interesting.",
-          "stemZh": "那______（真的）很有趣。",
+          "stemZh": "那______ (real) 有趣。",
           "answer": "really",
           "accept": [
             "really"
@@ -5101,7 +5101,7 @@ window.JINAN_PAPERS.push({
           "id": "82",
           "num": 82,
           "stem": "He ____82____ (go) to a new place every holiday and he knows a lot of things.",
-          "stemZh": "他每个假期都______（去）一个新地方，知道很多事情。",
+          "stemZh": "他每个假期都______ (go) 一个新地方，知道很多事情。",
           "answer": "goes",
           "accept": [
             "goes"
@@ -5151,7 +5151,7 @@ window.JINAN_PAPERS.push({
           "id": "83",
           "num": 83,
           "stem": "“We love listening to his ____83____ (story) in class.”",
-          "stemZh": "“我们喜欢在课堂上听他的______（故事）。”",
+          "stemZh": "“我们喜欢在课堂上听他的______ (story)。”",
           "answer": "stories",
           "accept": [
             "stories"
@@ -5196,7 +5196,7 @@ window.JINAN_PAPERS.push({
           "id": "84",
           "num": 84,
           "stem": "“It's ____84____ (relax) for me to have his class.”",
-          "stemZh": "“对我来说上他的课很______（令人放松的）。”",
+          "stemZh": "“对我来说上他的课很______ (relax)。”",
           "answer": "relaxing",
           "accept": [
             "relaxing"
@@ -5246,7 +5246,7 @@ window.JINAN_PAPERS.push({
           "id": "85",
           "num": 85,
           "stem": "“I want to be a teacher like ____85____ (he),” says one boy.",
-          "stemZh": "“我想成为一名像______（他）一样的老师，”一名男生说。",
+          "stemZh": "“我想成为一名像______ (he) 一样的老师，”一名男生说。",
           "answer": "him",
           "accept": [
             "him"
@@ -5461,7 +5461,7 @@ window.JINAN_PAPERS.push({
           "num": 88,
           "visual": "eng7a_sz_fin_2024_q88",
           "stem": "（接第 87 题对话）\nB: ________________________________________?\nA: No, they aren't.\nB: Look, Mom! They are in the door.",
-          "stemZh": "（接第 87 题对话）\nB：______？\nA：不，它们不在。\nB：看，妈妈！它们插在门上。",
+          "stemZh": "（接第 87 题对话）\nB：______？\nA：不，它们不在。\nB：看，妈妈！它们在门上。",
           "answer": "Are they in your bag?",
           "accept": [
             "Are they in your bag?",
@@ -5736,7 +5736,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "We also play sports and have interesting activities together.",
-          "zh": "我们还一起做运动、参加有趣的班级活动。",
+          "zh": "我们还一起做运动、参加有趣的活动。",
           "words": [
             {
               "w": "play sports",

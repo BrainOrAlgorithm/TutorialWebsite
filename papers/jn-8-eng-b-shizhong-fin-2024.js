@@ -63,7 +63,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Number: 623-450-098; Address: No. 12, Green Street",
-          "zh": "电话号码：623-450-098；地址：格林街 12 号",
+          "zh": "号码：623-450-098；地址：格林街 12 号",
           "words": [
             {
               "w": "address",
@@ -184,7 +184,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Cost: Medicine 60 yuan; Service 10 yuan",
-          "zh": "费用：药费 60 元；诊疗服务费 10 元。",
+          "zh": "费用：药费 60 元；服务费 10 元。",
           "words": [
             {
               "w": "cost",
@@ -201,7 +201,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Signature: Eric Schulz; Date: May 30, 2024",
-          "zh": "医生签名：埃里克·舒尔茨；日期：2024 年 5 月 30 日",
+          "zh": "签名：埃里克·舒尔茨；日期：2024 年 5 月 30 日",
           "words": [
             {
               "w": "signature",
@@ -437,7 +437,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Chris Harris and His Children's Poems",
-          "zh": "克里斯·哈里斯与他的儿童诗集",
+          "zh": "克里斯·哈里斯与他的儿童诗",
           "words": [
             {
               "w": "poem",
@@ -449,7 +449,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Chris Harris was a skillful writer for magazines and television.",
-          "zh": "克里斯·哈里斯曾是一位才华横溢的杂志和电视撰稿人。",
+          "zh": "克里斯·哈里斯曾是一位技艺熟练的杂志和电视撰稿人。",
           "words": [
             {
               "w": "skillful",
@@ -583,7 +583,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Harris said, \"It's great to have dreams and go after what you want, but it's also OK to change your mind.\"",
-          "zh": "哈里斯说：“拥有梦想并追逐自己想要的东西很棒，但改变主意也完全没关系。”",
+          "zh": "哈里斯说：“拥有梦想并追逐自己想要的东西很棒，但改变主意也没关系。”",
           "words": [
             {
               "w": "go after",
@@ -1393,7 +1393,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Usually, 3D-printing involves (涉及) a machine building something by putting down many layers (层) of a material — often hot plastic.",
-          "zh": "通常情况下，3D 打印涉及机器通过一层层铺设材料（通常是熔化的塑料）来构建物体。",
+          "zh": "通常情况下，3D 打印涉及机器通过一层层铺设材料（常常是热的塑料）来构建物体。",
           "words": [
             {
               "w": "involve",
@@ -1456,7 +1456,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "But until recently, it hasn't been used much in the US for building houses.",
-          "zh": "但直到最近，它在美国才开始较多地用于建造房屋。",
+          "zh": "但直到不久前，它在美国还没有被大量用来建造房屋。",
           "words": [
             {
               "w": "recently",
@@ -1575,7 +1575,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Ms Lok, who designed the house, says that with 3D-printing, it's easy to make each house different from other houses.",
-          "zh": "设计这座房屋的洛克女士表示，借助 3D 打印技术，很容易让每栋房子都与众不同。",
+          "zh": "设计这座房屋的洛克女士表示，借助 3D 打印技术，很容易让每栋房子都和其他房子不一样。",
           "words": []
         },
         {
@@ -1593,7 +1593,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "These kinds of changes can apply to almost anything.",
-          "zh": "这类定制改动几乎适用于任何部件。",
+          "zh": "这类改动几乎可以用在任何东西上。",
           "words": [
             {
               "w": "apply to",
@@ -1859,7 +1859,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Mental health (心理健康) is important at every age.",
-          "zh": "心理健康在各个年龄段都非常重要。",
+          "zh": "心理健康在各个年龄段都很重要。",
           "words": [
             {
               "w": "mental",
@@ -2269,7 +2269,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Volunteering at Shandong Volunteer Service Station",
-          "zh": "在山东志愿服务站报名志愿活动",
+          "zh": "在山东志愿服务站做志愿者",
           "words": [
             {
               "w": "volunteer",
@@ -2799,7 +2799,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Alana even started off her TikTok with a very funny [[61|joke]].",
-          "zh": "阿拉娜甚至用一个非常有趣的玩笑开启了她的抖音视频。",
+          "zh": "阿拉娜甚至用一个非常有趣的玩笑开启了她的 TikTok（抖音国际版）视频。",
           "words": [
             {
               "w": "start off",
@@ -2834,7 +2834,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "But that is not [[63|true]], so don't worry if you decide to join the club.",
-          "zh": "不过这并不是真的，所以如果你决定加入俱乐部，完全不用担心。",
+          "zh": "不过这并不是真的，所以如果你决定加入俱乐部，不用担心。",
           "words": [
             {
               "w": "decide to do sth.",
@@ -3564,7 +3564,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "This gave her inspiration (灵感) [[68|to write]] the story about a boy named August who [[69|tried]] to face his difficulties bravely at school.",
-          "zh": "这给了她灵感，促使她写下了一个名叫奥古斯特的男孩在学校勇敢面对困难的故事。",
+          "zh": "这给了她灵感，促使她写下了一个名叫奥古斯特的男孩在学校努力勇敢地面对困难的故事。",
           "words": [
             {
               "w": "inspiration",
@@ -3701,7 +3701,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "It reminds us to be kind, try to accept others and always be true to [[75|ourselves]].",
-          "zh": "它提醒我们要善良、努力接纳他人，并永远忠于真实的自己。",
+          "zh": "它提醒我们要善良、努力接纳他人，并永远忠于我们自己。",
           "words": [
             {
               "w": "remind",
@@ -4443,7 +4443,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Famous as the \"City of Springs\", Jinan has many wonderful sights.",
-          "zh": "作为著名的“泉城”，济南拥有许多迷人的风景。",
+          "zh": "作为著名的“泉城”，济南拥有许多极好的景点。",
           "words": [
             {
               "w": "famous as",

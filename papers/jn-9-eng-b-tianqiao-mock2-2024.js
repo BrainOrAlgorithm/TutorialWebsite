@@ -83,7 +83,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "22",
           "stem": "What is NOT the rule about the students' passages?",
-          "stemZh": "关于学生参赛文章的规则，哪一项是不符合规定的？",
+          "stemZh": "下列哪一项不是对学生文章的规定？",
           "options": [
             {
               "key": "A",
@@ -106,7 +106,7 @@ window.JINAN_PAPERS.push({
             "A": "超过 500 词。",
             "B": "每人限投一篇文章。",
             "C": "作者本人的原创作品。",
-            "D": "作者自己的生活经历。"
+            "D": "作者自己的经历。"
           },
           "answer": "A",
           "score": 2,
@@ -291,7 +291,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "This competition is for children between 14—16 years old.",
-          "zh": "本次比赛面向 14 至 16 岁的青少年。",
+          "zh": "本次比赛面向 14 至 16 岁的孩子。",
           "words": []
         },
         {
@@ -344,7 +344,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "You should email your passage and the form to 2024teenwritingcompetition@ew.com no later than June 30th, 2024, the closing date.",
-          "zh": "你应在 2024 年 6 月 30 日（截稿日期）之前将文章和报名表发送至 2024teenwritingcompetition@ew.com。",
+          "zh": "你应在不晚于 2024 年 6 月 30 日（截止日期）将文章和报名表发送至 2024teenwritingcompetition@ew.com。",
           "words": [
             {
               "w": "no later than",
@@ -620,7 +620,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Mr. Cheng's 17 Years of Kindness",
-          "zh": "程大叔十七载的默默善举",
+          "zh": "程先生 17 年的善行",
           "words": [
             {
               "w": "kindness",
@@ -644,7 +644,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "For Mr. Cheng, an old safety guard at Hangzhou Dianzi University, the answer is 17 years and 100,000 yuan.",
-          "zh": "对杭州电子科技大学的老保安程师傅而言，答案是 17 年和 10 万元。",
+          "zh": "对杭州电子科技大学的老保安程先生而言，答案是 17 年和 10 万元。",
           "words": [
             {
               "w": "safety guard",
@@ -656,7 +656,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "One night in September 2005, a man and his kid got out of a taxi and came to Cheng sadly.",
-          "zh": "2005 年 9 月的一个晚上，一名男子带着孩子下了出租车，满脸愁容地走到程师傅面前。",
+          "zh": "2005 年 9 月的一个晚上，一名男子带着孩子下了出租车，伤心地走到程先生面前。",
           "words": [
             {
               "w": "get out of",
@@ -685,13 +685,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He asked if Cheng could help them by paying the taxi driver.",
-          "zh": "他问程师傅能不能帮他们付一下出租车费。",
+          "zh": "他问程先生能不能帮他们付一下出租车费。",
           "words": []
         },
         {
           "para": 2,
           "en": "\"Of course.\" Cheng replied without hesitation (犹豫).",
-          "zh": "“当然可以。”程师傅毫不犹豫地回答道。",
+          "zh": "“当然可以。”程先生毫不犹豫地回答道。",
           "words": [
             {
               "w": "without hesitation",
@@ -709,7 +709,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Several days later, Mr. Cheng heard some stories about the kid he had helped.",
-          "zh": "几天后，程师傅听说了一些关于自己帮过的那个孩子的情况。",
+          "zh": "几天后，程先生听说了一些关于自己帮过的那个孩子的情况。",
           "words": []
         },
         {
@@ -721,7 +721,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "He was poor, and his parents had borrowed 6,000 yuan for his college education.",
-          "zh": "他家境贫寒，父母为了供他读大学东拼西凑借了 6,000 元。",
+          "zh": "他很穷，父母为了供他读大学借了 6,000 元。",
           "words": [
             {
               "w": "borrow",
@@ -745,7 +745,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Cheng decided to help again.",
-          "zh": "程师傅决定再帮他一把。",
+          "zh": "程先生决定再帮他一把。",
           "words": []
         },
         {
@@ -757,7 +757,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Cheng also took out a few hundred yuan every month and sponsored (资助) the kid through college.",
-          "zh": "程师傅还每个月拿出几百元，一路资助这孩子读完大学。",
+          "zh": "程先生还每个月拿出几百元，一路资助这孩子读完大学。",
           "words": [
             {
               "w": "sponsor",
@@ -781,7 +781,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "The greatest thing about people like Cheng isn't what they do or how much they have; it's how much they want to help and how far they want to go although they don't have much to give.",
-          "zh": "像程师傅这样的人，最伟大之处并不在于他们做了什么或拥有多少财富，而在于尽管自己能给予的并不多，却依然怀着满腔助人之心，愿意竭尽所能一路坚持到底。",
+          "zh": "像程先生这样的人，最了不起的地方不在于他们做了什么，也不在于他们拥有多少，而在于他们有多想帮助别人、愿意为此做到哪一步，尽管他们能给予的并不多。",
           "words": [
             {
               "w": "although",
@@ -1000,7 +1000,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "为什么不同的形状代表不同的事物。",
             "B": "是什么让孩子们对电影里的英雄着迷。",
-            "C": "不同形状在各类电影中分别代表什么。",
+            "C": "不同形状在不同电影中代表什么。",
             "D": "动画片如何制作不同的颜色和形状。"
           },
           "answer": "C",
@@ -1093,7 +1093,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "We can also connect circles with beautiful eyes, babies' round faces.",
-          "zh": "我们还会把圆形与美丽的眼睛、婴儿圆嘟嘟的脸庞联系起来。",
+          "zh": "我们还会把圆形与美丽的眼睛、婴儿圆圆的脸庞联系起来。",
           "words": [
             {
               "w": "connect ... with ...",
@@ -1111,7 +1111,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "This is why so many cartoon characters' bodies — heroes, kids, good people — are round in shape, because circles represent goodness, happiness and friendliness.",
-          "zh": "这就是为什么许多卡通人物——英雄、孩子、善良的角色——体型都是圆滚滚的，因为圆形代表着善良、快乐与友善。",
+          "zh": "这就是为什么许多卡通人物——英雄、孩子、善良的角色——身体都是圆形的，因为圆形代表着善良、快乐与友善。",
           "words": [
             {
               "w": "goodness",
@@ -1128,7 +1128,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Squares show things that are unnatural or man-made, or things that are boring or old-fashioned.",
-          "zh": "正方形则表现出非自然或人造的事物，或者乏味、守旧的特质。",
+          "zh": "正方形表现的是非自然的或人造的东西，或者乏味的、过时的东西。",
           "words": [
             {
               "w": "man-made",
@@ -1168,7 +1168,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Carl is stubborn and lonely, while Russell is lovely and full of energy.",
-          "zh": "卡尔固执而孤僻，而罗素可爱且充满活力。",
+          "zh": "卡尔固执而孤独，而罗素可爱且充满活力。",
           "words": [
             {
               "w": "stubborn",
@@ -1382,7 +1382,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "38",
           "stem": "To the young who dislike music, what advice does the writer give in paragraph 2?",
-          "stemZh": "对于不喜欢音乐的年轻人，第 2 段中给出了什么建议？",
+          "stemZh": "对于不喜欢音乐的年轻人，作者在第 2 段中给出了什么建议？",
           "options": [
             {
               "key": "A",
@@ -1509,7 +1509,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Should Every Child Play a Musical Instrument?",
-          "zh": "每个孩子都应该学习一种乐器吗？",
+          "zh": "每个孩子都应该演奏一种乐器吗？",
           "words": [
             {
               "w": "musical instrument",
@@ -1568,7 +1568,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Research shows that actively creating music by playing an instrument is like exercise for the mind, which can help some parts of the brain—especially in young people.",
-          "zh": "研究表明，通过演奏乐器主动创作音乐就像给大脑做体操，能促进大脑某些区域的发展——对年轻人而言尤其如此。",
+          "zh": "研究表明，通过演奏乐器主动创作音乐就像是大脑的锻炼，能帮助大脑的某些部分——对年轻人而言尤其如此。",
           "words": [
             {
               "w": "actively",
@@ -1585,13 +1585,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "For this reason, and many others, some people think that every child should play a musical instrument.",
-          "zh": "出于这个以及其他许多原因，有些人认为每个孩子都应该学一种乐器。",
+          "zh": "出于这个以及其他许多原因，有些人认为每个孩子都应该演奏一种乐器。",
           "words": []
         },
         {
           "para": 1,
           "en": "Other people say that's silly because not everyone wants to play or has any talent for it.",
-          "zh": "另一些人则说这很荒谬，因为并非人人都想学或有音乐天赋。",
+          "zh": "另一些人则说这很傻，因为并非人人都想演奏乐器，也并非人人都有这方面的天赋。",
           "words": [
             {
               "w": "talent",
@@ -1615,7 +1615,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "For example, if someone wants to play something unusual, it might be hard to find a teacher.",
-          "zh": "例如，如果有人想学一种小众乐器，可能很难找到老师。",
+          "zh": "例如，如果有人想演奏一种不常见的乐器，可能很难找到老师。",
           "words": [
             {
               "w": "unusual",
@@ -1627,13 +1627,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Many young people simply aren't interested in music or aren't very good at playing an instrument.",
-          "zh": "许多年轻人压根对音乐不感兴趣，也不太擅长演奏乐器。",
+          "zh": "许多年轻人压根对音乐不感兴趣，或者不太擅长演奏乐器。",
           "words": []
         },
         {
           "para": 2,
           "en": "If they are forced to try, lessons become a chore and they'll be put off music for life.",
-          "zh": "如果强迫他们尝试，音乐课就会变成苦差事，他们可能会一辈子对音乐失去兴趣。",
+          "zh": "如果强迫他们尝试，音乐课就会变成苦差事，他们会一辈子对音乐失去兴趣。",
           "words": [
             {
               "w": "chore",
@@ -1650,7 +1650,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Playing the violin or flute isn't a life skill like maths or English.",
-          "zh": "拉小提琴或吹长笛并不像数学或英语那样是必备的生活技能。",
+          "zh": "拉小提琴或吹长笛并不像数学或英语那样是一种生活技能。",
           "words": [
             {
               "w": "flute",
@@ -1885,7 +1885,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Proverbs Across Cultures",
-          "zh": "跨越文化的谚语智慧",
+          "zh": "不同文化中的谚语",
           "words": [
             {
               "w": "proverb",
@@ -2031,7 +2031,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "If you don't move and change with the times, you'll become like an old mossy piece of rock.",
-          "zh": "如果你不与时俱进、不断改变，你就会像一块长满青苔的陈旧顽石。",
+          "zh": "如果你不行动、不随着时代改变，你就会像一块长满青苔的陈旧顽石。",
           "words": [
             {
               "w": "change with the times",
@@ -2419,7 +2419,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "B: [[49|How do you like it?]]",
-          "zh": "B：你觉得这本书怎么样？",
+          "zh": "B：你觉得它怎么样？",
           "words": []
         },
         {
@@ -3085,7 +3085,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "The Love Between Two Lizards",
-          "zh": "两只蜥蜴之间的挚爱",
+          "zh": "两只蜥蜴之间的爱",
           "words": [
             {
               "w": "lizard",
@@ -3097,7 +3097,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The Whites have lived in a wooden house with a lovely garden in Brisbane, Australia for two years.",
-          "zh": "怀特一家在澳大利亚布里斯班一栋带漂亮花园的木屋里住了两年。",
+          "zh": "怀特一家在澳大利亚布里斯班一栋带漂亮花园的木屋里已经住了两年。",
           "words": [
             {
               "w": "wooden",
@@ -3251,7 +3251,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "This act brought them so much warmth that [[60|everybody]] was touched.",
-          "zh": "这一举动给他们带来了如此多的温暖，以至于在场的每个人都深受感动。",
+          "zh": "这一举动给他们带来了如此多的温暖，以至于每个人都被感动了。",
           "words": [
             {
               "w": "warmth",
@@ -3263,7 +3263,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "That lizard had been feeding the other one all this time, bringing the [[61|hope]] of survival, even in front of some difficulties.",
-          "zh": "原来那只蜥蜴这段时间一直在喂养另一只，即使面对重重困难，也一直给它带来生存的希望。",
+          "zh": "原来那只蜥蜴这段时间一直在喂养另一只，即使面对一些困难，也一直给它带来生存的希望。",
           "words": [
             {
               "w": "survival",
@@ -3411,7 +3411,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "68",
           "stem": "Jessie was happy ______ (see) all of them alive, but the man, the driver, got badly hurt.",
-          "stemZh": "杰西很高兴______ (see) 他们都还活着，但男司机受了重伤。",
+          "stemZh": "杰西很高兴______ (see) 他们都还活着，但那个男人，也就是司机，受了重伤。",
           "answer": "to see",
           "accept": [
             "to see"
@@ -3431,7 +3431,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "69",
           "stem": "Jessie pulled one of the car ______ (door), but she couldn't move it.",
-          "stemZh": "杰西拉了其中一扇车______ (door)，但怎么也拉不动。",
+          "stemZh": "杰西去拉其中一扇车______ (door)，但拉不动。",
           "answer": "doors",
           "accept": [
             "doors"
@@ -3450,7 +3450,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "70",
           "stem": "\"Please get our kids out ______ (one)!\" said the woman.",
-          "stemZh": "“请______ (one) 把我们的孩子救出来！”那位女士喊道。",
+          "stemZh": "“请______ (one) 把我们的孩子救出来！”那位女士说。",
           "answer": "first",
           "accept": [
             "first"
@@ -3470,7 +3470,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "71",
           "stem": "When she went back to get the parents out, she found the door couldn't open wide enough ______ the parents to get out.",
-          "stemZh": "当她折返去救父母时，发现车门开得不够宽，______父母无法脱身。",
+          "stemZh": "当她回去救那对父母时，她发现车门开得不够大，不能______那对父母出来。",
           "answer": "for",
           "accept": [
             "for"
@@ -3489,7 +3489,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "72",
           "stem": "So she got the box ______ (quick).",
-          "stemZh": "于是她______ (quick) 拿来了工具箱。",
+          "stemZh": "于是她______ (quick) 拿来了箱子。",
           "answer": "quickly",
           "accept": [
             "quickly"
@@ -3509,7 +3509,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "73",
           "stem": "As Jessie ______ (work) on the door, the father said, \"Not many people would do what you're doing.\"",
-          "stemZh": "当杰西正在______ (work) 撬车门时，那位父亲说：“没有多少人会像你这样做。”",
+          "stemZh": "当杰西______ (work) 弄车门时，那位父亲说：“没有多少人愿意做你正在做的事。”",
           "answer": "was working",
           "accept": [
             "was working"
@@ -3528,7 +3528,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "74",
           "stem": "\"Not many people would ______ what you're doing. You are brave and great. Thank you so much.\"",
-          "stemZh": "“没有多少人愿意______你正在做的事。你既勇敢又了不起。太感谢你了。”",
+          "stemZh": "“没有多少人愿意______你正在做的事。你既勇敢又伟大，太感谢你了。”",
           "answer": "do",
           "accept": [
             "do"
@@ -3547,7 +3547,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "75",
           "stem": "\"You just take it easy, and I ______ (get) you out soon,\" said Jessie.",
-          "stemZh": "“你们别紧张，我很快就会______ (get) 你们出来的，”杰西说。",
+          "stemZh": "“你们放轻松，我很快______ (get) 你们出来，”杰西说。",
           "answer": "will get",
           "accept": [
             "will get",
@@ -3660,7 +3660,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Jessie was happy [[68|to see]] all of them alive, but the man, the driver, got badly hurt.",
-          "zh": "杰西很高兴看到他们都还活着，不过开车的男士受了重伤。",
+          "zh": "杰西很高兴看到他们都还活着，但那个男人，也就是司机，受了重伤。",
           "words": [
             {
               "w": "alive",
@@ -3672,19 +3672,19 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Jessie pulled one of the car [[69|doors]], but she couldn't move it.",
-          "zh": "杰西用力拉其中一扇车门，但根本拉不动。",
+          "zh": "杰西去拉其中一扇车门，但拉不动。",
           "words": []
         },
         {
           "para": 3,
           "en": "She went to the next door and opened it a little.",
-          "zh": "她走到旁边另一扇车门前，勉强拉开了一条缝。",
+          "zh": "她走到旁边另一扇车门前，把它打开了一点。",
           "words": []
         },
         {
           "para": 3,
           "en": "\"Please get our kids out [[70|first]]!\" said the woman.",
-          "zh": "“请先把我们的孩子救出来！”那位女士喊道。",
+          "zh": "“请先把我们的孩子救出来！”那位女士说。",
           "words": []
         },
         {
@@ -3702,7 +3702,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "When she went back to get the parents out, she found the door couldn't open wide enough [[71|for]] the parents to get out.",
-          "zh": "当她折返去救父母时，发现车门开得不够宽，两位大人出不来。",
+          "zh": "当她回去救那对父母时，她发现车门开得不够大，不能让那对父母出来。",
           "words": []
         },
         {
@@ -3732,7 +3732,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "As Jessie [[73|was working]] on the door, the father said, \"Not many people would [[74|do]] what you're doing.",
-          "zh": "就在杰西用力撬车门时，那位父亲说：“没有多少人愿意做你正在做的事。",
+          "zh": "当杰西正忙着弄车门时，那位父亲说：“没有多少人愿意做你正在做的事。",
           "words": [
             {
               "w": "work on",
@@ -3756,7 +3756,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "\"You just take it easy, and I [[75|will get]] you out soon,\" said Jessie.",
-          "zh": "“你们放轻松，我很快就会把你们救出来的，”杰西说。",
+          "zh": "“你们放轻松，我很快就会救你们出来，”杰西说。",
           "words": [
             {
               "w": "take it easy",
@@ -3768,7 +3768,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "As soon as she helped the woman and the man get out of the car, it caught fire.",
-          "zh": "就在她刚把这对夫妻救出车外的那一刻，汽车突然着火了。",
+          "zh": "她刚帮那个女人和那个男人从车里出来，汽车就着火了。",
           "words": [
             {
               "w": "catch fire",
@@ -4238,7 +4238,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I'd like to enter my photo named My Favourite Visit for the show.",
-          "zh": "我想选送我拍摄的题为《最爱的拜年》的照片参加这次摄影展。",
+          "zh": "我想选送我拍摄的题为《我最喜欢的拜年》的照片参加这次摄影展。",
           "words": [
             {
               "w": "enter ... for ...",
@@ -4306,7 +4306,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Every year, my family prepare nice presents to send our best wishes.",
-          "zh": "每年春节，我们全家都会准备精美的礼物，送上最诚挚的祝福。",
+          "zh": "每年，我们全家都会准备精美的礼物，送上我们最美好的祝愿。",
           "words": [
             {
               "w": "prepare",
@@ -4323,7 +4323,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "During the visit, we chat happily and always get red packets that stand for good luck.",
-          "zh": "拜年时，我们开心地聊天，而我总能收到象征好运的红包。",
+          "zh": "拜年时，我们开心地聊天，总能收到象征好运的红包。",
           "words": [
             {
               "w": "red packet",

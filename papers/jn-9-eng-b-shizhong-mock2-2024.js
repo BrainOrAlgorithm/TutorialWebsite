@@ -377,11 +377,6 @@ window.JINAN_PAPERS.push({
               "w": "book",
               "pos": "v.",
               "zh": "预订"
-            },
-            {
-              "w": "20% off",
-              "pos": "phr.",
-              "zh": "减价 20%；打八折"
             }
           ]
         },
@@ -401,7 +396,13 @@ window.JINAN_PAPERS.push({
           "para": 3,
           "en": "Get 20% off from July 1st to July 10th.",
           "zh": "7 月 1 日至 7 月 10 日立减 20%（打八折）。",
-          "words": []
+          "words": [
+            {
+              "w": "20% off",
+              "pos": "phr.",
+              "zh": "减价 20%；打八折"
+            }
+          ]
         },
         {
           "para": 4,
@@ -754,7 +755,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Having learned quilling in 2016 from a master of the art, Shao has been devoting himself completely to the craft.",
-          "zh": "2016 年向一位艺术大师学习盘纸后，邵陆杰便全身心地投入到了这项技艺之中。",
+          "zh": "2016 年向一位盘纸艺术大师学习盘纸后，邵陆杰便全身心地投入到了这项技艺之中。",
           "words": [
             {
               "w": "master",
@@ -771,7 +772,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Shao started his own business after a two-year apprenticeship (学徒期) when he was 23.",
-          "zh": "经历两年学徒期后，邵陆杰在 23 岁时创办了自己的事业。",
+          "zh": "经历两年学徒期后，邵陆杰在 23 岁时开始自己创业。",
           "words": [
             {
               "w": "apprenticeship",
@@ -800,7 +801,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"During this process, I found that this paper art handicraft can show the features of both painting and different design elements (元素).",
-          "zh": "“在这个过程中，我发现这项纸艺手工艺能够兼具绘画特点和不同设计元素。",
+          "zh": "“在这个过程中，我发现这项纸艺手工艺能够展现绘画和不同设计元素的特点。",
           "words": [
             {
               "w": "feature",
@@ -1243,7 +1244,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The park sent a team to look for the hiker, and by 6:48 p.m. they found him—still near the camera—and they took him safely off the mountain.",
-          "zh": "公园派出一支搜救队寻找这位徒步者，到下午 6 点 48 分，他们在摄像头附近找到了他，并将他安全带下了山。",
+          "zh": "公园派出一支队伍寻找这位徒步者，到下午 6 点 48 分，他们找到了他——他仍在摄像头附近——并将他安全带下了山。",
           "words": [
             {
               "w": "hiker",
@@ -1565,7 +1566,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "New research studying 20 years of ocean information has found that our oceans have changed the color.",
-          "zh": "一项研究 20 年海洋数据的新研究发现，我们的海洋已经改变了颜色。",
+          "zh": "一项研究 20 年海洋信息的新研究发现，我们的海洋已经改变了颜色。",
           "words": [
             {
               "w": "research",
@@ -1675,12 +1676,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "But I am scared that these changes are probably caused by human's activities.\"",
-          "zh": "但我感到担忧和害怕的是，这些变化很可能是人类活动造成的。”",
+          "zh": "但让我害怕的是，这些变化很可能是人类活动造成的。”",
           "words": [
             {
               "w": "scared",
               "pos": "adj.",
-              "zh": "害怕的；担忧的"
+              "zh": "害怕的"
             }
           ]
         },
@@ -2074,7 +2075,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Get another opinion · When we read something written by ourselves, it's hard to find something wrong or parts that don't make sense.",
-          "zh": "听取他人的意见：当我们读自己写的东西时，很难发现出错的地方或不通顺的部分。",
+          "zh": "听取他人的意见：当我们读自己写的东西时，很难发现出错的地方或讲不通的部分。",
           "words": [
             {
               "w": "make sense",
@@ -2098,7 +2099,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "[[44|Then you can get different thoughts about your work.]]",
-          "zh": "这样你就能收获关于作品的不同想法。",
+          "zh": "然后你可以获得关于自己作品的不同想法。",
           "words": []
         },
         {
@@ -3319,7 +3320,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "During the invention process, Yang faced [[60|challenges]] like collecting parts for the model, putting them together and using a hot glue gun for bonding (焊接).",
-          "zh": "在发明过程中，杨俊傲面临着许多挑战，比如收集模型零件、组装零件以及用热熔胶枪进行焊接。",
+          "zh": "在发明过程中，杨俊傲面临着一些挑战，比如收集模型零件、组装零件以及用热熔胶枪进行焊接。",
           "words": [
             {
               "w": "put ... together",
@@ -3355,7 +3356,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "When Yang showed the machine to his grandmother, she was [[63|happy]] and gave helpful advice for improvement.",
-          "zh": "当杨俊傲把机器展示给奶奶看时，她十分开心，并提出了有益的改进建议。",
+          "zh": "当杨俊傲把机器展示给奶奶看时，她很开心，并提出了有益的改进建议。",
           "words": [
             {
               "w": "improvement",
@@ -3459,7 +3460,7 @@ window.JINAN_PAPERS.push({
               "on time 按时"
             ]
           },
-          "stemZh": "是的。但我会在高空看着你们，确保你们按时交上这些论文！"
+          "stemZh": "是的。但我会在高空看着你们，确保你们按时交上这些 (66)______ (paper)！"
         },
         {
           "id": "67",
@@ -3482,7 +3483,7 @@ window.JINAN_PAPERS.push({
               "astronaut n. 航天员"
             ]
           },
-          "stemZh": "当中国公布三名航天员名单时，其中一位戴眼镜的男子吸引了所有人的目光。"
+          "stemZh": "当中国公布三名航天员的名单时，其中一位戴着眼镜的男子吸引了 (67)______ (everyone) 目光。"
         },
         {
           "id": "68",
@@ -3505,7 +3506,7 @@ window.JINAN_PAPERS.push({
               "show a strong interest in 对……表现出浓厚兴趣"
             ]
           },
-          "stemZh": "桂海潮从小就对科学表现出浓厚的兴趣。"
+          "stemZh": "桂海潮 (68)______小就对科学表现出浓厚的兴趣。"
         },
         {
           "id": "69",
@@ -3527,7 +3528,7 @@ window.JINAN_PAPERS.push({
               "the first ... to do sth. 第一个做某事的……"
             ]
           },
-          "stemZh": "2003 年，杨利伟成为第一位遨游太空的中国人。"
+          "stemZh": "2003 年，杨利伟成为第一位 (69)______ (travel) 太空的中国人。"
         },
         {
           "id": "70",
@@ -3550,7 +3551,7 @@ window.JINAN_PAPERS.push({
               "himself pron. 他自己"
             ]
           },
-          "stemZh": "他梦想着有一天自己也能亲自登上太空。"
+          "stemZh": "他梦想有一天能 (70)______ (he) 进入太空。"
         },
         {
           "id": "71",
@@ -3572,7 +3573,7 @@ window.JINAN_PAPERS.push({
               "with ... in mind 心怀……"
             ]
           },
-          "stemZh": "怀揣这个梦想，桂海潮学习更加刻苦。"
+          "stemZh": "怀揣这个梦想，桂海潮 (71)______ (study) 更加刻苦。"
         },
         {
           "id": "72",
@@ -3594,7 +3595,7 @@ window.JINAN_PAPERS.push({
               "successfully adv. 成功地"
             ]
           },
-          "stemZh": "两年后，他成功考入北京航空航天大学学习空间科学。"
+          "stemZh": "两年后，他 (72)______ (success) 考入北京航空航天大学攻读空间科学。"
         },
         {
           "id": "73",
@@ -3617,7 +3618,7 @@ window.JINAN_PAPERS.push({
               "professor n. 教授"
             ]
           },
-          "stemZh": "2017 年，年仅 31 岁的他成为了最年轻的空间科学教授之一。"
+          "stemZh": "2017 年，31 岁的他成为 (73)______ (young) 的空间科学教授之一。"
         },
         {
           "id": "74",
@@ -3640,7 +3641,7 @@ window.JINAN_PAPERS.push({
               "lifelong dream 毕生梦想"
             ]
           },
-          "stemZh": "训练非常艰苦，但没有什么能阻挡他追寻毕生梦想。"
+          "stemZh": "训练非常艰苦，(74)______没有什么能阻挡他追随毕生的梦想。"
         },
         {
           "id": "75",
@@ -3663,7 +3664,7 @@ window.JINAN_PAPERS.push({
               "from high above 从高空"
             ]
           },
-          "stemZh": "也许有一天，你也会从高空注视着你的朋友们！"
+          "stemZh": "也许有一天，你也 (75)______ (be) 从高空注视着你的朋友们！"
         }
       ],
       "translation": [
@@ -3764,7 +3765,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Gui was excited about the news. And he dreamed of going into space [[70|himself]] one day.",
-          "zh": "桂海潮听到消息非常激动，并梦想有一天自己也能亲自登上太空。",
+          "zh": "桂海潮对这个消息感到很激动。他梦想有一天能亲自进入太空。",
           "words": [
             {
               "w": "dream of doing",
@@ -3817,13 +3818,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Gui never forgot his dream of going into space.",
-          "zh": "桂海潮从未忘记登上太空的梦想。",
+          "zh": "桂海潮从未忘记进入太空的梦想。",
           "words": []
         },
         {
           "para": 6,
           "en": "When China opened its astronaut recruitment (招募) to college researchers in 2018, Gui signed up without thinking too much.",
-          "zh": "2018 年中国面向高校科研人员启动航天员招募时，桂海潮毫不犹豫地报了名。",
+          "zh": "2018 年中国面向高校科研人员启动航天员招募时，桂海潮没有多想就报了名。",
           "words": [
             {
               "w": "recruitment",
@@ -3993,7 +3994,7 @@ window.JINAN_PAPERS.push({
               "Angela's 安吉拉的（包）"
             ]
           },
-          "stemZh": "A：______？\nB：是的，它是。它只要 75 美元。",
+          "stemZh": "A：______？\nB：是的，没错。它只要 75 美元。",
           "sit": {
             "en": "Is Judy's bag cheaper than Angela's?",
             "zh": "朱迪的包比安吉拉的更便宜吗？",
@@ -4304,7 +4305,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Last month, I had a meaningful talk with my mother that changed me a lot.",
-          "zh": "上个月，我和母亲进行了一次非常有意义的谈话，它极大地改变了我。",
+          "zh": "上个月，我和母亲进行了一次有意义的谈话，它极大地改变了我。",
           "words": [
             {
               "w": "meaningful",
@@ -4384,7 +4385,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "That heart-to-heart talk lifted a heavy weight off my shoulders.",
-          "zh": "那次推心置腹的交谈让我卸下了心头的重担。",
+          "zh": "那次推心置腹的交谈让我卸下了肩上的重担。",
           "words": [
             {
               "w": "heart-to-heart",
@@ -4602,7 +4603,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "That heart-to-heart talk lifted a heavy weight off my shoulders.",
-            "zh": "那次推心置腹的交谈让我卸下了心头的重担。",
+            "zh": "那次推心置腹的交谈让我卸下了肩上的重担。",
             "pattern": "That ... talk lifted a heavy weight off my shoulders.",
             "note": "形象地道的英语习语，生动传达释怀与成长感受。"
           }

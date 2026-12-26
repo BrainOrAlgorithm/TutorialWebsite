@@ -342,7 +342,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Martin: I study very hard, but I can't really do well in it.",
-          "zh": "Martin：我学习非常努力，但我真的学不好数学。",
+          "zh": "Martin：我学习非常努力，但我数学还是学不太好。",
           "words": [
             {
               "w": "do well in",
@@ -395,7 +395,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Over 50% of the kids think their parents don't know them well.",
-          "zh": "超过 50% 的孩子认为父母并不了解他们。",
+          "zh": "超过 50% 的孩子认为父母不是很了解他们。",
           "words": []
         },
         {
@@ -538,7 +538,7 @@ window.JINAN_PAPERS.push({
             "A": "这是一本教孩子画画的书。",
             "B": "它描述了陈惠芳作为艺术家的职业生涯。",
             "C": "它介绍了中国节日的传统习俗。",
-            "D": "它展现了中国乡村生活的质朴乐趣。"
+            "D": "它展现了中国乡村生活的简单乐趣。"
           }
         },
         {
@@ -577,7 +577,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "沈洋决定与陈惠芳合作的主要原因是什么？",
           "optionsZh": {
-            "A": "他们在全国画展上偶然相遇。",
+            "A": "他们在全国艺术展上偶然相遇。",
             "B": "陈惠芳邀请沈洋一起合作。",
             "C": "许多外国人喜欢陈惠芳的画作。",
             "D": "沈洋对陈惠芳的画作表现出了兴趣。"
@@ -737,7 +737,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "During her 30-year career (职业) as an artist, Chen Huifang has created more than 400 paintings, many of which have received awards at national art shows.",
-          "zh": "在她 30 年的艺术生涯中，陈惠芳创作了 400 多幅画作，其中许多作品在全国艺术展上屡获殊荣。",
+          "zh": "在她 30 年的艺术生涯中，陈惠芳创作了 400 多幅画作，其中许多作品在全国艺术展上获过奖。",
           "words": [
             {
               "w": "career",
@@ -833,7 +833,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "The book celebrates the simple pleasures of life, the joys of playing outdoors freely and enjoying nature, and connects with interesting Chinese culture and the old ways of living.",
-          "zh": "这本书颂扬了生活中质朴的乐趣、在户外自由玩耍与享受自然的喜悦，并与有趣的中国文化和传统生活方式相连。",
+          "zh": "这本书颂扬了生活中简单的乐趣、在户外自由玩耍与享受自然的喜悦，并与有趣的中国文化和旧时的生活方式相连。",
           "words": [
             {
               "w": "celebrate",
@@ -1142,7 +1142,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Every year, lightning strikes (雷击) kill millions of trees.",
-          "zh": "每年，雷击会摧毁数以百万计的树木。",
+          "zh": "每年，雷击会使数以百万计的树木死亡。",
           "words": [
             {
               "w": "millions of",
@@ -1205,7 +1205,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Researchers don't know for sure.",
-          "zh": "研究人员也还不完全确定。",
+          "zh": "研究人员并不确定。",
           "words": [
             {
               "w": "for sure",
@@ -1302,7 +1302,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "But it stays safe and sound, while most of the neighboring trees were killed.",
-          "zh": "但它却安然无恙，而周围的大多数树木都枯死了。",
+          "zh": "但它却安然无恙，而周围的大多数树木都被雷击死了。",
           "words": [
             {
               "w": "safe and sound",
@@ -1456,7 +1456,7 @@ window.JINAN_PAPERS.push({
               "fashion trend 时尚趋势"
             ]
           },
-          "stemZh": "如今一种新的时尚趋势会持续多久？",
+          "stemZh": "如今一种新的时尚潮流会持续多久？",
           "optionsZh": {
             "A": "几天。",
             "B": "三周。",
@@ -1498,7 +1498,7 @@ window.JINAN_PAPERS.push({
               "realize v. 意识到；察觉"
             ]
           },
-          "stemZh": "通常谁最先察觉到一种新的时尚趋势？",
+          "stemZh": "通常谁最先察觉到一种新的时尚潮流？",
           "optionsZh": {
             "A": "记者和作家。",
             "B": "大众。",
@@ -1542,10 +1542,10 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "哪种情况意味着潮流已经达到了顶峰？",
           "optionsZh": {
-            "A": "当它在网上被热议时。",
+            "A": "当它在网上被谈论时。",
             "B": "当它在商店里广泛有售时。",
             "C": "当名人开始穿戴它时。",
-            "D": "当它在时装秀上亮相时。"
+            "D": "当它在时装秀上被引入时。"
           }
         },
         {
@@ -1638,7 +1638,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Fashion Trends",
-          "zh": "时尚趋势",
+          "zh": "时尚潮流",
           "words": [
             {
               "w": "trend",
@@ -1656,7 +1656,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "A trend used to happen in a 20-year cycle, but the latest development of the Internet and clothing business has increasingly cut the length of the cycle short.",
-          "zh": "过去一种潮流往往以 20 年为一个周期，但互联网和服装行业的最新发展越来越大幅缩短了这个周期的长度。",
+          "zh": "过去一种潮流往往以 20 年为一个周期，但互联网和服装行业的最新发展让这个周期变得越来越短。",
           "words": [
             {
               "w": "cycle",
@@ -1724,7 +1724,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Then the trend is talked about online and finally worn by famous people to make it better accepted, which leads to the rise of the trend.",
-          "zh": "随后，这一潮流会在网上被热议，并最终由名人穿戴以使其更容易被大众接受，从而促成潮流的兴起。",
+          "zh": "随后，这一潮流会在网上被谈论，并最终由名人穿戴以使其更容易被大众接受，从而促成潮流的兴起。",
           "words": [
             {
               "w": "accept",
@@ -1788,12 +1788,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "However, this is not always the end, as trends happen in broader cycles and most get popular again.",
-          "zh": "不过，这并不总是终点，因为潮流在更宏观的周期中循环往复，大多数潮流都会再度流行起来。",
+          "zh": "不过，这并不总是终点，因为潮流在更大的周期中循环往复，大多数潮流都会再度流行起来。",
           "words": [
             {
               "w": "broad",
               "pos": "adj.",
-              "zh": "宽广的；宏观的"
+              "zh": "宽广的；范围大的"
             }
           ]
         },
@@ -1865,13 +1865,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "Clearly, there's no right answer.",
-          "zh": "显然，这并没有唯一正确的答案。",
+          "zh": "显然，这没有正确的答案。",
           "words": []
         },
         {
           "para": 8,
           "en": "Whether to follow trends or not depends on how they go with your values (价值观), spending, and sense of self.",
-          "zh": "是否追随潮流取决于它们与你的价值观、消费水平以及自我认知是否契合。",
+          "zh": "是否追随潮流取决于它们与你的价值观、消费以及自我认知是否契合。",
           "words": [
             {
               "w": "depend on",
@@ -1893,7 +1893,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "It does not hurt to watch trend reports but never choose to follow them unless you really think they fit with your personal style.",
-          "zh": "看看潮流趋势报告并无坏处，但除非你真的觉得它们符合你的个人风格，否则千万不要盲目跟风。",
+          "zh": "看看潮流趋势报告并无坏处，但除非你真的觉得它们符合你的个人风格，否则永远不要选择追随它们。",
           "words": [
             {
               "w": "unless",
@@ -1926,7 +1926,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "A",
           "text": "Organize a clean-up program.",
-          "zh": "组织一项清理志愿活动。"
+          "zh": "组织一次清理活动。"
         },
         {
           "key": "B",
@@ -1956,7 +1956,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "G",
           "text": "At the same time, you may find new friends with similar hobbies.",
-          "zh": "与此同时，你也许会结识志趣相投的新朋友。"
+          "zh": "与此同时，你也许会结识有相似爱好的新朋友。"
         }
       ],
       "questions": [
@@ -2060,7 +2060,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Is the summer vacation long enough to turn life for the better?",
-          "zh": "暑假足够长到让生活变得更美好吗？",
+          "zh": "暑假长得足以让生活变得更好吗？",
           "words": [
             {
               "w": "turn ... for the better",
@@ -2096,7 +2096,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[42|Organize a clean-up program.]]",
-          "zh": "组织一项清理志愿活动。",
+          "zh": "组织一次清理活动。",
           "words": [
             {
               "w": "organize",
@@ -2171,13 +2171,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "You could also help take care of the plants every few days.",
-          "zh": "你也可以每隔几天帮忙照料一下花草植物。",
+          "zh": "你也可以每隔几天帮忙照料一下植物。",
           "words": []
         },
         {
           "para": 2,
           "en": "Surely, a clean and tidy neighborhood will be worth the work.",
-          "zh": "毫无疑问，一个干净整洁的社区会让这份付出非常值得。",
+          "zh": "毫无疑问，一个干净整洁的社区值得这份付出。",
           "words": [
             {
               "w": "be worth",
@@ -2329,7 +2329,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The project is also a good way to welcome newcomers.",
-          "zh": "这个计划也是欢迎新朋友的好办法。",
+          "zh": "这个计划也是欢迎新来的人的好办法。",
           "words": [
             {
               "w": "newcomer",
@@ -2341,7 +2341,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[44|At the same time, you may find new friends with similar hobbies.]]",
-          "zh": "与此同时，你也许会结识志趣相投的新朋友。",
+          "zh": "与此同时，你也许会结识有相似爱好的新朋友。",
           "words": [
             {
               "w": "at the same time",
@@ -3522,7 +3522,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "This happy news from the Pig family made us know that families can be more [[62|enjoyable]] with new members.",
-          "zh": "猪猪一家的这则喜讯让我们知道，有了新成员的加入，家庭可以变得更加温馨愉快。",
+          "zh": "猪猪一家的这则喜讯让我们知道，有了新成员的加入，家庭可以变得更加愉快。",
           "words": [
             {
               "w": "enjoyable",
@@ -3563,7 +3563,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "And of course, Mummy and Daddy Pig will [[65|continue]] to guide and love all their children, showing the importance of family and love.",
-          "zh": "当然，猪妈妈和猪爸爸将继续引导并深爱着他们所有的孩子，展现家庭与爱的重要性。",
+          "zh": "当然，猪妈妈和猪爸爸将继续引导和爱他们所有的孩子，展现家庭与爱的重要性。",
           "words": [
             {
               "w": "continue",
@@ -3636,7 +3636,7 @@ window.JINAN_PAPERS.push({
               "at present 目前"
             ]
           },
-          "stemZh": "目前，人们随着每个节气吃特色食物、开展文化活动，甚至还有______ (health) 生活小贴士。"
+          "stemZh": "目前，人们会随着每个节气吃特色食物、开展文化活动，甚至还有______ (health) 生活小贴士。"
         },
         {
           "id": "68",
@@ -3677,7 +3677,7 @@ window.JINAN_PAPERS.push({
               "northern adj. 北方的；北部的"
             ]
           },
-          "stemZh": "夏至这一天，北半球的白昼持续时间是一年中______ (long) 的。"
+          "stemZh": "夏至这一天，北半球的白昼持续时间是全年______ (long) 的。"
         },
         {
           "id": "70",
@@ -3696,7 +3696,7 @@ window.JINAN_PAPERS.push({
               "shorter and shorter 越来越短"
             ]
           },
-          "stemZh": "在这一天______，白昼时间变得越来越短。"
+          "stemZh": "在这一天______，白昼时间会变得越来越短。"
         },
         {
           "id": "71",
@@ -3861,7 +3861,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Here are different ways to know Summer Solstice (夏至).",
-          "zh": "以下是了解夏至的不同角度。",
+          "zh": "以下是了解夏至的不同方法。",
           "words": []
         },
         {
@@ -3884,7 +3884,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "On the Summer Solstice, daylight lasts the [[69|longest]] for the whole year in the northern earth.",
-          "zh": "夏至这天，北半球全年白昼持续时间最长。",
+          "zh": "夏至这一天，北半球的白昼持续时间是全年最长的。",
           "words": [
             {
               "w": "daylight",
@@ -3977,7 +3977,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "This tradition is still in our life today, with some activities full of [[73|excitement]].",
-          "zh": "这一传统如今依然存在于我们的生活中，伴随着一些充满欢乐与激情的活动。",
+          "zh": "这一传统如今仍存在于我们的生活中，还有一些充满兴奋气氛的活动。",
           "words": [
             {
               "w": "excitement",
@@ -4515,7 +4515,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It helps us understand our rich history and inspires us to build a stronger motherland.",
-          "zh": "它帮助我们了解自己悠久丰富的历史，并激励我们建设一个更强大的祖国。",
+          "zh": "它帮助我们了解我们丰富的历史，并激励我们建设一个更强大的祖国。",
           "words": [
             {
               "w": "inspire",
@@ -4554,7 +4554,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "First, we should study hard to gain more knowledge so that we can serve society well in the future.",
-          "zh": "首先，我们应该刻苦学习以获取更多知识，以便将来能够更好地服务社会。",
+          "zh": "首先，我们应该刻苦学习以获取更多知识，以便将来能够很好地服务社会。",
           "words": [
             {
               "w": "gain",
@@ -4576,7 +4576,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Second, we can spread traditional Chinese culture and protect the environment, such as saving water and planting trees.",
-          "zh": "其次，我们可以传播中华传统文化并保护环境，例如节约用水和植树造林。",
+          "zh": "其次，我们可以传播中华传统文化并保护环境，例如节约用水和植树。",
           "words": [
             {
               "w": "spread",
@@ -4598,7 +4598,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Loving our country makes me feel proud and full of hope.",
-          "zh": "热爱祖国让我感到无比自豪，也充满希望。",
+          "zh": "热爱祖国让我感到自豪，也充满希望。",
           "words": [
             {
               "w": "proud",
@@ -4817,19 +4817,19 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "It helps us understand our rich history and inspires us to build a stronger motherland.",
-            "zh": "它帮助我们了解自己悠久丰富的历史，并激励我们建设一个更强大的祖国。",
+            "zh": "它帮助我们了解我们丰富的历史，并激励我们建设一个更强大的祖国。",
             "pattern": "It helps us do A and inspires us to do B.",
             "note": "用两个并列动词结构展开“为什么重要”，句意饱满不单调。"
           },
           {
             "en": "First, we should study hard to gain more knowledge so that we can serve society well in the future.",
-            "zh": "首先，我们应该刻苦学习以获取更多知识，以便将来能够更好地服务社会。",
+            "zh": "首先，我们应该刻苦学习以获取更多知识，以便将来能够很好地服务社会。",
             "pattern": "First, we should do ... so that we can ...",
             "note": "so that 引导目的状语从句，清晰说明行动的目的与长远意义。"
           },
           {
             "en": "Second, we can spread traditional Chinese culture and protect the environment, such as saving water and planting trees.",
-            "zh": "其次，我们可以传播中华传统文化并保护环境，例如节约用水和植树造林。",
+            "zh": "其次，我们可以传播中华传统文化并保护环境，例如节约用水和植树。",
             "pattern": "Second, we can do A and do B, such as doing C and doing D.",
             "note": "大方向搭配具体生活细节，让论述脚踏实地。"
           },

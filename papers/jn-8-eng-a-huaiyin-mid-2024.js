@@ -75,7 +75,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "20:30 Teen Dreams — Listen to 15 teenagers from different places in Asia talking about their dreams for the future.",
-          "zh": "20:30 《青少年梦想》—— 倾听来自亚洲不同地区的 15 名青少年畅谈他们对未来的梦想。",
+          "zh": "20:30 《青少年梦想》—— 倾听来自亚洲不同地区的 15 名青少年谈论他们对未来的梦想。",
           "words": [
             {
               "w": "teenager",
@@ -103,7 +103,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "21:10 Play for Today — Today's play is about a young Chinese who doesn't know how to choose between following his heart to become a pop star and following his parents who are both doctors.",
-          "zh": "21:10 《今日剧场》—— 今天的广播剧讲述了一位中国年轻人的故事，他不知道该如何在追随内心成为流行歌星和听从同为医生的父母之间做出选择。",
+          "zh": "21:10 《今日剧场》—— 今天的广播剧讲述了一位中国年轻人的故事，他不知道该如何在追随内心成为流行歌星和追随同为医生的父母之间做出选择。",
           "words": [
             {
               "w": "choose between ... and ...",
@@ -160,7 +160,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "22:50 Sports News — Bring you news, stories and results of games from all over the world.",
-          "zh": "22:50 《体育新闻》—— 为你带来世界各地的体育新闻、故事和比赛结果。",
+          "zh": "22:50 《体育新闻》—— 为你带来世界各地的新闻、故事和比赛结果。",
           "words": [
             {
               "w": "result",
@@ -177,7 +177,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "23:00 Talk Talk — Yuko Tucker talks with three movie stars about their lives.",
-          "zh": "23:00 《侃侃而谈》—— 优子·塔克与三位电影明星畅聊他们的生活。",
+          "zh": "23:00 《侃侃而谈》—— 优子·塔克与三位电影明星谈论他们的生活。",
           "words": [
             {
               "w": "movie star",
@@ -280,7 +280,7 @@ window.JINAN_PAPERS.push({
           "score": 2,
           "points": 2,
           "stem": "Which program can help you to work out some problems?",
-          "stemZh": "哪档节目能帮助你解决一些烦恼与问题？",
+          "stemZh": "哪档节目能帮助你解决一些问题？",
           "options": [
             {
               "key": "A",
@@ -386,7 +386,7 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "维拉阿姨和她父母之间有很多矛盾。",
+            "A": "维拉阿姨和她父母之间有很多问题。",
             "B": "你可以在 22:30 到 23:00 之间收听《体育新闻》。",
             "C": "如果你想听电影明星的故事，就不得不熬夜。",
             "D": "你可以在《青少年梦想》里了解 15 个孩子如何实现梦想。"
@@ -420,7 +420,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Saving My Neighbor from a Fire",
-          "zh": "火场救邻",
+          "zh": "从火灾中救出我的邻居",
           "words": [
             {
               "w": "neighbor",
@@ -699,7 +699,7 @@ window.JINAN_PAPERS.push({
           "score": 2,
           "points": 2,
           "stem": "Why does the writer ask questions in paragraph 1?",
-          "stemZh": "作者为什么在第 1 段中连续提出几个问题？",
+          "stemZh": "作者为什么在第 1 段中提出问题？",
           "options": [
             {
               "key": "A",
@@ -719,8 +719,8 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "为了引出下文的救火故事。",
-            "B": "为了得到读者的回答。",
+            "A": "为了引出故事。",
+            "B": "为了得到答案。",
             "C": "为了给出信息。",
             "D": "为了表达情感。"
           },
@@ -928,17 +928,12 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Stella Terra: A Strong Solar-Powered Car",
-          "zh": "高效太阳能越野车 Stella Terra",
+          "zh": "Stella Terra：一辆强劲的太阳能汽车",
           "words": [
             {
               "w": "solar-powered",
               "pos": "adj.",
               "zh": "太阳能驱动的"
-            },
-            {
-              "w": "charging station",
-              "pos": "n.",
-              "zh": "充电站"
             }
           ]
         },
@@ -1043,7 +1038,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They waste far less sunlight than even the best solar panels you can buy.",
-          "zh": "相比市面上能买到的最好的太阳能板，它们浪费的阳光要少得多。",
+          "zh": "即使和你能买到的最好的太阳能板相比，它们浪费的阳光也要少得多。",
           "words": [
             {
               "w": "far less",
@@ -1111,7 +1106,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It had to drive across desert sand and up mountain roads.",
-          "zh": "它必须穿越沙漠沙地并爬上蜿蜒山路。",
+          "zh": "它必须穿越沙漠沙地并爬上山路。",
           "words": [
             {
               "w": "desert",
@@ -1277,8 +1272,8 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "展示 Stella Terra 如何储存能量。",
             "B": "告诉我们 Stella Terra 为什么跑不远。",
-            "C": "说明充电站对 Stella Terra 毫无用处。",
-            "D": "证明 Stella Terra 拥有强大的太阳能板。"
+            "C": "说明充电站对 Stella Terra 没有用。",
+            "D": "说明 Stella Terra 拥有强大的太阳能板。"
           },
           "answer": "D",
           "knowledgePoint": "段落意图 · 举例验证前文核心性能（摩洛哥 1000 公里路测印证强劲太阳能系统）",
@@ -1342,7 +1337,7 @@ window.JINAN_PAPERS.push({
           "score": 2,
           "points": 2,
           "stem": "What can be a suitable title (标题) for the text?",
-          "stemZh": "哪一项最适合作为本文标题？",
+          "stemZh": "哪一项适合作为本文的标题？",
           "options": [
             {
               "key": "A",
@@ -1401,7 +1396,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "The History of Glasses",
-          "zh": "眼镜的发展史",
+          "zh": "眼镜的历史",
           "words": [
             {
               "w": "glasses",
@@ -1430,7 +1425,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "No one knows who made the first set of glasses.",
-          "zh": "没有人知道第一副眼镜是谁发明的。",
+          "zh": "没有人知道第一副眼镜是谁制作的。",
           "words": [
             {
               "w": "set",
@@ -1566,7 +1561,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "At that time, they just tried on different pairs of glasses before they found a better one.",
-          "zh": "那时，他们只是不断试戴不同副眼镜，直到找到比较合适的一副。",
+          "zh": "那时，他们只是试戴不同的眼镜，直到找到更好的一副。",
           "words": [
             {
               "w": "try on",
@@ -1650,7 +1645,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "However, you should always take your contact lenses out at night.",
-          "zh": "不过，晚上睡觉时一定要把隐形眼镜取下来。",
+          "zh": "不过，你晚上应该总是把隐形眼镜取下来。",
           "words": [
             {
               "w": "take ... out",
@@ -1679,7 +1674,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "And some people wear glasses with no lenses at all.",
-          "zh": "有些人甚至会戴根本没有镜片的眼镜。",
+          "zh": "而且，有些人戴的眼镜根本没有镜片。",
           "words": [
             {
               "w": "lens",
@@ -1715,7 +1710,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "A short and colorful road goes through the history of eyeglasses, from their easy beginnings to their modern-day changes.",
-          "zh": "眼镜从最初简陋的起点一路走到现代的种种演变，历程虽短却丰富多彩。",
+          "zh": "眼镜从最初简单的起点一路走到现代的种种演变，历程虽短却丰富多彩。",
           "words": [
             {
               "w": "colorful",
@@ -1727,7 +1722,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Isn't it wonderful how a simple pair of glasses has helped us to see the world so clearly?",
-          "zh": "一副小小的眼镜帮助我们如此清晰地看世界，这难道不奇妙吗？",
+          "zh": "一副简单的眼镜帮助我们如此清晰地看世界，这难道不奇妙吗？",
           "words": [
             {
               "w": "simple",
@@ -2050,7 +2045,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[42|A camel's body is right for desert life.]]",
-          "zh": "骆驼的身体天生适合沙漠生活。",
+          "zh": "骆驼的身体适合沙漠生活。",
           "words": [
             {
               "w": "be right for",
@@ -2074,7 +2069,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "To fight with blowing sand, a camel's ears have fur (毛皮).",
-          "zh": "为了抵御漫天风沙，骆驼的耳朵里长着毛皮。",
+          "zh": "为了抵御被风吹来的沙子，骆驼的耳朵里长着毛皮。",
           "words": [
             {
               "w": "fight with",
@@ -2091,7 +2086,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Its eyelashes may look long, but they really protect their eyes.",
-          "zh": "它的睫毛看上去很长，但确实能很好地保护眼睛。",
+          "zh": "它的睫毛可能看上去很长，但它们确实能保护眼睛。",
           "words": [
             {
               "w": "eyelash",
@@ -2195,7 +2190,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "In this way, the camel doesn't lose as much water from sweat as a horse or a person would.",
-          "zh": "这样一来，骆驼就不会像马或人那样通过出汗流失大量水分。",
+          "zh": "这样一来，骆驼就不会像马或人那样通过出汗流失那么多水分。",
           "words": [
             {
               "w": "in this way",
@@ -2286,7 +2281,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "A",
           "text": "A camel's body is right for desert life.",
-          "zh": "骆驼的身体天生适合沙漠生活。"
+          "zh": "骆驼的身体适合沙漠生活。"
         },
         {
           "key": "B",
@@ -2564,7 +2559,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "B: [[49|How much is the ticket?]]",
-          "zh": "B：那里的电影票多少钱？",
+          "zh": "B：电影票多少钱？",
           "words": [
             {
               "w": "ticket",
@@ -2832,24 +2827,19 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Cloze · Sit With Us: A Simple App That Makes a Difference",
-          "zh": "Sit With Us：让校园午餐不再孤单的小软件",
+          "zh": "Sit With Us：一款能带来改变的简单应用程序",
           "words": [
             {
               "w": "app",
               "pos": "n.",
               "zh": "应用程序"
-            },
-            {
-              "w": "make all the difference",
-              "pos": "phr.",
-              "zh": "大不相同；起重要作用"
             }
           ]
         },
         {
           "para": 1,
           "en": "You're at your new school.",
-          "zh": "你刚来到一所新学校。",
+          "zh": "你在你的新学校里。",
           "words": []
         },
         {
@@ -2907,7 +2897,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "She knows what it feels like to be alone (独自的) at a new school.",
-          "zh": "她深知在新学校里孤身一人的滋味。",
+          "zh": "她知道在新学校里孤身一人的滋味。",
           "words": [
             {
               "w": "alone",
@@ -2972,7 +2962,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The app called Sit With Us is [[57|simple]].",
-          "zh": "这款名为《Sit With Us》的应用非常简单。",
+          "zh": "这款名为 Sit With Us 的应用程序很简单。",
           "words": [
             {
               "w": "simple",
@@ -2984,7 +2974,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "If a student is having lunch in the afternoon, he or she can make an invitation (邀请).",
-          "zh": "如果某位学生中午要吃午饭，他或她可以发出一条邀请。",
+          "zh": "如果某位学生下午要吃午饭，他或她可以发出一条邀请。",
           "words": [
             {
               "w": "invitation",
@@ -3025,7 +3015,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "This helps students to make [[59|plans]] online.",
-          "zh": "这帮助学生们在网上提前做好计划。",
+          "zh": "这帮助学生们在网上制定计划。",
           "words": [
             {
               "w": "make plans",
@@ -3059,7 +3049,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Natalie is [[61|happy]] to see that more people like her app, especially those who are having [[62|no]] friends to have lunch together with.",
-          "zh": "娜塔莉很高兴看到越来越多人喜欢她的软件，尤其是那些没有朋友一起吃午饭的人。",
+          "zh": "娜塔莉很高兴看到更多的人喜欢她的软件，尤其是那些没有朋友一起吃午饭的人。",
           "words": [
             {
               "w": "especially",
@@ -3112,7 +3102,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "In her [[64|talk]], Natalie wanted people to know that you don't have to do something [[65|big]] to change lives.",
-          "zh": "在她的演讲中，娜塔莉想让人们明白：你不必非得做什么惊天动地的大事才能改变生活。",
+          "zh": "在她的演讲中，娜塔莉想让人们明白：你不必非得做什么大事才能改变生活。",
           "words": [
             {
               "w": "talk",
@@ -3124,7 +3114,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Sometimes, a simple thing—like having a friend to enjoy lunch with—can make all the difference.",
-          "zh": "有时候，一件简单的事——比如有一位朋友一起愉快地吃午饭——就能带来天壤之别。",
+          "zh": "有时候，一件简单的事——比如有一位朋友一起愉快地吃午饭——就能带来很大的不同。",
           "words": [
             {
               "w": "make all the difference",
@@ -3782,11 +3772,6 @@ window.JINAN_PAPERS.push({
               "w": "weigh",
               "pos": "v.",
               "zh": "称重"
-            },
-            {
-              "w": "mark",
-              "pos": "v.",
-              "zh": "作记号"
             }
           ]
         },
@@ -3993,7 +3978,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They thought he would be somebody when he grew up.",
-          "zh": "他们认为他长大以后一定会成为一个了不起的人物。",
+          "zh": "他们认为他长大以后会成为一个了不起的人物。",
           "words": [
             {
               "w": "somebody",
@@ -4476,7 +4461,7 @@ window.JINAN_PAPERS.push({
           "score": 2,
           "points": 2,
           "stem": "A: Why do you like Town Cinema best?\nB: ____________________________________________.",
-          "stemZh": "A：你为什么最喜欢城市影院？\nB：______。",
+          "stemZh": "A：你为什么最喜欢城镇影院？\nB：______。",
           "visual": "eng8a_hy_mid24_q79",
           "answer": "Because it has the most comfortable seats.",
           "accept": [

@@ -1077,7 +1077,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Search our website for more information.",
-          "zh": "登录我们的网站获取更多信息。",
+          "zh": "在我们的网站上搜索更多信息。",
           "words": []
         },
         {
@@ -1360,7 +1360,7 @@ window.JINAN_PAPERS.push({
             "A": "列举解决问题的最佳方法。",
             "B": "与读者分享作者的恐惧。",
             "C": "向读者展示如何开展手术。",
-            "D": "告诉读者这项医学突破的重要性。"
+            "D": "告诉读者这项发明的重要性。"
           }
         },
         {
@@ -1443,7 +1443,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "这篇文章主要讲的是什么？",
           "optionsZh": {
             "A": "猪能产出美味的猪肉。",
-            "B": "猪有了可以提供的新价值。",
+            "B": "猪能提供新的东西。",
             "C": "主人的叔叔患有心脏病。",
             "D": "猪妈妈希望迎来光明的未来。"
           }
@@ -1453,13 +1453,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Sleeping. Eating. Sleeping.",
-          "zh": "睡了吃，吃了睡。",
+          "zh": "睡觉。吃东西。睡觉。",
           "words": []
         },
         {
           "para": 1,
           "en": "Eating again. Life in a pigpen (猪圈) is boring. Nothing ever changes.",
-          "zh": "猪圈里的生活枯燥乏味，一切从未改变。",
+          "zh": "又吃东西。猪圈里的生活很无聊。什么都不会变。",
           "words": [
             {
               "w": "boring",
@@ -1561,7 +1561,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Most heart patients have to wait years before they are able to receive a transplant. Some of them die during this long and painful process.",
-          "zh": "大多数心脏病患者必须苦等数年才能接受移植手术，其中一些人就在这漫长而痛苦的等待中离世。",
+          "zh": "大多数心脏病患者必须等上好几年才能接受移植，其中一些人就在这漫长而痛苦的过程中去世。",
           "words": [
             {
               "w": "patient",
@@ -1801,8 +1801,8 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "从文章中我们能了解到什么？",
           "optionsZh": {
-            "A": "作者以后再也不会做馅饼了。",
-            "B": "作者的妈妈一点也不喜欢那个馅饼。",
+            "A": "作者以后再也不会做派了。",
+            "B": "作者的妈妈一点也不喜欢那个派。",
             "C": "给每小步一点奖励能帮助你坚持前行。",
             "D": "急躁和攀比总能通向成功。"
           }
@@ -1953,7 +1953,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The process is important because it brings us something bigger than the result itself.",
-          "zh": "过程之所以重要，是因为它带给我们的东西比结果本身更宏大。",
+          "zh": "过程之所以重要，是因为它带给我们一些比结果本身更大的东西。",
           "words": [
             {
               "w": "result",
@@ -1965,7 +1965,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "That is, we always have new experiences during the process, <u>which</u> may help us improve our skills or form good relationships with others.",
-          "zh": "也就是说，我们在过程中总会收获新的体验，这有助于提升技能或与他人建立良好关系。",
+          "zh": "也就是说，我们在过程中总会收获新的体验，这可能帮助我们提升技能或与他人建立良好关系。",
           "words": [
             {
               "w": "relationship",
@@ -2000,7 +2000,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "But in this busy world, we see a lot of successful people are in competition.",
-          "zh": "但在繁忙的世界里，我们看到许多成功人士都在激烈竞争。",
+          "zh": "但在这个忙碌的世界里，我们看到许多成功人士都处在竞争中。",
           "words": [
             {
               "w": "competition",
@@ -2042,7 +2042,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "For some, success means being famous, while for others, it may be health or power.",
-          "zh": "对有些人来说，成功意味着成名，而对另一些人来说，它可能是健康或力量。",
+          "zh": "对有些人来说，成功意味着成名，而对另一些人来说，它可能是健康或权力。",
           "words": []
         },
         {
@@ -2072,7 +2072,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Impatience leads to unhappiness.",
-          "zh": "急躁只会带来不快。",
+          "zh": "急躁会带来不快乐。",
           "words": [
             {
               "w": "impatience",
@@ -2108,7 +2108,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Rewarding yourself for small wins can go a long way.",
-          "zh": "为小小的进步奖励自己会大有裨益。",
+          "zh": "为小小的成功奖励自己会很有帮助。",
           "words": []
         },
         {
@@ -2322,7 +2322,7 @@ window.JINAN_PAPERS.push({
             "A": "关于自然保护的想法",
             "B": "自然对世界的影响",
             "C": "哪些地方对健康很重要",
-            "D": "为什么孩子对自然的兴趣大有裨益"
+            "D": "为什么孩子对自然的兴趣是有益的"
           }
         },
         {
@@ -2474,7 +2474,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The effects (影响) of nature on our health are too many to be told.",
-          "zh": "大自然对我们健康的益处不胜枚举。",
+          "zh": "大自然对我们健康的影响多得说不完。",
           "words": [
             {
               "w": "effect",
@@ -2486,7 +2486,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The findings said that spending time in parks, forests and other green spaces as a child lowered the risk of developing a number of health problems.",
-          "zh": "研究指出，童年时期常去公园、森林等绿地活动，能降低罹患多种健康问题的风险。",
+          "zh": "研究指出，童年时期在公园、森林和其他绿地里度过时间，能降低罹患多种健康问题的风险。",
           "words": [
             {
               "w": "lower",
@@ -2583,7 +2583,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "A",
           "text": "Choose one you're interested in to visit.",
-          "zh": "选择一个你感兴趣的展览去参观。"
+          "zh": "选择一个你感兴趣的去参观。"
         },
         {
           "key": "B",
@@ -2608,7 +2608,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "F",
           "text": "Here are many ways to understand different kinds of art.",
-          "zh": "这里有许多理解不同类型艺术作品的方法。"
+          "zh": "这里有许多理解不同类型艺术的方法。"
         },
         {
           "key": "G",
@@ -2870,7 +2870,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "For some people, going to an art museum can be a fun activity.",
-          "zh": "对一些人来说，逛美术馆是件很有趣的活动。",
+          "zh": "对一些人来说，逛美术馆可以是一项有趣的活动。",
           "words": []
         },
         {
@@ -2906,7 +2906,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[42|Choose one you're interested in to visit.]]",
-          "zh": "挑一个你感兴趣的去参观。",
+          "zh": "选择一个你感兴趣的去参观。",
           "words": []
         },
         {
@@ -2936,13 +2936,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "This way, you may see something that you haven't noticed before.",
-          "zh": "通过这种方式，你可能会发现以前没注意到的细节。",
+          "zh": "通过这种方式，你可能会发现以前没注意到的东西。",
           "words": []
         },
         {
           "para": 4,
           "en": "If you want to find out more details of the artwork, a volunteer at the museum may be helpful to talk to you about it. Free brochures (手册) may also provide information.",
-          "zh": "如果你想了解更多作品细节，向馆内志愿者请教会很有帮助，免费手册也能提供信息。",
+          "zh": "如果你想了解这件作品的更多细节，博物馆的志愿者也许能给你讲讲，对你有帮助。免费手册也可能提供信息。",
           "words": [
             {
               "w": "brochure",
@@ -2990,7 +2990,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "The way artists make themselves understood through their work is the magic of art really.",
-          "zh": "艺术家通过作品让观者心领神会，这正是艺术真正的魅力所在。",
+          "zh": "艺术家通过作品让别人理解自己的方式，真的就是艺术的魔力。",
           "words": []
         }
       ]
@@ -3235,7 +3235,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "A: Amazing! Have you read \"Gazing on Mount Tai\" by Du Fu? B: Yes. [[47|It is a very great poem.]] By the way, I went to Mount Tai last summer.",
-          "zh": "A：太棒了！你读过杜甫的《望岳》吗？B：读过。那是一首非常伟大的诗。顺便说一下，我去年夏天去过泰山。",
+          "zh": "A：太棒了！你读过杜甫的《望岳》吗？B：读过。它是一首非常伟大的诗。顺便说一下，我去年夏天去过泰山。",
           "words": [
             {
               "w": "poem",
@@ -3265,7 +3265,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "A: Really? B: Yes. It is known as the first mountain in the five mountains. [[50|Have you ever been there?]] A: No, I hope to go there one day. B: I'm sure you will have great fun if you visit it.",
-          "zh": "A：真的吗？B：是的，它被誉为“五岳独尊”。你曾经去过那里吗？A：没有，我希望有朝一日能去那里。B：我相信你如果去游览一定会玩得很开心。",
+          "zh": "A：真的吗？B：是的，它被称为“五岳之首”。你曾经去过那里吗？A：没有，我希望有朝一日能去那里。B：我相信你如果去游览一定会玩得很开心。",
           "words": [
             {
               "w": "be known as",
@@ -3993,19 +3993,19 @@ window.JINAN_PAPERS.push({
           "para": 4,
           "en": "Now only the little frog was [[57|left]].",
           "zh": "现在只剩下小青蛙了。",
-          "words": [
-            {
-              "w": "think to oneself",
-              "pos": "phr.",
-              "zh": "暗自思忖"
-            }
-          ]
+          "words": []
         },
         {
           "para": 4,
           "en": "He thought to himself, \"Well, to give up is to die, so I will keep swimming.\"",
-          "zh": "他暗自心想：“好吧，放弃就是死路一条，所以我一定要继续游下去。”",
-          "words": []
+          "zh": "他暗自心想：“好吧，放弃就是死路一条，所以我要继续游下去。”",
+          "words": [
+            {
+              "w": "think to oneself",
+              "pos": "phr.",
+              "zh": "暗自思忖；心里想"
+            }
+          ]
         },
         {
           "para": 4,
@@ -4022,7 +4022,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "But he thought of his dead friend, \"To give up is to be meat for someone's table, so I'll keep jumping on until I [[59|die]]—if death is to come—but I will not [[60|stop]] trying—where there is life, there is [[61|hope]].\"",
-          "zh": "但他想起了死去的同伴：“放弃就只能沦为别人餐桌上的肉，所以我要一直挣扎到死——哪怕死神降临——我也绝不停止尝试——只要一息尚存，就有希望。”",
+          "zh": "但他想起了死去的同伴：“放弃就只能沦为别人餐桌上的肉，所以我要一直跳下去，直到死——如果死亡要来的话——但我绝不停止尝试——只要活着，就有希望。”",
           "words": []
         },
         {
@@ -4119,7 +4119,7 @@ window.JINAN_PAPERS.push({
             "core": "a book about travel and culture（关于……的书）→ about。",
             "trap": "无。"
           },
-          "stemZh": "这是一本关于旅行和文化的书。"
+          "stemZh": "这是一本______旅行与文化的书。"
         },
         {
           "id": "67",
@@ -4137,7 +4137,7 @@ window.JINAN_PAPERS.push({
             "core": "修饰动词 shows → 形容词 especial 加 -ly 变副词 especially。",
             "trap": "注意拼写双 l：especially。"
           },
-          "stemZh": "并且它尤其展现了作者对外国文化的浓厚兴趣与理解。"
+          "stemZh": "并且它______ (especial) 展现了作者对外国文化的浓厚兴趣和他的理解。"
         },
         {
           "id": "68",
@@ -4155,7 +4155,7 @@ window.JINAN_PAPERS.push({
             "core": "While + 过去进行时 + 主句过去式 felt → was reading。",
             "trap": "切勿误填一般过去时 read 或现在进行时 am reading。"
           },
-          "stemZh": "当我正在读这本书时，我感觉自己仿佛正和作者一起旅行，欣赏每个国家的美景。"
+          "stemZh": "当我______ (read) 这本书时，我感觉自己仿佛正和作者一起旅行，看着每个国家的美丽地方。"
         },
         {
           "id": "69",
@@ -4173,7 +4173,7 @@ window.JINAN_PAPERS.push({
             "core": "One of + the + 多音节最高级 + parts → the most amazing。",
             "trap": "高频失分点：千万不要漏掉最高级前面的定冠词 the！"
           },
-          "stemZh": "这本书中最令人惊叹的部分之一，是余秋雨对罗马的造访——罗马被誉为最浪漫的城市之一。"
+          "stemZh": "书中______ (amazing) 部分之一是余秋雨游览罗马，罗马被称为最浪漫的城市之一。"
         },
         {
           "id": "70",
@@ -4191,7 +4191,7 @@ window.JINAN_PAPERS.push({
             "core": "语意转折 + 空后有逗号 + 句首大写 → However。",
             "trap": "高危双坑：① But 后一般不加逗号；② 切勿忘记句首首字母大写！"
           },
-          "stemZh": "然而，这次旅行一开始并不顺利。"
+          "stemZh": "______，旅程一开始并不顺利。"
         },
         {
           "id": "71",
@@ -4209,7 +4209,7 @@ window.JINAN_PAPERS.push({
             "core": "泛指一对老夫妇 + old 元音音素 /əʊ/ 开头 → an。",
             "trap": "无。"
           },
-          "stemZh": "后来在与一对老夫妇交谈后，他得知那里的大多数人正在休长假。"
+          "stemZh": "后来与______老夫妇交谈后，他才知道那里的大多数人正在休长假。"
         },
         {
           "id": "72",
@@ -4227,7 +4227,7 @@ window.JINAN_PAPERS.push({
             "core": "介绍书本内容用一般现在时 + 主语 The book（三单）→ reminds。",
             "trap": "切勿受上段叙述旅行经历的过去时干扰而误填 reminded。"
           },
-          "stemZh": "这本书让读者联想起罗马的街道。"
+          "stemZh": "这本书______ (remind) 读者想起罗马的街头。"
         },
         {
           "id": "73",
@@ -4245,7 +4245,7 @@ window.JINAN_PAPERS.push({
             "core": "标志词 Since centuries ago → 现在完成时；主语 modern buildings 复数 → have been。",
             "trap": "注意主语 buildings 是复数，切勿写成 has been！"
           },
-          "stemZh": "几个世纪以来，现代建筑一直与古老建筑交相辉映，营造出新旧交融的风貌。"
+          "stemZh": "几个世纪以来，现代建筑______ (be) 与古老建筑在一起，形成了新旧的融合。"
         },
         {
           "id": "74",
@@ -4263,7 +4263,7 @@ window.JINAN_PAPERS.push({
             "core": "与复数名词 similarities 并列 → difference 变复数 differences。",
             "trap": "无。"
           },
-          "stemZh": "它还展现了东西方国家之间的异同，为作者的文字增添了更多美感。"
+          "stemZh": "书中还呈现了东西方国家之间的相似之处和______ (difference)，为他的文字增添了更多美感。"
         },
         {
           "id": "75",
@@ -4281,7 +4281,7 @@ window.JINAN_PAPERS.push({
             "core": "主语 the book 后的强调同位语“这本书本身” → it 变反身代词 itself。",
             "trap": "不要误写成物主代词 its。"
           },
-          "stemZh": "总而言之，这本书本身就是一种莫大的鼓舞，激励我们去探寻自己从未尝试过的事物。"
+          "stemZh": "总而言之，这本书______ (it) 就是很大的鼓舞，激励我们去寻找自己以前没做过的事。"
         }
       ],
       "translation": [
@@ -4306,7 +4306,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The book tells us about Yu's travels in over 96 famous cities. And it [[67|especially]] shows the writer's great interest and his understanding of foreign cultures.",
-          "zh": "这本书向我们讲述了余秋雨游历96座以上著名城市的经历，尤其展现了作者对异域文化的浓厚兴趣和深刻理解。",
+          "zh": "这本书向我们讲述了余秋雨游历96座以上著名城市的经历，并且它尤其展现了作者对外国文化的浓厚兴趣和他的理解。",
           "words": [
             {
               "w": "especially",
@@ -4318,7 +4318,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "While I [[68|was reading]] this book, I felt like I was traveling with the writer and seeing the beautiful places in each country.",
-          "zh": "在阅读这本书的过程中，我仿佛正与作者同行，饱览各国的优美风光。",
+          "zh": "当我正在读这本书时，我感觉自己仿佛正和作者一起旅行，看着每个国家的美丽地方。",
           "words": [
             {
               "w": "feel like",
@@ -4330,7 +4330,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "One of [[69|the most amazing]] parts of the book is Yu's visit to Rome, known as one of the most romantic (浪漫的).",
-          "zh": "书中最精彩的部分之一是余秋雨造访罗马——这座被誉为最浪漫的城市之一的地方。",
+          "zh": "书中最令人惊叹的部分之一是余秋雨游览罗马，罗马被称为最浪漫的城市之一。",
           "words": [
             {
               "w": "romantic",
@@ -4348,7 +4348,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "When Yu arrived in Rome, he found that there were almost no people.",
-          "zh": "当余秋雨抵达罗马时，发现街上几乎空无一人。",
+          "zh": "当余秋雨抵达罗马时，发现那里几乎没有人。",
           "words": []
         },
         {
@@ -4384,7 +4384,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Since centuries ago, modern buildings [[73|have been]] with ancient buildings, creating a mix of old and new.",
-          "zh": "几个世纪以来，现代建筑一直与古老建筑并存，营造出古今交融的独特景象。",
+          "zh": "几个世纪以来，现代建筑一直与古老建筑在一起，形成了新旧的融合。",
           "words": [
             {
               "w": "ancient",
@@ -4396,7 +4396,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It also shows the similarities and [[74|differences]] between Eastern and Western countries to add more beauty to his writing.",
-          "zh": "书中还呈现了东西方国家之间的异同，为文字增添了更多美感。",
+          "zh": "书中还呈现了东西方国家之间的相似之处和不同之处，为他的文字增添了更多美感。",
           "words": [
             {
               "w": "similarity",
@@ -4408,7 +4408,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "All in all, the book [[75|itself]] is a great encouragement for us to look for what we haven't done before.",
-          "zh": "总而言之，这本书本身就是莫大的鼓舞，激励我们去探寻自己未曾做过的事。",
+          "zh": "总而言之，这本书本身就是很大的鼓舞，激励我们去寻找自己以前没做过的事。",
           "words": [
             {
               "w": "encouragement",
@@ -5248,7 +5248,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "World Book and Copyright Day falls on April 23rd.",
-          "zh": "4月23日是世界读书日。",
+          "zh": "世界图书与版权日（世界读书日）在4月23日。",
           "words": [
             {
               "w": "fall on",

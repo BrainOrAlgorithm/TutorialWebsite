@@ -592,7 +592,7 @@ window.JINAN_PAPERS.push({
               "hurt its legs 弄伤了腿"
             ]
           },
-          "stemZh": "本把小狗带去了哪里？",
+          "stemZh": "本把那只狗带去了哪里？",
           "optionsZh": {
             "A": "宠物店。",
             "B": "宠物旅馆。",
@@ -749,7 +749,7 @@ window.JINAN_PAPERS.push({
               "take ... on a trip 带……去旅行"
             ]
           },
-          "stemZh": "布鲁斯想如何筹钱？",
+          "stemZh": "布鲁斯想怎样赚钱？",
           "optionsZh": {
             "A": "通过卖旧瓶子。",
             "B": "通过向老师要钱。",
@@ -829,7 +829,7 @@ window.JINAN_PAPERS.push({
               "let sb. down 让某人失望"
             ]
           },
-          "stemZh": "当布鲁斯当选为班长时，他感觉如何？",
+          "stemZh": "当布鲁斯当上班长时，他感觉如何？",
           "optionsZh": {
             "A": "他感到紧张。",
             "B": "他感到兴奋。",
@@ -1197,7 +1197,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Health Talk · Time: May 20 (3:00 PM - 5:00 PM) · Place: Community Library · Speaker: Dr. Li Hua · Topic: \"Stay Happy: Beat Stress and Worry.\" Ticket: Free · Email Health Talk @gmail.com for more information.",
-          "zh": "健康讲座——时间：5月20日（下午3:00—5:00）；地点：社区图书馆；主讲人：李华医生；主题：“保持快乐：战胜压力与焦虑。”；门票：免费；发送邮件至 Health Talk @gmail.com 获取更多信息。",
+          "zh": "健康讲座——时间：5月20日（下午3:00—5:00）；地点：社区图书馆；主讲人：李华医生；主题：“保持快乐：战胜压力与担忧。”；门票：免费；发送邮件至 Health Talk @gmail.com 获取更多信息。",
           "words": [
             {
               "w": "beat",
@@ -1456,7 +1456,7 @@ window.JINAN_PAPERS.push({
               "travel guide 旅游指南"
             ]
           },
-          "stemZh": "这篇文章最可能选自哪里？",
+          "stemZh": "这篇文章很可能选自哪里？",
           "optionsZh": {
             "A": "一本科学杂志。",
             "B": "一本故事书。",
@@ -1551,7 +1551,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The funny thing is that I have already forgotten the shows we watched, but I still remember the smell of the popcorn, the warmth of the bowl, and the joy of being with my family.",
-          "zh": "有趣的是，我早已忘了当时看过的节目，但仍记得爆米花的香气、碗的温度，以及和家人在一起的快乐。",
+          "zh": "有趣的是，我早已忘了当时看过的节目，但仍记得爆米花的香气、碗的温暖，以及和家人在一起的快乐。",
           "words": [
             {
               "w": "warmth",
@@ -1563,7 +1563,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I felt so loved, safe and happy.",
-          "zh": "我感到如此被爱、安稳而快乐。",
+          "zh": "我觉得自己是那么被爱、那么安全、那么快乐。",
           "words": []
         },
         {
@@ -1767,7 +1767,7 @@ window.JINAN_PAPERS.push({
               "lose interest in 对……失去兴趣"
             ]
           },
-          "stemZh": "如果烘焙坊减少面包品类，可能会发生什么？",
+          "stemZh": "如果烘焙坊减少面包的种类，可能会发生什么？",
           "optionsZh": {
             "A": "烘焙坊的浪费会更少。",
             "B": "顾客会失去购买兴趣。",
@@ -1858,7 +1858,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "下列哪项可以作为本文的合适标题？",
           "optionsZh": {
             "A": "如何处理未售出的面包？",
-            "B": "去哪里买更新鲜的面包？",
+            "B": "去哪里买更多新鲜的面包？",
             "C": "为什么包装面包很难卖？",
             "D": "卖好面包需要什么？"
           }
@@ -1933,7 +1933,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "\"If we start furthering discounts, we are afraid that many customers will just wait for the discounted bread\", said a bakery owner, \"This will hurt our daytime sales.\"",
-          "zh": "“如果我们扩大折扣，担心很多顾客会专等打折面包，”一位店主说，“这会影响白天的销量。”",
+          "zh": "“如果我们开始加大折扣，我们担心很多顾客会只等着买打折面包，”一位烘焙坊老板说，“这会损害我们白天的销量。”",
           "words": [
             {
               "w": "discount",
@@ -1945,7 +1945,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Can bakeries reduce the production to cut down on waste?",
-          "zh": "烘焙坊能减少产量来降低浪费吗？",
+          "zh": "烘焙坊能减少产量来减少浪费吗？",
           "words": [
             {
               "w": "cut down on",
@@ -1957,7 +1957,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "A bakery manager explained, \"A shelf full of bread catches the eye. This will make people want to buy more bread.\"",
-          "zh": "一位经理说：“摆满面包的货架很吸睛，会让人想买更多。”",
+          "zh": "一位烘焙坊经理解释说：“摆满面包的货架很吸引目光。这会让人们想买更多面包。”",
           "words": [
             {
               "w": "catch the eye",
@@ -1969,13 +1969,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Most bakeries don't want to cut back on the bread types, either.",
-          "zh": "大多数店家也不愿减少品类。",
+          "zh": "大多数烘焙坊也不想减少面包的种类。",
           "words": []
         },
         {
           "para": 3,
           "en": "\"People prefer freshness, so we need to keep introducing new types,\" said Lu Liang, a bakery owner in Shanxi Province.",
-          "zh": "“人们喜欢新鲜感，因此我们需要不断推出新品种。”山西省店主陆亮说。",
+          "zh": "“人们喜欢新鲜感，因此我们需要不断推出新品种。”山西省一位烘焙坊老板陆亮说。",
           "words": []
         },
         {
@@ -1987,7 +1987,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "According to a baking teacher, bakeries can donate it to people in need. And the expired bread can be sent to recycling companies and turned into food for animals.",
-          "zh": "一位烘焙老师表示，店家可将其捐赠给有需要的人；过期面包则可送往回收公司，制成动物饲料。",
+          "zh": "一位烘焙老师表示，烘焙坊可以把它捐赠给有需要的人；过期面包则可送往回收公司，制成动物饲料。",
           "words": [
             {
               "w": "donate",
@@ -2016,7 +2016,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "At a bakery in Shanghai, for example, there is a blind box sale from 8 p.m. to 9 p.m. every day. People can get a random type of near-expired bread at a low price.",
-          "zh": "例如上海一家店每晚8点至9点开展盲盒售卖，人们可低价买到随机品类的临期面包。",
+          "zh": "例如，上海一家烘焙坊每天晚上8点到9点有盲盒售卖。人们可以用低价买到随机种类的临期面包。",
           "words": [
             {
               "w": "random",
@@ -2028,7 +2028,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "\"It's great because it reduces food waste,\" said one customer. \"And the blind box always gives me some fun!\"",
-          "zh": "“这很棒，既减少了食物浪费，”一位顾客说，“盲盒还总能带来乐趣！”",
+          "zh": "“这很棒，因为它减少了食物浪费，”一位顾客说，“而且盲盒总能给我带来一些乐趣！”",
           "words": []
         }
       ]
@@ -2293,7 +2293,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Because of busy lifestyles and work stress, more Chinese people are now turning to AI tools like DeepSeek to talk about their problems.",
-          "zh": "由于忙碌的生活方式和工作压力，越来越多中国人开始向 DeepSeek 等 AI 工具倾诉烦恼。",
+          "zh": "由于忙碌的生活方式和工作压力，越来越多中国人现在开始向 DeepSeek 等 AI 工具诉说自己的问题。",
           "words": []
         },
         {
@@ -2311,7 +2311,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "This practice, known as \"AI therapy (疗愈),\" is becoming popular online.",
-          "zh": "这种被称为“AI 疗愈”的方式在网上走红。",
+          "zh": "这种被称为“AI 疗愈”的方式正在网上流行起来。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "But can robots really replace human therapists?",
+          "zh": "但机器人真能取代人类治疗师吗？",
           "words": [
             {
               "w": "therapist",
@@ -2321,15 +2327,9 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 1,
-          "en": "But can robots really replace human therapists?",
-          "zh": "但机器人真能取代人类治疗师吗？",
-          "words": []
-        },
-        {
           "para": 2,
           "en": "Around the world, 45 percent of people who needed mental health care in 2024 did not get it because <u>it</u> was too expensive or there weren't enough doctors, according to Huntington Psychological Services.",
-          "zh": "据亨廷顿心理服务机构统计，2024年全球45%需要心理健康服务的人因费用过高或医生不足而未能获得服务。",
+          "zh": "据亨廷顿心理服务机构称，2024年全世界需要心理健康服务的人当中，有45%没有得到这种服务，因为它太贵了，或者医生不够。",
           "words": [
             {
               "w": "mental health care",
@@ -2353,13 +2353,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "\"If people can find some support and ideas by talking to ChatGPT or chatbot, then I think that's wonderful,\" Lowd told Newsweek.",
-          "zh": "“如果人们通过和 ChatGPT 或聊天机器人交谈能获得支持与思路，我认为这很棒。”劳德告诉《新闻周刊》。",
+          "zh": "“如果人们通过和 ChatGPT 或聊天机器人交谈能获得一些支持和想法，我认为这很棒。”劳德告诉《新闻周刊》。",
           "words": []
         },
         {
           "para": 2,
           "en": "Li Yong, a doctor at the Jiangsu Province Hospital, agreed with Lowd, saying that AI meets people's basic needs for emotional support to a point.",
-          "zh": "江苏省人民医院医生李勇对此表示赞同，称 AI 在一定程度上满足了人们的基本情感支持需求。",
+          "zh": "江苏省人民医院医生李勇同意劳德的看法，说 AI 在一定程度上满足了人们对情感支持的基本需求。",
           "words": [
             {
               "w": "to a point",
@@ -2371,7 +2371,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "However, AI has its limits(限制).",
-          "zh": "然而，AI 存在局限。",
+          "zh": "然而，AI 有它的局限。",
           "words": []
         },
         {
@@ -2400,7 +2400,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "This point becomes important when dealing with a series of situations, where misunderstandings could be dangerous.",
-          "zh": "在应对复杂情况时这一点至关重要，因为误解可能非常危险。",
+          "zh": "在应对一系列情况时，这一点变得很重要，因为在这些情况里，误解可能会很危险。",
           "words": []
         },
         {
@@ -2412,7 +2412,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "AI might act like a therapist without proper training or rules. It cannot match the level of responsibility that human therapists have.",
-          "zh": "AI 可能在未经正规培训和规则约束下充当治疗师，无法承担人类治疗师的责任感。",
+          "zh": "AI 可能会在没有受过适当训练、也没有规则的情况下充当治疗师。它达不到人类治疗师所具有的责任水平。",
           "words": [
             {
               "w": "responsibility",
@@ -2454,13 +2454,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Users usually share personal details on AI platforms, yet few companies clearly state how this information is stored or used.",
-          "zh": "用户常在 AI 平台分享个人信息，但很少有公司说明这些数据如何存储和使用。",
+          "zh": "用户通常会在 AI 平台上分享个人信息，但很少有公司清楚地说明这些信息是如何被存储或使用的。",
           "words": []
         },
         {
           "para": 5,
           "en": "In 2024, a major Chinese mental health app faced criticism when users found their chats were being analyzed for advertising algorithms(算法).",
-          "zh": "2024年，中国一款主流心理健康应用因用户发现聊天记录被用于广告算法分析而遭到批评。",
+          "zh": "2024年，中国一款大型心理健康应用遭到批评，因为用户发现他们的聊天内容正被分析，用于广告算法。",
           "words": [
             {
               "w": "criticism",
@@ -2472,7 +2472,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "As AI becomes part of daily life, finding a balance between its benefits and risks is important.",
-          "zh": "随着人工智能成为日常生活的一部分，在益处与风险间寻找平衡非常重要。",
+          "zh": "随着 AI 成为日常生活的一部分，在益处与风险间寻找平衡非常重要。",
           "words": [
             {
               "w": "balance",
@@ -2513,7 +2513,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "A",
           "text": "Self-talk also helps to improve memory.",
-          "zh": "自言自语也有助于提升记忆力。"
+          "zh": "自言自语也有助于提高记忆力。"
         },
         {
           "key": "B",
@@ -2523,7 +2523,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "C",
           "text": "Improving memory is quite necessary for learning.",
-          "zh": "提升记忆力对学习很有必要。"
+          "zh": "提高记忆力对学习很有必要。"
         },
         {
           "key": "D",
@@ -2809,7 +2809,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Talking to yourself loud is like showing this quiet inner(内在的) speech. It can help us do better in different areas like school, sports and work.",
-          "zh": "大声自言自语就像把这种安静的内在言语展现出来，能让我们在学习、运动和工作等领域表现得更好。",
+          "zh": "大声自言自语就像把这种安静的内在言语展现出来，能帮助我们在学习、运动和工作等不同方面做得更好。",
           "words": [
             {
               "w": "inner",
@@ -2839,7 +2839,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[43|A study invited 72 tennis players to take part in some matches.]] Researchers put them into two groups: one group that said nothing while playing, and the other that talked to themselves while playing. They found that the self-talkers showed more confidence and played better than those in the silent group.",
-          "zh": "一项研究邀请了72名网球选手参赛，研究人员把他们分成打球时沉默和自言自语两组，发现自言自语组更自信、发挥更好。",
+          "zh": "一项研究邀请了72名网球选手参加一些比赛。研究人员把他们分成两组：一组在打球时什么也不说，另一组在打球时自言自语。他们发现，自言自语的人比沉默组的人表现得更有信心，打得也更好。",
           "words": []
         },
         {
@@ -2851,7 +2851,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "\"Talking to yourself in the third person is like giving yourself advice,\" said Jason Moser, a professor(教授) from a university. Moser uses himself in an example.",
-          "zh": "大学教授杰森·莫泽说：“用第三人称跟自己说话就像给自己提建议。”",
+          "zh": "“用第三人称跟自己说话就像给自己提建议，”一所大学的教授杰森·莫泽说。莫泽拿自己举了一个例子。",
           "words": [
             {
               "w": "professor",
@@ -2863,7 +2863,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[44|He does not like flying, but he has to fly often for his work.]] So when he is feeling nervous or afraid during a flight(航班), he talks to himself.",
-          "zh": "他以自己为例：他不喜欢乘飞机，但因工作必须经常飞。",
+          "zh": "他不喜欢坐飞机，但因工作需要不得不经常飞。所以，当他在飞行途中感到紧张或害怕时，他就跟自己说话。",
           "words": [
             {
               "w": "flight",
@@ -2875,26 +2875,26 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "\"Well, you know, Jason knows air travel is very safe. And Jason has been on thousands of flights.\" This can help us to see things in a different way, especially when we're feeling sad or angry.",
-          "zh": "所以当他在航班上紧张害怕时，就会对自己说：“杰森知道乘飞机很安全，而且杰森飞过成千上万次了。”这能帮我们换个视角看问题，尤其在伤心或生气时。",
+          "zh": "“嗯，你知道，杰森知道坐飞机出行非常安全。而且杰森已经坐过几千次飞机了。”这能帮助我们换一种方式看问题，尤其是在我们感到伤心或生气的时候。",
           "words": []
         },
         {
           "para": 5,
           "en": "[[45|Self-talk also helps to improve memory.]]",
           "zh": "自言自语也有助于提高记忆力。",
-          "words": [
-            {
-              "w": "memorize",
-              "pos": "v.",
-              "zh": "记忆；背诵"
-            }
-          ]
+          "words": []
         },
         {
           "para": 5,
           "en": "Researchers tested four different ways to memorize things—reading silently, reading aloud, listening to someone else read and listening to a recording of oneself reading.",
           "zh": "研究人员测试了四种不同的记忆方法：默读、朗读、听别人读，以及听自己朗读的录音。",
-          "words": []
+          "words": [
+            {
+              "w": "memorize",
+              "pos": "v.",
+              "zh": "记住；记忆"
+            }
+          ]
         },
         {
           "para": 5,
@@ -3692,7 +3692,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "All that month, Lia's class had been studying [[51|different]] things of symmetry.",
-          "zh": "整个月，莉娅的班级都在学习各种不同的对称事物。",
+          "zh": "那一整个月，莉娅的班级一直在学习各种不同的对称事物。",
           "words": []
         },
         {
@@ -3734,7 +3734,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Although she was amazed by what she saw, [[54|none]] of it was truly beautiful.",
-          "zh": "虽然眼前的景象令她惊叹，但没有一样称得上真正绝美。",
+          "zh": "虽然眼前的景象令她惊叹，但没有一样称得上真正美丽。",
           "words": []
         },
         {
@@ -3752,13 +3752,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Lia was sad. The cold weather would mean [[56|fewer]] things to look for.",
-          "zh": "莉娅很难过，冷天意味着可寻之物更少。",
+          "zh": "莉娅很难过，寒冷的天气意味着可以寻找的东西更少了。",
           "words": []
         },
         {
           "para": 3,
           "en": "Her task was due in just a few days. Lia began to feel [[57|worried]].",
-          "zh": "任务几天后就要交了，莉娅开始感到焦虑。",
+          "zh": "她的任务再过短短几天就要交了。莉娅开始感到担心。",
           "words": [
             {
               "w": "due",
@@ -3770,7 +3770,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"Come inside!\" her father called again.",
-          "zh": "“快进来！”爸爸又喊道。",
+          "zh": "“进来！”爸爸又喊道。",
           "words": []
         },
         {
@@ -3799,7 +3799,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Lia hurried to look through the microscope, and to her [[59|surprise]], she saw the most beautiful example of symmetry she could imagined.",
-          "zh": "她赶紧透过显微镜观察，令她惊喜的是，她看到了所能想象出的最美对称范例。",
+          "zh": "她赶紧透过显微镜观察，令她惊讶的是，她看到了所能想象出的最美对称范例。",
           "words": []
         },
         {
@@ -3871,7 +3871,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Within minutes, she put it under the microscope. She carefully [[63|placed]] another snowflake on the microscope's stage and took many wonderful pictures.",
-          "zh": "几分钟内她就把相机架在显微镜下，小心放上另一片雪花拍下许多精美照片。",
+          "zh": "几分钟内，她就把相机放到了显微镜下。她小心地把另一片雪花放在显微镜的载物台上，拍了许多精彩的照片。",
           "words": [
             {
               "w": "place",
@@ -3883,7 +3883,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Each snowflake was different, symmetrical, and [[64|amazingly]] beautiful!",
-          "zh": "每片雪花都独一无二、对称且美得令人惊叹！",
+          "zh": "每片雪花都不一样，都是对称的，而且美得令人惊叹！",
           "words": [
             {
               "w": "symmetrical",
@@ -3957,7 +3957,7 @@ window.JINAN_PAPERS.push({
               "pocket n. 口袋"
             ]
           },
-          "stemZh": "我讨厌我的眼镜，经常把它们藏在口袋里。"
+          "stemZh": "我讨厌我的眼镜，经常把它们______ (hide) 在口袋里。"
         },
         {
           "id": "67",
@@ -3980,7 +3980,7 @@ window.JINAN_PAPERS.push({
               "self-portrait n. 自画像"
             ]
           },
-          "stemZh": "美术课上，当老师让学生画自画像时，我把自己画成了不戴眼镜的样子。"
+          "stemZh": "美术课上，当老师让学生______ (draw) 自画像时，我把自己画成了不戴眼镜的样子。"
         },
         {
           "id": "68",
@@ -4003,7 +4003,7 @@ window.JINAN_PAPERS.push({
               "encourage v. 鼓励"
             ]
           },
-          "stemZh": "我最好的朋友露西鼓励我说：“你的声音就像温暖的蜂蜜！做你自己就好。”"
+          "stemZh": "我最好的朋友露西鼓励我说：“你的声音就像温暖的蜂蜜！做______ (you) 就好。”"
         },
         {
           "id": "69",
@@ -4026,7 +4026,7 @@ window.JINAN_PAPERS.push({
               "fog up 起雾"
             ]
           },
-          "stemZh": "我差点把眼镜摘下来，但我记得没有它们我看不清字。"
+          "stemZh": "我差点把眼镜摘下来，______我想起没有它们我就看不清字。"
         },
         {
           "id": "70",
@@ -4049,7 +4049,7 @@ window.JINAN_PAPERS.push({
               "stage n. 舞台"
             ]
           },
-          "stemZh": "深吸一口气后，我走上了舞台。"
+          "stemZh": "深吸______口气后，我走上了舞台。"
         },
         {
           "id": "71",
@@ -4072,7 +4072,7 @@ window.JINAN_PAPERS.push({
               "crown n. 王冠"
             ]
           },
-          "stemZh": "我成了故事里勇敢的公主，而这副眼镜在那时宛如王冠般闪耀。"
+          "stemZh": "我成了故事里那位勇敢的公主，而这副眼镜在那时像王冠一样______ (shine)。"
         },
         {
           "id": "72",
@@ -4095,7 +4095,7 @@ window.JINAN_PAPERS.push({
               "silly adj. 愚蠢的；傻气的"
             ]
           },
-          "stemZh": "比赛结束后，我问露西为什么我戴着眼镜看起来并不傻。"
+          "stemZh": "比赛结束后，我问露西为什么我______眼镜看起来并不傻。"
         },
         {
           "id": "73",
@@ -4118,7 +4118,7 @@ window.JINAN_PAPERS.push({
               "even + 比较级 甚至更……"
             ]
           },
-          "stemZh": "当你戴着它们时，我们甚至看到你变得更加自信了。"
+          "stemZh": "当你戴着它们时，我们看到你甚至变得______ (confident) 了。"
         },
         {
           "id": "74",
@@ -4141,7 +4141,7 @@ window.JINAN_PAPERS.push({
               "proudly adv. 自豪地"
             ]
           },
-          "stemZh": "“它们帮助我清晰地看世界，也让世界看到真实的我。”"
+          "stemZh": "“它们帮助我______ (clear) 看世界，也让世界看到真实的我。”"
         },
         {
           "id": "75",
@@ -4164,7 +4164,7 @@ window.JINAN_PAPERS.push({
               "self-acceptance n. 自我接纳"
             ]
           },
-          "stemZh": "这次经历教会我，真正的美源于自我接纳。"
+          "stemZh": "这次经历教会我，真正的美______ (come) 于自我接纳。"
         }
       ],
       "translation": [
@@ -4183,13 +4183,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "I hated my glasses and often [[66|hid]] them in my pocket.",
-          "zh": "我讨厌眼镜，经常把它们藏进口袋。",
+          "zh": "我讨厌我的眼镜，经常把它们藏在口袋里。",
           "words": []
         },
         {
           "para": 1,
           "en": "During art class, when the teacher asked students [[67|to draw]] self-portraits(自画像), I drew myself without glasses.",
-          "zh": "美术课老师让学生画自画像时，我把自己画成了不戴眼镜的样子。",
+          "zh": "美术课上，当老师让学生画自画像时，我把自己画成了不戴眼镜的样子。",
           "words": [
             {
               "w": "self-portrait",
@@ -4201,31 +4201,31 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "One day, the school held a storytelling competition.",
-          "zh": "一天学校举办讲故事比赛。",
+          "zh": "一天，学校举办了一场讲故事比赛。",
           "words": []
         },
         {
           "para": 2,
           "en": "I loved reading but never dared to speak in public.",
-          "zh": "我爱阅读却不敢在公众面前讲话。",
+          "zh": "我喜欢阅读，但从来不敢当众讲话。",
           "words": []
         },
         {
           "para": 2,
           "en": "My best friend Lucy encouraged me, \"Your voice is like warm honey! Just be [[68|yourself]].\"",
-          "zh": "挚友露西鼓励我说：“你的声音像温暖的蜂蜜！",
+          "zh": "我最好的朋友露西鼓励我说：“你的声音就像温暖的蜂蜜！做你自己就好。”",
           "words": []
         },
         {
           "para": 2,
           "en": "The competition day arrived.",
-          "zh": "做你自己就好。”",
+          "zh": "比赛的日子到了。",
           "words": []
         },
         {
           "para": 2,
           "en": "Standing backstage, my hands shook. Suddenly, the glasses fogged up from nervous sweat.",
-          "zh": "比赛那天，站在后台我双手发抖，紧张的汗气突然让镜片起雾。",
+          "zh": "站在后台，我的双手在发抖。突然，眼镜因为我紧张出的汗而起了雾。",
           "words": [
             {
               "w": "backstage",
@@ -4242,19 +4242,19 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I almost took them off, [[69|but]] I remembered I couldn't see the words clearly without them.",
-          "zh": "我差点摘下眼镜，但我记起没眼镜看不清字。",
+          "zh": "我差点把眼镜摘下来，但我想起没有它们我就看不清字。",
           "words": []
         },
         {
           "para": 2,
           "en": "Taking [[70|a]] deep breath, I walked onto the stage.",
-          "zh": "深吸一口气后我走上舞台。",
+          "zh": "深吸一口气后，我走上了舞台。",
           "words": []
         },
         {
           "para": 2,
           "en": "As I began reading, something magical happened. The audience disappeared. I became the brave princess in the story and this pair of glasses [[71|shone]] like a crown(王冠) at that time.",
-          "zh": "开始朗读时奇迹发生了：观众仿佛消失，我成了故事里勇敢的公主，这副眼镜宛如王冠闪耀。",
+          "zh": "当我开始朗读时，神奇的事情发生了。观众消失了。我成了故事里那位勇敢的公主，而这副眼镜在那时像王冠一样闪耀。",
           "words": [
             {
               "w": "crown",
@@ -4266,13 +4266,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "When I finished, all the people in the hall cheered for me.",
-          "zh": "讲完后全场为我欢呼。",
+          "zh": "我讲完时，大厅里所有的人都为我欢呼。",
           "words": []
         },
         {
           "para": 2,
           "en": "After the competition, I asked Lucy why I didn't look silly [[72|with]] glasses. Lucy smiled, \"Your glasses make you, YOU. When you wear them, we see you even become [[73|more confident]].\"",
-          "zh": "赛后我问露西为何我戴眼镜不显得傻，她笑着说：“眼镜成就了独一无二的你，戴上它们我们甚至看到你更自信了。”",
+          "zh": "比赛结束后，我问露西为什么我戴着眼镜看起来并不傻。露西笑着说：“你的眼镜让你成为你自己。当你戴着它们时，我们看到你甚至变得更加自信了。”",
           "words": [
             {
               "w": "confident",
@@ -4284,7 +4284,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Now I keep my glasses clean and bright. I even add cute star stickers on the frames(镜框).",
-          "zh": "如今我保持眼镜干净明亮，还在镜框贴上可爱的星星贴纸。",
+          "zh": "如今我保持眼镜干净明亮，甚至还在镜框上贴了可爱的星星贴纸。",
           "words": [
             {
               "w": "frame",
@@ -4296,7 +4296,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "When new students ask about my glasses, I say proudly, \"They help me see the world [[74|clearly]] and let the world see the real me.\"",
-          "zh": "每当新同学问起我的眼镜，我便自豪地说：“它们帮我看清世界，也让世界看见真实的我。”",
+          "zh": "当新同学问起我的眼镜时，我自豪地说：“它们帮助我清晰地看世界，也让世界看到真实的我。”",
           "words": []
         },
         {
@@ -4734,7 +4734,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "This train connects 16 cities and takes you to amazing sights.",
-          "zh": "这趟列车串联起全省16个城市，带你领略令人惊叹的风景。",
+          "zh": "这趟列车连接16个城市，带你领略令人惊叹的风景。",
           "words": [
             {
               "w": "sight",
@@ -4775,7 +4775,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "To me, \"Hospitable Shandong\" means warm smiles, generous hearts, and treating every visitor like family.",
-          "zh": "对我而言，“好客山东”意味着温暖的微笑、慷慨真诚的心灵，以及把每一位游客当作家人般款待。",
+          "zh": "对我而言，“好客山东”意味着温暖的微笑、慷慨的心灵，以及把每一位游客当作家人般款待。",
           "words": [
             {
               "w": "generous",
@@ -4998,13 +4998,13 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "First, don't miss Mount Tai, where you can climb to the top to watch a breathtaking sunrise.",
-            "zh": "首先，不要错过泰山，在那里你可以登顶观看壮美的日出。",
+            "zh": "首先，不要错过泰山，在那里你可以登顶欣赏令人叹为观止的日出。",
             "pattern": "Don't miss [Spot], where you can ...",
             "note": "推荐景点的地道高分句型，自然融入 where 定语从句。"
           },
           {
             "en": "To me, \"Hospitable Shandong\" means warm smiles, generous hearts, and treating every visitor like family.",
-            "zh": "对我来说，“好客山东”意味着温暖的微笑、真诚的心灵以及把每位游客当作家人般款待。",
+            "zh": "对我来说，“好客山东”意味着温暖的微笑、慷慨的心灵以及把每位游客当作家人般款待。",
             "pattern": "To me, \"...\" means A, B, and C.",
             "note": "诠释文化口号或精神内涵的亮眼三连排比句。"
           }

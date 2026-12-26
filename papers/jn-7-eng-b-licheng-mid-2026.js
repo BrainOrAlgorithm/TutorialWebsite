@@ -64,7 +64,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Please come and have a good time here!",
-          "zh": "欢迎来这里玩得开心！",
+          "zh": "请来这里，玩得开心！",
           "words": [
             {
               "w": "have a good time",
@@ -110,7 +110,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Attention: 1. Children under 13 must come with adults (成年人).",
-          "zh": "注意事项：1. 13 岁以下儿童必须由成年人陪同入园。",
+          "zh": "注意事项：1. 13 岁以下儿童必须和成年人一起来。",
           "words": [
             {
               "w": "attention",
@@ -127,19 +127,19 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "2. Don't swim in the river.",
-          "zh": "2. 禁止在河里游泳。",
+          "zh": "2. 不要在河里游泳。",
           "words": []
         },
         {
           "para": 3,
           "en": "3. Don't give food to animals.",
-          "zh": "3. 禁止给动物喂食。",
+          "zh": "3. 不要给动物喂食。",
           "words": []
         },
         {
           "para": 3,
           "en": "4. Don't ride a bike in the zoo.",
-          "zh": "4. 禁止在动物园内骑自行车。",
+          "zh": "4. 不要在动物园内骑自行车。",
           "words": [
             {
               "w": "ride a bike",
@@ -163,7 +163,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "How to get to the zoo: Take Bus No. 273, Bus No. 553 or Bus No. 580.",
-          "zh": "乘车路线：乘坐 273 路、553 路或 580 路公交车。",
+          "zh": "怎样去动物园：乘坐 273 路、553 路或 580 路公交车。",
           "words": [
             {
               "w": "take Bus No. ...",
@@ -502,7 +502,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "People behind all get angry, but this young man doesn't care.",
-          "zh": "后面的人都生气了，但这个年轻人根本不在乎。",
+          "zh": "后面的人都生气了，但这个年轻人并不在乎。",
           "words": [
             {
               "w": "care",
@@ -561,7 +561,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "You see, I don't wear glasses!”",
-          "zh": "你看，我根本不戴眼镜！”",
+          "zh": "你看，我不戴眼镜！”",
           "words": []
         },
         {
@@ -579,7 +579,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "“Really?” the artist slowly says, “But why can't you see these people here?",
-          "zh": "“真的吗？”画家不紧不慢地说，“那你为什么看不见这里的这些人呢？",
+          "zh": "“真的吗？”画家不紧不慢地说，“可是你为什么看不见这里的这些人呢？",
           "words": [
             {
               "w": "slowly",
@@ -591,7 +591,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "All of them are in front of you, not behind you!”",
-          "zh": "他们全都排在你前面，而不是你后面！”",
+          "zh": "他们全都在你前面，而不是在你后面！”",
           "words": []
         }
       ],
@@ -641,7 +641,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "27",
           "stem": "Why does the young man make the other people angry?",
-          "stemZh": "这个年轻人为什么让其他人很生气？",
+          "stemZh": "这个年轻人为什么让其他人生气？",
           "options": [
             {
               "key": "A",
@@ -663,7 +663,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "因为他想得到一幅画像。",
             "B": "因为他很了解瑞安先生。",
-            "C": "因为他站到了他们前面（插队）。",
+            "C": "因为他站到了他们前面。",
             "D": "因为他喜欢画画。"
           },
           "answer": "C",
@@ -683,7 +683,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "28",
           "stem": "What does the word “annoyed” in Paragraph 2 mean?",
-          "stemZh": "文中划线词“annoyed”是什么意思？（注：原卷题干印作 Paragraph 2，实际位于第 3 自然段）",
+          "stemZh": "第 2 段中的单词“annoyed”是什么意思？（注：原卷题干印作 Paragraph 2，实际位于第 3 自然段）",
           "options": [
             {
               "key": "A",
@@ -705,7 +705,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "开心的。",
             "B": "幸运的。",
-            "C": "生气的；恼火的。",
+            "C": "生气的。",
             "D": "疲惫的。"
           },
           "answer": "C",
@@ -747,8 +747,8 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "因为眼镜容易画。",
             "B": "因为年轻人喜欢眼镜。",
-            "C": "因为年轻人视力不好。",
-            "D": "因为他想提醒他要讲礼貌（遵守排队秩序）。"
+            "C": "因为这个年轻人看不清楚。",
+            "D": "因为他想告诉他要有礼貌。"
           },
           "answer": "D",
           "score": 2,
@@ -787,7 +787,7 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "聪明机智的。",
+            "A": "聪明的。",
             "B": "无聊的。",
             "C": "富有的。",
             "D": "懒惰的。"
@@ -873,7 +873,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I think loving yourself is key to our happiness.",
-          "zh": "我认为爱自己是获得幸福的关键。",
+          "zh": "我认为爱自己是我们幸福的关键。",
           "words": [
             {
               "w": "key to ...",
@@ -885,7 +885,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Taking care of ourselves gives us the energy to do what we love, like spending time with loved ones.",
-          "zh": "照顾好自己能给予我们能量去做热爱的事，比如与心爱的人共度时光。",
+          "zh": "照顾好自己能给予我们能量去做我们热爱的事，比如与心爱的人共度时光。",
           "words": [
             {
               "w": "take care of",
@@ -914,7 +914,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "For me, happiness comes from setting a goal, working hard for it, and making it.",
-          "zh": "对我来说，幸福源于设定目标、为之努力并最终实现它。",
+          "zh": "对我来说，幸福源于设定目标、为之努力并实现它。",
           "words": [
             {
               "w": "set a goal",
@@ -961,7 +961,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Sometimes, people keep wanting more and <u>overlook</u> what they have.",
-          "zh": "有时候，人们总是一味索求更多，却忽略了自己已经拥有的东西。",
+          "zh": "有时候，人们一直想要更多，却忽略了自己拥有的东西。",
           "words": [
             {
               "w": "overlook",
@@ -973,7 +973,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "However, real happiness usually comes from small and simple things.",
-          "zh": "然而，真正的幸福往往来自微小而平凡的事物。",
+          "zh": "然而，真正的幸福通常来自微小而简单的事物。",
           "words": [
             {
               "w": "simple",
@@ -985,7 +985,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "What we need to do is to enjoy these happy things. — Linda",
-          "zh": "我们需要做的就是去享受这些快乐的小事。——琳达",
+          "zh": "我们需要做的就是去享受这些快乐的事。——琳达",
           "words": []
         },
         {
@@ -1057,7 +1057,7 @@ window.JINAN_PAPERS.push({
             "A": "拥有梦想。",
             "B": "爱自己。",
             "C": "读书。",
-            "D": "努力奋斗。"
+            "D": "努力。"
           },
           "answer": "B",
           "score": 2,
@@ -1139,7 +1139,7 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "没有注意到（忽略）。",
+            "A": "没有注意到。",
             "B": "不行动。",
             "C": "不准备。",
             "D": "不完成。"
@@ -1225,7 +1225,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "在一封信里。",
             "B": "在一则广告里。",
-            "C": "在一篇网络帖子/留言贴里。",
+            "C": "在一篇帖子里。",
             "D": "在一本故事书里。"
           },
           "answer": "C",
@@ -1294,7 +1294,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Cars drive anywhere they want. Bikes go fast on sidewalks.",
-          "zh": "汽车随心所欲地到处乱开，自行车在人行道上飞驰。",
+          "zh": "汽车想开到哪里就开到哪里，自行车在人行道上飞驰。",
           "words": [
             {
               "w": "sidewalk",
@@ -1412,7 +1412,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Crosswalks are safe places for people to walk across the street. Drivers know to look for walkers there.",
-          "zh": "斑马线是人们过马路的安全通道，司机知道要在那里留意行人。",
+          "zh": "斑马线是供人们过马路的安全的地方，司机知道要在那里留意行人。",
           "words": [
             {
               "w": "crosswalk",
@@ -1471,7 +1471,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "So, next time you wait for a green light, remember it's not just a sign or a color. It's a promise we all make to look after each other.",
-          "zh": "所以，下次当你等待绿灯时，请记住它不仅仅是一个标志或一种颜色，而是我们大家共同许下的彼此守护的承诺。",
+          "zh": "所以，下次当你等待绿灯时，请记住它不仅仅是一个标志或一种颜色，而是我们大家共同许下的互相照顾的承诺。",
           "words": [
             {
               "w": "promise",
@@ -1488,7 +1488,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "By following the rules together, we make dangerous roads safe for everyone's trip.",
-          "zh": "通过共同遵守规则，我们让危险的道路变成人人平安的旅途。",
+          "zh": "通过共同遵守规则，我们让危险的道路变得安全，让每个人都能安全出行。",
           "words": []
         }
       ],
@@ -1496,7 +1496,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "36",
           "stem": "How does the writer start the text?",
-          "stemZh": "作者是如何开启这篇文章的？",
+          "stemZh": "作者是如何开始这篇文章的？",
           "options": [
             {
               "key": "A",
@@ -1740,31 +1740,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "They are quiet animals."
+          "text": "They are quiet animals.",
+          "zh": "它们是安静的动物。"
         },
         {
           "key": "B",
-          "text": "Cows are very useful to us."
+          "text": "Cows are very useful to us.",
+          "zh": "奶牛对我们非常有用。"
         },
         {
           "key": "C",
-          "text": "It makes us strong and healthy."
+          "text": "It makes us strong and healthy.",
+          "zh": "它让我们强壮又健康。"
         },
         {
           "key": "D",
-          "text": "Their soft fur can keep them warm."
+          "text": "Their soft fur can keep them warm.",
+          "zh": "它们柔软的皮毛能让它们保持温暖。"
         },
         {
           "key": "E",
-          "text": "It sounds like they are talking to us."
+          "text": "It sounds like they are talking to us.",
+          "zh": "听起来就像它们在跟我们说话一样。"
         },
         {
           "key": "F",
-          "text": "They have two big eyes and two ears."
+          "text": "They have two big eyes and two ears.",
+          "zh": "它们有两只大眼睛和两只耳朵。"
         },
         {
           "key": "G",
-          "text": "They can carry heavy things with trunks."
+          "text": "They can carry heavy things with trunks.",
+          "zh": "它们能用长鼻子搬重的东西。"
         }
       ],
       "translation": [
@@ -1783,7 +1790,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "They are very big and have a strong body. Cows usually have four legs and a long tail.",
-          "zh": "它们体型高大，身体强壮，通常有四条腿和一条长尾巴。",
+          "zh": "它们体型很大，身体强壮，通常有四条腿和一条长尾巴。",
           "words": [
             {
               "w": "tail",
@@ -1795,7 +1802,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Most cows have a special colour. I like black and white or just brown.",
-          "zh": "大多数奶牛都有独特的花色，我喜欢黑白相间或者纯棕色的。",
+          "zh": "大多数奶牛都有特别的颜色，我喜欢黑白相间的或者只是棕色的。",
           "words": [
             {
               "w": "special",
@@ -1861,7 +1868,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "From milk, we can also make other things like cheese. Cheese is also delicious.",
-          "zh": "用牛奶我们还可以制作奶酪等其他食品，奶酪也非常美味。",
+          "zh": "用牛奶我们还可以制作奶酪之类的其他东西，奶酪也很美味。",
           "words": [
             {
               "w": "cheese",
@@ -1873,7 +1880,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Some people also use cows to help them work on the farm. Cows can pull the carts on the farm.",
-          "zh": "有些人还用牛帮着在农场干活，牛可以在农场上拉车。",
+          "zh": "有些人还用奶牛帮他们在农场干活，奶牛可以在农场上拉车。",
           "words": [
             {
               "w": "pull",
@@ -1890,7 +1897,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[44|They are quiet animals.]] They just like to live quietly. They won't hurt people.",
-          "zh": "它们是安静温顺的动物，只喜欢静静地生活，不会伤害人类。",
+          "zh": "它们是安静的动物，只喜欢静静地生活，不会伤害人类。",
           "words": [
             {
               "w": "hurt",
@@ -1902,7 +1909,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "When cows are happy, they may even make a “moo” sound. [[45|It sounds like they are talking to us.]]",
-          "zh": "当奶牛开心的时候，它们甚至会发出“哞”的叫声，听起来就像在跟我们说话一样。",
+          "zh": "当奶牛开心的时候，它们甚至可能会发出“哞”的叫声，听起来就像它们在跟我们说话一样。",
           "words": [
             {
               "w": "sound like",
@@ -1914,7 +1921,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "On many farms, you can see cows standing or lying down, enjoying their life.",
-          "zh": "在许多农场上，你可以看到奶牛站着或躺着，惬意地享受生活。",
+          "zh": "在许多农场上，你可以看到奶牛站着或躺着，享受着生活。",
           "words": [
             {
               "w": "lie down",
@@ -1938,7 +1945,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "We should take good care of cows because they are our good friends and give us so much.",
-          "zh": "我们应该好好爱护奶牛，因为它们是我们的好朋友，给予了我们这么多。",
+          "zh": "我们应该好好照顾奶牛，因为它们是我们的好朋友，给予了我们这么多。",
           "words": [
             {
               "w": "take good care of",
@@ -2088,7 +2095,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Mary: Hi, Jack. The weekend is coming. Is there anything you want to do? Jack: I have no idea. What about you?",
-          "zh": "玛丽：嗨，杰克。周末快到了，你有什么想做的事吗？杰克：我还没想好。你呢？",
+          "zh": "玛丽：嗨，杰克。周末快到了，你有什么想做的事吗？杰克：我不知道。你呢？",
           "words": [
             {
               "w": "have no idea",
@@ -2100,7 +2107,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Mary: I'm going to the zoo with my brother. [[47|Would you like to go with us?]]",
-          "zh": "玛丽：我打算和我弟弟一起去动物园。你愿意和我们一起去吗？",
+          "zh": "玛丽：我打算和我兄弟一起去动物园。你愿意和我们一起去吗？",
           "words": [
             {
               "w": "Would you like to ...?",
@@ -2136,7 +2143,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Jack: I agree. Let's bring some snacks and drinks! Mary: [[50|That's a good idea!]] But we can't feed animals. We must follow the rules. Jack: Oh, I see. See you then.",
-          "zh": "杰克：我同意。我们带些零食和饮料吧！玛丽：好主意！但我们不能给动物喂食，必须遵守规则。杰克：哦，我明白了。到时候见。",
+          "zh": "杰克：我同意。我们带些零食和饮料吧！玛丽：那是个好主意！但我们不能给动物喂食，必须遵守规则。杰克：哦，我明白了。到时候见。",
           "words": [
             {
               "w": "snack",
@@ -2180,7 +2187,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "这是我来这里的第一天。",
-            "B": "我就是杰克（电话用语）。",
+            "B": "我就是杰克。",
             "C": "我想和约翰说话。",
             "D": "那是另一条规则。"
           },
@@ -2420,7 +2427,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I have a red face and green leaves. I'm a kind of sweet [[52|fruit]].",
-          "zh": "我有着红彤彤的脸蛋和绿油油的叶子，我是一种甜甜的水果。",
+          "zh": "我有红色的脸和绿色的叶子，我是一种甜甜的水果。",
           "words": [
             {
               "w": "leaf",
@@ -2466,7 +2473,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I am rounder than a pear. But a banana is longer than me.",
-          "zh": "我比梨更圆，而香蕉比我更长。",
+          "zh": "我比梨更圆，但是香蕉比我更长。",
           "words": [
             {
               "w": "round",
@@ -2508,11 +2515,6 @@ window.JINAN_PAPERS.push({
               "w": "all kinds of",
               "pos": "phr.",
               "zh": "各种各样的"
-            },
-            {
-              "w": "can",
-              "pos": "n.",
-              "zh": "罐头；金属罐"
             }
           ]
         },
@@ -2525,6 +2527,11 @@ window.JINAN_PAPERS.push({
               "w": "sell ... to ...",
               "pos": "phr.",
               "zh": "把……卖给/销往……"
+            },
+            {
+              "w": "can",
+              "pos": "n.",
+              "zh": "罐子；罐头"
             }
           ]
         },
@@ -2560,7 +2567,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "I have many vitamins (维生素) inside. They are [[62|good]] for you.",
-          "zh": "我里面含有丰富的维生素，它们对你有好处。",
+          "zh": "我里面含有很多维生素，它们对你有好处。",
           "words": [
             {
               "w": "vitamin",
@@ -2601,7 +2608,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "If you want to make me better, you must [[65|look after]] me well.",
-          "zh": "如果你想让我长得更好，你必须好好照料我。",
+          "zh": "如果你想让我变得更好，你必须好好照料我。",
           "words": [
             {
               "w": "look after",
@@ -2613,7 +2620,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Thank you for your love. I hope we can be friends forever!",
-          "zh": "感谢你的喜爱，希望我们永远都是好朋友！",
+          "zh": "感谢你的喜爱，我希望我们能永远做朋友！",
           "words": [
             {
               "w": "forever",
@@ -2656,6 +2663,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "who pron. 谁"
             ]
+          },
+          "optionsZh": {
+            "A": "什么时候",
+            "B": "哪里",
+            "C": "谁",
+            "D": "怎样"
           }
         },
         {
@@ -2692,6 +2705,12 @@ window.JINAN_PAPERS.push({
               "vegetable n. 蔬菜",
               "seafood n. 海鲜"
             ]
+          },
+          "optionsZh": {
+            "A": "蔬菜",
+            "B": "水果",
+            "C": "海鲜",
+            "D": "沙拉"
           }
         },
         {
@@ -2728,6 +2747,12 @@ window.JINAN_PAPERS.push({
               "serve v. 端上；服务",
               "improve v. 改善；提高"
             ]
+          },
+          "optionsZh": {
+            "A": "生长",
+            "B": "服务；端上（饭菜）",
+            "C": "改善；提高",
+            "D": "离开"
           }
         },
         {
@@ -2762,6 +2787,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "cousin n. 表亲；堂亲"
             ]
+          },
+          "optionsZh": {
+            "A": "一",
+            "B": "二；两",
+            "C": "三",
+            "D": "四"
           }
         },
         {
@@ -2798,6 +2829,12 @@ window.JINAN_PAPERS.push({
               "potato n. 土豆",
               "tomato n. 西红柿"
             ]
+          },
+          "optionsZh": {
+            "A": "土豆",
+            "B": "西红柿",
+            "C": "梨",
+            "D": "橙子"
           }
         },
         {
@@ -2833,6 +2870,12 @@ window.JINAN_PAPERS.push({
               "delicious adj. 美味的",
               "all over the world 全世界"
             ]
+          },
+          "optionsZh": {
+            "A": "所以",
+            "B": "因为",
+            "C": "如果",
+            "D": "但是"
           }
         },
         {
@@ -2868,6 +2911,12 @@ window.JINAN_PAPERS.push({
               "wash v. 清洗",
               "lend v. 借给"
             ]
+          },
+          "optionsZh": {
+            "A": "借出",
+            "B": "洗",
+            "C": "猜",
+            "D": "建造"
           }
         },
         {
@@ -2903,6 +2952,12 @@ window.JINAN_PAPERS.push({
               "cook v. 烹饪；做饭",
               "all kinds of 各种各样的"
             ]
+          },
+          "optionsZh": {
+            "A": "加入",
+            "B": "烹饪",
+            "C": "使惊讶",
+            "D": "节省；拯救"
           }
         },
         {
@@ -2937,6 +2992,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "sell ... to ... 把……销往/卖给……"
             ]
+          },
+          "optionsZh": {
+            "A": "在……里",
+            "B": "到；给",
+            "C": "为了",
+            "D": "从"
           }
         },
         {
@@ -2971,6 +3032,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "everywhere adv. 到处；处处"
             ]
+          },
+          "optionsZh": {
+            "A": "拿走；带走",
+            "B": "知道；认识",
+            "C": "买",
+            "D": "卖"
           }
         },
         {
@@ -3006,6 +3073,12 @@ window.JINAN_PAPERS.push({
               "become healthy 变得健康",
               "modern adj. 现代的"
             ]
+          },
+          "optionsZh": {
+            "A": "现代的",
+            "B": "健康的",
+            "C": "空闲的；免费的",
+            "D": "滑稽的"
           }
         },
         {
@@ -3041,6 +3114,12 @@ window.JINAN_PAPERS.push({
               "be good for 对……有益",
               "vitamin n. 维生素"
             ]
+          },
+          "optionsZh": {
+            "A": "好的",
+            "B": "坏的",
+            "C": "差的；贫穷的",
+            "D": "友好的；善良的"
           }
         },
         {
@@ -3075,6 +3154,12 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "forget to do sth. 忘记做某事"
             ]
+          },
+          "optionsZh": {
+            "A": "她（宾格）",
+            "B": "它",
+            "C": "我（宾格）",
+            "D": "他（宾格）"
           }
         },
         {
@@ -3110,6 +3195,12 @@ window.JINAN_PAPERS.push({
               "need one's help 需要某人的帮助",
               "progress n. 进步"
             ]
+          },
+          "optionsZh": {
+            "A": "帮助",
+            "B": "把戏；花招",
+            "C": "感谢",
+            "D": "进步"
           }
         },
         {
@@ -3146,6 +3237,12 @@ window.JINAN_PAPERS.push({
               "look for 寻找",
               "look up 查阅；抬头看"
             ]
+          },
+          "optionsZh": {
+            "A": "寻找",
+            "B": "看",
+            "C": "查阅；抬头看",
+            "D": "照顾；照料"
           }
         }
       ],
@@ -3175,7 +3272,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "66. The cat is [[66|playful]] when it sees a ball.",
-          "zh": "66. 这只猫一看到球就很爱玩（顽皮）。",
+          "zh": "66. 这只猫看到球时很爱玩。",
           "words": [
             {
               "w": "playful",
@@ -3312,7 +3409,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "77. It is exciting [[77|to see]] so many flowers in Baihua Park in spring.",
-          "zh": "77. 春天在百花公园看到这么多鲜花真令人兴奋。",
+          "zh": "77. 春天在百花公园看到这么多花真令人兴奋。",
           "words": [
             {
               "w": "Baihua Park",
@@ -3377,7 +3474,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "playful adj. 爱嬉戏的；爱玩的"
             ]
-          }
+          },
+          "stemZh": "这只猫看到球时很______ (play)。"
         },
         {
           "id": "67",
@@ -3396,7 +3494,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "in the corner of 在……角落里"
             ]
-          }
+          },
+          "stemZh": "我们教室的角落里有______课桌。"
         },
         {
           "id": "68",
@@ -3416,7 +3515,8 @@ window.JINAN_PAPERS.push({
               "really adv. 真正地；确实",
               "join the English club 加入英语社团"
             ]
-          }
+          },
+          "stemZh": "你______ (real) 想和我一起加入英语社团吗？"
         },
         {
           "id": "69",
@@ -3435,7 +3535,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "focus on 专注于；集中精力于"
             ]
-          }
+          },
+          "stemZh": "你需要每天专心______听英语新闻。"
         },
         {
           "id": "70",
@@ -3456,7 +3557,8 @@ window.JINAN_PAPERS.push({
               "be afraid of 害怕",
               "run away 逃跑"
             ]
-          }
+          },
+          "stemZh": "有些______ (wolf) 害怕人类，会迅速逃跑。"
         },
         {
           "id": "71",
@@ -3475,7 +3577,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "encourage sb. to do sth. 鼓励某人做某事"
             ]
-          }
+          },
+          "stemZh": "我们的老师鼓励我们在课堂上______ (speak) 英语。"
         },
         {
           "id": "72",
@@ -3494,7 +3597,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "hers pron. 她的（名词性物主代词）"
             ]
-          }
+          },
+          "stemZh": "我的铅笔盒是蓝色的，______ (she) 是粉色的。"
         },
         {
           "id": "73",
@@ -3514,7 +3618,8 @@ window.JINAN_PAPERS.push({
               "dangerous adj. 危险的",
               "danger n. 危险"
             ]
-          }
+          },
+          "stemZh": "在河边玩耍是很______ (danger) 的。"
         },
         {
           "id": "74",
@@ -3533,7 +3638,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "bean n. 豆；菜豆"
             ]
-          }
+          },
+          "stemZh": "我奶奶经常在她的小菜园里种一些______ (bean)。"
         },
         {
           "id": "75",
@@ -3554,7 +3660,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "take ... with sb. 随身携带……"
             ]
-          }
+          },
+          "stemZh": "我们总是随身带伞，______这里夏天经常下雨。"
         },
         {
           "id": "76",
@@ -3573,7 +3680,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "carry v. 提；扛；携带（三单 carries）"
             ]
-          }
+          },
+          "stemZh": "我爸爸每天早晨经常______ (carry) 一个沉重的包去上班。"
         },
         {
           "id": "77",
@@ -3593,7 +3701,8 @@ window.JINAN_PAPERS.push({
               "exciting adj. 令人激动的",
               "in spring 在春天"
             ]
-          }
+          },
+          "stemZh": "春天在百花公园______ (see) 这么多花真令人兴奋。"
         },
         {
           "id": "78",
@@ -3613,7 +3722,8 @@ window.JINAN_PAPERS.push({
               "advice n. 建议（不可数）",
               "be helpful for 对……有帮助"
             ]
-          }
+          },
+          "stemZh": "我老师的建议______ (be) 对我的英语学习很有帮助。"
         },
         {
           "id": "79",
@@ -3633,7 +3743,8 @@ window.JINAN_PAPERS.push({
               "good luck 好运",
               "bring ... to ... 把……带给……"
             ]
-          }
+          },
+          "stemZh": "中国人相信红色的物品能给我们带来好______ (lucky)。"
         },
         {
           "id": "80",
@@ -3653,7 +3764,8 @@ window.JINAN_PAPERS.push({
               "the first ... to do sth. 第一个做某事的……",
               "arrive at 到达（小地点）"
             ]
-          }
+          },
+          "stemZh": "她每天都是______ (one) 个到达学校的学生。"
         }
       ],
       "handout": {
@@ -4212,7 +4324,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Health is very important to us. To keep fit, I have healthy habits in daily life.",
-          "zh": "健康对我们非常重要。为了保持健康，我在日常生活中养成了健康的习惯。",
+          "zh": "健康对我们非常重要。为了保持健康，我在日常生活中有健康的习惯。",
           "words": [
             {
               "w": "keep fit",
@@ -4229,7 +4341,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "First, I eat well. I eat fresh vegetables and fruit every day, drink water instead of sweet drinks, and hardly ever eat junk food.",
-          "zh": "首先，我饮食健康。我每天吃新鲜蔬菜和水果，喝水代替甜饮料，几乎从不吃垃圾食品。",
+          "zh": "首先，我吃得好。我每天吃新鲜蔬菜和水果，喝水代替甜饮料，几乎从不吃垃圾食品。",
           "words": [
             {
               "w": "instead of",

@@ -43,19 +43,8 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Giant Panda Family Returning to China",
-          "zh": "旅美大熊猫一家归国档案",
-          "words": [
-            {
-              "w": "habitat",
-              "pos": "n.",
-              "zh": "栖息地"
-            },
-            {
-              "w": "miracle",
-              "pos": "n.",
-              "zh": "奇迹"
-            }
-          ]
+          "zh": "大熊猫一家返回中国",
+          "words": []
         },
         {
           "para": 1,
@@ -335,7 +324,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "小奇迹为什么喜欢它的名字？",
           "optionsZh": {
-            "A": "它既好听又有意义。",
+            "A": "它很好，也很有意义。",
             "B": "奇迹是最小的孩子。",
             "C": "它的意思是“小宝贝”。",
             "D": "它在网上获得了最多投票。"
@@ -379,7 +368,7 @@ window.JINAN_PAPERS.push({
             "A": "小奇迹可能在2024年到达中国。",
             "B": "这对熊猫父母有两个宝宝。",
             "C": "添添热爱环游世界。",
-            "D": "小奇迹是（文中介绍的）唯一熊猫宝宝。"
+            "D": "小奇迹是唯一的熊猫宝宝。"
           }
         },
         {
@@ -532,7 +521,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "\"Maybe I can't reach the ocean,\" she said sadly to herself.",
-          "zh": "“也许我永远到不了大海了，”她伤心地自言自语。",
+          "zh": "“也许我到不了大海，”她伤心地自言自语。",
           "words": [
             {
               "w": "say to oneself",
@@ -657,7 +646,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "\"And whether you're a river or vapor, your nature never changes.\"",
-          "zh": "“而且无论你是河流还是水蒸气，你的本质从未改变。”",
+          "zh": "“而且无论你是河流还是水蒸气，你的本质永远不会改变。”",
           "words": [
             {
               "w": "whether... or...",
@@ -686,7 +675,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It carried her to the next stage of her life.",
-          "zh": "微风带着她进入了人生的下一个阶段。",
+          "zh": "微风带着她进入了她生命的下一个阶段。",
           "words": [
             {
               "w": "stage",
@@ -715,7 +704,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "If you want to go through difficulties in your life to head for success, you should also change the way you are.",
-          "zh": "如果你想克服人生中的困难迈向成功，你也应该改变自己固有的方式。",
+          "zh": "如果你想闯过人生中的困难，走向成功，你也应该改变自己现在的样子。",
           "words": [
             {
               "w": "head for",
@@ -928,7 +917,7 @@ window.JINAN_PAPERS.push({
             "A": "放弃你所拥有的。",
             "B": "如何穿越沙漠。",
             "C": "小溪与沙漠。",
-            "D": "改变带来成功。"
+            "D": "改变意味着成功。"
           }
         }
       ]
@@ -957,18 +946,13 @@ window.JINAN_PAPERS.push({
               "w": "screen time",
               "pos": "phr.",
               "zh": "屏幕使用时间"
-            },
-            {
-              "w": "harmful",
-              "pos": "adj.",
-              "zh": "有害的"
             }
           ]
         },
         {
           "para": 1,
           "en": "It might be fun to use your smartphone, but be careful.",
-          "zh": "使用智能手机可能很有趣，但一定要小心。",
+          "zh": "使用智能手机可能很有趣，但要小心。",
           "words": [
             {
               "w": "smartphone",
@@ -1115,7 +1099,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Third, using screens too much will affect your sleep.",
-          "zh": "第三，过度使用屏幕还会影响你的睡眠。",
+          "zh": "第三，过度使用屏幕会影响你的睡眠。",
           "words": []
         },
         {
@@ -1228,7 +1212,7 @@ window.JINAN_PAPERS.push({
             "A": "眼疲劳。",
             "B": "头痛。",
             "C": "眼睛干涩。",
-            "D": "眼睛清澈明亮。"
+            "D": "清澈的眼睛。"
           }
         },
         {
@@ -1421,11 +1405,6 @@ window.JINAN_PAPERS.push({
               "w": "Braille",
               "pos": "n.",
               "zh": "盲文"
-            },
-            {
-              "w": "blind",
-              "pos": "adj.",
-              "zh": "失明的"
             }
           ]
         },
@@ -1450,6 +1429,11 @@ window.JINAN_PAPERS.push({
               "w": "be open to",
               "pos": "phr.",
               "zh": "向……开放"
+            },
+            {
+              "w": "blind",
+              "pos": "adj.",
+              "zh": "失明的；盲的"
             }
           ]
         },
@@ -1495,7 +1479,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Whenever the borrower finishes reading, he or she needs to put the books back into the bag, turn the address card around and put it into a postbox so that the books can be returned to the library.",
-          "zh": "每当借阅者读完书时，他或她只需把书放回袋子里，把地址卡片翻转过来，再投入邮筒，这样书就能寄回图书馆了。",
+          "zh": "每当借阅者读完书时，他或她需要把书放回袋子里，把地址卡片翻转过来，再投入邮筒，这样书就能寄回图书馆了。",
           "words": [
             {
               "w": "turn... around",
@@ -1512,7 +1496,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It is quite convenient (方便的) for blind people to borrow and return books.",
-          "zh": "这对盲人借书和还书来说非常方便。",
+          "zh": "这对盲人借书和还书来说相当方便。",
           "words": [
             {
               "w": "convenient",
@@ -1542,7 +1526,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "At the door, one can borrow earphones (耳机) to listen to recorded voices of guides who will take the listener all the way, from the historical wonders of ancient China to the history of Traditional Chinese Medicine, and ancient technological achievements.",
-          "zh": "在门口，人们可以借用耳机，收听讲解员录制的语音导览，一路领略从中国古代历史奇观到中医药历史以及古代科技成就的精彩内容。",
+          "zh": "在门口，人们可以借用耳机，收听讲解员的录音，讲解员会一路带着听的人，从古代中国的历史奇观，到中医药的历史，再到古代的科技成就。",
           "words": [
             {
               "w": "earphone",
@@ -1684,7 +1668,7 @@ window.JINAN_PAPERS.push({
               "postbox n. 邮筒"
             ]
           },
-          "stemZh": "借阅者读完书后需要做什么？\n①找出这些书。 ②把卡片（和书袋）投入邮筒。 ③把地址卡片翻过来。 ④把书放回袋子里。 ⑤等待邮递员取袋。 ⑥填写借阅者地址。",
+          "stemZh": "借阅者读完书后需要做什么？\n①找出这些书。 ②把卡片投入邮筒。 ③把地址卡片翻过来。 ④把书放回袋子里。 ⑤等待邮递员取袋。 ⑥填写借阅者地址。",
           "optionsZh": {
             "A": "①②③",
             "B": "④③②",
@@ -1814,7 +1798,7 @@ window.JINAN_PAPERS.push({
             "A": "待在“体验黑暗”室里很轻松。",
             "B": "黑暗中的旅程令人兴奋。",
             "C": "在“体验黑暗”室里要花一小时。",
-            "D": "失明的体验非常艰难。"
+            "D": "失明的体验是艰难的。"
           }
         }
       ]
@@ -1844,11 +1828,6 @@ window.JINAN_PAPERS.push({
               "w": "oracle bone inscription",
               "pos": "phr.",
               "zh": "甲骨文"
-            },
-            {
-              "w": "dynasty",
-              "pos": "n.",
-              "zh": "朝代"
             }
           ]
         },
@@ -1897,6 +1876,11 @@ window.JINAN_PAPERS.push({
               "w": "fortune teller",
               "pos": "phr.",
               "zh": "占卜师"
+            },
+            {
+              "w": "dynasty",
+              "pos": "n.",
+              "zh": "朝代"
             }
           ]
         },
@@ -1927,7 +1911,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The fortune teller would write the question on an oracle bone, heat it up, and then read the cracks (裂纹) in it to find an answer.",
-          "zh": "占卜师会把问题刻在甲骨上，用火烘烤，然后通过解读上面的裂纹来寻找答案。",
+          "zh": "占卜师会把问题写在甲骨上，把它加热，然后通过解读上面的裂纹来寻找答案。",
           "words": [
             {
               "w": "heat up",
@@ -1980,7 +1964,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "What's more, the oracle bones are key to understanding the growth and development of the written form of the Chinese language.",
-          "zh": "此外，甲骨文是理解汉语书面形式成长与发展的关键。",
+          "zh": "此外，这些甲骨是理解汉语书面形式成长与发展的关键。",
           "words": [
             {
               "w": "what's more",
@@ -1997,7 +1981,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[44|Many of the characters we use today are similar to those used 3,000 years ago.]]",
-          "zh": "我们今天使用的许多汉字都与三千年前使用的汉字十分相似。",
+          "zh": "我们今天使用的许多汉字都与三千年前使用的汉字相似。",
           "words": [
             {
               "w": "character",
@@ -2106,7 +2090,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "E",
           "text": "Many of the characters we use today are similar to those used 3,000 years ago.",
-          "zh": "我们今天使用的许多汉字都与三千年前使用的汉字十分相似。"
+          "zh": "我们今天使用的许多汉字都与三千年前使用的汉字相似。"
         },
         {
           "key": "F",
@@ -2116,7 +2100,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "G",
           "text": "The oracle bones tell us the history of Chinese characters.",
-          "zh": "甲骨文向我们讲述了汉字的历史。"
+          "zh": "这些甲骨向我们讲述了汉字的历史。"
         }
       ],
       "questions": [
@@ -2228,14 +2212,8 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Talking About Favorite Books",
-          "zh": "畅谈喜爱的书籍",
-          "words": [
-            {
-              "w": "classical novel",
-              "pos": "phr.",
-              "zh": "古典小说"
-            }
-          ]
+          "zh": "谈论最喜爱的书",
+          "words": []
         },
         {
           "para": 1,
@@ -2587,11 +2565,6 @@ window.JINAN_PAPERS.push({
               "w": "value",
               "pos": "n.",
               "zh": "价值"
-            },
-            {
-              "w": "hesitation",
-              "pos": "n.",
-              "zh": "犹豫"
             }
           ]
         },
@@ -3249,7 +3222,7 @@ window.JINAN_PAPERS.push({
           },
           "optionsZh": {
             "A": "问题",
-            "B": "方式；方法（No way 绝不可能）",
+            "B": "方式；方法",
             "C": "怀疑",
             "D": "借口"
           }
@@ -3368,7 +3341,7 @@ window.JINAN_PAPERS.push({
             ]
           },
           "optionsZh": {
-            "A": "没有（without hesitation 毫不犹豫）",
+            "A": "没有；不",
             "B": "通过",
             "C": "为了",
             "D": "在……上"
@@ -3520,18 +3493,7 @@ window.JINAN_PAPERS.push({
           "heading": true,
           "en": "A White Cloud and the Sky",
           "zh": "一朵白云与天空",
-          "words": [
-            {
-              "w": "comfort",
-              "pos": "v.",
-              "zh": "安慰"
-            },
-            {
-              "w": "relief",
-              "pos": "n.",
-              "zh": "宽慰；安心"
-            }
-          ]
+          "words": []
         },
         {
           "para": 1,
@@ -4533,7 +4495,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "First, communicate openly with our parents and listen patiently.",
-          "zh": "首先，与父母坦诚交流，并耐心倾听他们的心声。",
+          "zh": "首先，与父母坦诚交流，并耐心倾听。",
           "words": [
             {
               "w": "communicate with",
@@ -4550,7 +4512,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Second, share housework like sweeping the floor.",
-          "zh": "其次，主动分担像扫地这样的家务。",
+          "zh": "其次，分担像扫地这样的家务。",
           "words": [
             {
               "w": "housework",

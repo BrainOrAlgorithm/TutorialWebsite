@@ -397,7 +397,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The bottle couldn't compare with the football.",
-          "zh": "那个旧瓶子根本没法和真正的足球相比。",
+          "zh": "那个瓶子没法和足球相比。",
           "words": [
             {
               "w": "compare with",
@@ -738,7 +738,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Meet Speeder",
-          "zh": "认识“飞速者”飞行摩托车",
+          "zh": "认识“飞速者”（Speeder）",
           "words": []
         },
         {
@@ -900,7 +900,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "1. be over 20 years old.",
-          "zh": "1. 年满 20 周岁以上。",
+          "zh": "1. 超过 20 岁。",
           "words": []
         },
         {
@@ -960,7 +960,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "1. It can take people to the hospital more quickly.",
-          "zh": "1. 它可以更快地将病人送往医院。",
+          "zh": "1. 它可以更快地把人送往医院。",
           "words": []
         },
         {
@@ -1381,7 +1381,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It seems to have a magic power to give new life to the old musical instruments.",
-          "zh": "这似乎拥有一种神奇的力量，赋予古老乐器新的生命。",
+          "zh": "它似乎拥有一种神奇的力量，赋予古老乐器新的生命。",
           "words": [
             {
               "w": "give new life to",
@@ -1512,7 +1512,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "作者为什么在第 2 段举存钱的例子？",
           "optionsZh": {
-            "A": "为了告诉我们进步和提升能带来快乐。",
+            "A": "为了告诉我们提升能带来幸福。",
             "B": "为了说明存钱的重要性。",
             "C": "为了让我们知道目标能带来满足感。",
             "D": "为了要求我们花更多时间做小事。"
@@ -1721,7 +1721,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They found that satisfaction is not from big wins, but from the progress in meaningful work.",
-          "zh": "他们发现，满足感并非来自巨大的胜利，而是来自有意义的工作中的点滴进步。",
+          "zh": "他们发现，满足感并非来自巨大的胜利，而是来自有意义的工作中的进步。",
           "words": [
             {
               "w": "satisfaction",
@@ -1733,7 +1733,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Other researchers have found that progress always beats achievement when it comes to happiness.",
-          "zh": "其他研究人员也发现，就幸福感而言，进步总是胜过成就。",
+          "zh": "其他研究人员发现，就幸福感而言，进步总是胜过成就。",
           "words": [
             {
               "w": "beat",
@@ -1750,7 +1750,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It seems that humans are often excited about improvement.",
-          "zh": "人类似乎常常为自身的提升而感到兴奋。",
+          "zh": "人类似乎常常为提升而感到兴奋。",
           "words": [
             {
               "w": "improvement",
@@ -1815,7 +1815,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"Worse than feeling nothing, you might have a little depression (沮丧) in the days after a big achievement like winning a prize.\"",
-          "zh": "“比毫无感觉更糟的是，在赢得大奖这类重大成就之后的几天里，你甚至可能会感到一丝沮丧。”",
+          "zh": "“比毫无感觉更糟的是，在获奖这类重大成就之后的几天里，你甚至可能会感到一丝沮丧。”",
           "words": [
             {
               "w": "depression",
@@ -1884,7 +1884,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "This <u>shift</u> leads to a more positive (积极的) view on life and can finally lead to greater happiness.",
-          "zh": "这种转变会带来更加积极的人生观，并最终带来更大的幸福。",
+          "zh": "这种转变会带来更加积极的人生观，并最终能够带来更大的幸福。",
           "words": [
             {
               "w": "shift",
@@ -1907,7 +1907,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "So, next time you find yourself focusing on the end goal, remember that true happiness lies in the progress you make along the way.",
-          "zh": "所以，下次当你发现自己只盯着最终目标时，请记住：真正的幸福蕴含在你一路走来取得的进步之中。",
+          "zh": "所以，下次当你发现自己专注于最终目标时，请记住：真正的幸福蕴含在你一路走来取得的进步之中。",
           "words": [
             {
               "w": "lie in",
@@ -2066,13 +2066,13 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Sugar Painting",
-          "zh": "传统艺术——糖画",
+          "zh": "糖画",
           "words": []
         },
         {
           "para": 1,
           "en": "Have you ever tasted a kind of snack, which is also of the traditional Chinese of forms of art—sugar painting.",
-          "zh": "你曾经品尝过一种既美味又是中国传统艺术形式之一的小吃——糖画吗？",
+          "zh": "你曾经品尝过一种小吃吗？它也是中国传统艺术形式之一——糖画。",
           "words": [
             {
               "w": "snack",
@@ -2101,7 +2101,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "At that time, many people made a living through sugar painting, setting up stalls (货摊) in crowded streets, in front of theaters and busy public places.",
-          "zh": "那时，许多人靠画糖画谋生，在热闹的街道、戏院门前和繁忙的公共场所摆起货摊。",
+          "zh": "那时，许多人靠画糖画谋生，在拥挤的街道、戏院门前和繁忙的公共场所摆起货摊。",
           "words": [
             {
               "w": "make a living",
@@ -2216,7 +2216,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Since the syrup may become solid (固体的) if it cools, the painters have to make the work very quickly.",
-          "zh": "由于糖浆冷却后会变硬成为固体，艺人们必须以极快的速度完成作品。",
+          "zh": "由于糖浆冷却后会变硬成为固体，艺人们必须非常快地完成作品。",
           "words": [
             {
               "w": "solid",
@@ -2228,7 +2228,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "They move the spoon full of the syrup up and down, left and right.",
-          "zh": "他们端着盛满糖浆的勺子上下左右灵活移动。",
+          "zh": "他们端着盛满糖浆的勺子上下左右移动。",
           "words": []
         },
         {
@@ -3353,13 +3353,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Many people thought Jim would do very well to finish second or maybe third.",
-          "zh": "许多人认为吉姆能拿到第二名甚至第三名就已经非常出色了。",
+          "zh": "许多人认为吉姆能拿到第二名或者也许第三名就已经非常出色了。",
           "words": []
         },
         {
           "para": 2,
           "en": "It was going to be an(a) [[55|exciting]] race!",
-          "zh": "这注定会是一场激动人心的比赛！",
+          "zh": "这将会是一场激动人心的比赛！",
           "words": [
             {
               "w": "exciting",
@@ -3699,7 +3699,7 @@ window.JINAN_PAPERS.push({
               "sign language 手语"
             ]
           },
-          "stemZh": "那天，当吉姆走进教室时，一群孩子开始用手语唱起《生日快乐》______ (celebrate) 他的生日。"
+          "stemZh": "那天，当吉姆走进一间教室时，一群孩子开始用手语“唱”起《生日快乐》来______ (celebrate) 他的生日。"
         },
         {
           "id": "70",
@@ -3781,7 +3781,7 @@ window.JINAN_PAPERS.push({
               "share ... online 在网上分享……"
             ]
           },
-          "stemZh": "学校在网上分享了______生日视频，并且它比学校其他任何视频都更受欢迎。"
+          "stemZh": "学校把______生日视频分享到了网上，它变得比学校其他任何视频都 (74) ______ (popular)。"
         },
         {
           "id": "74",
@@ -3801,7 +3801,7 @@ window.JINAN_PAPERS.push({
               "popular adj. 受欢迎的（比较级 more popular）"
             ]
           },
-          "stemZh": "学校在网上分享了这段生日视频，它变得比学校其他任何视频都______ (popular)。"
+          "stemZh": "学校把 (73) ______ 生日视频分享到了网上，它变得比学校其他任何视频都______ (popular)。"
         },
         {
           "id": "75",
@@ -3822,7 +3822,7 @@ window.JINAN_PAPERS.push({
               "organizer n. 组织者"
             ]
           },
-          "stemZh": "安娜·米勒说：“今天他彻底在______ (we) 脸上绽放了笑容。”"
+          "stemZh": "此次惊喜活动的组织者之一安娜·米勒说：“吉姆非常棒，他总是说我们让他露出了多少笑容，但今天他彻底让______ (we) 脸上绽放了笑容。”"
         }
       ],
       "passage": [
@@ -3970,7 +3970,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "A big smile was on his face.",
-          "zh": "他的脸上绽放出灿烂的笑容。",
+          "zh": "他的脸上露出了大大的笑容。",
           "words": []
         },
         {
@@ -4523,7 +4523,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I recommend it because it teaches us how to learn well, get on with others and become better people.",
-          "zh": "我推荐它是因为它教导我们如何学好知识、与他人和睦相处以及成为更优秀的人。",
+          "zh": "我推荐它是因为它教导我们如何学好知识、与他人和睦相处以及成为更好的人。",
           "words": [
             {
               "w": "get on with",
@@ -4806,7 +4806,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "I recommend it because it teaches us how to learn well, get on with others and become better people.",
-            "zh": "我推荐它是因为它教导我们如何学好知识、与他人和睦相处以及成为更优秀的人。",
+            "zh": "我推荐它是因为它教导我们如何学好知识、与他人和睦相处以及成为更好的人。",
             "pattern": "I recommend it because it teaches us how to A, B and C.",
             "note": "用 because 引出理由，并以三个并列动词短语高度凝练《论语》的育人价值。"
           },

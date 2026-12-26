@@ -425,7 +425,7 @@ window.JINAN_PAPERS.push({
               "bookstore n. 书店"
             ]
           },
-          "stemZh": "这段对话最可能发生在哪里？",
+          "stemZh": "这段对话很可能发生在哪里？",
           "optionsZh": {
             "A": "在电影院里。",
             "B": "在餐馆里。",
@@ -1540,7 +1540,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In order to help the poor, he learned medicine by [[24|himself]] and tried to help treat(治疗) the sick people.",
-          "zh": "为了帮助穷苦百姓，他自学了医术，尽力帮生病的人看病治疗。",
+          "zh": "为了帮助穷人，他自学了医术，努力帮忙治疗病人。",
           "words": [
             {
               "w": "in order to",
@@ -1557,7 +1557,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "So the thankful people called him Dr. Clarke, even though he wasn't a real [[25|doctor]] at all.",
-          "zh": "因此，心怀感激的乡亲们都尊称他为“克拉克医生”，尽管他根本不是一名真正的医生。",
+          "zh": "因此，心怀感激的人们叫他“克拉克医生”，尽管他根本不是一名真正的医生。",
           "words": [
             {
               "w": "even though",
@@ -1575,7 +1575,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Dr. Clarke went there and found the family very poor.",
-          "zh": "克拉克医生赶到那里，发现这一家人一贫如洗。",
+          "zh": "克拉克医生赶到那里，发现这一家人非常贫穷。",
           "words": []
         },
         {
@@ -1599,7 +1599,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "But [[29|to]] his surprise, the husband was not ill. Instead, he was [[30|hungry]] because there was no food in the house.",
-          "zh": "但令他惊讶的是，这位丈夫根本没生病，相反，他只是因为家里断了粮而饿坏了。",
+          "zh": "但令他惊讶的是，这位丈夫并没有生病。相反，他是饿了，因为家里没有食物。",
           "words": [
             {
               "w": "to one's surprise",
@@ -1633,7 +1633,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "When the woman got the medicine in a paper bag, she said [[32|thanks]] to Dr. Clarke over and over again.",
-          "zh": "妇人接过装在纸袋里的“药”，一遍又一遍地向克拉克医生道谢。",
+          "zh": "妇人接过装在纸袋里的药，一遍又一遍地向克拉克医生道谢。",
           "words": [
             {
               "w": "over and over again",
@@ -1645,7 +1645,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Before she [[33|left]], Dr. Clarke told her, \"Let your husband [[34|open]] the bag for the medicine. It will help him to [[35|feel]] better.\"",
-          "zh": "在她离开前，克拉克医生叮嘱她说：“让你丈夫亲自打开纸袋拿药吧，这会让他感觉好起来的。”",
+          "zh": "在她离开前，克拉克医生告诉她：“让你丈夫打开纸袋拿药。这会让他感觉好一些。”",
           "words": [
             {
               "w": "feel better",
@@ -1657,7 +1657,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "After the woman got home, his husband opened the paper bag and found there was some money in it!",
-          "zh": "妇人回到家后，丈夫打开纸袋，惊讶地发现里面装着一些钱！",
+          "zh": "妇人回到家后，丈夫打开纸袋，发现里面装着一些钱！",
           "words": [
             {
               "w": "paper bag",
@@ -2063,10 +2063,10 @@ window.JINAN_PAPERS.push({
               "along the way 沿途"
             ]
           },
-          "stemZh": "在上学路上，玛丽最喜欢做什么？",
+          "stemZh": "在上学路上，玛丽最喜欢______。",
           "optionsZh": {
             "A": "和凯文一起骑车",
-            "B": "看沿途的花朵",
+            "B": "看花",
             "C": "背书包",
             "D": "踢秋天的落叶"
           }
@@ -2204,7 +2204,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I wake up at 7:00.",
-          "zh": "我7点起床。",
+          "zh": "我7点醒来。",
           "words": [
             {
               "w": "wake up",
@@ -2222,19 +2222,19 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Do I have my books and homework?",
-          "zh": "课本和作业都带齐了吗？",
+          "zh": "我带上课本和作业了吗？",
           "words": []
         },
         {
           "para": 2,
           "en": "Yes, I do.",
-          "zh": "是的，都带齐了。",
+          "zh": "是的，我带了。",
           "words": []
         },
         {
           "para": 3,
           "en": "I take my bike, hop (跳) onto it and ride to school at 7:30.",
-          "zh": "7点半时，我推出自行车，纵身跨上车骑去学校。",
+          "zh": "7点半时，我推上自行车，跳上车，骑去学校。",
           "words": [
             {
               "w": "hop onto",
@@ -2282,7 +2282,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "She likes to kick the autumn leaves. But her favorite action is to look at the flowers along the way.",
-          "zh": "她喜欢踢路上的秋叶，但她最喜欢的举动是欣赏沿途的花朵。",
+          "zh": "她喜欢踢路上的秋叶，但她最喜欢的举动是看沿途的花朵。",
           "words": [
             {
               "w": "kick",
@@ -2305,7 +2305,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "I like to ride my bike to feel the fresh air in my face.",
-          "zh": "我喜欢骑自行车，感受新鲜空气扑面而来的清爽。",
+          "zh": "我喜欢骑自行车，感受新鲜空气扑面而来。",
           "words": [
             {
               "w": "fresh air",
@@ -2585,7 +2585,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "关于南极洲，文中没有提到哪一项？",
           "optionsZh": {
-            "A": "气候。",
+            "A": "天气。",
             "B": "人口。",
             "C": "战争历史。",
             "D": "动物与鸟类。"
@@ -2608,7 +2608,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Weather · Antarctica lies in the most southern part of the world.",
-          "zh": "气候（Weather）：南极洲位于世界最南端，是地球上最寒冷的地区。",
+          "zh": "天气（Weather）：南极洲位于世界最南端。",
           "words": [
             {
               "w": "southern",
@@ -2668,7 +2668,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Now there are about 5,000 scientists and researchers there in the summer.",
-          "zh": "如今每年夏季，约有5000名科学家和研究人员在那里开展科考工作。",
+          "zh": "如今，夏季时那里大约有5000名科学家和研究人员。",
           "words": [
             {
               "w": "researcher",
@@ -2750,7 +2750,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Every spring there are over 100 million seabirds in Antarctica.",
-          "zh": "每年春季，有超过一亿只海鸟来到南极洲。",
+          "zh": "每年春季，南极洲有超过一亿只海鸟。",
           "words": []
         }
       ]
@@ -3004,7 +3004,7 @@ window.JINAN_PAPERS.push({
               "nature n. 自然"
             ]
           },
-          "stemZh": "我们最有可能在杂志的哪个栏目中读到这篇文章？",
+          "stemZh": "我们可以在杂志的哪个栏目中找到这篇文章？",
           "optionsZh": {
             "A": "自然与生活",
             "B": "体育与科学",
@@ -3017,7 +3017,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "As we all know, fresh flowers can make a room look and smell good. They also have some magic power.",
-          "zh": "众所周知，鲜花能让房间赏心悦目、清香宜人，同时它们还拥有某种神奇的力量。",
+          "zh": "众所周知，鲜花能让房间看起来漂亮、闻起来香。它们还拥有某种神奇的力量。",
           "words": [
             {
               "w": "magic power",
@@ -3035,7 +3035,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He faced a lot of surgeries (手术) and began losing hope.",
-          "zh": "他经历了多次手术，渐渐开始失去希望。",
+          "zh": "他经历了多次手术，开始失去希望。",
           "words": [
             {
               "w": "surgery",
@@ -3053,7 +3053,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Then something wonderful happened. Martin's condition started to improve, and he looked towards the future with more hope.",
-          "zh": "随后奇妙的事情发生了：马丁的病情开始好转，他对未来也重新燃起了更多希望。",
+          "zh": "随后奇妙的事情发生了：马丁的病情开始好转，他带着更多希望看待未来。",
           "words": [
             {
               "w": "improve",
@@ -3065,7 +3065,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Martin soon realized that other patients around him weren't receiving the same kind of emotional (情感上的) support.",
-          "zh": "马丁很快意识到，身边其他病友并没有获得同样的情感慰藉。",
+          "zh": "马丁很快意识到，身边其他病友并没有获得同样的情感支持。",
           "words": [
             {
               "w": "emotional",
@@ -3089,7 +3089,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The results were amazing. He watched people's <u>misery</u> turn into happiness.",
-          "zh": "效果令人惊叹——他亲眼见证了人们的痛苦悲伤化作喜悦。",
+          "zh": "效果令人惊叹——他看着人们的痛苦变成了快乐。",
           "words": [
             {
               "w": "misery",
@@ -3143,7 +3143,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Many studies have found that fresh flowers as well as plants are good for people's health.",
-          "zh": "许多研究发现，鲜花和绿植对人们的健康大有裨益。",
+          "zh": "许多研究发现，鲜花和植物对人们的健康有好处。",
           "words": []
         },
         {
@@ -3161,7 +3161,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "When staying in hospital, people felt not as comfortable as at home, but the Simple Sunflower Project helped them in some ways. Flowers could make them less stressed and less painful. Patients with flowers had shorter hospital stays as well.",
-          "zh": "住院期间人们不如在家舒心，但“简单向日葵计划”在多方面帮到了他们：鲜花能减轻他们的压力和疼痛，拥有鲜花陪伴的患者住院时间也更短。",
+          "zh": "住院期间人们感觉不如在家舒适，但“简单向日葵计划”在某些方面帮到了他们：鲜花能减轻他们的压力和疼痛，拥有鲜花陪伴的患者住院时间也更短。",
           "words": [
             {
               "w": "stressed",
@@ -3178,7 +3178,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Flowers make a great difference.",
-          "zh": "鲜花的确能带来巨大的改变。",
+          "zh": "鲜花能带来巨大的改变。",
           "words": [
             {
               "w": "make a great difference",
@@ -3472,7 +3472,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It has been known for some time that plants use chemicals(化学物质) to communicate with each other.",
-          "zh": "人们早就知道植物会利用化学物质相互交流。",
+          "zh": "人们知道植物利用化学物质相互交流已经有一段时间了。",
           "words": [
             {
               "w": "chemical",
@@ -3484,7 +3484,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "This happens when a plant gets attacked(袭击) by insects.",
-          "zh": "当植物遭到昆虫啃食袭击时，就会发生这种情况。",
+          "zh": "当植物遭到昆虫袭击时，就会发生这种情况。",
           "words": [
             {
               "w": "attack",
@@ -3496,7 +3496,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The plant gives out chemicals from the leaves that are being eaten. This is like a warning, or a call for help: \"I'm being attacked!\"",
-          "zh": "被啃食的叶片会释放出化学物质，这就像一声警报或呼救：“我正在遭受攻击！”",
+          "zh": "植物会从正在被吃的叶子里释放出化学物质，这就像一声警告或呼救：“我正在遭受攻击！”",
           "words": [
             {
               "w": "give out",
@@ -3508,13 +3508,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "When another plant gets the chemicals, it starts to give out its own, different chemicals.",
-          "zh": "当另一株植物接收到这些化学物质时，便会释放出自己独有的不同化学物质。",
+          "zh": "当另一株植物接收到这些化学物质时，便会释放出自己的、不同的化学物质。",
           "words": []
         },
         {
           "para": 2,
           "en": "Some of these chemicals drive insects away. Others attract the wasps(黄蜂； 蜜蜂) !",
-          "zh": "其中一些化学物质能驱赶害虫，另一些则会吸引黄蜂！",
+          "zh": "其中一些化学物质能驱赶昆虫，另一些则会吸引黄蜂！",
           "words": [
             {
               "w": "drive away",
@@ -3526,7 +3526,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The wasps kill the insects that are eating the plants.",
-          "zh": "黄蜂会捕杀正在啃食植物的害虫。",
+          "zh": "黄蜂会捕杀正在吃植物的昆虫。",
           "words": []
         },
         {
@@ -3562,7 +3562,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Some trees make clicking noises when there is not enough water.",
-          "zh": "当水分不足时，有些树木还会发出“咔哒”声。",
+          "zh": "当水分不足时，有些树木会发出“咔哒”声。",
           "words": [
             {
               "w": "clicking noise",
@@ -3574,7 +3574,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Most surprisingly of all, plants have an amazing system of communication that can link nearly every plant in a forest.",
-          "zh": "最令人惊叹的是，植物拥有一套奇妙的交流系统，几乎能将森林里的每一株植物联系在一起。",
+          "zh": "最令人惊讶的是，植物拥有一套惊人的交流系统，几乎能将森林里的每一株植物联系在一起。",
           "words": [
             {
               "w": "link",
@@ -3592,7 +3592,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The wood wide web is linked underground by fungi(霉菌). It links the roots of different plants to each other. It is in some ways similar to the Internet we use.",
-          "zh": "“森林网”在地下由真菌（霉菌）连接而成，将不同植物的根系彼此串联起来，在某种程度上与我们使用的互联网十分相似。",
+          "zh": "“森林网”在地下由真菌（霉菌）连接而成，将不同植物的根系彼此串联起来，在某些方面与我们使用的互联网相似。",
           "words": [
             {
               "w": "underground",
@@ -3609,13 +3609,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Using the wood wide web, plants can share information and even food with each other.",
-          "zh": "借助“森林网”，植物可以互相分享信息甚至养分。",
+          "zh": "借助“森林网”，植物可以互相分享信息甚至食物。",
           "words": []
         },
         {
           "para": 4,
           "en": "However, it may lead to bad effects. Plants may use it to steal food from each other, or spread chemicals to attack other plants.",
-          "zh": "不过，它也可能带来负面影响：植物或许会利用它互相窃取养分，或传播化学物质去攻击其他植物。",
+          "zh": "不过，它也可能带来负面影响：植物或许会利用它互相窃取食物，或传播化学物质去攻击其他植物。",
           "words": []
         },
         {
@@ -3714,7 +3714,7 @@ window.JINAN_PAPERS.push({
               "report v. 报道"
             ]
           },
-          "stemZh": "震后，所有报纸都报道了许多关于陷入困境家庭的故事。"
+          "stemZh": "震后，所有报纸都报道了许多有关一些受困家庭的______ (story)。"
         },
         {
           "id": "62",
@@ -3736,7 +3736,7 @@ window.JINAN_PAPERS.push({
               "while conj. 当……时候"
             ]
           },
-          "stemZh": "一个星期天，当我正在看报纸时，一张特别的照片打动了我。"
+          "stemZh": "一个星期天，当我______ (read) 报纸时，一张特别的照片打动了我。"
         },
         {
           "id": "63",
@@ -3758,7 +3758,7 @@ window.JINAN_PAPERS.push({
               "lucky adj. 幸运的"
             ]
           },
-          "stemZh": "我觉得这是教孩子们帮助不如自己幸运之人的好机会。"
+          "stemZh": "我觉得这将是一个很好的机会，能教导我的孩子们去帮助那些不如自己______ (luck) 的人。"
         },
         {
           "id": "64",
@@ -3780,7 +3780,7 @@ window.JINAN_PAPERS.push({
               "share ... with ... 与……分享"
             ]
           },
-          "stemZh": "我们要把自己拥有的东西与他们分享。"
+          "stemZh": "我们要把自己拥有的与他们______ (share)。"
         },
         {
           "id": "65",
@@ -3802,7 +3802,7 @@ window.JINAN_PAPERS.push({
               "fill ... with ... 用……装满"
             ]
           },
-          "stemZh": "我往一个箱子里装满了食物和衣服。"
+          "stemZh": "我______食物和衣服装满了一个箱子。"
         },
         {
           "id": "66",
@@ -3824,7 +3824,7 @@ window.JINAN_PAPERS.push({
               "encourage sb. to do sth. 鼓励某人做某事"
             ]
           },
-          "stemZh": "我鼓励男孩们挑选玩具并捐出一些他们没那么喜欢的物品。"
+          "stemZh": "在做这些的同时，我鼓励两个男孩______ (choose) 他们的玩具，捐出一些他们没那么喜爱的物品。"
         },
         {
           "id": "67",
@@ -3846,7 +3846,7 @@ window.JINAN_PAPERS.push({
               "quietly adv. 安静地；静静地"
             ]
           },
-          "stemZh": "当男孩们拿出旧玩具和游戏摆在一起时，梅根静静地看着。"
+          "stemZh": "男孩们拿出旧玩具和游戏摆在一起时，梅根______ (quiet) 在一旁看着。"
         },
         {
           "id": "68",
@@ -3868,7 +3868,7 @@ window.JINAN_PAPERS.push({
               "don't have to 不必"
             ]
           },
-          "stemZh": "你如此喜爱她。"
+          "stemZh": "你那么爱______ (she)。"
         },
         {
           "id": "69",
@@ -3890,7 +3890,7 @@ window.JINAN_PAPERS.push({
               "give a lesson to sb. 给某人上一课"
             ]
           },
-          "stemZh": "她给我上了深刻的一课。"
+          "stemZh": "她______ (give) 了我一课：送出我们不再想要的东西很容易，(70) ______ 送出我们珍视的东西更难，不是吗？"
         },
         {
           "id": "70",
@@ -3912,7 +3912,7 @@ window.JINAN_PAPERS.push({
               "cherish v. 珍视"
             ]
           },
-          "stemZh": "送出不再想要的东西很容易，但把我们珍视的东西送出去却更难，不是吗？"
+          "stemZh": "她 (69) ______ (give) 了我一课：送出我们不再想要的东西很容易，______送出我们珍视的东西更难，不是吗？"
         }
       ],
       "translation": [
@@ -3931,7 +3931,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "After the earthquake, all the newspapers reported many [[61|stories]] about some of the families who were in trouble.",
-          "zh": "震后，所有报纸都报道了许多陷入困境的家庭的故事。",
+          "zh": "震后，所有报纸都报道了许多有关一些受困家庭的故事。",
           "words": []
         },
         {
@@ -3979,7 +3979,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I filled a box [[65|with]] foods and clothes.",
-          "zh": "我往一个箱子里装满了食物和衣服。",
+          "zh": "我用食物和衣服装满了一个箱子。",
           "words": [
             {
               "w": "fill ... with ...",
@@ -4008,7 +4008,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Meghan watched [[67|quietly]] as the boys took out their old toys and games and put them together.",
-          "zh": "男孩们拿出旧玩具和游戏机摆在一起时，梅根静静地在一旁看着。",
+          "zh": "男孩们拿出旧玩具和游戏摆在一起时，梅根静静地在一旁看着。",
           "words": [
             {
               "w": "quietly",
@@ -4068,7 +4068,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "A lesson [[69|was given]] to me by her: It's easy to give something that we don't want any more, [[70|but]] it's harder to give what we cherish(珍视), isn't it?",
-          "zh": "她给我上了生动的一课：送出不再想要的东西很容易，但把我们珍视的宝贝送给别人却难得多，不是吗？",
+          "zh": "她给了我一课：送出我们不再想要的东西很容易，但送出我们珍视的东西更难，不是吗？",
           "words": [
             {
               "w": "cherish",
@@ -4105,7 +4105,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "A",
           "text": "Make use of special expressions.",
-          "zh": "巧用特殊的表达方式。"
+          "zh": "使用特殊的表达方式。"
         },
         {
           "key": "B",
@@ -4433,7 +4433,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "[[71|You will be proud to share it with your friends.]]",
-          "zh": "你会很自豪地将它分享给朋友们。",
+          "zh": "你会很自豪地将它分享给你的朋友。",
           "words": [
             {
               "w": "be proud to do",
@@ -4457,37 +4457,37 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Find the theme that you are interested in.",
-          "zh": "找到你真正关心的题材。",
+          "zh": "找到你感兴趣的主题。",
           "words": []
         },
         {
           "para": 2,
           "en": "[[72|Start your poem with a clear idea.]]",
-          "zh": "以一个清晰的构思开启你的诗歌。",
+          "zh": "以一个清晰的想法开启你的诗歌。",
           "words": [
             {
               "w": "clear idea",
               "pos": "phr.",
-              "zh": "清晰的构思"
+              "zh": "清晰的想法"
             }
           ]
         },
         {
           "para": 2,
           "en": "\"Love and friendship\" is always the theme for a poem.",
-          "zh": "“爱与友谊”向来是诗歌的经典主题。",
+          "zh": "“爱与友谊”总是诗歌的主题。",
           "words": []
         },
         {
           "para": 3,
           "en": "Choose a form for your poem.",
-          "zh": "◆ 为你的诗歌选择一种体裁形式。",
+          "zh": "◆ 为你的诗歌选择一种形式。",
           "words": []
         },
         {
           "para": 3,
           "en": "Get your creative minds working by picking a poetic form. You may choose a poetic form that you find easy.",
-          "zh": "挑选一种诗歌形式来激发你的创意头脑，你可以选择自己觉得容易上手的诗歌体裁。",
+          "zh": "挑选一种诗歌形式来激发你的创意头脑，你可以选择自己觉得容易上手的诗歌形式。",
           "words": [
             {
               "w": "poetic form",
@@ -4535,7 +4535,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "[[74|Make use of special expressions.]]",
-          "zh": "◆ 巧用特色表达。",
+          "zh": "◆ 使用特殊的表达方式。",
           "words": [
             {
               "w": "make use of",
@@ -4552,7 +4552,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "You could use \"the heart of stone\", \"as white as snow\" and so on.",
-          "zh": "你可以运用“铁石心肠（the heart of stone）”、“洁白如雪（as white as snow）”等比喻修辞。",
+          "zh": "你可以运用“铁石心肠（the heart of stone）”、“像雪一样白（as white as snow）”等等。",
           "words": []
         },
         {
@@ -4582,7 +4582,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "[[75|Notice how the words sound on the page.]]",
-          "zh": "留意纸上的字词念起来声韵如何。",
+          "zh": "留意纸上的字词听起来声韵如何。",
           "words": []
         },
         {
@@ -4991,7 +4991,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Through two-month online learning, I deeply feel that I have learned a lot which can be considered as growth.",
-          "zh": "通过两个月的线上学习，我深深感到自己学到了很多可以称之为成长的宝贵东西。",
+          "zh": "通过两个月的线上学习，我深深感到自己学到了很多可以看作是成长的东西。",
           "words": [
             {
               "w": "online learning",
@@ -5052,7 +5052,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "What's more, this experience helped me set clearer goals for my future and stick to working hard every single day.",
-          "zh": "更重要的是，这段经历帮我为未来确立了更清晰的目标，并让我坚持每一天都努力奋斗。",
+          "zh": "而且，这段经历帮我为未来确立了更清晰的目标，并让我坚持每一天都努力奋斗。",
           "words": [
             {
               "w": "set clearer goals",
@@ -5281,7 +5281,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "What's more, this experience helped me set clearer goals for my future and stick to working hard every single day.",
-            "zh": "更重要的是，这段经历帮我为未来确立了更清晰的目标，并让我坚持每一天都努力奋斗。",
+            "zh": "而且，这段经历帮我为未来确立了更清晰的目标，并让我坚持每一天都努力奋斗。",
             "pattern": "What's more, this experience helped me set clearer goals and stick to doing sth.",
             "note": "成长励志类作文衔接“目标与坚持”的通用实用句式，特别注意 stick to 后接动名词。"
           },

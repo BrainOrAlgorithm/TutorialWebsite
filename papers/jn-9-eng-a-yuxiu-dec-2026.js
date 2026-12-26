@@ -151,7 +151,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Performer: 63.11% • Ticket price: 50.81% • Personal interest: 46.58% · Venue (地点): 45.66% • Artistic value: 31.90% • Social need: 20.83%",
-          "zh": "演出者/表演嘉宾 63.11%；票价 50.81%；个人兴趣 46.58%；场馆地点 45.66%；艺术价值 31.90%；社交需求 20.83%。",
+          "zh": "表演者 63.11%；票价 50.81%；个人兴趣 46.58%；场馆地点 45.66%；艺术价值 31.90%；社交需求 20.83%。",
           "words": [
             {
               "w": "venue",
@@ -226,6 +226,13 @@ window.JINAN_PAPERS.push({
               "live performance 现场演出",
               "cross-talk n. 相声"
             ]
+          },
+          "stemZh": "年轻人喜爱哪些演出？",
+          "optionsZh": {
+            "A": "动画片和魔术表演。",
+            "B": "VR 演出和相声。",
+            "C": "Live house（小型现场音乐演出）和 VR 演出。",
+            "D": "演唱会和 Live house（小型现场音乐演出）。"
           }
         },
         {
@@ -261,6 +268,13 @@ window.JINAN_PAPERS.push({
               "performer n. 表演者",
               "venue n. 场馆地点"
             ]
+          },
+          "stemZh": "关于演出，年轻人最看重的是什么？",
+          "optionsZh": {
+            "A": "社交需求。",
+            "B": "表演者。",
+            "C": "票价。",
+            "D": "场馆地点。"
           }
         },
         {
@@ -295,7 +309,8 @@ window.JINAN_PAPERS.push({
               "offline adj. 线下的",
               "artistic taste 艺术品位"
             ]
-          }
+          },
+          "stemZh": "有多少人是为了艺术品位去看线下演出的？"
         },
         {
           "id": "24",
@@ -329,6 +344,13 @@ window.JINAN_PAPERS.push({
               "trend n. 潮流；趋势",
               "report n. 报道；报告"
             ]
+          },
+          "stemZh": "这份报告很可能来自哪里？",
+          "optionsZh": {
+            "A": "一本教科书。",
+            "B": "一份报纸。",
+            "C": "一本旅游指南。",
+            "D": "一本科学杂志。"
           }
         },
         {
@@ -363,6 +385,13 @@ window.JINAN_PAPERS.push({
               "main idea 主旨大意",
               "live performance 现场演出"
             ]
+          },
+          "stemZh": "这篇文章的主要内容是什么？",
+          "optionsZh": {
+            "A": "它鼓励年轻人去不同的城市旅行。",
+            "B": "它教我们如何买到便宜的演唱会门票。",
+            "C": "它介绍中国传统戏剧的历史。",
+            "D": "它告诉我们各种受欢迎的现场演出，以及年轻人的选择和理由。"
           }
         }
       ],
@@ -423,7 +452,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Jerusa, a Brazilian runner, lost her sight in her teens.",
-          "zh": "巴西短跑选手 Jerusa 在青少年时期失去了视力。",
+          "zh": "巴西赛跑运动员 Jerusa 在青少年时期失去了视力。",
           "words": [
             {
               "w": "sight",
@@ -471,7 +500,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "If they've had a good start, he keeps up with her speed perfectly, mirroring her steps with the opposite foot.",
-          "zh": "只要起跑顺利，他就能完美跟上她的速度，并用相反的脚与她的步频镜像同步。",
+          "zh": "如果他们起跑顺利，他就能完美地跟上她的速度，像照镜子一样，用相反的那只脚和她迈出同步的步子。",
           "words": [
             {
               "w": "keep up with",
@@ -499,7 +528,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Since 2012, most Paralympic guides have received medals alongside their athletes.",
-          "zh": "自 2012 年以来，大多数残奥会领跑员都会与搭档运动员一同获得奖牌。",
+          "zh": "自 2012 年以来，大多数残奥会领跑员都和自己的运动员一同获得了奖牌。",
           "words": [
             {
               "w": "medal",
@@ -511,7 +540,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "But the teamwork often goes beyond the finish line.",
-          "zh": "但这份团队默契往往远不止于终点线。",
+          "zh": "但这种团队合作往往远不止于终点线。",
           "words": [
             {
               "w": "go beyond",
@@ -572,7 +601,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Every time Hannah climbs on a bike behind Skyler, she feels Skyler reach back to hold her hand.",
-          "zh": "每次 Hannah 跨上 Skyler 身后的双人自行车时，都能感到 Skyler 伸手向后握住她的手。",
+          "zh": "每次 Hannah 骑上自行车、坐在 Skyler 身后时，都能感到 Skyler 伸手向后握住她的手。",
           "words": []
         },
         {
@@ -596,7 +625,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Sometimes, when the training gets too hard, Hannah thinks about Skyler.",
-          "zh": "有时训练变得异常艰苦时，Hannah 就会想起 Skyler。",
+          "zh": "有时训练变得太艰苦时，Hannah 就会想起 Skyler。",
           "words": []
         },
         {
@@ -619,7 +648,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Meanwhile, Skyler often hears people praise her for \"sacrificing\" for a disabled athlete. <u> ▲ </u>.",
-          "zh": "与此同时，Skyler 常常听到人们称赞她为残疾运动员作出了“牺牲”。",
+          "zh": "与此同时，Skyler 常常听到人们称赞她为残疾运动员作出了“牺牲”。______",
           "words": [
             {
               "w": "meanwhile",
@@ -640,11 +669,6 @@ window.JINAN_PAPERS.push({
               "w": "disabled",
               "pos": "adj.",
               "zh": "残疾的；有障碍的"
-            },
-            {
-              "w": "shine",
-              "pos": "v.",
-              "zh": "闪耀；发光（过去分词 shone）"
             }
           ]
         },
@@ -658,12 +682,18 @@ window.JINAN_PAPERS.push({
           "para": 3,
           "en": "She believes that if she hadn't begun guiding, she would never have shone so much in sports.",
           "zh": "她相信，如果当初没有开始做引导员，自己在体育道路上绝不会如此闪耀。",
-          "words": []
+          "words": [
+            {
+              "w": "shine",
+              "pos": "v.",
+              "zh": "闪耀；发光（过去分词 shone）"
+            }
+          ]
         },
         {
           "para": 3,
           "en": "\"I'm so lucky that Hannah chose me to do this, just as I chose to do it with her,\" she said.",
-          "zh": "“我很幸运 Hannah 选择了我一起做这件事，正如我也选择了与她并肩同行一样，”她说。",
+          "zh": "“我很幸运，Hannah 选择了我来做这件事，正如我选择了和她一起做这件事一样，”她说。",
           "words": []
         }
       ],
@@ -704,7 +734,8 @@ window.JINAN_PAPERS.push({
               "blind athlete 视障运动员",
               "guide n. 领跑员；引导员"
             ]
-          }
+          },
+          "stemZh": "在哪幅图中我们能看到 Jerusa 和 Gabriel？"
         },
         {
           "id": "27",
@@ -739,6 +770,13 @@ window.JINAN_PAPERS.push({
               "pressure n. 压力",
               "avoid mistakes 避免失误"
             ]
+          },
+          "stemZh": "Gabriel 为什么更喜欢当领跑员？",
+          "optionsZh": {
+            "A": "奥运会奖牌更容易获得。",
+            "B": "挑战更能推动他努力。",
+            "C": "他必须跑得比 Jerusa 快。",
+            "D": "它花的训练时间更少。"
           }
         },
         {
@@ -774,6 +812,13 @@ window.JINAN_PAPERS.push({
               "keep up with 跟上",
               "mirror one's steps 同步步伐"
             ]
+          },
+          "stemZh": "第一段中的“tether”是用来做什么的？",
+          "optionsZh": {
+            "A": "防止运动员摔倒。",
+            "B": "告诉运动员让自己放松。",
+            "C": "帮助这对搭档以相同的速度跑步。",
+            "D": "检查彼此的健康状况。"
           }
         },
         {
@@ -809,6 +854,13 @@ window.JINAN_PAPERS.push({
               "sacrifice v. 牺牲",
               "be quick to do 迅速/立刻做……"
             ]
+          },
+          "stemZh": "下面哪一项可以填在“▲”处？",
+          "optionsZh": {
+            "A": "她选择保持沉默。",
+            "B": "她同意并感到自豪。",
+            "C": "但她总是立刻纠正这种看法。",
+            "D": "所以她不断提醒 Hannah 这一点。"
           }
         },
         {
@@ -843,6 +895,13 @@ window.JINAN_PAPERS.push({
               "teamwork n. 团队合作",
               "partnership n. 搭档关系"
             ]
+          },
+          "stemZh": "这篇文章的主要话题是什么？",
+          "optionsZh": {
+            "A": "残奥会运动员如何打破世界纪录。",
+            "B": "视障运动员和他们的引导员之间的团队合作。",
+            "C": "奥运会和残奥会之间的区别。",
+            "D": "巴西和美国之间的体育比赛。"
           }
         }
       ],
@@ -941,7 +1000,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Several AI detection (检测) tools showed there is a high chance that a computer programme completely made the song.",
-          "zh": "多款人工智能检测工具显示，这首歌极有可能完全由计算机程序创作而成。",
+          "zh": "几款人工智能检测工具显示，这首歌极有可能完全由计算机程序创作而成。",
           "words": [
             {
               "w": "detection",
@@ -1004,13 +1063,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "However, not everyone is happy about this change.",
-          "zh": "然而，并非所有人都乐见这一变化。",
+          "zh": "然而，并不是每个人都对这一变化感到高兴。",
           "words": []
         },
         {
           "para": 4,
           "en": "<u> ▲ </u> In a recent survey by Ipsos, 9,000 people listened to both AI-made and human-made music.",
-          "zh": "在益普索（Ipsos）近期的一项调查中，9000 名受访者同时聆听了人工智能创作和人类创作的音乐。",
+          "zh": "______在益普索（Ipsos）最近的一项调查中，9000 人既听了人工智能创作的音乐，也听了人类创作的音乐。",
           "words": [
             {
               "w": "survey",
@@ -1040,7 +1099,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "More than half of them believed AI would lead to songs that are not as good, and almost two-thirds worried that it would be bad for human creativity.",
-          "zh": "超过一半的人认为人工智能会导致歌曲质量不如以往，近三分之二的人担心这会对人类创造力产生不利影响。",
+          "zh": "超过一半的人认为人工智能会带来没那么好的歌曲，近三分之二的人担心这会对人类创造力产生不利影响。",
           "words": [
             {
               "w": "lead to",
@@ -1057,7 +1116,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Deezer's CEO said the survey shows that people care about music and want to know who, or what is making it.",
-          "zh": "Deezer 首席执行官表示，这项调查说明人们非常在意音乐，并希望知道是谁、或是什么在创作音乐。",
+          "zh": "Deezer 首席执行官表示，这项调查说明人们在意音乐，并希望知道是谁、或是什么在创作音乐。",
           "words": [
             {
               "w": "care about",
@@ -1069,7 +1128,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "As AI keeps growing, musicians, listeners and companies may need to work together to protect creativity while also welcoming new technology.",
-          "zh": "随着人工智能不断发展，音乐人、听众和企业可能需要携手合作，在拥抱新技术的同时保护创造力。",
+          "zh": "随着人工智能不断发展，音乐人、听众和企业可能需要携手合作，在欢迎新技术的同时保护创造力。",
           "words": [
             {
               "w": "protect",
@@ -1117,6 +1176,13 @@ window.JINAN_PAPERS.push({
               "AI-related adj. 与人工智能相关的",
               "bring out 推出；发行"
             ]
+          },
+          "stemZh": "Breaking Rust 为什么特别？",
+          "optionsZh": {
+            "A": "它是一位非常有名的真人歌手。",
+            "B": "它完全靠自己创作了一首歌。",
+            "C": "它不是真人，而是一个与人工智能有关的“艺人”。",
+            "D": "它能分辨人工智能创作的音乐和人类创作的音乐。"
           }
         },
         {
@@ -1151,6 +1217,13 @@ window.JINAN_PAPERS.push({
               "refer to 指代；提及",
               "be likely to do 很可能做……"
             ]
+          },
+          "stemZh": "第 2 段中画线词“This”指的是什么？",
+          "optionsZh": {
+            "A": "歌曲《Walk My Wall》登上了一个美国音乐排行榜的榜首。",
+            "B": "这首歌很有可能是人工智能自己创作的。",
+            "C": "Breaking Rust 不是真人。",
+            "D": "使用了几款人工智能检测工具。"
           }
         },
         {
@@ -1185,6 +1258,13 @@ window.JINAN_PAPERS.push({
               "be happy about 对……感到高兴",
               "change n. 变化"
             ]
+          },
+          "stemZh": "下面哪一项可以填在第 4 段的▲处？",
+          "optionsZh": {
+            "A": "人工智能可以帮助我们写出许多动听的歌曲。",
+            "B": "人工智能创作的音乐很受年轻人欢迎。",
+            "C": "许多人喜欢听人工智能创作的音乐。",
+            "D": "然而，并不是每个人都对这一变化感到高兴。"
           }
         },
         {
@@ -1220,6 +1300,13 @@ window.JINAN_PAPERS.push({
               "ban v. 禁止",
               "protect creativity 保护创造力"
             ]
+          },
+          "stemZh": "对于音乐中的人工智能，Deezer 的首席执行官有什么建议？",
+          "optionsZh": {
+            "A": "音乐人避开新技术。",
+            "B": "共同努力保护创造力。",
+            "C": "在平台上禁止所有人工智能创作的音乐。",
+            "D": "听众只听人类创作的音乐。"
           }
         },
         {
@@ -1255,6 +1342,13 @@ window.JINAN_PAPERS.push({
               "fact n. 事实",
               "streaming platform 流媒体平台"
             ]
+          },
+          "stemZh": "根据文章，下面哪一项是观点？",
+          "optionsZh": {
+            "A": "一位人工智能制作的艺人名叫 Breaking Rust。",
+            "B": "Deezer 是一个受欢迎的音乐流媒体平台。",
+            "C": "人工智能正在成为音乐界一股强劲的新生力量。",
+            "D": "人工智能会创作出不如人类创作的歌曲那么好的歌曲。"
           }
         }
       ],
@@ -1322,7 +1416,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "They believe this strict self-control can help people reset their brains, break bad daily habits, and make them study and work.",
-          "zh": "他们相信这种严格的自控能帮助人们“重启”大脑、改掉日常坏习惯，让人专注于学习和工作。",
+          "zh": "他们相信这种严格的自控能帮助人们“重启”大脑、改掉日常坏习惯，让他们去学习和工作。",
           "words": [
             {
               "w": "self-control",
@@ -1532,7 +1626,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "We should know how to work with dopamine wisely.",
-          "zh": "我们应当学会明智地与多巴胺共处。",
+          "zh": "我们应当知道如何明智地与多巴胺相处。",
           "words": [
             {
               "w": "wisely",
@@ -1592,6 +1686,13 @@ window.JINAN_PAPERS.push({
               "present v. 呈现；提出",
               "be against 反对"
             ]
+          },
+          "stemZh": "作者是如何开始第 1 段的？",
+          "optionsZh": {
+            "A": "通过提出一个问题来引出话题。",
+            "B": "通过列出坏习惯造成的严重后果。",
+            "C": "通过用相当简单的话解释一个科学词语。",
+            "D": "通过先提出一个流行的观点，然后反对它。"
           }
         },
         {
@@ -1627,6 +1728,13 @@ window.JINAN_PAPERS.push({
               "misunderstanding n. 误解",
               "take ... away 拿走；消除"
             ]
+          },
+          "stemZh": "第 2 段中画线短语“clear up”很可能是什么意思？",
+          "optionsZh": {
+            "A": "使……明白",
+            "B": "放弃……",
+            "C": "照顾……",
+            "D": "把……去掉；拿走……"
           }
         },
         {
@@ -1661,6 +1769,13 @@ window.JINAN_PAPERS.push({
               "blindly adv. 盲目地",
               "mental health 心理健康"
             ]
+          },
+          "stemZh": "我们能从文章中推断出什么？",
+          "optionsZh": {
+            "A": "严格的自控能完全停止多巴胺的分泌。",
+            "B": "盲目跟随多巴胺断舍离可能会带来心理问题。",
+            "C": "过多的多巴胺使人们为小小的乐趣感到羞愧。",
+            "D": "科学家建议青少年避免无意义的玩手机时间，以保持专注。"
           }
         },
         {
@@ -1695,6 +1810,13 @@ window.JINAN_PAPERS.push({
               "attitude n. 态度",
               "doubt v. 怀疑；质疑"
             ]
+          },
+          "stemZh": "作者对多巴胺断舍离这一潮流的态度是什么？",
+          "optionsZh": {
+            "A": "他非常怀疑它的价值。",
+            "B": "他对它不太关心。",
+            "C": "他认为它值得广泛的赞扬。",
+            "D": "他完全支持它的实际运用。"
           }
         },
         {
@@ -1730,6 +1852,13 @@ window.JINAN_PAPERS.push({
               "wise adj. 明智的",
               "deal with 应对；处理"
             ]
+          },
+          "stemZh": "下面哪一项适合作这篇文章的标题？",
+          "optionsZh": {
+            "A": "多巴胺：持久快乐的秘诀",
+            "B": "日常的乐趣：心理健康的隐患",
+            "C": "平衡：对待快乐与多巴胺的明智方式",
+            "D": "多巴胺断舍离：养成好习惯的流行方式"
           }
         }
       ],
@@ -1769,31 +1898,38 @@ window.JINAN_PAPERS.push({
       "sharedOptions": [
         {
           "key": "A",
-          "text": "Team sports help a man to become social."
+          "text": "Team sports help a man to become social.",
+          "zh": "团队运动有助于一个人变得善于社交。"
         },
         {
           "key": "B",
-          "text": "Women should especially take an active part in team sports."
+          "text": "Women should especially take an active part in team sports.",
+          "zh": "女性尤其应当积极参与团队运动。"
         },
         {
           "key": "C",
-          "text": "From playing team sports, students can learn what teamwork is."
+          "text": "From playing team sports, students can learn what teamwork is.",
+          "zh": "通过参加团队运动，学生可以学到什么是团队合作。"
         },
         {
           "key": "D",
-          "text": "If everyone is moving forward together, then success takes care of itself."
+          "text": "If everyone is moving forward together, then success takes care of itself.",
+          "zh": "如果每个人都一起向前迈进，那么成功自然会到来。"
         },
         {
           "key": "E",
-          "text": "Women who play team sports will certainly become more confident and popular."
+          "text": "Women who play team sports will certainly become more confident and popular.",
+          "zh": "参加团队运动的女性一定会变得更加自信、更受欢迎。"
         },
         {
           "key": "F",
-          "text": "Everyone must agree with the fact that speech is silver, but silence is golden!"
+          "text": "Everyone must agree with the fact that speech is silver, but silence is golden!",
+          "zh": "每个人都必然认同这一事实：雄辩是银，沉默是金！"
         },
         {
           "key": "G",
-          "text": "It doesn't simply mean a collection of players, but a group of different minds and values."
+          "text": "It doesn't simply mean a collection of players, but a group of different minds and values.",
+          "zh": "它不只是指一些队员的集合，而是由不同的思想和价值观组成的一个团体。"
         }
       ],
       "translation": [
@@ -1854,7 +1990,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "[[41|It doesn't simply mean a collection of players, but a group of different minds and values.]]",
-          "zh": "它并不只是运动员的简单集合，而是一群不同思想与价值观的凝聚。",
+          "zh": "它不只是指一些队员的集合，而是由不同的思想和价值观组成的一个团体。",
           "words": [
             {
               "w": "collection",
@@ -1942,7 +2078,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The more he communicates, the more he understands.",
-          "zh": "他交流得越多，理解得就越深。",
+          "zh": "他交流得越多，懂得就越多。",
           "words": [
             {
               "w": "communicate",
@@ -1954,7 +2090,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Team sports help to build better friendships.",
-          "zh": "团队运动有助于建立更深厚的友谊。",
+          "zh": "团队运动有助于建立更好的友谊。",
           "words": []
         },
         {
@@ -2036,7 +2172,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "As Henry Ford once said, \"[[45|If everyone is moving forward together, then success takes care of itself.]]\"",
-          "zh": "正如亨利·福特曾经说过的那样：“如果每个人都齐头并进，那么成功自然水到渠成。”",
+          "zh": "正如亨利·福特曾经说过的那样：“如果每个人都一起向前迈进，那么成功自然会到来。”",
           "words": [
             {
               "w": "move forward",
@@ -2268,7 +2404,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "Tom: [[49|I agree with you.]] So how do you spend your spare time?",
-          "zh": "Tom：我赞同你的看法。那你平时怎么度过课余时间呢？",
+          "zh": "Tom：我赞同你的看法。那你怎么度过课余时间呢？",
           "words": [
             {
               "w": "agree with",
@@ -2383,7 +2519,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "你怎么能打得这么好？",
-            "B": "你为什么想加入校队呢？",
+            "B": "你为什么想加入校排球队呢？",
             "C": "你为什么学英语？",
             "D": "你在哪里练网球？"
           },
@@ -2555,7 +2691,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Zhang Zhanshuo, an 18-year-old swimmer from Qingdao, China, is already famous in the world of sports.",
-          "zh": "来自中国青岛的 18 岁游泳运动员张展硕如今已在体坛声名鹊起。",
+          "zh": "来自中国青岛的 18 岁游泳运动员张展硕已经在体育界很有名了。",
           "words": [
             {
               "w": "swimmer",
@@ -2624,7 +2760,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Later, he became part of the Shandong provincial team, trained by the famous Coach Jin Hao, who once said, \"Zhang has the [[54|heart]] of a lion.\"",
-          "zh": "后来，他入选山东省队，师从著名教练金浩；金浩曾称赞道：“展硕有一颗雄狮般的心。”",
+          "zh": "后来，他入选山东省队，师从著名教练金浩；金浩曾说：“张展硕有一颗雄狮般的心。”",
           "words": [
             {
               "w": "provincial",
@@ -2641,7 +2777,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Life wasn't easy for Zhang's family.",
-          "zh": "张展硕一家的生活并不宽裕。",
+          "zh": "张展硕一家的生活并不容易。",
           "words": []
         },
         {
@@ -2745,7 +2881,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"When I'm tired, I remember my [[61|goals]],\" he says.",
-          "zh": "“每当我感到疲惫时，就会铭记自己的目标，”他说。",
+          "zh": "“当我疲惫时，我就会想起自己的目标，”他说。",
           "words": [
             {
               "w": "goal",
@@ -2757,13 +2893,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Zhang has [[62|won]] many matches.",
-          "zh": "张展硕赢得了众多赛事冠军。",
+          "zh": "张展硕赢得了许多场比赛。",
           "words": []
         },
         {
           "para": 4,
           "en": "In 2023, he took gold in the 400m freestyle at the National Swimming Championships. At the 2024 World Championships, he helped China win two relay golds. In the 2025 National Games, he broke world youth records in the 400m and 200m freestyle, getting five gold medals.",
-          "zh": "2023 年，他在全国游泳锦标赛夺得 400 米自由泳金牌；2024 年世锦赛，他助力中国队斩获两枚接力金牌；2025 年全运会，他打破 400 米和 200 米自由泳世界青年纪录，独揽五枚金牌。",
+          "zh": "2023 年，他在全国游泳锦标赛夺得 400 米自由泳金牌；2024 年世锦赛，他助力中国队斩获两枚接力金牌；2025 年全运会，他打破 400 米和 200 米自由泳世界青年纪录，获得五枚金牌。",
           "words": [
             {
               "w": "freestyle",
@@ -2785,19 +2921,19 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "[[63|Although]] he got many prizes, Zhang still stays polite.",
-          "zh": "尽管斩获无数荣誉，张展硕依然谦逊有礼。",
+          "zh": "尽管张展硕获得了许多奖项，他依然很有礼貌。",
           "words": [
             {
               "w": "stay polite",
               "pos": "phr.",
-              "zh": "保持谦逊礼貌"
+              "zh": "保持礼貌"
             }
           ]
         },
         {
           "para": 5,
           "en": "\"I'm just getting started,\" he smiles. \"I want to swim faster, go farther, and encourage others to run [[64|after]] their dreams.\"",
-          "zh": "“我才刚刚起步，”他微笑着说，“我想游得更快、走得更远，并激励更多人追逐自己的梦想。”",
+          "zh": "“我才刚刚起步，”他微笑着说，“我想游得更快、走得更远，并鼓励别人追逐自己的梦想。”",
           "words": [
             {
               "w": "encourage sb. to do",
@@ -2814,7 +2950,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "His story tells that with passion, family love, and never-ending [[65|effort]], even the biggest dreams can turn into real ones.",
-          "zh": "他的故事告诉我们：凭借热爱、家人的爱以及永不止步的努力，再宏大的梦想也能化为现实。",
+          "zh": "他的故事告诉我们：凭借热爱、家人的爱以及永不止步的努力，即使是最大的梦想也能变成现实。",
           "words": [
             {
               "w": "passion",
@@ -3059,8 +3195,8 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "早地",
-            "B": "晚地",
+            "A": "早早地",
+            "B": "很晚地",
             "C": "快速的",
             "D": "安静的"
           },
@@ -3201,7 +3337,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "60",
           "stem": "His days are ______ endless training.",
-          "stemZh": "他的每一天都______无休止的训练。",
+          "stemZh": "他的每一天都______永无止境的训练。",
           "options": [
             {
               "key": "A",
@@ -3242,7 +3378,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "61",
           "stem": "\"When I'm tired, I remember my ______,\" he says.",
-          "stemZh": "“每当我疲惫时，我就会铭记自己的______，”他说。",
+          "stemZh": "“当我疲惫时，我就会想起自己的______，”他说。",
           "options": [
             {
               "key": "A",
@@ -3322,7 +3458,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "63",
           "stem": "______ he got many prizes, Zhang still stays polite.",
-          "stemZh": "______他赢得了许多奖项，张展硕依然保持谦逊礼貌。",
+          "stemZh": "______张展硕获得了许多奖项，他依然很有礼貌。",
           "options": [
             {
               "key": "A",
@@ -3363,7 +3499,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "64",
           "stem": "\"I want to swim faster, go farther, and encourage others to run ______ their dreams.\"",
-          "stemZh": "“我想游得更快、走得更远，并激励其他人______自己的梦想。”",
+          "stemZh": "“我想游得更快、走得更远，并鼓励别人______自己的梦想。”",
           "options": [
             {
               "key": "A",
@@ -3403,7 +3539,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "65",
           "stem": "His story tells that with passion, family love, and never-ending ______, even the biggest dreams can turn into real ones.",
-          "stemZh": "他的故事告诉我们，凭借热爱、亲情以及永不止步的______，再大的梦想也能变为现实。",
+          "stemZh": "他的故事告诉我们，凭借热爱、家人的爱以及永不止步的______，即使是最大的梦想也能变成现实。",
           "options": [
             {
               "key": "A",
@@ -3481,13 +3617,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Two unusual Chinese dance moves have recently become popular on social media.",
-          "zh": "两个独特的中国舞蹈动作近来在社交媒体上爆红。",
+          "zh": "两个不同寻常的中国舞蹈动作最近在社交媒体上流行起来。",
           "words": []
         },
         {
           "para": 1,
           "en": "Known as the \"Shanshen Step\" and \"Bear Shaking Off Its Fur\", they have inspired millions of people to try [[66|them]] out.",
-          "zh": "它们被称为“闪身步”和“黑熊抖毛”，激发了数百万人争相尝试。",
+          "zh": "它们被称为“闪身步”和“黑熊抖毛”，激发了数百万人去尝试它们。",
           "words": [
             {
               "w": "inspire sb. to do",
@@ -3504,7 +3640,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Some users have even created funny videos, using the moves to show [[67|how]] they squeeze (挤) onto crowded subway trains.",
-          "zh": "一些网友甚至拍摄了搞笑视频，用这两个动作演示他们是如何挤上拥挤的地铁列车的。",
+          "zh": "一些网友甚至制作了搞笑视频，用这两个动作演示他们是如何挤上拥挤的地铁列车的。",
           "words": [
             {
               "w": "squeeze",
@@ -3533,7 +3669,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The videos that made them famous [[68|were recorded]] nearly ten years ago as part of a teaching project at the Beijing Dance Academy (学院).",
-          "zh": "让它们走红的视频其实是近十年前在北京舞蹈学院一项教学项目中录制的。",
+          "zh": "让它们出名的视频是近十年前录制的，是北京舞蹈学院一个教学项目的一部分。",
           "words": [
             {
               "w": "record",
@@ -3585,7 +3721,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Dancers need to shift (转移) their center of gravity (重力) and control their body [[71|carefully]].",
-          "zh": "舞者需要转移重心并精细地控制身体。",
+          "zh": "舞者需要转移重心，并小心地控制身体。",
           "words": [
             {
               "w": "center of gravity",
@@ -3620,7 +3756,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "This traditional dance is performed by men and is known for its rhythmic (有节奏的) patterns (形式) with drums.",
-          "zh": "这种传统舞蹈由男子表演，以富有节奏感的鼓点队形变化而闻名。",
+          "zh": "这种传统舞蹈由男子表演，以伴着鼓声的有节奏的形式而闻名。",
           "words": [
             {
               "w": "be known for",
@@ -3637,7 +3773,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It may look funny, but performing it well needs [[73|strength]] and good body control.",
-          "zh": "它看起来或许滑稽有趣，但想要跳好它需要充沛的力量和出色的身体控制力。",
+          "zh": "它可能看起来很滑稽，但要跳好它需要力量和良好的身体控制力。",
           "words": [
             {
               "w": "strength",
@@ -3649,7 +3785,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "The videos were first made [[74|to help]] university students understand and practise folk dance. Nobody expected them to become so popular years later.",
-          "zh": "这些视频最初制作是为了帮助大学生理解和练习民间舞，没人料到多年后竟会如此火爆。",
+          "zh": "这些视频最初被制作出来是为了帮助大学生理解和练习民间舞蹈。没有人料到它们多年后会变得如此受欢迎。",
           "words": [
             {
               "w": "expect sb./sth. to do",
@@ -3661,7 +3797,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "But once the clips (视频片段) appeared online, people began to copy them, add music and create their own versions.",
-          "zh": "但视频片段一经上网，大家便纷纷模仿、配乐并创作自己的版本。",
+          "zh": "但视频片段一出现在网上，人们就开始模仿它们、加上音乐，并创作自己的版本。",
           "words": [
             {
               "w": "clip",
@@ -3678,7 +3814,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "The trend (趋势) [[75|has spread]] beyond China since many funny videos were made several months ago.",
-          "zh": "自几个月前许多搞笑视频走红以来，这股风潮已经传播到了海外。",
+          "zh": "自几个月前许多搞笑视频被制作出来以来，这股潮流已经传播到了中国以外。",
           "words": [
             {
               "w": "spread",
@@ -3690,7 +3826,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Dancers from the US-based Martha Graham Dance Company and German fitness influencer Pamela Reif also joined.",
-          "zh": "美国玛莎·葛兰姆现代舞团的舞者以及德国健身博主帕梅拉·莱夫也加入其中。",
+          "zh": "美国玛莎·葛兰姆舞蹈团的舞者以及德国健身博主帕梅拉·莱夫也加入其中。",
           "words": []
         },
         {
@@ -3723,7 +3859,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "try ... out 尝试；试验"
             ]
-          }
+          },
+          "stemZh": "……它们激发了数百万人去尝试______ (they)。"
         },
         {
           "id": "67",
@@ -3742,7 +3879,8 @@ window.JINAN_PAPERS.push({
               "squeeze v. 挤；塞进",
               "crowded adj. 拥挤的"
             ]
-          }
+          },
+          "stemZh": "一些网友甚至制作了搞笑视频，用这两个动作演示他们是______挤上拥挤的地铁列车的。"
         },
         {
           "id": "68",
@@ -3760,7 +3898,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "record v. 录制；记录"
             ]
-          }
+          },
+          "stemZh": "让它们出名的视频是近十年前______ (record) 的，是北京舞蹈学院一个教学项目的一部分。"
         },
         {
           "id": "69",
@@ -3779,7 +3918,8 @@ window.JINAN_PAPERS.push({
               "performer n. 表演者",
               "experienced adj. 经验丰富的"
             ]
-          }
+          },
+          "stemZh": "______ (perform) 赵铁春和明文军都是经验丰富的舞者。"
         },
         {
           "id": "70",
@@ -3797,7 +3937,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "folk dance 民间舞"
             ]
-          }
+          },
+          "stemZh": "“闪身步”源自安徽花鼓灯——______来自安徽省的传统民间舞蹈。"
         },
         {
           "id": "71",
@@ -3815,7 +3956,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "carefully adv. 仔细地；精细地"
             ]
-          }
+          },
+          "stemZh": "舞者需要转移重心，并______ (careful) 控制身体。"
         },
         {
           "id": "72",
@@ -3834,7 +3976,8 @@ window.JINAN_PAPERS.push({
               "require v. 需要；要求",
               "considerable adj. 相当大的"
             ]
-          }
+          },
+          "stemZh": "在屏幕上看似简单的动作，实际上______ (require) 相当高超的技巧。"
         },
         {
           "id": "73",
@@ -3852,7 +3995,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "strength n. 力量；力气"
             ]
-          }
+          },
+          "stemZh": "它可能看起来很滑稽，但要跳好它需要______ (strong) 和良好的身体控制力。"
         },
         {
           "id": "74",
@@ -3870,7 +4014,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "practise v. 练习（美式 practice）"
             ]
-          }
+          },
+          "stemZh": "这些视频最初被制作出来是______ (help) 大学生理解和练习民间舞蹈。"
         },
         {
           "id": "75",
@@ -3889,7 +4034,8 @@ window.JINAN_PAPERS.push({
               "spread v. 传播（spread-spread-spread）",
               "beyond prep. 超出……范围"
             ]
-          }
+          },
+          "stemZh": "自几个月前许多搞笑视频被制作出来以来，这股潮流______ (spread) 到了中国以外。"
         }
       ],
       "handout": {
@@ -3955,7 +4101,8 @@ window.JINAN_PAPERS.push({
               "What do you think of ...? 你认为……怎么样？",
               "cooperation n. 合作"
             ]
-          }
+          },
+          "stemZh": "A：______\nB：我认为它是一项激动人心的团队运动，展现了很棒的合作和速度。"
         },
         {
           "id": "77",
@@ -3993,7 +4140,8 @@ window.JINAN_PAPERS.push({
               "possible choice 可能人选",
               "baseball team 棒球队"
             ]
-          }
+          },
+          "stemZh": "A：谁有可能入选棒球队？\nB：______"
         },
         {
           "id": "78",
@@ -4026,7 +4174,8 @@ window.JINAN_PAPERS.push({
               "figure skating 花样滑冰",
               "ice skating 滑冰"
             ]
-          }
+          },
+          "stemZh": "A：艾米将报名参加哪种项目？\nB：______"
         },
         {
           "id": "79",
@@ -4061,7 +4210,8 @@ window.JINAN_PAPERS.push({
               "deaf adj. 失聪的；聋的",
               "piece of music 乐曲"
             ]
-          }
+          },
+          "stemZh": "A：这首乐曲是谁写的？\nB：______"
         },
         {
           "id": "80",
@@ -4097,7 +4247,8 @@ window.JINAN_PAPERS.push({
               "play the guitar 弹吉他",
               "different kinds of 不同种类的"
             ]
-          }
+          },
+          "stemZh": "A：你喜欢什么样的音乐家？\nB：______"
         }
       ],
       "handout": {
@@ -4333,7 +4484,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "Its gentle rhythm slowly relaxed my mind and filled me with hope.",
-            "zh": "它柔和的节奏慢慢舒缓了我的思绪，让我心中重新充满希望。",
+            "zh": "它柔和的节奏慢慢舒缓了我的思绪，让我心中充满希望。",
             "pattern": "Its ... slowly relaxed my mind and filled me with ...",
             "note": "心理变化描写金句，写运动时可迁移为 Running in the fresh air slowly cleared my mind and filled me with energy."
           },
@@ -4414,7 +4565,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "One evening, I put on my headphones and listened to my favorite encouraging song. Its gentle rhythm slowly relaxed my mind and filled me with hope.",
-          "zh": "一天晚上，我戴上耳机，听起了我最喜欢的励志歌曲。它柔和的节奏慢慢舒缓了我的心绪，让我心中重新充满希望。",
+          "zh": "一天晚上，我戴上耳机，听起了我最喜欢的励志歌曲。它柔和的节奏慢慢舒缓了我的心绪，让我心中充满希望。",
           "words": [
             {
               "w": "headphone",

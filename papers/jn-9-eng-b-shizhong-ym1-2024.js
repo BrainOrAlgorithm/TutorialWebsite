@@ -844,7 +844,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "The twins had been thinking about opening their own library for several years.",
-          "zh": "姐妹俩筹划开办自己的图书馆已有几年。",
+          "zh": "几年来，姐妹俩一直在考虑开办自己的图书馆。",
           "words": []
         },
         {
@@ -1177,7 +1177,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "You've probably heard about Japan's wild fruit market.",
-          "zh": "你可能听说过日本令人惊叹的高端水果市场。",
+          "zh": "你可能听说过日本疯狂的水果市场。",
           "words": []
         },
         {
@@ -1282,7 +1282,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The mix of lemon and melon is the result of very many experiments and studies. And this is the first year that they are able to sell the new fruit.",
-          "zh": "柠檬与甜瓜风味的融合是大量实验与研究的成果，而今年是他们第一年能够出售这种新水果。",
+          "zh": "柠檬与甜瓜的结合是大量实验与研究的成果，而今年是他们第一年能够出售这种新水果。",
           "words": [
             {
               "w": "experiment",
@@ -1348,7 +1348,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "If Lemon Melons become a success, they may become part of Japan's expensive fruit market in the long run.",
-          "zh": "如果柠檬瓜大获成功，从长远来看它们可能会成为日本高端水果市场的一员。",
+          "zh": "如果柠檬瓜大获成功，从长远来看它们可能会成为日本昂贵的水果市场的一员。",
           "words": [
             {
               "w": "in the long run",
@@ -1675,7 +1675,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Together, they tell a tale of how the teapot, a symbol of Chinese artistry, escapes from the British Museum and finds its way back to China.",
-          "zh": "两人共同讲述了这件象征中国精湛工艺的玉壶如何逃离大英博物馆、踏上归乡之路的故事。",
+          "zh": "两人共同讲述了这件象征中国精湛工艺的玉壶如何逃离大英博物馆、找到回中国的路的故事。",
           "words": [
             {
               "w": "symbol",
@@ -1732,7 +1732,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The story they created is based on real events and facts, and aims to draw attention to the Chinese relics that are kept in museums far away from their home country.",
-          "zh": "他们创作的故事基于真实事件与史实，旨在吸引人们关注收藏在远离祖国博物馆中的中国文物。",
+          "zh": "他们创作的故事基于真实事件与史实，旨在吸引人们关注收藏在远离祖国的博物馆里的中国文物。",
           "words": [
             {
               "w": "be based on",
@@ -1796,7 +1796,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "The videos are not only fun to watch but also serve as a reminder of the rich history and culture of China.",
-          "zh": "这些视频不仅有趣耐看，还提醒着人们中华悠久灿烂的历史文化。",
+          "zh": "这些视频不仅看起来有趣，还提醒着人们中国丰富的历史和文化。",
           "words": [
             {
               "w": "serve as",
@@ -2018,13 +2018,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "[[41|Or do you choose where to go according to the food?]]",
-          "zh": "或者你会根据美食来选择去处吗？",
+          "zh": "或者你会根据美食来选择去哪里吗？",
           "words": []
         },
         {
           "para": 1,
           "en": "Recently, a new way of travelling — \"food tourism\" has become popular.",
-          "zh": "近来，一种全新的旅行方式——“美食旅游”流行起来。",
+          "zh": "近来，一种新的旅行方式——“美食旅游”流行起来。",
           "words": []
         },
         {
@@ -2072,7 +2072,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[43|Food is an important part of vacations for British people, too.]]",
-          "zh": "对英国人而言，美食同样是假期的重要组成部分。",
+          "zh": "对英国人来说，美食也是假期的重要组成部分。",
           "words": []
         },
         {
@@ -2143,7 +2143,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[45|About the food, they have their favorite countries to go to.]]",
-          "zh": "说到美食，他们有自己最喜欢前往的国家。",
+          "zh": "关于美食，他们有自己最喜欢去的国家。",
           "words": []
         },
         {
@@ -2464,7 +2464,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "B: [[48|It's an interesting topic.]] We just learned something about light in our physics class.",
-          "zh": "B：这是个很有趣的主题。我们物理课刚学了关于光的知识。",
+          "zh": "B：这是一个有趣的主题。我们物理课刚学了关于光的知识。",
           "words": []
         },
         {
@@ -3217,7 +3217,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "21-year-old Chinese player Zheng Qinwen lost the final game but won the second place.",
-          "zh": "21 岁的中国选手郑钦文在决赛中落败，获得亚军。",
+          "zh": "21 岁的中国选手郑钦文在决赛中落败，但获得了亚军。",
           "words": []
         },
         {
@@ -3336,7 +3336,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Sabalenka was so strong that few [[60|chances]] were given to Zheng to win.",
-          "zh": "萨巴伦卡如此强大，留给郑钦文赢球的机会微乎其微。",
+          "zh": "萨巴伦卡如此强大，留给郑钦文赢球的机会很少。",
           "words": []
         },
         {
@@ -3348,7 +3348,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"It's a pity but that's how it was,\" a(n) [[62|disappointed]] Zheng said after the final. \"I'd like to express my thanks to all the fans for coming here to watch me and thank my team for helping me.",
-          "zh": "“很遗憾，但结果就是如此，”难掩失望的郑钦文在赛后说，“我想感谢所有到场观赛的球迷，并感谢团队对我的帮助。”",
+          "zh": "“很遗憾，但结果就是如此，”失望的郑钦文在赛后说，“我想感谢所有到场观赛的球迷，并感谢团队对我的帮助。”",
           "words": [
             {
               "w": "express one's thanks",
@@ -3447,7 +3447,7 @@ window.JINAN_PAPERS.push({
               "lovely adj. 可爱的；迷人的"
             ]
           },
-          "stemZh": "在这些美好风景之中，有一群来自广西壮族自治区南宁市的十一名可爱的孩子。"
+          "stemZh": "在这些美好风景之中，有一群来自广西壮族自治区南宁市的孩子，十一名，都很______ (love)。"
         },
         {
           "id": "67",
@@ -3469,7 +3469,7 @@ window.JINAN_PAPERS.push({
               "an educational trip to 前往……的研学旅行"
             ]
           },
-          "stemZh": "他们勇敢地开启了一场前往哈尔滨的研学之旅，立刻赢得了网友们的心。"
+          "stemZh": "他们勇敢地开启了一场______哈尔滨的研学之旅，立刻赢得了网友们的心。"
         },
         {
           "id": "68",
@@ -3492,7 +3492,7 @@ window.JINAN_PAPERS.push({
               "nickname n. 昵称"
             ]
           },
-          "stemZh": "这个昵称代表着他们可爱的橙色衣服以及广西著名的柑橘产地。"
+          "stemZh": "这个昵称______ (stand) 他们可爱的橙色衣着和广西著名的柑橘生产。"
         },
         {
           "id": "69",
@@ -3515,7 +3515,7 @@ window.JINAN_PAPERS.push({
               "warmly welcome 热烈欢迎"
             ]
           },
-          "stemZh": "无论他们走到哪里，都受到当地人的热烈欢迎。"
+          "stemZh": "无论走到哪里，他们都受到______ (local) 的热烈欢迎。"
         },
         {
           "id": "70",
@@ -3538,7 +3538,7 @@ window.JINAN_PAPERS.push({
               "sing — sang — sung 唱"
             ]
           },
-          "stemZh": "在中国最北端的派出所，他们与官兵们一起高唱国歌，这成为他们研学之旅的重要组成部分。"
+          "stemZh": "在中国最北端的派出所，他们和士兵们一起______ (sing) 国歌，这成为他们研学之旅的一个重要部分。"
         },
         {
           "id": "71",
@@ -3561,7 +3561,7 @@ window.JINAN_PAPERS.push({
               "choose — chose — chosen 选择"
             ]
           },
-          "stemZh": "选用孩子们所穿的橙色外套主要是出于安全考虑。"
+          "stemZh": "孩子们穿橙色外套，这样的做法______ (choose)，主要是出于安全原因。"
         },
         {
           "id": "72",
@@ -3584,7 +3584,7 @@ window.JINAN_PAPERS.push({
               "peace of mind 安心；放心"
             ]
           },
-          "stemZh": "这样贴心的举动确实让家长们倍感安心。"
+          "stemZh": "这样关怀的举动______ (true) 让家长们感到安心。"
         },
         {
           "id": "73",
@@ -3607,7 +3607,7 @@ window.JINAN_PAPERS.push({
               "confident adj. 自信的"
             ]
           },
-          "stemZh": "这项活动为孩子们提供了一段人生体验，使他们变得更坚强、更自信。"
+          "stemZh": "这项活动为孩子们提供了一段人生经历，使他们变得______ (strong)、更自信。"
         },
         {
           "id": "74",
@@ -3630,7 +3630,7 @@ window.JINAN_PAPERS.push({
               "transportation n. 交通"
             ]
           },
-          "stemZh": "在旅途中，他们可能需要面对语言障碍、交通不便等许多问题。"
+          "stemZh": "在旅途中，他们可能需要______ (face) 许多问题，比如语言问题和交通困难。"
         },
         {
           "id": "75",
@@ -3654,7 +3654,7 @@ window.JINAN_PAPERS.push({
               "independent adj. 独立的"
             ]
           },
-          "stemZh": "靠自己克服这些问题能够让他们更加独立，更好地面对未来生活。"
+          "stemZh": "靠______ (they) 克服这些问题能够使他们更加独立，更好地面对未来生活。"
         }
       ],
       "translation": [
@@ -3673,7 +3673,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Among these wonderful sights are a group of eleven [[66|lovely]] children from Nanning, Guangxi Zhuang Autonomous Region.",
-          "zh": "在这些美好风景之中，有一支来自广西壮族自治区南宁市、由十一名可爱的孩子组成的小队。",
+          "zh": "在这些美好风景之中，有一群来自广西壮族自治区南宁市的孩子，十一名，都很可爱。",
           "words": [
             {
               "w": "sight",
@@ -3685,7 +3685,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "They bravely started an educational trip [[67|to]] Harbin, immediately winning the hearts of online communities.",
-          "zh": "他们勇敢地开启了前往哈尔滨的研学之旅，迅速赢得了网友们的心。",
+          "zh": "他们勇敢地开启了一场前往哈尔滨的研学之旅，立刻赢得了网友们的心。",
           "words": [
             {
               "w": "educational",
@@ -3714,7 +3714,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "This nickname [[68|stands]] for their cute orange clothing and the famous oranges production in Guangxi.",
-          "zh": "这个昵称代表着他们可爱的橙色衣着和广西著名的柑橘生产。",
+          "zh": "这个昵称代表他们可爱的橙色衣着和广西著名的柑橘生产。",
           "words": [
             {
               "w": "stand for",
@@ -3726,7 +3726,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Each day, their interesting trip is watched by thousands of people.",
-          "zh": "每天都有成千上万人关注他们有趣的旅程。",
+          "zh": "每天都有成千上万人观看他们有趣的旅程。",
           "words": [
             {
               "w": "thousands of",
@@ -3762,7 +3762,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "At the northernmost police station of China, they [[70|sang]] the national anthem (国歌) with the soldiers, marking an important part of their educational trip.",
-          "zh": "在中国最北端的派出所，他们与官兵一同高唱国歌，这成为此次研学之行的重要一课。",
+          "zh": "在中国最北端的派出所，他们和士兵们一起唱了国歌，这成为他们研学之旅的一个重要部分。",
           "words": [
             {
               "w": "northernmost",
@@ -3774,7 +3774,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "A parent of one of the children expressed thanks for the support and attention by friends from Northeast China.",
-          "zh": "一位孩子的家长对东北朋友们的支持与关爱表达了感谢。",
+          "zh": "一位孩子的家长对东北朋友们的支持与关注表达了感谢。",
           "words": [
             {
               "w": "express thanks for",
@@ -3786,13 +3786,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The use of orange coats worn by the children [[71|was chosen]] mainly for safety reasons.",
-          "zh": "给孩子们选用橙色外套主要是出于安全原因。",
+          "zh": "孩子们穿橙色外套，这样的做法被选中，主要是出于安全原因。",
           "words": []
         },
         {
           "para": 3,
           "en": "Such action of care have [[72|truly]] provided the parents with peace of mind.",
-          "zh": "这样的贴心关怀确实让家长们倍感安心。",
+          "zh": "这样关怀的举动确实让家长们感到安心。",
           "words": [
             {
               "w": "peace of mind",
@@ -3804,7 +3804,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "This activity provides children with a life experience which makes them [[73|stronger]] and more confident.",
-          "zh": "这项活动为孩子们带来了宝贵的人生经历，使他们变得更加坚强和自信。",
+          "zh": "这项活动为孩子们提供了一段人生经历，使他们变得更坚强、更自信。",
           "words": [
             {
               "w": "provide sb. with sth.",
@@ -3816,7 +3816,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "During the trip, they may need [[74|to face]] many problems such as language problems and transportation difficulties.",
-          "zh": "旅途中，他们可能需要面对语言问题和交通困难等诸多难题。",
+          "zh": "在旅途中，他们可能需要面对许多问题，比如语言问题和交通困难。",
           "words": []
         },
         {

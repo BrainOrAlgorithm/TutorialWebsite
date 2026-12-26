@@ -110,7 +110,7 @@ window.JINAN_PAPERS.push({
               "according to 根据"
             ]
           },
-          "stemZh": "根据调查结果，大多数学生最喜欢哪种运动？",
+          "stemZh": "根据调查结果，大多数学生喜欢哪种运动？",
           "optionsZh": {
             "A": "跑步。",
             "B": "打球。",
@@ -566,7 +566,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "害羞但勇敢的。",
             "B": "诚实且聪明的。",
-            "C": "勇敢且机智聪明的。",
+            "C": "勇敢且聪明的。",
             "D": "友好但粗心的。"
           }
         }
@@ -576,7 +576,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "A Young Hero Saves His Grandma",
-          "zh": "机智勇敢的小英雄挽救奶奶",
+          "zh": "小英雄救了他的奶奶",
           "words": [
             {
               "w": "hero",
@@ -685,7 +685,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"Grandma?\" Denzel said.",
-          "zh": "“奶奶？”Denzel 轻声叫道。",
+          "zh": "“奶奶？”Denzel 说。",
           "words": []
         },
         {
@@ -732,7 +732,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "When he found his grandmother did not <u>respond</u>, Denzel ran to the phone and called 911.",
-          "zh": "当发现奶奶没有任何回应时，Denzel 立刻跑向电话拨打了 911 急救电话。",
+          "zh": "当他发现奶奶没有回应时，Denzel 跑向电话，拨打了 911 急救电话。",
           "words": [
             {
               "w": "respond",
@@ -761,7 +761,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "The paramedics arrived quicker than Denzel expected, and they began taking care of his grandmother and took her to the hospital.",
-          "zh": "急救人员比 Denzel 预想的来得更快，他们立刻开始照料奶奶并将她送往医院。",
+          "zh": "急救人员比 Denzel 预想的来得更快，他们开始照料他的奶奶，并把她送往医院。",
           "words": [
             {
               "w": "expect",
@@ -802,7 +802,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "But Denzel didn't really feel like a hero. He just did what he needed to do.",
-          "zh": "但 Denzel 并不觉得自己是什么英雄，他只是做了自己该做的事。",
+          "zh": "但 Denzel 并不觉得自己是什么英雄，他只是做了自己需要做的事。",
           "words": [
             {
               "w": "feel like",
@@ -950,7 +950,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "作者为什么把一些成年人称为“直升机父母”？",
           "optionsZh": {
-            "A": "他们帮助孩子独自面对挑战。",
+            "A": "他们帮助孩子面对挑战。",
             "B": "他们为孩子指导并安排好一切。",
             "C": "他们替孩子写家庭作业。",
             "D": "他们让孩子远离课外活动。"
@@ -1070,7 +1070,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "That would make you young, creative, world-wide, special and smart. Maybe good-looking, too.",
-          "zh": "这意味着你年轻、富有创造力、视野国际化、与众不同又聪明，或许还很养眼。",
+          "zh": "这意味着你年轻、富有创造力、视野国际化、与众不同又聪明，或许也很好看。",
           "words": [
             {
               "w": "creative",
@@ -1099,7 +1099,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Some adults (成年人) worry that you're more interested in the screen in front of you than the world around you.",
-          "zh": "一些成年人担心，比起周围的真实世界，你们对眼前的屏幕更感兴趣。",
+          "zh": "一些成年人担心，比起周围的世界，你们对眼前的屏幕更感兴趣。",
           "words": [
             {
               "w": "adult",
@@ -1174,7 +1174,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "They were always there to guide and help their children with a busy program filled with homework and after-school activities such as dancing, drawing, or sports.",
-          "zh": "这些父母总是寸步不离地指导和协助孩子完成排得满满的日程，里面充斥着作业和跳舞、画画、运动等课外活动。",
+          "zh": "这些父母总是在孩子身边，指导和帮助他们完成排得满满的日程，日程里都是作业和跳舞、画画、运动等课外活动。",
           "words": [
             {
               "w": "guide",
@@ -1191,7 +1191,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "With parents who do everything for them, it seems that today's youth like to live like teenagers even when they are in their 20s or 30s.",
-          "zh": "由于父母包办了一切，如今的年轻人似乎即使到了二三十岁，仍像青少年一样生活。",
+          "zh": "由于父母包办了一切，如今的年轻人似乎即使到了二三十岁，也喜欢像青少年一样生活。",
           "words": [
             {
               "w": "in one's 20s",
@@ -1203,7 +1203,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Does the face-down generation need a heads-up?",
-          "zh": "“低头族一代”需要提前敲响警钟吗？",
+          "zh": "“低头族一代”需要一个提醒吗？",
           "words": [
             {
               "w": "heads-up",
@@ -1273,7 +1273,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "She was born in Pakistan (巴基斯坦) where women shouldn't read or write. But she stood out and fought for the girl's rights (权利) to go to school.",
-          "zh": "她出生在曾不允许女性读书写字的巴基斯坦，但她挺身而出，为女孩上学的权利而抗争。",
+          "zh": "她出生在巴基斯坦，在那里女性不应该读书写字。但她挺身而出，为女孩上学的权利而抗争。",
           "words": [
             {
               "w": "stand out",
@@ -1295,7 +1295,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "So if you're one of the oh-ohs, there are reasons to be hopeful about the future.",
-          "zh": "所以，如果你也是 00 后的一员，你有充分的理由对未来充满希望。",
+          "zh": "所以，如果你也是 00 后的一员，你有理由对未来充满希望。",
           "words": [
             {
               "w": "hopeful",
@@ -1455,7 +1455,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "它帮她游得快得多。",
             "B": "它让她游得更慢了。",
-            "C": "它能吸引鱼群跟着她。",
+            "C": "它可能会让鱼跟着她。",
             "D": "它传达了一条重要的信息。"
           }
         },
@@ -1539,7 +1539,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "来自爱沙尼亚游得最快的泳者",
             "B": "游泳——保持健康的好方法",
-            "C": "梅勒·利万德特制的橡胶脚蹼",
+            "C": "梅勒·利万德特别的橡胶脚蹼",
             "D": "梅勒·利万德用游泳对抗塑料污染"
           }
         }
@@ -1618,7 +1618,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "As a child, she had health problems, and began swimming to make herself stronger.",
-          "zh": "小时候她身体不太好，便开始通过游泳来强健体魄。",
+          "zh": "小时候她有健康问题，便开始通过游泳来强健体魄。",
           "words": [
             {
               "w": "health problem",
@@ -1647,7 +1647,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Years ago, Ms Liivand moved to Miami, Florida, where she went on swimming in the sea.",
-          "zh": "几年前，利万德女士搬到了佛罗里达州迈阿密，并继续在海里游泳。",
+          "zh": "多年前，利万德女士搬到了佛罗里达州迈阿密，并继续在海里游泳。",
           "words": [
             {
               "w": "go on doing",
@@ -1688,7 +1688,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "She decided to work to make people know more about plastic pollution (塑料污染), which she called a \"plastic pandemic\".",
-          "zh": "她决定行动起来，让更多人了解她称之为“塑料大流行”的塑料污染问题。",
+          "zh": "她决定行动起来，让人们更多地了解塑料污染，她把它称为“塑料大流行”。",
           "words": [
             {
               "w": "plastic pollution",
@@ -1706,13 +1706,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "She began swimming with a special single swimming fin with both of her feet in it.",
-          "zh": "她开始双脚并拢套进一只特制的单脚蹼里游泳。",
+          "zh": "她开始双脚并拢套进一只特别的单脚蹼里游泳。",
           "words": []
         },
         {
           "para": 4,
           "en": "This rubbery (橡胶的) fin allowed her to swim by kicking both of her legs together.",
-          "zh": "这只橡胶脚蹼让她能够通过双腿一起上下摆动来游动。",
+          "zh": "这只橡胶脚蹼让她能够通过两条腿一起踢水来游泳。",
           "words": [
             {
               "w": "rubbery",
@@ -1729,7 +1729,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "\"Swimming with the rubbery fin without using my arms is similar to how dolphins and other sea animals swim,\" said Ms Liivand.",
-          "zh": "“不用手臂、穿着橡胶单蹼游泳，和海豚及其他海洋动物的游动方式十分相似。”利万德女士说道。",
+          "zh": "“不用手臂、穿着橡胶单蹼游泳，和海豚及其他海洋动物的游动方式相似。”利万德女士说道。",
           "words": [
             {
               "w": "be similar to",
@@ -1821,7 +1821,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "By the end of her marathon, the kayak had held three bags full of rubbish.",
-          "zh": "到她的马拉松长泳结束时，皮划艇里已经装了满满三大袋垃圾。",
+          "zh": "到她的马拉松长泳结束时，皮划艇里已经装了满满三袋垃圾。",
           "words": [
             {
               "w": "by the end of",
@@ -3201,7 +3201,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Like other people looking after babies, he is [[51|tired]].",
-          "zh": "像其他照顾幼崽的人一样，他非常疲惫。",
+          "zh": "像其他照顾幼崽的人一样，他很疲惫。",
           "words": [
             {
               "w": "look after",
@@ -3260,7 +3260,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "For one thing, people [[54|kill]] elephants for their ivory.",
-          "zh": "一方面，人们为了象牙而猎杀大象。",
+          "zh": "一方面，人们为了象牙而杀死大象。",
           "words": [
             {
               "w": "ivory",
@@ -3302,7 +3302,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "As a result, adult elephants often leave their babies behind.",
-          "zh": "结果，成年大象常常留下孤苦伶仃的小象。",
+          "zh": "结果，成年大象常常丢下自己的幼崽。",
           "words": [
             {
               "w": "as a result",
@@ -3361,7 +3361,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "If the mother elephant dies, the baby elephant often becomes sad and ill.",
-          "zh": "如果母象死去，小象常常会变得悲伤甚至生病。",
+          "zh": "如果母象死去，小象常常会变得悲伤、生病。",
           "words": []
         },
         {
@@ -3443,7 +3443,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "It often takes them eight to ten years to get used to the wild.",
-          "zh": "它们往往需要八到十年时间才能完全适应野外生活。",
+          "zh": "它们往往需要八到十年时间才能适应野外生活。",
           "words": [
             {
               "w": "get used to",
@@ -3639,7 +3639,7 @@ window.JINAN_PAPERS.push({
               "live without 离开……而生活"
             ]
           },
-          "stemZh": "我无法______他们而生活。"
+          "stemZh": "______他们，我无法生活。"
         },
         {
           "id": "72",
@@ -3702,7 +3702,7 @@ window.JINAN_PAPERS.push({
               "come back home 回家"
             ]
           },
-          "stemZh": "爸爸妈妈认为最______ (exciting) 时刻就是我回家的时候。"
+          "stemZh": "爸爸妈妈认为______ (exciting) 时刻就是我回家的时候。"
         },
         {
           "id": "75",
@@ -3731,14 +3731,8 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Missing My Loving Family",
-          "zh": "思念充满爱的家",
-          "words": [
-            {
-              "w": "family affair",
-              "pos": "phr.",
-              "zh": "家事"
-            }
-          ]
+          "zh": "思念我充满爱的家",
+          "words": []
         },
         {
           "para": 1,
@@ -3848,7 +3842,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I will not live [[71|without]] them.",
-          "zh": "我离不开他们。",
+          "zh": "没有他们，我无法生活。",
           "words": [
             {
               "w": "without",
@@ -3866,7 +3860,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "We make a living on our own and we spend time together.",
-          "zh": "我们靠自己谋生，也珍惜相聚的时光。",
+          "zh": "我们靠自己谋生，也一起度过时光。",
           "words": [
             {
               "w": "make a living",
@@ -3895,7 +3889,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "I think doing chores at a young age is good for children's [[73|development]].",
-          "zh": "我认为从小做家务对孩子们的成长发展很有好处。",
+          "zh": "我认为从小做家务对孩子们的发展有好处。",
           "words": [
             {
               "w": "development",

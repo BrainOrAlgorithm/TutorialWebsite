@@ -827,7 +827,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "圣诞节前邻居给格雷夫人带来了什么？",
           "optionsZh": {
             "A": "一些蔬菜。",
-            "B": "一只肥美的大鸭子。",
+            "B": "一只很好的肥鸭子。",
             "C": "一只鸭子和一些水果。"
           }
         }
@@ -1649,7 +1649,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Well, that's [[31|why]] I am here.\"",
-          "zh": "嗯，这就是我站在这里的原因。”",
+          "zh": "嗯，这就是我在这里的原因。”",
           "words": []
         },
         {
@@ -1667,7 +1667,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "And Anne went on to make them [[33|laugh]] by playing jokes on herself.",
-          "zh": "安妮接着通过拿自己开玩笑把大家逗得哈哈大笑。",
+          "zh": "安妮接着通过拿自己开玩笑让他们大笑。",
           "words": [
             {
               "w": "play jokes on",
@@ -1942,7 +1942,7 @@ window.JINAN_PAPERS.push({
             "A": "每样东西都很好吃。",
             "B": "你到的时候正好赶上。",
             "C": "我打算上吉他课。",
-            "D": "我们讨论一下烹饪。"
+            "D": "我们有一场关于烹饪的讨论。"
           }
         }
       ],
@@ -2343,7 +2343,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Help us celebrate a new chapter with our first daughter",
-          "zh": "请与我们一同庆祝我们第一个女儿开启的人生新篇章。",
+          "zh": "请和我们一起庆祝有了第一个女儿的新篇章。",
           "words": [
             {
               "w": "chapter",
@@ -2604,7 +2604,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "以下关于这种小汽车的哪一项表述是不正确的？",
           "optionsZh": {
-            "A": "减少空气污染。",
+            "A": "造成更少的空气污染。",
             "B": "适用于长途旅行。",
             "C": "节省大量汽油。",
             "D": "节省大量停车空间。"
@@ -2713,7 +2713,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "There will be more space for all the cars in cities, and there will also be more space for people to walk in the streets.",
-          "zh": "城市里将有更多空间停放所有汽车，人们在街道上行走也将有更多空间。",
+          "zh": "城市里所有的汽车将有更多空间，人们在街道上行走也将有更多空间。",
           "words": [
             {
               "w": "space",
@@ -2940,7 +2940,7 @@ window.JINAN_PAPERS.push({
               "taste v. 品尝"
             ]
           },
-          "stemZh": "戈特弗里德的爷爷回到老家后做了什么？①拍照 ②品尝越橘酱 ③穿上旧衣服 ④向邻居告别",
+          "stemZh": "戈特弗里德的爷爷回到原来的家后做了什么？①拍照 ②品尝越橘酱 ③穿上旧衣服 ④向邻居告别",
           "optionsZh": {
             "A": "①②",
             "B": "②③",
@@ -3066,7 +3066,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Grandpa hates being in hospital. He wants to go back to his old home. But no one will let him out of the hospital.",
-          "zh": "爷爷讨厌待在医院，想回到自己的老家，但没人肯让他出院。",
+          "zh": "爷爷讨厌待在医院，想回到自己原来的家，但没人肯让他出院。",
           "words": []
         },
         {
@@ -3149,7 +3149,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "The book The Runaways tells us a great story of how much a boy cares about his grandfather.",
-          "zh": "《逃跑者》这本书讲述了一个男孩是多么关爱爷爷的动人故事。",
+          "zh": "《逃跑者》这本书讲述了一个男孩是多么关爱爷爷的很棒的故事。",
           "words": [
             {
               "w": "care about",
@@ -3390,7 +3390,7 @@ window.JINAN_PAPERS.push({
             "A": "大笑。",
             "B": "拼写。",
             "C": "写。",
-            "D": "回答；回应。"
+            "D": "回答。"
           }
         },
         {
@@ -3443,13 +3443,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "en": "Friends are important for everyone, but it's not easy to find friends.",
           "zh": "朋友对每个人都很重要，但找到朋友并不容易。",
-          "words": [
-            {
-              "w": "friendship",
-              "pos": "n.",
-              "zh": "友谊"
-            }
-          ]
+          "words": []
         },
         {
           "para": 1,
@@ -3466,6 +3460,11 @@ window.JINAN_PAPERS.push({
               "w": "do one's best",
               "pos": "phr.",
               "zh": "尽全力"
+            },
+            {
+              "w": "friendship",
+              "pos": "n.",
+              "zh": "友谊"
             }
           ]
         },
@@ -3561,7 +3560,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "They may dislike talking with you and try to walk away.",
-          "zh": "他们可能会讨厌和你说话并试图疏远你。",
+          "zh": "他们可能会讨厌和你说话并试图走开。",
           "words": [
             {
               "w": "walk away",
@@ -3684,7 +3683,7 @@ window.JINAN_PAPERS.push({
               "come from 来自"
             ]
           },
-          "stemZh": "刘龙来自江苏邳州的一个小村庄。"
+          "stemZh": "刘龙______ (come) 自江苏邳州的一个小村庄。"
         },
         {
           "id": "62",
@@ -3706,7 +3705,7 @@ window.JINAN_PAPERS.push({
               "be interested in 对……感兴趣"
             ]
           },
-          "stemZh": "当他还是个孩子时，他就对武术很感兴趣。"
+          "stemZh": "小时候，他对武术很______ (interest)。"
         },
         {
           "id": "63",
@@ -3728,7 +3727,7 @@ window.JINAN_PAPERS.push({
               "by oneself 独自；靠自己"
             ]
           },
-          "stemZh": "六岁时，他试着自己学习武术。"
+          "stemZh": "六岁时，他试着靠______ (him) 学习武术。"
         },
         {
           "id": "64",
@@ -3750,7 +3749,7 @@ window.JINAN_PAPERS.push({
               "decide to do sth. 决定做某事"
             ]
           },
-          "stemZh": "后来，父母知道了他的热爱，决定送他去武术学校。"
+          "stemZh": "后来，他的父母知道了他的热爱，决定______ (send) 他去武术学校。"
         },
         {
           "id": "65",
@@ -3773,7 +3772,7 @@ window.JINAN_PAPERS.push({
               "find v. 发现（过去式 found）"
             ]
           },
-          "stemZh": "一天，当刘龙练习武术时，他发现三个儿子正在模仿他的动作。"
+          "stemZh": "一天，刘龙正在练武时，______ (find) 他的三个儿子正在模仿他的动作。"
         },
         {
           "id": "66",
@@ -3796,7 +3795,7 @@ window.JINAN_PAPERS.push({
               "teach v. 教；教授"
             ]
           },
-          "stemZh": "“嘿，孩子们！如果你们喜欢武术，我就教你们。”"
+          "stemZh": "“嘿，孩子们！如果你们喜欢武术，我______ (teach) 你们。”"
         },
         {
           "id": "67",
@@ -3818,7 +3817,7 @@ window.JINAN_PAPERS.push({
               "villager n. 村民"
             ]
           },
-          "stemZh": "后来，一些村民也把孩子送来学武术。"
+          "stemZh": "后来一些______ (village) 也把孩子送来学武术。"
         },
         {
           "id": "68",
@@ -3840,7 +3839,7 @@ window.JINAN_PAPERS.push({
               "learn from sb. 向某人学习"
             ]
           },
-          "stemZh": "随着越来越多的孩子来向他学习，刘龙开办了一个武术班。"
+          "stemZh": "随着越来越多的孩子来______他学习，刘龙开办了一个武术班。"
         },
         {
           "id": "69",
@@ -3862,7 +3861,7 @@ window.JINAN_PAPERS.push({
               "healthy adj. 健康的（比较级 healthier）"
             ]
           },
-          "stemZh": "“孩子们练习武术越多，他们就会越健康。”刘龙说。"
+          "stemZh": "“孩子们练武越多，身体就会越______ (healthy)。”刘龙说。"
         },
         {
           "id": "70",
@@ -3885,7 +3884,7 @@ window.JINAN_PAPERS.push({
               "happily adv. 快乐地；幸福地"
             ]
           },
-          "stemZh": "他希望孩子们能健康快乐地成长。"
+          "stemZh": "他希望孩子们健康、______ (happy) 地成长。"
         }
       ],
       "translation": [
@@ -4073,12 +4072,12 @@ window.JINAN_PAPERS.push({
         {
           "key": "C",
           "text": "A good-quality toy is a nice gift for children",
-          "zh": "一件高质量的玩具对孩子来说是很好的礼物"
+          "zh": "一件高质量的玩具对孩子来说是不错的礼物"
         },
         {
           "key": "D",
           "text": "The children must be happy when they get the candy.",
-          "zh": "孩子们收到糖果时一定会很开心。"
+          "zh": "孩子们拿到糖果一定会很开心。"
         },
         {
           "key": "E",
@@ -4093,7 +4092,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "G",
           "text": "You can buy something like a pen or a school notebook.",
-          "zh": "你可以买钢笔或学校笔记本之类的东西。"
+          "zh": "你可以买一支钢笔或一本学校笔记本之类的东西。"
         }
       ],
       "handout": {
@@ -4386,13 +4385,7 @@ window.JINAN_PAPERS.push({
           "para": 2,
           "en": "Candy · Take some candy with you during Chinese New Year when you visit a family with children.",
           "zh": "糖果：春节期间拜访有孩子的家庭时带上一些糖果。",
-          "words": [
-            {
-              "w": "tooth",
-              "pos": "n.",
-              "zh": "牙齿（复数 teeth）"
-            }
-          ]
+          "words": []
         },
         {
           "para": 2,
@@ -4404,7 +4397,13 @@ window.JINAN_PAPERS.push({
           "para": 2,
           "en": "However lots of parents don't want their children to eat too much candy because it's not good for their teeth.",
           "zh": "然而许多家长不想让孩子吃太多糖，因为这对他们的牙齿不好。",
-          "words": []
+          "words": [
+            {
+              "w": "tooth",
+              "pos": "n.",
+              "zh": "牙齿（复数 teeth）"
+            }
+          ]
         },
         {
           "para": 3,

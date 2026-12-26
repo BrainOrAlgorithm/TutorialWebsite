@@ -91,7 +91,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Gongbao chicken — ¥36 · Spicy (辛辣的) chicken with peanuts and vegetables. Great for spice fans!",
-          "zh": "宫保鸡丁（36 元）：香辣鸡丁配花生和蔬菜，爱吃辣的人的绝佳选择！",
+          "zh": "宫保鸡丁（36 元）：辣味鸡肉配花生和蔬菜，非常适合爱吃辣的人！",
           "words": [
             {
               "w": "spicy",
@@ -120,7 +120,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Mutton dumplings — ¥22 · Soft dumplings filled with mutton and onions. A filling choice!",
-          "zh": "羊肉饺子（22 元）：皮软馅足的羊肉洋葱饺子，很顶饱的选择！",
+          "zh": "羊肉饺子（22 元）：柔软的饺子，里面包着羊肉和洋葱，是很顶饱的选择！",
           "words": [
             {
               "w": "mutton",
@@ -137,7 +137,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Beef noodles — ¥16 · Soft noodles with beef and cabbage in rich soup. Perfect for cold days!",
-          "zh": "牛肉面（16 元）：筋道软面配牛肉、卷心菜与浓郁汤底，寒冷天气的绝配！",
+          "zh": "牛肉面（16 元）：柔软的面条配牛肉和卷心菜，泡在浓郁的汤里，非常适合冷天！",
           "words": [
             {
               "w": "cabbage",
@@ -183,7 +183,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Sale · Any juice with a cake is ¥25 at tea time, from 2:00 p.m. to 4:00 p.m. Half-price Roast Duck every Monday. Buy one get one free for all ice cream.",
-          "zh": "优惠活动：下午茶时段（下午 2:00 至 4:00）任意果汁配一份蛋糕仅需 25 元；每周一烤鸭半价；所有冰淇淋买一送一。",
+          "zh": "优惠活动：下午茶时段（下午 2:00 至 4:00）任意果汁配一份蛋糕25 元；每周一烤鸭半价；所有冰淇淋买一送一。",
           "words": [
             {
               "w": "sale",
@@ -564,7 +564,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Pete really wants to win, so he plays some tricks and wins the game in the end.",
-          "zh": "皮特实在太想赢了，于是耍了一些小花招，最终赢得了比赛。",
+          "zh": "皮特真的很想赢，于是耍了一些小花招，最终赢得了比赛。",
           "words": [
             {
               "w": "play tricks",
@@ -671,7 +671,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "That is the right way to live life.",
-          "zh": "那才是生活应有的正确方式。",
+          "zh": "那是正确的生活方式。",
           "words": []
         }
       ],
@@ -918,7 +918,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "A long time ago, there were big floods (洪水).",
-          "zh": "很久以前，曾经发生过特大洪水。",
+          "zh": "很久以前，曾经发生过大洪水。",
           "words": [
             {
               "w": "flood",
@@ -930,7 +930,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Because of the wet and dirty water, many people got sick (生病).",
-          "zh": "由于积水潮湿肮脏，许多人生了病。",
+          "zh": "因为那些又湿又脏的水，许多人生了病。",
           "words": [
             {
               "w": "because of",
@@ -1153,8 +1153,8 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "练习八段锦的地点。",
-            "B": "八段锦的具体招式。",
-            "C": "八段锦的历史渊源。",
+            "B": "八段锦的招式。",
+            "C": "八段锦的历史。",
             "D": "练习八段锦的时间。"
           },
           "answer": "C",
@@ -1389,7 +1389,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "For the Vegetable Orchestra (管弦乐队), vegetables are the start of a new kind of music.",
-          "zh": "对于蔬菜管弦乐队来说，蔬菜是一种全新音乐的起点。",
+          "zh": "对于蔬菜管弦乐队来说，蔬菜是一种新音乐的起点。",
           "words": [
             {
               "w": "orchestra",
@@ -1458,7 +1458,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "All of these can cause changes of the sound.",
-          "zh": "所有这些因素都会导致音色的变化。",
+          "zh": "所有这些因素都会导致声音的变化。",
           "words": [
             {
               "w": "cause",
@@ -1499,7 +1499,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "They get their perfect instruments that can play some really fresh sounds.",
-          "zh": "他们得到了能够奏出格外清脆新鲜声响的完美乐器。",
+          "zh": "他们得到了完美的乐器，能够演奏出一些真正新鲜的声音。",
           "words": []
         },
         {
@@ -1528,7 +1528,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The orchestra plays their own kind of jazz music.",
-          "zh": "这支管弦乐队演奏的是他们独树一帜的爵士乐。",
+          "zh": "这支管弦乐队演奏的是他们自己的一种爵士乐。",
           "words": [
             {
               "w": "jazz",
@@ -1540,7 +1540,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Some of the orchestra's pieces are old, while others are improvised (即兴创作的), making each concert completely new.",
-          "zh": "乐队的曲目有些是经典老曲，另一些则是即兴创作的，让每场音乐会都焕然一新。",
+          "zh": "乐队的曲目有些是老的，另一些则是即兴创作的，这让每场音乐会都是全新的。",
           "words": [
             {
               "w": "improvise",
@@ -1563,7 +1563,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "They are cut into pieces and cooked into soups for all to enjoy.",
-          "zh": "它们会被切块熬成鲜汤，供大家一起品尝。",
+          "zh": "它们会被切成块，煮成汤，供大家享用。",
           "words": [
             {
               "w": "cut ... into pieces",
@@ -1720,7 +1720,7 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "在音乐会结束后把蔬菜煮成汤。",
+            "A": "在音乐会结束后把蔬菜煮熟。",
             "B": "挑选不同的蔬菜。",
             "C": "把蔬菜洗净切好。",
             "D": "寻找其他乐队成员。"
@@ -1867,7 +1867,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Many people share a love for its beauty and meaning.",
-          "zh": "许多人共同热爱着它的优美与深意。",
+          "zh": "许多人共同热爱着它的美丽和意义。",
           "words": [
             {
               "w": "beauty",
@@ -2137,7 +2137,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "\"Now I know that's not true. Many countries have their own lion dance style.\"",
-          "zh": "“现在我知道并非如此，许多国家都有自己独特的舞狮风格。”",
+          "zh": "“现在我知道并非如此，许多国家都有自己的舞狮风格。”",
           "words": [
             {
               "w": "style",
@@ -2309,7 +2309,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "A: I'd like noodles with chicken and cabbage. I love chicken!",
-          "zh": "A：我想要鸡肉卷心菜面。我最爱吃鸡肉了！",
+          "zh": "A：我想要鸡肉卷心菜面。我很爱吃鸡肉！",
           "words": [
             {
               "w": "cabbage",
@@ -2333,7 +2333,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "A: Yeah. And you look really fit. [[48|How often do you exercise?]]",
-          "zh": "A：是呀，而且你看起来很健康匀称。你多久锻炼一次？",
+          "zh": "A：是呀，而且你看起来真的很健壮。你多久锻炼一次？",
           "words": [
             {
               "w": "fit",
@@ -2644,7 +2644,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "But what about a big dog that saves [[51|penguins]]?",
-          "zh": "但是，一只拯救企鹅的大狗你听说过吗？",
+          "zh": "但是，一只拯救企鹅的大狗呢？",
           "words": [
             {
               "w": "save",
@@ -2707,7 +2707,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "People are very surprised and [[55|unhappy]], but they don't know how to help.",
-          "zh": "人们既震惊又难过，但不知道该如何帮忙。",
+          "zh": "人们非常惊讶，也很难过，但不知道该如何帮忙。",
           "words": [
             {
               "w": "surprised",
@@ -2770,7 +2770,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "They are usually quiet and calm, [[59|but]] they become brave when animals they protect are in danger.",
-          "zh": "它们平时安静而温顺，但当它们守护的动物处于危险中时，就会变得非常勇敢。",
+          "zh": "它们平时安静而温顺，但当它们守护的动物处于危险中时，就会变得勇敢。",
           "words": [
             {
               "w": "calm",
@@ -2792,7 +2792,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "These dogs mark their places [[60|with]] their smell to keep bad animals away.",
-          "zh": "这些狗用自己的气味标记领地，以赶走凶恶的动物。",
+          "zh": "这些狗用自己的气味标记领地，让坏动物不敢靠近。",
           "words": [
             {
               "w": "mark",
@@ -2860,7 +2860,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "It worked like magic!",
-          "zh": "它竟像魔法一样奏效了！",
+          "zh": "它像魔法一样奏效了！",
           "words": [
             {
               "w": "like magic",
@@ -2884,7 +2884,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "By 2023, the little penguins are going strong and the [[64|number]] of the penguins rises.",
-          "zh": "到 2023 年，小企鹅们茁壮成长，企鹅的数量不断上升。",
+          "zh": "到 2023 年，小企鹅们状况很好，企鹅的数量也上升了。",
           "words": [
             {
               "w": "the number of",
@@ -2919,7 +2919,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "The dogs even become [[65|famous]].",
-          "zh": "这些狗甚至变得非常出名。",
+          "zh": "这些狗甚至变得出名了。",
           "words": [
             {
               "w": "famous",
@@ -2937,7 +2937,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Other animal protection groups around the world now also use dogs to save animals in danger!",
-          "zh": "如今世界各地的其他动物保护组织也开始用狗来拯救处于危险中的动物！",
+          "zh": "如今世界各地的其他动物保护组织也用狗来拯救处于危险中的动物！",
           "words": [
             {
               "w": "protection",
@@ -3686,7 +3686,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "One day, she makes chicken soup for her husband.",
-          "zh": "一天，她给丈夫炖了鸡汤。",
+          "zh": "一天，她给丈夫做了鸡汤。",
           "words": []
         },
         {
@@ -4455,7 +4455,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It's widely known that healthy lifestyle is important.",
-          "zh": "众所周知，健康的生活方式非常重要。",
+          "zh": "众所周知，健康的生活方式很重要。",
           "words": [
             {
               "w": "widely",
@@ -4600,7 +4600,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Small healthy habits today will bring us a bright future.",
-          "zh": "今天小小的健康习惯必将为我们带来光明的未来。",
+          "zh": "今天小小的健康习惯会为我们带来光明的未来。",
           "words": [
             {
               "w": "habit",
@@ -4824,7 +4824,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "Let's take action right now! Small healthy habits today will bring us a bright future.",
-            "zh": "让我们现在就行动起来吧！今天小小的健康习惯必将为我们带来光明的未来。",
+            "zh": "让我们现在就行动起来吧！今天小小的健康习惯会为我们带来光明的未来。",
             "pattern": "Let's take action right now! Small ... will bring us ...",
             "note": "简短有感染力的倡议收尾，紧扣“Healthy Lifestyle, Bright Future”主题。"
           }

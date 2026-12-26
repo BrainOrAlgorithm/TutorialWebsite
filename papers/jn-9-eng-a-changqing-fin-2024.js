@@ -741,7 +741,7 @@ window.JINAN_PAPERS.push({
               "look around 环顾四周"
             ]
           },
-          "stemZh": "舒伯特去餐馆原本是为了做什么？",
+          "stemZh": "舒伯特去餐馆是为了做什么？",
           "optionsZh": {
             "A": "做些食物。",
             "B": "写乐曲。",
@@ -1605,7 +1605,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "I think this is a [[26|chance]] for you to be an extra-good friend.\"",
-          "zh": "我觉得这是你做一个格外贴心的好朋友的机会。”",
+          "zh": "我觉得这是你做一个格外好的朋友的机会。”",
           "words": [
             {
               "w": "chance",
@@ -1615,7 +1615,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "extra-good",
               "pos": "adj.",
-              "zh": "格外好的；贴心的"
+              "zh": "格外好的"
             }
           ]
         },
@@ -2155,7 +2155,7 @@ window.JINAN_PAPERS.push({
             "A": "号召学生参加试演",
             "B": "准备有趣的背景",
             "C": "让灯光追随每只动物",
-            "D": "确保每句台词都被听清"
+            "D": "确保每一个词都能被听见"
           }
         },
         {
@@ -2247,13 +2247,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Not an actor?",
-          "zh": "不想当演员？",
+          "zh": "不是演员？",
           "words": []
         },
         {
           "para": 3,
           "en": "We also need: - Set Design: Someone to draw fun winter backgrounds. He or she also must find things such as umbrellas, gloves and ice skates to use in the play.",
-          "zh": "我们还需要：- 布景设计：负责绘制有趣的冬季背景，并寻找雨伞、手套、滑冰鞋等演出道具。",
+          "zh": "我们还需要：- 布景设计：负责画有趣的冬季背景的人。他或她还必须找来雨伞、手套、滑冰鞋等在剧中使用的东西。",
           "words": [
             {
               "w": "set design",
@@ -2282,7 +2282,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Sound: Someone to make sure every word is heard.",
-          "zh": "音效：负责确保每一句台词都能被观众听清。",
+          "zh": "音效：负责确保每一个词都能被听见。",
           "words": []
         },
         {
@@ -2691,7 +2691,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Find out what you like.",
-          "zh": "去发现你真正喜欢的那一种吧。",
+          "zh": "去发现你喜欢什么吧。",
           "words": [
             {
               "w": "find out",
@@ -2715,13 +2715,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Some people often do exercise, and they can help you.",
-          "zh": "有些经常锻炼的人可以指导你。",
+          "zh": "有些人经常锻炼，他们可以帮助你。",
           "words": []
         },
         {
           "para": 3,
           "en": "Do exercise every day, and you will know what it makes you feel.",
-          "zh": "坚持每天锻炼，你就会切身体会到它带来的美妙感受。",
+          "zh": "每天都锻炼，你就会知道它让你有什么感觉。",
           "words": []
         }
       ]
@@ -2973,7 +2973,7 @@ window.JINAN_PAPERS.push({
               "beat v. 捶打"
             ]
           },
-          "stemZh": "赫哲族人用鱼皮制作衣服的正确步骤顺序是什么？",
+          "stemZh": "赫哲族人用鱼皮制作衣服的正确步骤顺序是什么？\n①用木锤捶打它。②选择合适种类的鱼皮。\n③用柔软的鱼皮做衣服。④把鱼皮稍微晾干。",
           "optionsZh": {
             "A": "①③②④",
             "B": "②③①④",
@@ -2987,6 +2987,12 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "en": "Hezhe people live along the rivers in the northeast of Heilongjiang, China.",
           "zh": "赫哲族人居住在中国黑龙江东北部沿江一带。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Today, Hezhe people are still mainly living on fishing.",
+          "zh": "如今，赫哲族人仍然主要以捕鱼为生。",
           "words": [
             {
               "w": "live on",
@@ -2994,12 +3000,6 @@ window.JINAN_PAPERS.push({
               "zh": "以……为生"
             }
           ]
-        },
-        {
-          "para": 1,
-          "en": "Today, Hezhe people are still mainly living on fishing.",
-          "zh": "如今，赫哲族人仍然主要以捕鱼为生。",
-          "words": []
         },
         {
           "para": 1,
@@ -3057,12 +3057,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Many ethnic groups (少数民族) in history had fish skin culture, but from the Qing Dynasty until now, only Hezhe people kept it.",
-          "zh": "历史上许多民族都曾拥有鱼皮文化，但从清代至今，只有赫哲族完整保留了这一传统。",
+          "zh": "历史上许多少数民族都有过鱼皮文化，但从清代至今，只有赫哲族人保留了它。",
           "words": [
             {
               "w": "ethnic group",
               "pos": "phr.",
-              "zh": "民族"
+              "zh": "少数民族"
             }
           ]
         },
@@ -3075,7 +3075,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "They wore the clothes to celebrate their all kinds of festivals.",
-          "zh": "他们会穿上这些服饰来庆祝各种传统节日。",
+          "zh": "他们会穿上这些服饰来庆祝各种节日。",
           "words": [
             {
               "w": "celebrate",
@@ -3087,7 +3087,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Some young people develop and create modern fish skin paintings using the traditional fish skin cutting, so that the ancient fish skin culture extends (扩展) to tourism, art and other fields.",
-          "zh": "如今，一些年轻人运用传统鱼皮剪刻技艺开发并创作出现代鱼皮画，使古老的鱼皮文化延伸到了旅游、艺术等更多领域。",
+          "zh": "一些年轻人运用传统鱼皮剪刻技艺开发并创作出现代鱼皮画，使古老的鱼皮文化延伸到了旅游、艺术和其他领域。",
           "words": [
             {
               "w": "extend to",
@@ -3121,7 +3121,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "It is our duty to save and protect them.",
-          "zh": "拯救并保护这项非遗技艺是我们的责任。",
+          "zh": "拯救并保护它们是我们的责任。",
           "words": []
         }
       ]
@@ -3245,7 +3245,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "登上珠穆朗玛峰之巅。",
             "B": "气候变化的影响。",
-            "C": "来自珠峰的气象数据。",
+            "C": "来自珠峰的数据。",
             "D": "最高的自动气象站。"
           }
         },
@@ -3331,7 +3331,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "根据文章内容，以下哪项陈述是不正确的？",
           "optionsZh": {
             "A": "中国科学家现在可以直接从珠峰顶部采集数据。",
-            "B": "从珠峰采集并研究数据非常困难。",
+            "B": "从珠峰采集并研究数据很难。",
             "C": "第二高的气象站位于珠峰北侧。",
             "D": "中国在气候变化等领域取得了巨大成就。"
           }
@@ -3431,7 +3431,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "This allows Chinese scientists to directly collect data (数据) for the first time from the top of the world's highest mountain.",
-          "zh": "这使得中国科学家首次能够直接从世界最高峰之巅采集气象数据。",
+          "zh": "这使得中国科学家首次能够直接从世界最高峰之巅采集数据。",
           "words": [
             {
               "w": "directly",
@@ -3569,7 +3569,7 @@ window.JINAN_PAPERS.push({
               "finally adv. 终于；最终"
             ]
           },
-          "stemZh": "经过近25年的准备，他终于获得了进入太空的机会。"
+          "stemZh": "经过近25年的准备，他______(final)获得了进入太空的机会。"
         },
         {
           "id": "62",
@@ -3591,7 +3591,7 @@ window.JINAN_PAPERS.push({
               "in the fields 在田地里"
             ]
           },
-          "stemZh": "由于父母都在田间劳作，他不得不照顾弟弟妹妹。"
+          "stemZh": "由于______(parent)都在田间劳作，他不得不照顾弟弟妹妹。"
         },
         {
           "id": "63",
@@ -3613,7 +3613,7 @@ window.JINAN_PAPERS.push({
               "support v. 赡养；支持"
             ]
           },
-          "stemZh": "那时，他的梦想是上大学，找一份工作养家。"
+          "stemZh": "那时，他的梦想是考上大学，找一份工作______(support)家庭。"
         },
         {
           "id": "64",
@@ -3635,7 +3635,7 @@ window.JINAN_PAPERS.push({
               "PLA Air Force 中国人民解放军空军"
             ]
           },
-          "stemZh": "自1984年以来，邓清明一直是中国人民解放军空军的一员。"
+          "stemZh": "自1984年以来，邓清明一直______(be)中国人民解放军空军的一员。"
         },
         {
           "id": "65",
@@ -3658,7 +3658,7 @@ window.JINAN_PAPERS.push({
               "pilot n. 飞行员"
             ]
           },
-          "stemZh": "多年的艰苦训练使他成为一名优秀的飞行员。"
+          "stemZh": "多年的艰苦训练使他成为______优秀的飞行员，1998年他入选中国首批航天员。"
         },
         {
           "id": "66",
@@ -3680,7 +3680,7 @@ window.JINAN_PAPERS.push({
               "teammate n. 队友"
             ]
           },
-          "stemZh": "他的飞天之路比他的队友们更加漫长。"
+          "stemZh": "他的飞天之路比队友们______(long)。"
         },
         {
           "id": "67",
@@ -3702,7 +3702,7 @@ window.JINAN_PAPERS.push({
               "in the end 最终"
             ]
           },
-          "stemZh": "他几乎把所有时间都花在准备和等待上，最终获得了前往太空的机会。"
+          "stemZh": "他几乎把所有时间都花在准备与等待上，最终______(give)飞往太空的机会。"
         },
         {
           "id": "68",
@@ -3725,7 +3725,7 @@ window.JINAN_PAPERS.push({
               "complain v. 抱怨"
             ]
           },
-          "stemZh": "她照顾全家，从不抱怨。"
+          "stemZh": "她______(take)整个家庭，从无怨言。"
         },
         {
           "id": "69",
@@ -3747,7 +3747,7 @@ window.JINAN_PAPERS.push({
               "set an example to 为……树立榜样"
             ]
           },
-          "stemZh": "“你为我们的女儿树立了榜样，我们为你感到骄傲。”她对他说。"
+          "stemZh": "“你为______(we)女儿树立了榜样，我们为你感到骄傲。”她对他说。"
         },
         {
           "id": "70",
@@ -3770,14 +3770,14 @@ window.JINAN_PAPERS.push({
               "give up 放弃"
             ]
           },
-          "stemZh": "尽管二十五年是一段相当漫长的时光，但邓清明从未放弃。"
+          "stemZh": "______二十五年是一段相当漫长的时光，但邓清明从未放弃。"
         }
       ],
       "translation": [
         {
           "para": 1,
           "en": "Deng Qingming is one of the three Chinese astronauts carrying out China's Shenzhou-15 spaceship mission.",
-          "zh": "邓清明是执行中国神舟十五号载人飞船任务的三名中国航天员之一。",
+          "zh": "邓清明是执行中国神舟十五号飞船任务的三名中国航天员之一。",
           "words": [
             {
               "w": "carry out",
@@ -3985,7 +3985,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "A",
           "text": "Free schoolwork and homework.",
-          "zh": "没有课业和家庭作业。"
+          "zh": "免费的课业和家庭作业。"
         },
         {
           "key": "B",
@@ -4345,13 +4345,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The difference is that interactive walls can also show what students have written on their own desks.",
-          "zh": "不同之处在于，互动墙还能同步展示学生们写在自己课桌上的内容。",
+          "zh": "不同之处在于，互动墙还能展示学生们写在自己课桌上的内容。",
           "words": []
         },
         {
           "para": 2,
           "en": "It can encourage them to take part in classroom activities and to be interested in their learning.",
-          "zh": "这可以鼓励学生积极参与课堂活动，并对学习产生浓厚兴趣。",
+          "zh": "这可以鼓励他们参与课堂活动，并对自己的学习感兴趣。",
           "words": [
             {
               "w": "take part in",
@@ -4429,7 +4429,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "For example, when they learn about a king, they will be able to \"walk\" in his castle.",
-          "zh": "例如，当学习一位国王的历史时，学生们将能够“走进”他的城堡。",
+          "zh": "例如，当他们学习有关一位国王的知识时，他们将能够“走进”他的城堡。",
           "words": []
         },
         {
@@ -4776,7 +4776,7 @@ window.JINAN_PAPERS.push({
               "drive v. 驾驶"
             ]
           },
-          "stemZh": "A：______？（用关键词 teenagers, be allowed 提问）\nB：不，不应该。他们还不够沉稳。",
+          "stemZh": "A：______？（用关键词 teenagers, be allowed 提问）\nB：不，不应该。他们不稳重。",
           "sit": {
             "en": "Should teenagers be allowed to drive?",
             "zh": "青少年应该被允许开车吗？",

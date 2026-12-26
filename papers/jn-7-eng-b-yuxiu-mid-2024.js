@@ -171,7 +171,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They are all waiting to buy tickets (票) of the last train.",
-          "zh": "他们都在排队等着买末班火车的票。",
+          "zh": "他们都在等着买末班火车的票。",
           "words": [
             {
               "w": "wait to do sth.",
@@ -241,7 +241,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Suddenly, an old man comes and says, \"Young man, I have seen what you did to the [[33|woman]].",
-          "zh": "突然，一位老人走过来对他说：“年轻人，我刚才看见了你为那位女士所做的一切。”",
+          "zh": "突然，一位老人走过来对他说：“年轻人，我看见了你为那位女士所做的事。”",
           "words": [
             {
               "w": "suddenly",
@@ -253,7 +253,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I am the manager (经理) of a big company. I need a good young man like you.",
-          "zh": "“我是一家大公司的经理，我正需要像你这样善良的好青年。",
+          "zh": "“我是一家大公司的经理，我需要一个像你这样的好青年。",
           "words": [
             {
               "w": "manager",
@@ -965,7 +965,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Cindy: Really? It's so nice of you! [[38|Does it take you a long time?]]",
-          "zh": "辛迪：真的吗？你真好！走到那里要花很长时间吗？",
+          "zh": "辛迪：真的吗？你真好！那要花你很长时间吗？",
           "words": [
             {
               "w": "take a long time",
@@ -1012,7 +1012,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "Cindy: OK. [[40|Let's go now.]]",
-          "zh": "辛迪：好的。咱们现在出发吧。",
+          "zh": "辛迪：好的。咱们现在走吧。",
           "words": []
         }
       ],
@@ -1647,7 +1647,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Swimmers Wanted",
-          "zh": "招聘游泳教练/辅导员",
+          "zh": "招聘会游泳的人",
           "words": [
             {
               "w": "wanted",
@@ -1671,7 +1671,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Can you help them with swimming on weekends?",
-          "zh": "你能在周末教他们游泳吗？",
+          "zh": "你能在周末帮助他们学游泳吗？",
           "words": [
             {
               "w": "help sb. with sth.",
@@ -2147,7 +2147,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "If they fall into the sea, seabirds and fish will think the pieces are food for them to eat.",
-          "zh": "如果它们掉进海里，海鸟和鱼会把这些碎片当成食物吃掉。",
+          "zh": "如果它们掉进海里，海鸟和鱼会以为这些碎片是给它们吃的食物。",
           "words": [
             {
               "w": "fall into",
@@ -2176,7 +2176,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Paper straws are quite different.",
-          "zh": "纸吸管则截然不同。",
+          "zh": "纸吸管则很不一样。",
           "words": []
         },
         {
@@ -2205,7 +2205,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "They think that using a paper straw will affect (影响) the taste of the drink.",
-          "zh": "他们认为使用纸吸管会影响饮品的口感。",
+          "zh": "他们认为使用纸吸管会影响饮品的味道。",
           "words": [
             {
               "w": "affect",
@@ -2374,7 +2374,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "他们喜欢玻璃吸管和真麦秆吸管",
-            "B": "纸吸管会影响饮品的口感",
+            "B": "纸吸管会影响饮品的味道",
             "C": "纸吸管不容易清洗",
             "D": "还有很多其他吸管可以用"
           },
@@ -2506,13 +2506,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Dark blue jackets. Stripped ties (条纹领带). Gray trousers.",
-          "zh": "深蓝色西装外套、条纹领带、灰色长裤、蓝色连衣裙。",
+          "zh": "深蓝色西装外套。条纹领带。灰色长裤。",
           "words": []
         },
         {
           "para": 1,
           "en": "Blue dresses. These things are all too usual to students at Australia's Kingswood College—they are part of the school uniform.",
-          "zh": "这些东西对澳大利亚金斯伍德学院的学生来说再平常不过——它们都是校服的一部分。",
+          "zh": "蓝色连衣裙。这些东西对澳大利亚金斯伍德学院的学生来说再平常不过——它们都是校服的一部分。",
           "words": [
             {
               "w": "usual",
@@ -2616,7 +2616,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It's found at Kingswood College that having to wear a uniform is difficult to do sports.",
-          "zh": "金斯伍德学院发现，不得不穿传统校服让人很难开展体育运动。",
+          "zh": "金斯伍德学院发现，不得不穿校服让人很难开展体育运动。",
           "words": []
         },
         {
@@ -3224,7 +3224,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "66",
           "stem": "Look! The children ________ (have) a good time flying kites in the park.",
-          "stemZh": "看！孩子们正在公园里开心地放风筝。",
+          "stemZh": "看！孩子们在公园里放风筝，______ (have) 得很开心。",
           "answer": "are having",
           "accept": [
             "are having"
@@ -3292,7 +3292,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "67",
           "stem": "It's cold today. Here's your coat. Please go and get ________ (dress).",
-          "stemZh": "今天很冷。这是你的外套。请去穿好衣服。",
+          "stemZh": "今天很冷。这是你的外套。请去把衣服______ (dress) 好。",
           "answer": "dressed",
           "accept": [
             "dressed"
@@ -3355,7 +3355,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "68",
           "stem": "My mother always ________ (do) some housework before going to bed.",
-          "stemZh": "我妈妈睡觉前总是做一些家务。",
+          "stemZh": "我妈妈睡觉前总是______ (do) 一些家务。",
           "answer": "does",
           "accept": [
             "does"
@@ -3418,7 +3418,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "69",
           "stem": "It takes about 15 minutes ________ (walk) there.",
-          "stemZh": "步行去那里大约需要 15 分钟。",
+          "stemZh": "______ (walk) 去那里大约需要 15 分钟。",
           "answer": "to walk",
           "accept": [
             "to walk"
@@ -3481,7 +3481,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "70",
           "stem": "Boys, don't be ________ (noise). Your father is sleeping now.",
-          "stemZh": "男孩们，不要吵闹。你们的爸爸现在正在睡觉。",
+          "stemZh": "男孩们，不要______ (noise)。你们的爸爸现在正在睡觉。",
           "answer": "noisy",
           "accept": [
             "noisy"
@@ -3572,7 +3572,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Today I want [[71|to tell]] you something about my cousin, Rose.",
-          "zh": "今天我想给你讲讲关于我表妹露丝的一些事情。",
+          "zh": "今天我想告诉你一些关于我表妹露丝的事情。",
           "words": [
             {
               "w": "want to do sth.",
@@ -3601,7 +3601,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Now she lives in Jinan with [[73|her]] parents.",
-          "zh": "现在她和父母一起住在济南。",
+          "zh": "现在她和她的父母一起住在济南。",
           "words": []
         },
         {
@@ -3661,7 +3661,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Her school has many clubs. And she is [[77|in]] the singing club.",
-          "zh": "她的学校有很多社团，她在歌唱社团里。",
+          "zh": "她的学校有很多社团，而且她在歌唱社团里。",
           "words": [
             {
               "w": "be in ... club",
@@ -3673,7 +3673,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "She is [[78|friendly]] and she has many Chinese friends now.",
-          "zh": "她很友好，现在交了许多中国朋友。",
+          "zh": "她很友好，现在有许多中国朋友。",
           "words": [
             {
               "w": "friendly",
@@ -3685,7 +3685,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "But sometimes she [[79|misses]] her friends in America.",
-          "zh": "不过有时她会想念在美国的朋友。",
+          "zh": "但有时她会想念她在美国的朋友。",
           "words": [
             {
               "w": "miss",
@@ -3774,7 +3774,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "73",
           "stem": "Now she lives in Jinan with ______ (she) parents.",
-          "stemZh": "现在她和______ (she) 父母住在济南。",
+          "stemZh": "现在她和______ (she) 父母一起住在济南。",
           "answer": "her",
           "accept": [
             "her"
@@ -3794,7 +3794,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "74",
           "stem": "Her mother isn't a ______ (music), but she can sing very well.",
-          "stemZh": "她的妈妈不是一名______ (music)，但她唱歌唱得非常好。",
+          "stemZh": "她的妈妈不是______ (music)，但她唱歌唱得非常好。",
           "answer": "musician",
           "accept": [
             "musician"
@@ -3852,7 +3852,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "77",
           "stem": "Her school has many clubs. And she is ______ the singing club.",
-          "stemZh": "她的学校有很多社团，她在歌唱社团______。",
+          "stemZh": "她的学校有很多社团，而且她______ 歌唱社团。",
           "answer": "in",
           "accept": [
             "in"
@@ -3910,7 +3910,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "80",
           "stem": "What are they doing now? Rose ______ (make) a model plane with her friend Molly.",
-          "stemZh": "她们现在正在做什么？露丝正和她的朋友莫莉一起______ (make) 飞机模型。",
+          "stemZh": "她们现在正在做什么？露丝和她的朋友莫莉一起______ (make) 飞机模型。",
           "answer": "is making",
           "accept": [
             "is making"
@@ -3947,7 +3947,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Tips for Movie-Goers",
-          "zh": "文明观影小贴士",
+          "zh": "给观影者的小贴士",
           "words": [
             {
               "w": "movie-goer",
@@ -3983,7 +3983,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "[[81|Here are some tips on how to be a good movie-goer.]]",
-          "zh": "下面是一些关于如何成为一名文明观影者的小贴士。",
+          "zh": "下面是一些关于如何做一名好的观影者的小贴士。",
           "words": [
             {
               "w": "tip",
@@ -4018,7 +4018,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[82|Try to arrive no less than 5 minutes before starting time.]] And try not to get up in the middle of the film.",
-          "zh": "尽量在开场前至少提前 5 分钟到达，并且尽量不要在电影中途起身走动。",
+          "zh": "尽量在开场前至少 5 分钟到达，并且尽量不要在电影中途起身走动。",
           "words": [
             {
               "w": "no less than",
@@ -4058,7 +4058,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[83|But you have to stay quiet during the film.]]",
-          "zh": "但是在观影期间你必须保持安静。",
+          "zh": "但你在看电影期间必须保持安静。",
           "words": [
             {
               "w": "stay quiet",
@@ -4070,7 +4070,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The theater is for everyone, so it is important not to talk.",
-          "zh": "电影院是大家的公共场所，所以不说话非常重要。",
+          "zh": "电影院是给每个人的，所以不说话很重要。",
           "words": []
         },
         {
@@ -4100,13 +4100,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[84|Also, don't use them while the movie is on.]]",
-          "zh": "此外，电影放映期间也不要使用它们。",
+          "zh": "而且，电影放映时不要使用它们。",
           "words": []
         },
         {
           "para": 4,
           "en": "The light from the screens can be very bright in the dark theater.",
-          "zh": "屏幕发出的光在昏暗的影厅里会非常刺眼。",
+          "zh": "屏幕发出的光在昏暗的影厅里会非常亮。",
           "words": [
             {
               "w": "screen",
@@ -4152,7 +4152,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "[[85|It's fine to eat and drink during a film.]] But you have to do it quietly.",
-          "zh": "看电影时吃喝本身是可以的，但你必须安静地吃喝。",
+          "zh": "看电影时吃东西和喝饮料是可以的，但你必须安静地吃喝。",
           "words": [
             {
               "w": "quietly",
@@ -4202,7 +4202,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "G",
           "text": "Here are some tips on how to be a good movie-goer.",
-          "zh": "下面是一些如何做一名文明观影者的建议。"
+          "zh": "下面是一些关于如何做一名好的观影者的小贴士。"
         }
       ],
       "questions": [
@@ -4746,7 +4746,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I love music and I am good at playing the guitar, so I'm in the music club.",
-          "zh": "我热爱音乐，而且擅长弹吉他，所以我加入了音乐社团。",
+          "zh": "我热爱音乐，而且擅长弹吉他，所以我在音乐社团里。",
           "words": [
             {
               "w": "be good at doing sth.",
@@ -5038,7 +5038,7 @@ window.JINAN_PAPERS.push({
         "keySentences": [
           {
             "en": "I love music and I am good at playing the guitar, so I'm in the music club.",
-            "zh": "我热爱音乐，而且擅长弹吉他，所以我加入了音乐社团。",
+            "zh": "我热爱音乐，而且擅长弹吉他，所以我在音乐社团里。",
             "pattern": "I love ... and I am good at doing ..., so I'm in ...",
             "note": "一气呵成交代爱好、特长和社团，逻辑清晰。"
           },

@@ -446,7 +446,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "We have our own boats, too.",
-          "zh": "我们还有自己的游船。",
+          "zh": "我们还有自己的船。",
           "words": [
             {
               "w": "own",
@@ -779,7 +779,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I was so worried about my book that I ran to the closest office.",
-          "zh": "我太担心我的书会被淋湿，于是跑进了最近的一间办公室。",
+          "zh": "我太担心我的书了，于是跑向了最近的一间办公室。",
           "words": [
             {
               "w": "be worried about",
@@ -867,7 +867,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I'm sorry to say that I have only <u>one</u>,\" he said.",
-          "zh": "很抱歉，我只有一把伞，”他说。",
+          "zh": "很抱歉，我只有一把，”他说。",
           "words": []
         },
         {
@@ -1011,7 +1011,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "做志愿服务能带来什么帮助？",
           "optionsZh": {
             "A": "以同样的方式看待世界。",
-            "B": "清晰地看清世界。",
+            "B": "清楚地看世界。",
             "C": "让一个人的生活一成不变。",
             "D": "让一个人的生活变得更好。"
           }
@@ -1218,7 +1218,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "You see how little things can change a person's life for the better, which makes everyone a better person.\" Mason, a volunteer said.",
-          "zh": "你会看到微小的善举如何让一个人的生活变得更美好，这也让每个人都成为更好的人。”志愿者梅森说道。",
+          "zh": "你会看到小小的事情如何能让一个人的生活变得更好，这也让每个人都成为更好的人。”志愿者梅森说道。",
           "words": [
             {
               "w": "for the better",
@@ -1394,7 +1394,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "◇ Work with a <u>veteran</u> volunteer.",
-          "zh": "◇ 与经验丰富的资深志愿者一起工作。",
+          "zh": "◇ 与一位资深的志愿者一起工作。",
           "words": [
             {
               "w": "veteran",
@@ -1782,7 +1782,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Now, many astronomers are looking for new planets and new places for humans to live in the future.",
-          "zh": "现在，许多天文学家正在寻找新的行星和供人类未来居住的新家园。",
+          "zh": "现在，许多天文学家正在寻找新的行星和供人类未来居住的新地方。",
           "words": [
             {
               "w": "planet",
@@ -1829,7 +1829,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "More importantly, it is neither too far from nor too near to the Sun for heat and light.",
-          "zh": "更重要的是，地球与太阳的距离不远也不近，正好可以获得适宜的热量与光照。",
+          "zh": "更重要的是，地球离太阳既不太远也不太近，正好可以获得热量与光照。",
           "words": [
             {
               "w": "neither ... nor ...",
@@ -1934,7 +1934,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "That's because there is often water under the rock.",
-          "zh": "那是因为岩石下面往往存在水源。",
+          "zh": "那是因为岩石下面往往有水。",
           "words": []
         },
         {
@@ -2045,7 +2045,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "E",
           "text": "As a result, people need to grow more food to feed everyone.",
-          "zh": "结果，人们需要种植更多的粮食来养活每个人。"
+          "zh": "结果，人们需要种植更多的粮食来养活每一个人。"
         },
         {
           "key": "F",
@@ -2636,7 +2636,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Mark: Are you sure? But it's windy outside.",
-          "zh": "马克：你确定吗？外面正在刮风呢。",
+          "zh": "马克：你确定吗？但是外面在刮风。",
           "words": [
             {
               "w": "windy",
@@ -3656,7 +3656,7 @@ window.JINAN_PAPERS.push({
               "lonely adj. 孤独的；寂寞的"
             ]
           },
-          "stemZh": "她独自一人住在医院里。"
+          "stemZh": "她______ (lonely) 住在医院里。"
         },
         {
           "id": "67",
@@ -3676,7 +3676,7 @@ window.JINAN_PAPERS.push({
               "take care of 照顾；照料"
             ]
           },
-          "stemZh": "所以没有人照顾她。"
+          "stemZh": "所以没有人照顾______她。"
         },
         {
           "id": "68",
@@ -3697,7 +3697,7 @@ window.JINAN_PAPERS.push({
               "fall down 掉落；落下"
             ]
           },
-          "stemZh": "她看着树叶纷纷飘落。"
+          "stemZh": "她看着______ (leaf) 落下来。"
         },
         {
           "id": "69",
@@ -3718,7 +3718,7 @@ window.JINAN_PAPERS.push({
               "day by day 一天天地"
             ]
           },
-          "stemZh": "她的情况一天比一天糟糕得多。"
+          "stemZh": "她的情况一天天变得______ (bad) 得多。"
         },
         {
           "id": "70",
@@ -3739,7 +3739,7 @@ window.JINAN_PAPERS.push({
               "death n. 死亡"
             ]
           },
-          "stemZh": "她产生了一种强烈的死亡预感。"
+          "stemZh": "她有了一种强烈的死亡的______ (feel)。"
         },
         {
           "id": "71",
@@ -3759,7 +3759,7 @@ window.JINAN_PAPERS.push({
               "artist n. 艺术家；画家"
             ]
           },
-          "stemZh": "当一位画家听说这件事后，他想出了一个好主意。"
+          "stemZh": "当______画家听说这件事后，他 (72)______ (come) 出了一个好主意。"
         },
         {
           "id": "72",
@@ -3779,7 +3779,7 @@ window.JINAN_PAPERS.push({
               "come up with 想出；提出"
             ]
           },
-          "stemZh": "当一位画家听说这件事后，他想出了一个好主意。"
+          "stemZh": "当 (71)______画家听说这件事后，他______ (come) 出了一个好主意。"
         },
         {
           "id": "73",
@@ -3800,7 +3800,7 @@ window.JINAN_PAPERS.push({
               "paint v. 画；涂色"
             ]
           },
-          "stemZh": "在一个寒冷的夜晚所有黄叶都落光时，他主动画了一片绿黄相间的叶子并把它放到树上。"
+          "stemZh": "在一个寒冷的夜晚所有黄叶都落尽时，他主动______ (paint) 一片绿黄相间的叶子，并把它放到了树上。"
         },
         {
           "id": "74",
@@ -3821,7 +3821,7 @@ window.JINAN_PAPERS.push({
               "decide to do sth. 决定做某事"
             ]
           },
-          "stemZh": "这位女士如此惊讶，以至于她决定像那片叶子一样坚强地活下去。"
+          "stemZh": "这位女士______惊讶，以至于她决定像那片叶子一样坚强地活下去。"
         },
         {
           "id": "75",
@@ -3842,7 +3842,7 @@ window.JINAN_PAPERS.push({
               "gradually adv. 逐渐地"
             ]
           },
-          "stemZh": "最终，她的身体逐渐好转起来。"
+          "stemZh": "______ (final)，她的身体逐渐好了起来。"
         }
       ],
       "translation": [
@@ -3922,7 +3922,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "She felt lonely.",
-          "zh": "她感到十分孤独。",
+          "zh": "她感到孤独。",
           "words": [
             {
               "w": "lonely",
@@ -3940,7 +3940,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "She saw the [[68|leaves]] fall down.",
-          "zh": "她看着树叶纷纷飘落。",
+          "zh": "她看着树叶落下来。",
           "words": [
             {
               "w": "fall down",
@@ -3976,7 +3976,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "She became much [[69|worse]] day by day.",
-          "zh": "她的身体一天比一天糟糕得多。",
+          "zh": "她的情况一天天变得糟糕得多。",
           "words": [
             {
               "w": "worse",
@@ -3993,7 +3993,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "She got a strong [[70|feeling]] of death.",
-          "zh": "她产生了强烈的死亡预感。",
+          "zh": "她有了一种强烈的死亡的感觉。",
           "words": [
             {
               "w": "feeling",
@@ -4079,7 +4079,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "[[75|Finally]], she gradually (逐渐地) got better.",
-          "zh": "最终，她的身体逐渐康复起来。",
+          "zh": "最终，她的身体逐渐好了起来。",
           "words": [
             {
               "w": "finally",
@@ -4648,7 +4648,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Finally, try to communicate openly with your parents and teachers about your stress, and share some housework like doing the dishes in your spare time.",
-          "zh": "最后，试着向父母和老师坦诚交流你的压力，并在课余时间帮父母分担一些家务，比如洗碗。",
+          "zh": "最后，试着和父母、老师坦诚地交流你的压力，并在课余时间帮父母分担一些家务，比如洗碗。",
           "words": [
             {
               "w": "communicate with",
@@ -4894,7 +4894,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "Finally, try to communicate openly with your parents and teachers about your stress, and share some housework like doing the dishes in your spare time.",
-            "zh": "最后，试着向父母和老师坦诚交流你的压力，并在课余时间帮父母分担一些家务，比如洗碗。",
+            "zh": "最后，试着和父母、老师坦诚地交流你的压力，并在课余时间帮父母分担一些家务，比如洗碗。",
             "pattern": "Finally, try to communicate with ... about ..., and share ...",
             "note": "一条长句流畅融合沟通与分担家务两层信息。"
           }

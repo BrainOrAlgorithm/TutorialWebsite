@@ -706,7 +706,7 @@ window.JINAN_PAPERS.push({
               "hug tightly 紧紧拥抱"
             ]
           },
-          "stemZh": "下列事件的正确顺序是什么？\na. 男士把女孩带到服务台。\nb. 女孩抬起头，男士看到她在哭。\nc. 一位女士赶来抱住了女孩。\nd. 男士在女孩旁边坐下并轻拍她的肩膀。",
+          "stemZh": "下列事件的正确顺序是什么？\na. 男士把女孩带到服务台。\nb. 女孩抬起头，男士看到她在哭。\nc. 一位女士赶来抱住了女孩。\nd. 男士在女孩旁边坐下并碰了碰她的肩膀。",
           "optionsZh": {
             "A": "d-b-a-c",
             "B": "b-d-a-c",
@@ -849,7 +849,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "But he sits down next to her and touches her shoulder (肩膀).",
-          "zh": "但是他在她旁边坐下来，轻轻碰了碰她的肩膀。",
+          "zh": "但是他在她旁边坐下来，碰了碰她的肩膀。",
           "words": [
             {
               "w": "touch",
@@ -902,7 +902,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He takes her to the station's information desk and makes an announcement (广播) over the speakers.",
-          "zh": "他带她来到车站的服务台，并通过广播播报了寻人通知。",
+          "zh": "他带她来到车站的服务台，并通过扬声器播报了一则通知。",
           "words": [
             {
               "w": "information desk",
@@ -1169,7 +1169,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "第3段中画线词“delicate”最可能是什么意思？",
           "optionsZh": {
             "A": "特别的。",
-            "B": "脆弱的。",
+            "B": "虚弱的。",
             "C": "生机勃勃的。",
             "D": "美丽的。"
           }
@@ -1264,7 +1264,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The giant Amazon rainforest in South America has been a mystery for centuries.",
-          "zh": "南美洲辽阔的亚马孙雨林数百年来一直是个谜。",
+          "zh": "南美洲巨大的亚马孙雨林数百年来一直是个谜。",
           "words": [
             {
               "w": "giant",
@@ -1485,7 +1485,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "They are a <u>delicate</u> plant.",
-          "zh": "它们是一种十分脆弱的植物。",
+          "zh": "它们是一种娇弱的植物。",
           "words": [
             {
               "w": "delicate",
@@ -1503,7 +1503,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Actually, the river faces some problems, including drier seasons, wildlife trouble, waste management, and budget (预算) cuts.",
-          "zh": "实际上，这条河面临着一些问题，包括更干旱的季节、野生动物隐患、垃圾管理以及预算削减。",
+          "zh": "实际上，这条河面临着一些问题，包括更干旱的季节、野生动物问题、垃圾管理以及预算削减。",
           "words": [
             {
               "w": "actually",
@@ -1827,7 +1827,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Do you still remember me, Liangliang, an 11-year-old boy from a small village?",
-          "zh": "你还记得我吗，亮亮，那个来自小山村的11岁男孩？",
+          "zh": "你还记得我吗，亮亮，那个来自小村庄的11岁男孩？",
           "words": [
             {
               "w": "village",
@@ -1861,7 +1861,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Thanks to our government and the nice people, the villagers' dream has come true.",
-          "zh": "多亏了我们的政府和热心的人们，村民们的梦想实现了。",
+          "zh": "多亏了我们的政府和好心的人们，村民们的梦想实现了。",
           "words": [
             {
               "w": "thanks to",
@@ -1883,7 +1883,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "There is a big and wide bridge over the river.",
-          "zh": "大河上架起了一座又大又宽的桥。",
+          "zh": "河上有一座又大又宽的桥。",
           "words": [
             {
               "w": "wide",
@@ -1912,7 +1912,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "As for me, with the love and encouragement from kind people, I had no fear on the way to my dream.",
-          "zh": "至于我，带着热心人们的关爱和鼓励，我在追梦的路上毫不畏惧。",
+          "zh": "至于我，带着善良的人们的关爱和鼓励，我在追梦的路上毫不畏惧。",
           "words": [
             {
               "w": "as for",
@@ -1963,7 +1963,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "In fact, with Chinese Dream, great changes have taken place everywhere in China in the last few years.",
-          "zh": "事实上，伴随着中国梦，近几年中国各地都发生了翻天覆地的变化。",
+          "zh": "事实上，伴随着中国梦，近几年中国各地都发生了巨大的变化。",
           "words": [
             {
               "w": "take place",
@@ -3701,7 +3701,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "When you learn to enjoy little things, stay active, and care for others, you will see that happiness is not far away—it is already [[65|around]] you.",
-          "zh": "当你学会享受小事、保持活跃并关爱他人时，你就会发现幸福并不遥远——它其实就在你身边。",
+          "zh": "当你学会享受小事、保持活跃并关爱他人时，你就会发现幸福并不遥远——它已经在你身边了。",
           "words": [
             {
               "w": "care for",
@@ -3761,7 +3761,7 @@ window.JINAN_PAPERS.push({
               "surprise v. 使惊奇；使惊讶"
             ]
           },
-          "stemZh": "去年，洛根让他的计算机老师克里斯蒂·威廉姆斯大吃一惊（______ (surprise)）。"
+          "stemZh": "去年，洛根______ (surprise) 他的计算机老师克里斯蒂·威廉姆斯。"
         },
         {
           "id": "67",
@@ -3863,7 +3863,7 @@ window.JINAN_PAPERS.push({
               "non-profit group 非营利组织"
             ]
           },
-          "stemZh": "到目前为止，他已经______ (give) 了三十多台电脑。"
+          "stemZh": "到目前为止，他______ (give) 三十多台电脑。"
         },
         {
           "id": "72",
@@ -4031,7 +4031,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He had fixed three [[67|computers]]!",
-          "zh": "他竟然修好了三台电脑！",
+          "zh": "他已经修好了三台电脑！",
           "words": []
         },
         {
@@ -4109,7 +4109,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Logan says fixing computers stops e-waste.",
-          "zh": "洛根说修理电脑能减少电子垃圾。",
+          "zh": "洛根说修理电脑能阻止电子垃圾产生。",
           "words": [
             {
               "w": "e-waste",
@@ -4333,7 +4333,7 @@ window.JINAN_PAPERS.push({
               "in the library 在图书馆里"
             ]
           },
-          "stemZh": "A：下雪的时候你妹妹正在做什么？\nB：______。",
+          "stemZh": "A：下雪的时候你的姐姐（或妹妹）正在做什么？\nB：______。",
           "sit": {
             "en": "She was reading a book in the library.",
             "zh": "她在图书馆里，正在读一本书。",

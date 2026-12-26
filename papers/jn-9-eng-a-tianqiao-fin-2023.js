@@ -1666,7 +1666,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "An expensive lottery ticket!\" answered the middle-aged man quickly.",
-          "zh": "一张价值不菲的中奖彩票！”中年男子急切地回答。",
+          "zh": "一张很值钱的彩票！”中年男子很快地回答。",
           "words": []
         },
         {
@@ -1684,7 +1684,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Yesterday evening, when the man knew his ticket was worth $500,000, he was so [[30|excited]]! Then he looked for it everywhere but found nothing. He thought over and over again. [[31|Suddenly]] he realized that he threw the ticket together with the money into the young man's hat!",
-          "zh": "原来昨晚当这位男士得知自己的彩票中了50万美元大奖时，激动万分！随后他到处寻找却一无所获。他思来想去，突然意识到自己把彩票连同零钱一起投进了年轻人的帽子里！",
+          "zh": "原来昨晚当这位男士知道自己的彩票值50万美元时，激动万分！随后他到处寻找却一无所获。他思来想去，突然意识到自己把彩票连同钱一起扔进了年轻人的帽子里！",
           "words": [
             {
               "w": "be worth",
@@ -1826,7 +1826,7 @@ window.JINAN_PAPERS.push({
             "A": "我以前看过它。",
             "B": "而且我非常讨厌它。",
             "C": "我不这么认为。",
-            "D": "但我听说它非常精彩。"
+            "D": "但我听说它很棒。"
           }
         },
         {
@@ -2219,7 +2219,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "When I got up this morning, I was so surprised to find a new watch on my desk. I couldn't help crying.",
-          "zh": "今天早上起床时，我惊喜地发现书桌上放着一块新手表，忍不住哭了出来。",
+          "zh": "今天早上起床时，我非常惊讶地发现书桌上有一块新手表。我忍不住哭了。",
           "words": [
             {
               "w": "surprised",
@@ -2266,7 +2266,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I stayed at school to look for it until very late.",
-          "zh": "我在学校一直待到很晚，四处寻找它。",
+          "zh": "我留在学校找它，一直找到很晚。",
           "words": [
             {
               "w": "look for",
@@ -2290,7 +2290,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "At nine o'clock, Mom called back and told me that Dad was hit by a car on his way to look for me. He was sent to the hospital.",
-          "zh": "九点钟，妈妈打来电话告诉我，爸爸在出门找我的路上被车撞了，已被送往医院。",
+          "zh": "九点钟，妈妈回电话告诉我，爸爸在出门找我的路上被车撞了，已被送往医院。",
           "words": [
             {
               "w": "be sent to",
@@ -2338,7 +2338,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Thank you, Dad, for loving me so much.",
-          "zh": "谢谢您，爸爸，谢谢您如此深沉地爱着我。",
+          "zh": "谢谢您，爸爸，谢谢您这么爱我。",
           "words": []
         }
       ]
@@ -2668,7 +2668,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Research shows that exercising for just 30 minutes can make you feel good!",
-          "zh": "研究表明，只需锻炼30分钟就能让你感觉焕然一新！",
+          "zh": "研究表明，只需锻炼30分钟就能让你感觉很好！",
           "words": []
         },
         {
@@ -2715,7 +2715,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "By sparing the time for yourself and just being alone for a while, you can have a chance to think and get to know yourself better. And you won't behave impulsively (冲动地).",
-          "zh": "给自己留些时间，安静独处一会儿，你就能有机会思考并更深入地了解自己，也不会再冲动行事。",
+          "zh": "给自己留些时间，只是独处一会儿，你就能有机会思考并更好地了解自己，也不会再冲动行事。",
           "words": [
             {
               "w": "impulsively",
@@ -3010,7 +3010,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "每个人都应该保护环境。",
             "B": "我们必须多读书。",
-            "C": "每个人都应该有一辆三轮车。",
+            "C": "每个人都会有一辆三轮车。",
             "D": "我们可以建自己的图书馆。"
           }
         }
@@ -3078,7 +3078,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "There, children line up to exchange plastic cups, bags and other trash for books from Raden's mobile library.",
-          "zh": "在那里，孩子们排起长队，用塑料杯、塑料袋和其他垃圾从拉登的移动图书馆换取书籍。",
+          "zh": "在那里，孩子们排起队，用塑料杯、塑料袋和其他垃圾从拉登的移动图书馆换取书籍。",
           "words": [
             {
               "w": "line up",
@@ -3148,7 +3148,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "She is happy that children spend less time on online games because of the books.",
-          "zh": "看到孩子们因为读书而减少了玩网游的时间，她感到非常开心。",
+          "zh": "看到孩子们因为读书而减少了玩网游的时间，她感到开心。",
           "words": []
         },
         {
@@ -3340,7 +3340,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "第三段主要告诉我们什么？",
           "optionsZh": {
             "A": "钱学森设法回到中国的方式。",
-            "B": "成立一个特别机构的原因。",
+            "B": "成立一个专门机构的原因。",
             "C": "钱学森在制造卫星中扮演的角色。",
             "D": "钱学森为中国作出的贡献。"
           }
@@ -3477,13 +3477,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In the early 1950s, he heard New China had been founded (成立)and decided not to stay in America any longer.",
-          "zh": "20世纪50年代初，得知新中国已经成立，他毅然决定不再留在美国。",
+          "zh": "20世纪50年代初，得知新中国已经成立，他决定不再留在美国。",
           "words": []
         },
         {
           "para": 2,
           "en": "He succeeded in coming back to his motherland in 1955 though the American government tried to stop him.",
-          "zh": "尽管美国政府百般阻挠，他仍于1955年成功回到了祖国。",
+          "zh": "尽管美国政府试图阻止他，他仍于1955年成功回到了祖国。",
           "words": [
             {
               "w": "motherland",
@@ -3669,7 +3669,7 @@ window.JINAN_PAPERS.push({
               "play the piano 弹钢琴"
             ]
           },
-          "stemZh": "“谁正在弹钢琴？听起来太美妙了。”"
+          "stemZh": "“谁______ (play) 钢琴？听起来太美妙了。”客人惊叹道。"
         },
         {
           "id": "62",
@@ -3692,7 +3692,7 @@ window.JINAN_PAPERS.push({
               "fall on 落在……上"
             ]
           },
-          "stemZh": "突然，一滴水落在了他的脸上。"
+          "stemZh": "突然，一滴水落______他的脸上。"
         },
         {
           "id": "63",
@@ -3714,7 +3714,7 @@ window.JINAN_PAPERS.push({
               "angrily adv. 愤怒地；生气地"
             ]
           },
-          "stemZh": "客人怒气冲冲地朝旅馆老板喊道。"
+          "stemZh": "“嘿！楼上住着谁？”客人______ (angry) 朝旅馆老板喊道。"
         },
         {
           "id": "64",
@@ -3736,7 +3736,7 @@ window.JINAN_PAPERS.push({
               "pianist n. 钢琴家"
             ]
           },
-          "stemZh": "“楼上住着一位伟大的钢琴家。”老板答道。"
+          "stemZh": "“楼上住着一位伟大的______ (piano)。”老板答道。"
         },
         {
           "id": "65",
@@ -3758,7 +3758,7 @@ window.JINAN_PAPERS.push({
               "remind sb. not to do sth. 提醒某人不要做某事"
             ]
           },
-          "stemZh": "“我应该提醒他不要把水倒在地板上吗？”老板说。"
+          "stemZh": "“我应该______ (remind) 他不要把水倒在地板上吗？”老板说。"
         },
         {
           "id": "66",
@@ -3782,7 +3782,7 @@ window.JINAN_PAPERS.push({
               "go and see 去看看"
             ]
           },
-          "stemZh": "“不，不用！我可以自己上去看看。”客人说。"
+          "stemZh": "“不，不用！我______ (go) 亲眼看看。”客人说。"
         },
         {
           "id": "67",
@@ -3804,7 +3804,7 @@ window.JINAN_PAPERS.push({
               "lose oneself in 沉浸于……之中"
             ]
           },
-          "stemZh": "透过窗户，他看到那位钢琴家正全神贯注地弹钢琴，身旁放着一盆水。"
+          "stemZh": "透过窗户，他看到那位钢琴家让______ (he) 完全沉浸在弹钢琴之中，身旁放着一盆水。"
         },
         {
           "id": "68",
@@ -3826,7 +3826,7 @@ window.JINAN_PAPERS.push({
               "even though 尽管；即使"
             ]
           },
-          "stemZh": "尽管他的手指变得又红又烫，他也没有停下来。"
+          "stemZh": "______他的手指变得又红又烫，他也没有停下来。"
         },
         {
           "id": "69",
@@ -3849,7 +3849,7 @@ window.JINAN_PAPERS.push({
               "continue to do sth. 继续做某事"
             ]
           },
-          "stemZh": "相反，他把手指放进水里降温，然后继续练习。"
+          "stemZh": "相反，他把手指浸入水中降温，然后继续______ (practice)。"
         },
         {
           "id": "70",
@@ -3872,14 +3872,14 @@ window.JINAN_PAPERS.push({
               "anything else 其他任何事"
             ]
           },
-          "stemZh": "因为他太匆忙了，没有注意到其他任何事情，水泼洒得满地都是。"
+          "stemZh": "因为他太匆忙了，没有注意到其他______ (something)，水泼洒得满地都是。"
         }
       ],
       "translation": [
         {
           "para": 1,
           "en": "In a countryside hotel, a guest was enjoying the beautiful music from upstairs.",
-          "zh": "在一家乡村旅馆里，一位客人正陶醉地欣赏着楼上传来的美妙琴声。",
+          "zh": "在一家乡村旅馆里，一位客人正在欣赏从楼上传来的美妙音乐。",
           "words": [
             {
               "w": "countryside",
@@ -3938,7 +3938,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Who lives upstairs?\" The guest shouted [[63|angrily]] to the owner of the hotel.",
-          "zh": "楼上住着谁？”客人怒气冲冲地朝旅馆老板喊道。",
+          "zh": "楼上住着谁？”客人生气地朝旅馆老板喊道。",
           "words": [
             {
               "w": "shout angrily",
@@ -3986,7 +3986,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "\"Should I [[65|remind]] him not to pour the water on the floor?\" said the owner.",
-          "zh": "“我应该提醒他不要把水倒在地板上吗？”老板问道。",
+          "zh": "“我应该提醒他不要把水倒在地板上吗？”老板说。",
           "words": [
             {
               "w": "remind sb. not to do",
@@ -4004,7 +4004,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "I [[66|can go]] and see myself.\" said the guest.",
-          "zh": "我可以自己上去看看。”客人说。",
+          "zh": "我可以去亲眼看看。”客人说。",
           "words": []
         },
         {
@@ -4016,7 +4016,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Through the window, he saw the pianist losing [[67|himself]] in playing the piano and there was a basin (盆) of water beside him.",
-          "zh": "透过窗户，他看到那位钢琴家正全神贯注地沉浸在弹奏钢琴之中，身旁放着一盆水。",
+          "zh": "透过窗户，他看到那位钢琴家让自己完全沉浸在弹钢琴之中，身旁放着一盆水。",
           "words": [
             {
               "w": "lose oneself in",
@@ -4033,7 +4033,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "The pianist had played the piano for hours.",
-          "zh": "这位钢琴家已经连续弹了几个小时。",
+          "zh": "这位钢琴家已经弹了几个小时的钢琴。",
           "words": []
         },
         {
@@ -4062,7 +4062,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Because he was too rushed to notice [[70|anything]] else, the water splashed (泼洒) all over the floor.",
-          "zh": "因为他太过投入匆忙，没有留意到其他任何事情，水才泼洒得满地都是。",
+          "zh": "因为他太匆忙了，没有注意到其他任何事情，水泼洒得满地都是。",
           "words": [
             {
               "w": "splash",
@@ -4109,7 +4109,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "C",
           "text": "Why not share housework with your family?",
-          "zh": "为什么不和家人分担家务呢？"
+          "zh": "为什么不和家人一起分担家务呢？"
         },
         {
           "key": "D",
@@ -4449,7 +4449,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "However, if we all do some housework, it will seem less annoying (恼人的).",
-          "zh": "不过，如果我们每个人都分担一些家务，它看起来就不会那么让人心烦了。",
+          "zh": "不过，如果我们每个人都做一些家务，它看起来就不会那么让人心烦了。",
           "words": [
             {
               "w": "annoying",
@@ -4533,7 +4533,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "[[74|Learning how to cook a meal is a great skill.]]",
-          "zh": "学会做饭是一项很棒的技能。",
+          "zh": "学习如何做饭是一项很棒的技能。",
           "words": []
         },
         {
@@ -5044,7 +5044,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "First, I will always treat my teachers, parents, and classmates with respect. Second, I plan to learn more about traditional customs and share them with friends around the world.",
-          "zh": "首先，我将始终以礼相待老师、父母和同学。其次，我计划深入了解传统风俗，并与世界各地的朋友分享。",
+          "zh": "首先，我将始终尊重地对待老师、父母和同学。其次，我计划更多地了解传统风俗，并与世界各地的朋友分享。",
           "words": [
             {
               "w": "treat sb. with respect",
@@ -5061,7 +5061,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Let's start from ourselves to pass down and spread China's rich etiquette culture!",
-          "zh": "让我们从自身做起，传承并弘扬中华博大精深的礼仪文化！",
+          "zh": "让我们从自身做起，传承并弘扬中华丰富的礼仪文化！",
           "words": [
             {
               "w": "start from ourselves",
@@ -5271,7 +5271,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "Let's start from ourselves to pass down and spread China's rich etiquette culture!",
-            "zh": "让我们从自身做起，传承并弘扬中华博大精深的礼仪文化！",
+            "zh": "让我们从自身做起，传承并弘扬中华丰富的礼仪文化！",
             "pattern": "Let's start from ourselves to pass down and spread ...",
             "note": "文化传承类征文结尾发出号召的实用亮眼句型。"
           }

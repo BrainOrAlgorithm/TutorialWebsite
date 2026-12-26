@@ -1007,7 +1007,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "So we needed enough water to grow thicker and higher to [[30|stop]] the wind.",
-          "zh": "因此我们需要充足的水分，长得更粗壮、更高大来阻挡狂风。",
+          "zh": "因此我们需要充足的水分，长得更粗壮、更高大来挡住风。",
           "words": [
             {
               "w": "thick",
@@ -1073,7 +1073,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "We can enjoy clear days [[33|without]] worrying about sand storms.\"",
-          "zh": "我们终于可以享受晴朗的日子，不必再担心沙尘暴了。”",
+          "zh": "我们可以享受晴朗的日子，不用担心沙尘暴了。”",
           "words": [
             {
               "w": "worry about",
@@ -1090,7 +1090,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "A young girl jumping up and down came over and [[34|hugged]] me.",
-          "zh": "一个欢快蹦跳的小女孩走过来拥抱了我。",
+          "zh": "一个蹦蹦跳跳的小女孩走过来拥抱了我。",
           "words": [
             {
               "w": "hug",
@@ -2032,6 +2032,12 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "en": "Tom was from a poor family.",
           "zh": "汤姆来自一个贫困家庭。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "His father was a poor worker. His mother had no job and she was often ill.",
+          "zh": "他的父亲是一名穷苦工人，母亲没有工作而且经常生病。",
           "words": [
             {
               "w": "ill",
@@ -2039,12 +2045,6 @@ window.JINAN_PAPERS.push({
               "zh": "生病的"
             }
           ]
-        },
-        {
-          "para": 1,
-          "en": "His father was a poor worker. His mother had no job and she was often ill.",
-          "zh": "他的父亲是一名穷苦工人，母亲没有工作而且经常生病。",
-          "words": []
         },
         {
           "para": 1,
@@ -2157,6 +2157,12 @@ window.JINAN_PAPERS.push({
           "para": 4,
           "en": "After two weeks, Tom got a letter.",
           "zh": "两周后，汤姆收到一封信。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "He was too afraid to open it. At last, he opened it slowly.",
+          "zh": "他太害怕而不敢拆开，最后还是慢慢拆开了。",
           "words": [
             {
               "w": "too ... to ...",
@@ -2167,12 +2173,6 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "He was too afraid to open it. At last, he opened it slowly.",
-          "zh": "他太害怕而不敢拆开，最后还是慢慢拆开了。",
-          "words": []
-        },
-        {
-          "para": 4,
           "en": "Just as he read the first sentence, he began crying.",
           "zh": "刚读完第一句话他就哭了起来。",
           "words": []
@@ -2180,7 +2180,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "However, they were not tears of sadness. They were tears of happiness!",
-          "zh": "然而那并非悲伤的泪水，而是幸福喜悦的泪水！",
+          "zh": "然而那并非悲伤的泪水，而是幸福的泪水！",
           "words": [
             {
               "w": "tear",
@@ -2443,7 +2443,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Apps can teach you things or let you have fun.",
-          "zh": "应用程序能教你知识，也能让你享受乐趣。",
+          "zh": "应用程序能教你一些东西，或者让你玩得开心。",
           "words": []
         },
         {
@@ -2515,7 +2515,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It has a lot of features to help you relax. For example, it has calming sounds like ocean waves (波浪) and rain.",
-          "zh": "它有很多助放松的功能，比如海浪声、雨声等舒缓声音。",
+          "zh": "它有很多帮助你放松的功能。例如，它有海浪声、雨声之类的舒缓声音。",
           "words": [
             {
               "w": "feature",
@@ -2926,7 +2926,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "That is to say, plant-based diets are much healthier for us and kinder to the environment.",
-          "zh": "也就是说，植物性饮食对我们更健康，也对环境更友好。",
+          "zh": "也就是说，植物性饮食对我们来说健康得多，对环境也更友好。",
           "words": [
             {
               "w": "that is to say",
@@ -2938,7 +2938,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "To get this result, researchers compared the influence of eating another portion (一份) of each food with the increased risk of a few illnesses.",
-          "zh": "为得出这一结论，研究人员对比了每多吃一份不同食物对几种疾病风险增加的影响。",
+          "zh": "为得出这一结论，研究人员把每种食物再多吃一份的影响，与几种疾病风险的增加作了比较。",
           "words": [
             {
               "w": "portion",
@@ -2991,7 +2991,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "As well as making the earth warmer, eating too much red meat is known to increase the risk of a few illnesses, such as heart trouble.",
-          "zh": "除了让地球变暖，食用过多红肉还会增加心脏病等几种疾病的发病风险。",
+          "zh": "除了让地球变得更暖之外，人们已经知道，吃太多红肉还会增加患几种疾病的风险，例如心脏病。",
           "words": [
             {
               "w": "as well as",
@@ -3037,7 +3037,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Speaking to the Guardian (英国卫报), Tim Benton of Chatham House (英国皇家国际事务研究所) said, \"If we can give people reasonable official (官方的) advice of what a healthy and green diet is, the world and its people would be in a much better place.\"",
-          "zh": "英国皇家国际事务研究所的蒂姆·本顿对《英国卫报》表示：“如果我们能为人们提供关于健康环保饮食的合理官方建议，世界和人类都将变得更好。”",
+          "zh": "英国皇家国际事务研究所的蒂姆·本顿对《英国卫报》表示：“如果我们能为人们提供关于健康环保饮食的合理官方建议，世界和世界上的人们都会好得多。”",
           "words": [
             {
               "w": "reasonable",
@@ -3327,7 +3327,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "While the main advantage of the high speed rail lines is convenience for people to get from one city to another as quickly as possible, some of these high speed lines have become popular tourist attractions (places that many tourists visit).",
-          "zh": "尽管高铁的主要优势在于方便人们尽可能快地往返城市之间，但部分高铁线路已成为热门旅游胜地（许多游客造访之地）。",
+          "zh": "尽管高铁线路的主要优势在于方便人们尽可能快地从一个城市到另一个城市，但部分高铁线路已成为热门旅游胜地（许多游客造访之地）。",
           "words": [
             {
               "w": "advantage",
@@ -3344,7 +3344,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "A good example of this is the Hefei-Fuzhou high speed line.",
-          "zh": "合福高铁便是其中一个极好的例子。",
+          "zh": "合福高铁便是其中一个很好的例子。",
           "words": []
         },
         {
@@ -3367,7 +3367,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "However, the amazing views are worth it, as the train goes through some of China's most beautiful mountainous areas, including the Huangshan and the Wuyi Mountains Ranges.",
-          "zh": "然而，令人惊叹的风景让这一切都值得，因为列车穿越了包括黄山和武夷山脉在内的中国最美山区。",
+          "zh": "然而，令人惊叹的风景让这一切都值得，因为列车穿过了中国最美丽的一些山区，包括黄山和武夷山脉。",
           "words": [
             {
               "w": "mountainous",
@@ -3379,7 +3379,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "As China has gained skills and knowledge in high speed rail, it is trying to export (出口) its technology to other countries.",
-          "zh": "随着中国在高铁领域掌握了技术与经验，中国正努力向其他国家出口高铁技术。",
+          "zh": "随着中国在高铁领域掌握了技能和知识，中国正努力向其他国家出口高铁技术。",
           "words": [
             {
               "w": "export",
@@ -3415,7 +3415,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Although it is difficult, China will make every effort to take on this plan.",
-          "zh": "尽管困难重重，中国将竭尽全力推进这一计划。",
+          "zh": "尽管这很困难，中国将竭尽全力承担这一计划。",
           "words": [
             {
               "w": "make every effort to",
@@ -3455,7 +3455,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "So this convenience should improve the development within (在……内) and out of China.",
-          "zh": "因此这种便利将促进中国国内外的共同发展。",
+          "zh": "因此，这种便利应该会促进中国国内外的发展。",
           "words": []
         },
         {
@@ -3644,7 +3644,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "高速铁路有哪些优势？",
           "optionsZh": {
-            "A": "它将促进中国国内和国外的发展。",
+            "A": "它应该会促进中国国内和国外的发展。",
             "B": "乘高铁在中国主要城市之间出行只需几个小时。",
             "C": "它将让全国人民更加紧密，并带来深远的社会变革。",
             "D": "以上全部。"
@@ -3734,7 +3734,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Last year, Logan surprised his computer teacher, Kristi McWilliams.",
-          "zh": "去年，洛根令计算机老师克里斯蒂·麦克威廉姆斯刮目相看。",
+          "zh": "去年，洛根让他的计算机老师克里斯蒂·麦克威廉姆斯很惊讶。",
           "words": []
         },
         {
@@ -3830,7 +3830,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "He [[66|has given]] away more than thirty computers so far.",
-          "zh": "到目前为止，他已经捐赠了三十多台电脑。",
+          "zh": "到目前为止，他已经送出了三十多台电脑。",
           "words": [
             {
               "w": "so far",
@@ -3866,7 +3866,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "These devices must be thrown away [[68|correctly]]. If they aren't, they could hurt the environment.",
-          "zh": "这些设备必须得到妥善处理，否则可能会伤害环境。",
+          "zh": "这些设备必须被正确地扔掉。否则，它们可能会伤害环境。",
           "words": [
             {
               "w": "throw away",
@@ -3878,7 +3878,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Next year, Logan will go to college and he [[69|will study]] computer science there.",
-          "zh": "明年洛根将上大学，并在那里学习计算机科学。",
+          "zh": "明年，洛根将上大学，他将在那里学习计算机科学。",
           "words": [
             {
               "w": "computer science",
@@ -3890,7 +3890,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "McWilliams is excited to see what Logan does. She hopes he will open [[70|a]] computer repair shop someday.",
-          "zh": "麦克威廉姆斯很期待看到洛根的作为，希望他有朝一日能开一家电脑维修店。",
+          "zh": "麦克威廉姆斯很期待看到洛根会做些什么。她希望他有朝一日能开一家电脑维修店。",
           "words": [
             {
               "w": "repair shop",
@@ -3921,7 +3921,7 @@ window.JINAN_PAPERS.push({
               "17-year-old adj. 17 岁的"
             ]
           },
-          "stemZh": "洛根·奥伯是一名 17 岁的高中生。"
+          "stemZh": "洛根·奥伯(61)______ (be) 一名 17 岁的高中生。"
         },
         {
           "id": "62",
@@ -3943,7 +3943,7 @@ window.JINAN_PAPERS.push({
               "be able to do 能够做某事"
             ]
           },
-          "stemZh": "但她不认为他能够做到。"
+          "stemZh": "但她并不认为他能(62)______ (do) 到。"
         },
         {
           "id": "63",
@@ -3965,7 +3965,7 @@ window.JINAN_PAPERS.push({
               "fix v. 修理"
             ]
           },
-          "stemZh": "他已经修好了三台电脑！"
+          "stemZh": "他修好了三台(63)______ (computer)！"
         },
         {
           "id": "64",
@@ -3987,7 +3987,7 @@ window.JINAN_PAPERS.push({
               "know more about 对……了解得更多"
             ]
           },
-          "stemZh": "她说洛根对修理电脑的了解可能比她还多。"
+          "stemZh": "她说洛根在修电脑方面懂得可能比她还(64)______ (much)。"
         },
         {
           "id": "65",
@@ -4009,7 +4009,7 @@ window.JINAN_PAPERS.push({
               "need v. 需要"
             ]
           },
-          "stemZh": "他把其中一些电脑送给需要它们的人。"
+          "stemZh": "他把一些电脑送给需要(65)______ (they) 的人。"
         },
         {
           "id": "66",
@@ -4032,7 +4032,7 @@ window.JINAN_PAPERS.push({
               "give away 捐赠"
             ]
           },
-          "stemZh": "到目前为止，他已经送出了三十多台电脑。"
+          "stemZh": "到目前为止，他(66)______ (give) 出了三十多台电脑。"
         },
         {
           "id": "67",
@@ -4054,7 +4054,7 @@ window.JINAN_PAPERS.push({
               "come from 来源于；来自"
             ]
           },
-          "stemZh": "电子垃圾来源于旧电脑和其他设备。"
+          "stemZh": "电子垃圾来(67)______旧电脑和其他设备。"
         },
         {
           "id": "68",
@@ -4076,7 +4076,7 @@ window.JINAN_PAPERS.push({
               "correctly adv. 正确地；妥善地"
             ]
           },
-          "stemZh": "这些设备必须被正确地丢弃处理。"
+          "stemZh": "这些设备必须被(68)______ (correct) 扔掉。"
         },
         {
           "id": "69",
@@ -4100,7 +4100,7 @@ window.JINAN_PAPERS.push({
               "computer science 计算机科学"
             ]
           },
-          "stemZh": "明年洛根将去上大学，并且他将在那里学习计算机科学。"
+          "stemZh": "明年，洛根将上大学，他在那里(69)______ (study) 计算机科学。"
         },
         {
           "id": "70",
@@ -4123,7 +4123,7 @@ window.JINAN_PAPERS.push({
               "someday adv. 有朝一日"
             ]
           },
-          "stemZh": "她希望他有朝一日能开一家电脑维修店。"
+          "stemZh": "她希望他有朝一日能开(70)______电脑维修店。"
         }
       ]
     },
@@ -4154,7 +4154,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "D",
           "text": "That thinking needs to be changed.",
-          "zh": "那种观念需要改变。"
+          "zh": "那种想法需要改变。"
         },
         {
           "key": "E",
@@ -4210,7 +4210,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Doctors do not know why we need sleep, but they all agree that sleep is very important to us.",
-          "zh": "医生们不知道我们为何需要睡眠，但都同意睡眠非常重要。",
+          "zh": "医生们不知道我们为何需要睡眠，但他们都同意睡眠对我们非常重要。",
           "words": []
         },
         {
@@ -4276,7 +4276,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "1. Make a timetable, and stick to it.",
-          "zh": "制定时间表并坚持执行。",
+          "zh": "1. 制定时间表并坚持执行。",
           "words": [
             {
               "w": "timetable",

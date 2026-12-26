@@ -891,7 +891,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Hearing an old man [[32|shouting]] behind us, we ran as fast as possible.",
-          "zh": "听到身后一位老人在大喊，我们拼尽全力飞奔起来。",
+          "zh": "听到身后一位老人在大喊，我们尽可能快地跑。",
           "words": [
             {
               "w": "shout",
@@ -908,7 +908,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "My brother was crying and we were just like headless flies.",
-          "zh": "弟弟一边跑一边哭，我们俩就像无头苍蝇一样四处乱窜。",
+          "zh": "弟弟在哭，我们俩就像无头苍蝇一样。",
           "words": [
             {
               "w": "headless",
@@ -926,7 +926,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "We were all [[33|breathing]] as we ran back to the safety.",
-          "zh": "跑回安全地带时，我们都在大口大口地喘着气。",
+          "zh": "跑回安全地带时，我们都在喘着气。",
           "words": [
             {
               "w": "breathe",
@@ -943,7 +943,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "One of my shoes was gone.",
-          "zh": "我的一只鞋子跑丢了。",
+          "zh": "我的一只鞋子不见了。",
           "words": []
         },
         {
@@ -972,7 +972,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "I suddenly felt that the happiness of my life was in my childhood.",
-          "zh": "我突然觉得，我这一生的快乐就藏在童年里。",
+          "zh": "我突然觉得，我这一生的快乐就在我的童年里。",
           "words": []
         }
       ],
@@ -1198,7 +1198,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Talking About Last Weekend",
-          "zh": "聊聊上周末的出行",
+          "zh": "聊聊上周末",
           "words": []
         },
         {
@@ -1365,7 +1365,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "政府规定。",
-            "B": "节省成本增加。",
+            "B": "省下的钱增加了。",
             "C": "教育优势。",
             "D": "顾客需求。"
           },
@@ -1508,7 +1508,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "45",
           "stem": "In which section of a newspaper can you probably read the passage?",
-          "stemZh": "你最有可能在报纸的哪一个版面读到这篇短文？",
+          "stemZh": "你可能在报纸的哪一个版面读到这篇短文？",
           "options": [
             {
               "key": "A",
@@ -1552,7 +1552,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Singapore's Drink Labels",
-          "zh": "新加坡的饮料营养等级标签",
+          "zh": "新加坡的饮料标签",
           "words": [
             {
               "w": "Singapore",
@@ -1739,7 +1739,7 @@ window.JINAN_PAPERS.push({
             "A": "窑炉。",
             "B": "粘土。",
             "C": "手。",
-            "D": "那个陶碗。"
+            "D": "碗。"
           },
           "answer": "D",
           "score": 2,
@@ -1884,12 +1884,12 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Mark's Visit to Grandma's Pottery Studio",
-          "zh": "马克在奶奶陶器工作室的做陶记",
+          "zh": "马克去奶奶的陶器工作室",
           "words": [
             {
               "w": "pottery",
               "pos": "n.",
-              "zh": "陶器"
+              "zh": "陶器；制陶"
             }
           ]
         },
@@ -2033,7 +2033,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Mark was happy when he looked at his work.",
-          "zh": "马克看着自己的作品开心极了。",
+          "zh": "马克看着自己的作品很开心。",
           "words": []
         },
         {
@@ -2074,7 +2074,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Mark said he would follow Grandma's words.",
-          "zh": "马克说他一定会牢记奶奶的话。",
+          "zh": "马克说他会照奶奶的话去做。",
           "words": []
         }
       ],
@@ -2262,7 +2262,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "55",
           "stem": "What will the writer probably talk about next?",
-          "stemZh": "作者接下来最有可能谈论什么？",
+          "stemZh": "作者接下来可能谈论什么？",
           "options": [
             {
               "key": "A",
@@ -2307,13 +2307,7 @@ window.JINAN_PAPERS.push({
           "heading": true,
           "en": "Scanning Pollution Beneath the Sea",
           "zh": "探测海底污染",
-          "words": [
-            {
-              "w": "underwater",
-              "pos": "adj.",
-              "zh": "水下的"
-            }
-          ]
+          "words": []
         },
         {
           "para": 1,
@@ -2324,13 +2318,18 @@ window.JINAN_PAPERS.push({
               "w": "at the bottom of",
               "pos": "phr.",
               "zh": "在……底部"
+            },
+            {
+              "w": "underwater",
+              "pos": "adj.",
+              "zh": "水下的"
             }
           ]
         },
         {
           "para": 1,
           "en": "The robot will help clean-up teams find the rubbish and give them a chance to remove the things that can cause the most harm to the environment.",
-          "zh": "这款机器人将帮助清理团队定位垃圾，让他们有机会优先清除那些对环境危害最大的物品。",
+          "zh": "这款机器人将帮助清理团队定位垃圾，让他们有机会清除那些对环境危害最大的物品。",
           "words": [
             {
               "w": "remove",
@@ -2424,7 +2423,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "It is not always possible for clean-up teams to remove all the rubbish they find underwater, because there is something more important to clean.",
-          "zh": "清理团队并不总能清除在水下发现的全部垃圾，因为有更紧要的污染物需要优先清理。",
+          "zh": "清理团队并不总能清除在水下发现的全部垃圾，因为有更重要的东西要清理。",
           "words": []
         },
         {
@@ -2453,7 +2452,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "\"So if you know there's an area with a lot of glass, you probably can <u>ignore</u> that.",
-          "zh": "“所以如果你知道某片区域有大量玻璃，大概率可以先忽略它。",
+          "zh": "“所以如果你知道某片区域有大量玻璃，你大概可以忽略它。",
           "words": [
             {
               "w": "ignore",
@@ -2465,7 +2464,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Instead, you should pay attention to the things that are putting heavy metals into the environment.\"",
-          "zh": "相反，你应该重点关注那些正在向环境中释放重金属的东西。”",
+          "zh": "相反，你应该关注那些正在向环境中释放重金属的东西。”",
           "words": [
             {
               "w": "pay attention to",
@@ -2559,7 +2558,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "57",
           "stem": "What does the underlined word \"girth\" in the third paragraph probably mean?",
-          "stemZh": "第 3 段中画线词“girth”的意思最可能是什么？",
+          "stemZh": "第 3 段中画线词“girth”的意思可能是什么？",
           "options": [
             {
               "key": "A",
@@ -2580,7 +2579,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "健康。",
-            "B": "宽度（周长/粗细）。",
+            "B": "宽度。",
             "C": "温暖。",
             "D": "重量。"
           },
@@ -2641,7 +2640,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "59",
           "stem": "What would probably be discussed in the next part?",
-          "stemZh": "文章下一部分最有可能讨论什么？",
+          "stemZh": "文章下一部分可能讨论什么？",
           "options": [
             {
               "key": "A",
@@ -2663,7 +2662,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "鲸鱼原本熟悉的路线。",
             "B": "把鲸鱼留在淡水中采取的措施。",
-            "C": "帮助鲸鱼重返自然海洋环境的方法。",
+            "C": "帮助鲸鱼重返它们的自然环境的方法。",
             "D": "关于鲸鱼能在淡水中存活多久的研究。"
           },
           "answer": "C",
@@ -2773,7 +2772,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In general, some experts say that it is uncommon to see whales in fresh water for more than a few weeks because most whales are built for salt water environments.",
-          "zh": "总体而言，一些专家表示，鲸鱼在淡水中停留超过几周是十分罕见的，因为大多数鲸鱼的身体构造天生适合海水环境。",
+          "zh": "总体而言，一些专家表示，鲸鱼在淡水中停留超过几周是不常见的，因为大多数鲸鱼的身体构造天生适合海水环境。",
           "words": [
             {
               "w": "in general",
@@ -2838,7 +2837,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Most whales swim in water that is at least 20 feet (6.1 m) deep.",
-          "zh": "大多数鲸鱼习惯在至少 20 英尺（6.1 米）深的水域中游动。",
+          "zh": "大多数鲸鱼在至少 20 英尺（6.1 米）深的水域中游动。",
           "words": [
             {
               "w": "at least",
@@ -2969,7 +2968,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "61",
           "stem": "In the past, most people there ______ (make) a living by cutting down trees.",
-          "stemZh": "在过去，那里的大多数人靠砍树来______ (make) 谋生。",
+          "stemZh": "过去，那里的大多数人靠砍伐树木______ (make) 生活。",
           "answer": "made",
           "accept": [
             "made"
@@ -2989,7 +2988,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "62",
           "stem": "The snow season at the farm can last up to seven ______ (month) a year.",
-          "stemZh": "林场的雪季一年最长可以持续七个______ (month)。",
+          "stemZh": "林场的雪季一年最长可达七个______ (month)。",
           "answer": "months",
           "accept": [
             "months"
@@ -3009,7 +3008,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "63",
           "stem": "Many workers had to find other jobs ______ (slow).",
-          "stemZh": "许多工人不得不______ (slow) 另找其他工作。",
+          "stemZh": "许多工人不得不______ (slow) 找其他工作。",
           "answer": "slowly",
           "accept": [
             "slowly"
@@ -3028,7 +3027,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "64",
           "stem": "\"At that time, these workers ______ (encourage) to work in the tourism area, but many people were afraid to try.\"",
-          "stemZh": "“那时，这些工人______ (encourage) 去旅游区工作，但很多人不敢尝试。”",
+          "stemZh": "“那时，这些工人______ (encourage) 到旅游领域工作，但许多人不敢尝试。”",
           "answer": "were encouraged",
           "accept": [
             "were encouraged"
@@ -3048,7 +3047,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "65",
           "stem": "Few families were brave enough ______ (provide) hotels, but I was a brave one.",
-          "stemZh": "很少有家庭足够勇敢去______ (provide) 旅馆，但我是勇敢的那一个。",
+          "stemZh": "很少有家庭有足够的勇气______ (provide) 旅馆，但我是勇敢的那一个。",
           "answer": "to provide",
           "accept": [
             "to provide"
@@ -3068,7 +3067,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "66",
           "stem": "The high mountains, thick forest and proper temperature make snow there ______ special that more and more visitors go to visit the farm.",
-          "stemZh": "高山、密林和适宜的温度使那里的雪______特别，以至于越来越多的游客前来林场游览。",
+          "stemZh": "高高的山、茂密的森林和适宜的温度使那里的雪______特别，以至于越来越多的游客前来林场游览。",
           "answer": "so",
           "accept": [
             "so"
@@ -3108,7 +3107,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "68",
           "stem": "The \"Snow Town\" has also been trying ______ (it) best to provide better service for the tourists.",
-          "stemZh": "“雪乡”也一直在尽______ (it) 最大努力为游客提供更好的服务。",
+          "stemZh": "“雪乡”也一直在尽______ (it) 最大的努力为游客提供更好的服务。",
           "answer": "its",
           "accept": [
             "its"
@@ -3128,7 +3127,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "69",
           "stem": "It is going to make itself one of ______ (popular) places for visitors.",
-          "stemZh": "它正努力把自己打造成最受游客欢迎的地方之一。",
+          "stemZh": "它打算让自己成为游客眼中______ (popular) 的地方之一。",
           "answer": "the most popular",
           "accept": [
             "the most popular"
@@ -3172,6 +3171,12 @@ window.JINAN_PAPERS.push({
           "heading": true,
           "en": "Fan Zhaoyi and Snow Town",
           "zh": "樊兆义与“雪乡”",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Fan Zhaoyi is a hotel owner at \"Snow Town\".",
+          "zh": "樊兆义是“雪乡”的一位旅馆老板。",
           "words": [
             {
               "w": "owner",
@@ -3182,14 +3187,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Fan Zhaoyi is a hotel owner at \"Snow Town\".",
-          "zh": "樊兆义是“雪乡”的一位旅馆老板。",
-          "words": []
-        },
-        {
-          "para": 1,
           "en": "In the past, most people there [[61|made]] a living by cutting down trees.",
-          "zh": "过去，那里的大多数人靠砍伐树木谋生。",
+          "zh": "过去，那里的大多数人靠砍伐树木维持生活。",
           "words": [
             {
               "w": "make a living",
@@ -3219,13 +3218,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Many workers had to find other jobs [[63|slowly]].",
-          "zh": "许多工人不得不慢慢另寻其他出路。",
+          "zh": "许多工人不得不慢慢地找其他工作。",
           "words": []
         },
         {
           "para": 2,
           "en": "\"At that time, these workers [[64|were encouraged]] to work in the tourism area, but many people were afraid to try.",
-          "zh": "“那时，这些工人被鼓励投身旅游行业，但许多人不敢尝试。",
+          "zh": "“那时，这些工人被鼓励到旅游领域工作，但许多人不敢尝试。",
           "words": [
             {
               "w": "tourism",
@@ -3237,7 +3236,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Few families were brave enough [[65|to provide]] hotels, but I was a brave one,\" Fan said.",
-          "zh": "很少有家庭有勇气开办旅馆，但我成了勇敢的那一个，”樊兆义说。",
+          "zh": "很少有家庭有足够的勇气提供旅馆，但我是勇敢的那一个，”樊兆义说。",
           "words": [
             {
               "w": "provide",
@@ -3261,7 +3260,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The high mountains, thick forest and proper temperature make snow there [[66|so]] special that more and more visitors go to visit the farm.",
-          "zh": "巍峨的高山、茂密的森林和适宜的气温，让那里的积雪如此独特，吸引了越来越多的游客前来林场游览。",
+          "zh": "高高的山、茂密的森林和适宜的温度使那里的雪如此特别，以至于越来越多的游客前来林场游览。",
           "words": [
             {
               "w": "proper",
@@ -3273,7 +3272,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "\"I prepared four rooms in the [[67|first]] year and started to make money later,\" Fan said.",
-          "zh": "“第一年我准备了四间客房，后来就开始赚钱了，”樊兆义说。",
+          "zh": "“我在第一年准备了四间客房，后来就开始赚钱了，”樊兆义说。",
           "words": []
         },
         {
@@ -3285,7 +3284,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The \"Snow Town\" has also been trying [[68|its]] best to provide better service for the tourists.",
-          "zh": "“雪乡”也一直在竭尽全力为游客提供更优质的服务。",
+          "zh": "“雪乡”也一直在尽它最大的努力为游客提供更好的服务。",
           "words": [
             {
               "w": "try one's best",
@@ -3297,13 +3296,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It is going to make itself one of [[69|the most popular]] places for visitors.",
-          "zh": "它正致力于将自己打造成最受游客欢迎的目的地之一。",
+          "zh": "它打算让自己成为游客眼中最受欢迎的地方之一。",
           "words": []
         },
         {
           "para": 5,
           "en": "Last year, the winter tourist season at the \"Snow Town\" began, and 100,000 tickets were pre-sold.",
-          "zh": "去年，“雪乡”冬季旅游季一经开启，便预售出了十万张门票。",
+          "zh": "去年，“雪乡”的冬季旅游季开始了，预售出了十万张门票。",
           "words": [
             {
               "w": "pre-sell",
@@ -3315,7 +3314,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "The white snow and red lanterns [[70|won]] the hearts of thousands of tourists from all over the world before long.",
-          "zh": "洁白的积雪与火红的灯笼不久便赢得了世界各地成千上万游客的喜爱。",
+          "zh": "白雪与红灯笼不久便赢得了来自世界各地成千上万名游客的心。",
           "words": [
             {
               "w": "lantern",
@@ -3348,7 +3347,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "A",
           "text": "As a matter of fact, your problems absolutely aren't the worst.",
-          "zh": "事实上，你的烦恼绝对不是最糟糕的。"
+          "zh": "事实上，你的问题绝对不是最糟糕的。"
         },
         {
           "key": "B",
@@ -3373,7 +3372,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "F",
           "text": "By doing this, imagine yourself throwing away the problems from your life.",
-          "zh": "通过这样做，想象自己正把烦恼从生活中丢掉。"
+          "zh": "通过这样做，想象自己正把问题从生活中丢掉。"
         },
         {
           "key": "G",
@@ -3470,7 +3469,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "How to Deal with Life's Problems",
-          "zh": "如何应对生活中的烦恼",
+          "zh": "如何应对生活中的问题",
           "words": [
             {
               "w": "deal with",
@@ -3482,7 +3481,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Although problems are a part of our lives, it certainly doesn't mean that we let them rule our lives forever.",
-          "zh": "虽然烦恼是我们生活的一部分，但这绝不意味着我们要任由它们永远主宰我们的生活。",
+          "zh": "虽然问题是我们生活的一部分，但这绝不意味着我们要任由它们永远主宰我们的生活。",
           "words": [
             {
               "w": "rule",
@@ -3494,7 +3493,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "One day or another, you'll have to stand up and say, \"Problems, I don't want you in my life.\"",
-          "zh": "总有一天，你必须站出来说：“烦恼，我不欢迎你待在我的生活里。”",
+          "zh": "总有一天，你必须站出来说：“问题，我不想让你待在我的生活里。”",
           "words": []
         },
         {
@@ -3512,7 +3511,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Problems with friends, parents, girlfriends, husbands, and children — the list goes on.",
-          "zh": "与朋友、父母、伴侣和孩子之间的问题——这样的清单列都列不完。",
+          "zh": "与朋友、父母、女朋友、丈夫和孩子之间的问题——这样的清单列都列不完。",
           "words": []
         },
         {
@@ -3536,7 +3535,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Now read on to know how to solve your problems.",
-          "zh": "现在请继续往下读，了解如何解决你的烦恼。",
+          "zh": "现在请继续往下读，了解如何解决你的问题。",
           "words": [
             {
               "w": "read on",
@@ -3554,7 +3553,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "What most of us think is that our problems can be understood only by ourselves and that no talking is going to help.",
-          "zh": "我们大多数人以为，自己的烦恼只有自己能懂，说出来也没用。",
+          "zh": "我们大多数人以为，自己的问题只有自己能懂，说出来也没用。",
           "words": []
         },
         {
@@ -3583,13 +3582,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Write down your problems.",
-          "zh": "把你的烦恼写下来。",
+          "zh": "把你的问题写下来。",
           "words": []
         },
         {
           "para": 4,
           "en": "Having a personal diary can also be of great help if you don't want a real person to talk with.",
-          "zh": "如果你不想找身边的人倾诉，写个人日记也能帮上大忙。",
+          "zh": "如果你不想找一个真实的人倾诉，写个人日记也能帮上大忙。",
           "words": [
             {
               "w": "be of great help",
@@ -3601,19 +3600,19 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "When you write down your problems, you are setting free all the tension (焦虑) from your system.",
-          "zh": "当你写下烦恼时，你正在把身心的所有焦虑释放出来。",
+          "zh": "当你写下你的问题时，你正在把身心的所有焦虑释放出来。",
           "words": []
         },
         {
           "para": 4,
           "en": "You can try throwing away the paper on which you wrote your problems.",
-          "zh": "你可以试着把写着烦恼的那张纸扔掉。",
+          "zh": "你可以试着把写着你的问题的那张纸扔掉。",
           "words": []
         },
         {
           "para": 4,
           "en": "[[73|By doing this, imagine yourself throwing away the problems from your life.]]",
-          "zh": "通过这样做，想象自己正把烦恼从生活中丢掉。",
+          "zh": "通过这样做，想象自己正把问题从生活中丢掉。",
           "words": []
         },
         {
@@ -3661,7 +3660,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "[[75|As a matter of fact, your problems absolutely aren't the worst.]]",
-          "zh": "事实上，你的烦恼绝对不是最糟糕的。",
+          "zh": "事实上，你的问题绝对不是最糟糕的。",
           "words": [
             {
               "w": "absolutely",
@@ -3685,7 +3684,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Your problems might just seem bigger and worse, but in reality they can be solved.",
-          "zh": "你的烦恼可能只是看起来更大、更糟，但实际上都是能够解决的。",
+          "zh": "你的问题可能只是看起来更大、更糟，但实际上都是能够解决的。",
           "words": [
             {
               "w": "in reality",
@@ -4222,7 +4221,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "We collected golden leaves together in a nearby park, and she spent a whole evening pressing the prettiest one onto a card with the words \"Keep shining\" written on the back.",
-          "zh": "我们一起在附近的公园收集了金黄的落叶，她花了一整个晚上，把最漂亮的那片叶子压印在一张卡片上，并在背面写下了“继续闪耀”的字样。",
+          "zh": "我们一起在附近的公园收集了金黄的树叶，她花了一整个晚上，把最漂亮的那片叶子压印在一张卡片上，并在背面写下了“继续闪耀”的字样。",
           "words": [
             {
               "w": "press",
@@ -4256,7 +4255,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It always reminds me of her encouragement and gives me the courage to keep moving forward.",
-          "zh": "它总能唤起我对她鼓励的记忆，并赋予我继续勇往直前的勇气。",
+          "zh": "它总让我想起她的鼓励，并给我继续前进的勇气。",
           "words": [
             {
               "w": "remind sb. of sth.",
@@ -4442,7 +4441,7 @@ window.JINAN_PAPERS.push({
           {
             "w": "keep moving forward",
             "pos": "v. phr.",
-            "zh": "继续勇往直前",
+            "zh": "继续前进",
             "note": "keep doing sth. 表示“持续不断做某事”",
             "inEssay": "gives me the courage to keep moving forward",
             "inEssayZh": "赋予我继续前行的勇气"
@@ -4469,7 +4468,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "It always reminds me of her encouragement and gives me the courage to keep moving forward.",
-            "zh": "它总能唤起我对她鼓励的记忆，并赋予我继续勇往直前的勇气。",
+            "zh": "它总让我想起她的鼓励，并给我继续前进的勇气。",
             "pattern": "remind sb. of ... and give sb. the courage to do ...",
             "note": "并列谓语收束全文，温暖真挚且富有成长力量。"
           }

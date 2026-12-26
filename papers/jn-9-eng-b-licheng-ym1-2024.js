@@ -675,7 +675,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Dressed poorly, he was standing in front of the counter (柜台) while counting coins slowly to buy just one bottle of water.",
-          "zh": "他衣着简朴，站在柜台前慢慢数着硬币，只想买一瓶水。",
+          "zh": "他穿得很破旧，站在柜台前慢慢数着硬币，只想买一瓶水。",
           "words": [
             {
               "w": "counter",
@@ -810,7 +810,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "She waves, makes eye contact (接触) and says \"hi\" to people on the street.",
-          "zh": "在街上，她会挥手、注视对方并微笑着向人打招呼。",
+          "zh": "在街上，她会向人们挥手，和他们进行眼神接触，并对他们说“嗨”。",
           "words": [
             {
               "w": "eye contact",
@@ -933,7 +933,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "32",
           "stem": "Why do Olympic runners often yawn before a race?",
-          "stemZh": "奥运会短跑运动员为什么经常在赛前打哈欠？",
+          "stemZh": "奥运会赛跑运动员为什么经常在赛前打哈欠？",
           "options": [
             {
               "key": "A",
@@ -1244,7 +1244,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Olympic runners, for example, often yawn before a race.",
-          "zh": "例如，奥运会径赛运动员就经常在赛前打哈欠。",
+          "zh": "例如，奥运会赛跑运动员就经常在赛前打哈欠。",
           "words": [
             {
               "w": "for example",
@@ -1279,7 +1279,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Some scientists believe that yawning makes you notice things more quickly.",
-          "zh": "一些科学家认为，打哈欠能让你更迅速地察觉周围的事物。",
+          "zh": "一些科学家认为，打哈欠能让你更迅速地察觉事物。",
           "words": [
             {
               "w": "notice",
@@ -1291,7 +1291,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "When you yawn, you breathe deeply.",
-          "zh": "打哈欠时，你会深深吸一口气。",
+          "zh": "打哈欠时，你会深深地呼吸。",
           "words": [
             {
               "w": "deeply",
@@ -1373,7 +1373,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "That is probably because yawning does not hurt. It is just something we do.",
-          "zh": "这大概是因为打哈欠并没有什么害处，它只是我们自然而然会做的事。",
+          "zh": "这大概是因为打哈欠并没有什么害处，它只是我们会做的一件事。",
           "words": [
             {
               "w": "hurt",
@@ -1891,7 +1891,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "But noise pollution is another necessary thing we need to be monitoring.",
-          "zh": "但噪声污染是另一件我们必须持续监测的重要问题。",
+          "zh": "但噪声污染是我们需要监测的另一件必要的事情。",
           "words": [
             {
               "w": "monitor",
@@ -1921,18 +1921,13 @@ window.JINAN_PAPERS.push({
               "w": "deal with",
               "pos": "phr.",
               "zh": "处理；应对"
-            },
-            {
-              "w": "undo",
-              "pos": "v.",
-              "zh": "消除；撤销"
             }
           ]
         },
         {
           "para": 6,
           "en": "You can reduce or turn off sound immediately.",
-          "zh": "你可以立刻减小或关闭声源。",
+          "zh": "你可以立刻减小或关掉声音。",
           "words": [
             {
               "w": "immediately",
@@ -1944,8 +1939,14 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "It's not like plastics or climate change, which are much harder to undo.",
-          "zh": "它不像塑料污染或气候变化那样更难消除后果。",
-          "words": []
+          "zh": "它不像塑料或气候变化，那些要难消除得多。",
+          "words": [
+            {
+              "w": "undo",
+              "pos": "v.",
+              "zh": "消除；撤销"
+            }
+          ]
         }
       ],
       "passage": [
@@ -1987,7 +1988,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "E",
           "text": "About half of those parents reported that their kids did volunteer work.",
-          "zh": "大约一半的这些家长报告说他们的孩子做过志愿工作。"
+          "zh": "这些家长中大约有一半报告说，他们的孩子做过志愿工作。"
         },
         {
           "key": "F",
@@ -2198,7 +2199,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[42|About half of those parents reported that their kids did volunteer work.]]",
-          "zh": "大约一半的家长报告说他们的孩子做过志愿工作。",
+          "zh": "这些家长中大约有一半报告说，他们的孩子做过志愿工作。",
           "words": []
         },
         {
@@ -2257,7 +2258,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "So it's impossible to say for sure that volunteering leads to better mental and physical health.",
-          "zh": "因此无法确切断言志愿服务直接带来了更好的身心健康。",
+          "zh": "因此无法确切断言志愿服务会带来更好的身心健康。",
           "words": [
             {
               "w": "lead to",
@@ -2558,7 +2559,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "我去看望祖父母了。",
             "B": "天气非常热。",
-            "C": "我在为一场重要考试复习。",
+            "C": "我当时在为一场重要的考试复习。",
             "D": "我不喜欢汨罗市。"
           },
           "answer": "C",
@@ -2616,7 +2617,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Mark: Oh, surprising. [[46|Why did you go there?]]",
-          "zh": "马克：哦，真令人惊喜。你为什么去那里？",
+          "zh": "马克：哦，真令人惊讶。你为什么去那里？",
           "words": [
             {
               "w": "surprising",
@@ -2682,7 +2683,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 13,
           "en": "Mark: Yes, I do. But [[50|I studied for an important test.]] I will take it on the morning of June 15th.",
-          "zh": "马克：是的，我喜欢。不过我在为一场重要的考试复习。我将在 6 月 15 日上午参加考试。",
+          "zh": "马克：是的，我喜欢。不过我当时在为一场重要的考试复习。我将在 6 月 15 日上午参加考试。",
           "words": [
             {
               "w": "important",
@@ -2830,10 +2831,10 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "好地",
-            "B": "高地",
-            "C": "快地",
-            "D": "远地"
+            "A": "好",
+            "B": "高",
+            "C": "快",
+            "D": "远"
           },
           "answer": "D",
           "score": 1,
@@ -3333,13 +3334,7 @@ window.JINAN_PAPERS.push({
           "heading": true,
           "en": "Think Outside the Box",
           "zh": "跳出思维定式",
-          "words": [
-            {
-              "w": "creative",
-              "pos": "adj.",
-              "zh": "有创造力的"
-            }
-          ]
+          "words": []
         },
         {
           "para": 1,
@@ -3350,6 +3345,11 @@ window.JINAN_PAPERS.push({
               "w": "importance",
               "pos": "n.",
               "zh": "重要性"
+            },
+            {
+              "w": "creative",
+              "pos": "adj.",
+              "zh": "有创造力的；创造性的"
             }
           ]
         },
@@ -3397,7 +3397,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "He stood there at the starting line with a normal piece of paper.",
-          "zh": "他手里只拿着一张普通的纸站在起跑线上。",
+          "zh": "他拿着一张普通的纸站在起跑线上。",
           "words": [
             {
               "w": "starting line",
@@ -3433,7 +3433,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "We were so [[57|surprised]] by what he had done.",
-          "zh": "我们对他的做法感到无比惊讶。",
+          "zh": "我们对他的做法感到非常惊讶。",
           "words": []
         },
         {
@@ -3553,7 +3553,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Then we may discover much easier methods which produce a better [[65|result]].",
-          "zh": "那样我们就能发现更简便的方法，从而取得更好的结果。",
+          "zh": "那样我们就可能发现简便得多的方法，从而取得更好的结果。",
           "words": []
         },
         {
@@ -3720,7 +3720,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "72",
           "stem": "Some people think that making a lot of money ______ (make) them have a nice day.",
-          "stemZh": "有些人认为赚很多钱______让他们度过愉快的一天。",
+          "stemZh": "有些人认为赚很多钱______ (make) 他们拥有愉快的一天。",
           "answer": "will make",
           "accept": [
             "will make",
@@ -3759,7 +3759,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "74",
           "stem": "They don't think about money ______ what will happen tomorrow.",
-          "stemZh": "他们不会去想金钱，______不会想明天会发生什么。",
+          "stemZh": "他们不会去想金钱，______不会去想明天会发生什么。",
           "answer": "or",
           "accept": [
             "or"
@@ -3937,7 +3937,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I think we should be more like [[73|children]].",
-          "zh": "但我认为我们应该更像孩子一样。",
+          "zh": "我认为我们应该更像孩子一样。",
           "words": [
             {
               "w": "child",
@@ -3949,7 +3949,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They don't think about money [[74|or]] what will happen tomorrow.",
-          "zh": "他们不会去想金钱，也不会担忧明天会发生什么。",
+          "zh": "他们不会去想金钱，也不会去想明天会发生什么。",
           "words": []
         },
         {

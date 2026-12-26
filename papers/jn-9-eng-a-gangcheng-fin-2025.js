@@ -474,7 +474,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "这位男士喜欢做什么？",
           "optionsZh": {
             "A": "踢足球。",
-            "B": "和孩子们一起共事。",
+            "B": "和孩子们一起工作。",
             "C": "执教球队。"
           }
         },
@@ -588,7 +588,7 @@ window.JINAN_PAPERS.push({
               "patient n. 病人"
             ]
           },
-          "stemZh": "这位男士最终将做什么工作？",
+          "stemZh": "这位男士将做什么工作？",
           "optionsZh": {
             "A": "照顾病人。",
             "B": "照料老人。",
@@ -788,7 +788,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "令人放松的。",
             "B": "有趣的。",
-            "C": "充满冒险探索的。"
+            "C": "充满冒险的。"
           }
         },
         {
@@ -1081,7 +1081,7 @@ window.JINAN_PAPERS.push({
               "fiction novel 虚构小说"
             ]
           },
-          "stemZh": "我们最有可能在哪里看到这份表格？",
+          "stemZh": "我们可能在哪里看到这份表格？",
           "optionsZh": {
             "A": "在故事书里。",
             "B": "在科学杂志里。",
@@ -1512,7 +1512,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "At the end of our time together, we both said how much we had enjoyed <u>it</u> and that we must do it again.",
-          "zh": "在相聚时光结束时，我们俩都表示非常享受这段时光，以后一定要再聚。",
+          "zh": "在相聚时光结束时，我们俩都说自己有多么享受它，并且一定要再来一次。",
           "words": []
         },
         {
@@ -1536,7 +1536,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I was lucky enough to have the time to take a short break and reflect on the good things that had happened in my life over 12 years ago.",
-          "zh": "我很幸运能有时间稍作喘息，回味十二年多前发生在我生命中的那些美好往事。",
+          "zh": "我很幸运能有时间稍作休息，回味十二年多前发生在我生命中的那些美好往事。",
           "words": [
             {
               "w": "take a short break",
@@ -1565,7 +1565,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "There before your eyes are lots of wonderful memories that take you back to times and places, and to those people who are in the photos.",
-          "zh": "眼前浮现出无数美好回忆，将你带回昔日的时光、地点和照片中的故人身边。",
+          "zh": "你的眼前是许多美好的回忆，它们把你带回那些时光和地点，带回到照片里的那些人身边。",
           "words": []
         },
         {
@@ -1717,7 +1717,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "作者举买自行车的例子是想让孩子们做什么？",
           "optionsZh": {
             "A": "买一本精美的笔记本。",
-            "B": "随心所欲地花钱。",
+            "B": "做出自由的消费选择。",
             "C": "设定一个存钱的目标。",
             "D": "获得一次购物体验。"
           }
@@ -1900,13 +1900,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "As kids, we don't often think about where money comes from.",
-          "zh": "作为孩子，我们很少思考钱从何而来。",
+          "zh": "作为孩子，我们不常思考钱从何而来。",
           "words": []
         },
         {
           "para": 2,
           "en": "We need to know that our parents work hard to make money, and that it may be used up one day.",
-          "zh": "我们要明白父母辛苦工作才赚来钱，而且钱总有一天可能花光。",
+          "zh": "我们要明白父母辛苦工作才赚来钱，而且钱有一天可能会花光。",
           "words": [
             {
               "w": "use up",
@@ -2007,7 +2007,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "After we have enough, we can buy that wonderful bicycle we've dreamed about!",
-          "zh": "存够后就能买下梦寐以求的漂亮自行车！",
+          "zh": "存够后就能买下梦想着的那辆很棒的自行车！",
           "words": []
         },
         {
@@ -2358,7 +2358,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "And what would you say is your favourite family memory?",
-          "zh": "你会说自己最喜爱的家庭记忆是什么？",
+          "zh": "还有，你会说自己最喜爱的家庭记忆是什么？",
           "words": []
         },
         {
@@ -2482,7 +2482,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It's not just people, either. \"Some people feel connected with their pets or in nature,\" says Clements.",
-          "zh": "而且不止于人，克莱门茨说：“有些人会感到与宠物或自然心意相通。”",
+          "zh": "而且不止于人，克莱门茨说：“有些人会感到自己与宠物、与大自然有联系。”",
           "words": []
         },
         {
@@ -2506,7 +2506,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Everybody may feel lonely sometimes and refuse to talk to others.",
-          "zh": "每个人有时都会感到孤独并拒绝与人交谈。",
+          "zh": "每个人有时都可能会感到孤独并拒绝与人交谈。",
           "words": []
         },
         {
@@ -2542,7 +2542,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "They can help, whether you're looking to form new connections or repair a strained (紧张) relationship that is important to you.",
-          "zh": "无论你想建立新联系还是修复一段珍贵而紧张的关系，他们都能提供帮助。",
+          "zh": "无论你想建立新联系还是修复一段对你很重要、但变得紧张的关系，他们都能提供帮助。",
           "words": [
             {
               "w": "strained",
@@ -2909,7 +2909,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[41|Try to avoid sugary foods such as cakes and milk chocolate.]]",
-          "zh": "尽量避免蛋糕和牛奶巧克力等高糖食物。",
+          "zh": "尽量避免蛋糕和牛奶巧克力等含糖食物。",
           "words": [
             {
               "w": "avoid",
@@ -2933,7 +2933,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "A 2011 study showed that regular exercise actually increases brain size.",
-          "zh": "2011年一项研究表明规律运动能增大脑容量。",
+          "zh": "2011年一项研究表明规律运动实际上会让大脑变大。",
           "words": [
             {
               "w": "increase",
@@ -2945,7 +2945,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Another study found that exercise improved memory in some older people; surprisingly it found that one single training period had the same effect on memory as regular, long exercise period!",
-          "zh": "另一项研究发现运动能改善部分老年人的记忆力，且单次训练竟与长期规律锻炼效果相当！",
+          "zh": "另一项研究发现，锻炼改善了一些老年人的记忆力；令人惊讶的是，研究还发现，仅仅一次训练对记忆的效果就和规律的长时间锻炼一样！",
           "words": [
             {
               "w": "training period",
@@ -3989,7 +3989,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "When Claire heard about the singing [[54|competition]] organized by the community centre, she was very excited to [[55|take part in]] it.",
-          "zh": "当克莱尔听说社区中心举办歌唱比赛时，她非常兴奋地报了名。",
+          "zh": "当克莱尔听说社区中心举办歌唱比赛时，她非常兴奋，要去参加比赛。",
           "words": [
             {
               "w": "take part in",
@@ -4096,7 +4096,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Claire's mother comforted her [[62|after]] the ceremony. She said, \"It's perfectly all right to make mistakes. That's [[63|how]] we learn.\"",
-          "zh": "典礼结束后，妈妈安慰她说：“犯错完全没关系，我们正是这样学习的。”克莱尔从未这样想过。",
+          "zh": "典礼结束后，妈妈安慰她说：“犯错完全没关系，我们正是这样学习的。”",
           "words": [
             {
               "w": "comfort",
@@ -4108,7 +4108,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Claire had never thought of it that way. She dried her tears and agreed. \"Maybe it is not that bad to [[64|lose]].\"",
-          "zh": "她擦干眼泪表示赞同：“也许输一次也没那么糟。”",
+          "zh": "克莱尔从未这样想过。她擦干眼泪，表示赞同：“也许输了也没那么糟。”",
           "words": []
         },
         {
@@ -4192,7 +4192,7 @@ window.JINAN_PAPERS.push({
               "fascinating adj. 迷人的"
             ]
           },
-          "stemZh": "它以迷人的风景和多种动物，尤其是熊而闻名。"
+          "stemZh": "它______迷人的风景和多种动物，尤其是熊而闻名。"
         },
         {
           "id": "67",
@@ -4214,7 +4214,7 @@ window.JINAN_PAPERS.push({
               "take photos 拍照"
             ]
           },
-          "stemZh": "它是我最喜欢拍照的地方之一。"
+          "stemZh": "这是我最喜欢拍照的______(place)之一。"
         },
         {
           "id": "68",
@@ -4236,7 +4236,7 @@ window.JINAN_PAPERS.push({
               "peaceful adj. 宁静的；平和的"
             ]
           },
-          "stemZh": "鸟儿飞过宁静的湖面。"
+          "stemZh": "鸟儿飞过______(peace)的湖面。"
         },
         {
           "id": "69",
@@ -4258,7 +4258,7 @@ window.JINAN_PAPERS.push({
               "be covered with 被……覆盖"
             ]
           },
-          "stemZh": "群山覆盖着皑皑白雪。"
+          "stemZh": "群山______(cover)着白雪。"
         },
         {
           "id": "70",
@@ -4281,7 +4281,7 @@ window.JINAN_PAPERS.push({
               "run after 追逐"
             ]
           },
-          "stemZh": "突然，我发现远处有两只小熊正欢快地互相追逐。"
+          "stemZh": "突然，我看到远处两只小熊正______(happy)追逐嬉戏。"
         },
         {
           "id": "71",
@@ -4304,7 +4304,7 @@ window.JINAN_PAPERS.push({
               "have fun doing 玩得开心"
             ]
           },
-          "stemZh": "它们在阳光下玩得非常开心。"
+          "stemZh": "它们在______阳光下玩得非常开心。"
         },
         {
           "id": "72",
@@ -4327,7 +4327,7 @@ window.JINAN_PAPERS.push({
               "catch the scene 捕捉画面"
             ]
           },
-          "stemZh": "我真心希望能用相机捕捉下这温暖的一幕，而且我做到了。"
+          "stemZh": "我真心想用相机______(catch)这温暖的一幕，并且做到了。"
         },
         {
           "id": "73",
@@ -4350,7 +4350,7 @@ window.JINAN_PAPERS.push({
               "roar n. 吼叫声"
             ]
           },
-          "stemZh": "过了一会儿，我听到熊妈妈发出一声响亮的吼叫。"
+          "stemZh": "过了一会儿，我______(hear)熊妈妈的一声大吼。"
         },
         {
           "id": "74",
@@ -4373,7 +4373,7 @@ window.JINAN_PAPERS.push({
               "run back to 跑回……"
             ]
           },
-          "stemZh": "两只小熊迅速站起来，跑回了森林。"
+          "stemZh": "两只熊宝宝迅速起身，______跑回森林。"
         },
         {
           "id": "75",
@@ -4395,7 +4395,7 @@ window.JINAN_PAPERS.push({
               "remind sb. that... 提醒某人……"
             ]
           },
-          "stemZh": "这张照片总是提醒我，真正的美是大自然中的“自然”。"
+          "stemZh": "这张照片总是提醒______(I)，真正的美是大自然中的“自然”。"
         }
       ],
       "translation": [
@@ -4454,7 +4454,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "With the camera held to my eye, I was recording the amazing picture.",
-          "zh": "我把相机举在眼前记录这幅绝美画面。",
+          "zh": "我把相机举在眼前记录这幅令人惊叹的画面。",
           "words": []
         },
         {
