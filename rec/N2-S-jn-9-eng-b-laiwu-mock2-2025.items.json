@@ -1,0 +1,1725 @@
+{
+ "id": "jn-9-eng-b-laiwu-mock2-2025",
+ "unknown": [
+  "Choi=ʧˈY",
+  "Cros=kɹˈOz",
+  "Dattilo=dætˈɪlO",
+  "Eric=ˈɛɹɪk",
+  "Wong=wˈʌŋɡ",
+  "bycatch=bˈIkæʧ",
+  "hometown=hˈOmtWn",
+  "northwestern=nɔɹθwˈɛstəɹn"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Witness Statement Report",
+   "key": "03f49e0d",
+   "text": "Witness Statement Report.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/03f49e0d.opus",
+   "ps": "wˈɪtnəs stˈAtmənt ɹəpˈɔɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Name of Witness (目击证人): Miss Susan Wong",
+   "key": "d98b33b5",
+   "text": "Name of Witness: Miss Susan Wong.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/d98b33b5.opus",
+   "ps": "nˈAm ʌv wˈɪtnəs : mˈɪs sˈuzən wˈʌŋɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Crime Witnessed: Robbery (抢劫) at the bank on Holy Cros Road, Choi Hung",
+   "key": "28a8ad10",
+   "text": "Crime Witnessed: Robbery at the bank on Holy Cros Road, Choi Hung.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/28a8ad10.opus",
+   "ps": "kɹˈIm wˈɪtnəst : ɹˈɑbəɹi æt ðə bˈæŋk ˌɔn hˈOli kɹˈOz ɹˈOd , ʧˈY hˈʌŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Date of Crime: Friday, February 28, 2025",
+   "key": "e0b0f49c",
+   "text": "Date of Crime: Friday, February 28, 2025.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/e0b0f49c.opus",
+   "ps": "dˈAt ʌv kɹˈIm : fɹˈIdˌA , fˈɛbjəwˌɛɹi twˈɛnti ˈAt , twˈɛnti twˈɛnti fˈIv ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Time of Crime: 4:30 p.m.",
+   "key": "64b5ebd5",
+   "text": "Time of Crime: four thirty p.m.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/64b5ebd5.opus",
+   "ps": "tˈIm ʌv kɹˈIm : fˈɔɹ θˈɜɹTi pˌiˈɛm"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There were two robbers (抢劫者) in the bank.",
+   "key": "fd8d11eb",
+   "text": "There were two robbers in the bank.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/fd8d11eb.opus",
+   "ps": "ðˌɛɹ wɜɹ tˈu ɹˈɑbəɹz ɪn ðə bˈæŋk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They were both men.",
+   "key": "4112af3b",
+   "text": "They were both men.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/4112af3b.opus",
+   "ps": "ðˌA wɜɹ bˈOθ mˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The first man was about 30 years old, with big ears and long curly hair.",
+   "key": "8674cda5",
+   "text": "The first man was about 30 years old, with big ears and long curly hair.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/8674cda5.opus",
+   "ps": "ðə fˈɜɹst mˈæn wʌz əbˈWt θˈɜɹTi jˈɪɹz ˈOld , wɪð bˈɪɡ ˈɪɹz ænd lˈɔŋ kˈɜɹli hˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He wore a mask, so I couldn't see his face.",
+   "key": "2a709645",
+   "text": "He wore a mask, so I couldn't see his face.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/2a709645.opus",
+   "ps": "hˌi wˈɔɹ ɐ mˈæsk , sˌO ˌI kˌʊdᵊnt sˈi hɪz fˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The other man was fat, with short straight hair.",
+   "key": "ca2ef88a",
+   "text": "The other man was fat, with short straight hair.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/ca2ef88a.opus",
+   "ps": "ði ˈʌðəɹ mˈæn wʌz fˈæt , wɪð ʃˈɔɹt stɹˈAt hˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He wore gloves and carried a backpack.",
+   "key": "af7d0c79",
+   "text": "He wore gloves and carried a backpack.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/af7d0c79.opus",
+   "ps": "hˌi wˈɔɹ ɡlˈʌvz ænd kˈɛɹid ɐ bˈækpˌæk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The man with the mask told us to give him all our money.",
+   "key": "a3dcb7e7",
+   "text": "The man with the mask told us to give him all our money.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/a3dcb7e7.opus",
+   "ps": "ðə mˈæn wɪð ðə mˈæsk tˈOld ˌʌs tə ɡˈɪv hˌɪm ˈɔl ˌWəɹ mˈʌni ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There was an old lady in a dress.",
+   "key": "c7711639",
+   "text": "There was an old lady in a dress.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/c7711639.opus",
+   "ps": "ðˌɛɹ wʌz ɐn ˈOld lˈAdi ɪn ɐ dɹˈɛs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She was scared to tears.",
+   "key": "94f3685a",
+   "text": "She was scared to tears.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/94f3685a.opus",
+   "ps": "ʃˌi wʌz skˈɛɹd tə tˈɪɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The robbers shouted \"Don't cry, old woman!\"",
+   "key": "99dc6cb5",
+   "text": "The robbers shouted \"Don't cry, old woman!\"",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/99dc6cb5.opus",
+   "ps": "ðə ɹˈɑbəɹz ʃˈWTᵻd “ dˈOnt kɹˈI , ˈOld wˈʊmən ! ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The man in the gloves asked the staff to open the safe and took out the money.",
+   "key": "c799b247",
+   "text": "The man in the gloves asked the staff to open the safe and took out the money.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/c799b247.opus",
+   "ps": "ðə mˈæn ɪn ðə ɡlˈʌvz ˈæskt ðə stˈæf tʊ ˈOpᵊn ðə sˈAf ænd tˈʊk ˈWt ðə mˈʌni ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They did not listen to him, so the man hit them.",
+   "key": "a42eb845",
+   "text": "They did not listen to him, so the man hit them.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/a42eb845.opus",
+   "ps": "ðˌA dˈɪd nˌɑt lˈɪsᵊn tə hˌɪm , sˌO ðə mˈæn hˈɪt ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It was terrible.",
+   "key": "3d672f6a",
+   "text": "It was terrible.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/3d672f6a.opus",
+   "ps": "ˌɪt wʌz tˈɛɹəbᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I was afraid.",
+   "key": "76acf6b2",
+   "text": "I was afraid.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/76acf6b2.opus",
+   "ps": "ˌI wʌz əfɹˈAd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After a few minutes, the police arrived.",
+   "key": "331dcc97",
+   "text": "After a few minutes, the police arrived.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/331dcc97.opus",
+   "ps": "ˈæftəɹ ɐ fjˈu mˈɪnəts , ðə pəlˈis əɹˈIvd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The two men left their backpack and ran out of the bank.",
+   "key": "bd96322f",
+   "text": "The two men left their backpack and ran out of the bank.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/bd96322f.opus",
+   "ps": "ðə tˈu mˈɛn lˈɛft ðɛɹ bˈækpˌæk ænd ɹˈæn ˈWt ʌv ðə bˈæŋk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It was all over so quickly.",
+   "key": "3ff85660",
+   "text": "It was all over so quickly.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/3ff85660.opus",
+   "ps": "ˌɪt wʌz ˈɔl ˈOvəɹ sˌO kwˈɪkli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Signed:",
+   "key": "a806489d",
+   "text": "Signed.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/a806489d.opus",
+   "ps": "sˈInd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Susan Wong",
+   "key": "b3b14c12",
+   "text": "Susan Wong.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/b3b14c12.opus",
+   "ps": "sˈuzən wˈʌŋɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Heroes on the Collapsed Bridge",
+   "key": "fcf6e1e5",
+   "text": "Heroes on the Collapsed Bridge.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/fcf6e1e5.opus",
+   "ps": "hˈɪɹOz ˌɔn ðə kəlˈæpst bɹˈɪʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It was a rainy Friday night in northwestern China's Shanxi Province.",
+   "key": "108632c8",
+   "text": "It was a rainy Friday night in northwestern China's Shanxi Province.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/108632c8.opus",
+   "ps": "ˌɪt wʌz ɐ ɹˈAni fɹˈIdˌA nˈIt ɪn nɔɹθwˈɛstəɹn ʧˈInəz ʃˌɑnʃˈi pɹˈɑvᵊns ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A sudden rainstorm hit Zhazhou, Shanxi, and a part of the Shuiyange Bridge on Danning Expressway collapsed (倒塌).",
+   "key": "3bc48d38",
+   "text": "A sudden rainstorm hit Zhazhou, Shanxi, and a part of the Shuiyange Bridge on Danning Expressway collapsed.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/3bc48d38.opus",
+   "ps": "ɐ sˈʌdᵊn ɹˈAnstˌɔɹm hˈɪt ʤˌɑʤˈO , ʃˌɑnʃˈi , ænd ɐ pˈɑɹt ʌv ðə ʃwˌAjˌɛnɡˈʌ bɹˈɪʤ ˌɔn dˈænɪŋ ɪkspɹˈɛswˌA kəlˈæpst ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Xia Hui, a 50-year-old man, was driving from Xianyang to Wuhan with his wife, Xu Xuan.",
+   "key": "104017f8",
+   "text": "Xia Hui, a 50-year-old man, was driving from Xianyang to Wuhan with his wife, Xu Xuan.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/104017f8.opus",
+   "ps": "ʃjˈɑ hwˈA , ɐ fˈɪfti jˈɪɹ ˈOld mˈæn , wʌz dɹˈIvɪŋ fɹʌm ʃjˌɛnjˈɑŋ tə wˌuhˈɑn wɪð hɪz wˈIf , ʃjˈu ʃwˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Xia Hui was driving on the slow lane (车道), and two cars were driving on the fast lane.",
+   "key": "f491559f",
+   "text": "Xia Hui was driving on the slow lane, and two cars were driving on the fast lane.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/f491559f.opus",
+   "ps": "ʃjˈɑ hwˈA wʌz dɹˈIvɪŋ ˌɔn ðə slˈO lˈAn , ænd tˈu kˈɑɹz wɜɹ dɹˈIvɪŋ ˌɔn ðə fˈæst lˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After the first white car passed by, he suddenly couldn't see its taillights (尾灯).",
+   "key": "c076f578",
+   "text": "After the first white car passed by, he suddenly couldn't see its taillights.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/c076f578.opus",
+   "ps": "ˈæftəɹ ðə fˈɜɹst wˈIt kˈɑɹ pˈæst bˈI , hi sˈʌdᵊnli kˌʊdᵊnt sˈi ɪts tˈAllˌIts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Knowing something was wrong, he stopped his car.",
+   "key": "357f0240",
+   "text": "Knowing something was wrong, he stopped his car.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/357f0240.opus",
+   "ps": "nˈOɪŋ sˈʌmθˌɪŋ wʌz ɹˈɔŋ , hi stˈɑpt hɪz kˈɑɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Then, another fast black car was out of his sight.",
+   "key": "a7fd228f",
+   "text": "Then, another fast black car was out of his sight.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/a7fd228f.opus",
+   "ps": "ðˈɛn , ənˈʌðəɹ fˈæst blˈæk kˈɑɹ wʌz ˈWt ʌv hɪz sˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After getting out of their car, Xia Hui and his wife found that their car was only five meters away from the collapsed bridge.",
+   "key": "5d97b595",
+   "text": "After getting out of their car, Xia Hui and his wife found that their car was only five meters away from the collapsed bridge.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/5d97b595.opus",
+   "ps": "ˈæftəɹ ɡˈɛTɪŋ ˈWt ʌv ðɛɹ kˈɑɹ , ʃjˈɑ hwˈA ænd hɪz wˈIf fˈWnd ðæt ðɛɹ kˈɑɹ wʌz ˈOnli fˈIv mˈiTəɹz əwˈA fɹʌm ðə kəlˈæpst bɹˈɪʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"It was really dangerous.",
+   "key": "8e2c3fd6",
+   "text": "\"It was really dangerous.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/8e2c3fd6.opus",
+   "ps": "“ ˌɪt wʌz ɹˈiᵊli dˈAnʤəɹəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If I had driven faster, my car would have fallen down.\" said Xia Hui.",
+   "key": "1c4246c7",
+   "text": "If I had driven faster, my car would have fallen down.\" said Xia Hui.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/1c4246c7.opus",
+   "ps": "ˌɪf ˌI hæd dɹˈɪvən fˈæstəɹ , mI kˈɑɹ wʊd hæv fˈɔlən dˌWn . ” sˈɛd ʃjˈɑ hwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Xia Hui wanted to save people.",
+   "key": "d8a4beaf",
+   "text": "Xia Hui wanted to save people.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/d8a4beaf.opus",
+   "ps": "ʃjˈɑ hwˈA wˈɑntᵻd tə sˈAv pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He asked his wife to call the police while he tried to stop the cars.",
+   "key": "cb5e6a96",
+   "text": "He asked his wife to call the police while he tried to stop the cars.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/cb5e6a96.opus",
+   "ps": "hˌi ˈæskt hɪz wˈIf tə kˈɔl ðə pəlˈis wˌIl hi tɹˈId tə stˈɑp ðə kˈɑɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "At first, he took out the warning triangle from the car and waved his phone with the flashlight on, but it didn't work well.",
+   "key": "3e51afb9",
+   "text": "At first, he took out the warning triangle from the car and waved his phone with the flashlight on, but it didn't work well.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/3e51afb9.opus",
+   "ps": "ˌæt fˈɜɹst , hi tˈʊk ˈWt ðə wˈɔɹnɪŋ tɹˈIˌæŋɡᵊl fɹʌm ðə kˈɑɹ ænd wˈAvd hɪz fˈOn wɪð ðə flˈæʃlˌIt ˌɔn , bˌʌt ɪt dˈɪdᵊnt wˈɜɹk wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There were still four cars that fell down because of their high speed.",
+   "key": "672276eb",
+   "text": "There were still four cars that fell down because of their high speed.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/672276eb.opus",
+   "ps": "ðˌɛɹ wɜɹ stˈɪl fˈɔɹ kˈɑɹz ðæt fˈɛl dˌWn bəkˈʌz ʌv ðɛɹ hˈI spˈid ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Xia Hui then took out his strong flashlight and waved and shouted to coming drivers.",
+   "key": "1610f79c",
+   "text": "Xia Hui then took out his strong flashlight and waved and shouted to coming drivers.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/1610f79c.opus",
+   "ps": "ʃjˈɑ hwˈA ðˈɛn tˈʊk ˈWt hɪz stɹˈɔŋ flˈæʃlˌIt ænd wˈAvd ænd ʃˈWTᵻd tə kˈʌmɪŋ dɹˈIvəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"The first car stopped with a couple and their daughter.\"",
+   "key": "1fd3e3bb",
+   "text": "\"The first car stopped with a couple and their daughter.\"",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/1fd3e3bb.opus",
+   "ps": "“ ðə fˈɜɹst kˈɑɹ stˈɑpt wɪð ɐ kˈʌpᵊl ænd ðɛɹ dˈɔTəɹ . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Later, more drivers slowed down and stopped.",
+   "key": "456e174b",
+   "text": "Later, more drivers slowed down and stopped.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/456e174b.opus",
+   "ps": "lˈATəɹ , mˈɔɹ dɹˈIvəɹz slˈOd dˌWn ænd stˈɑpt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After things got better, more and more cars stopped.",
+   "key": "57ed07ab",
+   "text": "After things got better, more and more cars stopped.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/57ed07ab.opus",
+   "ps": "ˈæftəɹ θˈɪŋz ɡɑt bˈɛTəɹ , mˈɔɹ ænd mˈɔɹ kˈɑɹz stˈɑpt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Soon, the police arrived.",
+   "key": "55ba9f1a",
+   "text": "Soon, the police arrived.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/55ba9f1a.opus",
+   "ps": "sˈun , ðə pəlˈis əɹˈIvd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"At that moment, we didn't have any time to think too much.",
+   "key": "bb6f752c",
+   "text": "\"At that moment, we didn't have any time to think too much.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/bb6f752c.opus",
+   "ps": "“ ˌæt ðˈæt mˈOmᵊnt , wi dˈɪdᵊnt hæv ˈɛni tˈIm tə θˈɪŋk tˈu mˈʌʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Our first thought was to stop as many cars as we could and save more lives,\" said Xia Hui.",
+   "key": "5b791af4",
+   "text": "Our first thought was to stop as many cars as we could and save more lives,\" said Xia Hui.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/5b791af4.opus",
+   "ps": "ˌWəɹ fˈɜɹst θˈɔt wʌz tə stˈɑp æz mˈɛni kˈɑɹz æz wi kʊd ænd sˈAv mˈɔɹ lˈIvz , ” sˈɛd ʃjˈɑ hwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tiger Sharks: Key Players in the Ocean Ecosystem",
+   "key": "9e1a8ad1",
+   "text": "Tiger Sharks: Key Players in the Ocean Ecosystem.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/9e1a8ad1.opus",
+   "ps": "tˈIɡəɹ ʃˈɑɹks : kˈi plˈAəɹz ɪn ði ˈOʃən ˈikOsˌɪstəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There is a place named Shark Bay in Western Australia.",
+   "key": "2b5c63f8",
+   "text": "There is a place named Shark Bay in Western Australia.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/2b5c63f8.opus",
+   "ps": "ðˌɛɹ ɪz ɐ plˈAs nˈAmd ʃˈɑɹk bˈA ɪn wˈɛstəɹn ɔstɹˈAljə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "At least 28 kinds of sharks are swimming through the clear water there—the largest in the world.",
+   "key": "42e3ea3b",
+   "text": "At least 28 kinds of sharks are swimming through the clear water there, the largest in the world.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/42e3ea3b.opus",
+   "ps": "ˌæt lˈist twˈɛnti ˈAt kˈIndz ʌv ʃˈɑɹks ɑɹ swˈɪmɪŋ θɹu ðə klˈɪɹ wˈɔTəɹ ðˈɛɹ , ðə lˈɑɹʤᵻst ɪn ðə wˈɜɹld ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tiger sharks are especially common visitors to Shark Bay.",
+   "key": "91f146b3",
+   "text": "Tiger sharks are especially common visitors to Shark Bay.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/91f146b3.opus",
+   "ps": "tˈIɡəɹ ʃˈɑɹks ɑɹ əspˈɛʃəli kˈɑmən vˈɪzəTəɹz tə ʃˈɑɹk bˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They move their 15-foot-long (4.5 meters) bodies through the seagrass, sometimes catching huge sea cows for a meal.",
+   "key": "290988d7",
+   "text": "They move their 15-foot-long (4.5 meters) bodies through the seagrass, sometimes catching huge sea cows for a meal.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/290988d7.opus",
+   "ps": "ðˌA mˈuv ðɛɹ fˌɪftˈin fˈʊt lˈɔŋ ( fˈɔɹ pYnt fˈIv mˈiTəɹz ) bˈɑdiz θɹu ðə sˈiɡɹˌæs , sˈʌmtˌImz kˈæʧɪŋ hjˈuʤ sˈi kˈWz fɔɹ ɐ mˈil ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Although tiger sharks are dangerous to sea cows, they are important to the health of the ocean ecosystem.",
+   "key": "30731316",
+   "text": "Although tiger sharks are dangerous to sea cows, they are important to the health of the ocean ecosystem.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/30731316.opus",
+   "ps": "ɔlðˈO tˈIɡəɹ ʃˈɑɹks ɑɹ dˈAnʤəɹəs tə sˈi kˈWz , ðA ɑɹ ɪmpˈɔɹtᵊnt tə ðə hˈɛlθ ʌv ði ˈOʃən ˈikOsˌɪstəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In fact, they can also be our powerful friends in stopping climate (气候) change.",
+   "key": "0a69ec7c",
+   "text": "In fact, they can also be our powerful friends in stopping climate change.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/0a69ec7c.opus",
+   "ps": "ɪn fˈækt , ðA kæn ˈɔlsO bi ˌWəɹ pˈWəɹfᵊl fɹˈɛndz ɪn stˈɑpɪŋ klˈImət ʧˈAnʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It all comes back to the seagrass that moves with the waves in Shark Bay.",
+   "key": "434c008c",
+   "text": "It all comes back to the seagrass that moves with the waves in Shark Bay.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/434c008c.opus",
+   "ps": "ˌɪt ˈɔl kˈʌmz bˈæk tə ðə sˈiɡɹˌæs ðæt mˈuvz wɪð ðə wˈAvz ɪn ʃˈɑɹk bˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The seagrass is food for the sea cows, which each eat about 40 kilograms of seagrass a day.",
+   "key": "b7a03c7d",
+   "text": "The seagrass is food for the sea cows, which each eat about 40 kilograms of seagrass a day.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/b7a03c7d.opus",
+   "ps": "ðə sˈiɡɹˌæs ɪz fˈud fɔɹ ðə sˈi kˈWz , wˌɪʧ ˈiʧ ˈit əbˈWt fˈɔɹTi kˈɪləɡɹˌæmz ʌv sˈiɡɹˌæs ɐ dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "By controlling the sea cow population, tiger sharks in Shark Bay help the seagrass beds grow.",
+   "key": "eef515a2",
+   "text": "By controlling the sea cow population, tiger sharks in Shark Bay help the seagrass beds grow.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/eef515a2.opus",
+   "ps": "bˌI kəntɹˈOlɪŋ ðə sˈi kˈW pˌɑpjəlˈAʃən , tˈIɡəɹ ʃˈɑɹks ɪn ʃˈɑɹk bˈA hˈɛlp ðə sˈiɡɹˌæs bˈɛdz ɡɹˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A healthy seagrass bed stores twice as much carbon dioxide (二氧化碳) per square mile as forests do on land.",
+   "key": "ddbacf46",
+   "text": "A healthy seagrass bed stores twice as much carbon dioxide per square mile as forests do on land.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/ddbacf46.opus",
+   "ps": "ɐ hˈɛlθi sˈiɡɹˌæs bˈɛd stˈɔɹz twˈIs æz mˈʌʧ kˈɑɹbən dIˈɑksˌId pɜɹ skwˈɛɹ mˈIl æz fˈɔɹəsts dˈu ˌɔn lˈænd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This means that seagrass is super good at keeping carbon out of the air, which helps fight climate change.",
+   "key": "e1452058",
+   "text": "This means that seagrass is super good at keeping carbon out of the air, which helps fight climate change.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/e1452058.opus",
+   "ps": "ðˌɪs mˈinz ðæt sˈiɡɹˌæs ɪz sˈupəɹ ɡˈʊd æt kˈipɪŋ kˈɑɹbən ˈWt ʌv ði ˈɛɹ , wˌɪʧ hˈɛlps fˈIt klˈImət ʧˈAnʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But in the world, tiger shark numbers are becoming smaller, including some populations in Australia.",
+   "key": "3cdbe8dc",
+   "text": "But in the world, tiger shark numbers are becoming smaller, including some populations in Australia.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/3cdbe8dc.opus",
+   "ps": "bˌʌt ɪn ðə wˈɜɹld , tˈIɡəɹ ʃˈɑɹk nˈʌmbəɹz ɑɹ bəkˈʌmɪŋ smˈɔləɹ , ɪnklˈudɪŋ sˌʌm pˌɑpjəlˈAʃənz ɪn ɔstɹˈAljə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Off Australia's northeast coast of Queensland, it is reported that the number of tiger sharks has fallen quickly by at least 71%, largely because of overfishing and bycatch (误捕).",
+   "key": "32aac1f1",
+   "text": "Off Australia's northeast coast of Queensland, it is reported that the number of tiger sharks has fallen quickly by at least 71%, largely because of overfishing and bycatch.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/32aac1f1.opus",
+   "ps": "ˈɔf ɔstɹˈAljəz nˌɔɹθˈist kˈOst ʌv kwˈinzlənd , ɪt ɪz ɹəpˈɔɹTᵻd ðæt ðə nˈʌmbəɹ ʌv tˈIɡəɹ ʃˈɑɹks hæz fˈɔlən kwˈɪkli bI æt lˈist sˈɛvənti wˈʌn pəɹsˈɛnt , lˈɑɹʤli bəkˈʌz ʌv ˌOvəɹfˈɪʃɪŋ ænd bˈIkæʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Fewer tiger sharks mean more seagrass eaten and less carbon stored in the ocean.",
+   "key": "83490333",
+   "text": "Fewer tiger sharks mean more seagrass eaten and less carbon stored in the ocean.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/83490333.opus",
+   "ps": "fjˈuəɹ tˈIɡəɹ ʃˈɑɹks mˈin mˈɔɹ sˈiɡɹˌæs ˈitᵊn ænd lˈɛs kˈɑɹbən stˈɔɹd ɪn ði ˈOʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If this situation continues, the balance of the ocean ecosystem will be seriously broken.",
+   "key": "edbc1398",
+   "text": "If this situation continues, the balance of the ocean ecosystem will be seriously broken.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/edbc1398.opus",
+   "ps": "ˌɪf ðɪs sˌɪʧəwˈAʃən kəntˈɪnjuz , ðə bˈæləns ʌv ði ˈOʃən ˈikOsˌɪstəm wɪl bi sˈɪɹiəsli bɹˈOkən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In Shark Bay, the tiger sharks are able to achieve the balance by keeping sea cow numbers down, and not all the bay's seagrass is lost.",
+   "key": "93bfd419",
+   "text": "In Shark Bay, the tiger sharks are able to achieve the balance by keeping sea cow numbers down, and not all the bay's seagrass is lost.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/93bfd419.opus",
+   "ps": "ɪn ʃˈɑɹk bˈA , ðə tˈIɡəɹ ʃˈɑɹks ɑɹ ˈAbᵊl tʊ əʧˈiv ðə bˈæləns bI kˈipɪŋ sˈi kˈW nˈʌmbəɹz dˌWn , ænd nˌɑt ˈɔl ðə bˈAz sˈiɡɹˌæs ɪz lˈɔst ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But here comes the question: What if sharks disappeared from the bay?",
+   "key": "7b5a6db7",
+   "text": "But here comes the question: What if sharks disappeared from the bay?",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/7b5a6db7.opus",
+   "ps": "bˌʌt hˈɪɹ kˈʌmz ðə kwˈɛsʧᵊn : wˌʌt ɪf ʃˈɑɹks dˌɪsəpˈɪɹd fɹʌm ðə bˈA ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It's even more urgent (紧迫的) for us to understand how they support the ecosystems.",
+   "key": "99091da1",
+   "text": "It's even more urgent for us to understand how they support the ecosystems.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/99091da1.opus",
+   "ps": "ˌɪts ˈivən mˈɔɹ ˈɜɹʤənt fɔɹ ˌʌs tʊ ˌʌndəɹstˈænd hˌW ðA səpˈɔɹt ði ˈikOsˌɪstəmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Protecting tiger sharks is not just about saving one species (物种); it's about keeping the whole ocean healthy.",
+   "key": "070b61e5",
+   "text": "Protecting tiger sharks is not just about saving one species; it's about keeping the whole ocean healthy.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/070b61e5.opus",
+   "ps": "pɹətˈɛktɪŋ tˈIɡəɹ ʃˈɑɹks ɪz nˌɑt ʤˈʌst əbˈWt sˈAvɪŋ wˈʌn spˈiʃiz ; ɪts əbˈWt kˈipɪŋ ðə hˈOl ˈOʃən hˈɛlθi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Every animal has a role to play, and sharks are key players in the underwater world.",
+   "key": "35f1000b",
+   "text": "Every animal has a role to play, and sharks are key players in the underwater world.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/35f1000b.opus",
+   "ps": "ˈɛvəɹi ˈænəmᵊl hæz ɐ ɹˈOl tə plˈA , ænd ʃˈɑɹks ɑɹ kˈi plˈAəɹz ɪn ði ˌʌndəɹwˈɔTəɹ wˈɜɹld ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Understanding and Breaking Echo Chambers",
+   "key": "73063ac9",
+   "text": "Understanding and Breaking Echo Chambers.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/73063ac9.opus",
+   "ps": "ˌʌndəɹstˈændɪŋ ænd bɹˈAkɪŋ ˈɛkO ʧˈAmbəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Have you ever felt like you're in your own small world, where everything you hear or see just makes you more sure of what you already think?",
+   "key": "ecb4e6ee",
+   "text": "Have you ever felt like you're in your own small world, where everything you hear or see just makes you more sure of what you already think?",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/ecb4e6ee.opus",
+   "ps": "hˌæv ju ˈɛvəɹ fˈɛlt lˈIk jʊɹ ɪn jʊɹ ˈOn smˈɔl wˈɜɹld , wˌɛɹ ˈɛvəɹiθˌɪŋ ju hˈɪɹ ɔɹ sˈi ʤˈʌst mˌAks ju mˈɔɹ ʃˈʊɹ ʌv wˌʌt ju ˌɔlɹˈɛdi θˈɪŋk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It's like being in an \"echo chamber (信息茧房)\"—a place where your own ideas keep coming back to you, and you don't hear any different ones.",
+   "key": "dea86a65",
+   "text": "It's like being in an \"echo chamber\", a place where your own ideas keep coming back to you, and you don't hear any different ones.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/dea86a65.opus",
+   "ps": "ˌɪts lˈIk bˈiɪŋ ɪn ɐn “ ˈɛkO ʧˈAmbəɹ ” , ɐ plˈAs wˌɛɹ jʊɹ ˈOn Idˈiəz kˈip kˈʌmɪŋ bˈæk tə ju , ænd ju dˈOnt hˈɪɹ ˈɛni dˈɪfəɹənt wˈʌnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It isn't something new, but with everyone on social media, it's happening a lot more now.",
+   "key": "ba779bd1",
+   "text": "It isn't something new, but with everyone on social media, it's happening a lot more now.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/ba779bd1.opus",
+   "ps": "ˌɪt ˈɪzᵊnt sˈʌmθˌɪŋ nˈu , bˌʌt wɪð ˈɛvɹiwən ˌɔn sˈOʃᵊl mˈidiə , ɪts hˈæpᵊnɪŋ ɐ lˈɑt mˈɔɹ nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Echo chambers are like rooms that we can't see on the Internet where everyone agrees with you.",
+   "key": "ef4249c0",
+   "text": "Echo chambers are like rooms that we can't see on the Internet where everyone agrees with you.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/ef4249c0.opus",
+   "ps": "ˈɛkO ʧˈAmbəɹz ɑɹ lˈIk ɹˈumz ðæt wi kˈænt sˈi ˌɔn ði ˈɪntəɹnˌɛt wˌɛɹ ˈɛvɹiwən əɡɹˈiz wɪð ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Think about how people used to sit around a fire, telling stories that made everyone else all nod and smile.",
+   "key": "52f6a8fc",
+   "text": "Think about how people used to sit around a fire, telling stories that made everyone else all nod and smile.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/52f6a8fc.opus",
+   "ps": "θˈɪŋk əbˈWt hˌW pˈipᵊl jˈust tə sˈɪt əɹˈWnd ɐ fˈIəɹ , tˈɛlɪŋ stˈɔɹiz ðæt mˌAd ˈɛvɹiwən ˈɛls ˈɔl nˈɑd ænd smˈIl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Now, we have the Internet—our modern-day fire—where platforms (平台) let people around the world share their thoughts.",
+   "key": "22f9b27d",
+   "text": "Now, we have the Internet, our modern-day fire, where platforms let people around the world share their thoughts.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/22f9b27d.opus",
+   "ps": "nˈW , wi hæv ði ˈɪntəɹnˌɛt , ˌWəɹ mˈɑdəɹndˌA fˈIəɹ , wˌɛɹ plˈætfˌɔɹmz lˈɛt pˈipᵊl əɹˈWnd ðə wˈɜɹld ʃˈɛɹ ðɛɹ θˈɔts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Social media platforms know exactly what we like.",
+   "key": "c505b8e8",
+   "text": "Social media platforms know exactly what we like.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/c505b8e8.opus",
+   "ps": "sˈOʃᵊl mˈidiə plˈætfˌɔɹmz nˈO ɪɡzˈæktli wˌʌt wi lˈIk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Thanks to clever algorithms (算法)—sets of rules that computers use to work out what you enjoy by watching what you click on, like, and share online.",
+   "key": "1a2b803a",
+   "text": "Thanks to clever algorithms, sets of rules that computers use to work out what you enjoy by watching what you click on, like, and share online.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/1a2b803a.opus",
+   "ps": "θˈæŋks tə klˈɛvəɹ ˈælɡəɹˌɪðəmz , sˈɛts ʌv ɹˈulz ðæt kəmpjˈuTəɹz jˈuz tə wˈɜɹk ˈWt wˌʌt ju ɪnʤˈY bI wˈɑʧɪŋ wˌʌt ju klˈɪk ˌɔn , lˈIk , ænd ʃˈɛɹ ˌɑnlˈIn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "These algorithms watch what we do on the Internet to show us more information that matches our interests and even what our friends like.",
+   "key": "c3a08b1c",
+   "text": "These algorithms watch what we do on the Internet to show us more information that matches our interests and even what our friends like.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/c3a08b1c.opus",
+   "ps": "ðˌiz ˈælɡəɹˌɪðəmz wˈɑʧ wˌʌt wi dˈu ˌɔn ði ˈɪntəɹnˌɛt tə ʃˈO ˌʌs mˈɔɹ ˌɪnfəɹmˈAʃən ðæt mˈæʧᵻz ˌWəɹ ˈɪntɹəsts ænd ˈivən wˌʌt ˌWəɹ fɹˈɛndz lˈIk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, being in echo chambers can bring some trouble.",
+   "key": "afbe9f3e",
+   "text": "However, being in echo chambers can bring some trouble.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/afbe9f3e.opus",
+   "ps": "hWˈɛvəɹ , bˈiɪŋ ɪn ˈɛkO ʧˈAmbəɹz kæn bɹˈɪŋ sˌʌm tɹˈʌbᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They make us feel good because most of the views around us are those we agree with, but they also make us see the world in a very limited way.",
+   "key": "6c643c38",
+   "text": "They make us feel good because most of the views around us are those we agree with, but they also make us see the world in a very limited way.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/6c643c38.opus",
+   "ps": "ðˌA mˌAk ˌʌs fˈil ɡˈʊd bəkˈʌz mˈOst ʌv ðə vjˈuz əɹˈWnd ˌʌs ɑɹ ðOz wi əɡɹˈi wɪð , bˌʌt ðA ˈɔlsO mˌAk ˌʌs sˈi ðə wˈɜɹld ɪn ɐ vˈɛɹi lˈɪməTᵻd wˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This can make our opinions very fixed and make it hard for us to understand people who think differently.",
+   "key": "23079196",
+   "text": "This can make our opinions very fixed and make it hard for us to understand people who think differently.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/23079196.opus",
+   "ps": "ðˌɪs kæn mˌAk ˌWəɹ əpˈɪnjᵊnz vˈɛɹi fˈɪkst ænd mˌAk ɪt hˈɑɹd fɔɹ ˌʌs tʊ ˌʌndəɹstˈænd pˈipᵊl hˌu θˈɪŋk dˈɪfəɹəntli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It might even make us feel more separated and worried because everyone outside our \"bubble\" seems so different.",
+   "key": "de85f702",
+   "text": "It might even make us feel more separated and worried because everyone outside our \"bubble\" seems so different.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/de85f702.opus",
+   "ps": "ˌɪt mˌIt ˈivən mˌAk ˌʌs fˈil mˈɔɹ sˈɛpəɹˌATᵻd ænd wˈɜɹid bəkˈʌz ˈɛvɹiwən ˌWtsˈId ˌWəɹ “ bˈʌbᵊl ” sˈimz sˌO dˈɪfəɹənt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Luckily, there are ways to break free from echo chambers.",
+   "key": "b27dca9a",
+   "text": "Luckily, there are ways to break free from echo chambers.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/b27dca9a.opus",
+   "ps": "lˈʌkəli , ðɛɹ ɑɹ wˈAz tə bɹˈAk fɹˈi fɹʌm ˈɛkO ʧˈAmbəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "One big step is to challenge ourselves by looking for information from different sources (来源).",
+   "key": "e735720e",
+   "text": "One big step is to challenge ourselves by looking for information from different sources.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/e735720e.opus",
+   "ps": "wˈʌn bˈɪɡ stˈɛp ɪz tə ʧˈælənʤ Wɹsˈɛlvz bI lˈʊkɪŋ fɔɹ ˌɪnfəɹmˈAʃən fɹʌm dˈɪfəɹənt sˈɔɹsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This means searching for more different things on the Internet; reading different kinds of stories, and talking to people with other ideas.",
+   "key": "8b7473c6",
+   "text": "This means searching for more different things on the Internet; reading different kinds of stories, and talking to people with other ideas.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/8b7473c6.opus",
+   "ps": "ðˌɪs mˈinz sˈɜɹʧɪŋ fɔɹ mˈɔɹ dˈɪfəɹənt θˈɪŋz ˌɔn ði ˈɪntəɹnˌɛt ; ɹˈidɪŋ dˈɪfəɹənt kˈIndz ʌv stˈɔɹiz , ænd tˈɔkɪŋ tə pˈipᵊl wɪð ˈʌðəɹ Idˈiəz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Also, ask questions about where information comes from, double-check facts and be open-minded.",
+   "key": "2d259104",
+   "text": "Also, ask questions about where information comes from, double-check facts and be open-minded.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/2d259104.opus",
+   "ps": "ˈɔlsO , ˈæsk kwˈɛsʧᵊnz əbˈWt wˌɛɹ ˌɪnfəɹmˈAʃən kˈʌmz fɹʌm , dˌʌbᵊlʧˈɛk fˈækts ænd bi ˌOpᵊnmˈIndᵻd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In this way, we can make sure we understand the wider world a lot better.",
+   "key": "b6f849f2",
+   "text": "In this way, we can make sure we understand the wider world a lot better.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/b6f849f2.opus",
+   "ps": "ɪn ðɪs wˈA , wi kæn mˌAk ʃˈʊɹ wi ˌʌndəɹstˈænd ðə wˈIdəɹ wˈɜɹld ɐ lˈɑt bˈɛTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "How to Understand and Stop Overthinking",
+   "key": "3dd179f3",
+   "text": "How to Understand and Stop Overthinking.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/3dd179f3.opus",
+   "ps": "hˌW tʊ ˌʌndəɹstˈænd ænd stˈɑp ˌOvəɹθˈɪŋkɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If you lie awake at night, thinking over a decision you made earlier that day or worrying about tomorrow's to-do list, you might be overthinking.",
+   "key": "48497fed",
+   "text": "If you lie awake at night, thinking over a decision you made earlier that day or worrying about tomorrow's to-do list, you might be overthinking.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/48497fed.opus",
+   "ps": "ˌɪf ju lˈI əwˈAk æt nˈIt , θˈɪŋkɪŋ ˈOvəɹ ɐ dəsˈɪʒᵊn ju mˌAd ˈɜɹliəɹ ðˈæt dˈA ɔɹ wˈɜɹiɪŋ əbˈWt təmˈɑɹOz tədˈu lˈɪst , ju mˌIt bi ˌOvəɹθˈɪŋkɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Overthinking means going over the same idea all the time.",
+   "key": "ac888e58",
+   "text": "Overthinking means going over the same idea all the time.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/ac888e58.opus",
+   "ps": "ˌOvəɹθˈɪŋkɪŋ mˈinz ɡˈOɪŋ ˈOvəɹ ðə sˈAm Idˈiə ˈɔl ðə tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "People may think about the simplest situations or events far more than they need to.",
+   "key": "e0148f07",
+   "text": "People may think about the simplest situations or events far more than they need to.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/e0148f07.opus",
+   "ps": "pˈipᵊl mˈA θˈɪŋk əbˈWt ðə sˈɪmpləst sˌɪʧəwˈAʃənz ɔɹ əvˈɛnts fˈɑɹ mˈɔɹ ðən ðA nˈid tu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In many cases, it could show up as replaying events of the past and even the present in a bad way.",
+   "key": "b11af5bb",
+   "text": "In many cases, it could show up as replaying events of the past and even the present in a bad way.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/b11af5bb.opus",
+   "ps": "ɪn mˈɛni kˈAsᵻz , ɪt kʊd ʃˈO ˌʌp æz ɹiplˈAɪŋ əvˈɛnts ʌv ðə pˈæst ænd ˈivən ðə pɹˈɛzᵊnt ɪn ɐ bˈæd wˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But why do people overthink?",
+   "key": "2268fb55",
+   "text": "But why do people overthink?",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/2268fb55.opus",
+   "ps": "bˌʌt wˌI dˈu pˈipᵊl ˌOvəɹθˈɪŋk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "According to some experts, overthinking comes from a basic part of our mind.",
+   "key": "faea3fe5",
+   "text": "According to some experts, overthinking comes from a basic part of our mind.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/faea3fe5.opus",
+   "ps": "əkˈɔɹdɪŋ tə sˌʌm ˈɛkspˌɜɹts , ˌOvəɹθˈɪŋkɪŋ kˈʌmz fɹʌm ɐ bˈAsɪk pˈɑɹt ʌv ˌWəɹ mˈInd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Our brains always look for dangers and try to make plans to avoid them and keep us safe.",
+   "key": "3ca74179",
+   "text": "Our brains always look for dangers and try to make plans to avoid them and keep us safe.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/3ca74179.opus",
+   "ps": "ˌWəɹ bɹˈAnz ˈɔlwˌAz lˈʊk fɔɹ dˈAnʤəɹz ænd tɹˈI tə mˌAk plˈænz tʊ əvˈYd ðˌɛm ænd kˈip ˌʌs sˈAf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "These dangers might come from bad experiences in the past.",
+   "key": "71af0095",
+   "text": "These dangers might come from bad experiences in the past.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/71af0095.opus",
+   "ps": "ðˌiz dˈAnʤəɹz mˌIt kˈʌm fɹʌm bˈæd ɪkspˈɪɹiənsᵻz ɪn ðə pˈæst ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Worrying about the future is another part.",
+   "key": "ae4be97b",
+   "text": "Worrying about the future is another part.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/ae4be97b.opus",
+   "ps": "wˈɜɹiɪŋ əbˈWt ðə fjˈuʧəɹ ɪz ənˈʌðəɹ pˈɑɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Some people believe that overthinking may be helpful because it helps us look at a problem from every possible side and get ready for what might happen.",
+   "key": "8609072b",
+   "text": "Some people believe that overthinking may be helpful because it helps us look at a problem from every possible side and get ready for what might happen.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/8609072b.opus",
+   "ps": "sˌʌm pˈipᵊl bəlˈiv ðæt ˌOvəɹθˈɪŋkɪŋ mˈA bi hˈɛlpfᵊl bəkˈʌz ɪt hˈɛlps ˌʌs lˈʊk æt ɐ pɹˈɑbləm fɹʌm ˈɛvəɹi pˈɑsəbᵊl sˈId ænd ɡɛt ɹˈɛdi fɔɹ wˌʌt mˌIt hˈæpən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, research shows that overthinking can lead to more stress and sadness.",
+   "key": "61299ef3",
+   "text": "However, research shows that overthinking can lead to more stress and sadness.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/61299ef3.opus",
+   "ps": "hWˈɛvəɹ , ɹˈisˌɜɹʧ ʃˈOz ðæt ˌOvəɹθˈɪŋkɪŋ kæn lˈid tə mˈɔɹ stɹˈɛs ænd sˈædnəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What's more, overthinking can hurt relationships.",
+   "key": "b63da966",
+   "text": "What's more, overthinking can hurt relationships.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/b63da966.opus",
+   "ps": "wˌʌts mˈɔɹ , ˌOvəɹθˈɪŋkɪŋ kæn hˈɜɹt ɹəlˈAʃənʃˌɪps ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Worrying too much about what others do and say can also make you misunderstand them.",
+   "key": "005d119b",
+   "text": "Worrying too much about what others do and say can also make you misunderstand them.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/005d119b.opus",
+   "ps": "wˈɜɹiɪŋ tˈu mˈʌʧ əbˈWt wˌʌt ˈʌðəɹz dˈu ænd sˈA kæn ˈɔlsO mˌAk ju mˌɪsˌʌndəɹstˈænd ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "So, instead of sitting and thinking about a problem endlessly, you can pay attention to other things for a while.",
+   "key": "1625e0d7",
+   "text": "So, instead of sitting and thinking about a problem endlessly, you can pay attention to other things for a while.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/1625e0d7.opus",
+   "ps": "sˌO , ɪnstˈɛd ʌv sˈɪTɪŋ ænd θˈɪŋkɪŋ əbˈWt ɐ pɹˈɑbləm ˈɛndləsli , ju kæn pˈA ətˈɛnʧən tʊ ˈʌðəɹ θˈɪŋz fɔɹ ɐ wˌIl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Give your brain a break.",
+   "key": "c0682b43",
+   "text": "Give your brain a break.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/c0682b43.opus",
+   "ps": "ɡˈɪv jʊɹ bɹˈAn ɐ bɹˈAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Then, after resting, try to think of ways to solve it.",
+   "key": "59092552",
+   "text": "Then, after resting, try to think of ways to solve it.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/59092552.opus",
+   "ps": "ðˈɛn , ˈæftəɹ ɹˈɛstɪŋ , tɹˈI tə θˈɪŋk ʌv wˈAz tə sˈɑlv ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You can do something fun, like gardening, cooking, or even sleeping.",
+   "key": "6258be08",
+   "text": "You can do something fun, like gardening, cooking, or even sleeping.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/6258be08.opus",
+   "ps": "jˌu kæn dˈu sˈʌmθˌɪŋ fˈʌn , lˈIk ɡˈɑɹdᵊnɪŋ , kˈʊkɪŋ , ɔɹ ˈivən slˈipɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Also, challenge these ideas when they appear.",
+   "key": "e3f62a0b",
+   "text": "Also, challenge these ideas when they appear.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/e3f62a0b.opus",
+   "ps": "ˈɔlsO , ʧˈælənʤ ðiz Idˈiəz wˌɛn ðA əpˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Ask yourself if they have a point and think about other possibilities.",
+   "key": "ebc93c90",
+   "text": "Ask yourself if they have a point and think about other possibilities.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/ebc93c90.opus",
+   "ps": "ˈæsk jəɹsˈɛlf ɪf ðA hæv ɐ pˈYnt ænd θˈɪŋk əbˈWt ˈʌðəɹ pˌɑsəbˈɪləTiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It can be difficult at first, but learning to stop overthinking can help you change bad thoughts into much better ones.",
+   "key": "091f16d7",
+   "text": "It can be difficult at first, but learning to stop overthinking can help you change bad thoughts into much better ones.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/091f16d7.opus",
+   "ps": "ˌɪt kæn bi dˈɪfəkəlt æt fˈɜɹst , bˌʌt lˈɜɹnɪŋ tə stˈɑp ˌOvəɹθˈɪŋkɪŋ kæn hˈɛlp ju ʧˈAnʤ bˈæd θˈɔts ˈɪntu mˈʌʧ bˈɛTəɹ wˈʌnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Thinking is a two-way street.",
+   "key": "c5c8a1cf",
+   "text": "\"Thinking is a two-way street.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/c5c8a1cf.opus",
+   "ps": "“ θˈɪŋkɪŋ ɪz ɐ tˈuwˌA stɹˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "While the brain may produce lots of thoughts, in the end, it's up to us to decide if we accept them,\" Natalie Dattilo, a professor, said.",
+   "key": "b0318671",
+   "text": "While the brain may produce lots of thoughts, in the end, it's up to us to decide if we accept them,\" Natalie Dattilo, a professor, said.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/b0318671.opus",
+   "ps": "wˌIl ðə bɹˈAn mˈA pɹədˈus lˈɑts ʌv θˈɔts , ɪn ði ˈɛnd , ɪts ˌʌp tʊ ˌʌs tə dəsˈId ɪf wi æksˈɛpt ðˌɛm , ” nˈæTəli dætˈɪlO , ɐ pɹəfˈɛsəɹ , sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "School Science Fair",
+   "key": "37422b63",
+   "text": "School Science Fair.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/37422b63.opus",
+   "ps": "skˈul sˈIəns fˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jack: Hi, Anna! Our school is holding a Science Fair about space exploration (探索) next Friday. Are you free then? We can go together!",
+   "key": "bd7f28b6",
+   "text": "Jack: Hi, Anna! Our school is holding a Science Fair about space exploration next Friday. Are you free then? We can go together!",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/bd7f28b6.opus",
+   "ps": "ʤˈæk : hˈI , ˈænə ! ˌWəɹ skˈul ɪz hˈOldɪŋ ɐ sˈIəns fˈɛɹ əbˈWt spˈAs ˌɛkspləɹˈAʃən nˈɛkst fɹˈIdˌA . ˌɑɹ ju fɹˈi ðˈɛn ? wˌi kæn ɡˌO təɡˈɛðəɹ !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Anna: Wow! Sounds amazing! What's the main activity?",
+   "key": "56da05f3",
+   "text": "Anna: Wow! Sounds amazing! What's the main activity?",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/56da05f3.opus",
+   "ps": "ˈænə : wˈW ! sˈWndz əmˈAzɪŋ ! wˌʌts ðə mˈAn æktˈɪvəTi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jack: We'll build model rockets and learn about China's Tiangong Space Station. It's going to be so much fun!",
+   "key": "b81481a9",
+   "text": "Jack: We'll build model rockets and learn about China's Tiangong Space Station. It's going to be so much fun!",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/b81481a9.opus",
+   "ps": "ʤˈæk : wˌil bˈɪld mˈɑdᵊl ɹˈɑkəts ænd lˈɜɹn əbˈWt ʧˈInəz tjˌɛnɡˈʊŋ spˈAs stˈAʃən . ˌɪts ɡˈOɪŋ tə bi sˌO mˈʌʧ fˈʌn !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Anna: Cool! I'm really excited! Do we need to bring materials?",
+   "key": "88dd38ed",
+   "text": "Anna: Cool! I'm really excited! Do we need to bring materials?",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/88dd38ed.opus",
+   "ps": "ˈænə : kˈul ! ˌIm ɹˈiᵊli ɪksˈITᵻd ! dˈu wi nˈid tə bɹˈɪŋ mətˈɪɹiəlz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jack: Just bring empty plastic bottles. The science laboratory will provide other tools. I think they will also have some cool videos about space.",
+   "key": "6352749c",
+   "text": "Jack: Just bring empty plastic bottles. The science laboratory will provide other tools. I think they will also have some cool videos about space.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/6352749c.opus",
+   "ps": "ʤˈæk : ʤˈʌst bɹˈɪŋ ˈɛmpti plˈæstɪk bˈɑTəlz . ðə sˈIəns lˈæbɹətˌɔɹi wɪl pɹəvˈId ˈʌðəɹ tˈulz . ˌI θˈɪŋk ðA wɪl ˈɔlsO hæv sˌʌm kˈul vˈɪdiOz əbˈWt spˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Anna: Got it. Where is the fair?",
+   "key": "cb9cd3e5",
+   "text": "Anna: Got it. Where is the fair?",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/cb9cd3e5.opus",
+   "ps": "ˈænə : ɡˌɑt ɪt . wˌɛɹ ɪz ðə fˈɛɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jack: In the playground.",
+   "key": "84a9a5a5",
+   "text": "Jack: In the playground.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/84a9a5a5.opus",
+   "ps": "ʤˈæk : ɪn ðə plˈAɡɹˌWnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Anna: I've never made a rocket before. I hope I can do it well.",
+   "key": "90a736d7",
+   "text": "Anna: I've never made a rocket before. I hope I can do it well.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/90a736d7.opus",
+   "ps": "ˈænə : ˌIv nˈɛvəɹ mˌAd ɐ ɹˈɑkət bəfˈɔɹ . ˌI hˈOp ˌI kæn dˈu ɪt wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jack: No worries! Teachers will show us step by step. I'm sure you'll make it!",
+   "key": "81ffd3e6",
+   "text": "Jack: No worries! Teachers will show us step by step. I'm sure you'll make it!",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/81ffd3e6.opus",
+   "ps": "ʤˈæk : nˈO wˈɜɹiz ! tˈiʧəɹz wɪl ʃˈO ˌʌs stˈɛp bI stˈɛp . ˌIm ʃˈʊɹ jul mˌAk ɪt !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Anna: OK! By the way, can we invite our friends from other schools?",
+   "key": "dee90ab9",
+   "text": "Anna: OK! By the way, can we invite our friends from other schools?",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/dee90ab9.opus",
+   "ps": "ˈænə : ˌOkˈA ! bˌI ðə wˈA , kæn wi ɪnvˈIt ˌWəɹ fɹˈɛndz fɹʌm ˈʌðəɹ skˈulz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jack: Sure! The school prepared enough space for everyone.",
+   "key": "13c62e82",
+   "text": "Jack: Sure! The school prepared enough space for everyone.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/13c62e82.opus",
+   "ps": "ʤˈæk : ʃˈʊɹ ! ðə skˈul pɹipˈɛɹd ɪnˈʌf spˈAs fɔɹ ˈɛvɹiwən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Anna: Oh, When does it start?",
+   "key": "c1b3ca05",
+   "text": "Anna: Oh, When does it start?",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/c1b3ca05.opus",
+   "ps": "ˈænə : ˈO , wˌɛn dˈʌz ɪt stˈɑɹt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jack: It starts at 2:00 p.m.",
+   "key": "6c3455c2",
+   "text": "Jack: It starts at two p.m.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/6c3455c2.opus",
+   "ps": "ʤˈæk : ˌɪt stˈɑɹts æt tˈu pˌiˈɛm"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Anna: Can't wait to try!",
+   "key": "0fb1e2b0",
+   "text": "Anna: Can't wait to try!",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/0fb1e2b0.opus",
+   "ps": "ˈænə : kˈænt wˈAt tə tɹˈI !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Small Body, Strong Mind",
+   "key": "f89f3385",
+   "text": "Small Body, Strong Mind.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/f89f3385.opus",
+   "ps": "smˈɔl bˈɑdi , stɹˈɔŋ mˈInd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "As the smallest and thinnest player in my ice hockey team (冰球队), I was nicknamed (起绰号) by my team leader.",
+   "key": "2c0d337f",
+   "text": "As the smallest and thinnest player in my ice hockey team, I was nicknamed by my team leader.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/2c0d337f.opus",
+   "ps": "ˌæz ðə smˈɔlᵻst ænd θˈɪnᵻst plˈAəɹ ɪn mI ˈIs hˈɑki tˈim , ˌI wʌz nˈɪknˌAmd bI mI tˈim lˈidəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The first time I heard other players call the name, I didn't like it at all.",
+   "key": "70475f91",
+   "text": "The first time I heard other players call the name, I didn't like it at all.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/70475f91.opus",
+   "ps": "ðə fˈɜɹst tˈIm ˌI hˈɜɹd ˈʌðəɹ plˈAəɹz kˈɔl ðə nˈAm , ˌI dˈɪdᵊnt lˈIk ɪt æt ˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I knew they wanted to make friends with me, but inside I was unhappy.",
+   "key": "f631b77c",
+   "text": "I knew they wanted to make friends with me, but inside I was unhappy.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/f631b77c.opus",
+   "ps": "ˌI nˈu ðA wˈɑntᵻd tə mˌAk fɹˈɛndz wɪð mˌi , bˌʌt ɪnsˈId ˌI wʌz ˌʌnhˈæpi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "One player who didn't call me by my nickname was Eric.",
+   "key": "4c8c2155",
+   "text": "One player who didn't call me by my nickname was Eric.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/4c8c2155.opus",
+   "ps": "wˈʌn plˈAəɹ hˌu dˈɪdᵊnt kˈɔl mˌi bI mI nˈɪknˌAm wʌz ˈɛɹɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He always tried his best to make me feel at home on the team.",
+   "key": "f7854043",
+   "text": "He always tried his best to make me feel at home on the team.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/f7854043.opus",
+   "ps": "hˌi ˈɔlwˌAz tɹˈId hɪz bˈɛst tə mˌAk mˌi fˈil æt hˈOm ˌɔn ðə tˈim ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I felt like the whole team except Eric thought I was a little boy.",
+   "key": "a1d464fd",
+   "text": "I felt like the whole team except Eric thought I was a little boy.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/a1d464fd.opus",
+   "ps": "ˌI fˈɛlt lˈIk ðə hˈOl tˈim ɪksˈɛpt ˈɛɹɪk θˈɔt ˌI wʌz ɐ lˈɪTᵊl bˈY ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After all, they could lift me up using just one arm.",
+   "key": "df62ed47",
+   "text": "After all, they could lift me up using just one arm.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/df62ed47.opus",
+   "ps": "ˈæftəɹ ˈɔl , ðA kʊd lˈɪft mˌi ˌʌp jˈuzɪŋ ʤˈʌst wˈʌn ˈɑɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "One day, we were playing against another team.",
+   "key": "606bfb79",
+   "text": "One day, we were playing against another team.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/606bfb79.opus",
+   "ps": "wˈʌn dˈA , wi wɜɹ plˈAɪŋ əɡˈɛnst ənˈʌðəɹ tˈim ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They were all big, and they played well.",
+   "key": "8ba1e979",
+   "text": "They were all big, and they played well.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/8ba1e979.opus",
+   "ps": "ðˌA wɜɹ ˈɔl bˈɪɡ , ænd ðA plˈAd wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I knew that any of them could get my puck (冰球) easily.",
+   "key": "d33f9fe6",
+   "text": "I knew that any of them could get my puck easily.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/d33f9fe6.opus",
+   "ps": "ˌI nˈu ðæt ˈɛni ʌv ðˌɛm kʊd ɡɛt mI pˈʌk ˈizᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In the middle of the game, I was skating with the puck and I gave it to Eric.",
+   "key": "d4615399",
+   "text": "In the middle of the game, I was skating with the puck and I gave it to Eric.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/d4615399.opus",
+   "ps": "ɪn ðə mˈɪdᵊl ʌv ðə ɡˈAm , ˌI wʌz skˈATɪŋ wɪð ðə pˈʌk ænd ˌI ɡˈAv ɪt tʊ ˈɛɹɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He was about to get it when the biggest player of the other team took his stick unexpectedly.",
+   "key": "72f35817",
+   "text": "He was about to get it when the biggest player of the other team took his stick unexpectedly.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/72f35817.opus",
+   "ps": "hˌi wʌz əbˈWt tə ɡɛt ɪt wˌɛn ðə bˈɪɡᵻst plˈAəɹ ʌv ði ˈʌðəɹ tˈim tˈʊk hɪz stˈɪk ˌʌnəkspˈɛktədli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Then Eric fell.",
+   "key": "b03f28bc",
+   "text": "Then Eric fell.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/b03f28bc.opus",
+   "ps": "ðˈɛn ˈɛɹɪk fˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Then, the unhappy thing happened.",
+   "key": "c502ebbf",
+   "text": "Then, the unhappy thing happened.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/c502ebbf.opus",
+   "ps": "ðˈɛn , ði ˌʌnhˈæpi θˈɪŋ hˈæpənd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I saw the player laughing instead of helping Eric.",
+   "key": "3503c0ff",
+   "text": "I saw the player laughing instead of helping Eric.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/3503c0ff.opus",
+   "ps": "ˌI sˈɔ ðə plˈAəɹ lˈæfɪŋ ɪnstˈɛd ʌv hˈɛlpɪŋ ˈɛɹɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I couldn't stand someone being so unfriendly to my friend.",
+   "key": "ed33072c",
+   "text": "I couldn't stand someone being so unfriendly to my friend.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/ed33072c.opus",
+   "ps": "ˌI kˌʊdᵊnt stˈænd sˈʌmwˌʌn bˈiɪŋ sˌO ˌʌnfɹˈɛndli tə mI fɹˈɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I skated towards him and shouted at him, \"You must say sorry to him!\"",
+   "key": "32950268",
+   "text": "I skated towards him and shouted at him, \"You must say sorry to him!\"",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/32950268.opus",
+   "ps": "ˌI skˈATᵻd tˈɔɹdz hˌɪm ænd ʃˈWTᵻd æt hˌɪm , “ jˌu mˈʌst sˈA sˈɔɹi tə hˌɪm ! ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But the player said no.",
+   "key": "7e68e30e",
+   "text": "But the player said no.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/7e68e30e.opus",
+   "ps": "bˌʌt ðə plˈAəɹ sˈɛd nˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He turned around and tried to run away.",
+   "key": "59c47b2c",
+   "text": "He turned around and tried to run away.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/59c47b2c.opus",
+   "ps": "hˌi tˈɜɹnd əɹˈWnd ænd tɹˈId tə ɹˈʌn əwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But I skated close to him and said the same words.",
+   "key": "539d7718",
+   "text": "But I skated close to him and said the same words.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/539d7718.opus",
+   "ps": "bˌʌt ˌI skˈATᵻd klˈOs tə hˌɪm ænd sˈɛd ðə sˈAm wˈɜɹdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He tried to escape so I did the same thing again.",
+   "key": "bed6169d",
+   "text": "He tried to escape so I did the same thing again.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/bed6169d.opus",
+   "ps": "hˌi tɹˈId tʊ əskˈAp sˌO ˌI dˈɪd ðə sˈAm θˈɪŋ əɡˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Finally he said sorry to Eric.",
+   "key": "373729d1",
+   "text": "Finally he said sorry to Eric.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/373729d1.opus",
+   "ps": "fˈInᵊli hi sˈɛd sˈɔɹi tʊ ˈɛɹɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "From that moment on, my teammates worked with me better and didn't call me by my nickname anymore.",
+   "key": "1e1455ed",
+   "text": "From that moment on, my teammates worked with me better and didn't call me by my nickname anymore.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/1e1455ed.opus",
+   "ps": "fɹˌʌm ðˈæt mˈOmᵊnt ˌɔn , mI tˈimmˌAts wˈɜɹkt wɪð mˌi bˈɛTəɹ ænd dˈɪdᵊnt kˈɔl mˌi bI mI nˈɪknˌAm ˌɛnimˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They had never seen someone so small stand up so bravely in front of such a big player.",
+   "key": "ba7f7db4",
+   "text": "They had never seen someone so small stand up so bravely in front of such a big player.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/ba7f7db4.opus",
+   "ps": "ðˌA hæd nˈɛvəɹ sˈin sˈʌmwˌʌn sˌO smˈɔl stˈænd ˌʌp sˌO bɹˈAvli ɪn fɹˈʌnt ʌv sˈʌʧ ɐ bˈɪɡ plˈAəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Although I might be small, I have a strong mind.",
+   "key": "3a265ea8",
+   "text": "Although I might be small, I have a strong mind.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/3a265ea8.opus",
+   "ps": "ɔlðˈO ˌI mˌIt bi smˈɔl , ˌI hæv ɐ stɹˈɔŋ mˈInd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dragon Boat Racing: Teamwork Across Cultures",
+   "key": "d6c4b760",
+   "text": "Dragon Boat Racing: Teamwork Across Cultures.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/d6c4b760.opus",
+   "ps": "dɹˈæɡən bˈOt ɹˈAsɪŋ : tˈimwˌɜɹk əkɹˈɔs kˈʌlʧəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Ole is a student from Norway at East China Normal University.",
+   "key": "1bfc57bd",
+   "text": "Ole is a student from Norway at East China Normal University.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/1bfc57bd.opus",
+   "ps": "ˈOl ɪz ɐ stˈudᵊnt fɹʌm nˈɔɹwA æt ˈist ʧˈInə nˈɔɹmᵊl jˌunəvˈɜɹsəTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He first visited China in 2016, and since then, he has developed a deep interest in traditional Chinese culture.",
+   "key": "d8ff6370",
+   "text": "He first visited China in 2016, and since then, he has developed a deep interest in traditional Chinese culture.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/d8ff6370.opus",
+   "ps": "hˌi fˈɜɹst vˈɪzɪTᵻd ʧˈInə ɪn twˈɛnti sˌɪkstˈin , ænd sˈɪns ðˈɛn , hi hæz dəvˈɛləpt ɐ dˈip ˈɪntɹəst ɪn tɹədˈɪʃᵊnəl ʧˌInˈiz kˈʌlʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Recently, he and his team won the Shanghai International Students Dragon Boat Race.",
+   "key": "3181684e",
+   "text": "Recently, he and his team won the Shanghai International Students Dragon Boat Race.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/3181684e.opus",
+   "ps": "ɹˈisᵊntli , hi ænd hɪz tˈim wˈʌn ðə ʃæŋhˈI ˌɪntəɹnˈæʃᵊnəl stˈudᵊnts dɹˈæɡən bˈOt ɹˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It was the team's sixth win in a row and his second time winning the first prize.",
+   "key": "bd51d612",
+   "text": "It was the team's sixth win in a row and his second time winning the first prize.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/bd51d612.opus",
+   "ps": "ˌɪt wʌz ðə tˈimz sˈɪksθ wˈɪn ɪn ɐ ɹˈO ænd hɪz sˈɛkənd tˈIm wˈɪnɪŋ ðə fˈɜɹst pɹˈIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"I was introduced to the dragon boat racing in the spring of 2023.",
+   "key": "74a03680",
+   "text": "\"I was introduced to the dragon boat racing in the spring of 2023.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/74a03680.opus",
+   "ps": "“ ˌI wʌz ˌɪntɹədˈust tə ðə dɹˈæɡən bˈOt ɹˈAsɪŋ ɪn ðə spɹˈɪŋ ʌv twˈɛnti twˈɛnti θɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My teacher noticed my strong arms and encouraged me to try it.\" said Ole.",
+   "key": "775ea33f",
+   "text": "My teacher noticed my strong arms and encouraged me to try it.\" said Ole.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/775ea33f.opus",
+   "ps": "mˌI tˈiʧəɹ nˈOTəst mI stɹˈɔŋ ˈɑɹmz ænd ɪnkˈɜɹɪʤd mˌi tə tɹˈI ɪt . ” sˈɛd ˈOl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When he was asked the secret of his success, he replied, \"There is no 'I', but only 'we'.",
+   "key": "1c0c9717",
+   "text": "When he was asked the secret of his success, he replied, \"There is no 'I', but only 'we'.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/1c0c9717.opus",
+   "ps": "wˌɛn hi wʌz ˈæskt ðə sˈikɹət ʌv hɪz səksˈɛs , hi ɹᵻplˈId , “ ðˌɛɹ ɪz nˈO “ ˈI , bˌʌt ˈOnli wi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My teammates are international students coming from different countries.",
+   "key": "aba7d5fc",
+   "text": "My teammates are international students coming from different countries.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/aba7d5fc.opus",
+   "ps": "mˌI tˈimmˌAts ɑɹ ˌɪntəɹnˈæʃᵊnəl stˈudᵊnts kˈʌmɪŋ fɹʌm dˈɪfəɹənt kˈʌntɹiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Before we became the champions, we practiced rowing three times a week, trying to match the strokes (划桨动作) with drumbeat.\"",
+   "key": "57edd202",
+   "text": "Before we became the champions, we practiced rowing three times a week, trying to match the strokes with drumbeat.\"",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/57edd202.opus",
+   "ps": "bəfˈɔɹ wi bəkˈAm ðə ʧˈæmpiənz , wi pɹˈæktəst ɹˈOɪŋ θɹˈi tˈImz ɐ wˈik , tɹˈIɪŋ tə mˈæʧ ðə stɹˈOks wɪð dɹˈʌmbˌit . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "At first, we weren't very good.",
+   "key": "fbc96ad9",
+   "text": "At first, we weren't very good.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/fbc96ad9.opus",
+   "ps": "ˌæt fˈɜɹst , wi wˌɜɹnt vˈɛɹi ɡˈʊd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We did not know what the problem was.",
+   "key": "95e70b6f",
+   "text": "We did not know what the problem was.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/95e70b6f.opus",
+   "ps": "wˌi dˈɪd nˌɑt nˈO wˌʌt ðə pɹˈɑbləm wʌz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, with great efforts, we learned that teamwork is the key.",
+   "key": "0937a81d",
+   "text": "However, with great efforts, we learned that teamwork is the key.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/0937a81d.opus",
+   "ps": "hWˈɛvəɹ , wɪð ɡɹˈAt ˈɛfəɹts , wi lˈɜɹnd ðæt tˈimwˌɜɹk ɪz ðə kˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Although we are culturally different, we are one team in the race.",
+   "key": "717c9101",
+   "text": "Although we are culturally different, we are one team in the race.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/717c9101.opus",
+   "ps": "ɔlðˈO wi ɑɹ kˈʌlʧəɹəli dˈɪfəɹənt , wi ɑɹ wˈʌn tˈim ɪn ðə ɹˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Before each race, the team would stand in a circle and cheer loudly.",
+   "key": "3c80d676",
+   "text": "Before each race, the team would stand in a circle and cheer loudly.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/3c80d676.opus",
+   "ps": "bəfˈɔɹ ˈiʧ ɹˈAs , ðə tˈim wʊd stˈænd ɪn ɐ sˈɜɹkᵊl ænd ʧˈɪɹ lˈWdli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Taking part in this sport, we realized the importance of cooperation (合作).",
+   "key": "073d8695",
+   "text": "\"Taking part in this sport, we realized the importance of cooperation.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/073d8695.opus",
+   "ps": "“ tˈAkɪŋ pˈɑɹt ɪn ðɪs spˈɔɹt , wi ɹˈiəlˌIzd ði ɪmpˈɔɹtᵊns ʌv kOˌɑpəɹˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We trained hard, and each stroke brings us closer to understanding the tradition of the Dragon Boat Festival.\" said Ole proudly.",
+   "key": "2ee59c0d",
+   "text": "We trained hard, and each stroke brings us closer to understanding the tradition of the Dragon Boat Festival.\" said Ole proudly.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/2ee59c0d.opus",
+   "ps": "wˌi tɹˈAnd hˈɑɹd , ænd ˈiʧ stɹˈOk bɹˈɪŋz ˌʌs klˈOsəɹ tʊ ˌʌndəɹstˈændɪŋ ðə tɹədˈɪʃən ʌv ðə dɹˈæɡən bˈOt fˈɛstəvᵊl . ” sˈɛd ˈOl pɹˈWdli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dear classmates,",
+   "key": "03dcc847",
+   "text": "Dear classmates.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/03dcc847.opus",
+   "ps": "dˈɪɹ klˈæsmˌAts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I'm very glad to share my winning photo with you today.",
+   "key": "1265fa06",
+   "text": "I'm very glad to share my winning photo with you today.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/1265fa06.opus",
+   "ps": "ˌIm vˈɛɹi ɡlˈæd tə ʃˈɛɹ mI wˈɪnɪŋ fˈOTˌO wɪð ju tədˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I took it last autumn at a quiet lake near my hometown.",
+   "key": "53882320",
+   "text": "I took it last autumn at a quiet lake near my hometown.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/53882320.opus",
+   "ps": "ˌI tˈʊk ɪt lˈæst ˈɔTəm æt ɐ kwˈIət lˈAk nˌɪɹ mI hˈOmtWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In the photo, golden leaves were floating gently on the clear water while the setting sun painted the sky orange.",
+   "key": "f4110d65",
+   "text": "In the photo, golden leaves were floating gently on the clear water while the setting sun painted the sky orange.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/f4110d65.opus",
+   "ps": "ɪn ðə fˈOTˌO , ɡˈOldən lˈivz wɜɹ flˈOTɪŋ ʤˈɛntli ˌɔn ðə klˈɪɹ wˈɔTəɹ wˌIl ðə sˈɛTɪŋ sˈʌn pˈAntᵻd ðə skˈI ˈɔɹᵊnʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I chose this photo for two reasons.",
+   "key": "40ee32a2",
+   "text": "I chose this photo for two reasons.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/40ee32a2.opus",
+   "ps": "ˌI ʧˈOz ðɪs fˈOTˌO fɔɹ tˈu ɹˈizᵊnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "First, the peaceful colors showed how wonderful nature can be in everyday life.",
+   "key": "fc5e50a5",
+   "text": "First, the peaceful colors showed how wonderful nature can be in everyday life.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/fc5e50a5.opus",
+   "ps": "fˈɜɹst , ðə pˈisfᵊl kˈʌləɹz ʃˈOd hˌW wˈʌndəɹfᵊl nˈAʧəɹ kæn bi ɪn ˈɛvɹidˌA lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Second, it reminded me to slow down and enjoy the simple beauty around us.",
+   "key": "727dcb16",
+   "text": "Second, it reminded me to slow down and enjoy the simple beauty around us.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/727dcb16.opus",
+   "ps": "sˈɛkənd , ɪt ɹəmˈIndᵻd mˌi tə slˈO dˌWn ænd ɪnʤˈY ðə sˈɪmpəl bjˈuTi əɹˈWnd ˌʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Taking part in this photo show made me proud and excited.",
+   "key": "6b006e06",
+   "text": "Taking part in this photo show made me proud and excited.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/6b006e06.opus",
+   "ps": "tˈAkɪŋ pˈɑɹt ɪn ðɪs fˈOTˌO ʃˈO mˌAd mˌi pɹˈWd ænd ɪksˈITᵻd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It also encouraged me to look closer at nature and protect our earth.",
+   "key": "c0b44504",
+   "text": "It also encouraged me to look closer at nature and protect our earth.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/c0b44504.opus",
+   "ps": "ˌɪt ˈɔlsO ɪnkˈɜɹɪʤd mˌi tə lˈʊk klˈOsəɹ æt nˈAʧəɹ ænd pɹətˈɛkt ˌWəɹ ˈɜɹθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "That's all! Thank You!",
+   "key": "7de09996",
+   "text": "That's all! Thank You!",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/7de09996.opus",
+   "ps": "ðˈæts ˈɔl ! θˈæŋk jˌu !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Where is the key?",
+   "key": "8451db35",
+   "text": "Where is the key?",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/8451db35.opus",
+   "ps": "wˌɛɹ ɪz ðə kˈi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Where's the key?",
+   "key": "eb90a62b",
+   "text": "Where's the key?",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/eb90a62b.opus",
+   "ps": "wˌɛɹz ðə kˈi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We can turn off the lights when not in use.",
+   "key": "c78e6c80",
+   "text": "We can turn off the lights when not in use.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/c78e6c80.opus",
+   "ps": "wˌi kæn tˈɜɹn ˈɔf ðə lˈIts wˌɛn nˌɑt ɪn jˈus ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Turn off the lights when you leave.",
+   "key": "af22968b",
+   "text": "Turn off the lights when you leave.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/af22968b.opus",
+   "ps": "tˈɜɹn ˈɔf ðə lˈIts wˌɛn ju lˈiv ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We can turn off the lights when we leave.",
+   "key": "d057d60c",
+   "text": "We can turn off the lights when we leave.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/d057d60c.opus",
+   "ps": "wˌi kæn tˈɜɹn ˈɔf ðə lˈIts wˌɛn wi lˈiv ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She was reading a newspaper.",
+   "key": "fd74930e",
+   "text": "She was reading a newspaper.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/fd74930e.opus",
+   "ps": "ʃˌi wʌz ɹˈidɪŋ ɐ nˈuzpˌApəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She was reading newspapers.",
+   "key": "de294d4a",
+   "text": "She was reading newspapers.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/de294d4a.opus",
+   "ps": "ʃˌi wʌz ɹˈidɪŋ nˈuzpˌApəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She was reading the newspaper.",
+   "key": "04a80c26",
+   "text": "She was reading the newspaper.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/04a80c26.opus",
+   "ps": "ʃˌi wʌz ɹˈidɪŋ ðə nˈuzpˌApəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What are the chopsticks made of?",
+   "key": "7ec160be",
+   "text": "What are the chopsticks made of?",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/7ec160be.opus",
+   "ps": "wˌʌt ɑɹ ðə ʧˈɑpstˌɪks mˌAd ʌv ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What are chopsticks made of?",
+   "key": "14aa01e9",
+   "text": "What are chopsticks made of?",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/14aa01e9.opus",
+   "ps": "wˌʌt ɑɹ ʧˈɑpstˌɪks mˌAd ʌv ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What are these chopsticks made of?",
+   "key": "9b2c7bce",
+   "text": "What are these chopsticks made of?",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/9b2c7bce.opus",
+   "ps": "wˌʌt ɑɹ ðiz ʧˈɑpstˌɪks mˌAd ʌv ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Have you ever been to the Great Wall?",
+   "key": "45b867e0",
+   "text": "Have you ever been to the Great Wall?",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/45b867e0.opus",
+   "ps": "hˌæv ju ˈɛvəɹ bɪn tə ðə ɡɹˈAt wˈɔl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Have you been to the Great Wall?",
+   "key": "1d5cda78",
+   "text": "Have you been to the Great Wall?",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/1d5cda78.opus",
+   "ps": "hˌæv ju bɪn tə ðə ɡɹˈAt wˈɔl ?"
+  }
+ ]
+}
