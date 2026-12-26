@@ -1,0 +1,1446 @@
+{
+ "id": "N2-W-018",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "offer to help",
+   "pos": "",
+   "key": "offer-to-help",
+   "text": "offer to help.",
+   "ps": "ˈɔfəɹ tə hˈɛlp .",
+   "file": "audio/w/offer-to-help.opus"
+  },
+  {
+   "kind": "w",
+   "w": "offer to help",
+   "pos": "phr.",
+   "key": "offer-to-help",
+   "text": "offer to help.",
+   "ps": "ˈɔfəɹ tə hˈɛlp .",
+   "file": "audio/w/offer-to-help.opus"
+  },
+  {
+   "kind": "w",
+   "w": "office building",
+   "pos": "n. phr.",
+   "key": "office-building",
+   "text": "office building.",
+   "ps": "ˈɔfəs bˈɪldɪŋ .",
+   "file": "audio/w/office-building.opus"
+  },
+  {
+   "kind": "w",
+   "w": "office building",
+   "pos": "",
+   "key": "office-building",
+   "text": "office building.",
+   "ps": "ˈɔfəs bˈɪldɪŋ .",
+   "file": "audio/w/office-building.opus"
+  },
+  {
+   "kind": "w",
+   "w": "official account",
+   "pos": "phr.",
+   "key": "official-account",
+   "text": "official account.",
+   "ps": "əfˈɪʃᵊl əkˈWnt .",
+   "file": "audio/w/official-account.opus"
+  },
+  {
+   "kind": "w",
+   "w": "official advice",
+   "pos": "",
+   "key": "official-advice",
+   "text": "official advice.",
+   "ps": "əfˈɪʃᵊl ədvˈIs .",
+   "file": "audio/w/official-advice.opus"
+  },
+  {
+   "kind": "w",
+   "w": "official holiday",
+   "pos": "",
+   "key": "official-holiday",
+   "text": "official holiday.",
+   "ps": "əfˈɪʃᵊl hˈɑlədˌA .",
+   "file": "audio/w/official-holiday.opus"
+  },
+  {
+   "kind": "w",
+   "w": "official website",
+   "pos": "",
+   "key": "official-website",
+   "text": "official website.",
+   "ps": "əfˈɪʃᵊl wˈɛbsˌIt .",
+   "file": "audio/w/official-website.opus"
+  },
+  {
+   "kind": "w",
+   "w": "oil layer",
+   "pos": "n.",
+   "key": "oil-layer",
+   "text": "oil layer.",
+   "ps": "ˈYl lˈAəɹ .",
+   "file": "audio/w/oil-layer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "oil-paper umbrella",
+   "pos": "phr.",
+   "key": "oil-paper-umbrella~7a8e07c8",
+   "text": "oil-paper umbrella.",
+   "ps": "ˌYlpˈApəɹ ˌʌmbɹˈɛlə .",
+   "file": "audio/w/oil-paper-umbrella~7a8e07c8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "oil spill",
+   "pos": "phr.",
+   "key": "oil-spill",
+   "text": "oil spill.",
+   "ps": "ˈYl spˈɪl .",
+   "file": "audio/w/oil-spill.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Old habits die hard",
+   "pos": "phr.",
+   "key": "old-habits-die-hard~d32e76d8",
+   "text": "Old habits die hard.",
+   "ps": "ˈOld hˈæbəts dˈI hˈɑɹd .",
+   "file": "audio/w/old-habits-die-hard~d32e76d8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Old habits die hard.",
+   "pos": "",
+   "key": "old-habits-die-hard~68254542",
+   "text": "Old habits die hard.",
+   "ps": "ˈOld hˈæbəts dˈI hˈɑɹd .",
+   "file": "audio/w/old-habits-die-hard~68254542.opus"
+  },
+  {
+   "kind": "w",
+   "w": "old jeans",
+   "pos": "",
+   "key": "old-jeans",
+   "text": "old jeans.",
+   "ps": "ˈOld ʤˈinz .",
+   "file": "audio/w/old-jeans.opus"
+  },
+  {
+   "kind": "w",
+   "w": "older people",
+   "pos": "phr.",
+   "key": "older-people",
+   "text": "older people.",
+   "ps": "ˈOldəɹ pˈipᵊl .",
+   "file": "audio/w/older-people.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Olympic Village",
+   "pos": "n.",
+   "key": "olympic-village~b065f178",
+   "text": "Olympic Village.",
+   "ps": "əlˈɪmpɪk vˈɪlɪʤ .",
+   "file": "audio/w/olympic-village~b065f178.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on alternate Saturdays",
+   "pos": "phr.",
+   "key": "on-alternate-saturdays~48fe05fe",
+   "text": "on alternate Saturdays.",
+   "ps": "ˌɔn ˈɔltəɹnət sˈæTəɹdˌAz .",
+   "file": "audio/w/on-alternate-saturdays~48fe05fe.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on business",
+   "pos": "phr.",
+   "key": "on-business",
+   "text": "on business.",
+   "ps": "ˌɔn bˈɪznəs .",
+   "file": "audio/w/on-business.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on its own",
+   "pos": "phr.",
+   "key": "on-its-own",
+   "text": "on its own.",
+   "ps": "ˌɔn ɪts ˈOn .",
+   "file": "audio/w/on-its-own.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on one hand",
+   "pos": "phr.",
+   "key": "on-one-hand",
+   "text": "on one hand.",
+   "ps": "ˌɔn wˈʌn hˈænd .",
+   "file": "audio/w/on-one-hand.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on one hand ... on the other hand ...",
+   "pos": "",
+   "key": "on-one-hand-on-the-other-hand~3c4a86f8",
+   "text": "on one hand, on the other hand.",
+   "ps": "ˌɔn wˈʌn hˈænd , ˌɔn ði ˈʌðəɹ hˈænd .",
+   "file": "audio/w/on-one-hand-on-the-other-hand~3c4a86f8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on one hand ... on the other hand ...",
+   "pos": "phr.",
+   "key": "on-one-hand-on-the-other-hand~3c4a86f8",
+   "text": "on one hand, on the other hand.",
+   "ps": "ˌɔn wˈʌn hˈænd , ˌɔn ði ˈʌðəɹ hˈænd .",
+   "file": "audio/w/on-one-hand-on-the-other-hand~3c4a86f8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on one's right",
+   "pos": "phr.",
+   "key": "on-one-s-right~bba4f4d8",
+   "text": "on one's right.",
+   "ps": "ˌɔn wˈʌnz ɹˈIt .",
+   "file": "audio/w/on-one-s-right~bba4f4d8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on one's right",
+   "pos": "",
+   "key": "on-one-s-right~bba4f4d8",
+   "text": "on one's right.",
+   "ps": "ˌɔn wˈʌnz ɹˈIt .",
+   "file": "audio/w/on-one-s-right~bba4f4d8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on school days",
+   "pos": "phr.",
+   "key": "on-school-days",
+   "text": "on school days.",
+   "ps": "ˌɔn skˈul dˈAz .",
+   "file": "audio/w/on-school-days.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on school days",
+   "pos": "",
+   "key": "on-school-days",
+   "text": "on school days.",
+   "ps": "ˌɔn skˈul dˈAz .",
+   "file": "audio/w/on-school-days.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on school nights",
+   "pos": "",
+   "key": "on-school-nights",
+   "text": "on school nights.",
+   "ps": "ˌɔn skˈul nˈIts .",
+   "file": "audio/w/on-school-nights.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on school nights",
+   "pos": "phr.",
+   "key": "on-school-nights",
+   "text": "on school nights.",
+   "ps": "ˌɔn skˈul nˈIts .",
+   "file": "audio/w/on-school-nights.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the back of",
+   "pos": "phr.",
+   "key": "on-the-back-of",
+   "text": "on the back of.",
+   "ps": "ˌɔn ðə bˈæk ʌv .",
+   "file": "audio/w/on-the-back-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the bed",
+   "pos": "phr.",
+   "key": "on-the-bed",
+   "text": "on the bed.",
+   "ps": "ˌɔn ðə bˈɛd .",
+   "file": "audio/w/on-the-bed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the contrary",
+   "pos": "phr.",
+   "key": "on-the-contrary",
+   "text": "on the contrary.",
+   "ps": "ˌɔn ðə kˈɑntɹɛɹi .",
+   "file": "audio/w/on-the-contrary.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the contrary",
+   "pos": "",
+   "key": "on-the-contrary",
+   "text": "on the contrary.",
+   "ps": "ˌɔn ðə kˈɑntɹɛɹi .",
+   "file": "audio/w/on-the-contrary.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the front",
+   "pos": "phr.",
+   "key": "on-the-front",
+   "text": "on the front.",
+   "ps": "ˌɔn ðə fɹˈʌnt .",
+   "file": "audio/w/on-the-front.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the left/right side",
+   "pos": "phr.",
+   "key": "on-the-left-right-side~0233a378",
+   "text": "on the left or right side.",
+   "ps": "ˌɔn ðə lˈɛft ɔɹ ɹˈIt sˈId .",
+   "file": "audio/w/on-the-left-right-side~0233a378.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the morning of",
+   "pos": "phr.",
+   "key": "on-the-morning-of",
+   "text": "on the morning of.",
+   "ps": "ˌɔn ðə mˈɔɹnɪŋ ʌv .",
+   "file": "audio/w/on-the-morning-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the playground",
+   "pos": "",
+   "key": "on-the-playground",
+   "text": "on the playground.",
+   "ps": "ˌɔn ðə plˈAɡɹˌWnd .",
+   "file": "audio/w/on-the-playground.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the rise",
+   "pos": "phr.",
+   "key": "on-the-rise",
+   "text": "on the rise.",
+   "ps": "ˌɔn ðə ɹˈIz .",
+   "file": "audio/w/on-the-rise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the rise",
+   "pos": "",
+   "key": "on-the-rise",
+   "text": "on the rise.",
+   "ps": "ˌɔn ðə ɹˈIz .",
+   "file": "audio/w/on-the-rise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the road to",
+   "pos": "phr.",
+   "key": "on-the-road-to",
+   "text": "on the road to.",
+   "ps": "ˌɔn ðə ɹˈOd tu .",
+   "file": "audio/w/on-the-road-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the road to one's dream",
+   "pos": "phr.",
+   "key": "on-the-road-to-one-s-dream~8025d0e9",
+   "text": "on the road to one's dream.",
+   "ps": "ˌɔn ðə ɹˈOd tə wˈʌnz dɹˈim .",
+   "file": "audio/w/on-the-road-to-one-s-dream~8025d0e9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the scene",
+   "pos": "phr.",
+   "key": "on-the-scene",
+   "text": "on the scene.",
+   "ps": "ˌɔn ðə sˈin .",
+   "file": "audio/w/on-the-scene.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the side of",
+   "pos": "phr.",
+   "key": "on-the-side-of",
+   "text": "on the side of.",
+   "ps": "ˌɔn ðə sˈId ʌv .",
+   "file": "audio/w/on-the-side-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on weekdays",
+   "pos": "phr.",
+   "key": "on-weekdays",
+   "text": "on weekdays.",
+   "ps": "ˌɔn wˈikdˌAz .",
+   "file": "audio/w/on-weekdays.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on weekdays",
+   "pos": "",
+   "key": "on-weekdays",
+   "text": "on weekdays.",
+   "ps": "ˌɔn wˈikdˌAz .",
+   "file": "audio/w/on-weekdays.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on your left",
+   "pos": "phr.",
+   "key": "on-your-left",
+   "text": "on your left.",
+   "ps": "ˌɔn jʊɹ lˈɛft .",
+   "file": "audio/w/on-your-left.opus"
+  },
+  {
+   "kind": "w",
+   "w": "once again",
+   "pos": "phr.",
+   "key": "once-again",
+   "text": "once again.",
+   "ps": "wˈʌns əɡˈɛn .",
+   "file": "audio/w/once-again.opus"
+  },
+  {
+   "kind": "w",
+   "w": "once in a while",
+   "pos": "phr.",
+   "key": "once-in-a-while",
+   "text": "once in a while.",
+   "ps": "wˈʌns ɪn ɐ wˌIl .",
+   "file": "audio/w/once-in-a-while.opus"
+  },
+  {
+   "kind": "w",
+   "w": "once in a while",
+   "pos": "",
+   "key": "once-in-a-while",
+   "text": "once in a while.",
+   "ps": "wˈʌns ɪn ɐ wˌIl .",
+   "file": "audio/w/once-in-a-while.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one and a half hours",
+   "pos": "",
+   "key": "one-and-a-half-hours",
+   "text": "one and a half hours.",
+   "ps": "wˈʌn ænd ɐ hˈæf ˈWəɹz .",
+   "file": "audio/w/one-and-a-half-hours.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one ... and then another",
+   "pos": "",
+   "key": "one-and-then-another~8fd3cbe0",
+   "text": "one something and then another.",
+   "ps": "wˈʌn sˈʌmθˌɪŋ ænd ðˈɛn ənˈʌðəɹ .",
+   "file": "audio/w/one-and-then-another~8fd3cbe0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one at a time",
+   "pos": "phr.",
+   "key": "one-at-a-time",
+   "text": "one at a time.",
+   "ps": "wˈʌn æt ɐ tˈIm .",
+   "file": "audio/w/one-at-a-time.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one-fifth",
+   "pos": "num.",
+   "key": "one-fifth~4b422c63",
+   "text": "one-fifth.",
+   "ps": "wˌʌnfˈɪfθ .",
+   "file": "audio/w/one-fifth~4b422c63.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one in ten",
+   "pos": "phr.",
+   "key": "one-in-ten",
+   "text": "one in ten.",
+   "ps": "wˈʌn ɪn tˈɛn .",
+   "file": "audio/w/one-in-ten.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one of + 复数名词",
+   "pos": "phr.",
+   "key": "one-of~6b38d23c",
+   "text": "one of, plural noun.",
+   "ps": "wˈʌn ʌv , plˈʊɹəl nˈWn .",
+   "file": "audio/w/one-of~6b38d23c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one of + 最高级 + 复数名词",
+   "pos": "phr.",
+   "key": "one-of~84deb203",
+   "text": "one of, superlative, plural noun.",
+   "ps": "wˈʌn ʌv , səpˈɜɹləTɪv , plˈʊɹəl nˈWn .",
+   "file": "audio/w/one-of~84deb203.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one of +",
+   "pos": "",
+   "key": "one-of~2aaa4141",
+   "text": "one of.",
+   "ps": "wˈʌn ʌv .",
+   "file": "audio/w/one-of~2aaa4141.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one of the +",
+   "pos": "",
+   "key": "one-of-the~4199594e",
+   "text": "one of the.",
+   "ps": "wˈʌn ʌv ðə .",
+   "file": "audio/w/one-of-the~4199594e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one of the best students",
+   "pos": "phr.",
+   "key": "one-of-the-best-students",
+   "text": "one of the best students.",
+   "ps": "wˈʌn ʌv ðə bˈɛst stˈudᵊnts .",
+   "file": "audio/w/one-of-the-best-students.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one of the most famous",
+   "pos": "phr.",
+   "key": "one-of-the-most-famous",
+   "text": "one of the most famous.",
+   "ps": "wˈʌn ʌv ðə mˈOst fˈAməs .",
+   "file": "audio/w/one-of-the-most-famous.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one of the oldest",
+   "pos": "phr.",
+   "key": "one-of-the-oldest",
+   "text": "one of the oldest.",
+   "ps": "wˈʌn ʌv ði ˈOldᵻst .",
+   "file": "audio/w/one-of-the-oldest.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one pair",
+   "pos": "phr.",
+   "key": "one-pair",
+   "text": "one pair.",
+   "ps": "wˈʌn pˈɛɹ .",
+   "file": "audio/w/one-pair.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one step at a time",
+   "pos": "phr.",
+   "key": "one-step-at-a-time",
+   "text": "one step at a time.",
+   "ps": "wˈʌn stˈɛp æt ɐ tˈIm .",
+   "file": "audio/w/one-step-at-a-time.opus"
+  },
+  {
+   "kind": "w",
+   "w": "one step closer to",
+   "pos": "phr.",
+   "key": "one-step-closer-to",
+   "text": "one step closer to.",
+   "ps": "wˈʌn stˈɛp klˈOsəɹ tu .",
+   "file": "audio/w/one-step-closer-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "online learning",
+   "pos": "phr.",
+   "key": "online-learning",
+   "text": "online learning.",
+   "ps": "ˌɑnlˈIn lˈɜɹnɪŋ .",
+   "file": "audio/w/online-learning.opus"
+  },
+  {
+   "kind": "w",
+   "w": "open arms",
+   "pos": "phr.",
+   "key": "open-arms",
+   "text": "open arms.",
+   "ps": "ˈOpᵊn ˈɑɹmz .",
+   "file": "audio/w/open-arms.opus"
+  },
+  {
+   "kind": "w",
+   "w": "open ocean",
+   "pos": "n.",
+   "key": "open-ocean",
+   "text": "open ocean.",
+   "ps": "ˈOpᵊn ˈOʃən .",
+   "file": "audio/w/open-ocean.opus"
+  },
+  {
+   "kind": "w",
+   "w": "operating room",
+   "pos": "n.",
+   "key": "operating-room",
+   "text": "operating room.",
+   "ps": "ˈɑpəɹˌATɪŋ ɹˈum .",
+   "file": "audio/w/operating-room.opus"
+  },
+  {
+   "kind": "w",
+   "w": "opinion on",
+   "pos": "",
+   "key": "opinion-on",
+   "text": "opinion on.",
+   "ps": "əpˈɪnjᵊn ˌɔn .",
+   "file": "audio/w/opinion-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "opposite",
+   "pos": "adj.",
+   "key": "opposite",
+   "text": "opposite.",
+   "ps": "ˈɑpəzət .",
+   "file": "audio/w/opposite.opus"
+  },
+  {
+   "kind": "w",
+   "w": "opposition",
+   "pos": "n.",
+   "key": "opposition",
+   "text": "opposition.",
+   "ps": "ˌɑpəzˈɪʃən .",
+   "file": "audio/w/opposition.opus"
+  },
+  {
+   "kind": "w",
+   "w": "optimist",
+   "pos": "n.",
+   "key": "optimist",
+   "text": "optimist.",
+   "ps": "ˈɑptəmɪst .",
+   "file": "audio/w/optimist.opus"
+  },
+  {
+   "kind": "w",
+   "w": "optimistic",
+   "pos": "adj.",
+   "key": "optimistic",
+   "text": "optimistic.",
+   "ps": "ˌɑptəmˈɪstɪk .",
+   "file": "audio/w/optimistic.opus"
+  },
+  {
+   "kind": "w",
+   "w": "optimize",
+   "pos": "v.",
+   "key": "optimize",
+   "text": "optimize.",
+   "ps": "ˈɑptəmˌIz .",
+   "file": "audio/w/optimize.opus"
+  },
+  {
+   "kind": "w",
+   "w": "oracle bone inscription",
+   "pos": "phr.",
+   "key": "oracle-bone-inscription",
+   "text": "oracle bone inscription.",
+   "ps": "ˈɔɹəkᵊl bˈOn ɪnskɹˈɪpʃən .",
+   "file": "audio/w/oracle-bone-inscription.opus"
+  },
+  {
+   "kind": "w",
+   "w": "order ... around",
+   "pos": "phr.",
+   "key": "order-around~feeb0286",
+   "text": "order something around.",
+   "ps": "ˈɔɹdəɹ sˈʌmθˌɪŋ əɹˈWnd .",
+   "file": "audio/w/order-around~feeb0286.opus"
+  },
+  {
+   "kind": "w",
+   "w": "order number",
+   "pos": "n.",
+   "key": "order-number",
+   "text": "order number.",
+   "ps": "ˈɔɹdəɹ nˈʌmbəɹ .",
+   "file": "audio/w/order-number.opus"
+  },
+  {
+   "kind": "w",
+   "w": "order number",
+   "pos": "",
+   "key": "order-number",
+   "text": "order number.",
+   "ps": "ˈɔɹdəɹ nˈʌmbəɹ .",
+   "file": "audio/w/order-number.opus"
+  },
+  {
+   "kind": "w",
+   "w": "order the ticket",
+   "pos": "",
+   "key": "order-the-ticket",
+   "text": "order the ticket.",
+   "ps": "ˈɔɹdəɹ ðə tˈɪkət .",
+   "file": "audio/w/order-the-ticket.opus"
+  },
+  {
+   "kind": "w",
+   "w": "orderly",
+   "pos": "adj.",
+   "key": "orderly",
+   "text": "orderly.",
+   "ps": "ˈɔɹdəɹli .",
+   "file": "audio/w/orderly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "organise",
+   "pos": "v.",
+   "key": "organise",
+   "text": "organise.",
+   "ps": "ˈɔɹɡənˌIz .",
+   "file": "audio/w/organise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "organize a clean-up activity",
+   "pos": "",
+   "key": "organize-a-clean-up-activity~07c60c51",
+   "text": "organize a clean-up activity.",
+   "ps": "ˈɔɹɡənˌIz ɐ klˈinˌʌp æktˈɪvəTi .",
+   "file": "audio/w/organize-a-clean-up-activity~07c60c51.opus"
+  },
+  {
+   "kind": "w",
+   "w": "other kinds of",
+   "pos": "phr.",
+   "key": "other-kinds-of",
+   "text": "other kinds of.",
+   "ps": "ˈʌðəɹ kˈIndz ʌv .",
+   "file": "audio/w/other-kinds-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "otter",
+   "pos": "n.",
+   "key": "otter",
+   "text": "otter.",
+   "ps": "ˈɑTəɹ .",
+   "file": "audio/w/otter.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ought to",
+   "pos": "modal v.",
+   "key": "ought-to",
+   "text": "ought to.",
+   "ps": "ˈɔt tu .",
+   "file": "audio/w/ought-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "out and about",
+   "pos": "phr.",
+   "key": "out-and-about",
+   "text": "out and about.",
+   "ps": "ˈWt ænd əbˈWt .",
+   "file": "audio/w/out-and-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "out loud / aloud",
+   "pos": "adv.",
+   "key": "out-loud-aloud~2aa94b77",
+   "text": "out loud or aloud.",
+   "ps": "ˈWt lˈWd ɔɹ əlˈWd .",
+   "file": "audio/w/out-loud-aloud~2aa94b77.opus"
+  },
+  {
+   "kind": "w",
+   "w": "out of control",
+   "pos": "phr.",
+   "key": "out-of-control",
+   "text": "out of control.",
+   "ps": "ˈWt ʌv kəntɹˈOl .",
+   "file": "audio/w/out-of-control.opus"
+  },
+  {
+   "kind": "w",
+   "w": "out of date",
+   "pos": "phr.",
+   "key": "out-of-date",
+   "text": "out of date.",
+   "ps": "ˈWt ʌv dˈAt .",
+   "file": "audio/w/out-of-date.opus"
+  },
+  {
+   "kind": "w",
+   "w": "out of interest",
+   "pos": "phr.",
+   "key": "out-of-interest",
+   "text": "out of interest.",
+   "ps": "ˈWt ʌv ˈɪntɹəst .",
+   "file": "audio/w/out-of-interest.opus"
+  },
+  {
+   "kind": "w",
+   "w": "out of interest",
+   "pos": "",
+   "key": "out-of-interest",
+   "text": "out of interest.",
+   "ps": "ˈWt ʌv ˈɪntɹəst .",
+   "file": "audio/w/out-of-interest.opus"
+  },
+  {
+   "kind": "w",
+   "w": "out of love",
+   "pos": "phr.",
+   "key": "out-of-love",
+   "text": "out of love.",
+   "ps": "ˈWt ʌv lˈʌv .",
+   "file": "audio/w/out-of-love.opus"
+  },
+  {
+   "kind": "w",
+   "w": "out of one's own pocket",
+   "pos": "phr.",
+   "key": "out-of-one-s-own-pocket~522a1e1c",
+   "text": "out of one's own pocket.",
+   "ps": "ˈWt ʌv wˈʌnz ˈOn pˈɑkət .",
+   "file": "audio/w/out-of-one-s-own-pocket~522a1e1c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "out of reach",
+   "pos": "phr.",
+   "key": "out-of-reach",
+   "text": "out of reach.",
+   "ps": "ˈWt ʌv ɹˈiʧ .",
+   "file": "audio/w/out-of-reach.opus"
+  },
+  {
+   "kind": "w",
+   "w": "out of sight",
+   "pos": "phr.",
+   "key": "out-of-sight",
+   "text": "out of sight.",
+   "ps": "ˈWt ʌv sˈIt .",
+   "file": "audio/w/out-of-sight.opus"
+  },
+  {
+   "kind": "w",
+   "w": "out of style",
+   "pos": "phr.",
+   "key": "out-of-style",
+   "text": "out of style.",
+   "ps": "ˈWt ʌv stˈIl .",
+   "file": "audio/w/out-of-style.opus"
+  },
+  {
+   "kind": "w",
+   "w": "outdoor environment",
+   "pos": "",
+   "key": "outdoor-environment",
+   "text": "outdoor environment.",
+   "ps": "ˌWtdˈɔɹ ənvˈIɹənmᵊnt .",
+   "file": "audio/w/outdoor-environment.opus"
+  },
+  {
+   "kind": "w",
+   "w": "outdoor environment",
+   "pos": "n.",
+   "key": "outdoor-environment",
+   "text": "outdoor environment.",
+   "ps": "ˌWtdˈɔɹ ənvˈIɹənmᵊnt .",
+   "file": "audio/w/outdoor-environment.opus"
+  },
+  {
+   "kind": "w",
+   "w": "outdoor sports",
+   "pos": "phr.",
+   "key": "outdoor-sports",
+   "text": "outdoor sports.",
+   "ps": "ˌWtdˈɔɹ spˈɔɹts .",
+   "file": "audio/w/outdoor-sports.opus"
+  },
+  {
+   "kind": "w",
+   "w": "outdoor sports",
+   "pos": "",
+   "key": "outdoor-sports",
+   "text": "outdoor sports.",
+   "ps": "ˌWtdˈɔɹ spˈɔɹts .",
+   "file": "audio/w/outdoor-sports.opus"
+  },
+  {
+   "kind": "w",
+   "w": "outperform",
+   "pos": "v.",
+   "key": "outperform",
+   "text": "outperform.",
+   "ps": "ˌWtpəɹfˈɔɹm .",
+   "file": "audio/w/outperform.opus"
+  },
+  {
+   "kind": "w",
+   "w": "outsider",
+   "pos": "n.",
+   "key": "outsider",
+   "text": "outsider.",
+   "ps": "ˌWtsˈIdəɹ .",
+   "file": "audio/w/outsider.opus"
+  },
+  {
+   "kind": "w",
+   "w": "over-crowded",
+   "pos": "adj.",
+   "key": "over-crowded~cc36312a",
+   "text": "over-crowded.",
+   "ps": "ˌOvəɹkɹˈWdᵻd .",
+   "file": "audio/w/over-crowded~cc36312a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "over the past 30 years",
+   "pos": "phr.",
+   "key": "over-the-past-30-years",
+   "text": "over the past 30 years.",
+   "ps": "ˈOvəɹ ðə pˈæst θˈɜɹTi jˈɪɹz .",
+   "file": "audio/w/over-the-past-30-years.opus"
+  },
+  {
+   "kind": "w",
+   "w": "overcome difficulties",
+   "pos": "",
+   "key": "overcome-difficulties",
+   "text": "overcome difficulties.",
+   "ps": "ˌOvəɹkˈʌm dˈɪfəkəltiz .",
+   "file": "audio/w/overcome-difficulties.opus"
+  },
+  {
+   "kind": "w",
+   "w": "overcome difficulties",
+   "pos": "phr.",
+   "key": "overcome-difficulties",
+   "text": "overcome difficulties.",
+   "ps": "ˌOvəɹkˈʌm dˈɪfəkəltiz .",
+   "file": "audio/w/overcome-difficulties.opus"
+  },
+  {
+   "kind": "w",
+   "w": "overcome difficulty",
+   "pos": "",
+   "key": "overcome-difficulty",
+   "text": "overcome difficulty.",
+   "ps": "ˌOvəɹkˈʌm dˈɪfəkəlti .",
+   "file": "audio/w/overcome-difficulty.opus"
+  },
+  {
+   "kind": "w",
+   "w": "overcome fears",
+   "pos": "",
+   "key": "overcome-fears",
+   "text": "overcome fears.",
+   "ps": "ˌOvəɹkˈʌm fˈɪɹz .",
+   "file": "audio/w/overcome-fears.opus"
+  },
+  {
+   "kind": "w",
+   "w": "overfishing",
+   "pos": "n.",
+   "key": "overfishing",
+   "text": "overfishing.",
+   "ps": "ˌOvəɹfˈɪʃɪŋ .",
+   "file": "audio/w/overfishing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "overlook",
+   "pos": "v.",
+   "key": "overlook_v",
+   "text": "overlook.",
+   "ps": "ˌOvəɹlˈʊk .",
+   "file": "audio/w/overlook_v.opus"
+  },
+  {
+   "kind": "w",
+   "w": "overlook",
+   "pos": "n.",
+   "key": "overlook",
+   "text": "overlook.",
+   "ps": "ˈOvəɹlˌʊk .",
+   "file": "audio/w/overlook.opus"
+  },
+  {
+   "kind": "w",
+   "w": "overreact",
+   "pos": "v.",
+   "key": "overreact",
+   "text": "overreact.",
+   "ps": "ˌOvəɹɹiˈækt .",
+   "file": "audio/w/overreact.opus"
+  },
+  {
+   "kind": "w",
+   "w": "overseas",
+   "pos": "adj.",
+   "key": "overseas",
+   "text": "overseas.",
+   "ps": "ˌOvəɹsˈiz .",
+   "file": "audio/w/overseas.opus"
+  },
+  {
+   "kind": "w",
+   "w": "overtake",
+   "pos": "v.",
+   "key": "overtake",
+   "text": "overtake.",
+   "ps": "ˌOvəɹtˈAk .",
+   "file": "audio/w/overtake.opus"
+  },
+  {
+   "kind": "w",
+   "w": "overthink",
+   "pos": "v.",
+   "key": "overthink",
+   "text": "overthink.",
+   "ps": "ˌOvəɹθˈɪŋk .",
+   "file": "audio/w/overthink.opus"
+  },
+  {
+   "kind": "w",
+   "w": "overthinking",
+   "pos": "n.",
+   "key": "overthinking",
+   "text": "overthinking.",
+   "ps": "ˌOvəɹθˈɪŋkɪŋ .",
+   "file": "audio/w/overthinking.opus"
+  },
+  {
+   "kind": "w",
+   "w": "P. E. Center",
+   "pos": "",
+   "key": "p-e-center~e614884f",
+   "text": "P. E. Center.",
+   "ps": "pˈi ˈi sˈɛntəɹ .",
+   "file": "audio/w/p-e-center~e614884f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pack one's schoolbag",
+   "pos": "phr.",
+   "key": "pack-one-s-schoolbag~9d0da418",
+   "text": "pack one's schoolbag.",
+   "ps": "pˈæk wˈʌnz skˈulbæɡ .",
+   "file": "audio/w/pack-one-s-schoolbag~9d0da418.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pack one's schoolbag",
+   "pos": "",
+   "key": "pack-one-s-schoolbag~9d0da418",
+   "text": "pack one's schoolbag.",
+   "ps": "pˈæk wˈʌnz skˈulbæɡ .",
+   "file": "audio/w/pack-one-s-schoolbag~9d0da418.opus"
+  },
+  {
+   "kind": "w",
+   "w": "packed",
+   "pos": "adj.",
+   "key": "packed",
+   "text": "packed.",
+   "ps": "pˈækt .",
+   "file": "audio/w/packed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "packing box",
+   "pos": "phr.",
+   "key": "packing-box",
+   "text": "packing box.",
+   "ps": "pˈækɪŋ bˈɑks .",
+   "file": "audio/w/packing-box.opus"
+  },
+  {
+   "kind": "w",
+   "w": "packing list",
+   "pos": "phr.",
+   "key": "packing-list",
+   "text": "packing list.",
+   "ps": "pˈækɪŋ lˈɪst .",
+   "file": "audio/w/packing-list.opus"
+  },
+  {
+   "kind": "w",
+   "w": "packing list",
+   "pos": "",
+   "key": "packing-list",
+   "text": "packing list.",
+   "ps": "pˈækɪŋ lˈɪst .",
+   "file": "audio/w/packing-list.opus"
+  },
+  {
+   "kind": "w",
+   "w": "paid holiday",
+   "pos": "phr.",
+   "key": "paid-holiday",
+   "text": "paid holiday.",
+   "ps": "pˈAd hˈɑlədˌA .",
+   "file": "audio/w/paid-holiday.opus"
+  },
+  {
+   "kind": "w",
+   "w": "paid holiday",
+   "pos": "",
+   "key": "paid-holiday",
+   "text": "paid holiday.",
+   "ps": "pˈAd hˈɑlədˌA .",
+   "file": "audio/w/paid-holiday.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pail",
+   "pos": "n.",
+   "key": "pail",
+   "text": "pail.",
+   "ps": "pˈAl .",
+   "file": "audio/w/pail.opus"
+  },
+  {
+   "kind": "w",
+   "w": "paint / draw a picture",
+   "pos": "",
+   "key": "paint-draw-a-picture~db6ff0bd",
+   "text": "paint or draw a picture.",
+   "ps": "pˈAnt ɔɹ dɹˈɔ ɐ pˈɪkʧəɹ .",
+   "file": "audio/w/paint-draw-a-picture~db6ff0bd.opus"
+  },
+  {
+   "kind": "w",
+   "w": "paint the sky orange",
+   "pos": "",
+   "key": "paint-the-sky-orange",
+   "text": "paint the sky orange.",
+   "ps": "pˈAnt ðə skˈI ˈɔɹᵊnʤ .",
+   "file": "audio/w/paint-the-sky-orange.opus"
+  },
+  {
+   "kind": "w",
+   "w": "painting brush",
+   "pos": "n.",
+   "key": "painting-brush",
+   "text": "painting brush.",
+   "ps": "pˈAntɪŋ bɹˈʌʃ .",
+   "file": "audio/w/painting-brush.opus"
+  },
+  {
+   "kind": "w",
+   "w": "painting brush",
+   "pos": "",
+   "key": "painting-brush",
+   "text": "painting brush.",
+   "ps": "pˈAntɪŋ bɹˈʌʃ .",
+   "file": "audio/w/painting-brush.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pal",
+   "pos": "n.",
+   "key": "pal",
+   "text": "pal.",
+   "ps": "pˈæl .",
+   "file": "audio/w/pal.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pan",
+   "pos": "n.",
+   "key": "pan",
+   "text": "pan.",
+   "ps": "pˈæn .",
+   "file": "audio/w/pan.opus"
+  },
+  {
+   "kind": "w",
+   "w": "panting",
+   "pos": "adj.",
+   "key": "panting",
+   "text": "panting.",
+   "ps": "pˈæntɪŋ .",
+   "file": "audio/w/panting.opus"
+  },
+  {
+   "kind": "w",
+   "w": "paper bag",
+   "pos": "phr.",
+   "key": "paper-bag",
+   "text": "paper bag.",
+   "ps": "pˈApəɹ bˈæɡ .",
+   "file": "audio/w/paper-bag.opus"
+  },
+  {
+   "kind": "w",
+   "w": "paper towel",
+   "pos": "n.",
+   "key": "paper-towel",
+   "text": "paper towel.",
+   "ps": "pˈApəɹ tˈWᵊl .",
+   "file": "audio/w/paper-towel.opus"
+  },
+  {
+   "kind": "w",
+   "w": "para-cyclist",
+   "pos": "n.",
+   "key": "para-cyclist~e67eeadf",
+   "text": "para-cyclist.",
+   "ps": "pˌɛɹəsˈIklɪst .",
+   "file": "audio/w/para-cyclist~e67eeadf.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Paralympic",
+   "pos": "adj.",
+   "key": "paralympic~842d3611",
+   "text": "Paralympic.",
+   "ps": "pˌɛɹəlˈɪmpɪk .",
+   "file": "audio/w/paralympic~842d3611.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Paralympic Games",
+   "pos": "n.",
+   "key": "paralympic-games~ddd10b06",
+   "text": "Paralympic Games.",
+   "ps": "pˌɛɹəlˈɪmpɪk ɡˈAmz .",
+   "file": "audio/w/paralympic-games~ddd10b06.opus"
+  },
+  {
+   "kind": "w",
+   "w": "paralyze",
+   "pos": "v.",
+   "key": "paralyze",
+   "text": "paralyze.",
+   "ps": "pˈɛɹəlˌIz .",
+   "file": "audio/w/paralyze.opus"
+  },
+  {
+   "kind": "w",
+   "w": "paramedic",
+   "pos": "n.",
+   "key": "paramedic",
+   "text": "paramedic.",
+   "ps": "pˌɛɹəmˈɛdɪk .",
+   "file": "audio/w/paramedic.opus"
+  },
+  {
+   "kind": "w",
+   "w": "parasitic vine",
+   "pos": "phr.",
+   "key": "parasitic-vine",
+   "text": "parasitic vine.",
+   "ps": "pˌɛɹəsˈɪTɪk vˈIn .",
+   "file": "audio/w/parasitic-vine.opus"
+  },
+  {
+   "kind": "w",
+   "w": "parent-teacher meeting",
+   "pos": "",
+   "key": "parent-teacher-meeting~5e3354ef",
+   "text": "parent-teacher meeting.",
+   "ps": "pˌɛɹᵊnttˈiʧəɹ mˈiTɪŋ .",
+   "file": "audio/w/parent-teacher-meeting~5e3354ef.opus"
+  },
+  {
+   "kind": "w",
+   "w": "parenting",
+   "pos": "n.",
+   "key": "parenting",
+   "text": "parenting.",
+   "ps": "pˈɛɹəntɪŋ .",
+   "file": "audio/w/parenting.opus"
+  },
+  {
+   "kind": "w",
+   "w": "parked",
+   "pos": "adj.",
+   "key": "parked",
+   "text": "parked.",
+   "ps": "pˈɑɹkt .",
+   "file": "audio/w/parked.opus"
+  },
+  {
+   "kind": "w",
+   "w": "partially",
+   "pos": "adv.",
+   "key": "partially",
+   "text": "partially.",
+   "ps": "pˈɑɹʃəli .",
+   "file": "audio/w/partially.opus"
+  },
+  {
+   "kind": "w",
+   "w": "partner store",
+   "pos": "n.",
+   "key": "partner-store",
+   "text": "partner store.",
+   "ps": "pˈɑɹtnəɹ stˈɔɹ .",
+   "file": "audio/w/partner-store.opus"
+  },
+  {
+   "kind": "w",
+   "w": "partnership",
+   "pos": "n.",
+   "key": "partnership",
+   "text": "partnership.",
+   "ps": "pˈɑɹtnəɹʃˌɪp .",
+   "file": "audio/w/partnership.opus"
+  },
+  {
+   "kind": "w",
+   "w": "party—parties",
+   "pos": "",
+   "key": "party-parties~f8063741",
+   "text": "party—parties.",
+   "ps": "pˈɑɹTi — pˈɑɹTiz .",
+   "file": "audio/w/party-parties~f8063741.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pass all the tests",
+   "pos": "phr.",
+   "key": "pass-all-the-tests",
+   "text": "pass all the tests.",
+   "ps": "pˈæs ˈɔl ðə tˈɛsts .",
+   "file": "audio/w/pass-all-the-tests.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pass ... down",
+   "pos": "phr.",
+   "key": "pass-down~4dc14442",
+   "text": "pass something down.",
+   "ps": "pˈæs sˈʌmθˌɪŋ dˌWn .",
+   "file": "audio/w/pass-down~4dc14442.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pass ... down",
+   "pos": "",
+   "key": "pass-down~4dc14442",
+   "text": "pass something down.",
+   "ps": "pˈæs sˈʌmθˌɪŋ dˌWn .",
+   "file": "audio/w/pass-down~4dc14442.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pass it on",
+   "pos": "",
+   "key": "pass-it-on",
+   "text": "pass it on.",
+   "ps": "pˈæs ɪt ˌɔn .",
+   "file": "audio/w/pass-it-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pass ... on",
+   "pos": "phr.",
+   "key": "pass-on~b4b13023",
+   "text": "pass something on.",
+   "ps": "pˈæs sˈʌmθˌɪŋ ˌɔn .",
+   "file": "audio/w/pass-on~b4b13023.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pass ... on",
+   "pos": "v. phr.",
+   "key": "pass-on~b4b13023",
+   "text": "pass something on.",
+   "ps": "pˈæs sˈʌmθˌɪŋ ˌɔn .",
+   "file": "audio/w/pass-on~b4b13023.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pass ... on to",
+   "pos": "phr.",
+   "key": "pass-on-to~ca5eee08",
+   "text": "pass something on to something.",
+   "ps": "pˈæs sˈʌmθˌɪŋ ˌɔn tə sˈʌmθˌɪŋ .",
+   "file": "audio/w/pass-on-to~ca5eee08.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pass ... on to",
+   "pos": "",
+   "key": "pass-on-to~ca5eee08",
+   "text": "pass something on to something.",
+   "ps": "pˈæs sˈʌmθˌɪŋ ˌɔn tə sˈʌmθˌɪŋ .",
+   "file": "audio/w/pass-on-to~ca5eee08.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pass sb. sth.",
+   "pos": "",
+   "key": "pass-sb-sth~474e8b42",
+   "text": "pass somebody something.",
+   "ps": "pˈæs sˈʌmbədi sˈʌmθˌɪŋ .",
+   "file": "audio/w/pass-sb-sth~474e8b42.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pass the time",
+   "pos": "phr.",
+   "key": "pass-the-time",
+   "text": "pass the time.",
+   "ps": "pˈæs ðə tˈIm .",
+   "file": "audio/w/pass-the-time.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pass warmth on",
+   "pos": "",
+   "key": "pass-warmth-on",
+   "text": "pass warmth on.",
+   "ps": "pˈæs wˈɔɹmθ ˌɔn .",
+   "file": "audio/w/pass-warmth-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pass warmth on to others",
+   "pos": "",
+   "key": "pass-warmth-on-to-others",
+   "text": "pass warmth on to others.",
+   "ps": "pˈæs wˈɔɹmθ ˌɔn tʊ ˈʌðəɹz .",
+   "file": "audio/w/pass-warmth-on-to-others.opus"
+  },
+  {
+   "kind": "w",
+   "w": "passerby",
+   "pos": "n.",
+   "key": "passerby",
+   "text": "passerby.",
+   "ps": "pˌæsəɹbˈI .",
+   "file": "audio/w/passerby.opus"
+  }
+ ]
+}
