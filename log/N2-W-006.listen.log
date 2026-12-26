@@ -1,0 +1,7 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1100.29it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 25333.12it/s]
+N2-W-006: 143 clips, 141 pass at once
+  seed 1: 2 tried, 0 now pass
+  seed 2: 2 tried, 0 now pass
+  seed 3: 2 tried, 0 now pass
+LISTEN N2-W-006: clips 143 first 141 other seed 0 left 0

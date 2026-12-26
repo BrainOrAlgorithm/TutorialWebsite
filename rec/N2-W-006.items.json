@@ -1,0 +1,1446 @@
+{
+ "id": "N2-W-006",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "City of Springs",
+   "pos": "",
+   "key": "city-of-springs~f8c2613d",
+   "text": "City of Springs.",
+   "ps": "sˈɪTi ʌv spɹˈɪŋz .",
+   "file": "audio/w/city-of-springs~f8c2613d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "city park",
+   "pos": "n.",
+   "key": "city-park",
+   "text": "city park.",
+   "ps": "sˈɪTi pˈɑɹk .",
+   "file": "audio/w/city-park.opus"
+  },
+  {
+   "kind": "w",
+   "w": "city tour",
+   "pos": "n.",
+   "key": "city-tour",
+   "text": "city tour.",
+   "ps": "sˈɪTi tˈʊɹ .",
+   "file": "audio/w/city-tour.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Class 12B",
+   "pos": "n. phr.",
+   "key": "class-12b~5031a630",
+   "text": "Class 12B.",
+   "ps": "klˈæs twˈɛlv bˈi",
+   "file": "audio/w/class-12b~5031a630.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Class 4, Grade 7",
+   "pos": "",
+   "key": "class-4-grade-7~ad8642ab",
+   "text": "Class 4, Grade 7.",
+   "ps": "klˈæs fˈɔɹ , ɡɹˈAd sˈɛvən .",
+   "file": "audio/w/class-4-grade-7~ad8642ab.opus"
+  },
+  {
+   "kind": "w",
+   "w": "class monitor",
+   "pos": "",
+   "key": "class-monitor",
+   "text": "class monitor.",
+   "ps": "klˈæs mˈɑnəTəɹ .",
+   "file": "audio/w/class-monitor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "class report",
+   "pos": "",
+   "key": "class-report",
+   "text": "class report.",
+   "ps": "klˈæs ɹəpˈɔɹt .",
+   "file": "audio/w/class-report.opus"
+  },
+  {
+   "kind": "w",
+   "w": "classical music",
+   "pos": "n.",
+   "key": "classical-music",
+   "text": "classical music.",
+   "ps": "klˈæsəkᵊl mjˈuzɪk .",
+   "file": "audio/w/classical-music.opus"
+  },
+  {
+   "kind": "w",
+   "w": "classical music",
+   "pos": "",
+   "key": "classical-music",
+   "text": "classical music.",
+   "ps": "klˈæsəkᵊl mjˈuzɪk .",
+   "file": "audio/w/classical-music.opus"
+  },
+  {
+   "kind": "w",
+   "w": "classical novel",
+   "pos": "phr.",
+   "key": "classical-novel",
+   "text": "classical novel.",
+   "ps": "klˈæsəkᵊl nˈɑvᵊl .",
+   "file": "audio/w/classical-novel.opus"
+  },
+  {
+   "kind": "w",
+   "w": "classification",
+   "pos": "n.",
+   "key": "classification",
+   "text": "classification.",
+   "ps": "klˌæsəfəkˈAʃən .",
+   "file": "audio/w/classification.opus"
+  },
+  {
+   "kind": "w",
+   "w": "clean by hand",
+   "pos": "",
+   "key": "clean-by-hand",
+   "text": "clean by hand.",
+   "ps": "klˈin bI hˈænd .",
+   "file": "audio/w/clean-by-hand.opus"
+  },
+  {
+   "kind": "w",
+   "w": "clean the community",
+   "pos": "",
+   "key": "clean-the-community",
+   "text": "clean the community.",
+   "ps": "klˈin ðə kəmjˈunəTi .",
+   "file": "audio/w/clean-the-community.opus"
+  },
+  {
+   "kind": "w",
+   "w": "clean the house",
+   "pos": "phr.",
+   "key": "clean-the-house",
+   "text": "clean the house.",
+   "ps": "klˈin ðə hˈWs .",
+   "file": "audio/w/clean-the-house.opus"
+  },
+  {
+   "kind": "w",
+   "w": "clean up city parks",
+   "pos": "",
+   "key": "clean-up-city-parks",
+   "text": "clean up city parks.",
+   "ps": "klˈin ˌʌp sˈɪTi pˈɑɹks .",
+   "file": "audio/w/clean-up-city-parks.opus"
+  },
+  {
+   "kind": "w",
+   "w": "clean up parks",
+   "pos": "",
+   "key": "clean-up-parks",
+   "text": "clean up parks.",
+   "ps": "klˈin ˌʌp pˈɑɹks .",
+   "file": "audio/w/clean-up-parks.opus"
+  },
+  {
+   "kind": "w",
+   "w": "clean up the city park",
+   "pos": "",
+   "key": "clean-up-the-city-park",
+   "text": "clean up the city park.",
+   "ps": "klˈin ˌʌp ðə sˈɪTi pˈɑɹk .",
+   "file": "audio/w/clean-up-the-city-park.opus"
+  },
+  {
+   "kind": "w",
+   "w": "clean up the city parks",
+   "pos": "",
+   "key": "clean-up-the-city-parks",
+   "text": "clean up the city parks.",
+   "ps": "klˈin ˌʌp ðə sˈɪTi pˈɑɹks .",
+   "file": "audio/w/clean-up-the-city-parks.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Clean Your Plate Campaign",
+   "pos": "",
+   "key": "clean-your-plate-campaign~80d094e5",
+   "text": "Clean Your Plate Campaign.",
+   "ps": "klˈin jˌʊɹ plˈAt kæmpˈAn .",
+   "file": "audio/w/clean-your-plate-campaign~80d094e5.opus"
+  },
+  {
+   "kind": "w",
+   "w": "clear idea",
+   "pos": "phr.",
+   "key": "clear-idea",
+   "text": "clear idea.",
+   "ps": "klˈɪɹ Idˈiə .",
+   "file": "audio/w/clear-idea.opus"
+  },
+  {
+   "kind": "w",
+   "w": "click",
+   "pos": "n.",
+   "key": "click",
+   "text": "click.",
+   "ps": "klˈɪk .",
+   "file": "audio/w/click.opus"
+  },
+  {
+   "kind": "w",
+   "w": "click on",
+   "pos": "phr.",
+   "key": "click-on",
+   "text": "click on.",
+   "ps": "klˈɪk ˌɔn .",
+   "file": "audio/w/click-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "clicking noise",
+   "pos": "phr.",
+   "key": "clicking-noise",
+   "text": "clicking noise.",
+   "ps": "klˈɪkɪŋ nˈYz .",
+   "file": "audio/w/clicking-noise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "climb hills",
+   "pos": "phr.",
+   "key": "climb-hills",
+   "text": "climb hills.",
+   "ps": "klˈIm hˈɪlz .",
+   "file": "audio/w/climb-hills.opus"
+  },
+  {
+   "kind": "w",
+   "w": "climb mountains",
+   "pos": "",
+   "key": "climb-mountains",
+   "text": "climb mountains.",
+   "ps": "klˈIm mˈWntᵊnz .",
+   "file": "audio/w/climb-mountains.opus"
+  },
+  {
+   "kind": "w",
+   "w": "climb mountains",
+   "pos": "v. phr.",
+   "key": "climb-mountains",
+   "text": "climb mountains.",
+   "ps": "klˈIm mˈWntᵊnz .",
+   "file": "audio/w/climb-mountains.opus"
+  },
+  {
+   "kind": "w",
+   "w": "climb to",
+   "pos": "phr.",
+   "key": "climb-to",
+   "text": "climb to.",
+   "ps": "klˈIm tu .",
+   "file": "audio/w/climb-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "climb to the top",
+   "pos": "phr.",
+   "key": "climb-to-the-top",
+   "text": "climb to the top.",
+   "ps": "klˈIm tə ðə tˈɑp .",
+   "file": "audio/w/climb-to-the-top.opus"
+  },
+  {
+   "kind": "w",
+   "w": "climb to the top of",
+   "pos": "phr.",
+   "key": "climb-to-the-top-of",
+   "text": "climb to the top of.",
+   "ps": "klˈIm tə ðə tˈɑp ʌv .",
+   "file": "audio/w/climb-to-the-top-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "climber",
+   "pos": "n.",
+   "key": "climber",
+   "text": "climber.",
+   "ps": "klˈIməɹ .",
+   "file": "audio/w/climber.opus"
+  },
+  {
+   "kind": "w",
+   "w": "close relation",
+   "pos": "phr.",
+   "key": "close-relation",
+   "text": "close relation.",
+   "ps": "klˈOs ɹəlˈAʃən .",
+   "file": "audio/w/close-relation.opus"
+  },
+  {
+   "kind": "w",
+   "w": "closed loop",
+   "pos": "n.",
+   "key": "closed-loop",
+   "text": "closed loop.",
+   "ps": "klˈOzd lˈup .",
+   "file": "audio/w/closed-loop.opus"
+  },
+  {
+   "kind": "w",
+   "w": "closer to",
+   "pos": "phr.",
+   "key": "closer-to",
+   "text": "closer to.",
+   "ps": "klˈOsəɹ tu .",
+   "file": "audio/w/closer-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "closing date",
+   "pos": "n.",
+   "key": "closing-date",
+   "text": "closing date.",
+   "ps": "klˈOzɪŋ dˈAt .",
+   "file": "audio/w/closing-date.opus"
+  },
+  {
+   "kind": "w",
+   "w": "closing date",
+   "pos": "n. phr.",
+   "key": "closing-date",
+   "text": "closing date.",
+   "ps": "klˈOzɪŋ dˈAt .",
+   "file": "audio/w/closing-date.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cloth bags",
+   "pos": "",
+   "key": "cloth-bags",
+   "text": "cloth bags.",
+   "ps": "klˈɔθ bˈæɡz .",
+   "file": "audio/w/cloth-bags.opus"
+  },
+  {
+   "kind": "w",
+   "w": "clothes store",
+   "pos": "",
+   "key": "clothes-store",
+   "text": "clothes store.",
+   "ps": "klˈOðz stˈɔɹ .",
+   "file": "audio/w/clothes-store.opus"
+  },
+  {
+   "kind": "w",
+   "w": "clothing brand",
+   "pos": "n.",
+   "key": "clothing-brand",
+   "text": "clothing brand.",
+   "ps": "klˈOðɪŋ bɹˈænd .",
+   "file": "audio/w/clothing-brand.opus"
+  },
+  {
+   "kind": "w",
+   "w": "clown",
+   "pos": "n.",
+   "key": "clown",
+   "text": "clown.",
+   "ps": "klˈWn .",
+   "file": "audio/w/clown.opus"
+  },
+  {
+   "kind": "w",
+   "w": "club president",
+   "pos": "n.",
+   "key": "club-president",
+   "text": "club president.",
+   "ps": "klˈʌb pɹˈɛzədˌɛnt .",
+   "file": "audio/w/club-president.opus"
+  },
+  {
+   "kind": "w",
+   "w": "club president",
+   "pos": "",
+   "key": "club-president",
+   "text": "club president.",
+   "ps": "klˈʌb pɹˈɛzədˌɛnt .",
+   "file": "audio/w/club-president.opus"
+  },
+  {
+   "kind": "w",
+   "w": "co-write",
+   "pos": "v.",
+   "key": "co-write~5e330599",
+   "text": "co-write.",
+   "ps": "kOɹˈIt .",
+   "file": "audio/w/co-write~5e330599.opus"
+  },
+  {
+   "kind": "w",
+   "w": "coffee",
+   "pos": "n.",
+   "key": "coffee",
+   "text": "coffee.",
+   "ps": "kˈɔfi .",
+   "file": "audio/w/coffee.opus"
+  },
+  {
+   "kind": "w",
+   "w": "coldness",
+   "pos": "n.",
+   "key": "coldness",
+   "text": "coldness.",
+   "ps": "kˈOldnəs .",
+   "file": "audio/w/coldness.opus"
+  },
+  {
+   "kind": "w",
+   "w": "collapsed",
+   "pos": "adj.",
+   "key": "collapsed",
+   "text": "collapsed.",
+   "ps": "kəlˈæpst .",
+   "file": "audio/w/collapsed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "collect information",
+   "pos": "phr.",
+   "key": "collect-information",
+   "text": "collect information.",
+   "ps": "kəlˈɛkt ˌɪnfəɹmˈAʃən .",
+   "file": "audio/w/collect-information.opus"
+  },
+  {
+   "kind": "w",
+   "w": "collect information",
+   "pos": "",
+   "key": "collect-information",
+   "text": "collect information.",
+   "ps": "kəlˈɛkt ˌɪnfəɹmˈAʃən .",
+   "file": "audio/w/collect-information.opus"
+  },
+  {
+   "kind": "w",
+   "w": "collector",
+   "pos": "n.",
+   "key": "collector",
+   "text": "collector.",
+   "ps": "kəlˈɛktəɹ .",
+   "file": "audio/w/collector.opus"
+  },
+  {
+   "kind": "w",
+   "w": "color-blind",
+   "pos": "adj.",
+   "key": "color-blind~9e1ec832",
+   "text": "color-blind.",
+   "ps": "kˈʌləɹblInd .",
+   "file": "audio/w/color-blind~9e1ec832.opus"
+  },
+  {
+   "kind": "w",
+   "w": "colorless",
+   "pos": "adj.",
+   "key": "colorless",
+   "text": "colorless.",
+   "ps": "kˈʌləɹləs .",
+   "file": "audio/w/colorless.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come back home",
+   "pos": "phr.",
+   "key": "come-back-home",
+   "text": "come back home.",
+   "ps": "kˈʌm bˈæk hˈOm .",
+   "file": "audio/w/come-back-home.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come closer to",
+   "pos": "phr.",
+   "key": "come-closer-to",
+   "text": "come closer to.",
+   "ps": "kˈʌm klˈOsəɹ tu .",
+   "file": "audio/w/come-closer-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come from hard work",
+   "pos": "",
+   "key": "come-from-hard-work",
+   "text": "come from hard work.",
+   "ps": "kˈʌm fɹʌm hˈɑɹd wˈɜɹk .",
+   "file": "audio/w/come-from-hard-work.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come from hard work",
+   "pos": "phr.",
+   "key": "come-from-hard-work",
+   "text": "come from hard work.",
+   "ps": "kˈʌm fɹʌm hˈɑɹd wˈɜɹk .",
+   "file": "audio/w/come-from-hard-work.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come into one's mind",
+   "pos": "phr.",
+   "key": "come-into-one-s-mind~b400207d",
+   "text": "come into one's mind.",
+   "ps": "kˈʌm ˈɪntu wˈʌnz mˈInd .",
+   "file": "audio/w/come-into-one-s-mind~b400207d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come off work",
+   "pos": "phr.",
+   "key": "come-off-work",
+   "text": "come off work.",
+   "ps": "kˈʌm ˈɔf wˈɜɹk .",
+   "file": "audio/w/come-off-work.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come off work",
+   "pos": "",
+   "key": "come-off-work",
+   "text": "come off work.",
+   "ps": "kˈʌm ˈɔf wˈɜɹk .",
+   "file": "audio/w/come-off-work.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come to one's birthday party",
+   "pos": "",
+   "key": "come-to-one-s-birthday-party~a46dba69",
+   "text": "come to one's birthday party.",
+   "ps": "kˈʌm tə wˈʌnz bˈɜɹθdˌA pˈɑɹTi .",
+   "file": "audio/w/come-to-one-s-birthday-party~a46dba69.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come to realize",
+   "pos": "",
+   "key": "come-to-realize",
+   "text": "come to realize.",
+   "ps": "kˈʌm tə ɹˈiəlˌIz .",
+   "file": "audio/w/come-to-realize.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come to realize",
+   "pos": "phr.",
+   "key": "come-to-realize",
+   "text": "come to realize.",
+   "ps": "kˈʌm tə ɹˈiəlˌIz .",
+   "file": "audio/w/come-to-realize.opus"
+  },
+  {
+   "kind": "w",
+   "w": "comfortable clothes",
+   "pos": "",
+   "key": "comfortable-clothes",
+   "text": "comfortable clothes.",
+   "ps": "kˈʌmfəɹTəbᵊl klˈOðz .",
+   "file": "audio/w/comfortable-clothes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "comic book",
+   "pos": "n.",
+   "key": "comic-book",
+   "text": "comic book.",
+   "ps": "kˈɑmɪk bˈʊk .",
+   "file": "audio/w/comic-book.opus"
+  },
+  {
+   "kind": "w",
+   "w": "command",
+   "pos": "n.",
+   "key": "command",
+   "text": "command.",
+   "ps": "kəmˈænd .",
+   "file": "audio/w/command.opus"
+  },
+  {
+   "kind": "w",
+   "w": "commitment",
+   "pos": "n.",
+   "key": "commitment",
+   "text": "commitment.",
+   "ps": "kəmˈɪtmᵊnt .",
+   "file": "audio/w/commitment.opus"
+  },
+  {
+   "kind": "w",
+   "w": "committee",
+   "pos": "n.",
+   "key": "committee",
+   "text": "committee.",
+   "ps": "kəmˈɪTi .",
+   "file": "audio/w/committee.opus"
+  },
+  {
+   "kind": "w",
+   "w": "common saying",
+   "pos": "n. phr.",
+   "key": "common-saying",
+   "text": "common saying.",
+   "ps": "kˈɑmən sˈAɪŋ .",
+   "file": "audio/w/common-saying.opus"
+  },
+  {
+   "kind": "w",
+   "w": "common value",
+   "pos": "phr.",
+   "key": "common-value",
+   "text": "common value.",
+   "ps": "kˈɑmən vˈælju .",
+   "file": "audio/w/common-value.opus"
+  },
+  {
+   "kind": "w",
+   "w": "communicate openly",
+   "pos": "phr.",
+   "key": "communicate-openly",
+   "text": "communicate openly.",
+   "ps": "kəmjˈunəkˌAt ˈOpᵊnli .",
+   "file": "audio/w/communicate-openly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "communicate openly",
+   "pos": "",
+   "key": "communicate-openly",
+   "text": "communicate openly.",
+   "ps": "kəmjˈunəkˌAt ˈOpᵊnli .",
+   "file": "audio/w/communicate-openly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "communicate openly with",
+   "pos": "",
+   "key": "communicate-openly-with",
+   "text": "communicate openly with.",
+   "ps": "kəmjˈunəkˌAt ˈOpᵊnli wɪð .",
+   "file": "audio/w/communicate-openly-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "communicate openly with sb.",
+   "pos": "",
+   "key": "communicate-openly-with-sb~f316b0f6",
+   "text": "communicate openly with somebody.",
+   "ps": "kəmjˈunəkˌAt ˈOpᵊnli wɪð sˈʌmbədi .",
+   "file": "audio/w/communicate-openly-with-sb~f316b0f6.opus"
+  },
+  {
+   "kind": "w",
+   "w": "communication ability",
+   "pos": "phr.",
+   "key": "communication-ability",
+   "text": "communication ability.",
+   "ps": "kəmjˌunəkˈAʃən əbˈɪləTi .",
+   "file": "audio/w/communication-ability.opus"
+  },
+  {
+   "kind": "w",
+   "w": "communication ability",
+   "pos": "",
+   "key": "communication-ability",
+   "text": "communication ability.",
+   "ps": "kəmjˌunəkˈAʃən əbˈɪləTi .",
+   "file": "audio/w/communication-ability.opus"
+  },
+  {
+   "kind": "w",
+   "w": "communication skills",
+   "pos": "",
+   "key": "communication-skills",
+   "text": "communication skills.",
+   "ps": "kəmjˌunəkˈAʃən skˈɪlz .",
+   "file": "audio/w/communication-skills.opus"
+  },
+  {
+   "kind": "w",
+   "w": "communication skills",
+   "pos": "phr.",
+   "key": "communication-skills",
+   "text": "communication skills.",
+   "ps": "kəmjˌunəkˈAʃən skˈɪlz .",
+   "file": "audio/w/communication-skills.opus"
+  },
+  {
+   "kind": "w",
+   "w": "communicator",
+   "pos": "n.",
+   "key": "communicator",
+   "text": "communicator.",
+   "ps": "kəmjˈunəkˌATəɹ .",
+   "file": "audio/w/communicator.opus"
+  },
+  {
+   "kind": "w",
+   "w": "community centre",
+   "pos": "phr.",
+   "key": "community-centre",
+   "text": "community centre.",
+   "ps": "kəmjˈunəTi sˈɛntəɹ .",
+   "file": "audio/w/community-centre.opus"
+  },
+  {
+   "kind": "w",
+   "w": "community volunteer service",
+   "pos": "",
+   "key": "community-volunteer-service",
+   "text": "community volunteer service.",
+   "ps": "kəmjˈunəTi vˌɑləntˈɪɹ sˈɜɹvəs .",
+   "file": "audio/w/community-volunteer-service.opus"
+  },
+  {
+   "kind": "w",
+   "w": "community volunteer service",
+   "pos": "phr.",
+   "key": "community-volunteer-service",
+   "text": "community volunteer service.",
+   "ps": "kəmjˈunəTi vˌɑləntˈɪɹ sˈɜɹvəs .",
+   "file": "audio/w/community-volunteer-service.opus"
+  },
+  {
+   "kind": "w",
+   "w": "community volunteer work",
+   "pos": "",
+   "key": "community-volunteer-work",
+   "text": "community volunteer work.",
+   "ps": "kəmjˈunəTi vˌɑləntˈɪɹ wˈɜɹk .",
+   "file": "audio/w/community-volunteer-work.opus"
+  },
+  {
+   "kind": "w",
+   "w": "compare with",
+   "pos": "phr.",
+   "key": "compare-with",
+   "text": "compare with.",
+   "ps": "kəmpˈɛɹ wɪð .",
+   "file": "audio/w/compare-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "compare...with...",
+   "pos": "phr.",
+   "key": "compare-with~1ed01774",
+   "text": "compare something with something.",
+   "ps": "kəmpˈɛɹ sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
+   "file": "audio/w/compare-with~1ed01774.opus"
+  },
+  {
+   "kind": "w",
+   "w": "complement",
+   "pos": "v.",
+   "key": "complement_v",
+   "text": "complement.",
+   "ps": "kˈɑmpləmˌɛnt .",
+   "file": "audio/w/complement_v.opus"
+  },
+  {
+   "kind": "w",
+   "w": "completely shocked",
+   "pos": "",
+   "key": "completely-shocked",
+   "text": "completely shocked.",
+   "ps": "kəmplˈitli ʃˈɑkt .",
+   "file": "audio/w/completely-shocked.opus"
+  },
+  {
+   "kind": "w",
+   "w": "complication",
+   "pos": "n.",
+   "key": "complication",
+   "text": "complication.",
+   "ps": "kˌɑmpləkˈAʃən .",
+   "file": "audio/w/complication.opus"
+  },
+  {
+   "kind": "w",
+   "w": "compose",
+   "pos": "v.",
+   "key": "compose",
+   "text": "compose.",
+   "ps": "kəmpˈOz .",
+   "file": "audio/w/compose.opus"
+  },
+  {
+   "kind": "w",
+   "w": "concrete",
+   "pos": "n.",
+   "key": "concrete",
+   "text": "concrete.",
+   "ps": "kˈɑnkɹˌit .",
+   "file": "audio/w/concrete.opus"
+  },
+  {
+   "kind": "w",
+   "w": "conductive",
+   "pos": "adj.",
+   "key": "conductive",
+   "text": "conductive.",
+   "ps": "kəndˈʌktɪv .",
+   "file": "audio/w/conductive.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Confucian culture",
+   "pos": "phr.",
+   "key": "confucian-culture~ee738087",
+   "text": "Confucian culture.",
+   "ps": "kənfjˈuʃən kˈʌlʧəɹ .",
+   "file": "audio/w/confucian-culture~ee738087.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Confucian culture",
+   "pos": "",
+   "key": "confucian-culture~ee738087",
+   "text": "Confucian culture.",
+   "ps": "kənfjˈuʃən kˈʌlʧəɹ .",
+   "file": "audio/w/confucian-culture~ee738087.opus"
+  },
+  {
+   "kind": "w",
+   "w": "conquer",
+   "pos": "v.",
+   "key": "conquer",
+   "text": "conquer.",
+   "ps": "kˈɑŋkəɹ .",
+   "file": "audio/w/conquer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "consciousness",
+   "pos": "n.",
+   "key": "consciousness",
+   "text": "consciousness.",
+   "ps": "kˈɑnʃəsnəs .",
+   "file": "audio/w/consciousness.opus"
+  },
+  {
+   "kind": "w",
+   "w": "considerable",
+   "pos": "adj.",
+   "key": "considerable",
+   "text": "considerable.",
+   "ps": "kənsˈɪdəɹəbᵊl .",
+   "file": "audio/w/considerable.opus"
+  },
+  {
+   "kind": "w",
+   "w": "considering",
+   "pos": "prep.",
+   "key": "considering",
+   "text": "considering.",
+   "ps": "kənsˈɪdəɹɪŋ .",
+   "file": "audio/w/considering.opus"
+  },
+  {
+   "kind": "w",
+   "w": "consumer",
+   "pos": "n.",
+   "key": "consumer",
+   "text": "consumer.",
+   "ps": "kənsˈuməɹ .",
+   "file": "audio/w/consumer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "contact lenses",
+   "pos": "n.",
+   "key": "contact-lenses",
+   "text": "contact lenses.",
+   "ps": "kˈɑntækt lˈɛnzᵻz .",
+   "file": "audio/w/contact-lenses.opus"
+  },
+  {
+   "kind": "w",
+   "w": "container",
+   "pos": "n.",
+   "key": "container",
+   "text": "container.",
+   "ps": "kəntˈAnəɹ .",
+   "file": "audio/w/container.opus"
+  },
+  {
+   "kind": "w",
+   "w": "continent",
+   "pos": "n.",
+   "key": "continent",
+   "text": "continent.",
+   "ps": "kˈɑntᵊnənt .",
+   "file": "audio/w/continent.opus"
+  },
+  {
+   "kind": "w",
+   "w": "continue doing",
+   "pos": "phr.",
+   "key": "continue-doing",
+   "text": "continue doing.",
+   "ps": "kəntˈɪnju dˈuɪŋ .",
+   "file": "audio/w/continue-doing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "continue doing sth.",
+   "pos": "",
+   "key": "continue-doing-sth~8530b4fc",
+   "text": "continue doing something.",
+   "ps": "kəntˈɪnju dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/continue-doing-sth~8530b4fc.opus"
+  },
+  {
+   "kind": "w",
+   "w": "continue to do / doing sth.",
+   "pos": "",
+   "key": "continue-to-do-doing-sth~689eec99",
+   "text": "continue to do or doing something.",
+   "ps": "kəntˈɪnju tə dˈu ɔɹ dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/continue-to-do-doing-sth~689eec99.opus"
+  },
+  {
+   "kind": "w",
+   "w": "contribution",
+   "pos": "n.",
+   "key": "contribution",
+   "text": "contribution.",
+   "ps": "kˌɑntɹəbjˈuʃən .",
+   "file": "audio/w/contribution.opus"
+  },
+  {
+   "kind": "w",
+   "w": "control one's screen time",
+   "pos": "",
+   "key": "control-one-s-screen-time~3ee8d5b1",
+   "text": "control one's screen time.",
+   "ps": "kəntɹˈOl wˈʌnz skɹˈin tˈIm .",
+   "file": "audio/w/control-one-s-screen-time~3ee8d5b1.opus"
+  },
+  {
+   "kind": "w",
+   "w": "convenience",
+   "pos": "n.",
+   "key": "convenience",
+   "text": "convenience.",
+   "ps": "kənvˈinjəns .",
+   "file": "audio/w/convenience.opus"
+  },
+  {
+   "kind": "w",
+   "w": "conventional",
+   "pos": "adj.",
+   "key": "conventional",
+   "text": "conventional.",
+   "ps": "kənvˈɛnʧᵊnəl .",
+   "file": "audio/w/conventional.opus"
+  },
+  {
+   "kind": "w",
+   "w": "convinced",
+   "pos": "adj.",
+   "key": "convinced",
+   "text": "convinced.",
+   "ps": "kənvˈɪnst .",
+   "file": "audio/w/convinced.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cook delicious food",
+   "pos": "",
+   "key": "cook-delicious-food",
+   "text": "cook delicious food.",
+   "ps": "kˈʊk dəlˈɪʃəs fˈud .",
+   "file": "audio/w/cook-delicious-food.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cool ... down",
+   "pos": "phr.",
+   "key": "cool-down~75071746",
+   "text": "cool something down.",
+   "ps": "kˈul sˈʌmθˌɪŋ dˌWn .",
+   "file": "audio/w/cool-down~75071746.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cool off",
+   "pos": "phr.",
+   "key": "cool-off",
+   "text": "cool off.",
+   "ps": "kˈul ˈɔf .",
+   "file": "audio/w/cool-off.opus"
+  },
+  {
+   "kind": "w",
+   "w": "coordinate with",
+   "pos": "phr.",
+   "key": "coordinate-with",
+   "text": "coordinate with.",
+   "ps": "kOˈɔɹdənˌAt wɪð .",
+   "file": "audio/w/coordinate-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cornfield",
+   "pos": "n.",
+   "key": "cornfield",
+   "text": "cornfield.",
+   "ps": "kˈɔɹnfˌild .",
+   "file": "audio/w/cornfield.opus"
+  },
+  {
+   "kind": "w",
+   "w": "corridor",
+   "pos": "n.",
+   "key": "corridor",
+   "text": "corridor.",
+   "ps": "kˈɔɹədəɹ .",
+   "file": "audio/w/corridor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cosmetic",
+   "pos": "adj.",
+   "key": "cosmetic",
+   "text": "cosmetic.",
+   "ps": "kɑzmˈɛTɪk .",
+   "file": "audio/w/cosmetic.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cost less money",
+   "pos": "",
+   "key": "cost-less-money",
+   "text": "cost less money.",
+   "ps": "kˈɔst lˈɛs mˈʌni .",
+   "file": "audio/w/cost-less-money.opus"
+  },
+  {
+   "kind": "w",
+   "w": "costly",
+   "pos": "adj.",
+   "key": "costly",
+   "text": "costly.",
+   "ps": "kˈɔstli .",
+   "file": "audio/w/costly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "couch",
+   "pos": "n.",
+   "key": "couch",
+   "text": "couch.",
+   "ps": "kˈWʧ .",
+   "file": "audio/w/couch.opus"
+  },
+  {
+   "kind": "w",
+   "w": "couch surfing",
+   "pos": "n.",
+   "key": "couch-surfing",
+   "text": "couch surfing.",
+   "ps": "kˈWʧ sˈɜɹfɪŋ .",
+   "file": "audio/w/couch-surfing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cough medicine",
+   "pos": "phr.",
+   "key": "cough-medicine",
+   "text": "cough medicine.",
+   "ps": "kˈɔf mˈɛdəsᵊn .",
+   "file": "audio/w/cough-medicine.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Could you please do sth.?",
+   "pos": "",
+   "key": "could-you-please-do-sth~4cb82604",
+   "text": "Could you please do something?",
+   "ps": "kˌʊd ju plˈiz dˈu sˈʌmθˌɪŋ ?",
+   "file": "audio/w/could-you-please-do-sth~4cb82604.opus"
+  },
+  {
+   "kind": "w",
+   "w": "couldn't help doing",
+   "pos": "phr.",
+   "key": "couldn-t-help-doing~3a497fb9",
+   "text": "couldn't help doing.",
+   "ps": "kˌʊdᵊnt hˈɛlp dˈuɪŋ .",
+   "file": "audio/w/couldn-t-help-doing~3a497fb9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "couldn't stop doing sth.",
+   "pos": "",
+   "key": "couldn-t-stop-doing-sth~5d4fb217",
+   "text": "couldn't stop doing something.",
+   "ps": "kˌʊdᵊnt stˈɑp dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/couldn-t-stop-doing-sth~5d4fb217.opus"
+  },
+  {
+   "kind": "w",
+   "w": "count out",
+   "pos": "phr.",
+   "key": "count-out",
+   "text": "count out.",
+   "ps": "kˈWnt ˈWt .",
+   "file": "audio/w/count-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "count up to",
+   "pos": "phr.",
+   "key": "count-up-to",
+   "text": "count up to.",
+   "ps": "kˈWnt ˌʌp tu .",
+   "file": "audio/w/count-up-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "coverage",
+   "pos": "n.",
+   "key": "coverage",
+   "text": "coverage.",
+   "ps": "kˈʌvəɹɪʤ .",
+   "file": "audio/w/coverage.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cows",
+   "pos": "",
+   "key": "cows",
+   "text": "cows.",
+   "ps": "kˈWz .",
+   "file": "audio/w/cows.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cowshed",
+   "pos": "n.",
+   "key": "cowshed",
+   "text": "cowshed.",
+   "ps": "kˈWʃˌɛd .",
+   "file": "audio/w/cowshed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "craftsman",
+   "pos": "n.",
+   "key": "craftsman",
+   "text": "craftsman.",
+   "ps": "kɹˈæftsmᵊn .",
+   "file": "audio/w/craftsman.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cramp",
+   "pos": "v.",
+   "key": "cramp",
+   "text": "cramp.",
+   "ps": "kɹˈæmp .",
+   "file": "audio/w/cramp.opus"
+  },
+  {
+   "kind": "w",
+   "w": "crash",
+   "pos": "v.",
+   "key": "crash",
+   "text": "crash.",
+   "ps": "kɹˈæʃ .",
+   "file": "audio/w/crash.opus"
+  },
+  {
+   "kind": "w",
+   "w": "craving",
+   "pos": "n.",
+   "key": "craving",
+   "text": "craving.",
+   "ps": "kɹˈAvɪŋ .",
+   "file": "audio/w/craving.opus"
+  },
+  {
+   "kind": "w",
+   "w": "crayon",
+   "pos": "n.",
+   "key": "crayon",
+   "text": "crayon.",
+   "ps": "kɹˈAˌɑn .",
+   "file": "audio/w/crayon.opus"
+  },
+  {
+   "kind": "w",
+   "w": "craze",
+   "pos": "n.",
+   "key": "craze",
+   "text": "craze.",
+   "ps": "kɹˈAz .",
+   "file": "audio/w/craze.opus"
+  },
+  {
+   "kind": "w",
+   "w": "create sweet memories",
+   "pos": "",
+   "key": "create-sweet-memories",
+   "text": "create sweet memories.",
+   "ps": "kɹiˈAt swˈit mˈɛməɹiz .",
+   "file": "audio/w/create-sweet-memories.opus"
+  },
+  {
+   "kind": "w",
+   "w": "credit card",
+   "pos": "phr.",
+   "key": "credit-card",
+   "text": "credit card.",
+   "ps": "kɹˈɛdət kˈɑɹd .",
+   "file": "audio/w/credit-card.opus"
+  },
+  {
+   "kind": "w",
+   "w": "credit card deposit",
+   "pos": "",
+   "key": "credit-card-deposit",
+   "text": "credit card deposit.",
+   "ps": "kɹˈɛdət kˈɑɹd dəpˈɑzət .",
+   "file": "audio/w/credit-card-deposit.opus"
+  },
+  {
+   "kind": "w",
+   "w": "credit sb. with",
+   "pos": "phr.",
+   "key": "credit-sb-with~c6a53473",
+   "text": "credit somebody with.",
+   "ps": "kɹˈɛdət sˈʌmbədi wɪð .",
+   "file": "audio/w/credit-sb-with~c6a53473.opus"
+  },
+  {
+   "kind": "w",
+   "w": "crime fiction",
+   "pos": "phr.",
+   "key": "crime-fiction",
+   "text": "crime fiction.",
+   "ps": "kɹˈIm fˈɪkʃən .",
+   "file": "audio/w/crime-fiction.opus"
+  },
+  {
+   "kind": "w",
+   "w": "crime scene",
+   "pos": "n.",
+   "key": "crime-scene",
+   "text": "crime scene.",
+   "ps": "kɹˈIm sˈin .",
+   "file": "audio/w/crime-scene.opus"
+  },
+  {
+   "kind": "w",
+   "w": "crisps",
+   "pos": "n.",
+   "key": "crisps",
+   "text": "crisps.",
+   "ps": "kɹˈɪsps .",
+   "file": "audio/w/crisps.opus"
+  },
+  {
+   "kind": "w",
+   "w": "criticism",
+   "pos": "n.",
+   "key": "criticism",
+   "text": "criticism.",
+   "ps": "kɹˈɪTəsˌɪzəm .",
+   "file": "audio/w/criticism.opus"
+  },
+  {
+   "kind": "w",
+   "w": "crooked",
+   "pos": "adj.",
+   "key": "crooked",
+   "text": "crooked.",
+   "ps": "kɹˈʊkᵻd .",
+   "file": "audio/w/crooked.opus"
+  },
+  {
+   "kind": "w",
+   "w": "crop damage",
+   "pos": "n.",
+   "key": "crop-damage",
+   "text": "crop damage.",
+   "ps": "kɹˈɑp dˈæmɪʤ .",
+   "file": "audio/w/crop-damage.opus"
+  },
+  {
+   "kind": "w",
+   "w": "crop damage",
+   "pos": "",
+   "key": "crop-damage",
+   "text": "crop damage.",
+   "ps": "kɹˈɑp dˈæmɪʤ .",
+   "file": "audio/w/crop-damage.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cross one's mind",
+   "pos": "phr.",
+   "key": "cross-one-s-mind~d5f51af7",
+   "text": "cross one's mind.",
+   "ps": "kɹˈɔs wˈʌnz mˈInd .",
+   "file": "audio/w/cross-one-s-mind~d5f51af7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cross one's mind",
+   "pos": "",
+   "key": "cross-one-s-mind~d5f51af7",
+   "text": "cross one's mind.",
+   "ps": "kɹˈɔs wˈʌnz mˈInd .",
+   "file": "audio/w/cross-one-s-mind~d5f51af7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cross out",
+   "pos": "phr.",
+   "key": "cross-out",
+   "text": "cross out.",
+   "ps": "kɹˈɔs ˈWt .",
+   "file": "audio/w/cross-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cross-talk",
+   "pos": "n.",
+   "key": "cross-talk~4647490c",
+   "text": "cross-talk.",
+   "ps": "kɹˈɔstˌɔk .",
+   "file": "audio/w/cross-talk~4647490c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "crossing",
+   "pos": "n.",
+   "key": "crossing",
+   "text": "crossing.",
+   "ps": "kɹˈɔsɪŋ .",
+   "file": "audio/w/crossing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "crossing",
+   "pos": "",
+   "key": "crossing",
+   "text": "crossing.",
+   "ps": "kɹˈɔsɪŋ .",
+   "file": "audio/w/crossing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "crosswalk",
+   "pos": "n.",
+   "key": "crosswalk",
+   "text": "crosswalk.",
+   "ps": "kɹˈɔswˌɔk .",
+   "file": "audio/w/crosswalk.opus"
+  },
+  {
+   "kind": "w",
+   "w": "crouch",
+   "pos": "v.",
+   "key": "crouch",
+   "text": "crouch.",
+   "ps": "kɹˈWʧ .",
+   "file": "audio/w/crouch.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cruise",
+   "pos": "n.",
+   "key": "cruise",
+   "text": "cruise.",
+   "ps": "kɹˈuz .",
+   "file": "audio/w/cruise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "crust",
+   "pos": "n.",
+   "key": "crust",
+   "text": "crust.",
+   "ps": "kɹˈʌst .",
+   "file": "audio/w/crust.opus"
+  },
+  {
+   "kind": "w",
+   "w": "crystallization",
+   "pos": "n.",
+   "key": "crystallization",
+   "text": "crystallization.",
+   "ps": "kɹˌɪstələzˈAʃən .",
+   "file": "audio/w/crystallization.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cucumber",
+   "pos": "n.",
+   "key": "cucumber",
+   "text": "cucumber.",
+   "ps": "kjˈukˌʌmbəɹ .",
+   "file": "audio/w/cucumber.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cultural ambassador",
+   "pos": "n.",
+   "key": "cultural-ambassador",
+   "text": "cultural ambassador.",
+   "ps": "kˈʌlʧəɹəl æmbˈæsədəɹ .",
+   "file": "audio/w/cultural-ambassador.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cultural ambassador",
+   "pos": "",
+   "key": "cultural-ambassador",
+   "text": "cultural ambassador.",
+   "ps": "kˈʌlʧəɹəl æmbˈæsədəɹ .",
+   "file": "audio/w/cultural-ambassador.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cultural and creative products",
+   "pos": "",
+   "key": "cultural-and-creative-products",
+   "text": "cultural and creative products.",
+   "ps": "kˈʌlʧəɹəl ænd kɹiˈATɪv pɹˈɑdˌʌkts .",
+   "file": "audio/w/cultural-and-creative-products.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cultural differences",
+   "pos": "",
+   "key": "cultural-differences",
+   "text": "cultural differences.",
+   "ps": "kˈʌlʧəɹəl dˈɪfəɹənsᵻz .",
+   "file": "audio/w/cultural-differences.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cultural festival",
+   "pos": "phr.",
+   "key": "cultural-festival",
+   "text": "cultural festival.",
+   "ps": "kˈʌlʧəɹəl fˈɛstəvᵊl .",
+   "file": "audio/w/cultural-festival.opus"
+  }
+ ]
+}
