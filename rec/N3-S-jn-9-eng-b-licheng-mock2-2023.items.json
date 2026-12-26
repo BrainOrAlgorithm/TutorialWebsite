@@ -1,0 +1,141 @@
+{
+ "id": "jn-9-eng-b-licheng-mock2-2023",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Excuse me. I'm new here. I'm afraid I got lost. Could you help me?",
+   "key": "a2da0631",
+   "text": "A: Excuse me. I'm new here. I'm afraid I got lost. Could you help me?",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2023/a2da0631.opus",
+   "ps": "ˈA : ɪkskjˈuz mˌi . ˌIm nˈu hˈɪɹ . ˌIm əfɹˈAd ˌI ɡɑt lˈɔst . kˌʊd ju hˈɛlp mˌi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Of course. Where are you going?",
+   "key": "b6e36558",
+   "text": "B: Of course. Where are you going?",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2023/b6e36558.opus",
+   "ps": "bˈi : ˌʌv kˈɔɹs . wˌɛɹ ɑɹ ju ɡˈOɪŋ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: I'm going to Changqing Garden Expo Park.",
+   "key": "a6f09bc5",
+   "text": "A: I'm going to Changqing Garden Expo Park.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2023/a6f09bc5.opus",
+   "ps": "ˈA : ˌIm ɡˈOɪŋ tə ʧˌɑŋʧˈiŋ ɡˈɑɹdən ˈɛkspˌO pˈɑɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: You can go along Daxue Road and turn right when you see the supermarket.",
+   "key": "9e8319d6",
+   "text": "B: You can go along Daxue Road and turn right when you see the supermarket.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2023/9e8319d6.opus",
+   "ps": "bˈi : jˌu kæn ɡˌO əlˈɔŋ dˌɑʃwˈɛ ɹˈOd ænd tˈɜɹn ɹˈIt wˌɛn ju sˈi ðə sˈupəɹmˌɑɹkət ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: How long does it take to walk there?",
+   "key": "a188b12c",
+   "text": "A: How long does it take to walk there?",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2023/a188b12c.opus",
+   "ps": "ˈA : hˌW lˈɔŋ dˈʌz ɪt tˈAk tə wˈɔk ðˈɛɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: About half an hour.",
+   "key": "04b5e5ec",
+   "text": "B: About half an hour.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2023/04b5e5ec.opus",
+   "ps": "bˈi : əbˈWt hˈæf ɐn ˈWəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Well. Can I take a bus?",
+   "key": "9c46a8ae",
+   "text": "A: Well. Can I take a bus?",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2023/9c46a8ae.opus",
+   "ps": "ˈA : wˈɛl . kˌæn ˌI tˈAk ɐ bˈʌs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Yes, bus No. 3 can take you there.",
+   "key": "59dfd31c",
+   "text": "B: Yes, bus number 3 can take you there.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2023/59dfd31c.opus",
+   "ps": "bˈi : jˈɛs , bˈʌs nˈʌmbəɹ θɹˈi kæn tˈAk ju ðˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Great. Is there a bus station near here?",
+   "key": "38e618f7",
+   "text": "A: Great. Is there a bus station near here?",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2023/38e618f7.opus",
+   "ps": "ˈA : ɡɹˈAt . ˌɪz ðɛɹ ɐ bˈʌs stˈAʃən nˌɪɹ hˈɪɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Let me see... Oh, the bus station is over there. You can follow me.",
+   "key": "1431f1e5",
+   "text": "B: Let me see... Oh, the bus station is over there. You can follow me.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2023/1431f1e5.opus",
+   "ps": "bˈi : lˈɛt mˌi sˈi . . . ˈO , ðə bˈʌs stˈAʃən ɪz ˈOvəɹ ðˈɛɹ . jˌu kæn fˈɑlO mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: It's very kind of you. Thank you very much.",
+   "key": "be30b645",
+   "text": "A: It's very kind of you. Thank you very much.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2023/be30b645.opus",
+   "ps": "ˈA : ˌɪts vˈɛɹi kˈInd ʌv ju . θˈæŋk ju vˈɛɹi mˈʌʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: You are welcome.",
+   "key": "c202c932",
+   "text": "B: You are welcome.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2023/c202c932.opus",
+   "ps": "bˈi : jˌu ɑɹ wˈɛlkəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Keeping farm animals produces a large amount of methane (甲烷) that keeps 30 times more heat than CO2.",
+   "key": "27dc3026",
+   "text": "Keeping farm animals produces a large amount of methane that keeps 30 times more heat than C O two.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2023/27dc3026.opus",
+   "ps": "kˈipɪŋ fˈɑɹm ˈænəmᵊlz pɹədˈusᵻz ɐ lˈɑɹʤ əmˈWnt ʌv mˈɛθˌAn ðæt kˈips θˈɜɹTi tˈImz mˈɔɹ hˈit ðən sˈi ˈO tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "China now has more than 30,000 kilometers of high speed track (轨道), and this is expected to increase to 38,000 kilometers by 2025. Fully two thirds of the world's high speed rail (by length) is in China.",
+   "key": "b60773c2",
+   "text": "China now has more than 30,000 kilometers of high speed track, and this is expected to increase to 38,000 kilometers by 2025. Fully two thirds of the world's high speed rail (by length) is in China.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2023/b60773c2.opus",
+   "ps": "ʧˈInə nˈW hæz mˈɔɹ ðən θˈɜɹTi θˈWzᵊnd kəlˈɑməTəɹz ʌv hˈI spˈid tɹˈæk , ænd ðɪs ɪz ɪkspˈɛktᵻd tʊ ɪnkɹˈis tə θˈɜɹTi ˈAt θˈWzᵊnd kəlˈɑməTəɹz bI twˈɛnti twˈɛnti fˈIv . fˈʊli tˈu θˈɜɹdz ʌv ðə wˈɜɹldz hˈI spˈid ɹˈAl ( bI lˈɛŋθ ) ɪz ɪn ʧˈInə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, the amazing views are worth it, as the train goes through some of China's most beautiful mountainous areas, including the Huangshan and the Wuyi Mountain Range.",
+   "key": "b0549801",
+   "text": "However, the amazing views are worth it, as the train goes through some of China's most beautiful mountainous areas, including the Huangshan and the Wuyi Mountain Range.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2023/b0549801.opus",
+   "ps": "hWˈɛvəɹ , ði əmˈAzɪŋ vjˈuz ɑɹ wˈɜɹθ ɪt , æz ðə tɹˈAn ɡˈOz θɹu sˌʌm ʌv ʧˈInəz mˈOst bjˈuTəfəl mˈWntənəs ˈɛɹiəz , ɪnklˈudɪŋ ðə hwˌɑŋʃˈɑn ænd ðə wˌujˈi mˈWntᵊn ɹˈAnʤ ."
+  }
+ ]
+}
