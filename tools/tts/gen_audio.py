@@ -357,7 +357,7 @@ GRAM = {"时间": "time", "形容词最高级": "superlative", "形容词比较�
         "最高级": "superlative", "比较级": "comparative", "助动词": "auxiliary verb", "主语": "subject", "形容词": "adjective",
         "副词": "adverb", "动词": "verb", "动词原形": "base verb"}
 QUESTION = re.compile(r"^((?:How (?:much|many|old|high|long|far|often|tall|big|heavy|soon|wide|deep))|(?:What (?:time|colou?r|day|size|kind)))\s*(?:\.{2,}|…+)\s*\?.*$", re.I)
-PAIRS = [("for one thing", "for another"), ("on the one hand", "on the other hand"), ("at some times", "at other times"), ("some", "others"),
+PAIRS = [("for one thing", "for another"), ("for one thing", "for another thing"), ("on one hand", "on the other hand"), ("on the one hand", "on the other hand"), ("at some times", "at other times"), ("some", "others"),
          ("one", "the other"), ("the more", "the more")]                      # one ... the other ...: only the fixed words are read
 FULL_FORMS = {"do it yourself", "telephone", "maximum", "have been to"}        # DIY (do it yourself): the bracket is a second way to say it
 def speech_text_word(w):
@@ -378,6 +378,7 @@ def speech_text_word(w):
     s = re.sub(r"^cm\.?$", "centimeter", s)
     if s.count("+") == 1:                                                     # "what a + adj. + n." keeps every slot
         s = re.sub(r"\s*\+\s*(n|v|adj|adv|doing|to do)\.?\s*$", "", s)          # call sb + n.
+    s = re.sub(r"\?\s*=\s*(?=[A-Z])", "? ", s)                                  # How do you like ...? = What do you think of ...?
     s = s.replace("…", "...")
     s = re.sub(r"(?<=[A-Za-z])\.{2,}(?=[A-Za-z\s]|$)", " ...", s)               # turn...into... -> turn ... into ...
     s = re.sub(r"(?<!\.)\.{2,}(?=[A-Za-z])", "... ", s)
