@@ -1,0 +1,1455 @@
+{
+ "id": "N2-W-013",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "How do you like ...? = What do you think of ...?",
+   "pos": "",
+   "key": "how-do-you-like-what-do-you-think-of~c2377644",
+   "text": "How do you like something? What do you think of something?",
+   "ps": "hˌW dˈu ju lˈIk sˈʌmθˌɪŋ ? wˌʌt dˈu ju θˈɪŋk ʌv sˈʌmθˌɪŋ ?",
+   "file": "audio/w/how-do-you-like-what-do-you-think-of~c2377644.opus"
+  },
+  {
+   "kind": "w",
+   "w": "How far",
+   "pos": "",
+   "key": "how-far~25f12d9c",
+   "text": "How far.",
+   "ps": "hˌW fˈɑɹ .",
+   "file": "audio/w/how-far~25f12d9c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "how heavy",
+   "pos": "",
+   "key": "how-heavy",
+   "text": "how heavy.",
+   "ps": "hˌW hˈɛvi .",
+   "file": "audio/w/how-heavy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "how heavy",
+   "pos": "phr.",
+   "key": "how-heavy",
+   "text": "how heavy.",
+   "ps": "hˌW hˈɛvi .",
+   "file": "audio/w/how-heavy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "How is everything going?",
+   "pos": "phr.",
+   "key": "how-is-everything-going~ae05efb3",
+   "text": "How is everything going?",
+   "ps": "hˌW ɪz ˈɛvəɹiθˌɪŋ ɡˈOɪŋ ?",
+   "file": "audio/w/how-is-everything-going~ae05efb3.opus"
+  },
+  {
+   "kind": "w",
+   "w": "How long have you had ...?",
+   "pos": "",
+   "key": "how-long-have-you-had~4a4749ae",
+   "text": "How long have you had?",
+   "ps": "hˌW lˈɔŋ hæv ju hˌæd ?",
+   "file": "audio/w/how-long-have-you-had~4a4749ae.opus"
+  },
+  {
+   "kind": "w",
+   "w": "How much is...? ……",
+   "pos": "",
+   "key": "how-much-is~43254147",
+   "text": "How much is?",
+   "ps": "hˌW mˈʌʧ ɪz ?",
+   "file": "audio/w/how-much-is~43254147.opus"
+  },
+  {
+   "kind": "w",
+   "w": "How old ...?",
+   "pos": "phr.",
+   "key": "how-old~ded3a963",
+   "text": "How old?",
+   "ps": "hˌW ˈOld ?",
+   "file": "audio/w/how-old~ded3a963.opus"
+  },
+  {
+   "kind": "w",
+   "w": "How's everything going?",
+   "pos": "phr.",
+   "key": "how-s-everything-going~7aafb6c7",
+   "text": "How's everything going?",
+   "ps": "hˌWz ˈɛvəɹiθˌɪŋ ɡˈOɪŋ ?",
+   "file": "audio/w/how-s-everything-going~7aafb6c7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "How's everything going?",
+   "pos": "",
+   "key": "how-s-everything-going~7aafb6c7",
+   "text": "How's everything going?",
+   "ps": "hˌWz ˈɛvəɹiθˌɪŋ ɡˈOɪŋ ?",
+   "file": "audio/w/how-s-everything-going~7aafb6c7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "how time flies",
+   "pos": "phr.",
+   "key": "how-time-flies",
+   "text": "how time flies.",
+   "ps": "hˌW tˈIm flˈIz .",
+   "file": "audio/w/how-time-flies.opus"
+  },
+  {
+   "kind": "w",
+   "w": "how to go to",
+   "pos": "phr.",
+   "key": "how-to-go-to",
+   "text": "how to go to.",
+   "ps": "hˌW tə ɡˈO tu .",
+   "file": "audio/w/how-to-go-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "how to solve",
+   "pos": "",
+   "key": "how-to-solve",
+   "text": "how to solve.",
+   "ps": "hˌW tə sˈɑlv .",
+   "file": "audio/w/how-to-solve.opus"
+  },
+  {
+   "kind": "w",
+   "w": "How was your trip to ...?",
+   "pos": "",
+   "key": "how-was-your-trip-to~d193374a",
+   "text": "How was your trip to?",
+   "ps": "hˌW wʌz jʊɹ tɹˈɪp tu ?",
+   "file": "audio/w/how-was-your-trip-to~d193374a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "human-like",
+   "pos": "adj.",
+   "key": "human-like~43ae8726",
+   "text": "human-like.",
+   "ps": "hjˈumənlˌIk .",
+   "file": "audio/w/human-like~43ae8726.opus"
+  },
+  {
+   "kind": "w",
+   "w": "humanize",
+   "pos": "v.",
+   "key": "humanize",
+   "text": "humanize.",
+   "ps": "hjˈumənˌIz .",
+   "file": "audio/w/humanize.opus"
+  },
+  {
+   "kind": "w",
+   "w": "humiliating",
+   "pos": "adj.",
+   "key": "humiliating",
+   "text": "humiliating.",
+   "ps": "hjumˈɪliˌATɪŋ .",
+   "file": "audio/w/humiliating.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hundreds of thousands of",
+   "pos": "phr.",
+   "key": "hundreds-of-thousands-of",
+   "text": "hundreds of thousands of.",
+   "ps": "hˈʌndɹədz ʌv θˈWzᵊndz ʌv .",
+   "file": "audio/w/hundreds-of-thousands-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hunt for",
+   "pos": "phr.",
+   "key": "hunt-for",
+   "text": "hunt for.",
+   "ps": "hˈʌnt fɔɹ .",
+   "file": "audio/w/hunt-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hunt for",
+   "pos": "",
+   "key": "hunt-for",
+   "text": "hunt for.",
+   "ps": "hˈʌnt fɔɹ .",
+   "file": "audio/w/hunt-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hurriedly",
+   "pos": "adv.",
+   "key": "hurriedly",
+   "text": "hurriedly.",
+   "ps": "hˈɜɹidli .",
+   "file": "audio/w/hurriedly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hurry into",
+   "pos": "phr.",
+   "key": "hurry-into",
+   "text": "hurry into.",
+   "ps": "hˈɜɹi ˈɪntu .",
+   "file": "audio/w/hurry-into.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hurry out of",
+   "pos": "phr.",
+   "key": "hurry-out-of",
+   "text": "hurry out of.",
+   "ps": "hˈɜɹi ˈWt ʌv .",
+   "file": "audio/w/hurry-out-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hurt one's feelings",
+   "pos": "phr.",
+   "key": "hurt-one-s-feelings~f371d5c7",
+   "text": "hurt one's feelings.",
+   "ps": "hˈɜɹt wˈʌnz fˈilɪŋz .",
+   "file": "audio/w/hurt-one-s-feelings~f371d5c7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hurt one's feelings",
+   "pos": "",
+   "key": "hurt-one-s-feelings~f371d5c7",
+   "text": "hurt one's feelings.",
+   "ps": "hˈɜɹt wˈʌnz fˈilɪŋz .",
+   "file": "audio/w/hurt-one-s-feelings~f371d5c7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hydroelectric",
+   "pos": "adj.",
+   "key": "hydroelectric",
+   "text": "hydroelectric.",
+   "ps": "hˌIdɹOəlˈɛktɹɪk .",
+   "file": "audio/w/hydroelectric.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hydroponics",
+   "pos": "n.",
+   "key": "hydroponics",
+   "text": "hydroponics.",
+   "ps": "hˌIdɹəpˈɑnɪks .",
+   "file": "audio/w/hydroponics.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hypothesis",
+   "pos": "n.",
+   "key": "hypothesis",
+   "text": "hypothesis.",
+   "ps": "hIpˈɑθəsɪs .",
+   "file": "audio/w/hypothesis.opus"
+  },
+  {
+   "kind": "w",
+   "w": "I can't agree any more.",
+   "pos": "",
+   "key": "i-can-t-agree-any-more~8b8f261e",
+   "text": "I can't agree any more.",
+   "ps": "ˌI kˈænt əɡɹˈi ˈɛni mˈɔɹ .",
+   "file": "audio/w/i-can-t-agree-any-more~8b8f261e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "I can't wait!",
+   "pos": "",
+   "key": "i-can-t-wait~147db01d",
+   "text": "I can't wait!",
+   "ps": "ˌI kˈænt wˈAt !",
+   "file": "audio/w/i-can-t-wait~147db01d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "I don't think so.",
+   "pos": "",
+   "key": "i-don-t-think-so~cddb04a2",
+   "text": "I don't think so.",
+   "ps": "ˌI dˈOnt θˈɪŋk sˌO .",
+   "file": "audio/w/i-don-t-think-so~cddb04a2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "I'm sorry to hear that...",
+   "pos": "phr.",
+   "key": "i-m-sorry-to-hear-that~139fdcaf",
+   "text": "I'm sorry to hear that.",
+   "ps": "ˌIm sˈɔɹi tə hˈɪɹ ðˈæt .",
+   "file": "audio/w/i-m-sorry-to-hear-that~139fdcaf.opus"
+  },
+  {
+   "kind": "w",
+   "w": "I see",
+   "pos": "phr.",
+   "key": "i-see~f8f2d1c7",
+   "text": "I see.",
+   "ps": "ˌI sˈi .",
+   "file": "audio/w/i-see~f8f2d1c7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ice-cream",
+   "pos": "n.",
+   "key": "ice-cream~7d49921b",
+   "text": "ice-cream.",
+   "ps": "ˌIskɹˈim .",
+   "file": "audio/w/ice-cream~7d49921b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ice hockey",
+   "pos": "phr.",
+   "key": "ice-hockey",
+   "text": "ice hockey.",
+   "ps": "ˈIs hˈɑki .",
+   "file": "audio/w/ice-hockey.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ice pack",
+   "pos": "n. phr.",
+   "key": "ice-pack",
+   "text": "ice pack.",
+   "ps": "ˈIs pˈæk .",
+   "file": "audio/w/ice-pack.opus"
+  },
+  {
+   "kind": "w",
+   "w": "icebreaker",
+   "pos": "n.",
+   "key": "icebreaker",
+   "text": "icebreaker.",
+   "ps": "ˈIsbɹˌAkəɹ .",
+   "file": "audio/w/icebreaker.opus"
+  },
+  {
+   "kind": "w",
+   "w": "icy",
+   "pos": "adj.",
+   "key": "icy",
+   "text": "icy.",
+   "ps": "ˈIsi .",
+   "file": "audio/w/icy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "idle",
+   "pos": "adj.",
+   "key": "idle",
+   "text": "idle.",
+   "ps": "ˈIdᵊl .",
+   "file": "audio/w/idle.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ignorance",
+   "pos": "n.",
+   "key": "ignorance",
+   "text": "ignorance.",
+   "ps": "ˈɪɡnəɹəns .",
+   "file": "audio/w/ignorance.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ignore",
+   "pos": "v.",
+   "key": "ignore",
+   "text": "ignore.",
+   "ps": "ɪɡnˈɔɹ .",
+   "file": "audio/w/ignore.opus"
+  },
+  {
+   "kind": "w",
+   "w": "illustration",
+   "pos": "n.",
+   "key": "illustration",
+   "text": "illustration.",
+   "ps": "ˌɪləstɹˈAʃən .",
+   "file": "audio/w/illustration.opus"
+  },
+  {
+   "kind": "w",
+   "w": "image recognition",
+   "pos": "",
+   "key": "image-recognition",
+   "text": "image recognition.",
+   "ps": "ˈɪmɪʤ ɹˌɛkəɡnˈɪʃən .",
+   "file": "audio/w/image-recognition.opus"
+  },
+  {
+   "kind": "w",
+   "w": "immediate",
+   "pos": "adj.",
+   "key": "immediate",
+   "text": "immediate.",
+   "ps": "ɪmˈidiət .",
+   "file": "audio/w/immediate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "immense",
+   "pos": "adj.",
+   "key": "immense",
+   "text": "immense.",
+   "ps": "ɪmˈɛns .",
+   "file": "audio/w/immense.opus"
+  },
+  {
+   "kind": "w",
+   "w": "immersive scene",
+   "pos": "phr.",
+   "key": "immersive-scene",
+   "text": "immersive scene.",
+   "ps": "ɪmˈɜɹsɪv sˈin .",
+   "file": "audio/w/immersive-scene.opus"
+  },
+  {
+   "kind": "w",
+   "w": "immortal",
+   "pos": "adj.",
+   "key": "immortal",
+   "text": "immortal.",
+   "ps": "ɪmˈɔɹTᵊl .",
+   "file": "audio/w/immortal.opus"
+  },
+  {
+   "kind": "w",
+   "w": "immune response",
+   "pos": "n.",
+   "key": "immune-response",
+   "text": "immune response.",
+   "ps": "ɪmjˈun ɹəspˈɑns .",
+   "file": "audio/w/immune-response.opus"
+  },
+  {
+   "kind": "w",
+   "w": "impact",
+   "pos": "n.",
+   "key": "impact",
+   "text": "impact.",
+   "ps": "ˈɪmpˌækt .",
+   "file": "audio/w/impact.opus"
+  },
+  {
+   "kind": "w",
+   "w": "impact",
+   "pos": "v.",
+   "key": "impact",
+   "text": "impact.",
+   "ps": "ˈɪmpˌækt .",
+   "file": "audio/w/impact.opus"
+  },
+  {
+   "kind": "w",
+   "w": "impaired hearing",
+   "pos": "phr.",
+   "key": "impaired-hearing",
+   "text": "impaired hearing.",
+   "ps": "ɪmpˈɛɹd hˈɪɹɪŋ .",
+   "file": "audio/w/impaired-hearing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "impaired hearing",
+   "pos": "",
+   "key": "impaired-hearing",
+   "text": "impaired hearing.",
+   "ps": "ɪmpˈɛɹd hˈɪɹɪŋ .",
+   "file": "audio/w/impaired-hearing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "imperfect",
+   "pos": "adj.",
+   "key": "imperfect",
+   "text": "imperfect.",
+   "ps": "ɪmpˈɜɹfəkt .",
+   "file": "audio/w/imperfect.opus"
+  },
+  {
+   "kind": "w",
+   "w": "imperial examination",
+   "pos": "phr.",
+   "key": "imperial-examination",
+   "text": "imperial examination.",
+   "ps": "ɪmpˈɪɹiəl ɪɡzˌæmənˈAʃən .",
+   "file": "audio/w/imperial-examination.opus"
+  },
+  {
+   "kind": "w",
+   "w": "imperial examination",
+   "pos": "",
+   "key": "imperial-examination",
+   "text": "imperial examination.",
+   "ps": "ɪmpˈɪɹiəl ɪɡzˌæmənˈAʃən .",
+   "file": "audio/w/imperial-examination.opus"
+  },
+  {
+   "kind": "w",
+   "w": "improve English skills",
+   "pos": "",
+   "key": "improve-english-skills~29af0e17",
+   "text": "improve English skills.",
+   "ps": "ɪmpɹˈuv ˈɪŋɡlɪʃ skˈɪlz .",
+   "file": "audio/w/improve-english-skills~29af0e17.opus"
+  },
+  {
+   "kind": "w",
+   "w": "improve fitness",
+   "pos": "",
+   "key": "improve-fitness",
+   "text": "improve fitness.",
+   "ps": "ɪmpɹˈuv fˈɪtnəs .",
+   "file": "audio/w/improve-fitness.opus"
+  },
+  {
+   "kind": "w",
+   "w": "improve one's condition",
+   "pos": "phr.",
+   "key": "improve-one-s-condition~c305a868",
+   "text": "improve one's condition.",
+   "ps": "ɪmpɹˈuv wˈʌnz kəndˈɪʃən .",
+   "file": "audio/w/improve-one-s-condition~c305a868.opus"
+  },
+  {
+   "kind": "w",
+   "w": "improve one's grades",
+   "pos": "phr.",
+   "key": "improve-one-s-grades~0f82ff8b",
+   "text": "improve one's grades.",
+   "ps": "ɪmpɹˈuv wˈʌnz ɡɹˈAdz .",
+   "file": "audio/w/improve-one-s-grades~0f82ff8b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "improve one's grades",
+   "pos": "",
+   "key": "improve-one-s-grades~0f82ff8b",
+   "text": "improve one's grades.",
+   "ps": "ɪmpɹˈuv wˈʌnz ɡɹˈAdz .",
+   "file": "audio/w/improve-one-s-grades~0f82ff8b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "improve ourselves",
+   "pos": "",
+   "key": "improve-ourselves",
+   "text": "improve ourselves.",
+   "ps": "ɪmpɹˈuv Wɹsˈɛlvz .",
+   "file": "audio/w/improve-ourselves.opus"
+  },
+  {
+   "kind": "w",
+   "w": "improving",
+   "pos": "",
+   "key": "improving",
+   "text": "improving.",
+   "ps": "ɪmpɹˈuvɪŋ .",
+   "file": "audio/w/improving.opus"
+  },
+  {
+   "kind": "w",
+   "w": "improvise",
+   "pos": "v.",
+   "key": "improvise",
+   "text": "improvise.",
+   "ps": "ˈɪmpɹəvˌIz .",
+   "file": "audio/w/improvise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "impulse",
+   "pos": "n.",
+   "key": "impulse",
+   "text": "impulse.",
+   "ps": "ˈɪmpˌʌls .",
+   "file": "audio/w/impulse.opus"
+  },
+  {
+   "kind": "w",
+   "w": "impulsively",
+   "pos": "adv.",
+   "key": "impulsively",
+   "text": "impulsively.",
+   "ps": "ɪmpˈʌlsəvli .",
+   "file": "audio/w/impulsively.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in a bad mood",
+   "pos": "phr.",
+   "key": "in-a-bad-mood",
+   "text": "in a bad mood.",
+   "ps": "ɪn ɐ bˈæd mˈud .",
+   "file": "audio/w/in-a-bad-mood.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in a flash",
+   "pos": "phr.",
+   "key": "in-a-flash",
+   "text": "in a flash.",
+   "ps": "ɪn ɐ flˈæʃ .",
+   "file": "audio/w/in-a-flash.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in a flash",
+   "pos": "",
+   "key": "in-a-flash",
+   "text": "in a flash.",
+   "ps": "ɪn ɐ flˈæʃ .",
+   "file": "audio/w/in-a-flash.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in a group",
+   "pos": "phr.",
+   "key": "in-a-group",
+   "text": "in a group.",
+   "ps": "ɪn ɐ ɡɹˈup .",
+   "file": "audio/w/in-a-group.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in a group",
+   "pos": "",
+   "key": "in-a-group",
+   "text": "in a group.",
+   "ps": "ɪn ɐ ɡɹˈup .",
+   "file": "audio/w/in-a-group.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in a line",
+   "pos": "phr.",
+   "key": "in-a-line",
+   "text": "in a line.",
+   "ps": "ɪn ɐ lˈIn .",
+   "file": "audio/w/in-a-line.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in a mess / a mess",
+   "pos": "",
+   "key": "in-a-mess-a-mess~105c5cdf",
+   "text": "in a mess or a mess.",
+   "ps": "ɪn ɐ mˈɛs ɔɹ ɐ mˈɛs .",
+   "file": "audio/w/in-a-mess-a-mess~105c5cdf.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in a moment",
+   "pos": "phr.",
+   "key": "in-a-moment",
+   "text": "in a moment.",
+   "ps": "ɪn ɐ mˈOmᵊnt .",
+   "file": "audio/w/in-a-moment.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in a moment",
+   "pos": "",
+   "key": "in-a-moment",
+   "text": "in a moment.",
+   "ps": "ɪn ɐ mˈOmᵊnt .",
+   "file": "audio/w/in-a-moment.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in a peaceful voice",
+   "pos": "phr.",
+   "key": "in-a-peaceful-voice",
+   "text": "in a peaceful voice.",
+   "ps": "ɪn ɐ pˈisfᵊl vˈYs .",
+   "file": "audio/w/in-a-peaceful-voice.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in a peaceful voice",
+   "pos": "",
+   "key": "in-a-peaceful-voice",
+   "text": "in a peaceful voice.",
+   "ps": "ɪn ɐ pˈisfᵊl vˈYs .",
+   "file": "audio/w/in-a-peaceful-voice.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in a positive light",
+   "pos": "phr.",
+   "key": "in-a-positive-light",
+   "text": "in a positive light.",
+   "ps": "ɪn ɐ pˈɑzəTɪv lˈIt .",
+   "file": "audio/w/in-a-positive-light.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in a positive light",
+   "pos": "",
+   "key": "in-a-positive-light",
+   "text": "in a positive light.",
+   "ps": "ɪn ɐ pˈɑzəTɪv lˈIt .",
+   "file": "audio/w/in-a-positive-light.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in a proper way",
+   "pos": "",
+   "key": "in-a-proper-way",
+   "text": "in a proper way.",
+   "ps": "ɪn ɐ pɹˈɑpəɹ wˈA .",
+   "file": "audio/w/in-a-proper-way.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in a weak voice",
+   "pos": "",
+   "key": "in-a-weak-voice",
+   "text": "in a weak voice.",
+   "ps": "ɪn ɐ wˈik vˈYs .",
+   "file": "audio/w/in-a-weak-voice.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in all kinds of shapes",
+   "pos": "",
+   "key": "in-all-kinds-of-shapes",
+   "text": "in all kinds of shapes.",
+   "ps": "ɪn ˈɔl kˈIndz ʌv ʃˈAps .",
+   "file": "audio/w/in-all-kinds-of-shapes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in control of",
+   "pos": "phr.",
+   "key": "in-control-of",
+   "text": "in control of.",
+   "ps": "ɪn kəntɹˈOl ʌv .",
+   "file": "audio/w/in-control-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in control of",
+   "pos": "",
+   "key": "in-control-of",
+   "text": "in control of.",
+   "ps": "ɪn kəntɹˈOl ʌv .",
+   "file": "audio/w/in-control-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in danger of",
+   "pos": "phr.",
+   "key": "in-danger-of",
+   "text": "in danger of.",
+   "ps": "ɪn dˈAnʤəɹ ʌv .",
+   "file": "audio/w/in-danger-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in debt",
+   "pos": "phr.",
+   "key": "in-debt",
+   "text": "in debt.",
+   "ps": "ɪn dˈɛt .",
+   "file": "audio/w/in-debt.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in deep sadness",
+   "pos": "phr.",
+   "key": "in-deep-sadness",
+   "text": "in deep sadness.",
+   "ps": "ɪn dˈip sˈædnəs .",
+   "file": "audio/w/in-deep-sadness.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in different colors",
+   "pos": "phr.",
+   "key": "in-different-colors",
+   "text": "in different colors.",
+   "ps": "ɪn dˈɪfəɹənt kˈʌləɹz .",
+   "file": "audio/w/in-different-colors.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in different forms",
+   "pos": "phr.",
+   "key": "in-different-forms",
+   "text": "in different forms.",
+   "ps": "ɪn dˈɪfəɹənt fˈɔɹmz .",
+   "file": "audio/w/in-different-forms.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in exchange for",
+   "pos": "phr.",
+   "key": "in-exchange-for",
+   "text": "in exchange for.",
+   "ps": "ɪn ɪksʧˈAnʤ fɔɹ .",
+   "file": "audio/w/in-exchange-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in exchange for",
+   "pos": "",
+   "key": "in-exchange-for",
+   "text": "in exchange for.",
+   "ps": "ɪn ɪksʧˈAnʤ fɔɹ .",
+   "file": "audio/w/in-exchange-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in good times and bad times",
+   "pos": "phr.",
+   "key": "in-good-times-and-bad-times",
+   "text": "in good times and bad times.",
+   "ps": "ɪn ɡˈʊd tˈImz ænd bˈæd tˈImz .",
+   "file": "audio/w/in-good-times-and-bad-times.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in great danger",
+   "pos": "phr.",
+   "key": "in-great-danger",
+   "text": "in great danger.",
+   "ps": "ɪn ɡɹˈAt dˈAnʤəɹ .",
+   "file": "audio/w/in-great-danger.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in great danger",
+   "pos": "",
+   "key": "in-great-danger",
+   "text": "in great danger.",
+   "ps": "ɪn ɡɹˈAt dˈAnʤəɹ .",
+   "file": "audio/w/in-great-danger.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in great trouble",
+   "pos": "phr.",
+   "key": "in-great-trouble",
+   "text": "in great trouble.",
+   "ps": "ɪn ɡɹˈAt tɹˈʌbᵊl .",
+   "file": "audio/w/in-great-trouble.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in half an hour",
+   "pos": "",
+   "key": "in-half-an-hour",
+   "text": "in half an hour.",
+   "ps": "ɪn hˈæf ɐn ˈWəɹ .",
+   "file": "audio/w/in-half-an-hour.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in history",
+   "pos": "phr.",
+   "key": "in-history",
+   "text": "in history.",
+   "ps": "ɪn hˈɪstəɹi .",
+   "file": "audio/w/in-history.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in its right way",
+   "pos": "phr.",
+   "key": "in-its-right-way",
+   "text": "in its right way.",
+   "ps": "ɪn ɪts ɹˈIt wˈA .",
+   "file": "audio/w/in-its-right-way.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in my view",
+   "pos": "phr.",
+   "key": "in-my-view",
+   "text": "in my view.",
+   "ps": "ɪn mI vjˈu .",
+   "file": "audio/w/in-my-view.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in nature",
+   "pos": "phr.",
+   "key": "in-nature",
+   "text": "in nature.",
+   "ps": "ɪn nˈAʧəɹ .",
+   "file": "audio/w/in-nature.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in one go",
+   "pos": "phr.",
+   "key": "in-one-go",
+   "text": "in one go.",
+   "ps": "ɪn wˈʌn ɡˌO .",
+   "file": "audio/w/in-one-go.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in one go",
+   "pos": "",
+   "key": "in-one-go",
+   "text": "in one go.",
+   "ps": "ɪn wˈʌn ɡˌO .",
+   "file": "audio/w/in-one-go.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in one's 20s",
+   "pos": "phr.",
+   "key": "in-one-s-20s~dd7c79d7",
+   "text": "in one's 20s.",
+   "ps": "ɪn wˈʌnz twˈɛntiz .",
+   "file": "audio/w/in-one-s-20s~dd7c79d7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in one's arms",
+   "pos": "phr.",
+   "key": "in-one-s-arms~54229fff",
+   "text": "in one's arms.",
+   "ps": "ɪn wˈʌnz ˈɑɹmz .",
+   "file": "audio/w/in-one-s-arms~54229fff.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in one's book",
+   "pos": "phr.",
+   "key": "in-one-s-book~6bb5c421",
+   "text": "in one's book.",
+   "ps": "ɪn wˈʌnz bˈʊk .",
+   "file": "audio/w/in-one-s-book~6bb5c421.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in one's daily life",
+   "pos": "",
+   "key": "in-one-s-daily-life~d6862125",
+   "text": "in one's daily life.",
+   "ps": "ɪn wˈʌnz dˈAli lˈIf .",
+   "file": "audio/w/in-one-s-daily-life~d6862125.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in one's eyes / to one's eyes",
+   "pos": "phr.",
+   "key": "in-one-s-eyes-to-one-s-eyes~98b2d8cc",
+   "text": "in one's eyes or to one's eyes.",
+   "ps": "ɪn wˈʌnz ˈIz ɔɹ tə wˈʌnz ˈIz .",
+   "file": "audio/w/in-one-s-eyes-to-one-s-eyes~98b2d8cc.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in one's fifties",
+   "pos": "phr.",
+   "key": "in-one-s-fifties~409cfdea",
+   "text": "in one's fifties.",
+   "ps": "ɪn wˈʌnz fˈɪftiz .",
+   "file": "audio/w/in-one-s-fifties~409cfdea.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in one's late twenties",
+   "pos": "phr.",
+   "key": "in-one-s-late-twenties~460fbb41",
+   "text": "in one's late twenties.",
+   "ps": "ɪn wˈʌnz lˈAt twˈɛntiz .",
+   "file": "audio/w/in-one-s-late-twenties~460fbb41.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in one's place",
+   "pos": "phr.",
+   "key": "in-one-s-place~5e20a167",
+   "text": "in one's place.",
+   "ps": "ɪn wˈʌnz plˈAs .",
+   "file": "audio/w/in-one-s-place~5e20a167.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in one's seventies",
+   "pos": "phr.",
+   "key": "in-one-s-seventies~e7e81c2a",
+   "text": "in one's seventies.",
+   "ps": "ɪn wˈʌnz sˈɛvəntiz .",
+   "file": "audio/w/in-one-s-seventies~e7e81c2a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in one's spare time",
+   "pos": "phr.",
+   "key": "in-one-s-spare-time~f46c294c",
+   "text": "in one's spare time.",
+   "ps": "ɪn wˈʌnz spˈɛɹ tˈIm .",
+   "file": "audio/w/in-one-s-spare-time~f46c294c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in other ways",
+   "pos": "phr.",
+   "key": "in-other-ways",
+   "text": "in other ways.",
+   "ps": "ɪn ˈʌðəɹ wˈAz .",
+   "file": "audio/w/in-other-ways.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in pain",
+   "pos": "phr.",
+   "key": "in-pain",
+   "text": "in pain.",
+   "ps": "ɪn pˈAn .",
+   "file": "audio/w/in-pain.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in pieces",
+   "pos": "phr.",
+   "key": "in-pieces",
+   "text": "in pieces.",
+   "ps": "ɪn pˈisᵻz .",
+   "file": "audio/w/in-pieces.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in poor light",
+   "pos": "phr.",
+   "key": "in-poor-light",
+   "text": "in poor light.",
+   "ps": "ɪn pˈʊɹ lˈIt .",
+   "file": "audio/w/in-poor-light.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in print",
+   "pos": "phr.",
+   "key": "in-print",
+   "text": "in print.",
+   "ps": "ɪn pɹˈɪnt .",
+   "file": "audio/w/in-print.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in print",
+   "pos": "",
+   "key": "in-print",
+   "text": "in print.",
+   "ps": "ɪn pɹˈɪnt .",
+   "file": "audio/w/in-print.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in relief",
+   "pos": "phr.",
+   "key": "in-relief",
+   "text": "in relief.",
+   "ps": "ɪn ɹəlˈif .",
+   "file": "audio/w/in-relief.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in rows",
+   "pos": "phr.",
+   "key": "in-rows",
+   "text": "in rows.",
+   "ps": "ɪn ɹˈOz .",
+   "file": "audio/w/in-rows.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in silence",
+   "pos": "phr.",
+   "key": "in-silence",
+   "text": "in silence.",
+   "ps": "ɪn sˈIləns .",
+   "file": "audio/w/in-silence.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in silence",
+   "pos": "",
+   "key": "in-silence",
+   "text": "in silence.",
+   "ps": "ɪn sˈIləns .",
+   "file": "audio/w/in-silence.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in silence / silently",
+   "pos": "",
+   "key": "in-silence-silently~c3ffb91a",
+   "text": "in silence or silently.",
+   "ps": "ɪn sˈIləns ɔɹ sˈIləntli .",
+   "file": "audio/w/in-silence-silently~c3ffb91a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in someone's shoes",
+   "pos": "phr.",
+   "key": "in-someone-s-shoes~697e36ec",
+   "text": "in someone's shoes.",
+   "ps": "ɪn sˈʌmwˌʌnz ʃˈuz .",
+   "file": "audio/w/in-someone-s-shoes~697e36ec.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in tears",
+   "pos": "phr.",
+   "key": "in-tears",
+   "text": "in tears.",
+   "ps": "ɪn tˈɪɹz .",
+   "file": "audio/w/in-tears.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in that sense",
+   "pos": "phr.",
+   "key": "in-that-sense",
+   "text": "in that sense.",
+   "ps": "ɪn ðˈæt sˈɛns .",
+   "file": "audio/w/in-that-sense.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in the computer room",
+   "pos": "",
+   "key": "in-the-computer-room",
+   "text": "in the computer room.",
+   "ps": "ɪn ðə kəmpjˈuTəɹ ɹˈum .",
+   "file": "audio/w/in-the-computer-room.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in the corner of",
+   "pos": "phr.",
+   "key": "in-the-corner-of",
+   "text": "in the corner of.",
+   "ps": "ɪn ðə kˈɔɹnəɹ ʌv .",
+   "file": "audio/w/in-the-corner-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in the daytime",
+   "pos": "phr.",
+   "key": "in-the-daytime",
+   "text": "in the daytime.",
+   "ps": "ɪn ðə dˈAtˌIm .",
+   "file": "audio/w/in-the-daytime.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in the daytime",
+   "pos": "",
+   "key": "in-the-daytime",
+   "text": "in the daytime.",
+   "ps": "ɪn ðə dˈAtˌIm .",
+   "file": "audio/w/in-the-daytime.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in the early 1900s",
+   "pos": "phr.",
+   "key": "in-the-early-1900s",
+   "text": "in the early 1900s.",
+   "ps": "ɪn ði ˈɜɹli nˌIntˈin hˈʌndɹədz .",
+   "file": "audio/w/in-the-early-1900s.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in the face of",
+   "pos": "phr.",
+   "key": "in-the-face-of",
+   "text": "in the face of.",
+   "ps": "ɪn ðə fˈAs ʌv .",
+   "file": "audio/w/in-the-face-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in the face of",
+   "pos": "",
+   "key": "in-the-face-of",
+   "text": "in the face of.",
+   "ps": "ɪn ðə fˈAs ʌv .",
+   "file": "audio/w/in-the-face-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in the hallways",
+   "pos": "",
+   "key": "in-the-hallways",
+   "text": "in the hallways.",
+   "ps": "ɪn ðə hˈɔlwˌAz .",
+   "file": "audio/w/in-the-hallways.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in the library",
+   "pos": "",
+   "key": "in-the-library",
+   "text": "in the library.",
+   "ps": "ɪn ðə lˈIbɹˌɛɹi .",
+   "file": "audio/w/in-the-library.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in the library",
+   "pos": "phr.",
+   "key": "in-the-library",
+   "text": "in the library.",
+   "ps": "ɪn ðə lˈIbɹˌɛɹi .",
+   "file": "audio/w/in-the-library.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in the memory of",
+   "pos": "phr.",
+   "key": "in-the-memory-of",
+   "text": "in the memory of.",
+   "ps": "ɪn ðə mˈɛməɹi ʌv .",
+   "file": "audio/w/in-the-memory-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in the neighborhood",
+   "pos": "",
+   "key": "in-the-neighborhood",
+   "text": "in the neighborhood.",
+   "ps": "ɪn ðə nˈAbəɹhˌʊd .",
+   "file": "audio/w/in-the-neighborhood.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in the north of",
+   "pos": "phr.",
+   "key": "in-the-north-of",
+   "text": "in the north of.",
+   "ps": "ɪn ðə nˈɔɹθ ʌv .",
+   "file": "audio/w/in-the-north-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in the north of",
+   "pos": "",
+   "key": "in-the-north-of",
+   "text": "in the north of.",
+   "ps": "ɪn ðə nˈɔɹθ ʌv .",
+   "file": "audio/w/in-the-north-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in the past / about the past",
+   "pos": "phr.",
+   "key": "in-the-past-about-the-past~194bab74",
+   "text": "in the past or about the past.",
+   "ps": "ɪn ðə pˈæst ɔɹ əbˈWt ðə pˈæst .",
+   "file": "audio/w/in-the-past-about-the-past~194bab74.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in the past years",
+   "pos": "",
+   "key": "in-the-past-years",
+   "text": "in the past years.",
+   "ps": "ɪn ðə pˈæst jˈɪɹz .",
+   "file": "audio/w/in-the-past-years.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in the sun",
+   "pos": "phr.",
+   "key": "in-the-sun",
+   "text": "in the sun.",
+   "ps": "ɪn ðə sˈʌn .",
+   "file": "audio/w/in-the-sun.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in the sun",
+   "pos": "",
+   "key": "in-the-sun",
+   "text": "in the sun.",
+   "ps": "ɪn ðə sˈʌn .",
+   "file": "audio/w/in-the-sun.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in the third person",
+   "pos": "",
+   "key": "in-the-third-person",
+   "text": "in the third person.",
+   "ps": "ɪn ðə θˈɜɹd pˈɜɹsᵊn .",
+   "file": "audio/w/in-the-third-person.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in use",
+   "pos": "phr.",
+   "key": "in-use",
+   "text": "in use.",
+   "ps": "ɪn jˈus .",
+   "file": "audio/w/in-use.opus"
+  },
+  {
+   "kind": "w",
+   "w": "inability",
+   "pos": "n.",
+   "key": "inability",
+   "text": "inability.",
+   "ps": "ˌɪnəbˈɪləTi .",
+   "file": "audio/w/inability.opus"
+  },
+  {
+   "kind": "w",
+   "w": "incentive",
+   "pos": "n.",
+   "key": "incentive",
+   "text": "incentive.",
+   "ps": "ɪnsˈɛntɪv .",
+   "file": "audio/w/incentive.opus"
+  },
+  {
+   "kind": "w",
+   "w": "included",
+   "pos": "adj.",
+   "key": "included",
+   "text": "included.",
+   "ps": "ɪnklˈudᵻd .",
+   "file": "audio/w/included.opus"
+  },
+  {
+   "kind": "w",
+   "w": "increase the risk of",
+   "pos": "",
+   "key": "increase-the-risk-of",
+   "text": "increase the risk of.",
+   "ps": "ɪnkɹˈis ðə ɹˈɪsk ʌv .",
+   "file": "audio/w/increase-the-risk-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "increased",
+   "pos": "adj.",
+   "key": "increased",
+   "text": "increased.",
+   "ps": "ɪnkɹˈist .",
+   "file": "audio/w/increased.opus"
+  },
+  {
+   "kind": "w",
+   "w": "increasingly",
+   "pos": "adv.",
+   "key": "increasingly",
+   "text": "increasingly.",
+   "ps": "ɪnkɹˈisɪŋli .",
+   "file": "audio/w/increasingly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Indian",
+   "pos": "adj.",
+   "key": "indian~9290d9e6",
+   "text": "Indian.",
+   "ps": "ˈɪndiən .",
+   "file": "audio/w/indian~9290d9e6.opus"
+  },
+  {
+   "kind": "w",
+   "w": "individually",
+   "pos": "adv.",
+   "key": "individually",
+   "text": "individually.",
+   "ps": "ˌɪndəvˈɪʤəwəli .",
+   "file": "audio/w/individually.opus"
+  },
+  {
+   "kind": "w",
+   "w": "indoor gardening",
+   "pos": "phr.",
+   "key": "indoor-gardening",
+   "text": "indoor gardening.",
+   "ps": "ˌɪndˈɔɹ ɡˈɑɹdᵊnɪŋ .",
+   "file": "audio/w/indoor-gardening.opus"
+  },
+  {
+   "kind": "w",
+   "w": "infectious disease",
+   "pos": "",
+   "key": "infectious-disease",
+   "text": "infectious disease.",
+   "ps": "ɪnfˈɛkʃəs dəzˈiz .",
+   "file": "audio/w/infectious-disease.opus"
+  },
+  {
+   "kind": "w",
+   "w": "inferior",
+   "pos": "adj.",
+   "key": "inferior",
+   "text": "inferior.",
+   "ps": "ɪnfˈɪɹiəɹ .",
+   "file": "audio/w/inferior.opus"
+  },
+  {
+   "kind": "w",
+   "w": "inflatable tube",
+   "pos": "phr.",
+   "key": "inflatable-tube",
+   "text": "inflatable tube.",
+   "ps": "ɪnflˈATəbᵊl tˈub .",
+   "file": "audio/w/inflatable-tube.opus"
+  },
+  {
+   "kind": "w",
+   "w": "influential",
+   "pos": "adj.",
+   "key": "influential",
+   "text": "influential.",
+   "ps": "ˌɪnflˌuˈɛnʧᵊl .",
+   "file": "audio/w/influential.opus"
+  },
+  {
+   "kind": "w",
+   "w": "inform",
+   "pos": "v.",
+   "key": "inform",
+   "text": "inform.",
+   "ps": "ɪnfˈɔɹm .",
+   "file": "audio/w/inform.opus"
+  },
+  {
+   "kind": "w",
+   "w": "information desk",
+   "pos": "phr.",
+   "key": "information-desk",
+   "text": "information desk.",
+   "ps": "ˌɪnfəɹmˈAʃən dˈɛsk .",
+   "file": "audio/w/information-desk.opus"
+  },
+  {
+   "kind": "w",
+   "w": "information desk",
+   "pos": "",
+   "key": "information-desk",
+   "text": "information desk.",
+   "ps": "ˌɪnfəɹmˈAʃən dˈɛsk .",
+   "file": "audio/w/information-desk.opus"
+  }
+ ]
+}
