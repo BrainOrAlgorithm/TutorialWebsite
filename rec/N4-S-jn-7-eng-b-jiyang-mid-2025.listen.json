@@ -1,0 +1,42 @@
+{
+"id": "jn-7-eng-b-jiyang-mid-2025",
+"clips": [
+{
+"kind": "s",
+"key": "1deb7506",
+"text": "Jim: Yes.",
+"ps": "ʤˈɪm : jˈɛs .",
+"ok": false,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Jim, yes."
+],
+"said": "dʒ i m j a s",
+"diff": [
+[
+"jˈɛs",
+1,
+"ɛ",
+"a",
+-4.5
+]
+],
+"weak": 4.5,
+"bad": [],
+"dur": 1.12,
+"peak": -6.6,
+"level": -22.0,
+"head": -78.5,
+"tail": -84.2,
+"floor": -107.8,
+"pause": 0.05,
+"click": 18.1,
+"blip": 0
+}
+],
+"alt": {
+"s:1deb7506": "L0"
+}
+}
