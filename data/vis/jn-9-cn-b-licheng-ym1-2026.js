@@ -1,1 +1,1 @@
-QCData.vis({"cn9b_lc_ym1_26_q5_mindmap":"<img src=\"assets/exams/cn9b-lc-ym1-2026/q5_mindmap.png?v=uhd6\" width=\"710\" height=\"408\" alt=\"第5题图：中国古代书店发展历程思维导图（先秦→汉—魏晋南北朝→隋唐→宋元→明清，含待补充①、②处）\" loading=\"lazy\" decoding=\"async\">"},{});
+QCData.vis({"cn9b_lc_ym1_26_q5_mindmap":"<img data-fk=\"38.7\" src=\"assets/exams/cn9b-lc-ym1-2026/q5_mindmap.png?v=uhd6\" width=\"710\" height=\"408\" alt=\"第5题图：中国古代书店发展历程思维导图（先秦→汉—魏晋南北朝→隋唐→宋元→明清，含待补充①、②处）\" loading=\"lazy\" decoding=\"async\">"},{});

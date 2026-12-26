@@ -1,1 +1,1 @@
-QCData.vis({"cn9_zk_24_q4_timeline":"<img src=\"assets/exams/cn9-zhongkao-2024/q4_timeline.png?v=uhd6\" width=\"719\" height=\"197\" alt=\"第4题图：山东古代科技发展历程时间轴（史前山东大汶口遗址陶制号角→春秋战国时期齐国官书《考工记》→魏晋时期山东贾思勰《齐民要术》→宋元时期山东燕肃）\" loading=\"lazy\" decoding=\"async\">"},{});
+QCData.vis({"cn9_zk_24_q4_timeline":"<img data-fk=\"39.6\" data-cr=\"4.6 1.3 4.6 1.3\" src=\"assets/exams/cn9-zhongkao-2024/q4_timeline.png?v=uhd6\" width=\"719\" height=\"197\" alt=\"第4题图：山东古代科技发展历程时间轴（史前山东大汶口遗址陶制号角→春秋战国时期齐国官书《考工记》→魏晋时期山东贾思勰《齐民要术》→宋元时期山东燕肃）\" loading=\"lazy\" decoding=\"async\">"},{});

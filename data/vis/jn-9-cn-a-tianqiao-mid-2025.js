@@ -1,1 +1,1 @@
-QCData.vis({"cn9a_tq_mid_25_q4_emblem":"<img src=\"assets/exams/cn9a-tq-mid-2025/q4_emblem.png?v=uhd6\" width=\"244\" height=\"241\" alt=\"第4题图：《2025中秋诗会·月映泉城》宣传海报会标（圆形徽标，内含书法“中秋诗会”四字、弯月、桂花枝、古典灯笼、飞天嫦娥、玉兔及祥云流水纹）\" loading=\"lazy\" decoding=\"async\">"},{});
+QCData.vis({"cn9a_tq_mid_25_q4_emblem":"<img data-fk=\"19.1\" data-nt=\"1\" data-cr=\"6.6 6.6 6.2 6.6\" src=\"assets/exams/cn9a-tq-mid-2025/q4_emblem.png?v=uhd6\" width=\"244\" height=\"241\" alt=\"第4题图：《2025中秋诗会·月映泉城》宣传海报会标（圆形徽标，内含书法“中秋诗会”四字、弯月、桂花枝、古典灯笼、飞天嫦娥、玉兔及祥云流水纹）\" loading=\"lazy\" decoding=\"async\">"},{});

@@ -1,1 +1,1 @@
-QCData.vis({"cn8b_cq_fin_26_mat2_chart":"<img src=\"assets/exams/cn8b-cq-fin-2026/mat2_chart.png?v=uhd6\" width=\"1210\" height=\"490\" alt=\"材料二配图：宁波钢铁新技术运用成效统计表（日铁水产量+21%、人均生产效率+18%、能源利用率+12%、单位产品CO₂排放量-7.48%、研发周期-30%）\" loading=\"lazy\" decoding=\"async\">"},{});
+QCData.vis({"cn8b_cq_fin_26_mat2_chart":"<img data-fk=\"40\" src=\"assets/exams/cn8b-cq-fin-2026/mat2_chart.png?v=uhd6\" width=\"1210\" height=\"490\" alt=\"材料二配图：宁波钢铁新技术运用成效统计表（日铁水产量+21%、人均生产效率+18%、能源利用率+12%、单位产品CO₂排放量-7.48%、研发周期-30%）\" loading=\"lazy\" decoding=\"async\">"},{});

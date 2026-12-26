@@ -1,1 +1,1 @@
-QCData.vis({"eng8b_jx_mon_apr2026_sports":"<img src=\"assets/exams/eng8b-jx-mon-apr2026/sports_events_2025.png?v=uhd6\" width=\"1600\" height=\"1260\" alt=\"2025 Sports Events in China poster\" loading=\"lazy\" decoding=\"async\">"},{});
+QCData.vis({"eng8b_jx_mon_apr2026_sports":"<img data-fk=\"36.8\" src=\"assets/exams/eng8b-jx-mon-apr2026/sports_events_2025.png?v=uhd6\" width=\"1600\" height=\"1260\" alt=\"2025 Sports Events in China poster\" loading=\"lazy\" decoding=\"async\">"},{});

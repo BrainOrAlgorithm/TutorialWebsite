@@ -64,7 +64,6 @@
     paper: null,
     activeSectionId: "all",
     answers: {},
-    essays: {},
     flags: new Set(),
     checkedSections: new Set(),
     submitted: false,
@@ -585,7 +584,6 @@
     const stats = computePaperStats(engineState.paper, engineState.answers);
     const payload = {
       answers: engineState.answers,
-      essays: engineState.essays,
       selfMarks: engineState.selfMarks,
       mock: engineState.mock,
       flags: Array.from(engineState.flags),
@@ -1034,13 +1032,6 @@
     const gradable = total - pending;
     const accuracy = gradable > 0 ? Math.round((correct / gradable) * 100) : 0;
     return { total, answered, correct, wrong, accuracy, pending, gradable };
-  }
-
-  function countEnglishWords(text) {
-    const cleaned = String(text || "").trim();
-    if (!cleaned) return 0;
-    const tokens = cleaned.match(/[A-Za-z0-9]+(?:['’-][A-Za-z0-9]+)*/g);
-    return tokens ? tokens.length : 0;
   }
 
   // 同义答案较多时（如情景运用整句的多种写法）只列出前 3 种，其余以“等 N 种写法”概括
@@ -1722,9 +1713,7 @@
   }
 
   function figMulti(html) {
-    const imgs = html.match(/<img\b/gi);
-    const svgs = html.match(/<svg\b/gi);
-    return (imgs && imgs.length > 1) || (svgs && svgs.length > 1) || /grid-template-columns|qc-fig-grid/i.test(html);
+    return (html.match(/<(?:img|svg)\b/gi) || []).length > 1 || /grid-template-columns|qc-fig-grid/i.test(html);
   }
   function figRatio(html) {
     if (figMulti(html)) return 2.4;
@@ -1742,14 +1731,49 @@
     return m ? Math.min(max, Math.max(120, Math.round(+m[1] / 1.6))) : max;
   }
 
-  function renderFigure(id, title, kind) {
-    const html = getIllustrationSVG(id);
+  // 网页上的配图宽度，单位是“几个字宽”（跟着正文字号一起变大变小）。
+  // data-fk 是事先量好的：让图里的字和题目的字差不多大，不用点开就看得清（量法见 tools/figsize/README.md，build_index.js 写进配图）
+  function figK(html, cap) {
+    const m = !figMulti(html) && html.match(/data-fk="([\d.]+)"/);
+    if (m) return Math.min(cap, /data-nt=/.test(html) && cap <= 26 ? +m[1] * 0.56 : +m[1]);   // 选项里没有字的图形不用那么大
+    if (figMulti(html)) { const mw = html.match(/max-width\s*:\s*(\d+)px/i); return Math.min(cap, Math.max(27, (mw ? +mw[1] : 680) * 1.2 / 17)); }
+    const r = figRatio(html) || 1.8;
+    return Math.min(cap, (cap <= 26 ? 8.5 : 16) * Math.sqrt(r));
+  }
+  // 把图四周多余的白边裁掉再显示（data-cr 是上、右、下、左各占百分之几），图里的内容就能更大
+  function figCrop(html) {
+    const m = html.match(/^\s*<img\b[^>]*?data-cr="([\d.]+) ([\d.]+) ([\d.]+) ([\d.]+)"/), z = m && html.match(/width="(\d+)" height="(\d+)"/);
+    if (!z) return html;
+    const [t, r, b, l] = m.slice(1).map((x) => +x / 100), cw = 1 - l - r, hw = z[2] / z[1] / cw, p = (x) => `${(x * 100).toFixed(2)}%`;
+    return html.replace("<img", `<img style="width:${p(1 / cw)};max-width:none;margin:${p(-t * hw)} 0 ${p(-b * hw)} ${p(-l / cw)}"`);
+  }
+  // 几张图拼在一起的配图：每张按自己的合适宽度排，一行放得下就一行，放不下就排成几行，每行差不多宽；字的大小就都一样了
+  function figLay(html, cap) {
+    const t = document.createElement("template"); t.innerHTML = html;
+    const root = t.content.firstElementChild, kids = root ? [...root.children] : [], med = (e) => (e.matches("img, svg") ? [e] : [...e.querySelectorAll("img, svg")].filter((x) => !x.parentElement.closest("svg")));
+    if (kids.length < 2 || kids.some((e) => med(e).length !== 1 || e.textContent.replace(/\s+/g, "").length > (med(e)[0].matches("svg") ? 400 : 60) || e.querySelector("table") || figRatio(med(e)[0].outerHTML) > 6)) return null;   // 有表格、长段文字或时间轴的，位置有讲究，照原样
+    const G = 1.4, W = kids.map((e) => { const m = med(e)[0], k = Number(m.dataset.fk) || 16 * Math.sqrt((Number(m.getAttribute("width")) || 3) / (Number(m.getAttribute("height")) || 2)); return Math.min(cap, k * (m.dataset.nt ? 0.8 : 0.92)); });
+    let best = null;                                               // 分成几行：先试一行，超宽再加一行；同样行数取最宽的一行最窄的分法
+    for (let r = 1; r <= kids.length && !best; r++) {
+      const cut = (i, left) => { if (left === 1) { const w = W.slice(i).reduce((a, b) => a + b + G, -G); return { w, n: [W.length - i] }; } let b = null; for (let j = i + 1; j <= W.length - left + 1; j++) { const w = W.slice(i, j).reduce((x, y) => x + y + G, -G), z = cut(j, left - 1), m = Math.max(w, z.w); if (!b || m < b.w) b = { w: m, n: [j - i, ...z.n] }; } return b; };
+      const c = cut(0, r); if (c.w <= cap || r === kids.length) best = c;
+    }
+    const cols = best.n.flatMap((n) => Array(n).fill(n));
+    root.removeAttribute("style"); root.className = "x-lay";
+    kids.forEach((e, i) => {
+      const m = med(e)[0], k = W[i].toFixed(1);
+      [e, m, ...e.querySelectorAll("div, figure")].forEach((x) => { if (x.contains(m)) ["flex", "width", "min-width", "max-width", "max-height", "height", "margin", "display", "grid-column"].forEach((p) => x.style.removeProperty(p)); });
+      let box = e; if (e === m) { box = document.createElement("div"); e.replaceWith(box); box.append(e); }
+      box.classList.add("x-lay-i"); box.style.setProperty("--k", k); box.style.setProperty("--c", cols[i]); if (W[i] > 12) box.classList.add("is-one");
+    });
+    return { html: root.outerHTML, k: Math.min(cap, best.w + 0.4) };
+  }
+  function renderFigure(id, title, kind, cls) {
+    let html = getIllustrationSVG(id);
     if (!html) return "";
-    const r = figRatio(html);
-    // 横长图放在题干下面占满宽度；方图、竖图放在题干右侧，和纸质试卷一致
-    const wide = kind === "answer" || kind === "section" || !r || r >= 1.75;
-    const w = figWidth(html, kind === "section" ? 760 : wide ? (r > 3 ? 760 : 600) : r < 0.8 ? 220 : 280);
-    return `<figure class="x-fig ${wide ? "is-wide" : `is-side ${w >= 280 ? "is-big" : ""}`}" style="--fw:${w}px" data-zoom-svg="${escapeHTML(id)}" data-zoom-title="${escapeHTML(title)}"><div class="x-fig-in">${html}</div><button type="button" class="x-fig-z" aria-label="放大查看配图">${ICO.zoom}</button></figure>`;
+    const cap = kind === "section" ? 56 : kind === "answer" ? 40 : 50, lay = figMulti(html) ? figLay(html, cap) : null;
+    const k = Math.round((lay ? lay.k : figK(html, cap)) * 10) / 10; if (lay) html = lay.html;
+    return `<figure class="x-fig${k > 21 ? " is-lg" : ""}${cls ? " " + cls : ""}" style="--k:${k}" data-k="${k}" data-zoom-svg="${escapeHTML(id)}" data-zoom-title="${escapeHTML(title)}"><div class="x-fig-in${lay || /^\s*<(?:img|svg)/.test(html) ? "" : " is-doc"}">${figCrop(html)}</div><button type="button" class="x-fig-z" aria-label="放大查看配图">${ICO.zoom}<span>放大看</span></button></figure>`;
   }
 
   // 选项排成 4 / 2 / 1 列：按最长选项的显示宽度决定，绝不出现 3+1 的孤行
@@ -1824,11 +1848,6 @@
     const opts = Array.isArray(q.options) ? q.options : [];
     const disabled = engineState.submitted ? " disabled" : "";
 
-    if (q.mode === "draw" || res.self) {
-      return onlyDraw(q)
-        ? '<p class="x-hint">在草稿纸上作图，查看解析后点击下方 绿圈 ✓ 或 红圈 ✕ 自主批改。</p>'
-        : `<textarea class="x-area" rows="2" data-fill-q="${escapeHTML(key)}" placeholder="${/语文|英语/.test(subjectNow()) ? "把答案写在这里，会自动保存" : "在草稿纸上写出过程，也可以把关键步骤或结果记在这里（点下方 ✓ / ✕ 自主批改）"}"${disabled}>${escapeHTML(userVal)}</textarea>`;
-    }
     if (sec.type === "gap75") {
       const letters = (opts.length ? opts : ["A", "B", "C", "D", "E", "F", "G"]).map(getOptionLetter);
       const ans = getOptionLetter(q.answer);
@@ -1849,16 +1868,24 @@
     const optCaps = showPicCap ? opts.map((o) => { const b = String(getOptionBody(o) || "").trim(); return b && !GEN_OPT_CAP.test(b) ? b : ""; }) : [];
     const hasLongCap = optCaps.some((b) => b.replace(/<[^>]+>/g, "").length > 10);
     const cols = optVis ? (opts.length === 4 ? (hasLongCap ? 2 : 4) : opts.length) : optCols(opts);
-    const fit = !optVis && (opts.length === 4 || opts.length === 2) ? `fit n${opts.length} w${String(optSize(opts)).replace(".", "_")}` : `c${cols}`;
+    // 图片选项：几张图用同一个比例，按最宽的一张分档，四个一行放得下就一行，放不下就两个一行
+    const picK = {};
+    if (optVis) {
+      const L = opts.map(getOptionLetter).filter((l) => optVis[l] && getIllustrationSVG(optVis[l])).map((l) => { const h = getIllustrationSVG(optVis[l]), m = h.match(/<img[^>]*?width="(\d+)"/); return { l, k: figK(h, 26), w: m && !figMulti(h) ? +m[1] * (1 - ((h.match(/data-cr="[\d.]+ ([\d.]+) [\d.]+ ([\d.]+)"/) || []).slice(1).reduce((n, x) => n + +x, 0) / 100)) : 0 }; });
+      const s = L.filter((x) => x.w).map((x) => x.k / x.w).sort((a, b) => a - b)[Math.floor(L.length / 2)] || 0;
+      L.forEach((x) => { picK[x.l] = Math.round(Math.min(26, Math.max(6, x.w && s ? s * x.w : x.k)) * 10) / 10; });
+    }
+    const pk = Math.max(0, ...Object.values(picK)), pic4 = optVis && (opts.length === 4 || opts.length === 2);
+    const fit = pic4 ? `pf n${opts.length} p${[8, 11, 14, 18, 22].find((x) => pk <= x) || 26}` : !optVis && (opts.length === 4 || opts.length === 2) ? `fit n${opts.length} w${String(optSize(opts)).replace(".", "_")}` : `c${cols}`;
     return `
       ${multi ? `<p class="x-rule">多选题：至少选两项，全对满分，漏选得部分分，错选不得分</p>` : ""}
       <div class="x-opts ${fit} ${optVis ? "is-pic" : ""}" ${multi ? 'role="group"' : 'role="radiogroup"'}>${opts.map((o, idx) => {
         const l = getOptionLetter(o), on = picked.has(l), ok = right.has(l);
         const st = graded ? (ok ? (on || !multi ? "ok" : "miss") : on ? "bad" : "") : "";
-        const pic = optVis && optVis[l] ? getIllustrationSVG(optVis[l]) : "";
+        const pic = optVis && optVis[l] ? figCrop(getIllustrationSVG(optVis[l])) : "";
         const cap = showPicCap ? optCaps[idx] : "";
         return `<button type="button" ${multi ? "" : 'role="radio"'} aria-${multi ? "pressed" : "checked"}="${on}" class="x-opt ${on ? "on" : ""} ${st}" ${multi ? `data-toggle-multi-q="${escapeHTML(key)}"` : `data-choose-q="${escapeHTML(key)}"`} data-choose-val="${escapeHTML(l)}"${disabled}>
-          <span class="x-dot ${multi ? "sq" : ""}">${st === "ok" || st === "miss" ? ICO.check : st === "bad" ? ICO.cross : escapeHTML(l)}</span><span class="x-opt-t">${st ? `<i class="x-opt-l">${escapeHTML(l)}.</i> ` : ""}${pic ? `<span class="x-opt-pic">${pic}</span>${cap ? `<span class="x-opt-cap">${renderRichText(cap)}</span>` : ""}` : renderRichText(getOptionBody(o))}${st === "miss" ? '<em class="x-miss">漏选</em>' : ""}${renderOptionZh(optZh, l)}</span></button>`;
+          <span class="x-dot ${multi ? "sq" : ""}">${st === "ok" || st === "miss" ? ICO.check : st === "bad" ? ICO.cross : escapeHTML(l)}</span><span class="x-opt-t">${st ? `<i class="x-opt-l">${escapeHTML(l)}.</i> ` : ""}${pic ? `<span class="x-opt-pic" style="--k:${picK[l] || 12}">${pic}</span>${cap ? `<span class="x-opt-cap">${renderRichText(cap)}</span>` : ""}` : renderRichText(getOptionBody(o))}${st === "miss" ? '<em class="x-miss">漏选</em>' : ""}${renderOptionZh(optZh, l)}</span></button>`;
       }).join("")}</div>`;
   }
 
@@ -1904,7 +1931,7 @@
       </div>`;
   }
 
-  function renderQuestionCardHTML(sec, secIdx, q) {
+  function renderQuestionCardHTML(sec, secIdx, q, inGroup) {
     const key = qKey(sec.id, q.num);
     const userVal = engineState.answers[key] || "";
     const res = evaluateQuestion(sec, q, userVal);
@@ -1936,20 +1963,27 @@
     }
     const visId = getQuestionVisualId(engineState.paper, sec, q);
     const dup = Boolean(visId) && isSplitSec(sec) && commonFigs(sec).some((o) => o.ids.includes(visId));
-    const fig = visId ? renderFigure(visId, `第 ${q.num} 题配图`).replace("x-fig ", dup ? "x-fig is-dup " : "x-fig ") : "";
-    const side = fig.includes("is-side");
-    const stem = (open ? (x) => kStem(q, x) : renderRichText)(fig ? stripPictureSpoiler(q.stem) : q.stem);
+    const secVis = getSectionVisualId(engineState.paper, sec), same = visId && secVis && getIllustrationSVG(secVis) === getIllustrationSVG(visId);   // 大题上面已经有这张图，小题里不再放一遍
+    const fig = visId && !same ? renderFigure(visId, `第 ${q.num} 题配图`, "", dup ? "is-dup" : inGroup ? "is-grp" : "") : "";
+    const write = q.mode === "draw" || res.self || q._subj;      // 写在纸上、自己判对错的题：不放作答框，把地方留给题目和图
+    const raw = fig ? stripPictureSpoiler(q.stem) : q.stem;
+    // 没有图的长题自己占一行时，左边条件、右边小问，一行字不会太长
+    const cut = write && !open && !fig && !inGroup ? String(raw || "").search(/\n\s*[（(]\s*[1１]\s*[）)]/) : -1;
+    const stem = cut > 40 ? `<div class="x-st2"><div>${renderRichText(raw.slice(0, cut))}</div><div>${renderRichText(raw.slice(cut + 1))}</div></div>` : (open ? (x) => kStem(q, x) : renderRichText)(raw);
     const zh = open && q.stemZh ? `<div class="q-stem-zh">${renderRichText(q.stemZh)}</div>` : "";
     const src = q.from ? `<button type="button" class="x-from" data-goto-src="${escapeHTML(`${q.from.paperId}::${q.from.secId}::${q.from.num}`)}">${escapeHTML(q.from.title)} · 第 ${escapeHTML(String(q.from.num))} 题</button>` : "";
     const judgeGrp = `<div class="x-judge-grp" role="group" aria-label="自主批改与收藏">
       ${hideAna ? "" : `<button type="button" class="x-jbtn is-ok-btn ${isOkOn ? "on" : ""}" data-judge-ok="${escapeHTML(key)}" aria-pressed="${isOkOn}" aria-label="标记第 ${escapeHTML(String(q.num))} 题做对了" title="${isOkOn ? "取消做对标记" : "标记为做对了"}">${ICO.judgeOk}</button><button type="button" class="x-jbtn is-bad-btn ${isBadOn ? "on" : ""}" data-judge-bad="${escapeHTML(key)}" aria-pressed="${isBadOn}" aria-label="标记第 ${escapeHTML(String(q.num))} 题做错了并收入错题本" title="${isBadOn ? "取消错题标记并移出错题本" : "标记为错题并收入错题本"}">${ICO.judgeBad}</button>`}
       <button type="button" class="x-jbtn is-fav-btn ${isFavQ ? "on" : ""}" data-fav-q="${escapeHTML(key)}" aria-pressed="${isFavQ}" aria-label="${isFavQ ? "取消收藏第" : "收藏第"} ${escapeHTML(String(q.num))} 题" title="${isFavQ ? "取消收藏本题" : "收藏本题到收藏题库"}">${ICO.star}<span class="x-jbtn-t">${isFavQ ? "已收藏" : "收藏"}</span></button>
     </div>`;
-    const ctrl = renderControl(sec, q, key, userVal, res, open), ana = open ? renderAnswerPanel(sec, q, key, res) : "";
-    // 宽屏排法：要写过程的题“左题右答”；解析长的题展开后“左题右解”；只有一行答案的留在原来的半栏里
-    const write = ctrl.startsWith("<textarea"), long = Boolean(ana) && (/<(?:svg|img|table)\b/.test(ana) || ana.replace(/<[^>]+>|\s+/g, "").length > 90);
-    const foot = `<div class="x-q-f">
+    const ctrl = write ? "" : renderControl(sec, q, key, userVal, res, open), ana = open ? renderAnswerPanel(sec, q, key, res) : "";
+    // 选项（或填空框）至少要多宽才能和图并排，放不下时图排在上面；单位是字宽，按最长的选项算
+    const need = ctrl.includes("is-pic") ? 99 : ({ 2.5: 11, 4: 14, 6: 14, 8.5: 14, 12: 17, 16: 21, 20: 25, 99: 30 })[(ctrl.match(/ w([\d_]+)/) || ["", "4"])[1].replace("_", ".")] || 16;
+    // 宽屏排法：解析长的题展开后“左题右解”；只有一行答案的留在原来的半栏里
+    const long = Boolean(ana) && (/<(?:svg|img|table)\b/.test(ana) || ana.replace(/<[^>]+>|\s+/g, "").length > 90);
+    const foot = `<div class="x-q-f ${write ? "is-bar" : ""}">
             ${hideAna ? "" : `<button type="button" class="x-link ${open ? "on" : ""}" data-toggle-q-ana="${escapeHTML(key)}" aria-expanded="${open}">${open ? `收起${listenOnly ? "答案" : "解析"}` : `查看${listenOnly ? "答案" : "解析"}`}${ICO.chev}</button>`}
+            ${write ? `<span class="x-tip">${hideAna ? "写在纸上，交卷后自己判" : open ? "对照解析，自己判" : "写在纸上，对照解析自己判"}</span>` : ""}
             ${judgeGrp}
             <button type="button" class="x-link is-q ${flagged ? "flag" : ""}" data-flag-q="${escapeHTML(key)}" aria-pressed="${flagged}">${ICO.flag}${flagged ? "已标记" : "标记"}</button>
             ${src}${badge}
@@ -1959,15 +1993,29 @@
         <div class="x-q-n">${escapeHTML(q.num).replace(/^(\d+)\s*([(（].+)$/, "$1<small>$2</small>")}</div>
         <div class="x-q-b">
           <div class="x-q-l">
-            <div class="${side ? "x-side" : ""}">
+            <div class="x-side">
               <div class="x-stem">${stem}${zh}</div>${fig}
-              ${write ? "" : `<div class="x-side-m">${ctrl}</div>`}
+              ${write ? "" : `<div class="x-side-m" style="--need:${need}">${ctrl}</div>`}
             </div>
-            ${write ? "" : foot}
+            ${foot}
           </div>
-          <div class="x-q-r">${write ? `<div class="x-side-m">${ctrl}</div>${foot}` : ""}${ana}</div>
+          <div class="x-q-r">${ana}</div>
         </div>
       </article>`;
+  }
+
+  // 一道大题拆成几个小问、只有一张图的（如 23(1)、23(2)①）：几个小问排在左边，图停在右边，做哪一问都看得见
+  const qBase = (q) => (String(q.num).match(/^\s*(\d+)\s*[(（.．]/) || [])[1] || "";
+  function questionGroups(sec) {
+    const out = [];
+    (sec.questions || []).forEach((q) => { const b = qBase(q), g = out[out.length - 1]; if (b && g && g.b === b) g.qs.push(q); else out.push({ b, qs: [q] }); });
+    out.forEach((g) => {
+      if (g.qs.length < 2) return;
+      const figs = new Map();
+      g.qs.forEach((q) => { const id = getQuestionVisualId(engineState.paper, sec, q), h = id && getIllustrationSVG(id); if (h && !figs.has(h)) figs.set(h, id); });
+      if (figs.size === 1) g.fig = [...figs.values()][0];
+    });
+    return out;
   }
 
   // ==================== 本大题讲义（只展示专门编写的讲义；由逐题考点汇总出来的不再重复显示） ====================
@@ -2165,10 +2213,7 @@
   }
   const isCnGuide = (sec) => Boolean(sec.essay && sec.writingGuide && sec.writingGuide.ideas);
 
-  const essayCount = (t) => (subjectNow() === "语文" ? `${String(t || "").replace(/\s+/g, "").length} 字` : `${countEnglishWords(t)} 词`);
-
   function renderWritingBodyHTML(sec, secIdx) {
-    const essayText = engineState.essays[sec.id] || "";
     const cn = subjectNow() === "语文";
     const hasModel = Boolean(String(sec.modelEssay || "").trim() || sec.writingGuide);
     const show = !locked() && hasModel && (engineState.submitted || engineState.showAllHandouts || engineState.openEssaySections.has(sec.id));
@@ -2185,11 +2230,9 @@
           </div>
           ${isCnGuide(sec) ? renderCnGuideHTML(sec) : renderWritingGuideHTML(sec)}`;
     }
-    return { model: model ? `<div class="writing-workspace x-wr-m">${model}</div>` : "", write: `
-      <div class="writing-workspace">
-        <textarea class="x-area writing-textarea" rows="10" data-essay-sec="${escapeHTML(sec.id)}" aria-label="作文答题区" placeholder="在这里写作文，会自动保存草稿"${engineState.submitted ? "" : ""}>${escapeHTML(essayText)}</textarea>
-        <div class="writing-actions"><span class="writing-word-count" id="wc_${escapeHTML(sec.id)}">${essayCount(essayText)}</span>${hasModel && !locked() && !engineState.submitted && !engineState.showAllHandouts ? `<button type="button" class="btn" data-toggle-essay="${escapeHTML(sec.id)}">${show ? "收起范文" : sec.writingGuide ? "看范文和写作思路" : "看参考范文"}</button>` : ""}</div>
-      </div>` };
+    const canShow = hasModel && !locked() && !engineState.submitted && !engineState.showAllHandouts;
+    const tip = locked() ? "写在作文纸上，交卷后对照范文" : hasModel ? "写在作文纸上，写完对照范文自己改" : "写在作文纸上";
+    return { model: model ? `<div class="writing-workspace x-wr-m">${model}</div>` : "", write: `<div class="writing-workspace"><div class="x-q-f is-bar">${canShow ? `<button type="button" class="x-link ${show ? "on" : ""}" data-toggle-essay="${escapeHTML(sec.id)}" aria-expanded="${show}">${show ? "收起范文" : sec.writingGuide ? "看范文和写作思路" : "看参考范文"}${ICO.chev}</button>` : ""}<span class="x-tip">${tip}</span></div></div>` };
   }
 
   // 大题标题里“（本题共10小题，每小题4分……）”拆成副标题，标题只留“一、选择题”
@@ -2214,7 +2257,7 @@
 
   function secProgress(sec) {
     const qs = sec.questions || [];
-    if (sec.type === "writing") return (engineState.essays[sec.id] || "").trim() ? "已写草稿" : "";
+    if (sec.type === "writing") return "";
     let a = 0, c = 0;
     qs.forEach((q) => { const r = evaluateQuestion(sec, q, engineState.answers[qKey(sec.id, q.num)]); if (r.answered) a++; if (r.correct) c++; });
     return isSectionGraded(sec.id) ? `答对 ${c}/${qs.length}` : `${a}/${qs.length}`;
@@ -2252,7 +2295,12 @@
       if (engineState.submitted && engineState.wrongOnly) return "";
       wr = renderWritingBodyHTML(sec, secIdx);
     } else {
-      const cards = qs.map((q) => renderQuestionCardHTML(sec, secIdx, q)).filter(Boolean);
+      const split0 = isSplitSec(sec);
+      const cards = (split0 ? qs.map((q) => ({ qs: [q] })) : questionGroups(sec)).map((g) => {
+        const L = g.qs.map((q) => renderQuestionCardHTML(sec, secIdx, q, Boolean(g.fig))).filter(Boolean);
+        if (!g.fig || !L.length) return L.join("");
+        return `<div class="x-grp"><div class="x-grp-l">${L.join("")}</div><div class="x-grp-r">${renderFigure(g.fig, `第 ${g.b} 题配图`)}</div></div>`;
+      }).filter(Boolean);
       if (engineState.submitted && engineState.wrongOnly && !cards.length) return "";
       body = `<div class="exam-questions-list">${cards.join("")}</div>`;
     }
@@ -2261,6 +2309,9 @@
     const passage = `<div data-passage="${escapeHTML(sec.id)}">${renderPassageHTML(sec, secIdx)}</div>`;
     const split = Boolean((sec.passage || (secFig && qs.length > 1)) && sec.type !== "writing" && qs.length) && engineState.prefs.splitView;
     const host = !split && !wr && engineState.prefs.splitView ? sharedHost(sec) : null, hi = host ? engineState.paper.sections.indexOf(host) : -1, hv = host && getSectionVisualId(engineState.paper, host);
+    // 左栏里最宽的图有几个字宽：图大时左栏自动宽一点；右边小题自己也有大图的，两边一样宽
+    const cf = isSplitSec(sec) ? commonFigs(sec).flatMap((o) => o.ids) : [], ownBig = qs.some((q) => { const id = getQuestionVisualId(engineState.paper, sec, q), h = id && !cf.includes(id) && getIllustrationSVG(id); return h && figK(h, 50) > 24; });
+    const leftK = ownBig ? 0 : Math.max(0, ...[secFig, ...(isSplitSec(sec) ? commonFigs(sec).map((o) => renderFigure(o.ids[0], "", "section")) : [])].map((h) => Number((h.match(/data-k="([\d.]+)"/) || [0, 0])[1])));
     const hostHTML = host ? `<div class="exam-split-left"><p class="x-share">和上面“${escapeHTML(typo(getShortSectionTitle(host.plainTitle || host.title)))}”用的是同一篇</p>${hv ? renderFigure(hv, `${getShortSectionTitle(host.plainTitle || host.title)} · 配图`, "section") : ""}<div data-passage="${escapeHTML(host.id)}">${renderPassageHTML(host, hi)}</div>${secFig}</div>` : "";
     const t = splitSecTitle(sec);
     const idx = engineState.paper.sections.indexOf(sec), prev = engineState.paper.sections[idx - 1], next = engineState.paper.sections[idx + 1];
@@ -2272,7 +2323,7 @@
           <div class="x-sec-r"><span data-sec-prog="${escapeHTML(sec.id)}">${secProgress(sec)}</span>${sec.type !== "writing" && secHasAuto(sec) && !engineState.submitted && !engineState.mock ? `<button type="button" class="btn btn-sm" data-check-sec="${escapeHTML(sec.id)}">${graded ? "继续作答" : "核对本大题"}</button>` : ""}</div>
         </header>
         ${renderListeningPlayerHTML(sec)}
-        ${split || host ? `<div class="exam-split-grid">${host ? hostHTML : `<div class="exam-split-left">${secFig}${passage}${isSplitSec(sec) ? commonFigs(sec).map((o) => renderFigure(o.ids[0], `第 ${o.nums[0]}～${o.nums[o.nums.length - 1]} 题配图`, "section").replace("x-fig ", "x-fig is-common ")).join("") : ""}${renderOptionBank(sec)}</div>`}<div class="exam-split-resizer" data-split-resizer="1" role="separator" aria-orientation="vertical" aria-label="拖动调节左右宽度"><span class="split-resizer-tip"></span></div><div class="exam-split-right">${body}</div></div>` : wr ? `<div class="x-wr ${secFig || sec.passage ? "has-l" : ""}"><div class="x-wr-l">${secFig}${passage}</div>${wr.write}</div>${wr.model}` : `${secFig}${passage}${renderOptionBank(sec)}${body}`}
+        ${split || host ? `<div class="exam-split-grid" style="--sf:${leftK}">${host ? hostHTML : `<div class="exam-split-left">${secFig}${passage}${isSplitSec(sec) ? commonFigs(sec).map((o) => renderFigure(o.ids[0], `第 ${o.nums[0]}～${o.nums[o.nums.length - 1]} 题配图`, "section", "is-common")).join("") : ""}${renderOptionBank(sec)}</div>`}<div class="exam-split-resizer" data-split-resizer="1" role="separator" aria-orientation="vertical" aria-label="拖动调节左右宽度"><span class="split-resizer-tip"></span></div><div class="exam-split-right">${body}</div></div>` : wr ? `<div class="x-wr"><div class="x-wr-l">${passage}${secFig}</div>${wr.write}</div>${wr.model}` : `${secFig}${passage}${renderOptionBank(sec)}${body}`}
         ${renderSectionHandoutHTML(sec)}
         ${single ? `<nav class="x-secnav">${prev ? `<button type="button" class="btn" data-sec-tab="${escapeHTML(prev.id)}">上一题型</button>` : "<span></span>"}${next ? `<button type="button" class="btn btn-primary" data-sec-tab="${escapeHTML(next.id)}">下一题型：${escapeHTML(getShortSectionTitle(next.plainTitle || next.title))}</button>` : `<button type="button" class="btn btn-primary" data-sec-tab="all">回到全卷</button>`}</nav>` : ""}
       </section>`;
@@ -2283,7 +2334,7 @@
     const sub = { 1: "①", 2: "②", 3: "③", 4: "④", 5: "⑤", 6: "⑥", 7: "⑦", 8: "⑧", 9: "⑨", 10: "⑩" };
     const groups = paper.sections.map((sec) => {
       const name = escapeHTML(getShortSectionTitle(sec.plainTitle || sec.title));
-      if (sec.type === "writing") return `<div class="x-sg"><h4>${name}</h4><button type="button" class="x-sg-w ${(engineState.essays[sec.id] || "").trim() ? "on" : ""}" data-sheet-sec="${escapeHTML(sec.id)}">${(engineState.essays[sec.id] || "").trim() ? "已写草稿" : "去写作"}</button></div>`;
+      if (sec.type === "writing") return `<div class="x-sg"><h4>${name}</h4><button type="button" class="x-sg-w" data-sheet-sec="${escapeHTML(sec.id)}">看作文题</button></div>`;
       const graded = isSectionGraded(sec.id);
       return `<div class="x-sg"><h4>${name}</h4><div class="x-sg-n ${(sec.questions || []).some((q) => /[(（]/.test(q.num) || String(q.num).length > 3) ? "is-wide" : ""}">${(sec.questions || []).map((q) => {
         const key = qKey(sec.id, q.num), r = evaluateQuestion(sec, q, engineState.answers[key]);
@@ -2345,14 +2396,14 @@
     const dur = Number(paper.duration || paper.timeLimit) || Number((String(paper.examTime || "").match(/(\d+)\s*分钟/) || [])[1]) || 0;
     const used = Math.max(1, Math.round(engineState.elapsedSec / 60));
     const canDrill = (t) => !["听力", "作文"].includes(t);
-    if (!stats.gradable) return `<section class="x-report"><h2>已交卷，作答已保存</h2><p class="x-rep-s">${self ? `本卷的 ${self} 道题可对照解析，点击每题下方的绿圈 ✓ 或红圈 ✕ 自主批改（点红圈 ✕ 才会收入错题本）。` : "这套试卷的参考答案还没有补录，暂时不能批改。"}</p><div class="x-rep-a"><button type="button" class="btn btn-primary" data-toggle-all-ana="1">展开全部答案</button><button type="button" class="btn" data-exam-retry="1">清空重做</button></div></section>`;
+    if (!stats.gradable) return `<section class="x-report"><h2>已交卷，作答已保存</h2><p class="x-rep-s">${self ? `本卷的 ${self} 道题写在纸上，请对照解析，点每题下方的绿圈 ✓ 或红圈 ✕ 自己判（点红圈 ✕ 才会收入错题本）。` : "这套试卷的参考答案还没有补录，暂时不能批改。"}</p><div class="x-rep-a"><button type="button" class="btn btn-primary" data-toggle-all-ana="1">展开全部答案</button><button type="button" class="btn" data-exam-retry="1">清空重做</button></div></section>`;
     return `
       <section class="x-report">
         <div class="x-rep-top">
           <div class="x-ring" style="--p:${stats.accuracy}"><b>${stats.accuracy}<small>%</small></b><span>正确率</span></div>
           <div class="x-rep-t">
             <h2>${wrong ? `答对 ${stats.correct} 题${wrong - blank > 0 ? `，答错 ${wrong - blank} 题` : ""}` : self ? "交卷完成" : "全部答对"}</h2>
-            <p class="x-rep-s">用时 ${used} 分钟${dur ? `（考试时间 ${dur} 分钟）` : ""}${blank > 0 ? `，${blank} 题没有在线作答` : ""}${self ? `，还有 ${self} 道解答题可对照解析自主批改` : ""}。交卷不会自动塞入错题本，需要收录的题请点击每题下方的红圈 ✕，好题可点小星星收藏。</p>
+            <p class="x-rep-s">用时 ${used} 分钟${dur ? `（考试时间 ${dur} 分钟）` : ""}${blank > 0 ? `，${blank} 题没有在线作答` : ""}${self ? `，还有 ${self} 道写在纸上的题，请对照解析自己判` : ""}。交卷不会自动塞入错题本，需要收录的题请点击每题下方的红圈 ✕，好题可点小星星收藏。</p>
             <div class="x-rep-a">${wrong ? `<button type="button" class="btn btn-primary" data-wrong-only="1">${engineState.wrongOnly ? "查看全卷" : "只看错题"}</button>${paper.virtual ? "" : '<button type="button" class="btn" data-dl-wrong="1">下载错题 Word</button>'}` : ""}<button type="button" class="btn" data-export-poster="1">生成成绩战报图</button><button type="button" class="btn" data-exam-retry="1">清空重做</button></div>
           </div>
         </div>
@@ -2374,7 +2425,8 @@
     root.dataset.sheet = engineState.prefs.sheetCollapsed ? "collapsed" : "open";
     root.dataset.width = engineState.prefs.pageWidth === "mid" ? "mid" : "full";
     root.style.setProperty("--fs", fsValue());
-    root.style.setProperty("--exam-split-left", `${Math.min(66, Math.max(34, Number(engineState.prefs.splitRatio) || 50))}%`);
+    const sr = Number(engineState.prefs.splitRatio) || 50;       // 没拖动过就不写死，左边的图大时左栏自动宽一点
+    if (sr === 50) root.style.removeProperty("--exam-split-left"); else root.style.setProperty("--exam-split-left", `${Math.min(66, Math.max(34, sr))}%`);
     root.classList.toggle("hide-gram", engineState.prefs.showGrammar === false);
     root.classList.toggle("is-mock", Boolean(engineState.mock && !engineState.submitted));
     document.documentElement.dataset.theme = engineState.prefs.theme || "light";
@@ -2467,26 +2519,48 @@
     const now = id && document.getElementById(id);
     if (now) { const d = now.getBoundingClientRect().top - top; if (Math.abs(d) > 1) window.scrollBy({ top: d, behavior: "instant" }); }
   }
-  // 宽屏一行两题时，哪些题自己占一行：两题一组固定不变；组里有一题展开了解析，或者最后剩一题，就改成“左题右答”占满一行，不留空格子
+  // 宽屏一行两题时，哪些题自己占一行：两题一组固定不变；组里有一题展开了解析，或者最后剩一题，就占满一行，不留空格子。
+  // 图大、半栏里放不开的题（is-fig）：占满一行，左边题干、选项、解析，右边是图，往下看解析时图一直在旁边。
+  // 每次都先全部还原成一行两题再量高度，所以同样的内容、同样的宽度，结果一定一样，不会来回跳。
   function flowRows(card) {
     const list = card && card.querySelector(":scope > .exam-questions-list"); if (!list) return;
-    const wide = card.clientWidth >= 1078, run = [];
+    const wide = card.clientWidth >= 1078, half = card.clientWidth / 2 - 96, cards = [...list.children].filter((c) => c.classList.contains("x-q"));
+    const has = (c, k) => c.classList.contains(k), isW = (c) => has(c, "is-write"), y = window.scrollY, act = document.activeElement;
     const setRow = (c, on) => {
-      if (c.classList.contains("is-row") === on) return;
+      if (has(c, "is-row") === on) return;
       c.classList.toggle("is-row", on);
+      if (isW(c) || has(c, "is-fig")) return;
       const l = c.querySelector(".x-q-l"), rt = c.querySelector(".x-q-r"), m = c.querySelector(".x-side-m"), f = c.querySelector(".x-q-f");
       on ? rt.prepend(m, f) : (l.firstElementChild.append(m), l.append(f));
     };
-    // 一长一短并排会空出一大块（差 300 像素以上）：两题都改成左题右答；60 像素的余地防止来回跳
-    const size = (c) => { const h = (s) => { const e = c.querySelector(s); return e ? e.offsetHeight : 0; }, g = c.querySelector(".x-side > .x-fig, .x-q-l > .x-fig"), q = h(".x-stem"), m = h(".x-side-m") + 44, p = g ? g.offsetHeight + 12 : 0; return { cell: q + (g && g.classList.contains("is-side") ? Math.max(p, m) : p + m), row: Math.max(q + p, m) + 50 }; };
-    const uneven = (a, b) => { const x = size(a), y = size(b), k = a.classList.contains("is-row") ? 60 : 0; return Math.abs(x.cell - y.cell) > 300 - k && x.row + y.row < Math.max(x.cell, y.cell) + 130 + k; };
-    const flush = () => { for (let i = 0; i < run.length; i += 2) { const a = run[i], b = run[i + 1], op = (x) => x.classList.contains("is-open"), un = wide && b && !op(a) && !op(b) && uneven(a, b); setRow(a, wide && !op(a) && (!b || op(b) || un)); if (b) setRow(b, wide && !op(b) && (op(a) || un)); } run.length = 0; };
-    [...list.children].forEach((c) => (c.classList.contains("is-write") ? flush() : run.push(c)));
+    cards.forEach((c) => { setRow(c, false); c.classList.remove("is-fig"); });
+    if (!wide) return;
+    const h = (c, q) => { const e = c.querySelector(q); return e ? e.offsetHeight : 0; }, R = new Map(), row = new Set();
+    cards.forEach((c) => {
+      const g = c.querySelector(".x-side > .x-fig:not(.is-grp)"), fs = parseFloat(getComputedStyle(c.querySelector(".x-stem")).fontSize) || 17;
+      R.set(c, { cell: h(c, ".x-q-l"), row: Math.max(h(c, ".x-stem") + (g ? g.offsetHeight + 12 : 0), h(c, ".x-side-m") + 44), big: Boolean(g && Number(g.dataset.k) * fs + (isW(c) ? 28 + 21 * fs : 0) > half * (isW(c) ? 1 : 1.04)) });
+    });
+    cards.filter(isW).forEach((c) => c.classList.add("is-row")); cards.filter(isW).forEach((c) => { R.get(c).row = h(c, ".x-q-l"); }); cards.filter(isW).forEach((c) => c.classList.remove("is-row"));
+    cards.forEach((c) => c.classList.toggle("is-fig", R.get(c).big));
+    // 一长一短并排会空出一大块（差 300 像素以上）：两题都占满一行
+    const uneven = (a, b) => { const p = R.get(a), q = R.get(b); return Math.abs(p.cell - q.cell) > 300 && p.row + q.row < Math.max(p.cell, q.cell) + 190; };
+    const run = [], op = (c) => has(c, "is-open");
+    const flush = () => { for (let i = 0; i < run.length; i += 2) { const a = run[i], b = run[i + 1], un = b && !op(a) && !op(b) && uneven(a, b); if (!op(a) && (!b || op(b) || un)) row.add(a); if (b && !op(b) && (op(a) || un)) row.add(b); } run.length = 0; };
+    const base = (c) => { const n = c.querySelector(".x-q-n"); return n && n.querySelector("small") ? n.firstChild.textContent.trim() : ""; };
+    let last = "";
+    [...list.children].forEach((c) => {
+      if (!R.has(c)) { flush(); last = ""; return; }                                          // 题组：自己占一行
+      const b = base(c); if (b && b !== last) flush(); last = b;                              // 一道大题的几个小问从新的一行开始
+      if (R.get(c).big) { flush(); if (!op(c)) row.add(c); } else run.push(c);
+    });
     flush();
+    row.forEach((c) => setRow(c, true));
+    if (act && act !== document.activeElement && card.contains(act)) act.focus({ preventScroll: true });
+    if (window.scrollY !== y) window.scrollTo({ top: y, behavior: "instant" });
   }
   const cardRO = window.ResizeObserver ? new ResizeObserver((es) => es.forEach((e) => flowRows(e.target))) : null;
   const leftRO = window.ResizeObserver ? new ResizeObserver((es) => es.forEach((e) => { const n = e.target, h = `${Math.ceil(n.offsetHeight)}px`; n.style.setProperty("--lh", h); if (n.classList.contains("x-q-l")) n.closest(".x-q").style.setProperty("--ql", h); })) : null;
-  const watchLeft = (box) => { if (!leftRO || !box) return; (box.matches(".exam-section-card") ? [box] : box.closest(".exam-section-card") ? [box.closest(".exam-section-card")] : [...box.querySelectorAll(".exam-section-card")]).forEach((c) => { flowRows(c); cardRO.observe(c); }); box.querySelectorAll(".x-q:is(.is-open, .is-write, .is-row) :is(.x-q-l, .x-q-r), .model-essay-card, .x-wr-l").forEach((n) => leftRO.observe(n)); };
+  const watchLeft = (box) => { if (!leftRO || !box) return; (box.matches(".exam-section-card") ? [box] : box.closest(".exam-section-card") ? [box.closest(".exam-section-card")] : [...box.querySelectorAll(".exam-section-card")]).forEach((c) => { flowRows(c); cardRO.observe(c); }); box.querySelectorAll(".x-q:is(.is-open:not(.is-fig), .is-row:not(.is-write):not(.is-fig)) :is(.x-q-l, .x-q-r), .model-essay-card, .x-wr-l").forEach((n) => leftRO.observe(n)); };
   function firstVisibleCard() {
     return [...document.querySelectorAll("#examWorkspace .x-q")].find((c) => { const r = c.getBoundingClientRect(); return r.bottom > 120 && r.top < window.innerHeight; }) || null;
   }
@@ -2505,7 +2579,7 @@
     const focusIn = node.contains(document.activeElement) ? document.activeElement : null;
     const val = focusIn && (focusIn.dataset.chooseVal || focusIn.dataset.selfV), act = focusIn && Object.keys(focusIn.dataset)[0];
     keepPlace(node, () => {
-      node.outerHTML = renderQuestionCardHTML(hit.sec, hit.i, hit.q);
+      node.outerHTML = renderQuestionCardHTML(hit.sec, hit.i, hit.q, Boolean(node.closest(".x-grp")));
       const now = document.getElementById(`qcard_${key}`); if (now) watchLeft(now.parentElement);
       if (!opt || opt.passage !== false) patchPassage(hit.sec, hit.i);
     });
@@ -2558,7 +2632,8 @@
   async function submitFullPaper(auto) {
     const paper = engineState.paper;
     const before = computePaperStats(paper, engineState.answers);
-    const left = before.total - before.answered;
+    let left = 0;                                             // 写在纸上的题不算“没有作答”
+    paper.sections.forEach((sec) => { if (sec.type !== "writing") (sec.questions || []).forEach((q) => { const r = evaluateQuestion(sec, q, engineState.answers[qKey(sec.id, q.num)]); if (!r.answered && !r.self) left++; }); });
     if (!auto && left > 0) {
       const ok = await UI.confirm({ title: `还有 ${left} 题没有作答`, body: "交卷后会立即核对答案并显示解析。交卷不会自动塞入错题本，需要收录的题请点击每题下方的红圈 ✕。", ok: "交卷批改", cancel: "继续作答" });
       if (!ok) return;
@@ -2812,15 +2887,6 @@
         set._saveT = setTimeout(() => { if (set.paper) { savePaperProgress(); patchChrome(); } }, 350);
         return;
       }
-      const essay = e.target.closest("[data-essay-sec]");
-      if (essay) {
-        const id = essay.dataset.essaySec;
-        set.essays[id] = essay.value;
-        const wc = document.getElementById(`wc_${id}`);
-        if (wc) wc.textContent = essayCount(essay.value);
-        clearTimeout(set._saveT);
-        set._saveT = setTimeout(() => { if (set.paper) savePaperProgress(); }, 350);
-      }
     };
     root.onkeydown = (e) => {
       if (e.key === "Enter" && e.target.matches("input[data-fill-q]") && !e.isComposing) {
@@ -2844,7 +2910,7 @@
       const onUp = () => { handle.classList.remove("is-dragging"); document.body.classList.remove("is-split-resizing"); window.removeEventListener("pointermove", onMove); window.removeEventListener("pointerup", onUp); window.removeEventListener("pointercancel", onUp); set.prefs.splitRatio = ratio; savePrefs(); };
       window.addEventListener("pointermove", onMove); window.addEventListener("pointerup", onUp); window.addEventListener("pointercancel", onUp);
     };
-    root.ondblclick = (e) => { if (e.target.closest("[data-split-resizer]")) { set.prefs.splitRatio = 50; savePrefs(); root.style.setProperty("--exam-split-left", "50%"); } };
+    root.ondblclick = (e) => { if (e.target.closest("[data-split-resizer]")) { set.prefs.splitRatio = 50; savePrefs(); root.style.removeProperty("--exam-split-left"); } };
   }
 
   // ==================== 悬浮演算草稿板 & 战报图导出 ====================
@@ -3012,7 +3078,6 @@
     S.paper = paper;
     S.activeSectionId = "all";
     S.answers = saved && saved.answers ? { ...saved.answers } : {};
-    S.essays = saved && saved.essays ? { ...saved.essays } : {};
     S.selfMarks = saved && saved.selfMarks ? { ...saved.selfMarks } : {};
     S.flags = new Set((saved && saved.flags) || []);
     S.checkedSections = new Set((saved && saved.checkedSections) || []);

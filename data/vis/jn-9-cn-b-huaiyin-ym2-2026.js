@@ -1,1 +1,1 @@
-QCData.vis({"cn9b_hy_ym2_26_q16_mountain":"<img src=\"assets/exams/cn9b-hy-ym2-2026/q16_mountain.png?v=uhd6\" width=\"385\" height=\"236\" alt=\"第16题名著阅读示意图：三座山峰与A（山顶）、B（山腰）、C（山脚/谷底）位置标注图\" loading=\"lazy\" decoding=\"async\">"},{});
+QCData.vis({"cn9b_hy_ym2_26_q16_mountain":"<img data-fk=\"17\" data-cr=\"5.1 3.1 5.1 3.1\" src=\"assets/exams/cn9b-hy-ym2-2026/q16_mountain.png?v=uhd6\" width=\"385\" height=\"236\" alt=\"第16题名著阅读示意图：三座山峰与A（山顶）、B（山腰）、C（山脚/谷底）位置标注图\" loading=\"lazy\" decoding=\"async\">"},{});

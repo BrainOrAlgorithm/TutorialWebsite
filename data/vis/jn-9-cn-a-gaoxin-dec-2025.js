@@ -1,1 +1,1 @@
-QCData.vis({"v-gx9acn25-q5":"<img src=\"assets/papers/jn-9-cn-a-gaoxin-dec-2025/q5.png?v=uhd6\" width=\"1522\" height=\"1734\" alt=\"第5题原卷配图：图表1《人们庆祝传统节日方式》（十年前与十年后比例对比柱状图）与图表2《庆祝传统节日的意义（可多选）》（扇形统计图）\" loading=\"lazy\" decoding=\"async\">"},{});
+QCData.vis({"v-gx9acn25-q5":"<img data-fk=\"25.5\" src=\"assets/papers/jn-9-cn-a-gaoxin-dec-2025/q5.png?v=uhd6\" width=\"1522\" height=\"1734\" alt=\"第5题原卷配图：图表1《人们庆祝传统节日方式》（十年前与十年后比例对比柱状图）与图表2《庆祝传统节日的意义（可多选）》（扇形统计图）\" loading=\"lazy\" decoding=\"async\">"},{});

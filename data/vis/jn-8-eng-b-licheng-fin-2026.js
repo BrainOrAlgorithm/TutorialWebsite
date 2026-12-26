@@ -1,1 +1,1 @@
-QCData.vis({"eng8b_lc_fin_2026_table":"<img src=\"assets/exams/eng8b-lc-fin-2026/weather_table.png?v=uhd6\" width=\"1600\" height=\"920\" alt=\"Weather and Travel in December Xiamen Guangzhou Harbin table\" loading=\"lazy\" decoding=\"async\">"},{});
+QCData.vis({"eng8b_lc_fin_2026_table":"<img data-fk=\"47\" src=\"assets/exams/eng8b-lc-fin-2026/weather_table.png?v=uhd6\" width=\"1600\" height=\"920\" alt=\"Weather and Travel in December Xiamen Guangzhou Harbin table\" loading=\"lazy\" decoding=\"async\">"},{});
