@@ -1,0 +1,84 @@
+{
+"id": "jn-8-eng-b-changqing-fin-2023",
+"clips": [
+{
+"kind": "s",
+"key": "09ad55d2",
+"text": "For example, part of the Himalayan mountains is in the west part of the country. This area has some of the highest mountains in the world.",
+"ps": "fˌɔɹ ɪɡzˈæmpəl , pˈɑɹt ʌv ðə hˌɪməlˈAən mˈWntᵊnz ɪz ɪn ðə wˈɛst pˈɑɹt ʌv ðə kˈʌntɹi . ðˌɪs ˈɛɹiə hæz sˌʌm ʌv ðə hˈIᵻst mˈWntᵊnz ɪn ðə wˈɜɹld .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"For example, part of the Himalayan Mountains is in the west part of the country. This area has some of the highest mountains in the world."
+],
+"said": "f ɜː ɹ ɛ ɡ z æ m p əl p ɑːɹ ɾ ʌ v ð ə h ɪ m ə l eɪ ə n m aʊ n t ə n z ɪ z ɪ n ð ə w ɛ s t p ɑːɹ t ʌ v ð ə k ʌ n t ɹ i ð ɪ s ɛ ɹ i ɐ h æ z s ʌ m ʌ v ð ə h aɪ ɪ s t m aʊ n t ə n z ɪ n ð ə w ɜː l d",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 8.13,
+"peak": -5.1,
+"level": -22.0,
+"head": -70.1,
+"tail": -85.5,
+"floor": -92.6,
+"pause": 0.61,
+"click": 21.7,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "72833796",
+"text": "Some of the cups were expensive and lovely, but some were cheap and not beautiful.",
+"ps": "sˌʌm ʌv ðə kˈʌps wɜɹ ɪkspˈɛnsɪv ænd lˈʌvli , bˌʌt sˌʌm wɜɹ ʧˈip ænd nˌɑt bjˈuTəfəl .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Some of the cups were expensive and lovely, but some were cheap and not beautiful."
+],
+"said": "s ʌ m ʌ v ð ə k ʌ p s w ɜː ɹ ɛ k s p ɛ n s ɪ v æ n d l ʌ v l i b ʌ t s ʌ m w ɜː tʃ iː p æ n d n ɑː t b j uː ɾ ɪ f əl",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 4.64,
+"peak": -6.4,
+"level": -21.9,
+"head": -76.0,
+"tail": -84.3,
+"floor": -85.5,
+"pause": 0.46,
+"click": 21.3,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "0efe35cb",
+"text": "You see a Weibo post about some social problems and the heated discussion pulls you in.",
+"ps": "jˌu sˈi ɐ wˌAbˈɔ pˈOst əbˈWt sˌʌm sˈOʃᵊl pɹˈɑbləmz ænd ðə hˈiTᵻd dəskˈʌʃən pˈʊlz ju ˈɪn .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"You see a Weibo post about some social problems, and the heated discussion pulls you in."
+],
+"said": "j uː s iː ɐ w eɪ b ɑː p oʊ s t ɐ b aʊ t s ʌ m s oʊ ʃ əl p ɹ ɑː b l ə m z æ n d ð ə h iː ɾ ᵻ d d ɪ s k ʌ ʃ ə n p ʊ l z j uː ɪ n",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 5.22,
+"peak": -4.3,
+"level": -22.0,
+"head": -67.2,
+"tail": -86.4,
+"floor": -80.4,
+"pause": 0.25,
+"click": 35.1,
+"blip": 0
+}
+],
+"alt": {}
+}
