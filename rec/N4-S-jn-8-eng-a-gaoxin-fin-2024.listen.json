@@ -1,0 +1,69 @@
+{
+"id": "jn-8-eng-a-gaoxin-fin-2024",
+"clips": [
+{
+"kind": "s",
+"key": "59fad548",
+"text": "Kevin: Sure, I'd love to. When and where shall we meet?",
+"ps": "kˈɛvɪn : ʃˈʊɹ , ˌId lˈʌv tu . wˌɛn ænd wˌɛɹ ʃəl wi mˈit ?",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Kevin, sure, I'd love to. When and where shall we meet?"
+],
+"said": "k ɛ v ə n ʃ ɔːɹ ɹ aɪ d l ʌ v t uː w ɛ n æ n d w ɜː ʃ əl l w iː m iː t",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 3.07,
+"peak": -7.2,
+"level": -22.0,
+"head": -68.8,
+"tail": -83.5,
+"floor": -93.7,
+"pause": 0.33,
+"click": 11.6,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "c57fd3bd",
+"text": "Mother Ella Karin and Father Andi Cahya Saputra welcomed their second child in November.",
+"ps": "mˈʌðəɹ ˈɛlə kˈæɹɪn ænd fˈɑðəɹ ˈændi ʧˈɑjə səpˈutɹə wˈɛlkəmd ðɛɹ sˈɛkənd ʧˈIld ɪn nOvˈɛmbəɹ .",
+"ok": false,
+"heard": false,
+"by": "",
+"near": 0.103,
+"asr": [
+"Mother Ella Karen and Father Andy Chaya Saputra welcomed their second child in November.",
+"Mother Ella Karen and Father Andy Chaya Saputra welcomed their second child in November."
+],
+"said": "m ʌ ð ɚ ɹ ɛ l ə k ɛ ɹ ə n æ n d f ɑː ð ɚ ɹ æ n d i tʃ aɪ s ə p uː t ɹ ə w ɛ l k ə m d ð ɛ s ɛ k ə n t tʃ aɪ l d ɪ n oʊ v ɛ m b ɚ",
+"diff": [
+[
+"ʧˈɑjə",
+1,
+"ɑ",
+"aɪ",
+-5.3
+]
+],
+"weak": 5.3,
+"bad": [],
+"dur": 5.67,
+"peak": -3.2,
+"level": -21.9,
+"head": -67.7,
+"tail": -87.5,
+"floor": -83.0,
+"pause": 0.41,
+"click": 19.9,
+"blip": 0
+}
+],
+"alt": {
+"s:c57fd3bd": 35
+}
+}
