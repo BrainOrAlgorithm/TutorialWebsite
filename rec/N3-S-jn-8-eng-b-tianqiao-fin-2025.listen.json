@@ -1,0 +1,84 @@
+{
+"id": "jn-8-eng-b-tianqiao-fin-2025",
+"clips": [
+{
+"kind": "s",
+"key": "84507abc",
+"text": "How to join: Competition closes on 30 September 2025.",
+"ps": "hˌW tə ʤˈYn : kˌɑmpətˈɪʃən klˈOzᵻz ˌɔn θˈɜɹTi sɛptˈɛmbəɹ twˈɛnti twˈɛnti fˈIv .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"How to join. Competition closes on 30 September, 2025."
+],
+"said": "h aʊ ɾ ə dʒ oɪ n k ɑː m p ə t ɪ ʃ ə n k l oʊ z ᵻ z ɔ n θ ɜː d i s ɛ p t ɛ m b ɚ t w ɛ n t i t w ɛ n i f aɪ v",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 4.73,
+"peak": -7.1,
+"level": -22.1,
+"head": -73.1,
+"tail": -83.6,
+"floor": -89.4,
+"pause": 0.4,
+"click": 30.5,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "fecf18fb",
+"text": "As they got higher, Derek said that he needed to go to the top of the highest hill where he had never been.",
+"ps": "ˌæz ðA ɡɑt hˈIəɹ , dˈɛɹɪk sˈɛd ðæt hi nˈidᵻd tə ɡˌO tə ðə tˈɑp ʌv ðə hˈIᵻst hˈɪl wˌɛɹ hi hæd nˈɛvəɹ bˌɪn .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"As they got higher, Derek said that he needed to go to the top of the highest hill where he had never been."
+],
+"said": "æ z ð eɪ ɡ ɑː t h aɪ ɚ d ɛ ɹ ɪ k s ɛ d ð æ t h iː n iː d ᵻ d t ə ɡ oʊ t ə ð ə t ɑː p ʌ v ð ə h aɪ ɪ s t h ɪ l w ɜː h iː h ɐ d n ɛ v ɚ b ɪ n",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 5.88,
+"peak": -7.1,
+"level": -21.9,
+"head": -66.1,
+"tail": -83.6,
+"floor": -85.9,
+"pause": 0.39,
+"click": 30.7,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "5cbb6470",
+"text": "As the driver, my job was to stay nearby so that I could help them if they needed it.",
+"ps": "ˌæz ðə dɹˈIvəɹ , mI ʤˈɑb wʌz tə stˈA nˌɪɹbˈI sˌO ðæt ˌI kʊd hˈɛlp ðˌɛm ɪf ðA nˈidᵻd ɪt .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"As the driver, my job was to stay nearby so that I could help them if they needed it."
+],
+"said": "æ z ð ə d ɹ aɪ v ɚ m aɪ dʒ ɑː b w ʌ z t ə s t eɪ n ɪɹ b aɪ s oʊ ð ə ɾ aɪ k ə d h ɛ l p ð ɛ m ɪ f ð eɪ n iː d ᵻ d ɪ t",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 4.96,
+"peak": -5.2,
+"level": -22.0,
+"head": -67.3,
+"tail": -85.5,
+"floor": -83.4,
+"pause": 0.27,
+"click": 23.5,
+"blip": 0
+}
+],
+"alt": {}
+}
