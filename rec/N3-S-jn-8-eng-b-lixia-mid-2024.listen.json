@@ -1,0 +1,32 @@
+{
+"id": "jn-8-eng-b-lixia-mid-2024",
+"clips": [
+{
+"kind": "s",
+"key": "479328bc",
+"text": "Hello, everyone. I'm Louisa.",
+"ps": "həlˈO , ˈɛvɹiwən . ˌIm luˈizə .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Hello, everyone. I'm Louisa."
+],
+"said": "h ə l oʊ ɛ v ɹ i w a n aɪ m l uː iː z ɐ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 2.05,
+"peak": -2.9,
+"level": -22.0,
+"head": -63.2,
+"tail": -87.8,
+"floor": -99.7,
+"pause": 0.19,
+"click": 13.6,
+"blip": 0
+}
+],
+"alt": {}
+}
