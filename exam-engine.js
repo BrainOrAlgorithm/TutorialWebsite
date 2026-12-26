@@ -52,6 +52,7 @@
     splitView: true,
     splitRatio: 50,
     sheetCollapsed: false,
+    pageWidth: "full", // full 铺满屏幕 | mid 居中（最宽 1360）
     theme: "light", // light | paper | dark
     fontSize: 17,
     fontFamily: "sans", // 数理等科正文：sans | serif | kai
@@ -358,7 +359,7 @@
       if (!ana._cn) ana._cn = window.QCCn.link(ana, cnBoxes(secs, k, get));
       ana._cn.forEach((q) => { if (!all.has(q.id)) all.set(q.id, new Map()); const m = all.get(q.id), o = m.get(q.key); if (o) { if (hit && !o.nums.includes(hit.q.num)) o.nums.push(hit.q.num); } else m.set(q.key, { ...q, nums: hit ? [hit.q.num] : [] }); });
     }));
-    secs.forEach((sec) => { const el = get(sec.id); if (!el) return; const L = [...(all.get(sec.id) || new Map()).values()], sig = L.map((q) => q.key + q.nums + q.c).join(";") || "0"; if (el._ev === sig || (sig === "0" && !el._ev)) return; el._ev = sig; window.QCCn.paint(el, L); });
+    secs.forEach((sec) => root.querySelectorAll(`[data-passage="${CSS.escape(sec.id)}"] .exam-passage`).forEach((el) => { const L = [...(all.get(sec.id) || new Map()).values()], sig = L.map((q) => q.key + q.nums + q.c).join(";") || "0"; if (el._ev === sig || (sig === "0" && !el._ev)) return; el._ev = sig; window.QCCn.paint(el, L); }));
   }
   function syncEvidence() {
     if (window.QCCn && engineState.paper && engineState.paper.subject === "语文") { const r = document.getElementById("examWorkspace"); if (r) syncQuotes(r); return; }
@@ -387,7 +388,8 @@
   document.addEventListener("click", (e) => {
     const b = e.target.closest && e.target.closest(".en-go, .cn-q"); if (!b) return;
     const root = document.getElementById("examWorkspace"), cn = b.dataset.cnGo, [sid, ii] = (cn || b.dataset.evGo).split("|");
-    const ms = cn ? [...root.querySelectorAll(`[data-passage="${CSS.escape(sid)}"] mark.cn-m`)].filter((m) => m.dataset.k.split("\n").includes(cn)) : ii.split(",").flatMap((i) => [...root.querySelectorAll(`[data-passage="${CSS.escape(sid)}"] mark.en-m[data-s="${i}"]`)]);
+    const near = b.closest(".exam-section-card"), pick = (A) => { const V = A.filter((m) => m.offsetParent), N = V.filter((m) => near && near.contains(m)); return N.length ? N : V.length ? V.filter((m) => m.closest("[data-passage]") === V[0].closest("[data-passage]")) : A; };
+    const ms = pick(cn ? [...root.querySelectorAll(`[data-passage="${CSS.escape(sid)}"] mark.cn-m`)].filter((m) => m.dataset.k.split("\n").includes(cn)) : ii.split(",").flatMap((i) => [...root.querySelectorAll(`[data-passage="${CSS.escape(sid)}"] mark.en-m[data-s="${i}"]`)]));
     if (!ms.length && cn) return;
     if (!ms.length) { // 七选五：整句都是空格，原文里没有字可标，就跳到那个空
       const hit = findQ(b.closest(".x-q").id.replace("qcard_", "")), box = root.querySelector(`[data-passage="${CSS.escape(sid)}"]`), hole = hit && box && [...box.querySelectorAll("button, u, span, b, i")].find((x) => x.textContent.trim() === String(hit.q.num));
@@ -1676,7 +1678,7 @@
     return `
       <div class="exam-passage-shell${transOn ? " is-bilingual" : ""}">
         <div class="passage-toolbar">
-          <span class="passage-bar-label">${transOn ? "逐句对照" : isEn ? "原文" : "选文"}</span>
+          <span class="passage-bar-label">${transOn ? "逐句对照" : sec.type === "writing" ? "题目" : isEn ? "原文" : subjectNow() === "语文" ? "选文" : "材料"}</span>
           <div class="passage-bar-actions">
             ${renderTransToggleHTML(sec, secIdx, transOn)}
             ${transOn ? grammarToggleHTML(sec) : ""}
@@ -1747,7 +1749,7 @@
     // 横长图放在题干下面占满宽度；方图、竖图放在题干右侧，和纸质试卷一致
     const wide = kind === "answer" || kind === "section" || !r || r >= 1.75;
     const w = figWidth(html, kind === "section" ? 760 : wide ? (r > 3 ? 760 : 600) : r < 0.8 ? 220 : 280);
-    return `<figure class="x-fig ${wide ? "is-wide" : "is-side"}" style="--fw:${w}px" data-zoom-svg="${escapeHTML(id)}" data-zoom-title="${escapeHTML(title)}"><div class="x-fig-in">${html}</div><button type="button" class="x-fig-z" aria-label="放大查看配图">${ICO.zoom}</button></figure>`;
+    return `<figure class="x-fig ${wide ? "is-wide" : `is-side ${w >= 280 ? "is-big" : ""}`}" style="--fw:${w}px" data-zoom-svg="${escapeHTML(id)}" data-zoom-title="${escapeHTML(title)}"><div class="x-fig-in">${html}</div><button type="button" class="x-fig-z" aria-label="放大查看配图">${ICO.zoom}</button></figure>`;
   }
 
   // 选项排成 4 / 2 / 1 列：按最长选项的显示宽度决定，绝不出现 3+1 的孤行
@@ -1755,6 +1757,13 @@
     if (opts.length !== 4 && opts.length !== 2) return opts.length === 3 ? 3 : 1;
     const w = Math.max(...opts.map((o) => [...getOptionBody(o).replace(/<[^>]+>/g, "").replace(/\$/g, "")].reduce((n, c) => n + (c.charCodeAt(0) > 0x2e80 ? 1 : 0.55), 0)));
     return w <= 8.5 && opts.length === 4 ? 4 : w <= 20 ? 2 : 1;
+  }
+
+  // 网页上的选项按最长一项的宽度分档（单位：字），排几列由样式表按题目栏的实际宽度决定；Word 仍用上面的 optCols
+  function optSize(opts) {
+    const plain = (o) => String(getOptionBody(o) || "").replace(/<[^>]+>|\*\*|__/g, "").replace(/\\d?frac\s*\{((?:[^{}]|\{[^{}]*\})*)\}\s*\{((?:[^{}]|\{[^{}]*\})*)\}/g, (m, a, b) => (a.length > b.length ? a : b)).replace(/\\(?:text|mathrm|mathbf)\s*/g, "").replace(/\\[a-zA-Z]+/g, "x").replace(/[${}^_\\]/g, "");
+    const w = Math.max(...opts.map((o) => [...plain(o)].reduce((n, c) => n + (/[\u2014\u2015\u2026\u2160-\u217f\u2190-\u2bff\u2e80-\uffff]/.test(c) ? 1 : 0.52), 0)));
+    return [2.5, 4, 6, 8.5, 12, 16, 20].find((x) => w <= x) || 99;
   }
 
   // 解析正文：每一步单独成行、步骤名对齐在左侧；逐个选项的判断排成“逐项看”；短横线开头的排成列表
@@ -1840,9 +1849,10 @@
     const optCaps = showPicCap ? opts.map((o) => { const b = String(getOptionBody(o) || "").trim(); return b && !GEN_OPT_CAP.test(b) ? b : ""; }) : [];
     const hasLongCap = optCaps.some((b) => b.replace(/<[^>]+>/g, "").length > 10);
     const cols = optVis ? (opts.length === 4 ? (hasLongCap ? 2 : 4) : opts.length) : optCols(opts);
+    const fit = !optVis && (opts.length === 4 || opts.length === 2) ? `fit n${opts.length} w${String(optSize(opts)).replace(".", "_")}` : `c${cols}`;
     return `
       ${multi ? `<p class="x-rule">多选题：至少选两项，全对满分，漏选得部分分，错选不得分</p>` : ""}
-      <div class="x-opts c${cols} ${optVis ? "is-pic" : ""}" ${multi ? 'role="group"' : 'role="radiogroup"'}>${opts.map((o, idx) => {
+      <div class="x-opts ${fit} ${optVis ? "is-pic" : ""}" ${multi ? 'role="group"' : 'role="radiogroup"'}>${opts.map((o, idx) => {
         const l = getOptionLetter(o), on = picked.has(l), ok = right.has(l);
         const st = graded ? (ok ? (on || !multi ? "ok" : "miss") : on ? "bad" : "") : "";
         const pic = optVis && optVis[l] ? getIllustrationSVG(optVis[l]) : "";
@@ -1925,7 +1935,8 @@
       else { st = "is-none"; badge = '<span class="x-st is-none">未作答</span>'; }
     }
     const visId = getQuestionVisualId(engineState.paper, sec, q);
-    const fig = visId ? renderFigure(visId, `第 ${q.num} 题配图`) : "";
+    const dup = Boolean(visId) && isSplitSec(sec) && commonFigs(sec).some((o) => o.ids.includes(visId));
+    const fig = visId ? renderFigure(visId, `第 ${q.num} 题配图`).replace("x-fig ", dup ? "x-fig is-dup " : "x-fig ") : "";
     const side = fig.includes("is-side");
     const stem = (open ? (x) => kStem(q, x) : renderRichText)(fig ? stripPictureSpoiler(q.stem) : q.stem);
     const zh = open && q.stemZh ? `<div class="q-stem-zh">${renderRichText(q.stemZh)}</div>` : "";
@@ -1934,21 +1945,27 @@
       ${hideAna ? "" : `<button type="button" class="x-jbtn is-ok-btn ${isOkOn ? "on" : ""}" data-judge-ok="${escapeHTML(key)}" aria-pressed="${isOkOn}" aria-label="标记第 ${escapeHTML(String(q.num))} 题做对了" title="${isOkOn ? "取消做对标记" : "标记为做对了"}">${ICO.judgeOk}</button><button type="button" class="x-jbtn is-bad-btn ${isBadOn ? "on" : ""}" data-judge-bad="${escapeHTML(key)}" aria-pressed="${isBadOn}" aria-label="标记第 ${escapeHTML(String(q.num))} 题做错了并收入错题本" title="${isBadOn ? "取消错题标记并移出错题本" : "标记为错题并收入错题本"}">${ICO.judgeBad}</button>`}
       <button type="button" class="x-jbtn is-fav-btn ${isFavQ ? "on" : ""}" data-fav-q="${escapeHTML(key)}" aria-pressed="${isFavQ}" aria-label="${isFavQ ? "取消收藏第" : "收藏第"} ${escapeHTML(String(q.num))} 题" title="${isFavQ ? "取消收藏本题" : "收藏本题到收藏题库"}">${ICO.star}<span class="x-jbtn-t">${isFavQ ? "已收藏" : "收藏"}</span></button>
     </div>`;
-    return `
-      <article class="exam-q-card x-q ${st} ${flagged ? "is-flag" : ""}" id="qcard_${escapeHTML(key)}" data-qcard-key="${escapeHTML(key)}">
-        <div class="x-q-n">${escapeHTML(q.num).replace(/^(\d+)\s*([(（].+)$/, "$1<small>$2</small>")}</div>
-        <div class="x-q-b">
-          <div class="${side ? "x-side" : ""}">
-            <div class="x-side-m"><div class="x-stem">${stem}${zh}</div>${side ? "" : fig}${renderControl(sec, q, key, userVal, res, open)}</div>
-            ${side ? fig : ""}
-          </div>
-          <div class="x-q-f">
+    const ctrl = renderControl(sec, q, key, userVal, res, open), ana = open ? renderAnswerPanel(sec, q, key, res) : "";
+    // 宽屏排法：要写过程的题“左题右答”；解析长的题展开后“左题右解”；只有一行答案的留在原来的半栏里
+    const write = ctrl.startsWith("<textarea"), long = Boolean(ana) && (/<(?:svg|img|table)\b/.test(ana) || ana.replace(/<[^>]+>|\s+/g, "").length > 90);
+    const foot = `<div class="x-q-f">
             ${hideAna ? "" : `<button type="button" class="x-link ${open ? "on" : ""}" data-toggle-q-ana="${escapeHTML(key)}" aria-expanded="${open}">${open ? `收起${listenOnly ? "答案" : "解析"}` : `查看${listenOnly ? "答案" : "解析"}`}${ICO.chev}</button>`}
             ${judgeGrp}
             <button type="button" class="x-link is-q ${flagged ? "flag" : ""}" data-flag-q="${escapeHTML(key)}" aria-pressed="${flagged}">${ICO.flag}${flagged ? "已标记" : "标记"}</button>
             ${src}${badge}
+          </div>`;
+    return `
+      <article class="exam-q-card x-q ${st} ${flagged ? "is-flag" : ""} ${write ? "is-write" : ""} ${long ? "is-open" : ""}" id="qcard_${escapeHTML(key)}" data-qcard-key="${escapeHTML(key)}">
+        <div class="x-q-n">${escapeHTML(q.num).replace(/^(\d+)\s*([(（].+)$/, "$1<small>$2</small>")}</div>
+        <div class="x-q-b">
+          <div class="x-q-l">
+            <div class="${side ? "x-side" : ""}">
+              <div class="x-stem">${stem}${zh}</div>${fig}
+              ${write ? "" : `<div class="x-side-m">${ctrl}</div>`}
+            </div>
+            ${write ? "" : foot}
           </div>
-          ${open ? renderAnswerPanel(sec, q, key, res) : ""}
+          <div class="x-q-r">${write ? `<div class="x-side-m">${ctrl}</div>${foot}` : ""}${ana}</div>
         </div>
       </article>`;
   }
@@ -2168,12 +2185,11 @@
           </div>
           ${isCnGuide(sec) ? renderCnGuideHTML(sec) : renderWritingGuideHTML(sec)}`;
     }
-    return `
+    return { model: model ? `<div class="writing-workspace x-wr-m">${model}</div>` : "", write: `
       <div class="writing-workspace">
         <textarea class="x-area writing-textarea" rows="10" data-essay-sec="${escapeHTML(sec.id)}" aria-label="作文答题区" placeholder="在这里写作文，会自动保存草稿"${engineState.submitted ? "" : ""}>${escapeHTML(essayText)}</textarea>
         <div class="writing-actions"><span class="writing-word-count" id="wc_${escapeHTML(sec.id)}">${essayCount(essayText)}</span>${hasModel && !locked() && !engineState.submitted && !engineState.showAllHandouts ? `<button type="button" class="btn" data-toggle-essay="${escapeHTML(sec.id)}">${show ? "收起范文" : sec.writingGuide ? "看范文和写作思路" : "看参考范文"}</button>` : ""}</div>
-        ${model}
-      </div>`;
+      </div>` };
   }
 
   // 大题标题里“（本题共10小题，每小题4分……）”拆成副标题，标题只留“一、选择题”
@@ -2207,13 +2223,34 @@
   // 本大题里有没有能自动批改的题（全是自评题时不显示“核对本大题”）
   const secHasAuto = (sec) => (sec.questions || []).some((q) => { const r = evaluateQuestion(sec, q, engineState.answers[qKey(sec.id, q.num)]); return !r.self && !isAnswerPending(q); });
 
+  // 语文：主观题常常单独成一个大题，用的是前一个大题的文章。宽屏上把那篇文章放在左边陪着，做题不用往回翻
+  const cnPlain = (s) => String(s || "").replace(/<[^>]+>|\*\*|\s+/g, "");
+  const cnNo = (t) => { const m = cnPlain(t).match(/^([一二三四五六七])[、.．]?(?:[（(]([一二三四五])[）)])?/); return m ? [m[1], m[2] || ""] : ["", ""]; };
+  function sharedHost(sec) {
+    const p = engineState.paper, secs = p.sections;
+    if (p.subject !== "语文" || p.virtual || sec.passage || sec.type === "writing" || !(sec.questions || []).length) return null;
+    let i = secs.indexOf(sec) - 1; while (i >= 0 && !secs[i].passage) i--;
+    const host = secs[i]; if (!host || host.type === "writing" || /默写/.test(host.title)) return null;
+    const a = cnNo(host.title), b = cnNo(sec.title), text = cnPlain(host.passage), stems = sec.questions.map((q) => cnPlain(q.stem)).join("\n");
+    if (a[0] && a[0] === b[0] && a[1] === b[1] && (a[1] || /画线|画波浪|文中|文段|选文|文章|原文|全文|本文|第[①-⑳一二三四五六七八九十\d]+段|材料[一二三四]/.test(stems))) return host;
+    return [...stems.matchAll(/[“《]([^”》]{4,40})[”》]/g)].some((x) => text.includes(x[1].replace(/[。，；！？…]+$/, "").slice(0, 12))) ? host : null;
+  }
+
+  // 左文右题的大题里，几个小题用的是同一张图：电脑上把图放到左边和材料在一起，只出现一次；手机上仍跟着每个小题
+  function commonFigs(sec) {
+    const by = new Map();
+    (sec.questions || []).forEach((q) => { const id = getQuestionVisualId(engineState.paper, sec, q), h = id && getIllustrationSVG(id); if (!h) return; const o = by.get(h); if (o) { o.ids.push(id); o.nums.push(q.num); } else by.set(h, { ids: [id], nums: [q.num] }); });
+    return [...by.values()].filter((o) => o.nums.length > 1);
+  }
+  const isSplitSec = (sec) => Boolean(sec.passage && sec.type !== "writing" && (sec.questions || []).length > 1 && engineState.prefs.splitView);
+
   function renderSectionCardHTML(sec, secIdx) {
     const qs = sec.questions || [];
     const graded = isSectionGraded(sec.id);
-    let body = "";
+    let body = "", wr = null;
     if (sec.type === "writing") {
       if (engineState.submitted && engineState.wrongOnly) return "";
-      body = renderWritingBodyHTML(sec, secIdx);
+      wr = renderWritingBodyHTML(sec, secIdx);
     } else {
       const cards = qs.map((q) => renderQuestionCardHTML(sec, secIdx, q)).filter(Boolean);
       if (engineState.submitted && engineState.wrongOnly && !cards.length) return "";
@@ -2223,17 +2260,19 @@
     const secFig = visId ? renderFigure(visId, `${getShortSectionTitle(sec.plainTitle || sec.title)} · 配图`, "section") : "";
     const passage = `<div data-passage="${escapeHTML(sec.id)}">${renderPassageHTML(sec, secIdx)}</div>`;
     const split = Boolean((sec.passage || (secFig && qs.length > 1)) && sec.type !== "writing" && qs.length) && engineState.prefs.splitView;
+    const host = !split && !wr && engineState.prefs.splitView ? sharedHost(sec) : null, hi = host ? engineState.paper.sections.indexOf(host) : -1, hv = host && getSectionVisualId(engineState.paper, host);
+    const hostHTML = host ? `<div class="exam-split-left"><p class="x-share">和上面“${escapeHTML(typo(getShortSectionTitle(host.plainTitle || host.title)))}”用的是同一篇</p>${hv ? renderFigure(hv, `${getShortSectionTitle(host.plainTitle || host.title)} · 配图`, "section") : ""}<div data-passage="${escapeHTML(host.id)}">${renderPassageHTML(host, hi)}</div>${secFig}</div>` : "";
     const t = splitSecTitle(sec);
     const idx = engineState.paper.sections.indexOf(sec), prev = engineState.paper.sections[idx - 1], next = engineState.paper.sections[idx + 1];
     const single = engineState.activeSectionId !== "all";
     return `
-      <section class="exam-section-card ${split ? "is-split" : ""}" id="sec_${escapeHTML(sec.id)}" data-sec-id="${escapeHTML(sec.id)}">
+      <section class="exam-section-card ${split || host ? "is-split" : ""} ${host ? "is-share" : ""}" id="sec_${escapeHTML(sec.id)}" data-sec-id="${escapeHTML(sec.id)}">
         <header class="x-sec-h">
           <div><h2>${escapeHTML(typo(t.title))}</h2>${t.note || t.ins ? `<p>${t.note ? escapeHTML(typo(t.note)) : ""}${t.note && t.ins ? "<br>" : ""}${t.ins ? renderRichText(t.ins) : ""}</p>` : ""}</div>
           <div class="x-sec-r"><span data-sec-prog="${escapeHTML(sec.id)}">${secProgress(sec)}</span>${sec.type !== "writing" && secHasAuto(sec) && !engineState.submitted && !engineState.mock ? `<button type="button" class="btn btn-sm" data-check-sec="${escapeHTML(sec.id)}">${graded ? "继续作答" : "核对本大题"}</button>` : ""}</div>
         </header>
         ${renderListeningPlayerHTML(sec)}
-        ${split ? `<div class="exam-split-grid"><div class="exam-split-left">${secFig}${passage}${renderOptionBank(sec)}</div><div class="exam-split-resizer" data-split-resizer="1" role="separator" aria-orientation="vertical" aria-label="拖动调节左右宽度"><span class="split-resizer-tip"></span></div><div class="exam-split-right">${body}</div></div>` : `${secFig}${passage}${renderOptionBank(sec)}${body}`}
+        ${split || host ? `<div class="exam-split-grid">${host ? hostHTML : `<div class="exam-split-left">${secFig}${passage}${isSplitSec(sec) ? commonFigs(sec).map((o) => renderFigure(o.ids[0], `第 ${o.nums[0]}～${o.nums[o.nums.length - 1]} 题配图`, "section").replace("x-fig ", "x-fig is-common ")).join("") : ""}${renderOptionBank(sec)}</div>`}<div class="exam-split-resizer" data-split-resizer="1" role="separator" aria-orientation="vertical" aria-label="拖动调节左右宽度"><span class="split-resizer-tip"></span></div><div class="exam-split-right">${body}</div></div>` : wr ? `<div class="x-wr ${secFig || sec.passage ? "has-l" : ""}"><div class="x-wr-l">${secFig}${passage}</div>${wr.write}</div>${wr.model}` : `${secFig}${passage}${renderOptionBank(sec)}${body}`}
         ${renderSectionHandoutHTML(sec)}
         ${single ? `<nav class="x-secnav">${prev ? `<button type="button" class="btn" data-sec-tab="${escapeHTML(prev.id)}">上一题型</button>` : "<span></span>"}${next ? `<button type="button" class="btn btn-primary" data-sec-tab="${escapeHTML(next.id)}">下一题型：${escapeHTML(getShortSectionTitle(next.plainTitle || next.title))}</button>` : `<button type="button" class="btn btn-primary" data-sec-tab="all">回到全卷</button>`}</nav>` : ""}
       </section>`;
@@ -2273,6 +2312,7 @@
       <div class="x-disp-r"><h4>${paper.subject === "英语" ? "英文字体" : "正文字体"}</h4><div class="x-seg">${fonts.map(([v, t]) => `<button type="button" class="f-${v} ${cur === v ? "on" : ""}" data-pref-family="${v}">${t}</button>`).join("")}</div></div>
       <div class="x-disp-r"><h4>背景</h4><div class="x-seg x-themes">${[["light", "白色"], ["paper", "护眼"], ["dark", "夜间"]].map(([v, t]) => `<button type="button" class="t-${v} ${(p.theme || "light") === v ? "on" : ""}" data-pref-theme="${v}">${t}</button>`).join("")}</div></div>
       <div class="x-disp-r hide-m"><h4>阅读题布局</h4><div class="x-seg"><button type="button" class="${p.splitView ? "on" : ""}" data-pref-split="1">左文右题</button><button type="button" class="${p.splitView ? "" : "on"}" data-pref-split="0">上下排列</button></div></div>
+      <div class="x-disp-r only-w"><h4>页面宽度</h4><div class="x-seg"><button type="button" class="${p.pageWidth === "mid" ? "" : "on"}" data-pref-width="full">铺满屏幕</button><button type="button" class="${p.pageWidth === "mid" ? "on" : ""}" data-pref-width="mid">居中</button></div></div>
       ${paper.virtual ? "" : `<div class="x-disp-a only-m"><button type="button" class="btn" data-open-export="1">${ICO.down}下载试卷</button><button type="button" class="btn" data-fav-paper="1">${ICO.star}${isFav ? "取消收藏" : "收藏试卷"}</button></div>`}`;
   }
   function currentFont(paper) {
@@ -2326,11 +2366,14 @@
   // ==================== 整页 ====================
   const paperMinutes = (paper) => Number(paper.duration || paper.timeLimit) || Number((String(paper.examTime || "").match(/(\d+)\s*分钟/) || [])[1]) || 0;
 
+  // 正文字号 = 自己选的字号 + 屏幕越宽加得越多（--fs-up 在 site.css 里），铺满以后一行不会太长
+  const fsValue = () => `calc(${Math.min(22, Math.max(15, Number(engineState.prefs.fontSize) || 17))}px + var(--fs-up, 0px))`;
   function applyRootPrefs(root, paper) {
     root.dataset.subject = paper.subject || "";
     root.dataset.font = currentFont(paper);
     root.dataset.sheet = engineState.prefs.sheetCollapsed ? "collapsed" : "open";
-    root.style.setProperty("--fs", `${Math.min(22, Math.max(15, Number(engineState.prefs.fontSize) || 17))}px`);
+    root.dataset.width = engineState.prefs.pageWidth === "mid" ? "mid" : "full";
+    root.style.setProperty("--fs", fsValue());
     root.style.setProperty("--exam-split-left", `${Math.min(66, Math.max(34, Number(engineState.prefs.splitRatio) || 50))}%`);
     root.classList.toggle("hide-gram", engineState.prefs.showGrammar === false);
     root.classList.toggle("is-mock", Boolean(engineState.mock && !engineState.submitted));
@@ -2401,6 +2444,7 @@
       <div class="x-drawer" data-drawer="sheet" hidden><div class="x-drawer-c"><div class="x-sheet-h"><h3>答题卡</h3><button type="button" class="x-ic" data-close-sheet="1" aria-label="关闭">${ICO.x}</button></div><div data-sheet>${sheet}</div></div></div>
       <div class="x-drawer" data-drawer="disp" hidden><div class="x-drawer-c"><div class="x-sheet-h"><h3>显示与下载</h3><button type="button" class="x-ic" data-close-sheet="1" aria-label="关闭">${ICO.x}</button></div>${disp}</div></div>`;
     bindExamWorkspaceEvents(root);
+    watchLeft(root);
     if (S.readAll) updateReadAllUI();
     syncListenBarUI();
   }
@@ -2423,6 +2467,26 @@
     const now = id && document.getElementById(id);
     if (now) { const d = now.getBoundingClientRect().top - top; if (Math.abs(d) > 1) window.scrollBy({ top: d, behavior: "instant" }); }
   }
+  // 宽屏一行两题时，哪些题自己占一行：两题一组固定不变；组里有一题展开了解析，或者最后剩一题，就改成“左题右答”占满一行，不留空格子
+  function flowRows(card) {
+    const list = card && card.querySelector(":scope > .exam-questions-list"); if (!list) return;
+    const wide = card.clientWidth >= 1078, run = [];
+    const setRow = (c, on) => {
+      if (c.classList.contains("is-row") === on) return;
+      c.classList.toggle("is-row", on);
+      const l = c.querySelector(".x-q-l"), rt = c.querySelector(".x-q-r"), m = c.querySelector(".x-side-m"), f = c.querySelector(".x-q-f");
+      on ? rt.prepend(m, f) : (l.firstElementChild.append(m), l.append(f));
+    };
+    // 一长一短并排会空出一大块（差 300 像素以上）：两题都改成左题右答；60 像素的余地防止来回跳
+    const size = (c) => { const h = (s) => { const e = c.querySelector(s); return e ? e.offsetHeight : 0; }, g = c.querySelector(".x-side > .x-fig, .x-q-l > .x-fig"), q = h(".x-stem"), m = h(".x-side-m") + 44, p = g ? g.offsetHeight + 12 : 0; return { cell: q + (g && g.classList.contains("is-side") ? Math.max(p, m) : p + m), row: Math.max(q + p, m) + 50 }; };
+    const uneven = (a, b) => { const x = size(a), y = size(b), k = a.classList.contains("is-row") ? 60 : 0; return Math.abs(x.cell - y.cell) > 300 - k && x.row + y.row < Math.max(x.cell, y.cell) + 130 + k; };
+    const flush = () => { for (let i = 0; i < run.length; i += 2) { const a = run[i], b = run[i + 1], op = (x) => x.classList.contains("is-open"), un = wide && b && !op(a) && !op(b) && uneven(a, b); setRow(a, wide && !op(a) && (!b || op(b) || un)); if (b) setRow(b, wide && !op(b) && (op(a) || un)); } run.length = 0; };
+    [...list.children].forEach((c) => (c.classList.contains("is-write") ? flush() : run.push(c)));
+    flush();
+  }
+  const cardRO = window.ResizeObserver ? new ResizeObserver((es) => es.forEach((e) => flowRows(e.target))) : null;
+  const leftRO = window.ResizeObserver ? new ResizeObserver((es) => es.forEach((e) => { const n = e.target, h = `${Math.ceil(n.offsetHeight)}px`; n.style.setProperty("--lh", h); if (n.classList.contains("x-q-l")) n.closest(".x-q").style.setProperty("--ql", h); })) : null;
+  const watchLeft = (box) => { if (!leftRO || !box) return; (box.matches(".exam-section-card") ? [box] : box.closest(".exam-section-card") ? [box.closest(".exam-section-card")] : [...box.querySelectorAll(".exam-section-card")]).forEach((c) => { flowRows(c); cardRO.observe(c); }); box.querySelectorAll(".x-q:is(.is-open, .is-write, .is-row) :is(.x-q-l, .x-q-r), .model-essay-card, .x-wr-l").forEach((n) => leftRO.observe(n)); };
   function firstVisibleCard() {
     return [...document.querySelectorAll("#examWorkspace .x-q")].find((c) => { const r = c.getBoundingClientRect(); return r.bottom > 120 && r.top < window.innerHeight; }) || null;
   }
@@ -2442,6 +2506,7 @@
     const val = focusIn && (focusIn.dataset.chooseVal || focusIn.dataset.selfV), act = focusIn && Object.keys(focusIn.dataset)[0];
     keepPlace(node, () => {
       node.outerHTML = renderQuestionCardHTML(hit.sec, hit.i, hit.q);
+      const now = document.getElementById(`qcard_${key}`); if (now) watchLeft(now.parentElement);
       if (!opt || opt.passage !== false) patchPassage(hit.sec, hit.i);
     });
     if (act) { const n = document.getElementById(`qcard_${key}`); const attr = act.replace(/[A-Z]/g, (c) => "-" + c.toLowerCase()); const f = n && [...n.querySelectorAll(`[data-${attr}]`)].find((b) => !val || b.dataset.chooseVal === val || b.dataset.selfV === val); if (f) f.focus({ preventScroll: true }); }
@@ -2449,15 +2514,15 @@
   }
   function patchPassage(sec, i) {
     const root = document.getElementById("examWorkspace");
-    const box = root.querySelector(`[data-passage="${CSS.escape(sec.id)}"]`);
-    if (box) { const html = renderPassageHTML(sec, i); if (box._h !== html) { box.innerHTML = html; box._h = html; } }
+    const boxes = [...root.querySelectorAll(`[data-passage="${CSS.escape(sec.id)}"]`)];
+    if (boxes.length) { const html = renderPassageHTML(sec, i); boxes.forEach((box) => { if (box._h !== html) { box.innerHTML = html; box._h = html; } }); }
     const bank = root.querySelector(`[data-bank="${CSS.escape(sec.id)}"]`);
     if (bank) bank.outerHTML = renderOptionBank(sec);
   }
   function patchSection(secId, anchor) {
     const i = engineState.paper.sections.findIndex((s) => s.id === secId), node = document.getElementById(`sec_${secId}`);
     if (i < 0 || !node) { renderExamWorkspace(); return; }
-    keepPlace(anchor || node, () => { node.outerHTML = renderSectionCardHTML(engineState.paper.sections[i], i); });
+    keepPlace(anchor || node, () => { node.outerHTML = renderSectionCardHTML(engineState.paper.sections[i], i); watchLeft(document.getElementById(`sec_${secId}`)); });
     syncListenBarUI();
     patchChrome();
   }
@@ -2614,6 +2679,7 @@
       toggleAllAna: () => { set.showAllHandouts = !set.showAllHandouts; set.closedKeys.clear(); if (!set.showAllHandouts) set.openQuestionKeys.clear(); keepPlace(firstVisibleCard(), renderExamWorkspace); },
       timerToggle: () => toggleTimer(),
       toggleSheetRail: () => { set.prefs.sheetCollapsed = !set.prefs.sheetCollapsed; savePrefs(); keepPlace(firstVisibleCard(), () => applyRootPrefs(root, set.paper)); },
+      prefWidth: (v) => { set.prefs.pageWidth = v === "mid" ? "mid" : "full"; savePrefs(); keepPlace(firstVisibleCard(), renderExamWorkspace); },
       prefSplit: (v) => { set.prefs.splitView = v === "1"; savePrefs(); keepPlace(firstVisibleCard(), renderExamWorkspace); },
       prefTheme: (v) => { set.prefs.theme = v; savePrefs(); syncDisplay(); },
       prefFamily: (v) => { const k = set.paper.subject === "语文" ? "cnFontFamily" : set.paper.subject === "英语" ? "enFontFamily" : "fontFamily"; set.prefs[k] = v; savePrefs(); syncDisplay(); },
@@ -2724,7 +2790,7 @@
       if (n !== "pop" && !b.closest(".x-pop") && root.querySelector(".x-pop:not([hidden])")) closeOverlays();
       actions[n](b.dataset[n], b);
     };
-    const setSize = (n) => { set.prefs.fontSize = Math.min(22, Math.max(15, n)); savePrefs(); keepPlace(firstVisibleCard(), () => { root.style.setProperty("--fs", `${set.prefs.fontSize}px`); }); root.querySelectorAll("[data-pref-range]").forEach((r) => { r.value = set.prefs.fontSize; }); };
+    const setSize = (n) => { set.prefs.fontSize = Math.min(22, Math.max(15, n)); savePrefs(); keepPlace(firstVisibleCard(), () => { root.style.setProperty("--fs", fsValue()); }); root.querySelectorAll("[data-pref-range]").forEach((r) => { r.value = set.prefs.fontSize; }); };
     const syncDisplay = () => {
       applyRootPrefs(root, set.paper);
       root.querySelectorAll("[data-pref-theme]").forEach((b) => b.classList.toggle("on", b.dataset.prefTheme === (set.prefs.theme || "light")));
