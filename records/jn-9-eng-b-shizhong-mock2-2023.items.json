@@ -1,0 +1,3318 @@
+{
+ "id": "jn-9-eng-b-shizhong-mock2-2023",
+ "unknown": [
+  "Adham=ədˈæm",
+  "El-Kholy=ˌɛlkˈOli",
+  "Prix=pɹˈi",
+  "Tumaco=tumˈɑkO",
+  "de=də",
+  "hometown=hˈOmtWn",
+  "hotmail=hˈɑtmAl",
+  "vol=vˈɑl"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "had better do sth.",
+   "pos": "",
+   "key": "had-better-do-sth~8a17f736",
+   "text": "had better do something.",
+   "ps": "hæd bˈɛTəɹ dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/had-better-do-sth~8a17f736.opus"
+  },
+  {
+   "kind": "w",
+   "w": "half price",
+   "pos": "",
+   "key": "half-price",
+   "text": "half price.",
+   "ps": "hˈæf pɹˈIs .",
+   "file": "audio/w/half-price.opus"
+  },
+  {
+   "kind": "w",
+   "w": "set up",
+   "pos": "",
+   "key": "set-up",
+   "text": "set up.",
+   "ps": "sˈɛt ˌʌp .",
+   "file": "audio/w/set-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "protect the environment",
+   "pos": "",
+   "key": "protect-the-environment",
+   "text": "protect the environment.",
+   "ps": "pɹətˈɛkt ði ənvˈIɹənmᵊnt .",
+   "file": "audio/w/protect-the-environment.opus"
+  },
+  {
+   "kind": "w",
+   "w": "volunteer work",
+   "pos": "",
+   "key": "volunteer-work",
+   "text": "volunteer work.",
+   "ps": "vˌɑləntˈɪɹ wˈɜɹk .",
+   "file": "audio/w/volunteer-work.opus"
+  },
+  {
+   "kind": "w",
+   "w": "from job to job",
+   "pos": "",
+   "key": "from-job-to-job",
+   "text": "from job to job.",
+   "ps": "fɹʌm ʤˈɑb tə ʤˈɑb .",
+   "file": "audio/w/from-job-to-job.opus"
+  },
+  {
+   "kind": "w",
+   "w": "performer",
+   "pos": "n.",
+   "key": "performer",
+   "text": "performer.",
+   "ps": "pəɹfˈɔɹməɹ .",
+   "file": "audio/w/performer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "performance",
+   "pos": "n.",
+   "key": "performance",
+   "text": "performance.",
+   "ps": "pəɹfˈɔɹməns .",
+   "file": "audio/w/performance.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be interested in",
+   "pos": "phr.",
+   "key": "be-interested-in",
+   "text": "be interested in.",
+   "ps": "bi ˈɪntɹəstᵻd ˈɪn .",
+   "file": "audio/w/be-interested-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "prefer sb. to do",
+   "pos": "phr.",
+   "key": "prefer-sb-to-do~cf3a3ca8",
+   "text": "prefer somebody to do.",
+   "ps": "pɹifˈɜɹ sˈʌmbədi tə dˈu .",
+   "file": "audio/w/prefer-sb-to-do~cf3a3ca8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "decision",
+   "pos": "n.",
+   "key": "decision",
+   "text": "decision.",
+   "ps": "dəsˈɪʒᵊn .",
+   "file": "audio/w/decision.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thanks to",
+   "pos": "phr.",
+   "key": "thanks-to",
+   "text": "thanks to.",
+   "ps": "θˈæŋks tu .",
+   "file": "audio/w/thanks-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "follow one's dream",
+   "pos": "phr.",
+   "key": "follow-one-s-dream~4e4d0d3d",
+   "text": "follow one's dream.",
+   "ps": "fˈɑlO wˈʌnz dɹˈim .",
+   "file": "audio/w/follow-one-s-dream~4e4d0d3d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "enter",
+   "pos": "v.",
+   "key": "enter",
+   "text": "enter.",
+   "ps": "ˈɛntəɹ .",
+   "file": "audio/w/enter.opus"
+  },
+  {
+   "kind": "w",
+   "w": "join",
+   "pos": "v.",
+   "key": "join",
+   "text": "join.",
+   "ps": "ʤˈYn .",
+   "file": "audio/w/join.opus"
+  },
+  {
+   "kind": "w",
+   "w": "challenge oneself",
+   "pos": "phr.",
+   "key": "challenge-oneself",
+   "text": "challenge oneself.",
+   "ps": "ʧˈælənʤ wˌʌnsˈɛlf .",
+   "file": "audio/w/challenge-oneself.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get out of",
+   "pos": "phr.",
+   "key": "get-out-of",
+   "text": "get out of.",
+   "ps": "ɡɛt ˈWt ʌv .",
+   "file": "audio/w/get-out-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "position",
+   "pos": "n.",
+   "key": "position",
+   "text": "position.",
+   "ps": "pəzˈɪʃən .",
+   "file": "audio/w/position.opus"
+  },
+  {
+   "kind": "w",
+   "w": "call off",
+   "pos": "phr.",
+   "key": "call-off",
+   "text": "call off.",
+   "ps": "kˈɔl ˈɔf .",
+   "file": "audio/w/call-off.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rural",
+   "pos": "adj.",
+   "key": "rural",
+   "text": "rural.",
+   "ps": "ɹˈʊɹᵊl .",
+   "file": "audio/w/rural.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have no idea",
+   "pos": "phr.",
+   "key": "have-no-idea",
+   "text": "have no idea.",
+   "ps": "hæv nˈO Idˈiə .",
+   "file": "audio/w/have-no-idea.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fall in love with",
+   "pos": "phr.",
+   "key": "fall-in-love-with",
+   "text": "fall in love with.",
+   "ps": "fˈɔl ɪn lˈʌv wɪð .",
+   "file": "audio/w/fall-in-love-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "popularize",
+   "pos": "v.",
+   "key": "popularize",
+   "text": "popularize.",
+   "ps": "pˈɑpjələɹˌIz .",
+   "file": "audio/w/popularize.opus"
+  },
+  {
+   "kind": "w",
+   "w": "social media",
+   "pos": "n.",
+   "key": "social-media",
+   "text": "social media.",
+   "ps": "sˈOʃᵊl mˈidiə .",
+   "file": "audio/w/social-media.opus"
+  },
+  {
+   "kind": "w",
+   "w": "provide sb. with sth.",
+   "pos": "phr.",
+   "key": "provide-sb-with-sth~a519fbde",
+   "text": "provide somebody with something.",
+   "ps": "pɹəvˈId sˈʌmbədi wɪð sˈʌmθˌɪŋ .",
+   "file": "audio/w/provide-sb-with-sth~a519fbde.opus"
+  },
+  {
+   "kind": "w",
+   "w": "well-known",
+   "pos": "adj.",
+   "key": "well-known~43d5685b",
+   "text": "well-known.",
+   "ps": "wˌɛlnˈOn .",
+   "file": "audio/w/well-known~43d5685b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "depend on",
+   "pos": "phr.",
+   "key": "depend-on",
+   "text": "depend on.",
+   "ps": "dəpˈɛnd ˌɔn .",
+   "file": "audio/w/depend-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "unstoppable",
+   "pos": "adj.",
+   "key": "unstoppable",
+   "text": "unstoppable.",
+   "ps": "ˌʌnstˈɑpəbᵊl .",
+   "file": "audio/w/unstoppable.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the year before last",
+   "pos": "phr.",
+   "key": "the-year-before-last",
+   "text": "the year before last.",
+   "ps": "ðə jˈɪɹ bəfˈɔɹ lˈæst .",
+   "file": "audio/w/the-year-before-last.opus"
+  },
+  {
+   "kind": "w",
+   "w": "principal dancer",
+   "pos": "",
+   "key": "principal-dancer",
+   "text": "principal dancer.",
+   "ps": "pɹˈɪnsəpᵊl dˈænsəɹ .",
+   "file": "audio/w/principal-dancer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thanks to",
+   "pos": "",
+   "key": "thanks-to",
+   "text": "thanks to.",
+   "ps": "θˈæŋks tu .",
+   "file": "audio/w/thanks-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "challenge oneself",
+   "pos": "",
+   "key": "challenge-oneself",
+   "text": "challenge oneself.",
+   "ps": "ʧˈælənʤ wˌʌnsˈɛlf .",
+   "file": "audio/w/challenge-oneself.opus"
+  },
+  {
+   "kind": "w",
+   "w": "call off",
+   "pos": "",
+   "key": "call-off",
+   "text": "call off.",
+   "ps": "kˈɔl ˈɔf .",
+   "file": "audio/w/call-off.opus"
+  },
+  {
+   "kind": "w",
+   "w": "provide sb. with sth.",
+   "pos": "",
+   "key": "provide-sb-with-sth~a519fbde",
+   "text": "provide somebody with something.",
+   "ps": "pɹəvˈId sˈʌmbədi wɪð sˈʌmθˌɪŋ .",
+   "file": "audio/w/provide-sb-with-sth~a519fbde.opus"
+  },
+  {
+   "kind": "w",
+   "w": "depend on",
+   "pos": "",
+   "key": "depend-on",
+   "text": "depend on.",
+   "ps": "dəpˈɛnd ˌɔn .",
+   "file": "audio/w/depend-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "go with",
+   "pos": "phr.",
+   "key": "go-with",
+   "text": "go with.",
+   "ps": "ɡˈO wɪð .",
+   "file": "audio/w/go-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "suit",
+   "pos": "n.",
+   "key": "suit",
+   "text": "suit.",
+   "ps": "sˈut .",
+   "file": "audio/w/suit.opus"
+  },
+  {
+   "kind": "w",
+   "w": "look for",
+   "pos": "phr.",
+   "key": "look-for",
+   "text": "look for.",
+   "ps": "lˈʊk fɔɹ .",
+   "file": "audio/w/look-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "right",
+   "pos": "adj.",
+   "key": "right",
+   "text": "right.",
+   "ps": "ɹˈIt .",
+   "file": "audio/w/right.opus"
+  },
+  {
+   "kind": "w",
+   "w": "a bit",
+   "pos": "phr.",
+   "key": "a-bit",
+   "text": "a bit.",
+   "ps": "ɐ bˈɪt .",
+   "file": "audio/w/a-bit.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dark",
+   "pos": "adj.",
+   "key": "dark",
+   "text": "dark.",
+   "ps": "dˈɑɹk .",
+   "file": "audio/w/dark.opus"
+  },
+  {
+   "kind": "w",
+   "w": "try on",
+   "pos": "phr.",
+   "key": "try-on",
+   "text": "try on.",
+   "ps": "tɹˈI ˌɔn .",
+   "file": "audio/w/try-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "changing room",
+   "pos": "phr.",
+   "key": "changing-room",
+   "text": "changing room.",
+   "ps": "ʧˈAnʤɪŋ ɹˈum .",
+   "file": "audio/w/changing-room.opus"
+  },
+  {
+   "kind": "w",
+   "w": "size",
+   "pos": "n.",
+   "key": "size",
+   "text": "size.",
+   "ps": "sˈIz .",
+   "file": "audio/w/size.opus"
+  },
+  {
+   "kind": "w",
+   "w": "I'm afraid",
+   "pos": "phr.",
+   "key": "i-m-afraid~3af82ad3",
+   "text": "I'm afraid.",
+   "ps": "ˌIm əfɹˈAd .",
+   "file": "audio/w/i-m-afraid~3af82ad3.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pay",
+   "pos": "v.",
+   "key": "pay",
+   "text": "pay.",
+   "ps": "pˈA .",
+   "file": "audio/w/pay.opus"
+  },
+  {
+   "kind": "w",
+   "w": "credit card",
+   "pos": "phr.",
+   "key": "credit-card",
+   "text": "credit card.",
+   "ps": "kɹˈɛdət kˈɑɹd .",
+   "file": "audio/w/credit-card.opus"
+  },
+  {
+   "kind": "w",
+   "w": "certainly",
+   "pos": "adv.",
+   "key": "certainly",
+   "text": "certainly.",
+   "ps": "sˈɜɹtᵊnli .",
+   "file": "audio/w/certainly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cheap",
+   "pos": "adj.",
+   "key": "cheap",
+   "text": "cheap.",
+   "ps": "ʧˈip .",
+   "file": "audio/w/cheap.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pleasure",
+   "pos": "n.",
+   "key": "pleasure",
+   "text": "pleasure.",
+   "ps": "plˈɛʒəɹ .",
+   "file": "audio/w/pleasure.opus"
+  },
+  {
+   "kind": "w",
+   "w": "go with",
+   "pos": "",
+   "key": "go-with",
+   "text": "go with.",
+   "ps": "ɡˈO wɪð .",
+   "file": "audio/w/go-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "try on",
+   "pos": "",
+   "key": "try-on",
+   "text": "try on.",
+   "ps": "tɹˈI ˌɔn .",
+   "file": "audio/w/try-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "changing room",
+   "pos": "",
+   "key": "changing-room",
+   "text": "changing room.",
+   "ps": "ʧˈAnʤɪŋ ɹˈum .",
+   "file": "audio/w/changing-room.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pay by credit card",
+   "pos": "",
+   "key": "pay-by-credit-card",
+   "text": "pay by credit card.",
+   "ps": "pˈA bI kɹˈɛdət kˈɑɹd .",
+   "file": "audio/w/pay-by-credit-card.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It's my pleasure.",
+   "pos": "",
+   "key": "it-s-my-pleasure~52912b9f",
+   "text": "It's my pleasure.",
+   "ps": "ˌɪts mI plˈɛʒəɹ .",
+   "file": "audio/w/it-s-my-pleasure~52912b9f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be good with",
+   "pos": "phr.",
+   "key": "be-good-with",
+   "text": "be good with.",
+   "ps": "bi ɡˈʊd wɪð .",
+   "file": "audio/w/be-good-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "volunteer",
+   "pos": "v.",
+   "key": "volunteer",
+   "text": "volunteer.",
+   "ps": "vˌɑləntˈɪɹ .",
+   "file": "audio/w/volunteer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "at a time",
+   "pos": "phr.",
+   "key": "at-a-time",
+   "text": "at a time.",
+   "ps": "æt ɐ tˈIm .",
+   "file": "audio/w/at-a-time.opus"
+  },
+  {
+   "kind": "w",
+   "w": "repair",
+   "pos": "v.",
+   "key": "repair",
+   "text": "repair.",
+   "ps": "ɹəpˈɛɹ .",
+   "file": "audio/w/repair.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fix up",
+   "pos": "phr.",
+   "key": "fix-up",
+   "text": "fix up.",
+   "ps": "fˈɪks ˌʌp .",
+   "file": "audio/w/fix-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "skill",
+   "pos": "n.",
+   "key": "skill",
+   "text": "skill.",
+   "ps": "skˈɪl .",
+   "file": "audio/w/skill.opus"
+  },
+  {
+   "kind": "w",
+   "w": "put off",
+   "pos": "phr.",
+   "key": "put-off",
+   "text": "put off.",
+   "ps": "pˌʊt ˈɔf .",
+   "file": "audio/w/put-off.opus"
+  },
+  {
+   "kind": "w",
+   "w": "collect",
+   "pos": "v.",
+   "key": "collect",
+   "text": "collect.",
+   "ps": "kəlˈɛkt .",
+   "file": "audio/w/collect.opus"
+  },
+  {
+   "kind": "w",
+   "w": "open-minded",
+   "pos": "adj.",
+   "key": "open-minded~2b43ebfd",
+   "text": "open-minded.",
+   "ps": "ˌOpᵊnmˈIndᵻd .",
+   "file": "audio/w/open-minded~2b43ebfd.opus"
+  },
+  {
+   "kind": "w",
+   "w": "spare",
+   "pos": "adj.",
+   "key": "spare",
+   "text": "spare.",
+   "ps": "spˈɛɹ .",
+   "file": "audio/w/spare.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be good with",
+   "pos": "",
+   "key": "be-good-with",
+   "text": "be good with.",
+   "ps": "bi ɡˈʊd wɪð .",
+   "file": "audio/w/be-good-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fix up",
+   "pos": "",
+   "key": "fix-up",
+   "text": "fix up.",
+   "ps": "fˈɪks ˌʌp .",
+   "file": "audio/w/fix-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "put off",
+   "pos": "",
+   "key": "put-off",
+   "text": "put off.",
+   "ps": "pˌʊt ˈɔf .",
+   "file": "audio/w/put-off.opus"
+  },
+  {
+   "kind": "w",
+   "w": "spare time",
+   "pos": "",
+   "key": "spare-time",
+   "text": "spare time.",
+   "ps": "spˈɛɹ tˈIm .",
+   "file": "audio/w/spare-time.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wood-block printing",
+   "pos": "n.",
+   "key": "wood-block-printing~b8723301",
+   "text": "wood-block printing.",
+   "ps": "wˌʊdblˈɑk pɹˈɪntɪŋ .",
+   "file": "audio/w/wood-block-printing~b8723301.opus"
+  },
+  {
+   "kind": "w",
+   "w": "craft",
+   "pos": "n.",
+   "key": "craft",
+   "text": "craft.",
+   "ps": "kɹˈæft .",
+   "file": "audio/w/craft.opus"
+  },
+  {
+   "kind": "w",
+   "w": "video link",
+   "pos": "n.",
+   "key": "video-link",
+   "text": "video link.",
+   "ps": "vˈɪdiO lˈɪŋk .",
+   "file": "audio/w/video-link.opus"
+  },
+  {
+   "kind": "w",
+   "w": "traditionally",
+   "pos": "adv.",
+   "key": "traditionally",
+   "text": "traditionally.",
+   "ps": "tɹədˈɪʃᵊnəli .",
+   "file": "audio/w/traditionally.opus"
+  },
+  {
+   "kind": "w",
+   "w": "economic power",
+   "pos": "n.",
+   "key": "economic-power",
+   "text": "economic power.",
+   "ps": "ˌɛkənˈɑmɪk pˈWəɹ .",
+   "file": "audio/w/economic-power.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cooperation",
+   "pos": "n.",
+   "key": "cooperation",
+   "text": "cooperation.",
+   "ps": "kOˌɑpəɹˈAʃən .",
+   "file": "audio/w/cooperation.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the rise",
+   "pos": "phr.",
+   "key": "on-the-rise",
+   "text": "on the rise.",
+   "ps": "ˌɔn ðə ɹˈIz .",
+   "file": "audio/w/on-the-rise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "aim at",
+   "pos": "phr.",
+   "key": "aim-at",
+   "text": "aim at.",
+   "ps": "ˈAm æt .",
+   "file": "audio/w/aim-at.opus"
+  },
+  {
+   "kind": "w",
+   "w": "handicraft",
+   "pos": "n.",
+   "key": "handicraft",
+   "text": "handicraft.",
+   "ps": "hˈændikɹˌæft .",
+   "file": "audio/w/handicraft.opus"
+  },
+  {
+   "kind": "w",
+   "w": "civilization",
+   "pos": "n.",
+   "key": "civilization",
+   "text": "civilization.",
+   "ps": "sˌɪvələzˈAʃən .",
+   "file": "audio/w/civilization.opus"
+  },
+  {
+   "kind": "w",
+   "w": "innovation",
+   "pos": "n.",
+   "key": "innovation",
+   "text": "innovation.",
+   "ps": "ˌɪnəvˈAʃən .",
+   "file": "audio/w/innovation.opus"
+  },
+  {
+   "kind": "w",
+   "w": "deepen",
+   "pos": "v.",
+   "key": "deepen",
+   "text": "deepen.",
+   "ps": "dˈipən .",
+   "file": "audio/w/deepen.opus"
+  },
+  {
+   "kind": "w",
+   "w": "generation",
+   "pos": "n.",
+   "key": "generation",
+   "text": "generation.",
+   "ps": "ʤˌɛnəɹˈAʃən .",
+   "file": "audio/w/generation.opus"
+  },
+  {
+   "kind": "w",
+   "w": "nourish",
+   "pos": "v.",
+   "key": "nourish",
+   "text": "nourish.",
+   "ps": "nˈɜɹɪʃ .",
+   "file": "audio/w/nourish.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cultural exchange",
+   "pos": "",
+   "key": "cultural-exchange",
+   "text": "cultural exchange.",
+   "ps": "kˈʌlʧəɹəl ɪksʧˈAnʤ .",
+   "file": "audio/w/cultural-exchange.opus"
+  },
+  {
+   "kind": "w",
+   "w": "video link",
+   "pos": "",
+   "key": "video-link",
+   "text": "video link.",
+   "ps": "vˈɪdiO lˈɪŋk .",
+   "file": "audio/w/video-link.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the rise",
+   "pos": "",
+   "key": "on-the-rise",
+   "text": "on the rise.",
+   "ps": "ˌɔn ðə ɹˈIz .",
+   "file": "audio/w/on-the-rise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "aim at",
+   "pos": "",
+   "key": "aim-at",
+   "text": "aim at.",
+   "ps": "ˈAm æt .",
+   "file": "audio/w/aim-at.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pilot",
+   "pos": "n.",
+   "key": "pilot",
+   "text": "pilot.",
+   "ps": "pˈIlət .",
+   "file": "audio/w/pilot.opus"
+  },
+  {
+   "kind": "w",
+   "w": "set a new world record",
+   "pos": "phr.",
+   "key": "set-a-new-world-record",
+   "text": "set a new world record.",
+   "ps": "sˈɛt ɐ nˈu wˈɜɹld ɹˈɛkəɹd .",
+   "file": "audio/w/set-a-new-world-record.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cover",
+   "pos": "v.",
+   "key": "cover",
+   "text": "cover.",
+   "ps": "kˈʌvəɹ .",
+   "file": "audio/w/cover.opus"
+  },
+  {
+   "kind": "w",
+   "w": "continent",
+   "pos": "n.",
+   "key": "continent",
+   "text": "continent.",
+   "ps": "kˈɑntᵊnənt .",
+   "file": "audio/w/continent.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be supposed to",
+   "pos": "phr.",
+   "key": "be-supposed-to",
+   "text": "be supposed to.",
+   "ps": "bi səpˈOzd tu .",
+   "file": "audio/w/be-supposed-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grounded",
+   "pos": "adj.",
+   "key": "grounded",
+   "text": "grounded.",
+   "ps": "ɡɹˈWndᵻd .",
+   "file": "audio/w/grounded.opus"
+  },
+  {
+   "kind": "w",
+   "w": "head west",
+   "pos": "phr.",
+   "key": "head-west",
+   "text": "head west.",
+   "ps": "hˈɛd wˈɛst .",
+   "file": "audio/w/head-west.opus"
+  },
+  {
+   "kind": "w",
+   "w": "force",
+   "pos": "v.",
+   "key": "force",
+   "text": "force.",
+   "ps": "fˈɔɹs .",
+   "file": "audio/w/force.opus"
+  },
+  {
+   "kind": "w",
+   "w": "opposite",
+   "pos": "prep./adj.",
+   "key": "opposite",
+   "text": "opposite.",
+   "ps": "ˈɑpəzət .",
+   "file": "audio/w/opposite.opus"
+  },
+  {
+   "kind": "w",
+   "w": "requirement",
+   "pos": "n.",
+   "key": "requirement",
+   "text": "requirement.",
+   "ps": "ɹəkwˈIəɹmᵊnt .",
+   "file": "audio/w/requirement.opus"
+  },
+  {
+   "kind": "w",
+   "w": "accompany",
+   "pos": "v.",
+   "key": "accompany",
+   "text": "accompany.",
+   "ps": "əkˈʌmpᵊni .",
+   "file": "audio/w/accompany.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gain",
+   "pos": "v.",
+   "key": "gain",
+   "text": "gain.",
+   "ps": "ɡˈAn .",
+   "file": "audio/w/gain.opus"
+  },
+  {
+   "kind": "w",
+   "w": "license",
+   "pos": "n.",
+   "key": "license",
+   "text": "license.",
+   "ps": "lˈIsᵊns .",
+   "file": "audio/w/license.opus"
+  },
+  {
+   "kind": "w",
+   "w": "astronaut",
+   "pos": "n.",
+   "key": "astronaut",
+   "text": "astronaut.",
+   "ps": "ˈæstɹənˌɔt .",
+   "file": "audio/w/astronaut.opus"
+  },
+  {
+   "kind": "w",
+   "w": "aviation",
+   "pos": "n.",
+   "key": "aviation",
+   "text": "aviation.",
+   "ps": "ˌAviˈAʃən .",
+   "file": "audio/w/aviation.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ambitious",
+   "pos": "adj.",
+   "key": "ambitious",
+   "text": "ambitious.",
+   "ps": "æmbˈɪʃəs .",
+   "file": "audio/w/ambitious.opus"
+  },
+  {
+   "kind": "w",
+   "w": "set a world record",
+   "pos": "",
+   "key": "set-a-world-record",
+   "text": "set a world record.",
+   "ps": "sˈɛt ɐ wˈɜɹld ɹˈɛkəɹd .",
+   "file": "audio/w/set-a-world-record.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be supposed to do",
+   "pos": "",
+   "key": "be-supposed-to-do",
+   "text": "be supposed to do.",
+   "ps": "bi səpˈOzd tə dˈu .",
+   "file": "audio/w/be-supposed-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "keep sb. grounded",
+   "pos": "",
+   "key": "keep-sb-grounded~782852f1",
+   "text": "keep somebody grounded.",
+   "ps": "kˈip sˈʌmbədi ɡɹˈWndᵻd .",
+   "file": "audio/w/keep-sb-grounded~782852f1.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pilot's license",
+   "pos": "",
+   "key": "pilot-s-license~16d38b10",
+   "text": "pilot's license.",
+   "ps": "pˈIləts lˈIsᵊns .",
+   "file": "audio/w/pilot-s-license~16d38b10.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make one's dream come true",
+   "pos": "",
+   "key": "make-one-s-dream-come-true~d3072a9e",
+   "text": "make one's dream come true.",
+   "ps": "mˌAk wˈʌnz dɹˈim kˈʌm tɹˈu .",
+   "file": "audio/w/make-one-s-dream-come-true~d3072a9e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "seaside",
+   "pos": "adj.",
+   "key": "seaside",
+   "text": "seaside.",
+   "ps": "sˈisˌId .",
+   "file": "audio/w/seaside.opus"
+  },
+  {
+   "kind": "w",
+   "w": "lifestyle",
+   "pos": "n.",
+   "key": "lifestyle",
+   "text": "lifestyle.",
+   "ps": "lˈIfstˌIl .",
+   "file": "audio/w/lifestyle.opus"
+  },
+  {
+   "kind": "w",
+   "w": "lane",
+   "pos": "n.",
+   "key": "lane",
+   "text": "lane.",
+   "ps": "lˈAn .",
+   "file": "audio/w/lane.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sea-crossing bridge",
+   "pos": "n.",
+   "key": "sea-crossing-bridge~eee1eca8",
+   "text": "sea-crossing bridge.",
+   "ps": "sˌikɹˈɔsɪŋ bɹˈɪʤ .",
+   "file": "audio/w/sea-crossing-bridge~eee1eca8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "little known",
+   "pos": "adj.",
+   "key": "little-known",
+   "text": "little known.",
+   "ps": "lˈɪTᵊl nˈOn .",
+   "file": "audio/w/little-known.opus"
+  },
+  {
+   "kind": "w",
+   "w": "graduation",
+   "pos": "n.",
+   "key": "graduation",
+   "text": "graduation.",
+   "ps": "ɡɹˌæʤʊˈAʃən .",
+   "file": "audio/w/graduation.opus"
+  },
+  {
+   "kind": "w",
+   "w": "completely",
+   "pos": "adv.",
+   "key": "completely",
+   "text": "completely.",
+   "ps": "kəmplˈitli .",
+   "file": "audio/w/completely.opus"
+  },
+  {
+   "kind": "w",
+   "w": "entertainment",
+   "pos": "n.",
+   "key": "entertainment",
+   "text": "entertainment.",
+   "ps": "ˌɛntəɹtˈAnmənt .",
+   "file": "audio/w/entertainment.opus"
+  },
+  {
+   "kind": "w",
+   "w": "admire",
+   "pos": "v.",
+   "key": "admire",
+   "text": "admire.",
+   "ps": "ədmˈIəɹ .",
+   "file": "audio/w/admire.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be tired of",
+   "pos": "phr.",
+   "key": "be-tired-of",
+   "text": "be tired of.",
+   "ps": "bi tˈIəɹd ʌv .",
+   "file": "audio/w/be-tired-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take place",
+   "pos": "phr.",
+   "key": "take-place",
+   "text": "take place.",
+   "ps": "tˈAk plˈAs .",
+   "file": "audio/w/take-place.opus"
+  },
+  {
+   "kind": "w",
+   "w": "convenience",
+   "pos": "n.",
+   "key": "convenience",
+   "text": "convenience.",
+   "ps": "kənvˈinjəns .",
+   "file": "audio/w/convenience.opus"
+  },
+  {
+   "kind": "w",
+   "w": "enable sb. to do",
+   "pos": "phr.",
+   "key": "enable-sb-to-do~e97cd65d",
+   "text": "enable somebody to do.",
+   "ps": "ɪnˈAbᵊl sˈʌmbədi tə dˈu .",
+   "file": "audio/w/enable-sb-to-do~e97cd65d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "quality of life",
+   "pos": "n.",
+   "key": "quality-of-life",
+   "text": "quality of life.",
+   "ps": "kwˈɑləTi ʌv lˈIf .",
+   "file": "audio/w/quality-of-life.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tourist attraction",
+   "pos": "n.",
+   "key": "tourist-attraction",
+   "text": "tourist attraction.",
+   "ps": "tˈʊɹɪst ətɹˈækʃən .",
+   "file": "audio/w/tourist-attraction.opus"
+  },
+  {
+   "kind": "w",
+   "w": "live with",
+   "pos": "phr.",
+   "key": "live-with",
+   "text": "live with.",
+   "ps": "lˈɪv wɪð .",
+   "file": "audio/w/live-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in a positive light",
+   "pos": "phr.",
+   "key": "in-a-positive-light",
+   "text": "in a positive light.",
+   "ps": "ɪn ɐ pˈɑzəTɪv lˈIt .",
+   "file": "audio/w/in-a-positive-light.opus"
+  },
+  {
+   "kind": "w",
+   "w": "witness",
+   "pos": "v.",
+   "key": "witness",
+   "text": "witness.",
+   "ps": "wˈɪtnəs .",
+   "file": "audio/w/witness.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have confidence in",
+   "pos": "phr.",
+   "key": "have-confidence-in",
+   "text": "have confidence in.",
+   "ps": "hæv kˈɑnfədᵊns ˈɪn .",
+   "file": "audio/w/have-confidence-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sea-crossing bridge",
+   "pos": "",
+   "key": "sea-crossing-bridge~eee1eca8",
+   "text": "sea-crossing bridge.",
+   "ps": "sˌikɹˈɔsɪŋ bɹˈɪʤ .",
+   "file": "audio/w/sea-crossing-bridge~eee1eca8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be little known",
+   "pos": "",
+   "key": "be-little-known",
+   "text": "be little known.",
+   "ps": "bi lˈɪTᵊl nˈOn .",
+   "file": "audio/w/be-little-known.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be tired of",
+   "pos": "",
+   "key": "be-tired-of",
+   "text": "be tired of.",
+   "ps": "bi tˈIəɹd ʌv .",
+   "file": "audio/w/be-tired-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take place",
+   "pos": "",
+   "key": "take-place",
+   "text": "take place.",
+   "ps": "tˈAk plˈAs .",
+   "file": "audio/w/take-place.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tourist attraction",
+   "pos": "",
+   "key": "tourist-attraction",
+   "text": "tourist attraction.",
+   "ps": "tˈʊɹɪst ətɹˈækʃən .",
+   "file": "audio/w/tourist-attraction.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in a positive light",
+   "pos": "",
+   "key": "in-a-positive-light",
+   "text": "in a positive light.",
+   "ps": "ɪn ɐ pˈɑzəTɪv lˈIt .",
+   "file": "audio/w/in-a-positive-light.opus"
+  },
+  {
+   "kind": "w",
+   "w": "own",
+   "pos": "v.",
+   "key": "own",
+   "text": "own.",
+   "ps": "ˈOn .",
+   "file": "audio/w/own.opus"
+  },
+  {
+   "kind": "w",
+   "w": "popular among",
+   "pos": "phr.",
+   "key": "popular-among",
+   "text": "popular among.",
+   "ps": "pˈɑpjələɹ əmˈʌŋ .",
+   "file": "audio/w/popular-among.opus"
+  },
+  {
+   "kind": "w",
+   "w": "treat ... as ...",
+   "pos": "phr.",
+   "key": "treat-as~db4b86f9",
+   "text": "treat something as something.",
+   "ps": "tɹˈit sˈʌmθˌɪŋ ˌæz sˈʌmθˌɪŋ .",
+   "file": "audio/w/treat-as~db4b86f9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "throw away",
+   "pos": "phr.",
+   "key": "throw-away",
+   "text": "throw away.",
+   "ps": "θɹˈO əwˈA .",
+   "file": "audio/w/throw-away.opus"
+  },
+  {
+   "kind": "w",
+   "w": "end up in",
+   "pos": "phr.",
+   "key": "end-up-in",
+   "text": "end up in.",
+   "ps": "ˈɛnd ˌʌp ˈɪn .",
+   "file": "audio/w/end-up-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be produced from",
+   "pos": "phr.",
+   "key": "be-produced-from",
+   "text": "be produced from.",
+   "ps": "bi pɹədˈust fɹʌm .",
+   "file": "audio/w/be-produced-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be harmful to",
+   "pos": "phr.",
+   "key": "be-harmful-to",
+   "text": "be harmful to.",
+   "ps": "bi hˈɑɹmfᵊl tu .",
+   "file": "audio/w/be-harmful-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "no longer",
+   "pos": "phr.",
+   "key": "no-longer",
+   "text": "no longer.",
+   "ps": "nˈO lˈɔŋɡəɹ .",
+   "file": "audio/w/no-longer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make use of",
+   "pos": "phr.",
+   "key": "make-use-of",
+   "text": "make use of.",
+   "ps": "mˌAk jˈus ʌv .",
+   "file": "audio/w/make-use-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "store",
+   "pos": "v.",
+   "key": "store",
+   "text": "store.",
+   "ps": "stˈɔɹ .",
+   "file": "audio/w/store.opus"
+  },
+  {
+   "kind": "w",
+   "w": "for sale",
+   "pos": "phr.",
+   "key": "for-sale",
+   "text": "for sale.",
+   "ps": "fɔɹ sˈAl .",
+   "file": "audio/w/for-sale.opus"
+  },
+  {
+   "kind": "w",
+   "w": "choice",
+   "pos": "n.",
+   "key": "choice",
+   "text": "choice.",
+   "ps": "ʧˈYs .",
+   "file": "audio/w/choice.opus"
+  },
+  {
+   "kind": "w",
+   "w": "convenient",
+   "pos": "adj.",
+   "key": "convenient",
+   "text": "convenient.",
+   "ps": "kənvˈinjənt .",
+   "file": "audio/w/convenient.opus"
+  },
+  {
+   "kind": "w",
+   "w": "valuable",
+   "pos": "adj.",
+   "key": "valuable",
+   "text": "valuable.",
+   "ps": "vˈæljəwəbᵊl .",
+   "file": "audio/w/valuable.opus"
+  },
+  {
+   "kind": "w",
+   "w": "as long as",
+   "pos": "conj.",
+   "key": "as-long-as",
+   "text": "as long as.",
+   "ps": "æz lˈɔŋ æz .",
+   "file": "audio/w/as-long-as.opus"
+  },
+  {
+   "kind": "w",
+   "w": "end up in",
+   "pos": "",
+   "key": "end-up-in",
+   "text": "end up in.",
+   "ps": "ˈɛnd ˌʌp ˈɪn .",
+   "file": "audio/w/end-up-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be harmful to",
+   "pos": "",
+   "key": "be-harmful-to",
+   "text": "be harmful to.",
+   "ps": "bi hˈɑɹmfᵊl tu .",
+   "file": "audio/w/be-harmful-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make use of",
+   "pos": "",
+   "key": "make-use-of",
+   "text": "make use of.",
+   "ps": "mˌAk jˈus ʌv .",
+   "file": "audio/w/make-use-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "put ... online for sale",
+   "pos": "",
+   "key": "put-online-for-sale~ba445c57",
+   "text": "put something online for sale.",
+   "ps": "pˌʊt sˈʌmθˌɪŋ ˌɑnlˈIn fɔɹ sˈAl .",
+   "file": "audio/w/put-online-for-sale~ba445c57.opus"
+  },
+  {
+   "kind": "w",
+   "w": "as long as",
+   "pos": "",
+   "key": "as-long-as",
+   "text": "as long as.",
+   "ps": "æz lˈɔŋ æz .",
+   "file": "audio/w/as-long-as.opus"
+  },
+  {
+   "kind": "w",
+   "w": "turn ... into ...",
+   "pos": "",
+   "key": "turn-into~7329ecf0",
+   "text": "turn something into something.",
+   "ps": "tˈɜɹn sˈʌmθˌɪŋ ˈɪntu sˈʌmθˌɪŋ .",
+   "file": "audio/w/turn-into~7329ecf0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "empathy",
+   "pos": "n.",
+   "key": "empathy",
+   "text": "empathy.",
+   "ps": "ˈɛmpəθi .",
+   "file": "audio/w/empathy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "judgment",
+   "pos": "n.",
+   "key": "judgment",
+   "text": "judgment.",
+   "ps": "ʤˈʌʤmənt .",
+   "file": "audio/w/judgment.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pick up on",
+   "pos": "phr.",
+   "key": "pick-up-on",
+   "text": "pick up on.",
+   "ps": "pˈɪk ˌʌp ˌɔn .",
+   "file": "audio/w/pick-up-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "figure out",
+   "pos": "phr.",
+   "key": "figure-out",
+   "text": "figure out.",
+   "ps": "fˈɪɡjəɹ ˈWt .",
+   "file": "audio/w/figure-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "emotional intelligence",
+   "pos": "n.",
+   "key": "emotional-intelligence",
+   "text": "emotional intelligence.",
+   "ps": "əmˈOʃᵊnəl ɪntˈɛləʤᵊns .",
+   "file": "audio/w/emotional-intelligence.opus"
+  },
+  {
+   "kind": "w",
+   "w": "conflict",
+   "pos": "n.",
+   "key": "conflict",
+   "text": "conflict.",
+   "ps": "kˈɑnflˌɪkt .",
+   "file": "audio/w/conflict.opus"
+  },
+  {
+   "kind": "w",
+   "w": "argumentative",
+   "pos": "adj.",
+   "key": "argumentative",
+   "text": "argumentative.",
+   "ps": "ˌɑɹɡjəmˈɛntəTɪv .",
+   "file": "audio/w/argumentative.opus"
+  },
+  {
+   "kind": "w",
+   "w": "active listening",
+   "pos": "n.",
+   "key": "active-listening",
+   "text": "active listening.",
+   "ps": "ˈæktɪv lˈɪsənɪŋ .",
+   "file": "audio/w/active-listening.opus"
+  },
+  {
+   "kind": "w",
+   "w": "eye contact",
+   "pos": "n.",
+   "key": "eye-contact",
+   "text": "eye contact.",
+   "ps": "ˈI kˈɑntækt .",
+   "file": "audio/w/eye-contact.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in someone's shoes",
+   "pos": "phr.",
+   "key": "in-someone-s-shoes~697e36ec",
+   "text": "in someone's shoes.",
+   "ps": "ɪn sˈʌmwˌʌnz ʃˈuz .",
+   "file": "audio/w/in-someone-s-shoes~697e36ec.opus"
+  },
+  {
+   "kind": "w",
+   "w": "alike",
+   "pos": "adj.",
+   "key": "alike",
+   "text": "alike.",
+   "ps": "əlˈIk .",
+   "file": "audio/w/alike.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in common",
+   "pos": "phr.",
+   "key": "in-common",
+   "text": "in common.",
+   "ps": "ɪn kˈɑmən .",
+   "file": "audio/w/in-common.opus"
+  },
+  {
+   "kind": "w",
+   "w": "quality",
+   "pos": "n.",
+   "key": "quality",
+   "text": "quality.",
+   "ps": "kwˈɑləTi .",
+   "file": "audio/w/quality.opus"
+  },
+  {
+   "kind": "w",
+   "w": "so as to",
+   "pos": "phr.",
+   "key": "so-as-to",
+   "text": "so as to.",
+   "ps": "sˈO æz tu .",
+   "file": "audio/w/so-as-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "put oneself in someone's position / shoes",
+   "pos": "",
+   "key": "put-oneself-in-someone-s-position-shoes~ef8a96dd",
+   "text": "put oneself in someone's position or shoes.",
+   "ps": "pˌʊt wˌʌnsˈɛlf ɪn sˈʌmwˌʌnz pəzˈɪʃən ɔɹ ʃˈuz .",
+   "file": "audio/w/put-oneself-in-someone-s-position-shoes~ef8a96dd.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pick up on",
+   "pos": "",
+   "key": "pick-up-on",
+   "text": "pick up on.",
+   "ps": "pˈɪk ˌʌp ˌɔn .",
+   "file": "audio/w/pick-up-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "emotional intelligence",
+   "pos": "",
+   "key": "emotional-intelligence",
+   "text": "emotional intelligence.",
+   "ps": "əmˈOʃᵊnəl ɪntˈɛləʤᵊns .",
+   "file": "audio/w/emotional-intelligence.opus"
+  },
+  {
+   "kind": "w",
+   "w": "interpersonal conflicts",
+   "pos": "",
+   "key": "interpersonal-conflicts",
+   "text": "interpersonal conflicts.",
+   "ps": "ˌɪntəɹpˈɜɹsᵊnəl kˈɑnflˌɪkts .",
+   "file": "audio/w/interpersonal-conflicts.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in common",
+   "pos": "",
+   "key": "in-common",
+   "text": "in common.",
+   "ps": "ɪn kˈɑmən .",
+   "file": "audio/w/in-common.opus"
+  },
+  {
+   "kind": "w",
+   "w": "last name / family name",
+   "pos": "",
+   "key": "last-name-family-name~c67449ae",
+   "text": "last name or family name.",
+   "ps": "lˈæst nˈAm ɔɹ fˈæmᵊli nˈAm .",
+   "file": "audio/w/last-name-family-name~c67449ae.opus"
+  },
+  {
+   "kind": "w",
+   "w": "birthday",
+   "pos": "n.",
+   "key": "birthday",
+   "text": "birthday.",
+   "ps": "bˈɜɹθdˌA .",
+   "file": "audio/w/birthday.opus"
+  },
+  {
+   "kind": "w",
+   "w": "travel by train",
+   "pos": "",
+   "key": "travel-by-train",
+   "text": "travel by train.",
+   "ps": "tɹˈævᵊl bI tɹˈAn .",
+   "file": "audio/w/travel-by-train.opus"
+  },
+  {
+   "kind": "w",
+   "w": "like",
+   "pos": "",
+   "key": "like",
+   "text": "like.",
+   "ps": "lˈIk .",
+   "file": "audio/w/like.opus"
+  },
+  {
+   "kind": "w",
+   "w": "water the flowers",
+   "pos": "",
+   "key": "water-the-flowers",
+   "text": "water the flowers.",
+   "ps": "wˈɔTəɹ ðə flˈWəɹz .",
+   "file": "audio/w/water-the-flowers.opus"
+  },
+  {
+   "kind": "w",
+   "w": "harbor",
+   "pos": "n.",
+   "key": "harbor",
+   "text": "harbor.",
+   "ps": "hˈɑɹbəɹ .",
+   "file": "audio/w/harbor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "filled with",
+   "pos": "phr.",
+   "key": "filled-with",
+   "text": "filled with.",
+   "ps": "fˈɪld wɪð .",
+   "file": "audio/w/filled-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "move",
+   "pos": "v.",
+   "key": "move",
+   "text": "move.",
+   "ps": "mˈuv .",
+   "file": "audio/w/move.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fail an exam",
+   "pos": "phr.",
+   "key": "fail-an-exam",
+   "text": "fail an exam.",
+   "ps": "fˈAl ɐn ɪɡzˈæm .",
+   "file": "audio/w/fail-an-exam.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hopeless",
+   "pos": "adj.",
+   "key": "hopeless",
+   "text": "hopeless.",
+   "ps": "hˈOpləs .",
+   "file": "audio/w/hopeless.opus"
+  },
+  {
+   "kind": "w",
+   "w": "instead of",
+   "pos": "phr.",
+   "key": "instead-of",
+   "text": "instead of.",
+   "ps": "ɪnstˈɛd ʌv .",
+   "file": "audio/w/instead-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "blame",
+   "pos": "v.",
+   "key": "blame",
+   "text": "blame.",
+   "ps": "blˈAm .",
+   "file": "audio/w/blame.opus"
+  },
+  {
+   "kind": "w",
+   "w": "patiently",
+   "pos": "adv.",
+   "key": "patiently",
+   "text": "patiently.",
+   "ps": "pˈAʃᵊntli .",
+   "file": "audio/w/patiently.opus"
+  },
+  {
+   "kind": "w",
+   "w": "review",
+   "pos": "v.",
+   "key": "review",
+   "text": "review.",
+   "ps": "ɹəvjˈu .",
+   "file": "audio/w/review.opus"
+  },
+  {
+   "kind": "w",
+   "w": "encouragement",
+   "pos": "n.",
+   "key": "encouragement",
+   "text": "encouragement.",
+   "ps": "ɪnkˈɜɹɪʤmᵊnt .",
+   "file": "audio/w/encouragement.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cheer sb. up",
+   "pos": "phr.",
+   "key": "cheer-sb-up~1adff50c",
+   "text": "cheer somebody up.",
+   "ps": "ʧˈɪɹ sˈʌmbədi ˌʌp .",
+   "file": "audio/w/cheer-sb-up~1adff50c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "priceless",
+   "pos": "adj.",
+   "key": "priceless",
+   "text": "priceless.",
+   "ps": "pɹˈIsləs .",
+   "file": "audio/w/priceless.opus"
+  },
+  {
+   "kind": "w",
+   "w": "harmonious",
+   "pos": "adj.",
+   "key": "harmonious",
+   "text": "harmonious.",
+   "ps": "hɑɹmˈOniəs .",
+   "file": "audio/w/harmonious.opus"
+  },
+  {
+   "kind": "w",
+   "w": "atmosphere",
+   "pos": "n.",
+   "key": "atmosphere",
+   "text": "atmosphere.",
+   "ps": "ˈætməsfˌɪɹ .",
+   "file": "audio/w/atmosphere.opus"
+  },
+  {
+   "kind": "w",
+   "w": "whenever possible",
+   "pos": "phr.",
+   "key": "whenever-possible",
+   "text": "whenever possible.",
+   "ps": "wənˈɛvəɹ pˈɑsəbᵊl .",
+   "file": "audio/w/whenever-possible.opus"
+  },
+  {
+   "kind": "w",
+   "w": "value",
+   "pos": "v.",
+   "key": "value",
+   "text": "value.",
+   "ps": "vˈælju .",
+   "file": "audio/w/value.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grateful",
+   "pos": "adj.",
+   "key": "grateful",
+   "text": "grateful.",
+   "ps": "ɡɹˈAtfᵊl .",
+   "file": "audio/w/grateful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "instead of",
+   "pos": "",
+   "key": "instead-of",
+   "text": "instead of.",
+   "ps": "ɪnstˈɛd ʌv .",
+   "file": "audio/w/instead-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cheer sb. up",
+   "pos": "",
+   "key": "cheer-sb-up~1adff50c",
+   "text": "cheer somebody up.",
+   "ps": "ʧˈɪɹ sˈʌmbədi ˌʌp .",
+   "file": "audio/w/cheer-sb-up~1adff50c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "communicate openly",
+   "pos": "",
+   "key": "communicate-openly",
+   "text": "communicate openly.",
+   "ps": "kəmjˈunəkˌAt ˈOpᵊnli .",
+   "file": "audio/w/communicate-openly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "share housework",
+   "pos": "",
+   "key": "share-housework",
+   "text": "share housework.",
+   "ps": "ʃˈɛɹ hˈWswˌɜɹk .",
+   "file": "audio/w/share-housework.opus"
+  },
+  {
+   "kind": "w",
+   "w": "last name",
+   "pos": "n.",
+   "key": "last-name",
+   "text": "last name.",
+   "ps": "lˈæst nˈAm .",
+   "file": "audio/w/last-name.opus"
+  },
+  {
+   "kind": "w",
+   "w": "first name",
+   "pos": "n.",
+   "key": "first-name",
+   "text": "first name.",
+   "ps": "fˈɜɹst nˈAm .",
+   "file": "audio/w/first-name.opus"
+  },
+  {
+   "kind": "w",
+   "w": "February",
+   "pos": "n.",
+   "key": "february~fca77633",
+   "text": "February.",
+   "ps": "fˈɛbjəwˌɛɹi .",
+   "file": "audio/w/february~fca77633.opus"
+  },
+  {
+   "kind": "w",
+   "w": "by train",
+   "pos": "phr.",
+   "key": "by-train",
+   "text": "by train.",
+   "ps": "bI tɹˈAn .",
+   "file": "audio/w/by-train.opus"
+  },
+  {
+   "kind": "w",
+   "w": "travel",
+   "pos": "v.",
+   "key": "travel",
+   "text": "travel.",
+   "ps": "tɹˈævᵊl .",
+   "file": "audio/w/travel.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tennis",
+   "pos": "n.",
+   "key": "tennis",
+   "text": "tennis.",
+   "ps": "tˈɛnəs .",
+   "file": "audio/w/tennis.opus"
+  },
+  {
+   "kind": "w",
+   "w": "like ... best",
+   "pos": "phr.",
+   "key": "like-best~6135f54e",
+   "text": "like something best.",
+   "ps": "lˈIk sˈʌmθˌɪŋ bˈɛst .",
+   "file": "audio/w/like-best~6135f54e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "water",
+   "pos": "v.",
+   "key": "water",
+   "text": "water.",
+   "ps": "wˈɔTəɹ .",
+   "file": "audio/w/water.opus"
+  },
+  {
+   "kind": "w",
+   "w": "garden",
+   "pos": "n.",
+   "key": "garden",
+   "text": "garden.",
+   "ps": "ɡˈɑɹdən .",
+   "file": "audio/w/garden.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "As the show ended, the main performer from New York City Ballet (NYCB), the company's first Chinese principal dancer (首席舞者) in 74 years, Chun Wai Chan once again impressed (给……留下深刻印象) all the people with his wonderful performance in George Balanchine's The Nutcracker (《胡桃夹子》).",
+   "key": "60fbc0d4",
+   "text": "As the show ended, the main performer from New York City Ballet (NYCB), the company's first Chinese principal dancer in 74 years, Chun Wai Chan once again impressed all the people with his wonderful performance in George Balanchine's The Nutcracker.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/60fbc0d4.opus",
+   "ps": "ˌæz ðə ʃˈO ˈɛndᵻd , ðə mˈAn pəɹfˈɔɹməɹ fɹʌm nˈu jˈɔɹk sˈɪTi bælˈA ( ˌɛnwˌIsˌibˈi ) , ðə kˈʌmpᵊniz fˈɜɹst ʧˌInˈiz pɹˈɪnsəpᵊl dˈænsəɹ ɪn sˈɛvənti fˈɔɹ jˈɪɹz , ʧwˈən wˈI ʧˈæn wˈʌns əɡˈɛn ɪmpɹˈɛst ˈɔl ðə pˈipᵊl wɪð hɪz wˈʌndəɹfᵊl pəɹfˈɔɹməns ɪn ʤˈɔɹʤ bˈælənʧˌinz ðə nˈʌtkɹˌækəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Chan has been interested in dance since childhood.",
+   "key": "1ae1e874",
+   "text": "Chan has been interested in dance since childhood.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/1ae1e874.opus",
+   "ps": "ʧˈæn hæz bɪn ˈɪntɹəstᵻd ɪn dˈæns sˈɪns ʧˈIldhˌʊd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "But his parents preferred him to be a doctor or a lawyer in the future.",
+   "key": "086e2d73",
+   "text": "But his parents preferred him to be a doctor or a lawyer in the future.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/086e2d73.opus",
+   "ps": "bˌʌt hɪz pˈɛɹᵊnts pɹifˈɜɹd hˌɪm tə bi ɐ dˈɑktəɹ ɔɹ ɐ lˈYəɹ ɪn ðə fjˈuʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The boy then wrote a seven-page letter to his parents to describe his decision to study dance.",
+   "key": "4b6fc8ad",
+   "text": "The boy then wrote a seven-page letter to his parents to describe his decision to study dance.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/4b6fc8ad.opus",
+   "ps": "ðə bˈY ðˈɛn ɹˈOt ɐ sˌɛvənpˈAʤ lˈɛTəɹ tə hɪz pˈɛɹᵊnts tə dəskɹˈIb hɪz dəsˈɪʒᵊn tə stˈʌdi dˈæns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Thanks to the letter, Chan got the support of his family. And he started to follow his dream.",
+   "key": "2f77b809",
+   "text": "Thanks to the letter, Chan got the support of his family. And he started to follow his dream.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/2f77b809.opus",
+   "ps": "θˈæŋks tə ðə lˈɛTəɹ , ʧˈæn ɡɑt ðə səpˈɔɹt ʌv hɪz fˈæmᵊli . ˌænd hi stˈɑɹTᵻd tə fˈɑlO hɪz dɹˈim ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "In 2010, Chan entered the Prix de Lausanne (洛桑国际芭蕾舞大赛) and won the chance to study with Houston Ballet II.",
+   "key": "d0af305a",
+   "text": "In 2010, Chan entered the Prix de Lausanne and won the chance to study with Houston Ballet II.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/d0af305a.opus",
+   "ps": "ɪn twˈɛnti tˈɛn , ʧˈæn ˈɛntəɹd ðə pɹˈi də lOzˈɑn ænd wˈʌn ðə ʧˈæns tə stˈʌdi wɪð hjˈustᵊn bælˈA ˌIˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Two years later, Chan joined Houston Ballet and became a principal dancer in 2017.",
+   "key": "3265a797",
+   "text": "Two years later, Chan joined Houston Ballet and became a principal dancer in 2017.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/3265a797.opus",
+   "ps": "tˈu jˈɪɹz lˈATəɹ , ʧˈæn ʤˈYnd hjˈustᵊn bælˈA ænd bəkˈAm ɐ pɹˈɪnsəpᵊl dˈænsəɹ ɪn twˈɛnti sˌɛvəntˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He always wanted to challenge himself and learn as much as possible.",
+   "key": "0c8279fb",
+   "text": "He always wanted to challenge himself and learn as much as possible.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/0c8279fb.opus",
+   "ps": "hˌi ˈɔlwˌAz wˈɑntᵻd tə ʧˈælənʤ hɪmsˈɛlf ænd lˈɜɹn æz mˈʌʧ æz pˈɑsəbᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "So he decided to get out of the comfortable conditions and was then offered a position at the NYCB in the fall of 2020.",
+   "key": "7fe5265d",
+   "text": "So he decided to get out of the comfortable conditions and was then offered a position at the NYCB in the fall of 2020.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/7fe5265d.opus",
+   "ps": "sˌO hi dəsˈIdᵻd tə ɡɛt ˈWt ʌv ðə kˈʌmfəɹTəbᵊl kəndˈɪʃənz ænd wʌz ðˈɛn ˈɔfəɹd ɐ pəzˈɪʃən æt ði ˌɛnwˌIsˌibˈi ɪn ðə fˈɔl ʌv twˈɛnti twˈɛnti ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "In 2020, many ballet shows were called off because of the COVID-19. So Chan returned to China.",
+   "key": "de960989",
+   "text": "In 2020, many ballet shows were called off because of the COVID-19. So Chan returned to China.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/de960989.opus",
+   "ps": "ɪn twˈɛnti twˈɛnti , mˈɛni bælˈA ʃˈOz wɜɹ kˈɔld ˈɔf bəkˈʌz ʌv ðə kˈOvˌɪd nˌIntˈin . sˌO ʧˈæn ɹətˈɜɹnd tə ʧˈInə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "When he stayed in China, Chan taught ballet to rural (农村的) children.",
+   "key": "de93eb00",
+   "text": "When he stayed in China, Chan taught ballet to rural children.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/de93eb00.opus",
+   "ps": "wˌɛn hi stˈAd ɪn ʧˈInə , ʧˈæn tˈɔt bælˈA tə ɹˈʊɹᵊl ʧˈɪldɹᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Those kids, who had no idea of what ballet was at first, fell in love with this art after staying with him.",
+   "key": "cbadd583",
+   "text": "Those kids, who had no idea of what ballet was at first, fell in love with this art after staying with him.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/cbadd583.opus",
+   "ps": "ðˌOz kˈɪdz , hˌu hæd nˈO Idˈiə ʌv wˌʌt bælˈA wʌz æt fˈɜɹst , fˈɛl ɪn lˈʌv wɪð ðɪs ˈɑɹt ˈæftəɹ stˈAɪŋ wɪð hˌɪm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "To popularize ballet, he often shared ballet teaching videos on social media.",
+   "key": "9d9719c4",
+   "text": "To popularize ballet, he often shared ballet teaching videos on social media.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/9d9719c4.opus",
+   "ps": "tə pˈɑpjələɹˌIz bælˈA , hi ˈɔfᵊn ʃˈɛɹd bælˈA tˈiʧɪŋ vˈɪdiOz ˌɔn sˈOʃᵊl mˈidiə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "This provides ballet lovers with a free chance to learn.",
+   "key": "d7f7e754",
+   "text": "This provides ballet lovers with a free chance to learn.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/d7f7e754.opus",
+   "ps": "ðˌɪs pɹəvˈIdz bælˈA lˈʌvəɹz wɪð ɐ fɹˈi ʧˈæns tə lˈɜɹn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "What's more, he is also trying hard to make the Chinese culture well-known on the Western ballet stage.",
+   "key": "6eb4e9ff",
+   "text": "What's more, he is also trying hard to make the Chinese culture well-known on the Western ballet stage.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/6eb4e9ff.opus",
+   "ps": "wˌʌts mˈɔɹ , hi ɪz ˈɔlsO tɹˈIɪŋ hˈɑɹd tə mˌAk ðə ʧˌInˈiz kˈʌlʧəɹ wˌɛlnˈOn ˌɔn ðə wˈɛstəɹn bælˈA stˈAʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Chan said, \"Success depends on many parts like great physical conditions, good teachers, strong support from family and unstoppable practice.\"",
+   "key": "809857f0",
+   "text": "Chan said, \"Success depends on many parts like great physical conditions, good teachers, strong support from family and unstoppable practice.\"",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/809857f0.opus",
+   "ps": "ʧˈæn sˈɛd , “ səksˈɛs dəpˈɛndz ˌɔn mˈɛni pˈɑɹts lˈIk ɡɹˈAt fˈɪzəkᵊl kəndˈɪʃənz , ɡˈʊd tˈiʧəɹz , stɹˈɔŋ səpˈɔɹt fɹʌm fˈæmᵊli ænd ˌʌnstˈɑpəbᵊl pɹˈæktəs . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Chan returned to New York the year before last, and finally became the principal dancer with the NYCB in May, 2022.",
+   "key": "104dedbd",
+   "text": "Chan returned to New York the year before last, and finally became the principal dancer with the NYCB in May, 2022.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/104dedbd.opus",
+   "ps": "ʧˈæn ɹətˈɜɹnd tə nˈu jˈɔɹk ðə jˈɪɹ bəfˈɔɹ lˈæst , ænd fˈInᵊli bəkˈAm ðə pɹˈɪnsəpᵊl dˈænsəɹ wɪð ði ˌɛnwˌIsˌibˈi ɪn mˈA , twˈɛnti twˈɛnti tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: Can I help you?",
+   "key": "2c35103a",
+   "text": "A: Can I help you?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/2c35103a.opus",
+   "ps": "ˈA : kˌæn ˌI hˈɛlp ju ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: Yes, please. I'm looking for a shirt to go with my new suit.",
+   "key": "254e5660",
+   "text": "B: Yes, please. I'm looking for a shirt to go with my new suit.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/254e5660.opus",
+   "ps": "bˈi : jˈɛs , plˈiz . ˌIm lˈʊkɪŋ fɔɹ ɐ ʃˈɜɹt tə ɡˌO wɪð mI nˈu sˈut ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: What color are you looking for?",
+   "key": "a608afa1",
+   "text": "A: What color are you looking for?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/a608afa1.opus",
+   "ps": "ˈA : wˌʌt kˈʌləɹ ɑɹ ju lˈʊkɪŋ fɔɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: Blue.",
+   "key": "6880cc47",
+   "text": "B: Blue.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/6880cc47.opus",
+   "ps": "bˈi : blˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: What about this one? Do you like this?",
+   "key": "4195c394",
+   "text": "A: What about this one? Do you like this?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/4195c394.opus",
+   "ps": "ˈA : wˌʌt əbˈWt ðɪs wˈʌn ? dˈu ju lˈIk ðˈɪs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: No, it isn't the right blue.",
+   "key": "e9fe0697",
+   "text": "B: No, it isn't the right blue.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/e9fe0697.opus",
+   "ps": "bˈi : nˈO , ɪt ˈɪzᵊnt ðə ɹˈIt blˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: Well, how about this one? It's a bit darker blue.",
+   "key": "65b988d4",
+   "text": "A: Well, how about this one? It's a bit darker blue.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/65b988d4.opus",
+   "ps": "ˈA : wˈɛl , hˌW əbˈWt ðɪs wˈʌn ? ˌɪts ɐ bˈɪt dˈɑɹkəɹ blˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: Oh yes. I like that one much better. Can I try it on?",
+   "key": "693da67c",
+   "text": "B: Oh yes. I like that one much better. Can I try it on?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/693da67c.opus",
+   "ps": "bˈi : ˈO jˈɛs . ˌI lˈIk ðˈæt wˈʌn mˈʌʧ bˈɛTəɹ . kˌæn ˌI tɹˈI ɪt ˌɔn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: Yes, of course. The changing rooms are over there.",
+   "key": "0f490ba9",
+   "text": "A: Yes, of course. The changing rooms are over there.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/0f490ba9.opus",
+   "ps": "ˈA : jˈɛs , ʌv kˈɔɹs . ðə ʧˈAnʤɪŋ ɹˈumz ɑɹ ˈOvəɹ ðˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "*(A few minutes later)* Is the size OK?",
+   "key": "586cf69f",
+   "text": "(A few minutes later) Is the size OK?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/586cf69f.opus",
+   "ps": "( ɐ fjˈu mˈɪnəts lˈATəɹ ) ˌɪz ðə sˈIz ˌOkˈA ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: No. It's a bit too big for me. Have you got a smaller size, Size M?",
+   "key": "669529d2",
+   "text": "B: No. It's a bit too big for me. Have you got a smaller size, Size M?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/669529d2.opus",
+   "ps": "bˈi : nˈO . ˌɪts ɐ bˈɪt tˈu bˈɪɡ fɔɹ mˌi . hˌæv ju ɡɑt ɐ smˈɔləɹ sˈIz , sˈIz ˈɛm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: That's the last blue one we've got, I'm afraid. But we've got it in white.",
+   "key": "3242a2ea",
+   "text": "A: That's the last blue one we've got, I'm afraid. But we've got it in white.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/3242a2ea.opus",
+   "ps": "ˈA : ðˈæts ðə lˈæst blˈu wˈʌn wiv ɡˈɑt , ˌIm əfɹˈAd . bˌʌt wiv ɡɑt ɪt ɪn wˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: OK. I'll take the white. How much is it?",
+   "key": "6e88cfdd",
+   "text": "B: OK. I'll take the white. How much is it?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/6e88cfdd.opus",
+   "ps": "bˈi : ˌOkˈA . ˌIl tˈAk ðə wˈIt . hˌW mˈʌʧ ɪz ɪt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: $39.99. How do you want to pay?",
+   "key": "add286a2",
+   "text": "A: $39.99. How do you want to pay?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/add286a2.opus",
+   "ps": "ˈA :  θˈɜɹTi nˈIn dˈɑləɹz ænd nˈInti nˈIn sˈɛnts . hˌW dˈu ju wˈɑnt tə pˈA ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: Can I pay by credit card?",
+   "key": "d9784cdb",
+   "text": "B: Can I pay by credit card?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/d9784cdb.opus",
+   "ps": "bˈi : kˌæn ˌI pˈA bI kɹˈɛdət kˈɑɹd ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: Certainly. And it will be $2 cheaper if you pay by credit card.",
+   "key": "50e3f478",
+   "text": "A: Certainly. And it will be $2 cheaper if you pay by credit card.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/50e3f478.opus",
+   "ps": "ˈA : sˈɜɹtᵊnli . ˌænd ɪt wɪl bi  tˈu dˈɑləɹz ʧˈipəɹ ɪf ju pˈA bI kɹˈɛdət kˈɑɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: That's fine. Thanks.",
+   "key": "b76cb3f7",
+   "text": "B: That's fine. Thanks.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/b76cb3f7.opus",
+   "ps": "bˈi : ðˈæts fˈIn . θˈæŋks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: It's my pleasure. Here's the shirt and your card. Welcome to you next time!",
+   "key": "cd3acbe4",
+   "text": "A: It's my pleasure. Here's the shirt and your card. Welcome to you next time!",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/cd3acbe4.opus",
+   "ps": "ˈA : ˌɪts mI plˈɛʒəɹ . hˈɪɹz ðə ʃˈɜɹt ænd jʊɹ kˈɑɹd . wˈɛlkəm tə ju nˈɛkst tˈIm !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Are you good with children?",
+   "key": "20d73f1d",
+   "text": "Are you good with children?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/20d73f1d.opus",
+   "ps": "ˌɑɹ ju ɡˈʊd wɪð ʧˈɪldɹᵊn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "We need two people to volunteer your time at Sunny Children's Hospital.",
+   "key": "e38a9674",
+   "text": "We need two people to volunteer your time at Sunny Children's Hospital.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/e38a9674.opus",
+   "ps": "wˌi nˈid tˈu pˈipᵊl tə vˌɑləntˈɪɹ jʊɹ tˈIm æt sˈʌni ʧˈɪldɹᵊnz hˈɑspˌɪTᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "You need to be good with children. Your job is to play fun games with children.",
+   "key": "c3df3164",
+   "text": "You need to be good with children. Your job is to play fun games with children.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/c3df3164.opus",
+   "ps": "jˌu nˈid tə bi ɡˈʊd wɪð ʧˈɪldɹᵊn . jˌʊɹ ʤˈɑb ɪz tə plˈA fˈʌn ɡˈAmz wɪð ʧˈɪldɹᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "It takes you only an hour at a time, three times a week.",
+   "key": "d22ffa12",
+   "text": "It takes you only an hour at a time, three times a week.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/d22ffa12.opus",
+   "ps": "ˌɪt tˈAks ju ˈOnli ɐn ˈWəɹ æt ɐ tˈIm , θɹˈi tˈImz ɐ wˈik ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Come and join us!",
+   "key": "110ffa03",
+   "text": "Come and join us!",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/110ffa03.opus",
+   "ps": "kˈʌm ænd ʤˈYn ˌʌs !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Tel: 605-968-5957 · Email: Sunnyhospital@yahoo.com",
+   "key": "95146453",
+   "text": "Telephone: six zero five, nine six eight, five nine five seven. Email: sunny hospital at yahoo dot com.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/95146453.opus",
+   "ps": "tˈɛləfˌOn : sˈɪks zˈɪɹO fˈIv , nˈIn sˈɪks ˈAt , fˈIv nˈIn fˈIv sˈɛvən . ˈimˌAl : sˈʌni hˈɑspˌɪTᵊl æt jɑhˈu dˈɑt kˈɑm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Are you interested in repairing?",
+   "key": "782f696c",
+   "text": "Are you interested in repairing?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/782f696c.opus",
+   "ps": "ˌɑɹ ju ˈɪntɹəstᵻd ɪn ɹᵻpˈɛɹɪŋ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "We have set up a group, Home Love, to help older people who need to fix up their homes.",
+   "key": "fc05e8bd",
+   "text": "We have set up a group, Home Love, to help older people who need to fix up their homes.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/fc05e8bd.opus",
+   "ps": "wˌi hæv sˈɛt ˌʌp ɐ ɡɹˈup , hˈOm lˈʌv , tə hˈɛlp ˈOldəɹ pˈipᵊl hˌu nˈid tə fˈɪks ˌʌp ðɛɹ hˈOmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "If you have skills in repairing and you'd like to help the old, join us and spend eight hours a month.",
+   "key": "003e78ad",
+   "text": "If you have skills in repairing and you'd like to help the old, join us and spend eight hours a month.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/003e78ad.opus",
+   "ps": "ˌɪf ju hæv skˈɪlz ɪn ɹᵻpˈɛɹɪŋ ænd jud lˈIk tə hˈɛlp ði ˈOld , ʤˈYn ˌʌs ænd spˈɛnd ˈAt ˈWəɹz ɐ mˈʌnθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Tel: 602-752-3425 · Email: HomeLove@hotmail.com",
+   "key": "1d08bba1",
+   "text": "Telephone: six zero two, seven five two, three four two five. Email: HomeLove at hotmail dot com.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/1d08bba1.opus",
+   "ps": "tˈɛləfˌOn : sˈɪks zˈɪɹO tˈu , sˈɛvən fˈIv tˈu , θɹˈi fˈɔɹ tˈu fˈIv . ˈimˌAl : hˈOmlˌʌv æt hˈɑtmAl dˈɑt kˈɑm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Clean beaches · We need people who are strong and can help clean up Blue Water Beach.",
+   "key": "95782a7a",
+   "text": "Clean beaches. We need people who are strong and can help clean up Blue Water Beach.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/95782a7a.opus",
+   "ps": "klˈin bˈiʧᵻz . wˌi nˈid pˈipᵊl hˌu ɑɹ stɹˈɔŋ ænd kæn hˈɛlp klˈin ˌʌp blˈu wˈɔTəɹ bˈiʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "We don't want to put off this job till summer. We need help to collect and carry rubbish.",
+   "key": "1d8ee69a",
+   "text": "We don't want to put off this job till summer. We need help to collect and carry rubbish.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/1d8ee69a.opus",
+   "ps": "wˌi dˈOnt wˈɑnt tə pˌʊt ˈɔf ðɪs ʤˈɑb tˈɪl sˈʌməɹ . wˌi nˈid hˈɛlp tə kəlˈɛkt ænd kˈɛɹi ɹˈʌbɪʃ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "If you are free for two hours this weekend, come and join us!",
+   "key": "bd397026",
+   "text": "If you are free for two hours this weekend, come and join us!",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/bd397026.opus",
+   "ps": "ˌɪf ju ɑɹ fɹˈi fɔɹ tˈu ˈWəɹz ðɪs wˈikˌɛnd , kˈʌm ænd ʤˈYn ˌʌs !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Tel: 601-200-4365 · Email: BlueBeach@yahoo.com",
+   "key": "ef8eb456",
+   "text": "Telephone: six zero one, two zero zero, four three six five. Email: BlueBeach at yahoo dot com.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/ef8eb456.opus",
+   "ps": "tˈɛləfˌOn : sˈɪks zˈɪɹO wˈʌn , tˈu zˈɪɹO zˈɪɹO , fˈɔɹ θɹˈi sˈɪks fˈIv . ˈimˌAl : blˌubˈiʧ æt jɑhˈu dˈɑt kˈɑm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Teach English · We need five volunteers to work as English teachers in S.O.S. Children's Village this winter holiday.",
+   "key": "e8f19b5d",
+   "text": "Teach English. We need five volunteers to work as English teachers in S.O.S. Children's Village this winter holiday.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/e8f19b5d.opus",
+   "ps": "tˈiʧ ˈɪŋɡlɪʃ . wˌi nˈid fˈIv vˌɑləntˈɪɹz tə wˈɜɹk æz ˈɪŋɡlɪʃ tˈiʧəɹz ɪn ˌɛsˌOˈɛs ʧˈɪldɹᵊnz vˈɪlɪʤ ðɪs wˈɪntəɹ hˈɑlədˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "You need to be good at English, and open-minded with a loving heart.",
+   "key": "c52e8fa1",
+   "text": "You need to be good at English, and open-minded with a loving heart.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/c52e8fa1.opus",
+   "ps": "jˌu nˈid tə bi ɡˈʊd æt ˈɪŋɡlɪʃ , ænd ˌOpᵊnmˈIndᵻd wɪð ɐ lˈʌvɪŋ hˈɑɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "If you have one week's spare time this winter holiday, join us!",
+   "key": "defe0f9d",
+   "text": "If you have one week's spare time this winter holiday, join us!",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/defe0f9d.opus",
+   "ps": "ˌɪf ju hæv wˈʌn wˈiks spˈɛɹ tˈIm ðɪs wˈɪntəɹ hˈɑlədˌA , ʤˈYn ˌʌs !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Tel: 604-368-2754 · Email: Volneeded@hotmail.com",
+   "key": "6ed1b80d",
+   "text": "Telephone: six zero four, three six eight, two seven five four. Email: vol needed at hotmail dot com.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/6ed1b80d.opus",
+   "ps": "tˈɛləfˌOn : sˈɪks zˈɪɹO fˈɔɹ , θɹˈi sˈɪks ˈAt , tˈu sˈɛvən fˈIv fˈɔɹ . ˈimˌAl : vˈɑl nˈidᵻd æt hˈɑtmAl dˈɑt kˈɑm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Wood-block printing, dyeing (染色) and making thread-bound (线装的) notebooks, students from different universities in Egypt took part in a cultural exchange activity to experience China's traditional crafts (工艺；手艺).",
+   "key": "6320830d",
+   "text": "Wood-block printing, dyeing and making thread-bound notebooks, students from different universities in Egypt took part in a cultural exchange activity to experience China's traditional crafts.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/6320830d.opus",
+   "ps": "wˌʊdblˈɑk pɹˈɪntɪŋ , dˈIɪŋ ænd mˈAkɪŋ θɹˌɛdbˈWnd nˈOtbˌʊks , stˈudᵊnts fɹʌm dˈɪfəɹənt jˌunəvˈɜɹsəTiz ɪn ˈiʤəpt tˈʊk pˈɑɹt ɪn ɐ kˈʌlʧəɹəl ɪksʧˈAnʤ æktˈɪvəTi tʊ ɪkspˈɪɹiəns ʧˈInəz tɹədˈɪʃᵊnəl kɹˈæfts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "The activity called \"China in Classic Books\" was held on September 14th between the young people of Egypt and China's Shandong Province through video link.",
+   "key": "9c33df93",
+   "text": "The activity called \"China in Classic Books\" was held on September 14th between the young people of Egypt and China's Shandong Province through video link.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/9c33df93.opus",
+   "ps": "ði æktˈɪvəTi kˈɔld “ ʧˈInə ɪn klˈæsɪk bˈʊks ” wʌz hˈɛld ˌɔn sɛptˈɛmbəɹ fˌɔɹtˈinθ bətwˈin ðə jˈʌŋ pˈipᵊl ʌv ˈiʤəpt ænd ʧˈInəz ʃˌɑndˈɔŋ pɹˈɑvᵊns θɹu vˈɪdiO lˈɪŋk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Adham Ehab, a student in the Chinese Department at Cairo University, made the thread-bound notebooks in the same way that it's traditionally made in Shandong.",
+   "key": "f9751cd6",
+   "text": "Adham Ehab, a student in the Chinese Department at Cairo University, made the thread-bound notebooks in the same way that it's traditionally made in Shandong.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/f9751cd6.opus",
+   "ps": "ədˈæm ihˈɑb , ɐ stˈudᵊnt ɪn ðə ʧˌInˈiz dəpˈɑɹtmənt æt kˈIɹO jˌunəvˈɜɹsəTi , mˌAd ðə θɹˌɛdbˈWnd nˈOtbˌʊks ɪn ðə sˈAm wˈA ðæt ɪts tɹədˈɪʃᵊnəli mˌAd ɪn ʃˌɑndˈɔŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "\"Such activities make us know more about the Chinese culture and love the Chinese language more,\" the Egyptian student said.",
+   "key": "980f2ea6",
+   "text": "\"Such activities make us know more about the Chinese culture and love the Chinese language more,\" the Egyptian student said.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/980f2ea6.opus",
+   "ps": "“ sˈʌʧ æktˈɪvəTiz mˌAk ˌʌs nˈO mˈɔɹ əbˈWt ðə ʧˌInˈiz kˈʌlʧəɹ ænd lˈʌv ðə ʧˌInˈiz lˈæŋɡwɪʤ mˈɔɹ , ” ði əʤˈɪpʃən stˈudᵊnt sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Jiao Xinyue, a Chinese teacher at Cairo University who also teaches at the Confucius Institute of Cairo University, said that the increasing Chinese economic power and the growing cooperation between China and Egypt provide more chances for students to learn Chinese.",
+   "key": "32512cf2",
+   "text": "Jiao Xinyue, a Chinese teacher at Cairo University who also teaches at the Confucius Institute of Cairo University, said that the increasing Chinese economic power and the growing cooperation between China and Egypt provide more chances for students to learn Chinese.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/32512cf2.opus",
+   "ps": "ʤjˈW ʃˌinjwˈɛ , ɐ ʧˌInˈiz tˈiʧəɹ æt kˈIɹO jˌunəvˈɜɹsəTi hˌu ˈɔlsO tˈiʧᵻz æt ðə kənfjˈuʃəs ˈɪnstətˌut ʌv kˈIɹO jˌunəvˈɜɹsəTi , sˈɛd ðæt ði ɪnkɹˈisɪŋ ʧˌInˈiz ˌɛkənˈɑmɪk pˈWəɹ ænd ðə ɡɹˈOɪŋ kOˌɑpəɹˈAʃən bətwˈin ʧˈInə ænd ˈiʤəpt pɹəvˈId mˈɔɹ ʧˈænsᵻz fɔɹ stˈudᵊnts tə lˈɜɹn ʧˌInˈiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "\"The number of students in learning the Chinese language at Cairo University is on the ___▲___ every year,\" she added.",
+   "key": "e621f15e",
+   "text": "\"The number of students in learning the Chinese language at Cairo University is on the blank every year,\" she added.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/e621f15e.opus",
+   "ps": "“ ðə nˈʌmbəɹ ʌv stˈudᵊnts ɪn lˈɜɹnɪŋ ðə ʧˌInˈiz lˈæŋɡwɪʤ æt kˈIɹO jˌunəvˈɜɹsəTi ɪz ˌɔn ðə blˈæŋk ˈɛvəɹi jˈɪɹ , ” ʃi ˈædᵻd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "ECU vice-president Rasha El-Kholy said that, \"the event aims at connecting the Egyptian and the Chinese culture through learning about some traditional Chinese ways of printing and handicrafts.",
+   "key": "fc69e801",
+   "text": "ECU vice-president Rasha El-Kholy said that, \"the event aims at connecting the Egyptian and the Chinese culture through learning about some traditional Chinese ways of printing and handicrafts.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/fc69e801.opus",
+   "ps": "ˌisˌijˈu vˌIspɹˈɛzədˌɛnt ɹˈɑʃə ˌɛlkˈOli sˈɛd ðæt , “ ði əvˈɛnt ˈAmz æt kənˈɛktɪŋ ði əʤˈɪpʃən ænd ðə ʧˌInˈiz kˈʌlʧəɹ θɹu lˈɜɹnɪŋ əbˈWt sˌʌm tɹədˈɪʃᵊnəl ʧˌInˈiz wˈAz ʌv pɹˈɪntɪŋ ænd hˈændikɹˌæfts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Connecting ancient civilizations (文明) can push us forward towards a future of innovation (创新), research and development,\" she said.",
+   "key": "f38b0465",
+   "text": "Connecting ancient civilizations can push us forward towards a future of innovation, research and development,\" she said.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/f38b0465.opus",
+   "ps": "kənˈɛktɪŋ ˈAnʧənt sˌɪvələzˈAʃənz kæn pˈʊʃ ˌʌs fˈɔɹwəɹd tˈɔɹdz ɐ fjˈuʧəɹ ʌv ˌɪnəvˈAʃən , ɹˈisˌɜɹʧ ænd dəvˈɛləpmənt , ” ʃi sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Gianna Xu, the head of the Chinese Bridge Club in Cairo, said \"the cultural exchange between the youths of the two countries will deepen the friendship among future generations, hoping that such cultural activities will nourish (滋养) 'the tree of friendship and cooperation between China and Egypt'\".",
+   "key": "37cc5d77",
+   "text": "Gianna Xu, the head of the Chinese Bridge Club in Cairo, said \"the cultural exchange between the youths of the two countries will deepen the friendship among future generations, hoping that such cultural activities will nourish 'the tree of friendship and cooperation between China and Egypt'\".",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/37cc5d77.opus",
+   "ps": "ʤiˈɑnə ʃjˈu , ðə hˈɛd ʌv ðə ʧˌInˈiz bɹˈɪʤ klˈʌb ɪn kˈIɹO , sˈɛd “ ðə kˈʌlʧəɹəl ɪksʧˈAnʤ bətwˈin ðə jˈuθs ʌv ðə tˈu kˈʌntɹiz wɪl dˈipən ðə fɹˈɛndʃˌɪp əmˈʌŋ fjˈuʧəɹ ʤˌɛnəɹˈAʃənz , hˈOpɪŋ ðæt sˈʌʧ kˈʌlʧəɹəl æktˈɪvəTiz wɪl nˈɜɹɪʃ “ ðə tɹˈi ʌv fɹˈɛndʃˌɪp ænd kOˌɑpəɹˈAʃən bətwˈin ʧˈInə ænd ˈiʤəpt ” ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Zara Rutherford, a nineteen-year-old British-Belgian pilot, has set a new world record for being the youngest woman to fly alone around the world.",
+   "key": "a1957491",
+   "text": "Zara Rutherford, a nineteen-year-old British-Belgian pilot, has set a new world record for being the youngest woman to fly alone around the world.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/a1957491.opus",
+   "ps": "zˈɑɹə ɹˈʌðəɹfəɹd , ɐ nˌIntˈinjˌɪɹˈOld bɹˌɪTɪʃbˈɛlʤᵊn pˈIlət , hæz sˈɛt ɐ nˈu wˈɜɹld ɹˈɛkəɹd fɔɹ bˈiɪŋ ðə jˈʌŋɡᵻst wˈʊmən tə flˈI əlˈOn əɹˈWnd ðə wˈɜɹld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "She covered 51,000 kilometers over 52 countries and five continents (大洲) on her journey that started on August 18, 2021.",
+   "key": "646e0b72",
+   "text": "She covered 51,000 kilometers over 52 countries and five continents on her journey that started on August 18, 2021.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/646e0b72.opus",
+   "ps": "ʃˌi kˈʌvəɹd fˈɪfti wˈʌn θˈWzᵊnd kəlˈɑməTəɹz ˈOvəɹ fˈɪfti tˈu kˈʌntɹiz ænd fˈIv kˈɑntᵊnənts ˌɔn hɜɹ ʤˈɜɹni ðæt stˈɑɹTᵻd ˌɔn ˈɔɡəst ˌAtˈin , twˈɛnti twˈɛnti wˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "The flight was supposed to take three months. But bad weather and visa delays (签证延误) kept her grounded and made the trip last longer by about two months.",
+   "key": "12ae328b",
+   "text": "The flight was supposed to take three months. But bad weather and visa delays kept her grounded and made the trip last longer by about two months.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/12ae328b.opus",
+   "ps": "ðə flˈIt wʌz səpˈOzd tə tˈAk θɹˈi mˈʌnθs . bˌʌt bˈæd wˈɛðəɹ ænd vˈizə dəlˈAz kˈɛpt hɜɹ ɡɹˈWndᵻd ænd mˌAd ðə tɹˈɪp lˈæst lˈɔŋɡəɹ bI əbˈWt tˈu mˈʌnθs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Rutherford landed her small plane back in western Belgium on Thursday.",
+   "key": "fc80422e",
+   "text": "Rutherford landed her small plane back in western Belgium on Thursday.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/fc80422e.opus",
+   "ps": "ɹˈʌðəɹfəɹd lˈændᵻd hɜɹ smˈɔl plˈAn bˈæk ɪn wˈɛstəɹn bˈɛlʤəm ˌɔn θˈɜɹzdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Rutherford started in Belgium and headed west over Britain, Iceland, and Greenland. The path took her over Canada, the United States, and Latin America.",
+   "key": "21cd4df3",
+   "text": "Rutherford started in Belgium and headed west over Britain, Iceland, and Greenland. The path took her over Canada, the United States, and Latin America.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/21cd4df3.opus",
+   "ps": "ɹˈʌðəɹfəɹd stˈɑɹTᵻd ɪn bˈɛlʤəm ænd hˈɛdᵻd wˈɛst ˈOvəɹ bɹˈɪtᵊn , ˈIslənd , ænd ɡɹˈinlənd . ðə pˈæθ tˈʊk hɜɹ ˈOvəɹ kˈænədə , ðə junˈITᵻd stˈAts , ænd lˈætᵊn əmˈɛɹəkə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Rutherford could not leave Alaska (阿拉斯加州) for a month because of weather and visa delays.",
+   "key": "40964000",
+   "text": "Rutherford could not leave Alaska for a month because of weather and visa delays.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/40964000.opus",
+   "ps": "ɹˈʌðəɹfəɹd kʊd nˌɑt lˈiv əlˈæskə fɔɹ ɐ mˈʌnθ bəkˈʌz ʌv wˈɛðəɹ ænd vˈizə dəlˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "A winter storm forced another long stop in the Russian Far East before she traveled to Korea, Indonesia, India, the Middle East, and back to Europe.",
+   "key": "2fcb6531",
+   "text": "A winter storm forced another long stop in the Russian Far East before she traveled to Korea, Indonesia, India, the Middle East, and back to Europe.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/2fcb6531.opus",
+   "ps": "ɐ wˈɪntəɹ stˈɔɹm fˈɔɹst ənˈʌðəɹ lˈɔŋ stˈɑp ɪn ðə ɹˈʌʃən fˈɑɹ ˈist bəfˈɔɹ ʃi tɹˈævəld tə kəɹˈiə , ˌɪndənˈiʒə , ˈɪndiə , ðə mˈɪdᵊl ˈist , ænd bˈæk tə jˈʊɹəp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Rutherford had to land on two points opposite each other on Earth, Jambi in Indonesia and Tumaco in Colombia, to meet the requirements for a round-the-world flight.",
+   "key": "ed928063",
+   "text": "Rutherford had to land on two points opposite each other on Earth, Jambi in Indonesia and Tumaco in Colombia, to meet the requirements for a round-the-world flight.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/ed928063.opus",
+   "ps": "ɹˈʌðəɹfəɹd hæd tə lˈænd ˌɔn tˈu pˈYnts ˈɑpəzət ˈiʧ ˈʌðəɹ ˌɔn ˈɜɹθ , ʤˈɑmbi ɪn ˌɪndənˈiʒə ænd tumˈɑkO ɪn kəlˈʌmbiə , tə mˈit ðə ɹəkwˈIəɹmᵊnts fɔɹ ɐ ɹˈWndðəwˈɜɹld flˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "She said that the last part of her trip, from Germany, was difficult because of heavy rain and snow. But she was happy to be accompanied (陪伴) by the Belgian Air Force's Red Devils team before landing.",
+   "key": "895f800f",
+   "text": "She said that the last part of her trip, from Germany, was difficult because of heavy rain and snow. But she was happy to be accompanied by the Belgian Air Force's Red Devils team before landing.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/895f800f.opus",
+   "ps": "ʃˌi sˈɛd ðæt ðə lˈæst pˈɑɹt ʌv hɜɹ tɹˈɪp , fɹʌm ʤˈɜɹməni , wʌz dˈɪfəkəlt bəkˈʌz ʌv hˈɛvi ɹˈAn ænd snˈO . bˌʌt ʃi wʌz hˈæpi tə bi əkˈʌmpᵊnid bI ðə bˈɛlʤᵊn ˈɛɹ fˈɔɹsᵻz ɹˈɛd dˈɛvəlz tˈim bəfˈɔɹ lˈændɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Rutherford said she has been traveling in small planes with her pilot parents since she was six.",
+   "key": "b1f151a7",
+   "text": "Rutherford said she has been traveling in small planes with her pilot parents since she was six.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/b1f151a7.opus",
+   "ps": "ɹˈʌðəɹfəɹd sˈɛd ʃi hæz bɪn tɹˈævᵊlɪŋ ɪn smˈɔl plˈAnz wɪð hɜɹ pˈIlət pˈɛɹᵊnts sˈɪns ʃi wʌz sˈɪks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "She gained her pilot's license in 2020 and after several months' further training, she started flying all by herself when her 17th birthday came.",
+   "key": "81b752e2",
+   "text": "She gained her pilot's license in 2020 and after several months' further training, she started flying all by herself when her 17th birthday came.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/81b752e2.opus",
+   "ps": "ʃˌi ɡˈAnd hɜɹ pˈIləts lˈIsᵊns ɪn twˈɛnti twˈɛnti ænd ˈæftəɹ sˈɛvəɹəl mˈʌnθs fˈɜɹðəɹ tɹˈAnɪŋ , ʃi stˈɑɹTᵻd flˈIɪŋ ˈɔl bI həɹsˈɛlf wˌɛn hɜɹ sˌɛvəntˈinθ bˈɜɹθdˌA kˈAm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Rutherford dreams of being an astronaut. She hopes her trip will get more women interested in science, technology, and aviation (航空).",
+   "key": "5d8a4e4d",
+   "text": "Rutherford dreams of being an astronaut. She hopes her trip will get more women interested in science, technology, and aviation.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/5d8a4e4d.opus",
+   "ps": "ɹˈʌðəɹfəɹd dɹˈimz ʌv bˈiɪŋ ɐn ˈæstɹənˌɔt . ʃˌi hˈOps hɜɹ tɹˈɪp wɪl ɡɛt mˈɔɹ wˈɪmən ˈɪntɹəstᵻd ɪn sˈIəns , tɛknˈɑləʤi , ænd ˌAviˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "On her website, Rutherford wrote that young boys are often taught to be scientists, astronauts, CEOs, or presidents through toys, history classes, movies, and street names. However, girls are often encouraged to be kind, helpful, beautiful, and sweet.",
+   "key": "a02e8dc1",
+   "text": "On her website, Rutherford wrote that young boys are often taught to be scientists, astronauts, CEOs, or presidents through toys, history classes, movies, and street names. However, girls are often encouraged to be kind, helpful, beautiful, and sweet.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/a02e8dc1.opus",
+   "ps": "ˌɔn hɜɹ wˈɛbsˌIt , ɹˈʌðəɹfəɹd ɹˈOt ðæt jˈʌŋ bˈYz ɑɹ ˈɔfᵊn tˈɔt tə bi sˈIəntɪsts , ˈæstɹənˌɔts , sˌiˌiˈOz , ɔɹ pɹˈɛzədˌɛnts θɹu tˈYz , hˈɪstəɹi klˈæsᵻz , mˈuviz , ænd stɹˈit nˈAmz . hWˈɛvəɹ , ɡˈɜɹlz ɑɹ ˈɔfᵊn ɪnkˈɜɹɪʤd tə bi kˈInd , hˈɛlpfᵊl , bjˈuTəfəl , ænd swˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "With her flight around the world, Rutherford wants to show young women that they can be ambitious and make their dreams come true too.",
+   "key": "bfe10330",
+   "text": "With her flight around the world, Rutherford wants to show young women that they can be ambitious and make their dreams come true too.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/bfe10330.opus",
+   "ps": "wˌɪð hɜɹ flˈIt əɹˈWnd ðə wˈɜɹld , ɹˈʌðəɹfəɹd wˈɑnts tə ʃˈO jˈʌŋ wˈɪmən ðæt ðA kæn bi æmbˈɪʃəs ænd mˌAk ðɛɹ dɹˈimz kˈʌm tɹˈu tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "What is your hometown like?",
+   "key": "8646bf1b",
+   "text": "What is your hometown like?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/8646bf1b.opus",
+   "ps": "wˌʌt ɪz jʊɹ hˈOmtWn lˈIk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "We all have a picture of hometown in our minds.",
+   "key": "41cd1387",
+   "text": "We all have a picture of hometown in our minds.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/41cd1387.opus",
+   "ps": "wˌi ˈɔl hæv ɐ pˈɪkʧəɹ ʌv hˈOmtWn ɪn ˌWəɹ mˈIndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "For me, my hometown—Zhoushan, a beautiful seaside city, has its own special lifestyles.",
+   "key": "6029438d",
+   "text": "For me, my hometown, Zhoushan, a beautiful seaside city, has its own special lifestyles.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/6029438d.opus",
+   "ps": "fˌɔɹ mˌi , mI hˈOmtWn , ʤˌOʃˈɑn , ɐ bjˈuTəfəl sˈisˌId sˈɪTi , hæz ɪts ˈOn spˈɛʃᵊl lˈIfstˌIlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "The old lanes (小路) and houses are still in my memory.",
+   "key": "1e854a29",
+   "text": "The old lanes and houses are still in my memory.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/1e854a29.opus",
+   "ps": "ði ˈOld lˈAnz ænd hˈWsᵻz ɑɹ stˈɪl ɪn mI mˈɛməɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "And it was clearly remembered that before the Zhoushan sea-crossing bridges were built, I often heard some questions like \"Do people in your place go to work or school by boat?\"",
+   "key": "7ae23e21",
+   "text": "And it was clearly remembered that before the Zhoushan sea-crossing bridges were built, I often heard some questions like \"Do people in your place go to work or school by boat?\"",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/7ae23e21.opus",
+   "ps": "ˌænd ɪt wʌz klˈɪɹli ɹəmˈɛmbəɹd ðæt bəfˈɔɹ ðə ʤˌOʃˈɑn sˌikɹˈɔsɪŋ bɹˈɪʤɪz wɜɹ bˈɪlt , ˌI ˈɔfᵊn hˈɜɹd sˌʌm kwˈɛsʧᵊnz lˈIk “ dˈu pˈipᵊl ɪn jʊɹ plˈAs ɡˌO tə wˈɜɹk ɔɹ skˈul bI bˈOt ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Such a question sounds a bit silly now, but twenty years ago, it was a fact that my hometown was little known in China.",
+   "key": "14cdbae2",
+   "text": "Such a question sounds a bit silly now, but twenty years ago, it was a fact that my hometown was little known in China.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/14cdbae2.opus",
+   "ps": "sˈʌʧ ɐ kwˈɛsʧᵊn sˈWndz ɐ bˈɪt sˈɪli nˈW , bˌʌt twˈɛnti jˈɪɹz əɡˈO , ɪt wʌz ɐ fˈækt ðæt mI hˈOmtWn wʌz lˈɪTᵊl nˈOn ɪn ʧˈInə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "At that time, I did hope people could enjoy its beauty more.",
+   "key": "743cd98a",
+   "text": "At that time, I did hope people could enjoy its beauty more.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/743cd98a.opus",
+   "ps": "ˌæt ðˈæt tˈIm , ˌI dˈɪd hˈOp pˈipᵊl kʊd ɪnʤˈY ɪts bjˈuTi mˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "After graduation from middle school, I left my hometown to start my college life in Shanghai.",
+   "key": "d6152043",
+   "text": "After graduation from middle school, I left my hometown to start my college life in Shanghai.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/d6152043.opus",
+   "ps": "ˈæftəɹ ɡɹˌæʤʊˈAʃən fɹʌm mˈɪdᵊl skˈul , ˌI lˈɛft mI hˈOmtWn tə stˈɑɹt mI kˈɑlɪʤ lˈIf ɪn ʃæŋhˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "It was my first time to live in a big city by myself.",
+   "key": "6a807483",
+   "text": "It was my first time to live in a big city by myself.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/6a807483.opus",
+   "ps": "ˌɪt wʌz mI fˈɜɹst tˈIm tə lˈɪv ɪn ɐ bˈɪɡ sˈɪTi bI mIsˈɛlf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "I was excited to find life in a big city was completely different from that in my hometown Zhoushan. Life was faster there and there were more places for shopping and entertainment (娱乐).",
+   "key": "a96e2a52",
+   "text": "I was excited to find life in a big city was completely different from that in my hometown Zhoushan. Life was faster there and there were more places for shopping and entertainment.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/a96e2a52.opus",
+   "ps": "ˌI wʌz ɪksˈITᵻd tə fˈInd lˈIf ɪn ɐ bˈɪɡ sˈɪTi wʌz kəmplˈitli dˈɪfəɹənt fɹʌm ðˈæt ɪn mI hˈOmtWn ʤˌOʃˈɑn . lˈIf wʌz fˈæstəɹ ðɛɹ ænd ðɛɹ wɜɹ mˈɔɹ plˈAsᵻz fɔɹ ʃˈɑpɪŋ ænd ˌɛntəɹtˈAnmənt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "At the beginning, I admired people living in Shanghai. But as time went by, I started to miss Zhoushan.",
+   "key": "53541359",
+   "text": "At the beginning, I admired people living in Shanghai. But as time went by, I started to miss Zhoushan.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/53541359.opus",
+   "ps": "ˌæt ðə bəɡˈɪnɪŋ , ˌI ədmˈIəɹd pˈipᵊl lˈɪvɪŋ ɪn ʃæŋhˈI . bˌʌt æz tˈIm wˈɛnt bˈI , ˌI stˈɑɹTᵻd tə mˈɪs ʤˌOʃˈɑn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Really tired of living in a noisy and crowded city, I wanted to hug my \"sweet island home\".",
+   "key": "889ab90b",
+   "text": "Really tired of living in a noisy and crowded city, I wanted to hug my \"sweet island home\".",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/889ab90b.opus",
+   "ps": "ɹˈiᵊli tˈIəɹd ʌv lˈɪvɪŋ ɪn ɐ nˈYzi ænd kɹˈWdᵻd sˈɪTi , ˌI wˈɑntᵻd tə hˈʌɡ mI “ swˈit ˈIlənd hˈOm ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Then I made the decision to return to my hometown after several years' working in Shanghai.",
+   "key": "3407f57c",
+   "text": "Then I made the decision to return to my hometown after several years' working in Shanghai.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/3407f57c.opus",
+   "ps": "ðˈɛn ˌI mˌAd ðə dəsˈɪʒᵊn tə ɹətˈɜɹn tə mI hˈOmtWn ˈæftəɹ sˈɛvəɹəl jˈɪɹz wˈɜɹkɪŋ ɪn ʃæŋhˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "I am happy to see everything is changing back home.",
+   "key": "75f1c128",
+   "text": "I am happy to see everything is changing back home.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/75f1c128.opus",
+   "ps": "ˌI ɐm hˈæpi tə sˈi ˈɛvəɹiθˌɪŋ ɪz ʧˈAnʤɪŋ bˈæk hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Great changes have taken place in Zhoushan.",
+   "key": "927f3942",
+   "text": "Great changes have taken place in Zhoushan.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/927f3942.opus",
+   "ps": "ɡɹˈAt ʧˈAnʤᵻz hæv tˈAkən plˈAs ɪn ʤˌOʃˈɑn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "More and more modern buildings have stood up alongside the streets.",
+   "key": "93226d47",
+   "text": "More and more modern buildings have stood up alongside the streets.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/93226d47.opus",
+   "ps": "mˈɔɹ ænd mˈɔɹ mˈɑdəɹn bˈɪldɪŋz hæv stˈʊd ˌʌp əlˌɔŋsˈId ðə stɹˈits ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "People living here have more convenience for communication than before. Fast public transportation enables us to reach almost everywhere.",
+   "key": "a7921ca5",
+   "text": "People living here have more convenience for communication than before. Fast public transportation enables us to reach almost everywhere.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/a7921ca5.opus",
+   "ps": "pˈipᵊl lˈɪvɪŋ hˈɪɹ hæv mˈɔɹ kənvˈinjəns fɔɹ kəmjˌunəkˈAʃən ðən bəfˈɔɹ . fˈæst pˈʌblɪk tɹˌænspəɹtˈAʃən ɪnˈAbᵊlz ˌʌs tə ɹˈiʧ ˈɔlmOst ˈɛvɹiwˌɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "The quality of life is becoming better—people not only have free time, but also become richer.",
+   "key": "78a51c1b",
+   "text": "The quality of life is becoming better, people not only have free time, but also become richer.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/78a51c1b.opus",
+   "ps": "ðə kwˈɑləTi ʌv lˈIf ɪz bəkˈʌmɪŋ bˈɛTəɹ , pˈipᵊl nˌɑt ˈOnli hæv fɹˈi tˈIm , bˌʌt ˈɔlsO bəkˈʌm ɹˈɪʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Zhoushan is no more only a fishing village in people's eyes. It has already become famous, not just for its seafood, but also for being a wonderful tourist attraction.",
+   "key": "414ae284",
+   "text": "Zhoushan is no more only a fishing village in people's eyes. It has already become famous, not just for its seafood, but also for being a wonderful tourist attraction.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/414ae284.opus",
+   "ps": "ʤˌOʃˈɑn ɪz nˈO mˈɔɹ ˈOnli ɐ fˈɪʃɪŋ vˈɪlɪʤ ɪn pˈipᵊlz ˈIz . ˌɪt hæz ˌɔlɹˈɛdi bəkˈʌm fˈAməs , nˌɑt ʤˈʌst fɔɹ ɪts sˈifˌud , bˌʌt ˈɔlsO fɔɹ bˈiɪŋ ɐ wˈʌndəɹfᵊl tˈʊɹɪst ətɹˈækʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Maybe that's what growing up is like: you don't expect changes to happen. You have to learn to live with them and use those changes in a positive (积极的) light.",
+   "key": "74c8e353",
+   "text": "Maybe that's what growing up is like: you don't expect changes to happen. You have to learn to live with them and use those changes in a positive light.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/74c8e353.opus",
+   "ps": "mˈAbi ðˈæts wˌʌt ɡɹˈOɪŋ ˌʌp ɪz lˈIk : ju dˈOnt ɪkspˈɛkt ʧˈAnʤᵻz tə hˈæpən . jˌu hæv tə lˈɜɹn tə lˈɪv wɪð ðˌɛm ænd jˈuz ðOz ʧˈAnʤᵻz ɪn ɐ pˈɑzəTɪv lˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Now I have started my business there, in which way I hope to grow up with my hometown and witness (见证) its development.",
+   "key": "ab8f05c5",
+   "text": "Now I have started my business there, in which way I hope to grow up with my hometown and witness its development.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/ab8f05c5.opus",
+   "ps": "nˈW ˌI hæv stˈɑɹTᵻd mI bˈɪznəs ðˈɛɹ , ɪn wˌɪʧ wˈA ˌI hˈOp tə ɡɹˈO ˌʌp wɪð mI hˈOmtWn ænd wˈɪtnəs ɪts dəvˈɛləpmənt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "I'll always have confidence in Zhoushan and expect its new changes.",
+   "key": "8c66ceb4",
+   "text": "I'll always have confidence in Zhoushan and expect its new changes.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/8c66ceb4.opus",
+   "ps": "ˌIl ˈɔlwˌAz hæv kˈɑnfədᵊns ɪn ʤˌOʃˈɑn ænd ɪkspˈɛkt ɪts nˈu ʧˈAnʤᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "How many backpacks have you owned since you went to school?",
+   "key": "afce4fee",
+   "text": "How many backpacks have you owned since you went to school?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/afce4fee.opus",
+   "ps": "hˌW mˈɛni bˈækpˌæks hæv ju ˈOnd sˈɪns ju wˈɛnt tə skˈul ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Backpacks have become common and popular among students in the past 30 years.",
+   "key": "3c15a8a1",
+   "text": "Backpacks have become common and popular among students in the past 30 years.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/3c15a8a1.opus",
+   "ps": "bˈækpˌæks hæv bəkˈʌm kˈɑmən ænd pˈɑpjələɹ əmˈʌŋ stˈudᵊnts ɪn ðə pˈæst θˈɜɹTi jˈɪɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "If your backpacks become old, will you just treat them as rubbish and throw them away?",
+   "key": "fd8a440a",
+   "text": "If your backpacks become old, will you just treat them as rubbish and throw them away?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/fd8a440a.opus",
+   "ps": "ˌɪf jʊɹ bˈækpˌæks bəkˈʌm ˈOld , wɪl ju ʤˈʌst tɹˈit ðˌɛm æz ɹˈʌbɪʃ ænd θɹˈO ðˌɛm əwˈA ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Five years ago, research showed that 85% of the old backpacks ended up in rubbish.",
+   "key": "6dff9363",
+   "text": "Five years ago, research showed that 85% of the old backpacks ended up in rubbish.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/6dff9363.opus",
+   "ps": "fˈIv jˈɪɹz əɡˈO , ɹˈisˌɜɹʧ ʃˈOd ðæt ˈATi fˈIv pəɹsˈɛnt ʌv ði ˈOld bˈækpˌæks ˈɛndᵻd ˌʌp ɪn ɹˈʌbɪʃ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "But as we know, most backpacks are produced from different materials.",
+   "key": "92208eb0",
+   "text": "But as we know, most backpacks are produced from different materials.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/92208eb0.opus",
+   "ps": "bˌʌt æz wi nˈO , mˈOst bˈækpˌæks ɑɹ pɹədˈust fɹʌm dˈɪfəɹənt mətˈɪɹiəlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "If we throw them away, they will be harmful to our environment.",
+   "key": "76cdb234",
+   "text": "If we throw them away, they will be harmful to our environment.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/76cdb234.opus",
+   "ps": "ˌɪf wi θɹˈO ðˌɛm əwˈA , ðA wɪl bi hˈɑɹmfᵊl tʊ ˌWəɹ ənvˈIɹənmᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Although some of the old backpacks are no longer of their right color or size, there are still many things you can do with them.",
+   "key": "0b0970e7",
+   "text": "Although some of the old backpacks are no longer of their right color or size, there are still many things you can do with them.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/0b0970e7.opus",
+   "ps": "ɔlðˈO sˌʌm ʌv ði ˈOld bˈækpˌæks ɑɹ nˈO lˈɔŋɡəɹ ʌv ðɛɹ ɹˈIt kˈʌləɹ ɔɹ sˈIz , ðɛɹ ɑɹ stˈɪl mˈɛni θˈɪŋz ju kæn dˈu wɪð ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Here are some useful ways for you.",
+   "key": "a170abc5",
+   "text": "Here are some useful ways for you.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/a170abc5.opus",
+   "ps": "hˈɪɹ ɑɹ sˌʌm jˈusfᵊl wˈAz fɔɹ ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "For example, do you feel it difficult to find your tools in the house?",
+   "key": "aeeb2054",
+   "text": "For example, do you feel it difficult to find your tools in the house?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/aeeb2054.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , dˈu ju fˈil ɪt dˈɪfəkəlt tə fˈInd jʊɹ tˈulz ɪn ðə hˈWs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Well, you can solve this problem by making use of your old backpacks to store all kinds of tools.",
+   "key": "dc7a0ab1",
+   "text": "Well, you can solve this problem by making use of your old backpacks to store all kinds of tools.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/dc7a0ab1.opus",
+   "ps": "wˈɛl , ju kæn sˈɑlv ðɪs pɹˈɑbləm bI mˈAkɪŋ jˈus ʌv jʊɹ ˈOld bˈækpˌæks tə stˈɔɹ ˈɔl kˈIndz ʌv tˈulz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Also, it is an excellent idea that you can put your old backpacks online for sale.",
+   "key": "5f32b766",
+   "text": "Also, it is an excellent idea that you can put your old backpacks online for sale.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/5f32b766.opus",
+   "ps": "ˈɔlsO , ɪt ɪz ɐn ˈɛksᵊlənt Idˈiə ðæt ju kæn pˌʊt jʊɹ ˈOld bˈækpˌæks ˌɑnlˈIn fɔɹ sˈAl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Besides, offering your backpacks to other poor kids is another good choice. Maybe those old backpacks will make their life more convenient than before.",
+   "key": "5cc84f52",
+   "text": "Besides, offering your backpacks to other poor kids is another good choice. Maybe those old backpacks will make their life more convenient than before.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/5cc84f52.opus",
+   "ps": "bəsˈIdz , ˈɔfəɹɪŋ jʊɹ bˈækpˌæks tʊ ˈʌðəɹ pˈʊɹ kˈɪdz ɪz ənˈʌðəɹ ɡˈʊd ʧˈYs . mˈAbi ðOz ˈOld bˈækpˌæks wɪl mˌAk ðɛɹ lˈIf mˈɔɹ kənvˈinjənt ðən bəfˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "All in all, old backpacks are still valuable as long as we put them into use wisely.",
+   "key": "06f49dff",
+   "text": "All in all, old backpacks are still valuable as long as we put them into use wisely.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/06f49dff.opus",
+   "ps": "ˈɔl ˈɪn ˈɔl , ˈOld bˈækpˌæks ɑɹ stˈɪl vˈæljəwəbᵊl æz lˈɔŋ æz wi pˌʊt ðˌɛm ˈɪntu jˈus wˈIzli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Remember: rubbish can be turned into treasures!",
+   "key": "eff1815f",
+   "text": "Remember: rubbish can be turned into treasures!",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/eff1815f.opus",
+   "ps": "ɹəmˈɛmbəɹ : ɹˈʌbɪʃ kæn bi tˈɜɹnd ˈɪntu tɹˈɛʒəɹz !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Empathy means understanding and feeling other people's feelings.",
+   "key": "0c56fedc",
+   "text": "Empathy means understanding and feeling other people's feelings.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/0c56fedc.opus",
+   "ps": "ˈɛmpəθi mˈinz ˌʌndəɹstˈændɪŋ ænd fˈilɪŋ ˈʌðəɹ pˈipᵊlz fˈilɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "When you empathize (产生共鸣) with someone, you put yourself in their positions so you can understand them better.",
+   "key": "92193d87",
+   "text": "When you empathize with someone, you put yourself in their positions so you can understand them better.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/92193d87.opus",
+   "ps": "wˌɛn ju ˈɛmpəθˌIz wɪð sˈʌmwˌʌn , ju pˌʊt jəɹsˈɛlf ɪn ðɛɹ pəzˈɪʃənz sˌO ju kæn ˌʌndəɹstˈænd ðˌɛm bˈɛTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Empathy is important in social communication.",
+   "key": "acb81075",
+   "text": "Empathy is important in social communication.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/acb81075.opus",
+   "ps": "ˈɛmpəθi ɪz ɪmpˈɔɹtᵊnt ɪn sˈOʃᵊl kəmjˌunəkˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Empathy can improve your relationships with other people.",
+   "key": "fe50b7f0",
+   "text": "Empathy can improve your relationships with other people.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/fe50b7f0.opus",
+   "ps": "ˈɛmpəθi kæn ɪmpɹˈuv jʊɹ ɹəlˈAʃənʃˌɪps wɪð ˈʌðəɹ pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "When you listen to people without judgment (判断，评价) and show them empathy, your friends, family, and loved ones will trust you.",
+   "key": "65d53551",
+   "text": "When you listen to people without judgment and show them empathy, your friends, family, and loved ones will trust you.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/65d53551.opus",
+   "ps": "wˌɛn ju lˈɪsᵊn tə pˈipᵊl wɪðˈWt ʤˈʌʤmənt ænd ʃˈO ðˌɛm ˈɛmpəθi , jʊɹ fɹˈɛndz , fˈæmᵊli , ænd lˈʌvd wˈʌnz wɪl tɹˈʌst ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Empathy can help you make wiser decisions in social communication.",
+   "key": "37b33bce",
+   "text": "Empathy can help you make wiser decisions in social communication.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/37b33bce.opus",
+   "ps": "ˈɛmpəθi kæn hˈɛlp ju mˌAk wˈIzəɹ dəsˈɪʒᵊnz ɪn sˈOʃᵊl kəmjˌunəkˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "When you empathize with someone, you'll be able to pick up on their emotions and figure out the best way to communicate with them.",
+   "key": "be6d5d95",
+   "text": "When you empathize with someone, you'll be able to pick up on their emotions and figure out the best way to communicate with them.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/be6d5d95.opus",
+   "ps": "wˌɛn ju ˈɛmpəθˌIz wɪð sˈʌmwˌʌn , jul bi ˈAbᵊl tə pˈɪk ˌʌp ˌɔn ðɛɹ əmˈOʃənz ænd fˈɪɡjəɹ ˈWt ðə bˈɛst wˈA tə kəmjˈunəkˌAt wɪð ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "In a word, you'll raise your emotional intelligence.",
+   "key": "68ed6339",
+   "text": "In a word, you'll raise your emotional intelligence.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/68ed6339.opus",
+   "ps": "ɪn ɐ wˈɜɹd , jul ɹˈAz jʊɹ əmˈOʃᵊnəl ɪntˈɛləʤᵊns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Besides, empathy can prevent and reduce interpersonal conflicts (人际冲突).",
+   "key": "848c6503",
+   "text": "Besides, empathy can prevent and reduce interpersonal conflicts.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/848c6503.opus",
+   "ps": "bəsˈIdz , ˈɛmpəθi kæn pɹivˈɛnt ænd ɹədˈus ˌɪntəɹpˈɜɹsᵊnəl kˈɑnflˌɪkts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "When you empathize with someone, you're less likely to be argumentative—even if you disagree.",
+   "key": "2bcd68a1",
+   "text": "When you empathize with someone, you're less likely to be argumentative, even if you disagree.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/2bcd68a1.opus",
+   "ps": "wˌɛn ju ˈɛmpəθˌIz wɪð sˈʌmwˌʌn , jʊɹ lˈɛs lˈIkli tə bi ˌɑɹɡjəmˈɛntəTɪv , ˈivən ɪf ju dˌɪsəɡɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "So how can we be empathetic?",
+   "key": "a7864c77",
+   "text": "So how can we be empathetic?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/a7864c77.opus",
+   "ps": "sˌO hˌW kæn wi bi ˌɛmpəθˈɛTɪk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Listen to other people and give them your full focus.",
+   "key": "b2ecf176",
+   "text": "Listen to other people and give them your full focus.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/b2ecf176.opus",
+   "ps": "lˈɪsᵊn tʊ ˈʌðəɹ pˈipᵊl ænd ɡˈɪv ðˌɛm jʊɹ fˈʊl fˈOkəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Practice active listening when you talk to other people, and begin conversations with the aim of learning from them.",
+   "key": "c78b3ab3",
+   "text": "Practice active listening when you talk to other people, and begin conversations with the aim of learning from them.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/c78b3ab3.opus",
+   "ps": "pɹˈæktəs ˈæktɪv lˈɪsənɪŋ wˌɛn ju tˈɔk tʊ ˈʌðəɹ pˈipᵊl , ænd bəɡˈɪn kˌɑnvəɹsˈAʃənz wɪð ði ˈAm ʌv lˈɜɹnɪŋ fɹʌm ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Keep eye contact with other persons and fully face them while they are talking.",
+   "key": "db668732",
+   "text": "Keep eye contact with other persons and fully face them while they are talking.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/db668732.opus",
+   "ps": "kˈip ˈI kˈɑntækt wɪð ˈʌðəɹ pˈɜɹsᵊnz ænd fˈʊli fˈAs ðˌɛm wˌIl ðA ɑɹ tˈɔkɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Imagine yourself in someone else's shoes.",
+   "key": "04d2bc90",
+   "text": "Imagine yourself in someone else's shoes.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/04d2bc90.opus",
+   "ps": "ɪmˈæʤən jəɹsˈɛlf ɪn sˈʌmwˌʌn ˈɛlsᵻz ʃˈuz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "When listening to someone, consider their life and the problems they face. Then, think about how you might feel if you were in their positions.",
+   "key": "fcbb2b37",
+   "text": "When listening to someone, consider their life and the problems they face. Then, think about how you might feel if you were in their positions.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/fcbb2b37.opus",
+   "ps": "wˌɛn lˈɪsənɪŋ tə sˈʌmwˌʌn , kənsˈɪdəɹ ðɛɹ lˈIf ænd ðə pɹˈɑbləmz ðA fˈAs . ðˈɛn , θˈɪŋk əbˈWt hˌW ju mˌIt fˈil ɪf ju wɜɹ ɪn ðɛɹ pəzˈɪʃənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Look for similarities between you and other people, not differences.",
+   "key": "475a781e",
+   "text": "Look for similarities between you and other people, not differences.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/475a781e.opus",
+   "ps": "lˈʊk fɔɹ sˌɪməlˈɛɹəTiz bətwˈin ju ænd ˈʌðəɹ pˈipᵊl , nˌɑt dˈɪfəɹənsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Most people are more alike (相似的) than different, so it is almost always possible to find things in common with someone—whether it's a hobby, shared value, or even a favorite book.",
+   "key": "b248aa2c",
+   "text": "Most people are more alike than different, so it is almost always possible to find things in common with someone, whether it's a hobby, shared value, or even a favorite book.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/b248aa2c.opus",
+   "ps": "mˈOst pˈipᵊl ɑɹ mˈɔɹ əlˈIk ðən dˈɪfəɹənt , sˌO ɪt ɪz ˈɔlmOst ˈɔlwˌAz pˈɑsəbᵊl tə fˈInd θˈɪŋz ɪn kˈɑmən wɪð sˈʌmwˌʌn , wˈɛðəɹ ɪts ɐ hˈɑbi , ʃˈɛɹd vˈælju , ɔɹ ˈivən ɐ fˈAvəɹət bˈʊk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "When you communicate with people who have different backgrounds, it's best to pay attention to their special qualities so as to get a better understanding of who they are!",
+   "key": "cf008985",
+   "text": "When you communicate with people who have different backgrounds, it's best to pay attention to their special qualities so as to get a better understanding of who they are!",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/cf008985.opus",
+   "ps": "wˌɛn ju kəmjˈunəkˌAt wɪð pˈipᵊl hˌu hæv dˈɪfəɹənt bˈækɡɹˌWndz , ɪts bˈɛst tə pˈA ətˈɛnʧən tə ðɛɹ spˈɛʃᵊl kwˈɑləTiz sˌO æz tə ɡɛt ɐ bˈɛTəɹ ˌʌndəɹstˈændɪŋ ʌv hˌu ðA ɑɹ !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Love from Family",
+   "key": "7abb77d1",
+   "text": "Love from Family.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/7abb77d1.opus",
+   "ps": "lˈʌv fɹʌm fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Family is a warm harbor filled with care and support.",
+   "key": "aee5deae",
+   "text": "Family is a warm harbor filled with care and support.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/aee5deae.opus",
+   "ps": "fˈæmᵊli ɪz ɐ wˈɔɹm hˈɑɹbəɹ fˈɪld wɪð kˈɛɹ ænd səpˈɔɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "I will never forget a rainy evening last term when my parents deeply moved me.",
+   "key": "a6cfdd4e",
+   "text": "I will never forget a rainy evening last term when my parents deeply moved me.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/a6cfdd4e.opus",
+   "ps": "ˌI wɪl nˈɛvəɹ fəɹɡˈɛt ɐ ɹˈAni ˈivnɪŋ lˈæst tˈɜɹm wˌɛn mI pˈɛɹᵊnts dˈipli mˈuvd mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "After failing an important math exam, I felt hopeless and hid in my room.",
+   "key": "58918db6",
+   "text": "After failing an important math exam, I felt hopeless and hid in my room.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/58918db6.opus",
+   "ps": "ˈæftəɹ fˈAlɪŋ ɐn ɪmpˈɔɹtᵊnt mˈæθ ɪɡzˈæm , ˌI fˈɛlt hˈOpləs ænd hˈɪd ɪn mI ɹˈum ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Instead of blaming me, my mother gently brought me a cup of warm milk.",
+   "key": "f29582e5",
+   "text": "Instead of blaming me, my mother gently brought me a cup of warm milk.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/f29582e5.opus",
+   "ps": "ɪnstˈɛd ʌv blˈAmɪŋ mˌi , mI mˈʌðəɹ ʤˈɛntli bɹˈɔt mˌi ɐ kˈʌp ʌv wˈɔɹm mˈɪlk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Then my father sat beside me, listened patiently, and helped me review my mistakes.",
+   "key": "5a78705c",
+   "text": "Then my father sat beside me, listened patiently, and helped me review my mistakes.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/5a78705c.opus",
+   "ps": "ðˈɛn mI fˈɑðəɹ sˈæt bəsˈId mˌi , lˈɪsᵊnd pˈAʃᵊntli , ænd hˈɛlpt mˌi ɹəvjˈu mI məstˈAks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Their encouragement cheered me up and gave me the courage to keep trying.",
+   "key": "2644e4bb",
+   "text": "Their encouragement cheered me up and gave me the courage to keep trying.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/2644e4bb.opus",
+   "ps": "ðˌɛɹ ɪnkˈɜɹɪʤmᵊnt ʧˈɪɹd mˌi ˌʌp ænd ɡˈAv mˌi ðə kˈɜɹɪʤ tə kˈip tɹˈIɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "That evening taught me how priceless family love is.",
+   "key": "e2f2dadf",
+   "text": "That evening taught me how priceless family love is.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/e2f2dadf.opus",
+   "ps": "ðˈæt ˈivnɪŋ tˈɔt mˌi hˌW pɹˈIsləs fˈæmᵊli lˈʌv ɪz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "To create a harmonious family atmosphere, we should communicate openly with our parents, understand their hard work, and share housework whenever possible.",
+   "key": "b0840630",
+   "text": "To create a harmonious family atmosphere, we should communicate openly with our parents, understand their hard work, and share housework whenever possible.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/b0840630.opus",
+   "ps": "tə kɹiˈAt ɐ hɑɹmˈOniəs fˈæmᵊli ˈætməsfˌɪɹ , wi ʃˌʊd kəmjˈunəkˌAt ˈOpᵊnli wɪð ˌWəɹ pˈɛɹᵊnts , ˌʌndəɹstˈænd ðɛɹ hˈɑɹd wˈɜɹk , ænd ʃˈɛɹ hˈWswˌɜɹk wənˈɛvəɹ pˈɑsəbᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Let's value our family with a grateful heart!",
+   "key": "9144f681",
+   "text": "Let's value our family with a grateful heart!",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/9144f681.opus",
+   "ps": "lˈɛts vˈælju ˌWəɹ fˈæmᵊli wɪð ɐ ɡɹˈAtfᵊl hˈɑɹt !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "What's Jack's last name?",
+   "key": "97f0ed3a",
+   "text": "What's Jack's last name?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/97f0ed3a.opus",
+   "ps": "wˌʌts ʤˈæks lˈæst nˈAm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "What's your last name?",
+   "key": "4d0686a4",
+   "text": "What's your last name?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/4d0686a4.opus",
+   "ps": "wˌʌts jʊɹ lˈæst nˈAm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "What's the boy's last name?",
+   "key": "410834e2",
+   "text": "What's the boy's last name?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/410834e2.opus",
+   "ps": "wˌʌts ðə bˈYz lˈæst nˈAm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "What's Jack's family name?",
+   "key": "d9087b0a",
+   "text": "What's Jack's family name?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/d9087b0a.opus",
+   "ps": "wˌʌts ʤˈæks fˈæmᵊli nˈAm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "When is Sonia's birthday?",
+   "key": "c3558aa9",
+   "text": "When is Sonia's birthday?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/c3558aa9.opus",
+   "ps": "wˌɛn ɪz sˈOnjəz bˈɜɹθdˌA ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "When's Sonia's birthday?",
+   "key": "8e4e12c5",
+   "text": "When's Sonia's birthday?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/8e4e12c5.opus",
+   "ps": "wˌɛnz sˈOnjəz bˈɜɹθdˌA ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "When is her birthday?",
+   "key": "d7f4e526",
+   "text": "When is her birthday?",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/d7f4e526.opus",
+   "ps": "wˌɛn ɪz hɜɹ bˈɜɹθdˌA ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I traveled to Xi'an by train.",
+   "key": "0511966a",
+   "text": "I traveled to Xi'an by train.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/0511966a.opus",
+   "ps": "ˌI tɹˈævəld tʊ ʃˌiˈɑn bI tɹˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "We traveled by train.",
+   "key": "8b4f6231",
+   "text": "We traveled by train.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/8b4f6231.opus",
+   "ps": "wˌi tɹˈævəld bI tɹˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I took a train to Xi'an.",
+   "key": "ae93afbe",
+   "text": "I took a train to Xi'an.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/ae93afbe.opus",
+   "ps": "ˌI tˈʊk ɐ tɹˈAn tʊ ʃˌiˈɑn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I went to Xi'an by train.",
+   "key": "da822a9f",
+   "text": "I went to Xi'an by train.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/da822a9f.opus",
+   "ps": "ˌI wˈɛnt tʊ ʃˌiˈɑn bI tɹˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "They like playing tennis best.",
+   "key": "0636645f",
+   "text": "They like playing tennis best.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/0636645f.opus",
+   "ps": "ðˌA lˈIk plˈAɪŋ tˈɛnəs bˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "They like tennis best.",
+   "key": "0a908a3d",
+   "text": "They like tennis best.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/0a908a3d.opus",
+   "ps": "ðˌA lˈIk tˈɛnəs bˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Lily and Tom like playing tennis best.",
+   "key": "b19ea978",
+   "text": "Lily and Tom like playing tennis best.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/b19ea978.opus",
+   "ps": "lˈɪli ænd tˈɑm lˈIk plˈAɪŋ tˈɛnəs bˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Their favorite sport is tennis.",
+   "key": "1e32411a",
+   "text": "Their favorite sport is tennis.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/1e32411a.opus",
+   "ps": "ðˌɛɹ fˈAvəɹət spˈɔɹt ɪz tˈɛnəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "She is watering the flowers.",
+   "key": "ef5ebc47",
+   "text": "She is watering the flowers.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/ef5ebc47.opus",
+   "ps": "ʃˌi ɪz wˈɔTəɹɪŋ ðə flˈWəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Mary is watering the flowers.",
+   "key": "6d87b8f6",
+   "text": "Mary is watering the flowers.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/6d87b8f6.opus",
+   "ps": "mˈɛɹi ɪz wˈɔTəɹɪŋ ðə flˈWəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "She is watering the flowers in the garden.",
+   "key": "6c7ddc84",
+   "text": "She is watering the flowers in the garden.",
+   "file": "audio/s/jn-9-eng-b-shizhong-mock2-2023/6c7ddc84.opus",
+   "ps": "ʃˌi ɪz wˈɔTəɹɪŋ ðə flˈWəɹz ɪn ðə ɡˈɑɹdən ."
+  }
+ ]
+}
