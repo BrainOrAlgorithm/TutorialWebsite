@@ -1,0 +1,25 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2231.01it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 28547.34it/s]
+jn-9-eng-b-licheng-ym1-2025: 7 clips, 6 pass at once
+  seed 1: 1 tried, 0 now pass
+  seed 2: 1 tried, 0 now pass
+  seed 3: 1 tried, 0 now pass
+  seed 4: 1 tried, 0 now pass
+  seed 5: 1 tried, 0 now pass
+  seed 6: 1 tried, 0 now pass
+  seed 7: 1 tried, 0 now pass
+  seed 8: 1 tried, 0 now pass
+  seed 9: 1 tried, 0 now pass
+  seed 10: 1 tried, 0 now pass
+  seed 11: 1 tried, 0 now pass
+  seed 12: 1 tried, 0 now pass
+  seed 13: 1 tried, 0 now pass
+  seed 14: 1 tried, 0 now pass
+  seed 15: 1 tried, 0 now pass
+  seed 16: 1 tried, 0 now pass
+  seed L0: 1 tried, 0 now pass
+  seed L1: 1 tried, 0 now pass
+  seed L2: 1 tried, 0 now pass
+  seed L3: 1 tried, 0 now pass
+LISTEN jn-9-eng-b-licheng-ym1-2025: clips 7 first 6 other seed 1 left 1
+LEFT s 9abf3364 | The rains stopped, and the three had to drink some seawater. | The rain stopped, and the three had to drink some seawater. / The rain stopped, and the three had to drink some seawater. | ð ə ɹ eɪ n s t ɑː p t æ n ð ə θ ɹ iː h æ d t ə d ɹ ɪ ŋ k s ʌ m s iː w ɑː ɾ ɚ | [('ɹˈAnz', 3, 'z', '-', -8.9)] 0.026 []

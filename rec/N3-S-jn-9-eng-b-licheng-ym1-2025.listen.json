@@ -1,0 +1,199 @@
+{
+"id": "jn-9-eng-b-licheng-ym1-2025",
+"clips": [
+{
+"kind": "s",
+"key": "1507fe95",
+"text": "Mufasa: The Lion King, Action, drama, musical.",
+"ps": "mufˈɑsə : ðə lˈIən kˈɪŋ , ˈækʃən , dɹˈɑmə , mjˈuzəkᵊl .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Mufasa, The Lion King Action Drama Musical."
+],
+"said": "m uː f ɑː s ə ð ə l aɪ ə n k ɪ ŋ æ k ʃ ə n d ɹ ɑː m ɐ m j uː z ɪ k əl",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 3.44,
+"peak": -2.2,
+"level": -21.9,
+"head": -65.4,
+"tail": -88.5,
+"floor": -89.0,
+"pause": 0.3,
+"click": 16.2,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "273fa21f",
+"text": "In the movie, Conan and his friend race against time to solve the mystery hidden in the ancient city.",
+"ps": "ɪn ðə mˈuvi , kˈOnən ænd hɪz fɹˈɛnd ɹˈAs əɡˈɛnst tˈIm tə sˈɑlv ðə mˈɪstəɹi hˈɪdᵊn ɪn ði ˈAnʧənt sˈɪTi .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"In the movie, Conan and his friend race against time to solve the mystery hidden in the ancient city."
+],
+"said": "ɪ n ð ə m uː v i k oʊ n ə n æ n h ɪ z f ɹ ɛ n d ɹ eɪ s ɐ ɡ ɛ n s t aɪ m t ə s ɑː l v ð ə m ɪ s t ɚ ɹ i h ɪ d ə n ɪ n ð ɪ eɪ n tʃ ə n t s ɪ ɾ i",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 5.96,
+"peak": -4.7,
+"level": -22.0,
+"head": -70.8,
+"tail": -86.0,
+"floor": -84.6,
+"pause": 0.31,
+"click": 22.6,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "9abf3364",
+"text": "The rains stopped, and the three had to drink some seawater.",
+"ps": "ðə ɹˈAnz stˈɑpt , ænd ðə θɹˈi hæd tə dɹˈɪŋk sˌʌm sˈiwˌɔTəɹ .",
+"ok": false,
+"heard": false,
+"by": "",
+"near": 0.026,
+"asr": [
+"The rain stopped, and the three had to drink some seawater.",
+"The rain stopped, and the three had to drink some seawater."
+],
+"said": "ð ə ɹ eɪ n s t ɑː p t æ n ð ə θ ɹ iː h æ d t ə d ɹ ɪ ŋ k s ʌ m s iː w ɑː ɾ ɚ",
+"diff": [
+[
+"ɹˈAnz",
+3,
+"z",
+"-",
+-8.9
+]
+],
+"weak": 8.9,
+"bad": [],
+"dur": 3.16,
+"peak": -4.2,
+"level": -22.0,
+"head": -67.3,
+"tail": -86.5,
+"floor": -91.2,
+"pause": 0.05,
+"click": 26.4,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "0f24d260",
+"text": "These products of technology are at the center of a debate: Should they be made to look like humans or just like what they are, machines?",
+"ps": "ðˌiz pɹˈɑdˌʌkts ʌv tɛknˈɑləʤi ɑɹ æt ðə sˈɛntəɹ ʌv ɐ dəbˈAt : ʃˌʊd ðA bi mˌAd tə lˈʊk lˈIk hjˈumənz ɔɹ ʤˈʌst lˈIk wˌʌt ðA ɑɹ , məʃˈinz ?",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"These products of technology are at the center of a debate. Should they be made to look like humans or just like what they are machines?"
+],
+"said": "ð iː z p ɹ ɑː d ʌ k t s ʌ v t ɛ k n ɑː l ə dʒ i ɑːɹ ɹ æ t ð ə s ɛ n t ɚ ɹ ʌ v ɐ d ɪ b eɪ t ʃ ə d ð eɪ b iː m eɪ d t ə l ʊ k l aɪ k h uː m ə n z ɔːɹ dʒ ʌ s t l aɪ k w ʌ ð eɪ ɑːɹ m ə ʃ iː n z",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 7.7,
+"peak": -6.8,
+"level": -21.9,
+"head": -64.4,
+"tail": -84.0,
+"floor": -84.5,
+"pause": 0.54,
+"click": 23.4,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "a251a62b",
+"text": "One rainy evening, his robotic guide dog finally managed to recognize the roadside.",
+"ps": "wˈʌn ɹˈAni ˈivnɪŋ , hɪz ɹObˈɑTɪk ɡˈId dˈɔɡ fˈInᵊli mˈænɪʤd tə ɹˈɛkəɡnˌIz ðə ɹˈOdsˌId .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"One rainy evening, his robotic guide dog finally managed to recognize the roadside."
+],
+"said": "w ʌ n ɹ eɪ n i iː v n ɪ ŋ h ɪ z ɹ oʊ b ɑː ɾ ɪ k ɡ aɪ d d ɑː ɡ f aɪ n ə l i m æ n ɪ dʒ d t ə ɹ ɛ k ə ɡ n aɪ z ð ə ɹ oʊ d s aɪ d",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 5.54,
+"peak": -5.4,
+"level": -22.0,
+"head": -68.8,
+"tail": -85.3,
+"floor": -85.1,
+"pause": 0.4,
+"click": 30.3,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "efe1b2b4",
+"text": "Before the guests arrived, a bear landed in the middle of the living room through a window on the top.",
+"ps": "bəfˈɔɹ ðə ɡˈɛsts əɹˈIvd , ɐ bˈɛɹ lˈændᵻd ɪn ðə mˈɪdᵊl ʌv ðə lˈɪvɪŋ ɹˈum θɹu ɐ wˈɪndO ˌɔn ðə tˈɑp .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Before the guests arrived, a bear landed in the middle of the living room through a window on the top."
+],
+"said": "b ᵻ f oːɹ ð ə ɡ ɛ s t s ɚ ɹ aɪ v d ɐ b eɪ l æ n d ᵻ d ɪ n ð ə m ɪ d əl l ʌ v ð ə l ɪ v ɪ ŋ ɹ uː m θ ɹ uː ɐ w ɪ n d oʊ ɔ n ð ə t ɑː p",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 5.55,
+"peak": -6.7,
+"level": -21.9,
+"head": -67.5,
+"tail": -84.0,
+"floor": -85.6,
+"pause": 0.4,
+"click": 23.7,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "efae769e",
+"text": "It went back to the window and looked at the cakes left.",
+"ps": "ˌɪt wˈɛnt bˈæk tə ðə wˈɪndO ænd lˈʊkt æt ðə kˈAks lˈɛft .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"It went back to the window and looked at the cakes left."
+],
+"said": "ɪ t w ɛ n t b æ k t ə ð ə w ɪ n d oʊ æ n d l ʊ k t æ t ð ə k eɪ k s l ɛ f t",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 2.89,
+"peak": -7.7,
+"level": -21.8,
+"head": -68.0,
+"tail": -83.0,
+"floor": -94.1,
+"pause": 0.17,
+"click": 15.9,
+"blip": 0
+}
+],
+"alt": {
+"s:9abf3364": "L1"
+}
+}
