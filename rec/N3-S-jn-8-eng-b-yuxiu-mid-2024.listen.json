@@ -1,0 +1,210 @@
+{
+"id": "jn-8-eng-b-yuxiu-mid-2024",
+"clips": [
+{
+"kind": "s",
+"key": "599f1ca3",
+"text": "But early the next morning, her son ran in and shouted, \"Mom!",
+"ps": "bˌʌt ˈɜɹli ðə nˈɛkst mˈɔɹnɪŋ , hɜɹ sˈʌn ɹˈæn ˈɪn ænd ʃˈWTᵻd , “ mˈɑm !",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"But early the next morning, her son ran in and shouted, Mom."
+],
+"said": "b ʌ t ɜː l i ð ə n ɛ k s t m ɔːɹ n ɪ ŋ h ɚ s ʌ n ɹ æ n ɪ n æ n d ʃ aʊ ɾ ᵻ d m ɑː m",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 3.95,
+"peak": -7.6,
+"level": -22.1,
+"head": -66.4,
+"tail": -83.1,
+"floor": -90.3,
+"pause": 0.35,
+"click": 17.1,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "a05943f5",
+"text": "Fangte Water Park is a nice place for great water activities with a fresh and pleasant environment and excellent service.",
+"ps": "fˌɑŋtˈʌ wˈɔTəɹ pˈɑɹk ɪz ɐ nˈIs plˈAs fɔɹ ɡɹˈAt wˈɔTəɹ æktˈɪvəTiz wɪð ɐ fɹˈɛʃ ænd plˈɛzᵊnt ənvˈIɹənmᵊnt ænd ˈɛksᵊlənt sˈɜɹvəs .",
+"ok": false,
+"heard": false,
+"by": "",
+"near": 0.011,
+"asr": [
+"Fontel Water Park is a nice place for great water activities with a fresh and pleasant environment and excellent service.",
+"Fangtao Waterpark is a nice place for great water activities with a fresh and pleasant environment and excellent service."
+],
+"said": "f ɑː ŋ t oʊ w ɑː ɾ ɚ p ɑːɹ k ɪ z ɐ n aɪ s p l eɪ s f ɚ ɡ ɹ eɪ t w ɑː ɾ ɚ ɹ æ k t ɪ v ɪ ɾ i z w ɪ ð ɐ f ɹ ɛ ʃ æ n d p l ɛ z ə n t ɛ n v aɪ ɹ ə m ə n t æ n d ɛ k s ə l ə n t s ɜː v ɪ s",
+"diff": [
+[
+"fˌɑŋtˈʌ",
+4,
+"ʌ",
+"oʊ",
+-4.5
+]
+],
+"weak": 4.5,
+"bad": [],
+"dur": 7.48,
+"peak": -1.6,
+"level": -21.9,
+"head": -56.3,
+"tail": -89.1,
+"floor": -82.2,
+"pause": 0.4,
+"click": 18.4,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "9aeb2c6d",
+"text": "It has a large number of well-known water projects, Aegean Bay, Big Horn, Small Horn, Bear Water Village and 16 other pieces of amusement equipment.",
+"ps": "ˌɪt hæz ɐ lˈɑɹʤ nˈʌmbəɹ ʌv wˌɛlnˈOn wˈɔTəɹ pɹˈɑʤˌɛkts , əʤˈiən bˈA , bˈɪɡ hˈɔɹn , smˈɔl hˈɔɹn , bˈɛɹ wˈɔTəɹ vˈɪlɪʤ ænd sˌɪkstˈin ˈʌðəɹ pˈisᵻz ʌv əmjˈuzmənt əkwˈɪpmənt .",
+"ok": true,
+"heard": false,
+"by": "phones",
+"near": 0.018,
+"asr": [
+"It has a large number of well-known water projects—a Gean Bay, Bighorn, Smallhorn, Bearwater Village, and 16 other pieces of amusement equipment.",
+"It has a large number of well-known water projects, a gian bey, big horn, small horn, bare water village, and 16 other pieces of amusement equipment."
+],
+"said": "ɪ t h æ z ɐ l ɑːɹ dʒ n ʌ m b ɚ ɹ ʌ v w ɛ l n oʊ n w ɑː ɾ ɚ p ɹ ɑː dʒ ɛ k s ɐ dʒ iː ə n b eɪ b ɪ ɡ h ɔːɹ n s m ɔː l h ɔːɹ n b eɪ w ɑː ɾ ɚ v ɪ l ɪ dʒ æ n d s ɪ k s t iː n ʌ ð ɚ p iː s ᵻ z ʌ v ɐ m j uː z m ə n t ɐ k w ɪ p m ə n t",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 10.07,
+"peak": -5.9,
+"level": -22.0,
+"head": -70.9,
+"tail": -84.8,
+"floor": -84.9,
+"pause": 0.43,
+"click": 20.2,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "b69485f0",
+"text": "Do you believe \"Whatever will be, will be.\"?",
+"ps": "dˈu ju bəlˈiv “ wəTˈɛvəɹ wɪl bˈi , wɪl bˈi . ” ?",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Do you believe whatever will be will be?"
+],
+"said": "d uː j uː b ᵻ l iː v w ʌ ɾ ɛ v ɚ w əl b iː w ɪ l b iː",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 2.44,
+"peak": -3.8,
+"level": -22.0,
+"head": -67.7,
+"tail": -86.9,
+"floor": -98.8,
+"pause": 0.19,
+"click": 18.6,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "6d8621ad",
+"text": "However, in real life, sometimes when one door closes, another door slams in your face.",
+"ps": "hWˈɛvəɹ , ɪn ɹˈiᵊl lˈIf , sˈʌmtˌImz wˌɛn wˈʌn dˈɔɹ klˈOzᵻz , ənˈʌðəɹ dˈɔɹ slˈæmz ɪn jʊɹ fˈAs .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"However, in real life, sometimes when one door closes, another door slams in your face."
+],
+"said": "h aʊ ɛ v ɚ ɹ ɪ n ɹ iː l l aɪ f s ʌ m t aɪ m z w ɛ n w ʌ n d oːɹ k l oʊ z ᵻ z ɐ n ʌ ð ɚ d oːɹ s l æ m z ɪ n j ɔːɹ f eɪ s",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 5.61,
+"peak": -6.0,
+"level": -22.0,
+"head": -64.7,
+"tail": -84.7,
+"floor": -87.0,
+"pause": 0.33,
+"click": 14.8,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "dabeb286",
+"text": "They carefully think about everything that may go wrong and plan for ways to deal with these problems.",
+"ps": "ðˌA kˈɛɹfᵊli θˈɪŋk əbˈWt ˈɛvəɹiθˌɪŋ ðæt mˈA ɡˌO ɹˈɔŋ ænd plˈæn fɔɹ wˈAz tə dˈil wɪð ðiz pɹˈɑbləmz .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"They carefully think about everything that may go wrong and plan for ways to deal with these problems."
+],
+"said": "ð eɪ k ɜː f əl l i θ ɪ ŋ k ɐ b aʊ t ɛ v ɹ i θ ɪ ŋ ð æ t m eɪ ɡ oʊ ɹ ɑː ŋ æ n d p l æ n f ɚ w eɪ z t ə d iː l w ɪ ð ð iː z p ɹ ɑː b l ə m z",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 5.53,
+"peak": -4.1,
+"level": -21.9,
+"head": -68.2,
+"tail": -86.7,
+"floor": -84.7,
+"pause": 0.36,
+"click": 32.4,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "755c8871",
+"text": "One day, you will live alone.",
+"ps": "wˈʌn dˈA , ju wɪl lˈɪv əlˈOn .",
+"ok": false,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"One day, you will live alone."
+],
+"said": "w ʌ n d eɪ j uː ʌ l ɪ v ɐ l oʊ n",
+"diff": [],
+"weak": 0,
+"bad": [
+"hiss"
+],
+"dur": 1.8,
+"peak": -7.5,
+"level": -22.1,
+"head": -64.7,
+"tail": -83.3,
+"floor": -100.9,
+"pause": 0.13,
+"click": 11.5,
+"blip": 0,
+"hiss": [
+[
+"əlˈOn",
+1.54,
+-14.3,
+-44.2
+]
+]
+}
+],
+"alt": {
+"s:a05943f5": 4
+}
+}

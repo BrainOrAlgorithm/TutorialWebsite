@@ -1,0 +1,26 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1737.01it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 34749.01it/s]
+jn-8-eng-b-yuxiu-mid-2024: 7 clips, 4 pass at once
+  seed 1: 3 tried, 0 now pass
+  seed 2: 3 tried, 0 now pass
+  seed 3: 3 tried, 0 now pass
+  seed 4: 2 tried, 0 now pass
+  seed 5: 2 tried, 0 now pass
+  seed 6: 2 tried, 0 now pass
+  seed 7: 2 tried, 0 now pass
+  seed 8: 2 tried, 0 now pass
+  seed 9: 2 tried, 0 now pass
+  seed 10: 2 tried, 0 now pass
+  seed 11: 2 tried, 0 now pass
+  seed 12: 2 tried, 0 now pass
+  seed 13: 2 tried, 0 now pass
+  seed 14: 2 tried, 0 now pass
+  seed 15: 2 tried, 0 now pass
+  seed 16: 2 tried, 0 now pass
+  seed L0: 2 tried, 0 now pass
+  seed L1: 2 tried, 0 now pass
+  seed L2: 2 tried, 0 now pass
+  seed L3: 2 tried, 0 now pass
+LISTEN jn-8-eng-b-yuxiu-mid-2024: clips 7 first 4 other seed 1 left 2
+LEFT s a05943f5 | Fangte Water Park is a nice place for great water activities with a fresh and pleasant environment and excellent service. | Fontel Water Park is a nice place for great water activities with a fresh and pleasant environment and excellent service. / Fangtao Waterpark is a nice place for great water activities with a fresh and pleasant environment and excellent service. | f ɑː ŋ t oʊ w ɑː ɾ ɚ p ɑːɹ k ɪ z ɐ n aɪ s p l eɪ s f ɚ ɡ ɹ eɪ t w ɑː ɾ ɚ ɹ æ k t ɪ v ɪ ɾ i z w ɪ ð ɐ f ɹ ɛ ʃ æ n d p l ɛ z ə n t ɛ n v aɪ ɹ ə m ə n t æ n d ɛ k s ə l ə n t s ɜː v ɪ s | [('fˌɑŋtˈʌ', 4, 'ʌ', 'oʊ', -4.5)] 0.011 []
+LEFT s 755c8871 | One day, you will live alone. | One day, you will live alone. | w ʌ n d eɪ j uː ʌ l ɪ v ɐ l oʊ n | [] 0.0 ['hiss']
