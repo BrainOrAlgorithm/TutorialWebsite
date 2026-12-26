@@ -1,0 +1,8 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2193.67it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 33522.17it/s]
+jn-8-eng-b-huaiyin-fin-2025: 181 clips, 169 pass at once
+  seed 1: 12 tried, 0 now pass
+  seed 2: 12 tried, 0 now pass
+  seed 3: 12 tried, 0 now pass
+  seed 4: 1 tried, 1 now pass
+LISTEN jn-8-eng-b-huaiyin-fin-2025: clips 181 first 169 other seed 3 left 0
