@@ -1,0 +1,3464 @@
+{
+ "id": "jn-7-eng-b-lixia-mid-2025",
+ "unknown": [
+  "hometown=hˈOmtWn"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "special",
+   "pos": "adj.",
+   "key": "special",
+   "text": "special.",
+   "ps": "spˈɛʃᵊl .",
+   "file": "audio/w/special.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dish",
+   "pos": "n.",
+   "key": "dish",
+   "text": "dish.",
+   "ps": "dˈɪʃ .",
+   "file": "audio/w/dish.opus"
+  },
+  {
+   "kind": "w",
+   "w": "popular",
+   "pos": "adj.",
+   "key": "popular",
+   "text": "popular.",
+   "ps": "pˈɑpjələɹ .",
+   "file": "audio/w/popular.opus"
+  },
+  {
+   "kind": "w",
+   "w": "serve",
+   "pos": "v.",
+   "key": "serve",
+   "text": "serve.",
+   "ps": "sˈɜɹv .",
+   "file": "audio/w/serve.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sauce",
+   "pos": "n.",
+   "key": "sauce",
+   "text": "sauce.",
+   "ps": "sˈɔs .",
+   "file": "audio/w/sauce.opus"
+  },
+  {
+   "kind": "w",
+   "w": "spicy",
+   "pos": "adj.",
+   "key": "spicy",
+   "text": "spicy.",
+   "ps": "spˈIsi .",
+   "file": "audio/w/spicy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "peanut",
+   "pos": "n.",
+   "key": "peanut",
+   "text": "peanut.",
+   "ps": "pˈinˌʌt .",
+   "file": "audio/w/peanut.opus"
+  },
+  {
+   "kind": "w",
+   "w": "staple",
+   "pos": "n.",
+   "key": "staple",
+   "text": "staple.",
+   "ps": "stˈApᵊl .",
+   "file": "audio/w/staple.opus"
+  },
+  {
+   "kind": "w",
+   "w": "mutton",
+   "pos": "n.",
+   "key": "mutton",
+   "text": "mutton.",
+   "ps": "mˈʌtᵊn .",
+   "file": "audio/w/mutton.opus"
+  },
+  {
+   "kind": "w",
+   "w": "filling",
+   "pos": "adj.",
+   "key": "filling",
+   "text": "filling.",
+   "ps": "fˈɪlɪŋ .",
+   "file": "audio/w/filling.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cabbage",
+   "pos": "n.",
+   "key": "cabbage",
+   "text": "cabbage.",
+   "ps": "kˈæbɪʤ .",
+   "file": "audio/w/cabbage.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rich",
+   "pos": "adj.",
+   "key": "rich",
+   "text": "rich.",
+   "ps": "ɹˈɪʧ .",
+   "file": "audio/w/rich.opus"
+  },
+  {
+   "kind": "w",
+   "w": "natural",
+   "pos": "adj.",
+   "key": "natural",
+   "text": "natural.",
+   "ps": "nˈæʧəɹᵊl .",
+   "file": "audio/w/natural.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dessert",
+   "pos": "n.",
+   "key": "dessert",
+   "text": "dessert.",
+   "ps": "dəzˈɜɹt .",
+   "file": "audio/w/dessert.opus"
+  },
+  {
+   "kind": "w",
+   "w": "strawberry",
+   "pos": "n.",
+   "key": "strawberry",
+   "text": "strawberry.",
+   "ps": "stɹˈɔbˌɛɹi .",
+   "file": "audio/w/strawberry.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sale",
+   "pos": "n.",
+   "key": "sale",
+   "text": "sale.",
+   "ps": "sˈAl .",
+   "file": "audio/w/sale.opus"
+  },
+  {
+   "kind": "w",
+   "w": "half-price",
+   "pos": "adj.",
+   "key": "half-price~82a345d4",
+   "text": "half-price.",
+   "ps": "hˌæfpɹˈIs .",
+   "file": "audio/w/half-price~82a345d4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "daily",
+   "pos": "adv.",
+   "key": "daily",
+   "text": "daily.",
+   "ps": "dˈAli .",
+   "file": "audio/w/daily.opus"
+  },
+  {
+   "kind": "w",
+   "w": "address",
+   "pos": "n.",
+   "key": "address",
+   "text": "address.",
+   "ps": "ədɹˈɛs .",
+   "file": "audio/w/address.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hate",
+   "pos": "v.",
+   "key": "hate",
+   "text": "hate.",
+   "ps": "hˈAt .",
+   "file": "audio/w/hate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "lose",
+   "pos": "v.",
+   "key": "lose",
+   "text": "lose.",
+   "ps": "lˈuz .",
+   "file": "audio/w/lose.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sunshine",
+   "pos": "n.",
+   "key": "sunshine",
+   "text": "sunshine.",
+   "ps": "sˈʌnʃˌIn .",
+   "file": "audio/w/sunshine.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in one's book",
+   "pos": "phr.",
+   "key": "in-one-s-book~6bb5c421",
+   "text": "in one's book.",
+   "ps": "ɪn wˈʌnz bˈʊk .",
+   "file": "audio/w/in-one-s-book~6bb5c421.opus"
+  },
+  {
+   "kind": "w",
+   "w": "awful",
+   "pos": "adj.",
+   "key": "awful",
+   "text": "awful.",
+   "ps": "ˈɔfᵊl .",
+   "file": "audio/w/awful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "table soccer",
+   "pos": "n.",
+   "key": "table-soccer",
+   "text": "table soccer.",
+   "ps": "tˈAbᵊl sˈɑkəɹ .",
+   "file": "audio/w/table-soccer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be serious about",
+   "pos": "phr.",
+   "key": "be-serious-about",
+   "text": "be serious about.",
+   "ps": "bi sˈɪɹiəs əbˈWt .",
+   "file": "audio/w/be-serious-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "prepare for",
+   "pos": "phr.",
+   "key": "prepare-for",
+   "text": "prepare for.",
+   "ps": "pɹipˈɛɹ fɔɹ .",
+   "file": "audio/w/prepare-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "quite",
+   "pos": "adv.",
+   "key": "quite",
+   "text": "quite.",
+   "ps": "kwˈIt .",
+   "file": "audio/w/quite.opus"
+  },
+  {
+   "kind": "w",
+   "w": "relaxed",
+   "pos": "adj.",
+   "key": "relaxed",
+   "text": "relaxed.",
+   "ps": "ɹəlˈækst .",
+   "file": "audio/w/relaxed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "even so",
+   "pos": "phr.",
+   "key": "even-so",
+   "text": "even so.",
+   "ps": "ˈivən sˌO .",
+   "file": "audio/w/even-so.opus"
+  },
+  {
+   "kind": "w",
+   "w": "score",
+   "pos": "v.",
+   "key": "score",
+   "text": "score.",
+   "ps": "skˈɔɹ .",
+   "file": "audio/w/score.opus"
+  },
+  {
+   "kind": "w",
+   "w": "goal",
+   "pos": "n.",
+   "key": "goal",
+   "text": "goal.",
+   "ps": "ɡˈOl .",
+   "file": "audio/w/goal.opus"
+  },
+  {
+   "kind": "w",
+   "w": "play tricks",
+   "pos": "phr.",
+   "key": "play-tricks",
+   "text": "play tricks.",
+   "ps": "plˈA tɹˈɪks .",
+   "file": "audio/w/play-tricks.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in the end",
+   "pos": "phr.",
+   "key": "in-the-end",
+   "text": "in the end.",
+   "ps": "ɪn ði ˈɛnd .",
+   "file": "audio/w/in-the-end.opus"
+  },
+  {
+   "kind": "w",
+   "w": "care",
+   "pos": "v.",
+   "key": "care",
+   "text": "care.",
+   "ps": "kˈɛɹ .",
+   "file": "audio/w/care.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sometime",
+   "pos": "adv.",
+   "key": "sometime",
+   "text": "sometime.",
+   "ps": "sˈʌmtˌIm .",
+   "file": "audio/w/sometime.opus"
+  },
+  {
+   "kind": "w",
+   "w": "winner",
+   "pos": "n.",
+   "key": "winner",
+   "text": "winner.",
+   "ps": "wˈɪnəɹ .",
+   "file": "audio/w/winner.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be good at",
+   "pos": "phr.",
+   "key": "be-good-at",
+   "text": "be good at.",
+   "ps": "bi ɡˈʊd æt .",
+   "file": "audio/w/be-good-at.opus"
+  },
+  {
+   "kind": "w",
+   "w": "however",
+   "pos": "adv.",
+   "key": "however",
+   "text": "however.",
+   "ps": "hWˈɛvəɹ .",
+   "file": "audio/w/however.opus"
+  },
+  {
+   "kind": "w",
+   "w": "worry about",
+   "pos": "phr.",
+   "key": "worry-about",
+   "text": "worry about.",
+   "ps": "wˈɜɹi əbˈWt .",
+   "file": "audio/w/worry-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do one's best",
+   "pos": "phr.",
+   "key": "do-one-s-best~821c20d4",
+   "text": "do one's best.",
+   "ps": "dˈu wˈʌnz bˈɛst .",
+   "file": "audio/w/do-one-s-best~821c20d4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be known as",
+   "pos": "phr.",
+   "key": "be-known-as",
+   "text": "be known as.",
+   "ps": "bi nˈOn æz .",
+   "file": "audio/w/be-known-as.opus"
+  },
+  {
+   "kind": "w",
+   "w": "exercise",
+   "pos": "n.",
+   "key": "exercise",
+   "text": "exercise.",
+   "ps": "ˈɛksəɹsˌIz .",
+   "file": "audio/w/exercise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "flood",
+   "pos": "n.",
+   "key": "flood",
+   "text": "flood.",
+   "ps": "flˈʌd .",
+   "file": "audio/w/flood.opus"
+  },
+  {
+   "kind": "w",
+   "w": "because of",
+   "pos": "phr.",
+   "key": "because-of",
+   "text": "because of.",
+   "ps": "bəkˈʌz ʌv .",
+   "file": "audio/w/because-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get sick",
+   "pos": "phr.",
+   "key": "get-sick",
+   "text": "get sick.",
+   "ps": "ɡɛt sˈɪk .",
+   "file": "audio/w/get-sick.opus"
+  },
+  {
+   "kind": "w",
+   "w": "move",
+   "pos": "n.",
+   "key": "move",
+   "text": "move.",
+   "ps": "mˈuv .",
+   "file": "audio/w/move.opus"
+  },
+  {
+   "kind": "w",
+   "w": "show up",
+   "pos": "phr.",
+   "key": "show-up",
+   "text": "show up.",
+   "ps": "ʃˈO ˌʌp .",
+   "file": "audio/w/show-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dynasty",
+   "pos": "n.",
+   "key": "dynasty",
+   "text": "dynasty.",
+   "ps": "dˈInəsti .",
+   "file": "audio/w/dynasty.opus"
+  },
+  {
+   "kind": "w",
+   "w": "since then",
+   "pos": "phr.",
+   "key": "since-then",
+   "text": "since then.",
+   "ps": "sˈɪns ðˈɛn .",
+   "file": "audio/w/since-then.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be good for",
+   "pos": "phr.",
+   "key": "be-good-for",
+   "text": "be good for.",
+   "ps": "bi ɡˈʊd fɔɹ .",
+   "file": "audio/w/be-good-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "stretch",
+   "pos": "v.",
+   "key": "stretch",
+   "text": "stretch.",
+   "ps": "stɹˈɛʧ .",
+   "file": "audio/w/stretch.opus"
+  },
+  {
+   "kind": "w",
+   "w": "shoulder",
+   "pos": "n.",
+   "key": "shoulder",
+   "text": "shoulder.",
+   "ps": "ʃˈOldəɹ .",
+   "file": "audio/w/shoulder.opus"
+  },
+  {
+   "kind": "w",
+   "w": "lung",
+   "pos": "n.",
+   "key": "lung",
+   "text": "lung.",
+   "ps": "lˈʌŋ .",
+   "file": "audio/w/lung.opus"
+  },
+  {
+   "kind": "w",
+   "w": "breathe",
+   "pos": "v.",
+   "key": "breathe",
+   "text": "breathe.",
+   "ps": "bɹˈið .",
+   "file": "audio/w/breathe.opus"
+  },
+  {
+   "kind": "w",
+   "w": "away from",
+   "pos": "phr.",
+   "key": "away-from",
+   "text": "away from.",
+   "ps": "əwˈA fɹʌm .",
+   "file": "audio/w/away-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "both ... and ...",
+   "pos": "phr.",
+   "key": "both-and~45bbee53",
+   "text": "both something and something.",
+   "ps": "bˈOθ sˈʌmθˌɪŋ ænd sˈʌmθˌɪŋ .",
+   "file": "audio/w/both-and~45bbee53.opus"
+  },
+  {
+   "kind": "w",
+   "w": "mind",
+   "pos": "n.",
+   "key": "mind",
+   "text": "mind.",
+   "ps": "mˈInd .",
+   "file": "audio/w/mind.opus"
+  },
+  {
+   "kind": "w",
+   "w": "give it a try",
+   "pos": "phr.",
+   "key": "give-it-a-try",
+   "text": "give it a try.",
+   "ps": "ɡˈɪv ɪt ɐ tɹˈI .",
+   "file": "audio/w/give-it-a-try.opus"
+  },
+  {
+   "kind": "w",
+   "w": "instrument",
+   "pos": "n.",
+   "key": "instrument",
+   "text": "instrument.",
+   "ps": "ˈɪnstɹəmənt .",
+   "file": "audio/w/instrument.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be made of",
+   "pos": "phr.",
+   "key": "be-made-of",
+   "text": "be made of.",
+   "ps": "bi mˈAd ʌv .",
+   "file": "audio/w/be-made-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "play",
+   "pos": "v.",
+   "key": "play",
+   "text": "play.",
+   "ps": "plˈA .",
+   "file": "audio/w/play.opus"
+  },
+  {
+   "kind": "w",
+   "w": "orchestra",
+   "pos": "n.",
+   "key": "orchestra",
+   "text": "orchestra.",
+   "ps": "ˈɔɹkəstɹə .",
+   "file": "audio/w/orchestra.opus"
+  },
+  {
+   "kind": "w",
+   "w": "concert",
+   "pos": "n.",
+   "key": "concert",
+   "text": "concert.",
+   "ps": "kˈɑnsəɹt .",
+   "file": "audio/w/concert.opus"
+  },
+  {
+   "kind": "w",
+   "w": "bell pepper",
+   "pos": "n.",
+   "key": "bell-pepper",
+   "text": "bell pepper.",
+   "ps": "bˈɛl pˈɛpəɹ .",
+   "file": "audio/w/bell-pepper.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pumpkin",
+   "pos": "n.",
+   "key": "pumpkin",
+   "text": "pumpkin.",
+   "ps": "pˈʌmpkᵊn .",
+   "file": "audio/w/pumpkin.opus"
+  },
+  {
+   "kind": "w",
+   "w": "local",
+   "pos": "adj.",
+   "key": "local",
+   "text": "local.",
+   "ps": "lˈOkəl .",
+   "file": "audio/w/local.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pick",
+   "pos": "v.",
+   "key": "pick",
+   "text": "pick.",
+   "ps": "pˈɪk .",
+   "file": "audio/w/pick.opus"
+  },
+  {
+   "kind": "w",
+   "w": "texture",
+   "pos": "n.",
+   "key": "texture",
+   "text": "texture.",
+   "ps": "tˈɛksʧəɹ .",
+   "file": "audio/w/texture.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cause",
+   "pos": "v.",
+   "key": "cause",
+   "text": "cause.",
+   "ps": "kˈɔz .",
+   "file": "audio/w/cause.opus"
+  },
+  {
+   "kind": "w",
+   "w": "carve",
+   "pos": "v.",
+   "key": "carve",
+   "text": "carve.",
+   "ps": "kˈɑɹv .",
+   "file": "audio/w/carve.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tool",
+   "pos": "n.",
+   "key": "tool",
+   "text": "tool.",
+   "ps": "tˈul .",
+   "file": "audio/w/tool.opus"
+  },
+  {
+   "kind": "w",
+   "w": "result",
+   "pos": "n.",
+   "key": "result",
+   "text": "result.",
+   "ps": "ɹəzˈʌlt .",
+   "file": "audio/w/result.opus"
+  },
+  {
+   "kind": "w",
+   "w": "damp",
+   "pos": "adj.",
+   "key": "damp",
+   "text": "damp.",
+   "ps": "dˈæmp .",
+   "file": "audio/w/damp.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dry out",
+   "pos": "phr.",
+   "key": "dry-out",
+   "text": "dry out.",
+   "ps": "dɹˈI ˈWt .",
+   "file": "audio/w/dry-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jazz",
+   "pos": "n.",
+   "key": "jazz",
+   "text": "jazz.",
+   "ps": "ʤˈæz .",
+   "file": "audio/w/jazz.opus"
+  },
+  {
+   "kind": "w",
+   "w": "improvise",
+   "pos": "v.",
+   "key": "improvise",
+   "text": "improvise.",
+   "ps": "ˈɪmpɹəvˌIz .",
+   "file": "audio/w/improvise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "completely",
+   "pos": "adv.",
+   "key": "completely",
+   "text": "completely.",
+   "ps": "kəmplˈitli .",
+   "file": "audio/w/completely.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cut ... into pieces",
+   "pos": "phr.",
+   "key": "cut-into-pieces~819cccec",
+   "text": "cut something into pieces.",
+   "ps": "kˈʌt sˈʌmθˌɪŋ ˈɪntu pˈisᵻz .",
+   "file": "audio/w/cut-into-pieces~819cccec.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cook",
+   "pos": "n.",
+   "key": "cook",
+   "text": "cook.",
+   "ps": "kˈʊk .",
+   "file": "audio/w/cook.opus"
+  },
+  {
+   "kind": "w",
+   "w": "walks of life",
+   "pos": "phr.",
+   "key": "walks-of-life",
+   "text": "walks of life.",
+   "ps": "wˈɔks ʌv lˈIf .",
+   "file": "audio/w/walks-of-life.opus"
+  },
+  {
+   "kind": "w",
+   "w": "engineer",
+   "pos": "n.",
+   "key": "engineer",
+   "text": "engineer.",
+   "ps": "ˌɛnʤənˈɪɹ .",
+   "file": "audio/w/engineer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "adult",
+   "pos": "n.",
+   "key": "adult",
+   "text": "adult.",
+   "ps": "ədˈʌlt .",
+   "file": "audio/w/adult.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cultural",
+   "pos": "adj.",
+   "key": "cultural",
+   "text": "cultural.",
+   "ps": "kˈʌlʧəɹəl .",
+   "file": "audio/w/cultural.opus"
+  },
+  {
+   "kind": "w",
+   "w": "bridge",
+   "pos": "n.",
+   "key": "bridge",
+   "text": "bridge.",
+   "ps": "bɹˈɪʤ .",
+   "file": "audio/w/bridge.opus"
+  },
+  {
+   "kind": "w",
+   "w": "bring together",
+   "pos": "phr.",
+   "key": "bring-together",
+   "text": "bring together.",
+   "ps": "bɹˈɪŋ təɡˈɛðəɹ .",
+   "file": "audio/w/bring-together.opus"
+  },
+  {
+   "kind": "w",
+   "w": "beauty",
+   "pos": "n.",
+   "key": "beauty",
+   "text": "beauty.",
+   "ps": "bjˈuTi .",
+   "file": "audio/w/beauty.opus"
+  },
+  {
+   "kind": "w",
+   "w": "meaning",
+   "pos": "n.",
+   "key": "meaning",
+   "text": "meaning.",
+   "ps": "mˈinɪŋ .",
+   "file": "audio/w/meaning.opus"
+  },
+  {
+   "kind": "w",
+   "w": "championship",
+   "pos": "n.",
+   "key": "championship",
+   "text": "championship.",
+   "ps": "ʧˈæmpiənʃˌɪp .",
+   "file": "audio/w/championship.opus"
+  },
+  {
+   "kind": "w",
+   "w": "example",
+   "pos": "n.",
+   "key": "example",
+   "text": "example.",
+   "ps": "ɪɡzˈæmpəl .",
+   "file": "audio/w/example.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be born in",
+   "pos": "phr.",
+   "key": "be-born-in",
+   "text": "be born in.",
+   "ps": "bi bˈɔɹn ˈɪn .",
+   "file": "audio/w/be-born-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "performance",
+   "pos": "n.",
+   "key": "performance",
+   "text": "performance.",
+   "ps": "pəɹfˈɔɹməns .",
+   "file": "audio/w/performance.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get interested in",
+   "pos": "phr.",
+   "key": "get-interested-in",
+   "text": "get interested in.",
+   "ps": "ɡɛt ˈɪntɹəstᵻd ˈɪn .",
+   "file": "audio/w/get-interested-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "at the age of",
+   "pos": "phr.",
+   "key": "at-the-age-of",
+   "text": "at the age of.",
+   "ps": "æt ði ˈAʤ ʌv .",
+   "file": "audio/w/at-the-age-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "enter",
+   "pos": "v.",
+   "key": "enter",
+   "text": "enter.",
+   "ps": "ˈɛntəɹ .",
+   "file": "audio/w/enter.opus"
+  },
+  {
+   "kind": "w",
+   "w": "own",
+   "pos": "adj.",
+   "key": "own",
+   "text": "own.",
+   "ps": "ˈOn .",
+   "file": "audio/w/own.opus"
+  },
+  {
+   "kind": "w",
+   "w": "over",
+   "pos": "prep.",
+   "key": "over",
+   "text": "over.",
+   "ps": "ˈOvəɹ .",
+   "file": "audio/w/over.opus"
+  },
+  {
+   "kind": "w",
+   "w": "member",
+   "pos": "n.",
+   "key": "member",
+   "text": "member.",
+   "ps": "mˈɛmbəɹ .",
+   "file": "audio/w/member.opus"
+  },
+  {
+   "kind": "w",
+   "w": "more and more",
+   "pos": "phr.",
+   "key": "more-and-more",
+   "text": "more and more.",
+   "ps": "mˈɔɹ ænd mˈɔɹ .",
+   "file": "audio/w/more-and-more.opus"
+  },
+  {
+   "kind": "w",
+   "w": "similar",
+   "pos": "adj.",
+   "key": "similar",
+   "text": "similar.",
+   "ps": "sˈɪmᵊləɹ .",
+   "file": "audio/w/similar.opus"
+  },
+  {
+   "kind": "w",
+   "w": "unlike",
+   "pos": "prep.",
+   "key": "unlike",
+   "text": "unlike.",
+   "ps": "ˌʌnlˈIk .",
+   "file": "audio/w/unlike.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fall in love with",
+   "pos": "phr.",
+   "key": "fall-in-love-with",
+   "text": "fall in love with.",
+   "ps": "fˈɔl ɪn lˈʌv wɪð .",
+   "file": "audio/w/fall-in-love-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hometown",
+   "pos": "n.",
+   "key": "hometown",
+   "text": "hometown.",
+   "ps": "hˈOmtWn .",
+   "file": "audio/w/hometown.opus"
+  },
+  {
+   "kind": "w",
+   "w": "run",
+   "pos": "v.",
+   "key": "run",
+   "text": "run.",
+   "ps": "ɹˈʌn .",
+   "file": "audio/w/run.opus"
+  },
+  {
+   "kind": "w",
+   "w": "by day",
+   "pos": "phr.",
+   "key": "by-day",
+   "text": "by day.",
+   "ps": "bI dˈA .",
+   "file": "audio/w/by-day.opus"
+  },
+  {
+   "kind": "w",
+   "w": "practise",
+   "pos": "v.",
+   "key": "practise",
+   "text": "practise.",
+   "ps": "pɹˈæktəs .",
+   "file": "audio/w/practise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hobby",
+   "pos": "n.",
+   "key": "hobby",
+   "text": "hobby.",
+   "ps": "hˈɑbi .",
+   "file": "audio/w/hobby.opus"
+  },
+  {
+   "kind": "w",
+   "w": "among",
+   "pos": "prep.",
+   "key": "among",
+   "text": "among.",
+   "ps": "əmˈʌŋ .",
+   "file": "audio/w/among.opus"
+  },
+  {
+   "kind": "w",
+   "w": "competition",
+   "pos": "n.",
+   "key": "competition",
+   "text": "competition.",
+   "ps": "kˌɑmpətˈɪʃən .",
+   "file": "audio/w/competition.opus"
+  },
+  {
+   "kind": "w",
+   "w": "learn more about",
+   "pos": "phr.",
+   "key": "learn-more-about",
+   "text": "learn more about.",
+   "ps": "lˈɜɹn mˈɔɹ əbˈWt .",
+   "file": "audio/w/learn-more-about.opus"
+  },
+  {
+   "kind": "w",
+   "w": "belong to",
+   "pos": "phr.",
+   "key": "belong-to",
+   "text": "belong to.",
+   "ps": "bəlˈɔŋ tu .",
+   "file": "audio/w/belong-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "style",
+   "pos": "n.",
+   "key": "style",
+   "text": "style.",
+   "ps": "stˈIl .",
+   "file": "audio/w/style.opus"
+  },
+  {
+   "kind": "w",
+   "w": "join",
+   "pos": "v.",
+   "key": "join",
+   "text": "join.",
+   "ps": "ʤˈYn .",
+   "file": "audio/w/join.opus"
+  },
+  {
+   "kind": "w",
+   "w": "energy",
+   "pos": "n.",
+   "key": "energy",
+   "text": "energy.",
+   "ps": "ˈɛnəɹʤi .",
+   "file": "audio/w/energy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fit",
+   "pos": "adj.",
+   "key": "fit",
+   "text": "fit.",
+   "ps": "fˈɪt .",
+   "file": "audio/w/fit.opus"
+  },
+  {
+   "kind": "w",
+   "w": "how often",
+   "pos": "phr.",
+   "key": "how-often",
+   "text": "how often.",
+   "ps": "hˌW ˈɔfᵊn .",
+   "file": "audio/w/how-often.opus"
+  },
+  {
+   "kind": "w",
+   "w": "litter",
+   "pos": "v.",
+   "key": "litter",
+   "text": "litter.",
+   "ps": "lˈɪTəɹ .",
+   "file": "audio/w/litter.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dining hall",
+   "pos": "n.",
+   "key": "dining-hall",
+   "text": "dining hall.",
+   "ps": "dˈInɪŋ hˈɔl .",
+   "file": "audio/w/dining-hall.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tidy",
+   "pos": "adj.",
+   "key": "tidy",
+   "text": "tidy.",
+   "ps": "tˈIdi .",
+   "file": "audio/w/tidy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "protect",
+   "pos": "v.",
+   "key": "protect",
+   "text": "protect.",
+   "ps": "pɹətˈɛkt .",
+   "file": "audio/w/protect.opus"
+  },
+  {
+   "kind": "w",
+   "w": "save",
+   "pos": "v.",
+   "key": "save",
+   "text": "save.",
+   "ps": "sˈAv .",
+   "file": "audio/w/save.opus"
+  },
+  {
+   "kind": "w",
+   "w": "penguin",
+   "pos": "n.",
+   "key": "penguin",
+   "text": "penguin.",
+   "ps": "pˈɛŋɡwᵊn .",
+   "file": "audio/w/penguin.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be home to",
+   "pos": "phr.",
+   "key": "be-home-to",
+   "text": "be home to.",
+   "ps": "bi hˈOm tu .",
+   "file": "audio/w/be-home-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "land",
+   "pos": "n.",
+   "key": "land",
+   "text": "land.",
+   "ps": "lˈænd .",
+   "file": "audio/w/land.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sadly",
+   "pos": "adv.",
+   "key": "sadly",
+   "text": "sadly.",
+   "ps": "sˈædli .",
+   "file": "audio/w/sadly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fox",
+   "pos": "n.",
+   "key": "fox",
+   "text": "fox.",
+   "ps": "fˈɑks .",
+   "file": "audio/w/fox.opus"
+  },
+  {
+   "kind": "w",
+   "w": "alive",
+   "pos": "adj.",
+   "key": "alive",
+   "text": "alive.",
+   "ps": "əlˈIv .",
+   "file": "audio/w/alive.opus"
+  },
+  {
+   "kind": "w",
+   "w": "surprised",
+   "pos": "adj.",
+   "key": "surprised",
+   "text": "surprised.",
+   "ps": "səɹpɹˈIzd .",
+   "file": "audio/w/surprised.opus"
+  },
+  {
+   "kind": "w",
+   "w": "unhappy",
+   "pos": "adj.",
+   "key": "unhappy",
+   "text": "unhappy.",
+   "ps": "ˌʌnhˈæpi .",
+   "file": "audio/w/unhappy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "farmer",
+   "pos": "n.",
+   "key": "farmer",
+   "text": "farmer.",
+   "ps": "fˈɑɹməɹ .",
+   "file": "audio/w/farmer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "idea",
+   "pos": "n.",
+   "key": "idea",
+   "text": "idea.",
+   "ps": "Idˈiə .",
+   "file": "audio/w/idea.opus"
+  },
+  {
+   "kind": "w",
+   "w": "plan to do",
+   "pos": "phr.",
+   "key": "plan-to-do",
+   "text": "plan to do.",
+   "ps": "plˈæn tə dˈu .",
+   "file": "audio/w/plan-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fluffy",
+   "pos": "adj.",
+   "key": "fluffy",
+   "text": "fluffy.",
+   "ps": "flˈʌfi .",
+   "file": "audio/w/fluffy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "look after",
+   "pos": "phr.",
+   "key": "look-after",
+   "text": "look after.",
+   "ps": "lˈʊk ˈæftəɹ .",
+   "file": "audio/w/look-after.opus"
+  },
+  {
+   "kind": "w",
+   "w": "calm",
+   "pos": "adj.",
+   "key": "calm",
+   "text": "calm.",
+   "ps": "kˈɑm .",
+   "file": "audio/w/calm.opus"
+  },
+  {
+   "kind": "w",
+   "w": "brave",
+   "pos": "adj.",
+   "key": "brave",
+   "text": "brave.",
+   "ps": "bɹˈAv .",
+   "file": "audio/w/brave.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in danger",
+   "pos": "phr.",
+   "key": "in-danger",
+   "text": "in danger.",
+   "ps": "ɪn dˈAnʤəɹ .",
+   "file": "audio/w/in-danger.opus"
+  },
+  {
+   "kind": "w",
+   "w": "mark",
+   "pos": "v.",
+   "key": "mark",
+   "text": "mark.",
+   "ps": "mˈɑɹk .",
+   "file": "audio/w/mark.opus"
+  },
+  {
+   "kind": "w",
+   "w": "smell",
+   "pos": "n.",
+   "key": "smell",
+   "text": "smell.",
+   "ps": "smˈɛl .",
+   "file": "audio/w/smell.opus"
+  },
+  {
+   "kind": "w",
+   "w": "keep ... away",
+   "pos": "phr.",
+   "key": "keep-away~83ab3e20",
+   "text": "keep something away.",
+   "ps": "kˈip sˈʌmθˌɪŋ əwˈA .",
+   "file": "audio/w/keep-away~83ab3e20.opus"
+  },
+  {
+   "kind": "w",
+   "w": "unusual",
+   "pos": "adj.",
+   "key": "unusual",
+   "text": "unusual.",
+   "ps": "ˌʌnjˈuʒəwəl .",
+   "file": "audio/w/unusual.opus"
+  },
+  {
+   "kind": "w",
+   "w": "decide",
+   "pos": "v.",
+   "key": "decide",
+   "text": "decide.",
+   "ps": "dəsˈId .",
+   "file": "audio/w/decide.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work",
+   "pos": "v.",
+   "key": "work",
+   "text": "work.",
+   "ps": "wˈɜɹk .",
+   "file": "audio/w/work.opus"
+  },
+  {
+   "kind": "w",
+   "w": "end",
+   "pos": "n.",
+   "key": "end",
+   "text": "end.",
+   "ps": "ˈɛnd .",
+   "file": "audio/w/end.opus"
+  },
+  {
+   "kind": "w",
+   "w": "like magic",
+   "pos": "phr.",
+   "key": "like-magic",
+   "text": "like magic.",
+   "ps": "lˈIk mˈæʤɪk .",
+   "file": "audio/w/like-magic.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scare ... away",
+   "pos": "phr.",
+   "key": "scare-away~c4cfd011",
+   "text": "scare something away.",
+   "ps": "skˈɛɹ sˈʌmθˌɪŋ əwˈA .",
+   "file": "audio/w/scare-away~c4cfd011.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the number of",
+   "pos": "phr.",
+   "key": "the-number-of",
+   "text": "the number of.",
+   "ps": "ðə nˈʌmbəɹ ʌv .",
+   "file": "audio/w/the-number-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rise",
+   "pos": "v.",
+   "key": "rise",
+   "text": "rise.",
+   "ps": "ɹˈIz .",
+   "file": "audio/w/rise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "protector",
+   "pos": "n.",
+   "key": "protector",
+   "text": "protector.",
+   "ps": "pɹətˈɛktəɹ .",
+   "file": "audio/w/protector.opus"
+  },
+  {
+   "kind": "w",
+   "w": "famous",
+   "pos": "adj.",
+   "key": "famous",
+   "text": "famous.",
+   "ps": "fˈAməs .",
+   "file": "audio/w/famous.opus"
+  },
+  {
+   "kind": "w",
+   "w": "protection",
+   "pos": "n.",
+   "key": "protection",
+   "text": "protection.",
+   "ps": "pɹətˈɛkʃən .",
+   "file": "audio/w/protection.opus"
+  },
+  {
+   "kind": "w",
+   "w": "group",
+   "pos": "n.",
+   "key": "group",
+   "text": "group.",
+   "ps": "ɡɹˈup .",
+   "file": "audio/w/group.opus"
+  },
+  {
+   "kind": "w",
+   "w": "intangible cultural heritage",
+   "pos": "phr.",
+   "key": "intangible-cultural-heritage",
+   "text": "intangible cultural heritage.",
+   "ps": "ɪntˈænʤəbᵊl kˈʌlʧəɹəl hˈɛɹəTɪʤ .",
+   "file": "audio/w/intangible-cultural-heritage.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sweet",
+   "pos": "adj.",
+   "key": "sweet",
+   "text": "sweet.",
+   "ps": "swˈit .",
+   "file": "audio/w/sweet.opus"
+  },
+  {
+   "kind": "w",
+   "w": "behind",
+   "pos": "prep.",
+   "key": "behind",
+   "text": "behind.",
+   "ps": "bəhˈInd .",
+   "file": "audio/w/behind.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scholar",
+   "pos": "n.",
+   "key": "scholar",
+   "text": "scholar.",
+   "ps": "skˈɑləɹ .",
+   "file": "audio/w/scholar.opus"
+  },
+  {
+   "kind": "w",
+   "w": "island",
+   "pos": "n.",
+   "key": "island",
+   "text": "island.",
+   "ps": "ˈIlənd .",
+   "file": "audio/w/island.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the way",
+   "pos": "phr.",
+   "key": "on-the-way",
+   "text": "on the way.",
+   "ps": "ˌɔn ðə wˈA .",
+   "file": "audio/w/on-the-way.opus"
+  },
+  {
+   "kind": "w",
+   "w": "keep ... warm",
+   "pos": "phr.",
+   "key": "keep-warm~6123c9a7",
+   "text": "keep something warm.",
+   "ps": "kˈip sˈʌmθˌɪŋ wˈɔɹm .",
+   "file": "audio/w/keep-warm~6123c9a7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "during",
+   "pos": "prep.",
+   "key": "during",
+   "text": "during.",
+   "ps": "dˈʊɹɪŋ .",
+   "file": "audio/w/during.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find out",
+   "pos": "phr.",
+   "key": "find-out",
+   "text": "find out.",
+   "ps": "fˈInd ˈWt .",
+   "file": "audio/w/find-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "oil layer",
+   "pos": "n.",
+   "key": "oil-layer",
+   "text": "oil layer.",
+   "ps": "ˈYl lˈAəɹ .",
+   "file": "audio/w/oil-layer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come to one's mind",
+   "pos": "phr.",
+   "key": "come-to-one-s-mind~535d440c",
+   "text": "come to one's mind.",
+   "ps": "kˈʌm tə wˈʌnz mˈInd .",
+   "file": "audio/w/come-to-one-s-mind~535d440c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "separately",
+   "pos": "adv.",
+   "key": "separately",
+   "text": "separately.",
+   "ps": "sˈɛpəɹətli .",
+   "file": "audio/w/separately.opus"
+  },
+  {
+   "kind": "w",
+   "w": "put ... together",
+   "pos": "phr.",
+   "key": "put-together~478ffa5a",
+   "text": "put something together.",
+   "ps": "pˌʊt sˈʌmθˌɪŋ təɡˈɛðəɹ .",
+   "file": "audio/w/put-together~478ffa5a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "stay warm",
+   "pos": "phr.",
+   "key": "stay-warm",
+   "text": "stay warm.",
+   "ps": "stˈA wˈɔɹm .",
+   "file": "audio/w/stay-warm.opus"
+  },
+  {
+   "kind": "w",
+   "w": "taste",
+   "pos": "v.",
+   "key": "taste",
+   "text": "taste.",
+   "ps": "tˈAst .",
+   "file": "audio/w/taste.opus"
+  },
+  {
+   "kind": "w",
+   "w": "delicious",
+   "pos": "adj.",
+   "key": "delicious",
+   "text": "delicious.",
+   "ps": "dəlˈɪʃəs .",
+   "file": "audio/w/delicious.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cross",
+   "pos": "v.",
+   "key": "cross",
+   "text": "cross.",
+   "ps": "kɹˈɔs .",
+   "file": "audio/w/cross.opus"
+  },
+  {
+   "kind": "w",
+   "w": "happily",
+   "pos": "adv.",
+   "key": "happily",
+   "text": "happily.",
+   "ps": "hˈæpəli .",
+   "file": "audio/w/happily.opus"
+  },
+  {
+   "kind": "w",
+   "w": "intangible cultural heritage",
+   "pos": "",
+   "key": "intangible-cultural-heritage",
+   "text": "intangible cultural heritage.",
+   "ps": "ɪntˈænʤəbᵊl kˈʌlʧəɹəl hˈɛɹəTɪʤ .",
+   "file": "audio/w/intangible-cultural-heritage.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be made of",
+   "pos": "",
+   "key": "be-made-of",
+   "text": "be made of.",
+   "ps": "bi mˈAd ʌv .",
+   "file": "audio/w/be-made-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "keep ... warm",
+   "pos": "",
+   "key": "keep-warm~6123c9a7",
+   "text": "keep something warm.",
+   "ps": "kˈip sˈʌmθˌɪŋ wˈɔɹm .",
+   "file": "audio/w/keep-warm~6123c9a7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "find out",
+   "pos": "",
+   "key": "find-out",
+   "text": "find out.",
+   "ps": "fˈInd ˈWt .",
+   "file": "audio/w/find-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come to one's mind",
+   "pos": "",
+   "key": "come-to-one-s-mind~535d440c",
+   "text": "come to one's mind.",
+   "ps": "kˈʌm tə wˈʌnz mˈInd .",
+   "file": "audio/w/come-to-one-s-mind~535d440c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be known as",
+   "pos": "",
+   "key": "be-known-as",
+   "text": "be known as.",
+   "ps": "bi nˈOn æz .",
+   "file": "audio/w/be-known-as.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fellow",
+   "pos": "adj.",
+   "key": "fellow",
+   "text": "fellow.",
+   "ps": "fˈɛlO .",
+   "file": "audio/w/fellow.opus"
+  },
+  {
+   "kind": "w",
+   "w": "widely",
+   "pos": "adv.",
+   "key": "widely",
+   "text": "widely.",
+   "ps": "wˈIdli .",
+   "file": "audio/w/widely.opus"
+  },
+  {
+   "kind": "w",
+   "w": "lifestyle",
+   "pos": "n.",
+   "key": "lifestyle",
+   "text": "lifestyle.",
+   "ps": "lˈIfstˌIl .",
+   "file": "audio/w/lifestyle.opus"
+  },
+  {
+   "kind": "w",
+   "w": "support",
+   "pos": "v.",
+   "key": "support",
+   "text": "support.",
+   "ps": "səpˈɔɹt .",
+   "file": "audio/w/support.opus"
+  },
+  {
+   "kind": "w",
+   "w": "keep fit",
+   "pos": "phr.",
+   "key": "keep-fit",
+   "text": "keep fit.",
+   "ps": "kˈip fˈɪt .",
+   "file": "audio/w/keep-fit.opus"
+  },
+  {
+   "kind": "w",
+   "w": "advice",
+   "pos": "n.",
+   "key": "advice",
+   "text": "advice.",
+   "ps": "ədvˈIs .",
+   "file": "audio/w/advice.opus"
+  },
+  {
+   "kind": "w",
+   "w": "eat well",
+   "pos": "phr.",
+   "key": "eat-well",
+   "text": "eat well.",
+   "ps": "ˈit wˈɛl .",
+   "file": "audio/w/eat-well.opus"
+  },
+  {
+   "kind": "w",
+   "w": "instead of",
+   "pos": "phr.",
+   "key": "instead-of",
+   "text": "instead of.",
+   "ps": "ɪnstˈɛd ʌv .",
+   "file": "audio/w/instead-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fast food",
+   "pos": "n.",
+   "key": "fast-food",
+   "text": "fast food.",
+   "ps": "fˈæst fˈud .",
+   "file": "audio/w/fast-food.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do exercise",
+   "pos": "phr.",
+   "key": "do-exercise",
+   "text": "do exercise.",
+   "ps": "dˈu ˈɛksəɹsˌIz .",
+   "file": "audio/w/do-exercise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "jog",
+   "pos": "v.",
+   "key": "jog",
+   "text": "jog.",
+   "ps": "ʤˈɑɡ .",
+   "file": "audio/w/jog.opus"
+  },
+  {
+   "kind": "w",
+   "w": "at least",
+   "pos": "phr.",
+   "key": "at-least",
+   "text": "at least.",
+   "ps": "æt lˈist .",
+   "file": "audio/w/at-least.opus"
+  },
+  {
+   "kind": "w",
+   "w": "energetic",
+   "pos": "adj.",
+   "key": "energetic",
+   "text": "energetic.",
+   "ps": "ˌɛnəɹʤˈɛTɪk .",
+   "file": "audio/w/energetic.opus"
+  },
+  {
+   "kind": "w",
+   "w": "enough",
+   "pos": "adj.",
+   "key": "enough",
+   "text": "enough.",
+   "ps": "ɪnˈʌf .",
+   "file": "audio/w/enough.opus"
+  },
+  {
+   "kind": "w",
+   "w": "clear",
+   "pos": "adj.",
+   "key": "clear",
+   "text": "clear.",
+   "ps": "klˈɪɹ .",
+   "file": "audio/w/clear.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take action",
+   "pos": "phr.",
+   "key": "take-action",
+   "text": "take action.",
+   "ps": "tˈAk ˈækʃən .",
+   "file": "audio/w/take-action.opus"
+  },
+  {
+   "kind": "w",
+   "w": "habit",
+   "pos": "n.",
+   "key": "habit",
+   "text": "habit.",
+   "ps": "hˈæbət .",
+   "file": "audio/w/habit.opus"
+  },
+  {
+   "kind": "w",
+   "w": "keep fit / keep healthy",
+   "pos": "",
+   "key": "keep-fit-keep-healthy~bcc5785a",
+   "text": "keep fit or keep healthy.",
+   "ps": "kˈip fˈɪt ɔɹ kˈip hˈɛlθi .",
+   "file": "audio/w/keep-fit-keep-healthy~bcc5785a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "instead of",
+   "pos": "",
+   "key": "instead-of",
+   "text": "instead of.",
+   "ps": "ɪnstˈɛd ʌv .",
+   "file": "audio/w/instead-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fast food",
+   "pos": "",
+   "key": "fast-food",
+   "text": "fast food.",
+   "ps": "fˈæst fˈud .",
+   "file": "audio/w/fast-food.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sweet drinks",
+   "pos": "",
+   "key": "sweet-drinks",
+   "text": "sweet drinks.",
+   "ps": "swˈit dɹˈɪŋks .",
+   "file": "audio/w/sweet-drinks.opus"
+  },
+  {
+   "kind": "w",
+   "w": "do exercise",
+   "pos": "",
+   "key": "do-exercise",
+   "text": "do exercise.",
+   "ps": "dˈu ˈɛksəɹsˌIz .",
+   "file": "audio/w/do-exercise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "at least",
+   "pos": "",
+   "key": "at-least",
+   "text": "at least.",
+   "ps": "æt lˈist .",
+   "file": "audio/w/at-least.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take action",
+   "pos": "",
+   "key": "take-action",
+   "text": "take action.",
+   "ps": "tˈAk ˈækʃən .",
+   "file": "audio/w/take-action.opus"
+  },
+  {
+   "kind": "w",
+   "w": "healthy habits",
+   "pos": "",
+   "key": "healthy-habits",
+   "text": "healthy habits.",
+   "ps": "hˈɛlθi hˈæbəts .",
+   "file": "audio/w/healthy-habits.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hallway",
+   "pos": "n.",
+   "key": "hallway",
+   "text": "hallway.",
+   "ps": "hˈɔlwˌA .",
+   "file": "audio/w/hallway.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rule",
+   "pos": "n.",
+   "key": "rule",
+   "text": "rule.",
+   "ps": "ɹˈul .",
+   "file": "audio/w/rule.opus"
+  },
+  {
+   "kind": "w",
+   "w": "giraffe",
+   "pos": "n.",
+   "key": "giraffe",
+   "text": "giraffe.",
+   "ps": "ʤəɹˈæf .",
+   "file": "audio/w/giraffe.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be from",
+   "pos": "v. phr.",
+   "key": "be-from",
+   "text": "be from.",
+   "ps": "bi fɹˈʌm .",
+   "file": "audio/w/be-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Africa",
+   "pos": "n.",
+   "key": "africa~756ddb47",
+   "text": "Africa.",
+   "ps": "ˈæfɹəkə .",
+   "file": "audio/w/africa~756ddb47.opus"
+  },
+  {
+   "kind": "w",
+   "w": "whose",
+   "pos": "pron.",
+   "key": "whose",
+   "text": "whose.",
+   "ps": "hˈuz .",
+   "file": "audio/w/whose.opus"
+  },
+  {
+   "kind": "w",
+   "w": "volleyball",
+   "pos": "n.",
+   "key": "volleyball",
+   "text": "volleyball.",
+   "ps": "vˈɑlibˌɔl .",
+   "file": "audio/w/volleyball.opus"
+  },
+  {
+   "kind": "w",
+   "w": "baseball",
+   "pos": "n.",
+   "key": "baseball",
+   "text": "baseball.",
+   "ps": "bˈAsbˌɔl .",
+   "file": "audio/w/baseball.opus"
+  },
+  {
+   "kind": "w",
+   "w": "would like",
+   "pos": "v. phr.",
+   "key": "would-like",
+   "text": "would like.",
+   "ps": "wʊd lˈIk .",
+   "file": "audio/w/would-like.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hamburger",
+   "pos": "n.",
+   "key": "hamburger",
+   "text": "hamburger.",
+   "ps": "hˈæmbˌɜɹɡəɹ .",
+   "file": "audio/w/hamburger.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "COOL RESTAURANT",
+   "key": "51516e63",
+   "text": "COOL RESTAURANT.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/51516e63.opus",
+   "ps": "kˈul ɹˈɛstəɹənt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Special dishes",
+   "key": "08ae8ad0",
+   "text": "Special dishes.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/08ae8ad0.opus",
+   "ps": "spˈɛʃᵊl dˈɪʃᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Beijing roast duck — ¥86 · Our most popular dish served with pancakes and sauce.",
+   "key": "e71c45ca",
+   "text": "Beijing roast duck, 86 yuan. Our most popular dish served with pancakes and sauce.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/e71c45ca.opus",
+   "ps": "bˌAʤˈɪŋ ɹˈOst dˈʌk , ˈATi sˈɪks juˈɑn . ˌWəɹ mˈOst pˈɑpjələɹ dˈɪʃ sˈɜɹvd wɪð pˈænkˌAks ænd sˈɔs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Gongbao chicken — ¥36 · Spicy (辛辣的) chicken with peanuts and vegetables. Great for spice fans!",
+   "key": "e8194d5f",
+   "text": "Gongbao chicken, 36 yuan. Spicy chicken with peanuts and vegetables. Great for spice fans!",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/e8194d5f.opus",
+   "ps": "ɡˌʊŋbˈW ʧˈɪkən , θˈɜɹTi sˈɪks juˈɑn . spˈIsi ʧˈɪkən wɪð pˈinˌʌts ænd vˈɛʤtəbəlz . ɡɹˈAt fɔɹ spˈIs fˈænz !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Staples",
+   "key": "da68e2a9",
+   "text": "Staples.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/da68e2a9.opus",
+   "ps": "stˈApᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Mutton dumplings — ¥22 · Soft dumplings filled with mutton and onions. A filling choice!",
+   "key": "b5393ef6",
+   "text": "Mutton dumplings, 22 yuan. Soft dumplings filled with mutton and onions. A filling choice!",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/b5393ef6.opus",
+   "ps": "mˈʌtᵊn dˈʌmplɪŋz , twˈɛnti tˈu juˈɑn . sˈɔft dˈʌmplɪŋz fˈɪld wɪð mˈʌtᵊn ænd ˈʌnjᵊnz . ɐ fˈɪlɪŋ ʧˈYs !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Beef noodles — ¥16 · Soft noodles with beef and cabbage in rich soup. Perfect for cold days!",
+   "key": "cf24521e",
+   "text": "Beef noodles, 16 yuan. Soft noodles with beef and cabbage in rich soup. Perfect for cold days!",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/cf24521e.opus",
+   "ps": "bˈif nˈudᵊlz , sˌɪkstˈin juˈɑn . sˈɔft nˈudᵊlz wɪð bˈif ænd kˈæbɪʤ ɪn ɹˈɪʧ sˈup . pˈɜɹfəkt fɔɹ kˈOld dˈAz !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Soup & Drinks: Tomato soup (¥12); Fish soup (¥22); Fresh juice (¥3, Watermelon, apple, or orange—100% natural!); Green tea (¥5).",
+   "key": "194ca017",
+   "text": "Soup and Drinks: Tomato soup (12 yuan); Fish soup (22 yuan); Fresh juice (3 yuan Watermelon, apple, or orange, 100% natural!); Green tea (5 yuan).",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/194ca017.opus",
+   "ps": "sˈup ænd dɹˈɪŋks : təmˈATO sˈup ( twˈɛlv juˈɑn ) ; fˈɪʃ sˈup ( twˈɛnti tˈu juˈɑn ) ; fɹˈɛʃ ʤˈus ( θɹˈi juˈɑn wˈɔTəɹmˌɛlən , ˈæpᵊl , ɔɹ ˈɔɹᵊnʤ , wˈʌn hˈʌndɹəd pəɹsˈɛnt nˈæʧəɹᵊl ! ) ; ɡɹˈin tˈi ( fˈIv juˈɑn ) ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Desserts · Fruit salad — ¥20 · Sweet sauce with bananas, strawberries, apples and grapes. Ice cream — ¥8 · Cake — ¥24 · Chocolate or strawberry.",
+   "key": "294997b7",
+   "text": "Desserts. Fruit salad, 20 yuan. Sweet sauce with bananas, strawberries, apples and grapes. Ice cream, 8 yuan. Cake, 24 yuan. Chocolate or strawberry.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/294997b7.opus",
+   "ps": "dəzˈɜɹts . fɹˈut sˈæləd , twˈɛnti juˈɑn . swˈit sˈɔs wɪð bənˈænəz , stɹˈɔbˌɛɹiz , ˈæpᵊlz ænd ɡɹˈAps . ˈIs kɹˈim , ˈAt juˈɑn . kˈAk , twˈɛnti fˈɔɹ juˈɑn . ʧˈɑkᵊlət ɔɹ stɹˈɔbˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Sale · Any juice with a cake is ¥25 at tea time, from 2:00 p.m. to 4:00 p.m. Half-price Roast Duck every Monday. Buy one get one free for all ice cream.",
+   "key": "4a74b438",
+   "text": "Sale. Any juice with a cake is 25 yuan at tea time, from two p.m. to four p.m. . Half-price Roast Duck every Monday. Buy one get one free for all ice cream.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/4a74b438.opus",
+   "ps": "sˈAl . ˈɛni ʤˈus wɪð ɐ kˈAk ɪz twˈɛnti fˈIv juˈɑn æt tˈi tˈIm , fɹʌm tˈu pˌiˈɛm tə fˈɔɹ pˌiˈɛm . hˌæfpɹˈIs ɹˈOst dˈʌk ˈɛvəɹi mˈʌndˌA . bˈI wˈʌn ɡɛt wˈʌn fɹˈi fɔɹ ˈɔl ˈIs kɹˈim ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Open Daily: 11:00 AM – 9:00 PM. Address: No. 56 Sunshine Street · Tel: 8765-4321",
+   "key": "5accb9ca",
+   "text": "Open Daily: eleven a.m. to nine p.m. . Address: number 56 Sunshine Street. Telephone: eight seven six five, four three two one.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/5accb9ca.opus",
+   "ps": "ˈOpᵊn dˈAli : əlˈɛvᵊn ˌAˈɛm tə nˈIn pˌiˈɛm . ədɹˈɛs : nˈʌmbəɹ fˈɪfti sˈɪks sˈʌnʃˌIn stɹˈit . tˈɛləfˌOn : ˈAt sˈɛvən sˈɪks fˈIv , fˈɔɹ θɹˈi tˈu wˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Pete really, really hates losing.",
+   "key": "72b02dda",
+   "text": "Pete really, really hates losing.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/72b02dda.opus",
+   "ps": "pˈit ɹˈiᵊli , ɹˈiᵊli hˈAts lˈuzɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Winning is like sunshine to him, and he never wants to lose that warm feeling.",
+   "key": "c2506d8d",
+   "text": "Winning is like sunshine to him, and he never wants to lose that warm feeling.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/c2506d8d.opus",
+   "ps": "wˈɪnɪŋ ɪz lˈIk sˈʌnʃˌIn tə hˌɪm , ænd hi nˈɛvəɹ wˈɑnts tə lˈuz ðˈæt wˈɔɹm fˈilɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Losing, in Pete's book, is just about the most awful thing ever.",
+   "key": "80fdc025",
+   "text": "Losing, in Pete's book, is just about the most awful thing ever.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/80fdc025.opus",
+   "ps": "lˈuzɪŋ , ɪn pˈits bˈʊk , ɪz ʤˈʌst əbˈWt ðə mˈOst ˈɔfᵊl θˈɪŋ ˈɛvəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Then, a new kid named Albert comes to Pete's school.",
+   "key": "fc5f70a2",
+   "text": "Then, a new kid named Albert comes to Pete's school.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/fc5f70a2.opus",
+   "ps": "ðˈɛn , ɐ nˈu kˈɪd nˈAmd ˈælbəɹt kˈʌmz tə pˈits skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Albert is a good table soccer player, so Pete asks him to play a game.",
+   "key": "7297a383",
+   "text": "Albert is a good table soccer player, so Pete asks him to play a game.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/7297a383.opus",
+   "ps": "ˈælbəɹt ɪz ɐ ɡˈʊd tˈAbᵊl sˈɑkəɹ plˈAəɹ , sˌO pˈit ˈæsks hˌɪm tə plˈA ɐ ɡˈAm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Pete is serious about the game and prepares for it carefully.",
+   "key": "1bc07871",
+   "text": "Pete is serious about the game and prepares for it carefully.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/1bc07871.opus",
+   "ps": "pˈit ɪz sˈɪɹiəs əbˈWt ðə ɡˈAm ænd pɹipˈɛɹz fɔɹ ɪt kˈɛɹfᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "But Albert?",
+   "key": "43b8469f",
+   "text": "But Albert?",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/43b8469f.opus",
+   "ps": "bˌʌt ˈælbəɹt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "He is quite relaxed about it.",
+   "key": "39546e57",
+   "text": "He is quite relaxed about it.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/39546e57.opus",
+   "ps": "hˌi ɪz kwˈIt ɹəlˈækst əbˈWt ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Even so, Albert keeps scoring (得分) goals again and again while playing.",
+   "key": "839d7240",
+   "text": "Even so, Albert keeps scoring goals again and again while playing.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/839d7240.opus",
+   "ps": "ˈivən sˌO , ˈælbəɹt kˈips skˈɔɹɪŋ ɡˈOlz əɡˈɛn ænd əɡˈɛn wˌIl plˈAɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Pete really wants to win, so he plays some tricks and wins the game in the end.",
+   "key": "887ed2c2",
+   "text": "Pete really wants to win, so he plays some tricks and wins the game in the end.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/887ed2c2.opus",
+   "ps": "pˈit ɹˈiᵊli wˈɑnts tə wˈɪn , sˌO hi plˈAz sˌʌm tɹˈɪks ænd wˈɪnz ðə ɡˈAm ɪn ði ˈɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "But Albert doesn't care.",
+   "key": "b78547a9",
+   "text": "But Albert doesn't care.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/b78547a9.opus",
+   "ps": "bˌʌt ˈælbəɹt dˈʌzᵊnt kˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "He just says, \"It's fun. We should play again sometime.\"",
+   "key": "23756b56",
+   "text": "He just says, \"It's fun. We should play again sometime.\"",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/23756b56.opus",
+   "ps": "hˌi ʤˈʌst sˈɛz , “ ˌɪts fˈʌn . wˌi ʃˌʊd plˈA əɡˈɛn sˈʌmtˌIm . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Everyone at school talks about Pete's win, but that night, Pete doesn't feel as happy as he thinks for he knows he's not the real winner of the game.",
+   "key": "e7648905",
+   "text": "Everyone at school talks about Pete's win, but that night, Pete doesn't feel as happy as he thinks for he knows he's not the real winner of the game.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/e7648905.opus",
+   "ps": "ˈɛvɹiwən æt skˈul tˈɔks əbˈWt pˈits wˈɪn , bˌʌt ðˈæt nˈIt , pˈit dˈʌzᵊnt fˈil æz hˈæpi æz hi θˈɪŋks fɔɹ hi nˈOz hiz nˌɑt ðə ɹˈiᵊl wˈɪnəɹ ʌv ðə ɡˈAm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "For the next few days, Pete watches Albert.",
+   "key": "ece46382",
+   "text": "For the next few days, Pete watches Albert.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/ece46382.opus",
+   "ps": "fˌɔɹ ðə nˈɛkst fjˈu dˈAz , pˈit wˈɑʧᵻz ˈælbəɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "He finds that Albert is good at some things but not so good at others.",
+   "key": "da5b8a3b",
+   "text": "He finds that Albert is good at some things but not so good at others.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/da5b8a3b.opus",
+   "ps": "hˌi fˈIndz ðæt ˈælbəɹt ɪz ɡˈʊd æt sˌʌm θˈɪŋz bˌʌt nˌɑt sˌO ɡˈʊd æt ˈʌðəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "However, Albert always enjoys what he is doing.",
+   "key": "df043a76",
+   "text": "However, Albert always enjoys what he is doing.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/df043a76.opus",
+   "ps": "hWˈɛvəɹ , ˈælbəɹt ˈɔlwˌAz ɪnʤˈYz wˌʌt hi ɪz dˈuɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "It makes Pete understand that one can have fun without worrying about winning or losing.",
+   "key": "8beeab4c",
+   "text": "It makes Pete understand that one can have fun without worrying about winning or losing.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/8beeab4c.opus",
+   "ps": "ˌɪt mˌAks pˈit ˌʌndəɹstˈænd ðæt wˈʌn kæn hæv fˈʌn wɪðˈWt wˈɜɹiɪŋ əbˈWt wˈɪnɪŋ ɔɹ lˈuzɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "It's all about enjoying the game itself and doing your best.",
+   "key": "2e7e0da4",
+   "text": "It's all about enjoying the game itself and doing your best.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/2e7e0da4.opus",
+   "ps": "ˌɪts ˈɔl əbˈWt ɛnʤˈYɪŋ ðə ɡˈAm ɪtsˈɛlf ænd dˈuɪŋ jʊɹ bˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "That is the right way to live life.",
+   "key": "03e150cb",
+   "text": "That is the right way to live life.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/03e150cb.opus",
+   "ps": "ðˈæt ɪz ðə ɹˈIt wˈA tə lˈɪv lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Baduanjin, also known as Eight-Section Brocade, is an old Chinese exercise with a long history.",
+   "key": "c667cebc",
+   "text": "Baduanjin, also known as Eight-Section Brocade, is an old Chinese exercise with a long history.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/c667cebc.opus",
+   "ps": "bˌɑdwˌɑnʤˈin , ˈɔlsO nˈOn æz ˌAtsˈɛkʃən bɹOkˈAd , ɪz ɐn ˈOld ʧˌInˈiz ˈɛksəɹsˌIz wɪð ɐ lˈɔŋ hˈɪstəɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "A long time ago, there were big floods (洪水).",
+   "key": "7cc1ad95",
+   "text": "A long time ago, there were big floods.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/7cc1ad95.opus",
+   "ps": "ɐ lˈɔŋ tˈIm əɡˈO , ðɛɹ wɜɹ bˈɪɡ flˈʌdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Because of the wet and dirty water, many people got sick (生病).",
+   "key": "37a61dc5",
+   "text": "Because of the wet and dirty water, many people got sick.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/37a61dc5.opus",
+   "ps": "bəkˈʌz ʌv ðə wˈɛt ænd dˈɜɹTi wˈɔTəɹ , mˈɛni pˈipᵊl ɡɑt sˈɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Then, a smart person made some special moves (动作) to help people.",
+   "key": "46110e7f",
+   "text": "Then, a smart person made some special moves to help people.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/46110e7f.opus",
+   "ps": "ðˈɛn , ɐ smˈɑɹt pˈɜɹsᵊn mˌAd sˌʌm spˈɛʃᵊl mˈuvz tə hˈɛlp pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "These moves were like a dance.",
+   "key": "d87c3d40",
+   "text": "These moves were like a dance.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/d87c3d40.opus",
+   "ps": "ðˌiz mˈuvz wɜɹ lˈIk ɐ dˈæns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Later, they became Baduanjin.",
+   "key": "ca5e3aee",
+   "text": "Later, they became Baduanjin.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/ca5e3aee.opus",
+   "ps": "lˈATəɹ , ðA bəkˈAm bˌɑdwˌɑnʤˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "The name \"Baduanjin\" first showed up in a book about 800 years ago, during the Song Dynasty.",
+   "key": "3e7a10d2",
+   "text": "The name \"Baduanjin\" first showed up in a book about 800 years ago, during the Song Dynasty.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/3e7a10d2.opus",
+   "ps": "ðə nˈAm “ bˌɑdwˌɑnʤˈin ” fˈɜɹst ʃˈOd ˌʌp ɪn ɐ bˈʊk əbˈWt ˈAt hˈʌndɹəd jˈɪɹz əɡˈO , dˈʊɹɪŋ ðə sˈʊŋ dˈInəsti ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Since then, lots of people have loved it.",
+   "key": "33eba51b",
+   "text": "Since then, lots of people have loved it.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/33eba51b.opus",
+   "ps": "sˈɪns ðˈɛn , lˈɑts ʌv pˈipᵊl hæv lˈʌvd ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Baduanjin has eight easy moves.",
+   "key": "382d8c84",
+   "text": "Baduanjin has eight easy moves.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/382d8c84.opus",
+   "ps": "bˌɑdwˌɑnʤˈin hæz ˈAt ˈizi mˈuvz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Each move is easy to learn and good for different parts of our body.",
+   "key": "c1930ca1",
+   "text": "Each move is easy to learn and good for different parts of our body.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/c1930ca1.opus",
+   "ps": "ˈiʧ mˈuv ɪz ˈizi tə lˈɜɹn ænd ɡˈʊd fɔɹ dˈɪfəɹənt pˈɑɹts ʌv ˌWəɹ bˈɑdi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "For example, the first move, \"Hands Holding Up to Heaven to Regulate the Triple Burner\", helps stretch (伸展) our bodies and is good for our necks, shoulders, and backs.",
+   "key": "54e7acc5",
+   "text": "For example, the first move, \"Hands Holding Up to Heaven to Regulate the Triple Burner\", helps stretch our bodies and is good for our necks, shoulders, and backs.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/54e7acc5.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , ðə fˈɜɹst mˈuv , “ hˈændz hˈOldɪŋ ˌʌp tə hˈɛvᵊn tə ɹˈɛɡjəlˌAt ðə tɹˈɪpᵊl bˈɜɹnəɹ ” , hˈɛlps stɹˈɛʧ ˌWəɹ bˈɑdiz ænd ɪz ɡˈʊd fɔɹ ˌWəɹ nˈɛks , ʃˈOldəɹz , ænd bˈæks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "The second one, \"Drawing the Bow Left and Right Like Shooting an Eagle\", can open up our lungs (肺) and make us breathe better.",
+   "key": "eb52538d",
+   "text": "The second one, \"Drawing the Bow Left and Right Like Shooting an Eagle\", can open up our lungs and make us breathe better.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/eb52538d.opus",
+   "ps": "ðə sˈɛkənd wˈʌn , “ dɹˈɔɪŋ ðə bˈO lˈɛft ænd ɹˈIt lˈIk ʃˈuTɪŋ ɐn ˈiɡəl ” , kæn ˈOpᵊn ˌʌp ˌWəɹ lˈʌŋz ænd mˌAk ˌʌs bɹˈið bˈɛTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Doing Baduanjin often is really good for us.",
+   "key": "739424eb",
+   "text": "Doing Baduanjin often is really good for us.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/739424eb.opus",
+   "ps": "dˈuɪŋ bˌɑdwˌɑnʤˈin ˈɔfᵊn ɪz ɹˈiᵊli ɡˈʊd fɔɹ ˌʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "It can make us feel relaxed.",
+   "key": "59fe8f4f",
+   "text": "It can make us feel relaxed.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/59fe8f4f.opus",
+   "ps": "ˌɪt kæn mˌAk ˌʌs fˈil ɹəlˈækst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "It helps us sleep well at night and keeps us away from becoming sick.",
+   "key": "370b3e5b",
+   "text": "It helps us sleep well at night and keeps us away from becoming sick.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/370b3e5b.opus",
+   "ps": "ˌɪt hˈɛlps ˌʌs slˈip wˈɛl æt nˈIt ænd kˈips ˌʌs əwˈA fɹʌm bəkˈʌmɪŋ sˈɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Also, we don't need any special things or a big place to do it.",
+   "key": "7e632a9e",
+   "text": "Also, we don't need any special things or a big place to do it.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/7e632a9e.opus",
+   "ps": "ˈɔlsO , wi dˈOnt nˈid ˈɛni spˈɛʃᵊl θˈɪŋz ɔɹ ɐ bˈɪɡ plˈAs tə dˈu ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "We can do it in the park, at home, or even in a small room.",
+   "key": "1f05d19a",
+   "text": "We can do it in the park, at home, or even in a small room.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/1f05d19a.opus",
+   "ps": "wˌi kæn dˈu ɪt ɪn ðə pˈɑɹk , æt hˈOm , ɔɹ ˈivən ɪn ɐ smˈɔl ɹˈum ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Now, more and more people, both young and old, are trying Baduanjin.",
+   "key": "b31557b3",
+   "text": "Now, more and more people, both young and old, are trying Baduanjin.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/b31557b3.opus",
+   "ps": "nˈW , mˈɔɹ ænd mˈɔɹ pˈipᵊl , bˈOθ jˈʌŋ ænd ˈOld , ɑɹ tɹˈIɪŋ bˌɑdwˌɑnʤˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "It's a great and popular way to keep our bodies and minds healthy.",
+   "key": "e865e976",
+   "text": "It's a great and popular way to keep our bodies and minds healthy.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/e865e976.opus",
+   "ps": "ˌɪts ɐ ɡɹˈAt ænd pˈɑpjələɹ wˈA tə kˈip ˌWəɹ bˈɑdiz ænd mˈIndz hˈɛlθi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Why not give it a try?",
+   "key": "9394ebcd",
+   "text": "Why not give it a try?",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/9394ebcd.opus",
+   "ps": "wˌI nˌɑt ɡˈɪv ɪt ɐ tɹˈI ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Have you ever seen instruments made of vegetables?",
+   "key": "452004fe",
+   "text": "Have you ever seen instruments made of vegetables?",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/452004fe.opus",
+   "ps": "hˌæv ju ˈɛvəɹ sˈin ˈɪnstɹəmənts mˌAd ʌv vˈɛʤtəbəlz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Who says you can't play with your food?",
+   "key": "554ddf05",
+   "text": "Who says you can't play with your food?",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/554ddf05.opus",
+   "ps": "hˌu sˈɛz ju kˈænt plˈA wɪð jʊɹ fˈud ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Or, play your food?",
+   "key": "514a8a94",
+   "text": "Or, play your food?",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/514a8a94.opus",
+   "ps": "ˌɔɹ , plˈA jʊɹ fˈud ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "For the Vegetable Orchestra (管弦乐队), vegetables are the start of a new kind of music.",
+   "key": "d3454dad",
+   "text": "For the Vegetable Orchestra, vegetables are the start of a new kind of music.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/d3454dad.opus",
+   "ps": "fˌɔɹ ðə vˈɛʤtəbəl ˈɔɹkəstɹə , vˈɛʤtəbəlz ɑɹ ðə stˈɑɹt ʌv ɐ nˈu kˈInd ʌv mjˈuzɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "The Vegetable Orchestra was started in Vienna, Austria, in 1998 and holds concerts around the world.",
+   "key": "509b9669",
+   "text": "The Vegetable Orchestra was started in Vienna, Austria, in 1998 and holds concerts around the world.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/509b9669.opus",
+   "ps": "ðə vˈɛʤtəbəl ˈɔɹkəstɹə wʌz stˈɑɹTᵻd ɪn vˌiˈɛnə , ˈɔstɹiə , ɪn nˌIntˈin nˈInti ˈAt ænd hˈOldz kˈɑnsəɹts əɹˈWnd ðə wˈɜɹld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Its members play carrots, bell peppers, tomatoes, sweet potatoes and pumpkins, all fresh from local markets.",
+   "key": "31f465d0",
+   "text": "Its members play carrots, bell peppers, tomatoes, sweet potatoes and pumpkins, all fresh from local markets.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/31f465d0.opus",
+   "ps": "ˌɪts mˈɛmbəɹz plˈA kˈɛɹəts , bˈɛl pˈɛpəɹz , təmˈATOz , swˈit pətˈATOz ænd pˈʌmpkᵊnz , ˈɔl fɹˈɛʃ fɹʌm lˈOkəl mˈɑɹkəts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "The day before a concert, the members are always busy the whole day.",
+   "key": "41eaa944",
+   "text": "The day before a concert, the members are always busy the whole day.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/41eaa944.opus",
+   "ps": "ðə dˈA bəfˈɔɹ ɐ kˈɑnsəɹt , ðə mˈɛmbəɹz ɑɹ ˈɔlwˌAz bˈɪzi ðə hˈOl dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "First, they carefully pick vegetables for their texture (质地), size and shape.",
+   "key": "4bfb04a4",
+   "text": "First, they carefully pick vegetables for their texture, size and shape.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/4bfb04a4.opus",
+   "ps": "fˈɜɹst , ðA kˈɛɹfᵊli pˈɪk vˈɛʤtəbəlz fɔɹ ðɛɹ tˈɛksʧəɹ , sˈIz ænd ʃˈAp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "All of these can cause changes of the sound.",
+   "key": "bb0eddb7",
+   "text": "All of these can cause changes of the sound.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/bb0eddb7.opus",
+   "ps": "ˈɔl ʌv ðiz kæn kˈɔz ʧˈAnʤᵻz ʌv ðə sˈWnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Next, they get to work with knives and other tools to cut, carve, and make holes in new instruments from a lot of mixed vegetables—almost 45 kg of them.",
+   "key": "282366d3",
+   "text": "Next, they get to work with knives and other tools to cut, carve, and make holes in new instruments from a lot of mixed vegetables, almost 45 kilograms of them.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/282366d3.opus",
+   "ps": "nˈɛkst , ðA ɡɛt tə wˈɜɹk wɪð nˈIvz ænd ˈʌðəɹ tˈulz tə kˈʌt , kˈɑɹv , ænd mˌAk hˈOlz ɪn nˈu ˈɪnstɹəmənts fɹʌm ɐ lˈɑt ʌv mˈɪkst vˈɛʤtəbəlz , ˈɔlmOst fˈɔɹTi fˈIv kˈɪləɡɹˌæmz ʌv ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "The end results?",
+   "key": "bc14edd4",
+   "text": "The end results?",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/bc14edd4.opus",
+   "ps": "ði ˈɛnd ɹəzˈʌlts ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "They get their perfect instruments that can play some really fresh sounds.",
+   "key": "db2f0aae",
+   "text": "They get their perfect instruments that can play some really fresh sounds.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/db2f0aae.opus",
+   "ps": "ðˌA ɡɛt ðɛɹ pˈɜɹfəkt ˈɪnstɹəmənts ðæt kæn plˈA sˌʌm ɹˈiᵊli fɹˈɛʃ sˈWndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Once the instruments are ready, they are covered with damp cloths (湿布) to keep them from drying out.",
+   "key": "70cd44fb",
+   "text": "Once the instruments are ready, they are covered with damp cloths to keep them from drying out.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/70cd44fb.opus",
+   "ps": "wˈʌns ði ˈɪnstɹəmənts ɑɹ ɹˈɛdi , ðA ɑɹ kˈʌvəɹd wɪð dˈæmp klˈɔðz tə kˈip ðˌɛm fɹʌm dɹˈIɪŋ ˈWt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "And then it's time to play!",
+   "key": "2cc75d13",
+   "text": "And then it's time to play!",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/2cc75d13.opus",
+   "ps": "ˌænd ðˈɛn ɪts tˈIm tə plˈA !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "The orchestra plays their own kind of jazz music.",
+   "key": "aeea2f67",
+   "text": "The orchestra plays their own kind of jazz music.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/aeea2f67.opus",
+   "ps": "ði ˈɔɹkəstɹə plˈAz ðɛɹ ˈOn kˈInd ʌv ʤˈæz mjˈuzɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Some of the orchestra's pieces are old, while others are improvised (即兴创作的), making each concert completely new.",
+   "key": "310b4000",
+   "text": "Some of the orchestra's pieces are old, while others are improvised, making each concert completely new.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/310b4000.opus",
+   "ps": "sˌʌm ʌv ði ˈɔɹkəstɹəz pˈisᵻz ɑɹ ˈOld , wˌIl ˈʌðəɹz ɑɹ ˈɪmpɹəvˌIzd , mˈAkɪŋ ˈiʧ kˈɑnsəɹt kəmplˈitli nˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "What happens to all these vegetable instruments after each concert?",
+   "key": "76a5c91c",
+   "text": "What happens to all these vegetable instruments after each concert?",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/76a5c91c.opus",
+   "ps": "wˌʌt hˈæpənz tʊ ˈɔl ðiz vˈɛʤtəbəl ˈɪnstɹəmənts ˈæftəɹ ˈiʧ kˈɑnsəɹt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "They are cut into pieces and cooked into soups for all to enjoy.",
+   "key": "c3df814c",
+   "text": "They are cut into pieces and cooked into soups for all to enjoy.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/c3df814c.opus",
+   "ps": "ðˌA ɑɹ kˈʌt ˈɪntu pˈisᵻz ænd kˈʊkt ˈɪntu sˈups fɔɹ ˈɔl tʊ ɪnʤˈY ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "So a cook and band member is quite needed.",
+   "key": "5a0b0835",
+   "text": "So a cook and band member is quite needed.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/5a0b0835.opus",
+   "ps": "sˌO ɐ kˈʊk ænd bˈænd mˈɛmbəɹ ɪz kwˈIt nˈidᵻd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Besides the cook, other members also come from different walks of life, including musicians, artists, engineers, writers and doctors.",
+   "key": "be1a21f7",
+   "text": "Besides the cook, other members also come from different walks of life, including musicians, artists, engineers, writers and doctors.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/be1a21f7.opus",
+   "ps": "bəsˈIdz ðə kˈʊk , ˈʌðəɹ mˈɛmbəɹz ˈɔlsO kˈʌm fɹʌm dˈɪfəɹənt wˈɔks ʌv lˈIf , ɪnklˈudɪŋ mjuzˈɪʃənz , ˈɑɹTɪsts , ˌɛnʤənˈɪɹz , ɹˈITəɹz ænd dˈɑktəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "They often give classes to teach children and adults how to make their own instruments from vegetables.",
+   "key": "2c862fa4",
+   "text": "They often give classes to teach children and adults how to make their own instruments from vegetables.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/2c862fa4.opus",
+   "ps": "ðˌA ˈɔfᵊn ɡˈɪv klˈæsᵻz tə tˈiʧ ʧˈɪldɹᵊn ænd ədˈʌlts hˌW tə mˌAk ðɛɹ ˈOn ˈɪnstɹəmənts fɹʌm vˈɛʤtəbəlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "The lion dance is a cultural bridge (桥梁).",
+   "key": "5c016fbf",
+   "text": "The lion dance is a cultural bridge.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/5c016fbf.opus",
+   "ps": "ðə lˈIən dˈæns ɪz ɐ kˈʌlʧəɹəl bɹˈɪʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "It brings together East and West, past and present.",
+   "key": "b24297ae",
+   "text": "It brings together East and West, past and present.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/b24297ae.opus",
+   "ps": "ˌɪt bɹˈɪŋz təɡˈɛðəɹ ˈist ænd wˈɛst , pˈæst ænd pɹˈɛzᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Many people share a love for its beauty and meaning.",
+   "key": "930d55ce",
+   "text": "Many people share a love for its beauty and meaning.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/930d55ce.opus",
+   "ps": "mˈɛni pˈipᵊl ʃˈɛɹ ɐ lˈʌv fɔɹ ɪts bjˈuTi ænd mˈinɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Just look at the 2024 World Lion Championship in Nanjing.",
+   "key": "cbb37321",
+   "text": "Just look at the 2024 World Lion Championship in Nanjing.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/cbb37321.opus",
+   "ps": "ʤˈʌst lˈʊk æt ðə twˈɛnti twˈɛnti fˈɔɹ wˈɜɹld lˈIən ʧˈæmpiənʃˌɪp ɪn nænʤˈɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Kelvin Tran's story is one of many examples.",
+   "key": "abfdbb95",
+   "text": "Kelvin Tran's story is one of many examples.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/abfdbb95.opus",
+   "ps": "kˈɛlvᵊn tɹˈænz stˈɔɹi ɪz wˈʌn ʌv mˈɛni ɪɡzˈæmpəlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Tran was born in Sydney and his grandparents are from Guangdong.",
+   "key": "2c8b0b85",
+   "text": "Tran was born in Sydney and his grandparents are from Guangdong.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/2c8b0b85.opus",
+   "ps": "tɹˈæn wʌz bˈɔɹn ɪn sˈɪdni ænd hɪz ɡɹˈændpˌɛɹənts ɑɹ fɹʌm ɡwɑŋdˈʊŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "When he is little, his parents often take him to watch lion dance performances (表演).",
+   "key": "0b124ac6",
+   "text": "When he is little, his parents often take him to watch lion dance performances.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/0b124ac6.opus",
+   "ps": "wˌɛn hi ɪz lˈɪTᵊl , hɪz pˈɛɹᵊnts ˈɔfᵊn tˈAk hˌɪm tə wˈɑʧ lˈIən dˈæns pəɹfˈɔɹmənsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "That gets him really interested in this art.",
+   "key": "06ce713d",
+   "text": "That gets him really interested in this art.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/06ce713d.opus",
+   "ps": "ðˈæt ɡɛts hˌɪm ɹˈiᵊli ˈɪntɹəstᵻd ɪn ðɪs ˈɑɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "At the age of eight, Tran enters the wonderful world of the lion dance himself.",
+   "key": "622818ca",
+   "text": "At the age of eight, Tran enters the wonderful world of the lion dance himself.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/622818ca.opus",
+   "ps": "ˌæt ði ˈAʤ ʌv ˈAt , tɹˈæn ˈɛntəɹz ðə wˈʌndəɹfᵊl wˈɜɹld ʌv ðə lˈIən dˈæns hɪmsˈɛlf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "And his love for the lion dance never stops then.",
+   "key": "c29e8337",
+   "text": "And his love for the lion dance never stops then.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/c29e8337.opus",
+   "ps": "ˌænd hɪz lˈʌv fɔɹ ðə lˈIən dˈæns nˈɛvəɹ stˈɑps ðˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "In 2018, he starts his own lion dance team in Australia.",
+   "key": "418e84dc",
+   "text": "In 2018, he starts his own lion dance team in Australia.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/418e84dc.opus",
+   "ps": "ɪn twˈɛnti ˌAtˈin , hi stˈɑɹts hɪz ˈOn lˈIən dˈæns tˈim ɪn ɔstɹˈAljə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "\"Now we have over 70 team members, so it's quite a big team,\" Tran says.",
+   "key": "9a29a5da",
+   "text": "\"Now we have over 70 team members, so it's quite a big team,\" Tran says.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/9a29a5da.opus",
+   "ps": "“ nˈW wi hæv ˈOvəɹ sˈɛvənti tˈim mˈɛmbəɹz , sˌO ɪts kwˈIt ɐ bˈɪɡ tˈim , ” tɹˈæn sˈɛz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "\"And it's getting more and more popular.\"",
+   "key": "ddd2ac49",
+   "text": "\"And it's getting more and more popular.\"",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/ddd2ac49.opus",
+   "ps": "“ ˌænd ɪts ɡˈɛTɪŋ mˈɔɹ ænd mˈɔɹ pˈɑpjələɹ . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Hakim, from Malaysia, has a similar story to tell.",
+   "key": "54fde9b3",
+   "text": "Hakim, from Malaysia, has a similar story to tell.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/54fde9b3.opus",
+   "ps": "hækˈim , fɹʌm məlˈAʒə , hæz ɐ sˈɪmᵊləɹ stˈɔɹi tə tˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Unlike Tran, he has no Chinese parents or grandparents.",
+   "key": "c106bc3c",
+   "text": "Unlike Tran, he has no Chinese parents or grandparents.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/c106bc3c.opus",
+   "ps": "ˌʌnlˈIk tɹˈæn , hi hæz nˈO ʧˌInˈiz pˈɛɹᵊnts ɔɹ ɡɹˈændpˌɛɹənts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Still, he falls in love with the lion dance after watching a performance in his hometown twenty years ago.",
+   "key": "8b726387",
+   "text": "Still, he falls in love with the lion dance after watching a performance in his hometown twenty years ago.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/8b726387.opus",
+   "ps": "stˈɪl , hi fˈɔlz ɪn lˈʌv wɪð ðə lˈIən dˈæns ˈæftəɹ wˈɑʧɪŋ ɐ pəɹfˈɔɹməns ɪn hɪz hˈOmtWn twˈɛnti jˈɪɹz əɡˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Hakim now runs a restaurant with his wife by day.",
+   "key": "87f4891b",
+   "text": "Hakim now runs a restaurant with his wife by day.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/87f4891b.opus",
+   "ps": "hækˈim nˈW ɹˈʌnz ɐ ɹˈɛstəɹənt wɪð hɪz wˈIf bI dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "After work, he practises lion dance three days a week.",
+   "key": "aae424e6",
+   "text": "After work, he practises lion dance three days a week.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/aae424e6.opus",
+   "ps": "ˈæftəɹ wˈɜɹk , hi pɹˈæktəsᵻz lˈIən dˈæns θɹˈi dˈAz ɐ wˈik ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "\"I've been doing this since I was a kid,\" he says.",
+   "key": "7784c58b",
+   "text": "\"I've been doing this since I was a kid,\" he says.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/7784c58b.opus",
+   "ps": "“ ˌIv bɪn dˈuɪŋ ðɪs sˈɪns ˌI wʌz ɐ kˈɪd , ” hi sˈɛz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "\"It's my hobby. I want to do it every day.\"",
+   "key": "fc1a9159",
+   "text": "\"It's my hobby. I want to do it every day.\"",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/fc1a9159.opus",
+   "ps": "“ ˌɪts mI hˈɑbi . ˌI wˈɑnt tə dˈu ɪt ˈɛvəɹi dˈA . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "Among the people who are watching the competition (比赛), there is a 25-year-old Chinese woman named Kiki.",
+   "key": "868c4172",
+   "text": "Among the people who are watching the competition, there is a 25-year-old Chinese woman named Kiki.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/868c4172.opus",
+   "ps": "əmˈʌŋ ðə pˈipᵊl hˌu ɑɹ wˈɑʧɪŋ ðə kˌɑmpətˈɪʃən , ðɛɹ ɪz ɐ twˈɛnti fˈIv jˈɪɹ ˈOld ʧˌInˈiz wˈʊmən nˈAmd kˈiki ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "She learns more about the lion dance when she watches.",
+   "key": "5cf12db1",
+   "text": "She learns more about the lion dance when she watches.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/5cf12db1.opus",
+   "ps": "ʃˌi lˈɜɹnz mˈɔɹ əbˈWt ðə lˈIən dˈæns wˌɛn ʃi wˈɑʧᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "\"I think the lion dance belongs only to China in the past,\" she says.",
+   "key": "3f38e166",
+   "text": "\"I think the lion dance belongs only to China in the past,\" she says.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/3f38e166.opus",
+   "ps": "“ ˌI θˈɪŋk ðə lˈIən dˈæns bəlˈɔŋz ˈOnli tə ʧˈInə ɪn ðə pˈæst , ” ʃi sˈɛz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-75",
+   "en": "\"Now I know that's not true. Many countries have their own lion dance style.\"",
+   "key": "9e527c74",
+   "text": "\"Now I know that's not true. Many countries have their own lion dance style.\"",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/9e527c74.opus",
+   "ps": "“ nˈW ˌI nˈO ðˈæts nˌɑt tɹˈu . mˈɛni kˈʌntɹiz hæv ðɛɹ ˈOn lˈIən dˈæns stˈIl . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: Hi, Lily! Do you want to join me for lunch?",
+   "key": "0b0f8895",
+   "text": "A: Hi, Lily! Do you want to join me for lunch?",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/0b0f8895.opus",
+   "ps": "ˈA : hˈI , lˈɪli ! dˈu ju wˈɑnt tə ʤˈYn mˌi fɔɹ lˈʌnʧ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: Sure, Tom! What would you like?",
+   "key": "47367843",
+   "text": "B: Sure, Tom! What would you like?",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/47367843.opus",
+   "ps": "bˈi : ʃˈʊɹ , tˈɑm ! wˌʌt wʊd ju lˈIk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: I'd like noodles with chicken and cabbage. I love chicken!",
+   "key": "ce2825a5",
+   "text": "A: I'd like noodles with chicken and cabbage. I love chicken!",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/ce2825a5.opus",
+   "ps": "ˈA : ˌId lˈIk nˈudᵊlz wɪð ʧˈɪkən ænd kˈæbɪʤ . ˌI lˈʌv ʧˈɪkən !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: That sounds nice! I like beef because it is delicious and gives me energy.",
+   "key": "4f2b4bc5",
+   "text": "B: That sounds nice! I like beef because it is delicious and gives me energy.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/4f2b4bc5.opus",
+   "ps": "bˈi : ðˈæt sˈWndz nˈIs ! ˌI lˈIk bˈif bəkˈʌz ɪt ɪz dəlˈɪʃəs ænd ɡˈɪvz mˌi ˈɛnəɹʤi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: Yeah. And you look really fit. How often do you exercise?",
+   "key": "2fba35b7",
+   "text": "A: Yeah. And you look really fit. How often do you exercise?",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/2fba35b7.opus",
+   "ps": "ˈA : jˈɛə . ˌænd ju lˈʊk ɹˈiᵊli fˈɪt . hˌW ˈɔfᵊn dˈu ju ˈɛksəɹsˌIz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: I play basketball three times a week.",
+   "key": "9f95949c",
+   "text": "B: I play basketball three times a week.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/9f95949c.opus",
+   "ps": "bˈi : ˌI plˈA bˈæskətbˌɔl θɹˈi tˈImz ɐ wˈik ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: Cool! Maybe we can play together later.",
+   "key": "c78e6dc8",
+   "text": "A: Cool! Maybe we can play together later.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/c78e6dc8.opus",
+   "ps": "ˈA : kˈul ! mˈAbi wi kæn plˈA təɡˈɛðəɹ lˈATəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: Great! Oh, I want something to drink. Is there any juice?",
+   "key": "d382385b",
+   "text": "B: Great! Oh, I want something to drink. Is there any juice?",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/d382385b.opus",
+   "ps": "bˈi : ɡɹˈAt ! ˈO , ˌI wˈɑnt sˈʌmθˌɪŋ tə dɹˈɪŋk . ˌɪz ðɛɹ ˈɛni ʤˈus ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: Yes, there is orange juice.",
+   "key": "25654e33",
+   "text": "A: Yes, there is orange juice.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/25654e33.opus",
+   "ps": "ˈA : jˈɛs , ðɛɹ ɪz ˈɔɹᵊnʤ ʤˈus ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: OK! Let's enjoy our meal!",
+   "key": "4c549208",
+   "text": "B: OK! Let's enjoy our meal!",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/4c549208.opus",
+   "ps": "bˈi : ˌOkˈA ! lˈɛts ɪnʤˈY ˌWəɹ mˈil !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: And remember, no littering in the dining hall.",
+   "key": "8ce4ccb3",
+   "text": "A: And remember, no littering in the dining hall.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/8ce4ccb3.opus",
+   "ps": "ˈA : ˌænd ɹəmˈɛmbəɹ , nˈO lˈɪTəɹɪŋ ɪn ðə dˈInɪŋ hˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: Of course! We need a tidy place for meals.",
+   "key": "1342c0a3",
+   "text": "B: Of course! We need a tidy place for meals.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/1342c0a3.opus",
+   "ps": "bˈi : ˌʌv kˈɔɹs ! wˌi nˈid ɐ tˈIdi plˈAs fɔɹ mˈilz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You know dogs can protect (保护) houses or sheep.",
+   "key": "462b0aaf",
+   "text": "You know dogs can protect houses or sheep.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/462b0aaf.opus",
+   "ps": "jˌu nˈO dˈɔɡz kæn pɹətˈɛkt hˈWsᵻz ɔɹ ʃˈip ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "But what about a big dog that saves penguins?",
+   "key": "e0c04281",
+   "text": "But what about a big dog that saves penguins?",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/e0c04281.opus",
+   "ps": "bˌʌt wˌʌt əbˈWt ɐ bˈɪɡ dˈɔɡ ðæt sˈAvz pˈɛŋɡwᵊnz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Middle Island in Australia is home to little blue penguins—the world's smallest penguins.",
+   "key": "8c629abc",
+   "text": "Middle Island in Australia is home to little blue penguins, the world's smallest penguins.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/8c629abc.opus",
+   "ps": "mˈɪdᵊl ˈIlənd ɪn ɔstɹˈAljə ɪz hˈOm tə lˈɪTᵊl blˈu pˈɛŋɡwᵊnz , ðə wˈɜɹldz smˈɔlᵻst pˈɛŋɡwᵊnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "These penguins swim in the sea for half the year but come back to the land to have babies.",
+   "key": "5ea415ea",
+   "text": "These penguins swim in the sea for half the year but come back to the land to have babies.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/5ea415ea.opus",
+   "ps": "ðˌiz pˈɛŋɡwᵊnz swˈɪm ɪn ðə sˈi fɔɹ hˈæf ðə jˈɪɹ bˌʌt kˈʌm bˈæk tə ðə lˈænd tə hæv bˈAbiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Sadly, in 2005, foxes swim to the island and kill most of them, leaving only four adult penguins alive.",
+   "key": "7eb0defd",
+   "text": "Sadly, in 2005, foxes swim to the island and kill most of them, leaving only four adult penguins alive.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/7eb0defd.opus",
+   "ps": "sˈædli , ɪn tˈu θˈWzᵊnd fˈIv , fˈɑksᵻz swˈɪm tə ði ˈIlənd ænd kˈɪl mˈOst ʌv ðˌɛm , lˈivɪŋ ˈOnli fˈɔɹ ədˈʌlt pˈɛŋɡwᵊnz əlˈIv ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "People are very surprised and unhappy, but they don't know how to help.",
+   "key": "1234aa17",
+   "text": "People are very surprised and unhappy, but they don't know how to help.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/1234aa17.opus",
+   "ps": "pˈipᵊl ɑɹ vˈɛɹi səɹpɹˈIzd ænd ˌʌnhˈæpi , bˌʌt ðA dˈOnt nˈO hˌW tə hˈɛlp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Then a farmer named Swampy has a(n) idea.",
+   "key": "97eccd5b",
+   "text": "Then a farmer named Swampy has an idea.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/97eccd5b.opus",
+   "ps": "ðˈɛn ɐ fˈɑɹməɹ nˈAmd swˈɑmpi hæz ɐn Idˈiə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He plans to use his dog Oddball, a Maremma, to protect the penguins.",
+   "key": "74dc07a1",
+   "text": "He plans to use his dog Oddball, a Maremma, to protect the penguins.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/74dc07a1.opus",
+   "ps": "hˌi plˈænz tə jˈuz hɪz dˈɔɡ ˈɑdbˌɔl , ɐ məɹˈɛmə , tə pɹətˈɛkt ðə pˈɛŋɡwᵊnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Maremmas are big, fluffy dogs and they usually help farmers to look after animals.",
+   "key": "0f60be0f",
+   "text": "Maremmas are big, fluffy dogs and they usually help farmers to look after animals.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/0f60be0f.opus",
+   "ps": "məɹˈɛməz ɑɹ bˈɪɡ , flˈʌfi dˈɔɡz ænd ðA jˈuʒəwəli hˈɛlp fˈɑɹməɹz tə lˈʊk ˈæftəɹ ˈænəmᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "They are usually quiet and calm, but they become brave when animals they protect are in danger.",
+   "key": "bfd1e436",
+   "text": "They are usually quiet and calm, but they become brave when animals they protect are in danger.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/bfd1e436.opus",
+   "ps": "ðˌA ɑɹ jˈuʒəwəli kwˈIət ænd kˈɑm , bˌʌt ðA bəkˈʌm bɹˈAv wˌɛn ˈænəmᵊlz ðA pɹətˈɛkt ɑɹ ɪn dˈAnʤəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "These dogs mark their places with their smell to keep bad animals away.",
+   "key": "026920a3",
+   "text": "These dogs mark their places with their smell to keep bad animals away.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/026920a3.opus",
+   "ps": "ðˌiz dˈɔɡz mˈɑɹk ðɛɹ plˈAsᵻz wɪð ðɛɹ smˈɛl tə kˈip bˈæd ˈænəmᵊlz əwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Swampy's dogs protect his chickens for years.",
+   "key": "0ab963f9",
+   "text": "Swampy's dogs protect his chickens for years.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/0ab963f9.opus",
+   "ps": "swˈɑmpiz dˈɔɡz pɹətˈɛkt hɪz ʧˈɪkənz fɔɹ jˈɪɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "If they could protect chickens, maybe they could save penguins too!",
+   "key": "a371f824",
+   "text": "If they could protect chickens, maybe they could save penguins too!",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/a371f824.opus",
+   "ps": "ˌɪf ðA kʊd pɹətˈɛkt ʧˈɪkənz , mˈAbi ðA kʊd sˈAv pˈɛŋɡwᵊnz tˈu !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "At first, people think the idea sounds unusual, but they decide (决定) to try it.",
+   "key": "3e49042a",
+   "text": "At first, people think the idea sounds unusual, but they decide to try it.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/3e49042a.opus",
+   "ps": "ˌæt fˈɜɹst , pˈipᵊl θˈɪŋk ði Idˈiə sˈWndz ˌʌnjˈuʒəwəl , bˌʌt ðA dəsˈId tə tɹˈI ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Will it work, or is this the end of Middle Island's penguins?",
+   "key": "fc2f9bc3",
+   "text": "Will it work, or is this the end of Middle Island's penguins?",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/fc2f9bc3.opus",
+   "ps": "wˌɪl ɪt wˈɜɹk , ɔɹ ɪz ðɪs ði ˈɛnd ʌv mˈɪdᵊl ˈIləndz pˈɛŋɡwᵊnz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It worked like magic!",
+   "key": "1950b3bf",
+   "text": "It worked like magic!",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/1950b3bf.opus",
+   "ps": "ˌɪt wˈɜɹkt lˈIk mˈæʤɪk !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Oddball scares the foxes away.",
+   "key": "22011cae",
+   "text": "Oddball scares the foxes away.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/22011cae.opus",
+   "ps": "ˈɑdbˌɔl skˈɛɹz ðə fˈɑksᵻz əwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "By 2023, the little penguins are going strong and the number of the penguins rises.",
+   "key": "5c1b8134",
+   "text": "By 2023, the little penguins are going strong and the number of the penguins rises.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/5c1b8134.opus",
+   "ps": "bˌI twˈɛnti twˈɛnti θɹˈi , ðə lˈɪTᵊl pˈɛŋɡwᵊnz ɑɹ ɡˈOɪŋ stɹˈɔŋ ænd ðə nˈʌmbəɹ ʌv ðə pˈɛŋɡwᵊnz ɹˈIzᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Now, more Maremma dogs help Oddball protect more and more penguins.",
+   "key": "1a2d01c7",
+   "text": "Now, more Maremma dogs help Oddball protect more and more penguins.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/1a2d01c7.opus",
+   "ps": "nˈW , mˈɔɹ məɹˈɛmə dˈɔɡz hˈɛlp ˈɑdbˌɔl pɹətˈɛkt mˈɔɹ ænd mˈɔɹ pˈɛŋɡwᵊnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "They are called the Penguin Protectors!",
+   "key": "1a20fe0b",
+   "text": "They are called the Penguin Protectors!",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/1a20fe0b.opus",
+   "ps": "ðˌA ɑɹ kˈɔld ðə pˈɛŋɡwᵊn pɹətˈɛktəɹz !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The dogs even become famous.",
+   "key": "44eccbc3",
+   "text": "The dogs even become famous.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/44eccbc3.opus",
+   "ps": "ðə dˈɔɡz ˈivən bəkˈʌm fˈAməs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "They are on TV, and their story becomes a movie called Oddball.",
+   "key": "81fd342c",
+   "text": "They are on TV, and their story becomes a movie called Oddball.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/81fd342c.opus",
+   "ps": "ðˌA ɑɹ ˌɔn tˌivˈi , ænd ðɛɹ stˈɔɹi bəkˈʌmz ɐ mˈuvi kˈɔld ˈɑdbˌɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Other animal protection groups around the world now also use dogs to save animals in danger!",
+   "key": "d47c49cd",
+   "text": "Other animal protection groups around the world now also use dogs to save animals in danger!",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/d47c49cd.opus",
+   "ps": "ˈʌðəɹ ˈænəmᵊl pɹətˈɛkʃən ɡɹˈups əɹˈWnd ðə wˈɜɹld nˈW ˈɔlsO jˈuz dˈɔɡz tə sˈAv ˈænəmᵊlz ɪn dˈAnʤəɹ !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "Crossing-the-bridge rice noodles is a famous Yunnan dish.",
+   "key": "92e61cbb",
+   "text": "Crossing-the-bridge rice noodles is a famous Yunnan dish.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/92e61cbb.opus",
+   "ps": "kɹˈɔsɪŋðəbɹˈɪʤ ɹˈIs nˈudᵊlz ɪz ɐ fˈAməs junˈɑn dˈɪʃ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "In 2008, it becomes an intangible cultural heritage (非物质文化遗产) of Kunming.",
+   "key": "2bb76696",
+   "text": "In 2008, it becomes an intangible cultural heritage of Kunming.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/2bb76696.opus",
+   "ps": "ɪn tˈu θˈWzᵊnd ˈAt , ɪt bəkˈʌmz ɐn ɪntˈænʤəbᵊl kˈʌlʧəɹəl hˈɛɹəTɪʤ ʌv kˌʊnmˈɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "The dish is usually made of chicken soup, meat, vegetables and rice noodles.",
+   "key": "f0745cac",
+   "text": "The dish is usually made of chicken soup, meat, vegetables and rice noodles.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/f0745cac.opus",
+   "ps": "ðə dˈɪʃ ɪz jˈuʒəwəli mˌAd ʌv ʧˈɪkən sˈup , mˈit , vˈɛʤtəbəlz ænd ɹˈIs nˈudᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "There is a sweet story behind this dish.",
+   "key": "84efeccb",
+   "text": "There is a sweet story behind this dish.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/84efeccb.opus",
+   "ps": "ðˌɛɹ ɪz ɐ swˈit stˈɔɹi bəhˈInd ðɪs dˈɪʃ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "During the Qing Dynasty, a scholar (书生) in Mengzi studies on an island.",
+   "key": "4cf69b3e",
+   "text": "During the Qing Dynasty, a scholar in Mengzi studies on an island.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/4cf69b3e.opus",
+   "ps": "dˈʊɹɪŋ ðə ʧˈiŋ dˈInəsti , ɐ skˈɑləɹ ɪn mˌəŋdzˈə stˈʌdiz ˌɔn ɐn ˈIlənd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "His wife brings him rice noodles every day, but the noodles always get cold on the way.",
+   "key": "d60a4077",
+   "text": "His wife brings him rice noodles every day, but the noodles always get cold on the way.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/d60a4077.opus",
+   "ps": "hˌɪz wˈIf bɹˈɪŋz hˌɪm ɹˈIs nˈudᵊlz ˈɛvəɹi dˈA , bˌʌt ðə nˈudᵊlz ˈɔlwˌAz ɡɛt kˈOld ˌɔn ðə wˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "She doesn't know how to keep the noodles warm.",
+   "key": "34fadc30",
+   "text": "She doesn't know how to keep the noodles warm.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/34fadc30.opus",
+   "ps": "ʃˌi dˈʌzᵊnt nˈO hˌW tə kˈip ðə nˈudᵊlz wˈɔɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "One day, she makes chicken soup for her husband.",
+   "key": "07b47c8b",
+   "text": "One day, she makes chicken soup for her husband.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/07b47c8b.opus",
+   "ps": "wˈʌn dˈA , ʃi mˌAks ʧˈɪkən sˈup fɔɹ hɜɹ hˈʌzbᵊnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "It stays warm during the trip.",
+   "key": "abab1c90",
+   "text": "It stays warm during the trip.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/abab1c90.opus",
+   "ps": "ˌɪt stˈAz wˈɔɹm dˈʊɹɪŋ ðə tɹˈɪp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "She finds out something — the oil layer (油层) on top of the soup keeps it warm.",
+   "key": "d7cfd03c",
+   "text": "She finds out something, the oil layer on top of the soup keeps it warm.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/d7cfd03c.opus",
+   "ps": "ʃˌi fˈIndz ˈWt sˈʌmθˌɪŋ , ði ˈYl lˈAəɹ ˌɔn tˈɑp ʌv ðə sˈup kˈips ɪt wˈɔɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "So an idea comes to her mind.",
+   "key": "253f9ccc",
+   "text": "So an idea comes to her mind.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/253f9ccc.opus",
+   "ps": "sˌO ɐn Idˈiə kˈʌmz tə hɜɹ mˈInd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "She tries bringing the chicken soup, rice noodles and other foods separately (单独地), and then puts them together after she gets to the island.",
+   "key": "f21735c5",
+   "text": "She tries bringing the chicken soup, rice noodles and other foods separately, and then puts them together after she gets to the island.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/f21735c5.opus",
+   "ps": "ʃˌi tɹˈIz bɹˈɪŋɪŋ ðə ʧˈɪkən sˈup , ɹˈIs nˈudᵊlz ænd ˈʌðəɹ fˈudz sˈɛpəɹətli , ænd ðˈɛn pˌʊts ðˌɛm təɡˈɛðəɹ ˈæftəɹ ʃi ɡɛts tə ði ˈIlənd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "So the dish can stay warm.",
+   "key": "b70c699e",
+   "text": "So the dish can stay warm.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/b70c699e.opus",
+   "ps": "sˌO ðə dˈɪʃ kæn stˈA wˈɔɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "When her husband tastes it, he asks, \"What is this delicious dish called?\"",
+   "key": "9f8f9b0c",
+   "text": "When her husband tastes it, he asks, \"What is this delicious dish called?\"",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/9f8f9b0c.opus",
+   "ps": "wˌɛn hɜɹ hˈʌzbᵊnd tˈAsts ɪt , hi ˈæsks , “ wˌʌt ɪz ðɪs dəlˈɪʃəs dˈɪʃ kˈɔld ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "Remembering the bridge she crosses when she comes, the wife says happily, \"Crossing-the-Bridge Rice Noodles!\"",
+   "key": "a4bb862c",
+   "text": "Remembering the bridge she crosses when she comes, the wife says happily, \"Crossing-the-Bridge Rice Noodles!\"",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/a4bb862c.opus",
+   "ps": "ɹᵻmˈɛmbəɹɪŋ ðə bɹˈɪʤ ʃi kɹˈɔsᵻz wˌɛn ʃi kˈʌmz , ðə wˈIf sˈɛz hˈæpəli , “ kɹˈɔsɪŋðəbɹˈɪʤ ɹˈIs nˈudᵊlz ! ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "The wife's idea becomes famous and the delicious dish is known as \"crossing-the-bridge rice noodles\" or \"cross-bridge rice noodles\".",
+   "key": "6179226c",
+   "text": "The wife's idea becomes famous and the delicious dish is known as \"crossing-the-bridge rice noodles\" or \"cross-bridge rice noodles\".",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/6179226c.opus",
+   "ps": "ðə wˈIfs Idˈiə bəkˈʌmz fˈAməs ænd ðə dəlˈɪʃəs dˈɪʃ ɪz nˈOn æz “ kɹˈɔsɪŋðəbɹˈɪʤ ɹˈIs nˈudᵊlz ” ɔɹ “ kɹˌɔsbɹˈɪʤ ɹˈIs nˈudᵊlz ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Dear fellow students,",
+   "key": "b0e07ca8",
+   "text": "Dear fellow students.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/b0e07ca8.opus",
+   "ps": "dˈɪɹ fˈɛlO stˈudᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "It's widely known that a healthy lifestyle is important.",
+   "key": "3307b2ef",
+   "text": "It's widely known that a healthy lifestyle is important.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/3307b2ef.opus",
+   "ps": "ˌɪts wˈIdli nˈOn ðæt ɐ hˈɛlθi lˈIfstˌIl ɪz ɪmpˈɔɹtᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "To support the \"Weight Management Year\" plan and help everyone keep fit, our school is holding an activity called \"Healthy Lifestyle, Bright Future\".",
+   "key": "b2e711a9",
+   "text": "To support the \"Weight Management Year\" plan and help everyone keep fit, our school is holding an activity called \"Healthy Lifestyle, Bright Future\".",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/b2e711a9.opus",
+   "ps": "tə səpˈɔɹt ðə “ wˈAt mˈænɪʤmənt jˈɪɹ ” plˈæn ænd hˈɛlp ˈɛvɹiwən kˈip fˈɪt , ˌWəɹ skˈul ɪz hˈOldɪŋ ɐn æktˈɪvəTi kˈɔld “ hˈɛlθi lˈIfstˌIl , bɹˈIt fjˈuʧəɹ ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Here is some advice for all of us.",
+   "key": "9cdf63f4",
+   "text": "Here is some advice for all of us.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/9cdf63f4.opus",
+   "ps": "hˈɪɹ ɪz sˌʌm ədvˈIs fɔɹ ˈɔl ʌv ˌʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "First, eat well every day.",
+   "key": "7b339208",
+   "text": "First, eat well every day.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/7b339208.opus",
+   "ps": "fˈɜɹst , ˈit wˈɛl ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "We should have more fresh vegetables, fruit and milk instead of fast food or sweet drinks.",
+   "key": "cfc656ca",
+   "text": "We should have more fresh vegetables, fruit and milk instead of fast food or sweet drinks.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/cfc656ca.opus",
+   "ps": "wˌi ʃˌʊd hæv mˈɔɹ fɹˈɛʃ vˈɛʤtəbəlz , fɹˈut ænd mˈɪlk ɪnstˈɛd ʌv fˈæst fˈud ɔɹ swˈit dɹˈɪŋks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Second, do exercise often.",
+   "key": "bfea0948",
+   "text": "Second, do exercise often.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/bfea0948.opus",
+   "ps": "sˈɛkənd , dˈu ˈɛksəɹsˌIz ˈɔfᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Playing basketball, jogging or jumping rope for at least 30 minutes a day makes us strong and energetic.",
+   "key": "46e76571",
+   "text": "Playing basketball, jogging or jumping rope for at least 30 minutes a day makes us strong and energetic.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/46e76571.opus",
+   "ps": "plˈAɪŋ bˈæskətbˌɔl , ʤˈɑɡɪŋ ɔɹ ʤˈʌmpɪŋ ɹˈOp fɔɹ æt lˈist θˈɜɹTi mˈɪnəts ɐ dˈA mˌAks ˌʌs stɹˈɔŋ ænd ˌɛnəɹʤˈɛTɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Third, get enough sleep.",
+   "key": "6a31301d",
+   "text": "Third, get enough sleep.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/6a31301d.opus",
+   "ps": "θˈɜɹd , ɡɛt ɪnˈʌf slˈip ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Going to bed early helps our bodies rest and keeps our minds clear in class.",
+   "key": "115f1200",
+   "text": "Going to bed early helps our bodies rest and keeps our minds clear in class.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/115f1200.opus",
+   "ps": "ɡˈOɪŋ tə bˈɛd ˈɜɹli hˈɛlps ˌWəɹ bˈɑdiz ɹˈɛst ænd kˈips ˌWəɹ mˈIndz klˈɪɹ ɪn klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Let's take action right now!",
+   "key": "069ecef0",
+   "text": "Let's take action right now!",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/069ecef0.opus",
+   "ps": "lˈɛts tˈAk ˈækʃən ɹˈIt nˈW !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Small healthy habits today will bring us a bright future.",
+   "key": "85c2fd6d",
+   "text": "Small healthy habits today will bring us a bright future.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/85c2fd6d.opus",
+   "ps": "smˈɔl hˈɛlθi hˈæbəts tədˈA wɪl bɹˈɪŋ ˌʌs ɐ bɹˈIt fjˈuʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "The Students' Union",
+   "key": "f932418a",
+   "text": "The Students' Union.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/f932418a.opus",
+   "ps": "ðə stˈudᵊnts jˈunjən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Don't run in the hallways.",
+   "key": "a38d532b",
+   "text": "Don't run in the hallways.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/a38d532b.opus",
+   "ps": "dˈOnt ɹˈʌn ɪn ðə hˈɔlwˌAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "No running in the hallway.",
+   "key": "440907d5",
+   "text": "No running in the hallway.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/440907d5.opus",
+   "ps": "nˈO ɹˈʌnɪŋ ɪn ðə hˈɔlwˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "You can't run in the hallway.",
+   "key": "aea7e6f8",
+   "text": "You can't run in the hallway.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/aea7e6f8.opus",
+   "ps": "jˌu kˈænt ɹˈʌn ɪn ðə hˈɔlwˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "We mustn't run in the hallways.",
+   "key": "dd9ff109",
+   "text": "We mustn't run in the hallways.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/dd9ff109.opus",
+   "ps": "wˌi mˈʌsᵊnt ɹˈʌn ɪn ðə hˈɔlwˌAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Where are the giraffes from?",
+   "key": "15082c77",
+   "text": "Where are the giraffes from?",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/15082c77.opus",
+   "ps": "wˌɛɹ ɑɹ ðə ʤəɹˈæfs fɹʌm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Where are giraffes from?",
+   "key": "30cbd78e",
+   "text": "Where are giraffes from?",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/30cbd78e.opus",
+   "ps": "wˌɛɹ ɑɹ ʤəɹˈæfs fɹʌm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Where do giraffes come from?",
+   "key": "0e6f760f",
+   "text": "Where do giraffes come from?",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/0e6f760f.opus",
+   "ps": "wˌɛɹ dˈu ʤəɹˈæfs kˈʌm fɹʌm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Whose volleyball is this?",
+   "key": "fd837f96",
+   "text": "Whose volleyball is this?",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/fd837f96.opus",
+   "ps": "hˌuz vˈɑlibˌɔl ɪz ðˈɪs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Whose volleyball is it?",
+   "key": "7a42e2a9",
+   "text": "Whose volleyball is it?",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/7a42e2a9.opus",
+   "ps": "hˌuz vˈɑlibˌɔl ɪz ɪt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Whose is this volleyball?",
+   "key": "1d17e23e",
+   "text": "Whose is this volleyball?",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/1d17e23e.opus",
+   "ps": "hˌuz ɪz ðɪs vˈɑlibˌɔl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How often does Alice play baseball?",
+   "key": "b9e972e1",
+   "text": "How often does Alice play baseball?",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/b9e972e1.opus",
+   "ps": "hˌW ˈɔfᵊn dˈʌz ˈælɪs plˈA bˈAsbˌɔl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I'd like a hamburger.",
+   "key": "8b6a285c",
+   "text": "I'd like a hamburger.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/8b6a285c.opus",
+   "ps": "ˌId lˈIk ɐ hˈæmbˌɜɹɡəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I'd like to have a hamburger.",
+   "key": "4e50cdcb",
+   "text": "I'd like to have a hamburger.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/4e50cdcb.opus",
+   "ps": "ˌId lˈIk tə hæv ɐ hˈæmbˌɜɹɡəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I'd like some hamburgers.",
+   "key": "924bf190",
+   "text": "I'd like some hamburgers.",
+   "file": "audio/s/jn-7-eng-b-lixia-mid-2025/924bf190.opus",
+   "ps": "ˌId lˈIk sˌʌm hˈæmbˌɜɹɡəɹz ."
+  }
+ ]
+}
