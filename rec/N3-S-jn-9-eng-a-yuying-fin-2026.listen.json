@@ -1,0 +1,58 @@
+{
+"id": "jn-9-eng-a-yuying-fin-2026",
+"clips": [
+{
+"kind": "s",
+"key": "3fe9003f",
+"text": "But a still developing brain isn’t good at dealing with this kind of situation. That contributes to some bad results.",
+"ps": "bˌʌt ɐ stˈɪl dəvˈɛləpɪŋ bɹˈAn ˈɪzᵊnt ɡˈʊd æt dˈilɪŋ wɪð ðɪs kˈInd ʌv sˌɪʧəwˈAʃən . ðˈæt kəntɹˈɪbjuts tə sˌʌm bˈæd ɹəzˈʌlts .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"but a still developing brain isn't good at dealing with this kind of situation. That contributes to some bad results."
+],
+"said": "b ʌ ɾ ɐ s t ɪ l d ᵻ ɪ v ɛ l ə p ɪ ŋ b ɹ eɪ n ɪ z ə n t ɡ ʊ d æ t d iː l ɪ ŋ w ɪ ð ð ɪ s k aɪ n d ʌ v s ɪ tʃ uː w eɪ ʃ ə n ð æ t k ə n t ɹ ɪ b j uː t s t ə s ʌ m b æ d ɹ ᵻ z ʌ l t s",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 7.0,
+"peak": -5.4,
+"level": -22.0,
+"head": -66.8,
+"tail": -85.3,
+"floor": -91.0,
+"pause": 0.58,
+"click": 20.5,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "8f788c98",
+"text": "Although the experience took less than 3 seconds, the people thought it was much longer than it actually was.",
+"ps": "ɔlðˈO ði ɪkspˈɪɹiəns tˈʊk lˈɛs ðən θɹˈi sˈɛkəndz , ðə pˈipᵊl θˈɔt ɪt wʌz mˈʌʧ lˈɔŋɡəɹ ðən ɪt ˈækʧəwəli wʌz .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Although the experience took less than three seconds, the people thought it was much longer than it actually was."
+],
+"said": "aʊ l ð oʊ ð i ɛ k s p ɪ ɹ i ə n s t ʊ k l ɛ s ð ə n θ ɹ iː s ɛ k ə n d z ð ə p iː p əl θ ɑː ɾ ɪ t w ʌ z m ʌ tʃ l ɑː ŋ ɡ ɚ ð ɛ n ɪ t æ k ʃ ʊ əl l i w ʌ z",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 5.96,
+"peak": -4.7,
+"level": -21.9,
+"head": -70.5,
+"tail": -86.0,
+"floor": -83.0,
+"pause": 0.42,
+"click": 19.0,
+"blip": 0
+}
+],
+"alt": {}
+}
