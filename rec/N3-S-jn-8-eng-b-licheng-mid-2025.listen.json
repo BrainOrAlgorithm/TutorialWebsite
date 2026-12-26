@@ -1,0 +1,32 @@
+{
+"id": "jn-8-eng-b-licheng-mid-2025",
+"clips": [
+{
+"kind": "s",
+"key": "fc30cb46",
+"text": "B: Don't worry. Why don't you log on to the microblog to share your feelings with others?",
+"ps": "bˈi : dˈOnt wˈɜɹi . wˌI dˈOnt ju lˈɔɡ ˌɔn tə ðə mˈIkɹOblˌɑɡ tə ʃˈɛɹ jʊɹ fˈilɪŋz wɪð ˈʌðəɹz ?",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"B. Don't worry. Why don't you log onto the microblog to share your feelings with others?"
+],
+"said": "b iː d oʊ t w ɜː ɹ i w aɪ d ɐ̃ʊ̃ n t j uː l ɑː ɡ ɔ n t ə ð ə m aɪ k ɹ oʊ b l ɑː ɡ t ə ʃ ɛ ɹ j ɚ f iː l ɪ ŋ z w ɪ ð ʌ ð ɚ z",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 4.94,
+"peak": -6.0,
+"level": -21.9,
+"head": -63.6,
+"tail": -84.7,
+"floor": -86.0,
+"pause": 0.45,
+"click": 17.1,
+"blip": 0
+}
+],
+"alt": {}
+}
