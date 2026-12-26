@@ -1,0 +1,7 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1492.28it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 19218.72it/s]
+jn-8-eng-b-licheng-fin-2023: 115 clips, 110 pass at once
+  seed 1: 5 tried, 0 now pass
+  seed 2: 5 tried, 0 now pass
+  seed 3: 5 tried, 0 now pass
+LISTEN jn-8-eng-b-licheng-fin-2023: clips 115 first 110 other seed 1 left 0
