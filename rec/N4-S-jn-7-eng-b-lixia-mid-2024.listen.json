@@ -1,0 +1,42 @@
+{
+"id": "jn-7-eng-b-lixia-mid-2024",
+"clips": [
+{
+"kind": "s",
+"key": "5d8a4288",
+"text": "Lisa: Pandas. There is a baby panda in the zoo. It's only 10 months old.",
+"ps": "lˈisə : pˈændəz . ðˌɛɹ ɪz ɐ bˈAbi pˈændə ɪn ðə zˈu . ˌɪts ˈOnli tˈɛn mˈʌnθs ˈOld .",
+"ok": false,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Lisa Pandas. There is a baby panda in the zoo. It's only 10 months old."
+],
+"said": "l iː s ɐ p æ n d ə z ð ɛ ɹ ɪ z ɐ b eɪ b i p æ n d ɚ ɹ ɪ n ð ə z uː ɪ t s oʊ n l i t ɛ n m ʌ n t s oʊ l d",
+"diff": [
+[
+"pˈændə",
+4,
+"+",
+"ɹ",
+-0.1
+]
+],
+"weak": 0.1,
+"bad": [],
+"dur": 4.83,
+"peak": -7.1,
+"level": -22.0,
+"head": -65.4,
+"tail": -83.6,
+"floor": -85.1,
+"pause": 0.38,
+"click": 19.1,
+"blip": 0
+}
+],
+"alt": {
+"s:5d8a4288": 10
+}
+}
