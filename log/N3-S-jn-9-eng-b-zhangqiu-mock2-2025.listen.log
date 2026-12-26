@@ -1,0 +1,7 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1339.04it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 18359.80it/s]
+jn-9-eng-b-zhangqiu-mock2-2025: 8 clips, 6 pass at once
+  seed 1: 2 tried, 0 now pass
+  seed 2: 2 tried, 0 now pass
+  seed 3: 2 tried, 2 now pass
+LISTEN jn-9-eng-b-zhangqiu-mock2-2025: clips 8 first 6 other seed 2 left 0
