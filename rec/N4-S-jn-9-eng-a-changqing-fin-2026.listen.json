@@ -1,0 +1,43 @@
+{
+"id": "jn-9-eng-a-changqing-fin-2026",
+"clips": [
+{
+"kind": "s",
+"key": "df699141",
+"text": "The Xuelong 2 is special. It can break ice with both the front and the back.",
+"ps": "ðə ʃwˌɛlˈʊŋ tˈu ɪz spˈɛʃᵊl . ˌɪt kæn bɹˈAk ˈIs wɪð bˈOθ ðə fɹˈʌnt ænd ðə bˈæk .",
+"ok": false,
+"heard": true,
+"by": "medium",
+"near": 0.0,
+"asr": [
+"The Schwellung 2 is special. It can break ice with both the front and the back.",
+"The Xuelong 2 is special. It can break ice with both the front and the back."
+],
+"said": "ð ə ʃ w ɛ l ɪ ŋ t uː ɪ z s p ɛ ʃ əl ɪ t k æ n b ɹ eɪ k aɪ s w ɪ ð b oʊ θ ð ə f ɹ a n t æ n d ð ə b æ k",
+"diff": [
+[
+"ʃwˌɛlˈʊŋ",
+4,
+"ʊ",
+"ɪ",
+-4.7
+]
+],
+"weak": 4.7,
+"bad": [],
+"dur": 4.51,
+"peak": -2.0,
+"level": -21.9,
+"head": -62.9,
+"tail": -88.7,
+"floor": -87.2,
+"pause": 0.46,
+"click": 24.9,
+"blip": 0
+}
+],
+"alt": {
+"s:df699141": 14
+}
+}
