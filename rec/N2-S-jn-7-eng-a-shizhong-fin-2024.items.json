@@ -1,0 +1,1525 @@
+{
+ "id": "jn-7-eng-a-shizhong-fin-2024",
+ "unknown": [
+  "Bookshop=bˈʊkʃɑp",
+  "Busabout=bjˈusəbˌWt",
+  "Chichester=ʧˈɪʧɛstəɹ",
+  "Goldrider=ɡˈOldɹIdəɹ",
+  "Sophia's=sOfˈiəz",
+  "Sophia=sOfˈiə"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Good morning, Alice!",
+   "key": "d842401c",
+   "text": "A: Good morning, Alice!",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/d842401c.opus",
+   "ps": "ˈA : ɡˈʊd mˈɔɹnɪŋ , ˈælɪs !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Morning, Peter. I'm new here. May I ask you some questions?",
+   "key": "682ce706",
+   "text": "B: Morning, Peter. I'm new here. May I ask you some questions?",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/682ce706.opus",
+   "ps": "bˈi : mˈɔɹnɪŋ , pˈiTəɹ . ˌIm nˈu hˈɪɹ . mˈA ˌI ˈæsk ju sˌʌm kwˈɛsʧᵊnz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Sure, Alice.",
+   "key": "0634865d",
+   "text": "A: Sure, Alice.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/0634865d.opus",
+   "ps": "ˈA : ʃˈʊɹ , ˈælɪs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: When is the school basketball game?",
+   "key": "10ff2ee6",
+   "text": "B: When is the school basketball game?",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/10ff2ee6.opus",
+   "ps": "bˈi : wˌɛn ɪz ðə skˈul bˈæskətbˌɔl ɡˈAm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Oh, it's usually in September.",
+   "key": "101ac44d",
+   "text": "A: Oh, it's usually in September.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/101ac44d.opus",
+   "ps": "ˈA : ˈO , ɪts jˈuʒəwəli ɪn sɛptˈɛmbəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: When is the school trip?",
+   "key": "ff40197a",
+   "text": "B: When is the school trip?",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/ff40197a.opus",
+   "ps": "bˈi : wˌɛn ɪz ðə skˈul tɹˈɪp ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: It's on October 12th and 13th.",
+   "key": "1eda28e2",
+   "text": "A: It's on October 12th and 13th.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/1eda28e2.opus",
+   "ps": "ˈA : ˌɪts ˌɔn ɑktˈObəɹ twˈɛlfθ ænd θˌɜɹtˈinθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Wow! October is a fine month to travel.",
+   "key": "7cbcd0a1",
+   "text": "B: Wow! October is a fine month to travel.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/7cbcd0a1.opus",
+   "ps": "bˈi : wˈW ! ɑktˈObəɹ ɪz ɐ fˈIn mˈʌnθ tə tɹˈævᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: You are right. We also have a book sale in October.",
+   "key": "c8598520",
+   "text": "A: You are right. We also have a book sale in October.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/c8598520.opus",
+   "ps": "ˈA : jˌu ɑɹ ɹˈIt . wˌi ˈɔlsO hæv ɐ bˈʊk sˈAl ɪn ɑktˈObəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Really? Where is it?",
+   "key": "e52e72b4",
+   "text": "B: Really? Where is it?",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/e52e72b4.opus",
+   "ps": "bˈi : ɹˈiᵊli ? wˌɛɹ ɪz ɪt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: It's in the school library.",
+   "key": "77307858",
+   "text": "A: It's in the school library.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/77307858.opus",
+   "ps": "ˈA : ˌɪts ɪn ðə skˈul lˈIbɹˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Great! Thanks for telling me.",
+   "key": "d29100aa",
+   "text": "B: Great! Thanks for telling me.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/d29100aa.opus",
+   "ps": "bˈi : ɡɹˈAt ! θˈæŋks fɔɹ tˈɛlɪŋ mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "David is looking at his new sports shoes.",
+   "key": "5747c866",
+   "text": "David is looking at his new sports shoes.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/5747c866.opus",
+   "ps": "dˈAvəd ɪz lˈʊkɪŋ æt hɪz nˈu spˈɔɹts ʃˈuz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They are the third pair he gets this term.",
+   "key": "4ca87127",
+   "text": "They are the third pair he gets this term.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/4ca87127.opus",
+   "ps": "ðˌA ɑɹ ðə θˈɜɹd pˈɛɹ hi ɡɛts ðɪs tˈɜɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The first pair is red and the second one is blue.",
+   "key": "c67f1ca5",
+   "text": "The first pair is red and the second one is blue.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/c67f1ca5.opus",
+   "ps": "ðə fˈɜɹst pˈɛɹ ɪz ɹˈɛd ænd ðə sˈɛkənd wˈʌn ɪz blˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Now he has the black shoes.",
+   "key": "b602bbec",
+   "text": "Now he has the black shoes.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/b602bbec.opus",
+   "ps": "nˈW hi hæz ðə blˈæk ʃˈuz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“Next time I want white ones,” David thinks.",
+   "key": "667ef3ab",
+   "text": "“Next time I want white ones,” David thinks.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/667ef3ab.opus",
+   "ps": "“ nˈɛkst tˈIm ˌI wˈɑnt wˈIt wˈʌnz , ” dˈAvəd θˈɪŋks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "David's parents are busy. They don't have much time to be with David.",
+   "key": "ad1a79a7",
+   "text": "David's parents are busy. They don't have much time to be with David.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/ad1a79a7.opus",
+   "ps": "dˈAvədz pˈɛɹᵊnts ɑɹ bˈɪzi . ðˌA dˈOnt hæv mˈʌʧ tˈIm tə bi wɪð dˈAvəd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They feel sorry for that, so they buy a lot of things he wants for him.",
+   "key": "b8b78517",
+   "text": "They feel sorry for that, so they buy a lot of things he wants for him.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/b8b78517.opus",
+   "ps": "ðˌA fˈil sˈɔɹi fɔɹ ðˈæt , sˌO ðA bˈI ɐ lˈɑt ʌv θˈɪŋz hi wˈɑnts fɔɹ hˌɪm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Then David sees his classmate Frank's pencil box.",
+   "key": "e7fa9aa5",
+   "text": "Then David sees his classmate Frank's pencil box.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/e7fa9aa5.opus",
+   "ps": "ðˈɛn dˈAvəd sˈiz hɪz klˈæsmˌAt fɹˈæŋks pˈɛnsᵊl bˈɑks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Frank's parents have good jobs and they live a rich life.",
+   "key": "1654181f",
+   "text": "Frank's parents have good jobs and they live a rich life.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/1654181f.opus",
+   "ps": "fɹˈæŋks pˈɛɹᵊnts hæv ɡˈʊd ʤˈɑbz ænd ðA lˈɪv ɐ ɹˈɪʧ lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Why does Frank use a(an) old pencil box?",
+   "key": "735e0134",
+   "text": "Why does Frank use an old pencil box?",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/735e0134.opus",
+   "ps": "wˌI dˈʌz fɹˈæŋk jˈuz ɐn ˈOld pˈɛnsᵊl bˈɑks ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "David doesn't understand.",
+   "key": "1ab010cf",
+   "text": "David doesn't understand.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/1ab010cf.opus",
+   "ps": "dˈAvəd dˈʌzᵊnt ˌʌndəɹstˈænd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“Hey, Frank,” David says. “Why don't you buy a new pencil box?",
+   "key": "ce8ef7be",
+   "text": "“Hey, Frank,” David says. “Why don't you buy a new pencil box?",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/ce8ef7be.opus",
+   "ps": "“ hˈA , fɹˈæŋk , ” dˈAvəd sˈɛz . “ wˌI dˈOnt ju bˈI ɐ nˈu pˈɛnsᵊl bˈɑks ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This one is so old.”",
+   "key": "07d1af3e",
+   "text": "This one is so old.”.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/07d1af3e.opus",
+   "ps": "ðˌɪs wˈʌn ɪz sˌO ˈOld . ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“Well, this one is still nice,” Frank says. “And I'm saving money.”",
+   "key": "6799acb0",
+   "text": "“Well, this one is still nice,” Frank says. “And I'm saving money.”.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/6799acb0.opus",
+   "ps": "“ wˈɛl , ðɪs wˈʌn ɪz stˈɪl nˈIs , ” fɹˈæŋk sˈɛz . “ ˌænd ˌIm sˈAvɪŋ mˈʌni . ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“For what?” David asks.",
+   "key": "c6328345",
+   "text": "“For what?” David asks.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/c6328345.opus",
+   "ps": "“ fˌɔɹ wˌʌt ? ” dˈAvəd ˈæsks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“I want to save 200 dollars this year to help some children in villages,” Frank says.",
+   "key": "bcf3668b",
+   "text": "“I want to save 200 dollars this year to help some children in villages,” Frank says.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/bcf3668b.opus",
+   "ps": "“ ˌI wˈɑnt tə sˈAv tˈu hˈʌndɹəd dˈɑləɹz ðɪs jˈɪɹ tə hˈɛlp sˌʌm ʧˈɪldɹᵊn ɪn vˈɪlɪʤᵻz , ” fɹˈæŋk sˈɛz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "David is surprised.",
+   "key": "2c1c04b8",
+   "text": "David is surprised.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/2c1c04b8.opus",
+   "ps": "dˈAvəd ɪz səɹpɹˈIzd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Frank is doing a really great thing.",
+   "key": "ad0d2255",
+   "text": "Frank is doing a really great thing.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/ad0d2255.opus",
+   "ps": "fɹˈæŋk ɪz dˈuɪŋ ɐ ɹˈiᵊli ɡɹˈAt θˈɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Then he starts thinking: Does he really need those new shoes, clothes and toys?",
+   "key": "487fa571",
+   "text": "Then he starts thinking: Does he really need those new shoes, clothes and toys?",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/487fa571.opus",
+   "ps": "ðˈɛn hi stˈɑɹts θˈɪŋkɪŋ : dˈʌz hi ɹˈiᵊli nˈid ðOz nˈu ʃˈuz , klˈOðz ænd tˈYz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "January is a busy month for Lingling.",
+   "key": "945b3926",
+   "text": "January is a busy month for Lingling.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/945b3926.opus",
+   "ps": "ʤˈænjəwˌɛɹi ɪz ɐ bˈɪzi mˈʌnθ fɔɹ lˌiŋlˈiŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Let's have a look at her schedule.",
+   "key": "cec08cdf",
+   "text": "Let's have a look at her schedule.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/cec08cdf.opus",
+   "ps": "lˈɛts hæv ɐ lˈʊk æt hɜɹ skˈɛʤˌul ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jan. 1st: Go to my grandparents' home with my dad, mom and sister in the morning and have the New Year's party.",
+   "key": "be62deda",
+   "text": "January 1st: Go to my grandparents' home with my dad, mom and sister in the morning and have the New Year's party.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/be62deda.opus",
+   "ps": "ʤˈænjəwˌɛɹi fˈɜɹst : ɡˌO tə mI ɡɹˈændpˌɛɹənts hˈOm wɪð mI dˈæd , mˈɑm ænd sˈɪstəɹ ɪn ðə mˈɔɹnɪŋ ænd hæv ðə nˈu jˈɪɹz pˈɑɹTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jan. 5th: Celebrate my school's 60th birthday in the school hall.",
+   "key": "513fe752",
+   "text": "January 5th: Celebrate my school's 60th birthday in the school hall.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/513fe752.opus",
+   "ps": "ʤˈænjəwˌɛɹi fˈɪfθ : sˈɛləbɹˌAt mI skˈulz sˈɪkstiəθ bˈɜɹθdˌA ɪn ðə skˈul hˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jan. 10th: Go to buy a CD for my cousin Dadong in the afternoon.",
+   "key": "f79a65fb",
+   "text": "January 10th: Go to buy a CD for my cousin Dadong in the afternoon.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/f79a65fb.opus",
+   "ps": "ʤˈænjəwˌɛɹi tˈɛnθ : ɡˌO tə bˈI ɐ sˌidˈi fɔɹ mI kˈʌzᵊn dˌɑdˈʊŋ ɪn ði ˌæftəɹnˈun ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This Thursday is his 12th birthday.",
+   "key": "749ba69f",
+   "text": "This Thursday is his 12th birthday.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/749ba69f.opus",
+   "ps": "ðˌɪs θˈɜɹzdˌA ɪz hɪz twˈɛlfθ bˈɜɹθdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jan. 14th: Go to see a film about history with my good friend Meimei and then have lunch in a restaurant.",
+   "key": "6d4c8fd7",
+   "text": "January 14th: Go to see a film about history with my good friend Meimei and then have lunch in a restaurant.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/6d4c8fd7.opus",
+   "ps": "ʤˈænjəwˌɛɹi fˌɔɹtˈinθ : ɡˌO tə sˈi ɐ fˈɪlm əbˈWt hˈɪstəɹi wɪð mI ɡˈʊd fɹˈɛnd mˌAmˈA ænd ðˈɛn hæv lˈʌnʧ ɪn ɐ ɹˈɛstəɹənt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jan. 28th: My winter holiday begins!",
+   "key": "d18e0cc6",
+   "text": "January 28th: My winter holiday begins!",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/d18e0cc6.opus",
+   "ps": "ʤˈænjəwˌɛɹi twˈɛnti ˈAθ : mˌI wˈɪntəɹ hˈɑlədˌA bəɡˈɪnz !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jan. 31st: Help Mom clean the house at home for the coming Spring Festival all day.",
+   "key": "5ccac272",
+   "text": "January 31st: Help Mom clean the house at home for the coming Spring Festival all day.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/5ccac272.opus",
+   "ps": "ʤˈænjəwˌɛɹi θˈɜɹTi fˈɜɹst : hˈɛlp mˈɑm klˈin ðə hˈWs æt hˈOm fɔɹ ðə kˈʌmɪŋ spɹˈɪŋ fˈɛstəvᵊl ˈɔl dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Xinhua Bookshop — Address: No. 885, Jiefang Road",
+   "key": "850fbbed",
+   "text": "Xinhua Bookshop, Address: number 885, Jiefang Road.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/850fbbed.opus",
+   "ps": "ʃˌinhwˈɑ bˈʊkʃɑp , ədɹˈɛs : nˈʌmbəɹ ˈAt hˈʌndɹəd ˈATi fˈIv , ʤjˌɛfˈɑŋ ɹˈOd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Opening hours: 8:00 a.m. — 5:00 p.m., Monday to Friday；9:00 a.m. — 6:00 p.m., Saturday to Sunday",
+   "key": "09dfc9b8",
+   "text": "Opening hours: eight a.m. to five p.m., Monday to Friday nine a.m. to six p.m., Saturday to Sunday.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/09dfc9b8.opus",
+   "ps": "ˈOpᵊnɪŋ ˈWəɹz : ˈAt ˌAˈɛm tə fˈIv pˌiˈɛm , mˈʌndˌA tə fɹˈIdˌA nˈIn ˌAˈɛm tə sˈɪks pˌiˈɛm , sˈæTəɹdˌA tə sˈʌndˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Sales Promotion: Get a free notebook on Saturday and Sunday if you buy a book.",
+   "key": "5e78132f",
+   "text": "Sales Promotion: Get a free notebook on Saturday and Sunday if you buy a book.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/5e78132f.opus",
+   "ps": "sˈAlz pɹəmˈOʃən : ɡˌɛt ɐ fɹˈi nˈOtbˌʊk ˌɔn sˈæTəɹdˌA ænd sˈʌndˌA ɪf ju bˈI ɐ bˈʊk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Gaochao Food Shop — Address: No. 184, Shanshi Road",
+   "key": "9c68944f",
+   "text": "Gaochao Food Shop, Address: number 184, Shanshi Road.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/9c68944f.opus",
+   "ps": "ɡˌWʧˈW fˈud ʃˈɑp , ədɹˈɛs : nˈʌmbəɹ wˈʌn hˈʌndɹəd ˈATi fˈɔɹ , ʃˌɑnʃˈɜɹ ɹˈOd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Opening hours: 9:00 a.m. — 7:00 p.m., Tuesday to Friday；10:00 a.m. — 9:00 p.m., Saturday",
+   "key": "5cb0b038",
+   "text": "Opening hours: nine a.m. to seven p.m., Tuesday to Friday ten a.m. to nine p.m., Saturday.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/5cb0b038.opus",
+   "ps": "ˈOpᵊnɪŋ ˈWəɹz : nˈIn ˌAˈɛm tə sˈɛvən pˌiˈɛm , tˈuzdˌA tə fɹˈIdˌA tˈɛn ˌAˈɛm tə nˈIn pˌiˈɛm , sˈæTəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "P.S. You can call or e-mail us to order (订购) food.",
+   "key": "8ea4ffe6",
+   "text": "P.S. You can call or e-mail us to order food.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/8ea4ffe6.opus",
+   "ps": "pˌiˈɛs jˌu kæn kˈɔl ɔɹ ˈimˌAl ˌʌs tʊ ˈɔɹdəɹ fˈud ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Sales Promotion: Ice-cream is free on Tuesday and Saturday if you eat in the store.",
+   "key": "3e7acfcb",
+   "text": "Sales Promotion: Ice-cream is free on Tuesday and Saturday if you eat in the store.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/3e7acfcb.opus",
+   "ps": "sˈAlz pɹəmˈOʃən : ˌIskɹˈim ɪz fɹˈi ˌɔn tˈuzdˌA ænd sˈæTəɹdˌA ɪf ju ˈit ɪn ðə stˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Ms. Xie's Clothes Shop — Address: No. 18, Guangming Road",
+   "key": "922d415a",
+   "text": "Ms. Xie's Clothes Shop, Address: number 18, Guangming Road.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/922d415a.opus",
+   "ps": "mˈɪz ʃjˈɛz klˈOðz ʃˈɑp , ədɹˈɛs : nˈʌmbəɹ ˌAtˈin , ɡwˌɑŋmˈiŋ ɹˈOd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Opening hours: 10:00 a.m. — 5:00 p.m., Monday to Friday；10:00 a.m. — 10:00 p.m., Saturday to Sunday",
+   "key": "aba0dbf2",
+   "text": "Opening hours: ten a.m. to five p.m., Monday to Friday ten a.m. to ten p.m., Saturday to Sunday.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/aba0dbf2.opus",
+   "ps": "ˈOpᵊnɪŋ ˈWəɹz : tˈɛn ˌAˈɛm tə fˈIv pˌiˈɛm , mˈʌndˌA tə fɹˈIdˌA tˈɛn ˌAˈɛm tə tˈɛn pˌiˈɛm , sˈæTəɹdˌA tə sˈʌndˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Sales Promotion: Clothes are on sale on Friday and Saturday. A hat is free if you buy two skirts one time.",
+   "key": "88828db3",
+   "text": "Sales Promotion: Clothes are on sale on Friday and Saturday. A hat is free if you buy two skirts one time.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/88828db3.opus",
+   "ps": "sˈAlz pɹəmˈOʃən : klˈOðz ɑɹ ˌɔn sˈAl ˌɔn fɹˈIdˌA ænd sˈæTəɹdˌA . ɐ hˈæt ɪz fɹˈi ɪf ju bˈI tˈu skˈɜɹts wˈʌn tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Hello, I'm Nick Smith.",
+   "key": "81ceb86c",
+   "text": "Hello, I'm Nick Smith.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/81ceb86c.opus",
+   "ps": "həlˈO , ˌIm nˈɪk smˈɪθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I'm a sports star in our school.",
+   "key": "71ac425d",
+   "text": "I'm a sports star in our school.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/71ac425d.opus",
+   "ps": "ˌIm ɐ spˈɔɹts stˈɑɹ ɪn ˌWəɹ skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I like playing basketball and ping-pong.",
+   "key": "598f496e",
+   "text": "I like playing basketball and ping-pong.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/598f496e.opus",
+   "ps": "ˌI lˈIk plˈAɪŋ bˈæskətbˌɔl ænd pˈɪŋpˌɔŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I have three basketballs and two ping-pong bats.",
+   "key": "252d79ee",
+   "text": "I have three basketballs and two ping-pong bats.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/252d79ee.opus",
+   "ps": "ˌI hæv θɹˈi bˈæskətbˌɔlz ænd tˈu pˈɪŋpˌɔŋ bˈæts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I usually play basketball with Jack after class on school days.",
+   "key": "e7aec3e9",
+   "text": "I usually play basketball with Jack after class on school days.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/e7aec3e9.opus",
+   "ps": "ˌI jˈuʒəwəli plˈA bˈæskətbˌɔl wɪð ʤˈæk ˈæftəɹ klˈæs ˌɔn skˈul dˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We go to the same school.",
+   "key": "bc0a7c0f",
+   "text": "We go to the same school.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/bc0a7c0f.opus",
+   "ps": "wˌi ɡˌO tə ðə sˈAm skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For ping-pong, I only play it with my father on Saturdays.",
+   "key": "3c481b66",
+   "text": "For ping-pong, I only play it with my father on Saturdays.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/3c481b66.opus",
+   "ps": "fˌɔɹ pˈɪŋpˌɔŋ , ˌI ˈOnli plˈA ɪt wɪð mI fˈɑðəɹ ˌɔn sˈæTəɹdˌAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It's easy for me.",
+   "key": "21506d9b",
+   "text": "It's easy for me.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/21506d9b.opus",
+   "ps": "ˌɪts ˈizi fɔɹ mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Because I do sports every day, my mom says I need to eat well.",
+   "key": "1dab17ce",
+   "text": "Because I do sports every day, my mom says I need to eat well.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/1dab17ce.opus",
+   "ps": "bəkˈʌz ˌI dˈu spˈɔɹts ˈɛvəɹi dˈA , mI mˈɑm sˈɛz ˌI nˈid tʊ ˈit wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Here is my menu (菜单) for this week.",
+   "key": "2eabe1b2",
+   "text": "Here is my menu for this week.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/2eabe1b2.opus",
+   "ps": "hˈɪɹ ɪz mI mˈɛnju fɔɹ ðɪs wˈik ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“What do you usually have for breakfast?” I ask my students and hear the answers: “I never eat breakfast.”",
+   "key": "2a1a72c0",
+   "text": "“What do you usually have for breakfast?” I ask my students and hear the answers: “I never eat breakfast.”.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/2a1a72c0.opus",
+   "ps": "“ wˌʌt dˈu ju jˈuʒəwəli hæv fɔɹ bɹˈɛkfəst ? ” ˌI ˈæsk mI stˈudᵊnts ænd hˈɪɹ ði ˈænsəɹz : “ ˌI nˈɛvəɹ ˈit bɹˈɛkfəst . ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“I don't get time to eat.”",
+   "key": "d7c2176e",
+   "text": "“I don't get time to eat.”.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/d7c2176e.opus",
+   "ps": "“ ˌI dˈOnt ɡɛt tˈIm tʊ ˈit . ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“I eat some bread and hurry to school.”",
+   "key": "f32617ac",
+   "text": "“I eat some bread and hurry to school.”.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/f32617ac.opus",
+   "ps": "“ ˌI ˈit sˌʌm bɹˈɛd ænd hˈɜɹi tə skˈul . ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Sometimes I don't have my breakfast or just get a coffee, so I want to do something for myself and my students.",
+   "key": "2ebd1538",
+   "text": "Sometimes I don't have my breakfast or just get a coffee, so I want to do something for myself and my students.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/2ebd1538.opus",
+   "ps": "sˈʌmtˌImz ˌI dˈOnt hæv mI bɹˈɛkfəst ɔɹ ʤˈʌst ɡɛt ɐ kˈɔfi , sˌO ˌI wˈɑnt tə dˈu sˈʌmθˌɪŋ fɔɹ mIsˈɛlf ænd mI stˈudᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I set up (创建) the Breakfast Club.",
+   "key": "cd5c50bc",
+   "text": "I set up the Breakfast Club.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/cd5c50bc.opus",
+   "ps": "ˌI sˈɛt ˌʌp ðə bɹˈɛkfəst klˈʌb ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My idea is to have breakfast with a student every day and know more about them.",
+   "key": "fd237547",
+   "text": "My idea is to have breakfast with a student every day and know more about them.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/fd237547.opus",
+   "ps": "mˌI Idˈiə ɪz tə hæv bɹˈɛkfəst wɪð ɐ stˈudᵊnt ˈɛvəɹi dˈA ænd nˈO mˈɔɹ əbˈWt ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When I tell my class about my new idea, they are excited.",
+   "key": "c8b2c70d",
+   "text": "When I tell my class about my new idea, they are excited.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/c8b2c70d.opus",
+   "ps": "wˌɛn ˌI tˈɛl mI klˈæs əbˈWt mI nˈu Idˈiə , ðA ɑɹ ɪksˈITᵻd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They talk about what food to bring to school and who will get the first invitation (邀请).",
+   "key": "b4ed6af5",
+   "text": "They talk about what food to bring to school and who will get the first invitation.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/b4ed6af5.opus",
+   "ps": "ðˌA tˈɔk əbˈWt wˌʌt fˈud tə bɹˈɪŋ tə skˈul ænd hˌu wɪl ɡɛt ðə fˈɜɹst ˌɪnvətˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The next day, I put an invitation on Nicholas's desk.",
+   "key": "0abc1990",
+   "text": "The next day, I put an invitation on Nicholas's desk.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/0abc1990.opus",
+   "ps": "ðə nˈɛkst dˈA , ˌI pˌʊt ɐn ˌɪnvətˈAʃən ˌɔn nˈɪkᵊləsᵻz dˈɛsk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He is often late and find it difficult to do his schoolwork.",
+   "key": "fb3311b6",
+   "text": "He is often late and find it difficult to do his schoolwork.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/fb3311b6.opus",
+   "ps": "hˌi ɪz ˈɔfᵊn lˈAt ænd fˈInd ɪt dˈɪfəkəlt tə dˈu hɪz skˈulwˌɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When most of my students talk happily with each other, he is always alone (独自一人). He doesn't smile a lot.",
+   "key": "bb3134a1",
+   "text": "When most of my students talk happily with each other, he is always alone. He doesn't smile a lot.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/bb3134a1.opus",
+   "ps": "wˌɛn mˈOst ʌv mI stˈudᵊnts tˈɔk hˈæpəli wɪð ˈiʧ ˈʌðəɹ , hi ɪz ˈɔlwˌAz əlˈOn . hˌi dˈʌzᵊnt smˈIl ɐ lˈɑt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But when Nicholas sees the invitation, there is a big smile on his face.",
+   "key": "fee191b4",
+   "text": "But when Nicholas sees the invitation, there is a big smile on his face.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/fee191b4.opus",
+   "ps": "bˌʌt wˌɛn nˈɪkᵊləs sˈiz ði ˌɪnvətˈAʃən , ðɛɹ ɪz ɐ bˈɪɡ smˈIl ˌɔn hɪz fˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The next morning, he is my first student to get to school.",
+   "key": "d63b9761",
+   "text": "The next morning, he is my first student to get to school.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/d63b9761.opus",
+   "ps": "ðə nˈɛkst mˈɔɹnɪŋ , hi ɪz mI fˈɜɹst stˈudᵊnt tə ɡɛt tə skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We sit at my desk and eat a meal of bread and juice.",
+   "key": "e0bb221c",
+   "text": "We sit at my desk and eat a meal of bread and juice.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/e0bb221c.opus",
+   "ps": "wˌi sˈɪt æt mI dˈɛsk ænd ˈit ɐ mˈil ʌv bɹˈɛd ænd ʤˈus ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I learn that he has two dogs and he likes sports. He plays soccer with his father on weekends.",
+   "key": "37b3b6b4",
+   "text": "I learn that he has two dogs and he likes sports. He plays soccer with his father on weekends.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/37b3b6b4.opus",
+   "ps": "ˌI lˈɜɹn ðæt hi hæz tˈu dˈɔɡz ænd hi lˈIks spˈɔɹts . hˌi plˈAz sˈɑkəɹ wɪð hɪz fˈɑðəɹ ˌɔn wˈikˌɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We both enjoy the breakfast.",
+   "key": "cd6a6631",
+   "text": "We both enjoy the breakfast.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/cd6a6631.opus",
+   "ps": "wˌi bˈOθ ɪnʤˈY ðə bɹˈɛkfəst ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The next day, I put an invitation on a new desk.",
+   "key": "0377daba",
+   "text": "The next day, I put an invitation on a new desk.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/0377daba.opus",
+   "ps": "ðə nˈɛkst dˈA , ˌI pˌʊt ɐn ˌɪnvətˈAʃən ˌɔn ɐ nˈu dˈɛsk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I see many benefits as my students have their turn to eat breakfast with me. No one is late for school; they work harder in school; they are happy to talk with me and other teachers.",
+   "key": "04e78a80",
+   "text": "I see many benefits as my students have their turn to eat breakfast with me. No one is late for school; they work harder in school; they are happy to talk with me and other teachers.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/04e78a80.opus",
+   "ps": "ˌI sˈi mˈɛni bˈɛnəfɪts æz mI stˈudᵊnts hæv ðɛɹ tˈɜɹn tʊ ˈit bɹˈɛkfəst wɪð mˌi . nˈO wˈʌn ɪz lˈAt fɔɹ skˈul ; ðA wˈɜɹk hˈɑɹdəɹ ɪn skˈul ; ðA ɑɹ hˈæpi tə tˈɔk wɪð mˌi ænd ˈʌðəɹ tˈiʧəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Today is Friday, the 19th.",
+   "key": "31408478",
+   "text": "Today is Friday, the 19th.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/31408478.opus",
+   "ps": "tədˈA ɪz fɹˈIdˌA , ðə nˌIntˈinθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mother's birthday is next Wednesday.",
+   "key": "e931cbda",
+   "text": "Mother's birthday is next Wednesday.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/e931cbda.opus",
+   "ps": "mˈʌðəɹz bˈɜɹθdˌA ɪz nˈɛkst wˈɛnzdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Sophia wants to buy a sweater for her mother as her birthday present.",
+   "key": "bc92bd35",
+   "text": "Sophia wants to buy a sweater for her mother as her birthday present.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/bc92bd35.opus",
+   "ps": "sOfˈiə wˈɑnts tə bˈI ɐ swˈɛTəɹ fɔɹ hɜɹ mˈʌðəɹ æz hɜɹ bˈɜɹθdˌA pɹˈɛzᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It's very cold these days. Sophia doesn't want to go out for shopping.",
+   "key": "26d4aafc",
+   "text": "It's very cold these days. Sophia doesn't want to go out for shopping.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/26d4aafc.opus",
+   "ps": "ˌɪts vˈɛɹi kˈOld ðiz dˈAz . sOfˈiə dˈʌzᵊnt wˈɑnt tə ɡˌO ˈWt fɔɹ ʃˈɑpɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Sophia's father knows what Sophia wants, so he tells Sophia that he can help her shop online.",
+   "key": "5a0f0a4c",
+   "text": "Sophia's father knows what Sophia wants, so he tells Sophia that he can help her shop online.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/5a0f0a4c.opus",
+   "ps": "sOfˈiəz fˈɑðəɹ nˈOz wˌʌt sOfˈiə wˈɑnts , sˌO hi tˈɛlz sOfˈiə ðæt hi kæn hˈɛlp hɜɹ ʃˈɑp ˌɑnlˈIn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Sophia is very happy because she doesn't need to go out to buy the sweater.",
+   "key": "62e3b791",
+   "text": "Sophia is very happy because she doesn't need to go out to buy the sweater.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/62e3b791.opus",
+   "ps": "sOfˈiə ɪz vˈɛɹi hˈæpi bəkˈʌz ʃi dˈʌzᵊnt nˈid tə ɡˌO ˈWt tə bˈI ðə swˈɛTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Sophia's father has a computer.",
+   "key": "e367e25d",
+   "text": "Sophia's father has a computer.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/e367e25d.opus",
+   "ps": "sOfˈiəz fˈɑðəɹ hæz ɐ kəmpjˈuTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It's Sophia's first time to buy clothes online, so her father helps her.",
+   "key": "4a49b9ef",
+   "text": "It's Sophia's first time to buy clothes online, so her father helps her.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/4a49b9ef.opus",
+   "ps": "ˌɪts sOfˈiəz fˈɜɹst tˈIm tə bˈI klˈOðz ˌɑnlˈIn , sˌO hɜɹ fˈɑðəɹ hˈɛlps hˌɜɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There are many sweaters online.",
+   "key": "31950201",
+   "text": "There are many sweaters online.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/31950201.opus",
+   "ps": "ðˌɛɹ ɑɹ mˈɛni swˈɛTəɹz ˌɑnlˈIn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“What color do you want, Sophia?” Father asks.",
+   "key": "8a40d795",
+   "text": "“What color do you want, Sophia?” Father asks.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/8a40d795.opus",
+   "ps": "“ wˌʌt kˈʌləɹ dˈu ju wˈɑnt , sOfˈiə ? ” fˈɑðəɹ ˈæsks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“Red is Mom's favorite color,” Sophia answers.",
+   "key": "f1c137e9",
+   "text": "“Red is Mom's favorite color,” Sophia answers.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/f1c137e9.opus",
+   "ps": "“ ɹˈɛd ɪz mˈɑmz fˈAvəɹət kˈʌləɹ , ” sOfˈiə ˈænsəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Father and Sophia choose a nice red sweater and puts it into the shopping cart (购物车).",
+   "key": "73083b60",
+   "text": "Father and Sophia choose a nice red sweater and puts it into the shopping cart.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/73083b60.opus",
+   "ps": "fˈɑðəɹ ænd sOfˈiə ʧˈuz ɐ nˈIs ɹˈɛd swˈɛTəɹ ænd pˌʊts ɪt ˈɪntu ðə ʃˈɑpɪŋ kˈɑɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“How much is it?” Sophia thinks of the price.",
+   "key": "a82b37a8",
+   "text": "“How much is it?” Sophia thinks of the price.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/a82b37a8.opus",
+   "ps": "“ hˌW mˈʌʧ ɪz ɪt ? ” sOfˈiə θˈɪŋks ʌv ðə pɹˈIs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“Let me see,” says Father, “Oh, it's on sale now!",
+   "key": "b90a3d12",
+   "text": "“Let me see,” says Father, “Oh, it's on sale now!",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/b90a3d12.opus",
+   "ps": "“ lˈɛt mˌi sˈi , ” sˈɛz fˈɑðəɹ , “ ˈO , ɪts ˌɔn sˈAl nˈW !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It's only 100 yuan!”",
+   "key": "80ac5dd7",
+   "text": "It's only 100 yuan!”.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/80ac5dd7.opus",
+   "ps": "ˌɪts ˈOnli wˈʌn hˈʌndɹəd juˈɑn ! ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“Wow, that's great!",
+   "key": "eabdfb79",
+   "text": "“Wow, that's great!",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/eabdfb79.opus",
+   "ps": "“ wˈW , ðˈæts ɡɹˈAt !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Let's take it, Dad!”",
+   "key": "187159f2",
+   "text": "Let's take it, Dad!”.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/187159f2.opus",
+   "ps": "lˈɛts tˈAk ɪt , dˈæd ! ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“OK. And after three days, you can get the sweater.”",
+   "key": "ca50bbfc",
+   "text": "“OK. And after three days, you can get the sweater.”.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/ca50bbfc.opus",
+   "ps": "“ ˌOkˈA . ˌænd ˈæftəɹ θɹˈi dˈAz , ju kæn ɡɛt ðə swˈɛTəɹ . ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“Shopping online is really easy and interesting!” Sophia says to herself.",
+   "key": "7bb433fd",
+   "text": "“Shopping online is really easy and interesting!” Sophia says to herself.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/7bb433fd.opus",
+   "ps": "“ ʃˈɑpɪŋ ˌɑnlˈIn ɪz ɹˈiᵊli ˈizi ænd ˈɪntɹəstɪŋ ! ” sOfˈiə sˈɛz tə həɹsˈɛlf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Hi, Tom! Let's play computer games. B: That sounds fun, John. Where is your computer?",
+   "key": "cf402d64",
+   "text": "A: Hi, Tom! Let's play computer games. B: That sounds fun, John. Where is your computer?",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/cf402d64.opus",
+   "ps": "ˈA : hˈI , tˈɑm ! lˈɛts plˈA kəmpjˈuTəɹ ɡˈAmz . bˈi : ðˈæt sˈWndz fˈʌn , ʤˈɑn . wˌɛɹ ɪz jʊɹ kəmpjˈuTəɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: I don't have a computer. Do you have one? B: No, I don't. But I have a volleyball. Let's play volleyball.",
+   "key": "3b12d38c",
+   "text": "A: I don't have a computer. Do you have one? B: No, I don't. But I have a volleyball. Let's play volleyball.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/3b12d38c.opus",
+   "ps": "ˈA : ˌI dˈOnt hæv ɐ kəmpjˈuTəɹ . dˈu ju hæv wˈʌn ? bˈi : nˈO , ˌI dˈOnt . bˌʌt ˌI hæv ɐ vˈɑlibˌɔl . lˈɛts plˈA vˈɑlibˌɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Oh! Volleyball is not easy for me. B: Well, let's play ping-pong. I have a ping-pong ball.",
+   "key": "0bee7b0a",
+   "text": "A: Oh! Volleyball is not easy for me. B: Well, let's play ping-pong. I have a ping-pong ball.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/0bee7b0a.opus",
+   "ps": "ˈA : ˈO ! vˈɑlibˌɔl ɪz nˌɑt ˈizi fɔɹ mˌi . bˈi : wˈɛl , lˈɛts plˈA pˈɪŋpˌɔŋ . ˌI hæv ɐ pˈɪŋpˌɔŋ bˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: That's interesting. Where is it? B: On the sofa. Do you have ping-pong bats? A: No, I don't. But my brother, Jim, has ping-pong bats.",
+   "key": "3acb7072",
+   "text": "A: That's interesting. Where is it? B: On the sofa. Do you have ping-pong bats? A: No, I don't. But my brother, Jim, has ping-pong bats.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/3acb7072.opus",
+   "ps": "ˈA : ðˈæts ˈɪntɹəstɪŋ . wˌɛɹ ɪz ɪt ? bˈi : ˌɔn ðə sˈOfə . dˈu ju hæv pˈɪŋpˌɔŋ bˈæts ? ˈA : nˈO , ˌI dˈOnt . bˌʌt mI bɹˈʌðəɹ , ʤˈɪm , hæz pˈɪŋpˌɔŋ bˈæts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Side A (No. 293083) · Student Bus Card — Name: Lilian.",
+   "key": "e0c410ec",
+   "text": "Side A (number 293083). Student Bus Card, Name: Lilian.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/e0c410ec.opus",
+   "ps": "sˈId ˈA ( nˈʌmbəɹ tˈu hˈʌndɹəd nˈInti θɹˈi θˈWzᵊnd ˈATi θɹˈi ) . stˈudᵊnt bˈʌs kˈɑɹd , nˈAm : lˈɪliən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "From: April 1st, 2024",
+   "key": "a8da3371",
+   "text": "From: April 1st, 2024.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/a8da3371.opus",
+   "ps": "fɹˌʌm : ˈApɹəl fˈɜɹst , twˈɛnti twˈɛnti fˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "To: June 30th, 2024",
+   "key": "5acbf89d",
+   "text": "To: June 30th, 2024.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/5acbf89d.opus",
+   "ps": "tu : ʤˈun θˈɜɹTiəθ , twˈɛnti twˈɛnti fˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Price: £20",
+   "key": "10d7d935",
+   "text": "Price: £20.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/10d7d935.opus",
+   "ps": "pɹˈIs :  twˈɛnti pˈWndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "College: University of Chichester",
+   "key": "b55eb037",
+   "text": "College: University of Chichester.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/b55eb037.opus",
+   "ps": "kˈɑlɪʤ : jˌunəvˈɜɹsəTi ʌv ʧˈɪʧɛstəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Not valid (有效的) for travel unless it's used in the bus companies of Stagecoach, Season, Goldrider and Busabout in the UK.",
+   "key": "038066ee",
+   "text": "Not valid for travel unless it's used in the bus companies of Stagecoach, Season, Goldrider and Busabout in the UK.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/038066ee.opus",
+   "ps": "nˌɑt vˈælɪd fɔɹ tɹˈævᵊl ənlˈɛs ɪts jˈuzd ɪn ðə bˈʌs kˈʌmpᵊniz ʌv stˈAʤkˌOʧ , sˈizᵊn , ɡˈOldɹIdəɹ ænd bjˈusəbˌWt ɪn ðə jˌukˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Side B (No. 293083) · Thank you for traveling with Stagecoach.",
+   "key": "469aebf2",
+   "text": "Side B (number 293083). Thank you for traveling with Stagecoach.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/469aebf2.opus",
+   "ps": "sˈId bˈi ( nˈʌmbəɹ tˈu hˈʌndɹəd nˈInti θɹˈi θˈWzᵊnd ˈATi θɹˈi ) . θˈæŋk ju fɔɹ tɹˈævᵊlɪŋ wɪð stˈAʤkˌOʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If the card is found, please return to any Stagecoach driver.",
+   "key": "0bcce72c",
+   "text": "If the card is found, please return to any Stagecoach driver.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/0bcce72c.opus",
+   "ps": "ˌɪf ðə kˈɑɹd ɪz fˈWnd , plˈiz ɹətˈɜɹn tʊ ˈɛni stˈAʤkˌOʧ dɹˈIvəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Class Five took a vote (投票) to see who their favorite teacher is.",
+   "key": "9631d2dd",
+   "text": "Class Five took a vote to see who their favorite teacher is.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/9631d2dd.opus",
+   "ps": "klˈæs fˈIv tˈʊk ɐ vˈOt tə sˈi hˌu ðɛɹ fˈAvəɹət tˈiʧəɹ ɪz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Here's the result.",
+   "key": "12dd261b",
+   "text": "Here's the result.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/12dd261b.opus",
+   "ps": "hˈɪɹz ðə ɹəzˈʌlt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "No. 1 — Jacob, the P.E. teacher · Jacob is cool.",
+   "key": "84520f15",
+   "text": "number 1, Jacob, the P.E. teacher. Jacob is cool.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/84520f15.opus",
+   "ps": "nˈʌmbəɹ wˈʌn , ʤˈAkəb , ðə pˌi ˈi tˈiʧəɹ . ʤˈAkəb ɪz kˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He often plays different kinds of sports with boys and girls.",
+   "key": "202ccf50",
+   "text": "He often plays different kinds of sports with boys and girls.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/202ccf50.opus",
+   "ps": "hˌi ˈɔfᵊn plˈAz dˈɪfəɹənt kˈIndz ʌv spˈɔɹts wɪð bˈYz ænd ɡˈɜɹlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He gives the students two classes every week, but they want to have P.E. every day.",
+   "key": "312a242c",
+   "text": "He gives the students two classes every week, but they want to have P.E. every day.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/312a242c.opus",
+   "ps": "hˌi ɡˈɪvz ðə stˈudᵊnts tˈu klˈæsᵻz ˈɛvəɹi wˈik , bˌʌt ðA wˈɑnt tə hæv pˌi ˈi ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "No. 2 — Maria, the English teacher · Maria wants all her students to learn English well.",
+   "key": "14ad27e2",
+   "text": "number 2, Maria, the English teacher. Maria wants all her students to learn English well.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/14ad27e2.opus",
+   "ps": "nˈʌmbəɹ tˈu , məɹˈiə , ði ˈɪŋɡlɪʃ tˈiʧəɹ . məɹˈiə wˈɑnts ˈɔl hɜɹ stˈudᵊnts tə lˈɜɹn ˈɪŋɡlɪʃ wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She often asks the students to study hard because English is a useful subject.",
+   "key": "d09d2a8a",
+   "text": "She often asks the students to study hard because English is a useful subject.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/d09d2a8a.opus",
+   "ps": "ʃˌi ˈɔfᵊn ˈæsks ðə stˈudᵊnts tə stˈʌdi hˈɑɹd bəkˈʌz ˈɪŋɡlɪʃ ɪz ɐ jˈusfᵊl sˈʌbʤɛkt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Always, the fourth class every morning is English.",
+   "key": "5eb98300",
+   "text": "Always, the fourth class every morning is English.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/5eb98300.opus",
+   "ps": "ˈɔlwˌAz , ðə fˈɔɹθ klˈæs ˈɛvəɹi mˈɔɹnɪŋ ɪz ˈɪŋɡlɪʃ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Maria always sings an English song together with her students before class.",
+   "key": "66b44cb2",
+   "text": "Maria always sings an English song together with her students before class.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/66b44cb2.opus",
+   "ps": "məɹˈiə ˈɔlwˌAz sˈɪŋz ɐn ˈɪŋɡlɪʃ sˈɔŋ təɡˈɛðəɹ wɪð hɜɹ stˈudᵊnts bəfˈɔɹ klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "That's really interesting.",
+   "key": "8d1b4c9f",
+   "text": "That's really interesting.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/8d1b4c9f.opus",
+   "ps": "ðˈæts ɹˈiᵊli ˈɪntɹəstɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "No. 3 — Mr. Smith, the geography teacher · Mr. Smith likes reading and traveling.",
+   "key": "6532f626",
+   "text": "number 3, Mr. Smith, the geography teacher. Mr. Smith likes reading and traveling.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/6532f626.opus",
+   "ps": "nˈʌmbəɹ θɹˈi , mˈɪstəɹ smˈɪθ , ðə ʤiˈɑɡɹəfi tˈiʧəɹ . mˈɪstəɹ smˈɪθ lˈIks ɹˈidɪŋ ænd tɹˈævᵊlɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He goes to a new place every holiday and he knows a lot of things.",
+   "key": "78a1ec44",
+   "text": "He goes to a new place every holiday and he knows a lot of things.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/78a1ec44.opus",
+   "ps": "hˌi ɡˈOz tə ɐ nˈu plˈAs ˈɛvəɹi hˈɑlədˌA ænd hi nˈOz ɐ lˈɑt ʌv θˈɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The students love his class on Mondays and Wednesdays.",
+   "key": "f8983014",
+   "text": "The students love his class on Mondays and Wednesdays.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/f8983014.opus",
+   "ps": "ðə stˈudᵊnts lˈʌv hɪz klˈæs ˌɔn mˈʌndˌAz ænd wˈɛnzdˌAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "“We love listening to his stories in class.",
+   "key": "03f834f9",
+   "text": "“We love listening to his stories in class.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/03f834f9.opus",
+   "ps": "“ wˌi lˈʌv lˈɪsənɪŋ tə hɪz stˈɔɹiz ɪn klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I think he knows everything.",
+   "key": "d724fe72",
+   "text": "I think he knows everything.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/d724fe72.opus",
+   "ps": "ˌI θˈɪŋk hi nˈOz ˈɛvəɹiθˌɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It's relaxing for me to have his class.",
+   "key": "f897e340",
+   "text": "It's relaxing for me to have his class.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/f897e340.opus",
+   "ps": "ˌɪts ɹəlˈæksɪŋ fɔɹ mˌi tə hæv hɪz klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I want to be a teacher like him,” says one boy.",
+   "key": "2c99dbf0",
+   "text": "I want to be a teacher like him,” says one boy.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/2c99dbf0.opus",
+   "ps": "ˌI wˈɑnt tə bi ɐ tˈiʧəɹ lˈIk hˌɪm , ” sˈɛz wˈʌn bˈY ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My class is like a warm big family, and I feel love here every day.",
+   "key": "5a932883",
+   "text": "My class is like a warm big family, and I feel love here every day.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/5a932883.opus",
+   "ps": "mˌI klˈæs ɪz lˈIk ɐ wˈɔɹm bˈɪɡ fˈæmᵊli , ænd ˌI fˈil lˈʌv hˈɪɹ ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Our teachers are very kind. They always make classes fun and help us with our study.",
+   "key": "0c27c3eb",
+   "text": "Our teachers are very kind. They always make classes fun and help us with our study.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/0c27c3eb.opus",
+   "ps": "ˌWəɹ tˈiʧəɹz ɑɹ vˈɛɹi kˈInd . ðˌA ˈɔlwˌAz mˌAk klˈæsᵻz fˈʌn ænd hˈɛlp ˌʌs wɪð ˌWəɹ stˈʌdi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My classmates are friendly, too. When I have difficult math problems, they are happy to help me.",
+   "key": "aeef6e29",
+   "text": "My classmates are friendly, too. When I have difficult math problems, they are happy to help me.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/aeef6e29.opus",
+   "ps": "mˌI klˈæsmˌAts ɑɹ fɹˈɛndli , tˈu . wˌɛn ˌI hæv dˈɪfəkəlt mˈæθ pɹˈɑbləmz , ðA ɑɹ hˈæpi tə hˈɛlp mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We also play sports and have interesting activities together.",
+   "key": "b6a106e1",
+   "text": "We also play sports and have interesting activities together.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/b6a106e1.opus",
+   "ps": "wˌi ˈɔlsO plˈA spˈɔɹts ænd hæv ˈɪntɹəstɪŋ æktˈɪvəTiz təɡˈɛðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Everyone in my class helps each other. I love my class very much!",
+   "key": "f36776db",
+   "text": "Everyone in my class helps each other. I love my class very much!",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/f36776db.opus",
+   "ps": "ˈɛvɹiwən ɪn mI klˈæs hˈɛlps ˈiʧ ˈʌðəɹ . ˌI lˈʌv mI klˈæs vˈɛɹi mˈʌʧ !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "boxes",
+   "key": "514c98f2",
+   "text": "boxes.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/514c98f2.opus",
+   "ps": "bˈɑksᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "tomatoes",
+   "key": "df8cfff3",
+   "text": "tomatoes.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/df8cfff3.opus",
+   "ps": "təmˈATOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "classmate",
+   "key": "0edc8ae2",
+   "text": "classmate.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/0edc8ae2.opus",
+   "ps": "klˈæsmˌAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "twenty",
+   "key": "00500da8",
+   "text": "twenty.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/00500da8.opus",
+   "ps": "twˈɛnti ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "boring",
+   "key": "b2a0fab4",
+   "text": "boring.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/b2a0fab4.opus",
+   "ps": "bˈɔɹɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tom thinks it's fun to play computer games.",
+   "key": "3b2e6bdf",
+   "text": "Tom thinks it's fun to play computer games.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/3b2e6bdf.opus",
+   "ps": "tˈɑm θˈɪŋks ɪts fˈʌn tə plˈA kəmpjˈuTəɹ ɡˈAmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tom and John don't have computers.",
+   "key": "e0d38207",
+   "text": "Tom and John don't have computers.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/e0d38207.opus",
+   "ps": "tˈɑm ænd ʤˈɑn dˈOnt hæv kəmpjˈuTəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "John thinks it's difficult for him to play volleyball.",
+   "key": "44805504",
+   "text": "John thinks it's difficult for him to play volleyball.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/44805504.opus",
+   "ps": "ʤˈɑn θˈɪŋks ɪts dˈɪfəkəlt fɔɹ hˌɪm tə plˈA vˈɑlibˌɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "hard",
+   "key": "e4c35bdc",
+   "text": "hard.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/e4c35bdc.opus",
+   "ps": "hˈɑɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "John likes to play ping-pong.",
+   "key": "e700c76a",
+   "text": "John likes to play ping-pong.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/e700c76a.opus",
+   "ps": "ʤˈɑn lˈIks tə plˈA pˈɪŋpˌɔŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jim is John's brother.",
+   "key": "fa57cc58",
+   "text": "Jim is John's brother.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/fa57cc58.opus",
+   "ps": "ʤˈɪm ɪz ʤˈɑnz bɹˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This is a student bus card.",
+   "key": "2ee8bca1",
+   "text": "This is a student bus card.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/2ee8bca1.opus",
+   "ps": "ðˌɪs ɪz ɐ stˈudᵊnt bˈʌs kˈɑɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Lilian can use the card from the first day of April, 2024 to June 30th, 2024.",
+   "key": "cb92ea66",
+   "text": "Lilian can use the card from the first day of April, 2024 to June 30th, 2024.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/cb92ea66.opus",
+   "ps": "lˈɪliən kæn jˈuz ðə kˈɑɹd fɹʌm ðə fˈɜɹst dˈA ʌv ˈApɹəl , twˈɛnti twˈɛnti fˈɔɹ tə ʤˈun θˈɜɹTiəθ , twˈɛnti twˈɛnti fˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The price of the card is £20.",
+   "key": "444ce51e",
+   "text": "The price of the card is £20.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/444ce51e.opus",
+   "ps": "ðə pɹˈIs ʌv ðə kˈɑɹd ɪz  twˈɛnti pˈWndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Lilian's card number is 293083.",
+   "key": "974c8312",
+   "text": "Lilian's card number is 293083.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/974c8312.opus",
+   "ps": "lˈɪliənz kˈɑɹd nˈʌmbəɹ ɪz tˈu hˈʌndɹəd nˈInti θɹˈi θˈWzᵊnd ˈATi θɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Lilian comes from the UK.",
+   "key": "225035d4",
+   "text": "Lilian comes from the UK.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/225035d4.opus",
+   "ps": "lˈɪliən kˈʌmz fɹʌm ðə jˌukˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He gives the students two classes every week.",
+   "key": "975f9442",
+   "text": "He gives the students two classes every week.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/975f9442.opus",
+   "ps": "hˌi ɡˈɪvz ðə stˈudᵊnts tˈu klˈæsᵻz ˈɛvəɹi wˈik ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They want to have P.E. every day.",
+   "key": "ba9deb38",
+   "text": "They want to have P.E. every day.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/ba9deb38.opus",
+   "ps": "ðˌA wˈɑnt tə hæv pˌi ˈi ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Maria wants all her students to learn English well.",
+   "key": "b2a1c6e7",
+   "text": "Maria wants all her students to learn English well.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/b2a1c6e7.opus",
+   "ps": "məɹˈiə wˈɑnts ˈɔl hɜɹ stˈudᵊnts tə lˈɜɹn ˈɪŋɡlɪʃ wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "English is a useful subject.",
+   "key": "401ebd3a",
+   "text": "English is a useful subject.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/401ebd3a.opus",
+   "ps": "ˈɪŋɡlɪʃ ɪz ɐ jˈusfᵊl sˈʌbʤɛkt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The fourth class every morning is English.",
+   "key": "4f89f971",
+   "text": "The fourth class every morning is English.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/4f89f971.opus",
+   "ps": "ðə fˈɔɹθ klˈæs ˈɛvəɹi mˈɔɹnɪŋ ɪz ˈɪŋɡlɪʃ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He goes to a new place every holiday.",
+   "key": "1ae0f06e",
+   "text": "He goes to a new place every holiday.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/1ae0f06e.opus",
+   "ps": "hˌi ɡˈOz tə ɐ nˈu plˈAs ˈɛvəɹi hˈɑlədˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We love listening to his stories in class.",
+   "key": "7c1822d9",
+   "text": "We love listening to his stories in class.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/7c1822d9.opus",
+   "ps": "wˌi lˈʌv lˈɪsənɪŋ tə hɪz stˈɔɹiz ɪn klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I want to be a teacher like him.",
+   "key": "1e4b4e88",
+   "text": "I want to be a teacher like him.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/1e4b4e88.opus",
+   "ps": "ˌI wˈɑnt tə bi ɐ tˈiʧəɹ lˈIk hˌɪm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "How much is the hat?",
+   "key": "ed737c4d",
+   "text": "How much is the hat?",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/ed737c4d.opus",
+   "ps": "hˌW mˈʌʧ ɪz ðə hˈæt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "How much is this hat?",
+   "key": "d0e47324",
+   "text": "How much is this hat?",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/d0e47324.opus",
+   "ps": "hˌW mˈʌʧ ɪz ðɪs hˈæt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What's the price of the hat?",
+   "key": "ce3e5b27",
+   "text": "What's the price of the hat?",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/ce3e5b27.opus",
+   "ps": "wˌʌts ðə pɹˈIs ʌv ðə hˈæt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Where are my keys?",
+   "key": "0b7ffe01",
+   "text": "Where are my keys?",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/0b7ffe01.opus",
+   "ps": "wˌɛɹ ɑɹ mI kˈiz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Where are the keys?",
+   "key": "72b40c00",
+   "text": "Where are the keys?",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/72b40c00.opus",
+   "ps": "wˌɛɹ ɑɹ ðə kˈiz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Are they in your bag?",
+   "key": "a12e79d6",
+   "text": "Are they in your bag?",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/a12e79d6.opus",
+   "ps": "ˌɑɹ ðA ɪn jʊɹ bˈæɡ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Are they in the bag?",
+   "key": "84e23d96",
+   "text": "Are they in the bag?",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/84e23d96.opus",
+   "ps": "ˌɑɹ ðA ɪn ðə bˈæɡ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Are they in your schoolbag?",
+   "key": "7093da42",
+   "text": "Are they in your schoolbag?",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/7093da42.opus",
+   "ps": "ˌɑɹ ðA ɪn jʊɹ skˈulbæɡ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I like ice-cream very much.",
+   "key": "6b6401e4",
+   "text": "I like ice-cream very much.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/6b6401e4.opus",
+   "ps": "ˌI lˈIk ˌIskɹˈim vˈɛɹi mˈʌʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I like ice cream very much.",
+   "key": "cc18397f",
+   "text": "I like ice cream very much.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/cc18397f.opus",
+   "ps": "ˌI lˈIk ˈIs kɹˈim vˈɛɹi mˈʌʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But I like ice-cream very much.",
+   "key": "d7bbf85b",
+   "text": "But I like ice-cream very much.",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/d7bbf85b.opus",
+   "ps": "bˌʌt ˌI lˈIk ˌIskɹˈim vˈɛɹi mˈʌʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Do you like hamburgers?",
+   "key": "131a086f",
+   "text": "Do you like hamburgers?",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/131a086f.opus",
+   "ps": "dˈu ju lˈIk hˈæmbˌɜɹɡəɹz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Do you like burgers?",
+   "key": "f1a8a901",
+   "text": "Do you like burgers?",
+   "file": "audio/s/jn-7-eng-a-shizhong-fin-2024/f1a8a901.opus",
+   "ps": "dˈu ju lˈIk bˈɜɹɡəɹz ?"
+  }
+ ]
+}
