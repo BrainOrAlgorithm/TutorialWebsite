@@ -1,0 +1,3491 @@
+{
+ "id": "jn-12-eng-a-shiyan-3zhen-2026",
+ "unknown": [
+  "Akilah=əkˈɪlə",
+  "Alselwi=ˈælsɛlwi",
+  "Geno-Immune=ʤˈinOɪmjˈun",
+  "Jaiden=ʤˈAdən",
+  "Ock=ˈɑk",
+  "TikTok=tˈɪk tˈɑk",
+  "Zack's=zˈæks",
+  "Zamier=zˈAmiəɹ",
+  "microdroplet=mˈIkɹOdɹˌɑplɪt",
+  "satri-cel=sˈætɹisˈɛl"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "add up",
+   "pos": "phr.",
+   "key": "add-up",
+   "text": "add up.",
+   "ps": "ˈæd ˌʌp .",
+   "file": "audio/w/add-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "due date",
+   "pos": "n.",
+   "key": "due-date",
+   "text": "due date.",
+   "ps": "dˈu dˈAt .",
+   "file": "audio/w/due-date.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rearrange",
+   "pos": "v.",
+   "key": "rearrange",
+   "text": "rearrange.",
+   "ps": "ɹˌiəɹˈAnʤ .",
+   "file": "audio/w/rearrange.opus"
+  },
+  {
+   "kind": "w",
+   "w": "proper crossing",
+   "pos": "n.",
+   "key": "proper-crossing",
+   "text": "proper crossing.",
+   "ps": "pɹˈɑpəɹ kɹˈɔsɪŋ .",
+   "file": "audio/w/proper-crossing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "full-day pass",
+   "pos": "n.",
+   "key": "full-day-pass~cd0277b0",
+   "text": "full-day pass.",
+   "ps": "fˌʊldˈA pˈæs .",
+   "file": "audio/w/full-day-pass~cd0277b0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "devotion",
+   "pos": "n.",
+   "key": "devotion",
+   "text": "devotion.",
+   "ps": "dəvˈOʃən .",
+   "file": "audio/w/devotion.opus"
+  },
+  {
+   "kind": "w",
+   "w": "urgent",
+   "pos": "adj.",
+   "key": "urgent",
+   "text": "urgent.",
+   "ps": "ˈɜɹʤənt .",
+   "file": "audio/w/urgent.opus"
+  },
+  {
+   "kind": "w",
+   "w": "step in",
+   "pos": "phr.",
+   "key": "step-in",
+   "text": "step in.",
+   "ps": "stˈɛp ˈɪn .",
+   "file": "audio/w/step-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get one's head around",
+   "pos": "phr.",
+   "key": "get-one-s-head-around~9c73c566",
+   "text": "get one's head around.",
+   "ps": "ɡɛt wˈʌnz hˈɛd əɹˈWnd .",
+   "file": "audio/w/get-one-s-head-around~9c73c566.opus"
+  },
+  {
+   "kind": "w",
+   "w": "leftovers",
+   "pos": "n.",
+   "key": "leftovers",
+   "text": "leftovers.",
+   "ps": "lˈɛftˌOvəɹz .",
+   "file": "audio/w/leftovers.opus"
+  },
+  {
+   "kind": "w",
+   "w": "innovative",
+   "pos": "adj.",
+   "key": "innovative",
+   "text": "innovative.",
+   "ps": "ˈɪnəvˌATɪv .",
+   "file": "audio/w/innovative.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hit the market",
+   "pos": "phr.",
+   "key": "hit-the-market",
+   "text": "hit the market.",
+   "ps": "hˈɪt ðə mˈɑɹkət .",
+   "file": "audio/w/hit-the-market.opus"
+  },
+  {
+   "kind": "w",
+   "w": "at first sight",
+   "pos": "phr.",
+   "key": "at-first-sight",
+   "text": "at first sight.",
+   "ps": "æt fˈɜɹst sˈIt .",
+   "file": "audio/w/at-first-sight.opus"
+  },
+  {
+   "kind": "w",
+   "w": "upcoming",
+   "pos": "adj.",
+   "key": "upcoming",
+   "text": "upcoming.",
+   "ps": "ˌʌpkˈʌmɪŋ .",
+   "file": "audio/w/upcoming.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wildlife",
+   "pos": "n.",
+   "key": "wildlife",
+   "text": "wildlife.",
+   "ps": "wˈIldlˌIf .",
+   "file": "audio/w/wildlife.opus"
+  },
+  {
+   "kind": "w",
+   "w": "competition",
+   "pos": "n.",
+   "key": "competition",
+   "text": "competition.",
+   "ps": "kˌɑmpətˈɪʃən .",
+   "file": "audio/w/competition.opus"
+  },
+  {
+   "kind": "w",
+   "w": "entrant",
+   "pos": "n.",
+   "key": "entrant",
+   "text": "entrant.",
+   "ps": "ˈɛntɹənt .",
+   "file": "audio/w/entrant.opus"
+  },
+  {
+   "kind": "w",
+   "w": "inspire",
+   "pos": "v.",
+   "key": "inspire",
+   "text": "inspire.",
+   "ps": "ɪnspˈIəɹ .",
+   "file": "audio/w/inspire.opus"
+  },
+  {
+   "kind": "w",
+   "w": "display",
+   "pos": "v.",
+   "key": "display",
+   "text": "display.",
+   "ps": "dəsplˈA .",
+   "file": "audio/w/display.opus"
+  },
+  {
+   "kind": "w",
+   "w": "coverage",
+   "pos": "n.",
+   "key": "coverage",
+   "text": "coverage.",
+   "ps": "kˈʌvəɹɪʤ .",
+   "file": "audio/w/coverage.opus"
+  },
+  {
+   "kind": "w",
+   "w": "amateur",
+   "pos": "adj./n.",
+   "key": "amateur",
+   "text": "amateur.",
+   "ps": "ˈæməTəɹ .",
+   "file": "audio/w/amateur.opus"
+  },
+  {
+   "kind": "w",
+   "w": "equipment",
+   "pos": "n.",
+   "key": "equipment",
+   "text": "equipment.",
+   "ps": "əkwˈɪpmənt .",
+   "file": "audio/w/equipment.opus"
+  },
+  {
+   "kind": "w",
+   "w": "category",
+   "pos": "n.",
+   "key": "category",
+   "text": "category.",
+   "ps": "kˈæTəɡˌɔɹi .",
+   "file": "audio/w/category.opus"
+  },
+  {
+   "kind": "w",
+   "w": "submit",
+   "pos": "v.",
+   "key": "submit",
+   "text": "submit.",
+   "ps": "səbmˈɪt .",
+   "file": "audio/w/submit.opus"
+  },
+  {
+   "kind": "w",
+   "w": "participant",
+   "pos": "n.",
+   "key": "participant",
+   "text": "participant.",
+   "ps": "pɑɹtˈɪsəpᵊnt .",
+   "file": "audio/w/participant.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fee",
+   "pos": "n.",
+   "key": "fee",
+   "text": "fee.",
+   "ps": "fˈi .",
+   "file": "audio/w/fee.opus"
+  },
+  {
+   "kind": "w",
+   "w": "closing date",
+   "pos": "n.",
+   "key": "closing-date",
+   "text": "closing date.",
+   "ps": "klˈOzɪŋ dˈAt .",
+   "file": "audio/w/closing-date.opus"
+  },
+  {
+   "kind": "w",
+   "w": "resident",
+   "pos": "n.",
+   "key": "resident",
+   "text": "resident.",
+   "ps": "ɹˈɛzədᵊnt .",
+   "file": "audio/w/resident.opus"
+  },
+  {
+   "kind": "w",
+   "w": "original",
+   "pos": "adj.",
+   "key": "original",
+   "text": "original.",
+   "ps": "əɹˈɪʤənᵊl .",
+   "file": "audio/w/original.opus"
+  },
+  {
+   "kind": "w",
+   "w": "interference",
+   "pos": "n.",
+   "key": "interference",
+   "text": "interference.",
+   "ps": "ˌɪntəɹfˈɪɹəns .",
+   "file": "audio/w/interference.opus"
+  },
+  {
+   "kind": "w",
+   "w": "welfare",
+   "pos": "n.",
+   "key": "welfare",
+   "text": "welfare.",
+   "ps": "wˈɛlfˌɛɹ .",
+   "file": "audio/w/welfare.opus"
+  },
+  {
+   "kind": "w",
+   "w": "generate",
+   "pos": "v.",
+   "key": "generate",
+   "text": "generate.",
+   "ps": "ʤˈɛnəɹˌAt .",
+   "file": "audio/w/generate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "feature",
+   "pos": "v.",
+   "key": "feature",
+   "text": "feature.",
+   "ps": "fˈiʧəɹ .",
+   "file": "audio/w/feature.opus"
+  },
+  {
+   "kind": "w",
+   "w": "habitat",
+   "pos": "n.",
+   "key": "habitat",
+   "text": "habitat.",
+   "ps": "hˈæbətˌæt .",
+   "file": "audio/w/habitat.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ethical",
+   "pos": "adj.",
+   "key": "ethical",
+   "text": "ethical.",
+   "ps": "ˈɛθəkəl .",
+   "file": "audio/w/ethical.opus"
+  },
+  {
+   "kind": "w",
+   "w": "obligation",
+   "pos": "n.",
+   "key": "obligation",
+   "text": "obligation.",
+   "ps": "ˌɑbləɡˈAʃən .",
+   "file": "audio/w/obligation.opus"
+  },
+  {
+   "kind": "w",
+   "w": "bet",
+   "pos": "n.",
+   "key": "bet",
+   "text": "bet.",
+   "ps": "bˈɛt .",
+   "file": "audio/w/bet.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grassroots",
+   "pos": "adj.",
+   "key": "grassroots",
+   "text": "grassroots.",
+   "ps": "ɡɹˈæsɹˌuts .",
+   "file": "audio/w/grassroots.opus"
+  },
+  {
+   "kind": "w",
+   "w": "incentive",
+   "pos": "n.",
+   "key": "incentive",
+   "text": "incentive.",
+   "ps": "ɪnsˈɛntɪv .",
+   "file": "audio/w/incentive.opus"
+  },
+  {
+   "kind": "w",
+   "w": "initiative",
+   "pos": "n.",
+   "key": "initiative",
+   "text": "initiative.",
+   "ps": "ɪnˈɪʃəTɪv .",
+   "file": "audio/w/initiative.opus"
+  },
+  {
+   "kind": "w",
+   "w": "reward",
+   "pos": "v.",
+   "key": "reward",
+   "text": "reward.",
+   "ps": "ɹəwˈɔɹd .",
+   "file": "audio/w/reward.opus"
+  },
+  {
+   "kind": "w",
+   "w": "achievement",
+   "pos": "n.",
+   "key": "achievement",
+   "text": "achievement.",
+   "ps": "əʧˈivmᵊnt .",
+   "file": "audio/w/achievement.opus"
+  },
+  {
+   "kind": "w",
+   "w": "launch",
+   "pos": "v.",
+   "key": "launch",
+   "text": "launch.",
+   "ps": "lˈɔnʧ .",
+   "file": "audio/w/launch.opus"
+  },
+  {
+   "kind": "w",
+   "w": "challenge",
+   "pos": "v.",
+   "key": "challenge",
+   "text": "challenge.",
+   "ps": "ʧˈælənʤ .",
+   "file": "audio/w/challenge.opus"
+  },
+  {
+   "kind": "w",
+   "w": "average",
+   "pos": "n.",
+   "key": "average",
+   "text": "average.",
+   "ps": "ˈævəɹɪʤ .",
+   "file": "audio/w/average.opus"
+  },
+  {
+   "kind": "w",
+   "w": "honor roll",
+   "pos": "n.",
+   "key": "honor-roll",
+   "text": "honor roll.",
+   "ps": "ˈɑnəɹ ɹˈOl .",
+   "file": "audio/w/honor-roll.opus"
+  },
+  {
+   "kind": "w",
+   "w": "document",
+   "pos": "v.",
+   "key": "document",
+   "text": "document.",
+   "ps": "dˈɑkjəmənt .",
+   "file": "audio/w/document.opus"
+  },
+  {
+   "kind": "w",
+   "w": "view",
+   "pos": "n.",
+   "key": "view",
+   "text": "view.",
+   "ps": "vjˈu .",
+   "file": "audio/w/view.opus"
+  },
+  {
+   "kind": "w",
+   "w": "parental",
+   "pos": "adj.",
+   "key": "parental",
+   "text": "parental.",
+   "ps": "pəɹˈɛntᵊl .",
+   "file": "audio/w/parental.opus"
+  },
+  {
+   "kind": "w",
+   "w": "permission",
+   "pos": "n.",
+   "key": "permission",
+   "text": "permission.",
+   "ps": "pəɹmˈɪʃən .",
+   "file": "audio/w/permission.opus"
+  },
+  {
+   "kind": "w",
+   "w": "goodie",
+   "pos": "n.",
+   "key": "goodie",
+   "text": "goodie.",
+   "ps": "ɡˈʊdi .",
+   "file": "audio/w/goodie.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grader",
+   "pos": "n.",
+   "key": "grader",
+   "text": "grader.",
+   "ps": "ɡɹˈAdəɹ .",
+   "file": "audio/w/grader.opus"
+  },
+  {
+   "kind": "w",
+   "w": "operate",
+   "pos": "v.",
+   "key": "operate",
+   "text": "operate.",
+   "ps": "ˈɑpəɹˌAt .",
+   "file": "audio/w/operate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "credit sb. with",
+   "pos": "phr.",
+   "key": "credit-sb-with~c6a53473",
+   "text": "credit somebody with.",
+   "ps": "kɹˈɛdət sˈʌmbədi wɪð .",
+   "file": "audio/w/credit-sb-with~c6a53473.opus"
+  },
+  {
+   "kind": "w",
+   "w": "overcome",
+   "pos": "v.",
+   "key": "overcome",
+   "text": "overcome.",
+   "ps": "ˌOvəɹkˈʌm .",
+   "file": "audio/w/overcome.opus"
+  },
+  {
+   "kind": "w",
+   "w": "inform",
+   "pos": "v.",
+   "key": "inform",
+   "text": "inform.",
+   "ps": "ɪnfˈɔɹm .",
+   "file": "audio/w/inform.opus"
+  },
+  {
+   "kind": "w",
+   "w": "commitment",
+   "pos": "n.",
+   "key": "commitment",
+   "text": "commitment.",
+   "ps": "kəmˈɪtmᵊnt .",
+   "file": "audio/w/commitment.opus"
+  },
+  {
+   "kind": "w",
+   "w": "perseverance",
+   "pos": "n.",
+   "key": "perseverance",
+   "text": "perseverance.",
+   "ps": "pˌɜɹsəvˈɪɹəns .",
+   "file": "audio/w/perseverance.opus"
+  },
+  {
+   "kind": "w",
+   "w": "reinforcement",
+   "pos": "n.",
+   "key": "reinforcement",
+   "text": "reinforcement.",
+   "ps": "ɹˌiənfˈɔɹsmᵊnt .",
+   "file": "audio/w/reinforcement.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fund",
+   "pos": "v.",
+   "key": "fund",
+   "text": "fund.",
+   "ps": "fˈʌnd .",
+   "file": "audio/w/fund.opus"
+  },
+  {
+   "kind": "w",
+   "w": "out of one's own pocket",
+   "pos": "phr.",
+   "key": "out-of-one-s-own-pocket~522a1e1c",
+   "text": "out of one's own pocket.",
+   "ps": "ˈWt ʌv wˈʌnz ˈOn pˈɑkət .",
+   "file": "audio/w/out-of-one-s-own-pocket~522a1e1c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "merchandise",
+   "pos": "n.",
+   "key": "merchandise",
+   "text": "merchandise.",
+   "ps": "mˈɜɹʧəndˌIs .",
+   "file": "audio/w/merchandise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "campaign",
+   "pos": "n.",
+   "key": "campaign",
+   "text": "campaign.",
+   "ps": "kæmpˈAn .",
+   "file": "audio/w/campaign.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sustain",
+   "pos": "v.",
+   "key": "sustain",
+   "text": "sustain.",
+   "ps": "səstˈAn .",
+   "file": "audio/w/sustain.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ambition",
+   "pos": "n.",
+   "key": "ambition",
+   "text": "ambition.",
+   "ps": "æmbˈɪʃən .",
+   "file": "audio/w/ambition.opus"
+  },
+  {
+   "kind": "w",
+   "w": "nationwide",
+   "pos": "adv./adj.",
+   "key": "nationwide",
+   "text": "nationwide.",
+   "ps": "nˌAʃənwˈId .",
+   "file": "audio/w/nationwide.opus"
+  },
+  {
+   "kind": "w",
+   "w": "lasting",
+   "pos": "adj.",
+   "key": "lasting",
+   "text": "lasting.",
+   "ps": "lˈæstɪŋ .",
+   "file": "audio/w/lasting.opus"
+  },
+  {
+   "kind": "w",
+   "w": "potential",
+   "pos": "n.",
+   "key": "potential",
+   "text": "potential.",
+   "ps": "pətˈɛnʧᵊl .",
+   "file": "audio/w/potential.opus"
+  },
+  {
+   "kind": "w",
+   "w": "trial-and-error",
+   "pos": "n.",
+   "key": "trial-and-error~ced9f8a4",
+   "text": "trial-and-error.",
+   "ps": "tɹˈIᵊlændˈɛɹəɹ .",
+   "file": "audio/w/trial-and-error~ced9f8a4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "molecule",
+   "pos": "n.",
+   "key": "molecule",
+   "text": "molecule.",
+   "ps": "mˈɑləkjˌul .",
+   "file": "audio/w/molecule.opus"
+  },
+  {
+   "kind": "w",
+   "w": "synthesis",
+   "pos": "n.",
+   "key": "synthesis",
+   "text": "synthesis.",
+   "ps": "sˈɪnθəsɪs .",
+   "file": "audio/w/synthesis.opus"
+  },
+  {
+   "kind": "w",
+   "w": "laborious",
+   "pos": "adj.",
+   "key": "laborious",
+   "text": "laborious.",
+   "ps": "ləbˈɔɹiəs .",
+   "file": "audio/w/laborious.opus"
+  },
+  {
+   "kind": "w",
+   "w": "high-throughput",
+   "pos": "adj.",
+   "key": "high-throughput~d52fecaa",
+   "text": "high-throughput.",
+   "ps": "hˌIθɹˈupˌʊt .",
+   "file": "audio/w/high-throughput~d52fecaa.opus"
+  },
+  {
+   "kind": "w",
+   "w": "closed loop",
+   "pos": "n.",
+   "key": "closed-loop",
+   "text": "closed loop.",
+   "ps": "klˈOzd lˈup .",
+   "file": "audio/w/closed-loop.opus"
+  },
+  {
+   "kind": "w",
+   "w": "autonomous",
+   "pos": "adj.",
+   "key": "autonomous",
+   "text": "autonomous.",
+   "ps": "ɔtˈɑnəməs .",
+   "file": "audio/w/autonomous.opus"
+  },
+  {
+   "kind": "w",
+   "w": "interpret",
+   "pos": "v.",
+   "key": "interpret",
+   "text": "interpret.",
+   "ps": "ɪntˈɜɹpɹət .",
+   "file": "audio/w/interpret.opus"
+  },
+  {
+   "kind": "w",
+   "w": "intervention",
+   "pos": "n.",
+   "key": "intervention",
+   "text": "intervention.",
+   "ps": "ˌɪntəɹvˈɛnʧᵊn .",
+   "file": "audio/w/intervention.opus"
+  },
+  {
+   "kind": "w",
+   "w": "striking",
+   "pos": "adj.",
+   "key": "striking",
+   "text": "striking.",
+   "ps": "stɹˈIkɪŋ .",
+   "file": "audio/w/striking.opus"
+  },
+  {
+   "kind": "w",
+   "w": "variable",
+   "pos": "n.",
+   "key": "variable",
+   "text": "variable.",
+   "ps": "vˈɛɹiəbᵊl .",
+   "file": "audio/w/variable.opus"
+  },
+  {
+   "kind": "w",
+   "w": "intuition",
+   "pos": "n.",
+   "key": "intuition",
+   "text": "intuition.",
+   "ps": "ˌɪntuˈɪʃən .",
+   "file": "audio/w/intuition.opus"
+  },
+  {
+   "kind": "w",
+   "w": "by contrast",
+   "pos": "phr.",
+   "key": "by-contrast",
+   "text": "by contrast.",
+   "ps": "bI kˈɑntɹˌæst .",
+   "file": "audio/w/by-contrast.opus"
+  },
+  {
+   "kind": "w",
+   "w": "flow reactor",
+   "pos": "n.",
+   "key": "flow-reactor",
+   "text": "flow reactor.",
+   "ps": "flˈO ɹiˈæktəɹ .",
+   "file": "audio/w/flow-reactor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "consume",
+   "pos": "v.",
+   "key": "consume",
+   "text": "consume.",
+   "ps": "kənsˈum .",
+   "file": "audio/w/consume.opus"
+  },
+  {
+   "kind": "w",
+   "w": "optimize",
+   "pos": "v.",
+   "key": "optimize",
+   "text": "optimize.",
+   "ps": "ˈɑptəmˌIz .",
+   "file": "audio/w/optimize.opus"
+  },
+  {
+   "kind": "w",
+   "w": "nanoparticle",
+   "pos": "n.",
+   "key": "nanoparticle",
+   "text": "nanoparticle.",
+   "ps": "nˈænOpˌɑɹTəkᵊl .",
+   "file": "audio/w/nanoparticle.opus"
+  },
+  {
+   "kind": "w",
+   "w": "automated",
+   "pos": "adj.",
+   "key": "automated",
+   "text": "automated.",
+   "ps": "ˈɔTəmˌATᵻd .",
+   "file": "audio/w/automated.opus"
+  },
+  {
+   "kind": "w",
+   "w": "span",
+   "pos": "v.",
+   "key": "span",
+   "text": "span.",
+   "ps": "spˈæn .",
+   "file": "audio/w/span.opus"
+  },
+  {
+   "kind": "w",
+   "w": "outperform",
+   "pos": "v.",
+   "key": "outperform",
+   "text": "outperform.",
+   "ps": "ˌWtpəɹfˈɔɹm .",
+   "file": "audio/w/outperform.opus"
+  },
+  {
+   "kind": "w",
+   "w": "expose",
+   "pos": "v.",
+   "key": "expose",
+   "text": "expose.",
+   "ps": "ɪkspˈOz .",
+   "file": "audio/w/expose.opus"
+  },
+  {
+   "kind": "w",
+   "w": "bottleneck",
+   "pos": "n.",
+   "key": "bottleneck",
+   "text": "bottleneck.",
+   "ps": "bˈɑTəlnˌɛk .",
+   "file": "audio/w/bottleneck.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hypothesis",
+   "pos": "n.",
+   "key": "hypothesis",
+   "text": "hypothesis.",
+   "ps": "hIpˈɑθəsɪs .",
+   "file": "audio/w/hypothesis.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hardware",
+   "pos": "n.",
+   "key": "hardware",
+   "text": "hardware.",
+   "ps": "hˈɑɹdwˌɛɹ .",
+   "file": "audio/w/hardware.opus"
+  },
+  {
+   "kind": "w",
+   "w": "keep pace",
+   "pos": "phr.",
+   "key": "keep-pace",
+   "text": "keep pace.",
+   "ps": "kˈip pˈAs .",
+   "file": "audio/w/keep-pace.opus"
+  },
+  {
+   "kind": "w",
+   "w": "conventional",
+   "pos": "adj.",
+   "key": "conventional",
+   "text": "conventional.",
+   "ps": "kənvˈɛnʧᵊnəl .",
+   "file": "audio/w/conventional.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scale",
+   "pos": "v.",
+   "key": "scale",
+   "text": "scale.",
+   "ps": "skˈAl .",
+   "file": "audio/w/scale.opus"
+  },
+  {
+   "kind": "w",
+   "w": "integrate",
+   "pos": "v.",
+   "key": "integrate",
+   "text": "integrate.",
+   "ps": "ˈɪntəɡɹˌAt .",
+   "file": "audio/w/integrate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "autonomy",
+   "pos": "n.",
+   "key": "autonomy",
+   "text": "autonomy.",
+   "ps": "ɔtˈɑnəmi .",
+   "file": "audio/w/autonomy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rigorous",
+   "pos": "adj.",
+   "key": "rigorous",
+   "text": "rigorous.",
+   "ps": "ɹˈɪɡəɹəs .",
+   "file": "audio/w/rigorous.opus"
+  },
+  {
+   "kind": "w",
+   "w": "transparent",
+   "pos": "adj.",
+   "key": "transparent",
+   "text": "transparent.",
+   "ps": "tɹænspˈɛɹənt .",
+   "file": "audio/w/transparent.opus"
+  },
+  {
+   "kind": "w",
+   "w": "concentrate",
+   "pos": "v.",
+   "key": "concentrate",
+   "text": "concentrate.",
+   "ps": "kˈɑnsəntɹˌAt .",
+   "file": "audio/w/concentrate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "stress",
+   "pos": "v.",
+   "key": "stress",
+   "text": "stress.",
+   "ps": "stɹˈɛs .",
+   "file": "audio/w/stress.opus"
+  },
+  {
+   "kind": "w",
+   "w": "envision",
+   "pos": "v.",
+   "key": "envision",
+   "text": "envision.",
+   "ps": "ɪnvˈɪʒən .",
+   "file": "audio/w/envision.opus"
+  },
+  {
+   "kind": "w",
+   "w": "complement",
+   "pos": "v.",
+   "key": "complement_v",
+   "text": "complement.",
+   "ps": "kˈɑmpləmˌɛnt .",
+   "file": "audio/w/complement_v.opus"
+  },
+  {
+   "kind": "w",
+   "w": "capability",
+   "pos": "n.",
+   "key": "capability",
+   "text": "capability.",
+   "ps": "kˌApəbˈɪləTi .",
+   "file": "audio/w/capability.opus"
+  },
+  {
+   "kind": "w",
+   "w": "objective",
+   "pos": "n.",
+   "key": "objective",
+   "text": "objective.",
+   "ps": "əbʤˈɛktɪv .",
+   "file": "audio/w/objective.opus"
+  },
+  {
+   "kind": "w",
+   "w": "repetitive",
+   "pos": "adj.",
+   "key": "repetitive",
+   "text": "repetitive.",
+   "ps": "ɹəpˈɛTəTɪv .",
+   "file": "audio/w/repetitive.opus"
+  },
+  {
+   "kind": "w",
+   "w": "evolve",
+   "pos": "v.",
+   "key": "evolve",
+   "text": "evolve.",
+   "ps": "əvˈɔlv .",
+   "file": "audio/w/evolve.opus"
+  },
+  {
+   "kind": "w",
+   "w": "routine",
+   "pos": "adj.",
+   "key": "routine",
+   "text": "routine.",
+   "ps": "ɹutˈin .",
+   "file": "audio/w/routine.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dimension",
+   "pos": "n.",
+   "key": "dimension",
+   "text": "dimension.",
+   "ps": "dəmˈɛnʃən .",
+   "file": "audio/w/dimension.opus"
+  },
+  {
+   "kind": "w",
+   "w": "draw blood",
+   "pos": "phr.",
+   "key": "draw-blood",
+   "text": "draw blood.",
+   "ps": "dɹˈɔ blˈʌd .",
+   "file": "audio/w/draw-blood.opus"
+  },
+  {
+   "kind": "w",
+   "w": "second opinion",
+   "pos": "n.",
+   "key": "second-opinion",
+   "text": "second opinion.",
+   "ps": "sˈɛkənd əpˈɪnjᵊn .",
+   "file": "audio/w/second-opinion.opus"
+  },
+  {
+   "kind": "w",
+   "w": "therapy",
+   "pos": "n.",
+   "key": "therapy",
+   "text": "therapy.",
+   "ps": "θˈɛɹəpi .",
+   "file": "audio/w/therapy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "promising",
+   "pos": "adj.",
+   "key": "promising",
+   "text": "promising.",
+   "ps": "pɹˈɑməsɪŋ .",
+   "file": "audio/w/promising.opus"
+  },
+  {
+   "kind": "w",
+   "w": "approve",
+   "pos": "v.",
+   "key": "approve",
+   "text": "approve.",
+   "ps": "əpɹˈuv .",
+   "file": "audio/w/approve.opus"
+  },
+  {
+   "kind": "w",
+   "w": "administration",
+   "pos": "n.",
+   "key": "administration",
+   "text": "administration.",
+   "ps": "ədmˌɪnəstɹˈAʃən .",
+   "file": "audio/w/administration.opus"
+  },
+  {
+   "kind": "w",
+   "w": "mark",
+   "pos": "v.",
+   "key": "mark",
+   "text": "mark.",
+   "ps": "mˈɑɹk .",
+   "file": "audio/w/mark.opus"
+  },
+  {
+   "kind": "w",
+   "w": "solid tumor",
+   "pos": "n.",
+   "key": "solid-tumor",
+   "text": "solid tumor.",
+   "ps": "sˈɑləd tˈuməɹ .",
+   "file": "audio/w/solid-tumor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "involve",
+   "pos": "v.",
+   "key": "involve",
+   "text": "involve.",
+   "ps": "ɪnvˈɑlv .",
+   "file": "audio/w/involve.opus"
+  },
+  {
+   "kind": "w",
+   "w": "reprogram",
+   "pos": "v.",
+   "key": "reprogram",
+   "text": "reprogram.",
+   "ps": "ɹipɹˈOɡɹˌæm .",
+   "file": "audio/w/reprogram.opus"
+  },
+  {
+   "kind": "w",
+   "w": "reinfuse",
+   "pos": "v.",
+   "key": "reinfuse",
+   "text": "reinfuse.",
+   "ps": "ɹˌiɪnfjˈuz .",
+   "file": "audio/w/reinfuse.opus"
+  },
+  {
+   "kind": "w",
+   "w": "targeted",
+   "pos": "adj.",
+   "key": "targeted",
+   "text": "targeted.",
+   "ps": "tˈɑɹɡəTᵻd .",
+   "file": "audio/w/targeted.opus"
+  },
+  {
+   "kind": "w",
+   "w": "immune response",
+   "pos": "n.",
+   "key": "immune-response",
+   "text": "immune response.",
+   "ps": "ɪmjˈun ɹəspˈɑns .",
+   "file": "audio/w/immune-response.opus"
+  },
+  {
+   "kind": "w",
+   "w": "landmark",
+   "pos": "adj.",
+   "key": "landmark",
+   "text": "landmark.",
+   "ps": "lˈændmˌɑɹk .",
+   "file": "audio/w/landmark.opus"
+  },
+  {
+   "kind": "w",
+   "w": "leap",
+   "pos": "n.",
+   "key": "leap",
+   "text": "leap.",
+   "ps": "lˈip .",
+   "file": "audio/w/leap.opus"
+  },
+  {
+   "kind": "w",
+   "w": "emerge out of thin air",
+   "pos": "phr.",
+   "key": "emerge-out-of-thin-air",
+   "text": "emerge out of thin air.",
+   "ps": "əmˈɜɹʤ ˈWt ʌv θˈɪn ˈɛɹ .",
+   "file": "audio/w/emerge-out-of-thin-air.opus"
+  },
+  {
+   "kind": "w",
+   "w": "commercial",
+   "pos": "adj.",
+   "key": "commercial",
+   "text": "commercial.",
+   "ps": "kəmˈɜɹʃəl .",
+   "file": "audio/w/commercial.opus"
+  },
+  {
+   "kind": "w",
+   "w": "domestically",
+   "pos": "adv.",
+   "key": "domestically",
+   "text": "domestically.",
+   "ps": "dəmˈɛstəkᵊli .",
+   "file": "audio/w/domestically.opus"
+  },
+  {
+   "kind": "w",
+   "w": "keep pace with",
+   "pos": "phr.",
+   "key": "keep-pace-with",
+   "text": "keep pace with.",
+   "ps": "kˈip pˈAs wɪð .",
+   "file": "audio/w/keep-pace-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "institution",
+   "pos": "n.",
+   "key": "institution",
+   "text": "institution.",
+   "ps": "ˌɪnstətˈuʃən .",
+   "file": "audio/w/institution.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ongoing",
+   "pos": "adj.",
+   "key": "ongoing",
+   "text": "ongoing.",
+   "ps": "ˈɔnɡˌOɪŋ .",
+   "file": "audio/w/ongoing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "patient pool",
+   "pos": "n.",
+   "key": "patient-pool",
+   "text": "patient pool.",
+   "ps": "pˈAʃənt pˈul .",
+   "file": "audio/w/patient-pool.opus"
+  },
+  {
+   "kind": "w",
+   "w": "trial period",
+   "pos": "n.",
+   "key": "trial-period",
+   "text": "trial period.",
+   "ps": "tɹˈIᵊl pˈɪɹiəd .",
+   "file": "audio/w/trial-period.opus"
+  },
+  {
+   "kind": "w",
+   "w": "insurance coverage",
+   "pos": "n.",
+   "key": "insurance-coverage",
+   "text": "insurance coverage.",
+   "ps": "ɪnʃˈʊɹəns kˈʌvəɹɪʤ .",
+   "file": "audio/w/insurance-coverage.opus"
+  },
+  {
+   "kind": "w",
+   "w": "testing ground",
+   "pos": "n.",
+   "key": "testing-ground",
+   "text": "testing ground.",
+   "ps": "tˈɛstɪŋ ɡɹˈWnd .",
+   "file": "audio/w/testing-ground.opus"
+  },
+  {
+   "kind": "w",
+   "w": "forecast",
+   "pos": "n./v.",
+   "key": "forecast",
+   "text": "forecast.",
+   "ps": "fˈɔɹkˌæst .",
+   "file": "audio/w/forecast.opus"
+  },
+  {
+   "kind": "w",
+   "w": "estimate",
+   "pos": "v.",
+   "key": "estimate_v",
+   "text": "estimate.",
+   "ps": "ˈɛstəmˌAt .",
+   "file": "audio/w/estimate_v.opus"
+  },
+  {
+   "kind": "w",
+   "w": "accessible",
+   "pos": "adj.",
+   "key": "accessible",
+   "text": "accessible.",
+   "ps": "əksˈɛsəbᵊl .",
+   "file": "audio/w/accessible.opus"
+  },
+  {
+   "kind": "w",
+   "w": "regulator",
+   "pos": "n.",
+   "key": "regulator",
+   "text": "regulator.",
+   "ps": "ɹˈɛɡjəlˌATəɹ .",
+   "file": "audio/w/regulator.opus"
+  },
+  {
+   "kind": "w",
+   "w": "classification",
+   "pos": "n.",
+   "key": "classification",
+   "text": "classification.",
+   "ps": "klˌæsəfəkˈAʃən .",
+   "file": "audio/w/classification.opus"
+  },
+  {
+   "kind": "w",
+   "w": "troublesome",
+   "pos": "adj.",
+   "key": "troublesome",
+   "text": "troublesome.",
+   "ps": "tɹˈʌbᵊlsəm .",
+   "file": "audio/w/troublesome.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dose",
+   "pos": "n.",
+   "key": "dose",
+   "text": "dose.",
+   "ps": "dˈOs .",
+   "file": "audio/w/dose.opus"
+  },
+  {
+   "kind": "w",
+   "w": "out of reach",
+   "pos": "phr.",
+   "key": "out-of-reach",
+   "text": "out of reach.",
+   "ps": "ˈWt ʌv ɹˈiʧ .",
+   "file": "audio/w/out-of-reach.opus"
+  },
+  {
+   "kind": "w",
+   "w": "remain to be seen",
+   "pos": "phr.",
+   "key": "remain-to-be-seen",
+   "text": "remain to be seen.",
+   "ps": "ɹəmˈAn tə bi sˈin .",
+   "file": "audio/w/remain-to-be-seen.opus"
+  },
+  {
+   "kind": "w",
+   "w": "instinct",
+   "pos": "n.",
+   "key": "instinct",
+   "text": "instinct.",
+   "ps": "ˈɪnstɪŋkt .",
+   "file": "audio/w/instinct.opus"
+  },
+  {
+   "kind": "w",
+   "w": "overthink",
+   "pos": "v.",
+   "key": "overthink",
+   "text": "overthink.",
+   "ps": "ˌOvəɹθˈɪŋk .",
+   "file": "audio/w/overthink.opus"
+  },
+  {
+   "kind": "w",
+   "w": "intense",
+   "pos": "adj.",
+   "key": "intense",
+   "text": "intense.",
+   "ps": "ɪntˈɛns .",
+   "file": "audio/w/intense.opus"
+  },
+  {
+   "kind": "w",
+   "w": "strengthen",
+   "pos": "v.",
+   "key": "strengthen",
+   "text": "strengthen.",
+   "ps": "stɹˈɛŋθᵊn .",
+   "file": "audio/w/strengthen.opus"
+  },
+  {
+   "kind": "w",
+   "w": "psychological distancing",
+   "pos": "n.",
+   "key": "psychological-distancing",
+   "text": "psychological distancing.",
+   "ps": "sˌIkəlˈɑʤəkᵊl dˈɪstənsɪŋ .",
+   "file": "audio/w/psychological-distancing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "step back",
+   "pos": "phr.",
+   "key": "step-back",
+   "text": "step back.",
+   "ps": "stˈɛp bˈæk .",
+   "file": "audio/w/step-back.opus"
+  },
+  {
+   "kind": "w",
+   "w": "swallow",
+   "pos": "v.",
+   "key": "swallow",
+   "text": "swallow.",
+   "ps": "swˈɑlO .",
+   "file": "audio/w/swallow.opus"
+  },
+  {
+   "kind": "w",
+   "w": "address",
+   "pos": "v.",
+   "key": "address",
+   "text": "address.",
+   "ps": "ədɹˈɛs .",
+   "file": "audio/w/address.opus"
+  },
+  {
+   "kind": "w",
+   "w": "mental space",
+   "pos": "n.",
+   "key": "mental-space",
+   "text": "mental space.",
+   "ps": "mˈɛntᵊl spˈAs .",
+   "file": "audio/w/mental-space.opus"
+  },
+  {
+   "kind": "w",
+   "w": "stressed",
+   "pos": "adj.",
+   "key": "stressed",
+   "text": "stressed.",
+   "ps": "stɹˈɛst .",
+   "file": "audio/w/stressed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "project",
+   "pos": "v.",
+   "key": "project_v",
+   "text": "project.",
+   "ps": "pɹəʤˈɛkt .",
+   "file": "audio/w/project_v.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fade",
+   "pos": "v.",
+   "key": "fade",
+   "text": "fade.",
+   "ps": "fˈAd .",
+   "file": "audio/w/fade.opus"
+  },
+  {
+   "kind": "w",
+   "w": "perspective",
+   "pos": "n.",
+   "key": "perspective",
+   "text": "perspective.",
+   "ps": "pəɹspˈɛktɪv .",
+   "file": "audio/w/perspective.opus"
+  },
+  {
+   "kind": "w",
+   "w": "shrink",
+   "pos": "v.",
+   "key": "shrink",
+   "text": "shrink.",
+   "ps": "ʃɹˈɪŋk .",
+   "file": "audio/w/shrink.opus"
+  },
+  {
+   "kind": "w",
+   "w": "manageable",
+   "pos": "adj.",
+   "key": "manageable",
+   "text": "manageable.",
+   "ps": "mˈænəʤəbᵊl .",
+   "file": "audio/w/manageable.opus"
+  },
+  {
+   "kind": "w",
+   "w": "reinterpret",
+   "pos": "v.",
+   "key": "reinterpret",
+   "text": "reinterpret.",
+   "ps": "ɹˌiəntˈɜɹpɹət .",
+   "file": "audio/w/reinterpret.opus"
+  },
+  {
+   "kind": "w",
+   "w": "racing heart",
+   "pos": "n.",
+   "key": "racing-heart",
+   "text": "racing heart.",
+   "ps": "ɹˈAsɪŋ hˈɑɹt .",
+   "file": "audio/w/racing-heart.opus"
+  },
+  {
+   "kind": "w",
+   "w": "necessarily",
+   "pos": "adv.",
+   "key": "necessarily",
+   "text": "necessarily.",
+   "ps": "nˌɛsəsˈɛɹəli .",
+   "file": "audio/w/necessarily.opus"
+  },
+  {
+   "kind": "w",
+   "w": "label",
+   "pos": "v.",
+   "key": "label",
+   "text": "label.",
+   "ps": "lˈAbəl .",
+   "file": "audio/w/label.opus"
+  },
+  {
+   "kind": "w",
+   "w": "physical reaction",
+   "pos": "n.",
+   "key": "physical-reaction",
+   "text": "physical reaction.",
+   "ps": "fˈɪzəkᵊl ɹiˈækʃən .",
+   "file": "audio/w/physical-reaction.opus"
+  },
+  {
+   "kind": "w",
+   "w": "avoid",
+   "pos": "v.",
+   "key": "avoid",
+   "text": "avoid.",
+   "ps": "əvˈYd .",
+   "file": "audio/w/avoid.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pretend",
+   "pos": "v.",
+   "key": "pretend",
+   "text": "pretend.",
+   "ps": "pɹitˈɛnd .",
+   "file": "audio/w/pretend.opus"
+  },
+  {
+   "kind": "w",
+   "w": "respond",
+   "pos": "v.",
+   "key": "respond",
+   "text": "respond.",
+   "ps": "ɹəspˈɑnd .",
+   "file": "audio/w/respond.opus"
+  },
+  {
+   "kind": "w",
+   "w": "react",
+   "pos": "v.",
+   "key": "react",
+   "text": "react.",
+   "ps": "ɹiˈækt .",
+   "file": "audio/w/react.opus"
+  },
+  {
+   "kind": "w",
+   "w": "overwhelming",
+   "pos": "adj.",
+   "key": "overwhelming",
+   "text": "overwhelming.",
+   "ps": "ˌOvəɹhwˈɛlmɪŋ .",
+   "file": "audio/w/overwhelming.opus"
+  },
+  {
+   "kind": "w",
+   "w": "graduate",
+   "pos": "n.",
+   "key": "graduate",
+   "text": "graduate.",
+   "ps": "ɡɹˈæʤəwət .",
+   "file": "audio/w/graduate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "exoskeleton",
+   "pos": "n.",
+   "key": "exoskeleton",
+   "text": "exoskeleton.",
+   "ps": "ˌɛksəskˈɛlətᵊn .",
+   "file": "audio/w/exoskeleton.opus"
+  },
+  {
+   "kind": "w",
+   "w": "paralyze",
+   "pos": "v.",
+   "key": "paralyze",
+   "text": "paralyze.",
+   "ps": "pˈɛɹəlˌIz .",
+   "file": "audio/w/paralyze.opus"
+  },
+  {
+   "kind": "w",
+   "w": "spinal",
+   "pos": "adj.",
+   "key": "spinal",
+   "text": "spinal.",
+   "ps": "spˈInᵊl .",
+   "file": "audio/w/spinal.opus"
+  },
+  {
+   "kind": "w",
+   "w": "nerve damage",
+   "pos": "n.",
+   "key": "nerve-damage",
+   "text": "nerve damage.",
+   "ps": "nˈɜɹv dˈæmɪʤ .",
+   "file": "audio/w/nerve-damage.opus"
+  },
+  {
+   "kind": "w",
+   "w": "strike",
+   "pos": "v.",
+   "key": "strike",
+   "text": "strike.",
+   "ps": "stɹˈIk .",
+   "file": "audio/w/strike.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scooter",
+   "pos": "n.",
+   "key": "scooter",
+   "text": "scooter.",
+   "ps": "skˈuTəɹ .",
+   "file": "audio/w/scooter.opus"
+  },
+  {
+   "kind": "w",
+   "w": "resolve",
+   "pos": "v.",
+   "key": "resolve",
+   "text": "resolve.",
+   "ps": "ɹəzˈɔlv .",
+   "file": "audio/w/resolve.opus"
+  },
+  {
+   "kind": "w",
+   "w": "undergo",
+   "pos": "v.",
+   "key": "undergo",
+   "text": "undergo.",
+   "ps": "ˌʌndəɹɡˈO .",
+   "file": "audio/w/undergo.opus"
+  },
+  {
+   "kind": "w",
+   "w": "occupational therapy",
+   "pos": "n.",
+   "key": "occupational-therapy",
+   "text": "occupational therapy.",
+   "ps": "ˌɑkjəpˈAʃənᵊl θˈɛɹəpi .",
+   "file": "audio/w/occupational-therapy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "swing",
+   "pos": "n./v.",
+   "key": "swing",
+   "text": "swing.",
+   "ps": "swˈɪŋ .",
+   "file": "audio/w/swing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "initially",
+   "pos": "adv.",
+   "key": "initially",
+   "text": "initially.",
+   "ps": "ɪnˈɪʃᵊli .",
+   "file": "audio/w/initially.opus"
+  },
+  {
+   "kind": "w",
+   "w": "complication",
+   "pos": "n.",
+   "key": "complication",
+   "text": "complication.",
+   "ps": "kˌɑmpləkˈAʃən .",
+   "file": "audio/w/complication.opus"
+  },
+  {
+   "kind": "w",
+   "w": "build up",
+   "pos": "phr.",
+   "key": "build-up",
+   "text": "build up.",
+   "ps": "bˈɪld ˌʌp .",
+   "file": "audio/w/build-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "balance",
+   "pos": "v.",
+   "key": "balance",
+   "text": "balance.",
+   "ps": "bˈæləns .",
+   "file": "audio/w/balance.opus"
+  },
+  {
+   "kind": "w",
+   "w": "full-time",
+   "pos": "adj.",
+   "key": "full-time~3e8f985a",
+   "text": "full-time.",
+   "ps": "fˌʊltˈIm .",
+   "file": "audio/w/full-time~3e8f985a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "refuse",
+   "pos": "v.",
+   "key": "refuse",
+   "text": "refuse.",
+   "ps": "ɹəfjˈuz .",
+   "file": "audio/w/refuse.opus"
+  },
+  {
+   "kind": "w",
+   "w": "resolution",
+   "pos": "n.",
+   "key": "resolution",
+   "text": "resolution.",
+   "ps": "ɹˌɛzəlˈuʃən .",
+   "file": "audio/w/resolution.opus"
+  },
+  {
+   "kind": "w",
+   "w": "shine through",
+   "pos": "phr.",
+   "key": "shine-through",
+   "text": "shine through.",
+   "ps": "ʃˈIn θɹˈu .",
+   "file": "audio/w/shine-through.opus"
+  },
+  {
+   "kind": "w",
+   "w": "immense",
+   "pos": "adj.",
+   "key": "immense",
+   "text": "immense.",
+   "ps": "ɪmˈɛns .",
+   "file": "audio/w/immense.opus"
+  },
+  {
+   "kind": "w",
+   "w": "brave",
+   "pos": "v.",
+   "key": "brave",
+   "text": "brave.",
+   "ps": "bɹˈAv .",
+   "file": "audio/w/brave.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pursue",
+   "pos": "v.",
+   "key": "pursue",
+   "text": "pursue.",
+   "ps": "pəɹsˈu .",
+   "file": "audio/w/pursue.opus"
+  },
+  {
+   "kind": "w",
+   "w": "real estate",
+   "pos": "n.",
+   "key": "real-estate",
+   "text": "real estate.",
+   "ps": "ɹˈiᵊl əstˈAt .",
+   "file": "audio/w/real-estate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "disability",
+   "pos": "n.",
+   "key": "disability",
+   "text": "disability.",
+   "ps": "dˌɪsəbˈɪləTi .",
+   "file": "audio/w/disability.opus"
+  },
+  {
+   "kind": "w",
+   "w": "circumstance",
+   "pos": "n.",
+   "key": "circumstance",
+   "text": "circumstance.",
+   "ps": "sˈɜɹkəmstˌæns .",
+   "file": "audio/w/circumstance.opus"
+  },
+  {
+   "kind": "w",
+   "w": "viral",
+   "pos": "adj.",
+   "key": "viral",
+   "text": "viral.",
+   "ps": "vˈIɹəl .",
+   "file": "audio/w/viral.opus"
+  },
+  {
+   "kind": "w",
+   "w": "clip",
+   "pos": "n.",
+   "key": "clip",
+   "text": "clip.",
+   "ps": "klˈɪp .",
+   "file": "audio/w/clip.opus"
+  },
+  {
+   "kind": "w",
+   "w": "spread",
+   "pos": "v.",
+   "key": "spread",
+   "text": "spread.",
+   "ps": "spɹˈɛd .",
+   "file": "audio/w/spread.opus"
+  },
+  {
+   "kind": "w",
+   "w": "folk dance",
+   "pos": "n.",
+   "key": "folk-dance",
+   "text": "folk dance.",
+   "ps": "fˈOk dˈæns .",
+   "file": "audio/w/folk-dance.opus"
+  },
+  {
+   "kind": "w",
+   "w": "squeeze into",
+   "pos": "phr.",
+   "key": "squeeze-into",
+   "text": "squeeze into.",
+   "ps": "skwˈiz ˈɪntu .",
+   "file": "audio/w/squeeze-into.opus"
+  },
+  {
+   "kind": "w",
+   "w": "packed",
+   "pos": "adj.",
+   "key": "packed",
+   "text": "packed.",
+   "ps": "pˈækt .",
+   "file": "audio/w/packed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rush-hour",
+   "pos": "adj.",
+   "key": "rush-hour~d90a4788",
+   "text": "rush-hour.",
+   "ps": "ɹˌʌʃˈWəɹ .",
+   "file": "audio/w/rush-hour~d90a4788.opus"
+  },
+  {
+   "kind": "w",
+   "w": "playful",
+   "pos": "adj.",
+   "key": "playful",
+   "text": "playful.",
+   "ps": "plˈAfᵊl .",
+   "file": "audio/w/playful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "routine",
+   "pos": "n.",
+   "key": "routine",
+   "text": "routine.",
+   "ps": "ɹutˈin .",
+   "file": "audio/w/routine.opus"
+  },
+  {
+   "kind": "w",
+   "w": "mock",
+   "pos": "v.",
+   "key": "mock",
+   "text": "mock.",
+   "ps": "mˈɑk .",
+   "file": "audio/w/mock.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sneak away",
+   "pos": "phr.",
+   "key": "sneak-away",
+   "text": "sneak away.",
+   "ps": "snˈik əwˈA .",
+   "file": "audio/w/sneak-away.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take on a life of its own",
+   "pos": "phr.",
+   "key": "take-on-a-life-of-its-own",
+   "text": "take on a life of its own.",
+   "ps": "tˈAk ˌɔn ɐ lˈIf ʌv ɪts ˈOn .",
+   "file": "audio/w/take-on-a-life-of-its-own.opus"
+  },
+  {
+   "kind": "w",
+   "w": "twist",
+   "pos": "n.",
+   "key": "twist",
+   "text": "twist.",
+   "ps": "twˈɪst .",
+   "file": "audio/w/twist.opus"
+  },
+  {
+   "kind": "w",
+   "w": "variation",
+   "pos": "n.",
+   "key": "variation",
+   "text": "variation.",
+   "ps": "vˌɛɹiˈAʃən .",
+   "file": "audio/w/variation.opus"
+  },
+  {
+   "kind": "w",
+   "w": "recording",
+   "pos": "n.",
+   "key": "recording",
+   "text": "recording.",
+   "ps": "ɹəkˈɔɹdɪŋ .",
+   "file": "audio/w/recording.opus"
+  },
+  {
+   "kind": "w",
+   "w": "continuous",
+   "pos": "adj.",
+   "key": "continuous",
+   "text": "continuous.",
+   "ps": "kəntˈɪnjəwəs .",
+   "file": "audio/w/continuous.opus"
+  },
+  {
+   "kind": "w",
+   "w": "compose",
+   "pos": "v.",
+   "key": "compose",
+   "text": "compose.",
+   "ps": "kəmpˈOz .",
+   "file": "audio/w/compose.opus"
+  },
+  {
+   "kind": "w",
+   "w": "motion",
+   "pos": "n.",
+   "key": "motion",
+   "text": "motion.",
+   "ps": "mˈOʃən .",
+   "file": "audio/w/motion.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take off",
+   "pos": "phr.",
+   "key": "take-off",
+   "text": "take off.",
+   "ps": "tˈAk ˈɔf .",
+   "file": "audio/w/take-off.opus"
+  },
+  {
+   "kind": "w",
+   "w": "center of gravity",
+   "pos": "n.",
+   "key": "center-of-gravity",
+   "text": "center of gravity.",
+   "ps": "sˈɛntəɹ ʌv ɡɹˈævəTi .",
+   "file": "audio/w/center-of-gravity.opus"
+  },
+  {
+   "kind": "w",
+   "w": "initiate",
+   "pos": "v.",
+   "key": "initiate",
+   "text": "initiate.",
+   "ps": "ɪnˈɪʃiˌAt .",
+   "file": "audio/w/initiate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tilt",
+   "pos": "n./v.",
+   "key": "tilt",
+   "text": "tilt.",
+   "ps": "tˈɪlt .",
+   "file": "audio/w/tilt.opus"
+  },
+  {
+   "kind": "w",
+   "w": "studio",
+   "pos": "n.",
+   "key": "studio",
+   "text": "studio.",
+   "ps": "stˈudiO .",
+   "file": "audio/w/studio.opus"
+  },
+  {
+   "kind": "w",
+   "w": "recruit",
+   "pos": "v.",
+   "key": "recruit",
+   "text": "recruit.",
+   "ps": "ɹəkɹˈut .",
+   "file": "audio/w/recruit.opus"
+  },
+  {
+   "kind": "w",
+   "w": "apply for",
+   "pos": "phr.",
+   "key": "apply-for",
+   "text": "apply for.",
+   "ps": "əplˈI fɔɹ .",
+   "file": "audio/w/apply-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be qualified for",
+   "pos": "phr.",
+   "key": "be-qualified-for",
+   "text": "be qualified for.",
+   "ps": "bi kwˈɑləfˌId fɔɹ .",
+   "file": "audio/w/be-qualified-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have a good command of",
+   "pos": "phr.",
+   "key": "have-a-good-command-of",
+   "text": "have a good command of.",
+   "ps": "hæv ɐ ɡˈʊd kəmˈænd ʌv .",
+   "file": "audio/w/have-a-good-command-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "spoken English",
+   "pos": "n.",
+   "key": "spoken-english~00784b57",
+   "text": "spoken English.",
+   "ps": "spˈOkən ˈɪŋɡlɪʃ .",
+   "file": "audio/w/spoken-english~00784b57.opus"
+  },
+  {
+   "kind": "w",
+   "w": "enable sb. to do",
+   "pos": "phr.",
+   "key": "enable-sb-to-do~e97cd65d",
+   "text": "enable somebody to do.",
+   "ps": "ɪnˈAbᵊl sˈʌmbədi tə dˈu .",
+   "file": "audio/w/enable-sb-to-do~e97cd65d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "coordinate with",
+   "pos": "phr.",
+   "key": "coordinate-with",
+   "text": "coordinate with.",
+   "ps": "kOˈɔɹdənˌAt wɪð .",
+   "file": "audio/w/coordinate-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "valuable experience",
+   "pos": "n.",
+   "key": "valuable-experience",
+   "text": "valuable experience.",
+   "ps": "vˈæljəwəbᵊl ɪkspˈɪɹiəns .",
+   "file": "audio/w/valuable-experience.opus"
+  },
+  {
+   "kind": "w",
+   "w": "easy-going",
+   "pos": "adj.",
+   "key": "easy-going~8d5d47d8",
+   "text": "easy-going.",
+   "ps": "ˌiziɡˈOɪŋ .",
+   "file": "audio/w/easy-going~8d5d47d8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "responsible",
+   "pos": "adj.",
+   "key": "responsible",
+   "text": "responsible.",
+   "ps": "ɹəspˈɑnsəbᵊl .",
+   "file": "audio/w/responsible.opus"
+  },
+  {
+   "kind": "w",
+   "w": "convinced",
+   "pos": "adj.",
+   "key": "convinced",
+   "text": "convinced.",
+   "ps": "kənvˈɪnst .",
+   "file": "audio/w/convinced.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a contribution to",
+   "pos": "phr.",
+   "key": "make-a-contribution-to",
+   "text": "make a contribution to.",
+   "ps": "mˌAk ɐ kˌɑntɹəbjˈuʃən tu .",
+   "file": "audio/w/make-a-contribution-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be well qualified for",
+   "pos": "phr.",
+   "key": "be-well-qualified-for",
+   "text": "be well qualified for.",
+   "ps": "bi wˈɛl kwˈɑləfˌId fɔɹ .",
+   "file": "audio/w/be-well-qualified-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "easy-going and responsible",
+   "pos": "phr.",
+   "key": "easy-going-and-responsible~47e46ead",
+   "text": "easy-going and responsible.",
+   "ps": "ˌiziɡˈOɪŋ ænd ɹəspˈɑnsəbᵊl .",
+   "file": "audio/w/easy-going-and-responsible~47e46ead.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a real contribution to",
+   "pos": "phr.",
+   "key": "make-a-real-contribution-to",
+   "text": "make a real contribution to.",
+   "ps": "mˌAk ɐ ɹˈiᵊl kˌɑntɹəbjˈuʃən tu .",
+   "file": "audio/w/make-a-real-contribution-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fawn",
+   "pos": "n.",
+   "key": "fawn",
+   "text": "fawn.",
+   "ps": "fˈɔn .",
+   "file": "audio/w/fawn.opus"
+  },
+  {
+   "kind": "w",
+   "w": "bleeding wound",
+   "pos": "n.",
+   "key": "bleeding-wound",
+   "text": "bleeding wound.",
+   "ps": "blˈidɪŋ wˈund .",
+   "file": "audio/w/bleeding-wound.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fortunately",
+   "pos": "adv.",
+   "key": "fortunately",
+   "text": "fortunately.",
+   "ps": "fˈɔɹʧᵊnətli .",
+   "file": "audio/w/fortunately.opus"
+  },
+  {
+   "kind": "w",
+   "w": "urgency",
+   "pos": "n.",
+   "key": "urgency",
+   "text": "urgency.",
+   "ps": "ˈɜɹʤənsi .",
+   "file": "audio/w/urgency.opus"
+  },
+  {
+   "kind": "w",
+   "w": "soak",
+   "pos": "v.",
+   "key": "soak",
+   "text": "soak.",
+   "ps": "sˈOk .",
+   "file": "audio/w/soak.opus"
+  },
+  {
+   "kind": "w",
+   "w": "swiftly",
+   "pos": "adv.",
+   "key": "swiftly",
+   "text": "swiftly.",
+   "ps": "swˈɪftli .",
+   "file": "audio/w/swiftly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "anxiously",
+   "pos": "adv.",
+   "key": "anxiously",
+   "text": "anxiously.",
+   "ps": "ˈæŋʃəsli .",
+   "file": "audio/w/anxiously.opus"
+  },
+  {
+   "kind": "w",
+   "w": "flee",
+   "pos": "v.",
+   "key": "flee",
+   "text": "flee.",
+   "ps": "flˈi .",
+   "file": "audio/w/flee.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rinse away",
+   "pos": "phr.",
+   "key": "rinse-away",
+   "text": "rinse away.",
+   "ps": "ɹˈɪns əwˈA .",
+   "file": "audio/w/rinse-away.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wrap",
+   "pos": "v.",
+   "key": "wrap",
+   "text": "wrap.",
+   "ps": "ɹˈæp .",
+   "file": "audio/w/wrap.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wicker basket",
+   "pos": "n.",
+   "key": "wicker-basket",
+   "text": "wicker basket.",
+   "ps": "wˈɪkəɹ bˈæskət .",
+   "file": "audio/w/wicker-basket.opus"
+  },
+  {
+   "kind": "w",
+   "w": "unsteadily",
+   "pos": "adv.",
+   "key": "unsteadily",
+   "text": "unsteadily.",
+   "ps": "ˌʌnstˈɛdəli .",
+   "file": "audio/w/unsteadily.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cautious",
+   "pos": "adj.",
+   "key": "cautious",
+   "text": "cautious.",
+   "ps": "kˈɔʃəs .",
+   "file": "audio/w/cautious.opus"
+  },
+  {
+   "kind": "w",
+   "w": "regain one's balance",
+   "pos": "phr.",
+   "key": "regain-one-s-balance~dc0848f5",
+   "text": "regain one's balance.",
+   "ps": "ɹiɡˈAn wˈʌnz bˈæləns .",
+   "file": "audio/w/regain-one-s-balance~dc0848f5.opus"
+  },
+  {
+   "kind": "w",
+   "w": "limp",
+   "pos": "v.",
+   "key": "limp",
+   "text": "limp.",
+   "ps": "lˈɪmp .",
+   "file": "audio/w/limp.opus"
+  },
+  {
+   "kind": "w",
+   "w": "nudge",
+   "pos": "v.",
+   "key": "nudge",
+   "text": "nudge.",
+   "ps": "nˈʌʤ .",
+   "file": "audio/w/nudge.opus"
+  },
+  {
+   "kind": "w",
+   "w": "affectionately",
+   "pos": "adv.",
+   "key": "affectionately",
+   "text": "affectionately.",
+   "ps": "əfˈɛkʃᵊnətli .",
+   "file": "audio/w/affectionately.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in relief",
+   "pos": "phr.",
+   "key": "in-relief",
+   "text": "in relief.",
+   "ps": "ɪn ɹəlˈif .",
+   "file": "audio/w/in-relief.opus"
+  },
+  {
+   "kind": "w",
+   "w": "brim with",
+   "pos": "phr.",
+   "key": "brim-with",
+   "text": "brim with.",
+   "ps": "bɹˈɪm wɪð .",
+   "file": "audio/w/brim-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gratitude",
+   "pos": "n.",
+   "key": "gratitude",
+   "text": "gratitude.",
+   "ps": "ɡɹˈæTətˌud .",
+   "file": "audio/w/gratitude.opus"
+  },
+  {
+   "kind": "w",
+   "w": "vanish into",
+   "pos": "phr.",
+   "key": "vanish-into",
+   "text": "vanish into.",
+   "ps": "vˈænɪʃ ˈɪntu .",
+   "file": "audio/w/vanish-into.opus"
+  },
+  {
+   "kind": "w",
+   "w": "shadowy woods",
+   "pos": "n.",
+   "key": "shadowy-woods",
+   "text": "shadowy woods.",
+   "ps": "ʃˈædəwi wˈʊdz .",
+   "file": "audio/w/shadowy-woods.opus"
+  },
+  {
+   "kind": "w",
+   "w": "bond",
+   "pos": "n.",
+   "key": "bond",
+   "text": "bond.",
+   "ps": "bˈɑnd .",
+   "file": "audio/w/bond.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Wildlife Photographer of the Year Competition",
+   "key": "8af9112e",
+   "text": "Wildlife Photographer of the Year Competition.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/8af9112e.opus",
+   "ps": "wˈIldlˌIf fətˈɑɡɹəfəɹ ʌv ðə jˈɪɹ kˌɑmpətˈɪʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "About the competition",
+   "key": "e722d60a",
+   "text": "About the competition.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/e722d60a.opus",
+   "ps": "əbˈWt ðə kˌɑmpətˈɪʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "The Wildlife Photographer of the Year (WPY) is the world's biggest wildlife photography competition, run every year by the Natural History Museum in London.",
+   "key": "91e9f052",
+   "text": "The Wildlife Photographer of the Year (WPY) is the world's biggest wildlife photography competition, run every year by the Natural History Museum in London.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/91e9f052.opus",
+   "ps": "ðə wˈIldlˌIf fətˈɑɡɹəfəɹ ʌv ðə jˈɪɹ ( dˌʌbᵊljupˌiwˈI ) ɪz ðə wˈɜɹldz bˈɪɡᵻst wˈIldlˌIf fətˈɑɡɹəfi kˌɑmpətˈɪʃən , ɹˈʌn ˈɛvəɹi jˈɪɹ bI ðə nˈæʧəɹᵊl hˈɪstəɹi mjuzˈiəm ɪn lˈʌndən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Entrants can inspire others to care for wildlife, to see their photographs displayed to millions in an exhibition in London, and to receive wide media coverage.",
+   "key": "54099d82",
+   "text": "Entrants can inspire others to care for wildlife, to see their photographs displayed to millions in an exhibition in London, and to receive wide media coverage.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/54099d82.opus",
+   "ps": "ˈɛntɹənts kæn ɪnspˈIəɹ ˈʌðəɹz tə kˈɛɹ fɔɹ wˈIldlˌIf , tə sˈi ðɛɹ fˈOTəɡɹˌæfz dəsplˈAd tə mˈɪljənz ɪn ɐn ˌɛksəbˈɪʃən ɪn lˈʌndən , ænd tə ɹəsˈiv wˈId mˈidiə kˈʌvəɹɪʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "The competition welcomes everyone, professional or amateur, young or old, using professional equipment or just a smartphone.",
+   "key": "550747f4",
+   "text": "The competition welcomes everyone, professional or amateur, young or old, using professional equipment or just a smartphone.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/550747f4.opus",
+   "ps": "ðə kˌɑmpətˈɪʃən wˈɛlkəmz ˈɛvɹiwən , pɹəfˈɛʃᵊnəl ɔɹ ˈæməTəɹ , jˈʌŋ ɔɹ ˈOld , jˈuzɪŋ pɹəfˈɛʃᵊnəl əkwˈɪpmənt ɔɹ ʤˈʌst ɐ smˈɑɹtfˌOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "The competition is open for entries from 19 October to 3 December 2026.",
+   "key": "c8ee55cd",
+   "text": "The competition is open for entries from 19 October to 3 December 2026.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/c8ee55cd.opus",
+   "ps": "ðə kˌɑmpətˈɪʃən ɪz ˈOpᵊn fɔɹ ˈɛntɹiz fɹʌm nˌIntˈin ɑktˈObəɹ tə θɹˈi disˈɛmbəɹ twˈɛnti twˈɛnti sˈɪks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Categories",
+   "key": "f075e98d",
+   "text": "Categories.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/f075e98d.opus",
+   "ps": "kˈæTəɡˌɔɹiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "WPY is open to photographers aged 18 and over, while Young WPY is for those under 18.",
+   "key": "71214061",
+   "text": "WPY is open to photographers aged 18 and over, while Young WPY is for those under 18.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/71214061.opus",
+   "ps": "dˌʌbᵊljupˌiwˈI ɪz ˈOpᵊn tə fətˈɑɡɹəfəɹz ˈAʤd ˌAtˈin ænd ˈOvəɹ , wˌIl jˈʌŋ dˌʌbᵊljupˌiwˈI ɪz fɔɹ ðOz ˈʌndəɹ ˌAtˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Black-and-white photos are allowed in all categories.",
+   "key": "00799e33",
+   "text": "Black-and-white photos are allowed in all categories.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/00799e33.opus",
+   "ps": "blˈækændwˈIt fˈOTˌOz ɑɹ əlˈWd ɪn ˈɔl kˈæTəɡˌɔɹiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "You may submit up to 25 photos across the WPY categories, and the same photograph can enter more than one category.",
+   "key": "fa34b033",
+   "text": "You may submit up to 25 photos across the WPY categories, and the same photograph can enter more than one category.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/fa34b033.opus",
+   "ps": "jˌu mˈA səbmˈɪt ˌʌp tə twˈɛnti fˈIv fˈOTˌOz əkɹˈɔs ðə dˌʌbᵊljupˌiwˈI kˈæTəɡˌɔɹiz , ænd ðə sˈAm fˈOTəɡɹˌæf kæn ˈɛntəɹ mˈɔɹ ðən wˈʌn kˈæTəɡˌɔɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Young WPY participants may submit up to 10 photographs.",
+   "key": "9a2816f8",
+   "text": "Young WPY participants may submit up to 10 photographs.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/9a2816f8.opus",
+   "ps": "jˈʌŋ dˌʌbᵊljupˌiwˈI pɑɹtˈɪsəpᵊnts mˈA səbmˈɪt ˌʌp tə tˈɛn fˈOTəɡɹˌæfz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Entry fee",
+   "key": "5e2056f7",
+   "text": "Entry fee.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/5e2056f7.opus",
+   "ps": "ˈɛntɹi fˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "The entry fee for the WPY competition is £35.",
+   "key": "0697a5c8",
+   "text": "The entry fee for the WPY competition is £35.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/0697a5c8.opus",
+   "ps": "ði ˈɛntɹi fˈi fɔɹ ðə dˌʌbᵊljupˌiwˈI kˌɑmpətˈɪʃən ɪz  θˈɜɹTi fˈIv pˈWndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "There is no fee for Young WPY participants, for those aged 18 to 26 on the competition closing date, or for residents from Africa, Central and South America, and Asia-Pacific region.",
+   "key": "cfe3d657",
+   "text": "There is no fee for Young WPY participants, for those aged 18 to 26 on the competition closing date, or for residents from Africa, Central and South America, and Asia-Pacific region.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/cfe3d657.opus",
+   "ps": "ðˌɛɹ ɪz nˈO fˈi fɔɹ jˈʌŋ dˌʌbᵊljupˌiwˈI pɑɹtˈɪsəpᵊnts , fɔɹ ðOz ˈAʤd ˌAtˈin tə twˈɛnti sˈɪks ˌɔn ðə kˌɑmpətˈɪʃən klˈOzɪŋ dˈAt , ɔɹ fɔɹ ɹˈɛzədᵊnts fɹʌm ˈæfɹəkə , sˈɛntɹəl ænd sˈWθ əmˈɛɹəkə , ænd ˌAʒəpəsˈɪfɪk ɹˈiʤᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Rules",
+   "key": "428b2d80",
+   "text": "Rules.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/428b2d80.opus",
+   "ps": "ɹˈulz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "All entries must be original images taken with photographic equipment.",
+   "key": "f785e408",
+   "text": "All entries must be original images taken with photographic equipment.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/f785e408.opus",
+   "ps": "ˈɔl ˈɛntɹiz mˈʌst bi əɹˈɪʤənᵊl ˈɪmɪʤᵻz tˈAkən wɪð fˌOTəɡɹˈæfɪk əkwˈɪpmənt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Do: submit pictures taken after 2021 · take photos in natural situations without interference · put wildlife welfare first",
+   "key": "19734405",
+   "text": "Do: submit pictures taken after 2021. take photos in natural situations without interference. put wildlife welfare first.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/19734405.opus",
+   "ps": "dˈu : səbmˈɪt pˈɪkʧəɹz tˈAkən ˈæftəɹ twˈɛnti twˈɛnti wˈʌn . tˈAk fˈOTˌOz ɪn nˈæʧəɹᵊl sˌɪʧəwˈAʃənz wɪðˈWt ˌɪntəɹfˈɪɹəns . pˌʊt wˈIldlˌIf wˈɛlfˌɛɹ fˈɜɹst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Don't: submit AI-generated images · feature farm animals, family pets or cultivated plants · injure or frighten an animal or damage its habitat to secure a photograph · break any of the ethical obligations (义务) set out in the competition rules",
+   "key": "250e2fb6",
+   "text": "Don't: submit AI generated images. feature farm animals, family pets or cultivated plants. injure or frighten an animal or damage its habitat to secure a photograph. break any of the ethical obligations set out in the competition rules.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/250e2fb6.opus",
+   "ps": "dˈOnt : səbmˈɪt ˈAˌI ʤˈɛnəɹˌATᵻd ˈɪmɪʤᵻz . fˈiʧəɹ fˈɑɹm ˈænəmᵊlz , fˈæmᵊli pˈɛts ɔɹ kˈʌltəvˌATᵻd plˈænts . ˈɪnʤəɹ ɔɹ fɹˈItᵊn ɐn ˈænəmᵊl ɔɹ dˈæmɪʤ ɪts hˈæbətˌæt tə səkjˈʊɹ ɐ fˈOTəɡɹˌæf . bɹˈAk ˈɛni ʌv ði ˈɛθəkəl ˌɑbləɡˈAʃənz sˈɛt ˈWt ɪn ðə kˌɑmpətˈɪʃən ɹˈulz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "What began as a friendly bet between Staten Island deli (熟食店) co-owner Wail Alselwi and a 12-year-old student has grown into a widely recognized grassroots academic incentive program.",
+   "key": "0c5ca1a4",
+   "text": "What began as a friendly bet between Staten Island deli co-owner Wail Alselwi and a 12-year-old student has grown into a widely recognized grassroots academic incentive program.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/0c5ca1a4.opus",
+   "ps": "wˌʌt bəɡˈæn æz ɐ fɹˈɛndli bˈɛt bətwˈin stˈætᵊn ˈIlənd dˈɛli kˌOˈOnəɹ wˈAl ˈælsɛlwi ænd ɐ twˈɛlv jˈɪɹ ˈOld stˈudᵊnt hæz ɡɹˈOn ˈɪntu ɐ wˈIdli ɹˈɛkəɡnˌIzd ɡɹˈæsɹˌuts ˌækədˈɛmɪk ɪnsˈɛntɪv pɹˈOɡɹˌæm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Through his \"Grades for Grabs\" initiative at Zack's Finest Deli & Grocery in Port Richmond, New York, Alselwi rewards students with free snacks, school supplies, and up to $100 in cash for academic achievement.",
+   "key": "f6a55935",
+   "text": "Through his \"Grades for Grabs\" initiative at Zack's Finest Deli and Grocery in Port Richmond, New York, Alselwi rewards students with free snacks, school supplies, and up to $100 in cash for academic achievement.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/f6a55935.opus",
+   "ps": "θɹˌu hɪz “ ɡɹˈAdz fɔɹ ɡɹˈæbz ” ɪnˈɪʃəTɪv æt zˈæks fˈInᵻst dˈɛli ænd ɡɹˈOsəɹi ɪn pˈɔɹt ɹˈɪʧmənd , nˈu jˈɔɹk , ˈælsɛlwi ɹəwˈɔɹdz stˈudᵊnts wɪð fɹˈi snˈæks , skˈul səplˈIz , ænd ˌʌp tə  wˈʌn hˈʌndɹəd dˈɑləɹz ɪn kˈæʃ fɔɹ ˌækədˈɛmɪk əʧˈivmᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Launched in 2023, the initiative began when Alselwi challenged neighborhood student Zamier Davies to improve his grades.",
+   "key": "bd660d7f",
+   "text": "Launched in 2023, the initiative began when Alselwi challenged neighborhood student Zamier Davies to improve his grades.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/bd660d7f.opus",
+   "ps": "lˈɔnʧt ɪn twˈɛnti twˈɛnti θɹˈi , ði ɪnˈɪʃəTɪv bəɡˈæn wˌɛn ˈælsɛlwi ʧˈælənʤd nˈAbəɹhˌʊd stˈudᵊnt zˈAmiəɹ dˈAviz tʊ ɪmpɹˈuv hɪz ɡɹˈAdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Promising him a free treat if he succeeded, Alselwi watched as Davies raised his average to 88%, eventually earning a place on the honor roll.",
+   "key": "60fd8b49",
+   "text": "Promising him a free treat if he succeeded, Alselwi watched as Davies raised his average to 88%, eventually earning a place on the honor roll.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/60fd8b49.opus",
+   "ps": "pɹˈɑməsɪŋ hˌɪm ɐ fɹˈi tɹˈit ɪf hi səksˈidᵻd , ˈælsɛlwi wˈɑʧt æz dˈAviz ɹˈAzd hɪz ˈævəɹɪʤ tʊ ˈATi ˈAt pəɹsˈɛnt , əvˈɛnʧəli ˈɜɹnɪŋ ɐ plˈAs ˌɔn ði ˈɑnəɹ ɹˈOl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Davies chose an Oreo milkshake as his first reward.",
+   "key": "ebaadc5d",
+   "text": "Davies chose an Oreo milkshake as his first reward.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/ebaadc5d.opus",
+   "ps": "dˈAviz ʧˈOz ɐn ˈɔɹiO mˈɪlkʃAk æz hɪz fˈɜɹst ɹəwˈɔɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Alselwi documented the achievement on TikTok, where the video attracted millions of views and inspired other students to participate.",
+   "key": "4ee8d178",
+   "text": "Alselwi documented the achievement on TikTok, where the video attracted millions of views and inspired other students to participate.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/4ee8d178.opus",
+   "ps": "ˈælsɛlwi dˈɑkjəmˌɛntᵻd ði əʧˈivmᵊnt ˌɔn tˈɪk tˈɑk , wˌɛɹ ðə vˈɪdiO ətɹˈæktᵻd mˈɪljənz ʌv vjˈuz ænd ɪnspˈIəɹd ˈʌðəɹ stˈudᵊnts tə pɑɹtˈɪsəpˌAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Today, students with parental permission can share their report cards on camera.",
+   "key": "a54253c6",
+   "text": "Today, students with parental permission can share their report cards on camera.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/a54253c6.opus",
+   "ps": "tədˈA , stˈudᵊnts wɪð pəɹˈɛntᵊl pəɹmˈɪʃən kæn ʃˈɛɹ ðɛɹ ɹəpˈɔɹt kˈɑɹdz ˌɔn kˈæməɹə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Those achieving an average of 90% or higher, as well as students improving from failing to passing, can receive $100 and choose free goodies from the deli.",
+   "key": "17d17a0f",
+   "text": "Those achieving an average of 90% or higher, as well as students improving from failing to passing, can receive $100 and choose free goodies from the deli.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/17d17a0f.opus",
+   "ps": "ðˌOz əʧˈivɪŋ ɐn ˈævəɹɪʤ ʌv nˈInti pəɹsˈɛnt ɔɹ hˈIəɹ , æz wˈɛl æz stˈudᵊnts ɪmpɹˈuvɪŋ fɹʌm fˈAlɪŋ tə pˈæsɪŋ , kæn ɹəsˈiv  wˈʌn hˈʌndɹəd dˈɑləɹz ænd ʧˈuz fɹˈi ɡˈʊdiz fɹʌm ðə dˈɛli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "The initiative has attracted children from beyond Staten Island, including a fourth grader from Pennsylvania who traveled to collect his reward after achieving a 97% average.",
+   "key": "438da61f",
+   "text": "The initiative has attracted children from beyond Staten Island, including a fourth grader from Pennsylvania who traveled to collect his reward after achieving a 97% average.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/438da61f.opus",
+   "ps": "ði ɪnˈɪʃəTɪv hæz ətɹˈæktᵻd ʧˈɪldɹᵊn fɹʌm bijˈɑnd stˈætᵊn ˈIlənd , ɪnklˈudɪŋ ɐ fˈɔɹθ ɡɹˈAdəɹ fɹʌm pˌɛnsəlvˈAnjə hˌu tɹˈævəld tə kəlˈɛkt hɪz ɹəwˈɔɹd ˈæftəɹ əʧˈivɪŋ ɐ nˈInti sˈɛvən pəɹsˈɛnt ˈævəɹɪʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Known online as \"Island Ock,\" Alselwi was born in Yemen and previously operated a Bronx deli from 2019 to 2022.",
+   "key": "f0dc0caf",
+   "text": "Known online as \"Island Ock,\" Alselwi was born in Yemen and previously operated a Bronx deli from 2019 to 2022.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/f0dc0caf.opus",
+   "ps": "nˈOn ˌɑnlˈIn æz “ ˈIlənd ˈɑk , ” ˈælsɛlwi wʌz bˈɔɹn ɪn jˈɛmən ænd pɹˈiviəsli ˈɑpəɹˌATᵻd ɐ bɹˈɑŋks dˈɛli fɹʌm twˈɛnti nˌIntˈin tə twˈɛnti twˈɛnti tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "He credits his brother with helping him overcome a difficult period in his life, an experience that informs his commitment to encouraging young people through perseverance and positive reinforcement.",
+   "key": "20496e86",
+   "text": "He credits his brother with helping him overcome a difficult period in his life, an experience that informs his commitment to encouraging young people through perseverance and positive reinforcement.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/20496e86.opus",
+   "ps": "hˌi kɹˈɛdəts hɪz bɹˈʌðəɹ wɪð hˈɛlpɪŋ hˌɪm ˌOvəɹkˈʌm ɐ dˈɪfəkəlt pˈɪɹiəd ɪn hɪz lˈIf , ɐn ɪkspˈɪɹiəns ðæt ɪnfˈɔɹmz hɪz kəmˈɪtmᵊnt tʊ ɪnkˈɜɹɪʤɪŋ jˈʌŋ pˈipᵊl θɹu pˌɜɹsəvˈɪɹəns ænd pˈɑzəTɪv ɹˌiənfˈɔɹsmᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Initially funded out of his own pocket, the program expanded through merchandise sales and a GoFundMe campaign launched in March 2025, which has raised over $550,000.",
+   "key": "a74cab2c",
+   "text": "Initially funded out of his own pocket, the program expanded through merchandise sales and a GoFundMe campaign launched in March 2025, which has raised over $550,000.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/a74cab2c.opus",
+   "ps": "ɪnˈɪʃᵊli fˈʌndᵻd ˈWt ʌv hɪz ˈOn pˈɑkət , ðə pɹˈOɡɹˌæm ɪkspˈændᵻd θɹu mˈɜɹʧəndˌIs sˈAlz ænd ɐ ɡˌOfˈʌndmˌi kæmpˈAn lˈɔnʧt ɪn mˈɑɹʧ twˈɛnti twˈɛnti fˈIv , wˌɪʧ hæz ɹˈAzd ˈOvəɹ  fˈIv hˈʌndɹəd fˈɪfti θˈWzᵊnd dˈɑləɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Alselwi hopes to use the funds to sustain rewards and expand opportunities for students.",
+   "key": "b571f35f",
+   "text": "Alselwi hopes to use the funds to sustain rewards and expand opportunities for students.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/b571f35f.opus",
+   "ps": "ˈælsɛlwi hˈOps tə jˈuz ðə fˈʌndz tə səstˈAn ɹəwˈɔɹdz ænd ɪkspˈænd ˌɑpəɹtˈunəTiz fɔɹ stˈudᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "With ambitions to take \"Grades for Grabs\" nationwide, Alselwi believes that small incentives can inspire lasting academic improvement.",
+   "key": "6df6aec0",
+   "text": "With ambitions to take \"Grades for Grabs\" nationwide, Alselwi believes that small incentives can inspire lasting academic improvement.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/6df6aec0.opus",
+   "ps": "wˌɪð æmbˈɪʃənz tə tˈAk “ ɡɹˈAdz fɔɹ ɡɹˈæbz ” nˌAʃənwˈId , ˈælsɛlwi bəlˈivz ðæt smˈɔl ɪnsˈɛntɪvz kæn ɪnspˈIəɹ lˈæstɪŋ ˌækədˈɛmɪk ɪmpɹˈuvmənt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "What started as one neighborhood student's motivation has become a movement demonstrating how community support can encourage young people to achieve their potential.",
+   "key": "8756bb2d",
+   "text": "What started as one neighborhood student's motivation has become a movement demonstrating how community support can encourage young people to achieve their potential.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/8756bb2d.opus",
+   "ps": "wˌʌt stˈɑɹTᵻd æz wˈʌn nˈAbəɹhˌʊd stˈudᵊnts mˌOTəvˈAʃən hæz bəkˈʌm ɐ mˈuvmᵊnt dˈɛmənstɹˌATɪŋ hˌW kəmjˈunəTi səpˈɔɹt kæn ɪnkˈɜɹɪʤ jˈʌŋ pˈipᵊl tʊ əʧˈiv ðɛɹ pətˈɛnʧᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Science has long relied on a slow, step-by-step trial-and-error process.",
+   "key": "9f695236",
+   "text": "Science has long relied on a slow, step-by-step trial-and-error process.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/9f695236.opus",
+   "ps": "sˈIəns hæz lˈɔŋ ɹᵻlˈId ˌɔn ɐ slˈO , stˈɛpbIstˈɛp tɹˈIᵊlændˈɛɹəɹ pɹˈɑsˌɛs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Developing a new molecule or material often takes decades of synthesis (合成), testing and redesigning.",
+   "key": "84c7c01b",
+   "text": "Developing a new molecule or material often takes decades of synthesis, testing and redesigning.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/84c7c01b.opus",
+   "ps": "dəvˈɛləpɪŋ ɐ nˈu mˈɑləkjˌul ɔɹ mətˈɪɹiəl ˈɔfᵊn tˈAks dˈɛkˌAdz ʌv sˈɪnθəsɪs , tˈɛstɪŋ ænd ɹˌidɪzˈInɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "A recent innovation, however, is replacing this laborious process: the self-driving laboratory.",
+   "key": "0a3f190c",
+   "text": "A recent innovation, however, is replacing this laborious process: the self-driving laboratory.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/0a3f190c.opus",
+   "ps": "ɐ ɹˈisᵊnt ˌɪnəvˈAʃən , hWˈɛvəɹ , ɪz ɹᵻplˈAsɪŋ ðɪs ləbˈɔɹiəs pɹˈɑsˌɛs : ðə sˌɛlfdɹˈIvɪŋ lˈæbɹətˌɔɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "By combining robotics, high-throughput experiments and artificial intelligence (AI) into a closed loop, these autonomous systems can design, run and interpret experiments with minimal human intervention.",
+   "key": "e2973ba3",
+   "text": "By combining robotics, high-throughput experiments and artificial intelligence (AI) into a closed loop, these autonomous systems can design, run and interpret experiments with minimal human intervention.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/e2973ba3.opus",
+   "ps": "bˌI kəmbˈInɪŋ ɹObˈɑTɪks , hˌIθɹˈupˌʊt ɪkspˈɛɹəmənts ænd ˌɑɹTəfˈɪʃᵊl ɪntˈɛləʤᵊns ( ˈAˌI ) ˈɪntu ɐ klˈOzd lˈup , ðiz ɔtˈɑnəməs sˈɪstəmz kæn dəzˈIn , ɹˈʌn ænd ɪntˈɜɹpɹət ɪkspˈɛɹəmənts wɪð mˈɪnəmᵊl hjˈumən ˌɪntəɹvˈɛnʧᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "The potential of this technology is striking.",
+   "key": "26615ec2",
+   "text": "The potential of this technology is striking.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/26615ec2.opus",
+   "ps": "ðə pətˈɛnʧᵊl ʌv ðɪs tɛknˈɑləʤi ɪz stɹˈIkɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "In traditional discovery, human judgment determines which variables to explore, a process limited by human speed and intuition.",
+   "key": "13d35e05",
+   "text": "In traditional discovery, human judgment determines which variables to explore, a process limited by human speed and intuition.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/13d35e05.opus",
+   "ps": "ɪn tɹədˈɪʃᵊnəl dəskˈʌvəɹi , hjˈumən ʤˈʌʤmənt dətˈɜɹmənz wˌɪʧ vˈɛɹiəbᵊlz tʊ ɪksplˈɔɹ , ɐ pɹˈɑsˌɛs lˈɪməTᵻd bI hjˈumən spˈid ænd ˌɪntuˈɪʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Self-driving labs, by contrast, use machine-learning models to analyze incoming data and decide the next step instantly.",
+   "key": "294ce6eb",
+   "text": "Self-driving labs, by contrast, use machine-learning models to analyze incoming data and decide the next step instantly.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/294ce6eb.opus",
+   "ps": "sˌɛlfdɹˈIvɪŋ lˈæbz , bI kˈɑntɹˌæst , jˈuz məʃˌinlˈɜɹnɪŋ mˈɑdᵊlz tʊ ˈænᵊlˌIz ˈɪnkˌʌmɪŋ dˈATə ænd dəsˈId ðə nˈɛkst stˈɛp ˈɪnstəntli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "An AI-driven microdroplet flow reactor, for instance, consumed 500 times less material than manual experiments while optimizing a complex nanoparticle synthesis in just one month.",
+   "key": "2384f754",
+   "text": "An AI driven microdroplet flow reactor, for instance, consumed 500 times less material than manual experiments while optimizing a complex nanoparticle synthesis in just one month.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/2384f754.opus",
+   "ps": "ɐn ˈAˌI dɹˈɪvən mˈIkɹOdɹˌɑplɪt flˈO ɹiˈæktəɹ , fɔɹ ˈɪnstᵊns , kənsˈumd fˈIv hˈʌndɹəd tˈImz lˈɛs mətˈɪɹiəl ðən mˈænjəwəl ɪkspˈɛɹəmənts wˌIl ˈɑptɪmˌIzɪŋ ɐ kˈɑmplˌɛks nˈænOpˌɑɹTəkᵊl sˈɪnθəsɪs ɪn ʤˈʌst wˈʌn mˈʌnθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Similarly, an automated network spanning multiple countries recently discovered a record-setting laser material, proving that these systems can match or even outperform top human scientists in such tasks.",
+   "key": "02c0c468",
+   "text": "Similarly, an automated network spanning multiple countries recently discovered a record-setting laser material, proving that these systems can match or even outperform top human scientists in such tasks.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/02c0c468.opus",
+   "ps": "sˈɪmᵊləɹli , ɐn ˈɔTəmˌATᵻd nˈɛtwˌɜɹk spˈænɪŋ mˈʌltəpᵊl kˈʌntɹiz ɹˈisᵊntli dəskˈʌvəɹd ɐ ɹˈɛkəɹdsˌɛTɪŋ lˈAzəɹ mətˈɪɹiəl , pɹˈuvɪŋ ðæt ðiz sˈɪstəmz kæn mˈæʧ ɔɹ ˈivən ˌWtpəɹfˈɔɹm tˈɑp hjˈumən sˈIəntɪsts ɪn sˈʌʧ tˈæsks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "However, the rise of self-driving labs exposes a central bottleneck.",
+   "key": "97c31966",
+   "text": "However, the rise of self-driving labs exposes a central bottleneck.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/97c31966.opus",
+   "ps": "hWˈɛvəɹ , ðə ɹˈIz ʌv sˌɛlfdɹˈIvɪŋ lˈæbz ɪkspˈOzᵻz ɐ sˈɛntɹəl bˈɑTəlnˌɛk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "While AI systems can generate hypotheses and suggest experiments in seconds, physical laboratory hardware cannot always keep pace.",
+   "key": "c0b70fd6",
+   "text": "While AI systems can generate hypotheses and suggest experiments in seconds, physical laboratory hardware cannot always keep pace.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/c0b70fd6.opus",
+   "ps": "wˌIl ˈAˌI sˈɪstəmz kæn ʤˈɛnəɹˌAt hIpˈɑθəsˌiz ænd səɡʤˈɛst ɪkspˈɛɹəmənts ɪn sˈɛkəndz , fˈɪzəkᵊl lˈæbɹətˌɔɹi hˈɑɹdwˌɛɹ kənˈɑt ˈɔlwˌAz kˈip pˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Conventional reactors and testing platforms remain difficult to scale and integrate with automated workflows.",
+   "key": "51485bb2",
+   "text": "Conventional reactors and testing platforms remain difficult to scale and integrate with automated workflows.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/51485bb2.opus",
+   "ps": "kənvˈɛnʧᵊnəl ɹiˈæktəɹz ænd tˈɛstɪŋ plˈætfˌɔɹmz ɹəmˈAn dˈɪfəkəlt tə skˈAl ænd ˈɪntəɡɹˌAt wɪð ˈɔTəmˌATᵻd wˈɜɹkflˌOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Furthermore, granting machines greater autonomy requires rigorous safety measures and transparent decision-making to prevent these powerful technologies from being concentrated among a few institutions.",
+   "key": "d4a01fb5",
+   "text": "Furthermore, granting machines greater autonomy requires rigorous safety measures and transparent decision-making to prevent these powerful technologies from being concentrated among a few institutions.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/d4a01fb5.opus",
+   "ps": "fˈɜɹðəɹmˌɔɹ , ɡɹˈæntɪŋ məʃˈinz ɡɹˈATəɹ ɔtˈɑnəmi ɹəkwˈIəɹz ɹˈɪɡəɹəs sˈAfti mˈɛʒəɹz ænd tɹænspˈɛɹənt dəsˈɪʒənmˌAkɪŋ tə pɹivˈɛnt ðiz pˈWəɹfᵊl tɛknˈɑləʤiz fɹʌm bˈiɪŋ kˈɑnsəntɹˌATᵻd əmˈʌŋ ɐ fjˈu ˌɪnstətˈuʃənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Despite these challenges, researchers stress that the goal is not to replace human scientists.",
+   "key": "fabbc1f2",
+   "text": "Despite these challenges, researchers stress that the goal is not to replace human scientists.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/fabbc1f2.opus",
+   "ps": "dəspˈIt ðiz ʧˈælənʤᵻz , ɹəsˈɜɹʧəɹz stɹˈɛs ðæt ðə ɡˈOl ɪz nˌɑt tə ɹəplˈAs hjˈumən sˈIəntɪsts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Instead, autonomous labs are envisioned to complement human capabilities.",
+   "key": "5af7fd6b",
+   "text": "Instead, autonomous labs are envisioned to complement human capabilities.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/5af7fd6b.opus",
+   "ps": "ɪnstˈɛd , ɔtˈɑnəməs lˈæbz ɑɹ ɪnvˈɪʒənd tə kˈɑmpləmˌɛnt hjˈumən kˌApəbˈɪləTiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Human researchers will set objectives and interpret evidence, while intelligent systems handle repetitive exploration.",
+   "key": "4fd1c23a",
+   "text": "Human researchers will set objectives and interpret evidence, while intelligent systems handle repetitive exploration.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/4fd1c23a.opus",
+   "ps": "hjˈumən ɹəsˈɜɹʧəɹz wɪl sˈɛt əbʤˈɛktɪvz ænd ɪntˈɜɹpɹət ˈɛvədᵊns , wˌIl ɪntˈɛləʤᵊnt sˈɪstəmz hˈændəl ɹəpˈɛTəTɪv ˌɛkspləɹˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "As these robotic systems evolve, they promise to free scientists from routine tasks, allowing them to focus on the creative and ethical dimensions of discovery.",
+   "key": "beefcd8a",
+   "text": "As these robotic systems evolve, they promise to free scientists from routine tasks, allowing them to focus on the creative and ethical dimensions of discovery.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/beefcd8a.opus",
+   "ps": "ˌæz ðiz ɹObˈɑTɪk sˈɪstəmz əvˈɔlv , ðA pɹˈɑməs tə fɹˈi sˈIəntɪsts fɹʌm ɹutˈin tˈæsks , əlˈWɪŋ ðˌɛm tə fˈOkəs ˌɔn ðə kɹiˈATɪv ænd ˈɛθəkəl dəmˈɛnʃənz ʌv dəskˈʌvəɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "In July, a 59-year-old blood cancer patient flew all the way from New Zealand to Shanghai to have his blood drawn.",
+   "key": "34d9e07f",
+   "text": "In July, a 59-year-old blood cancer patient flew all the way from New Zealand to Shanghai to have his blood drawn.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/34d9e07f.opus",
+   "ps": "ɪn ʤəlˈI , ɐ fˈɪfti nˈIn jˈɪɹ ˈOld blˈʌd kˈænsəɹ pˈAʃənt flˈu ˈɔl ðə wˈA fɹʌm nˈu zˈilənd tə ʃæŋhˈI tə hæv hɪz blˈʌd dɹˈɔn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "He was not seeking a second opinion from doctors.",
+   "key": "8e9ab1d7",
+   "text": "He was not seeking a second opinion from doctors.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/8e9ab1d7.opus",
+   "ps": "hˌi wʌz nˌɑt sˈikɪŋ ɐ sˈɛkənd əpˈɪnjᵊn fɹʌm dˈɑktəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Instead, he came for satri-cel, a treatment unavailable at any hospital back in his home country.",
+   "key": "1f04da40",
+   "text": "Instead, he came for satri-cel, a treatment unavailable at any hospital back in his home country.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/1f04da40.opus",
+   "ps": "ɪnstˈɛd , hi kˈAm fɔɹ sˈætɹisˈɛl , ɐ tɹˈitmənt ˌʌnəvˈAləbᵊl æt ˈɛni hˈɑspˌɪTᵊl bˈæk ɪn hɪz hˈOm kˈʌntɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "For him, this new therapy represented his most promising hope against this disease.",
+   "key": "857c84fe",
+   "text": "For him, this new therapy represented his most promising hope against this disease.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/857c84fe.opus",
+   "ps": "fˌɔɹ hˌɪm , ðɪs nˈu θˈɛɹəpi ɹˌɛpɹəzˈɛntᵻd hɪz mˈOst pɹˈɑməsɪŋ hˈOp əɡˈɛnst ðɪs dəzˈiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Approved in June by China's National Medical Products Administration, satri-cel marks the world's first CAR T-cell therapy to gain official permission for solid tumors (肿瘤).",
+   "key": "0e182866",
+   "text": "Approved in June by China's National Medical Products Administration, satri-cel marks the world's first CAR T-cell therapy to gain official permission for solid tumors.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/0e182866.opus",
+   "ps": "əpɹˈuvd ɪn ʤˈun bI ʧˈInəz nˈæʃənᵊl mˈɛdəkᵊl pɹˈɑdˌʌkts ədmˌɪnəstɹˈAʃən , sˈætɹisˈɛl mˈɑɹks ðə wˈɜɹldz fˈɜɹst kˈɑɹ tˈisˌɛl θˈɛɹəpi tə ɡˈAn əfˈɪʃᵊl pəɹmˈɪʃən fɔɹ sˈɑləd tˈuməɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "CAR-T therapy involves collecting T cells from a patient's blood and reprogramming them before reinfusing them into the body so that they can better recognize and attack cancer cells.",
+   "key": "31cac5a4",
+   "text": "CAR-T therapy involves collecting T cells from a patient's blood and reprogramming them before reinfusing them into the body so that they can better recognize and attack cancer cells.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/31cac5a4.opus",
+   "ps": "kˈɑɹtˌi θˈɛɹəpi ɪnvˈɑlvz kəlˈɛktɪŋ tˈi sˈɛlz fɹʌm ɐ pˈAʃənts blˈʌd ænd ɹᵻpɹˈOɡɹæmɪŋ ðˌɛm bəfˈɔɹ ɹˌiɪnfjˈuzɪŋ ðˌɛm ˈɪntu ðə bˈɑdi sˌO ðæt ðA kæn bˈɛTəɹ ɹˈɛkəɡnˌIz ænd ətˈæk kˈænsəɹ sˈɛlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "It creates a powerful targeted immune response inside the patient's body to fight tumors.",
+   "key": "9c3bece7",
+   "text": "It creates a powerful targeted immune response inside the patient's body to fight tumors.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/9c3bece7.opus",
+   "ps": "ˌɪt kɹiˈAts ɐ pˈWəɹfᵊl tˈɑɹɡəTᵻd ɪmjˈun ɹəspˈɑns ɪnsˈId ðə pˈAʃənts bˈɑdi tə fˈIt tˈuməɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Medical experts view the approval as a landmark leap for China's biotechnology field.",
+   "key": "520f9e1f",
+   "text": "Medical experts view the approval as a landmark leap for China's biotechnology field.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/520f9e1f.opus",
+   "ps": "mˈɛdəkᵊl ˈɛkspˌɜɹts vjˈu ði əpɹˈuvᵊl æz ɐ lˈændmˌɑɹk lˈip fɔɹ ʧˈInəz bˌIOtˌɛknˈɑləʤi fˈild ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Still, this remarkable achievement did not emerge out of thin air.",
+   "key": "d4ad3b9d",
+   "text": "Still, this remarkable achievement did not emerge out of thin air.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/d4ad3b9d.opus",
+   "ps": "stˈɪl , ðɪs ɹəmˈɑɹkəbᵊl əʧˈivmᵊnt dˈɪd nˌɑt əmˈɜɹʤ ˈWt ʌv θˈɪn ˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Globally, 17 commercial CAR-T products have been launched, nine of which have won approval in China, and seven are domestically developed.",
+   "key": "6c6d7d83",
+   "text": "Globally, 17 commercial CAR-T products have been launched, nine of which have won approval in China, and seven are domestically developed.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/6c6d7d83.opus",
+   "ps": "ɡlˈObəli , sˌɛvəntˈin kəmˈɜɹʃəl kˈɑɹtˌi pɹˈɑdˌʌkts hæv bɪn lˈɔnʧt , nˈIn ʌv wˌɪʧ hæv wˈʌn əpɹˈuvᵊl ɪn ʧˈInə , ænd sˈɛvən ɑɹ dəmˈɛstəkᵊli dəvˈɛləpt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "China now keeps pace with the United States in this competitive field.",
+   "key": "1d66c709",
+   "text": "China now keeps pace with the United States in this competitive field.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/1d66c709.opus",
+   "ps": "ʧˈInə nˈW kˈips pˈAs wɪð ðə junˈITᵻd stˈAts ɪn ðɪs kəmpˈɛTəTɪv fˈild ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Among the top ten institutions leading the world's 1,520 CAR-T research projects, half are based on the Chinese mainland.",
+   "key": "8721914f",
+   "text": "Among the top ten institutions leading the world's 1,520 CAR-T research projects, half are based on the Chinese mainland.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/8721914f.opus",
+   "ps": "əmˈʌŋ ðə tˈɑp tˈɛn ˌɪnstətˈuʃənz lˈidɪŋ ðə wˈɜɹldz wˈʌn θˈWzᵊnd fˈIv hˈʌndɹəd twˈɛnti kˈɑɹtˌi ɹˈisˌɜɹʧ pɹˈɑʤˌɛkts , hˈæf ɑɹ bˈAst ˌɔn ðə ʧˌInˈiz mˈAnlˌænd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "The Shenzhen Geno-Immune Medical Institute ranks first, with 98 ongoing projects.",
+   "key": "27de6c81",
+   "text": "The Shenzhen Geno-Immune Medical Institute ranks first, with 98 ongoing projects.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/27de6c81.opus",
+   "ps": "ðə ʃˌɛnʤˈɛn ʤˈinOɪmjˈun mˈɛdəkᵊl ˈɪnstətˌut ɹˈæŋks fˈɜɹst , wɪð nˈInti ˈAt ˈɔnɡˌOɪŋ pɹˈɑʤˌɛkts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "A large patient pool, shortened trial periods and improved insurance coverage have turned China into the world's busiest testing ground for such therapies.",
+   "key": "108bb19e",
+   "text": "A large patient pool, shortened trial periods and improved insurance coverage have turned China into the world's busiest testing ground for such therapies.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/108bb19e.opus",
+   "ps": "ɐ lˈɑɹʤ pˈAʃənt pˈul , ʃˈɔɹtᵊnd tɹˈIᵊl pˈɪɹiədz ænd ɪmpɹˈuvd ɪnʃˈʊɹəns kˈʌvəɹɪʤ hæv tˈɜɹnd ʧˈInə ˈɪntu ðə wˈɜɹldz bˈɪziᵻst tˈɛstɪŋ ɡɹˈWnd fɔɹ sˈʌʧ θˈɛɹəpiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "One industry forecast estimates its market value will hit $16.18 billion by 2035, compared with $900 million last year.",
+   "key": "bc5be64a",
+   "text": "One industry forecast estimates its market value will hit $16.18 billion by 2035, compared with $900 million last year.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/bc5be64a.opus",
+   "ps": "wˈʌn ˈɪndəstɹi fˈɔɹkˌæst ˈɛstəmˌAts ɪts mˈɑɹkət vˈælju wɪl hˈɪt  sˌɪkstˈin pYnt wˈʌn ˈAt bˈɪljən dˈɑləɹz bI twˈɛnti θˈɜɹTi fˈIv , kəmpˈɛɹd wɪð  nˈIn hˈʌndɹəd mˈɪljᵊn dˈɑləɹz lˈæst jˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Even so, the therapy accessible in Shanghai has not yet become available worldwide.",
+   "key": "51513c83",
+   "text": "Even so, the therapy accessible in Shanghai has not yet become available worldwide.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/51513c83.opus",
+   "ps": "ˈivən sˌO , ðə θˈɛɹəpi əksˈɛsəbᵊl ɪn ʃæŋhˈI hæz nˌɑt jˈɛt bəkˈʌm əvˈAləbᵊl wˈɜɹᵊldwˌId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Regulators in different regions hold different classification standards for it.",
+   "key": "6a25a694",
+   "text": "Regulators in different regions hold different classification standards for it.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/6a25a694.opus",
+   "ps": "ɹˈɛɡjəlˌATəɹz ɪn dˈɪfəɹənt ɹˈiʤᵊnz hˈOld dˈɪfəɹənt klˌæsəfəkˈAʃən stˈændəɹdz fɔɹ ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "More troublesome, this \"living drug\", produced from a patient's own cells, cannot be packaged and transported like ordinary pills.",
+   "key": "377f8fbf",
+   "text": "More troublesome, this \"living drug\", produced from a patient's own cells, cannot be packaged and transported like ordinary pills.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/377f8fbf.opus",
+   "ps": "mˈɔɹ tɹˈʌbᵊlsəm , ðɪs “ lˈɪvɪŋ dɹˈʌɡ ” , pɹədˈust fɹʌm ɐ pˈAʃənts ˈOn sˈɛlz , kənˈɑt bi pˈækɪʤd ænd tɹænspˈɔɹTᵻd lˈIk ˈɔɹdᵊnˌɛɹi pˈɪlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Besides, with a price of nearly one million yuan per dose, it remains out of reach for most patients, both inside and outside China.",
+   "key": "a1a1ddc9",
+   "text": "Besides, with a price of nearly one million yuan per dose, it remains out of reach for most patients, both inside and outside China.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/a1a1ddc9.opus",
+   "ps": "bəsˈIdz , wɪð ɐ pɹˈIs ʌv nˈɪɹli wˈʌn mˈɪljᵊn juˈɑn pɜɹ dˈOs , ɪt ɹəmˈAnz ˈWt ʌv ɹˈiʧ fɔɹ mˈOst pˈAʃənts , bˈOθ ɪnsˈId ænd ˌWtsˈId ʧˈInə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "It remains to be seen whether the therapy can serve more patients across the globe.",
+   "key": "42f7ec72",
+   "text": "It remains to be seen whether the therapy can serve more patients across the globe.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/42f7ec72.opus",
+   "ps": "ˌɪt ɹəmˈAnz tə bi sˈin wˈɛðəɹ ðə θˈɛɹəpi kæn sˈɜɹv mˈɔɹ pˈAʃənts əkɹˈɔs ðə ɡlˈOb ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "When strong emotions strike, your first instinct may be to analyze them closely.",
+   "key": "43a4f689",
+   "text": "When strong emotions strike, your first instinct may be to analyze them closely.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/43a4f689.opus",
+   "ps": "wˌɛn stɹˈɔŋ əmˈOʃənz stɹˈIk , jʊɹ fˈɜɹst ˈɪnstɪŋkt mˈA bi tʊ ˈænᵊlˌIz ðˌɛm klˈOsli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Yet psychologists have found that overthinking intense feelings only strengthens their influence.",
+   "key": "ede86788",
+   "text": "Yet psychologists have found that overthinking intense feelings only strengthens their influence.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/ede86788.opus",
+   "ps": "jˈɛt sIkˈɑləʤɪsts hæv fˈWnd ðæt ˌOvəɹθˈɪŋkɪŋ ɪntˈɛns fˈilɪŋz ˈOnli stɹˈɛŋθᵊnz ðɛɹ ˈɪnflʊəns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Still, many people keep trying to reason their way out.",
+   "key": "9b8d8225",
+   "text": "Still, many people keep trying to reason their way out.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/9b8d8225.opus",
+   "ps": "stˈɪl , mˈɛni pˈipᵊl kˈip tɹˈIɪŋ tə ɹˈizᵊn ðɛɹ wˈA ˈWt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "A technique called psychological distancing offers a different route: stepping back from the emotion so that you can see it without being swallowed by it.",
+   "key": "01a4b44a",
+   "text": "A technique called psychological distancing offers a different route: stepping back from the emotion so that you can see it without being swallowed by it.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/01a4b44a.opus",
+   "ps": "ɐ tɛknˈik kˈɔld sˌIkəlˈɑʤəkᵊl dˈɪstənsɪŋ ˈɔfəɹz ɐ dˈɪfəɹənt ɹˈut : stˈɛpɪŋ bˈæk fɹʌm ði əmˈOʃən sˌO ðæt ju kæn sˈi ɪt wɪðˈWt bˈiɪŋ swˈɑlOd bI ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "One simple method is to talk to yourself in the third person.",
+   "key": "55ada62d",
+   "text": "One simple method is to talk to yourself in the third person.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/55ada62d.opus",
+   "ps": "wˈʌn sˈɪmpəl mˈɛθəd ɪz tə tˈɔk tə jəɹsˈɛlf ɪn ðə θˈɜɹd pˈɜɹsᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Instead of saying \"I am anxious\", for example, you can address yourself by name: \"Why is Tom anxious right now?\"",
+   "key": "6b314e7e",
+   "text": "Instead of saying \"I am anxious\", for example, you can address yourself by name: \"Why is Tom anxious right now?\"",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/6b314e7e.opus",
+   "ps": "ɪnstˈɛd ʌv sˈAɪŋ “ ˌI ɐm ˈæŋʃəs ” , fɔɹ ɪɡzˈæmpəl , ju kæn ədɹˈɛs jəɹsˈɛlf bI nˈAm : “ wˌI ɪz tˈɑm ˈæŋʃəs ɹˈIt nˈW ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "This small change in language creates mental space between you and your feelings.",
+   "key": "ca7985a9",
+   "text": "This small change in language creates mental space between you and your feelings.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/ca7985a9.opus",
+   "ps": "ðˌɪs smˈɔl ʧˈAnʤ ɪn lˈæŋɡwɪʤ kɹiˈAts mˈɛntᵊl spˈAs bətwˈin ju ænd jʊɹ fˈilɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Studies show that people who use this way of thinking feel less stressed and make wiser decisions.",
+   "key": "afbc7058",
+   "text": "Studies show that people who use this way of thinking feel less stressed and make wiser decisions.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/afbc7058.opus",
+   "ps": "stˈʌdiz ʃˈO ðæt pˈipᵊl hˌu jˈuz ðɪs wˈA ʌv θˈɪŋkɪŋ fˈil lˈɛs stɹˈɛst ænd mˌAk wˈIzəɹ dəsˈɪʒᵊnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Another way to gain distance is to project yourself into the future.",
+   "key": "280b7e3b",
+   "text": "Another way to gain distance is to project yourself into the future.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/280b7e3b.opus",
+   "ps": "ənˈʌðəɹ wˈA tə ɡˈAn dˈɪstᵊns ɪz tə pɹəʤˈɛkt jəɹsˈɛlf ˈɪntu ðə fjˈuʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Ask whether this trouble will still matter in a week, a month or a year from now — or whether it will fade with time.",
+   "key": "06c021d7",
+   "text": "Ask whether this trouble will still matter in a week, a month or a year from now, or whether it will fade with time.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/06c021d7.opus",
+   "ps": "ˈæsk wˈɛðəɹ ðɪs tɹˈʌbᵊl wɪl stˈɪl mˈæTəɹ ɪn ɐ wˈik , ɐ mˈʌnθ ɔɹ ɐ jˈɪɹ fɹʌm nˈW , ɔɹ wˈɛðəɹ ɪt wɪl fˈAd wɪð tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "This helps you see the situation as a temporary chapter.",
+   "key": "6fba0ec7",
+   "text": "This helps you see the situation as a temporary chapter.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/6fba0ec7.opus",
+   "ps": "ðˌɪs hˈɛlps ju sˈi ðə sˌɪʧəwˈAʃən æz ɐ tˈɛmpəɹˌɛɹi ʧˈæptəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "From that wider perspective, the current difficulty often shrinks to a manageable size.",
+   "key": "b39b9196",
+   "text": "From that wider perspective, the current difficulty often shrinks to a manageable size.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/b39b9196.opus",
+   "ps": "fɹˌʌm ðˈæt wˈIdəɹ pəɹspˈɛktɪv , ðə kˈɜɹənt dˈɪfəkəlti ˈɔfᵊn ʃɹˈɪŋks tə ɐ mˈænəʤəbᵊl sˈIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "It does not mean the problem disappears, but your ability to handle it improves.",
+   "key": "37383ee4",
+   "text": "It does not mean the problem disappears, but your ability to handle it improves.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/37383ee4.opus",
+   "ps": "ˌɪt dˈʌz nˌɑt mˈin ðə pɹˈɑbləm dˌɪsəpˈɪɹz , bˌʌt jʊɹ əbˈɪləTi tə hˈændəl ɪt ɪmpɹˈuvz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "You can also reinterpret what your body is telling you.",
+   "key": "ee64424e",
+   "text": "You can also reinterpret what your body is telling you.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/ee64424e.opus",
+   "ps": "jˌu kæn ˈɔlsO ɹˌiəntˈɜɹpɹət wˌʌt jʊɹ bˈɑdi ɪz tˈɛlɪŋ ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "A racing heart before a speech is not necessarily a sign that you will fail.",
+   "key": "716df877",
+   "text": "A racing heart before a speech is not necessarily a sign that you will fail.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/716df877.opus",
+   "ps": "ɐ ɹˈAsɪŋ hˈɑɹt bəfˈɔɹ ɐ spˈiʧ ɪz nˌɑt nˌɛsəsˈɛɹəli ɐ sˈIn ðæt ju wɪl fˈAl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Instead, it may be your body preparing you to meet a challenge.",
+   "key": "220d0aa8",
+   "text": "Instead, it may be your body preparing you to meet a challenge.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/220d0aa8.opus",
+   "ps": "ɪnstˈɛd , ɪt mˈA bi jʊɹ bˈɑdi pɹɪpˈɛɹɪŋ ju tə mˈit ɐ ʧˈælənʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "When you label the same physical reaction as \"excitement\" rather than \"fear\", your performance may actually improve.",
+   "key": "76def47f",
+   "text": "When you label the same physical reaction as \"excitement\" rather than \"fear\", your performance may actually improve.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/76def47f.opus",
+   "ps": "wˌɛn ju lˈAbəl ðə sˈAm fˈɪzəkᵊl ɹiˈækʃən æz “ ɪksˈItmənt ” ɹˈæðəɹ ðən “ fˈɪɹ ” , jʊɹ pəɹfˈɔɹməns mˈA ˈækʧəwəli ɪmpɹˈuv ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Psychological distancing is not about avoiding emotions or pretending they do not exist.",
+   "key": "a811a0b1",
+   "text": "Psychological distancing is not about avoiding emotions or pretending they do not exist.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/a811a0b1.opus",
+   "ps": "sˌIkəlˈɑʤəkᵊl dˈɪstənsɪŋ ɪz nˌɑt əbˈWt əvˈYdɪŋ əmˈOʃənz ɔɹ pɹɪtˈɛndɪŋ ðA dˈu nˌɑt ɪɡzˈɪst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "It is about changing your relationship with them.",
+   "key": "1b4b3db1",
+   "text": "It is about changing your relationship with them.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/1b4b3db1.opus",
+   "ps": "ˌɪt ɪz əbˈWt ʧˈAnʤɪŋ jʊɹ ɹəlˈAʃənʃˌɪp wɪð ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "As a result, you can respond rather than react.",
+   "key": "c132eeb3",
+   "text": "As a result, you can respond rather than react.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/c132eeb3.opus",
+   "ps": "ˌæz ɐ ɹəzˈʌlt , ju kæn ɹəspˈɑnd ɹˈæðəɹ ðən ɹiˈækt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Practiced regularly, it can become a reliable tool for staying calm when life feels overwhelming.",
+   "key": "680ae677",
+   "text": "Practiced regularly, it can become a reliable tool for staying calm when life feels overwhelming.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/680ae677.opus",
+   "ps": "pɹˈæktəst ɹˈɛɡjələɹli , ɪt kæn bəkˈʌm ɐ ɹəlˈIəbᵊl tˈul fɔɹ stˈAɪŋ kˈɑm wˌɛn lˈIf fˈilz ˌOvəɹhwˈɛlmɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "A 23-year-old Virginia Union University graduate, Jaiden Picot, crossed the graduation stage with the help of an exoskeleton (外骨骼), nearly two years after an accident left him paralyzed from the chest down.",
+   "key": "5b097fcb",
+   "text": "A 23-year-old Virginia Union University graduate, Jaiden Picot, crossed the graduation stage with the help of an exoskeleton, nearly two years after an accident left him paralyzed from the chest down.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/5b097fcb.opus",
+   "ps": "ɐ twˈɛnti θɹˈi jˈɪɹ ˈOld vəɹʤˈɪnjə jˈunjən jˌunəvˈɜɹsəTi ɡɹˈæʤəwət , ʤˈAdən pˈikˌO , kɹˈɔst ðə ɡɹˌæʤʊˈAʃən stˈAʤ wɪð ðə hˈɛlp ʌv ɐn ˌɛksəskˈɛlətᵊn , nˈɪɹli tˈu jˈɪɹz ˈæftəɹ ɐn ˈæksədᵊnt lˈɛft hˌɪm pˈɛɹəlˌIzd fɹʌm ðə ʧˈɛst dˌWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "In August 2024, Picot sustained a spinal injury and nerve damage after being struck by a truck while riding an electric scooter.",
+   "key": "0d327b24",
+   "text": "In August 2024, Picot sustained a spinal injury and nerve damage after being struck by a truck while riding an electric scooter.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/0d327b24.opus",
+   "ps": "ɪn ˈɔɡəst twˈɛnti twˈɛnti fˈɔɹ , pˈikˌO səstˈAnd ɐ spˈInᵊl ˈɪnʤəɹi ænd nˈɜɹv dˈæmɪʤ ˈæftəɹ bˈiɪŋ stɹˈʌk bI ɐ tɹˈʌk wˌIl ɹˈIdɪŋ ɐn əlˈɛktɹɪk skˈuTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Despite the challenges, he resolved to complete his education while undergoing daily physical and occupational therapy at Richmond's Sheltering Arms Institute.",
+   "key": "7e548e30",
+   "text": "Despite the challenges, he resolved to complete his education while undergoing daily physical and occupational therapy at Richmond's Sheltering Arms Institute.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/7e548e30.opus",
+   "ps": "dəspˈIt ðə ʧˈælənʤᵻz , hi ɹəzˈɔlvd tə kəmplˈit hɪz ˌɛʤəkˈAʃən wˌIl ˌʌndəɹɡˈOɪŋ dˈAli fˈɪzəkᵊl ænd ˌɑkjəpˈAʃənᵊl θˈɛɹəpi æt ɹˈɪʧməndz ʃˈɛltəɹɪŋ ˈɑɹmz ˈɪnstətˌut ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Inspired by other patients using exoskeleton technology, Picot began training with the device, which responded to his swinging to help him stand and walk.",
+   "key": "925e81fc",
+   "text": "Inspired by other patients using exoskeleton technology, Picot began training with the device, which responded to his swinging to help him stand and walk.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/925e81fc.opus",
+   "ps": "ɪnspˈIəɹd bI ˈʌðəɹ pˈAʃənts jˈuzɪŋ ˌɛksəskˈɛlətᵊn tɛknˈɑləʤi , pˈikˌO bəɡˈæn tɹˈAnɪŋ wɪð ðə dəvˈIs , wˌɪʧ ɹəspˈɑndᵻd tə hɪz swˈɪŋɪŋ tə hˈɛlp hˌɪm stˈænd ænd wˈɔk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Although he initially struggled with medical complications and movement, he trained hard every day to build up the strength needed to use it.",
+   "key": "b40d88ec",
+   "text": "Although he initially struggled with medical complications and movement, he trained hard every day to build up the strength needed to use it.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/b40d88ec.opus",
+   "ps": "ɔlðˈO hi ɪnˈɪʃᵊli stɹˈʌɡᵊld wɪð mˈɛdəkᵊl kˌɑmpləkˈAʃənz ænd mˈuvmᵊnt , hi tɹˈAnd hˈɑɹd ˈɛvəɹi dˈA tə bˈɪld ˌʌp ðə stɹˈɛŋθ nˈidᵻd tə jˈuz ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Balancing recovery and full-time studies, Picot attended classes online from the hospital and refused to abandon his academic goals.",
+   "key": "7dc539ee",
+   "text": "Balancing recovery and full-time studies, Picot attended classes online from the hospital and refused to abandon his academic goals.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/7dc539ee.opus",
+   "ps": "bˈælənsɪŋ ɹəkˈʌvəɹi ænd fˌʊltˈIm stˈʌdiz , pˈikˌO ətˈɛndᵻd klˈæsᵻz ˌɑnlˈIn fɹʌm ðə hˈɑspˌɪTᵊl ænd ɹəfjˈuzd tʊ əbˈændən hɪz ˌækədˈɛmɪk ɡˈOlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "His resolution shone through at an emotional graduation ceremony, where he walked across the stage with the exoskeleton.",
+   "key": "326d24a9",
+   "text": "His resolution shone through at an emotional graduation ceremony, where he walked across the stage with the exoskeleton.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/326d24a9.opus",
+   "ps": "hˌɪz ɹˌɛzəlˈuʃən ʃˈOn θɹu æt ɐn əmˈOʃᵊnəl ɡɹˌæʤʊˈAʃən sˈɛɹəmˌOni , wˌɛɹ hi wˈɔkt əkɹˈɔs ðə stˈAʤ wɪð ði ˌɛksəskˈɛlətᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "His mother, Akilah Parker, expressed immense pride in her son for believing in himself and braving the difficulties.",
+   "key": "9321dcaf",
+   "text": "His mother, Akilah Parker, expressed immense pride in her son for believing in himself and braving the difficulties.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/9321dcaf.opus",
+   "ps": "hˌɪz mˈʌðəɹ , əkˈɪlə pˈɑɹkəɹ , ɪkspɹˈɛst ɪmˈɛns pɹˈId ɪn hɜɹ sˈʌn fɔɹ bᵻlˈivɪŋ ɪn hɪmsˈɛlf ænd bɹˈAvɪŋ ðə dˈɪfəkəltiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Having earned his degree, Picot now plans to pursue a career in real estate, with a particular interest in helping people with disabilities find accessible homes suited to their needs.",
+   "key": "1410775f",
+   "text": "Having earned his degree, Picot now plans to pursue a career in real estate, with a particular interest in helping people with disabilities find accessible homes suited to their needs.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/1410775f.opus",
+   "ps": "hˈævɪŋ ˈɜɹnd hɪz dəɡɹˈi , pˈikˌO nˈW plˈænz tə pəɹsˈu ɐ kəɹˈɪɹ ɪn ɹˈiᵊl əstˈAt , wɪð ɐ pəɹtˈɪkjələɹ ˈɪntɹəst ɪn hˈɛlpɪŋ pˈipᵊl wɪð dˌɪsəbˈɪləTiz fˈInd əksˈɛsəbᵊl hˈOmz sˈuTᵻd tə ðɛɹ nˈidz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Picot hopes his journey will inspire others facing tough circumstances, reminding them that challenges can be overcome through determination and perseverance.",
+   "key": "7ee27814",
+   "text": "Picot hopes his journey will inspire others facing tough circumstances, reminding them that challenges can be overcome through determination and perseverance.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/7ee27814.opus",
+   "ps": "pˈikˌO hˈOps hɪz ʤˈɜɹni wɪl ɪnspˈIəɹ ˈʌðəɹz fˈAsɪŋ tˈʌf sˈɜɹkəmstˌænsᵻz , ɹᵻmˈIndɪŋ ðˌɛm ðæt ʧˈælənʤᵻz kæn bi ˌOvəɹkˈʌm θɹu dətˌɜɹmənˈAʃən ænd pˌɜɹsəvˈɪɹəns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar",
+   "en": "A move created by Chinese internet users — \"Shanshen Step\" — has become a viral hit.",
+   "key": "21fc849f",
+   "text": "A move created by Chinese internet users, \"Shanshen Step\", has become a viral hit.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/21fc849f.opus",
+   "ps": "ɐ mˈuv kɹiˈATᵻd bI ʧˌInˈiz ˈɪntəɹnˌɛt jˈuzəɹz , “ ʃˌɑnʃˈən stˈɛp ” , hæz bəkˈʌm ɐ vˈIɹəl hˈɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar",
+   "en": "The clips have spread rapidly online, inspiring millions of people to give Chinese folk dance a try.",
+   "key": "217aef5a",
+   "text": "The clips have spread rapidly online, inspiring millions of people to give Chinese folk dance a try.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/217aef5a.opus",
+   "ps": "ðə klˈɪps hæv spɹˈɛd ɹˈæpədli ˌɑnlˈIn , ɪnspˈIəɹɪŋ mˈɪljənz ʌv pˈipᵊl tə ɡˈɪv ʧˌInˈiz fˈOk dˈæns ɐ tɹˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar",
+   "en": "Over the past few months, some users have joked that mastering the \"Shanshen Step\" could help them squeeze into a packed rush-hour subway train, while others have turned the move into playful routines, which mock (模仿) the idea of sneaking away from work.",
+   "key": "ebbd1616",
+   "text": "Over the past few months, some users have joked that mastering the \"Shanshen Step\" could help them squeeze into a packed rush-hour subway train, while others have turned the move into playful routines, which mock the idea of sneaking away from work.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/ebbd1616.opus",
+   "ps": "ˈOvəɹ ðə pˈæst fjˈu mˈʌnθs , sˌʌm jˈuzəɹz hæv ʤˈOkt ðæt mˈæstəɹɪŋ ðə “ ʃˌɑnʃˈən stˈɛp ” kʊd hˈɛlp ðˌɛm skwˈiz ˈɪntu ɐ pˈækt ɹˌʌʃˈWəɹ sˈʌbwˌA tɹˈAn , wˌIl ˈʌðəɹz hæv tˈɜɹnd ðə mˈuv ˈɪntu plˈAfᵊl ɹutˈinz , wˌɪʧ mˈɑk ði Idˈiə ʌv snˈikɪŋ əwˈA fɹʌm wˈɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar",
+   "en": "The trend has taken on a life of its own, with people adding their own twists and even AI-generated variations to make it more fun.",
+   "key": "f59a4800",
+   "text": "The trend has taken on a life of its own, with people adding their own twists and even AI generated variations to make it more fun.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/f59a4800.opus",
+   "ps": "ðə tɹˈɛnd hæz tˈAkən ˌɔn ɐ lˈIf ʌv ɪts ˈOn , wɪð pˈipᵊl ˈædɪŋ ðɛɹ ˈOn twˈɪsts ænd ˈivən ˈAˌI ʤˈɛnəɹˌATᵻd vˌɛɹiˈAʃənz tə mˌAk ɪt mˈɔɹ fˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar",
+   "en": "But the move is no internet invention.",
+   "key": "5cbeb6f8",
+   "text": "But the move is no internet invention.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/5cbeb6f8.opus",
+   "ps": "bˌʌt ðə mˈuv ɪz nˈO ˈɪntəɹnˌɛt ɪnvˈɛnʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar",
+   "en": "It was filmed years ago as part of teaching materials.",
+   "key": "44822abe",
+   "text": "It was filmed years ago as part of teaching materials.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/44822abe.opus",
+   "ps": "ˌɪt wʌz fˈɪlmd jˈɪɹz əɡˈO æz pˈɑɹt ʌv tˈiʧɪŋ mətˈɪɹiəlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar",
+   "en": "Tian Lu, a professor at the Beijing Dance Academy who took part in the original recordings, said it came from huagudeng (花鼓灯), a traditional folk dance in Anhui Province.",
+   "key": "71a256b6",
+   "text": "Tian Lu, a professor at the Beijing Dance Academy who took part in the original recordings, said it came from huagudeng, a traditional folk dance in Anhui Province.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/71a256b6.opus",
+   "ps": "tjˈɛn lˈu , ɐ pɹəfˈɛsəɹ æt ðə bˌAʤˈɪŋ dˈæns əkˈædəmi hˌu tˈʊk pˈɑɹt ɪn ði əɹˈɪʤənᵊl ɹəkˈɔɹdɪŋz , sˈɛd ɪt kˈAm fɹʌm hwˌɑɡˌudˈəŋ , ɐ tɹədˈɪʃᵊnəl fˈOk dˈæns ɪn ˌɑnhwˈA pɹˈɑvᵊns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar",
+   "en": "The \"Shanshen Step\" involves a sudden movement of the body and a change of direction; in folk performance it forms part of one continuous movement composed of several basic motions.",
+   "key": "7aeaf17f",
+   "text": "The \"Shanshen Step\" involves a sudden movement of the body and a change of direction; in folk performance it forms part of one continuous movement composed of several basic motions.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/7aeaf17f.opus",
+   "ps": "ðə “ ʃˌɑnʃˈən stˈɛp ” ɪnvˈɑlvz ɐ sˈʌdᵊn mˈuvmᵊnt ʌv ðə bˈɑdi ænd ɐ ʧˈAnʤ ʌv dəɹˈɛkʃən ; ɪn fˈOk pəɹfˈɔɹməns ɪt fˈɔɹmz pˈɑɹt ʌv wˈʌn kəntˈɪnjəwəs mˈuvmᵊnt kəmpˈOzd ʌv sˈɛvəɹəl bˈAsɪk mˈOʃənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar",
+   "en": "The step, which has taken off online, requires dancers to shift their center of gravity quickly.",
+   "key": "cdbf68f5",
+   "text": "The step, which has taken off online, requires dancers to shift their center of gravity quickly.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/cdbf68f5.opus",
+   "ps": "ðə stˈɛp , wˌɪʧ hæz tˈAkən ˈɔf ˌɑnlˈIn , ɹəkwˈIəɹz dˈænsəɹz tə ʃˈɪft ðɛɹ sˈɛntəɹ ʌv ɡɹˈævəTi kwˈɪkli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar",
+   "en": "Learners are taught to initiate movement through a controlled tilt (倾斜) of the body.",
+   "key": "eaaf04f0",
+   "text": "Learners are taught to initiate movement through a controlled tilt of the body.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/eaaf04f0.opus",
+   "ps": "lˈɜɹnəɹz ɑɹ tˈɔt tʊ ɪnˈɪʃiˌAt mˈuvmᵊnt θɹu ɐ kəntɹˈOld tˈɪlt ʌv ðə bˈɑdi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-grammar",
+   "en": "Its popularity has spread far beyond dance studios, and schools across the country now teach it in PE classes.",
+   "key": "3e80670b",
+   "text": "Its popularity has spread far beyond dance studios, and schools across the country now teach it in PE classes.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/3e80670b.opus",
+   "ps": "ˌɪts pˌɑpjəlˈɛɹəTi hæz spɹˈɛd fˈɑɹ bijˈɑnd dˈæns stˈudiOz , ænd skˈulz əkɹˈɔs ðə kˈʌntɹi nˈW tˈiʧ ɪt ɪn pˌi ˈi klˈæsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing-applied",
+   "en": "Dear Sir or Madam,",
+   "key": "4e3fd5f8",
+   "text": "Dear Sir or Madam.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/4e3fd5f8.opus",
+   "ps": "dˈɪɹ sˌɜɹ ɔɹ mˈædəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing-applied",
+   "en": "I'm Li Hua, a senior student from Class 3.",
+   "key": "dbe4c736",
+   "text": "I'm Li Hua, a senior student from Class 3.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/dbe4c736.opus",
+   "ps": "ˌIm lˈi hwˈɑ , ɐ sˈinjəɹ stˈudᵊnt fɹʌm klˈæs θɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing-applied",
+   "en": "Learning that our English Club is recruiting a student assistant, I'm writing to apply for the position.",
+   "key": "4771626b",
+   "text": "Learning that our English Club is recruiting a student assistant, I'm writing to apply for the position.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/4771626b.opus",
+   "ps": "lˈɜɹnɪŋ ðæt ˌWəɹ ˈɪŋɡlɪʃ klˈʌb ɪz ɹᵻkɹˈuTɪŋ ɐ stˈudᵊnt əsˈɪstᵊnt , ˌIm ɹˈITɪŋ tʊ əplˈI fɔɹ ðə pəzˈɪʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing-applied",
+   "en": "I believe I am well qualified for the job.",
+   "key": "6446f32a",
+   "text": "I believe I am well qualified for the job.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/6446f32a.opus",
+   "ps": "ˌI bəlˈiv ˌI ɐm wˈɛl kwˈɑləfˌId fɔɹ ðə ʤˈɑb ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing-applied",
+   "en": "First, I have a good command of spoken English, which enables me to organize daily oral activities smoothly.",
+   "key": "264f174c",
+   "text": "First, I have a good command of spoken English, which enables me to organize daily oral activities smoothly.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/264f174c.opus",
+   "ps": "fˈɜɹst , ˌI hæv ɐ ɡˈʊd kəmˈænd ʌv spˈOkən ˈɪŋɡlɪʃ , wˌɪʧ ɪnˈAbᵊlz mˌi tʊ ˈɔɹɡənˌIz dˈAli ˈɔɹᵊl æktˈɪvəTiz smˈuðli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing-applied",
+   "en": "Besides, having worked as a volunteer at last term's English Corner, I gained valuable experience in coordinating with foreign teachers.",
+   "key": "4179344e",
+   "text": "Besides, having worked as a volunteer at last term's English Corner, I gained valuable experience in coordinating with foreign teachers.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/4179344e.opus",
+   "ps": "bəsˈIdz , hˈævɪŋ wˈɜɹkt æz ɐ vˌɑləntˈɪɹ æt lˈæst tˈɜɹmz ˈɪŋɡlɪʃ kˈɔɹnəɹ , ˌI ɡˈAnd vˈæljəwəbᵊl ɪkspˈɪɹiəns ɪn kOˈɔɹdənˌATɪŋ wɪð fˈɔɹən tˈiʧəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing-applied",
+   "en": "In addition, I am easy-going and responsible, always ready to offer help when needed.",
+   "key": "de73856c",
+   "text": "In addition, I am easy-going and responsible, always ready to offer help when needed.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/de73856c.opus",
+   "ps": "ɪn ədˈɪʃən , ˌI ɐm ˌiziɡˈOɪŋ ænd ɹəspˈɑnsəbᵊl , ˈɔlwˌAz ɹˈɛdi tʊ ˈɔfəɹ hˈɛlp wˌɛn nˈidᵻd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing-applied",
+   "en": "Convinced that I can make a real contribution to the club, I would greatly appreciate it if you could give me this chance.",
+   "key": "f67d48c2",
+   "text": "Convinced that I can make a real contribution to the club, I would greatly appreciate it if you could give me this chance.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/f67d48c2.opus",
+   "ps": "kənvˈɪnst ðæt ˌI kæn mˌAk ɐ ɹˈiᵊl kˌɑntɹəbjˈuʃən tə ðə klˈʌb , ˌI wʊd ɡɹˈAtli əpɹˈiʃiˌAt ɪt ɪf ju kʊd ɡˈɪv mˌi ðɪs ʧˈæns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing-applied",
+   "en": "Looking forward to your early reply.",
+   "key": "db1fd1b6",
+   "text": "Looking forward to your early reply.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/db1fd1b6.opus",
+   "ps": "lˈʊkɪŋ fˈɔɹwəɹd tə jʊɹ ˈɜɹli ɹəplˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing-applied",
+   "en": "Yours, Li Hua",
+   "key": "6057e532",
+   "text": "Yours, Li Hua.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/6057e532.opus",
+   "ps": "jˈɔɹz , lˈi hwˈɑ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing-continuation",
+   "en": "My father carefully examined the fawn's bleeding wound.",
+   "key": "62d9bbfb",
+   "text": "My father carefully examined the fawn's bleeding wound.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/62d9bbfb.opus",
+   "ps": "mˌI fˈɑðəɹ kˈɛɹfᵊli ɪɡzˈæmənd ðə fˈɔnz blˈidɪŋ wˈund ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing-continuation",
+   "en": "Though deep, the cut had fortunately missed the bone.",
+   "key": "adf46593",
+   "text": "Though deep, the cut had fortunately missed the bone.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/adf46593.opus",
+   "ps": "ðˌO dˈip , ðə kˈʌt hæd fˈɔɹʧᵊnətli mˈɪst ðə bˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing-continuation",
+   "en": "Sensing the urgency, I hurried back to the stream, soaked my clean handkerchief in the clear water, and returned swiftly.",
+   "key": "f3e09573",
+   "text": "Sensing the urgency, I hurried back to the stream, soaked my clean handkerchief in the clear water, and returned swiftly.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/f3e09573.opus",
+   "ps": "sˈɛnsɪŋ ði ˈɜɹʤənsi , ˌI hˈɜɹid bˈæk tə ðə stɹˈim , sˈOkt mI klˈin hˈæŋkəɹʧəf ɪn ðə klˈɪɹ wˈɔTəɹ , ænd ɹətˈɜɹnd swˈɪftli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing-continuation",
+   "en": "Nearby, the mother deer watched anxiously, her eyes fixed on our hands yet never fleeing.",
+   "key": "7242594c",
+   "text": "Nearby, the mother deer watched anxiously, her eyes fixed on our hands yet never fleeing.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/7242594c.opus",
+   "ps": "nˌɪɹbˈI , ðə mˈʌðəɹ dˈɪɹ wˈɑʧt ˈæŋʃəsli , hɜɹ ˈIz fˈɪkst ˌɔn ˌWəɹ hˈændz jˈɛt nˈɛvəɹ flˈiɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing-continuation",
+   "en": "Speaking softly, my father rinsed away the mud and gently wrapped his spare cotton scarf around the injured leg, while I offered the trembling fawn a few wild berries from our wicker basket.",
+   "key": "d5c6e23f",
+   "text": "Speaking softly, my father rinsed away the mud and gently wrapped his spare cotton scarf around the injured leg, while I offered the trembling fawn a few wild berries from our wicker basket.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/d5c6e23f.opus",
+   "ps": "spˈikɪŋ sˈɔftli , mI fˈɑðəɹ ɹˈɪnst əwˈA ðə mˈʌd ænd ʤˈɛntli ɹˈæpt hɪz spˈɛɹ kˈɑtᵊn skˈɑɹf əɹˈWnd ði ˈɪnʤəɹd lˈɛɡ , wˌIl ˌI ˈɔfəɹd ðə tɹˈɛmbᵊlɪŋ fˈɔn ɐ fjˈu wˈIld bˈɛɹiz fɹʌm ˌWəɹ wˈɪkəɹ bˈæskət ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing-continuation",
+   "en": "Under its mother's watch, the fawn rose unsteadily.",
+   "key": "5cd5df79",
+   "text": "Under its mother's watch, the fawn rose unsteadily.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/5cd5df79.opus",
+   "ps": "ˈʌndəɹ ɪts mˈʌðəɹz wˈɑʧ , ðə fˈɔn ɹˈOz ˌʌnstˈɛdəli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing-continuation",
+   "en": "Testing its bandaged leg with two cautious steps, it regained its balance and limped eagerly toward its mother.",
+   "key": "44b96ba2",
+   "text": "Testing its bandaged leg with two cautious steps, it regained its balance and limped eagerly toward its mother.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/44b96ba2.opus",
+   "ps": "tˈɛstɪŋ ɪts bˈændɪʤd lˈɛɡ wɪð tˈu kˈɔʃəs stˈɛps , ɪt ɹiɡˈAnd ɪts bˈæləns ænd lˈɪmpt ˈiɡəɹli tˈɔɹd ɪts mˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing-continuation",
+   "en": "The mother deer lowered her head at once, nudging her baby affectionately and licking its face in relief.",
+   "key": "48acb9fc",
+   "text": "The mother deer lowered her head at once, nudging her baby affectionately and licking its face in relief.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/48acb9fc.opus",
+   "ps": "ðə mˈʌðəɹ dˈɪɹ lˈOəɹd hɜɹ hˈɛd æt wˈʌns , nˈʌʤɪŋ hɜɹ bˈAbi əfˈɛkʃᵊnətli ænd lˈɪkɪŋ ɪts fˈAs ɪn ɹəlˈif ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing-continuation",
+   "en": "Before leading the fawn away, she paused and looked back at us, her gentle eyes brimming with silent gratitude.",
+   "key": "ffd6b5f9",
+   "text": "Before leading the fawn away, she paused and looked back at us, her gentle eyes brimming with silent gratitude.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/ffd6b5f9.opus",
+   "ps": "bəfˈɔɹ lˈidɪŋ ðə fˈɔn əwˈA , ʃi pˈɔzd ænd lˈʊkt bˈæk æt ˌʌs , hɜɹ ʤˈɛntəl ˈIz bɹˈɪmɪŋ wɪð sˈIlənt ɡɹˈæTətˌud ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing-continuation",
+   "en": "Slowly, the pair vanished into the shadowy woods, leaving my father and me filled with quiet warmth over this unforgettable bond between humans and nature.",
+   "key": "604467f1",
+   "text": "Slowly, the pair vanished into the shadowy woods, leaving my father and me filled with quiet warmth over this unforgettable bond between humans and nature.",
+   "file": "audio/s/jn-12-eng-a-shiyan-3zhen-2026/604467f1.opus",
+   "ps": "slˈOli , ðə pˈɛɹ vˈænɪʃt ˈɪntu ðə ʃˈædəwi wˈʊdz , lˈivɪŋ mI fˈɑðəɹ ænd mˌi fˈɪld wɪð kwˈIət wˈɔɹmθ ˈOvəɹ ðɪs ˌʌnfəɹɡˈɛTəbᵊl bˈɑnd bətwˈin hjˈumənz ænd nˈAʧəɹ ."
+  }
+ ]
+}

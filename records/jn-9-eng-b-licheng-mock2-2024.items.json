@@ -1,0 +1,3363 @@
+{
+ "id": "jn-9-eng-b-licheng-mock2-2024",
+ "unknown": [
+  "Cathy=kˈæθi",
+  "Jerry=ʤˈɛɹi",
+  "Katy=kˈATi",
+  "Payne=pˈAn",
+  "Paynes=pˈAnz",
+  "Watlington=wˈɑtlɪŋtən",
+  "bookshop=bˈʊkʃɑp",
+  "www=dˌʌbᵊljˌudˌʌbᵊljˌudˈʌbᵊljˌu"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "museum",
+   "pos": "n.",
+   "key": "museum",
+   "text": "museum.",
+   "ps": "mjuzˈiəm .",
+   "file": "audio/w/museum.opus"
+  },
+  {
+   "kind": "w",
+   "w": "vacation",
+   "pos": "n.",
+   "key": "vacation",
+   "text": "vacation.",
+   "ps": "vAkˈAʃən .",
+   "file": "audio/w/vacation.opus"
+  },
+  {
+   "kind": "w",
+   "w": "join",
+   "pos": "v.",
+   "key": "join",
+   "text": "join.",
+   "ps": "ʤˈYn .",
+   "file": "audio/w/join.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tour",
+   "pos": "n.",
+   "key": "tour",
+   "text": "tour.",
+   "ps": "tˈʊɹ .",
+   "file": "audio/w/tour.opus"
+  },
+  {
+   "kind": "w",
+   "w": "not only ... but also ...",
+   "pos": "conj.",
+   "key": "not-only-but-also~7e1ad356",
+   "text": "not only something but also something.",
+   "ps": "nˌɑt ˈOnli sˈʌmθˌɪŋ bˌʌt ˈɔlsO sˈʌmθˌɪŋ .",
+   "file": "audio/w/not-only-but-also~7e1ad356.opus"
+  },
+  {
+   "kind": "w",
+   "w": "underwater",
+   "pos": "adj./adv.",
+   "key": "underwater",
+   "text": "underwater.",
+   "ps": "ˌʌndəɹwˈɔTəɹ .",
+   "file": "audio/w/underwater.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dolphin",
+   "pos": "n.",
+   "key": "dolphin",
+   "text": "dolphin.",
+   "ps": "dˈɑlfən .",
+   "file": "audio/w/dolphin.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sea life",
+   "pos": "n. phr.",
+   "key": "sea-life",
+   "text": "sea life.",
+   "ps": "sˈi lˈIf .",
+   "file": "audio/w/sea-life.opus"
+  },
+  {
+   "kind": "w",
+   "w": "if necessary",
+   "pos": "phr.",
+   "key": "if-necessary",
+   "text": "if necessary.",
+   "ps": "ɪf nˈɛsəsˌɛɹi .",
+   "file": "audio/w/if-necessary.opus"
+  },
+  {
+   "kind": "w",
+   "w": "camera",
+   "pos": "n.",
+   "key": "camera",
+   "text": "camera.",
+   "ps": "kˈæməɹə .",
+   "file": "audio/w/camera.opus"
+  },
+  {
+   "kind": "w",
+   "w": "all over the world",
+   "pos": "phr.",
+   "key": "all-over-the-world",
+   "text": "all over the world.",
+   "ps": "ˈɔl ˈOvəɹ ðə wˈɜɹld .",
+   "file": "audio/w/all-over-the-world.opus"
+  },
+  {
+   "kind": "w",
+   "w": "china",
+   "pos": "n.",
+   "key": "china",
+   "text": "china.",
+   "ps": "ʧˈInə .",
+   "file": "audio/w/china.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dynasty",
+   "pos": "n.",
+   "key": "dynasty",
+   "text": "dynasty.",
+   "ps": "dˈInəsti .",
+   "file": "audio/w/dynasty.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on show",
+   "pos": "phr.",
+   "key": "on-show",
+   "text": "on show.",
+   "ps": "ˌɔn ʃˈO .",
+   "file": "audio/w/on-show.opus"
+  },
+  {
+   "kind": "w",
+   "w": "clay",
+   "pos": "n.",
+   "key": "clay",
+   "text": "clay.",
+   "ps": "klˈA .",
+   "file": "audio/w/clay.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in person",
+   "pos": "phr.",
+   "key": "in-person",
+   "text": "in person.",
+   "ps": "ɪn pˈɜɹsᵊn .",
+   "file": "audio/w/in-person.opus"
+  },
+  {
+   "kind": "w",
+   "w": "except",
+   "pos": "prep.",
+   "key": "except",
+   "text": "except.",
+   "ps": "ɪksˈɛpt .",
+   "file": "audio/w/except.opus"
+  },
+  {
+   "kind": "w",
+   "w": "technology",
+   "pos": "n.",
+   "key": "technology",
+   "text": "technology.",
+   "ps": "tɛknˈɑləʤi .",
+   "file": "audio/w/technology.opus"
+  },
+  {
+   "kind": "w",
+   "w": "increase",
+   "pos": "v.",
+   "key": "increase_v",
+   "text": "increase.",
+   "ps": "ɪnkɹˈis .",
+   "file": "audio/w/increase_v.opus"
+  },
+  {
+   "kind": "w",
+   "w": "recycling",
+   "pos": "n.",
+   "key": "recycling",
+   "text": "recycling.",
+   "ps": "ɹisˈIkᵊlɪŋ .",
+   "file": "audio/w/recycling.opus"
+  },
+  {
+   "kind": "w",
+   "w": "adult",
+   "pos": "n.",
+   "key": "adult",
+   "text": "adult.",
+   "ps": "ədˈʌlt .",
+   "file": "audio/w/adult.opus"
+  },
+  {
+   "kind": "w",
+   "w": "adventure",
+   "pos": "n.",
+   "key": "adventure",
+   "text": "adventure.",
+   "ps": "ədvˈɛnʧəɹ .",
+   "file": "audio/w/adventure.opus"
+  },
+  {
+   "kind": "w",
+   "w": "climber",
+   "pos": "n.",
+   "key": "climber",
+   "text": "climber.",
+   "ps": "klˈIməɹ .",
+   "file": "audio/w/climber.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cover",
+   "pos": "v.",
+   "key": "cover",
+   "text": "cover.",
+   "ps": "kˈʌvəɹ .",
+   "file": "audio/w/cover.opus"
+  },
+  {
+   "kind": "w",
+   "w": "geography",
+   "pos": "n.",
+   "key": "geography",
+   "text": "geography.",
+   "ps": "ʤiˈɑɡɹəfi .",
+   "file": "audio/w/geography.opus"
+  },
+  {
+   "kind": "w",
+   "w": "achieve",
+   "pos": "v.",
+   "key": "achieve",
+   "text": "achieve.",
+   "ps": "əʧˈiv .",
+   "file": "audio/w/achieve.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fulfilled",
+   "pos": "adj.",
+   "key": "fulfilled",
+   "text": "fulfilled.",
+   "ps": "fəlfˈɪld .",
+   "file": "audio/w/fulfilled.opus"
+  },
+  {
+   "kind": "w",
+   "w": "turn ... into ...",
+   "pos": "phr.",
+   "key": "turn-into~7329ecf0",
+   "text": "turn something into something.",
+   "ps": "tˈɜɹn sˈʌmθˌɪŋ ˈɪntu sˈʌmθˌɪŋ .",
+   "file": "audio/w/turn-into~7329ecf0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sample",
+   "pos": "n.",
+   "key": "sample",
+   "text": "sample.",
+   "ps": "sˈæmpᵊl .",
+   "file": "audio/w/sample.opus"
+  },
+  {
+   "kind": "w",
+   "w": "research",
+   "pos": "n.",
+   "key": "research",
+   "text": "research.",
+   "ps": "ɹˈisˌɜɹʧ .",
+   "file": "audio/w/research.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make it",
+   "pos": "phr.",
+   "key": "make-it",
+   "text": "make it.",
+   "ps": "mˈAk ɪt .",
+   "file": "audio/w/make-it.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come up with",
+   "pos": "phr.",
+   "key": "come-up-with",
+   "text": "come up with.",
+   "ps": "kˈʌm ˌʌp wɪð .",
+   "file": "audio/w/come-up-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "set up",
+   "pos": "phr.",
+   "key": "set-up",
+   "text": "set up.",
+   "ps": "sˈɛt ˌʌp .",
+   "file": "audio/w/set-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "collect",
+   "pos": "v.",
+   "key": "collect",
+   "text": "collect.",
+   "ps": "kəlˈɛkt .",
+   "file": "audio/w/collect.opus"
+  },
+  {
+   "kind": "w",
+   "w": "discover",
+   "pos": "v.",
+   "key": "discover",
+   "text": "discover.",
+   "ps": "dəskˈʌvəɹ .",
+   "file": "audio/w/discover.opus"
+  },
+  {
+   "kind": "w",
+   "w": "extreme",
+   "pos": "adj.",
+   "key": "extreme",
+   "text": "extreme.",
+   "ps": "ɪkstɹˈim .",
+   "file": "audio/w/extreme.opus"
+  },
+  {
+   "kind": "w",
+   "w": "condition",
+   "pos": "n.",
+   "key": "condition",
+   "text": "condition.",
+   "ps": "kəndˈɪʃən .",
+   "file": "audio/w/condition.opus"
+  },
+  {
+   "kind": "w",
+   "w": "satisfying",
+   "pos": "adj.",
+   "key": "satisfying",
+   "text": "satisfying.",
+   "ps": "sˈæTəsfˌIɪŋ .",
+   "file": "audio/w/satisfying.opus"
+  },
+  {
+   "kind": "w",
+   "w": "matter",
+   "pos": "v.",
+   "key": "matter",
+   "text": "matter.",
+   "ps": "mˈæTəɹ .",
+   "file": "audio/w/matter.opus"
+  },
+  {
+   "kind": "w",
+   "w": "humpback whale",
+   "pos": "n.",
+   "key": "humpback-whale",
+   "text": "humpback whale.",
+   "ps": "hˈʌmpbˌæk wˈAl .",
+   "file": "audio/w/humpback-whale.opus"
+  },
+  {
+   "kind": "w",
+   "w": "top-selling",
+   "pos": "adj.",
+   "key": "top-selling~76136329",
+   "text": "top-selling.",
+   "ps": "tˌɑpsˈɛlɪŋ .",
+   "file": "audio/w/top-selling~76136329.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make ... public",
+   "pos": "phr.",
+   "key": "make-public~d54065ae",
+   "text": "make something public.",
+   "ps": "mˌAk sˈʌmθˌɪŋ pˈʌblɪk .",
+   "file": "audio/w/make-public~d54065ae.opus"
+  },
+  {
+   "kind": "w",
+   "w": "collection",
+   "pos": "n.",
+   "key": "collection",
+   "text": "collection.",
+   "ps": "kəlˈɛkʃən .",
+   "file": "audio/w/collection.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sound engineer",
+   "pos": "n. phr.",
+   "key": "sound-engineer",
+   "text": "sound engineer.",
+   "ps": "sˈWnd ˌɛnʤənˈɪɹ .",
+   "file": "audio/w/sound-engineer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "recording",
+   "pos": "n.",
+   "key": "recording",
+   "text": "recording.",
+   "ps": "ɹəkˈɔɹdɪŋ .",
+   "file": "audio/w/recording.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fall in love with",
+   "pos": "phr.",
+   "key": "fall-in-love-with",
+   "text": "fall in love with.",
+   "ps": "fˈɔl ɪn lˈʌv wɪð .",
+   "file": "audio/w/fall-in-love-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "at once",
+   "pos": "phr.",
+   "key": "at-once",
+   "text": "at once.",
+   "ps": "æt wˈʌns .",
+   "file": "audio/w/at-once.opus"
+  },
+  {
+   "kind": "w",
+   "w": "as well as",
+   "pos": "conj.",
+   "key": "as-well-as",
+   "text": "as well as.",
+   "ps": "æz wˈɛl æz .",
+   "file": "audio/w/as-well-as.opus"
+  },
+  {
+   "kind": "w",
+   "w": "opera",
+   "pos": "n.",
+   "key": "opera",
+   "text": "opera.",
+   "ps": "ˈɑpəɹə .",
+   "file": "audio/w/opera.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pattern",
+   "pos": "n.",
+   "key": "pattern",
+   "text": "pattern.",
+   "ps": "pˈæTəɹn .",
+   "file": "audio/w/pattern.opus"
+  },
+  {
+   "kind": "w",
+   "w": "according to",
+   "pos": "prep.",
+   "key": "according-to",
+   "text": "according to.",
+   "ps": "əkˈɔɹdɪŋ tu .",
+   "file": "audio/w/according-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "repeat",
+   "pos": "v.",
+   "key": "repeat",
+   "text": "repeat.",
+   "ps": "ɹəpˈit .",
+   "file": "audio/w/repeat.opus"
+  },
+  {
+   "kind": "w",
+   "w": "compare ... to ...",
+   "pos": "phr.",
+   "key": "compare-to~66d7ebd5",
+   "text": "compare something to something.",
+   "ps": "kəmpˈɛɹ sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
+   "file": "audio/w/compare-to~66d7ebd5.opus"
+  },
+  {
+   "kind": "w",
+   "w": "trade",
+   "pos": "v.",
+   "key": "trade",
+   "text": "trade.",
+   "ps": "tɹˈAd .",
+   "file": "audio/w/trade.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in danger of",
+   "pos": "phr.",
+   "key": "in-danger-of",
+   "text": "in danger of.",
+   "ps": "ɪn dˈAnʤəɹ ʌv .",
+   "file": "audio/w/in-danger-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "die out",
+   "pos": "phr.",
+   "key": "die-out",
+   "text": "die out.",
+   "ps": "dˈI ˈWt .",
+   "file": "audio/w/die-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "lead sb. to do sth.",
+   "pos": "phr.",
+   "key": "lead-sb-to-do-sth~c4099d39",
+   "text": "lead somebody to do something.",
+   "ps": "lˈid sˈʌmbədi tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/lead-sb-to-do-sth~c4099d39.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ban",
+   "pos": "n.",
+   "key": "ban",
+   "text": "ban.",
+   "ps": "bˈæn .",
+   "file": "audio/w/ban.opus"
+  },
+  {
+   "kind": "w",
+   "w": "whaling",
+   "pos": "n.",
+   "key": "whaling",
+   "text": "whaling.",
+   "ps": "wˈAlɪŋ .",
+   "file": "audio/w/whaling.opus"
+  },
+  {
+   "kind": "w",
+   "w": "go down",
+   "pos": "phr.",
+   "key": "go-down",
+   "text": "go down.",
+   "ps": "ɡˌO dˈWn .",
+   "file": "audio/w/go-down.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hide",
+   "pos": "v.",
+   "key": "hide",
+   "text": "hide.",
+   "ps": "hˈId .",
+   "file": "audio/w/hide.opus"
+  },
+  {
+   "kind": "w",
+   "w": "share ... with ...",
+   "pos": "phr.",
+   "key": "share-with~0703dad0",
+   "text": "share something with something.",
+   "ps": "ʃˈɛɹ sˈʌmθˌɪŋ wɪð sˈʌmθˌɪŋ .",
+   "file": "audio/w/share-with~0703dad0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "safety",
+   "pos": "n.",
+   "key": "safety",
+   "text": "safety.",
+   "ps": "sˈAfti .",
+   "file": "audio/w/safety.opus"
+  },
+  {
+   "kind": "w",
+   "w": "disaster",
+   "pos": "n.",
+   "key": "disaster",
+   "text": "disaster.",
+   "ps": "dəzˈæstəɹ .",
+   "file": "audio/w/disaster.opus"
+  },
+  {
+   "kind": "w",
+   "w": "develop",
+   "pos": "v.",
+   "key": "develop",
+   "text": "develop.",
+   "ps": "dəvˈɛləp .",
+   "file": "audio/w/develop.opus"
+  },
+  {
+   "kind": "w",
+   "w": "present",
+   "pos": "v.",
+   "key": "present_v",
+   "text": "present.",
+   "ps": "pɹizˈɛnt .",
+   "file": "audio/w/present_v.opus"
+  },
+  {
+   "kind": "w",
+   "w": "look after",
+   "pos": "phr.",
+   "key": "look-after",
+   "text": "look after.",
+   "ps": "lˈʊk ˈæftəɹ .",
+   "file": "audio/w/look-after.opus"
+  },
+  {
+   "kind": "w",
+   "w": "problem-solving",
+   "pos": "adj.",
+   "key": "problem-solving~1b6b8719",
+   "text": "problem-solving.",
+   "ps": "pɹˈɑbləmsˌɑlvɪŋ .",
+   "file": "audio/w/problem-solving~1b6b8719.opus"
+  },
+  {
+   "kind": "w",
+   "w": "finding",
+   "pos": "n.",
+   "key": "finding",
+   "text": "finding.",
+   "ps": "fˈIndɪŋ .",
+   "file": "audio/w/finding.opus"
+  },
+  {
+   "kind": "w",
+   "w": "calmly",
+   "pos": "adv.",
+   "key": "calmly",
+   "text": "calmly.",
+   "ps": "kˈɑmli .",
+   "file": "audio/w/calmly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a decision",
+   "pos": "phr.",
+   "key": "make-a-decision",
+   "text": "make a decision.",
+   "ps": "mˌAk ɐ dəsˈɪʒᵊn .",
+   "file": "audio/w/make-a-decision.opus"
+  },
+  {
+   "kind": "w",
+   "w": "meaningful",
+   "pos": "adj.",
+   "key": "meaningful",
+   "text": "meaningful.",
+   "ps": "mˈinɪŋfᵊl .",
+   "file": "audio/w/meaningful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "at the beginning",
+   "pos": "phr.",
+   "key": "at-the-beginning",
+   "text": "at the beginning.",
+   "ps": "æt ðə bəɡˈɪnɪŋ .",
+   "file": "audio/w/at-the-beginning.opus"
+  },
+  {
+   "kind": "w",
+   "w": "engage",
+   "pos": "v.",
+   "key": "engage",
+   "text": "engage.",
+   "ps": "ɪnɡˈAʤ .",
+   "file": "audio/w/engage.opus"
+  },
+  {
+   "kind": "w",
+   "w": "empower",
+   "pos": "v.",
+   "key": "empower",
+   "text": "empower.",
+   "ps": "ɪmpˈWəɹ .",
+   "file": "audio/w/empower.opus"
+  },
+  {
+   "kind": "w",
+   "w": "environment",
+   "pos": "n.",
+   "key": "environment",
+   "text": "environment.",
+   "ps": "ənvˈIɹənmᵊnt .",
+   "file": "audio/w/environment.opus"
+  },
+  {
+   "kind": "w",
+   "w": "provide sb. with sth.",
+   "pos": "phr.",
+   "key": "provide-sb-with-sth~a519fbde",
+   "text": "provide somebody with something.",
+   "ps": "pɹəvˈId sˈʌmbədi wɪð sˈʌmθˌɪŋ .",
+   "file": "audio/w/provide-sb-with-sth~a519fbde.opus"
+  },
+  {
+   "kind": "w",
+   "w": "meanwhile",
+   "pos": "adv.",
+   "key": "meanwhile",
+   "text": "meanwhile.",
+   "ps": "mˈinhwˌIl .",
+   "file": "audio/w/meanwhile.opus"
+  },
+  {
+   "kind": "w",
+   "w": "at risk",
+   "pos": "phr.",
+   "key": "at-risk",
+   "text": "at risk.",
+   "ps": "æt ɹˈɪsk .",
+   "file": "audio/w/at-risk.opus"
+  },
+  {
+   "kind": "w",
+   "w": "underestimate",
+   "pos": "v.",
+   "key": "underestimate",
+   "text": "underestimate.",
+   "ps": "ˌʌndəɹˈɛstəmˌAt .",
+   "file": "audio/w/underestimate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "risk",
+   "pos": "n.",
+   "key": "risk",
+   "text": "risk.",
+   "ps": "ɹˈɪsk .",
+   "file": "audio/w/risk.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cultural",
+   "pos": "adj.",
+   "key": "cultural",
+   "text": "cultural.",
+   "ps": "kˈʌlʧəɹəl .",
+   "file": "audio/w/cultural.opus"
+  },
+  {
+   "kind": "w",
+   "w": "typical",
+   "pos": "adj.",
+   "key": "typical",
+   "text": "typical.",
+   "ps": "tˈɪpəkᵊl .",
+   "file": "audio/w/typical.opus"
+  },
+  {
+   "kind": "w",
+   "w": "stand for",
+   "pos": "phr.",
+   "key": "stand-for",
+   "text": "stand for.",
+   "ps": "stˈænd fɔɹ .",
+   "file": "audio/w/stand-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "treasure",
+   "pos": "n.",
+   "key": "treasure",
+   "text": "treasure.",
+   "ps": "tɹˈɛʒəɹ .",
+   "file": "audio/w/treasure.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be regarded as",
+   "pos": "phr.",
+   "key": "be-regarded-as",
+   "text": "be regarded as.",
+   "ps": "bi ɹəɡˈɑɹdᵻd æz .",
+   "file": "audio/w/be-regarded-as.opus"
+  },
+  {
+   "kind": "w",
+   "w": "description",
+   "pos": "n.",
+   "key": "description",
+   "text": "description.",
+   "ps": "dəskɹˈɪpʃən .",
+   "file": "audio/w/description.opus"
+  },
+  {
+   "kind": "w",
+   "w": "emperor",
+   "pos": "n.",
+   "key": "emperor",
+   "text": "emperor.",
+   "ps": "ˈɛmpəɹəɹ .",
+   "file": "audio/w/emperor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "respect",
+   "pos": "n.",
+   "key": "respect",
+   "text": "respect.",
+   "ps": "ɹəspˈɛkt .",
+   "file": "audio/w/respect.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be proud of",
+   "pos": "phr.",
+   "key": "be-proud-of",
+   "text": "be proud of.",
+   "ps": "bi pɹˈWd ʌv .",
+   "file": "audio/w/be-proud-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "terrible",
+   "pos": "adj.",
+   "key": "terrible",
+   "text": "terrible.",
+   "ps": "tˈɛɹəbᵊl .",
+   "file": "audio/w/terrible.opus"
+  },
+  {
+   "kind": "w",
+   "w": "common saying",
+   "pos": "n. phr.",
+   "key": "common-saying",
+   "text": "common saying.",
+   "ps": "kˈɑmən sˈAɪŋ .",
+   "file": "audio/w/common-saying.opus"
+  },
+  {
+   "kind": "w",
+   "w": "look down on",
+   "pos": "phr.",
+   "key": "look-down-on",
+   "text": "look down on.",
+   "ps": "lˈʊk dˌWn ˌɔn .",
+   "file": "audio/w/look-down-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "praise",
+   "pos": "v.",
+   "key": "praise",
+   "text": "praise.",
+   "ps": "pɹˈAz .",
+   "file": "audio/w/praise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "bravery",
+   "pos": "n.",
+   "key": "bravery",
+   "text": "bravery.",
+   "ps": "bɹˈAvəɹi .",
+   "file": "audio/w/bravery.opus"
+  },
+  {
+   "kind": "w",
+   "w": "loyalty",
+   "pos": "n.",
+   "key": "loyalty",
+   "text": "loyalty.",
+   "ps": "lˈYᵊlti .",
+   "file": "audio/w/loyalty.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pay attention to",
+   "pos": "phr.",
+   "key": "pay-attention-to",
+   "text": "pay attention to.",
+   "ps": "pˈA ətˈɛnʧən tu .",
+   "file": "audio/w/pay-attention-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "exchange",
+   "pos": "n.",
+   "key": "exchange",
+   "text": "exchange.",
+   "ps": "ɪksʧˈAnʤ .",
+   "file": "audio/w/exchange.opus"
+  },
+  {
+   "kind": "w",
+   "w": "weather report",
+   "pos": "n. phr.",
+   "key": "weather-report",
+   "text": "weather report.",
+   "ps": "wˈɛðəɹ ɹəpˈɔɹt .",
+   "file": "audio/w/weather-report.opus"
+  },
+  {
+   "kind": "w",
+   "w": "outdoor",
+   "pos": "adj.",
+   "key": "outdoor",
+   "text": "outdoor.",
+   "ps": "ˌWtdˈɔɹ .",
+   "file": "audio/w/outdoor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pity",
+   "pos": "n.",
+   "key": "pity",
+   "text": "pity.",
+   "ps": "pˈɪTi .",
+   "file": "audio/w/pity.opus"
+  },
+  {
+   "kind": "w",
+   "w": "countryside",
+   "pos": "n.",
+   "key": "countryside",
+   "text": "countryside.",
+   "ps": "kˈʌntɹisˌId .",
+   "file": "audio/w/countryside.opus"
+  },
+  {
+   "kind": "w",
+   "w": "by the way",
+   "pos": "phr.",
+   "key": "by-the-way",
+   "text": "by the way.",
+   "ps": "bI ðə wˈA .",
+   "file": "audio/w/by-the-way.opus"
+  },
+  {
+   "kind": "w",
+   "w": "honesty",
+   "pos": "n.",
+   "key": "honesty",
+   "text": "honesty.",
+   "ps": "ˈɑnəsti .",
+   "file": "audio/w/honesty.opus"
+  },
+  {
+   "kind": "w",
+   "w": "double-check",
+   "pos": "v.",
+   "key": "double-check~65c60d51",
+   "text": "double-check.",
+   "ps": "dˌʌbᵊlʧˈɛk .",
+   "file": "audio/w/double-check~65c60d51.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dictionary",
+   "pos": "n.",
+   "key": "dictionary",
+   "text": "dictionary.",
+   "ps": "dˈɪkʃənˌɛɹi .",
+   "file": "audio/w/dictionary.opus"
+  },
+  {
+   "kind": "w",
+   "w": "promise",
+   "pos": "v.",
+   "key": "promise",
+   "text": "promise.",
+   "ps": "pɹˈɑməs .",
+   "file": "audio/w/promise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "handstand",
+   "pos": "n.",
+   "key": "handstand",
+   "text": "handstand.",
+   "ps": "hˈændstˌænd .",
+   "file": "audio/w/handstand.opus"
+  },
+  {
+   "kind": "w",
+   "w": "erase",
+   "pos": "v.",
+   "key": "erase",
+   "text": "erase.",
+   "ps": "əɹˈAs .",
+   "file": "audio/w/erase.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hand in",
+   "pos": "phr.",
+   "key": "hand-in",
+   "text": "hand in.",
+   "ps": "hˈænd ˈɪn .",
+   "file": "audio/w/hand-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grade",
+   "pos": "v.",
+   "key": "grade",
+   "text": "grade.",
+   "ps": "ɡɹˈAd .",
+   "file": "audio/w/grade.opus"
+  },
+  {
+   "kind": "w",
+   "w": "as if",
+   "pos": "conj.",
+   "key": "as-if",
+   "text": "as if.",
+   "ps": "æz ˈɪf .",
+   "file": "audio/w/as-if.opus"
+  },
+  {
+   "kind": "w",
+   "w": "announce",
+   "pos": "v.",
+   "key": "announce",
+   "text": "announce.",
+   "ps": "ənˈWns .",
+   "file": "audio/w/announce.opus"
+  },
+  {
+   "kind": "w",
+   "w": "upside down",
+   "pos": "phr.",
+   "key": "upside-down",
+   "text": "upside down.",
+   "ps": "ˈʌpsˌId dˌWn .",
+   "file": "audio/w/upside-down.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cheer",
+   "pos": "v.",
+   "key": "cheer",
+   "text": "cheer.",
+   "ps": "ʧˈɪɹ .",
+   "file": "audio/w/cheer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "as soon as",
+   "pos": "conj.",
+   "key": "as-soon-as",
+   "text": "as soon as.",
+   "ps": "æz sˈun æz .",
+   "file": "audio/w/as-soon-as.opus"
+  },
+  {
+   "kind": "w",
+   "w": "excitement",
+   "pos": "n.",
+   "key": "excitement",
+   "text": "excitement.",
+   "ps": "ɪksˈItmənt .",
+   "file": "audio/w/excitement.opus"
+  },
+  {
+   "kind": "w",
+   "w": "lift up",
+   "pos": "phr.",
+   "key": "lift-up",
+   "text": "lift up.",
+   "ps": "lˈɪft ˌʌp .",
+   "file": "audio/w/lift-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think to oneself",
+   "pos": "phr.",
+   "key": "think-to-oneself",
+   "text": "think to oneself.",
+   "ps": "θˈɪŋk tə wˌʌnsˈɛlf .",
+   "file": "audio/w/think-to-oneself.opus"
+  },
+  {
+   "kind": "w",
+   "w": "after all",
+   "pos": "phr.",
+   "key": "after-all",
+   "text": "after all.",
+   "ps": "ˈæftəɹ ˈɔl .",
+   "file": "audio/w/after-all.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fault",
+   "pos": "n.",
+   "key": "fault",
+   "text": "fault.",
+   "ps": "fˈɔlt .",
+   "file": "audio/w/fault.opus"
+  },
+  {
+   "kind": "w",
+   "w": "unlock",
+   "pos": "v.",
+   "key": "unlock",
+   "text": "unlock.",
+   "ps": "ˌʌnlˈɑk .",
+   "file": "audio/w/unlock.opus"
+  },
+  {
+   "kind": "w",
+   "w": "misspell",
+   "pos": "v.",
+   "key": "misspell",
+   "text": "misspell.",
+   "ps": "mˌɪsspˈɛl .",
+   "file": "audio/w/misspell.opus"
+  },
+  {
+   "kind": "w",
+   "w": "catch",
+   "pos": "v.",
+   "key": "catch",
+   "text": "catch.",
+   "ps": "kˈæʧ .",
+   "file": "audio/w/catch.opus"
+  },
+  {
+   "kind": "w",
+   "w": "silently",
+   "pos": "adv.",
+   "key": "silently",
+   "text": "silently.",
+   "ps": "sˈIləntli .",
+   "file": "audio/w/silently.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cross out",
+   "pos": "phr.",
+   "key": "cross-out",
+   "text": "cross out.",
+   "ps": "kɹˈɔs ˈWt .",
+   "file": "audio/w/cross-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "surprised",
+   "pos": "adj.",
+   "key": "surprised",
+   "text": "surprised.",
+   "ps": "səɹpɹˈIzd .",
+   "file": "audio/w/surprised.opus"
+  },
+  {
+   "kind": "w",
+   "w": "traditional",
+   "pos": "adj.",
+   "key": "traditional",
+   "text": "traditional.",
+   "ps": "tɹədˈɪʃᵊnəl .",
+   "file": "audio/w/traditional.opus"
+  },
+  {
+   "kind": "w",
+   "w": "German",
+   "pos": "n.",
+   "key": "german~11100833",
+   "text": "German.",
+   "ps": "ʤˈɜɹmən .",
+   "file": "audio/w/german~11100833.opus"
+  },
+  {
+   "kind": "w",
+   "w": "medicine",
+   "pos": "n.",
+   "key": "medicine",
+   "text": "medicine.",
+   "ps": "mˈɛdəsᵊn .",
+   "file": "audio/w/medicine.opus"
+  },
+  {
+   "kind": "w",
+   "w": "disease",
+   "pos": "n.",
+   "key": "disease",
+   "text": "disease.",
+   "ps": "dəzˈiz .",
+   "file": "audio/w/disease.opus"
+  },
+  {
+   "kind": "w",
+   "w": "completely",
+   "pos": "adv.",
+   "key": "completely",
+   "text": "completely.",
+   "ps": "kəmplˈitli .",
+   "file": "audio/w/completely.opus"
+  },
+  {
+   "kind": "w",
+   "w": "central",
+   "pos": "adj.",
+   "key": "central",
+   "text": "central.",
+   "ps": "sˈɛntɹəl .",
+   "file": "audio/w/central.opus"
+  },
+  {
+   "kind": "w",
+   "w": "to begin with",
+   "pos": "phr.",
+   "key": "to-begin-with",
+   "text": "to begin with.",
+   "ps": "tə bəɡˈɪn wɪð .",
+   "file": "audio/w/to-begin-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "herbal",
+   "pos": "adj.",
+   "key": "herbal",
+   "text": "herbal.",
+   "ps": "hˈɜɹbᵊl .",
+   "file": "audio/w/herbal.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dialect",
+   "pos": "n.",
+   "key": "dialect",
+   "text": "dialect.",
+   "ps": "dˈIəlˌɛkt .",
+   "file": "audio/w/dialect.opus"
+  },
+  {
+   "kind": "w",
+   "w": "patient",
+   "pos": "n.",
+   "key": "patient",
+   "text": "patient.",
+   "ps": "pˈAʃənt .",
+   "file": "audio/w/patient.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell the differences",
+   "pos": "phr.",
+   "key": "tell-the-differences",
+   "text": "tell the differences.",
+   "ps": "tˈɛl ðə dˈɪfəɹənsᵻz .",
+   "file": "audio/w/tell-the-differences.opus"
+  },
+  {
+   "kind": "w",
+   "w": "communicate with",
+   "pos": "phr.",
+   "key": "communicate-with",
+   "text": "communicate with.",
+   "ps": "kəmjˈunəkˌAt wɪð .",
+   "file": "audio/w/communicate-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "lifestyle",
+   "pos": "n.",
+   "key": "lifestyle",
+   "text": "lifestyle.",
+   "ps": "lˈIfstˌIl .",
+   "file": "audio/w/lifestyle.opus"
+  },
+  {
+   "kind": "w",
+   "w": "used to",
+   "pos": "phr.",
+   "key": "used-to",
+   "text": "used to.",
+   "ps": "jˈust tu .",
+   "file": "audio/w/used-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in silence",
+   "pos": "phr.",
+   "key": "in-silence",
+   "text": "in silence.",
+   "ps": "ɪn sˈIləns .",
+   "file": "audio/w/in-silence.opus"
+  },
+  {
+   "kind": "w",
+   "w": "a big fan of ……",
+   "pos": "",
+   "key": "a-big-fan-of~01aaf400",
+   "text": "a big fan of.",
+   "ps": "ɐ bˈɪɡ fˈæn ʌv .",
+   "file": "audio/w/a-big-fan-of~01aaf400.opus"
+  },
+  {
+   "kind": "w",
+   "w": "traditional Chinese medicine",
+   "pos": "",
+   "key": "traditional-chinese-medicine~d316475b",
+   "text": "traditional Chinese medicine.",
+   "ps": "tɹədˈɪʃᵊnəl ʧˌInˈiz mˈɛdəsᵊn .",
+   "file": "audio/w/traditional-chinese-medicine~d316475b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "by oneself",
+   "pos": "",
+   "key": "by-oneself",
+   "text": "by oneself.",
+   "ps": "bI wˌʌnsˈɛlf .",
+   "file": "audio/w/by-oneself.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have trouble doing sth.",
+   "pos": "",
+   "key": "have-trouble-doing-sth~27128fec",
+   "text": "have trouble doing something.",
+   "ps": "hæv tɹˈʌbᵊl dˈuɪŋ sˈʌmθˌɪŋ .",
+   "file": "audio/w/have-trouble-doing-sth~27128fec.opus"
+  },
+  {
+   "kind": "w",
+   "w": "communicate with sb.",
+   "pos": "",
+   "key": "communicate-with-sb~1d1cf41f",
+   "text": "communicate with somebody.",
+   "ps": "kəmjˈunəkˌAt wɪð sˈʌmbədi .",
+   "file": "audio/w/communicate-with-sb~1d1cf41f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "live a healthier life",
+   "pos": "",
+   "key": "live-a-healthier-life",
+   "text": "live a healthier life.",
+   "ps": "lˈɪv ɐ hˈɛlθiəɹ lˈIf .",
+   "file": "audio/w/live-a-healthier-life.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tradition",
+   "pos": "n.",
+   "key": "tradition",
+   "text": "tradition.",
+   "ps": "tɹədˈɪʃən .",
+   "file": "audio/w/tradition.opus"
+  },
+  {
+   "kind": "w",
+   "w": "honor",
+   "pos": "n.",
+   "key": "honor",
+   "text": "honor.",
+   "ps": "ˈɑnəɹ .",
+   "file": "audio/w/honor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pass down",
+   "pos": "phr.",
+   "key": "pass-down",
+   "text": "pass down.",
+   "ps": "pˈæs dˌWn .",
+   "file": "audio/w/pass-down.opus"
+  },
+  {
+   "kind": "w",
+   "w": "generation",
+   "pos": "n.",
+   "key": "generation",
+   "text": "generation.",
+   "ps": "ʤˌɛnəɹˈAʃən .",
+   "file": "audio/w/generation.opus"
+  },
+  {
+   "kind": "w",
+   "w": "neighborhood",
+   "pos": "n.",
+   "key": "neighborhood",
+   "text": "neighborhood.",
+   "ps": "nˈAbəɹhˌʊd .",
+   "file": "audio/w/neighborhood.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on one's way home",
+   "pos": "phr.",
+   "key": "on-one-s-way-home~3c84df10",
+   "text": "on one's way home.",
+   "ps": "ˌɔn wˈʌnz wˈA hˈOm .",
+   "file": "audio/w/on-one-s-way-home~3c84df10.opus"
+  },
+  {
+   "kind": "w",
+   "w": "change",
+   "pos": "n.",
+   "key": "change",
+   "text": "change.",
+   "ps": "ʧˈAnʤ .",
+   "file": "audio/w/change.opus"
+  },
+  {
+   "kind": "w",
+   "w": "gently",
+   "pos": "adv.",
+   "key": "gently",
+   "text": "gently.",
+   "ps": "ʤˈɛntli .",
+   "file": "audio/w/gently.opus"
+  },
+  {
+   "kind": "w",
+   "w": "influence",
+   "pos": "v.",
+   "key": "influence",
+   "text": "influence.",
+   "ps": "ˈɪnflʊəns .",
+   "file": "audio/w/influence.opus"
+  },
+  {
+   "kind": "w",
+   "w": "whenever",
+   "pos": "conj.",
+   "key": "whenever",
+   "text": "whenever.",
+   "ps": "wənˈɛvəɹ .",
+   "file": "audio/w/whenever.opus"
+  },
+  {
+   "kind": "w",
+   "w": "truthful",
+   "pos": "adj.",
+   "key": "truthful",
+   "text": "truthful.",
+   "ps": "tɹˈuθfᵊl .",
+   "file": "audio/w/truthful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "responsible",
+   "pos": "adj.",
+   "key": "responsible",
+   "text": "responsible.",
+   "ps": "ɹəspˈɑnsəbᵊl .",
+   "file": "audio/w/responsible.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pass ... on",
+   "pos": "phr.",
+   "key": "pass-on~b4b13023",
+   "text": "pass something on.",
+   "ps": "pˈæs sˈʌmθˌɪŋ ˌɔn .",
+   "file": "audio/w/pass-on~b4b13023.opus"
+  },
+  {
+   "kind": "w",
+   "w": "family tradition",
+   "pos": "",
+   "key": "family-tradition",
+   "text": "family tradition.",
+   "ps": "fˈæmᵊli tɹədˈɪʃən .",
+   "file": "audio/w/family-tradition.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pass down",
+   "pos": "",
+   "key": "pass-down",
+   "text": "pass down.",
+   "ps": "pˈæs dˌWn .",
+   "file": "audio/w/pass-down.opus"
+  },
+  {
+   "kind": "w",
+   "w": "stay in one's heart",
+   "pos": "",
+   "key": "stay-in-one-s-heart~13764589",
+   "text": "stay in one's heart.",
+   "ps": "stˈA ɪn wˈʌnz hˈɑɹt .",
+   "file": "audio/w/stay-in-one-s-heart~13764589.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on one's way home",
+   "pos": "",
+   "key": "on-one-s-way-home~3c84df10",
+   "text": "on one's way home.",
+   "ps": "ˌɔn wˈʌnz wˈA hˈOm .",
+   "file": "audio/w/on-one-s-way-home~3c84df10.opus"
+  },
+  {
+   "kind": "w",
+   "w": "at once",
+   "pos": "",
+   "key": "at-once",
+   "text": "at once.",
+   "ps": "æt wˈʌns .",
+   "file": "audio/w/at-once.opus"
+  },
+  {
+   "kind": "w",
+   "w": "deeply influence sb.",
+   "pos": "",
+   "key": "deeply-influence-sb~aa023f52",
+   "text": "deeply influence somebody.",
+   "ps": "dˈipli ˈɪnflʊəns sˈʌmbədi .",
+   "file": "audio/w/deeply-influence-sb~aa023f52.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be proud of",
+   "pos": "",
+   "key": "be-proud-of",
+   "text": "be proud of.",
+   "ps": "bi pɹˈWd ʌv .",
+   "file": "audio/w/be-proud-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pass it on",
+   "pos": "",
+   "key": "pass-it-on",
+   "text": "pass it on.",
+   "ps": "pˈæs ɪt ˌɔn .",
+   "file": "audio/w/pass-it-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pass down",
+   "pos": "v. phr.",
+   "key": "pass-down",
+   "text": "pass down.",
+   "ps": "pˈæs dˌWn .",
+   "file": "audio/w/pass-down.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pass ... on",
+   "pos": "v. phr.",
+   "key": "pass-on~b4b13023",
+   "text": "pass something on.",
+   "ps": "pˈæs sˈʌmθˌɪŋ ˌɔn .",
+   "file": "audio/w/pass-on~b4b13023.opus"
+  },
+  {
+   "kind": "w",
+   "w": "book",
+   "pos": "n.",
+   "key": "book",
+   "text": "book.",
+   "ps": "bˈʊk .",
+   "file": "audio/w/book.opus"
+  },
+  {
+   "kind": "w",
+   "w": "mine",
+   "pos": "pron.",
+   "key": "mine",
+   "text": "mine.",
+   "ps": "mˈIn .",
+   "file": "audio/w/mine.opus"
+  },
+  {
+   "kind": "w",
+   "w": "play football",
+   "pos": "phr.",
+   "key": "play-football",
+   "text": "play football.",
+   "ps": "plˈA fˈʊtbˌɔl .",
+   "file": "audio/w/play-football.opus"
+  },
+  {
+   "kind": "w",
+   "w": "football",
+   "pos": "n.",
+   "key": "football",
+   "text": "football.",
+   "ps": "fˈʊtbˌɔl .",
+   "file": "audio/w/football.opus"
+  },
+  {
+   "kind": "w",
+   "w": "how long",
+   "pos": "phr.",
+   "key": "how-long",
+   "text": "how long.",
+   "ps": "hˌW lˈɔŋ .",
+   "file": "audio/w/how-long.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have",
+   "pos": "v.",
+   "key": "have",
+   "text": "have.",
+   "ps": "hˈæv .",
+   "file": "audio/w/have.opus"
+  },
+  {
+   "kind": "w",
+   "w": "bike",
+   "pos": "n.",
+   "key": "bike",
+   "text": "bike.",
+   "ps": "bˈIk .",
+   "file": "audio/w/bike.opus"
+  },
+  {
+   "kind": "w",
+   "w": "by plane",
+   "pos": "phr.",
+   "key": "by-plane",
+   "text": "by plane.",
+   "ps": "bI plˈAn .",
+   "file": "audio/w/by-plane.opus"
+  },
+  {
+   "kind": "w",
+   "w": "go",
+   "pos": "v.",
+   "key": "go",
+   "text": "go.",
+   "ps": "ɡˈO .",
+   "file": "audio/w/go.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be made of",
+   "pos": "phr.",
+   "key": "be-made-of",
+   "text": "be made of.",
+   "ps": "bi mˈAd ʌv .",
+   "file": "audio/w/be-made-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "kite",
+   "pos": "n.",
+   "key": "kite",
+   "text": "kite.",
+   "ps": "kˈIt .",
+   "file": "audio/w/kite.opus"
+  },
+  {
+   "kind": "w",
+   "w": "silk",
+   "pos": "n.",
+   "key": "silk",
+   "text": "silk.",
+   "ps": "sˈɪlk .",
+   "file": "audio/w/silk.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Four Amazing Museums for Summer Vacation",
+   "key": "2c6aade0",
+   "text": "Four Amazing Museums for Summer Vacation.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/2c6aade0.opus",
+   "ps": "fˈɔɹ əmˈAzɪŋ mjuzˈiəmz fɔɹ sˈʌməɹ vAkˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Welcome to www.youthtravel.com!",
+   "key": "0fdc0124",
+   "text": "Welcome to www dot youth travel dot com!",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/0fdc0124.opus",
+   "ps": "wˈɛlkəm tə dˌʌbᵊljˌudˌʌbᵊljˌudˈʌbᵊljˌu dˈɑt jˈuθ tɹˈævᵊl dˈɑt kˈɑm !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Would you like to join us this summer vacation?",
+   "key": "031fb344",
+   "text": "Would you like to join us this summer vacation?",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/031fb344.opus",
+   "ps": "wˌʊd ju lˈIk tə ʤˈYn ˌʌs ðɪs sˈʌməɹ vAkˈAʃən ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Here are tours of four amazing museums.",
+   "key": "082c545b",
+   "text": "Here are tours of four amazing museums.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/082c545b.opus",
+   "ps": "hˈɪɹ ɑɹ tˈʊɹz ʌv fˈɔɹ əmˈAzɪŋ mjuzˈiəmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "You can not only enjoy your life but also learn something interesting.",
+   "key": "9c05147b",
+   "text": "You can not only enjoy your life but also learn something interesting.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/9c05147b.opus",
+   "ps": "jˌu kæn nˌɑt ˈOnli ɪnʤˈY jʊɹ lˈIf bˌʌt ˈɔlsO lˈɜɹn sˈʌmθˌɪŋ ˈɪntɹəstɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "The Underwater Museum · Time: July 5—10; Age: 8—18; Ticket: ¥50",
+   "key": "4e793fd3",
+   "text": "The Underwater Museum. Time: July 5 to 10; Age: 8 to 18; Ticket: 50 yuan.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/4e793fd3.opus",
+   "ps": "ði ˌʌndəɹwˈɔTəɹ mjuzˈiəm . tˈIm : ʤəlˈI fˈIv tə tˈɛn ; ˈAʤ : ˈAt tʊ ˌAtˈin ; tˈɪkət : fˈɪfti juˈɑn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "You can enjoy fishes in different colors.",
+   "key": "64ffb393",
+   "text": "You can enjoy fishes in different colors.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/64ffb393.opus",
+   "ps": "jˌu kæn ɪnʤˈY fˈɪʃɪz ɪn dˈɪfəɹənt kˈʌləɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "There are also excellent dolphin shows.",
+   "key": "d4af1518",
+   "text": "There are also excellent dolphin shows.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/d4af1518.opus",
+   "ps": "ðˌɛɹ ɑɹ ˈɔlsO ˈɛksᵊlənt dˈɑlfən ʃˈOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "If you are brave enough, try to swim underwater to see the sea life clearly.",
+   "key": "00f29478",
+   "text": "If you are brave enough, try to swim underwater to see the sea life clearly.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/00f29478.opus",
+   "ps": "ˌɪf ju ɑɹ bɹˈAv ɪnˈʌf , tɹˈI tə swˈɪm ˌʌndəɹwˈɔTəɹ tə sˈi ðə sˈi lˈIf klˈɪɹli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Buy some gifts for your family if necessary.",
+   "key": "9e17490e",
+   "text": "Buy some gifts for your family if necessary.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/9e17490e.opus",
+   "ps": "bˈI sˌʌm ɡˈɪfts fɔɹ jʊɹ fˈæmᵊli ɪf nˈɛsəsˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "The Museum of Movies · Time: July 16—21; Age: 8—15; Ticket: ¥20",
+   "key": "e0a42492",
+   "text": "The Museum of Movies. Time: July 16 to 21; Age: 8 to 15; Ticket: 20 yuan.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/e0a42492.opus",
+   "ps": "ðə mjuzˈiəm ʌv mˈuviz . tˈIm : ʤəlˈI sˌɪkstˈin tə twˈɛnti wˈʌn ; ˈAʤ : ˈAt tə fˌɪftˈin ; tˈɪkət : twˈɛnti juˈɑn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "This is a museum about movies and cameras.",
+   "key": "12ae88ab",
+   "text": "This is a museum about movies and cameras.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/12ae88ab.opus",
+   "ps": "ðˌɪs ɪz ɐ mjuzˈiəm əbˈWt mˈuviz ænd kˈæməɹəz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "It has very old cameras and you can learn a lot about the history of them.",
+   "key": "8fc624ae",
+   "text": "It has very old cameras and you can learn a lot about the history of them.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/8fc624ae.opus",
+   "ps": "ˌɪt hæz vˈɛɹi ˈOld kˈæməɹəz ænd ju kæn lˈɜɹn ɐ lˈɑt əbˈWt ðə hˈɪstəɹi ʌv ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "To relax yourself, you may watch famous movies from all over the world.",
+   "key": "d06dc34c",
+   "text": "To relax yourself, you may watch famous movies from all over the world.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/d06dc34c.opus",
+   "ps": "tə ɹəlˈæks jəɹsˈɛlf , ju mˈA wˈɑʧ fˈAməs mˈuviz fɹʌm ˈɔl ˈOvəɹ ðə wˈɜɹld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "The China (瓷器) Museum of the Song Dynasty · Time: August 3—8; Age: 12—18; Ticket: free",
+   "key": "c5e982e3",
+   "text": "The China Museum of the Song Dynasty. Time: August 3 to 8; Age: 12 to 18; Ticket: free.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/c5e982e3.opus",
+   "ps": "ðə ʧˈInə mjuzˈiəm ʌv ðə sˈʊŋ dˈInəsti . tˈIm : ˈɔɡəst θɹˈi tʊ ˈAt ; ˈAʤ : twˈɛlv tʊ ˌAtˈin ; tˈɪkət : fɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "More than 120 china pieces from ancient China are on show here.",
+   "key": "eb45a1f7",
+   "text": "More than 120 china pieces from ancient China are on show here.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/eb45a1f7.opus",
+   "ps": "mˈɔɹ ðən wˈʌn hˈʌndɹəd twˈɛnti ʧˈInə pˈisᵻz fɹʌm ˈAnʧənt ʧˈInə ɑɹ ˌɔn ʃˈO hˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "You can make your own clay artworks in person at a very good price.",
+   "key": "07e909d9",
+   "text": "You can make your own clay artworks in person at a very good price.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/07e909d9.opus",
+   "ps": "jˌu kæn mˌAk jʊɹ ˈOn klˈA ˈɑɹtwˌɜɹks ɪn pˈɜɹsᵊn æt ɐ vˈɛɹi ɡˈʊd pɹˈIs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Come and have fun with your friends!",
+   "key": "3cc031ac",
+   "text": "Come and have fun with your friends!",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/3cc031ac.opus",
+   "ps": "kˈʌm ænd hæv fˈʌn wɪð jʊɹ fɹˈɛndz !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "It is open every day except Monday.",
+   "key": "b387d938",
+   "text": "It is open every day except Monday.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/b387d938.opus",
+   "ps": "ˌɪt ɪz ˈOpᵊn ˈɛvəɹi dˈA ɪksˈɛpt mˈʌndˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Suining Science and Technology Museum · Time: August 23—28; Age: over 6; Ticket: free",
+   "key": "0bf4c350",
+   "text": "Suining Science and Technology Museum. Time: August 23 to 28; Age: over 6; Ticket: free.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/0bf4c350.opus",
+   "ps": "swˌAnˈiŋ sˈIəns ænd tɛknˈɑləʤi mjuzˈiəm . tˈIm : ˈɔɡəst twˈɛnti θɹˈi tə twˈɛnti ˈAt ; ˈAʤ : ˈOvəɹ sˈɪks ; tˈɪkət : fɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "You may learn something about the space and increase your science knowledge.",
+   "key": "b7c69e9f",
+   "text": "You may learn something about the space and increase your science knowledge.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/b7c69e9f.opus",
+   "ps": "jˌu mˈA lˈɜɹn sˈʌmθˌɪŋ əbˈWt ðə spˈAs ænd ɪnkɹˈis jʊɹ sˈIəns nˈɑləʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "You can experience wonderful activities such as VR games, driving games, recycling games and so on.",
+   "key": "9e9435b6",
+   "text": "You can experience wonderful activities such as VR games, driving games, recycling games and so on.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/9e9435b6.opus",
+   "ps": "jˌu kæn ɪkspˈɪɹiəns wˈʌndəɹfᵊl æktˈɪvəTiz sˈʌʧ æz vˌiˈɑɹ ɡˈAmz , dɹˈIvɪŋ ɡˈAmz , ɹisˈIkᵊlɪŋ ɡˈAmz ænd sˌO ˌɔn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Children under 12 must be with at least one adult.",
+   "key": "f1d9e5ed",
+   "text": "Children under 12 must be with at least one adult.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/f1d9e5ed.opus",
+   "ps": "ʧˈɪldɹᵊn ˈʌndəɹ twˈɛlv mˈʌst bi wɪð æt lˈist wˈʌn ədˈʌlt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Adventures for Science and the Earth",
+   "key": "d790d50b",
+   "text": "Adventures for Science and the Earth.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/d790d50b.opus",
+   "ps": "ədvˈɛnʧəɹz fɔɹ sˈIəns ænd ði ˈɜɹθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Jerry is a world famous mountain climber.",
+   "key": "77df173e",
+   "text": "Jerry is a world famous mountain climber.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/77df173e.opus",
+   "ps": "ʤˈɛɹi ɪz ɐ wˈɜɹld fˈAməs mˈWntᵊn klˈIməɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "He has climbed many high mountains in the world.",
+   "key": "340b30a5",
+   "text": "He has climbed many high mountains in the world.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/340b30a5.opus",
+   "ps": "hˌi hæz klˈImd mˈɛni hˈI mˈWntᵊnz ɪn ðə wˈɜɹld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Starting in 2015, he and his friends spent two years on an adventure (探险) in South America, covering 7,800 miles.",
+   "key": "9cab9cd5",
+   "text": "Starting in 2015, he and his friends spent two years on an adventure in South America, covering 7,800 miles.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/9cab9cd5.opus",
+   "ps": "stˈɑɹTɪŋ ɪn twˈɛnti fˌɪftˈin , hi ænd hɪz fɹˈɛndz spˈɛnt tˈu jˈɪɹz ˌɔn ɐn ədvˈɛnʧəɹ ɪn sˈWθ əmˈɛɹəkə , kˈʌvəɹɪŋ sˈɛvən θˈWzᵊnd ˈAt hˈʌndɹəd mˈIlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "He was even named Adventurer of the Year by a famous geography magazine in 2018.",
+   "key": "52489622",
+   "text": "He was even named Adventurer of the Year by a famous geography magazine in 2018.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/52489622.opus",
+   "ps": "hˌi wʌz ˈivən nˈAmd ədvˈɛnʧəɹəɹ ʌv ðə jˈɪɹ bI ɐ fˈAməs ʤiˈɑɡɹəfi mˈæɡəzˌin ɪn twˈɛnti ˌAtˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Although Jerry had achieved great success, he didn't feel fulfilled.",
+   "key": "859f4fcf",
+   "text": "Although Jerry had achieved great success, he didn't feel fulfilled.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/859f4fcf.opus",
+   "ps": "ɔlðˈO ʤˈɛɹi hæd əʧˈivd ɡɹˈAt səksˈɛs , hi dˈɪdᵊnt fˈil fəlfˈɪld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "He asked himself, \"Is it enough to climb the highest mountains?",
+   "key": "b5edb37b",
+   "text": "He asked himself, \"Is it enough to climb the highest mountains?",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/b5edb37b.opus",
+   "ps": "hˌi ˈæskt hɪmsˈɛlf , “ ˌɪz ɪt ɪnˈʌf tə klˈIm ðə hˈIᵻst mˈWntᵊnz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Am I doing something helpful?",
+   "key": "1fb80b62",
+   "text": "Am I doing something helpful?",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/1fb80b62.opus",
+   "ps": "æm ˌI dˈuɪŋ sˈʌmθˌɪŋ hˈɛlpfᵊl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "How can I turn my adventures into something that can help the world?\"",
+   "key": "539215fa",
+   "text": "How can I turn my adventures into something that can help the world?\"",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/539215fa.opus",
+   "ps": "hˌW kæn ˌI tˈɜɹn mI ədvˈɛnʧəɹz ˈɪntu sˈʌmθˌɪŋ ðæt kæn hˈɛlp ðə wˈɜɹld ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Jerry learned that scientists need plants, rocks and water samples (样本) from the places far away to do research.",
+   "key": "1599f7be",
+   "text": "Jerry learned that scientists need plants, rocks and water samples from the places far away to do research.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/1599f7be.opus",
+   "ps": "ʤˈɛɹi lˈɜɹnd ðæt sˈIəntɪsts nˈid plˈænts , ɹˈɑks ænd wˈɔTəɹ sˈæmpᵊlz fɹʌm ðə plˈAsᵻz fˈɑɹ əwˈA tə dˈu ɹˈisˌɜɹʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "But scientists can't get there themselves as such places are hard to reach—only the bravest adventurers can make it.",
+   "key": "07ffdbc4",
+   "text": "But scientists can't get there themselves as such places are hard to reach, only the bravest adventurers can make it.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/07ffdbc4.opus",
+   "ps": "bˌʌt sˈIəntɪsts kˈænt ɡɛt ðɛɹ ðəmsˈɛlvz æz sˈʌʧ plˈAsᵻz ɑɹ hˈɑɹd tə ɹˈiʧ , ˈOnli ðə bɹˈAvɪst ədvˈɛnʧəɹəɹz kæn mˌAk ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Jerry thought he himself could do something to help.",
+   "key": "85bb2fa9",
+   "text": "Jerry thought he himself could do something to help.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/85bb2fa9.opus",
+   "ps": "ʤˈɛɹi θˈɔt hi hɪmsˈɛlf kʊd dˈu sˈʌmθˌɪŋ tə hˈɛlp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "He then came up with an idea.",
+   "key": "5b8e797e",
+   "text": "He then came up with an idea.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/5b8e797e.opus",
+   "ps": "hˌi ðˈɛn kˈAm ˌʌp wɪð ɐn Idˈiə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "He set up a team of top adventurers to collect samples for scientists.",
+   "key": "15607296",
+   "text": "He set up a team of top adventurers to collect samples for scientists.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/15607296.opus",
+   "ps": "hˌi sˈɛt ˌʌp ɐ tˈim ʌv tˈɑp ədvˈɛnʧəɹəɹz tə kəlˈɛkt sˈæmpᵊlz fɔɹ sˈIəntɪsts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "By studying the samples, scientists could know more about the earth and find ways to protect it.",
+   "key": "cd4a5b56",
+   "text": "By studying the samples, scientists could know more about the earth and find ways to protect it.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/cd4a5b56.opus",
+   "ps": "bˌI stˈʌdiɪŋ ðə sˈæmpᵊlz , sˈIəntɪsts kʊd nˈO mˈɔɹ əbˈWt ði ˈɜɹθ ænd fˈInd wˈAz tə pɹətˈɛkt ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Recently Jerry and his adventurer friends have discovered a special plant life of Mountain Qomolangma.",
+   "key": "2f3580b8",
+   "text": "Recently Jerry and his adventurer friends have discovered a special plant life of Mountain Qomolangma.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/2f3580b8.opus",
+   "ps": "ɹˈisᵊntli ʤˈɛɹi ænd hɪz ədvˈɛnʧəɹəɹ fɹˈɛndz hæv dəskˈʌvəɹd ɐ spˈɛʃᵊl plˈænt lˈIf ʌv mˈWntᵊn ʧˌOmOlˈɑŋmə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "The samples they brought back have helped scientists learn how plants live in extreme (极端的) conditions.",
+   "key": "cd28d137",
+   "text": "The samples they brought back have helped scientists learn how plants live in extreme conditions.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/cd28d137.opus",
+   "ps": "ðə sˈæmpᵊlz ðA bɹˈɔt bˈæk hæv hˈɛlpt sˈIəntɪsts lˈɜɹn hˌW plˈænts lˈɪv ɪn ɪkstɹˈim kəndˈɪʃənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "For Jerry, this kind of adventure is most satisfying.",
+   "key": "dcca27af",
+   "text": "For Jerry, this kind of adventure is most satisfying.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/dcca27af.opus",
+   "ps": "fˌɔɹ ʤˈɛɹi , ðɪs kˈInd ʌv ədvˈɛnʧəɹ ɪz mˈOst sˈæTəsfˌIɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "\"Such adventures had made us see life in a different way.",
+   "key": "9a57eacc",
+   "text": "\"Such adventures had made us see life in a different way.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/9a57eacc.opus",
+   "ps": "“ sˈʌʧ ədvˈɛnʧəɹz hæd mˌAd ˌʌs sˈi lˈIf ɪn ɐ dˈɪfəɹənt wˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Now, being the best climber isn't important for me, what matters is doing something helpful while climbing the mountains.",
+   "key": "59e544df",
+   "text": "Now, being the best climber isn't important for me, what matters is doing something helpful while climbing the mountains.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/59e544df.opus",
+   "ps": "nˈW , bˈiɪŋ ðə bˈɛst klˈIməɹ ˈɪzᵊnt ɪmpˈɔɹtᵊnt fɔɹ mˌi , wˌʌt mˈæTəɹz ɪz dˈuɪŋ sˈʌmθˌɪŋ hˈɛlpfᵊl wˌIl klˈImɪŋ ðə mˈWntᵊnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "There is still much more we can do.\" Jerry said to a newspaper.",
+   "key": "4765d41c",
+   "text": "There is still much more we can do.\" Jerry said to a newspaper.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/4765d41c.opus",
+   "ps": "ðˌɛɹ ɪz stˈɪl mˈʌʧ mˈɔɹ wi kæn dˈu . ” ʤˈɛɹi sˈɛd tə ɐ nˈuzpˌApəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Songs of the Humpback Whale",
+   "key": "28e8b6cb",
+   "text": "Songs of the Humpback Whale.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/28e8b6cb.opus",
+   "ps": "sˈɔŋz ʌv ðə hˈʌmpbˌæk wˈAl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "The top-selling album (唱片), Songs of the Humpback Whale, was made public in 1970.",
+   "key": "7ee4f466",
+   "text": "The top-selling album, Songs of the Humpback Whale, was made public in 1970.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/7ee4f466.opus",
+   "ps": "ðə tˌɑpsˈɛlɪŋ ˈælbəm , sˈɔŋz ʌv ðə hˈʌmpbˌæk wˈAl , wʌz mˌAd pˈʌblɪk ɪn nˌIntˈin sˈɛvənti ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "This collection of nature recordings changed the way many people thought about whales, and it helped save thousands of whales' lives.",
+   "key": "8535b100",
+   "text": "This collection of nature recordings changed the way many people thought about whales, and it helped save thousands of whales' lives.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/8535b100.opus",
+   "ps": "ðˌɪs kəlˈɛkʃən ʌv nˈAʧəɹ ɹəkˈɔɹdɪŋz ʧˈAnʤd ðə wˈA mˈɛni pˈipᵊl θˈɔt əbˈWt wˈAlz , ænd ɪt hˈɛlpt sˈAv θˈWzᵊndz ʌv wˈAlz lˈIvz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "The album might never have been made without a sound engineer named Frank Watlington.",
+   "key": "c3416070",
+   "text": "The album might never have been made without a sound engineer named Frank Watlington.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/c3416070.opus",
+   "ps": "ði ˈælbəm mˌIt nˈɛvəɹ hæv bɪn mˌAd wɪðˈWt ɐ sˈWnd ˌɛnʤənˈɪɹ nˈAmd fɹˈæŋk wˈɑtlɪŋtən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "In the 1960s, Watlington was making underwater recordings when he noticed some strange, deep sounds.",
+   "key": "c039b007",
+   "text": "In the 1960s, Watlington was making underwater recordings when he noticed some strange, deep sounds.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/c039b007.opus",
+   "ps": "ɪn ðə nˌIntˈin sˈɪkstiz , wˈɑtlɪŋtən wʌz mˈAkɪŋ ˌʌndəɹwˈɔTəɹ ɹəkˈɔɹdɪŋz wˌɛn hi nˈOTəst sˌʌm stɹˈAnʤ , dˈip sˈWndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "He realized they were coming from whales.",
+   "key": "f9c5aae6",
+   "text": "He realized they were coming from whales.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/f9c5aae6.opus",
+   "ps": "hˌi ɹˈiəlˌIzd ðA wɜɹ kˈʌmɪŋ fɹʌm wˈAlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Watlington played the recordings for a pair of scientists named Roger Payne and Katy Payne.",
+   "key": "3916542e",
+   "text": "Watlington played the recordings for a pair of scientists named Roger Payne and Katy Payne.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/3916542e.opus",
+   "ps": "wˈɑtlɪŋtən plˈAd ðə ɹəkˈɔɹdɪŋz fɔɹ ɐ pˈɛɹ ʌv sˈIəntɪsts nˈAmd ɹˈɑʤəɹ pˈAn ænd kˈATi pˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "When they listened, they fell in love with these beautiful voices at once.",
+   "key": "f01a88ca",
+   "text": "When they listened, they fell in love with these beautiful voices at once.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/f01a88ca.opus",
+   "ps": "wˌɛn ðA lˈɪsᵊnd , ðA fˈɛl ɪn lˈʌv wɪð ðiz bjˈuTəfəl vˈYsᵻz æt wˈʌns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Katy Payne studied music as well as animals, and she was greatly surprised by how the whales communicated using sounds like an opera singer.",
+   "key": "8f3c3800",
+   "text": "Katy Payne studied music as well as animals, and she was greatly surprised by how the whales communicated using sounds like an opera singer.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/8f3c3800.opus",
+   "ps": "kˈATi pˈAn stˈʌdid mjˈuzɪk æz wˈɛl æz ˈænəmᵊlz , ænd ʃi wʌz ɡɹˈAtli səɹpɹˈIzd bI hˌW ðə wˈAlz kəmjˈunəkˌATᵻd jˈuzɪŋ sˈWndz lˈIk ɐn ˈɑpəɹə sˈɪŋəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "She also noticed another interesting fact: the sounds had clear patterns.",
+   "key": "5ff09629",
+   "text": "She also noticed another interesting fact: the sounds had clear patterns.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/5ff09629.opus",
+   "ps": "ʃˌi ˈɔlsO nˈOTəst ənˈʌðəɹ ˈɪntɹəstɪŋ fˈækt : ðə sˈWndz hæd klˈɪɹ pˈæTəɹnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "According to scientists, an animal sound with a repeating pattern is called a song.",
+   "key": "5fecee42",
+   "text": "According to scientists, an animal sound with a repeating pattern is called a song.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/5fecee42.opus",
+   "ps": "əkˈɔɹdɪŋ tə sˈIəntɪsts , ɐn ˈænəmᵊl sˈWnd wɪð ɐ ɹəpˈiTɪŋ pˈæTəɹn ɪz kˈɔld ɐ sˈɔŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Some scientists even compared these singing animals to musicians.",
+   "key": "f159e5ed",
+   "text": "Some scientists even compared these singing animals to musicians.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/f159e5ed.opus",
+   "ps": "sˌʌm sˈIəntɪsts ˈivən kəmpˈɛɹd ðiz sˈɪŋɪŋ ˈænəmᵊlz tə mjuzˈɪʃənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "The Paynes thought that other people should also hear the beauty of the whales' songs. So Roger made the recordings into an album.",
+   "key": "e7e60d8a",
+   "text": "The Paynes thought that other people should also hear the beauty of the whales' songs. So Roger made the recordings into an album.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/e7e60d8a.opus",
+   "ps": "ðə pˈAnz θˈɔt ðæt ˈʌðəɹ pˈipᵊl ʃˌʊd ˈɔlsO hˈɪɹ ðə bjˈuTi ʌv ðə wˈAlz sˈɔŋz . sˌO ɹˈɑʤəɹ mˌAd ðə ɹəkˈɔɹdɪŋz ˈɪntu ɐn ˈælbəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "At the time when the album came out, whales were often caught, killed and traded for money.",
+   "key": "fed31eda",
+   "text": "At the time when the album came out, whales were often caught, killed and traded for money.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/fed31eda.opus",
+   "ps": "ˌæt ðə tˈIm wˌɛn ði ˈælbəm kˈAm ˈWt , wˈAlz wɜɹ ˈɔfᵊn kˈɔt , kˈɪld ænd tɹˈAdᵻd fɔɹ mˈʌni ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Some kinds were even in danger of dying out.",
+   "key": "3d9a27d1",
+   "text": "Some kinds were even in danger of dying out.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/3d9a27d1.opus",
+   "ps": "sˌʌm kˈIndz wɜɹ ˈivən ɪn dˈAnʤəɹ ʌv dˈIɪŋ ˈWt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Most people had never thought that whales could communicate through songs.",
+   "key": "49ac2d01",
+   "text": "Most people had never thought that whales could communicate through songs.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/49ac2d01.opus",
+   "ps": "mˈOst pˈipᵊl hæd nˈɛvəɹ θˈɔt ðæt wˈAlz kʊd kəmjˈunəkˌAt θɹu sˈɔŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "But after hearing the album, they began to think differently.",
+   "key": "4f326166",
+   "text": "But after hearing the album, they began to think differently.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/4f326166.opus",
+   "ps": "bˌʌt ˈæftəɹ hˈɪɹɪŋ ði ˈælbəm , ðA bəɡˈæn tə θˈɪŋk dˈɪfəɹəntli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "The album led people to take action to save whales.",
+   "key": "42fb7edb",
+   "text": "The album led people to take action to save whales.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/42fb7edb.opus",
+   "ps": "ði ˈælbəm lˈɛd pˈipᵊl tə tˈAk ˈækʃən tə sˈAv wˈAlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Musicians began using whale songs in their music, and whales were included in movies and television shows.",
+   "key": "dfa0172e",
+   "text": "Musicians began using whale songs in their music, and whales were included in movies and television shows.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/dfa0172e.opus",
+   "ps": "mjuzˈɪʃənz bəɡˈæn jˈuzɪŋ wˈAl sˈɔŋz ɪn ðɛɹ mjˈuzɪk , ænd wˈAlz wɜɹ ɪnklˈudᵻd ɪn mˈuviz ænd tˈɛləvˌɪʒən ʃˈOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "In 1982, a ban to stop deep-sea whaling was made.",
+   "key": "07216097",
+   "text": "In 1982, a ban to stop deep-sea whaling was made.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/07216097.opus",
+   "ps": "ɪn nˌIntˈin ˈATi tˈu , ɐ bˈæn tə stˈɑp dˈipsˌi wˈAlɪŋ wʌz mˌAd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Before it, in the 1950s and 1960s, more than fifty thousand whales per year were killed. After it, the number went down below two thousand.",
+   "key": "a98b214f",
+   "text": "Before it, in the 1950s and 1960s, more than fifty thousand whales per year were killed. After it, the number went down below two thousand.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/a98b214f.opus",
+   "ps": "bəfˈɔɹ ɪt , ɪn ðə nˌIntˈin fˈɪftiz ænd nˌIntˈin sˈɪkstiz , mˈɔɹ ðən fˈɪfti θˈWzᵊnd wˈAlz pɜɹ jˈɪɹ wɜɹ kˈɪld . ˈæftəɹ ɪt , ðə nˈʌmbəɹ wˈɛnt dˌWn bəlˈO tˈu θˈWzᵊnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "It might seem impossible that just one album could help save the lives of so many whales.",
+   "key": "a7e54225",
+   "text": "It might seem impossible that just one album could help save the lives of so many whales.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/a7e54225.opus",
+   "ps": "ˌɪt mˌIt sˈim ɪmpˈɑsəbᵊl ðæt ʤˈʌst wˈʌn ˈælbəm kʊd hˈɛlp sˈAv ðə lˈIvz ʌv sˌO mˈɛni wˈAlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "But this album told people secrets about whales that had long been hidden under the sea.",
+   "key": "8113bb6d",
+   "text": "But this album told people secrets about whales that had long been hidden under the sea.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/8113bb6d.opus",
+   "ps": "bˌʌt ðɪs ˈælbəm tˈOld pˈipᵊl sˈikɹəts əbˈWt wˈAlz ðæt hæd lˈɔŋ bɪn hˈɪdᵊn ˈʌndəɹ ðə sˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "It allowed whales to finally share their songs with the human world.",
+   "key": "bb2a5041",
+   "text": "It allowed whales to finally share their songs with the human world.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/bb2a5041.opus",
+   "ps": "ˌɪt əlˈWd wˈAlz tə fˈInᵊli ʃˈɛɹ ðɛɹ sˈɔŋz wɪð ðə hjˈumən wˈɜɹld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "VR Experience for Children's Fire Safety",
+   "key": "2b6e12f3",
+   "text": "VR Experience for Children's Fire Safety.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/2b6e12f3.opus",
+   "ps": "vˌiˈɑɹ ɪkspˈɪɹiəns fɔɹ ʧˈɪldɹᵊnz fˈIəɹ sˈAfti ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Recently, research on how a new VR (虚拟现实) experience educated children about the fire disasters (灾害) was done.",
+   "key": "7d3c9cec",
+   "text": "Recently, research on how a new VR experience educated children about the fire disasters was done.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/7d3c9cec.opus",
+   "ps": "ɹˈisᵊntli , ɹˈisˌɜɹʧ ˌɔn hˌW ɐ nˈu vˌiˈɑɹ ɪkspˈɪɹiəns ˈɛʤəkˌATᵻd ʧˈɪldɹᵊn əbˈWt ðə fˈIəɹ dəzˈæstəɹz wʌz dˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "The new VR experience was developed by the University of South Australia, hoping to educate children to learn how to be safe in a fire.",
+   "key": "45323ca1",
+   "text": "The new VR experience was developed by the University of South Australia, hoping to educate children to learn how to be safe in a fire.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/45323ca1.opus",
+   "ps": "ðə nˈu vˌiˈɑɹ ɪkspˈɪɹiəns wʌz dəvˈɛləpt bI ðə jˌunəvˈɜɹsəTi ʌv sˈWθ ɔstɹˈAljə , hˈOpɪŋ tʊ ˈɛʤəkˌAt ʧˈɪldɹᵊn tə lˈɜɹn hˌW tə bi sˈAf ɪn ɐ fˈIəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "It presents a situation for children aged 10—12.",
+   "key": "74f5f8c0",
+   "text": "It presents a situation for children aged 10 to 12.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/74f5f8c0.opus",
+   "ps": "ˌɪt pɹizˈɛnts ɐ sˌɪʧəwˈAʃən fɔɹ ʧˈɪldɹᵊn ˈAʤd tˈɛn tə twˈɛlv ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "In the situation, they are tasked to look after a friend's dog just before a fire event begins.",
+   "key": "ad665538",
+   "text": "In the situation, they are tasked to look after a friend's dog just before a fire event begins.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/ad665538.opus",
+   "ps": "ɪn ðə sˌɪʧəwˈAʃən , ðA ɑɹ tˈæskt tə lˈʊk ˈæftəɹ ɐ fɹˈɛndz dˈɔɡ ʤˈʌst bəfˈɔɹ ɐ fˈIəɹ əvˈɛnt bəɡˈɪnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "They take part in a set of problem-solving activities to help save and protect themselves and the dog.",
+   "key": "1cdd986a",
+   "text": "They take part in a set of problem-solving activities to help save and protect themselves and the dog.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/1cdd986a.opus",
+   "ps": "ðˌA tˈAk pˈɑɹt ɪn ɐ sˈɛt ʌv pɹˈɑbləmsˌɑlvɪŋ æktˈɪvəTiz tə hˈɛlp sˈAv ænd pɹətˈɛkt ðəmsˈɛlvz ænd ðə dˈɔɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "The findings showed that over 80% of the children could calmly tell the advantages and disadvantages of different choices.",
+   "key": "18e4345b",
+   "text": "The findings showed that over 80% of the children could calmly tell the advantages and disadvantages of different choices.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/18e4345b.opus",
+   "ps": "ðə fˈIndɪŋz ʃˈOd ðæt ˈOvəɹ ˈATi pəɹsˈɛnt ʌv ðə ʧˈɪldɹᵊn kʊd kˈɑmli tˈɛl ði ədvˈæntɪʤᵻz ænd dˌɪsədvˈæntɪʤᵻz ʌv dˈɪfəɹənt ʧˈYsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "They also learned to make wise decisions to protect themselves from a fire.",
+   "key": "ec7eefc6",
+   "text": "They also learned to make wise decisions to protect themselves from a fire.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/ec7eefc6.opus",
+   "ps": "ðˌA ˈɔlsO lˈɜɹnd tə mˌAk wˈIz dəsˈɪʒᵊnz tə pɹətˈɛkt ðəmsˈɛlvz fɹʌm ɐ fˈIəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Children thought it especially important and meaningful, because 91% of them didn't have knowledge of fires at the beginning, and 67% had said that they were too young to make safety decisions in a fire.",
+   "key": "31a11f3e",
+   "text": "Children thought it especially important and meaningful, because 91% of them didn't have knowledge of fires at the beginning, and 67% had said that they were too young to make safety decisions in a fire.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/31a11f3e.opus",
+   "ps": "ʧˈɪldɹᵊn θˈɔt ɪt əspˈɛʃəli ɪmpˈɔɹtᵊnt ænd mˈinɪŋfᵊl , bəkˈʌz nˈInti wˈʌn pəɹsˈɛnt ʌv ðˌɛm dˈɪdᵊnt hæv nˈɑləʤ ʌv fˈIəɹz æt ðə bəɡˈɪnɪŋ , ænd sˈɪksti sˈɛvən pəɹsˈɛnt hæd sˈɛd ðæt ðA wɜɹ tˈu jˈʌŋ tə mˌAk sˈAfti dəsˈɪʒᵊnz ɪn ɐ fˈIəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "The researchers believed such VR experiences made it possible to engage, educate and empower the young.",
+   "key": "ed68eada",
+   "text": "The researchers believed such VR experiences made it possible to engage, educate and empower the young.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/ed68eada.opus",
+   "ps": "ðə ɹəsˈɜɹʧəɹz bəlˈivd sˈʌʧ vˌiˈɑɹ ɪkspˈɪɹiənsᵻz mˌAd ɪt pˈɑsəbᵊl tʊ ɪnɡˈAʤ , ˈɛʤəkˌAt ænd ɪmpˈWəɹ ðə jˈʌŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "\"As children born in modern times, they are interested in such technology and they can experience events in a real situation yet within the safe environment,\" said Delene Weber, one of the researchers.",
+   "key": "706ba0f0",
+   "text": "\"As children born in modern times, they are interested in such technology and they can experience events in a real situation yet within the safe environment,\" said Delene Weber, one of the researchers.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/706ba0f0.opus",
+   "ps": "“ ˌæz ʧˈɪldɹᵊn bˈɔɹn ɪn mˈɑdəɹn tˈImz , ðA ɑɹ ˈɪntɹəstᵻd ɪn sˈʌʧ tɛknˈɑləʤi ænd ðA kæn ɪkspˈɪɹiəns əvˈɛnts ɪn ɐ ɹˈiᵊl sˌɪʧəwˈAʃən jˈɛt wɪðˈɪn ðə sˈAf ənvˈIɹənmᵊnt , ” sˈɛd dəlˈin wˈɛbəɹ , wˈʌn ʌv ðə ɹəsˈɜɹʧəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "\"Well-designed VR can provide children with surprisingly valuable learning tools.\"",
+   "key": "38da13ed",
+   "text": "\"Well-designed VR can provide children with surprisingly valuable learning tools.\"",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/38da13ed.opus",
+   "ps": "“ wˌɛldəzˈInd vˌiˈɑɹ kæn pɹəvˈId ʧˈɪldɹᵊn wɪð səɹpɹˈIzɪŋli vˈæljəwəbᵊl lˈɜɹnɪŋ tˈulz . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Meanwhile, because children have fewer life experiences, aren't as physically strong, and are less likely to have learned much about fire safety, they're often most at risk.",
+   "key": "e59019e1",
+   "text": "Meanwhile, because children have fewer life experiences, aren't as physically strong, and are less likely to have learned much about fire safety, they're often most at risk.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/e59019e1.opus",
+   "ps": "mˈinhwˌIl , bəkˈʌz ʧˈɪldɹᵊn hæv fjˈuəɹ lˈIf ɪkspˈɪɹiənsᵻz , ˌɑɹnt æz fˈɪzəkᵊli stɹˈɔŋ , ænd ɑɹ lˈɛs lˈIkli tə hæv lˈɜɹnd mˈʌʧ əbˈWt fˈIəɹ sˈAfti , ðɛɹ ˈɔfᵊn mˈOst æt ɹˈɪsk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "However, the role that children play in the fire safety at their homes should not be underestimated (低估).",
+   "key": "bf7a96e8",
+   "text": "However, the role that children play in the fire safety at their homes should not be underestimated.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/bf7a96e8.opus",
+   "ps": "hWˈɛvəɹ , ðə ɹˈOl ðæt ʧˈɪldɹᵊn plˈA ɪn ðə fˈIəɹ sˈAfti æt ðɛɹ hˈOmz ʃˌʊd nˌɑt bi ˌʌndəɹˈɛstəmˌATᵻd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "\"Children don't need to be always waiting for help in disasters.",
+   "key": "6bfff471",
+   "text": "\"Children don't need to be always waiting for help in disasters.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/6bfff471.opus",
+   "ps": "“ ʧˈɪldɹᵊn dˈOnt nˈid tə bi ˈɔlwˌAz wˈATɪŋ fɔɹ hˈɛlp ɪn dəzˈæstəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "With these VR experiences, we can make children understand the risks and realize they can help,\" said Weber.",
+   "key": "63855461",
+   "text": "With these VR experiences, we can make children understand the risks and realize they can help,\" said Weber.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/63855461.opus",
+   "ps": "wˌɪð ðiz vˌiˈɑɹ ɪkspˈɪɹiənsᵻz , wi kæn mˌAk ʧˈɪldɹᵊn ˌʌndəɹstˈænd ðə ɹˈɪsks ænd ɹˈiəlˌIz ðA kæn hˈɛlp , ” sˈɛd wˈɛbəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Cultural Differences of Animals Between China and the West",
+   "key": "feaaeb5f",
+   "text": "Cultural Differences of Animals Between China and the West.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/feaaeb5f.opus",
+   "ps": "kˈʌlʧəɹəl dˈɪfəɹənsᵻz ʌv ˈænəmᵊlz bətwˈin ʧˈInə ænd ðə wˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Every country has its typical animals.",
+   "key": "633499c5",
+   "text": "Every country has its typical animals.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/633499c5.opus",
+   "ps": "ˈɛvəɹi kˈʌntɹi hæz ɪts tˈɪpəkᵊl ˈænəmᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Some animals can even stand for (代表) the country.",
+   "key": "e41cf4a6",
+   "text": "Some animals can even stand for the country.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/e41cf4a6.opus",
+   "ps": "sˌʌm ˈænəmᵊlz kæn ˈivən stˈænd fɔɹ ðə kˈʌntɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "So which animal can best stand for China?",
+   "key": "87fbd033",
+   "text": "So which animal can best stand for China?",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/87fbd033.opus",
+   "ps": "sˌO wˌɪʧ ˈænəmᵊl kæn bˈɛst stˈænd fɔɹ ʧˈInə ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Maybe you would say the panda because it is Chinese national treasure.",
+   "key": "160c83a4",
+   "text": "Maybe you would say the panda because it is Chinese national treasure.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/160c83a4.opus",
+   "ps": "mˈAbi ju wʊd sˈA ðə pˈændə bəkˈʌz ɪt ɪz ʧˌInˈiz nˈæʃənᵊl tɹˈɛʒəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "But there is another animal that can really stand for China and even Chinese culture—the dragon.",
+   "key": "5e7070d7",
+   "text": "But there is another animal that can really stand for China and even Chinese culture, the dragon.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/5e7070d7.opus",
+   "ps": "bˌʌt ðɛɹ ɪz ənˈʌðəɹ ˈænəmᵊl ðæt kæn ɹˈiᵊli stˈænd fɔɹ ʧˈInə ænd ˈivən ʧˌInˈiz kˈʌlʧəɹ , ðə dɹˈæɡən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Although nobody knows if there is a dragon in the world, it has been regarded as the symbol of China for thousands of years.",
+   "key": "755a6f84",
+   "text": "Although nobody knows if there is a dragon in the world, it has been regarded as the symbol of China for thousands of years.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/755a6f84.opus",
+   "ps": "ɔlðˈO nˈObˌɑdi nˈOz ɪf ðɛɹ ɪz ɐ dɹˈæɡən ɪn ðə wˈɜɹld , ɪt hæz bɪn ɹəɡˈɑɹdᵻd æz ðə sˈɪmbᵊl ʌv ʧˈInə fɔɹ θˈWzᵊndz ʌv jˈɪɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "There are many descriptions of dragons in Chinese history.",
+   "key": "d55e81dc",
+   "text": "There are many descriptions of dragons in Chinese history.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/d55e81dc.opus",
+   "ps": "ðˌɛɹ ɑɹ mˈɛni dəskɹˈɪpʃənz ʌv dɹˈæɡənz ɪn ʧˌInˈiz hˈɪstəɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "The dragon is the symbol of emperor in ancient times, and the dragon is great, because it gets the respect of all the Chinese people.",
+   "key": "006711ca",
+   "text": "The dragon is the symbol of emperor in ancient times, and the dragon is great, because it gets the respect of all the Chinese people.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/006711ca.opus",
+   "ps": "ðə dɹˈæɡən ɪz ðə sˈɪmbᵊl ʌv ˈɛmpəɹəɹ ɪn ˈAnʧənt tˈImz , ænd ðə dɹˈæɡən ɪz ɡɹˈAt , bəkˈʌz ɪt ɡɛts ðə ɹəspˈɛkt ʌv ˈɔl ðə ʧˌInˈiz pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "In China, the dragon is an amazing animal.",
+   "key": "3438768d",
+   "text": "In China, the dragon is an amazing animal.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/3438768d.opus",
+   "ps": "ɪn ʧˈInə , ðə dɹˈæɡən ɪz ɐn əmˈAzɪŋ ˈænəmᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Even now we call ourselves descendants of the dragon, and we are proud of it.",
+   "key": "1dc9c829",
+   "text": "Even now we call ourselves descendants of the dragon, and we are proud of it.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/1dc9c829.opus",
+   "ps": "ˈivən nˈW wi kˈɔl Wɹsˈɛlvz dəsˈɛndᵊnts ʌv ðə dɹˈæɡən , ænd wi ɑɹ pɹˈWd ʌv ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "But in the western countries, people think the dragon is a strange thing.",
+   "key": "47e52fac",
+   "text": "But in the western countries, people think the dragon is a strange thing.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/47e52fac.opus",
+   "ps": "bˌʌt ɪn ðə wˈɛstəɹn kˈʌntɹiz , pˈipᵊl θˈɪŋk ðə dɹˈæɡən ɪz ɐ stɹˈAnʤ θˈɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "It is a terrible animal like a huge snake, and it's not positive and beautiful.",
+   "key": "2f1a7249",
+   "text": "It is a terrible animal like a huge snake, and it's not positive and beautiful.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/2f1a7249.opus",
+   "ps": "ˌɪt ɪz ɐ tˈɛɹəbᵊl ˈænəmᵊl lˈIk ɐ hjˈuʤ snˈAk , ænd ɪts nˌɑt pˈɑzəTɪv ænd bjˈuTəfəl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "There are many other differences about animals between Chinese and western countries.",
+   "key": "8a88f198",
+   "text": "There are many other differences about animals between Chinese and western countries.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/8a88f198.opus",
+   "ps": "ðˌɛɹ ɑɹ mˈɛni ˈʌðəɹ dˈɪfəɹənsᵻz əbˈWt ˈænəmᵊlz bətwˈin ʧˌInˈiz ænd wˈɛstəɹn kˈʌntɹiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Dogs are humans' good friends.",
+   "key": "386c890d",
+   "text": "Dogs are humans' good friends.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/386c890d.opus",
+   "ps": "dˈɔɡz ɑɹ hjˈumənz ɡˈʊd fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "But there are many bad common sayings about dogs in China, for example, \"A dog looks down on other people\".",
+   "key": "3a894f97",
+   "text": "But there are many bad common sayings about dogs in China, for example, \"A dog looks down on other people\".",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/3a894f97.opus",
+   "ps": "bˌʌt ðɛɹ ɑɹ mˈɛni bˈæd kˈɑmən sˈAɪŋz əbˈWt dˈɔɡz ɪn ʧˈInə , fɔɹ ɪɡzˈæmpəl , “ ɐ dˈɔɡ lˈʊks dˌWn ˌɔn ˈʌðəɹ pˈipᵊl ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "But in western countries, people praise the bravery and loyalty of dogs.",
+   "key": "30b82a07",
+   "text": "But in western countries, people praise the bravery and loyalty of dogs.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/30b82a07.opus",
+   "ps": "bˌʌt ɪn wˈɛstəɹn kˈʌntɹiz , pˈipᵊl pɹˈAz ðə bɹˈAvəɹi ænd lˈYᵊlti ʌv dˈɔɡz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Both Chinese and western people should pay attention to this cultural difference.",
+   "key": "85a2f628",
+   "text": "Both Chinese and western people should pay attention to this cultural difference.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/85a2f628.opus",
+   "ps": "bˈOθ ʧˌInˈiz ænd wˈɛstəɹn pˈipᵊl ʃˌʊd pˈA ətˈɛnʧən tə ðɪs kˈʌlʧəɹəl dˈɪfəɹəns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "We may make a joke or even a mistake when communicating with each other.",
+   "key": "3a69faf5",
+   "text": "We may make a joke or even a mistake when communicating with each other.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/3a69faf5.opus",
+   "ps": "wˌi mˈA mˌAk ɐ ʤˈOk ɔɹ ˈivən ɐ məstˈAk wˌɛn kəmjˈunᵻkˌATɪŋ wɪð ˈiʧ ˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Having a full understanding of the differences between Chinese and Western culture is important for cultural exchange.",
+   "key": "af0cfd4e",
+   "text": "Having a full understanding of the differences between Chinese and Western culture is important for cultural exchange.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/af0cfd4e.opus",
+   "ps": "hˈævɪŋ ɐ fˈʊl ˌʌndəɹstˈændɪŋ ʌv ðə dˈɪfəɹənsᵻz bətwˈin ʧˌInˈiz ænd wˈɛstəɹn kˈʌlʧəɹ ɪz ɪmpˈɔɹtᵊnt fɔɹ kˈʌlʧəɹəl ɪksʧˈAnʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Weekend Plans",
+   "key": "37b92b9a",
+   "text": "Weekend Plans.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/37b92b9a.opus",
+   "ps": "wˈikˌɛnd plˈænz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Anna: Dale, what will the weather be like tomorrow?",
+   "key": "b5b88d2e",
+   "text": "Anna: Dale, what will the weather be like tomorrow?",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/b5b88d2e.opus",
+   "ps": "ˈænə : dˈAl , wˌʌt wɪl ðə wˈɛðəɹ bi lˈIk təmˈɑɹO ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Dale: The weather report says it will be sunny.",
+   "key": "2ef7119f",
+   "text": "Dale: The weather report says it will be sunny.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/2ef7119f.opus",
+   "ps": "dˈAl : ðə wˈɛðəɹ ɹəpˈɔɹt sˈɛz ɪt wɪl bi sˈʌni ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Anna: That's good for outdoor activities. I'm going camping near the river tomorrow.",
+   "key": "f10215bd",
+   "text": "Anna: That's good for outdoor activities. I'm going camping near the river tomorrow.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/f10215bd.opus",
+   "ps": "ˈænə : ðˈæts ɡˈʊd fɔɹ ˌWtdˈɔɹ æktˈɪvəTiz . ˌIm ɡˈOɪŋ kˈæmpɪŋ nˌɪɹ ðə ɹˈɪvəɹ təmˈɑɹO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Dale: Really? Who will go with you?",
+   "key": "4c64a6c7",
+   "text": "Dale: Really? Who will go with you?",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/4c64a6c7.opus",
+   "ps": "dˈAl : ɹˈiᵊli ? hˌu wɪl ɡˌO wɪð ju ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Anna: Some of my friends. Would you like to join us?",
+   "key": "4ef8b110",
+   "text": "Anna: Some of my friends. Would you like to join us?",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/4ef8b110.opus",
+   "ps": "ˈænə : sˌʌm ʌv mI fɹˈɛndz . wˌʊd ju lˈIk tə ʤˈYn ˌʌs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Dale: I'm free on Sunday but busy on Saturday.",
+   "key": "d5dae1b1",
+   "text": "Dale: I'm free on Sunday but busy on Saturday.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/d5dae1b1.opus",
+   "ps": "dˈAl : ˌIm fɹˈi ˌɔn sˈʌndˌA bˌʌt bˈɪzi ˌɔn sˈæTəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Anna: It's a pity. What will you do tomorrow?",
+   "key": "c245f807",
+   "text": "Anna: It's a pity. What will you do tomorrow?",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/c245f807.opus",
+   "ps": "ˈænə : ˌɪts ɐ pˈɪTi . wˌʌt wɪl ju dˈu təmˈɑɹO ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Dale: I'll visit my grandparents. They live in the countryside.",
+   "key": "b39944bc",
+   "text": "Dale: I'll visit my grandparents. They live in the countryside.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/b39944bc.opus",
+   "ps": "dˈAl : ˌIl vˈɪzət mI ɡɹˈændpˌɛɹənts . ðˌA lˈɪv ɪn ðə kˈʌntɹisˌId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Anna: How will you get there?",
+   "key": "98aa0acf",
+   "text": "Anna: How will you get there?",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/98aa0acf.opus",
+   "ps": "ˈænə : hˌW wɪl ju ɡɛt ðˈɛɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Dale: It's not very far, so I will go there by bike.",
+   "key": "fe9cf24d",
+   "text": "Dale: It's not very far, so I will go there by bike.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/fe9cf24d.opus",
+   "ps": "dˈAl : ˌɪts nˌɑt vˈɛɹi fˈɑɹ , sˌO ˌI wɪl ɡˌO ðɛɹ bI bˈIk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Anna: It's wonderful. Have a good time!",
+   "key": "b28b4684",
+   "text": "Anna: It's wonderful. Have a good time!",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/b28b4684.opus",
+   "ps": "ˈænə : ˌɪts wˈʌndəɹfᵊl . hˌæv ɐ ɡˈʊd tˈIm !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Dale: The same to you. Remember to take a camera with you.",
+   "key": "597c1228",
+   "text": "Dale: The same to you. Remember to take a camera with you.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/597c1228.opus",
+   "ps": "dˈAl : ðə sˈAm tə ju . ɹəmˈɛmbəɹ tə tˈAk ɐ kˈæməɹə wɪð ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Anna: Thanks, I will. By the way, how about going to the bookshop on Sunday?",
+   "key": "28a8cc6c",
+   "text": "Anna: Thanks, I will. By the way, how about going to the bookshop on Sunday?",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/28a8cc6c.opus",
+   "ps": "ˈænə : θˈæŋks , ˌI wˈɪl . bˌI ðə wˈA , hˌW əbˈWt ɡˈOɪŋ tə ðə bˈʊkʃɑp ˌɔn sˈʌndˌA ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Dale: That's a good idea!",
+   "key": "bbfbf026",
+   "text": "Dale: That's a good idea!",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/bbfbf026.opus",
+   "ps": "dˈAl : ðˈæts ɐ ɡˈʊd Idˈiə !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "For Honesty, Yes",
+   "key": "0a6401b5",
+   "text": "For Honesty, Yes.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/0a6401b5.opus",
+   "ps": "fˌɔɹ ˈɑnəsti , jˈɛs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Cathy double-checked the words on her spelling test.",
+   "key": "9974323d",
+   "text": "Cathy double-checked the words on her spelling test.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/9974323d.opus",
+   "ps": "kˈæθi dˌʌbᵊlʧˈɛkt ðə wˈɜɹdz ˌɔn hɜɹ spˈɛlɪŋ tˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "If she got 100 points today, she would win a new dictionary.",
+   "key": "2831b615",
+   "text": "If she got 100 points today, she would win a new dictionary.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/2831b615.opus",
+   "ps": "ˌɪf ʃi ɡɑt wˈʌn hˈʌndɹəd pˈYnts tədˈA , ʃi wʊd wˈɪn ɐ nˈu dˈɪkʃənˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Also, Ms. Miller had promised to do a handstand if anyone got a perfect score.",
+   "key": "d681897a",
+   "text": "Also, Ms. Miller had promised to do a handstand if anyone got a perfect score.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/d681897a.opus",
+   "ps": "ˈɔlsO , mˈɪz mˈɪləɹ hæd pɹˈɑməst tə dˈu ɐ hˈændstˌænd ɪf ˈɛniwˌʌn ɡɑt ɐ pˈɜɹfəkt skˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Three more words to go. N-i-c-e-l-y. Q-u-i-c-k-l-y. H-o-n-e-s-t-y. Wait! She had spelled honesty, not honestly!",
+   "key": "9af58917",
+   "text": "Three more words to go. N-i-c-e-l-y; Q-u-i-c-k-l-y; H-o-n-e-s-t-y; Wait! She had spelled honesty, not honestly!",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/9af58917.opus",
+   "ps": "θɹˈi mˈɔɹ wˈɜɹdz tə ɡˌO . ˌɛnˌIsˈiˌiˈɛlwˈI ; kjˈujˌuˌIsˌikˈAˈɛlwˈI ; ˈAʧˌOˌɛnˌiˈɛstˈiwˈI ; wˈAt ! ʃˌi hæd spˈɛld ˈɑnəsti , nˌɑt ˈɑnəstli !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Cathy erased the t-y and wrote l-y before she handed in her paper.",
+   "key": "de0576b6",
+   "text": "Cathy erased the t-y and wrote l-y before she handed in her paper.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/de0576b6.opus",
+   "ps": "kˈæθi əɹˈAst ðə tˈiwˌI ænd ɹˈOt ˈɛlwˌI bəfˈɔɹ ʃi hˈændᵻd ˈɪn hɜɹ pˈApəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After grading the test papers, Ms. Miller walked into the classroom.",
+   "key": "5264f1d6",
+   "text": "After grading the test papers, Ms. Miller walked into the classroom.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/5264f1d6.opus",
+   "ps": "ˈæftəɹ ɡɹˈAdɪŋ ðə tˈɛst pˈApəɹz , mˈɪz mˈɪləɹ wˈɔkt ˈɪntu ðə klˈæsɹˌum ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Then, as if she were an Olympic gymnast (体操运动员), Ms. Miller threw both her feet into the air.",
+   "key": "2fcd942e",
+   "text": "Then, as if she were an Olympic gymnast, Ms. Miller threw both her feet into the air.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/2fcd942e.opus",
+   "ps": "ðˈɛn , æz ɪf ʃi wɜɹ ɐn əlˈɪmpɪk ʤˈɪmnˌæst , mˈɪz mˈɪləɹ θɹˈu bˈOθ hɜɹ fˈit ˈɪntu ði ˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "\"Congratulations, Cathy!",
+   "key": "c6218b9a",
+   "text": "\"Congratulations, Cathy!",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/c6218b9a.opus",
+   "ps": "“ kənɡɹˌæʧəlˈAʃənz , kˈæθi !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "You did it!\" she announced while she was upside down.",
+   "key": "6032d1ec",
+   "text": "You did it!\" she announced while she was upside down.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/6032d1ec.opus",
+   "ps": "jˌu dˈɪd ɪt ! ” ʃi ənˈWnst wˌIl ʃi wʌz ˈʌpsˌId dˌWn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The whole class cheered!",
+   "key": "c1773b06",
+   "text": "The whole class cheered!",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/c1773b06.opus",
+   "ps": "ðə hˈOl klˈæs ʧˈɪɹd !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Ms. Miller presented Cathy with her prize.",
+   "key": "5a265f18",
+   "text": "Ms. Miller presented Cathy with her prize.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/5a265f18.opus",
+   "ps": "mˈɪz mˈɪləɹ pɹizˈɛntᵻd kˈæθi wɪð hɜɹ pɹˈIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It was a dictionary with the words: To Cathy Carter, for her perfect score in spelling.",
+   "key": "581a22b7",
+   "text": "It was a dictionary with the words: To Cathy Carter, for her perfect score in spelling.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/581a22b7.opus",
+   "ps": "ˌɪt wʌz ɐ dˈɪkʃənˌɛɹi wɪð ðə wˈɜɹdz : tə kˈæθi kˈɑɹTəɹ , fɔɹ hɜɹ pˈɜɹfəkt skˈɔɹ ɪn spˈɛlɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "As soon as she arrived home, Cathy showed Mom her spelling test paper and prize with excitement.",
+   "key": "4c30424a",
+   "text": "As soon as she arrived home, Cathy showed Mom her spelling test paper and prize with excitement.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/4c30424a.opus",
+   "ps": "ˌæz sˈun æz ʃi əɹˈIvd hˈOm , kˈæθi ʃˈOd mˈɑm hɜɹ spˈɛlɪŋ tˈɛst pˈApəɹ ænd pɹˈIz wɪð ɪksˈItmənt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "\"Well done, Cathy.\"",
+   "key": "d8f96dfa",
+   "text": "\"Well done, Cathy.\"",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/d8f96dfa.opus",
+   "ps": "“ wˈɛl dˈʌn , kˈæθi . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Mom hugged her.",
+   "key": "3d63a80f",
+   "text": "Mom hugged her.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/3d63a80f.opus",
+   "ps": "mˈɑm hˈʌɡd hˌɜɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Cathy was so happy that she lifted up her cat and said to him, \"Can you spell nicely, Jasper?",
+   "key": "3fd37090",
+   "text": "Cathy was so happy that she lifted up her cat and said to him, \"Can you spell nicely, Jasper?",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/3fd37090.opus",
+   "ps": "kˈæθi wʌz sˌO hˈæpi ðæt ʃi lˈɪftᵻd ˌʌp hɜɹ kˈæt ænd sˈɛd tə hˌɪm , “ kˌæn ju spˈɛl nˈIsli , ʤˈæspəɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "And quickly and honesly, and...\"",
+   "key": "c0e1ef1e",
+   "text": "And quickly and honesly, and...\"",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/c0e1ef1e.opus",
+   "ps": "ˌænd kwˈɪkli ænd ˈɑnəsli , ænd . . . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Honesly?",
+   "key": "95a30052",
+   "text": "Honesly?",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/95a30052.opus",
+   "ps": "ˈɑnəsli ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Cathy threw the test paper into her schoolbag, rushed to her room and fell onto her bed.",
+   "key": "468e264e",
+   "text": "Cathy threw the test paper into her schoolbag, rushed to her room and fell onto her bed.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/468e264e.opus",
+   "ps": "kˈæθi θɹˈu ðə tˈɛst pˈApəɹ ˈɪntu hɜɹ skˈulbæɡ , ɹˈʌʃt tə hɜɹ ɹˈum ænd fˈɛl ˈɑntˌu hɜɹ bˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She thought to herself again and again, \"How could she tell the class she shouldn't have got the prize after all?",
+   "key": "9faa434f",
+   "text": "She thought to herself again and again, \"How could she tell the class she shouldn't have got the prize after all?",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/9faa434f.opus",
+   "ps": "ʃˌi θˈɔt tə həɹsˈɛlf əɡˈɛn ænd əɡˈɛn , “ hˌW kʊd ʃi tˈɛl ðə klˈæs ʃi ʃˈʊdᵊnt hæv ɡɑt ðə pɹˈIz ˈæftəɹ ˈɔl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Shouldn't Ms. Miller have been more careful when grading her test?",
+   "key": "808a78eb",
+   "text": "Shouldn't Ms. Miller have been more careful when grading her test?",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/808a78eb.opus",
+   "ps": "ʃˈʊdᵊnt mˈɪz mˈɪləɹ hæv bɪn mˈɔɹ kˈɛɹfᵊl wˌɛn ɡɹˈAdɪŋ hɜɹ tˈɛst ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It wasn't her fault that Ms. Miller had given her the prize.",
+   "key": "23898b25",
+   "text": "It wasn't her fault that Ms. Miller had given her the prize.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/23898b25.opus",
+   "ps": "ˌɪt wˈʌzᵊnt hɜɹ fˈɔlt ðæt mˈɪz mˈɪləɹ hæd ɡˈɪvən hɜɹ ðə pɹˈIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "If she put the missing 't' back in, no one would know...\"",
+   "key": "7c5a99b1",
+   "text": "If she put the missing 't' back in, no one would know...\"",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/7c5a99b1.opus",
+   "ps": "ˌɪf ʃi pˌʊt ðə mˈɪsɪŋ “ tˈi ” bˈæk ˈɪn , nˈO wˈʌn wʊd nˈO . . . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The next morning, Cathy got to school earlier than usual.",
+   "key": "62f0044c",
+   "text": "The next morning, Cathy got to school earlier than usual.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/62f0044c.opus",
+   "ps": "ðə nˈɛkst mˈɔɹnɪŋ , kˈæθi ɡɑt tə skˈul ˈɜɹliəɹ ðən jˈuʒəwəl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Ms. Miller was unlocking the classroom.",
+   "key": "3656ed13",
+   "text": "Ms. Miller was unlocking the classroom.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/3656ed13.opus",
+   "ps": "mˈɪz mˈɪləɹ wʌz ʌnlˈɑkɪŋ ðə klˈæsɹˌum ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "\"I can't keep this.",
+   "key": "0ce3d8a4",
+   "text": "\"I can't keep this.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/0ce3d8a4.opus",
+   "ps": "“ ˌI kˈænt kˈip ðˈɪs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "I misspelled 'honestly' and you didn't catch it,\" Cathy said with her head down, giving her teacher the spelling paper and the dictionary.",
+   "key": "07a47335",
+   "text": "I misspelled 'honestly' and you didn't catch it,\" Cathy said with her head down, giving her teacher the spelling paper and the dictionary.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/07a47335.opus",
+   "ps": "ˌI mˌɪsspˈɛld “ ˈɑnəstli ” ænd ju dˈɪdᵊnt kˈæʧ ɪt , ” kˈæθi sˈɛd wɪð hɜɹ hˈɛd dˌWn , ɡˈɪvɪŋ hɜɹ tˈiʧəɹ ðə spˈɛlɪŋ pˈApəɹ ænd ðə dˈɪkʃənˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "For a moment, Ms. Miller stood silently, reading the words on the dictionary.",
+   "key": "10c198bb",
+   "text": "For a moment, Ms. Miller stood silently, reading the words on the dictionary.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/10c198bb.opus",
+   "ps": "fˌɔɹ ɐ mˈOmᵊnt , mˈɪz mˈɪləɹ stˈʊd sˈIləntli , ɹˈidɪŋ ðə wˈɜɹdz ˌɔn ðə dˈɪkʃənˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Then she took out her pen, crossed out the word \"perfect\" and wrote \"honest\" before returning the dictionary to Cathy.",
+   "key": "dcd00339",
+   "text": "Then she took out her pen, crossed out the word \"perfect\" and wrote \"honest\" before returning the dictionary to Cathy.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/dcd00339.opus",
+   "ps": "ðˈɛn ʃi tˈʊk ˈWt hɜɹ pˈɛn , kɹˈɔst ˈWt ðə wˈɜɹd “ pˈɜɹfəkt ” ænd ɹˈOt “ ˈɑnəst ” bəfˈɔɹ ɹᵻtˈɜɹnɪŋ ðə dˈɪkʃənˌɛɹi tə kˈæθi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Cathy felt surprised. \"I get to keep this?",
+   "key": "891dfbc4",
+   "text": "Cathy felt surprised. \"I get to keep this?",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/891dfbc4.opus",
+   "ps": "kˈæθi fˈɛlt səɹpɹˈIzd . “ ˌI ɡɛt tə kˈip ðˈɪs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Honestly?\"",
+   "key": "fdfc69d0",
+   "text": "Honestly?\"",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/fdfc69d0.opus",
+   "ps": "ˈɑnəstli ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "\"For 'honestly', no.\" Ms. Miller smiled. \"But for honesty, yes.\"",
+   "key": "c305e475",
+   "text": "\"For 'honestly', no.\" Ms. Miller smiled. \"But for honesty, yes.\"",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/c305e475.opus",
+   "ps": "“ fˌɔɹ “ ˈɑnəstli , nˈO . ” mˈɪz mˈɪləɹ smˈIld . “ bˌʌt fɔɹ ˈɑnəsti , jˈɛs . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "A Young German's Journey in TCM",
+   "key": "cb98d22b",
+   "text": "A Young German's Journey in TCM.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/cb98d22b.opus",
+   "ps": "ɐ jˈʌŋ ʤˈɜɹmənz ʤˈɜɹni ɪn tˌisˌiˈɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "As a young German, Wu Ming is a big fan of Chinese culture, such as the Shaolin kung fu.",
+   "key": "d67d7973",
+   "text": "As a young German, Wu Ming is a big fan of Chinese culture, such as the Shaolin kung fu.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/d67d7973.opus",
+   "ps": "ˌæz ɐ jˈʌŋ ʤˈɜɹmən , wˈu mˈiŋ ɪz ɐ bˈɪɡ fˈæn ʌv ʧˌInˈiz kˈʌlʧəɹ , sˈʌʧ æz ðə ʃˌWlˈin kˈʊŋ fˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "And he has studied traditional Chinese medicine (TCM) for six years.",
+   "key": "1b195b1f",
+   "text": "And he has studied traditional Chinese medicine (TCM) for six years.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/1b195b1f.opus",
+   "ps": "ˌænd hi hæz stˈʌdid tɹədˈɪʃᵊnəl ʧˌInˈiz mˈɛdəsᵊn ( tˌisˌiˈɛm ) fɔɹ sˈɪks jˈɪɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "He decided to study TCM because he thought some diseases (疾病) couldn't be treated completely with Western medicine.",
+   "key": "7fecaf5a",
+   "text": "He decided to study TCM because he thought some diseases couldn't be treated completely with Western medicine.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/7fecaf5a.opus",
+   "ps": "hˌi dəsˈIdᵻd tə stˈʌdi tˌisˌiˈɛm bəkˈʌz hi θˈɔt sˌʌm dəzˈizᵻz kˌʊdᵊnt bi tɹˈiTᵻd kəmplˈitli wɪð wˈɛstəɹn mˈɛdəsᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "In 2015, Wu came to Henan in the central part of China.",
+   "key": "3649007b",
+   "text": "In 2015, Wu came to Henan in the central part of China.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/3649007b.opus",
+   "ps": "ɪn twˈɛnti fˌɪftˈin , wˈu kˈAm tə hənˈɑn ɪn ðə sˈɛntɹəl pˈɑɹt ʌv ʧˈInə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "After one-year of learning the Chinese language, he started to learn Chinese medicine.",
+   "key": "3033e54a",
+   "text": "After one-year of learning the Chinese language, he started to learn Chinese medicine.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/3033e54a.opus",
+   "ps": "ˈæftəɹ wˌʌnjˈɪɹ ʌv lˈɜɹnɪŋ ðə ʧˌInˈiz lˈæŋɡwɪʤ , hi stˈɑɹTᵻd tə lˈɜɹn ʧˌInˈiz mˈɛdəsᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "To begin with, Wu would taste some Chinese herbal (草本的) medicine by himself, just like Shen Nong who tasted most of the herbal medicine.",
+   "key": "90e9723c",
+   "text": "To begin with, Wu would taste some Chinese herbal medicine by himself, just like Shen Nong who tasted most of the herbal medicine.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/90e9723c.opus",
+   "ps": "tə bəɡˈɪn wɪð , wˈu wʊd tˈAst sˌʌm ʧˌInˈiz hˈɜɹbᵊl mˈɛdəsᵊn bI hɪmsˈɛlf , ʤˈʌst lˈIk ʃˈən nˈʊŋ hˌu tˈAstᵻd mˈOst ʌv ðə hˈɜɹbᵊl mˈɛdəsᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "He also learned the language well by practicing Chinese, especially the Henan dialect, with his teachers, schoolmates and even some patients.",
+   "key": "85f8bf6f",
+   "text": "He also learned the language well by practicing Chinese, especially the Henan dialect, with his teachers, schoolmates and even some patients.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/85f8bf6f.opus",
+   "ps": "hˌi ˈɔlsO lˈɜɹnd ðə lˈæŋɡwɪʤ wˈɛl bI pɹˈæktəsɪŋ ʧˌInˈiz , əspˈɛʃəli ðə hənˈɑn dˈIəlˌɛkt , wɪð hɪz tˈiʧəɹz , skˈulmˌAts ænd ˈivən sˌʌm pˈAʃənts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "Although sometimes he still has trouble telling the differences between Putonghua and the dialect, he can use both to communicate with others.",
+   "key": "c8d78824",
+   "text": "Although sometimes he still has trouble telling the differences between Putonghua and the dialect, he can use both to communicate with others.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/c8d78824.opus",
+   "ps": "ɔlðˈO sˈʌmtˌImz hi stˈɪl hæz tɹˈʌbᵊl tˈɛlɪŋ ðə dˈɪfəɹənsᵻz bətwˈin pˌutˌɔŋhwˈɑ ænd ðə dˈIəlˌɛkt , hi kæn jˈuz bˈOθ tə kəmjˈunəkˌAt wɪð ˈʌðəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "Studying TCM has also changed his lifestyle.",
+   "key": "88a7e858",
+   "text": "Studying TCM has also changed his lifestyle.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/88a7e858.opus",
+   "ps": "stˈʌdiɪŋ tˌisˌiˈɛm hæz ˈɔlsO ʧˈAnʤd hɪz lˈIfstˌIl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "He used to stay up late, but now he lives a much healthier life, practicing good habits such as drinking tea and thinking in silence.",
+   "key": "77328a85",
+   "text": "He used to stay up late, but now he lives a much healthier life, practicing good habits such as drinking tea and thinking in silence.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/77328a85.opus",
+   "ps": "hˌi jˈust tə stˈA ˌʌp lˈAt , bˌʌt nˈW hi lˈɪvz ɐ mˈʌʧ hˈɛlθiəɹ lˈIf , pɹˈæktəsɪŋ ɡˈʊd hˈæbəts sˈʌʧ æz dɹˈɪŋkɪŋ tˈi ænd θˈɪŋkɪŋ ɪn sˈIləns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "My family tradition",
+   "key": "e84f98e9",
+   "text": "My family tradition.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/e84f98e9.opus",
+   "ps": "mˌI fˈæmᵊli tɹədˈɪʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "It's an honor to talk about my family tradition.",
+   "key": "aa45633f",
+   "text": "It's an honor to talk about my family tradition.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/aa45633f.opus",
+   "ps": "ˌɪts ɐn ˈɑnəɹ tə tˈɔk əbˈWt mI fˈæmᵊli tɹədˈɪʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "In my family, honesty has been passed down for generations, and one small event always stays in my heart.",
+   "key": "2b1f75e0",
+   "text": "In my family, honesty has been passed down for generations, and one small event always stays in my heart.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/2b1f75e0.opus",
+   "ps": "ɪn mI fˈæmᵊli , ˈɑnəsti hæz bɪn pˈæst dˌWn fɔɹ ʤˌɛnəɹˈAʃənz , ænd wˈʌn smˈɔl əvˈɛnt ˈɔlwˌAz stˈAz ɪn mI hˈɑɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Last summer, I went shopping with my grandfather at a neighborhood store.",
+   "key": "e5726414",
+   "text": "Last summer, I went shopping with my grandfather at a neighborhood store.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/e5726414.opus",
+   "ps": "lˈæst sˈʌməɹ , ˌI wˈɛnt ʃˈɑpɪŋ wɪð mI ɡɹˈændfˌɑðəɹ æt ɐ nˈAbəɹhˌʊd stˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "On our way home, I found the shopkeeper had given us twenty yuan too much change.",
+   "key": "519001fd",
+   "text": "On our way home, I found the shopkeeper had given us twenty yuan too much change.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/519001fd.opus",
+   "ps": "ˌɔn ˌWəɹ wˈA hˈOm , ˌI fˈWnd ðə ʃˈɑpkˌipəɹ hæd ɡˈɪvən ˌʌs twˈɛnti juˈɑn tˈu mˈʌʧ ʧˈAnʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "I felt excited and wanted to keep it, but my grandfather stopped me gently.",
+   "key": "188be35d",
+   "text": "I felt excited and wanted to keep it, but my grandfather stopped me gently.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/188be35d.opus",
+   "ps": "ˌI fˈɛlt ɪksˈITᵻd ænd wˈɑntᵻd tə kˈip ɪt , bˌʌt mI ɡɹˈændfˌɑðəɹ stˈɑpt mˌi ʤˈɛntli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "He walked back with me at once and returned the money, saying that honesty matters far more than money.",
+   "key": "588362fb",
+   "text": "He walked back with me at once and returned the money, saying that honesty matters far more than money.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/588362fb.opus",
+   "ps": "hˌi wˈɔkt bˈæk wɪð mˌi æt wˈʌns ænd ɹətˈɜɹnd ðə mˈʌni , sˈAɪŋ ðæt ˈɑnəsti mˈæTəɹz fˈɑɹ mˈɔɹ ðən mˈʌni ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "This experience has deeply influenced me.",
+   "key": "b1d0dde1",
+   "text": "This experience has deeply influenced me.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/b1d0dde1.opus",
+   "ps": "ðˌɪs ɪkspˈɪɹiəns hæz dˈipli ˈɪnflʊənst mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Now, whenever I face difficult choices, I always try to be truthful and responsible.",
+   "key": "2619e189",
+   "text": "Now, whenever I face difficult choices, I always try to be truthful and responsible.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/2619e189.opus",
+   "ps": "nˈW , wənˈɛvəɹ ˌI fˈAs dˈɪfəkəlt ʧˈYsᵻz , ˌI ˈɔlwˌAz tɹˈI tə bi tɹˈuθfᵊl ænd ɹəspˈɑnsəbᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "I am proud of my family tradition and will pass it on. Thank you!",
+   "key": "389da01d",
+   "text": "I am proud of my family tradition and will pass it on. Thank you!",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/389da01d.opus",
+   "ps": "ˌI ɐm pɹˈWd ʌv mI fˈæmᵊli tɹədˈɪʃən ænd wɪl pˈæs ɪt ˌɔn . θˈæŋk ju !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Is this your book?",
+   "key": "3590fefc",
+   "text": "Is this your book?",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/3590fefc.opus",
+   "ps": "ˌɪz ðɪs jʊɹ bˈʊk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Is that your book?",
+   "key": "c022db7f",
+   "text": "Is that your book?",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/c022db7f.opus",
+   "ps": "ˌɪz ðˈæt jʊɹ bˈʊk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Is it your book?",
+   "key": "fba386f3",
+   "text": "Is it your book?",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/fba386f3.opus",
+   "ps": "ˌɪz ɪt jʊɹ bˈʊk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "They were playing football.",
+   "key": "a4a95bb3",
+   "text": "They were playing football.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/a4a95bb3.opus",
+   "ps": "ðˌA wɜɹ plˈAɪŋ fˈʊtbˌɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "They were playing soccer.",
+   "key": "d0641fdd",
+   "text": "They were playing soccer.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/d0641fdd.opus",
+   "ps": "ðˌA wɜɹ plˈAɪŋ sˈɑkəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "The boys were playing football.",
+   "key": "a684b06f",
+   "text": "The boys were playing football.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/a684b06f.opus",
+   "ps": "ðə bˈYz wɜɹ plˈAɪŋ fˈʊtbˌɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How long have you had the bike?",
+   "key": "406d34ae",
+   "text": "How long have you had the bike?",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/406d34ae.opus",
+   "ps": "hˌW lˈɔŋ hæv ju hæd ðə bˈIk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How long have you had this bike?",
+   "key": "ec848937",
+   "text": "How long have you had this bike?",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/ec848937.opus",
+   "ps": "hˌW lˈɔŋ hæv ju hæd ðɪs bˈIk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "How long have you had the bicycle?",
+   "key": "2d92c752",
+   "text": "How long have you had the bicycle?",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/2d92c752.opus",
+   "ps": "hˌW lˈɔŋ hæv ju hæd ðə bˈIsəkəl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I went to Sanya by plane.",
+   "key": "a60476d8",
+   "text": "I went to Sanya by plane.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/a60476d8.opus",
+   "ps": "ˌI wˈɛnt tə sˌɑnjˈɑ bI plˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I went there by plane.",
+   "key": "4e89df07",
+   "text": "I went there by plane.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/4e89df07.opus",
+   "ps": "ˌI wˈɛnt ðɛɹ bI plˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I went to Sanya by air.",
+   "key": "ca0d436a",
+   "text": "I went to Sanya by air.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/ca0d436a.opus",
+   "ps": "ˌI wˈɛnt tə sˌɑnjˈɑ bI ˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I took a plane to Sanya.",
+   "key": "589def9b",
+   "text": "I took a plane to Sanya.",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/589def9b.opus",
+   "ps": "ˌI tˈʊk ɐ plˈAn tə sˌɑnjˈɑ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "What are the kites made of?",
+   "key": "fc31c071",
+   "text": "What are the kites made of?",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/fc31c071.opus",
+   "ps": "wˌʌt ɑɹ ðə kˈIts mˌAd ʌv ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "What are these kites made of?",
+   "key": "b70613e1",
+   "text": "What are these kites made of?",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/b70613e1.opus",
+   "ps": "wˌʌt ɑɹ ðiz kˈIts mˌAd ʌv ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "What are kites made of?",
+   "key": "5d3fd3c0",
+   "text": "What are kites made of?",
+   "file": "audio/s/jn-9-eng-b-licheng-mock2-2024/5d3fd3c0.opus",
+   "ps": "wˌʌt ɑɹ kˈIts mˌAd ʌv ?"
+  }
+ ]
+}
