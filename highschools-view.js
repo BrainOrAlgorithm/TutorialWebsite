@@ -69,7 +69,7 @@
     return subs;
   }
 
-  const HS = { q: "", band: "", zone: "", district: "", nature: "", tier: "", onlyPilot: false, onlyGaokao: false, onlyBases: false, sort: "score26", view: "cards", map3d: true, mapScope: "all", focusId: "" };
+  const HS = { q: "", band: "", zone: "", district: "", nature: "", tier: "", onlyPilot: false, onlyGaokao: false, onlyBases: false, sort: "score26", view: "cards", map3d: true, mapScope: "all", pane: "list", focusId: "" };
   const PATH = { juniorId: "", juniorQuery: "", seniorId: "", score: 545, rankTier: "top15", subs: subsFromTotal(545) };
 
   let RAW = null, LIST = [], BY_ID = new Map();
@@ -138,8 +138,8 @@
     const sCnt = LIST.length;
     return `<div class="sc-mode-tabs" role="tablist" aria-label="学段与升学工具切换">
       <a href="#/schools" role="tab" aria-selected="${active === "junior"}" class="sc-mode-tab${active === "junior" ? " on" : ""}">初中学府 <i>${jCnt} 所</i></a>
-      <a href="#/schools/hs" role="tab" aria-selected="${active === "senior"}" class="sc-mode-tab${active === "senior" ? " on" : ""}">高中学府 <i>${sCnt ? `${sCnt} 所` : "独立分版"}</i></a>
-      <a href="#/schools/path" role="tab" aria-selected="${active === "path"}" class="sc-mode-tab is-accent${active === "path" ? " on" : ""}">路径与提分</a>
+      <a href="#/schools/hs" role="tab" aria-selected="${active === "senior"}" class="sc-mode-tab${active === "senior" ? " on" : ""}">高中学府 <i>${sCnt || 58} 所</i></a>
+      <a href="#/schools/path" role="tab" aria-selected="${active === "path"}" class="sc-mode-tab${active === "path" ? " on" : ""}">路径与提分</a>
       <a href="#/schools/policy" role="tab" aria-selected="${active === "policy"}" class="sc-mode-tab${active === "policy" ? " on" : ""}">初升高政策解读</a>
     </div>`;
   }
@@ -161,92 +161,26 @@
     </aside>`;
   }
 
-  // ==================== 高中学府 3D 地图 ====================
-  function hsMapHTML() {
-    const H = getHelpers();
-    const GEO = H ? H.geo() : null;
-    if (!GEO) return "";
-    const focused = HS.focusId ? BY_ID.get(HS.focusId) : null;
+  // ==================== 高中学府地图（和初中用同一套画法） ====================
+  const hsMapDist = () => HS.district || (HS.focusId && BY_ID.get(HS.focusId) ? BY_ID.get(HS.focusId).district : "");
+
+  function hsMapOpts() {
     const counts = {};
-    LIST.forEach((x) => { counts[x.district] = (counts[x.district] || 0) + 1; });
-    const activeDist = focused ? focused.district : (HS.district || "");
-    const hasActive = Boolean(activeDist);
-    const { vb, k } = H.computeViewBox(HS.district, focused, HS.mapScope);
-    const fsLabel = Math.max(8.5, Math.min(20.5, 20.0 * k));
-    const fsSub = Math.max(6.4, Math.min(14.2, 13.8 * k));
-    const sw = Math.max(0.65, 1.55 * k);
-    const pinR = Math.max(3.2, Math.min(6.0, 5.8 * k));
-    const focusR = Math.max(4.6, Math.min(8.2, 7.8 * k));
-    const extrudeDy = Math.max(5.5, Math.min(16, 15.5 * k));
-    const extrudeDx = Math.max(2, Math.min(6, 5.2 * k));
+    LIST.forEach((x) => { if (hsPass(x, "district")) counts[x.district] = (counts[x.district] || 0) + 1; });
+    return {
+      pool: LIST, counts, match: (x) => hsPass(x, "district"), district: hsMapDist(), scope: HS.mapScope, map3d: HS.map3d,
+      focus: HS.focusId ? BY_ID.get(HS.focusId) : null, distAttr: "data-hs-map-dist", pinAttr: "data-hs-map-pin", unit: "所高中", label: "济南八个区的高中分布地图"
+    };
+  }
 
-    const pins = hsFiltered().filter((x) => x.lng != null && x.lat != null);
-    if (focused && !pins.some((x) => x.id === focused.id)) pins.unshift(focused);
+  const hsMini = (sc) => ({ pool: [], focus: sc, mini: true, map3d: HS.map3d, label: `${sc.name}的位置` });
 
-    const districtBlocks = (GEO.districts || []).map((d) => {
-      const slug = DIST_SLUG[d.name] || "lixia";
-      const isOn = activeDist === d.name;
-      const isDim = hasActive && !isOn && !(activeDist === "高新区" && (d.name === "历城区" || d.name === "历下区"));
-      const cnt = counts[d.name] || 0;
-      return `<g class="sc-dblock d-${slug}${isOn ? " is-on" : ""}${isDim ? " is-dim" : ""}" data-hs-map-dist="${esc(d.name)}" tabindex="0" role="button" aria-label="${esc(d.name)}，${cnt} 所高中">
-        <title>${esc(d.name)} · ${cnt} 所高中学府（点击筛选）</title>
-        <path class="sc-dside" d="${d.d}" transform="translate(${(extrudeDx * 0.65).toFixed(1)},${(extrudeDy * 0.72).toFixed(1)})"/>
-        <path class="sc-dpath" d="${d.d}" stroke-width="${(isOn ? sw * 1.55 : sw).toFixed(2)}"/>
-      </g>`;
-    }).join("");
-
-    const extrudePaths = (GEO.districts || []).map((d) => `<path d="${d.d}"/>`).join("");
-    const labels = (GEO.districts || []).map((d) => {
-      const cnt = counts[d.name] || 0;
-      const isOn = activeDist === d.name;
-      const isDim = hasActive && !isOn;
-      return `<g class="sc-dlabel${isOn ? " is-on" : ""}${isDim ? " is-dim" : ""}" data-hs-map-dist="${esc(d.name)}">
-        <text class="sc-dname" x="${d.lx}" y="${d.ly}" font-size="${fsLabel.toFixed(1)}" stroke-width="${(fsLabel * 0.24).toFixed(1)}">${esc(d.name.replace(/[区县]$/, ""))}</text>
-        ${cnt ? `<text class="sc-dcnt" x="${d.lx}" y="${(d.ly + fsLabel * 0.98).toFixed(1)}" font-size="${fsSub.toFixed(1)}" stroke-width="${(fsSub * 0.24).toFixed(1)}">${cnt} 所</text>` : ""}
-      </g>`;
-    }).join("");
-
-    const zoneNodes = (GEO.zones || []).map((z) => {
-      const cnt = counts[z.name] || 0;
-      const isOn = activeDist === z.name;
-      const pillW = Math.max(46, 6.2 * fsLabel), pillH = fsLabel * 1.62, rx = pillH / 2;
-      return `<g class="sc-zone d-gaoxin${isOn ? " is-on" : ""}" data-hs-map-dist="${esc(z.name)}" tabindex="0" role="button">
-        <rect class="sc-zone-shadow" x="${(z.lx - pillW / 2 + 1.5 * k).toFixed(1)}" y="${(z.ly - pillH / 2 + 3.2 * k).toFixed(1)}" width="${pillW.toFixed(1)}" height="${pillH.toFixed(1)}" rx="${rx.toFixed(1)}"/>
-        <rect class="sc-zone-pill" x="${(z.lx - pillW / 2).toFixed(1)}" y="${(z.ly - pillH / 2).toFixed(1)}" width="${pillW.toFixed(1)}" height="${pillH.toFixed(1)}" rx="${rx.toFixed(1)}" stroke-width="${(sw * 1.15).toFixed(2)}"/>
-        <text x="${z.lx}" y="${(z.ly + fsLabel * 0.08).toFixed(1)}" font-size="${(fsLabel * 0.82).toFixed(1)}">${esc(z.name)}${cnt ? ` ${cnt}所` : ""}</text>
-      </g>`;
-    }).join("");
-
-    const pinNodes = pins.map((sc) => {
-      const pt = H.schoolPoint(sc);
-      if (!pt) return "";
-      const isFocus = focused && focused.id === sc.id;
-      const isTop = sc.isRecommendPilot || (sc.heat || 0) >= 92;
-      if (isFocus) {
-        const tagW = Math.max(48, (sc.shortName || sc.name).length * fsLabel * 0.72 + 14 * k);
-        const tagH = fsLabel * 1.35;
-        const ty = pt.y - focusR * 3.1 - tagH;
-        return `<g class="sc-pin is-focus" data-hs-map-pin="${esc(sc.id)}">
-          <circle class="sc-pulse" cx="${pt.x}" cy="${pt.y}" r="${(focusR * 2.6).toFixed(1)}" stroke-width="${(sw * 1.1).toFixed(2)}"/>
-          <line x1="${pt.x}" y1="${pt.y}" x2="${pt.x}" y2="${(pt.y - focusR * 2.5).toFixed(1)}" stroke-width="${(sw * 1.5).toFixed(2)}"/>
-          <circle class="sc-pin-head" cx="${pt.x}" cy="${(pt.y - focusR * 2.5).toFixed(1)}" r="${focusR.toFixed(1)}" stroke-width="${(sw * 1.2).toFixed(2)}"/>
-          <circle class="sc-pin-dot" cx="${pt.x}" cy="${pt.y}" r="${(focusR * 0.55).toFixed(1)}"/>
-          <g class="sc-callout">
-            <rect x="${(pt.x - tagW / 2).toFixed(1)}" y="${ty.toFixed(1)}" width="${tagW.toFixed(1)}" height="${tagH.toFixed(1)}" rx="${(4.5 * k).toFixed(1)}" stroke-width="${(sw * 0.8).toFixed(2)}"/>
-            <text x="${pt.x}" y="${(ty + tagH * 0.7).toFixed(1)}" font-size="${(fsLabel * 0.72).toFixed(1)}">${esc(sc.shortName || sc.name)}</text>
-          </g>
-        </g>`;
-      }
-      return `<g class="sc-pin${isTop ? " is-top" : ""}" data-hs-map-pin="${esc(sc.id)}" tabindex="0" role="button" aria-label="${esc(sc.name)}">
-        <title>${esc(sc.name)}（${esc(sc.district)} · ${sc.scores && sc.scores.y2026 ? `2026统招线 ${sc.scores.y2026}分` : sc.tier}）点击定位</title>
-        <circle class="sc-pin-core" cx="${pt.x}" cy="${pt.y}" r="${(isTop ? pinR * 1.1 : pinR * 0.86).toFixed(1)}" stroke-width="${(sw * 0.9).toFixed(2)}"/>
-      </g>`;
-    }).join("");
-
-    const sideHTML = focused ? (() => {
+  function hsMapInfoHTML() {
+    const H = getHelpers(), focused = HS.focusId ? BY_ID.get(HS.focusId) : null;
+    if (!focused) return `<div class="sc-mi"><p>${hsMapDist() || HS.mapScope === "urban" ? "点一个圆点，看是哪所学校和它近三年的分数线。" : "点一个区，地图放大，列表也只留这个区的学校。"}</p><div class="sc-spot-acts"><a class="btn btn-sm" href="#/schools/path">按成绩测算能上哪所高中</a></div></div>`;
       const s = focused.scores || {};
       const zp = focused.zongping2026;
-      return `<div class="sc-spot is-school">
+      return `<div class="sc-mi is-school">
         <div class="sc-spot-top">
           <span class="sc-tier ${TIER_CLS[focused.tier] || "t5"}">${esc(focused.tier)}</span>
           ${focused.isRecommendPilot ? `<span class="sc-acc is-exact">免中考综评${zp && zp.quota2026 ? ` ${zp.quota2026}人` : "试点"}</span>` : ""}
@@ -265,73 +199,47 @@
           ${focused.gaokao && focused.gaokao.boyaOrTsinghua ? `<div><dt>名校基地</dt><dd>${esc(focused.gaokao.boyaOrTsinghua)}</dd></div>` : ""}
         </dl>
         <div class="sc-spot-acts">
-          <a class="btn btn-primary btn-sm" href="#/schools/hs/${esc(focused.id)}">查看完整档案 →</a>
+          <a class="btn btn-primary btn-sm" href="#/schools/hs/${esc(focused.id)}">看学校档案</a>
           <a class="btn btn-sm" href="#/schools/path?senior=${encodeURIComponent(focused.id)}">测算提分路径</a>
-          <a class="btn btn-sm" href="${esc(H.amapUrl(focused))}" target="_blank" rel="noopener noreferrer">高德 3D ↗</a>
+          <a class="btn btn-sm" href="${esc(H.amapUrl(focused))}" target="_blank" rel="noopener noreferrer">高德地图 ↗</a>
         </div>
       </div>`;
-    })() : (() => {
-      const ranked = LIST.slice().filter((x) => !HS.district || x.district === HS.district).sort((a, b) => scoreSortVal(b) - scoreSortVal(a) || (b.heat || 0) - (a.heat || 0));
-      return `<div class="sc-spot">
-        <div class="sc-spot-top">
-          <span class="sc-pill is-brand">${HS.district ? `${esc(HS.district)}高中学府` : "济南主八区 · 2026 官方分数线梯队"}</span>
-          ${HS.district ? '<button type="button" class="btn-link sc-spot-back" data-hs-scope="all">返回全景</button>' : '<span class="sc-spot-meta">点击学校即可定位</span>'}
-        </div>
-        <h3>${HS.district ? `${esc(HS.district)}收录高中（${ranked.length} 所）` : "2026 统招分数线速览（满分 660）"}</h3>
-        <p class="sc-spot-p">2026 普高指导线 <b>${GUIDE.y2026} 分</b>；免中考综评 12 校共 <b>${ZP_INFO ? ZP_INFO.totalQuota2026 : 1392}</b> 名额。点击学校即可在 3D 地图高亮校址。</p>
-        <ul class="sc-top-list is-scroll">${ranked.map((sc, i) => {
-          const ls = latestScore(sc);
-          const scTxt = ls ? `${ls.y}线 ${ls.v}分${!isNormal660(sc) ? "(加试)" : ""}` : "批次统筹";
-          return `<li><div class="sc-top-row">
-            <a class="sc-top-link" href="#/schools/hs/${esc(sc.id)}">
-              <span class="sc-top-no${i < 3 ? " is-top" : ""}">${i + 1}</span>
-              <span class="sc-top-name"><b>${esc(sc.shortName || sc.name)}</b><small>${esc(sc.district)} · ${esc(sc.nature)} · ${esc(scTxt)}</small></span>
-            </a>
-            <button type="button" class="sc-top-pin" data-hs-locate="${esc(sc.id)}">定位</button>
-          </div></li>`;
-        }).join("")}</ul>
-        <div class="sc-spot-acts">
-          <a class="btn btn-primary btn-sm" href="#/schools/path">进入「初升高路径与分科提分仪」→</a>
-        </div>
-      </div>`;
-    })();
+  }
 
-    return `<section class="panel sc-atlas" id="hsAtlas" aria-label="济南高中学府3D分布地图">
-      <div class="sc-atlas-bar">
-        <div class="sc-atlas-tabs">
-          <button type="button" class="sc-atab${!HS.district && HS.mapScope === "all" ? " on" : ""}" data-hs-scope="all">主八区全景</button>
-          <button type="button" class="sc-atab${!HS.district && HS.mapScope === "urban" ? " on" : ""}" data-hs-scope="urban">主城六区放大</button>
-          ${HS.district ? `<span class="sc-atab on">${esc(HS.district)} <button type="button" data-hs-scope="all" aria-label="退出聚焦">×</button></span>` : ""}
-        </div>
-        <div class="sc-atlas-tools">
-          <div class="sc-view-seg" role="group" aria-label="视角切换">
-            <button type="button" class="${HS.map3d ? "on" : ""}" data-hs-3d="1">3D 立体</button>
-            <button type="button" class="${!HS.map3d ? "on" : ""}" data-hs-3d="0">平面俯视</button>
-          </div>
-        </div>
+  function hsMapHTML() {
+    const H = getHelpers();
+    if (!H || !H.geo()) return "";
+    const seg = (on, attr, t) => `<button type="button" class="${on ? "on" : ""}" aria-pressed="${on}" ${attr}>${t}</button>`;
+    return `<aside class="sc-side" id="hsAtlas" aria-label="济南高中地图"><div class="panel sc-mp">
+      <div class="sc-mp-bar">
+        ${hsMapDist()
+    ? `<button type="button" class="sc-mp-back" data-hs-scope="all">← 八个区</button><b>${esc(hsMapDist())}</b>`
+    : `<div class="sc-view-seg" role="group" aria-label="地图范围">${seg(HS.mapScope === "all", 'data-hs-scope="all"', "八个区")}${seg(HS.mapScope === "urban", 'data-hs-scope="urban"', "主城六区")}</div>`}
+        <div class="sc-view-seg" role="group" aria-label="地图样式">${seg(HS.map3d, 'data-hs-3d="1"', "立体")}${seg(!HS.map3d, 'data-hs-3d="0"', "平面")}</div>
       </div>
-      <div class="sc-atlas-body">
-        <div class="sc-atlas-canvas">
-          <div class="sc-map-stage${HS.map3d ? " is-3d" : ""}">
-            <svg class="sc-map-svg" viewBox="${vb}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="济南高中学府3D分布图">
-              <g class="sc-map-shadow" transform="translate(${(extrudeDx * 1.65).toFixed(1)},${(extrudeDy * 1.45).toFixed(1)})">${extrudePaths}</g>
-              <g class="sc-map-extrude" transform="translate(${extrudeDx.toFixed(1)},${extrudeDy.toFixed(1)})">${extrudePaths}</g>
-              <g class="sc-map-base">${districtBlocks}</g>
-              ${GEO.river ? `<path class="sc-river" d="${GEO.river}" stroke-width="${(sw * 2.2).toFixed(2)}"/><path class="sc-river-in" d="${GEO.river}" stroke-width="${(sw * 1.0).toFixed(2)}"/>` : ""}
-              <g class="sc-map-labels">${labels}</g>
-              <g class="sc-map-zones">${zoneNodes}</g>
-              <g class="sc-map-pins">${pinNodes}</g>
-            </svg>
-          </div>
-          <div class="sc-atlas-legend">
-            <span><i class="lg-top"></i>综评免中考/领航校</span>
-            <span><i class="lg-pin"></i>普通高中坐标</span>
-            <span><i class="lg-river"></i>黄河水系</span>
-          </div>
-        </div>
-        <div class="sc-atlas-side">${sideHTML}</div>
-      </div>
-    </section>`;
+      <div class="sc-mp-box" id="hsMapBox"></div>
+      <div class="sc-mp-key"><span><i class="k-ok"></i>位置已核对</span><span><i class="k-area"></i>大概位置</span></div>
+      <div id="hsMapInfo">${hsMapInfoHTML()}</div>
+    </div></aside>`;
+  }
+
+  function refreshHSAtlas() {
+    const old = rootEl && rootEl.querySelector("#hsAtlas");
+    if (!old) return;
+    const t = document.createElement("div");
+    t.innerHTML = hsMapHTML();
+    old.querySelector(".sc-mp-bar").replaceWith(t.querySelector(".sc-mp-bar"));
+    old.querySelector("#hsMapInfo").replaceWith(t.querySelector("#hsMapInfo"));
+    getHelpers().paintMap(old.querySelector("#hsMapBox"), hsMapOpts());
+  }
+
+  function setHSView(v) {
+    HS.pane = v;
+    const sp = rootEl && rootEl.querySelector("#hsSplit");
+    if (!sp) return;
+    sp.dataset.view = v;
+    sp.querySelectorAll("[data-hs-pane]").forEach((b) => b.classList.toggle("on", b.dataset.hsPane === v));
+    if (v === "map") refreshHSAtlas();
   }
 
   function bandKeyOf(sc) {
@@ -385,7 +293,7 @@
     </div>`;
     const rank26 = sc.rank2026 ? `位次 ${sc.rank2026}` : (!isNormal660(sc) ? "满分810·含150加试" : (s.y2026 != null ? `超线 +${s.y2026 - GUIDE.y2026}` : ""));
     const baseCnt = arr(gk.c9Bases).length + arr(gk.key985Bases).length;
-    return `<article class="sc-card hs-card${isFocused ? " is-focused" : ""}">
+    return `<article class="sc-card hs-card${isFocused ? " is-focused" : ""}" data-sc-card="${esc(sc.id)}">
       <div class="sc-card-top">
         <div class="sc-card-name">
           <h3><a href="#/schools/hs/${esc(sc.id)}">${esc(sc.name)}</a></h3>
@@ -404,19 +312,14 @@
         ${scoreBox("2025", s.y2025, s.y2025 != null ? (isNormal660(sc) ? `超线 +${s.y2025 - GUIDE.y2025}` : "满分810·含加试") : "")}
         ${scoreBox("2024", s.y2024, s.y2024 != null ? (isNormal660(sc) ? `超线 +${s.y2024 - GUIDE.y2024}` : "满分810·含加试") : "")}
       </div>
-      <div class="sc-heat-row">
-        ${H ? H.starsHTML(sc.stars) : ""}
-        <span class="sc-heat-val">关注度 <b>${esc(sc.heat)}</b></span>
-        <span class="sc-meta">${meta.map((m) => `<span>${esc(m)}</span>`).join("")}</span>
-      </div>
+      <div class="sc-meta">${meta.map((m) => `<span>${esc(m)}</span>`).join("")}</div>
       ${sc.summary ? `<p class="sc-sum">${esc(sc.summary)}</p>` : ""}
-      ${(sc.tags && sc.tags.length) ? `<div class="sc-tags">${sc.tags.slice(0, 4).map((t) => `<span>${esc(t)}</span>`).join("")}</div>` : ""}
       <div class="sc-card-f">
-        <div class="sc-pinfo">
-          <button type="button" class="sc-loc-btn${isFocused ? " on" : ""}" data-hs-locate="${esc(sc.id)}">地图定位</button>
+        <span class="sc-hot" title="家长关注度，不是官方排名">关注度 <b>${esc(sc.heat)}</b></span>
+        <span class="sc-card-b">
+          <button type="button" class="sc-loc-btn${isFocused ? " on" : ""}" data-hs-locate="${esc(sc.id)}">地图</button>
           <a class="sc-loc-btn" href="#/schools/path?senior=${encodeURIComponent(sc.id)}">测算提分</a>
-        </div>
-        <span class="sc-go">分数线与高考档案 →</span>
+        </span>
       </div>
     </article>`;
   }
@@ -531,16 +434,17 @@
     }
     const bandLabel = HS.band ? (SCORE_BANDS.find((b) => b.key === HS.band)?.label || "") : "";
     return `<div class="lhead hs-lhead">
-        <span>共 <b>${list.length}</b> 所普通高中${bandLabel ? ` · ${esc(bandLabel)}` : ""}${HS.zone ? ` · ${esc(HS.zone)}` : ""}${HS.district ? ` · ${esc(HS.district)}` : ""}${any ? '<button type="button" class="btn-link" data-hs-reset>清空条件</button>' : ""}</span>
+        <span>共 <b>${list.length}</b> 所${any ? '<button type="button" class="btn-link" data-hs-reset>清空条件</button>' : ""}</span>
+        <div class="sc-view-seg sc-vt" role="group" aria-label="列表或地图"><button type="button" class="${HS.pane === "list" ? "on" : ""}" data-hs-pane="list">列表</button><button type="button" class="${HS.pane === "map" ? "on" : ""}" data-hs-pane="map">地图</button></div>
         <div class="hs-lhead-r">
           <div class="sc-view-seg" role="group" aria-label="视图切换">
-            <button type="button" class="${HS.view === "cards" ? "on" : ""}" data-hs-view="cards">卡片视图</button>
-            <button type="button" class="${HS.view === "table" ? "on" : ""}" data-hs-view="table">分数段总表</button>
+            <button type="button" class="${HS.view === "cards" ? "on" : ""}" data-hs-view="cards">卡片</button>
+            <button type="button" class="${HS.view === "table" ? "on" : ""}" data-hs-view="table">总表</button>
           </div>
           <select data-hs-sort aria-label="排序方式">
-            <option value="score26"${HS.sort === "score26" ? " selected" : ""}>按 2026 统招线由高到低</option>
-            <option value="heat"${HS.sort === "heat" ? " selected" : ""}>按综合关注度由高到低</option>
-            <option value="nature"${HS.sort === "nature" ? " selected" : ""}>按公办/民办分组</option>
+            <option value="score26"${HS.sort === "score26" ? " selected" : ""}>2026 统招线从高到低</option>
+            <option value="heat"${HS.sort === "heat" ? " selected" : ""}>关注度从高到低</option>
+            <option value="nature"${HS.sort === "nature" ? " selected" : ""}>按公办、民办分组</option>
           </select>
         </div>
       </div>
@@ -550,30 +454,28 @@
   function renderHSList(el) {
     const pubCnt = LIST.filter((x) => x.nature === "公办").length;
     const priCnt = LIST.length - pubCnt;
-    const baseSchools = LIST.filter(hasC9or985Bases).length;
-    const gkSchools = LIST.filter(hasGaokaoHighlight).length;
     el.innerHTML = `<div class="page-t sc-page-t">
         <div>
-          <div class="sc-title-row"><h1>济南高中学府</h1><span class="sc-stage-pill"><span class="sc-stage-dot"></span><b>高中学段独立分版</b><i>主八区 · ${LIST.length} 所</i></span></div>
-          <p>严格核对 2024–2026 中考官方统招线、2026 免中考综评 1,392 名额、阳光高考保送生、五大学科奥赛及 C9/985 优质生源基地授牌。</p>
+          <h1>济南高中学府</h1>
+          <p>八个区共 <b>${LIST.length}</b> 所高中：公办 <b>${pubCnt}</b> 所，民办 <b>${priCnt}</b> 所。2026 年普高指导线 <b>${GUIDE.y2026}</b> 分（满分 660），12 所学校有免中考综评名额，共 <b>1392</b> 人。</p>
         </div>
         ${topTabsHTML("senior")}
       </div>
-      <div class="stats sc-stats">
-        <div><b>${LIST.length} 所</b><span>公办 ${pubCnt} · 民办 ${priCnt}</span></div>
-        <div><b>${GUIDE.y2026} 分</b><span>2026 普高指导线（满分660）</span></div>
-        <div><b>1,392 人</b><span>2026 免中考综评 12 校名额</span></div>
-        <div><b>${baseSchools} / ${gkSchools} 所</b><span>C9/985基地 · 奥赛/保送实证</span></div>
-      </div>
-      ${hsMapHTML()}
+      <div class="sc-split" id="hsSplit" data-view="${HS.pane}" data-table="${HS.view === "table"}">
+        <div class="sc-main">
       <div class="search sc-search">
         <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
-        <input type="search" id="hsQ" value="${esc(HS.q)}" placeholder="搜高中名称、校区、招生片区或生源基地高校，如：省实验 / 历城二中 / 清华 / 山东大学 / 章丘四中" autocomplete="off" aria-label="搜索济南高中" />
+        <input type="search" id="hsQ" value="${esc(HS.q)}" placeholder="搜高中名、校区、招生片区，如：省实验 / 历城二中 / 章丘四中" autocomplete="off" aria-label="搜索济南高中" />
         <button type="button" class="x-ic ${HS.q ? "" : "hidden"}" data-hs-clearq aria-label="清空搜索">${E.ICO.x}</button>
       </div>
       ${hsFiltersHTML()}
-      <div id="hsList">${hsListBodyHTML()}</div>
+        <div id="hsList">${hsListBodyHTML()}</div>
+        </div>
+        ${hsMapHTML()}
+      </div>
       ${hsDisclaimerHTML()}`;
+    const mapH = getHelpers();
+    if (mapH) mapH.mountMap(el.querySelector("#hsMapBox"), hsMapOpts);
     document.title = "济南高中学府（官方分数线与高考拔尖档案） - 泉城题库";
   }
 
@@ -985,7 +887,7 @@
       url ? ["官方网站", `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(url.replace(/^https?:\/\//, ""))} ↗</a>`, true] : null
     ].filter(Boolean);
 
-    const miniMap = H ? H.mapSVGHTML({ district: sc.district, focusSchool: sc, scope: "all", map3d: HS.map3d, onlyFocus: true }) : "";
+    const miniMap = H ? '<div class="sc-mini-box" id="hsMiniMap"></div>' : "";
 
     el.innerHTML = `<nav class="sc-crumb" aria-label="面包屑">
         <a href="#/schools/hs">← 返回高中学府</a>
@@ -1010,7 +912,7 @@
                 ${H ? H.starsHTML(sc.stars) : ""}
                 <span class="sc-heat-val">家长关注度 <b>${esc(sc.heat)}</b> / 100</span>
               </div>
-              <div class="sc-heat-bar is-lg"><i style="width:${Math.max(25, Math.min(100, Number(sc.heat) || 75))}%"></i></div>
+              <div class="sc-heat-bar is-lg"><i style="width:${Math.max(0, Math.min(100, Number(sc.heat) || 75))}%"></i></div>
               <small>${esc(sc.scoreNote || "以下录取分数线均核自济南市教育局官方公布数据（满分660分）")}</small>
             </div>
             ${(sc.tags && sc.tags.length) ? `<div class="sc-tags is-lg">${sc.tags.map((t) => `<span>${esc(t)}</span>`).join("")}</div>` : ""}
@@ -1024,7 +926,7 @@
             <div class="sc-hero-map-bar">
               <span>${H.coordBadge(sc.coordAccuracy)}</span>
               <div class="sc-view-seg" role="group" aria-label="视角切换">
-                <button type="button" class="${HS.map3d ? "on" : ""}" data-hs-3d="1">3D</button>
+                <button type="button" class="${HS.map3d ? "on" : ""}" data-hs-3d="1">立体</button>
                 <button type="button" class="${!HS.map3d ? "on" : ""}" data-hs-3d="0">平面</button>
               </div>
             </div>
@@ -1032,7 +934,7 @@
             <div class="sc-hero-map-f">
               <p>${esc(sc.address || `济南市${sc.district}`)}</p>
               <div class="sc-hero-map-links">
-                <a class="btn btn-sm" href="${esc(H.amapUrl(sc))}" target="_blank" rel="noopener noreferrer">高德 3D 实景 ↗</a>
+                <a class="btn btn-sm" href="${esc(H.amapUrl(sc))}" target="_blank" rel="noopener noreferrer">高德地图 ↗</a>
                 <a class="btn btn-sm" href="${esc(H.baiduMapUrl(sc))}" target="_blank" rel="noopener noreferrer">百度地图 ↗</a>
               </div>
             </div>
@@ -1747,7 +1649,7 @@
           <a class="btn btn-primary" href="#/schools/path">去「路径与 6 科提分仪」实测分数与配卷 →</a>
           <a class="btn" href="#/zongping">去「推荐生·综评」独立频道测把握度 →</a>
           <a class="btn" href="#/schools/hs">查 58 所高中 2024–2026 官方分数线总表 →</a>
-          <a class="btn" href="#/schools">查 220 所主八区初中学府 3D 地图 →</a>
+          <a class="btn" href="#/schools">看 220 所初中的资料和地图 →</a>
         </div>
       </section>
 
@@ -1782,7 +1684,8 @@
 
   function refreshHSList(keepFilters, keepAtlas) {
     if (!rootEl || curMode !== "list") return;
-    if (!keepAtlas) { const a = rootEl.querySelector("#hsAtlas"); if (a) a.outerHTML = hsMapHTML(); }
+    if (!keepAtlas) refreshHSAtlas();
+    const sp = rootEl.querySelector("#hsSplit"); if (sp) sp.dataset.table = HS.view === "table";
     if (!keepFilters) { const f = rootEl.querySelector("#hsFilters"); if (f) f.outerHTML = hsFiltersHTML(); }
     const l = rootEl.querySelector("#hsList");
     if (l) l.innerHTML = hsListBodyHTML();
@@ -1858,35 +1761,37 @@
     document.addEventListener("click", (e) => {
       if (!rootEl || !rootEl.contains(e.target)) return;
       const pinEl = e.target.closest("[data-hs-map-pin]");
-      if (pinEl && curMode === "list") { e.preventDefault(); HS.focusId = pinEl.dataset.hsMapPin; refreshHSList(true, false); return; }
+      if (pinEl && curMode === "list") { e.preventDefault(); HS.focusId = HS.focusId === pinEl.dataset.hsMapPin ? "" : pinEl.dataset.hsMapPin; refreshHSList(true, false); return; }
       const distEl = e.target.closest("[data-hs-map-dist]");
       if (distEl && curMode === "list") {
         const dn = distEl.dataset.hsMapDist;
-        HS.district = HS.district === dn ? "" : dn;
+        if (dn === hsMapDist()) return;
+        HS.district = dn;
         HS.focusId = "";
         refreshHSList(false, false); return;
       }
       const b = e.target.closest("button");
       if (!b) return;
       const d = b.dataset;
-      if ("hs3d" in d) { HS.map3d = d.hs3d === "1"; if (curMode === "detail") renderHSDetail(rootEl, curId); else refreshHSList(true, false); return; }
+      if ("hs3d" in d) { HS.map3d = d.hs3d === "1"; if (curMode === "detail") { rootEl.querySelectorAll("[data-hs-3d]").forEach((x) => x.classList.toggle("on", (x.dataset.hs3d === "1") === HS.map3d)); getHelpers().paintMap(rootEl.querySelector("#hsMiniMap"), hsMini(BY_ID.get(curId))); } else refreshHSList(true, false); return; }
       if ("hsScope" in d) { HS.district = ""; HS.focusId = ""; HS.mapScope = d.hsScope; refreshHSList(false, false); return; }
       if ("hsLocate" in d) {
         e.preventDefault(); e.stopPropagation();
         HS.focusId = d.hsLocate;
-        const sc = BY_ID.get(HS.focusId);
-        if (sc && HS.district && HS.district !== sc.district) HS.district = sc.district;
+        const phone = matchMedia("(max-width: 1080px)").matches;
+        if (phone) setHSView("map");
         refreshHSList(true, false);
-        const a = rootEl.querySelector("#hsAtlas");
-        if (a) a.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        const a = phone && rootEl.querySelector("#hsList");
+        if (a) a.scrollIntoView({ block: "start" });
         return;
       }
       if ("hsUnfocus" in d) { HS.focusId = ""; refreshHSList(true, false); return; }
+      if ("hsPane" in d) { setHSView(d.hsPane); return; }
       if ("hsView" in d) { HS.view = d.hsView; refreshHSList(true, true); return; }
       if ("hf" in d) {
         HS[d.hf] = HS[d.hf] === d.hv ? "" : d.hv;
         if (d.hf === "district") HS.focusId = "";
-        refreshHSList(false, d.hf !== "district" && d.hf !== "band" && d.hf !== "zone"); return;
+        refreshHSList(false, false); return;
       }
       if ("hsPilot" in d) { HS.onlyPilot = !HS.onlyPilot; refreshHSList(false, false); return; }
       if ("hsGaokao" in d) { HS.onlyGaokao = !HS.onlyGaokao; refreshHSList(false, false); return; }
@@ -1900,7 +1805,7 @@
       if ("hsClearq" in d) {
         HS.q = "";
         const inp = rootEl.querySelector("#hsQ"); if (inp) { inp.value = ""; inp.focus(); }
-        b.classList.add("hidden"); refreshHSList(false, true); return;
+        b.classList.add("hidden"); refreshHSList(false, false); return;
       }
       if ("pathPreset" in d) {
         PATH.score = Number(d.pathPreset);
@@ -1908,11 +1813,6 @@
         renderPathPage(rootEl); return;
       }
       if ("pathRank" in d) { PATH.rankTier = d.pathRank; renderPathPage(rootEl); return; }
-    });
-    document.addEventListener("keydown", (e) => {
-      if (!rootEl || !rootEl.contains(e.target) || (e.key !== "Enter" && e.key !== " ")) return;
-      const t = e.target.closest("[data-hs-map-dist],[data-hs-map-pin]");
-      if (t) { e.preventDefault(); t.click(); }
     });
   }
 
