@@ -1,0 +1,33 @@
+{
+ "id": "jn-7-eng-b-shizhong-mid-2025",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If you lose them, you must pay for them.",
+   "key": "e0be46dd",
+   "text": "If you lose them, you must pay for them.",
+   "file": "audio/s/jn-7-eng-b-shizhong-mid-2025/e0be46dd.opus",
+   "ps": "ˌɪf ju lˈuz ðˌɛm , ju mˈʌst pˈA fɔɹ ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Oranges are 3 yuan a kilo. Apples are 4 yuan a kilo. Pears are only 2 yuan a kilo.",
+   "key": "5e1f7dd0",
+   "text": "Oranges are 3 yuan a kilo. Apples are 4 yuan a kilo. Pears are only 2 yuan a kilo.",
+   "file": "audio/s/jn-7-eng-b-shizhong-mid-2025/5e1f7dd0.opus",
+   "ps": "ˈɔɹᵊnʤᵻz ɑɹ θɹˈi juˈɑn ɐ kˈilO . ˈæpᵊlz ɑɹ fˈɔɹ juˈɑn ɐ kˈilO . pˈɛɹz ɑɹ ˈOnli tˈu juˈɑn ɐ kˈilO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The penguins They live at the South Pole. It is always very cold there.",
+   "key": "18a8258e",
+   "text": "The penguins They live at the South Pole. It is always very cold there.",
+   "file": "audio/s/jn-7-eng-b-shizhong-mid-2025/18a8258e.opus",
+   "ps": "ðə pˈɛŋɡwᵊnz ðˌA lˈɪv æt ðə sˈWθ pˈOl . ˌɪt ɪz ˈɔlwˌAz vˈɛɹi kˈOld ðˈɛɹ ."
+  }
+ ]
+}

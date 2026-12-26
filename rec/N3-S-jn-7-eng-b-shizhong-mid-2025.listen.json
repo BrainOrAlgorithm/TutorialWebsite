@@ -1,0 +1,85 @@
+{
+"id": "jn-7-eng-b-shizhong-mid-2025",
+"clips": [
+{
+"kind": "s",
+"key": "e0be46dd",
+"text": "If you lose them, you must pay for them.",
+"ps": "ˌɪf ju lˈuz ðˌɛm , ju mˈʌst pˈA fɔɹ ðˌɛm .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"If you lose them, you must pay for them."
+],
+"said": "ɪ f j uː l uː z ð ɛ m j uː m ʌ s t p eɪ f ɚ ð ɛ m",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 2.14,
+"peak": -5.5,
+"level": -22.0,
+"head": -69.6,
+"tail": -85.2,
+"floor": -100.2,
+"pause": 0.14,
+"click": 15.6,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "5e1f7dd0",
+"text": "Oranges are 3 yuan a kilo. Apples are 4 yuan a kilo. Pears are only 2 yuan a kilo.",
+"ps": "ˈɔɹᵊnʤᵻz ɑɹ θɹˈi juˈɑn ɐ kˈilO . ˈæpᵊlz ɑɹ fˈɔɹ juˈɑn ɐ kˈilO . pˈɛɹz ɑɹ ˈOnli tˈu juˈɑn ɐ kˈilO .",
+"ok": true,
+"heard": true,
+"by": "medium",
+"near": 0.0,
+"asr": [
+"Oranges are three juana kilo, apples are four juana kilo, pears are only two juana kilo.",
+"Oranges are 3 yuan a kilo. Apples are 4 yuan a kilo. Pears are only 2 yuan a kilo."
+],
+"said": "ɔːɹ ɹ ɪ n dʒ ᵻ z ɑːɹ θ ɹ i j a n ɐ k iː l oʊ æ p əl z ɑːɹ f oːɹ j uː w a n ɐ k i l oʊ p ɛɹ z ɑːɹ ɹ oʊ n l i t uː j uː ɑː n ɐ k iː l oʊ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 6.24,
+"peak": -1.8,
+"level": -22.3,
+"head": -69.5,
+"tail": -88.9,
+"floor": -85.7,
+"pause": 0.44,
+"click": 25.2,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "18a8258e",
+"text": "The penguins They live at the South Pole. It is always very cold there.",
+"ps": "ðə pˈɛŋɡwᵊnz ðˌA lˈɪv æt ðə sˈWθ pˈOl . ˌɪt ɪz ˈɔlwˌAz vˈɛɹi kˈOld ðˈɛɹ .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"The penguins, they live at the South Pole. It is always very cold there."
+],
+"said": "ð ə p ɛ ŋ ɡ w ɪ n z ð eɪ l ɪ v æ t ð ə s aʊ θ p oʊ l ɪ ɾ ɪ z aʊ l w eɪ z v ɛ ɹ i k oʊ l d ð ɛ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 4.0,
+"peak": -4.6,
+"level": -21.9,
+"head": -65.3,
+"tail": -86.1,
+"floor": -87.4,
+"pause": 0.42,
+"click": 27.4,
+"blip": 0
+}
+],
+"alt": {}
+}
