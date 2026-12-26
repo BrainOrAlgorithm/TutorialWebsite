@@ -1,0 +1,110 @@
+{
+"id": "jn-9-eng-b-gaoxin-m1pre-2024",
+"clips": [
+{
+"kind": "s",
+"key": "9ecaa25e",
+"text": "Everyone's childhood is full of joy and lessons, and so is mine.",
+"ps": "ˈɛvɹiwənz ʧˈIldhˌʊd ɪz fˈʊl ʌv ʤˈY ænd lˈɛsənz , ænd sˌO ɪz mˈIn .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Everyone's childhood is full of joy and lessons, and so is mine."
+],
+"said": "ɛ v ɹ i w ʌ n z tʃ aɪ l d h ə d ɪ z f ʊ l ʌ v dʒ oɪ æ n d l ɛ s ə n z æ n d s oʊ ɪ z m aɪ n",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 4.01,
+"peak": -6.3,
+"level": -22.1,
+"head": -72.2,
+"tail": -84.4,
+"floor": -87.5,
+"pause": 0.36,
+"click": 16.2,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "de1e24d0",
+"text": "Hurt by the corn leaves, neither of us said a word.",
+"ps": "hˈɜɹt bI ðə kˈɔɹn lˈivz , nˈiðəɹ ʌv ˌʌs sˈɛd ɐ wˈɜɹd .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Hurt by the corn leaves, neither of us said a word."
+],
+"said": "h ɜː t b aɪ ð ə k ɔːɹ n l iː v z n iː ð ɚ ɹ ʌ v ʌ s ɛ d ɐ w ɜː d",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 2.83,
+"peak": -6.5,
+"level": -21.9,
+"head": -64.4,
+"tail": -84.2,
+"floor": -93.8,
+"pause": 0.24,
+"click": 10.8,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "1a78cbb2",
+"text": "We were all breathing as we ran back to safety.",
+"ps": "wˌi wɜɹ ˈɔl bɹˈiðɪŋ æz wi ɹˈæn bˈæk tə sˈAfti .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"We were all breathing as we ran back to safety."
+],
+"said": "w iː w ɜː ɹ ɔː l b ɹ iː ð ɪ ŋ æ z w iː ɹ æ n b æ k t ə s eɪ f t i",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 2.76,
+"peak": -7.1,
+"level": -21.9,
+"head": -61.6,
+"tail": -83.6,
+"floor": -95.2,
+"pause": 0.2,
+"click": 19.7,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "ce5a7bdb",
+"text": "Tom: I went to the newly-built zoo with my friends.",
+"ps": "tˈɑm : ˌI wˈɛnt tə ðə nˌulibˈɪlt zˈu wɪð mI fɹˈɛndz .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Tom, I went to the newly built zoo with my friends."
+],
+"said": "t ɑː m aɪ w ɛ n t ə ð ə n uː l i b ɪ l t z uː w ɪ ð m aɪ f ɹ ɛ n d z",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 2.96,
+"peak": -4.3,
+"level": -21.9,
+"head": -68.1,
+"tail": -86.4,
+"floor": -98.3,
+"pause": 0.26,
+"click": 19.8,
+"blip": 0
+}
+],
+"alt": {}
+}
