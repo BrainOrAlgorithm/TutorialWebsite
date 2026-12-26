@@ -1532,19 +1532,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "She told us chocolate is made of cacao beans (可可豆). Then she let us [[24|taste]] real cacao beans. They were different from normal chocolate, because they were not [[25|sweet]].",
-          "zh": "她告诉我们巧克力是由可可豆制成的。接着她让我们品尝了真正的可可豆。它们和普通巧克力不同，因为它们并不甜。",
+          "en": "She told us chocolate is made of cacao beans (可可豆).",
+          "zh": "她告诉我们巧克力是由可可豆制成的。",
           "words": [
             {
               "w": "be made of",
               "pos": "phr.",
               "zh": "由……制成"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Then she let us [[24|taste]] real cacao beans.",
+          "zh": "接着她让我们品尝了真正的可可豆。",
+          "words": [
             {
               "w": "taste",
               "pos": "v.",
               "zh": "品尝"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "They were different from normal chocolate, because they were not [[25|sweet]].",
+          "zh": "它们和普通巧克力不同，因为它们并不甜。",
+          "words": [
             {
               "w": "sweet",
               "pos": "adj.",
@@ -1554,14 +1568,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The museum was divided into different rooms. In the first one, we learned that the Mayans saw cacao as a magical thing that fed the mind, body, and spirit.",
-          "zh": "博物馆被分成了不同的展厅。在第一个展厅里，我们了解到玛雅人把可可看作滋养心灵、身体和精神的神奇之物。",
+          "en": "The museum was divided into different rooms.",
+          "zh": "博物馆被分成了不同的展厅。",
           "words": [
             {
               "w": "be divided into",
               "pos": "phr.",
               "zh": "被分成……"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "In the first one, we learned that the Mayans saw cacao as a magical thing that fed the mind, body, and spirit.",
+          "zh": "在第一个展厅里，我们了解到玛雅人把可可看作滋养心灵、身体和精神的神奇之物。",
+          "words": [
             {
               "w": "magical",
               "pos": "adj.",
@@ -1571,14 +1592,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "They would ground the beans into powder and mix it [[26|with]] ingredients (食材) to create a bitter drink. It was [[27|then]] poured from different heights to create foam (泡沫). This played a big role in their [[28|culture]].",
-          "zh": "他们会把豆子磨成粉末，并与食材混合制成一种苦味饮品。随后再从不同高度倾倒以产生泡沫。这在他们的文化中发挥了重要作用。",
+          "en": "They would ground the beans into powder and mix it [[26|with]] ingredients (食材) to create a bitter drink.",
+          "zh": "他们会把豆子磨成粉末，并与食材混合制成一种苦味饮品。",
           "words": [
             {
               "w": "mix ... with ...",
               "pos": "phr.",
               "zh": "把……和……混合"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "It was [[27|then]] poured from different heights to create foam (泡沫).",
+          "zh": "随后再从不同高度倾倒以产生泡沫。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "This played a big role in their [[28|culture]].",
+          "zh": "这在他们的文化中发挥了重要作用。",
+          "words": [
             {
               "w": "play a big role in",
               "pos": "phr.",
@@ -1593,14 +1627,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Then we got to learn about the beginnings of chocolate, see dried cacao tree leaves, and smell the other ingredients [[29|carefully]]. I also took photos [[30|in front of]] a wall covered with more than 2,000 pieces of chocolate!",
-          "zh": "接着我们了解了巧克力的起源，看到了晒干的可可树叶，并仔细闻了其他食材的气味。我还在覆盖着两千多块巧克力的墙前拍了照！",
+          "en": "Then we got to learn about the beginnings of chocolate, see dried cacao tree leaves, and smell the other ingredients [[29|carefully]].",
+          "zh": "接着我们了解了巧克力的起源，看到了晒干的可可树叶，并仔细闻了其他食材的气味。",
           "words": [
             {
               "w": "carefully",
               "pos": "adv.",
               "zh": "仔细地"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "I also took photos [[30|in front of]] a wall covered with more than 2,000 pieces of chocolate!",
+          "zh": "我还在覆盖着两千多块巧克力的墙前拍了照！",
+          "words": [
             {
               "w": "in front of",
               "pos": "phr.",
@@ -1615,20 +1656,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "One of my favorite rooms [[31|showed]] many different pots, cups, and kettles (壶) from all over the world. [[32|They]] were used to hold chocolate or chocolate powder. There was even one from China!",
-          "zh": "我最喜欢的展厅之一展示了来自世界各地的许多不同罐子、杯子和水壶。它们用来盛放巧克力或巧克力粉。甚至还有一件来自中国！",
+          "en": "One of my favorite rooms [[31|showed]] many different pots, cups, and kettles (壶) from all over the world.",
+          "zh": "我最喜欢的展厅之一展示了来自世界各地的许多不同罐子、杯子和水壶。",
           "words": [
             {
               "w": "show",
               "pos": "v.",
               "zh": "展示；陈列"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "[[32|They]] were used to hold chocolate or chocolate powder.",
+          "zh": "它们用来盛放巧克力或巧克力粉。",
+          "words": [
             {
               "w": "be used to do",
               "pos": "phr.",
               "zh": "被用来做……"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "There was even one from China!",
+          "zh": "甚至还有一件来自中国！",
+          "words": []
         },
         {
           "para": 6,
@@ -2302,8 +2356,8 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "heading": true,
-          "en": "Children's Workshops (工作坊) What can you do during the winter holiday? Join our workshops and have fun!",
-          "zh": "儿童工作坊：寒假期间你能做些什么？加入我们的工作坊，玩得开心吧！",
+          "en": "Children's Workshops (工作坊) What can you do during the winter holiday?",
+          "zh": "儿童工作坊：寒假期间你能做些什么？",
           "words": [
             {
               "w": "workshop",
@@ -2318,9 +2372,16 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "heading": true,
+          "en": "Join our workshops and have fun!",
+          "zh": "加入我们的工作坊，玩得开心吧！",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "Workshop 1: Make your own special greeting cards (贺卡) to show your love to others. Date: January 10 | Time: 10:00 a.m.—11:30 a.m. | Price (价格): $15",
-          "zh": "工作坊 1：亲手制作特别的贺卡向他人表达爱意。日期：1月10日｜时间：上午10:00—11:30｜价格：15美元。",
+          "en": "Workshop 1 · Make your own special greeting cards (贺卡) to show your love to others.",
+          "zh": "工作坊 1：亲手制作特别的贺卡向他人表达爱意。",
           "words": [
             {
               "w": "greeting card",
@@ -2330,9 +2391,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "Date: January 10 · Time: 10:00 a.m.—11:30 a.m. Price (价格): $15",
+          "zh": "日期：1月10日；时间：上午10:00—11:30；价格：15美元。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "Workshop 2: Join our workshop and turn your old clothes into new things! Date: January 12 | Time: 2:00 p.m.—3:30 p.m. | Price: $22 | *Bring some old clothes from your home.",
-          "zh": "工作坊 2：加入工作坊，把旧衣服变成新物品！日期：1月12日｜时间：下午2:00—3:30｜价格：22美元｜*从家里带一些旧衣服。",
+          "en": "Workshop 2 · Join our workshop and turn your old clothes into new things! Date: January 12 · Time: 2:00 p.m.—3:30 p.m. Price: $22 · Bring some old clothes from your home.",
+          "zh": "工作坊 2：加入工作坊，把旧衣服变成新物品！日期：1月12日；时间：下午2:00—3:30；价格：22美元；*从家里带一些旧衣服。",
           "words": [
             {
               "w": "turn ... into ...",
@@ -2343,8 +2410,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Workshop 3: Sing and dance in our workshop. You will have a lot of fun. Date: January 11 / 13 / 15 | Time: 2:00 p.m.—4:00 p.m. | Price: $90",
-          "zh": "工作坊 3：在我们的工作坊里唱歌跳舞，你会玩得很开心。日期：1月11日 / 13日 / 15日｜时间：下午2:00—4:00｜价格：90美元。",
+          "en": "Workshop 3 · Sing and dance in our workshop. You will have a lot of fun.",
+          "zh": "工作坊 3：在我们的工作坊里唱歌跳舞，你会玩得很开心。",
           "words": [
             {
               "w": "have a lot of fun",
@@ -2354,9 +2421,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 4,
+          "en": "Date: January 11 / 13 / 15 · Time: 2:00 p.m.—4:00 p.m. Price: $90",
+          "zh": "日期：1月11日 / 13日 / 15日；时间：下午2:00—4:00；价格：90美元。",
+          "words": []
+        },
+        {
           "para": 5,
-          "en": "Workshop 4: Make puppets (木偶) with socks (短袜) and tennis balls. Date: January 16 | Time: 3:00 p.m.—5:00 p.m. | Price: $76",
-          "zh": "工作坊 4：用短袜和网球制作木偶。日期：1月16日｜时间：下午3:00—5:00｜价格：76美元。",
+          "en": "Workshop 4 · Make puppets (木偶) with socks (短袜) and tennis balls.",
+          "zh": "工作坊 4：用短袜和网球制作木偶。",
           "words": [
             {
               "w": "puppet",
@@ -2369,6 +2442,12 @@ window.JINAN_PAPERS.push({
               "zh": "短袜"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "Date: January 16 · Time: 3:00 p.m.—5:00 p.m. Price: $76",
+          "zh": "日期：1月16日；时间：下午3:00—5:00；价格：76美元。",
+          "words": []
         }
       ]
     },
@@ -2633,14 +2712,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "The school talent show was coming. And I had a good idea—I planned to put on a show with my cat, Mimi!",
-          "zh": "学校才艺表演即将到来。我有一个好主意——我计划和我的猫咪咪米一起表演节目！",
+          "en": "The school talent show was coming.",
+          "zh": "学校才艺表演即将到来。",
           "words": [
             {
               "w": "talent show",
               "pos": "phr.",
               "zh": "才艺表演"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "And I had a good idea—I planned to put on a show with my cat, Mimi!",
+          "zh": "我有一个好主意——我计划和我的猫咪咪米一起表演节目！",
+          "words": [
             {
               "w": "put on a show",
               "pos": "phr.",
@@ -2650,7 +2736,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "However, my best friend Grace showed up, \"Kelly, we should do an act together!\" I was going to tell her my idea, but she quickly interrupted me.",
+          "en": "However, my best friend Grace showed up, \"Kelly, we should do an act together!\" I was going to tell her my idea, but she quickly <u>interrupted</u> me.",
           "zh": "然而，我最好的朋友格蕾丝出现了：“凯莉，我们应该一起演个节目！”我正要告诉她我的想法，但她迅速打断了我。",
           "words": [
             {
@@ -2679,14 +2765,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "We always did what Grace wanted. She picked the sport we played. We watched comedies because she liked them. Sometimes I felt unhappy about how our friendship worked. However, Grace always seemed so sure that I couldn't say anything.",
-          "zh": "我们总是做格蕾丝想做的事。她挑选我们玩的运动，因为她喜欢我们就看喜剧。有时我对我们友谊的相处模式感到不开心。然而格蕾丝总是那么笃定，以至于我什么也说不出来。",
+          "en": "We always did what Grace wanted.",
+          "zh": "我们总是做格蕾丝想做的事。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "She picked the sport we played. We watched comedies because she liked them.",
+          "zh": "她挑选我们玩的运动，因为她喜欢我们就看喜剧。",
           "words": [
             {
               "w": "comedy",
               "pos": "n.",
               "zh": "喜剧"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Sometimes I felt unhappy about how our friendship worked.",
+          "zh": "有时我对我们友谊的相处模式感到不开心。",
+          "words": [
             {
               "w": "friendship",
               "pos": "n.",
@@ -2695,15 +2794,34 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 4,
+          "en": "However, Grace always seemed so sure that I couldn't say anything.",
+          "zh": "然而格蕾丝总是那么笃定，以至于我什么也说不出来。",
+          "words": []
+        },
+        {
           "para": 5,
-          "en": "After school, Grace was excited about her plan, \"I learned this from a TV show. We can do a magic trick together.\" \"That's great.\" I said, \"Do you think maybe we can put Mimi in our show?\" \"Kelly, you know I am not good with animals.\" said Grace.",
-          "zh": "放学后，格蕾丝对她的计划很兴奋：“我是从电视节目里学的，我们可以一起演魔术。”“太棒了，”我说，“你觉得我们或许能把咪米放进节目里吗？”“凯莉，你知道我不擅长和动物打交道。”格蕾丝说。",
+          "en": "After school, Grace was excited about her plan, \"I learned this from a TV show. We can do a magic trick together.\"",
+          "zh": "放学后，格蕾丝对她的计划很兴奋：“我是从电视节目里学的，我们可以一起演魔术。”",
           "words": [
             {
               "w": "magic trick",
               "pos": "phr.",
               "zh": "魔术表演"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "\"That's great.\" I said, \"Do you think maybe we can put Mimi in our show?\"",
+          "zh": "“太棒了，”我说，“你觉得我们或许能把咪米放进节目里吗？”",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "\"Kelly, you know I am not good with animals.\" said Grace.",
+          "zh": "“凯莉，你知道我不擅长和动物打交道。”格蕾丝说。",
+          "words": [
             {
               "w": "be good with",
               "pos": "phr.",
@@ -2713,8 +2831,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "When I got home, Mum asked me why I was so quiet. I told her about the talent show. \"Kelly. You can't always follow your friend around.\" Mum smiled, \"Grace is a very good friend, but you should be yourself and help your friend see it.\"",
-          "zh": "回到家后，妈妈问我为什么这么安静。我把才艺表演的事告诉了她。“凯莉，你不能总是跟在朋友后面转。”妈妈笑着说，“格蕾丝是个很好的朋友，但你应该做你自己，并帮朋友看到这一点。”",
+          "en": "When I got home, Mum asked me why I was so quiet.",
+          "zh": "回到家后，妈妈问我为什么这么安静。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "I told her about the talent show.",
+          "zh": "我把才艺表演的事告诉了她。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "\"Kelly. You can't always follow your friend around.\" Mum smiled, \"Grace is a very good friend, but you should be yourself and help your friend see it.\"",
+          "zh": "“凯莉，你不能总是跟在朋友后面转。”妈妈笑着说，“格蕾丝是个很好的朋友，但你应该做你自己，并帮朋友看到这一点。”",
           "words": [
             {
               "w": "be yourself",
@@ -2725,8 +2855,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "That evening, I called Grace and told her I really wanted to do the show with Mimi. After I hung up, I spent the night worrying it could be the end of our friendship.",
-          "zh": "那天晚上，我给格蕾丝打了电话，告诉她我真的很想和咪米一起表演。挂断电话后，我整晚都在担心这会是我们友谊的终点。",
+          "en": "That evening, I called Grace and told her I really wanted to do the show with Mimi.",
+          "zh": "那天晚上，我给格蕾丝打了电话，告诉她我真的很想和咪米一起表演。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "After I hung up, I spent the night worrying it could be the end of our friendship.",
+          "zh": "挂断电话后，我整晚都在担心这会是我们友谊的终点。",
           "words": [
             {
               "w": "hang up",
@@ -2737,14 +2873,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 8,
-          "en": "The next morning at school, something surprising happened. Grace told me about a new act. She also planned to go by herself! After class, we played tennis, my favorite sport, instead of ping-pong!",
-          "zh": "第二天早上在学校，一件令人惊讶的事发生了。格蕾丝告诉我一个新节目，她也打算独自参加！下课后，我们打了我最喜欢的网球，而不是乒乓球！",
+          "en": "The next morning at school, something surprising happened.",
+          "zh": "第二天早上在学校，一件令人惊讶的事发生了。",
+          "words": []
+        },
+        {
+          "para": 8,
+          "en": "Grace told me about a new act. She also planned to go by herself!",
+          "zh": "格蕾丝告诉我一个新节目，她也打算独自参加！",
           "words": [
             {
               "w": "by oneself",
               "pos": "phr.",
               "zh": "独自地"
-            },
+            }
+          ]
+        },
+        {
+          "para": 8,
+          "en": "After class, we played tennis, my favorite sport, instead of ping-pong!",
+          "zh": "下课后，我们打了我最喜欢的网球，而不是乒乓球！",
+          "words": [
             {
               "w": "instead of",
               "pos": "phr.",
@@ -2754,8 +2903,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 9,
-          "en": "The talent show was a month ago. Grace and I are still good friends. I am happy that I spoke up for myself.",
-          "zh": "才艺表演是一个月前的事了。我和格蕾丝仍然是好朋友。我很高兴自己为自己说出了心里话。",
+          "en": "The talent show was a month ago.",
+          "zh": "才艺表演是一个月前的事了。",
+          "words": []
+        },
+        {
+          "para": 9,
+          "en": "Grace and I are still good friends.",
+          "zh": "我和格蕾丝仍然是好朋友。",
+          "words": []
+        },
+        {
+          "para": 9,
+          "en": "I am happy that I spoke up for myself.",
+          "zh": "我很高兴自己为自己说出了心里话。",
           "words": [
             {
               "w": "speak up for oneself",
@@ -3056,8 +3217,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Oxfam also wants more people to give away unwanted clothes so they can be reused, and to repair clothes they already have so they will last longer. Some people set themselves the challenge (挑战) of not buying any new clothes during September.",
-          "zh": "乐施会还希望更多人捐出不需要的衣物以便循环使用，并修补已有衣物使其更耐穿。一些人给自己定下九月不买新衣的挑战。",
+          "en": "Oxfam also wants more people to give away unwanted clothes so they can be reused, and to repair clothes they already have so they will last longer.",
+          "zh": "乐施会还希望更多人捐出不需要的衣物以便循环使用，并修补已有衣物使其更耐穿。",
           "words": [
             {
               "w": "give away",
@@ -3072,9 +3233,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "Some people set themselves the challenge (挑战) of not buying any new clothes during September.",
+          "zh": "一些人给自己定下九月不买新衣的挑战。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "Buying second-hand clothes is becoming popular in the UK. Besides charity shops, there are stores selling old clothing that shows past fashion, as well as online shops such as Depop and Vinted. Depop says that 90% of its users are under the age of 26.",
-          "zh": "购买二手衣服在英国正变得越来越流行。除了慈善商店，还有销售复古时尚旧衣的店铺，以及 Depop 和 Vinted 等网店。Depop 称其90%的用户都在26岁以下。",
+          "en": "Buying second-hand clothes is becoming popular in the UK.",
+          "zh": "购买二手衣服在英国正变得越来越流行。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Besides charity shops, there are stores selling old clothing that shows past fashion, as well as online shops such as Depop and Vinted.",
+          "zh": "除了慈善商店，还有销售复古时尚旧衣的店铺，以及 Depop 和 Vinted 等网店。",
           "words": [
             {
               "w": "as well as",
@@ -3084,9 +3257,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "Depop says that 90% of its users are under the age of 26.",
+          "zh": "Depop 称其90%的用户都在26岁以下。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "Buying second-hand clothing is good for the planet because making and selling new clothes can be one of the reasons of climate change. This is partly because the ways to get the right cloth, as well as making the clothes themselves, can use lots of energy and water.",
-          "zh": "购买二手服装对地球有益，因为生产和销售新衣可能是气候变化的原因之一。部分原因在于获取合适布料以及制衣本身都会消耗大量能源和水。",
+          "en": "Buying second-hand clothing is good for the planet because making and selling new clothes can be one of the reasons of climate change.",
+          "zh": "购买二手服装对地球有益，因为生产和销售新衣可能是气候变化的原因之一。",
           "words": [
             {
               "w": "climate change",
@@ -3097,8 +3276,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Also, new clothes are often carried around the world to be sold in shops. Lorries, planes and ships give off \"greenhouse gases\" such as carbon dioxide (二氧化碳). These keep the Sun's heat in the Earth's air and make temperatures rise.",
-          "zh": "此外，新衣服常被运往世界各地的商店销售。卡车、飞机和轮船排放二氧化碳等“温室气体”，它们将太阳热量留在地球大气中并使气温升高。",
+          "en": "This is partly because the ways to get the right cloth, as well as making the clothes themselves, can use lots of energy and water.",
+          "zh": "部分原因在于获取合适布料以及制衣本身都会消耗大量能源和水。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Also, new clothes are often carried around the world to be sold in shops.",
+          "zh": "此外，新衣服常被运往世界各地的商店销售。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Lorries, planes and ships give off \"greenhouse gases\" such as carbon dioxide (二氧化碳). These keep the Sun's heat in the Earth's air and make temperatures rise.",
+          "zh": "卡车、飞机和轮船排放二氧化碳等“温室气体”，它们将太阳热量留在地球大气中并使气温升高。",
           "words": [
             {
               "w": "give off",
@@ -3114,8 +3305,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Oxfam says that if everyone in the UK gave away all the clothes they had not worn in the past year to charity shops, as much as 4.9 million tonnes of carbon dioxide could be stopped from getting into the Earth's air. That is the same as the waste from a plane flying round the world more than 6,600 times.",
-          "zh": "乐施会称，如果英国每个人都将过去一年未穿过的衣物捐给慈善商店，多达490万吨二氧化碳将被阻止进入地球大气。这相当于一架飞机绕地球飞行6600多次产生的废气。",
+          "en": "Oxfam says that if everyone in the UK gave away all the clothes they had not worn in the past year to charity shops, as much as 4.9 million tonnes of carbon dioxide could be stopped from getting into the Earth's air.",
+          "zh": "乐施会称，如果英国每个人都将过去一年未穿过的衣物捐给慈善商店，多达490万吨二氧化碳将被阻止进入地球大气。",
           "words": [
             {
               "w": "stop ... from doing",
@@ -3123,6 +3314,12 @@ window.JINAN_PAPERS.push({
               "zh": "阻止……做某事"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "That is the same as the waste from a plane flying round the world more than 6,600 times.",
+          "zh": "这相当于一架飞机绕地球飞行6600多次产生的废气。",
+          "words": []
         },
         {
           "para": 6,
@@ -3394,8 +3591,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "France stated that they would ban (禁止) wild animal performances. A spokesman said, \"The new rule will influence many circuses (马戏团) and zoos.\"",
-          "zh": "法国声明将禁止野生动物表演。一位发言人说：“这项新规将影响许多马戏团和动物园。”",
+          "en": "France stated that they would ban (禁止) wild animal performances.",
+          "zh": "法国声明将禁止野生动物表演。",
           "words": [
             {
               "w": "ban",
@@ -3410,9 +3607,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "A spokesman said, \"The new rule will influence many circuses (马戏团) and zoos.\"",
+          "zh": "一位发言人说：“这项新规将影响许多马戏团和动物园。”",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "If wild animals are kept by humans for a long time, they will have health problems. For ocean animals, the swimming pools are too small for them to swim as much as they need. This causes them to have serious psychological problems (心理问题).",
-          "zh": "如果野生动物被人类长期圈养，就会产生健康问题。对海洋动物来说，水池太小，无法让它们按需要尽情游动，这会导致严重的心理问题。",
+          "en": "If wild animals are kept by humans for a long time, they will have health problems.",
+          "zh": "如果野生动物被人类长期圈养，就会产生健康问题。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "For ocean animals, the swimming pools are too small for them to swim as much as they need. This causes them to have serious psychological problems (心理问题).",
+          "zh": "对海洋动物来说，水池太小，无法让它们按需要尽情游动，这会导致严重的心理问题。",
           "words": [
             {
               "w": "too ... to ...",
@@ -3428,14 +3637,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Even the best zoo in the world can't really let wild animals live a suitable (合适的) natural life. They should have lived freely.",
-          "zh": "即使世界上最好的动物园也不能真正让野生动物过上合适的自然生活。它们本应自由生活。",
+          "en": "Even the best zoo in the world can't really let wild animals live a suitable (合适的) natural life.",
+          "zh": "即使世界上最好的动物园也不能真正让野生动物过上合适的自然生活。",
           "words": [
             {
               "w": "suitable",
               "pos": "adj.",
               "zh": "合适的；适宜的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "They should have lived freely.",
+          "zh": "它们本应自由生活。",
+          "words": [
             {
               "w": "freely",
               "pos": "adv.",
@@ -3445,8 +3661,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "In fact, about 20 European countries have already banned wild animal performances. As the number of wild animals decreases, more and more people have paid attention to the importance of wildlife protection.",
-          "zh": "事实上，约20个欧洲国家已经禁止了野生动物表演。随着野生动物数量减少，越来越多人关注到保护野生动物的重要性。",
+          "en": "In fact, about 20 European countries have already banned wild animal performances.",
+          "zh": "事实上，约20个欧洲国家已经禁止了野生动物表演。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "As the number of wild animals decreases, more and more people have paid attention to the importance of wildlife protection.",
+          "zh": "随着野生动物数量减少，越来越多人关注到保护野生动物的重要性。",
           "words": [
             {
               "w": "decrease",
@@ -3462,8 +3684,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The animal rights protection organization stated, \"At present, many wild animals are kept and used to make money. We will set them free and provide them with a good living environment.\"",
-          "zh": "动物权益保护组织声明：“目前，许多野生动物被圈养并用于赚钱。我们将放它们自由，并为它们提供良好的生存环境。”",
+          "en": "The animal rights protection organization stated, \"At present, many wild animals are kept and used to make money.",
+          "zh": "动物权益保护组织声明：“目前，许多野生动物被圈养并用于赚钱。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "We will set them free and provide them with a good living environment.\"",
+          "zh": "我们将放它们自由，并为它们提供良好的生存环境。”",
           "words": [
             {
               "w": "set ... free",
@@ -3479,8 +3707,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The head of the French animal show organization, William worries that the circus workers will lose their jobs. And it is not good for the development of society. So the state will offer more than 8 million euros to help circuses change into new business models. In this way, unemployment will be under control.",
-          "zh": "法国动物表演协会负责人威廉担心马戏团工人会失去工作，这对社会发展不利。因此国家将提供800多万欧元帮助马戏团转向新的商业模式。这样一来，失业人数将得到控制。",
+          "en": "The head of the French animal show organization, William worries that the circus workers will lose their jobs. And it is not good for the development of society.",
+          "zh": "法国动物表演协会负责人威廉担心马戏团工人会失去工作，这对社会发展不利。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "So the state will offer more than 8 million euros to help circuses change into new business models.",
+          "zh": "因此国家将提供800多万欧元帮助马戏团转向新的商业模式。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "In this way, <u>unemployment</u> will be under control.",
+          "zh": "这样一来，失业人数将得到控制。",
           "words": [
             {
               "w": "unemployment",
@@ -3496,14 +3736,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "In any case, wild animals shouldn't be kept by humans. They belong to nature, and they are also members of the earth. And it is meaningful that people can live in peace with animals.",
-          "zh": "无论如何，野生动物都不该被人类圈养。它们属于自然，也是地球的成员。人类能与动物和平共处是很有意义的。",
+          "en": "In any case, wild animals shouldn't be kept by humans.",
+          "zh": "无论如何，野生动物都不该被人类圈养。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "They belong to nature, and they are also members of the earth.",
+          "zh": "它们属于自然，也是地球的成员。",
           "words": [
             {
               "w": "belong to",
               "pos": "phr.",
               "zh": "属于"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "And it is meaningful that people can live in peace with animals.",
+          "zh": "人类能与动物和平共处是很有意义的。",
+          "words": [
             {
               "w": "live in peace with",
               "pos": "phr.",
@@ -3771,8 +4024,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "All the parents want their children to be great and famous when they grow up. Some of them even think it important to name their children [[61|differently]]. So they may spend a long time [[62|picking]] special names for them.",
-          "zh": "所有父母都希望孩子长大后伟大而有名。其中一些父母甚至认为给孩子起不同的名字很重要，因此可能会花很长时间为他们挑选特别的名字。",
+          "en": "All the parents want their children to be great and famous when they grow up.",
+          "zh": "所有父母都希望孩子长大后伟大而有名。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Some of them even think it important to name their children [[61|differently]]. So they may spend a long time [[62|picking]] special names for them.",
+          "zh": "其中一些父母甚至认为给孩子起不同的名字很重要，因此可能会花很长时间为他们挑选特别的名字。",
           "words": [
             {
               "w": "differently",
@@ -3788,8 +4047,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Mother Ella Karin and Father Andi Cahya Saputra, welcome their [[63|second]] child in November. Father Andi would like to give their son a special name because he wanted him to be different [[64|from]] others.",
-          "zh": "母亲埃拉·卡琳和父亲安迪·察亚·萨普特拉在11月迎来了他们的第二个孩子。父亲安迪想给儿子起个特别的名字，因为他希望他与别人不同。",
+          "en": "Mother Ella Karin and Father Andi Cahya Saputra, welcome their [[63|second]] child in November.",
+          "zh": "母亲埃拉·卡琳和父亲安迪·察亚·萨普特拉在11月迎来了他们的第二个孩子。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Father Andi would like to give their son a special name because he wanted him to be different [[64|from]] others.",
+          "zh": "父亲安迪想给儿子起个特别的名字，因为他希望他与别人不同。",
           "words": [
             {
               "w": "be different from",
@@ -3800,8 +4065,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "At first, inspired by technology (受科技的启发), he [[65|planned]] to choose a name among \"Windows, iPhone, Microsoft and iOS\". But finally, the father decided to name his son \"Google\".",
-          "zh": "起初受科技启发，他计划在“Windows、iPhone、Microsoft 和 iOS”里选一个名字。但最终父亲决定给儿子取名为“Google”。",
+          "en": "At first, inspired by technology (受科技的启发), he [[65|planned]] to choose a name among \"Windows, iPhone, Microsoft and iOS\".",
+          "zh": "起初受科技启发，他计划在“Windows、iPhone、Microsoft 和 iOS”里选一个名字。",
           "words": [
             {
               "w": "plan to do",
@@ -3811,9 +4076,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "But finally, the father decided to name his son \"Google\".",
+          "zh": "但最终父亲决定给儿子取名为“Google”。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "It really took almost everyone in this family a long time to get used to (习惯) the name. For Mother Ella, she would tell people the [[66|boy's]] name was \"baby boy\" when they asked her during the first three [[67|months]] after his birth.",
-          "zh": "家里几乎所有人都花了很长时间才习惯这个名字。对母亲埃拉来说，在孩子出生后的头三个月里，别人问起时她会说男孩的名字是“男宝宝”。",
+          "en": "It really took almost everyone in this family a long time to get used to (习惯) the name.",
+          "zh": "家里几乎所有人都花了很长时间才习惯这个名字。",
           "words": [
             {
               "w": "get used to",
@@ -3821,6 +4092,12 @@ window.JINAN_PAPERS.push({
               "zh": "习惯于"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "For Mother Ella, she would tell people the [[66|boy's]] name was \"baby boy\" when they asked her during the first three [[67|months]] after his birth.",
+          "zh": "对母亲埃拉来说，在孩子出生后的头三个月里，别人问起时她会说男孩的名字是“男宝宝”。",
+          "words": []
         },
         {
           "para": 3,
@@ -3841,8 +4118,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "And Andi added that he refused [[70|to give]] his son a family name because that would make the name Google become less meaningful. How interesting the name and the parents were!",
-          "zh": "安迪还补充说他拒绝给儿子加姓氏，因为那样会让 Google 这个名字变得不那么有意义。这个名字和这对父母多么有趣啊！",
+          "en": "And Andi added that he refused [[70|to give]] his son a family name because that would make the name Google become less meaningful.",
+          "zh": "安迪还补充说他拒绝给儿子加姓氏，因为那样会让 Google 这个名字变得不那么有意义。",
           "words": [
             {
               "w": "refuse to do",
@@ -3855,6 +4132,12 @@ window.JINAN_PAPERS.push({
               "zh": "姓氏"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "How interesting the name and the parents were!",
+          "zh": "这个名字和这对父母多么有趣啊！",
+          "words": []
         }
       ]
     },
@@ -4172,8 +4455,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "You have already known that doing exercise is good for you. It helps you become stronger and thinner. That's important. [[71|Here are another three reasons that you might you know.]]",
-          "zh": "你已经知道运动对你有好处，它能让你更强壮、更苗条，这很重要。这里还有另外三个你或许了解的原因。",
+          "en": "You have already known that doing exercise is good for you. It helps you become stronger and thinner.",
+          "zh": "你已经知道运动对你有好处，它能让你更强壮、更苗条，这很重要。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "That's important. [[71|Here are another three reasons that you might you know.]]",
+          "zh": "这里还有另外三个你或许了解的原因。",
           "words": [
             {
               "w": "reason",
@@ -4184,8 +4473,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Exercise makes you happy. Scientists have just found that exercise doesn't only help you with your physical health, it also helps with your mental (心理的) health.",
-          "zh": "运动使你快乐。科学家刚刚发现，运动不仅有助于你的身体健康，还有助于你的心理健康。",
+          "en": "Exercise makes you happy.",
+          "zh": "运动使你快乐。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Scientists have just found that exercise doesn't only help you with your physical health, it also helps with your mental (心理的) health.",
+          "zh": "科学家刚刚发现，运动不仅有助于你的身体健康，还有助于你的心理健康。",
           "words": [
             {
               "w": "physical health",
@@ -4201,8 +4496,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Walking for a mile and a half a day can help you feel much better about yourself. And that won't take you more than 20 minutes. [[72|So, exercise helps you to become a happy person.]]",
-          "zh": "每天步行一英里半能让你对自己感觉好得多，而且花不了你超过20分钟。所以，运动帮助你成为一个快乐的人。",
+          "en": "Walking for a mile and a half a day can help you feel much better about yourself. And that won't take you more than 20 minutes.",
+          "zh": "每天步行一英里半能让你对自己感觉好得多，而且花不了你超过20分钟。",
           "words": [
             {
               "w": "feel better about oneself",
@@ -4212,9 +4507,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "[[72|So, exercise helps you to become a happy person.]]",
+          "zh": "所以，运动帮助你成为一个快乐的人。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "Exercise is good for your memory (记忆力). [[73|If you want to remember well, do exercise often.]] You have all heard that people get dementia (痴呆) when they become older.",
-          "zh": "运动有益于记忆力。如果你想记性好，就要经常锻炼。你们都听说过人变老时会患上痴呆症。",
+          "en": "Exercise is good for your memory (记忆力).",
+          "zh": "运动有益于记忆力。",
           "words": [
             {
               "w": "memory",
@@ -4225,8 +4526,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Dementia means that you can't remember facts and faces anymore. A person who got dementia forgets everything. [[74|They don't even remember the people in their own family anymore.]] Now the good news is that exercise helps to keep the brain strong as we get older.",
-          "zh": "痴呆症意味着你再也记不住事实和面孔，患病的人会忘掉一切，他们甚至再也不记得自己家里的人了。现在的好消息是，随着年龄增长，运动有助于保持大脑强健。",
+          "en": "[[73|If you want to remember well, do exercise often.]]",
+          "zh": "如果你想记性好，就要经常锻炼。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "You have all heard that people get dementia (痴呆) when they become older.",
+          "zh": "你们都听说过人变老时会患上痴呆症。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Dementia means that you can't remember facts and faces anymore. A person who got dementia forgets everything. [[74|They don't even remember the people in their own family anymore.]]",
+          "zh": "痴呆症意味着你再也记不住事实和面孔，患病的人会忘掉一切，他们甚至再也不记得自己家里的人了。",
           "words": [
             {
               "w": "not ... anymore",
@@ -4236,9 +4549,27 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "Now the good news is that exercise helps to keep the brain strong as we get older.",
+          "zh": "现在的好消息是，随着年龄增长，运动有助于保持大脑强健。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "[[75|Exercise is good for your heart.]] Exercise give you a healthy heart, so you should exercise. If you do, you will have fewer chances of dying from a heart disease. Exercise is one of the most important things to remember. So do exercise often.",
-          "zh": "运动对你的心脏有益。运动给你一颗健康的心脏，所以你应该锻炼。如果这样做，你死于心脏病的机会就会更少。运动是最应该牢记的重要事项之一，因此要经常锻炼。",
+          "en": "[[75|Exercise is good for your heart.]]",
+          "zh": "运动对你的心脏有益。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Exercise give you a healthy heart, so you should exercise.",
+          "zh": "运动给你一颗健康的心脏，所以你应该锻炼。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "If you do, you will have fewer chances of dying from a heart disease.",
+          "zh": "如果这样做，你死于心脏病的机会就会更少。",
           "words": [
             {
               "w": "die from",
@@ -4251,6 +4582,12 @@ window.JINAN_PAPERS.push({
               "zh": "心脏病"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "Exercise is one of the most important things to remember. So do exercise often.",
+          "zh": "运动是最应该牢记的重要事项之一，因此要经常锻炼。",
+          "words": []
         }
       ]
     },

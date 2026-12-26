@@ -392,8 +392,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "● MICHIGAN AVENUE BUILDING — Lower floor: photography | First floor: Asian art, African art, Indian art of the Americas, prints and drawings | Second floor: European painting",
-          "zh": "● 密歇根大道馆（MICHIGAN AVENUE BUILDING）—— 下层：摄影作品｜一层：亚洲艺术、非洲艺术、美洲印第安艺术、版画与素描｜二层：欧洲绘画",
+          "en": "MICHIGAN AVENUE BUILDING — Lower floor: photography; First floor: Asian art, African art, Indian art of the Americas, prints and drawings; Second floor: European painting",
+          "zh": "● 密歇根大道馆（MICHIGAN AVENUE BUILDING）—— 下层：摄影作品；一层：亚洲艺术、非洲艺术、美洲印第安艺术、版画与素描；二层：欧洲绘画",
           "words": [
             {
               "w": "photography",
@@ -409,7 +409,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "● THE MODERN WING — All floors: 20th— and 21st—century painting, photography",
+          "en": "THE MODERN WING — All floors: 20th— and 21st—century painting, photography",
           "zh": "● 现代馆（THE MODERN WING）—— 所有楼层：20 世纪与 21 世纪绘画、摄影作品",
           "words": [
             {
@@ -421,8 +421,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "● MCKINLOCK COURT — Lower floor: Islamic (伊斯兰) art | First floor: Greek and Roman art",
-          "zh": "● 麦金洛克庭院（MCKINLOCK COURT）—— 下层：伊斯兰艺术｜一层：希腊和罗马艺术",
+          "en": "MCKINLOCK COURT — Lower floor: Islamic (伊斯兰) art; First floor: Greek and Roman art",
+          "zh": "● 麦金洛克庭院（MCKINLOCK COURT）—— 下层：伊斯兰艺术；一层：希腊和罗马艺术",
           "words": [
             {
               "w": "Islamic",
@@ -433,8 +433,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "● RICE BUILDING — All floors: American art | Second floor: special artworks",
-          "zh": "● 赖斯馆（RICE BUILDING）—— 所有楼层：美国艺术｜二层：特展艺术品",
+          "en": "RICE BUILDING — All floors: American art; Second floor: special artworks",
+          "zh": "● 赖斯馆（RICE BUILDING）—— 所有楼层：美国艺术；二层：特展艺术品",
           "words": [
             {
               "w": "special artworks",
@@ -445,8 +445,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "● THE \"BRIDGE\" — First floors: Indian and Southeast Asian art | Second floor: Chinese art",
-          "zh": "● “连廊”馆（THE \"BRIDGE\"）—— 一层：印度与东南亚艺术｜二层：中国艺术",
+          "en": "THE \"BRIDGE\" — First floors: Indian and Southeast Asian art; Second floor: Chinese art",
+          "zh": "● “连廊”馆（THE \"BRIDGE\"）—— 一层：印度与东南亚艺术；二层：中国艺术",
           "words": [
             {
               "w": "Southeast Asian",
@@ -846,8 +846,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The physics teacher said, \"How so? He doesn't do anything wrong because a paper ball is indeed (确实) a shape.",
-          "zh": "物理老师说：“怎么会呢？他并没有做错任何事，因为纸球确实也是一种形状。”",
+          "en": "The physics teacher said, \"How so?",
+          "zh": "物理老师说：“怎么会呢？",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "He doesn't do anything wrong because a paper ball is indeed (确实) a shape.",
+          "zh": "他并没有做错任何事，因为纸球确实也是一种形状。”",
           "words": [
             {
               "w": "indeed",
@@ -928,7 +934,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "It stops us from coming up with new ideas and is bad for our creativity.",
+          "en": "<u>It</u> stops us from coming up with new ideas and is bad for our creativity.",
           "zh": "它会阻止我们想出新点子，并且不利于我们的创造力。",
           "words": [
             {
@@ -1965,7 +1971,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "A couch surfing host will usually cook you a meal which helps break the ice.",
+          "en": "A couch surfing host will usually cook you a meal which helps <u>break the ice</u>.",
           "zh": "“沙发冲浪的房东通常会为你做一顿饭，这有助于打破僵局、让你感到自在。”",
           "words": [
             {
@@ -2425,8 +2431,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "For example, as you pass someone, you can ask, \"Hi! Do you enjoy doing these projects?\" or \"Do you have any ideas about how to do it better?\"",
-          "zh": "例如，当你路过某位成员时，你可以问：“嗨！你喜欢做这些项目吗？”或者“你对如何把它做得更好有什么想法吗？”",
+          "en": "For example, as you pass someone, you can ask, \"Hi!",
+          "zh": "例如，当你路过某位成员时，你可以问：“嗨！",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Do you enjoy doing these projects?\" or \"Do you have any ideas about how to do it better?\"",
+          "zh": "你喜欢做这些项目吗？”或者“你对如何把它做得更好有什么想法吗？”",
           "words": [
             {
               "w": "project",
@@ -3621,8 +3633,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "My classmates were playing happily on the playground when I cried \"Ow! Ow! Something in my shoe is biting (咬) me.\"",
-          "zh": "同学们正在操场上开心地玩耍，突然我大叫起来：“哎哟！哎哟！我鞋里有东西在咬我。”",
+          "en": "My classmates were playing happily on the playground when I cried \"Ow!",
+          "zh": "同学们正在操场上开心地玩耍，突然我大叫起来：“哎哟！",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Ow!",
+          "zh": "哎哟！",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Something in my shoe is biting (咬) me.\"",
+          "zh": "我鞋里有东西在咬我。”",
           "words": [
             {
               "w": "bite",

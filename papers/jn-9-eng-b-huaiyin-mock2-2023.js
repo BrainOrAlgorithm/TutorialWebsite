@@ -858,8 +858,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Many years ago, Dad worked as a farmhand. At that time, he had a horse.",
-          "zh": "很多年前，爸爸是一名农场工人。那时，他有一匹马。",
+          "en": "Many years ago, Dad worked as a farmhand (农场工人).",
+          "zh": "很多年前，爸爸是一名农场工人。",
           "words": [
             {
               "w": "farmhand",
@@ -870,7 +870,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Every Saturday he rode it to the town after dinner and spent a few hours drinking, chatting, and playing cards with other farmhands in the café.",
+          "en": "At that time, he had a horse.",
+          "zh": "那时，他有一匹马。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Every Saturday he [[21|rode]] it to the town after dinner and spent a few hours drinking, chatting, and playing cards with other farmhands in the café.",
           "zh": "每个周六晚饭后，他都会骑着它进镇，在咖啡馆里和其他农场工人一起喝酒、聊天、打牌几个小时。",
           "words": [
             {
@@ -887,7 +893,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "On Saturday evenings, the café was crowded because many farmhands were there.",
+          "en": "On Saturday evenings, the café was [[22|crowded]] because many farmhands were there.",
           "zh": "周六晚上，因为许多农场工人都在那里，咖啡馆非常拥挤。",
           "words": [
             {
@@ -899,8 +905,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Before midnight Dad returned home on his horse, quite satisfied with his life. In his words, he never thought of changing his job.",
-          "zh": "午夜前爸爸骑着马回家，对自己的生活相当满意。用他的话说，他从未想过要换工作。",
+          "en": "Before midnight Dad returned home on his horse, quite satisfied with his [[23|life]].",
+          "zh": "午夜前爸爸骑着马回家，对自己的生活相当满意。",
           "words": [
             {
               "w": "be satisfied with",
@@ -915,9 +921,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "In his words, he [[24|never]] thought of changing his job.",
+          "zh": "用他的话说，他从未想过要换工作。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "When Dad was 30, he married my mother who was a school teacher. In the following spring I came crying into the world.",
-          "zh": "爸爸 30 岁时，娶了身为学校教师的妈妈。次年春天，我哭着来到了这个世界。",
+          "en": "When Dad was 30, he married my mother who was a school teacher.",
+          "zh": "爸爸 30 岁时，娶了身为学校教师的妈妈。",
           "words": [
             {
               "w": "marry",
@@ -928,14 +940,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Life became hard, so my mother felt unsatisfied. She told Dad that they must make a change.",
-          "zh": "生活变得艰难，所以妈妈感到不满意。她告诉爸爸，他们必须做出改变。",
+          "en": "In the following spring I came [[25|crying]] into the world.",
+          "zh": "次年春天，我哭着来到了这个世界。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Life became [[26|hard]], so my mother felt unsatisfied.",
+          "zh": "生活变得艰难，所以妈妈感到不满意。",
           "words": [
             {
               "w": "unsatisfied",
               "pos": "adj.",
               "zh": "不满意的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "She told Dad that they must make a [[27|change]].",
+          "zh": "她告诉爸爸，他们必须做出改变。",
+          "words": [
             {
               "w": "make a change",
               "pos": "phr.",
@@ -945,7 +970,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "My mother had spoken of how some famous persons, especially Thomas Edison who was born in a poor family, fought against fate and achieved success and fame.",
+          "en": "My mother had spoken of how some famous persons, especially Thomas Edison who was born in a poor family, fought against fate (命运) and achieved success and fame (名誉).",
           "zh": "妈妈曾谈起一些名人——尤其是出身贫寒家庭的托马斯·爱迪生——如何与命运抗争并获得成功和名誉。",
           "words": [
             {
@@ -962,7 +987,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "And she hoped that I would some day become a great leader ruling men or cities and Dad should be a successful businessman.",
+          "en": "And she [[28|hoped]] that I would some day become a great leader ruling men or cities and Dad should be a successful businessman.",
           "zh": "她希望有朝一日我能成为领导众人或城市的伟大领袖，而爸爸应该成为一名成功的商人。",
           "words": [
             {
@@ -974,7 +999,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "So she advised Dad to give up his job as a farmhand, sell his horse and start a small business of his own.",
+          "en": "So she advised Dad to [[29|give up]] his job as a farmhand, sell his horse and start a small business of [[30|his]] own.",
           "zh": "于是她建议爸爸放弃农场工人的工作、卖掉马，开办一家属于自己的小生意。",
           "words": [
             {
@@ -991,8 +1016,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "And I went to high school and college. She even sent me abroad for higher education when I graduated from college.",
-          "zh": "我读了高中和大学。大学毕业后，她甚至送我出国接受高等教育。",
+          "en": "And I went to high school and college.",
+          "zh": "我读了高中和大学。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "She even sent me abroad for [[31|higher]] education when I graduated from college.",
+          "zh": "大学毕业后，她甚至送我出国接受高等教育。",
           "words": [
             {
               "w": "higher education",
@@ -1008,7 +1039,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Under the drive of my mother's hope, Dad and I achieved what we have today.",
+          "en": "Under the drive of my mother's hope, Dad and I [[32|achieved]] what we have today.",
           "zh": "在母亲期望的推动下，爸爸和我取得了今天的成就。",
           "words": [
             {
@@ -1020,7 +1051,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Dad runs a big international company and I am a successful lawyer enjoying great fame in my country, though not a leader as my mother expected.",
+          "en": "Dad runs a big international [[33|company]] and I am a successful lawyer enjoying great fame in my country, though not a leader as my mother expected.",
           "zh": "爸爸经营着一家大型跨国公司，而我是一名在本国享有盛誉的成功律师，虽然不是母亲当初所期望的领袖。",
           "words": [
             {
@@ -1037,7 +1068,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Dad said, without my mother, we wouldn't be what we are today; at least, he would remain a farmhand.",
+          "en": "Dad said, [[34|without]] my mother, we wouldn't be what we are today; at least, he would remain a farmhand.",
           "zh": "爸爸说，如果没有妈妈，我们就不会有今天；至少，他仍会是一名农场工人。",
           "words": [
             {
@@ -1054,7 +1085,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "So he got a lesson of life—sometimes we really need drive from outside.",
+          "en": "[[35|So]] he got a lesson of life—sometimes we really need drive from outside.",
           "zh": "因此他悟出了一条人生道理——有时我们确实需要来自外部的驱动力。",
           "words": [
             {
@@ -1969,14 +2000,39 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "I'm the father of a five-year-old boy. We live in England. \"Daddy, where are you going?\" Dave asks me when I am putting on my running shoes on a cold Sunday morning. \"Go running.\" I say. \"Why?\" He asks me in surprise. He is only five but it is a question that I can't easily answer. I often ask myself, \"Joe, why do you go running?\" I don't know, but something lets me go. So I say to Dave, \"Something lets me go.\"",
-          "zh": "我是一个五岁男孩的父亲，我们住在英格兰。在一个寒冷的周日早晨，正当我穿跑鞋时，戴夫问我：“爸爸，你要去哪儿？”“去跑步。”我说。“为什么？”他惊讶地问。他才五岁，但这却是一个我难以轻易回答的问题。我也常问自己：“乔，你为什么要去跑步？”我不知道，但有某种力量促使我出发。于是我对戴夫说：“有种力量推着我去。”",
+          "en": "I'm the father of a five-year-old boy.",
+          "zh": "我是一个五岁男孩的父亲。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "We live in England.",
+          "zh": "我们住在英格兰。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "\"Daddy, where are you going?\" Dave asks me when I am putting on my running shoes on a cold Sunday morning.",
+          "zh": "一个寒冷的星期天早晨，我正在穿跑鞋，戴夫问我：“爸爸，你要去哪儿？”",
           "words": [
             {
               "w": "put on",
               "pos": "phr.",
               "zh": "穿上"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "\"Go running.\" I say.",
+          "zh": "“去跑步。”我说。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "\"Why?\" He asks me in surprise.",
+          "zh": "“为什么？”他惊讶地问我。",
+          "words": [
             {
               "w": "in surprise",
               "pos": "phr.",
@@ -1985,15 +2041,46 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "He is only five but it is a question that I can't easily answer.",
+          "zh": "他只有五岁，但这是一个我无法轻易回答的问题。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "I often ask myself, \"Joe, why do you go running?\"",
+          "zh": "我常常问自己：“乔，你为什么要去跑步？”",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "I don't know, but something lets me go.",
+          "zh": "我不知道，但有某种东西让我去跑。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "So I say to Dave, \"Something lets me go.\"",
+          "zh": "于是我对戴夫说：“有某种东西让我去跑。”",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "The truth is that just before you run, it's still difficult to explain to someone why you run. Of course, some people run to lose weight or to be healthy, and these are good reasons.",
-          "zh": "事实是，就在你开跑前，要向别人解释你为什么跑步依然很难。当然，有些人跑步是为了减肥或保持健康，这些都是很好的理由。",
+          "en": "The truth is that just before you run, it's still difficult to explain to someone why you run.",
+          "zh": "事实是，就在你开跑前，要向别人解释你为什么跑步依然很难。",
           "words": [
             {
               "w": "explain",
               "pos": "v.",
               "zh": "解释"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Of course, some people run to lose weight or to be healthy, and these are good reasons.",
+          "zh": "当然，有些人跑步是为了减肥或保持健康，这些都是很好的理由。",
+          "words": [
             {
               "w": "lose weight",
               "pos": "phr.",
@@ -2003,25 +2090,69 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Running is difficult. You need to persist (坚持). Running is also easy to do. It's cheap and you can do it whenever you want. There are more than two million people running in England at least once a week. I'm one of these two million runners. I run five kilometers every morning. I go running not to lose weight or to be healthy. After my busy work, I usually go out to run, and I think it is the most wonderful time in a day. I love running and I will keep running. I hope more people love to run every day.",
-          "zh": "跑步很难，你需要坚持。但跑步也很容易做到：它花费低廉，随时随地都能跑。在英格兰有两百多万人每周至少跑一次步，我就是其中之一。我每天早上跑五公里。我跑步不是为了减肥，也不是为了保持健康。繁忙的工作过后，我通常会出去跑步，我认为那是一天中最美妙的时光。我热爱跑步，也会继续跑下去。我希望更多人爱上每天跑步。",
+          "en": "Running is difficult. You need to persist (坚持).",
+          "zh": "跑步很难，你需要坚持。",
           "words": [
             {
               "w": "persist",
               "pos": "v.",
               "zh": "坚持"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Running is also easy to do. It's cheap and you can do it whenever you want.",
+          "zh": "但跑步也很容易做到：它花费低廉，随时随地都能跑。",
+          "words": [
             {
               "w": "whenever",
               "pos": "conj.",
               "zh": "无论何时"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "There are more than two million people running in England at least once a week.",
+          "zh": "在英格兰有两百多万人每周至少跑一次步，我就是其中之一。",
+          "words": [
             {
               "w": "at least",
               "pos": "phr.",
               "zh": "至少"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "I'm one of these two million runners.",
+          "zh": "我每天早上跑五公里。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I run five kilometers every morning. I go running not to lose weight or to be healthy.",
+          "zh": "我跑步不是为了减肥，也不是为了保持健康。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "After my busy work, I usually go out to run, and I think it is the most wonderful time in a day.",
+          "zh": "繁忙的工作过后，我通常会出去跑步，我认为那是一天中最美妙的时光。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I love running and I will keep running.",
+          "zh": "我热爱跑步，也会继续跑下去。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I hope more people love to run every day.",
+          "zh": "我希望更多人爱上每天跑步。",
+          "words": []
         }
       ],
       "questions": [
@@ -2272,8 +2403,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Life is full of surprise as long as you try your best in the face of challenges. I still remember my music teacher Ms. Smith, and her words \"Be a true winner in your own heart\" encourage me to improve myself in many ways.",
-          "zh": "只要你在面对挑战时竭尽全力，生活就充满惊喜。我依然记得我的音乐老师史密斯女士，她的那句话“在自己心中做一名真正的赢家”激励着我在许多方面提升自我。",
+          "en": "Life is full of surprise as long as you try your best in the face of challenges.",
+          "zh": "只要你在面对挑战时竭尽全力，生活就充满惊喜。",
           "words": [
             {
               "w": "as long as",
@@ -2284,7 +2415,14 @@ window.JINAN_PAPERS.push({
               "w": "in the face of",
               "pos": "phr.",
               "zh": "面对……"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "I still remember my music teacher Ms. Smith, and her words \"Be a true winner in your own heart\" encourage me to improve myself in many ways.",
+          "zh": "我依然记得我的音乐老师史密斯女士，她的那句话“在自己心中做一名真正的赢家”激励着我在许多方面提升自我。",
+          "words": [
             {
               "w": "encourage",
               "pos": "v.",
@@ -2294,14 +2432,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "I used to be a shy boy and I was anxious about taking part in school activities. Once, to make the performance colorful, I was told to show Chinese kung fu. Though I have learned it since four years ago, I was still worried about it. After all, it was the first time for me to stand on stage (舞台) in front of so many teachers and students.",
-          "zh": "我过去是个害羞的男孩，对参加学校活动感到焦虑。有一次，为了让演出更丰富多彩，我被要求表演中国功夫。虽然我四年前就开始学习功夫了，但我仍然感到担心。毕竟，这是我第一次在这么多师生面前站上舞台。",
+          "en": "I used to be a shy boy and I was <u>anxious</u> about taking part in school activities.",
+          "zh": "我过去是个害羞的男孩，对参加学校活动感到焦虑。",
           "words": [
             {
               "w": "anxious",
               "pos": "adj.",
               "zh": "焦虑的；紧张的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Once, to make the performance colorful, I was told to show Chinese kung fu.",
+          "zh": "有一次，为了让演出更丰富多彩，我被要求表演中国功夫。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Though I have learned it since four years ago, I was still worried about it.",
+          "zh": "虽然我四年前就开始学习功夫了，但我仍然感到担心。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "After all, it was the first time for me to stand on stage (舞台) in front of so many teachers and students.",
+          "zh": "毕竟，这是我第一次在这么多师生面前站上舞台。",
+          "words": [
             {
               "w": "after all",
               "pos": "phr.",
@@ -2316,19 +2473,51 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "At that moment, I worried that others would laugh at me if I couldn't do it perfectly. As soon as I stepped on the stage, I found Ms. Smith in the crowds, smiling and nodding to me. I became brave and careful. Before the performance, I took a deep breath to relax myself. When the music was played, I imagined I was the best. Then I moved every step smoothly. Hearing the cheers and applause (掌声) from the teachers and students, I knew I made it.",
-          "zh": "那一刻，我担心如果演得不完美，别人会嘲笑我。一踏上舞台，我就看见史密斯老师在人群中微笑着朝我点头。我变得勇敢而细心。演出前，我深吸一口气放松自己。音乐响起时，我想象自己是最棒的，接着流畅地完成了每一个动作。听到师生们的欢呼声和掌声，我知道自己成功了。",
+          "en": "At that moment, I worried that others would laugh at me if I couldn't do it perfectly.",
+          "zh": "那一刻，我担心如果演得不完美，别人会嘲笑我。",
           "words": [
             {
               "w": "laugh at",
               "pos": "phr.",
               "zh": "嘲笑"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "As soon as I stepped on the stage, I found Ms. Smith in the crowds, smiling and nodding to me.",
+          "zh": "一踏上舞台，我就看见史密斯老师在人群中微笑着朝我点头。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I became brave and careful.",
+          "zh": "我变得勇敢而细心。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Before the performance, I took a deep breath to relax myself.",
+          "zh": "演出前，我深吸一口气放松自己。",
+          "words": [
             {
               "w": "take a deep breath",
               "pos": "phr.",
               "zh": "深吸一口气"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "When the music was played, I imagined I was the best. Then I moved every step smoothly.",
+          "zh": "音乐响起时，我想象自己是最棒的，接着流畅地完成了每一个动作。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Hearing the cheers and applause (掌声) from the teachers and students, I knew I made it.",
+          "zh": "听到师生们的欢呼声和掌声，我知道自己成功了。",
+          "words": [
             {
               "w": "applause",
               "pos": "n.",
@@ -2338,14 +2527,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "When I finished my show, I ran towards Ms. Smith and gave her a big hug. It was Ms. Smith that made me realize how strong I could be. The valuable experience did give me a great lesson. It encouraged me to keep challenging myself to be a better man.",
-          "zh": "演出结束后，我跑向史密斯老师给了她一个大大的拥抱。正是史密斯老师让我意识到自己能有多强大。这次宝贵的经历确实给了我深刻的一课，它鼓励我不断挑战自己，成为更优秀的人。",
+          "en": "When I finished my show, I ran towards Ms. Smith and gave her a big hug.",
+          "zh": "演出结束后，我跑向史密斯老师给了她一个大大的拥抱。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "It was Ms. Smith that made me realize how strong I could be.",
+          "zh": "正是史密斯老师让我意识到自己能有多强大。",
           "words": [
             {
               "w": "realize",
               "pos": "v.",
               "zh": "意识到"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "The valuable experience did give me a great lesson. It encouraged me to keep challenging myself to be a better man.",
+          "zh": "这次宝贵的经历确实给了我深刻的一课，它鼓励我不断挑战自己，成为更优秀的人。",
+          "words": [
             {
               "w": "valuable",
               "pos": "adj.",
@@ -2600,8 +2802,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Once there were four children whose names were Peter, Susan, Edmund and Lucy. This story is about something that happened to them when they left London during the war.",
-          "zh": "从前有四个孩子，名字分别是彼得、苏珊、埃德蒙和露西。这个故事讲述了战争期间他们离开伦敦后发生在他们身上的事。",
+          "en": "Once there were four children whose names were Peter, Susan, Edmund and Lucy.",
+          "zh": "从前有四个孩子，名字分别是彼得、苏珊、埃德蒙和露西。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "This story is about something that happened to them when they left London during the war.",
+          "zh": "这个故事讲述了战争期间他们离开伦敦后发生在他们身上的事。",
           "words": [
             {
               "w": "during the war",
@@ -2612,19 +2820,39 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The children were sent to an old man's house in the countryside, ten miles from the nearest railway station and two miles from the nearest post office. The old man had untidy white hair which grew over most of his face. On the first evening, he went out to meet the children. He looked so strange that little Lucy was a bit afraid, but Edmund wanted to laugh and tried to hide it by blowing his nose.",
-          "zh": "孩子们被送到乡下一位老人的房子里，距离最近的火车站十英里，距离最近的邮局两英里。老人长着凌乱的白发和胡须，几乎遮住了大半张脸。第一个晚上他出来迎接孩子们。他看起来非常奇怪，小露西有些害怕，而埃德蒙却想发笑，并试图借擤鼻涕来掩饰。",
+          "en": "The children were sent to an old man's house in the countryside, ten miles from the nearest railway station and two miles from the nearest post office.",
+          "zh": "孩子们被送到乡下一位老人的房子里，距离最近的火车站十英里，距离最近的邮局两英里。",
           "words": [
             {
               "w": "countryside",
               "pos": "n.",
               "zh": "乡村；乡下"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "The old man had untidy white hair which grew over most of his face.",
+          "zh": "老人长着凌乱的白发和胡须，几乎遮住了大半张脸。",
+          "words": [
             {
               "w": "untidy",
               "pos": "adj.",
               "zh": "凌乱的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "On the first evening, he went out to meet the children.",
+          "zh": "第一个晚上他出来迎接孩子们。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "He looked so strange that little Lucy was a bit afraid, but Edmund wanted to laugh and tried to hide it by blowing his nose.",
+          "zh": "他看起来非常奇怪，小露西有些害怕，而埃德蒙却想发笑，并试图借擤鼻涕来掩饰。",
+          "words": [
             {
               "w": "blow one's nose",
               "pos": "phr.",
@@ -2634,14 +2862,39 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "After saying goodnight to the old man, they went upstairs. The house was so large with all those steps and rows of doors leading into empty rooms. The boys went into the girls' room and they argued about the house and the old man. While they were talking, there came a strange noise. The noise and the thought of the large house made Lucy feel even more scared.",
-          "zh": "向老人道晚安后，他们上了楼。房子十分宽大，满是台阶和通往一间间空房的排排房门。男孩们走进女孩们的房间，讨论起这座房子和那位老人。他们说话时，传来一声怪响。那声响以及想到这座大房子，让露西感到更加害怕。",
+          "en": "After saying goodnight to the old man, they went upstairs.",
+          "zh": "向老人道晚安后，他们上了楼。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "The house was so large with all those steps and rows of doors leading into empty rooms.",
+          "zh": "房子十分宽大，满是台阶和通往一间间空房的排排房门。",
           "words": [
             {
               "w": "lead into",
               "pos": "phr.",
               "zh": "通向"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "The boys went into the girls' room and they argued about the house and the old man.",
+          "zh": "男孩们走进女孩们的房间，讨论起这座房子和那位老人。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "While they were talking, there came a strange noise.",
+          "zh": "他们说话时，传来一声怪响。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "The noise and the thought of the large house made Lucy feel <u>even more scared</u>.",
+          "zh": "那声响以及想到这座大房子，让露西感到更加害怕。",
+          "words": [
             {
               "w": "scared",
               "pos": "adj.",
@@ -2651,14 +2904,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"It's an owl (猫头鹰),\" said Peter. \"This is a wonderful place for birds. Let's go and explore (探险) tomorrow. You might find anything in a place like this. Did you see those mountains and woods as we came along?\"",
-          "zh": "“是猫头鹰，”彼得说，“这里对鸟儿来说真是绝佳之地。咱们明天去探险吧，在这样的地方你什么都可能发现。来的时候你们看到那些大山和树林了吗？”",
+          "en": "\"It's an owl (猫头鹰),\" said Peter. \"This is a wonderful place for birds.",
+          "zh": "“是猫头鹰，”彼得说，“这里对鸟儿来说真是绝佳之地。",
           "words": [
             {
               "w": "owl",
               "pos": "n.",
               "zh": "猫头鹰"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Let's go and explore (探险) tomorrow. You might find anything in a place like this.",
+          "zh": "咱们明天去探险吧，在这样的地方你什么都可能发现。",
+          "words": [
             {
               "w": "explore",
               "pos": "v.",
@@ -2667,20 +2927,46 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 4,
+          "en": "Did you see those mountains and woods as we came along?\"",
+          "zh": "来的时候你们看到那些大山和树林了吗？”",
+          "words": []
+        },
+        {
           "para": 5,
-          "en": "But the next morning, there was a rain falling, so heavy that you could see neither the mountains nor the woods. After breakfast, they were upstairs in the room. Edmund started complaining (抱怨) about the weather. Susan suggested reading books in the room. \"Not for me,\" said Peter. \"I'm going to explore in the house.\" Everyone agreed to this and that was how the adventures (冒险) began.",
-          "zh": "但第二天早晨下起倾盆大雨，大到连山峦和树林都看不见。早饭后他们待在楼上房间里，埃德蒙开始抱怨天气，苏珊提议在屋里读书。“我可不，”彼得说，“我要在房子里探险。”大家都同意了，冒险就这样开始了。",
+          "en": "But the next morning, there was a rain falling, so heavy that you could see neither the mountains nor the woods.",
+          "zh": "但第二天早晨下起倾盆大雨，大到连山峦和树林都看不见。",
           "words": [
             {
               "w": "neither ... nor ...",
               "pos": "conj.",
               "zh": "既不……也不……"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "After breakfast, they were upstairs in the room. Edmund started complaining (抱怨) about the weather. Susan suggested reading books in the room.",
+          "zh": "早饭后他们待在楼上房间里，埃德蒙开始抱怨天气，苏珊提议在屋里读书。",
+          "words": [
             {
               "w": "complain",
               "pos": "v.",
               "zh": "抱怨"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "\"Not for me,\" said Peter. \"I'm going to explore in the house.\"",
+          "zh": "“我可不，”彼得说，“我要在房子里探险。”",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Everyone agreed to this and that was how the adventures (冒险) began.",
+          "zh": "大家都同意了，冒险就这样开始了。",
+          "words": [
             {
               "w": "adventure",
               "pos": "n.",
@@ -2933,14 +3219,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Many of us have this experience: we lie down in a bed, not our own, maybe at a friend's house or in a hotel room, and find it difficult or impossible to fall asleep. Is it because the bed is uncomfortable? Maybe, but perhaps there can be other reasons.",
-          "zh": "我们很多人都有过这种经历：躺在不是自己的床上——可能在朋友家或酒店房间——却发现很难甚至无法入睡。是因为床不舒服吗？也许是，但可能还有其他原因。",
+          "en": "Many of us have this experience: we lie down in a bed, not our own, maybe at a friend's house or in a hotel room, and find it difficult or impossible to fall asleep.",
+          "zh": "我们很多人都有过这种经历：躺在不是自己的床上——可能在朋友家或酒店房间——却发现很难甚至无法入睡。",
           "words": [
             {
               "w": "fall asleep",
               "pos": "phr.",
               "zh": "入睡"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Is it because the bed is uncomfortable?",
+          "zh": "是因为床不舒服吗？",
+          "words": [
             {
               "w": "uncomfortable",
               "pos": "adj.",
@@ -2949,20 +3242,40 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "Maybe, but perhaps there can be other reasons.",
+          "zh": "也许是，但可能还有其他原因。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "According to a new study in Current Biology, an important reason is what the scientists call \"first night effect (效应)\". They believe that it is because one side of the brains is more active. It forces us to stay awake on the first night in a new environment. The effect acts as a \"night watch\" to protect us from potential (潜在的) danger.",
-          "zh": "据《当代生物学》的一项新研究，一个重要原因是科学家所说的“首夜效应”。他们认为这是因为一侧大脑更活跃，迫使我们在新环境的头一晚保持警醒。这种效应充当“守夜人”，保护我们免受潜在危险。",
+          "en": "According to a new study in Current Biology, an important reason is what the scientists call \"first night effect (效应)\".",
+          "zh": "据《当代生物学》的一项新研究，一个重要原因是科学家所说的“首夜效应”。",
           "words": [
             {
               "w": "effect",
               "pos": "n.",
               "zh": "效应；效果"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "They believe that it is because one side of the brains is more active. It forces us to stay awake on the first night in a new environment.",
+          "zh": "他们认为这是因为一侧大脑更活跃，迫使我们在新环境的头一晚保持警醒。",
+          "words": [
             {
               "w": "stay awake",
               "pos": "phr.",
               "zh": "保持清醒"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "The effect acts as a \"night watch\" to protect us from potential (潜在的) danger.",
+          "zh": "这种效应充当“守夜人”，保护我们免受潜在危险。",
+          "words": [
             {
               "w": "potential",
               "pos": "adj.",
@@ -2989,14 +3302,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "According to the researchers, on their first night, the left brains were more active than the right brains and people had a hard time sleeping. However, left-brain activity reduced (减少) as days went by, falling even to the point of complete peace. In this process, the volunteers got an increasingly better sleep experience.",
-          "zh": "研究人员称，第一晚志愿者的左脑比右脑更活跃，人们难以入睡。但随着天数增加，左脑活动逐渐减少，甚至降至完全平静。在此过程中，志愿者的睡眠体验越来越好。",
+          "en": "According to the researchers, on their first night, the left brains were more active than the right brains and people had a hard time sleeping.",
+          "zh": "研究人员称，第一晚志愿者的左脑比右脑更活跃，人们难以入睡。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "However, left-brain activity reduced (减少) as days went by, falling even to the point of complete peace.",
+          "zh": "但随着天数增加，左脑活动逐渐减少，甚至降至完全平静。",
           "words": [
             {
               "w": "reduce",
               "pos": "v.",
               "zh": "减少；降低"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "In this process, the volunteers got an increasingly better sleep experience.",
+          "zh": "在此过程中，志愿者的睡眠体验越来越好。",
+          "words": [
             {
               "w": "increasingly",
               "pos": "adv.",
@@ -3006,8 +3332,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"At some level, the brain is continuing to analyze things, even though you can't realize it,\" US professor Jerome Siegel told Smith Sonian Magazine, \"If something unusual happens—if a door opens or you hear a key in a lock—you can be alert (警觉的).\" It works to protect us in a dangerous environment. More surprisingly, this is similar to the way some animals sleep. Whales, dolphins, and many birds can sleep with half of their brain while the other half stays awake, with its one eye staying open.",
-          "zh": "“在某种程度上，即使你自己没察觉，大脑仍在持续分析事物，”美国教授杰罗姆·西格尔对《史密森尼杂志》说，“若发生异常——比如门开了或听到锁孔里的钥匙声——你就能保持警觉。”它在危险环境中保护我们。更令人惊奇的是，这与某些动物的睡眠方式相似：鲸鱼、海豚和许多鸟类能用半脑睡觉，另一半保持清醒并睁着一只眼。",
+          "en": "\"At some level, the brain is continuing to analyze things, even though you can't realize it,\" US professor Jerome Siegel told Smith Sonian Magazine, \"If something unusual happens—if a door opens or you hear a key in a lock—you can be alert (警觉的).\"",
+          "zh": "“在某种程度上，即使你自己没察觉，大脑仍在持续分析事物，”美国教授杰罗姆·西格尔对《史密森尼杂志》说，“若发生异常——比如门开了或听到锁孔里的钥匙声——你就能保持警觉。”",
           "words": [
             {
               "w": "analyze",
@@ -3020,6 +3346,18 @@ window.JINAN_PAPERS.push({
               "zh": "警觉的"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "It works to protect us in a dangerous environment.",
+          "zh": "它在危险环境中保护我们。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "More surprisingly, this is similar to the way some animals sleep. Whales, dolphins, and many birds can sleep with half of their brain while the other half stays awake, with its one eye staying open.",
+          "zh": "更令人惊奇的是，这与某些动物的睡眠方式相似：鲸鱼、海豚和许多鸟类能用半脑睡觉，另一半保持清醒并睁着一只眼。",
+          "words": []
         },
         {
           "para": 6,
@@ -3285,14 +3623,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Yuzuru Hanyu is a famous Japanese figure skater (花样滑冰运动员). He was born in Japan in 1994 and is talented in skating.",
-          "zh": "羽生结弦是一位著名的日本花样滑冰运动员。他 1994 年生于日本，在滑冰方面很有天赋。",
+          "en": "Yuzuru Hanyu is a famous Japanese figure skater (花样滑冰运动员).",
+          "zh": "羽生结弦是一位著名的日本花样滑冰运动员。",
           "words": [
             {
               "w": "figure skater",
               "pos": "n.",
               "zh": "花样滑冰运动员"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "He was born in Japan in 1994 and is [[61|talented]] in skating.",
+          "zh": "他 1994 年生于日本，在滑冰方面很有天赋。",
+          "words": [
             {
               "w": "be talented in",
               "pos": "phr.",
@@ -3302,19 +3647,45 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "To stay healthy, his parents asked him to skate with his sister atthe age of four. When he was eleven, Hanyu told others that his dream was to win an Olympic gold medal. In order to make his dream come true, he made great efforts. In 2011, a big earthquake happened in his hometown and the local rink (溜冰场) was destroyed. But that didn't stop him from practicing skating. He took every practice seriously and at the 2014 Sochi Winter Olympics, he got the first Olympic gold medal for Japan in the men's Figure Skating. He was the second youngest male figure skater to become the Olympic winner.",
-          "zh": "为保持健康，父母让他在四岁时随姐姐滑冰。11 岁时，羽生说他的梦想是赢得奥运金牌。为圆梦，他付出了巨大努力。2011 年家乡发生大地震，当地溜冰场被毁，但这未阻挡他训练。他认真对待每一次练习，并在 2014 年索契冬奥会为日本夺得首枚男单花滑奥运金牌，成为第二年轻的男子花滑奥运冠军。",
+          "en": "To stay healthy, his parents asked him to skate with his sister [[62|at]] the age of four.",
+          "zh": "为保持健康，父母让他在四岁时随姐姐滑冰。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "When he was eleven, Hanyu told others that his dream was to win an Olympic gold medal.",
+          "zh": "11 岁时，羽生说他的梦想是赢得奥运金牌。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "In order to make his dream come true, he made great [[63|efforts]].",
+          "zh": "为圆梦，他付出了巨大努力。",
           "words": [
             {
               "w": "make great efforts",
               "pos": "phr.",
               "zh": "付出巨大努力"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "In 2011, a big earthquake happened in his hometown and the local rink (溜冰场) [[64|was destroyed]]. But that didn't stop him from practicing skating.",
+          "zh": "2011 年家乡发生大地震，当地溜冰场被毁，但这未阻挡他训练。",
+          "words": [
             {
               "w": "destroy",
               "pos": "v.",
               "zh": "摧毁；破坏"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He took every practice [[65|seriously]] and at the 2014 Sochi Winter Olympics, he got the first Olympic gold medal for Japan in the men's Figure Skating. He was the second youngest male figure skater [[66|to become]] the Olympic winner.",
+          "zh": "他认真对待每一次练习，并在 2014 年索契冬奥会为日本夺得首枚男单花滑奥运金牌，成为第二年轻的男子花滑奥运冠军。",
+          "words": [
             {
               "w": "take ... seriously",
               "pos": "phr.",
@@ -3324,14 +3695,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "He has millions of fans in his country. They are hoping to see more wonderful performances from him in the future. \"I often tell myself to try my best,\" said Hanyu. \"I really love to skate and I want to skate for everyone in the world, althoughsometimes I am so tired. I have got a lot of support from many people, and that encourages me.\"",
-          "zh": "他在国内拥有数百万粉丝，他们期盼未来看到他更多精彩演出。“我常告诉自己全力以赴，”羽生说，“我真心爱滑冰，想为世上每个人而滑，尽管有时疲惫不堪。我已获得许多人的支持，这激励着我。”",
+          "en": "He has millions of fans in his country. They are hoping to see more wonderful performances from him in the future.",
+          "zh": "他在国内拥有数百万粉丝，他们期盼未来看到他更多精彩演出。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "\"I often tell [[67|myself]] to try my best,\" said Hanyu. \"I really love to skate and I want to skate for everyone in the world, [[68|although]] sometimes I am so tired.",
+          "zh": "“我常告诉自己全力以赴，”羽生说，“我真心爱滑冰，想为世上每个人而滑，尽管有时疲惫不堪。",
           "words": [
             {
               "w": "try one's best",
               "pos": "phr.",
               "zh": "竭尽全力"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I [[69|have got]] a lot of support from many people, and that encourages me.\"",
+          "zh": "我已获得许多人的支持，这激励着我。”",
+          "words": [
             {
               "w": "support",
               "pos": "n.",
@@ -3341,8 +3725,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "A true great skater would not just play well in one game, but keep playing well. After getting gold medals in 2014 and 2018, Hanyu has been seen by many people as the best figure skater in history. Because of this, people call him the \"Ice Prince\".",
-          "zh": "真正伟大的滑冰运动员不只在一场比赛中发挥出色，更要持之以恒。在 2014 和 2018 年摘得金牌后，羽生被许多人视为史上最优秀的花滑选手，因此人们称他为“冰上王子”。",
+          "en": "A true great skater would not just play well in one game, but keep playing well.",
+          "zh": "真正伟大的滑冰运动员不只在一场比赛中发挥出色，更要持之以恒。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "After getting gold medals in 2014 and 2018, Hanyu has been seen by many people as [[70|the best]] figure skater in history. Because of this, people call him the \"Ice Prince\".",
+          "zh": "在 2014 和 2018 年摘得金牌后，羽生被许多人视为史上最优秀的花滑选手，因此人们称他为“冰上王子”。",
           "words": [
             {
               "w": "be seen as",
@@ -3648,14 +4038,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Trust has been seen as the basis (基础) of any relationship, including friendship. No relationship can last long without trust. But winning trust is not easy as we imagine. Sometimes, it takes years, even a whole life to make it. We certainly know who are the people we trust. However, how do we know if others trust us?",
-          "zh": "信任被视为包括友谊在内任何关系的基础。没有信任，任何关系都难以长久。但赢得信任并不像我们想象的那么容易。有时需要数年甚至一生来建立。我们当然知道自己信任谁，但怎么知道别人是否信任我们呢？",
+          "en": "Trust has been seen as the basis (基础) of any relationship, including friendship.",
+          "zh": "信任被视为包括友谊在内任何关系的基础。",
           "words": [
             {
               "w": "basis",
               "pos": "n.",
               "zh": "基础"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "No relationship can last long without trust.",
+          "zh": "没有信任，任何关系都难以长久。",
+          "words": [
             {
               "w": "last long",
               "pos": "phr.",
@@ -3664,15 +4061,64 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "[[71|But winning trust is not easy as we imagine.]]",
+          "zh": "但赢得信任并不像我们想象的那么容易。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Sometimes, it takes years, even a whole life to make it.",
+          "zh": "有时需要数年甚至一生来建立。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "We certainly know who are the people we trust. However, how do we know if others trust us?",
+          "zh": "我们当然知道自己信任谁，但怎么知道别人是否信任我们呢？",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "Who would you like to share your secrets with? You may first like to talk to the friends you trust most. It is the same with your friends. Who do you ask for advice when you need it the most? Either your parents or your friends may first come into your mind. You only ask for advice from the people you really trust. You know they will never pass on a wrong suggestion. And so do they. The friends who trust you will go to you for help in the important decisions of their life.",
-          "zh": "你愿意和谁分享秘密呢？你可能首先想找最信任的朋友倾诉。你的朋友也一样。最需要建议时你会问谁？父母或朋友也许最先浮现脑海。你只会向真正信任的人征求意见，因为你知道他们绝不会给出错误建议。他们亦然——信任你的朋友会在人生重要决定时向你求助。",
+          "en": "[[72|Who would you like to share your secrets with?]]",
+          "zh": "你愿意和谁分享秘密呢？",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "You may first like to talk to the friends you trust most.",
+          "zh": "你可能首先想找最信任的朋友倾诉。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "It is the same with your friends.",
+          "zh": "你的朋友也一样。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Who do you ask for advice when you need it the most?",
+          "zh": "最需要建议时你会问谁？",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Either your parents or your friends may first come into your mind.",
+          "zh": "父母或朋友也许最先浮现脑海。",
           "words": [
             {
               "w": "come into one's mind",
               "pos": "phr.",
               "zh": "浮现在某人脑海"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "You only ask for advice from the people you really trust. You know they will never pass on a wrong suggestion.",
+          "zh": "你只会向真正信任的人征求意见，因为你知道他们绝不会给出错误建议。",
+          "words": [
             {
               "w": "pass on",
               "pos": "phr.",
@@ -3681,9 +4127,27 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "And so do they. [[73|The friends who trust you will go to you for help in the important decisions of their life.]]",
+          "zh": "他们亦然——信任你的朋友会在人生重要决定时向你求助。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "Different ideas and discussions are a part of every relationship, and this is also true for friendship. Actually, two people can't always have the same opinions on a situation and they may share different suggestions. Sometimes some people find it hard to forgive (原谅) and forget. But for your true friends, there is no difficulty in it. It is because they trust you and believe that you will never cause any pain to them on purpose (故意地).",
-          "zh": "不同看法与讨论是每段关系的一部分，友谊也是如此。事实上，两人不可能对同一处境总有相同意见，他们或许会给出不同建议。有时有些人觉得原谅和忘怀很难，但对你真正的朋友而言这毫不费力，因为他们信任你，相信你绝不会故意伤害他们。",
+          "en": "Different ideas and discussions are a part of every relationship, and this is also true for friendship.",
+          "zh": "不同看法与讨论是每段关系的一部分，友谊也是如此。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Actually, two people can't always have the same opinions on a situation and they may share different suggestions.",
+          "zh": "事实上，两人不可能对同一处境总有相同意见，他们或许会给出不同建议。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Sometimes some people find it hard to forgive (原谅) and forget. [[74|But for your true friends, there is no difficulty in it.]] It is because they trust you and believe that you will never cause any pain to them on purpose (故意地).",
+          "zh": "有时有些人觉得原谅和忘怀很难，但对你真正的朋友而言这毫不费力，因为他们信任你，相信你绝不会故意伤害他们。",
           "words": [
             {
               "w": "forgive",
@@ -3699,14 +4163,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "There are times in life when you find yourself a lonely soldier. However, if you have true friends, you will never be alone in any trouble. Your friends will never let you down and will strongly stand for you when you need encouragement. If they side with you when you need them the most, you can know that they trust you.",
-          "zh": "人生中总有让你觉得自己像孤独战士的时刻。然而，若你拥有真正的朋友，在任何困境里都不会孤身一人。当你需要鼓励时，朋友绝不会让你失望，会坚定支持你。如果他们在你最需要时站在你这边，你就能知道他们信任你。",
+          "en": "There are times in life when you find yourself a lonely soldier.",
+          "zh": "人生中总有让你觉得自己像孤独战士的时刻。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "[[75|However, if you have true friends, you will never be alone in any trouble.]]",
+          "zh": "然而，若你拥有真正的朋友，在任何困境里都不会孤身一人。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Your friends will never let you down and will strongly stand for you when you need encouragement.",
+          "zh": "当你需要鼓励时，朋友绝不会让你失望，会坚定支持你。",
           "words": [
             {
               "w": "let sb. down",
               "pos": "phr.",
               "zh": "让某人失望"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "If they side with you when you need them the most, you can know that they trust you.",
+          "zh": "如果他们在你最需要时站在你这边，你就能知道他们信任你。",
+          "words": [
             {
               "w": "side with",
               "pos": "phr.",

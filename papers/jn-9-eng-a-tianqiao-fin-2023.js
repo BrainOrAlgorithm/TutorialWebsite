@@ -1516,14 +1516,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Every Friday night, Winston would stand at the gate of the railway station, playing his violin happily. He [[21|smiled]] to everyone and many people put money into the hat in front of him.",
-          "zh": "每周五晚上，温斯顿都会站在火车站门口，开心地拉着小提琴。他对每个人都面带微笑，许多人会把钱放进他面前的帽子里。",
+          "en": "Every Friday night, Winston would stand at the gate of the railway station, playing his violin happily.",
+          "zh": "每周五晚上，温斯顿都会站在火车站门口，开心地拉着小提琴。",
           "words": [
             {
               "w": "railway station",
               "pos": "phr.",
               "zh": "火车站"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "He [[21|smiled]] to everyone and many people put money into the hat in front of him.",
+          "zh": "他对每个人都面带微笑，许多人会把钱放进他面前的帽子里。",
+          "words": [
             {
               "w": "smile to",
               "pos": "phr.",
@@ -1533,8 +1540,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "One day, Winston showed up and put his hat on the ground [[22|as]] usual. But different from what he always [[23|did]] in the past days, he took out a large piece of paper and [[24|laid]] it on the ground carefully.",
-          "zh": "有一天，温斯顿出现后，像往常一样把帽子放在地上。但与他过去一贯的做法不同的是，他拿出一张大纸，小心翼翼地平放在地上。",
+          "en": "One day, Winston showed up and put his hat on the ground [[22|as]] usual.",
+          "zh": "有一天，温斯顿出现后，像往常一样把帽子放在地上。",
           "words": [
             {
               "w": "show up",
@@ -1545,7 +1552,14 @@ window.JINAN_PAPERS.push({
               "w": "as usual",
               "pos": "phr.",
               "zh": "像往常一样"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "But different from what he always [[23|did]] in the past days, he took out a large piece of paper and [[24|laid]] it on the ground carefully.",
+          "zh": "但与他过去一贯的做法不同的是，他拿出一张大纸，小心翼翼地平放在地上。",
+          "words": [
             {
               "w": "lay (laid)",
               "pos": "v.",
@@ -1555,8 +1569,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "It said — Last night, a gentleman named George Miller left an important thing into my hat by [[25|mistake]]. Please come soon, Mr. Miller.",
-          "zh": "纸上写着：“昨晚，一位名叫乔治·米勒的先生不小心把一件重要物品落在了我的帽子里。米勒先生，请尽快前来认领。”",
+          "en": "It said — Last night, a gentleman named George Miller left an important thing into my hat by [[25|mistake]].",
+          "zh": "纸上写着：“昨晚，一位名叫乔治·米勒的先生不小心把一件重要物品落在了我的帽子里。",
           "words": [
             {
               "w": "by mistake",
@@ -1566,15 +1580,40 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "Please come soon, Mr. Miller.",
+          "zh": "米勒先生，请尽快前来认领。”",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "About half an hour later, a middle-aged man [[26|rushed]] to Winston in a hurry and shouted, \"It's you! It's you! I'm sure you are certainly here. What a(n) [[27|honest]] boy!\"",
-          "zh": "大约半小时后，一位中年男子急匆匆地冲到温斯顿面前喊道：“是你！是你！我就知道你一定还在这里。多么诚实的孩子啊！”",
+          "en": "About half an hour later, a middle-aged man [[26|rushed]] to Winston in a hurry and shouted, \"It's you!",
+          "zh": "大约半小时后，一位中年男子急匆匆地冲到温斯顿面前喊道：“是你！",
           "words": [
             {
               "w": "in a hurry",
               "pos": "phr.",
               "zh": "匆忙地"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "It's you!",
+          "zh": "是你！",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "I'm sure you are certainly here.",
+          "zh": "我就知道你一定还在这里。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "What a(n) [[27|honest]] boy!\"",
+          "zh": "多么诚实的孩子啊！”",
+          "words": [
             {
               "w": "honest",
               "pos": "adj.",
@@ -1584,8 +1623,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"Thank you. Are you Mr. Miller? Did you lose [[28|anything]] yesterday?\" Winston asked politely.",
-          "zh": "“谢谢。您是米勒先生吗？您昨天丢了什么东西吗？”温斯顿礼貌地问道。",
+          "en": "\"Thank you.",
+          "zh": "“谢谢。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Are you Mr. Miller?",
+          "zh": "您是米勒先生吗？",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Did you lose [[28|anything]] yesterday?\" Winston asked politely.",
+          "zh": "您昨天丢了什么东西吗？”温斯顿礼貌地问道。",
           "words": [
             {
               "w": "politely",
@@ -1596,14 +1647,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "\"Yeah...Yeah! My lottery ticket! An expensive lottery ticket!\" answered the middle-aged man quickly. Winston [[29|returned]] it to the man at once.",
-          "zh": "“是的……是的！我的彩票！一张价值不菲的中奖彩票！”中年男子急切地回答。温斯顿立刻把彩票归还给了他。",
+          "en": "\"Yeah...Yeah!",
+          "zh": "“是的……是的！",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "My lottery ticket!",
+          "zh": "我的彩票！",
           "words": [
             {
               "w": "lottery ticket",
               "pos": "phr.",
               "zh": "彩票"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "An expensive lottery ticket!\" answered the middle-aged man quickly.",
+          "zh": "一张价值不菲的中奖彩票！”中年男子急切地回答。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Winston [[29|returned]] it to the man at once.",
+          "zh": "温斯顿立刻把彩票归还给了他。",
+          "words": [
             {
               "w": "at once",
               "pos": "phr.",
@@ -2165,8 +2235,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "I lost my old watch last Monday. It was a present from my father for my thirteenth birthday. I still don't know where or how I lost it.",
-          "zh": "上周一我弄丢了我的旧手表。那是爸爸在我十三岁生日时送给我的礼物。直到现在我仍然不知道是在哪里、怎么弄丢它的。",
+          "en": "I lost my old watch last Monday.",
+          "zh": "上周一我弄丢了我的旧手表。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "It was a present from my father for my thirteenth birthday.",
+          "zh": "那是爸爸在我十三岁生日时送给我的礼物。",
           "words": [
             {
               "w": "present",
@@ -2176,9 +2252,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "I still don't know where or how I lost it.",
+          "zh": "直到现在我仍然不知道是在哪里、怎么弄丢它的。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "I felt really sad when I couldn't find the watch. I stayed at school to look for it until very late.",
-          "zh": "找不到手表时，我难过极了。我在学校一直待到很晚，四处寻找它。",
+          "en": "I felt really sad when I couldn't find the watch.",
+          "zh": "找不到手表时，我难过极了。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I stayed at school to look for it until very late.",
+          "zh": "我在学校一直待到很晚，四处寻找它。",
           "words": [
             {
               "w": "look for",
@@ -2189,14 +2277,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "When I came home, no one was there. At nine o'clock, Mom called back and told me that Dad was hit by a car on his way to look for me. He was sent to the hospital.",
-          "zh": "回到家时，家里空无一人。九点钟，妈妈打来电话告诉我，爸爸在出门找我的路上被车撞了，已被送往医院。",
+          "en": "When I came home, no one was there.",
+          "zh": "回到家时，家里空无一人。",
           "words": [
             {
               "w": "on one's way to",
               "pos": "phr.",
               "zh": "在去……的路上"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "At nine o'clock, Mom called back and told me that Dad was hit by a car on his way to look for me. He was sent to the hospital.",
+          "zh": "九点钟，妈妈打来电话告诉我，爸爸在出门找我的路上被车撞了，已被送往医院。",
+          "words": [
             {
               "w": "be sent to",
               "pos": "phr.",
@@ -2206,8 +2301,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "I went to the hospital that night and told Dad I was sorry. I also told him I lost my watch, but he did not get angry.",
-          "zh": "那天晚上我赶去医院，向爸爸道了歉。我也告诉他我弄丢了手表，但他并没有生气。",
+          "en": "I went to the hospital that night and told Dad I was sorry.",
+          "zh": "那天晚上我赶去医院，向爸爸道了歉。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "I also told him I lost my watch, but he did not get angry.",
+          "zh": "我也告诉他我弄丢了手表，但他并没有生气。",
           "words": [
             {
               "w": "get angry",
@@ -2218,8 +2319,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Dad's left leg was badly hurt, and he stayed in the hospital for several days. He just came back home yesterday, and this morning I found the new watch.",
-          "zh": "爸爸的左腿伤得很重，在医院住了好几天。他昨天才刚刚出院回家，而今天早上我就看到了这块新手表。",
+          "en": "Dad's left leg was badly hurt, and he stayed in the hospital for several days.",
+          "zh": "爸爸的左腿伤得很重，在医院住了好几天。",
           "words": [
             {
               "w": "badly hurt",
@@ -2227,6 +2328,12 @@ window.JINAN_PAPERS.push({
               "zh": "受重伤"
             }
           ]
+        },
+        {
+          "para": 6,
+          "en": "He just came back home yesterday, and this morning I found the new watch.",
+          "zh": "他昨天才刚刚出院回家，而今天早上我就看到了这块新手表。",
+          "words": []
         },
         {
           "para": 7,
@@ -2495,14 +2602,27 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "People are always trying to live a healthy life. You might have read so much on this topic. The following ideas may sound strange but they can really help you.",
-          "zh": "人们一直在努力过上健康的生活。关于这个话题，你可能已经读过很多内容。下面这些建议听起来或许有些奇怪，但它们确实能帮到你。",
+          "en": "People are always trying to live a healthy life.",
+          "zh": "人们一直在努力过上健康的生活。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "You might have read so much on this topic.",
+          "zh": "关于这个话题，你可能已经读过很多内容。",
           "words": [
             {
               "w": "topic",
               "pos": "n.",
               "zh": "话题"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "The following ideas may sound strange but they can really help you.",
+          "zh": "下面这些建议听起来或许有些奇怪，但它们确实能帮到你。",
+          "words": [
             {
               "w": "strange",
               "pos": "adj.",
@@ -2512,14 +2632,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Exercise when you are tired.\nAfter a long and tiring day of study exercising might not sound like a good idea, but it should. In fact, physical activities can provide you with the missing energy. Research shows that exercising for just 30 minutes can make you feel good!",
-          "zh": "疲惫时去锻炼。\n经过漫长而疲惫的一天学习后，锻炼听起来似乎不是个好主意，但其实应当如此。事实上，体育活动能为你补充缺失的能量。研究表明，只需锻炼30分钟就能让你感觉焕然一新！",
+          "en": "Exercise when you are tired.",
+          "zh": "疲惫时去锻炼。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "After a long and tiring day of study exercising might not sound like a good idea, but it should.",
+          "zh": "经过漫长而疲惫的一天学习后，锻炼听起来似乎不是个好主意，但其实应当如此。",
           "words": [
             {
               "w": "tiring",
               "pos": "adj.",
               "zh": "令人疲惫的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "In fact, physical activities can provide you with the missing energy.",
+          "zh": "事实上，体育活动能为你补充缺失的能量。",
+          "words": [
             {
               "w": "physical activities",
               "pos": "phr.",
@@ -2533,9 +2666,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "Research shows that exercising for just 30 minutes can make you feel good!",
+          "zh": "研究表明，只需锻炼30分钟就能让你感觉焕然一新！",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "Write by hand to help the brain be active.\nAlthough writing something using a computer is faster, it is much better to remember the whole thing by writing it down by hand. When you read a handwritten text naturally it's easier for your brains to remember the information.",
-          "zh": "手写记录让大脑更活跃。\n尽管用电脑打字速度更快，但把内容亲手写下来能让你把整件事记得牢得多。当你阅读手写文本时，大脑自然也更容易记住其中的信息。",
+          "en": "Write by hand to help the brain be active.",
+          "zh": "手写记录让大脑更活跃。",
           "words": [
             {
               "w": "by hand",
@@ -2550,15 +2689,34 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "Although writing something using a computer is faster, it is much better to remember the whole thing by writing it down by hand.",
+          "zh": "尽管用电脑打字速度更快，但把内容亲手写下来能让你把整件事记得牢得多。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "When you read a handwritten text naturally it's easier for your brains to remember the information.",
+          "zh": "当你阅读手写文本时，大脑自然也更容易记住其中的信息。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "Spare more time for yourself.\nBy sparing the time for yourself and just being alone for a while, you can have a chance to think and get to know yourself better. And you won't behave impulsively (冲动地).",
-          "zh": "为自己留出更多时间。\n给自己留些时间，安静独处一会儿，你就能有机会思考并更深入地了解自己，也不会再冲动行事。",
+          "en": "Spare more time for yourself.",
+          "zh": "为自己留出更多时间。",
           "words": [
             {
               "w": "spare time",
               "pos": "phr.",
               "zh": "抽出时间"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "By sparing the time for yourself and just being alone for a while, you can have a chance to think and get to know yourself better. And you won't behave impulsively (冲动地).",
+          "zh": "给自己留些时间，安静独处一会儿，你就能有机会思考并更深入地了解自己，也不会再冲动行事。",
+          "words": [
             {
               "w": "impulsively",
               "pos": "adv.",
@@ -2568,8 +2726,26 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Drink hot drinks on a hot day.\nWhat cools more on a hot summer morning, cold water or hot water? The study shows that the hot water does make people feel cooler. When you are drinking something hot, the body will feel the change in temperature and increase the perspiration (流汗), which helps you cool down!",
-          "zh": "炎热的日子喝热饮。\n在炎热的夏晨，冷水还是热水更能解暑？研究表明，热水确实让人感觉更凉爽。当你喝热饮时，身体会感知到温度变化并增加排汗，从而帮助你降温！",
+          "en": "Drink hot drinks on a hot day.",
+          "zh": "炎热的日子喝热饮。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "What cools more on a hot summer morning, cold water or hot water?",
+          "zh": "在炎热的夏晨，冷水还是热水更能解暑？",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "The study shows that the hot water does make people feel cooler.",
+          "zh": "研究表明，热水确实让人感觉更凉爽。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "When you are drinking something hot, the body will feel the change in temperature and increase the perspiration (流汗), which helps you cool down!",
+          "zh": "当你喝热饮时，身体会感知到温度变化并增加排汗，从而帮助你降温！",
           "words": [
             {
               "w": "perspiration",
@@ -2842,14 +3018,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "As we all know, too much trash is a big problem for our environment. A woman in Indonesia's Java island has come up with a great idea — lending books to children in exchange for trash.",
-          "zh": "众所周知，过多的垃圾对我们的环境是一个大问题。印度尼西亚爪哇岛的一位女士想出了一个好主意——用借书给孩子们的方式换取垃圾。",
+          "en": "As we all know, too much <u>trash</u> is a big problem for our environment.",
+          "zh": "众所周知，过多的垃圾对我们的环境是一个大问题。",
           "words": [
             {
               "w": "trash",
               "pos": "n.",
               "zh": "垃圾；废物（= rubbish）"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "A woman in Indonesia's Java island has come up with a great idea — lending books to children in exchange for trash.",
+          "zh": "印度尼西亚爪哇岛的一位女士想出了一个好主意——用借书给孩子们的方式换取垃圾。",
+          "words": [
             {
               "w": "come up with",
               "pos": "phr.",
@@ -2864,19 +3047,39 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Raden Roro Hendarti, nearly 50 years old, is a librarian in Muntang village. She started a \"trash library\", hoping to make children read more as well as make them realize the importance of environmental protection. Each weekday, Raden puts all kinds of books on the back of her three-wheeler (三轮车) and rides to Muntang village. There, children line up to exchange plastic cups, bags and other trash for books from Raden's mobile library. After finishing the exchange, Raden carries back all the trash.",
-          "zh": "年近50岁的拉登·罗罗·亨达蒂（Raden Roro Hendarti）是蒙唐村的一名图书管理员。她创办了一座“垃圾图书馆”，希望既能让孩子们多读书，又能让他们意识到环境保护的重要性。每个工作日，拉登都会把各种各样的书装在她的三轮车后斗里，骑车前往蒙唐村。在那里，孩子们排起长队，用塑料杯、塑料袋和其他垃圾从拉登的移动图书馆换取书籍。完成交换后，拉登再把所有垃圾运回去。",
+          "en": "Raden Roro Hendarti, nearly 50 years old, is a librarian in Muntang village.",
+          "zh": "年近50岁的拉登·罗罗·亨达蒂（Raden Roro Hendarti）是蒙唐村的一名图书管理员。",
           "words": [
             {
               "w": "librarian",
               "pos": "n.",
               "zh": "图书管理员"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "She started a \"trash library\", hoping to make children read more as well as make them realize the importance of environmental protection.",
+          "zh": "她创办了一座“垃圾图书馆”，希望既能让孩子们多读书，又能让他们意识到环境保护的重要性。",
+          "words": [
             {
               "w": "environmental protection",
               "pos": "phr.",
               "zh": "环境保护"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Each weekday, Raden puts all kinds of books on the back of her three-wheeler (三轮车) and rides to Muntang village.",
+          "zh": "每个工作日，拉登都会把各种各样的书装在她的三轮车后斗里，骑车前往蒙唐村。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "There, children line up to exchange plastic cups, bags and other trash for books from Raden's mobile library.",
+          "zh": "在那里，孩子们排起长队，用塑料杯、塑料袋和其他垃圾从拉登的移动图书馆换取书籍。",
+          "words": [
             {
               "w": "line up",
               "pos": "phr.",
@@ -2890,15 +3093,46 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "After finishing the exchange, Raden carries back all the trash.",
+          "zh": "完成交换后，拉登再把所有垃圾运回去。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "In the library where Raden works, there are thousands of books. Every time she shows up, children run to her \"trash library\". They all carry trash bags, and Raden's three-wheeler quickly fills with trash as the books fly out. Raden collects about 100kg of trash each week. It is then sorted out (分类) and sent for recycling or sale. She is happy that children spend less time on online games because of the books.",
-          "zh": "在拉登工作的图书馆里，有数千册藏书。每次她一出现，孩子们就会奔向她的“垃圾图书馆”。他们都拎着垃圾袋，随着书籍一册册借出，拉登的三轮车很快便装满了垃圾。拉登每周大约能收集100公斤垃圾。这些垃圾随后会被分类，送去回收或出售。看到孩子们因为读书而减少了玩网游的时间，她感到非常开心。",
+          "en": "In the library where Raden works, there are thousands of books.",
+          "zh": "在拉登工作的图书馆里，有数千册藏书。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Every time she shows up, children run to her \"trash library\".",
+          "zh": "每次她一出现，孩子们就会奔向她的“垃圾图书馆”。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "They all carry trash bags, and Raden's three-wheeler quickly fills with trash as the books fly out.",
+          "zh": "他们都拎着垃圾袋，随着书籍一册册借出，拉登的三轮车很快便装满了垃圾。",
           "words": [
             {
               "w": "fill with",
               "pos": "phr.",
               "zh": "装满"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Raden collects about 100kg of trash each week.",
+          "zh": "拉登每周大约能收集100公斤垃圾。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "It is then sorted out (分类) and sent for recycling or sale.",
+          "zh": "这些垃圾随后会被分类，送去回收或出售。",
+          "words": [
             {
               "w": "sort out",
               "pos": "phr.",
@@ -2912,15 +3146,28 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "She is happy that children spend less time on online games because of the books.",
+          "zh": "看到孩子们因为读书而减少了玩网游的时间，她感到非常开心。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "Raden plans to take the mobile library service to neighboring areas as well. She says, \"We all should take care of our trash in order to fight climate (气候) change and save the earth.\"",
-          "zh": "拉登还计划把这项移动图书馆服务推广到周边地区。她说：“为了应对气候变化、拯救地球，我们每个人都应该妥善处理自己的垃圾。”",
+          "en": "Raden plans to take the mobile library service to neighboring areas as well.",
+          "zh": "拉登还计划把这项移动图书馆服务推广到周边地区。",
           "words": [
             {
               "w": "neighboring",
               "pos": "adj.",
               "zh": "邻近的；周边的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "She says, \"We all should take care of our trash in order to fight climate (气候) change and save the earth.\"",
+          "zh": "她说：“为了应对气候变化、拯救地球，我们每个人都应该妥善处理自己的垃圾。”",
+          "words": [
             {
               "w": "climate change",
               "pos": "phr.",
@@ -3188,8 +3435,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Qian Xuesen was born in Shanghai on December 11th, 1911. He is known as \"the father of China's space program\" and \"the king of the rocket\".",
-          "zh": "钱学森于1911年12月11日出生于上海。他被誉为“中国航天之父”和“火箭之王”。",
+          "en": "Qian Xuesen was born in Shanghai on December 11th, 1911.",
+          "zh": "钱学森于1911年12月11日出生于上海。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "He is known as \"the father of China's space program\" and \"the king of the rocket\".",
+          "zh": "他被誉为“中国航天之父”和“火箭之王”。",
           "words": [
             {
               "w": "be known as",
@@ -3205,14 +3458,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "When he was 24 years old, Qian went to America for further study. After graduation, he worked in America for a few years, where his working conditions were better. In the early 1950s, he heard New China had been founded (成立)and decided not to stay in America any longer. He succeeded in coming back to his motherland in 1955 though the American government tried to stop him.",
-          "zh": "24岁时，钱学森赴美深造。毕业后，他在美国工作了几年，那里的工作条件更为优越。20世纪50年代初，得知新中国已经成立，他毅然决定不再留在美国。尽管美国政府百般阻挠，他仍于1955年成功回到了祖国。",
+          "en": "When he was 24 years old, Qian went to America for further study.",
+          "zh": "24岁时，钱学森赴美深造。",
           "words": [
             {
               "w": "further study",
               "pos": "phr.",
               "zh": "深造；进一步学习"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "After graduation, he worked in America for a few years, where his working conditions were better.",
+          "zh": "毕业后，他在美国工作了几年，那里的工作条件更为优越。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "In the early 1950s, he heard New China had been founded (成立)and decided not to stay in America any longer.",
+          "zh": "20世纪50年代初，得知新中国已经成立，他毅然决定不再留在美国。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "He succeeded in coming back to his motherland in 1955 though the American government tried to stop him.",
+          "zh": "尽管美国政府百般阻挠，他仍于1955年成功回到了祖国。",
+          "words": [
             {
               "w": "motherland",
               "pos": "n.",
@@ -3227,14 +3499,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "In 1956, Qian Xuesen suggested setting up a special organization, which later became the leading organization for China's rocket and air travel programs. In June 1964, China successfully created its first medium rocket. Qian also played an important role in developing China's first man-made satellite (卫星). On April 24, 1970, \"Dongfanghong-1\" was successfully sent into the air.",
-          "zh": "1956年，钱学森建议成立一个专门机构，该机构后来成为中国火箭与航天事业的领军机构。1964年6月，中国成功研制出第一枚中程火箭。钱学森还在研制中国第一颗人造卫星的过程中发挥了重要作用。1970年4月24日，“东方红一号”卫星成功发射升空。",
+          "en": "In 1956, Qian Xuesen suggested setting up a special organization, which later became the leading organization for China's rocket and air travel programs.",
+          "zh": "1956年，钱学森建议成立一个专门机构，该机构后来成为中国火箭与航天事业的领军机构。",
           "words": [
             {
               "w": "set up",
               "pos": "phr.",
               "zh": "建立；成立"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "In June 1964, China successfully created its first medium rocket.",
+          "zh": "1964年6月，中国成功研制出第一枚中程火箭。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Qian also played an important role in developing China's first man-made satellite (卫星).",
+          "zh": "钱学森还在研制中国第一颗人造卫星的过程中发挥了重要作用。",
+          "words": [
             {
               "w": "man-made satellite",
               "pos": "phr.",
@@ -3243,15 +3528,28 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "On April 24, 1970, \"Dongfanghong-1\" was successfully sent into the air.",
+          "zh": "1970年4月24日，“东方红一号”卫星成功发射升空。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "In 1964, a young man wrote Qian Xuesen a letter and pointed out a mistake in his published article. Qian immediately answered the letter and encouraged the young man to write an article about the mistake.",
-          "zh": "1964年，一位年轻人给钱学森写信，指出他已发表文章中的一处错误。钱学森立刻回信，并鼓励这位年轻人就这处错误撰写一篇文章。",
+          "en": "In 1964, a young man wrote Qian Xuesen a letter and pointed out a mistake in his published article.",
+          "zh": "1964年，一位年轻人给钱学森写信，指出他已发表文章中的一处错误。",
           "words": [
             {
               "w": "point out",
               "pos": "phr.",
               "zh": "指出"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Qian immediately answered the letter and encouraged the young man to write an article about the mistake.",
+          "zh": "钱学森立刻回信，并鼓励这位年轻人就这处错误撰写一篇文章。",
+          "words": [
             {
               "w": "encourage sb. to do",
               "pos": "phr.",
@@ -3261,19 +3559,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Zhu Yilin, who was said to be the last student of Qian Xuesen, once said, \"I learned a lot of professional knowledge as well as the spirit and attitude that a scientist should have from Mr. Qian, especially his deep love for the motherland. Without that, he couldn't have helped to develop science and technology when New China was badly in need of scientists for its development. Without that, he would not have made the great contribution (贡献)to rocket industry in the late 1950s and early 1960s when conditions in China were too hard.\"",
-          "zh": "据称是钱学森最后一位学生的朱毅麟曾说：“我从钱先生身上学到了许多专业知识，更学到了科学家应有的精神与态度，尤其是他对祖国深沉的热爱。没有这份热爱，当新中国的发展急需科学家时，他就不可能投身科技建设；没有这份热爱，在20世纪50年代末和60年代初中国条件极其艰苦之时，他也不可能为火箭工业作出如此巨大的贡献。”",
+          "en": "Zhu Yilin, who was said to be the last student of Qian Xuesen, once said, \"I learned a lot of professional knowledge as well as the spirit and attitude that a scientist should have from Mr. Qian, especially his deep love for the motherland.",
+          "zh": "据说是钱学森最后一位学生的朱毅麟曾说：“我从钱先生那里学到了许多专业知识，也学到了科学家应有的精神和态度，尤其是他对祖国深深的热爱。",
           "words": [
             {
               "w": "professional",
               "pos": "adj.",
               "zh": "专业的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Without that, he couldn't have helped to develop science and technology when New China was badly in need of scientists for its development.",
+          "zh": "没有这份热爱，在新中国的发展急需科学家的时候，他就不可能帮助发展科学技术。",
+          "words": [
             {
               "w": "be badly in need of",
               "pos": "phr.",
               "zh": "急需……"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Without that, he would not have made the great contribution (贡献)to rocket industry in the late 1950s and early 1960s when conditions in China were too hard.\"",
+          "zh": "没有这份热爱，在 20 世纪 50 年代末 60 年代初中国条件极其艰苦的时候，他就不会为火箭工业作出那样巨大的贡献。”",
+          "words": [
             {
               "w": "contribution",
               "pos": "n.",
@@ -3566,14 +3878,27 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "In a countryside hotel, a guest was enjoying the beautiful music from upstairs. \"Who [[61|is playing]] the piano? It sounds so wonderful.\" The guest said with amazement.",
-          "zh": "在一家乡村旅馆里，一位客人正陶醉地欣赏着楼上传来的美妙琴声。“谁正在弹钢琴？听起来太美妙了。”客人惊叹道。",
+          "en": "In a countryside hotel, a guest was enjoying the beautiful music from upstairs.",
+          "zh": "在一家乡村旅馆里，一位客人正陶醉地欣赏着楼上传来的美妙琴声。",
           "words": [
             {
               "w": "countryside",
               "pos": "n.",
               "zh": "乡村"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "\"Who [[61|is playing]] the piano?",
+          "zh": "“谁正在弹钢琴？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "It sounds so wonderful.\" The guest said with amazement.",
+          "zh": "听起来太美妙了。”客人惊叹道。",
+          "words": [
             {
               "w": "with amazement",
               "pos": "phr.",
@@ -3583,8 +3908,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Suddenly, a drop of water fell [[62|on]] his face. The guest looked up and another drop of water fell again.",
-          "zh": "突然，一滴水落在了他的脸上。客人抬头一看，又有一滴水落了下来。",
+          "en": "Suddenly, a drop of water fell [[62|on]] his face.",
+          "zh": "突然，一滴水落在了他的脸上。",
           "words": [
             {
               "w": "a drop of water",
@@ -3599,9 +3924,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "The guest looked up and another drop of water fell again.",
+          "zh": "客人抬头一看，又有一滴水落了下来。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "\"Hey! Who lives upstairs?\" The guest shouted [[63|angrily]] to the owner of the hotel.",
-          "zh": "“嘿！楼上住着谁？”客人怒气冲冲地朝旅馆老板喊道。",
+          "en": "\"Hey!",
+          "zh": "“嘿！",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Who lives upstairs?\" The guest shouted [[63|angrily]] to the owner of the hotel.",
+          "zh": "楼上住着谁？”客人怒气冲冲地朝旅馆老板喊道。",
           "words": [
             {
               "w": "shout angrily",
@@ -3612,14 +3949,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"Upstairs lives a great [[64|pianist]].\" answered the owner. \"Oh! A pianist!\" As soon as the guest heard it, his anger disappeared.",
-          "zh": "“楼上住着一位伟大的钢琴家。”老板答道。“哦！一位钢琴家！”客人一听这话，怒气顿时消散了。",
+          "en": "\"Upstairs lives a great [[64|pianist]].\" answered the owner.",
+          "zh": "“楼上住着一位伟大的钢琴家。”老板答道。",
           "words": [
             {
               "w": "pianist",
               "pos": "n.",
               "zh": "钢琴家"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "\"Oh!",
+          "zh": "“哦！",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "A pianist!\"",
+          "zh": "一位钢琴家！”",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "As soon as the guest heard it, his anger disappeared.",
+          "zh": "客人一听这话，怒气顿时消散了。",
+          "words": [
             {
               "w": "disappear",
               "pos": "v.",
@@ -3629,8 +3985,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"Should I [[65|remind]] him not to pour the water on the floor?\" said the owner. \"No, no! I [[66|can go]] and see myself.\" said the guest.",
-          "zh": "“我应该提醒他不要把水倒在地板上吗？”老板问道。“不，不用！我可以自己上去看看。”客人说。",
+          "en": "\"Should I [[65|remind]] him not to pour the water on the floor?\" said the owner.",
+          "zh": "“我应该提醒他不要把水倒在地板上吗？”老板问道。",
           "words": [
             {
               "w": "remind sb. not to do",
@@ -3640,9 +3996,27 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 5,
+          "en": "\"No, no!",
+          "zh": "“不，不用！",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "I [[66|can go]] and see myself.\" said the guest.",
+          "zh": "我可以自己上去看看。”客人说。",
+          "words": []
+        },
+        {
           "para": 6,
-          "en": "The guest walked upstairs quietly. Through the window, he saw the pianist losing [[67|himself]] in playing the piano and there was a basin (盆) of water beside him.",
-          "zh": "客人轻手轻脚地走上楼。透过窗户，他看到那位钢琴家正全神贯注地沉浸在弹奏钢琴之中，身旁放着一盆水。",
+          "en": "The guest walked upstairs quietly.",
+          "zh": "客人轻手轻脚地走上楼。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Through the window, he saw the pianist losing [[67|himself]] in playing the piano and there was a basin (盆) of water beside him.",
+          "zh": "透过窗户，他看到那位钢琴家正全神贯注地沉浸在弹奏钢琴之中，身旁放着一盆水。",
           "words": [
             {
               "w": "lose oneself in",
@@ -3658,8 +4032,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "The pianist had played the piano for hours. Even [[68|though]] his fingers went red and hot, he didn't stop. Instead, he cooled his fingers in the water and continued [[69|to practice]]. Because he was too rushed to notice [[70|anything]] else, the water splashed (泼洒) all over the floor.",
-          "zh": "这位钢琴家已经连续弹了几个小时。尽管他的手指变得又红又烫，他也没有停下来。相反，他把手指浸入水中降温，然后继续练习。因为他太过投入匆忙，没有留意到其他任何事情，水才泼洒得满地都是。",
+          "en": "The pianist had played the piano for hours.",
+          "zh": "这位钢琴家已经连续弹了几个小时。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "Even [[68|though]] his fingers went red and hot, he didn't stop.",
+          "zh": "尽管他的手指变得又红又烫，他也没有停下来。",
           "words": [
             {
               "w": "even though",
@@ -3670,7 +4050,20 @@ window.JINAN_PAPERS.push({
               "w": "too ... to ...",
               "pos": "phr.",
               "zh": "太……而不能……"
-            },
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "Instead, he cooled his fingers in the water and continued [[69|to practice]].",
+          "zh": "相反，他把手指浸入水中降温，然后继续练习。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "Because he was too rushed to notice [[70|anything]] else, the water splashed (泼洒) all over the floor.",
+          "zh": "因为他太过投入匆忙，没有留意到其他任何事情，水才泼洒得满地都是。",
+          "words": [
             {
               "w": "splash",
               "pos": "v.",
@@ -4001,14 +4394,45 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Do you often do housework? [[71|Most of us may answer, \"No, never.\"]] Most of us think cleaning the room or cooking is boring. However, the fact is that someone has to do it. Who? Our parents spend most of the time doing housework.",
-          "zh": "你经常做家务吗？我们大多数人可能会回答：“不，从来不做。”我们大多数人都觉得打扫房间或做饭很无聊。然而，事实是总得有人去做。谁来做呢？我们的父母花了大部分时间做家务。",
+          "en": "Do you often do housework?",
+          "zh": "你经常做家务吗？",
           "words": [
             {
               "w": "housework",
               "pos": "n.",
               "zh": "家务劳动"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "[[71|Most of us may answer, \"No, never.\"]]",
+          "zh": "我们大多数人可能会回答：“不，从来不做。”",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Most of us think cleaning the room or cooking is boring.",
+          "zh": "我们大多数人都觉得打扫房间或做饭很无聊。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "However, the fact is that someone has to do it.",
+          "zh": "然而，事实是总得有人去做。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Who?",
+          "zh": "谁来做呢？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Our parents spend most of the time doing housework.",
+          "zh": "我们的父母花了大部分时间做家务。",
+          "words": [
             {
               "w": "spend time doing",
               "pos": "phr.",
@@ -4018,8 +4442,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "[[72|Doing housework is really boring.]] However, if we all do some housework, it will seem less annoying (恼人的).",
-          "zh": "做家务真的很无聊。不过，如果我们每个人都分担一些家务，它看起来就不会那么让人心烦了。",
+          "en": "[[72|Doing housework is really boring.]]",
+          "zh": "做家务真的很无聊。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "However, if we all do some housework, it will seem less annoying (恼人的).",
+          "zh": "不过，如果我们每个人都分担一些家务，它看起来就不会那么让人心烦了。",
           "words": [
             {
               "w": "annoying",
@@ -4030,8 +4460,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Why should your mother have to wash your dirty dishes? Part of growing up is being able to take care of yourself.",
-          "zh": "为什么非得让妈妈洗你用脏的盘子呢？成长的一部分就是能够照顾好自己。",
+          "en": "Why should your mother have to wash your dirty dishes?",
+          "zh": "为什么非得让妈妈洗你用脏的盘子呢？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Part of growing up is being able to take care of yourself.",
+          "zh": "成长的一部分就是能够照顾好自己。",
           "words": [
             {
               "w": "take care of",
@@ -4042,14 +4478,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Some of us may think that we are so busy that we can't do housework. But most parents work all day and are then expected to keep a clean house! [[73|Why not share housework with your family?]] It seems much better to have three or more people together keep the house clean.",
-          "zh": "我们中有些人可能觉得自己太忙了，没时间做家务。但大多数父母工作一整天，下班后还得保持家里整洁！为什么不和家人一起分担家务呢？三个人或更多人齐心协力保持屋子干净，似乎要好得多。",
+          "en": "Some of us may think that we are so busy that we can't do housework.",
+          "zh": "我们中有些人可能觉得自己太忙了，没时间做家务。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "But most parents work all day and are then expected to keep a clean house!",
+          "zh": "但大多数父母工作一整天，下班后还得保持家里整洁！",
           "words": [
             {
               "w": "be expected to",
               "pos": "phr.",
               "zh": "被期望做……"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "[[73|Why not share housework with your family?]]",
+          "zh": "为什么不和家人一起分担家务呢？",
+          "words": [
             {
               "w": "share ... with ...",
               "pos": "phr.",
@@ -4058,15 +4507,40 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 4,
+          "en": "It seems much better to have three or more people together keep the house clean.",
+          "zh": "三个人或更多人齐心协力保持屋子干净，似乎要好得多。",
+          "words": []
+        },
+        {
           "para": 5,
-          "en": "Cooking is one part of housework. It can be very fun if you are creative. [[74|Learning how to cook a meal is a great skill.]] If you learn how to cook your favorite food, you will show others that you have a very special talent.",
-          "zh": "做饭是家务的一部分。如果你有创意，做饭可以非常有趣。学会做饭是一项很棒的技能。如果你学会了做自己最喜欢的食物，你就能向别人展示你拥有一项非常特别的才能。",
+          "en": "Cooking is one part of housework.",
+          "zh": "做饭是家务的一部分。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "It can be very fun if you are creative.",
+          "zh": "如果你有创意，做饭可以非常有趣。",
           "words": [
             {
               "w": "creative",
               "pos": "adj.",
               "zh": "有创造力的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "[[74|Learning how to cook a meal is a great skill.]]",
+          "zh": "学会做饭是一项很棒的技能。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "If you learn how to cook your favorite food, you will show others that you have a very special talent.",
+          "zh": "如果你学会了做自己最喜欢的食物，你就能向别人展示你拥有一项非常特别的才能。",
+          "words": [
             {
               "w": "talent",
               "pos": "n.",
@@ -4076,14 +4550,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Don't be afraid to help around the house, your parents will greatly like it. The next time you see something that needs doing at home, do it yourself and show that you can do anything! [[75|Anyway, doing housework is not so difficult.]] You can do it easily and it also helps you to understand the idea of fairness.",
-          "zh": "别害怕帮忙料理家务，你的父母会非常高兴的。下次看到家里有需要做的活儿，自己动手去做，证明你什么都能做到！不管怎样，做家务并没有那么难。你可以轻松做到，而且它还能帮助你理解公平的含义。",
+          "en": "Don't be afraid to help around the house, your parents will greatly like it.",
+          "zh": "别害怕帮忙料理家务，你的父母会非常高兴的。",
           "words": [
             {
               "w": "help around the house",
               "pos": "phr.",
               "zh": "帮忙做家务"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "The next time you see something that needs doing at home, do it yourself and show that you can do anything!",
+          "zh": "下次看到家里有需要做的活儿，自己动手去做，证明你什么都能做到！",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "[[75|Anyway, doing housework is not so difficult.]]",
+          "zh": "不管怎样，做家务并没有那么难。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "You can do it easily and it also helps you to understand the idea of fairness.",
+          "zh": "你可以轻松做到，而且它还能帮助你理解公平的含义。",
+          "words": [
             {
               "w": "fairness",
               "pos": "n.",

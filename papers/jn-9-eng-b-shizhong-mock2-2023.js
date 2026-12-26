@@ -861,7 +861,7 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "As the show ended, the main performer from New York City Ballet (NYCB), the company's first Chinese principal dancer (首席舞者) in 74 years, Chun Wai Chan once again impressed (给……留下深刻印象) all the people with his wonderful ____21____ in George Balanchine's *The Nutcracker* (《胡桃夹子》).",
+          "en": "As the show ended, the main performer from New York City Ballet (NYCB), the company's first Chinese principal dancer (首席舞者) in 74 years, Chun Wai Chan once again impressed (给……留下深刻印象) all the people with his wonderful [[21|performance]] in George Balanchine's The Nutcracker (《胡桃夹子》).",
           "zh": "演出落幕时，纽约城市芭蕾舞团的主要演员、该团 74 年来首位华裔首席舞者陈镇威，以在乔治·巴兰钦《胡桃夹子》中的精彩表演再次给所有人留下了深刻印象。",
           "words": [
             {
@@ -878,7 +878,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Chan has been ____22____ in dance since childhood.",
+          "en": "Chan has been [[22|interested]] in dance since childhood.",
           "zh": "陈镇威从小就对舞蹈很感兴趣。",
           "words": [
             {
@@ -890,7 +890,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "____23____ his parents preferred him to be a doctor or a lawyer in the future.",
+          "en": "[[23|But]] his parents preferred him to be a doctor or a lawyer in the future.",
           "zh": "但他的父母更希望他将来成为一名医生或律师。",
           "words": [
             {
@@ -902,7 +902,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The boy then wrote a seven-page letter to his parents to ____24____ his decision to study dance.",
+          "en": "The boy then wrote a seven-page letter to his parents to [[24|describe]] his decision to study dance.",
           "zh": "男孩随后给父母写了一封七页长的信，阐述自己学习舞蹈的决定。",
           "words": [
             {
@@ -914,7 +914,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "____25____ the letter, Chan got the support of his family. And he started to follow his dream.",
+          "en": "[[25|Thanks to]] the letter, Chan got the support of his family. And he started to follow his dream.",
           "zh": "多亏了这封信，陈镇威得到了家人的支持，并开始追逐梦想。",
           "words": [
             {
@@ -943,7 +943,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Two years later, Chan ____26____ Houston Ballet and became a principal dancer in 2017.",
+          "en": "Two years later, Chan [[26|joined]] Houston Ballet and became a principal dancer in 2017.",
           "zh": "两年后，陈镇威加入休斯敦芭蕾舞团，并于 2017 年成为首席舞者。",
           "words": [
             {
@@ -955,7 +955,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "He always wanted to challenge ____27____ and learn as much as possible.",
+          "en": "He always wanted to challenge [[27|himself]] and learn as much as possible.",
           "zh": "他一直想要挑战自我，尽可能多地学习。",
           "words": [
             {
@@ -967,7 +967,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "So he decided to get out of the ____28____ conditions and was then offered a position at the NYCB in the fall of 2020.",
+          "en": "So he decided to get out of the [[28|comfortable]] conditions and was then offered a position at the NYCB in the fall of 2020.",
           "zh": "于是他决定走出舒适的环境，并在 2020 年秋天获得了纽约城市芭蕾舞团的职位。",
           "words": [
             {
@@ -996,7 +996,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "____29____ he stayed in China, Chan taught ballet to rural (农村的) children.",
+          "en": "[[29|When]] he stayed in China, Chan taught ballet to rural (农村的) children.",
           "zh": "在中国停留期间，陈镇威教农村孩子们跳芭蕾舞。",
           "words": [
             {
@@ -1008,7 +1008,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Those ____30____, who had no idea of what ballet was at first, fell in love with this art after staying with him.",
+          "en": "Those [[30|kids]], who had no idea of what ballet was at first, fell in love with this art after staying with him.",
           "zh": "那些起初完全不知道芭蕾是什么的孩子，在和他相处后爱上了这门艺术。",
           "words": [
             {
@@ -1025,7 +1025,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "To popularize ballet, he often ____31____ ballet teaching videos on social media.",
+          "en": "To popularize ballet, he often [[31|shared]] ballet teaching videos on social media.",
           "zh": "为了普及芭蕾舞，他经常在社交媒体上分享芭蕾教学视频。",
           "words": [
             {
@@ -1042,7 +1042,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "This provides ballet lovers ____32____ a free chance to learn.",
+          "en": "This provides ballet lovers [[32|with]] a free chance to learn.",
           "zh": "这为芭蕾爱好者提供了一个免费学习的机会。",
           "words": [
             {
@@ -1054,7 +1054,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "What's more, he is also trying hard to make the Chinese culture well-known on the ____33____ ballet stage.",
+          "en": "What's more, he is also trying hard to make the Chinese culture well-known on the [[33|Western]] ballet stage.",
           "zh": "此外，他也在努力让中国文化在西方芭蕾舞舞台上广为人知。",
           "words": [
             {
@@ -1066,7 +1066,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Chan said, \"Success depends on many parts like great physical conditions, good teachers, strong support from family and unstoppable ____34____.\"",
+          "en": "Chan said, \"Success depends on many parts like great physical conditions, good teachers, strong support from family and unstoppable [[34|practice]].\"",
           "zh": "陈镇威说：“成功取决于很多方面，比如良好的身体条件、优秀的老师、家庭的强大支持和永不停止的练习。”",
           "words": [
             {
@@ -1083,7 +1083,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Chan returned to New York the year before last, and ____35____ became the principal dancer with the NYCB in May, 2022.",
+          "en": "Chan returned to New York the year before last, and [[35|finally]] became the principal dancer with the NYCB in May, 2022.",
           "zh": "前年陈镇威回到纽约，并最终于 2022 年 5 月成为纽约城市芭蕾舞团的首席舞者。",
           "words": [
             {
@@ -2004,14 +2004,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Are you good with children? We need two people to volunteer your time at Sunny Children's Hospital. You need to be good with children. Your job is to play fun games with children.",
-          "zh": "你擅长和孩子相处吗？我们需要两名人员到阳光儿童医院做志愿服务。你需要善于和孩子相处，职责是陪孩子们玩有趣的游戏。",
+          "en": "Are you good with children?",
+          "zh": "你擅长和孩子相处吗？",
           "words": [
             {
               "w": "be good with",
               "pos": "phr.",
               "zh": "善于与……相处"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "We need two people to volunteer your time at Sunny Children's Hospital.",
+          "zh": "我们需要两名人员到阳光儿童医院做志愿服务。",
+          "words": [
             {
               "w": "volunteer",
               "pos": "v.",
@@ -2021,8 +2028,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "It takes you only an hour at a time, three times a week. Come and join us! Tel: 605-968-5957; Email: Sunnyhospital@yahoo.com",
-          "zh": "每次只需一小时，每周三次。快来加入我们吧！电话：605-968-5957；邮箱：Sunnyhospital@yahoo.com",
+          "en": "You need to be good with children. Your job is to play fun games with children.",
+          "zh": "你需要善于和孩子相处，职责是陪孩子们玩有趣的游戏。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "It takes you only an hour at a time, three times a week.",
+          "zh": "每次只需一小时，每周三次。",
           "words": [
             {
               "w": "at a time",
@@ -2032,15 +2045,34 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "Come and join us!",
+          "zh": "快来加入我们吧！",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Tel: 605-968-5957 · Email: Sunnyhospital@yahoo.com",
+          "zh": "电话：605-968-5957；邮箱：Sunnyhospital@yahoo.com",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "Are you interested in repairing? We have set up a group, Home Love, to help older people who need to fix up their homes.",
-          "zh": "你对修理感兴趣吗？我们成立了“爱之家”公益小组，帮助需要修缮房屋的老年人。",
+          "en": "Are you interested in repairing?",
+          "zh": "你对修理感兴趣吗？",
           "words": [
             {
               "w": "repair",
               "pos": "v.",
               "zh": "修理"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "We have set up a group, Home Love, to help older people who need to fix up their homes.",
+          "zh": "我们成立了“爱之家”公益小组，帮助需要修缮房屋的老年人。",
+          "words": [
             {
               "w": "fix up",
               "pos": "phr.",
@@ -2050,8 +2082,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "If you have skills in repairing and you'd like to help the old, join us and spend eight hours a month. Tel: 602-752-3425; Email: HomeLove@hotmail.com",
-          "zh": "如果你有维修技能并乐意帮助老人，加入我们，每月投入八小时即可。电话：602-752-3425；邮箱：HomeLove@hotmail.com",
+          "en": "If you have skills in repairing and you'd like to help the old, join us and spend eight hours a month.",
+          "zh": "如果你有维修技能并乐意帮助老人，加入我们，每月投入八小时即可。",
           "words": [
             {
               "w": "skill",
@@ -2061,9 +2093,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "Tel: 602-752-3425 · Email: HomeLove@hotmail.com",
+          "zh": "电话：602-752-3425；邮箱：HomeLove@hotmail.com",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "Clean beaches: We need people who are strong and can help clean up Blue Water Beach. We don't want to put off this job till summer. We need help to collect and carry rubbish.",
-          "zh": "清理海滩：我们需要体格强壮、能帮忙清理蓝水海滩的人员。我们不想把这项工作推迟到夏天，需要大家帮忙收集和搬运垃圾。",
+          "en": "Clean beaches · We need people who are strong and can help clean up Blue Water Beach.",
+          "zh": "清理海滩：我们需要体格强壮、能帮忙清理蓝水海滩的人员。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "We don't want to put off this job till summer. We need help to collect and carry rubbish.",
+          "zh": "我们不想把这项工作推迟到夏天，需要大家帮忙收集和搬运垃圾。",
           "words": [
             {
               "w": "put off",
@@ -2079,14 +2123,26 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "If you are free for two hours this weekend, come and join us! Tel: 601-200-4365; Email: BlueBeach@yahoo.com",
-          "zh": "如果你本周末有两小时空闲，快来加入我们！电话：601-200-4365；邮箱：BlueBeach@yahoo.com",
+          "en": "If you are free for two hours this weekend, come and join us!",
+          "zh": "如果你本周末有两小时空闲，快来加入我们！",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Tel: 601-200-4365 · Email: BlueBeach@yahoo.com",
+          "zh": "电话：601-200-4365；邮箱：BlueBeach@yahoo.com",
           "words": []
         },
         {
           "para": 4,
-          "en": "Teach English: We need five volunteers to work as English teachers in S.O.S. Children's Village this winter holiday. You need to be good at English, and open-minded with a loving heart.",
-          "zh": "教授英语：今年寒假我们需要五名志愿者在 SOS 儿童村担任英语老师。你需要擅长英语，思想开明且有爱心。",
+          "en": "Teach English · We need five volunteers to work as English teachers in S.O.S. Children's Village this winter holiday.",
+          "zh": "教授英语：今年寒假我们需要五名志愿者在 SOS 儿童村担任英语老师。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "You need to be good at English, and open-minded with a loving heart.",
+          "zh": "你需要擅长英语，思想开明且有爱心。",
           "words": [
             {
               "w": "open-minded",
@@ -2097,8 +2153,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "If you have one week's spare time this winter holiday, join us! Tel: 604-368-2754; Email: Volneeded@hotmail.com",
-          "zh": "如果你这个寒假有一周的空闲时间，加入我们吧！电话：604-368-2754；邮箱：Volneeded@hotmail.com",
+          "en": "If you have one week's spare time this winter holiday, join us!",
+          "zh": "如果你这个寒假有一周的空闲时间，加入我们吧！",
           "words": [
             {
               "w": "spare",
@@ -2106,6 +2162,12 @@ window.JINAN_PAPERS.push({
               "zh": "空闲的；多余的"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "Tel: 604-368-2754 · Email: Volneeded@hotmail.com",
+          "zh": "电话：604-368-2754；邮箱：Volneeded@hotmail.com",
+          "words": []
         }
       ],
       "questions": [
@@ -2774,8 +2836,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "The flight was supposed to take three months. But bad weather and visa delays (签证延误) kept her grounded and made the trip last longer by about two months. Rutherford landed her small plane back in western Belgium on Thursday.",
-          "zh": "此次飞行原定耗时三个月，但恶劣天气和签证延误使她停飞，导致旅程延长了约两个月。周四，卢瑟福驾驶小型飞机返回并降落在比利时西部。",
+          "en": "The flight was supposed to take three months. But bad weather and visa delays (签证延误) kept her grounded and made the trip last longer by about two months.",
+          "zh": "此次飞行原定耗时三个月，但恶劣天气和签证延误使她停飞，导致旅程延长了约两个月。",
           "words": [
             {
               "w": "be supposed to",
@@ -2788,6 +2850,12 @@ window.JINAN_PAPERS.push({
               "zh": "停飞的"
             }
           ]
+        },
+        {
+          "para": 1,
+          "en": "Rutherford landed her small plane back in western Belgium on Thursday.",
+          "zh": "周四，卢瑟福驾驶小型飞机返回并降落在比利时西部。",
+          "words": []
         },
         {
           "para": 2,
@@ -2803,8 +2871,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Rutherford could not leave Alaska (阿拉斯加州) for a month because of weather and visa delays. A winter storm forced another long stop in the Russian Far East before she traveled to Korea, Indonesia, India, the Middle East, and back to Europe.",
-          "zh": "由于天气和签证延误，卢瑟福在阿拉斯加州滞留了一个月。一场冬季风暴又迫使她在俄罗斯远东地区长时间停留，之后她飞往韩国、印度尼西亚、印度、中东并返回欧洲。",
+          "en": "Rutherford could not leave Alaska (阿拉斯加州) for a month because of weather and visa delays.",
+          "zh": "由于天气和签证延误，卢瑟福在阿拉斯加州滞留了一个月。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "A winter storm forced another long stop in the Russian Far East before she traveled to Korea, Indonesia, India, the Middle East, and back to Europe.",
+          "zh": "一场冬季风暴又迫使她在俄罗斯远东地区长时间停留，之后她飞往韩国、印度尼西亚、印度、中东并返回欧洲。",
           "words": [
             {
               "w": "force",
@@ -2844,8 +2918,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Rutherford said she has been traveling in small planes with her pilot parents since she was six. She gained her pilot's license in 2020 and after several months' further training, she started flying all by herself when her 17th birthday came.",
-          "zh": "卢瑟福说她从六岁起就随飞行员父母乘坐小型飞机出行。她在 2020 年拿到飞行员执照，经过几个月的进阶训练后，在 17 岁生日到来时开始独自飞行。",
+          "en": "Rutherford said she has been traveling in small planes with her pilot parents since she was six.",
+          "zh": "卢瑟福说她从六岁起就随飞行员父母乘坐小型飞机出行。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "She gained her pilot's license in 2020 and after several months' further training, she started flying all by herself when her 17th birthday came.",
+          "zh": "她在 2020 年拿到飞行员执照，经过几个月的进阶训练后，在 17 岁生日到来时开始独自飞行。",
           "words": [
             {
               "w": "gain",
@@ -2884,7 +2964,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "With her flight around the world, Rutherford wants to show young women that they can be **ambitious** and make their dreams come true too.",
+          "en": "With her flight around the world, Rutherford wants to show young women that they can be ambitious and make their dreams come true too.",
           "zh": "凭借这次环球飞行，卢瑟福希望向年轻女性展示，她们同样可以胸怀大志，实现自己的梦想。",
           "words": [
             {
@@ -3147,8 +3227,20 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "What is your hometown like? We all have a picture of hometown in our minds. For me, my hometown—Zhoushan, a beautiful seaside city, has its own special lifestyles.",
-          "zh": "你的家乡是什么样的？我们脑海中都有一幅家乡的图景。对我来说，我的家乡舟山是一座美丽的滨海城市，有着自己独特的生活方式。",
+          "en": "What is your hometown like?",
+          "zh": "你的家乡是什么样的？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "We all have a picture of hometown in our minds.",
+          "zh": "我们脑海中都有一幅家乡的图景。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "For me, my hometown—Zhoushan, a beautiful seaside city, has its own special lifestyles.",
+          "zh": "对我来说，我的家乡舟山是一座美丽的滨海城市，有着自己独特的生活方式。",
           "words": [
             {
               "w": "seaside",
@@ -3164,14 +3256,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The old lanes (小路) and houses are still in my memory. And it was clearly remembered that before the Zhoushan sea-crossing bridges were built, I often heard some questions like \"**Do people in your place go to work or school by boat?**\"",
-          "zh": "古老的小路和房屋依然留在我的记忆里。我清楚地记得，在舟山跨海大桥建成之前，我常听到诸如“你们那儿的人是坐船上班或上学吗？”这样的问题。",
+          "en": "The old lanes (小路) and houses are still in my memory.",
+          "zh": "古老的小路和房屋依然留在我的记忆里。",
           "words": [
             {
               "w": "lane",
               "pos": "n.",
               "zh": "小路；巷子"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "And it was clearly remembered that before the Zhoushan sea-crossing bridges were built, I often heard some questions like \"Do people in your place go to work or school by boat?\"",
+          "zh": "我清楚地记得，在舟山跨海大桥建成之前，我常听到诸如“你们那儿的人是坐船上班或上学吗？”这样的问题。",
+          "words": [
             {
               "w": "sea-crossing bridge",
               "pos": "n.",
@@ -3181,8 +3280,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Such a question sounds a bit silly now, but twenty years ago, it was a fact that my hometown was little known in China. At that time, I did hope people could enjoy its beauty more.",
-          "zh": "这样的问题现在听起来有点傻，但在二十年前，我的家乡在中国鲜为人知确是事实。那时我真希望人们能更多地欣赏它的美。",
+          "en": "Such a question sounds a bit silly now, but twenty years ago, it was a fact that my hometown was little known in China.",
+          "zh": "这样的问题现在听起来有点傻，但在二十年前，我的家乡在中国鲜为人知确是事实。",
           "words": [
             {
               "w": "little known",
@@ -3192,9 +3291,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "At that time, I did hope people could enjoy its beauty more.",
+          "zh": "那时我真希望人们能更多地欣赏它的美。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "After graduation from middle school, I left my hometown to start my college life in Shanghai. It was my first time to live in a big city by myself.",
-          "zh": "中学毕业后，我离开家乡到上海开始大学生活。那是我第一次独自在大城市生活。",
+          "en": "After graduation from middle school, I left my hometown to start my college life in Shanghai.",
+          "zh": "中学毕业后，我离开家乡到上海开始大学生活。",
           "words": [
             {
               "w": "graduation",
@@ -3202,6 +3307,12 @@ window.JINAN_PAPERS.push({
               "zh": "毕业"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "It was my first time to live in a big city by myself.",
+          "zh": "那是我第一次独自在大城市生活。",
+          "words": []
         },
         {
           "para": 3,
@@ -3222,14 +3333,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "At the beginning, I admired people living in Shanghai. But as time went by, I started to miss Zhoushan. Really tired of living in a noisy and crowded city, I wanted to hug my \"sweet island home\".",
-          "zh": "起初我很羡慕生活在上海的人，但随着时间流逝，我开始思念舟山。真正厌倦了嘈杂拥挤的城市后，我渴望拥抱我那“温馨的海岛家园”。",
+          "en": "At the beginning, I admired people living in Shanghai. But as time went by, I started to miss Zhoushan.",
+          "zh": "起初我很羡慕生活在上海的人，但随着时间流逝，我开始思念舟山。",
           "words": [
             {
               "w": "admire",
               "pos": "v.",
               "zh": "羡慕；钦佩"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Really tired of living in a noisy and crowded city, I wanted to hug my \"sweet island home\".",
+          "zh": "真正厌倦了嘈杂拥挤的城市后，我渴望拥抱我那“温馨的海岛家园”。",
+          "words": [
             {
               "w": "be tired of",
               "pos": "phr.",
@@ -3239,8 +3357,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Then I made the decision to return to my hometown after several years' working in Shanghai. I am happy to see everything is changing back home. Great changes have taken place in Zhoushan.",
-          "zh": "在上海工作几年后，我决定回到家乡。看到家里的一切都在改变，我很开心。舟山发生了巨大变化。",
+          "en": "Then I made the decision to return to my hometown after several years' working in Shanghai.",
+          "zh": "在上海工作几年后，我决定回到家乡。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "I am happy to see everything is changing back home.",
+          "zh": "看到家里的一切都在改变，我很开心。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Great changes have taken place in Zhoushan.",
+          "zh": "舟山发生了巨大变化。",
           "words": [
             {
               "w": "take place",
@@ -3251,8 +3381,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "More and more modern buildings have stood up alongside the streets. People living here have more convenience for communication than before. Fast public transportation enables us to reach almost everywhere.",
-          "zh": "越来越多现代建筑沿街矗立起来。生活在这里的人们对外联系比以前方便得多，快捷的公共交通让我们几乎能到达每一个角落。",
+          "en": "More and more modern buildings have stood up alongside the streets.",
+          "zh": "越来越多现代建筑沿街矗立起来。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "People living here have more convenience for communication than before. Fast public transportation enables us to reach almost everywhere.",
+          "zh": "生活在这里的人们对外联系比以前方便得多，快捷的公共交通让我们几乎能到达每一个角落。",
           "words": [
             {
               "w": "convenience",
@@ -3268,14 +3404,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The quality of life is becoming better—people not only have free time, but also become richer. Zhoushan is no more only a fishing village in people's eyes. It has already become famous, not just for its seafood, but also for being a wonderful tourist attraction.",
-          "zh": "生活质量越来越好——人们不仅有空闲时间，还变得更加富裕。舟山在人们眼中不再只是渔村，它不仅以海鲜出名，也成为了绝佳的旅游胜地。",
+          "en": "The quality of life is becoming better—people not only have free time, but also become richer.",
+          "zh": "生活质量越来越好——人们不仅有空闲时间，还变得更加富裕。",
           "words": [
             {
               "w": "quality of life",
               "pos": "n.",
               "zh": "生活质量"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Zhoushan is no more only a fishing village in people's eyes. It has already become famous, not just for its seafood, but also for being a wonderful tourist attraction.",
+          "zh": "舟山在人们眼中不再只是渔村，它不仅以海鲜出名，也成为了绝佳的旅游胜地。",
+          "words": [
             {
               "w": "tourist attraction",
               "pos": "n.",
@@ -3285,7 +3428,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Maybe that's what growing up is like: you don't expect changes to happen. You have to learn to live with **them** and use those changes in a positive (积极的) light.",
+          "en": "Maybe that's what growing up is like: you don't expect changes to happen. You have to learn to live with them and use those changes in a positive (积极的) light.",
           "zh": "也许成长就是这样：你没有预料到变化的发生，但你必须学会与它们共处，并以积极的视角善用这些变化。",
           "words": [
             {
@@ -3302,14 +3445,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Now I have started my business there, in which way I hope to grow up with my hometown and witness (见证) its development. I'll always have confidence in Zhoushan and expect its new changes.",
-          "zh": "如今我已在那里创业，希望借此与家乡一同成长并见证它的发展。我将永远对舟山充满信心，期待它新的变化。",
+          "en": "Now I have started my business there, in which way I hope to grow up with my hometown and witness (见证) its development.",
+          "zh": "如今我已在那里创业，希望借此与家乡一同成长并见证它的发展。",
           "words": [
             {
               "w": "witness",
               "pos": "v.",
               "zh": "见证"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "I'll always have confidence in Zhoushan and expect its new changes.",
+          "zh": "我将永远对舟山充满信心，期待它新的变化。",
+          "words": [
             {
               "w": "have confidence in",
               "pos": "phr.",
@@ -3580,7 +3730,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Backpacks have become common and popular (61)______ students in the past 30 years.",
+          "en": "Backpacks have become common and popular [[61|among]] students in the past 30 years.",
           "zh": "在过去 30 年里，背包在学生中间变得既普遍又流行。",
           "words": [
             {
@@ -3609,7 +3759,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Five years ago, a research showed that 85% of the old backpacks (62)______ (end) up in rubbish.",
+          "en": "Five years ago, a research showed that 85% of the old backpacks [[62|ended]] up in rubbish.",
           "zh": "五年前，一项研究表明 85% 的旧背包最终进了垃圾堆。",
           "words": [
             {
@@ -3621,14 +3771,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "But as we know, most backpacks (63)______ (produce) from different materials. If we throw them away, they will be harmful to our environment.",
-          "zh": "但正如我们所知，大多数背包是用不同材料制成的。如果我们扔掉它们，就会对环境有害。",
+          "en": "But as we know, most backpacks [[63|are produced]] from different materials.",
+          "zh": "但正如我们所知，大多数背包是用不同材料制成的。",
           "words": [
             {
               "w": "be produced from",
               "pos": "phr.",
               "zh": "由……制成"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "If we throw them away, they will be harmful to our environment.",
+          "zh": "如果我们扔掉它们，就会对环境有害。",
+          "words": [
             {
               "w": "be harmful to",
               "pos": "phr.",
@@ -3638,7 +3795,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "(64)______ some of the old backpacks are no longer of their right color or size, there are still many things you can do with them.",
+          "en": "[[64|Although]] some of the old backpacks are no longer of their right color or size, there are still many things you can do with them.",
           "zh": "虽然有些旧背包的颜色或尺寸不再合适，但你仍然有很多办法可以处理利用它们。",
           "words": [
             {
@@ -3650,14 +3807,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Here (65)______ (be) some useful ways for you.",
+          "en": "Here [[65|are]] some useful ways for you.",
           "zh": "这里有一些对你有用的方法。",
           "words": []
         },
         {
           "para": 2,
-          "en": "For example, do you feel it difficult (66)______ (find) your tools in the house? Well, you can solve this problem by making use of your old backpacks to store all kinds of tools.",
-          "zh": "例如，你觉得在家里很难找到工具吗？你可以利用旧背包收纳各种工具来解决这个问题。",
+          "en": "For example, do you feel it difficult [[66|to find]] your tools in the house?",
+          "zh": "例如，你觉得在家里很难找到工具吗？",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Well, you can solve this problem by making use of your old backpacks to store all kinds of tools.",
+          "zh": "你可以利用旧背包收纳各种工具来解决这个问题。",
           "words": [
             {
               "w": "make use of",
@@ -3673,7 +3836,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Also, it is (67)______ excellent idea that you can put your old backpacks online for sale.",
+          "en": "Also, it is [[67|an]] excellent idea that you can put your old backpacks online for sale.",
           "zh": "此外，把旧背包放到网上出售也是一个极好的主意。",
           "words": [
             {
@@ -3685,7 +3848,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Besides, offering your backpacks to other poor kids is another good (68)______ (choose). Maybe those old backpacks will make their life (69)______ (convenient) than before.",
+          "en": "Besides, offering your backpacks to other poor kids is another good [[68|choice]]. Maybe those old backpacks will make their life [[69|more convenient]] than before.",
           "zh": "此外，把背包送给其他贫困孩子也是另一个好选择，也许那些旧背包会让他们的生活比以前更便利。",
           "words": [
             {
@@ -3702,8 +3865,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "All in all, old backpacks are still (70)______ (value) as long as we put them into use wisely. Remember: rubbish can be turned into treasures!",
-          "zh": "总而言之，只要我们明智地加以利用，旧背包依然很有价值。记住：垃圾可以变废为宝！",
+          "en": "All in all, old backpacks are still [[70|valuable]] as long as we put them into use wisely.",
+          "zh": "总而言之，只要我们明智地加以利用，旧背包依然很有价值。",
           "words": [
             {
               "w": "valuable",
@@ -3716,6 +3879,12 @@ window.JINAN_PAPERS.push({
               "zh": "只要"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "Remember: rubbish can be turned into treasures!",
+          "zh": "记住：垃圾可以变废为宝！",
+          "words": []
         }
       ],
       "questions": [
@@ -4011,14 +4180,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Empathy means understanding and feeling other people's feelings. When you empathize (产生共鸣) with someone, you put yourself in their positions so you can understand them better. ____71____",
-          "zh": "同理心意味着理解和体会他人的感受。当你与某人共情时，你会站在对方的立场上从而更好地理解他们。【71】",
+          "en": "Empathy means understanding and feeling other people's feelings.",
+          "zh": "同理心意味着理解并感受别人的感受。",
           "words": [
             {
               "w": "empathy",
               "pos": "n.",
               "zh": "同理心；共情"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "When you empathize (产生共鸣) with someone, you put yourself in their positions so you can understand them better.",
+          "zh": "当你与某人产生共鸣时，你会把自己放在对方的处境中，从而更好地理解他们。",
+          "words": [
             {
               "w": "position",
               "pos": "n.",
@@ -4027,9 +4203,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 2,
-          "en": "Empathy can improve your relationships with other people. When you listen to people without judgment (判断，评价) and show them empathy, your friends, family, and loved ones will trust you.",
-          "zh": "同理心能够改善你与他人的关系。当你不加评判地倾听并展现同理心时，朋友、家人和所爱之人都会信任你。",
+          "para": 1,
+          "en": "[[71|Empathy is important in social communication.]]",
+          "zh": "同理心在社会交往中很重要。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Empathy can improve your relationships with other people.",
+          "zh": "同理心能够改善你与他人的关系。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "When you listen to people without judgment (判断，评价) and show them empathy, your friends, family, and loved ones will trust you.",
+          "zh": "当你不加评判地倾听别人，并对他们表现出同理心时，你的朋友、家人和所爱的人都会信任你。",
           "words": [
             {
               "w": "judgment",
@@ -4039,9 +4227,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 2,
-          "en": "____72____ When you empathize with someone, you'll be able to pick up on their emotions and figure out the best way to communicate with them. In a word, you'll raise your emotional intelligence.",
-          "zh": "【72】当你与他人共情时，你能够捕捉到他们的情绪并找出与他们沟通的最佳方式。简而言之，你会提高自己的情商。",
+          "para": 1,
+          "en": "[[72|Empathy can help you make wiser decisions in social communication.]]",
+          "zh": "同理心能帮助你在社会交往中做出更明智的决定。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "When you empathize with someone, you'll be able to pick up on their emotions and figure out the best way to communicate with them.",
+          "zh": "当你与某人产生共鸣时，你就能察觉到他们的情绪，并想出与他们沟通的最好方式。",
           "words": [
             {
               "w": "pick up on",
@@ -4052,7 +4246,14 @@ window.JINAN_PAPERS.push({
               "w": "figure out",
               "pos": "phr.",
               "zh": "想出；弄明白"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "In a word, you'll raise your emotional intelligence.",
+          "zh": "总之，你会提高自己的情商。",
+          "words": [
             {
               "w": "emotional intelligence",
               "pos": "n.",
@@ -4062,14 +4263,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Besides, empathy can prevent and reduce interpersonal conflicts (人际冲突). When you empathize with someone, you're less likely to be argumentative—even if you disagree. So how can we be empathetic?",
-          "zh": "此外，同理心可以预防和减少人际冲突。当你理解他人时，即使意见不合，也不容易好辩争吵。那么我们怎样才能富有同理心呢？",
+          "en": "Besides, empathy can prevent and reduce interpersonal conflicts (人际冲突).",
+          "zh": "此外，同理心可以预防和减少人际冲突。",
           "words": [
             {
               "w": "conflict",
               "pos": "n.",
               "zh": "冲突"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "When you empathize with someone, you're less likely to be argumentative—even if you disagree.",
+          "zh": "当你理解他人时，即使意见不合，也不容易好辩争吵。",
+          "words": [
             {
               "w": "argumentative",
               "pos": "adj.",
@@ -4078,15 +4286,34 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "So how can we be empathetic?",
+          "zh": "那么我们怎样才能富有同理心呢？",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "____73____ Practice active listening when you talk to other people, and begin conversations with the aim of learning from them. Keep eye contact with other persons and fully face them while they are talking.",
-          "zh": "【73】与他人交谈时练习积极倾听，抱着向对方学习的态度开启对话。对方说话时保持眼神交流，正面面向他们。",
+          "en": "[[73|Listen to other people and give them your full focus.]]",
+          "zh": "倾听别人说话，把你全部的注意力给他们。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Practice active listening when you talk to other people, and begin conversations with the aim of learning from them.",
+          "zh": "与别人交谈时练习积极倾听，并抱着向他们学习的目的开始谈话。",
           "words": [
             {
               "w": "active listening",
               "pos": "n.",
               "zh": "积极倾听"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Keep eye contact with other persons and fully face them while they are talking.",
+          "zh": "别人说话时，与他们保持目光接触，并完全面向他们。",
+          "words": [
             {
               "w": "eye contact",
               "pos": "n.",
@@ -4096,8 +4323,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "____74____ When listening to someone, consider their life and the problems they face. Then, think about how you might feel if you were in their positions.",
-          "zh": "【74】倾听他人时，体谅他们的生活与面临的难题，然后想一想如果换作自己在他们的位置上会是什么感受。",
+          "en": "[[74|Imagine yourself in someone else's shoes.]]",
+          "zh": "想象自己站在别人的立场上。",
           "words": [
             {
               "w": "in someone's shoes",
@@ -4107,9 +4334,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 4,
+          "en": "When listening to someone, consider their life and the problems they face. Then, think about how you might feel if you were in their positions.",
+          "zh": "倾听他人时，体谅他们的生活与面临的难题，然后想一想如果换作自己在他们的位置上会是什么感受。",
+          "words": []
+        },
+        {
           "para": 5,
-          "en": "____75____ Most people are more alike (相似的) than different, so it is almost always possible to find things in common with someone—whether it's a hobby, shared value, or even a favorite book.",
-          "zh": "【75】大多数人的相似之处多于差异，因此几乎总能找到与他人的共同点——不论是爱好、共同价值观，还是一本喜爱的书。",
+          "en": "[[75|Look for similarities between you and other people, not differences.]]",
+          "zh": "寻找你与他人之间的相似之处，而不是差异。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Most people are more alike (相似的) than different, so it is almost always possible to find things in common with someone—whether it's a hobby, shared value, or even a favorite book.",
+          "zh": "大多数人的相似之处多于差异，因此几乎总能找到与他人的共同点——不论是爱好、共同价值观，还是一本喜爱的书。",
           "words": [
             {
               "w": "alike",

@@ -22,7 +22,7 @@ window.JINAN_PAPERS.push({
   "totalScore": 120,
   "duration": 100,
   "examTime": "笔试 100 分钟（原卷含听力 30 分共 150 分 / 120 分钟）",
-  "summary": "完整收录《济南市长清区 2025-2026 学年七年级上学期期中考试英语试题》笔试全部120分真题（保留原卷笔试题号 Q1–Q61）：阅读理解A篇四位同学的自我介绍彩图表格、B篇四兄妹为奶奶策划生日礼物的温情故事、C篇伦敦 Saville 中学校园设施与布局（Q14配四幅1:1语篇结构图）、D篇暖色与冷色带给生活的不同感受；阅读七选五 Tom 参观 MaDonald 农场的蔬果园与动物区；补全对话校园初遇聊国籍、班级与语文老师；完形填空“聪明的妈妈借洗袜子启发 Peter 主动分担家务并完成作业”；阅读填空10道七上核心词法与句法单句填空；情境运用5幅1:1原卷看图写话（紧扣新七上 Starter–Unit 3 重点句型）；作文 Q61 以李明身份给即将来济南交流并寄宿在家的英国笔友 Mike 写邮件介绍家庭成员与学校情况。全卷逐题独立核对，配齐大题讲义、逐句双语精译、零基础看图写话及填词讲解与写作指导。",
+  "summary": "完整收录《济南市长清区 2025-2026 学年七年级上学期期中考试英语试题》笔试全部120分真题（保留原卷笔试题号 Q1–Q61）：阅读理解A篇四位同学的自我介绍彩图表格、B篇四兄妹为奶奶策划生日礼物的温情故事、C篇伦敦 Saville 中学校园设施与布局（Q14配四幅1:1语篇结构图）、D篇暖色与冷色带给生活的不同感受；阅读七选五 Tom 参观 MacDonald 农场的蔬果园与动物区；补全对话校园初遇聊国籍、班级与语文老师；完形填空“聪明的妈妈借洗袜子启发 Peter 主动分担家务并完成作业”；阅读填空10道七上核心词法与句法单句填空；情境运用5幅1:1原卷看图写话（紧扣新七上 Starter–Unit 3 重点句型）；作文 Q61 以李明身份给即将来济南交流并寄宿在家的英国笔友 Mike 写邮件介绍家庭成员与学校情况。全卷逐题独立核对，配齐大题讲义、逐句双语精译、零基础看图写话及填词讲解与写作指导。",
   "sections": [
     {
       "id": "sec-read-a",
@@ -58,10 +58,22 @@ window.JINAN_PAPERS.push({
           "id": "1",
           "stem": "Which class is Tang Jun in?",
           "options": [
-            { "key": "A", "text": "Class 1." },
-            { "key": "B", "text": "Class 2." },
-            { "key": "C", "text": "Class 3." },
-            { "key": "D", "text": "Class 5." }
+            {
+              "key": "A",
+              "text": "Class 1."
+            },
+            {
+              "key": "B",
+              "text": "Class 2."
+            },
+            {
+              "key": "C",
+              "text": "Class 3."
+            },
+            {
+              "key": "D",
+              "text": "Class 5."
+            }
           ],
           "answer": "C",
           "score": 2,
@@ -86,10 +98,22 @@ window.JINAN_PAPERS.push({
           "id": "2",
           "stem": "Who are twelve years old?",
           "options": [
-            { "key": "A", "text": "Tang Jun and Zhao Dong." },
-            { "key": "B", "text": "Liu Chang and Li Jing." },
-            { "key": "C", "text": "Zhao Dong and Li Jing." },
-            { "key": "D", "text": "Liu Chang and Zhao Dong." }
+            {
+              "key": "A",
+              "text": "Tang Jun and Zhao Dong."
+            },
+            {
+              "key": "B",
+              "text": "Liu Chang and Li Jing."
+            },
+            {
+              "key": "C",
+              "text": "Zhao Dong and Li Jing."
+            },
+            {
+              "key": "D",
+              "text": "Liu Chang and Zhao Dong."
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -116,10 +140,22 @@ window.JINAN_PAPERS.push({
           "id": "3",
           "stem": "Who is Li Jing's English teacher?",
           "options": [
-            { "key": "A", "text": "Mr. Wang." },
-            { "key": "B", "text": "Miss Zhang." },
-            { "key": "C", "text": "Mr. Zhao." },
-            { "key": "D", "text": "Miss Tang." }
+            {
+              "key": "A",
+              "text": "Mr. Wang."
+            },
+            {
+              "key": "B",
+              "text": "Miss Zhang."
+            },
+            {
+              "key": "C",
+              "text": "Mr. Zhao."
+            },
+            {
+              "key": "D",
+              "text": "Miss Tang."
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -144,10 +180,22 @@ window.JINAN_PAPERS.push({
           "id": "4",
           "stem": "What sport does Zhao Dong like?",
           "options": [
-            { "key": "A", "text": "Ping-pong." },
-            { "key": "B", "text": "Football." },
-            { "key": "C", "text": "Tennis." },
-            { "key": "D", "text": "Basketball." }
+            {
+              "key": "A",
+              "text": "Ping-pong."
+            },
+            {
+              "key": "B",
+              "text": "Football."
+            },
+            {
+              "key": "C",
+              "text": "Tennis."
+            },
+            {
+              "key": "D",
+              "text": "Basketball."
+            }
           ],
           "answer": "A",
           "score": 2,
@@ -173,10 +221,22 @@ window.JINAN_PAPERS.push({
           "id": "5",
           "stem": "Which is TRUE?",
           "options": [
-            { "key": "A", "text": "Liu Chang is a new student here." },
-            { "key": "B", "text": "Zhao Dong doesn't have friends." },
-            { "key": "C", "text": "Tang Jun is 12 years old." },
-            { "key": "D", "text": "The four students are in the same grade." }
+            {
+              "key": "A",
+              "text": "Liu Chang is a new student here."
+            },
+            {
+              "key": "B",
+              "text": "Zhao Dong doesn't have friends."
+            },
+            {
+              "key": "C",
+              "text": "Tang Jun is 12 years old."
+            },
+            {
+              "key": "D",
+              "text": "The four students are in the same grade."
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -209,10 +269,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Hello! My name is Tang Jun. I'm eleven years old.",
-          "zh": "你好！我叫唐军。我十一岁了。",
+          "en": "Hello!",
+          "zh": "你好！",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "My name is Tang Jun. I'm eleven years old.",
+          "zh": "我叫唐军。我十一岁了。",
           "words": [
-            { "w": "eleven", "pos": "num.", "zh": "十一" }
+            {
+              "w": "eleven",
+              "pos": "num.",
+              "zh": "十一"
+            }
           ]
         },
         {
@@ -220,16 +290,34 @@ window.JINAN_PAPERS.push({
           "en": "I'm in Class 3, Grade 7, Mr. Wang's class.",
           "zh": "我在七年级三班，王老师的班。",
           "words": [
-            { "w": "grade", "pos": "n.", "zh": "年级" }
+            {
+              "w": "grade",
+              "pos": "n.",
+              "zh": "年级"
+            }
           ]
         },
         {
           "para": 1,
-          "en": "I have a good friend in my class. I often play football with him.",
-          "zh": "我在班里有一个好朋友。我经常和他一起踢足球。",
+          "en": "I have a good friend in my class.",
+          "zh": "我在班里有一个好朋友。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "I often play football with him.",
+          "zh": "我经常和他一起踢足球。",
           "words": [
-            { "w": "often", "pos": "adv.", "zh": "经常" },
-            { "w": "football", "pos": "n.", "zh": "足球" }
+            {
+              "w": "often",
+              "pos": "adv.",
+              "zh": "经常"
+            },
+            {
+              "w": "football",
+              "pos": "n.",
+              "zh": "足球"
+            }
           ]
         },
         {
@@ -241,19 +329,56 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Hi! I'm Liu Chang. I'm twelve years old and I'm in Class 5, Grade 7.",
-          "zh": "嗨！我是刘畅。我十二岁了，在七年级五班。",
+          "en": "Hi!",
+          "zh": "嗨！",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "I'm Liu Chang.",
+          "zh": "我是刘畅。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "I'm twelve years old and I'm in Class 5, Grade 7.",
+          "zh": "我十二岁了，在七年级五班。",
           "words": [
-            { "w": "twelve", "pos": "num.", "zh": "十二" }
+            {
+              "w": "twelve",
+              "pos": "num.",
+              "zh": "十二"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "Mr. Wang is my class teacher. I have three good friends in my class. I like playing basketball.",
-          "zh": "王老师是我的班主任。我在班里有三个好朋友。我喜欢打篮球。",
+          "en": "Mr. Wang is my class teacher.",
+          "zh": "王老师是我的班主任。",
           "words": [
-            { "w": "class teacher", "pos": "phr.", "zh": "班主任" },
-            { "w": "basketball", "pos": "n.", "zh": "篮球" }
+            {
+              "w": "class teacher",
+              "pos": "phr.",
+              "zh": "班主任"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "I have three good friends in my class.",
+          "zh": "我在班里有三个好朋友。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "I like playing basketball.",
+          "zh": "我喜欢打篮球。",
+          "words": [
+            {
+              "w": "basketball",
+              "pos": "n.",
+              "zh": "篮球"
+            }
           ]
         },
         {
@@ -265,27 +390,69 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "My name is Zhao Dong. I'm fourteen years old. I'm in Class 1, Grade 8.",
-          "zh": "我叫赵东。我十四岁了。我在八年级一班。",
+          "en": "My name is Zhao Dong.",
+          "zh": "我叫赵东。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I'm fourteen years old.",
+          "zh": "我十四岁了。",
           "words": [
-            { "w": "fourteen", "pos": "num.", "zh": "十四" }
+            {
+              "w": "fourteen",
+              "pos": "num.",
+              "zh": "十四"
+            }
           ]
         },
         {
           "para": 3,
-          "en": "My English teacher is Miss Zhang. I am new here. So I have no friends.",
-          "zh": "我的英语老师是张老师。我是新来这里的。所以我没有朋友。",
+          "en": "I'm in Class 1, Grade 8.",
+          "zh": "我在八年级一班。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "My English teacher is Miss Zhang.",
+          "zh": "我的英语老师是张老师。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I am new here.",
+          "zh": "我是新来这里的。",
           "words": [
-            { "w": "new", "pos": "adj.", "zh": "新的；新来的" }
+            {
+              "w": "new",
+              "pos": "adj.",
+              "zh": "新的；新来的"
+            }
           ]
         },
         {
           "para": 3,
-          "en": "I like playing ping-pong. Do you want to be my friends?",
-          "zh": "我喜欢打乒乓球。你想成为我的朋友吗？",
+          "en": "So I have no friends.",
+          "zh": "所以我没有朋友。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I like playing ping-pong.",
+          "zh": "我喜欢打乒乓球。",
           "words": [
-            { "w": "ping-pong", "pos": "n.", "zh": "乒乓球" }
+            {
+              "w": "ping-pong",
+              "pos": "n.",
+              "zh": "乒乓球"
+            }
           ]
+        },
+        {
+          "para": 3,
+          "en": "Do you want to be my friends?",
+          "zh": "你想成为我的朋友吗？",
+          "words": []
         },
         {
           "para": 4,
@@ -296,16 +463,56 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Good morning! I'm Li Jing. I am twelve years old. I'm in Class 2, Grade 7.",
-          "zh": "早上好！我是李静。我十二岁了。我在七年级二班。",
+          "en": "Good morning!",
+          "zh": "早上好！",
           "words": []
         },
         {
           "para": 4,
-          "en": "My English teacher is Miss Zhang. She is very nice. I have two good friends. I like playing tennis.",
-          "zh": "我的英语老师是张老师。她非常好。我有两个好朋友。我喜欢打网球。",
+          "en": "I'm Li Jing.",
+          "zh": "我是李静。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "I am twelve years old.",
+          "zh": "我十二岁了。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "I'm in Class 2, Grade 7.",
+          "zh": "我在七年级二班。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "My English teacher is Miss Zhang.",
+          "zh": "我的英语老师是张老师。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "She is very nice.",
+          "zh": "她非常好。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "I have two good friends.",
+          "zh": "我有两个好朋友。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "I like playing tennis.",
+          "zh": "我喜欢打网球。",
           "words": [
-            { "w": "tennis", "pos": "n.", "zh": "网球" }
+            {
+              "w": "tennis",
+              "pos": "n.",
+              "zh": "网球"
+            }
           ]
         }
       ]
@@ -351,10 +558,22 @@ window.JINAN_PAPERS.push({
           "id": "6",
           "stem": "How many children are there in the story?",
           "options": [
-            { "key": "A", "text": "Two." },
-            { "key": "B", "text": "Three." },
-            { "key": "C", "text": "Four." },
-            { "key": "D", "text": "Five." }
+            {
+              "key": "A",
+              "text": "Two."
+            },
+            {
+              "key": "B",
+              "text": "Three."
+            },
+            {
+              "key": "C",
+              "text": "Four."
+            },
+            {
+              "key": "D",
+              "text": "Five."
+            }
           ],
           "answer": "C",
           "score": 2,
@@ -380,10 +599,22 @@ window.JINAN_PAPERS.push({
           "id": "7",
           "stem": "When is Grandma's birthday?",
           "options": [
-            { "key": "A", "text": "This Saturday." },
-            { "key": "B", "text": "This Sunday." },
-            { "key": "C", "text": "Next Saturday." },
-            { "key": "D", "text": "Next Sunday." }
+            {
+              "key": "A",
+              "text": "This Saturday."
+            },
+            {
+              "key": "B",
+              "text": "This Sunday."
+            },
+            {
+              "key": "C",
+              "text": "Next Saturday."
+            },
+            {
+              "key": "D",
+              "text": "Next Sunday."
+            }
           ],
           "answer": "D",
           "score": 2,
@@ -408,10 +639,22 @@ window.JINAN_PAPERS.push({
           "id": "8",
           "stem": "Who likes drawing?",
           "options": [
-            { "key": "A", "text": "Linda." },
-            { "key": "B", "text": "John." },
-            { "key": "C", "text": "Emma." },
-            { "key": "D", "text": "Ruth." }
+            {
+              "key": "A",
+              "text": "Linda."
+            },
+            {
+              "key": "B",
+              "text": "John."
+            },
+            {
+              "key": "C",
+              "text": "Emma."
+            },
+            {
+              "key": "D",
+              "text": "Ruth."
+            }
           ],
           "answer": "A",
           "score": 2,
@@ -436,10 +679,22 @@ window.JINAN_PAPERS.push({
           "id": "9",
           "stem": "Which of the following is TRUE?",
           "options": [
-            { "key": "A", "text": "Emma is 14 years old." },
-            { "key": "B", "text": "Ruth can make a birthday card." },
-            { "key": "C", "text": "Grandma can get a new sweater on her birthday." },
-            { "key": "D", "text": "These children want to make Grandma happy." }
+            {
+              "key": "A",
+              "text": "Emma is 14 years old."
+            },
+            {
+              "key": "B",
+              "text": "Ruth can make a birthday card."
+            },
+            {
+              "key": "C",
+              "text": "Grandma can get a new sweater on her birthday."
+            },
+            {
+              "key": "D",
+              "text": "These children want to make Grandma happy."
+            }
           ],
           "answer": "D",
           "score": 2,
@@ -464,10 +719,22 @@ window.JINAN_PAPERS.push({
           "id": "10",
           "stem": "The best title (最佳标题) for this story is \"______\".",
           "options": [
-            { "key": "A", "text": "A Happy Grandma" },
-            { "key": "B", "text": "Grandma's Birthday Gifts" },
-            { "key": "C", "text": "A Great Day" },
-            { "key": "D", "text": "A New sweater" }
+            {
+              "key": "A",
+              "text": "A Happy Grandma"
+            },
+            {
+              "key": "B",
+              "text": "Grandma's Birthday Gifts"
+            },
+            {
+              "key": "C",
+              "text": "A Great Day"
+            },
+            {
+              "key": "D",
+              "text": "A New sweater"
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -493,8 +760,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "There are three sisters and one brother. They are Emma, Ruth, Linda, and John.",
-          "zh": "有三个姐妹和一个兄弟。他们是埃玛、露丝、琳达和约翰。",
+          "en": "There are three sisters and one brother.",
+          "zh": "有三个姐妹和一个兄弟。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "They are Emma, Ruth, Linda, and John.",
+          "zh": "他们是埃玛、露丝、琳达和约翰。",
           "words": []
         },
         {
@@ -502,14 +775,28 @@ window.JINAN_PAPERS.push({
           "en": "Their grandmother's birthday is coming.",
           "zh": "他们奶奶的生日快要到了。",
           "words": [
-            { "w": "grandmother", "pos": "n.", "zh": "奶奶；外婆" },
-            { "w": "birthday", "pos": "n.", "zh": "生日" }
+            {
+              "w": "grandmother",
+              "pos": "n.",
+              "zh": "奶奶；外婆"
+            },
+            {
+              "w": "birthday",
+              "pos": "n.",
+              "zh": "生日"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "\"Next Sunday is Grandma's birthday. What can we do?\" asks Emma, 15 years old.",
-          "zh": "“下周日是奶奶的生日。我们能做点什么呢？”15岁的埃玛问道。",
+          "en": "\"Next Sunday is Grandma's birthday.",
+          "zh": "“下周日是奶奶的生日。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "What can we do?\" asks Emma, 15 years old.",
+          "zh": "我们能做点什么呢？”15岁的埃玛问道。",
           "words": []
         },
         {
@@ -517,8 +804,16 @@ window.JINAN_PAPERS.push({
           "en": "\"I want to buy a new sweater for her as a gift (礼物),\" says John.",
           "zh": "“我想给她买一件新毛衣作为礼物，”约翰说。",
           "words": [
-            { "w": "sweater", "pos": "n.", "zh": "毛衣" },
-            { "w": "gift", "pos": "n.", "zh": "礼物" }
+            {
+              "w": "sweater",
+              "pos": "n.",
+              "zh": "毛衣"
+            },
+            {
+              "w": "gift",
+              "pos": "n.",
+              "zh": "礼物"
+            }
           ]
         },
         {
@@ -526,8 +821,16 @@ window.JINAN_PAPERS.push({
           "en": "\"Oh, you can't, because you have no money!\" says Linda. \"Let's sing a song for her.\"",
           "zh": "“哦，你不能，因为你没有钱！”琳达说，“咱们给她唱首歌吧。”",
           "words": [
-            { "w": "money", "pos": "n.", "zh": "钱" },
-            { "w": "sing a song", "pos": "phr.", "zh": "唱一首歌" }
+            {
+              "w": "money",
+              "pos": "n.",
+              "zh": "钱"
+            },
+            {
+              "w": "sing a song",
+              "pos": "phr.",
+              "zh": "唱一首歌"
+            }
           ]
         },
         {
@@ -535,23 +838,47 @@ window.JINAN_PAPERS.push({
           "en": "\"But we can't sing well,\" says Ruth, \"and Grandma is good at singing.\"",
           "zh": "“可是我们唱得不好，”露丝说，“而且奶奶很擅长唱歌。”",
           "words": [
-            { "w": "be good at", "pos": "phr.", "zh": "擅长" }
+            {
+              "w": "be good at",
+              "pos": "phr.",
+              "zh": "擅长"
+            }
           ]
         },
         {
           "para": 6,
-          "en": "\"Yes, but I think it's a good idea. What do you think of it, Emma?\" Linda asks.",
-          "zh": "“是的，但我觉得这是个好主意。埃玛，你觉得怎么样？”琳达问道。",
+          "en": "\"Yes, but I think it's a good idea.",
+          "zh": "“是的，但我觉得这是个好主意。",
           "words": [
-            { "w": "idea", "pos": "n.", "zh": "主意；想法" }
+            {
+              "w": "idea",
+              "pos": "n.",
+              "zh": "主意；想法"
+            }
           ]
         },
         {
+          "para": 6,
+          "en": "What do you think of it, Emma?\" Linda asks.",
+          "zh": "埃玛，你觉得怎么样？”琳达问道。",
+          "words": []
+        },
+        {
           "para": 7,
-          "en": "\"Yes, we can sing a song. But that's not enough (足够的),\" says Emma.",
-          "zh": "“是的，我们可以唱首歌。但那还不够，”埃玛说。",
+          "en": "\"Yes, we can sing a song.",
+          "zh": "“是的，我们可以唱首歌。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "But that's not enough (足够的),\" says Emma.",
+          "zh": "但那还不够，”埃玛说。",
           "words": [
-            { "w": "enough", "pos": "adj.", "zh": "足够的" }
+            {
+              "w": "enough",
+              "pos": "adj.",
+              "zh": "足够的"
+            }
           ]
         },
         {
@@ -559,7 +886,11 @@ window.JINAN_PAPERS.push({
           "en": "\"I can make a birthday card,\" says John.",
           "zh": "“我可以做一张生日贺卡，”约翰说。",
           "words": [
-            { "w": "birthday card", "pos": "phr.", "zh": "生日贺卡" }
+            {
+              "w": "birthday card",
+              "pos": "phr.",
+              "zh": "生日贺卡"
+            }
           ]
         },
         {
@@ -567,24 +898,54 @@ window.JINAN_PAPERS.push({
           "en": "\"I can tell her a story,\" says Ruth.",
           "zh": "“我可以给她讲一个故事，”露丝说。",
           "words": [
-            { "w": "tell a story", "pos": "phr.", "zh": "讲故事" }
+            {
+              "w": "tell a story",
+              "pos": "phr.",
+              "zh": "讲故事"
+            }
           ]
         },
         {
           "para": 10,
-          "en": "\"I can draw a picture. I like drawing,\" says Linda.",
-          "zh": "“我可以画一幅画。我喜欢画画，”琳达说。",
+          "en": "\"I can draw a picture.",
+          "zh": "“我可以画一幅画。",
           "words": [
-            { "w": "draw a picture", "pos": "phr.", "zh": "画一幅画" }
+            {
+              "w": "draw a picture",
+              "pos": "phr.",
+              "zh": "画一幅画"
+            }
+          ]
+        },
+        {
+          "para": 10,
+          "en": "I like drawing,\" says Linda.",
+          "zh": "我喜欢画画，”琳达说。",
+          "words": []
+        },
+        {
+          "para": 11,
+          "en": "\"Great!",
+          "zh": "“太棒了！",
+          "words": []
+        },
+        {
+          "para": 11,
+          "en": "I can play chess with her.",
+          "zh": "我可以陪她下国际象棋。",
+          "words": [
+            {
+              "w": "play chess",
+              "pos": "phr.",
+              "zh": "下国际象棋"
+            }
           ]
         },
         {
           "para": 11,
-          "en": "\"Great! I can play chess with her. Let's make her happy,\" says Emma.",
-          "zh": "“太棒了！我可以陪她下国际象棋。咱们让她开开心心的吧，”埃玛说。",
-          "words": [
-            { "w": "play chess", "pos": "phr.", "zh": "下国际象棋" }
-          ]
+          "en": "Let's make her happy,\" says Emma.",
+          "zh": "咱们让她开开心心的吧，”埃玛说。",
+          "words": []
         }
       ]
     },
@@ -624,10 +985,22 @@ window.JINAN_PAPERS.push({
           "id": "11",
           "stem": "How many students are there in the school?",
           "options": [
-            { "key": "A", "text": "500" },
-            { "key": "B", "text": "689" },
-            { "key": "C", "text": "About 1200" },
-            { "key": "D", "text": "About 2000" }
+            {
+              "key": "A",
+              "text": "500"
+            },
+            {
+              "key": "B",
+              "text": "689"
+            },
+            {
+              "key": "C",
+              "text": "About 1200"
+            },
+            {
+              "key": "D",
+              "text": "About 2000"
+            }
           ],
           "answer": "C",
           "score": 2,
@@ -652,10 +1025,22 @@ window.JINAN_PAPERS.push({
           "id": "12",
           "stem": "Which of the following is NOT mentioned (提及) according to the passage?",
           "options": [
-            { "key": "A", "text": "The school library." },
-            { "key": "B", "text": "The dining hall." },
-            { "key": "C", "text": "The lost and found case." },
-            { "key": "D", "text": "The sports hall." }
+            {
+              "key": "A",
+              "text": "The school library."
+            },
+            {
+              "key": "B",
+              "text": "The dining hall."
+            },
+            {
+              "key": "C",
+              "text": "The lost and found case."
+            },
+            {
+              "key": "D",
+              "text": "The sports hall."
+            }
           ],
           "answer": "D",
           "score": 2,
@@ -681,10 +1066,22 @@ window.JINAN_PAPERS.push({
           "id": "13",
           "stem": "Who can help you if (如果) you can't find the book in the school library?",
           "options": [
-            { "key": "A", "text": "Your friends." },
-            { "key": "B", "text": "The teachers there." },
-            { "key": "C", "text": "The computer." },
-            { "key": "D", "text": "Your parents." }
+            {
+              "key": "A",
+              "text": "Your friends."
+            },
+            {
+              "key": "B",
+              "text": "The teachers there."
+            },
+            {
+              "key": "C",
+              "text": "The computer."
+            },
+            {
+              "key": "D",
+              "text": "Your parents."
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -709,10 +1106,26 @@ window.JINAN_PAPERS.push({
           "id": "14",
           "stem": "What is the structure (结构) of the passage?",
           "options": [
-            { "key": "A", "text": "", "visual": "eng7a_cq_mid_25_q14_a" },
-            { "key": "B", "text": "", "visual": "eng7a_cq_mid_25_q14_b" },
-            { "key": "C", "text": "", "visual": "eng7a_cq_mid_25_q14_c" },
-            { "key": "D", "text": "", "visual": "eng7a_cq_mid_25_q14_d" }
+            {
+              "key": "A",
+              "text": "",
+              "visual": "eng7a_cq_mid_25_q14_a"
+            },
+            {
+              "key": "B",
+              "text": "",
+              "visual": "eng7a_cq_mid_25_q14_b"
+            },
+            {
+              "key": "C",
+              "text": "",
+              "visual": "eng7a_cq_mid_25_q14_c"
+            },
+            {
+              "key": "D",
+              "text": "",
+              "visual": "eng7a_cq_mid_25_q14_d"
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -732,10 +1145,22 @@ window.JINAN_PAPERS.push({
           "id": "15",
           "stem": "What is the best title for the passage?",
           "options": [
-            { "key": "A", "text": "My Favorite Building" },
-            { "key": "B", "text": "My Classmates" },
-            { "key": "C", "text": "My New Teachers" },
-            { "key": "D", "text": "The Buildings in My School" }
+            {
+              "key": "A",
+              "text": "My Favorite Building"
+            },
+            {
+              "key": "B",
+              "text": "My Classmates"
+            },
+            {
+              "key": "C",
+              "text": "My New Teachers"
+            },
+            {
+              "key": "D",
+              "text": "The Buildings in My School"
+            }
           ],
           "answer": "D",
           "score": 2,
@@ -766,10 +1191,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "There are 500 boys and 689 girls in our school. They are between 13 and 15 years old.",
-          "zh": "我们学校有500名男生和689名女生。他们的年龄在13岁到15岁之间。",
+          "en": "There are 500 boys and 689 girls in our school.",
+          "zh": "我们学校有500名男生和689名女生。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "They are between 13 and 15 years old.",
+          "zh": "他们的年龄在13岁到15岁之间。",
           "words": [
-            { "w": "between ... and ...", "pos": "phr.", "zh": "在……和……之间" }
+            {
+              "w": "between ... and ...",
+              "pos": "phr.",
+              "zh": "在……和……之间"
+            }
           ]
         },
         {
@@ -783,42 +1218,100 @@ window.JINAN_PAPERS.push({
           "en": "All the classrooms have two big blackboards, a television and five computers.",
           "zh": "所有的教室都有两块大黑板、一台电视和五台电脑。",
           "words": [
-            { "w": "classroom", "pos": "n.", "zh": "教室" },
-            { "w": "blackboard", "pos": "n.", "zh": "黑板" },
-            { "w": "television", "pos": "n.", "zh": "电视" }
+            {
+              "w": "classroom",
+              "pos": "n.",
+              "zh": "教室"
+            },
+            {
+              "w": "blackboard",
+              "pos": "n.",
+              "zh": "黑板"
+            },
+            {
+              "w": "television",
+              "pos": "n.",
+              "zh": "电视"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "They help us a lot. So I like to have classes in the classroom.",
-          "zh": "它们对我们帮助很大。所以我喜欢在教室里上课。",
+          "en": "They help us a lot.",
+          "zh": "它们对我们帮助很大。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "So I like to have classes in the classroom.",
+          "zh": "所以我喜欢在教室里上课。",
           "words": [
-            { "w": "have classes", "pos": "phr.", "zh": "上课" }
+            {
+              "w": "have classes",
+              "pos": "phr.",
+              "zh": "上课"
+            }
           ]
         },
         {
           "para": 3,
-          "en": "I like the school library very much. A lot of books are in it. I always read books with my friends there.",
-          "zh": "我非常喜欢学校图书馆。里面有很多书。我总是和朋友们在那里看书。",
+          "en": "I like the school library very much.",
+          "zh": "我非常喜欢学校图书馆。",
           "words": [
-            { "w": "library", "pos": "n.", "zh": "图书馆" }
+            {
+              "w": "library",
+              "pos": "n.",
+              "zh": "图书馆"
+            }
           ]
         },
         {
           "para": 3,
-          "en": "If you can't find the book you want, please ask the teachers there for help. They're all nice.",
-          "zh": "如果你找不到你想要的书，请向那里的老师求助。他们都很好。",
+          "en": "A lot of books are in it.",
+          "zh": "里面有很多书。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I always read books with my friends there.",
+          "zh": "我总是和朋友们在那里看书。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "If you can't find the book you want, please ask the teachers there for help.",
+          "zh": "如果你找不到你想要的书，请向那里的老师求助。",
           "words": [
-            { "w": "ask ... for help", "pos": "phr.", "zh": "向……寻求帮助" }
+            {
+              "w": "ask ... for help",
+              "pos": "phr.",
+              "zh": "向……寻求帮助"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "They're all nice.",
+          "zh": "他们都很好。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "I also like the dining hall.",
+          "zh": "我也喜欢食堂。",
+          "words": [
+            {
+              "w": "dining hall",
+              "pos": "phr.",
+              "zh": "食堂"
+            }
           ]
         },
         {
           "para": 4,
-          "en": "I also like the dining hall. There are a lot of tables and chairs, big televisions and ping-pong tables.",
-          "zh": "我也喜欢食堂。那里有很多桌椅、大电视和乒乓球桌。",
-          "words": [
-            { "w": "dining hall", "pos": "phr.", "zh": "食堂" }
-          ]
+          "en": "There are a lot of tables and chairs, big televisions and ping-pong tables.",
+          "zh": "那里有很多桌椅、大电视和乒乓球桌。",
+          "words": []
         },
         {
           "para": 4,
@@ -831,7 +1324,11 @@ window.JINAN_PAPERS.push({
           "en": "There is a lost and found case near the dining hall.",
           "zh": "食堂附近有一个失物招领处。",
           "words": [
-            { "w": "lost and found case", "pos": "phr.", "zh": "失物招领箱/处" }
+            {
+              "w": "lost and found case",
+              "pos": "phr.",
+              "zh": "失物招领箱/处"
+            }
           ]
         },
         {
@@ -839,9 +1336,21 @@ window.JINAN_PAPERS.push({
           "en": "If you lose your things, you can put a lost notice with your name and phone number on the bulletin board (宣传栏).",
           "zh": "如果你丢了东西，你可以把写有自己姓名和电话号码的寻物启事贴在宣传栏上。",
           "words": [
-            { "w": "lose", "pos": "v.", "zh": "丢失" },
-            { "w": "notice", "pos": "n.", "zh": "启事；通知" },
-            { "w": "bulletin board", "pos": "phr.", "zh": "宣传栏" }
+            {
+              "w": "lose",
+              "pos": "v.",
+              "zh": "丢失"
+            },
+            {
+              "w": "notice",
+              "pos": "n.",
+              "zh": "启事；通知"
+            },
+            {
+              "w": "bulletin board",
+              "pos": "phr.",
+              "zh": "宣传栏"
+            }
           ]
         },
         {
@@ -855,7 +1364,11 @@ window.JINAN_PAPERS.push({
           "en": "All in all, I love my school.",
           "zh": "总而言之，我爱我的学校。",
           "words": [
-            { "w": "all in all", "pos": "phr.", "zh": "总而言之" }
+            {
+              "w": "all in all",
+              "pos": "phr.",
+              "zh": "总而言之"
+            }
           ]
         }
       ]
@@ -896,10 +1409,22 @@ window.JINAN_PAPERS.push({
           "id": "16",
           "stem": "What color is the school bus according to the text?",
           "options": [
-            { "key": "A", "text": "Red." },
-            { "key": "B", "text": "Yellow." },
-            { "key": "C", "text": "Orange." },
-            { "key": "D", "text": "Purple." }
+            {
+              "key": "A",
+              "text": "Red."
+            },
+            {
+              "key": "B",
+              "text": "Yellow."
+            },
+            {
+              "key": "C",
+              "text": "Orange."
+            },
+            {
+              "key": "D",
+              "text": "Purple."
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -924,10 +1449,22 @@ window.JINAN_PAPERS.push({
           "id": "17",
           "stem": "According to the text, which color is considered \"magical\"?",
           "options": [
-            { "key": "A", "text": "Blue." },
-            { "key": "B", "text": "Green." },
-            { "key": "C", "text": "Purple." },
-            { "key": "D", "text": "Orange." }
+            {
+              "key": "A",
+              "text": "Blue."
+            },
+            {
+              "key": "B",
+              "text": "Green."
+            },
+            {
+              "key": "C",
+              "text": "Purple."
+            },
+            {
+              "key": "D",
+              "text": "Orange."
+            }
           ],
           "answer": "C",
           "score": 2,
@@ -953,10 +1490,22 @@ window.JINAN_PAPERS.push({
           "id": "18",
           "stem": "How does green make us feel?",
           "options": [
-            { "key": "A", "text": "Exciting." },
-            { "key": "B", "text": "Happy." },
-            { "key": "C", "text": "Bright." },
-            { "key": "D", "text": "Fresh." }
+            {
+              "key": "A",
+              "text": "Exciting."
+            },
+            {
+              "key": "B",
+              "text": "Happy."
+            },
+            {
+              "key": "C",
+              "text": "Bright."
+            },
+            {
+              "key": "D",
+              "text": "Fresh."
+            }
           ],
           "answer": "D",
           "score": 2,
@@ -981,10 +1530,22 @@ window.JINAN_PAPERS.push({
           "id": "19",
           "stem": "What does the underlined word \"explore\" mean in Chinese?",
           "options": [
-            { "key": "A", "text": "探索" },
-            { "key": "B", "text": "制造" },
-            { "key": "C", "text": "选择" },
-            { "key": "D", "text": "使用" }
+            {
+              "key": "A",
+              "text": "探索"
+            },
+            {
+              "key": "B",
+              "text": "制造"
+            },
+            {
+              "key": "C",
+              "text": "选择"
+            },
+            {
+              "key": "D",
+              "text": "使用"
+            }
           ],
           "answer": "A",
           "score": 2,
@@ -1009,10 +1570,22 @@ window.JINAN_PAPERS.push({
           "id": "20",
           "stem": "What is the main idea of the passage about colors?",
           "options": [
-            { "key": "A", "text": "Colors can change with seasons." },
-            { "key": "B", "text": "Colors are only found in nature." },
-            { "key": "C", "text": "Colors bring different feelings to our life." },
-            { "key": "D", "text": "Colors are divided into two groups: light and dark." }
+            {
+              "key": "A",
+              "text": "Colors can change with seasons."
+            },
+            {
+              "key": "B",
+              "text": "Colors are only found in nature."
+            },
+            {
+              "key": "C",
+              "text": "Colors bring different feelings to our life."
+            },
+            {
+              "key": "D",
+              "text": "Colors are divided into two groups: light and dark."
+            }
           ],
           "answer": "C",
           "score": 2,
@@ -1041,52 +1614,114 @@ window.JINAN_PAPERS.push({
           "en": "In our world, there are so many beautiful colors that make life colorful and exciting.",
           "zh": "在我们的世界里，有如此多美丽的颜色，它们让生活多姿多彩、令人兴奋。",
           "words": [
-            { "w": "colorful", "pos": "adj.", "zh": "五彩缤纷的" },
-            { "w": "exciting", "pos": "adj.", "zh": "令人兴奋的" }
+            {
+              "w": "colorful",
+              "pos": "adj.",
+              "zh": "五彩缤纷的"
+            },
+            {
+              "w": "exciting",
+              "pos": "adj.",
+              "zh": "令人兴奋的"
+            }
           ]
         },
         {
           "para": 1,
-          "en": "Let's explore some of these colors.",
+          "en": "Let's <u>explore</u> some of these colors.",
           "zh": "让我们一起来探索其中的一些颜色吧。",
           "words": [
-            { "w": "explore", "pos": "v.", "zh": "探索" }
+            {
+              "w": "explore",
+              "pos": "v.",
+              "zh": "探索"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "Red, yellow and orange are warm colors. Red is the color of love.",
-          "zh": "红色、黄色和橙色是暖色。红色是爱的颜色。",
+          "en": "Red, yellow and orange are warm colors.",
+          "zh": "红色、黄色和橙色是暖色。",
           "words": [
-            { "w": "warm", "pos": "adj.", "zh": "温暖的" }
+            {
+              "w": "warm",
+              "pos": "adj.",
+              "zh": "温暖的"
+            }
           ]
+        },
+        {
+          "para": 2,
+          "en": "Red is the color of love.",
+          "zh": "红色是爱的颜色。",
+          "words": []
         },
         {
           "para": 2,
           "en": "It's the color of a ripe (成熟的) apple and a red rose.",
           "zh": "它是成熟苹果和红玫瑰的颜色。",
           "words": [
-            { "w": "ripe", "pos": "adj.", "zh": "成熟的" },
-            { "w": "rose", "pos": "n.", "zh": "玫瑰" }
+            {
+              "w": "ripe",
+              "pos": "adj.",
+              "zh": "成熟的"
+            },
+            {
+              "w": "rose",
+              "pos": "n.",
+              "zh": "玫瑰"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "Yellow is the color of the sun. It's bright and cheerful, like a field of yellow flowers or a school bus taking children to exciting places.",
-          "zh": "黄色是太阳的颜色。它明亮而欢快，就像一片黄色的花海，或者一辆载着孩子们驶向精彩地方的校车。",
+          "en": "Yellow is the color of the sun.",
+          "zh": "黄色是太阳的颜色。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "It's bright and cheerful, like a field of yellow flowers or a school bus taking children to exciting places.",
+          "zh": "它明亮而欢快，就像一片黄色的花海，或者一辆载着孩子们驶向精彩地方的校车。",
           "words": [
-            { "w": "bright", "pos": "adj.", "zh": "明亮的" },
-            { "w": "cheerful", "pos": "adj.", "zh": "欢快的；愉快的" },
-            { "w": "field", "pos": "n.", "zh": "田野；场地" }
+            {
+              "w": "bright",
+              "pos": "adj.",
+              "zh": "明亮的"
+            },
+            {
+              "w": "cheerful",
+              "pos": "adj.",
+              "zh": "欢快的；愉快的"
+            },
+            {
+              "w": "field",
+              "pos": "n.",
+              "zh": "田野；场地"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "Orange is a warm color. It's the color of a delicious orange fruit and a beautiful sunset.",
-          "zh": "橙色是一种暖色。它是美味橙子和美丽日落的颜色。",
+          "en": "Orange is a warm color.",
+          "zh": "橙色是一种暖色。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "It's the color of a delicious orange fruit and a beautiful sunset.",
+          "zh": "它是美味橙子和美丽日落的颜色。",
           "words": [
-            { "w": "delicious", "pos": "adj.", "zh": "美味的" },
-            { "w": "sunset", "pos": "n.", "zh": "日落" }
+            {
+              "w": "delicious",
+              "pos": "adj.",
+              "zh": "美味的"
+            },
+            {
+              "w": "sunset",
+              "pos": "n.",
+              "zh": "日落"
+            }
           ]
         },
         {
@@ -1097,40 +1732,114 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Blue, green and purple are cool colors. Blue is the color of the sky on a clear day and the deep ocean.",
-          "zh": "蓝色、绿色和紫色是冷色。蓝色是晴朗天空和深邃海洋的颜色。",
+          "en": "Blue, green and purple are cool colors.",
+          "zh": "蓝色、绿色和紫色是冷色。",
           "words": [
-            { "w": "cool", "pos": "adj.", "zh": "冷色调的；凉爽的" },
-            { "w": "clear", "pos": "adj.", "zh": "晴朗的" },
-            { "w": "ocean", "pos": "n.", "zh": "海洋" }
+            {
+              "w": "cool",
+              "pos": "adj.",
+              "zh": "冷色调的；凉爽的"
+            }
           ]
         },
         {
           "para": 3,
-          "en": "It's calm (平静的). When you look up, you might see a blue bird flying high above.",
-          "zh": "它是平静的。当你抬头看时，你可能会看到一只蓝色的鸟儿在高空飞翔。",
+          "en": "Blue is the color of the sky on a clear day and the deep ocean.",
+          "zh": "蓝色是晴朗天空和深邃海洋的颜色。",
           "words": [
-            { "w": "calm", "pos": "adj.", "zh": "平静的" }
+            {
+              "w": "clear",
+              "pos": "adj.",
+              "zh": "晴朗的"
+            },
+            {
+              "w": "ocean",
+              "pos": "n.",
+              "zh": "海洋"
+            }
           ]
         },
         {
           "para": 3,
-          "en": "Green is the color of nature. It's the leaves on the trees, the grass in the park, and the vegetables we eat.",
-          "zh": "绿色是大自然的颜色。它是树上的叶子、公园里的青草，也是我们吃的蔬菜。",
+          "en": "It's calm (平静的).",
+          "zh": "它是平静的。",
           "words": [
-            { "w": "nature", "pos": "n.", "zh": "大自然" },
-            { "w": "leaf", "pos": "n.", "zh": "树叶（复数 leaves）" },
-            { "w": "vegetable", "pos": "n.", "zh": "蔬菜" }
+            {
+              "w": "calm",
+              "pos": "adj.",
+              "zh": "平静的"
+            }
           ]
         },
         {
           "para": 3,
-          "en": "Green makes us feel fresh. Purple is a magical color. It's the color of grapes.",
-          "zh": "绿色让我们感到清新。紫色是一种神奇的颜色。它是葡萄的颜色。",
+          "en": "When you look up, you might see a blue bird flying high above.",
+          "zh": "当你抬头看时，你可能会看到一只蓝色的鸟儿在高空飞翔。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Green is the color of nature.",
+          "zh": "绿色是大自然的颜色。",
           "words": [
-            { "w": "fresh", "pos": "adj.", "zh": "清新的" },
-            { "w": "magical", "pos": "adj.", "zh": "神奇的" },
-            { "w": "grape", "pos": "n.", "zh": "葡萄" }
+            {
+              "w": "nature",
+              "pos": "n.",
+              "zh": "大自然"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "It's the leaves on the trees, the grass in the park, and the vegetables we eat.",
+          "zh": "它是树上的叶子、公园里的青草，也是我们吃的蔬菜。",
+          "words": [
+            {
+              "w": "leaf",
+              "pos": "n.",
+              "zh": "树叶（复数 leaves）"
+            },
+            {
+              "w": "vegetable",
+              "pos": "n.",
+              "zh": "蔬菜"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Green makes us feel fresh.",
+          "zh": "绿色让我们感到清新。",
+          "words": [
+            {
+              "w": "fresh",
+              "pos": "adj.",
+              "zh": "清新的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Purple is a magical color.",
+          "zh": "紫色是一种神奇的颜色。",
+          "words": [
+            {
+              "w": "magical",
+              "pos": "adj.",
+              "zh": "神奇的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "It's the color of grapes.",
+          "zh": "它是葡萄的颜色。",
+          "words": [
+            {
+              "w": "grape",
+              "pos": "n.",
+              "zh": "葡萄"
+            }
           ]
         },
         {
@@ -1138,7 +1847,11 @@ window.JINAN_PAPERS.push({
           "en": "Life is like a beautiful painting, filled with all these colors and more.",
           "zh": "生活就像一幅美丽的画卷，充满了所有这些色彩以及更多颜色。",
           "words": [
-            { "w": "painting", "pos": "n.", "zh": "画；绘画" }
+            {
+              "w": "painting",
+              "pos": "n.",
+              "zh": "画；绘画"
+            }
           ]
         },
         {
@@ -1146,7 +1859,11 @@ window.JINAN_PAPERS.push({
           "en": "Each color brings its own feelings.",
           "zh": "每一种颜色都带来它独特的感受。",
           "words": [
-            { "w": "feeling", "pos": "n.", "zh": "感受；情感" }
+            {
+              "w": "feeling",
+              "pos": "n.",
+              "zh": "感受；情感"
+            }
           ]
         }
       ]
@@ -1156,9 +1873,9 @@ window.JINAN_PAPERS.push({
       "title": "第二部分 阅读 · 第二节 阅读理解七选五（Tom 参观农场）",
       "subtitle": "共5小题，每小题2分，满分10分。根据短文内容，从短文后的选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
       "type": "gap75",
-      "passageTitle": "Tom's Trip to MaDonald's Farm",
+      "passageTitle": "Tom's Trip to MacDonald's Farm",
       "passage": [
-        "Hello, I'm Tom. I go to MaDonald's farm today. There is a vegetable garden and a fruit garden on the farm. ____21____ The potatoes are big and brown. The tomatoes are red, yellow and green. ____22____ The green beans are so long and green. Then I go to the fruit garden. The watermelons are so big and sweet. ____23____ But the grapes are green and small. They are not ready. There is an animal field, too. There are white horses and black horses. Look! ____24____ No, they aren't. They are hens. The hens are fat. ____25____ They baa and baa (咩咩叫) everywhere. The farm is so fun. I like it very much."
+        "Hello, I'm Tom. I go to MacDonald's farm today. There is a vegetable garden and a fruit garden on the farm. ____21____ The potatoes are big and brown. The tomatoes are red, yellow and green. ____22____ The green beans are so long and green. Then I go to the fruit garden. The watermelons are so big and sweet. ____23____ But the grapes are green and small. They are not ready. There is an animal field, too. There are white horses and black horses. Look! ____24____ No, they aren't. They are hens. The hens are fat. ____25____ They baa and baa (咩咩叫) everywhere. The farm is so fun. I like it very much."
       ],
       "handout": {
         "title": "阅读七选五 · 游记空间顺序与问答/拟声词衔接讲义",
@@ -1179,13 +1896,41 @@ window.JINAN_PAPERS.push({
         "tips": "七选五解题紧扣四大信号词：顺序词（First ↔ Then）、类别归属（蔬菜/水果/动物）、单复数一致（Are those ↔ No, they aren't）和生活常识（baa ↔ sheep）。"
       },
       "sharedOptions": [
-        { "key": "A", "text": "The strawberries are red and sweet.", "zh": "草莓又红又甜。" },
-        { "key": "B", "text": "First I go to the vegetable garden.", "zh": "首先我去了菜园。" },
-        { "key": "C", "text": "There are many cows on the farm.", "zh": "农场里有许多奶牛。" },
-        { "key": "D", "text": "Are those ducks?", "zh": "那些是鸭子吗？" },
-        { "key": "E", "text": "They are tasty (美味的).", "zh": "它们很美味。" },
-        { "key": "F", "text": "Is that a goose?", "zh": "那是一只鹅吗？" },
-        { "key": "G", "text": "I can see fourteen sheep over there.", "zh": "我能看到那边有十四只绵羊。" }
+        {
+          "key": "A",
+          "text": "The strawberries are red and sweet.",
+          "zh": "草莓又红又甜。"
+        },
+        {
+          "key": "B",
+          "text": "First I go to the vegetable garden.",
+          "zh": "首先我去了菜园。"
+        },
+        {
+          "key": "C",
+          "text": "There are many cows on the farm.",
+          "zh": "农场里有许多奶牛。"
+        },
+        {
+          "key": "D",
+          "text": "Are those ducks?",
+          "zh": "那些是鸭子吗？"
+        },
+        {
+          "key": "E",
+          "text": "They are tasty (美味的).",
+          "zh": "它们很美味。"
+        },
+        {
+          "key": "F",
+          "text": "Is that a goose?",
+          "zh": "那是一只鹅吗？"
+        },
+        {
+          "key": "G",
+          "text": "I can see fourteen sheep over there.",
+          "zh": "我能看到那边有十四只绵羊。"
+        }
       ],
       "questions": [
         {
@@ -1271,28 +2016,74 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Hello, I'm Tom. I go to MaDonald's farm today.",
-          "zh": "你好，我是汤姆。我今天去了麦克唐纳的农场。",
+          "en": "Hello, I'm Tom.",
+          "zh": "你好，我是汤姆。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "I go to MacDonald's farm today.",
+          "zh": "我今天去了麦克唐纳的农场。",
           "words": [
-            { "w": "farm", "pos": "n.", "zh": "农场" }
+            {
+              "w": "farm",
+              "pos": "n.",
+              "zh": "农场"
+            }
           ]
         },
         {
           "para": 1,
-          "en": "There is a vegetable garden and a fruit garden on the farm. [[21|First I go to the vegetable garden.]]",
-          "zh": "农场里有一个菜园和一个果园。首先我去了菜园。",
+          "en": "There is a vegetable garden and a fruit garden on the farm.",
+          "zh": "农场里有一个菜园和一个果园。",
           "words": [
-            { "w": "vegetable garden", "pos": "phr.", "zh": "菜园" }
+            {
+              "w": "vegetable garden",
+              "pos": "phr.",
+              "zh": "菜园"
+            }
           ]
         },
         {
           "para": 1,
-          "en": "The potatoes are big and brown. The tomatoes are red, yellow and green. [[22|They are tasty (美味的).]]",
-          "zh": "土豆又大又呈棕色。西红柿有红色的、黄色的和绿色的。它们很美味。",
+          "en": "[[21|First I go to the vegetable garden.]]",
+          "zh": "首先我去了菜园。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "The potatoes are big and brown.",
+          "zh": "土豆又大又呈棕色。",
           "words": [
-            { "w": "potato", "pos": "n.", "zh": "土豆" },
-            { "w": "tomato", "pos": "n.", "zh": "西红柿" },
-            { "w": "tasty", "pos": "adj.", "zh": "美味的" }
+            {
+              "w": "potato",
+              "pos": "n.",
+              "zh": "土豆"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "The tomatoes are red, yellow and green.",
+          "zh": "西红柿有红色的、黄色的和绿色的。",
+          "words": [
+            {
+              "w": "tomato",
+              "pos": "n.",
+              "zh": "西红柿"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "[[22|They are tasty (美味的).]]",
+          "zh": "它们很美味。",
+          "words": [
+            {
+              "w": "tasty",
+              "pos": "adj.",
+              "zh": "美味的"
+            }
           ]
         },
         {
@@ -1300,56 +2091,155 @@ window.JINAN_PAPERS.push({
           "en": "The green beans are so long and green.",
           "zh": "四季豆又长又绿。",
           "words": [
-            { "w": "green bean", "pos": "phr.", "zh": "四季豆；青豆" }
+            {
+              "w": "green bean",
+              "pos": "phr.",
+              "zh": "四季豆；青豆"
+            }
           ]
         },
         {
           "para": 1,
-          "en": "Then I go to the fruit garden. The watermelons are so big and sweet. [[23|The strawberries are red and sweet.]]",
-          "zh": "接着我去了果园。西瓜又大又甜。草莓又红又甜。",
+          "en": "Then I go to the fruit garden.",
+          "zh": "接着我去了果园。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "The watermelons are so big and sweet.",
+          "zh": "西瓜又大又甜。",
           "words": [
-            { "w": "watermelon", "pos": "n.", "zh": "西瓜" },
-            { "w": "strawberry", "pos": "n.", "zh": "草莓" }
+            {
+              "w": "watermelon",
+              "pos": "n.",
+              "zh": "西瓜"
+            }
           ]
         },
         {
           "para": 1,
-          "en": "But the grapes are green and small. They are not ready.",
-          "zh": "但是葡萄又绿又小。它们还没有成熟。",
+          "en": "[[23|The strawberries are red and sweet.]]",
+          "zh": "草莓又红又甜。",
           "words": [
-            { "w": "ready", "pos": "adj.", "zh": "准备好的；成熟的" }
+            {
+              "w": "strawberry",
+              "pos": "n.",
+              "zh": "草莓"
+            }
           ]
         },
         {
           "para": 1,
-          "en": "There is an animal field, too. There are white horses and black horses.",
-          "zh": "那里还有一片动物区。有白马和黑马。",
+          "en": "But the grapes are green and small.",
+          "zh": "但是葡萄又绿又小。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "They are not ready.",
+          "zh": "它们还没有成熟。",
           "words": [
-            { "w": "horse", "pos": "n.", "zh": "马" }
+            {
+              "w": "ready",
+              "pos": "adj.",
+              "zh": "准备好的；成熟的"
+            }
           ]
         },
         {
           "para": 1,
-          "en": "Look! [[24|Are those ducks?]] No, they aren't. They are hens. The hens are fat.",
-          "zh": "看！那些是鸭子吗？不，它们不是。它们是母鸡。母鸡很胖。",
+          "en": "There is an animal field, too.",
+          "zh": "那里还有一片动物区。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "There are white horses and black horses.",
+          "zh": "有白马和黑马。",
           "words": [
-            { "w": "duck", "pos": "n.", "zh": "鸭子" },
-            { "w": "hen", "pos": "n.", "zh": "母鸡" }
+            {
+              "w": "horse",
+              "pos": "n.",
+              "zh": "马"
+            }
           ]
         },
         {
           "para": 1,
-          "en": "[[25|I can see fourteen sheep over there.]] They baa and baa (咩咩叫) everywhere.",
-          "zh": "我能看到那边有十四只绵羊。它们到处咩咩地叫。",
+          "en": "Look!",
+          "zh": "看！",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "[[24|Are those ducks?]]",
+          "zh": "那些是鸭子吗？",
           "words": [
-            { "w": "sheep", "pos": "n.", "zh": "绵羊" },
-            { "w": "everywhere", "pos": "adv.", "zh": "到处" }
+            {
+              "w": "duck",
+              "pos": "n.",
+              "zh": "鸭子"
+            }
           ]
         },
         {
           "para": 1,
-          "en": "The farm is so fun. I like it very much.",
-          "zh": "这个农场太有趣了。我非常喜欢它。",
+          "en": "No, they aren't.",
+          "zh": "不，它们不是。",
+          "words": [
+            {
+              "w": "hen",
+              "pos": "n.",
+              "zh": "母鸡"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "They are hens.",
+          "zh": "它们是母鸡。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "The hens are fat.",
+          "zh": "母鸡很胖。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "[[25|I can see fourteen sheep over there.]]",
+          "zh": "我能看到那边有十四只绵羊。",
+          "words": [
+            {
+              "w": "sheep",
+              "pos": "n.",
+              "zh": "绵羊"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "They baa and baa (咩咩叫) everywhere.",
+          "zh": "它们到处咩咩地叫。",
+          "words": [
+            {
+              "w": "everywhere",
+              "pos": "adv.",
+              "zh": "到处"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "The farm is so fun.",
+          "zh": "这个农场太有趣了。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "I like it very much.",
+          "zh": "我非常喜欢它。",
           "words": []
         }
       ]
@@ -1381,10 +2271,22 @@ window.JINAN_PAPERS.push({
           "id": "26",
           "stem": "请选择填入第 26 空的最佳选项：",
           "options": [
-            { "key": "A", "text": "Nice to meet you." },
-            { "key": "B", "text": "How are you today?" },
-            { "key": "C", "text": "May I know your name?" },
-            { "key": "D", "text": "Are you Grace?" }
+            {
+              "key": "A",
+              "text": "Nice to meet you."
+            },
+            {
+              "key": "B",
+              "text": "How are you today?"
+            },
+            {
+              "key": "C",
+              "text": "May I know your name?"
+            },
+            {
+              "key": "D",
+              "text": "Are you Grace?"
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -1408,10 +2310,22 @@ window.JINAN_PAPERS.push({
           "id": "27",
           "stem": "请选择填入第 27 空的最佳选项：",
           "options": [
-            { "key": "A", "text": "Are you American?" },
-            { "key": "B", "text": "Where are you from?" },
-            { "key": "C", "text": "How old are you?" },
-            { "key": "D", "text": "Are you OK?" }
+            {
+              "key": "A",
+              "text": "Are you American?"
+            },
+            {
+              "key": "B",
+              "text": "Where are you from?"
+            },
+            {
+              "key": "C",
+              "text": "How old are you?"
+            },
+            {
+              "key": "D",
+              "text": "Are you OK?"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -1435,10 +2349,22 @@ window.JINAN_PAPERS.push({
           "id": "28",
           "stem": "请选择填入第 28 空的最佳选项：",
           "options": [
-            { "key": "A", "text": "What grade are you in?" },
-            { "key": "B", "text": "Are you in Class 2?" },
-            { "key": "C", "text": "What class are you in?" },
-            { "key": "D", "text": "I am in Class 2." }
+            {
+              "key": "A",
+              "text": "What grade are you in?"
+            },
+            {
+              "key": "B",
+              "text": "Are you in Class 2?"
+            },
+            {
+              "key": "C",
+              "text": "What class are you in?"
+            },
+            {
+              "key": "D",
+              "text": "I am in Class 2."
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -1462,10 +2388,22 @@ window.JINAN_PAPERS.push({
           "id": "29",
           "stem": "请选择填入第 29 空的最佳选项：",
           "options": [
-            { "key": "A", "text": "Mr Lu is my Chinese teacher." },
-            { "key": "B", "text": "Who is your Chinese teacher?" },
-            { "key": "C", "text": "Who is Mr Lu?" },
-            { "key": "D", "text": "Where is Mr Lu?" }
+            {
+              "key": "A",
+              "text": "Mr Lu is my Chinese teacher."
+            },
+            {
+              "key": "B",
+              "text": "Who is your Chinese teacher?"
+            },
+            {
+              "key": "C",
+              "text": "Who is Mr Lu?"
+            },
+            {
+              "key": "D",
+              "text": "Where is Mr Lu?"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -1489,10 +2427,22 @@ window.JINAN_PAPERS.push({
           "id": "30",
           "stem": "请选择填入第 30 空的最佳选项：",
           "options": [
-            { "key": "A", "text": "Thank you." },
-            { "key": "B", "text": "That's the bell." },
-            { "key": "C", "text": "You are welcome." },
-            { "key": "D", "text": "Goodbye!" }
+            {
+              "key": "A",
+              "text": "Thank you."
+            },
+            {
+              "key": "B",
+              "text": "That's the bell."
+            },
+            {
+              "key": "C",
+              "text": "You are welcome."
+            },
+            {
+              "key": "D",
+              "text": "Goodbye!"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -1517,7 +2467,7 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "A: Good morning! [[26|May I know your name?]]",
+          "en": "A: Good morning! [[26|May I know your name?]].",
           "zh": "A：早上好！请问我能知道你的名字吗？",
           "words": []
         },
@@ -1532,7 +2482,11 @@ window.JINAN_PAPERS.push({
           "en": "A: I'm Zhong Xiaohua. You can call me Xiaohua. [[27|Are you American?]]",
           "zh": "A：我是钟小华。你可以叫我小华。你是美国人吗？",
           "words": [
-            { "w": "American", "pos": "adj.", "zh": "美国的；美国人的" }
+            {
+              "w": "American",
+              "pos": "adj.",
+              "zh": "美国的；美国人的"
+            }
           ]
         },
         {
@@ -1540,7 +2494,11 @@ window.JINAN_PAPERS.push({
           "en": "B: No, I'm from the UK. I lived in London before I came here.",
           "zh": "B：不，我来自英国。来这里之前我住在伦敦。",
           "words": [
-            { "w": "the UK", "pos": "n.", "zh": "英国" }
+            {
+              "w": "the UK",
+              "pos": "n.",
+              "zh": "英国"
+            }
           ]
         },
         {
@@ -1566,7 +2524,11 @@ window.JINAN_PAPERS.push({
           "en": "B: That is to say we have the same Chinese teacher.",
           "zh": "B：也就是说我们有同一位语文老师。",
           "words": [
-            { "w": "that is to say", "pos": "phr.", "zh": "也就是说" }
+            {
+              "w": "that is to say",
+              "pos": "phr.",
+              "zh": "也就是说"
+            }
           ]
         },
         {
@@ -1574,7 +2536,11 @@ window.JINAN_PAPERS.push({
           "en": "A: Bingo! [[30|That's the bell.]] Let's go to class!",
           "zh": "A：答对了！上课铃响了。我们去上课吧！",
           "words": [
-            { "w": "bell", "pos": "n.", "zh": "铃声；钟声" }
+            {
+              "w": "bell",
+              "pos": "n.",
+              "zh": "铃声；钟声"
+            }
           ]
         },
         {
@@ -1622,10 +2588,22 @@ window.JINAN_PAPERS.push({
           "id": "31",
           "stem": "31.",
           "options": [
-            { "key": "A", "text": "trip" },
-            { "key": "B", "text": "park" },
-            { "key": "C", "text": "bed" },
-            { "key": "D", "text": "school" }
+            {
+              "key": "A",
+              "text": "trip"
+            },
+            {
+              "key": "B",
+              "text": "park"
+            },
+            {
+              "key": "C",
+              "text": "bed"
+            },
+            {
+              "key": "D",
+              "text": "school"
+            }
           ],
           "answer": "D",
           "score": 1,
@@ -1649,10 +2627,22 @@ window.JINAN_PAPERS.push({
           "id": "32",
           "stem": "32.",
           "options": [
-            { "key": "A", "text": "buy" },
-            { "key": "B", "text": "sell" },
-            { "key": "C", "text": "play" },
-            { "key": "D", "text": "find" }
+            {
+              "key": "A",
+              "text": "buy"
+            },
+            {
+              "key": "B",
+              "text": "sell"
+            },
+            {
+              "key": "C",
+              "text": "play"
+            },
+            {
+              "key": "D",
+              "text": "find"
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -1676,10 +2666,22 @@ window.JINAN_PAPERS.push({
           "id": "33",
           "stem": "33.",
           "options": [
-            { "key": "A", "text": "helps" },
-            { "key": "B", "text": "talks" },
-            { "key": "C", "text": "takes" },
-            { "key": "D", "text": "asks" }
+            {
+              "key": "A",
+              "text": "helps"
+            },
+            {
+              "key": "B",
+              "text": "talks"
+            },
+            {
+              "key": "C",
+              "text": "takes"
+            },
+            {
+              "key": "D",
+              "text": "asks"
+            }
           ],
           "answer": "D",
           "score": 1,
@@ -1703,10 +2705,22 @@ window.JINAN_PAPERS.push({
           "id": "34",
           "stem": "34.",
           "options": [
-            { "key": "A", "text": "lessons" },
-            { "key": "B", "text": "things" },
-            { "key": "C", "text": "classes" },
-            { "key": "D", "text": "subjects" }
+            {
+              "key": "A",
+              "text": "lessons"
+            },
+            {
+              "key": "B",
+              "text": "things"
+            },
+            {
+              "key": "C",
+              "text": "classes"
+            },
+            {
+              "key": "D",
+              "text": "subjects"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -1730,10 +2744,22 @@ window.JINAN_PAPERS.push({
           "id": "35",
           "stem": "35.",
           "options": [
-            { "key": "A", "text": "tidy" },
-            { "key": "B", "text": "happy" },
-            { "key": "C", "text": "healthy" },
-            { "key": "D", "text": "free" }
+            {
+              "key": "A",
+              "text": "tidy"
+            },
+            {
+              "key": "B",
+              "text": "happy"
+            },
+            {
+              "key": "C",
+              "text": "healthy"
+            },
+            {
+              "key": "D",
+              "text": "free"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -1757,10 +2783,22 @@ window.JINAN_PAPERS.push({
           "id": "36",
           "stem": "36.",
           "options": [
-            { "key": "A", "text": "let" },
-            { "key": "B", "text": "need" },
-            { "key": "C", "text": "want" },
-            { "key": "D", "text": "see" }
+            {
+              "key": "A",
+              "text": "let"
+            },
+            {
+              "key": "B",
+              "text": "need"
+            },
+            {
+              "key": "C",
+              "text": "want"
+            },
+            {
+              "key": "D",
+              "text": "see"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -1784,10 +2822,22 @@ window.JINAN_PAPERS.push({
           "id": "37",
           "stem": "37.",
           "options": [
-            { "key": "A", "text": "how" },
-            { "key": "B", "text": "where" },
-            { "key": "C", "text": "what" },
-            { "key": "D", "text": "who" }
+            {
+              "key": "A",
+              "text": "how"
+            },
+            {
+              "key": "B",
+              "text": "where"
+            },
+            {
+              "key": "C",
+              "text": "what"
+            },
+            {
+              "key": "D",
+              "text": "who"
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -1811,10 +2861,22 @@ window.JINAN_PAPERS.push({
           "id": "38",
           "stem": "38.",
           "options": [
-            { "key": "A", "text": "but" },
-            { "key": "B", "text": "or" },
-            { "key": "C", "text": "and" },
-            { "key": "D", "text": "so" }
+            {
+              "key": "A",
+              "text": "but"
+            },
+            {
+              "key": "B",
+              "text": "or"
+            },
+            {
+              "key": "C",
+              "text": "and"
+            },
+            {
+              "key": "D",
+              "text": "so"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -1839,10 +2901,22 @@ window.JINAN_PAPERS.push({
           "id": "39",
           "stem": "39.",
           "options": [
-            { "key": "A", "text": "books" },
-            { "key": "B", "text": "clothes" },
-            { "key": "C", "text": "games" },
-            { "key": "D", "text": "cards" }
+            {
+              "key": "A",
+              "text": "books"
+            },
+            {
+              "key": "B",
+              "text": "clothes"
+            },
+            {
+              "key": "C",
+              "text": "games"
+            },
+            {
+              "key": "D",
+              "text": "cards"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -1867,10 +2941,22 @@ window.JINAN_PAPERS.push({
           "id": "40",
           "stem": "40.",
           "options": [
-            { "key": "A", "text": "Well" },
-            { "key": "B", "text": "Right" },
-            { "key": "C", "text": "Sure" },
-            { "key": "D", "text": "Really" }
+            {
+              "key": "A",
+              "text": "Well"
+            },
+            {
+              "key": "B",
+              "text": "Right"
+            },
+            {
+              "key": "C",
+              "text": "Sure"
+            },
+            {
+              "key": "D",
+              "text": "Really"
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -1894,10 +2980,22 @@ window.JINAN_PAPERS.push({
           "id": "41",
           "stem": "41.",
           "options": [
-            { "key": "A", "text": "When" },
-            { "key": "B", "text": "Who" },
-            { "key": "C", "text": "How" },
-            { "key": "D", "text": "Why" }
+            {
+              "key": "A",
+              "text": "When"
+            },
+            {
+              "key": "B",
+              "text": "Who"
+            },
+            {
+              "key": "C",
+              "text": "How"
+            },
+            {
+              "key": "D",
+              "text": "Why"
+            }
           ],
           "answer": "D",
           "score": 1,
@@ -1921,10 +3019,22 @@ window.JINAN_PAPERS.push({
           "id": "42",
           "stem": "42.",
           "options": [
-            { "key": "A", "text": "can" },
-            { "key": "B", "text": "must" },
-            { "key": "C", "text": "need" },
-            { "key": "D", "text": "will" }
+            {
+              "key": "A",
+              "text": "can"
+            },
+            {
+              "key": "B",
+              "text": "must"
+            },
+            {
+              "key": "C",
+              "text": "need"
+            },
+            {
+              "key": "D",
+              "text": "will"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -1948,10 +3058,22 @@ window.JINAN_PAPERS.push({
           "id": "43",
           "stem": "43.",
           "options": [
-            { "key": "A", "text": "test" },
-            { "key": "B", "text": "time" },
-            { "key": "C", "text": "look" },
-            { "key": "D", "text": "day" }
+            {
+              "key": "A",
+              "text": "test"
+            },
+            {
+              "key": "B",
+              "text": "time"
+            },
+            {
+              "key": "C",
+              "text": "look"
+            },
+            {
+              "key": "D",
+              "text": "day"
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -1975,10 +3097,22 @@ window.JINAN_PAPERS.push({
           "id": "44",
           "stem": "44.",
           "options": [
-            { "key": "A", "text": "have" },
-            { "key": "B", "text": "get" },
-            { "key": "C", "text": "call" },
-            { "key": "D", "text": "help" }
+            {
+              "key": "A",
+              "text": "have"
+            },
+            {
+              "key": "B",
+              "text": "get"
+            },
+            {
+              "key": "C",
+              "text": "call"
+            },
+            {
+              "key": "D",
+              "text": "help"
+            }
           ],
           "answer": "D",
           "score": 1,
@@ -2003,10 +3137,22 @@ window.JINAN_PAPERS.push({
           "id": "45",
           "stem": "45.",
           "options": [
-            { "key": "A", "text": "like" },
-            { "key": "B", "text": "finish" },
-            { "key": "C", "text": "take" },
-            { "key": "D", "text": "think" }
+            {
+              "key": "A",
+              "text": "like"
+            },
+            {
+              "key": "B",
+              "text": "finish"
+            },
+            {
+              "key": "C",
+              "text": "take"
+            },
+            {
+              "key": "D",
+              "text": "think"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -2030,8 +3176,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "It's Sunday today. Peter doesn't go to [[31|school]].",
-          "zh": "今天是星期天。彼得不用去上学。",
+          "en": "It's Sunday today.",
+          "zh": "今天是星期天。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Peter doesn't go to [[31|school]].",
+          "zh": "彼得不用去上学。",
           "words": []
         },
         {
@@ -2039,14 +3191,34 @@ window.JINAN_PAPERS.push({
           "en": "Now he is free at home and he wants to [[32|play]] computer games, but his mother Mrs. Smith [[33|asks]] him to do his Chinese homework first.",
           "zh": "现在他在家有空，想玩电脑游戏，但他的妈妈史密斯夫人要求他先写语文作业。",
           "words": [
-            { "w": "free", "pos": "adj.", "zh": "空闲的" },
-            { "w": "ask sb. to do sth.", "pos": "phr.", "zh": "要求某人做某事" }
+            {
+              "w": "free",
+              "pos": "adj.",
+              "zh": "空闲的"
+            },
+            {
+              "w": "ask sb. to do sth.",
+              "pos": "phr.",
+              "zh": "要求某人做某事"
+            }
           ]
         },
         {
           "para": 1,
-          "en": "Then he can do the [[34|things]] he likes. Peter isn't [[35|happy]]. He asks, \"Mom, do you love me?\"",
-          "zh": "然后他才可以做自己喜欢的事情。彼得不开心了。他问：“妈妈，你爱我吗？”",
+          "en": "Then he can do the [[34|things]] he likes.",
+          "zh": "然后他才可以做自己喜欢的事情。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Peter isn't [[35|happy]].",
+          "zh": "彼得不开心了。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "He asks, \"Mom, do you love me?\"",
+          "zh": "他问：“妈妈，你爱我吗？”",
           "words": []
         },
         {
@@ -2057,43 +3229,102 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"Then why don't you [[36|let]] me play computer games? Why can't I do [[37|what]] I want?",
-          "zh": "“那你为什么不让我玩电脑游戏？为什么我不能做我想做的事？",
+          "en": "\"Then why don't you [[36|let]] me play computer games?",
+          "zh": "“那你为什么不让我玩电脑游戏？",
           "words": [
-            { "w": "let", "pos": "v.", "zh": "让；允许" }
+            {
+              "w": "let",
+              "pos": "v.",
+              "zh": "让；允许"
+            }
           ]
         },
         {
           "para": 3,
-          "en": "Homework is important [[38|but]] boring. I like computer games,\" says Peter.",
-          "zh": "作业虽然重要但是很无聊。我喜欢电脑游戏，”彼得说。",
+          "en": "Why can't I do [[37|what]] I want?",
+          "zh": "为什么我不能做我想做的事？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Homework is important [[38|but]] boring.",
+          "zh": "作业虽然重要但是很无聊。",
           "words": [
-            { "w": "important", "pos": "adj.", "zh": "重要的" },
-            { "w": "boring", "pos": "adj.", "zh": "无聊的" }
+            {
+              "w": "important",
+              "pos": "adj.",
+              "zh": "重要的"
+            },
+            {
+              "w": "boring",
+              "pos": "adj.",
+              "zh": "无聊的"
+            }
           ]
+        },
+        {
+          "para": 3,
+          "en": "I like computer games,\" says Peter.",
+          "zh": "我喜欢电脑游戏，”彼得说。",
+          "words": []
         },
         {
           "para": 4,
           "en": "Mrs. Smith puts Peter's [[39|clothes]] on the sofa and asks him, \"Dear, do you love me?\" Peter says, \"[[40|Sure]].\"",
           "zh": "史密斯夫人把彼得的衣服放到沙发上，问他：“亲爱的，你爱我吗？”彼得说：“当然。”",
           "words": [
-            { "w": "clothes", "pos": "n.", "zh": "衣服；衣物" },
-            { "w": "sofa", "pos": "n.", "zh": "沙发" }
+            {
+              "w": "clothes",
+              "pos": "n.",
+              "zh": "衣服；衣物"
+            },
+            {
+              "w": "sofa",
+              "pos": "n.",
+              "zh": "沙发"
+            }
           ]
         },
         {
           "para": 5,
-          "en": "Then Mrs. Smith says, \"Great! Dear, I don't want to do the washing because I don't like it. So I don't want to wash (洗) your socks.",
-          "zh": "然后史密斯夫人说：“太好了！亲爱的，我不想洗衣服，因为我不喜欢洗衣服。所以我不想洗你的袜子。",
+          "en": "Then Mrs. Smith says, \"Great!",
+          "zh": "然后史密斯夫人说：“太好了！",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Dear, I don't want to do the washing because I don't like it.",
+          "zh": "亲爱的，我不想洗衣服，因为我不喜欢洗衣服。",
           "words": [
-            { "w": "do the washing", "pos": "phr.", "zh": "洗衣服" },
-            { "w": "sock", "pos": "n.", "zh": "袜子" }
+            {
+              "w": "do the washing",
+              "pos": "phr.",
+              "zh": "洗衣服"
+            }
           ]
         },
         {
           "para": 5,
-          "en": "[[41|Why]] do you always ask me to wash them? And you [[42|can]] play computer games after you wash them.\"",
-          "zh": "你为什么总是让我洗它们呢？而且你洗完袜子后就可以玩电脑游戏了。”",
+          "en": "So I don't want to wash (洗) your socks.",
+          "zh": "所以我不想洗你的袜子。",
+          "words": [
+            {
+              "w": "sock",
+              "pos": "n.",
+              "zh": "袜子"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "[[41|Why]] do you always ask me to wash them?",
+          "zh": "你为什么总是让我洗它们呢？",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "And you [[42|can]] play computer games after you wash them.\"",
+          "zh": "而且你洗完袜子后就可以玩电脑游戏了。”",
           "words": []
         },
         {
@@ -2101,32 +3332,77 @@ window.JINAN_PAPERS.push({
           "en": "Then Peter has a good [[43|look]] at all the socks on the sofa.",
           "zh": "接着，彼得仔细看了一眼沙发上所有的袜子。",
           "words": [
-            { "w": "have a good look at", "pos": "phr.", "zh": "好好看一看" }
+            {
+              "w": "have a good look at",
+              "pos": "phr.",
+              "zh": "好好看一看"
+            }
           ]
         },
         {
           "para": 6,
-          "en": "His face gets red and he says, \"Mom, I am very sorry. I should [[44|help]] you do some housework at home.",
-          "zh": "他的脸红了，说：“妈妈，我非常抱歉。我在家应该帮你做些家务。",
+          "en": "His face gets red and he says, \"Mom, I am very sorry.",
+          "zh": "他的脸红了，说：“妈妈，我非常抱歉。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "I should [[44|help]] you do some housework at home.",
+          "zh": "我在家应该帮你做些家务。",
           "words": [
-            { "w": "housework", "pos": "n.", "zh": "家务" }
+            {
+              "w": "housework",
+              "pos": "n.",
+              "zh": "家务"
+            }
           ]
         },
         {
           "para": 6,
-          "en": "Let's do it together. Then I'll [[45|finish]] my homework. I love you.\"",
-          "zh": "我们一起做吧。然后我会完成我的作业。我爱你。”",
+          "en": "Let's do it together.",
+          "zh": "我们一起做吧。",
           "words": [
-            { "w": "together", "pos": "adv.", "zh": "一起" },
-            { "w": "finish", "pos": "v.", "zh": "完成" }
+            {
+              "w": "together",
+              "pos": "adv.",
+              "zh": "一起"
+            }
           ]
+        },
+        {
+          "para": 6,
+          "en": "Then I'll [[45|finish]] my homework.",
+          "zh": "然后我会完成我的作业。",
+          "words": [
+            {
+              "w": "finish",
+              "pos": "v.",
+              "zh": "完成"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "I love you.\"",
+          "zh": "我爱你。”",
+          "words": []
         },
         {
           "para": 7,
-          "en": "What a nice boy! What a clever mother!",
-          "zh": "多好的男孩！多聪明的妈妈！",
+          "en": "What a nice boy!",
+          "zh": "多好的男孩！",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "What a clever mother!",
+          "zh": "多聪明的妈妈！",
           "words": [
-            { "w": "clever", "pos": "adj.", "zh": "聪明的" }
+            {
+              "w": "clever",
+              "pos": "adj.",
+              "zh": "聪明的"
+            }
           ]
         }
       ]
@@ -2157,7 +3433,9 @@ window.JINAN_PAPERS.push({
           "id": "46",
           "stem": "My sister likes music and she can play ________ erhu really well.",
           "answer": "the",
-          "accept": [ "the" ],
+          "accept": [
+            "the"
+          ],
           "score": 1.5,
           "knowledgePoint": "冠词用法 · 演奏乐器前加定冠词 the（play the erhu）",
           "analysis": "空格后为乐器名词 erhu（二胡）。英语中表示演奏乐器时，动词 play 与乐器名词之间须加定冠词 the（如 play the piano / play the guitar / play the erhu），区别于球类运动前不加冠词。参考答案：the。",
@@ -2175,16 +3453,40 @@ window.JINAN_PAPERS.push({
             "zh": "我妹妹喜欢音乐，而且她拉二胡拉得非常好。",
             "ask": "空格前面是 play（演奏），后面是 erhu（二胡），中间没有给括号提示，说明缺一个小词（比如冠词或介词）。\n说演奏某种乐器时，play 和乐器名字中间要加 the，二胡也是乐器，所以填 the。\nthe 没有变形，直接小写填进去。",
             "parts": [
-              [ "My sister likes music", "我妹妹喜欢音乐", "My sister 是我妹妹，likes music 是喜欢音乐。" ],
-              [ "and she can play", "而且她拉", "play 在乐器前面表示弹、拉、吹等演奏动作。" ],
-              [ "the", "", "play the + 乐器是固定搭配，表示演奏某种乐器，乐器前面要加 the，中文里不用把 the 译出来。" ],
-              [ "erhu", "二胡", "erhu 是中国传统乐器二胡。" ],
-              [ "really well.", "拉得非常好", "really 是非常，well 是好，修饰拉二胡拉得怎么样。" ]
+              [
+                "My sister likes music",
+                "我妹妹喜欢音乐",
+                "My sister 是我妹妹，likes music 是喜欢音乐。"
+              ],
+              [
+                "and she can play",
+                "而且她拉",
+                "play 在乐器前面表示弹、拉、吹等演奏动作。"
+              ],
+              [
+                "the",
+                "",
+                "play the + 乐器是固定搭配，表示演奏某种乐器，乐器前面要加 the，中文里不用把 the 译出来。"
+              ],
+              [
+                "erhu",
+                "二胡",
+                "erhu 是中国传统乐器二胡。"
+              ],
+              [
+                "really well.",
+                "拉得非常好",
+                "really 是非常，well 是好，修饰拉二胡拉得怎么样。"
+              ]
             ],
             "e": "容易错填 a 或不填。打球类不加 the（如 play basketball），但演奏乐器要加 the（如 play the erhu、play the piano）。",
             "k": "演奏乐器：play + the + 乐器",
             "w": [
-              [ "play the erhu", "phr.", "拉二胡" ]
+              [
+                "play the erhu",
+                "phr.",
+                "拉二胡"
+              ]
             ]
           }
         },
@@ -2192,7 +3494,9 @@ window.JINAN_PAPERS.push({
           "id": "47",
           "stem": "—How old ________ (be) your sister? —She's 10 years old.",
           "answer": "is",
-          "accept": [ "is" ],
+          "accept": [
+            "is"
+          ],
           "score": 1.5,
           "knowledgePoint": "be 动词主谓一致 · 单数主语用 is",
           "analysis": "根据答语“She's 10 years old.”可知句子用一般现在时，问句主语 your sister 为单数第三人称，be 动词应用 is。参考答案：is。",
@@ -2210,15 +3514,35 @@ window.JINAN_PAPERS.push({
             "zh": "——你的妹妹多大了？——她十岁了。",
             "ask": "这是问年龄的句子，How old（多大）后面缺一个 be 动词，括号里给了 be。\n答句用 She's（她是），说明说的是现在的情况，用一般现在时。\n问句的主语（问的那个人）是 your sister（你的妹妹），只有一个人，所以 be 变成 is。",
             "parts": [
-              [ "How old", "多大", "How old 用来问年龄。" ],
-              [ "is", "", "主语 your sister 只有一个人，一般现在时用 is，中文问“多大了”里不单独译出“是”。" ],
-              [ "your sister?", "你的妹妹", "your sister 是你的妹妹，是一个人。" ],
-              [ "She's 10 years old.", "她十岁了", "She's 是 She is 的缩写，10 years old 是十岁。" ]
+              [
+                "How old",
+                "多大",
+                "How old 用来问年龄。"
+              ],
+              [
+                "is",
+                "",
+                "主语 your sister 只有一个人，一般现在时用 is，中文问“多大了”里不单独译出“是”。"
+              ],
+              [
+                "your sister?",
+                "你的妹妹",
+                "your sister 是你的妹妹，是一个人。"
+              ],
+              [
+                "She's 10 years old.",
+                "她十岁了",
+                "She's 是 She is 的缩写，10 years old 是十岁。"
+              ]
             ],
             "e": "最容易错写成 are。不要一看到 your 就用 are，要看后面的名词 sister 只有一个人，所以用 is。",
             "k": "问一个人的年龄：How old is + 单数人?",
             "w": [
-              [ "how old", "phr.", "多大（问年龄）" ]
+              [
+                "how old",
+                "phr.",
+                "多大（问年龄）"
+              ]
             ]
           }
         },
@@ -2226,7 +3550,9 @@ window.JINAN_PAPERS.push({
           "id": "48",
           "stem": "Here are some important notices. Can you put ________ (they) up on the blackboard?",
           "answer": "them",
-          "accept": [ "them" ],
+          "accept": [
+            "them"
+          ],
           "score": 1.5,
           "knowledgePoint": "人称代词宾格 · 动词短语 put ... up 的代词位置与格",
           "analysis": "put ... up 为“动词 + 副词”型短语，意为“张贴；挂起”，人称代词作宾语须置于动词 put 之后、副词 up 之前，且须用宾格形式。they 的宾格为 them，指代前句的 some important notices。参考答案：them。",
@@ -2245,17 +3571,45 @@ window.JINAN_PAPERS.push({
             "zh": "这里有一些重要的通知。你能把它们张贴在黑板上吗？",
             "ask": "空格在动词 put（放、贴）后面，前面说了 some important notices（一些重要的通知），这里要用代词指代这些通知。\n括号里给的是 they（它们），用在句子开头当主语；放在动词 put 后面时，要换成 them。\nput ... up 是固定搭配，意思是“张贴”，代词要放在 put 和 up 中间。",
             "parts": [
-              [ "Here are some important notices.", "这里有一些重要的通知", "important 是重要的，notices 是通知，有很多条，所以用 are。" ],
-              [ "Can you", "你能", "Can you 用来礼貌地请别人帮忙，后面接动词原形。" ],
-              [ "put", "把", "put ... up 是固定搭配“张贴”。" ],
-              [ "them", "它们", "they 放在动词 put 后面要变成 them，指代上一句的 some important notices（一些重要的通知）。" ],
-              [ "up on the blackboard?", "张贴在黑板上吗", "on the blackboard 是在黑板上。" ]
+              [
+                "Here are some important notices.",
+                "这里有一些重要的通知",
+                "important 是重要的，notices 是通知，有很多条，所以用 are。"
+              ],
+              [
+                "Can you",
+                "你能",
+                "Can you 用来礼貌地请别人帮忙，后面接动词原形。"
+              ],
+              [
+                "put",
+                "把",
+                "put ... up 是固定搭配“张贴”。"
+              ],
+              [
+                "them",
+                "它们",
+                "they 放在动词 put 后面要变成 them，指代上一句的 some important notices（一些重要的通知）。"
+              ],
+              [
+                "up on the blackboard?",
+                "张贴在黑板上吗",
+                "on the blackboard 是在黑板上。"
+              ]
             ],
             "e": "不要直接填 they 或 their。放在动词（如 put、help、like）后面时，“它们”要用 them。",
             "k": "张贴它们：put them up（动词后面用 them，不用 they）",
             "w": [
-              [ "put up", "phr.", "张贴；挂起" ],
-              [ "notice", "n.", "通知；布告" ]
+              [
+                "put up",
+                "phr.",
+                "张贴；挂起"
+              ],
+              [
+                "notice",
+                "n.",
+                "通知；布告"
+              ]
             ]
           }
         },
@@ -2263,7 +3617,9 @@ window.JINAN_PAPERS.push({
           "id": "49",
           "stem": "My brother ________ (go) hiking every Sunday.",
           "answer": "goes",
-          "accept": [ "goes" ],
+          "accept": [
+            "goes"
+          ],
           "score": 1.5,
           "knowledgePoint": "一般现在时 · 第三人称单数动词变化（go → goes）",
           "analysis": "时间状语 every Sunday（每个星期天）表明动作是经常性、习惯性行为，应用一般现在时；主语 My brother 是第三人称单数，以字母 o 结尾的动词 go 变第三人称单数须加 -es，即 goes。参考答案：goes。",
@@ -2281,15 +3637,35 @@ window.JINAN_PAPERS.push({
             "zh": "我的哥哥每个星期天都去远足。",
             "ask": "空格前面是主语 My brother（我的哥哥），后面是 hiking（远足），中间缺一个动词。\n句尾的 every Sunday（每个星期天）说明这是每周都做的习惯，用一般现在时。\n主语 My brother 是一个人，相当于 he（他），所以动词 go 后面要加 es，变成 goes。",
             "parts": [
-              [ "My brother", "我的哥哥", "My brother 只有一个人，是这句话的主语。" ],
-              [ "goes", "去", "原形是 go（去）。因为主语 My brother 是一个人，说的又是每周常做的事，go 以 o 结尾，要加 es 变成 goes。" ],
-              [ "hiking", "远足", "go hiking 是固定搭配“去远足”。" ],
-              [ "every Sunday.", "每个星期天", "every Sunday 是每个星期天，说明经常发生。" ]
+              [
+                "My brother",
+                "我的哥哥",
+                "My brother 只有一个人，是这句话的主语。"
+              ],
+              [
+                "goes",
+                "去",
+                "原形是 go（去）。因为主语 My brother 是一个人，说的又是每周常做的事，go 以 o 结尾，要加 es 变成 goes。"
+              ],
+              [
+                "hiking",
+                "远足",
+                "go hiking 是固定搭配“去远足”。"
+              ],
+              [
+                "every Sunday.",
+                "每个星期天",
+                "every Sunday 是每个星期天，说明经常发生。"
+              ]
             ],
             "e": "容易错填原形 go 或拼错成 gos。记住 go 加 es 变成 goes。",
             "k": "经常做某事：单数主语 + 动词加 s 或 es（go → goes）",
             "w": [
-              [ "go hiking", "phr.", "去远足" ]
+              [
+                "go hiking",
+                "phr.",
+                "去远足"
+              ]
             ]
           }
         },
@@ -2297,7 +3673,10 @@ window.JINAN_PAPERS.push({
           "id": "50",
           "stem": "These are my ________ (grandfather) plants and flowers. He likes gardening very much.",
           "answer": "grandfather's",
-          "accept": [ "grandfather's", "grandfather’s" ],
+          "accept": [
+            "grandfather's",
+            "grandfather’s"
+          ],
           "score": 1.5,
           "knowledgePoint": "名词所有格 · 单数名词后加 's（grandfather's）",
           "analysis": "空格后为名词短语 plants and flowers（植物和花），结合后句“He likes gardening very much.”（他非常喜欢园艺）可知这些花草属于“我爷爷的”，故单数名词 grandfather 须变为所有格形式 grandfather's。参考答案：grandfather's。",
@@ -2316,17 +3695,45 @@ window.JINAN_PAPERS.push({
             "zh": "这些是我爷爷的植物和花朵。他非常喜欢园艺。",
             "ask": "空格前面是 my（我的），后面是 plants and flowers（植物和花朵），中间要表达“爷爷的”。\n后面一句话用了 He（他），说明这里说的是一位爷爷，是单数。\n表示“某人的”，在单数人名或称呼后面加 's，所以 grandfather 变成 grandfather's。",
             "parts": [
-              [ "These are", "这些是", "These 是这些，后面有植物和花，所以用 are。" ],
-              [ "my", "我", "my 是我的，和后面的 grandfather's 连起来就是“我爷爷的”。" ],
-              [ "grandfather's", "爷爷的", "原形是 grandfather（爷爷），在词尾加上 's 表示“爷爷的”，说明花草是谁的。" ],
-              [ "plants and flowers.", "植物和花朵", "plant 是植物，flower 是花朵，都用了复数。" ],
-              [ "He likes gardening very much.", "他非常喜欢园艺", "He 指前面提到的爷爷，gardening 是园艺。" ]
+              [
+                "These are",
+                "这些是",
+                "These 是这些，后面有植物和花，所以用 are。"
+              ],
+              [
+                "my",
+                "我",
+                "my 是我的，和后面的 grandfather's 连起来就是“我爷爷的”。"
+              ],
+              [
+                "grandfather's",
+                "爷爷的",
+                "原形是 grandfather（爷爷），在词尾加上 's 表示“爷爷的”，说明花草是谁的。"
+              ],
+              [
+                "plants and flowers.",
+                "植物和花朵",
+                "plant 是植物，flower 是花朵，都用了复数。"
+              ],
+              [
+                "He likes gardening very much.",
+                "他非常喜欢园艺",
+                "He 指前面提到的爷爷，gardening 是园艺。"
+              ]
             ],
             "e": "不要忘了写上面的撇号写成 grandfathers，也不要把撇号写到 s 后面写成 grandfathers'。",
             "k": "表示“某人的……”：单数称呼 + 's + 东西",
             "w": [
-              [ "grandfather", "n.", "爷爷；外公" ],
-              [ "gardening", "n.", "园艺" ]
+              [
+                "grandfather",
+                "n.",
+                "爷爷；外公"
+              ],
+              [
+                "gardening",
+                "n.",
+                "园艺"
+              ]
             ]
           }
         },
@@ -2334,7 +3741,9 @@ window.JINAN_PAPERS.push({
           "id": "51",
           "stem": "My grandpa spends much time ________ (fish) by the lake.",
           "answer": "fishing",
-          "accept": [ "fishing" ],
+          "accept": [
+            "fishing"
+          ],
           "score": 1.5,
           "knowledgePoint": "固定动词搭配 · spend time doing sth.",
           "analysis": "考查人教版新七上核心句型 spend + 时间 + (in) doing sth.，意为“花时间做某事”。句中动词 fish（钓鱼）须变为动名词形式 fishing。参考答案：fishing。",
@@ -2353,16 +3762,40 @@ window.JINAN_PAPERS.push({
             "zh": "我的爷爷花很多时间在湖边钓鱼。",
             "ask": "空格前面是 spends much time（花很多时间），括号里给的是动词 fish（钓鱼）。\n“花时间做某事”是固定搭配 spend + 时间 + 动词的 -ing 形式。\n所以直接把 fish 加上 ing，变成 fishing。",
             "parts": [
-              [ "My grandpa", "我的爷爷", "My grandpa 是我的爷爷，是句子的主语。" ],
-              [ "spends much time", "花很多时间", "spend 是花时间，主语爷爷是一个人，所以加 s 写成 spends，much time 是很多时间。" ],
-              [ "fishing", "钓鱼", "原形是 fish（钓鱼），因为前面有 spend + 时间，后面动词要加 ing 变成 fishing。" ],
-              [ "by the lake.", "在湖边", "by the lake 是在湖边。" ]
+              [
+                "My grandpa",
+                "我的爷爷",
+                "My grandpa 是我的爷爷，是句子的主语。"
+              ],
+              [
+                "spends much time",
+                "花很多时间",
+                "spend 是花时间，主语爷爷是一个人，所以加 s 写成 spends，much time 是很多时间。"
+              ],
+              [
+                "fishing",
+                "钓鱼",
+                "原形是 fish（钓鱼），因为前面有 spend + 时间，后面动词要加 ing 变成 fishing。"
+              ],
+              [
+                "by the lake.",
+                "在湖边",
+                "by the lake 是在湖边。"
+              ]
             ],
             "e": "最容易错写成 to fish 或原形 fish。记住 spend 后面接时间时，后面的动词要加 ing。",
             "k": "花时间做某事：spend + 时间 + 动词 -ing",
             "w": [
-              [ "spend", "v.", "花（时间或钱）" ],
-              [ "fish", "v.", "钓鱼" ]
+              [
+                "spend",
+                "v.",
+                "花（时间或钱）"
+              ],
+              [
+                "fish",
+                "v.",
+                "钓鱼"
+              ]
             ]
           }
         },
@@ -2370,7 +3803,9 @@ window.JINAN_PAPERS.push({
           "id": "52",
           "stem": "It's a good way to end the day by reading books ________ night.",
           "answer": "at",
-          "accept": [ "at" ],
+          "accept": [
+            "at"
+          ],
           "score": 1.5,
           "knowledgePoint": "时间介词固定搭配 · at night",
           "analysis": "空格后为名词 night（夜晚），前面无冠词。英语中表示“在夜晚”固定用介词短语 at night（而 in the morning / in the afternoon / in the evening 用 in + the）。参考答案：at。",
@@ -2389,17 +3824,45 @@ window.JINAN_PAPERS.push({
             "zh": "在夜晚通过读书来结束一天是一个好方法。",
             "ask": "空格后面是 night（夜晚），前面没有括号提示，缺一个表示时间的介词。\n英语里说“在夜晚”是固定搭配 at night，所以填 at。\nat 是介词，直接小写填入即可。",
             "parts": [
-              [ "It's a good way", "是一个好方法", "a good way 是一个好方法。" ],
-              [ "to end the day", "来结束一天", "end 是结束，the day 是一天。" ],
-              [ "by reading books", "通过读书", "by 表示通过某种方式，后面动词加 ing，read 写成 reading。" ],
-              [ "at", "在", "at night 是固定搭配“在夜晚”，night 前面没有 the，所以用 at，不用 in。" ],
-              [ "night.", "夜晚", "night 是夜晚。" ]
+              [
+                "It's a good way",
+                "是一个好方法",
+                "a good way 是一个好方法。"
+              ],
+              [
+                "to end the day",
+                "来结束一天",
+                "end 是结束，the day 是一天。"
+              ],
+              [
+                "by reading books",
+                "通过读书",
+                "by 表示通过某种方式，后面动词加 ing，read 写成 reading。"
+              ],
+              [
+                "at",
+                "在",
+                "at night 是固定搭配“在夜晚”，night 前面没有 the，所以用 at，不用 in。"
+              ],
+              [
+                "night.",
+                "夜晚",
+                "night 是夜晚。"
+              ]
             ],
             "e": "容易错填 in 或 on。记住 in the morning / afternoon / evening 用 in，at noon 和 at night 用 at。",
             "k": "在夜晚：at night",
             "w": [
-              [ "at night", "phr.", "在夜晚" ],
-              [ "end", "v.", "结束" ]
+              [
+                "at night",
+                "phr.",
+                "在夜晚"
+              ],
+              [
+                "end",
+                "v.",
+                "结束"
+              ]
             ]
           }
         },
@@ -2407,7 +3870,9 @@ window.JINAN_PAPERS.push({
           "id": "53",
           "stem": "Teng Fei's mother can play the piano ________ (real) well.",
           "answer": "really",
-          "accept": [ "really" ],
+          "accept": [
+            "really"
+          ],
           "score": 1.5,
           "knowledgePoint": "词性转换 · 形容词 real 变副词 really 修饰副词 well",
           "analysis": "空格修饰句末副词 well（好地），须用副词形式。形容词 real（真正的）直接加 -ly 变为副词 really（非常；真正地），构成课本高频表达 really well（非常好）。参考答案：really。",
@@ -2426,16 +3891,40 @@ window.JINAN_PAPERS.push({
             "zh": "腾飞的妈妈弹钢琴弹得非常好。",
             "ask": "空格后面是副词 well（好），空格要说“多么好、非常好”，修饰副词要用副词。\n括号里给的是形容词 real（真正的），在后面加上 ly 变成副词 really，意思是“非常”。\n注意 real 本身就有一个 l，再加 ly 一共有两个 l。",
             "parts": [
-              [ "Teng Fei's mother", "腾飞的妈妈", "Teng Fei's 是腾飞的，mother 是妈妈。" ],
-              [ "can play the piano", "弹钢琴", "can 是能够，play the piano 是弹钢琴，乐器前加 the。" ],
-              [ "really", "非常", "原形是形容词 real，后面加 ly 变成副词 really，用来修饰后面的 well，表示程度很深。" ],
-              [ "well.", "好", "well 是副词“好地”，说明弹钢琴弹得怎么样。" ]
+              [
+                "Teng Fei's mother",
+                "腾飞的妈妈",
+                "Teng Fei's 是腾飞的，mother 是妈妈。"
+              ],
+              [
+                "can play the piano",
+                "弹钢琴",
+                "can 是能够，play the piano 是弹钢琴，乐器前加 the。"
+              ],
+              [
+                "really",
+                "非常",
+                "原形是形容词 real，后面加 ly 变成副词 really，用来修饰后面的 well，表示程度很深。"
+              ],
+              [
+                "well.",
+                "好",
+                "well 是副词“好地”，说明弹钢琴弹得怎么样。"
+              ]
             ],
             "e": "容易错写成 realy（少了一个 l），或者直接照抄形容词 real。",
             "k": "形容词变副词修饰副词：real + ly → really well（非常好）",
             "w": [
-              [ "really", "adv.", "非常；真正地" ],
-              [ "play the piano", "phr.", "弹钢琴" ]
+              [
+                "really",
+                "adv.",
+                "非常；真正地"
+              ],
+              [
+                "play the piano",
+                "phr.",
+                "弹钢琴"
+              ]
             ]
           }
         },
@@ -2443,7 +3932,9 @@ window.JINAN_PAPERS.push({
           "id": "54",
           "stem": "I love school because there are a lot of fun ________ (activity) at school.",
           "answer": "activities",
-          "accept": [ "activities" ],
+          "accept": [
+            "activities"
+          ],
           "score": 1.5,
           "knowledgePoint": "可数名词复数变化 · 辅音字母 + y 结尾变 y 为 i 加 es",
           "analysis": "句中 there are a lot of（有许多）后接可数名词复数形式。activity（活动）是以辅音字母 t 加 y 结尾的可数名词，变复数须把 y 改为 i 再加 -es，即 activities。参考答案：activities。",
@@ -2462,17 +3953,45 @@ window.JINAN_PAPERS.push({
             "zh": "我爱学校，因为学校里有很多有趣的活动。",
             "ask": "空格前面是 there are a lot of fun（有很多有趣的），后面要填一个名词，说有很多有趣的“活动”。\n括号里给的是单数名词 activity（活动）。因为前面有 are 和 a lot of（很多），说明不止一个活动，要变成复数。\nactivity 的最后两个字母是 t 和 y，变复数时要把 y 改成 i，再加 es，写成 activities。",
             "parts": [
-              [ "I love school because", "我爱学校，因为", "because 是因为，后面说喜欢学校的原因。" ],
-              [ "there are a lot of", "有很多", "there are 是某处有（不止一个），a lot of 是很多。" ],
-              [ "fun", "有趣的", "fun 在这里作形容词，意思是有趣的。" ],
-              [ "activities", "活动", "原形是 activity（活动）。前面有 are 和 a lot of，要用复数，把末尾的 y 改成 i 再加 es，变成 activities。" ],
-              [ "at school.", "学校里", "at school 是在学校里。" ]
+              [
+                "I love school because",
+                "我爱学校，因为",
+                "because 是因为，后面说喜欢学校的原因。"
+              ],
+              [
+                "there are a lot of",
+                "有很多",
+                "there are 是某处有（不止一个），a lot of 是很多。"
+              ],
+              [
+                "fun",
+                "有趣的",
+                "fun 在这里作形容词，意思是有趣的。"
+              ],
+              [
+                "activities",
+                "活动",
+                "原形是 activity（活动）。前面有 are 和 a lot of，要用复数，把末尾的 y 改成 i 再加 es，变成 activities。"
+              ],
+              [
+                "at school.",
+                "学校里",
+                "at school 是在学校里。"
+              ]
             ],
             "e": "不要直接加 s 写成 activitys，也不要不变化照抄 activity。",
             "k": "辅音字母 + y 结尾的可数名词变复数：去 y 改 ies（activity → activities）",
             "w": [
-              [ "activity", "n.", "活动（复数 activities）" ],
-              [ "a lot of", "phr.", "许多；大量" ]
+              [
+                "activity",
+                "n.",
+                "活动（复数 activities）"
+              ],
+              [
+                "a lot of",
+                "phr.",
+                "许多；大量"
+              ]
             ]
           }
         },
@@ -2480,7 +3999,9 @@ window.JINAN_PAPERS.push({
           "id": "55",
           "stem": "Sarah would like ________ (take) a photo of the cute dog.",
           "answer": "to take",
-          "accept": [ "to take" ],
+          "accept": [
+            "to take"
+          ],
           "score": 1.5,
           "knowledgePoint": "固定动词搭配 · would like to do sth.",
           "analysis": "考查人教版新七上核心短语 would like to do sth.，意为“想要做某事”，其后必须接动词不定式 to + 动词原形。故填 to take（take a photo 拍照）。参考答案：to take。",
@@ -2499,17 +4020,45 @@ window.JINAN_PAPERS.push({
             "zh": "萨拉想要给这只可爱的狗拍一张照片。",
             "ask": "空格前面是 would like（想要），括号里给的是动词 take（拍、拿）。\n“想要做某事”是固定搭配 would like to + 动词原形。\n所以在 take 前面加上 to，填 to take。",
             "parts": [
-              [ "Sarah", "萨拉", "Sarah 是人名，作句子的主语。" ],
-              [ "would like", "想要", "would like 是想要，语气礼貌，不管主语是谁都不变。" ],
-              [ "to take", "拍", "原形是 take，would like 后面要接 to + 动词原形，所以写成 to take。take a photo 是固定搭配“拍一张照片”。" ],
-              [ "a photo of", "一张照片", "a photo of 是“……的一张照片”。" ],
-              [ "the cute dog.", "给这只可爱的狗", "cute 是可爱的，dog 是狗。" ]
+              [
+                "Sarah",
+                "萨拉",
+                "Sarah 是人名，作句子的主语。"
+              ],
+              [
+                "would like",
+                "想要",
+                "would like 是想要，语气礼貌，不管主语是谁都不变。"
+              ],
+              [
+                "to take",
+                "拍",
+                "原形是 take，would like 后面要接 to + 动词原形，所以写成 to take。take a photo 是固定搭配“拍一张照片”。"
+              ],
+              [
+                "a photo of",
+                "一张照片",
+                "a photo of 是“……的一张照片”。"
+              ],
+              [
+                "the cute dog.",
+                "给这只可爱的狗",
+                "cute 是可爱的，dog 是狗。"
+              ]
             ],
             "e": "最容易错写成 taking 或直接填原形 take。看见 would like 后面接动词，前面一定要加 to。",
             "k": "想要做某事：would like to + 动词原形",
             "w": [
-              [ "would like", "phr.", "想要（后接 to + 动词原形）" ],
-              [ "take a photo", "phr.", "拍照" ]
+              [
+                "would like",
+                "phr.",
+                "想要（后接 to + 动词原形）"
+              ],
+              [
+                "take a photo",
+                "phr.",
+                "拍照"
+              ]
             ]
           }
         }
@@ -2569,19 +4118,45 @@ window.JINAN_PAPERS.push({
             "see": "图里有一张床，床上面平放着一条裤子。",
             "ask": "A 问 Where are the trousers?（裤子在哪里？），B 要看图回答裤子的位置：在床上。\n问句用了 are the trousers，说明说的是现在的位置，用一般现在时，而且 trousers（裤子）要按复数来回答，用 They are 开头。",
             "parts": [
-              [ "They", "它们", "trousers（裤子）在英语里是复数，回答时用 They（它们）代替 the trousers，不用 It。" ],
-              [ "are", "", "主语是复数 They，所以用 are，不用 is。中文里“它们在床上”不单独译出“是”。" ],
-              [ "on the bed.", "在床上", "on 是在……上面，the bed 是那张床，合起来是“在床上”。" ]
+              [
+                "They",
+                "它们",
+                "trousers（裤子）在英语里是复数，回答时用 They（它们）代替 the trousers，不用 It。"
+              ],
+              [
+                "are",
+                "",
+                "主语是复数 They，所以用 are，不用 is。中文里“它们在床上”不单独译出“是”。"
+              ],
+              [
+                "on the bed.",
+                "在床上",
+                "on 是在……上面，the bed 是那张床，合起来是“在床上”。"
+              ]
             ],
             "also": [
-              [ "They're on the bed.", "They're 是 They are 的缩写，意思完全一样" ],
-              [ "The trousers are on the bed.", "不用 They，直接写 The trousers" ]
+              [
+                "They're on the bed.",
+                "They're 是 They are 的缩写，意思完全一样"
+              ],
+              [
+                "The trousers are on the bed.",
+                "不用 They，直接写 The trousers"
+              ]
             ],
             "e": "最容易错的是写成 It is on the bed（裤子是复数，不能用 It is），或者只写 On the bed（少了主语和动词，不是完整句子）。",
             "k": "回答复数物品的位置：They are + 方位介词 + 地方.",
             "w": [
-              [ "trousers", "n.", "裤子（常用复数）" ],
-              [ "on the bed", "phr.", "在床上" ]
+              [
+                "trousers",
+                "n.",
+                "裤子（常用复数）"
+              ],
+              [
+                "on the bed",
+                "phr.",
+                "在床上"
+              ]
             ]
           },
           "stemZh": "A：裤子在哪里？\nB：______。"
@@ -2623,20 +4198,50 @@ window.JINAN_PAPERS.push({
             "see": "图里是一块教室牌子，上面写着“七年级四班”。",
             "ask": "A 问 What class is Tom in?（汤姆在哪个班？），B 要看图回答汤姆所在的班级和年级。\nTom（汤姆）是男孩，回答时用 He（他）代替，用一般现在时 He is in 开头。",
             "parts": [
-              [ "He is", "他在", "He（他）指 A 句里的 Tom（汤姆），主语是一个人，用 is。" ],
-              [ "in", "", "在哪个班前面要加介词 in，这里和前面的 He is 合起来表达“他在”。" ],
-              [ "Class 4,", "四班", "英语里先说班再说年级，Class（班）首字母要大写，后面加逗号。" ],
-              [ "Grade 7.", "七年级", "Grade（年级）首字母也要大写，放在班级后面。" ]
+              [
+                "He is",
+                "他在",
+                "He（他）指 A 句里的 Tom（汤姆），主语是一个人，用 is。"
+              ],
+              [
+                "in",
+                "",
+                "在哪个班前面要加介词 in，这里和前面的 He is 合起来表达“他在”。"
+              ],
+              [
+                "Class 4,",
+                "四班",
+                "英语里先说班再说年级，Class（班）首字母要大写，后面加逗号。"
+              ],
+              [
+                "Grade 7.",
+                "七年级",
+                "Grade（年级）首字母也要大写，放在班级后面。"
+              ]
             ],
             "also": [
-              [ "He is in Class Four, Grade Seven.", "把数字写成英文单词 Four 和 Seven，首字母也要大写" ],
-              [ "Tom is in Class 4, Grade 7.", "不用 He，直接用 Tom 作主语" ]
+              [
+                "He is in Class Four, Grade Seven.",
+                "把数字写成英文单词 Four 和 Seven，首字母也要大写"
+              ],
+              [
+                "Tom is in Class 4, Grade 7.",
+                "不用 He，直接用 Tom 作主语"
+              ]
             ],
             "e": "最容易错的是照中文顺序写成 Grade 7, Class 4，或者忘了把 Class 和 Grade 的首字母大写，也不要漏掉介词 in。",
             "k": "说明某人在几年级几班：He / She is in Class + 班号, Grade + 年级.",
             "w": [
-              [ "class", "n.", "班级" ],
-              [ "grade", "n.", "年级" ]
+              [
+                "class",
+                "n.",
+                "班级"
+              ],
+              [
+                "grade",
+                "n.",
+                "年级"
+              ]
             ]
           },
           "stemZh": "A：汤姆在哪个班？\nB：______。"
@@ -2685,19 +4290,45 @@ window.JINAN_PAPERS.push({
             "see": "图里有一个扎马尾的小女孩站在球桌边，手里拿着乒乓球拍正在打乒乓球。",
             "ask": "A 问 What's your sister's hobby?（你妹妹的爱好是什么？），B 要看图回答她的爱好是打乒乓球。\nA 问的是你的妹妹的爱好，回答时把 your sister's 换成 Her（她的），用一般现在时 Her hobby is 开头。",
             "parts": [
-              [ "Her hobby", "她的爱好", "Her（她的）指 A 句里问的 your sister（你的妹妹），hobby 是爱好。" ],
-              [ "is", "是", "主语 Her hobby 是单数，所以用 is。" ],
-              [ "playing ping-pong.", "打乒乓球", "play ping-pong 是固定搭配“打乒乓球”，球类名字前面不加 the。跟在 is 后面说爱好是什么事，动词 play 要加 ing 变成 playing。" ]
+              [
+                "Her hobby",
+                "她的爱好",
+                "Her（她的）指 A 句里问的 your sister（你的妹妹），hobby 是爱好。"
+              ],
+              [
+                "is",
+                "是",
+                "主语 Her hobby 是单数，所以用 is。"
+              ],
+              [
+                "playing ping-pong.",
+                "打乒乓球",
+                "play ping-pong 是固定搭配“打乒乓球”，球类名字前面不加 the。跟在 is 后面说爱好是什么事，动词 play 要加 ing 变成 playing。"
+              ]
             ],
             "also": [
-              [ "She likes playing ping-pong.", "用“She likes + 动词 -ing”说“她喜欢打乒乓球”，同样正确" ],
-              [ "Her hobby is playing table tennis.", "table tennis 也是“乒乓球”" ]
+              [
+                "She likes playing ping-pong.",
+                "用“She likes + 动词 -ing”说“她喜欢打乒乓球”，同样正确"
+              ],
+              [
+                "Her hobby is playing table tennis.",
+                "table tennis 也是“乒乓球”"
+              ]
             ],
             "e": "不要把 playing 写成原形 play（如 Her hobby is play ping-pong），也不要在 ping-pong 前面加 the；如果用 She likes... 别忘了给 like 加 s。",
             "k": "回答某人的爱好：Her / His hobby is + 动词 -ing.（或 She / He likes + 动词 -ing.）",
             "w": [
-              [ "hobby", "n.", "业余爱好" ],
-              [ "play ping-pong", "phr.", "打乒乓球" ]
+              [
+                "hobby",
+                "n.",
+                "业余爱好"
+              ],
+              [
+                "play ping-pong",
+                "phr.",
+                "打乒乓球"
+              ]
             ]
           },
           "stemZh": "A：你妹妹的爱好是什么？\nB：______。"
@@ -2734,19 +4365,45 @@ window.JINAN_PAPERS.push({
             "see": "图里有一把吉他。",
             "ask": "B 回答 It's my brother's（它是我哥哥的），说的是这把吉他属于谁，所以 A 要用 Whose（谁的）来问“这是谁的吉他”。\n图里只有一把吉他，B 也用了单数 It's（它是），所以问句用 is this（或 is it）。",
             "parts": [
-              [ "Whose", "谁的", "Whose 意思是“谁的”，用来问东西是谁的，放在句子最前面。" ],
-              [ "guitar", "吉他", "guitar 是吉他，紧跟在 Whose 后面，表示“谁的吉他”。" ],
-              [ "is this?", "这是", "只有一把吉他，用单数 is this，问句里 is 要放在 this 前面。" ]
+              [
+                "Whose",
+                "谁的",
+                "Whose 意思是“谁的”，用来问东西是谁的，放在句子最前面。"
+              ],
+              [
+                "guitar",
+                "吉他",
+                "guitar 是吉他，紧跟在 Whose 后面，表示“谁的吉他”。"
+              ],
+              [
+                "is this?",
+                "这是",
+                "只有一把吉他，用单数 is this，问句里 is 要放在 this 前面。"
+              ]
             ],
             "also": [
-              [ "Whose guitar is it?", "用 it 代替 this，和 B 句的 It's 对应，同样正确" ],
-              [ "Whose guitar is that?", "问离得远一点的东西用 that，也正确" ]
+              [
+                "Whose guitar is it?",
+                "用 it 代替 this，和 B 句的 It's 对应，同样正确"
+              ],
+              [
+                "Whose guitar is that?",
+                "问离得远一点的东西用 that，也正确"
+              ]
             ],
             "e": "最容易错的是把 Whose 写成 Who's（Who is 的缩写，意思是“谁是”），两个词意思完全不同。",
             "k": "问单数物品是谁的：Whose + 单数东西 + is this / it?",
             "w": [
-              [ "whose", "pron.", "谁的" ],
-              [ "guitar", "n.", "吉他" ]
+              [
+                "whose",
+                "pron.",
+                "谁的"
+              ],
+              [
+                "guitar",
+                "n.",
+                "吉他"
+              ]
             ]
           },
           "stemZh": "A：______？\nB：它是我哥哥的。"
@@ -2786,20 +4443,50 @@ window.JINAN_PAPERS.push({
             "see": "图里是一栋校园大楼，外墙上写着“艺术楼”三个字。",
             "ask": "B 回答 Yes, there is. It's behind the school hall（是的，有，它在学校礼堂后面）。因为 B 先说了 Yes, there is，所以 A 一定是用 Is there 开头的问句。\n后面提到了学校礼堂，说明 A 问的是“你们学校里有一栋艺术楼吗”。",
             "parts": [
-              [ "Is there", "有", "There is 是某处有，变成问句时把 Is 放到 there 前面。B 用 there is 回答，正好对上。" ],
-              [ "an", "一栋", "art（艺术）开头读元音，所以“一栋艺术楼”前面要用 an，不用 a。" ],
-              [ "art building", "艺术楼", "art 是艺术，building 是大楼，合起来是艺术楼。" ],
-              [ "in your school?", "你们学校里", "in your school 是在你们学校里，放在句子后面。" ]
+              [
+                "Is there",
+                "有",
+                "There is 是某处有，变成问句时把 Is 放到 there 前面。B 用 there is 回答，正好对上。"
+              ],
+              [
+                "an",
+                "一栋",
+                "art（艺术）开头读元音，所以“一栋艺术楼”前面要用 an，不用 a。"
+              ],
+              [
+                "art building",
+                "艺术楼",
+                "art 是艺术，building 是大楼，合起来是艺术楼。"
+              ],
+              [
+                "in your school?",
+                "你们学校里",
+                "in your school 是在你们学校里，放在句子后面。"
+              ]
             ],
             "also": [
-              [ "Is there an art building in the school?", "把 your 换成 the，问“学校里有一栋艺术楼吗”，也正确" ],
-              [ "Is there an art building in this school?", "问“这所学校里有一栋艺术楼吗”，贴合课本原句" ]
+              [
+                "Is there an art building in the school?",
+                "把 your 换成 the，问“学校里有一栋艺术楼吗”，也正确"
+              ],
+              [
+                "Is there an art building in this school?",
+                "问“这所学校里有一栋艺术楼吗”，贴合课本原句"
+              ]
             ],
             "e": "最容易错的有两处：一是写成 Where is the art building?（不能用 Yes, there is 回答）；二是把 an 错写成 a，记住 an art building。",
             "k": "问某个地方有没有一样东西：Is there a / an + 单数东西 + 地点?",
             "w": [
-              [ "art building", "phr.", "艺术楼" ],
-              [ "school hall", "phr.", "学校礼堂" ]
+              [
+                "art building",
+                "phr.",
+                "艺术楼"
+              ],
+              [
+                "school hall",
+                "phr.",
+                "学校礼堂"
+              ]
             ]
           },
           "stemZh": "A：______？\nB：是的，有。它在学校礼堂后面。"
@@ -2845,7 +4532,11 @@ window.JINAN_PAPERS.push({
           "en": "Thanks for your email. I am very happy to hear that you will come to Jinan next month and stay at my home.",
           "zh": "谢谢你的电子邮件。听说你下个月要来济南并住在我家，我非常开心。",
           "words": [
-            { "w": "stay at", "pos": "phr.", "zh": "待在；住在" }
+            {
+              "w": "stay at",
+              "pos": "phr.",
+              "zh": "待在；住在"
+            }
           ]
         },
         {
@@ -2853,7 +4544,11 @@ window.JINAN_PAPERS.push({
           "en": "Let me tell you about my family and my school.",
           "zh": "让我给你介绍一下我的家庭和学校吧。",
           "words": [
-            { "w": "tell sb. about sth.", "pos": "phr.", "zh": "向某人介绍某事" }
+            {
+              "w": "tell sb. about sth.",
+              "pos": "phr.",
+              "zh": "向某人介绍某事"
+            }
           ]
         },
         {
@@ -2867,8 +4562,16 @@ window.JINAN_PAPERS.push({
           "en": "My father is tall and kind, and he loves playing chess.",
           "zh": "我爸爸又高又和蔼，他喜欢下国际象棋。",
           "words": [
-            { "w": "kind", "pos": "adj.", "zh": "和蔼的；友善的" },
-            { "w": "play chess", "pos": "phr.", "zh": "下国际象棋" }
+            {
+              "w": "kind",
+              "pos": "adj.",
+              "zh": "和蔼的；友善的"
+            },
+            {
+              "w": "play chess",
+              "pos": "phr.",
+              "zh": "下国际象棋"
+            }
           ]
         },
         {
@@ -2876,8 +4579,16 @@ window.JINAN_PAPERS.push({
           "en": "My mother is a friendly teacher, and she cooks delicious food for us every day.",
           "zh": "我妈妈是一位友好的老师，她每天都为我们做美味的饭菜。",
           "words": [
-            { "w": "friendly", "pos": "adj.", "zh": "友好的" },
-            { "w": "delicious", "pos": "adj.", "zh": "美味的" }
+            {
+              "w": "friendly",
+              "pos": "adj.",
+              "zh": "友好的"
+            },
+            {
+              "w": "delicious",
+              "pos": "adj.",
+              "zh": "美味的"
+            }
           ]
         },
         {
@@ -2885,7 +4596,11 @@ window.JINAN_PAPERS.push({
           "en": "My sister is ten years old. She likes drawing pictures.",
           "zh": "我妹妹十岁了。她喜欢画画。",
           "words": [
-            { "w": "draw pictures", "pos": "phr.", "zh": "画画" }
+            {
+              "w": "draw pictures",
+              "pos": "phr.",
+              "zh": "画画"
+            }
           ]
         },
         {
@@ -2893,8 +4608,16 @@ window.JINAN_PAPERS.push({
           "en": "We often spend happy time together on weekends.",
           "zh": "我们经常在周末一起度过快乐的时光。",
           "words": [
-            { "w": "spend", "pos": "v.", "zh": "度过；花费" },
-            { "w": "on weekends", "pos": "phr.", "zh": "在周末" }
+            {
+              "w": "spend",
+              "pos": "v.",
+              "zh": "度过；花费"
+            },
+            {
+              "w": "on weekends",
+              "pos": "phr.",
+              "zh": "在周末"
+            }
           ]
         },
         {
@@ -2902,9 +4625,21 @@ window.JINAN_PAPERS.push({
           "en": "My school is big and modern. In the middle of it is a large sports field.",
           "zh": "我的学校又大又现代化。学校的中间是一个大运动场。",
           "words": [
-            { "w": "modern", "pos": "adj.", "zh": "现代化的" },
-            { "w": "in the middle of", "pos": "phr.", "zh": "在……中间" },
-            { "w": "sports field", "pos": "phr.", "zh": "运动场" }
+            {
+              "w": "modern",
+              "pos": "adj.",
+              "zh": "现代化的"
+            },
+            {
+              "w": "in the middle of",
+              "pos": "phr.",
+              "zh": "在……中间"
+            },
+            {
+              "w": "sports field",
+              "pos": "phr.",
+              "zh": "运动场"
+            }
           ]
         },
         {
@@ -2912,8 +4647,16 @@ window.JINAN_PAPERS.push({
           "en": "Across from the sports field is our classroom building.",
           "zh": "运动场的对面是我们的教学楼。",
           "words": [
-            { "w": "across from", "pos": "phr.", "zh": "在……对面" },
-            { "w": "classroom building", "pos": "phr.", "zh": "教学楼" }
+            {
+              "w": "across from",
+              "pos": "phr.",
+              "zh": "在……对面"
+            },
+            {
+              "w": "classroom building",
+              "pos": "phr.",
+              "zh": "教学楼"
+            }
           ]
         },
         {
@@ -2921,8 +4664,16 @@ window.JINAN_PAPERS.push({
           "en": "Behind it is a quiet library with lots of great books.",
           "zh": "它的后面是一座安静的图书馆，里面有许多好书。",
           "words": [
-            { "w": "behind", "pos": "prep.", "zh": "在……后面" },
-            { "w": "quiet", "pos": "adj.", "zh": "安静的" }
+            {
+              "w": "behind",
+              "pos": "prep.",
+              "zh": "在……后面"
+            },
+            {
+              "w": "quiet",
+              "pos": "adj.",
+              "zh": "安静的"
+            }
           ]
         },
         {
@@ -2930,7 +4681,11 @@ window.JINAN_PAPERS.push({
           "en": "My teachers and classmates are all very nice, and I love my school life.",
           "zh": "我的老师和同学们都非常友善，我热爱我的校园生活。",
           "words": [
-            { "w": "school life", "pos": "phr.", "zh": "校园生活" }
+            {
+              "w": "school life",
+              "pos": "phr.",
+              "zh": "校园生活"
+            }
           ]
         },
         {
@@ -2938,7 +4693,11 @@ window.JINAN_PAPERS.push({
           "en": "I can't wait to meet you in Jinan!",
           "zh": "我迫不及待想在济南见到你！",
           "words": [
-            { "w": "can't wait to do", "pos": "phr.", "zh": "迫不及待做某事" }
+            {
+              "w": "can't wait to do",
+              "pos": "phr.",
+              "zh": "迫不及待做某事"
+            }
           ]
         },
         {
@@ -2961,8 +4720,15 @@ window.JINAN_PAPERS.push({
           "person": "介绍自己用 I / my；介绍家人用 he / she / my father / my mother / my sister；介绍家人共同生活用 we",
           "tense": "说 Mike 下个月要来济南用一般将来时（will come）；介绍现在的家庭成员和学校情况全部用一般现在时",
           "wordLimit": "不少于 100 词，不含已给出的 Dear Mike, / Thanks for your email. / Yours, Li Ming。建议写 115 到 150 词最稳妥",
-          "limit": [ 100, 160 ],
-          "given": [ "Dear Mike,", "Thanks for your email.", "Yours, Li Ming" ],
+          "limit": [
+            100,
+            160
+          ],
+          "given": [
+            "Dear Mike,",
+            "Thanks for your email.",
+            "Yours, Li Ming"
+          ],
           "points": [
             {
               "point": "开头回应：欢迎 Mike 下个月来济南并点明写信目的",
@@ -3102,14 +4868,62 @@ window.JINAN_PAPERS.push({
           }
         ],
         "keyVocab": [
-          { "w": "stay at", "pos": "phr.", "zh": "待在；住在", "inEssay": "stay at my home", "inEssayZh": "住在我家" },
-          { "w": "tell sb. about sth.", "pos": "phr.", "zh": "向某人介绍某事", "inEssay": "tell you about my family and my school", "inEssayZh": "给你介绍一下我的家庭和学校" },
-          { "w": "play chess", "pos": "phr.", "zh": "下国际象棋", "inEssay": "loves playing chess", "inEssayZh": "喜欢下国际象棋" },
-          { "w": "delicious", "pos": "adj.", "zh": "美味的", "inEssay": "delicious food", "inEssayZh": "美味的饭菜" },
-          { "w": "spend", "pos": "v.", "zh": "度过；花费", "inEssay": "spend happy time together", "inEssayZh": "一起度过快乐的时光" },
-          { "w": "in the middle of", "pos": "phr.", "zh": "在……中间", "inEssay": "In the middle of it", "inEssayZh": "学校的中间" },
-          { "w": "across from", "pos": "phr.", "zh": "在……对面", "inEssay": "Across from the sports field", "inEssayZh": "运动场的对面" },
-          { "w": "can't wait to do", "pos": "phr.", "zh": "迫不及待做某事", "inEssay": "can't wait to meet you", "inEssayZh": "迫不及待想见到你" }
+          {
+            "w": "stay at",
+            "pos": "phr.",
+            "zh": "待在；住在",
+            "inEssay": "stay at my home",
+            "inEssayZh": "住在我家"
+          },
+          {
+            "w": "tell sb. about sth.",
+            "pos": "phr.",
+            "zh": "向某人介绍某事",
+            "inEssay": "tell you about my family and my school",
+            "inEssayZh": "给你介绍一下我的家庭和学校"
+          },
+          {
+            "w": "play chess",
+            "pos": "phr.",
+            "zh": "下国际象棋",
+            "inEssay": "loves playing chess",
+            "inEssayZh": "喜欢下国际象棋"
+          },
+          {
+            "w": "delicious",
+            "pos": "adj.",
+            "zh": "美味的",
+            "inEssay": "delicious food",
+            "inEssayZh": "美味的饭菜"
+          },
+          {
+            "w": "spend",
+            "pos": "v.",
+            "zh": "度过；花费",
+            "inEssay": "spend happy time together",
+            "inEssayZh": "一起度过快乐的时光"
+          },
+          {
+            "w": "in the middle of",
+            "pos": "phr.",
+            "zh": "在……中间",
+            "inEssay": "In the middle of it",
+            "inEssayZh": "学校的中间"
+          },
+          {
+            "w": "across from",
+            "pos": "phr.",
+            "zh": "在……对面",
+            "inEssay": "Across from the sports field",
+            "inEssayZh": "运动场的对面"
+          },
+          {
+            "w": "can't wait to do",
+            "pos": "phr.",
+            "zh": "迫不及待做某事",
+            "inEssay": "can't wait to meet you",
+            "inEssayZh": "迫不及待想见到你"
+          }
         ],
         "keySentences": [
           {

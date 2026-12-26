@@ -722,8 +722,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The strong water pulled them away, and they shouted loudly, \"Help! Help!\"",
-          "zh": "湍急的水流把她们冲远，她们大声呼喊：“救命！救命！”",
+          "en": "The strong water pulled them away, and they shouted loudly, \"Help!",
+          "zh": "湍急的水流把她们冲远，她们大声呼喊：“救命！",
           "words": [
             {
               "w": "pull away",
@@ -731,6 +731,12 @@ window.JINAN_PAPERS.push({
               "zh": "拉走；冲走"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "Help!\"",
+          "zh": "救命！”",
+          "words": []
         },
         {
           "para": 3,
@@ -840,7 +846,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Finally, he reached them and guided them safely to the bank.",
+          "en": "Finally, he reached them and guided <u>them</u> safely to the bank.",
           "zh": "最终，他游到了她们身边，并把她们安全护送到了岸边。",
           "words": [
             {
@@ -1655,7 +1661,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "She wrote six novels, and two of them were published after she died.",
+          "en": "She wrote six novels, and two of them were <u>published</u> after she died.",
           "zh": "她一生创作了六部小说，其中两部是在她去世后才出版的。",
           "words": [
             {
@@ -1719,8 +1725,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "But now, many people see her as a social commentator (社会评论家) because she wrote about the problems of her time. The Teen Magazine said she wrote about people's problems, their families, and whether women should get married.",
-          "zh": "但如今，许多人把她视作一位社会评论家，因为她书写了自己所处时代的问题。《青少年杂志》评论说，她描写了人们的烦恼、家庭生活以及女性是否应该结婚等议题。",
+          "en": "But now, many people see her as a social commentator (社会评论家) because she wrote about the problems of her time.",
+          "zh": "但如今，许多人把她视作一位社会评论家，因为她书写了自己所处时代的问题。",
           "words": [
             {
               "w": "see ... as",
@@ -1733,6 +1739,12 @@ window.JINAN_PAPERS.push({
               "zh": "社会评论家"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "The Teen Magazine said she wrote about people's problems, their families, and whether women should get married.",
+          "zh": "《青少年杂志》评论说，她描写了人们的烦恼、家庭生活以及女性是否应该结婚等议题。",
+          "words": []
         },
         {
           "para": 4,
@@ -3980,7 +3992,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Moreover, a fan collection includes works by famous artists, such as Su Dongpo, a poet of the Song Dynasty, and Tang Yin, [[71|a]]painter of the Ming Dynasty.",
+          "en": "Moreover, a fan collection includes works by famous artists, such as Su Dongpo, a poet of the Song Dynasty, and Tang Yin, [[71|a]] painter of the Ming Dynasty.",
           "zh": "此外，扇面收藏还囊括了名家之作，比如宋代诗人苏东坡和明代画家唐寅的作品。",
           "words": [
             {
@@ -4027,7 +4039,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Fans were given to leaders and officials (政要) of other countries [[74|at]]the beginning of the opening ceremony of the 2008 Beijing Olympic Games, [[75|because]]they are an important treasure in Chinese culture.",
+          "en": "Fans were given to leaders and officials (政要) of other countries [[74|at]] the beginning of the opening ceremony of the 2008 Beijing Olympic Games, [[75|because]] they are an important treasure in Chinese culture.",
           "zh": "在 2008 年北京奥运会开幕式之初，扇子被赠予各国领导人与政要，因为它们是中国文化中的重要瑰宝。",
           "words": [
             {

@@ -276,7 +276,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Color: White. Price: ￥120. Delivery (递送) time: 10 workdays after receiving 30% payment.",
+          "en": "Color: White · Price: ￥120 · Delivery (递送) time: 10 workdays after receiving 30% payment",
           "zh": "颜色：白色。价格：120元。递送时间：收到30%货款后10个工作日内。",
           "words": [
             {
@@ -298,8 +298,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Teapots with good quality. And the best gift for your friends or your family.",
-          "zh": "品质优良的茶壶。更是送给朋友或家人的最佳礼物。",
+          "en": "Teapots with good quality.",
+          "zh": "品质优良的茶壶。",
           "words": [
             {
               "w": "quality",
@@ -307,6 +307,12 @@ window.JINAN_PAPERS.push({
               "zh": "质量；品质"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "And the best gift for your friends or your family.",
+          "zh": "更是送给朋友或家人的最佳礼物。",
+          "words": []
         },
         {
           "para": 3,
@@ -323,20 +329,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Color: Black. Price: ￥280 (￥520 for two on Women's Day). Delivery time: 7 days after payment.",
+          "en": "Color: Black · Price: ￥280 (￥520 for two on Women's Day) · Delivery time: 7 days after payment",
           "zh": "颜色：黑色。价格：280元（妇女节两个520元）。递送时间：付款后7天内。",
           "words": []
         },
         {
           "para": 3,
-          "en": "We have our own designers. Our new styles may give you a new surprise.",
-          "zh": "我们拥有自己的设计师。我们的新款样式或许会给你带来全新惊喜。",
+          "en": "We have our own designers.",
+          "zh": "我们拥有自己的设计师。",
           "words": [
             {
               "w": "designer",
               "pos": "n.",
               "zh": "设计师"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Our new styles may give you a new surprise.",
+          "zh": "我们的新款样式或许会给你带来全新惊喜。",
+          "words": [
             {
               "w": "style",
               "pos": "n.",
@@ -353,7 +366,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Color: Blue. Price: ￥240 (20% off on Children's Day). Delivery time: 5 days after payment. With a basket for children aged 3–7.",
+          "en": "Color: Blue · Price: ￥240 (20% off on Children's Day) · Delivery time: 5 days after payment · With a basket for children aged 3–7",
           "zh": "颜色：蓝色。价格：240元（儿童节享八折优惠）。递送时间：付款后5天内。配带车筐，适合3至7岁儿童。",
           "words": [
             {
@@ -383,7 +396,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Color: All kinds of colors. Price: ￥1 (￥9 for ten). Delivery time: 3 days after payment.",
+          "en": "Color: All kinds of colors · Price: ￥1 (￥9 for ten) · Delivery time: 3 days after payment",
           "zh": "颜色：各式各样。价格：1元（十颗9元）。递送时间：付款后3天内。",
           "words": [
             {
@@ -651,14 +664,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Then it reached a desert. \"I went through so many difficulties. I should have no problem crossing the desert,\" she thought.",
-          "zh": "随后她来到了一片沙漠前。“我经历了这么多困难，穿越这片沙漠应该不成问题，”她心想。",
+          "en": "Then it reached a desert.",
+          "zh": "随后她来到了一片沙漠前。",
           "words": [
             {
               "w": "desert",
               "pos": "n.",
               "zh": "沙漠"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "\"I went through so many difficulties. I should have no problem crossing the desert,\" she thought.",
+          "zh": "“我经历了这么多困难，穿越这片沙漠应该不成问题，”她心想。",
+          "words": [
             {
               "w": "go through",
               "pos": "phr.",
@@ -668,14 +688,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "As she started, she found herself slowly disappearing into the sand. After many tries, she still failed.",
-          "zh": "可当她一迈步，却发现自己正在慢慢渗入沙子里消失不见。尝试了许多次后，她依然失败了。",
+          "en": "As she started, she found herself slowly disappearing into the sand.",
+          "zh": "可当她一迈步，却发现自己正在慢慢渗入沙子里消失不见。",
           "words": [
             {
               "w": "disappear",
               "pos": "v.",
               "zh": "消失"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "After many tries, she still failed.",
+          "zh": "尝试了许多次后，她依然失败了。",
+          "words": [
             {
               "w": "fail",
               "pos": "v.",
@@ -714,20 +741,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "It was the voice of the desert. But the little stream answered, \"That's because a breeze can fly, but I cannot.\"",
-          "zh": "那是沙漠的声音。但小溪回答说：“那是因为微风会飞，而我不会。”",
+          "en": "It was the voice of the desert.",
+          "zh": "那是沙漠的声音。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "But the little stream answered, \"That's because a breeze can fly, but I cannot.\"",
+          "zh": "但小溪回答说：“那是因为微风会飞，而我不会。”",
           "words": []
         },
         {
           "para": 4,
-          "en": "\"That's because you can't give up what you are. Let yourself evaporate (蒸发) into the breeze, and it can take you across,\" said the desert.",
-          "zh": "“那是因为你舍不得放下现有的样子。让自己蒸发融入微风吧，微风能带你飞越沙漠，”沙漠说道。",
+          "en": "\"That's because you can't give up what you are.",
+          "zh": "“那是因为你舍不得放下现有的样子。",
           "words": [
             {
               "w": "give up",
               "pos": "phr.",
               "zh": "放弃"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Let yourself evaporate (蒸发) into the breeze, and it can take you across,\" said the desert.",
+          "zh": "让自己蒸发融入微风吧，微风能带你飞越沙漠，”沙漠说道。",
+          "words": [
             {
               "w": "evaporate",
               "pos": "v.",
@@ -737,8 +777,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"Give up what I am now? No! No!\" The little stream could not accept this idea.",
-          "zh": "“放弃现在的自己？不！不行！”小溪无法接受这个想法。",
+          "en": "\"Give up what I am now?",
+          "zh": "“放弃现在的自己？",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "No! No!\"",
+          "zh": "不！",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "The little stream could not accept this idea.",
+          "zh": "不行！”小溪无法接受这个想法。",
           "words": [
             {
               "w": "accept",
@@ -749,14 +801,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"The breeze can carry the vapor (水蒸气) across the desert and let it leave as rain. The rain will form a river again,\" said the desert. \"And whether you're a river or vapor, your nature never changes.\"",
-          "zh": "“微风能带着水蒸气越过沙漠，再让它化作雨水落下。雨水会再次汇聚成河，”沙漠说，“而且无论你是河流还是水蒸气，你的本质永远不会改变。”",
+          "en": "\"The breeze can carry the vapor (水蒸气) across the desert and let it leave as rain.",
+          "zh": "“微风能带着水蒸气越过沙漠，再让它化作雨水落下。",
           "words": [
             {
               "w": "vapor",
               "pos": "n.",
               "zh": "水蒸气"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "The rain will form a river again,\" said the desert. \"And whether you're a river or vapor, your nature never changes.\"",
+          "zh": "雨水会再次汇聚成河，”沙漠说，“而且无论你是河流还是水蒸气，你的本质永远不会改变。”",
+          "words": [
             {
               "w": "form",
               "pos": "v.",
@@ -771,8 +830,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Hearing this, the little stream went into the open arms of the breeze. It carried her to the next stage of her life.",
-          "zh": "听到这里，小溪投入了微风敞开的怀抱。微风带着她迈向了生命的下一段旅程。",
+          "en": "Hearing this, the little stream went into the open arms of the breeze.",
+          "zh": "听到这里，小溪投入了微风敞开的怀抱。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "It carried her to the next stage of her life.",
+          "zh": "微风带着她迈向了生命的下一段旅程。",
           "words": [
             {
               "w": "stage",
@@ -783,14 +848,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "The course of our lives is like the experience of the little stream. If you want to go through difficulties in your life to head for success, you should also change the way you are.",
-          "zh": "我们的人生历程就像这条小溪的经历一样。如果你想跨越人生中的重重困难走向成功，你也应该学会改变自己原有的方式。",
+          "en": "The course of our lives is like the experience of the little stream.",
+          "zh": "我们的人生历程就像这条小溪的经历一样。",
           "words": [
             {
               "w": "course",
               "pos": "n.",
               "zh": "历程；进程"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "If you want to go through difficulties in your life to head for success, you should also change the way you are.",
+          "zh": "如果你想跨越人生中的重重困难走向成功，你也应该学会改变自己原有的方式。",
+          "words": [
             {
               "w": "head for",
               "pos": "phr.",
@@ -1047,8 +1119,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Thanks to a recent invention, it will probably come true. The amazing invention helps people feel comfortable and fresh in the outdoors on hot days.",
-          "zh": "多亏了一项最新发明，这很可能会成为现实。这项令人惊叹的发明能帮助人们在炎热的日子里在户外依然感到舒适凉爽。",
+          "en": "Thanks to a recent invention, it will probably come true.",
+          "zh": "多亏了一项最新发明，这很可能会成为现实。",
           "words": [
             {
               "w": "thanks to",
@@ -1061,6 +1133,12 @@ window.JINAN_PAPERS.push({
               "zh": "实现；成真"
             }
           ]
+        },
+        {
+          "para": 1,
+          "en": "The amazing invention helps people feel comfortable and fresh in the outdoors on hot days.",
+          "zh": "这项令人惊叹的发明能帮助人们在炎热的日子里在户外依然感到舒适凉爽。",
+          "words": []
         },
         {
           "para": 2,
@@ -1081,8 +1159,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "It can take in body heat and send out its energy into space. This textile cools both the objects and the area around them through radiative cooling (辐射冷却).",
-          "zh": "它能够吸收人体热量，并将能量散发到太空中。这种织物通过辐射冷却，既能给物体本身降温，也能给周围环境降温。",
+          "en": "It can take in body heat and send out its energy into space.",
+          "zh": "它能够吸收人体热量，并将能量散发到太空中。",
           "words": [
             {
               "w": "take in",
@@ -1093,7 +1171,14 @@ window.JINAN_PAPERS.push({
               "w": "send out",
               "pos": "phr.",
               "zh": "发出；散发"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "This textile cools both the objects and the area around them through radiative cooling (辐射冷却).",
+          "zh": "这种织物通过辐射冷却，既能给物体本身降温，也能给周围环境降温。",
+          "words": [
             {
               "w": "radiative cooling",
               "pos": "n.",
@@ -1168,7 +1253,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"We can make it with mass production which means everybody can get a T-shirt and the cost is almost the same as their old ones,\" Tao said.",
+          "en": "\"We can make <u>it</u> with mass production which means everybody can get a T-shirt and the cost is almost the same as their old ones,\" Tao said.",
           "zh": "“我们可以对其进行批量生产，这意味着每个人都能买到这样的 T 恤，而且价格几乎和他们原来的旧 T 恤差不多，”陶光明说。",
           "words": [
             {
@@ -1629,14 +1714,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The learning material lists the \"Top 10 Prevention / Simple Actions to help avoid a car crash\" and the \"Top 10 Action / First Aid actions in case of the road accident\". The interactive quiz evaluates (评估) your behavior on the road.",
-          "zh": "学习资料列出了“十大预防措施/避免车祸的简易做法”和“十大应对行动/道路事故急救步骤”。互动测验则会评估你在道路上的行为表现。",
+          "en": "The learning material lists the \"Top 10 Prevention / Simple Actions to help avoid a car crash\" and the \"Top 10 Action / First Aid actions in case of the road accident\".",
+          "zh": "学习资料列出了“十大预防措施/避免车祸的简易做法”和“十大应对行动/道路事故急救步骤”。",
           "words": [
             {
               "w": "in case of",
               "pos": "phr.",
               "zh": "万一发生；在……情况下"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "The interactive quiz evaluates (评估) your behavior on the road.",
+          "zh": "互动测验则会评估你在道路上的行为表现。",
+          "words": [
             {
               "w": "evaluate",
               "pos": "v.",
@@ -1646,7 +1738,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "It is vital that everyone follows simple rules like respecting other people and traffic regulations, fastening seat belts, wearing helmets and high-visibility protective clothing.",
+          "en": "It is <u>vital</u> that everyone follows simple rules like respecting other people and traffic regulations, fastening seat belts, wearing helmets and high-visibility protective clothing.",
           "zh": "每个人都遵守简单的安全规则——比如尊重他人与交通法规、系好安全带、佩戴头盔以及穿着高可见度防护服——这一点至关重要。",
           "words": [
             {
@@ -1668,14 +1760,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "All these can prevent road crashes. For more information please click here.",
-          "zh": "所有这些做法都能有效预防道路车祸。如需了解更多信息，请点击此处。",
+          "en": "All these can prevent road crashes.",
+          "zh": "所有这些做法都能有效预防道路车祸。",
           "words": [
             {
               "w": "prevent",
               "pos": "v.",
               "zh": "预防；防止"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "For more information please click here.",
+          "zh": "如需了解更多信息，请点击此处。",
+          "words": [
             {
               "w": "click",
               "pos": "v.",
@@ -1819,14 +1918,27 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "When you build a house, you use a blueprint. [[41|What's a blueprint?]] In general, a blueprint is a drawing that shows how to put a house together with many different parts. DNA is the blueprint of life.",
-          "zh": "当你建造一栋房子时，你会用到蓝图。什么是蓝图呢？一般来说，蓝图是一张展示如何用许多不同部件把房子组装起来的图纸。DNA 就是生命的蓝图。",
+          "en": "When you build a house, you use a blueprint.",
+          "zh": "当你建造一栋房子时，你会用到蓝图。",
           "words": [
             {
               "w": "blueprint",
               "pos": "n.",
               "zh": "蓝图；设计图"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "[[41|What's a blueprint?]]",
+          "zh": "什么是蓝图呢？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "In general, a blueprint is a drawing that shows how to put a house together with many different parts.",
+          "zh": "一般来说，蓝图是一张展示如何用许多不同部件把房子组装起来的图纸。",
+          "words": [
             {
               "w": "in general",
               "pos": "phr.",
@@ -1835,15 +1947,28 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "DNA is the blueprint of life.",
+          "zh": "DNA 就是生命的蓝图。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "[[42|But building a living thing is far more complex than building a house.]] It takes millions of years for nature to change the DNA in living things to make them fit the world they live in.",
-          "zh": "但是，构建一个生命体要比建造一座房子复杂得多。大自然需要花费数百万年的时间来改变生物体内的 DNA，使它们适应自己所生活的世界。",
+          "en": "[[42|But building a living thing is far more complex than building a house.]]",
+          "zh": "但是，构建一个生命体要比建造一座房子复杂得多。",
           "words": [
             {
               "w": "complex",
               "pos": "adj.",
               "zh": "复杂的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "It takes millions of years for nature to change the DNA in living things to make them fit the world they live in.",
+          "zh": "大自然需要花费数百万年的时间来改变生物体内的 DNA，使它们适应自己所生活的世界。",
+          "words": [
             {
               "w": "fit",
               "pos": "v.",
@@ -1853,8 +1978,26 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "How tall are you? What color are your eyes? What size are your feet? All these things are strongly influenced by your DNA before you are born!",
-          "zh": "你有多高？你的眼睛是什么颜色？你的脚有多大尺码？所有这些特征在你出生之前就深受你 DNA 的影响！",
+          "en": "How tall are you?",
+          "zh": "你有多高？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "What color are your eyes?",
+          "zh": "你的眼睛是什么颜色？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "What size are your feet?",
+          "zh": "你的脚有多大尺码？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "All these things are strongly influenced by your DNA before you are born!",
+          "zh": "所有这些特征在你出生之前就深受你 DNA 的影响！",
           "words": [
             {
               "w": "influence",
@@ -1894,8 +2037,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "[[43|Some health problems can be caused by problems in your DNA.]] Scientists can look for these problems and, sometimes, help you before you become sick. In the future, scientists might be able to change your DNA.",
-          "zh": "有些健康问题可能是由你 DNA 中的问题引起的。科学家可以寻找这些问题，有时还能在你生病之前帮助你。将来，科学家甚至可能改变你的 DNA。",
+          "en": "[[43|Some health problems can be caused by problems in your DNA.]]",
+          "zh": "有些健康问题可能是由你 DNA 中的问题引起的。",
           "words": [
             {
               "w": "cause",
@@ -1905,9 +2048,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 6,
+          "en": "Scientists can look for these problems and, sometimes, help you before you become sick.",
+          "zh": "科学家可以寻找这些问题，有时还能在你生病之前帮助你。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "In the future, scientists might be able to change your DNA.",
+          "zh": "将来，科学家甚至可能改变你的 DNA。",
+          "words": []
+        },
+        {
           "para": 7,
-          "en": "There are copies of your DNA in every part of your body. [[44|For example, your finger has the same DNA as your hair.]]",
-          "zh": "你身体的每一个部位都有你 DNA 的副本。例如，你手指上的 DNA 和头发里的 DNA 是完全相同的。",
+          "en": "There are copies of your DNA in every part of your body.",
+          "zh": "你身体的每一个部位都有你 DNA 的副本。",
           "words": [
             {
               "w": "copy",
@@ -1917,15 +2072,28 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 7,
+          "en": "[[44|For example, your finger has the same DNA as your hair.]]",
+          "zh": "例如，你手指上的 DNA 和头发里的 DNA 是完全相同的。",
+          "words": []
+        },
+        {
           "para": 8,
-          "en": "You have your own unique DNA, but it repeats patterns from your parents' DNA. From your DNA, scientists can identify not only you, but also people who are related to you.",
-          "zh": "你拥有自己独一无二的 DNA，但它也重复了来自父母 DNA 的组合模式。通过你的 DNA，科学家不仅能识别出你本人，还能识别出与你有血缘关系的人。",
+          "en": "You have your own unique DNA, but it repeats patterns from your parents' DNA.",
+          "zh": "你拥有自己独一无二的 DNA，但它也重复了来自父母 DNA 的组合模式。",
           "words": [
             {
               "w": "pattern",
               "pos": "n.",
               "zh": "模式；图样"
-            },
+            }
+          ]
+        },
+        {
+          "para": 8,
+          "en": "From your DNA, scientists can identify not only you, but also people who are related to you.",
+          "zh": "通过你的 DNA，科学家不仅能识别出你本人，还能识别出与你有血缘关系的人。",
+          "words": [
             {
               "w": "identify",
               "pos": "v.",
@@ -1940,14 +2108,26 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 8,
-          "en": "Your parents and grandparents are related to you, and you have their DNA. When you have a grandson or granddaughter, he or she will have your DNA. Your DNA comes from your parents.",
-          "zh": "你的父母和祖父母与你有血缘关系，而你身上带着他们的 DNA。将来当你有了孙子或孙女，他或她也会拥有你的 DNA。你的 DNA 来自你的父母。",
+          "en": "Your parents and grandparents are related to you, and you have their DNA.",
+          "zh": "你的父母和祖父母与你有血缘关系，而你身上带着他们的 DNA。",
+          "words": []
+        },
+        {
+          "para": 8,
+          "en": "When you have a grandson or granddaughter, he or she will have your DNA.",
+          "zh": "将来当你有了孙子或孙女，他或她也会拥有你的 DNA。",
+          "words": []
+        },
+        {
+          "para": 8,
+          "en": "Your DNA comes from your parents.",
+          "zh": "你的 DNA 来自你的父母。",
           "words": []
         },
         {
           "para": 9,
-          "en": "Your DNA has billions of instructions that explain why you are the way you are. [[45|It's one of the most amazing things on the earth.]]",
-          "zh": "你的 DNA 携带着数十亿条指令，解释了你为什么会成为现在的样子。它是地球上最神奇的事物之一。",
+          "en": "Your DNA has billions of instructions that explain why you are the way you are.",
+          "zh": "你的 DNA 携带着数十亿条指令，解释了你为什么会成为现在的样子。",
           "words": [
             {
               "w": "billion",
@@ -1960,6 +2140,12 @@ window.JINAN_PAPERS.push({
               "zh": "指令；指示"
             }
           ]
+        },
+        {
+          "para": 9,
+          "en": "[[45|It's one of the most amazing things on the earth.]]",
+          "zh": "它是地球上最神奇的事物之一。",
+          "words": []
         }
       ],
       "passage": [
@@ -2939,8 +3125,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "An African-American boy was born in New York. The family was very poor and he could not see any [[51|hope]] for the future.",
-          "zh": "一名非裔美国男孩出生在纽约。家里非常贫穷，他对未来看不到任何希望。",
+          "en": "An African-American boy was born in New York.",
+          "zh": "一名非裔美国男孩出生在纽约。",
           "words": [
             {
               "w": "be born",
@@ -2948,6 +3134,12 @@ window.JINAN_PAPERS.push({
               "zh": "出生"
             }
           ]
+        },
+        {
+          "para": 1,
+          "en": "The family was very poor and he could not see any [[51|hope]] for the future.",
+          "zh": "家里非常贫穷，他对未来看不到任何希望。",
+          "words": []
         },
         {
           "para": 2,
@@ -2998,14 +3190,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "\"Why don't you have a try? If you manage to sell it, you will help the [[55|family]] a lot,\" his father explained.",
-          "zh": "“你为什么不试一试呢？如果你能设法卖掉它，就会帮家里大忙，”父亲解释说。",
+          "en": "\"Why don't you have a try?",
+          "zh": "“你为什么不试一试呢？",
           "words": [
             {
               "w": "have a try",
               "pos": "phr.",
               "zh": "试一试"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "If you manage to sell it, you will help the [[55|family]] a lot,\" his father explained.",
+          "zh": "如果你能设法卖掉它，就会帮家里大忙，”父亲解释说。",
+          "words": [
             {
               "w": "manage to do",
               "pos": "phr.",
@@ -3032,14 +3231,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 8,
-          "en": "He carefully [[57|washed]] the old shirt. The next day, he came to a subway station. After about six hours, he sold the clean shirt to a passer-by. He held the two dollars and ran all the way home [[58|excitedly]].",
-          "zh": "他仔细地把旧衬衫洗干净。第二天，他来到一个地铁站。大约六个小时后，他把这件干净的衬衫卖给了一名路人。他攥着两美元，兴奋地一路跑回了家。",
+          "en": "He carefully [[57|washed]] the old shirt.",
+          "zh": "他仔细地把旧衬衫洗干净。",
+          "words": []
+        },
+        {
+          "para": 8,
+          "en": "The next day, he came to a subway station.",
+          "zh": "第二天，他来到一个地铁站。",
+          "words": []
+        },
+        {
+          "para": 8,
+          "en": "After about six hours, he sold the clean shirt to a passer-by.",
+          "zh": "大约六个小时后，他把这件干净的衬衫卖给了一名路人。",
           "words": [
             {
               "w": "passer-by",
               "pos": "n.",
               "zh": "路人"
-            },
+            }
+          ]
+        },
+        {
+          "para": 8,
+          "en": "He held the two dollars and ran all the way home [[58|excitedly]].",
+          "zh": "他攥着两美元，兴奋地一路跑回了家。",
+          "words": [
             {
               "w": "excitedly",
               "pos": "adv.",
@@ -3055,14 +3273,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 10,
-          "en": "\"No [[59|way]]! This old shirt is only worth $2.\" The boy argued.",
-          "zh": "“不可能！这件旧衬衫只值 2 美元。”男孩争辩道。",
+          "en": "\"No [[59|way]]!",
+          "zh": "“不可能！",
           "words": [
             {
               "w": "No way",
               "pos": "phr.",
               "zh": "不可能；没门"
-            },
+            }
+          ]
+        },
+        {
+          "para": 10,
+          "en": "This old shirt is only worth $2.\" The boy argued.",
+          "zh": "这件旧衬衫只值 2 美元。”男孩争辩道。",
+          "words": [
             {
               "w": "be worth",
               "pos": "phr.",
@@ -3083,8 +3308,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 12,
-          "en": "The boy asked his cousin to draw a cute Mickey Mouse on the shirt. Soon it was sold to a little girl. She loved the [[60|design]] very much and she gave him $25.",
-          "zh": "男孩请表弟在衬衫上画了一只可爱的米老鼠。很快，衣服卖给了一个小女孩。她非常喜欢这个图案设计，给了他 25 美元。",
+          "en": "The boy asked his cousin to draw a cute Mickey Mouse on the shirt.",
+          "zh": "男孩请表弟在衬衫上画了一只可爱的米老鼠。",
+          "words": []
+        },
+        {
+          "para": 12,
+          "en": "Soon it was sold to a little girl.",
+          "zh": "很快，衣服卖给了一个小女孩。",
+          "words": []
+        },
+        {
+          "para": 12,
+          "en": "She loved the [[60|design]] very much and she gave him $25.",
+          "zh": "她非常喜欢这个图案设计，给了他 25 美元。",
           "words": [
             {
               "w": "design",
@@ -3095,8 +3332,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 13,
-          "en": "When the boy got home, his father handed him another old shirt and asked [[61|if]] he could sell it at $200. Surprisingly, the boy took the shirt [[62|without]] hesitation (犹豫).",
-          "zh": "男孩回到家后，父亲又递给他一件旧衬衫，问他能否卖到 200 美元。令人惊讶的是，男孩毫不犹豫地接过了衬衫。",
+          "en": "When the boy got home, his father handed him another old shirt and asked [[61|if]] he could sell it at $200.",
+          "zh": "男孩回到家后，父亲又递给他一件旧衬衫，问他能否卖到 200 美元。",
+          "words": []
+        },
+        {
+          "para": 13,
+          "en": "Surprisingly, the boy took the shirt [[62|without]] hesitation (犹豫).",
+          "zh": "令人惊讶的是，男孩毫不犹豫地接过了衬衫。",
           "words": [
             {
               "w": "without hesitation",
@@ -3107,8 +3350,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 14,
-          "en": "A famous movie star came to New York. The boy made his way [[63|through]] the crowd and asked her to sign on the shirt. Very quickly, a businessman bought the shirt at $1200.",
-          "zh": "一位著名的电影明星来到纽约。男孩挤过人群，请她在衬衫上签了名。很快，一位商人以 1200 美元买下了这件衬衫。",
+          "en": "A famous movie star came to New York.",
+          "zh": "一位著名的电影明星来到纽约。",
+          "words": []
+        },
+        {
+          "para": 14,
+          "en": "The boy made his way [[63|through]] the crowd and asked her to sign on the shirt.",
+          "zh": "男孩挤过人群，请她在衬衫上签了名。",
           "words": [
             {
               "w": "make one's way through",
@@ -3126,6 +3375,12 @@ window.JINAN_PAPERS.push({
               "zh": "签名"
             }
           ]
+        },
+        {
+          "para": 14,
+          "en": "Very quickly, a businessman bought the shirt at $1200.",
+          "zh": "很快，一位商人以 1200 美元买下了这件衬衫。",
+          "words": []
         },
         {
           "para": 15,
@@ -3387,14 +3642,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Jane grew up with her grandma. She loves her grandma very much. One day, Jane received some bad news. Her grandma [[66|had]] a terrible type of cancer. This made Jane very sad.",
-          "zh": "简是在奶奶身边长大的，她非常爱她的奶奶。有一天，简得知了一个坏消息：她的奶奶患上了一种可怕的癌症。这让简伤心不已。",
+          "en": "Jane grew up with her grandma. She loves her grandma very much.",
+          "zh": "简是在奶奶身边长大的，她非常爱她的奶奶。",
           "words": [
             {
               "w": "grow up",
               "pos": "phr.",
               "zh": "长大"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "One day, Jane received some bad news. Her grandma [[66|had]] a terrible type of cancer.",
+          "zh": "有一天，简得知了一个坏消息：她的奶奶患上了一种可怕的癌症。",
+          "words": [
             {
               "w": "cancer",
               "pos": "n.",
@@ -3403,9 +3665,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "This made Jane very sad.",
+          "zh": "这让简伤心不已。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "Jane's grandma once had a dream of travelling around the world. Jane wanted to help her realize it, [[67|but]] her grandma was very sick. One day, Jane had a great idea. If Grandma could not travel [[68|herself]], maybe there was another way.",
-          "zh": "简的奶奶曾经有个环游世界的梦想。简想帮她实现这个梦想，但奶奶病得很重。一天，简想到了一个绝妙的主意：如果奶奶无法亲自去旅行，也许还有别的办法。",
+          "en": "Jane's grandma once had a dream of travelling around the world.",
+          "zh": "简的奶奶曾经有个环游世界的梦想。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Jane wanted to help her realize it, [[67|but]] her grandma was very sick.",
+          "zh": "简想帮她实现这个梦想，但奶奶病得很重。",
           "words": [
             {
               "w": "realize",
@@ -3415,9 +3689,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "One day, Jane had a great idea. If Grandma could not travel [[68|herself]], maybe there was another way.",
+          "zh": "一天，简想到了一个绝妙的主意：如果奶奶无法亲自去旅行，也许还有别的办法。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "The next day, Jane went online [[69|to tell]] people her grandma's story. She posted pictures of her grandma on a blog. How she wished they could help her grandma see the world through pictures.",
-          "zh": "第二天，简上网向人们讲述了奶奶的故事，并在博客上发布了奶奶的照片。她是多么希望网友们能通过照片帮奶奶看看外面的世界啊。",
+          "en": "The next day, Jane went online [[69|to tell]] people her grandma's story. She posted pictures of her grandma on a blog.",
+          "zh": "第二天，简上网向人们讲述了奶奶的故事，并在博客上发布了奶奶的照片。",
           "words": [
             {
               "w": "post",
@@ -3433,8 +3713,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "[[70|After]] a few days, many people began to follow Jane's blog. They began posting pictures of Grandma visiting places all over the world. They also sent their blessings and warm [[71|wishes]] with every picture.",
-          "zh": "几天之后，许多人开始关注简的博客。他们陆续上传“奶奶”游览世界各地的照片，还在每张照片里附上了他们的祝福和温暖的祝愿。",
+          "en": "How she wished they could help her grandma see the world through pictures.",
+          "zh": "她是多么希望网友们能通过照片帮奶奶看看外面的世界啊。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "[[70|After]] a few days, many people began to follow Jane's blog.",
+          "zh": "几天之后，许多人开始关注简的博客。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "They began posting pictures of Grandma visiting places all over the world. They also sent their blessings and warm [[71|wishes]] with every picture.",
+          "zh": "他们陆续上传“奶奶”游览世界各地的照片，还在每张照片里附上了他们的祝福和温暖的祝愿。",
           "words": [
             {
               "w": "blessing",
@@ -3445,14 +3737,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Grandma was very [[72|surprised]] when Jane showed her the pictures. In one of them, Grandma [[73|was visiting]] the Pyramids in Egypt. In another, Grandma was standing by the Statue of Liberty in New York.",
-          "zh": "当简把这些照片给奶奶看时，奶奶感到非常惊喜。在其中一张照片里，奶奶正在游览埃及金字塔；在另一张照片里，奶奶正站在纽约自由女神像旁。",
+          "en": "Grandma was very [[72|surprised]] when Jane showed her the pictures.",
+          "zh": "当简把这些照片给奶奶看时，奶奶感到非常惊喜。",
           "words": [
             {
               "w": "surprised",
               "pos": "adj.",
               "zh": "感到惊讶的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "In one of them, Grandma [[73|was visiting]] the Pyramids in Egypt. In another, Grandma was standing by the Statue of Liberty in New York.",
+          "zh": "在其中一张照片里，奶奶正在游览埃及金字塔；在另一张照片里，奶奶正站在纽约自由女神像旁。",
+          "words": [
             {
               "w": "Statue of Liberty",
               "pos": "n.",
@@ -3462,14 +3761,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "In a [[74|third]] picture, Grandma was on the Great Wall of China. She was even at the Sydney Opera House in Australia. In the last one, she was standing in front of Big Ben in England.",
-          "zh": "在第三张照片里，奶奶登上了中国的长城。她甚至还去了澳大利亚的悉尼歌剧院。在最后一张照片里，她正站在英国大本钟前。",
+          "en": "In a [[74|third]] picture, Grandma was on the Great Wall of China.",
+          "zh": "在第三张照片里，奶奶登上了中国的长城。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "She was even at the Sydney Opera House in Australia.",
+          "zh": "她甚至还去了澳大利亚的悉尼歌剧院。",
           "words": [
             {
               "w": "Sydney Opera House",
               "pos": "n.",
               "zh": "悉尼歌剧院"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "In the last one, she was standing in front of Big Ben in England.",
+          "zh": "在最后一张照片里，她正站在英国大本钟前。",
+          "words": [
             {
               "w": "Big Ben",
               "pos": "n.",
@@ -3479,14 +3791,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Grandma took Jane's neck and said, \"This is wonderful! Thank you and all of those people. You [[75|have made]] my dream come true.\" Neither Jane nor her grandma would ever forget that day.",
-          "zh": "奶奶搂着简的脖子说：“这太棒了！谢谢你和所有那些热心人，你们让我的梦想成真了。”无论是简还是奶奶，都永远不会忘记那一天。",
+          "en": "Grandma took Jane's neck and said, \"This is wonderful!",
+          "zh": "奶奶搂着简的脖子说：“这太棒了！",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Thank you and all of those people. You [[75|have made]] my dream come true.\"",
+          "zh": "谢谢你和所有那些热心人，你们让我的梦想成真了。”",
           "words": [
             {
               "w": "come true",
               "pos": "phr.",
               "zh": "实现；成真"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Neither Jane nor her grandma would ever forget that day.",
+          "zh": "无论是简还是奶奶，都永远不会忘记那一天。",
+          "words": [
             {
               "w": "neither ... nor ...",
               "pos": "phr.",
@@ -3944,7 +4269,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Tom: [[76|It's at the Knowledge Square of Shandong Library.]]",
+          "en": "Tom: [[76|It's at the Knowledge Square of Shandong Library.]].",
           "zh": "Tom：它在山东省图书馆知识广场。",
           "words": [
             {
@@ -3956,7 +4281,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Mary: [[77|Who will be invited?]]",
+          "en": "Mary: [[77|Who will be invited?]]?",
           "zh": "Mary：谁会被邀请参加呢？",
           "words": [
             {
@@ -3986,7 +4311,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "Tom: [[78|It's on the morning of April 21st.]] You can bring proper books that kept good. And [[79|the books should come out after 2015.]]",
+          "en": "Tom: [[78|It's on the morning of April 21st.]]. You can bring proper books that kept good. And [[79|the books should come out after 2015.]].",
           "zh": "Tom：在 4 月 21 日上午。你可以带内容健康、保存完好的书。而且这些书应该是在 2015 年以后出版的。",
           "words": [
             {
@@ -4009,7 +4334,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 9,
-          "en": "Tom: Oh, one more thing. [[80|One book is for one exchange ticket.]]",
+          "en": "Tom: Oh, one more thing. [[80|One book is for one exchange ticket.]].",
           "zh": "Tom：哦，还有一件事。一本书换一张换书券。",
           "words": [
             {

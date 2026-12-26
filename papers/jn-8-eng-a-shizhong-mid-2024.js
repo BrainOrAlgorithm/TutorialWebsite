@@ -902,7 +902,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Grace felt <u><b>disappointed</b></u> about that.",
+          "en": "Grace felt <u>disappointed</u> about that.",
           "zh": "格蕾丝对此感到很失望。",
           "words": [
             {
@@ -914,8 +914,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "In the letter, Grace said that she and her family all loved the crisps, and added, \"I really hope it could become available all year round. If you can, thanks. If not, I will be sad.\"",
-          "zh": "在信中，格蕾丝说她和家人都喜欢这款薯片，并补充道：“我真心希望它能全年有售。如果可以，谢谢；如果不行，我会很难过。”",
+          "en": "In the letter, Grace said that she and her family all loved the crisps, and added, \"I really hope it could become available all year round.",
+          "zh": "在信中，格蕾丝说她和家人都喜欢这款薯片，并补充道：“我真心希望它能全年有售。",
           "words": [
             {
               "w": "all year round",
@@ -923,6 +923,12 @@ window.JINAN_PAPERS.push({
               "zh": "全年；一整年"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "If you can, thanks. If not, I will be sad.\"",
+          "zh": "如果可以，谢谢；如果不行，我会很难过。”",
+          "words": []
         },
         {
           "para": 3,
@@ -960,8 +966,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Grace's mother Becky said, \"This experience (经历) helps Grace see the importance of communicating. It really can make a big difference to a young child's life.\"",
-          "zh": "格蕾丝的母亲贝基说：“这次经历帮助格蕾丝看到了沟通的重要性。它真的能给一个年幼孩子的生活带来很大改变。”",
+          "en": "Grace's mother Becky said, \"This experience (经历) helps Grace see the importance of communicating.",
+          "zh": "格蕾丝的母亲贝基说：“这次经历帮助格蕾丝看到了沟通的重要性。",
           "words": [
             {
               "w": "experience",
@@ -972,7 +978,14 @@ window.JINAN_PAPERS.push({
               "w": "communicate",
               "pos": "v.",
               "zh": "沟通；交流"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "It really can make a big difference to a young child's life.\"",
+          "zh": "它真的能给一个年幼孩子的生活带来很大改变。”",
+          "words": [
             {
               "w": "make a big difference",
               "pos": "phr.",
@@ -1254,8 +1267,8 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "heading": true,
-          "en": "Fun & Learn Magazine · November 6th | hello@funandlearn.com",
-          "zh": "《趣味与学习》杂志 · 11月6日 | hello@funandlearn.com",
+          "en": "Fun & Learn Magazine · November 6th; hello@funandlearn.com",
+          "zh": "《趣味与学习》杂志 · 11月6日；hello@funandlearn.com",
           "words": [
             {
               "w": "magazine",
@@ -1266,14 +1279,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "It's your time! We love hearing from you! It's very easy—just write something about your colorful life!",
-          "zh": "属于你的时刻！我们喜欢收到你的来信！非常简单——写点关于你多彩生活的事情吧！",
+          "en": "It's your time! — We love hearing from you!",
+          "zh": "属于你的时刻！我们喜欢收到你的来信！",
           "words": [
             {
               "w": "hear from",
               "pos": "phr.",
               "zh": "收到……的来信"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "It's very easy—just write something about your colorful life!",
+          "zh": "非常简单——写点关于你多彩生活的事情吧！",
+          "words": [
             {
               "w": "colorful",
               "pos": "adj.",
@@ -1336,8 +1356,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Eliza and Sienna: We are friends from the same school. We sell handmade bread to get more money to help Cool Earth, a group work on stopping cutting down trees. We even have a young helper, Arthur.",
-          "zh": "伊丽莎和西耶娜：我们是同一所学校的朋友。我们卖手工面包筹集更多钱去帮助“酷地球”组织，这是一个致力于阻止砍伐树木的团体。我们甚至还有一位小帮手亚瑟。",
+          "en": "Eliza and Sienna: We are friends from the same school.",
+          "zh": "伊丽莎和西耶娜：我们是同一所学校的朋友。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "We sell handmade bread to get more money to help Cool Earth, a group work on stopping cutting down trees.",
+          "zh": "我们卖手工面包筹集更多钱去帮助“酷地球”组织，这是一个致力于阻止砍伐树木的团体。",
           "words": [
             {
               "w": "handmade",
@@ -1350,6 +1376,12 @@ window.JINAN_PAPERS.push({
               "zh": "砍伐；砍倒"
             }
           ]
+        },
+        {
+          "para": 6,
+          "en": "We even have a young helper, Arthur.",
+          "zh": "我们甚至还有一位小帮手亚瑟。",
+          "words": []
         }
       ],
       "handout": {
@@ -1622,8 +1654,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "On July 27, 2024, Beijing time, the opening ceremony (开幕式) of the 33rd Summer Olympic Games was held in Paris, France. Paris has a history of over 2,000 years. It is a beautiful and interesting city with many famous places and delicious food.",
-          "zh": "北京时间2024年7月27日，第33届夏季奥林匹克运动会开幕式在法国巴黎举行。巴黎有超过2000年的历史，是一座拥有许多著名景点和美味食物的美丽而有趣的城市。",
+          "en": "On July 27, 2024, Beijing time, the opening ceremony (开幕式) of the 33rd Summer Olympic Games was held in Paris, France.",
+          "zh": "北京时间2024年7月27日，第33届夏季奥林匹克运动会开幕式在法国巴黎举行。",
           "words": [
             {
               "w": "opening ceremony",
@@ -1636,6 +1668,12 @@ window.JINAN_PAPERS.push({
               "zh": "被举行"
             }
           ]
+        },
+        {
+          "para": 1,
+          "en": "Paris has a history of over 2,000 years. It is a beautiful and interesting city with many famous places and delicious food.",
+          "zh": "巴黎有超过2000年的历史，是一座拥有许多著名景点和美味食物的美丽而有趣的城市。",
+          "words": []
         },
         {
           "para": 2,
@@ -1670,14 +1708,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "People started building the Arc de Triomphe in 1806. After 30 years, it was finished. The building tells stories of wars. Now, visitors can climb to the top of it to enjoy the beauty of Paris.",
-          "zh": "人们在1806年开始建造凯旋门。30年后，它完工了。这座建筑讲述着战争的故事。现在，游客可以爬到它的顶部欣赏巴黎的美景。",
+          "en": "People started building the Arc de Triomphe in 1806.",
+          "zh": "人们在1806年开始建造凯旋门。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "After 30 years, it was finished.",
+          "zh": "30年后，它完工了。",
           "words": [
             {
               "w": "war",
               "pos": "n.",
               "zh": "战争"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "The building tells stories of wars.",
+          "zh": "这座建筑讲述着战争的故事。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Now, visitors can climb to the top of it to enjoy the beauty of Paris.",
+          "zh": "现在，游客可以爬到它的顶部欣赏巴黎的美景。",
+          "words": [
             {
               "w": "climb to the top",
               "pos": "phr.",
@@ -1694,14 +1751,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "French bread is very important in French food culture. Some of it is hard outside and soft inside. At the Olympic Village, players could even learn how to make their own bread.",
-          "zh": "法式面包在法国饮食文化中非常重要。其中一些外硬内软。在奥运村，运动员甚至可以学习如何制作自己的面包。",
+          "en": "French bread is very important in French food culture.",
+          "zh": "法式面包在法国饮食文化中非常重要。",
           "words": [
             {
               "w": "food culture",
               "pos": "n.",
               "zh": "饮食文化"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Some of it is hard outside and soft inside.",
+          "zh": "其中一些外硬内软。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "At the Olympic Village, players could even learn how to make their own bread.",
+          "zh": "在奥运村，运动员甚至可以学习如何制作自己的面包。",
+          "words": [
             {
               "w": "Olympic Village",
               "pos": "n.",
@@ -1718,20 +1788,39 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "It's a good try to eat the French cheese. France has a long history of cheese-making, with hundreds of different types of cheese produced (生产) across the country. Each of them has its own special taste. You can eat them with salad, bread, or on their own.",
-          "zh": "品尝法国奶酪是一次很好的尝试。法国有着悠久的奶酪制作历史，全国各地生产着数百种不同类型的奶酪。每一种都有自己独特的味道。你可以搭配沙拉、面包一起吃，或者单独吃。",
+          "en": "It's a good try to eat the French cheese.",
+          "zh": "品尝法国奶酪是一次很好的尝试。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "France has a long history of cheese-making, with hundreds of different types of cheese produced (生产) across the country.",
+          "zh": "法国有着悠久的奶酪制作历史，全国各地生产着数百种不同类型的奶酪。",
           "words": [
             {
               "w": "produce",
               "pos": "v.",
               "zh": "生产"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Each of them has its own special taste.",
+          "zh": "每一种都有自己独特的味道。",
+          "words": [
             {
               "w": "on one's own",
               "pos": "phr.",
               "zh": "单独地；独自地"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "You can eat them with salad, bread, or on their own.",
+          "zh": "你可以搭配沙拉、面包一起吃，或者单独吃。",
+          "words": []
         }
       ],
       "handout": {
@@ -1990,14 +2079,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "At a school in Hampden, Maine, David Bishop works as a cleaner. But he is also known as the coach (教练) of the chess teams at Reeds Brook Middle School and Weatherbee Elementary School.",
-          "zh": "在缅因州汉普登的一所学校里，大卫·毕晓普当清洁工。但他也作为里兹布鲁克中学和韦瑟比小学国际象棋队的教练而闻名。",
+          "en": "At a school in Hampden, Maine, David Bishop works as a cleaner.",
+          "zh": "在缅因州汉普登的一所学校里，大卫·毕晓普当清洁工。",
           "words": [
             {
               "w": "cleaner",
               "pos": "n.",
               "zh": "清洁工"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "But he is also known as the coach (教练) of the chess teams at Reeds Brook Middle School and Weatherbee Elementary School.",
+          "zh": "但他也作为里兹布鲁克中学和韦瑟比小学国际象棋队的教练而闻名。",
+          "words": [
             {
               "w": "be known as",
               "pos": "phr.",
@@ -2012,8 +2108,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Both teams have made great achievements in competitions. Some people compare Bishop to a character from a television program, The Queen's Gambit (《女王的棋局》). It is about a girl who learned to play chess from a cleaner and she finally became a great chess player. But unlike the character in the program, Bishop is helping a lot of young chess players—not just one girl.",
-          "zh": "两支队伍在比赛中都取得了很大成就。有些人把毕晓普比作电视剧《女王的棋局》里的一个角色。这部剧讲的是一个向清洁工学习国际象棋并最终成为出色棋手的女孩。但与剧中的角色不同，毕晓普正在帮助许许多多的年轻棋手——而不仅仅是一个女孩。",
+          "en": "Both teams have made great achievements in competitions.",
+          "zh": "两支队伍在比赛中都取得了很大成就。",
           "words": [
             {
               "w": "achievement",
@@ -2024,7 +2120,26 @@ window.JINAN_PAPERS.push({
               "w": "compare ... to ...",
               "pos": "phr.",
               "zh": "把……比作……"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Some people compare Bishop to a character from a television program, The Queen's Gambit (《女王的棋局》).",
+          "zh": "有些人把毕晓普比作电视剧《女王的棋局》里的一个角色。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "It is about a girl who learned to play chess from a cleaner and she finally became a great chess player.",
+          "zh": "这部剧讲的是一个向清洁工学习国际象棋并最终成为出色棋手的女孩。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "But unlike the character in the program, Bishop is helping a lot of young chess players—not just one girl.",
+          "zh": "但与剧中的角色不同，毕晓普正在帮助许许多多的年轻棋手——而不仅仅是一个女孩。",
+          "words": [
             {
               "w": "unlike",
               "pos": "prep.",
@@ -2034,14 +2149,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Sometimes, the chess players beat (击败) their teacher. At first, Bishop did not like losing to the children. He called it \"humiliating (丢脸的)\". But then he understood it was good for him to lose. That meant his students were getting stronger.",
-          "zh": "有时，这些小棋手会击败他们的老师。起初，毕晓普不喜欢输给孩子们，他称之为“丢脸的”。但后来他明白输棋对他来说是好事，那意味着他的学生们正在变强。",
+          "en": "Sometimes, the chess players beat (击败) their teacher.",
+          "zh": "有时，这些小棋手会击败他们的老师。",
           "words": [
             {
               "w": "beat",
               "pos": "v.",
               "zh": "击败；打败"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "At first, Bishop did not like losing to the children. He called it \"humiliating (丢脸的)\".",
+          "zh": "起初，毕晓普不喜欢输给孩子们，他称之为“丢脸的”。",
+          "words": [
             {
               "w": "humiliating",
               "pos": "adj.",
@@ -2050,20 +2172,40 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "But then he understood it was good for him to lose. That meant his students were getting stronger.",
+          "zh": "但后来他明白输棋对他来说是好事，那意味着他的学生们正在变强。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "Bishop said he was a good chess player as a boy. But he did not like to let his friends know that, worrying he would be thought as a nerd. Now that the game is more popular among young people, no one thinks less of young chess players like Eli Marquis, who is 12. Marquis joined other players on a recent day at his school's library. All the students were either playing or watching chess.",
-          "zh": "毕晓普说他小时候是个很棒的国际象棋手，但他不想让朋友知道，担心被当成书呆子。既然现在这项运动在年轻人中更受欢迎了，没人会看轻像12岁的伊莱·马奎斯这样的年轻棋手。最近一天马奎斯在学校图书馆加入了其他棋手，所有学生要么在下棋，要么在看棋。",
+          "en": "Bishop said he was a good chess player as a boy. But he did not like to let his friends know that, worrying he would be thought as a nerd.",
+          "zh": "毕晓普说他小时候是个很棒的国际象棋手，但他不想让朋友知道，担心被当成书呆子。",
           "words": [
             {
               "w": "nerd",
               "pos": "n.",
               "zh": "书呆子"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Now that the game is more popular among young people, no one thinks less of young chess players like Eli Marquis, who is 12.",
+          "zh": "既然现在这项运动在年轻人中更受欢迎了，没人会看轻像12岁的伊莱·马奎斯这样的年轻棋手。",
+          "words": [
             {
               "w": "think less of",
               "pos": "phr.",
               "zh": "轻视；看低"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Marquis joined other players on a recent day at his school's library. All the students were either playing or watching chess.",
+          "zh": "最近一天马奎斯在学校图书馆加入了其他棋手，所有学生要么在下棋，要么在看棋。",
+          "words": [
             {
               "w": "either ... or ...",
               "pos": "phr.",
@@ -2073,8 +2215,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "The young people think that chess can help them think ahead, consider strategies (策略) and think about the influence of their decisions. \"Playing chess is like a training for the brain,\" Bishop said.",
-          "zh": "年轻人认为国际象棋能帮他们提前思考、考量策略并思考自己决定的影响。“下国际象棋就像是在训练大脑。”毕晓普说。",
+          "en": "The young people think that chess can help them think ahead, consider strategies (策略) and think about the influence of their decisions.",
+          "zh": "年轻人认为国际象棋能帮他们提前思考、考量策略并思考自己决定的影响。",
           "words": [
             {
               "w": "think ahead",
@@ -2094,15 +2236,28 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 5,
+          "en": "\"Playing chess is like a training for the brain,\" Bishop said.",
+          "zh": "“下国际象棋就像是在训练大脑。”毕晓普说。",
+          "words": []
+        },
+        {
           "para": 6,
-          "en": "Bishop said he wants to see his players get better, even if that means losing to them more often. He is happy to see so many young people playing the game but he is a little disappointed that there is only one girl on his middle school team and he hopes that will change.",
-          "zh": "毕晓普说他希望看到自己的队员变得更强，即便这意味着更常输给他们。看到这么多年轻人下棋他很高兴，但让他有点失望的是他的中学棋队里只有一名女生，他希望这能改变。",
+          "en": "Bishop said he wants to see his players get better, even if that means losing to them more often.",
+          "zh": "毕晓普说他希望看到自己的队员变得更强，即便这意味着更常输给他们。",
           "words": [
             {
               "w": "even if",
               "pos": "conj.",
               "zh": "即使；即便"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "He is happy to see so many young people playing the game but he is a little disappointed that there is only one girl on his middle school team and he hopes that will change.",
+          "zh": "看到这么多年轻人下棋他很高兴，但让他有点失望的是他的中学棋队里只有一名女生，他希望这能改变。",
+          "words": [
             {
               "w": "disappointed",
               "pos": "adj.",
@@ -2405,20 +2560,45 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Nobody wants to spend too much time looking for things in their bag. If you have to clear out your bag every time you need to find your pencil box, you should think about how you pack (打包) the bag. [[41|A well-organized bag can make you ready for your lessons.]] It can also make you feel comfortable to carry. Let's see the steps below.",
-          "zh": "没有人想花太多时间在书包里找东西。如果你每次找铅笔盒都得把书包倒空，你就应该想想怎样打包书包了。一个整理有序的书包能让你为上课做好准备。它还能让你背起来感觉舒适。让我们来看看下面的步骤。",
+          "en": "Nobody wants to spend too much time looking for things in their bag.",
+          "zh": "没有人想花太多时间在书包里找东西。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "If you have to clear out your bag every time you need to find your pencil box, you should think about how you pack (打包) the bag.",
+          "zh": "如果你每次找铅笔盒都得把书包倒空，你就应该想想怎样打包书包了。",
           "words": [
             {
               "w": "clear out",
               "pos": "phr.",
               "zh": "清空；清理"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "[[41|A well-organized bag can make you ready for your lessons.]]",
+          "zh": "一个整理有序的书包能让你为上课做好准备。",
+          "words": [
             {
               "w": "well-organized",
               "pos": "adj.",
               "zh": "井井有条的"
             }
           ]
+        },
+        {
+          "para": 1,
+          "en": "It can also make you feel comfortable to carry.",
+          "zh": "它还能让你背起来感觉舒适。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Let's see the steps below.",
+          "zh": "让我们来看看下面的步骤。",
+          "words": []
         },
         {
           "para": 2,
@@ -2435,8 +2615,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Pack your bag the day before you need it. Think about what you need to take to school the next day. [[42|You can also write down if it helps.]] And then you can start to put things together.",
-          "zh": "在需要用书包的前一天就把它打包好。想想第二天上学需要带什么。如果有帮助的话，你也可以写下来。然后你就可以开始把东西收拾到一起了。",
+          "en": "Pack your bag the day before you need it.",
+          "zh": "在需要用书包的前一天就把它打包好。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Think about what you need to take to school the next day.",
+          "zh": "想想第二天上学需要带什么。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "[[42|You can also write down if it helps.]]",
+          "zh": "如果有帮助的话，你也可以写下来。",
           "words": [
             {
               "w": "write down",
@@ -2444,6 +2636,12 @@ window.JINAN_PAPERS.push({
               "zh": "写下来"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "And then you can start to put things together.",
+          "zh": "然后你就可以开始把东西收拾到一起了。",
+          "words": []
         },
         {
           "para": 3,
@@ -2460,8 +2658,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "To make it easier to find things when you need them, try grouping things. You could even put some things in another, smaller bag. For example, put your pens, pencils and erasers in a pencil box. Then put your mirror and hairbrush in a small bag.",
-          "zh": "为了在需要时更容易找到东西，试着把物品分类归组。你甚至可以把一些物品放进另一个小袋子里。比如，把钢笔、铅笔和橡皮放进铅笔盒，再把镜子和梳子放进一个小袋子里。",
+          "en": "To make it easier to find things when you need them, try grouping things.",
+          "zh": "为了在需要时更容易找到东西，试着把物品分类归组。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "You could even put some things in another, smaller bag.",
+          "zh": "你甚至可以把一些物品放进另一个小袋子里。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "For example, put your pens, pencils and erasers in a pencil box. Then put your mirror and hairbrush in a small bag.",
+          "zh": "比如，把钢笔、铅笔和橡皮放进铅笔盒，再把镜子和梳子放进一个小袋子里。",
           "words": [
             {
               "w": "hairbrush",
@@ -2485,8 +2695,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "[[44|How you pack is important.]] For example, big books should be put at the bottom (底部). Things that you will need to use often should be at the top. Leave room for your fruit or lunch.",
-          "zh": "你如何打包很重要。例如，大书应该放在底部，经常要用的东西应该放在顶部，还要给水果或午餐留出空间。",
+          "en": "[[44|How you pack is important.]]",
+          "zh": "你如何打包很重要。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "For example, big books should be put at the bottom (底部). Things that you will need to use often should be at the top. Leave room for your fruit or lunch.",
+          "zh": "例如，大书应该放在底部，经常要用的东西应该放在顶部，还要给水果或午餐留出空间。",
           "words": [
             {
               "w": "at the bottom",
@@ -2515,14 +2731,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "When you finish packing, close your bag and try it out. It should feel comfortable to wear or to carry. [[45|If not, you might need to move things around.]]",
-          "zh": "打包完毕后，合上书包试背一下。背着或提着都应该感到舒适。如果不够舒服，你可能需要挪动调整一下里面的东西。",
+          "en": "When you finish packing, close your bag and try it out.",
+          "zh": "打包完毕后，合上书包试背一下。",
           "words": [
             {
               "w": "try out",
               "pos": "phr.",
               "zh": "试用；试验"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "It should feel comfortable to wear or to carry.",
+          "zh": "背着或提着都应该感到舒适。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "[[45|If not, you might need to move things around.]]",
+          "zh": "如果不够舒服，你可能需要挪动调整一下里面的东西。",
+          "words": [
             {
               "w": "move around",
               "pos": "phr.",
@@ -3200,8 +3429,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "On the May Day vacation in 2024, the Qiao's Grand Courtyard (乔家大院) in Shanxi had an activity to let visitors learn about Shanxi's traditional culture. The Qiao's Grand Courtyard is a [[51|wonderful]] place with a long history. Many famous TV shows and [[52|movies]] were shot (拍摄) here.",
-          "zh": "2024年五一假期，山西乔家大院举办了一场活动，让游客了解山西的传统文化。乔家大院是一个历史悠久的绝妙去处。许多著名的电视剧和电影都是在这里拍摄的。",
+          "en": "On the May Day vacation in 2024, the Qiao's Grand Courtyard (乔家大院) in Shanxi had an activity to let visitors learn about Shanxi's traditional culture.",
+          "zh": "2024年五一假期，山西乔家大院举办了一场活动，让游客了解山西的传统文化。",
           "words": [
             {
               "w": "traditional culture",
@@ -3216,20 +3445,64 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "The Qiao's Grand Courtyard is a [[51|wonderful]] place with a long history.",
+          "zh": "乔家大院是一个历史悠久的绝妙去处。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Many famous TV shows and [[52|movies]] were shot (拍摄) here.",
+          "zh": "许多著名的电视剧和电影都是在这里拍摄的。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "The Qiao's Grand Courtyard [[53|sits]] in Qi county. It shows the style of Chinese people's [[54|houses]] in the Qing Dynasty. This courtyard started to be built in 1756. After more houses were added, it [[55|became]] a big building group. The Qiao's Grand Courtyard is very special [[56|because]] every house is joined by corridors (走廊). This makes it [[57|easy]] for the host to protect (保护) the yard.",
-          "zh": "乔家大院坐落于祁县。它展现了清代中国人的民居风格。这座院落始建于1756年。在增建了更多房屋后，它成了一个大型建筑群。乔家大院非常特别，因为每间房屋都由走廊相连。这使得主人很容易保护这座大院。",
+          "en": "The Qiao's Grand Courtyard [[53|sits]] in Qi county.",
+          "zh": "乔家大院坐落于祁县。",
           "words": [
             {
               "w": "sit",
               "pos": "v.",
               "zh": "坐落于；位于"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "It shows the style of Chinese people's [[54|houses]] in the Qing Dynasty.",
+          "zh": "它展现了清代中国人的民居风格。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "This courtyard started to be built in 1756.",
+          "zh": "这座院落始建于1756年。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "After more houses were added, it [[55|became]] a big building group.",
+          "zh": "在增建了更多房屋后，它成了一个大型建筑群。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "The Qiao's Grand Courtyard is very special [[56|because]] every house is joined by corridors (走廊).",
+          "zh": "乔家大院非常特别，因为每间房屋都由走廊相连。",
+          "words": [
             {
               "w": "corridor",
               "pos": "n.",
               "zh": "走廊"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "This makes it [[57|easy]] for the host to protect (保护) the yard.",
+          "zh": "这使得主人很容易保护这座大院。",
+          "words": [
             {
               "w": "protect",
               "pos": "v.",
@@ -3239,14 +3512,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "From the main door, a long [[58|road]] opens to the main hall. This road divides (分成) the courtyard into the South Yard and the North Yard. Each yard has a main room for the host and side rooms for [[59|visitors]]. The Qiao's Grand Courtyard [[60|also]] has many colorful paintings.",
-          "zh": "从大门进去，一条长路通往主厅。这条路将院落分成了南院和北院。每个院子都有主人住的正房和供访客住的厢房。乔家大院还有许多色彩丰富的绘画。",
+          "en": "From the main door, a long [[58|road]] opens to the main hall.",
+          "zh": "从大门进去，一条长路通往主厅。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "This road divides (分成) the courtyard into the South Yard and the North Yard.",
+          "zh": "这条路将院落分成了南院和北院。",
           "words": [
             {
               "w": "divide ... into ...",
               "pos": "phr.",
               "zh": "把……分成……"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Each yard has a main room for the host and side rooms for [[59|visitors]].",
+          "zh": "每个院子都有主人住的正房和供访客住的厢房。",
+          "words": [
             {
               "w": "side room",
               "pos": "n.",
@@ -3255,15 +3541,28 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "The Qiao's Grand Courtyard [[60|also]] has many colorful paintings.",
+          "zh": "乔家大院还有许多色彩丰富的绘画。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "With [[61|its]] three walls facing the street, the courtyard isn't joined to other buildings. Seen from above, it [[62|looks like]] the Chinese word \"囍\". The word means [[63|happiness]] and luck in China.",
-          "zh": "由于它的三面墙临街，院落不与其他建筑相连。从上方俯瞰，它看起来像汉字“囍”。这个字在中国意味着幸福和好运。",
+          "en": "With [[61|its]] three walls facing the street, the courtyard isn't joined to other buildings.",
+          "zh": "由于它的三面墙临街，院落不与其他建筑相连。",
           "words": [
             {
               "w": "face",
               "pos": "v.",
               "zh": "面向；朝向"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Seen from above, it [[62|looks like]] the Chinese word \"囍\".",
+          "zh": "从上方俯瞰，它看起来像汉字“囍”。",
+          "words": [
             {
               "w": "look like",
               "pos": "phr.",
@@ -3272,21 +3571,40 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 4,
+          "en": "The word means [[63|happiness]] and luck in China.",
+          "zh": "这个字在中国意味着幸福和好运。",
+          "words": []
+        },
+        {
           "para": 5,
-          "en": "In 1986, it became a museum [[64|with]] about 5,000 works. These works [[65|show]] the folk customs (民俗) in mid-Shanxi. You can learn about Shanxi's culture in the Qiao's Grand Courtyard!",
-          "zh": "1986年，它成了一座拥有约5000件展品的博物馆。这些展品展示了晋中的民俗风情。你可以在乔家大院里了解山西的文化！",
+          "en": "In 1986, it became a museum [[64|with]] about 5,000 works.",
+          "zh": "1986年，它成了一座拥有约5000件展品的博物馆。",
           "words": [
-            {
-              "w": "folk customs",
-              "pos": "n.",
-              "zh": "民俗"
-            },
             {
               "w": "work",
               "pos": "n.",
               "zh": "作品；展品"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "These works [[65|show]] the folk customs (民俗) in mid-Shanxi.",
+          "zh": "这些展品展示了晋中的民俗风情。",
+          "words": [
+            {
+              "w": "folk customs",
+              "pos": "n.",
+              "zh": "民俗"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "You can learn about Shanxi's culture in the Qiao's Grand Courtyard!",
+          "zh": "你可以在乔家大院里了解山西的文化！",
+          "words": []
         }
       ],
       "handout": {
@@ -4446,14 +4764,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "The 2024 Paralympic Games (残奥会) started on August 28, 2024 in France. There were about 4,400 disabled [[73|players]] in the Paralympic Games.",
-          "zh": "2024年残奥会于2024年8月28日在法国开幕。大约有4400名残疾人运动员参加了残奥会。",
+          "en": "The 2024 Paralympic Games (残奥会) started on August 28, 2024 in France.",
+          "zh": "2024年残奥会于2024年8月28日在法国开幕。",
           "words": [
             {
               "w": "Paralympic Games",
               "pos": "n.",
               "zh": "残奥会"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "There were about 4,400 disabled [[73|players]] in the Paralympic Games.",
+          "zh": "大约有4400名残疾人运动员参加了残奥会。",
+          "words": [
             {
               "w": "disabled",
               "pos": "adj.",
@@ -4463,14 +4788,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Daphne Schrager was one of them. She became a cyclist in 2019. In 2022, she [[74|won]] her first world award (奖). To get to the Paralympic Games was the [[75|biggest]] dream for her. She trained hard for the game.",
-          "zh": "达芙妮·施拉格就是其中之一。她在2019年成为一名自行车手。2022年，她赢得了她的第一个世界奖项。参加残奥会是她最大的梦想。她为了比赛刻苦训练。",
+          "en": "Daphne Schrager was one of them.",
+          "zh": "达芙妮·施拉格就是其中之一。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "She became a cyclist in 2019.",
+          "zh": "她在2019年成为一名自行车手。",
           "words": [
             {
               "w": "cyclist",
               "pos": "n.",
               "zh": "自行车运动员"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "In 2022, she [[74|won]] her first world award (奖).",
+          "zh": "2022年，她赢得了她的第一个世界奖项。",
+          "words": [
             {
               "w": "award",
               "pos": "n.",
@@ -4479,15 +4817,40 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "To get to the Paralympic Games was the [[75|biggest]] dream for her.",
+          "zh": "参加残奥会是她最大的梦想。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "She trained hard for the game.",
+          "zh": "她为了比赛刻苦训练。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "There was something wrong with Schrager's brain, so it was difficult for her [[76|to move]] freely like other people. [[77|But]] she never gave up and kept training hard. Cycling made her forget her disability. \"Cycling [[78|brings]] me great fun and happiness,\" Schrager said. And she hoped all people could have [[79|their]] dreams and try to make them come true.",
-          "zh": "施拉格的大脑有问题，所以她很难像其他人一样自由活动。但她从未放弃，一直刻苦训练。骑行让她忘记了自己的残疾。“骑行带给我极大的乐趣和幸福感，”施拉格说。她还希望所有人都能拥有自己的梦想并努力让梦想成真。",
+          "en": "There was something wrong with Schrager's brain, so it was difficult for her [[76|to move]] freely like other people.",
+          "zh": "施拉格的大脑有问题，所以她很难像其他人一样自由活动。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "[[77|But]] she never gave up and kept training hard.",
+          "zh": "但她从未放弃，一直刻苦训练。",
           "words": [
             {
               "w": "give up",
               "pos": "phr.",
               "zh": "放弃"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Cycling made her forget her disability.",
+          "zh": "骑行让她忘记了自己的残疾。",
+          "words": [
             {
               "w": "disability",
               "pos": "n.",
@@ -4496,15 +4859,34 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "\"Cycling [[78|brings]] me great fun and happiness,\" Schrager said.",
+          "zh": "“骑行带给我极大的乐趣和幸福感，”施拉格说。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "And she hoped all people could have [[79|their]] dreams and try to make them come true.",
+          "zh": "她还希望所有人都能拥有自己的梦想并努力让梦想成真。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "\"I'm happy I can take part [[80|in]] the 2024 Paralympic Games. I will always try my best for my dreams in the future life,\" Schrager said.",
-          "zh": "“我很高兴能够参加2024年残奥会。在未来的生活中，我会一直为了梦想全力以赴，”施拉格说。",
+          "en": "\"I'm happy I can take part [[80|in]] the 2024 Paralympic Games.",
+          "zh": "“我很高兴能够参加2024年残奥会。",
           "words": [
             {
               "w": "take part in",
               "pos": "phr.",
               "zh": "参加"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "I will always try my best for my dreams in the future life,\" Schrager said.",
+          "zh": "在未来的生活中，我会一直为了梦想全力以赴，”施拉格说。",
+          "words": [
             {
               "w": "try one's best",
               "pos": "phr.",

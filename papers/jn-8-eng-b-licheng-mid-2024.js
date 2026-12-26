@@ -285,7 +285,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "I told her, \"I was picked on (欺负) at school.\"",
+          "en": "I told her, \"I was picked on (欺负) at school.",
           "zh": "我告诉她：“我在学校被人欺负了。”",
           "words": [
             {
@@ -297,7 +297,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "A girl kept saying terrible things to me.",
+          "en": "A girl kept saying terrible things to me.\"",
           "zh": "一个女孩一直对我说很难听的话。",
           "words": [
             {
@@ -314,7 +314,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "My grandmother looked at me with her loving eyes and said, \"Do you know that you have two magic pockets (口袋)?\"",
+          "en": "My grandmother looked at me with her loving eyes and said, \"Do you know that you have two magic pockets (口袋)?",
           "zh": "奶奶用充满爱意的眼睛看着我说：“你知道你有两个魔法口袋吗？”",
           "words": [
             {
@@ -355,14 +355,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Save it. When you go to bed, take it out and enjoy it.",
-          "zh": "把它保存好。等你上床睡觉时，再拿出来细细回味。",
+          "en": "Save it.",
+          "zh": "把它保存好。",
           "words": [
             {
               "w": "save",
               "pos": "v.",
               "zh": "保存；珍藏"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "When you go to bed, take it out and enjoy it.\"",
+          "zh": "等你上床睡觉时，再拿出来细细回味。",
+          "words": [
             {
               "w": "take out",
               "pos": "phr.",
@@ -378,14 +385,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "She smiled at me and said, \"If somebody says something bad to you, put it in the pocket with a hole.\"",
+          "en": "She smiled at me and said, \"If somebody says something bad to you, put it in the pocket with a hole.",
           "zh": "她朝我微笑着说：“如果有人对你说了不好听的话，就把它放进那个有洞的口袋里。”",
           "words": []
         },
         {
           "para": 3,
-          "en": "Let it go quickly. The hole is for all the problems that you don't want.",
-          "zh": "让它快点漏走。那个洞就是用来放所有你不想要的烦恼的。",
+          "en": "Let it go quickly.",
+          "zh": "让它快点漏走。",
           "words": [
             {
               "w": "let ... go",
@@ -393,6 +400,12 @@ window.JINAN_PAPERS.push({
               "zh": "放手；让……过去"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "The hole is for all the problems that you don't want.\"",
+          "zh": "那个洞就是用来放所有你不想要的烦恼的。",
+          "words": []
         },
         {
           "para": 3,
@@ -756,7 +769,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "● The competition is only open to the students in Grand Middle School.",
+          "en": "The competition is only open to the students in Grand Middle School.",
           "zh": "● 本次比赛仅面向格兰德中学的学生开放。",
           "words": [
             {
@@ -768,7 +781,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "● Please write a story in at least 300 words.",
+          "en": "Please write a story in at least 300 words.",
           "zh": "● 请写一篇不少于 300 词的故事。",
           "words": [
             {
@@ -780,7 +793,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "● Pictures are not necessary but stories with creative pictures will get extra (额外的) points.",
+          "en": "Pictures are not necessary but stories with creative pictures will get extra (额外的) points.",
           "zh": "● 插图并非必需，但配有创意插图的故事将获得额外加分。",
           "words": [
             {
@@ -3281,8 +3294,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "\"I look like everyone else! I'm not special! I'm boring!\" Susan [[52|shouted]] to her mother.",
-          "zh": "“我看起来和所有人都一样！我一点也不特别！我真无聊！”苏珊朝妈妈大喊道。",
+          "en": "\"I look like everyone else!",
+          "zh": "“我看起来和所有人都一样！",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "I'm not special!",
+          "zh": "我一点也不特别！",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "I'm boring!\" Susan [[52|shouted]] to her mother.",
+          "zh": "我真无聊！”苏珊朝妈妈大喊道。",
           "words": [
             {
               "w": "shout",
@@ -3398,8 +3423,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"I'm not going to school [[60|today]]! I'm boring!\"",
-          "zh": "“我今天不去上学了！我真平庸！”",
+          "en": "\"I'm not going to school [[60|today]]!",
+          "zh": "“我今天不去上学了！",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I'm boring!\"",
+          "zh": "我真平庸！”",
           "words": []
         },
         {
@@ -3421,8 +3452,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"Susan,\" her mother said, \"you are different. You are unique (独一无二) and special.\"",
-          "zh": "“苏珊，”她妈妈说，“你是与众不同的。你是独一无二且特别的。”",
+          "en": "\"Susan,\" her mother said, \"you are different.",
+          "zh": "“苏珊，”她妈妈说，“你是与众不同的。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "You are unique (独一无二) and special.",
+          "zh": "你是独一无二且特别的。”",
           "words": []
         },
         {
@@ -3456,7 +3493,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Now [[63|get up]] and get ready for school.",
+          "en": "Now [[63|get up]] and get ready for school.\"",
           "zh": "现在起床，准备去上学吧。",
           "words": [
             {
@@ -3474,14 +3511,26 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"Mom was [[64|right]]. Nobody looks just like me,\" Susan smiled.",
-          "zh": "“妈妈说得对。没有人长得和我一模一样，”苏珊微笑着说。",
+          "en": "\"Mom was [[64|right]].",
+          "zh": "“妈妈说得对。",
           "words": []
         },
         {
           "para": 5,
-          "en": "\"I am special. I am unique and I am not [[65|boring]]!\"",
-          "zh": "“我很特别。我独一无二，我一点也不无聊！”",
+          "en": "Nobody looks just like me,\" Susan smiled.",
+          "zh": "没有人长得和我一模一样，”苏珊微笑着说。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "\"I am special.",
+          "zh": "“我很特别。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "I am unique and I am not [[65|boring]]!\"",
+          "zh": "我独一无二，我一点也不无聊！”",
           "words": [
             {
               "w": "boring",

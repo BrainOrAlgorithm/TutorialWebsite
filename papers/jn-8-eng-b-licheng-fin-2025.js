@@ -1040,7 +1040,7 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Amazon Rainforest: The world's largest rainforest is in South America. It is also the most famous.",
+          "en": "Amazon Rainforest · The world's largest rainforest is in South America. It is also the most famous.",
           "zh": "亚马孙雨林：世界上最大的热带雨林位于南美洲，它也是最著名的雨林。",
           "words": [
             {
@@ -1064,8 +1064,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "The Amazon River passes through the Amazon rainforest. It runs through 8 countries, such as Brazil, Peru and so on. Search our website for more information.",
-          "zh": "亚马孙河流经亚马孙雨林，贯穿巴西、秘鲁等8个国家。登录我们的网站获取更多信息。",
+          "en": "The Amazon River passes through the Amazon rainforest. It runs through 8 countries, such as Brazil, Peru and so on.",
+          "zh": "亚马孙河流经亚马孙雨林，贯穿巴西、秘鲁等8个国家。",
           "words": [
             {
               "w": "pass through",
@@ -1075,8 +1075,14 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "Search our website for more information.",
+          "zh": "登录我们的网站获取更多信息。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "Congo Rainforest: Welcome to come and see the real Africa.",
+          "en": "Congo Rainforest · Welcome to come and see the real Africa.",
           "zh": "刚果雨林：欢迎前来领略真正的非洲。",
           "words": []
         },
@@ -1117,7 +1123,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Daintree Rainforest: The Daintree Rainforest in Australia is over 135 million years old, making it the oldest rainforest in the world.",
+          "en": "Daintree Rainforest · The Daintree Rainforest in Australia is over 135 million years old, making it the oldest rainforest in the world.",
           "zh": "丹翠雨林：澳大利亚的丹翠雨林已有超过1.35亿年历史，是世界上最古老的热带雨林。",
           "words": [
             {
@@ -1146,8 +1152,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "It shares the name with Richard Daintree, a famous Australian geologist (地质学家). Let's begin the rainforest travel from Port Douglas.",
-          "zh": "它与澳大利亚著名地质学家理查德·丹翠同名。让我们从道格拉斯港开启雨林之旅吧。",
+          "en": "It shares the name with Richard Daintree, a famous Australian geologist (地质学家).",
+          "zh": "它与澳大利亚著名地质学家理查德·丹翠同名。",
           "words": [
             {
               "w": "geologist",
@@ -1157,8 +1163,14 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "Let's begin the rainforest travel from Port Douglas.",
+          "zh": "让我们从道格拉斯港开启雨林之旅吧。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "Southeast Asian Rainforest: This rainforest is across Asia, covering Cambodia, Laos, and the Malay Peninsula.",
+          "en": "Southeast Asian Rainforest · This rainforest is across Asia, covering Cambodia, Laos, and the Malay Peninsula.",
           "zh": "东南亚雨林：这片雨林横跨亚洲，覆盖柬埔寨、老挝和马来半岛。",
           "words": [
             {
@@ -1440,8 +1452,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Sleeping. Eating. Sleeping. Eating again. Life in a pigpen (猪圈) is boring. Nothing ever changes.",
-          "zh": "睡了吃，吃了睡。猪圈里的生活枯燥乏味，一切从未改变。",
+          "en": "Sleeping. Eating. Sleeping.",
+          "zh": "睡了吃，吃了睡。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Eating again. Life in a pigpen (猪圈) is boring. Nothing ever changes.",
+          "zh": "猪圈里的生活枯燥乏味，一切从未改变。",
           "words": [
             {
               "w": "boring",
@@ -1452,14 +1470,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Sometimes, I can't help thinking: What do I live for? \"Pigs produce pork. Just eat as much as you can!\" my roommates told me. \"It is sad, but you can't change it, can you?\"",
-          "zh": "有时我忍不住想：我活着是为了什么？“猪就是用来产猪肉的，尽可能多吃吧！”我的室友们告诉我，“这很可悲，但你改变不了，不是吗？”",
+          "en": "Sometimes, I can't help thinking: What do I live for?",
+          "zh": "有时我忍不住想：我活着是为了什么？",
           "words": [
             {
               "w": "can't help doing",
               "pos": "phr.",
               "zh": "忍不住做某事"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "\"Pigs produce pork. Just eat as much as you can!\" my roommates told me. \"It is sad, but you can't change it, can you?\"",
+          "zh": "“猪就是用来产猪肉的，尽可能多吃吧！”我的室友们告诉我，“这很可悲，但你改变不了，不是吗？”",
+          "words": [
             {
               "w": "produce",
               "pos": "v.",
@@ -1481,8 +1506,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Some American doctors saved a very sick man by replacing his heart with a pig's. This had never successfully been done before.",
-          "zh": "一些美国医生用一颗猪心脏替换了一位重病男子的心脏，从而挽救了他的生命。这在此前从未成功过。",
+          "en": "Some American doctors saved a very sick man by replacing his heart with a pig's.",
+          "zh": "一些美国医生用一颗猪心脏替换了一位重病男子的心脏，从而挽救了他的生命。",
           "words": [
             {
               "w": "replace ... with ...",
@@ -1492,9 +1517,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "This had never successfully been done before.",
+          "zh": "这在此前从未成功过。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "My owner sounded excited. I know why. His elderly uncle had been in the hospital for weeks because of a serious heart problem.",
-          "zh": "我的主人听起来很兴奋，我知道原因。他年迈的叔叔因为严重的心脏病已经住院好几周了。",
+          "en": "My owner sounded excited. I know why.",
+          "zh": "我的主人听起来很兴奋，我知道原因。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "His elderly uncle had been in the hospital for weeks because of a serious heart problem.",
+          "zh": "他年迈的叔叔因为严重的心脏病已经住院好几周了。",
           "words": [
             {
               "w": "elderly",
@@ -1505,8 +1542,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "A heart transplant (移植), the doctors said, was perhaps the best choice for him. However, this is easier said than done.",
-          "zh": "医生说，心脏移植或许是他的最佳选择。然而，这说起来容易做起来难。",
+          "en": "A heart transplant (移植), the doctors said, was perhaps the best choice for him.",
+          "zh": "医生说，心脏移植或许是他的最佳选择。",
           "words": [
             {
               "w": "transplant",
@@ -1514,6 +1551,12 @@ window.JINAN_PAPERS.push({
               "zh": "移植"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "However, this is easier said than done.",
+          "zh": "然而，这说起来容易做起来难。",
+          "words": []
         },
         {
           "para": 3,
@@ -1534,8 +1577,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The successful operation (手术) in America means that in the future, people can depend on us pigs for healthy hearts. We are easy to raise, and we grow quickly.",
-          "zh": "美国这次手术的成功意味着将来人们可以依靠我们猪来获得健康的心脏。我们易于饲养，且生长迅速。",
+          "en": "The successful operation (手术) in America means that in the future, people can depend on us pigs for healthy hearts.",
+          "zh": "美国这次手术的成功意味着将来人们可以依靠我们猪来获得健康的心脏。",
           "words": [
             {
               "w": "operation",
@@ -1550,15 +1593,28 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "We are easy to raise, and we grow quickly.",
+          "zh": "我们易于饲养，且生长迅速。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "Sadly, I am just an ordinary pig. I'm not able to save my owner's uncle. But some of my kids will probably be growing up in a special lab.",
-          "zh": "遗憾的是，我只是一头普通的猪，没法救主人的叔叔。但我的一些孩子将来可能会在专门的实验室里长大。",
+          "en": "Sadly, I am just an ordinary pig. I'm not able to save my owner's uncle.",
+          "zh": "遗憾的是，我只是一头普通的猪，没法救主人的叔叔。",
           "words": [
             {
               "w": "ordinary",
               "pos": "adj.",
               "zh": "普通的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "But some of my kids will probably be growing up in a special lab.",
+          "zh": "但我的一些孩子将来可能会在专门的实验室里长大。",
+          "words": [
             {
               "w": "lab",
               "pos": "n.",
@@ -1568,14 +1624,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "They will be living as lifesavers, instead of pork providers. Perhaps my owner was talking to scientists about cooperation (合作) that day. Perhaps life in the pigpen will finally be a bit different.",
-          "zh": "它们将以生命拯救者而非猪肉提供者的身份活下去。也许那天主人正在和科学家商谈合作，也许猪圈里的生活终于要有些不一样了。",
+          "en": "They will be living as lifesavers, instead of pork providers.",
+          "zh": "它们将以生命拯救者而非猪肉提供者的身份活下去。",
           "words": [
             {
               "w": "lifesaver",
               "pos": "n.",
               "zh": "救星；救命恩人"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Perhaps my owner was talking to scientists about cooperation (合作) that day. Perhaps life in the pigpen will finally be a bit different.",
+          "zh": "也许那天主人正在和科学家商谈合作，也许猪圈里的生活终于要有些不一样了。",
+          "words": [
             {
               "w": "cooperation",
               "pos": "n.",
@@ -1830,8 +1893,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "One morning, I got up early and decided to make an apple pie (馅饼) for my mum. I called my grandma for help, followed a TV program to make jam and waited excitedly.",
-          "zh": "一天早上，我早早起床，决定给妈妈做一个苹果派。我打电话向外婆求助，跟着电视节目熬制果酱，兴奋地等待着。",
+          "en": "One morning, I got up early and decided to make an apple pie (馅饼) for my mum.",
+          "zh": "一天早上，我早早起床，决定给妈妈做一个苹果派。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "I called my grandma for help, followed a TV program to make jam and waited excitedly.",
+          "zh": "我打电话向外婆求助，跟着电视节目熬制果酱，兴奋地等待着。",
           "words": [
             {
               "w": "jam",
@@ -1842,14 +1911,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "I enjoyed every step so much that I didn't notice three hours pass by. Although the pie looked terrible and was not that delicious, Mum ate it up and told me it was the best pie that she had ever had.",
-          "zh": "我如此享受每一个步骤，以至于没察觉三个小时过去了。尽管派看起来很糟，也不怎么好吃，妈妈还是把它吃光了，还告诉我这是她吃过最好的派。",
+          "en": "I enjoyed every step so much that I didn't notice three hours pass by.",
+          "zh": "我如此享受每一个步骤，以至于没察觉三个小时过去了。",
           "words": [
             {
               "w": "pass by",
               "pos": "phr.",
               "zh": "（时间）流逝；经过"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Although the pie looked terrible and was not that delicious, Mum ate it up and told me it was the best pie that she had ever had.",
+          "zh": "尽管派看起来很糟，也不怎么好吃，妈妈还是把它吃光了，还告诉我这是她吃过最好的派。",
+          "words": [
             {
               "w": "eat up",
               "pos": "phr.",
@@ -1876,14 +1952,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The process is important because it brings us something bigger than the result itself. That is, we always have new experiences during the process, which may help us improve our skills or form good relationships with others.",
-          "zh": "过程之所以重要，是因为它带给我们的东西比结果本身更宏大。也就是说，我们在过程中总会收获新的体验，这有助于提升技能或与他人建立良好关系。",
+          "en": "The process is important because it brings us something bigger than the result itself.",
+          "zh": "过程之所以重要，是因为它带给我们的东西比结果本身更宏大。",
           "words": [
             {
               "w": "result",
               "pos": "n.",
               "zh": "结果"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "That is, we always have new experiences during the process, <u>which</u> may help us improve our skills or form good relationships with others.",
+          "zh": "也就是说，我们在过程中总会收获新的体验，这有助于提升技能或与他人建立良好关系。",
+          "words": [
             {
               "w": "relationship",
               "pos": "n.",
@@ -1893,8 +1976,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "If we just concentrate on the result and do not enjoy the process, we will be more likely to feel disappointed and want to give up. As a result, we will never understand the real meaning of success.",
-          "zh": "如果我们只专注于结果而不享受过程，就更容易感到失望并想放弃。结果，我们永远不会懂得成功的真正含义。",
+          "en": "If we just concentrate on the result and do not enjoy the process, we will be more likely to feel disappointed and want to give up.",
+          "zh": "如果我们只专注于结果而不享受过程，就更容易感到失望并想放弃。",
           "words": [
             {
               "w": "concentrate on",
@@ -1909,9 +1992,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "As a result, we will never understand the real meaning of success.",
+          "zh": "结果，我们永远不会懂得成功的真正含义。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "But in this busy world, we see a lot of successful people are in competition. How can we enjoy the process? Well, the question has the answer in itself.",
-          "zh": "但在繁忙的世界里，我们看到许多成功人士都在激烈竞争。我们该如何享受过程呢？其实，问题本身就蕴含着答案。",
+          "en": "But in this busy world, we see a lot of successful people are in competition.",
+          "zh": "但在繁忙的世界里，我们看到许多成功人士都在激烈竞争。",
           "words": [
             {
               "w": "competition",
@@ -1921,9 +2010,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "How can we enjoy the process?",
+          "zh": "我们该如何享受过程呢？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Well, the question has the answer in itself.",
+          "zh": "其实，问题本身就蕴含着答案。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "Don't always compare yourself with others. First of all, we are all different. And success means different things to us. For some, success means being famous, while for others, it may be health or power. Ride your own ride.",
-          "zh": "不要总是拿自己和别人比较。首先，我们每个人都是不同的，成功对我们的意义也各不相同。对有些人来说，成功意味着成名，而对另一些人来说，它可能是健康或力量。走好自己的路。",
+          "en": "Don't always compare yourself with others.",
+          "zh": "不要总是拿自己和别人比较。",
           "words": [
             {
               "w": "compare ... with ...",
@@ -1933,15 +2034,46 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 4,
+          "en": "First of all, we are all different. And success means different things to us.",
+          "zh": "首先，我们每个人都是不同的，成功对我们的意义也各不相同。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "For some, success means being famous, while for others, it may be health or power.",
+          "zh": "对有些人来说，成功意味着成名，而对另一些人来说，它可能是健康或力量。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Ride your own ride.",
+          "zh": "走好自己的路。",
+          "words": []
+        },
+        {
           "para": 5,
-          "en": "Slow down. You need to stop expecting immediate results in what you do and learn to be patient. Impatience leads to unhappiness. Do it slowly, but never stop.",
-          "zh": "慢下来。你要停止对所做的事期待立竿见影的结果，并学会保持耐心。急躁只会带来不快。慢慢来，但永不停步。",
+          "en": "Slow down.",
+          "zh": "慢下来。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "You need to stop expecting immediate results in what you do and learn to be patient.",
+          "zh": "你要停止对所做的事期待立竿见影的结果，并学会保持耐心。",
           "words": [
             {
               "w": "immediate",
               "pos": "adj.",
               "zh": "立即的；即时的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Impatience leads to unhappiness.",
+          "zh": "急躁只会带来不快。",
+          "words": [
             {
               "w": "impatience",
               "pos": "n.",
@@ -1950,15 +2082,40 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 5,
+          "en": "Do it slowly, but never stop.",
+          "zh": "慢慢来，但永不停步。",
+          "words": []
+        },
+        {
           "para": 6,
-          "en": "Reward (奖励) yourself. Divide the process into small steps, and give yourself a reward after completing each of them. Rewarding yourself for small wins can go a long way. For example, if you are in the process of losing weight, enjoy your favourite cake once in a while.",
-          "zh": "奖励自己。把过程分成一个个小步骤，每完成一步就给自己一份奖励。为小小的进步奖励自己会大有裨益。例如，如果你正在减肥，偶尔也可以享用一块最爱的蛋糕。",
+          "en": "Reward (奖励) yourself.",
+          "zh": "奖励自己。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Divide the process into small steps, and give yourself a reward after completing each of them.",
+          "zh": "把过程分成一个个小步骤，每完成一步就给自己一份奖励。",
           "words": [
             {
               "w": "divide ... into ...",
               "pos": "phr.",
               "zh": "把……分成……"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Rewarding yourself for small wins can go a long way.",
+          "zh": "为小小的进步奖励自己会大有裨益。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "For example, if you are in the process of losing weight, enjoy your favourite cake once in a while.",
+          "zh": "例如，如果你正在减肥，偶尔也可以享用一块最爱的蛋糕。",
+          "words": [
             {
               "w": "once in a while",
               "pos": "phr.",
@@ -2215,8 +2372,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Teens will have a duty on caring for the environment. However, according to a new study, teens' low interest in nature may be something we should worry about.",
-          "zh": "青少年将来肩负着爱护环境的责任。然而，根据一项新研究，青少年对自然兴趣偏低或许值得我们担忧。",
+          "en": "Teens will have a duty on caring for the environment.",
+          "zh": "青少年将来肩负着爱护环境的责任。",
           "words": [
             {
               "w": "duty",
@@ -2231,15 +2388,28 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "However, according to a new study, teens' low interest in nature may be something we should worry about.",
+          "zh": "然而，根据一项新研究，青少年对自然兴趣偏低或许值得我们担忧。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "The study finds that teenagers' interest in nature wanes. Researchers asked 1,269 students, aged 8 to 14, to take part in an online survey across four weeks in March 2021.",
-          "zh": "研究发现，青少年对自然的兴趣正在减弱。研究人员在2021年3月历时四周，邀请了1269名8至14岁的学生参与在线问卷调查。",
+          "en": "The study finds that teenagers' interest in nature <u>wanes</u>.",
+          "zh": "研究发现，青少年对自然的兴趣正在减弱。",
           "words": [
             {
               "w": "wane",
               "pos": "v.",
               "zh": "减弱；衰退"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Researchers asked 1,269 students, aged 8 to 14, to take part in an online survey across four weeks in March 2021.",
+          "zh": "研究人员在2021年3月历时四周，邀请了1269名8至14岁的学生参与在线问卷调查。",
+          "words": [
             {
               "w": "survey",
               "pos": "n.",
@@ -2249,8 +2419,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The questions were to help researchers tell how much the kids' interest is in nature. The findings show that for children aged 8 to 11, one out of two felt very close to nature. However, in the older age group, only one in five felt the same closeness.",
-          "zh": "这些问题旨在帮助研究人员判断孩子们对自然的兴趣程度。结果显示，在8至11岁儿童中，有一半感到与自然十分亲近；然而在较大年龄组中，只有五分之一有同样的亲近感。",
+          "en": "The questions were to help researchers tell how much the kids' interest is in nature.",
+          "zh": "这些问题旨在帮助研究人员判断孩子们对自然的兴趣程度。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "The findings show that for children aged 8 to 11, one out of two felt very close to nature. However, in the older age group, only one in five felt the same closeness.",
+          "zh": "结果显示，在8至11岁儿童中，有一半感到与自然十分亲近；然而在较大年龄组中，只有五分之一有同样的亲近感。",
           "words": [
             {
               "w": "closeness",
@@ -2261,8 +2437,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "How did this happen? Natural reasons, such as the beginning of puberty (青春期) and hormonal changes, could lead to teens' changing interests.",
-          "zh": "这是怎么发生的呢？青春期开始和激素变化等自然原因，可能会导致青少年兴趣的改变。",
+          "en": "How did this happen?",
+          "zh": "这是怎么发生的呢？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Natural reasons, such as the beginning of puberty (青春期) and hormonal changes, could lead to teens' changing interests.",
+          "zh": "青春期开始和激素变化等自然原因，可能会导致青少年兴趣的改变。",
           "words": [
             {
               "w": "lead to",
@@ -2273,8 +2455,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Experts note other reasons could include teens' activities, such as sports and spending time with friends, which could take more of teens' attention. And of course, computers and technology also take their attention.",
-          "zh": "专家指出，其他原因可能包括运动、与朋友相处等青少年活动占据了他们更多注意力。当然，电脑和科技产品也分散了他们的注意力。",
+          "en": "Experts note other reasons could include teens' activities, such as sports and spending time with friends, which could take more of teens' attention.",
+          "zh": "专家指出，其他原因可能包括运动、与朋友相处等青少年活动占据了他们更多注意力。",
           "words": [
             {
               "w": "attention",
@@ -2284,15 +2466,28 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "And of course, computers and technology also take their attention.",
+          "zh": "当然，电脑和科技产品也分散了他们的注意力。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "The effects (影响) of nature on our health are too many to be told. The findings said that spending time in parks, forests and other green spaces as a child lowered the risk of developing a number of health problems.",
-          "zh": "大自然对我们健康的益处不胜枚举。研究指出，童年时期常去公园、森林等绿地活动，能降低罹患多种健康问题的风险。",
+          "en": "The effects (影响) of nature on our health are too many to be told.",
+          "zh": "大自然对我们健康的益处不胜枚举。",
           "words": [
             {
               "w": "effect",
               "pos": "n.",
               "zh": "影响；效果"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "The findings said that spending time in parks, forests and other green spaces as a child lowered the risk of developing a number of health problems.",
+          "zh": "研究指出，童年时期常去公园、森林等绿地活动，能降低罹患多种健康问题的风险。",
+          "words": [
             {
               "w": "lower",
               "pos": "v.",
@@ -2319,8 +2514,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "So it is important to help kids keep an interest in nature. There are many ways that parents can play a part.",
-          "zh": "因此，帮助孩子保持对自然的兴趣十分重要。家长在许多方面都能发挥作用。",
+          "en": "So it is important to help kids keep an interest in nature.",
+          "zh": "因此，帮助孩子保持对自然的兴趣十分重要。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "There are many ways that parents can play a part.",
+          "zh": "家长在许多方面都能发挥作用。",
           "words": [
             {
               "w": "play a part",
@@ -2656,8 +2857,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Have you ever been to an art museum? For some people, going to an art museum can be a fun activity. However, if you're not sure what the art is about, it may seem boring. [[41|Here are many ways to understand different kinds of art.]]",
-          "zh": "你去过美术馆吗？对一些人来说，逛美术馆是件很有趣的活动。然而，如果你不确定艺术品表达的是什么，它可能会显得无聊。这里有许多理解不同类型艺术的方法。",
+          "en": "Have you ever been to an art museum?",
+          "zh": "你去过美术馆吗？",
           "words": [
             {
               "w": "art museum",
@@ -2667,9 +2868,33 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "For some people, going to an art museum can be a fun activity.",
+          "zh": "对一些人来说，逛美术馆是件很有趣的活动。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "However, if you're not sure what the art is about, it may seem boring.",
+          "zh": "然而，如果你不确定艺术品表达的是什么，它可能会显得无聊。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "[[41|Here are many ways to understand different kinds of art.]]",
+          "zh": "这里有许多理解不同类型艺术的方法。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "You don't need to visit the most famous museum in your area. Instead, with an adult's help, you can look at the websites of a few local museums to see what exhibits (展览) they have. [[42|Choose one you're interested in to visit.]] For example, if you enjoy painting, you might go to a painting exhibit.",
-          "zh": "你不必非去当地最著名的博物馆。相反，在成年人的帮助下，你可以浏览几家本地博物馆的网站，看看它们有什么展览。挑一个你感兴趣的去参观。例如，如果你喜欢绘画，就可以去看一场画展。",
+          "en": "You don't need to visit the most famous museum in your area.",
+          "zh": "你不必非去当地最著名的博物馆。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Instead, with an adult's help, you can look at the websites of a few local museums to see what exhibits (展览) they have.",
+          "zh": "相反，在成年人的帮助下，你可以浏览几家本地博物馆的网站，看看它们有什么展览。",
           "words": [
             {
               "w": "exhibit",
@@ -2679,9 +2904,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "[[42|Choose one you're interested in to visit.]]",
+          "zh": "挑一个你感兴趣的去参观。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "For example, if you enjoy painting, you might go to a painting exhibit.",
+          "zh": "例如，如果你喜欢绘画，就可以去看一场画展。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "If a piece of art catches your eyes, you may start by getting close to the artwork. Think about the story it may be trying to tell. Bring a notebook and pencil with you. [[43|So you can make a quick drawing yourself.]] This way, you may see something that you haven't noticed before.",
-          "zh": "如果一件艺术品吸引了你的目光，你可以先走近它，思考它可能想讲述的故事。随身带一个笔记本和铅笔，这样你就能自己快速画一幅草图。通过这种方式，你可能会发现以前没注意到的细节。",
+          "en": "If a piece of art catches your eyes, you may start by getting close to the artwork. Think about the story it may be trying to tell.",
+          "zh": "如果一件艺术品吸引了你的目光，你可以先走近它，思考它可能想讲述的故事。",
           "words": [
             {
               "w": "catch one's eyes",
@@ -2691,15 +2928,40 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "Bring a notebook and pencil with you. [[43|So you can make a quick drawing yourself.]]",
+          "zh": "随身带一个笔记本和铅笔，这样你就能自己快速画一幅草图。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "This way, you may see something that you haven't noticed before.",
+          "zh": "通过这种方式，你可能会发现以前没注意到的细节。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "If you want to find out more details of the artwork, a volunteer at the museum may be helpful to talk to you about it. Free brochures (手册) may also provide information. [[44|You can also ask yourself what the work means to you.]] For example, maybe the colors in the piece remind you of a place that's special to you.",
-          "zh": "如果你想了解更多作品细节，向馆内志愿者请教会很有帮助，免费手册也能提供信息。你还可以问问自己这件作品对你意味着什么。例如，作品里的色彩也许会让你想起一个对你很特别的地方。",
+          "en": "If you want to find out more details of the artwork, a volunteer at the museum may be helpful to talk to you about it. Free brochures (手册) may also provide information.",
+          "zh": "如果你想了解更多作品细节，向馆内志愿者请教会很有帮助，免费手册也能提供信息。",
           "words": [
             {
               "w": "brochure",
               "pos": "n.",
               "zh": "小册子；手册"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "[[44|You can also ask yourself what the work means to you.]]",
+          "zh": "你还可以问问自己这件作品对你意味着什么。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "For example, maybe the colors in the piece remind you of a place that's special to you.",
+          "zh": "例如，作品里的色彩也许会让你想起一个对你很特别的地方。",
+          "words": [
             {
               "w": "remind ... of ...",
               "pos": "phr.",
@@ -2709,8 +2971,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "After you leave the museum, consider which pieces of art stay in your mind and why. Talk to friends who went with you. [[45|Ask them about their favorite pieces, too.]] The way artists make themselves understood through their work is the magic of art really.",
-          "zh": "离开美术馆后，回想一下哪些作品留在了你的脑海里以及原因。和同行的朋友聊一聊，也问问他们最喜欢的作品。艺术家通过作品让观者心领神会，这正是艺术真正的魅力所在。",
+          "en": "After you leave the museum, consider which pieces of art stay in your mind and why.",
+          "zh": "离开美术馆后，回想一下哪些作品留在了你的脑海里以及原因。",
           "words": [
             {
               "w": "consider",
@@ -2718,6 +2980,18 @@ window.JINAN_PAPERS.push({
               "zh": "思考；考虑"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "Talk to friends who went with you. [[45|Ask them about their favorite pieces, too.]]",
+          "zh": "和同行的朋友聊一聊，也问问他们最喜欢的作品。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "The way artists make themselves understood through their work is the magic of art really.",
+          "zh": "艺术家通过作品让观者心领神会，这正是艺术真正的魅力所在。",
+          "words": []
         }
       ]
     },
@@ -2942,8 +3216,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "A: Hello, Li Ming! Do you know Mount Tai?\nB: Yes! Mount Tai is located in Tai'an, Shandong Province.",
-          "zh": "A：你好，李明！你知道泰山吗？\nB：知道！泰山位于山东省泰安市。",
+          "en": "A: Hello, Li Ming! Do you know Mount Tai? B: Yes! Mount Tai is located in Tai'an, Shandong Province.",
+          "zh": "A：你好，李明！你知道泰山吗？B：知道！泰山位于山东省泰安市。",
           "words": [
             {
               "w": "be located in",
@@ -2954,14 +3228,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "A: Oh, you know a lot! [[46|How high is it?]]\nB: It's about 1545 meters high.",
-          "zh": "A：哇，你知道得真多！它有多高？\nB：它大约有1545米高。",
+          "en": "A: Oh, you know a lot! [[46|How high is it?]] B: It's about 1545 meters high.",
+          "zh": "A：哇，你知道得真多！它有多高？B：它大约有1545米高。",
           "words": []
         },
         {
           "para": 3,
-          "en": "A: Amazing! Have you read \"Gazing on Mount Tai\" by Du Fu?\nB: Yes. [[47|It is a very great poem.]] By the way, I went to Mount Tai last summer.",
-          "zh": "A：太棒了！你读过杜甫的《望岳》吗？\nB：读过。那是一首非常伟大的诗。顺便说一下，我去年夏天去过泰山。",
+          "en": "A: Amazing! Have you read \"Gazing on Mount Tai\" by Du Fu? B: Yes. [[47|It is a very great poem.]] By the way, I went to Mount Tai last summer.",
+          "zh": "A：太棒了！你读过杜甫的《望岳》吗？B：读过。那是一首非常伟大的诗。顺便说一下，我去年夏天去过泰山。",
           "words": [
             {
               "w": "poem",
@@ -2972,8 +3246,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "A: Yes? Did you have a good time there?\nB: [[48|Of course.]] We enjoyed its four wonders, the Sunrise, Sunset Glow, Sea of Clouds, and the Yellow River Belt.",
-          "zh": "A：真的吗？你在那里玩得开心吗？\nB：当然。我们欣赏了泰山四大奇观——旭日东升、晚霞夕照、云海玉盘和黄河金带。",
+          "en": "A: Yes? Did you have a good time there? B: [[48|Of course.]] We enjoyed its four wonders, the Sunrise, Sunset Glow, Sea of Clouds, and the Yellow River Belt.",
+          "zh": "A：真的吗？你在那里玩得开心吗？B：当然。我们欣赏了泰山四大奇观——旭日东升、晚霞夕照、云海玉盘和黄河金带。",
           "words": [
             {
               "w": "wonder",
@@ -2984,14 +3258,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "A: Wow, that sounds great! [[49|What do you think of Mount Tai?]]\nB: It's the most beautiful mountain.",
-          "zh": "A：哇，听起来太棒了！你觉得泰山怎么样？\nB：它是最美的山。",
+          "en": "A: Wow, that sounds great! [[49|What do you think of Mount Tai?]] B: It's the most beautiful mountain.",
+          "zh": "A：哇，听起来太棒了！你觉得泰山怎么样？B：它是最美的山。",
           "words": []
         },
         {
           "para": 6,
-          "en": "A: Really?\nB: Yes. It is known as the first mountain in the five mountains. [[50|Have you ever been there?]]\nA: No, I hope to go there one day.\nB: I'm sure you will have great fun if you visit it.",
-          "zh": "A：真的吗？\nB：是的，它被誉为“五岳独尊”。你曾经去过那里吗？\nA：没有，我希望有朝一日能去那里。\nB：我相信你如果去游览一定会玩得很开心。",
+          "en": "A: Really? B: Yes. It is known as the first mountain in the five mountains. [[50|Have you ever been there?]] A: No, I hope to go there one day. B: I'm sure you will have great fun if you visit it.",
+          "zh": "A：真的吗？B：是的，它被誉为“五岳独尊”。你曾经去过那里吗？A：没有，我希望有朝一日能去那里。B：我相信你如果去游览一定会玩得很开心。",
           "words": [
             {
               "w": "be known as",
@@ -3609,8 +3883,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Once there was a big fat frog (青蛙) and a little frog. They were jumping along together [[51|when]] they jumped into a pail of fresh milk.",
-          "zh": "从前有一只肥大的青蛙和一只小青蛙。它们正一起蹦跳着前行，这时突然跳进了一桶鲜牛奶里。",
+          "en": "Once there was a big fat frog (青蛙) and a little frog.",
+          "zh": "从前有一只肥大的青蛙和一只小青蛙。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "They were jumping along together [[51|when]] they jumped into a pail of fresh milk.",
+          "zh": "它们正一起蹦跳着前行，这时突然跳进了一桶鲜牛奶里。",
           "words": [
             {
               "w": "pail",
@@ -3621,8 +3901,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "They swam for hours and hours hoping to get out of the pail, but [[52|failed]]. Death seemed to be near.",
-          "zh": "它们游了好几个小时希望能逃出奶桶，却失败了。死亡似乎迫在眉睫。",
+          "en": "They swam for hours and hours hoping to get out of the pail, but [[52|failed]].",
+          "zh": "它们游了好几个小时希望能逃出奶桶，却失败了。",
           "words": [
             {
               "w": "fail",
@@ -3632,9 +3912,27 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "Death seemed to be near.",
+          "zh": "死亡似乎迫在眉睫。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "The big frog was very [[53|tired]]. \"Why keep trying what we can't? I can't swim anymore,\" he said.",
-          "zh": "大青蛙非常累。“为什么要一直尝试做不到的事呢？我再也游不动了。”他说。",
+          "en": "The big frog was very [[53|tired]].",
+          "zh": "大青蛙非常累。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "\"Why keep trying what we can't?",
+          "zh": "“为什么要一直尝试做不到的事呢？",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "I can't swim anymore,\" he said.",
+          "zh": "我再也游不动了。”他说。",
           "words": [
             {
               "w": "not ... anymore",
@@ -3645,14 +3943,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"Keep on! Keep on!\" the little frog said, who was still swimming around the pail. [[54|So]] they went on for a while. But the big frog found it was no [[55|use]]. \"Little brother, we'd [[56|give up]],\" he said. And so he did.",
-          "zh": "“坚持住！坚持住！”仍在桶里不停游动的小青蛙说。于是它们又坚持了一会儿。但大青蛙觉得这样做毫无用处。“小老弟，咱们还是放弃吧。”他说。说完他便真的放弃了。",
+          "en": "\"Keep on!",
+          "zh": "“坚持住！",
           "words": [
             {
               "w": "keep on",
               "pos": "phr.",
               "zh": "继续；坚持"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Keep on!\" the little frog said, who was still swimming around the pail.",
+          "zh": "坚持住！”仍在桶里不停游动的小青蛙说。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "[[54|So]] they went on for a while.",
+          "zh": "于是它们又坚持了一会儿。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "But the big frog found it was no [[55|use]].",
+          "zh": "但大青蛙觉得这样做毫无用处。",
+          "words": [
             {
               "w": "no use",
               "pos": "phr.",
@@ -3661,9 +3978,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "\"Little brother, we'd [[56|give up]],\" he said.",
+          "zh": "“小老弟，咱们还是放弃吧。”他说。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "And so he did.",
+          "zh": "说完他便真的放弃了。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "Now only the little frog was [[57|left]]. He thought to himself, \"Well, to give up is to die, so I will keep swimming.\"",
-          "zh": "现在只剩下小青蛙了。他暗自心想：“好吧，放弃就是死路一条，所以我一定要继续游下去。”",
+          "en": "Now only the little frog was [[57|left]].",
+          "zh": "现在只剩下小青蛙了。",
           "words": [
             {
               "w": "think to oneself",
@@ -3674,8 +4003,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Two more hours passed and the little frog was [[58|too]] tired to move for another minute. But he thought of his dead friend, \"To give up is to be meat for someone's table, so I'll keep jumping on until I [[59|die]]—if death is to come—but I will not [[60|stop]] trying—where there is life, there is [[61|hope]].\"",
-          "zh": "又过了两个小时，小青蛙累得连一分钟也动不了了。但他想起了死去的同伴：“放弃就只能沦为别人餐桌上的肉，所以我要一直挣扎到死——哪怕死神降临——我也绝不停止尝试——只要一息尚存，就有希望。”",
+          "en": "He thought to himself, \"Well, to give up is to die, so I will keep swimming.\"",
+          "zh": "他暗自心想：“好吧，放弃就是死路一条，所以我一定要继续游下去。”",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Two more hours passed and the little frog was [[58|too]] tired to move for another minute.",
+          "zh": "又过了两个小时，小青蛙累得连一分钟也动不了了。",
           "words": [
             {
               "w": "too ... to ...",
@@ -3683,6 +4018,12 @@ window.JINAN_PAPERS.push({
               "zh": "太……而不能……"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "But he thought of his dead friend, \"To give up is to be meat for someone's table, so I'll keep jumping on until I [[59|die]]—if death is to come—but I will not [[60|stop]] trying—where there is life, there is [[61|hope]].\"",
+          "zh": "但他想起了死去的同伴：“放弃就只能沦为别人餐桌上的肉，所以我要一直挣扎到死——哪怕死神降临——我也绝不停止尝试——只要一息尚存，就有希望。”",
+          "words": []
         },
         {
           "para": 5,
@@ -3698,14 +4039,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "After a while, just as he was about to drown (淹死), he suddenly felt something [[63|hard]] under him. [[64|To]] his surprise, he found that he was resting on a piece of butter which he had made by swimming! So the little frog jumped out of the milk pail [[65|finally]]. He won his freedom.",
-          "zh": "过了一会儿，就在他快要淹死之际，突然感到脚下有什么硬东西。令他惊讶的是，他发现自己正停在一块自己游出来的黄油上！于是小青蛙最终跳出了奶桶，赢得了自由。",
+          "en": "After a while, just as he was about to drown (淹死), he suddenly felt something [[63|hard]] under him.",
+          "zh": "过了一会儿，就在他快要淹死之际，突然感到脚下有什么硬东西。",
           "words": [
             {
               "w": "be about to do",
               "pos": "phr.",
               "zh": "正要做某事"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "[[64|To]] his surprise, he found that he was resting on a piece of butter which he had made by swimming!",
+          "zh": "令他惊讶的是，他发现自己正停在一块自己游出来的黄油上！",
+          "words": [
             {
               "w": "to one's surprise",
               "pos": "phr.",
@@ -3717,6 +4065,12 @@ window.JINAN_PAPERS.push({
               "zh": "黄油"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "So the little frog jumped out of the milk pail [[65|finally]]. He won his freedom.",
+          "zh": "于是小青蛙最终跳出了奶桶，赢得了自由。",
+          "words": []
         }
       ]
     },
@@ -3933,8 +4287,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Have you ever read A Traveler Sees No Boundaries by Yu Qiuyu? It is a book [[66|about]] travel and culture.",
-          "zh": "你读过余秋雨的《行者无疆》吗？这是一本关于旅行与文化的书。",
+          "en": "Have you ever read A Traveler Sees No Boundaries by Yu Qiuyu?",
+          "zh": "你读过余秋雨的《行者无疆》吗？",
           "words": [
             {
               "w": "boundary",
@@ -3942,6 +4296,12 @@ window.JINAN_PAPERS.push({
               "zh": "边界；疆界"
             }
           ]
+        },
+        {
+          "para": 1,
+          "en": "It is a book [[66|about]] travel and culture.",
+          "zh": "这是一本关于旅行与文化的书。",
+          "words": []
         },
         {
           "para": 1,
@@ -3969,8 +4329,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "One of [[69|the most amazing]] parts of the book is Yu's visit to Rome, known as one of the most romantic (浪漫的). [[70|However]], the trip didn't start well.",
-          "zh": "书中最精彩的部分之一是余秋雨造访罗马——这座被誉为最浪漫的城市之一的地方。然而，旅程一开始并不顺利。",
+          "en": "One of [[69|the most amazing]] parts of the book is Yu's visit to Rome, known as one of the most romantic (浪漫的).",
+          "zh": "书中最精彩的部分之一是余秋雨造访罗马——这座被誉为最浪漫的城市之一的地方。",
           "words": [
             {
               "w": "romantic",
@@ -3981,8 +4341,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "When Yu arrived in Rome, he found that there were almost no people. Then after talking with [[71|an]] old couple, he found out most of the people there were on a long holiday. How interesting!",
-          "zh": "当余秋雨抵达罗马时，发现街上几乎空无一人。后来与一对老夫妇交谈后，他才知道那里的大多数人正在休长假。多有趣啊！",
+          "en": "[[70|However]], the trip didn't start well.",
+          "zh": "然而，旅程一开始并不顺利。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "When Yu arrived in Rome, he found that there were almost no people.",
+          "zh": "当余秋雨抵达罗马时，发现街上几乎空无一人。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Then after talking with [[71|an]] old couple, he found out most of the people there were on a long holiday.",
+          "zh": "后来与一对老夫妇交谈后，他才知道那里的大多数人正在休长假。",
           "words": [
             {
               "w": "couple",
@@ -3992,15 +4364,28 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "How interesting!",
+          "zh": "多有趣啊！",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "The book [[72|reminds]] the readers of the streets of Rome. Since centuries ago, modern buildings [[73|have been]] with ancient buildings, creating a mix of old and new.",
-          "zh": "这本书让读者想起罗马的街头。几个世纪以来，现代建筑一直与古老建筑并存，营造出古今交融的独特景象。",
+          "en": "The book [[72|reminds]] the readers of the streets of Rome.",
+          "zh": "这本书让读者想起罗马的街头。",
           "words": [
             {
               "w": "remind ... of ...",
               "pos": "phr.",
               "zh": "使……想起……"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Since centuries ago, modern buildings [[73|have been]] with ancient buildings, creating a mix of old and new.",
+          "zh": "几个世纪以来，现代建筑一直与古老建筑并存，营造出古今交融的独特景象。",
+          "words": [
             {
               "w": "ancient",
               "pos": "adj.",
@@ -4010,14 +4395,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "It also shows the similarities and [[74|differences]] between Eastern and Western countries to add more beauty to his writing. All in all, the book [[75|itself]] is a great encouragement for us to look for what we haven't done before.",
-          "zh": "书中还呈现了东西方国家之间的异同，为文字增添了更多美感。总而言之，这本书本身就是莫大的鼓舞，激励我们去探寻自己未曾做过的事。",
+          "en": "It also shows the similarities and [[74|differences]] between Eastern and Western countries to add more beauty to his writing.",
+          "zh": "书中还呈现了东西方国家之间的异同，为文字增添了更多美感。",
           "words": [
             {
               "w": "similarity",
               "pos": "n.",
               "zh": "相似之处"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "All in all, the book [[75|itself]] is a great encouragement for us to look for what we haven't done before.",
+          "zh": "总而言之，这本书本身就是莫大的鼓舞，激励我们去探寻自己未曾做过的事。",
+          "words": [
             {
               "w": "encouragement",
               "pos": "n.",

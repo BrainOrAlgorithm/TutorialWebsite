@@ -267,7 +267,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Last month, our group spent four weeks studying how light and water influence plant growth.",
+          "en": "Last month, our group spent <u>four weeks</u> studying how light and water influence plant growth.",
           "zh": "上个月，我们小组花了四周时间研究光照和水分如何影响植物生长。",
           "words": [
             {
@@ -321,7 +321,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Procedure — Group A: 10 plants, 4 hours sunlight/day, daily watering",
+          "en": "Procedure: Group A: 10 plants, 4 hours sunlight/day, daily watering",
           "zh": "实验步骤 — A 组：10 株植物，每天日照 4 小时，每日浇水",
           "words": [
             {
@@ -374,7 +374,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Results — Group A: Mean plant height(平均株高): 15 cm",
+          "en": "Results: Group A: Mean plant height(平均株高): 15 cm",
           "zh": "实验结果 — A 组：平均株高：15 厘米",
           "words": [
             {
@@ -1339,7 +1339,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "\"Writing calligraphy is not for practical use.",
+          "en": "\"<u>Writing calligraphy is not for practical use.</u>",
           "zh": "“写书法并不是为了实用。”",
           "words": [
             {
@@ -2019,7 +2019,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "However, some people feel that advertising is too intrusive.",
+          "en": "However, some people feel that advertising is too <u>intrusive</u>.",
           "zh": "然而，有些人觉得广告实在太打扰人了。",
           "words": [
             {
@@ -2448,8 +2448,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"Music is important to me. [[44|It always leads me to find my creativity.]]\" says writer Linda Trice.",
-          "zh": "“音乐对我很重要。它总能引导我找到自己的创造力。”作家琳达·特赖斯说。",
+          "en": "\"Music is important to me.",
+          "zh": "“音乐对我很重要。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "[[44|It always leads me to find my creativity.]]\" says writer Linda Trice.",
+          "zh": "它总能引导我找到自己的创造力。”作家琳达·特赖斯说。",
           "words": [
             {
               "w": "lead",

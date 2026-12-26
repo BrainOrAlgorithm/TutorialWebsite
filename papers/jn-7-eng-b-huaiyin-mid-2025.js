@@ -834,12 +834,12 @@ window.JINAN_PAPERS.push({
           "r 音节组合辨析：dear、near、hear 中 ear 读 /ɪə/；wear、bear、pear 中 ear 读 /eə/（与 hair 中 air 同音）；sure 中 ure 读 /ʊə/。"
         ],
         "vocabulary": [
-          "save /seɪv/ v. 拯救；节约",
-          "piece /piːs/ n. 片；块",
-          "pick /pɪk/ v. 采摘；挑选",
-          "follow /ˈfɒləʊ/ v. 遵守；跟随",
-          "double /ˈdʌbl/ adj. 双倍的",
-          "dear /dɪə(r)/ adj. 亲爱的"
+          "save v. 拯救；节约",
+          "piece n. 片；块",
+          "pick v. 采摘；挑选",
+          "follow v. 遵守；跟随",
+          "double adj. 双倍的",
+          "dear adj. 亲爱的"
         ],
         "tips": "做“给音标找同音词”题时，先朗读题干音标，再逐个写出四个选项黑体字母的音标并排除干扰特例（如 have 虽以 e 结尾却读 /æ/，heavy / ready 读 /e/）。"
       },
@@ -1085,14 +1085,27 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Do you like sports? Which is your favourite sport? Look at the ads (广告), and they may help you.",
-          "zh": "你喜欢运动吗？哪一项是你最喜欢的运动？看看这些广告，它们也许能帮到你。",
+          "en": "Do you like sports?",
+          "zh": "你喜欢运动吗？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Which is your favourite sport?",
+          "zh": "哪一项是你最喜欢的运动？",
           "words": [
             {
               "w": "favourite",
               "pos": "adj.",
               "zh": "最喜欢的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Look at the ads (广告), and they may help you.",
+          "zh": "看看这些广告，它们也许能帮到你。",
+          "words": [
             {
               "w": "ad",
               "pos": "n.",
@@ -1102,19 +1115,45 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "**Nancy's Gym:** *Keep fit! Lose weight!* $25/hour. Opening hours: 9:00 a.m.—9:00 p.m. on Saturday and Sunday. E-mail: gym4556223@163.com",
-          "zh": "**南希健身房**：保持健康！减肥塑形！25 美元/小时。开放时间：周六和周日上午 9:00—晚上 9:00。电子邮箱：gym4556223@163.com。",
+          "en": "Nancy's Gym",
+          "zh": "南希健身房",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Keep fit!",
+          "zh": "保持健康！",
           "words": [
             {
               "w": "keep fit",
               "pos": "phr.",
               "zh": "保持健康；保持体形"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Lose weight!",
+          "zh": "减肥！",
+          "words": [
             {
               "w": "lose weight",
               "pos": "phr.",
               "zh": "减肥；减轻体重"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "$25/hour",
+          "zh": "25 美元/小时。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Opening hours: 9:00 a.m.—9:00 p.m. on Saturday and Sunday",
+          "zh": "开放时间：周六和周日上午 9:00—晚上 9:00。",
+          "words": [
             {
               "w": "opening hours",
               "pos": "n.",
@@ -1123,9 +1162,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "E-mail: gym4556223@163.com",
+          "zh": "电子邮箱：gym4556223@163.com。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "**Ice World:** *Have fun skating here!* $20/hour for children; $30/hour for adults (成人). WeChat: IW8868798252",
-          "zh": "**冰雪世界**：在这里愉快地滑冰吧！儿童 20 美元/小时；成人 30 美元/小时。微信号：IW8868798252。",
+          "en": "Ice World — Have fun skating here!",
+          "zh": "冰雪世界：在这里愉快地滑冰吧！",
           "words": [
             {
               "w": "have fun doing",
@@ -1136,7 +1181,14 @@ window.JINAN_PAPERS.push({
               "w": "skate",
               "pos": "v.",
               "zh": "滑冰"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "$20/hour for children; $30/hour for adults (成人)",
+          "zh": "儿童 20 美元/小时；成人 30 美元/小时。",
+          "words": [
             {
               "w": "adult",
               "pos": "n.",
@@ -1145,20 +1197,64 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "WeChat: IW8868798252",
+          "zh": "微信号：IW8868798252。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "**Water World:** *Come to Water World!* Opening hours: 9:00 a.m.—9:00 p.m. every day. Adults: $10; Children (Aged 15 and under): $7. Tel: 215-1829. Two small pools for children. Two large pools for adults. Two restaurants.",
-          "zh": "**水世界**：快来水世界吧！开放时间：每天上午 9:00—晚上 9:00。成人 10 美元；儿童（15 岁及以下）7 美元。电话：215-1829。设有两个儿童小泳池、两个成人大泳池和两家餐厅。",
+          "en": "Water World — Come to Water World!",
+          "zh": "水世界：快来水世界吧！",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Opening hours: 9:00 a.m.—9:00 p.m. every day",
+          "zh": "开放时间：每天上午 9:00—晚上 9:00。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Adults: $10; Children (Aged 15 and under): $7",
+          "zh": "成人 10 美元；儿童（15 岁及以下）7 美元。",
           "words": [
             {
               "w": "aged 15 and under",
               "pos": "phr.",
               "zh": "15 岁及以下"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Tel: 215-1829",
+          "zh": "电话：215-1829。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Two small pools for children",
+          "zh": "有两个儿童小泳池",
+          "words": [
             {
               "w": "pool",
               "pos": "n.",
               "zh": "泳池；水池"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Two large pools for adults",
+          "zh": "有两个成人大泳池",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Two restaurants",
+          "zh": "有两家餐厅",
+          "words": [
             {
               "w": "restaurant",
               "pos": "n.",
@@ -1337,14 +1433,27 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Jane lives with her grandma. She loves helping her grandma cook. It is lunch time and Jane is very hungry.",
-          "zh": "简和她的奶奶住在一起。她喜欢帮奶奶做饭。现在是午饭时间，简非常饿。",
+          "en": "Jane lives with her grandma.",
+          "zh": "简和她的奶奶住在一起。",
           "words": [
             {
               "w": "live with",
               "pos": "phr.",
               "zh": "和……一起生活"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "She loves helping her grandma cook.",
+          "zh": "她喜欢帮奶奶做饭。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "It is lunch time and Jane is very hungry.",
+          "zh": "现在是午饭时间，简非常饿。",
+          "words": [
             {
               "w": "hungry",
               "pos": "adj.",
@@ -1354,8 +1463,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "“Would you like a bowl (碗) of tomato and egg noodles?” asks Grandma. “Yes!” says Jane. Then she gets all the things they need for lunch.",
-          "zh": "“你想要一碗西红柿鸡蛋面吗？”奶奶问道。“想！”简说。然后她拿来了午饭需要的所有东西。",
+          "en": "“Would you like a bowl (碗) of tomato and egg noodles?” asks Grandma.",
+          "zh": "“你想要一碗西红柿鸡蛋面吗？”奶奶问道。",
           "words": [
             {
               "w": "a bowl of",
@@ -1370,15 +1479,34 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "“Yes!” says Jane.",
+          "zh": "“想！”简说。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Then she gets all the things they need for lunch.",
+          "zh": "然后她拿来了午饭需要的所有东西。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "Grandma looks at these things and says, “I think you forget (忘记) something.” As they go into the kitchen, Jane keeps thinking. What does she forget?",
-          "zh": "奶奶看着这些东西说：“我想你忘了一样东西。”走进厨房时，简一直在思考。她忘了什么呢？",
+          "en": "Grandma looks at these things and says, “I think you forget (忘记) something.”",
+          "zh": "奶奶看着这些东西说：“我想你忘了一样东西。”",
           "words": [
             {
               "w": "forget",
               "pos": "v.",
               "zh": "忘记"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "As they go into the kitchen, Jane keeps thinking.",
+          "zh": "走进厨房时，简一直在思考。",
+          "words": [
             {
               "w": "kitchen",
               "pos": "n.",
@@ -1392,15 +1520,33 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "What does she forget?",
+          "zh": "她忘了什么呢？",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "“Is it the tomato? Here is one tomato,” Jane says. “Thanks,” says Grandma. “But it's not the tomato.”",
-          "zh": "“是西红柿吗？这儿有一个西红柿。”简说。“谢谢，”奶奶说，“但不是西红柿。”",
+          "en": "“Is it the tomato?",
+          "zh": "“是西红柿吗？",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Here is one tomato,” Jane says.",
+          "zh": "这儿有一个西红柿。”简说。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "“Thanks,” says Grandma. “But it's not the tomato.”",
+          "zh": "“谢谢，”奶奶说，“但不是西红柿。”",
           "words": []
         },
         {
           "para": 5,
-          "en": "“It must be the egg,” says Jane and she gives Grandma two eggs. “Thanks. But they aren't,” says Grandma.",
-          "zh": "“那一定是鸡蛋。”简说着递给奶奶两个鸡蛋。“谢谢，但也不是它们。”奶奶说。",
+          "en": "“It must be the egg,” says Jane and she gives Grandma two eggs.",
+          "zh": "“那一定是鸡蛋。”简说着递给奶奶两个鸡蛋。",
           "words": [
             {
               "w": "must be",
@@ -1410,9 +1556,39 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 5,
+          "en": "“Thanks. But they aren't,” says Grandma.",
+          "zh": "“谢谢，但也不是它们。”奶奶说。",
+          "words": []
+        },
+        {
           "para": 6,
-          "en": "“The noodles? I don't forget them,” says Jane, and she gives Grandma some noodles. “Thanks. But no. Now the noodles are OK. I ask you again. Would you like a bowl of tomato and egg noodles?” Grandma asks again. “Yes, please!” says Jane.",
-          "zh": "“面条吗？我没忘它们呀。”简说着递给奶奶一些面条。“谢谢，也不是。现在面条做好了。我再问你一遍：你想要一碗西红柿鸡蛋面吗？”奶奶又问了一遍。“是的，请给我来一碗！”简说。",
+          "en": "“The noodles?",
+          "zh": "“面条吗？",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "I don't forget them,” says Jane, and she gives Grandma some noodles.",
+          "zh": "我没忘它们呀。”简说着递给奶奶一些面条。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "“Thanks. But no.",
+          "zh": "“谢谢，也不是。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Now the noodles are OK.",
+          "zh": "现在面条做好了。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "I ask you again. Would you like a bowl of tomato and egg noodles?” Grandma asks again.",
+          "zh": "我再问你一遍：你想要一碗西红柿鸡蛋面吗？”奶奶又问了一遍。",
           "words": [
             {
               "w": "again",
@@ -1422,21 +1598,40 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 6,
+          "en": "“Yes, please!” says Jane.",
+          "zh": "“是的，请给我来一碗！”简说。",
+          "words": []
+        },
+        {
           "para": 7,
-          "en": "“Yes, it's the magic word ‘please’. It's the best thing to make delicious food and it's a good manner (礼仪),” says Grandma. Jane smiles and says yes.",
-          "zh": "“对，就是神奇的‘请’字。它是做出美味食物的最好东西，也是一种好礼仪。”奶奶说。简笑了笑表示赞同。",
+          "en": "“Yes, it's the magic word ‘please’.",
+          "zh": "“对，就是神奇的‘请’字。",
           "words": [
             {
               "w": "magic",
               "pos": "adj.",
               "zh": "神奇的；有魔力的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "It's the best thing to make delicious food and it's a good manner (礼仪),” says Grandma.",
+          "zh": "它是做出美味食物的最好东西，也是一种好礼仪。”奶奶说。",
+          "words": [
             {
               "w": "manner",
               "pos": "n.",
               "zh": "礼仪；礼貌"
             }
           ]
+        },
+        {
+          "para": 7,
+          "en": "Jane smiles and says yes.",
+          "zh": "简笑了笑表示赞同。",
+          "words": []
         },
         {
           "para": 8,
@@ -1702,8 +1897,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "On it, every cat in the school has an “ID card”. The cards show the cats' photos and also have stories about them.",
-          "zh": "在上面，学校里的每只猫都有一张“身份证”。卡片展示猫咪的照片，也记录着关于它们的故事。",
+          "en": "On it, every cat in the school has an “ID card”.",
+          "zh": "在上面，学校里的每只猫都有一张“身份证”。",
           "words": [
             {
               "w": "ID card",
@@ -1711,6 +1906,12 @@ window.JINAN_PAPERS.push({
               "zh": "身份证"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "The cards show the cats' photos and also have stories about them.",
+          "zh": "卡片展示猫咪的照片，也记录着关于它们的故事。",
+          "words": []
         },
         {
           "para": 2,
@@ -1731,8 +1932,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Zhou Hengxiao, a 20-year-old student, helped make the app. He is a member of the BFSU Love Cats Group.",
-          "zh": "20 岁的学生周恒霄协助制作了这款小程序。他是北外爱猫协会的一名成员。",
+          "en": "Zhou Hengxiao, a 20-year-old student, helped make the app.",
+          "zh": "20 岁的学生周恒霄协助制作了这款小程序。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "He is a member of the BFSU Love Cats Group.",
+          "zh": "他是北外爱猫协会的一名成员。",
           "words": [
             {
               "w": "member",
@@ -1743,14 +1950,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "He said it is good for both the students and the cats. With the “ID cards”, students can learn more about the cats. So they may not get scratched (被抓伤) and the cats may not get hurt.",
-          "zh": "他说这对学生和猫都有好处。有了“身份证”，学生能更了解猫咪，这样他们就不容易被抓伤，猫咪也不会受伤。",
+          "en": "He said it is good for both the students and the cats.",
+          "zh": "他说这对学生和猫都有好处。",
           "words": [
             {
               "w": "both ... and ...",
               "pos": "phr.",
               "zh": "……和……两者都"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "With the “ID cards”, students can learn more about the cats. So they may not get scratched (被抓伤) and the cats may not get hurt.",
+          "zh": "有了“身份证”，学生能更了解猫咪，这样他们就不容易被抓伤，猫咪也不会受伤。",
+          "words": [
             {
               "w": "get hurt",
               "pos": "phr.",
@@ -1760,14 +1974,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The group is also popular on Weibo, Bilibili and Xiaohongshu. “We want to use cats to share the culture of our school. We are a school with love and warmth. When we make money from these platforms (平台), we will use it to feed the cats and help with their illnesses.” he said.",
-          "zh": "这个团体在微博、哔哩哔哩和小红书上也很受欢迎。“我们想借猫咪分享我们学校的文化。我们是一所有爱与温暖的学校。当我们从这些平台赚到钱时，我们会用它来喂猫并帮助治疗它们的疾病。”他说。",
+          "en": "The group is also popular on Weibo, Bilibili and Xiaohongshu.",
+          "zh": "这个团体在微博、哔哩哔哩和小红书上也很受欢迎。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "“We want to use cats to share the culture of our school.",
+          "zh": "“我们想借猫咪分享我们学校的文化。",
           "words": [
             {
               "w": "culture",
               "pos": "n.",
               "zh": "文化"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "We are a school with love and warmth.",
+          "zh": "我们是一所有爱与温暖的学校。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "When we make money from these platforms (平台), we will use it to feed the cats and help with their illnesses.” he said.",
+          "zh": "当我们从这些平台赚到钱时，我们会用它来喂猫并帮助治疗它们的疾病。”他说。",
+          "words": [
             {
               "w": "platform",
               "pos": "n.",
@@ -1782,14 +2015,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Zhou said they hope to add (增加) more cats near the school to Beiwai Cats. He also needs more cat lovers to join them. “We don't have much money, but we want to do our best to give every small life a home,” said Zhou.",
-          "zh": "周恒霄说，他们希望把学校附近的更多猫添加到“北外猫”中。他还需要更多爱猫人士加入他们。“我们钱不多，但我们想尽最大努力给每一个小生命一个家。”周恒霄说。",
+          "en": "Zhou said they hope to add (增加) more cats near the school to Beiwai Cats.",
+          "zh": "周恒霄说，他们希望把学校附近的更多猫添加到“北外猫”中。",
           "words": [
             {
               "w": "add ... to ...",
               "pos": "phr.",
               "zh": "把……添加到……"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "He also needs more cat lovers to join them.",
+          "zh": "他还需要更多爱猫人士加入他们。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "“We don't have much money, but we want to do our best to give every small life a home,” said Zhou.",
+          "zh": "“我们钱不多，但我们想尽最大努力给每一个小生命一个家。”周恒霄说。",
+          "words": [
             {
               "w": "do one's best",
               "pos": "phr.",
@@ -2075,8 +2321,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "What do you like about holidays? For me, I really enjoy eating special festival (节日) food.",
-          "zh": "关于节日你喜欢什么？对我而言，我非常享受吃特别的节日食物。",
+          "en": "What do you like about holidays?",
+          "zh": "关于节日你喜欢什么？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "For me, I really enjoy eating special festival (节日) food.",
+          "zh": "对我而言，我非常享受吃特别的节日食物。",
           "words": [
             {
               "w": "festival",
@@ -2104,8 +2356,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "In the US, we often eat roasted turkey and mashed potatoes for Christmas (圣诞节). We also really like to drink eggnog. Eggnog is a special drink with milk, cream, sugar and eggs. Hot chocolate is also very popular in the US during winter. You can eat it as cookies or even make a gingerbread (姜饼) house! Gingerbread often smells sweet.",
-          "zh": "在美国，圣诞节我们常吃烤火鸡和土豆泥。我们也很喜欢喝蛋奶酒，它是一种用牛奶、奶油、糖和鸡蛋做成的特色饮品。热巧克力在美国冬天也很受欢迎。你可以把它（姜饼）当作饼干吃，甚至制作姜饼屋！姜饼通常闻起来香甜。",
+          "en": "In the US, we often eat roasted turkey and mashed potatoes for Christmas (圣诞节).",
+          "zh": "在美国，圣诞节我们常吃烤火鸡和土豆泥。",
           "words": [
             {
               "w": "roasted turkey",
@@ -2116,7 +2368,32 @@ window.JINAN_PAPERS.push({
               "w": "mashed potatoes",
               "pos": "n.",
               "zh": "土豆泥"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "We also really like to drink eggnog. Eggnog is a special drink with milk, cream, sugar and eggs.",
+          "zh": "我们也很喜欢喝蛋奶酒，它是一种用牛奶、奶油、糖和鸡蛋做成的特色饮品。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Hot chocolate is also very popular in the US during winter.",
+          "zh": "热巧克力在美国冬天也很受欢迎。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "You can eat it as cookies or even make a gingerbread (姜饼) house!",
+          "zh": "你可以把它（姜饼）当作饼干吃，甚至制作姜饼屋！",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Gingerbread often smells sweet.",
+          "zh": "姜饼通常闻起来香甜。",
+          "words": [
             {
               "w": "smell sweet",
               "pos": "phr.",
@@ -2138,8 +2415,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "I've lived in China for six years now. There is a holiday that I really like: Spring Festival!",
-          "zh": "我如今已经在中国生活了六年。有一个我非常喜欢的节日：春节！",
+          "en": "I've lived in China for six years now.",
+          "zh": "我如今已经在中国生活了六年。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "There is a holiday that I really like: Spring Festival!",
+          "zh": "有一个我非常喜欢的节日：春节！",
           "words": [
             {
               "w": "Spring Festival",
@@ -2162,14 +2445,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "It has its own special foods, like dumplings, fish, spring rolls and tangyuan. I love tangyuan most because they are so chewy and sweet.",
-          "zh": "它有自己的特色食物，比如饺子、鱼、春卷和汤圆。我最喜欢汤圆，因为它们又软糯又香甜。",
+          "en": "It has its own special foods, like dumplings, fish, spring rolls and tangyuan.",
+          "zh": "它有自己的特色食物，比如饺子、鱼、春卷和汤圆。",
           "words": [
             {
               "w": "spring roll",
               "pos": "n.",
               "zh": "春卷"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "I love tangyuan most because they are so chewy and sweet.",
+          "zh": "我最喜欢汤圆，因为它们又软糯又香甜。",
+          "words": [
             {
               "w": "chewy",
               "pos": "adj.",
@@ -2196,19 +2486,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "It not only tastes good but also makes you think of loved ones. Eating holiday food together can keep friendships and family ties strong. Even if you eat alone, it can make you think of home and feel happy.",
-          "zh": "它不仅味道鲜美，还会让你想起挚爱的人。一起吃节日食物能让友情和亲情更加牢固。即使独自一人吃，也能让你想到家并感到开心。",
+          "en": "It not only tastes good but also makes you think of loved ones.",
+          "zh": "它不仅味道鲜美，还会让你想起挚爱的人。",
           "words": [
             {
               "w": "not only ... but also ...",
               "pos": "phr.",
               "zh": "不仅……而且……"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Eating holiday food together can keep friendships and family ties strong.",
+          "zh": "一起吃节日食物能让友情和亲情更加牢固。",
+          "words": [
             {
               "w": "family tie",
               "pos": "n.",
               "zh": "亲情纽带"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Even if you eat alone, it can make you think of home and feel happy.",
+          "zh": "即使独自一人吃，也能让你想到家并感到开心。",
+          "words": [
             {
               "w": "even if",
               "pos": "conj.",
@@ -2436,14 +2740,45 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "43. Every Friday, I watch <i>Frozen</i> with my little sister. We sing “Let It Go” and play Elsa and Anna. The ice magic in the movie is amazing! Mom says it's good for my English because I can learn some new words from the movie. That's true! My English is much better than before.",
-          "zh": "43. 每周五我和妹妹一起看《冰雪奇缘》。我们唱《Let It Go》并扮演艾莎和安娜。电影里的冰雪魔法太棒了！妈妈说这对我的英语有好处，因为我能从电影里学些新词。确实如此！我的英语比以前好多了。",
+          "en": "43. Every Friday, I watch Frozen with my little sister.",
+          "zh": "43. 每周五我和妹妹一起看《冰雪奇缘》。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "We sing “Let It Go” and play Elsa and Anna.",
+          "zh": "我们唱《Let It Go》并扮演艾莎和安娜。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "The ice magic in the movie is amazing!",
+          "zh": "电影里的冰雪魔法太棒了！",
           "words": [
             {
               "w": "amazing",
               "pos": "adj.",
               "zh": "令人惊叹的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Mom says it's good for my English because I can learn some new words from the movie.",
+          "zh": "妈妈说这对我的英语有好处，因为我能从电影里学些新词。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "That's true!",
+          "zh": "确实如此！",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "My English is much better than before.",
+          "zh": "我的英语比以前好多了。",
+          "words": [
             {
               "w": "better than before",
               "pos": "phr.",
@@ -2453,19 +2788,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "44. On weekends, my family drives to the beach. We swim in the blue water and enjoy the beauty of the sea. Dad teaches me to play sand volleyball, and Mom takes photos of the beautiful sea. At noon, we eat sandwiches at the beach. I really have a great time!",
-          "zh": "44. 周末我们全家开车去海滩。我们在蔚蓝的水中游泳，欣赏大海之美。爸爸教我打沙滩排球，妈妈拍美丽的大海照片。中午我们在海滩吃三明治，玩得真开心！",
+          "en": "44. On weekends, my family drives to the beach.",
+          "zh": "44. 周末我们全家开车去海滩。",
           "words": [
             {
               "w": "beach",
               "pos": "n.",
               "zh": "海滩"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "We swim in the blue water and enjoy the beauty of the sea.",
+          "zh": "我们在蔚蓝的水中游泳，欣赏大海之美。",
+          "words": [
             {
               "w": "beauty",
               "pos": "n.",
               "zh": "美丽；美景"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Dad teaches me to play sand volleyball, and Mom takes photos of the beautiful sea.",
+          "zh": "爸爸教我打沙滩排球，妈妈拍美丽的大海照片。",
+          "words": [
             {
               "w": "sand volleyball",
               "pos": "n.",
@@ -2474,15 +2823,40 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "At noon, we eat sandwiches at the beach. I really have a great time!",
+          "zh": "中午我们在海滩吃三明治，玩得真开心！",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "45. I go to the art club every Thursday. The teacher shows us how to draw trees and animals. In today's class, I draw a beautiful white cat. My classmates say it looks really cute! Now I draw pictures for my grandma's birthday card. I hope I can make her happy with my pretty painting.",
-          "zh": "45. 我每周四去美术社团。老师教我们画树和动物。今天的课上我画了一只漂亮的白猫，同学们说它很可爱！现在我在给奶奶的生日卡画画，希望能用漂亮的画让她开心。",
+          "en": "45. I go to the art club every Thursday.",
+          "zh": "45. 我每周四去美术社团。",
           "words": [
             {
               "w": "art club",
               "pos": "n.",
               "zh": "美术社团"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "The teacher shows us how to draw trees and animals.",
+          "zh": "老师教我们画树和动物。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "In today's class, I draw a beautiful white cat. My classmates say it looks really cute!",
+          "zh": "今天的课上我画了一只漂亮的白猫，同学们说它很可爱！",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Now I draw pictures for my grandma's birthday card. I hope I can make her happy with my pretty painting.",
+          "zh": "现在我在给奶奶的生日卡画画，希望能用漂亮的画让她开心。",
+          "words": [
             {
               "w": "painting",
               "pos": "n.",
@@ -2492,8 +2866,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "46. Our school garden has many vegetables such as tomatoes, carrots, Chinese cabbages and so on. Every Wednesday, we help water the plants and take care of them. Sometimes we pick some and take them home. My mother often cooks soup with them! It tastes better than the supermarket's.",
-          "zh": "46. 我们的校园菜园种了许多蔬菜，如西红柿、胡萝卜、大白菜等。每周三我们帮忙浇水和照料植物。有时还会摘一些带回家，妈妈常拿来做汤，味道比超市的还好！",
+          "en": "46. Our school garden has many vegetables such as tomatoes, carrots, Chinese cabbages and so on. Every Wednesday, we help water the plants and take care of them.",
+          "zh": "46. 我们的校园菜园种了许多蔬菜，如西红柿、胡萝卜、大白菜等。",
           "words": [
             {
               "w": "Chinese cabbage",
@@ -2508,26 +2882,76 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 5,
+          "en": "Sometimes we pick some and take them home.",
+          "zh": "每周三我们帮忙浇水和照料植物。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "My mother often cooks soup with them! It tastes better than the supermarket's.",
+          "zh": "有时还会摘一些带回家，妈妈常拿来做汤，味道比超市的还好！",
+          "words": []
+        },
+        {
           "para": 6,
-          "en": "47. Mrs. Wang lives next to my house. She is old and walks slowly. Every Tuesday, I help her carry bags from the shop. Sometimes we water her flowers or talk about her cat. She gives me candies and tells funny stories about the past. And I like to read newspapers to her. My mom says helping others is good.",
-          "zh": "47. 王奶奶住在我家隔壁。她年纪大了，走得慢。每周二我帮她从商店提包。有时我们一起浇花或聊她的猫。她给我糖果并讲过去有趣的故事。我也喜欢给她读报。妈妈说助人为乐很好。",
+          "en": "47. Mrs. Wang lives next to my house.",
+          "zh": "47. 王奶奶住在我家隔壁。",
           "words": [
             {
               "w": "next to",
               "pos": "phr.",
               "zh": "在……旁边；隔壁"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "She is old and walks slowly.",
+          "zh": "她年纪大了，走得慢。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Every Tuesday, I help her carry bags from the shop.",
+          "zh": "每周二我帮她从商店提包。",
+          "words": [
             {
               "w": "carry bags",
               "pos": "phr.",
               "zh": "提购物袋"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Sometimes we water her flowers or talk about her cat.",
+          "zh": "有时我们一起浇花或聊她的猫。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "She gives me candies and tells funny stories about the past.",
+          "zh": "她给我糖果并讲过去有趣的故事。",
+          "words": [
             {
               "w": "in the past / about the past",
               "pos": "phr.",
               "zh": "关于过去"
             }
           ]
+        },
+        {
+          "para": 6,
+          "en": "And I like to read newspapers to her.",
+          "zh": "我也喜欢给她读报。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "My mom says helping others is good.",
+          "zh": "妈妈说助人为乐很好。",
+          "words": []
         }
       ],
       "handout": {
@@ -3020,19 +3444,33 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "“How did you make it, Dad? How did you stop smoking (抽烟) when you were young?” I ask him when I know he was actually a heavy smoker 20 years ago.",
-          "zh": "“你是怎么做到的，爸爸？你年轻时是怎么戒烟的？”当我得知他 20 年前其实烟瘾很大时，我问他。",
+          "en": "“How did you make it, Dad?",
+          "zh": "“你是怎么做到的，爸爸？",
           "words": [
             {
               "w": "make it",
               "pos": "phr.",
               "zh": "做到；成功"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "How did you stop smoking (抽烟) when you were young?”",
+          "zh": "你年轻时是怎么戒烟的？”",
+          "words": [
             {
               "w": "stop smoking",
               "pos": "phr.",
               "zh": "戒烟"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "I ask him when I know he was actually a heavy smoker 20 years ago.",
+          "zh": "当我得知他 20 年前其实烟瘾很大时，我问他。",
+          "words": [
             {
               "w": "heavy smoker",
               "pos": "n.",
@@ -3059,14 +3497,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Of course, my mother doesn't believe him because he says the same words so many times. She thinks he will start smoking again in just a few days. However, that never happens (发生).",
-          "zh": "当然，我妈妈不相信他，因为同样的话他说过太多次了。她以为过不了几天他就会重新抽烟。然而，那从未发生。",
+          "en": "Of course, my mother doesn't believe him because he says the same words so many times.",
+          "zh": "当然，我妈妈不相信他，因为同样的话他说过太多次了。",
           "words": [
             {
               "w": "believe",
               "pos": "v.",
               "zh": "相信"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "She thinks he will start smoking again in just a few days.",
+          "zh": "她以为过不了几天他就会重新抽烟。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "However, that never happens (发生).",
+          "zh": "然而，那从未发生。",
+          "words": [
             {
               "w": "happen",
               "pos": "v.",
@@ -3076,14 +3527,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "“I have a little poem (诗). I read it to myself four to five times a day,” my father says. “The words are a big [[54|help]]. They tell me that it is not that [[55|hard]] and I can make it.”",
-          "zh": "“我有一首小诗。我每天默读四五遍，”父亲说，“这些字句是个很大的帮助。它们告诉我这并没有那么难，我可以做到。”",
+          "en": "“I have a little poem (诗).",
+          "zh": "“我有一首小诗。",
           "words": [
             {
               "w": "poem",
               "pos": "n.",
               "zh": "诗"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I read it to myself four to five times a day,” my father says. “The words are a big [[54|help]].",
+          "zh": "我每天默读四五遍，”父亲说，“这些字句是个很大的帮助。",
+          "words": [
             {
               "w": "a big help",
               "pos": "phr.",
@@ -3092,15 +3550,34 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "They tell me that it is not that [[55|hard]] and I can make it.”",
+          "zh": "它们告诉我这并没有那么难，我可以做到。”",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "“What poem?” I ask. “Nothing, [[56|just]] a little one.” My father says with a shy look on his face. Then he [[57|shows]] me the poem. It is really easy but very beautiful. I don't know the name of the poem [[58|but]] I really like it.",
-          "zh": "“什么诗？”我问。“没什么，只是一首小诗。”父亲脸上露出一丝羞涩的神情说。然后他把这首诗展示给我看。它非常简单但很美。我不知道这首诗的名字，但我真的很喜欢它。",
+          "en": "“What poem?” I ask.",
+          "zh": "“什么诗？”我问。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "“Nothing, [[56|just]] a little one.” My father says with a shy look on his face.",
+          "zh": "“没什么，只是一首小诗。”父亲脸上露出一丝羞涩的神情说。",
           "words": [
             {
               "w": "shy",
               "pos": "adj.",
               "zh": "害羞的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Then he [[57|shows]] me the poem.",
+          "zh": "然后他把这首诗展示给我看。",
+          "words": [
             {
               "w": "show sb. sth.",
               "pos": "phr.",
@@ -3109,15 +3586,40 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 4,
+          "en": "It is really easy but very beautiful.",
+          "zh": "它非常简单但很美。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "I don't know the name of the poem [[58|but]] I really like it.",
+          "zh": "我不知道这首诗的名字，但我真的很喜欢它。",
+          "words": []
+        },
+        {
           "para": 5,
-          "en": "About a month [[59|after]] this talk with my father, I go to a bookstore. There I see a special calendar (日历). For each day of the year, there are some encouraging words, or smart sayings, or a wise poem.",
-          "zh": "和父亲那次谈话大约一个月后，我去了一家书店。在那里我看到一本特别的日历。一年中的每一天都有鼓舞人心的话、机智的格言或充满智慧的小诗。",
+          "en": "About a month [[59|after]] this talk with my father, I go to a bookstore.",
+          "zh": "和父亲那次谈话大约一个月后，我去了一家书店。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "There I see a special calendar (日历).",
+          "zh": "在那里我看到一本特别的日历。",
           "words": [
             {
               "w": "calendar",
               "pos": "n.",
               "zh": "日历"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "For each day of the year, there are some encouraging words, or smart sayings, or a wise poem.",
+          "zh": "一年中的每一天都有鼓舞人心的话、机智的格言或充满智慧的小诗。",
+          "words": [
             {
               "w": "encouraging",
               "pos": "adj.",
@@ -3132,8 +3634,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "I quickly open the calendar to Nov. 10 to [[60|see]] what words are for me. I am so moved that tears run down my face. On that page, I see the same poem that helps my father for all those years! It is called <i>A Father's Love for a Daughter</i>.",
-          "zh": "我迅速把日历翻到 11 月 10 日，想看看写给我的话是什么。我感动得泪流满面。在那一页上，我看到了多年来一直帮助父亲的那首诗！它的名字叫《父亲对女儿的爱》。",
+          "en": "I quickly open the calendar to Nov. 10 to [[60|see]] what words are for me.",
+          "zh": "我迅速把日历翻到 11 月 10 日，想看看写给我的话是什么。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "I am so moved that tears run down my face.",
+          "zh": "我感动得泪流满面。",
           "words": [
             {
               "w": "moved",
@@ -3146,6 +3654,18 @@ window.JINAN_PAPERS.push({
               "zh": "眼泪"
             }
           ]
+        },
+        {
+          "para": 6,
+          "en": "On that page, I see the same poem that helps my father for all those years!",
+          "zh": "在那一页上，我看到了多年来一直帮助父亲的那首诗！",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "It is called A Father's Love for a Daughter.",
+          "zh": "它的名字叫《父亲对女儿的爱》。",
+          "words": []
         }
       ],
       "handout": {

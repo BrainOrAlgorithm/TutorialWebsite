@@ -62,10 +62,22 @@ window.JINAN_PAPERS.push({
           "num": 21,
           "stem": "How many technologies are mentioned in the passage?",
           "options": [
-            { "key": "A", "text": "One." },
-            { "key": "B", "text": "Two." },
-            { "key": "C", "text": "Three." },
-            { "key": "D", "text": "Four." }
+            {
+              "key": "A",
+              "text": "One."
+            },
+            {
+              "key": "B",
+              "text": "Two."
+            },
+            {
+              "key": "C",
+              "text": "Three."
+            },
+            {
+              "key": "D",
+              "text": "Four."
+            }
           ],
           "answer": "D",
           "score": 2,
@@ -92,10 +104,22 @@ window.JINAN_PAPERS.push({
           "num": 22,
           "stem": "How do students feel with lighter schoolbags?",
           "options": [
-            { "key": "A", "text": "Worried." },
-            { "key": "B", "text": "Relaxed." },
-            { "key": "C", "text": "Bored." },
-            { "key": "D", "text": "Surprised." }
+            {
+              "key": "A",
+              "text": "Worried."
+            },
+            {
+              "key": "B",
+              "text": "Relaxed."
+            },
+            {
+              "key": "C",
+              "text": "Bored."
+            },
+            {
+              "key": "D",
+              "text": "Surprised."
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -122,10 +146,22 @@ window.JINAN_PAPERS.push({
           "num": 23,
           "stem": "Who can help students with their studies according to the passage?",
           "options": [
-            { "key": "A", "text": "The robot teachers." },
-            { "key": "B", "text": "The parents." },
-            { "key": "C", "text": "The workers." },
-            { "key": "D", "text": "The friends." }
+            {
+              "key": "A",
+              "text": "The robot teachers."
+            },
+            {
+              "key": "B",
+              "text": "The parents."
+            },
+            {
+              "key": "C",
+              "text": "The workers."
+            },
+            {
+              "key": "D",
+              "text": "The friends."
+            }
           ],
           "answer": "A",
           "score": 2,
@@ -152,10 +188,22 @@ window.JINAN_PAPERS.push({
           "num": 24,
           "stem": "Which is the best choice if you want to walk to school faster?",
           "options": [
-            { "key": "A", "text": "Flying aids." },
-            { "key": "B", "text": "Clothes." },
-            { "key": "C", "text": "E-skates." },
-            { "key": "D", "text": "Schoolbags." }
+            {
+              "key": "A",
+              "text": "Flying aids."
+            },
+            {
+              "key": "B",
+              "text": "Clothes."
+            },
+            {
+              "key": "C",
+              "text": "E-skates."
+            },
+            {
+              "key": "D",
+              "text": "Schoolbags."
+            }
           ],
           "answer": "C",
           "score": 2,
@@ -182,10 +230,22 @@ window.JINAN_PAPERS.push({
           "num": 25,
           "stem": "Where does the passage probably come from?",
           "options": [
-            { "key": "A", "text": "A travel magazine." },
-            { "key": "B", "text": "A movie magazine." },
-            { "key": "C", "text": "A technology magazine." },
-            { "key": "D", "text": "A music magazine." }
+            {
+              "key": "A",
+              "text": "A travel magazine."
+            },
+            {
+              "key": "B",
+              "text": "A movie magazine."
+            },
+            {
+              "key": "C",
+              "text": "A technology magazine."
+            },
+            {
+              "key": "D",
+              "text": "A music magazine."
+            }
           ],
           "answer": "C",
           "score": 2,
@@ -215,8 +275,16 @@ window.JINAN_PAPERS.push({
           "en": "Technologies Making School Life \"SMART\"",
           "zh": "让校园生活变得“智慧”的科技",
           "words": [
-            { "w": "technology", "pos": "n.", "zh": "科技；技术" },
-            { "w": "smart", "pos": "adj.", "zh": "智能的；智慧的" }
+            {
+              "w": "technology",
+              "pos": "n.",
+              "zh": "科技；技术"
+            },
+            {
+              "w": "smart",
+              "pos": "adj.",
+              "zh": "智能的；智慧的"
+            }
           ]
         },
         {
@@ -225,7 +293,11 @@ window.JINAN_PAPERS.push({
           "en": "E-books",
           "zh": "电子书",
           "words": [
-            { "w": "e-book", "pos": "n.", "zh": "电子书" }
+            {
+              "w": "e-book",
+              "pos": "n.",
+              "zh": "电子书"
+            }
           ]
         },
         {
@@ -233,7 +305,11 @@ window.JINAN_PAPERS.push({
           "en": "In the future, students may only bring e-books to school.",
           "zh": "将来，学生们可能只需要带电子书去上学。",
           "words": [
-            { "w": "in the future", "pos": "phr.", "zh": "将来；未来" }
+            {
+              "w": "in the future",
+              "pos": "phr.",
+              "zh": "将来；未来"
+            }
           ]
         },
         {
@@ -241,7 +317,11 @@ window.JINAN_PAPERS.push({
           "en": "In fact, some schools are already doing this.",
           "zh": "事实上，一些学校已经在这样做了。",
           "words": [
-            { "w": "in fact", "pos": "phr.", "zh": "事实上" }
+            {
+              "w": "in fact",
+              "pos": "phr.",
+              "zh": "事实上"
+            }
           ]
         },
         {
@@ -249,10 +329,26 @@ window.JINAN_PAPERS.push({
           "en": "E-books can store notes and students feel relaxed with lighter schoolbags.",
           "zh": "电子书可以储存笔记，背着更轻的书包，学生们会感到放松。",
           "words": [
-            { "w": "store", "pos": "v.", "zh": "储存；存放" },
-            { "w": "note", "pos": "n.", "zh": "笔记" },
-            { "w": "relaxed", "pos": "adj.", "zh": "放松的" },
-            { "w": "light", "pos": "adj.", "zh": "轻的" }
+            {
+              "w": "store",
+              "pos": "v.",
+              "zh": "储存；存放"
+            },
+            {
+              "w": "note",
+              "pos": "n.",
+              "zh": "笔记"
+            },
+            {
+              "w": "relaxed",
+              "pos": "adj.",
+              "zh": "放松的"
+            },
+            {
+              "w": "light",
+              "pos": "adj.",
+              "zh": "轻的"
+            }
           ]
         },
         {
@@ -261,7 +357,11 @@ window.JINAN_PAPERS.push({
           "en": "Robot teachers",
           "zh": "机器人老师",
           "words": [
-            { "w": "robot", "pos": "n.", "zh": "机器人" }
+            {
+              "w": "robot",
+              "pos": "n.",
+              "zh": "机器人"
+            }
           ]
         },
         {
@@ -275,8 +375,16 @@ window.JINAN_PAPERS.push({
           "en": "These robots can help students with their studies.",
           "zh": "这些机器人可以在学习上帮助学生。",
           "words": [
-            { "w": "help sb. with sth.", "pos": "phr.", "zh": "在某方面帮助某人" },
-            { "w": "study", "pos": "n.", "zh": "学习；功课" }
+            {
+              "w": "help sb. with sth.",
+              "pos": "phr.",
+              "zh": "在某方面帮助某人"
+            },
+            {
+              "w": "study",
+              "pos": "n.",
+              "zh": "学习；功课"
+            }
           ]
         },
         {
@@ -284,7 +392,11 @@ window.JINAN_PAPERS.push({
           "en": "They can also help them solve problems.",
           "zh": "它们还可以帮助他们解决问题。",
           "words": [
-            { "w": "solve", "pos": "v.", "zh": "解决；解答" }
+            {
+              "w": "solve",
+              "pos": "v.",
+              "zh": "解决；解答"
+            }
           ]
         },
         {
@@ -293,7 +405,11 @@ window.JINAN_PAPERS.push({
           "en": "E-skates",
           "zh": "电动滑轮鞋",
           "words": [
-            { "w": "e-skate", "pos": "n.", "zh": "电动滑轮鞋" }
+            {
+              "w": "e-skate",
+              "pos": "n.",
+              "zh": "电动滑轮鞋"
+            }
           ]
         },
         {
@@ -301,7 +417,11 @@ window.JINAN_PAPERS.push({
           "en": "With a pair of e-skates, you can walk to school faster!",
           "zh": "穿上一双电动滑轮鞋，你可以更快地走到学校！",
           "words": [
-            { "w": "a pair of", "pos": "phr.", "zh": "一双；一对" }
+            {
+              "w": "a pair of",
+              "pos": "phr.",
+              "zh": "一双；一对"
+            }
           ]
         },
         {
@@ -309,8 +429,16 @@ window.JINAN_PAPERS.push({
           "en": "E-skates can be tied to your shoes easily.",
           "zh": "电动滑轮鞋可以很容易地系在你的鞋子上。",
           "words": [
-            { "w": "tie", "pos": "v.", "zh": "系；捆绑" },
-            { "w": "easily", "pos": "adv.", "zh": "容易地" }
+            {
+              "w": "tie",
+              "pos": "v.",
+              "zh": "系；捆绑"
+            },
+            {
+              "w": "easily",
+              "pos": "adv.",
+              "zh": "容易地"
+            }
           ]
         },
         {
@@ -318,8 +446,16 @@ window.JINAN_PAPERS.push({
           "en": "And there are four speed settings you can choose.",
           "zh": "而且有四个速度挡位可供你选择。",
           "words": [
-            { "w": "speed", "pos": "n.", "zh": "速度" },
-            { "w": "setting", "pos": "n.", "zh": "挡位；设置" }
+            {
+              "w": "speed",
+              "pos": "n.",
+              "zh": "速度"
+            },
+            {
+              "w": "setting",
+              "pos": "n.",
+              "zh": "挡位；设置"
+            }
           ]
         },
         {
@@ -328,7 +464,11 @@ window.JINAN_PAPERS.push({
           "en": "Flying aids",
           "zh": "飞行急救设备",
           "words": [
-            { "w": "aid", "pos": "n.", "zh": "援助；急救设备" }
+            {
+              "w": "aid",
+              "pos": "n.",
+              "zh": "援助；急救设备"
+            }
           ]
         },
         {
@@ -336,9 +476,21 @@ window.JINAN_PAPERS.push({
           "en": "If students get hurt and need help at schools, drones (无人机) can be of great use.",
           "zh": "如果学生在学校受伤并需要帮助，无人机可以发挥很大作用。",
           "words": [
-            { "w": "get hurt", "pos": "phr.", "zh": "受伤" },
-            { "w": "drone", "pos": "n.", "zh": "无人机" },
-            { "w": "be of great use", "pos": "phr.", "zh": "非常有用；大有用途" }
+            {
+              "w": "get hurt",
+              "pos": "phr.",
+              "zh": "受伤"
+            },
+            {
+              "w": "drone",
+              "pos": "n.",
+              "zh": "无人机"
+            },
+            {
+              "w": "be of great use",
+              "pos": "phr.",
+              "zh": "非常有用；大有用途"
+            }
           ]
         },
         {
@@ -346,9 +498,21 @@ window.JINAN_PAPERS.push({
           "en": "They can offer help faster than people and they can also carry medicine or clothes.",
           "zh": "它们能比人更快地提供帮助，而且还能运送药品或衣服。",
           "words": [
-            { "w": "offer", "pos": "v.", "zh": "提供" },
-            { "w": "carry", "pos": "v.", "zh": "运送；携带" },
-            { "w": "medicine", "pos": "n.", "zh": "药；药品" }
+            {
+              "w": "offer",
+              "pos": "v.",
+              "zh": "提供"
+            },
+            {
+              "w": "carry",
+              "pos": "v.",
+              "zh": "运送；携带"
+            },
+            {
+              "w": "medicine",
+              "pos": "n.",
+              "zh": "药；药品"
+            }
           ]
         }
       ]
@@ -387,10 +551,22 @@ window.JINAN_PAPERS.push({
           "num": 26,
           "stem": "Where does the story take place?",
           "options": [
-            { "key": "A", "text": "In a park." },
-            { "key": "B", "text": "At a bus station." },
-            { "key": "C", "text": "In a school." },
-            { "key": "D", "text": "At a train station." }
+            {
+              "key": "A",
+              "text": "In a park."
+            },
+            {
+              "key": "B",
+              "text": "At a bus station."
+            },
+            {
+              "key": "C",
+              "text": "In a school."
+            },
+            {
+              "key": "D",
+              "text": "At a train station."
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -417,10 +593,22 @@ window.JINAN_PAPERS.push({
           "num": 27,
           "stem": "Why didn't the little girl look up or answer the man at first?",
           "options": [
-            { "key": "A", "text": "She was angry with him." },
-            { "key": "B", "text": "She was lost and scared." },
-            { "key": "C", "text": "She couldn't hear him because she was deaf." },
-            { "key": "D", "text": "She was waiting for her mother and didn't want to talk." }
+            {
+              "key": "A",
+              "text": "She was angry with him."
+            },
+            {
+              "key": "B",
+              "text": "She was lost and scared."
+            },
+            {
+              "key": "C",
+              "text": "She couldn't hear him because she was deaf."
+            },
+            {
+              "key": "D",
+              "text": "She was waiting for her mother and didn't want to talk."
+            }
           ],
           "answer": "C",
           "score": 2,
@@ -447,10 +635,22 @@ window.JINAN_PAPERS.push({
           "num": 28,
           "stem": "Where does the man take the girl to help her?",
           "options": [
-            { "key": "A", "text": "He takes her onto the bus." },
-            { "key": "B", "text": "He takes her to his home." },
-            { "key": "C", "text": "He takes her to school." },
-            { "key": "D", "text": "He takes her to the station's information desk." }
+            {
+              "key": "A",
+              "text": "He takes her onto the bus."
+            },
+            {
+              "key": "B",
+              "text": "He takes her to his home."
+            },
+            {
+              "key": "C",
+              "text": "He takes her to school."
+            },
+            {
+              "key": "D",
+              "text": "He takes her to the station's information desk."
+            }
           ],
           "answer": "D",
           "score": 2,
@@ -477,10 +677,22 @@ window.JINAN_PAPERS.push({
           "num": 29,
           "stem": "What is the correct order of the following events?\na. The man took the girl to the information desk.\nb. The girl lifted her head and the man saw she was crying.\nc. A woman came and hugged the girl.\nd. The man sat down next to the girl and touched her shoulder.",
           "options": [
-            { "key": "A", "text": "d-b-a-c" },
-            { "key": "B", "text": "b-d-a-c" },
-            { "key": "C", "text": "d-a-b-c" },
-            { "key": "D", "text": "b-a-d-c" }
+            {
+              "key": "A",
+              "text": "d-b-a-c"
+            },
+            {
+              "key": "B",
+              "text": "b-d-a-c"
+            },
+            {
+              "key": "C",
+              "text": "d-a-b-c"
+            },
+            {
+              "key": "D",
+              "text": "b-a-d-c"
+            }
           ],
           "answer": "A",
           "score": 2,
@@ -507,10 +719,22 @@ window.JINAN_PAPERS.push({
           "num": 30,
           "stem": "What can we learn from the story?",
           "options": [
-            { "key": "A", "text": "Children should not talk to strangers." },
-            { "key": "B", "text": "People who are deaf cannot travel alone." },
-            { "key": "C", "text": "Parents should always keep an eye on their children in public places." },
-            { "key": "D", "text": "Helping others is important, even if they seem unfriendly at first." }
+            {
+              "key": "A",
+              "text": "Children should not talk to strangers."
+            },
+            {
+              "key": "B",
+              "text": "People who are deaf cannot travel alone."
+            },
+            {
+              "key": "C",
+              "text": "Parents should always keep an eye on their children in public places."
+            },
+            {
+              "key": "D",
+              "text": "Helping others is important, even if they seem unfriendly at first."
+            }
           ],
           "answer": "D",
           "score": 2,
@@ -539,8 +763,16 @@ window.JINAN_PAPERS.push({
           "en": "Glad to give a hand to a girl in a busy bus station, a little girl sits alone on a bench.",
           "zh": "乐于在繁忙的公交车站向一个女孩伸出援手——一个小女孩独自坐在长椅上。",
           "words": [
-            { "w": "give a hand", "pos": "phr.", "zh": "伸出援手；帮忙" },
-            { "w": "bench", "pos": "n.", "zh": "长椅" }
+            {
+              "w": "give a hand",
+              "pos": "phr.",
+              "zh": "伸出援手；帮忙"
+            },
+            {
+              "w": "bench",
+              "pos": "n.",
+              "zh": "长椅"
+            }
           ]
         },
         {
@@ -548,8 +780,16 @@ window.JINAN_PAPERS.push({
           "en": "She seems to be lost.",
           "zh": "她好像迷路了。",
           "words": [
-            { "w": "seem", "pos": "v.", "zh": "似乎；好像" },
-            { "w": "lost", "pos": "adj.", "zh": "迷路的" }
+            {
+              "w": "seem",
+              "pos": "v.",
+              "zh": "似乎；好像"
+            },
+            {
+              "w": "lost",
+              "pos": "adj.",
+              "zh": "迷路的"
+            }
           ]
         },
         {
@@ -557,7 +797,11 @@ window.JINAN_PAPERS.push({
           "en": "A man walks up to her.",
           "zh": "一位男士走向她。",
           "words": [
-            { "w": "walk up to", "pos": "phr.", "zh": "走向；走到……跟前" }
+            {
+              "w": "walk up to",
+              "pos": "phr.",
+              "zh": "走向；走到……跟前"
+            }
           ]
         },
         {
@@ -565,23 +809,41 @@ window.JINAN_PAPERS.push({
           "en": "He is a father himself, so he feels worried about this little girl.",
           "zh": "他自己也是一位父亲，所以他很担心这个小女孩。",
           "words": [
-            { "w": "worried", "pos": "adj.", "zh": "担心的" }
+            {
+              "w": "worried",
+              "pos": "adj.",
+              "zh": "担心的"
+            }
           ]
         },
         {
           "para": 1,
-          "en": "He asks, \"Are you alright? Are your parents here with you?\"",
-          "zh": "他问道：“你还好吗？你的父母和你在一起吗？”",
+          "en": "He asks, \"Are you alright?",
+          "zh": "他问道：“你还好吗？",
           "words": [
-            { "w": "alright", "pos": "adj.", "zh": "还好；没事的" }
+            {
+              "w": "alright",
+              "pos": "adj.",
+              "zh": "还好；没事的"
+            }
           ]
+        },
+        {
+          "para": 1,
+          "en": "Are your parents here with you?\"",
+          "zh": "你的父母和你在一起吗？”",
+          "words": []
         },
         {
           "para": 1,
           "en": "The little girl does not even look up at him!",
           "zh": "小女孩甚至都没有抬头看他一眼！",
           "words": [
-            { "w": "look up", "pos": "phr.", "zh": "抬头看" }
+            {
+              "w": "look up",
+              "pos": "phr.",
+              "zh": "抬头看"
+            }
           ]
         },
         {
@@ -589,8 +851,16 @@ window.JINAN_PAPERS.push({
           "en": "But he sits down next to her and touches her shoulder (肩膀).",
           "zh": "但是他在她旁边坐下来，轻轻碰了碰她的肩膀。",
           "words": [
-            { "w": "touch", "pos": "v.", "zh": "触碰；轻拍" },
-            { "w": "shoulder", "pos": "n.", "zh": "肩膀" }
+            {
+              "w": "touch",
+              "pos": "v.",
+              "zh": "触碰；轻拍"
+            },
+            {
+              "w": "shoulder",
+              "pos": "n.",
+              "zh": "肩膀"
+            }
           ]
         },
         {
@@ -598,7 +868,11 @@ window.JINAN_PAPERS.push({
           "en": "The little girl lifts her head and he sees that she's crying.",
           "zh": "小女孩抬起头，他看到她正在哭。",
           "words": [
-            { "w": "lift", "pos": "v.", "zh": "抬起；举起" }
+            {
+              "w": "lift",
+              "pos": "v.",
+              "zh": "抬起；举起"
+            }
           ]
         },
         {
@@ -606,7 +880,11 @@ window.JINAN_PAPERS.push({
           "en": "He gives her a warm smile and holds out his hand.",
           "zh": "他给了她一个温暖的微笑，并伸出了手。",
           "words": [
-            { "w": "hold out", "pos": "phr.", "zh": "伸出" }
+            {
+              "w": "hold out",
+              "pos": "phr.",
+              "zh": "伸出"
+            }
           ]
         },
         {
@@ -614,7 +892,11 @@ window.JINAN_PAPERS.push({
           "en": "She looks scared, but she takes his hand.",
           "zh": "她看起来很害怕，但还是拉住了他的手。",
           "words": [
-            { "w": "scared", "pos": "adj.", "zh": "害怕的" }
+            {
+              "w": "scared",
+              "pos": "adj.",
+              "zh": "害怕的"
+            }
           ]
         },
         {
@@ -622,9 +904,21 @@ window.JINAN_PAPERS.push({
           "en": "He takes her to the station's information desk and makes an announcement (广播) over the speakers.",
           "zh": "他带她来到车站的服务台，并通过广播播报了寻人通知。",
           "words": [
-            { "w": "information desk", "pos": "phr.", "zh": "服务台；问询处" },
-            { "w": "announcement", "pos": "n.", "zh": "广播通知；公告" },
-            { "w": "speaker", "pos": "n.", "zh": "扬声器；喇叭" }
+            {
+              "w": "information desk",
+              "pos": "phr.",
+              "zh": "服务台；问询处"
+            },
+            {
+              "w": "announcement",
+              "pos": "n.",
+              "zh": "广播通知；公告"
+            },
+            {
+              "w": "speaker",
+              "pos": "n.",
+              "zh": "扬声器；喇叭"
+            }
           ]
         },
         {
@@ -632,7 +926,11 @@ window.JINAN_PAPERS.push({
           "en": "Minutes later, a woman comes in a hurry.",
           "zh": "几分钟后，一位女士匆忙赶来。",
           "words": [
-            { "w": "in a hurry", "pos": "phr.", "zh": "匆忙地" }
+            {
+              "w": "in a hurry",
+              "pos": "phr.",
+              "zh": "匆忙地"
+            }
           ]
         },
         {
@@ -640,19 +938,56 @@ window.JINAN_PAPERS.push({
           "en": "As soon as she sees the little girl, she runs up to her and hugs her tightly.",
           "zh": "她一看到小女孩，就跑过去紧紧地抱住了她。",
           "words": [
-            { "w": "as soon as", "pos": "phr.", "zh": "一……就……" },
-            { "w": "hug", "pos": "v.", "zh": "拥抱" },
-            { "w": "tightly", "pos": "adv.", "zh": "紧紧地" }
+            {
+              "w": "as soon as",
+              "pos": "phr.",
+              "zh": "一……就……"
+            },
+            {
+              "w": "hug",
+              "pos": "v.",
+              "zh": "拥抱"
+            },
+            {
+              "w": "tightly",
+              "pos": "adv.",
+              "zh": "紧紧地"
+            }
           ]
         },
         {
           "para": 3,
-          "en": "Then she turns to the man and says, \"Thank you so much. I was looking for her everywhere. I could not announce it here because she is deaf.\"",
-          "zh": "然后她转向那位男士说：“太感谢你了。我到处都在找她。我没法在这里广播找她，因为她是失聪的。”",
+          "en": "Then she turns to the man and says, \"Thank you so much.",
+          "zh": "然后她转向那位男士说：“太感谢你了。",
           "words": [
-            { "w": "turn to", "pos": "phr.", "zh": "转向" },
-            { "w": "announce", "pos": "v.", "zh": "广播；宣布" },
-            { "w": "deaf", "pos": "adj.", "zh": "聋的；失聪的" }
+            {
+              "w": "turn to",
+              "pos": "phr.",
+              "zh": "转向"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I was looking for her everywhere.",
+          "zh": "我到处都在找她。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I could not announce it here because she is deaf.\"",
+          "zh": "我没法在这里广播找她，因为她是失聪的。”",
+          "words": [
+            {
+              "w": "announce",
+              "pos": "v.",
+              "zh": "广播；宣布"
+            },
+            {
+              "w": "deaf",
+              "pos": "adj.",
+              "zh": "聋的；失聪的"
+            }
           ]
         },
         {
@@ -660,7 +995,11 @@ window.JINAN_PAPERS.push({
           "en": "Now the man understands why the little girl did not answer him at first.",
           "zh": "现在那位男士明白了小女孩起初为什么没有回答他。",
           "words": [
-            { "w": "at first", "pos": "phr.", "zh": "起初；一开始" }
+            {
+              "w": "at first",
+              "pos": "phr.",
+              "zh": "起初；一开始"
+            }
           ]
         },
         {
@@ -668,7 +1007,11 @@ window.JINAN_PAPERS.push({
           "en": "He just feels glad that he could help her.",
           "zh": "他只是觉得很高兴能够帮到她。",
           "words": [
-            { "w": "glad", "pos": "adj.", "zh": "高兴的；乐意的" }
+            {
+              "w": "glad",
+              "pos": "adj.",
+              "zh": "高兴的；乐意的"
+            }
           ]
         }
       ]
@@ -710,10 +1053,22 @@ window.JINAN_PAPERS.push({
           "num": 31,
           "stem": "When is the best time to visit Cano Cristales?",
           "options": [
-            { "key": "A", "text": "In January." },
-            { "key": "B", "text": "In March." },
-            { "key": "C", "text": "In June." },
-            { "key": "D", "text": "In October." }
+            {
+              "key": "A",
+              "text": "In January."
+            },
+            {
+              "key": "B",
+              "text": "In March."
+            },
+            {
+              "key": "C",
+              "text": "In June."
+            },
+            {
+              "key": "D",
+              "text": "In October."
+            }
           ],
           "answer": "D",
           "score": 2,
@@ -740,10 +1095,22 @@ window.JINAN_PAPERS.push({
           "num": 32,
           "stem": "Why is Cano Cristales colorful?",
           "options": [
-            { "key": "A", "text": "A special plant lives in it." },
-            { "key": "B", "text": "People add chemicals to it." },
-            { "key": "C", "text": "The water is badly polluted." },
-            { "key": "D", "text": "The weather is changeable there." }
+            {
+              "key": "A",
+              "text": "A special plant lives in it."
+            },
+            {
+              "key": "B",
+              "text": "People add chemicals to it."
+            },
+            {
+              "key": "C",
+              "text": "The water is badly polluted."
+            },
+            {
+              "key": "D",
+              "text": "The weather is changeable there."
+            }
           ],
           "answer": "A",
           "score": 2,
@@ -770,10 +1137,22 @@ window.JINAN_PAPERS.push({
           "num": 33,
           "stem": "What does the underlined word \"delicate\" in Paragraph 3 probably mean?",
           "options": [
-            { "key": "A", "text": "Special." },
-            { "key": "B", "text": "Weak." },
-            { "key": "C", "text": "Lively." },
-            { "key": "D", "text": "Beautiful." }
+            {
+              "key": "A",
+              "text": "Special."
+            },
+            {
+              "key": "B",
+              "text": "Weak."
+            },
+            {
+              "key": "C",
+              "text": "Lively."
+            },
+            {
+              "key": "D",
+              "text": "Beautiful."
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -800,10 +1179,22 @@ window.JINAN_PAPERS.push({
           "num": 34,
           "stem": "What once caused the park to be closed?",
           "options": [
-            { "key": "A", "text": "Too many visitors." },
-            { "key": "B", "text": "The poor service." },
-            { "key": "C", "text": "Too much rubbish." },
-            { "key": "D", "text": "The wildlife problem." }
+            {
+              "key": "A",
+              "text": "Too many visitors."
+            },
+            {
+              "key": "B",
+              "text": "The poor service."
+            },
+            {
+              "key": "C",
+              "text": "Too much rubbish."
+            },
+            {
+              "key": "D",
+              "text": "The wildlife problem."
+            }
           ],
           "answer": "A",
           "score": 2,
@@ -831,10 +1222,22 @@ window.JINAN_PAPERS.push({
           "num": 35,
           "stem": "What is the best title of the text?",
           "options": [
-            { "key": "A", "text": "How to visit Cano Cristales" },
-            { "key": "B", "text": "Natural beauty in Colombia" },
-            { "key": "C", "text": "The world's most beautiful river" },
-            { "key": "D", "text": "Protecting the river of five colors" }
+            {
+              "key": "A",
+              "text": "How to visit Cano Cristales"
+            },
+            {
+              "key": "B",
+              "text": "Natural beauty in Colombia"
+            },
+            {
+              "key": "C",
+              "text": "The world's most beautiful river"
+            },
+            {
+              "key": "D",
+              "text": "Protecting the river of five colors"
+            }
           ],
           "answer": "C",
           "score": 2,
@@ -863,9 +1266,21 @@ window.JINAN_PAPERS.push({
           "en": "The giant Amazon rainforest in South America has been a mystery for centuries.",
           "zh": "南美洲辽阔的亚马孙雨林数百年来一直是个谜。",
           "words": [
-            { "w": "giant", "pos": "adj.", "zh": "巨大的；辽阔的" },
-            { "w": "mystery", "pos": "n.", "zh": "谜；奥秘" },
-            { "w": "century", "pos": "n.", "zh": "世纪；百年" }
+            {
+              "w": "giant",
+              "pos": "adj.",
+              "zh": "巨大的；辽阔的"
+            },
+            {
+              "w": "mystery",
+              "pos": "n.",
+              "zh": "谜；奥秘"
+            },
+            {
+              "w": "century",
+              "pos": "n.",
+              "zh": "世纪；百年"
+            }
           ]
         },
         {
@@ -873,7 +1288,11 @@ window.JINAN_PAPERS.push({
           "en": "It holds all kinds of natural wonders.",
           "zh": "它蕴藏着各种各样的自然奇观。",
           "words": [
-            { "w": "wonder", "pos": "n.", "zh": "奇观；奇迹" }
+            {
+              "w": "wonder",
+              "pos": "n.",
+              "zh": "奇观；奇迹"
+            }
           ]
         },
         {
@@ -881,7 +1300,11 @@ window.JINAN_PAPERS.push({
           "en": "Among them in Colombia, a river stands out as \"the most beautiful river\" in the world.",
           "zh": "在哥伦比亚的这些奇观之中，有一条河脱颖而出，被称为世界上“最美丽的河流”。",
           "words": [
-            { "w": "stand out", "pos": "phr.", "zh": "脱颖而出；显眼" }
+            {
+              "w": "stand out",
+              "pos": "phr.",
+              "zh": "脱颖而出；显眼"
+            }
           ]
         },
         {
@@ -889,8 +1312,16 @@ window.JINAN_PAPERS.push({
           "en": "Locally called Cano Cristales, this special river lies in a national park.",
           "zh": "当地人把这条特别的河流叫作卡诺克里斯塔莱斯河，它位于一座国家公园内。",
           "words": [
-            { "w": "locally", "pos": "adv.", "zh": "在当地" },
-            { "w": "lie in", "pos": "phr.", "zh": "位于" }
+            {
+              "w": "locally",
+              "pos": "adv.",
+              "zh": "在当地"
+            },
+            {
+              "w": "lie in",
+              "pos": "phr.",
+              "zh": "位于"
+            }
           ]
         },
         {
@@ -898,9 +1329,21 @@ window.JINAN_PAPERS.push({
           "en": "It is made up of several waterfalls, rapids, and plenty of pools.",
           "zh": "它由几处瀑布、急流和许多水潭组成。",
           "words": [
-            { "w": "be made up of", "pos": "phr.", "zh": "由……组成" },
-            { "w": "waterfall", "pos": "n.", "zh": "瀑布" },
-            { "w": "rapid", "pos": "n.", "zh": "急流" }
+            {
+              "w": "be made up of",
+              "pos": "phr.",
+              "zh": "由……组成"
+            },
+            {
+              "w": "waterfall",
+              "pos": "n.",
+              "zh": "瀑布"
+            },
+            {
+              "w": "rapid",
+              "pos": "n.",
+              "zh": "急流"
+            }
           ]
         },
         {
@@ -908,8 +1351,16 @@ window.JINAN_PAPERS.push({
           "en": "For most of the year, Cano Cristales looks like a common river: clean, green, and rocky.",
           "zh": "一年中的大部分时间里，卡诺克里斯塔莱斯河看起来就像一条普通的河流：清澈、碧绿且多岩石。",
           "words": [
-            { "w": "common", "pos": "adj.", "zh": "普通的；常见的" },
-            { "w": "rocky", "pos": "adj.", "zh": "多岩石的" }
+            {
+              "w": "common",
+              "pos": "adj.",
+              "zh": "普通的；常见的"
+            },
+            {
+              "w": "rocky",
+              "pos": "adj.",
+              "zh": "多岩石的"
+            }
           ]
         },
         {
@@ -917,8 +1368,16 @@ window.JINAN_PAPERS.push({
           "en": "However, during the short period between September and November, the river explodes (迸发) with life and color.",
           "zh": "然而，在九月到十一月这段短暂的时期里，这条河会迸发出勃勃生机与绚丽色彩。",
           "words": [
-            { "w": "period", "pos": "n.", "zh": "时期；阶段" },
-            { "w": "explode", "pos": "v.", "zh": "迸发；爆发" }
+            {
+              "w": "period",
+              "pos": "n.",
+              "zh": "时期；阶段"
+            },
+            {
+              "w": "explode",
+              "pos": "v.",
+              "zh": "迸发；爆发"
+            }
           ]
         },
         {
@@ -926,8 +1385,16 @@ window.JINAN_PAPERS.push({
           "en": "It appears as any mix of colors including blue, green, yellow, orange, and a purplish red.",
           "zh": "它呈现出蓝色、绿色、黄色、橙色和紫红色在内的各种混合色彩。",
           "words": [
-            { "w": "mix", "pos": "n.", "zh": "混合；组合" },
-            { "w": "including", "pos": "prep.", "zh": "包括" }
+            {
+              "w": "mix",
+              "pos": "n.",
+              "zh": "混合；组合"
+            },
+            {
+              "w": "including",
+              "pos": "prep.",
+              "zh": "包括"
+            }
           ]
         },
         {
@@ -935,7 +1402,11 @@ window.JINAN_PAPERS.push({
           "en": "So it is also known as the \"River of Five Colors\".",
           "zh": "因此它也被称为“五色河”。",
           "words": [
-            { "w": "be known as", "pos": "phr.", "zh": "被称为" }
+            {
+              "w": "be known as",
+              "pos": "phr.",
+              "zh": "被称为"
+            }
           ]
         },
         {
@@ -943,8 +1414,16 @@ window.JINAN_PAPERS.push({
           "en": "Although at first it may appear as if some chemicals were added to the water, this rainbow river is completely natural.",
           "zh": "尽管乍一看似乎是水里添加了一些化学物质，但这条彩虹河完全是纯天然的。",
           "words": [
-            { "w": "chemical", "pos": "n.", "zh": "化学物质" },
-            { "w": "completely", "pos": "adv.", "zh": "完全地" }
+            {
+              "w": "chemical",
+              "pos": "n.",
+              "zh": "化学物质"
+            },
+            {
+              "w": "completely",
+              "pos": "adv.",
+              "zh": "完全地"
+            }
           ]
         },
         {
@@ -952,8 +1431,16 @@ window.JINAN_PAPERS.push({
           "en": "Cano Cristales' colors are the result of a rare (稀有) water plant which needs sunlight to grow.",
           "zh": "卡诺克里斯塔莱斯河的色彩源于一种稀有的水生植物，它需要阳光才能生长。",
           "words": [
-            { "w": "rare", "pos": "adj.", "zh": "稀有的" },
-            { "w": "sunlight", "pos": "n.", "zh": "阳光" }
+            {
+              "w": "rare",
+              "pos": "adj.",
+              "zh": "稀有的"
+            },
+            {
+              "w": "sunlight",
+              "pos": "n.",
+              "zh": "阳光"
+            }
           ]
         },
         {
@@ -961,9 +1448,21 @@ window.JINAN_PAPERS.push({
           "en": "The plants change color depending on how much sunlight they receive, and the amount is decided by the height and speed of the water.",
           "zh": "这种植物会根据接收到的阳光多少而改变颜色，而阳光的多少又由水位高低和水流速度决定。",
           "words": [
-            { "w": "depending on", "pos": "phr.", "zh": "取决于；根据" },
-            { "w": "receive", "pos": "v.", "zh": "接收；收到" },
-            { "w": "amount", "pos": "n.", "zh": "数量；量" }
+            {
+              "w": "depending on",
+              "pos": "phr.",
+              "zh": "取决于；根据"
+            },
+            {
+              "w": "receive",
+              "pos": "v.",
+              "zh": "接收；收到"
+            },
+            {
+              "w": "amount",
+              "pos": "n.",
+              "zh": "数量；量"
+            }
           ]
         },
         {
@@ -971,16 +1470,28 @@ window.JINAN_PAPERS.push({
           "en": "Therefore, it is possible for the plants to be totally colorless if the sunlight is too hard to get.",
           "zh": "因此，如果阳光太难照到，这些植物也有可能完全失去颜色。",
           "words": [
-            { "w": "therefore", "pos": "adv.", "zh": "因此；所以" },
-            { "w": "colorless", "pos": "adj.", "zh": "无色的" }
+            {
+              "w": "therefore",
+              "pos": "adv.",
+              "zh": "因此；所以"
+            },
+            {
+              "w": "colorless",
+              "pos": "adj.",
+              "zh": "无色的"
+            }
           ]
         },
         {
           "para": 3,
-          "en": "They are a delicate plant.",
+          "en": "They are a <u>delicate</u> plant.",
           "zh": "它们是一种十分脆弱的植物。",
           "words": [
-            { "w": "delicate", "pos": "adj.", "zh": "脆弱的；娇嫩的" }
+            {
+              "w": "delicate",
+              "pos": "adj.",
+              "zh": "脆弱的；娇嫩的"
+            }
           ]
         },
         {
@@ -994,9 +1505,21 @@ window.JINAN_PAPERS.push({
           "en": "Actually, the river faces some problems, including drier seasons, wildlife trouble, waste management, and budget (预算) cuts.",
           "zh": "实际上，这条河面临着一些问题，包括更干旱的季节、野生动物隐患、垃圾管理以及预算削减。",
           "words": [
-            { "w": "actually", "pos": "adv.", "zh": "实际上" },
-            { "w": "management", "pos": "n.", "zh": "管理" },
-            { "w": "budget", "pos": "n.", "zh": "预算" }
+            {
+              "w": "actually",
+              "pos": "adv.",
+              "zh": "实际上"
+            },
+            {
+              "w": "management",
+              "pos": "n.",
+              "zh": "管理"
+            },
+            {
+              "w": "budget",
+              "pos": "n.",
+              "zh": "预算"
+            }
           ]
         },
         {
@@ -1004,8 +1527,16 @@ window.JINAN_PAPERS.push({
           "en": "In 2007, the park was forced to close because it was over-crowded with tourists.",
           "zh": "2007年，由于游客过度拥挤，这座公园被迫关闭。",
           "words": [
-            { "w": "force", "pos": "v.", "zh": "迫使" },
-            { "w": "over-crowded", "pos": "adj.", "zh": "过度拥挤的" }
+            {
+              "w": "force",
+              "pos": "v.",
+              "zh": "迫使"
+            },
+            {
+              "w": "over-crowded",
+              "pos": "adj.",
+              "zh": "过度拥挤的"
+            }
           ]
         },
         {
@@ -1013,9 +1544,21 @@ window.JINAN_PAPERS.push({
           "en": "Now the park admits only 200 people a day and requires them to mind their behavior.",
           "zh": "如今，公园每天只允许200人进入，并要求他们注意自己的言行举止。",
           "words": [
-            { "w": "admit", "pos": "v.", "zh": "准许进入；接纳" },
-            { "w": "require", "pos": "v.", "zh": "要求" },
-            { "w": "behavior", "pos": "n.", "zh": "行为；举止" }
+            {
+              "w": "admit",
+              "pos": "v.",
+              "zh": "准许进入；接纳"
+            },
+            {
+              "w": "require",
+              "pos": "v.",
+              "zh": "要求"
+            },
+            {
+              "w": "behavior",
+              "pos": "n.",
+              "zh": "行为；举止"
+            }
           ]
         },
         {
@@ -1023,8 +1566,16 @@ window.JINAN_PAPERS.push({
           "en": "Today, Cano Cristales still shines among Colombia's most popular natural attractions, drawing thousands of tourists every year.",
           "zh": "如今，卡诺克里斯塔莱斯河依然是哥伦比亚最受欢迎的自然景观之一，每年吸引着成千上万名游客。",
           "words": [
-            { "w": "attraction", "pos": "n.", "zh": "景点；有吸引力的事物" },
-            { "w": "draw", "pos": "v.", "zh": "吸引" }
+            {
+              "w": "attraction",
+              "pos": "n.",
+              "zh": "景点；有吸引力的事物"
+            },
+            {
+              "w": "draw",
+              "pos": "v.",
+              "zh": "吸引"
+            }
           ]
         }
       ]
@@ -1066,10 +1617,22 @@ window.JINAN_PAPERS.push({
           "num": 36,
           "stem": "Who helped the villagers build the bridge?",
           "options": [
-            { "key": "A", "text": "Liangliang." },
-            { "key": "B", "text": "The teachers." },
-            { "key": "C", "text": "Liangliang's friends." },
-            { "key": "D", "text": "Our government and the nice people." }
+            {
+              "key": "A",
+              "text": "Liangliang."
+            },
+            {
+              "key": "B",
+              "text": "The teachers."
+            },
+            {
+              "key": "C",
+              "text": "Liangliang's friends."
+            },
+            {
+              "key": "D",
+              "text": "Our government and the nice people."
+            }
           ],
           "answer": "D",
           "score": 2,
@@ -1096,10 +1659,22 @@ window.JINAN_PAPERS.push({
           "num": 37,
           "stem": "How does Liangliang show China's achievements?",
           "options": [
-            { "key": "A", "text": "By listing numbers." },
-            { "key": "B", "text": "By giving examples." },
-            { "key": "C", "text": "By comparing facts." },
-            { "key": "D", "text": "By showing pictures." }
+            {
+              "key": "A",
+              "text": "By listing numbers."
+            },
+            {
+              "key": "B",
+              "text": "By giving examples."
+            },
+            {
+              "key": "C",
+              "text": "By comparing facts."
+            },
+            {
+              "key": "D",
+              "text": "By showing pictures."
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -1126,10 +1701,22 @@ window.JINAN_PAPERS.push({
           "num": 38,
           "stem": "What do we know from the passage?",
           "options": [
-            { "key": "A", "text": "Liangliang has to go on a ropeway to work." },
-            { "key": "B", "text": "Only small villages have changed a lot in China." },
-            { "key": "C", "text": "More and more people choose to go back and build their hometowns." },
-            { "key": "D", "text": "Our government will make a project called urban-rural integration." }
+            {
+              "key": "A",
+              "text": "Liangliang has to go on a ropeway to work."
+            },
+            {
+              "key": "B",
+              "text": "Only small villages have changed a lot in China."
+            },
+            {
+              "key": "C",
+              "text": "More and more people choose to go back and build their hometowns."
+            },
+            {
+              "key": "D",
+              "text": "Our government will make a project called urban-rural integration."
+            }
           ],
           "answer": "C",
           "score": 2,
@@ -1156,10 +1743,22 @@ window.JINAN_PAPERS.push({
           "num": 39,
           "stem": "What is the main idea of Paragraph 3?",
           "options": [
-            { "key": "A", "text": "It tells us national policies. (政策)" },
-            { "key": "B", "text": "It's about a personal memory." },
-            { "key": "C", "text": "It tells the basic changes of the hometown." },
-            { "key": "D", "text": "It tells Liangliang's growth and national development." }
+            {
+              "key": "A",
+              "text": "It tells us national policies. (政策)"
+            },
+            {
+              "key": "B",
+              "text": "It's about a personal memory."
+            },
+            {
+              "key": "C",
+              "text": "It tells the basic changes of the hometown."
+            },
+            {
+              "key": "D",
+              "text": "It tells Liangliang's growth and national development."
+            }
           ],
           "answer": "D",
           "score": 2,
@@ -1186,10 +1785,22 @@ window.JINAN_PAPERS.push({
           "num": 40,
           "stem": "Why does the writer say \"Where there are dreams, actions and union, there is a way.\"?",
           "options": [
-            { "key": "A", "text": "Because he thinks we should speak less, do more." },
-            { "key": "B", "text": "Because he thinks success has nothing to do with union." },
-            { "key": "C", "text": "Because he thinks dreams are more important than any other thing." },
-            { "key": "D", "text": "Because he thinks if we do our best and help each other, we will succeed." }
+            {
+              "key": "A",
+              "text": "Because he thinks we should speak less, do more."
+            },
+            {
+              "key": "B",
+              "text": "Because he thinks success has nothing to do with union."
+            },
+            {
+              "key": "C",
+              "text": "Because he thinks dreams are more important than any other thing."
+            },
+            {
+              "key": "D",
+              "text": "Because he thinks if we do our best and help each other, we will succeed."
+            }
           ],
           "answer": "D",
           "score": 2,
@@ -1218,7 +1829,11 @@ window.JINAN_PAPERS.push({
           "en": "Do you still remember me, Liangliang, an 11-year-old boy from a small village?",
           "zh": "你还记得我吗，亮亮，那个来自小山村的11岁男孩？",
           "words": [
-            { "w": "village", "pos": "n.", "zh": "村庄；山村" }
+            {
+              "w": "village",
+              "pos": "n.",
+              "zh": "村庄；山村"
+            }
           ]
         },
         {
@@ -1226,9 +1841,21 @@ window.JINAN_PAPERS.push({
           "en": "My friends and I used to go on a ropeway to cross a big river to school.",
           "zh": "我和朋友们过去常常滑铁索跨过一条大河去上学。",
           "words": [
-            { "w": "used to", "pos": "phr.", "zh": "过去常常" },
-            { "w": "ropeway", "pos": "n.", "zh": "索道；铁索" },
-            { "w": "cross", "pos": "v.", "zh": "横过；渡过" }
+            {
+              "w": "used to",
+              "pos": "phr.",
+              "zh": "过去常常"
+            },
+            {
+              "w": "ropeway",
+              "pos": "n.",
+              "zh": "索道；铁索"
+            },
+            {
+              "w": "cross",
+              "pos": "v.",
+              "zh": "横过；渡过"
+            }
           ]
         },
         {
@@ -1236,9 +1863,21 @@ window.JINAN_PAPERS.push({
           "en": "Thanks to our government and the nice people, the villagers' dream has come true.",
           "zh": "多亏了我们的政府和热心的人们，村民们的梦想实现了。",
           "words": [
-            { "w": "thanks to", "pos": "phr.", "zh": "多亏了；由于" },
-            { "w": "government", "pos": "n.", "zh": "政府" },
-            { "w": "come true", "pos": "phr.", "zh": "实现" }
+            {
+              "w": "thanks to",
+              "pos": "phr.",
+              "zh": "多亏了；由于"
+            },
+            {
+              "w": "government",
+              "pos": "n.",
+              "zh": "政府"
+            },
+            {
+              "w": "come true",
+              "pos": "phr.",
+              "zh": "实现"
+            }
           ]
         },
         {
@@ -1246,7 +1885,11 @@ window.JINAN_PAPERS.push({
           "en": "There is a big and wide bridge over the river.",
           "zh": "大河上架起了一座又大又宽的桥。",
           "words": [
-            { "w": "wide", "pos": "adj.", "zh": "宽的；宽阔的" }
+            {
+              "w": "wide",
+              "pos": "adj.",
+              "zh": "宽的；宽阔的"
+            }
           ]
         },
         {
@@ -1254,8 +1897,16 @@ window.JINAN_PAPERS.push({
           "en": "And besides, the villagers have lived in the new buildings and worked in companies in our village.",
           "zh": "而且此外，村民们住进了新楼房，还在村里的企业上班。",
           "words": [
-            { "w": "besides", "pos": "adv.", "zh": "此外；而且" },
-            { "w": "company", "pos": "n.", "zh": "公司；企业" }
+            {
+              "w": "besides",
+              "pos": "adv.",
+              "zh": "此外；而且"
+            },
+            {
+              "w": "company",
+              "pos": "n.",
+              "zh": "公司；企业"
+            }
           ]
         },
         {
@@ -1263,9 +1914,21 @@ window.JINAN_PAPERS.push({
           "en": "As for me, with the love and encouragement from kind people, I had no fear on the way to my dream.",
           "zh": "至于我，带着热心人们的关爱和鼓励，我在追梦的路上毫不畏惧。",
           "words": [
-            { "w": "as for", "pos": "phr.", "zh": "至于；关于" },
-            { "w": "encouragement", "pos": "n.", "zh": "鼓励" },
-            { "w": "fear", "pos": "n.", "zh": "害怕；恐惧" }
+            {
+              "w": "as for",
+              "pos": "phr.",
+              "zh": "至于；关于"
+            },
+            {
+              "w": "encouragement",
+              "pos": "n.",
+              "zh": "鼓励"
+            },
+            {
+              "w": "fear",
+              "pos": "n.",
+              "zh": "害怕；恐惧"
+            }
           ]
         },
         {
@@ -1273,7 +1936,11 @@ window.JINAN_PAPERS.push({
           "en": "Last year I graduated from a university.",
           "zh": "去年我从一所大学毕业了。",
           "words": [
-            { "w": "graduate from", "pos": "phr.", "zh": "毕业于" }
+            {
+              "w": "graduate from",
+              "pos": "phr.",
+              "zh": "毕业于"
+            }
           ]
         },
         {
@@ -1281,8 +1948,16 @@ window.JINAN_PAPERS.push({
           "en": "To follow the call of rural revitalization (乡村振兴), I chose to build my hometown as an engineer with some of my friends.",
           "zh": "为了响应乡村振兴的号召，我选择和一些朋友一起，以工程师的身份建设家乡。",
           "words": [
-            { "w": "rural revitalization", "pos": "phr.", "zh": "乡村振兴" },
-            { "w": "engineer", "pos": "n.", "zh": "工程师" }
+            {
+              "w": "rural revitalization",
+              "pos": "phr.",
+              "zh": "乡村振兴"
+            },
+            {
+              "w": "engineer",
+              "pos": "n.",
+              "zh": "工程师"
+            }
           ]
         },
         {
@@ -1290,7 +1965,11 @@ window.JINAN_PAPERS.push({
           "en": "In fact, with Chinese Dream, great changes have taken place everywhere in China in the last few years.",
           "zh": "事实上，伴随着中国梦，近几年中国各地都发生了翻天覆地的变化。",
           "words": [
-            { "w": "take place", "pos": "phr.", "zh": "发生" }
+            {
+              "w": "take place",
+              "pos": "phr.",
+              "zh": "发生"
+            }
           ]
         },
         {
@@ -1298,7 +1977,11 @@ window.JINAN_PAPERS.push({
           "en": "China has also got many achievements such as 5G, high-speed railway, Beidou Navigation.",
           "zh": "中国还取得了许多成就，例如5G、高铁和北斗导航。",
           "words": [
-            { "w": "achievement", "pos": "n.", "zh": "成就；成绩" }
+            {
+              "w": "achievement",
+              "pos": "n.",
+              "zh": "成就；成绩"
+            }
           ]
         },
         {
@@ -1306,10 +1989,26 @@ window.JINAN_PAPERS.push({
           "en": "Now our government is carrying out a lot of projects such as urban-rural integration (城乡融合), ecological tourism (生态旅游) to increase people's income and improve the quality of their life.",
           "zh": "现在我们的政府正在实施城乡融合、生态旅游等许多项目，以提高人们的收入、改善大家的生活质量。",
           "words": [
-            { "w": "carry out", "pos": "phr.", "zh": "实施；开展" },
-            { "w": "increase", "pos": "v.", "zh": "增加；提高" },
-            { "w": "income", "pos": "n.", "zh": "收入" },
-            { "w": "quality", "pos": "n.", "zh": "质量；品质" }
+            {
+              "w": "carry out",
+              "pos": "phr.",
+              "zh": "实施；开展"
+            },
+            {
+              "w": "increase",
+              "pos": "v.",
+              "zh": "增加；提高"
+            },
+            {
+              "w": "income",
+              "pos": "n.",
+              "zh": "收入"
+            },
+            {
+              "w": "quality",
+              "pos": "n.",
+              "zh": "质量；品质"
+            }
           ]
         },
         {
@@ -1317,8 +2016,16 @@ window.JINAN_PAPERS.push({
           "en": "More and more people would like to return to their hometowns to do some meaningful things.",
           "zh": "越来越多的人愿意回到家乡去做一些有意义的事情。",
           "words": [
-            { "w": "return to", "pos": "phr.", "zh": "返回；回到" },
-            { "w": "meaningful", "pos": "adj.", "zh": "有意义的" }
+            {
+              "w": "return to",
+              "pos": "phr.",
+              "zh": "返回；回到"
+            },
+            {
+              "w": "meaningful",
+              "pos": "adj.",
+              "zh": "有意义的"
+            }
           ]
         },
         {
@@ -1326,8 +2033,16 @@ window.JINAN_PAPERS.push({
           "en": "\"Where there are dreams, actions and union, there is a way.\"",
           "zh": "“哪里有梦想、行动与团结，哪里就有出路。”",
           "words": [
-            { "w": "action", "pos": "n.", "zh": "行动" },
-            { "w": "union", "pos": "n.", "zh": "团结；联合" }
+            {
+              "w": "action",
+              "pos": "n.",
+              "zh": "行动"
+            },
+            {
+              "w": "union",
+              "pos": "n.",
+              "zh": "团结；联合"
+            }
           ]
         },
         {
@@ -1335,7 +2050,11 @@ window.JINAN_PAPERS.push({
           "en": "I believe Chinese will continue getting together and working hard to get more achievements in the near future.",
           "zh": "我相信中国人民在不久的将来会继续团结一心、努力拼搏，取得更多成就。",
           "words": [
-            { "w": "in the near future", "pos": "phr.", "zh": "在不久的将来" }
+            {
+              "w": "in the near future",
+              "pos": "phr.",
+              "zh": "在不久的将来"
+            }
           ]
         }
       ]
@@ -1498,8 +2217,16 @@ window.JINAN_PAPERS.push({
           "en": "On September 3rd, the grand military parade (盛大的阅兵式) was happening in the center of Beijing.",
           "zh": "9月3日，盛大的阅兵式正在北京市中心举行。",
           "words": [
-            { "w": "grand", "pos": "adj.", "zh": "盛大的；宏伟的" },
-            { "w": "military parade", "pos": "phr.", "zh": "阅兵式" }
+            {
+              "w": "grand",
+              "pos": "adj.",
+              "zh": "盛大的；宏伟的"
+            },
+            {
+              "w": "military parade",
+              "pos": "phr.",
+              "zh": "阅兵式"
+            }
           ]
         },
         {
@@ -1507,7 +2234,11 @@ window.JINAN_PAPERS.push({
           "en": "[[41|Many people gathered there or were watching it on TV.]]",
           "zh": "许多人聚集在那里，或者正在电视机前观看阅兵式。",
           "words": [
-            { "w": "gather", "pos": "v.", "zh": "聚集" }
+            {
+              "w": "gather",
+              "pos": "v.",
+              "zh": "聚集"
+            }
           ]
         },
         {
@@ -1515,8 +2246,16 @@ window.JINAN_PAPERS.push({
           "en": "Everyone's heart was filled with pride as they watched the great moment.",
           "zh": "当大家观看这一伟大时刻时，每个人的心中都充满了自豪。",
           "words": [
-            { "w": "be filled with", "pos": "phr.", "zh": "充满" },
-            { "w": "pride", "pos": "n.", "zh": "自豪；骄傲" }
+            {
+              "w": "be filled with",
+              "pos": "phr.",
+              "zh": "充满"
+            },
+            {
+              "w": "pride",
+              "pos": "n.",
+              "zh": "自豪；骄傲"
+            }
           ]
         },
         {
@@ -1524,9 +2263,21 @@ window.JINAN_PAPERS.push({
           "en": "Soldiers in green and blue uniforms were the most eye-catching.",
           "zh": "身穿绿色和蓝色军装的士兵最为引人注目。",
           "words": [
-            { "w": "soldier", "pos": "n.", "zh": "士兵；军人" },
-            { "w": "uniform", "pos": "n.", "zh": "制服；军装" },
-            { "w": "eye-catching", "pos": "adj.", "zh": "引人注目的" }
+            {
+              "w": "soldier",
+              "pos": "n.",
+              "zh": "士兵；军人"
+            },
+            {
+              "w": "uniform",
+              "pos": "n.",
+              "zh": "制服；军装"
+            },
+            {
+              "w": "eye-catching",
+              "pos": "adj.",
+              "zh": "引人注目的"
+            }
           ]
         },
         {
@@ -1534,9 +2285,21 @@ window.JINAN_PAPERS.push({
           "en": "They were walking forward with strong and firm steps.",
           "zh": "他们正迈着有力而坚定的步伐向前行进。",
           "words": [
-            { "w": "forward", "pos": "adv.", "zh": "向前" },
-            { "w": "firm", "pos": "adj.", "zh": "坚定的；稳固的" },
-            { "w": "step", "pos": "n.", "zh": "步伐；脚步" }
+            {
+              "w": "forward",
+              "pos": "adv.",
+              "zh": "向前"
+            },
+            {
+              "w": "firm",
+              "pos": "adj.",
+              "zh": "坚定的；稳固的"
+            },
+            {
+              "w": "step",
+              "pos": "n.",
+              "zh": "步伐；脚步"
+            }
           ]
         },
         {
@@ -1544,7 +2307,11 @@ window.JINAN_PAPERS.push({
           "en": "[[42|Their steps were so neat that it seemed like they were moving as one.]]",
           "zh": "他们的步伐如此整齐，仿佛如一人般行进。",
           "words": [
-            { "w": "neat", "pos": "adj.", "zh": "整齐的" }
+            {
+              "w": "neat",
+              "pos": "adj.",
+              "zh": "整齐的"
+            }
           ]
         },
         {
@@ -1552,7 +2319,11 @@ window.JINAN_PAPERS.push({
           "en": "Many people were holding their breath while watching them, afraid to miss anything.",
           "zh": "许多人在观看他们时都屏住了呼吸，生怕错过任何瞬间。",
           "words": [
-            { "w": "hold one's breath", "pos": "phr.", "zh": "屏住呼吸" }
+            {
+              "w": "hold one's breath",
+              "pos": "phr.",
+              "zh": "屏住呼吸"
+            }
           ]
         },
         {
@@ -1560,7 +2331,11 @@ window.JINAN_PAPERS.push({
           "en": "Not far from the parade site, an old grandpa was sitting on a park bench.",
           "zh": "在离阅兵现场不远处，一位老爷爷正坐在公园的长椅上。",
           "words": [
-            { "w": "site", "pos": "n.", "zh": "现场；地点" }
+            {
+              "w": "site",
+              "pos": "n.",
+              "zh": "现场；地点"
+            }
           ]
         },
         {
@@ -1568,7 +2343,11 @@ window.JINAN_PAPERS.push({
           "en": "He was watching the parade live on his mobile phone.",
           "zh": "他正用手机观看阅兵直播。",
           "words": [
-            { "w": "live", "pos": "adv.", "zh": "现场直播地" }
+            {
+              "w": "live",
+              "pos": "adv.",
+              "zh": "现场直播地"
+            }
           ]
         },
         {
@@ -1576,7 +2355,11 @@ window.JINAN_PAPERS.push({
           "en": "He told his little grandson next to him about the past stories of the war.",
           "zh": "他向身旁的小孙子讲述着过去的战争故事。",
           "words": [
-            { "w": "war", "pos": "n.", "zh": "战争" }
+            {
+              "w": "war",
+              "pos": "n.",
+              "zh": "战争"
+            }
           ]
         },
         {
@@ -1584,7 +2367,11 @@ window.JINAN_PAPERS.push({
           "en": "[[43|His eyes were full of tears when he talked about the difficult times.]]",
           "zh": "当他谈起那段艰难岁月时，眼里满是泪水。",
           "words": [
-            { "w": "tear", "pos": "n.", "zh": "眼泪；泪水" }
+            {
+              "w": "tear",
+              "pos": "n.",
+              "zh": "眼泪；泪水"
+            }
           ]
         },
         {
@@ -1598,7 +2385,11 @@ window.JINAN_PAPERS.push({
           "en": "[[44|They were sitting in front of the TV, watching the live broadcast (现场直播).]]",
           "zh": "他们正坐在电视机前观看现场直播。",
           "words": [
-            { "w": "broadcast", "pos": "n.", "zh": "广播；直播" }
+            {
+              "w": "broadcast",
+              "pos": "n.",
+              "zh": "广播；直播"
+            }
           ]
         },
         {
@@ -1606,8 +2397,16 @@ window.JINAN_PAPERS.push({
           "en": "When the national flag appeared on the screen, all of them stood up straight and sang the national anthem loudly.",
           "zh": "当国旗出现在屏幕上时，他们全都笔直地站起身，高声唱起国歌。",
           "words": [
-            { "w": "appear", "pos": "v.", "zh": "出现" },
-            { "w": "national anthem", "pos": "phr.", "zh": "国歌" }
+            {
+              "w": "appear",
+              "pos": "v.",
+              "zh": "出现"
+            },
+            {
+              "w": "national anthem",
+              "pos": "phr.",
+              "zh": "国歌"
+            }
           ]
         },
         {
@@ -1621,7 +2420,11 @@ window.JINAN_PAPERS.push({
           "en": "Some reporters were busy around the parade site too.",
           "zh": "一些记者也在阅兵现场周围忙碌着。",
           "words": [
-            { "w": "reporter", "pos": "n.", "zh": "记者" }
+            {
+              "w": "reporter",
+              "pos": "n.",
+              "zh": "记者"
+            }
           ]
         },
         {
@@ -1635,7 +2438,11 @@ window.JINAN_PAPERS.push({
           "en": "[[45|They wanted to record every important moment and share it with more people.]]",
           "zh": "他们想记录下每一个重要瞬间，并分享给更多的人。",
           "words": [
-            { "w": "record", "pos": "v.", "zh": "记录；拍摄" }
+            {
+              "w": "record",
+              "pos": "v.",
+              "zh": "记录；拍摄"
+            }
           ]
         },
         {
@@ -1643,7 +2450,11 @@ window.JINAN_PAPERS.push({
           "en": "That day, everyone was doing their own part to remember the special day.",
           "zh": "那一天，每个人都在以自己的方式铭记这个特别的日子。",
           "words": [
-            { "w": "do one's own part", "pos": "phr.", "zh": "尽自己的一份力" }
+            {
+              "w": "do one's own part",
+              "pos": "phr.",
+              "zh": "尽自己的一份力"
+            }
           ]
         }
       ]
@@ -1692,10 +2503,22 @@ window.JINAN_PAPERS.push({
           "num": 46,
           "stem": "补全第 46 处对话：",
           "options": [
-            { "key": "A", "text": "I haven't heard from your mother." },
-            { "key": "B", "text": "I have never been to a museum." },
-            { "key": "C", "text": "I haven't seen you for a long time." },
-            { "key": "D", "text": "I have read the book." }
+            {
+              "key": "A",
+              "text": "I haven't heard from your mother."
+            },
+            {
+              "key": "B",
+              "text": "I have never been to a museum."
+            },
+            {
+              "key": "C",
+              "text": "I haven't seen you for a long time."
+            },
+            {
+              "key": "D",
+              "text": "I have read the book."
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -1721,10 +2544,22 @@ window.JINAN_PAPERS.push({
           "num": 47,
           "stem": "补全第 47 处对话：",
           "options": [
-            { "key": "A", "text": "How far is it from the city to New York?" },
-            { "key": "B", "text": "How long does it take you to get there?" },
-            { "key": "C", "text": "How many times have you been there?" },
-            { "key": "D", "text": "How long have you been there?" }
+            {
+              "key": "A",
+              "text": "How far is it from the city to New York?"
+            },
+            {
+              "key": "B",
+              "text": "How long does it take you to get there?"
+            },
+            {
+              "key": "C",
+              "text": "How many times have you been there?"
+            },
+            {
+              "key": "D",
+              "text": "How long have you been there?"
+            }
           ],
           "answer": "D",
           "score": 1,
@@ -1749,10 +2584,22 @@ window.JINAN_PAPERS.push({
           "num": 48,
           "stem": "补全第 48 处对话：",
           "options": [
-            { "key": "A", "text": "Congratulations!" },
-            { "key": "B", "text": "Have a good time!" },
-            { "key": "C", "text": "Good luck!" },
-            { "key": "D", "text": "Good job!" }
+            {
+              "key": "A",
+              "text": "Congratulations!"
+            },
+            {
+              "key": "B",
+              "text": "Have a good time!"
+            },
+            {
+              "key": "C",
+              "text": "Good luck!"
+            },
+            {
+              "key": "D",
+              "text": "Good job!"
+            }
           ],
           "answer": "D",
           "score": 1,
@@ -1777,10 +2624,22 @@ window.JINAN_PAPERS.push({
           "num": 49,
           "stem": "补全第 49 处对话：",
           "options": [
-            { "key": "A", "text": "What do you think of their life and study?" },
-            { "key": "B", "text": "Why don't you talk with them?" },
-            { "key": "C", "text": "What's the matter with you?" },
-            { "key": "D", "text": "How much did you pay for the trip?" }
+            {
+              "key": "A",
+              "text": "What do you think of their life and study?"
+            },
+            {
+              "key": "B",
+              "text": "Why don't you talk with them?"
+            },
+            {
+              "key": "C",
+              "text": "What's the matter with you?"
+            },
+            {
+              "key": "D",
+              "text": "How much did you pay for the trip?"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -1805,10 +2664,22 @@ window.JINAN_PAPERS.push({
           "num": 50,
           "stem": "补全第 50 处对话：",
           "options": [
-            { "key": "A", "text": "Where is your new school?" },
-            { "key": "B", "text": "What's going on in your school?" },
-            { "key": "C", "text": "Does your school have many rules?" },
-            { "key": "D", "text": "Could you please clean the classroom?" }
+            {
+              "key": "A",
+              "text": "Where is your new school?"
+            },
+            {
+              "key": "B",
+              "text": "What's going on in your school?"
+            },
+            {
+              "key": "C",
+              "text": "Does your school have many rules?"
+            },
+            {
+              "key": "D",
+              "text": "Could you please clean the classroom?"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -1831,13 +2702,22 @@ window.JINAN_PAPERS.push({
         }
       ],
       "translation": [
-        { "para": 1, "en": "A: Hello, Tom!", "zh": "A：你好，汤姆！", "words": [] },
+        {
+          "para": 1,
+          "en": "A: Hello, Tom!",
+          "zh": "A：你好，汤姆！",
+          "words": []
+        },
         {
           "para": 2,
           "en": "B: Hi, Mike! [[46|I haven't seen you for a long time.]] Where have you been?",
           "zh": "B：嗨，迈克！我好久没见你了。你去哪儿了？",
           "words": [
-            { "w": "for a long time", "pos": "phr.", "zh": "很长时间" }
+            {
+              "w": "for a long time",
+              "pos": "phr.",
+              "zh": "很长时间"
+            }
           ]
         },
         {
@@ -1845,7 +2725,11 @@ window.JINAN_PAPERS.push({
           "en": "A: I've been to the countryside.",
           "zh": "A：我去乡下了。",
           "words": [
-            { "w": "countryside", "pos": "n.", "zh": "乡村；农村" }
+            {
+              "w": "countryside",
+              "pos": "n.",
+              "zh": "乡村；农村"
+            }
           ]
         },
         {
@@ -1854,14 +2738,28 @@ window.JINAN_PAPERS.push({
           "zh": "B：你在那里待了多久？",
           "words": []
         },
-        { "para": 5, "en": "A: For a week.", "zh": "A：待了一周。", "words": [] },
-        { "para": 6, "en": "B: For what?", "zh": "B：去做什么了？", "words": [] },
+        {
+          "para": 5,
+          "en": "A: For a week.",
+          "zh": "A：待了一周。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "B: For what?",
+          "zh": "B：去做什么了？",
+          "words": []
+        },
         {
           "para": 7,
           "en": "A: For the \"hand-in-hand\" activity. We gave some money and school things to the children there to help them go to school.",
           "zh": "A：去参加“手拉手”活动。我们给了那里的孩子一些钱和学习用品，帮助他们上学。",
           "words": [
-            { "w": "activity", "pos": "n.", "zh": "活动" }
+            {
+              "w": "activity",
+              "pos": "n.",
+              "zh": "活动"
+            }
           ]
         },
         {
@@ -1875,7 +2773,11 @@ window.JINAN_PAPERS.push({
           "en": "A: We lived together with the children in their homes and made friends with them.",
           "zh": "A：我们和孩子们一起住在他们家里，还和他们交了朋友。",
           "words": [
-            { "w": "make friends with", "pos": "phr.", "zh": "和……交朋友" }
+            {
+              "w": "make friends with",
+              "pos": "phr.",
+              "zh": "和……交朋友"
+            }
           ]
         },
         {
@@ -1889,7 +2791,11 @@ window.JINAN_PAPERS.push({
           "en": "A: Though they live a hard life, they study very hard. By the way, [[50|What's going on in your school?]]",
           "zh": "A：虽然他们生活艰苦，但学习非常刻苦。顺便问一下，你们学校最近有什么动态？",
           "words": [
-            { "w": "by the way", "pos": "phr.", "zh": "顺便说一下" }
+            {
+              "w": "by the way",
+              "pos": "phr.",
+              "zh": "顺便说一下"
+            }
           ]
         },
         {
@@ -1897,8 +2803,16 @@ window.JINAN_PAPERS.push({
           "en": "B: We just had our mid-term exam in our school, and I have passed it.",
           "zh": "B：我们学校刚刚举行了期中考试，而且我通过了。",
           "words": [
-            { "w": "mid-term exam", "pos": "phr.", "zh": "期中考试" },
-            { "w": "pass", "pos": "v.", "zh": "通过（考试）" }
+            {
+              "w": "mid-term exam",
+              "pos": "phr.",
+              "zh": "期中考试"
+            },
+            {
+              "w": "pass",
+              "pos": "v.",
+              "zh": "通过（考试）"
+            }
           ]
         },
         {
@@ -1906,10 +2820,19 @@ window.JINAN_PAPERS.push({
           "en": "A: Congratulations!",
           "zh": "A：祝贺你！",
           "words": [
-            { "w": "congratulation", "pos": "n.", "zh": "祝贺；恭喜" }
+            {
+              "w": "congratulation",
+              "pos": "n.",
+              "zh": "祝贺；恭喜"
+            }
           ]
         },
-        { "para": 14, "en": "B: Thank you.", "zh": "B：谢谢你。", "words": [] }
+        {
+          "para": 14,
+          "en": "B: Thank you.",
+          "zh": "B：谢谢你。",
+          "words": []
+        }
       ]
     },
     {
@@ -1949,10 +2872,22 @@ window.JINAN_PAPERS.push({
           "num": 51,
           "stem": "请选择填入第 51 空的最佳词汇：",
           "options": [
-            { "key": "A", "text": "but" },
-            { "key": "B", "text": "although" },
-            { "key": "C", "text": "and" },
-            { "key": "D", "text": "since" }
+            {
+              "key": "A",
+              "text": "but"
+            },
+            {
+              "key": "B",
+              "text": "although"
+            },
+            {
+              "key": "C",
+              "text": "and"
+            },
+            {
+              "key": "D",
+              "text": "since"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -1965,17 +2900,34 @@ window.JINAN_PAPERS.push({
               "few pron. 很少；几乎没有"
             ]
           },
-          "optionsZh": { "A": "但是", "B": "尽管", "C": "和", "D": "自从；既然" }
+          "optionsZh": {
+            "A": "但是",
+            "B": "尽管",
+            "C": "和",
+            "D": "自从；既然"
+          }
         },
         {
           "id": "52",
           "num": 52,
           "stem": "请选择填入第 52 空的最佳词汇：",
           "options": [
-            { "key": "A", "text": "accept" },
-            { "key": "B", "text": "take" },
-            { "key": "C", "text": "bring" },
-            { "key": "D", "text": "carry" }
+            {
+              "key": "A",
+              "text": "accept"
+            },
+            {
+              "key": "B",
+              "text": "take"
+            },
+            {
+              "key": "C",
+              "text": "bring"
+            },
+            {
+              "key": "D",
+              "text": "carry"
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -1988,17 +2940,34 @@ window.JINAN_PAPERS.push({
               "lasting adj. 持久的"
             ]
           },
-          "optionsZh": { "A": "接受", "B": "带走；拿", "C": "带来", "D": "搬运；携带" }
+          "optionsZh": {
+            "A": "接受",
+            "B": "带走；拿",
+            "C": "带来",
+            "D": "搬运；携带"
+          }
         },
         {
           "id": "53",
           "num": 53,
           "stem": "请选择填入第 53 空的最佳词汇：",
           "options": [
-            { "key": "A", "text": "myself" },
-            { "key": "B", "text": "you" },
-            { "key": "C", "text": "them" },
-            { "key": "D", "text": "ourselves" }
+            {
+              "key": "A",
+              "text": "myself"
+            },
+            {
+              "key": "B",
+              "text": "you"
+            },
+            {
+              "key": "C",
+              "text": "them"
+            },
+            {
+              "key": "D",
+              "text": "ourselves"
+            }
           ],
           "answer": "D",
           "score": 1,
@@ -2012,17 +2981,34 @@ window.JINAN_PAPERS.push({
               "in other words 换句话说"
             ]
           },
-          "optionsZh": { "A": "我自己", "B": "你；你们", "C": "他们", "D": "我们自己" }
+          "optionsZh": {
+            "A": "我自己",
+            "B": "你；你们",
+            "C": "他们",
+            "D": "我们自己"
+          }
         },
         {
           "id": "54",
           "num": 54,
           "stem": "请选择填入第 54 空的最佳词汇：",
           "options": [
-            { "key": "A", "text": "sayings" },
-            { "key": "B", "text": "ways" },
-            { "key": "C", "text": "notices" },
-            { "key": "D", "text": "menus" }
+            {
+              "key": "A",
+              "text": "sayings"
+            },
+            {
+              "key": "B",
+              "text": "ways"
+            },
+            {
+              "key": "C",
+              "text": "notices"
+            },
+            {
+              "key": "D",
+              "text": "menus"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -2035,17 +3021,34 @@ window.JINAN_PAPERS.push({
               "way to do sth. 做某事的方法"
             ]
           },
-          "optionsZh": { "A": "谚语；名言", "B": "方法；途径", "C": "通知；公告", "D": "菜单" }
+          "optionsZh": {
+            "A": "谚语；名言",
+            "B": "方法；途径",
+            "C": "通知；公告",
+            "D": "菜单"
+          }
         },
         {
           "id": "55",
           "num": 55,
           "stem": "请选择填入第 55 空的最佳词汇：",
           "options": [
-            { "key": "A", "text": "secret" },
-            { "key": "B", "text": "meaning" },
-            { "key": "C", "text": "truth" },
-            { "key": "D", "text": "problem" }
+            {
+              "key": "A",
+              "text": "secret"
+            },
+            {
+              "key": "B",
+              "text": "meaning"
+            },
+            {
+              "key": "C",
+              "text": "truth"
+            },
+            {
+              "key": "D",
+              "text": "problem"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -2058,17 +3061,34 @@ window.JINAN_PAPERS.push({
               "secret n. 秘诀；秘密"
             ]
           },
-          "optionsZh": { "A": "秘诀；秘密", "B": "意义；意思", "C": "真相", "D": "问题" }
+          "optionsZh": {
+            "A": "秘诀；秘密",
+            "B": "意义；意思",
+            "C": "真相",
+            "D": "问题"
+          }
         },
         {
           "id": "56",
           "num": 56,
           "stem": "请选择填入第 56 空的最佳词汇：",
           "options": [
-            { "key": "A", "text": "take" },
-            { "key": "B", "text": "spend" },
-            { "key": "C", "text": "pay" },
-            { "key": "D", "text": "cost" }
+            {
+              "key": "A",
+              "text": "take"
+            },
+            {
+              "key": "B",
+              "text": "spend"
+            },
+            {
+              "key": "C",
+              "text": "pay"
+            },
+            {
+              "key": "D",
+              "text": "cost"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -2082,17 +3102,34 @@ window.JINAN_PAPERS.push({
               "fail to do sth. 未能做某事"
             ]
           },
-          "optionsZh": { "A": "花费（物/It作主语）", "B": "花费（人作主语）", "C": "付款", "D": "值；花费（物作主语）" }
+          "optionsZh": {
+            "A": "花费（物/It作主语）",
+            "B": "花费（人作主语）",
+            "C": "付款",
+            "D": "值；花费（物作主语）"
+          }
         },
         {
           "id": "57",
           "num": 57,
           "stem": "请选择填入第 57 空的最佳词汇：",
           "options": [
-            { "key": "A", "text": "for example" },
-            { "key": "B", "text": "such as" },
-            { "key": "C", "text": "but" },
-            { "key": "D", "text": "and" }
+            {
+              "key": "A",
+              "text": "for example"
+            },
+            {
+              "key": "B",
+              "text": "such as"
+            },
+            {
+              "key": "C",
+              "text": "but"
+            },
+            {
+              "key": "D",
+              "text": "and"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -2106,17 +3143,34 @@ window.JINAN_PAPERS.push({
               "everyday life 日常生活"
             ]
           },
-          "optionsZh": { "A": "例如（常带逗号）", "B": "例如；像……这样", "C": "但是", "D": "和" }
+          "optionsZh": {
+            "A": "例如（常带逗号）",
+            "B": "例如；像……这样",
+            "C": "但是",
+            "D": "和"
+          }
         },
         {
           "id": "58",
           "num": 58,
           "stem": "请选择填入第 58 空的最佳词汇：",
           "options": [
-            { "key": "A", "text": "weak" },
-            { "key": "B", "text": "usual" },
-            { "key": "C", "text": "wild" },
-            { "key": "D", "text": "close" }
+            {
+              "key": "A",
+              "text": "weak"
+            },
+            {
+              "key": "B",
+              "text": "usual"
+            },
+            {
+              "key": "C",
+              "text": "wild"
+            },
+            {
+              "key": "D",
+              "text": "close"
+            }
           ],
           "answer": "D",
           "score": 1,
@@ -2129,17 +3183,34 @@ window.JINAN_PAPERS.push({
               "close friend 亲密的朋友；密友"
             ]
           },
-          "optionsZh": { "A": "虚弱的", "B": "平常的", "C": "野生的", "D": "亲密的" }
+          "optionsZh": {
+            "A": "虚弱的",
+            "B": "平常的",
+            "C": "野生的",
+            "D": "亲密的"
+          }
         },
         {
           "id": "59",
           "num": 59,
           "stem": "请选择填入第 59 空的最佳词汇：",
           "options": [
-            { "key": "A", "text": "active" },
-            { "key": "B", "text": "quiet" },
-            { "key": "C", "text": "strict" },
-            { "key": "D", "text": "shy" }
+            {
+              "key": "A",
+              "text": "active"
+            },
+            {
+              "key": "B",
+              "text": "quiet"
+            },
+            {
+              "key": "C",
+              "text": "strict"
+            },
+            {
+              "key": "D",
+              "text": "shy"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -2153,17 +3224,34 @@ window.JINAN_PAPERS.push({
               "play sports 做运动"
             ]
           },
-          "optionsZh": { "A": "活跃的；积极的", "B": "安静的", "C": "严格的", "D": "害羞的" }
+          "optionsZh": {
+            "A": "活跃的；积极的",
+            "B": "安静的",
+            "C": "严格的",
+            "D": "害羞的"
+          }
         },
         {
           "id": "60",
           "num": 60,
           "stem": "请选择填入第 60 空的最佳词汇：",
           "options": [
-            { "key": "A", "text": "remember" },
-            { "key": "B", "text": "remind" },
-            { "key": "C", "text": "forget" },
-            { "key": "D", "text": "warn" }
+            {
+              "key": "A",
+              "text": "remember"
+            },
+            {
+              "key": "B",
+              "text": "remind"
+            },
+            {
+              "key": "C",
+              "text": "forget"
+            },
+            {
+              "key": "D",
+              "text": "warn"
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -2176,17 +3264,34 @@ window.JINAN_PAPERS.push({
               "forget about 忘掉；忘记"
             ]
           },
-          "optionsZh": { "A": "记得", "B": "提醒", "C": "忘记", "D": "警告" }
+          "optionsZh": {
+            "A": "记得",
+            "B": "提醒",
+            "C": "忘记",
+            "D": "警告"
+          }
         },
         {
           "id": "61",
           "num": 61,
           "stem": "请选择填入第 61 空的最佳词汇：",
           "options": [
-            { "key": "A", "text": "Mostly" },
-            { "key": "B", "text": "Secondly" },
-            { "key": "C", "text": "Finally" },
-            { "key": "D", "text": "Suddenly" }
+            {
+              "key": "A",
+              "text": "Mostly"
+            },
+            {
+              "key": "B",
+              "text": "Secondly"
+            },
+            {
+              "key": "C",
+              "text": "Finally"
+            },
+            {
+              "key": "D",
+              "text": "Suddenly"
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -2199,17 +3304,34 @@ window.JINAN_PAPERS.push({
               "finally adv. 最后；终于"
             ]
           },
-          "optionsZh": { "A": "主要地；大多", "B": "第二；其次", "C": "最后", "D": "突然" }
+          "optionsZh": {
+            "A": "主要地；大多",
+            "B": "第二；其次",
+            "C": "最后",
+            "D": "突然"
+          }
         },
         {
           "id": "62",
           "num": 62,
           "stem": "请选择填入第 62 空的最佳词汇：",
           "options": [
-            { "key": "A", "text": "their" },
-            { "key": "B", "text": "your" },
-            { "key": "C", "text": "my" },
-            { "key": "D", "text": "her" }
+            {
+              "key": "A",
+              "text": "their"
+            },
+            {
+              "key": "B",
+              "text": "your"
+            },
+            {
+              "key": "C",
+              "text": "my"
+            },
+            {
+              "key": "D",
+              "text": "her"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -2222,17 +3344,34 @@ window.JINAN_PAPERS.push({
               "volunteer v. 自愿做；义务奉献"
             ]
           },
-          "optionsZh": { "A": "他们的", "B": "你的；你们的", "C": "我的", "D": "她的" }
+          "optionsZh": {
+            "A": "他们的",
+            "B": "你的；你们的",
+            "C": "我的",
+            "D": "她的"
+          }
         },
         {
           "id": "63",
           "num": 63,
           "stem": "请选择填入第 63 空的最佳词汇：",
           "options": [
-            { "key": "A", "text": "camping" },
-            { "key": "B", "text": "hiking" },
-            { "key": "C", "text": "shopping" },
-            { "key": "D", "text": "swimming" }
+            {
+              "key": "A",
+              "text": "camping"
+            },
+            {
+              "key": "B",
+              "text": "hiking"
+            },
+            {
+              "key": "C",
+              "text": "shopping"
+            },
+            {
+              "key": "D",
+              "text": "swimming"
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -2246,17 +3385,34 @@ window.JINAN_PAPERS.push({
               "neighbor n. 邻居"
             ]
           },
-          "optionsZh": { "A": "露营", "B": "徒步旅行", "C": "购物", "D": "游泳" }
+          "optionsZh": {
+            "A": "露营",
+            "B": "徒步旅行",
+            "C": "购物",
+            "D": "游泳"
+          }
         },
         {
           "id": "64",
           "num": 64,
           "stem": "请选择填入第 64 空的最佳词汇：",
           "options": [
-            { "key": "A", "text": "quickly" },
-            { "key": "B", "text": "hardly" },
-            { "key": "C", "text": "heavily" },
-            { "key": "D", "text": "just" }
+            {
+              "key": "A",
+              "text": "quickly"
+            },
+            {
+              "key": "B",
+              "text": "hardly"
+            },
+            {
+              "key": "C",
+              "text": "heavily"
+            },
+            {
+              "key": "D",
+              "text": "just"
+            }
           ],
           "answer": "D",
           "score": 1,
@@ -2269,17 +3425,34 @@ window.JINAN_PAPERS.push({
               "wash the dishes 洗碗"
             ]
           },
-          "optionsZh": { "A": "迅速地", "B": "几乎不", "C": "沉重地；大量地", "D": "只是；仅仅" }
+          "optionsZh": {
+            "A": "迅速地",
+            "B": "几乎不",
+            "C": "沉重地；大量地",
+            "D": "只是；仅仅"
+          }
         },
         {
           "id": "65",
           "num": 65,
           "stem": "请选择填入第 65 空的最佳词汇：",
           "options": [
-            { "key": "A", "text": "about" },
-            { "key": "B", "text": "around" },
-            { "key": "C", "text": "for" },
-            { "key": "D", "text": "without" }
+            {
+              "key": "A",
+              "text": "about"
+            },
+            {
+              "key": "B",
+              "text": "around"
+            },
+            {
+              "key": "C",
+              "text": "for"
+            },
+            {
+              "key": "D",
+              "text": "without"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -2293,29 +3466,250 @@ window.JINAN_PAPERS.push({
               "around you 在你身边"
             ]
           },
-          "optionsZh": { "A": "关于", "B": "在……周围；在……身边", "C": "为了", "D": "没有" }
+          "optionsZh": {
+            "A": "关于",
+            "B": "在……周围；在……身边",
+            "C": "为了",
+            "D": "没有"
+          }
         }
       ],
       "translation": [
-        { "para": 1, "en": "Happiness is important for everyone.", "zh": "幸福对每个人都很重要。", "words": [ { "w": "happiness", "pos": "n.", "zh": "幸福；快乐" } ] },
-        { "para": 1, "en": "Most people want to be happy, [[51|but]] few know how to find happiness.", "zh": "大多数人都想快乐，但很少有人知道如何寻找幸福。", "words": [] },
-        { "para": 1, "en": "Money and success don't [[52|bring]] lasting happiness.", "zh": "金钱和成功并不能带来持久的幸福。", "words": [ { "w": "lasting", "pos": "adj.", "zh": "持久的" } ] },
-        { "para": 1, "en": "Happiness depends on [[53|ourselves]].", "zh": "幸福取决于我们自己。", "words": [ { "w": "depend on", "pos": "phr.", "zh": "取决于；依靠" } ] },
-        { "para": 1, "en": "In other words, we make our own happiness.", "zh": "换句话说，我们创造自己的幸福。", "words": [ { "w": "in other words", "pos": "phr.", "zh": "换句话说" } ] },
-        { "para": 1, "en": "Here are a few [[54|ways]] to help you be happier.", "zh": "这里有几个能帮助你更快乐的方法。", "words": [] },
-        { "para": 2, "en": "The first [[55|secret]] of happiness is to enjoy the simple things in life.", "zh": "幸福的第一个秘诀是享受生活中简单的事物。", "words": [ { "w": "secret", "pos": "n.", "zh": "秘诀；秘密" } ] },
-        { "para": 2, "en": "We [[56|spend]] so much time thinking about the future that we fail to enjoy the present (现在).", "zh": "我们花太多时间思考未来，以至于没能享受当下。", "words": [ { "w": "fail to do sth.", "pos": "phr.", "zh": "未能做某事" }, { "w": "present", "pos": "n.", "zh": "现在；当下" } ] },
-        { "para": 2, "en": "I think we should enjoy our everyday life, [[57|such as]] reading a good book, listening to your favorite music, or spending time staying with close friends.", "zh": "我认为我们应该享受日常生活，比如读一本好书、听你最爱的音乐，或者花时间和亲密的朋友待在一起。", "words": [ { "w": "such as", "pos": "phr.", "zh": "例如；比如" }, { "w": "close", "pos": "adj.", "zh": "亲密的" } ] },
-        { "para": 2, "en": "People who have several [[58|close]] friends can live happier and healthier lives.", "zh": "拥有几个亲密朋友的人能过上更快乐、更健康的生活。", "words": [ { "w": "several", "pos": "det.", "zh": "几个；数个" } ] },
-        { "para": 3, "en": "The second secret of leading a happy life is to be [[59|active]].", "zh": "过上幸福生活的第二个秘诀是保持活跃。", "words": [ { "w": "lead a happy life", "pos": "phr.", "zh": "过幸福的生活" }, { "w": "active", "pos": "adj.", "zh": "活跃的；积极的" } ] },
-        { "para": 3, "en": "According to studies, many people exercise by dancing, or playing sports.", "zh": "根据研究，许多人通过跳舞或做运动来锻炼身体。", "words": [ { "w": "according to", "pos": "phr.", "zh": "根据" } ] },
-        { "para": 3, "en": "You can [[60|forget]] about your problems, and only think about the activity.", "zh": "你可以忘掉自己的烦恼，只专注于这项活动。", "words": [ { "w": "forget about", "pos": "phr.", "zh": "忘掉" } ] },
-        { "para": 4, "en": "[[61|Finally]], many people find happiness in helping others.", "zh": "最后，许多人在帮助他人中找到了幸福。", "words": [ { "w": "finally", "pos": "adv.", "zh": "最后" } ] },
-        { "para": 4, "en": "According to studies, people feel good when they volunteer [[62|their]] time to do many meaningful things for other people.", "zh": "根据研究，当人们志愿奉献出自己的时间去为他人做许多有意义的事情时，他们会感到很愉快。", "words": [ { "w": "volunteer", "pos": "v.", "zh": "志愿奉献；自愿做" } ] },
-        { "para": 4, "en": "If you want to feel happier, do something nice for someone.", "zh": "如果你想感到更快乐，就为别人做些好事吧。", "words": [] },
-        { "para": 4, "en": "You can help a friend with homework, go [[63|shopping]] to get food for an old neighbor, or [[64|just]] help your mother wash the dishes.", "zh": "你可以帮朋友辅导作业、去购物给年迈的邻居买食物，或者只是帮妈妈洗洗碗。", "words": [ { "w": "neighbor", "pos": "n.", "zh": "邻居" }, { "w": "wash the dishes", "pos": "phr.", "zh": "洗碗" } ] },
-        { "para": 5, "en": "In fact, happiness is often found in small actions and a positive attitude.", "zh": "事实上，幸福常常藏在微小的举动和积极的态度中。", "words": [ { "w": "positive", "pos": "adj.", "zh": "积极的；乐观的" }, { "w": "attitude", "pos": "n.", "zh": "态度" } ] },
-        { "para": 5, "en": "When you learn to enjoy little things, stay active, and care for others, you will see that happiness is not far away—it is already [[65|around]] you.", "zh": "当你学会享受小事、保持活跃并关爱他人时，你就会发现幸福并不遥远——它其实就在你身边。", "words": [ { "w": "care for", "pos": "phr.", "zh": "关爱；照顾" } ] }
+        {
+          "para": 1,
+          "en": "Happiness is important for everyone.",
+          "zh": "幸福对每个人都很重要。",
+          "words": [
+            {
+              "w": "happiness",
+              "pos": "n.",
+              "zh": "幸福；快乐"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Most people want to be happy, [[51|but]] few know how to find happiness.",
+          "zh": "大多数人都想快乐，但很少有人知道如何寻找幸福。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Money and success don't [[52|bring]] lasting happiness.",
+          "zh": "金钱和成功并不能带来持久的幸福。",
+          "words": [
+            {
+              "w": "lasting",
+              "pos": "adj.",
+              "zh": "持久的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Happiness depends on [[53|ourselves]].",
+          "zh": "幸福取决于我们自己。",
+          "words": [
+            {
+              "w": "depend on",
+              "pos": "phr.",
+              "zh": "取决于；依靠"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "In other words, we make our own happiness.",
+          "zh": "换句话说，我们创造自己的幸福。",
+          "words": [
+            {
+              "w": "in other words",
+              "pos": "phr.",
+              "zh": "换句话说"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Here are a few [[54|ways]] to help you be happier.",
+          "zh": "这里有几个能帮助你更快乐的方法。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "The first [[55|secret]] of happiness is to enjoy the simple things in life.",
+          "zh": "幸福的第一个秘诀是享受生活中简单的事物。",
+          "words": [
+            {
+              "w": "secret",
+              "pos": "n.",
+              "zh": "秘诀；秘密"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "We [[56|spend]] so much time thinking about the future that we fail to enjoy the present (现在).",
+          "zh": "我们花太多时间思考未来，以至于没能享受当下。",
+          "words": [
+            {
+              "w": "fail to do sth.",
+              "pos": "phr.",
+              "zh": "未能做某事"
+            },
+            {
+              "w": "present",
+              "pos": "n.",
+              "zh": "现在；当下"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "I think we should enjoy our everyday life, [[57|such as]] reading a good book, listening to your favorite music, or spending time staying with close friends.",
+          "zh": "我认为我们应该享受日常生活，比如读一本好书、听你最爱的音乐，或者花时间和亲密的朋友待在一起。",
+          "words": [
+            {
+              "w": "such as",
+              "pos": "phr.",
+              "zh": "例如；比如"
+            },
+            {
+              "w": "close",
+              "pos": "adj.",
+              "zh": "亲密的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "People who have several [[58|close]] friends can live happier and healthier lives.",
+          "zh": "拥有几个亲密朋友的人能过上更快乐、更健康的生活。",
+          "words": [
+            {
+              "w": "several",
+              "pos": "det.",
+              "zh": "几个；数个"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "The second secret of leading a happy life is to be [[59|active]].",
+          "zh": "过上幸福生活的第二个秘诀是保持活跃。",
+          "words": [
+            {
+              "w": "lead a happy life",
+              "pos": "phr.",
+              "zh": "过幸福的生活"
+            },
+            {
+              "w": "active",
+              "pos": "adj.",
+              "zh": "活跃的；积极的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "According to studies, many people exercise by dancing, or playing sports.",
+          "zh": "根据研究，许多人通过跳舞或做运动来锻炼身体。",
+          "words": [
+            {
+              "w": "according to",
+              "pos": "phr.",
+              "zh": "根据"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "You can [[60|forget]] about your problems, and only think about the activity.",
+          "zh": "你可以忘掉自己的烦恼，只专注于这项活动。",
+          "words": [
+            {
+              "w": "forget about",
+              "pos": "phr.",
+              "zh": "忘掉"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "[[61|Finally]], many people find happiness in helping others.",
+          "zh": "最后，许多人在帮助他人中找到了幸福。",
+          "words": [
+            {
+              "w": "finally",
+              "pos": "adv.",
+              "zh": "最后"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "According to studies, people feel good when they volunteer [[62|their]] time to do many meaningful things for other people.",
+          "zh": "根据研究，当人们志愿奉献出自己的时间去为他人做许多有意义的事情时，他们会感到很愉快。",
+          "words": [
+            {
+              "w": "volunteer",
+              "pos": "v.",
+              "zh": "志愿奉献；自愿做"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "If you want to feel happier, do something nice for someone.",
+          "zh": "如果你想感到更快乐，就为别人做些好事吧。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "You can help a friend with homework, go [[63|shopping]] to get food for an old neighbor, or [[64|just]] help your mother wash the dishes.",
+          "zh": "你可以帮朋友辅导作业、去购物给年迈的邻居买食物，或者只是帮妈妈洗洗碗。",
+          "words": [
+            {
+              "w": "neighbor",
+              "pos": "n.",
+              "zh": "邻居"
+            },
+            {
+              "w": "wash the dishes",
+              "pos": "phr.",
+              "zh": "洗碗"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "In fact, happiness is often found in small actions and a positive attitude.",
+          "zh": "事实上，幸福常常藏在微小的举动和积极的态度中。",
+          "words": [
+            {
+              "w": "positive",
+              "pos": "adj.",
+              "zh": "积极的；乐观的"
+            },
+            {
+              "w": "attitude",
+              "pos": "n.",
+              "zh": "态度"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "When you learn to enjoy little things, stay active, and care for others, you will see that happiness is not far away—it is already [[65|around]] you.",
+          "zh": "当你学会享受小事、保持活跃并关爱他人时，你就会发现幸福并不遥远——它其实就在你身边。",
+          "words": [
+            {
+              "w": "care for",
+              "pos": "phr.",
+              "zh": "关爱；照顾"
+            }
+          ]
+        }
       ]
     },
     {
@@ -2354,7 +3748,9 @@ window.JINAN_PAPERS.push({
           "num": 66,
           "stem": "Last year, Logan ______ (surprise) his computer teacher, Kristi Williams.",
           "answer": "surprised",
-          "accept": ["surprised"],
+          "accept": [
+            "surprised"
+          ],
           "score": 1.5,
           "knowledgePoint": "一般过去时 · 动词过去式（surprise → surprised）",
           "analysis": "句首有明确的一般过去时时间标志词 `Last year`（去年），且本空在主语 Logan 后作谓语动词，表示“让他的计算机老师大吃一惊”，故填过去式 **surprised**。答案：surprised。",
@@ -2372,7 +3768,9 @@ window.JINAN_PAPERS.push({
           "num": 67,
           "stem": "He had fixed three ______ (computer)!",
           "answer": "computers",
-          "accept": ["computers"],
+          "accept": [
+            "computers"
+          ],
           "score": 1.5,
           "knowledgePoint": "名词复数 · 数词 three 修饰可数名词",
           "analysis": "空前基数词 `three`（三）修饰可数名词 computer，须用复数形式 **computers**。答案：computers。",
@@ -2390,7 +3788,9 @@ window.JINAN_PAPERS.push({
           "num": 68,
           "stem": "She said Logan might know ______ (much) about fixing computers than she did.",
           "answer": "more",
-          "accept": ["more"],
+          "accept": [
+            "more"
+          ],
           "score": 1.5,
           "knowledgePoint": "副词比较级 · 不规则变化（much → more）",
           "analysis": "句中出现比较级标志词 `than`（比），表示“洛根在修电脑方面懂得可能比她还多”，故将 much 变为比较级 **more**。答案：more。",
@@ -2408,7 +3808,9 @@ window.JINAN_PAPERS.push({
           "num": 69,
           "stem": "Logan keeps ______ (fix) broken computers.",
           "answer": "fixing",
-          "accept": ["fixing"],
+          "accept": [
+            "fixing"
+          ],
           "score": 1.5,
           "knowledgePoint": "动词固定搭配 · keep doing sth.（坚持做某事）",
           "analysis": "固定搭配 `keep doing sth.` 意为“继续/坚持做某事”，空前谓语为 keeps，故括号动词 fix 变为动名词 **fixing**。答案：fixing。",
@@ -2427,7 +3829,9 @@ window.JINAN_PAPERS.push({
           "num": 70,
           "stem": "He gives some of the computers to people who need ______ (they).",
           "answer": "them",
-          "accept": ["them"],
+          "accept": [
+            "them"
+          ],
           "score": 1.5,
           "knowledgePoint": "人称代词 · 动词后作宾语用宾格（they → them）",
           "analysis": "本空紧跟在及物动词 `need`（需要）之后作宾语，指代前文提到的 `some of the computers`，须用 they 的宾格形式 **them**。答案：them。",
@@ -2445,7 +3849,9 @@ window.JINAN_PAPERS.push({
           "num": 71,
           "stem": "He ______ (give) away more than thirty computers so far.",
           "answer": "has given",
-          "accept": ["has given"],
+          "accept": [
+            "has given"
+          ],
           "score": 1.5,
           "knowledgePoint": "现在完成时 · 时间标志词 so far（has + 过去分词）",
           "analysis": "句末有现在完成时经典时间标志词 `so far`（到目前为止），主语 `He` 为第三人称单数，且 give 的过去分词为不规则形式 `given`，故填 **has given**。答案：has given。",
@@ -2464,7 +3870,9 @@ window.JINAN_PAPERS.push({
           "num": 72,
           "stem": "E-waste comes ______ old computers and other devices (设备).",
           "answer": "from",
-          "accept": ["from"],
+          "accept": [
+            "from"
+          ],
           "score": 1.5,
           "knowledgePoint": "固定介词搭配 · come from（来自；源于）",
           "analysis": "句意为“电子垃圾来自旧电脑和其他设备”。固定短语 `come from` 意为“来自；来源于”，无提示词空填介词 **from**。答案：from。",
@@ -2483,7 +3891,10 @@ window.JINAN_PAPERS.push({
           "num": 73,
           "stem": "Next year, Logan will go to college and he ______ (study) computer science there.",
           "answer": "will study",
-          "accept": ["will study", "is going to study"],
+          "accept": [
+            "will study",
+            "is going to study"
+          ],
           "score": 1.5,
           "knowledgePoint": "一般将来时 · 时间标志词 Next year（will study / is going to study）",
           "analysis": "句首时间状语为 `Next year`（明年），前半句用了 `will go to college`，and 连接并列分句叙述明年的求学计划，须用一般将来时 **will study**（或 **is going to study**）。答案：will study / is going to study。",
@@ -2502,7 +3913,9 @@ window.JINAN_PAPERS.push({
           "num": 74,
           "stem": "Williams is happy ______ (see) what Logan does.",
           "answer": "to see",
-          "accept": ["to see"],
+          "accept": [
+            "to see"
+          ],
           "score": 1.5,
           "knowledgePoint": "动词不定式 · be happy to do sth.（很高兴做某事）",
           "analysis": "固定结构 `be happy to do sth.` 意为“做某事很开心/高兴”，表示威廉姆斯老师很高兴看到洛根的善举，填不定式 **to see**。答案：to see。",
@@ -2520,7 +3933,9 @@ window.JINAN_PAPERS.push({
           "num": 75,
           "stem": "She hopes he will open ______ computer repair shop someday.",
           "answer": "a",
-          "accept": ["a"],
+          "accept": [
+            "a"
+          ],
           "score": 1.5,
           "knowledgePoint": "不定冠词 · 泛指单数可数名词（a computer repair shop）",
           "analysis": "shop 为可数名词单数，此处泛指“一家电脑维修店”，且紧跟冠词后的单词 `computer` 以辅音音素 /k/ 开头，故填不定冠词 **a**。答案：a。",
@@ -2536,29 +3951,254 @@ window.JINAN_PAPERS.push({
         }
       ],
       "translation": [
-        { "para": 1, "en": "Logan Ober is a 17-year-old high school student.", "zh": "洛根·奥伯是一名17岁的高中生。", "words": [] },
-        { "para": 1, "en": "He lives in California.", "zh": "他住在加利福尼亚州。", "words": [] },
-        { "para": 2, "en": "Last year, Logan [[66|surprised]] his computer teacher, Kristi Williams.", "zh": "去年，洛根让他的计算机老师克里斯蒂·威廉姆斯大吃一惊。", "words": [ { "w": "surprise", "pos": "v.", "zh": "使惊奇" } ] },
-        { "para": 2, "en": "Logan asked his teacher if he could try fixing some broken computers.", "zh": "洛根问老师自己能不能试着修理一些坏掉的电脑。", "words": [ { "w": "fix", "pos": "v.", "zh": "修理" }, { "w": "broken", "pos": "adj.", "zh": "坏掉的；破损的" } ] },
-        { "para": 2, "en": "She said yes.", "zh": "老师同意了。", "words": [] },
-        { "para": 2, "en": "But she did not think he would be able to do it.", "zh": "但她并不认为他能做到。", "words": [ { "w": "be able to", "pos": "phr.", "zh": "能够" } ] },
-        { "para": 2, "en": "She was wrong.", "zh": "她想错了。", "words": [] },
-        { "para": 2, "en": "Logan returned several days later.", "zh": "几天后洛根回来了。", "words": [ { "w": "return", "pos": "v.", "zh": "返回；回来" } ] },
-        { "para": 2, "en": "He had fixed three [[67|computers]]!", "zh": "他竟然修好了三台电脑！", "words": [] },
-        { "para": 2, "en": "\"It's amazing!\" Williams said.", "zh": "“太令人惊讶了！”威廉姆斯说。", "words": [ { "w": "amazing", "pos": "adj.", "zh": "令人惊讶的" } ] },
-        { "para": 2, "en": "She said Logan might know [[68|more]] about fixing computers than she did.", "zh": "她说洛根在修电脑方面懂得可能比她还多。", "words": [] },
-        { "para": 3, "en": "Logan keeps [[69|fixing]] broken computers.", "zh": "洛根一直坚持修理坏掉的电脑。", "words": [ { "w": "keep doing sth.", "pos": "phr.", "zh": "坚持做某事" } ] },
-        { "para": 3, "en": "After he fixes a computer, he gives it away.", "zh": "每修好一台电脑，他就把它捐赠出去。", "words": [ { "w": "give away", "pos": "phr.", "zh": "捐赠；赠送" } ] },
-        { "para": 3, "en": "He gives some of the computers to people who need [[70|them]].", "zh": "他把其中一些电脑送给需要它们的人。", "words": [] },
-        { "para": 3, "en": "He gives some of them to non-profit groups.", "zh": "他把另一些电脑捐给了非营利组织。", "words": [ { "w": "non-profit", "pos": "adj.", "zh": "非营利的" } ] },
-        { "para": 3, "en": "He [[71|has given]] away more than thirty computers so far.", "zh": "到目前为止，他已经捐赠了三十多台电脑。", "words": [ { "w": "so far", "pos": "phr.", "zh": "到目前为止" } ] },
-        { "para": 3, "en": "Logan says fixing computers stops e-waste.", "zh": "洛根说修理电脑能减少电子垃圾。", "words": [ { "w": "e-waste", "pos": "n.", "zh": "电子垃圾" } ] },
-        { "para": 3, "en": "E-waste comes [[72|from]] old computers and other devices (设备).", "zh": "电子垃圾来自旧电脑和其他设备。", "words": [ { "w": "come from", "pos": "phr.", "zh": "来自" }, { "w": "device", "pos": "n.", "zh": "设备" } ] },
-        { "para": 3, "en": "These devices must be thrown away correctly.", "zh": "这些设备必须被正确地丢弃处理。", "words": [ { "w": "throw away", "pos": "phr.", "zh": "扔掉；丢弃" }, { "w": "correctly", "pos": "adv.", "zh": "正确地" } ] },
-        { "para": 3, "en": "If they aren't, they could hurt the environment.", "zh": "如果不这样做，它们可能会危害环境。", "words": [ { "w": "environment", "pos": "n.", "zh": "环境" } ] },
-        { "para": 4, "en": "Next year, Logan will go to college and he [[73|will study]] computer science there.", "zh": "明年，洛根将去上大学，并在那里学习计算机科学。", "words": [ { "w": "college", "pos": "n.", "zh": "大学；学院" } ] },
-        { "para": 4, "en": "Williams is happy [[74|to see]] what Logan does.", "zh": "威廉姆斯很高兴看到洛根所做的事情。", "words": [] },
-        { "para": 4, "en": "She hopes he will open [[75|a]] computer repair shop someday.", "zh": "她希望他有朝一日能开一家电脑维修店。", "words": [ { "w": "repair", "pos": "v./n.", "zh": "修理；维修" }, { "w": "someday", "pos": "adv.", "zh": "有朝一日" } ] }
+        {
+          "para": 1,
+          "en": "Logan Ober is a 17-year-old high school student.",
+          "zh": "洛根·奥伯是一名17岁的高中生。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "He lives in California.",
+          "zh": "他住在加利福尼亚州。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Last year, Logan [[66|surprised]] his computer teacher, Kristi Williams.",
+          "zh": "去年，洛根让他的计算机老师克里斯蒂·威廉姆斯大吃一惊。",
+          "words": [
+            {
+              "w": "surprise",
+              "pos": "v.",
+              "zh": "使惊奇"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Logan asked his teacher if he could try fixing some broken computers.",
+          "zh": "洛根问老师自己能不能试着修理一些坏掉的电脑。",
+          "words": [
+            {
+              "w": "fix",
+              "pos": "v.",
+              "zh": "修理"
+            },
+            {
+              "w": "broken",
+              "pos": "adj.",
+              "zh": "坏掉的；破损的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "She said yes.",
+          "zh": "老师同意了。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "But she did not think he would be able to do it.",
+          "zh": "但她并不认为他能做到。",
+          "words": [
+            {
+              "w": "be able to",
+              "pos": "phr.",
+              "zh": "能够"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "She was wrong.",
+          "zh": "她想错了。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Logan returned several days later.",
+          "zh": "几天后洛根回来了。",
+          "words": [
+            {
+              "w": "return",
+              "pos": "v.",
+              "zh": "返回；回来"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He had fixed three [[67|computers]]!",
+          "zh": "他竟然修好了三台电脑！",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "\"It's amazing!\" Williams said.",
+          "zh": "“太令人惊讶了！”威廉姆斯说。",
+          "words": [
+            {
+              "w": "amazing",
+              "pos": "adj.",
+              "zh": "令人惊讶的"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "She said Logan might know [[68|more]] about fixing computers than she did.",
+          "zh": "她说洛根在修电脑方面懂得可能比她还多。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Logan keeps [[69|fixing]] broken computers.",
+          "zh": "洛根一直坚持修理坏掉的电脑。",
+          "words": [
+            {
+              "w": "keep doing sth.",
+              "pos": "phr.",
+              "zh": "坚持做某事"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "After he fixes a computer, he gives it away.",
+          "zh": "每修好一台电脑，他就把它捐赠出去。",
+          "words": [
+            {
+              "w": "give away",
+              "pos": "phr.",
+              "zh": "捐赠；赠送"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "He gives some of the computers to people who need [[70|them]].",
+          "zh": "他把其中一些电脑送给需要它们的人。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "He gives some of them to non-profit groups.",
+          "zh": "他把另一些电脑捐给了非营利组织。",
+          "words": [
+            {
+              "w": "non-profit",
+              "pos": "adj.",
+              "zh": "非营利的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "He [[71|has given]] away more than thirty computers so far.",
+          "zh": "到目前为止，他已经捐赠了三十多台电脑。",
+          "words": [
+            {
+              "w": "so far",
+              "pos": "phr.",
+              "zh": "到目前为止"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Logan says fixing computers stops e-waste.",
+          "zh": "洛根说修理电脑能减少电子垃圾。",
+          "words": [
+            {
+              "w": "e-waste",
+              "pos": "n.",
+              "zh": "电子垃圾"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "E-waste comes [[72|from]] old computers and other devices (设备).",
+          "zh": "电子垃圾来自旧电脑和其他设备。",
+          "words": [
+            {
+              "w": "come from",
+              "pos": "phr.",
+              "zh": "来自"
+            },
+            {
+              "w": "device",
+              "pos": "n.",
+              "zh": "设备"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "These devices must be thrown away correctly.",
+          "zh": "这些设备必须被正确地丢弃处理。",
+          "words": [
+            {
+              "w": "throw away",
+              "pos": "phr.",
+              "zh": "扔掉；丢弃"
+            },
+            {
+              "w": "correctly",
+              "pos": "adv.",
+              "zh": "正确地"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "If they aren't, they could hurt the environment.",
+          "zh": "如果不这样做，它们可能会危害环境。",
+          "words": [
+            {
+              "w": "environment",
+              "pos": "n.",
+              "zh": "环境"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Next year, Logan will go to college and he [[73|will study]] computer science there.",
+          "zh": "明年，洛根将去上大学，并在那里学习计算机科学。",
+          "words": [
+            {
+              "w": "college",
+              "pos": "n.",
+              "zh": "大学；学院"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Williams is happy [[74|to see]] what Logan does.",
+          "zh": "威廉姆斯很高兴看到洛根所做的事情。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "She hopes he will open [[75|a]] computer repair shop someday.",
+          "zh": "她希望他有朝一日能开一家电脑维修店。",
+          "words": [
+            {
+              "w": "repair",
+              "pos": "v./n.",
+              "zh": "修理；维修"
+            },
+            {
+              "w": "someday",
+              "pos": "adv.",
+              "zh": "有朝一日"
+            }
+          ]
+        }
       ]
     },
     {
@@ -2998,8 +4638,16 @@ window.JINAN_PAPERS.push({
           "en": "How to Deal with the Stress in Our Life",
           "zh": "如何应对生活中的压力",
           "words": [
-            { "w": "deal with", "pos": "phr.", "zh": "应对；处理" },
-            { "w": "stress", "pos": "n.", "zh": "压力" }
+            {
+              "w": "deal with",
+              "pos": "phr.",
+              "zh": "应对；处理"
+            },
+            {
+              "w": "stress",
+              "pos": "n.",
+              "zh": "压力"
+            }
           ]
         },
         {
@@ -3007,9 +4655,21 @@ window.JINAN_PAPERS.push({
           "en": "Nowadays, most teenagers face a lot of stress in daily life.",
           "zh": "如今，大多数青少年在日常生活中都面临着很大压力。",
           "words": [
-            { "w": "nowadays", "pos": "adv.", "zh": "如今；现今" },
-            { "w": "teenager", "pos": "n.", "zh": "青少年" },
-            { "w": "face", "pos": "v.", "zh": "面对；面临" }
+            {
+              "w": "nowadays",
+              "pos": "adv.",
+              "zh": "如今；现今"
+            },
+            {
+              "w": "teenager",
+              "pos": "n.",
+              "zh": "青少年"
+            },
+            {
+              "w": "face",
+              "pos": "v.",
+              "zh": "面对；面临"
+            }
           ]
         },
         {
@@ -3017,9 +4677,21 @@ window.JINAN_PAPERS.push({
           "en": "Some have too much homework and worry about exams, while others have trouble getting on with parents or friends.",
           "zh": "有些人作业太多并且担心考试，而另一些人在与父母或朋友相处方面存在困难。",
           "words": [
-            { "w": "worry about", "pos": "phr.", "zh": "担心" },
-            { "w": "have trouble doing sth.", "pos": "phr.", "zh": "做某事有困难" },
-            { "w": "get on with", "pos": "phr.", "zh": "与……和睦相处" }
+            {
+              "w": "worry about",
+              "pos": "phr.",
+              "zh": "担心"
+            },
+            {
+              "w": "have trouble doing sth.",
+              "pos": "phr.",
+              "zh": "做某事有困难"
+            },
+            {
+              "w": "get on with",
+              "pos": "phr.",
+              "zh": "与……和睦相处"
+            }
           ]
         },
         {
@@ -3027,9 +4699,21 @@ window.JINAN_PAPERS.push({
           "en": "In my opinion, it is normal to have these problems as we grow up.",
           "zh": "在我看来，在我们成长的过程中遇到这些问题是正常的。",
           "words": [
-            { "w": "in my opinion", "pos": "phr.", "zh": "在我看来" },
-            { "w": "normal", "pos": "adj.", "zh": "正常的" },
-            { "w": "grow up", "pos": "phr.", "zh": "成长；长大" }
+            {
+              "w": "in my opinion",
+              "pos": "phr.",
+              "zh": "在我看来"
+            },
+            {
+              "w": "normal",
+              "pos": "adj.",
+              "zh": "正常的"
+            },
+            {
+              "w": "grow up",
+              "pos": "phr.",
+              "zh": "成长；长大"
+            }
           ]
         },
         {
@@ -3037,10 +4721,26 @@ window.JINAN_PAPERS.push({
           "en": "A little stress can even push us to work harder, so we should face it bravely instead of running away.",
           "zh": "一点点压力甚至能推动我们更加努力，所以我们应该勇敢地面对它，而不是逃避。",
           "words": [
-            { "w": "push", "pos": "v.", "zh": "推动；督促" },
-            { "w": "bravely", "pos": "adv.", "zh": "勇敢地" },
-            { "w": "instead of", "pos": "phr.", "zh": "而不是；代替" },
-            { "w": "run away", "pos": "phr.", "zh": "逃避；逃跑" }
+            {
+              "w": "push",
+              "pos": "v.",
+              "zh": "推动；督促"
+            },
+            {
+              "w": "bravely",
+              "pos": "adv.",
+              "zh": "勇敢地"
+            },
+            {
+              "w": "instead of",
+              "pos": "phr.",
+              "zh": "而不是；代替"
+            },
+            {
+              "w": "run away",
+              "pos": "phr.",
+              "zh": "逃避；逃跑"
+            }
           ]
         },
         {
@@ -3048,7 +4748,11 @@ window.JINAN_PAPERS.push({
           "en": "Here are some good ways to solve them.",
           "zh": "下面是一些解决这些问题的好方法。",
           "words": [
-            { "w": "solve", "pos": "v.", "zh": "解决" }
+            {
+              "w": "solve",
+              "pos": "v.",
+              "zh": "解决"
+            }
           ]
         },
         {
@@ -3056,8 +4760,16 @@ window.JINAN_PAPERS.push({
           "en": "First, we can talk with our parents or teachers and share our feelings.",
           "zh": "首先，我们可以和父母或老师交谈，分享我们的感受。",
           "words": [
-            { "w": "share", "pos": "v.", "zh": "分享" },
-            { "w": "feeling", "pos": "n.", "zh": "感受；情绪" }
+            {
+              "w": "share",
+              "pos": "v.",
+              "zh": "分享"
+            },
+            {
+              "w": "feeling",
+              "pos": "n.",
+              "zh": "感受；情绪"
+            }
           ]
         },
         {
@@ -3065,7 +4777,11 @@ window.JINAN_PAPERS.push({
           "en": "Second, doing sports or listening to music helps us relax.",
           "zh": "其次，做运动或听音乐有助于我们放松。",
           "words": [
-            { "w": "relax", "pos": "v.", "zh": "放松" }
+            {
+              "w": "relax",
+              "pos": "v.",
+              "zh": "放松"
+            }
           ]
         },
         {
@@ -3073,8 +4789,16 @@ window.JINAN_PAPERS.push({
           "en": "Finally, making a clear study plan saves time and keeps us calm.",
           "zh": "最后，制订清晰的学习计划能节省时间，让我们保持冷静。",
           "words": [
-            { "w": "study plan", "pos": "phr.", "zh": "学习计划" },
-            { "w": "calm", "pos": "adj.", "zh": "冷静的；镇静的" }
+            {
+              "w": "study plan",
+              "pos": "phr.",
+              "zh": "学习计划"
+            },
+            {
+              "w": "calm",
+              "pos": "adj.",
+              "zh": "冷静的；镇静的"
+            }
           ]
         }
       ],
@@ -3085,7 +4809,10 @@ window.JINAN_PAPERS.push({
           "person": "写普遍现象用第三人称（most teenagers, some, others）；写自己看法用 In my opinion；写我们怎么做用第一人称复数（we, our）",
           "tense": "全文用一般现在时，因为写的是青少年现在的普遍问题、看法和日常减压办法；提建议用 can, should",
           "wordLimit": "100 词左右，按 90–110 词把握（不含题目已给标题）",
-          "limit": [90, 110],
+          "limit": [
+            90,
+            110
+          ],
           "given": [
             "How to Deal with the Stress in Our Life"
           ],

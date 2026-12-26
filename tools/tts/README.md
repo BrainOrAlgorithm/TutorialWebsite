@@ -212,8 +212,10 @@ tools/tts/.venv/bin/python tools/tts/check_readings.py ids.txt
 2. **词典**：每个词的音标和 CMU 发音词典比较，列出对不上的（弱读、变体、中文人名对不上是正常的，其余的写进 `readings.py`）；
 3. **多音词**：同一个词出现两种读音时，把每一处的上下文列出来（read、live、use、record、close 等），逐条核对。
 
-规则改了以后，**所有**音频（包括自检）都可能受影响：改完必须重新生成 `selftest/expected.json`，
-并在提交说明里写清楚。
+规则改了以后，必须证明**已经录好的一段都不变**：改之前、改之后各跑一次 `check_readings.py <旧试卷清单> <输出目录>`，
+用 `python3 tools/tts/compare_readings.py <旧目录> <新目录>` 比较，“朗读文本”和“音标”两行都是 0 才可以提交
+（2026-12-26 加新规则时就是这样做的：39,313 条全部不变）。有变化的，要么把规则写窄（只对新句子生效，写进 `CONTEXT`），
+要么把变了的那几段一起重录。自检内容受影响时，还要重新生成 `selftest/expected.json`，并在提交说明里写清楚。
 
 ## 6. 为什么能做到逐字节相同（原理和实验）
 
@@ -352,6 +354,11 @@ window.QC_AUDIO = {"x":"opus","w":"单词键1 单词键2 …","s":{"试卷id":"�
 - `No. 3` → number three；`Shenzhou XXI`、`Chart I` 的罗马数字读成数字；`109/244/153`、区号 `0531` 逐位读；`-20` → minus 20。
 - `JOIN US` 之类大写的 US 是 “us”，不读字母；`Sir/Madam` → Sir or Madam。
 - 个别没法用通用规则读好的整句，写在 `SPECIAL_S` 表里（例如 BMI 公式）。
+- **2026-12-26 新增的写法**（函数 `spell_out`，在其他规则之前执行）：`https://` 不读；不带 www 的网址（`maps.com`、`wya.net/apsummercamp`）也按口语读，斜杠读 slash；
+  地址里连写的词按 `GLUED` 表分开（`teenwritingcompetition` → teen writing competition）；`WeChat: IW886…` 先读字母再逐位读数字；
+  `(480) 892-5874`、`1800 6221 4422`、`010-683×××74` 逐位读；`Mon.—Sat.`、`Monday-Friday`、`July 11-July 14`、`1st Apr. - 31st Oct.` 中间读 to；
+  `1.1m—1.4m` → 1.1 to 1.4 meters；`240 km/h` → kilometers per hour；`17:00 p.m.` → five p.m.；`4*100` → 4 by 100；`S(38/40)` → S, 38 or 40；
+  `Shenzhou-V`、`Chang'e-III` → Shenzhou five、Chang'e three；`(287-212 BC)` → two eighty-seven to two twelve BC。
 
 **单词/短语**（`speech_text_word`）
 
@@ -435,6 +442,9 @@ window.QC_AUDIO = {"x":"opus","w":"单词键1 单词键2 …","s":{"试卷id":"�
 | `pinyin.py` | 中文拼音 → 英语式读音 |
 | `readings.py` | 读音修正表：词典注错的词、多音词、逐句指定的读法 |
 | `check_readings.py` | 列出全部改写、和词典对不上的音标、多音词的上下文，供人工核对 |
+| `compare_readings.py` | 改规则前后各跑一次 `check_readings.py`，用它证明已经录好的内容一段都没变 |
+| `batch.js` | 找出还没有录音的句子、单词、短语，分成小份，推到 `claude/audio-run` 分支，GitHub 自动开录（第 8 节） |
+| `collect.js` | 看录音进度；录完以后把过关的音频收进 `audio/`，更新清单和版本号（第 10 节） |
 | `build_manifest.py` | 重建 `audio/manifest.js` |
 | `run_all.sh` | 批量“生成 → 校对” |
 | `selftest.py`、`selftest/paper.js`、`selftest/expected.json` | 逐字节自检 |

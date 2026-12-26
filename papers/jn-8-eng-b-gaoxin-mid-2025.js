@@ -307,7 +307,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Time: July 11-July 14 Tel: 84639818  Adult: $110 Child: $55",
+          "en": "Time: July 11-July 14 Tel: 84639818 · Adult: $110 Child: $55",
           "zh": "时间：7 月 11 日—7 月 14 日  电话：84639818  成人：110 美元  儿童：55 美元",
           "words": [
             {
@@ -397,7 +397,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Time: July 20-July 22 Tel: 83986432  Adult: $50 Child: $25",
+          "en": "Time: July 20-July 22 Tel: 83986432 · Adult: $50 Child: $25",
           "zh": "时间：7 月 20 日—7 月 22 日  电话：83986432  成人：50 美元  儿童：25 美元",
           "words": []
         },
@@ -475,7 +475,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Time: July 13-July 17 Tel: 83549679  Adult: $80 Child: $40",
+          "en": "Time: July 13-July 17 Tel: 83549679 · Adult: $80 Child: $40",
           "zh": "时间：7 月 13 日—7 月 17 日  电话：83549679  成人：80 美元  儿童：40 美元",
           "words": []
         }
@@ -860,8 +860,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"That's not good, young man. I'm sorry to say that I have only one,\" he said.",
-          "zh": "“那可不太好啊，小伙子。很抱歉，我只有一把伞，”他说。",
+          "en": "\"That's not good, young man.",
+          "zh": "“那可不太好啊，小伙子。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I'm sorry to say that I have only <u>one</u>,\" he said.",
+          "zh": "很抱歉，我只有一把伞，”他说。",
           "words": []
         },
         {
@@ -884,8 +890,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Then the man went on saying, \"But I will finish my work in 10 minutes. If you don't mind, I can drive you home.\"",
-          "zh": "接着那位男士继续说道：“不过我 10 分钟后就忙完工作了。如果你不介意的话，我可以开车送你回家。”",
+          "en": "Then the man went on saying, \"But I will finish my work in 10 minutes.",
+          "zh": "接着那位男士继续说道：“不过我 10 分钟后就忙完工作了。",
           "words": [
             {
               "w": "go on doing",
@@ -898,6 +904,12 @@ window.JINAN_PAPERS.push({
               "zh": "介意"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "If you don't mind, I can drive you home.\"",
+          "zh": "如果你不介意的话，我可以开车送你回家。”",
+          "words": []
         },
         {
           "para": 3,
@@ -1193,14 +1205,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "\"Volunteering makes you look at the world differently. You see how little things can change a person's life for the better, which makes everyone a better person.\" Mason, a volunteer said.",
-          "zh": "“志愿服务会让你以不同的方式看待世界。你会看到微小的善举如何让一个人的生活变得更美好，这也让每个人都成为更好的人。”志愿者梅森说道。",
+          "en": "\"Volunteering makes you look at the world differently.",
+          "zh": "“志愿服务会让你以不同的方式看待世界。",
           "words": [
             {
               "w": "differently",
               "pos": "adv.",
               "zh": "不同地"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "You see how little things can change a person's life for the better, which makes everyone a better person.\" Mason, a volunteer said.",
+          "zh": "你会看到微小的善举如何让一个人的生活变得更美好，这也让每个人都成为更好的人。”志愿者梅森说道。",
+          "words": [
             {
               "w": "for the better",
               "pos": "phr.",
@@ -1374,7 +1393,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "◇ Work with a veteran volunteer.",
+          "en": "◇ Work with a <u>veteran</u> volunteer.",
           "zh": "◇ 与经验丰富的资深志愿者一起工作。",
           "words": [
             {
@@ -1932,7 +1951,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The astronomers think it has water and rock and the temperature is between -31 ℃ and -12 ℃.",
+          "en": "The astronomers think <u>it</u> has water and rock and the temperature is between -31 ℃ and -12 ℃.",
           "zh": "天文学家认为它上面有水和岩石，温度在零下 31 摄氏度到零下 12 摄氏度之间。",
           "words": [
             {
@@ -3525,8 +3544,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Then he replied, \"Either you buy sunglasses or you [[61|take]] back the money. I don't need your pity.\"",
-          "zh": "随后他回答道：“要么你买太阳镜，要么你把钱拿回去。我不需要你的同情。”",
+          "en": "Then he replied, \"Either you buy sunglasses or you [[61|take]] back the money.",
+          "zh": "随后他回答道：“要么你买太阳镜，要么你把钱拿回去。",
           "words": [
             {
               "w": "either ... or ...",
@@ -3537,7 +3556,14 @@ window.JINAN_PAPERS.push({
               "w": "take back",
               "pos": "phr.",
               "zh": "拿回"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I don't need your pity.\"",
+          "zh": "我不需要你的同情。”",
+          "words": [
             {
               "w": "pity",
               "pos": "n.",

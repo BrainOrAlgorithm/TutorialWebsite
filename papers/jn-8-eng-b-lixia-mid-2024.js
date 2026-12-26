@@ -1089,14 +1089,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "A woman bought a parrot from a pet store. However, the woman decided to return it to the shop the next day.",
-          "zh": "一位女士在宠物店买了一只鹦鹉。然而第二天，她决定把它退回店里。",
+          "en": "A woman bought a parrot from a pet store.",
+          "zh": "一位女士在宠物店买了一只鹦鹉。",
           "words": [
             {
               "w": "parrot",
               "pos": "n.",
               "zh": "鹦鹉"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "However, the woman decided to return it to the shop the next day.",
+          "zh": "然而第二天，她决定把它退回店里。",
+          "words": [
             {
               "w": "return",
               "pos": "v.",
@@ -1106,8 +1113,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "\"This parrot doesn't talk,\" she told the pet shop owner. \"Does he have a mirror in his cage?\" the owner asked. \"Parrots love mirrors.\"",
-          "zh": "“这只鹦鹉不说话，”她告诉宠物店老板。“它的笼子里有镜子吗？”老板问，“鹦鹉喜欢镜子。”",
+          "en": "\"This parrot doesn't talk,\" she told the pet shop owner.",
+          "zh": "“这只鹦鹉不说话，”她告诉宠物店老板。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "\"Does he have a mirror in his cage?\" the owner asked. \"Parrots love mirrors.\"",
+          "zh": "“它的笼子里有镜子吗？”老板问，“鹦鹉喜欢镜子。”",
           "words": [
             {
               "w": "mirror",
@@ -1123,14 +1136,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The woman bought a mirror and left. The next day she came back, saying that the bird still wasn't talking.",
-          "zh": "女士买了一面镜子离开了。第二天她又回来，说这只鸟还是不说话。",
+          "en": "The woman bought a mirror and left.",
+          "zh": "女士买了一面镜子离开了。",
           "words": []
         },
         {
           "para": 2,
-          "en": "\"How about a ladder (梯子)? Parrots love ladders,\" the owner said. The woman bought a ladder and left. But the next day, she was back again.",
-          "zh": "“来个梯子怎么样？鹦鹉喜欢梯子，”老板说。女士买了一个梯子离开了。可第二天，她又回来了。",
+          "en": "The next day she came back, saying that the bird still wasn't talking.",
+          "zh": "第二天她又回来，说这只鸟还是不说话。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "\"How about a ladder (梯子)?",
+          "zh": "“来个梯子怎么样？",
           "words": [
             {
               "w": "ladder",
@@ -1140,9 +1159,27 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "Parrots love ladders,\" the owner said.",
+          "zh": "鹦鹉喜欢梯子，”老板说。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "The woman bought a ladder and left.",
+          "zh": "女士买了一个梯子离开了。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "But the next day, she was back again.",
+          "zh": "可第二天，她又回来了。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "\"Does your parrot have a swing? No? Well, once he starts swinging, he'll talk a lot,\" the owner said. The woman then bought a swing and left.",
-          "zh": "“你的鹦鹉有秋千吗？没有？嗯，它一旦开始荡秋千，就会说很多话，”老板说。于是女士买了一个秋千离开了。",
+          "en": "\"Does your parrot have a swing?",
+          "zh": "“你的鹦鹉有秋千吗？",
           "words": [
             {
               "w": "swing",
@@ -1153,14 +1190,38 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "When she walked into the store the next day, she began to cry. \"The parrot died,\" she said.",
-          "zh": "第二天她走进店里时，哭了起来。“鹦鹉死了，”她说。",
+          "en": "No?",
+          "zh": "没有？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Well, once he starts swinging, he'll talk a lot,\" the owner said.",
+          "zh": "嗯，它一旦开始荡秋千，就会说很多话，”老板说。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "The woman then bought a swing and left.",
+          "zh": "于是女士买了一个秋千离开了。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "When she walked into the store the next day, she began to cry.",
+          "zh": "第二天她走进店里时，哭了起来。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "\"The parrot died,\" she said.",
+          "zh": "“鹦鹉死了，”她说。",
           "words": []
         },
         {
           "para": 4,
-          "en": "The pet store owner was really surprised. \"I'm sorry. Tell me, did he ever say anything?\" he asked.",
-          "zh": "宠物店老板非常惊讶。“我很遗憾。告诉我，它曾经说过什么话吗？”他问道。",
+          "en": "The pet store owner was really surprised.",
+          "zh": "宠物店老板非常惊讶。",
           "words": [
             {
               "w": "surprised",
@@ -1168,6 +1229,18 @@ window.JINAN_PAPERS.push({
               "zh": "惊讶的"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "\"I'm sorry.",
+          "zh": "“我很遗憾。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Tell me, did he ever say anything?\" he asked.",
+          "zh": "告诉我，它曾经说过什么话吗？”他问道。",
+          "words": []
         },
         {
           "para": 5,
@@ -1437,14 +1510,27 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "When Li Fang bought an air ticket online last month, she got a discount voucher (折扣券) of the pizza house at the airport. Now she is waiting for her plane to Sydney at the airport. Here are her boarding pass and discount voucher.",
-          "zh": "上个月李芳在网上买机票时，获得了机场一家披萨店的折扣券。现在她正在机场等候飞往悉尼的飞机。以下是她的登机牌和折扣券。",
+          "en": "When Li Fang bought an air ticket online last month, she got a discount voucher (折扣券) of the pizza house at the airport.",
+          "zh": "上个月李芳在网上买机票时，获得了机场一家披萨店的折扣券。",
           "words": [
             {
               "w": "discount voucher",
               "pos": "phr.",
               "zh": "折扣券"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Now she is waiting for her plane to Sydney at the airport.",
+          "zh": "现在她正在机场等候飞往悉尼的飞机。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Here are her boarding pass and discount voucher.",
+          "zh": "以下是她的登机牌和折扣券。",
+          "words": [
             {
               "w": "boarding pass",
               "pos": "phr.",
@@ -1454,8 +1540,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Boarding Pass (Economy Class) — Flight: SC1167 | Date: April 28th | Name: Li Fang | To: Sydney | Gate: 24 | Seat: 33F | Boarding time: 19:15. Notice: Gates will be closed 10 minutes before departure.",
-          "zh": "登机牌（经济舱）——航班：SC1167｜日期：4月28日｜姓名：李芳｜目的地：悉尼｜登机口：24｜座位：33F｜登机时间：19:15。提示：登机口将于起飞前10分钟关闭。",
+          "en": "Boarding Pass (Economy Class) · Flight: SC1167 · Date: April 28th · Name: Li Fang · To: Sydney · Gate: 24; Seat: 33F; Boarding time (登机时间): 19:15 · Notice: Gates will be closed 10 minutes before departure.",
+          "zh": "登机牌（经济舱）——航班：SC1167；日期：4月28日；姓名：李芳；目的地：悉尼；登机口：24；座位：33F；登机时间：19:15。提示：登机口将于起飞前10分钟关闭。",
           "words": [
             {
               "w": "economy class",
@@ -1471,8 +1557,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "PIZZA TIME Discount voucher — Discount: 50% off | Valid: April 20th, 2024 --- May 20th, 2024 | Only available in the airport store. Call us at 123-444-888.",
-          "zh": "PIZZA TIME 折扣券——折扣：五折（减价50%）｜有效期：2024年4月20日至2024年5月20日｜仅限机场门店使用。致电：123-444-888。",
+          "en": "PIZZA TIME Discount voucher — Discount: 50% off; Valid: April 20th, 2024 --- May 20th, 2024; Only available in the airport store.",
+          "zh": "PIZZA TIME 折扣券——折扣：五折（减价50%）；有效期：2024年4月20日至2024年5月20日；仅限机场门店使用。",
           "words": [
             {
               "w": "valid",
@@ -1485,6 +1571,12 @@ window.JINAN_PAPERS.push({
               "zh": "可用的"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "Call us at: 123-444-888.",
+          "zh": "致电：123-444-888。",
+          "words": []
         }
       ]
     },
@@ -1745,18 +1837,31 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Across China, museums were filled with visitors during the past winter vacation. To many museums, they never had such crowds before. So, what was behind this \"museum craze (狂热)\"?",
-          "zh": "在刚刚过去的寒假里，全国各地的博物馆都挤满了游客。对许多博物馆来说，以前从未有过如此多的人潮。那么，这股“博物馆热”背后有什么原因呢？",
+          "en": "Across China, museums were filled with visitors during the past winter vacation.",
+          "zh": "在刚刚过去的寒假里，全国各地的博物馆都挤满了游客。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "To many museums, they never had such crowds before.",
+          "zh": "对许多博物馆来说，以前从未有过如此多的人潮。",
+          "words": [
+            {
+              "w": "crowd",
+              "pos": "n.",
+              "zh": "人群；人潮"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "So, what was behind this \"museum craze (狂热)\"?",
+          "zh": "那么，这股“博物馆热”背后有什么原因呢？",
           "words": [
             {
               "w": "craze",
               "pos": "n.",
               "zh": "狂热；风潮"
-            },
-            {
-              "w": "crowd",
-              "pos": "n.",
-              "zh": "人群；人潮"
             }
           ]
         },
@@ -1774,14 +1879,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "He added that modern technologies (现代技术) have also played an important role. They make it possible for people to experience traditional culture in a more lovable and lively way.",
-          "zh": "他补充说，现代技术也发挥了重要作用。它们让人们能够以更可爱、更生动的方式体验传统文化。",
+          "en": "He added that modern technologies (现代技术) have also played an important role.",
+          "zh": "他补充说，现代技术也发挥了重要作用。",
           "words": [
             {
               "w": "modern technology",
               "pos": "phr.",
               "zh": "现代技术"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "They make it possible for people to experience traditional culture in a more lovable and lively way.",
+          "zh": "它们让人们能够以更可爱、更生动的方式体验传统文化。",
+          "words": [
             {
               "w": "lively",
               "pos": "adj.",
@@ -1797,14 +1909,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"This museum is so popular that we needed to book tickets a week before. A large number of historical things are on show here.\" Wang Bin, a visitor with his family from Beijing said, \"After the visit, my kid will have a better understanding about the long history of Shanxi Province, which helps to enrich his knowledge.\"",
-          "zh": "“这座博物馆太受欢迎了，我们需要提前一周订票。这里展出了大量历史文物。”携家人从北京来的游客王斌说，“参观之后，我的孩子将对山西省悠久的历史有更好的了解，这有助于丰富他的知识。”",
+          "en": "\"This museum is so popular that we needed to book tickets a week before.",
+          "zh": "“这座博物馆太受欢迎了，我们需要提前一周订票。",
           "words": [
             {
               "w": "book tickets",
               "pos": "phr.",
               "zh": "预订门票"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "A large number of historical things are on show here.\"",
+          "zh": "这里展出了大量历史文物。”",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Wang Bin, a visitor with his family from Beijing said, \"After the visit, my kid will have a better understanding about the long history of Shanxi Province, which helps to enrich his knowledge.\"",
+          "zh": "携家人从北京来的游客王斌说，“参观之后，我的孩子将对山西省悠久的历史有更好的了解，这有助于丰富他的知识。”",
+          "words": [
             {
               "w": "enrich",
               "pos": "v.",
@@ -2117,14 +2242,27 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "As we know, bees and butterflies are pollinators (传粉昆虫). But do you know how butterflies and bees pollinate? In fact, they are getting their own transport network as bee bus stops start to appear around UK cities and across Europe.",
-          "zh": "众所周知，蜜蜂和蝴蝶是传粉昆虫。但你知道蝴蝶和蜜蜂怎样传粉吗？事实上，随着蜜蜂公交站开始在英国各城市及整个欧洲出现，它们正拥有自己的交通网络。",
+          "en": "As we know, bees and butterflies are pollinators (传粉昆虫).",
+          "zh": "众所周知，蜜蜂和蝴蝶是传粉昆虫。",
           "words": [
             {
               "w": "pollinator",
               "pos": "n.",
               "zh": "传粉昆虫"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "But do you know how butterflies and bees pollinate?",
+          "zh": "但你知道蝴蝶和蜜蜂怎样传粉吗？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "In fact, they are getting their own transport network as bee bus stops start to appear around UK cities and across Europe.",
+          "zh": "事实上，随着蜜蜂公交站开始在英国各城市及整个欧洲出现，它们正拥有自己的交通网络。",
+          "words": [
             {
               "w": "transport network",
               "pos": "phr.",
@@ -2134,8 +2272,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Bee bus stops are similar to the bus stops we see today. The only difference is that there are small gardens (花园) on the top. The gardens are full of flowers for pollinators.",
-          "zh": "蜜蜂公交站与我们如今看到的公交站相似。唯一的区别在于顶部建有小花园，花园里开满了供传粉昆虫采蜜的花朵。",
+          "en": "Bee bus stops are similar to the bus stops we see today.",
+          "zh": "蜜蜂公交站与我们如今看到的公交站相似。",
           "words": [
             {
               "w": "be similar to",
@@ -2143,6 +2281,12 @@ window.JINAN_PAPERS.push({
               "zh": "与……相似"
             }
           ]
+        },
+        {
+          "para": 1,
+          "en": "The only difference is that there are small gardens (花园) on the top. The gardens are full of flowers for pollinators.",
+          "zh": "唯一的区别在于顶部建有小花园，花园里开满了供传粉昆虫采蜜的花朵。",
+          "words": []
         },
         {
           "para": 2,
@@ -2163,8 +2307,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Clear Channel hopes to set up at least 1,000 bee bus stops in the UK. In fact, the company has already started similar programs in several countries in Europe. Utrecht, Europe's first city to get bee bus stops now has more than 300.",
-          "zh": "Clear Channel 希望在英国至少建立1,000座蜜蜂公交站。事实上，该公司已在欧洲多个国家启动了类似项目。欧洲首个引入蜜蜂公交站的城市乌得勒支，如今已拥有300多座。",
+          "en": "Clear Channel hopes to set up at least 1,000 bee bus stops in the UK.",
+          "zh": "Clear Channel 希望在英国至少建立1,000座蜜蜂公交站。",
           "words": [
             {
               "w": "at least",
@@ -2172,6 +2316,18 @@ window.JINAN_PAPERS.push({
               "zh": "至少"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "In fact, the company has already started similar programs in several countries in Europe.",
+          "zh": "事实上，该公司已在欧洲多个国家启动了类似项目。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Utrecht, Europe's first city to get bee bus stops now has more than 300.",
+          "zh": "欧洲首个引入蜜蜂公交站的城市乌得勒支，如今已拥有300多座。",
+          "words": []
         },
         {
           "para": 3,
@@ -2187,8 +2343,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Luckily, the idea of bee bus stops came out in time and it is working out fine. A study shows that the number of pollinators in the UK has stopped dropping over the last few years.",
-          "zh": "幸运的是，蜜蜂公交站的创意及时诞生并运转良好。一项研究表明，过去几年英国传粉昆虫的数量已经停止下降。",
+          "en": "Luckily, the idea of bee bus stops came out in time and it is working out fine.",
+          "zh": "幸运的是，蜜蜂公交站的创意及时诞生并运转良好。",
           "words": [
             {
               "w": "in time",
@@ -2203,15 +2359,28 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "A study shows that the number of pollinators in the UK has stopped dropping over the last few years.",
+          "zh": "一项研究表明，过去几年英国传粉昆虫的数量已经停止下降。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "As well as the pollinators like bees and butterflies benefit, the bus stops can also help to lower city temperature. Even though the gardens on their tops are small, together they add up to a much larger area.",
-          "zh": "除了让蜜蜂和蝴蝶等传粉昆虫受益之外，这种公交站还能帮助降低城市温度。尽管顶部的花园不大，但汇聚起来就构成了大得多的面积。",
+          "en": "As well as the pollinators like bees and butterflies <u>benefit</u>, the bus stops can also help to lower city temperature.",
+          "zh": "除了让蜜蜂和蝴蝶等传粉昆虫受益之外，这种公交站还能帮助降低城市温度。",
           "words": [
             {
               "w": "benefit",
               "pos": "v.",
               "zh": "受益"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Even though the gardens on their tops are small, together they add up to a much larger area.",
+          "zh": "尽管顶部的花园不大，但汇聚起来就构成了大得多的面积。",
+          "words": [
             {
               "w": "add up to",
               "pos": "phr.",
@@ -2221,14 +2390,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"We are facing the problem of global warming (全球变暖) and we need to use everything we've got to help solve it. The bee bus stops are one of our solutions,\" says a worker of the Wildlife Trusts. \"Although bee bus stops are small, they can make a big difference.\"",
-          "zh": "“我们正面临全球变暖问题，需要动用一切条件去帮助解决它。蜜蜂公交站就是我们的解决办法之一，”Wildlife Trusts 的一名工作人员说，“虽然蜜蜂公交站很小，但它们能发挥大作用。”",
+          "en": "\"We are facing the problem of global warming (全球变暖) and we need to use everything we've got to help solve it.",
+          "zh": "“我们正面临全球变暖问题，需要动用一切条件去帮助解决它。",
           "words": [
             {
               "w": "global warming",
               "pos": "phr.",
               "zh": "全球变暖"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "The bee bus stops are one of our solutions,\" says a worker of the Wildlife Trusts. \"Although bee bus stops are small, they can make a big difference.\"",
+          "zh": "蜜蜂公交站就是我们的解决办法之一，”Wildlife Trusts 的一名工作人员说，“虽然蜜蜂公交站很小，但它们能发挥大作用。”",
+          "words": [
             {
               "w": "solution",
               "pos": "n.",
@@ -2602,8 +2778,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "People need to be careful about returning cold in the late spring during Rain Water. People will meet colder weather because the air gets wet very fast. [[43|For this reason, it's better to keep warm clothes on during Rain Water.]]",
-          "zh": "雨水时节人们需要提防暮春的倒春寒。由于空气变湿很快，人们会遇到更冷的天气。出于这个原因，雨水期间最好继续穿着保暖衣物。",
+          "en": "People need to be careful about returning cold in the late spring during Rain Water.",
+          "zh": "雨水时节人们需要提防暮春的倒春寒。",
           "words": [
             {
               "w": "be careful about",
@@ -2611,6 +2787,18 @@ window.JINAN_PAPERS.push({
               "zh": "小心；提防"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "People will meet colder weather because the air gets wet very fast.",
+          "zh": "由于空气变湿很快，人们会遇到更冷的天气。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "[[43|For this reason, it's better to keep warm clothes on during Rain Water.]]",
+          "zh": "出于这个原因，雨水期间最好继续穿着保暖衣物。",
+          "words": []
         },
         {
           "para": 4,
@@ -2627,20 +2815,39 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Another old tradition is to find a nominal father for little kids. Rain brings new lives to the earth. Parents in the past believed that finding a nominal father would give kids healthy growth. [[44|So they wanted a nominal father to show their good wishes on their children.]] This old tradition was popular in Sichuan.",
-          "zh": "另一项古老传统是给小孩子认干爸。雨水为大地带来新生命。过去的父母相信认干爸能带给孩子健康成长，因此他们希望通过认干爸寄托对孩子的美好祝愿。这一传统曾在四川十分流行。",
+          "en": "Another old tradition is to find a nominal father for little kids.",
+          "zh": "另一项古老传统是给小孩子认干爸。",
           "words": [
             {
               "w": "tradition",
               "pos": "n.",
               "zh": "传统"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Rain brings new lives to the earth.",
+          "zh": "雨水为大地带来新生命。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Parents in the past believed that finding a nominal father would give kids healthy growth. [[44|So they wanted a nominal father to show their good wishes on their children.]]",
+          "zh": "过去的父母相信认干爸能带给孩子健康成长，因此他们希望通过认干爸寄托对孩子的美好祝愿。",
+          "words": [
             {
               "w": "growth",
               "pos": "n.",
               "zh": "成长"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "This old tradition was popular in Sichuan.",
+          "zh": "这一传统曾在四川十分流行。",
+          "words": []
         },
         {
           "para": 5,
@@ -2662,14 +2869,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "It's thought that the wet air during Rain Water is bad for people's stomach. So a bowl of nutritious porridge with Chinese herb medicine is the best way to warm the body. [[45|People in Beijing often have such porridge during Rain Water.]] It is also good for people with certain illnesses.",
-          "zh": "人们认为雨水期间潮湿的空气对肠胃不利，因此一碗加入中药材的营养粥是暖身的最佳方式。北京人在雨水节气常喝这种粥，它对患有某些疾病的人也很有益处。",
+          "en": "It's thought that the wet air during Rain Water is bad for people's stomach. So a bowl of nutritious porridge with Chinese herb medicine is the best way to warm the body.",
+          "zh": "人们认为雨水期间潮湿的空气对肠胃不利，因此一碗加入中药材的营养粥是暖身的最佳方式。",
           "words": [
             {
               "w": "stomach",
               "pos": "n.",
               "zh": "胃；肠胃"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "[[45|People in Beijing often have such porridge during Rain Water.]] It is also good for people with certain illnesses.",
+          "zh": "北京人在雨水节气常喝这种粥，它对患有某些疾病的人也很有益处。",
+          "words": [
             {
               "w": "illness",
               "pos": "n.",
@@ -3744,8 +3958,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "When Sam was making some snowballs for a snowman, Dad was pulling his 3-year-old sister Becky on the sled like a pony (小马). \"Pony! Pony!\" Becky called to Dad.",
-          "zh": "当山姆正在揉雪球堆雪人时，爸爸正像小马一样拉着坐在雪橇上的三岁妹妹贝基。“小马！小马！”贝基朝爸爸叫道。",
+          "en": "When Sam was making some snowballs for a snowman, Dad was pulling his 3-year-old sister Becky on the sled like a pony (小马).",
+          "zh": "当山姆正在揉雪球堆雪人时，爸爸正像小马一样拉着坐在雪橇上的三岁妹妹贝基。",
           "words": [
             {
               "w": "sled",
@@ -3760,9 +3974,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "\"Pony!",
+          "zh": "“小马！",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Pony!\" Becky called to Dad.",
+          "zh": "小马！”贝基朝爸爸叫道。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "Sam tried and tried, but couldn't lift (抬起) the snowballs and put them together. \"Dad, it's too [[51|heavy]] for me!\" Sam called. \"I'm coming,\" Dad ran over to help.",
-          "zh": "山姆试了一遍又一遍，却抬不起雪球把它们叠在一起。“爸爸，这对我来说太重了！”山姆喊道。“我来了，”爸爸跑过来帮忙。",
+          "en": "Sam tried and tried, but couldn't lift (抬起) the snowballs and put them together.",
+          "zh": "山姆试了一遍又一遍，却抬不起雪球把它们叠在一起。",
           "words": [
             {
               "w": "lift",
@@ -3772,9 +3998,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "\"Dad, it's too [[51|heavy]] for me!\" Sam called.",
+          "zh": "“爸爸，这对我来说太重了！”山姆喊道。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "\"I'm coming,\" Dad ran over to help.",
+          "zh": "“我来了，”爸爸跑过来帮忙。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "While they were busy, Becky [[52|climbed up]] on the snowman. [[53|Before]] they could stop her, Becky and the snowman both fell down to the ground.",
-          "zh": "趁他们正忙着，贝基爬上了雪人。他们还没来得及拦住她，贝基和雪人就双双摔倒在地上。",
+          "en": "While they were busy, Becky [[52|climbed up]] on the snowman.",
+          "zh": "趁他们正忙着，贝基爬上了雪人。",
           "words": [
             {
               "w": "climb up",
@@ -3784,9 +4022,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "[[53|Before]] they could stop her, Becky and the snowman both fell down to the ground.",
+          "zh": "他们还没来得及拦住她，贝基和雪人就双双摔倒在地上。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "\"Becky!\" Sam [[54|shouted]], \"I was working on that all afternoon!\" He got [[55|an]] angry snowball and threw it as hard as he could, against a tree.",
-          "zh": "“贝基！”山姆大喊，“我整个下午都在堆它！”他抓起一个泄愤的雪球，拼尽全力朝一棵树砸去。",
+          "en": "\"Becky!\" Sam [[54|shouted]], \"I was working on that all afternoon!\"",
+          "zh": "“贝基！”山姆大喊，“我整个下午都在堆它！”",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "He got [[55|an]] angry snowball and threw it as hard as he could, against a tree.",
+          "zh": "他抓起一个泄愤的雪球，拼尽全力朝一棵树砸去。",
           "words": [
             {
               "w": "as hard as one could",
@@ -3797,8 +4047,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Dad touched his head gently, \"It's no big [[56|deal]], Sam. Let's put it back together.\"",
-          "zh": "爸爸轻轻摸了摸他的头：“没什么大不了的，山姆。咱们把它重新拼好。”",
+          "en": "Dad touched his head gently, \"It's no big [[56|deal]], Sam.",
+          "zh": "爸爸轻轻摸了摸他的头：“没什么大不了的，山姆。",
           "words": [
             {
               "w": "no big deal",
@@ -3808,21 +4058,46 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 5,
+          "en": "Let's put it back together.\"",
+          "zh": "咱们把它重新拼好。”",
+          "words": []
+        },
+        {
           "para": 6,
-          "en": "Minutes later, Sam was [[57|fixing up]] the snowman with Dad's help. While they were working, Becky [[58|again]] climbed on the snowman's head. [[59|It]] broke into pieces under her and she started crying. Sam got another angry snowball and threw it as far as he could, away across the trees.",
-          "zh": "几分钟后，山姆在爸爸的帮助下修补雪人。他们干活时，贝基又一次爬到雪人头顶。雪人在她身下碎成了块，她哭了起来。山姆又抓起一个生气的雪球，使劲抛向远方的树林。",
+          "en": "Minutes later, Sam was [[57|fixing up]] the snowman with Dad's help.",
+          "zh": "几分钟后，山姆在爸爸的帮助下修补雪人。",
           "words": [
             {
               "w": "fix up",
               "pos": "phr.",
               "zh": "修补；修理"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "While they were working, Becky [[58|again]] climbed on the snowman's head.",
+          "zh": "他们干活时，贝基又一次爬到雪人头顶。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "[[59|It]] broke into pieces under her and she started crying.",
+          "zh": "雪人在她身下碎成了块，她哭了起来。",
+          "words": [
             {
               "w": "break into pieces",
               "pos": "phr.",
               "zh": "碎成块"
             }
           ]
+        },
+        {
+          "para": 6,
+          "en": "Sam got another angry snowball and threw it as far as he could, away across the trees.",
+          "zh": "山姆又抓起一个生气的雪球，使劲抛向远方的树林。",
+          "words": []
         },
         {
           "para": 7,
@@ -3838,8 +4113,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 8,
-          "en": "So quiet now. All by himself, Sam began to make more snowballs. Maybe he could make a sleeping snowman?",
-          "zh": "现在好安静。山姆独自又开始揉更多雪球。也许他可以堆一个躺着睡觉的雪人？",
+          "en": "So quiet now.",
+          "zh": "现在好安静。",
+          "words": []
+        },
+        {
+          "para": 8,
+          "en": "All by himself, Sam began to make more snowballs.",
+          "zh": "山姆独自又开始揉更多雪球。",
           "words": [
             {
               "w": "by oneself",
@@ -3847,6 +4128,12 @@ window.JINAN_PAPERS.push({
               "zh": "独自"
             }
           ]
+        },
+        {
+          "para": 8,
+          "en": "Maybe he could make a sleeping snowman?",
+          "zh": "也许他可以堆一个躺着睡觉的雪人？",
+          "words": []
         },
         {
           "para": 9,
@@ -3862,20 +4149,50 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 10,
-          "en": "No! He had a [[62|better]] plan! A snow pony!",
-          "zh": "不！他有了一个更好的计划！一匹雪小马！",
+          "en": "No!",
+          "zh": "不！",
+          "words": []
+        },
+        {
+          "para": 10,
+          "en": "He had a [[62|better]] plan!",
+          "zh": "他有了一个更好的计划！",
+          "words": []
+        },
+        {
+          "para": 10,
+          "en": "A snow pony!",
+          "zh": "一匹雪小马！",
           "words": []
         },
         {
           "para": 11,
-          "en": "\"Sam!\" Dad called from the door, \"Dinner's ready!\" \"Almost finished!\" Sam called back when he was trying to find something for the pony eyes. \"Dad, look! For Becky to climb on!\"",
-          "zh": "“山姆！”爸爸在门口喊，“晚饭好了！”“快做好了！”山姆一边找东西当小马的眼睛一边回应，“爸爸，快看！给贝基爬上去玩的！”",
+          "en": "\"Sam!\" Dad called from the door, \"Dinner's ready!\"",
+          "zh": "“山姆！”爸爸在门口喊，“晚饭好了！”",
+          "words": []
+        },
+        {
+          "para": 11,
+          "en": "\"Almost finished!\" Sam called back when he was trying to find something for the pony eyes. \"Dad, look!",
+          "zh": "“快做好了！”山姆一边找东西当小马的眼睛一边回应，“爸爸，快看！",
+          "words": []
+        },
+        {
+          "para": 11,
+          "en": "For Becky to climb on!\"",
+          "zh": "给贝基爬上去玩的！”",
           "words": []
         },
         {
           "para": 12,
-          "en": "\"How fantastic! The snow will get harder and stronger overnight so she can't break it so [[63|easily]].\"",
-          "zh": "“太棒了！雪过一夜会变得更硬更结实，她就不会那么轻易弄坏了。”",
+          "en": "\"How fantastic!",
+          "zh": "“太棒了！",
+          "words": []
+        },
+        {
+          "para": 12,
+          "en": "The snow will get harder and stronger overnight so she can't break it so [[63|easily]].\"",
+          "zh": "雪过一夜会变得更硬更结实，她就不会那么轻易弄坏了。”",
           "words": [
             {
               "w": "overnight",
@@ -3886,8 +4203,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 13,
-          "en": "Sam got a [[64|happy]] snowball. He threw it as high as he could, straight up to the sky. \"When morning comes, she's going to [[65|love]] it so much!\"",
-          "zh": "山姆揉了一个快乐的雪球，使劲笔直抛向高空。“等早晨到来，她一定会非常喜欢它的！”",
+          "en": "Sam got a [[64|happy]] snowball. He threw it as high as he could, straight up to the sky.",
+          "zh": "山姆揉了一个快乐的雪球，使劲笔直抛向高空。",
+          "words": []
+        },
+        {
+          "para": 13,
+          "en": "\"When morning comes, she's going to [[65|love]] it so much!\"",
+          "zh": "“等早晨到来，她一定会非常喜欢它的！”",
           "words": []
         },
         {
@@ -4157,8 +4480,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Hello, everyone. I'm Louisa. I have to say that I didn't feel good about myself before. I was not good [[66|at]] sports and could not even finish a 400-meter race.",
-          "zh": "大家好，我是路易莎。我不得不说以前我对自己很不满意。我不擅长体育运动，甚至连400米赛跑都跑不完。",
+          "en": "Hello, everyone. I'm Louisa.",
+          "zh": "大家好，我是路易莎。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "I have to say that I didn't feel good about myself before.",
+          "zh": "我不得不说以前我对自己很不满意。",
           "words": [
             {
               "w": "be good at",
@@ -4169,8 +4498,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "I was also afraid to ask my classmates simple questions and speak in front of other people. I thought that I would be like this all [[67|my]] life.",
-          "zh": "我也害怕向同学问简单的问题，不敢在别人面前讲话。我原以为自己一辈子都会这样。",
+          "en": "I was not good [[66|at]] sports and could not even finish a 400-meter race.",
+          "zh": "我不擅长体育运动，甚至连400米赛跑都跑不完。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "I was also afraid to ask my classmates simple questions and speak in front of other people.",
+          "zh": "我也害怕向同学问简单的问题，不敢在别人面前讲话。",
           "words": [
             {
               "w": "be afraid to do",
@@ -4180,15 +4515,28 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "I thought that I would be like this all [[67|my]] life.",
+          "zh": "我原以为自己一辈子都会这样。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "But one day, my friend Paul [[68|advised]] me to change myself. He said, \"If you can give it a try, you will probably make a change. And if you try, your life [[69|will get]] much better.\"",
-          "zh": "但有一天，我的朋友保罗建议我改变自己。他说：“如果你愿意试一试，你很可能会有所改变；如果你尝试，你的生活将会变得好得多。”",
+          "en": "But one day, my friend Paul [[68|advised]] me to change myself.",
+          "zh": "但有一天，我的朋友保罗建议我改变自己。",
           "words": [
             {
               "w": "advise",
               "pos": "v.",
               "zh": "建议"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He said, \"If you can give it a try, you will probably make a change. And if you try, your life [[69|will get]] much better.\"",
+          "zh": "他说：“如果你愿意试一试，你很可能会有所改变；如果你尝试，你的生活将会变得好得多。”",
+          "words": [
             {
               "w": "give it a try",
               "pos": "phr.",
@@ -4198,8 +4546,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "So I said to myself, \"How about [[70|having]] a try? After all, I had nothing [[71|to lose]].\"",
-          "zh": "于是我对自己说：“为什么不试一试呢？毕竟我没有什么可失去的。”",
+          "en": "So I said to myself, \"How about [[70|having]] a try?",
+          "zh": "于是我对自己说：“为什么不试一试呢？",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "After all, I had nothing [[71|to lose]].\"",
+          "zh": "毕竟我没有什么可失去的。”",
           "words": [
             {
               "w": "after all",
@@ -4210,8 +4564,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The first thing was to become [[72|stronger]] than I used to. I had a strict eating rule and did exercise every day. Half a year later, I could finish the 1,000-meter race easily.",
-          "zh": "第一件事就是要变得比过去更强壮。我制定了严格的饮食规定并每天坚持锻炼。半年后，我可以轻松跑完1,000米赛跑。",
+          "en": "The first thing was to become [[72|stronger]] than I used to.",
+          "zh": "第一件事就是要变得比过去更强壮。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I had a strict eating rule and did exercise every day.",
+          "zh": "我制定了严格的饮食规定并每天坚持锻炼。",
           "words": [
             {
               "w": "strict",
@@ -4222,14 +4582,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "A few [[73|months]] later, I joined in a speech competition at my university. For the first time, I was able to share my story with many people. In the end, I got [[74|a]] big prize. How happy I was!",
-          "zh": "几个月后，我参加了大学的演讲比赛。我第一次能够和许多人分享自己的故事，最终还获得了一个大奖。我多么开心啊！",
+          "en": "Half a year later, I could finish the 1,000-meter race easily.",
+          "zh": "半年后，我可以轻松跑完1,000米赛跑。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "A few [[73|months]] later, I joined in a speech competition at my university.",
+          "zh": "几个月后，我参加了大学的演讲比赛。",
           "words": [
             {
               "w": "join in",
               "pos": "phr.",
               "zh": "参加"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "For the first time, I was able to share my story with many people. In the end, I got [[74|a]] big prize.",
+          "zh": "我第一次能够和许多人分享自己的故事，最终还获得了一个大奖。",
+          "words": [
             {
               "w": "prize",
               "pos": "n.",
@@ -4238,9 +4611,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "How happy I was!",
+          "zh": "我多么开心啊！",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "After the competition, I made a new plan [[75|and]] started changing faster. When working on it, I will become a better person, I believe.",
-          "zh": "比赛之后，我制定了新计划并开始更快地改变。我相信，在践行这个计划的过程中，我会成为一个更好的人。",
+          "en": "After the competition, I made a new plan [[75|and]] started changing faster.",
+          "zh": "比赛之后，我制定了新计划并开始更快地改变。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "When working on it, I will become a better person, I believe.",
+          "zh": "我相信，在践行这个计划的过程中，我会成为一个更好的人。",
           "words": [
             {
               "w": "work on",

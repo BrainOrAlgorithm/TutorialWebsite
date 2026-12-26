@@ -170,6 +170,13 @@ def numbers_units(s):
 DIGITS = "zero one two three four five six seven eight nine".split()
 def say_digits(d):
     return " ".join(DIGITS[int(c)] for c in d)
+GLUED = {"apsummercamp": "A P summer camp", "beijingzoo": "Beijing zoo", "beststories": "best stories", "centralparkzoo": "central park zoo", "childrentar": "children tar",
+         "chinahighlights": "China highlights", "createyourownstory": "create your own story", "ew": "E W", "farmactivities": "farm activities",
+         "funandlearn": "fun and learn", "happysmith": "happy smith", "healthylifeonline": "healthy life online", "highschools": "high schools", "hotrai": "hot rai", "kidsmvas": "kids M V A S",
+         "lonelyisland": "lonely island", "lovebutterflies": "love butterflies", "mentalhealth": "mental health", "musicfest": "music fest", "railwaytrack": "railway track",
+         "readingzone": "reading zone", "sccafe": "S C cafe", "storycompetition": "story competition", "streetfun": "street fun", "summercamp": "summer camp", "sunnyhospital": "sunny hospital",
+         "sunshineclub": "sunshine club", "teenwritingcompetition": "teen writing competition", "volneeded": "vol needed", "wya": "W Y A", "wyaap": "W Y A A P", "xxx": "X X X",
+         "yjsunshine": "Y J sunshine", "youthtravel": "youth travel", "yy": "Y Y"}        # names in addresses that are several words written as one
 def say_address(m):
     """e-mail / web address, the way people say it: amy20@gmail.com.cn -> amy 20 at gmail dot com dot C N."""
     out, parts = [], re.split(r"([@.\-_])", m.group(0))
@@ -183,7 +190,7 @@ def say_address(m):
             elif after_dot and chunk.lower() not in ("com", "org", "net", "gov", "info") and len(chunk) <= 3:
                 out.append(chunk.upper())                     # dot CN, dot EDU: said letter by letter
             else:
-                out.append(chunk)
+                out.append(GLUED.get(chunk.lower(), chunk))
     return " ".join(out)
 def say_phone(m):
     g = m.group(0)
@@ -222,11 +229,43 @@ HINT_FORMS = {("him", "he"), ("his", "he"), ("her", "she"), ("me", "i"), ("us", 
               ("am", "be"), ("was", "be"), ("were", "be"), ("better", "good"), ("went", "go")}
 def drop_hint(m):                                                             # filled-in blank with its given word: writer (write) -> writer
     a, h = m.group(1).lower(), m.group(2)
-    return m.group(1) if a[:2] == h[:2] or (a, h) in HINT_FORMS else m.group(0)
+    return m.group(1) if (a[:2] == h[:2] or (a, h) in HINT_FORMS) and h != "intrinsic" else m.group(0)
 
 TONES = str.maketrans("āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ", "aaaaeeeeiiiioooouuuuvvvv")
+def spell_out(s):
+    """Ways of writing that need a word of their own before the general rules see them."""
+    s = re.sub(r"\bhttps?://", "", s, flags=re.I)                                   # nobody says "h t t p s colon slash slash"
+    s = re.sub(r"(?<![@\w.-])(?!JD\.com)((?:[A-Za-z][\w-]*\.)+(?:com|org|net|cn))((?:/[\w-]+)*)/?(?![\w@])",
+               lambda m: re.sub(r"(?s).+", say_address, m.group(1)) + "".join(
+                   " slash " + (say_digits(x) if x.isdigit() else GLUED.get(x.lower(), x)) for x in m.group(2).split("/")[1:]), s)   # wya.net/apsummercamp, maps.com
+    s = re.sub(r"(?<=\s)@(\w+)\.com\b", r"at \1 dot com", s)                       # Email Health Talk @gmail.com
+    s = re.sub(r"(WeChat[:：]\s*)([A-Za-z]+)(\d{4,})\b", lambda m: m.group(1) + (" ".join(m.group(2)) if m.group(2).isupper() else m.group(2)) + ", " + say_digits(m.group(3)), s)
+    s = re.sub(r"\b(\d{3})-(\d{3})[×xX*]{3}(\d{2})\b", lambda m: ", ".join([say_digits(m.group(1)), say_digits(m.group(2)), "X X X", say_digits(m.group(3))]), s)   # 010-683×××74
+    s = re.sub(r"\b1800 (\d{4}) (\d{4})\b", lambda m: ", ".join(say_digits(x) for x in ("1800", m.group(1), m.group(2))), s)
+    s = re.sub(r"\((\d{3})\)\s*(?=\d{3}-\d{4}\b)", lambda m: say_digits(m.group(1)) + ", ", s)   # (480) 892-5874
+    s = re.sub(r"(?<=[A-Za-z][:：] )\+?(\d{6})(?=;| ·|$)", lambda m: say_digits(m.group(1)), s)     # Phone: 458822;
+    s = re.sub(r"\b(\d{3})\s*[-–—]\s*(\d{3}) BC\b", lambda m: year_words(m.group(1)) + " to " + year_words(m.group(2)) + " BC", s)   # (287-212 BC)
+    d = "|".join(sorted(DAYS, key=len, reverse=True)); mo = "|".join(sorted(MONTHS, key=len, reverse=True)); full = "(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day"
+    s = re.sub(rf"\b({d})\.?\s*—\s*({d})\b\.?", lambda m: DAYS[m.group(1)] + " to " + DAYS[m.group(2)] + ",", s)   # Mon.—Sat. 10 a.m.
+    s = re.sub(rf"\b({full})\s*[-–—]\s*(?={full}\b)", r"\1 to ", s)                 # Monday—Friday
+    s = re.sub(rf"(\d(?:st|nd|rd|th)) ({mo})\b\.?(?=\s*[-–—:])", lambda m: m.group(1) + " " + MONTHS[m.group(2)], s)
+    s = re.sub(rf"(\d(?:st|nd|rd|th) (?:{'|'.join(MONTHS.values())}))\s*[-–—]\s*(?=\d)", r"\1 to ", s)   # 1st Apr. - 31st Oct.
+    s = re.sub(r"\b((?:%s) \d{1,2}(?:st|nd|rd|th)?, (?:19|20)\d\d)\s*[-–—]{1,3}\s*(?=(?:%s) \d)" % (("|".join(MONTH_NAMES),) * 2), r"\1 to ", s)   # April 20th, 2024 --- May 20th, 2024
+    s = re.sub(r"\b((?:%s) \d{1,2})\s*[-–—]\s*(?=(?:%s) \d)" % (("|".join(MONTH_NAMES),) * 2), r"\1 to ", s)       # July 11-July 13
+    s = re.sub(r"(\d(?:\.\d+)?)\s*m\s*[-–—~]\s*(\d(?:\.\d+)?)\s*m\b", r"\1 to \2 meters", s)   # 1.1m—1.4m tall
+    s = re.sub(r"(\d)\s*km/h\b", r"\1 kilometers per hour", s)
+    s = re.sub(r"\b(1[3-9]|2[0-3]):(\d\d)(?=\s*p\.?m\b)", lambda m: f"{int(m.group(1)) - 12}:{m.group(2)}", s, flags=re.I)   # 17:00 p.m.
+    s = re.sub(r"\b([ap])\. m\.", r"\1.m.", s)
+    s = re.sub(r"(\d)\*(\d)", r"\1×\2", s)                                         # 4*100 relay
+    s = re.sub(r"\b(XS|S|M|L|XL|XXL)\((\d\d)/(\d\d)\)", r"\1, \2 or \3", s)        # Sizes: S(38/40)
+    s = re.sub(r"\b(Shenzhou|Chang'e|Xuelong|Dongfanghong)-([IVX]+|\d+)\b", lambda m: m.group(1) + " " + (n2w(ROMAN[m.group(2)]) if m.group(2) in ROMAN else m.group(2)), s)
+    s = re.sub(r"\ban ?\(a\) ", "an ", s)                                           # an(a) exciting race
+    s = s.replace("BMI = weight (kg) / [height (m)]²", "BMI equals weight in kilograms divided by height in meters squared")
+    return s.replace("Li Dr. Green Ave.", "Li Drive, Green Avenue.")
+
 def speech_text_sentence(en):
-    s = re.sub(r"-{2,}", "–", en)                                             # 2:00 p.m. -- 5:00 p.m.
+    s = spell_out(en)
+    s = re.sub(r"-{2,}", "–", s)                                             # 2:00 p.m. -- 5:00 p.m.
     s = re.sub(r"^\s*\d+\.\s*_{2,}\s+(?=[A-Z].*\.\s*$)", "", s)               # "41. ______ Taking action ... families.": a whole sentence follows the blank
     s = re.sub(r"\b1/70 of\b", "one seventieth of", s)
     s = re.sub(r"\bShenzhou-(?=\d)", "Shenzhou ", s)

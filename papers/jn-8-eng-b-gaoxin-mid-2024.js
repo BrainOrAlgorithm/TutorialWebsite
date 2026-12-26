@@ -340,14 +340,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Program A — Dates: 12th-14th July, 2024 | Time: 10:00 a.m.-4:00 p.m.",
-          "zh": "项目 A — 日期：2024 年 7 月 12 日至 14 日 | 时间：上午 10:00 至下午 4:00",
+          "en": "Program A — Dates: 12th-14th July, 2024; Time: 10:00 a.m.-4:00 p.m.",
+          "zh": "项目 A — 日期：2024 年 7 月 12 日至 14 日；时间：上午 10:00 至下午 4:00",
           "words": []
         },
         {
           "para": 2,
-          "en": "Program B — Dates: 9th-11th August, 2024 | Time: 10:00 a.m.-4:00 p.m.",
-          "zh": "项目 B — 日期：2024 年 8 月 9 日至 11 日 | 时间：上午 10:00 至下午 4:00",
+          "en": "Program B — Dates: 9th-11th August, 2024; Time: 10:00 a.m.-4:00 p.m.",
+          "zh": "项目 B — 日期：2024 年 8 月 9 日至 11 日；时间：上午 10:00 至下午 4:00",
           "words": []
         },
         {
@@ -410,8 +410,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "COME AND JOIN US NOW! DON'T MISS THE CHANCE!",
-          "zh": "现在就来加入我们吧！不要错过这次机会！",
+          "en": "COME AND JOIN US NOW!",
+          "zh": "现在就来加入我们吧！",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "DON'T MISS THE CHANCE!",
+          "zh": "不要错过这次机会！",
           "words": [
             {
               "w": "miss",
@@ -685,7 +691,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "That day, there had been quite a fierce (激烈的) fight between two adults, their grandfather was called in to mediate.",
+          "en": "That day, there had been quite a fierce (激烈的) fight between two adults, their grandfather was called in to <u>mediate</u>.",
           "zh": "那天，两个成年人之间发生了一场相当激烈的争斗，爷爷被请去调解。",
           "words": [
             {
@@ -732,7 +738,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The old man replied, \"Well, do you know, my child, we all have two wolves inside us?\"",
+          "en": "The old man replied, \"Well, do you know, my child, we all have two wolves inside us?",
           "zh": "老人回答道：“嗯，孩子，你知道吗，我们每个人的内心都有两只狼？”",
           "words": [
             {
@@ -744,7 +750,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"They are in our chest (胸膛)... and these wolves are fighting each other at times.\"",
+          "en": "They are in our chest (胸膛)... and these wolves are fighting each other at times.\"",
           "zh": "“它们就在我们的胸膛里……而且这两只狼时常彼此搏斗。”",
           "words": [
             {
@@ -767,8 +773,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"In our chests too, Grandfather?\" asked another child. The grandfather nodded his head and said, \"Yes.\"",
-          "zh": "“我们的胸膛里也有吗，爷爷？”另一个孩子问道。爷爷点点头说：“是的。”",
+          "en": "\"In our chests too, Grandfather?\" asked another child.",
+          "zh": "“我们的胸膛里也有吗，爷爷？”另一个孩子问道。",
           "words": [
             {
               "w": "nod",
@@ -778,14 +784,26 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 5,
+          "en": "The grandfather nodded his head and said, \"Yes.\"",
+          "zh": "爷爷点点头说：“是的。”",
+          "words": []
+        },
+        {
           "para": 6,
-          "en": "\"And in your chest too?\" asked a third one. The grandfather replied, \"Yes, in my chest too.\"",
-          "zh": "“那您的胸膛里也有吗？”第三个孩子问。爷爷答道：“是的，我的胸膛里也有。”",
+          "en": "\"And in your chest too?\" asked a third one.",
+          "zh": "“那您的胸膛里也有吗？”第三个孩子问。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "The grandfather replied, \"Yes, in my chest too.\"",
+          "zh": "爷爷答道：“是的，我的胸膛里也有。”",
           "words": []
         },
         {
           "para": 7,
-          "en": "The grandfather surely had all the children's attention now, and went on, \"There is a white wolf and a black wolf.\"",
+          "en": "The grandfather surely had all the children's attention now, and went on, \"There is a white wolf and a black wolf.",
           "zh": "此刻爷爷牢牢吸引了所有孩子的注意力，他接着说：“一只白狼，一只黑狼。”",
           "words": [
             {
@@ -797,7 +815,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "\"The black wolf inside us is filled with fear, lies, anger and sadness.\"",
+          "en": "The black wolf inside us is filled with fear, lies, anger and sadness.",
           "zh": "“我们内心的黑狼充满了恐惧、谎言、愤怒和悲伤。”",
           "words": [
             {
@@ -814,7 +832,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "\"The white wolf is filled with peace, love, hope and kindness.\"",
+          "en": "The white wolf is filled with peace, love, hope and kindness.",
           "zh": "“白狼则充满了平和、爱、希望和善良。”",
           "words": [
             {
@@ -831,14 +849,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "\"And do you know there is always a terrible fight between the two wolves?\"",
+          "en": "And do you know there is always a terrible fight between the two wolves?\"",
           "zh": "“你们知道这两只狼之间总有一场激烈的搏斗吗？”",
           "words": []
         },
         {
           "para": 8,
-          "en": "Then he stopped. There was complete silence and all the children were looking toward him.",
-          "zh": "说完他停了下来。四周一片寂静，所有的孩子都目不转睛地看着他。",
+          "en": "Then he stopped.",
+          "zh": "说完他停了下来。",
+          "words": []
+        },
+        {
+          "para": 8,
+          "en": "There was complete silence and all the children were looking toward him.",
+          "zh": "四周一片寂静，所有的孩子都目不转睛地看着他。",
           "words": [
             {
               "w": "silence",
@@ -1173,8 +1197,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Does it need lots of outdoor space? What about its eating habits? ______",
-          "zh": "它需要很大的户外空间吗？它的饮食习惯怎么样？______",
+          "en": "Does it need lots of outdoor space?",
+          "zh": "它需要很大的户外空间吗？",
           "words": [
             {
               "w": "outdoor",
@@ -1182,6 +1206,12 @@ window.JINAN_PAPERS.push({
               "zh": "户外的"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "What about its eating habits? ______",
+          "zh": "它的饮食习惯怎么样？______",
+          "words": []
         },
         {
           "para": 3,
@@ -1209,7 +1239,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "If they refuse, keep silent about it for a few days.",
+          "en": "If they refuse, keep silent about <u>it</u> for a few days.",
           "zh": "如果他们拒绝了，就先对此保持几天沉默。",
           "words": [
             {
@@ -1280,8 +1310,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "You may have an answer to their worry. Is it because that there isn't enough space? Start a clean-up!",
-          "zh": "你或许能针对他们的顾虑给出解决办法。是因为家里空间不够吗？那就开始大扫除吧！",
+          "en": "You may have an answer to their worry.",
+          "zh": "你或许能针对他们的顾虑给出解决办法。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Is it because that there isn't enough space?",
+          "zh": "是因为家里空间不够吗？",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Start a clean-up!",
+          "zh": "那就开始大扫除吧！",
           "words": [
             {
               "w": "clean-up",
@@ -1554,7 +1596,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "At the same time, even with prices for parking lots in residential areas (居民区) rising, most of their spaces stay idle during workdays.",
+          "en": "At the same time, even with prices for parking lots in residential areas (居民区) rising, most of their spaces stay <u>idle</u> during workdays.",
           "zh": "与此同时，尽管居民区停车场的费用不断上涨，但大部分车位在工作日都处于闲置状态。",
           "words": [
             {
@@ -1867,8 +1909,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "What about the colour in 2024? Pantone, the global authority (全球权威) on colour, chose Peach Fuzz.",
-          "zh": "那么 2024 年的流行色是什么呢？全球色彩权威机构潘通选择了“柔和桃”（Peach Fuzz）。",
+          "en": "What about the colour in 2024?",
+          "zh": "那么 2024 年的流行色是什么呢？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Pantone, the global authority (全球权威) on colour, chose Peach Fuzz.",
+          "zh": "全球色彩权威机构潘通选择了“柔和桃”（Peach Fuzz）。",
           "words": [
             {
               "w": "authority",
@@ -1954,14 +2002,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"It's a warm and comfortable shade. And it's very tactile (有触感的). We feel that at a time like this, tactility is really important — to touch other people and get them into our homes,\" Pantone colour expert Leatrice Eiseman told CNN in a video call.",
-          "zh": "“这是一种温暖舒适的色调，非常有触感。我们觉得在当下这样的时刻，触感极其重要——去触碰他人，欢迎他们走进我们的家。”潘通色彩专家莉亚特里斯·艾斯曼在一次视频通话中告诉 CNN。",
+          "en": "\"It's a warm and comfortable shade. And it's very tactile (有触感的).",
+          "zh": "“这是一种温暖舒适的色调，非常有触感。",
           "words": [
             {
               "w": "shade",
               "pos": "n.",
               "zh": "色调"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "We feel that at a time like this, tactility is really important — to touch other people and get them into our homes,\" Pantone colour expert Leatrice Eiseman told CNN in a video call.",
+          "zh": "我们觉得在当下这样的时刻，触感极其重要——去触碰他人，欢迎他们走进我们的家。”潘通色彩专家莉亚特里斯·艾斯曼在一次视频通话中告诉 CNN。",
+          "words": [
             {
               "w": "expert",
               "pos": "n.",
@@ -1995,7 +2050,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"We think of peach as being a nostalgic (怀旧的) colour,\" said Eiseman. \"More often a woman's colour.\"",
+          "en": "\"We think of peach as being a nostalgic (怀旧的) colour,\" said Eiseman. \"More often a woman's colour.",
           "zh": "“我们常把桃色视作一种怀旧的颜色，”艾斯曼说，“过去它更常被当作女性的颜色。”",
           "words": [
             {
@@ -2007,8 +2062,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "[[45|But it's been changed and put into men's life.]] I think that speaks to the modernity of the shade.",
-          "zh": "但它如今已被改变并融入了男性的生活。我认为这正体现了这种色调的现代感。",
+          "en": "[[45|But it's been changed and put into men's life.]]",
+          "zh": "但它如今已被改变并融入了男性的生活。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "I think that speaks to the modernity of the shade.\"",
+          "zh": "我认为这正体现了这种色调的现代感。",
           "words": []
         },
         {
@@ -3077,8 +3138,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "When I heard the doorbell ring, I jumped from my chair and ran out. But my mother was already at the [[53|door]].",
-          "zh": "当我听到门铃响时，我从椅子上跳起来跑了出去。但妈妈已经站在门口了。",
+          "en": "When I heard the doorbell ring, I jumped from my chair and ran out.",
+          "zh": "当我听到门铃响时，我从椅子上跳起来跑了出去。",
           "words": [
             {
               "w": "doorbell",
@@ -3086,6 +3147,12 @@ window.JINAN_PAPERS.push({
               "zh": "门铃"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "But my mother was already at the [[53|door]].",
+          "zh": "但妈妈已经站在门口了。",
+          "words": []
         },
         {
           "para": 2,
@@ -3160,8 +3227,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "I put the half-dollar coin in his hand and gave him a [[57|hug]]. Running back upstairs, I felt excited but happy.",
-          "zh": "我把五十美分硬币放进他手里，并给了他一个拥抱。跑回楼上时，我既激动又开心。",
+          "en": "I put the half-dollar coin in his hand and gave him a [[57|hug]].",
+          "zh": "我把五十美分硬币放进他手里，并给了他一个拥抱。",
           "words": [
             {
               "w": "hug",
@@ -3169,6 +3236,12 @@ window.JINAN_PAPERS.push({
               "zh": "拥抱"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "Running back upstairs, I felt excited but happy.",
+          "zh": "跑回楼上时，我既激动又开心。",
+          "words": []
         },
         {
           "para": 4,
@@ -3184,8 +3257,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Finally [[58|looking at]] my parents, he said, \"I thought nobody cared. For the last twenty years, I have been so [[59|lonely]].\"",
-          "zh": "最后，他看着我父母说：“我原以为没有人在乎我。过去二十年里，我一直如此孤独。”",
+          "en": "Finally [[58|looking at]] my parents, he said, \"I thought nobody cared.",
+          "zh": "最后，他看着我父母说：“我原以为没有人在乎我。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "For the last twenty years, I have been so [[59|lonely]].",
+          "zh": "过去二十年里，我一直如此孤独。”",
           "words": [
             {
               "w": "lonely",
@@ -3196,14 +3275,26 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"That is the first hug I have ever got. It's hard to believe that somebody [[60|cares]].\"",
-          "zh": "“这是我平生第一次得到拥抱。真不敢相信竟然有人在乎我。”",
+          "en": "That is the first hug I have ever got.",
+          "zh": "“这是我平生第一次得到拥抱。",
           "words": []
         },
         {
           "para": 4,
-          "en": "Jack's life changed that night. When he left our house, he didn't want to die but to [[61|live]].",
-          "zh": "那天晚上杰克的人生彻底改变了。离开我家时，他不再想死，而是想好好活下去。",
+          "en": "It's hard to believe that somebody [[60|cares]].\"",
+          "zh": "真不敢相信竟然有人在乎我。”",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Jack's life changed that night.",
+          "zh": "那天晚上杰克的人生彻底改变了。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "When he left our house, he didn't want to die but to [[61|live]].",
+          "zh": "离开我家时，他不再想死，而是想好好活下去。",
           "words": []
         },
         {
@@ -3533,14 +3624,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "While he [[67|was leaving]] his office, Bill, a night watchman, came in. Bill just came off work.",
-          "zh": "当他正要离开办公室时，夜班保安比尔走了进来。比尔刚刚下班。",
+          "en": "While he [[67|was leaving]] his office, Bill, a night watchman, came in.",
+          "zh": "当他正要离开办公室时，夜班保安比尔走了进来。",
           "words": [
             {
               "w": "night watchman",
               "pos": "phr.",
               "zh": "夜班保安；守夜人"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Bill just came off work.",
+          "zh": "比尔刚刚下班。",
+          "words": [
             {
               "w": "come off work",
               "pos": "phr.",
@@ -3573,14 +3671,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Mr. King was [[69|surprised]] to hear this. He decided [[70|to travel]] by land.",
-          "zh": "金先生听后十分惊讶。他决定改走陆路出行。",
+          "en": "Mr. King was [[69|surprised]] to hear this.",
+          "zh": "金先生听后十分惊讶。",
           "words": [
             {
               "w": "surprised",
               "pos": "adj.",
               "zh": "惊讶的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "He decided [[70|to travel]] by land.",
+          "zh": "他决定改走陆路出行。",
+          "words": [
             {
               "w": "by land",
               "pos": "phr.",
@@ -3590,8 +3695,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Bill's dream came true. That morning, the plane [[71|really]] did crash just after it had taken off.",
-          "zh": "比尔的梦成真了。那天早上，那架飞机刚起飞不久果然坠毁了。",
+          "en": "Bill's dream came true.",
+          "zh": "比尔的梦成真了。",
           "words": [
             {
               "w": "come true",
@@ -3599,6 +3704,12 @@ window.JINAN_PAPERS.push({
               "zh": "成真；实现"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "That morning, the plane [[71|really]] did crash just after it had taken off.",
+          "zh": "那天早上，那架飞机刚起飞不久果然坠毁了。",
+          "words": []
         },
         {
           "para": 3,
@@ -3620,8 +3731,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Mr. King told Bill that a man like him should be fired (开除). Bill didn't understand that and asked, \"Why?\"",
-          "zh": "金先生告诉比尔，像他这样的人应该被开除。比尔不明白，问道：“为什么？”",
+          "en": "Mr. King told Bill that a man like him should be fired (开除).",
+          "zh": "金先生告诉比尔，像他这样的人应该被开除。",
           "words": [
             {
               "w": "fire",
@@ -3631,6 +3742,12 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "Bill didn't understand that and asked, \"Why?\"",
+          "zh": "比尔不明白，问道：“为什么？”",
+          "words": []
+        },
+        {
           "para": 4,
           "en": "Mr. King said, \"Go home and read the letter, and you will know why.\"",
           "zh": "金先生说：“回家读一读这封信，你就会明白原因了。”",
@@ -3638,8 +3755,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Bill didn't open the letter [[74|until]] he got home. After he read it, he became sad.",
-          "zh": "比尔直到回到家才打开那封信。看完信后，他难过极了。",
+          "en": "Bill didn't open the letter [[74|until]] he got home.",
+          "zh": "比尔直到回到家才打开那封信。",
           "words": [
             {
               "w": "not ... until ...",
@@ -3647,6 +3764,12 @@ window.JINAN_PAPERS.push({
               "zh": "直到……才……"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "After he read it, he became sad.",
+          "zh": "看完信后，他难过极了。",
+          "words": []
         },
         {
           "para": 5,

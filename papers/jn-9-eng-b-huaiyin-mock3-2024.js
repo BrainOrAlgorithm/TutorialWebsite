@@ -277,8 +277,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Fun cooking classes at Cooking Club. Visit www.cookingclub.com to sign up for the classes!",
-          "zh": "烹饪俱乐部趣味烹饪课程。访问 www.cookingclub.com 报名参加课程！",
+          "en": "Fun cooking classes at Cooking Club",
+          "zh": "烹饪俱乐部趣味烹饪课程。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Visit www.cookingclub.com to sign up for the classes!",
+          "zh": "访问 www.cookingclub.com 报名参加课程！",
           "words": [
             {
               "w": "sign up for",
@@ -289,7 +295,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Jiaozi magic (Tuesday 5:00 p.m. or Thursday 4:30 p.m.): What fillings do you like in your jiaozi, vegetables, eggs, meat or fish? Do you want to make jiaozi in different colors? Come and join us. Teacher: Mr Li (Tel: 5788766).",
+          "en": "Jiaozi magic (Tuesday 5:00 p.m. or Thursday 4:30 p.m.) What fillings do you like in your jiaozi, vegetables, eggs, meat or fish? Do you want to make jiaozi in different colors? Come and join us. Teacher: Mr Li (Tel: 5788766)",
           "zh": "饺子魔法（周二下午 5:00 或周四下午 4:30）：你喜欢饺子里放什么馅，蔬菜、鸡蛋、肉还是鱼？你想包不同颜色的饺子吗？快来加入我们。授课老师：李老师（电话：5788766）。",
           "words": [
             {
@@ -306,7 +312,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Easy hamburger (Wednesday 5:00 a.m. or Thursday 5:00 a.m.): Making hamburgers is easy! All you need are bread, beef, chicken, lettuce and salad cream. Come and learn how to make hamburgers. Teacher: Mrs Smith (Email: happysmith@sina.com).",
+          "en": "Easy hamburger (Wednesday 5:00 a.m. or Thursday 5:00 a.m.) Making hamburgers is easy! All you need are bread, beef, chicken, lettuce and salad cream. Come and learn how to make hamburgers. Teacher: Mrs Smith (Email: happysmith@sina.com)",
           "zh": "简易汉堡（周三上午 5:00 或周四上午 5:00）：做汉堡很简单！你只需要面包、牛肉、鸡肉、生菜和沙拉酱。快来学习如何制作汉堡。授课老师：史密斯夫人（邮箱：happysmith@sina.com）。",
           "words": [
             {
@@ -323,7 +329,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Tasty zongzi (Monday 5:00 p.m. or Friday 4:30 p.m.): What kind of zongzi do you like, sweet or salty? You can make your own zongzi with different tastes. Teacher: Ms Wang (WeChat: Wang6126).",
+          "en": "Tasty zongzi (Monday 5:00 p.m. or Friday 4:30 p.m.) What kind of zongzi do you like, sweet or salty? You can make your own zongzi with different tastes. Teacher: Ms Wang (WeChat: Wang6126)",
           "zh": "美味粽子（周一下午 5:00 或周五下午 4:30）：你喜欢哪种粽子，甜的还是咸的？你可以制作不同口味的专属粽子。授课老师：王老师（微信：Wang6126）。",
           "words": [
             {
@@ -340,7 +346,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Cupcake fun (Friday 4:00 p.m. or Saturday 2:30 p.m.): Do you like cupcakes? We can teach you how to make all your favorite cupcakes! Teacher: Ms Green (Tel: 5789665).",
+          "en": "Cupcake fun (Friday 4:00 p.m. or Saturday 2:30 p.m.) Do you like cupcakes? We can teach you how to make all your favorite cupcakes! Teacher: Ms Green (Tel: 5789665)",
           "zh": "纸杯蛋糕乐趣（周五下午 4:00 或周六下午 2:30）：你喜欢纸杯蛋糕吗？我们可以教你制作所有你最爱的纸杯蛋糕！授课老师：格林女士（电话：5789665）。",
           "words": [
             {
@@ -1817,7 +1823,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Experts have argued that education's traditional stress on external rewards (such as grades, report cards, and gold stars) undermines any intrinsic motivation that students might already have.",
+          "en": "Experts have argued that education's traditional stress on external rewards (such as grades, report cards, and gold stars) <u>undermines</u> any intrinsic motivation that students might already have.",
           "zh": "专家认为，传统教育对外部奖励（如分数、成绩单和小金星）的过度强调会削弱学生原本可能已经拥有的内在动机。",
           "words": [
             {
@@ -2090,8 +2096,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "____41____",
-          "zh": "【41】新技术或许能解决旧问题。",
+          "en": "[[41|New technology may solve old problems.]]",
+          "zh": "新技术或许能解决旧问题。",
           "words": []
         },
         {
@@ -2162,8 +2168,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "____42____",
-          "zh": "【42】然而，一些人认为交通管制方面将会出现问题。",
+          "en": "[[42|However, some people believe there will be problems with traffic control.]]",
+          "zh": "然而，一些人认为交通管制方面将会出现问题。",
           "words": [
             {
               "w": "traffic control",
@@ -2239,8 +2245,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "____43____",
-          "zh": "【43】缺点是这样的机器非常昂贵。",
+          "en": "[[43|The disadvantage is that such a machine is very expensive.]]",
+          "zh": "缺点是这样的机器非常昂贵。",
           "words": [
             {
               "w": "disadvantage",
@@ -2298,8 +2304,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "____44____",
-          "zh": "【44】而且它甚至可能帮助人们在患病后重新行走。",
+          "en": "[[44|And it even might help people walk again after disease (疾病).]]",
+          "zh": "而且它甚至可能帮助人们在患病后重新行走。",
           "words": [
             {
               "w": "disease",
@@ -2334,8 +2340,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "____45____",
-          "zh": "【45】展望未来，不难想象出一个崭新的未来。",
+          "en": "[[45|Looking ahead, it is not difficult to imagine a future.]]",
+          "zh": "展望未来，不难想象出一个崭新的未来。",
           "words": [
             {
               "w": "look ahead",
@@ -2627,8 +2633,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "A: ____46____",
-          "zh": "A：【46】这趟旅行怎么样？",
+          "en": "A: [[46|How was the trip?]]",
+          "zh": "A：这趟旅行怎么样？",
           "words": []
         },
         {
@@ -2650,8 +2656,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "A: ____47____",
-          "zh": "A：【47】发生什么事了？",
+          "en": "A: [[47|What happened?]]",
+          "zh": "A：发生什么事了？",
           "words": []
         },
         {
@@ -2668,8 +2674,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "A: ____48____ Next time, if possible, you'd better choose the quiet carriage (车厢).",
-          "zh": "A：【48】听起来真糟糕！下次如果可能的话，你最好选择静音车厢。",
+          "en": "A: [[48|Sounds terrible!]] Next time, if possible, you'd better choose the quiet carriage (车厢).",
+          "zh": "A：听起来真糟糕！下次如果可能的话，你最好选择静音车厢。",
           "words": [
             {
               "w": "quiet carriage",
@@ -2680,8 +2686,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 8,
-          "en": "B: The quiet carriage? ____49____",
-          "zh": "B：静音车厢？【49】那是什么？",
+          "en": "B: The quiet carriage? [[49|What's that?]]",
+          "zh": "B：静音车厢？那是什么？",
           "words": []
         },
         {
@@ -2703,8 +2709,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 10,
-          "en": "B: Oh, that's great! ____50____",
-          "zh": "B：哦，那太棒了！【50】我下次要试试那种车厢。",
+          "en": "B: Oh, that's great! [[50|I will try that carriage next time.]]",
+          "zh": "B：哦，那太棒了！我下次要试试那种车厢。",
           "words": []
         },
         {
@@ -3403,8 +3409,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "She has been working at spreading traditional Chinese ____51____ to the world.",
-          "zh": "她一直致力于向世界传播中国传统【51】文化。",
+          "en": "She has been working at spreading traditional Chinese [[51|culture]] to the world.",
+          "zh": "她一直致力于向世界传播中国传统文化。",
           "words": [
             {
               "w": "spread",
@@ -3420,8 +3426,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "She can often be ____52____ on French streets, wearing a silk Han Dynasty-style dress and playing the guzheng to passers-by.",
-          "zh": "人们经常可以在法国街头【52】看到她，身穿丝绸汉服，为路人弹奏古筝。",
+          "en": "She can often be [[52|found]] on French streets, wearing a silk Han Dynasty-style dress and playing the guzheng to passers-by.",
+          "zh": "人们经常可以在法国街头看到她，身穿丝绸汉服，为路人弹奏古筝。",
           "words": [
             {
               "w": "passer-by",
@@ -3432,14 +3438,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Born in 1995, Peng began to learn the guzheng ____53____ she was seven years old.",
-          "zh": "彭静旋出生于 1995 年，【53】当她七岁时就开始学习古筝。",
+          "en": "Born in 1995, Peng began to learn the guzheng [[53|when]] she was seven years old.",
+          "zh": "彭静旋出生于 1995 年，当她七岁时就开始学习古筝。",
           "words": []
         },
         {
           "para": 2,
-          "en": "After ____54____ in France in late 2017, she saw many people do street performances, but few of them knew about ____55____ music.",
-          "zh": "2017 年底【54】抵达法国后，她看到许多人在做街头表演，但其中很少有人了解【55】中国音乐。",
+          "en": "After [[54|arriving]] in France in late 2017, she saw many people do street performances, but few of them knew about [[55|Chinese]] music.",
+          "zh": "2017 年底抵达法国后，她看到许多人在做街头表演，但其中很少有人了解中国音乐。",
           "words": [
             {
               "w": "street performance",
@@ -3450,8 +3456,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "So she decided to play the guzheng on the ____56____.",
-          "zh": "于是她决定到【56】街头弹奏古筝。",
+          "en": "So she decided to play the guzheng on the [[56|streets]].",
+          "zh": "于是她决定到街头弹奏古筝。",
           "words": []
         },
         {
@@ -3468,8 +3474,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"I was very ____57____ at that time, but a lot of people said they enjoyed my performance,\" Peng said.",
-          "zh": "“那时我非常【57】紧张，但很多人都说他们很喜欢我的表演，”彭静旋说。",
+          "en": "\"I was very [[57|nervous]] at that time, but a lot of people said they enjoyed my performance,\" Peng said.",
+          "zh": "“那时我非常紧张，但很多人都说他们很喜欢我的表演，”彭静旋说。",
           "words": [
             {
               "w": "nervous",
@@ -3480,8 +3486,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Then she started to ____58____ during weekends and holidays.",
-          "zh": "随后，她开始在周末和节假日进行【58】表演。",
+          "en": "Then she started to [[58|perform]] during weekends and holidays.",
+          "zh": "随后，她开始在周末和节假日进行表演。",
           "words": [
             {
               "w": "perform",
@@ -3492,8 +3498,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "After being asked plenty of times by local people about the guzheng, Peng now carries a book that ____59____ the instrument to foreigners.",
-          "zh": "在被当地人多次问起关于古筝的问题后，彭静旋现在随身带着一本向外国人【59】介绍这种乐器的书。",
+          "en": "After being asked plenty of times by local people about the guzheng, Peng now carries a book that [[59|explains]] the instrument to foreigners.",
+          "zh": "在被当地人多次问起关于古筝的问题后，彭静旋现在随身带着一本向外国人介绍这种乐器的书。",
           "words": [
             {
               "w": "plenty of",
@@ -3509,8 +3515,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Later, she posted her first video of playing the guzheng online and it spread ____60____.",
-          "zh": "后来，她将自己弹奏古筝的第一段视频发到网上，视频【60】迅速传播开来。",
+          "en": "Later, she posted her first video of playing the guzheng online and it spread [[60|quickly]].",
+          "zh": "后来，她将自己弹奏古筝的第一段视频发到网上，视频迅速传播开来。",
           "words": [
             {
               "w": "post",
@@ -3557,8 +3563,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "More and more people show great ____61____ in the guzheng after watching Peng's performances.",
-          "zh": "观看彭静旋的表演后，越来越多的人对古筝表现出极大的【61】兴趣。",
+          "en": "More and more people show great [[61|interest]] in the guzheng after watching Peng's performances.",
+          "zh": "观看彭静旋的表演后，越来越多的人对古筝表现出极大的兴趣。",
           "words": [
             {
               "w": "show interest in",
@@ -3569,8 +3575,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"People come to me and praise me ____62____ the beauty of the guzheng and the music.",
-          "zh": "“人们走到我身边，【62】因古筝和音乐之美而称赞我。",
+          "en": "\"People come to me and praise me [[62|for]] the beauty of the guzheng and the music.",
+          "zh": "“人们走到我身边，因古筝和音乐之美而称赞我。",
           "words": [
             {
               "w": "praise sb. for",
@@ -3581,8 +3587,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Every time they ask me which ____63____ the guzheng comes from, I am very happy to tell ____64____ it's from China.\"",
-          "zh": "每次他们问我古筝来自哪个【63】国家时，我都很高兴告诉【64】他们它来自中国。”",
+          "en": "Every time they ask me which [[63|country]] the guzheng comes from, I am very happy to tell [[64|them]] it's from China.\"",
+          "zh": "每次他们问我古筝来自哪个国家时，我都很高兴告诉他们它来自中国。”",
           "words": [
             {
               "w": "come from",
@@ -3622,8 +3628,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "I hope to play a ____65____ role in making Chinese music known by the world.\" said Peng.",
-          "zh": "我希望能为让世界了解中国音乐发挥【65】更大的作用。”彭静旋说。",
+          "en": "I hope to play a [[65|bigger]] role in making Chinese music known by the world.\" said Peng.",
+          "zh": "我希望能为让世界了解中国音乐发挥更大的作用。”彭静旋说。",
           "words": [
             {
               "w": "play a role in",
@@ -3885,8 +3891,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "After studying for a long time, my brother Micky has now graduated and we are very (66)______ (luck) to have a doctor in the family!",
-          "zh": "经过长时间的学习，我的哥哥米基如今毕业了，家里有了一名医生，我们感到非常【66】幸运！",
+          "en": "After studying for a long time, my brother Micky has now graduated and we are very [[66|lucky]] to have a doctor in the family!",
+          "zh": "经过长时间的学习，我的哥哥米基如今毕业了，家里有了一名医生，我们感到非常幸运！",
           "words": [
             {
               "w": "graduate",
@@ -3914,8 +3920,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "No one in the family has ever studied medicine before—it's so difficult and takes such a long time (67)______ (study).",
-          "zh": "家里以前从未有人学过医——它太难了，而且要花很长时间【67】去学习。",
+          "en": "No one in the family has ever studied medicine before—it's so difficult and takes such a long time [[67|to study]].",
+          "zh": "家里以前从未有人学过医——它太难了，而且要花很长时间去学习。",
           "words": [
             {
               "w": "medicine",
@@ -3938,8 +3944,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "As well as this, we have a doctor of our own to ask (68)______ any medical problems we have!",
-          "zh": "除此之外，我们还有了自己的专属医生，可以【68】咨询我们遇到的任何医疗问题！",
+          "en": "As well as this, we have a doctor of our own to ask [[68|about]] any medical problems we have!",
+          "zh": "除此之外，我们还有了自己的专属医生，可以咨询我们遇到的任何医疗问题！",
           "words": [
             {
               "w": "as well as",
@@ -3961,8 +3967,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "I think Micky will make (69)______ excellent doctor.",
-          "zh": "我认为米基会成为【69】一名出色的医生。",
+          "en": "I think Micky will make [[69|an]] excellent doctor.",
+          "zh": "我认为米基会成为一名出色的医生。",
           "words": [
             {
               "w": "excellent",
@@ -3973,8 +3979,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "He's patient and understanding, and he (70)______ (care) a lot about people.",
-          "zh": "他有耐心又善解人意，而且非常【70】关心他人。",
+          "en": "He's patient and understanding, and he [[70|cares]] a lot about people.",
+          "zh": "他有耐心又善解人意，而且非常关心他人。",
           "words": [
             {
               "w": "understanding",
@@ -3990,8 +3996,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "He (71)______ (help) at car accidents and done some small operations (手术).",
-          "zh": "他已经在车祸现场【71】帮过忙，还做过一些小手术。",
+          "en": "He [[71|has helped]] at car accidents and done some small operations (手术).",
+          "zh": "他已经在车祸现场帮过忙，还做过一些小手术。",
           "words": [
             {
               "w": "operation",
@@ -4031,8 +4037,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Micky says he wants to work in hospitals where he can help people with different (72)______ (ill).",
-          "zh": "米基说他想在医院工作，在那里他可以帮助患有不同【72】疾病的人。",
+          "en": "Micky says he wants to work in hospitals where he can help people with different [[72|illnesses]].",
+          "zh": "米基说他想在医院工作，在那里他可以帮助患有不同疾病的人。",
           "words": [
             {
               "w": "illness",
@@ -4055,8 +4061,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "In (73)______ (I) opinion, it's wonderful if you can have a job that you (74)______ (real) enjoy and Micky has found one.",
-          "zh": "在【73】我看来，如果你能拥有一份你【74】真正喜爱的工作，那就太棒了，而米基已经找到了。",
+          "en": "In [[73|my]] opinion, it's wonderful if you can have a job that you [[74|really]] enjoy and Micky has found one.",
+          "zh": "在我看来，如果你能拥有一份你真正喜爱的工作，那就太棒了，而米基已经找到了。",
           "words": [
             {
               "w": "in one's opinion",
@@ -4067,8 +4073,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "I just hope he isn't (75)______ busy that the rest of us have to make an appointment (预约) to say hello.",
-          "zh": "我只希望他不要【75】如此忙碌，以至于我们其余人想打个招呼都得提前预约。",
+          "en": "I just hope he isn't [[75|so]] busy that the rest of us have to make an appointment (预约) to say hello.",
+          "zh": "我只希望他不要如此忙碌，以至于我们其余人想打个招呼都得提前预约。",
           "words": [
             {
               "w": "make an appointment",

@@ -256,8 +256,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Patient (病人) — Name: William Smith | Gender (性别): Male (男性) | Date of birth: July 19th, 1980",
-          "zh": "病人信息 — 姓名：William Smith｜性别：男性｜出生日期：1980年7月19日",
+          "en": "Patient (病人) · Name: William Smith; Gender (性别): Male (男性); Date of birth: July 19th, 1980",
+          "zh": "病人信息 — 姓名：William Smith；性别：男性；出生日期：1980年7月19日",
           "words": [
             {
               "w": "patient",
@@ -358,8 +358,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Cost: Medicine: 128 yuan | Service: 8 yuan",
-          "zh": "费用：药费 128 元｜服务费 8 元",
+          "en": "Cost: Medicine: 128 yuan; Service: 8 yuan",
+          "zh": "费用：药费 128 元；服务费 8 元",
           "words": [
             {
               "w": "cost",
@@ -375,8 +375,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Signature (签名): Charles Schulz | Date: April 10th, 2025",
-          "zh": "签名：Charles Schulz｜日期：2025年4月10日",
+          "en": "Signature (签名): Charles Schulz; Date: April 10th, 2025",
+          "zh": "签名：Charles Schulz；日期：2025年4月10日",
           "words": [
             {
               "w": "signature",
@@ -1809,7 +1809,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "While having fun together, they made **panting** sounds, almost like they were out of breath, which reminded Winkler of quiet laughter.",
+          "en": "While having fun together, they made panting sounds, almost like they were out of breath, which reminded Winkler of quiet laughter.",
           "zh": "它们一起开心玩耍时会发出气喘吁吁的声音，几乎像上气不接下气一样，这让 Winkler 想起了轻柔的笑声。",
           "words": [
             {
@@ -4117,7 +4117,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "After some time his dad said kindly, \"Do you know [[71|why]]I am here today, my dear son?\"",
+          "en": "After some time his dad said kindly, \"Do you know [[71|why]] I am here today, my dear son?\"",
           "zh": "过了一会儿，爸爸亲切地说：“亲爱的儿子，你知道我今天为什么来这里吗？”",
           "words": [
             {

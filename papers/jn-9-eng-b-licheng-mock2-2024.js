@@ -303,8 +303,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The Underwater Museum — Time: July 5—10 | Age: 8—18 | Ticket: ¥50",
-          "zh": "海底博物馆 —— 时间：7 月 5 日—10 日 | 年龄：8—18 岁 | 门票：50 元",
+          "en": "The Underwater Museum · Time: July 5—10; Age: 8—18; Ticket: ¥50",
+          "zh": "海底博物馆 —— 时间：7 月 5 日—10 日；年龄：8—18 岁；门票：50 元",
           "words": [
             {
               "w": "underwater",
@@ -357,8 +357,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The Museum of Movies — Time: July 16—21 | Age: 8—15 | Ticket: ¥20",
-          "zh": "电影博物馆 —— 时间：7 月 16 日—21 日 | 年龄：8—15 岁 | 门票：20 元",
+          "en": "The Museum of Movies · Time: July 16—21; Age: 8—15; Ticket: ¥20",
+          "zh": "电影博物馆 —— 时间：7 月 16 日—21 日；年龄：8—15 岁；门票：20 元",
           "words": []
         },
         {
@@ -393,8 +393,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The China (瓷器) Museum of the Song Dynasty — Time: August 3—8 | Age: 12—18 | Ticket: free",
-          "zh": "宋代瓷器博物馆 —— 时间：8 月 3 日—8 日 | 年龄：12—18 岁 | 门票：免费",
+          "en": "The China (瓷器) Museum of the Song Dynasty · Time: August 3—8; Age: 12—18; Ticket: free",
+          "zh": "宋代瓷器博物馆 —— 时间：8 月 3 日—8 日；年龄：12—18 岁；门票：免费",
           "words": [
             {
               "w": "china",
@@ -439,8 +439,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Come and have fun with your friends! It is open every day except Monday.",
-          "zh": "快来和朋友们一起玩得开心吧！除周一外每天开放。",
+          "en": "Come and have fun with your friends!",
+          "zh": "快来和朋友们一起玩得开心吧！",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "It is open every day except Monday.",
+          "zh": "除周一外每天开放。",
           "words": [
             {
               "w": "except",
@@ -451,8 +457,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Suining Science and Technology Museum — Time: August 23—28 | Age: over 6 | Ticket: free",
-          "zh": "遂宁科技馆 —— 时间：8 月 23 日—28 日 | 年龄：6 岁以上 | 门票：免费",
+          "en": "Suining Science and Technology Museum · Time: August 23—28; Age: over 6; Ticket: free",
+          "zh": "遂宁科技馆 —— 时间：8 月 23 日—28 日；年龄：6 岁以上；门票：免费",
           "words": [
             {
               "w": "technology",
@@ -777,7 +783,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Although Jerry had achieved great success, he didn't feel fulfilled.",
+          "en": "Although Jerry had achieved great success, he didn't feel <u>fulfilled</u>.",
           "zh": "尽管杰里取得了巨大的成功，但他并没有感到满足。",
           "words": [
             {
@@ -794,8 +800,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "He asked himself, \"Is it enough to climb the highest mountains? Am I doing something helpful? How can I turn my adventures into something that can help the world?\"",
-          "zh": "他问自己：“攀登最高峰就够了吗？我正在做有益的事吗？我怎样才能把自己的探险变成能帮助世界的事情呢？”",
+          "en": "He asked himself, \"Is it enough to climb the highest mountains?",
+          "zh": "他问自己：“攀登最高峰就够了吗？",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Am I doing something helpful?",
+          "zh": "我正在做有益的事吗？",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "How can I turn my adventures into something that can help the world?\"",
+          "zh": "我怎样才能把自己的探险变成能帮助世界的事情呢？”",
           "words": [
             {
               "w": "turn ... into ...",
@@ -835,8 +853,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Jerry thought himself could do something to help. He then came up with an idea.",
-          "zh": "杰里觉得自己可以帮上忙。随后他想出了一个主意。",
+          "en": "Jerry thought himself could do something to help.",
+          "zh": "杰里觉得自己可以帮上忙。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "He then came up with an idea.",
+          "zh": "随后他想出了一个主意。",
           "words": [
             {
               "w": "come up with",
@@ -1347,8 +1371,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Most people had never thought that whales could communicate through songs. But after hearing the album, they began to think differently.",
-          "zh": "大多数人从未想过鲸鱼能通过歌声交流。但听过这张唱片后，他们开始有了不同的想法。",
+          "en": "Most people had never thought that whales could communicate through songs.",
+          "zh": "大多数人从未想过鲸鱼能通过歌声交流。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "But after hearing the album, they began to think differently.",
+          "zh": "但听过这张唱片后，他们开始有了不同的想法。",
           "words": []
         },
         {
@@ -1774,7 +1804,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The researchers believed such VR experiences made it possible to engage, educate and empower the young.",
+          "en": "The researchers believed such VR experiences made it possible to <u>engage</u>, educate and empower the young.",
           "zh": "研究人员认为，这类 VR 体验使吸引、教育并赋能青少年成为可能。",
           "words": [
             {
@@ -1844,8 +1874,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"Children don't need to be always waiting for help in disasters. With these VR experiences, we can make children understand the risks and realize they can help,\" said Weber.",
-          "zh": "韦伯说：“孩子们在灾难中不必总是一味等待救援。借助这些 VR 体验，我们可以让孩子认清风险，并意识到自己也能帮上忙。”",
+          "en": "\"Children don't need to be always waiting for help in disasters.",
+          "zh": "韦伯说：“孩子们在灾难中不必总是一味等待救援。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "With these VR experiences, we can make children understand the risks and realize they can help,\" said Weber.",
+          "zh": "借助这些 VR 体验，我们可以让孩子认清风险，并意识到自己也能帮上忙。”",
           "words": [
             {
               "w": "risk",
@@ -2002,14 +2038,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Every country has its typical animals. Some animals can even stand for (代表) the country.",
-          "zh": "每个国家都有自己具有代表性的动物。有些动物甚至可以代表这个国家。",
+          "en": "Every country has its typical animals.",
+          "zh": "每个国家都有自己具有代表性的动物。",
           "words": [
             {
               "w": "typical",
               "pos": "adj.",
               "zh": "典型的；有代表性的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Some animals can even stand for (代表) the country.",
+          "zh": "有些动物甚至可以代表这个国家。",
+          "words": [
             {
               "w": "stand for",
               "pos": "phr.",
@@ -2084,8 +2127,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "In China, the dragon is an amazing animal. Even now we call ourselves descendants of the dragon, and we are proud of it.",
-          "zh": "在中国，龙是一种神奇而伟大的动物。直到今天我们仍称自己为“龙的传人”，并为此感到自豪。",
+          "en": "In China, the dragon is an amazing animal.",
+          "zh": "在中国，龙是一种神奇而伟大的动物。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Even now we call ourselves descendants of the dragon, and we are proud of it.",
+          "zh": "直到今天我们仍称自己为“龙的传人”，并为此感到自豪。",
           "words": [
             {
               "w": "be proud of",
@@ -2120,8 +2169,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Dogs are humans' good friends. But there are many bad common sayings about dogs in China, for example, \"A dog looks down on other people\".",
-          "zh": "狗是人类的好朋友。但在中国有许多关于狗的贬义俗语，比如“狗眼看人低”。",
+          "en": "Dogs are humans' good friends.",
+          "zh": "狗是人类的好朋友。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "But there are many bad common sayings about dogs in China, for example, \"A dog looks down on other people\".",
+          "zh": "但在中国有许多关于狗的贬义俗语，比如“狗眼看人低”。",
           "words": [
             {
               "w": "common saying",
@@ -3251,8 +3306,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"Congratulations, Cathy! You did it!\" she announced while she was upside down.",
-          "zh": "“祝贺你，凯西！你做到了！”她倒立着大声宣布。",
+          "en": "\"Congratulations, Cathy!",
+          "zh": "“祝贺你，凯西！",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "You did it!\" she announced while she was upside down.",
+          "zh": "你做到了！”她倒立着大声宣布。",
           "words": [
             {
               "w": "announce",
@@ -3268,8 +3329,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "The whole class [[54|cheered]]! Ms. Miller presented Cathy with her prize.",
-          "zh": "全班顿时欢呼起来！米勒老师把奖品颁给了凯西。",
+          "en": "The whole class [[54|cheered]]!",
+          "zh": "全班顿时欢呼起来！",
           "words": [
             {
               "w": "cheer",
@@ -3280,14 +3341,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
+          "en": "Ms. Miller presented Cathy with her prize.",
+          "zh": "米勒老师把奖品颁给了凯西。",
+          "words": []
+        },
+        {
+          "para": 5,
           "en": "It was a dictionary with the words: To Cathy Carter, for her perfect score in [[55|spelling]].",
           "zh": "那是一本词典，上面题写着：赠予凯西·卡特，表彰她在拼写测验中取得的满分成绩。",
           "words": []
         },
         {
           "para": 6,
-          "en": "As soon as she arrived home, Cathy showed Mom her spelling test paper and prize with [[56|excitement]]. \"Well done, Cathy.\" Mom hugged her.",
-          "zh": "一回到家，凯西就兴奋地把拼写试卷和奖品拿给妈妈看。“干得漂亮，凯西。”妈妈拥抱了她。",
+          "en": "As soon as she arrived home, Cathy showed Mom her spelling test paper and prize with [[56|excitement]].",
+          "zh": "一回到家，凯西就兴奋地把拼写试卷和奖品拿给妈妈看。",
           "words": [
             {
               "w": "as soon as",
@@ -3302,9 +3369,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 6,
+          "en": "\"Well done, Cathy.\"",
+          "zh": "“干得漂亮，凯西。”",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Mom hugged her.",
+          "zh": "妈妈拥抱了她。",
+          "words": []
+        },
+        {
           "para": 7,
-          "en": "Cathy was so happy that she lifted up her cat and said to him, \"Can you spell nicely, Jasper? And quickly and honesly, and...\"",
-          "zh": "凯西高兴得抱起自己的小猫，对它说：“贾斯珀，你会拼 nicely 吗？还有 quickly 和 honesly，还有……”",
+          "en": "Cathy was so happy that she lifted up her cat and said to him, \"Can you spell nicely, Jasper?",
+          "zh": "凯西高兴得抱起自己的小猫，对它说：“贾斯珀，你会拼 nicely 吗？",
           "words": [
             {
               "w": "lift up",
@@ -3314,14 +3393,32 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 8,
-          "en": "Honesly? H-O-N-E-S-L-Y! Cathy threw the test paper [[57|into]] her schoolbag, rushed to her room and fell onto her bed.",
-          "zh": "Honesly？H-O-N-E-S-L-Y！凯西一把把试卷扔进书包，冲进房间倒在床上。",
+          "para": 7,
+          "en": "And quickly and honesly, and...\"",
+          "zh": "还有 quickly 和 honesly，还有……”",
           "words": []
         },
         {
           "para": 8,
-          "en": "She thought to [[58|herself]] again and again, \"How could she tell the class she shouldn't have got the prize after all?\"",
+          "en": "Honesly?",
+          "zh": "Honesly？",
+          "words": []
+        },
+        {
+          "para": 8,
+          "en": "H-O-N-E-S-L-Y!",
+          "zh": "H-O-N-E-S-L-Y！",
+          "words": []
+        },
+        {
+          "para": 8,
+          "en": "Cathy threw the test paper [[57|into]] her schoolbag, rushed to her room and fell onto her bed.",
+          "zh": "凯西一把把试卷扔进书包，冲进房间倒在床上。",
+          "words": []
+        },
+        {
+          "para": 8,
+          "en": "She thought to [[58|herself]] again and again, \"How could she tell the class she shouldn't have got the prize after all?",
           "zh": "她一遍又一遍地暗自思忖：“她怎么能告诉全班同学，自己根本不该拿这个奖呢？”",
           "words": [
             {
@@ -3338,8 +3435,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 8,
-          "en": "\"Shouldn't Ms. Miller have been more [[59|careful]] when grading her test? It wasn't her fault that Ms. Miller had given her the prize.\"",
-          "zh": "“米勒老师批改试卷时难道不该更细心些吗？老师把奖颁给了她，这又不是她的错。”",
+          "en": "Shouldn't Ms. Miller have been more [[59|careful]] when grading her test?",
+          "zh": "“米勒老师批改试卷时难道不该更细心些吗？",
+          "words": []
+        },
+        {
+          "para": 8,
+          "en": "It wasn't her fault that Ms. Miller had given her the prize.",
+          "zh": "老师把奖颁给了她，这又不是她的错。”",
           "words": [
             {
               "w": "fault",
@@ -3350,14 +3453,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 8,
-          "en": "\"If she put the missing 't' back in, [[60|no one]] would know...\"",
+          "en": "If she put the missing 't' back in, [[60|no one]] would know...\"",
           "zh": "“如果她把漏掉的字母 t 补写上去，就没有人会知道……”",
           "words": []
         },
         {
           "para": 9,
-          "en": "The next morning, Cathy got to school [[61|earlier]] than usual. Ms. Miller was unlocking the classroom.",
-          "zh": "第二天早上，凯西比平时更早来到学校。米勒老师正在开教室门。",
+          "en": "The next morning, Cathy got to school [[61|earlier]] than usual.",
+          "zh": "第二天早上，凯西比平时更早来到学校。",
+          "words": []
+        },
+        {
+          "para": 9,
+          "en": "Ms. Miller was unlocking the classroom.",
+          "zh": "米勒老师正在开教室门。",
           "words": [
             {
               "w": "unlock",
@@ -3368,8 +3477,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 9,
-          "en": "\"I can't keep this. I misspelled 'honestly' and you didn't [[62|catch]] it,\" Cathy said with her head down, giving her teacher the spelling paper and the dictionary.",
-          "zh": "“我不能留着它。我把 honestly 拼错了，您当时没有察觉出来，”凯西低着头说，把拼写试卷和词典递给了老师。",
+          "en": "\"I can't keep this.",
+          "zh": "“我不能留着它。",
+          "words": []
+        },
+        {
+          "para": 9,
+          "en": "I misspelled 'honestly' and you didn't [[62|catch]] it,\" Cathy said with her head down, giving her teacher the spelling paper and the dictionary.",
+          "zh": "我把 honestly 拼错了，您当时没有察觉出来，”凯西低着头说，把拼写试卷和词典递给了老师。",
           "words": [
             {
               "w": "misspell",
@@ -3409,8 +3524,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 11,
-          "en": "Cathy felt [[65|surprised]]. \"I get to keep this? Honestly?\"",
-          "zh": "凯西感到非常惊讶：“我还能留着它？真的吗？”",
+          "en": "Cathy felt [[65|surprised]]. \"I get to keep this?",
+          "zh": "凯西感到非常惊讶：“我还能留着它？",
           "words": [
             {
               "w": "surprised",
@@ -3418,6 +3533,12 @@ window.JINAN_PAPERS.push({
               "zh": "惊讶的"
             }
           ]
+        },
+        {
+          "para": 11,
+          "en": "Honestly?\"",
+          "zh": "真的吗？”",
+          "words": []
         },
         {
           "para": 12,

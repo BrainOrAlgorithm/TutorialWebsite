@@ -1155,8 +1155,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "WHEN: May 7th • 5 p.m.—9 p.m. | June 5th • 9 a.m.—11:30 a.m. or 2:30 p.m.—5:00 p.m. (the same in the morning and in the afternoon) | June 17th • 8 a.m.—12:30 a.m.",
-          "zh": "课程时间：5月7日（17:00—21:00）｜6月5日（9:00—11:30或14:30—17:00，上下午课程内容相同）｜6月17日（上午8:00—12:30）。",
+          "en": "WHEN: - May 7th • 5 p.m.—9 p.m. - June 5th • 9 a.m.—11:30 a.m. or 2:30 p.m.—5:00 p.m. (the same in the morning and in the afternoon) · June 17th • 8 a.m.—12:30 a.m.",
+          "zh": "课程时间：5月7日（17:00—21:00）；6月5日（9:00—11:30或14:30—17:00，上下午课程内容相同）；6月17日（上午8:00—12:30）。",
           "words": []
         },
         {
@@ -1173,7 +1173,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "If you would like to book (预定) the courses, you can visit our website: Http://mentalhealth.com OR send an email to JessicaBrown@highschools.org OR visit Ms. Brown's office—3500 Mountain Li Dr. Green Ave.",
+          "en": "If you would like to book (预定) the courses, you can visit our website: <u>Http://mentalhealth.com</u> · OR send an email to <u>JessicaBrown@highschools.org</u> · OR visit Ms. Brown's office—3500 Mountain Li Dr. Green Ave.",
           "zh": "如果你想预定课程，可以访问我们的网站 Http://mentalhealth.com，或发电子邮件至 JessicaBrown@highschools.org，或前往格林大道历山路3500号的布朗女士办公室。",
           "words": [
             {
@@ -1491,14 +1491,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "One day after finishing her daily work, she went into the freezer (冷藏库) to check (检查) some meat needed for the next day. Unluckily, the door closed itself behind her, locking her inside.",
-          "zh": "一天结束日常工作后，她走进冷藏库检查第二天所需的肉。不幸的是，门在她身后自动关上了，把她锁在了里面。",
+          "en": "One day after finishing her daily work, she went into the freezer (冷藏库) to check (检查) some meat needed for the next day.",
+          "zh": "一天结束日常工作后，她走进冷藏库检查第二天所需的肉。",
           "words": [
             {
               "w": "freezer",
               "pos": "n.",
               "zh": "冷藏库；冰柜"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Unluckily, the door closed itself behind her, locking her inside.",
+          "zh": "不幸的是，门在她身后自动关上了，把她锁在了里面。",
+          "words": [
             {
               "w": "unluckily",
               "pos": "adv.",
@@ -1525,8 +1532,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Most of the workers had already left. And from outside, it was impossible to hear the sounds coming from the closed freezer.",
-          "zh": "大多数员工已经离开了。而且从外面根本不可能听到密闭冷藏库里传出的声音。",
+          "en": "Most of the workers had already left.",
+          "zh": "大多数员工已经离开了。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "And from outside, it was impossible to hear the sounds coming from the closed freezer.",
+          "zh": "而且从外面根本不可能听到密闭冷藏库里传出的声音。",
           "words": [
             {
               "w": "impossible",
@@ -1537,8 +1550,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Three hours later, when she was about to pass out (昏迷), the hotel doorkeeper finally opened the door. That day, she was amazingly saved from death.",
-          "zh": "三小时后，就在她快要昏迷时，酒店门卫终于打开了门。那天，她奇迹般地逃离了死神。",
+          "en": "Three hours later, when she was about to pass out (昏迷), the hotel doorkeeper finally opened the door.",
+          "zh": "三小时后，就在她快要昏迷时，酒店门卫终于打开了门。",
           "words": [
             {
               "w": "pass out",
@@ -1554,14 +1567,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
+          "en": "That day, she was amazingly saved from death.",
+          "zh": "那天，她奇迹般地逃离了死神。",
+          "words": []
+        },
+        {
+          "para": 3,
           "en": "Later, she asked the doorkeeper how he came to open the door, as it was not part of his daily work.",
           "zh": "后来，她问门卫怎么会来开门，因为这并不是他的日常工作。",
           "words": []
         },
         {
           "para": 3,
-          "en": "The doorkeeper explained, \"I have been working at this hotel for 20 years and hundreds of workers come in and out every day. You are one of the few people who say hi to me in the morning and say goodbye to me at night. Many people never noticed me.\"",
-          "zh": "门卫解释说：“我在这家酒店工作了20年，每天有几百名员工进出。你是极少数早上向我问好、晚上向我道别的人之一。许多人从未注意过我。”",
+          "en": "The doorkeeper explained, \"I have been working at this hotel for 20 years and hundreds of workers come in and out every day.",
+          "zh": "门卫解释说：“我在这家酒店工作了20年，每天有几百名员工进出。",
           "words": [
             {
               "w": "explain",
@@ -1572,8 +1591,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"But today when you reported for work, you greeted me as usual with a 'Hi'. But this evening, I noticed that I didn't hear your usual 'Goodbye. See you tomorrow.' That's when I knew something was wrong and decided to check around.\"",
-          "zh": "“今天你来报到上班时，照常对我说了声‘嗨’。但今晚我注意到没有听到你常说的‘再见，明天见’。那时我就知道出事了，决定四处查看。”",
+          "en": "You are one of the few people who say hi to me in the morning and say goodbye to me at night.",
+          "zh": "你是极少数早上向我问好、晚上向我道别的人之一。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Many people never noticed me.",
+          "zh": "许多人从未注意过我。”",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "But today when you reported for work, you greeted me as usual with a 'Hi'.",
+          "zh": "“今天你来报到上班时，照常对我说了声‘嗨’。",
           "words": [
             {
               "w": "greet",
@@ -1589,7 +1620,19 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"I always look forward to your 'Hi' and 'Goodbye' because they tell me that I'm an important person.\"",
+          "en": "But this evening, I noticed that I didn't hear your usual 'Goodbye. See you tomorrow.'",
+          "zh": "但今晚我注意到没有听到你常说的‘再见，明天见’。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "That's when I knew something was wrong and decided to check around.",
+          "zh": "那时我就知道出事了，决定四处查看。”",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I always look forward to your 'Hi' and 'Goodbye' because they tell me that I'm an important person.\"",
           "zh": "“我一直期待着你的‘嗨’和‘再见’，因为它们告诉我，我是一个重要的人。”",
           "words": [
             {
@@ -1913,14 +1956,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "However, this habit, known as using food to comfort feelings, seems to make it easier for children to eat more when they feel unhappy. Over time, eating too much will affect (影响) children's health in both mind and body.",
-          "zh": "然而，这种被称为“用食物安抚情绪”的习惯，似乎会让孩子在不开心时更容易吃得更多。久而久之，吃得太多会影响孩子的身心健康。",
+          "en": "However, this habit, known as using food to comfort feelings, seems to make it easier for children to eat more when they feel unhappy.",
+          "zh": "然而，这种被称为“用食物安抚情绪”的习惯，似乎会让孩子在不开心时更容易吃得更多。",
           "words": [
             {
               "w": "comfort",
               "pos": "v.",
               "zh": "安慰；抚慰"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Over time, eating too much will affect (影响) children's health in both mind and body.",
+          "zh": "久而久之，吃得太多会影响孩子的身心健康。",
+          "words": [
             {
               "w": "affect",
               "pos": "v.",
@@ -1952,14 +2002,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Instead, she advises children to learn to experience feelings of being bored without eating to feel better. She also advises that parents help children focus on (专注) other things when they feel bored, or change the home food environment to make it less possible for children to eat when bored.",
-          "zh": "相反，她建议孩子学会在不借助进食的情况下体会无聊感。她还建议家长在孩子无聊时帮他们专注于其他事情，或改变家庭食物环境以降低他们无聊时吃东西的可能。",
+          "en": "Instead, she advises children to learn to experience feelings of being bored without eating to feel better.",
+          "zh": "相反，她建议孩子学会在不借助进食的情况下体会无聊感。",
           "words": [
             {
               "w": "advise",
               "pos": "v.",
               "zh": "建议"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "She also advises that parents help children focus on (专注) other things when they feel bored, or change the home food environment to make it less possible for children to eat when bored.",
+          "zh": "她还建议家长在孩子无聊时帮他们专注于其他事情，或改变家庭食物环境以降低他们无聊时吃东西的可能。",
+          "words": [
             {
               "w": "focus on",
               "pos": "phr.",
@@ -1981,14 +2038,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Although it's easy to use food as a way to help children, using food for comfort might cause stronger food cravings (欲望) when they feel upset later. Parents and caregivers should remember that this quick fix could bring future problems.",
-          "zh": "尽管用食物安抚孩子很容易做到，但这样做可能会让他们以后心烦时产生更强烈的食欲。父母和照料者应当记住，这种权宜之计可能会带来未来的问题。",
+          "en": "Although it's easy to use food as a way to help children, using food for comfort might cause stronger food cravings (欲望) when they feel upset later.",
+          "zh": "尽管用食物安抚孩子很容易做到，但这样做可能会让他们以后心烦时产生更强烈的食欲。",
           "words": [
             {
               "w": "craving",
               "pos": "n.",
               "zh": "强烈渴望；欲望"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Parents and caregivers should remember that this quick fix could bring future problems.",
+          "zh": "父母和照料者应当记住，这种权宜之计可能会带来未来的问题。",
+          "words": [
             {
               "w": "quick fix",
               "pos": "phr.",
@@ -2308,8 +2372,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "We then fill another bottle with Voluntary Tasks. These are things that we do for others, we may not enjoy, but we do them anyway. This bottle gets filled with tasks like taking children to activities, cooking family meals, and washing clothes for family members. Those bottles are very important because it will be a problem if we don't fill them each day.",
-          "zh": "然后我们用志愿任务填满另一个瓶子。这些是我们为他人所做的事，我们可能并不喜欢，但还是会去做。这个瓶子里装着送孩子参加活动、为家人做饭和洗衣服等任务。这两个瓶子非常重要，因为每天不装满它们就会出问题。",
+          "en": "We then fill another bottle with Voluntary Tasks.",
+          "zh": "然后我们用志愿任务填满另一个瓶子。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "These are things that we do for others, we may not enjoy, but we do them anyway.",
+          "zh": "这些是我们为他人所做的事，我们可能并不喜欢，但还是会去做。",
           "words": [
             {
               "w": "anyway",
@@ -2319,21 +2389,46 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 3,
-          "en": "However, we often forget to fill the third bottle—the Happiness Bottle. This is the bottle that we fill with activities that make us happy.",
-          "zh": "然而，我们常常忘记填满第三个瓶子——快乐瓶。这是用来装那些让我们开心活动的瓶子。",
+          "para": 2,
+          "en": "This bottle gets filled with tasks like taking children to activities, cooking family meals, and washing clothes for family members.",
+          "zh": "这个瓶子里装着送孩子参加活动、为家人做饭和洗衣服等任务。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Those bottles are very important because it will be a problem if we don't fill them each day.",
+          "zh": "这两个瓶子非常重要，因为每天不装满它们就会出问题。",
           "words": []
         },
         {
           "para": 3,
-          "en": "Is your Happiness Bottle sometimes empty at the end of the day? Between doing all the Necessary and Voluntary Tasks, time flies by. And before we know it, it is time for bed. We all have days like that.",
-          "zh": "一天结束时，你的快乐瓶有时是空的吗？在做完所有必需任务和志愿任务的间隙，时间飞逝，不知不觉间就到了睡觉时间。我们都有过那样的日子。",
+          "en": "However, we often forget to fill the third bottle—the Happiness Bottle.",
+          "zh": "然而，我们常常忘记填满第三个瓶子——快乐瓶。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "This is the bottle that we fill with activities that make us happy.",
+          "zh": "这是用来装那些让我们开心活动的瓶子。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Is your Happiness Bottle sometimes empty at the end of the day?",
+          "zh": "一天结束时，你的快乐瓶有时是空的吗？",
           "words": [
             {
               "w": "empty",
               "pos": "adj.",
               "zh": "空的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Between doing all the Necessary and Voluntary Tasks, time flies by. And before we know <u>it</u>, it is time for bed.",
+          "zh": "在做完所有必需任务和志愿任务的间隙，时间飞逝，不知不觉间就到了睡觉时间。",
+          "words": [
             {
               "w": "time flies by",
               "pos": "phr.",
@@ -2342,9 +2437,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "We all have days like that.",
+          "zh": "我们都有过那样的日子。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "This is why each day we have to make an effort (努力) to fill our Happiness Bottle. Most days, I fill mine by going to the dancing class. And I always leave classes more happily than when I get in.",
-          "zh": "这就是为什么我们每天都必须努力填满快乐瓶。大多数时候，我通过去上舞蹈课来填满我的快乐瓶，每次下课离开时总比进去时更开心。",
+          "en": "This is why each day we have to make an effort (努力) to fill our Happiness Bottle.",
+          "zh": "这就是为什么我们每天都必须努力填满快乐瓶。",
           "words": [
             {
               "w": "make an effort",
@@ -2355,14 +2456,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "This week, I had the pleasure of taking part in a guitar practice in my neighborhood. We showed our musical talent and practiced music for charity (慈善). It was a time of fun, friendship, and music-making. At the end of the evening, my Happiness Bottle was filled to the top.",
-          "zh": "这周，我有幸参加了社区的一次吉他排练。我们展现了音乐才华，并为慈善活动排练音乐。那是一段充满乐趣、友谊和音乐创作的时光。傍晚结束时，我的快乐瓶装得满满的。",
+          "en": "Most days, I fill mine by going to the dancing class. And I always leave classes more happily than when I get in.",
+          "zh": "大多数时候，我通过去上舞蹈课来填满我的快乐瓶，每次下课离开时总比进去时更开心。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "This week, I had the pleasure of taking part in a guitar practice in my neighborhood.",
+          "zh": "这周，我有幸参加了社区的一次吉他排练。",
           "words": [
             {
               "w": "pleasure",
               "pos": "n.",
               "zh": "愉快；荣幸"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "We showed our musical talent and practiced music for charity (慈善).",
+          "zh": "我们展现了音乐才华，并为慈善活动排练音乐。",
+          "words": [
             {
               "w": "charity",
               "pos": "n.",
@@ -2371,15 +2485,40 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 4,
+          "en": "It was a time of fun, friendship, and music-making.",
+          "zh": "那是一段充满乐趣、友谊和音乐创作的时光。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "At the end of the evening, my Happiness Bottle was filled to the top.",
+          "zh": "傍晚结束时，我的快乐瓶装得满满的。",
+          "words": []
+        },
+        {
           "para": 5,
-          "en": "The challenge (挑战) for each of us is to not let the day go by without filling our Happiness Bottle. That takes some planning. Many of us probably need to pencil happiness activities into our schedule (日程表), or we will fill our schedule with those Necessary and Voluntary Tasks.",
-          "zh": "对我们每个人的挑战，是不让一天在未填满快乐瓶的情况下过去。这需要一些规划。我们许多人可能需要把快乐活动提前写进日程表，否则我们的日程就会被必需任务和志愿任务填满。",
+          "en": "The challenge (挑战) for each of us is to not let the day go by without filling our Happiness Bottle.",
+          "zh": "对我们每个人的挑战，是不让一天在未填满快乐瓶的情况下过去。",
           "words": [
             {
               "w": "challenge",
               "pos": "n.",
               "zh": "挑战"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "That takes some planning.",
+          "zh": "这需要一些规划。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Many of us probably need to pencil happiness activities into our schedule (日程表), or we will fill our schedule with those Necessary and Voluntary Tasks.",
+          "zh": "我们许多人可能需要把快乐活动提前写进日程表，否则我们的日程就会被必需任务和志愿任务填满。",
+          "words": [
             {
               "w": "schedule",
               "pos": "n.",
@@ -2389,14 +2528,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "This week, think about how your time is being spent. Are you doing enough activities that bring joy to your life? Or are the Necessary and Voluntary Tasks using up all your time? At the end of the day, hopefully, we've done all we can do to make sure that our Happiness Bottle is full.",
-          "zh": "这周，思考一下你的时间是怎么花掉的。你是否做了足够多能给生活带来快乐的活动？还是必需任务和志愿任务耗尽了你的全部时间？希望在一天结束时，我们都已经竭尽所能确保快乐瓶是满的。",
+          "en": "This week, think about how your time is being spent.",
+          "zh": "这周，思考一下你的时间是怎么花掉的。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Are you doing enough activities that bring joy to your life?",
+          "zh": "你是否做了足够多能给生活带来快乐的活动？",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Or are the Necessary and Voluntary Tasks using up all your time?",
+          "zh": "还是必需任务和志愿任务耗尽了你的全部时间？",
           "words": [
             {
               "w": "use up",
               "pos": "phr.",
               "zh": "用光；耗尽"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "At the end of the day, hopefully, we've done all we can do to make sure that our Happiness Bottle is full.",
+          "zh": "希望在一天结束时，我们都已经竭尽所能确保快乐瓶是满的。",
+          "words": [
             {
               "w": "make sure",
               "pos": "phr.",
@@ -2723,8 +2881,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "When you think of British food, what do you imagine? Probably fish and chips, or a Sunday roast with meat and vegetables.",
-          "zh": "当你想到英国食物时，脑海里会浮现什么？大概是炸鱼薯条，或是配有肉和蔬菜的周日烤肉。",
+          "en": "When you think of British food, what do you imagine?",
+          "zh": "当你想到英国食物时，脑海里会浮现什么？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Probably fish and chips, or a Sunday roast with meat and vegetables.",
+          "zh": "大概是炸鱼薯条，或是配有肉和蔬菜的周日烤肉。",
           "words": [
             {
               "w": "Sunday roast",
@@ -2735,8 +2899,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Although British dishes aren't as famous as French or Italian food, the country is training more top TV chefs (大厨) to change that. [[41|These chefs have become true food heroes.]] Their cooking shows make British people try fun and creative ways to cook.",
-          "zh": "尽管英国菜不如法国菜或意大利菜出名，但这个国家正在培养更多顶尖电视大厨来改变这一现状。这些大厨已经成为真正的美食英雄。他们的烹饪节目让英国人尝试有趣且富有创意的做菜方式。",
+          "en": "Although British dishes aren't as famous as French or Italian food, the country is training more top TV chefs (大厨) to change that.",
+          "zh": "尽管英国菜不如法国菜或意大利菜出名，但这个国家正在培养更多顶尖电视大厨来改变这一现状。",
           "words": [
             {
               "w": "chef",
@@ -2746,9 +2910,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "[[41|These chefs have become true food heroes.]]",
+          "zh": "这些大厨已经成为真正的美食英雄。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Their cooking shows make British people try fun and creative ways to cook.",
+          "zh": "他们的烹饪节目让英国人尝试有趣且富有创意的做菜方式。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "After watching cooking programs, more families are turning away from simple \"meat-and-two-vegetables\" meals or ready-made food. [[42|Some people now buy better things for cooking, like fresh vegetables.]] Others say TV chefs make them improve their cooking skills.",
-          "zh": "观看烹饪节目后，越来越多家庭开始放弃简单的“一肉两菜”或即食食品。有些人现在会买更好的食材来做饭，比如新鲜蔬菜。另一些人则表示电视大厨帮助他们提升了厨艺。",
+          "en": "After watching cooking programs, more families are turning away from simple \"meat-and-two-vegetables\" meals or ready-made food.",
+          "zh": "观看烹饪节目后，越来越多家庭开始放弃简单的“一肉两菜”或即食食品。",
           "words": [
             {
               "w": "turn away from",
@@ -2763,9 +2939,27 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "[[42|Some people now buy better things for cooking, like fresh vegetables.]]",
+          "zh": "有些人现在会买更好的食材来做饭，比如新鲜蔬菜。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Others say TV chefs make them improve their cooking skills.",
+          "zh": "另一些人则表示电视大厨帮助他们提升了厨艺。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "[[43|Especially young people are driving this change.]] Cooking classes in colleges become as popular as sports or music clubs, with students proudly sharing photos of their homemade meals online.",
-          "zh": "尤其是年轻人正在推动这一变化。大学里的烹饪课变得和体育社团或音乐社团一样受欢迎，学生们自豪地在网上分享自己做的饭菜照片。",
+          "en": "[[43|Especially (尤其) young people are driving this change.]]",
+          "zh": "尤其是年轻人正在推动这一变化。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Cooking classes in colleges become as popular as sports or music clubs, with students proudly sharing photos of their homemade meals online.",
+          "zh": "大学里的烹饪课变得和体育社团或音乐社团一样受欢迎，学生们自豪地在网上分享自己做的饭菜照片。",
           "words": [
             {
               "w": "homemade",
@@ -2776,8 +2970,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "British people love their traditions. For example, many still enjoy eating fish and chips on Friday nights. [[44|But they often try cooking dishes from around the world at home.]] Families might cook Japanese food one day, Chinese vegetables cooked in a pan another day, or even enjoy special meals as a weekend celebration.",
-          "zh": "英国人热爱他们的传统。例如，许多人周五晚上仍喜欢吃炸鱼薯条。但他们也经常在家尝试做世界各地的菜肴。家庭可能某天做日本料理，另一天炒中式蔬菜，甚至把特色大餐当作周末庆祝。",
+          "en": "British people love their traditions.",
+          "zh": "英国人热爱他们的传统。",
           "words": [
             {
               "w": "tradition",
@@ -2787,9 +2981,27 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 4,
+          "en": "For example, many still enjoy eating fish and chips on Friday nights.",
+          "zh": "例如，许多人周五晚上仍喜欢吃炸鱼薯条。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "[[44|But they often try cooking dishes from around the world at home.]]",
+          "zh": "但他们也经常在家尝试做世界各地的菜肴。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Families might cook Japanese food one day, Chinese vegetables cooked in a pan another day, or even enjoy special meals as a weekend celebration.",
+          "zh": "家庭可能某天做日本料理，另一天炒中式蔬菜，甚至把特色大餐当作周末庆祝。",
+          "words": []
+        },
+        {
           "para": 5,
-          "en": "Dr. Emily Carter, a food expert, says: \"Long ago, British meals were simple and the same every day—like potatoes, boiled vegetables, and meat. Now, children enjoy foods from other countries! Trying new foods with old ones is fun and healthier. [[45|It also helps British people learn more about the world!]]\"",
-          "zh": "食品专家艾米丽·卡特博士说：“很久以前，英国的饭菜简单且天天一样——比如土豆、水煮蔬菜和肉。现在，孩子们喜欢其他国家的美食！将新食物与传统食物结合起来既有趣又更健康。这也有助于英国人更多地了解世界！”",
+          "en": "Dr. Emily Carter, a food expert, says: \"Long ago, British meals were simple and the same every day—like potatoes, boiled vegetables, and meat.",
+          "zh": "食品专家艾米丽·卡特博士说：“很久以前，英国的饭菜简单且天天一样——比如土豆、水煮蔬菜和肉。",
           "words": [
             {
               "w": "expert",
@@ -2802,6 +3014,24 @@ window.JINAN_PAPERS.push({
               "zh": "水煮的"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "Now, children enjoy foods from other countries!",
+          "zh": "现在，孩子们喜欢其他国家的美食！",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Trying new foods with old ones is fun and healthier.",
+          "zh": "将新食物与传统食物结合起来既有趣又更健康。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "[[45|It also helps British people learn more about the world!]]\"",
+          "zh": "这也有助于英国人更多地了解世界！”",
+          "words": []
         }
       ]
     },
@@ -3840,8 +4070,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Holly got a pet dog. She was so happy! \"I want to [[51|name]] him Eco,\" said Holly.",
-          "zh": "霍莉得到了一只宠物狗，她非常开心！“我想给他取名叫艾科。”霍莉说。",
+          "en": "Holly got a pet dog. She was so happy!",
+          "zh": "霍莉得到了一只宠物狗，她非常开心！",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "\"I want to [[51|name]] him Eco,\" said Holly.",
+          "zh": "“我想给他取名叫艾科。”霍莉说。",
           "words": [
             {
               "w": "name",
@@ -3852,8 +4088,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "\"That dog is your [[52|job]], Holly,\" said her father. \"No problem!\" Holly agreed.",
-          "zh": "“那只狗归你负责了，霍莉。”爸爸说。“没问题！”霍莉同意了。",
+          "en": "\"That dog is your [[52|job]], Holly,\" said her father.",
+          "zh": "“那只狗归你负责了，霍莉。”爸爸说。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "\"No problem!\"",
+          "zh": "“没问题！”",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Holly agreed.",
+          "zh": "霍莉同意了。",
           "words": [
             {
               "w": "agree",
@@ -3864,8 +4112,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Before school, Holly took Eco for his first morning [[53|walk]]. She felt very tired. It was really cold—and it was so early! But Eco didn't [[54|mind]].",
-          "zh": "上学前，霍莉带艾科进行了第一次晨间散步。她觉得很累，天又冷又早！但艾科并不介意。",
+          "en": "Before school, Holly took Eco for his first morning [[53|walk]]. She felt very tired.",
+          "zh": "上学前，霍莉带艾科进行了第一次晨间散步。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "It was really cold—and it was so early!",
+          "zh": "她觉得很累，天又冷又早！",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "But Eco didn't [[54|mind]].",
+          "zh": "但艾科并不介意。",
           "words": [
             {
               "w": "mind",
@@ -3876,8 +4136,32 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "He ran, stopped and ran again. It was late when she got back. She quickly ate a piece of bread, took her bag and ran to school. What a [[55|busy]] morning! But that was not all for [[56|caring for]] a pet dog.",
-          "zh": "他跑跑停停又继续跑。回来时已经很晚了。她匆匆吃了片面包，拿上书包跑去上学。真是一个忙碌的早晨！但这还不是照顾宠物狗的全部。",
+          "en": "He ran, stopped and ran again.",
+          "zh": "他跑跑停停又继续跑。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "It was late when she got back.",
+          "zh": "回来时已经很晚了。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "She quickly ate a piece of bread, took her bag and ran to school.",
+          "zh": "她匆匆吃了片面包，拿上书包跑去上学。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "What a [[55|busy]] morning!",
+          "zh": "真是一个忙碌的早晨！",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "But that was not all for [[56|caring for]] a pet dog.",
+          "zh": "但这还不是照顾宠物狗的全部。",
           "words": [
             {
               "w": "care for",
@@ -3888,8 +4172,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "When Holly walked Eco in the evening, it was quite dark outside. Holly felt nervous. She ran along the road with him, but it was difficult [[57|because]] Eco often stopped to study the plants and trees and he often tried to catch birds.",
-          "zh": "晚上霍莉遛艾科时，外面很黑，她感到很紧张。她和艾科沿着马路跑，但这很困难，因为艾科经常停下来研究花草树木，还常想去抓鸟。",
+          "en": "When Holly walked Eco in the evening, it was quite dark outside.",
+          "zh": "晚上霍莉遛艾科时，外面很黑，她感到很紧张。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Holly felt nervous. She ran along the road with him, but it was difficult [[57|because]] Eco often stopped to study the plants and trees and he often tried to catch birds.",
+          "zh": "她和艾科沿着马路跑，但这很困难，因为艾科经常停下来研究花草树木，还常想去抓鸟。",
           "words": [
             {
               "w": "nervous",
@@ -3900,14 +4190,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "A few days went by. One day, it was [[58|rainy]] outside. Eco came in and the trouble started. Eco's dirty paws (爪子) left prints (印) everywhere, on the floor, on the sofa... \"Come here, Eco!\" Holly shouted [[59|angrily]]. She wanted to [[60|stop]] him, but it didn't work.",
-          "zh": "几天过去了。一天外面下着雨，艾科进屋后麻烦就开始了。艾科脏兮兮的爪子在地板和沙发上到处留下脚印……“过来，艾科！”霍莉生气地大喊。她想拦住他，却毫无作用。",
+          "en": "A few days went by.",
+          "zh": "几天过去了。",
           "words": [
             {
               "w": "go by",
               "pos": "phr.",
               "zh": "（时间）流逝"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "One day, it was [[58|rainy]] outside. Eco came in and the trouble started.",
+          "zh": "一天外面下着雨，艾科进屋后麻烦就开始了。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Eco's dirty paws (爪子) left prints (印) everywhere, on the floor, on the sofa...",
+          "zh": "艾科脏兮兮的爪子在地板和沙发上到处留下脚印……",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "\"Come here, Eco!\" Holly shouted [[59|angrily]].",
+          "zh": "“过来，艾科！”霍莉生气地大喊。",
+          "words": [
             {
               "w": "angrily",
               "pos": "adv.",
@@ -3916,15 +4225,28 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 5,
+          "en": "She wanted to [[60|stop]] him, but it didn't work.",
+          "zh": "她想拦住他，却毫无作用。",
+          "words": []
+        },
+        {
           "para": 6,
-          "en": "She decided to teach Eco a lesson. So that night, Eco was kept in the green house alone. When Holly came to him the next morning, it was really a [[61|mess]]. Her mom's plants and flowers were lying on the floor. And the pots (花盆) were broken [[62|into]] a hundred pieces.",
-          "zh": "她决定给艾科一个教训，于是那天晚上把艾科独自关在温室里。第二天早上霍莉去看他时，里面真是一团糟：妈妈的花草倒在地上，花盆碎成了上百片。",
+          "en": "She decided to teach Eco a lesson. So that night, Eco was kept in the green house alone.",
+          "zh": "她决定给艾科一个教训，于是那天晚上把艾科独自关在温室里。",
           "words": [
             {
               "w": "teach sb. a lesson",
               "pos": "phr.",
               "zh": "给某人一个教训"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "When Holly came to him the next morning, it was really a [[61|mess]]. Her mom's plants and flowers were lying on the floor. And the pots (花盆) were broken [[62|into]] a hundred pieces.",
+          "zh": "第二天早上霍莉去看他时，里面真是一团糟：妈妈的花草倒在地上，花盆碎成了上百片。",
+          "words": [
             {
               "w": "mess",
               "pos": "n.",
@@ -3934,19 +4256,69 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "\"Oh, no,\" says Holly. She realized that it was time to [[63|train]] the dog. \"He needs to know the rules.\" Every day after school, Holly gave simple [[64|orders]] over and over again to Eco. If he did right, he would get some snacks. For him, it was one [[65|exciting]] game. So Eco learned to sit when Holly said, \"Sit!\" He learned to come when Holly said, \"Come here!\" And he didn't get into trouble again!",
-          "zh": "“哦，不！”霍莉说。她意识到该训练这只狗了。“他需要懂规矩。”每天放学后，霍莉一遍又一遍地给艾科下达简单指令。如果他做对了就能得到零食。对他而言，这是一场令人兴奋的游戏。于是当霍莉说“坐下！”时，他学会了坐下；说“过来！”时，他学会了过来。从此再也没惹麻烦！",
+          "en": "\"Oh, no,\" says Holly.",
+          "zh": "“哦，不！”霍莉说。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "She realized that it was time to [[63|train]] the dog.",
+          "zh": "她意识到该训练这只狗了。",
           "words": [
             {
               "w": "train",
               "pos": "v.",
               "zh": "训练"
-            },
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "\"He needs to know the rules.\"",
+          "zh": "“他需要懂规矩。”",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "Every day after school, Holly gave simple [[64|orders]] over and over again to Eco.",
+          "zh": "每天放学后，霍莉一遍又一遍地给艾科下达简单指令。",
+          "words": [
             {
               "w": "order",
               "pos": "n.",
               "zh": "指令；命令"
-            },
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "If he did right, he would get some snacks.",
+          "zh": "如果他做对了就能得到零食。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "For him, it was one [[65|exciting]] game.",
+          "zh": "对他而言，这是一场令人兴奋的游戏。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "So Eco learned to sit when Holly said, \"Sit!\"",
+          "zh": "于是当霍莉说“坐下！”",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "He learned to come when Holly said, \"Come here!\"",
+          "zh": "时，他学会了坐下；说“过来！”",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "And he didn't get into trouble again!",
+          "zh": "时，他学会了过来。从此再也没惹麻烦！",
+          "words": [
             {
               "w": "get into trouble",
               "pos": "phr.",
@@ -4218,8 +4590,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "The rain poured [[66|heavily]] on Wednesday night. Fourteen-year-old Emily [[67|was making]] dinner in the kitchen. Her mom had to work late and wouldn't come home until the next morning.",
-          "zh": "周三晚上大雨倾盆。十四岁的埃米莉正在厨房做晚饭。她妈妈不得不加班到很晚，直到第二天早上才能回家。",
+          "en": "The rain poured [[66|heavily]] on Wednesday night.",
+          "zh": "周三晚上大雨倾盆。",
           "words": [
             {
               "w": "heavily",
@@ -4229,15 +4601,40 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "Fourteen-year-old Emily [[67|was making]] dinner in the kitchen.",
+          "zh": "十四岁的埃米莉正在厨房做晚饭。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Her mom had to work late and wouldn't come home until the next morning.",
+          "zh": "她妈妈不得不加班到很晚，直到第二天早上才能回家。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "Suddenly, her little sister Mary [[68|began]] coughing badly. Emily took [[69|her]] temperature—it was 39.2°C! \"You have [[70|a]] fever,\" Emily said, trying to stay calm. But they didn't have any medicine left. Then she remembered Mrs. Lee, their neighbor, used to [[71|be]] a nurse.",
-          "zh": "突然，她的小妹妹玛丽剧烈咳嗽起来。埃米莉给她量了体温——高达39.2℃！“你发烧了。”埃米莉努力保持冷静地说。但他们家里没有药了。这时她想起邻居李女士以前当过护士。",
+          "en": "Suddenly, her little sister Mary [[68|began]] coughing badly.",
+          "zh": "突然，她的小妹妹玛丽剧烈咳嗽起来。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Emily took [[69|her]] temperature—it was 39.2°C!",
+          "zh": "埃米莉给她量了体温——高达39.2℃！",
           "words": [
             {
               "w": "temperature",
               "pos": "n.",
               "zh": "体温；温度"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "\"You have [[70|a]] fever,\" Emily said, trying to stay calm.",
+          "zh": "“你发烧了。”埃米莉努力保持冷静地说。",
+          "words": [
             {
               "w": "fever",
               "pos": "n.",
@@ -4246,9 +4643,33 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "But they didn't have any medicine left.",
+          "zh": "但他们家里没有药了。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Then she remembered Mrs. Lee, their neighbor, used to [[71|be]] a nurse.",
+          "zh": "这时她想起邻居李女士以前当过护士。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "Emily put on her raincoat and ran next door. \"Mary is really sick!\" she told Mrs. Lee. \"I don't know what to do!\" [[72|Without]] thinking twice, Mrs. Lee took her medicine box and went with Emily.",
-          "zh": "埃米莉穿上雨衣跑去隔壁。“玛丽病得很重！”她告诉李女士，“我不知道怎么办！”李女士毫不犹豫，拿起医药箱就跟着埃米莉走了。",
+          "en": "Emily put on her raincoat and ran next door.",
+          "zh": "埃米莉穿上雨衣跑去隔壁。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "\"Mary is really sick!\" she told Mrs. Lee. \"I don't know what to do!\"",
+          "zh": "“玛丽病得很重！”她告诉李女士，“我不知道怎么办！”",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "[[72|Without]] thinking twice, Mrs. Lee took her medicine box and went with Emily.",
+          "zh": "李女士毫不犹豫，拿起医药箱就跟着埃米莉走了。",
           "words": [
             {
               "w": "without thinking twice",
@@ -4259,14 +4680,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Mrs. Lee checked Mary's throat and ears. \"We need to bring down her fever,\" she said. After Mary took the medicine, Mrs. Lee read stories [[73|to help]] her fall asleep. Then she noticed Emily didn't eat yet. \"Let's make dinner together,\" Mrs. Lee said, helping fix the burned pizza. [[74|When]] they cooked, Mrs. Lee talked about her days as a nurse.",
-          "zh": "李女士检查了玛丽的喉咙和耳朵。“我们需要帮她退烧。”她说。玛丽吃药后，李女士给她读故事帮助她入睡。接着她发现埃米莉还没吃晚饭。“咱们一起做晚饭吧。”李女士说着帮忙补救烤焦的披萨。她们做饭时，李女士聊起了自己当护士的日子。",
+          "en": "Mrs. Lee checked Mary's throat and ears.",
+          "zh": "李女士检查了玛丽的喉咙和耳朵。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "\"We need to bring down her fever,\" she said.",
+          "zh": "“我们需要帮她退烧。”她说。",
           "words": [
             {
               "w": "bring down",
               "pos": "phr.",
               "zh": "降低；使（体温）降下来"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "After Mary took the medicine, Mrs. Lee read stories [[73|to help]] her fall asleep.",
+          "zh": "玛丽吃药后，李女士给她读故事帮助她入睡。",
+          "words": [
             {
               "w": "fall asleep",
               "pos": "phr.",
@@ -4275,9 +4709,45 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 4,
+          "en": "Then she noticed Emily didn't eat yet.",
+          "zh": "接着她发现埃米莉还没吃晚饭。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "\"Let's make dinner together,\" Mrs. Lee said, helping fix the burned pizza.",
+          "zh": "“咱们一起做晚饭吧。”李女士说着帮忙补救烤焦的披萨。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "[[74|When]] they cooked, Mrs. Lee talked about her days as a nurse.",
+          "zh": "她们做饭时，李女士聊起了自己当护士的日子。",
+          "words": []
+        },
+        {
           "para": 5,
-          "en": "By morning, the rain stopped and Mary's fever was gone. When their mom came home, she cried and hugged Mrs. Lee. \"You're our hero,\" she said. Emily learned that [[75|kindness]] turns pressure into warmth.",
-          "zh": "到了早晨，雨停了，玛丽的烧也退了。妈妈回到家时哭着拥抱了李女士。“你是我们的英雄。”她说。埃米莉懂得了善意能把压力化作温暖。",
+          "en": "By morning, the rain stopped and Mary's fever was gone.",
+          "zh": "到了早晨，雨停了，玛丽的烧也退了。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "When their mom came home, she cried and hugged Mrs. Lee.",
+          "zh": "妈妈回到家时哭着拥抱了李女士。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "\"You're our hero,\" she said.",
+          "zh": "“你是我们的英雄。”她说。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Emily learned that [[75|kindness]] turns pressure into warmth.",
+          "zh": "埃米莉懂得了善意能把压力化作温暖。",
           "words": [
             {
               "w": "kindness",

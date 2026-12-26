@@ -277,8 +277,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "352 pages. Writer: Nicola Penfold.",
-          "zh": "352 页。作者：Nicola Penfold。",
+          "en": "352 pages",
+          "zh": "352 页。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Writer: Nicola Penfold",
+          "zh": "作者：Nicola Penfold。",
           "words": []
         },
         {
@@ -352,8 +358,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "384 pages. Writer: L. D. Lapinski.",
-          "zh": "384 页。作者：L. D. Lapinski。",
+          "en": "384 pages",
+          "zh": "384 页。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Writer: L. D. Lapinski",
+          "zh": "作者：L. D. Lapinski。",
           "words": []
         },
         {
@@ -400,8 +412,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "400 pages. Writer: Wilbur Smith, Chris Wakling.",
-          "zh": "400 页。作者：Wilbur Smith，Chris Wakling。",
+          "en": "400 pages",
+          "zh": "400 页。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Writer: Wilbur Smith, Chris Wakling",
+          "zh": "作者：Wilbur Smith，Chris Wakling。",
           "words": []
         },
         {
@@ -453,8 +471,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "114 pages. Writer: Lucy Owen.",
-          "zh": "114 页。作者：Lucy Owen。",
+          "en": "114 pages",
+          "zh": "114 页。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Writer: Lucy Owen",
+          "zh": "作者：Lucy Owen。",
           "words": []
         },
         {
@@ -476,14 +500,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "But some are scary too. Coral needs to be brave...",
-          "zh": "但其中也有一些令人害怕的生物。Coral 必须勇敢起来……",
+          "en": "But some are scary too.",
+          "zh": "但其中也有一些令人害怕的生物。",
           "words": [
             {
               "w": "scary",
               "pos": "adj.",
               "zh": "吓人的；可怕的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Coral needs to be brave...",
+          "zh": "Coral 必须勇敢起来……",
+          "words": [
             {
               "w": "brave",
               "pos": "adj.",
@@ -854,8 +885,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "He didn't know which to pick. As a new collector, he was interested in all of them.",
-          "zh": "他不知道该挑哪一件。作为一名新手收藏家，他对每一件都很感兴趣。",
+          "en": "He didn't know which to pick.",
+          "zh": "他不知道该挑哪一件。",
           "words": [
             {
               "w": "pick",
@@ -863,6 +894,12 @@ window.JINAN_PAPERS.push({
               "zh": "挑选"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "As a new collector, he was interested in all of them.",
+          "zh": "作为一名新手收藏家，他对每一件都很感兴趣。",
+          "words": []
         },
         {
           "para": 3,
@@ -936,8 +973,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Moreover, each piece has a story behind it. It's never like the experience of shopping at a mall.",
-          "zh": "此外，每一件藏品背后都有一段故事。这绝不像在商场里购物那样简单。",
+          "en": "Moreover, each piece has a story behind it.",
+          "zh": "此外，每一件藏品背后都有一段故事。",
           "words": [
             {
               "w": "moreover",
@@ -945,6 +982,12 @@ window.JINAN_PAPERS.push({
               "zh": "此外；而且"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "It's never like the experience of shopping at a mall.",
+          "zh": "这绝不像在商场里购物那样简单。",
+          "words": []
         },
         {
           "para": 5,
@@ -1240,8 +1283,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "It's a large, beautiful home to thousands of porpoises (鼠海豚). Among them lives a dolphin named Kylie.",
-          "zh": "这里是数千只鼠海豚宽广而美丽的家园。它们中间生活着一只名叫 Kylie 的海豚。",
+          "en": "It's a large, beautiful home to thousands of porpoises (鼠海豚).",
+          "zh": "这里是数千只鼠海豚宽广而美丽的家园。",
           "words": [
             {
               "w": "thousands of",
@@ -1252,14 +1295,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "For as long as 14 years, people haven't seen Kylie swimming with other common dolphins. But she's not alone at all.",
-          "zh": "长达 14 年来，人们从未见过 Kylie 和其他普通海豚一起游动。但她一点儿也不孤单。",
+          "en": "Among them lives a dolphin named Kylie.",
+          "zh": "它们中间生活着一只名叫 Kylie 的海豚。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "For as long as 14 years, people haven't seen Kylie swimming with other common dolphins.",
+          "zh": "长达 14 年来，人们从未见过 Kylie 和其他普通海豚一起游动。",
           "words": [
             {
               "w": "common",
               "pos": "adj.",
               "zh": "普通的；常见的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "But she's not alone at all.",
+          "zh": "但她一点儿也不孤单。",
+          "words": [
             {
               "w": "not ... at all",
               "pos": "phr.",
@@ -1287,8 +1343,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "New research brings us surprising findings. It turns out that Kylie's relation with porpoises is closer than scientists ever imagined.",
-          "zh": "一项新研究给我们带来了令人惊讶的发现。事实证明，Kylie 与鼠海豚的关系比科学家们以往想象的还要亲密。",
+          "en": "New research brings us surprising findings.",
+          "zh": "一项新研究给我们带来了令人惊讶的发现。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "It turns out that Kylie's relation with porpoises is closer than scientists ever imagined.",
+          "zh": "事实证明，Kylie 与鼠海豚的关系比科学家们以往想象的还要亲密。",
           "words": [
             {
               "w": "turn out",
@@ -1326,8 +1388,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "However, Kylie is different—she never whistles. Instead, she \"talks\" just like porpoises, using short, high clicks to communicate.",
-          "zh": "然而，Kylie 却不一样——她从不吹口哨。相反，她就像鼠海豚那样“说话”，用短促高频的咔嗒声来交流。",
+          "en": "However, Kylie is different—she never whistles.",
+          "zh": "然而，Kylie 却不一样——她从不吹口哨。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Instead, she \"talks\" just like porpoises, using short, high clicks to communicate.",
+          "zh": "相反，她就像鼠海豚那样“说话”，用短促高频的咔嗒声来交流。",
           "words": [
             {
               "w": "instead",
@@ -1343,14 +1411,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Dolphin expert Denise Herzing said, \"Kylie might be talking to the porpoises, or at least she's trying to. This study shows us that different dolphin species interact (互动) more in the wild than we thought before.\"",
-          "zh": "海豚专家 Denise Herzing 说：“Kylie 也许正在和鼠海豚交谈，至少她在努力尝试。这项研究向我们表明，不同的海豚物种在野外的互动比我们以前认为的更多。”",
+          "en": "Dolphin expert Denise Herzing said, \"Kylie might be talking to the porpoises, or at least she's trying to.",
+          "zh": "海豚专家 Denise Herzing 说：“Kylie 也许正在和鼠海豚交谈，至少她在努力尝试。",
           "words": [
             {
               "w": "at least",
               "pos": "phr.",
               "zh": "至少"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "This study shows us that different dolphin species interact (互动) more in the wild than we thought before.\"",
+          "zh": "这项研究向我们表明，不同的海豚物种在野外的互动比我们以前认为的更多。”",
+          "words": [
             {
               "w": "species",
               "pos": "n.",
@@ -1377,8 +1452,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Nairn, a sea biologist, said, \"Kylie truly acts as a porpoise. She's just like a porpoise now.\"",
-          "zh": "海洋生物学家 Nairn 说：“Kylie 的行为举止完全像一只鼠海豚。她现在简直就是一只鼠海豚了。”",
+          "en": "Nairn, a sea biologist, said, \"Kylie truly acts as a porpoise.",
+          "zh": "海洋生物学家 Nairn 说：“Kylie 的行为举止完全像一只鼠海豚。",
           "words": [
             {
               "w": "biologist",
@@ -1391,6 +1466,12 @@ window.JINAN_PAPERS.push({
               "zh": "表现得像；充当"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "She's just like a porpoise now.\"",
+          "zh": "她现在简直就是一只鼠海豚了。”",
+          "words": []
         },
         {
           "para": 3,
@@ -1429,8 +1510,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Sadly, ever since February 2021, Kylie has been missing. Nairn and his team worry about her every day.",
-          "zh": "令人难过的是，自 2021 年 2 月以来，Kylie 一直不知所踪。Nairn 和他的团队每天都很担心她。",
+          "en": "Sadly, ever since February 2021, Kylie has been missing.",
+          "zh": "令人难过的是，自 2021 年 2 月以来，Kylie 一直不知所踪。",
           "words": [
             {
               "w": "ever since",
@@ -1441,7 +1522,14 @@ window.JINAN_PAPERS.push({
               "w": "missing",
               "pos": "adj.",
               "zh": "失踪的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Nairn and his team worry about her every day.",
+          "zh": "Nairn 和他的团队每天都很担心她。",
+          "words": [
             {
               "w": "worry about",
               "pos": "phr.",
@@ -1451,14 +1539,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "They can't wait for the spring field (春季野外) study season to start. They want to search for Kylie, listen to her sounds, and learn more from her.",
-          "zh": "他们迫不及待地等待春季野外考察季开始。他们想寻找 Kylie，倾听她的声音，并从她身上了解更多。",
+          "en": "They can't wait for the spring field (春季野外) study season to start.",
+          "zh": "他们迫不及待地等待春季野外考察季开始。",
           "words": [
             {
               "w": "can't wait for",
               "pos": "phr.",
               "zh": "迫不及待等待"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "They want to search for Kylie, listen to her sounds, and learn more from her.",
+          "zh": "他们想寻找 Kylie，倾听她的声音，并从她身上了解更多。",
+          "words": [
             {
               "w": "search for",
               "pos": "phr.",
@@ -1775,14 +1870,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "\"I felt so comfortable being with older people. This feeling was something I never experienced when working with children or other groups of people.\" he said.",
-          "zh": "他说：“和老年人待在一起让我感到非常舒适。这种感觉是我在和孩子或其他群体相处时从未体验过的。”",
+          "en": "\"I felt so comfortable being with older people.",
+          "zh": "他说：“和老年人待在一起让我感到非常舒适。",
           "words": [
             {
               "w": "comfortable",
               "pos": "adj.",
               "zh": "舒适的；自在的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "This feeling was something I never experienced when working with children or other groups of people.\" he said.",
+          "zh": "这种感觉是我在和孩子或其他群体相处时从未体验过的。”",
+          "words": [
             {
               "w": "experience",
               "pos": "v.",
@@ -1851,7 +1953,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "After each session, many of them go into a relaxed condition, with some even falling asleep.",
+          "en": "After each <u>session</u>, many of them go into a relaxed condition, with some even falling asleep.",
           "zh": "每次活动课结束后，许多老人都会进入放松状态，有些人甚至会安然入睡。",
           "words": [
             {
@@ -2126,8 +2228,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "What's best: a new phone or a day out with friends? Is it better to spend money buying things or doing things?",
-          "zh": "哪个更好：一部新手机，还是和朋友出去玩一天？把钱花在买东西上还是做事情上更好呢？",
+          "en": "What's best: a new phone or a day out with friends?",
+          "zh": "哪个更好：一部新手机，还是和朋友出去玩一天？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Is it better to spend money buying things or doing things?",
+          "zh": "把钱花在买东西上还是做事情上更好呢？",
           "words": [
             {
               "w": "spend ... doing",
@@ -2208,14 +2316,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Our feelings can also be affected (影响) by others. [[43|We often compare what we have with other people.]]",
-          "zh": "我们的感受也会受到他人的影响。我们经常把自己拥有的东西和别人作比较。",
+          "en": "Our feelings can also be affected (影响) by others.",
+          "zh": "我们的感受也会受到他人的影响。",
           "words": [
             {
               "w": "affect",
               "pos": "v.",
               "zh": "影响"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "[[43|We often compare what we have with other people.]]",
+          "zh": "我们经常把自己拥有的东西和别人作比较。",
+          "words": [
             {
               "w": "compare ... with",
               "pos": "phr.",
@@ -2272,8 +2387,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Memories of our experiences become part of our life. [[44|An object gets worse over time, while sweet memories always stay.]]",
-          "zh": "关于经历的记忆会成为我们生活的一部分。一件物品会随着时间推移变旧变差，而美好的回忆却永远留存。",
+          "en": "Memories of our experiences become part of our life.",
+          "zh": "关于经历的记忆会成为我们生活的一部分。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "[[44|An object gets worse over time, while sweet memories always stay.]]",
+          "zh": "一件物品会随着时间推移变旧变差，而美好的回忆却永远留存。",
           "words": [
             {
               "w": "over time",
@@ -2307,8 +2428,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "A shy person may get less joy from social activities. [[45|And those with few possessions may get greater joy from objects.]]",
-          "zh": "害羞的人从社交活动中获得的快乐可能较少。而那些几乎没有什么物质财产的人，可能会从物品中获得更大的快乐。",
+          "en": "A shy person may get less joy from social activities.",
+          "zh": "害羞的人从社交活动中获得的快乐可能较少。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "[[45|And those with few possessions may get greater joy from objects.]]",
+          "zh": "而那些几乎没有什么物质财产的人，可能会从物品中获得更大的快乐。",
           "words": []
         },
         {
@@ -3354,14 +3481,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "It often went off course and missed targets (目标). With the competition near, the team felt really [[52|upset]].",
-          "zh": "它常常偏离路线并错过目标。随着比赛临近，队员们感到非常沮丧。",
+          "en": "It often went off course and missed targets (目标).",
+          "zh": "它常常偏离路线并错过目标。",
           "words": [
             {
               "w": "go off course",
               "pos": "phr.",
               "zh": "偏离路线"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "With the competition near, the team felt really [[52|upset]].",
+          "zh": "随着比赛临近，队员们感到非常沮丧。",
+          "words": [
             {
               "w": "upset",
               "pos": "adj.",
@@ -3371,8 +3505,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Emily, the team leader, told Mr. Carter, \"We've tried [[53|everything]], but nothing works. We may not be ready in time.\"",
-          "zh": "队长艾米丽告诉卡特先生：“我们试过了一切办法，但什么都不管用。我们可能来不及准备好了。”",
+          "en": "Emily, the team leader, told Mr. Carter, \"We've tried [[53|everything]], but nothing works.",
+          "zh": "队长艾米丽告诉卡特先生：“我们试过了一切办法，但什么都不管用。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "We may not be ready in time.\"",
+          "zh": "我们可能来不及准备好了。”",
           "words": [
             {
               "w": "in time",
@@ -3383,8 +3523,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Mr. Carter listened carefully. His eyes showed both worry and [[54|excitement]].",
-          "zh": "卡特先生认真倾听着。他的眼中既流露出担忧，又闪烁着兴奋。",
+          "en": "Mr. Carter listened carefully.",
+          "zh": "卡特先生认真倾听着。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "His eyes showed both worry and [[54|excitement]].",
+          "zh": "他的眼中既流露出担忧，又闪烁着兴奋。",
           "words": [
             {
               "w": "excitement",
@@ -3401,8 +3547,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "In the lab, Mr. Carter took out a white [[55|board]]. \"Let's brainstorm,\" he said, drawing a circle in the middle and writing \"Navigation System\" inside it.",
-          "zh": "在实验室里，卡特先生拿出一块白板。“我们来头脑风暴吧，”说着，他在中间画了一个圆，并在里面写下“导航系统”。",
+          "en": "In the lab, Mr. Carter took out a white [[55|board]].",
+          "zh": "在实验室里，卡特先生拿出一块白板。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "\"Let's brainstorm,\" he said, drawing a circle in the middle and writing \"Navigation System\" inside it.",
+          "zh": "“我们来头脑风暴吧，”说着，他在中间画了一个圆，并在里面写下“导航系统”。",
           "words": [
             {
               "w": "brainstorm",
@@ -3466,8 +3618,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Mr. Carter stepped back and smiled. \"See? You already have all the parts to [[59|solve]] the problem. Now, we just need to put them together in a/an [[60|new]] way.\"",
-          "zh": "卡特先生后退一步微笑道：“瞧？你们已经拥有了解决问题所需的全部要素。现在，我们只需要用一种新方式把它们组合起来。”",
+          "en": "Mr. Carter stepped back and smiled. \"See?",
+          "zh": "卡特先生后退一步微笑道：“瞧？",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "You already have all the parts to [[59|solve]] the problem.",
+          "zh": "你们已经拥有了解决问题所需的全部要素。",
           "words": [
             {
               "w": "solve",
@@ -3475,6 +3633,12 @@ window.JINAN_PAPERS.push({
               "zh": "解决"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "Now, we just need to put them together in a/an [[60|new]] way.\"",
+          "zh": "现在，我们只需要用一种新方式把它们组合起来。”",
+          "words": []
         },
         {
           "para": 4,
@@ -3490,8 +3654,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Guided by Mr. Carter, the team members made a new plan and got busy. They tested and [[62|improved]] the robot again and again.",
-          "zh": "在卡特先生的指导下，队员们制定了新计划并忙碌起来。他们一遍又一遍地测试并改进机器人。",
+          "en": "Guided by Mr. Carter, the team members made a new plan and got busy.",
+          "zh": "在卡特先生的指导下，队员们制定了新计划并忙碌起来。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "They tested and [[62|improved]] the robot again and again.",
+          "zh": "他们一遍又一遍地测试并改进机器人。",
           "words": [
             {
               "w": "improve",
@@ -3502,8 +3672,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Finally, on the competition day, their robot worked [[63|perfectly]]. It quickly found targets and finished tasks successfully.",
-          "zh": "终于，在比赛那天，他们的机器人运转得非常完美。它迅速找到目标并成功完成了各项任务。",
+          "en": "Finally, on the competition day, their robot worked [[63|perfectly]].",
+          "zh": "终于，在比赛那天，他们的机器人运转得非常完美。",
           "words": [
             {
               "w": "perfectly",
@@ -3511,6 +3681,12 @@ window.JINAN_PAPERS.push({
               "zh": "完美地"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "It quickly found targets and finished tasks successfully.",
+          "zh": "它迅速找到目标并成功完成了各项任务。",
+          "words": []
         },
         {
           "para": 5,
@@ -3847,8 +4023,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "We came to learn how [[69|to shape]] clay. Master Li taught us, \"Press slowly to make a rabbit's ear.\"",
-          "zh": "我们是来学习如何捏塑黏土的。李大师教我们说：“慢慢按压，做出兔子的耳朵。”",
+          "en": "We came to learn how [[69|to shape]] clay.",
+          "zh": "我们是来学习如何捏塑黏土的。",
           "words": [
             {
               "w": "shape",
@@ -3856,6 +4032,12 @@ window.JINAN_PAPERS.push({
               "zh": "塑造；捏出形状"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "Master Li taught us, \"Press slowly to make a rabbit's ear.\"",
+          "zh": "李大师教我们说：“慢慢按压，做出兔子的耳朵。”",
+          "words": []
         },
         {
           "para": 2,
@@ -3883,8 +4065,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "His words made me try again. Slowly, [[71|a]] cute rabbit took shape.",
-          "zh": "他的话让我重新尝试起来。慢慢地，一只可爱的小兔子成形了。",
+          "en": "His words made me try again.",
+          "zh": "他的话让我重新尝试起来。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Slowly, [[71|a]] cute rabbit took shape.",
+          "zh": "慢慢地，一只可爱的小兔子成形了。",
           "words": [
             {
               "w": "take shape",

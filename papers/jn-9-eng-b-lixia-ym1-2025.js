@@ -2079,7 +2079,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The device that Xu put in the jellyfish used electricity to jolt the jellyfish's body so they moved faster.",
+          "en": "The device that Xu put in the jellyfish used electricity to <u>jolt</u> the jellyfish's body so they moved faster.",
           "zh": "徐放进水母体内的装置利用电力刺激水母身体，从而让它们游得更快。",
           "words": [
             {
@@ -2990,7 +2990,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Victor: No, Cindy. [[46|I had a bad headache.]] But I feel better now.",
-          "zh": "维克多：是的，辛迪。我头疼得厉害。但我现在感觉好多了。",
+          "zh": "维克多：是的，没来，辛迪。我头疼得厉害。不过我现在感觉好多了。",
           "words": [
             {
               "w": "headache",
@@ -3904,13 +3904,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "My friends said, \"We went to houses where the sign said 'NO vacaciones'.",
-          "zh": "朋友们说：“我们去了挂着‘NO vacaciones’牌子的房子。”",
+          "zh": "我的朋友们说：“我们去了牌子上写着‘NO vacaciones’的房子。",
           "words": []
         },
         {
           "para": 3,
           "en": "We thought the owners didn't go on a [[59|holiday]].",
-          "zh": "“我们以为房主没有去度假。”",
+          "zh": "我们以为房主没有去度假。",
           "words": [
             {
               "w": "go on a holiday",
@@ -3922,7 +3922,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "But when we got there, we found that these houses were all [[60|full]].",
-          "zh": "“可当我们到了那里，却发现这些房子全都住满了。”",
+          "zh": "但到了那里，我们发现这些房子全都住满了。",
           "words": [
             {
               "w": "full",
@@ -4367,8 +4367,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "\"Lonely? Robots don't feel lonely,\" he said, picking up his tool.",
-          "zh": "“孤独？机器人是不会感到孤独的，”他一边说着，一边捡起工具。",
+          "en": "\"Lonely?",
+          "zh": "“孤独？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Robots don't feel lonely,\" he said, picking up his tool.",
+          "zh": "机器人是不会感到孤独的，”他一边说着，一边捡起工具。",
           "words": [
             {
               "w": "pick up",
@@ -4501,14 +4507,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"Okay,\" he said, \"Friends share things. They help each other and spend time together.\"",
-          "zh": "“好吧，”他说，“朋友会分享东西。他们互相帮助，一起度过时光。”",
+          "en": "\"Okay,\" he said, \"Friends share things.",
+          "zh": "“好吧，”他说，“朋友会分享东西。",
           "words": [
             {
               "w": "share",
               "pos": "v.",
               "zh": "分享"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "They help each other and spend time together.\"",
+          "zh": "他们互相帮助，一起度过时光。”",
+          "words": [
             {
               "w": "each other",
               "pos": "phr.",
@@ -4548,8 +4561,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"Okay. Let's start with sharing ice-cream. That's what friends do.\"",
-          "zh": "“好的。我们就从分享冰淇淋开始吧。朋友就是这样做的。”",
+          "en": "\"Okay.",
+          "zh": "“好的。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Let's start with sharing ice-cream.",
+          "zh": "我们就从分享冰淇淋开始吧。",
           "words": [
             {
               "w": "start with",
@@ -4557,6 +4576,12 @@ window.JINAN_PAPERS.push({
               "zh": "以……开始"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "That's what friends do.\"",
+          "zh": "朋友就是这样做的。”",
+          "words": []
         },
         {
           "para": 3,
@@ -4601,8 +4626,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"Thank you, Tom. This makes me feel...happy.\"",
-          "zh": "“谢谢你，汤姆。这让我觉得……很开心。”",
+          "en": "\"Thank you, Tom.",
+          "zh": "“谢谢你，汤姆。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "This makes me feel...happy.\"",
+          "zh": "这让我觉得……很开心。”",
           "words": []
         },
         {

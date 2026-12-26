@@ -31,11 +31,27 @@ SAY = {
     "experiencing": "ɪkspˈɪɹiənsɪŋ", "ninety": "nˈInti", "deyang": "dəjˈɑŋ", "barry": "bˈæɹi", "carlos": "kˈɑɹlOs", "townsend": "tˈWnzənd", "westlake": "wˈɛstlˌAk", "birmingham": "bˈɜɹmɪŋəm",
     "photo": "fˈOTˌO", "photos": "fˈOTˌOz",                                    # "fˈOTO" loses its last vowel ("foe")
     "coff": "sˌiˌOˌɛfˈɛf",                                                    # initials of a festival, said letter by letter
+    # second group of papers (2026-12-26): foreign names that look like pinyin, names the fallback guesses wrong, pinyin written in lower case
+    "alana": "əlˈɑnə", "alina": "əlˈinə", "angela": "ˈænʤələ", "anita": "ənˈiTə", "ana": "ˈɑnə", "andi": "ˈændi", "cancun": "kænkˈun", "chan": "ʧˈæn", "denise": "dənˈis",
+    "delene": "dəlˈin", "eiseman": "ˈIsmən", "eliza": "əlˈIzə", "juan": "wˈɑn", "kamila": "kəmˈilə", "lia": "lˈiə", "malala": "məlˈɑlə", "megan": "mˈAɡən", "mimi": "mˈimi",
+    "mufasa": "mufˈɑsə", "natalie": "nˈæTəli", "pamela": "pˈæmələ", "rita": "ɹˈiTə", "ruben": "ɹˈubən", "sasha": "sˈɑʃə", "shigeru": "ʃˌiɡˈɛɹu", "temi": "tˈɛmi", "yuzuru": "jˈuzuɹˌu",
+    "gianna": "ʤiˈɑnə", "moana": "mOˈɑnə", "yousafzai": "jˌusəfzˈI", "isao": "isˈW", "clerici": "klˈɛɹɪsi", "gilovich": "ɡˈɪləvɪʧ", "miailhe": "miˈI", "liivand": "lˈivænd",
+    "guus": "ɡˈus", "guus'": "ɡˈusᵻz", "museo": "mjuzˈAO", "vacaciones": "vˌɑkɑsiˈOnAs", "ehab": "ihˈɑb", "sonian": "sˈOniən", "sonia": "sˈOnjə", "solveig": "sˈOlvAɡ",
+    "mauritshuis": "mˈWɹɪtshˌWs", "hampden": "hˈæmdən", "negar": "nɛɡˈɑɹ", "roro": "ɹˈOɹO", "castronuovo": "kˌæstɹOnwˈOvO", "furano": "fuɹˈɑnO", "shimoyama": "ʃˌimOjˈɑmə",
+    "sanno": "sˈɑnO", "saputra": "səpˈutɹə", "valorie": "vˈæləɹi", "turpan": "tˈʊɹpˌɑn", "nyingchi": "nˈiŋʧi", "uygur": "wˈiɡʊɹ", "jerusa": "ʤəɹˈusə", "rasha": "ɹˈɑʃə",
+    "zambales": "zɑmbˈɑlAs", "cristales": "kɹɪstˈɑlAs", "cristales'": "kɹɪstˈɑlAs", "raden": "ɹˈɑdən", "cahya": "ʧˈɑjə", "zsolt": "ʒˈOlt", "oleifera": "Olˈɪfəɹə",
+    "intrapersonal": "ˌɪntɹəpˈɜɹsənᵊl", "influencer": "ˈɪnflˌuənsəɹ", "deliveryman": "dᵻlˈɪvəɹimˌæn", "deliverymen": "dᵻlˈɪvəɹimˌɛn", "amusic": "Amjˈuzɪk", "amusics": "Amjˈuzɪks",
+    "crooked": "kɹˈʊkᵻd", "raced": "ɹˈAst", "wholly": "hˈOli", "rebounded": "ɹᵻbˈWndᵻd", "rebound": "ɹᵻbˈWnd", "redraft": "ɹˌidɹˈæft", "constr": "kənstɹˈʌkʃən", "easy-to-use": "ˈizitəjˈuz", "government-issued": "ɡˈʌvəɹnməntˌɪʃud", "ecoco": "ikˈOkO",
+    "mckinlock": "mᵻkˈɪnlɑk", "grlswirl": "ɡˈɜɹl swˈɜɹl", "nutri-grade": "njˈutɹiɡɹˌAd", "hannah": "hˈænə", "kids'": "kˈɪdz",
+    "xiangqi": "ʃjˌɑŋʧˈi", "xizhimenwai": "ʃˌiʤˌɜɹmˌənwˈI", "xiaoyuansouti": "ʃjˌWjwˌɛnsˌOtˈi", "huabobo": "hwˌɑbˌɔbˈɔ", "huagudeng": "hwˌɑɡˌudˈəŋ", "guzi": "ɡˌudzˈə",
+    "daxia": "dˌɑʃjˈɑ", "kuaizi": "kwˌIdzˈə", "youxuan": "jˌOʃwˈɛn", "tianmo": "tjˌɛnmˈɔ", "yuanbao": "jwˌɛnbˈW", "quyi": "ʧjˌujˈi", "hanfu": "hˌɑnfˈu", "hongbao": "hˌʊŋbˈW",
+    "tangyuan": "tˌɑŋjwˈɛn", "shuai": "ʃwˈI", "guqin": "ɡˌuʧˈin", "zhongshan": "ʤˌʊŋʃˈɑn", "jiaxing": "ʤjˌɑʃˈiŋ", "liaoning": "ljˌWnˈiŋ", "nanning": "nˌɑnnˈiŋ",
+    "dianping": "djˌɛnpˈiŋ", "xuelong": "ʃwˌɛlˈʊŋ", "dongfanghong": "dˌʊŋfˌɑŋhˈʊŋ",
 }
 # a single word read on its own: a clear t instead of the quick American one (liter / leader sound the same otherwise)
-ALONE = {"coating": "kˈOtɪŋ", "liter": "lˈitəɹ", "putting": "pˈʊttɪŋ", "petal": "pˈɛtᵊl", "seating": "sˈitɪŋ", "thinks": "θˈiŋks",
+ALONE = {"alternate": "ˈɔltəɹnˌAt", "export": "ɪkspˈɔɹt", "coating": "kˈOtɪŋ", "liter": "lˈitəɹ", "putting": "pˈʊttɪŋ", "petal": "pˈɛtᵊl", "seating": "sˈitɪŋ", "thinks": "θˈiŋks",
          "neither": "nˈiːðəɹ", "environmental": "ɪnvˌIɹᵊnmˈɛntᵊl", "four-thousandths": "fˌɔɹθˈWzəndθs", "tang-style": "tˈæŋ stˈIl", "perfume": "pˈɜɹfjˌum"}
-NAMES = set("yi xu yue tan gui han jin peng tang yang yin".split())
+NAMES = set("yi xu yue tan gui han jin peng tang yang yin fang luo".split())
 DEFAULT = {w: "v" for w in "compress decrease impress invite overcharge recall record refresh refuse reject reuse".split()}
 DEFAULT["excuse"] = "n"
 
@@ -57,6 +73,14 @@ CONTEXT = [
     ("Snow *forests* are", "fˈɔɹəsts "),                                    # the extra blank keeps the plural s apart from "are"
     # weak words that were heard as another word ("in a school bag", "in the shop", "what I or an")
     ("not in *his* schoolbag", "hˌɪz"), ("in *this* shop is fresh", "ðˌɪs"), ("what *a* or an", "ˈA"), ("what a or *an*", "ˈæn"),
+    # second group of papers (2026-12-26)
+    ("more attention and *project* confidence", "pɹəʤˈɛkt"), ("healthier school *lives*", "lˈIvz"), ("Healthier School *Lives*", "lˈIvz"), ("Better *Lives*:", "lˈIvz"),
+    ("make some money later,\" *Fan* said", "fˈɑn"), ("make money later,\" *Fan* said", "fˈɑn"), ("a brave one,\" *Fan* said", "fˈɑn"), ("a man called *Ban* from", "bˈɑn"), ("the proverb \"*Ban* Men", "bˈɑn"),
+    ("hoping to make children *read* more", "ɹˈid"), ("listening to someone else *read* and", "ɹˈid"), ("they *read* the message", "ɹˈɛd"), ("heat it up, and then *read* the cracks", "ɹˈid"),
+    ("stored in molten salt and *used* to produce", "jˈuzd"), ("animals are kept and *used* to make money", "jˈuzd"), ("*use* smartphones or computers", "jˈuz"), ("*use* electronics before bed", "jˈuz"),
+    ("Qu *Yuan*", "jwˈɛn"), ("*Yuan* said", "jwˈɛn"), ("lost in China, *Yuan* has", "jwˈɛn"), ("A volunteer named *Sun* has", "swˈən"),
+    ("in the paintings, *Shen* decided", "ʃˈən"), ("*Jing* Jing eleven", "ʤˈiŋ"), ("Jing *Jing* eleven", "ʤˈiŋ"),
+    ("*dan* bing", "dˈɑn"), ("*da* wan cha", "dˈɑ"), ("*Invite* friends", "ɪnvˈIt"), ("happiness that *objects* provide", "ˈɑbʤəkts"),
 ]
 
 BE = set("am is are was were be been being 'm 're 's get gets got getting gotten".split())

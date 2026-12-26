@@ -1101,8 +1101,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Preschool—Grade 9 (at least 4 years old) | Monday—Friday / 2 hours",
-          "zh": "学前班至九年级（至少4岁）｜周一至周五 / 每次2小时",
+          "en": "Preschool—Grade 9 (at least 4 years old); Monday—Friday / 2 hours",
+          "zh": "学前班至九年级（至少4岁）；周一至周五 / 每次2小时",
           "words": [
             {
               "w": "preschool",
@@ -1152,13 +1152,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Spring: March ~ May | Summer: June ~ August | Fall: September ~ November",
-          "zh": "春季：3月—5月｜夏季：6月—8月｜秋季：9月—11月",
+          "en": "Spring: March ~ May · Summer: June ~ August · Fall: September ~ November",
+          "zh": "春季：3月—5月；夏季：6月—8月；秋季：9月—11月",
           "words": []
         },
         {
           "para": 6,
-          "en": "Price: 200 yuan (each one for one week) 10% off (more than two weeks)",
+          "en": "Price · 200 yuan (each one for one week) 10% off (more than two weeks)",
           "zh": "价格：每人每周200元；超过两周享九折优惠（减免10%）",
           "words": [
             {
@@ -1194,14 +1194,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "We'll give prizes to the group members finally. Remember that safety comes first.",
-          "zh": "我们最终会向小组成员颁发奖品。请牢记安全第一。",
+          "en": "We'll give prizes to the group members finally.",
+          "zh": "我们最终会向小组成员颁发奖品。",
           "words": [
             {
               "w": "prize",
               "pos": "n.",
               "zh": "奖品"
-            },
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "Remember that safety comes first.",
+          "zh": "请牢记安全第一。",
+          "words": [
             {
               "w": "safety",
               "pos": "n.",
@@ -1468,8 +1475,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "I am a running lover. I usually run on the track in my neighbourhood.",
-          "zh": "我是一名跑步爱好者。我通常在小区附近的跑道上跑步。",
+          "en": "I am a running lover.",
+          "zh": "我是一名跑步爱好者。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "I usually run on the track in my neighbourhood.",
+          "zh": "我通常在小区附近的跑道上跑步。",
           "words": [
             {
               "w": "track",
@@ -1515,8 +1528,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "One day, a short man came. He didn't look like much of a runner.",
-          "zh": "有一天，来了一位个子不高的男士。他看起来不太像个擅长跑步的人。",
+          "en": "One day, a short man came.",
+          "zh": "有一天，来了一位个子不高的男士。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "He didn't look like much of a runner.",
+          "zh": "他看起来不太像个擅长跑步的人。",
           "words": []
         },
         {
@@ -1608,14 +1627,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "In a very short time, he was far ahead. He was too fast for me to follow.",
-          "zh": "很快，他就遥遥领先了。他跑得太快，我根本跟不上。",
+          "en": "In a very short time, he was far ahead.",
+          "zh": "很快，他就遥遥领先了。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "He was too fast for me to follow.",
+          "zh": "他跑得太快，我根本跟不上。",
           "words": []
         },
         {
           "para": 3,
-          "en": "That day, I learned several lessons. In life, there will always be those slower and faster.",
-          "zh": "那天，我学到了几条人生道理。在生活中，总有比你慢的人，也总有比你快的人。",
+          "en": "That day, I learned several lessons.",
+          "zh": "那天，我学到了几条人生道理。",
           "words": [
             {
               "w": "lesson",
@@ -1626,14 +1651,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Some have natural talent, and some have trained harder. Don't judge the capacity of a person by how he or she looks.",
-          "zh": "有些人天生有才华，有些人训练得更刻苦。不要凭外貌去评判一个人的能力。",
+          "en": "In life, there will always be those slower and faster.",
+          "zh": "在生活中，总有比你慢的人，也总有比你快的人。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Some have natural talent, and some have trained harder.",
+          "zh": "有些人天生有才华，有些人训练得更刻苦。",
           "words": [
             {
               "w": "natural talent",
               "pos": "phr.",
               "zh": "天赋"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Don't judge the <u>capacity</u> of a person by how he or she looks.",
+          "zh": "不要凭外貌去评判一个人的能力。",
+          "words": [
             {
               "w": "judge",
               "pos": "v.",
@@ -1696,7 +1734,7 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "C · A Green Hydroelectric Project",
       "passage": [
-        "The Yarlung Zangbo River, China's longest plateau (高原) river, is the most important waterway in Xizang. Starting from the Jima Yangzong Glacier on the Himalayas' northern side, it runs through several places in Xizang. Then it heads south, finally flowing into the Indian Ocean. In China, it runs about 2,057 kilometers and holds lots of water. In Xizang, the river helps farmers grow crops and also creates a huge, deep canyon (峡谷) near Nyingchi City, which is lcnown as the world's deepest canyon. This area is home to many protected animals.",
+        "The Yarlung Zangbo River, China's longest plateau (高原) river, is the most important waterway in Xizang. Starting from the Jima Yangzong Glacier on the Himalayas' northern side, it runs through several places in Xizang. Then it heads south, finally flowing into the Indian Ocean. In China, it runs about 2,057 kilometers and holds lots of water. In Xizang, the river helps farmers grow crops and also creates a huge, deep canyon (峡谷) near Nyingchi City, which is known as the world's deepest canyon. This area is home to many protected animals.",
         "On July 19, 2025, China started building a new hydroelectric project (水利工程) which will use the river's fast-flowing water to make electricity. Workers will build five small dams connected by long tunnels (隧道) underground. These tunnels will carry water from high places to lower places, using the river's natural drop of almost 2,000 meters to drive machines.",
         "With a cost of 1.2 trillion yuan, the project will take many years to complete. Once finished, it will produce enough electricity for millions of homes. And there are some key facts showing how people can use nature's power without hurting the environment. Smart Design: Engineers make the water drop 2,200 meters over just 50 km to create strong power. Helping Nature: Special paths for fish will be built, and enough water will flow downstream to protect animals and plants. Better Lives: It brings jobs for 200,000 people and gives Xizang 20 billion yuan each year for schools, roads, and hospitals."
       ],
@@ -1840,14 +1878,33 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "The Yarlung Zangbo River, China's longest plateau (高原) river, is the most important waterway in Xizang. Starting from the Jima Yangzong Glacier on the Himalayas' northern side, it runs through several places in Xizang. Then it heads south, finally flowing into the Indian Ocean. In China, it runs about 2,057 kilometers and holds lots of water. In Xizang, the river helps farmers grow crops and also creates a huge, deep canyon (峡谷) near Nyingchi City, which is lcnown as the world's deepest canyon. This area is home to many protected animals.",
-          "zh": "雅鲁藏布江是中国最长的高原河流，也是西藏最重要的水道。它发源于喜马拉雅山脉北麓的杰马央宗冰川，流经西藏多地后向南折转，最终注入印度洋。它在中国境内绵延约 2057 公里，水量充沛，既滋养沿岸农田，也在林芝附近造就了世界上最深的大峡谷，孕育着众多受保护动物。",
+          "en": "The Yarlung Zangbo River, China's longest plateau (高原) river, is the most important waterway in Xizang.",
+          "zh": "雅鲁藏布江是中国最长的高原河流，也是西藏最重要的水道。",
           "words": [
             {
               "w": "plateau",
               "pos": "n.",
               "zh": "高原"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Starting from the Jima Yangzong Glacier on the Himalayas' northern side, it runs through several places in Xizang. Then it heads south, finally flowing into the Indian Ocean.",
+          "zh": "它发源于喜马拉雅山脉北麓的杰马央宗冰川，流经西藏多地后向南折转，最终注入印度洋。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "In China, it runs about 2,057 kilometers and holds lots of water.",
+          "zh": "它在中国境内长约 2057 公里，水量很大。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "In Xizang, the river helps farmers grow crops and also creates a huge, deep canyon (峡谷) near Nyingchi City, which is known as the world's deepest canyon.",
+          "zh": "在西藏，这条河帮助农民种植庄稼，还在林芝市附近形成了一条巨大而幽深的峡谷，它被称为世界上最深的峡谷。",
+          "words": [
             {
               "w": "canyon",
               "pos": "n.",
@@ -1856,15 +1913,28 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "This area is home to many protected animals.",
+          "zh": "这一地区是许多受保护动物的家园。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "On July 19, 2025, China started building a new hydroelectric project (水利工程) which will use the river's fast-flowing water to make electricity. Workers will build five small dams connected by long tunnels (隧道) underground. These tunnels will carry water from high places to lower places, using the river's natural drop of almost 2,000 meters to drive machines.",
-          "zh": "2025 年 7 月 19 日，中国启动了一项利用湍急江水发电的新水利工程。建设者将修建五座小型水坝并以地下长隧洞相连，把高处江水引至低处，借助近 2000 米的天然落差推动机组运转。",
+          "en": "On July 19, 2025, China started building a new hydroelectric project (水利工程) which will use the river's fast-flowing water to make electricity.",
+          "zh": "2025 年 7 月 19 日，中国启动了一项利用湍急江水发电的新水利工程。",
           "words": [
             {
               "w": "hydroelectric",
               "pos": "adj.",
               "zh": "水力发电的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Workers will build five small dams connected by long tunnels (隧道) underground. These tunnels will carry water from high places to lower places, using the river's natural drop of almost 2,000 meters to drive machines.",
+          "zh": "建设者将修建五座小型水坝并以地下长隧洞相连，把高处江水引至低处，借助近 2000 米的天然落差推动机组运转。",
+          "words": [
             {
               "w": "tunnel",
               "pos": "n.",
@@ -1874,8 +1944,32 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "With a cost of 1.2 trillion yuan, the project will take many years to complete. Once finished, it will produce enough electricity for millions of homes. And there are some key facts showing how people can use nature's power without hurting the environment. Smart Design: Engineers make the water drop 2,200 meters over just 50 km to create strong power. Helping Nature: Special paths for fish will be built, and enough water will flow downstream to protect animals and plants. Better Lives: It brings jobs for 200,000 people and gives Xizang 20 billion yuan each year for schools, roads, and hospitals.",
-          "zh": "该工程投资 1.2 万亿元、历时多年建成后，足以为数百万家庭供电，并展现人类在不破坏环境的前提下善用自然伟力：巧妙设计在 50 公里内实现 2200 米落差高效发电；守护生态为鱼类建专用通道并保留充足下游水量；惠及民生创造 20 万个岗位并每年为西藏带来 200 亿元用于学校、道路和医院建设。",
+          "en": "With a cost of 1.2 trillion yuan, the project will take many years to complete.",
+          "zh": "这项工程耗资 1.2 万亿元，要用很多年才能完成。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Once finished, it will produce enough electricity for millions of homes.",
+          "zh": "一旦建成，它将产生足够数百万个家庭使用的电力。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "And there are some key facts showing how people can use nature's power without hurting the environment.",
+          "zh": "下面这些关键事实说明，人们可以怎样利用大自然的力量而不破坏环境。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Smart Design: Engineers make the water drop 2,200 meters over just 50 km to create strong power.",
+          "zh": "巧妙的设计：工程师让水在仅仅 50 公里的距离内下落 2200 米，从而产生强大的动力。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Helping Nature: Special paths for fish will be built, and enough water will flow downstream to protect animals and plants.",
+          "zh": "保护自然：将会为鱼类修建专门的通道，并且有足够的水流向下游，以保护动物和植物。",
           "words": [
             {
               "w": "downstream",
@@ -1883,6 +1977,12 @@ window.JINAN_PAPERS.push({
               "zh": "向下游"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "Better Lives: It brings jobs for 200,000 people and gives Xizang 20 billion yuan each year for schools, roads, and hospitals.",
+          "zh": "更好的生活：它为 20 万人带来工作，并且每年给西藏带来 200 亿元，用于建设学校、道路和医院。",
+          "words": []
         }
       ]
     },
@@ -3200,8 +3300,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "One day the boy said, \"Dad, let's have a race today. The one who reaches the top of the hill first [[51|wins]] the race.\" The father agreed.",
-          "zh": "一天，男孩说：“爸爸，今天我们来赛跑吧。谁先到达山顶谁就赢得比赛。”父亲同意了。",
+          "en": "One day the boy said, \"Dad, let's have a race today.",
+          "zh": "一天，男孩说：“爸爸，今天我们来赛跑吧。",
           "words": [
             {
               "w": "have a race",
@@ -3211,9 +3311,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "The one who reaches the top of the hill first [[51|wins]] the race.\"",
+          "zh": "谁先到达山顶谁就赢得比赛。”",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "The father agreed.",
+          "zh": "父亲同意了。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "Both of them started running towards the hilltop. After running for some time, the father suddenly [[52|stopped]].",
-          "zh": "父子俩开始朝山顶跑去。跑了一段时间后，父亲突然停了下来。",
+          "en": "Both of them started running towards the hilltop.",
+          "zh": "父子俩开始朝山顶跑去。",
           "words": [
             {
               "w": "hilltop",
@@ -3223,9 +3335,27 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "After running for some time, the father suddenly [[52|stopped]].",
+          "zh": "跑了一段时间后，父亲突然停了下来。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "The boy asked, \"What happened? [[53|Why]] did you stop? Have you accepted your failure already?\"",
-          "zh": "男孩问道：“怎么了？你为什么停下来？你已经认输了吗？”",
+          "en": "The boy asked, \"What happened?",
+          "zh": "男孩问道：“怎么了？",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "[[53|Why]] did you stop?",
+          "zh": "你为什么停下来？",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Have you accepted your failure already?\"",
+          "zh": "你已经认输了吗？”",
           "words": [
             {
               "w": "failure",
@@ -3236,14 +3366,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"No, no. Some pebbles (石子) got stuck in my shoes. I stopped to remove them,\" the father replied.",
-          "zh": "“不，不是的。有些石子卡在我鞋里了。我停下来把它们弄出来。”父亲回答道。",
+          "en": "\"No, no.",
+          "zh": "“不，不是的。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Some pebbles (石子) got stuck in my shoes.",
+          "zh": "有些石子卡在我鞋里了。",
           "words": [
             {
               "w": "get stuck in",
               "pos": "phr.",
               "zh": "卡在……里面"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "I stopped to remove them,\" the father replied.",
+          "zh": "我停下来把它们弄出来。”父亲回答道。",
+          "words": [
             {
               "w": "remove",
               "pos": "v.",
@@ -3253,8 +3396,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "The boy said, \"There are some pebbles in my shoes too. But [[54|if]] I stop now, I will lose the race. Once I reach the top, I will remove them.\" Saying this, the boy ran ahead [[55|rapidly]].",
-          "zh": "男孩说：“我鞋里也有一些石子。但如果我现在停下来，我就会输掉比赛。等我到了山顶再把它们取出来。”说完，男孩飞快地向前跑去。",
+          "en": "The boy said, \"There are some pebbles in my shoes too.",
+          "zh": "男孩说：“我鞋里也有一些石子。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "But [[54|if]] I stop now, I will lose the race.",
+          "zh": "但如果我现在停下来，我就会输掉比赛。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Once I reach the top, I will remove them.\" Saying this, the boy ran ahead [[55|rapidly]].",
+          "zh": "等我到了山顶再把它们取出来。”说完，男孩飞快地向前跑去。",
           "words": [
             {
               "w": "rapidly",
@@ -3319,8 +3474,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 13,
-          "en": "The boy's pain had [[59|increased]] a lot because of the pebbles. And now he was not even [[60|able]] to walk.",
-          "zh": "由于石子的原因，男孩的疼痛加剧了许多。现在他甚至连路都走不了了。",
+          "en": "The boy's pain had [[59|increased]] a lot because of the pebbles.",
+          "zh": "由于石子的原因，男孩的疼痛加剧了许多。",
           "words": [
             {
               "w": "increase",
@@ -3328,6 +3483,12 @@ window.JINAN_PAPERS.push({
               "zh": "增加；加剧"
             }
           ]
+        },
+        {
+          "para": 13,
+          "en": "And now he was not even [[60|able]] to walk.",
+          "zh": "现在他甚至连路都走不了了。",
+          "words": []
         },
         {
           "para": 14,
@@ -3349,25 +3510,51 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 16,
-          "en": "\"Son, I told you to first remove the pebbles and then continue the race.\" \"But I will lose the race,\" the boy said.",
-          "zh": "“儿子，我告诉过你先把石子取出来再继续比赛。”“可我会输掉比赛的。”男孩说。",
+          "en": "\"Son, I told you to first remove the pebbles and then continue the race.\"",
+          "zh": "“儿子，我告诉过你先把石子取出来再继续比赛。”",
+          "words": []
+        },
+        {
+          "para": 16,
+          "en": "\"But I will lose the race,\" the boy said.",
+          "zh": "“可我会输掉比赛的。”男孩说。",
           "words": []
         },
         {
           "para": 17,
-          "en": "\"It is not like that, son! We shouldn't put off solving problems in our life by saying that we don't have time right now. If we pay no attention to them, they will gradually grow bigger and finally cause [[63|us]] more harm than before. It may just take you one [[64|minute]] to remove the pebbles. But now you will have to bear pain for one week,\" the father said.",
-          "zh": "“不是那样的，儿子！我们不应该以现在没时间为借口，推迟解决生活中的问题。如果我们不重视它们，问题就会逐渐变大，最终给我们带来比以前更大的伤害。把石子倒出来可能只需要一分钟，但现在你却不得不忍受一周的疼痛。”父亲说道。",
+          "en": "\"It is not like that, son!",
+          "zh": "“不是那样的，儿子！",
+          "words": []
+        },
+        {
+          "para": 17,
+          "en": "We shouldn't put off solving problems in our life by saying that we don't have time right now.",
+          "zh": "我们不应该以现在没时间为借口，推迟解决生活中的问题。",
           "words": [
             {
               "w": "put off",
               "pos": "phr.",
               "zh": "推迟"
-            },
+            }
+          ]
+        },
+        {
+          "para": 17,
+          "en": "If we pay no attention to them, they will gradually grow bigger and finally cause [[63|us]] more harm than before.",
+          "zh": "如果我们不重视它们，问题就会逐渐变大，最终给我们带来比以前更大的伤害。",
+          "words": [
             {
               "w": "pay no attention to",
               "pos": "phr.",
               "zh": "不重视；忽视"
-            },
+            }
+          ]
+        },
+        {
+          "para": 17,
+          "en": "It may just take you one [[64|minute]] to remove the pebbles. But now you will have to bear pain for one week,\" the father said.",
+          "zh": "把石子倒出来可能只需要一分钟，但现在你却不得不忍受一周的疼痛。”父亲说道。",
+          "words": [
             {
               "w": "bear",
               "pos": "v.",
@@ -3377,14 +3564,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 18,
-          "en": "Take control of the problem only when it is [[65|small]]. Take it seriously before it becomes bigger and causes more problems.",
-          "zh": "趁问题还小时就掌控它。在它变大并引发更多问题之前认真对待它。",
+          "en": "Take control of the problem only when it is [[65|small]].",
+          "zh": "趁问题还小时就掌控它。",
           "words": [
             {
               "w": "take control of",
               "pos": "phr.",
               "zh": "控制；掌控"
-            },
+            }
+          ]
+        },
+        {
+          "para": 18,
+          "en": "Take it seriously before it becomes bigger and causes more problems.",
+          "zh": "在它变大并引发更多问题之前认真对待它。",
+          "words": [
             {
               "w": "take ... seriously",
               "pos": "phr.",
@@ -3664,14 +3858,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "She turned a childhood dream into a career. The 36-year-old is now a master Chishui bamboo weaver, founder [[66|of]] her brand Jizhu.",
-          "zh": "她把儿时的梦想变成了事业。这位36岁的匠人如今是赤水竹编大师，也是品牌“极竹”的创始人。",
+          "en": "She turned a childhood dream into a career.",
+          "zh": "她把儿时的梦想变成了事业。",
           "words": [
             {
               "w": "career",
               "pos": "n.",
               "zh": "职业；事业"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "The 36-year-old is now a master Chishui bamboo weaver, founder [[66|of]] her brand Jizhu.",
+          "zh": "这位36岁的匠人如今是赤水竹编大师，也是品牌“极竹”的创始人。",
+          "words": [
             {
               "w": "founder",
               "pos": "n.",
@@ -3710,8 +3911,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Bamboo weaving uses bamboo strips to make [[68|useful]] and beautiful daily things. At first, it was [[69|a]] very difficult job.",
-          "zh": "竹编利用竹条制作实用又美观的日用品。起初，这是一份非常困难的工作。",
+          "en": "Bamboo weaving uses bamboo strips to make [[68|useful]] and beautiful daily things.",
+          "zh": "竹编利用竹条制作实用又美观的日用品。",
           "words": [
             {
               "w": "useful",
@@ -3722,8 +3923,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "She tried hard to control the knife and often cut her hands. But she kept practicing and improving [[70|until]] the skills were just like her nature.",
-          "zh": "她努力控制刻刀，经常割伤双手。但她坚持练习与精进，直到这些技艺宛如她的本能。",
+          "en": "At first, it was [[69|a]] very difficult job.",
+          "zh": "起初，这是一份非常困难的工作。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "She tried hard to control the knife and often cut her hands.",
+          "zh": "她努力控制刻刀，经常割伤双手。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "But she kept practicing and improving [[70|until]] the skills were just like her nature.",
+          "zh": "但她坚持练习与精进，直到这些技艺宛如她的本能。",
           "words": [
             {
               "w": "nature",
@@ -3734,8 +3947,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Later, she created 3D skills and studied at art schools [[71|to improve]] her works with modern ideas. In 2012, she set up her brand Jizhu. [[72|Its]] products soon became popular.",
-          "zh": "后来，她创造了立体编织技艺，并到艺术院校学习，以现代理念改进作品。2012年，她创立了品牌“极竹”，其产品很快大受欢迎。",
+          "en": "Later, she created 3D skills and studied at art schools [[71|to improve]] her works with modern ideas.",
+          "zh": "后来，她创造了立体编织技艺，并到艺术院校学习，以现代理念改进作品。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "In 2012, she set up her brand Jizhu. [[72|Its]] products soon became popular.",
+          "zh": "2012年，她创立了品牌“极竹”，其产品很快大受欢迎。",
           "words": [
             {
               "w": "set up",
@@ -3746,8 +3965,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Now her products sell well across the country. She [[73|has won]] many medals for her great works so far.",
-          "zh": "如今她的产品畅销全国。到目前为止，她凭借优秀作品赢得了许多奖牌。",
+          "en": "Now her products sell well across the country.",
+          "zh": "如今她的产品畅销全国。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "She [[73|has won]] many medals for her great works so far.",
+          "zh": "到目前为止，她凭借优秀作品赢得了许多奖牌。",
           "words": [
             {
               "w": "so far",
@@ -3763,8 +3988,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "She works [[74|carefully]] and also learns to manage her business. She hopes her business [[75|will bring]] more chances to local people soon.",
-          "zh": "她工作认真细致，也学习经营管理。她希望自己的事业很快能为当地人带来更多机遇。",
+          "en": "She works [[74|carefully]] and also learns to manage her business.",
+          "zh": "她工作认真细致，也学习经营管理。",
           "words": [
             {
               "w": "manage",
@@ -3774,9 +3999,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "She hopes her business [[75|will bring]] more chances to local people soon.",
+          "zh": "她希望自己的事业很快能为当地人带来更多机遇。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "Yang encourages young people to pass on traditional crafts. \"Turn your passion into a job,\" she said. Her love for the craft carried her through all challenges.",
-          "zh": "杨昌芹鼓励年轻人传承传统手工艺。“把你的热爱变成一份事业。”她说。她对手艺的热爱支撑她渡过了重重挑战。",
+          "en": "Yang encourages young people to pass on traditional crafts.",
+          "zh": "杨昌芹鼓励年轻人传承传统手工艺。",
           "words": [
             {
               "w": "pass on",
@@ -3787,7 +4018,20 @@ window.JINAN_PAPERS.push({
               "w": "passion",
               "pos": "n.",
               "zh": "热爱；激情"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "\"Turn your passion into a job,\" she said.",
+          "zh": "“把你的热爱变成一份事业。”她说。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Her love for the craft carried her through all challenges.",
+          "zh": "她对手艺的热爱支撑她渡过了重重挑战。",
+          "words": [
             {
               "w": "challenge",
               "pos": "n.",

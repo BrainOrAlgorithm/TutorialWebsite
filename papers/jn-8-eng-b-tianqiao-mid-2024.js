@@ -88,8 +88,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "It was the fourth time. I was so angry.",
-          "zh": "这已经是第四次了。我非常生气。",
+          "en": "It was the fourth time.",
+          "zh": "这已经是第四次了。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "I was so angry.",
+          "zh": "我非常生气。",
           "words": [
             {
               "w": "angry",
@@ -112,8 +118,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "I don't know why he did that. He is new here.",
-          "zh": "我不知道他为什么那样做。他是新搬来这里的。",
+          "en": "I don't know why he did that.",
+          "zh": "我不知道他为什么那样做。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "He is new here.",
+          "zh": "他是新搬来这里的。",
           "words": []
         },
         {
@@ -130,8 +142,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "In fact, I would like to be friends with him. I don't know what to do. — Amy",
-          "zh": "事实上，我想和他成为朋友。我不知道该怎么办。——艾米",
+          "en": "In fact, I would like to be friends with him.",
+          "zh": "事实上，我想和他成为朋友。",
           "words": [
             {
               "w": "in fact",
@@ -144,6 +156,18 @@ window.JINAN_PAPERS.push({
               "zh": "与……做朋友"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "I don't know what to do.",
+          "zh": "我不知道该怎么办。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "— Amy",
+          "zh": "——艾米",
+          "words": []
         },
         {
           "para": 3,
@@ -213,14 +237,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "I don't think he will do the same thing again. What do you think?",
-          "zh": "我想他不会再做同样的事了。你觉得呢？",
+          "en": "I don't think he will do the same thing again.",
+          "zh": "我想他不会再做同样的事了。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "What do you think?",
+          "zh": "你觉得呢？",
           "words": []
         },
         {
           "para": 5,
-          "en": "I'm looking forward to your good news! — Lisa",
-          "zh": "我期待你的好消息！——丽莎",
+          "en": "I'm looking forward to your <u>good news</u>!",
+          "zh": "我期待你的好消息！",
           "words": [
             {
               "w": "look forward to",
@@ -228,6 +258,12 @@ window.JINAN_PAPERS.push({
               "zh": "期待；盼望"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "— Lisa",
+          "zh": "——丽莎",
+          "words": []
         }
       ],
       "questions": [
@@ -535,14 +571,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Use an ice pack (冰袋). Don't move the hurt body part while waiting for the doctor to arrive.",
-          "zh": "使用冰袋冷敷。在等待医生到达期间，不要移动受伤的身体部位。",
+          "en": "Use an ice pack (冰袋).",
+          "zh": "使用冰袋冷敷。",
           "words": [
             {
               "w": "ice pack",
               "pos": "n. phr.",
               "zh": "冰袋"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Don't move the hurt body part while waiting for the doctor to arrive.",
+          "zh": "在等待医生到达期间，不要移动受伤的身体部位。",
+          "words": [
             {
               "w": "arrive",
               "pos": "v.",
@@ -610,7 +653,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Fainting: Don't move the body.",
+          "en": "<u>Fainting</u>: Don't move the body.",
           "zh": "昏厥：不要移动伤者身体。",
           "words": [
             {
@@ -990,8 +1033,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "To help the program run successfully, we set up a volunteer team. I am one of the volunteers.",
-          "zh": "为了帮助项目顺利运行，我们组建了一支志愿者团队。我是其中一名志愿者。",
+          "en": "To help the program run successfully, we set up a volunteer team.",
+          "zh": "为了帮助项目顺利运行，我们组建了一支志愿者团队。",
           "words": [
             {
               "w": "set up",
@@ -999,6 +1042,12 @@ window.JINAN_PAPERS.push({
               "zh": "建立；组建"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "I am one of the volunteers.",
+          "zh": "我是其中一名志愿者。",
+          "words": []
         },
         {
           "para": 2,
@@ -1014,8 +1063,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "We began with the usual ways. We handed out notices around the neighborhood.",
-          "zh": "我们从常规方式入手。我们在小区四周分发宣传通知。",
+          "en": "We began with the usual ways.",
+          "zh": "我们从常规方式入手。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "We handed out notices around the neighborhood.",
+          "zh": "我们在小区四周分发宣传通知。",
           "words": [
             {
               "w": "hand out",
@@ -1031,14 +1086,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "We also went door to door to tell people how to sort garbage. However, they made many mistakes.",
-          "zh": "我们还挨家挨户教大家如何分类垃圾。可是，大家还是犯了许多错误。",
+          "en": "We also went door to door to tell people how to sort garbage.",
+          "zh": "我们还挨家挨户教大家如何分类垃圾。",
           "words": [
             {
               "w": "door to door",
               "pos": "phr.",
               "zh": "挨家挨户地"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "However, they made many mistakes.",
+          "zh": "可是，大家还是犯了许多错误。",
+          "words": [
             {
               "w": "make mistakes",
               "pos": "phr.",
@@ -1107,14 +1169,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "It was a matter of time and patience. We believed they would finally change their mind.",
-          "zh": "这只是时间和耐心的问题。我们相信他们最终会改变想法。",
+          "en": "It was a matter of time and patience.",
+          "zh": "这只是时间和耐心的问题。",
           "words": [
             {
               "w": "patience",
               "pos": "n.",
               "zh": "耐心"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "We believed they would finally change their mind.",
+          "zh": "我们相信他们最终会改变想法。",
+          "words": [
             {
               "w": "change one's mind",
               "pos": "phr.",
@@ -1176,8 +1245,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "It was interesting to see what happened. I hope everyone knows garbage sorting is good for them.",
-          "zh": "看到这些变化真有意思。我希望每个人都明白垃圾分类对大家有益。",
+          "en": "It was interesting to see what happened.",
+          "zh": "看到这些变化真有意思。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "I hope everyone knows garbage sorting is good for them.",
+          "zh": "我希望每个人都明白垃圾分类对大家有益。",
           "words": []
         }
       ],
@@ -1512,14 +1587,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "All kinds of doctors can volunteer for MSF. They need to be ready to go to almost anywhere in the world and, of course, they should face difficulties.",
-          "zh": "各领域的医生都可以志愿加入无国界医生组织。他们需要随时准备前往世界上的几乎任何地方，当然也要勇于直面各种困难。",
+          "en": "All kinds of doctors can volunteer for MSF.",
+          "zh": "各领域的医生都可以志愿加入无国界医生组织。",
           "words": [
             {
               "w": "volunteer for",
               "pos": "phr.",
               "zh": "志愿为……服务"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "They need to be ready to go to almost anywhere in the world and, of course, they should face difficulties.",
+          "zh": "他们需要随时准备前往世界上的几乎任何地方，当然也要勇于直面各种困难。",
+          "words": [
             {
               "w": "difficulty",
               "pos": "n.",
@@ -1903,7 +1985,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "◆ [[42|Learn to do small things.]]",
+          "en": "[[42|Learn to do small things.]]",
           "zh": "◆ 学会从小事做起。",
           "words": [
             {
@@ -1983,7 +2065,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "◆ Share housework among family members.",
+          "en": "Share housework among family members.",
           "zh": "◆ 在家庭成员之间分担家务。",
           "words": [
             {
@@ -2028,13 +2110,19 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "All the family members can do the housework together. Sharing housework among all the family members will make everyone's job much easier.",
-          "zh": "所有家庭成员可以一起做家务。共同分担家务会让每个人的活儿都轻松得多。",
+          "en": "All the family members can do the housework together.",
+          "zh": "所有家庭成员可以一起做家务。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Sharing housework among all the family members will make everyone's job much easier.",
+          "zh": "共同分担家务会让每个人的活儿都轻松得多。",
           "words": []
         },
         {
           "para": 6,
-          "en": "◆ Make it fun.",
+          "en": "Make it fun.",
           "zh": "◆ 让家务变得有趣。",
           "words": []
         },
@@ -2548,8 +2636,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "A long time ago, there was a woman. She lived with her only son.",
-          "zh": "很久以前，有一位妇人。她与自己唯一的儿子相依为命。",
+          "en": "A long time ago, there was a woman.",
+          "zh": "很久以前，有一位妇人。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "She lived with her only son.",
+          "zh": "她与自己唯一的儿子相依为命。",
           "words": []
         },
         {
@@ -2642,8 +2736,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "She went up to the door and asked, \"Excuse me. I am looking for a home that never knows sadness. Is this such a place? It is very [[58|important]] to me.\"",
-          "zh": "她走到门前问道：“打扰一下，我在寻找一个从未尝过悲伤的家庭。这里是这样的地方吗？这对我非常重要。”",
+          "en": "She went up to the door and asked, \"Excuse me. I am looking for a home that never knows sadness.",
+          "zh": "她走到门前问道：“打扰一下，我在寻找一个从未尝过悲伤的家庭。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Is this such a place?",
+          "zh": "这里是这样的地方吗？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "It is very [[58|important]] to me.\"",
+          "zh": "这对我非常重要。”",
           "words": [
             {
               "w": "important",
@@ -2678,8 +2784,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The woman said to herself, \"Who can [[62|help]] these people? They have more sadness than me.\"",
-          "zh": "妇人心想：“谁能帮帮这些人呢？他们的悲伤比我还要多。”",
+          "en": "The woman said to herself, \"Who can [[62|help]] these people?",
+          "zh": "妇人心想：“谁能帮帮这些人呢？",
           "words": [
             {
               "w": "say to oneself",
@@ -2687,6 +2793,12 @@ window.JINAN_PAPERS.push({
               "zh": "自言自语；心里想"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "They have more sadness than me.\"",
+          "zh": "他们的悲伤比我还要多。”",
+          "words": []
         },
         {
           "para": 4,
@@ -3416,14 +3528,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Though it was raining heavily, she wanted to go out. But her mother didn't agree.",
-          "zh": "尽管外面下着大雨，她还是想出去玩。但妈妈不同意。",
+          "en": "Though it was raining heavily, she wanted to go out.",
+          "zh": "尽管外面下着大雨，她还是想出去玩。",
           "words": [
             {
               "w": "heavily",
               "pos": "adv.",
               "zh": "大量地；猛烈地"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "But her mother didn't agree.",
+          "zh": "但妈妈不同意。",
+          "words": [
             {
               "w": "agree",
               "pos": "v.",
@@ -3445,8 +3564,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "She read a book. However, she got bored and stopped [[70|reading]] after she read several passages.",
-          "zh": "她看了一本书。然而，读了几段后她就觉得无聊，停下来不看了。",
+          "en": "She read a book.",
+          "zh": "她看了一本书。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "However, she got bored and stopped [[70|reading]] after she read several passages.",
+          "zh": "然而，读了几段后她就觉得无聊，停下来不看了。",
           "words": [
             {
               "w": "stop doing sth.",
@@ -3474,8 +3599,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "It was one of her [[72|hobbies]]. She didn't stop practicing until lunchtime.",
-          "zh": "这是她的爱好之一。她一直练到午饭时间才停下来。",
+          "en": "It was one of her [[72|hobbies]].",
+          "zh": "这是她的爱好之一。",
           "words": [
             {
               "w": "one of + 复数名词",
@@ -3488,6 +3613,12 @@ window.JINAN_PAPERS.push({
               "zh": "爱好（复数 hobbies）"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "She didn't stop practicing until lunchtime.",
+          "zh": "她一直练到午饭时间才停下来。",
+          "words": []
         },
         {
           "para": 2,
@@ -3515,8 +3646,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Her father called to say he was coming home. Her father was away on business and she didn't see her father for about a week.",
-          "zh": "爸爸打电话说他正往家赶。爸爸之前出差在外，她大约有一周没见到爸爸了。",
+          "en": "Her father called to say he was coming home.",
+          "zh": "爸爸打电话说他正往家赶。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Her father was away on business and she didn't see her father for about a week.",
+          "zh": "爸爸之前出差在外，她大约有一周没见到爸爸了。",
           "words": [
             {
               "w": "on business",

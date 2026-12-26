@@ -45,10 +45,22 @@ window.JINAN_PAPERS.push({
           "id": "1",
           "stem": "Who replied to Mr. Hunt first?",
           "options": [
-            { "key": "A", "text": "Amy." },
-            { "key": "B", "text": "Tom." },
-            { "key": "C", "text": "Jing Jing." },
-            { "key": "D", "text": "Emily." }
+            {
+              "key": "A",
+              "text": "Amy."
+            },
+            {
+              "key": "B",
+              "text": "Tom."
+            },
+            {
+              "key": "C",
+              "text": "Jing Jing."
+            },
+            {
+              "key": "D",
+              "text": "Emily."
+            }
           ],
           "answer": "A",
           "score": 2,
@@ -74,10 +86,22 @@ window.JINAN_PAPERS.push({
           "id": "2",
           "stem": "Where does Emily take her old things?",
           "options": [
-            { "key": "A", "text": "Second-hand shops." },
-            { "key": "B", "text": "Freecycle." },
-            { "key": "C", "text": "Wall of Kindness." },
-            { "key": "D", "text": "Charity stores" }
+            {
+              "key": "A",
+              "text": "Second-hand shops."
+            },
+            {
+              "key": "B",
+              "text": "Freecycle."
+            },
+            {
+              "key": "C",
+              "text": "Wall of Kindness."
+            },
+            {
+              "key": "D",
+              "text": "Charity stores"
+            }
           ],
           "answer": "A",
           "score": 2,
@@ -103,10 +127,22 @@ window.JINAN_PAPERS.push({
           "id": "3",
           "stem": "What can you see on Wall of Kindness?",
           "options": [
-            { "key": "A", "text": "Used forks." },
-            { "key": "B", "text": "Old books." },
-            { "key": "C", "text": "Old phones." },
-            { "key": "D", "text": "Old T-shirts." }
+            {
+              "key": "A",
+              "text": "Used forks."
+            },
+            {
+              "key": "B",
+              "text": "Old books."
+            },
+            {
+              "key": "C",
+              "text": "Old phones."
+            },
+            {
+              "key": "D",
+              "text": "Old T-shirts."
+            }
           ],
           "answer": "D",
           "score": 2,
@@ -133,10 +169,22 @@ window.JINAN_PAPERS.push({
           "id": "4",
           "stem": "Why does Tom like helping at the repair center?",
           "options": [
-            { "key": "A", "text": "People can bring old things to the repair center." },
-            { "key": "B", "text": "It's meaningful to give old things new life." },
-            { "key": "C", "text": "He can cheer up sick people in hospital." },
-            { "key": "D", "text": "He can get some money from the center." }
+            {
+              "key": "A",
+              "text": "People can bring old things to the repair center."
+            },
+            {
+              "key": "B",
+              "text": "It's meaningful to give old things new life."
+            },
+            {
+              "key": "C",
+              "text": "He can cheer up sick people in hospital."
+            },
+            {
+              "key": "D",
+              "text": "He can get some money from the center."
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -163,10 +211,22 @@ window.JINAN_PAPERS.push({
           "id": "5",
           "stem": "Which of the following is TRUE according to the passage?",
           "options": [
-            { "key": "A", "text": "Jing Jing sells her old clothes in second-hand shops." },
-            { "key": "B", "text": "Tom throws old things into the rubbish bin." },
-            { "key": "C", "text": "Mr. Hunt repairs the old phones and computers." },
-            { "key": "D", "text": "Amy exchanges old things on the website for free." }
+            {
+              "key": "A",
+              "text": "Jing Jing sells her old clothes in second-hand shops."
+            },
+            {
+              "key": "B",
+              "text": "Tom throws old things into the rubbish bin."
+            },
+            {
+              "key": "C",
+              "text": "Mr. Hunt repairs the old phones and computers."
+            },
+            {
+              "key": "D",
+              "text": "Amy exchanges old things on the website for free."
+            }
           ],
           "answer": "D",
           "score": 2,
@@ -214,94 +274,263 @@ window.JINAN_PAPERS.push({
           "en": "Here are the posts (帖子) about how to deal with old things.",
           "zh": "以下是关于如何处理旧物品的帖子。",
           "words": [
-            { "w": "post", "pos": "n.", "zh": "帖子；博文" },
-            { "w": "deal with", "pos": "phr.", "zh": "处理；应对" }
+            {
+              "w": "post",
+              "pos": "n.",
+              "zh": "帖子；博文"
+            },
+            {
+              "w": "deal with",
+              "pos": "phr.",
+              "zh": "处理；应对"
+            }
           ]
         },
         {
           "para": 2,
           "heading": true,
-          "en": "Mr. Hunt — 9:00 a. m. May 10",
+          "en": "Mr. Hunt　9:00 a. m. May 10",
           "zh": "亨特先生 — 5月10日 上午9:00",
           "words": []
         },
         {
           "para": 2,
-          "en": "We've all got a lot of old things: clothes, shoes, toys, phones and books. What do you do with your old things? Share your ideas with me!",
-          "zh": "我们都有很多旧东西：衣服、鞋子、玩具、手机和书。你们是怎么处理旧东西的？和我分享一下你们的想法吧！",
+          "en": "We've all got a lot of old things: clothes, shoes, toys, phones and books.",
+          "zh": "我们都有很多旧东西：衣服、鞋子、玩具、手机和书。",
           "words": [
-            { "w": "do with", "pos": "phr.", "zh": "处理；处置" },
-            { "w": "share ... with ...", "pos": "phr.", "zh": "与……分享……" }
+            {
+              "w": "do with",
+              "pos": "phr.",
+              "zh": "处理；处置"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "What do you do with your old things?",
+          "zh": "你们是怎么处理旧东西的？",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Share your ideas with me!",
+          "zh": "和我分享一下你们的想法吧！",
+          "words": [
+            {
+              "w": "share ... with ...",
+              "pos": "phr.",
+              "zh": "与……分享……"
+            }
           ]
         },
         {
           "para": 3,
           "heading": true,
-          "en": "Emily — 10:00 p. m. May 11",
+          "en": "Emily　10:00 p. m. May 11",
           "zh": "埃米莉 — 5月11日 晚上10:00",
           "words": []
         },
         {
           "para": 3,
-          "en": "Hi! I always take my old things to second-hand shops to sell. Today, I took a box of old things to one second-hand shop in the shopping centre. Then I bought some things for my room—all second-hand, of course!",
-          "zh": "嗨！我总是把我的旧东西拿到二手店去卖。今天，我把一箱旧东西拿到了购物中心里的一家二手店。然后我给自己的房间买了一些东西——当然全都是二手的！",
+          "en": "Hi!",
+          "zh": "嗨！",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I always take my old things to second-hand shops to sell.",
+          "zh": "我总是把我的旧东西拿到二手店去卖。",
           "words": [
-            { "w": "second-hand", "pos": "adj.", "zh": "二手的；旧的" },
-            { "w": "shopping centre", "pos": "phr.", "zh": "购物中心" }
+            {
+              "w": "second-hand",
+              "pos": "adj.",
+              "zh": "二手的；旧的"
+            }
           ]
+        },
+        {
+          "para": 3,
+          "en": "Today, I took a box of old things to one second-hand shop in the shopping centre.",
+          "zh": "今天，我把一箱旧东西拿到了购物中心里的一家二手店。",
+          "words": [
+            {
+              "w": "shopping centre",
+              "pos": "phr.",
+              "zh": "购物中心"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Then I bought some things for my room—all second-hand, of course!",
+          "zh": "然后我给自己的房间买了一些东西——当然全都是二手的！",
+          "words": []
         },
         {
           "para": 4,
           "heading": true,
-          "en": "Jing Jing — 11:00 a. m. May 11",
+          "en": "Jing Jing　11:00 a. m. May 11",
           "zh": "晶晶 — 5月11日 上午11:00",
           "words": []
         },
         {
           "para": 4,
-          "en": "You can see Wall of Kindness in many cities in China now. People hang their old clothes on the wall, like jackets and trousers. People who need them can take the clothes away for free. As for me, giving away my old clothes can spread love and warmth.",
-          "zh": "现在你在中国很多城市都能看到“友善之墙”。人们把旧衣服挂在墙上，比如夹克和长裤。需要它们的人可以免费把衣服拿走。对我来说，捐出旧衣服能够传递爱与温暖。",
+          "en": "You can see Wall of Kindness in many cities in China now.",
+          "zh": "现在你在中国很多城市都能看到“友善之墙”。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "People hang their old clothes on the wall, like jackets and trousers.",
+          "zh": "人们把旧衣服挂在墙上，比如夹克和长裤。",
           "words": [
-            { "w": "hang", "pos": "v.", "zh": "悬挂" },
-            { "w": "for free", "pos": "phr.", "zh": "免费地" },
-            { "w": "as for", "pos": "phr.", "zh": "至于；就……而言" },
-            { "w": "give away", "pos": "phr.", "zh": "捐赠；赠送" },
-            { "w": "spread", "pos": "v.", "zh": "传播；传递" }
+            {
+              "w": "hang",
+              "pos": "v.",
+              "zh": "悬挂"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "People who need them can take the clothes away for free.",
+          "zh": "需要它们的人可以免费把衣服拿走。",
+          "words": [
+            {
+              "w": "for free",
+              "pos": "phr.",
+              "zh": "免费地"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "As for me, giving away my old clothes can spread love and warmth.",
+          "zh": "对我来说，捐出旧衣服能够传递爱与温暖。",
+          "words": [
+            {
+              "w": "as for",
+              "pos": "phr.",
+              "zh": "至于；就……而言"
+            },
+            {
+              "w": "give away",
+              "pos": "phr.",
+              "zh": "捐赠；赠送"
+            },
+            {
+              "w": "spread",
+              "pos": "v.",
+              "zh": "传播；传递"
+            }
           ]
         },
         {
           "para": 5,
           "heading": true,
-          "en": "Tom — 9:15 p. m. May 10",
+          "en": "Tom　9:15 p. m. May 10",
           "zh": "汤姆 — 5月10日 晚上9:15",
           "words": []
         },
         {
           "para": 5,
-          "en": "Hello there! Now I'm helping at a repair center for electronic products that people don't use anymore. People bring their old phones and computers to the center. We clean and fix them and then we give them away to schools, libraries and hospitals. Since it's meaningful to give old things new life, I like helping here.",
-          "zh": "大家好！现在我正在一家废旧电子产品维修中心帮忙。人们把旧手机和旧电脑送到中心来。我们把它们清理干净、修好，然后再捐赠给学校、图书馆和医院。既然赋予旧物新生命很有意义，我很喜欢在这里帮忙。",
+          "en": "Hello there!",
+          "zh": "大家好！",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Now I'm helping at a repair center for electronic products that people don't use anymore.",
+          "zh": "现在我正在一家废旧电子产品维修中心帮忙。",
           "words": [
-            { "w": "repair", "pos": "n./v.", "zh": "修理；维修" },
-            { "w": "electronic", "pos": "adj.", "zh": "电子的" },
-            { "w": "fix", "pos": "v.", "zh": "修理；安装" },
-            { "w": "meaningful", "pos": "adj.", "zh": "有意义的" }
+            {
+              "w": "repair",
+              "pos": "n./v.",
+              "zh": "修理；维修"
+            },
+            {
+              "w": "electronic",
+              "pos": "adj.",
+              "zh": "电子的"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "People bring their old phones and computers to the center.",
+          "zh": "人们把旧手机和旧电脑送到中心来。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "We clean and fix them and then we give them away to schools, libraries and hospitals.",
+          "zh": "我们把它们清理干净、修好，然后再捐赠给学校、图书馆和医院。",
+          "words": [
+            {
+              "w": "fix",
+              "pos": "v.",
+              "zh": "修理；安装"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Since it's meaningful to give old things new life, I like helping here.",
+          "zh": "既然赋予旧物新生命很有意义，我很喜欢在这里帮忙。",
+          "words": [
+            {
+              "w": "meaningful",
+              "pos": "adj.",
+              "zh": "有意义的"
+            }
           ]
         },
         {
           "para": 6,
           "heading": true,
-          "en": "Amy — 10:00 a. m. May 10",
+          "en": "Amy　10:00 a. m. May 10",
           "zh": "埃米 — 5月10日 上午10:00",
           "words": []
         },
         {
           "para": 6,
-          "en": "Do you know about Freecycle? People exchange old things on the website for free. My family use Freecycle a lot. Freecycle helps people save money and it helps the planet because our old things don't go into the rubbish bin.",
-          "zh": "你知道 Freecycle 吗？人们在这个网站上免费交换旧物品。我们家经常使用 Freecycle。它既能帮人们省钱，又有益于地球，因为我们的旧东西不会进垃圾桶。",
+          "en": "Do you know about Freecycle?",
+          "zh": "你知道 Freecycle 吗？",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "People exchange old things on the website for free.",
+          "zh": "人们在这个网站上免费交换旧物品。",
           "words": [
-            { "w": "exchange", "pos": "v.", "zh": "交换" },
-            { "w": "planet", "pos": "n.", "zh": "行星；地球" },
-            { "w": "rubbish bin", "pos": "phr.", "zh": "垃圾桶" }
+            {
+              "w": "exchange",
+              "pos": "v.",
+              "zh": "交换"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "My family use Freecycle a lot.",
+          "zh": "我们家经常使用 Freecycle。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Freecycle helps people save money and it helps the planet because our old things don't go into the rubbish bin.",
+          "zh": "它既能帮人们省钱，又有益于地球，因为我们的旧东西不会进垃圾桶。",
+          "words": [
+            {
+              "w": "planet",
+              "pos": "n.",
+              "zh": "行星；地球"
+            },
+            {
+              "w": "rubbish bin",
+              "pos": "phr.",
+              "zh": "垃圾桶"
+            }
           ]
         }
       ]
@@ -326,10 +555,22 @@ window.JINAN_PAPERS.push({
           "id": "6",
           "stem": "What do we know about Frances' family from Paragraph 2?",
           "options": [
-            { "key": "A", "text": "They were unhappy to come to a new place." },
-            { "key": "B", "text": "They tried hard to avoid their neighbors." },
-            { "key": "C", "text": "They cared little about each other." },
-            { "key": "D", "text": "They lived a very difficult life." }
+            {
+              "key": "A",
+              "text": "They were unhappy to come to a new place."
+            },
+            {
+              "key": "B",
+              "text": "They tried hard to avoid their neighbors."
+            },
+            {
+              "key": "C",
+              "text": "They cared little about each other."
+            },
+            {
+              "key": "D",
+              "text": "They lived a very difficult life."
+            }
           ],
           "answer": "D",
           "score": 2,
@@ -355,10 +596,22 @@ window.JINAN_PAPERS.push({
           "id": "7",
           "stem": "What does the underlined word \"thrilled\" in Paragraph 3 mean?",
           "options": [
-            { "key": "A", "text": "Proud." },
-            { "key": "B", "text": "Excited." },
-            { "key": "C", "text": "Calm." },
-            { "key": "D", "text": "Confident." }
+            {
+              "key": "A",
+              "text": "Proud."
+            },
+            {
+              "key": "B",
+              "text": "Excited."
+            },
+            {
+              "key": "C",
+              "text": "Calm."
+            },
+            {
+              "key": "D",
+              "text": "Confident."
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -384,10 +637,22 @@ window.JINAN_PAPERS.push({
           "id": "8",
           "stem": "What does the writer try to show through the fourth paragraph?",
           "options": [
-            { "key": "A", "text": "Frances was a good helper." },
-            { "key": "B", "text": "Frances was used to the daily life." },
-            { "key": "C", "text": "Frances got on well with the writer's mom." },
-            { "key": "D", "text": "Frances was good at doing kitchen jobs." }
+            {
+              "key": "A",
+              "text": "Frances was a good helper."
+            },
+            {
+              "key": "B",
+              "text": "Frances was used to the daily life."
+            },
+            {
+              "key": "C",
+              "text": "Frances got on well with the writer's mom."
+            },
+            {
+              "key": "D",
+              "text": "Frances was good at doing kitchen jobs."
+            }
           ],
           "answer": "C",
           "score": 2,
@@ -414,10 +679,22 @@ window.JINAN_PAPERS.push({
           "id": "9",
           "stem": "Which of the following words can best describe the writer's mother?",
           "options": [
-            { "key": "A", "text": "Kind and caring." },
-            { "key": "B", "text": "Strict and serious." },
-            { "key": "C", "text": "Outgoing and funny." },
-            { "key": "D", "text": "Quiet and patient." }
+            {
+              "key": "A",
+              "text": "Kind and caring."
+            },
+            {
+              "key": "B",
+              "text": "Strict and serious."
+            },
+            {
+              "key": "C",
+              "text": "Outgoing and funny."
+            },
+            {
+              "key": "D",
+              "text": "Quiet and patient."
+            }
           ],
           "answer": "A",
           "score": 2,
@@ -443,10 +720,22 @@ window.JINAN_PAPERS.push({
           "id": "10",
           "stem": "What can be the most suitable title for the text?",
           "options": [
-            { "key": "A", "text": "Teaching by example" },
-            { "key": "B", "text": "Lifelong friends" },
-            { "key": "C", "text": "My mom's life" },
-            { "key": "D", "text": "Being brave to try" }
+            {
+              "key": "A",
+              "text": "Teaching by example"
+            },
+            {
+              "key": "B",
+              "text": "Lifelong friends"
+            },
+            {
+              "key": "C",
+              "text": "My mom's life"
+            },
+            {
+              "key": "D",
+              "text": "Being brave to try"
+            }
           ],
           "answer": "A",
           "score": 2,
@@ -490,71 +779,286 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "When I was six, a new family moved next door. There was a girl, Frances, about my age. We became best friends soon. I was too young to notice what was really going on in her life, but my mother did.",
-          "zh": "我六岁那年，隔壁搬来了一户新邻居。家里有个和我差不多大的女孩，叫弗朗西斯。我们很快成了最好的朋友。那时我还太小，没注意到她生活中究竟发生了什么，但我的妈妈察觉到了。",
+          "en": "When I was six, a new family moved next door.",
+          "zh": "我六岁那年，隔壁搬来了一户新邻居。",
           "words": [
-            { "w": "next door", "pos": "phr.", "zh": "在隔壁" },
-            { "w": "too ... to ...", "pos": "phr.", "zh": "太……而不能……" },
-            { "w": "go on", "pos": "phr.", "zh": "发生；进行" }
+            {
+              "w": "next door",
+              "pos": "phr.",
+              "zh": "在隔壁"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "There was a girl, Frances, about my age.",
+          "zh": "家里有个和我差不多大的女孩，叫弗朗西斯。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "We became best friends soon.",
+          "zh": "我们很快成了最好的朋友。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "I was too young to notice what was really going on in her life, but my mother did.",
+          "zh": "那时我还太小，没注意到她生活中究竟发生了什么，但我的妈妈察觉到了。",
+          "words": [
+            {
+              "w": "too ... to ...",
+              "pos": "phr.",
+              "zh": "太……而不能……"
+            },
+            {
+              "w": "go on",
+              "pos": "phr.",
+              "zh": "发生；进行"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "Mom noticed that Frances never invited anyone into their rooms. Her mother went off to work very early and returned very tired. Her two older brothers wore dirty clothes and were never at home. Frances was always hungry, and her clothes were often too small.",
-          "zh": "妈妈注意到弗朗西斯从不邀请任何人进她们家。她的妈妈一大早就出门上班，回来时筋疲力尽。她的两个哥哥穿着脏衣服，从不在家待着。弗朗西斯总是饿着肚子，衣服也常常小得不合身。",
+          "en": "Mom noticed that Frances never invited anyone into their rooms.",
+          "zh": "妈妈注意到弗朗西斯从不邀请任何人进她们家。",
           "words": [
-            { "w": "invite", "pos": "v.", "zh": "邀请" },
-            { "w": "return", "pos": "v.", "zh": "返回；回来" }
+            {
+              "w": "invite",
+              "pos": "v.",
+              "zh": "邀请"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Her mother went off to work very early and returned very tired.",
+          "zh": "她的妈妈一大早就出门上班，回来时筋疲力尽。",
+          "words": [
+            {
+              "w": "return",
+              "pos": "v.",
+              "zh": "返回；回来"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Her two older brothers wore dirty clothes and were never at home.",
+          "zh": "她的两个哥哥穿着脏衣服，从不在家待着。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Frances was always hungry, and her clothes were often too small.",
+          "zh": "弗朗西斯总是饿着肚子，衣服也常常小得不合身。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Mom never mentioned anything to me.",
+          "zh": "妈妈从没对我提过什么。",
+          "words": [
+            {
+              "w": "mention",
+              "pos": "v.",
+              "zh": "提到；谈及"
+            }
           ]
         },
         {
           "para": 3,
-          "en": "Mom never mentioned anything to me. But she once asked, \"Would you mind if I give Frances some of your clothes?\" I agreed. Frances seemed very thrilled.",
-          "zh": "妈妈从没对我提过什么。不过她有一次问我：“如果我把你的一些衣服送给弗朗西斯，你介意吗？”我同意了。弗朗西斯看起来非常开心激动。",
+          "en": "But she once asked, \"Would you mind if I give Frances some of your clothes?\"",
+          "zh": "不过她有一次问我：“如果我把你的一些衣服送给弗朗西斯，你介意吗？”",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I agreed.",
+          "zh": "我同意了。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Frances seemed very <u>thrilled</u>.",
+          "zh": "弗朗西斯看起来非常开心激动。",
           "words": [
-            { "w": "mention", "pos": "v.", "zh": "提到；谈及" },
-            { "w": "thrilled", "pos": "adj.", "zh": "非常激动的；欣喜的" }
+            {
+              "w": "thrilled",
+              "pos": "adj.",
+              "zh": "非常激动的；欣喜的"
+            }
           ]
         },
         {
           "para": 4,
-          "en": "Mom began spending more time with Frances and me. She and I used to do kitchen jobs together, but now the three of us were making biscuits and washing up. Frances was always willing to help with Mom around. Sometimes they'd just sit and talk while I did something else.",
-          "zh": "妈妈开始花更多时间陪着弗朗西斯和我。以前都是妈妈和我一起干厨房里的活，现在变成了我们三个人一起烤饼干、洗碗。只要有妈妈在身边，弗朗西斯总是乐意帮忙。有时候我去做别的事，她们俩就坐在一起聊天。",
+          "en": "Mom began spending more time with Frances and me.",
+          "zh": "妈妈开始花更多时间陪着弗朗西斯和我。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "She and I used to do kitchen jobs together, but now the three of us were making biscuits and washing up.",
+          "zh": "以前都是妈妈和我一起干厨房里的活，现在变成了我们三个人一起烤饼干、洗碗。",
           "words": [
-            { "w": "used to", "pos": "phr.", "zh": "过去常常" },
-            { "w": "biscuit", "pos": "n.", "zh": "饼干" },
-            { "w": "wash up", "pos": "phr.", "zh": "洗餐具" },
-            { "w": "be willing to", "pos": "phr.", "zh": "乐意；愿意" }
+            {
+              "w": "used to",
+              "pos": "phr.",
+              "zh": "过去常常"
+            },
+            {
+              "w": "biscuit",
+              "pos": "n.",
+              "zh": "饼干"
+            },
+            {
+              "w": "wash up",
+              "pos": "phr.",
+              "zh": "洗餐具"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Frances was always willing to help with Mom around.",
+          "zh": "只要有妈妈在身边，弗朗西斯总是乐意帮忙。",
+          "words": [
+            {
+              "w": "be willing to",
+              "pos": "phr.",
+              "zh": "乐意；愿意"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Sometimes they'd just sit and talk while I did something else.",
+          "zh": "有时候我去做别的事，她们俩就坐在一起聊天。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "That daily life continued until we were both teenagers.",
+          "zh": "这样的日常生活一直持续到我们俩都长成青少年。",
+          "words": [
+            {
+              "w": "continue",
+              "pos": "v.",
+              "zh": "继续；持续"
+            }
           ]
         },
         {
           "para": 5,
-          "en": "That daily life continued until we were both teenagers. But then her mother decided they were moving back to Ireland. We promised to write to each other.",
-          "zh": "这样的日常生活一直持续到我们俩都长成青少年。后来她妈妈决定举家搬回爱尔兰。我们约定彼此写信联系。",
+          "en": "But then her mother decided they were moving back to Ireland.",
+          "zh": "后来她妈妈决定举家搬回爱尔兰。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "We promised to write to each other.",
+          "zh": "我们约定彼此写信联系。",
           "words": [
-            { "w": "continue", "pos": "v.", "zh": "继续；持续" },
-            { "w": "promise", "pos": "v.", "zh": "承诺；答应" }
+            {
+              "w": "promise",
+              "pos": "v.",
+              "zh": "承诺；答应"
+            }
           ]
         },
         {
           "para": 6,
-          "en": "One day, my mom called to say that a letter from Frances had arrived. \"When I was four, my father died. My mother worked hard and ignored me. Your mom saved me. Without her love and attention, I would have been lost to my childhood. I have used your mother's example as my guide to care for people around me.\"",
-          "zh": "有一天，妈妈打电话说收到了弗朗西斯的来信。信中写道：“我四岁时父亲去世了。妈妈拼命工作，忽略了我。是你的妈妈拯救了我。如果没有她的爱与关照，我恐怕早已迷失在童年里。我一直把你妈妈的榜样当作指引，去关爱身边的人。”",
+          "en": "One day, my mom called to say that a letter from Frances had arrived.",
+          "zh": "有一天，妈妈打电话说收到了弗朗西斯的来信。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "\"When I was four, my father died.",
+          "zh": "信中写道：“我四岁时父亲去世了。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "My mother worked hard and ignored me.",
+          "zh": "妈妈拼命工作，忽略了我。",
           "words": [
-            { "w": "ignore", "pos": "v.", "zh": "忽视；不理会" },
-            { "w": "attention", "pos": "n.", "zh": "关心；关注" },
-            { "w": "guide", "pos": "n.", "zh": "指引；向导" },
-            { "w": "care for", "pos": "phr.", "zh": "关爱；照顾" }
+            {
+              "w": "ignore",
+              "pos": "v.",
+              "zh": "忽视；不理会"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Your mom saved me.",
+          "zh": "是你的妈妈拯救了我。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Without her love and attention, I would have been lost to my childhood.",
+          "zh": "如果没有她的爱与关照，我恐怕早已迷失在童年里。",
+          "words": [
+            {
+              "w": "attention",
+              "pos": "n.",
+              "zh": "关心；关注"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "I have used your mother's example as my guide to care for people around me.\"",
+          "zh": "我一直把你妈妈的榜样当作指引，去关爱身边的人。”",
+          "words": [
+            {
+              "w": "guide",
+              "pos": "n.",
+              "zh": "指引；向导"
+            },
+            {
+              "w": "care for",
+              "pos": "phr.",
+              "zh": "关爱；照顾"
+            }
           ]
         },
         {
           "para": 7,
-          "en": "My mother taught me many things, but this was her most valuable lesson. Watching her example and seeing the life-changing results were powerful. We will never know how or when our acts of kindness will influence others, but it's always better to try.",
-          "zh": "妈妈教过我许多东西，但这是她给我上的最宝贵的一课。目睹她的榜样力量并见证它改变人生的结果，让我深受震撼。我们永远不知道自己的善举会在何时、以何种方式影响他人，但去尝试总是更好的。",
+          "en": "My mother taught me many things, but this was her most valuable lesson.",
+          "zh": "妈妈教过我许多东西，但这是她给我上的最宝贵的一课。",
           "words": [
-            { "w": "valuable", "pos": "adj.", "zh": "宝贵的；有价值的" },
-            { "w": "life-changing", "pos": "adj.", "zh": "改变人生的" },
-            { "w": "influence", "pos": "v.", "zh": "影响" }
+            {
+              "w": "valuable",
+              "pos": "adj.",
+              "zh": "宝贵的；有价值的"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "Watching her example and seeing the life-changing results were powerful.",
+          "zh": "目睹她的榜样力量并见证它改变人生的结果，让我深受震撼。",
+          "words": [
+            {
+              "w": "life-changing",
+              "pos": "adj.",
+              "zh": "改变人生的"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "We will never know how or when our acts of kindness will influence others, but it's always better to try.",
+          "zh": "我们永远不知道自己的善举会在何时、以何种方式影响他人，但去尝试总是更好的。",
+          "words": [
+            {
+              "w": "influence",
+              "pos": "v.",
+              "zh": "影响"
+            }
           ]
         }
       ]
@@ -578,10 +1082,22 @@ window.JINAN_PAPERS.push({
           "id": "11",
           "stem": "What does \"This activity\" in Paragraph 1 refer to?",
           "options": [
-            { "key": "A", "text": "Improving memory." },
-            { "key": "B", "text": "Taking an exam." },
-            { "key": "C", "text": "Walking backward." },
-            { "key": "D", "text": "Recalling information." }
+            {
+              "key": "A",
+              "text": "Improving memory."
+            },
+            {
+              "key": "B",
+              "text": "Taking an exam."
+            },
+            {
+              "key": "C",
+              "text": "Walking backward."
+            },
+            {
+              "key": "D",
+              "text": "Recalling information."
+            }
           ],
           "answer": "C",
           "score": 2,
@@ -607,10 +1123,22 @@ window.JINAN_PAPERS.push({
           "id": "12",
           "stem": "What's the purpose of Paragraph 2?",
           "options": [
-            { "key": "A", "text": "To introduce a useful and helpful way of walking." },
-            { "key": "B", "text": "To explain why walking backward improves memory." },
-            { "key": "C", "text": "To show who can answer more questions correctly." },
-            { "key": "D", "text": "To describe how the scientists did their research." }
+            {
+              "key": "A",
+              "text": "To introduce a useful and helpful way of walking."
+            },
+            {
+              "key": "B",
+              "text": "To explain why walking backward improves memory."
+            },
+            {
+              "key": "C",
+              "text": "To show who can answer more questions correctly."
+            },
+            {
+              "key": "D",
+              "text": "To describe how the scientists did their research."
+            }
           ],
           "answer": "D",
           "score": 2,
@@ -636,10 +1164,22 @@ window.JINAN_PAPERS.push({
           "id": "13",
           "stem": "According to New Scientist, what's the advantage of walking backward?",
           "options": [
-            { "key": "A", "text": "It helps people remember information easily." },
-            { "key": "B", "text": "It allows people to see things in a new way." },
-            { "key": "C", "text": "It makes people healthy and uses more energy." },
-            { "key": "D", "text": "It can ease pain in people's knees and backs." }
+            {
+              "key": "A",
+              "text": "It helps people remember information easily."
+            },
+            {
+              "key": "B",
+              "text": "It allows people to see things in a new way."
+            },
+            {
+              "key": "C",
+              "text": "It makes people healthy and uses more energy."
+            },
+            {
+              "key": "D",
+              "text": "It can ease pain in people's knees and backs."
+            }
           ],
           "answer": "C",
           "score": 2,
@@ -665,10 +1205,22 @@ window.JINAN_PAPERS.push({
           "id": "14",
           "stem": "What is the text mainly about?",
           "options": [
-            { "key": "A", "text": "Walking backward is becoming a popular way to lose weight." },
-            { "key": "B", "text": "Walking backward can be helpful for people in many ways." },
-            { "key": "C", "text": "Walking backward for 10 meters every day is good for your health." },
-            { "key": "D", "text": "Memories are formed when we do challenging activities." }
+            {
+              "key": "A",
+              "text": "Walking backward is becoming a popular way to lose weight."
+            },
+            {
+              "key": "B",
+              "text": "Walking backward can be helpful for people in many ways."
+            },
+            {
+              "key": "C",
+              "text": "Walking backward for 10 meters every day is good for your health."
+            },
+            {
+              "key": "D",
+              "text": "Memories are formed when we do challenging activities."
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -694,10 +1246,22 @@ window.JINAN_PAPERS.push({
           "id": "15",
           "stem": "Where is the text probably taken from?",
           "options": [
-            { "key": "A", "text": "A story book." },
-            { "key": "B", "text": "A film review." },
-            { "key": "C", "text": "A guidebook." },
-            { "key": "D", "text": "A science magazine." }
+            {
+              "key": "A",
+              "text": "A story book."
+            },
+            {
+              "key": "B",
+              "text": "A film review."
+            },
+            {
+              "key": "C",
+              "text": "A guidebook."
+            },
+            {
+              "key": "D",
+              "text": "A science magazine."
+            }
           ],
           "answer": "D",
           "score": 2,
@@ -741,64 +1305,225 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Is there a way to quickly recall information just before taking an exam? Walking backwards might be a solution. Scientists from the University of Roehampton in the UK said this activity can help people improve their short-term memory.",
-          "zh": "有没有办法在考试前迅速回忆起信息？倒着走或许是个解决办法。英国罗汉普顿大学的科学家表示，这项活动可以帮助人们提升短期记忆。",
+          "en": "Is there a way to quickly recall information just before taking an exam?",
+          "zh": "有没有办法在考试前迅速回忆起信息？",
           "words": [
-            { "w": "recall", "pos": "v.", "zh": "回忆起；回想" },
-            { "w": "solution", "pos": "n.", "zh": "解决办法" },
-            { "w": "short-term memory", "pos": "phr.", "zh": "短期记忆" }
+            {
+              "w": "recall",
+              "pos": "v.",
+              "zh": "回忆起；回想"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Walking backwards might be a solution.",
+          "zh": "倒着走或许是个解决办法。",
+          "words": [
+            {
+              "w": "solution",
+              "pos": "n.",
+              "zh": "解决办法"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Scientists from the University of Roehampton in the UK said <u>this activity</u> can help people improve their short-term memory.",
+          "zh": "英国罗汉普顿大学的科学家表示，这项活动可以帮助人们提升短期记忆。",
+          "words": [
+            {
+              "w": "short-term memory",
+              "pos": "phr.",
+              "zh": "短期记忆"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "Researchers asked 114 volunteers to watch a video. After watching the video, they were divided into three groups. One group was told to walk 10 meters forward. The second group walked 10 meters backward. The third group stood in one place. All three groups were then asked 20 questions about what they saw in the video.",
-          "zh": "研究人员请 114 名志愿者观看一段视频。看完视频后，他们被分成三组。第一组被要求向前走 10 米，第二组向后倒走 10 米，第三组原地站立。随后，三组人都要回答 20 个关于视频内容的问题。",
+          "en": "Researchers asked 114 volunteers to watch a video.",
+          "zh": "研究人员请 114 名志愿者观看一段视频。",
           "words": [
-            { "w": "volunteer", "pos": "n.", "zh": "志愿者" },
-            { "w": "divide ... into ...", "pos": "phr.", "zh": "把……分成……" },
-            { "w": "forward", "pos": "adv.", "zh": "向前" },
-            { "w": "backward", "pos": "adv.", "zh": "向后" }
+            {
+              "w": "volunteer",
+              "pos": "n.",
+              "zh": "志愿者"
+            }
           ]
+        },
+        {
+          "para": 2,
+          "en": "After watching the video, they were divided into three groups.",
+          "zh": "看完视频后，他们被分成三组。",
+          "words": [
+            {
+              "w": "divide ... into ...",
+              "pos": "phr.",
+              "zh": "把……分成……"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "One group was told to walk 10 meters forward. The second group walked 10 meters backward. The third group stood in one place.",
+          "zh": "第一组被要求向前走 10 米，第二组向后倒走 10 米，第三组原地站立。",
+          "words": [
+            {
+              "w": "forward",
+              "pos": "adv.",
+              "zh": "向前"
+            },
+            {
+              "w": "backward",
+              "pos": "adv.",
+              "zh": "向后"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "All three groups were then asked 20 questions about what they saw in the video.",
+          "zh": "随后，三组人都要回答 20 个关于视频内容的问题。",
+          "words": []
         },
         {
           "para": 3,
           "en": "The scientists found that the backward-walking group got two more answers correct on average than the other two groups.",
           "zh": "科学家发现，倒走组平均比另外两组多答对两道题。",
           "words": [
-            { "w": "on average", "pos": "phr.", "zh": "平均" }
+            {
+              "w": "on average",
+              "pos": "phr.",
+              "zh": "平均"
+            }
           ]
         },
         {
           "para": 4,
-          "en": "This suggests that the connection between the concepts (概念) of time and space is important for how our minds form memories. \"Time is actually shown through space,\" Aleksandar Aksentijevic, who led the study, told the Daily Mail. When you walk backward, you see things from a different point compared to walking forward. This difference helps people recall things that happened in the past.",
-          "zh": "这表明，时间概念与空间概念之间的联系对大脑形成记忆至关重要。该研究负责人亚历山大·阿克森季耶维奇告诉《每日邮报》：“时间其实是通过空间来呈现的。”与向前走相比，当你向后倒走时，你会从不同的视角观察事物。这种差异有助于人们回忆过去发生的事情。",
+          "en": "This suggests that the connection between the concepts (概念) of time and space is important for how our minds form memories.",
+          "zh": "这表明，时间概念与空间概念之间的联系对大脑形成记忆至关重要。",
           "words": [
-            { "w": "suggest", "pos": "v.", "zh": "表明；暗示" },
-            { "w": "connection", "pos": "n.", "zh": "联系；关联" },
-            { "w": "form", "pos": "v.", "zh": "形成" },
-            { "w": "compared to", "pos": "phr.", "zh": "与……相比" }
+            {
+              "w": "suggest",
+              "pos": "v.",
+              "zh": "表明；暗示"
+            },
+            {
+              "w": "connection",
+              "pos": "n.",
+              "zh": "联系；关联"
+            },
+            {
+              "w": "form",
+              "pos": "v.",
+              "zh": "形成"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "\"Time is actually shown through space,\" Aleksandar Aksentijevic, who led the study, told the Daily Mail.",
+          "zh": "该研究负责人亚历山大·阿克森季耶维奇告诉《每日邮报》：“时间其实是通过空间来呈现的。”",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "When you walk backward, you see things from a different point compared to walking forward.",
+          "zh": "与向前走相比，当你向后倒走时，你会从不同的视角观察事物。",
+          "words": [
+            {
+              "w": "compared to",
+              "pos": "phr.",
+              "zh": "与……相比"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "This difference helps people recall things that happened in the past.",
+          "zh": "这种差异有助于人们回忆过去发生的事情。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "And walking backward is not just good for the brain. It is also good for the rest of the body.",
+          "zh": "而且倒着走不仅对大脑有益，对身体其他部位也有好处。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Compared to walking forward, walking backward is more challenging. This can help us improve our fitness, says New Scientist.",
+          "zh": "《新科学家》指出，与向前走相比，倒着走更具挑战性，这有助于提升我们的体能。",
+          "words": [
+            {
+              "w": "challenging",
+              "pos": "adj.",
+              "zh": "有挑战性的"
+            },
+            {
+              "w": "fitness",
+              "pos": "n.",
+              "zh": "健康；体能"
+            }
           ]
         },
         {
           "para": 5,
-          "en": "And walking backward is not just good for the brain. It is also good for the rest of the body. Compared to walking forward, walking backward is more challenging. This can help us improve our fitness, says New Scientist. Walking backward uses more energy in a short time and burns more calories.",
-          "zh": "而且倒着走不仅对大脑有益，对身体其他部位也有好处。《新科学家》指出，与向前走相比，倒着走更具挑战性，这有助于提升我们的体能。倒着走在短时间内消耗更多能量，燃烧更多卡路里。",
+          "en": "Walking backward uses more energy in a short time and burns more calories.",
+          "zh": "倒着走在短时间内消耗更多能量，燃烧更多卡路里。",
           "words": [
-            { "w": "challenging", "pos": "adj.", "zh": "有挑战性的" },
-            { "w": "fitness", "pos": "n.", "zh": "健康；体能" },
-            { "w": "calorie", "pos": "n.", "zh": "卡路里；热量单位" }
+            {
+              "w": "calorie",
+              "pos": "n.",
+              "zh": "卡路里；热量单位"
+            }
           ]
         },
         {
           "para": 6,
-          "en": "In addition, walking backward is less stressful for our knees. It could be helpful for people who often have pain in their knees, according to researchers from the University of Oregon in the US. Walking backward also keeps our spines (脊柱) strong, which can help to ease (缓解) pain in the lower back. This might be why many old people like walking backward.",
-          "zh": "此外，倒着走对膝盖的压力更小。美国俄勒冈大学的研究人员称，这对经常膝盖疼痛的人可能有帮助。倒着走还能让脊柱保持强健，从而有助于缓解下背部疼痛。这或许就是许多老年人喜欢倒着走的原因。",
+          "en": "In addition, walking backward is less stressful for our knees.",
+          "zh": "此外，倒着走对膝盖的压力更小。",
           "words": [
-            { "w": "in addition", "pos": "phr.", "zh": "此外；另外" },
-            { "w": "stressful", "pos": "adj.", "zh": "压力大的；负荷重的" },
-            { "w": "knee", "pos": "n.", "zh": "膝盖" },
-            { "w": "ease", "pos": "v.", "zh": "缓解；减轻" }
+            {
+              "w": "in addition",
+              "pos": "phr.",
+              "zh": "此外；另外"
+            },
+            {
+              "w": "stressful",
+              "pos": "adj.",
+              "zh": "压力大的；负荷重的"
+            },
+            {
+              "w": "knee",
+              "pos": "n.",
+              "zh": "膝盖"
+            }
           ]
+        },
+        {
+          "para": 6,
+          "en": "It could be helpful for people who often have pain in their knees, according to researchers from the University of Oregon in the US.",
+          "zh": "美国俄勒冈大学的研究人员称，这对经常膝盖疼痛的人可能有帮助。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Walking backward also keeps our spines (脊柱) strong, which can help to ease (缓解) pain in the lower back.",
+          "zh": "倒着走还能让脊柱保持强健，从而有助于缓解下背部疼痛。",
+          "words": [
+            {
+              "w": "ease",
+              "pos": "v.",
+              "zh": "缓解；减轻"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "This might be why many old people like walking backward.",
+          "zh": "这或许就是许多老年人喜欢倒着走的原因。",
+          "words": []
         }
       ]
     },
@@ -823,10 +1548,22 @@ window.JINAN_PAPERS.push({
           "id": "16",
           "stem": "What do we know about \"baby schema\"?",
           "options": [
-            { "key": "A", "text": "It means how baby animals act." },
-            { "key": "B", "text": "It makes people buy more pet food." },
-            { "key": "C", "text": "It helps adults know who babies are." },
-            { "key": "D", "text": "It makes people want to protect something." }
+            {
+              "key": "A",
+              "text": "It means how baby animals act."
+            },
+            {
+              "key": "B",
+              "text": "It makes people buy more pet food."
+            },
+            {
+              "key": "C",
+              "text": "It helps adults know who babies are."
+            },
+            {
+              "key": "D",
+              "text": "It makes people want to protect something."
+            }
           ],
           "answer": "D",
           "score": 2,
@@ -853,10 +1590,22 @@ window.JINAN_PAPERS.push({
           "id": "17",
           "stem": "Why do scientists study animals like the blobfish and naked mole rat?",
           "options": [
-            { "key": "A", "text": "To train them for tasks in dangerous environments." },
-            { "key": "B", "text": "To discover possible human health treatments." },
-            { "key": "C", "text": "To study their special health problems." },
-            { "key": "D", "text": "To find out if they can be pets for patients." }
+            {
+              "key": "A",
+              "text": "To train them for tasks in dangerous environments."
+            },
+            {
+              "key": "B",
+              "text": "To discover possible human health treatments."
+            },
+            {
+              "key": "C",
+              "text": "To study their special health problems."
+            },
+            {
+              "key": "D",
+              "text": "To find out if they can be pets for patients."
+            }
           ],
           "answer": "B",
           "score": 2,
@@ -883,10 +1632,22 @@ window.JINAN_PAPERS.push({
           "id": "18",
           "stem": "Why do animal doctors warn people not to raise flat-faced dogs?",
           "options": [
-            { "key": "A", "text": "They have special eating habits." },
-            { "key": "B", "text": "They are expensive to care for." },
-            { "key": "C", "text": "They don't have baby-like features." },
-            { "key": "D", "text": "They often have health problems." }
+            {
+              "key": "A",
+              "text": "They have special eating habits."
+            },
+            {
+              "key": "B",
+              "text": "They are expensive to care for."
+            },
+            {
+              "key": "C",
+              "text": "They don't have baby-like features."
+            },
+            {
+              "key": "D",
+              "text": "They often have health problems."
+            }
           ],
           "answer": "D",
           "score": 2,
@@ -913,10 +1674,22 @@ window.JINAN_PAPERS.push({
           "id": "19",
           "stem": "Which of the following is TRUE according to the text?",
           "options": [
-            { "key": "A", "text": "The World's Ugliest Dog Competition is held in South Africa." },
-            { "key": "B", "text": "\"Baby schema\" refers to ugly dogs' physical problems." },
-            { "key": "C", "text": "The flat-faced dogs often have breathing and eye problems." },
-            { "key": "D", "text": "All \"ugly-cute\" animals live in very difficult environments." }
+            {
+              "key": "A",
+              "text": "The World's Ugliest Dog Competition is held in South Africa."
+            },
+            {
+              "key": "B",
+              "text": "\"Baby schema\" refers to ugly dogs' physical problems."
+            },
+            {
+              "key": "C",
+              "text": "The flat-faced dogs often have breathing and eye problems."
+            },
+            {
+              "key": "D",
+              "text": "All \"ugly-cute\" animals live in very difficult environments."
+            }
           ],
           "answer": "C",
           "score": 2,
@@ -942,10 +1715,22 @@ window.JINAN_PAPERS.push({
           "id": "20",
           "stem": "Which of the following is the most suitable title for the text?",
           "options": [
-            { "key": "A", "text": "Why we love \"ugly-cute\" animals" },
-            { "key": "B", "text": "How \"ugly-cute\" animals can help us" },
-            { "key": "C", "text": "How to train \"ugly-cute\" animals" },
-            { "key": "D", "text": "What \"ugly-cute\" animals have in common" }
+            {
+              "key": "A",
+              "text": "Why we love \"ugly-cute\" animals"
+            },
+            {
+              "key": "B",
+              "text": "How \"ugly-cute\" animals can help us"
+            },
+            {
+              "key": "C",
+              "text": "How to train \"ugly-cute\" animals"
+            },
+            {
+              "key": "D",
+              "text": "What \"ugly-cute\" animals have in common"
+            }
           ],
           "answer": "A",
           "score": 2,
@@ -989,81 +1774,289 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Some dogs and other pets are not very good-looking. We might even call them \"ugly.\" But these animals can still make us love them. Why is that?",
-          "zh": "有些狗和其他宠物长相并不好看，我们甚至可能叫它们“丑动物”。但这些动物依然能让我们喜爱不已。这是为什么呢？",
+          "en": "Some dogs and other pets are not very good-looking. We might even call them \"ugly.\"",
+          "zh": "有些狗和其他宠物长相并不好看，我们甚至可能叫它们“丑动物”。",
           "words": [
-            { "w": "good-looking", "pos": "adj.", "zh": "好看的；漂亮的" },
-            { "w": "ugly", "pos": "adj.", "zh": "丑陋的" }
+            {
+              "w": "good-looking",
+              "pos": "adj.",
+              "zh": "好看的；漂亮的"
+            },
+            {
+              "w": "ugly",
+              "pos": "adj.",
+              "zh": "丑陋的"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "But these animals can still make us love them.",
+          "zh": "但这些动物依然能让我们喜爱不已。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Why is that?",
+          "zh": "这是为什么呢？",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Every year in June, in Petaluma, California, there is a special contest called the World's Ugliest Dog Competition.",
+          "zh": "每年六月，在美国加利福尼亚州的佩塔卢马都会举办一场名为“世界最丑狗大赛”的特别比赛。",
+          "words": [
+            {
+              "w": "contest",
+              "pos": "n.",
+              "zh": "竞赛；比赛"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "Every year in June, in Petaluma, California, there is a special contest called the World's Ugliest Dog Competition. Experts look at dogs with funny faces, crooked teeth, big eyes, and messy hair. They choose the winner. The dogs in this contest are not beautiful, but they touch the hearts of people who love animals all over the world. Pictures of funny-looking pets are also very popular on the Internet.",
-          "zh": "每年六月，在美国加利福尼亚州的佩塔卢马都会举办一场名为“世界最丑狗大赛”的特别比赛。评委们会观察那些长着滑稽脸庞、歪斜牙齿、大眼睛和凌乱毛发的狗，并评选出获胜者。参加这项比赛的狗并不漂亮，却触动了世界各地爱宠人士的心。长相滑稽的宠物照片在网上也很受欢迎。",
+          "en": "Experts look at dogs with funny faces, crooked teeth, big eyes, and messy hair. They choose the winner.",
+          "zh": "评委们会观察那些长着滑稽脸庞、歪斜牙齿、大眼睛和凌乱毛发的狗，并评选出获胜者。",
           "words": [
-            { "w": "contest", "pos": "n.", "zh": "竞赛；比赛" },
-            { "w": "crooked", "pos": "adj.", "zh": "弯曲的；歪斜的" },
-            { "w": "messy", "pos": "adj.", "zh": "凌乱的" },
-            { "w": "touch one's heart", "pos": "phr.", "zh": "触动某人的心" }
+            {
+              "w": "crooked",
+              "pos": "adj.",
+              "zh": "弯曲的；歪斜的"
+            },
+            {
+              "w": "messy",
+              "pos": "adj.",
+              "zh": "凌乱的"
+            }
           ]
+        },
+        {
+          "para": 2,
+          "en": "The dogs in this contest are not beautiful, but they touch the hearts of people who love animals all over the world.",
+          "zh": "参加这项比赛的狗并不漂亮，却触动了世界各地爱宠人士的心。",
+          "words": [
+            {
+              "w": "touch one's heart",
+              "pos": "phr.",
+              "zh": "触动某人的心"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Pictures of funny-looking pets are also very popular on the Internet.",
+          "zh": "长相滑稽的宠物照片在网上也很受欢迎。",
+          "words": []
         },
         {
           "para": 3,
           "en": "So, why do we find these strange animals so interesting and lovely?",
           "zh": "那么，为什么我们会觉得这些奇特的动物如此有趣又可爱呢？",
           "words": [
-            { "w": "strange", "pos": "adj.", "zh": "奇特的；奇怪的" },
-            { "w": "lovely", "pos": "adj.", "zh": "可爱的" }
+            {
+              "w": "strange",
+              "pos": "adj.",
+              "zh": "奇特的；奇怪的"
+            },
+            {
+              "w": "lovely",
+              "pos": "adj.",
+              "zh": "可爱的"
+            }
           ]
         },
         {
           "para": 4,
-          "en": "Scientists say one reason is connected to \"evolution (进化).\" A long time ago, an Austrian scientist named Konrad Lorenz studied this. He found that people are naturally attracted to baby-like features (特点), such as big eyes, large heads, and soft bodies. This feeling helps make sure adults take good care of babies. In 1943, Lorenz named these features the \"baby schema.\"",
-          "zh": "科学家表示，其中一个原因与“进化”有关。很久以前，一位名叫康拉德·洛伦茨的奥地利科学家研究过这一现象。他发现人们天生容易被婴儿般的特征所吸引，比如大眼睛、大脑袋和柔软的身体。这种感觉有助于确保成年人悉心照料婴儿。1943 年，洛伦茨将这些特征命名为“婴儿图式”。",
+          "en": "Scientists say one reason is connected to \"evolution (进化).\"",
+          "zh": "科学家表示，其中一个原因与“进化”有关。",
           "words": [
-            { "w": "be connected to", "pos": "phr.", "zh": "与……有关" },
-            { "w": "be attracted to", "pos": "phr.", "zh": "被……吸引" },
-            { "w": "feature", "pos": "n.", "zh": "特征；特点" },
-            { "w": "make sure", "pos": "phr.", "zh": "确保" }
+            {
+              "w": "be connected to",
+              "pos": "phr.",
+              "zh": "与……有关"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "A long time ago, an Austrian scientist named Konrad Lorenz studied this.",
+          "zh": "很久以前，一位名叫康拉德·洛伦茨的奥地利科学家研究过这一现象。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "He found that people are naturally attracted to baby-like features (特点), such as big eyes, large heads, and soft bodies.",
+          "zh": "他发现人们天生容易被婴儿般的特征所吸引，比如大眼睛、大脑袋和柔软的身体。",
+          "words": [
+            {
+              "w": "be attracted to",
+              "pos": "phr.",
+              "zh": "被……吸引"
+            },
+            {
+              "w": "feature",
+              "pos": "n.",
+              "zh": "特征；特点"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "This feeling helps make sure adults take good care of babies.",
+          "zh": "这种感觉有助于确保成年人悉心照料婴儿。",
+          "words": [
+            {
+              "w": "make sure",
+              "pos": "phr.",
+              "zh": "确保"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "In 1943, Lorenz named these features the \"baby schema.\"",
+          "zh": "1943 年，洛伦茨将这些特征命名为“婴儿图式”。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Animals like blobfish, pugs, and bulldogs all have these baby-like features.",
+          "zh": "像水滴鱼、巴哥犬和斗牛犬这类动物都具有这些婴儿般的特征。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "When we see them, we feel a natural wish to care for and protect them.",
+          "zh": "当我们看到它们时，会自然产生照顾和保护它们的愿望。",
+          "words": [
+            {
+              "w": "protect",
+              "pos": "v.",
+              "zh": "保护"
+            }
           ]
         },
         {
           "para": 5,
-          "en": "Animals like blobfish, pugs, and bulldogs all have these baby-like features. When we see them, we feel a natural wish to care for and protect them. This is one reason why we think they are cute even if they are not pretty.",
-          "zh": "像水滴鱼、巴哥犬和斗牛犬这类动物都具有这些婴儿般的特征。当我们看到它们时，会自然产生照顾和保护它们的愿望。这就是即使它们并不漂亮，我们依然觉得它们可爱的原因之一。",
+          "en": "This is one reason why we think they are cute even if they are not pretty.",
+          "zh": "这就是即使它们并不漂亮，我们依然觉得它们可爱的原因之一。",
           "words": [
-            { "w": "protect", "pos": "v.", "zh": "保护" },
-            { "w": "even if", "pos": "phr.", "zh": "即使；纵然" }
+            {
+              "w": "even if",
+              "pos": "phr.",
+              "zh": "即使；纵然"
+            }
           ]
         },
         {
           "para": 6,
-          "en": "There are other reasons too. Some \"ugly-cute\" animals, like the blobfish or the naked mole rat, live in very difficult places. Scientists study them to learn how their bodies work. This study can sometimes help find new ways to treat human sicknesses like cancer or heart problems.",
-          "zh": "此外还有其他原因。一些“丑萌”动物，比如水滴鱼或裸鼹鼠，生活在十分恶劣的环境中。科学家研究它们以了解其身体运作方式。这项研究有时能帮助找到治疗人类疾病的新途径，如癌症或心脏病。",
+          "en": "There are other reasons too.",
+          "zh": "此外还有其他原因。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Some \"ugly-cute\" animals, like the blobfish or the naked mole rat, live in very difficult places.",
+          "zh": "一些“丑萌”动物，比如水滴鱼或裸鼹鼠，生活在十分恶劣的环境中。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Scientists study them to learn how their bodies work.",
+          "zh": "科学家研究它们以了解其身体运作方式。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "This study can sometimes help find new ways to treat human sicknesses like cancer or heart problems.",
+          "zh": "这项研究有时能帮助找到治疗人类疾病的新途径，如癌症或心脏病。",
           "words": [
-            { "w": "treat", "pos": "v.", "zh": "治疗" },
-            { "w": "sickness", "pos": "n.", "zh": "疾病" }
+            {
+              "w": "treat",
+              "pos": "v.",
+              "zh": "治疗"
+            },
+            {
+              "w": "sickness",
+              "pos": "n.",
+              "zh": "疾病"
+            }
           ]
         },
         {
           "para": 7,
-          "en": "However, loving \"ugly-cute\" pets can also be a problem. Animal doctors tell people not to choose dogs with very flat faces. Why? Because these dogs, like pugs and French bulldogs, often have serious health problems. They are born with short noses, so they often have trouble breathing. They can also have skin and eye problems easily.",
-          "zh": "然而，喜爱“丑萌”宠物也可能带来问题。兽医劝告人们不要选择脸部非常扁平的狗。为什么呢？因为像巴哥犬和法国斗牛犬这样的狗，往往存在严重的健康问题。它们天生鼻子短，因此常常呼吸困难，也容易出现皮肤和眼部问题。",
+          "en": "However, loving \"ugly-cute\" pets can also be a problem.",
+          "zh": "然而，喜爱“丑萌”宠物也可能带来问题。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "Animal doctors tell people not to choose dogs with very flat faces.",
+          "zh": "兽医劝告人们不要选择脸部非常扁平的狗。",
           "words": [
-            { "w": "flat", "pos": "adj.", "zh": "扁平的" },
-            { "w": "be born with", "pos": "phr.", "zh": "天生具有" },
-            { "w": "have trouble doing sth.", "pos": "phr.", "zh": "做某事有困难" },
-            { "w": "breathe", "pos": "v.", "zh": "呼吸" }
+            {
+              "w": "flat",
+              "pos": "adj.",
+              "zh": "扁平的"
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "Why?",
+          "zh": "为什么呢？",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "Because these dogs, like pugs and French bulldogs, often have serious health problems.",
+          "zh": "因为像巴哥犬和法国斗牛犬这样的狗，往往存在严重的健康问题。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "They are born with short noses, so they often have trouble breathing. They can also have skin and eye problems easily.",
+          "zh": "它们天生鼻子短，因此常常呼吸困难，也容易出现皮肤和眼部问题。",
+          "words": [
+            {
+              "w": "be born with",
+              "pos": "phr.",
+              "zh": "天生具有"
+            },
+            {
+              "w": "have trouble doing sth.",
+              "pos": "phr.",
+              "zh": "做某事有困难"
+            },
+            {
+              "w": "breathe",
+              "pos": "v.",
+              "zh": "呼吸"
+            }
           ]
         },
         {
           "para": 8,
-          "en": "So, while big eyes and wrinkly faces on pets can make us happy and smile, we should also think carefully. Is it right to love a pet that might be sick because of how it looks? It's important to remember that every pet needs to be healthy and happy.",
-          "zh": "所以，虽然宠物的大眼睛和满脸褶皱能让我们开心欢笑，但我们也应当审慎思考：仅仅因为外貌而喜爱一只可能深受病痛折磨的宠物，这样做合适吗？重要的是要记住，每一只宠物都需要健康与快乐。",
+          "en": "So, while big eyes and wrinkly faces on pets can make us happy and smile, we should also think carefully. Is it right to love a pet that might be sick because of how it looks?",
+          "zh": "所以，虽然宠物的大眼睛和满脸褶皱能让我们开心欢笑，但我们也应当审慎思考：仅仅因为外貌而喜爱一只可能深受病痛折磨的宠物，这样做合适吗？",
           "words": [
-            { "w": "wrinkly", "pos": "adj.", "zh": "多皱纹的；起皱的" },
-            { "w": "carefully", "pos": "adv.", "zh": "仔细地；慎重地" }
+            {
+              "w": "wrinkly",
+              "pos": "adj.",
+              "zh": "多皱纹的；起皱的"
+            },
+            {
+              "w": "carefully",
+              "pos": "adv.",
+              "zh": "仔细地；慎重地"
+            }
           ]
+        },
+        {
+          "para": 8,
+          "en": "It's important to remember that every pet needs to be healthy and happy.",
+          "zh": "重要的是要记住，每一只宠物都需要健康与快乐。",
+          "words": []
         }
       ]
     },
@@ -1081,13 +2074,41 @@ window.JINAN_PAPERS.push({
         "All these strategies (策略) show that modern consumers are often guided by small but not noticeable psychological hints (心理暗示) rather than wise decision-making. ____25____"
       ],
       "sharedOptions": [
-        { "key": "A", "text": "People often choose products that are popular with other customers.", "zh": "人们经常选择受其他顾客欢迎的商品。" },
-        { "key": "B", "text": "In this way, it encourages them to put more food into their basket.", "zh": "通过这种方式，它鼓励他们把更多食物放进购物篮里。" },
-        { "key": "C", "text": "The same psychological strategies are also used for shopping online.", "zh": "同样的心理策略也被用于网上购物。" },
-        { "key": "D", "text": "This method makes shoppers feel doubtful if they are making the \"right\" choice.", "zh": "这种方法让购物者怀疑自己是否做出了“正确”的选择。" },
-        { "key": "E", "text": "People may not notice, but they are being guided all the time while shopping.", "zh": "人们可能没有察觉，但他们在购物时一直都在受到引导。" },
-        { "key": "F", "text": "As a result, these products sell more quickly than cheaper, harder to see products.", "zh": "结果，这些商品比更便宜、更不容易看到的商品卖得更快。" },
-        { "key": "G", "text": "That is, how bees or any social animal, including humans, behave in a crowd.", "zh": "也就是说，蜜蜂或包括人类在内的任何群居动物在群体中是如何表现的。" }
+        {
+          "key": "A",
+          "text": "People often choose products that are popular with other customers.",
+          "zh": "人们经常选择受其他顾客欢迎的商品。"
+        },
+        {
+          "key": "B",
+          "text": "In this way, it encourages them to put more food into their basket.",
+          "zh": "通过这种方式，它鼓励他们把更多食物放进购物篮里。"
+        },
+        {
+          "key": "C",
+          "text": "The same psychological strategies are also used for shopping online.",
+          "zh": "同样的心理策略也被用于网上购物。"
+        },
+        {
+          "key": "D",
+          "text": "This method makes shoppers feel doubtful if they are making the \"right\" choice.",
+          "zh": "这种方法让购物者怀疑自己是否做出了“正确”的选择。"
+        },
+        {
+          "key": "E",
+          "text": "People may not notice, but they are being guided all the time while shopping.",
+          "zh": "人们可能没有察觉，但他们在购物时一直都在受到引导。"
+        },
+        {
+          "key": "F",
+          "text": "As a result, these products sell more quickly than cheaper, harder to see products.",
+          "zh": "结果，这些商品比更便宜、更不容易看到的商品卖得更快。"
+        },
+        {
+          "key": "G",
+          "text": "That is, how bees or any social animal, including humans, behave in a crowd.",
+          "zh": "也就是说，蜜蜂或包括人类在内的任何群居动物在群体中是如何表现的。"
+        }
       ],
       "questions": [
         {
@@ -1194,62 +2215,209 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "A trip to the supermarket has now become more than a simple shopping experience. In fact, it is now carefully designed psychological persuasion (心理说服).",
-          "zh": "如今去一趟超市已经不仅仅是一次简单的购物体验。事实上，它现在是精心设计的心理说服。",
+          "en": "A trip to the supermarket has now become more than a simple shopping experience.",
+          "zh": "如今去一趟超市已经不仅仅是一次简单的购物体验。",
           "words": [
-            { "w": "more than", "pos": "phr.", "zh": "不仅仅；超过" },
-            { "w": "design", "pos": "v.", "zh": "设计" }
+            {
+              "w": "more than",
+              "pos": "phr.",
+              "zh": "不仅仅；超过"
+            }
           ]
         },
         {
           "para": 1,
-          "en": "Shopkeepers know how to create an environment that makes customers buy more than they planned. For example, the smell of freshly baked bread can make customers feel hungry and increase their wish to buy food without noticing. [[21|In this way, it encourages them to put more food into their basket.]]",
-          "zh": "店主深知如何营造一种环境，让顾客买下比原计划更多的东西。例如，刚烤好的面包香气会让顾客感到饥饿，并在不知不觉中增强他们购买食物的欲望。通过这种方式，它促使顾客把更多食物放进购物篮里。",
+          "en": "In fact, it is now carefully designed psychological persuasion (心理说服).",
+          "zh": "事实上，它现在是精心设计的心理说服。",
           "words": [
-            { "w": "shopkeeper", "pos": "n.", "zh": "店主" },
-            { "w": "increase", "pos": "v.", "zh": "增加；提高" },
-            { "w": "basket", "pos": "n.", "zh": "篮子；购物篮" }
+            {
+              "w": "design",
+              "pos": "v.",
+              "zh": "设计"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Shopkeepers know how to create an environment that makes customers buy more than they planned.",
+          "zh": "店主深知如何营造一种环境，让顾客买下比原计划更多的东西。",
+          "words": [
+            {
+              "w": "shopkeeper",
+              "pos": "n.",
+              "zh": "店主"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "For example, the smell of freshly baked bread can make customers feel hungry and increase their wish to buy food without noticing.",
+          "zh": "例如，刚烤好的面包香气会让顾客感到饥饿，并在不知不觉中增强他们购买食物的欲望。",
+          "words": [
+            {
+              "w": "increase",
+              "pos": "v.",
+              "zh": "增加；提高"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "[[21|In this way, it encourages them to put more food into their basket.]]",
+          "zh": "通过这种方式，它促使顾客把更多食物放进购物篮里。",
+          "words": [
+            {
+              "w": "basket",
+              "pos": "n.",
+              "zh": "篮子；购物篮"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "Now researchers are studying how the way people are influenced in their buying decisions can be explained by swarm intelligence (群体智能). [[22|That is, how bees or any social animal, including humans, behave in a crowd.]] If a certain product seems popular, customers naturally believe it is worth buying.",
-          "zh": "现在研究人员正在研究，人们购买决策受影响的方式如何用群体智能来解释。也就是说，蜜蜂或包括人类在内的任何群居动物在群体中的行为方式。如果某款商品看起来很受欢迎，顾客自然会认为它值得购买。",
+          "en": "Now researchers are studying how the way people are influenced in their buying decisions can be explained by swarm intelligence (群体智能).",
+          "zh": "现在研究人员正在研究，人们购买决策受影响的方式如何用群体智能来解释。",
           "words": [
-            { "w": "decision", "pos": "n.", "zh": "决定；决策" },
-            { "w": "behave", "pos": "v.", "zh": "表现；举止" },
-            { "w": "be worth doing", "pos": "phr.", "zh": "值得做……" }
+            {
+              "w": "decision",
+              "pos": "n.",
+              "zh": "决定；决策"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "[[22|That is, how bees or any social animal, including humans, behave in a crowd.]]",
+          "zh": "也就是说，蜜蜂或包括人类在内的任何群居动物在群体中的行为方式。",
+          "words": [
+            {
+              "w": "behave",
+              "pos": "v.",
+              "zh": "表现；举止"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "If a certain product seems popular, customers naturally believe it is worth buying.",
+          "zh": "如果某款商品看起来很受欢迎，顾客自然会认为它值得购买。",
+          "words": [
+            {
+              "w": "be worth doing",
+              "pos": "phr.",
+              "zh": "值得做……"
+            }
           ]
         },
         {
           "para": 3,
-          "en": "With the help of modern technology, some supermarkets now provide real-time buying information. As customers walk past shelves, a small screen may tell them how many other shoppers have chosen a certain product. [[23|People often choose products that are popular with other customers.]] It is known as a \"swarm move\", which increases sales without offering discounts (折扣) simply because it makes customers feel confident about choosing what everyone else buys.",
-          "zh": "借助现代技术，一些超市现在提供实时购买信息。当顾客走过货架时，一块小屏幕可能会显示有多少其他顾客选择了某款商品。人们往往会选择受其他顾客欢迎的商品。这被称为“群体行动”，它无需提供折扣就能提升销量，仅仅因为它让顾客在选择大家都在买的东西时更有信心。（注：原卷空后 it 首字母印作小写。）",
+          "en": "With the help of modern technology, some supermarkets now provide real-time buying information.",
+          "zh": "借助现代技术，一些超市现在提供实时购买信息。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "As customers walk past shelves, a small screen may tell them how many other shoppers have chosen a certain product.",
+          "zh": "当顾客走过货架时，一块小屏幕可能会显示有多少其他顾客选择了某款商品。",
           "words": [
-            { "w": "shelf", "pos": "n.", "zh": "货架（复数 shelves）" },
-            { "w": "discount", "pos": "n.", "zh": "折扣" },
-            { "w": "confident", "pos": "adj.", "zh": "自信的；有信心的" }
+            {
+              "w": "shelf",
+              "pos": "n.",
+              "zh": "货架（复数 shelves）"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "[[23|People often choose products that are popular with other customers.]]",
+          "zh": "人们往往会选择受其他顾客欢迎的商品。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "it is known as a \"swarm move\", which increases sales without offering discounts (折扣) simply because it makes customers feel confident about choosing what everyone else buys.",
+          "zh": "这被称为“群体行动”，它无需提供折扣就能提升销量，仅仅因为它让顾客在选择大家都在买的东西时更有信心。（注：原卷空后 it 首字母印作小写。）",
+          "words": [
+            {
+              "w": "discount",
+              "pos": "n.",
+              "zh": "折扣"
+            },
+            {
+              "w": "confident",
+              "pos": "adj.",
+              "zh": "自信的；有信心的"
+            }
           ]
         },
         {
           "para": 4,
-          "en": "[[24|The same psychological strategies are also used for shopping online.]] When they are at home, shoppers are also likely to follow the crowd online. Websites like Amazon show popularity lists, suggestions, and \"most bought\" tags (标签). Even being alone, they think they are shopping independently, but they are still influenced by others' choices.",
-          "zh": "同样的心理策略也被用于网上购物。待在家里时，购物者同样很可能在网上随大流。亚马逊等网站会展示热销榜、推荐清单以及“最多人购买”的标签。即使独自一人，他们以为自己在独立购物，实际上依然受到他人选择的影响。",
+          "en": "[[24|The same psychological strategies are also used for shopping online.]]",
+          "zh": "同样的心理策略也被用于网上购物。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "When they are at home, shoppers are also likely to follow the crowd online.",
+          "zh": "待在家里时，购物者同样很可能在网上随大流。",
           "words": [
-            { "w": "be likely to", "pos": "phr.", "zh": "有可能……" },
-            { "w": "follow the crowd", "pos": "phr.", "zh": "随大流；跟风" },
-            { "w": "independently", "pos": "adv.", "zh": "独立地" }
+            {
+              "w": "be likely to",
+              "pos": "phr.",
+              "zh": "有可能……"
+            },
+            {
+              "w": "follow the crowd",
+              "pos": "phr.",
+              "zh": "随大流；跟风"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Websites like Amazon show popularity lists, suggestions, and \"most bought\" tags (标签).",
+          "zh": "亚马逊等网站会展示热销榜、推荐清单以及“最多人购买”的标签。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Even being alone, they think they are shopping independently, but they are still influenced by others' choices.",
+          "zh": "即使独自一人，他们以为自己在独立购物，实际上依然受到他人选择的影响。",
+          "words": [
+            {
+              "w": "independently",
+              "pos": "adv.",
+              "zh": "独立地"
+            }
           ]
         },
         {
           "para": 5,
-          "en": "All these strategies (策略) show that modern consumers are often guided by small but not noticeable psychological hints (心理暗示) rather than wise decision-making. [[25|People may not notice, but they are being guided all the time while shopping.]]",
-          "zh": "所有这些策略都表明，现代消费者常常是被细微但不易察觉的心理暗示所引导，而非出于明智的决策。人们可能没有察觉，但他们在购物时一直都在受到引导。",
+          "en": "All these strategies (策略) show that modern consumers are often guided by small but not noticeable psychological hints (心理暗示) rather than wise decision-making.",
+          "zh": "所有这些策略都表明，现代消费者常常是被细微但不易察觉的心理暗示所引导，而非出于明智的决策。",
           "words": [
-            { "w": "strategy", "pos": "n.", "zh": "策略；计策" },
-            { "w": "consumer", "pos": "n.", "zh": "消费者" },
-            { "w": "noticeable", "pos": "adj.", "zh": "显而易见的；值得注意的" }
+            {
+              "w": "strategy",
+              "pos": "n.",
+              "zh": "策略；计策"
+            },
+            {
+              "w": "consumer",
+              "pos": "n.",
+              "zh": "消费者"
+            },
+            {
+              "w": "noticeable",
+              "pos": "adj.",
+              "zh": "显而易见的；值得注意的"
+            }
           ]
+        },
+        {
+          "para": 5,
+          "en": "[[25|People may not notice, but they are being guided all the time while shopping.]]",
+          "zh": "人们可能没有察觉，但他们在购物时一直都在受到引导。",
+          "words": []
         }
       ]
     },
@@ -1278,10 +2446,22 @@ window.JINAN_PAPERS.push({
           "id": "26",
           "stem": "补全第 26 处对话：",
           "options": [
-            { "key": "A", "text": "Did you sleep well last night?" },
-            { "key": "B", "text": "Do you want to eat something?" },
-            { "key": "C", "text": "Where did you go yesterday?" },
-            { "key": "D", "text": "What's wrong with you?" }
+            {
+              "key": "A",
+              "text": "Did you sleep well last night?"
+            },
+            {
+              "key": "B",
+              "text": "Do you want to eat something?"
+            },
+            {
+              "key": "C",
+              "text": "Where did you go yesterday?"
+            },
+            {
+              "key": "D",
+              "text": "What's wrong with you?"
+            }
           ],
           "answer": "D",
           "score": 1,
@@ -1306,10 +2486,22 @@ window.JINAN_PAPERS.push({
           "id": "27",
           "stem": "补全第 27 处对话：",
           "options": [
-            { "key": "A", "text": "What is she supposed to do?" },
-            { "key": "B", "text": "Did she make you angry?" },
-            { "key": "C", "text": "Why did you fight with her?" },
-            { "key": "D", "text": "Did you call her later?" }
+            {
+              "key": "A",
+              "text": "What is she supposed to do?"
+            },
+            {
+              "key": "B",
+              "text": "Did she make you angry?"
+            },
+            {
+              "key": "C",
+              "text": "Why did you fight with her?"
+            },
+            {
+              "key": "D",
+              "text": "Did you call her later?"
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -1334,10 +2526,22 @@ window.JINAN_PAPERS.push({
           "id": "28",
           "stem": "补全第 28 处对话：",
           "options": [
-            { "key": "A", "text": "Why didn't she come at last?" },
-            { "key": "B", "text": "Did you ask her the reason?" },
-            { "key": "C", "text": "Did she forget the party time?" },
-            { "key": "D", "text": "Did you have fun at the party?" }
+            {
+              "key": "A",
+              "text": "Why didn't she come at last?"
+            },
+            {
+              "key": "B",
+              "text": "Did you ask her the reason?"
+            },
+            {
+              "key": "C",
+              "text": "Did she forget the party time?"
+            },
+            {
+              "key": "D",
+              "text": "Did you have fun at the party?"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -1362,10 +2566,22 @@ window.JINAN_PAPERS.push({
           "id": "29",
           "stem": "补全第 29 处对话：",
           "options": [
-            { "key": "A", "text": "How old is her sister?" },
-            { "key": "B", "text": "Does her sister like it?" },
-            { "key": "C", "text": "Was her sister ill?" },
-            { "key": "D", "text": "Did her parents help her?" }
+            {
+              "key": "A",
+              "text": "How old is her sister?"
+            },
+            {
+              "key": "B",
+              "text": "Does her sister like it?"
+            },
+            {
+              "key": "C",
+              "text": "Was her sister ill?"
+            },
+            {
+              "key": "D",
+              "text": "Did her parents help her?"
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -1390,10 +2606,22 @@ window.JINAN_PAPERS.push({
           "id": "30",
           "stem": "补全第 30 处对话：",
           "options": [
-            { "key": "A", "text": "What should I do?" },
-            { "key": "B", "text": "Should I call her again?" },
-            { "key": "C", "text": "How can I go there?" },
-            { "key": "D", "text": "Where should I go?" }
+            {
+              "key": "A",
+              "text": "What should I do?"
+            },
+            {
+              "key": "B",
+              "text": "Should I call her again?"
+            },
+            {
+              "key": "C",
+              "text": "How can I go there?"
+            },
+            {
+              "key": "D",
+              "text": "Where should I go?"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -1443,7 +2671,11 @@ window.JINAN_PAPERS.push({
           "en": "B: Oh, yesterday I argued with my friend, Rose.",
           "zh": "B：哦，昨天我和我的朋友露丝吵架了。",
           "words": [
-            { "w": "argue with", "pos": "phr.", "zh": "与……争吵" }
+            {
+              "w": "argue with",
+              "pos": "phr.",
+              "zh": "与……争吵"
+            }
           ]
         },
         {
@@ -1451,7 +2683,11 @@ window.JINAN_PAPERS.push({
           "en": "A: What happened? [[27|Why did you fight with her?]]",
           "zh": "A：发生什么事了？你为什么和她吵架？",
           "words": [
-            { "w": "fight with", "pos": "phr.", "zh": "与……争吵" }
+            {
+              "w": "fight with",
+              "pos": "phr.",
+              "zh": "与……争吵"
+            }
           ]
         },
         {
@@ -1459,8 +2695,16 @@ window.JINAN_PAPERS.push({
           "en": "B: She agreed to come to my party, but in the end, she didn't come.",
           "zh": "B：她答应来参加我的派对，但最后却没来。",
           "words": [
-            { "w": "agree to do", "pos": "phr.", "zh": "同意做某事" },
-            { "w": "in the end", "pos": "phr.", "zh": "最后；终于" }
+            {
+              "w": "agree to do",
+              "pos": "phr.",
+              "zh": "同意做某事"
+            },
+            {
+              "w": "in the end",
+              "pos": "phr.",
+              "zh": "最后；终于"
+            }
           ]
         },
         {
@@ -1468,7 +2712,11 @@ window.JINAN_PAPERS.push({
           "en": "A: [[28|Did you ask her the reason?]]",
           "zh": "A：你问过她原因了吗？",
           "words": [
-            { "w": "reason", "pos": "n.", "zh": "原因；理由" }
+            {
+              "w": "reason",
+              "pos": "n.",
+              "zh": "原因；理由"
+            }
           ]
         },
         {
@@ -1476,7 +2724,11 @@ window.JINAN_PAPERS.push({
           "en": "B: Yes, I did. She didn't come because she had to look after her little sister at home.",
           "zh": "B：是的，我问了。她没来是因为她不得不在家照顾她的小妹妹。",
           "words": [
-            { "w": "look after", "pos": "phr.", "zh": "照顾；照料" }
+            {
+              "w": "look after",
+              "pos": "phr.",
+              "zh": "照顾；照料"
+            }
           ]
         },
         {
@@ -1484,7 +2736,11 @@ window.JINAN_PAPERS.push({
           "en": "A: [[29|Was her sister ill?]]",
           "zh": "A：她妹妹生病了吗？",
           "words": [
-            { "w": "ill", "pos": "adj.", "zh": "生病的" }
+            {
+              "w": "ill",
+              "pos": "adj.",
+              "zh": "生病的"
+            }
           ]
         },
         {
@@ -1492,7 +2748,11 @@ window.JINAN_PAPERS.push({
           "en": "B: Yes. She had a bad cold.",
           "zh": "B：是的。她得了重感冒。",
           "words": [
-            { "w": "have a bad cold", "pos": "phr.", "zh": "得重感冒" }
+            {
+              "w": "have a bad cold",
+              "pos": "phr.",
+              "zh": "得重感冒"
+            }
           ]
         },
         {
@@ -1500,7 +2760,11 @@ window.JINAN_PAPERS.push({
           "en": "A: I'm sorry to hear that. I think you should say sorry to her.",
           "zh": "A：听到这个消息我很难过。我觉得你应该向她道歉。",
           "words": [
-            { "w": "say sorry to", "pos": "phr.", "zh": "向……道歉" }
+            {
+              "w": "say sorry to",
+              "pos": "phr.",
+              "zh": "向……道歉"
+            }
           ]
         },
         {
@@ -1508,7 +2772,11 @@ window.JINAN_PAPERS.push({
           "en": "B: I think so, too. But she is still very angry with me. [[30|What should I do?]]",
           "zh": "B：我也这么认为。但她现在还是非常生我的气。我该怎么办呢？",
           "words": [
-            { "w": "be angry with", "pos": "phr.", "zh": "对……生气" }
+            {
+              "w": "be angry with",
+              "pos": "phr.",
+              "zh": "对……生气"
+            }
           ]
         },
         {
@@ -1544,10 +2812,22 @@ window.JINAN_PAPERS.push({
           "id": "31",
           "stem": "请选择填入第 31 空的最佳词汇：",
           "options": [
-            { "key": "A", "text": "love" },
-            { "key": "B", "text": "notice" },
-            { "key": "C", "text": "understand" },
-            { "key": "D", "text": "remember" }
+            {
+              "key": "A",
+              "text": "love"
+            },
+            {
+              "key": "B",
+              "text": "notice"
+            },
+            {
+              "key": "C",
+              "text": "understand"
+            },
+            {
+              "key": "D",
+              "text": "remember"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -1560,16 +2840,33 @@ window.JINAN_PAPERS.push({
               "family member 家庭成员"
             ]
           },
-          "optionsZh": { "A": "爱", "B": "注意", "C": "理解", "D": "记得" }
+          "optionsZh": {
+            "A": "爱",
+            "B": "注意",
+            "C": "理解",
+            "D": "记得"
+          }
         },
         {
           "id": "32",
           "stem": "请选择填入第 32 空的最佳词汇：",
           "options": [
-            { "key": "A", "text": "slower" },
-            { "key": "B", "text": "quieter" },
-            { "key": "C", "text": "shorter" },
-            { "key": "D", "text": "poorer" }
+            {
+              "key": "A",
+              "text": "slower"
+            },
+            {
+              "key": "B",
+              "text": "quieter"
+            },
+            {
+              "key": "C",
+              "text": "shorter"
+            },
+            {
+              "key": "D",
+              "text": "poorer"
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -1582,16 +2879,33 @@ window.JINAN_PAPERS.push({
               "unfortunately adv. 不幸的是"
             ]
           },
-          "optionsZh": { "A": "更慢的", "B": "更安静的", "C": "更短的", "D": "更贫穷/更差的" }
+          "optionsZh": {
+            "A": "更慢的",
+            "B": "更安静的",
+            "C": "更短的",
+            "D": "更贫穷/更差的"
+          }
         },
         {
           "id": "33",
           "stem": "请选择填入第 33 空的最佳词汇：",
           "options": [
-            { "key": "A", "text": "enough" },
-            { "key": "B", "text": "special" },
-            { "key": "C", "text": "important" },
-            { "key": "D", "text": "crazy" }
+            {
+              "key": "A",
+              "text": "enough"
+            },
+            {
+              "key": "B",
+              "text": "special"
+            },
+            {
+              "key": "C",
+              "text": "important"
+            },
+            {
+              "key": "D",
+              "text": "crazy"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -1604,16 +2918,33 @@ window.JINAN_PAPERS.push({
               "enough adj. 足够的"
             ]
           },
-          "optionsZh": { "A": "足够的", "B": "特别的", "C": "重要的", "D": "疯狂的" }
+          "optionsZh": {
+            "A": "足够的",
+            "B": "特别的",
+            "C": "重要的",
+            "D": "疯狂的"
+          }
         },
         {
           "id": "34",
           "stem": "请选择填入第 34 空的最佳词汇：",
           "options": [
-            { "key": "A", "text": "quickly" },
-            { "key": "B", "text": "mostly" },
-            { "key": "C", "text": "hardly" },
-            { "key": "D", "text": "exactly" }
+            {
+              "key": "A",
+              "text": "quickly"
+            },
+            {
+              "key": "B",
+              "text": "mostly"
+            },
+            {
+              "key": "C",
+              "text": "hardly"
+            },
+            {
+              "key": "D",
+              "text": "exactly"
+            }
           ],
           "answer": "D",
           "score": 1,
@@ -1626,16 +2957,33 @@ window.JINAN_PAPERS.push({
               "exactly adv. 确切地；正好"
             ]
           },
-          "optionsZh": { "A": "迅速地", "B": "主要地", "C": "几乎不", "D": "确切地" }
+          "optionsZh": {
+            "A": "迅速地",
+            "B": "主要地",
+            "C": "几乎不",
+            "D": "确切地"
+          }
         },
         {
           "id": "35",
           "stem": "请选择填入第 35 空的最佳词汇：",
           "options": [
-            { "key": "A", "text": "friends" },
-            { "key": "B", "text": "neighbors" },
-            { "key": "C", "text": "owners" },
-            { "key": "D", "text": "toys" }
+            {
+              "key": "A",
+              "text": "friends"
+            },
+            {
+              "key": "B",
+              "text": "neighbors"
+            },
+            {
+              "key": "C",
+              "text": "owners"
+            },
+            {
+              "key": "D",
+              "text": "toys"
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -1649,16 +2997,33 @@ window.JINAN_PAPERS.push({
               "owner n. 主人"
             ]
           },
-          "optionsZh": { "A": "朋友们", "B": "邻居们", "C": "主人们", "D": "玩具们" }
+          "optionsZh": {
+            "A": "朋友们",
+            "B": "邻居们",
+            "C": "主人们",
+            "D": "玩具们"
+          }
         },
         {
           "id": "36",
           "stem": "请选择填入第 36 空的最佳词汇：",
           "options": [
-            { "key": "A", "text": "important" },
-            { "key": "B", "text": "friendly" },
-            { "key": "C", "text": "paying" },
-            { "key": "D", "text": "regular" }
+            {
+              "key": "A",
+              "text": "important"
+            },
+            {
+              "key": "B",
+              "text": "friendly"
+            },
+            {
+              "key": "C",
+              "text": "paying"
+            },
+            {
+              "key": "D",
+              "text": "regular"
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -1673,16 +3038,33 @@ window.JINAN_PAPERS.push({
               "paying customer 付费客户"
             ]
           },
-          "optionsZh": { "A": "重要的", "B": "友好的", "C": "付费的", "D": "常规的" }
+          "optionsZh": {
+            "A": "重要的",
+            "B": "友好的",
+            "C": "付费的",
+            "D": "常规的"
+          }
         },
         {
           "id": "37",
           "stem": "请选择填入第 37 空的最佳词汇：",
           "options": [
-            { "key": "A", "text": "spend" },
-            { "key": "B", "text": "prepare" },
-            { "key": "C", "text": "waste" },
-            { "key": "D", "text": "remain" }
+            {
+              "key": "A",
+              "text": "spend"
+            },
+            {
+              "key": "B",
+              "text": "prepare"
+            },
+            {
+              "key": "C",
+              "text": "waste"
+            },
+            {
+              "key": "D",
+              "text": "remain"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -1696,16 +3078,33 @@ window.JINAN_PAPERS.push({
               "spend ... with ... 与……共度……"
             ]
           },
-          "optionsZh": { "A": "度过", "B": "准备", "C": "浪费", "D": "保持；剩余" }
+          "optionsZh": {
+            "A": "度过",
+            "B": "准备",
+            "C": "浪费",
+            "D": "保持；剩余"
+          }
         },
         {
           "id": "38",
           "stem": "请选择填入第 38 空的最佳词汇：",
           "options": [
-            { "key": "A", "text": "fun" },
-            { "key": "B", "text": "free" },
-            { "key": "C", "text": "sale" },
-            { "key": "D", "text": "good" }
+            {
+              "key": "A",
+              "text": "fun"
+            },
+            {
+              "key": "B",
+              "text": "free"
+            },
+            {
+              "key": "C",
+              "text": "sale"
+            },
+            {
+              "key": "D",
+              "text": "good"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -1719,16 +3118,33 @@ window.JINAN_PAPERS.push({
               "for free 免费"
             ]
           },
-          "optionsZh": { "A": "好玩；乐趣", "B": "免费的", "C": "出售", "D": "好处；永远" }
+          "optionsZh": {
+            "A": "好玩；乐趣",
+            "B": "免费的",
+            "C": "出售",
+            "D": "好处；永远"
+          }
         },
         {
           "id": "39",
           "stem": "请选择填入第 39 空的最佳词汇：",
           "options": [
-            { "key": "A", "text": "trust" },
-            { "key": "B", "text": "pride" },
-            { "key": "C", "text": "happiness" },
-            { "key": "D", "text": "health" }
+            {
+              "key": "A",
+              "text": "trust"
+            },
+            {
+              "key": "B",
+              "text": "pride"
+            },
+            {
+              "key": "C",
+              "text": "happiness"
+            },
+            {
+              "key": "D",
+              "text": "health"
+            }
           ],
           "answer": "C",
           "score": 1,
@@ -1742,16 +3158,33 @@ window.JINAN_PAPERS.push({
               "emotional adj. 充满情感的；令人动容的"
             ]
           },
-          "optionsZh": { "A": "信任", "B": "骄傲", "C": "幸福；快乐", "D": "健康" }
+          "optionsZh": {
+            "A": "信任",
+            "B": "骄傲",
+            "C": "幸福；快乐",
+            "D": "健康"
+          }
         },
         {
           "id": "40",
           "stem": "请选择填入第 40 空的最佳词汇：",
           "options": [
-            { "key": "A", "text": "time" },
-            { "key": "B", "text": "money" },
-            { "key": "C", "text": "memory" },
-            { "key": "D", "text": "space" }
+            {
+              "key": "A",
+              "text": "time"
+            },
+            {
+              "key": "B",
+              "text": "money"
+            },
+            {
+              "key": "C",
+              "text": "memory"
+            },
+            {
+              "key": "D",
+              "text": "space"
+            }
           ],
           "answer": "A",
           "score": 1,
@@ -1764,16 +3197,33 @@ window.JINAN_PAPERS.push({
               "be left 剩余；留下来"
             ]
           },
-          "optionsZh": { "A": "时间", "B": "金钱", "C": "记忆", "D": "空间" }
+          "optionsZh": {
+            "A": "时间",
+            "B": "金钱",
+            "C": "记忆",
+            "D": "空间"
+          }
         },
         {
           "id": "41",
           "stem": "请选择填入第 41 空的最佳词汇：",
           "options": [
-            { "key": "A", "text": "apart from" },
-            { "key": "B", "text": "rather than" },
-            { "key": "C", "text": "due to" },
-            { "key": "D", "text": "as for" }
+            {
+              "key": "A",
+              "text": "apart from"
+            },
+            {
+              "key": "B",
+              "text": "rather than"
+            },
+            {
+              "key": "C",
+              "text": "due to"
+            },
+            {
+              "key": "D",
+              "text": "as for"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -1787,16 +3237,33 @@ window.JINAN_PAPERS.push({
               "rather than 而不是"
             ]
           },
-          "optionsZh": { "A": "除……之外", "B": "而不是", "C": "由于；因为", "D": "至于" }
+          "optionsZh": {
+            "A": "除……之外",
+            "B": "而不是",
+            "C": "由于；因为",
+            "D": "至于"
+          }
         },
         {
           "id": "42",
           "stem": "请选择填入第 42 空的最佳词汇：",
           "options": [
-            { "key": "A", "text": "control" },
-            { "key": "B", "text": "describe" },
-            { "key": "C", "text": "create" },
-            { "key": "D", "text": "treasure" }
+            {
+              "key": "A",
+              "text": "control"
+            },
+            {
+              "key": "B",
+              "text": "describe"
+            },
+            {
+              "key": "C",
+              "text": "create"
+            },
+            {
+              "key": "D",
+              "text": "treasure"
+            }
           ],
           "answer": "D",
           "score": 1,
@@ -1810,16 +3277,33 @@ window.JINAN_PAPERS.push({
               "treasure v. 珍惜；珍藏（n. 珍宝）"
             ]
           },
-          "optionsZh": { "A": "控制", "B": "描述", "C": "创造", "D": "珍惜；珍藏" }
+          "optionsZh": {
+            "A": "控制",
+            "B": "描述",
+            "C": "创造",
+            "D": "珍惜；珍藏"
+          }
         },
         {
           "id": "43",
           "stem": "请选择填入第 43 空的最佳词汇：",
           "options": [
-            { "key": "A", "text": "surprised" },
-            { "key": "B", "text": "afraid" },
-            { "key": "C", "text": "interested" },
-            { "key": "D", "text": "thankful" }
+            {
+              "key": "A",
+              "text": "surprised"
+            },
+            {
+              "key": "B",
+              "text": "afraid"
+            },
+            {
+              "key": "C",
+              "text": "interested"
+            },
+            {
+              "key": "D",
+              "text": "thankful"
+            }
           ],
           "answer": "D",
           "score": 1,
@@ -1832,16 +3316,33 @@ window.JINAN_PAPERS.push({
               "thankful adj. 感激的；感谢的"
             ]
           },
-          "optionsZh": { "A": "惊讶的", "B": "害怕的", "C": "感兴趣的", "D": "感激的" }
+          "optionsZh": {
+            "A": "惊讶的",
+            "B": "害怕的",
+            "C": "感兴趣的",
+            "D": "感激的"
+          }
         },
         {
           "id": "44",
           "stem": "请选择填入第 44 空的最佳词汇：",
           "options": [
-            { "key": "A", "text": "useless" },
-            { "key": "B", "text": "priceless" },
-            { "key": "C", "text": "simple" },
-            { "key": "D", "text": "common" }
+            {
+              "key": "A",
+              "text": "useless"
+            },
+            {
+              "key": "B",
+              "text": "priceless"
+            },
+            {
+              "key": "C",
+              "text": "simple"
+            },
+            {
+              "key": "D",
+              "text": "common"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -1855,16 +3356,33 @@ window.JINAN_PAPERS.push({
               "heartbroken adj. 心碎的"
             ]
           },
-          "optionsZh": { "A": "无用的", "B": "无价的", "C": "简单的", "D": "普通的" }
+          "optionsZh": {
+            "A": "无用的",
+            "B": "无价的",
+            "C": "简单的",
+            "D": "普通的"
+          }
         },
         {
           "id": "45",
           "stem": "请选择填入第 45 空的最佳词汇：",
           "options": [
-            { "key": "A", "text": "regret" },
-            { "key": "B", "text": "spread" },
-            { "key": "C", "text": "complete" },
-            { "key": "D", "text": "exchange" }
+            {
+              "key": "A",
+              "text": "regret"
+            },
+            {
+              "key": "B",
+              "text": "spread"
+            },
+            {
+              "key": "C",
+              "text": "complete"
+            },
+            {
+              "key": "D",
+              "text": "exchange"
+            }
           ],
           "answer": "B",
           "score": 1,
@@ -1879,7 +3397,12 @@ window.JINAN_PAPERS.push({
               "comfort n. 安慰；慰藉"
             ]
           },
-          "optionsZh": { "A": "后悔", "B": "传播；传递", "C": "完成", "D": "交换" }
+          "optionsZh": {
+            "A": "后悔",
+            "B": "传播；传递",
+            "C": "完成",
+            "D": "交换"
+          }
         }
       ],
       "handout": {
@@ -1903,59 +3426,181 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Many people agree that pets are family. It's because they [[31|love]] pets like human family members. Unfortunately, so many animals have [[32|shorter]] lives than us. And it seems like we can never get [[33|enough]] days together.",
-          "zh": "许多人认同宠物就是家人。这是因为他们像爱人类家庭成员一样爱着宠物。不幸的是，许多动物的生命比我们短得多。我们似乎永远无法拥有足够多的相伴时光。",
+          "en": "Many people agree that pets are family.",
+          "zh": "许多人认同宠物就是家人。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "It's because they [[31|love]] pets like human family members.",
+          "zh": "这是因为他们像爱人类家庭成员一样爱着宠物。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Unfortunately, so many animals have [[32|shorter]] lives than us.",
+          "zh": "不幸的是，许多动物的生命比我们短得多。",
           "words": [
-            { "w": "unfortunately", "pos": "adv.", "zh": "不幸的是" }
+            {
+              "w": "unfortunately",
+              "pos": "adv.",
+              "zh": "不幸的是"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "And it seems like we can never get [[33|enough]] days together.",
+          "zh": "我们似乎永远无法拥有足够多的相伴时光。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Julia Earheart knows [[34|exactly]] how strong the love for a pet and the pet gives back to its [[35|owners]] can be because she has her own pets.",
+          "zh": "朱莉娅·埃尔哈特深切懂得人们对宠物的爱以及宠物回馈给主人的爱有多深厚，因为她自己也养宠物。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Living in Michigan, Julia works as an independent photographer with plenty of [[36|paying]] customers.",
+          "zh": "住在密歇根州的朱莉娅是一名独立摄影师，拥有许多付费客户。",
+          "words": [
+            {
+              "w": "independent",
+              "pos": "adj.",
+              "zh": "独立的"
+            },
+            {
+              "w": "photographer",
+              "pos": "n.",
+              "zh": "摄影师"
+            },
+            {
+              "w": "plenty of",
+              "pos": "phr.",
+              "zh": "大量的"
+            }
           ]
         },
         {
           "para": 2,
-          "en": "Julia Earheart knows [[34|exactly]] how strong the love for a pet and the pet gives back to its [[35|owners]] can be because she has her own pets. Living in Michigan, Julia works as an independent photographer with plenty of [[36|paying]] customers. But it's her non-paying customers that get the most out of her photo services.",
-          "zh": "朱莉娅·埃尔哈特深切懂得人们对宠物的爱以及宠物回馈给主人的爱有多深厚，因为她自己也养宠物。住在密歇根州的朱莉娅是一名独立摄影师，拥有许多付费客户。但从她的摄影服务中获益最多的是她的免费客户。",
+          "en": "But it's her non-paying customers that get the most out of her photo services.",
+          "zh": "但从她的摄影服务中获益最多的是她的免费客户。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "When elderly and sick pets [[37|spend]] their final months with their humans, Julia offers to take pet photos for [[38|free]].",
+          "zh": "当年迈生病的宠物与它们的人类家人共度生命的最后几个月时，朱莉娅主动提出免费为宠物拍照。",
           "words": [
-            { "w": "independent", "pos": "adj.", "zh": "独立的" },
-            { "w": "photographer", "pos": "n.", "zh": "摄影师" },
-            { "w": "plenty of", "pos": "phr.", "zh": "大量的" }
+            {
+              "w": "elderly",
+              "pos": "adj.",
+              "zh": "年迈的"
+            },
+            {
+              "w": "offer to do",
+              "pos": "phr.",
+              "zh": "主动提出做……"
+            },
+            {
+              "w": "photograph",
+              "pos": "v.",
+              "zh": "为……拍照"
+            }
           ]
         },
         {
           "para": 3,
-          "en": "When elderly and sick pets [[37|spend]] their final months with their humans, Julia offers to take pet photos for [[38|free]]. She photographs these owners and their pets so even when the pet dies, its owner can enjoy every last moment together.",
-          "zh": "当年迈生病的宠物与它们的人类家人共度生命的最后几个月时，朱莉娅主动提出免费为宠物拍照。她拍下这些主人和宠物的合影，这样即使宠物离世，主人也能珍藏彼此相伴的每一个最后瞬间。",
+          "en": "She photographs these owners and their pets so even when the pet dies, its owner can enjoy every last moment together.",
+          "zh": "她拍下这些主人和宠物的合影，这样即使宠物离世，主人也能珍藏彼此相伴的每一个最后瞬间。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "And these pictures couldn't be more beautiful but heartbreaking at the same time.",
+          "zh": "这些照片美得动人心弦，同时又令人心碎。",
           "words": [
-            { "w": "elderly", "pos": "adj.", "zh": "年迈的" },
-            { "w": "offer to do", "pos": "phr.", "zh": "主动提出做……" },
-            { "w": "photograph", "pos": "v.", "zh": "为……拍照" }
+            {
+              "w": "heartbreaking",
+              "pos": "adj.",
+              "zh": "令人心碎的"
+            }
           ]
         },
         {
           "para": 4,
-          "en": "And these pictures couldn't be more beautiful but heartbreaking at the same time. \"The shoots can be emotional and difficult, of course,\" Julia said. \"But when you look at the pictures, you can see that [[39|happiness]] is possible even when there isn't much [[40|time]] left.\"",
-          "zh": "这些照片美得动人心弦，同时又令人心碎。“拍摄过程当然充满伤感与不易，”朱莉娅说，“但当你看着这些照片时，你会发现，即使剩下的时间不多，幸福依然是可能的。”",
+          "en": "\"The shoots can be emotional and difficult, of course,\" Julia said. \"But when you look at the pictures, you can see that [[39|happiness]] is possible even when there isn't much [[40|time]] left.\"",
+          "zh": "“拍摄过程当然充满伤感与不易，”朱莉娅说，“但当你看着这些照片时，你会发现，即使剩下的时间不多，幸福依然是可能的。”",
           "words": [
-            { "w": "heartbreaking", "pos": "adj.", "zh": "令人心碎的" },
-            { "w": "emotional", "pos": "adj.", "zh": "充满感情的；令人动容的" }
+            {
+              "w": "emotional",
+              "pos": "adj.",
+              "zh": "充满感情的；令人动容的"
+            }
           ]
         },
         {
           "para": 5,
-          "en": "Julia wants the owners to be able to spend the money on their pets' treatment and toys [[41|rather than]] photos. Thanks to her, some lucky owners can [[42|treasure]] the final days with their pets so the owners couldn't be more [[43|thankful]].",
-          "zh": "朱莉娅希望主人们能把钱花在宠物的治疗和玩具上，而不是拍照上。多亏了她，一些幸运的主人得以珍惜与宠物相伴的最后日子，因此主人们感激不尽。",
+          "en": "Julia wants the owners to be able to spend the money on their pets' treatment and toys [[41|rather than]] photos.",
+          "zh": "朱莉娅希望主人们能把钱花在宠物的治疗和玩具上，而不是拍照上。",
           "words": [
-            { "w": "treatment", "pos": "n.", "zh": "治疗" },
-            { "w": "thanks to", "pos": "phr.", "zh": "多亏了" },
-            { "w": "treasure", "pos": "v.", "zh": "珍惜；珍藏" }
+            {
+              "w": "treatment",
+              "pos": "n.",
+              "zh": "治疗"
+            },
+            {
+              "w": "thanks to",
+              "pos": "phr.",
+              "zh": "多亏了"
+            },
+            {
+              "w": "treasure",
+              "pos": "v.",
+              "zh": "珍惜；珍藏"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Thanks to her, some lucky owners can [[42|treasure]] the final days with their pets so the owners couldn't be more [[43|thankful]].",
+          "zh": "多亏了她，一些幸运的主人得以珍惜与宠物相伴的最后日子，因此主人们感激不尽。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "\"I won't be able to get to all of them and that's the hardest thing for me,\" Julia said.",
+          "zh": "“我无法照顾到每一个家庭，这对我来说是最艰难的事，”朱莉娅说。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Even though she can't help all of the owners, she is an angel for giving this [[44|priceless]] gift to so many heartbroken pet parents.",
+          "zh": "尽管她无法帮到所有主人，但她就像一位天使，把这份无价的礼物送给了那么多心碎的宠物主人。",
+          "words": [
+            {
+              "w": "priceless",
+              "pos": "adj.",
+              "zh": "无价的"
+            }
           ]
         },
         {
           "para": 6,
-          "en": "\"I won't be able to get to all of them and that's the hardest thing for me,\" Julia said. Even though she can't help all of the owners, she is an angel for giving this [[44|priceless]] gift to so many heartbroken pet parents. Above all, she uses her talent to [[45|spread]] love and comfort.",
-          "zh": "“我无法照顾到每一个家庭，这对我来说是最艰难的事，”朱莉娅说。尽管她无法帮到所有主人，但她就像一位天使，把这份无价的礼物送给了那么多心碎的宠物主人。最重要的是，她用自己的才华传递爱与慰藉。",
+          "en": "Above all, she uses her talent to [[45|spread]] love and comfort.",
+          "zh": "最重要的是，她用自己的才华传递爱与慰藉。",
           "words": [
-            { "w": "priceless", "pos": "adj.", "zh": "无价的" },
-            { "w": "above all", "pos": "phr.", "zh": "最重要的是" },
-            { "w": "comfort", "pos": "n.", "zh": "安慰；慰藉" }
+            {
+              "w": "above all",
+              "pos": "phr.",
+              "zh": "最重要的是"
+            },
+            {
+              "w": "comfort",
+              "pos": "n.",
+              "zh": "安慰；慰藉"
+            }
           ]
         }
       ]
@@ -1978,7 +3623,9 @@ window.JINAN_PAPERS.push({
           "id": "46",
           "stem": "I rushed out of the classroom with great ______ (excite) to reach the science lab on time for the final experiment (实验).",
           "answer": "excitement",
-          "accept": ["excitement"],
+          "accept": [
+            "excitement"
+          ],
           "score": 1.5,
           "knowledgePoint": "词性转换 · 动词变名词（excite → excitement）",
           "analysis": "介词 with 后接“形容词 great + 名词”作伴随状语，动词 excite 需转换为不可数名词 excitement（激动、兴奋），构成高频短语 with great excitement（满怀激动地）。答案：excitement。",
@@ -1996,7 +3643,9 @@ window.JINAN_PAPERS.push({
           "id": "47",
           "stem": "With butterflies in my stomach, I breathed ______ (deep), trying to calm down.",
           "answer": "deeply",
-          "accept": ["deeply"],
+          "accept": [
+            "deeply"
+          ],
           "score": 1.5,
           "knowledgePoint": "词性转换 · 形容词变副词修饰动词（deep → deeply）",
           "analysis": "空处修饰谓语动词 breathed（呼吸），表达“深吸一口气、深深地呼吸”，须将形容词 deep 变为副词 deeply。答案：deeply。",
@@ -2015,7 +3664,9 @@ window.JINAN_PAPERS.push({
           "id": "48",
           "stem": "However, as I got to ______ lab. I realized I had forgotten my lab coat.",
           "answer": "the",
-          "accept": ["the"],
+          "accept": [
+            "the"
+          ],
           "score": 1.5,
           "knowledgePoint": "定冠词 · 特指上文已提及的地点（the lab）",
           "analysis": "第一句已明确提到“reach the science lab”（赶往科学实验室），本句再次提及同一实验室，属于二次出现的特指名词，空处须填定冠词 the。答案：the。",
@@ -2033,7 +3684,9 @@ window.JINAN_PAPERS.push({
           "id": "49",
           "stem": "I tried ______ (turn) on my brain and find a solution, but the engine just wouldn't start.",
           "answer": "to turn",
-          "accept": ["to turn"],
+          "accept": [
+            "to turn"
+          ],
           "score": 1.5,
           "knowledgePoint": "非谓语动词 · try to do sth.（努力设法做某事）",
           "analysis": "句意为“我努力开动脑筋想找出解决办法，可大脑就像引擎怎么也发动不起来”。表示“设法、努力做某事”用 try to do sth.，且后方并列动词原形 and find 正对应省略第二个 to 的不定式并列结构，故填 to turn。答案：to turn。",
@@ -2051,7 +3704,9 @@ window.JINAN_PAPERS.push({
           "id": "50",
           "stem": "She always seemed to understand ______ (I) trouble.",
           "answer": "my",
-          "accept": ["my"],
+          "accept": [
+            "my"
+          ],
           "score": 1.5,
           "knowledgePoint": "代词变形 · 形容词性物主代词 my",
           "analysis": "空后为名词 trouble（困境、麻烦），须用人称代词 I 的形容词性物主代词 my 修饰名词，表示“我的困境”。答案：my。",
@@ -2069,7 +3724,9 @@ window.JINAN_PAPERS.push({
           "id": "51",
           "stem": "Her kindness ______ (remind) me over and over again that mistakes were part of learning.",
           "answer": "reminded",
-          "accept": ["reminded"],
+          "accept": [
+            "reminded"
+          ],
           "score": 1.5,
           "knowledgePoint": "一般过去时 · 叙事时态一致（remind → reminded）",
           "analysis": "前文叙述那天在实验室的经历全程使用一般过去时（saw / seemed / said），且后方 that 宾语从句中的谓语也为过去式 were，主句谓语动词须保持一般过去时，remind 的过去式为 reminded。答案：reminded。",
@@ -2087,7 +3744,9 @@ window.JINAN_PAPERS.push({
           "id": "52",
           "stem": "Her kindness reminded me over and over again that mistakes were part ______ learning.",
           "answer": "of",
-          "accept": ["of"],
+          "accept": [
+            "of"
+          ],
           "score": 1.5,
           "knowledgePoint": "固定介词搭配 · part of（……的一部分）",
           "analysis": "表达“错误是学习的一部分”，使用高频固定短语 part of，故填介词 of。答案：of。",
@@ -2104,7 +3763,9 @@ window.JINAN_PAPERS.push({
           "id": "53",
           "stem": "We all have moments when we feel as if everything is falling apart, but it's those challenges that make us ______ (strong) than before.",
           "answer": "stronger",
-          "accept": ["stronger"],
+          "accept": [
+            "stronger"
+          ],
           "score": 1.5,
           "knowledgePoint": "形容词比较级 · 标志词 than（strong → stronger）",
           "analysis": "结构为“make + 宾语 us + 形容词作宾补”，且空后出现明确的比较级标志词 than before（比以前），故将 strong 变为比较级 stronger。答案：stronger。",
@@ -2122,7 +3783,9 @@ window.JINAN_PAPERS.push({
           "id": "54",
           "stem": "And since then, I ______ (come) to realize that every setback (挫折) is indeed a stepping stone towards personal growth.",
           "answer": "have come",
-          "accept": ["have come"],
+          "accept": [
+            "have come"
+          ],
           "score": 1.5,
           "knowledgePoint": "现在完成时 · 时间标志词 since then（come → have come）",
           "analysis": "句首出现现在完成时的典型时间标志词 since then（从那时起至今），主语为第一人称 I，助动词用 have；动词 come 为 ABA 型不规则变化（come — came — come），过去分词仍为 come，故填 have come。答案：have come。",
@@ -2141,7 +3804,9 @@ window.JINAN_PAPERS.push({
           "id": "55",
           "stem": "I ______ (move) by what my teacher did that day.",
           "answer": "was moved",
-          "accept": ["was moved"],
+          "accept": [
+            "was moved"
+          ],
           "score": 1.5,
           "knowledgePoint": "一般过去时被动语态 · 主语 I + by 引出动作执行者",
           "analysis": "主语 I 与动词 move（打动、感动）之间为被动关系（后接介词 by 引出原因“被老师那天所做的事打动”），且时间状语为过去时间 that day，故须用一般过去时的被动语态 was moved。答案：was moved。",
@@ -2177,51 +3842,172 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "I rushed out of the classroom with great [[46|excitement]] to reach the science lab on time for the final experiment (实验). With butterflies in my stomach, I breathed [[47|deeply]], trying to calm down. However, as I got to [[48|the]] lab. I realized I had forgotten my lab coat. I looked at the clock nervously, knowing I was already late.",
-          "zh": "我满怀激动地冲出教室，想要准时赶到科学实验室参加最后一次实验。我心里七上八下，深深地吸了口气，努力让自己平静下来。然而，当我到达实验室时，我意识到自己忘带实验服了。我紧张地看着时钟，知道自己已经迟到了。",
+          "en": "I rushed out of the classroom with great [[46|excitement]] to reach the science lab on time for the final experiment (实验).",
+          "zh": "我满怀激动地冲出教室，想要准时赶到科学实验室参加最后一次实验。",
           "words": [
-            { "w": "rush out of", "pos": "phr.", "zh": "冲出" },
-            { "w": "excitement", "pos": "n.", "zh": "激动；兴奋" },
-            { "w": "calm down", "pos": "phr.", "zh": "冷静下来" }
+            {
+              "w": "rush out of",
+              "pos": "phr.",
+              "zh": "冲出"
+            },
+            {
+              "w": "excitement",
+              "pos": "n.",
+              "zh": "激动；兴奋"
+            }
           ]
+        },
+        {
+          "para": 1,
+          "en": "With butterflies in my stomach, I breathed [[47|deeply]], trying to calm down.",
+          "zh": "我心里七上八下，深深地吸了口气，努力让自己平静下来。",
+          "words": [
+            {
+              "w": "calm down",
+              "pos": "phr.",
+              "zh": "冷静下来"
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "However, as I got to [[48|the]] lab. I realized I had forgotten my lab coat.",
+          "zh": "然而，当我到达实验室时，我意识到自己忘带实验服了。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "I looked at the clock nervously, knowing I was already late.",
+          "zh": "我紧张地看着时钟，知道自己已经迟到了。",
+          "words": []
         },
         {
           "para": 2,
           "en": "I tried [[49|to turn]] on my brain and find a solution, but the engine just wouldn't start.",
           "zh": "我努力开动脑筋想找出解决办法，可大脑这台发动机就是转不起来。",
           "words": [
-            { "w": "solution", "pos": "n.", "zh": "解决办法" },
-            { "w": "engine", "pos": "n.", "zh": "发动机；引擎" }
+            {
+              "w": "solution",
+              "pos": "n.",
+              "zh": "解决办法"
+            },
+            {
+              "w": "engine",
+              "pos": "n.",
+              "zh": "发动机；引擎"
+            }
           ]
         },
         {
           "para": 3,
-          "en": "Suddenly, I saw my teacher smiling at me there. She always seemed to understand [[50|my]] trouble. \"It's okay, take mine,\" she said, handing me her lab coat. Her kindness [[51|reminded]] me over and over again that mistakes were part [[52|of]] learning.",
-          "zh": "突然，我看见老师正站在那里朝我微笑。她似乎总能理解我的困境。“没关系，拿我的穿吧，”她说着，把自己的实验服递给了我。她的善良一次又一次地提醒我，犯错本就是学习的一部分。",
+          "en": "Suddenly, I saw my teacher smiling at me there.",
+          "zh": "突然，我看见老师正站在那里朝我微笑。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "She always seemed to understand [[50|my]] trouble.",
+          "zh": "她似乎总能理解我的困境。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "\"It's okay, take mine,\" she said, handing me her lab coat.",
+          "zh": "“没关系，拿我的穿吧，”她说着，把自己的实验服递给了我。",
           "words": [
-            { "w": "hand", "pos": "v.", "zh": "递给" },
-            { "w": "remind", "pos": "v.", "zh": "提醒；使想起" },
-            { "w": "over and over again", "pos": "phr.", "zh": "一次又一次地" }
+            {
+              "w": "hand",
+              "pos": "v.",
+              "zh": "递给"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Her kindness [[51|reminded]] me over and over again that mistakes were part [[52|of]] learning.",
+          "zh": "她的善良一次又一次地提醒我，犯错本就是学习的一部分。",
+          "words": [
+            {
+              "w": "remind",
+              "pos": "v.",
+              "zh": "提醒；使想起"
+            },
+            {
+              "w": "over and over again",
+              "pos": "phr.",
+              "zh": "一次又一次地"
+            }
           ]
         },
         {
           "para": 4,
-          "en": "Looking back on that day, the most important advice that I take is not to let fear hold you back. We all have moments when we feel as if everything is falling apart, but it's those challenges that make us [[53|stronger]] than before. And since then, I [[54|have come]] to realize that every setback (挫折) is indeed a stepping stone towards personal growth.",
-          "zh": "回望那一天，我汲取的最重要的一条忠告就是不要让恐惧阻碍自己前行。我们每个人都会有感觉一切仿佛崩塌的时刻，但正是那些挑战让我们比从前更加坚强。从那时起，我逐渐意识到，每一次挫折确实都是通往个人成长的垫脚石。",
+          "en": "Looking back on that day, the most important advice that I take is not to let fear hold you back.",
+          "zh": "回望那一天，我汲取的最重要的一条忠告就是不要让恐惧阻碍自己前行。",
           "words": [
-            { "w": "look back on", "pos": "phr.", "zh": "回顾；回望" },
-            { "w": "hold ... back", "pos": "phr.", "zh": "阻挡；阻碍" },
-            { "w": "fall apart", "pos": "phr.", "zh": "崩塌；瓦解" },
-            { "w": "stepping stone", "pos": "phr.", "zh": "垫脚石" }
+            {
+              "w": "look back on",
+              "pos": "phr.",
+              "zh": "回顾；回望"
+            },
+            {
+              "w": "hold ... back",
+              "pos": "phr.",
+              "zh": "阻挡；阻碍"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "We all have moments when we feel as if everything is falling apart, but it's those challenges that make us [[53|stronger]] than before.",
+          "zh": "我们每个人都会有感觉一切仿佛崩塌的时刻，但正是那些挑战让我们比从前更加坚强。",
+          "words": [
+            {
+              "w": "fall apart",
+              "pos": "phr.",
+              "zh": "崩塌；瓦解"
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "And since then, I [[54|have come]] to realize that every setback (挫折) is indeed a stepping stone towards personal growth.",
+          "zh": "从那时起，我逐渐意识到，每一次挫折确实都是通往个人成长的垫脚石。",
+          "words": [
+            {
+              "w": "stepping stone",
+              "pos": "phr.",
+              "zh": "垫脚石"
+            }
           ]
         },
         {
           "para": 5,
-          "en": "I [[55|was moved]] by what my teacher did that day. Thanks for that smile and the comfort. She is really a rainbow in others' clouds.",
-          "zh": "我被老师那天所做的事深深打动了。感谢那个微笑和那份慰藉。她真是别人阴云中的一道彩虹。",
+          "en": "I [[55|was moved]] by what my teacher did that day.",
+          "zh": "我被老师那天所做的事深深打动了。",
           "words": [
-            { "w": "move", "pos": "v.", "zh": "打动；感动" },
-            { "w": "rainbow", "pos": "n.", "zh": "彩虹" }
+            {
+              "w": "move",
+              "pos": "v.",
+              "zh": "打动；感动"
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Thanks for that smile and the comfort.",
+          "zh": "感谢那个微笑和那份慰藉。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "She is really a rainbow in others' clouds.",
+          "zh": "她真是别人阴云中的一道彩虹。",
+          "words": [
+            {
+              "w": "rainbow",
+              "pos": "n.",
+              "zh": "彩虹"
+            }
           ]
         }
       ]
@@ -2265,20 +4051,50 @@ window.JINAN_PAPERS.push({
             "see": "图里是一本《牛津高阶英汉双解词典》。",
             "ask": "A 问 Mary（玛丽）遇到不认识的单词时应该做什么，用了 should（应该），所以 B 也用 She should 回答。\n图里是英汉词典，查词典里的生词用固定短语 look up（查阅）和介词 in（在……里面）。",
             "parts": [
-              ["She should", "她应该", "She 指问题里的 Mary；should 是情态动词“应该”，后面接动词原形。"],
-              ["look them up", "查这些词", "look up 是固定搭配“查阅”。them 指问题里复数的 unknown words（不认识的词），代词必须放在 look 和 up 中间。"],
-              ["in an English-Chinese dictionary", "在英汉词典里", "在词典里查词用介词 in；English 开头读元音，所以前面用 an。"]
+              [
+                "She should",
+                "她应该",
+                "She 指问题里的 Mary；should 是情态动词“应该”，后面接动词原形。"
+              ],
+              [
+                "look them up",
+                "查这些词",
+                "look up 是固定搭配“查阅”。them 指问题里复数的 unknown words（不认识的词），代词必须放在 look 和 up 中间。"
+              ],
+              [
+                "in an English-Chinese dictionary",
+                "在英汉词典里",
+                "在词典里查词用介词 in；English 开头读元音，所以前面用 an。"
+              ]
             ],
             "also": [
-              ["She should look them up in a dictionary.", "不细说英汉词典，直接说“在词典里”也通顺"],
-              ["Mary should look them up in an English-Chinese dictionary.", "直接用人名 Mary 作主语"]
+              [
+                "She should look them up in a dictionary.",
+                "不细说英汉词典，直接说“在词典里”也通顺"
+              ],
+              [
+                "Mary should look them up in an English-Chinese dictionary.",
+                "直接用人名 Mary 作主语"
+              ]
             ],
             "e": "不要写成 look up them，代词 them 必须放在 look 和 up 中间。也不要把 in 写成 on，在词典里查词固定用 in a dictionary。",
             "k": "给建议查词典：主语 + should look them up in a / an ... dictionary.",
             "w": [
-              ["look up", "phr.", "查阅"],
-              ["dictionary", "n.", "词典"],
-              ["unknown", "adj.", "不认识的；未知的"]
+              [
+                "look up",
+                "phr.",
+                "查阅"
+              ],
+              [
+                "dictionary",
+                "n.",
+                "词典"
+              ],
+              [
+                "unknown",
+                "adj.",
+                "不认识的；未知的"
+              ]
             ]
           }
         },
@@ -2312,18 +4128,41 @@ window.JINAN_PAPERS.push({
             "see": "图里一男一女正在微笑握手。",
             "ask": "A 问 people in China（中国人）第一次见面时应该做什么，用了 are supposed to（应该），所以 B 用 They（他们）开头，接着用 are supposed to 回答。\n说的是平时的见面礼仪，用一般现在时。",
             "parts": [
-              ["They", "他们", "指 A 问句里的 people in China（中国人），是复数。"],
-              ["are supposed to", "应该", "be supposed to + 动词原形，意思是“应该做某事”。主语 They 是复数，所以用 are。"],
-              ["shake hands", "握手", "固定搭配“握手”，to 后面用动词原形 shake；两只手相握，hand 用复数 hands。"]
+              [
+                "They",
+                "他们",
+                "指 A 问句里的 people in China（中国人），是复数。"
+              ],
+              [
+                "are supposed to",
+                "应该",
+                "be supposed to + 动词原形，意思是“应该做某事”。主语 They 是复数，所以用 are。"
+              ],
+              [
+                "shake hands",
+                "握手",
+                "固定搭配“握手”，to 后面用动词原形 shake；两只手相握，hand 用复数 hands。"
+              ]
             ],
             "also": [
-              ["People in China are supposed to shake hands.", "直接用 People in China 作主语，不换成 They"]
+              [
+                "People in China are supposed to shake hands.",
+                "直接用 People in China 作主语，不换成 They"
+              ]
             ],
             "e": "不要把 supposed 少写一个 d 写成 are suppose to。也不要把 shake hands 写成 shake hand，握手一定要用复数 hands。",
             "k": "说礼仪习惯：They are supposed to + 动词原形.",
             "w": [
-              ["be supposed to", "phr.", "应该；被期望"],
-              ["shake hands", "phr.", "握手"]
+              [
+                "be supposed to",
+                "phr.",
+                "应该；被期望"
+              ],
+              [
+                "shake hands",
+                "phr.",
+                "握手"
+              ]
             ]
           }
         },
@@ -2360,19 +4199,45 @@ window.JINAN_PAPERS.push({
             "see": "图里是一辆红色的自行车。",
             "ask": "B 先回答 Yes（是的），说明 A 问的是“是不是……”的一般疑问句。\nB 又说 it's mine（它是我的），说明物品只有一辆，且 A 在问这辆自行车是不是 B 的，用一般现在时。",
             "parts": [
-              ["Is this", "这是……吗", "问单数物品是不是某人的，用一般疑问句 Is this ...?，把 is 放到 this 前面。"],
-              ["your", "你的", "修饰后面的名词 bike，所以用形容词性物主代词 your（你的）。"],
-              ["bike", "自行车", "图里只有一辆自行车，用单数 bike（也可以写 bicycle）。"]
+              [
+                "Is this",
+                "这是……吗",
+                "问单数物品是不是某人的，用一般疑问句 Is this ...?，把 is 放到 this 前面。"
+              ],
+              [
+                "your",
+                "你的",
+                "修饰后面的名词 bike，所以用形容词性物主代词 your（你的）。"
+              ],
+              [
+                "bike",
+                "自行车",
+                "图里只有一辆自行车，用单数 bike（也可以写 bicycle）。"
+              ]
             ],
             "also": [
-              ["Is this bike yours?", "把 bike 放在前面，句末用名词性物主代词 yours"],
-              ["Is this your bicycle?", "用完整词 bicycle 代替 bike"]
+              [
+                "Is this bike yours?",
+                "把 bike 放在前面，句末用名词性物主代词 yours"
+              ],
+              [
+                "Is this your bicycle?",
+                "用完整词 bicycle 代替 bike"
+              ]
             ],
             "e": "不要写成 Whose bike is this?，因为 B 用 Yes 回答，问句必须是一般疑问句。也不要把 your 错写成 yours bike，后面有名词 bike 时只能用 your。",
             "k": "确认物品归属：Is this your + 单数名词?",
             "w": [
-              ["bike", "n.", "自行车"],
-              ["yours", "pron.", "你的（东西）"]
+              [
+                "bike",
+                "n.",
+                "自行车"
+              ],
+              [
+                "yours",
+                "pron.",
+                "你的（东西）"
+              ]
             ]
           }
         },
@@ -2405,19 +4270,45 @@ window.JINAN_PAPERS.push({
             "see": "图里一个女孩在水池边洗碗，旁边写着名字 Sarah。",
             "ask": "B 回答 She was washing the dishes（她正在洗碗），说的是过去某个时候正在做的动作，所以 A 要用过去进行时问“正在做什么”。\nB 用了 She（她），所以 A 问句里要写出图里的人名 Sarah。",
             "parts": [
-              ["What", "什么", "问正在做什么事，用 What 放在最前面。"],
-              ["was Sarah doing", "萨拉正在做", "过去进行时的问句是 was / were + 主语 + 动词 -ing。Sarah 是一个人，用 was，放在 Sarah 前面，do 变成 doing。"],
-              ["just now", "刚才", "交代过去的时间，也可以不加，或者换成 at that time（那时）。"]
+              [
+                "What",
+                "什么",
+                "问正在做什么事，用 What 放在最前面。"
+              ],
+              [
+                "was Sarah doing",
+                "萨拉正在做",
+                "过去进行时的问句是 was / were + 主语 + 动词 -ing。Sarah 是一个人，用 was，放在 Sarah 前面，do 变成 doing。"
+              ],
+              [
+                "just now",
+                "刚才",
+                "交代过去的时间，也可以不加，或者换成 at that time（那时）。"
+              ]
             ],
             "also": [
-              ["What was Sarah doing?", "图里没有写具体时间，直接问“萨拉当时正在做什么”也很完整"],
-              ["What was Sarah doing at that time?", "用 at that time（那时）点明过去的时间点"]
+              [
+                "What was Sarah doing?",
+                "图里没有写具体时间，直接问“萨拉当时正在做什么”也很完整"
+              ],
+              [
+                "What was Sarah doing at that time?",
+                "用 at that time（那时）点明过去的时间点"
+              ]
             ],
             "e": "不要把 was 写成 is 或 did：B 用了 was washing，说明是过去进行时，问句也要用 was ... doing。另外别漏掉图里给的人名 Sarah。",
             "k": "问某人过去正在做什么：What + was / were + 主语 + doing?",
             "w": [
-              ["wash the dishes", "phr.", "洗碗"],
-              ["just now", "phr.", "刚才"]
+              [
+                "wash the dishes",
+                "phr.",
+                "洗碗"
+              ],
+              [
+                "just now",
+                "phr.",
+                "刚才"
+              ]
             ]
           }
         },
@@ -2455,18 +4346,40 @@ window.JINAN_PAPERS.push({
             "see": "图里是著名纪录片《大国崛起》（CHINA RISE）的片名。",
             "ask": "B 回答 I think they are educational（我觉得它们很有教育意义），是在发表看法，所以 A 问的是“你觉得……怎么样”。\nB 用了复数的 they（它们）和 them（它们），说明问句里的“纪录片”要用复数，且说的是平时的看法，用一般现在时。",
             "parts": [
-              ["What do you think of", "你觉得……怎么样", "询问别人对某事物的看法，用固定句型 What do you think of ...?，其中 What 搭配 think of。"],
-              ["documentaries", "纪录片", "documentary 是“纪录片”，以辅音字母加 y 结尾，因为 B 用了 they，所以变 y 为 i 加 es 写成复数 documentaries。"]
+              [
+                "What do you think of",
+                "你觉得……怎么样",
+                "询问别人对某事物的看法，用固定句型 What do you think of ...?，其中 What 搭配 think of。"
+              ],
+              [
+                "documentaries",
+                "纪录片",
+                "documentary 是“纪录片”，以辅音字母加 y 结尾，因为 B 用了 they，所以变 y 为 i 加 es 写成复数 documentaries。"
+              ]
             ],
             "also": [
-              ["What do you think of the documentaries?", "在 documentaries 前加 the，特指这类纪录片"],
-              ["How do you like documentaries?", "换用同样表示“觉得……怎么样”的句型 How do you like ...?"]
+              [
+                "What do you think of the documentaries?",
+                "在 documentaries 前加 the，特指这类纪录片"
+              ],
+              [
+                "How do you like documentaries?",
+                "换用同样表示“觉得……怎么样”的句型 How do you like ...?"
+              ]
             ],
             "e": "不要把两个句型混成 How do you think of documentaries?，What 配 think of，How 配 like。另外不要漏变复数，B 用了 they 和 them，不能写成单数 documentary。",
             "k": "问对某类事物的看法：What do you think of + 复数名词? / How do you like + 复数名词?",
             "w": [
-              ["documentary", "n.", "纪录片（复数 documentaries）"],
-              ["educational", "adj.", "有教育意义的"]
+              [
+                "documentary",
+                "n.",
+                "纪录片（复数 documentaries）"
+              ],
+              [
+                "educational",
+                "adj.",
+                "有教育意义的"
+              ]
             ]
           }
         }
@@ -2526,7 +4439,10 @@ window.JINAN_PAPERS.push({
           "person": "全程以第一人称复数 we / our / us / Let's 为主，体现“伙伴共同体”并肩参与的团队归属感",
           "tense": "说明即将开展的寒假计划用一般将来时（will organize）或 plans to hold / have chosen；说明活动具体做法与意义用 can + 动词原形与一般现在时（help, feel）",
           "wordLimit": "词数 100 左右（推荐 95–115 词），已给出的开头 Hello, everyone. 不计入总词数；本范文正文 108 词，落在一档高分黄金区间",
-          "limit": [90, 115],
+          "limit": [
+            90,
+            115
+          ],
           "given": [
             "Hello, everyone."
           ],
@@ -2658,14 +4574,62 @@ window.JINAN_PAPERS.push({
           }
         ],
         "keyVocab": [
-          { "w": "plan to hold", "pos": "phr.", "zh": "计划举办", "inEssay": "plans to hold two meaningful activities", "inEssayZh": "计划举办两项有意义的活动" },
-          { "w": "organize", "pos": "v.", "zh": "组织；筹备", "inEssay": "we will organize the New Year Dumpling & Couplet Festival for Blessings", "inEssayZh": "我们将组织新春包饺写联送福会" },
-          { "w": "experience the joy of", "pos": "phr.", "zh": "体验……的乐趣", "inEssay": "experience the joy of Chinese traditions", "inEssayZh": "体验中华传统的乐趣" },
-          { "w": "elderly neighbors", "pos": "phr.", "zh": "年迈的邻居", "inEssay": "visit elderly neighbors", "inEssayZh": "探望年迈的邻居" },
-          { "w": "feel cared for", "pos": "phr.", "zh": "感受到被关爱", "inEssay": "so that they feel cared for", "inEssayZh": "好让他们感受到关爱" },
-          { "w": "beyond textbooks", "pos": "phr.", "zh": "在课本之外", "inEssay": "learn beyond textbooks", "inEssayZh": "在课本之外学习" },
-          { "w": "sign up actively", "pos": "phr.", "zh": "积极报名", "inEssay": "Let's sign up actively", "inEssayZh": "让我们积极报名参加" },
-          { "w": "unforgettable", "pos": "adj.", "zh": "难忘的", "inEssay": "make this winter holiday unforgettable", "inEssayZh": "让这个寒假难以忘怀" }
+          {
+            "w": "plan to hold",
+            "pos": "phr.",
+            "zh": "计划举办",
+            "inEssay": "plans to hold two meaningful activities",
+            "inEssayZh": "计划举办两项有意义的活动"
+          },
+          {
+            "w": "organize",
+            "pos": "v.",
+            "zh": "组织；筹备",
+            "inEssay": "we will organize the New Year Dumpling & Couplet Festival for Blessings",
+            "inEssayZh": "我们将组织新春包饺写联送福会"
+          },
+          {
+            "w": "experience the joy of",
+            "pos": "phr.",
+            "zh": "体验……的乐趣",
+            "inEssay": "experience the joy of Chinese traditions",
+            "inEssayZh": "体验中华传统的乐趣"
+          },
+          {
+            "w": "elderly neighbors",
+            "pos": "phr.",
+            "zh": "年迈的邻居",
+            "inEssay": "visit elderly neighbors",
+            "inEssayZh": "探望年迈的邻居"
+          },
+          {
+            "w": "feel cared for",
+            "pos": "phr.",
+            "zh": "感受到被关爱",
+            "inEssay": "so that they feel cared for",
+            "inEssayZh": "好让他们感受到关爱"
+          },
+          {
+            "w": "beyond textbooks",
+            "pos": "phr.",
+            "zh": "在课本之外",
+            "inEssay": "learn beyond textbooks",
+            "inEssayZh": "在课本之外学习"
+          },
+          {
+            "w": "sign up actively",
+            "pos": "phr.",
+            "zh": "积极报名",
+            "inEssay": "Let's sign up actively",
+            "inEssayZh": "让我们积极报名参加"
+          },
+          {
+            "w": "unforgettable",
+            "pos": "adj.",
+            "zh": "难忘的",
+            "inEssay": "make this winter holiday unforgettable",
+            "inEssayZh": "让这个寒假难以忘怀"
+          }
         ],
         "keySentences": [
           {
@@ -2707,7 +4671,11 @@ window.JINAN_PAPERS.push({
           "en": "With the winter holiday coming soon, our \"Partner+\" Student Growth Community plans to hold two meaningful activities.",
           "zh": "随着寒假即将来临，我们的“伙伴+”学生成长共同体计划举办两项有意义的活动。",
           "words": [
-            { "w": "meaningful", "pos": "adj.", "zh": "有意义的" }
+            {
+              "w": "meaningful",
+              "pos": "adj.",
+              "zh": "有意义的"
+            }
           ]
         },
         {
@@ -2715,7 +4683,11 @@ window.JINAN_PAPERS.push({
           "en": "First, we will organize the New Year Dumpling & Couplet Festival for Blessings.",
           "zh": "首先，我们将组织“新春包饺写联送福会”。",
           "words": [
-            { "w": "organize", "pos": "v.", "zh": "组织；筹备" }
+            {
+              "w": "organize",
+              "pos": "v.",
+              "zh": "组织；筹备"
+            }
           ]
         },
         {
@@ -2723,8 +4695,16 @@ window.JINAN_PAPERS.push({
           "en": "By making dumplings and writing Spring Festival couplets together, we can experience the joy of Chinese traditions and share warm wishes with our families.",
           "zh": "通过一起包饺子和写春联，我们可以体验中华传统的乐趣，并与家人分享温暖的祝福。",
           "words": [
-            { "w": "couplet", "pos": "n.", "zh": "对联；春联" },
-            { "w": "tradition", "pos": "n.", "zh": "传统" }
+            {
+              "w": "couplet",
+              "pos": "n.",
+              "zh": "对联；春联"
+            },
+            {
+              "w": "tradition",
+              "pos": "n.",
+              "zh": "传统"
+            }
           ]
         },
         {
@@ -2732,7 +4712,11 @@ window.JINAN_PAPERS.push({
           "en": "Second, we have chosen the Warm Winter Community Volunteer Initiative.",
           "zh": "其次，我们选择了“暖冬社区志愿行动”。",
           "words": [
-            { "w": "initiative", "pos": "n.", "zh": "倡议；行动计划" }
+            {
+              "w": "initiative",
+              "pos": "n.",
+              "zh": "倡议；行动计划"
+            }
           ]
         },
         {
@@ -2740,8 +4724,16 @@ window.JINAN_PAPERS.push({
           "en": "We can visit elderly neighbors, help them carry groceries, and chat with them so that they feel cared for during the cold winter.",
           "zh": "我们可以探望年迈的邻居，帮他们拎日用杂货，并和他们聊天，好让他们在寒冬里感受到关爱。",
           "words": [
-            { "w": "grocery", "pos": "n.", "zh": "日用杂货；食品杂货" },
-            { "w": "care for", "pos": "phr.", "zh": "关心；照料" }
+            {
+              "w": "grocery",
+              "pos": "n.",
+              "zh": "日用杂货；食品杂货"
+            },
+            {
+              "w": "care for",
+              "pos": "phr.",
+              "zh": "关心；照料"
+            }
           ]
         },
         {
@@ -2749,8 +4741,16 @@ window.JINAN_PAPERS.push({
           "en": "Both activities help us learn beyond textbooks and grow closer as partners.",
           "zh": "这两项活动都能帮助我们在课本之外学习成长，让伙伴之间的关系更加亲密。",
           "words": [
-            { "w": "beyond", "pos": "prep.", "zh": "超出……范围；在……之外" },
-            { "w": "partner", "pos": "n.", "zh": "伙伴；搭档" }
+            {
+              "w": "beyond",
+              "pos": "prep.",
+              "zh": "超出……范围；在……之外"
+            },
+            {
+              "w": "partner",
+              "pos": "n.",
+              "zh": "伙伴；搭档"
+            }
           ]
         },
         {
@@ -2758,8 +4758,16 @@ window.JINAN_PAPERS.push({
           "en": "Let's sign up actively and make this winter holiday unforgettable!",
           "zh": "让我们积极报名参加，让这个寒假难以忘怀！",
           "words": [
-            { "w": "sign up", "pos": "phr.", "zh": "报名参加" },
-            { "w": "unforgettable", "pos": "adj.", "zh": "难忘的" }
+            {
+              "w": "sign up",
+              "pos": "phr.",
+              "zh": "报名参加"
+            },
+            {
+              "w": "unforgettable",
+              "pos": "adj.",
+              "zh": "难忘的"
+            }
           ]
         }
       ],

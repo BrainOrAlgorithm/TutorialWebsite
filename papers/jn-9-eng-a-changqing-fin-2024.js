@@ -1527,8 +1527,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Li Hong really [[21|wanted]] to be Alice and I was sure she could get the role. However, it [[22|turned out]] that I was picked to be Alice and Li Hong only got the part of the March Hare. \"Do you want to practice together with me?\" I asked. \"Sorry, I'm busy this week,\" said Li Hong, [[23|without]] looking at me.",
-          "zh": "李红非常想扮演爱丽丝，我也确信她能拿到这个角色。然而，结果却是我被选中扮演爱丽丝，而李红只拿到了三月兔的角色。“你想和我一起排练吗？”我问道。“抱歉，我这周很忙。”李红说着，连看都没看我一眼。",
+          "en": "Li Hong really [[21|wanted]] to be Alice and I was sure she could get the role.",
+          "zh": "李红非常想扮演爱丽丝，我也确信她能拿到这个角色。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "However, it [[22|turned out]] that I was picked to be Alice and Li Hong only got the part of the March Hare.",
+          "zh": "然而，结果却是我被选中扮演爱丽丝，而李红只拿到了三月兔的角色。",
           "words": [
             {
               "w": "turn out",
@@ -1543,15 +1549,46 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "\"Do you want to practice together with me?\" I asked.",
+          "zh": "“你想和我一起排练吗？”我问道。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "\"Sorry, I'm busy this week,\" said Li Hong, [[23|without]] looking at me.",
+          "zh": "“抱歉，我这周很忙。”李红说着，连看都没看我一眼。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "That night at dinner, my parents noticed I was not very [[24|excited]] about getting the lead role. They wondered what happened. \"Well, Li Hong was not picked to be Alice, but I was. She was unhappy. Maybe she will throw away our [[25|friendship]].\"",
-          "zh": "那天晚上吃晚饭时，父母注意到我对拿到主角并没有表现得很兴奋，便好奇发生了什么。“嗯，李红没被选上扮演爱丽丝，我却选上了。她很不开心。也许她会放弃我们的友谊吧。”",
+          "en": "That night at dinner, my parents noticed I was not very [[24|excited]] about getting the lead role. They wondered what happened.",
+          "zh": "那天晚上吃晚饭时，父母注意到我对拿到主角并没有表现得很兴奋，便好奇发生了什么。",
           "words": [
             {
               "w": "lead role",
               "pos": "phr.",
               "zh": "主角"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "\"Well, Li Hong was not picked to be Alice, but I was.",
+          "zh": "“嗯，李红没被选上扮演爱丽丝，我却选上了。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "She was unhappy.",
+          "zh": "她很不开心。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Maybe she will throw away our [[25|friendship]].\"",
+          "zh": "也许她会放弃我们的友谊吧。”",
+          "words": [
             {
               "w": "throw away",
               "pos": "phr.",
@@ -1561,8 +1598,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "My father said, \"Don't worry about it. I think this is a [[26|chance]] for you to be an extra-good friend.\"",
-          "zh": "爸爸说：“别担心。我觉得这是你做一个格外贴心的好朋友的机会。”",
+          "en": "My father said, \"Don't worry about it.",
+          "zh": "爸爸说：“别担心。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "I think this is a [[26|chance]] for you to be an extra-good friend.\"",
+          "zh": "我觉得这是你做一个格外贴心的好朋友的机会。”",
           "words": [
             {
               "w": "chance",
@@ -1578,14 +1621,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"Dad's right,\" said my mother. \"Sometimes [[27|when]] our friends do well, we may have feelings of envy (嫉妒). Try giving [[28|her]] a little time, space and understanding, and she will change her mind soon.\"",
-          "zh": "“爸爸说得对，”妈妈接着说，“有时候，当我们的朋友表现得很出色时，我们可能会产生嫉妒的情绪。试着给她一点时间、空间和理解，她很快就会改变想法的。”",
+          "en": "\"Dad's right,\" said my mother. \"Sometimes [[27|when]] our friends do well, we may have feelings of envy (嫉妒).",
+          "zh": "“爸爸说得对，”妈妈接着说，“有时候，当我们的朋友表现得很出色时，我们可能会产生嫉妒的情绪。",
           "words": [
             {
               "w": "envy",
               "pos": "n.",
               "zh": "嫉妒"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Try giving [[28|her]] a little time, space and understanding, and she will change her mind soon.\"",
+          "zh": "试着给她一点时间、空间和理解，她很快就会改变想法的。”",
+          "words": [
             {
               "w": "change one's mind",
               "pos": "phr.",
@@ -1595,14 +1645,39 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Over the next week, I tried my best to give Li Hong some [[29|space]]. Then one day, on the way to our practice, I [[30|met]] her: \"I just want to say, you're such a great actor when acting as the March Hare.\" I smiled. She seemed happy and [[31|explained]] how she understood the role. She [[32|even]] said sorry to me for acting that way at first. Later, we became [[33|closer]] to each other.",
-          "zh": "在接下来的一周里，我尽力给李红留出一些空间。后来有一天，在去排练的路上，我遇见了她：“我只想说，你演三月兔的时候真是一位很棒的演员。”我笑着说道。她看起来很开心，还向我讲解了她对这个角色的理解。她甚至为自己一开始的态度向我道了歉。后来，我们的关系比以前更亲密了。",
+          "en": "Over the next week, I tried my best to give Li Hong some [[29|space]].",
+          "zh": "在接下来的一周里，我尽力给李红留出一些空间。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Then one day, on the way to our practice, I [[30|met]] her: \"I just want to say, you're such a great actor when acting as the March Hare.\" I smiled.",
+          "zh": "后来有一天，在去排练的路上，我遇见了她：“我只想说，你演三月兔的时候真是一位很棒的演员。”我笑着说道。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "She seemed happy and [[31|explained]] how she understood the role.",
+          "zh": "她看起来很开心，还向我讲解了她对这个角色的理解。",
           "words": [
             {
               "w": "explain",
               "pos": "v.",
               "zh": "解释；说明"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "She [[32|even]] said sorry to me for acting that way at first.",
+          "zh": "她甚至为自己一开始的态度向我道了歉。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "Later, we became [[33|closer]] to each other.",
+          "zh": "后来，我们的关系比以前更亲密了。",
+          "words": [
             {
               "w": "close to",
               "pos": "phr.",
@@ -1612,8 +1687,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "I've learned that people often have a [[34|difficult]] time dealing with envy and disappointment. If you have similar [[35|experiences]], you could try taking my parents' advice. Give your friend a little time, space and understanding.",
-          "zh": "我明白了，人们往往很难处理好嫉妒和失落的情绪。如果你也有类似的经历，不妨试着采纳我父母的建议：给朋友一点时间、空间和理解。",
+          "en": "I've learned that people often have a [[34|difficult]] time dealing with envy and disappointment.",
+          "zh": "我明白了，人们往往很难处理好嫉妒和失落的情绪。",
           "words": [
             {
               "w": "deal with",
@@ -1626,6 +1701,12 @@ window.JINAN_PAPERS.push({
               "zh": "失望；失落"
             }
           ]
+        },
+        {
+          "para": 7,
+          "en": "If you have similar [[35|experiences]], you could try taking my parents' advice. Give your friend a little time, space and understanding.",
+          "zh": "如果你也有类似的经历，不妨试着采纳我父母的建议：给朋友一点时间、空间和理解。",
+          "words": []
         }
       ]
     },
@@ -2126,8 +2207,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "The School Play\nCalling all students for auditions (试演)\nCritters on Ice! is about animals and ice skates.\nThe writer and director is our drama teacher, Ms. Ann Brown.",
-          "zh": "校园戏剧\n面向全体学生招募试演人员\n《冰上的小动物！》是一部关于动物和滑冰鞋的戏剧。\n编剧兼导演是我们的戏剧老师安·布朗女士。",
+          "en": "The School Play · Calling all students for auditions (试演) · Critters on Ice! is about animals and ice skates. The writer and director is our drama teacher, Ms. Ann Brown.",
+          "zh": "校园戏剧 · 面向全体学生招募试演人员 · 《冰上的小动物！》是一部关于动物和滑冰鞋的戏剧。编剧兼导演是我们的戏剧老师安·布朗女士。",
           "words": [
             {
               "w": "audition",
@@ -2143,8 +2224,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Actors are needed for the following roles.\n- Flora the fast snail\n- Richard, the slow rabbit\n- Tim, the smart ox\n- James, the serious goose",
-          "zh": "以下角色需要招募演员：\n- 弗洛拉：跑得很快的蜗牛\n- 理查德：动作缓慢的兔子\n- 蒂姆：聪明的公牛\n- 詹姆斯：严肃的大鹅",
+          "en": "Actors are needed for the following roles. - Flora the fast snail · Richard, the slow rabbit · Tim, the smart ox · James, the serious goose",
+          "zh": "以下角色需要招募演员：- 弗洛拉：跑得很快的蜗牛 · - 理查德：动作缓慢的兔子 · - 蒂姆：聪明的公牛 · - 詹姆斯：严肃的大鹅",
           "words": [
             {
               "w": "role",
@@ -2165,8 +2246,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Not an actor? We also need:\n- Set Design: Someone to draw fun winter backgrounds. He or she also must find things such as umbrellas, gloves and ice skates to use in the play.\n- Light: Someone to make the actors \"shine\" on the stage. Green and blue lights follow each animal.\n- Sound: Someone to make sure every word is heard.",
-          "zh": "不想当演员？我们还需要：\n- 布景设计：负责绘制有趣的冬季背景，并寻找雨伞、手套、滑冰鞋等演出道具。\n- 灯光：负责让演员在舞台上“闪耀”，用绿色和蓝色灯光追随每只动物。\n- 音效：负责确保每一句台词都能被观众听清。",
+          "en": "Not an actor?",
+          "zh": "不想当演员？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "We also need: - Set Design: Someone to draw fun winter backgrounds. He or she also must find things such as umbrellas, gloves and ice skates to use in the play.",
+          "zh": "我们还需要：- 布景设计：负责绘制有趣的冬季背景，并寻找雨伞、手套、滑冰鞋等演出道具。",
           "words": [
             {
               "w": "set design",
@@ -2177,7 +2264,14 @@ window.JINAN_PAPERS.push({
               "w": "background",
               "pos": "n.",
               "zh": "背景"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Light: Someone to make the actors \"shine\" on the stage. Green and blue lights follow each animal.",
+          "zh": "灯光：负责让演员在舞台上“闪耀”，用绿色和蓝色灯光追随每只动物。",
+          "words": [
             {
               "w": "stage",
               "pos": "n.",
@@ -2186,15 +2280,28 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "Sound: Someone to make sure every word is heard.",
+          "zh": "音效：负责确保每一句台词都能被观众听清。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "Auditions are on Friday, February 27, at 3:30, in the gym. Hot cocoa will be served.",
-          "zh": "试演时间与地点：2月27日（星期五）下午3:30，体育馆。现场提供热可可。",
+          "en": "Auditions are on Friday, February 27, at 3:30, in the gym.",
+          "zh": "试演时间与地点：2月27日（星期五）下午3:30，体育馆。",
           "words": [
             {
               "w": "gym",
               "pos": "n.",
               "zh": "体育馆"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Hot cocoa will be served.",
+          "zh": "现场提供热可可。",
+          "words": [
             {
               "w": "hot cocoa",
               "pos": "phr.",
@@ -2457,14 +2564,63 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Many people today like exercise. Some like to run, and some like to walk. Others dance or play ball games. They do different kinds of exercise. Why do people like exercising? It's good for their health. And exercise helps make them tired, so they sleep better at night. You may like to run. If you do, take care of your feet. Make sure you have the right shoes. Some people like to run on roads, but they must watch out for cars.",
-          "zh": "如今许多人都喜欢锻炼。有些人喜欢跑步，有些人喜欢散步，还有些人跳舞或打球。他们进行各种不同形式的运动。为什么人们喜欢锻炼呢？因为锻炼有益健康。而且运动能让人感到疲倦，从而晚上睡得更香。你可能喜欢跑步。如果喜欢，要注意保护双脚，确保穿上合适的鞋子。有些人喜欢在马路上跑步，但他们必须当心来往车辆。",
+          "en": "Many people today like exercise.",
+          "zh": "如今许多人都喜欢锻炼。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Some like to run, and some like to walk. Others dance or play ball games.",
+          "zh": "有些人喜欢跑步，有些人喜欢散步，还有些人跳舞或打球。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "They do different kinds of exercise.",
+          "zh": "他们进行各种不同形式的运动。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Why do people like exercising?",
+          "zh": "为什么人们喜欢锻炼呢？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "It's good for their health.",
+          "zh": "因为锻炼有益健康。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "And exercise helps make them tired, so they sleep better at night.",
+          "zh": "而且运动能让人感到疲倦，从而晚上睡得更香。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "You may like to run.",
+          "zh": "你可能喜欢跑步。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "If you do, take care of your feet. Make sure you have the right shoes.",
+          "zh": "如果喜欢，要注意保护双脚，确保穿上合适的鞋子。",
           "words": [
             {
               "w": "take care of",
               "pos": "phr.",
               "zh": "照顾；保护"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Some people like to run on roads, but they must <u>watch out</u> for cars.",
+          "zh": "有些人喜欢在马路上跑步，但他们必须当心来往车辆。",
+          "words": [
             {
               "w": "watch out for",
               "pos": "phr.",
@@ -2474,14 +2630,51 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "There are many kinds of exercise. Walking is good exercise. You may take a long walk in the park. It's more fun if you don't go alone. Go with a friend. The two of you may have a great time. Some people like to swim. But others don't like to go into the water. If you like this kind of exercise, make sure that someone is watching you. You must always take care when you are in the water. Jumping rope (跳绳) or riding a bike is also good exercise.",
-          "zh": "锻炼的方式有很多种。散步就是很好的锻炼。你可以在公园里长时间散步。如果不独自前往，乐趣会更多——和朋友结伴而行，你们俩可能会度过一段非常愉快的时光。有些人喜欢游泳，但也有人不喜欢下水。如果你喜欢这项运动，一定要确保旁边有人照看你，在水中时时刻刻都必须小心谨慎。跳绳或骑自行车也是很不错的锻炼方式。",
+          "en": "There are many kinds of exercise.",
+          "zh": "锻炼的方式有很多种。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Walking is good exercise.",
+          "zh": "散步就是很好的锻炼。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "You may take a long walk in the park.",
+          "zh": "你可以在公园里长时间散步。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "It's more fun if you don't go alone. Go with a friend. The two of you may have a great time.",
+          "zh": "如果不独自前往，乐趣会更多——和朋友结伴而行，你们俩可能会度过一段非常愉快的时光。",
           "words": [
             {
               "w": "alone",
               "pos": "adv.",
               "zh": "独自；单独"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Some people like to swim. But others don't like to go into the water.",
+          "zh": "有些人喜欢游泳，但也有人不喜欢下水。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "If you like this kind of exercise, make sure that someone is watching you. You must always take care when you are in the water.",
+          "zh": "如果你喜欢这项运动，一定要确保旁边有人照看你，在水中时时刻刻都必须小心谨慎。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Jumping rope (跳绳) or riding a bike is also good exercise.",
+          "zh": "跳绳或骑自行车也是很不错的锻炼方式。",
+          "words": [
             {
               "w": "jump rope",
               "pos": "phr.",
@@ -2491,20 +2684,45 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "There are many other kinds of exercise. Find out what you like. You may need help at first. Some people often do exercise, and they can help you. Do exercise every day, and you will know what it makes you feel.",
-          "zh": "此外还有许多其他种类的运动。去发现你真正喜欢的那一种吧。一开始你可能需要别人的帮助。有些经常锻炼的人可以指导你。坚持每天锻炼，你就会切身体会到它带来的美妙感受。",
+          "en": "There are many other kinds of exercise.",
+          "zh": "此外还有许多其他种类的运动。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Find out what you like.",
+          "zh": "去发现你真正喜欢的那一种吧。",
           "words": [
             {
               "w": "find out",
               "pos": "phr.",
               "zh": "发现；弄清"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "You may need help at first.",
+          "zh": "一开始你可能需要别人的帮助。",
+          "words": [
             {
               "w": "at first",
               "pos": "phr.",
               "zh": "起初；一开始"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "Some people often do exercise, and they can help you.",
+          "zh": "有些经常锻炼的人可以指导你。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Do exercise every day, and you will know what it makes you feel.",
+          "zh": "坚持每天锻炼，你就会切身体会到它带来的美妙感受。",
+          "words": []
         }
       ]
     },
@@ -2767,14 +2985,27 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Hezhe people live along the rivers in the northeast of Heilongjiang, China. Today, Hezhe people are still mainly living on fishing. They fish and eat fish. They build houses, boats and make clothes with fish skin.",
-          "zh": "赫哲族人居住在中国黑龙江东北部沿江一带。如今，赫哲族人仍然主要以捕鱼为生。他们捕鱼、吃鱼，还用鱼皮盖房子、造船以及缝制衣服。",
+          "en": "Hezhe people live along the rivers in the northeast of Heilongjiang, China.",
+          "zh": "赫哲族人居住在中国黑龙江东北部沿江一带。",
           "words": [
             {
               "w": "live on",
               "pos": "phr.",
               "zh": "以……为生"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Today, Hezhe people are still mainly living on fishing.",
+          "zh": "如今，赫哲族人仍然主要以捕鱼为生。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "They fish and eat fish. They build houses, boats and make clothes with fish skin.",
+          "zh": "他们捕鱼、吃鱼，还用鱼皮盖房子、造船以及缝制衣服。",
+          "words": [
             {
               "w": "fish skin",
               "pos": "phr.",
@@ -2784,8 +3015,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Fish skin products are made of the skin of northern cold-water fish. The skin of cold-water fish has certain thickness and softness. Not all fish skin can be made into clothing. Different fish skin makes different clothing. The women of Hezhe people dry the skin a little and beat it with the wooden hammer (锤子) until the skin is soft. And then they make clothes with the soft fish skin.",
-          "zh": "鱼皮制品是由北方冷水鱼的鱼皮制成的。冷水鱼的鱼皮具有一定的厚度和柔软度。并非所有鱼皮都能做成衣物，不同的鱼皮适合制作不同的服饰。赫哲族妇女会将鱼皮稍微晾干，再用木锤反复捶打直至鱼皮变软，随后便用柔软的鱼皮缝制衣服。",
+          "en": "Fish skin products are made of the skin of northern cold-water fish.",
+          "zh": "鱼皮制品是由北方冷水鱼的鱼皮制成的。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "The skin of cold-water fish has certain thickness and softness.",
+          "zh": "冷水鱼的鱼皮具有一定的厚度和柔软度。",
           "words": [
             {
               "w": "thickness",
@@ -2796,7 +3033,20 @@ window.JINAN_PAPERS.push({
               "w": "softness",
               "pos": "n.",
               "zh": "柔软度"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Not all fish skin can be made into clothing. Different fish skin makes different clothing.",
+          "zh": "并非所有鱼皮都能做成衣物，不同的鱼皮适合制作不同的服饰。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "The women of Hezhe people dry the skin a little and beat it with the wooden hammer (锤子) until the skin is soft. And then they make clothes with the soft fish skin.",
+          "zh": "赫哲族妇女会将鱼皮稍微晾干，再用木锤反复捶打直至鱼皮变软，随后便用柔软的鱼皮缝制衣服。",
+          "words": [
             {
               "w": "wooden hammer",
               "pos": "phr.",
@@ -2806,14 +3056,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Many ethnic groups (少数民族) in history had fish skin culture, but from the Qing Dynasty until now, only Hezhe people kept it. Before the 1950s, most Hezhe people liked to wear clothes made of fish skin, mainly trousers, gloves, and long dresses for women. They wore the clothes to celebrate their all kinds of festivals.",
-          "zh": "历史上许多民族都曾拥有鱼皮文化，但从清代至今，只有赫哲族完整保留了这一传统。20世纪50年代以前，大多数赫哲族人都喜欢穿鱼皮做的衣服，主要是裤子、手套以及女性的长裙。他们会穿上这些服饰来庆祝各种传统节日。",
+          "en": "Many ethnic groups (少数民族) in history had fish skin culture, but from the Qing Dynasty until now, only Hezhe people kept it.",
+          "zh": "历史上许多民族都曾拥有鱼皮文化，但从清代至今，只有赫哲族完整保留了这一传统。",
           "words": [
             {
               "w": "ethnic group",
               "pos": "phr.",
               "zh": "民族"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Before the 1950s, most Hezhe people liked to wear clothes made of fish skin, mainly trousers, gloves, and long dresses for women.",
+          "zh": "20世纪50年代以前，大多数赫哲族人都喜欢穿鱼皮做的衣服，主要是裤子、手套以及女性的长裙。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "They wore the clothes to celebrate their all kinds of festivals.",
+          "zh": "他们会穿上这些服饰来庆祝各种传统节日。",
+          "words": [
             {
               "w": "celebrate",
               "pos": "v.",
@@ -2840,8 +3103,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "At present, most of the old people who master the skills of traditional fish skin have passed away. The ancient skills are dying out. It is our duty to save and protect them.",
-          "zh": "目前，大多数掌握传统鱼皮制作技艺的老人已经离世，这门古老的手艺正濒临失传。拯救并保护这项非遗技艺是我们的责任。",
+          "en": "At present, most of the old people who master the skills of traditional fish skin have passed away. The ancient skills are dying out.",
+          "zh": "目前，大多数掌握传统鱼皮制作技艺的老人已经离世，这门古老的手艺正濒临失传。",
           "words": [
             {
               "w": "pass away",
@@ -2854,6 +3117,12 @@ window.JINAN_PAPERS.push({
               "zh": "灭绝；失传"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "It is our duty to save and protect them.",
+          "zh": "拯救并保护这项非遗技艺是我们的责任。",
+          "words": []
         }
       ]
     },
@@ -3115,8 +3384,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Chinese researchers reached the top of Qomolangma on May 4, 2022. They set up the world's highest automatic (自动的) weather station at an altitude (海拔) of 8,830 meters. This helps them to study the influences of climate change on the environment.",
-          "zh": "2022年5月4日，中国科研人员成功登顶珠穆朗玛峰。他们在海拔8830米处架设了世界上海拔最高的自动气象站，这有助于他们研究气候变化对环境的影响。",
+          "en": "Chinese researchers reached the top of Qomolangma on May 4, 2022.",
+          "zh": "2022年5月4日，中国科研人员成功登顶珠穆朗玛峰。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "They set up the world's highest automatic (自动的) weather station at an altitude (海拔) of 8,830 meters. This helps them to study the influences of climate change on the environment.",
+          "zh": "他们在海拔8830米处架设了世界上海拔最高的自动气象站，这有助于他们研究气候变化对环境的影响。",
           "words": [
             {
               "w": "automatic",
@@ -3137,14 +3412,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "It is the highest automatic weather station in the world now. It has taken the place of the station sitting at an altitude of 8,430 meters on the south side of the mountain, which is the second highest now. This allows Chinese scientists to directly collect data (数据) for the first time from the top of the world's highest mountain.",
-          "zh": "这是目前世界上最高的自动气象站。它取代了位于珠峰南坡海拔8430米的气象站，后者目前位居世界第二高。这使得中国科学家首次能够直接从世界最高峰之巅采集气象数据。",
+          "en": "It is the highest automatic weather station in the world now.",
+          "zh": "这是目前世界上最高的自动气象站。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "It has taken the place of the station sitting at an altitude of 8,430 meters on the south side of the mountain, which is the second highest now.",
+          "zh": "它取代了位于珠峰南坡海拔8430米的气象站，后者目前位居世界第二高。",
           "words": [
             {
               "w": "take the place of",
               "pos": "phr.",
               "zh": "取代；代替"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "This allows Chinese scientists to directly collect data (数据) for the first time from the top of the world's highest mountain.",
+          "zh": "这使得中国科学家首次能够直接从世界最高峰之巅采集气象数据。",
+          "words": [
             {
               "w": "directly",
               "pos": "adv.",
@@ -3154,14 +3442,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Collecting and studying data from Qomolangma is not easy. But the data will give valuable information about the condition of local glaciers (冰川) and mountain snow. It will also help scientists study and understand the global monsoon (季风) system, so experts can make proper decisions about climate change.",
-          "zh": "从珠峰采集并研究数据并非易事。但这些数据将提供关于当地冰川和高山积雪状况的宝贵信息。它还将帮助科学家研究和了解全球季风系统，从而使专家能够针对气候变化作出合理决策。",
+          "en": "Collecting and studying data from Qomolangma is not easy.",
+          "zh": "从珠峰采集并研究数据并非易事。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "But the data will give valuable information about the condition of local glaciers (冰川) and mountain snow.",
+          "zh": "但这些数据将提供关于当地冰川和高山积雪状况的宝贵信息。",
           "words": [
             {
               "w": "glacier",
               "pos": "n.",
               "zh": "冰川"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "<u>It</u> will also help scientists study and understand the global monsoon (季风) system, so experts can make proper decisions about climate change.",
+          "zh": "它还将帮助科学家研究和了解全球季风系统，从而使专家能够针对气候变化作出合理决策。",
+          "words": [
             {
               "w": "monsoon",
               "pos": "n.",
@@ -3176,14 +3477,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Yao Tandong, a famous expert, said Chinese scientists had set up eight weather stations from 5,200 to 8,830 meters above sea level. Half of the stations were set up at an altitude higher than 7,000 meters. \"Along with strong government support and hard work by scientists, China has become a global front-runner in fields such as climate change.\" Yao said.",
-          "zh": "著名专家姚檀栋表示，中国科学家已在海拔5200米至8830米之间建成了八座气象站，其中一半建在海拔7000米以上的高度。“在政府的大力支持和科学家的辛勤努力下，中国已在气候变化等领域成为全球领跑者。”姚檀栋说道。",
+          "en": "Yao Tandong, a famous expert, said Chinese scientists had set up eight weather stations from 5,200 to 8,830 meters above sea level.",
+          "zh": "著名专家姚檀栋说，中国科学家已经在海拔 5200 米至 8830 米之间建立了八座气象站。",
           "words": [
             {
               "w": "above sea level",
               "pos": "phr.",
               "zh": "海拔……以上"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Half of the stations were set up at an altitude higher than 7,000 meters.",
+          "zh": "其中一半的气象站建在海拔 7000 米以上的地方。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "\"Along with strong government support and hard work by scientists, China has become a global front-runner in fields such as climate change.\" Yao said.",
+          "zh": "“有了政府的大力支持和科学家们的辛勤工作，中国已经在气候变化等领域成为全球的领跑者。”姚檀栋说。",
+          "words": [
             {
               "w": "front-runner",
               "pos": "n.",
@@ -3462,14 +3776,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Deng Qingming is one of the three Chinese astronauts carrying out China's Shenzhou-15 spaceship mission. He [[61|finally]] got the chance to go to space after nearly 25 years of preparation.",
-          "zh": "邓清明是执行中国神舟十五号载人飞船任务的三名中国航天员之一。经过近25年的准备，他终于获得了进入太空的机会。",
+          "en": "Deng Qingming is one of the three Chinese astronauts carrying out China's Shenzhou-15 spaceship mission.",
+          "zh": "邓清明是执行中国神舟十五号载人飞船任务的三名中国航天员之一。",
           "words": [
             {
               "w": "carry out",
               "pos": "phr.",
               "zh": "执行；实施"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "He [[61|finally]] got the chance to go to space after nearly 25 years of preparation.",
+          "zh": "经过近25年的准备，他终于获得了进入太空的机会。",
+          "words": [
             {
               "w": "preparation",
               "pos": "n.",
@@ -3479,14 +3800,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Deng was born in a village in Jiangxi Province in 1966. As his [[62|parents]] both worked in the fields, he had to look after his younger brothers and sisters. At that time, his dream was to go to college and find a job [[63|to support]] his family.",
-          "zh": "1966年，邓清明出生在江西省的一个村庄。由于父母都在田间劳作，他不得不照顾弟弟妹妹。那时，他的梦想是考上大学，找一份工作来养家。",
+          "en": "Deng was born in a village in Jiangxi Province in 1966.",
+          "zh": "1966年，邓清明出生在江西省的一个村庄。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "As his [[62|parents]] both worked in the fields, he had to look after his younger brothers and sisters.",
+          "zh": "由于父母都在田间劳作，他不得不照顾弟弟妹妹。",
           "words": [
             {
               "w": "look after",
               "pos": "phr.",
               "zh": "照顾；照料"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "At that time, his dream was to go to college and find a job [[63|to support]] his family.",
+          "zh": "那时，他的梦想是考上大学，找一份工作来养家。",
+          "words": [
             {
               "w": "support one's family",
               "pos": "phr.",
@@ -3496,14 +3830,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Deng [[64|has been]] a member of the PLA Air Force since 1984. When he left his village that year, his friends came to say goodbye to him. He was deeply touched and decided to work hard. Years of hard training made him become [[65|an]] excellent pilot, and he was chosen as one of the first group of Chinese astronauts in 1998.",
-          "zh": "自1984年以来，邓清明一直是中国人民解放军空军的一员。那年离开村庄时，朋友们纷纷前来送行。他深受感动，下定决心刻苦努力。多年的艰苦训练使他成为一名优秀的飞行员，1998年他入选中国首批航天员。",
+          "en": "Deng [[64|has been]] a member of the PLA Air Force since 1984.",
+          "zh": "自1984年以来，邓清明一直是中国人民解放军空军的一员。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "When he left his village that year, his friends came to say goodbye to him.",
+          "zh": "那年离开村庄时，朋友们纷纷前来送行。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "He was deeply touched and decided to work hard.",
+          "zh": "他深受感动，下定决心刻苦努力。",
           "words": [
             {
               "w": "deeply touched",
               "pos": "phr.",
               "zh": "深受感动"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Years of hard training made him become [[65|an]] excellent pilot, and he was chosen as one of the first group of Chinese astronauts in 1998.",
+          "zh": "多年的艰苦训练使他成为一名优秀的飞行员，1998年他入选中国首批航天员。",
+          "words": [
             {
               "w": "pilot",
               "pos": "n.",
@@ -3513,8 +3866,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "For a long time, Deng served as a backup (后备) astronaut. His road to space was [[66|longer]] than that of his teammates. He spent almost all of his time preparing and waiting and he [[67|was given]] the chance to travel to space in the end.",
-          "zh": "很长一段时间里，邓清明一直担任备份航天员。他的飞天之路比队友们更加漫长。他几乎把所有时间都花在准备与等待上，最终获得了飞往太空的机会。",
+          "en": "For a long time, Deng served as a backup (后备) astronaut.",
+          "zh": "很长一段时间里，邓清明一直担任备份航天员。",
           "words": [
             {
               "w": "serve as",
@@ -3529,15 +3882,40 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 4,
+          "en": "His road to space was [[66|longer]] than that of his teammates.",
+          "zh": "他的飞天之路比队友们更加漫长。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "He spent almost all of his time preparing and waiting and he [[67|was given]] the chance to travel to space in the end.",
+          "zh": "他几乎把所有时间都花在准备与等待上，最终获得了飞往太空的机会。",
+          "words": []
+        },
+        {
           "para": 5,
-          "en": "Besides that, Deng's wife supported him a lot. She [[68|took]] care of the whole family and never complained. \"You've set an example to [[69|our]] daughter and we are proud of you,\" she told him.",
-          "zh": "除此之外，邓清明的妻子也给予了他极大支持。她操持整个家庭，从无怨言。“你为我们的女儿树立了榜样，我们为你感到骄傲。”她对他说。",
+          "en": "Besides that, Deng's wife supported him a lot.",
+          "zh": "除此之外，邓清明的妻子也给予了他极大支持。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "She [[68|took]] care of the whole family and never complained.",
+          "zh": "她操持整个家庭，从无怨言。",
           "words": [
             {
               "w": "complain",
               "pos": "v.",
               "zh": "抱怨"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "\"You've set an example to [[69|our]] daughter and we are proud of you,\" she told him.",
+          "zh": "“你为我们的女儿树立了榜样，我们为你感到骄傲。”她对他说。",
+          "words": [
             {
               "w": "set an example to",
               "pos": "phr.",
@@ -3559,14 +3937,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "[[70|Though]] twenty-five years was quite a long time, Deng never gave up. Whenever the nation needs him, he is always waiting there, ready to take on any challenge.",
-          "zh": "尽管二十五年是一段相当漫长的时光，但邓清明从未放弃。只要祖国需要，他始终在那里坚守待命，随时准备迎接任何挑战。",
+          "en": "[[70|Though]] twenty-five years was quite a long time, Deng never gave up.",
+          "zh": "尽管二十五年是一段相当漫长的时光，但邓清明从未放弃。",
           "words": [
             {
               "w": "give up",
               "pos": "phr.",
               "zh": "放弃"
-            },
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "Whenever the nation needs him, he is always waiting there, ready to take on any challenge.",
+          "zh": "只要祖国需要，他始终在那里坚守待命，随时准备迎接任何挑战。",
+          "words": [
             {
               "w": "take on a challenge",
               "pos": "phr.",
@@ -3899,14 +4284,39 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "The year 2050 sounds like a long way off. At that time, what will happen? What changes will they have brought to classrooms? [[71|Here are some examples of what we may see in school in the coming years.]] See them as follows.",
-          "zh": "2050年听起来还很遥远。到那时，会发生什么变化？科技又会给课堂带来怎样的改变？以下是我们在未来几年里可能会在学校看到的一些例子。来看看下面的介绍吧。",
+          "en": "The year 2050 sounds like a long way off.",
+          "zh": "2050年听起来还很遥远。",
           "words": [
             {
               "w": "a long way off",
               "pos": "phr.",
               "zh": "很遥远"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "At that time, what will happen?",
+          "zh": "到那时，会发生什么变化？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "What changes will they have brought to classrooms?",
+          "zh": "科技又会给课堂带来怎样的改变？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "[[71|Here are some examples of what we may see in school in the coming years.]]",
+          "zh": "以下是我们在未来几年里可能会在学校看到的一些例子。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "See them as follows.",
+          "zh": "来看看下面的介绍吧。",
+          "words": [
             {
               "w": "as follows",
               "pos": "phr.",
@@ -3916,14 +4326,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "• Interactive wall (互动墙)\nIn traditional classrooms, teachers write on blackboards. [[72|But in future classroom, teachers will write all the important points on interactive walls.]] The difference is that interactive walls can also show what students have written on their own desks. It can encourage them to take part in classroom activities and to be interested in their learning.",
-          "zh": "• 互动墙\n在传统课堂上，老师在黑板上板书。但在未来的课堂里，老师会把所有重要知识点都写在互动墙上。不同之处在于，互动墙还能同步展示学生们写在自己课桌上的内容。这可以鼓励学生积极参与课堂活动，并对学习产生浓厚兴趣。",
+          "en": "Interactive wall (互动墙) · In traditional classrooms, teachers write on blackboards.",
+          "zh": "互动墙 · 在传统课堂上，老师在黑板上板书。",
           "words": [
             {
               "w": "interactive wall",
               "pos": "phr.",
               "zh": "互动墙"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "[[72|But in future classroom, teachers will write all the important points on interactive walls.]]",
+          "zh": "但在未来的课堂里，老师会把所有重要知识点都写在互动墙上。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "The difference is that interactive walls can also show what students have written on their own desks.",
+          "zh": "不同之处在于，互动墙还能同步展示学生们写在自己课桌上的内容。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "It can encourage them to take part in classroom activities and to be interested in their learning.",
+          "zh": "这可以鼓励学生积极参与课堂活动，并对学习产生浓厚兴趣。",
+          "words": [
             {
               "w": "take part in",
               "pos": "phr.",
@@ -3933,19 +4362,39 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "• Holograms (全息图)\n[[73|What does the inside of a planet look like?]] Most of us learn about the planet from photos in books. But it is hard to imagine and to understand a planet only through the use of flat (平面的) picture. With the help of hologram, students can learn from 3D-images that are projected inside of the classroom.",
-          "zh": "• 全息图\n一颗行星的内部是什么样子的？我们大多数人都是通过书本上的照片去了解行星的。但仅靠平面图片很难想象和理解一颗行星。借助全息图，学生可以从投射在教室里的三维立体图像中进行学习。",
+          "en": "Holograms (全息图) · [[73|What does the inside of a planet look like?]]",
+          "zh": "全息图 · 一颗行星的内部是什么样子的？",
           "words": [
             {
               "w": "hologram",
               "pos": "n.",
               "zh": "全息图"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Most of us learn about the planet from photos in books.",
+          "zh": "我们大多数人都是通过书本上的照片去了解行星的。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "But it is hard to imagine and to understand a planet only through the use of flat (平面的) picture.",
+          "zh": "但仅靠平面图片很难想象和理解一颗行星。",
+          "words": [
             {
               "w": "flat",
               "pos": "adj.",
               "zh": "平面的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "With the help of hologram, students can learn from 3D-images that are projected inside of the classroom.",
+          "zh": "借助全息图，学生可以从投射在教室里的三维立体图像中进行学习。",
+          "words": [
             {
               "w": "project",
               "pos": "v.",
@@ -3955,14 +4404,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "• Virtual reality (虚拟现实)\n[[74|Virtual reality has been used to teach pilots how to fly planes.]] In 2050, it may provide students with immersive scenes (沉浸式场景). For example, when they learn about a king, they will be able to \"walk\" in his castle. They will not only read about history, but also \"experience\" it.",
-          "zh": "• 虚拟现实\n虚拟现实已经被用来教飞行员如何驾驶飞机。到2050年，它或许能为学生提供沉浸式场景。例如，当学习一位国王的历史时，学生们将能够“走进”他的城堡。他们不仅是在阅读历史，更是在亲身“体验”历史。",
+          "en": "Virtual reality (虚拟现实) · [[74|Virtual reality has been used to teach pilots how to fly planes.]]",
+          "zh": "虚拟现实 · 虚拟现实已经被用来教飞行员如何驾驶飞机。",
           "words": [
             {
               "w": "virtual reality",
               "pos": "phr.",
               "zh": "虚拟现实"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "In 2050, it may provide students with immersive scenes (沉浸式场景).",
+          "zh": "到2050年，它或许能为学生提供沉浸式场景。",
+          "words": [
             {
               "w": "immersive scene",
               "pos": "phr.",
@@ -3971,21 +4427,46 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 4,
+          "en": "For example, when they learn about a king, they will be able to \"walk\" in his castle.",
+          "zh": "例如，当学习一位国王的历史时，学生们将能够“走进”他的城堡。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "They will not only read about history, but also \"experience\" it.",
+          "zh": "他们不仅是在阅读历史，更是在亲身“体验”历史。",
+          "words": []
+        },
+        {
           "para": 5,
-          "en": "Technology will play an important role in education in the future. [[75|However, it won't be the only influence.]] Teachers and students' hard work is the most important.",
-          "zh": "未来科技将在教育中发挥重要作用。然而，它并不会是唯一的影响因素。老师和学生自身的辛勤努力才是最重要的。",
+          "en": "Technology will play an important role in education in the future.",
+          "zh": "未来科技将在教育中发挥重要作用。",
           "words": [
             {
               "w": "play an important role in",
               "pos": "phr.",
               "zh": "在……中起重要作用"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "[[75|However, it won't be the only influence.]]",
+          "zh": "然而，它并不会是唯一的影响因素。",
+          "words": [
             {
               "w": "influence",
               "pos": "n.",
               "zh": "影响"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "Teachers and students' hard work is the most important.",
+          "zh": "老师和学生自身的辛勤努力才是最重要的。",
+          "words": []
         }
       ]
     },

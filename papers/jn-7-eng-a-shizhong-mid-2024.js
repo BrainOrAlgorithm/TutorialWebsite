@@ -346,14 +346,33 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Hello, boys and girls! I'm Dave White. Here is my information card. Do you want to be my friend?",
-          "zh": "大家好，同学们！我是 Dave White。这是我的个人信息卡。你想成为我的朋友吗？",
+          "en": "Hello, boys and girls!",
+          "zh": "大家好，同学们！",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "I'm Dave White.",
+          "zh": "我是 Dave White。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Here is my information card.",
+          "zh": "这是我的个人信息卡。",
           "words": [
             {
               "w": "information card",
               "pos": "n. phr.",
               "zh": "信息卡"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Do you want to be my friend?",
+          "zh": "你想成为我的朋友吗？",
+          "words": [
             {
               "w": "want to be",
               "pos": "phr.",
@@ -363,8 +382,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Name: Dave White | Date of birth (出生日期): 2011-9-1",
-          "zh": "姓名：Dave White ｜ 出生日期：2011年9月1日",
+          "en": "Name: Dave White; Date of birth (出生日期): 2011-9-1",
+          "zh": "姓名：Dave White；出生日期：2011年9月1日",
           "words": [
             {
               "w": "date of birth",
@@ -375,8 +394,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "From: London, England | Now lives in: Beijing, China",
-          "zh": "来自：英国伦敦 ｜ 现居：中国北京",
+          "en": "From: London, England; Now lives in: Beijing, China",
+          "zh": "来自：英国伦敦；现居：中国北京",
           "words": [
             {
               "w": "live in",
@@ -427,8 +446,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "Phone: 458822 | E-mail: Davewhite@163.com",
-          "zh": "电话：458822 ｜ 电子邮箱：Davewhite@163.com",
+          "en": "Phone: 458822; E-mail: Davewhite@163.com",
+          "zh": "电话：458822；电子邮箱：Davewhite@163.com",
           "words": [
             {
               "w": "phone number",
@@ -2974,8 +2993,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Emily is an eleven-year-old student in Star Primary School. It is a big school with many trees and flowers.",
-          "zh": "Emily 是星星小学的一名十一岁学生。这是一所种着许多花草树木的大校园。",
+          "en": "Emily is an eleven-year-old student in Star Primary School.",
+          "zh": "Emily 是星星小学的一名十一岁学生。",
           "words": [
             {
               "w": "eleven-year-old",
@@ -2990,9 +3009,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "It is a big school with many trees and flowers.",
+          "zh": "这是一所种着许多花草树木的大校园。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "Here is a map of Emily's school. Let's have a look at the map!",
-          "zh": "这是 Emily 学校的平面图。让我们看一看这张地图吧！",
+          "en": "Here is a map of Emily's school.",
+          "zh": "这是 Emily 学校的平面图。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Let's have a look at the map!",
+          "zh": "让我们看一看这张地图吧！",
           "words": [
             {
               "w": "have a look at",
@@ -3003,7 +3034,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "1. Sports hall  2. Science building (science labs and computer rooms)  3. Library  4. Classroom building",
+          "en": "1. Sports hall · 2. Science building (science labs and computer rooms) · 3. Library · 4. Classroom building",
           "zh": "1. 体育馆　2. 科学楼（科学实验室与计算机室）　3. 图书馆　4. 教学楼",
           "words": [
             {
@@ -3025,7 +3056,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "5. Office building  6. Art and music building  7. Playground  8. Dining halls",
+          "en": "5. Office building · 6. Art and music building · 7. Playground · 8. Dining halls",
           "zh": "5. 办公楼　6. 艺体/艺术与音乐楼　7. 操场　8. 食堂（餐厅）",
           "words": [
             {

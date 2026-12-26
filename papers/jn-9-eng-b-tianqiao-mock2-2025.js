@@ -1103,8 +1103,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Dates: May 31st — June 2nd | Time: 8 a.m. — 6 p.m.",
-          "zh": "日期：5月31日—6月2日｜时间：上午8点—下午6点",
+          "en": "Dates: May 31st — June 2nd · Time: 8 a.m. — 6 p.m.",
+          "zh": "日期：5月31日—6月2日；时间：上午8点—下午6点",
           "words": []
         },
         {
@@ -1126,14 +1126,39 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Cartoon Books: Love fun stories? Want a break from boredom? Look for something exciting to read? Place: 2nd floor. Free soft toys for kids under 6.",
-          "zh": "漫画书：喜欢有趣的故事吗？想从无聊中喘口气吗？在寻找激动人心的读物吗？地点：二楼。6岁以下儿童免费赠送毛绒玩具。",
+          "en": "Cartoon Books · Love fun stories?",
+          "zh": "漫画书：喜欢有趣的故事吗？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Want a break from boredom?",
+          "zh": "想从无聊中喘口气吗？",
           "words": [
             {
               "w": "boredom",
               "pos": "n.",
               "zh": "无聊；厌倦"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Look for something exciting to read?",
+          "zh": "在寻找激动人心的读物吗？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Place: 2nd floor",
+          "zh": "地点：二楼。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "▶ Free soft toys for kids under 6.",
+          "zh": "6岁以下儿童免费赠送毛绒玩具。",
+          "words": [
             {
               "w": "soft toy",
               "pos": "phr.",
@@ -1143,14 +1168,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Science Books: Why do we get hiccups? How do sea animals find their way home? How heavy is a cloud? Learn about these amazing facts and more!!! Place: 3rd floor. Free drinks!",
-          "zh": "科普书：我们为什么会打嗝？海洋动物如何找到回家的路？一朵云有多重？快来了解这些神奇的事实和更多奥秘吧！地点：三楼。免费赠送饮品！",
+          "en": "Science Books · Why do we get hiccups (打嗝)?",
+          "zh": "科普书：我们为什么会打嗝？",
           "words": [
             {
               "w": "hiccup",
               "pos": "n.",
               "zh": "打嗝"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "How do sea animals find their way home?",
+          "zh": "海洋动物如何找到回家的路？",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "How heavy is a cloud?",
+          "zh": "一朵云有多重？",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Learn about these amazing facts and more!!!",
+          "zh": "快来了解这些神奇的事实和更多奥秘吧！",
+          "words": [
             {
               "w": "amazing",
               "pos": "adj.",
@@ -1159,9 +1203,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 4,
+          "en": "Place: 3rd floor",
+          "zh": "地点：三楼。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "▶ Free drinks! ♥",
+          "zh": "免费赠送饮品！",
+          "words": []
+        },
+        {
           "para": 5,
-          "en": "Adventure Books: Travel to fantastic lands and meet unforgettable characters with the most famous explorer — Ed Stafford! Place: 4th floor.",
-          "zh": "冒险书：跟随最著名的探险家埃德·斯塔福德，踏上奇幻之地，邂逅令人难忘的角色！地点：四楼。",
+          "en": "Adventure (冒险) Books · Travel to fantastic lands and meet unforgettable characters with the most famous explorer — Ed Stafford!",
+          "zh": "冒险书：跟随最著名的探险家埃德·斯塔福德，踏上奇幻之地，邂逅令人难忘的角色！",
           "words": [
             {
               "w": "adventure",
@@ -1182,14 +1238,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Magdalene Stockton, the writer of the Ed Stafford series, will be at the book fair on May 31st! Buy any Ed Stafford book and have her autograph it!",
-          "zh": "埃德·斯塔福德系列图书的作者玛格达琳·斯托克顿将于5月31日亲临书展！购买任意一本埃德·斯塔福德图书即可获她亲笔签名！",
+          "en": "Place: 4th floor",
+          "zh": "地点：四楼。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "▶ Magdalene Stockton, the writer of the Ed Stafford series, will be at the book fair on May 31st!",
+          "zh": "埃德·斯塔福德系列图书的作者玛格达琳·斯托克顿将于5月31日亲临书展！",
           "words": [
             {
               "w": "series",
               "pos": "n.",
               "zh": "系列丛书"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Buy any Ed Stafford book and have her autograph (签名) it!",
+          "zh": "购买任意一本埃德·斯塔福德图书即可获她亲笔签名！",
+          "words": [
             {
               "w": "autograph",
               "pos": "v.",
@@ -1459,8 +1528,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "\"Come on, let's go! We're late!\" Ruby called out.",
-          "zh": "“快点，我们走吧！我们要迟到了！”露比大声喊道。",
+          "en": "\"Come on, let's go!",
+          "zh": "“快点，我们走吧！",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "We're late!\" Ruby called out.",
+          "zh": "我们要迟到了！”露比大声喊道。",
           "words": [
             {
               "w": "call out",
@@ -1488,14 +1563,26 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Charlie quickly put their robot into a box. Paul took the box, and the three of them got on the bus.",
-          "zh": "查理迅速把他们的机器人放进一个箱子里。保罗拎起箱子，三人一起上了公交车。",
+          "en": "Charlie quickly put their robot into a box.",
+          "zh": "查理迅速把他们的机器人放进一个箱子里。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Paul took the box, and the three of them got on the bus.",
+          "zh": "保罗拎起箱子，三人一起上了公交车。",
           "words": []
         },
         {
           "para": 3,
-          "en": "There were many school groups at the science centre. Charlie started to feel nervous. Paul found their school's table and put down their box.",
-          "zh": "科学中心里有许多学校的参赛队伍。查理开始感到紧张。保罗找到他们学校的桌子，放下了箱子。",
+          "en": "There were many school groups at the science centre.",
+          "zh": "科学中心里有许多学校的参赛队伍。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Charlie started to feel nervous.",
+          "zh": "查理开始感到紧张。",
           "words": [
             {
               "w": "nervous",
@@ -1506,8 +1593,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "As they set up the robot, Ruby suddenly realized that one of the robot's arms was missing. The three of them looked in the box again but they couldn't find it.",
-          "zh": "在组装机器人时，露比突然意识到机器人少了一只手臂。他们三人又在箱子里翻找了一遍，却怎么也找不到。",
+          "en": "Paul found their school's table and put down their box.",
+          "zh": "保罗找到他们学校的桌子，放下了箱子。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "As they set up the robot, Ruby suddenly realized that one of the robot's arms was missing.",
+          "zh": "在组装机器人时，露比突然意识到机器人少了一只手臂。",
           "words": [
             {
               "w": "set up",
@@ -1523,8 +1616,32 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"Charlie, I think you left it in school! What are we going to do?\" Ruby cried. \"I'm sorry,\" Charlie said quietly. Paul suggested emptying their bags to see if they could find something useful.",
-          "zh": "“查理，我觉得你把它落在学校了！我们该怎么办啊？”露比叫道。“对不起，”查理轻声说。保罗建议把书包倒空，看看能不能找到什么有用的东西。",
+          "en": "The three of them looked in the box again but they couldn't find it.",
+          "zh": "他们三人又在箱子里翻找了一遍，却怎么也找不到。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "\"Charlie, I think you left it in school!",
+          "zh": "“查理，我觉得你把它落在学校了！",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "What are we going to do?\" Ruby cried.",
+          "zh": "我们该怎么办啊？”露比叫道。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "\"I'm sorry,\" Charlie said quietly.",
+          "zh": "“对不起，”查理轻声说。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Paul suggested emptying their bags to see if they could find something useful.",
+          "zh": "保罗建议把书包倒空，看看能不能找到什么有用的东西。",
           "words": [
             {
               "w": "suggest doing",
@@ -1569,19 +1686,39 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The three children worked together to make a new arm. They tied it to the robot. Soon, it was their turn to go on stage. They showed their robot proudly. The judges liked their robot. But they didn't win the competition.",
-          "zh": "三个孩子齐心协力做出了一只新手臂，并把它绑在了机器人上。很快，轮到他们上台展示。他们自豪地展示了自己的机器人。评委们很喜欢它，但他们最终没有赢得比赛。",
+          "en": "The three children worked together to make a new arm. They tied it to the robot.",
+          "zh": "三个孩子齐心协力做出了一只新手臂，并把它绑在了机器人上。",
           "words": [
             {
               "w": "tie ... to ...",
               "pos": "phr.",
               "zh": "把……绑在……上"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Soon, it was their turn to go on stage.",
+          "zh": "很快，轮到他们上台展示。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "They showed their robot proudly.",
+          "zh": "他们自豪地展示了自己的机器人。",
+          "words": [
             {
               "w": "proudly",
               "pos": "adv.",
               "zh": "自豪地"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "The judges liked their robot. But they didn't win the competition.",
+          "zh": "评委们很喜欢它，但他们最终没有赢得比赛。",
+          "words": [
             {
               "w": "judge",
               "pos": "n.",
@@ -1625,20 +1762,39 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "To his surprise and relief, Ruby and Paul smiled. \"It's OK, Charlie. We tried our best! And we had fun too!\" they said.",
-          "zh": "令他既惊讶又欣慰的是，露比和保罗露出了微笑。“没关系，查理。我们尽了最大努力！而且我们也很开心！”他们说。",
+          "en": "To his surprise and relief, Ruby and Paul smiled.",
+          "zh": "令他既惊讶又欣慰的是，露比和保罗露出了微笑。",
           "words": [
             {
               "w": "relief",
               "pos": "n.",
               "zh": "宽慰；轻松"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "\"It's OK, Charlie.",
+          "zh": "“没关系，查理。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "We tried our best!",
+          "zh": "我们尽了最大努力！",
+          "words": [
             {
               "w": "try one's best",
               "pos": "phr.",
               "zh": "尽某人最大努力"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "And we had fun too!\" they said.",
+          "zh": "而且我们也很开心！”他们说。",
+          "words": []
         }
       ],
       "passageZh": [
@@ -1936,7 +2092,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Most women in the world have fallen in love with red makeup since ancient times, but the women of the Tang Dynasty were the only ones who took the preference for red makeup to the extreme.",
+          "en": "Most women in the world have fallen in love with red makeup since ancient times, but the women of the Tang Dynasty were the only ones who took the preference for red makeup to the extreme (极致).",
           "zh": "自古以来，世界各地的许多女性都钟爱红妆，但唯有唐代女性将对红妆的偏爱发挥到了极致。",
           "words": [
             {
@@ -1953,14 +2109,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The women of the Tang Dynasty were all beauty makeup masters. Many great makeup styles appeared. After thousands of years, the confidence of women in the age of red makeup can still be seen today.",
-          "zh": "唐代女性个个都是美妆大师，涌现出许多精美的妆容样式。历经数千年，红妆时代女性的自信至今依然清晰可见。",
+          "en": "The women of the Tang Dynasty were all beauty makeup masters. Many great makeup styles appeared.",
+          "zh": "唐代女性个个都是美妆大师，涌现出许多精美的妆容样式。",
           "words": [
             {
               "w": "master",
               "pos": "n.",
               "zh": "大师；能手"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "After thousands of years, the confidence of women in the age of red makeup can still be seen today.",
+          "zh": "历经数千年，红妆时代女性的自信至今依然清晰可见。",
+          "words": [
             {
               "w": "confidence",
               "pos": "n.",
@@ -1999,7 +2162,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Besides, our ancestor would also \"wear red\" on important events such as when the top scholars were announced as the \"first\" on the imperial examination rankings.",
+          "en": "Besides, our ancestor would also \"wear red\" on important events such as when the top scholars (学者) were announced as the \"first\" on the imperial examination (科举考试) rankings.",
           "zh": "此外，我们的先祖在诸如科举考试发榜、揭晓状元等重大喜事上也会“披红”。",
           "words": [
             {
@@ -2016,14 +2179,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "As the poem says, \"On a fine spring day, on a galloping horse, one riding high could enjoy all flowers in Chang'an in one day.\" With the great joy of \"becoming famous overnight\", \"wearing red\" became one of the necessary parts of ceremony for them.",
-          "zh": "正如诗云：“春风得意马蹄疾，一日看尽长安花。”伴随“一举成名”的巨大喜悦，“披红”成了他们庆典仪式中必不可少的环节。",
+          "en": "As the poem says, \"On a fine spring day, on a <u>galloping</u> horse, one riding high could enjoy all flowers in Chang'an in one day.\"",
+          "zh": "正如诗云：“春风得意马蹄疾，一日看尽长安花。”",
           "words": [
             {
               "w": "galloping",
               "pos": "adj.",
               "zh": "飞奔的；疾驰的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "With the great joy of \"becoming famous overnight\", \"wearing red\" became one of the necessary parts of ceremony for them.",
+          "zh": "伴随“一举成名”的巨大喜悦，“披红”成了他们庆典仪式中必不可少的环节。",
+          "words": [
             {
               "w": "overnight",
               "pos": "adv.",
@@ -2033,8 +2203,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "We've got so many colours on the land but the Chinese people's love for red is deep into the bone. Especially wherever our national flag is, there is a lighthouse of belief.",
-          "zh": "这片土地上色彩斑斓，但中国人对红色的热爱早已深入骨髓。尤其是五星红旗飘扬之处，便有信仰的灯塔。",
+          "en": "We've got so many colours on the land but the Chinese people's love for red is deep into the bone.",
+          "zh": "这片土地上色彩斑斓，但中国人对红色的热爱早已深入骨髓。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Especially wherever our national flag is, there is a lighthouse of belief.",
+          "zh": "尤其是五星红旗飘扬之处，便有信仰的灯塔。",
           "words": [
             {
               "w": "national flag",
@@ -2055,8 +2231,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "If belief has a colour, it must be the Chinese red. We believe that every Chinese has a touch of proud Chinese red in his heart.",
-          "zh": "如果信仰有颜色，那一定是中国红。我们相信，每个中国人心中都有一抹骄傲的中国红。",
+          "en": "If belief has a colour, it must be the Chinese red.",
+          "zh": "如果信仰有颜色，那一定是中国红。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "We believe that every Chinese has a touch of proud Chinese red in his heart.",
+          "zh": "我们相信，每个中国人心中都有一抹骄傲的中国红。",
           "words": [
             {
               "w": "a touch of",
@@ -2327,7 +2509,7 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "A new study suggests that roosters can recognize themselves in a mirror.",
+          "en": "A new study suggests that roosters can recognize (认出) themselves in a mirror.",
           "zh": "一项新研究表明，公鸡能够在镜子中认出自己。",
           "words": [
             {
@@ -2344,8 +2526,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The list of animals who can recognize themselves in a mirror isn't long. The skill has mainly been found in animals with large brains, like dolphins, chimpanzees and elephants. Until recently, among all birds, only roosters had shown this special skill.",
-          "zh": "能在镜中认出自己的动物名单并不长，这种能力主要见于海豚、黑猩猩和大象等大脑容量较大的动物。直到最近，在所有鸟类中，只有公鸡展现出了这项特殊能力。",
+          "en": "The list of animals who can recognize themselves in a mirror isn't long. The skill has mainly been found in animals with large brains, like dolphins, chimpanzees and elephants.",
+          "zh": "能在镜中认出自己的动物名单并不长，这种能力主要见于海豚、黑猩猩和大象等大脑容量较大的动物。",
           "words": [
             {
               "w": "dolphin",
@@ -2360,9 +2542,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "Until recently, among all birds, only roosters had shown this special skill.",
+          "zh": "直到最近，在所有鸟类中，只有公鸡展现出了这项特殊能力。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "Scientists at the University of Bonn in Germany recently ran the \"mark test\" on roosters. During the test, they put a pink triangle on the chest of a rooster and it was allowed to look in a mirror.",
-          "zh": "德国波恩大学的科学家近日对公鸡进行了“标记测试”。测试中，他们在公鸡胸前贴上一个粉色三角形，并允许它照镜子。",
+          "en": "Scientists at the University of Bonn in Germany recently ran the \"mark test\" on roosters.",
+          "zh": "德国波恩大学的科学家近日对公鸡进行了“标记测试”。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "During the test, they put a pink triangle on the chest of a rooster and it was allowed to look in a mirror.",
+          "zh": "测试中，他们在公鸡胸前贴上一个粉色三角形，并允许它照镜子。",
           "words": [
             {
               "w": "triangle",
@@ -2378,8 +2572,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "If the rooster seems to pay attention to the mark, scientists believe the rooster has recognized itself. However, when the rooster looked in a mirror, they didn't seem to notice the mark. The scientists needed a new way to test whether the roosters could recognize themselves.",
-          "zh": "如果公鸡似乎注意到了这个标记，科学家就认为它认出了自己。然而，当公鸡照镜子时，它们似乎并没有留意标记。科学家需要一种新方法来检验公鸡能否认出自己。",
+          "en": "If the rooster seems to pay attention to the mark, scientists believe the rooster has recognized itself.",
+          "zh": "如果公鸡似乎注意到了这个标记，科学家就认为它认出了自己。",
           "words": [
             {
               "w": "pay attention to",
@@ -2389,9 +2583,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "However, when the rooster looked in a mirror, they didn't seem to notice the mark.",
+          "zh": "然而，当公鸡照镜子时，它们似乎并没有留意标记。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "The scientists needed a new way to test whether the roosters could recognize themselves.",
+          "zh": "科学家需要一种新方法来检验公鸡能否认出自己。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "When there's danger—like a hawk flying above—roosters make loud calls to warn nearby chickens. But roosters only make the cries if other chickens can hear them. If they're alone, they remain quiet so the hawk won't see them.",
-          "zh": "当有危险——比如头顶有老鹰盘旋——时，公鸡会发出响亮的叫声提醒附近的鸡群。但只有在其他鸡能听到时，公鸡才会鸣叫示警；如果它们独自一只，就会保持安静，以免被老鹰发现。",
+          "en": "When there's danger—like a hawk (鹰) flying above—roosters make loud calls to warn nearby chickens.",
+          "zh": "当有危险——比如头顶有老鹰盘旋——时，公鸡会发出响亮的叫声提醒附近的鸡群。",
           "words": [
             {
               "w": "hawk",
@@ -2407,7 +2613,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The scientists realized that they could use the shadow of a hawk to test whether or not the roosters thought they were alone—even when they could see \"another\" chicken in a mirror.",
+          "en": "But roosters only make the cries if other chickens can hear them. If they're alone, they remain quiet so the hawk won't see them.",
+          "zh": "但只有在其他鸡能听到时，公鸡才会鸣叫示警；如果它们独自一只，就会保持安静，以免被老鹰发现。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "The scientists realized that they could use the shadow (影子) of a hawk to test whether or not the roosters thought they were alone—even when they could see \"another\" chicken in a mirror.",
           "zh": "科学家意识到，他们可以利用老鹰的影子来测试公鸡是否认为自己处于独处状态——即使它能在镜中看到“另一只”鸡。",
           "words": [
             {
@@ -2419,14 +2631,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "First, the scientists let the roosters spend time getting used to being in a closed space and having a mirror around. Then, they ran several tests by making a hawk shadow appear above a rooster and watching how it reacted.",
-          "zh": "首先，科学家让公鸡花时间适应身处封闭空间且周围有镜子的环境。接着，他们进行了多项测试，在公鸡上方投射老鹰影子并观察它的反应。",
+          "en": "First, the scientists let the roosters spend time getting used to being in a closed space and having a mirror around.",
+          "zh": "首先，科学家让公鸡花时间适应身处封闭空间且周围有镜子的环境。",
           "words": [
             {
               "w": "get used to",
               "pos": "phr.",
               "zh": "习惯于"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Then, they ran several tests by making a hawk shadow appear above a rooster and watching how it reacted (回应).",
+          "zh": "接着，他们进行了多项测试，在公鸡上方投射老鹰影子并观察它的反应。",
+          "words": [
             {
               "w": "react",
               "pos": "v.",
@@ -2436,14 +2655,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "When there was no mirror, the roosters reacted as usual. But when there was a mirror around the closed space, the rooster wasn't fooled into thinking there was another rooster. It remained silent although it saw the hawk shadow. It did this even if there was a rooster hidden behind the mirror.",
-          "zh": "没有镜子时，公鸡像往常一样作出反应。但当封闭空间周围放着镜子时，公鸡并没有被骗去以为有另一只公鸡。尽管看到了鹰影，它依然保持沉默——哪怕镜子后面其实藏着另一只公鸡也是如此。",
+          "en": "When there was no mirror, the roosters reacted as usual.",
+          "zh": "没有镜子时，公鸡像往常一样作出反应。",
           "words": [
             {
               "w": "as usual",
               "pos": "phr.",
               "zh": "像往常一样"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "But when there was a mirror around the closed space, the rooster wasn't fooled into thinking there was another rooster.",
+          "zh": "但当封闭空间周围放着镜子时，公鸡并没有被骗去以为有另一只公鸡。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "It remained silent although it saw the hawk shadow. It did this even if there was a rooster hidden behind the mirror.",
+          "zh": "尽管看到了鹰影，它依然保持沉默——哪怕镜子后面其实藏着另一只公鸡也是如此。",
+          "words": [
             {
               "w": "silent",
               "pos": "adj.",
@@ -2453,8 +2685,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "The scientists say the results show that the roosters knew they were seeing themselves in the mirror, and not other roosters. The scientists believe their finding will encourage other scientists to look for better ways of testing self-recognition in animals.",
-          "zh": "科学家表示，结果表明公鸡知道镜中看到的是自己而非其他公鸡。他们相信这一发现将鼓励更多科研人员探索检测动物自我认知的更佳方法。",
+          "en": "The scientists say the results show that the roosters knew they were seeing themselves in the mirror, and not other roosters.",
+          "zh": "科学家表示，结果表明公鸡知道镜中看到的是自己而非其他公鸡。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "The scientists believe their finding will encourage other scientists to look for better ways of testing self-recognition in animals.",
+          "zh": "他们相信这一发现将鼓励更多科研人员探索检测动物自我认知的更佳方法。",
           "words": [
             {
               "w": "finding",
@@ -2807,8 +3045,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "A good story needs three things: characters, a setting, and a plot. The characters are the people or animals that do things in your story. [[41|The setting is where and when your story takes place.]] The plot is the action that moves your story forward.",
-          "zh": "一个好故事需要三个要素：人物、背景和情节。人物是在故事中行动的人或动物。背景是故事发生的时间和地点。情节则是推动故事向前发展的行动。",
+          "en": "A good story needs three things: characters, a setting, and a plot (情节).",
+          "zh": "一个好故事需要三个要素：人物、背景和情节。",
           "words": [
             {
               "w": "character",
@@ -2828,9 +3066,27 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "The characters are the people or animals that do things in your story.",
+          "zh": "人物是在故事中行动的人或动物。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "[[41|The setting is where and when your story takes place.]]",
+          "zh": "背景是故事发生的时间和地点。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "The plot is the action that moves your story forward.",
+          "zh": "情节则是推动故事向前发展的行动。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "Characters do things to move the plot forward. Where the story is set needs to make sense for both the characters and the plot. The plot involves both the characters and the setting. [[42|These three things work together to make a good story.]]",
-          "zh": "人物的行动推动情节发展，故事设定的背景要同时符合人物和情节，而情节又囊括了人物与背景。这三个要素协同作用，共同构成一个好故事。",
+          "en": "Characters do things to move the plot forward. Where the story is set needs to make sense for both the characters and the plot. The plot involves both the characters and the setting.",
+          "zh": "人物的行动推动情节发展，故事设定的背景要同时符合人物和情节，而情节又囊括了人物与背景。",
           "words": [
             {
               "w": "make sense",
@@ -2845,15 +3101,34 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "[[42|These three things work together to make a good story.]]",
+          "zh": "这三个要素协同作用，共同构成一个好故事。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "Let's imagine your character is an artist who loved to paint. She lived and worked in her studio in a city in the present day. But she realized her paints were missing and she searched for them. Maybe her paints were in her studio the whole time, but that would end the story too quickly with no \"conflict\".",
-          "zh": "假设你的主角是一位热爱绘画的艺术家，生活在现代都市并在画室里工作。但她发现颜料不见了，于是四处寻找。也许颜料一直就在画室里，但那样故事会结束得太快，毫无“冲突”可言。",
+          "en": "Let's imagine your character is an artist who loved to paint. She lived and worked in her studio in a city in the present day.",
+          "zh": "假设你的主角是一位热爱绘画的艺术家，生活在现代都市并在画室里工作。",
           "words": [
             {
               "w": "studio",
               "pos": "n.",
               "zh": "工作室；画室"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "But she realized her paints were missing and she searched for them.",
+          "zh": "但她发现颜料不见了，于是四处寻找。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Maybe her paints were in her studio the whole time, but that would end the story too quickly with no \"conflict (冲突)\".",
+          "zh": "也许颜料一直就在画室里，但那样故事会结束得太快，毫无“冲突”可言。",
+          "words": [
             {
               "w": "conflict",
               "pos": "n.",
@@ -2863,8 +3138,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Instead, let's say someone stole her paints. She had to find out who that person was. [[43|It turned out the person was the artist's sister.]] Now we have conflict—that's when two or more characters want or need different things. Why did the artist's sister steal her paints? Was this the first time? Did the two sisters always fight? Through this plot, we can tell many different kinds of stories.",
-          "zh": "相反，不妨设定是有人偷了她的颜料，她必须找出那个人。结果发现那个人正是画家的姐妹。现在就有了冲突——也就是两个或更多角色想要或需要不同的东西。画家的姐妹为什么要偷颜料？这是第一次吗？姐妹俩总是吵架吗？通过这个情节，我们就能讲出许许多多不同类型的故事。",
+          "en": "Instead, let's say someone stole her paints. She had to find out who that person was.",
+          "zh": "相反，不妨设定是有人偷了她的颜料，她必须找出那个人。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "[[43|It turned out the person was the artist's sister.]]",
+          "zh": "结果发现那个人正是画家的姐妹。",
           "words": [
             {
               "w": "turn out",
@@ -2874,9 +3155,45 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 5,
+          "en": "Now we have conflict—that's when two or more characters want or need different things.",
+          "zh": "现在就有了冲突——也就是两个或更多角色想要或需要不同的东西。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Why did the artist's sister steal her paints?",
+          "zh": "画家的姐妹为什么要偷颜料？",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Was this the first time?",
+          "zh": "这是第一次吗？",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Did the two sisters always fight?",
+          "zh": "姐妹俩总是吵架吗？",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Through this plot, we can tell many different kinds of stories.",
+          "zh": "通过这个情节，我们就能讲出许许多多不同类型的故事。",
+          "words": []
+        },
+        {
           "para": 6,
-          "en": "[[44|There are two important things to remember about writing stories.]] First, writing a story means making a promise to the reader that it will make sense. Do not break that promise. It wouldn't make sense if you suddenly introduced magic or robots because we already said that the story takes place in the present day.",
-          "zh": "写故事有两件重要的事要牢记。首先，写故事意味着向读者承诺故事合乎逻辑，不要打破这一承诺。既然前面已经交代故事发生在现代日常，突然加入魔法或机器人就会显得不合情理。",
+          "en": "[[44|There are two important things to remember about writing stories.]]",
+          "zh": "写故事有两件重要的事要牢记。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "First, writing a story means making a promise to the reader that it will make sense. Do not break that promise.",
+          "zh": "首先，写故事意味着向读者承诺故事合乎逻辑，不要打破这一承诺。",
           "words": [
             {
               "w": "break a promise",
@@ -2886,9 +3203,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 6,
+          "en": "It wouldn't make sense if you suddenly introduced magic or robots because we already said that the story takes place in the present day.",
+          "zh": "既然前面已经交代故事发生在现代日常，突然加入魔法或机器人就会显得不合情理。",
+          "words": []
+        },
+        {
           "para": 7,
-          "en": "[[45|Second, just because your story is made up doesn't mean it's a lie.]] Every story has some truth in it, even if it isn't actually true. In our example above, even though the two sisters aren't real, the idea that sisters sometimes fight is very true.",
-          "zh": "其次，你的故事是虚构的并不意味着它是谎言。每个故事都蕴含一定的真实性，哪怕它并非真实发生。在上面的例子中，尽管这对姐妹并不存在，但姐妹之间偶尔争吵却是十分真实的。",
+          "en": "[[45|Second, just because your story is made up doesn't mean it's a lie.]]",
+          "zh": "其次，你的故事是虚构的并不意味着它是谎言。",
           "words": [
             {
               "w": "made up",
@@ -2898,15 +3221,34 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 7,
+          "en": "Every story has some truth in it, even if it isn't actually true.",
+          "zh": "每个故事都蕴含一定的真实性，哪怕它并非真实发生。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "In our example above, even though the two sisters aren't real, the idea that sisters sometimes fight is very true.",
+          "zh": "在上面的例子中，尽管这对姐妹并不存在，但姐妹之间偶尔争吵却是十分真实的。",
+          "words": []
+        },
+        {
           "para": 8,
-          "en": "And if your story is good enough, you can get it published! It is an amazing feeling to see your story in print.",
-          "zh": "如果你的故事足够精彩，还可以将它出版！看到自己的故事铅字印行是一种奇妙的体验。",
+          "en": "And if your story is good enough, you can get it published!",
+          "zh": "如果你的故事足够精彩，还可以将它出版！",
           "words": [
             {
               "w": "publish",
               "pos": "v.",
               "zh": "出版；发表"
-            },
+            }
+          ]
+        },
+        {
+          "para": 8,
+          "en": "It is an amazing feeling to see your story in print.",
+          "zh": "看到自己的故事铅字印行是一种奇妙的体验。",
+          "words": [
             {
               "w": "in print",
               "pos": "phr.",
@@ -3956,8 +4298,14 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "After the little girl and the boy enjoyed eating an apple together and became friends, the boy asked her about the golden windows. The little girl [[51|nodded]] and said she knew all about them, but that he had misunderstood the house he was looking for.",
-          "zh": "小女孩和男孩一起开心地吃完苹果并成了朋友之后，男孩向她打听起金色窗户的事。小女孩点了点头，说她全都知道，只是他找错了要寻找的那座房子。",
+          "en": "After the little girl and the boy enjoyed eating an apple together and became friends, the boy asked her about the golden windows.",
+          "zh": "小女孩和男孩一起开心地吃完苹果并成了朋友之后，男孩向她打听起金色窗户的事。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "The little girl [[51|nodded]] and said she knew all about them, but that he had misunderstood the house he was looking for.",
+          "zh": "小女孩点了点头，说她全都知道，只是他找错了要寻找的那座房子。",
           "words": [
             {
               "w": "nod",
@@ -4002,14 +4350,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "When they reached the [[55|top]] of the hill, the girl turned and pointed. There, far away, [[56|stood]] a house with windows of clear gold and diamonds, just as he had seen them. And when they looked again, the boy saw that it was his [[57|own]] house.",
-          "zh": "到达山顶后，女孩转过身用手指着远方。就在那遥远的地方，矗立着一座镶着澄澈黄金与钻石般窗户的房子，正如他之前所见。当他们再仔细看时，男孩发现那正是他自己的家。",
+          "en": "When they reached the [[55|top]] of the hill, the girl turned and pointed.",
+          "zh": "到达山顶后，女孩转过身用手指着远方。",
           "words": [
             {
               "w": "stand",
               "pos": "v.",
               "zh": "矗立；坐落"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "There, far away, [[56|stood]] a house with windows of clear gold and diamonds (钻石), just as he had seen them.",
+          "zh": "就在那遥远的地方，矗立着一座镶着澄澈黄金与钻石般窗户的房子，正如他之前所见。",
+          "words": [
             {
               "w": "diamond",
               "pos": "n.",
@@ -4018,9 +4373,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 5,
+          "en": "And when they looked again, the boy saw that it was his [[57|own]] house.",
+          "zh": "当他们再仔细看时，男孩发现那正是他自己的家。",
+          "words": []
+        },
+        {
           "para": 6,
-          "en": "[[58|Before]] he set off on the road, the boy gave her his best pebble. He had carried it for a year in his pocket. He [[59|promised]] to come back to visit her.",
-          "zh": "启程上路前，男孩送给她自己最珍爱的一颗鹅卵石——他已经在口袋里珍藏了一整年。他承诺以后会回来看望她。",
+          "en": "[[58|Before]] he set off on the road, the boy gave her his best pebble (卵石). He had carried it for a year in his pocket.",
+          "zh": "启程上路前，男孩送给她自己最珍爱的一颗鹅卵石——他已经在口袋里珍藏了一整年。",
           "words": [
             {
               "w": "set off",
@@ -4031,7 +4392,14 @@ window.JINAN_PAPERS.push({
               "w": "pebble",
               "pos": "n.",
               "zh": "鹅卵石"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "He [[59|promised]] to come back to visit her.",
+          "zh": "他承诺以后会回来看望她。",
+          "words": [
             {
               "w": "promise",
               "pos": "v.",
@@ -4041,14 +4409,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "By the time the boy arrived at his home, [[60|darkness]] had already fallen. The light from the lamps and the fire shining [[61|through]] the windows made his home nearly as bright as when he had seen the golden windows from the hill top.",
-          "zh": "等男孩回到家时，夜幕已经降临。油灯和壁炉的光芒透过窗户照出来，让他的家几乎和他在山顶望见金窗户时一样明亮。",
+          "en": "By the time the boy arrived at his home, [[60|darkness]] had already fallen.",
+          "zh": "等男孩回到家时，夜幕已经降临。",
           "words": [
             {
               "w": "darkness",
               "pos": "n.",
               "zh": "黑暗；夜幕"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "The light from the lamps and the fire shining [[61|through]] the windows made his home nearly as bright as when he had seen the golden windows from the hill top.",
+          "zh": "油灯和壁炉的光芒透过窗户照出来，让他的家几乎和他在山顶望见金窗户时一样明亮。",
+          "words": [
             {
               "w": "shine through",
               "pos": "phr.",
@@ -4070,8 +4445,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "\"Have you had a good day? And have you learned [[65|anything]]?\" his father asked.",
-          "zh": "“今天过得开心吗？学到什么了吗？”爸爸问道。",
+          "en": "\"Have you had a good day?",
+          "zh": "“今天过得开心吗？",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "And have you learned [[65|anything]]?\" his father asked.",
+          "zh": "学到什么了吗？”爸爸问道。",
           "words": []
         },
         {
@@ -4352,14 +4733,27 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "On a quiet Monday afternoon, the restaurant was almost empty. An old man walked [[66|slowly]] into a restaurant with his cane. His old jacket and shoes made him [[67|unusual]] from the rest of the well-dressed crowd.",
-          "zh": "在一个安静的周一午后，餐馆里几乎空无一人。一位老人拄着拐杖慢慢走了进来。他陈旧的夹克和鞋子让他在其余衣着光鲜的客人们中间显得格外与众不同。",
+          "en": "On a quiet Monday afternoon, the restaurant was almost empty.",
+          "zh": "在一个安静的周一午后，餐馆里几乎空无一人。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "An old man walked [[66|slowly]] into a restaurant with his cane (拐杖).",
+          "zh": "一位老人拄着拐杖慢慢走了进来。",
           "words": [
             {
               "w": "cane",
               "pos": "n.",
               "zh": "拐杖"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "His old jacket and shoes made him [[67|unusual]] from the rest of the well-dressed crowd.",
+          "zh": "他陈旧的夹克和鞋子让他在其余衣着光鲜的客人们中间显得格外与众不同。",
+          "words": [
             {
               "w": "unusual",
               "pos": "adj.",
@@ -4369,8 +4763,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "A young waitress named Mary watched him move towards a table by the window. She [[68|ran]] over to him and said with a smile, \"Here, sir. Let me give you a hand.\" [[69|Without]] saying a word, he gave her a smile.",
-          "zh": "名叫玛丽的年轻女服务员看着他朝靠窗的桌子走去，便跑过去微笑着说：“先生，请这边来，让我帮您一把。”老人一言不发，朝她回以微笑。",
+          "en": "A young waitress named Mary watched him move towards a table by the window. She [[68|ran]] over to him and said with a smile, \"Here, sir. Let me give you a hand.\"",
+          "zh": "名叫玛丽的年轻女服务员看着他朝靠窗的桌子走去，便跑过去微笑着说：“先生，请这边来，让我帮您一把。”",
           "words": [
             {
               "w": "give sb. a hand",
@@ -4386,8 +4780,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "She pulled the chair away from the table and helped him sit down. Then she put [[70|his]] cane against the table so that he could reach it. In a soft, clear voice, he said, \"Thank you, Miss.\"",
-          "zh": "她把椅子从桌旁拉开，扶他坐下，然后把他的拐杖靠在桌边以便他随时能拿到。他轻柔而清晰地说：“谢谢你，小姐。”",
+          "en": "[[69|Without]] saying a word, he gave her a smile.",
+          "zh": "老人一言不发，朝她回以微笑。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "She pulled the chair away from the table and helped him sit down. Then she put [[70|his]] cane against the table so that he could reach it.",
+          "zh": "她把椅子从桌旁拉开，扶他坐下，然后把他的拐杖靠在桌边以便他随时能拿到。",
           "words": [
             {
               "w": "so that",
@@ -4395,6 +4795,12 @@ window.JINAN_PAPERS.push({
               "zh": "以便；为了"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "In a soft, clear voice, he said, \"Thank you, Miss.\"",
+          "zh": "他轻柔而清晰地说：“谢谢你，小姐。”",
+          "words": []
         },
         {
           "para": 3,
@@ -4410,8 +4816,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The old man enjoyed the food. Mary brought him the change [[72|before]] he could stand up to leave. She handed him his cane, and walked with him to the front door. Holding the door open for him, she said, \"Come back and see us, sir!\" The old man turned around and smiled.",
-          "zh": "老人吃得很满意。还没等他起身离开，玛丽就把找零送了过来，递上拐杖并一路陪他走到正门。她替他拉开门说：“先生，欢迎常来！”老人回过头微微一笑。",
+          "en": "The old man enjoyed the food.",
+          "zh": "老人吃得很满意。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Mary brought him the change [[72|before]] he could stand up to leave. She handed him his cane, and walked with him to the front door.",
+          "zh": "还没等他起身离开，玛丽就把找零送了过来，递上拐杖并一路陪他走到正门。",
           "words": [
             {
               "w": "change",
@@ -4426,21 +4838,46 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 4,
+          "en": "Holding the door open for him, she said, \"Come back and see us, sir!\" The old man turned around and smiled.",
+          "zh": "她替他拉开门说：“先生，欢迎常来！”老人回过头微微一笑。",
+          "words": []
+        },
+        {
           "para": 5,
-          "en": "When Mary went to clean his table, she [[73|was shocked]]. Under the plate, she found a business card, a 100-dollar bill and a note. The note said, \"Dear Mary, I respect you very much, and you respect yourself, too. It shows the way you treat others. You [[74|have found]] the secret of happiness.\"",
-          "zh": "玛丽去收拾餐桌时大吃一惊。在盘子下面，她发现了一张名片、一张百元美钞和一张便条。纸条上写着：“亲爱的玛丽，我非常尊重你，你也很自重，这体现在你对待他人的方式中。你已经找到了幸福的秘诀。”",
+          "en": "When Mary went to clean his table, she [[73|was shocked]].",
+          "zh": "玛丽去收拾餐桌时大吃一惊。",
           "words": [
             {
               "w": "be shocked",
               "pos": "phr.",
               "zh": "感到震惊"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Under the plate, she found a business card, a 100-dollar bill and a note.",
+          "zh": "在盘子下面，她发现了一张名片、一张百元美钞和一张便条。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "The note said, \"Dear Mary, I respect you very much, and you respect yourself, too. It shows the way you treat others.",
+          "zh": "纸条上写着：“亲爱的玛丽，我非常尊重你，你也很自重，这体现在你对待他人的方式中。",
+          "words": [
             {
               "w": "respect",
               "pos": "v.",
               "zh": "尊重"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "You [[74|have found]] the secret of happiness.\"",
+          "zh": "你已经找到了幸福的秘诀。”",
+          "words": []
         },
         {
           "para": 6,

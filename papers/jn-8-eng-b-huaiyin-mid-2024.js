@@ -286,8 +286,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "① How often do you exercise in a week? — every day: 35 | 3-5 times: 25 | once-twice: 30 | never: 10",
-          "zh": "① 你一周锻炼几次？——每天：35 人｜3 到 5 次：25 人｜1 到 2 次：30 人｜从不：10 人",
+          "en": "① How often do you exercise in a week? — every day: 35; 3-5 times: 25; once-twice: 30; never: 10",
+          "zh": "① 你一周锻炼几次？——每天：35 人；3 到 5 次：25 人；1 到 2 次：30 人；从不：10 人",
           "words": [
             {
               "w": "how often",
@@ -303,8 +303,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "② What's your favorite sport? — run: 48% | go swimming: 26% | play balls: 22% | others: 4%",
-          "zh": "② 你最喜欢的运动是什么？——跑步：48%｜游泳：26%｜打球：22%｜其他：4%",
+          "en": "② What's your favorite sport? — run: 48%; go swimming: 26%; play balls: 22%; others: 4%",
+          "zh": "② 你最喜欢的运动是什么？——跑步：48%；游泳：26%；打球：22%；其他：4%",
           "words": [
             {
               "w": "go swimming",
@@ -315,8 +315,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "③ How often do you help to do housework? — every day: 35 | often: 40 | sometimes: 20 | never: 5",
-          "zh": "③ 你多久帮忙做一次家务？——每天：35 人｜经常：40 人｜有时：20 人｜从不：5 人",
+          "en": "③ How often do you help to do housework? — every day: 35; often: 40; sometimes: 20; never: 5",
+          "zh": "③ 你多久帮忙做一次家务？——每天：35 人；经常：40 人；有时：20 人；从不：5 人",
           "words": [
             {
               "w": "housework",
@@ -327,8 +327,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "④ What housework do you often help your parents with? — do the dishes: 40% | sweep the floor: 36% | fold the clothes: 22% | others: 2%",
-          "zh": "④ 你经常帮父母做什么家务？——洗碗：40%｜扫地：36%｜叠衣服：22%｜其他：2%",
+          "en": "④ What housework do you often help your parents with? — do the dishes: 40%; sweep the floor: 36%; fold the clothes: 22%; others: 2%",
+          "zh": "④ 你经常帮父母做什么家务？——洗碗：40%；扫地：36%；叠衣服：22%；其他：2%",
           "words": [
             {
               "w": "do the dishes",
@@ -587,8 +587,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "\"Grandma, I'm home!\" Denzel closed the door behind him, put his heavy schoolbag on the sofa, and ran into the kitchen, as he always did after school.",
-          "zh": "“奶奶，我回来了！”Denzel 随手关上门，把沉重的书包放到沙发上，然后像往常放学后一样跑进了厨房。",
+          "en": "\"Grandma, I'm home!\"",
+          "zh": "“奶奶，我回来了！”",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Denzel closed the door behind him, put his heavy schoolbag on the sofa, and ran into the kitchen, as he always did after school.",
+          "zh": "Denzel 随手关上门，把沉重的书包放到沙发上，然后像往常放学后一样跑进了厨房。",
           "words": [
             {
               "w": "schoolbag",
@@ -725,7 +731,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "When he found his grandmother did not respond, Denzel ran to the phone and called 911.",
+          "en": "When he found his grandmother did not <u>respond</u>, Denzel ran to the phone and called 911.",
           "zh": "当发现奶奶没有任何回应时，Denzel 立刻跑向电话拨打了 911 急救电话。",
           "words": [
             {
@@ -737,7 +743,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "As they waited for the paramedics to arrive, the person who answered the phone taught Denzel CPR (心肺复苏).",
+          "en": "As they waited for the <u>paramedics</u> to arrive, the person who answered the phone taught Denzel CPR (心肺复苏).",
           "zh": "在等待急救医护人员赶来的过程中，接听电话的工作人员在电话里教 Denzel 做心肺复苏。",
           "words": [
             {
@@ -1080,8 +1086,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Right? But what do other people think about your generation (一代)?",
-          "zh": "对吗？不过其他人又是如何看待你们这一代人的呢？",
+          "en": "Right?",
+          "zh": "对吗？",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "But what do other people think about your generation (一代)?",
+          "zh": "不过其他人又是如何看待你们这一代人的呢？",
           "words": []
         },
         {
@@ -1190,14 +1202,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Does the face-down generation need a heads-up? Well, probably not.",
-          "zh": "“低头族一代”需要提前敲响警钟吗？其实，或许并不需要。",
+          "en": "Does the face-down generation need a heads-up?",
+          "zh": "“低头族一代”需要提前敲响警钟吗？",
           "words": [
             {
               "w": "heads-up",
               "pos": "n.",
               "zh": "提醒；预警"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Well, probably not.",
+          "zh": "其实，或许并不需要。",
+          "words": [
             {
               "w": "probably",
               "pos": "adv.",
@@ -1592,8 +1611,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Ms Liivand was born in Estonia. As a child, she had health problems, and began swimming to make herself stronger.",
-          "zh": "利万德女士出生在爱沙尼亚。小时候她身体不太好，便开始通过游泳来强健体魄。",
+          "en": "Ms Liivand was born in Estonia.",
+          "zh": "利万德女士出生在爱沙尼亚。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "As a child, she had health problems, and began swimming to make herself stronger.",
+          "zh": "小时候她身体不太好，便开始通过游泳来强健体魄。",
           "words": [
             {
               "w": "health problem",
@@ -3205,7 +3230,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Mishak is a [[52|keeper]] from an elephant rescue (救援) center.",
+          "en": "Mishak is a [[52|keeper (饲养员)]] from an elephant rescue (救援) center.",
           "zh": "米沙克是一家大象救援中心的饲养员。",
           "words": [
             {
@@ -3341,7 +3366,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The center's job is to raise these baby elephants and send them back to the [[60|wild]] step by step.",
+          "en": "The center's job is to raise these baby elephants and send them back to the [[60|wild (野外)]] step by step.",
           "zh": "救援中心的工作就是抚养大这些小象，并一步步将它们送回野外。",
           "words": [
             {
@@ -3452,8 +3477,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Does he need an alarm to wake up? \"Oh, no,\" he says. \"The elephants are our alarms.\"",
-          "zh": "他需要闹钟叫自己起床吗？“哦，不需要，”他说，“小象们就是我们的闹钟。”",
+          "en": "Does he need an alarm to wake up?",
+          "zh": "他需要闹钟叫自己起床吗？",
           "words": [
             {
               "w": "alarm",
@@ -3466,6 +3491,12 @@ window.JINAN_PAPERS.push({
               "zh": "醒来"
             }
           ]
+        },
+        {
+          "para": 6,
+          "en": "\"Oh, no,\" he says. \"The elephants are our alarms.\"",
+          "zh": "“哦，不需要，”他说，“小象们就是我们的闹钟。”",
+          "words": []
         }
       ],
       "passage": [
@@ -3728,8 +3759,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Tears (眼泪) [[66|went]] out of my eyes after I answered a call from my family. However, I just couldn't stop crying.",
-          "zh": "接完家里的电话后，眼泪从我的眼眶里涌了出来。可我就是止不住地哭。",
+          "en": "Tears (眼泪) [[66|went]] out of my eyes after I answered a call from my family.",
+          "zh": "接完家里的电话后，眼泪从我的眼眶里涌了出来。",
           "words": [
             {
               "w": "tear",
@@ -3742,6 +3773,12 @@ window.JINAN_PAPERS.push({
               "zh": "接电话"
             }
           ]
+        },
+        {
+          "para": 1,
+          "en": "However, I just couldn't stop crying.",
+          "zh": "可我就是止不住地哭。",
+          "words": []
         },
         {
           "para": 2,
@@ -3798,14 +3835,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "I also want her to take care of [[70|herself]] and Dad. I will not live [[71|without]] them.",
-          "zh": "我也希望她照顾好自己和爸爸。我离不开他们。",
+          "en": "I also want her to take care of [[70|herself]] and Dad.",
+          "zh": "我也希望她照顾好自己和爸爸。",
           "words": [
             {
               "w": "herself",
               "pos": "pron.",
               "zh": "她自己"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "I will not live [[71|without]] them.",
+          "zh": "我离不开他们。",
+          "words": [
             {
               "w": "without",
               "pos": "prep.",
@@ -3815,8 +3859,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "In my family, we share all the things together. We make a living on our own and we spend time together.",
-          "zh": "在我们家，大家一起分享所有事情。我们靠自己谋生，也珍惜相聚的时光。",
+          "en": "In my family, we share all the things together.",
+          "zh": "在我们家，大家一起分享所有事情。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "We make a living on our own and we spend time together.",
+          "zh": "我们靠自己谋生，也珍惜相聚的时光。",
           "words": [
             {
               "w": "make a living",
@@ -3868,8 +3918,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "When I am with them, I can forget all the [[75|difficulties]] and unhappiness. I love my family.",
-          "zh": "和他们在一起时，我可以忘掉所有的困难与烦恼。我爱我的家人。",
+          "en": "When I am with them, I can forget all the [[75|difficulties]] and unhappiness.",
+          "zh": "和他们在一起时，我可以忘掉所有的困难与烦恼。",
           "words": [
             {
               "w": "difficulty",
@@ -3882,6 +3932,12 @@ window.JINAN_PAPERS.push({
               "zh": "不开心；烦恼"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "I love my family.",
+          "zh": "我爱我的家人。",
+          "words": []
         }
       ],
       "passage": [

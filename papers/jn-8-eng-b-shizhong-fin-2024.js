@@ -44,7 +44,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "heading": true,
-          "en": "The People's Hospital — A Diagnosis (诊断)",
+          "en": "The People's Hospital · A Diagnosis (诊断)",
           "zh": "人民医院 —— 诊断书",
           "words": [
             {
@@ -56,14 +56,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Name: Charles Smith | Sex: Man | Age: 13",
-          "zh": "姓名：查尔斯·史密斯 | 性别：男 | 年龄：13 岁",
+          "en": "Name: Charles Smith; Sex: Man; Age: 13",
+          "zh": "姓名：查尔斯·史密斯；性别：男；年龄：13 岁",
           "words": []
         },
         {
           "para": 2,
-          "en": "Number: 623-450-098 | Address: No. 12, Green Street",
-          "zh": "电话号码：623-450-098 | 地址：格林街 12 号",
+          "en": "Number: 623-450-098; Address: No. 12, Green Street",
+          "zh": "电话号码：623-450-098；地址：格林街 12 号",
           "words": [
             {
               "w": "address",
@@ -74,7 +74,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Illness: Catching a cough and having a fever.",
+          "en": "※ Illness: Catching a cough and having a fever.",
           "zh": "病症：咳嗽并发烧。",
           "words": [
             {
@@ -96,7 +96,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Advice: Take the medicine 2 times a day, after breakfast and dinner.",
+          "en": "※ Advice: Take the medicine 2 times a day, after breakfast and dinner.",
           "zh": "医嘱：每日服药两次，早餐和晚餐后服用。",
           "words": [
             {
@@ -113,7 +113,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Notes: 1. Take medicine on time.",
+          "en": "※ Notes: 1. Take medicine on time.",
           "zh": "注意事项：1. 按时服药。",
           "words": [
             {
@@ -200,8 +200,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Signature: Eric Schulz | Date: May 30, 2024",
-          "zh": "医生签名：埃里克·舒尔茨 | 日期：2024 年 5 月 30 日",
+          "en": "Signature: Eric Schulz; Date: May 30, 2024",
+          "zh": "医生签名：埃里克·舒尔茨；日期：2024 年 5 月 30 日",
           "words": [
             {
               "w": "signature",
@@ -990,7 +990,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "However, if the hair has already stood on end, running can be fatal because it may put the person in danger.",
+          "en": "However, if the hair has already stood on end, running can be <u>fatal</u> because it may put the person in danger.",
           "zh": "但如果头发已经竖起来了，奔跑可能是致命的，因为这可能会让人身处险境。",
           "words": [
             {
@@ -2815,8 +2815,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"The first [[62|rule]] about Cookbook Club is, 'Don't talk about Cookbook Club!' \" she said.",
-          "zh": "“食谱俱乐部的第一条规则就是，‘不要谈论食谱俱乐部！’”她说道。",
+          "en": "\"The first [[62|rule]] about Cookbook Club is, 'Don't talk about Cookbook Club!'",
+          "zh": "“食谱俱乐部的第一条规则就是，‘不要谈论食谱俱乐部！’”",
           "words": [
             {
               "w": "rule",
@@ -2824,6 +2824,12 @@ window.JINAN_PAPERS.push({
               "zh": "规则"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "\" she said.",
+          "zh": "她说道。",
+          "words": []
         },
         {
           "para": 4,
@@ -3533,7 +3539,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The writer of this book, R.J. Palacio, wrote this book [[67|from]]an experience with her son.",
+          "en": "The writer of this book, R.J. Palacio, wrote this book [[67|from]] an experience with her son.",
           "zh": "这本书的作者 R.J. 帕拉西奥是根据自己和儿子的一次经历写下这本书的。",
           "words": [
             {
@@ -3665,7 +3671,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "It is easy for us to judge people by their looks, [[74|but]]we should always try to see the good of others.",
+          "en": "It is easy for us to judge people by their looks, [[74|but]] we should always try to see the good of others.",
           "zh": "我们很容易以貌取人，但我们应该始终努力看到他人的闪光点。",
           "words": [
             {

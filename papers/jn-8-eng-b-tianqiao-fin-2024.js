@@ -83,8 +83,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Hi! I'm Mei Xiang, a panda mother.",
-          "zh": "嗨！我是美香，一位熊猫妈妈。",
+          "en": "Hi!",
+          "zh": "嗨！",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "I'm Mei Xiang, a panda mother.",
+          "zh": "我是美香，一位熊猫妈妈。",
           "words": []
         },
         {
@@ -596,8 +602,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"Give up what I am now? No! No!\"",
-          "zh": "“放弃现在的自己？不！不行！”",
+          "en": "\"Give up what I am now?",
+          "zh": "“放弃现在的自己？",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "No!",
+          "zh": "不！",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "No!\"",
+          "zh": "不行！”",
           "words": []
         },
         {
@@ -1119,7 +1137,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Doctors say that the light from those electronics at night may make you excited before you go to bed.",
+          "en": "Doctors say that the light from <u>those electronics</u> at night may make you excited before you go to bed.",
           "zh": "医生表示，夜间来自那些电子产品的光线可能会让你在睡前变得兴奋。",
           "words": [
             {
@@ -2735,14 +2753,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 9,
-          "en": "\"No [[59|way]]! This old shirt is only worth $2.\" John argued.",
-          "zh": "“绝不可能！这件旧衬衫只值2美元。”约翰争辩道。",
+          "en": "\"No [[59|way]]!",
+          "zh": "“绝不可能！",
           "words": [
             {
               "w": "no way",
               "pos": "phr.",
               "zh": "绝不可能；没门儿"
-            },
+            }
+          ]
+        },
+        {
+          "para": 9,
+          "en": "This old shirt is only worth $2.\" John argued.",
+          "zh": "这件旧衬衫只值2美元。”约翰争辩道。",
+          "words": [
             {
               "w": "be worth",
               "pos": "phr.",
@@ -3703,7 +3728,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 8,
-          "en": "\"But [[73|how]]can you find me?\"",
+          "en": "\"But [[73|how]] can you find me?\"",
           "zh": "“可是你怎么才能找到我呢？”",
           "words": []
         },
@@ -3744,7 +3769,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 10,
-          "en": "But the little girl went [[74|on]]saying, \"Mom, or, I'll become a white cloud and you may become the sky.",
+          "en": "But the little girl went [[74|on]] saying, \"Mom, or, I'll become a white cloud and you may become the sky.",
           "zh": "但小女孩接着说道：“妈妈，或者，我变成一朵白云，你可以变成天空。",
           "words": [
             {

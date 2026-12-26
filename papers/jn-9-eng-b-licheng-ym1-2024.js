@@ -656,8 +656,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "That day, my daughter and I were waiting for our train. We went to buy some drinks, and then we saw the old man.",
-          "zh": "那天，我和女儿正在等火车。我们去买些饮料，就在那时看到了那位老人。",
+          "en": "That day, my daughter and I were waiting for our train.",
+          "zh": "那天，我和女儿正在等火车。",
           "words": [
             {
               "w": "wait for",
@@ -665,6 +665,12 @@ window.JINAN_PAPERS.push({
               "zh": "等待"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "We went to buy some drinks, and then we saw the old man.",
+          "zh": "我们去买些饮料，就在那时看到了那位老人。",
+          "words": []
         },
         {
           "para": 2,
@@ -685,8 +691,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The businessman behind him said impatiently, \"Hey! Can't you be quick? Some of us have a train to catch!\"",
-          "zh": "他身后的一位商人不耐烦地说：“喂！你不能快点吗？我们还有人要赶火车呢！”",
+          "en": "The businessman behind him said impatiently, \"Hey!",
+          "zh": "他身后的一位商人不耐烦地说：“喂！",
           "words": [
             {
               "w": "impatiently",
@@ -694,6 +700,18 @@ window.JINAN_PAPERS.push({
               "zh": "不耐烦地"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "Can't you be quick?",
+          "zh": "你不能快点吗？",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Some of us have a train to catch!\"",
+          "zh": "我们还有人要赶火车呢！”",
+          "words": []
         },
         {
           "para": 2,
@@ -714,14 +732,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "It was my turn. I bought our two drinks and the old man's water as well. We walked up to him and gave him the water with a smile.",
-          "zh": "轮到我了。我买了我们俩的饮料，也顺带买了老人的那瓶水。我们走到他跟前，微笑着把水递给了他。",
+          "en": "It was my turn.",
+          "zh": "轮到我了。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I bought our two drinks and the old man's water as well.",
+          "zh": "我买了我们俩的饮料，也顺带买了老人的那瓶水。",
           "words": [
             {
               "w": "as well",
               "pos": "phr.",
               "zh": "也；同样"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "We walked up to him and gave him the water with a smile.",
+          "zh": "我们走到他跟前，微笑着把水递给了他。",
+          "words": [
             {
               "w": "walk up to",
               "pos": "phr.",
@@ -731,8 +762,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "After walking away, my daughter complained, \"Dad, the old man is so impolite. He didn't even say 'thank you' to us!\"",
-          "zh": "走开之后，女儿抱怨道：“爸爸，那个老人真没礼貌。他甚至都没跟我们说声‘谢谢’！”",
+          "en": "After walking away, my daughter complained, \"Dad, the old man is so impolite.",
+          "zh": "走开之后，女儿抱怨道：“爸爸，那个老人真没礼貌。",
           "words": [
             {
               "w": "complain",
@@ -748,20 +779,39 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "I told her that we did this not to get a \"thank you\" from other people. We just wanted to be nice.",
-          "zh": "我告诉她，我们这样做不是为了换取别人的一句“谢谢”。我们只是想友善待人。",
+          "en": "He didn't even say 'thank you' to us!\"",
+          "zh": "他甚至都没跟我们说声‘谢谢’！”",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I told her that we did this not to get a \"thank you\" from other people.",
+          "zh": "我告诉她，我们这样做不是为了换取别人的一句“谢谢”。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "We just wanted to be nice.",
+          "zh": "我们只是想友善待人。",
           "words": []
         },
         {
           "para": 4,
-          "en": "Now, my daughter always reaches out to help people. She waves, makes eye contact (接触) and says \"hi\" to people on the street.",
-          "zh": "如今，我女儿总是主动向别人伸出援手。在街上，她会挥手、注视对方并微笑着向人打招呼。",
+          "en": "Now, my daughter always reaches out to help people.",
+          "zh": "如今，我女儿总是主动向别人伸出援手。",
           "words": [
             {
               "w": "reach out",
               "pos": "phr.",
               "zh": "伸出援手"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "She waves, makes eye contact (接触) and says \"hi\" to people on the street.",
+          "zh": "在街上，她会挥手、注视对方并微笑着向人打招呼。",
+          "words": [
             {
               "w": "eye contact",
               "pos": "n.",
@@ -771,8 +821,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "She holds doors for people. She scoops up things that other people drop.",
-          "zh": "她会帮别人扶住门。她会帮人捡起掉落的东西。",
+          "en": "She holds doors for people.",
+          "zh": "她会帮别人扶住门。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "She scoops up things that other people drop.",
+          "zh": "她会帮人捡起掉落的东西。",
           "words": [
             {
               "w": "scoop up",
@@ -788,8 +844,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "When I mentioned this recently, she seemed surprised. I asked her why she was so kind all the time.",
-          "zh": "最近我提起这件事时，她显得很惊讶。我问她为什么一直这么善良。",
+          "en": "When I mentioned this recently, she seemed surprised.",
+          "zh": "最近我提起这件事时，她显得很惊讶。",
           "words": [
             {
               "w": "mention",
@@ -797,6 +853,12 @@ window.JINAN_PAPERS.push({
               "zh": "提及；说起"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "I asked her why she was so kind all the time.",
+          "zh": "我问她为什么一直这么善良。",
+          "words": []
         },
         {
           "para": 5,
@@ -1050,8 +1112,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Do you yawn? There are about 20 reasons that scientists think are possible for yawning after research.",
-          "zh": "你会打哈欠吗？科学家经过研究认为，打哈欠大约有 20 种可能的原因。",
+          "en": "Do you yawn?",
+          "zh": "你会打哈欠吗？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "There are about 20 reasons that scientists think are possible for yawning after research.",
+          "zh": "科学家经过研究认为，打哈欠大约有 20 种可能的原因。",
           "words": [
             {
               "w": "possible",
@@ -1079,8 +1147,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "We know that everyone yawns in the same way. First you open your mouth slowly. Your mouth stays open for about five seconds.",
-          "zh": "我们知道每个人打哈欠的方式都一样。首先你会慢慢张开嘴，嘴巴大约保持张开五秒钟。",
+          "en": "We know that everyone yawns in the same way.",
+          "zh": "我们知道每个人打哈欠的方式都一样。",
           "words": [
             {
               "w": "in the same way",
@@ -1091,8 +1159,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "You take in a lot of air and then push it out. Then you quickly close your mouth.",
-          "zh": "你吸入大量空气，然后再把它呼出来。接着你迅速合上嘴。",
+          "en": "First you open your mouth slowly. Your mouth stays open for about five seconds.",
+          "zh": "首先你会慢慢张开嘴，嘴巴大约保持张开五秒钟。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "You take in a lot of air and then push it out.",
+          "zh": "你吸入大量空气，然后再把它呼出来。",
           "words": [
             {
               "w": "take in",
@@ -1103,8 +1177,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "We also know that yawning is contagious. When you see someone yawn, you yawn, too.",
-          "zh": "我们还知道打哈欠具有传染性。当你看见别人打哈欠时，你也会跟着打哈欠。",
+          "en": "Then you quickly close your mouth.",
+          "zh": "接着你迅速合上嘴。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "We also know that yawning is contagious.",
+          "zh": "我们还知道打哈欠具有传染性。",
           "words": [
             {
               "w": "contagious",
@@ -1114,15 +1194,34 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "When you see someone yawn, you yawn, too.",
+          "zh": "当你看见别人打哈欠时，你也会跟着打哈欠。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "Many people say they yawn because they are bored or tired. That might be true. People do often yawn before they sleep and after they wake up.",
-          "zh": "许多人说他们打哈欠是因为无聊或疲倦。这或许没错。人们确实经常在睡前和醒后打哈欠。",
+          "en": "Many people say they yawn because they are bored or tired.",
+          "zh": "许多人说他们打哈欠是因为无聊或疲倦。",
           "words": [
             {
               "w": "bored",
               "pos": "adj.",
               "zh": "无聊的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "That might be true.",
+          "zh": "这或许没错。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "People do often yawn before they sleep and after they wake up.",
+          "zh": "人们确实经常在睡前和醒后打哈欠。",
+          "words": [
             {
               "w": "wake up",
               "pos": "phr.",
@@ -1132,14 +1231,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "However, we know that people also yawn when they are excited or nervous. Olympic runners, for example, often yawn before a race.",
-          "zh": "然而，我们知道人们在兴奋或紧张时也会打哈欠。例如，奥运会径赛运动员就经常在赛前打哈欠。",
+          "en": "However, we know that people also yawn when they are excited or nervous.",
+          "zh": "然而，我们知道人们在兴奋或紧张时也会打哈欠。",
           "words": [
             {
               "w": "nervous",
               "pos": "adj.",
               "zh": "紧张的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Olympic runners, for example, often yawn before a race.",
+          "zh": "例如，奥运会径赛运动员就经常在赛前打哈欠。",
+          "words": [
             {
               "w": "for example",
               "pos": "phr.",
@@ -1149,8 +1255,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Why is that? In 2007, scientists found that a yawn can help a warm brain cool down.",
-          "zh": "这是为什么呢？2007 年，科学家发现打哈欠能帮助发热的大脑降温。",
+          "en": "Why is that?",
+          "zh": "这是为什么呢？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "In 2007, scientists found that a yawn can help a warm brain cool down.",
+          "zh": "2007 年，科学家发现打哈欠能帮助发热的大脑降温。",
           "words": [
             {
               "w": "brain",
@@ -1166,14 +1278,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Some scientists believe that yawning makes you notice things more quickly. When you yawn, you breathe deeply.",
-          "zh": "一些科学家认为，打哈欠能让你更迅速地察觉周围的事物。打哈欠时，你会深深吸一口气。",
+          "en": "Some scientists believe that yawning makes you notice things more quickly.",
+          "zh": "一些科学家认为，打哈欠能让你更迅速地察觉周围的事物。",
           "words": [
             {
               "w": "notice",
               "pos": "v.",
               "zh": "注意到；察觉"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "When you yawn, you breathe deeply.",
+          "zh": "打哈欠时，你会深深吸一口气。",
+          "words": [
             {
               "w": "deeply",
               "pos": "adv.",
@@ -1183,8 +1302,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "You also stretch (强化) the muscles (肌肉) in your face, mouth, and neck. Your eardrums stretch, too. Maybe this helps you to be quicker to notice things.",
-          "zh": "你还会拉伸面部、口腔和颈部的肌肉，你的鼓膜也会随之伸展。也许这有助于你更快地察觉事物。",
+          "en": "You also stretch (强化) the muscles (肌肉) in your face, mouth, and neck. Your eardrums stretch, too.",
+          "zh": "你还会拉伸面部、口腔和颈部的肌肉，你的鼓膜也会随之伸展。",
           "words": [
             {
               "w": "stretch",
@@ -1204,9 +1323,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 4,
+          "en": "Maybe this helps you to be quicker to notice things.",
+          "zh": "也许这有助于你更快地察觉事物。",
+          "words": []
+        },
+        {
           "para": 5,
-          "en": "In some countries, people think yawning is not nice. People put their hands over their mouths to cover a yawn.",
-          "zh": "在一些国家，人们认为打哈欠不礼貌。人们会用手捂住嘴来遮挡哈欠。",
+          "en": "In some countries, people think yawning is not nice.",
+          "zh": "在一些国家，人们认为打哈欠不礼貌。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "People put their hands over their mouths to cover a yawn.",
+          "zh": "人们会用手捂住嘴来遮挡哈欠。",
           "words": [
             {
               "w": "cover",
@@ -1217,8 +1348,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "In other countries, people think yawning is healthy. They think that opening the mouth very big can let good things in. When they breathe out, they think that bad things go out of the body with the air.",
-          "zh": "而在另一些国家，人们觉得打哈欠有益健康。他们认为把嘴张得很大可以让好的东西进入体内；呼气时，不好的东西就会随着空气排出体外。",
+          "en": "In other countries, people think yawning is healthy.",
+          "zh": "而在另一些国家，人们觉得打哈欠有益健康。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "They think that opening the mouth very big can let good things in. When they breathe out, they think that bad things go out of the body with the air.",
+          "zh": "他们认为把嘴张得很大可以让好的东西进入体内；呼气时，不好的东西就会随着空气排出体外。",
           "words": [
             {
               "w": "breathe out",
@@ -1229,8 +1366,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Scientists do not spend much time studying yawning. That is probably because yawning does not hurt. It is just something we do.",
-          "zh": "科学家们并没有花很多时间去研究打哈欠。这大概是因为打哈欠并没有什么害处，它只是我们自然而然会做的事。",
+          "en": "Scientists do not spend much time studying yawning.",
+          "zh": "科学家们并没有花很多时间去研究打哈欠。",
+          "words": []
+        },
+        {
+          "para": 6,
+          "en": "That is probably because yawning does not hurt. It is just something we do.",
+          "zh": "这大概是因为打哈欠并没有什么害处，它只是我们自然而然会做的事。",
           "words": [
             {
               "w": "hurt",
@@ -1478,8 +1621,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Human activity is changing the surface and temperature of our planet. But new research shows it is also changing the sound of oceans and seas.",
-          "zh": "人类活动正在改变我们星球的表面和温度。但新的研究表明，它也在改变海洋的声音。",
+          "en": "Human activity is changing the surface and temperature of our planet.",
+          "zh": "人类活动正在改变我们星球的表面和温度。",
           "words": [
             {
               "w": "surface",
@@ -1492,6 +1635,12 @@ window.JINAN_PAPERS.push({
               "zh": "温度"
             }
           ]
+        },
+        {
+          "para": 1,
+          "en": "But new research shows it is also changing the sound of oceans and seas.",
+          "zh": "但新的研究表明，它也在改变海洋的声音。",
+          "words": []
         },
         {
           "para": 1,
@@ -1512,8 +1661,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Sound travels very far underwater. For fish, sound is a better way to sense their environment than light.",
-          "zh": "声音在水下可以传播得很远。对鱼类来说，声音是比光线更好的感知环境的方式。",
+          "en": "Sound travels very far underwater.",
+          "zh": "声音在水下可以传播得很远。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "For fish, sound is a better way to sense their environment than light.",
+          "zh": "对鱼类来说，声音是比光线更好的感知环境的方式。",
           "words": [
             {
               "w": "sense",
@@ -1529,19 +1684,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "They use sounds to communicate with each other. Sounds also help some ocean animals find food and avoid their hunters. Sounds help fish and other sea animals survive (生存).",
-          "zh": "它们利用声音彼此交流。声音还帮助一些海洋动物寻找食物并躲避捕食者。声音帮助鱼类和其他海洋动物得以生存。",
+          "en": "They use sounds to communicate with each other.",
+          "zh": "它们利用声音彼此交流。",
           "words": [
             {
               "w": "communicate",
               "pos": "v.",
               "zh": "交流；沟通"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Sounds also help some ocean animals find food and avoid their hunters.",
+          "zh": "声音还帮助一些海洋动物寻找食物并躲避捕食者。",
+          "words": [
             {
               "w": "avoid",
               "pos": "v.",
               "zh": "躲避；避免"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Sounds help fish and other sea animals survive (生存).",
+          "zh": "声音帮助鱼类和其他海洋动物得以生存。",
+          "words": [
             {
               "w": "survive",
               "pos": "v.",
@@ -1604,8 +1773,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The Red Sea is one of the world's most important shipping passages. It is full of large ships traveling to Asia, Europe, and Africa.",
-          "zh": "红海是世界上最重要的航运通道之一。那里满是驶往亚洲、欧洲和非洲的大型船只。",
+          "en": "The Red Sea is one of the world's most important shipping passages.",
+          "zh": "红海是世界上最重要的航运通道之一。",
           "words": [
             {
               "w": "passage",
@@ -1616,8 +1785,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Some fish and other animals now avoid the noisiest areas. Also, the overall number of sea animals has gone down by about half since 1970.",
-          "zh": "如今，一些鱼类和其他动物会避开最嘈杂的区域。此外，自 1970 年以来，海洋动物的总数量已经减少了约一半。",
+          "en": "It is full of large ships traveling to Asia, Europe, and Africa.",
+          "zh": "那里满是驶往亚洲、欧洲和非洲的大型船只。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Some fish and other animals now avoid the noisiest areas.",
+          "zh": "如今，一些鱼类和其他动物会避开最嘈杂的区域。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Also, the overall number of sea animals has gone down by about half since 1970.",
+          "zh": "此外，自 1970 年以来，海洋动物的总数量已经减少了约一半。",
           "words": [
             {
               "w": "overall",
@@ -1645,14 +1826,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Experts say that effects (影响) of noise on sea animals are not well understood. However, some studies suggest that noise may cause hearing loss.",
-          "zh": "专家称，噪声对海洋动物的影响尚未得到充分认识。然而，一些研究表明，噪声可能会导致听力丧失。",
+          "en": "Experts say that effects (影响) of noise on sea animals are not well understood.",
+          "zh": "专家称，噪声对海洋动物的影响尚未得到充分认识。",
           "words": [
             {
               "w": "effect",
               "pos": "n.",
               "zh": "影响；效果"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "However, some studies suggest that noise may cause hearing loss.",
+          "zh": "然而，一些研究表明，噪声可能会导致听力丧失。",
+          "words": [
             {
               "w": "hearing loss",
               "pos": "n.",
@@ -1662,8 +1850,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "The stress from human noise might also affect the immune system—an animal's natural defense system. Many sea animals are showing higher levels of stress because of noise.",
-          "zh": "来自人类噪声的压力还可能影响免疫系统——即动物天然的防御系统。许多海洋动物正因噪声而表现出更高水平的应激压力。",
+          "en": "The stress from human noise might also affect the immune system—an animal's natural defense system.",
+          "zh": "来自人类噪声的压力还可能影响免疫系统——即动物天然的防御系统。",
           "words": [
             {
               "w": "immune system",
@@ -1678,9 +1866,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 5,
+          "en": "Many sea animals are showing higher levels of stress because of noise.",
+          "zh": "许多海洋动物正因噪声而表现出更高水平的应激压力。",
+          "words": []
+        },
+        {
           "para": 6,
-          "en": "When people think of threats (威胁) facing the ocean, we often think of climate change, plastics, and overfishing. But noise pollution is another necessary thing we need to be monitoring.",
-          "zh": "当人们想到海洋面临的威胁时，我们往往会想到气候变化、塑料污染和过度捕捞。但噪声污染是另一件我们必须持续监测的重要问题。",
+          "en": "When people think of threats (威胁) facing the ocean, we often think of climate change, plastics, and overfishing.",
+          "zh": "当人们想到海洋面临的威胁时，我们往往会想到气候变化、塑料污染和过度捕捞。",
           "words": [
             {
               "w": "threat",
@@ -1691,7 +1885,14 @@ window.JINAN_PAPERS.push({
               "w": "overfishing",
               "pos": "n.",
               "zh": "过度捕捞"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "But noise pollution is another necessary thing we need to be monitoring.",
+          "zh": "但噪声污染是另一件我们必须持续监测的重要问题。",
+          "words": [
             {
               "w": "monitor",
               "pos": "v.",
@@ -1713,8 +1914,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Sound pollution may be easier to deal with than other ocean threats. You can reduce or turn off sound immediately. It's not like plastics or climate change, which are much harder to undo.",
-          "zh": "与其他海洋威胁相比，声音污染或许更容易应对。你可以立刻减小或关闭声源。它不像塑料污染或气候变化那样更难消除后果。",
+          "en": "Sound pollution may be easier to deal with than other ocean threats.",
+          "zh": "与其他海洋威胁相比，声音污染或许更容易应对。",
           "words": [
             {
               "w": "deal with",
@@ -1722,16 +1923,29 @@ window.JINAN_PAPERS.push({
               "zh": "处理；应对"
             },
             {
-              "w": "immediately",
-              "pos": "adv.",
-              "zh": "立刻；马上"
-            },
-            {
               "w": "undo",
               "pos": "v.",
               "zh": "消除；撤销"
             }
           ]
+        },
+        {
+          "para": 6,
+          "en": "You can reduce or turn off sound immediately.",
+          "zh": "你可以立刻减小或关闭声源。",
+          "words": [
+            {
+              "w": "immediately",
+              "pos": "adv.",
+              "zh": "立刻；马上"
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "It's not like plastics or climate change, which are much harder to undo.",
+          "zh": "它不像塑料污染或气候变化那样更难消除后果。",
+          "words": []
         }
       ],
       "passage": [
@@ -1942,14 +2156,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "And those who volunteered were 66% more likely to be considered doing well in general. Kids aged 12 and older who volunteered were 25% less likely to have anxiety (焦虑) than those who didn't.",
-          "zh": "参加志愿服务的孩子在整体上被认为状态良好的可能性高出 66%。12 岁及以上参与志愿服务的孩子出现焦虑的可能性比未参与者低 25%。",
+          "en": "And those who volunteered were 66% more likely to be considered doing well in general.",
+          "zh": "参加志愿服务的孩子在整体上被认为状态良好的可能性高出 66%。",
           "words": [
             {
               "w": "in general",
               "pos": "phr.",
               "zh": "总体上；一般而言"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Kids aged 12 and older who volunteered were 25% less likely to have anxiety (焦虑) than those who didn't.",
+          "zh": "12 岁及以上参与志愿服务的孩子出现焦虑的可能性比未参与者低 25%。",
+          "words": [
             {
               "w": "anxiety",
               "pos": "n.",
@@ -1959,8 +2180,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The findings come from survey data (数据) provided by the parents of 50,000 kids in the United States ages 6 to 17. [[42|About half of those parents reported that their kids did volunteer work.]]",
-          "zh": "这些发现来自美国 5 万名 6 至 17 岁儿童家长提供的调查数据。大约一半的家长报告说他们的孩子做过志愿工作。",
+          "en": "The findings come from survey data (数据) provided by the parents of 50,000 kids in the United States ages 6 to 17.",
+          "zh": "这些发现来自美国 5 万名 6 至 17 岁儿童家长提供的调查数据。",
           "words": [
             {
               "w": "finding",
@@ -1975,9 +2196,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "[[42|About half of those parents reported that their kids did volunteer work.]]",
+          "zh": "大约一半的家长报告说他们的孩子做过志愿工作。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "Studies like this have limitations (局限性). Parents answered questions about their kids' health and community service activities.",
-          "zh": "这类研究存在局限性。由家长来回答关于孩子健康和社区服务活动的问题。",
+          "en": "Studies like this have limitations (局限性).",
+          "zh": "这类研究存在局限性。",
           "words": [
             {
               "w": "limitation",
@@ -1988,8 +2215,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "But a parent might not know if their children experience anxiety or consider themselves to be healthy. [[43|This type of data also can't prove cause and effect.]]",
-          "zh": "但家长可能并不知道孩子是否正在经历焦虑，或者是否认为自己健康。这类数据也无法证明因果关系。",
+          "en": "Parents answered questions about their kids' health and community service activities.",
+          "zh": "由家长来回答关于孩子健康和社区服务活动的问题。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "But a parent might not know if their children experience anxiety or consider themselves to be healthy.",
+          "zh": "但家长可能并不知道孩子是否正在经历焦虑，或者是否认为自己健康。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "[[43|This type of data also can't prove cause and effect.]]",
+          "zh": "这类数据也无法证明因果关系。",
           "words": [
             {
               "w": "prove",
@@ -2005,14 +2244,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "It can only uncover connections. So it's impossible to say for sure that volunteering leads to better mental and physical health.",
-          "zh": "它只能揭示两者之间的关联。因此无法确切断言志愿服务直接带来了更好的身心健康。",
+          "en": "It can only uncover connections.",
+          "zh": "它只能揭示两者之间的关联。",
           "words": [
             {
               "w": "uncover",
               "pos": "v.",
               "zh": "揭示；发现"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "So it's impossible to say for sure that volunteering leads to better mental and physical health.",
+          "zh": "因此无法确切断言志愿服务直接带来了更好的身心健康。",
+          "words": [
             {
               "w": "lead to",
               "pos": "phr.",
@@ -2022,8 +2268,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "[[44|But the data comes at an important time for youth mental health.]] In recent years, more and more young people are suffering from anxiety.",
-          "zh": "但这些数据出现在关注青少年心理健康的一个重要时期。近年来，越来越多的年轻人正在遭受焦虑的困扰。",
+          "en": "[[44|But the data comes at an important time for youth mental health.]]",
+          "zh": "但这些数据出现在关注青少年心理健康的一个重要时期。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "In recent years, more and more young people are suffering from anxiety.",
+          "zh": "近年来，越来越多的年轻人正在遭受焦虑的困扰。",
           "words": [
             {
               "w": "suffer from",
@@ -2034,14 +2286,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "So there's a clear need for convenient and useful mental health resources. Giving back to the community may be one such resource.",
-          "zh": "因此，显然需要便捷有效的心理健康资源。回馈社区或许就是这样一种资源。",
+          "en": "So there's a clear need for convenient and useful mental health resources.",
+          "zh": "因此，显然需要便捷有效的心理健康资源。",
           "words": [
             {
               "w": "resource",
               "pos": "n.",
               "zh": "资源"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Giving back to the community may be one such resource.",
+          "zh": "回馈社区或许就是这样一种资源。",
+          "words": [
             {
               "w": "give back to",
               "pos": "phr.",
@@ -2051,8 +2310,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Previous research has also found connections between volunteering and well-being among adults. Serving the community seems to help people feel a sense of purpose.",
-          "zh": "先前的研究也发现，成年人的志愿服务与幸福健康之间存在关联。服务社区似乎有助于人们感受到目标感。",
+          "en": "Previous research has also found connections between volunteering and well-being among adults.",
+          "zh": "先前的研究也发现，成年人的志愿服务与幸福健康之间存在关联。",
           "words": [
             {
               "w": "previous",
@@ -2068,8 +2327,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "[[45|And it makes them feel connected to those around them.]] Generosity has also been shown to boost happiness and improve physical health. It might be a practice worth developing.",
-          "zh": "而且它能让他们感到与周围的人紧密相连。慷慨助人也被证明能提升幸福感并改善身体健康。这或许是一个值得养成的习惯。",
+          "en": "Serving the community seems to help people feel a sense of purpose.",
+          "zh": "服务社区似乎有助于人们感受到目标感。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "[[45|And it makes them feel connected to those around them.]]",
+          "zh": "而且它能让他们感到与周围的人紧密相连。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Generosity has also been shown to boost happiness and improve physical health.",
+          "zh": "慷慨助人也被证明能提升幸福感并改善身体健康。",
           "words": [
             {
               "w": "generosity",
@@ -2082,6 +2353,12 @@ window.JINAN_PAPERS.push({
               "zh": "提升；促进"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "It might be a practice worth developing.",
+          "zh": "这或许是一个值得养成的习惯。",
+          "words": []
         }
       ],
       "passage": [
@@ -3095,8 +3372,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The goal was to get it to fly as far as possible. I had many [[52|skills]] of making paper planes, so I made the best plane I could and it flew pretty [[53|far]].",
-          "zh": "目标是让它飞得尽可能远。我掌握了许多折纸飞机的技巧，因此折出了自己所能做的最好的一架飞机，它飞得相当远。",
+          "en": "The goal was to get it to fly as far as possible.",
+          "zh": "目标是让它飞得尽可能远。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "I had many [[52|skills]] of making paper planes, so I made the best plane I could and it flew pretty [[53|far]].",
+          "zh": "我掌握了许多折纸飞机的技巧，因此折出了自己所能做的最好的一架飞机，它飞得相当远。",
           "words": [
             {
               "w": "skill",
@@ -3107,8 +3390,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "One guy made the greatest, yet the [[54|simplest]] paper plane. He stood there at the starting line with a normal piece of paper.",
-          "zh": "有个男生做出了最厉害却也是最简单的“纸飞机”。他手里只拿着一张普通的纸站在起跑线上。",
+          "en": "One guy made the greatest, yet the [[54|simplest]] paper plane.",
+          "zh": "有个男生做出了最厉害却也是最简单的“纸飞机”。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "He stood there at the starting line with a normal piece of paper.",
+          "zh": "他手里只拿着一张普通的纸站在起跑线上。",
           "words": [
             {
               "w": "starting line",
@@ -3119,14 +3408,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Some classmates stretched their necks while [[55|laughing]] at him. Moments later, he took that piece of paper, made it into a [[56|ball]], and threw it down the hallway.",
-          "zh": "一些同学伸长脖子一边看一边嘲笑他。片刻之后，他把那张纸揉成了一个纸球，顺着走廊扔了出去。",
+          "en": "Some classmates stretched their necks while [[55|laughing]] at him.",
+          "zh": "一些同学伸长脖子一边看一边嘲笑他。",
           "words": [
             {
               "w": "stretch",
               "pos": "v.",
               "zh": "伸长；伸展"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Moments later, he took that piece of paper, made it into a [[56|ball]], and threw it down the hallway.",
+          "zh": "片刻之后，他把那张纸揉成了一个纸球，顺着走廊扔了出去。",
+          "words": [
             {
               "w": "hallway",
               "pos": "n.",
@@ -3136,14 +3432,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "We were so [[57|surprised]] by what he had done. We never [[58|expected]] things to happen like this. All of us were [[59|beaten]] easily by him. Some of the students got mad and said that it was unfair.",
-          "zh": "我们对他的做法感到无比惊讶。我们从未料到事情会这样发展。我们所有人都被他轻松打败了。有些同学很生气，说这不公平。",
+          "en": "We were so [[57|surprised]] by what he had done.",
+          "zh": "我们对他的做法感到无比惊讶。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "We never [[58|expected]] things to happen like this.",
+          "zh": "我们从未料到事情会这样发展。",
           "words": [
             {
               "w": "expect",
               "pos": "v.",
               "zh": "预料；期待"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "All of us were [[59|beaten]] easily by him.",
+          "zh": "我们所有人都被他轻松打败了。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Some of the students got mad and said that it was unfair.",
+          "zh": "有些同学很生气，说这不公平。",
+          "words": [
             {
               "w": "unfair",
               "pos": "adj.",
@@ -3153,8 +3468,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The physics teacher said, \"How so? He didn't do anything wrong [[60|though]] a paper ball is different. It is indeed (确实) a shape.\"",
-          "zh": "物理老师说：“怎么会呢？尽管纸球与众不同，但他并没有做错任何事。它确实是一种形状啊。”",
+          "en": "The physics teacher said, \"How so?",
+          "zh": "物理老师说：“怎么会呢？",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "He didn't do anything wrong [[60|though]] a paper ball is different.",
+          "zh": "尽管纸球与众不同，但他并没有做错任何事。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "It is indeed (确实) a shape.\"",
+          "zh": "它确实是一种形状啊。”",
           "words": [
             {
               "w": "indeed",
@@ -3165,14 +3492,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Yes, the boy didn't cheat. He just [[61|completed]] the task in a creative way. In our life, what we are taught [[62|turns into]] our experience. We do everything according to it.",
-          "zh": "是的，那个男孩并没有作弊，他只是以富有创意的方式完成了任务。在生活中，我们所学到的东西会转化为我们的经验，我们凡事都照着经验去做。",
+          "en": "Yes, the boy didn't cheat. He just [[61|completed]] the task in a creative way.",
+          "zh": "是的，那个男孩并没有作弊，他只是以富有创意的方式完成了任务。",
           "words": [
             {
               "w": "complete",
               "pos": "v.",
               "zh": "完成"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "In our life, what we are taught [[62|turns into]] our experience. We do everything according to it.",
+          "zh": "在生活中，我们所学到的东西会转化为我们的经验，我们凡事都照着经验去做。",
+          "words": [
             {
               "w": "turn into",
               "pos": "phr.",
@@ -3182,14 +3516,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "However, what we learned gets in the way of our development at some point. It really keeps us from [[63|forming]] new ideas and destroys our creativity.",
-          "zh": "然而，在某个阶段，我们学到的东西反而会阻碍我们的发展。它真的会阻止我们形成新想法，并扼杀我们的创造力。",
+          "en": "However, what we learned gets in the way of our development at some point.",
+          "zh": "然而，在某个阶段，我们学到的东西反而会阻碍我们的发展。",
           "words": [
             {
               "w": "get in the way of",
               "pos": "phr.",
               "zh": "妨碍；挡……的路"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "It really keeps us from [[63|forming]] new ideas and destroys our creativity.",
+          "zh": "它真的会阻止我们形成新想法，并扼杀我们的创造力。",
+          "words": [
             {
               "w": "destroy",
               "pos": "v.",
@@ -3199,14 +3540,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "So it is truly [[64|necessary]] for us to learn to think outside the box. Then we may discover much easier methods which produce a better [[65|result]]. Just like the boy in the story, we are supposed to think creatively.",
-          "zh": "因此，对我们而言，学会跳出思维定式确实非常必要。那样我们就能发现更简便的方法，从而取得更好的结果。正如故事中的男孩一样，我们应当富有创造力地思考。",
+          "en": "So it is truly [[64|necessary]] for us to learn to think outside the box.",
+          "zh": "因此，对我们而言，学会跳出思维定式确实非常必要。",
           "words": [
             {
               "w": "think outside the box",
               "pos": "phr.",
               "zh": "跳出思维定式"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Then we may discover much easier methods which produce a better [[65|result]].",
+          "zh": "那样我们就能发现更简便的方法，从而取得更好的结果。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Just like the boy in the story, we are supposed to think creatively.",
+          "zh": "正如故事中的男孩一样，我们应当富有创造力地思考。",
+          "words": [
             {
               "w": "be supposed to",
               "pos": "phr.",
@@ -3458,8 +3812,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Last Sunday, I had a perfect day! My aunt came to my home [[66|with]] her six-year-old daughter Alice in the morning.",
-          "zh": "上周日，我度过了完美的一天！上午，我姑姑带着她六岁的女儿爱丽丝来到我家。",
+          "en": "Last Sunday, I had a perfect day!",
+          "zh": "上周日，我度过了完美的一天！",
           "words": [
             {
               "w": "perfect",
@@ -3470,8 +3824,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "While my aunt was talking with my mom at home, my cousin felt a bit [[67|bored]]. So I took Alice to the park near my home.",
-          "zh": "姑姑和妈妈在家聊天时，我表妹觉得有点无聊。于是我带爱丽丝去了我家附近的公园。",
+          "en": "My aunt came to my home [[66|with]] her six-year-old daughter Alice in the morning.",
+          "zh": "上午，我姑姑带着她六岁的女儿爱丽丝来到我家。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "While my aunt was talking with my mom at home, my cousin felt a bit [[67|bored]].",
+          "zh": "姑姑和妈妈在家聊天时，我表妹觉得有点无聊。",
           "words": [
             {
               "w": "bored",
@@ -3482,8 +3842,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "There we bought two kites and started flying [[68|them]]. While we were doing that, Alice jumped up and down and I knew she was truly having great fun.",
-          "zh": "在那里我们买了两个风筝，并开始放了起来。放风筝时，爱丽丝高兴得跳上跳下，我知道她真的玩得非常开心。",
+          "en": "So I took Alice to the park near my home.",
+          "zh": "于是我带爱丽丝去了我家附近的公园。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "There we bought two kites and started flying [[68|them]].",
+          "zh": "在那里我们买了两个风筝，并开始放了起来。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "While we were doing that, Alice jumped up and down and I knew she was truly having great fun.",
+          "zh": "放风筝时，爱丽丝高兴得跳上跳下，我知道她真的玩得非常开心。",
           "words": [
             {
               "w": "jump up and down",
@@ -3499,8 +3871,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Later, we [[69|sat]] down on a bench and looked at the gardens. As we were sitting there, Alice looked up at me and said, \"What [[70|a]] great day today!\"",
-          "zh": "后来，我们坐在长椅上欣赏花园。正坐着时，爱丽丝抬头看着我说：“今天真是美好的一天啊！”",
+          "en": "Later, we [[69|sat]] down on a bench and looked at the gardens.",
+          "zh": "后来，我们坐在长椅上欣赏花园。",
           "words": [
             {
               "w": "bench",
@@ -3511,8 +3883,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "I smiled at her and agreed. We did something quite common, yet we were very happy.",
-          "zh": "我对她笑了笑，表示赞同。我们做的只是再平常不过的事，却感到非常快乐。",
+          "en": "As we were sitting there, Alice looked up at me and said, \"What [[70|a]] great day today!\"",
+          "zh": "正坐着时，爱丽丝抬头看着我说：“今天真是美好的一天啊！”",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "I smiled at her and agreed.",
+          "zh": "我对她笑了笑，表示赞同。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "We did something quite common, yet we were very happy.",
+          "zh": "我们做的只是再平常不过的事，却感到非常快乐。",
           "words": [
             {
               "w": "common",
@@ -3523,8 +3907,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Many people wait for their \"best days\". But I think today is our perfect day. As adults, we often make plans [[71|carefully]] in order to have a great day.",
-          "zh": "许多人都在等待自己“最好的日子”，但我认为今天就是我们完美的一天。作为成年人，为了度过美好的一天，我们常常精心制订计划。",
+          "en": "Many people wait for their \"best days\". But I think today is our perfect day.",
+          "zh": "许多人都在等待自己“最好的日子”，但我认为今天就是我们完美的一天。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "As adults, we often make plans [[71|carefully]] in order to have a great day.",
+          "zh": "作为成年人，为了度过美好的一天，我们常常精心制订计划。",
           "words": [
             {
               "w": "adult",
@@ -3540,8 +3930,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Some people think that making a lot of money [[72|will make]] them have a nice day. I think we should be more like [[73|children]].",
-          "zh": "有些人认为赚很多钱会让他们拥有愉快的一天。但我认为我们应该更像孩子一样。",
+          "en": "Some people think that making a lot of money [[72|will make]] them have a nice day.",
+          "zh": "有些人认为赚很多钱会让他们拥有愉快的一天。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "I think we should be more like [[73|children]].",
+          "zh": "但我认为我们应该更像孩子一样。",
           "words": [
             {
               "w": "child",
@@ -3552,8 +3948,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "They don't think about money [[74|or]] what will happen tomorrow. They really live in the moment and enjoy the moment!",
-          "zh": "他们不会去想金钱，也不会担忧明天会发生什么。他们真正地活在当下、享受此刻！",
+          "en": "They don't think about money [[74|or]] what will happen tomorrow.",
+          "zh": "他们不会去想金钱，也不会担忧明天会发生什么。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "They really live in the moment and enjoy the moment!",
+          "zh": "他们真正地活在当下、享受此刻！",
           "words": [
             {
               "w": "live in the moment",
@@ -3564,14 +3966,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "We often hear the expression that we should live in the present. Yesterday is a history. Tomorrow is a mystery.",
-          "zh": "我们常听到“应当活在当下”这样的说法。昨天已成为历史，明天仍是个谜。",
+          "en": "We often hear the expression that we should live in the present.",
+          "zh": "我们常听到“应当活在当下”这样的说法。",
           "words": [
             {
               "w": "expression",
               "pos": "n.",
               "zh": "表达；说法"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Yesterday is a history. Tomorrow is a mystery.",
+          "zh": "昨天已成为历史，明天仍是个谜。",
+          "words": [
             {
               "w": "mystery",
               "pos": "n.",
@@ -3581,8 +3990,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Today is a gift. That's why it [[75|is called]] present. So seize the day!",
-          "zh": "今天是一份礼物。这就是为什么它被称为“present（当下/礼物）”。所以，把握今天吧！",
+          "en": "Today is a gift.",
+          "zh": "今天是一份礼物。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "That's why it [[75|is called]] present.",
+          "zh": "这就是为什么它被称为“present（当下/礼物）”。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "So seize the day!",
+          "zh": "所以，把握今天吧！",
           "words": [
             {
               "w": "seize",

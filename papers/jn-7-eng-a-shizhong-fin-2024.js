@@ -1182,14 +1182,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "David is looking at his new sports shoes. They are the [[26|third]] pair he gets this term. The first [[27|pair]] is red and the second one is blue. Now he has the black shoes. “Next time I want white ones,” David thinks.",
-          "zh": "大卫正看着他的新运动鞋。这是他这学期得到的第三双鞋。第一双是红色的，第二双是蓝色的。现在他有了这双黑鞋。“下次我想要白色的，”大卫心想。",
+          "en": "David is looking at his new sports shoes.",
+          "zh": "大卫正看着他的新运动鞋。",
           "words": [
             {
               "w": "sports shoes",
               "pos": "n.",
               "zh": "运动鞋"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "They are the [[26|third]] pair he gets this term.",
+          "zh": "这是他这学期得到的第三双鞋。",
+          "words": [
             {
               "w": "pair",
               "pos": "n.",
@@ -1203,9 +1210,27 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "The first [[27|pair]] is red and the second one is blue.",
+          "zh": "第一双是红色的，第二双是蓝色的。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Now he has the black shoes.",
+          "zh": "现在他有了这双黑鞋。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "“Next time I want white ones,” David thinks.",
+          "zh": "“下次我想要白色的，”大卫心想。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "David's parents are [[28|busy]]. They don't have much time to be [[29|with]] David. They feel sorry for that, [[30|so]] they buy a lot of things he wants for him.",
-          "zh": "大卫的父母很忙，没有多少时间陪伴大卫。他们对此感到抱歉，所以给他买了很多他想要的东西。",
+          "en": "David's parents are [[28|busy]]. They don't have much time to be [[29|with]] David.",
+          "zh": "大卫的父母很忙，没有多少时间陪伴大卫。",
           "words": [
             {
               "w": "busy",
@@ -1216,7 +1241,14 @@ window.JINAN_PAPERS.push({
               "w": "be with sb.",
               "pos": "phr.",
               "zh": "陪伴某人；和某人在一起"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "They feel sorry for that, [[30|so]] they buy a lot of things he wants for him.",
+          "zh": "他们对此感到抱歉，所以给他买了很多他想要的东西。",
+          "words": [
             {
               "w": "feel sorry for",
               "pos": "phr.",
@@ -1226,19 +1258,39 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Then David sees his classmate Frank's pencil box. Frank's parents have good jobs and they live a rich life. Why does Frank use a(an) [[31|old]] pencil box? David doesn't understand.",
-          "zh": "随后大卫看到了同学弗兰克的铅笔盒。弗兰克的父母有好工作，他们过着富裕的生活。为什么弗兰克却用一个旧铅笔盒呢？大卫不理解。",
+          "en": "Then David sees his classmate Frank's pencil box.",
+          "zh": "随后大卫看到了同学弗兰克的铅笔盒。",
+          "words": [
+            {
+              "w": "pencil box",
+              "pos": "n.",
+              "zh": "铅笔盒"
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Frank's parents have good jobs and they live a rich life.",
+          "zh": "弗兰克的父母有好工作，他们过着富裕的生活。",
           "words": [
             {
               "w": "rich",
               "pos": "adj.",
               "zh": "富裕的"
-            },
-            {
-              "w": "pencil box",
-              "pos": "n.",
-              "zh": "铅笔盒"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Why does Frank use a(an) [[31|old]] pencil box?",
+          "zh": "为什么弗兰克却用一个旧铅笔盒呢？",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "David doesn't understand.",
+          "zh": "大卫不理解。",
+          "words": [
             {
               "w": "understand",
               "pos": "v.",
@@ -1248,8 +1300,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "“Hey, Frank,” David says. “Why don't you buy a new pencil box? [[32|This]] one is so old.”",
-          "zh": "“嘿，弗兰克，”大卫说，“你为什么不买一个新铅笔盒呢？这个太旧了。”",
+          "en": "“Hey, Frank,” David says. “Why don't you buy a new pencil box?",
+          "zh": "“嘿，弗兰克，”大卫说，“你为什么不买一个新铅笔盒呢？",
           "words": [
             {
               "w": "Why don't you ...?",
@@ -1257,6 +1309,12 @@ window.JINAN_PAPERS.push({
               "zh": "你为什么不……呢？"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "[[32|This]] one is so old.”",
+          "zh": "这个太旧了。”",
+          "words": []
         },
         {
           "para": 4,
@@ -1295,14 +1353,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "David is surprised. Frank is doing a really great [[35|thing]]. Then he starts thinking: Does he really need those new shoes, clothes and toys?",
-          "zh": "大卫感到很惊讶。弗兰克正在做一件非常了不起的事。接着他开始反思：自己真的需要那些新鞋、新衣服和玩具吗？",
+          "en": "David is surprised.",
+          "zh": "大卫感到很惊讶。",
           "words": [
             {
               "w": "surprised",
               "pos": "adj.",
               "zh": "惊讶的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "Frank is doing a really great [[35|thing]].",
+          "zh": "弗兰克正在做一件非常了不起的事。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "Then he starts thinking: Does he really need those new shoes, clothes and toys?",
+          "zh": "接着他开始反思：自己真的需要那些新鞋、新衣服和玩具吗？",
+          "words": [
             {
               "w": "start doing",
               "pos": "phr.",
@@ -1769,14 +1840,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "January is a busy month for Lingling. Let's have a look at her schedule.",
-          "zh": "一月对玲玲来说是一个忙碌的月份。让我们看看她的日程表吧。",
+          "en": "January is a busy month for Lingling.",
+          "zh": "一月对玲玲来说是一个忙碌的月份。",
           "words": [
             {
               "w": "January",
               "pos": "n.",
               "zh": "一月"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Let's have a look at her schedule.",
+          "zh": "让我们看看她的日程表吧。",
+          "words": [
             {
               "w": "schedule",
               "pos": "n.",
@@ -1786,8 +1864,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "**Jan. 1st:** Go to my grandparents' home with my dad, mom and sister in the morning and have the New Year's party.",
-          "zh": "**1 月 1 日**：上午和爸爸、妈妈及妹妹/姐姐一起去爷爷奶奶家并举行新年聚会。",
+          "en": "Jan. 1st: Go to my grandparents' home with my dad, mom and sister in the morning and have the New Year's party.",
+          "zh": "1 月 1 日：上午和爸爸、妈妈及妹妹/姐姐一起去爷爷奶奶家并举行新年聚会。",
           "words": [
             {
               "w": "New Year's party",
@@ -1798,8 +1876,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "**Jan. 5th:** Celebrate my school's 60th birthday in the school hall.",
-          "zh": "**1 月 5 日**：在学校礼堂庆祝学校 60 周年校庆。",
+          "en": "Jan. 5th: Celebrate my school's 60th birthday in the school hall.",
+          "zh": "1 月 5 日：在学校礼堂庆祝学校 60 周年校庆。",
           "words": [
             {
               "w": "celebrate",
@@ -1815,8 +1893,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "**Jan. 10th:** Go to buy a CD for my cousin Dadong in the afternoon. This Thursday is his 12th birthday.",
-          "zh": "**1 月 10 日**：下午去给表弟大东买一张 CD。这个星期四是他的 12 岁生日。",
+          "en": "Jan. 10th: Go to buy a CD for my cousin Dadong in the afternoon.",
+          "zh": "1 月 10 日：下午去给表弟大东买一张 CD。",
           "words": [
             {
               "w": "cousin",
@@ -1827,8 +1905,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "**Jan. 14th:** Go to see a film about history with my good friend Meimei and then have lunch in a restaurant.",
-          "zh": "**1 月 14 日**：和好朋友梅梅去看一部关于历史的电影，然后在餐馆吃午饭。",
+          "en": "This Thursday is his 12th birthday.",
+          "zh": "这个星期四是他的 12 岁生日。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Jan. 14th: Go to see a film about history with my good friend Meimei and then have lunch in a restaurant.",
+          "zh": "1 月 14 日：和好朋友梅梅去看一部关于历史的电影，然后在餐馆吃午饭。",
           "words": [
             {
               "w": "see a film",
@@ -1844,8 +1928,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "**Jan. 28th:** My winter holiday begins!",
-          "zh": "**1 月 28 日**：我的寒假开始了！",
+          "en": "Jan. 28th: My winter holiday begins!",
+          "zh": "1 月 28 日：我的寒假开始了！",
           "words": [
             {
               "w": "winter holiday",
@@ -1861,8 +1945,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "**Jan. 31st:** Help Mom clean the house at home for the coming Spring Festival all day.",
-          "zh": "**1 月 31 日**：整天在家帮妈妈打扫房间，迎接即将到来的春节。",
+          "en": "Jan. 31st: Help Mom clean the house at home for the coming Spring Festival all day.",
+          "zh": "1 月 31 日：整天在家帮妈妈打扫房间，迎接即将到来的春节。",
           "words": [
             {
               "w": "clean the house",
@@ -2126,19 +2210,33 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "**Xinhua Bookshop** — Address: No. 885, Jiefang Road. Opening hours: 8:00 a.m. — 5:00 p.m., Monday to Friday; 9:00 a.m. — 6:00 p.m., Saturday to Sunday. Sales Promotion: Get a free notebook on Saturday and Sunday if you buy a book.",
-          "zh": "**新华书店**——地址：解放路 885 号。营业时间：周一至周五 上午 8:00—下午 5:00；周六至周日 上午 9:00—下午 6:00。促销活动：周六和周日买书免费送笔记本一本。",
+          "en": "Xinhua Bookshop — Address: No. 885, Jiefang Road",
+          "zh": "新华书店——地址：解放路 885 号。",
           "words": [
             {
               "w": "address",
               "pos": "n.",
               "zh": "地址"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Opening hours: 8:00 a.m. — 5:00 p.m., Monday to Friday；9:00 a.m. — 6:00 p.m., Saturday to Sunday",
+          "zh": "营业时间：周一至周五 上午 8:00—下午 5:00；周六至周日 上午 9:00—下午 6:00。",
+          "words": [
             {
               "w": "opening hours",
               "pos": "n.",
               "zh": "营业时间"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Sales Promotion: Get a free notebook on Saturday and Sunday if you buy a book.",
+          "zh": "促销活动：周六和周日买书免费送笔记本一本。",
+          "words": [
             {
               "w": "sales promotion",
               "pos": "n.",
@@ -2148,14 +2246,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "**Gaochao Food Shop** — Address: No. 184, Shanshi Road. Opening hours: 9:00 a.m. — 7:00 p.m., Tuesday to Friday; 10:00 a.m. — 9:00 p.m., Saturday. P.S. You can call or e-mail us to order (订购) food. Sales Promotion: Ice-cream is free on Tuesday and Saturday if you eat in the store.",
-          "zh": "**高超食品店**——地址：山师路 184 号。营业时间：周二至周五 上午 9:00—晚上 7:00；周六 上午 10:00—晚上 9:00。附注：您可以打电话或发邮件订餐。促销活动：周二和周六在店内就餐免费送冰淇淋。",
+          "en": "Gaochao Food Shop — Address: No. 184, Shanshi Road",
+          "zh": "高超食品店——地址：山师路 184 号。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Opening hours: 9:00 a.m. — 7:00 p.m., Tuesday to Friday；10:00 a.m. — 9:00 p.m., Saturday",
+          "zh": "营业时间：周二至周五 上午 9:00—晚上 7:00；周六 上午 10:00—晚上 9:00。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "P.S. You can call or e-mail us to order (订购) food.",
+          "zh": "附注：您可以打电话或发邮件订餐。",
           "words": [
             {
               "w": "order",
               "pos": "v.",
               "zh": "订购；点餐"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Sales Promotion: Ice-cream is free on Tuesday and Saturday if you eat in the store.",
+          "zh": "促销活动：周二和周六在店内就餐免费送冰淇淋。",
+          "words": [
             {
               "w": "eat in the store",
               "pos": "phr.",
@@ -2165,8 +2282,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "**Ms. Xie's Clothes Shop** — Address: No. 18, Guangming Road. Opening hours: 10:00 a.m. — 5:00 p.m., Monday to Friday; 10:00 a.m. — 10:00 p.m., Saturday to Sunday. Sales Promotion: Clothes are on sale on Friday and Saturday. A hat is free if you buy two skirts one time.",
-          "zh": "**谢女士服装店**——地址：光明路 18 号。营业时间：周一至周五 上午 10:00—下午 5:00；周六至周日 上午 10:00—晚上 10:00。促销活动：周五和周六服装打折；一次性购买两条裙子免费送一顶帽子。",
+          "en": "Ms. Xie's Clothes Shop — Address: No. 18, Guangming Road",
+          "zh": "谢女士服装店——地址：光明路 18 号。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Opening hours: 10:00 a.m. — 5:00 p.m., Monday to Friday；10:00 a.m. — 10:00 p.m., Saturday to Sunday",
+          "zh": "营业时间：周一至周五 上午 10:00—下午 5:00；周六至周日 上午 10:00—晚上 10:00。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Sales Promotion: Clothes are on sale on Friday and Saturday. A hat is free if you buy two skirts one time.",
+          "zh": "促销活动：周五和周六服装打折；一次性购买两条裙子免费送一顶帽子。",
           "words": [
             {
               "w": "on sale",
@@ -2432,14 +2561,27 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Hello, I'm Nick Smith. I'm a sports star in our school. I like playing basketball and ping-pong. I have three basketballs and two ping-pong bats.",
-          "zh": "你好，我是尼克·史密斯。我是我们学校的体育之星。我喜欢打篮球和乒乓球。我有三个篮球和两只乒乓球拍。",
+          "en": "Hello, I'm Nick Smith.",
+          "zh": "你好，我是尼克·史密斯。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "I'm a sports star in our school.",
+          "zh": "我是我们学校的体育之星。",
           "words": [
             {
               "w": "sports star",
               "pos": "n.",
               "zh": "体育之星"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "I like playing basketball and ping-pong.",
+          "zh": "我喜欢打篮球和乒乓球。",
+          "words": [
             {
               "w": "ping-pong bat",
               "pos": "n.",
@@ -2449,14 +2591,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "I usually play basketball with Jack after class on school days. We go to the same school. For ping-pong, I only play it with my father on Saturdays. It's easy for me.",
-          "zh": "我通常在上学日课后和杰克一起打篮球。我们在同一所学校上学。至于乒乓球，我只在每周六和爸爸一起打。这对我来说很容易。",
+          "en": "I have three basketballs and two ping-pong bats.",
+          "zh": "我有三个篮球和两只乒乓球拍。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "I usually play basketball with Jack after class on school days.",
+          "zh": "我通常在上学日课后和杰克一起打篮球。",
           "words": [
             {
               "w": "on school days",
               "pos": "phr.",
               "zh": "在上学日（周一至周五）"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "We go to the same school.",
+          "zh": "我们在同一所学校上学。",
+          "words": [
             {
               "w": "the same school",
               "pos": "phr.",
@@ -2466,14 +2621,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Because I do sports every day, my mom says I need to eat well. Here is my menu (菜单) for this week.",
-          "zh": "因为我每天都做运动，妈妈说我需要吃得好。这是我本周的菜单。",
+          "en": "For ping-pong, I only play it with my father on Saturdays.",
+          "zh": "至于乒乓球，我只在每周六和爸爸一起打。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "It's easy for me.",
+          "zh": "这对我来说很容易。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Because I do sports every day, my mom says I need to eat well.",
+          "zh": "因为我每天都做运动，妈妈说我需要吃得好。",
           "words": [
             {
               "w": "eat well",
               "pos": "phr.",
               "zh": "吃得好；吃得健康"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Here is my menu (菜单) for this week.",
+          "zh": "这是我本周的菜单。",
+          "words": [
             {
               "w": "menu",
               "pos": "n.",
@@ -2738,8 +2912,20 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "“What do you usually have for breakfast?” I ask my students and hear the answers: “I never eat breakfast.” “I don't get time to eat.” “I eat some bread and hurry to school.”",
-          "zh": "“你们早餐通常吃什么？”我问学生们，听到的回答是：“我从不吃早餐。”“我没时间吃。”“我吃点面包就急忙赶往学校。”",
+          "en": "“What do you usually have for breakfast?” I ask my students and hear the answers: “I never eat breakfast.”",
+          "zh": "“你们早餐通常吃什么？”我问学生们，听到的回答是：“我从不吃早餐。”",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "“I don't get time to eat.”",
+          "zh": "“我没时间吃。”",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "“I eat some bread and hurry to school.”",
+          "zh": "“我吃点面包就急忙赶往学校。”",
           "words": [
             {
               "w": "hurry to",
@@ -2750,14 +2936,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Sometimes I don't have my breakfast or just get a coffee, so I want to do something for myself and my students. I set up (创建) the Breakfast Club. My idea is to have breakfast with a student every day and know more about them.",
-          "zh": "有时我自己也不吃早餐，或者只喝杯咖啡，所以我想为自己和学生做些事情。我创建了“早餐俱乐部”。我的想法是每天和一位学生共进早餐，并更多地了解他们。",
+          "en": "Sometimes I don't have my breakfast or just get a coffee, so I want to do something for myself and my students.",
+          "zh": "有时我自己也不吃早餐，或者只喝杯咖啡，所以我想为自己和学生做些事情。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "I set up (创建) the Breakfast Club.",
+          "zh": "我创建了“早餐俱乐部”。",
           "words": [
             {
               "w": "set up",
               "pos": "phr.",
               "zh": "建立；创建"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "My idea is to have breakfast with a student every day and know more about them.",
+          "zh": "我的想法是每天和一位学生共进早餐，并更多地了解他们。",
+          "words": [
             {
               "w": "know more about",
               "pos": "phr.",
@@ -2767,14 +2966,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "When I tell my class about my new idea, they are excited. They talk about what food to bring to school and who will get the first invitation (邀请).",
-          "zh": "当我把这个新想法告诉全班同学时，他们非常兴奋。他们讨论带什么食物来学校，以及谁会收到第一份邀请。",
+          "en": "When I tell my class about my new idea, they are excited.",
+          "zh": "当我把这个新想法告诉全班同学时，他们非常兴奋。",
           "words": [
             {
               "w": "excited",
               "pos": "adj.",
               "zh": "兴奋的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "They talk about what food to bring to school and who will get the first invitation (邀请).",
+          "zh": "他们讨论带什么食物来学校，以及谁会收到第一份邀请。",
+          "words": [
             {
               "w": "invitation",
               "pos": "n.",
@@ -2784,14 +2990,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The next day, I put an invitation on Nicholas's desk. He is often late and find it difficult to do his schoolwork. When most of my students talk happily with each other, he is always alone (独自一人). He doesn't smile a lot.",
-          "zh": "第二天，我把一份邀请函放在尼古拉斯的课桌上。他经常迟到，觉得完成功课很困难。当大多数同学开心地互相交谈时，他总是独自一人，不怎么笑。",
+          "en": "The next day, I put an invitation on Nicholas's desk.",
+          "zh": "第二天，我把一份邀请函放在尼古拉斯的课桌上。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "He is often late and find it difficult to do his schoolwork.",
+          "zh": "他经常迟到，觉得完成功课很困难。",
           "words": [
             {
               "w": "schoolwork",
               "pos": "n.",
               "zh": "学业；功课"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "When most of my students talk happily with each other, he is always alone (独自一人). He doesn't smile a lot.",
+          "zh": "当大多数同学开心地互相交谈时，他总是独自一人，不怎么笑。",
+          "words": [
             {
               "w": "alone",
               "pos": "adv.",
@@ -2801,14 +3020,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "But when Nicholas sees the invitation, there is a big smile on his face. The next morning, he is my first student to get to school. We sit at my desk and eat a meal of bread and juice. I learn that he has two dogs and he likes sports. He plays soccer with his father on weekends. We both enjoy the breakfast.",
-          "zh": "但是当尼古拉斯看到邀请函时，他脸上绽放了大大的笑容。第二天早上，他是第一个来到学校的学生。我们坐在我的办公桌前，吃了一顿面包和果汁。我得知他有两只狗并且喜欢运动，周末他和爸爸踢足球。我们都很享受这顿早餐。",
+          "en": "But when Nicholas sees the invitation, there is a big smile on his face.",
+          "zh": "但是当尼古拉斯看到邀请函时，他脸上绽放了大大的笑容。",
           "words": [
             {
               "w": "a big smile",
               "pos": "phr.",
               "zh": "灿烂的笑容"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "The next morning, he is my first student to get to school.",
+          "zh": "第二天早上，他是第一个来到学校的学生。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "We sit at my desk and eat a meal of bread and juice.",
+          "zh": "我们坐在我的办公桌前，吃了一顿面包和果汁。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I learn that he has two dogs and he likes sports. He plays soccer with his father on weekends.",
+          "zh": "我得知他有两只狗并且喜欢运动，周末他和爸爸踢足球。",
+          "words": [
             {
               "w": "on weekends",
               "pos": "phr.",
@@ -2818,8 +3056,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The next day, I put an invitation on a new desk. I see many <u>benefits</u> as my students have their turn to eat breakfast with me. No one is late for school; they work harder in school; they are happy to talk with me and other teachers.",
-          "zh": "第二天，我把邀请函放到了另一张新课桌上。随着学生们轮流和我一起吃早餐，我看到了许多好处：没有人上学迟到了，他们在学校学习更努力了，也乐于和我以及其他老师交谈了。",
+          "en": "We both enjoy the breakfast.",
+          "zh": "我们都很享受这顿早餐。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "The next day, I put an invitation on a new desk.",
+          "zh": "第二天，我把邀请函放到了另一张新课桌上。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "I see many <u>benefits</u> as my students have their turn to eat breakfast with me. No one is late for school; they work harder in school; they are happy to talk with me and other teachers.",
+          "zh": "随着学生们轮流和我一起吃早餐，我看到了许多好处：没有人上学迟到了，他们在学校学习更努力了，也乐于和我以及其他老师交谈了。",
           "words": [
             {
               "w": "benefit",
@@ -3084,14 +3334,33 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Today is Friday, the 19th. [[56|Mother's birthday is next Wednesday.]] Sophia wants to buy a sweater for her mother as her birthday present. It's very cold these days. Sophia doesn't want to go out for shopping.",
-          "zh": "今天是 19 日星期五。妈妈的生日在下周三。索菲亚想给妈妈买一件毛衣作生日礼物。这几天很冷，索菲亚不想出门购物。",
+          "en": "Today is Friday, the 19th.",
+          "zh": "今天是 19 日星期五。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "[[56|Mother's birthday is next Wednesday.]]",
+          "zh": "妈妈的生日在下周三。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Sophia wants to buy a sweater for her mother as her birthday present.",
+          "zh": "索菲亚想给妈妈买一件毛衣作生日礼物。",
           "words": [
             {
               "w": "birthday present",
               "pos": "n.",
               "zh": "生日礼物"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "It's very cold these days. Sophia doesn't want to go out for shopping.",
+          "zh": "这几天很冷，索菲亚不想出门购物。",
+          "words": [
             {
               "w": "go out for shopping",
               "pos": "phr.",
@@ -3101,8 +3370,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Sophia's father knows what Sophia wants, so he tells Sophia that he can help her shop online. Sophia is very happy because she doesn't need to go out to buy the sweater.",
-          "zh": "索菲亚的爸爸知道她想要什么，于是告诉她自己可以帮她在网上购物。索菲亚很开心，因为她不必出门就能买到毛衣。",
+          "en": "Sophia's father knows what Sophia wants, so he tells Sophia that he can help her shop online.",
+          "zh": "索菲亚的爸爸知道她想要什么，于是告诉她自己可以帮她在网上购物。",
           "words": [
             {
               "w": "shop online",
@@ -3112,9 +3381,15 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "Sophia is very happy because she doesn't need to go out to buy the sweater.",
+          "zh": "索菲亚很开心，因为她不必出门就能买到毛衣。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "[[57|Sophia's father has a computer.]] It's Sophia's first time to buy clothes online, so her father helps her. There are many sweaters online.",
-          "zh": "索菲亚的爸爸有一台电脑。这是索菲亚第一次在网上买衣服，所以爸爸帮助她。网上有很多毛衣。",
+          "en": "[[57|Sophia's father has a computer.]]",
+          "zh": "索菲亚的爸爸有一台电脑。",
           "words": [
             {
               "w": "computer",
@@ -3124,9 +3399,27 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "It's Sophia's first time to buy clothes online, so her father helps her.",
+          "zh": "这是索菲亚第一次在网上买衣服，所以爸爸帮助她。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "There are many sweaters online.",
+          "zh": "网上有很多毛衣。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "“[[58|What color do you want, Sophia?]]” Father asks. “Red is Mom's favorite color,” Sophia answers.",
-          "zh": "“索菲亚，你想要什么颜色？”爸爸问。“红色是妈妈最喜欢的颜色。”索菲亚回答。",
+          "en": "“[[58|What color do you want, Sophia?]]” Father asks.",
+          "zh": "“索菲亚，你想要什么颜色？”爸爸问。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "“Red is Mom's favorite color,” Sophia answers.",
+          "zh": "“红色是妈妈最喜欢的颜色。”索菲亚回答。",
           "words": [
             {
               "w": "favorite color",
@@ -3154,14 +3447,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "“[[59|How much is it?]]” Sophia thinks of the price. “Let me see,” says Father, “Oh, it's on sale now! It's only 100 yuan!”",
-          "zh": "“它多少钱？”索菲亚想到了价格。“我看看，”爸爸说，“哦，现在正在促销！只要 100 元！”",
+          "en": "“[[59|How much is it?]]” Sophia thinks of the price.",
+          "zh": "“它多少钱？”索菲亚想到了价格。",
           "words": [
             {
               "w": "price",
               "pos": "n.",
               "zh": "价格"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "“Let me see,” says Father, “Oh, it's on sale now!",
+          "zh": "“我看看，”爸爸说，“哦，现在正在促销！",
+          "words": [
             {
               "w": "on sale",
               "pos": "phr.",
@@ -3170,15 +3470,40 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 6,
+          "en": "It's only 100 yuan!”",
+          "zh": "只要 100 元！”",
+          "words": []
+        },
+        {
           "para": 7,
-          "en": "“Wow, that's great! Let's take it, Dad!” “OK. And after three days, you can get the sweater.” “[[60|Shopping online is really easy and interesting!]]” Sophia says to herself.",
-          "zh": "“哇，太棒了！爸爸，咱们买下它吧！”“好的，三天后你就能收到这件毛衣。”“网购真是又简单又有趣！”索菲亚自言自语道。",
+          "en": "“Wow, that's great!",
+          "zh": "“哇，太棒了！",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "Let's take it, Dad!”",
+          "zh": "爸爸，咱们买下它吧！”",
           "words": [
             {
               "w": "take it",
               "pos": "phr.",
               "zh": "买下它"
-            },
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "“OK. And after three days, you can get the sweater.”",
+          "zh": "“好的，三天后你就能收到这件毛衣。”",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "“[[60|Shopping online is really easy and interesting!]]” Sophia says to herself.",
+          "zh": "“网购真是又简单又有趣！”索菲亚自言自语道。",
+          "words": [
             {
               "w": "say to oneself",
               "pos": "phr.",
@@ -3628,7 +3953,7 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "A: Hi, Tom! Let's play computer games. / B: That sounds fun, John. Where is your computer?",
+          "en": "A: Hi, Tom! Let's play computer games. B: That sounds fun, John. Where is your computer?",
           "zh": "A（约翰）：嗨，汤姆！我们玩电脑游戏吧。/ B（汤姆）：听起来很有趣，约翰。你的电脑在哪儿？",
           "words": [
             {
@@ -3640,7 +3965,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "A: I don't have a computer. Do you have one? / B: No, I don't. But I have a volleyball. Let's play volleyball.",
+          "en": "A: I don't have a computer. Do you have one? B: No, I don't. But I have a volleyball. Let's play volleyball.",
           "zh": "A：我没有电脑。你有吗？/ B：不，我没有。但我有一个排球。我们打排球吧。",
           "words": [
             {
@@ -3652,7 +3977,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "A: Oh! Volleyball is not easy for me. / B: Well, let's play ping-pong. I have a ping-pong ball.",
+          "en": "A: Oh! Volleyball is not easy for me. B: Well, let's play ping-pong. I have a ping-pong ball.",
           "zh": "A：哦！排球对我来说不容易。/ B：嗯，那我们打乒乓球吧。我有一个乒乓球。",
           "words": [
             {
@@ -3664,7 +3989,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "A: That's interesting. Where is it? / B: On the sofa. Do you have ping-pong bats? / A: No, I don't. But my brother, Jim, has ping-pong bats.",
+          "en": "A: That's interesting. Where is it? B: On the sofa. Do you have ping-pong bats? A: No, I don't. But my brother, Jim, has ping-pong bats.",
           "zh": "A：那很有趣。它在哪儿？/ B：在沙发上。你有乒乓球拍吗？/ A：不，我没有。但我兄弟吉姆有乒乓球拍。",
           "words": [
             {
@@ -3966,14 +4291,39 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "**Side A (No. 293083) · Student Bus Card** — Name: Lilian. From: April 1st, 2024. To: June 30th, 2024. Price: £20. College: University of Chichester.",
-          "zh": "**正面（编号 293083）· 学生公交卡**——姓名：莉莲。起始日期：2024 年 4 月 1 日。截止日期：2024 年 6 月 30 日。价格：20 英镑。学校：奇切斯特大学。",
+          "en": "Side A (No. 293083) · Student Bus Card — Name: Lilian.",
+          "zh": "正面（编号 293083）· 学生公交卡——姓名：莉莲。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "From: April 1st, 2024",
+          "zh": "起始日期：2024 年 4 月 1 日。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "To: June 30th, 2024",
+          "zh": "截止日期：2024 年 6 月 30 日。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Price: £20",
+          "zh": "价格：20 英镑。",
           "words": [
             {
               "w": "price",
               "pos": "n.",
               "zh": "价格"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "College: University of Chichester",
+          "zh": "学校：奇切斯特大学。",
+          "words": [
             {
               "w": "college",
               "pos": "n.",
@@ -4000,8 +4350,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "**Side B (No. 293083)** — Thank you for traveling with Stagecoach. If the card is found, please return to any Stagecoach driver.",
-          "zh": "**反面（编号 293083）**——感谢您选择 Stagecoach 出行。如拾到此卡，请交给任何一位 Stagecoach 司机。",
+          "en": "Side B (No. 293083) · Thank you for traveling with Stagecoach.",
+          "zh": "反面（编号 293083）——感谢您选择 Stagecoach 出行。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "If the card is found, please return to any Stagecoach driver.",
+          "zh": "如拾到此卡，请交给任何一位 Stagecoach 司机。",
           "words": [
             {
               "w": "return",
@@ -4289,14 +4645,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Class Five took a vote (投票) to see who their favorite teacher is. Here's the result.",
-          "zh": "五班举行了一次投票，看看谁是他们最喜欢的老师。以下是结果。",
+          "en": "Class Five took a vote (投票) to see who their favorite teacher is.",
+          "zh": "五班举行了一次投票，看看谁是他们最喜欢的老师。",
           "words": [
             {
               "w": "take a vote",
               "pos": "phr.",
               "zh": "进行投票"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Here's the result.",
+          "zh": "以下是结果。",
+          "words": [
             {
               "w": "result",
               "pos": "n.",
@@ -4306,8 +4669,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "**No. 1 — Jacob, the P.E. teacher:** Jacob is cool. He often plays different kinds of sports with boys and girls. He gives the students two [[76|classes]] every week, but they want [[77|to have]] P.E. every day.",
-          "zh": "**第一名——体育老师雅各布**：雅各布很酷。他经常和男女同学们一起做各种运动。他每周给学生上两节课，但他们想每天都上体育课。",
+          "en": "No. 1 — Jacob, the P.E. teacher · Jacob is cool.",
+          "zh": "第一名——体育老师雅各布：雅各布很酷。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "He often plays different kinds of sports with boys and girls.",
+          "zh": "他经常和男女同学们一起做各种运动。",
           "words": [
             {
               "w": "different kinds of",
@@ -4317,9 +4686,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "He gives the students two [[76|classes]] every week, but they want [[77|to have]] P.E. every day.",
+          "zh": "他每周给学生上两节课，但他们想每天都上体育课。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "**No. 2 — Maria, the English teacher:** Maria wants all her students to learn English [[78|well]]. She often asks the students to study hard because English is [[79|a]] useful subject.",
-          "zh": "**第二名——英语老师玛丽亚**：玛丽亚希望所有学生都学好英语。她常要求学生努力学习，因为英语是一门有用的学科。",
+          "en": "No. 2 — Maria, the English teacher · Maria wants all her students to learn English [[78|well]].",
+          "zh": "第二名——英语老师玛丽亚：玛丽亚希望所有学生都学好英语。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "She often asks the students to study hard because English is [[79|a]] useful subject.",
+          "zh": "她常要求学生努力学习，因为英语是一门有用的学科。",
           "words": [
             {
               "w": "useful",
@@ -4335,14 +4716,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Always, the [[80|fourth]] class every morning is English. Maria always sings an English song together with her students before class. That's [[81|really]] interesting.",
-          "zh": "每天上午的第四节课总是英语课。玛丽亚总是在课前和学生一起唱一首英文歌。那真的很有趣。",
+          "en": "Always, the [[80|fourth]] class every morning is English.",
+          "zh": "每天上午的第四节课总是英语课。",
           "words": [
             {
               "w": "fourth",
               "pos": "num.",
               "zh": "第四"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Maria always sings an English song together with her students before class.",
+          "zh": "玛丽亚总是在课前和学生一起唱一首英文歌。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "That's [[81|really]] interesting.",
+          "zh": "那真的很有趣。",
+          "words": [
             {
               "w": "really",
               "pos": "adv.",
@@ -4352,14 +4746,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "**No. 3 — Mr. Smith, the geography teacher:** Mr. Smith likes reading and traveling. He [[82|goes]] to a new place every holiday and he knows a lot of things.",
-          "zh": "**第三名——地理老师史密斯先生**：史密斯先生喜欢阅读和旅行。每个假期他都会去一个新地方，知道很多事情。",
+          "en": "No. 3 — Mr. Smith, the geography teacher · Mr. Smith likes reading and traveling.",
+          "zh": "第三名——地理老师史密斯先生：史密斯先生喜欢阅读和旅行。",
           "words": [
             {
               "w": "geography",
               "pos": "n.",
               "zh": "地理"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "He [[82|goes]] to a new place every holiday and he knows a lot of things.",
+          "zh": "每个假期他都会去一个新地方，知道很多事情。",
+          "words": [
             {
               "w": "holiday",
               "pos": "n.",
@@ -4369,20 +4770,45 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "The students love his class on Mondays and Wednesdays. “We love listening to his [[83|stories]] in class. I think he knows everything. It's [[84|relaxing]] for me to have his class. I want to be a teacher like [[85|him]],” says one boy.",
-          "zh": "学生们喜爱周一和周三他的课。“我们喜欢在课堂上听他的故事。我觉得他无所不知。上他的课对我来说很轻松。我想成为一名像他一样的老师。”一个男孩说道。",
+          "en": "The students love his class on Mondays and Wednesdays.",
+          "zh": "学生们喜爱周一和周三他的课。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "“We love listening to his [[83|stories]] in class.",
+          "zh": "“我们喜欢在课堂上听他的故事。",
           "words": [
             {
               "w": "listen to",
               "pos": "phr.",
               "zh": "听……"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "I think he knows everything.",
+          "zh": "我觉得他无所不知。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "It's [[84|relaxing]] for me to have his class.",
+          "zh": "上他的课对我来说很轻松。",
+          "words": [
             {
               "w": "relaxing",
               "pos": "adj.",
               "zh": "令人放松的"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "I want to be a teacher like [[85|him]],” says one boy.",
+          "zh": "我想成为一名像他一样的老师。”一个男孩说道。",
+          "words": []
         }
       ],
       "handout": {

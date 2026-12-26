@@ -984,14 +984,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "It cost a lot of money. Of course, he was late for work.",
-          "zh": "这花了很多钱。当然，他上班迟到了。",
+          "en": "It cost a lot of money.",
+          "zh": "这花了很多钱。",
           "words": [
             {
               "w": "cost",
               "pos": "v.",
               "zh": "花费（金钱）"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Of course, he was late for work.",
+          "zh": "当然，他上班迟到了。",
+          "words": [
             {
               "w": "be late for",
               "pos": "phr.",
@@ -1253,14 +1260,39 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "**Dancing Teachers Wanted:** Can you dance? Do you like children? Can you help teach them to dance on weekends? Come and join us. Call Tom at 3854922 for more information (信息).",
-          "zh": "**招聘舞蹈老师**：你会跳舞吗？你喜欢孩子吗？你能在周末帮忙教他们跳舞吗？快来加入我们吧。如需更多信息，请致电汤姆 3854922。",
+          "en": "Dancing Teachers Wanted — Can you dance?",
+          "zh": "招聘舞蹈老师：你会跳舞吗？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Do you like children?",
+          "zh": "你喜欢孩子吗？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Can you help teach them to dance on weekends?",
+          "zh": "你能在周末帮忙教他们跳舞吗？",
           "words": [
             {
               "w": "on weekends",
               "pos": "phr.",
               "zh": "在周末"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Come and join us.",
+          "zh": "快来加入我们吧。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Call Tom at 3854922 for more information (信息).",
+          "zh": "如需更多信息，请致电汤姆 3854922。",
+          "words": [
             {
               "w": "call sb. at ...",
               "pos": "phr.",
@@ -1275,14 +1307,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "**Players Wanted:** Are you good at playing ping-pong? Can you play basketball or soccer? Can you swim very well? If so, you are welcomed to join our school sports team. Please call Jeff at 6663543 or email him at sports2024@163.com.",
-          "zh": "**招募队员**：你擅长打乒乓球吗？你会打篮球或踢足球吗？你游泳游得好吗？如果是的话，欢迎你加入我们学校的运动队。请致电杰夫 6663543 或发电子邮件给他：sports2024@163.com。",
+          "en": "Players Wanted — Are you good at playing ping-pong?",
+          "zh": "招募队员：你擅长打乒乓球吗？",
           "words": [
             {
               "w": "be good at",
               "pos": "phr.",
               "zh": "擅长……"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Can you play basketball or soccer?",
+          "zh": "你会打篮球或踢足球吗？",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Can you swim very well?",
+          "zh": "你游泳游得好吗？",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "If so, you are welcomed to join our school sports team.",
+          "zh": "如果是的话，欢迎你加入我们学校的运动队。",
+          "words": [
             {
               "w": "if so",
               "pos": "phr.",
@@ -1296,15 +1347,46 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "Please call Jeff at 6663543 or email him at sports2024@163.com.",
+          "zh": "请致电杰夫 6663543 或发电子邮件给他：sports2024@163.com。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "**Chess Club:** Do you like playing chess? Mr. Wang can teach you. He has lessons here every Friday afternoon. Call Peter at 8358939. Add: Room 102 in School's P. E. Center.",
-          "zh": "**国际象棋社团**：你喜欢下国际象棋吗？王老师可以教你。他每周五下午在这里上课。请致电彼得 8358939。地址：学校体育中心 102 室。",
+          "en": "Chess Club — Do you like playing chess?",
+          "zh": "国际象棋社团：你喜欢下国际象棋吗？",
           "words": [
             {
               "w": "play chess",
               "pos": "phr.",
               "zh": "下国际象棋"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Mr. Wang can teach you.",
+          "zh": "王老师可以教你。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "He has lessons here every Friday afternoon.",
+          "zh": "他每周五下午在这里上课。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Call Peter at 8358939.",
+          "zh": "请致电彼得 8358939。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Add: Room 102 in School's P. E. Center.",
+          "zh": "地址：学校体育中心 102 室。",
+          "words": [
             {
               "w": "Add",
               "pos": "n.",
@@ -1314,20 +1396,45 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "**Let's Learn Art:** Can you draw? Do you want to learn to draw? Join the art club now. Time: 2:00 p.m. - 5:00 p.m. (from Monday to Friday). Call Mary at 6253928.",
-          "zh": "**一起来学美术**：你会画画吗？你想学画画吗？现在就加入美术社团吧。时间：下午 2:00—5:00（周一至周五）。请致电玛丽 6253928。",
+          "en": "Let's Learn Art — Can you draw?",
+          "zh": "一起来学美术：你会画画吗？",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Do you want to learn to draw?",
+          "zh": "你想学画画吗？",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Join the art club now.",
+          "zh": "现在就加入美术社团吧。",
           "words": [
             {
               "w": "art club",
               "pos": "n.",
               "zh": "美术社团"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Time: 2:00 p.m. - 5:00 p.m. (from Monday to Friday)",
+          "zh": "时间：下午 2:00—5:00（周一至周五）。",
+          "words": [
             {
               "w": "from ... to ...",
               "pos": "phr.",
               "zh": "从……到……"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "Call Mary at 6253928.",
+          "zh": "请致电玛丽 6253928。",
+          "words": []
         }
       ],
       "handout": {
@@ -1792,8 +1899,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Cars bring most of the air pollution (污染), so it is important to control the use of them. We must do more for No Car Day.",
-          "zh": "汽车带来了大部分的空气污染，因此控制汽车的使用十分重要。我们必须为“无车日”做得更多。",
+          "en": "Cars bring most of the air pollution (污染), so it is important to control the use of them.",
+          "zh": "汽车带来了大部分的空气污染，因此控制汽车的使用十分重要。",
           "words": [
             {
               "w": "air pollution",
@@ -1801,6 +1908,12 @@ window.JINAN_PAPERS.push({
               "zh": "空气污染"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "We must do more for No Car Day.",
+          "zh": "我们必须为“无车日”做得更多。",
+          "words": []
         }
       ],
       "handout": {
@@ -2078,8 +2191,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "People who are amusics can't enjoy music. And many amusics can not often tell the differences between two songs.",
-          "zh": "音盲无法享受音乐。而且许多音盲常常分辨不出两首歌之间的区别。",
+          "en": "People who are amusics can't enjoy music.",
+          "zh": "音盲无法享受音乐。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "And many amusics can not often tell the differences between two songs.",
+          "zh": "而且许多音盲常常分辨不出两首歌之间的区别。",
           "words": [
             {
               "w": "tell the differences between",
@@ -2090,8 +2209,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Songs sound like noise to amusics. Many amusics think the sound of music is like metal hitting (金属碰撞) each other.",
-          "zh": "歌曲对音盲来说听起来像噪音。许多音盲认为音乐的声音就像金属彼此碰撞。",
+          "en": "Songs sound like noise to amusics.",
+          "zh": "歌曲对音盲来说听起来像噪音。",
           "words": [
             {
               "w": "sound like",
@@ -2107,8 +2226,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Life can be difficult for them. For example, going to a restaurant or a shopping center can be terrible or even make them feel bad.",
-          "zh": "生活对他们而言可能很艰难。例如，去餐馆或购物中心可能会很糟糕，甚至让他们感觉难受。",
+          "en": "Many amusics think the sound of music is like metal hitting (金属碰撞) each other.",
+          "zh": "许多音盲认为音乐的声音就像金属彼此碰撞。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Life can be difficult for them.",
+          "zh": "生活对他们而言可能很艰难。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "For example, going to a restaurant or a shopping center can be terrible or even make them feel bad.",
+          "zh": "例如，去餐馆或购物中心可能会很糟糕，甚至让他们感觉难受。",
           "words": [
             {
               "w": "for example",
@@ -2124,14 +2255,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "That is why many amusics don't like to go to places with music. Most of them don't go to parties at all. So they can't get on well with their friends. Many of them feel lonely (孤独的) very much.",
-          "zh": "这就是许多音盲不喜欢去有音乐的地方的原因。他们大多数根本不参加聚会，因此难以和朋友融洽相处。他们中的许多人感到非常孤独。",
+          "en": "That is why many amusics don't like to go to places with music.",
+          "zh": "这就是许多音盲不喜欢去有音乐的地方的原因。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Most of them don't go to parties at all. So they can't get on well with their friends.",
+          "zh": "他们大多数根本不参加聚会，因此难以和朋友融洽相处。",
           "words": [
             {
               "w": "get on well with",
               "pos": "phr.",
               "zh": "与……相处融洽"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Many of them feel lonely (孤独的) very much.",
+          "zh": "他们中的许多人感到非常孤独。",
+          "words": [
             {
               "w": "lonely",
               "pos": "adj.",
@@ -2175,8 +2319,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The difference is not because of bad hearing. Amusics can understand other non-musical sounds well. They can hear rain sound, wind sound and even car noise. They can also understand people's words.",
-          "zh": "这种差异并非因为听力不好。音盲能够很好地分辨其他非音乐类声音。他们能听见雨声、风声甚至汽车噪音，也能听懂人们说的话。",
+          "en": "The difference is not because of bad hearing.",
+          "zh": "这种差异并非因为听力不好。",
           "words": [
             {
               "w": "because of",
@@ -2187,7 +2331,14 @@ window.JINAN_PAPERS.push({
               "w": "hearing",
               "pos": "n.",
               "zh": "听力"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Amusics can understand other non-musical sounds well.",
+          "zh": "音盲能够很好地分辨其他非音乐类声音。",
+          "words": [
             {
               "w": "non-musical",
               "pos": "adj.",
@@ -2197,8 +2348,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Scientists think amusics are like color-blind (色盲) people who can't see red or green. Amusics can't hear some sounds in songs.",
-          "zh": "科学家认为音盲就像看不出红色或绿色的色盲人群一样。音盲听不出歌曲里的某些声音。",
+          "en": "They can hear rain sound, wind sound and even car noise. They can also understand people's words.",
+          "zh": "他们能听见雨声、风声甚至汽车噪音，也能听懂人们说的话。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Scientists think amusics are like color-blind (色盲) people who can't see red or green.",
+          "zh": "科学家认为音盲就像看不出红色或绿色的色盲人群一样。",
           "words": [
             {
               "w": "color-blind",
@@ -2208,9 +2365,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "Amusics can't hear some sounds in songs.",
+          "zh": "音盲听不出歌曲里的某些声音。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "Many amusics are happy to know their real problems. For years, they feel embarrassed (尴尬) when their friends ask them to parties.",
-          "zh": "许多音盲很高兴了解到自己真正的问题。多年来，每当朋友邀他们参加聚会时，他们都会感到尴尬。",
+          "en": "Many amusics are happy to know their real problems.",
+          "zh": "许多音盲很高兴了解到自己真正的问题。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "For years, they feel embarrassed (尴尬) when their friends ask them to parties.",
+          "zh": "多年来，每当朋友邀他们参加聚会时，他们都会感到尴尬。",
           "words": [
             {
               "w": "embarrassed",
@@ -2221,20 +2390,33 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Now it is easier to explain (解释) to the friends. “When people invite me, I just say ‘No, thanks. I'm an amusic.’” says one amusic.",
-          "zh": "现在向朋友们解释就容易多了。“当人们邀请我时，我只需说：‘不了，谢谢，我是音盲。’”一位音盲说。",
+          "en": "Now it is easier to explain (解释) to the friends.",
+          "zh": "现在向朋友们解释就容易多了。",
           "words": [
             {
               "w": "explain",
               "pos": "v.",
               "zh": "解释"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "“When people invite me, I just say ‘No, thanks.",
+          "zh": "“当人们邀请我时，我只需说：‘不了，谢谢，我是音盲。’”",
+          "words": [
             {
               "w": "invite",
               "pos": "v.",
               "zh": "邀请"
             }
           ]
+        },
+        {
+          "para": 4,
+          "en": "I'm an amusic.’” says one amusic.",
+          "zh": "一位音盲说。",
+          "words": []
         }
       ],
       "handout": {
@@ -2541,8 +2723,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Chinese people almost use them every day. Most of them are made of wood or bamboo.",
-          "zh": "中国人几乎每天都使用它们。大多数筷子是用木头或竹子制成的。",
+          "en": "Chinese people almost use them every day.",
+          "zh": "中国人几乎每天都使用它们。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Most of them are made of wood or bamboo.",
+          "zh": "大多数筷子是用木头或竹子制成的。",
           "words": [
             {
               "w": "be made of",
@@ -2570,14 +2758,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Long time ago, people ate food with their hands. Then people cooked food with fire. When they were going to have a meal, the food was hot. So they began to use chopsticks.",
-          "zh": "很久以前，人们用手吃食物。后来人们用火做饭。当他们准备吃饭时，食物很烫，于是他们开始使用筷子。",
+          "en": "Long time ago, people ate food with their hands.",
+          "zh": "很久以前，人们用手吃食物。",
           "words": [
             {
               "w": "long time ago",
               "pos": "phr.",
               "zh": "很久以前"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Then people cooked food with fire.",
+          "zh": "后来人们用火做饭。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "When they were going to have a meal, the food was hot. So they began to use chopsticks.",
+          "zh": "当他们准备吃饭时，食物很烫，于是他们开始使用筷子。",
+          "words": [
             {
               "w": "have a meal",
               "pos": "phr.",
@@ -2634,14 +2835,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "We have two of them and move them together. Chopsticks are really well designed (设计) for eating small pieces of food, like beans, rice or meat balls. They're also good for picking up noodles.",
-          "zh": "我们拿着两根筷子并让它们一起移动。筷子设计得非常精巧，适合夹吃小块食物，比如豆子、米饭或肉丸。它们也很适合夹起面条。",
+          "en": "We have two of them and move them together.",
+          "zh": "我们拿着两根筷子并让它们一起移动。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Chopsticks are really well designed (设计) for eating small pieces of food, like beans, rice or meat balls.",
+          "zh": "筷子设计得非常精巧，适合夹吃小块食物，比如豆子、米饭或肉丸。",
           "words": [
             {
               "w": "design",
               "pos": "v.",
               "zh": "设计"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "They're also good for picking up noodles.",
+          "zh": "它们也很适合夹起面条。",
+          "words": [
             {
               "w": "pick up",
               "pos": "phr.",
@@ -2651,14 +2865,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Manners (礼节) are important when using chopsticks. You can't use chopsticks to point at (指向) others. You can't stick chopsticks into a bowl.",
-          "zh": "使用筷子时礼节很重要。你不能用筷子指向别人，也不能把筷子插进碗里。",
+          "en": "Manners (礼节) are important when using chopsticks.",
+          "zh": "使用筷子时礼节很重要。",
           "words": [
             {
               "w": "manner",
               "pos": "n.",
               "zh": "礼节；礼貌"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "You can't use chopsticks to point at (指向) others. You can't stick chopsticks into a bowl.",
+          "zh": "你不能用筷子指向别人，也不能把筷子插进碗里。",
+          "words": [
             {
               "w": "point at",
               "pos": "phr.",
@@ -2708,14 +2929,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "You can buy a pair as a gift to your friends. That means you want to stay with them. In Chinese, they read ‘Kuaizi’, which means having kids soon. If you give a newly-married couple ones, they will be very happy.",
-          "zh": "你可以买一双作为礼物送给朋友，那意味着你想和他们常相伴。在中文里，它们读作“筷子（谐音快子）”，寓意早生贵子。如果你送给新婚夫妇一双，他们会很开心。",
+          "en": "You can buy a pair as a gift to your friends. That means you want to stay with them.",
+          "zh": "你可以买一双作为礼物送给朋友，那意味着你想和他们常相伴。",
           "words": [
             {
               "w": "a pair",
               "pos": "n.",
               "zh": "一双；一对"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "In Chinese, they read ‘Kuaizi’, which means having kids soon.",
+          "zh": "在中文里，它们读作“筷子（谐音快子）”，寓意早生贵子。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "If you give a newly-married couple ones, they will be very happy.",
+          "zh": "如果你送给新婚夫妇一双，他们会很开心。",
+          "words": [
             {
               "w": "newly-married couple",
               "pos": "n.",
@@ -3185,14 +3419,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Ruben lives in a small village. There is no [[51|school]] there and he has to study in a school in the town.",
-          "zh": "鲁本住在一个小村庄里。那里没有学校，他不得不到镇上的一所学校读书。",
+          "en": "Ruben lives in a small village.",
+          "zh": "鲁本住在一个小村庄里。",
           "words": [
             {
               "w": "village",
               "pos": "n.",
               "zh": "村庄"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "There is no [[51|school]] there and he has to study in a school in the town.",
+          "zh": "那里没有学校，他不得不到镇上的一所学校读书。",
+          "words": [
             {
               "w": "town",
               "pos": "n.",
@@ -3324,8 +3565,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Soon after that, he caught up with (追上) the thief. [[61|But]] he didn't stop and went on running.",
-          "zh": "不久之后，他追上了小偷。但是他没有停下来，而是继续跑。",
+          "en": "Soon after that, he caught up with (追上) the thief.",
+          "zh": "不久之后，他追上了小偷。",
           "words": [
             {
               "w": "catch up with",
@@ -3341,14 +3582,32 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "On a road, one of his friends asked, “[[62|Why]] are you running, Ruben?” “Because I'm catching a thief.”",
-          "zh": "在路上，他的一位朋友问：“鲁本，你为什么在跑？”“因为我正在抓小偷。”",
+          "en": "[[61|But]] he didn't stop and went on running.",
+          "zh": "但是他没有停下来，而是继续跑。",
           "words": []
         },
         {
           "para": 2,
-          "en": "“Where is the thief, then?” “He's [[63|behind]] me!” Ruben answered.",
-          "zh": "“那小偷在哪儿呢？”“他在我后面呢！”鲁本回答道。",
+          "en": "On a road, one of his friends asked, “[[62|Why]] are you running, Ruben?”",
+          "zh": "在路上，他的一位朋友问：“鲁本，你为什么在跑？”",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "“Because I'm catching a thief.”",
+          "zh": "“因为我正在抓小偷。”",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "“Where is the thief, then?”",
+          "zh": "“那小偷在哪儿呢？”",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "“He's [[63|behind]] me!” Ruben answered.",
+          "zh": "“他在我后面呢！”鲁本回答道。",
           "words": [
             {
               "w": "behind",
@@ -3376,8 +3635,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "What do you [[65|think]] of Ruben? Is he smart?",
-          "zh": "你觉得鲁本怎么样？他聪明吗？",
+          "en": "What do you [[65|think]] of Ruben?",
+          "zh": "你觉得鲁本怎么样？",
           "words": [
             {
               "w": "What do you think of ...?",
@@ -3385,6 +3644,12 @@ window.JINAN_PAPERS.push({
               "zh": "你认为……怎么样？"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "Is he smart?",
+          "zh": "他聪明吗？",
+          "words": []
         }
       ],
       "handout": {
@@ -4109,8 +4374,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Can you guess what she can do? She can look after kids' baby [[67|teeth]].",
-          "zh": "你能猜到她能做什么吗？她能照顾孩子们的乳牙。",
+          "en": "Can you guess what she can do?",
+          "zh": "你能猜到她能做什么吗？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "She can look after kids' baby [[67|teeth]].",
+          "zh": "她能照顾孩子们的乳牙。",
           "words": [
             {
               "w": "look after",
@@ -4236,8 +4507,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "But the Tooth Fairy makes it much easier. And in some weeks, [[75|a]] new tooth will start to grow in your mouth.",
-          "zh": "但牙仙女让这件事轻松多了。几周之后，一颗新牙就会开始在你嘴里长出来。",
+          "en": "But the Tooth Fairy makes it much easier.",
+          "zh": "但牙仙女让这件事轻松多了。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "And in some weeks, [[75|a]] new tooth will start to grow in your mouth.",
+          "zh": "几周之后，一颗新牙就会开始在你嘴里长出来。",
           "words": [
             {
               "w": "grow",

@@ -1293,8 +1293,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Come to us! Tours below may give an idea to experience China better.",
-          "zh": "来找我们吧！下面的旅游线路或许能让你更好地体验中国。",
+          "en": "Come to us!",
+          "zh": "来找我们吧！",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Tours below may give an idea to experience China better.",
+          "zh": "下面的旅游线路或许能让你更好地体验中国。",
           "words": [
             {
               "w": "experience",
@@ -1387,8 +1393,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "We also have Natural Wonders, A Taste of China and many other tours for you. To know more China tours, click on https://www.chinahighlights.com/. Start your China tour now and we'll help you make it the best one!",
-          "zh": "我们还为你准备了自然奇观之旅、舌尖上的中国之旅及更多精彩线路。如需了解更多中国旅游信息，请点击 https://www.chinahighlights.com/。现在就开启你的中国之旅，我们将助你收获最棒的体验！",
+          "en": "We also have Natural Wonders, A Taste of China and many other tours for you.",
+          "zh": "我们还为你准备了自然奇观之旅、舌尖上的中国之旅及更多精彩线路。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "To know more China tours, click on https://www.chinahighlights.com/",
+          "zh": "如需了解更多中国旅游信息，请点击 https://www.chinahighlights.com/。",
           "words": [
             {
               "w": "click on",
@@ -1396,6 +1408,12 @@ window.JINAN_PAPERS.push({
               "zh": "点击"
             }
           ]
+        },
+        {
+          "para": 5,
+          "en": "Start your China tour now and we'll help you make it the best one!",
+          "zh": "现在就开启你的中国之旅，我们将助你收获最棒的体验！",
+          "words": []
         }
       ],
       "handout": {
@@ -2756,8 +2774,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "____41____",
-          "zh": "【41】",
+          "en": "[[41|But they can also enjoy music while taking road trips.]]",
+          "zh": "但他们依然能在公路旅行途中享受音乐。",
           "words": []
         },
         {
@@ -2803,8 +2821,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "____42____ Since the mid-1990s, musical roads have appeared in many different countries.",
-          "zh": "【42】自 20 世纪 90 年代中期以来，音乐公路已出现在许多不同的国家。",
+          "en": "[[42|The first musical road was created in Gylling, Denmark, in 1995.]]",
+          "zh": "第一条音乐公路于 1995 年在丹麦于灵建成。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Since the mid-1990s, musical roads have appeared in many different countries.",
+          "zh": "自 20 世纪 90 年代中期以来，音乐公路已出现在许多不同的国家。",
           "words": [
             {
               "w": "mid-1990s",
@@ -2815,8 +2839,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "____43____ To warn drivers to the incoming music, all the roads are marked by colored musical notes that are painted on these roads.",
-          "zh": "【43】为了提醒司机即将到来的音乐，所有这些公路都通过画在路面上的彩色音符来标记。",
+          "en": "[[43|For example, in China, there are many musical roads throughout the country.]]",
+          "zh": "例如，在中国全国各地都有许多音乐公路。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "To warn drivers to the incoming music, all the roads are marked by colored musical notes that are painted on these roads.",
+          "zh": "为了提醒司机即将到来的音乐，所有这些公路都通过画在路面上的彩色音符来标记。",
           "words": [
             {
               "w": "warn",
@@ -2868,8 +2898,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "____44____ Sadly, Bodi passed away in 2013.",
-          "zh": "【44】令人悲痛的是，博迪于 2013 年去世了。",
+          "en": "[[44|Formed in 1990, the group is one of Hungary's biggest acts and is still active today.]]",
+          "zh": "这支乐队成立于 1990 年，是匈牙利最负盛名的组合之一，至今仍很活跃。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Sadly, Bodi passed away in 2013.",
+          "zh": "令人悲痛的是，博迪于 2013 年去世了。",
           "words": [
             {
               "w": "pass away",
@@ -2886,8 +2922,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "____45____ In Indonesia, a road plays the first six notes of \"Happy Birthday\".",
-          "zh": "【45】在印度尼西亚，一条公路会奏响《生日快乐》的前六个音符。",
+          "en": "[[45|Musical roads help ensure the safety of drivers as well.]]",
+          "zh": "音乐公路同样有助于保障司机的安全。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "In Indonesia, a road plays the first six notes of \"Happy Birthday\".",
+          "zh": "在印度尼西亚，一条公路会奏响《生日快乐》的前六个音符。",
           "words": []
         },
         {
@@ -3436,8 +3478,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Nothing seems to brighten up a room faster than ____51____.",
-          "zh": "没有什么能比【51】鲜花更快地点亮一个房间。",
+          "en": "Nothing seems to brighten up a room faster than [[51|flowers]].",
+          "zh": "没有什么能比鲜花更快地点亮一个房间。",
           "words": [
             {
               "w": "brighten up",
@@ -3460,14 +3502,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Perhaps that's ____52____ people who are in the hospital rooms like them so much.",
-          "zh": "也许这就是【52】为什么住在医院病房里的人们如此喜爱它们。",
+          "en": "Perhaps that's [[52|why]] people who are in the hospital rooms like them so much.",
+          "zh": "也许这就是为什么住在医院病房里的人们如此喜爱它们。",
           "words": []
         },
         {
           "para": 2,
-          "en": "Larsen Jay ____53____ this for himself.",
-          "zh": "拉森·杰伊亲身【53】经历了这一点。",
+          "en": "Larsen Jay [[53|experienced]] this for himself.",
+          "zh": "拉森·杰伊亲身经历了这一点。",
           "words": [
             {
               "w": "for oneself",
@@ -3490,8 +3532,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "He faced many surgeries and began losing ____54____.",
-          "zh": "他面临许多次手术，并开始失去【54】希望。",
+          "en": "He faced many surgeries and began losing [[54|hope]].",
+          "zh": "他面临许多次手术，并开始失去希望。",
           "words": [
             {
               "w": "surgery",
@@ -3502,14 +3544,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Jay's friends and family members came and sent fresh flowers each day and something ____55____ happened.",
-          "zh": "杰伊的朋友和家人每天都来送鲜花，于是【55】美好的事情发生了。",
+          "en": "Jay's friends and family members came and sent fresh flowers each day and something [[55|great]] happened.",
+          "zh": "杰伊的朋友和家人每天都来送鲜花，于是美好的事情发生了。",
           "words": []
         },
         {
           "para": 2,
-          "en": "Jay's mood began to improve, and he looked forward to the future ____56____ growing hope.",
-          "zh": "杰伊的情绪开始好转，他【56】怀着日益增长的希望展望未来。",
+          "en": "Jay's mood began to improve, and he looked forward to the future [[56|with]] growing hope.",
+          "zh": "杰伊的情绪开始好转，他怀着日益增长的希望展望未来。",
           "words": [
             {
               "w": "look forward to",
@@ -3520,8 +3562,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "He soon realized that others around him weren't receiving the same kind of ____57____.",
-          "zh": "他很快意识到，身边的其他人并没有得到同样的【57】支持与关爱。",
+          "en": "He soon realized that others around him weren't receiving the same kind of [[57|support]].",
+          "zh": "他很快意识到，身边的其他人并没有得到同样的支持与关爱。",
           "words": [
             {
               "w": "realize",
@@ -3532,8 +3574,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "This drove him to go from room to room, giving ____58____ his flowers every day.",
-          "zh": "这驱使他每天逐个病房走动，把自己的鲜花【58】分发赠送出去。",
+          "en": "This drove him to go from room to room, giving [[58|away]] his flowers every day.",
+          "zh": "这驱使他每天逐个病房走动，把自己的鲜花分发赠送出去。",
           "words": [
             {
               "w": "give away",
@@ -3544,8 +3586,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The results were ____59____!",
-          "zh": "结果【59】令人惊叹！",
+          "en": "The results were [[59|amazing]]!",
+          "zh": "结果令人惊叹！",
           "words": [
             {
               "w": "amazing",
@@ -3568,8 +3610,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "After leaving the ____60____, Jay couldn't forget the power of his flowers.",
-          "zh": "离开【60】医院后，杰伊忘不了鲜花的力量。",
+          "en": "After leaving the [[60|hospital]], Jay couldn't forget the power of his flowers.",
+          "zh": "离开医院后，杰伊忘不了鲜花的力量。",
           "words": []
         },
         {
@@ -3598,8 +3640,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "The flowers are ____61____ and given to people in hospitals.",
-          "zh": "这些鲜花被【61】重新利用，并送给医院里的人们。",
+          "en": "The flowers are [[61|reused]] and given to people in hospitals.",
+          "zh": "这些鲜花被重新利用，并送给医院里的人们。",
           "words": [
             {
               "w": "reuse",
@@ -3610,8 +3652,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "In their first year, they ____62____ served fewer than 100 people.",
-          "zh": "在第一年，他们【62】仅仅服务了不到 100 人。",
+          "en": "In their first year, they [[62|only]] served fewer than 100 people.",
+          "zh": "在第一年，他们仅仅服务了不到 100 人。",
           "words": [
             {
               "w": "fewer than",
@@ -3639,8 +3681,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "A study found that a patient with flowers had a shorter hospital ____63____ and a lower level of pain.",
-          "zh": "一项研究发现，拥有鲜花的病人住院【63】时间更短，疼痛程度也更低。",
+          "en": "A study found that a patient with flowers had a shorter hospital [[63|stay]] and a lower level of pain.",
+          "zh": "一项研究发现，拥有鲜花的病人住院时间更短，疼痛程度也更低。",
           "words": [
             {
               "w": "patient",
@@ -3662,8 +3704,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "But ____64____ like Random Acts of Flowers are making a difference.",
-          "zh": "但像“随手送花”这样的【64】团体/组织正在产生积极影响。",
+          "en": "But [[64|groups]] like Random Acts of Flowers are making a difference.",
+          "zh": "但像“随手送花”这样的团体/组织正在产生积极影响。",
           "words": [
             {
               "w": "make a difference",
@@ -3674,8 +3716,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "They use flowers to spread ____65____.",
-          "zh": "他们用鲜花传递【65】善意。",
+          "en": "They use flowers to spread [[65|kindness]].",
+          "zh": "他们用鲜花传递善意。",
           "words": [
             {
               "w": "spread kindness",
@@ -4347,8 +4389,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Back in 2001, Ben and I (66)______ (travel) to the North Pole.",
-          "zh": "早在 2001 年，本和我前往北极【66】旅行。",
+          "en": "Back in 2001, Ben and I [[66|traveled]] to the North Pole.",
+          "zh": "早在 2001 年，本和我前往北极旅行。",
           "words": [
             {
               "w": "North Pole",
@@ -4371,8 +4413,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Soon I got a strange feeling that something was (67)______ us.",
-          "zh": "很快，我有一种奇怪的感觉，觉得有什么东西就在我们【67】身后。",
+          "en": "Soon I got a strange feeling that something was [[67|behind]] us.",
+          "zh": "很快，我有一种奇怪的感觉，觉得有什么东西就在我们身后。",
           "words": [
             {
               "w": "strange feeling",
@@ -4400,8 +4442,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "It (68)______ (walk) towards us!",
-          "zh": "它【68】正朝我们走来！",
+          "en": "It [[68|was walking]] towards us!",
+          "zh": "它正朝我们走来！",
           "words": [
             {
               "w": "towards",
@@ -4412,8 +4454,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Ben and I planned (69)______ (stay) where we were and frighten it away.",
-          "zh": "本和我计划【69】待在原地并把它吓跑。",
+          "en": "Ben and I planned [[69|to stay]] where we were and frighten it away.",
+          "zh": "本和我计划待在原地并把它吓跑。",
           "words": [
             {
               "w": "plan to do sth.",
@@ -4458,8 +4500,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "I thought hopelessly, \"We will (70)______ (eat).\"",
-          "zh": "我绝望地想：“我们会【70】被吃掉的。”",
+          "en": "I thought hopelessly, \"We will [[70|be eaten]].\"",
+          "zh": "我绝望地想：“我们会被吃掉的。”",
           "words": [
             {
               "w": "hopelessly",
@@ -4500,8 +4542,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "There was a big cloud of smoke that I thought surprised Ben and (71)______ (I) more than it surprised the bear.",
-          "zh": "冒出一大团烟雾，我觉得这团烟让本和【71】我比那只熊还要吃惊。",
+          "en": "There was a big cloud of smoke that I thought surprised Ben and [[71|me]] more than it surprised the bear.",
+          "zh": "冒出一大团烟雾，我觉得这团烟让本和我比那只熊还要吃惊。",
           "words": [
             {
               "w": "a cloud of smoke",
@@ -4524,8 +4566,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Ben turned round and said, \"Quick, get the camera and take (72)______ (photo),\" and that was when suddenly I felt really (73)______ (scare).",
-          "zh": "本转过身说：“快，拿相机拍【72】照片，”就在那时我突然觉得非常【73】害怕。",
+          "en": "Ben turned round and said, \"Quick, get the camera and take [[72|photos]],\" and that was when suddenly I felt really [[73|scared]].",
+          "zh": "本转过身说：“快，拿相机拍照片，”就在那时我突然觉得非常害怕。",
           "words": [
             {
               "w": "take photos",
@@ -4553,8 +4595,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "That was the morning of the (74)______ (two) day of this journey.",
-          "zh": "那是这次旅程【74】第二天的早晨。",
+          "en": "That was the morning of the [[74|second]] day of this journey.",
+          "zh": "那是这次旅程第二天的早晨。",
           "words": [
             {
               "w": "journey",
@@ -4565,8 +4607,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "We were there for two months—fifty-nine days, (75)______ we never saw another bear that close.",
-          "zh": "我们在那里待了两个月——五十九天，【75】但我们再也没有那么近距离地见到过另一只北极熊。",
+          "en": "We were there for two months—fifty-nine days, [[75|but]] we never saw another bear that close.",
+          "zh": "我们在那里待了两个月——五十九天，但我们再也没有那么近距离地见到过另一只北极熊。",
           "words": []
         }
       ],

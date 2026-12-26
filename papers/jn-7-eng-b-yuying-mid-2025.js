@@ -109,8 +109,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Adults (成人): ¥20.00 | Children Over 12: ¥10.00 | Under 12: Free",
-          "zh": "成人：20.00 元 ｜ 12 岁以上儿童：10.00 元 ｜ 12 岁以下：免费",
+          "en": "Adults (成人): ¥20.00 · Children Over 12: ¥10.00 · Under 12: Free",
+          "zh": "成人：20.00 元；12 岁以上儿童：10.00 元；12 岁以下：免费",
           "words": [
             {
               "w": "adult",
@@ -144,20 +144,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Monday-Saturday: 9:00 a.m.-4:00 p.m. | Sunday: 10:00 a.m.-3:00 p.m.",
-          "zh": "周一至周六：上午 9:00 至下午 4:00 ｜ 周日：上午 10:00 至下午 3:00",
+          "en": "Monday-Saturday: 9:00 a.m.-4:00 p.m. Sunday: 10:00 a.m.-3:00 p.m.",
+          "zh": "周一至周六：上午 9:00 至下午 4:00；周日：上午 10:00 至下午 3:00",
           "words": []
         },
         {
           "para": 4,
-          "en": "Keep the zoo clean. Do not touch, give food or go near the animals!",
-          "zh": "保持动物园整洁。不要触摸、喂食或靠近动物！",
+          "en": "Keep the zoo clean.",
+          "zh": "保持动物园整洁。",
           "words": [
             {
               "w": "keep ... clean",
               "pos": "phr.",
               "zh": "保持……整洁"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "Do not touch, give food or go near the animals!",
+          "zh": "不要触摸、喂食或靠近动物！",
+          "words": [
             {
               "w": "touch",
               "pos": "v.",
@@ -430,8 +437,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "It's easy to do and free. You do not have to spend money jogging. You can do it in a park or even in your home.",
-          "zh": "它简单易行而且免费，你不需要花钱就能慢跑。你可以在公园里跑，甚至在家里跑。",
+          "en": "It's easy to do and free. You do not have to spend money jogging.",
+          "zh": "它简单易行而且免费，你不需要花钱就能慢跑。",
           "words": [
             {
               "w": "spend ... doing",
@@ -442,8 +449,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "But many people find it boring after jogging for a while. Then how can we keep jogging fun? Here are some ideas to make your jogging more interesting.",
-          "zh": "但许多人在慢跑一段时间后会觉得枯燥。那么我们怎样才能让慢跑保持有趣呢？这里有一些让你的慢跑变得更有趣的方法。",
+          "en": "You can do it in a park or even in your home.",
+          "zh": "你可以在公园里跑，甚至在家里跑。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "But many people find it boring after jogging for a while.",
+          "zh": "但许多人在慢跑一段时间后会觉得枯燥。",
           "words": [
             {
               "w": "boring",
@@ -458,9 +471,27 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "Then how can we keep jogging fun?",
+          "zh": "那么我们怎样才能让慢跑保持有趣呢？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Here are some ideas to make your jogging more interesting.",
+          "zh": "这里有一些让你的慢跑变得更有趣的方法。",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "First, you should choose to wear your favorite sports clothes and shoes when you jog. They make you more comfortable (舒适的) and more likely to run.",
-          "zh": "首先，慢跑时你应该选择穿上自己最喜欢的运动服和运动鞋。它们会让你更舒适，也更愿意跑起来。",
+          "en": "First, you should choose to wear your favorite sports clothes and shoes when you jog.",
+          "zh": "首先，慢跑时你应该选择穿上自己最喜欢的运动服和运动鞋。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "They make you more comfortable (舒适的) and more likely to run.",
+          "zh": "它们会让你更舒适，也更愿意跑起来。",
           "words": [
             {
               "w": "comfortable",
@@ -476,14 +507,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Always jog outdoors (户外). By changing your route and choose another street, you will always have something interesting to enjoy while you jog.",
-          "zh": "坚持在户外慢跑。通过改变你的路线、选择另一条街道，你在慢跑时总能欣赏到有趣的新风景。",
+          "en": "Always jog outdoors (户外).",
+          "zh": "坚持在户外慢跑。",
           "words": [
             {
               "w": "outdoors",
               "pos": "adv.",
               "zh": "在户外"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "By changing your <u>route</u> and choose another street, you will always have something interesting to enjoy while you jog.",
+          "zh": "通过改变你的路线、选择另一条街道，你在慢跑时总能欣赏到有趣的新风景。",
+          "words": [
             {
               "w": "route",
               "pos": "n.",
@@ -493,14 +531,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Take along your MP3 player and listen to your favorite songs when you jog. The music can make you exciting and run farther without feeling bored.",
-          "zh": "慢跑时带上你的 MP3 播放器，听听自己最喜欢的歌曲。音乐能让你感到振奋，跑得更远而不会觉得无聊。",
+          "en": "Take along your MP3 player and listen to your favorite songs when you jog.",
+          "zh": "慢跑时带上你的 MP3 播放器，听听自己最喜欢的歌曲。",
           "words": [
             {
               "w": "take along",
               "pos": "phr.",
               "zh": "随身携带"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "The music can make you exciting and run farther without feeling bored.",
+          "zh": "音乐能让你感到振奋，跑得更远而不会觉得无聊。",
+          "words": [
             {
               "w": "farther",
               "pos": "adv.",
@@ -510,14 +555,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "It's always more enjoyable with a friend. Make friends while jogging. Join a running club, find a new running partner, or invite an old friend to go jogging.",
-          "zh": "和朋友一起跑总是更愉快。边慢跑边交朋友吧。加入跑步俱乐部、结识一位新跑伴，或者邀请老朋友一起去慢跑。",
+          "en": "It's always more enjoyable with a friend.",
+          "zh": "和朋友一起跑总是更愉快。",
           "words": [
             {
               "w": "enjoyable",
               "pos": "adj.",
               "zh": "令人愉快的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Make friends while jogging.",
+          "zh": "边慢跑边交朋友吧。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Join a running club, find a new running partner, or invite an old friend to go jogging.",
+          "zh": "加入跑步俱乐部、结识一位新跑伴，或者邀请老朋友一起去慢跑。",
+          "words": [
             {
               "w": "partner",
               "pos": "n.",
@@ -787,14 +845,21 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Do you have a good time in your family? Whether you do or not, these rules will help you.",
-          "zh": "你在家里过得开心吗？无论是否如此，下面这些规则都会帮到你。",
+          "en": "Do you have a good time in your family?",
+          "zh": "你在家里过得开心吗？",
           "words": [
             {
               "w": "have a good time",
               "pos": "phr.",
               "zh": "过得愉快"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Whether you do or not, these rules will help you.",
+          "zh": "无论是否如此，下面这些规则都会帮到你。",
+          "words": [
             {
               "w": "whether ... or not",
               "pos": "phr.",
@@ -811,8 +876,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Most people value some privacy in their lives. If you expect your parents to knock before entering your room, you should do the same to remind them that it is important to do so.",
-          "zh": "大多数人在生活中都很看重一定的隐私。如果你希望父母进你房间前先敲门，你也应该这样做，以此提醒他们敲门的重要性。",
+          "en": "Most people value some privacy in their lives.",
+          "zh": "大多数人在生活中都很看重一定的隐私。",
           "words": [
             {
               "w": "value",
@@ -823,7 +888,14 @@ window.JINAN_PAPERS.push({
               "w": "privacy",
               "pos": "n.",
               "zh": "隐私"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "If you expect your parents to knock before entering your room, you should do the same to remind them that it is important to do so.",
+          "zh": "如果你希望父母进你房间前先敲门，你也应该这样做，以此提醒他们敲门的重要性。",
+          "words": [
             {
               "w": "knock",
               "pos": "v.",
@@ -845,8 +917,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Whether your parents set some family rules for you or not, they want to be clear about your plans. If you go out, let them know when you'll come back and who you're with. Doing this can avoid some parental worries.",
-          "zh": "无论父母是否为你制定了家规，他们都希望能清楚你的计划。如果你外出，要告诉他们你什么时候回来以及和谁在一起。这样做可以避免父母的担忧。",
+          "en": "Whether your parents set some family rules for you or not, they want to be clear about your plans.",
+          "zh": "无论父母是否为你制定了家规，他们都希望能清楚你的计划。",
           "words": [
             {
               "w": "be clear about",
@@ -854,14 +926,27 @@ window.JINAN_PAPERS.push({
               "zh": "清楚；了解"
             },
             {
-              "w": "avoid",
-              "pos": "v.",
-              "zh": "避免"
-            },
-            {
               "w": "parental",
               "pos": "adj.",
               "zh": "父母的"
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "If you go out, let them know when you'll come back and who you're with.",
+          "zh": "如果你外出，要告诉他们你什么时候回来以及和谁在一起。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Doing this can avoid some parental worries.",
+          "zh": "这样做可以避免父母的担忧。",
+          "words": [
+            {
+              "w": "avoid",
+              "pos": "v.",
+              "zh": "避免"
             }
           ]
         },
@@ -880,14 +965,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Everyone knows that the housework is far from fun, including your parents! But if you choose to help with the housework with or before being asked to do so, you will be in control of your own time.",
-          "zh": "每个人都知道做家务绝不是一件有趣的事，你的父母也一样！但如果你在被要求之前就主动帮忙做家务，你就能掌控自己的时间。",
+          "en": "Everyone knows that the housework is far from fun, including your parents!",
+          "zh": "每个人都知道做家务绝不是一件有趣的事，你的父母也一样！",
           "words": [
             {
               "w": "far from",
               "pos": "phr.",
               "zh": "绝非；远非"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "But if you choose to help with the housework with or before being asked to do so, you will be in control of your own time.",
+          "zh": "但如果你在被要求之前就主动帮忙做家务，你就能掌控自己的时间。",
+          "words": [
             {
               "w": "in control of",
               "pos": "phr.",
@@ -897,14 +989,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Of course, you are selective about what you do around the house. That means you can choose the housework that you prefer to do and avoid the housework you dislike most.",
-          "zh": "当然，你在做什么家务上是可以选择的。这意味着你可以挑选自己更愿意做的家务，避开自己最不喜欢的家务。",
+          "en": "Of course, you are <u>selective</u> about what you do around the house.",
+          "zh": "当然，你在做什么家务上是可以选择的。",
           "words": [
             {
               "w": "selective",
               "pos": "adj.",
               "zh": "可选择的；有选择性的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "That means you can choose the housework that you prefer to do and avoid the housework you dislike most.",
+          "zh": "这意味着你可以挑选自己更愿意做的家务，避开自己最不喜欢的家务。",
+          "words": [
             {
               "w": "prefer",
               "pos": "v.",
@@ -927,14 +1026,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "There is an expression \"a little goes a long way\" in English. It means that a small polite gesture can have a big influence. Most quarrels (争吵) can be avoided by talking with each other nicely.",
-          "zh": "英语里有句俗语叫“一点心意作用大（礼轻情意重/小礼貌有大作用）”。它的意思是，一个小小的礼貌举动也能产生很大影响。只要彼此好好说话，大多数争吵都可以避免。",
+          "en": "There is an expression <u>\"a little goes a long way\"</u> in English.",
+          "zh": "英语里有句俗语叫“一点心意作用大（礼轻情意重/小礼貌有大作用）”。",
           "words": [
             {
               "w": "expression",
               "pos": "n.",
               "zh": "表达；俗语"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "It means that a small polite gesture can have a big influence.",
+          "zh": "它的意思是，一个小小的礼貌举动也能产生很大影响。",
+          "words": [
             {
               "w": "gesture",
               "pos": "n.",
@@ -944,7 +1050,14 @@ window.JINAN_PAPERS.push({
               "w": "influence",
               "pos": "n.",
               "zh": "影响"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Most quarrels (争吵) can be avoided by talking with each other nicely.",
+          "zh": "只要彼此好好说话，大多数争吵都可以避免。",
+          "words": [
             {
               "w": "quarrel",
               "pos": "n.",
@@ -967,14 +1080,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Sometimes, when quarrels happen, we just can't get along well with each other. However, there must be someone who needs to calm down and apologise. Even if an apology is just \"I'm sorry that I fought with you\", it will work.",
-          "zh": "有时争吵发生后，我们就无法和睦相处了。然而，总得有人先冷静下来道歉。哪怕道歉只是简单一句“对不起，我不该和你吵架”，它也会起到作用。",
+          "en": "Sometimes, when quarrels happen, we just can't get along well with each other.",
+          "zh": "有时争吵发生后，我们就无法和睦相处了。",
           "words": [
             {
               "w": "get along well with",
               "pos": "phr.",
               "zh": "与……相处融洽"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "However, there must be someone who needs to calm down and apologise.",
+          "zh": "然而，总得有人先冷静下来道歉。",
+          "words": [
             {
               "w": "calm down",
               "pos": "phr.",
@@ -986,6 +1106,12 @@ window.JINAN_PAPERS.push({
               "zh": "道歉（名词）"
             }
           ]
+        },
+        {
+          "para": 6,
+          "en": "Even if an apology is just \"I'm sorry that I fought with you\", it will work.",
+          "zh": "哪怕道歉只是简单一句“对不起，我不该和你吵架”，它也会起到作用。",
+          "words": []
         }
       ],
       "questions": [
@@ -1260,8 +1386,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "A new study looks at forgetting. A team of scientists from the USA studied the brain's process (过程) of forgetting things. They study the brain and how it thinks and works.",
-          "zh": "一项新研究关注了遗忘现象。一支来自美国的科学家团队研究了大脑遗忘事物的过程。他们研究大脑以及它是如何思考和运作的。",
+          "en": "A new study looks at forgetting.",
+          "zh": "一项新研究关注了遗忘现象。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "A team of scientists from the USA studied the brain's process (过程) of forgetting things.",
+          "zh": "一支来自美国的科学家团队研究了大脑遗忘事物的过程。",
           "words": [
             {
               "w": "process",
@@ -1269,6 +1401,12 @@ window.JINAN_PAPERS.push({
               "zh": "过程"
             }
           ]
+        },
+        {
+          "para": 1,
+          "en": "They study the brain and how it thinks and works.",
+          "zh": "他们研究大脑以及它是如何思考和运作的。",
+          "words": []
         },
         {
           "para": 1,
@@ -1301,8 +1439,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Professor Banich said forgetting is important. She said it keeps the brain working well. Her study found ways that people take information away from their brain.",
-          "zh": "巴尼奇教授说遗忘很重要，它能让大脑保持良好运转。她的研究发现了人们将信息从大脑中清除的方法。",
+          "en": "Professor Banich said forgetting is important. She said it keeps the brain working well.",
+          "zh": "巴尼奇教授说遗忘很重要，它能让大脑保持良好运转。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Her study found ways that people take information away from their brain.",
+          "zh": "她的研究发现了人们将信息从大脑中清除的方法。",
           "words": [
             {
               "w": "take ... away from",
@@ -1313,8 +1457,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "She said, \"We have control (控制) over the ability to take information away from our thoughts. This is important because it means we can work on more important things.\"",
-          "zh": "她说：“我们能够控制从思绪中清除信息的能力。这一点很重要，因为它意味着我们可以专注于更重要的事情。”",
+          "en": "She said, \"We have control (控制) over the ability to take information away from our thoughts.",
+          "zh": "她说：“我们能够控制从思绪中清除信息的能力。",
           "words": [
             {
               "w": "have control over",
@@ -1330,7 +1474,14 @@ window.JINAN_PAPERS.push({
               "w": "thought",
               "pos": "n.",
               "zh": "想法；思绪"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "This is important because it means we can work on more important things.\"",
+          "zh": "这一点很重要，因为它意味着我们可以专注于更重要的事情。”",
+          "words": [
             {
               "w": "work on",
               "pos": "phr.",
@@ -1357,14 +1508,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Another scientist, Sara Festini, agreed. She said, \"We've found that the act of forgetting no-longer-relevant (不相关) information from the mind is good for people, but it doesn't happen by the brain itself.\"",
-          "zh": "另一位科学家萨拉·费斯蒂尼对此表示赞同。她说：“我们发现，从大脑中忘掉不再相关的信息对人是有益的，但这并不会由大脑自动发生。”",
+          "en": "Another scientist, Sara Festini, agreed.",
+          "zh": "另一位科学家萨拉·费斯蒂尼对此表示赞同。",
           "words": [
             {
               "w": "agree",
               "pos": "v.",
               "zh": "赞同；同意"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "She said, \"We've found that the act of forgetting no-longer-relevant (不相关) information from the mind is good for people, but it doesn't happen by the brain itself.\"",
+          "zh": "她说：“我们发现，从大脑中忘掉不再相关的信息对人是有益的，但这并不会由大脑自动发生。”",
+          "words": [
             {
               "w": "information",
               "pos": "n.",
@@ -1665,14 +1823,27 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "I really need a snack! Should I eat a banana or a bowl of ice cream? Well, ice cream, of course...but wait. Am I making the right choice?",
-          "zh": "我真想吃点零食！我是该吃一根香蕉，还是一碗冰淇淋呢？嗯，当然是冰淇淋啦……不过等等，我做出正确的选择了吗？",
+          "en": "I really need a snack!",
+          "zh": "我真想吃点零食！",
           "words": [
             {
               "w": "snack",
               "pos": "n.",
               "zh": "零食；小吃"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "Should I eat a banana or a bowl of ice cream?",
+          "zh": "我是该吃一根香蕉，还是一碗冰淇淋呢？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Well, ice cream, of course...but wait. Am I making the right choice?",
+          "zh": "嗯，当然是冰淇淋啦……不过等等，我做出正确的选择了吗？",
+          "words": [
             {
               "w": "choice",
               "pos": "n.",
@@ -1682,14 +1853,27 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "A snack is any food that you eat between meals. [[21|Eating a snack isn't a bad thing.]] But be sure to think about what you're about to put in your stomach (胃)!",
-          "zh": "零食是指你在两餐之间吃的任何食物。吃零食并不是一件坏事。但一定要想清楚你正准备把什么放进胃里！",
+          "en": "A snack is any food that you eat between meals.",
+          "zh": "零食是指你在两餐之间吃的任何食物。",
           "words": [
             {
               "w": "between meals",
               "pos": "phr.",
               "zh": "在两餐之间"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "[[21|Eating a snack isn't a bad thing.]]",
+          "zh": "吃零食并不是一件坏事。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "But be sure to think about what you're about to put in your stomach (胃)!",
+          "zh": "但一定要想清楚你正准备把什么放进胃里！",
+          "words": [
             {
               "w": "be about to",
               "pos": "phr.",
@@ -1704,8 +1888,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "[[22|If you want to eat between meals, choose something healthy.]] Snacks such as nuts, fruit and low-sugar yogurt are good choices. These snacks have important nutrients (营养成分).",
-          "zh": "如果你想在两餐之间吃东西，就选择健康的食物。坚果、水果和低糖酸奶等零食都是不错的选择。这些零食含有重要的营养成分。",
+          "en": "[[22|If you want to eat between meals, choose something healthy.]]",
+          "zh": "如果你想在两餐之间吃东西，就选择健康的食物。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Snacks such as nuts, fruit and low-sugar yogurt are good choices.",
+          "zh": "坚果、水果和低糖酸奶等零食都是不错的选择。",
           "words": [
             {
               "w": "nut",
@@ -1716,7 +1906,14 @@ window.JINAN_PAPERS.push({
               "w": "yogurt",
               "pos": "n.",
               "zh": "酸奶"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "These snacks have important nutrients (营养成分).",
+          "zh": "这些零食含有重要的营养成分。",
+          "words": [
             {
               "w": "nutrient",
               "pos": "n.",
@@ -1726,8 +1923,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "[[23|Snacks with lots of sugar, salt and fat are unhealthy.]] A sweet candy bar can make you feel energetic when you eat it. But after a while, you may feel uncomfortable, sleepy or unable to focus on anything. But snacking on healthy food can keep you full of energy through the day.",
-          "zh": "含有大量糖、盐和脂肪的零食是不健康的。一块甜糖棒在你刚吃下时可能会让你觉得精力充沛，但过一会儿，你可能会感到不舒服、犯困或无法集中注意力。而吃健康的零食能让你一整天都充满活力。",
+          "en": "[[23|Snacks with lots of sugar, salt and fat are unhealthy.]]",
+          "zh": "含有大量糖、盐和脂肪的零食是不健康的。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "A sweet candy bar can make you feel energetic when you eat it. But after a while, you may feel uncomfortable, sleepy or unable to focus on anything.",
+          "zh": "一块甜糖棒在你刚吃下时可能会让你觉得精力充沛，但过一会儿，你可能会感到不舒服、犯困或无法集中注意力。",
           "words": [
             {
               "w": "energetic",
@@ -1747,15 +1950,34 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 4,
+          "en": "But snacking on healthy food can keep you full of energy through the day.",
+          "zh": "而吃健康的零食能让你一整天都充满活力。",
+          "words": []
+        },
+        {
           "para": 5,
-          "en": "Not all sugars are bad for you. Fresh fruit has natural sugars that your body needs. [[24|But snacks such as candy and chips have added sugar (添加糖).]]",
-          "zh": "并非所有的糖都对你有害。新鲜水果含有你身体所需的天然糖分。但糖果和薯片等零食含有添加糖。",
+          "en": "Not all sugars are bad for you.",
+          "zh": "并非所有的糖都对你有害。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Fresh fruit has natural sugars that your body needs.",
+          "zh": "新鲜水果含有你身体所需的天然糖分。",
           "words": [
             {
               "w": "natural",
               "pos": "adj.",
               "zh": "天然的；自然的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "[[24|But snacks such as candy and chips have added sugar (添加糖).]]",
+          "zh": "但糖果和薯片等零食含有添加糖。",
+          "words": [
             {
               "w": "added sugar",
               "pos": "phr.",
@@ -1765,8 +1987,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Your body can digest (消化) that kind of sugar very quickly. Then you get a sudden increase in sugar, and shortly after that you fall asleep. Foods with added sugar also don't have many nutrients.",
-          "zh": "你的身体会非常迅速地消化那种糖，随后你的血糖会突然升高，紧接着不久就会犯困想睡。含添加糖的食物也没有多少营养成分。",
+          "en": "Your body can digest (消化) that kind of sugar very quickly. Then you get a sudden increase in sugar, and shortly after that you fall asleep.",
+          "zh": "你的身体会非常迅速地消化那种糖，随后你的血糖会突然升高，紧接着不久就会犯困想睡。",
           "words": [
             {
               "w": "digest",
@@ -1786,15 +2008,28 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 5,
+          "en": "Foods with added sugar also don't have many nutrients.",
+          "zh": "含添加糖的食物也没有多少营养成分。",
+          "words": []
+        },
+        {
           "para": 6,
-          "en": "[[25|You need to eat all kinds of foods in order to stay healthy.]] So when you want to eat a snack, be wise!",
-          "zh": "为了保持健康，你需要吃各种各样的食物。所以当你想吃零食时，要明智选择！",
+          "en": "[[25|You need to eat all kinds of foods in order to stay healthy.]]",
+          "zh": "为了保持健康，你需要吃各种各样的食物。",
           "words": [
             {
               "w": "in order to",
               "pos": "phr.",
               "zh": "为了"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "So when you want to eat a snack, be wise!",
+          "zh": "所以当你想吃零食时，要明智选择！",
+          "words": [
             {
               "w": "wise",
               "pos": "adj.",
@@ -2310,8 +2545,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The kids happily run to a [[33|pool]]. There, they see the otter lying near the water, looking sad.",
-          "zh": "孩子们开心地跑到一个水池边。在那里，他们看见水獭正躺在水边，看起来很伤心。",
+          "en": "The kids happily run to a [[33|pool]].",
+          "zh": "孩子们开心地跑到一个水池边。",
           "words": [
             {
               "w": "pool",
@@ -2324,6 +2559,12 @@ window.JINAN_PAPERS.push({
               "zh": "躺（现在分词 lying）"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "There, they see the otter lying near the water, looking sad.",
+          "zh": "在那里，他们看见水獭正躺在水边，看起来很伤心。",
+          "words": []
         },
         {
           "para": 3,
@@ -2373,14 +2614,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "The trip is fun, [[37|but]] the kids keep quiet on the bus ride back to the [[38|school]]. Suddenly, Rick asks, \"Is there anything we can do for Daisy?\"",
-          "zh": "这次游览很有趣，但孩子们在乘校车返回学校的路上却一直很安静。突然，里克问道：“我们能为黛西做点什么吗？”",
+          "en": "The trip is fun, [[37|but]] the kids keep quiet on the bus ride back to the [[38|school]].",
+          "zh": "这次游览很有趣，但孩子们在乘校车返回学校的路上却一直很安静。",
           "words": [
             {
               "w": "keep quiet",
               "pos": "phr.",
               "zh": "保持安静"
-            },
+            }
+          ]
+        },
+        {
+          "para": 6,
+          "en": "Suddenly, Rick asks, \"Is there anything we can do for Daisy?\"",
+          "zh": "突然，里克问道：“我们能为黛西做点什么吗？”",
+          "words": [
             {
               "w": "suddenly",
               "pos": "adv.",
@@ -2390,8 +2638,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "\"Yes!\" Lisa [[39|thinks of]] an idea, \"What about having a bake sale? Then we can make some money for the zoo!\"",
-          "zh": "“可以！”丽莎想到了一个主意：“举办一场烘焙义卖怎么样？这样我们就能为动物园筹集一些钱！”",
+          "en": "\"Yes!\" Lisa [[39|thinks of]] an idea, \"What about having a bake sale?",
+          "zh": "“可以！”丽莎想到了一个主意：“举办一场烘焙义卖怎么样？",
           "words": [
             {
               "w": "think of",
@@ -2402,7 +2650,14 @@ window.JINAN_PAPERS.push({
               "w": "bake sale",
               "pos": "phr.",
               "zh": "烘焙义卖"
-            },
+            }
+          ]
+        },
+        {
+          "para": 7,
+          "en": "Then we can make some money for the zoo!\"",
+          "zh": "这样我们就能为动物园筹集一些钱！”",
+          "words": [
             {
               "w": "make money",
               "pos": "phr.",
@@ -2418,14 +2673,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 9,
-          "en": "The next morning, the class all [[41|bring]] their home-made cakes to school. The cakes are very [[42|delicious]] and soon sell out.",
-          "zh": "第二天早上，全班同学都把自己亲手做的蛋糕带到了学校。蛋糕非常美味，很快就卖光了。",
+          "en": "The next morning, the class all [[41|bring]] their home-made cakes to school.",
+          "zh": "第二天早上，全班同学都把自己亲手做的蛋糕带到了学校。",
           "words": [
             {
               "w": "home-made",
               "pos": "adj.",
               "zh": "自制的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 9,
+          "en": "The cakes are very [[42|delicious]] and soon sell out.",
+          "zh": "蛋糕非常美味，很快就卖光了。",
+          "words": [
             {
               "w": "delicious",
               "pos": "adj.",
@@ -2440,8 +2702,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 9,
-          "en": "\"Wow! We've collected [[43|over]] $300!\" Rick calls, \"Let's send the money to the zoo!\"",
-          "zh": "“哇！我们已经筹集了超过 300 美元！”里克喊道，“我们把钱寄给动物园吧！”",
+          "en": "\"Wow!",
+          "zh": "“哇！",
+          "words": []
+        },
+        {
+          "para": 9,
+          "en": "We've collected [[43|over]] $300!\" Rick calls, \"Let's send the money to the zoo!\"",
+          "zh": "我们已经筹集了超过 300 美元！”里克喊道，“我们把钱寄给动物园吧！”",
           "words": [
             {
               "w": "collect",
@@ -2457,14 +2725,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 10,
-          "en": "Two weeks later, a thank-you note comes to the class. It [[44|reads]]:",
-          "zh": "两周后，一封感谢信寄到了班里。信上写着：",
+          "en": "Two weeks later, a thank-you note comes to the class.",
+          "zh": "两周后，一封感谢信寄到了班里。",
           "words": [
             {
               "w": "thank-you note",
               "pos": "phr.",
               "zh": "感谢信；感谢便条"
-            },
+            }
+          ]
+        },
+        {
+          "para": 10,
+          "en": "It [[44|reads]]:",
+          "zh": "信上写着：",
+          "words": [
             {
               "w": "read",
               "pos": "v.",
@@ -2474,8 +2749,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 11,
-          "en": "Dear kids, Thanks for your help! Daisy has a friend. Come and see them at any time! — The City Zoo",
-          "zh": "亲爱的孩子们：感谢你们的帮助！黛西现在有朋友了。欢迎随时来看望它们！—— 城市动物园",
+          "en": "Dear kids, Thanks for your help!",
+          "zh": "亲爱的孩子们：感谢你们的帮助！",
+          "words": []
+        },
+        {
+          "para": 11,
+          "en": "Daisy has a friend.",
+          "zh": "黛西现在有朋友了。",
+          "words": []
+        },
+        {
+          "para": 11,
+          "en": "Come and see them at any time!",
+          "zh": "欢迎随时来看望它们！",
           "words": [
             {
               "w": "at any time",
@@ -2483,6 +2770,12 @@ window.JINAN_PAPERS.push({
               "zh": "在任何时候；随时"
             }
           ]
+        },
+        {
+          "para": 11,
+          "en": "The City Zoo",
+          "zh": "—— 城市动物园",
+          "words": []
         },
         {
           "para": 12,
@@ -3553,7 +3846,7 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "In the popular Chinese movie *Ne Zha*, a little hero's story touches millions of [[52|hearts]].",
+          "en": "In the popular Chinese movie Ne Zha, a little hero's story touches millions of [[52|hearts]].",
           "zh": "在热门的中国电影《哪吒》中，一位小英雄的故事触动了数百万人的心。",
           "words": [
             {
@@ -3614,8 +3907,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Ne Zha's father [[55|tries]] everything to help his son. He asks Master Taiyi Zhenren to teach Ne Zha magic.",
-          "zh": "哪吒的父亲竭尽全力帮助儿子。他请太乙真人教哪吒法术。",
+          "en": "Ne Zha's father [[55|tries]] everything to help his son.",
+          "zh": "哪吒的父亲竭尽全力帮助儿子。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "He asks Master Taiyi Zhenren to teach Ne Zha magic.",
+          "zh": "他请太乙真人教哪吒法术。",
           "words": [
             {
               "w": "ask sb. to do sth.",
@@ -3648,8 +3947,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Ne Zha loves to play danjude tricks, but he also dreams to become a hero.",
-          "zh": "哪吒喜欢搞恶作剧（注：原卷“danjude”为印刷误字），但他也梦想成为一名英雄。",
+          "en": "Ne Zha loves to play tricks, but he also dreams to become a hero.",
+          "zh": "哪吒喜欢搞恶作剧，但他也梦想成为一名英雄。",
           "words": [
             {
               "w": "play tricks",
@@ -3665,14 +3964,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "One day, an evil dragon threatens the town. Instead of hiding, Ne Zha decides to fight it bravely.",
-          "zh": "有一天，一条恶龙威胁着小镇。哪吒没有躲藏，而是决定勇敢地与它抗争。",
+          "en": "One day, an evil dragon threatens the town.",
+          "zh": "有一天，一条恶龙威胁着小镇。",
           "words": [
             {
               "w": "threaten",
               "pos": "v.",
               "zh": "威胁"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Instead of hiding, Ne Zha decides to fight it bravely.",
+          "zh": "哪吒没有躲藏，而是决定勇敢地与它抗争。",
+          "words": [
             {
               "w": "instead of",
               "pos": "phr.",
@@ -3704,14 +4010,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "During the war, Ne Zha shows great bravery. He shouts, \"My fate is decided by me!\"",
-          "zh": "在战斗中，哪吒展现出非凡的勇气。他大喊道：“我命由我不由天！”",
+          "en": "During the war, Ne Zha shows great bravery.",
+          "zh": "在战斗中，哪吒展现出非凡的勇气。",
           "words": [
             {
               "w": "bravery",
               "pos": "n.",
               "zh": "勇气；勇敢"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "He shouts, \"My fate is decided by me!\"",
+          "zh": "他大喊道：“我命由我不由天！”",
+          "words": [
             {
               "w": "fate",
               "pos": "n.",
@@ -3750,14 +4063,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Ne Zha's spirit of never giving up makes him a real hero. Even today, the story still encourages young people around the world [[60|to work]] hard for their dreams.",
-          "zh": "哪吒永不放弃的精神使他成为真正的英雄。即使到了今天，这个故事依然激励着全世界的年轻人为梦想而努力奋斗。",
+          "en": "Ne Zha's spirit of never giving up makes him a real hero.",
+          "zh": "哪吒永不放弃的精神使他成为真正的英雄。",
           "words": [
             {
               "w": "spirit",
               "pos": "n.",
               "zh": "精神"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Even today, the story still encourages young people around the world [[60|to work]] hard for their dreams.",
+          "zh": "即使到了今天，这个故事依然激励着全世界的年轻人为梦想而努力奋斗。",
+          "words": [
             {
               "w": "encourage sb. to do sth.",
               "pos": "phr.",
@@ -3948,7 +4268,7 @@ window.JINAN_PAPERS.push({
       ],
       "passage": [
         "In the popular Chinese movie *Ne Zha*, a little hero's story touches millions of (52) ______ (heart). Ne Zha, Li Jing's son, is born with powerful magic but looks like a (53) ______ (play) demon (恶魔). People in Chentang fear him, (54) ______ his parents never give up on him.",
-        "Ne Zha's father (55) ______ (try) everything to help his son. He asks Master Taiyi Zhenren to teach Ne Zha magic. When Ne Zha trains, Master Taiyi watches (56) ______ (quiet), ready to give suggestions. Ne Zha loves to play danjude tricks, but he also dreams to become a hero. One day, an evil dragon threatens the town. Instead of hiding, Ne Zha decides to fight it bravely.",
+        "Ne Zha's father (55) ______ (try) everything to help his son. He asks Master Taiyi Zhenren to teach Ne Zha magic. When Ne Zha trains, Master Taiyi watches (56) ______ (quiet), ready to give suggestions. Ne Zha loves to play tricks, but he also dreams to become a hero. One day, an evil dragon threatens the town. Instead of hiding, Ne Zha decides to fight it bravely.",
         "Master Taiyi Zhenren uses his magic brush (刷子) (57) ______ (draw) a magic ring to protect Ne Zha. During the war, Ne Zha shows great bravery. He shouts, \"My fate is decided by me!\" (58) ______ (win) the war isn't easy, but Ne Zha never gives up. The movie teaches us two lessons: Don't judge others by (59) ______ (they) looks, and always follow your heart. Ne Zha's spirit of never giving up makes him a real hero. Even today, the story still encourages young people around the world (60) ______ (work) hard for their dreams."
       ]
     },

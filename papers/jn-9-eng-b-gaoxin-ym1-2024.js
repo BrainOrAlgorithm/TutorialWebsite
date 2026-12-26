@@ -256,8 +256,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Are you ready to move? Are you interested in a wild ride?",
-          "zh": "你准备好动起来了吗？你对一场畅快淋漓的骑行感兴趣吗？",
+          "en": "Are you ready to move?",
+          "zh": "你准备好动起来了吗？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Are you interested in a wild ride?",
+          "zh": "你对一场畅快淋漓的骑行感兴趣吗？",
           "words": [
             {
               "w": "be interested in",
@@ -268,8 +274,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Then put on your helmet (头盔)! It's time to go!",
-          "zh": "那就戴上你的头盔吧！出发的时间到了！",
+          "en": "Then put on your helmet (头盔)!",
+          "zh": "那就戴上你的头盔吧！",
           "words": [
             {
               "w": "helmet",
@@ -279,14 +285,20 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 1,
+          "en": "It's time to go!",
+          "zh": "出发的时间到了！",
+          "words": []
+        },
+        {
           "para": 2,
-          "en": "CLASS TIMES — Monday-Friday: 8 a.m., 10 a.m., 2 p.m. and 5 p.m.; Saturday-Sunday: 9 a.m., 11 a.m., 1 p.m., 3 p.m. and 5 p.m.",
+          "en": "CLASS TIMES · Monday-Friday: 8 a.m., 10 a.m., 2 p.m. and 5 p.m. Saturday-Sunday: 9 a.m., 11 a.m., 1 p.m., 3 p.m. and 5 p.m.",
           "zh": "上课时间 — 周一至周五：上午 8 点、上午 10 点、下午 2 点和下午 5 点；周六至周日：上午 9 点、上午 11 点、下午 1 点、下午 3 点和下午 5 点。",
           "words": []
         },
         {
           "para": 2,
-          "en": "PRICES — Children aged 10~15: $25; Adults (成人): $35.",
+          "en": "PRICES Children aged 10~15: $25 Adults (成人): $35",
           "zh": "收费标准 — 10 至 15 岁儿童：25 美元；成人：35 美元。",
           "words": [
             {
@@ -298,7 +310,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "3-LEVEL CLASSES — Level 1: Setting your seat; Getting on your bike; Keeping balance (平衡).",
+          "en": "3-LEVEL CLASSES · Level 1: · Setting your seat · Getting on your bike · Keeping balance (平衡)",
           "zh": "三级课程 — 1 级：调节车座；学习上车；保持平衡。",
           "words": [
             {
@@ -310,7 +322,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Level 2: Sharing the road; Biking on hills; Bicycle parts & maintenance (保养).",
+          "en": "Level 2: · Sharing the road · Biking on hills · Bicycle parts & maintenance (保养)",
           "zh": "2 级：道路共享骑行；坡道骑行；自行车零件与保养。",
           "words": [
             {
@@ -322,7 +334,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Level 3: Going to school or work by bike; Balancing with a full bike basket; Training for races.",
+          "en": "Level 3: · Going to school or work by bike · Balancing with a full bike basket · Training for races",
           "zh": "3 级：骑车上学或上班；车筐装满物品时保持平衡；竞赛训练。",
           "words": [
             {
@@ -339,13 +351,19 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "[SAFETY RULES] Riding can bring you lots of fun if you do it right. Please:",
-          "zh": "【安全规则】如果方法得当，骑行能给你带来无穷乐趣。请做到：",
+          "en": "[SAFETY RULES] Riding can bring you lots of fun if you do it right.",
+          "zh": "【安全规则】如果方法得当，骑行能给你带来无穷乐趣。",
           "words": []
         },
         {
           "para": 4,
-          "en": "Be sure to wear a helmet whenever you ride.",
+          "en": "Please:",
+          "zh": "请做到：",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "· Be sure to wear a helmet whenever you ride.",
           "zh": "无论何时骑车，务必戴好头盔。",
           "words": [
             {
@@ -357,7 +375,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Don't ride too close to other bikers.",
+          "en": "· Don't ride too close to other bikers.",
           "zh": "不要离其他骑行者太近。",
           "words": [
             {
@@ -369,7 +387,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Don't ride too close to parked cars or other objects.",
+          "en": "· Don't ride too close to parked cars or other objects.",
           "zh": "不要离停放的汽车或其他物体太近。",
           "words": [
             {
@@ -386,7 +404,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Always pass others on the left side.",
+          "en": "· Always pass others on the left side.",
           "zh": "超车时始终从左侧通过。",
           "words": [
             {
@@ -398,7 +416,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "FOR MORE INFORMATION — Call Elizabeth at 860-345-0001.",
+          "en": "FOR MORE INFORMATION Call Elizabeth at 860-345-0001.",
           "zh": "欲了解更多信息 — 请致电伊丽莎白，电话 860-345-0001。",
           "words": [
             {
@@ -678,8 +696,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Do you know what game it is? It is tug of war.",
-          "zh": "你知道那是什么比赛吗？那就是拔河。",
+          "en": "Do you know what game it is?",
+          "zh": "你知道那是什么比赛吗？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "It is tug of war.",
+          "zh": "那就是拔河。",
           "words": []
         },
         {
@@ -1251,8 +1275,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "\"I hope to bring them good luck. We will continue to provide good services for both the shopkeepers and their customers.\"",
-          "zh": "“我希望能给他们带来好运。我们将继续为店主和顾客提供优质服务。”",
+          "en": "\"I hope to bring them good luck.",
+          "zh": "“我希望能给他们带来好运。",
+          "words": []
+        },
+        {
+          "para": 7,
+          "en": "We will continue to provide good services for both the shopkeepers and their customers.",
+          "zh": "我们将继续为店主和顾客提供优质服务。”",
           "words": [
             {
               "w": "shopkeeper",
@@ -1263,7 +1293,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "\"Moreover, I hope to lead more local people to a better life.\"",
+          "en": "Moreover, I hope to lead more local people to a better life.\"",
           "zh": "“此外，我希望能带领更多当地人过上更美好的生活。”",
           "words": [
             {
@@ -1525,7 +1555,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Imagine this: one person tells a lie confidently, while another says something true in a hesitant voice.",
+          "en": "Imagine this: one person tells a lie confidently, while another says something true in a <u>hesitant</u> voice.",
           "zh": "想象一下这样的情景：一个人满怀自信地撒谎，而另一个人却用犹豫不决的声音说着实话。",
           "words": [
             {
@@ -1589,8 +1619,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Why is this the case? As Burnett said, humans are social animals.",
-          "zh": "为什么会这样呢？正如伯内特所说，人类是群居的社会动物。",
+          "en": "Why is this the case?",
+          "zh": "为什么会这样呢？",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "As Burnett said, humans are social animals.",
+          "zh": "正如伯内特所说，人类是群居的社会动物。",
           "words": [
             {
               "w": "social",
@@ -1941,8 +1977,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The color red is everywhere during the Spring Festival. They decorate (装饰) their homes with pieces of red paper. People wear red, too.",
-          "zh": "春节期间到处洋溢着红色。人们用红纸装饰家园，也会穿上红色的衣服。",
+          "en": "The color red is everywhere during the Spring Festival.",
+          "zh": "春节期间到处洋溢着红色。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "They decorate (装饰) their homes with pieces of red paper. People wear red, too.",
+          "zh": "人们用红纸装饰家园，也会穿上红色的衣服。",
           "words": [
             {
               "w": "decorate",
@@ -1959,8 +2001,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "On New Year's Eve, the family members get together and have a big meal. We often eat dumplings.",
-          "zh": "在除夕夜，全家人欢聚一堂享用丰盛的年夜饭。我们经常吃饺子。",
+          "en": "On New Year's Eve, the family members get together and have a big meal.",
+          "zh": "在除夕夜，全家人欢聚一堂享用丰盛的年夜饭。",
           "words": [
             {
               "w": "New Year's Eve",
@@ -1968,6 +2010,12 @@ window.JINAN_PAPERS.push({
               "zh": "除夕；大年夜"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "We often eat dumplings.",
+          "zh": "我们经常吃饺子。",
+          "words": []
         },
         {
           "para": 3,
@@ -2006,8 +2054,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Gifts are exchanged and older people give younger ones hongbao, often called \"lucky money\". They think it brings good luck.",
-          "zh": "大家互赠礼物，长辈会给晚辈发“红包”，通常被称为“压岁钱”。他们认为这能带来好运。",
+          "en": "Gifts are exchanged and older people give younger ones hongbao, often called \"lucky money\".",
+          "zh": "大家互赠礼物，长辈会给晚辈发“红包”，通常被称为“压岁钱”。",
           "words": [
             {
               "w": "exchange",
@@ -2017,9 +2065,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 3,
+          "en": "They think it brings good luck.",
+          "zh": "他们认为这能带来好运。",
+          "words": []
+        },
+        {
           "para": 4,
-          "en": "[[45|The end of the Spring Festival is marked on the fifteenth day.]] It's the Lantern Festival.",
-          "zh": "正月第十五天标志着春节的尾声。这就是元宵节。",
+          "en": "[[45|The end of the Spring Festival is marked on the fifteenth day.]]",
+          "zh": "正月第十五天标志着春节的尾声。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "It's the Lantern Festival.",
+          "zh": "这就是元宵节。",
           "words": [
             {
               "w": "Lantern Festival",
@@ -3070,8 +3130,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "He invited us to have coffee and chat while we [[58|waited]] for his wife. She came back after midnight.",
-          "zh": "他邀请我们喝咖啡、聊天，一边等待他的妻子。她午夜过后回到家中。",
+          "en": "He invited us to have coffee and chat while we [[58|waited]] for his wife.",
+          "zh": "他邀请我们喝咖啡、聊天，一边等待他的妻子。",
           "words": [
             {
               "w": "wait for",
@@ -3079,6 +3139,12 @@ window.JINAN_PAPERS.push({
               "zh": "等待"
             }
           ]
+        },
+        {
+          "para": 3,
+          "en": "She came back after midnight.",
+          "zh": "她午夜过后回到家中。",
+          "words": []
         },
         {
           "para": 3,
@@ -3105,8 +3171,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "In the morning we woke up to a table set for breakfast. Around the table were many of their [[61|family members]] and friends.",
-          "zh": "第二天早上我们醒来时，餐桌上早已摆好了早餐。围坐在桌旁的是他们的许多家人和朋友。",
+          "en": "In the morning we woke up to a table set for breakfast.",
+          "zh": "第二天早上我们醒来时，餐桌上早已摆好了早餐。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Around the table were many of their [[61|family members]] and friends.",
+          "zh": "围坐在桌旁的是他们的许多家人和朋友。",
           "words": [
             {
               "w": "family member",

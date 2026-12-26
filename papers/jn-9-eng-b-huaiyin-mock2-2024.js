@@ -864,7 +864,7 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "SALE! T-shirt (men's): Made of cotton. Sizes: XS(35/37), S(38/40), M(41/43), L(44/46), XL(47/49).",
+          "en": "SALE! T-shirt (men's) · Made of cotton. Sizes: XS(35/37), S(38/40), M(41/43), L(44/46), XL(47/49)",
           "zh": "特卖！男士 T 恤：纯棉材质。尺码：XS(35/37)、S(38/40)、M(41/43)、L(44/46)、XL(47/49)。",
           "words": [
             {
@@ -898,14 +898,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Dress (women's): Soft and comfortable. Made of: 80% silk, 20% nylon. Sizes: 10, 12, 14, 16.",
-          "zh": "女士连衣裙：柔软舒适。材质：80% 丝绸，20% 尼龙。尺码：10、12、14、16。",
+          "en": "Dress (women's) · Soft and comfortable",
+          "zh": "女士连衣裙：柔软舒适。",
           "words": [
             {
               "w": "comfortable",
               "pos": "adj.",
               "zh": "舒适的"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Made of: 80% silk, 20% nylon",
+          "zh": "材质：80% 丝绸，20% 尼龙。",
+          "words": [
             {
               "w": "silk",
               "pos": "n.",
@@ -920,13 +927,19 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
+          "en": "Sizes: 10, 12, 14, 16",
+          "zh": "尺码：10、12、14、16。",
+          "words": []
+        },
+        {
+          "para": 2,
           "en": "Order number: GQ 9292 dark brown; GQ 9963 dark blue. $15.",
           "zh": "订单号：GQ 9292 深棕色；GQ 9963 深蓝色。售价 15 美元。",
           "words": []
         },
         {
           "para": 3,
-          "en": "Jacket (women's): Made of PU. Fully lined. Length 34 ins. Do not clean by hand.",
+          "en": "Jacket (women's) · Made of PU. Fully lined. Length 34 ins. Do not clean by hand.",
           "zh": "女士夹克：PU 材质，全衬里，衣长 34 英寸。不可手洗。",
           "words": [
             {
@@ -943,7 +956,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Sizes: 10, 12, 14, 16, 18. Order number: GQ 8200 dark blue; GQ 8201 dark brown. $100 (buy three get one free). Happy time!",
+          "en": "Sizes: 10, 12, 14, 16, 18 · Order number: GQ 8200 dark blue · GQ 8201 dark brown · $100 (buy three get one free) · Happy time!",
           "zh": "尺码：10、12、14、16、18。订单号：GQ 8200 深蓝色；GQ 8201 深棕色。售价 100 美元（买三送一）。欢乐时光！",
           "words": [
             {
@@ -1415,7 +1428,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Life is just like a feast.",
+          "en": "Life is just like a <u>feast</u>.",
           "zh": "人生就像一场盛宴。",
           "words": [
             {
@@ -1805,7 +1818,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Like any good detective arriving on the crime scene, the first thing to do when meeting a new and difficult word is to judge (判断) the situation, to look at everything that is known and see if it helps us to understand what it means.",
+          "en": "Like any good detective arriving on the crime scene, the first thing to do when meeting a new and difficult word is to judge (判断) the situation, to look at everything that is known and see if it helps us to understand what <u>it</u> means.",
           "zh": "就像任何一位抵达案发现场的优秀侦探一样，遇到陌生难词时要做的第一件事，就是判断语境，审视所有已知信息，看它们是否有助于我们理解这个生词的含义。",
           "words": [
             {
@@ -1934,8 +1947,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "• If you and your friend like to eat out, first you pay and the other pays the next time.",
-          "zh": "• 如果你和朋友喜欢外出就餐，先由你买单，下次由另一位买单。",
+          "en": "If you and your friend like to eat out, first you pay and the other pays the next time.",
+          "zh": "如果你和朋友喜欢外出就餐，先由你买单，下次由另一位买单。",
           "words": [
             {
               "w": "eat out",
@@ -1958,8 +1971,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "• If you go to the movies on alternate Saturdays, you go on one Saturday, but not the other Saturday.",
-          "zh": "• 如果你在每隔一个周六去看电影，意思是这周六去，而下个周六不去。",
+          "en": "If you go to the movies on alternate Saturdays, you go on one Saturday, but not the other Saturday.",
+          "zh": "如果你在每隔一个周六去看电影，意思是这周六去，而下个周六不去。",
           "words": [
             {
               "w": "on alternate Saturdays",
@@ -1970,8 +1983,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "• If you have no alternative, you have no other choice.",
-          "zh": "• 如果你没有“alternative”，意思就是你没有其他选择。",
+          "en": "If you have no alternative, you have no other choice.",
+          "zh": "如果你没有“alternative”，意思就是你没有其他选择。",
           "words": [
             {
               "w": "alternative",
@@ -2643,7 +2656,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "It's not like plastics or climate change, which are much harder to undo.",
+          "en": "It's not like plastics or climate change, which are much harder to <u>undo</u>.",
           "zh": "它不像塑料污染或气候变化那样难以消除其影响。",
           "words": [
             {
@@ -3008,8 +3021,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "____41____ What colors do we prefer?",
-          "zh": "【41】我们更偏好什么颜色？",
+          "en": "[[41|When making art, we are making decisions about what we like.]]",
+          "zh": "在创作艺术时，我们正在对自己喜欢的事物做出决定。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "What colors do we prefer?",
+          "zh": "我们更偏好什么颜色？",
           "words": [
             {
               "w": "prefer",
@@ -3049,14 +3068,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "____42____ We express ourselves by making a physical representation (象征) of our inner world.",
-          "zh": "【42】我们通过将内心世界具象化来表达自我。",
+          "en": "[[42|What's more, we are also expressing ourselves.]]",
+          "zh": "更重要的是，我们也在表达自我。",
           "words": [
             {
               "w": "express oneself",
               "pos": "phr.",
               "zh": "表达自我"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "We express ourselves by making a physical representation (象征) of our inner world.",
+          "zh": "我们通过将内心世界具象化来表达自我。",
+          "words": [
             {
               "w": "representation",
               "pos": "n.",
@@ -3088,8 +3114,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "____43____ If we want to build a relationship with others, we can show them our art.",
-          "zh": "【43】如果我们想与他人建立联系，可以把自己的艺术作品展示给他们看。",
+          "en": "[[43|Art helps us to connect us with others.]]",
+          "zh": "艺术帮助我们与他人建立联系。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "If we want to build a relationship with others, we can show them our art.",
+          "zh": "如果我们想与他人建立联系，可以把自己的艺术作品展示给他们看。",
           "words": [
             {
               "w": "build a relationship with",
@@ -3135,8 +3167,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "____44____",
-          "zh": "【44】",
+          "en": "[[44|We find ourselves wanting to know more about others' artworks.]]",
+          "zh": "我们会发现自己想更多地了解他人的艺术作品。",
           "words": []
         },
         {
@@ -3186,8 +3218,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "____45____ I can see my work getting better and better with tireless practice, which has brought me great satisfaction.",
-          "zh": "【45】我能看到自己的作品在不懈练习中越变越好，这给我带来了巨大的满足感。",
+          "en": "[[45|However, there's always something to like.]]",
+          "zh": "不过，总会有让人喜欢的地方。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "I can see my work getting better and better with tireless practice, which has brought me great satisfaction.",
+          "zh": "我能看到自己的作品在不懈练习中越变越好，这给我带来了巨大的满足感。",
           "words": [
             {
               "w": "tireless",
@@ -3777,8 +3815,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "It's lunch time, but you don't have ____51____ to sit with.",
-          "zh": "到了午饭时间，但你却没有【51】任何人可以坐在一起吃。",
+          "en": "It's lunch time, but you don't have [[51|anyone]] to sit with.",
+          "zh": "到了午饭时间，但你却没有任何人可以坐在一起吃。",
           "words": [
             {
               "w": "sit with",
@@ -3789,8 +3827,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "You want to join someone at their table, ____52____ you are not sure if they are friendly.",
-          "zh": "你想加入别人的餐桌，【52】但你又不确定他们是否友好。",
+          "en": "You want to join someone at their table, [[52|but]] you are not sure if they are friendly.",
+          "zh": "你想加入别人的餐桌，但你又不确定他们是否友好。",
           "words": [
             {
               "w": "join",
@@ -3819,8 +3857,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Natalie's ____53____ of solving the problem was to create an app.",
-          "zh": "娜塔莉解决这个问题的【53】方法是开发一款应用程序。",
+          "en": "Natalie's [[53|way]] of solving the problem was to create an app.",
+          "zh": "娜塔莉解决这个问题的方法是开发一款应用程序。",
           "words": [
             {
               "w": "solve the problem",
@@ -3843,8 +3881,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "She found it difficult to make new friends and had to ____54____ a new table at lunch every day.",
-          "zh": "她发现很难交到新朋友，每天午饭时都不得不【54】寻找一张新餐桌。",
+          "en": "She found it difficult to make new friends and had to [[54|search for]] a new table at lunch every day.",
+          "zh": "她发现很难交到新朋友，每天午饭时都不得不寻找一张新餐桌。",
           "words": [
             {
               "w": "search for",
@@ -3872,8 +3910,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "But if she asked to join someone and was ____55____, she felt embarrassed.",
-          "zh": "但如果她请求加入别人却遭到【55】拒绝，她又会觉得十分尴尬。",
+          "en": "But if she asked to join someone and was [[55|refused]], she felt embarrassed.",
+          "zh": "但如果她请求加入别人却遭到拒绝，她又会觉得十分尴尬。",
           "words": [
             {
               "w": "refuse",
@@ -3889,8 +3927,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "She created a lunch-planning app to help students like ____56____ find people to have lunch with.",
-          "zh": "于是她开发了一款午餐约伴应用，帮助像【56】她一样的学生找到一起吃午饭的伙伴。",
+          "en": "She created a lunch-planning app to help students like [[56|her]] find people to have lunch with.",
+          "zh": "于是她开发了一款午餐约伴应用，帮助像她一样的学生找到一起吃午饭的伙伴。",
           "words": [
             {
               "w": "create",
@@ -3901,8 +3939,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The app called Sit With Us is ____57____.",
-          "zh": "这款名为“Sit With Us（与我们同坐）”的应用操作非常【57】简单。",
+          "en": "The app called Sit With Us is [[57|simple]].",
+          "zh": "这款名为“Sit With Us（与我们同坐）”的应用操作非常简单。",
           "words": [
             {
               "w": "simple",
@@ -3925,8 +3963,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Other students can open the app and ____58____ that invitation.",
-          "zh": "其他学生可以打开应用并【58】接受这份邀请。",
+          "en": "Other students can open the app and [[58|accept]] that invitation.",
+          "zh": "其他学生可以打开应用并接受这份邀请。",
           "words": [
             {
               "w": "accept",
@@ -3937,8 +3975,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "They can then use the app to decide when and where to ____59____.",
-          "zh": "随后他们可以用这款应用约定【59】见面的时间和地点。",
+          "en": "They can then use the app to decide when and where to [[59|meet]].",
+          "zh": "随后他们可以用这款应用约定见面的时间和地点。",
           "words": [
             {
               "w": "decide",
@@ -3949,8 +3987,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "This allows students to make ____60____ online instead of face-to-face.",
-          "zh": "这让学生们可以在线上制订【60】计划，而不用面对面开口。",
+          "en": "This allows students to make [[60|plans]] online instead of face-to-face.",
+          "zh": "这让学生们可以在线上制订计划，而不用面对面开口。",
           "words": [
             {
               "w": "make plans",
@@ -3966,8 +4004,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "It is the reason why the app can work so ____61____: it lowers the risk of being refused and the embarrassment that goes along with it.",
-          "zh": "这正是这款应用能运行得如此【61】出色的原因：它降低了被拒绝的风险以及随之而来的尴尬。",
+          "en": "It is the reason why the app can work so [[61|well]]: it lowers the risk of being refused and the embarrassment that goes along with it.",
+          "zh": "这正是这款应用能运行得如此出色的原因：它降低了被拒绝的风险以及随之而来的尴尬。",
           "words": [
             {
               "w": "lower the risk of",
@@ -3983,8 +4021,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Natalie is happy to see that many people like her app, ____62____ those who suffer from bullying (遭受欺凌).",
-          "zh": "娜塔莉很高兴看到这么多人喜欢她的应用，【62】尤其是那些遭受校园欺凌的孩子。",
+          "en": "Natalie is happy to see that many people like her app, [[62|especially]] those who suffer from bullying (遭受欺凌).",
+          "zh": "娜塔莉很高兴看到这么多人喜欢她的应用，尤其是那些遭受校园欺凌的孩子。",
           "words": [
             {
               "w": "especially",
@@ -4000,8 +4038,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Soon after she made her app ____63____ to the public, she won a prize for it.",
-          "zh": "在她的应用向公众【63】开放使用后不久，她就凭此赢得了一个奖项。",
+          "en": "Soon after she made her app [[63|available]] to the public, she won a prize for it.",
+          "zh": "在她的应用向公众开放使用后不久，她就凭此赢得了一个奖项。",
           "words": [
             {
               "w": "available",
@@ -4058,8 +4096,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "In her ____64____, Natalie wanted people to know that you don't have to do something ____65____ to change lives.",
-          "zh": "在她的【64】演讲中，娜塔莉希望人们明白：你不必非得做多么【65】宏大的事才能改变人生。",
+          "en": "In her [[64|talk]], Natalie wanted people to know that you don't have to do something [[65|big]] to change lives.",
+          "zh": "在她的演讲中，娜塔莉希望人们明白：你不必非得做多么宏大的事才能改变人生。",
           "words": [
             {
               "w": "talk",
@@ -4779,8 +4817,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "But is aspirin (66)______ (actual) a modern medicine?",
-          "zh": "但阿司匹林【66】真的是一种现代药物吗？",
+          "en": "But is aspirin [[66|actually]] a modern medicine?",
+          "zh": "但阿司匹林真的是一种现代药物吗？",
           "words": [
             {
               "w": "actually",
@@ -4808,8 +4846,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "And in the fourth century B.C., a medicine made from tree bark (树皮) (67)______ (use) to treat fevers.",
-          "zh": "公元前 4 世纪，一种由树皮制成的药物【67】被用来治疗发烧。",
+          "en": "And in the fourth century B.C., a medicine made from tree bark (树皮) [[67|was used]] to treat fevers.",
+          "zh": "公元前 4 世纪，一种由树皮制成的药物被用来治疗发烧。",
           "words": [
             {
               "w": "bark",
@@ -4848,8 +4886,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Today, it's one of the world's (68)______ (cheap) and most helpful medicines.",
-          "zh": "如今，它是世界上【68】最便宜且最有用的药物之一。",
+          "en": "Today, it's one of the world's [[68|cheapest]] and most helpful medicines.",
+          "zh": "如今，它是世界上最便宜且最有用的药物之一。",
           "words": [
             {
               "w": "one of + 最高级 + 复数名词",
@@ -4860,8 +4898,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Some of the medicines we have today come (69)______ traditional Chinese medicine.",
-          "zh": "我们今天使用的一些药物来【69】自传统中医。",
+          "en": "Some of the medicines we have today come [[69|from]] traditional Chinese medicine.",
+          "zh": "我们今天使用的一些药物来自传统中医。",
           "words": [
             {
               "w": "come from",
@@ -4877,8 +4915,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "In the third century B.C., some people (70)______ (begin) studying the human body.",
-          "zh": "公元前 3 世纪，一些人【70】开始研究人体。",
+          "en": "In the third century B.C., some people [[70|began]] studying the human body.",
+          "zh": "公元前 3 世纪，一些人开始研究人体。",
           "words": [
             {
               "w": "human body",
@@ -4889,8 +4927,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "They tried many different ways to treat the patients and recorded (71)______ (they) results.",
-          "zh": "他们尝试了许多不同的方法来治疗病人，并记录下【71】他们的结果。",
+          "en": "They tried many different ways to treat the patients and recorded [[71|their]] results.",
+          "zh": "他们尝试了许多不同的方法来治疗病人，并记录下他们的结果。",
           "words": [
             {
               "w": "patient",
@@ -4906,8 +4944,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "For more than 2,000 years, doctors recorded (72)______ they found in books.",
-          "zh": "2000 多年来，医生们把他们发现的【72】东西记录在书本里。",
+          "en": "For more than 2,000 years, doctors recorded [[72|what]] they found in books.",
+          "zh": "2000 多年来，医生们把他们发现的东西记录在书本里。",
           "words": []
         },
         {
@@ -4924,8 +4962,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Tu Youyou, a Chinese medical researcher, found that in (73)______ past, people used a herb (药草) with yellow flowers to treat fevers.",
-          "zh": "中国医学研究员屠呦呦发现，在【73】过去，人们用一种开黄花的药草治疗发烧。",
+          "en": "Tu Youyou, a Chinese medical researcher, found that in [[73|the]] past, people used a herb (药草) with yellow flowers to treat fevers.",
+          "zh": "中国医学研究员屠呦呦发现，在过去，人们用一种开黄花的药草治疗发烧。",
           "words": [
             {
               "w": "researcher",
@@ -4958,8 +4996,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "For (74)______ (century), Western medicine paid little attention to traditional Chinese medicine.",
-          "zh": "几个【74】世纪以来，西方医学很少关注中医。",
+          "en": "For [[74|centuries]], Western medicine paid little attention to traditional Chinese medicine.",
+          "zh": "几个世纪以来，西方医学很少关注中医。",
           "words": [
             {
               "w": "for centuries",
@@ -4975,8 +5013,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "But today, scientists are studying traditional treatments (75)______ (develop) new medicines.",
-          "zh": "但如今，科学家们正在研究传统疗法【75】以研发新药。",
+          "en": "But today, scientists are studying traditional treatments [[75|to develop]] new medicines.",
+          "zh": "但如今，科学家们正在研究传统疗法以研发新药。",
           "words": [
             {
               "w": "treatment",

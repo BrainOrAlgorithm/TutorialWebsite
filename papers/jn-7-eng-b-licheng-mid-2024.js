@@ -261,14 +261,26 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Do you know me? I am a dog.",
-          "zh": "你认识我吗？我是一只狗。",
+          "en": "Do you know me?",
+          "zh": "你认识我吗？",
           "words": []
         },
         {
           "para": 1,
-          "en": "My name is Mark. I'm from the USA.",
-          "zh": "我的名字叫马克。我来自美国。",
+          "en": "I am a dog.",
+          "zh": "我是一只狗。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "My name is Mark.",
+          "zh": "我的名字叫马克。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "I'm from the USA.",
+          "zh": "我来自美国。",
           "words": [
             {
               "w": "be from",
@@ -279,8 +291,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "I'm a special dog. Why am I special?",
-          "zh": "我是一只特别的狗。我为什么特别呢？",
+          "en": "I'm a special dog.",
+          "zh": "我是一只特别的狗。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "Why am I special?",
+          "zh": "我为什么特别呢？",
           "words": []
         },
         {
@@ -309,8 +327,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Look at my tongue. It is 18.58 cm long.",
-          "zh": "看看我的舌头。它有 18.58 厘米长。",
+          "en": "Look at my tongue.",
+          "zh": "看看我的舌头。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "It is 18.58 cm long.",
+          "zh": "它有 18.58 厘米长。",
           "words": []
         },
         {
@@ -327,8 +351,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "They don't like me. They even laugh at me because of my tongue.",
-          "zh": "他们不喜欢我。他们甚至因为我的舌头嘲笑我。",
+          "en": "They don't like me.",
+          "zh": "他们不喜欢我。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "They even laugh at me because of my tongue.",
+          "zh": "他们甚至因为我的舌头嘲笑我。",
           "words": [
             {
               "w": "laugh at",
@@ -621,8 +651,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Good news for you. Some new animals are in our zoo now. They want to meet you.",
-          "zh": "好消息来啦。一些新动物现在来到了我们的动物园。它们很想见见你。",
+          "en": "Good news for you.",
+          "zh": "好消息来啦。",
           "words": [
             {
               "w": "news",
@@ -630,6 +660,18 @@ window.JINAN_PAPERS.push({
               "zh": "消息；新闻（不可数）"
             }
           ]
+        },
+        {
+          "para": 1,
+          "en": "Some new animals are in our zoo now.",
+          "zh": "一些新动物现在来到了我们的动物园。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "They want to meet you.",
+          "zh": "它们很想见见你。",
+          "words": []
         },
         {
           "para": 1,
@@ -672,7 +714,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Tickets: Adults: $4.00; Children: $2.00.",
+          "en": "Tickets · Adults: $4.00 · Children: $2.00",
           "zh": "票价：成人 4.00 美元；儿童 2.00 美元。",
           "words": [
             {
@@ -684,7 +726,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Opening Time: From Monday to Friday 9:00 a.m. - 4:00 p.m.; On weekends 10:00 a.m. - 3:00 p.m.",
+          "en": "Opening Time · From Monday to Friday 9:00 a.m. - 4:00 p.m. On weekends 10:00 a.m. - 3:00 p.m.",
           "zh": "开放时间：周一至周五上午 9:00 至下午 4:00；周末上午 10:00 至下午 3:00。",
           "words": [
             {
@@ -701,8 +743,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Keep the zoo clean! Do not touch, give food or go near the animals!",
-          "zh": "请保持动物园干净整洁！请勿触摸、投喂或靠近动物！",
+          "en": "Keep the zoo clean!",
+          "zh": "请保持动物园干净整洁！",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Do not touch, give food or go near the animals!",
+          "zh": "请勿触摸、投喂或靠近动物！",
           "words": [
             {
               "w": "touch",
@@ -958,8 +1006,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "What food do you eat every day? Do you eat healthy food?",
-          "zh": "你每天吃什么食物？你吃的是健康食物吗？",
+          "en": "What food do you eat every day?",
+          "zh": "你每天吃什么食物？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Do you eat healthy food?",
+          "zh": "你吃的是健康食物吗？",
           "words": []
         },
         {
@@ -981,13 +1035,19 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Why do they like black food? Here are some of their answers.",
-          "zh": "他们为什么喜欢黑色食物呢？以下是他们的一些回答。",
+          "en": "Why do they like black food?",
+          "zh": "他们为什么喜欢黑色食物呢？",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Here are some of their answers.",
+          "zh": "以下是他们的一些回答。",
           "words": []
         },
         {
           "para": 2,
-          "en": "● Black food is good for hearts.",
+          "en": "Black food is good for hearts.",
           "zh": "● 黑色食物对心脏有益。",
           "words": [
             {
@@ -999,7 +1059,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "● Black food can help their children be smart.",
+          "en": "Black food can help their children be smart.",
           "zh": "● 黑色食物可以帮助他们的孩子变聪明。",
           "words": [
             {
@@ -1011,7 +1071,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "● Black food can make their white hair into black hair.",
+          "en": "Black food can make their white hair into black hair.",
           "zh": "● 黑色食物能让他们的白发变黑发。",
           "words": [
             {
@@ -1035,8 +1095,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Food is colorful. Some food is green, some food is red, and some is black.",
-          "zh": "食物是五颜六色的。有些食物是绿色的，有些是红色的，还有些是黑色的。",
+          "en": "Food is colorful.",
+          "zh": "食物是五颜六色的。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Some food is green, some food is red, and some is black.",
+          "zh": "有些食物是绿色的，有些是红色的，还有些是黑色的。",
           "words": []
         },
         {
@@ -1047,8 +1113,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Colorful fruits and vegetables are good for our health. Their colors help us keep healthy.",
-          "zh": "五颜六色的水果和蔬菜对我们的健康有益。它们的颜色帮助我们保持健康。",
+          "en": "Colorful fruits and vegetables are good for our health.",
+          "zh": "五颜六色的水果和蔬菜对我们的健康有益。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Their colors help us keep healthy.",
+          "zh": "它们的颜色帮助我们保持健康。",
           "words": [
             {
               "w": "keep healthy",
@@ -1059,8 +1131,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Green is good for our eyes. Blue and purple help us remember things well. They are good for our eyes, too.",
-          "zh": "绿色食物对我们的眼睛有益。蓝色和紫色食物帮助我们把事情记得更牢，它们对眼睛也有益。",
+          "en": "Green is good for our eyes.",
+          "zh": "绿色食物对我们的眼睛有益。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Blue and purple help us remember things well. They are good for our eyes, too.",
+          "zh": "蓝色和紫色食物帮助我们把事情记得更牢，它们对眼睛也有益。",
           "words": [
             {
               "w": "purple",
@@ -1071,8 +1149,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Red gets us healthy hearts. Yellow and orange get us much Vitamin C.",
-          "zh": "红色食物带给我们健康的心脏。黄色和橙色食物带给我们丰富的维生素 C。",
+          "en": "Red gets us healthy hearts.",
+          "zh": "红色食物带给我们健康的心脏。",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Yellow and orange get us much Vitamin C.",
+          "zh": "黄色和橙色食物带给我们丰富的维生素 C。",
           "words": [
             {
               "w": "Vitamin C",
@@ -1089,14 +1173,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "You can take photos of your foods for some days. Then you can use them to know clearly what you eat every day.",
-          "zh": "你可以连续几天给自己的食物拍照片。然后你就可以利用这些照片清楚地了解自己每天吃的是什么。",
+          "en": "You can take photos of your foods for some days.",
+          "zh": "你可以连续几天给自己的食物拍照片。",
           "words": [
             {
               "w": "take photos of",
               "pos": "phr.",
               "zh": "给……拍照"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "Then you can use <u>them</u> to know clearly what you eat every day.",
+          "zh": "然后你就可以利用这些照片清楚地了解自己每天吃的是什么。",
+          "words": [
             {
               "w": "clearly",
               "pos": "adv.",
@@ -1339,14 +1430,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Are you carrying (背) too much on your back at school? I'm sure lots of children of your age will say \"yes\".",
-          "zh": "你在学校背上背的东西太多了吗？我相信许多像你这么大的孩子都会说“是的”。",
+          "en": "Are you carrying (背) too much on your back at school?",
+          "zh": "你在学校背上背的东西太多了吗？",
           "words": [
             {
               "w": "carry",
               "pos": "v.",
               "zh": "背；扛；提"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "I'm sure lots of children of your age will say \"yes\".",
+          "zh": "我相信许多像你这么大的孩子都会说“是的”。",
+          "words": [
             {
               "w": "of your age",
               "pos": "phr.",
@@ -1397,8 +1495,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Many other students choose rolling (有滚轮的) bags. But even with rolling bags, getting upstairs and buses is still a problem for children.",
-          "zh": "许多其他学生选择带滚轮的拉杆书包。但即使有了拉杆书包，上楼梯和上公交车对孩子们来说仍然是个难题。",
+          "en": "Many other students choose rolling (有滚轮的) bags.",
+          "zh": "许多其他学生选择带滚轮的拉杆书包。",
           "words": [
             {
               "w": "choose",
@@ -1413,9 +1511,21 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
+          "para": 2,
+          "en": "But even with rolling bags, getting upstairs and buses is still a problem for children.",
+          "zh": "但即使有了拉杆书包，上楼梯和上公交车对孩子们来说仍然是个难题。",
+          "words": []
+        },
+        {
           "para": 3,
-          "en": "But how much is too much? Doctors say students should carry no more than 10% - 15% of their body weight (重量).",
-          "zh": "但多重才算太重呢？医生表示，学生所背书包的重量不应超过自身体重的 10% 至 15%。",
+          "en": "But how much is too much?",
+          "zh": "但多重才算太重呢？",
+          "words": []
+        },
+        {
+          "para": 3,
+          "en": "Doctors say students should carry no more than 10% - 15% of their body weight (重量).",
+          "zh": "医生表示，学生所背书包的重量不应超过自身体重的 10% 至 15%。",
           "words": [
             {
               "w": "no more than",
@@ -1449,7 +1559,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"Children are losing their balance and falling down with their schoolbags,\" he said.",
+          "en": "\"Children are losing their <u>balance</u> and falling down with their schoolbags,\" he said.",
           "zh": "“孩子们正因为背着书包而失去平衡、摔倒在地，”他说。",
           "words": [
             {
@@ -1641,14 +1751,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "As we all know, taking exercise is very important. But everything is hard in the beginning.",
-          "zh": "众所周知，参加锻炼非常重要。但万事开头难。",
+          "en": "As we all know, taking exercise is very important.",
+          "zh": "众所周知，参加锻炼非常重要。",
           "words": [
             {
               "w": "as we all know",
               "pos": "phr.",
               "zh": "众所周知"
-            },
+            }
+          ]
+        },
+        {
+          "para": 1,
+          "en": "But everything is hard in the beginning.",
+          "zh": "但万事开头难。",
+          "words": [
             {
               "w": "in the beginning",
               "pos": "phr.",
@@ -1658,8 +1775,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "How can you start to take exercise, and more importantly, keep on doing it? [[41|Here are some ideas for you.]]",
-          "zh": "你该如何开始锻炼，更重要的是坚持下去呢？这里有一些给你的建议。",
+          "en": "How can you start to take exercise, and more importantly, keep on doing it?",
+          "zh": "你该如何开始锻炼，更重要的是坚持下去呢？",
           "words": [
             {
               "w": "keep on doing",
@@ -1667,6 +1784,12 @@ window.JINAN_PAPERS.push({
               "zh": "坚持做某事"
             }
           ]
+        },
+        {
+          "para": 1,
+          "en": "[[41|Here are some ideas for you.]]",
+          "zh": "这里有一些给你的建议。",
+          "words": []
         },
         {
           "para": 2,
@@ -1682,8 +1805,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "[[42|The answer shouldn't just be to lose weight.]] It should also be becoming healthier or feeling better.",
-          "zh": "答案不应该仅仅是为了减肥。它还应该是为了变得更健康或感觉更良好。",
+          "en": "[[42|The answer shouldn't just be to lose weight.]]",
+          "zh": "答案不应该仅仅是为了减肥。",
           "words": [
             {
               "w": "lose weight",
@@ -1691,6 +1814,12 @@ window.JINAN_PAPERS.push({
               "zh": "减肥"
             }
           ]
+        },
+        {
+          "para": 2,
+          "en": "It should also be becoming healthier or feeling better.",
+          "zh": "它还应该是为了变得更健康或感觉更良好。",
+          "words": []
         },
         {
           "para": 2,
@@ -1712,8 +1841,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "[[43|Try some to find one or two sports that you enjoy.]] If you enjoy it, it will be easy to keep on doing it.",
-          "zh": "尝试几种运动，找到一两项你喜欢的。如果你喜欢它，就会很容易坚持下去。",
+          "en": "[[43|Try some to find one or two sports that you enjoy.]]",
+          "zh": "尝试几种运动，找到一两项你喜欢的。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "If you enjoy it, it will be easy to keep on doing it.",
+          "zh": "如果你喜欢它，就会很容易坚持下去。",
           "words": []
         },
         {
@@ -1742,14 +1877,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "For example, get up from your desk to do stretches during your break between classes. [[44|Or go to school or work on foot.]]",
-          "zh": "例如，课间休息时从书桌旁站起来做做伸展运动。或者步行去上学或上班。",
+          "en": "For example, get up from your desk to do stretches during your break between classes.",
+          "zh": "例如，课间休息时从书桌旁站起来做做伸展运动。",
           "words": [
             {
               "w": "do stretches",
               "pos": "phr.",
               "zh": "做伸展运动"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "[[44|Or go to school or work on foot.]]",
+          "zh": "或者步行去上学或上班。",
+          "words": [
             {
               "w": "on foot",
               "pos": "phr.",
@@ -1759,8 +1901,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "At last, find a friend or join a sports team. [[45|Doing exercise yourself may be a little boring.]]",
-          "zh": "最后，找一位朋友或加入一支运动队。自己一个人锻炼可能会有点无聊。",
+          "en": "At last, find a friend or join a sports team.",
+          "zh": "最后，找一位朋友或加入一支运动队。",
           "words": [
             {
               "w": "sports team",
@@ -1771,14 +1913,26 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
+          "en": "[[45|Doing exercise yourself may be a little boring.]]",
+          "zh": "自己一个人锻炼可能会有点无聊。",
+          "words": []
+        },
+        {
+          "para": 4,
           "en": "It can bring a lot of fun when you exercise with others.",
           "zh": "当你和别人一起锻炼时，这会带来很多乐趣。",
           "words": []
         },
         {
           "para": 5,
-          "en": "Let's do exercise right now. Time waits for no man, so hurry up!",
-          "zh": "让我们现在就开始锻炼吧。时间不等人，赶快行动起来！",
+          "en": "Let's do exercise right now.",
+          "zh": "让我们现在就开始锻炼吧。",
+          "words": []
+        },
+        {
+          "para": 5,
+          "en": "Time waits for no man, so hurry up!",
+          "zh": "时间不等人，赶快行动起来！",
           "words": [
             {
               "w": "hurry up",
@@ -2561,8 +2715,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "I love playing the piano. Every weekend, my piano teacher Emily comes to my home to give me a lesson.",
-          "zh": "我热爱弹钢琴。每个周末，我的钢琴老师艾米丽都会来我家给我上一节课。",
+          "en": "I love playing the piano.",
+          "zh": "我热爱弹钢琴。",
           "words": [
             {
               "w": "play the piano",
@@ -2573,8 +2727,20 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Each [[51|lesson]] is about half an hour. The teacher is a great music lover.",
-          "zh": "每节课大约半小时。这位老师是一位狂热的音乐爱好者。",
+          "en": "Every weekend, my piano teacher Emily comes to my home to give me a lesson.",
+          "zh": "每个周末，我的钢琴老师艾米丽都会来我家给我上一节课。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Each [[51|lesson]] is about half an hour.",
+          "zh": "每节课大约半小时。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "The teacher is a great music lover.",
+          "zh": "这位老师是一位狂热的音乐爱好者。",
           "words": [
             {
               "w": "music lover",
@@ -2614,14 +2780,21 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "I am a slow [[55|learner]]. Emily is always patient (耐心的) with me.",
-          "zh": "我是一个学得慢的人。艾米丽对我总是很有耐心。",
+          "en": "I am a slow [[55|learner]].",
+          "zh": "我是一个学得慢的人。",
           "words": [
             {
               "w": "learner",
               "pos": "n.",
               "zh": "学习者"
-            },
+            }
+          ]
+        },
+        {
+          "para": 2,
+          "en": "Emily is always patient (耐心的) with me.",
+          "zh": "艾米丽对我总是很有耐心。",
+          "words": [
             {
               "w": "patient",
               "pos": "adj.",
@@ -2631,7 +2804,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "She often says, \"Don't always [[56|think about]] how many pieces of music you can play.\"",
+          "en": "She often says, \"Don't always [[56|think about]] how many pieces of music you can play.",
           "zh": "她常说：“不要总想着你能弹多少首曲子。”",
           "words": [
             {
@@ -2654,8 +2827,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "You learn music to make you [[58|happy]]. If you're not happy, you stop playing music.",
-          "zh": "你学音乐是为了让自己开心。如果不开心，你就停下来别弹了。",
+          "en": "You learn music to make you [[58|happy]].",
+          "zh": "你学音乐是为了让自己开心。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "If you're not happy, you stop playing music.\"",
+          "zh": "如果不开心，你就停下来别弹了。",
           "words": []
         },
         {
