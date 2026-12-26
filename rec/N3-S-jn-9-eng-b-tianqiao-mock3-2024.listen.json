@@ -1,0 +1,68 @@
+{
+"id": "jn-9-eng-b-tianqiao-mock3-2024",
+"clips": [
+{
+"kind": "s",
+"key": "41284938",
+"text": "Oceans cover about 71% of the Earth's surface and are home to hundreds of thousands of different kinds of animals and plants.",
+"ps": "ˈOʃənz kˈʌvəɹ əbˈWt sˈɛvənti wˈʌn pəɹsˈɛnt ʌv ði ˈɜɹθs sˈɜɹfəs ænd ɑɹ hˈOm tə hˈʌndɹədz ʌv θˈWzᵊndz ʌv dˈɪfəɹənt kˈIndz ʌv ˈænəmᵊlz ænd plˈænts .",
+"ok": false,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Oceans cover about 71% of the Earth's surface and are home to hundreds of thousands of different kinds of animals and plants."
+],
+"said": "oʊ ʃ ə n z k ʌ v ɚ ɹ ɐ b aʊ t s ɛ v ə n d i w ʌ n p ɚ s ɛ n t ʌ v ð i ɜː θ s ɜː f ɪ s æ n d ɑːɹ h oʊ m t ə h ʌ n d ɹ ɪ d z ʌ v θ aʊ z ə n z ʌ v d ɪ f ɹ n t k aɪ n d z ʌ v æ n ɪ m əl z æ n d p l æ n t s",
+"diff": [
+[
+"ˈɜɹθs",
+2,
+"s",
+"-",
+-5.1
+]
+],
+"weak": 5.1,
+"bad": [],
+"dur": 7.97,
+"peak": -3.5,
+"level": -22.0,
+"head": -71.1,
+"tail": -87.2,
+"floor": -79.1,
+"pause": 0.46,
+"click": 21.0,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "294c997a",
+"text": "Shanghai has planned Citywalk routes using bus routes to help visitors reach farther places.",
+"ps": "ʃæŋhˈI hæz plˈænd sˈɪTɪwˌɔk ɹˈuts jˈuzɪŋ bˈʌs ɹˈuts tə hˈɛlp vˈɪzəTəɹz ɹˈiʧ fˈɑɹðəɹ plˈAsᵻz .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Shanghai has planned city walk routes using bus routes to help visitors reach farther places."
+],
+"said": "ʃ æ ŋ h aɪ h ɐ z p l æ n d s ɪ ɾ i w ɑː k ɹ uː t s j uː z ɪ ŋ b ʌ s ɹ uː t s t ə h ɛ l p v ɪ z ɪ ɾ ɚ z ɹ iː tʃ f ɑːɹ ð ɚ p l eɪ s ᵻ z",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 5.78,
+"peak": -7.8,
+"level": -22.0,
+"head": -68.6,
+"tail": -82.9,
+"floor": -83.0,
+"pause": 0.36,
+"click": 16.4,
+"blip": 0
+}
+],
+"alt": {
+"s:41284938": 3
+}
+}
