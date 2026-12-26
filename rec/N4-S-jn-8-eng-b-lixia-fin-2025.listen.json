@@ -1,0 +1,32 @@
+{
+"id": "jn-8-eng-b-lixia-fin-2025",
+"clips": [
+{
+"kind": "s",
+"key": "01426900",
+"text": "Simon: Neither of them. This year I want to do something different.",
+"ps": "sˈImən : nˈiːðəɹ ʌv ðˌɛm . ðˌɪs jˈɪɹ ˌI wˈɑnt tə dˈu sˈʌmθˌɪŋ dˈɪfəɹənt .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Simon neither of them this year. I want to do something different"
+],
+"said": "s aɪ m ə n n iː ð ɚ ɹ ʌ v ð ɛ m ð ɪ s j ɪɹ ɹ aɪ w ʌ n t ə d uː s ʌ m p θ ɪ ŋ d ɪ f ɹ ə n t",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 4.05,
+"peak": -2.8,
+"level": -22.0,
+"head": -78.9,
+"tail": -87.9,
+"floor": -90.7,
+"pause": 0.46,
+"click": 20.2,
+"blip": 0
+}
+],
+"alt": {}
+}
