@@ -1,0 +1,32 @@
+{
+"id": "jn-7-eng-b-licheng-mid-2026",
+"clips": [
+{
+"kind": "s",
+"key": "ee34b7a3",
+"text": "Jack: I know the zoo is not far. How shall we get there? Mary: We can ride our bikes. It's a good way to do exercise, too.",
+"ps": "ʤˈæk : ˌI nˈO ðə zˈu ɪz nˌɑt fˈɑɹ . hˌW ʃəl wi ɡɛt ðˈɛɹ ? mˈɛɹi : wˌi kæn ɹˈId ˌWəɹ bˈIks . ˌɪts ɐ ɡˈʊd wˈA tə dˈu ˈɛksəɹsˌIz , tˈu .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Jack, I know the zoo is not far. How shall we get there? Mary, we can ride our bikes. It's a good way to do exercise, too."
+],
+"said": "dʒ æ k aɪ n oʊ ð ə z uː ɪ z n ɑː t f ɑːɹ h aʊ ʃ əl l w iː ɡ ɛ ð ɛ m ɛ ɹ i w iː k ə n ɹ aɪ d ɑːɹ b aɪ k s ɪ t s ɐ ɡ ʊ d w eɪ t ə d uː ɛ k s ɚ s aɪ z t uː",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 7.67,
+"peak": -2.6,
+"level": -22.0,
+"head": -64.3,
+"tail": -88.1,
+"floor": -86.1,
+"pause": 0.4,
+"click": 18.1,
+"blip": 0
+}
+],
+"alt": {}
+}
