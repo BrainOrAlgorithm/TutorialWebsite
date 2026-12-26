@@ -1,0 +1,32 @@
+{
+"id": "jn-9-eng-b-tianqiao-mock2-2024",
+"clips": [
+{
+"kind": "s",
+"key": "d1974c6e",
+"text": "We can also connect circles with beautiful eyes and babies' round faces.",
+"ps": "wˌi kæn ˈɔlsO kənˈɛkt sˈɜɹkᵊlz wɪð bjˈuTəfəl ˈIz ænd bˈAbiz ɹˈWnd fˈAsᵻz .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"We can also connect circles with beautiful eyes and baby's round faces."
+],
+"said": "w iː k æ n ɔː l s oʊ k ə n ɛ k t s ɜː k əl z w ɪ ð b j uː ɾ ɪ f əl aɪ z æ n d b eɪ b i z ɹ aʊ n d f eɪ s ᵻ z",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 4.49,
+"peak": -4.0,
+"level": -21.9,
+"head": -63.8,
+"tail": -86.8,
+"floor": -87.7,
+"pause": 0.21,
+"click": 19.7,
+"blip": 0
+}
+],
+"alt": {}
+}
