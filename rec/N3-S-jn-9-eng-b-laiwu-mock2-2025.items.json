@@ -1,0 +1,54 @@
+{
+ "id": "jn-9-eng-b-laiwu-mock2-2025",
+ "unknown": [
+  "Choi=ʧˈY",
+  "northwestern=nɔɹθwˈɛstəɹn"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Name of Witness (目击证人): Miss Susan Wong",
+   "key": "d98b33b5",
+   "text": "Name of Witness: Miss Susan Wong.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/d98b33b5.opus",
+   "ps": "nˈAm ʌv wˈɪtnəs : mˈɪs sˈuzən wˈɔŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Crime Witnessed: Robbery (抢劫) at the bank on Holy Cross Road, Choi Hung",
+   "key": "173c3d9b",
+   "text": "Crime Witnessed: Robbery at the bank on Holy Cross Road, Choi Hung.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/173c3d9b.opus",
+   "ps": "kɹˈIm wˈɪtnəst : ɹˈɑbəɹi æt ðə bˈæŋk ˌɔn hˈOli kɹˈɔs ɹˈOd , ʧˈY hˈʌŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Susan Wong",
+   "key": "b3b14c12",
+   "text": "Susan Wong.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/b3b14c12.opus",
+   "ps": "sˈuzən wˈɔŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It was a rainy Friday night in northwestern China's Shaanxi Province.",
+   "key": "b83f4afb",
+   "text": "It was a rainy Friday night in northwestern China's Shaanxi Province.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/b83f4afb.opus",
+   "ps": "ˌɪt wʌz ɐ ɹˈAni fɹˈIdˌA nˈIt ɪn nɔɹθwˈɛstəɹn ʧˈInəz ʃˌɑnʃˈi pɹˈɑvᵊns ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A sudden rainstorm hit Zhashui, Shaanxi, and a part of the Shuiyang Bridge on Danning Expressway collapsed (倒塌).",
+   "key": "defbd409",
+   "text": "A sudden rainstorm hit Zhashui, Shaanxi, and a part of the Shuiyang Bridge on Danning Expressway collapsed.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2025/defbd409.opus",
+   "ps": "ɐ sˈʌdᵊn ɹˈAnstˌɔɹm hˈɪt ʤˌɑʃwˈA , ʃˌɑnʃˈi , ænd ɐ pˈɑɹt ʌv ðə ʃwˌAjˈɑŋ bɹˈɪʤ ˌɔn dˌɑnnˈiŋ ɪkspɹˈɛswˌA kəlˈæpst ."
+  }
+ ]
+}
