@@ -26,7 +26,7 @@ const recorded = (w) => { const k = key(w.w), c = cls(w.pos); if (!haveW.has(k) 
 require(path.join(ROOT, 'data', 'index.js')); const ids = want.length ? want : window.QC_INDEX.papers.filter((p) => p.subject === '英语').map((p) => p.id).sort();
 const run = (id) => new Promise((ok, no) => cp.execFile('node', [path.join(H, 'extract.js'), id], { maxBuffer: 1 << 28 }, (e, out) => e ? no(e) : ok(JSON.parse(out))));
 // 上一批录完了没有：units/order.txt 里的每一份在 claude/audio-out 的 done/ 里都有
-const state = () => { git(['fetch', '-q', 'origin', 'main', 'claude/audio-run', 'claude/audio-out']); const has = new Set(git(['ls-tree', '-r', '--name-only', 'origin/claude/audio-run']).split('\n')), show = (x) => has.has(x) ? git(['show', 'origin/claude/audio-run:' + x]) : '';
+const state = () => { git(['fetch', '-q', 'origin', ...['main', 'claude/audio-run', 'claude/audio-out'].map((b) => `+refs/heads/${b}:refs/remotes/origin/${b}`)]); const has = new Set(git(['ls-tree', '-r', '--name-only', 'origin/claude/audio-run']).split('\n')), show = (x) => has.has(x) ? git(['show', 'origin/claude/audio-run:' + x]) : '';
   const units = show('units/order.txt').split('\n').filter(Boolean).map((x) => x.split('|')[0]), done = new Set(git(['ls-tree', '--name-only', 'origin/claude/audio-out', 'done/']).split('\n').map((x) => x.slice(5)));
   return { record: show('RECORD'), units, left: units.filter((u) => !done.has(u)) }; };
 const commit = (T, msg) => { git(['add', '-A'], T); git(['commit', '-q', '-m', msg], T); git(['push', '-q', 'origin', 'HEAD:claude/audio-run'], T); };
