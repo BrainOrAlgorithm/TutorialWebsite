@@ -1,0 +1,58 @@
+{
+"id": "jn-9-eng-a-shanshief-fin-2025",
+"clips": [
+{
+"kind": "s",
+"key": "2d717156",
+"text": "To remember Yuan Longping, Father of Hybrid Rice, people in our city will show you their greatest inventions on saving food.",
+"ps": "tə ɹəmˈɛmbəɹ jwˈɛn lˌʊŋpˈiŋ , fˈɑðəɹ ʌv hˈIbɹˌɪd ɹˈIs , pˈipᵊl ɪn ˌWəɹ sˈɪTi wɪl ʃˈO ju ðɛɹ ɡɹˈATᵻst ɪnvˈɛnʃənz ˌɔn sˈAvɪŋ fˈud .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"To remember Yuan Longping, father of hybrid rice, people in our city will show you their greatest inventions on saving food."
+],
+"said": "t ə ɹ ɪ m ɛ m b ɚ j uː ɛ n l ʊ ŋ p iː ŋ f ɑː ð ɚ ɹ ʌ v h aɪ b ɹ ɪ d ɹ aɪ s p iː p əl l ɪ n ɑːɹ s ɪ ɾ i w əl l ʃ oʊ j uː ð ɛ ɡ ɹ eɪ ɾ ɪ s t ɪ n v ɛ n ʃ ə n z ɑː n s eɪ v ɪ ŋ f uː d",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 7.93,
+"peak": -4.3,
+"level": -21.9,
+"head": -70.4,
+"tail": -86.5,
+"floor": -82.0,
+"pause": 0.43,
+"click": 24.2,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "777f14f9",
+"text": "In the show, you can see a lot of new inventions from people of different ages. Guides will stay with you from the beginning to the end.",
+"ps": "ɪn ðə ʃˈO , ju kæn sˈi ɐ lˈɑt ʌv nˈu ɪnvˈɛnʃənz fɹʌm pˈipᵊl ʌv dˈɪfəɹənt ˈAʤᵻz . ɡˈIdz wɪl stˈA wɪð ju fɹʌm ðə bəɡˈɪnɪŋ tə ði ˈɛnd .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"In the show, you can see a lot of new inventions from people of different ages. Guides will stay with you from the beginning to the end."
+],
+"said": "ɪ n ð ə ʃ oʊ j uː k æ n s iː ɐ l ɑː ɾ ʌ v n uː ɪ n v ɛ n ʃ ə n z f ɹ ʌ m p iː p əl l ʌ v d ɪ f ɹ ə n t eɪ dʒ ᵻ z ɡ aɪ d z w ɪ l s t eɪ w ɪ θ j uː f ɹ ʌ m ð ə b ɪ ɡ ɪ n ɪ ŋ t ə ð ɪ ɛ n d",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 7.97,
+"peak": -5.9,
+"level": -21.9,
+"head": -65.6,
+"tail": -84.8,
+"floor": -93.0,
+"pause": 0.63,
+"click": 18.5,
+"blip": 0
+}
+],
+"alt": {}
+}
