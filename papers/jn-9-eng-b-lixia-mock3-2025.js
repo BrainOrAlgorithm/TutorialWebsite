@@ -3770,7 +3770,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "His [[58|worries]] about hard life and failing business disappeared with each shot.",
-          "zh": "他对艰辛生活和下滑生意的担忧随着每一次投篮烟消云散。",
+          "zh": "他对艰难的生活和不景气的生意的担忧随着每一次投篮烟消云散。",
           "words": [
             {
               "w": "worry",

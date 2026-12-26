@@ -864,7 +864,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "SALE! T-shirt (men's) · Made of cotton. Sizes: XS(35/37), S(38/40), M(41/43), L(44/46), XL(47/49)",
-          "zh": "特卖！男士 T 恤：棉制成。尺码：XS(35/37)、S(38/40)、M(41/43)、L(44/46)、XL(47/49)。",
+          "zh": "特卖！男士 T 恤：由棉制成。尺码：XS(35/37)、S(38/40)、M(41/43)、L(44/46)、XL(47/49)。",
           "words": [
             {
               "w": "be made of",
@@ -1305,7 +1305,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Then she would use it later to add flavor (香味) to so many other dishes.",
-          "zh": "然后，她以后会用这些油给许许多多别的菜增添香味。",
+          "zh": "之后，她会用这些油给许许多多别的菜增添香味。",
           "words": [
             {
               "w": "flavor",
@@ -1969,7 +1969,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "If you go to the movies on alternate Saturdays, you go on one Saturday, but not the other Saturday.",
-          "zh": "如果你在每隔一个周六去看电影，意思是这周六去，而下个周六不去。",
+          "zh": "如果你每隔一个周六去看一次电影，意思是这周六去，而下个周六不去。",
           "words": [
             {
               "w": "on alternate Saturdays",
@@ -2915,7 +2915,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "D",
           "text": "What's more, we are also expressing ourselves.",
-          "zh": "更重要的是，我们也在表达自我。"
+          "zh": "而且，我们也在表达自我。"
         },
         {
           "key": "E",
@@ -3064,7 +3064,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[42|What's more, we are also expressing ourselves.]]",
-          "zh": "更重要的是，我们也在表达自我。",
+          "zh": "而且，我们也在表达自我。",
           "words": [
             {
               "w": "express oneself",

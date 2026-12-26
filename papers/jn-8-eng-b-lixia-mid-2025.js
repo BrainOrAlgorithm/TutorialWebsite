@@ -84,7 +84,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "选出你所听到的句子。",
           "optionsZh": {
-            "A": "在上面贴一块绷带。",
+            "A": "在上面缠上绷带。",
             "B": "休息几天。",
             "C": "喝点热茶。"
           }
@@ -163,7 +163,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "选出你所听到的句子。",
           "optionsZh": {
             "A": "他修好了那辆小汽车。",
-            "B": "她张贴了标语。",
+            "B": "她张贴了告示。",
             "C": "他们去看电影了。"
           }
         },
@@ -1109,7 +1109,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "WHO: For any community (社区) member (must be over 18 years old), volunteer, teacher or parent who communicates with young people.",
-          "zh": "面向对象：任何与青少年交流的社区成员（必须年满18周岁）、志愿者、教师或家长。",
+          "zh": "面向对象：任何与青少年交流的社区成员（必须在18岁以上）、志愿者、教师或家长。",
           "words": [
             {
               "w": "community",
@@ -1374,7 +1374,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "是什么让门卫知道蒂娜失踪了？",
           "optionsZh": {
-            "A": "他听到了蒂娜在冷藏库里的哭喊。",
+            "A": "他听到了蒂娜在冷藏库里的呼救声。",
             "B": "他早上没有见到蒂娜。",
             "C": "他没有听到蒂娜平时的“再见”。",
             "D": "他每天必须检查冷藏库。"
@@ -1590,19 +1590,19 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "You are one of the few people who say hi to me in the morning and say goodbye to me at night.",
-          "zh": "你是极少数早上向我问好、晚上向我道别的人之一。",
+          "zh": "你是少数几个早上向我问好、晚上向我道别的人之一。",
           "words": []
         },
         {
           "para": 3,
           "en": "Many people never noticed me.",
-          "zh": "许多人从未注意过我。”",
+          "zh": "许多人从未注意过我。",
           "words": []
         },
         {
           "para": 3,
           "en": "But today when you reported for work, you greeted me as usual with a 'Hi'.",
-          "zh": "“今天你来报到上班时，照常对我说了声‘嗨’。",
+          "zh": "不过今天你来报到上班时，照常对我说了声‘嗨’。",
           "words": [
             {
               "w": "greet",
@@ -1625,13 +1625,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "That's when I knew something was wrong and decided to check around.",
-          "zh": "那时我就知道出事了，决定四处查看。”",
+          "zh": "那时我就知道出事了，决定四处查看。",
           "words": []
         },
         {
           "para": 3,
           "en": "I always look forward to your 'Hi' and 'Goodbye' because they tell me that I'm an important person.\"",
-          "zh": "“我一直期待着你的‘嗨’和‘再见’，因为它们告诉我，我是一个重要的人。”",
+          "zh": "我一直期待着你的‘嗨’和‘再见’，因为它们告诉我，我是一个重要的人。”",
           "words": [
             {
               "w": "look forward to",
@@ -2060,7 +2060,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "The team hopes to build on their findings by studying more other unhappy feelings in children, and provide good advice for families to work through the difficulties with children's eating habits in better ways.",
-          "zh": "该团队希望在现有发现的基础上进一步研究儿童的其他负面情绪，并为家庭提供良好建议，以更好的方式应对儿童饮食习惯的难题。",
+          "zh": "该团队希望在现有发现的基础上进一步研究儿童更多其他的不开心情绪，并为家庭提供良好建议，以更好的方式应对儿童饮食习惯的难题。",
           "words": [
             {
               "w": "build on",
@@ -2942,7 +2942,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Others say TV chefs make them improve their cooking skills.",
-          "zh": "另一些人则表示电视大厨帮助他们提升了厨艺。",
+          "zh": "另一些人则表示电视大厨让他们提升了厨艺。",
           "words": []
         },
         {

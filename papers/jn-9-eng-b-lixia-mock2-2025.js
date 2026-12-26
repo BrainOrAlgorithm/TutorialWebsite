@@ -1583,7 +1583,7 @@ window.JINAN_PAPERS.push({
             "A": "因为他的学生太多了。",
             "B": "因为这个年轻人变化很大。",
             "C": "因为他并不关心这个年轻人。",
-            "D": "因为他搜查口袋时也闭着眼睛。"
+            "D": "因为他搜查口袋时闭着眼睛。"
           }
         },
         {
@@ -4919,7 +4919,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "So he expected that his university gift would be even [[66|bigger]].",
-          "zh": "因此他期待大学毕业礼物会更大。",
+          "zh": "因此他期待自己的大学毕业礼物甚至会更大。",
           "words": [
             {
               "w": "expect",
@@ -5217,7 +5217,7 @@ window.JINAN_PAPERS.push({
               "even + 比较级 更加……"
             ]
           },
-          "stemZh": "因此他期待大学毕业礼物会更大。"
+          "stemZh": "因此他期待自己的大学毕业礼物甚至会______ (big)。"
         },
         {
           "id": "67",
@@ -5239,7 +5239,7 @@ window.JINAN_PAPERS.push({
               "be called into 被叫进……"
             ]
           },
-          "stemZh": "那天晚上，年轻人被父亲叫进了客厅。"
+          "stemZh": "那天晚上，年轻人由父亲______ (call) 进了客厅。"
         },
         {
           "id": "68",
@@ -5261,7 +5261,7 @@ window.JINAN_PAPERS.push({
               "a few days 几天"
             ]
           },
-          "stemZh": "“儿子，你还记得你小时候，我常常从你最喜欢的那本书里给你读故事吗？”父亲说，“嗯，我找了几天，但终于找到了那本书。”"
+          "stemZh": "“儿子，你还记得你小时候，我常常从你最喜欢的那本书里给你读故事吗？”父亲说，“嗯，我找了几______ (day)，但终于找到了那本书。”"
         },
         {
           "id": "69",
@@ -5284,7 +5284,7 @@ window.JINAN_PAPERS.push({
               "fix up 修补"
             ]
           },
-          "stemZh": "我已经请人把它清理干净、修补好，并换上了新封面。"
+          "stemZh": "我______ (get) 人把它清理干净、修补好，并换上了新封面。"
         },
         {
           "id": "70",
@@ -5307,7 +5307,7 @@ window.JINAN_PAPERS.push({
               "hug v. 拥抱"
             ]
           },
-          "stemZh": "当父亲拥抱儿子时，他的眼里噙着泪花。"
+          "stemZh": "父亲______ (hug) 儿子时，眼里噙着泪花。"
         },
         {
           "id": "71",
@@ -5330,7 +5330,7 @@ window.JINAN_PAPERS.push({
               "feel guilty 感到内疚"
             ]
           },
-          "stemZh": "深爱着父亲的年轻人突然感到一阵愧疚。"
+          "stemZh": "深爱着父亲的年轻人______ (sudden) 感到一阵愧疚。"
         },
         {
           "id": "72",
@@ -5352,7 +5352,7 @@ window.JINAN_PAPERS.push({
               "graduation gift 毕业礼物"
             ]
           },
-          "stemZh": "他看得出，自己盼着得到一份昂贵的毕业礼物，只不过是贪婪罢了。"
+          "stemZh": "他看得出，自己盼着得到______昂贵的毕业礼物，只不过是贪婪罢了。"
         },
         {
           "id": "73",
@@ -5374,7 +5374,7 @@ window.JINAN_PAPERS.push({
               "one day （将来）有一天"
             ]
           },
-          "stemZh": "也许有一天我会把它送给我的儿子或女儿。"
+          "stemZh": "也许有一天我把它______ (give) 我的儿子或女儿。"
         },
         {
           "id": "74",
@@ -5397,7 +5397,7 @@ window.JINAN_PAPERS.push({
               "the last one 最后一个"
             ]
           },
-          "stemZh": "母亲微笑着说：“你知道吗，我最喜欢的故事是这本书里的最后一个。”"
+          "stemZh": "母亲微笑着说：“你知道吗，我最喜欢的是这本书______最后一个故事。”"
         },
         {
           "id": "75",
@@ -5420,7 +5420,7 @@ window.JINAN_PAPERS.push({
               "value v. 珍惜；重视"
             ]
           },
-          "stemZh": "那天学到的那一课让他更加珍惜它。"
+          "stemZh": "那天学到的这一课让他更加______ (value) 这份礼物。"
         }
       ]
     },

@@ -895,7 +895,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Recently Jerry and his adventurer friends have discovered a special plant life of Mountain Qomolangma.",
-          "zh": "最近，杰里和他的探险家朋友们在珠穆朗玛峰发现了一种特殊的植物生命。",
+          "zh": "最近，杰里和他的探险家朋友们在珠穆朗玛峰发现了一种特殊的植物。",
           "words": [
             {
               "w": "discover",
@@ -1437,7 +1437,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "But this album told people secrets about whales that had long been hidden under the sea.",
-          "zh": "但这张唱片告诉了人们长久以来一直藏在海底的鲸鱼的秘密。",
+          "zh": "但这张唱片告诉了人们一些关于鲸鱼的、长久以来一直藏在海底的秘密。",
           "words": [
             {
               "w": "hide",
@@ -2401,7 +2401,7 @@ window.JINAN_PAPERS.push({
             "A": "祝你玩得开心！",
             "B": "当然！",
             "C": "让我们放手一搏吧！",
-            "D": "回头那里见！"
+            "D": "到时候那里见！"
           },
           "answer": "A",
           "score": 1,
@@ -3766,7 +3766,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "75",
           "stem": "He used to stay up late, but now he lives a much ______ (health) life, practicing good habits such as drinking tea and thinking in silence.",
-          "stemZh": "他过去常常熬夜，但现在他过着______ (health) 得多的生活，践行喝茶和静思等好习惯。",
+          "stemZh": "他过去常常熬夜，但现在过着______ (health) 得多的生活，践行着喝茶、静思等良好习惯。",
           "answer": "healthier",
           "accept": [
             "healthier"

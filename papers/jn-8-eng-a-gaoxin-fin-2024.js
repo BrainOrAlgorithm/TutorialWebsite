@@ -1668,7 +1668,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "[[32|They]] were used to hold chocolate or chocolate powder.",
-          "zh": "它们用来盛放巧克力或巧克力粉。",
+          "zh": "它们过去用来盛放巧克力或巧克力粉。",
           "words": [
             {
               "w": "be used to do",
@@ -2064,7 +2064,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "Mark: Thanks. By the way, I will visit the City Wall this Sunday. Would you like to go with me?",
-          "zh": "马克：谢谢。顺便问一下，我这周日要去参观城墙。你愿意和我一起去吗？",
+          "zh": "马克：谢谢。顺便说一下，我这周日要去参观城墙。你愿意和我一起去吗？",
           "words": [
             {
               "w": "by the way",
@@ -2076,7 +2076,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "Kevin: Sure, I'd love to. [[40|When and where shall we meet?]]",
-          "zh": "凯文：当然，我很乐意。我们什么时候在哪里见面呢？",
+          "zh": "凯文：当然，我很乐意。我们什么时候、在哪里见面？",
           "words": []
         },
         {
@@ -2721,7 +2721,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "And I had a good idea—I planned to put on a show with my cat, Mimi!",
-          "zh": "而且我有一个好主意——我计划和我的猫咪咪米一起表演节目！",
+          "zh": "而且我有一个好主意——我计划和我的猫“咪米”一起表演节目！",
           "words": [
             {
               "w": "put on a show",
@@ -3809,7 +3809,7 @@ window.JINAN_PAPERS.push({
               "differently adv. 不同地；有差异地"
             ]
           },
-          "stemZh": "他们中有些人甚至认为给孩子起与众不同的名字很重要。"
+          "stemZh": "其中一些父母甚至认为给孩子取______ (different) 名字很重要。"
         },
         {
           "id": "62",
@@ -3832,7 +3832,7 @@ window.JINAN_PAPERS.push({
               "pick v. 挑选"
             ]
           },
-          "stemZh": "因此他们可能会花很长时间为孩子挑选特别的名字。"
+          "stemZh": "因此可能会花很长时间为他们______ (pick) 特别的名字。"
         },
         {
           "id": "63",
@@ -3854,7 +3854,7 @@ window.JINAN_PAPERS.push({
               "second num. 第二"
             ]
           },
-          "stemZh": "母亲埃拉·卡琳和父亲安迪·察亚·萨普特拉在11月迎来了他们的第二个孩子。"
+          "stemZh": "母亲埃拉·卡琳和父亲安迪·察亚·萨普特拉在11月迎来了他们的______ (two) 个孩子。"
         },
         {
           "id": "64",
@@ -3876,7 +3876,7 @@ window.JINAN_PAPERS.push({
               "be different from 与……不同"
             ]
           },
-          "stemZh": "父亲安迪想给儿子起个特别的名字，因为他希望孩子与众不同。"
+          "stemZh": "父亲安迪想给儿子起个特别的名字，因为他希望儿子______别人不同。"
         },
         {
           "id": "65",
@@ -3898,7 +3898,7 @@ window.JINAN_PAPERS.push({
               "plan to do sth. 计划做某事"
             ]
           },
-          "stemZh": "起初受到科技的启发，他打算从“Windows、iPhone、Microsoft 和 iOS”中挑选一个名字。"
+          "stemZh": "起初受科技启发，他______ (plan) 在“Windows、iPhone、Microsoft 和 iOS”里选一个名字。"
         },
         {
           "id": "66",
@@ -3920,7 +3920,7 @@ window.JINAN_PAPERS.push({
               "the boy's name 这个男孩的名字"
             ]
           },
-          "stemZh": "对母亲埃拉来说，当别人问起时她会告诉大家男孩的名字叫“男宝宝”。"
+          "stemZh": "对母亲埃拉来说，别人问起时她会说______ (boy) 名字是“男宝宝”……"
         },
         {
           "id": "67",
@@ -3943,7 +3943,7 @@ window.JINAN_PAPERS.push({
               "birth n. 出生"
             ]
           },
-          "stemZh": "……在孩子出生后的头三个月里，每当别人问起她时。"
+          "stemZh": "……在孩子出生后的头三个______ (month) 里，别人问起她时。"
         },
         {
           "id": "68",
@@ -3965,7 +3965,7 @@ window.JINAN_PAPERS.push({
               "important meaning 重要含义"
             ]
           },
-          "stemZh": "父亲安迪说“Google”这个名字有着一个重要含义……"
+          "stemZh": "父亲安迪说“Google”这个名字有着______重要含义……"
         },
         {
           "id": "69",
@@ -3988,7 +3988,7 @@ window.JINAN_PAPERS.push({
               "search engine 搜索引擎"
             ]
           },
-          "stemZh": "……他希望儿子有朝一日能像搜索引擎一样“帮助”很多人并成为“有用的”人。"
+          "stemZh": "……他希望儿子有朝一日能像搜索引擎一样“帮助”许多人并成为“______ (use)”的人。"
         },
         {
           "id": "70",
@@ -4011,7 +4011,7 @@ window.JINAN_PAPERS.push({
               "family name 姓氏"
             ]
           },
-          "stemZh": "安迪还补充说，他拒绝给儿子加姓氏，因为那样会让 Google 这个名字变得不那么有意义。"
+          "stemZh": "安迪还补充说他拒绝______ (give) 儿子加姓氏，因为那样会让 Google 这个名字变得不那么有意义。"
         }
       ],
       "translation": [
@@ -4024,7 +4024,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Some of them even think it important to name their children [[61|differently]]. So they may spend a long time [[62|picking]] special names for them.",
-          "zh": "其中一些父母甚至认为给孩子起不同的名字很重要，因此可能会花很长时间为他们挑选特别的名字。",
+          "zh": "其中一些父母甚至认为给孩子取与众不同的名字很重要，因此可能会花很长时间为他们挑选特别的名字。",
           "words": [
             {
               "w": "differently",
@@ -4047,7 +4047,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Father Andi would like to give their son a special name because he wanted him to be different [[64|from]] others.",
-          "zh": "父亲安迪想给儿子起个特别的名字，因为他希望他与别人不同。",
+          "zh": "父亲安迪想给儿子起个特别的名字，因为他希望儿子与别人不同。",
           "words": [
             {
               "w": "be different from",
@@ -4165,12 +4165,12 @@ window.JINAN_PAPERS.push({
         {
           "key": "D",
           "text": "So, exercise helps you to become a happy person.",
-          "zh": "所以，运动能帮助你成为一个快乐的人。"
+          "zh": "所以，运动帮助你成为一个快乐的人。"
         },
         {
           "key": "E",
           "text": "Here are another three reasons that you might not know.",
-          "zh": "这里还有另外三个你或许了解的原因。"
+          "zh": "这里还有另外三个你可能不知道的原因。"
         },
         {
           "key": "F",
@@ -4454,7 +4454,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "That's important. [[71|Here are another three reasons that you might not know.]]",
-          "zh": "这很重要。这里还有另外三个你或许了解的原因。",
+          "zh": "这很重要。这里还有另外三个你可能不知道的原因。",
           "words": [
             {
               "w": "reason",
@@ -4519,7 +4519,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[73|If you want to remember well, do exercise often.]]",
-          "zh": "如果你想记性好，就要经常锻炼。",
+          "zh": "如果你想记性好，就要经常做运动。",
           "words": []
         },
         {

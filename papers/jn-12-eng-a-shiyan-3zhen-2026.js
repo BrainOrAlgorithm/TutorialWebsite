@@ -627,7 +627,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "去拍视频。",
-            "B": "去玩得开心。",
+            "B": "为了玩得开心。",
             "C": "去接受祝福。"
           },
           "answer": "B",
@@ -1805,7 +1805,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "提升商品销量。",
-            "B": "扩大他的倡议计划。",
+            "B": "扩大他的计划。",
             "C": "回报他的社区。",
             "D": "发起更多活动。"
           },
@@ -1836,7 +1836,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Science has long relied on a slow, step-by-step trial-and-error process.",
-          "zh": "科学长期依赖缓慢、一步一试错的流程。",
+          "zh": "科学长期依赖缓慢的、一步一步反复试错的过程。",
           "words": [
             {
               "w": "trial-and-error",
@@ -2473,7 +2473,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "For him, this new therapy represented his most promising hope against this disease.",
-          "zh": "对他而言，这项新疗法代表着战胜这一疾病最有希望的寄托。",
+          "zh": "对他而言，这项新疗法代表着他对抗这种疾病最有可能实现的希望。",
           "words": [
             {
               "w": "therapy",
@@ -3147,7 +3147,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Another way to gain distance is to project yourself into the future.",
-          "zh": "获得距离的另一方法是把自己投射到未来。",
+          "zh": "拉开距离的另一种方法是想象自己身处未来。",
           "words": [
             {
               "w": "project",
@@ -3639,7 +3639,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Having earned his [[52|degree]], Picot now plans to pursue a career in real estate, with a particular interest in helping people with disabilities find accessible [[53|homes]] suited to their needs.",
-          "zh": "取得学位之后，皮科特如今计划投身房地产行业，尤其希望帮助残障人士找到适合其需求的无障碍住房。",
+          "zh": "取得学位之后，皮科特如今计划投身房地产行业，尤其感兴趣的是帮助残障人士找到适合其需求的无障碍住房。",
           "words": [
             {
               "w": "pursue",
@@ -4500,7 +4500,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It was filmed years ago as part of teaching materials.",
-          "zh": "它多年前就作为教学素材被拍摄下来。",
+          "zh": "它多年前就作为教学素材的一部分被拍摄下来。",
           "words": []
         },
         {

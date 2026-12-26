@@ -168,7 +168,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Purpose of going to offline performances: To relax: 57.49%; To see favorite idols: 53.27%; Interest in the content: 41.12%; To get an immersive (沉浸式的) experience: 25.98%; To improve artistic taste: 19.68%.",
-          "zh": "观看线下演出的目的：为了放松 57.49%；为了见到喜爱的偶像 53.27%；对演出内容感兴趣 41.12%；为了获得沉浸式体验 25.98%；为了提升艺术品位 19.68%。（注：原卷图表将 immersive 印作 immersive。）",
+          "zh": "观看线下演出的目的：为了放松 57.49%；为了见到喜爱的偶像 53.27%；对演出内容感兴趣 41.12%；为了获得沉浸式体验 25.98%；为了提升艺术品位 19.68%。",
           "words": [
             {
               "w": "purpose",
@@ -965,7 +965,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "A country music song made with the help of AI reached the top of a US music chart for the first time in November.",
-          "zh": "今年 11 月，一首借助人工智能创作的乡村音乐歌曲首次登顶美国音乐排行榜。",
+          "zh": "今年 11 月，一首借助人工智能创作的乡村音乐歌曲首次登上美国一个音乐排行榜的榜首。",
           "words": []
         },
         {
@@ -2519,7 +2519,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "你怎么能打得这么好？",
-            "B": "你为什么想加入校排球队呢？",
+            "B": "你为什么想加入呢？",
             "C": "你为什么学英语？",
             "D": "你在哪里练网球？"
           },
@@ -3135,7 +3135,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "55",
           "stem": "To ______ for his training, they sold their house and moved into a small apartment near the sports school.",
-          "stemZh": "为了______他的训练费用，他们卖掉了房子，搬进体校附近的小公寓。",
+          "stemZh": "为了______他的训练，他们卖掉了房子，搬进体校附近的小公寓。",
           "options": [
             {
               "key": "A",
@@ -3158,7 +3158,7 @@ window.JINAN_PAPERS.push({
             "A": "等待",
             "B": "计划",
             "C": "寻找",
-            "D": "支付"
+            "D": "支付……的费用"
           },
           "answer": "D",
           "score": 1,

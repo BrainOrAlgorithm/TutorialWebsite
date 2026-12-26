@@ -840,7 +840,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "A man made his living by collecting coconuts (椰子).",
-          "zh": "一名男子靠采摘收集椰子谋生。",
+          "zh": "一名男子靠收集椰子谋生。",
           "words": [
             {
               "w": "make one's living",
@@ -1603,7 +1603,7 @@ window.JINAN_PAPERS.push({
             "A": "中国探索之旅。",
             "B": "经典奇观之旅。",
             "C": "熊猫时光之旅。",
-            "D": "舌尖上的中国。"
+            "D": "舌尖上的中国之旅。"
           }
         },
         {
@@ -2603,10 +2603,10 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "研究团队在第四段发现了什么？",
           "optionsZh": {
-            "A": "孩子们迟早会接受芥属蔬菜。",
+            "A": "孩子们迟早会接受芥属植物。",
             "B": "粉状食物对孩子更健康。",
             "C": "父母和孩子口腔中产生的气味相似。",
-            "D": "成年人尝不出芥属蔬菜难吃的味道。"
+            "D": "成年人尝不出芥属植物难吃的味道。"
           }
         },
         {
@@ -2645,7 +2645,7 @@ window.JINAN_PAPERS.push({
               "by observation 通过观察"
             ]
           },
-          "stemZh": "根据专家的观点，母亲如何能帮助孩子喜欢上芥属蔬菜？",
+          "stemZh": "根据专家的观点，母亲如何能帮助孩子喜欢上芥属植物？",
           "optionsZh": {
             "A": "通过自己保持良好的饮食习惯。",
             "B": "通过藏起所有不健康的食物。",
@@ -4810,7 +4810,7 @@ window.JINAN_PAPERS.push({
               "Back in + 年份 早在某年"
             ]
           },
-          "stemZh": "早在 2001 年，本和我(66)______ (travel) 到北极。"
+          "stemZh": "早在 2001 年，本和我前往北极(66)______ (travel)。"
         },
         {
           "id": "67",

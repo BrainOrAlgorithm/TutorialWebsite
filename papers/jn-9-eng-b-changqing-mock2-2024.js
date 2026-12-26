@@ -1075,7 +1075,7 @@ window.JINAN_PAPERS.push({
               "tutor n. 辅导老师"
             ]
           },
-          "stemZh": "杰森的姐姐想教英语。她可能会给______打电话。",
+          "stemZh": "杰森的姐姐想教英语。她大概可以给______打电话。",
           "optionsZh": {
             "A": "李先生",
             "B": "程小姐",
@@ -4957,7 +4957,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "\"I love traditional Chinese culture and I believe that this art work is worth [[75|spreading]].\"",
-          "zh": "“我热爱中国传统文化，我相信这件艺术作品值得传播。”",
+          "zh": "“我热爱中国传统文化，我相信这种艺术作品值得传播。”",
           "words": [
             {
               "w": "traditional",
@@ -5198,7 +5198,7 @@ window.JINAN_PAPERS.push({
               "spread v. 传播"
             ]
           },
-          "stemZh": "我热爱中国传统文化，我相信这件艺术作品值得______ (spread)。"
+          "stemZh": "我热爱中国传统文化，我相信这种艺术作品值得______ (spread)。"
         }
       ]
     },
@@ -5632,7 +5632,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Second, my parents care so much about my grades that they don't allow me to play basketball or hang out with my friends on weekends.",
-          "zh": "其次，父母非常在意我的成绩，以至于周末不允许我打篮球或和朋友外出放松。",
+          "zh": "其次，父母非常在意我的成绩，以至于周末不允许我打篮球或和朋友出去玩。",
           "words": [
             {
               "w": "allow sb. to do",
@@ -5666,7 +5666,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "I truly want to improve my study while keeping a good relationship with my parents. Could you please give me some practical advice?",
-          "zh": "我真心想提高我的学习，同时与父母保持良好的关系。您能给我一些实用的建议吗？",
+          "zh": "我真心想改进我的学习，同时与父母保持良好的关系。您能给我一些实用的建议吗？",
           "words": [
             {
               "w": "relationship",
@@ -5884,13 +5884,13 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "Second, my parents care so much about my grades that they don't allow me to play basketball or hang out with my friends on weekends.",
-            "zh": "其次，父母非常在意我的成绩，以至于周末不允许我打篮球或和朋友外出放松。",
+            "zh": "其次，父母非常在意我的成绩，以至于周末不允许我打篮球或和朋友出去玩。",
             "pattern": "主语 + 动词 + so much about ... that + 结果从句.",
             "note": "经典 so...that... 结果状语从句，精准呈现父母期待与孩子受限的因果联系。"
           },
           {
             "en": "I truly want to improve my study while keeping a good relationship with my parents. Could you please give me some practical advice?",
-            "zh": "我真心想提高我的学习，同时与父母保持良好的关系。您能给我一些实用的建议吗？",
+            "zh": "我真心想改进我的学习，同时与父母保持良好的关系。您能给我一些实用的建议吗？",
             "pattern": "I truly want to do A while doing B. Could you please give me some practical advice?",
             "note": "求助信高分收尾组合，既体现积极态度又礼貌得体。"
           }

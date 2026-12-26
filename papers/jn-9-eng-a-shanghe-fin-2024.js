@@ -274,7 +274,7 @@ window.JINAN_PAPERS.push({
               "a bowl of noodles 一碗面条"
             ]
           },
-          "stemZh": "迈克的妹妹午饭吃了什么？",
+          "stemZh": "迈克的姐姐/妹妹午饭吃了什么？",
           "optionsZh": {
             "A": "饺子。",
             "B": "一碗面条。",
@@ -1516,7 +1516,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "\"Fifty years ago, I liked throwing stones because I had no other boys to play [[21|with]] and I became very skillful.",
-          "zh": "“五十年前，我喜欢扔石头，因为没有其他男孩和我一起玩，所以我练得非常熟练。",
+          "zh": "“五十年前，我喜欢扔石头，因为没有其他男孩和我一起玩，而且我变得非常熟练。",
           "words": [
             {
               "w": "skillful",
@@ -1612,7 +1612,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I said nothing to the old couple, but one of their grandchildren told them about it.",
-          "zh": "我没有对老夫妇提起这件事，但他们的一个孙子告诉了他们。",
+          "zh": "我没有对老夫妇提起这件事，但他们孙子孙女中的一个把这件事告诉了他们。",
           "words": []
         },
         {
@@ -1624,7 +1624,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I could [[32|never]] look at them in the eye and tell them how [[33|sorry]] I was.",
-          "zh": "我再也无法直视他们的眼睛，告诉他们我有多么愧疚。",
+          "zh": "我始终无法直视他们的眼睛，告诉他们我有多么愧疚。",
           "words": [
             {
               "w": "look sb. in the eye",
@@ -1660,7 +1660,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "But if my story [[35|stop]] you, I will be happy.\"",
-          "zh": "但如果我的故事能阻止你们，我就会感到欣慰。”",
+          "zh": "但如果我的故事能阻止你们，我就会很高兴。”",
           "words": []
         },
         {
@@ -2321,7 +2321,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"Look that way, there is a lot of grass, why don't you walk there?",
-          "zh": "“朝那边看，有一大片草地，你何不走进去看看呢？",
+          "zh": "“朝那边看，有一大片草地，你何不走到那儿去呢？",
           "words": []
         },
         {
@@ -2435,7 +2435,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "By doing that, you'll waste your lifetime, because \"Time never goes back.\"",
-          "zh": "那样做只会虚度一生，因为“时光一去不复返”。",
+          "zh": "那样做，你会虚度一生，因为“时光一去不复返”。",
           "words": []
         }
       ]
@@ -2746,7 +2746,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "They are often collected, both for nostalgia (怀旧) and for their beautiful colors.",
-          "zh": "人们常常收藏弹珠，既出于怀旧情结，也因为它们绚丽的色彩。",
+          "zh": "人们常常收藏弹珠，既出于怀旧情结，也因为它们美丽的颜色。",
           "words": [
             {
               "w": "nostalgia",
@@ -2758,7 +2758,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Players often use their fingers to \"shoot\" one marble to hit the competitor's marble and can get it if it is hit.",
-          "zh": "玩的时候，玩家通常用手指“弹射”一颗弹珠去撞击对手的弹珠，若击中便可赢得对方的弹珠。",
+          "zh": "玩的时候，玩家常常用手指“弹射”一颗弹珠去撞击对手的弹珠，若击中便可赢得对方的弹珠。",
           "words": [
             {
               "w": "competitor",
@@ -2800,7 +2800,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Beanbags · Throwing beanbags is a popular traditional Chinese game for kids in the 1980s.",
-          "zh": "丢沙包 · 丢沙包是二十世纪八十年代深受中国孩子喜爱的传统游戏。",
+          "zh": "丢沙包 · 丢沙包是二十世纪八十年代很受孩子们喜爱的中国传统游戏。",
           "words": [
             {
               "w": "traditional",
@@ -3546,7 +3546,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It even wrote short poems to explain how the coding worked. in daily life, it helped a father come up with ideas of a birthday party for his son that includes the kid's two favorites, rabbits and basketball.",
-          "zh": "它甚至写了短诗来解释这些代码是如何运行的。在日常生活中，它帮一位父亲想出了给儿子办生日派对的主意，派对里包含了孩子最喜欢的两样东西：兔子和篮球。",
+          "zh": "它甚至写了短诗来解释那些编程是如何运作的。在日常生活中，它帮一位父亲想出了给儿子办生日派对的主意，派对里包含了孩子最喜欢的两样东西：兔子和篮球。",
           "words": [
             {
               "w": "come up with",
@@ -3600,7 +3600,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It will say that stealing a car is a serious crime (犯罪) and can have bad results.",
-          "zh": "它会说偷车是严重的犯罪行为，会带来不良后果。",
+          "zh": "它会说偷车是严重的犯罪行为，可能带来不良后果。",
           "words": [
             {
               "w": "crime",
@@ -3624,7 +3624,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Often, the texts are used without being allowed by the writers of those texts. Some argue that technology doesn't respect people's work.",
-          "zh": "这些文本常常是在没有得到原作者允许的情况下被使用的。有人认为这项技术不尊重人们的劳动成果。",
+          "zh": "这些文本常常是在没有得到原作者允许的情况下被使用的。有人认为，技术不尊重人们的劳动成果。",
           "words": []
         },
         {
@@ -4455,7 +4455,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "\"The speed of Chinese trains is fast. From Wuhan to Guangzhou, the train runs 1,000 kilometers for four hours and the ticket fare is only 460 yuan.\"",
-          "zh": "“中国火车的速度很快。从武汉到广州，列车行驶一千公里只需四个小时，而票价仅需四百六十元。”",
+          "zh": "“中国火车的速度很快。从武汉到广州，列车用四个小时行驶一千公里，而票价仅需四百六十元。”",
           "words": [
             {
               "w": "ticket fare",

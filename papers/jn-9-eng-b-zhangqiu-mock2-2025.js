@@ -450,7 +450,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "2. Provide some Chinese-English guide services.",
-          "zh": "2. 提供部分中英文导览服务。",
+          "zh": "2. 提供一些中英文导览服务。",
           "words": [
             {
               "w": "provide",
@@ -2801,7 +2801,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Therefore, it could be said that the cats got comfort and safety from being able to stay in the boxes.",
-          "zh": "因此，可以说猫咪通过能待在纸箱里获得了安慰和安全感。",
+          "zh": "因此，可以说猫咪因为能待在纸箱里而获得了安慰和安全感。",
           "words": [
             {
               "w": "therefore",
@@ -4053,7 +4053,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "After these machines collected and sent the [[62|information]] about the positions to other machines, they would create special effects according to that.",
-          "zh": "当这些机器收集并把有关位置的信息发送给其他机器后，它们就会据此制作出特效。",
+          "zh": "当这些机器收集有关位置的信息并把它发送给其他机器后，它们就会据此制作出特效。",
           "words": [
             {
               "w": "collect",

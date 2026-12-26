@@ -1653,7 +1653,7 @@ window.JINAN_PAPERS.push({
               "guest n. 客人"
             ]
           },
-          "stemZh": "许多外国人认为中国主人是世界上______的主人。",
+          "stemZh": "许多外国人认为中国主人是世界上______主人。",
           "optionsZh": {
             "A": "最好的",
             "B": "最糟糕的",
@@ -2075,7 +2075,7 @@ window.JINAN_PAPERS.push({
               "change shape 变形"
             ]
           },
-          "stemZh": "人们为什么用三角形来建造厚重的建筑？",
+          "stemZh": "人们为什么用三角形来建造沉重的建筑？",
           "optionsZh": {
             "A": "因为它看起来很美观。",
             "B": "因为它有三条直边。",
@@ -2119,7 +2119,7 @@ window.JINAN_PAPERS.push({
               "earthquake n. 地震"
             ]
           },
-          "stemZh": "根据文章内容，人们什么时候可以使用三角形？核对并选出正确答案。\na. 做三明治时  b. 建桥梁时  c. 建高大厚重建筑时  d. 发生地震时",
+          "stemZh": "根据文章内容，人们什么时候可以使用三角形？核对并选出正确答案。\na. 做三明治时  b. 建桥梁时  c. 建造又重又高的建筑时  d. 发生地震时",
           "optionsZh": {
             "A": "a b c",
             "B": "a b d",
@@ -2165,7 +2165,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "为什么科学家认为地震时寻找“生命三角”不是个好主意？",
           "optionsZh": {
-            "A": "因为“生命三角”只在大地震中才有效。",
+            "A": "因为“生命三角”这个想法只在大地震中才有效。",
             "B": "因为三角形只能用来建造桥梁或重物。",
             "C": "因为很难找到高大沉重的物体来形成“生命三角”空间。",
             "D": "因为地震时物体会移动，很难找到形成“生命三角”的地方。"
@@ -2844,7 +2844,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "People might start to feel nervous and unsafe about what people say to them. They may feel isolated (被孤立的) from the people they love and trust.",
-          "zh": "人们可能会因为别人对他们说的话而开始感到紧张、没有安全感。他们可能会觉得自己被所爱和信任的人孤立了。",
+          "zh": "人们可能会因为别人对他们说的话而开始感到紧张、没有安全感。他们可能会觉得自己很孤立，和自己所爱、所信任的人隔开了。",
           "words": [
             {
               "w": "isolated",

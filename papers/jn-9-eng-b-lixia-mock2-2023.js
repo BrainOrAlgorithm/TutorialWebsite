@@ -969,7 +969,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "At that very moment, a butterfly [[28|appeared]], flying around Beth's face and then it flew away.",
-          "zh": "就在那一刻，一只蝴蝶出现了，绕着贝丝的脸飞了一圈后飞走了。",
+          "zh": "就在那一刻，一只蝴蝶出现了，绕着贝丝的脸飞，然后飞走了。",
           "words": [
             {
               "w": "at that very moment",
@@ -2900,7 +2900,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Later, more and more people began to celebrate Pi Day each year, and in 2009 the US lawmakers announced Pi Day an official holiday.",
-          "zh": "后来每年庆祝圆周率日的人越来越多，2009 年美国立法机构宣布圆周率日为官方节日。",
+          "zh": "后来每年庆祝圆周率日的人越来越多，2009 年美国的立法者宣布圆周率日为官方节日。",
           "words": [
             {
               "w": "lawmaker",
@@ -2958,7 +2958,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Since 2015, to encourage more girls to work on science, technology, engineering and mathematics, some women scientists have been wearing purple on Pi Day. They also ask women of all ages and backgrounds to join them by wearing the same color on March 13-14.",
-          "zh": "自 2015 年起，为了鼓励更多女孩投身科学、技术、工程和数学领域，一些女科学家会在圆周率日穿紫色衣服，并号召各年龄与背景的女性在 3 月 13—14 日穿同色服装参与。",
+          "zh": "自 2015 年起，为了鼓励更多女孩投身科学、技术、工程和数学领域，一些女科学家一直在圆周率日穿紫色衣服。她们还请各个年龄、各种背景的女性在 3 月 13—14 日穿同样颜色的衣服，加入她们。",
           "words": [
             {
               "w": "encourage sb. to do",
@@ -3806,7 +3806,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "\"When the fruit and vegetables are ready, we can pick and use [[68|them]] right away.",
-          "zh": "“水果和蔬菜一成熟，我们就能马上采摘下来使用。",
+          "zh": "“水果和蔬菜一成熟，我们就能马上采摘并使用它们。",
           "words": [
             {
               "w": "right away",
@@ -3861,7 +3861,7 @@ window.JINAN_PAPERS.push({
               "work on a farm 在农场工作"
             ]
           },
-          "stemZh": "去年，萨姆·奇在多伦多市中心一座非常与众不同的农场工作。"
+          "stemZh": "去年，萨姆·奇在多伦多市中心一座截然不同的农场______ (work)。"
         },
         {
           "id": "62",
@@ -3884,7 +3884,7 @@ window.JINAN_PAPERS.push({
               "above the ground 离地面"
             ]
           },
-          "stemZh": "但很少有人知道这座农场建在离地面 50 米高的楼顶上。"
+          "stemZh": "但很少有人知道这座农场建在离地面 50 ______ (meter) 高的楼顶上。"
         },
         {
           "id": "63",
@@ -3906,7 +3906,7 @@ window.JINAN_PAPERS.push({
               "wasted space 浪费的空间"
             ]
           },
-          "stemZh": "大楼顶部常常只是闲置浪费的空间，但萨姆却能利用这片空间来种植食物。"
+          "stemZh": "楼顶常常只是闲置浪费的空间，______萨姆能利用这片空间种植食物。"
         },
         {
           "id": "64",
@@ -3928,7 +3928,7 @@ window.JINAN_PAPERS.push({
               "how it works 它如何运作"
             ]
           },
-          "stemZh": "他告诉我们这座屋顶农场是如何运作的。"
+          "stemZh": "他告诉我们这座屋顶农场是______运作的。"
         },
         {
           "id": "65",
@@ -3951,7 +3951,7 @@ window.JINAN_PAPERS.push({
               "save rain 收集雨水"
             ]
           },
-          "stemZh": "我们收集雨水，以便在天气干燥时给植物浇水。"
+          "stemZh": "我们收集雨水，以便在天气干燥时给植物______ (water)。"
         },
         {
           "id": "66",
@@ -3973,7 +3973,7 @@ window.JINAN_PAPERS.push({
               "produce v. 生产；出产"
             ]
           },
-          "stemZh": "餐厅大约一半的蔬菜都出产在那里。"
+          "stemZh": "餐厅约一半的蔬菜都在这里______ (produce)。"
         },
         {
           "id": "67",
@@ -3995,7 +3995,7 @@ window.JINAN_PAPERS.push({
               "really fresh 非常新鲜"
             ]
           },
-          "stemZh": "来自屋顶农场的食物也非常新鲜。"
+          "stemZh": "来自屋顶农场的食物也______ (real) 新鲜。"
         },
         {
           "id": "68",
@@ -4017,7 +4017,7 @@ window.JINAN_PAPERS.push({
               "right away 立刻；马上"
             ]
           },
-          "stemZh": "“当水果和蔬菜成熟时，我们可以立刻采摘并使用它们。”"
+          "stemZh": "“水果和蔬菜一成熟，我们就能马上采摘并使用______ (they)。"
         },
         {
           "id": "69",
@@ -4039,7 +4039,7 @@ window.JINAN_PAPERS.push({
               "taste much better 尝起来美味得多"
             ]
           },
-          "stemZh": "“它们尝起来比普通农场种出来的美味得多。”萨姆说。"
+          "stemZh": "它们尝起来比普通农场的______ (good) 得多，”萨姆说。"
         },
         {
           "id": "70",
@@ -4061,7 +4061,7 @@ window.JINAN_PAPERS.push({
               "there will be 将会有……"
             ]
           },
-          "stemZh": "“我希望不久之后城市里会出现更多屋顶农场。”"
+          "stemZh": "“我希望这座城市里很快______ (be) 更多的屋顶农场。"
         }
       ],
       "passageTitle": "A Rooftop Farm in Toronto",
@@ -4696,7 +4696,7 @@ window.JINAN_PAPERS.push({
               "cup n. 杯子"
             ]
           },
-          "stemZh": "A：______？\nB：它是王老师的。",
+          "stemZh": "A：______？\nB：它是王先生的。",
           "sit": {
             "en": "Whose cup is this?",
             "zh": "这是谁的杯子？",

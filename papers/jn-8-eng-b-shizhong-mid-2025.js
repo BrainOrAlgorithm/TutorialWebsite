@@ -1048,7 +1048,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "We were all so proud of Mama's Bank Account (账户).",
-          "zh": "我们都为妈妈的银行账户感到无比自豪。",
+          "zh": "我们都为妈妈的银行账户感到非常自豪。",
           "words": [
             {
               "w": "be proud of",
@@ -1112,7 +1112,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "\"Might this, could this, happen to us?\" I asked my parents.",
-          "zh": "“这种事会、可能会发生在我们身上吗？”我问父母。",
+          "zh": "“这种事会不会、有没有可能发生在我们身上？”我问父母。",
           "words": []
         },
         {
@@ -1653,7 +1653,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Knowing that someone has listened to you can ease (宽慰) your mind, helping you to get a good rest.",
-          "zh": "知道有人倾听了你的心声能够宽慰你的思绪，帮助你好好休息。",
+          "zh": "知道有人倾听了你的心声能够宽慰你的内心，帮助你好好休息。",
           "words": [
             {
               "w": "ease",
@@ -1848,7 +1848,7 @@ window.JINAN_PAPERS.push({
               "keep sb. awake 让某人睡不着"
             ]
           },
-          "stemZh": "以下哪一项可能是感到失眠的原因？",
+          "stemZh": "以下哪一项可能是睡不着觉的原因？",
           "optionsZh": {
             "A": "睡前感到轻松自在。",
             "B": "对某件事感到紧张。",

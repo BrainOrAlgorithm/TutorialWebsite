@@ -4859,7 +4859,7 @@ window.JINAN_PAPERS.push({
               "advice n. 建议（不可数）"
             ]
           },
-          "stemZh": "A：我和妹妹（姐姐）吵架了。______？\nB：你应该向他（她）道歉。",
+          "stemZh": "A：我和妹妹（姐姐）吵架了。______？\nB：你应该向她道歉。",
           "sit": {
             "en": "What should I do?",
             "zh": "我该怎么办？",

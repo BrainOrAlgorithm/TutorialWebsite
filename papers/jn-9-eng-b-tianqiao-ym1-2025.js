@@ -1041,7 +1041,7 @@ window.JINAN_PAPERS.push({
             "A": "访问网站。",
             "B": "发送电子邮件。",
             "C": "打电话。",
-            "D": "给演讲者发短信。"
+            "D": "给主讲人发短信。"
           }
         },
         {
@@ -2438,7 +2438,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Data privacy appears as another large concern(担忧).",
-          "zh": "数据隐私是另一大隐忧。",
+          "zh": "数据隐私是另一大担忧。",
           "words": [
             {
               "w": "privacy",

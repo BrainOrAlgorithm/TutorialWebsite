@@ -824,7 +824,7 @@ window.JINAN_PAPERS.push({
               "experience v. 体验；经历"
             ]
           },
-          "stemZh": "丹尼尔觉得在餐馆做厨师怎么样？",
+          "stemZh": "丹尼尔觉得在餐馆做饭怎么样？",
           "optionsZh": {
             "A": "辛苦又忙碌。",
             "B": "困难但有趣。",
@@ -2054,7 +2054,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "B: Oh yes. I like that one much better. [[37|Can I try it on?]]",
-          "zh": "B：噢，对。我更喜欢那一件。我能试穿一下吗？",
+          "zh": "B：噢，对。那一件我喜欢多了。我能试穿一下吗？",
           "words": [
             {
               "w": "try on",
@@ -3250,7 +3250,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "卢瑟福在哪些国家长时间停留了？",
           "optionsZh": {
             "A": "韩国、德国",
-            "B": "加拿大、格陵兰",
+            "B": "加拿大、格陵兰岛",
             "C": "印度尼西亚、哥伦比亚",
             "D": "俄罗斯、美国"
           }
@@ -3537,7 +3537,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Really tired of living in a noisy and crowded city, I wanted to hug my \"sweet island home\".",
-          "zh": "真正厌倦了嘈杂拥挤的城市后，我渴望拥抱我那“温馨的海岛家园”。",
+          "zh": "我真的厌倦了住在嘈杂拥挤的城市里，渴望拥抱我那“温馨的海岛家园”。",
           "words": [
             {
               "w": "be tired of",
@@ -3555,7 +3555,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "I am happy to see everything is changing back home.",
-          "zh": "看到家里的一切都在改变，我很开心。",
+          "zh": "看到家乡的一切都在改变，我很开心。",
           "words": []
         },
         {

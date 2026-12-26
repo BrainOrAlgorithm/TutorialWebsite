@@ -1343,7 +1343,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "稍作休息",
             "B": "遇见一位老朋友",
-            "C": "拥有过往的提醒物",
+            "C": "拥有能勾起往日回忆的事物",
             "D": "翻看一本旧相册"
           }
         },
@@ -2947,7 +2947,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Try taking 5-10 minutes of your day to meditate or listen to music. [[43|Or even just take a shower!]]",
-          "zh": "试着每天花5到10分钟默想或听音乐，或者甚至冲个澡！",
+          "zh": "试着每天花5到10分钟默想或听音乐，或者甚至只是冲个澡！",
           "words": []
         },
         {
@@ -2983,7 +2983,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Try to memorize information like phone numbers and addresses rather than putting the information in your phone. You could also learn a language or do brain training like crosswords (填字游戏).",
-          "zh": "试着记住电话号码和地址而非存进手机，也可以学习语言或玩填字游戏锻炼大脑。",
+          "zh": "试着记住电话号码和地址而非存进手机，也可以学一门语言，或者做填字游戏之类的大脑训练。",
           "words": [
             {
               "w": "rather than",
@@ -5162,7 +5162,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Luckily, our hard work paid off and our work was chosen as one of the best.",
-          "zh": "幸运的是，我们的辛勤付出得到了回报，作品成功入选优秀作品之列。",
+          "zh": "幸运的是，我们的辛勤付出得到了回报，我们的作品被选为最佳作品之一。",
           "words": [
             {
               "w": "pay off",
@@ -5412,7 +5412,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "Luckily, our hard work paid off and our work was chosen as one of the best.",
-            "zh": "幸运的是，我们的努力得到了回报，作品成功入选优秀作品之列。",
+            "zh": "幸运的是，我们的努力得到了回报，我们的作品被选为最佳作品之一。",
             "pattern": "Luckily, our hard work paid off and ... was chosen as ...",
             "note": "地道词组 pay off 与被动语态搭配，适用于各类比赛与活动获奖情境。"
           },

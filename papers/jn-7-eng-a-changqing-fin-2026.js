@@ -2269,7 +2269,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 1,
           "knowledgePoint": "情景交际 · 询问最喜欢的颜色",
-          "analysis": "下句 B 回答“Red. I love red so much. Thanks a lot!”（红色。我非常喜欢红色。太感谢了！），可见 B 为了挑选礼物询问 A 最喜欢的颜色，选 C 项“What's your favorite color?”。参考答案：C。",
+          "analysis": "下句 B 回答“Red. I love red so much. Thanks a lot!”（红色。我非常喜欢红色。太感谢了！），可见 A 为了挑选礼物询问 B 最喜欢的颜色，选 C 项“What's your favorite color?”。参考答案：C。",
           "handout": {
             "core": "答语 Red. I love red so much. → What's your favorite color?（C）。",
             "trap": "无。",

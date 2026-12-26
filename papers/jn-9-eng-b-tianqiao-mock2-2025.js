@@ -3128,7 +3128,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Now we have conflict—that's when two or more characters want or need different things.",
-          "zh": "现在就有了冲突——也就是两个或更多角色想要或需要不同的东西。",
+          "zh": "现在就有了冲突——也就是两个或更多人物想要或需要不同的东西。",
           "words": []
         },
         {
@@ -4814,7 +4814,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "The note said, \"Dear Mary, I respect you very much, and you respect yourself, too. It shows the way you treat others.",
-          "zh": "纸条上写着：“亲爱的玛丽，我非常尊重你，你也很自重，这体现在你对待他人的方式中。",
+          "zh": "便条上写着：“亲爱的玛丽，我非常尊重你，你也很自重，这体现在你对待他人的方式中。",
           "words": [
             {
               "w": "respect",

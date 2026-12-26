@@ -748,7 +748,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "尽可能跳得高。",
             "B": "快速助跑并用双脚起跳。",
-            "C": "慢跑并用单脚起跳。"
+            "C": "慢速助跑并用单脚起跳。"
           }
         },
         {
@@ -1245,7 +1245,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "埃米莉最初是在哪里发现这条项链的？",
           "optionsZh": {
             "A": "在镇博物馆里。",
-            "B": "在学校公交站附近。",
+            "B": "在校车站附近。",
             "C": "在厨房桌子底下。",
             "D": "在她祖母的房间里。"
           }
@@ -1622,7 +1622,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Outside, sunlight bathed Clara's portrait in Emily's history book, making the painted gem shine.",
-          "zh": "窗外阳光沐浴着埃米莉历史书上克拉拉的画像，令画中的宝石闪耀生辉。",
+          "zh": "窗外的阳光洒在埃米莉历史书里克拉拉的画像上，让画中的宝石闪耀生辉。",
           "words": [
             {
               "w": "bathe",
@@ -2349,7 +2349,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "She handed the jellyfish to a pair of divers (潜水员) waiting in the water along the coast of Woods Hole, Mass.",
-          "zh": "她把水母递给在马萨诸塞州伍兹霍尔海岸水中等待的两名潜水员。",
+          "zh": "她把水母递给在马萨诸塞州伍兹霍尔海岸边的水中等待的两名潜水员。",
           "words": []
         },
         {
