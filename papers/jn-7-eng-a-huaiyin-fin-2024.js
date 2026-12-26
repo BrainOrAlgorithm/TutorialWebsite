@@ -968,7 +968,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Mr. Brown is great fun and his English [[27|classes]] are interesting.",
-          "zh": "布朗先生很有趣，他的英语课很生动。",
+          "zh": "布朗先生很有趣，他的英语课很有趣。",
           "words": []
         },
         {
@@ -991,7 +991,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Mr. Brown is busy, [[29|but]] he is very kind to answer them.",
-          "zh": "布朗先生很忙，但他总是很热心地回答他们。",
+          "zh": "布朗先生很忙，但他很友善，会回答这些问题。",
           "words": []
         },
         {
@@ -1063,7 +1063,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They really have a great time at school!",
-          "zh": "他们在学校玩得非常开心！",
+          "zh": "他们在学校真的过得很开心！",
           "words": []
         },
         {
@@ -2119,6 +2119,12 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "en": "I like playing basketball and ping-pong.",
           "zh": "我喜欢打篮球和打乒乓球。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "I have three basketballs and two ping-pong bats.",
+          "zh": "我有三个篮球和两只乒乓球拍。",
           "words": [
             {
               "w": "ping-pong bat",
@@ -2126,12 +2132,6 @@ window.JINAN_PAPERS.push({
               "zh": "乒乓球拍"
             }
           ]
-        },
-        {
-          "para": 1,
-          "en": "I have three basketballs and two ping-pong bats.",
-          "zh": "我有三个篮球和两只乒乓球拍。",
-          "words": []
         },
         {
           "para": 1,
@@ -2484,7 +2484,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Cindy: I like to eat delicious food, but I think music is my favorite. I like listening to English songs. I need to relax (放松) after a day's work. So I often listen to my favorite music after dinner.",
-          "zh": "辛迪：我喜欢吃美食，但我觉得音乐是我的最爱。我喜欢听英文歌。一天忙碌之后我需要放松，所以我经常在晚饭后听我最喜欢的音乐。",
+          "zh": "辛迪：我喜欢吃美食，但我觉得音乐是我的最爱。我喜欢听英文歌。一天的工作之后我需要放松，所以我经常在晚饭后听我最喜欢的音乐。",
           "words": [
             {
               "w": "relax",
@@ -2518,7 +2518,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Tom: I don't like playing computer games or watching TV. They are a waste (浪费) of time, I think. I am a good basketball player. I can help our school team (队) win (获胜). Don't you think it is cool?",
-          "zh": "汤姆：我不喜欢玩电脑游戏或看电视，我觉得它们在浪费时间。我是个出色的篮球运动员，能帮助我们校队赢得比赛。你不觉得这很酷吗？",
+          "zh": "汤姆：我不喜欢玩电脑游戏或看电视，我觉得它们是浪费时间的事。我是个优秀的篮球运动员，能帮助我们校队赢得比赛。你不觉得这很酷吗？",
           "words": [
             {
               "w": "a waste of time",
@@ -2540,7 +2540,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "John: I am not a good basketball player. But I play volleyball well. Playing volleyball makes me strong. I feel great when I am on the volleyball field. I play volleyball for an hour every day.",
-          "zh": "约翰：我不是个优秀的篮球手，但我排球打得很好。打排球让我变强壮。在排球场上时我感觉棒极了。我每天打一小时排球。",
+          "zh": "约翰：我不是个优秀的篮球运动员，但我排球打得很好。打排球让我变强壮。在排球场上时我感觉棒极了。我每天打一小时排球。",
           "words": [
             {
               "w": "volleyball field",
@@ -2876,7 +2876,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Orange is a good choice (选择) for dining room.",
-          "zh": "橙色是餐厅的绝佳选择。",
+          "zh": "橙色是餐厅的好选择。",
           "words": [
             {
               "w": "choice",
@@ -2899,7 +2899,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "If you are a student, ask your parents to paint your study (书房) yellow.",
-          "zh": "如果你是一名学生，让父母把你的书房漆成黄色吧。",
+          "zh": "如果你是一名学生，请你的父母把你的书房漆成黄色吧。",
           "words": [
             {
               "w": "paint",
@@ -2916,7 +2916,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Yellow can help you think faster. You may be more confident (自信的).",
-          "zh": "黄色能帮你思考得更快，你也会更加自信。",
+          "zh": "黄色能帮你思考得更快，你可能会更加自信。",
           "words": [
             {
               "w": "confident",
@@ -2928,7 +2928,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "You probably don't know that many of the walls of the rooms in the hospitals are blue.",
-          "zh": "你可能不知道，医院里许多房间的墙都是蓝色的。",
+          "zh": "你很可能不知道，医院房间里的许多墙都是蓝色的。",
           "words": []
         },
         {
@@ -3103,7 +3103,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "为了让生病的人开心。",
-            "B": "为了让生病的人睡得好（好好休息）。",
+            "B": "为了让生病的人睡得好。",
             "C": "为了让生病的人做运动。",
             "D": "为了让生病的人思考得更快。"
           },
@@ -3231,13 +3231,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "en": "Today is Sunday.",
           "zh": "今天是星期天。",
-          "words": [
-            {
-              "w": "in the sun",
-              "pos": "phr.",
-              "zh": "在阳光下"
-            }
-          ]
+          "words": []
         },
         {
           "para": 1,
@@ -3248,8 +3242,14 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Grandfather, an 80-year-old man, is sitting in the sun.",
-          "zh": "八十岁的爷爷正坐在阳光下。",
-          "words": []
+          "zh": "爷爷是一位 80 岁的老人，他正坐在阳光下。",
+          "words": [
+            {
+              "w": "in the sun",
+              "pos": "phr.",
+              "zh": "在阳光下"
+            }
+          ]
         },
         {
           "para": 1,
@@ -3284,13 +3284,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Later, Grandfather asks him that question again.",
-          "zh": "过了一会儿，爷爷又问了那个问题。",
+          "zh": "过了一会儿，爷爷又问了他那个问题。",
           "words": []
         },
         {
           "para": 4,
           "en": "Bob is <u>annoyed</u> and says loudly (大声地) to Grandfather, \"It's a model plane!\"",
-          "zh": "鲍勃很生气，大声对爷爷喊道：“是一架模型飞机！”",
+          "zh": "鲍勃生气了，大声对爷爷说：“是一架模型飞机！”",
           "words": [
             {
               "w": "annoyed",
@@ -3367,7 +3367,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "He comes to Grandfather and hugs (拥抱) him.",
-          "zh": "他走上前去拥抱了爷爷。",
+          "zh": "他走到爷爷身边，拥抱了他。",
           "words": [
             {
               "w": "hug",
@@ -3391,7 +3391,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "He will be old one day.",
-          "zh": "他终有一天也会变老。",
+          "zh": "总有一天他会变老。",
           "words": []
         }
       ],
@@ -3460,7 +3460,7 @@ window.JINAN_PAPERS.push({
           "id": "57",
           "num": 57,
           "stem": "How many times does Grandfather ask Bob?",
-          "stemZh": "爷爷一共问了鲍勃几次？",
+          "stemZh": "爷爷问了鲍勃几次？",
           "options": [
             {
               "key": "A",
@@ -3711,7 +3711,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Every morning, he eats eggs and milk [[65|for]] breakfast.",
-          "zh": "每天早上，他早餐吃鸡蛋、喝牛奶。",
+          "zh": "每天早上，他吃鸡蛋、喝牛奶作为早餐。",
           "words": [
             {
               "w": "for breakfast",
@@ -3803,7 +3803,7 @@ window.JINAN_PAPERS.push({
           "id": "61",
           "num": 61,
           "stem": "Hello, my name ______ (be) Li Ming.",
-          "stemZh": "你好，我的名字叫李明。",
+          "stemZh": "你好，我的名字______ (be) 李明。",
           "answer": "is",
           "accept": [
             "is"
@@ -3852,7 +3852,7 @@ window.JINAN_PAPERS.push({
           "id": "62",
           "num": 62,
           "stem": "He is ______ American boy but he is in China now.",
-          "stemZh": "他是一个美国男孩，但现在他在中国。",
+          "stemZh": "他是______个美国男孩，但现在他在中国。",
           "answer": "an",
           "accept": [
             "an"
@@ -3901,7 +3901,7 @@ window.JINAN_PAPERS.push({
           "id": "63",
           "num": 63,
           "stem": "Do you want ______ (know) more about him?",
-          "stemZh": "你想更多地了解他吗？",
+          "stemZh": "你想更多地______ (know) 他吗？",
           "answer": "to know",
           "accept": [
             "to know"
@@ -3951,7 +3951,7 @@ window.JINAN_PAPERS.push({
           "id": "64",
           "num": 64,
           "stem": "He likes playing baseball and he can play it ______ (good).",
-          "stemZh": "他喜欢打棒球，而且他能打得很好。",
+          "stemZh": "他喜欢打棒球，而且他能打得______ (good)。",
           "answer": "well",
           "accept": [
             "well"
@@ -4001,7 +4001,7 @@ window.JINAN_PAPERS.push({
           "id": "65",
           "num": 65,
           "stem": "Every morning, he eats eggs and milk ______ breakfast.",
-          "stemZh": "每天早上，他早餐吃鸡蛋和牛奶。",
+          "stemZh": "每天早上，他吃鸡蛋、喝牛奶______早餐。",
           "answer": "for",
           "accept": [
             "for"
@@ -4050,7 +4050,7 @@ window.JINAN_PAPERS.push({
           "id": "66",
           "num": 66,
           "stem": "He thinks they are ______ (health) food.",
-          "stemZh": "他认为它们是健康的食物。",
+          "stemZh": "他认为它们是______ (health) 食物。",
           "answer": "healthy",
           "accept": [
             "healthy"
@@ -4100,7 +4100,7 @@ window.JINAN_PAPERS.push({
           "id": "67",
           "num": 67,
           "stem": "There are many ______ (subject) in his school.",
-          "stemZh": "他的学校里有很多学科。",
+          "stemZh": "他学校里有很多______ (subject)。",
           "answer": "subjects",
           "accept": [
             "subjects"
@@ -4149,7 +4149,7 @@ window.JINAN_PAPERS.push({
           "id": "68",
           "num": 68,
           "stem": "And ______ (he) favorite subject is math.",
-          "stemZh": "而且他最喜欢的学科是数学。",
+          "stemZh": "而______ (he) 最喜欢的学科是数学。",
           "answer": "his",
           "accept": [
             "his"
@@ -4198,7 +4198,7 @@ window.JINAN_PAPERS.push({
           "id": "69",
           "num": 69,
           "stem": "Why? That is ______ he likes his math teacher.",
-          "stemZh": "为什么？那是因为他喜欢他的数学老师。",
+          "stemZh": "为什么？那是______他喜欢他的数学老师。",
           "answer": "because",
           "accept": [
             "because"
@@ -4247,7 +4247,7 @@ window.JINAN_PAPERS.push({
           "id": "70",
           "num": 70,
           "stem": "His last class ______ (finish) at 5:00 in the afternoon.",
-          "stemZh": "他的最后一节课在下午 5:00 结束。",
+          "stemZh": "他的最后一节课下午 5:00 ______ (finish)。",
           "answer": "finishes",
           "accept": [
             "finishes"
@@ -4332,7 +4332,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "E",
           "text": "Second, study some new lessons of next term.",
-          "zh": "第二，预习一些下学期的新课。"
+          "zh": "第二，学习一些下学期的新课。"
         },
         {
           "key": "F",
@@ -4517,7 +4517,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Just go out and play sports with your family or friends for fun and health. It can help you make new friends, too.",
-          "zh": "就走出去和家人或朋友一起运动，既收获乐趣又收获健康，还能帮你结交新朋友。",
+          "zh": "就走出去，为了乐趣和健康，和家人或朋友一起做运动吧。这也能帮你结交新朋友。",
           "words": [
             {
               "w": "make new friends",
@@ -4529,7 +4529,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "With these good tips, I think you will have a great winter vacation.",
-          "zh": "有了这些好建议，我相信你会度过一个精彩的寒假。",
+          "zh": "有了这些好建议，我觉得你会度过一个很棒的寒假。",
           "words": []
         }
       ],
@@ -5074,7 +5074,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "After school, I take part in different activities. I often play basketball with my classmates on the playground, and on Thursdays I go to the reading club.",
-          "zh": "放学后，我参加各种不同的活动。我经常和同学们在操场上打篮球，每周四我还去阅读社团。",
+          "zh": "放学后，我参加各种不同的活动。我经常和同学们在操场上打篮球，每周四我去阅读社团。",
           "words": [
             {
               "w": "take part in",
@@ -5091,7 +5091,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "I think my junior high school life is busy but really fun and meaningful. I hope you will love it here!",
-          "zh": "我觉得我的初中生活虽然忙碌，但真的充满乐趣而且很有意义。希望你会喜欢这里！",
+          "zh": "我觉得我的初中生活很忙碌，但真的很有趣，也很有意义。希望你会喜欢这里！",
           "words": [
             {
               "w": "meaningful",
@@ -5291,19 +5291,19 @@ window.JINAN_PAPERS.push({
         "keySentences": [
           {
             "en": "My favorite subject is English because our English teacher is very kind and her classes are always interesting.",
-            "zh": "我最喜欢的学科是英语，因为我们的英语老师非常友善，她的课总是很有趣。",
+            "zh": "我最喜欢的学科是英语，因为我们的英语老师非常和蔼，而且她的课总是很有趣。",
             "pattern": "My favorite subject is ... because ...",
             "note": "七上 Unit 9 必背核心句型，用于介绍学科与理由清晰地道。"
           },
           {
             "en": "I often play basketball with my classmates on the playground, and on Thursdays I go to the reading club.",
-            "zh": "我经常和同学们在操场上打篮球，周四我会去阅读社团。",
+            "zh": "我经常和同学们在操场上打篮球，每周四我去阅读社团。",
             "pattern": "I often do A with ... on/in ..., and on + 星期复数 I go to ...",
             "note": "动静结合展示课后活动，时间地点人物齐全。"
           },
           {
             "en": "I think my junior high school life is busy but really fun and meaningful.",
-            "zh": "我认为我的初中生活忙碌但真的有趣又有意义。",
+            "zh": "我觉得我的初中生活很忙碌，但真的很有趣，也很有意义。",
             "pattern": "I think my ... life is busy but really fun and meaningful.",
             "note": "用“busy but ...”转折评价校园生活，真实客观且积极向上。"
           }

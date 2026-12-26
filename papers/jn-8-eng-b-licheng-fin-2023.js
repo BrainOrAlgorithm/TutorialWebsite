@@ -1525,7 +1525,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "A week later, Mother took a [[31|job]] selling dry goods (商品、货物). But the evening practice on that green typewriter [[32|continued]].",
-          "zh": "一周后，妈妈找了一份卖干货的工作，但晚间在那台绿色打字机上的练习仍在继续。",
+          "zh": "一周后，妈妈找了一份卖货物的工作，但晚间在那台绿色打字机上的练习仍在继续。",
           "words": []
         },
         {
@@ -1561,7 +1561,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "The green typewriter sits in my office now, unrepaired.",
-          "zh": "如今那台绿色打字机未曾修理，静静摆在我的办公室里。",
+          "zh": "如今那台绿色打字机放在我的办公室里，没有修理过。",
           "words": []
         },
         {
@@ -1573,19 +1573,20 @@ window.JINAN_PAPERS.push({
               "w": "give up",
               "pos": "phr.",
               "zh": "放弃"
-            },
-            {
-              "w": "will",
-              "pos": "n.",
-              "zh": "意志；决心"
             }
           ]
         },
         {
           "para": 6,
           "en": "What keeps in my mind then is not her failure, but her will to go ahead.",
-          "zh": "那时留在我脑海中的不是她的失败，而是她勇往直前的意志。",
-          "words": []
+          "zh": "那时留在我脑海中的不是她的失败，而是她继续前进的意志。",
+          "words": [
+            {
+              "w": "will",
+              "pos": "n.",
+              "zh": "意志；决心"
+            }
+          ]
         }
       ]
     },
@@ -1647,7 +1648,7 @@ window.JINAN_PAPERS.push({
             "A": "你打算去上海迪士尼乐园吗？",
             "B": "你曾经去过上海迪士尼乐园吗？",
             "C": "你会去上海迪士尼乐园吗？",
-            "D": "你已经去了上海迪士尼乐园吗？（表达不当）"
+            "D": "你去上海迪士尼乐园了吗？"
           }
         },
         {
@@ -1843,12 +1844,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Linda: What do you like best in the Disneyland? Sandy: I like the cruise best. There are many Disney cartoon characters.",
-          "zh": "琳达：你在迪士尼乐园里最喜欢什么？桑迪：我最喜欢巡游表演，那里有很多迪士尼卡通人物。",
+          "zh": "琳达：你在迪士尼乐园里最喜欢什么？桑迪：我最喜欢乘船游览，那里有很多迪士尼卡通人物。",
           "words": [
             {
               "w": "cruise",
               "pos": "n.",
-              "zh": "巡游；游览"
+              "zh": "乘船游览"
             },
             {
               "w": "character",
@@ -1946,7 +1947,7 @@ window.JINAN_PAPERS.push({
               "fall down 掉落"
             ]
           },
-          "stemZh": "农夫进城时发生了什么事？",
+          "stemZh": "农夫去镇上时发生了什么事？",
           "optionsZh": {
             "A": "他的马腿受伤了。",
             "B": "米袋从他的马上掉了下来。",
@@ -2037,7 +2038,7 @@ window.JINAN_PAPERS.push({
             "A": "看不见他",
             "B": "可能会拿走他的袋子",
             "C": "可能会牵走他的马",
-            "D": "不会帮助他"
+            "D": "不能帮助他"
           }
         },
         {
@@ -2137,14 +2138,8 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "One day a poor farmer was taking a bag of rice to the town.",
-          "zh": "一天，一位贫穷的农夫正驼着一袋米去镇上。",
-          "words": [
-            {
-              "w": "too ... to ...",
-              "pos": "phr.",
-              "zh": "太……而不能……"
-            }
-          ]
+          "zh": "一天，一位贫穷的农夫正把一袋米运到镇上去。",
+          "words": []
         },
         {
           "para": 1,
@@ -2155,8 +2150,14 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "He didn't know what to do about it because it was too heavy for him to lift (举起) it by himself.",
-          "zh": "他不知所措，因为袋子太重，他自己搬不动。",
-          "words": []
+          "zh": "他不知道该怎么办，因为袋子太重，他自己一个人抬不起来。",
+          "words": [
+            {
+              "w": "too ... to ...",
+              "pos": "phr.",
+              "zh": "太……而不能……"
+            }
+          ]
         },
         {
           "para": 1,
@@ -2226,7 +2227,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Then he took one end of the bag, the farmer took the other. They together lifted it and put it on the horse.",
-          "zh": "接着他抓起袋子一头，农夫抓起另一头，两人齐心协力把米袋抬到了马背上。",
+          "zh": "接着他抓起袋子一头，农夫抓起另一头，他们一起抬起袋子，把它放到了马背上。",
           "words": []
         },
         {
@@ -2357,7 +2358,7 @@ window.JINAN_PAPERS.push({
               "camera n. 照相机"
             ]
           },
-          "stemZh": "如果一个男孩对老式相机感兴趣，他可以在______去那家博物馆。",
+          "stemZh": "如果一个男孩对古老的相机感兴趣，他可以在______去那家博物馆。",
           "optionsZh": {
             "A": "7月6日",
             "B": "8月5日",
@@ -2504,7 +2505,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The Underwater Museum · Time: July 5-10 · Age: 8-18 · Ticket: ¥50 · You can enjoy fishes in different colors. There are also excellent dolphin shows. If you are brave enough, have a try to swim underwater to see the sea life clearly. Buy some gifts for your family if necessary.",
-          "zh": "海底博物馆（时间：7月5日–10日；年龄：8–18岁；门票：50元）：你可以欣赏五颜六色的鱼类，还有精彩的海豚表演。如果你足够勇敢，可以尝试潜入水下清晰地观赏海洋生物。如有需要，还可以给家人买些礼物。",
+          "zh": "海底博物馆（时间：7月5日–10日；年龄：8–18岁；门票：50元）：你可以欣赏五颜六色的鱼类，还有精彩的海豚表演。如果你足够勇敢，可以试着在水下游泳，清楚地观看海洋生物。如有需要，还可以给家人买些礼物。",
           "words": [
             {
               "w": "dolphin",
@@ -2560,7 +2561,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Suining Science and Technology Museum · Time: August 23-28 · Age: over 6 · Ticket: free · You may learn something about space and increase your science knowledge. You can experience wonderful activities such as VR games, driving games, recycling games and so on. Children under 12 must be with at least one adult.",
-          "zh": "遂宁科技馆（时间：8月23日–28日；年龄：6岁以上；门票：免费）：在这里你可以了解太空知识、增长科学见识。你还能体验VR游戏、驾驶模拟游戏、环保回收游戏等精彩活动。12岁以下儿童必须由至少一名成人陪同。",
+          "zh": "遂宁科技馆（时间：8月23日–28日；年龄：6岁以上；门票：免费）：在这里你可以了解太空知识、增长科学见识。你还能体验VR游戏、驾驶游戏、回收游戏等精彩活动。12岁以下儿童必须由至少一名成人陪同。",
           "words": [
             {
               "w": "increase",
@@ -2764,7 +2765,7 @@ window.JINAN_PAPERS.push({
               "leave behind 遗忘；留下"
             ]
           },
-          "stemZh": "根据文章，在“旧物日”你可以做什么？\n① 拜访家中长辈。\n② 铭记我们曾遗忘的物品。\n③ 忘掉旧物，买些新的。\n④ 整理旧物并赠送给他人。"
+          "stemZh": "根据文章，在“旧物日”你可以做什么？\n① 拜访家中长辈。\n② 记起我们遗忘的东西。\n③ 忘掉旧物，买些新的。\n④ 整理旧物并赠送给他人。"
         },
         {
           "id": "55",
@@ -2823,7 +2824,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "March 2nd is Old Stuff Day (旧物日). It is all about old stuff. Things that you used have been forgotten for ages in your home. You must have some old stuff around. And today is all about enjoying it and reusing (重新使用) it.",
-          "zh": "3月2日是“旧物日”。这个节日完全关乎旧物品。你曾经使用过的东西可能已经在家中被遗忘了很久，你身边一定有不少旧物件。而今天的一切就是为了欣赏它们、重新利用它们。",
+          "zh": "3月2日是“旧物日”。这个节日完全关乎旧物品。你曾经使用过的东西可能已经在家中被遗忘了很久，你身边一定有一些旧物件。而今天的一切就是为了欣赏它们、重新利用它们。",
           "words": [
             {
               "w": "for ages",
@@ -2876,7 +2877,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Today is all about remembering the things we sometimes leave behind.",
-          "zh": "今天正是为了铭记那些有时被我们遗落身后的东西。",
+          "zh": "今天就是要记起那些有时被我们遗忘的东西。",
           "words": [
             {
               "w": "leave behind",
@@ -2888,7 +2889,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "We've learned to value what age can bring to things.",
-          "zh": "我们已经学会珍视岁月能赋予器物的意义。",
+          "zh": "我们已经学会珍视岁月能给物品带来的东西。",
           "words": [
             {
               "w": "value",
@@ -2930,25 +2931,26 @@ window.JINAN_PAPERS.push({
               "w": "junk shop",
               "pos": "phr.",
               "zh": "旧货店"
-            },
-            {
-              "w": "charity shop",
-              "pos": "phr.",
-              "zh": "慈善商店"
             }
           ]
         },
         {
           "para": 4,
           "en": "Another person's old stuff could be your new stuff!",
-          "zh": "别人的旧物也许就是你的新宝贝！",
+          "zh": "别人的旧物也许就是你的新东西！",
           "words": []
         },
         {
           "para": 4,
           "en": "Old stuff could become a great gift for someone else, or you could always send your old things to a charity (慈善机构) shop.",
           "zh": "旧物可以成为送给别人的绝佳礼物，你也可以把旧东西送到慈善商店。",
-          "words": []
+          "words": [
+            {
+              "w": "charity shop",
+              "pos": "phr.",
+              "zh": "慈善商店"
+            }
+          ]
         },
         {
           "para": 4,
@@ -2971,7 +2973,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "You could ask your grandparents to tell you stories about family history, their childhood and their youth. Learn about what was going on in the world when they were growing up.",
-          "zh": "你可以请祖父母给你讲讲家族历史、他们的童年与青春岁月，了解他们成长年代世界正在发生怎样的故事。",
+          "zh": "你可以请祖父母给你讲讲家族历史、他们的童年与青春岁月，了解他们长大的时候世界上正在发生什么。",
           "words": [
             {
               "w": "childhood",
@@ -3247,7 +3249,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Zheng Xuan, the first deaf doctor of linguistic (语言学) in China, is helping deaf students live a better life.",
-          "zh": "中国首位聋人语言学博士郑璇，正致力于帮助聋人学生过上更好的生活。",
+          "zh": "中国首位聋人语言学博士郑璇，正在帮助聋人学生过上更好的生活。",
           "words": [
             {
               "w": "deaf",
@@ -3282,13 +3284,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "When Zheng entered primary school, she could not understand the teachers' words in class, so she had to follow what others were doing. But she never gave up.",
-          "zh": "进入小学后，她在课堂上听不懂老师的话，只好跟着其他同学的样子做。",
+          "zh": "进入小学后，她在课堂上听不懂老师的话，只好跟着别人的样子做。但她从未放弃。",
           "words": []
         },
         {
           "para": 2,
           "en": "In class, she sat in the first row, <u>staring</u> at the teacher's mouth to read lips. After class, she borrowed notes from her classmates and studied really hard.",
-          "zh": "但她从未放弃：上课时她坐在第一排，紧盯着老师的嘴唇读唇语；下课后她向同学借笔记，学习极其刻苦。",
+          "zh": "上课时，她坐在第一排，紧盯着老师的嘴唇读唇语；下课后她向同学借笔记，学习极其刻苦。",
           "words": [
             {
               "w": "stare at",
@@ -3305,7 +3307,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "In 1998, Zheng was one of the small group of deaf students who took part in Gaokao. She went to Wuhan University to study.",
-          "zh": "1998年，郑璇成为少数参加高考的聋人学生之一，考入武汉大学深造。",
+          "zh": "1998年，郑璇成为少数参加高考的聋人学生之一，她去了武汉大学学习。",
           "words": []
         },
         {
@@ -3358,7 +3360,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Zheng Xuan now works at the School of Educational Sciences at Chongqing Normal University.",
-          "zh": "如今，郑璇在重庆师范大学教育科学学院任教。",
+          "zh": "如今，郑璇在重庆师范大学教育科学学院工作。",
           "words": []
         },
         {
@@ -3435,7 +3437,7 @@ window.JINAN_PAPERS.push({
             "core": "So far + many times → 现在完成时 have read。",
             "trap": "切勿误填一般过去时 read，So far 要求使用现在完成时。"
           },
-          "stemZh": "到目前为止，我已经读过这个故事很多遍了。"
+          "stemZh": "到目前为止，我______ (read) 它很多遍了。"
         },
         {
           "id": "62",
@@ -3453,7 +3455,7 @@ window.JINAN_PAPERS.push({
             "core": "叙述过去故事 + 并列谓语 lived → sell 变过去式 sold。",
             "trap": "熟记不规则变化：sell — sold — sold。"
           },
-          "stemZh": "这个人卖掉了金蛋，一家人过上了富裕的生活。"
+          "stemZh": "男人______ (sell) 金蛋，一家人过上了富裕的生活。"
         },
         {
           "id": "63",
@@ -3471,7 +3473,7 @@ window.JINAN_PAPERS.push({
             "core": "前后语意转折 + 空后无逗号 + 句首大写 → But。",
             "trap": "高危易错：一是句首勿忘大写 B；二是空后无逗号不能填 However。"
           },
-          "stemZh": "但是，这个男人非常贪婪。"
+          "stemZh": "______这个男人非常贪婪。"
         },
         {
           "id": "64",
@@ -3489,7 +3491,7 @@ window.JINAN_PAPERS.push({
             "core": "The more ..., the more ...（越……越……）→ many 变比较级 more。",
             "trap": "无。"
           },
-          "stemZh": "他的钱越多，他想要的蛋就越多。"
+          "stemZh": "他的钱越多，他想要的蛋就______ (many)。"
         },
         {
           "id": "65",
@@ -3507,7 +3509,7 @@ window.JINAN_PAPERS.push({
             "core": "固定搭配 decide to do sth. → to kill。",
             "trap": "不要误填 killing 或原形 kill。"
           },
-          "stemZh": "他决定杀掉母鸡，取出所有的金蛋。"
+          "stemZh": "他决定______ (kill) 母鸡，取出所有的蛋。"
         },
         {
           "id": "66",
@@ -3525,7 +3527,7 @@ window.JINAN_PAPERS.push({
             "core": "固定搭配 give her a big surprise → a。",
             "trap": "无。"
           },
-          "stemZh": "他不想把计划告诉妻子，因为他想给她一个大惊喜。"
+          "stemZh": "他不想把计划告诉妻子，因为他想给她______大惊喜。"
         },
         {
           "id": "67",
@@ -3543,7 +3545,7 @@ window.JINAN_PAPERS.push({
             "core": "主语为人 + be excited about（对……感到兴奋）→ excited。",
             "trap": "区分 excited（人感到兴奋的）与 exciting（事物令人兴奋的）。"
           },
-          "stemZh": "他对自己的绝妙计划感到非常兴奋。"
+          "stemZh": "他对自己的绝妙计划非常______ (excite)。"
         },
         {
           "id": "68",
@@ -3561,7 +3563,7 @@ window.JINAN_PAPERS.push({
             "core": "修饰动词 sang → happy 改 y 为 i 加 -ly 变 happily。",
             "trap": "切勿拼错成 happyly。"
           },
-          "stemZh": "想到那只母鸡，他甚至开心地唱起了歌。"
+          "stemZh": "想到那只母鸡时，他甚至______ (happy) 唱起了歌。"
         },
         {
           "id": "69",
@@ -3579,7 +3581,7 @@ window.JINAN_PAPERS.push({
             "core": "修饰名词 body → it 变形容词性物主代词 its。",
             "trap": "高频陷阱：物主代词 its 没有撇号，切勿误写成 it's（= it is）！"
           },
-          "stemZh": "第二天母鸡正在下金蛋时，这个人拿起一把刀剖开了它的身体。"
+          "stemZh": "第二天母鸡正在下金蛋时，男人拿刀剖开了______ (it) 身体。"
         },
         {
           "id": "70",
@@ -3597,7 +3599,7 @@ window.JINAN_PAPERS.push({
             "core": "and 连接并列表语 easy and + 形容词 → comfortable。",
             "trap": "注意拼写：c-o-m-f-o-r-t-a-b-l-e。"
           },
-          "stemZh": "每天有一颗金蛋，他们过去的生活原本轻松又舒适，但现在彻底改变了。"
+          "stemZh": "过去每天有一颗金蛋，他们的生活轻松又______ (comfort)，但后来变化很大。"
         }
       ],
       "passage": [
@@ -3658,7 +3660,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He even wanted to get all the golden eggs from his hen at a time.",
-          "zh": "他甚至想一次从母鸡肚子里拿到所有金蛋。",
+          "zh": "他甚至想一次就从他的母鸡那里得到所有金蛋。",
           "words": [
             {
               "w": "at a time",
@@ -3682,7 +3684,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He was so [[67|excited]] about his great plan. He even sang [[68|happily]] when he thought of the hen.",
-          "zh": "他对自己的绝妙计划兴奋不已，一想到那只母鸡甚至开心地唱起了歌。",
+          "zh": "他对自己的绝妙计划非常兴奋。想到那只母鸡时，他甚至开心地唱起了歌。",
           "words": [
             {
               "w": "be excited about",
@@ -3712,7 +3714,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Their life used to be easy and [[70|comfortable]] with one golden egg a day, but it changed a lot.",
-          "zh": "每天有一颗金蛋，他们的生活原本轻松又舒适，却从此大变样。",
+          "zh": "过去每天有一颗金蛋，他们的生活轻松又舒适，但后来变化很大。",
           "words": [
             {
               "w": "used to be",
@@ -4020,7 +4022,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "G",
           "text": "It's clear that they just want to throw those things away.",
-          "zh": "显然，他们只是想把那些东西处理掉。"
+          "zh": "显然，他们只是想把那些东西扔掉。"
         }
       ],
       "translation": [
@@ -4081,7 +4083,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "You can find almost anything at a car boot sale, from beds, tables to necklaces and rings... Most of the things are second-hand. [[72|So they are usually at a low price.]] I like to hunt for books. I was pretty proud when I bought four books from the Harry Potter series and they cost me just over £2.",
-          "zh": "在汽车后备箱集市上你几乎什么都能找到，从床、桌子到项链和戒指应有尽有……大部分物品都是二手的，所以价格通常都很低廉。我喜欢淘书，有一次花刚过两英镑就买到了四本《哈利·波特》系列图书，这让我颇为得意。",
+          "zh": "在汽车后备箱集市上你几乎什么都能找到，从床、桌子到项链和戒指应有尽有……大部分物品都是二手的，所以它们通常价格很低。我喜欢淘书，有一次花刚过两英镑就买到了四本《哈利·波特》系列图书，这让我颇为得意。",
           "words": [
             {
               "w": "second-hand",
@@ -4098,7 +4100,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[73|Here is a little tip that not everybody knows.]] When it's nearly the end of the sale (the sale usually finishes in the early afternoon), many sellers cut the prices because they want to throw away things.",
-          "zh": "这里有一个并非人人都知道的小窍门：当集市快结束时（通常在下午早些时候结束），许多卖家为了尽快把东西清走会大幅降价。",
+          "zh": "这里有一个并非人人都知道的小窍门：当集市快结束时（通常在下午早些时候结束），许多卖家会降价，因为他们想扔掉东西。",
           "words": [
             {
               "w": "cut the prices",
@@ -4116,7 +4118,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[74|It's clear that they just want to throw those things away.]]",
-          "zh": "的牌子。显然，他们只是想把那些东西处理掉。",
+          "zh": "显然，他们只是想把那些东西扔掉。",
           "words": []
         },
         {

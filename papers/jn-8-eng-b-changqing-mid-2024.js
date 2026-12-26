@@ -301,7 +301,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "It will help provide clear water for some villages.",
-          "zh": "它将帮助为一些村庄提供清洁的饮用水。",
+          "zh": "它将帮助为一些村庄提供清洁的水。",
           "words": [
             {
               "w": "provide ... for ...",
@@ -556,13 +556,13 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Online Discussion on Children's Upbringing",
-          "zh": "由地铁视频引发的儿童教养热议",
+          "zh": "关于孩子教养的网络讨论",
           "words": []
         },
         {
           "para": 1,
           "en": "A viral (爆红) video showing a school girl first argued with and kicked (踢) her mother and then a passenger tried to stop her.",
-          "zh": "一段爆红网络的视频显示，一名女学生先是和妈妈争吵并踢打她，随后一名乘客试图上前制止。",
+          "zh": "一段爆红网络的视频显示，一名女学生先是和妈妈争吵并踢了妈妈，随后一名乘客试图制止她。",
           "words": [
             {
               "w": "viral",
@@ -624,7 +624,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Then the girl began to argue with her mother, though the mother was carrying their bags, the girl offering little or no help.",
-          "zh": "接着女孩便开始和妈妈争吵起来，尽管妈妈提着她们的包，女孩却几乎没有帮忙。",
+          "zh": "接着女孩便开始和妈妈争吵起来，尽管妈妈提着她们的包，而女孩几乎没有或根本没有帮忙。",
           "words": [
             {
               "w": "carry",
@@ -727,7 +727,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Also, they should pass on these values (价值观) to their children.",
-          "zh": "此外，他们还应当把这些正确的价值观传递给孩子。",
+          "zh": "此外，他们还应当把这些价值观传递给孩子。",
           "words": [
             {
               "w": "pass on",
@@ -973,13 +973,13 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Learning Self-Protection at School",
-          "zh": "校园安全与急救教育",
+          "zh": "在学校学习自我保护",
           "words": []
         },
         {
           "para": 1,
           "en": "Teenager safety (安全) is becoming a serious problem these days.",
-          "zh": "如今，青少年安全正成为一个严肃的问题。",
+          "zh": "如今，青少年安全正成为一个严重的问题。",
           "words": [
             {
               "w": "safety",
@@ -1298,7 +1298,7 @@ window.JINAN_PAPERS.push({
             "A": "它重新进入大气层后会燃烧殆尽。",
             "B": "它经常遮挡地球上望远镜的视线。",
             "C": "它可能迫使新的航天器减速航行。",
-            "D": "它可能撞上其他航天器造成损毁或伤亡。"
+            "D": "它可能撞上其他航天器造成损坏或死亡。"
           }
         },
         {
@@ -1610,7 +1610,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "In England, scientists are testing a special net that can be sent into space.",
-          "zh": "在英国，科学家们正在测试一种可以送入太空的特制捕捞网。",
+          "zh": "在英国，科学家们正在测试一种可以送入太空的特殊的网。",
           "words": []
         },
         {
@@ -2013,7 +2013,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "Every head is a world.",
-          "zh": "人心各不同（每个人都是一个独立的世界）。",
+          "zh": "每个人的头脑都是一个世界。",
           "words": []
         },
         {
@@ -2263,7 +2263,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "After-School Reading Volunteer",
-          "zh": "课后阅读志愿活动",
+          "zh": "课后阅读志愿者",
           "words": []
         },
         {
@@ -2813,7 +2813,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "告诉；对……说",
             "B": "大笑",
-            "C": "说（后接人须加 to）",
+            "C": "说",
             "D": "打电话；称呼"
           }
         },
@@ -3175,7 +3175,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "When it was my turn, I was very [[59|scared]] and tried to hide around a corner.",
-          "zh": "轮到我时，我非常害怕，试图躲到角落里去。",
+          "zh": "轮到我时，我非常害怕，试图躲到拐角处。",
           "words": [
             {
               "w": "scared",
@@ -3283,7 +3283,7 @@ window.JINAN_PAPERS.push({
               "refuse to do sth. 拒绝做某事"
             ]
           },
-          "stemZh": "但另一些人可能会拒绝______ (do) 这样做。"
+          "stemZh": "但另一些人可能会拒绝这样______ (do)。"
         },
         {
           "id": "68",
@@ -3325,7 +3325,7 @@ window.JINAN_PAPERS.push({
               "in one's arms 抱在怀里"
             ]
           },
-          "stemZh": "我看见一位女士怀里抱着婴儿走着，当时天正______ (rain) 大雨。"
+          "stemZh": "我看见一位女士怀里抱着婴儿走着，当时______ (rain) 大雨。"
         },
         {
           "id": "70",
@@ -3407,7 +3407,7 @@ window.JINAN_PAPERS.push({
               "a feeling of satisfaction 满足感"
             ]
           },
-          "stemZh": "向处于困境______的人们提供帮助会让他们感到非常温暖。"
+          "stemZh": "向______困境中的人们提供帮助会让他们感到非常温暖。"
         },
         {
           "id": "74",
@@ -3448,7 +3448,7 @@ window.JINAN_PAPERS.push({
               "kindness n. 善良；仁慈；善意"
             ]
           },
-          "stemZh": "现在正是我们向他人展现我们的______ (kind) 的好时机。"
+          "stemZh": "现在正是我们该向他人展现我们的______ (kind) 的时候了。"
         }
       ],
       "translation": [
@@ -3462,7 +3462,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "If an old man suddenly falls down in front of you, will you help him?",
-          "zh": "如果一位老人突然在你面前摔倒，你会扶他吗？",
+          "zh": "如果一位老人突然在你面前摔倒，你会帮助他吗？",
           "words": [
             {
               "w": "fall down",
@@ -3515,7 +3515,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I saw a woman walking with a baby in her arms while it [[69|was raining]] heavily.",
-          "zh": "下大雨的时候，我看见一位女士怀里抱着婴儿在行走。",
+          "zh": "我看见一位女士怀里抱着婴儿走着，当时正下着大雨。",
           "words": [
             {
               "w": "heavily",
@@ -3557,13 +3557,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The woman thanked me a lot for what I [[72|did]] for her.",
-          "zh": "这位女士非常感谢我为她所做的一切。",
+          "zh": "这位女士非常感谢我为她做的事。",
           "words": []
         },
         {
           "para": 2,
           "en": "At that moment, I had such a strong feeling of satisfaction.",
-          "zh": "那一刻，我产生了一种无比强烈的满足感。",
+          "zh": "那一刻，我产生了一种非常强烈的满足感。",
           "words": [
             {
               "w": "satisfaction",
@@ -3575,7 +3575,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Offering help to people [[73|in]] trouble can make them feel really warm.",
-          "zh": "向陷入困境的人们提供帮助会让他们感到无比温暖。",
+          "zh": "向处于困境中的人们提供帮助会让他们感到非常温暖。",
           "words": [
             {
               "w": "in trouble",
@@ -3593,7 +3593,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "So why don't we just reach out a helpful hand whenever we can.",
-          "zh": "那么，为什么我们不随时伸出援助之手呢？",
+          "zh": "那么，只要我们能做到，为什么不伸出援助之手呢？",
           "words": [
             {
               "w": "reach out",
@@ -3617,7 +3617,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It's a high time for us to show our [[75|kindness]] to others.",
-          "zh": "现在正是我们向他人展现善意的好时机。",
+          "zh": "现在正是我们该向他人展现我们的善意的时候了。",
           "words": [
             {
               "w": "kindness",
@@ -4087,7 +4087,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "On May 1st, I will go to the city park with my classmates to pick up rubbish and put up signs.",
-          "zh": "5 月 1 日，我将和同学们一起去城市公园捡垃圾并张贴环保标牌。",
+          "zh": "5 月 1 日，我将和同学们一起去城市公园捡垃圾并张贴标牌。",
           "words": [
             {
               "w": "pick up",

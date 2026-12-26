@@ -210,7 +210,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "这篇文章的最佳标题是什么？",
           "optionsZh": {
             "A": "一个小村庄",
-            "B": "一份精美的生日礼物",
+            "B": "一份很好的生日礼物",
             "C": "一场有趣的表演",
             "D": "一场特殊的生日派对"
           }
@@ -633,8 +633,8 @@ window.JINAN_PAPERS.push({
           "stemZh": "从最后一段我们可以推断出______。",
           "optionsZh": {
             "A": "第二中学的学生一点儿也不喜欢数学",
-            "B": "第二中学的学生都喜欢学数学",
-            "C": "校长本人非常喜欢玩数字游戏",
+            "B": "第二中学的学生喜欢学数学",
+            "C": "校长本人非常喜欢玩数字",
             "D": "校长希望更多学生能够喜欢学数学"
           }
         }
@@ -643,7 +643,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Students in middle schools have to learn almost eight subjects every week.",
-          "zh": "中学生每周几乎要学习八门科目。",
+          "zh": "中学生每周要学习差不多八门科目。",
           "words": [
             {
               "w": "almost",
@@ -690,7 +690,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "And the results (结果) are shown in Diagram (图表) 1.",
-          "zh": "结果展示在图表1中。",
+          "zh": "而结果展示在图表1中。",
           "words": [
             {
               "w": "result",
@@ -792,7 +792,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Do you like to play with numbers?",
-          "zh": "你喜欢玩数字游戏吗？",
+          "zh": "你喜欢玩数字吗？",
           "words": [
             {
               "w": "number",
@@ -804,7 +804,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "If so, please let more students enjoy learning maths!",
-          "zh": "如果是这样，请让更多学生喜欢上学数学吧！",
+          "zh": "如果是这样，请让更多学生喜欢学数学吧！",
           "words": [
             {
               "w": "enjoy",
@@ -816,7 +816,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Because maths is really an important subject,\" said Mr Wang, the headmaster.",
-          "zh": "因为数学真的是一门很重要的学科。”王校长说道。",
+          "zh": "因为数学真的是一门重要的学科。”王校长说道。",
           "words": []
         }
       ]
@@ -1010,10 +1010,10 @@ window.JINAN_PAPERS.push({
               "museum n. 博物馆"
             ]
           },
-          "stemZh": "根据文章，我们可以做什么来娱乐放松？",
+          "stemZh": "根据文章，我们可以做什么来玩乐？",
           "optionsZh": {
             "A": "在家做作业。",
-            "B": "起得很晚直接吃午饭。",
+            "B": "很晚起床吃午饭。",
             "C": "在公园里踢足球。",
             "D": "一整天待在床上。"
           }
@@ -1113,7 +1113,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The weekend is not only a time to get up late.",
-          "zh": "周末不只是睡懒觉的时间。",
+          "zh": "周末不只是晚起的时间。",
           "words": [
             {
               "w": "late",
@@ -1125,7 +1125,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Some of us get up for lunch!",
-          "zh": "我们有些人起来直接吃午饭！",
+          "zh": "我们中有些人到吃午饭时才起床！",
           "words": []
         },
         {
@@ -1168,19 +1168,19 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "You can feel better if you do your homework early.",
-          "zh": "如果你早点做作业，心情会更好。",
+          "zh": "如果你早点做作业，感觉会更好。",
           "words": []
         },
         {
           "para": 4,
           "en": "You can do homework on Saturday morning. And then you can play well.",
-          "zh": "你可以在周六上午做作业，然后就可以痛快地玩了。",
+          "zh": "你可以在周六上午做作业，然后你就可以好好玩了。",
           "words": []
         },
         {
           "para": 4,
           "en": "I often do my homework on Saturday morning, so I don't have to worry about (担心) it on Saturdays or Sundays.",
-          "zh": "我经常在周六上午做作业，这样我在周六或周日就不用再担心作业了。",
+          "zh": "我经常在周六上午做作业，所以我在周六或周日都不用担心作业。",
           "words": [
             {
               "w": "worry about",
@@ -1523,7 +1523,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Traditionally, we read books word by word.",
-          "zh": "传统上，我们逐字逐句地看书。",
+          "zh": "传统上，我们逐字地看书。",
           "words": [
             {
               "w": "traditionally",
@@ -1540,7 +1540,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "But audiobooks give us a new way to \"read\": we listen to books.",
-          "zh": "但有声读物给了我们一种全新的“阅读”方式：我们听书。",
+          "zh": "但有声读物给了我们一种新的“阅读”方式：我们听书。",
           "words": []
         },
         {
@@ -1575,7 +1575,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Listening to audiobooks is a great way to give our eyes a rest, too.",
-          "zh": "听有声读物也是让眼睛休息的好方法。",
+          "zh": "听有声读物也是让眼睛休息的很棒的方法。",
           "words": [
             {
               "w": "rest",
@@ -1593,7 +1593,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "With audiobooks, we are still able to enjoy the stories but they won't make our eyes tired.",
-          "zh": "有了有声读物，我们依然能够享受故事，而且它们不会让我们的眼睛感到疲惫。",
+          "zh": "有了有声读物，我们依然能够享受故事，但它们不会让我们的眼睛感到疲惫。",
           "words": [
             {
               "w": "be able to",
@@ -1610,7 +1610,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "At the same time, the music and sound of audiobooks make <u>them</u> more enjoyable.",
-          "zh": "与此同时，有声读物中的音乐和声音让故事更加令人愉快。",
+          "zh": "与此同时，有声读物中的音乐和声音让它们更加令人愉快。",
           "words": [
             {
               "w": "at the same time",
@@ -1651,13 +1651,7 @@ window.JINAN_PAPERS.push({
           "para": 5,
           "en": "Audiobooks are growing fast around the world.",
           "zh": "有声读物正在世界各地迅速发展。",
-          "words": [
-            {
-              "w": "growth",
-              "pos": "n.",
-              "zh": "增长；发展"
-            }
-          ]
+          "words": []
         },
         {
           "para": 5,
@@ -1668,6 +1662,11 @@ window.JINAN_PAPERS.push({
               "w": "market",
               "pos": "n.",
               "zh": "市场"
+            },
+            {
+              "w": "growth",
+              "pos": "n.",
+              "zh": "增长；发展"
             }
           ]
         },
@@ -1907,7 +1906,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Before going to bed, you should think about what you'll wear.",
-          "zh": "睡觉前，你应该想想第二天穿什么。",
+          "zh": "睡觉前，你应该想想你要穿什么。",
           "words": [
             {
               "w": "wear",
@@ -2017,6 +2016,12 @@ window.JINAN_PAPERS.push({
           "para": 4,
           "en": "Try to be brave at school and in class.",
           "zh": "在学校和课堂上试着勇敢一点。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Say \"Hi\" to your new classmates and new teachers bravely.",
+          "zh": "勇敢地向你的新同学和新老师打招呼说“嗨”。",
           "words": [
             {
               "w": "bravely",
@@ -2024,12 +2029,6 @@ window.JINAN_PAPERS.push({
               "zh": "勇敢地"
             }
           ]
-        },
-        {
-          "para": 4,
-          "en": "Say \"Hi\" to your new classmates and new teachers bravely.",
-          "zh": "勇敢地向你的新同学和新老师打招呼说“嗨”。",
-          "words": []
         },
         {
           "para": 4,
@@ -3030,7 +3029,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "In front of him, Leo [[33|makes]] a wish to have a good friend and [[34|blows out]] the candles on his birthday cake.",
-          "zh": "在画前，利奥许愿希望能有一个好朋友，并吹灭了生日蛋糕上的蜡烛。",
+          "zh": "在安迪面前，利奥许愿希望能有一个好朋友，并吹灭了生日蛋糕上的蜡烛。",
           "words": [
             {
               "w": "make a wish",
@@ -3088,7 +3087,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "\"Because an angel (天使) does the [[38|magic]] to give me life after you paint me.\" Andy says.",
-          "zh": "“因为在你画完我之后，一位天使施展了魔法赋予了我生命。”安迪说。",
+          "zh": "“因为在你画完我之后，一位天使施展了魔法给了我生命。”安迪说。",
           "words": [
             {
               "w": "angel",
@@ -3123,7 +3122,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "With Andy's help, Leo practices painting day and night to become a(n) [[40|excellent]] painter.",
-          "zh": "在安迪的帮助下，利奥日以继夜地练习画画，成为了一名杰出的画家。",
+          "zh": "在安迪的帮助下，利奥日夜练习画画，想成为一名优秀的画家。",
           "words": [
             {
               "w": "excellent",
@@ -3135,7 +3134,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "They become famous and have much money.",
-          "zh": "他们出名了，也赚了很多钱。",
+          "zh": "他们出名了，也有了很多钱。",
           "words": [
             {
               "w": "famous",
@@ -3176,7 +3175,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "After that, all the [[42|villagers]] know about the magic painting and come to buy it, [[43|but]] Leo and Andy say no to all of them.",
-          "zh": "在那之后，所有的村民都知道了这幅神奇的画并纷纷前来购买，但利奥和安迪拒绝了所有人。",
+          "zh": "在那之后，所有的村民都知道了这幅神奇的画并来买它，但利奥和安迪拒绝了他们所有人。",
           "words": [
             {
               "w": "villager",
@@ -4433,7 +4432,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Finally, my school life is busy but really interesting.",
-          "zh": "最后，我的学校生活虽然忙碌，但真的非常有趣。",
+          "zh": "最后，我的学校生活虽然忙碌，但真的很有趣。",
           "words": [
             {
               "w": "finally",
@@ -4706,7 +4705,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "Finally, my school life is busy but really interesting.",
-            "zh": "最后，我的学校生活虽然忙碌，但真的非常有趣。",
+            "zh": "最后，我的学校生活虽然忙碌，但真的很有趣。",
             "pattern": "My school life is busy but really interesting.",
             "note": "校园生活类书信经典主题句，简洁地道。"
           }

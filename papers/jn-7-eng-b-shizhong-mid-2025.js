@@ -37,7 +37,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Rules of Our Community Library",
-          "zh": "社区图书馆规则",
+          "zh": "我们社区图书馆的规则",
           "words": [
             {
               "w": "community",
@@ -154,7 +154,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "If you lost them, you must <u>pay for</u> them.",
-          "zh": "如果你弄丢了，就必须照价赔偿。",
+          "zh": "如果你弄丢了，就必须赔偿。",
           "words": [
             {
               "w": "pay for",
@@ -512,7 +512,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The movie is not only exciting but also teaches important lessons about courage, friendship, and never giving up.",
-          "zh": "这部电影不仅扣人心弦，还传递了关于勇气、友谊和永不放弃的重要道理。",
+          "zh": "这部电影不仅令人兴奋，还教给人们关于勇气、友谊和永不放弃的重要道理。",
           "words": [
             {
               "w": "not only ... but also ...",
@@ -534,7 +534,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Ne Zha's story encourages young people to believe in themselves and work hard to make their dreams come true.",
-          "zh": "哪吒的故事鼓励年轻人相信自己，努力拼搏去实现梦想。",
+          "zh": "哪吒的故事鼓励年轻人相信自己，努力去实现自己的梦想。",
           "words": [
             {
               "w": "encourage",
@@ -556,7 +556,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The animation (动画) is colourful and full of action, making it a fun experience for everyone.",
-          "zh": "影片的动画色彩丰富、动作场面精彩纷呈，给每个人都带来了有趣的观影体验。",
+          "zh": "影片的动画色彩丰富，充满动作场面，让它对每个人来说都是一次有趣的体验。",
           "words": [
             {
               "w": "animation",
@@ -578,7 +578,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Ne Zha 2 is also a great way to learn about Chinese culture.",
-          "zh": "《哪吒 2》也是了解中华文化的绝佳途径。",
+          "zh": "《哪吒 2》也是了解中华文化的好方式。",
           "words": [
             {
               "w": "culture",
@@ -796,7 +796,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "30",
           "stem": "Why might watching *Ne Zha 2* help students learn about Chinese culture?",
-          "stemZh": "为什么观看《哪吒 2》能帮助学生了解中国文化？",
+          "stemZh": "为什么观看《哪吒 2》可能会帮助学生了解中国文化？",
           "options": [
             {
               "key": "A",
@@ -818,7 +818,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "因为它源自中国古代神话。",
             "B": "因为它是一个现代爱情故事。",
-            "C": "因为它只用中文配音。",
+            "C": "因为它只说中文。",
             "D": "因为它没有英文角色。"
           },
           "answer": "A",
@@ -929,7 +929,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "DeepSeek is a Chinese AI company that builds powerful computer programs to help people.",
-          "zh": "DeepSeek 是一家中国人工智能公司，致力于开发强大的计算机程序来帮助人们。",
+          "zh": "DeepSeek 是一家中国人工智能公司，开发强大的计算机程序来帮助人们。",
           "words": [
             {
               "w": "powerful",
@@ -970,7 +970,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "DeepSeek's newest model, DeepSeek-V3, is one of the smartest AI systems in the world.",
-          "zh": "DeepSeek 最新推出的模型 DeepSeek-V3 是世界上最聪明的人工智能系统之一。",
+          "zh": "DeepSeek 最新的模型 DeepSeek-V3 是世界上最聪明的人工智能系统之一。",
           "words": [
             {
               "w": "model",
@@ -1028,7 +1028,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Homework Helper: Solve a math problem? DeepSeek can explain solutions step by step.",
-          "zh": "作业帮手：要解数学题吗？DeepSeek 可以一步步讲解解题思路。",
+          "zh": "作业帮手：要解数学题吗？DeepSeek 可以一步步讲解解题方法。",
           "words": [
             {
               "w": "solve",
@@ -1119,13 +1119,13 @@ window.JINAN_PAPERS.push({
           "para": 6,
           "heading": true,
           "en": "• Why is DeepSeek Special?",
-          "zh": "为什么 DeepSeek 如此特别？",
+          "zh": "为什么 DeepSeek 特别？",
           "words": []
         },
         {
           "para": 6,
           "en": "Unlike some AI tools, DeepSeek is free to use and supports different languages, including English and Chinese.",
-          "zh": "与一些人工智能工具不同，DeepSeek 免费使用，并且支持包括英文和中文在内的多种语言。",
+          "zh": "与一些人工智能工具不同，DeepSeek 免费使用，并且支持包括英文和中文在内的不同的语言。",
           "words": [
             {
               "w": "unlike",
@@ -1142,7 +1142,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "It's also designed to be fast and accurate (精确的), making it great for students and teachers.",
-          "zh": "它还以快速且精确著称，非常适合学生和老师使用。",
+          "zh": "它还被设计得快速又精确，这使它非常适合学生和老师。",
           "words": [
             {
               "w": "accurate",
@@ -1202,7 +1202,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "一位好老师。",
-            "B": "一个有用的工具或帮手。",
+            "B": "一个有帮助的工具或人。",
             "C": "一台新电脑。",
             "D": "一本有意义的书。"
           },
@@ -1365,7 +1365,7 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "在一本科普/科学书里。",
+            "A": "在一本科学书里。",
             "B": "在一本烹饪杂志里。",
             "C": "在一份体育报纸里。",
             "D": "在一个时尚博客里。"
@@ -1668,7 +1668,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Let's take part in the \"Sports and Health Year\" activity and make sports a part of our daily life!",
-          "zh": "让我们积极参与“体育与健康年”活动，让运动成为日常生活的一部分吧！",
+          "zh": "让我们参加“体育与健康年”活动，让运动成为我们日常生活的一部分吧！",
           "words": [
             {
               "w": "daily life",
@@ -1851,7 +1851,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[42|Warm up]] It is important to warm up before you exercise.",
-          "zh": "【热身运动】锻炼前热身非常重要。",
+          "zh": "【热身运动】锻炼前热身很重要。",
           "words": [
             {
               "w": "warm up",
@@ -1863,7 +1863,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "You need to stretch your legs, arms, back and neck before you do any difficult activities like running.",
-          "zh": "在进行跑步等强度较大的活动之前，你需要拉伸双腿、双臂、背部和颈部。",
+          "zh": "在做任何像跑步这样有难度的活动之前，你需要拉伸双腿、双臂、背部和颈部。",
           "words": [
             {
               "w": "stretch",
@@ -1917,7 +1917,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[44|Big sale]] We have all kinds of fruits!",
-          "zh": "【大减价促销】我们店里有各种各样的水果！",
+          "zh": "【大减价促销】我们有各种各样的水果！",
           "words": [
             {
               "w": "all kinds of",
@@ -1929,7 +1929,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The fruits in our shop are very cheap!",
-          "zh": "店里的水果非常便宜！",
+          "zh": "我们店里的水果非常便宜！",
           "words": [
             {
               "w": "cheap",
@@ -1976,13 +1976,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "They are black and white. They have very short legs. They can walk on the ice and swim in the sea.",
-          "zh": "它们通体黑白相间，长着很短的腿，能在冰上行走，也能在海里游泳。",
+          "zh": "它们是黑白相间的。它们的腿很短。它们能在冰上行走，也能在海里游泳。",
           "words": []
         },
         {
           "para": 5,
           "en": "They are big birds, but they can't fly. They eat fish.",
-          "zh": "它们是大型鸟类却不会飞，以鱼为食。",
+          "zh": "它们是大鸟，但是不会飞。它们吃鱼。",
           "words": []
         },
         {
@@ -2561,7 +2561,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I am afraid of my neighbour, Mrs. White.",
-          "zh": "我很害怕我的邻居怀特夫人。",
+          "zh": "我害怕我的邻居怀特夫人。",
           "words": [
             {
               "w": "be afraid of",
@@ -2578,7 +2578,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "She looks unfriendly. Everyone says that she doesn't like the children.",
-          "zh": "她看起来不太友善，大家都说她不喜欢孩子。",
+          "zh": "她看起来不友善，大家都说她不喜欢孩子。",
           "words": [
             {
               "w": "unfriendly",
@@ -2602,7 +2602,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I walk into her garden slowly. I am nervous (紧张的).",
-          "zh": "我慢慢走进她的花园，心里非常紧张。",
+          "zh": "我慢慢走进她的花园，我很紧张。",
           "words": [
             {
               "w": "nervous",
@@ -2614,7 +2614,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Suddenly I see a tall woman walking to me. It is Mrs. White.",
-          "zh": "突然我看见一位高个子女士朝我走来，正是怀特夫人。",
+          "zh": "突然我看见一位高个子女士朝我走来，是怀特夫人。",
           "words": [
             {
               "w": "suddenly",
@@ -2644,7 +2644,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I say yes and we'll never do it again.",
-          "zh": "我说是的，并保证以后再也不会这样了。",
+          "zh": "我说是的，还说我们再也不会这样做了。",
           "words": []
         },
         {
@@ -3451,7 +3451,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "66",
           "stem": "Tom's room is always ________ (tidy) with clothes everywhere.",
-          "stemZh": "汤姆的房间里衣服扔得满地都是，总是______。",
+          "stemZh": "汤姆的房间总是______ (tidy)，到处都是衣服。",
           "answer": "untidy",
           "accept": [
             "untidy"
@@ -3509,7 +3509,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "67",
           "stem": "Our English teacher is very strict, but ________ (their) are not.",
-          "stemZh": "我们的英语老师非常严格，但是______不严格。",
+          "stemZh": "我们的英语老师非常严格，但是______ (their) 不严格。",
           "answer": "theirs",
           "accept": [
             "theirs"
@@ -3572,7 +3572,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "68",
           "stem": "Sometimes I have eggs and ________ (bean) for breakfast.",
-          "stemZh": "有时我早餐吃鸡蛋和______。",
+          "stemZh": "有时我早餐吃鸡蛋和______ (bean)。",
           "answer": "beans",
           "accept": [
             "beans"
@@ -3630,7 +3630,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "69",
           "stem": "Yaming's dad ________ (watch) dragon boat races on TV right now.",
-          "stemZh": "亚明的爸爸此刻正______在电视上看龙舟比赛。",
+          "stemZh": "亚明的爸爸此刻______ (watch) 电视上的龙舟比赛。",
           "answer": "is watching",
           "accept": [
             "is watching"
@@ -3698,7 +3698,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "70",
           "stem": "My father encourages me ________ (practise) the piano three times a week.",
-          "stemZh": "我父亲鼓励我每周______三次钢琴。",
+          "stemZh": "我父亲鼓励我每周______ (practise) 三次钢琴。",
           "answer": "to practise",
           "accept": [
             "to practise",
@@ -4262,7 +4262,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It helps me stay strong and energetic. Exercise also makes me feel happy and focused in school.",
-          "zh": "它帮助我保持强壮和精力充沛。锻炼也让我感到开心，并在学校里更专注。",
+          "zh": "它帮助我保持强壮和精力充沛。锻炼也让我在学校里感到开心和专注。",
           "words": [
             {
               "w": "energetic",
@@ -4500,7 +4500,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "It helps me stay strong and energetic. Exercise also makes me feel happy and focused in school.",
-            "zh": "它帮助我保持强壮和精力充沛。锻炼也让我感到开心，并在学校里更专注。",
+            "zh": "它帮助我保持强壮和精力充沛。锻炼也让我在学校里感到开心和专注。",
             "pattern": "help sb. stay + adj. / make sb. feel + adj.",
             "note": "从身体健康与学习专注度双维度展开锻炼益处，避免单调重复。"
           },

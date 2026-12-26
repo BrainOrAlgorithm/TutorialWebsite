@@ -83,11 +83,6 @@ window.JINAN_PAPERS.push({
               "w": "aunt",
               "pos": "n.",
               "zh": "姑母；姨母；伯母；婶母；舅母"
-            },
-            {
-              "w": "cousin",
-              "pos": "n.",
-              "zh": "堂（表）兄弟姐妹"
             }
           ]
         }
@@ -288,7 +283,7 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "Peter 是 Anna 的表兄（弟）。",
+            "A": "Peter 是 Anna 的堂（表）兄弟。",
             "B": "Kate 是 Sally 的妈妈。",
             "C": "Mary 是 Alan 的女儿。",
             "D": "Paul 是 Jenny 的丈夫。"
@@ -347,7 +342,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Hello, boys and girls!",
-          "zh": "大家好，同学们！",
+          "zh": "你们好，男孩们、女孩们！",
           "words": []
         },
         {
@@ -359,7 +354,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Here is my information card.",
-          "zh": "这是我的个人信息卡。",
+          "zh": "这是我的信息卡。",
           "words": [
             {
               "w": "information card",
@@ -413,7 +408,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Family: Mum: Jenny White; Dad: Mike White — English teachers at Bright Hill School",
-          "zh": "家庭成员：妈妈 Jenny White；爸爸 Mike White —— 均为 Bright Hill School 的英语老师",
+          "zh": "家庭成员：妈妈 Jenny White；爸爸 Mike White —— 均为光明山学校的英语老师",
           "words": [
             {
               "w": "English teacher",
@@ -450,9 +445,9 @@ window.JINAN_PAPERS.push({
           "zh": "电话：458822；电子邮箱：Davewhite@163.com",
           "words": [
             {
-              "w": "phone number",
-              "pos": "n. phr.",
-              "zh": "电话号码"
+              "w": "phone",
+              "pos": "n.",
+              "zh": "电话"
             }
           ]
         }
@@ -811,7 +806,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "They're all from D & T Store.",
-          "zh": "它们都是从 D & T 商店买的。",
+          "zh": "它们都来自 D & T 商店。",
           "words": [
             {
               "w": "store",
@@ -859,7 +854,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "For lunch, I have some rice with chicken and vegetables.",
-          "zh": "午餐我吃米饭配鸡肉和蔬菜。",
+          "zh": "午餐我吃一些米饭，配鸡肉和蔬菜。",
           "words": [
             {
               "w": "lunch",
@@ -1094,10 +1089,10 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "书店",
-            "B": "服装店",
-            "C": "食品店",
-            "D": "体育用品店"
+            "A": "图书",
+            "B": "服装",
+            "C": "食品",
+            "D": "体育用品"
           },
           "answer": "D",
           "score": 2,
@@ -1138,8 +1133,8 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "去体育馆。",
             "B": "去 D&T 商店。",
-            "C": "给她写一封纸质信。",
-            "D": "加她为微信好友。"
+            "C": "给她写一封信。",
+            "D": "成为她的微信好友。"
           },
           "answer": "D",
           "score": 2,
@@ -1238,7 +1233,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "You will also see that there are a lot of different activities and centers in the room.",
-          "zh": "你还会看到教室里有许多不同的活动与功能中心。",
+          "zh": "你还会看到教室里有许多不同的活动和中心。",
           "words": [
             {
               "w": "activity",
@@ -1255,7 +1250,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "We have math and science centers, our own library and reading center, a computer center and area for hands-on activities area to challenge (挑战) us and make learning fun.",
-          "zh": "我们有数学和科学中心、我们自己的图书与阅读中心、电脑中心以及动手实践活动区，用来挑战自我、让学习充满乐趣。",
+          "zh": "我们有数学和科学中心、我们自己的图书角和阅读中心、电脑中心以及动手实践活动区，用来挑战我们，并让学习变得有趣。",
           "words": [
             {
               "w": "hands-on",
@@ -1290,7 +1285,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "As you can see we have our own fireplace for those cold days.",
-          "zh": "正如你所见，我们在寒冷的日子里还有自己的壁炉。",
+          "zh": "正如你所见，我们有自己的壁炉，供那些寒冷的日子使用。",
           "words": [
             {
               "w": "fireplace",
@@ -1319,7 +1314,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "We use technology in our classroom.",
-          "zh": "我们在教室里使用科技设备。",
+          "zh": "我们在教室里使用科技。",
           "words": [
             {
               "w": "technology",
@@ -1331,7 +1326,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Our students learn how to use electronic encyclopedias (电子百科全书) for projects, as well as learn how to use office software (软件) for writing reports.",
-          "zh": "学生们学习使用电子百科全书来做课题项目，还学习使用办公软件来撰写报告。",
+          "zh": "我们的学生学习如何使用电子百科全书来做课题项目，还学习如何使用办公软件来写报告。",
           "words": [
             {
               "w": "electronic encyclopedia",
@@ -1375,7 +1370,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Somewhere back there next to the door is our teacher's desk.",
-          "zh": "在后面靠近门的地方是我们老师的讲台。",
+          "zh": "在后面的某个地方，紧挨着门的，是我们老师的讲桌。",
           "words": [
             {
               "w": "next to",
@@ -1469,7 +1464,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "47",
           "stem": "Where is the teacher's desk?",
-          "stemZh": "老师的办公桌（讲台）在哪里？",
+          "stemZh": "老师的讲桌在哪里？",
           "options": [
             {
               "key": "A",
@@ -1489,8 +1484,8 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "在教室前面。",
-            "B": "在教室后面。",
+            "A": "在教室里的前面。",
+            "B": "在教室里的后面。",
             "C": "在教室中间。",
             "D": "在教室门后面。"
           },
@@ -1511,7 +1506,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "48",
           "stem": "What can help make the classroom warm?",
-          "stemZh": "什么东西能帮助教室保持温暖？",
+          "stemZh": "什么东西能帮助让教室变暖和？",
           "options": [
             {
               "key": "A",
@@ -1576,7 +1571,7 @@ window.JINAN_PAPERS.push({
             "A": "为了玩游戏。",
             "B": "为了写报告。",
             "C": "为了做课题项目。",
-            "D": "为了挑战自己。"
+            "D": "为了挑战我们自己。"
           },
           "answer": "C",
           "score": 2,
@@ -1769,7 +1764,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He and my grandma live with us.",
-          "zh": "他和奶奶和我们住在一起。",
+          "zh": "他和我奶奶跟我们住在一起。",
           "words": [
             {
               "w": "live with",
@@ -2017,7 +2012,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "A",
           "text": "Oh, that's the bell.",
-          "zh": "哦，上课铃响了。"
+          "zh": "哦，铃响了。"
         },
         {
           "key": "B",
@@ -2191,7 +2186,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 13,
           "en": "David: [[60|Oh, that's the bell.]] I have science now. Bye.",
-          "zh": "David：哦，上课铃响了。我现在有科学课。再见。",
+          "zh": "David：哦，铃响了。我现在有科学课。再见。",
           "words": [
             {
               "w": "bell",
@@ -2463,7 +2458,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I'm [[66|sure]] he will study English well.",
-          "zh": "我相信他一定会把英语学好的。",
+          "zh": "我确信他会把英语学好。",
           "words": [
             {
               "w": "be sure",
@@ -3011,13 +3006,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "It is a big school with many trees and flowers.",
-          "zh": "这是一所种着许多花草树木的大校园。",
+          "zh": "这是一所很大的学校，有许多树和花。",
           "words": []
         },
         {
           "para": 2,
           "en": "Here is a map of Emily's school.",
-          "zh": "这是 Emily 学校的平面图。",
+          "zh": "这是 Emily 学校的地图。",
           "words": []
         },
         {
@@ -3057,7 +3052,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "5. Office building · 6. Art and music building · 7. Playground · 8. Dining halls",
-          "zh": "5. 办公楼　6. 艺体/艺术与音乐楼　7. 操场　8. 食堂（餐厅）",
+          "zh": "5. 办公楼　6. 艺术与音乐楼　7. 操场　8. 食堂（餐厅）",
           "words": [
             {
               "w": "office building",
@@ -3438,7 +3433,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "76",
           "stem": "Lin Hai's favorite color ____________ (be) blue.",
-          "stemZh": "林海最喜欢的颜色______蓝色。",
+          "stemZh": "林海最喜欢的颜色______ (be) 蓝色。",
           "answer": "is",
           "accept": [
             "is"
@@ -3495,7 +3490,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "77",
           "stem": "—Who is Mr Smith?\n—He's ____________ (Chen Jie) class teacher.",
-          "stemZh": "——史密斯先生是谁？\n——他是______（陈洁的）班主任。",
+          "stemZh": "——史密斯先生是谁？\n——他是______ (Chen Jie) 班主任。",
           "answer": "Chen Jie's",
           "accept": [
             "Chen Jie's"
@@ -3662,7 +3657,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "80",
           "stem": "My uncle ____________ (have) a farm. There are many kinds of animals on his farm.",
-          "stemZh": "我叔叔______（有）一个农场。他的农场里有很多种动物。",
+          "stemZh": "我叔叔______ (have) 一个农场。他的农场里有很多种动物。",
           "answer": "has",
           "accept": [
             "has"
@@ -3744,7 +3739,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "81",
           "stem": "连词组句：name, may, your, I, have (?)",
-          "stemZh": "连词组句：name（名字）、may（可以）、your（你的）、I（我）、have（知道；拥有） (?)",
+          "stemZh": "连词组句：name（名字）、may（可以）、your（你的）、I（我）、have（有；拥有） (?)",
           "answer": "May I have your name?",
           "accept": [
             "May I have your name?"
@@ -4111,7 +4106,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In the middle of the school is a big playground.",
-          "zh": "学校正中央是一个大操场。",
+          "zh": "学校中间是一个大操场。",
           "words": [
             {
               "w": "in the middle of",
@@ -4211,7 +4206,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Let me know about your school. Write to me soon.",
-          "zh": "也让我了解一下你的学校吧。请尽快给我回信。",
+          "zh": "让我了解一下你的学校吧。请尽快给我写信。",
           "words": [
             {
               "w": "write to sb.",
@@ -4426,7 +4421,7 @@ window.JINAN_PAPERS.push({
         "keySentences": [
           {
             "en": "In the middle of the school is a big playground.",
-            "zh": "学校正中央是一个大操场。",
+            "zh": "学校中间是一个大操场。",
             "pattern": "方位介词短语 + be + 主语.",
             "note": "方位倒装句，用来替换单调的 There is...，瞬间提升文章句式丰富度。"
           },

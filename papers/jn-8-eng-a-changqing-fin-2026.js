@@ -313,7 +313,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "There are some differences, though I'm smarter than David.",
-          "zh": "我们之间也有一些不同，比如我比戴维聪明。",
+          "zh": "不过，我们之间有一些不同。我比戴维聪明。",
           "words": [
             {
               "w": "difference",
@@ -349,7 +349,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It's not necessary (必要的) to be the same.",
-          "zh": "没必要完全一样。",
+          "zh": "没有必要一样。",
           "words": [
             {
               "w": "necessary",
@@ -667,7 +667,7 @@ window.JINAN_PAPERS.push({
               "hairstyle n. 发型"
             ]
           },
-          "stemZh": "鲍勃可能长什么样？"
+          "stemZh": "鲍勃很可能长什么样？"
         },
         {
           "id": "30",
@@ -1209,7 +1209,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Companies are developing reusable rockets that can reduce (降低) the cost of space travel.",
-          "zh": "许多公司正在研发可重复使用的火箭，这能降低太空旅行的成本。",
+          "zh": "有公司正在研发可重复使用的火箭，这能降低太空旅行的成本。",
           "words": [
             {
               "w": "develop",
@@ -1253,7 +1253,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "During the trip, they will fly around the Earth, see the beautiful blue planet from space, and even experience weightlessness-floating like astronauts!",
-          "zh": "旅途中，他们将绕地球飞行，从太空俯瞰这颗美丽的蓝色星球，甚至还能体验失重——像宇航员一样漂浮在空中！",
+          "zh": "旅途中，他们将绕地球飞行，从太空看这颗美丽的蓝色星球，甚至还能体验失重——像宇航员一样漂浮在空中！",
           "words": [
             {
               "w": "experience",
@@ -1310,7 +1310,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Later, it may become a stop for people traveling to Mars.",
-          "zh": "以后，它还可能成为人们前往火星的中转站。",
+          "zh": "以后，它可能成为人们前往火星的中转站。",
           "words": [
             {
               "w": "Mars",
@@ -1363,7 +1363,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It can be dangerous because of radiation (辐射) and unexpected problems in space.",
-          "zh": "由于太空中的辐射和突发状况，它可能存在危险。",
+          "zh": "由于太空中的辐射和意想不到的问题，它可能有危险。",
           "words": [
             {
               "w": "radiation",
@@ -1380,7 +1380,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Travelers will need to train hard to get used to the space environment.",
-          "zh": "旅行者需要刻苦训练，以适应太空环境。",
+          "zh": "旅行者将需要刻苦训练，以适应太空环境。",
           "words": [
             {
               "w": "train",
@@ -1426,7 +1426,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "It will help us learn more about the universe and bring people closer to the stars.",
-          "zh": "它将帮助我们更多地了解宇宙，让人类离星辰更近一步。",
+          "zh": "它将帮助我们更多地了解宇宙，让人们离星星更近。",
           "words": [
             {
               "w": "universe",
@@ -1680,7 +1680,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "A recent study finds that grey squirrels are making red squirrels' lives more difficult in the UK.",
-          "zh": "最近的一项研究发现，在英国，灰松鼠正让红松鼠的生存变得更加艰难。",
+          "zh": "最近的一项研究发现，在英国，灰松鼠正让红松鼠的生活变得更加艰难。",
           "words": [
             {
               "w": "recent",
@@ -1824,7 +1824,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "This disease does not hurt grey squirrels, but it is very dangerous to red squirrels.",
-          "zh": "这种病不会伤害灰松鼠，但对红松鼠却极其危险。",
+          "zh": "这种病不会伤害灰松鼠，但对红松鼠却非常危险。",
           "words": []
         },
         {
@@ -1883,7 +1883,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The tool helps red squirrels get to special feeding boxes.",
-          "zh": "这个工具帮助红松鼠进入专门的喂食箱。",
+          "zh": "这个工具帮助红松鼠到达专门的喂食箱。",
           "words": []
         },
         {
@@ -1907,7 +1907,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The food stops them from having babies.",
-          "zh": "这种食物能阻止它们繁衍幼崽。",
+          "zh": "这种食物能阻止它们生育后代。",
           "words": []
         },
         {
@@ -1931,7 +1931,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Maybe one day, red squirrels will live in all UK forests again.",
-          "zh": "也许有一天，红松鼠会再次生活在全英国的森林里。",
+          "zh": "也许有一天，红松鼠会再次生活在英国所有的森林里。",
           "words": []
         }
       ]
@@ -1994,7 +1994,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "E",
           "text": "Body language can say more than words sometimes.",
-          "zh": "肢体语言有时比言语更能说明问题。"
+          "zh": "肢体语言有时能比话语表达得更多。"
         },
         {
           "key": "F",
@@ -2227,7 +2227,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "For example, if you want to ask your classmate for help, you can say \"Could you please help me with my math homework?\" instead of \"I need your help.\"",
-          "zh": "例如，如果你想请同学帮忙，你可以说“请你帮我看看数学作业好吗？”，而不是只说“我需要你的帮助。”",
+          "zh": "例如，如果你想请同学帮忙，你可以说“你能在数学作业上帮帮我吗？”，而不是说“我需要你的帮助。”",
           "words": [
             {
               "w": "instead of",
@@ -2256,13 +2256,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[44|Body language can say more than words sometimes.]]",
-          "zh": "肢体语言有时比言语更能说明问题。",
+          "zh": "肢体语言有时能比话语表达得更多。",
           "words": []
         },
         {
           "para": 4,
           "en": "A smile can make others feel warm, and an open posture (姿势) can show that you are friendly.",
-          "zh": "微笑能让别人感到温暖，舒展开放的姿势能表现出你的友善。",
+          "zh": "微笑能让别人感到温暖，开放的姿势能表现出你的友善。",
           "words": [
             {
               "w": "posture",
@@ -2309,7 +2309,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "When you disagree with someone, don't argue with them loudly.",
-          "zh": "当你和别人意见不合时，不要大声争吵。",
+          "zh": "当你和别人意见不合时，不要和他们大声争吵。",
           "words": [
             {
               "w": "disagree",
@@ -3591,7 +3591,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "That means a(n) [[64|old]] horse knows the way back.",
-          "zh": "意思就是老马识途。",
+          "zh": "那意思就是老马知道回去的路。",
           "words": []
         },
         {
@@ -3626,7 +3626,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "It is sure that we can have these friends for more years.",
-          "zh": "相信未来很多年我们都能拥有这些好朋友。",
+          "zh": "可以肯定的是，在未来更多的年月里，我们都能拥有这些朋友。",
           "words": []
         }
       ]
@@ -3688,7 +3688,7 @@ window.JINAN_PAPERS.push({
               "take a break 休息一下"
             ]
           },
-          "stemZh": "他邀请蚂蚁______ (take) 休息一下并和他聊聊天，但蚂蚁拒绝了。"
+          "stemZh": "他邀请蚂蚁______ (take) 休息一下并和他聊天，但蚂蚁拒绝了。"
         },
         {
           "id": "67",
@@ -3765,7 +3765,7 @@ window.JINAN_PAPERS.push({
               "have a picnic 去野餐"
             ]
           },
-          "stemZh": "咱们去野餐吧！"
+          "stemZh": "咱们来______次野餐吧！"
         },
         {
           "id": "71",
@@ -3785,7 +3785,7 @@ window.JINAN_PAPERS.push({
               "happily adv. 开心地"
             ]
           },
-          "stemZh": "蟋蟀沉默了一会儿，但随后他又______ (happy) 跳着舞走开了。"
+          "stemZh": "蟋蟀沉默了一会儿，但随后他______ (happy) 跳着舞走开了。"
         },
         {
           "id": "72",
@@ -3823,7 +3823,7 @@ window.JINAN_PAPERS.push({
               "windy adj. 多风的；刮风的"
             ]
           },
-          "stemZh": "秋天到了，天气变得凉爽且______ (wind)。"
+          "stemZh": "秋天来了，天气变得凉爽而______ (wind)。"
         },
         {
           "id": "74",
@@ -3843,7 +3843,7 @@ window.JINAN_PAPERS.push({
               "than ever 比以往任何时候"
             ]
           },
-          "stemZh": "她想收集比以往______ (much) 木柴。"
+          "stemZh": "她想收集比以往______ (much) 的木柴。"
         },
         {
           "id": "75",
@@ -3912,13 +3912,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The grasshopper was relaxing in the sun.",
-          "zh": "蟋蟀则在太阳下悠闲地休息。",
+          "zh": "蟋蟀在太阳下放松。",
           "words": []
         },
         {
           "para": 1,
           "en": "He invited the ant [[66|to take]] a break and talk with him, but the ant refused.",
-          "zh": "他邀请蚂蚁休息一下并陪他聊天，但蚂蚁拒绝了。",
+          "zh": "他邀请蚂蚁休息一下并和他聊天，但蚂蚁拒绝了。",
           "words": [
             {
               "w": "invite",
@@ -3959,7 +3959,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "A few weeks later, summer was almost at an end.",
-          "zh": "几周后，夏天几乎快要结束了。",
+          "zh": "几周后，夏天快要结束了。",
           "words": [
             {
               "w": "at an end",
@@ -4060,7 +4060,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "The grasshopper was silent for a while, but then he [[71|happily]] danced away.",
-          "zh": "蟋蟀沉默了一会儿，但随后他又开心地跳着舞走开了。",
+          "zh": "蟋蟀沉默了一会儿，但随后他开心地跳着舞走开了。",
           "words": [
             {
               "w": "silent",
@@ -4112,7 +4112,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "The poor ant had to fight her way through the wind.",
-          "zh": "可怜的蚂蚁不得不顶着寒风艰难前行。",
+          "zh": "可怜的蚂蚁不得不顶着风艰难前行。",
           "words": [
             {
               "w": "fight one's way",
@@ -4154,7 +4154,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 11,
           "en": "If I rest and sing with you now, I [[75|will spend]] the winter with nothing but cold wind.\"",
-          "zh": "如果我现在和你一起休息唱歌，我就只能伴着寒风度过冬天了。”",
+          "zh": "如果我现在和你一起休息唱歌，我就会在只有寒风相伴的情况下度过这个冬天。”",
           "words": [
             {
               "w": "spend",
@@ -4189,7 +4189,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 12,
           "en": "The poor grasshopper died quietly in the cold, singing nothing any more.",
-          "zh": "可怜的蟋蟀在寒冷中悄然死去，再也唱不出任何歌了。",
+          "zh": "可怜的蟋蟀在寒冷中安静地死去，再也唱不出任何歌了。",
           "words": [
             {
               "w": "quietly",
@@ -4772,7 +4772,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "As for me, I have two resolutions of my own.",
-          "zh": "至于我，我也有两条自己的新年决心。",
+          "zh": "至于我，我有自己的两个决心。",
           "words": [
             {
               "w": "as for",
@@ -4818,7 +4818,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "I believe if we stick to our plans, we will all become better in the coming year!",
-          "zh": "我相信只要我们坚持自己的计划，在新的一年里我们都会变得更好！",
+          "zh": "我相信如果我们坚持自己的计划，在即将到来的一年里我们都会变得更好！",
           "words": [
             {
               "w": "stick to",
@@ -5064,7 +5064,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "I believe if we stick to our plans, we will all become better in the coming year!",
-            "zh": "我相信只要我们坚持自己的计划，在新的一年里我们都会变得更好！",
+            "zh": "我相信如果我们坚持自己的计划，在即将到来的一年里我们都会变得更好！",
             "pattern": "I believe if + 一般现在时, 主语 + will + 动词原形",
             "note": "计划类、决心类作文的百搭收尾升华句。"
           }

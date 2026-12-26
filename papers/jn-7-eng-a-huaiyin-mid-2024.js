@@ -548,7 +548,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "It's a very big school with many modern buildings.",
-          "zh": "这是一所非常大的学校，有许多现代化的教学楼。",
+          "zh": "这是一所非常大的学校，有许多现代化的楼房。",
           "words": [
             {
               "w": "modern",
@@ -642,7 +642,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They also like doing sports, so they usually play basketball after school.",
-          "zh": "她们也喜欢做运动，所以放学后通常一起打篮球。",
+          "zh": "她们也喜欢做运动，所以放学后通常打篮球。",
           "words": [
             {
               "w": "do sports",
@@ -883,7 +883,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Uncle's Farm Information",
-          "zh": "叔叔的农场游玩须知",
+          "zh": "叔叔的农场信息",
           "words": [
             {
               "w": "information",
@@ -991,7 +991,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "⑤ Cook by yourself and enjoy the food.",
-          "zh": "⑤ 自己做饭并享用美食。",
+          "zh": "⑤ 自己做饭并享用食物。",
           "words": [
             {
               "w": "by yourself",
@@ -1032,7 +1032,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "You should pay(支付):",
-          "zh": "你需要支付的费用：",
+          "zh": "你应该付的钱：",
           "words": [
             {
               "w": "pay",
@@ -1187,7 +1187,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "38",
           "stem": "What is the gift according to(根据) the card?",
-          "stemZh": "根据卡片上的谜语，这份礼物是什么？",
+          "stemZh": "根据卡片，这份礼物是什么？",
           "options": [
             {
               "key": "A",
@@ -1346,7 +1346,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "He comes home and sees his dad and mom sitting at the table.",
-          "zh": "他回到家，看见爸爸妈妈正坐在餐桌旁。",
+          "zh": "他回到家，看见爸爸妈妈正坐在桌子旁。",
           "words": []
         },
         {
@@ -1496,7 +1496,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Tony looks for it in his room.",
-          "zh": "托尼在房间里四处寻找。",
+          "zh": "托尼在房间里找它。",
           "words": []
         },
         {
@@ -1811,7 +1811,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "But you should be careful about your body.",
-          "zh": "但你应该注意保护好自己的身体。",
+          "zh": "但你应该小心自己的身体。",
           "words": [
             {
               "w": "be careful about",
@@ -1823,7 +1823,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Your body works more slowly, so you shouldn't do lots of sports.",
-          "zh": "你的身体运转得更慢，所以你不应该做过量运动。",
+          "zh": "你的身体运转得更慢，所以你不应该做大量运动。",
           "words": [
             {
               "w": "slowly",
@@ -1847,13 +1847,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Drink water.",
-          "zh": "多喝水。",
+          "zh": "喝水。",
           "words": []
         },
         {
           "para": 2,
           "en": "It is often very dry(干燥的) in autumn and your body loses water easily.",
-          "zh": "秋天通常非常干燥，你的身体很容易流失水分。",
+          "zh": "秋天常常非常干燥，你的身体很容易流失水分。",
           "words": [
             {
               "w": "dry",
@@ -1870,7 +1870,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "So it is good to drink 500 ml of water two hours before you exercise.",
-          "zh": "因此在运动前两小时喝 500 毫升水是很有益的。",
+          "zh": "因此在运动前两小时喝 500 毫升水是有好处的。",
           "words": [
             {
               "w": "exercise",
@@ -1882,7 +1882,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "But be careful you cannot drink water after you finish your exercise.",
-          "zh": "但要小心，运动刚结束时不能立刻喝水。",
+          "zh": "但要小心，运动结束后你不能喝水。",
           "words": [
             {
               "w": "finish",
@@ -1900,7 +1900,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Warm up your body.",
-          "zh": "充分热身。",
+          "zh": "给身体热身。",
           "words": [
             {
               "w": "warm up",
@@ -1941,7 +1941,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It is cool outside and the air is much better.",
-          "zh": "外面很凉爽，空气也清新得多。",
+          "zh": "外面很凉爽，空气也好得多。",
           "words": [
             {
               "w": "cool",
@@ -1953,7 +1953,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "So outdoor activities like climbing hills, riding bikes and running or jogging are much fun.",
-          "zh": "因此爬山、骑自行车、跑步或慢跑等户外活动都充满乐趣。",
+          "zh": "因此爬山、骑自行车、跑步或慢跑等户外活动都很有乐趣。",
           "words": [
             {
               "w": "climb hills",
@@ -1970,7 +1970,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "These can help you lose more fat(脂肪), get you relaxed(放松的) and help you work well.",
-          "zh": "这些活动能帮你减掉更多脂肪、让你放松下来，还能帮助你更高效地学习工作。",
+          "zh": "这些活动能帮你减掉更多脂肪、让你放松下来，还能帮助你好好工作。",
           "words": [
             {
               "w": "fat",
@@ -2025,7 +2025,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "A",
           "text": "Nervously(紧张地), she opened it.",
-          "zh": "她紧张地打开了笔记本。"
+          "zh": "她紧张地打开了它。"
         },
         {
           "key": "B",
@@ -2142,7 +2142,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Emma's Adventure in the Library",
-          "zh": "艾玛的图书馆写作奇遇",
+          "zh": "艾玛的图书馆奇遇",
           "words": [
             {
               "w": "library",
@@ -2154,7 +2154,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "\"Oliver was awake at midnight.",
-          "zh": "“奥利弗半夜醒来。”",
+          "zh": "“半夜，奥利弗醒着。”",
           "words": [
             {
               "w": "awake",
@@ -2373,7 +2373,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "There were pages of new writing by different people!",
-          "zh": "里面竟多了好几页不同人续写的新内容！",
+          "zh": "里面有好几页不同的人写的新内容！",
           "words": [
             {
               "w": "page",
@@ -2574,7 +2574,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "是的，它是。",
             "B": "不是，它是我的中国象棋。",
-            "C": "是的，我是。",
+            "C": "是的，我这样做。",
             "D": "不是，它是我妈妈的。"
           },
           "answer": "B",
@@ -2684,7 +2684,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "A: [[52|Whose violin is it?]]",
-          "zh": "A：这是谁的小提琴？",
+          "zh": "A：它是谁的小提琴？",
           "words": [
             {
               "w": "whose",
@@ -2750,7 +2750,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "B: My father. [[55|He can play Chinese chess really well.]] He is a chess teacher in a school.",
-          "zh": "B：我爸爸。他中国象棋下得非常好。他是学校的象棋老师。",
+          "zh": "B：我爸爸。他中国象棋下得非常好。他是一所学校的象棋老师。",
           "words": []
         },
         {
@@ -3198,7 +3198,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Jane is a nice girl and she likes animals.",
-          "zh": "简是个善良的女孩，她很喜欢动物。",
+          "zh": "简是个善良的女孩，她喜欢动物。",
           "words": []
         },
         {
@@ -3221,7 +3221,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "She likes to watch the dogs.",
-          "zh": "她喜欢看那些小狗。",
+          "zh": "她喜欢看那些狗。",
           "words": []
         },
         {
@@ -3233,7 +3233,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "She often [[59|watches]] the dog play in the pet shop and forgets(忘记) the time.",
-          "zh": "她经常看着小狗在宠物店里玩耍，常常忘记了时间。",
+          "zh": "她经常看着那只狗在宠物店里玩耍，忘记了时间。",
           "words": [
             {
               "w": "watch ... do",
@@ -3256,7 +3256,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "One day her parents [[60|asked]] why she was late.",
-          "zh": "有一天，她的父母问她为什么回家这么晚。",
+          "zh": "有一天，她的父母问她为什么晚了。",
           "words": []
         },
         {
@@ -3297,13 +3297,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "When she got home, her mother showed her a big cake and her father gave her the little white dog from the pet shop.",
-          "zh": "当她回到家时，妈妈给她端出一个大蛋糕，爸爸把宠物店里那只小白狗送给了她。",
+          "zh": "当她回到家时，妈妈给她看了一个大蛋糕，爸爸把宠物店里那只小白狗送给了她。",
           "words": []
         },
         {
           "para": 2,
           "en": "She realized(意识到) that day was her [[63|birthday]].",
-          "zh": "她这才意识到那天是她的生日。",
+          "zh": "她意识到那天是她的生日。",
           "words": [
             {
               "w": "realize",
@@ -3315,7 +3315,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Jane was very [[64|happy]].",
-          "zh": "简开心极了。",
+          "zh": "简非常开心。",
           "words": []
         },
         {
@@ -3409,7 +3409,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "68",
           "stem": "You can find a garden with many kinds of ______ (flower) in it.",
-          "stemZh": "你可以在里面找到一个种着许多种______ (flower) 的花园。",
+          "stemZh": "你可以找到一个花园，里面有许多种______ (flower)。",
           "answer": "flowers",
           "accept": [
             "flowers"
@@ -3617,7 +3617,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "It is [[67|really]] beautiful.",
-          "zh": "它真的非常漂亮。",
+          "zh": "它真的很漂亮。",
           "words": [
             {
               "w": "really",
@@ -3629,7 +3629,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "You can find a garden with many kinds of [[68|flowers]] in it.",
-          "zh": "你可以在里面找到一个种着许多种花的花园。",
+          "zh": "你可以找到一个花园，里面有许多种花。",
           "words": [
             {
               "w": "garden",
@@ -3694,7 +3694,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The students need to use their ID cards to go into the computer room in the library.",
-          "zh": "学生们需要刷校园卡才能进入图书馆的微机室。",
+          "zh": "学生们需要用校园卡才能进入图书馆的微机室。",
           "words": [
             {
               "w": "ID card",
@@ -3747,7 +3747,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Would you like [[75|to come]] to my school?",
-          "zh": "你想来我的学校参观吗？",
+          "zh": "你想来我的学校吗？",
           "words": [
             {
               "w": "would like to do",
@@ -4218,7 +4218,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "My father is kind and loves Chinese chess.",
-          "zh": "我的爸爸很和蔼，喜欢下中国象棋。",
+          "zh": "我的爸爸很和蔼，很喜欢中国象棋。",
           "words": [
             {
               "w": "kind",

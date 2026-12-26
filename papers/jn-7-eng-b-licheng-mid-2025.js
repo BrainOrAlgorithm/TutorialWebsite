@@ -111,7 +111,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "杰克是怎么去上学的？",
           "optionsZh": {
             "A": "乘地铁。",
-            "B": "乘公交车/校车。",
+            "B": "乘公交车。",
             "C": "坐小汽车。",
             "D": "骑自行车。"
           }
@@ -315,7 +315,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "My teacher tells us Wearing uniforms makes us look tidy.",
-          "zh": "老师告诉我们穿校服会让我们看起来很整洁。",
+          "zh": "老师告诉我们穿校服会让我们看起来整洁。",
           "words": [
             {
               "w": "tidy",
@@ -703,7 +703,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Here is the new Lost and Found notice.",
-          "zh": "以下是最新一期失物招领告示。",
+          "zh": "这是新的失物招领告示。",
           "words": [
             {
               "w": "Lost and Found",
@@ -854,7 +854,7 @@ window.JINAN_PAPERS.push({
           "para": 5,
           "heading": true,
           "en": "Lost: A pair of black glasses (Kerry)",
-          "zh": "寻物启事：一副黑框眼镜（凯莉）",
+          "zh": "寻物启事：一副黑色眼镜（凯莉）",
           "words": [
             {
               "w": "a pair of",
@@ -866,7 +866,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "The glasses are round and black.",
-          "zh": "这副眼镜是圆形黑框的。",
+          "zh": "这副眼镜是圆形的，黑色的。",
           "words": []
         },
         {
@@ -1073,7 +1073,7 @@ window.JINAN_PAPERS.push({
             "A": "它使用像小提琴这样的现代乐器。",
             "B": "它的故事包含中国英雄和历史。",
             "C": "它通常在中国的博物馆里演出。",
-            "D": "演员穿着来自许多国家的彩色服装。"
+            "D": "演员穿着来自许多国家的色彩鲜艳的衣服。"
           }
         },
         {
@@ -1146,7 +1146,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The traditional Chinese opera (戏剧) is a kind of wonderful art.",
-          "zh": "中国传统戏剧是一种精彩的艺术。",
+          "zh": "中国传统戏曲是一种精彩的艺术。",
           "words": [
             {
               "w": "a kind of",
@@ -1170,7 +1170,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "It is like a colorful and magical world full of stories, music and beautiful clothes.",
-          "zh": "它就像一个充满故事、音乐和华美服饰的缤纷奇幻世界。",
+          "zh": "它就像一个多彩而神奇的世界，充满了故事、音乐和漂亮的衣服。",
           "words": [
             {
               "w": "magical",
@@ -1211,7 +1211,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In Beijing Opera, actors wear different colorful clothes.",
-          "zh": "在京剧中，演员们穿着各色鲜艳的戏服。",
+          "zh": "在京剧中，演员们穿着各种色彩鲜艳的衣服。",
           "words": [
             {
               "w": "actor",
@@ -1287,7 +1287,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "They are often about heroes, princesses and brave warriors (士兵).",
-          "zh": "它们常常讲述英雄、公主和英勇士兵的故事。",
+          "zh": "它们常常讲述英雄、公主和勇敢的士兵的故事。",
           "words": [
             {
               "w": "hero",
@@ -1309,7 +1309,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The actors use singing, dancing and special movements to tell the stories.",
-          "zh": "演员们通过演唱、舞蹈和特殊身段动作来演绎故事。",
+          "zh": "演员们用演唱、舞蹈和特殊的动作来讲述故事。",
           "words": [
             {
               "w": "movement",
@@ -1384,7 +1384,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "I'm sure you will be amazed by its beauty and magic.",
-          "zh": "我敢肯定，你一定会被它的美与魅力深深震撼。",
+          "zh": "我敢肯定，你会对它的美和神奇感到惊叹。",
           "words": [
             {
               "w": "be amazed by",
@@ -1478,10 +1478,10 @@ window.JINAN_PAPERS.push({
               "shape n. 形状；造型"
             ]
           },
-          "stemZh": "作者举出河南蛇形石块遗迹的例子是为了表明______。",
+          "stemZh": "作者举出河南石头蛇的例子是为了表明______。",
           "optionsZh": {
             "A": "蛇能与神对话",
-            "B": "蛇非常可怕",
+            "B": "蛇非常吓人",
             "C": "蛇非常重要",
             "D": "蛇能进入地下"
           }
@@ -1562,10 +1562,10 @@ window.JINAN_PAPERS.push({
               "anything is possible 一切皆有可能"
             ]
           },
-          "stemZh": "“蛇脱下旧‘外套’并长出新的一件”就像我们日常生活中的______。",
+          "stemZh": "“蛇会脱掉旧‘外套’，再长出一件新的”就像我们日常生活中的______。",
           "optionsZh": {
             "A": "学习骑自行车并每天练习",
-            "B": "向昨天说“再见”并迎接崭新的一天",
+            "B": "向昨天说“再见”并迎接新的一天",
             "C": "去动物园看大熊猫玩玩具",
             "D": "每天早上叠被子和擦书桌"
           }
@@ -1608,8 +1608,8 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "呼吁人们拯救蛇类",
             "B": "讲述十二生肖的故事",
-            "C": "展示蛇在中国文化中的含义",
-            "D": "介绍蛇的习性和栖息地"
+            "C": "展示蛇在中国的含义",
+            "D": "讲述蛇做什么、生活在哪里"
           }
         }
       ],
@@ -1626,7 +1626,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "The Meaning of Snakes in China",
-          "zh": "中国文化中蛇的寓意",
+          "zh": "蛇在中国的含义",
           "words": [
             {
               "w": "snake",
@@ -1674,7 +1674,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "They stand for (代表) strong power, new starts, and a magic bridge between people and gods.",
-          "zh": "它们代表着强大的力量、崭新的开端，以及人与神之间一座神奇的桥梁。",
+          "zh": "它们代表着强大的力量、新的开始，以及人与神之间一座神奇的桥梁。",
           "words": [
             {
               "w": "stand for",
@@ -1696,7 +1696,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "More than 2,000 years ago, people think snakes are very important, so they make beautiful snake shapes to show their great respect for gods or nature.",
-          "zh": "两千多年前，人们认为蛇非常重要，于是制作出精美的蛇形造型，以表达对神明或自然的崇高敬意。",
+          "zh": "两千多年前，人们认为蛇非常重要，于是制作出精美的蛇形造型，以表达对神明或自然的极大的敬意。",
           "words": [
             {
               "w": "shape",
@@ -1725,7 +1725,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "People from long ago use 2148 blue-green stones to make this snake.",
-          "zh": "远古先民用 2148 块蓝绿色的石块拼成了这条蛇。",
+          "zh": "很久以前的人们用 2148 块蓝绿色的石头做成了这条蛇。",
           "words": [
             {
               "w": "long ago",
@@ -1742,7 +1742,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Some people say it looks like a dragon, but maybe dragons come after snakes!",
-          "zh": "有人说它看起来像一条龙，不过也许龙的形象正是在蛇之后才出现的！",
+          "zh": "有人说它看起来像一条龙，不过也许龙是在蛇之后才出现的！",
           "words": [
             {
               "w": "dragon",
@@ -1783,7 +1783,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "This means they can walk between life and death (死亡).",
-          "zh": "这意味着它们能够在生与死之间自由往来。",
+          "zh": "这意味着它们能够在生与死之间行走。",
           "words": [
             {
               "w": "death",
@@ -1819,7 +1819,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "People love watching snakes change --- it makes them feel like anything is possible!",
-          "zh": "人们喜爱观察蛇的蜕变——这让他们觉得一切皆有可能！",
+          "zh": "人们很喜欢看蛇发生变化——这让他们觉得一切皆有可能！",
           "words": [
             {
               "w": "possible",
@@ -1849,7 +1849,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Snakes also join a special group of 12 animals, like tigers, rabbits and dragons.",
-          "zh": "蛇还加入了由 12 种动物组成的特别群体（十二生肖），与老虎、兔子和龙等并列。",
+          "zh": "蛇还加入了由 12 种动物组成的特别群体（十二生肖），里面有老虎、兔子和龙等。",
           "words": [
             {
               "w": "special",
@@ -1873,7 +1873,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "It's a magic symbol of change, new happy things and Chinese amazing story!",
-          "zh": "它是变革、美好新事物以及中华神奇故事的魔幻象征！",
+          "zh": "它是变化、新的快乐的事物和令人惊叹的中国故事的神奇象征！",
           "words": [
             {
               "w": "symbol",
@@ -1914,7 +1914,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "D",
           "text": "At that time, don't stay in them for too long.",
-          "zh": "在那时，不要在坏情绪中停留太久。"
+          "zh": "在那时，不要在其中停留太久。"
         },
         {
           "key": "E",
@@ -1924,12 +1924,12 @@ window.JINAN_PAPERS.push({
         {
           "key": "F",
           "text": "Just think about what we can learn from them.",
-          "zh": "只需想想我们能从错误中学到什么。"
+          "zh": "只需想想我们能从中学到什么。"
         },
         {
           "key": "G",
           "text": "It is important for us to enjoy these little things in our life.",
-          "zh": "对我们来说，享受生活中的这些点滴小事非常重要。"
+          "zh": "对我们来说，享受生活中的这些小事很重要。"
         }
       ],
       "questions": [
@@ -2092,7 +2092,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Everyone makes mistakes, so when we are not doing something right, it's easy for us to be angry.",
-          "zh": "每个人都会犯错，所以当我们把某件事没做好时，很容易生气。",
+          "zh": "每个人都会犯错，所以当我们有事情没做对时，我们很容易生气。",
           "words": [
             {
               "w": "make mistakes",
@@ -2110,7 +2110,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[42|Just think about what we can learn from them.]]",
-          "zh": "只需想想我们能从错误中学到什么。",
+          "zh": "只需想想我们能从中学到什么。",
           "words": [
             {
               "w": "think about",
@@ -2122,7 +2122,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Learning from mistakes can help us to be happy and better!",
-          "zh": "从错误中学习能够帮助我们变得更快乐、更优秀！",
+          "zh": "从错误中学习能够帮助我们快乐起来、变得更好！",
           "words": []
         },
         {
@@ -2140,7 +2140,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "When we do something not successfully, we can have bad feelings very easily.",
-          "zh": "当我们做某件事不够成功时，非常容易产生坏情绪。",
+          "zh": "当我们做某件事没有成功时，我们会很容易有坏情绪。",
           "words": [
             {
               "w": "successfully",
@@ -2157,13 +2157,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "And the bad feelings can be there and make us feel very sad.",
-          "zh": "而且这些坏情绪可能会萦绕不去，让我们感到非常难过。",
+          "zh": "而且这些坏情绪可能会留在那里，让我们感到非常难过。",
           "words": []
         },
         {
           "para": 5,
           "en": "[[44|At that time, don't stay in them for too long.]]",
-          "zh": "在那时，不要在坏情绪中停留太久。",
+          "zh": "在那时，不要在其中停留太久。",
           "words": [
             {
               "w": "at that time",
@@ -2211,7 +2211,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "We must say \"thank you\" to the things and people around us.",
-          "zh": "我们应当向身边的事物和人们说声“谢谢”。",
+          "zh": "我们必须向身边的事物和人们说声“谢谢”。",
           "words": [
             {
               "w": "around us",
@@ -2223,7 +2223,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "When someone gives us a real smile, we say \"thank you\"; when our mother makes us a good dinner, we say \"thank you\" ....",
-          "zh": "当别人向我们展露真诚的微笑时，我们说“谢谢”；当妈妈为我们做一顿丰盛的晚餐时，我们说“谢谢”……",
+          "zh": "当别人向我们展露真诚的微笑时，我们说“谢谢”；当妈妈为我们做一顿美味的晚餐时，我们说“谢谢”……",
           "words": [
             {
               "w": "real smile",
@@ -2235,7 +2235,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "[[45|It is important for us to enjoy these little things in our life.]]",
-          "zh": "对我们来说，享受生活中的这些点滴小事非常重要。",
+          "zh": "对我们来说，享受生活中的这些小事很重要。",
           "words": [
             {
               "w": "enjoy",
@@ -2490,7 +2490,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Sarah: Hi, Mike. [[46|Can I help you?]]",
-          "zh": "莎拉：嗨，迈克。我能帮你吗？",
+          "zh": "萨拉：嗨，迈克。我能帮你吗？",
           "words": []
         },
         {
@@ -2508,7 +2508,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Sarah: I'm not sure. You can ask that man over there.",
-          "zh": "莎拉：我不确定。你可以问问那边的那位男士。",
+          "zh": "萨拉：我不确定。你可以问问那边的那位男士。",
           "words": [
             {
               "w": "over there",
@@ -2567,7 +2567,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "Mike: Great! [[49|How can I get there?]]",
-          "zh": "迈克：太好了！我怎么去那里呢？",
+          "zh": "迈克：太好了！我怎么才能到那里？",
           "words": []
         },
         {
@@ -3179,7 +3179,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "He gives it some milk to drink and even makes a [[55|warm]] bed for it.",
-          "zh": "他给它喝牛奶，甚至还为它铺了一张温暖的小床。",
+          "zh": "他给它喝牛奶，甚至还为它铺了一张温暖的床。",
           "words": [
             {
               "w": "warm",
@@ -3297,7 +3297,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Noi knows it is the right thing to do, [[60|but]] it's hard to say goodbye.",
-          "zh": "诺伊知道这是应该做的正确之事，但要说再见实在太难了。",
+          "zh": "诺伊知道这样做是对的，但要说再见很难。",
           "words": [
             {
               "w": "say goodbye",
@@ -3352,7 +3352,7 @@ window.JINAN_PAPERS.push({
               "make friends with 与……交朋友"
             ]
           },
-          "stemZh": "考拉对我们非常友好。我们都想和它们交朋友。"
+          "stemZh": "考拉对我们非常______ (friend)。我们都想和它们交朋友。"
         },
         {
           "id": "62",
@@ -3373,7 +3373,7 @@ window.JINAN_PAPERS.push({
               "mine pron. 我的（名物代）"
             ]
           },
-          "stemZh": "这是她的手提包。它和我的不同。"
+          "stemZh": "这是她的手提包。它和______ (I) 不同。"
         },
         {
           "id": "63",
@@ -3394,7 +3394,7 @@ window.JINAN_PAPERS.push({
               "too much 太多（修饰不可数名词）"
             ]
           },
-          "stemZh": "我甚至周末都不能休息，因为我有太多作业要做。"
+          "stemZh": "我甚至周末都不能休息，______我有太多作业要做。"
         },
         {
           "id": "64",
@@ -3414,7 +3414,7 @@ window.JINAN_PAPERS.push({
               "eating habits 饮食习惯"
             ]
           },
-          "stemZh": "我最好的朋友有一些良好的饮食习惯。"
+          "stemZh": "我最好的朋友有一些良好的饮食______ (habit)。"
         },
         {
           "id": "65",
@@ -3435,7 +3435,7 @@ window.JINAN_PAPERS.push({
               "improve v. 提高；改善"
             ]
           },
-          "stemZh": "我的老师总是鼓励我提高我的数学技能。"
+          "stemZh": "我的老师总是鼓励我______ (improve) 我的数学技能。"
         },
         {
           "id": "66",
@@ -3456,7 +3456,7 @@ window.JINAN_PAPERS.push({
               "river bank 河岸"
             ]
           },
-          "stemZh": "这位老人沿着河岸静静地散步。"
+          "stemZh": "这位老人沿着河岸______ (quiet) 散步。"
         },
         {
           "id": "67",
@@ -3477,7 +3477,7 @@ window.JINAN_PAPERS.push({
               "people of all ages 各个年龄段的人"
             ]
           },
-          "stemZh": "《哪吒》是一部相当有趣的电影。各个年龄段的人都喜爱它。"
+          "stemZh": "《哪吒》是______相当有趣的电影。各个年龄段的人都喜爱它。"
         },
         {
           "id": "68",
@@ -3498,7 +3498,7 @@ window.JINAN_PAPERS.push({
               "remember to do sth. 记得要去做某事"
             ]
           },
-          "stemZh": "艾玛，离开教室时记得关灯。"
+          "stemZh": "艾玛，离开教室时记得______灯。"
         },
         {
           "id": "69",
@@ -3519,7 +3519,7 @@ window.JINAN_PAPERS.push({
               "care v. 在意；关心"
             ]
           },
-          "stemZh": "她的房间很凌乱，但她并不在意。"
+          "stemZh": "她的房间很______ (tidy)，但她并不在意。"
         },
         {
           "id": "70",
@@ -3540,7 +3540,7 @@ window.JINAN_PAPERS.push({
               "kind adj. 和蔼的；友善的"
             ]
           },
-          "stemZh": "格林先生是一位和蔼的老师，我们班每个人都尊敬他。"
+          "stemZh": "格林先生是一位和蔼的老师，我们班每个人都______ (respect) 他。"
         }
       ],
       "translation": [
@@ -4216,7 +4216,8 @@ window.JINAN_PAPERS.push({
                 "有时"
               ]
             ]
-          }
+          },
+          "stemZh": "汉译英：我有时和埃拉（Ella）一起打羽毛球。"
         },
         {
           "id": "78",
@@ -4473,7 +4474,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Keep Safe in Our Life",
-          "zh": "在生活中守护安全",
+          "zh": "在生活中保持安全",
           "words": [
             {
               "w": "keep safe",
@@ -4556,7 +4557,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Second, food safety matters a lot.",
-          "zh": "其次，食品安全至关重要。",
+          "zh": "其次，食品安全非常重要。",
           "words": [
             {
               "w": "matter",
@@ -4568,7 +4569,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "We should eat fresh vegetables and fruit, and never buy junk food from dirty street stalls.",
-          "zh": "我们应该吃新鲜的蔬菜和水果，绝不从不卫生的路边摊购买垃圾食品。",
+          "zh": "我们应该吃新鲜的蔬菜和水果，绝不要在脏的路边摊买垃圾食品。",
           "words": [
             {
               "w": "junk food",
@@ -4626,7 +4627,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Don't play too hard or hurt ourselves.",
-          "zh": "不要运动过猛，以免弄伤自己。",
+          "zh": "不要运动得太猛，也不要弄伤自己。",
           "words": [
             {
               "w": "hurt oneself",

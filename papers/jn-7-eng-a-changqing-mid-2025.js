@@ -421,7 +421,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I am new here.",
-          "zh": "我是新来这里的。",
+          "zh": "我是新来的。",
           "words": [
             {
               "w": "new",
@@ -710,7 +710,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "以下哪一项是正确的？",
           "optionsZh": {
             "A": "埃玛十四岁了。",
-            "B": "露丝会做生日贺卡。",
+            "B": "露丝可以做一张生日贺卡。",
             "C": "奶奶生日那天能收到一件新毛衣。",
             "D": "这些孩子想让奶奶开心。"
           }
@@ -836,7 +836,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "\"But we can't sing well,\" says Ruth, \"and Grandma is good at singing.\"",
-          "zh": "“可是我们唱得不好，”露丝说，“而且奶奶很擅长唱歌。”",
+          "zh": "“可是我们唱得不好，”露丝说，“而且奶奶擅长唱歌。”",
           "words": [
             {
               "w": "be good at",
@@ -932,7 +932,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 11,
           "en": "I can play chess with her.",
-          "zh": "我可以陪她下国际象棋。",
+          "zh": "我可以和她一起下国际象棋。",
           "words": [
             {
               "w": "play chess",
@@ -1058,7 +1058,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "学校图书馆。",
             "B": "食堂。",
-            "C": "失物招领处。",
+            "C": "失物招领箱。",
             "D": "体育馆。"
           }
         },
@@ -1210,7 +1210,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "It's a big and nice school in London.",
-          "zh": "它是伦敦一所又大又漂亮的学校。",
+          "zh": "它是伦敦一所又大又好的学校。",
           "words": []
         },
         {
@@ -1322,12 +1322,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "There is a lost and found case near the dining hall.",
-          "zh": "食堂附近有一个失物招领处。",
+          "zh": "食堂附近有一个失物招领箱。",
           "words": [
             {
               "w": "lost and found case",
               "pos": "phr.",
-              "zh": "失物招领箱/处"
+              "zh": "失物招领箱"
             }
           ]
         },
@@ -1604,7 +1604,7 @@ window.JINAN_PAPERS.push({
             "A": "颜色会随着季节变化。",
             "B": "颜色只存在于大自然中。",
             "C": "颜色给我们的生活带来不同的感受。",
-            "D": "颜色分为两组：亮色和暗色。"
+            "D": "颜色分为两组：浅色和深色。"
           }
         }
       ],
@@ -1682,7 +1682,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It's bright and cheerful, like a field of yellow flowers or a school bus taking children to exciting places.",
-          "zh": "它明亮而欢快，就像一片黄色的花海，或者一辆载着孩子们驶向精彩地方的校车。",
+          "zh": "它明亮而欢快，就像一片开满黄花的田野，或者一辆载着孩子们去令人兴奋的地方的校车。",
           "words": [
             {
               "w": "bright",
@@ -1845,7 +1845,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Life is like a beautiful painting, filled with all these colors and more.",
-          "zh": "生活就像一幅美丽的画卷，充满了所有这些色彩以及更多颜色。",
+          "zh": "生活就像一幅美丽的画，充满了所有这些色彩以及更多颜色。",
           "words": [
             {
               "w": "painting",
@@ -1857,7 +1857,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Each color brings its own feelings.",
-          "zh": "每一种颜色都带来它独特的感受。",
+          "zh": "每一种颜色都带来它自己的感受。",
           "words": [
             {
               "w": "feeling",
@@ -1904,7 +1904,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "B",
           "text": "First I go to the vegetable garden.",
-          "zh": "首先我去了菜园。"
+          "zh": "首先我去菜园。"
         },
         {
           "key": "C",
@@ -2023,7 +2023,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "I go to MacDonald's farm today.",
-          "zh": "我今天去了麦克唐纳的农场。",
+          "zh": "我今天去麦克唐纳的农场。",
           "words": [
             {
               "w": "farm",
@@ -2047,13 +2047,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "[[21|First I go to the vegetable garden.]]",
-          "zh": "首先我去了菜园。",
+          "zh": "首先我去菜园。",
           "words": []
         },
         {
           "para": 1,
           "en": "The potatoes are big and brown.",
-          "zh": "土豆又大又呈棕色。",
+          "zh": "土豆很大，是棕色的。",
           "words": [
             {
               "w": "potato",
@@ -2089,7 +2089,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The green beans are so long and green.",
-          "zh": "四季豆又长又绿。",
+          "zh": "四季豆真是又长又绿。",
           "words": [
             {
               "w": "green bean",
@@ -2101,13 +2101,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Then I go to the fruit garden.",
-          "zh": "接着我去了果园。",
+          "zh": "接着我去果园。",
           "words": []
         },
         {
           "para": 1,
           "en": "The watermelons are so big and sweet.",
-          "zh": "西瓜又大又甜。",
+          "zh": "西瓜真是又大又甜。",
           "words": [
             {
               "w": "watermelon",
@@ -2149,7 +2149,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "There is an animal field, too.",
-          "zh": "那里还有一片动物区。",
+          "zh": "那里也有一片养动物的场地。",
           "words": []
         },
         {
@@ -2186,6 +2186,12 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "en": "No, they aren't.",
           "zh": "不，它们不是。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "They are hens.",
+          "zh": "它们是母鸡。",
           "words": [
             {
               "w": "hen",
@@ -2193,12 +2199,6 @@ window.JINAN_PAPERS.push({
               "zh": "母鸡"
             }
           ]
-        },
-        {
-          "para": 1,
-          "en": "They are hens.",
-          "zh": "它们是母鸡。",
-          "words": []
         },
         {
           "para": 1,
@@ -2458,7 +2458,7 @@ window.JINAN_PAPERS.push({
           },
           "optionsZh": {
             "A": "谢谢你。",
-            "B": "上课铃响了。",
+            "B": "铃响了。",
             "C": "不客气。",
             "D": "再见！"
           }
@@ -2516,7 +2516,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "A: I'm in Class 2. [[29|Mr Lu is my Chinese teacher.]]",
-          "zh": "A：我在2班。陆老师也是我的语文老师。",
+          "zh": "A：我在2班。陆老师是我的语文老师。",
           "words": []
         },
         {
@@ -2534,7 +2534,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "A: Bingo! [[30|That's the bell.]] Let's go to class!",
-          "zh": "A：答对了！上课铃响了。我们去上课吧！",
+          "zh": "A：答对了！铃响了。我们去上课吧！",
           "words": [
             {
               "w": "bell",
@@ -3183,7 +3183,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Peter doesn't go to [[31|school]].",
-          "zh": "彼得不用去上学。",
+          "zh": "彼得不去上学。",
           "words": []
         },
         {
@@ -3212,7 +3212,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Peter isn't [[35|happy]].",
-          "zh": "彼得不开心了。",
+          "zh": "彼得不开心。",
           "words": []
         },
         {
@@ -3330,7 +3330,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Then Peter has a good [[43|look]] at all the socks on the sofa.",
-          "zh": "接着，彼得仔细看了一眼沙发上所有的袜子。",
+          "zh": "接着，彼得仔细看了看沙发上所有的袜子。",
           "words": [
             {
               "w": "have a good look at",
@@ -3507,7 +3507,7 @@ window.JINAN_PAPERS.push({
               "How old ...? ……多大了？"
             ]
           },
-          "stemZh": "——你的妹妹______多大了？——她十岁了。",
+          "stemZh": "——你的妹妹______ (be) 多大了？——她十岁了。",
           "sit": {
             "fill": "is",
             "en": "—How old is your sister? —She's 10 years old.",
@@ -3564,7 +3564,7 @@ window.JINAN_PAPERS.push({
               "notice n. 通知；布告"
             ]
           },
-          "stemZh": "这里有一些重要的通知。你能把______张贴在黑板上吗？",
+          "stemZh": "这里有一些重要的通知。你能把______ (they) 张贴在黑板上吗？",
           "sit": {
             "fill": "them",
             "en": "Here are some important notices. Can you put them up on the blackboard?",
@@ -3630,7 +3630,7 @@ window.JINAN_PAPERS.push({
               "go hiking 去远足；去徒步旅行"
             ]
           },
-          "stemZh": "我的哥哥每个星期天都______远足。",
+          "stemZh": "我的哥哥每个星期天都______ (go) 远足。",
           "sit": {
             "fill": "goes",
             "en": "My brother goes hiking every Sunday.",
@@ -3688,7 +3688,7 @@ window.JINAN_PAPERS.push({
               "plant n. 植物"
             ]
           },
-          "stemZh": "这些是我______植物和花朵。他非常喜欢园艺。",
+          "stemZh": "这些是我______ (grandfather) 植物和花朵。他非常喜欢园艺。",
           "sit": {
             "fill": "grandfather's",
             "en": "These are my grandfather's plants and flowers. He likes gardening very much.",
@@ -3755,7 +3755,7 @@ window.JINAN_PAPERS.push({
               "by the lake 在湖边"
             ]
           },
-          "stemZh": "我的爷爷花很多时间在湖边______。",
+          "stemZh": "我的爷爷花很多时间在湖边______ (fish)。",
           "sit": {
             "fill": "fishing",
             "en": "My grandpa spends much time fishing by the lake.",
@@ -3884,7 +3884,7 @@ window.JINAN_PAPERS.push({
               "play the piano 弹钢琴"
             ]
           },
-          "stemZh": "腾飞的妈妈弹钢琴弹得______好。",
+          "stemZh": "腾飞的妈妈弹钢琴弹得______ (real) 好。",
           "sit": {
             "fill": "really",
             "en": "Teng Fei's mother can play the piano really well.",
@@ -3946,7 +3946,7 @@ window.JINAN_PAPERS.push({
               "a lot of 许多；大量"
             ]
           },
-          "stemZh": "我爱学校，因为学校里有很多有趣的______。",
+          "stemZh": "我爱学校，因为学校里有很多有趣的______ (activity)。",
           "sit": {
             "fill": "activities",
             "en": "I love school because there are a lot of fun activities at school.",
@@ -4013,7 +4013,7 @@ window.JINAN_PAPERS.push({
               "take a photo 拍一张照片"
             ]
           },
-          "stemZh": "萨拉想要给这只可爱的狗______一张照片。",
+          "stemZh": "萨拉想要给这只可爱的狗______ (take) 一张照片。",
           "sit": {
             "fill": "to take",
             "en": "Sarah would like to take a photo of the cute dog.",
