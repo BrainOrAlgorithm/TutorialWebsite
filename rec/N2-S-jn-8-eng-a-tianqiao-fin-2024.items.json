@@ -1,0 +1,1264 @@
+{
+ "id": "jn-8-eng-a-tianqiao-fin-2024",
+ "unknown": [
+  "Bruce=bɹˈus",
+  "Gottfried's=ɡˈɑtfɹidz",
+  "Gottfried=ɡˈɑtfɹid",
+  "Jorge=hˈɔɹhA",
+  "Oakwood=ˈOkwʊd",
+  "Ulf=ˈʌlf"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When Anne was young, she was a little heavy.",
+   "key": "660f546f",
+   "text": "When Anne was young, she was a little heavy.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/660f546f.opus",
+   "ps": "wˌɛn ˈæn wʌz jˈʌŋ , ʃi wʌz ɐ lˈɪTᵊl hˈɛvi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Nobody liked to make friends with her because of it and some children often liked making fun of her.",
+   "key": "0ff110e5",
+   "text": "Nobody liked to make friends with her because of it and some children often liked making fun of her.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/0ff110e5.opus",
+   "ps": "nˈObˌɑdi lˈIkt tə mˌAk fɹˈɛndz wɪð hɜɹ bəkˈʌz ʌv ɪt ænd sˌʌm ʧˈɪldɹᵊn ˈɔfᵊn lˈIkt mˈAkɪŋ fˈʌn ʌv hˌɜɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This made Anne shy, sad and lonely.",
+   "key": "41c16d7c",
+   "text": "This made Anne shy, sad and lonely.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/41c16d7c.opus",
+   "ps": "ðˌɪs mˌAd ˈæn ʃˈI , sˈæd ænd lˈOnli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She stayed away from these children and hardly talked with them.",
+   "key": "769508f3",
+   "text": "She stayed away from these children and hardly talked with them.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/769508f3.opus",
+   "ps": "ʃˌi stˈAd əwˈA fɹʌm ðiz ʧˈɪldɹᵊn ænd hˈɑɹdli tˈɔkt wɪð ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "As time went by, Anne had a habit of laughing and talking to herself.",
+   "key": "d924eeca",
+   "text": "As time went by, Anne had a habit of laughing and talking to herself.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/d924eeca.opus",
+   "ps": "ˌæz tˈIm wˈɛnt bˈI , ˈæn hæd ɐ hˈæbət ʌv lˈæfɪŋ ænd tˈɔkɪŋ tə həɹsˈɛlf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "At the same time, Anne learned to make herself happy with candies, ice creams, and chocolate.",
+   "key": "61bff3e1",
+   "text": "At the same time, Anne learned to make herself happy with candies, ice creams, and chocolate.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/61bff3e1.opus",
+   "ps": "ˌæt ðə sˈAm tˈIm , ˈæn lˈɜɹnd tə mˌAk həɹsˈɛlf hˈæpi wɪð kˈændiz , ˈIs kɹˈimz , ænd ʧˈɑkᵊlət ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When she was a university student, she was over 90kg, which made other people laugh at her more.",
+   "key": "30896d3f",
+   "text": "When she was a university student, she was over 90 kilograms, which made other people laugh at her more.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/30896d3f.opus",
+   "ps": "wˌɛn ʃi wʌz ɐ jˌunəvˈɜɹsəTi stˈudᵊnt , ʃi wʌz ˈOvəɹ nˈInti kˈɪləɡɹˌæmz , wˌɪʧ mˌAd ˈʌðəɹ pˈipᵊl lˈæf æt hɜɹ mˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Anne knew very well that her classmates often laughed at her behind her back and called her weirdo (怪咖).",
+   "key": "828562ad",
+   "text": "Anne knew very well that her classmates often laughed at her behind her back and called her weirdo.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/828562ad.opus",
+   "ps": "ˈæn nˈu vˈɛɹi wˈɛl ðæt hɜɹ klˈæsmˌAts ˈɔfᵊn lˈæft æt hɜɹ bəhˈInd hɜɹ bˈæk ænd kˈɔld hɜɹ wˈɪɹdO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But she didn't care.",
+   "key": "da618875",
+   "text": "But she didn't care.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/da618875.opus",
+   "ps": "bˌʌt ʃi dˈɪdᵊnt kˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "One day, Anne saw a video of a popular comedy star.",
+   "key": "704f873e",
+   "text": "One day, Anne saw a video of a popular comedy star.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/704f873e.opus",
+   "ps": "wˈʌn dˈA , ˈæn sˈɔ ɐ vˈɪdiO ʌv ɐ pˈɑpjələɹ kˈɑmədi stˈɑɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The video interested her so much that she kept watching it again and again.",
+   "key": "e2cd6dce",
+   "text": "The video interested her so much that she kept watching it again and again.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/e2cd6dce.opus",
+   "ps": "ðə vˈɪdiO ˈɪntɹəstᵻd hɜɹ sˌO mˈʌʧ ðæt ʃi kˈɛpt wˈɑʧɪŋ ɪt əɡˈɛn ænd əɡˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Later on, Anne joined in a comedy competition in her university.",
+   "key": "4e660865",
+   "text": "Later on, Anne joined in a comedy competition in her university.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/4e660865.opus",
+   "ps": "lˈATəɹ ˌɔn , ˈæn ʤˈYnd ɪn ɐ kˈɑmədi kˌɑmpətˈɪʃən ɪn hɜɹ jˌunəvˈɜɹsəTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After walking onto the stage (舞台), she began to speak, \"I know you have been laughing behind my back for years.",
+   "key": "2462b6a6",
+   "text": "After walking onto the stage, she began to speak, \"I know you have been laughing behind my back for years.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/2462b6a6.opus",
+   "ps": "ˈæftəɹ wˈɔkɪŋ ˈɑntˌu ðə stˈAʤ , ʃi bəɡˈæn tə spˈik , “ ˌI nˈO ju hæv bɪn lˈæfɪŋ bəhˈInd mI bˈæk fɔɹ jˈɪɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Today I can make you all laugh in front of me.",
+   "key": "badd92c7",
+   "text": "Today I can make you all laugh in front of me.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/badd92c7.opus",
+   "ps": "tədˈA ˌI kæn mˌAk ju ˈɔl lˈæf ɪn fɹˈʌnt ʌv mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Well, that's why I am here.\"",
+   "key": "5dc07463",
+   "text": "Well, that's why I am here.\"",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/5dc07463.opus",
+   "ps": "wˈɛl , ðˈæts wˌI ˌI ɐm hˈɪɹ . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Hearing this, everyone was surprised.",
+   "key": "cdc9ea0e",
+   "text": "Hearing this, everyone was surprised.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/cdc9ea0e.opus",
+   "ps": "hˈɪɹɪŋ ðˈɪs , ˈɛvɹiwən wʌz səɹpɹˈIzd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Then Anne began to laugh loudly and soon everyone followed her.",
+   "key": "2f799f44",
+   "text": "Then Anne began to laugh loudly and soon everyone followed her.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/2f799f44.opus",
+   "ps": "ðˈɛn ˈæn bəɡˈæn tə lˈæf lˈWdli ænd sˈun ˈɛvɹiwən fˈɑlOd hˌɜɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "And Anne went on to make them laugh by playing jokes on herself.",
+   "key": "0851d7c6",
+   "text": "And Anne went on to make them laugh by playing jokes on herself.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/0851d7c6.opus",
+   "ps": "ˌænd ˈæn wˈɛnt ˌɔn tə mˌAk ðˌɛm lˈæf bI plˈAɪŋ ʤˈOks ˌɔn həɹsˈɛlf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In the end, Anne won the comedy competition and all the people stood up, giving her a big hand.",
+   "key": "78b7d3de",
+   "text": "In the end, Anne won the comedy competition and all the people stood up, giving her a big hand.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/78b7d3de.opus",
+   "ps": "ɪn ði ˈɛnd , ˈæn wˈʌn ðə kˈɑmədi kˌɑmpətˈɪʃən ænd ˈɔl ðə pˈipᵊl stˈʊd ˌʌp , ɡˈɪvɪŋ hɜɹ ɐ bˈɪɡ hˈænd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Years later, Anne became a popular comedy star, too, although she was still a little heavy.",
+   "key": "128289c8",
+   "text": "Years later, Anne became a popular comedy star, too, although she was still a little heavy.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/128289c8.opus",
+   "ps": "jˈɪɹz lˈATəɹ , ˈæn bəkˈAm ɐ pˈɑpjələɹ kˈɑmədi stˈɑɹ , tˈu , ɔlðˈO ʃi wʌz stˈɪl ɐ lˈɪTᵊl hˈɛvi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Hello! This is Sarah. May I speak to Lucy?",
+   "key": "bc379809",
+   "text": "A: Hello! This is Sarah. May I speak to Lucy?",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/bc379809.opus",
+   "ps": "ˈA : həlˈO ! ðˌɪs ɪz sˈɛɹə . mˈA ˌI spˈik tə lˈusi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: This is Lucy speaking.",
+   "key": "1281fbc8",
+   "text": "B: This is Lucy speaking.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/1281fbc8.opus",
+   "ps": "bˈi : ðˌɪs ɪz lˈusi spˈikɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Lucy, Let's go to Dream Clothes Store. They are on sale.",
+   "key": "cf02442f",
+   "text": "A: Lucy, Let's go to Dream Clothes Store. They are on sale.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/cf02442f.opus",
+   "ps": "ˈA : lˈusi , lˈɛts ɡˌO tə dɹˈim klˈOðz stˈɔɹ . ðˌA ɑɹ ˌɔn sˈAl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: I'm afraid I can't. I'm busy now.",
+   "key": "d30b0ec9",
+   "text": "B: I'm afraid I can't. I'm busy now.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/d30b0ec9.opus",
+   "ps": "bˈi : ˌIm əfɹˈAd ˌI kˈænt . ˌIm bˈɪzi nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: What are you doing?",
+   "key": "3d515683",
+   "text": "A: What are you doing?",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/3d515683.opus",
+   "ps": "ˈA : wˌʌt ɑɹ ju dˈuɪŋ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: I am making apple pies.",
+   "key": "fc61477a",
+   "text": "B: I am making apple pies.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/fc61477a.opus",
+   "ps": "bˈi : ˌI ɐm mˈAkɪŋ ˈæpᵊl pˈIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Sounds nice! You are really good at cooking.",
+   "key": "982c4afe",
+   "text": "A: Sounds nice! You are really good at cooking.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/982c4afe.opus",
+   "ps": "ˈA : sˈWndz nˈIs ! jˌu ɑɹ ɹˈiᵊli ɡˈʊd æt kˈʊkɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Thank you. The pies will be ready in 20 minutes. Would you like to try some?",
+   "key": "c3d25a2e",
+   "text": "B: Thank you. The pies will be ready in 20 minutes. Would you like to try some?",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/c3d25a2e.opus",
+   "ps": "bˈi : θˈæŋk ju . ðə pˈIz wɪl bi ɹˈɛdi ɪn twˈɛnti mˈɪnəts . wˌʊd ju lˈIk tə tɹˈI sˌʌm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Yes, I'd love to. Apple pies are my favourite, you know. I can't wait to eat them!",
+   "key": "cdf5aaa5",
+   "text": "A: Yes, I'd love to. Apple pies are my favourite, you know. I can't wait to eat them!",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/cdf5aaa5.opus",
+   "ps": "ˈA : jˈɛs , ˌId lˈʌv tu . ˈæpᵊl pˈIz ɑɹ mI fˈAvəɹət , ju nˈO . ˌI kˈænt wˈAt tʊ ˈit ðˌɛm !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Come now! It will be the right time when you arrive.",
+   "key": "ecbf75b0",
+   "text": "B: Come now! It will be the right time when you arrive.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/ecbf75b0.opus",
+   "ps": "bˈi : kˈʌm nˈW ! ˌɪt wɪl bi ðə ɹˈIt tˈIm wˌɛn ju əɹˈIv ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Great! See you soon! B: See you!",
+   "key": "d2128cdf",
+   "text": "A: Great! See you soon! B: See you!",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/d2128cdf.opus",
+   "ps": "ˈA : ɡɹˈAt ! sˈi ju sˈun ! bˈi : sˈi ju !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Ana Kamila & Jorge Bruce",
+   "key": "743be094",
+   "text": "Ana Kamila and Jorge Bruce.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/743be094.opus",
+   "ps": "ˈɑnə kəmˈilə ænd hˈɔɹhA bɹˈus ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The Bruce family invite you to celebrate the birth of their baby.",
+   "key": "45530104",
+   "text": "The Bruce family invite you to celebrate the birth of their baby.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/45530104.opus",
+   "ps": "ðə bɹˈus fˈæmᵊli ɪnvˈIt ju tə sˈɛləbɹˌAt ðə bˈɜɹθ ʌv ðɛɹ bˈAbi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Grace Bruce, a little princess",
+   "key": "71fdd918",
+   "text": "Grace Bruce, a little princess.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/71fdd918.opus",
+   "ps": "ɡɹˈAs bɹˈus , ɐ lˈɪTᵊl pɹˈɪnsɛs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Born on Monday, Jan 28, 2023 Time: 10:40 am",
+   "key": "1a9f872d",
+   "text": "Born on Monday, January 28, 2023 Time: ten forty a.m.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/1a9f872d.opus",
+   "ps": "bˈɔɹn ˌɔn mˈʌndˌA , ʤˈænjəwˌɛɹi twˈɛnti ˈAt , twˈɛnti twˈɛnti θɹˈi tˈIm : tˈɛn fˈɔɹTi ˌAˈɛm"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Help us celebrate a new chapter with our first daughter",
+   "key": "9aa68cd3",
+   "text": "Help us celebrate a new chapter with our first daughter.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/9aa68cd3.opus",
+   "ps": "hˈɛlp ˌʌs sˈɛləbɹˌAt ɐ nˈu ʧˈæptəɹ wɪð ˌWəɹ fˈɜɹst dˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Wednesday, Jan 28, 2024 4:00 in the afternoon",
+   "key": "ae1a703c",
+   "text": "Wednesday, January 28, 2024 four o'clock in the afternoon.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/ae1a703c.opus",
+   "ps": "wˈɛnzdˌA , ʤˈænjəwˌɛɹi twˈɛnti ˈAt , twˈɛnti twˈɛnti fˈɔɹ fˈɔɹ əklˈɑk ɪn ði ˌæftəɹnˈun ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dinner from 7 pm",
+   "key": "726a439d",
+   "text": "Dinner from 7 p.m.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/726a439d.opus",
+   "ps": "dˈɪnəɹ fɹʌm sˈɛvən pˌiˈɛm"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "$8 each person.",
+   "key": "4064af3f",
+   "text": "$8 each person.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/4064af3f.opus",
+   "ps": " ˈAt dˈɑləɹz ˈiʧ pˈɜɹsᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Free cakes and juice offered before 8 pm.",
+   "key": "c27d4700",
+   "text": "Free cakes and juice offered before 8 p.m.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/c27d4700.opus",
+   "ps": "fɹˈi kˈAks ænd ʤˈus ˈɔfəɹd bəfˈɔɹ ˈAt pˌiˈɛm"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Call 3467467 to join us",
+   "key": "0972c8ff",
+   "text": "Call three four six seven four six seven to join us.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/0972c8ff.opus",
+   "ps": "kˈɔl θɹˈi fˈɔɹ sˈɪks sˈɛvən fˈɔɹ sˈɪks sˈɛvən tə ʤˈYn ˌʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The Oakwood Resort Toronto, Canada",
+   "key": "3cf4f72a",
+   "text": "The Oakwood Resort Toronto, Canada.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/3cf4f72a.opus",
+   "ps": "ði ˈOkwʊd ɹəzˈɔɹt təɹˈɑntO , kˈænədə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There will be a kind of new cars in the future.",
+   "key": "a44aed3c",
+   "text": "There will be a kind of new cars in the future.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/a44aed3c.opus",
+   "ps": "ðˌɛɹ wɪl bi ɐ kˈInd ʌv nˈu kˈɑɹz ɪn ðə fjˈuʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The car is as small as a bike. But it can carry two people in it.",
+   "key": "e20bfb4f",
+   "text": "The car is as small as a bike. But it can carry two people in it.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/e20bfb4f.opus",
+   "ps": "ðə kˈɑɹ ɪz æz smˈɔl æz ɐ bˈIk . bˌʌt ɪt kæn kˈɛɹi tˈu pˈipᵊl ɪn ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "People will like this kind of small cars better than the big ones.",
+   "key": "e9ed16b7",
+   "text": "People will like this kind of small cars better than the big ones.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/e9ed16b7.opus",
+   "ps": "pˈipᵊl wɪl lˈIk ðɪs kˈInd ʌv smˈɔl kˈɑɹz bˈɛTəɹ ðən ðə bˈɪɡ wˈʌnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Everybody can drive the car easily, just like riding a bike. Even children and old people can drive them to schools or parks.",
+   "key": "b972b90c",
+   "text": "Everybody can drive the car easily, just like riding a bike. Even children and old people can drive them to schools or parks.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/b972b90c.opus",
+   "ps": "ˈɛvɹibədi kæn dɹˈIv ðə kˈɑɹ ˈizᵊli , ʤˈʌst lˈIk ɹˈIdɪŋ ɐ bˈIk . ˈivən ʧˈɪldɹᵊn ænd ˈOld pˈipᵊl kæn dɹˈIv ðˌɛm tə skˈulz ɔɹ pˈɑɹks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If everyone drives such cars in the future, there will be less pollution in the air.",
+   "key": "0ee3d171",
+   "text": "If everyone drives such cars in the future, there will be less pollution in the air.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/0ee3d171.opus",
+   "ps": "ˌɪf ˈɛvɹiwən dɹˈIvz sˈʌʧ kˈɑɹz ɪn ðə fjˈuʧəɹ , ðɛɹ wɪl bi lˈɛs pəlˈuʃən ɪn ði ˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There will be more space for all the cars in cities, and there will also be more space for people to walk in the streets.",
+   "key": "16201533",
+   "text": "There will be more space for all the cars in cities, and there will also be more space for people to walk in the streets.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/16201533.opus",
+   "ps": "ðˌɛɹ wɪl bi mˈɔɹ spˈAs fɔɹ ˈɔl ðə kˈɑɹz ɪn sˈɪTiz , ænd ðɛɹ wɪl ˈɔlsO bi mˈɔɹ spˈAs fɔɹ pˈipᵊl tə wˈɔk ɪn ðə stɹˈits ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The little cars of the future will cost less money to buy and to drive.",
+   "key": "a0e2b749",
+   "text": "The little cars of the future will cost less money to buy and to drive.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/a0e2b749.opus",
+   "ps": "ðə lˈɪTᵊl kˈɑɹz ʌv ðə fjˈuʧəɹ wɪl kˈɔst lˈɛs mˈʌni tə bˈI ænd tə dɹˈIv ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "These little cars can go only 65 kilometers an hour, so driving will be safer.",
+   "key": "1c34423f",
+   "text": "These little cars can go only 65 kilometers an hour, so driving will be safer.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/1c34423f.opus",
+   "ps": "ðˌiz lˈɪTᵊl kˈɑɹz kæn ɡˌO ˈOnli sˈɪksti fˈIv kəlˈɑməTəɹz ɐn ˈWəɹ , sˌO dɹˈIvɪŋ wɪl bi sˈAfəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The cars of the future will be fine for going around the city but they will not be useful for a long trip.",
+   "key": "ab6929f9",
+   "text": "The cars of the future will be fine for going around the city but they will not be useful for a long trip.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/ab6929f9.opus",
+   "ps": "ðə kˈɑɹz ʌv ðə fjˈuʧəɹ wɪl bi fˈIn fɔɹ ɡˈOɪŋ əɹˈWnd ðə sˈɪTi bˌʌt ðA wɪl nˌɑt bi jˈusfᵊl fɔɹ ɐ lˈɔŋ tɹˈɪp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This kind of cars can save a lot of gas (汽油).",
+   "key": "2922ee70",
+   "text": "This kind of cars can save a lot of gas.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/2922ee70.opus",
+   "ps": "ðˌɪs kˈInd ʌv kˈɑɹz kæn sˈAv ɐ lˈɑt ʌv ɡˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They will go 450 kilometers, then they have to stop for more gas.",
+   "key": "64a39e1a",
+   "text": "They will go 450 kilometers, then they have to stop for more gas.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/64a39e1a.opus",
+   "ps": "ðˌA wɪl ɡˌO fˈɔɹ hˈʌndɹəd fˈɪfti kəlˈɑməTəɹz , ðˈɛn ðA hæv tə stˈɑp fɔɹ mˈɔɹ ɡˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They are nice cars, aren't they?",
+   "key": "0876a12d",
+   "text": "They are nice cars, aren't they?",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/0876a12d.opus",
+   "ps": "ðˌA ɑɹ nˈIs kˈɑɹz , ˌɑɹnt ðA ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The Runaways is a great children's book by Ulf Stark. It tells a story about how a boy helps his grandfather run away from the hospital.",
+   "key": "0a612f7e",
+   "text": "The Runaways is a great children's book by Ulf Stark. It tells a story about how a boy helps his grandfather run away from the hospital.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/0a612f7e.opus",
+   "ps": "ðə ɹˈʌnəwˌAz ɪz ɐ ɡɹˈAt ʧˈɪldɹᵊnz bˈʊk bI ˈʌlf stˈɑɹk . ˌɪt tˈɛlz ɐ stˈɔɹi əbˈWt hˌW ɐ bˈY hˈɛlps hɪz ɡɹˈændfˌɑðəɹ ɹˈʌn əwˈA fɹʌm ðə hˈɑspˌɪTᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Gottfried Junior's grandpa has to stay in hospital because he is very sick.",
+   "key": "2cd7f479",
+   "text": "Gottfried Junior's grandpa has to stay in hospital because he is very sick.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/2cd7f479.opus",
+   "ps": "ɡˈɑtfɹid ʤˈunjəɹz ɡɹˈændpˌɑ hæz tə stˈA ɪn hˈɑspˌɪTᵊl bəkˈʌz hi ɪz vˈɛɹi sˈɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Grandpa hates being in hospital. He wants to go back to his old home. But no one will let him out of the hospital.",
+   "key": "3c0ab277",
+   "text": "Grandpa hates being in hospital. He wants to go back to his old home. But no one will let him out of the hospital.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/3c0ab277.opus",
+   "ps": "ɡɹˈændpˌɑ hˈAts bˈiɪŋ ɪn hˈɑspˌɪTᵊl . hˌi wˈɑnts tə ɡˌO bˈæk tə hɪz ˈOld hˈOm . bˌʌt nˈO wˈʌn wɪl lˈɛt hˌɪm ˈWt ʌv ðə hˈɑspˌɪTᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He gets angry easily.",
+   "key": "80b60237",
+   "text": "He gets angry easily.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/80b60237.opus",
+   "ps": "hˌi ɡɛts ˈæŋɡɹi ˈizᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Because of that, even Gottfried's dad is tired of visiting the hospital.",
+   "key": "1b06d07d",
+   "text": "Because of that, even Gottfried's dad is tired of visiting the hospital.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/1b06d07d.opus",
+   "ps": "bəkˈʌz ʌv ðˈæt , ˈivən ɡˈɑtfɹidz dˈæd ɪz tˈIəɹd ʌv vˈɪzɪTɪŋ ðə hˈɑspˌɪTᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Others think he is a \"difficult\" man.",
+   "key": "96099698",
+   "text": "Others think he is a \"difficult\" man.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/96099698.opus",
+   "ps": "ˈʌðəɹz θˈɪŋk hi ɪz ɐ “ dˈɪfəkəlt ” mˈæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Gottfried sees all this.",
+   "key": "9d07c970",
+   "text": "Gottfried sees all this.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/9d07c970.opus",
+   "ps": "ɡˈɑtfɹid sˈiz ˈɔl ðˈɪs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He has a kind heart and wants to make his grandpa happy.",
+   "key": "2a5a4d75",
+   "text": "He has a kind heart and wants to make his grandpa happy.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/2a5a4d75.opus",
+   "ps": "hˌi hæz ɐ kˈInd hˈɑɹt ænd wˈɑnts tə mˌAk hɪz ɡɹˈændpˌɑ hˈæpi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The boy tells his parents that he must stay out for one night because of a training camp.",
+   "key": "64f13835",
+   "text": "The boy tells his parents that he must stay out for one night because of a training camp.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/64f13835.opus",
+   "ps": "ðə bˈY tˈɛlz hɪz pˈɛɹᵊnts ðæt hi mˈʌst stˈA ˈWt fɔɹ wˈʌn nˈIt bəkˈʌz ʌv ɐ tɹˈAnɪŋ kˈæmp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, he goes to the hospital and helps Grandpa get back to the old house where he lived with Grandma before she died.",
+   "key": "6402b697",
+   "text": "However, he goes to the hospital and helps Grandpa get back to the old house where he lived with Grandma before she died.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/6402b697.opus",
+   "ps": "hWˈɛvəɹ , hi ɡˈOz tə ðə hˈɑspˌɪTᵊl ænd hˈɛlps ɡɹˈændpˌɑ ɡɛt bˈæk tə ði ˈOld hˈWs wˌɛɹ hi lˈɪvd wɪð ɡɹˈændmˌɑ bəfˈɔɹ ʃi dˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Back home for one night, Grandpa feels very happy.",
+   "key": "b2096a0c",
+   "text": "Back home for one night, Grandpa feels very happy.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/b2096a0c.opus",
+   "ps": "bˈæk hˈOm fɔɹ wˈʌn nˈIt , ɡɹˈændpˌɑ fˈilz vˈɛɹi hˈæpi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He puts on his old clothes, tastes Grandma's last jar of lingonberry jam (越橘酱), and says goodbye to his old life.",
+   "key": "b8271f3c",
+   "text": "He puts on his old clothes, tastes Grandma's last jar of lingonberry jam, and says goodbye to his old life.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/b8271f3c.opus",
+   "ps": "hˌi pˌʊts ˌɔn hɪz ˈOld klˈOðz , tˈAsts ɡɹˈændmˌɑz lˈæst ʤˈɑɹ ʌv lˈɪŋɡənbˌɛɹi ʤˈæm , ænd sˈɛz ɡˌʊdbˈI tə hɪz ˈOld lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The book The Runaways tells us a great story of how much a boy cares about his grandfather.",
+   "key": "dcecb833",
+   "text": "The book The Runaways tells us a great story of how much a boy cares about his grandfather.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/dcecb833.opus",
+   "ps": "ðə bˈʊk ðə ɹˈʌnəwˌAz tˈɛlz ˌʌs ɐ ɡɹˈAt stˈɔɹi ʌv hˌW mˈʌʧ ɐ bˈY kˈɛɹz əbˈWt hɪz ɡɹˈændfˌɑðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He does everything he can to help his grandfather to be happy as he is nearing the end of his life.",
+   "key": "62b80da7",
+   "text": "He does everything he can to help his grandfather to be happy as he is nearing the end of his life.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/62b80da7.opus",
+   "ps": "hˌi dˈʌz ˈɛvəɹiθˌɪŋ hi kæn tə hˈɛlp hɪz ɡɹˈændfˌɑðəɹ tə bi hˈæpi æz hi ɪz nˈɪɹɪŋ ði ˈɛnd ʌv hɪz lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The story will make your eyes water. Also, it shows us how three generations (一代人) do with growing old.",
+   "key": "a3483476",
+   "text": "The story will make your eyes water. Also, it shows us how three generations do with growing old.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/a3483476.opus",
+   "ps": "ðə stˈɔɹi wɪl mˌAk jʊɹ ˈIz wˈɔTəɹ . ˈɔlsO , ɪt ʃˈOz ˌʌs hˌW θɹˈi ʤˌɛnəɹˈAʃənz dˈu wɪð ɡɹˈOɪŋ ˈOld ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Don't miss the book!",
+   "key": "3590a0d4",
+   "text": "Don't miss the book!",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/3590a0d4.opus",
+   "ps": "dˈOnt mˈɪs ðə bˈʊk !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Friends are important for everyone, but it's not easy to find friends.",
+   "key": "8db883a6",
+   "text": "Friends are important for everyone, but it's not easy to find friends.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/8db883a6.opus",
+   "ps": "fɹˈɛndz ɑɹ ɪmpˈɔɹtᵊnt fɔɹ ˈɛvɹiwən , bˌʌt ɪts nˌɑt ˈizi tə fˈInd fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For most students, true friends are harder to find.",
+   "key": "1b553c46",
+   "text": "For most students, true friends are harder to find.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/1b553c46.opus",
+   "ps": "fˌɔɹ mˈOst stˈudᵊnts , tɹˈu fɹˈɛndz ɑɹ hˈɑɹdəɹ tə fˈInd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If you have some good friends, you should do your best to keep your friendships.",
+   "key": "9750191b",
+   "text": "If you have some good friends, you should do your best to keep your friendships.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/9750191b.opus",
+   "ps": "ˌɪf ju hæv sˌʌm ɡˈʊd fɹˈɛndz , ju ʃˌʊd dˈu jʊɹ bˈɛst tə kˈip jʊɹ fɹˈɛndʃˌɪps ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It's the easiest to make friends and keep friendships with people who have the similar hobbies as you.",
+   "key": "9732824a",
+   "text": "It's the easiest to make friends and keep friendships with people who have the similar hobbies as you.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/9732824a.opus",
+   "ps": "ˌɪts ði ˈiziᵻst tə mˌAk fɹˈɛndz ænd kˈip fɹˈɛndʃˌɪps wɪð pˈipᵊl hˌu hæv ðə sˈɪmᵊləɹ hˈɑbiz æz ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You can spend happy and relaxing time together, and share your feelings about your interests.",
+   "key": "e1f4983d",
+   "text": "You can spend happy and relaxing time together, and share your feelings about your interests.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/e1f4983d.opus",
+   "ps": "jˌu kæn spˈɛnd hˈæpi ænd ɹəlˈæksɪŋ tˈIm təɡˈɛðəɹ , ænd ʃˈɛɹ jʊɹ fˈilɪŋz əbˈWt jʊɹ ˈɪntɹəsts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, sometimes it's not necessary for you to be the same.",
+   "key": "e98be5bf",
+   "text": "However, sometimes it's not necessary for you to be the same.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/e98be5bf.opus",
+   "ps": "hWˈɛvəɹ , sˈʌmtˌImz ɪts nˌɑt nˈɛsəsˌɛɹi fɔɹ ju tə bi ðə sˈAm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You may have different ideas and habits.",
+   "key": "3f36bb46",
+   "text": "You may have different ideas and habits.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/3f36bb46.opus",
+   "ps": "jˌu mˈA hæv dˈɪfəɹənt Idˈiəz ænd hˈæbəts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Then trying to understand and respect (尊重) each other seems to be more important.",
+   "key": "af3ed917",
+   "text": "Then trying to understand and respect each other seems to be more important.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/af3ed917.opus",
+   "ps": "ðˈɛn tɹˈIɪŋ tʊ ˌʌndəɹstˈænd ænd ɹəspˈɛkt ˈiʧ ˈʌðəɹ sˈimz tə bi mˈɔɹ ɪmpˈɔɹtᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The way you talk with your friends is important.",
+   "key": "714d5268",
+   "text": "The way you talk with your friends is important.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/714d5268.opus",
+   "ps": "ðə wˈA ju tˈɔk wɪð jʊɹ fɹˈɛndz ɪz ɪmpˈɔɹtᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When you talk with them, ask questions to help them start and keep talking.",
+   "key": "4c738c56",
+   "text": "When you talk with them, ask questions to help them start and keep talking.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/4c738c56.opus",
+   "ps": "wˌɛn ju tˈɔk wɪð ðˌɛm , ˈæsk kwˈɛsʧᵊnz tə hˈɛlp ðˌɛm stˈɑɹt ænd kˈip tˈɔkɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But don't ask personal questions, such as their parents' jobs and salaries (薪水).",
+   "key": "5b243b41",
+   "text": "But don't ask personal questions, such as their parents' jobs and salaries.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/5b243b41.opus",
+   "ps": "bˌʌt dˈOnt ˈæsk pˈɜɹsᵊnəl kwˈɛsʧᵊnz , sˈʌʧ æz ðɛɹ pˈɛɹᵊnts ʤˈɑbz ænd sˈæləɹiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "These questions will make them feel unhappy.",
+   "key": "c125b600",
+   "text": "These questions will make them feel unhappy.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/c125b600.opus",
+   "ps": "ðˌiz kwˈɛsʧᵊnz wɪl mˌAk ðˌɛm fˈil ˌʌnhˈæpi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They may dislike talking with you and try to walk away.",
+   "key": "1a909b70",
+   "text": "They may dislike talking with you and try to walk away.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/1a909b70.opus",
+   "ps": "ðˌA mˈA dɪslˈIk tˈɔkɪŋ wɪð ju ænd tɹˈI tə wˈɔk əwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In that way, you may lose some friends and your friends will be fewer and fewer.",
+   "key": "38be7f99",
+   "text": "In that way, you may lose some friends and your friends will be fewer and fewer.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/38be7f99.opus",
+   "ps": "ɪn ðˈæt wˈA , ju mˈA lˈuz sˌʌm fɹˈɛndz ænd jʊɹ fɹˈɛndz wɪl bi fjˈuəɹ ænd fjˈuəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Another important thing is listening.",
+   "key": "16d6699f",
+   "text": "Another important thing is listening.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/16d6699f.opus",
+   "ps": "ənˈʌðəɹ ɪmpˈɔɹtᵊnt θˈɪŋ ɪz lˈɪsənɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Listen carefully to what your friend is talking about, and respond in the right way.",
+   "key": "9259540d",
+   "text": "Listen carefully to what your friend is talking about, and respond in the right way.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/9259540d.opus",
+   "ps": "lˈɪsᵊn kˈɛɹfᵊli tə wˌʌt jʊɹ fɹˈɛnd ɪz tˈɔkɪŋ əbˈWt , ænd ɹəspˈɑnd ɪn ðə ɹˈIt wˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It doesn't have to be with words. Body language can be enough to show that you're listening.",
+   "key": "cadbc255",
+   "text": "It doesn't have to be with words. Body language can be enough to show that you're listening.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/cadbc255.opus",
+   "ps": "ˌɪt dˈʌzᵊnt hæv tə bi wɪð wˈɜɹdz . bˈɑdi lˈæŋɡwɪʤ kæn bi ɪnˈʌf tə ʃˈO ðæt jʊɹ lˈɪsənɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Talk about your ideas after your friend finishes his talking.",
+   "key": "84965af7",
+   "text": "Talk about your ideas after your friend finishes his talking.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/84965af7.opus",
+   "ps": "tˈɔk əbˈWt jʊɹ Idˈiəz ˈæftəɹ jʊɹ fɹˈɛnd fˈɪnəʃᵻz hɪz tˈɔkɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In short, we should do our best to keep friendships long.",
+   "key": "9a0836f9",
+   "text": "In short, we should do our best to keep friendships long.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/9a0836f9.opus",
+   "ps": "ɪn ʃˈɔɹt , wi ʃˌʊd dˈu ˌWəɹ bˈɛst tə kˈip fɹˈɛndʃˌɪps lˈɔŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Friends and friendships help make our life more wonderful.",
+   "key": "0647f8fa",
+   "text": "Friends and friendships help make our life more wonderful.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/0647f8fa.opus",
+   "ps": "fɹˈɛndz ænd fɹˈɛndʃˌɪps hˈɛlp mˌAk ˌWəɹ lˈIf mˈɔɹ wˈʌndəɹfᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Every morning before six o'clock, 35-year-old Liu Long gets up to practice martial arts (武术) with the children.",
+   "key": "75fb46da",
+   "text": "Every morning before six o'clock, 35-year-old Liu Long gets up to practice martial arts with the children.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/75fb46da.opus",
+   "ps": "ˈɛvəɹi mˈɔɹnɪŋ bəfˈɔɹ sˈɪks əklˈɑk , θˈɜɹTi fˈIv jˈɪɹ ˈOld ljˈO lˈʊŋ ɡɛts ˌʌp tə pɹˈæktəs mˈɑɹʃəl ˈɑɹts wɪð ðə ʧˈɪldɹᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Liu comes from a small village in Pizhou, Jiangsu.",
+   "key": "efbaa52b",
+   "text": "Liu comes from a small village in Pizhou, Jiangsu.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/efbaa52b.opus",
+   "ps": "ljˈO kˈʌmz fɹʌm ɐ smˈɔl vˈɪlɪʤ ɪn pˌiʤˈO , ʤiˌɑŋsˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When he was a child, he was interested in martial arts.",
+   "key": "27d4dc2a",
+   "text": "When he was a child, he was interested in martial arts.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/27d4dc2a.opus",
+   "ps": "wˌɛn hi wʌz ɐ ʧˈIld , hi wʌz ˈɪntɹəstᵻd ɪn mˈɑɹʃəl ˈɑɹts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "At the age of 6, he tried to learn it by himself.",
+   "key": "46ae9fe5",
+   "text": "At the age of 6, he tried to learn it by himself.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/46ae9fe5.opus",
+   "ps": "ˌæt ði ˈAʤ ʌv sˈɪks , hi tɹˈId tə lˈɜɹn ɪt bI hɪmsˈɛlf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Later, his parents knew his love for it and they decided to send him to a martial arts school.",
+   "key": "2a360f43",
+   "text": "Later, his parents knew his love for it and they decided to send him to a martial arts school.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/2a360f43.opus",
+   "ps": "lˈATəɹ , hɪz pˈɛɹᵊnts nˈu hɪz lˈʌv fɔɹ ɪt ænd ðA dəsˈIdᵻd tə sˈɛnd hˌɪm tə ɐ mˈɑɹʃəl ˈɑɹts skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Liu studied hard and did well at school, but he has to leave school early because of his poor family.",
+   "key": "65e9037b",
+   "text": "Liu studied hard and did well at school, but he has to leave school early because of his poor family.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/65e9037b.opus",
+   "ps": "ljˈO stˈʌdid hˈɑɹd ænd dˈɪd wˈɛl æt skˈul , bˌʌt hi hæz tə lˈiv skˈul ˈɜɹli bəkˈʌz ʌv hɪz pˈʊɹ fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He didn't do a job about martial arts, but the love for it was still in his heart.",
+   "key": "3867ed0c",
+   "text": "He didn't do a job about martial arts, but the love for it was still in his heart.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/3867ed0c.opus",
+   "ps": "hˌi dˈɪdᵊnt dˈu ɐ ʤˈɑb əbˈWt mˈɑɹʃəl ˈɑɹts , bˌʌt ðə lˈʌv fɔɹ ɪt wʌz stˈɪl ɪn hɪz hˈɑɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "One day, when Liu was practicing martial arts, he found that his three sons were imitating (模仿) his action.",
+   "key": "2dd89400",
+   "text": "One day, when Liu was practicing martial arts, he found that his three sons were imitating his action.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/2dd89400.opus",
+   "ps": "wˈʌn dˈA , wˌɛn ljˈO wʌz pɹˈæktəsɪŋ mˈɑɹʃəl ˈɑɹts , hi fˈWnd ðæt hɪz θɹˈi sˈʌnz wɜɹ ˈɪmᵻtˌATɪŋ hɪz ˈækʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Hey, boys!",
+   "key": "31210f5d",
+   "text": "\"Hey, boys!",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/31210f5d.opus",
+   "ps": "“ hˈA , bˈYz !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I will teach you if you love the martial arts.\"",
+   "key": "f13ca293",
+   "text": "I will teach you if you love the martial arts.\"",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/f13ca293.opus",
+   "ps": "ˌI wɪl tˈiʧ ju ɪf ju lˈʌv ðə mˈɑɹʃəl ˈɑɹts . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Hearing this, the boys were excited.",
+   "key": "475acbe4",
+   "text": "Hearing this, the boys were excited.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/475acbe4.opus",
+   "ps": "hˈɪɹɪŋ ðˈɪs , ðə bˈYz wɜɹ ɪksˈITᵻd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Then some villagers also send their children to learn martial arts.",
+   "key": "7c030ab2",
+   "text": "Then some villagers also send their children to learn martial arts.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/7c030ab2.opus",
+   "ps": "ðˈɛn sˌʌm vˈɪlɪʤəɹz ˈɔlsO sˈɛnd ðɛɹ ʧˈɪldɹᵊn tə lˈɜɹn mˈɑɹʃəl ˈɑɹts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "As more and more children came to learn from him, Liu started a martial arts class.",
+   "key": "5c93ed4e",
+   "text": "As more and more children came to learn from him, Liu started a martial arts class.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/5c93ed4e.opus",
+   "ps": "ˌæz mˈɔɹ ænd mˈɔɹ ʧˈɪldɹᵊn kˈAm tə lˈɜɹn fɹʌm hˌɪm , ljˈO stˈɑɹTᵻd ɐ mˈɑɹʃəl ˈɑɹts klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In Liu's mind, practicing martial arts is a great way to keep healthy.",
+   "key": "831dad98",
+   "text": "In Liu's mind, practicing martial arts is a great way to keep healthy.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/831dad98.opus",
+   "ps": "ɪn ljˈOz mˈInd , pɹˈæktəsɪŋ mˈɑɹʃəl ˈɑɹts ɪz ɐ ɡɹˈAt wˈA tə kˈip hˈɛlθi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"The more the children practice martial arts, the healthier they will be,\" said Liu.",
+   "key": "b3a01427",
+   "text": "\"The more the children practice martial arts, the healthier they will be,\" said Liu.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/b3a01427.opus",
+   "ps": "“ ðə mˈɔɹ ðə ʧˈɪldɹᵊn pɹˈæktəs mˈɑɹʃəl ˈɑɹts , ðə hˈɛlθiəɹ ðA wɪl bˈi , ” sˈɛd ljˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He hopes the children will grow up healthily and happily.",
+   "key": "e4f2f151",
+   "text": "He hopes the children will grow up healthily and happily.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/e4f2f151.opus",
+   "ps": "hˌi hˈOps ðə ʧˈɪldɹᵊn wɪl ɡɹˈO ˌʌp hˈɛlθəli ænd hˈæpəli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Martial arts could become their lifelong hobby,\" added Liu.",
+   "key": "b697da65",
+   "text": "\"Martial arts could become their lifelong hobby,\" added Liu.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/b697da65.opus",
+   "ps": "“ mˈɑɹʃəl ˈɑɹts kʊd bəkˈʌm ðɛɹ lˈIflˌɔŋ hˈɑbi , ” ˈædᵻd ljˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In China, choosing a New Year gift for children can show your good wishes to them.",
+   "key": "a0a82226",
+   "text": "In China, choosing a New Year gift for children can show your good wishes to them.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/a0a82226.opus",
+   "ps": "ɪn ʧˈInə , ʧˈuzɪŋ ɐ nˈu jˈɪɹ ɡˈɪft fɔɹ ʧˈɪldɹᵊn kæn ʃˈO jʊɹ ɡˈʊd wˈɪʃᵻz tə ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Do you know how to choose gifts?",
+   "key": "79aad0da",
+   "text": "Do you know how to choose gifts?",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/79aad0da.opus",
+   "ps": "dˈu ju nˈO hˌW tə ʧˈuz ɡˈɪfts ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Here are some popular gifts for children.",
+   "key": "d108a701",
+   "text": "Here are some popular gifts for children.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/d108a701.opus",
+   "ps": "hˈɪɹ ɑɹ sˌʌm pˈɑpjələɹ ɡˈɪfts fɔɹ ʧˈɪldɹᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Candy · Take some candy with you during Chinese New Year when you visit a family with children.",
+   "key": "e6fd4f73",
+   "text": "Candy. Take some candy with you during Chinese New Year when you visit a family with children.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/e6fd4f73.opus",
+   "ps": "kˈændi . tˈAk sˌʌm kˈændi wɪð ju dˈʊɹɪŋ ʧˌInˈiz nˈu jˈɪɹ wˌɛn ju vˈɪzət ɐ fˈæmᵊli wɪð ʧˈɪldɹᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The children must be happy when they get the candy.",
+   "key": "91ea0943",
+   "text": "The children must be happy when they get the candy.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/91ea0943.opus",
+   "ps": "ðə ʧˈɪldɹᵊn mˈʌst bi hˈæpi wˌɛn ðA ɡɛt ðə kˈændi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However lots of parents don't want their children to eat too much candy because it's not good for their teeth.",
+   "key": "d3210f77",
+   "text": "However lots of parents don't want their children to eat too much candy because it's not good for their teeth.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/d3210f77.opus",
+   "ps": "hWˈɛvəɹ lˈɑts ʌv pˈɛɹᵊnts dˈOnt wˈɑnt ðɛɹ ʧˈɪldɹᵊn tʊ ˈit tˈu mˈʌʧ kˈændi bəkˈʌz ɪts nˌɑt ɡˈʊd fɔɹ ðɛɹ tˈiθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Red packets (hongbao) · If your Chinese friends have children, do not forget to prepare some red packets when you visit your friends during Chinese New Year.",
+   "key": "085b8be0",
+   "text": "Red packets (hongbao). If your Chinese friends have children, do not forget to prepare some red packets when you visit your friends during Chinese New Year.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/085b8be0.opus",
+   "ps": "ɹˈɛd pˈækəts ( hˌʊŋbˈW ) . ˌɪf jʊɹ ʧˌInˈiz fɹˈɛndz hæv ʧˈɪldɹᵊn , dˈu nˌɑt fəɹɡˈɛt tə pɹipˈɛɹ sˌʌm ɹˈɛd pˈækəts wˌɛn ju vˈɪzət jʊɹ fɹˈɛndz dˈʊɹɪŋ ʧˌInˈiz nˈu jˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Giving red packets to kids during the Spring Festival is to send good wishes and luck to them.",
+   "key": "46f8bb0a",
+   "text": "Giving red packets to kids during the Spring Festival is to send good wishes and luck to them.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/46f8bb0a.opus",
+   "ps": "ɡˈɪvɪŋ ɹˈɛd pˈækəts tə kˈɪdz dˈʊɹɪŋ ðə spɹˈɪŋ fˈɛstəvᵊl ɪz tə sˈɛnd ɡˈʊd wˈɪʃᵻz ænd lˈʌk tə ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "School supplies · You can visit your Chinese friends with some school supplies if they have children.",
+   "key": "9f549377",
+   "text": "School supplies. You can visit your Chinese friends with some school supplies if they have children.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/9f549377.opus",
+   "ps": "skˈul səplˈIz . jˌu kæn vˈɪzət jʊɹ ʧˌInˈiz fɹˈɛndz wɪð sˌʌm skˈul səplˈIz ɪf ðA hæv ʧˈɪldɹᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You can buy something like a pen or a school notebook.",
+   "key": "7a17a0ea",
+   "text": "You can buy something like a pen or a school notebook.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/7a17a0ea.opus",
+   "ps": "jˌu kæn bˈI sˈʌmθˌɪŋ lˈIk ɐ pˈɛn ɔɹ ɐ skˈul nˈOtbˌʊk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If the child loves painting, he must be happy to get a nice box of painting brushes.",
+   "key": "bbb6420a",
+   "text": "If the child loves painting, he must be happy to get a nice box of painting brushes.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/bbb6420a.opus",
+   "ps": "ˌɪf ðə ʧˈIld lˈʌvz pˈAntɪŋ , hi mˈʌst bi hˈæpi tə ɡɛt ɐ nˈIs bˈɑks ʌv pˈAntɪŋ bɹˈʌʃᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Toys · A good-quality toy is a nice gift for children, such as a Barbie doll for a little girl, and a remote control (遥控) car for a little boy.",
+   "key": "0b3e56a1",
+   "text": "Toys. A good-quality toy is a nice gift for children, such as a Barbie doll for a little girl, and a remote control car for a little boy.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/0b3e56a1.opus",
+   "ps": "tˈYz . ɐ ɡˌʊdkwˈɑləTi tˈY ɪz ɐ nˈIs ɡˈɪft fɔɹ ʧˈɪldɹᵊn , sˈʌʧ æz ɐ bˈɑɹbi dˈɑl fɔɹ ɐ lˈɪTᵊl ɡˈɜɹl , ænd ɐ ɹəmˈOt kəntɹˈOl kˈɑɹ fɔɹ ɐ lˈɪTᵊl bˈY ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A chess set is also a good gift for teenagers.",
+   "key": "00b57fb4",
+   "text": "A chess set is also a good gift for teenagers.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/00b57fb4.opus",
+   "ps": "ɐ ʧˈɛs sˈɛt ɪz ˈɔlsO ɐ ɡˈʊd ɡˈɪft fɔɹ tˈinˌAʤəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dear Nick, How is everything going? I know you hardly ever exercise. And I heard you had a cold again last week.",
+   "key": "dfa05e06",
+   "text": "Dear Nick, How is everything going? I know you hardly ever exercise. And I heard you had a cold again last week.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/dfa05e06.opus",
+   "ps": "dˈɪɹ nˈɪk , hˌW ɪz ˈɛvəɹiθˌɪŋ ɡˈOɪŋ ? ˌI nˈO ju hˈɑɹdli ˈɛvəɹ ˈɛksəɹsˌIz . ˌænd ˌI hˈɜɹd ju hæd ɐ kˈOld əɡˈɛn lˈæst wˈik ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I'm sorry to hear that, so I'm writing to encourage you to do more exercise.",
+   "key": "c865b328",
+   "text": "I'm sorry to hear that, so I'm writing to encourage you to do more exercise.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/c865b328.opus",
+   "ps": "ˌIm sˈɔɹi tə hˈɪɹ ðˈæt , sˌO ˌIm ɹˈITɪŋ tʊ ɪnkˈɜɹɪʤ ju tə dˈu mˈɔɹ ˈɛksəɹsˌIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Sports are good for both our body and mind. They not only make us stronger and keep illness away, but also build our willpower and help us relax.",
+   "key": "8e9e42b8",
+   "text": "Sports are good for both our body and mind. They not only make us stronger and keep illness away, but also build our willpower and help us relax.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/8e9e42b8.opus",
+   "ps": "spˈɔɹts ɑɹ ɡˈʊd fɔɹ bˈOθ ˌWəɹ bˈɑdi ænd mˈInd . ðˌA nˌɑt ˈOnli mˌAk ˌʌs stɹˈɔŋɡəɹ ænd kˈip ˈɪlnəs əwˈA , bˌʌt ˈɔlsO bˈɪld ˌWəɹ wˈɪlpˌWəɹ ænd hˈɛlp ˌʌs ɹəlˈæks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In my daily life, I stay healthy in three simple ways. Every morning, I run for twenty minutes. After school, I often play basketball with my friends, and on weekends I go swimming with my dad.",
+   "key": "1c5496cd",
+   "text": "In my daily life, I stay healthy in three simple ways. Every morning, I run for twenty minutes. After school, I often play basketball with my friends, and on weekends I go swimming with my dad.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/1c5496cd.opus",
+   "ps": "ɪn mI dˈAli lˈIf , ˌI stˈA hˈɛlθi ɪn θɹˈi sˈɪmpəl wˈAz . ˈɛvəɹi mˈɔɹnɪŋ , ˌI ɹˈʌn fɔɹ twˈɛnti mˈɪnəts . ˈæftəɹ skˈul , ˌI ˈɔfᵊn plˈA bˈæskətbˌɔl wɪð mI fɹˈɛndz , ænd ˌɔn wˈikˌɛndz ˌI ɡˌO swˈɪmɪŋ wɪð mI dˈæd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For you, I advise starting with easy habits like walking for fifteen minutes a day. You can also join a sports club to make exercise fun. I hope you will get healthier soon!",
+   "key": "c2b65c7b",
+   "text": "For you, I advise starting with easy habits like walking for fifteen minutes a day. You can also join a sports club to make exercise fun. I hope you will get healthier soon!",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/c2b65c7b.opus",
+   "ps": "fˌɔɹ ju , ˌI ədvˈIz stˈɑɹTɪŋ wɪð ˈizi hˈæbəts lˈIk wˈɔkɪŋ fɔɹ fˌɪftˈin mˈɪnəts ɐ dˈA . jˌu kæn ˈɔlsO ʤˈYn ɐ spˈɔɹts klˈʌb tə mˌAk ˈɛksəɹsˌIz fˈʌn . ˌI hˈOp ju wɪl ɡɛt hˈɛlθiəɹ sˈun !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Yours, Li Ming",
+   "key": "d6004131",
+   "text": "Yours, Li Ming.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/d6004131.opus",
+   "ps": "jˈɔɹz , lˈi mˈiŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I want to be a pilot.",
+   "key": "ce977b55",
+   "text": "I want to be a pilot.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/ce977b55.opus",
+   "ps": "ˌI wˈɑnt tə bi ɐ pˈIlət ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I'd like to be a pilot.",
+   "key": "5ec55dc1",
+   "text": "I'd like to be a pilot.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/5ec55dc1.opus",
+   "ps": "ˌId lˈIk tə bi ɐ pˈIlət ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "How often does she go shopping?",
+   "key": "4cf0767f",
+   "text": "How often does she go shopping?",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/4cf0767f.opus",
+   "ps": "hˌW ˈɔfᵊn dˈʌz ʃi ɡˌO ʃˈɑpɪŋ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "How often does she shop?",
+   "key": "2e4135fd",
+   "text": "How often does she shop?",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/2e4135fd.opus",
+   "ps": "hˌW ˈɔfᵊn dˈʌz ʃi ʃˈɑp ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Where did you go on vacation?",
+   "key": "89556a21",
+   "text": "Where did you go on vacation?",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/89556a21.opus",
+   "ps": "wˌɛɹ dˈɪd ju ɡˌO ˌɔn vAkˈAʃən ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Where did you go on your vacation?",
+   "key": "ae01116c",
+   "text": "Where did you go on your vacation?",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/ae01116c.opus",
+   "ps": "wˌɛɹ dˈɪd ju ɡˌO ˌɔn jʊɹ vAkˈAʃən ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Where did you go on holiday?",
+   "key": "c45ef126",
+   "text": "Where did you go on holiday?",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/c45ef126.opus",
+   "ps": "wˌɛɹ dˈɪd ju ɡˌO ˌɔn hˈɑlədˌA ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I have to look after my brother.",
+   "key": "21e4ef76",
+   "text": "I have to look after my brother.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/21e4ef76.opus",
+   "ps": "ˌI hæv tə lˈʊk ˈæftəɹ mI bɹˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I must look after my brother.",
+   "key": "185a7cc4",
+   "text": "I must look after my brother.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/185a7cc4.opus",
+   "ps": "ˌI mˈʌst lˈʊk ˈæftəɹ mI bɹˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I have to take care of my brother.",
+   "key": "a24185b2",
+   "text": "I have to take care of my brother.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/a24185b2.opus",
+   "ps": "ˌI hæv tə tˈAk kˈɛɹ ʌv mI bɹˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There will be more cars.",
+   "key": "11d29d36",
+   "text": "There will be more cars.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/11d29d36.opus",
+   "ps": "ðˌɛɹ wɪl bi mˈɔɹ kˈɑɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I think there will be more cars.",
+   "key": "1214e1ff",
+   "text": "I think there will be more cars.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/1214e1ff.opus",
+   "ps": "ˌI θˈɪŋk ðɛɹ wɪl bi mˈɔɹ kˈɑɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There will be more cars in the future.",
+   "key": "1310b6a3",
+   "text": "There will be more cars in the future.",
+   "file": "audio/s/jn-8-eng-a-tianqiao-fin-2024/1310b6a3.opus",
+   "ps": "ðˌɛɹ wɪl bi mˈɔɹ kˈɑɹz ɪn ðə fjˈuʧəɹ ."
+  }
+ ]
+}
