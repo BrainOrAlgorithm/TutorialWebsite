@@ -1,0 +1,25 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2215.69it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 26851.25it/s]
+jn-9-eng-b-lixia-mock3-2024: 14 clips, 13 pass at once
+  seed 1: 1 tried, 0 now pass
+  seed 2: 1 tried, 0 now pass
+  seed 3: 1 tried, 0 now pass
+  seed 4: 1 tried, 0 now pass
+  seed 5: 1 tried, 0 now pass
+  seed 6: 1 tried, 0 now pass
+  seed 7: 1 tried, 0 now pass
+  seed 8: 1 tried, 0 now pass
+  seed 9: 1 tried, 0 now pass
+  seed 10: 1 tried, 0 now pass
+  seed 11: 1 tried, 0 now pass
+  seed 12: 1 tried, 0 now pass
+  seed 13: 1 tried, 0 now pass
+  seed 14: 1 tried, 0 now pass
+  seed 15: 1 tried, 0 now pass
+  seed 16: 1 tried, 0 now pass
+  seed L0: 1 tried, 0 now pass
+  seed L1: 1 tried, 0 now pass
+  seed L2: 1 tried, 0 now pass
+  seed L3: 1 tried, 0 now pass
+LISTEN jn-9-eng-b-lixia-mock3-2024: clips 14 first 13 other seed 1 left 1
+LEFT s dec7d6f1 | Every person's saliva has a microbiome in it. | Every person's saliva has a microbiome in it. | ɛ v ɹ i p ɜː s ə n s ə l aɪ v ɐ h æ z ɐ m aɪ k ɹ oʊ b aɪ oʊ m ɪ n ɪ t | [('pˈɜɹsᵊnz', 5, 'z', '-', -6.2)] 0.0 []
