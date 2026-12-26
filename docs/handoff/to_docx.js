@@ -7,7 +7,7 @@ module.exports = async () => {
   let h = 0, num = 0; const toc = [], body = [], refs = [];
   const line = (c, sz = 4) => ({ style: BS.SINGLE, size: sz, color: c, space: 6 }), HL = [D.HeadingLevel.HEADING_1, D.HeadingLevel.HEADING_2, D.HeadingLevel.HEADING_3, D.HeadingLevel.HEADING_4, D.HeadingLevel.HEADING_5, D.HeadingLevel.HEADING_6];
   for (const b of B) {
-    if (b.k === "h") { const id = "h" + ++h; if (b.n === 1 || (b.n === 2)) toc.push([b.n, id, b.t]); body.push(new P({ heading: HL[b.n - 1], pageBreakBefore: b.n === 1, children: [new D.Bookmark({ id, children: inl(b.t).map((x) => new T({ text: x.t })) })] })); }
+    if (b.k === "h") { const id = "h" + ++h; if (b.n === 1 || (b.n === 2)) toc.push([b.n, id, b.t]); body.push(new P({ heading: HL[b.n - 1], pageBreakBefore: b.n === 1, children: [new D.BookmarkStart(id, h), ...inl(b.t).map((x) => new T({ text: x.t })), new D.BookmarkEnd(h)] })); }
     else if (b.k === "p") body.push(new P({ spacing: { before: 70, after: 70, line: 320 }, children: R(b.t) }));
     else if (b.k === "quote") b.t.forEach((x, i) => body.push(new P({ indent: { left: 240 }, spacing: { before: i ? 0 : 90, after: i === b.t.length - 1 ? 120 : 0, line: 310 }, shading: clear("F3F9F6"), border: { left: line("0F7A55", 18) }, children: R(x) })));
     else if (b.k === "list") { const no = b.it.some((x) => x.no), ref = no ? "n" + ++num : "bul"; if (no) refs.push(ref); b.it.forEach((x) => { const box = /^\[ \] /.test(x.t); body.push(new P({ ...(box ? { indent: { left: 400, hanging: 300 } } : { numbering: { reference: x.no ? ref : "bul", level: x.d } }), spacing: { before: 30, after: 30, line: 310 }, children: R(x.t.replace(/^\[ \] /, "□ ")) })); }); }
