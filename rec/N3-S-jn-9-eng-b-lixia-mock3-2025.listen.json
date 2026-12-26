@@ -1,0 +1,58 @@
+{
+"id": "jn-9-eng-b-lixia-mock3-2025",
+"clips": [
+{
+"kind": "s",
+"key": "894b9414",
+"text": "He points out people can learn calligraphy at any age, as opposed to the opinion that calligraphy must be learned from childhood.",
+"ps": "hˌi pˈYnts ˈWt pˈipᵊl kæn lˈɜɹn kəlˈɪɡɹəfi æt ˈɛni ˈAʤ , æz əpˈOzd tə ði əpˈɪnjᵊn ðæt kəlˈɪɡɹəfi mˈʌst bi lˈɜɹnd fɹʌm ʧˈIldhˌʊd .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"He points out people can learn calligraphy at any age, as opposed to the opinion that calligraphy must be learned from childhood."
+],
+"said": "h iː p oɪ n t s aʊ t p iː p əl k æ n l ɜː n k ə l ɪ ɡ ɹ ə f i æ ɾ ɛ n i eɪ dʒ æ z ɐ p oʊ z t ə ð ɪ ɐ p ɪ n j ə n ð æ t k ə l ɪ ɡ ɹ ə f i m ʌ s t b i l ɜː n d f ɹ ʌ m tʃ aɪ l d h ə d",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 7.44,
+"peak": -1.6,
+"level": -22.5,
+"head": -70.8,
+"tail": -89.2,
+"floor": -82.6,
+"pause": 0.48,
+"click": 19.5,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "51b0b387",
+"text": "For Zhou Jinsheng, writing calligraphy is more like a sports activity.",
+"ps": "fˌɔɹ ʤˈO ʤˌinʃˈəŋ , ɹˈITɪŋ kəlˈɪɡɹəfi ɪz mˈɔɹ lˈIk ɐ spˈɔɹts æktˈɪvəTi .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"For Zhou Jinsheng, writing calligraphy is more like a sports activity."
+],
+"said": "f ɚ dʒ oʊ dʒ iː n ʃ ʌ ŋ ɹ aɪ d ɪ ŋ k ə l ɛ ɡ ɹ ə f i ɪ z m oːɹ l aɪ k ɐ s p oːɹ t s æ k t ɪ v ᵻ ɾ i",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 4.33,
+"peak": -2.0,
+"level": -21.9,
+"head": -59.6,
+"tail": -88.6,
+"floor": -85.2,
+"pause": 0.36,
+"click": 15.9,
+"blip": 0
+}
+],
+"alt": {}
+}
