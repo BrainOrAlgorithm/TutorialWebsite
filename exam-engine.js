@@ -6,7 +6,30 @@
 (function () {
   const PROGRESS_PREFIX = "quancheng_paper_prog_v1_";
   const WRONG_BOOK_KEY = "quancheng_wrong_book_v1";
+  const FAV_Q_KEY = "quancheng_fav_q_v1";
   const PREFS_KEY = "quancheng_exam_prefs_v1";
+  const HISTORY_LOG_KEY = "quancheng_history_log_v1";
+
+  function getHistoryLog() {
+    const list = loadJSON(HISTORY_LOG_KEY, []);
+    return Array.isArray(list) ? list : [];
+  }
+
+  function saveHistoryLog(list) {
+    saveJSON(HISTORY_LOG_KEY, Array.isArray(list) ? list.slice(0, 500) : []);
+  }
+
+  function appendHistoryLog(entry) {
+    if (!entry) return;
+    const list = getHistoryLog();
+    const row = Object.assign({
+      id: `h_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
+      updatedAt: Date.now()
+    }, entry);
+    list.unshift(row);
+    saveHistoryLog(list);
+    return row;
+  }
 
   function loadJSON(key, fallback) {
     try {
@@ -52,6 +75,7 @@
     mock: null,
     transMode: {},
     openEssaySections: new Set(),
+    openTranscripts: new Set(),
     collapsedHandouts: new Set(),
     peekedHandouts: new Set(),
     speakingKey: null,
@@ -61,6 +85,7 @@
     timerRunning: false,
     timerHandle: null,
     exportPaperId: null,
+    vocabReturn: null,
     prefs: Object.assign({}, defaultPrefs, loadJSON(PREFS_KEY, {}))
   };
 
@@ -73,7 +98,8 @@
 
   const { typo: typoRaw, getPaperProvenance, getSectionVisualId, getQuestionVisualId, getOptionVisualMap, getAnswerVisualId, getIllustrationSVG, getOptionLetter, getOptionBody, getPaperMetaCounts, getShortSectionTitle } = window.QCCore;
 
-  const subjectNow = () => (engineState.paper && engineState.paper.subject) || "";
+  let _subOverride = "";
+  const subjectNow = () => _subOverride || (engineState.paper && engineState.paper.subject) || "";
   const typo = (s, sub) => typoRaw(s, sub || subjectNow());
 
   // 数学、物理题干里的简单分数写成上下结构，变量与点名用数学斜体，与解析里的公式和印刷试卷保持一致
@@ -134,7 +160,25 @@
     return t.replace(/\s{2,}/g, " ").trim() || String(raw || "");
   }
 
-  function renderRichText(str) {
+  function renderRichText(str, sub) {
+    if (sub) {
+      const prev = _subOverride;
+      _subOverride = sub;
+      try { return renderRichText(str); } finally { _subOverride = prev; }
+    }
+    if (subjectNow() === "数学" && str != null && String(str).indexOf("$") !== -1) {
+      const stash = [];
+      const masked = String(str).replace(/\$\$[\s\S]+?\$\$|\$[^$\n]+?\$/g, (m) => {
+        const isDisp = m.startsWith("$$") && m.endsWith("$$") && m.length > 4;
+        const tex = (isDisp ? m.slice(2, -2) : m.slice(1, -1)).replace(/[\uE010-\uE01F]/g, "");
+        const idx = stash.length;
+        stash.push(`<span class="mx${isDisp ? " mx-display" : ""}" data-tex="${escapeHTML(tex)}">${escapeHTML(tex)}</span>`);
+        return `\uE020${idx}\uE021`;
+      });
+      if (stash.length) {
+        return mathy(richText(masked)).replace(/\uE020(\d+)\uE021/g, (_, i) => stash[+i]);
+      }
+    }
     return mathy(richText(str));
   }
   function richText(str) {
@@ -446,6 +490,8 @@
     back: svgI('<path d="M15 5l-7 7 7 7"/>', 20),
     check: svgI('<path d="M5 12.5l4.5 4.5L19 7.5"/>', 16),
     cross: svgI('<path d="M6 6l12 12M18 6L6 18"/>', 16),
+    judgeOk: '<svg class="i" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.2 12.6l4.6 4.6L18.8 7.6"/></svg>',
+    judgeBad: '<svg class="i" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.8 6.8l10.4 10.4M17.2 6.8L6.8 17.2"/></svg>',
     star: svgI('<path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.6 9.7l5.8-.8z"/>', 18),
     flag: svgI('<path d="M6 21V4m0 0h11l-2.4 4L17 12H6"/>', 15),
     sheet: svgI('<rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/>', 20),
@@ -458,6 +504,8 @@
     zoom: svgI('<circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5M10.5 8v5M8 10.5h5"/>', 15),
     chev: svgI('<path d="M7 10l5 5 5-5"/>', 15),
     sound: svgI('<path d="M5 9.5v5h3.200L13 18.5v-13L8.200 9.5zM16.5 9a4.200 4.200 0 010 6"/>', 16),
+    headphones: svgI('<path d="M4 13a8 8 0 0116 0"/><rect x="3" y="13" width="3.5" height="6" rx="1.5"/><rect x="17.5" y="13" width="3.5" height="6" rx="1.5"/>', 16),
+    script: svgI('<path d="M6 4h9l4 4v12H6z"/><path d="M15 4v4h4M9 12h6M9 16h4"/>', 15),
     x: svgI('<path d="M6 6l12 12M18 6L6 18"/>', 20)
   };
 
@@ -552,29 +600,244 @@
     getBridge().onProgressChanged();
   }
 
+  let _wrongActiveCache = null;
+  let _favQIdCache = null;
+
   function getWrongBook() {
     const list = loadJSON(WRONG_BOOK_KEY, []);
     return Array.isArray(list) ? list : [];
   }
 
   function saveWrongBook(list) {
+    _wrongActiveCache = null;
     saveJSON(WRONG_BOOK_KEY, list);
     getBridge().onWrongBookChanged();
+  }
+
+  function isIdInWrongBook(id) {
+    if (!_wrongActiveCache) {
+      _wrongActiveCache = new Set(getWrongBook().filter((it) => !it.ok).map((it) => it.id));
+    }
+    return _wrongActiveCache.has(id);
   }
 
   function removeWrongItem(id) {
     const next = getWrongBook().filter((item) => item.id !== id);
     saveWrongBook(next);
+    const parts = String(id || "").split("::");
+    if (parts.length >= 3) {
+      const pid = parts[0], key = qKey(parts[1], parts.slice(2).join("::"));
+      const saved = loadPaperProgress(pid);
+      if (saved && saved.selfMarks && saved.selfMarks[key] === "wrong") {
+        delete saved.selfMarks[key];
+        saveJSON(getProgressStorageKey(pid), saved);
+      }
+      if (engineState.paper && engineState.paper.id === pid && engineState.selfMarks[key] === "wrong") {
+        delete engineState.selfMarks[key];
+      }
+    }
   }
 
   function clearWrongBook() {
     saveWrongBook([]);
   }
 
-  // 收错题：只收做了但没做对的题（空着的不算错题）；错题本里已有的题这次做对了，标成“已掌握”
-  function recordWrongQuestions(paper, onlySecId, onlyNum) {
+  function getFavQuestions() {
+    const list = loadJSON(FAV_Q_KEY, []);
+    return Array.isArray(list) ? list : [];
+  }
+
+  function saveFavQuestions(list) {
+    _favQIdCache = null;
+    saveJSON(FAV_Q_KEY, list);
+    window.dispatchEvent(new CustomEvent("qc-favq", { detail: { count: list.length } }));
+  }
+
+  function isIdFavQuestion(id) {
+    if (!_favQIdCache) {
+      _favQIdCache = new Set(getFavQuestions().map((it) => it.id));
+    }
+    return _favQIdCache.has(id);
+  }
+
+  function questionIdentity(paper, sec, q) {
+    const f = q.from || { paperId: paper.id, secId: sec.id, num: q.num };
+    const src = window.QCData.get(f.paperId) || paper;
+    const id = `${f.paperId}::${f.secId}::${f.num}`;
+    const topic = q._zjTopic || (window.QCTopics ? window.QCTopics.tagQuestion(src, sec, q).t : "");
+    return { f, src, id, topic };
+  }
+
+  function buildQuestionSnapshot(paper, sec, q) {
+    const { f, src, id, topic } = questionIdentity(paper, sec, q);
+    return {
+      id,
+      paperId: f.paperId,
+      paperTitle: src.shortTitle || src.title,
+      grade: src.grade || paper.grade || "",
+      subject: src.subject || paper.subject || "",
+      district: src.district || "",
+      year: src.year || "",
+      secId: f.secId,
+      secTitle: getShortSectionTitle(q.from ? q.from.secTitle || sec.title : sec.title),
+      secType: sec.type,
+      qNum: f.num,
+      stem: q.stem,
+      options: q.options || [],
+      answer: q.answer,
+      analysis: q.analysis || "",
+      keyPoint: [q.keyPoint, q.trap].filter(Boolean).join("\n"),
+      topic,
+      visualId: getQuestionVisualId(q.from ? src : paper, sec, q),
+      optionVisuals: getOptionVisualMap(q.from ? src : paper, sec, q)
+    };
+  }
+
+  function isQuestionInWrongBook(paper, sec, q) {
+    return isIdInWrongBook(questionIdentity(paper, sec, q).id);
+  }
+
+  function isFavQuestion(paper, sec, q) {
+    return isIdFavQuestion(questionIdentity(paper, sec, q).id);
+  }
+
+  function toggleFavQuestion(paper, sec, q) {
+    const list = getFavQuestions();
+    const { id } = questionIdentity(paper, sec, q);
+    const idx = list.findIndex((it) => it.id === id);
+    if (idx >= 0) {
+      list.splice(idx, 1);
+      saveFavQuestions(list);
+      UI.toast("已取消收藏本题");
+      return false;
+    }
+    const snap = buildQuestionSnapshot(paper, sec, q);
+    list.unshift(Object.assign(snap, { note: "", addedAt: Date.now() }));
+    saveFavQuestions(list);
+    UI.toast("已收藏本题，可在顶部「收藏」查看");
+    return true;
+  }
+
+  function removeFavQuestion(id) {
+    saveFavQuestions(getFavQuestions().filter((it) => it.id !== id));
+  }
+
+  function updateFavQuestionNote(id, note) {
+    const list = getFavQuestions();
+    const hit = list.find((it) => it.id === id);
+    if (!hit) return;
+    hit.note = String(note || "").trim();
+    saveFavQuestions(list);
+  }
+
+  function clearFavQuestions() {
+    saveFavQuestions([]);
+  }
+
+  // 手动点击红圈 ✕ 才收录错题本（严格遵循：交卷批改不自动塞题，只有主动点红圈 ✕ 才进错题本）
+  const SRS_DAYS = [1, 3, 7, 15];
+  function addManualWrong(paper, sec, q) {
+    const list = getWrongBook();
+    const map = new Map(list.map((it) => [it.id, it]));
+    const now = Date.now();
+    const snap = buildQuestionSnapshot(paper, sec, q);
+    const old = map.get(snap.id);
+    const userVal = String(engineState.answers[qKey(sec.id, q.num)] || "").trim();
+    map.set(snap.id, Object.assign(snap, {
+      userWrongAnswer: userVal || "手动标错",
+      stage: 0,
+      nextReviewAt: now + SRS_DAYS[0] * 86400000,
+      wrongCount: !old ? 1 : (old.wrongCount || 1) + (!old.ok && now - (old.addedAt || 0) < 6 * 3600e3 ? 0 : 1),
+      addedAt: now,
+      ok: false,
+      manualAdded: true
+    }));
+    saveWrongBook([...map.values()].sort((a, b) => (b.addedAt || 0) - (a.addedAt || 0)));
+    window.dispatchEvent(new CustomEvent("qc-graded", {
+      detail: {
+        paper,
+        records: [{ id: snap.id, paperId: snap.paperId, secId: snap.secId, qNum: String(snap.qNum), subject: snap.subject, grade: snap.grade, topic: snap.topic, correct: false, partial: false }],
+        isFullSubmit: false,
+        onlySecId: sec.id,
+        selfPaperStats: engineState.submitted ? computePaperStats(paper, engineState.answers) : null
+      }
+    }));
+  }
+
+  function addWrongFromSnapshot(snap) {
+    if (!snap || !snap.id) return false;
     const map = new Map(getWrongBook().map((it) => [it.id, it]));
-    let added = 0, touched = false;
+    const now = Date.now();
+    const old = map.get(snap.id);
+    if (old && !old.ok) {
+      map.delete(snap.id);
+      saveWrongBook([...map.values()].sort((a, b) => (b.addedAt || 0) - (a.addedAt || 0)));
+      return false;
+    }
+    map.set(snap.id, Object.assign({}, snap, {
+      userWrongAnswer: (old && old.userWrongAnswer) || "从收藏题库加入",
+      stage: 0,
+      nextReviewAt: now + SRS_DAYS[0] * 86400000,
+      wrongCount: old ? (old.wrongCount || 1) + 1 : 1,
+      addedAt: now,
+      ok: false,
+      manualAdded: true
+    }));
+    saveWrongBook([...map.values()].sort((a, b) => (b.addedAt || 0) - (a.addedAt || 0)));
+    return true;
+  }
+
+  function resolveManualWrong(paper, sec, q, mode) {
+    const { id, f, src, topic } = questionIdentity(paper, sec, q);
+    const list = getWrongBook();
+    const idx = list.findIndex((it) => it.id === id);
+    const now = Date.now();
+    let srsUp = 0, srsDone = 0;
+    if (idx >= 0) {
+      const old = list[idx];
+      if (mode === "remove") {
+        list.splice(idx, 1);
+        saveWrongBook(list);
+      } else if (mode === "right") {
+        const recentUndo = !paper.srsReview && !old.ok && (old.wrongCount || 1) <= 1 && (now - (old.addedAt || 0) < 10 * 60 * 1000);
+        if (recentUndo) {
+          list.splice(idx, 1);
+        } else if (!old.ok) {
+          if (paper.srsReview) {
+            const nextStage = (Number(old.stage) || 0) + 1;
+            old.stage = Math.min(3, nextStage);
+            old.lastReviewedAt = now;
+            if (nextStage >= 3) { old.ok = true; old.okAt = now; old.nextReviewAt = 0; srsDone++; }
+            else { old.nextReviewAt = now + SRS_DAYS[old.stage] * 86400000; srsUp++; }
+          } else {
+            old.stage = 3; old.ok = true; old.okAt = now; old.nextReviewAt = 0;
+          }
+        }
+        saveWrongBook(list);
+      }
+    }
+    if (srsDone || srsUp) {
+      setTimeout(() => UI.toast(srsDone ? "抗遗忘通关毕业！" : "抗遗忘通关，已排入下一巩固周期"), 420);
+    }
+    if (mode === "right") {
+      window.dispatchEvent(new CustomEvent("qc-graded", {
+        detail: {
+          paper,
+          records: [{ id, paperId: f.paperId, secId: f.secId, qNum: String(f.num), subject: src.subject || paper.subject || "", grade: src.grade || paper.grade || "", topic, correct: true, partial: false }],
+          isFullSubmit: false,
+          onlySecId: sec.id,
+          selfPaperStats: engineState.submitted ? computePaperStats(paper, engineState.answers) : null
+        }
+      }));
+    }
+  }
+
+  // 交卷批改 / 核对本大题：仅统计判题广播（驱动薄弱诊断雷达、打卡与成绩走势）并在抗遗忘复习卷中推进已掌握进度，绝不自动向错题本塞入新错题！
+  function recordWrongQuestions(paper, onlySecId, onlyNum, isFullSubmit, selfPaperStats) {
+    const map = new Map(getWrongBook().map((it) => [it.id, it]));
+    let touched = false, srsUp = 0, srsDone = 0;
+    const now = Date.now();
+    const graded = [];
     (paper.sections || []).forEach((sec) => {
       if (sec.type === "writing" || (onlySecId && sec.id !== onlySecId)) return;
       (sec.questions || []).forEach((q) => {
@@ -582,25 +845,53 @@
         const userVal = String(engineState.answers[qKey(sec.id, q.num)] || "").trim();
         const res = evaluateQuestion(sec, q, userVal);
         if (res.pending || !res.answered) return;
-        const f = q.from || { paperId: paper.id, secId: sec.id, num: q.num };
-        const src = window.QCData.get(f.paperId) || paper;
-        const id = `${f.paperId}::${f.secId}::${f.num}`, old = map.get(id);
-        if (res.correct) { if (old && !old.ok) { old.ok = true; old.okAt = Date.now(); touched = true; } return; }
-        map.set(id, {
-          id, paperId: f.paperId, paperTitle: src.shortTitle || src.title, grade: src.grade, subject: src.subject, district: src.district, year: src.year,
-          secId: f.secId, secTitle: getShortSectionTitle(q.from ? q.from.secTitle || sec.title : sec.title), secType: sec.type, qNum: f.num,
-          stem: q.stem, options: q.options || [], answer: q.answer, analysis: q.analysis || "", keyPoint: [q.keyPoint, q.trap].filter(Boolean).join("\n"),
-          topic: window.QCTopics ? window.QCTopics.tagQuestion(src, sec, q).t : "",
-          userWrongAnswer: userVal || (res.partial ? "自评：对了一部分" : "自评：没做对"),
-          visualId: getQuestionVisualId(q.from ? src : paper, sec, q), optionVisuals: getOptionVisualMap(q.from ? src : paper, sec, q),
-          // 先核对大题、再交卷，是同一次作答，不重复计数
-          wrongCount: !old ? 1 : (old.wrongCount || 1) + (!old.ok && old.userWrongAnswer === (userVal || old.userWrongAnswer) && Date.now() - (old.addedAt || 0) < 6 * 3600e3 ? 0 : 1), addedAt: Date.now(), ok: false
+        const { f, src, id, topic } = questionIdentity(paper, sec, q);
+        const old = map.get(id);
+        graded.push({
+          id,
+          paperId: f.paperId,
+          secId: f.secId,
+          qNum: String(f.num),
+          subject: src.subject || paper.subject || "",
+          grade: src.grade || paper.grade || "",
+          topic,
+          correct: Boolean(res.correct),
+          partial: Boolean(res.partial)
         });
-        added += 1;
+        if (res.correct && old && !old.ok) {
+          const curStage = Number(old.stage) || 0;
+          const isSrsRun = Boolean(paper.srsReview);
+          if (isSrsRun) {
+            const nextStage = curStage + 1;
+            old.stage = Math.min(3, nextStage);
+            old.lastReviewedAt = now;
+            if (nextStage >= 3) {
+              old.ok = true;
+              old.okAt = now;
+              old.nextReviewAt = 0;
+              srsDone++;
+            } else {
+              old.nextReviewAt = now + SRS_DAYS[old.stage] * 86400000;
+              srsUp++;
+            }
+          } else {
+            old.stage = 3;
+            old.ok = true;
+            old.okAt = now;
+            old.nextReviewAt = 0;
+          }
+          touched = true;
+        }
       });
     });
-    if (added || touched) saveWrongBook([...map.values()].sort((a, b) => (b.addedAt || 0) - (a.addedAt || 0)));
-    return added;
+    if (touched) saveWrongBook([...map.values()].sort((a, b) => (b.addedAt || 0) - (a.addedAt || 0)));
+    if (srsDone || srsUp) {
+      setTimeout(() => UI.toast(srsDone ? `抗遗忘毕业 ${srsDone} 题${srsUp ? `，另有 ${srsUp} 题进入下一巩固周期` : ""}！` : `抗遗忘通关 ${srsUp} 题，已自动排入下一次复习周期`), 550);
+    }
+    if (graded.length || isFullSubmit || (selfPaperStats && selfPaperStats.gradable > 0)) {
+      window.dispatchEvent(new CustomEvent("qc-graded", { detail: { paper, records: graded, isFullSubmit: Boolean(isFullSubmit), onlySecId: onlySecId || "", selfPaperStats: selfPaperStats || null } }));
+    }
+    return 0;
   }
 
   function savePrefs() {
@@ -646,13 +937,28 @@
   function evaluateQuestion(sec, q, userVal, ctx) {
     const raw = String(userVal || "").trim();
     const paper = (ctx && ctx.paper) || engineState.paper;
+    if (q._subj === undefined) q._subj = q.mode === "draw" || Boolean(paper && window.QCTopics && window.QCTopics.isSubjective(paper, sec, q));
+    const marksMap = (ctx && ctx.marks) || engineState.selfMarks;
+    const m = marksMap ? marksMap[qKey(sec.id, q.num)] : undefined;
+    if (m === "right" || m === "wrong" || m === "half") {
+      const pts = q.points || 4;
+      return {
+        answered: true,
+        self: Boolean(q._subj),
+        manual: true,
+        pending: false,
+        correct: m === "right",
+        partial: m === "half",
+        partialPts: m === "right" ? pts : m === "half" ? Math.round(pts / 2) : 0,
+        maxPts: pts,
+        caseHint: false
+      };
+    }
     if (isAnswerPending(q)) {
       return { answered: Boolean(raw), correct: false, pending: true, partial: false, partialPts: 0, maxPts: q.points || 4, caseHint: false };
     }
-    if (q._subj === undefined) q._subj = q.mode === "draw" || Boolean(paper && window.QCTopics && window.QCTopics.isSubjective(paper, sec, q));
     if (q._subj) {
-      const m = ((ctx && ctx.marks) || engineState.selfMarks)[qKey(sec.id, q.num)], pts = q.points || 4;
-      return { answered: Boolean(raw || m), self: true, pending: !m, correct: m === "right", partial: m === "half", partialPts: m === "right" ? pts : m === "half" ? Math.round(pts / 2) : 0, maxPts: pts, caseHint: false };
+      return { answered: Boolean(raw), self: true, pending: true, correct: false, partial: false, partialPts: 0, maxPts: q.points || 4, caseHint: false };
     }
     if (!raw) return { answered: false, correct: false, partial: false, partialPts: 0, maxPts: q.points || 4, caseHint: false };
 
@@ -807,6 +1113,197 @@
       startTimer();
     }
   }
+
+  // ==================== 真题听力音频播放器 ====================
+  const LA_RATES = [0.75, 1, 1.15, 1.25];
+  const LA = { url: "", resolved: "", audio: null, rate: 1, loading: false, playing: false, cur: 0, dur: 0, err: "" };
+
+  function getSectionAudioUrl(sec) {
+    if (!sec) return "";
+    if (sec.audio) return String(sec.audio);
+    const p = engineState.paper;
+    if (p && p.listeningAudio && (/听力/.test(String(sec.title || "")) || /listen/i.test(String(sec.id || "")))) {
+      return String(p.listeningAudio);
+    }
+    return "";
+  }
+
+  function fmtAudioTime(s) {
+    if (!Number.isFinite(s) || s < 0) return "--:--";
+    const t = Math.floor(s), m = Math.floor(t / 60), r = t % 60;
+    return `${String(m).padStart(2, "0")}:${String(r).padStart(2, "0")}`;
+  }
+
+  function pauseListeningAudio() {
+    if (LA.audio && !LA.audio.paused) {
+      try { LA.audio.pause(); } catch { /* ignore */ }
+    }
+    LA.playing = false;
+    syncListenBarUI();
+  }
+
+  function stopListeningAudio() {
+    if (LA.audio) {
+      try { LA.audio.pause(); LA.audio.removeAttribute("src"); LA.audio.load(); } catch { /* ignore */ }
+      LA.audio = null;
+    }
+    LA.url = ""; LA.resolved = ""; LA.loading = false; LA.playing = false; LA.cur = 0; LA.dur = 0; LA.err = "";
+    syncListenBarUI();
+  }
+
+  function syncListenBarUI() {
+    document.querySelectorAll("#examWorkspace .x-listen-bar").forEach((bar) => {
+      const url = bar.dataset.laUrl || "";
+      const active = url && LA.url === url;
+      const playBtn = bar.querySelector("[data-la-toggle]");
+      const seek = bar.querySelector("[data-la-seek]");
+      const timeEl = bar.querySelector(".x-la-time");
+      const rateBtn = bar.querySelector("[data-la-rate]");
+      const stEl = bar.querySelector(".x-la-status");
+      const cur = active ? LA.cur : 0;
+      const dur = active && LA.dur > 0 ? LA.dur : Number(bar.dataset.laDur) || 0;
+      const pct = dur > 0 ? Math.min(100, Math.max(0, (cur / dur) * 100)) : 0;
+      bar.classList.toggle("is-playing", Boolean(active && LA.playing));
+      bar.classList.toggle("is-loading", Boolean(active && LA.loading));
+      if (playBtn) {
+        const playing = Boolean(active && LA.playing);
+        playBtn.innerHTML = playing ? ICO.pause : ICO.play;
+        playBtn.setAttribute("aria-label", playing ? "暂停听力录音" : "播放听力录音");
+        playBtn.title = playing ? "暂停" : "播放";
+      }
+      if (seek) {
+        if (document.activeElement !== seek) seek.value = String(Math.round(pct * 10));
+        seek.style.setProperty("--la-pct", `${pct.toFixed(2)}%`);
+        seek.disabled = !active || !dur;
+      }
+      if (timeEl) {
+        timeEl.textContent = `${fmtAudioTime(cur)} / ${dur > 0 ? fmtAudioTime(dur) : "--:--"}`;
+      }
+      if (rateBtn) {
+        rateBtn.textContent = `${LA.rate.toFixed(LA.rate === 1 ? 1 : 2).replace(/0$/, "")}×`;
+      }
+      if (stEl) {
+        if (active && LA.err) stEl.textContent = LA.err;
+        else if (active && LA.loading) stEl.textContent = "正在加载录音…";
+        else if (active && LA.playing) stEl.textContent = "正在播放原卷听力";
+        else stEl.textContent = "原卷真实听力录音";
+      }
+    });
+  }
+
+  function ensureListeningAudio(url) {
+    if (LA.audio && LA.url === url) return Promise.resolve(LA.audio);
+    stopListeningAudio();
+    LA.url = url;
+    LA.loading = true;
+    LA.err = "";
+    syncListenBarUI();
+    const resolve = window.QCAudio && window.QCAudio.resolveAudioUrl ? window.QCAudio.resolveAudioUrl(url) : Promise.resolve(url);
+    return resolve.then((src) => {
+      if (LA.url !== url) return null;
+      const a = new Audio();
+      a.preload = "auto";
+      a.src = src;
+      a.playbackRate = LA.rate;
+      a.addEventListener("loadedmetadata", () => { if (LA.audio === a) { LA.dur = Number.isFinite(a.duration) ? a.duration : 0; LA.loading = false; syncListenBarUI(); } });
+      a.addEventListener("canplay", () => { if (LA.audio === a) { LA.loading = false; syncListenBarUI(); } });
+      a.addEventListener("timeupdate", () => { if (LA.audio === a) { LA.cur = a.currentTime || 0; if (!LA.dur && Number.isFinite(a.duration)) LA.dur = a.duration; syncListenBarUI(); } });
+      a.addEventListener("play", () => { if (LA.audio === a) { LA.playing = true; LA.loading = false; LA.err = ""; syncListenBarUI(); } });
+      a.addEventListener("pause", () => { if (LA.audio === a) { LA.playing = false; syncListenBarUI(); } });
+      a.addEventListener("ended", () => { if (LA.audio === a) { LA.playing = false; LA.cur = LA.dur || a.currentTime || 0; syncListenBarUI(); } });
+      a.addEventListener("error", () => { if (LA.audio === a) { LA.loading = false; LA.playing = false; LA.err = "录音加载失败，请检查网络后重试"; syncListenBarUI(); } });
+      LA.audio = a;
+      LA.resolved = src;
+      return a;
+    }).catch(() => {
+      if (LA.url === url) { LA.loading = false; LA.playing = false; LA.err = "录音解码失败，请重试"; syncListenBarUI(); }
+      return null;
+    });
+  }
+
+  function toggleListeningPlay(url) {
+    if (!url) return;
+    if (LA.audio && LA.url === url && !LA.audio.paused) {
+      pauseListeningAudio();
+      return;
+    }
+    stopSpeech();
+    if (window.QCAudio && window.QCAudio.stop) window.QCAudio.stop();
+    ensureListeningAudio(url).then((a) => {
+      if (!a || LA.url !== url) return;
+      a.playbackRate = LA.rate;
+      const p = a.play();
+      if (p && p.catch) p.catch(() => { if (LA.audio === a) { LA.loading = false; LA.playing = false; LA.err = "浏览器拦截了播放，请再点一次"; syncListenBarUI(); } });
+    });
+  }
+
+  function seekListening(val1000) {
+    if (!LA.audio || !LA.dur) return;
+    const target = Math.max(0, Math.min(LA.dur, (Number(val1000) / 1000) * LA.dur));
+    try { LA.audio.currentTime = target; LA.cur = target; } catch { /* ignore */ }
+    syncListenBarUI();
+  }
+
+  function nudgeListening(deltaSec) {
+    if (!LA.audio) { UI.toast("请先点击播放听力录音"); return; }
+    const dur = LA.dur || (Number.isFinite(LA.audio.duration) ? LA.audio.duration : 0);
+    const next = Math.max(0, dur ? Math.min(dur, (LA.audio.currentTime || 0) + deltaSec) : (LA.audio.currentTime || 0) + deltaSec);
+    try { LA.audio.currentTime = next; LA.cur = next; } catch { /* ignore */ }
+    syncListenBarUI();
+  }
+
+  function cycleListeningRate() {
+    const idx = LA_RATES.indexOf(LA.rate);
+    LA.rate = LA_RATES[(idx + 1) % LA_RATES.length];
+    if (LA.audio) LA.audio.playbackRate = LA.rate;
+    syncListenBarUI();
+    UI.toast(`听力倍速已切换为 ${LA.rate}×`);
+  }
+
+  function formatTranscriptHTML(raw) {
+    const text = String(raw || "").trim();
+    if (!text) return "";
+    return text.split(/\n+/).map((line) => {
+      const s = line.trim();
+      if (!s) return "";
+      if (/^第[一二三四五六]节/.test(s)) return `<h4 class="x-la-sh">${escapeHTML(s)}</h4>`;
+      return `<p>${escapeHTML(s)}</p>`;
+    }).filter(Boolean).join("");
+  }
+
+  function renderListeningPlayerHTML(sec) {
+    const url = getSectionAudioUrl(sec);
+    const hasScript = Boolean(sec && String(sec.transcript || "").trim());
+    if (!url && !hasScript) return "";
+    const showScriptBtn = hasScript && !locked();
+    const scriptOpen = showScriptBtn && engineState.openTranscripts.has(sec.id);
+    const durHint = Number(sec.audioDuration || (engineState.paper && engineState.paper.listeningDuration) || 0) || 0;
+    return `
+      <div class="x-listen-wrap">
+        ${url ? `
+        <div class="x-listen-bar" data-la-url="${escapeHTML(url)}" data-la-dur="${durHint}" role="region" aria-label="真题听力播放器">
+          <button type="button" class="x-la-play" data-la-toggle="${escapeHTML(url)}" aria-label="播放听力录音" title="播放">${ICO.play}</button>
+          <div class="x-la-nudge">
+            <button type="button" class="x-la-btn" data-la-skip="-5" title="后退 5 秒" aria-label="后退 5 秒">-5s</button>
+            <button type="button" class="x-la-btn" data-la-skip="5" title="前进 5 秒" aria-label="前进 5 秒">+5s</button>
+          </div>
+          <div class="x-la-mid">
+            <div class="x-la-top">
+              <span class="x-la-badge">${ICO.headphones}<span class="x-la-status">原卷真实听力录音</span></span>
+              <span class="x-la-time">00:00 / ${durHint > 0 ? fmtAudioTime(durHint) : "--:--"}</span>
+            </div>
+            <input type="range" class="x-la-seek" data-la-seek="1" min="0" max="1000" step="1" value="0" aria-label="听力播放进度" />
+          </div>
+          <div class="x-la-r">
+            <button type="button" class="x-la-btn x-la-rate" data-la-rate="1" title="切换倍速" aria-label="切换播放倍速">1.0×</button>
+            ${showScriptBtn ? `<button type="button" class="x-la-btn x-la-script-btn ${scriptOpen ? "on" : ""}" data-la-script="${escapeHTML(sec.id)}">${ICO.script}<span>${scriptOpen ? "收起原文" : "听力原文"}</span></button>` : ""}
+          </div>
+        </div>` : (showScriptBtn ? `<div class="x-listen-bar is-script-only"><span class="x-la-badge">${ICO.script}<span>本节附原卷听力文字原文</span></span><button type="button" class="x-la-btn x-la-script-btn ${scriptOpen ? "on" : ""}" data-la-script="${escapeHTML(sec.id)}">${scriptOpen ? "收起听力原文" : "查看听力原文"}</button></div>` : "")}
+        ${scriptOpen ? `<div class="x-listen-script">${formatTranscriptHTML(sec.transcript)}</div>` : ""}
+      </div>`;
+  }
+
+  window.addEventListener("qc-audio-start", () => pauseListeningAudio());
 
   // ==================== 英文原文与范文语音朗读 ====================
   function stopSpeech() {
@@ -1222,13 +1719,23 @@
     return isSectionGraded(sec.id) && !res.correct;
   }
 
+  function figMulti(html) {
+    const imgs = html.match(/<img\b/gi);
+    const svgs = html.match(/<svg\b/gi);
+    return (imgs && imgs.length > 1) || (svgs && svgs.length > 1) || /grid-template-columns|qc-fig-grid/i.test(html);
+  }
   function figRatio(html) {
+    if (figMulti(html)) return 2.4;
     const m = html.match(/<img[^>]*?width="(\d+)" height="(\d+)"/);
     if (m) return +m[1] / +m[2];
     const v = html.match(/viewBox="[\d.\s-]*?([\d.]+)\s+([\d.]+)"/);
     return v ? +v[1] / +v[2] : 0;
   }
   function figWidth(html, max) {
+    if (figMulti(html)) {
+      const mw = html.match(/max-width\s*:\s*(\d+)px/i);
+      return mw ? Math.min(760, Math.max(460, +mw[1])) : Math.max(max, 680);
+    }
     const m = html.match(/<img[^>]*?width="(\d+)"/);
     return m ? Math.min(max, Math.max(120, Math.round(+m[1] / 1.6))) : max;
   }
@@ -1309,12 +1816,9 @@
     const disabled = engineState.submitted ? " disabled" : "";
 
     if (q.mode === "draw" || res.self) {
-      const mark = engineState.selfMarks[key];
-      const seen = isAnaOpen(sec, key, res);
-      const btn = (v, t) => `<button type="button" class="x-self-b is-${v} ${mark === v ? "on" : ""}" data-self="${escapeHTML(key)}" data-self-v="${v}">${t}</button>`;
-      return `
-        ${onlyDraw(q) ? '<p class="x-hint">在草稿纸上作图，再打开解析对照参考图。</p>' : `<textarea class="x-area" rows="2" data-fill-q="${escapeHTML(key)}" placeholder="${/语文|英语/.test(subjectNow()) ? "把答案写在这里，会自动保存" : "在草稿纸上写出过程，也可以把关键步骤或结果记在这里"}"${disabled}>${escapeHTML(userVal)}</textarea>`}
-        ${engineState.mock && !engineState.submitted ? "" : seen || mark ? `<div class="x-self"><span>对照答案，给自己判一下：</span>${btn("right", "做对了")}${btn("half", "对了一部分")}${btn("wrong", "没做对")}</div>` : ""}`;
+      return onlyDraw(q)
+        ? '<p class="x-hint">在草稿纸上作图，查看解析后点击下方 绿圈 ✓ 或 红圈 ✕ 自主批改。</p>'
+        : `<textarea class="x-area" rows="2" data-fill-q="${escapeHTML(key)}" placeholder="${/语文|英语/.test(subjectNow()) ? "把答案写在这里，会自动保存" : "在草稿纸上写出过程，也可以把关键步骤或结果记在这里（点下方 ✓ / ✕ 自主批改）"}"${disabled}>${escapeHTML(userVal)}</textarea>`;
     }
     if (sec.type === "gap75") {
       const letters = (opts.length ? opts : ["A", "B", "C", "D", "E", "F", "G"]).map(getOptionLetter);
@@ -1331,15 +1835,20 @@
     const multi = sec.type === "multi_mcq";
     const picked = new Set(multi ? parseMultiLetters(userVal) : userVal ? [getOptionLetter(userVal)] : []);
     const right = new Set(multi ? parseMultiLetters(q.answer) : [getOptionLetter(q.answer)]);
-    const cols = optVis ? (opts.length === 4 ? 4 : opts.length) : optCols(opts);
+    const GEN_OPT_CAP = /^(?:[A-D]|(?:图|图示|标志|标识|图标|方案|模型|装置|实验装置|光路图|杠杆示意图|成像示意图|波形图|运动图像|指纹形状|轨迹|实验|电路图|示意图|截面图|卡通人物)\s*[A-D]|图\s*[A-D]\s*\S{1,4}|（?见?图[A-D]?）?|\[图\])$/i;
+    const showPicCap = Boolean(optVis) && (subjectNow() === "物理" || subjectNow() === "化学" || subjectNow() === "历史" || subjectNow() === "道法");
+    const optCaps = showPicCap ? opts.map((o) => { const b = String(getOptionBody(o) || "").trim(); return b && !GEN_OPT_CAP.test(b) ? b : ""; }) : [];
+    const hasLongCap = optCaps.some((b) => b.replace(/<[^>]+>/g, "").length > 10);
+    const cols = optVis ? (opts.length === 4 ? (hasLongCap ? 2 : 4) : opts.length) : optCols(opts);
     return `
       ${multi ? `<p class="x-rule">多选题：至少选两项，全对满分，漏选得部分分，错选不得分</p>` : ""}
-      <div class="x-opts c${cols} ${optVis ? "is-pic" : ""}" ${multi ? 'role="group"' : 'role="radiogroup"'}>${opts.map((o) => {
+      <div class="x-opts c${cols} ${optVis ? "is-pic" : ""}" ${multi ? 'role="group"' : 'role="radiogroup"'}>${opts.map((o, idx) => {
         const l = getOptionLetter(o), on = picked.has(l), ok = right.has(l);
         const st = graded ? (ok ? (on || !multi ? "ok" : "miss") : on ? "bad" : "") : "";
         const pic = optVis && optVis[l] ? getIllustrationSVG(optVis[l]) : "";
+        const cap = showPicCap ? optCaps[idx] : "";
         return `<button type="button" ${multi ? "" : 'role="radio"'} aria-${multi ? "pressed" : "checked"}="${on}" class="x-opt ${on ? "on" : ""} ${st}" ${multi ? `data-toggle-multi-q="${escapeHTML(key)}"` : `data-choose-q="${escapeHTML(key)}"`} data-choose-val="${escapeHTML(l)}"${disabled}>
-          <span class="x-dot ${multi ? "sq" : ""}">${st === "ok" || st === "miss" ? ICO.check : st === "bad" ? ICO.cross : escapeHTML(l)}</span><span class="x-opt-t">${st ? `<i class="x-opt-l">${escapeHTML(l)}.</i> ` : ""}${pic ? `<span class="x-opt-pic">${pic}</span>` : renderRichText(getOptionBody(o))}${st === "miss" ? '<em class="x-miss">漏选</em>' : ""}${renderOptionZh(optZh, l)}</span></button>`;
+          <span class="x-dot ${multi ? "sq" : ""}">${st === "ok" || st === "miss" ? ICO.check : st === "bad" ? ICO.cross : escapeHTML(l)}</span><span class="x-opt-t">${st ? `<i class="x-opt-l">${escapeHTML(l)}.</i> ` : ""}${pic ? `<span class="x-opt-pic">${pic}</span>${cap ? `<span class="x-opt-cap">${renderRichText(cap)}</span>` : ""}` : renderRichText(getOptionBody(o))}${st === "miss" ? '<em class="x-miss">漏选</em>' : ""}${renderOptionZh(optZh, l)}</span></button>`;
       }).join("")}</div>`;
   }
 
@@ -1395,13 +1904,24 @@
     const open = isAnaOpen(sec, key, res);
     const listenOnly = isListeningNoScript(sec);
     const hideAna = engineState.mock && !engineState.submitted;
+    const mark = engineState.selfMarks[key];
+    const inWrong = isQuestionInWrongBook(engineState.paper, sec, q);
+    const isOkOn = mark === "right";
+    const isBadOn = mark === "wrong" && inWrong;
+    const isFavQ = isFavQuestion(engineState.paper, sec, q);
     let st = "", badge = "";
-    if (graded) {
-      if (res.self && res.pending) badge = '<span class="x-st is-wait">看答案后自评</span>';
+    if (isOkOn) {
+      st = "is-ok";
+      badge = `<span class="x-st is-ok">${ICO.check}已判对</span>`;
+    } else if (isBadOn) {
+      st = "is-bad";
+      badge = `<span class="x-st is-bad">${ICO.cross}已入错题本</span>`;
+    } else if (graded) {
+      if (res.self && res.pending) badge = '<span class="x-st is-wait">看解析后点 ✓ / ✕ 自评</span>';
       else if (res.pending) badge = '<span class="x-st is-wait">答案待补录</span>';
       else if (res.correct) { st = "is-ok"; badge = `<span class="x-st is-ok">${ICO.check}正确</span>`; }
       else if (res.partial) { st = "is-part"; badge = `<span class="x-st is-part">${res.self ? "部分正确" : `漏选，得 ${res.partialPts} 分`}</span>`; }
-      else if (res.answered) { st = "is-bad"; badge = `<span class="x-st is-bad">${ICO.cross}错误</span>`; }
+      else if (res.answered) { st = "is-bad"; badge = `<span class="x-st is-bad">${ICO.cross}答错（点 ✕ 收错题）</span>`; }
       else { st = "is-none"; badge = '<span class="x-st is-none">未作答</span>'; }
     }
     const visId = getQuestionVisualId(engineState.paper, sec, q);
@@ -1410,6 +1930,10 @@
     const stem = (open ? (x) => kStem(q, x) : renderRichText)(fig ? stripPictureSpoiler(q.stem) : q.stem);
     const zh = open && q.stemZh ? `<div class="q-stem-zh">${renderRichText(q.stemZh)}</div>` : "";
     const src = q.from ? `<button type="button" class="x-from" data-goto-src="${escapeHTML(`${q.from.paperId}::${q.from.secId}::${q.from.num}`)}">${escapeHTML(q.from.title)} · 第 ${escapeHTML(String(q.from.num))} 题</button>` : "";
+    const judgeGrp = `<div class="x-judge-grp" role="group" aria-label="自主批改与收藏">
+      ${hideAna ? "" : `<button type="button" class="x-jbtn is-ok-btn ${isOkOn ? "on" : ""}" data-judge-ok="${escapeHTML(key)}" aria-pressed="${isOkOn}" aria-label="标记第 ${escapeHTML(String(q.num))} 题做对了" title="${isOkOn ? "取消做对标记" : "标记为做对了"}">${ICO.judgeOk}</button><button type="button" class="x-jbtn is-bad-btn ${isBadOn ? "on" : ""}" data-judge-bad="${escapeHTML(key)}" aria-pressed="${isBadOn}" aria-label="标记第 ${escapeHTML(String(q.num))} 题做错了并收入错题本" title="${isBadOn ? "取消错题标记并移出错题本" : "标记为错题并收入错题本"}">${ICO.judgeBad}</button>`}
+      <button type="button" class="x-jbtn is-fav-btn ${isFavQ ? "on" : ""}" data-fav-q="${escapeHTML(key)}" aria-pressed="${isFavQ}" aria-label="${isFavQ ? "取消收藏第" : "收藏第"} ${escapeHTML(String(q.num))} 题" title="${isFavQ ? "取消收藏本题" : "收藏本题到收藏题库"}">${ICO.star}<span class="x-jbtn-t">${isFavQ ? "已收藏" : "收藏"}</span></button>
+    </div>`;
     return `
       <article class="exam-q-card x-q ${st} ${flagged ? "is-flag" : ""}" id="qcard_${escapeHTML(key)}" data-qcard-key="${escapeHTML(key)}">
         <div class="x-q-n">${escapeHTML(q.num).replace(/^(\d+)\s*([(（].+)$/, "$1<small>$2</small>")}</div>
@@ -1420,6 +1944,7 @@
           </div>
           <div class="x-q-f">
             ${hideAna ? "" : `<button type="button" class="x-link ${open ? "on" : ""}" data-toggle-q-ana="${escapeHTML(key)}" aria-expanded="${open}">${open ? `收起${listenOnly ? "答案" : "解析"}` : `查看${listenOnly ? "答案" : "解析"}`}${ICO.chev}</button>`}
+            ${judgeGrp}
             <button type="button" class="x-link is-q ${flagged ? "flag" : ""}" data-flag-q="${escapeHTML(key)}" aria-pressed="${flagged}">${ICO.flag}${flagged ? "已标记" : "标记"}</button>
             ${src}${badge}
           </div>
@@ -1707,6 +2232,7 @@
           <div><h2>${escapeHTML(typo(t.title))}</h2>${t.note || t.ins ? `<p>${t.note ? escapeHTML(typo(t.note)) : ""}${t.note && t.ins ? "<br>" : ""}${t.ins ? renderRichText(t.ins) : ""}</p>` : ""}</div>
           <div class="x-sec-r"><span data-sec-prog="${escapeHTML(sec.id)}">${secProgress(sec)}</span>${sec.type !== "writing" && secHasAuto(sec) && !engineState.submitted && !engineState.mock ? `<button type="button" class="btn btn-sm" data-check-sec="${escapeHTML(sec.id)}">${graded ? "继续作答" : "核对本大题"}</button>` : ""}</div>
         </header>
+        ${renderListeningPlayerHTML(sec)}
         ${split ? `<div class="exam-split-grid"><div class="exam-split-left">${secFig}${passage}${renderOptionBank(sec)}</div><div class="exam-split-resizer" data-split-resizer="1" role="separator" aria-orientation="vertical" aria-label="拖动调节左右宽度"><span class="split-resizer-tip"></span></div><div class="exam-split-right">${body}</div></div>` : `${secFig}${passage}${renderOptionBank(sec)}${body}`}
         ${renderSectionHandoutHTML(sec)}
         ${single ? `<nav class="x-secnav">${prev ? `<button type="button" class="btn" data-sec-tab="${escapeHTML(prev.id)}">上一题型</button>` : "<span></span>"}${next ? `<button type="button" class="btn btn-primary" data-sec-tab="${escapeHTML(next.id)}">下一题型：${escapeHTML(getShortSectionTitle(next.plainTitle || next.title))}</button>` : `<button type="button" class="btn btn-primary" data-sec-tab="all">回到全卷</button>`}</nav>` : ""}
@@ -1722,12 +2248,12 @@
       const graded = isSectionGraded(sec.id);
       return `<div class="x-sg"><h4>${name}</h4><div class="x-sg-n ${(sec.questions || []).some((q) => /[(（]/.test(q.num) || String(q.num).length > 3) ? "is-wide" : ""}">${(sec.questions || []).map((q) => {
         const key = qKey(sec.id, q.num), r = evaluateQuestion(sec, q, engineState.answers[key]);
-        const c = graded && !r.pending ? (r.correct ? "ok" : r.partial ? "part" : r.answered ? "bad" : "none") : r.answered ? "on" : "";
+        const c = (graded || r.manual) && !r.pending ? (r.correct ? "ok" : r.partial ? "part" : r.answered ? "bad" : "none") : r.answered ? "on" : "";
         const n = String(q.num).replace(/\(([^)]+)\)/, (_, s) => sub[s] || "." + s);
         return `<button type="button" class="${c} ${engineState.flags.has(key) ? "flag" : ""}" data-sheet-jump="${escapeHTML(sec.id)}::${escapeHTML(key)}" aria-label="第 ${escapeHTML(q.num)} 题">${escapeHTML(n)}</button>`;
       }).join("")}</div></div>`;
     }).join("");
-    const graded = engineState.submitted || engineState.checkedSections.size;
+    const graded = engineState.submitted || engineState.checkedSections.size || Object.values(engineState.selfMarks).some(Boolean);
     const pct = stats.total ? Math.round((stats.answered / stats.total) * 100) : 0;
     return `
       <div class="x-sheet-p"><span>已答 <b>${stats.answered}</b> / ${stats.total}</span>${engineState.flags.size ? `<span>标记 <b>${engineState.flags.size}</b></span>` : ""}</div>
@@ -1779,15 +2305,15 @@
     const dur = Number(paper.duration || paper.timeLimit) || Number((String(paper.examTime || "").match(/(\d+)\s*分钟/) || [])[1]) || 0;
     const used = Math.max(1, Math.round(engineState.elapsedSec / 60));
     const canDrill = (t) => !["听力", "作文"].includes(t);
-    if (!stats.gradable) return `<section class="x-report"><h2>已交卷，作答已保存</h2><p class="x-rep-s">${self ? `本卷的 ${self} 道题需要对照答案自己判断。展开每题的解析后，点“做对了”或“没做对”，这里就会算出正确率。` : "这套试卷的官方答案还没有补录，暂时不能批改。"}</p><div class="x-rep-a"><button type="button" class="btn btn-primary" data-toggle-all-ana="1">展开全部答案</button><button type="button" class="btn" data-exam-retry="1">清空重做</button></div></section>`;
+    if (!stats.gradable) return `<section class="x-report"><h2>已交卷，作答已保存</h2><p class="x-rep-s">${self ? `本卷的 ${self} 道题可对照解析，点击每题下方的绿圈 ✓ 或红圈 ✕ 自主批改（点红圈 ✕ 才会收入错题本）。` : "这套试卷的官方答案还没有补录，暂时不能批改。"}</p><div class="x-rep-a"><button type="button" class="btn btn-primary" data-toggle-all-ana="1">展开全部答案</button><button type="button" class="btn" data-exam-retry="1">清空重做</button></div></section>`;
     return `
       <section class="x-report">
         <div class="x-rep-top">
           <div class="x-ring" style="--p:${stats.accuracy}"><b>${stats.accuracy}<small>%</small></b><span>正确率</span></div>
           <div class="x-rep-t">
             <h2>${wrong ? `答对 ${stats.correct} 题${wrong - blank > 0 ? `，答错 ${wrong - blank} 题` : ""}` : self ? "交卷完成" : "全部答对"}</h2>
-            <p class="x-rep-s">用时 ${used} 分钟${dur ? `（考试时间 ${dur} 分钟）` : ""}${blank > 0 ? `，${blank} 题没有作答，按未得分计算` : ""}${self ? `，还有 ${self} 道解答题等你对照答案自评` : ""}。${wrong ? `${wrong - blank > 0 ? "答错的题已收进错题本，" : ""}下面已展开没做对的题的解析。` : ""}</p>
-            <div class="x-rep-a">${wrong ? `<button type="button" class="btn btn-primary" data-wrong-only="1">${engineState.wrongOnly ? "查看全卷" : "只看错题"}</button>${paper.virtual ? "" : '<button type="button" class="btn" data-dl-wrong="1">下载错题 Word</button>'}` : ""}<button type="button" class="btn" data-exam-retry="1">清空重做</button></div>
+            <p class="x-rep-s">用时 ${used} 分钟${dur ? `（考试时间 ${dur} 分钟）` : ""}${blank > 0 ? `，${blank} 题没有在线作答` : ""}${self ? `，还有 ${self} 道解答题可对照解析自主批改` : ""}。交卷不会自动塞入错题本，需要收录的题请点击每题下方的红圈 ✕，好题可点小星星收藏。</p>
+            <div class="x-rep-a">${wrong ? `<button type="button" class="btn btn-primary" data-wrong-only="1">${engineState.wrongOnly ? "查看全卷" : "只看错题"}</button>${paper.virtual ? "" : '<button type="button" class="btn" data-dl-wrong="1">下载错题 Word</button>'}` : ""}<button type="button" class="btn" data-export-poster="1">生成成绩战报图</button><button type="button" class="btn" data-exam-retry="1">清空重做</button></div>
           </div>
         </div>
         ${list.length > 1 ? `<div class="x-rep-g">
@@ -1837,10 +2363,13 @@
 
     root.innerHTML = `
       <div class="x-bar"><div class="x-wrap">
-        <button type="button" class="x-ic" id="examBackBtn" aria-label="返回">${ICO.back}</button>
+        ${S.vocabReturn
+          ? `<button type="button" class="vb-bar-ret" data-vb-return="1" title="${S.vocabReturn.fromReview ? "返回背单词继续当前词卡" : "返回单词本并定位到该单词"}">${ICO.back}<span>${S.vocabReturn.fromReview ? "返回背词" : "返回单词本"}「${escapeHTML(S.vocabReturn.word)}」</span></button>`
+          : `<button type="button" class="x-ic" id="examBackBtn" aria-label="返回">${ICO.back}</button>`}
         <div class="x-bar-t"><b>${escapeHTML(paper.shortTitle || paper.title)}</b><span class="exam-sticky-prog">${progressText(stats)}</span></div>
         ${time}
         <div class="x-bar-r">
+          <button type="button" class="btn" data-toggle-scratch="1" title="打开悬浮演算草稿板（支持在题图上直接画辅助线）"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>草稿纸</button>
           ${S.mock && !S.submitted ? "" : `<button type="button" class="btn ${S.showAllHandouts ? "on" : ""}" data-toggle-all-ana="1">${S.showAllHandouts ? "收起全部解析" : "展开全部解析"}</button>`}
           <div class="x-pop-w"><button type="button" class="btn" data-pop="disp" aria-expanded="false">${ICO.text}显示</button><div class="x-pop" data-pop-box="disp" hidden>${disp}</div></div>
           ${paper.virtual ? "" : `<button type="button" class="btn" data-open-export="1">${ICO.down}下载</button><button type="button" class="x-ic ${isFav ? "fav" : ""}" data-fav-paper="1" aria-label="${isFav ? "取消收藏" : "收藏试卷"}" title="${isFav ? "取消收藏" : "收藏试卷"}">${ICO.star}</button>`}
@@ -1864,14 +2393,16 @@
       </div>
       <div class="x-dock">
         <button type="button" data-open-sheet="sheet">${ICO.sheet}<span data-dock-prog>${stats.answered}/${stats.total}</span></button>
-        ${S.mock && !S.submitted ? "" : `<button type="button" class="${S.showAllHandouts ? "on" : ""}" data-toggle-all-ana="1">${ICO.book}<span>${S.showAllHandouts ? "收起解析" : "全部解析"}</span></button>`}
+        <button type="button" data-toggle-scratch="1"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg><span>草稿纸</span></button>
+        ${S.mock && !S.submitted ? "" : `<button type="button" class="${S.showAllHandouts ? "on" : ""}" data-toggle-all-ana="1">${ICO.book}<span>${S.showAllHandouts ? "收起解析" : "解析"}</span></button>`}
         <button type="button" data-open-sheet="disp">${ICO.text}<span>显示</span></button>
-        ${S.submitted ? '<button type="button" class="pri" data-exam-retry="1">重做</button>' : '<button type="button" class="pri" data-exam-submit="1">交卷批改</button>'}
+        ${S.submitted ? '<button type="button" class="pri" data-exam-retry="1">重做</button>' : '<button type="button" class="pri" data-exam-submit="1">交卷</button>'}
       </div>
       <div class="x-drawer" data-drawer="sheet" hidden><div class="x-drawer-c"><div class="x-sheet-h"><h3>答题卡</h3><button type="button" class="x-ic" data-close-sheet="1" aria-label="关闭">${ICO.x}</button></div><div data-sheet>${sheet}</div></div></div>
       <div class="x-drawer" data-drawer="disp" hidden><div class="x-drawer-c"><div class="x-sheet-h"><h3>显示与下载</h3><button type="button" class="x-ic" data-close-sheet="1" aria-label="关闭">${ICO.x}</button></div>${disp}</div></div>`;
     bindExamWorkspaceEvents(root);
     if (S.readAll) updateReadAllUI();
+    syncListenBarUI();
   }
 
   // ==================== 局部更新：点哪题只更新哪题，不重画整页 ====================
@@ -1927,6 +2458,7 @@
     const i = engineState.paper.sections.findIndex((s) => s.id === secId), node = document.getElementById(`sec_${secId}`);
     if (i < 0 || !node) { renderExamWorkspace(); return; }
     keepPlace(anchor || node, () => { node.outerHTML = renderSectionCardHTML(engineState.paper.sections[i], i); });
+    syncListenBarUI();
     patchChrome();
   }
 
@@ -1963,7 +2495,7 @@
     const before = computePaperStats(paper, engineState.answers);
     const left = before.total - before.answered;
     if (!auto && left > 0) {
-      const ok = await UI.confirm({ title: `还有 ${left} 题没有作答`, body: "交卷后会立即批改并显示解析。没有作答的题按未得分计算，但不会放进错题本。", ok: "交卷批改", cancel: "继续作答" });
+      const ok = await UI.confirm({ title: `还有 ${left} 题没有作答`, body: "交卷后会立即核对答案并显示解析。交卷不会自动塞入错题本，需要收录的题请点击每题下方的红圈 ✕。", ok: "交卷批改", cancel: "继续作答" });
       if (!ok) return;
     }
     engineState.submitted = true;
@@ -1975,7 +2507,37 @@
     engineState.timerRunning = false;
     stopTimerHandle();
     stopSpeech();
-    recordWrongQuestions(paper);
+    pauseListeningAudio();
+    recordWrongQuestions(paper, undefined, undefined, true);
+    if (paper && paper.virtual) {
+      const st = computePaperStats(paper, engineState.answers);
+      const seenItem = new Set();
+      const items = [];
+      (paper.sections || []).forEach((sec) => {
+        (sec.questions || []).forEach((q) => {
+          const fr = q && q.from;
+          if (!fr || !fr.paperId) return;
+          const k = `${fr.paperId}|${fr.secId || ""}|${fr.num || ""}`;
+          if (seenItem.has(k)) return;
+          seenItem.add(k);
+          if (items.length < 60) items.push({ paperId: fr.paperId, secId: fr.secId || "", num: fr.num || "" });
+        });
+      });
+      appendHistoryLog({
+        kind: "virtual",
+        title: cleanPaperTitle(paper.title || "专项练习"),
+        subject: paper.subject || "",
+        grade: paper.grade || "",
+        answeredCount: st.answered,
+        totalCount: st.total,
+        gradableCount: st.gradable,
+        correctCount: st.correct,
+        elapsedSec: engineState.elapsedSec || 0,
+        submitted: true,
+        updatedAt: Date.now(),
+        items
+      });
+    }
     savePaperProgress();
     closeOverlays();
     renderExamWorkspace();
@@ -1985,8 +2547,27 @@
 
   async function retryFullPaper() {
     const has = Object.values(engineState.answers).some((v) => String(v || "").trim());
-    if (has && !(await UI.confirm({ title: "清空本卷的作答，从头再做一遍？", body: "已填的答案和用时会清空，作文草稿和错题本会保留。", ok: "清空重做", cancel: "取消", danger: true }))) return;
+    if (has && !(await UI.confirm({ title: "清空本卷的作答，从头再做一遍？", body: "之前的作答记录会自动归档保存到「做题历史」，作文草稿和错题本也会保留。", ok: "清空重做", cancel: "取消", danger: true }))) return;
+    if (engineState.paper && !engineState.paper.virtual) {
+      const st = computePaperStats(engineState.paper, engineState.answers);
+      if (st.answered > 0 || engineState.submitted) {
+        const prev = loadPaperProgress(engineState.paper.id);
+        appendHistoryLog({
+          kind: "paper",
+          archived: true,
+          paperId: engineState.paper.id,
+          answeredCount: st.answered,
+          totalCount: st.total,
+          gradableCount: st.gradable,
+          correctCount: st.correct,
+          elapsedSec: engineState.elapsedSec || 0,
+          submitted: Boolean(engineState.submitted),
+          updatedAt: (prev && prev.updatedAt) || Date.now()
+        });
+      }
+    }
     stopSpeech();
+    stopListeningAudio();
     Object.assign(engineState, { answers: {}, selfMarks: {}, submitted: false, wrongOnly: false, mock: null, showAllHandouts: false, transMode: {}, elapsedSec: 0, activeSectionId: "all" });
     [engineState.checkedSections, engineState.openQuestionKeys, engineState.closedKeys, engineState.flags].forEach((x) => x.clear());
     savePaperProgress();
@@ -2018,6 +2599,8 @@
       startMock: () => startMock(),
       examSubmit: () => submitFullPaper(),
       examRetry: () => retryFullPaper(),
+      toggleScratch: () => toggleScratchpad(),
+      exportPoster: () => exportCurrentReportPoster(),
       scrollTop: () => window.scrollTo({ top: 0, behavior: "smooth" }),
       wrongOnly: () => { set.wrongOnly = !set.wrongOnly; renderExamWorkspace(); scrollToEl(root.querySelector(".x-tabs")); },
       dlWrong: () => downloadPaperWord(set.paper, "wrong"),
@@ -2042,8 +2625,8 @@
           const done = qs.filter((q) => String(set.answers[qKey(v, q.num)] || "").trim() || set.selfMarks[qKey(v, q.num)]).length;
           if (!done) { UI.toast("这一大题还没有作答，先做几道再核对"); return; }
           set.checkedSections.add(v);
-          const n = recordWrongQuestions(set.paper, v);
-          UI.toast(n ? `已核对，${n} 道错题收进错题本` : "已核对");
+          recordWrongQuestions(set.paper, v);
+          UI.toast("已核对本大题（需要收录错题的请点红圈 ✕）");
         }
         savePaperProgress();
         patchSection(v);
@@ -2052,12 +2635,58 @@
       sheetSec: (v) => jumpToQuestion(v, ""),
       secTab: (v) => { closeOverlays(); set.activeSectionId = v; renderExamWorkspace(); const t = root.querySelector(".x-tabs"); const on = t.querySelector(".on"); if (on) t.scrollLeft = on.offsetLeft - 40; if (window.scrollY > t.offsetTop - 60) scrollToEl(t); },
       flagQ: (v) => { set.flags.has(v) ? set.flags.delete(v) : set.flags.add(v); savePaperProgress(); patchQuestion(v, { passage: false }); },
+      judgeOk: (v) => {
+        const hit = findQ(v);
+        if (!hit) return;
+        const wasOk = set.selfMarks[v] === "right";
+        if (wasOk) {
+          delete set.selfMarks[v];
+          UI.toast("已取消做对标记");
+        } else {
+          set.selfMarks[v] = "right";
+          resolveManualWrong(set.paper, hit.sec, hit.q, "right");
+          UI.toast("已标记为做对");
+        }
+        savePaperProgress();
+        patchQuestion(v);
+        const rep = root.querySelector(".x-report");
+        if (rep) keepPlace(document.getElementById(`qcard_${v}`), () => { rep.outerHTML = renderReport(set.paper, computePaperStats(set.paper, set.answers)); });
+      },
+      judgeBad: (v) => {
+        const hit = findQ(v);
+        if (!hit) return;
+        const wasBad = set.selfMarks[v] === "wrong" && isQuestionInWrongBook(set.paper, hit.sec, hit.q);
+        if (wasBad) {
+          delete set.selfMarks[v];
+          resolveManualWrong(set.paper, hit.sec, hit.q, "remove");
+          UI.toast("已取消错题标记并移出错题本");
+        } else {
+          set.selfMarks[v] = "wrong";
+          addManualWrong(set.paper, hit.sec, hit.q);
+          UI.toast("已标错并收入错题本");
+        }
+        savePaperProgress();
+        patchQuestion(v);
+        const rep = root.querySelector(".x-report");
+        if (rep) keepPlace(document.getElementById(`qcard_${v}`), () => { rep.outerHTML = renderReport(set.paper, computePaperStats(set.paper, set.answers)); });
+      },
+      favQ: (v) => {
+        const hit = findQ(v);
+        if (!hit) return;
+        toggleFavQuestion(set.paper, hit.sec, hit.q);
+        patchQuestion(v, { passage: false });
+      },
       toggleMultiQ: (v, b) => { const cur = new Set(parseMultiLetters(set.answers[v])), l = b.dataset.chooseVal; cur.has(l) ? cur.delete(l) : cur.add(l); set.answers[v] = [...cur].sort().join(""); afterAnswer(v); },
       chooseQ: (v, b) => { const l = b.dataset.chooseVal; set.answers[v] = set.answers[v] === l ? "" : l; afterAnswer(v); },
       self: (v, b) => {
-        set.selfMarks[v] = set.selfMarks[v] === b.dataset.selfV ? undefined : b.dataset.selfV;
-        const hit = findQ(v); set.openQuestionKeys.add(v); set.closedKeys.delete(v);
-        if (set.selfMarks[v] && set.selfMarks[v] !== "right") recordWrongQuestions(set.paper, hit.sec.id, hit.q.num);
+        const hit = findQ(v);
+        if (!hit) return;
+        const nextV = set.selfMarks[v] === b.dataset.selfV ? undefined : b.dataset.selfV;
+        if (nextV) set.selfMarks[v] = nextV; else delete set.selfMarks[v];
+        set.openQuestionKeys.add(v); set.closedKeys.delete(v);
+        if (nextV === "wrong") addManualWrong(set.paper, hit.sec, hit.q);
+        else if (nextV === "right") resolveManualWrong(set.paper, hit.sec, hit.q, "right");
+        else resolveManualWrong(set.paper, hit.sec, hit.q, "remove");
         afterAnswer(v);
         const rep = root.querySelector(".x-report"); if (rep) keepPlace(document.getElementById(`qcard_${v}`), () => { rep.outerHTML = renderReport(set.paper, computePaperStats(set.paper, set.answers)); });
       },
@@ -2071,13 +2700,22 @@
       toggleEssay: (v) => { set.openEssaySections.has(v) ? set.openEssaySections.delete(v) : set.openEssaySections.add(v); patchSection(v); },
       speakPassage: (v, b) => { const s = set.paper.sections.find((x) => x.id === v); if (s && s.passage) toggleSpeakText(b.dataset.speakKey, s.passage, b); },
       speakEssay: (v, b) => { const s = set.paper.sections.find((x) => x.id === v); if (s && s.modelEssay) toggleSpeakText(b.dataset.speakKey, s.modelEssay, b); },
+      laToggle: (v) => toggleListeningPlay(v),
+      laSkip: (v) => nudgeListening(Number(v) || 0),
+      laRate: () => cycleListeningRate(),
+      laScript: (v) => { set.openTranscripts.has(v) ? set.openTranscripts.delete(v) : set.openTranscripts.add(v); patchSection(v); },
       zoomSol: (v, b) => openZoomModal("", b.dataset.zoomTitle, b, b.innerHTML),
       zoomSvg: (v, b) => openZoomModal(v, b.dataset.zoomTitle, b)
     };
     // data-xxx 属性名 → 动作；按最内层元素优先
     const names = Object.keys(actions), sel = names.map((n) => `[data-${n.replace(/[A-Z]/g, (c) => "-" + c.toLowerCase())}]`).join(",");
     root.onclick = (e) => {
-      if (e.target.id === "examBackBtn" || e.target.closest("#examBackBtn")) { getBridge().leaveExam ? getBridge().leaveExam() : closePaper(); return; }
+      if (e.target.closest("[data-vb-return]")) { returnToVocabNow(); return; }
+      if (e.target.id === "examBackBtn" || e.target.closest("#examBackBtn")) {
+        if (set.vocabReturn) { returnToVocabNow(); return; }
+        getBridge().leaveExam ? getBridge().leaveExam() : closePaper();
+        return;
+      }
       if (e.target.classList.contains("x-drawer")) { closeOverlays(); return; }
       const b = e.target.closest(sel);
       if (!b || !root.contains(b)) { if (!e.target.closest(".x-pop")) root.querySelectorAll(".x-pop:not([hidden])").forEach(() => closeOverlays()); return; }
@@ -2093,6 +2731,8 @@
       root.querySelectorAll("[data-pref-family]").forEach((b) => b.classList.toggle("on", b.dataset.prefFamily === currentFont(set.paper)));
     };
     root.oninput = (e) => {
+      const laSeek = e.target.closest("[data-la-seek]");
+      if (laSeek) { seekListening(Number(laSeek.value)); return; }
       const range = e.target.closest("[data-pref-range]");
       if (range) { setSize(Number(range.value)); return; }
       const fill = e.target.closest("[data-fill-q]");
@@ -2122,7 +2762,7 @@
         const all = [...root.querySelectorAll("input[data-fill-q]")], nx = all[all.indexOf(e.target) + 1];
         if (nx) { nx.focus({ preventScroll: true }); nx.scrollIntoView({ behavior: "smooth", block: "center" }); } else e.target.blur();
       }
-      if (e.key === "Escape") closeOverlays();
+      if (e.key === "Escape") { if (SC.open) closeScratchpad(); closeOverlays(); }
     };
     root.onpointerdown = (e) => {
       const handle = e.target.closest("[data-split-resizer]");
@@ -2141,8 +2781,165 @@
     root.ondblclick = (e) => { if (e.target.closest("[data-split-resizer]")) { set.prefs.splitRatio = 50; savePrefs(); root.style.setProperty("--exam-split-left", "50%"); } };
   }
 
+  // ==================== 悬浮演算草稿板 & 战报图导出 ====================
+  const SC = { open: false, color: "#1456c8", width: 2.5, eraser: false, solid: false, strokesByPaper: new Map(), cur: null, el: null, cv: null, ctx: null };
+  function scratchKey() { return (engineState.paper && engineState.paper.id) || "_"; }
+  function scratchStrokes() {
+    const k = scratchKey();
+    if (!SC.strokesByPaper.has(k)) SC.strokesByPaper.set(k, []);
+    return SC.strokesByPaper.get(k);
+  }
+  function redrawScratch() {
+    if (!SC.cv || !SC.ctx) return;
+    const dpr = window.devicePixelRatio || 1;
+    const w = window.innerWidth, h = window.innerHeight;
+    if (SC.cv.width !== Math.round(w * dpr) || SC.cv.height !== Math.round(h * dpr)) {
+      SC.cv.width = Math.round(w * dpr); SC.cv.height = Math.round(h * dpr);
+      SC.cv.style.width = w + "px"; SC.cv.style.height = h + "px";
+    }
+    const ctx = SC.ctx;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, w, h);
+    scratchStrokes().forEach((st) => {
+      if (!st.pts.length) return;
+      ctx.save();
+      ctx.lineCap = "round"; ctx.lineJoin = "round";
+      ctx.lineWidth = st.w;
+      if (st.er) { ctx.globalCompositeOperation = "destination-out"; ctx.strokeStyle = "rgba(0,0,0,1)"; }
+      else { ctx.globalCompositeOperation = "source-over"; ctx.strokeStyle = st.c; }
+      ctx.beginPath();
+      ctx.moveTo(st.pts[0][0], st.pts[0][1]);
+      for (let i = 1; i < st.pts.length; i++) ctx.lineTo(st.pts[i][0], st.pts[i][1]);
+      if (st.pts.length === 1) ctx.lineTo(st.pts[0][0] + 0.1, st.pts[0][1] + 0.1);
+      ctx.stroke();
+      ctx.restore();
+    });
+  }
+  function closeScratchpad() {
+    SC.open = false;
+    if (SC.el) SC.el.classList.add("hidden");
+  }
+  function toggleScratchpad() {
+    if (SC.open) { closeScratchpad(); return; }
+    SC.open = true;
+    const isDark = document.documentElement.dataset.theme === "dark";
+    const inkColor = isDark ? "#f1f5f9" : "#1b2130";
+    if (!SC.el) {
+      const el = document.createElement("div");
+      el.id = "qcScratch";
+      el.className = "qc-scratch";
+      el.innerHTML = `<canvas class="qc-sc-cv"></canvas>
+        <div class="qc-sc-bar" role="toolbar" aria-label="草稿板工具栏">
+          <button type="button" class="qc-sc-dot on" data-sc-c="#2563eb" style="--dc:#2563eb" aria-label="蓝笔" title="蓝笔"></button>
+          <button type="button" class="qc-sc-dot" data-sc-c="${inkColor}" data-sc-ink="1" style="--dc:${inkColor}" aria-label="主色笔" title="主色笔"></button>
+          <button type="button" class="qc-sc-dot" data-sc-c="#dc2626" style="--dc:#dc2626" aria-label="红笔" title="红笔"></button>
+          <span class="qc-sc-sep"></span>
+          <button type="button" class="qc-sc-btn on" data-sc-w="2.5">细</button>
+          <button type="button" class="qc-sc-btn" data-sc-w="5">中</button>
+          <button type="button" class="qc-sc-btn" data-sc-er>橡皮</button>
+          <span class="qc-sc-sep"></span>
+          <button type="button" class="qc-sc-btn" data-sc-bg>白底网格</button>
+          <button type="button" class="qc-sc-btn" data-sc-undo>撤销</button>
+          <button type="button" class="qc-sc-btn" data-sc-clr>清空</button>
+          <button type="button" class="btn btn-primary btn-xs" data-sc-close>收起草稿</button>
+        </div>`;
+      document.body.appendChild(el);
+      SC.el = el;
+      SC.cv = el.querySelector("canvas");
+      SC.ctx = SC.cv.getContext("2d");
+
+      SC.cv.addEventListener("pointerdown", (e) => {
+        if (e.button !== 0 && e.pointerType === "mouse") return;
+        SC.cv.setPointerCapture(e.pointerId);
+        SC.cur = { c: SC.color, w: SC.eraser ? 18 : SC.width, er: SC.eraser, pts: [[e.clientX, e.clientY]] };
+        scratchStrokes().push(SC.cur);
+        redrawScratch();
+      });
+      SC.cv.addEventListener("pointermove", (e) => {
+        if (!SC.cur) return;
+        SC.cur.pts.push([e.clientX, e.clientY]);
+        redrawScratch();
+      });
+      const endStroke = () => { SC.cur = null; };
+      SC.cv.addEventListener("pointerup", endStroke);
+      SC.cv.addEventListener("pointercancel", endStroke);
+
+      el.querySelector(".qc-sc-bar").addEventListener("click", (e) => {
+        const b = e.target.closest("button");
+        if (!b) return;
+        const d = b.dataset;
+        if ("scC" in d) {
+          SC.color = d.scC; SC.eraser = false;
+          el.querySelectorAll("[data-sc-c]").forEach((x) => x.classList.toggle("on", x === b));
+          el.querySelector("[data-sc-er]").classList.remove("on");
+        } else if ("scW" in d) {
+          SC.width = Number(d.scW) || 2.5; SC.eraser = false;
+          el.querySelectorAll("[data-sc-w]").forEach((x) => x.classList.toggle("on", x === b));
+          el.querySelector("[data-sc-er]").classList.remove("on");
+        } else if ("scEr" in d) {
+          SC.eraser = !SC.eraser;
+          b.classList.toggle("on", SC.eraser);
+        } else if ("scBg" in d) {
+          SC.solid = !SC.solid;
+          el.classList.toggle("is-solid", SC.solid);
+          b.classList.toggle("on", SC.solid);
+          b.textContent = SC.solid ? "透明叠画" : "白底网格";
+        } else if ("scUndo" in d) {
+          scratchStrokes().pop();
+          redrawScratch();
+        } else if ("scClr" in d) {
+          scratchStrokes().length = 0;
+          redrawScratch();
+        } else if ("scClose" in d) {
+          closeScratchpad();
+        }
+      });
+      window.addEventListener("resize", () => { if (SC.open) redrawScratch(); });
+    }
+    const inkBtn = SC.el.querySelector("[data-sc-ink]");
+    if (inkBtn) { inkBtn.dataset.scC = inkColor; inkBtn.style.setProperty("--dc", inkColor); }
+    SC.el.classList.remove("hidden");
+    SC.el.classList.toggle("is-solid", SC.solid);
+    redrawScratch();
+  }
+
+  function exportCurrentReportPoster() {
+    if (!window.QCShare || !engineState.paper) { UI.toast("战报模块未加载"); return; }
+    const paper = engineState.paper;
+    const stats = computePaperStats(paper, engineState.answers);
+    const T = window.QCTopics;
+    const rows = new Map();
+    paper.sections.forEach((sec) => {
+      if (sec.type === "writing") return;
+      (sec.questions || []).forEach((q) => {
+        const r = evaluateQuestion(sec, q, engineState.answers[qKey(sec.id, q.num)]);
+        if (r.pending) return;
+        const t = q._zjTopic || (T ? T.tagQuestion(paper, sec, q).t : getShortSectionTitle(sec.title));
+        const x = rows.get(t) || rows.set(t, { t, n: 0, ok: 0 }).get(t);
+        x.n++; if (r.correct) x.ok++;
+      });
+    });
+    const list = [...rows.values()].sort((a, b) => a.ok / a.n - b.ok / b.n || b.n - a.n);
+    const weak = list.filter((x) => x.ok < x.n).slice(0, 3);
+    const usedMin = Math.max(1, Math.round(engineState.elapsedSec / 60));
+    const streak = window.QCStudy ? window.QCStudy.computeCheckinStats().streak : 0;
+    window.QCShare.openPosterModal({
+      title: cleanPaperTitle(paper.title),
+      subject: paper.subject,
+      grade: paper.grade,
+      accuracy: stats.accuracy,
+      correct: stats.correct,
+      gradable: stats.gradable,
+      usedMin,
+      streak,
+      bars: list,
+      weak
+    });
+  }
+
   // ==================== 打开 / 关闭试卷 ====================
   function enterPaper(paper, targetSecId, targetQNum, saved) {
+    closeScratchpad();
     stopSpeech();
     stopTimerHandle();
     const S = engineState;
@@ -2203,10 +3000,44 @@
     if (getBridge().onExamOpened) getBridge().onExamOpened(paper);
   }
 
+  function hideVocabReturnPill() {
+    const p = document.getElementById("vbReturnPill");
+    if (p) p.remove();
+  }
+  function returnToVocabNow() {
+    const ctx = engineState.vocabReturn ? Object.assign({}, engineState.vocabReturn) : null;
+    engineState.vocabReturn = null;
+    hideVocabReturnPill();
+    if (getBridge().returnToVocab) getBridge().returnToVocab(ctx);
+    else { closePaper(); if (window.QuanchengVocab && window.QuanchengVocab.openView) window.QuanchengVocab.openView(); }
+  }
+  function showVocabReturnPill(ctx) {
+    hideVocabReturnPill();
+    if (!ctx || !ctx.word) return;
+    const pill = document.createElement("div");
+    pill.id = "vbReturnPill";
+    pill.className = "vb-ret-pill";
+    pill.setAttribute("role", "region");
+    pill.setAttribute("aria-label", "返回单词本");
+    pill.innerHTML = `<span class="vb-rp-txt"><span class="hide-m">正在</span>溯源 <b>${escapeHTML(ctx.word)}</b><span class="hide-m"> 的真题出处</span></span>
+      <button type="button" class="btn btn-primary btn-xs" data-vb-rp-go>${ctx.fromReview ? "← 返回继续背词" : "← 返回单词本该词"}</button>
+      <button type="button" class="vb-rp-x" data-vb-rp-x aria-label="留在本卷" title="留在本卷做题">${ICO.x}</button>`;
+    pill.addEventListener("click", (e) => {
+      if (e.target.closest("[data-vb-rp-go]")) { returnToVocabNow(); return; }
+      if (e.target.closest("[data-vb-rp-x]")) { engineState.vocabReturn = null; hideVocabReturnPill(); const b = document.querySelector("#examWorkspace .vb-bar-ret"); if (b) b.outerHTML = `<button type="button" class="x-ic" id="examBackBtn" aria-label="返回">${ICO.back}</button>`; }
+    });
+    document.body.appendChild(pill);
+  }
+
   function closePaper(silent) {
     openTicket++;
+    engineState.vocabReturn = null;
+    hideVocabReturnPill();
+    closeScratchpad();
     closeZoomModal();
     stopSpeech();
+    stopListeningAudio();
+    engineState.openTranscripts.clear();
     stopTimerHandle();
     engineState.timerRunning = false;
     if (engineState.paper) savePaperProgress();
@@ -2232,51 +3063,127 @@
     return engineState.paper;
   }
 
-  // 单词本“回到原文”：打开试卷 → 展开该大题的逐句翻译（作文则展开范文）→ 滚动并高亮例句
-  async function openPaperAt(paperId, secId, sentenceEn) {
+  // 单词本“溯源至原卷”：打开试卷 → 自动展开逐句翻译/范文/解析 → 精确滚动并高亮原句与目标词 → 显示一键返回原词浮条
+  function markTargetWordInEl(el, word) {
+    if (!el || !word) return;
+    try {
+      const rawW = String(word).trim();
+      if (!rawW) return;
+      const toks = rawW.split(/\s+/).filter((t) => t.length >= 2);
+      const escRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      const pat = toks.length > 1
+        ? new RegExp(`(${escRe(rawW)}|${toks.map((t) => escRe(t.length > 4 ? t.slice(0, -1) : t) + "[a-z']*").join("\\s+(?:\\w+\\s+){0,2}")})`, "gi")
+        : new RegExp(`(?<![A-Za-z])(${escRe(rawW.length > 4 ? rawW.slice(0, -1) : rawW)}[A-Za-z'’]*)(?![A-Za-z])`, "gi");
+      const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+      const nodes = [];
+      let nd;
+      while ((nd = walker.nextNode())) {
+        if (nd.nodeValue && pat.test(nd.nodeValue)) { pat.lastIndex = 0; nodes.push(nd); }
+        pat.lastIndex = 0;
+      }
+      nodes.slice(0, 3).forEach((tn) => {
+        const span = document.createElement("span");
+        span.innerHTML = escapeHTML(tn.nodeValue).replace(pat, '<mark class="vb-trace-word">$1</mark>');
+        tn.parentNode.replaceChild(span, tn);
+      });
+    } catch (e) { /* ignore regex edge cases */ }
+  }
+
+  async function openPaperAt(paperId, secId, sentenceEn, opts) {
+    const o = (opts && typeof opts === "object") ? opts : {};
+    const retCtx = o.fromVocab ? { word: o.word || "", wordId: o.wordId || "", fromReview: Boolean(o.fromReview) } : null;
     if (!(await openPaper(paperId))) return;
     const paper = engineState.paper;
     if (!paper || paper.id !== paperId) return;
+    engineState.vocabReturn = retCtx;
     const secIdx = (paper.sections || []).findIndex((x) => x.id === secId);
     const sec = secIdx >= 0 ? paper.sections[secIdx] : null;
     if (sec) {
       if (sec.type === "writing") engineState.openEssaySections.add(sec.id);
       else if (hasTranslation(sec)) engineState.transMode[sec.id] = "on";
       else if (sec.handout) engineState.peekedHandouts.add(sec.id);
-      renderExamWorkspace();
+      if (o.qNum) engineState.openQuestionKeys.add(qKey(sec.id, o.qNum));
     }
-    const norm = (t) => String(t || "").replace(/[’‘ʼ]/g, "'").replace(/[“”]/g, '"').replace(/[—–]/g, "-").replace(/\s*-+\s*/g, "-").replace(/…/g, "...").replace(/\s+/g, " ").trim().toLowerCase();
-    setTimeout(() => {
-      const secEl = document.getElementById(`sec_${secId}`);
+    renderExamWorkspace();
+    if (retCtx) showVocabReturnPill(retCtx);
+
+    const norm = (t) => String(t || "").replace(/[’‘ʼ]/g, "'").replace(/[“”]/g, '"').replace(/[—–]/g, "-").replace(/\s*-+\s*/g, "-").replace(/…|\.{3}/g, "").replace(/\s+/g, " ").trim().toLowerCase();
+    const wordRe = o.word ? new RegExp(`(?<![a-z])${String(o.word).trim().toLowerCase().slice(0, Math.max(3, String(o.word).trim().length - 1)).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`, "i") : null;
+
+    const alignToTrace = (doMark) => {
+      const secEl = document.getElementById(`sec_${secId}`) || document.querySelector("#examWorkspace .exam-section-card");
       if (!secEl) return;
-      let target = secEl;
-      const want = norm(sentenceEn).slice(0, 48);
+      let target = null;
+      const want = norm(sentenceEn).slice(0, 42);
+      // 1) 优先在逐句翻译 .tr-sent 中精确匹配原句
       if (want) {
-        const hit = Array.from(secEl.querySelectorAll(".tr-sent")).find((n) => {
+        target = Array.from(secEl.querySelectorAll(".tr-sent")).find((n) => {
           const en = n.querySelector(".tr-en");
           return en && norm(en.textContent).includes(want);
-        });
-        if (hit) {
-          target = hit;
-          hit.classList.add("vb-flash");
-          setTimeout(() => hit.classList.remove("vb-flash"), 3200);
-        }
+        }) || null;
       }
-      target.scrollIntoView({ block: "center", behavior: "smooth" });
-    }, 120);
+      // 2) 若带题号，定位到该题卡片
+      if (!target && o.qNum) {
+        target = document.getElementById(`qcard_${qKey(secId, o.qNum)}`);
+      }
+      // 3) 按目标词在逐句翻译中匹配
+      if (!target && wordRe) {
+        target = Array.from(secEl.querySelectorAll(".tr-sent")).find((n) => {
+          const en = n.querySelector(".tr-en");
+          return en && wordRe.test(norm(en.textContent));
+        }) || null;
+      }
+      // 4) 回退到原文段落或题干
+      if (!target && (want || wordRe)) {
+        target = Array.from(secEl.querySelectorAll(".exam-passage p, .x-stem, .model-essay-body p")).find((n) => {
+          const nt = norm(n.textContent);
+          return (want && nt.includes(want.slice(0, 26))) || (wordRe && wordRe.test(nt));
+        }) || null;
+      }
+      if (!target) target = secEl;
+
+      if (doMark) {
+        target.classList.add("vb-trace-hit");
+        if (o.word) markTargetWordInEl(target.querySelector(".tr-en") || target, o.word);
+      }
+
+      // 精确两级定位：左文右题分栏时先将大题滚到视口顶部，再将左侧内部滚动栏居中到目标句；否则直接将目标句精确居中到主视口
+      const splitLeft = target.closest(".exam-split-left");
+      const splitScrollable = splitLeft && splitLeft.scrollHeight > splitLeft.clientHeight + 8 && getComputedStyle(splitLeft).overflowY !== "visible";
+      if (splitScrollable) {
+        const secTop = Math.max(0, secEl.getBoundingClientRect().top + window.scrollY - 68);
+        window.scrollTo({ top: secTop, behavior: "instant" });
+        const tRect = target.getBoundingClientRect();
+        const lRect = splitLeft.getBoundingClientRect();
+        const nextInner = Math.max(0, splitLeft.scrollTop + (tRect.top - lRect.top) - Math.round((splitLeft.clientHeight - Math.min(tRect.height, splitLeft.clientHeight * 0.6)) / 2));
+        splitLeft.scrollTop = nextInner;
+      } else {
+        const tRect = target.getBoundingClientRect();
+        const topY = Math.max(0, tRect.top + window.scrollY - Math.round((window.innerHeight - Math.min(tRect.height, window.innerHeight * 0.55)) / 2));
+        window.scrollTo({ top: topY, behavior: "instant" });
+      }
+    };
+
+    requestAnimationFrame(() => {
+      alignToTrace(true);
+      setTimeout(() => alignToTrace(false), 180);
+      setTimeout(() => alignToTrace(false), 420);
+    });
   }
 
   // ==================== 下载试卷 ====================
   function openExportModal(paperId) {
-    const paper = window.QCData.get(paperId) || engineState.paper;
+    const isObj = paperId && typeof paperId === "object" && Array.isArray(paperId.sections);
+    const paper = isObj ? paperId : (window.QCData.get(paperId) || engineState.paper);
     if (!paper) return;
     engineState.exportPaperId = paper.id;
+    engineState.exportPaperObj = isObj ? paper : null;
     const modal = document.getElementById("exportModal");
     const sub = document.getElementById("exportModalSubtitle");
     const wrongBtn = document.getElementById("exportWrongBtn");
     if (sub) sub.textContent = cleanPaperTitle(paper.title);
     if (wrongBtn) {
-      const prog = loadPaperProgress(paper.id);
+      const prog = isObj ? null : loadPaperProgress(paper.id);
       wrongBtn.classList.toggle("hidden", !(prog && prog.submitted && prog.correctCount < (prog.gradableCount === undefined ? prog.totalCount : prog.gradableCount)));
     }
     modal.classList.remove("hidden");
@@ -2392,11 +3299,12 @@
   function asPaper(paper, f) { const keep = engineState.paper; engineState.paper = paper; try { return f(); } finally { engineState.paper = keep; } }
 
   async function downloadPaperWord(paperOrId, mode) {
+    const isObj = paperOrId && typeof paperOrId === "object" && Array.isArray(paperOrId.sections);
     const pid = typeof paperOrId === "string" ? paperOrId : paperOrId && paperOrId.id;
     UI.toast("正在生成 Word，请稍等");
-    let paper = engineState.paper && engineState.paper.id === pid ? engineState.paper : null;
+    let paper = isObj ? paperOrId : (engineState.paper && engineState.paper.id === pid ? engineState.paper : null);
     try { if (!paper) paper = await window.QCData.load(pid); await loadDocx(); } catch { UI.toast("没有加载出来，请检查网络后再试"); return; }
-    const cur = engineState.paper && engineState.paper.id === paper.id, saved = cur ? null : loadPaperProgress(paper.id);
+    const cur = !isObj && engineState.paper && engineState.paper.id === paper.id, saved = (cur || isObj) ? null : loadPaperProgress(paper.id);
     const html = asPaper(paper, () => docPaper(paper, mode, cur ? engineState.answers : (saved && saved.answers) || {}, cur ? engineState.selfMarks : (saved && saved.selfMarks) || {}));
     const kind = docKind(paper, mode);
     try { await window.QCDocx.save(html, cleanPaperTitle(paper.title), kind); } catch { UI.toast("Word 没有生成出来，请再试一次"); return; }
@@ -2421,12 +3329,30 @@
     UI.toast(`已下载错题本，共 ${list.length} 题`);
   }
 
+  async function downloadFavQuestionsWord(items) {
+    const src = Array.isArray(items) && items.length ? items : getFavQuestions(), kinds = [...new Set(src.map((x) => x.subject || "其他"))], list = kinds.flatMap((s) => src.filter((x) => (x.subject || "其他") === s));
+    if (!list.length) { UI.toast("收藏题库还是空的"); return; }
+    UI.toast("正在生成 Word，请稍等");
+    const papers = {};
+    await Promise.all([...new Set(list.map((it) => it.paperId))].map((id) => window.QCData.load(id).then((p) => { papers[id] = p; }).catch(() => null)));
+    try { await loadDocx(); } catch { UI.toast("没有加载出来，请检查网络后再试"); return; }
+    const html = `<h1>收藏好题本</h1><p class="sub-meta">共 ${list.length} 题${kinds.length > 1 ? "　" + kinds.map((s) => `${s} ${list.filter((x) => (x.subject || "其他") === s).length} 题`).join("　") : ""}</p>${list.map((it, i) => {
+      const head = kinds.length > 1 && (!i || (list[i - 1].subject || "其他") !== (it.subject || "其他")) ? `<h2>${escapeHTML(it.subject || "其他")}</h2>` : "";
+      const p = papers[it.paperId], sec = p && (p.sections || []).find((s) => s.id === it.secId || s.title === it.secTitle && (s.questions || []).some((q) => String(q.num) === String(it.qNum))), q = sec && (sec.questions || []).find((x) => String(x.num) === String(it.qNum));
+      const S = sec || { type: it.secType }, Q = q || { num: it.qNum, stem: it.stem, options: it.options, answer: it.answer, analysis: it.analysis, keyPoint: it.keyPoint };
+      const noteRow = it.note ? `<div class="x-step"><b class="x-lab">我的笔记</b><div><p>${escapeHTML(it.note)}</p></div></div>` : "";
+      return head + asPaper(p || engineState.paper || { subject: it.subject || "", sections: [] }, () => `<p class="q-stem" data-keep="1"><b>${i + 1}.</b> <span class="dim">${escapeHTML(it.paperTitle)}　第 ${escapeHTML(it.qNum)} 题</span></p><p data-keep="1">${renderRichText(it.visualId ? stripPictureSpoiler(Q.stem) : Q.stem)}</p>${docPicP(it.visualId, it.visualId ? docPicW(it.visualId) : 260)}${docOptions(S, Q, it.optionVisuals)}${docAnswer(S, Q, noteRow)}`);
+    }).join("")}<p class="footer-note">泉城题库　brainoralgorithm.github.io/TutorialWebsite</p>`;
+    try { await window.QCDocx.save(html, `收藏好题本（${list.length} 题）`); } catch { UI.toast("Word 没有生成出来，请再试一次"); return; }
+    UI.toast(`已下载收藏好题本，共 ${list.length} 题`);
+  }
+
   // ==================== 下载弹窗 ====================
   document.addEventListener("click", (e) => {
     if (!e.target || !e.target.closest) return;
     if (e.target.closest("#closeExportModal") || e.target.id === "exportModal") closeExportModal();
     const b = e.target.closest("[data-export-mode]");
-    if (b) { closeExportModal(); downloadPaperWord(engineState.exportPaperId || engineState.paper, b.dataset.exportMode); }
+    if (b) { const obj = engineState.exportPaperObj; engineState.exportPaperObj = null; closeExportModal(); downloadPaperWord(obj || engineState.exportPaperId || engineState.paper, b.dataset.exportMode); }
   });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeExportModal(); });
 
@@ -2440,10 +3366,13 @@
   }
 
   window.QuanchengExamEngine = {
-    renderAnswerFor,
+    renderAnswerFor, typesetMath,
     getPaperProvenance, openPaper, openVirtual, closePaper, refreshIfOpen, getCurrentPaper, openPaperAt,
-    downloadPaperWord, downloadWrongBookWord, loadDocx, wordHTML: (paper, mode) => asPaper(paper, () => docPaper(paper, mode, {}, {})), openExportModal, getPaperMetaCounts, loadPaperProgress,
-    getWrongBook, saveWrongBook, removeWrongItem, clearWrongBook, getIllustrationSVG, openZoomModal,
+    downloadPaperWord, downloadWrongBookWord, downloadFavQuestionsWord, loadDocx, loadKatex, wordHTML: (paper, mode) => asPaper(paper, () => docPaper(paper, mode, {}, {})), openExportModal, getPaperMetaCounts, loadPaperProgress,
+    getWrongBook, saveWrongBook, removeWrongItem, clearWrongBook, isIdInWrongBook, addWrongFromSnapshot,
+    getFavQuestions, saveFavQuestions, removeFavQuestion, updateFavQuestionNote, clearFavQuestions, isIdFavQuestion,
+    getHistoryLog, saveHistoryLog, appendHistoryLog,
+    getIllustrationSVG, openZoomModal,
     renderRichText, cleanPaperTitle, ICO,
     getPrefs: () => engineState.prefs,
     setPref: (k, v) => { engineState.prefs[k] = v; savePrefs(); document.documentElement.dataset.theme = engineState.prefs.theme || "light"; }

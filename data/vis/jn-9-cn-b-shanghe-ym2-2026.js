@@ -1,0 +1,1 @@
+QCData.vis({"cn9b_sh_ym2_26_q19_hail":"<img src=\"assets/exams/cn9b-sh-ym2-2026/q19_hail.png?v=uhd6\" width=\"580\" height=\"321\" alt=\"第19题图：冰雹在积雨云中的生长机制示意图（低层暖湿空气积聚、冷空气触发、剧烈上升气流、0℃冻结层与-20℃/-40℃高空反复上下翻滚形成直径5cm巨大冰雹坠落嵩明受灾区域）\" loading=\"lazy\" decoding=\"async\">"},{});

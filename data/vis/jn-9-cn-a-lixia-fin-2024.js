@@ -1,0 +1,1 @@
+QCData.vis({"cn9a_lixia_fin_24_q16_lanterns":"<img src=\"assets/papers/jn-9-cn-a-lixia-fin-2024/q16_lanterns.png?v=uhd6\" width=\"1164\" height=\"637\" alt=\"第16(1)题原卷配图：《儒林外史》人物灯谜1—3（满仓谷粮仍吝啬/临终二指向灯草、淳朴孝顺好少年/误因功利失自我、写扇做诗精顾绣/弃婚出逃破牢笼）\" loading=\"lazy\" decoding=\"async\">"},{});

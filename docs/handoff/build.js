@@ -10,8 +10,9 @@ function load(id) {
   const w = {}; w.window = w; w.document = {}; w.localStorage = { getItem() {}, setItem() {} }; vm.createContext(w);
   const file = fs.existsSync(path.join(ROOT, `papers/${id}.js`)) ? `papers/${id}.js` : "papers/" + fs.readdirSync(path.join(ROOT, "papers")).find((f) => new RegExp(`"?id"?:\\s*"${id}"`).test(rd("papers/" + f)));
   for (const f of [file, "paper-core.js", `analysis/${id}.js`, `data/en/${id}.js`]) if (fs.existsSync(path.join(ROOT, f))) vm.runInContext(rd(f), w);
+  const demo = `docs/handoff/samples/${id}.js`; if (!(w.QC_ANA || {})[id] && fs.existsSync(path.join(ROOT, demo))) vm.runInContext(rd(demo), w); // 示范
   const P = w.JINAN_PAPERS.find((p) => p.id === id); w.QCCore.normalizePaper(P);
-  return (cache[id] = { P, file, A: (w.QC_ANA || {})[id], E: (w.QC_EN || {})[id] });
+  return (cache[id] = { P, file, demo: !fs.existsSync(path.join(ROOT, `analysis/${id}.js`)) && fs.existsSync(path.join(ROOT, demo)), A: (w.QC_ANA || {})[id], E: (w.QC_EN || {})[id] });
 }
 const J = (v) => JSON.stringify(v).replace(/","/g, '", "').replace(/\],\[/g, "], [");
 const K = (k) => (/^[A-Za-z_$][\w$]*$/.test(k) ? k : JSON.stringify(k));
@@ -28,7 +29,7 @@ const quote = (t) => plain(t).split("\n").filter((x) => x.trim()).map((x) => "> 
 const code = (s, lang = "js") => "```" + lang + "\n" + s + "\n```";
 function find(id, num, sid) { const { P } = load(id); for (const s of P.sections) if (!sid || s.id === sid) for (const q of s.questions || []) if (String(q.num) === num) return { s, q }; throw new Error(`没有 ${id} ${num}`); }
 function ex(id, num, sid, svg) {
-  const { P, A, E, file } = load(id), { s, q } = find(id, num, sid), o = [], en = P.subject === "英语";
+  const { P, A, E, file, demo } = load(id), { s, q } = find(id, num, sid), o = [], en = P.subject === "英语";
   o.push(`**原题**　${P.title}　${plain(s.title).replace(/（(共|本|每|第|满分).*$/, "")}　第 ${num} 题`, "", quote(q.stem) || "> （题干见文章里的空格）"); if (q.stemZh) o.push(">", "> 中文：" + plain(q.stemZh).replace(/\n/g, " / "));
   const im = q.visual || q.imageId || q.visualId; if (im) o.push(">", `> （配图编号 ${im}，图在 data/vis/${id}.js 登记的文件里）`);
   const opts = q.options && q.options.length ? q.options : [], bank = !opts.length && (s.sharedOptions || []).length ? s.sharedOptions : null;
@@ -41,6 +42,7 @@ function ex(id, num, sid, svg) {
     const L = [...n].sort((x, y) => x - y).map((i) => `> ${i}. ${s.translation[i - 1].en}\n>\n> 　　${s.translation[i - 1].zh}`); if (L.length) o.push("", "**精讲里用到的句子**（前面是句子编号，由资料包给出）", "", L.join("\n>\n"));
     o.push("", `**写好的精讲**（\`data/en/${id}.js\`）`, "", code(`"${num}": ${fmt(d)}`));
   } else if (q.sit) o.push("", `**写好的讲解**（\`${file}\` 里这道题的 \`sit\` 字段）`, "", code(`sit: ${fmt(q.sit)}`));
+  else if (a && demo) o.push("", `**精讲示范**（写这套卷子时放进 \`analysis/${id}.js\`）`, "", code(`"${num}": ${fmt(noSvg(a, svg))}`));
   else if (a) o.push("", `**写好的精讲**（\`${A && A.q && (A.q[num] || A.q[`${s.id}|${num}`]) ? `analysis/${id}.js` : `papers/${id}.js\` 里这道题的 \`solution\` 字段`}${A && A.q && (A.q[num] || A.q[`${s.id}|${num}`]) ? "`" : ""}）`, "", code(`"${num}": ${fmt(noSvg(a, svg))}`));
   else o.push("", "**现有解析**", "", code(`answer: ${flat(q.answer)},\nknowledgePoint: ${flat(q.knowledgePoint)},\nanalysis: ${flat(q.analysis)}`));
   return o.join("\n");

@@ -1,0 +1,1 @@
+QCData.vis({"cn9b_gc_ym2_26_mat1_chart":"<img src=\"assets/exams/cn9b-gc-ym2-2026/mat1_chart.png?v=uhd6\" width=\"552\" height=\"571\" alt=\"材料一配图：不同年龄段的内卷感知与幸福感知折线统计图（评选得分满分100分，13-28岁/29-44岁/45-60岁/61-79岁；整体幸福感64.6/69.2/73.6/73.6、心里韧性54.3/61.1/63.2/63.9、内卷感知55.5/52.2/52.6/51.7）\" loading=\"lazy\" decoding=\"async\">"},{});

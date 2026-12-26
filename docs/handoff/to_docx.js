@@ -16,7 +16,7 @@ module.exports = async () => {
       const bd = { style: BS.SINGLE, size: 4, color: "D3D8E1" }, brd = { top: bd, bottom: bd, left: bd, right: bd };
       body.push(new D.Table({ width: { size: W, type: D.WidthType.DXA }, columnWidths: cw, rows: b.r.map((r, ri) => new D.TableRow({ tableHeader: !ri, cantSplit: true, children: r.map((c, i) => new D.TableCell({ width: { size: cw[i], type: D.WidthType.DXA }, borders: brd, margins: { top: 60, bottom: 60, left: 110, right: 110 }, ...(ri ? {} : { shading: clear("ECF2FD") }), children: [new P({ spacing: { before: 0, after: 0, line: 290 }, children: R(c, { size: 19, bold: !ri }) })] })) })) }), new P({ spacing: { before: 0, after: 80 }, children: [] }));
     } else if (b.k === "img") {
-      const buf = fs.readFileSync(path.join(OUT, "img", path.basename(b.f))), w = buf.readUInt32BE(16), hh = buf.readUInt32BE(20), k = Math.min(655 / w, 480 / hh, 1);
+      const buf = fs.readFileSync(path.join(OUT, "img", path.basename(b.f))), w = buf.readUInt32BE(16), hh = buf.readUInt32BE(20), k = Math.min(655 / w, (hh > w ? 720 : 480) / hh, 1);
       body.push(new P({ alignment: D.AlignmentType.CENTER, keepNext: true, spacing: { before: 140, after: 40 }, children: [new D.ImageRun({ type: "png", data: buf, transformation: { width: Math.round(w * k), height: Math.round(hh * k) }, altText: { title: b.t, description: b.t, name: path.basename(b.f) } })] }), new P({ alignment: D.AlignmentType.CENTER, spacing: { before: 0, after: 180 }, children: R(b.t, { size: 18, color: "475063" }) }));
     } else if (b.k === "code") {
       const ed = { style: BS.SINGLE, size: 4, color: "D3D8E1" };

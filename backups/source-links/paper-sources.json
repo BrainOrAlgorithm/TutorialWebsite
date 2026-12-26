@@ -3486,7 +3486,7 @@
         "index":  249,
         "id":  "jn-9-eng-a-gaoxin-5school-2025",
         "file":  "papers/jn-9-eng-a-gaoxin-5school-2025.js",
-        "title":  "2025年12月济南高新区五校联考九年级上学期英语真题（含名师详解与1:1超清插图）",
+        "title":  "2025年12月济南市高新区九年级上学期期末（五校联考）英语真题卷（2025-2026学年）",
         "subject":  "英语",
         "grade":  "九年级",
         "district":  "高新区",
@@ -5208,5 +5208,4505 @@
         "district":  "历城区",
         "title":  "2026年11月济南市历城区稼轩中学（49级初三）九年级上学期期中英语真题卷（2026-2027学年）",
         "file":  "papers/jn-9-eng-a-jiaxuan-mid-2026.js"
+    },
+    {
+        "id":  "jn-7-eng-b-shizhong-mid-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/69f424c6000000001f007391"
+                       ],
+        "subject":  "英语",
+        "sourceType":  "xiaohongshu",
+        "grade":  "七年级",
+        "index":  378,
+        "district":  "市中区",
+        "title":  "2026年4月济南市市中区七年级下学期期中英语真题卷（2025-2026学年）",
+        "file":  "papers/jn-7-eng-b-shizhong-mid-2026.js"
+    },
+    {
+        "id":  "jn-7-eng-b-licheng-mid-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/69ff5b620000000036003759"
+                       ],
+        "subject":  "英语",
+        "sourceType":  "xiaohongshu",
+        "grade":  "七年级",
+        "index":  379,
+        "district":  "历城区",
+        "title":  "2026年4月济南市历城区七年级下学期期中英语真题卷（2025-2026学年）",
+        "file":  "papers/jn-7-eng-b-licheng-mid-2026.js"
+    },
+    {
+        "id":  "jn-9-math-b-laiwu-ym2-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6a0ee414000000003503b043"
+                       ],
+        "subject":  "数学",
+        "sourceType":  "xiaohongshu",
+        "grade":  "九年级",
+        "index":  380,
+        "district":  "莱芜区",
+        "title":  "2026年5月济南市莱芜区九年级中考二模数学真题卷（2025-2026学年）",
+        "file":  "papers/jn-9-math-b-laiwu-ym2-2026.js"
+    },
+    {
+        "id":  "jn-9-cn-a-shizhong-fin-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6b223af20000000025038792"
+                       ],
+        "subject":  "语文",
+        "sourceType":  "xiaohongshu",
+        "grade":  "九年级",
+        "index":  381,
+        "district":  "市中区",
+        "title":  "2026年1月济南市市中区九年级上学期期末语文真题卷（2025-2026学年）",
+        "file":  "papers/jn-9-cn-a-shizhong-fin-2026.js"
+    },
+    {
+        "id":  "jn-7-cn-a-tianqiao-fin-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6b067efc000000002a00cbe8"
+                       ],
+        "subject":  "语文",
+        "sourceType":  "xiaohongshu",
+        "grade":  "七年级",
+        "index":  382,
+        "district":  "天桥区",
+        "title":  "2026年1月济南市天桥区（汇才学校）七年级上学期期末语文真题卷（2025-2026学年）",
+        "file":  "papers/jn-7-cn-a-tianqiao-fin-2026.js"
+    },
+    {
+        "id":  "jn-7-math-a-shizhong-mid-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6af27348000000002b039fe2"
+                       ],
+        "subject":  "数学",
+        "sourceType":  "xiaohongshu",
+        "grade":  "七年级",
+        "index":  383,
+        "district":  "市中区",
+        "title":  "2026年11月济南市市中区七年级上学期期中数学真题卷（2026-2027学年）",
+        "file":  "papers/jn-7-math-a-shizhong-mid-2026.js"
+    },
+    {
+        "id":  "jn-9-eng-a-yuxiu-dec-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6b236457000000000e0036df"
+                       ],
+        "subject":  "英语",
+        "sourceType":  "xiaohongshu",
+        "grade":  "九年级",
+        "index":  384,
+        "district":  "市中区",
+        "title":  "2026年12月济南育秀中学九年级上学期月考英语真题卷（2026-2027学年）",
+        "file":  "papers/jn-9-eng-a-yuxiu-dec-2026.js"
+    },
+    {
+        "id":  "jn-7-math-a-laiwu-mid-2026",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6af02707000000000500902e"
+                       ],
+        "subject":  "数学",
+        "sourceType":  "xiaohongshu",
+        "grade":  "七年级",
+        "index":  385,
+        "district":  "莱芜区",
+        "title":  "2026年11月济南市莱芜区七年级（上）期中数学真题卷（鲁教版五四制·2026-2027学年）",
+        "file":  "papers/jn-7-math-a-laiwu-mid-2026.js"
+    },
+    {
+        "id":  "jn-7-math-a-zhangqiu-fin-2025",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6b18daea0000000025038952"
+                       ],
+        "subject":  "数学",
+        "sourceType":  "xiaohongshu",
+        "grade":  "七年级",
+        "index":  386,
+        "district":  "章丘区",
+        "title":  "2025年1月济南市章丘区七年级（上）期末数学真题卷（2024-2025学年）",
+        "file":  "papers/jn-7-math-a-zhangqiu-fin-2025.js"
+    },
+    {
+        "id":  "jn-7-math-a-tianqiao-mid-2025",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6adc5dc3000000002c0231a9"
+                       ],
+        "subject":  "数学",
+        "sourceType":  "xiaohongshu",
+        "grade":  "七年级",
+        "index":  387,
+        "district":  "天桥区",
+        "title":  "2025年11月济南市天桥区七年级上学期期中数学真题卷（2025-2026学年）",
+        "file":  "papers/jn-7-math-a-tianqiao-mid-2025.js"
+    },
+    {
+        "id":  "jn-7-math-a-gaoxin-mid-2025",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6adc040c0000000025023779"
+                       ],
+        "subject":  "数学",
+        "sourceType":  "xiaohongshu",
+        "grade":  "七年级",
+        "index":  388,
+        "district":  "高新区",
+        "title":  "2025年11月济南市高新区七年级（上）期中数学真题卷（2025-2026学年）",
+        "file":  "papers/jn-7-math-a-gaoxin-mid-2025.js"
+    },
+    {
+        "id":  "jn-8-math-a-tianqiao-mid-2025",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6ae30cab0000000035013674"
+                       ],
+        "subject":  "数学",
+        "sourceType":  "xiaohongshu",
+        "grade":  "八年级",
+        "index":  389,
+        "district":  "天桥区",
+        "title":  "2025年11月济南市天桥区八年级上学期期中数学真题卷（2025-2026学年）",
+        "file":  "papers/jn-8-math-a-tianqiao-mid-2025.js"
+    },
+    {
+        "id":  "jn-8-math-a-gaoxin-mid-2025",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6adf5db8000000001803b37a"
+                       ],
+        "subject":  "数学",
+        "sourceType":  "xiaohongshu",
+        "grade":  "八年级",
+        "index":  390,
+        "district":  "高新区",
+        "title":  "2025年11月济南市高新区八年级上学期期中数学真题卷（2025-2026学年）",
+        "file":  "papers/jn-8-math-a-gaoxin-mid-2025.js"
+    },
+    {
+        "index":  391,
+        "id":  "jn-9-zhongkao-chem-2026",
+        "title":  "2026年济南市中考化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "济南市统考",
+        "file":  "papers/jn-9-zhongkao-chem-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6aaa5a6800000000250359a2"
+                       ]
+    },
+    {
+        "index":  392,
+        "id":  "jn-9-zhongkao-chem-2025",
+        "title":  "2025年济南市中考化学真题卷（2024-2025学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "济南市统考",
+        "file":  "papers/jn-9-zhongkao-chem-2025.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6906d19f00000000070310f5"
+                       ]
+    },
+    {
+        "index":  393,
+        "id":  "jn-9-zhongkao-chem-2024",
+        "title":  "2024年济南市中考化学真题卷（2023-2024学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "济南市统考",
+        "file":  "papers/jn-9-zhongkao-chem-2024.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6707425d000000001b023e28"
+                       ]
+    },
+    {
+        "index":  394,
+        "id":  "jn-9-chem-b-lixia-ym1-2026",
+        "title":  "2026年4月济南市历下区九年级中考一模化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-chem-b-lixia-ym1-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/69ce06a0000000001d01ff10"
+                       ]
+    },
+    {
+        "index":  395,
+        "id":  "jn-9-chem-b-shizhong-ym1-2026",
+        "title":  "2026年4月济南市市中区九年级中考一模化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-chem-b-shizhong-ym1-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/69d66b9a000000001d01871a"
+                       ]
+    },
+    {
+        "index":  396,
+        "id":  "jn-9-chem-b-licheng-ym1-2026",
+        "title":  "2026年4月济南市历城区九年级中考一模化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-chem-b-licheng-ym1-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/69d6585b000000001b023208"
+                       ]
+    },
+    {
+        "index":  397,
+        "id":  "jn-9-chem-b-huaiyin-ym1-2026",
+        "title":  "2026年4月济南市槐荫区九年级中考一模化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-chem-b-huaiyin-ym1-2026.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/ZLuPhnbZj7A/"
+                       ]
+    },
+    {
+        "index":  398,
+        "id":  "jn-9-chem-b-zhangqiu-ym1-2026",
+        "title":  "2026年4月济南市章丘区九年级中考一模化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "章丘区",
+        "file":  "papers/jn-9-chem-b-zhangqiu-ym1-2026.js",
+        "sourceType":  "mixed",
+        "sourceUrls":  [
+                           "https://v.douyin.com/3kEBkW9HQGU/",
+                           "https://www.xiaohongshu.com/discovery/item/69f85730000000003601bf83"
+                       ]
+    },
+    {
+        "index":  399,
+        "id":  "jn-9-chem-b-changqing-ym1-2026",
+        "title":  "2026年4月济南市长清区九年级中考一模化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-chem-b-changqing-ym1-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/69db71ed000000001a0352cd"
+                       ]
+    },
+    {
+        "index":  400,
+        "id":  "jn-9-chem-b-tianqiao-ym1-2026",
+        "title":  "2026年4月济南市天桥区/莱芜区九年级中考一模化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-chem-b-tianqiao-ym1-2026.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/Ki4Ex2EelB4/"
+                       ]
+    },
+    {
+        "index":  401,
+        "id":  "jn-9-chem-b-lixia-ym2-2026",
+        "title":  "2026年4月济南市历下区九年级中考二模化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-chem-b-lixia-ym2-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/69f1cbde000000002301fb4d"
+                       ]
+    },
+    {
+        "index":  402,
+        "id":  "jn-9-chem-b-shizhong-ym2-2026",
+        "title":  "2026年5月济南市市中区九年级中考二模化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-chem-b-shizhong-ym2-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6a03fcc8000000000803d885"
+                       ]
+    },
+    {
+        "index":  403,
+        "id":  "jn-9-chem-b-huaiyin-ym2-2026",
+        "title":  "2026年5月济南市槐荫区九年级中考二模化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-chem-b-huaiyin-ym2-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6a0c104e000000003700e439"
+                       ]
+    },
+    {
+        "index":  404,
+        "id":  "jn-9-chem-b-tianqiao-ym2-2026",
+        "title":  "2026年5月济南市天桥区九年级中考二模化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-chem-b-tianqiao-ym2-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6a0443b00000000008000b9b"
+                       ]
+    },
+    {
+        "index":  405,
+        "id":  "jn-9-chem-b-licheng-ym2-2026",
+        "title":  "2026年5月济南市历城区九年级中考二模化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-chem-b-licheng-ym2-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6a1127e0000000003501c9a7"
+                       ]
+    },
+    {
+        "index":  406,
+        "id":  "jn-9-chem-b-gaoxin-ym2-2026",
+        "title":  "2026年5月济南市高新区九年级中考二模化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-chem-b-gaoxin-ym2-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6a00249c0000000006034004"
+                       ]
+    },
+    {
+        "index":  407,
+        "id":  "jn-9-chem-b-zhangqiu-ym2-2026",
+        "title":  "2026年5月济南市章丘区九年级中考二模化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "章丘区",
+        "file":  "papers/jn-9-chem-b-zhangqiu-ym2-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6a096d22000000000803da84"
+                       ]
+    },
+    {
+        "index":  408,
+        "id":  "jn-9-chem-b-changqing-ym2-2026",
+        "title":  "2026年5月济南市长清区九年级中考二模化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-chem-b-changqing-ym2-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6a1fece1000000003502fb8b"
+                       ]
+    },
+    {
+        "index":  409,
+        "id":  "jn-9-cn-a-gangcheng-mid-2026",
+        "title":  "2026年11月济南市钢城区九年级上学期期中语文真题卷（2026-2027学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "钢城区",
+        "file":  "papers/jn-9-cn-a-gangcheng-mid-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6af1bc9e000000002c01f1b1"
+                       ]
+    },
+    {
+        "index":  410,
+        "id":  "jn-9-cn-b-licheng-ym2-2026",
+        "title":  "2026年5月济南市历城区九年级中考二模语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-cn-b-licheng-ym2-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+
+                       ]
+    },
+    {
+        "index":  411,
+        "id":  "jn-9-cn-b-gangcheng-ym2-2026",
+        "title":  "2026年5月济南市钢城区九年级中考二模语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "钢城区",
+        "file":  "papers/jn-9-cn-b-gangcheng-ym2-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+
+                       ]
+    },
+    {
+        "index":  412,
+        "id":  "jn-9-cn-b-jiyang-ym2-2026",
+        "title":  "2026年5月济南市济阳区九年级中考二模语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "济阳区",
+        "file":  "papers/jn-9-cn-b-jiyang-ym2-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+
+                       ]
+    },
+    {
+        "index":  413,
+        "id":  "jn-9-cn-b-shanghe-ym1-2026",
+        "title":  "2026年4月济南市商河县九年级中考一模语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "商河县",
+        "file":  "papers/jn-9-cn-b-shanghe-ym1-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+
+                       ]
+    },
+    {
+        "index":  414,
+        "id":  "jn-9-cn-b-pingyin-ym1-2026",
+        "title":  "2026年4月济南市平阴县九年级中考一模语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "平阴县",
+        "file":  "papers/jn-9-cn-b-pingyin-ym1-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+
+                       ]
+    },
+    {
+        "index":  415,
+        "id":  "jn-9-cn-b-shanghe-ym2-2026",
+        "title":  "2026年5月济南市商河县九年级中考二模语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "商河县",
+        "file":  "papers/jn-9-cn-b-shanghe-ym2-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+
+                       ]
+    },
+    {
+        "index":  416,
+        "id":  "jn-9-cn-b-jiyang-ym1-2026",
+        "title":  "2026年4月济南市济阳区九年级中考一模语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "济阳区",
+        "file":  "papers/jn-9-cn-b-jiyang-ym1-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+
+                       ]
+    },
+    {
+        "index":  417,
+        "id":  "jn-9-cn-b-pingyin-ym3-2026",
+        "title":  "2026年5月济南市平阴县九年级中考三模语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "平阴县",
+        "file":  "papers/jn-9-cn-b-pingyin-ym3-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+
+                       ]
+    },
+    {
+        "index":  418,
+        "id":  "jn-9-zhongkao-eng-2024",
+        "title":  "2024年济南市中考英语真题卷（2023-2024学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "济南市统考",
+        "file":  "papers/jn-9-zhongkao-eng-2024.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/aTTvpJSgcCc/"
+                       ]
+    },
+    {
+        "index":  419,
+        "id":  "jn-9-eng-a-changqing-fin-2026",
+        "title":  "2026年1月济南市长清区九年级上学期期末英语真题卷（2025-2026学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-eng-a-changqing-fin-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+
+                       ]
+    },
+    {
+        "index":  420,
+        "id":  "jn-9-eng-a-laiwu-fin-2026",
+        "title":  "2026年1月济南市莱芜区九年级上学期期末英语真题卷（2025-2026学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "莱芜区",
+        "file":  "papers/jn-9-eng-a-laiwu-fin-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+
+                       ]
+    },
+    {
+        "index":  421,
+        "id":  "jn-9-eng-a-gangcheng-fin-2026",
+        "title":  "2026年1月济南市钢城区八年级上学期期末英语真题卷（初三/五四制·2025-2026学年）",
+        "subject":  "英语",
+        "grade":  "八年级",
+        "district":  "钢城区",
+        "file":  "papers/jn-9-eng-a-gangcheng-fin-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+
+                       ]
+    },
+    {
+        "index":  422,
+        "id":  "jn-9-eng-a-jiyang-fin-2026",
+        "title":  "2026年1月济南市济阳区九年级上学期期末英语真题卷（2025-2026学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "济阳区",
+        "file":  "papers/jn-9-eng-a-jiyang-fin-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+
+                       ]
+    },
+    {
+        "index":  423,
+        "id":  "jn-9-eng-a-yuying-fin-2026",
+        "title":  "2026年1月济南育英教育集团九年级上学期期末英语真题卷（2025-2026学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-eng-a-yuying-fin-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+
+                       ]
+    },
+    {
+        "index":  424,
+        "id":  "jn-8-eng-a-changqing-fin-2026",
+        "title":  "2026年1月济南市长清区八年级上学期期末英语真题卷（2025-2026学年）",
+        "subject":  "英语",
+        "grade":  "八年级",
+        "district":  "长清区",
+        "file":  "papers/jn-8-eng-a-changqing-fin-2026.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/uDg665vsR3A/"
+                       ]
+    },
+    {
+        "index":  425,
+        "id":  "jn-9-eng-a-jinan-ref-fin-2026",
+        "title":  "2026年1月济南市九年级上学期期末英语参考样题（2025-2026学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "济南市统考",
+        "file":  "papers/jn-9-eng-a-jinan-ref-fin-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+
+                       ]
+    },
+    {
+        "index":  426,
+        "id":  "jn-7-eng-a-changqing-mid-2025",
+        "title":  "2025年11月济南市长清区七年级上学期期中英语真题卷（2025-2026学年）",
+        "subject":  "英语",
+        "grade":  "七年级",
+        "district":  "长清区",
+        "file":  "papers/jn-7-eng-a-changqing-mid-2025.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/Mikaj0Ep9dg/"
+                       ]
+    },
+    {
+        "index":  427,
+        "id":  "jn-7-eng-a-changqing-fin-2026",
+        "title":  "2026年1月济南市长清区七年级上学期期末英语真题卷（2025-2026学年）",
+        "subject":  "英语",
+        "grade":  "七年级",
+        "district":  "长清区",
+        "file":  "papers/jn-7-eng-a-changqing-fin-2026.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/dDMLnitc-QI/"
+                       ]
+    },
+    {
+        "index":  428,
+        "id":  "jn-8-phy-a-changqing-mid-2026",
+        "title":  "2026年11月济南市长清区八年级上学期期中物理真题卷（2026-2027学年）",
+        "subject":  "物理",
+        "grade":  "八年级",
+        "district":  "长清区",
+        "file":  "papers/jn-8-phy-a-changqing-mid-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6af82bfb000000002b03d9db"
+                       ]
+    },
+    {
+        "index":  429,
+        "id":  "jn-8-phy-a-changqing-fin-2023",
+        "title":  "2023年1月济南市长清区八年级上学期期末物理真题卷（2022-2023学年）",
+        "subject":  "物理",
+        "grade":  "八年级",
+        "district":  "长清区",
+        "file":  "papers/jn-8-phy-a-changqing-fin-2023.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/695bba50000000000a02b59d"
+                       ]
+    },
+    {
+        "index":  430,
+        "id":  "jn-9-phy-a-jiaxuan-fin-sim2-2026",
+        "title":  "2026年1月济南市历城区稼轩学校九年级上学期期末模拟（二）物理真题卷（2025-2026学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-phy-a-jiaxuan-fin-sim2-2026.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/GoUj4QQmTTA/"
+                       ]
+    },
+    {
+        "index":  431,
+        "id":  "jn-8-phy-a-changqing-mid-2025",
+        "title":  "2025年11月济南市长清区八年级上学期期中物理真题卷（2025-2026学年）",
+        "subject":  "物理",
+        "grade":  "八年级",
+        "district":  "长清区",
+        "file":  "papers/jn-8-phy-a-changqing-mid-2025.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6ad750ab0000000025035fae"
+                       ]
+    },
+    {
+        "index":  432,
+        "id":  "jn-8-math-a-changqing-fin-2026",
+        "title":  "2026年1月济南市长清区八年级（上）期末数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "八年级",
+        "district":  "长清区",
+        "file":  "papers/jn-8-math-a-changqing-fin-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6b0800af000000002b03f643"
+                       ]
+    },
+    {
+        "index":  433,
+        "id":  "jn-7-math-a-changqing-fin-2026",
+        "title":  "2026年1月济南市长清区七年级（上）期末数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "七年级",
+        "district":  "长清区",
+        "file":  "papers/jn-7-math-a-changqing-fin-2026.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/AjxNptaquNs/"
+                       ]
+    },
+    {
+        "index":  434,
+        "id":  "jn-8-math-b-tianqiao-mid-2026",
+        "title":  "2026年5月济南市天桥区八年级下学期期中数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "八年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-8-math-b-tianqiao-mid-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6a06fd47000000000803ea4c"
+                       ]
+    },
+    {
+        "index":  435,
+        "id":  "jn-8-math-b-licheng-mid-2026",
+        "title":  "2026年5月济南市历城区八年级下学期期中数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "八年级",
+        "district":  "历城区",
+        "file":  "papers/jn-8-math-b-licheng-mid-2026.js",
+        "sourceType":  "dual",
+        "sourceUrls":  [
+                           "https://v.douyin.com/VwZeaCD_vNU/",
+                           "https://www.xiaohongshu.com/discovery/item/6a0584c7000000003502e921"
+                       ]
+    },
+    {
+        "index":  436,
+        "id":  "jn-7-math-a-changqing-mid-2025",
+        "title":  "2025年11月济南市长清区七年级上学期期中数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "七年级",
+        "district":  "长清区",
+        "file":  "papers/jn-7-math-a-changqing-mid-2025.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6adc48b100000000320208fc"
+                       ]
+    },
+    {
+        "index":  437,
+        "id":  "jn-8-math-b-changqing-mid-2026",
+        "title":  "2026年5月济南市长清区八年级下学期期中数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "八年级",
+        "district":  "长清区",
+        "file":  "papers/jn-8-math-b-changqing-mid-2026.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/AdskEvqKNSU/"
+                       ]
+    },
+    {
+        "index":  438,
+        "id":  "jn-7-math-b-licheng-mid-2026",
+        "title":  "2026年5月济南市历城区七年级下学期期中数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "七年级",
+        "district":  "历城区",
+        "file":  "papers/jn-7-math-b-licheng-mid-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6a02a8120000000006036a2c",
+                           "https://www.xiaohongshu.com/discovery/item/69fdc2510000000038022fca"
+                       ]
+    },
+    {
+        "index":  439,
+        "id":  "jn-7-math-b-zhangqiu-mid-2025",
+        "title":  "2025年4月济南市章丘区七年级下学期期中数学真题卷（2024-2025学年）",
+        "subject":  "数学",
+        "grade":  "七年级",
+        "district":  "章丘区",
+        "file":  "papers/jn-7-math-b-zhangqiu-mid-2025.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/gKQHfyHCqI8/"
+                       ]
+    },
+    {
+        "index":  440,
+        "id":  "jn-7-math-b-changqing-fin-2025",
+        "title":  "2025年7月济南市长清区七年级下学期期末数学真题卷（2024-2025学年）",
+        "subject":  "数学",
+        "grade":  "七年级",
+        "district":  "长清区",
+        "file":  "papers/jn-7-math-b-changqing-fin-2025.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/ITyXlNZzWuM/"
+                       ]
+    },
+    {
+        "index":  441,
+        "id":  "jn-9-math-a-zhangqiu-fin-2026",
+        "title":  "2026年1月济南市章丘区九年级（上）期末数学真题卷（2025-2026学年·与槐荫区同套）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "章丘区",
+        "file":  "papers/jn-9-math-a-zhangqiu-fin-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/69869bc6000000001d025929"
+                       ]
+    },
+    {
+        "index":  442,
+        "id":  "jn-7-math-b-changqing-mid-2026",
+        "title":  "2026年5月济南市长清区七年级下学期期中数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "七年级",
+        "district":  "长清区",
+        "file":  "papers/jn-7-math-b-changqing-mid-2026.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/w185TbrZUKw/"
+                       ]
+    },
+    {
+        "index":  443,
+        "id":  "jn-9-math-a-changqing-mid-2026",
+        "title":  "2026年11月济南市长清区九年级上学期期中数学真题卷（2026-2027学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-math-a-changqing-mid-2026.js",
+        "sourceType":  "dual",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6b06da1d000000002b032eab",
+                           "https://v.douyin.com/veZ4Glar_p8/"
+                       ]
+    },
+    {
+        "index":  444,
+        "id":  "jn-8-math-b-changqing-fin-2026",
+        "title":  "2026年7月济南市长清区八年级下学期期末数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "八年级",
+        "district":  "长清区",
+        "file":  "papers/jn-8-math-b-changqing-fin-2026.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/9Z2lM435Yxs/"
+                       ]
+    },
+    {
+        "index":  445,
+        "id":  "jn-9-chem-a-shizhong-fin-2026",
+        "title":  "2026年1月济南市市中区九年级上学期期末化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-chem-a-shizhong-fin-2026.js",
+        "sourceType":  "local_pdf",
+        "sourceUrls":  [
+
+                       ]
+    },
+    {
+        "index":  446,
+        "id":  "jn-9-chem-a-lixia-mid-2026",
+        "title":  "2026年11月济南市历下区九年级上学期期中化学真题卷（2026-2027学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-chem-a-lixia-mid-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6aebe393000000000e0340ec",
+                           "https://www.xiaohongshu.com/discovery/item/6aeb4d620000000003003def"
+                       ]
+    },
+    {
+        "index":  447,
+        "id":  "jn-9-chem-a-lixia-fin-2026",
+        "title":  "2026年1月济南市历下区九年级上学期期末化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-chem-a-lixia-fin-2026.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/wzv_fm8LE6o/",
+                           "https://v.douyin.com/l3Av_vMPGiY/",
+                           "https://v.douyin.com/H252jXH1e1U/"
+                       ]
+    },
+    {
+        "index":  448,
+        "id":  "jn-9-chem-a-huaiyin-fin-2026",
+        "title":  "2026年1月济南市槐荫区九年级上学期期末化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-chem-a-huaiyin-fin-2026.js",
+        "sourceType":  "dual",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/697ad0ba0000000028009338",
+                           "https://v.douyin.com/iBebHxAHuVU/"
+                       ]
+    },
+    {
+        "index":  449,
+        "id":  "jn-9-chem-a-tianqiao-fin-2026",
+        "title":  "2026年1月济南市天桥区九年级上学期期末化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-chem-a-tianqiao-fin-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/697ab334000000002801d303",
+                           "https://www.xiaohongshu.com/discovery/item/6980b7a7000000002202e79b"
+                       ]
+    },
+    {
+        "index":  450,
+        "id":  "jn-9-chem-a-licheng-fin-2026",
+        "title":  "2026年1月济南市历城区九年级上学期期末化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-chem-a-licheng-fin-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/697b7b6800000000220307e1"
+                       ]
+    },
+    {
+        "index":  451,
+        "id":  "jn-9-chem-a-jinan-fin-2025",
+        "title":  "2025年1月济南市九年级上学期期末统考化学真题卷（2024-2025学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "济南市统考",
+        "file":  "papers/jn-9-chem-a-jinan-fin-2025.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6961ae8d000000001a02e1ba"
+                       ]
+    },
+    {
+        "index":  452,
+        "id":  "jn-9-chem-a-shizhong-mid-2026",
+        "title":  "2026年11月济南市市中区九年级上学期期中化学真题卷（2026-2027学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-chem-a-shizhong-mid-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6aeaf2ce0000000007001f33"
+                       ]
+    },
+    {
+        "index":  453,
+        "id":  "jn-9-chem-a-gaoxin-fin-2026",
+        "title":  "2026年1月济南市高新区九年级上学期期末化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-chem-a-gaoxin-fin-2026.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/qlN0scK3j84/"
+                       ]
+    },
+    {
+        "index":  454,
+        "id":  "jn-9-chem-a-changqing-fin-2025",
+        "title":  "2025年1月济南市长清区九年级上学期期末化学真题卷（2024-2025学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-chem-a-changqing-fin-2025.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/MxfIjgy3KFc/"
+                       ]
+    },
+    {
+        "index":  455,
+        "id":  "jn-9-chem-a-tianqiao-mid-2025",
+        "title":  "2025年11月济南市天桥区九年级上学期期中化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-chem-a-tianqiao-mid-2025.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/JVvm1jc80UU/"
+                       ]
+    },
+    {
+        "index":  456,
+        "id":  "jn-9-phy-a-changqing-fin-2024",
+        "title":  "2024年1月济南市长清区九年级上学期期末物理真题卷（2023-2024学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-phy-a-changqing-fin-2024.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6966772d000000000b009cf5"
+                       ]
+    },
+    {
+        "index":  457,
+        "id":  "jn-9-chem-a-huaiyin-mid-2026",
+        "title":  "2026年11月济南市槐荫区九年级上学期期中化学真题卷（2026-2027学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-chem-a-huaiyin-mid-2026.js",
+        "sourceType":  "dual",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6aead8d7000000001503de18",
+                           "https://v.douyin.com/wZlvj_t22ys/",
+                           "https://v.douyin.com/DL1jfE8pNuk/"
+                       ]
+    },
+    {
+        "index":  458,
+        "id":  "jn-9-chem-a-licheng-mid-2026",
+        "title":  "2026年11月济南市历城区九年级上学期期中化学真题卷（2026-2027学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-chem-a-licheng-mid-2026.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/WfbEyqBOoFM/"
+                       ]
+    },
+    {
+        "index":  459,
+        "id":  "jn-9-chem-a-tianqiao-mid-2026",
+        "title":  "2026年11月济南市天桥区九年级上学期期中化学真题卷（2026-2027学年·与历城区同套）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-chem-a-tianqiao-mid-2026.js",
+        "sourceType":  "joint_exam",
+        "sourceUrls":  [
+                           "https://v.douyin.com/WfbEyqBOoFM/"
+                       ]
+    },
+    {
+        "index":  460,
+        "id":  "jn-9-chem-a-haichuan-dec-2026",
+        "title":  "2026年12月济南高新区海川中学九年级上学期月考化学真题卷（2026-2027学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-chem-a-haichuan-dec-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6b1bfdd3000000002a00c080"
+                       ]
+    },
+    {
+        "index":  461,
+        "id":  "jn-8-phy-b-tianqiao-mid-2024",
+        "title":  "2024年4月济南市天桥区八年级下学期期中物理真题卷（2023-2024学年）",
+        "subject":  "物理",
+        "grade":  "八年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-8-phy-b-tianqiao-mid-2024.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/amB--tceIPE/"
+                       ]
+    },
+    {
+        "index":  462,
+        "id":  "jn-9-cn-a-zhangqiu-oct-2026",
+        "title":  "2026年10月济南市章丘区九年级上学期第一次月考语文真题卷（2026-2027学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "章丘区",
+        "file":  "papers/jn-9-cn-a-zhangqiu-oct-2026.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/7qt3nWid7lM/"
+                       ]
+    },
+    {
+        "index":  463,
+        "id":  "jn-9-cn-a-zhangqiu-mid-2026",
+        "title":  "2026年11月济南市章丘区九年级上学期期中语文真题卷（2026-2027学年·与长清区同套）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "章丘区",
+        "file":  "papers/jn-9-cn-a-zhangqiu-mid-2026.js",
+        "sourceType":  "joint_exam",
+        "sourceUrls":  [
+
+                       ]
+    },
+    {
+        "index":  464,
+        "id":  "jn-9-cn-a-licheng-fin-2026",
+        "title":  "2026年1月济南市历城区九年级上学期期末语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-cn-a-licheng-fin-2026.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/_-XfrEvgc4E/"
+                       ]
+    },
+    {
+        "index":  465,
+        "id":  "jn-8-cn-a-changqing-mid-2026",
+        "title":  "2026年11月济南市长清区八年级上学期期中语文真题卷（2026-2027学年）",
+        "subject":  "语文",
+        "grade":  "八年级",
+        "district":  "长清区",
+        "file":  "papers/jn-8-cn-a-changqing-mid-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6afaf5e4000000002b012c67"
+                       ]
+    },
+    {
+        "index":  466,
+        "id":  "jn-8-cn-a-gaoxin-mid-2026",
+        "title":  "2026年11月济南市高新区八年级上学期期中语文真题卷（2026-2027学年）",
+        "subject":  "语文",
+        "grade":  "八年级",
+        "district":  "高新区",
+        "file":  "papers/jn-8-cn-a-gaoxin-mid-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6af1b700000000003402aea7"
+                       ]
+    },
+    {
+        "index":  467,
+        "id":  "jn-8-cn-a-zhangqiu-mid-2026",
+        "title":  "2026年11月济南市章丘区八年级上学期期中语文真题卷（2026-2027学年）",
+        "subject":  "语文",
+        "grade":  "八年级",
+        "district":  "章丘区",
+        "file":  "papers/jn-8-cn-a-zhangqiu-mid-2026.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/bWJ75ze2SVc/"
+                       ]
+    },
+    {
+        "index":  468,
+        "id":  "jn-8-cn-a-lixia-fin-2026",
+        "title":  "2026年1月济南市历下区八年级上学期期末语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "八年级",
+        "district":  "历下区",
+        "file":  "papers/jn-8-cn-a-lixia-fin-2026.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/pbH5vl3lbtw/"
+                       ]
+    },
+    {
+        "index":  469,
+        "id":  "jn-8-cn-a-laiwu-mid-2026",
+        "title":  "2026年11月济南市莱芜区八年级上学期期中语文真题卷（2026-2027学年）",
+        "subject":  "语文",
+        "grade":  "八年级",
+        "district":  "莱芜区",
+        "file":  "papers/jn-8-cn-a-laiwu-mid-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6aef07600000000015021c42"
+                       ]
+    },
+    {
+        "index":  470,
+        "id":  "jn-8-cn-a-licheng-mid-2026",
+        "title":  "2026年11月济南市历城区八年级上学期期中语文真题卷（2026-2027学年）",
+        "subject":  "语文",
+        "grade":  "八年级",
+        "district":  "历城区",
+        "file":  "papers/jn-8-cn-a-licheng-mid-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6af2cba3000000002501d852",
+                           "https://v.douyin.com/xXXTiSAVB40/"
+                       ]
+    },
+    {
+        "index":  471,
+        "id":  "jn-8-cn-a-shizhong-mid-2026",
+        "title":  "2026年11月济南市市中区八年级上学期期中语文真题卷（2026-2027学年）",
+        "subject":  "语文",
+        "grade":  "八年级",
+        "district":  "市中区",
+        "file":  "papers/jn-8-cn-a-shizhong-mid-2026.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/I29M-YYv2Bk/"
+                       ]
+    },
+    {
+        "index":  472,
+        "id":  "jn-9-cn-a-gaoxin-dec-2025",
+        "title":  "2025年12月济南市高新区九年级上学期12月月考语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-cn-a-gaoxin-dec-2025.js",
+        "sourceType":  "douyin",
+        "sourceUrls":  [
+                           "https://v.douyin.com/iKLAEOIFuMM/"
+                       ]
+    },
+    {
+        "index":  473,
+        "id":  "jn-8-cn-a-tianqiao-mid-2025",
+        "title":  "2025年11月济南市天桥区八年级上学期期中语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "八年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-8-cn-a-tianqiao-mid-2025.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/69168f3a000000000402af51"
+                       ]
+    },
+    {
+        "index":  474,
+        "id":  "jn-8-cn-a-tianqiao-mid-2026",
+        "title":  "2026年11月济南市天桥区八年级上学期期中语文试题",
+        "subject":  "语文",
+        "grade":  "八年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-8-cn-a-tianqiao-mid-2026.js",
+        "sourceType":  "xiaohongshu",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6af7ccc200000000250134bc"
+                       ]
+    },
+    {
+        "index":  475,
+        "id":  "jn-9-chem-a-changqing-mid-2026",
+        "title":  "2026年11月济南市长清区九年级上学期期中化学真题卷（2026-2027学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-chem-a-changqing-mid-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【长清区】九上化学期中考试卷（整理版）.pdf"
+                       ]
+    },
+    {
+        "index":  476,
+        "id":  "jn-9-phy-a-changqing-mid-2026",
+        "title":  "2026年11月济南市长清区九年级上学期期中物理真题卷（2026-2027学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-phy-a-changqing-mid-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【长清区】九上物理期中考试卷（整理版）.pdf"
+                       ]
+    },
+    {
+        "index":  477,
+        "id":  "jn-9-eng-a-changqing-mid-2026",
+        "title":  "2026年11月济南市长清区九年级上学期期中英语真题卷（2026-2027学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-eng-a-changqing-mid-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【长清区】九上英语期中考试卷（整理版）.pdf"
+                       ]
+    },
+    {
+        "index":  478,
+        "id":  "jn-9-cn-a-tianqiao-fin-2024",
+        "title":  "2024年1月济南市天桥区九年级上学期期末语文真题卷（2023-2024学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-cn-a-tianqiao-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/2020-2025/九上天桥区期末语文.pdf",
+                           "zip3/2020-2025/九上天桥区期末语文解析.pdf"
+                       ]
+    },
+    {
+        "index":  479,
+        "id":  "jn-9-cn-a-jinan-fin-2025",
+        "title":  "2025年1月济南市九年级上学期期末统考语文真题卷（2024年区域教育质量监测）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "济南市统考",
+        "file":  "papers/jn-9-cn-a-jinan-fin-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/2020-2025/9、2025.1济南九上期末统考语文试题.pdf",
+                           "zip3/2020-2025/9、2025.1济南九上期末【统考】语文答案.pdf"
+                       ]
+    },
+    {
+        "index":  480,
+        "id":  "jn-9-his-a-licheng-mid-2026",
+        "title":  "2026年11月济南市历城区九年级上学期期中历史真题卷（2026-2027学年）",
+        "subject":  "历史",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-his-a-licheng-mid-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【历城区】九上历史期中考试卷（整理版）.pdf",
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【历城区】九上历史期中考试卷（整理版）答案.pdf"
+                       ]
+    },
+    {
+        "index":  481,
+        "id":  "jn-9-df-a-licheng-mid-2026",
+        "title":  "2026年11月济南市历城区九年级上学期期中道德与法治真题卷（2026-2027学年）",
+        "subject":  "道法",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-df-a-licheng-mid-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【历城区】九上道法期中考试卷（整理版）.pdf",
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【历城区】九上道法期中考试卷（整理版）答案.pdf"
+                       ]
+    },
+    {
+        "index":  482,
+        "id":  "jn-9-his-a-huaiyin-mid-2026",
+        "title":  "2026年11月济南市槐荫区九年级上学期期中历史真题卷（2026-2027学年）",
+        "subject":  "历史",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-his-a-huaiyin-mid-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【槐荫区】九上历史期中考试卷.pdf"
+                       ]
+    },
+    {
+        "index":  483,
+        "id":  "jn-9-his-a-changqing-mid-2026",
+        "title":  "2026年11月济南市长清区九年级上学期期中历史真题卷（2026-2027学年）",
+        "subject":  "历史",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-his-a-changqing-mid-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【长清区】九上历史期中考试卷（整理版）.pdf"
+                       ]
+    },
+    {
+        "index":  484,
+        "id":  "jn-9-df-a-changqing-mid-2026",
+        "title":  "2026年11月济南市长清区九年级上学期期中道德与法治真题卷（2026-2027学年）",
+        "subject":  "道法",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-df-a-changqing-mid-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【长清区】九上道法期中考试卷（整理版）.pdf",
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【长清区】九上道法期中考试卷（整理版）答案.pdf"
+                       ]
+    },
+    {
+        "index":  485,
+        "id":  "jn-9-his-a-shizhong-fin-2026",
+        "title":  "2026年1月济南市市中区九年级上学期期末历史真题卷（2025-2026学年）",
+        "subject":  "历史",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-his-a-shizhong-fin-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/4、2026.1济南九上期末/9、2026.1济南市市中区九上历史期末真题.pdf"
+                       ]
+    },
+    {
+        "index":  486,
+        "id":  "jn-9-df-a-shizhong-fin-2026",
+        "title":  "2026年1月济南市市中区九年级上学期期末道德与法治真题卷（2025-2026学年）",
+        "subject":  "道法",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-df-a-shizhong-fin-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/4、2026.1济南九上期末/9、2026.1济南市市中区九上道法期末真题.pdf"
+                       ]
+    },
+    {
+        "index":  487,
+        "id":  "jn-9-his-a-tianqiao-fin-2026",
+        "title":  "2026年1月济南市天桥区九年级上学期期末历史真题卷（2025-2026学年）",
+        "subject":  "历史",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-his-a-tianqiao-fin-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/4、2026.1济南九上期末/9、2026.1济南市天桥区九上历史期末真题.pdf"
+                       ]
+    },
+    {
+        "index":  488,
+        "id":  "jn-8-his-a-licheng-fin-2026",
+        "title":  "2026年1月济南市历城区八年级上学期期末历史真题卷（2025-2026学年）",
+        "subject":  "历史",
+        "grade":  "八年级",
+        "district":  "历城区",
+        "file":  "papers/jn-8-his-a-licheng-fin-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/4、2026.1济南九上期末/9、2026.1济南市历城区九上历史期末真题.pdf",
+                           "zip3/4、2026.1济南九上期末/9、2026.1济南市历城区九上历史期末真题（答案）.pdf"
+                       ]
+    },
+    {
+        "index":  489,
+        "id":  "jn-9-math-a-jiyang-fin-2026",
+        "title":  "2026年1月济南市济阳区九年级上学期期末数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "济阳区",
+        "file":  "papers/jn-9-math-a-jiyang-fin-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/4、2026.1济南九上期末/9、2026.1济南市济阳区九上数学期末真题【有答案】.pdf"
+                       ]
+    },
+    {
+        "index":  490,
+        "id":  "jn-9-math-a-jiaxuan-fin-2026",
+        "title":  "2026年1月济南稼轩学校九年级上学期期末数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-math-a-jiaxuan-fin-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/4、2026.1济南九上期末/9、2026.1济南市历城区九上数学期末真题【稼轩】.pdf"
+                       ]
+    },
+    {
+        "index":  491,
+        "id":  "jn-9-math-a-jiaxuan-mid-2026",
+        "title":  "2026年10月济南稼轩学校九年级上学期期中数学真题卷（2026-2027学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-math-a-jiaxuan-mid-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【历城区】九上数学期中考试卷（稼轩）.pdf",
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【历城区】九上数学期中考试卷答案（稼轩）.pdf"
+                       ]
+    },
+    {
+        "index":  492,
+        "id":  "jn-9-math-a-shiyan-mid-2026",
+        "title":  "2026年10月济南实验初级中学九年级上学期期中数学真题卷（2026-2027学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-math-a-shiyan-mid-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【市中区】九上数学期中考试卷（实验初级中学）.pdf",
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【市中区】九上数学期中考试卷答案（实验初级中学）.pdf"
+                       ]
+    },
+    {
+        "index":  493,
+        "id":  "jn-9-eng-a-shandafuzhong-mid-2026",
+        "title":  "2026年10月山东大学附属中学九年级上学期期中英语真题卷（2026-2027学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-eng-a-shandafuzhong-mid-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【历下区】九上英语期中考试卷（山大附中）.pdf",
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【历下区】九上英语期中考试卷答案（山大附中）.pdf"
+                       ]
+    },
+    {
+        "index":  494,
+        "id":  "jn-9-math-a-dfsy-oct-2026",
+        "title":  "2026年10月济南东方双语实验学校九年级上学期月考数学真题卷（2026-2027学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-math-a-dfsy-oct-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【历下区】九上数学期中模拟考（东方双语）.pdf"
+                       ]
+    },
+    {
+        "index":  495,
+        "id":  "jn-9-math-a-waiguoyu-oct-2026",
+        "title":  "2026年10月济南外国语学校九年级上学期期中模拟数学真题卷（2026-2027学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-math-a-waiguoyu-oct-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/6、2026秋济南九上期中/9、2026.11济南【历下区】九上数学期中模拟考（外国语）.pdf"
+                       ]
+    },
+    {
+        "index":  496,
+        "id":  "jn-9-cn-a-shandafuzhong-sep-2026",
+        "title":  "2026年9月山东大学附属中学九年级上学期月考语文真题卷（2026-2027学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-cn-a-shandafuzhong-sep-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、2026年山东大学附属中学九年级上学期9月月考语文试题-试卷.pdf"
+                       ]
+    },
+    {
+        "index":  497,
+        "id":  "jn-9-chem-a-haichuan-oct-2026",
+        "title":  "2026年10月济南高新区海川中学九年级上学期月考化学真题卷（2026-2027学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-chem-a-haichuan-oct-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、26.10海川中学初三化学试卷.pdf",
+                           "zip3/5、2026秋济南九上月考/9、26.10海川中学初三化学答案.pdf"
+                       ]
+    },
+    {
+        "index":  498,
+        "id":  "jn-9-chem-a-gaoxinyishiyan-oct-2026",
+        "title":  "2026年10月济南高新区第一实验学校九年级上学期月考化学真题卷（2026-2027学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-chem-a-gaoxinyishiyan-oct-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、26.10高新一实验初三化学试卷.pdf"
+                       ]
+    },
+    {
+        "index":  499,
+        "id":  "jn-9-chem-a-gaoxinhanyang-oct-2026",
+        "title":  "2026年10月济南高新区瀚阳学校九年级上学期月考化学真题卷（2026-2027学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-chem-a-gaoxinhanyang-oct-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、26.10高新瀚阳初三化学试卷.pdf"
+                       ]
+    },
+    {
+        "index":  500,
+        "id":  "jn-9-phy-a-shierzhong-oct-2026",
+        "title":  "2026年10月济南第十二中学九年级上学期月考物理真题卷（2026-2027学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-phy-a-shierzhong-oct-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、26.10济南十二中初三物理试卷.pdf"
+                       ]
+    },
+    {
+        "index":  501,
+        "id":  "jn-9-math-a-shiyan-oct-2026",
+        "title":  "2026年10月济南实验初级中学九年级上学期月考数学真题卷（2026-2027学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-math-a-shiyan-oct-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、26.10济南实验初级中学初三数学试卷-解密.pdf"
+                       ]
+    },
+    {
+        "index":  502,
+        "id":  "jn-9-math-a-quanjing-oct-2026",
+        "title":  "2026年10月济南泉景中学九年级上学期月考数学真题卷（2026-2027学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-math-a-quanjing-oct-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、26.10济南泉景中学初三数学试卷.pdf"
+                       ]
+    },
+    {
+        "index":  503,
+        "id":  "jn-9-math-a-quanhai-oct-2026",
+        "title":  "2026年10月济南泉海学校九年级上学期月考数学真题卷（2026-2027学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-math-a-quanhai-oct-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、26.10济南泉海中学初三数学试卷.pdf"
+                       ]
+    },
+    {
+        "index":  504,
+        "id":  "jn-9-math-a-yuxiu-oct-2026",
+        "title":  "2026年10月济南育秀中学九年级上学期月考数学真题卷（2026-2027学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-math-a-yuxiu-oct-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、26.10济南育秀中学初三数学试卷.pdf"
+                       ]
+    },
+    {
+        "index":  505,
+        "id":  "jn-9-math-a-shunhua-oct-2026",
+        "title":  "2026年10月济南高新区舜华中学九年级上学期月考数学真题卷（2026-2027学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-math-a-shunhua-oct-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、26.10济南舜华中学初三数学试卷.pdf"
+                       ]
+    },
+    {
+        "index":  506,
+        "id":  "jn-9-math-a-shanghe-sep-2026",
+        "title":  "2026年9月济南市商河实验中学九年级上学期第一次月考数学真题卷（2026-2027学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "商河县",
+        "file":  "papers/jn-9-math-a-shanghe-sep-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、2026.9济南市商河实验中学九年级（上）第一次月考数学试卷.pdf",
+                           "zip3/5、2026秋济南九上月考/9、2026.9济南市商河实验中学九年级（上）第一次月考数学试卷（答案）.pdf"
+                       ]
+    },
+    {
+        "index":  507,
+        "id":  "jn-9-math-a-zhensheng-aug-2026",
+        "title":  "2026年8月济南振声高中部选拔数学素养真题卷",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-math-a-zhensheng-aug-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、2026年8月振声高中部选拔数学真题.pdf"
+                       ]
+    },
+    {
+        "index":  508,
+        "id":  "jn-9-math-a-sdshiyan-qiangji-2026",
+        "title":  "2026年山东省实验中学九年级综合评价强基自主招生数学真题卷",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "济南市",
+        "file":  "papers/jn-9-math-a-sdshiyan-qiangji-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、2026年山东省实验中学九年级强基自主招生数学试卷_题目1.pdf",
+                           "zip3/5、2026秋济南九上月考/9、2026年山东省实验中学九年级强基自主招生数学试卷_答案2.pdf"
+                       ]
+    },
+    {
+        "index":  509,
+        "id":  "jn-9-math-a-sdshiyan-liangzi-2025",
+        "title":  "2025年10月山东省实验中学量子班选拔第一轮数学真题卷",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "济南市",
+        "file":  "papers/jn-9-math-a-sdshiyan-liangzi-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、2026省实验高中量子班选拔第一轮数学试题_20260825153613.pdf"
+                       ]
+    },
+    {
+        "index":  510,
+        "id":  "jn-9-chem-a-jinan-sep-2025",
+        "title":  "2025年9月济南市九年级上学期9月学情自测化学模拟卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "济南市",
+        "file":  "papers/jn-9-chem-a-jinan-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、2026年山东省济南市九年级上学期9月月考模拟化学试题_题目1.pdf",
+                           "zip3/5、2026秋济南九上月考/9、2026年山东省济南市九年级上学期9月月考模拟化学试题_答案2.pdf"
+                       ]
+    },
+    {
+        "index":  511,
+        "id":  "jn-9-math-a-jinan-sep-2026",
+        "title":  "2026年9月济南市九年级上学期9月学情自测数学模拟卷（2026-2027学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "济南市",
+        "file":  "papers/jn-9-math-a-jinan-sep-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、2026年山东省济南市九年级上学期9月月考模拟数学试题_题目1.pdf",
+                           "zip3/5、2026秋济南九上月考/9、2026年山东省济南市九年级上学期9月月考模拟数学试题_答案2.pdf"
+                       ]
+    },
+    {
+        "index":  512,
+        "id":  "jn-9-phy-a-jinan-sep-2026",
+        "title":  "2026年9月济南市九年级上学期9月学情自测物理模拟卷（2026-2027学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "济南市",
+        "file":  "papers/jn-9-phy-a-jinan-sep-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、2026年山东省济南市九年级上学期9月月考模拟物理试题_题目1.pdf",
+                           "zip3/5、2026秋济南九上月考/9、2026年山东省济南市九年级上学期9月月考模拟物理试题_答案2.pdf"
+                       ]
+    },
+    {
+        "index":  513,
+        "id":  "jn-9-eng-a-jinan-sep-2026",
+        "title":  "2026年9月济南市九年级上学期9月学情自测英语模拟卷（2026-2027学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "济南市",
+        "file":  "papers/jn-9-eng-a-jinan-sep-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、2026年山东省济南市九年级上学期9月月考模拟英语试题_题目1.pdf",
+                           "zip3/5、2026秋济南九上月考/9、2026年山东省济南市九年级上学期9月月考模拟英语试题_答案2.pdf"
+                       ]
+    },
+    {
+        "index":  514,
+        "id":  "jn-9-cn-a-jinan-sep-2026",
+        "title":  "2026年9月济南市九年级上学期9月学情自测语文模拟卷（2026-2027学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "济南市",
+        "file":  "papers/jn-9-cn-a-jinan-sep-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、2026年山东省济南市九年级上学期9月月考模拟语文试题_题目1.pdf",
+                           "zip3/5、2026秋济南九上月考/9、2026年山东省济南市九年级上学期9月月考模拟语文试题_答案2.pdf"
+                       ]
+    },
+    {
+        "index":  515,
+        "id":  "jn-9-eng-a-jinan-modi-2026",
+        "title":  "2026年9月济南市九年级上学期开学摸底英语模拟卷（2026-2027学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "济南市",
+        "file":  "papers/jn-9-eng-a-jinan-modi-2026.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/5、2026秋济南九上月考/9、济南市2026-2027学年九年级上学期开学摸底英语模拟试题_题目1.pdf",
+                           "zip3/5、2026秋济南九上月考/9、济南市2026-2027学年九年级上学期开学摸底英语模拟试题_答案2.pdf"
+                       ]
+    },
+    {
+        "index":  516,
+        "id":  "jn-9-cn-a-yanshan-dec-2025",
+        "title":  "2025年12月济南市历下区燕山中学九年级上学期12月月考语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-cn-a-yanshan-dec-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/3、2025.12济南九上第三次月考试卷/9、山东省济南市历下区燕山中学2025-2026学年九年级上学期12月月考语文试卷.pdf"
+                       ]
+    },
+    {
+        "index":  517,
+        "id":  "jn-9-cn-a-baohua-dec-2025",
+        "title":  "2025年12月济南市天桥区宝华中学九年级上学期12月月考语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-cn-a-baohua-dec-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/3、2025.12济南九上第三次月考试卷/9、济南宝华中学初三12月月考语文试题.pdf",
+                           "zip3/3、2025.12济南九上第三次月考试卷/9、济南宝华中学初三12月月考语文答案.pdf"
+                       ]
+    },
+    {
+        "index":  518,
+        "id":  "jn-9-cn-a-jiaxuan-dec-2025",
+        "title":  "2025年12月济南稼轩学校九年级上学期12月月考语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-cn-a-jiaxuan-dec-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/3、2025.12济南九上第三次月考试卷/9、济南稼轩初三月考2025.12.18.pdf",
+                           "zip3/3、2025.12济南九上第三次月考试卷/9、济南稼轩初三月考2025.12.18答案.pdf"
+                       ]
+    },
+    {
+        "index":  519,
+        "id":  "jn-9-chem-a-lixia-mid-2025",
+        "title":  "2025年11月济南市历下区九年级上学期期中化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-chem-a-lixia-mid-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【历下区】九上化学期中试题.pdf",
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【历下区】九上化学期中试题（答案）.pdf"
+                       ]
+    },
+    {
+        "index":  520,
+        "id":  "jn-9-chem-a-licheng-mid-2025",
+        "title":  "2025年11月济南市历城区九年级上学期期中化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-chem-a-licheng-mid-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【历城区】九上化学期中试题.pdf"
+                       ]
+    },
+    {
+        "index":  521,
+        "id":  "jn-9-chem-a-huaiyin-mid-2025",
+        "title":  "2025年11月济南市槐荫区九年级上学期期中化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-chem-a-huaiyin-mid-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【槐荫区】九上化学期中试题.pdf",
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【槐荫区】九上化学期中试题（答案）.pdf"
+                       ]
+    },
+    {
+        "index":  522,
+        "id":  "jn-9-chem-a-jiyang-mid-2025",
+        "title":  "2025年11月济南市济阳区九年级上学期期中化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "济阳区",
+        "file":  "papers/jn-9-chem-a-jiyang-mid-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【济阳区】九上化学期中试题.pdf"
+                       ]
+    },
+    {
+        "index":  523,
+        "id":  "jn-9-phy-a-huaiyin-mid-2025",
+        "title":  "2025年11月济南市槐荫区九年级上学期期中物理真题卷（2025-2026学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-phy-a-huaiyin-mid-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【槐荫区】九上物理期中试题.pdf",
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【槐荫区】九上物理期中试题（答案）.pdf"
+                       ]
+    },
+    {
+        "index":  524,
+        "id":  "jn-9-df-a-huaiyin-mid-2025",
+        "title":  "2025年11月济南市槐荫区九年级上学期期中道德与法治真题卷（2025-2026学年）",
+        "subject":  "道法",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-df-a-huaiyin-mid-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【槐荫区】九上道法期中试题.pdf"
+                       ]
+    },
+    {
+        "index":  525,
+        "id":  "jn-9-eng-a-lixia-mid-2025",
+        "title":  "2025年11月济南市历下区九年级上学期期中英语真题卷（2025-2026学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-eng-a-lixia-mid-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【历下区】九上英语期中试题.pdf",
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【历下区】九上英语期中试题（答案）.pdf"
+                       ]
+    },
+    {
+        "index":  526,
+        "id":  "jn-9-cn-a-lixia-mid-2025",
+        "title":  "2025年11月济南市历下区九年级上学期期中语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-cn-a-lixia-mid-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【历下区】九上语文期中试题.pdf",
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【历下区】九上语文期中试题（答案）.pdf"
+                       ]
+    },
+    {
+        "index":  527,
+        "id":  "jn-9-cn-a-licheng-mid-2025",
+        "title":  "2025年11月济南市历城区九年级上学期期中语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-cn-a-licheng-mid-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【历城区】九上语文期中试题.pdf"
+                       ]
+    },
+    {
+        "index":  528,
+        "id":  "jn-9-cn-a-huaiyin-mid-2025",
+        "title":  "2025年11月济南市槐荫区九年级上学期期中语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-cn-a-huaiyin-mid-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【槐荫区】九上语文期中试题.pdf",
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【槐荫区】九上语文期中试题（答案）.pdf"
+                       ]
+    },
+    {
+        "index":  529,
+        "id":  "jn-9-cn-a-jiyang-mid-2025",
+        "title":  "2025年11月济南市济阳区九年级上学期期中语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "济阳区",
+        "file":  "papers/jn-9-cn-a-jiyang-mid-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【济阳区】九上语文期中试题.pdf"
+                       ]
+    },
+    {
+        "index":  530,
+        "id":  "jn-9-cn-a-laiwu-mid-2025",
+        "title":  "2025年11月济南市莱芜区九年级上学期期中语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "莱芜区",
+        "file":  "papers/jn-9-cn-a-laiwu-mid-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【莱芜区】九上语文期中试卷.pdf"
+                       ]
+    },
+    {
+        "index":  531,
+        "id":  "jn-9-cn-a-gaoxin-mid-2025",
+        "title":  "2025年11月济南市高新区九年级上学期期中语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-cn-a-gaoxin-mid-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【高新区】九上语文期中试题.pdf"
+                       ]
+    },
+    {
+        "index":  532,
+        "id":  "jn-9-eng-a-licheng-mid-2025",
+        "title":  "2025年11月济南市历城区九年级上学期期中英语真题卷（2025-2026学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-eng-a-licheng-mid-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【历城区】九上英语期中试题.pdf",
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【历城区】九英语期中试题（答案）.pdf"
+                       ]
+    },
+    {
+        "index":  533,
+        "id":  "jn-9-eng-a-huaiyin-mid-2025",
+        "title":  "2025年11月济南市槐荫区九年级上学期期中英语真题卷（2025-2026学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-eng-a-huaiyin-mid-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【槐荫区】九上英语期中试题.pdf",
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【槐荫区】九上英语期中试题（答案）.pdf"
+                       ]
+    },
+    {
+        "index":  534,
+        "id":  "jn-9-eng-a-pingyin-mid-2025",
+        "title":  "2025年11月济南市平阴县九年级上学期期中英语真题卷（2025-2026学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "平阴县",
+        "file":  "papers/jn-9-eng-a-pingyin-mid-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【平阴县】九上英语期中试题.pdf"
+                       ]
+    },
+    {
+        "index":  535,
+        "id":  "jn-9-math-a-pingyin-mid-2025",
+        "title":  "2025年11月济南市平阴县九年级上学期期中数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "平阴县",
+        "file":  "papers/jn-9-math-a-pingyin-mid-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【平阴县】九上数学期中试题.pdf"
+                       ]
+    },
+    {
+        "index":  536,
+        "id":  "jn-9-math-a-shiyan-mid-2025",
+        "title":  "2025年11月济南实验初级中学九年级上学期期中数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-math-a-shiyan-mid-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【实验初中】九上数学期中试题.pdf",
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【实验初中】九上数学期中试题（答案）.pdf"
+                       ]
+    },
+    {
+        "index":  537,
+        "id":  "jn-9-cn-a-jiaxuan-mid-2025",
+        "title":  "2025年11月济南稼轩学校九年级上学期期中语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-cn-a-jiaxuan-mid-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【稼轩】九上语文期中试题.pdf"
+                       ]
+    },
+    {
+        "index":  538,
+        "id":  "jn-9-math-a-quanhai-mid-2025",
+        "title":  "2025年11月济南泉海学校九年级上学期期中数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-math-a-quanhai-mid-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【泉海】九上数学期中试题.pdf"
+                       ]
+    },
+    {
+        "index":  539,
+        "id":  "jn-9-math-a-jiwai-mid-2025",
+        "title":  "2025年11月济南外国语学校贯通班九年级上学期期中数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-math-a-jiwai-mid-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【济外】贯通数学期中测试.pdf"
+                       ]
+    },
+    {
+        "index":  540,
+        "id":  "jn-9-phy-a-jiaxuan-mid-2025",
+        "title":  "2025年11月济南稼轩学校九年级上学期期中物理模拟真题卷（2025-2026学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-phy-a-jiaxuan-mid-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/2、2025.11济南九上期中考试试卷/9、2025.11济南【稼轩】九上物理期中模拟.pdf"
+                       ]
+    },
+    {
+        "index":  541,
+        "id":  "jn-9-math-a-shierzhong-oct-2025",
+        "title":  "2025年10月济南第十二中学九年级上学期月考数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-math-a-shierzhong-oct-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.10济南【槐荫区】九上（数学）月考试题（十二中）.pdf"
+                       ]
+    },
+    {
+        "index":  542,
+        "id":  "jn-9-chem-a-shanshief-sep-2025",
+        "title":  "2025年9月山东师大附中第二中学九年级上学期月考化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-chem-a-shanshief-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历下区】九上（化学）月考试题（原卷版）（山师大附中第二中学）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历下区】九上（化学）月考试题（解析版）（山师大附中第二中学）.pdf"
+                       ]
+    },
+    {
+        "index":  543,
+        "id":  "jn-9-math-a-shanshief-sep-2025",
+        "title":  "2025年9月山东师大附中第二中学九年级上学期月考数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-math-a-shanshief-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历下区】九上（数学）月考试题（原卷版）（山师大附中第二中学）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历下区】九上（数学）月考试题（解析版）（山师大附中第二中学）.pdf"
+                       ]
+    },
+    {
+        "index":  544,
+        "id":  "jn-9-phy-a-shanshief-sep-2025",
+        "title":  "2025年9月山东师大附中第二中学九年级上学期月考物理真题卷（2025-2026学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-phy-a-shanshief-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历下区】九上（物理）月考试题（原卷版）（山师大附中第二中学）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历下区】九上（物理）月考试题（解析版）（山师大附中第二中学）.pdf"
+                       ]
+    },
+    {
+        "index":  545,
+        "id":  "jn-9-eng-a-shanshief-sep-2025",
+        "title":  "2025年9月山东师大附中第二中学九年级上学期月考英语真题卷（2025-2026学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-eng-a-shanshief-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历下区】九上（英语）月考试题（原卷版）（山师大附中第二中学）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历下区】九上（英语）月考试题（解析版）（山师大附中第二中学）.pdf"
+                       ]
+    },
+    {
+        "index":  546,
+        "id":  "jn-9-cn-a-shanshief-sep-2025",
+        "title":  "2025年9月山东师大附中第二中学九年级上学期月考语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-cn-a-shanshief-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历下区】九上（语文）月考试题（原卷版）（山师大附中第二中学）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历下区】九上（语文）月考试题（解析版）（山师大附中第二中学）.pdf"
+                       ]
+    },
+    {
+        "index":  547,
+        "id":  "jn-9-math-a-yanshan-sep-2025",
+        "title":  "2025年9月济南燕山中学九年级上学期月考数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-math-a-yanshan-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历下区】九上（数学）月考试题（原卷版）（燕山中学）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历下区】九上（数学）月考试题（解析版）（燕山中学）.pdf"
+                       ]
+    },
+    {
+        "index":  548,
+        "id":  "jn-9-cn-a-lixia-sep-2025",
+        "title":  "2025年9月济南市历下区九年级上学期月考语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-cn-a-lixia-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历下区】九上（语文）月考试题.pdf"
+                       ]
+    },
+    {
+        "index":  549,
+        "id":  "jn-9-math-a-jiwai-sep-2025",
+        "title":  "2025年9月济南外国语学校九年级上学期月考数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-math-a-jiwai-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历城区】九上（数学）月考试题（原卷版）（济南外国语）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历城区】九上（数学）月考试题（解析版）（济南外国语）.pdf"
+                       ]
+    },
+    {
+        "index":  550,
+        "id":  "jn-9-math-a-jiaxuan-sep-2025",
+        "title":  "2025年9月济南稼轩学校九年级上学期月考数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-math-a-jiaxuan-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历城区】九上（数学）月考试题（稼轩学校）.pdf"
+                       ]
+    },
+    {
+        "index":  551,
+        "id":  "jn-9-phy-a-tangye-sep-2025",
+        "title":  "2025年9月济南市历城区唐冶中学九年级上学期月考物理真题卷（2025-2026学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-phy-a-tangye-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历城区】九上（物理）月考试题（唐冶中学）.pdf"
+                       ]
+    },
+    {
+        "index":  552,
+        "id":  "jn-9-cn-a-huashan2-sep-2025",
+        "title":  "2025年9月济南市历城区华山第二中学九年级上学期月考语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-cn-a-huashan2-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历城区】九上（语文）月考试题（华山第二中学）.pdf"
+                       ]
+    },
+    {
+        "index":  553,
+        "id":  "jn-9-cn-a-tangye-sep-2025",
+        "title":  "2025年9月济南市历城区唐冶中学九年级上学期月考语文真题卷（2025-2026学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-cn-a-tangye-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历城区】九上（语文）月考试题（唐冶中学）.pdf"
+                       ]
+    },
+    {
+        "index":  554,
+        "id":  "jn-9-chem-a-luokou-sep-2025",
+        "title":  "2025年9月济南市天桥区泺口实验学校九年级上学期月考化学真题卷（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-chem-a-luokou-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【天桥区】九上（化学）月考试题（原卷版）（泺口实验）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【天桥区】九上（化学）月考试题（解析版）（泺口实验）.pdf"
+                       ]
+    },
+    {
+        "index":  555,
+        "id":  "jn-9-math-a-luokou-sep-2025",
+        "title":  "2025年9月济南市天桥区泺口实验学校九年级上学期月考数学真题卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-math-a-luokou-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【天桥区】九上（数学）月考试题（原卷版）（泺口实验）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【天桥区】九上（数学）月考试题（解析版）（泺口实验）.pdf"
+                       ]
+    },
+    {
+        "index":  556,
+        "id":  "jn-9-phy-a-luokou-sep-2025",
+        "title":  "2025年9月济南市天桥区泺口实验学校九年级上学期月考物理真题卷（2025-2026学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-phy-a-luokou-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【天桥区】九上（物理）月考试题（原卷版）（泺口实验）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【天桥区】九上（物理）月考试题（解析版）（泺口实验）.pdf"
+                       ]
+    },
+    {
+        "index":  557,
+        "id":  "jn-9-eng-a-luokou-sep-2025",
+        "title":  "2025年9月济南市天桥区泺口实验学校九年级上学期月考英语真题卷（2025-2026学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-eng-a-luokou-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【天桥区】九上（英语）月考试题（原卷版）（泺口实验）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【天桥区】九上（英语）月考试题（解析版）（泺口实验）.pdf"
+                       ]
+    },
+    {
+        "index":  558,
+        "id":  "jn-9-cn-a-luokou-sep-2025",
+        "title":  "2025年9月济南市天桥区泺口实验学校九年级上学期月考语文试题",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-cn-a-luokou-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【天桥区】九上（语文）月考试题，有答案（泺口实验）.pdf"
+                       ]
+    },
+    {
+        "index":  559,
+        "id":  "jn-9-math-a-yuying-sep-2025",
+        "title":  "2025年9月济南市市中区育英教育集团九年级上学期开学测试数学试题",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-math-a-yuying-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【市中区】九上（数学）月考试题（原卷版）（育英中学）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【市中区】九上（数学）月考试题（解析版）（育英中学）.pdf"
+                       ]
+    },
+    {
+        "index":  560,
+        "id":  "jn-9-eng-a-zhensheng-sep-2025",
+        "title":  "2025年10月济南市历城区山大振声学校九年级上学期月考英语试题",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-eng-a-zhensheng-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【历城区】九上（英语）月考试题（振声学校）.pdf"
+                       ]
+    },
+    {
+        "index":  561,
+        "id":  "jn-9-math-a-shungeng-sep-2025",
+        "title":  "2025年10月济南市市中区舜耕中学九年级上学期学情检测数学试卷（2025-2026学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-math-a-shungeng-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【市中区】九上（数学）月考试题，有答案（舜耕中学）.pdf"
+                       ]
+    },
+    {
+        "index":  562,
+        "id":  "jn-9-phy-a-shiyan-sep-2025",
+        "title":  "2025年9月济南市市中区实验初级中学九年级上学期9月月考物理试题",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-phy-a-shiyan-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【市中区】九上（物理）月考试题（原卷版）（实验初级中学）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【市中区】九上（物理）月考试题（解析版）（实验初级中学）.pdf"
+                       ]
+    },
+    {
+        "index":  563,
+        "id":  "jn-9-phy-a-yuying-aug-2025",
+        "title":  "2025年8月济南市市中区育英中学新初三适应性测试物理试题",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-phy-a-yuying-aug-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【市中区】九上（物理）月考试题（原卷版）（育英中学）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【市中区】九上（物理）月考试题（解析版）（育英中学）.pdf"
+                       ]
+    },
+    {
+        "index":  564,
+        "id":  "jn-9-cn-a-quanhai-sep-2025",
+        "title":  "2025年9月济南市市中区泉海中学九年级上学期月考语文试题",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-cn-a-quanhai-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【市中区】九上（语文）月考试题（泉海中学）.pdf"
+                       ]
+    },
+    {
+        "index":  565,
+        "id":  "jn-9-chem-a-quanxin-sep-2025",
+        "title":  "2025年9月济南市槐荫区泉新学校九年级上学期阶段性质量检测化学试题（2025-2026学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-chem-a-quanxin-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【槐荫区】九上（化学）月考试题（原卷版）（泉新学校）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【槐荫区】九上（化学）月考试题（解析版）（泉新学校）.pdf"
+                       ]
+    },
+    {
+        "index":  566,
+        "id":  "jn-9-eng-a-xicheng-sep-2025",
+        "title":  "2025年9月济南市槐荫区西城实验中学九年级上学期月考英语试题",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-eng-a-xicheng-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【槐荫区】九上（英语）月考试题，有答案（西城实验）.pdf"
+                       ]
+    },
+    {
+        "index":  567,
+        "id":  "jn-9-cn-a-xicheng-sep-2025",
+        "title":  "2025年9月济南市槐荫区西城实验中学九年级上学期月考语文试题",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-cn-a-xicheng-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【槐荫区】九上（语文）月考试题，有答案（西城实验）.pdf"
+                       ]
+    },
+    {
+        "index":  568,
+        "id":  "jn-9-chem-a-gaoxin-oct-2025",
+        "title":  "2025年10月济南市高新区五校联考九年级上学期月考化学试题",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-chem-a-gaoxin-oct-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【高新区】九上（化学）月考试题（原卷版）（联考）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【高新区】九上（化学）月考试题（解析版）（联考）.pdf"
+                       ]
+    },
+    {
+        "index":  569,
+        "id":  "jn-9-math-a-gxshiyan-sep-2025",
+        "title":  "2025年9月济南市高新区实验中学九年级上学期9月月考数学试题",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-math-a-gxshiyan-sep-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【高新区】九上（数学）月考试题（原卷版）（实验中学）.pdf",
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【高新区】九上（数学）月考试题（解析版）（实验中学）.pdf"
+                       ]
+    },
+    {
+        "index":  570,
+        "id":  "jn-9-phy-a-shiyan-oct-2025",
+        "title":  "2025年10月济南市市中区实验初级中学九年级上学期10月月考物理试题",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-phy-a-shiyan-oct-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【市中区】九上（物理）月考试题（实验初级中学）.pdf"
+                       ]
+    },
+    {
+        "index":  571,
+        "id":  "jn-9-phy-a-haichuan-oct-2025",
+        "title":  "2025年10月济南市高新区海川中学九年级上学期月考物理试题",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-phy-a-haichuan-oct-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/1、2025.10济南九上第一次月考试卷/2025.9济南【高新区】九上（物理）月考试题，有答案（海川中学）.pdf"
+                       ]
+    },
+    {
+        "index":  572,
+        "id":  "jn-9-math-a-jinan-fin-2025",
+        "title":  "2025年1月济南市九年级上学期期末统考数学真题卷（2024-2025学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "济南市",
+        "file":  "papers/jn-9-math-a-jinan-fin-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、2025.1济南九上期末统考数学试题.pdf"
+                       ]
+    },
+    {
+        "index":  573,
+        "id":  "jn-9-phy-a-jinan-fin-2025",
+        "title":  "2025年1月济南市九年级上学期期末教学质量检测物理真题卷（2024-2025学年·LX2025.1）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "济南市",
+        "file":  "papers/jn-9-phy-a-jinan-fin-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、2025.1济南九上期末统考物理试题.pdf"
+                       ]
+    },
+    {
+        "index":  574,
+        "id":  "jn-9-eng-a-jinan-fin-2025",
+        "title":  "2025年1月济南市九年级上学期期末统考英语真题卷（2024-2025学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "济南市",
+        "file":  "papers/jn-9-eng-a-jinan-fin-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、2025.1济南九上期末统考英语试题.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、2025.1济南九上期末【统考】英语答案.pdf"
+                       ]
+    },
+    {
+        "index":  575,
+        "id":  "jn-9-eng-a-yanshan-fin-2025",
+        "title":  "2025年1月济南市历下区燕山中学九年级上学期期末模拟英语试题",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-eng-a-yanshan-fin-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市燕山中学2024-2025学年上学期九年级期末英语模拟测试.pdf"
+                       ]
+    },
+    {
+        "index":  576,
+        "id":  "jn-9-math-a-yuying-fin-2025",
+        "title":  "2025年1月济南市市中区育英中学九年级上学期期末测试数学试题",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-math-a-yuying-fin-2025.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南育英中学2024—2025学年上学期九年级期末测试数学试题（原卷版）.pdf"
+                       ]
+    },
+    {
+        "index":  577,
+        "id":  "jn-9-chem-a-lixia-mid-2024",
+        "title":  "2024年11月济南市历下区九年级上学期期中化学真题卷（2024-2025学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-chem-a-lixia-mid-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【历下区】2024-2025学年九年级上学期11月期中化学试题.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【历下区】2024-2025学年九年级上学期11月期中化学试题（答案）.pdf"
+                       ]
+    },
+    {
+        "index":  578,
+        "id":  "jn-9-math-a-lixia-mid-2024",
+        "title":  "2024年11月济南市历下区九年级上学期期中数学真题卷（2024-2025学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-math-a-lixia-mid-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【历下区】九年级上学期11月期中数学试卷.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【历下区】2024-2025学年九年级上学期11月期中数学试题（答案）.pdf"
+                       ]
+    },
+    {
+        "index":  579,
+        "id":  "jn-9-eng-a-lixia-mid-2024",
+        "title":  "2024年11月济南市历下区九年级上学期期中英语真题卷（2024-2025学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-eng-a-lixia-mid-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【历下区】2024-2025学年九年级上学期11月期中英语试题.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【历下区】2024-2025学年九年级上学期11月期中英语试题（答案）.pdf"
+                       ]
+    },
+    {
+        "index":  580,
+        "id":  "jn-9-phy-a-lixia-mid-2024",
+        "title":  "2024年11月济南市历下区九年级上学期期中物理真题卷（2024-2025学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-phy-a-lixia-mid-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【历下区】2024-2025学年九年级上学期11月期中物理试题（答案）.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【历下区】2024-2025学年九年级上学期11月期中物理试题.pdf"
+                       ]
+    },
+    {
+        "index":  581,
+        "id":  "jn-9-cn-a-lixia-mid-2024",
+        "title":  "2024年11月济南市历下区九年级上学期期中语文真题卷（2024-2025学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-cn-a-lixia-mid-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【历下区】2024-2025学年九年级上学期11月期中语文试题.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【历下区】2024-2025学年九年级上学期11月期中语文试题（答案）.pdf"
+                       ]
+    },
+    {
+        "index":  582,
+        "id":  "jn-9-chem-a-licheng-mid-2024",
+        "title":  "2024年11月济南市历城区九年级上学期期中化学真题卷（2024-2025学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-chem-a-licheng-mid-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【历城区】2024-2025学年九年级上学期11月期中化学试题.pdf"
+                       ]
+    },
+    {
+        "index":  583,
+        "id":  "jn-9-math-a-licheng-mid-2024",
+        "title":  "2024年11月济南市历城区九年级上学期期中数学真题卷（2024-2025学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-math-a-licheng-mid-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【历城区】2024-2025学年九年级上学期11月期中数学试题.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【历城区】2024-2025学年九年级上学期11月期中数学试题【答案】.pdf"
+                       ]
+    },
+    {
+        "index":  584,
+        "id":  "jn-9-phy-a-licheng-mid-2024",
+        "title":  "2024年11月济南市历城区九年级上学期期中物理真题卷（2024-2025学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-phy-a-licheng-mid-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【历城区】2024-2025学年九年级上学期11月期中物理试题.pdf"
+                       ]
+    },
+    {
+        "index":  585,
+        "id":  "jn-9-eng-a-licheng-mid-2024",
+        "title":  "2024年11月济南市历城区九年级上学期期中英语真题卷（2024-2025学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-eng-a-licheng-mid-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【历城区】2024-2025学年九年级上学期11月期中英语试题.pdf"
+                       ]
+    },
+    {
+        "index":  586,
+        "id":  "jn-9-cn-a-licheng-mid-2024",
+        "title":  "2024年11月济南市历城区九年级上学期期中语文真题卷（2024-2025学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-cn-a-licheng-mid-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【历城区】2024-2025学年九年级上学期11月期中语文试题.pdf"
+                       ]
+    },
+    {
+        "index":  587,
+        "id":  "jn-9-chem-a-tianqiao-mid-2024",
+        "title":  "2024年11月济南市天桥区九年级上学期期中化学真题卷（2024-2025学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-chem-a-tianqiao-mid-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【天桥区】2024-2025学年九年级上学期11月期中化学试题.pdf"
+                       ]
+    },
+    {
+        "index":  588,
+        "id":  "jn-9-phy-a-tianqiao-mid-2024",
+        "title":  "2024年11月济南市天桥区九年级上学期期中物理真题卷（2024-2025学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-phy-a-tianqiao-mid-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【天桥区】2024-2025学年九年级上学期11月期中物理试题.pdf"
+                       ]
+    },
+    {
+        "index":  589,
+        "id":  "jn-9-eng-a-tianqiao-mid-2024",
+        "title":  "2024年11月济南市天桥区九年级上学期期中英语真题卷（2024-2025学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-eng-a-tianqiao-mid-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【天桥区】2024-2025学年九年级上学期11月期中英语试题.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【天桥区】2024-2025学年九年级上学期11月期中英语试题【答案】.pdf"
+                       ]
+    },
+    {
+        "index":  590,
+        "id":  "jn-9-math-a-baohua-mid-2024",
+        "title":  "2024年11月济南市天桥区宝华中学九年级上学期期中模拟一数学真题卷（2024-2025学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-math-a-baohua-mid-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【天桥区】宝华中学2024-2025学年九年级上学期11月期中数学试题.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【天桥区】宝华中学2024-2025学年九年级上学期11月期中数学试题（解析版）.pdf"
+                       ]
+    },
+    {
+        "index":  591,
+        "id":  "jn-9-phy-a-shizhong-mid-2024",
+        "title":  "2024年11月济南市市中区九年级上学期期中物理真题卷（2024-2025学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-phy-a-shizhong-mid-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【市中区】2024-2025学年九年级上学期11月期中物理试题+答案.pdf"
+                       ]
+    },
+    {
+        "index":  592,
+        "id":  "jn-9-eng-a-shiyan-mid-2024",
+        "title":  "2024年11月济南市市中区实验初级中学九年级上学期期中英语真题卷（2024-2025学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-eng-a-shiyan-mid-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、24年【实验初中】九年级上册英语期中试卷.pdf"
+                       ]
+    },
+    {
+        "index":  593,
+        "id":  "jn-9-eng-a-yuying-mid-2024",
+        "title":  "2024年11月济南市市中区育英中学九年级上学期期中英语真题卷（2024-2025学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-eng-a-yuying-mid-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、24年【育英中学】九年级上册英语期中试卷.pdf"
+                       ]
+    },
+    {
+        "index":  594,
+        "id":  "jn-9-chem-a-huaiyin-mid-2024",
+        "title":  "2024年11月济南市槐荫区九年级上学期期中化学真题卷（2024-2025学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-chem-a-huaiyin-mid-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【槐荫区】2024-2025学年九年级上学期11月期中化学试题.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【槐荫区】2024-2025学年九年级上学期11月期中化学试题（答案）.pdf"
+                       ]
+    },
+    {
+        "index":  595,
+        "id":  "jn-9-math-a-huaiyin-mid-2024",
+        "title":  "2024年11月济南市槐荫区九年级上学期期中数学真题卷（2024-2025学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-math-a-huaiyin-mid-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【槐荫区】2024-2025学年九年级上学期11月期中数学试题.pdf"
+                       ]
+    },
+    {
+        "index":  596,
+        "id":  "jn-9-eng-a-huaiyin-mid-2024",
+        "title":  "2024年11月济南市槐荫区九年级上学期期中英语真题卷（2024-2025学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-eng-a-huaiyin-mid-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【槐荫区】2024-2025学年九年级上学期11月期中英语试题.pdf"
+                       ]
+    },
+    {
+        "index":  597,
+        "id":  "jn-9-cn-a-huaiyin-mid-2024",
+        "title":  "2024年11月济南市槐荫区九年级上学期期中语文真题卷（2024-2025学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-cn-a-huaiyin-mid-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【槐荫区】2024-2025学年九年级上学期11月期中语文试题.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【槐荫区】2024-2025学年九年级上学期11月期中语文试题（答案）.pdf"
+                       ]
+    },
+    {
+        "index":  598,
+        "id":  "jn-9-daofa-a-huaiyin-mid-2024",
+        "title":  "2024年11月济南市槐荫区九年级上学期期中道德与法治真题卷（2024-2025学年）",
+        "subject":  "道法",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-daofa-a-huaiyin-mid-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【槐荫区】2024-2025学年九年级上学期11月期中道德与法治试题.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【槐荫区】2024-2025学年九年级上学期11月期中道德与法治试题（答案）.pdf"
+                       ]
+    },
+    {
+        "index":  599,
+        "id":  "jn-9-cn-a-jiyang-mid-2024",
+        "title":  "2024年11月济南市济阳区九年级上学期期中语文真题卷（2024-2025学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "济阳区",
+        "file":  "papers/jn-9-cn-a-jiyang-mid-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【济阳】2024-2025学年九年级上学期11月期中语文试题.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【济阳】2024-2025学年九年级上学期11月期中语文试题（答案）.pdf"
+                       ]
+    },
+    {
+        "index":  600,
+        "id":  "jn-9-math-a-laiwu-mid-2024",
+        "title":  "2024年11月济南市莱芜区九年级上学期期中数学真题卷（2024-2025学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "莱芜区",
+        "file":  "papers/jn-9-math-a-laiwu-mid-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【莱芜区】2024-2025学年九年级上学期11月期中数学试题.pdf"
+                       ]
+    },
+    {
+        "index":  601,
+        "id":  "jn-9-chem-a-gaoxin-mid-2024",
+        "title":  "2024年11月济南市高新区九年级上学期期中化学真题卷（2024-2025学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-chem-a-gaoxin-mid-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【高新区】2024-2025学年九年级上学期11月期中化学（试题+答案）.pdf"
+                       ]
+    },
+    {
+        "index":  602,
+        "id":  "jn-9-math-a-gaoxin-mid-2024",
+        "title":  "2024年11月济南市高新区九年级上学期期中数学真题卷（2024-2025学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-math-a-gaoxin-mid-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【高新区】2024-2025学年九年级上学期11月期中数学试题.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【高新区】2024-2025学年九年级上学期11月期中数学试题【答案0.pdf"
+                       ]
+    },
+    {
+        "index":  603,
+        "id":  "jn-9-phy-a-gaoxin-mid-2024",
+        "title":  "2024年11月济南市高新区九年级上学期期中物理真题卷（2024-2025学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-phy-a-gaoxin-mid-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【高新区】2024-2025学年九年级上学期11月期中物理试题.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【高新区】2024-2025学年九年级上学期11月期中物理试题【答案】.pdf"
+                       ]
+    },
+    {
+        "index":  604,
+        "id":  "jn-9-eng-a-gaoxin-mid-2024",
+        "title":  "2024年11月济南市高新区九年级上学期期中英语真题卷（2024-2025学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-eng-a-gaoxin-mid-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市【高新区】2024-2025学年九年级上学期11月期中英语试题.pdf"
+                       ]
+    },
+    {
+        "index":  605,
+        "id":  "jn-9-math-a-derun-oct-2024",
+        "title":  "2024年10月济南市历下区德润初级中学九年级上学期月考数学真题卷（2024-2025学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-math-a-derun-oct-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、【24-25】历下区德润初级中学（九年级数学）10月份月考真题.pdf"
+                       ]
+    },
+    {
+        "index":  606,
+        "id":  "jn-9-math-a-lc3-oct-2024",
+        "title":  "2024年10月济南市历城区历城第三中学九年级上学期月考数学真题卷（2024-2025学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-math-a-lc3-oct-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、【24-25】济南市历城第三中学（九年级数学）10月份月考真题.pdf"
+                       ]
+    },
+    {
+        "index":  607,
+        "id":  "jn-9-eng-a-yanshan-oct-2024",
+        "title":  "2024年9月济南市历下区燕山中学九年级上学期月考英语真题卷（2024-2025学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-eng-a-yanshan-oct-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、【24-25】济南市燕山中学（九年级英语）10月份月考真题.pdf"
+                       ]
+    },
+    {
+        "index":  608,
+        "id":  "jn-9-math-a-zhangqiu-oct-2024",
+        "title":  "2024年10月济南市章丘区九年级上学期月考数学真题卷（2024-2025学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "章丘区",
+        "file":  "papers/jn-9-math-a-zhangqiu-oct-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、【24-25】济南市章丘区（九年级数学）10月份月考真题.pdf"
+                       ]
+    },
+    {
+        "index":  609,
+        "id":  "jn-9-eng-a-zq4-oct-2024",
+        "title":  "2024年10月济南市章丘区第四中学九年级上学期月考英语真题卷（2024-2025学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "章丘区",
+        "file":  "papers/jn-9-eng-a-zq4-oct-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、【24-25】章丘区第四中学（九年级英语）10月份月考真题.pdf"
+                       ]
+    },
+    {
+        "index":  610,
+        "id":  "jn-9-math-a-yuxiu-oct-2024",
+        "title":  "2024年10月济南市市中区育秀中学九年级上学期月考数学真题卷（2024-2025学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-math-a-yuxiu-oct-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、【24-25】市中区育秀中学（九年级数学）10月份月考真题.pdf"
+                       ]
+    },
+    {
+        "index":  611,
+        "id":  "jn-9-math-a-shiyan-oct-2024",
+        "title":  "2024年10月济南市市中区实验初级中学九年级上学期月考数学真题卷（2024-2025学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-math-a-shiyan-oct-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、【24-25】济南实验初级中学（九年级数学）10月份月考真题.pdf"
+                       ]
+    },
+    {
+        "index":  612,
+        "id":  "jn-9-math-a-gx5-oct-2024",
+        "title":  "2024年10月济南市高新区五校联考九年级上学期月考数学真题卷（2024-2025学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-math-a-gx5-oct-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、【24-25】高新区五校联考（九年级数学）10月份月考真题.pdf"
+                       ]
+    },
+    {
+        "index":  613,
+        "id":  "jn-9-phy-a-gx5-oct-2024",
+        "title":  "2024年10月济南市高新区五校联考九年级上学期月考物理真题卷（2024-2025学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-phy-a-gx5-oct-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、【24-25】高新区五校联考（九年级物理）10月份月考真题.pdf"
+                       ]
+    },
+    {
+        "index":  614,
+        "id":  "jn-9-cn-a-gx5-oct-2024",
+        "title":  "2024年10月济南市高新区五校联考九年级上学期月考语文真题卷（2024-2025学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-cn-a-gx5-oct-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、【24-25】高新区五校联考（九年级语文）10月份月考真题.pdf"
+                       ]
+    },
+    {
+        "index":  615,
+        "id":  "jn-9-chem-a-dcyj-oct-2024",
+        "title":  "2024年10月济南市高新区东城逸家初级中学九年级上学期月考化学真题卷（2024-2025学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-chem-a-dcyj-oct-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、东城逸家24-25学年初三上学期月考化学试题及解析.pdf"
+                       ]
+    },
+    {
+        "index":  616,
+        "id":  "jn-9-cn-a-dcyj-oct-2024",
+        "title":  "2024年10月济南市高新区东城逸家初级中学九年级上学期月考语文真题卷（2024-2025学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-cn-a-dcyj-oct-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、东城逸家24-25学年初三上学期月考语文试题及解析.pdf"
+                       ]
+    },
+    {
+        "index":  617,
+        "id":  "jn-9-math-a-13z-oct-2024",
+        "title":  "2024年10月济南市天桥区第十三中学九年级上学期月考数学真题卷（2024-2025学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-math-a-13z-oct-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、十三中2024-2025学年初三月考数学试卷及解析.pdf"
+                       ]
+    },
+    {
+        "index":  618,
+        "id":  "jn-9-chem-a-quanjing-dec-2024",
+        "title":  "2024年12月济南市市中区泉景中学九年级上学期12月月考化学真题卷（2024-2025学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-chem-a-quanjing-dec-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南泉景中学2024-2025学年九年级上学期12月月考化学试题.pdf"
+                       ]
+    },
+    {
+        "index":  619,
+        "id":  "jn-9-chem-a-yanshan-oct-2024",
+        "title":  "2024年10月济南市历下区燕山中学九年级上学期10月月考化学真题卷（2024-2025学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-chem-a-yanshan-oct-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、燕山中学2024-2025九上10月月考化学试题.pdf"
+                       ]
+    },
+    {
+        "index":  620,
+        "id":  "jn-9-phy-a-quanjing-dec-2024",
+        "title":  "2024年12月济南市市中区泉景中学九年级上学期12月月考物理真题卷（2024-2025学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-phy-a-quanjing-dec-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南泉景中学2024-2025学年上学期九年级12月月考物理试题.pdf"
+                       ]
+    },
+    {
+        "index":  621,
+        "id":  "jn-9-eng-a-quanjing-dec-2024",
+        "title":  "2024年12月济南市市中区泉景中学九年级上学期12月月考英语真题卷（2024-2025学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-eng-a-quanjing-dec-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南泉景中学2024-2025学年九年级上学期12月月考英语试题.pdf"
+                       ]
+    },
+    {
+        "index":  622,
+        "id":  "jn-9-math-a-quanjing-dec-2024",
+        "title":  "2024年12月济南市市中区泉景中学九年级上学期12月月考数学真题卷（2024-2025学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-math-a-quanjing-dec-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南泉景中学2024—2025学年上学期12月月考九年级数学试题.pdf"
+                       ]
+    },
+    {
+        "index":  623,
+        "id":  "jn-9-math-a-yanshan-oct-2024",
+        "title":  "2024年10月济南市历下区燕山中学九年级上学期10月月考数学真题卷（2024-2025学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-math-a-yanshan-oct-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、燕山中学2024-2025九上10月月考数学试题.pdf"
+                       ]
+    },
+    {
+        "index":  624,
+        "id":  "jn-9-phy-a-yanshan-oct-2024",
+        "title":  "2024年10月济南市历下区燕山中学九年级上学期10月月考物理真题卷（2024-2025学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-phy-a-yanshan-oct-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、燕山中学2024-2025九上10月月考物理试题.pdf"
+                       ]
+    },
+    {
+        "index":  625,
+        "id":  "jn-9-cn-a-yanshan-oct-2024",
+        "title":  "2024年10月济南市历下区燕山中学九年级上学期10月月考语文真题卷（2024-2025学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-cn-a-yanshan-oct-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、燕山中学2024-2025九上10月月考语文试题.pdf"
+                       ]
+    },
+    {
+        "index":  626,
+        "id":  "jn-9-chem-a-lixia-fin-2024",
+        "title":  "2024年1月济南市历下区九年级上学期期末化学真题卷（2023-2024学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-chem-a-lixia-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历下区化学期末.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历下区化学期末解析.pdf"
+                       ]
+    },
+    {
+        "index":  627,
+        "id":  "jn-9-hist-a-lixia-fin-2024",
+        "title":  "2024年1月济南市历下区九年级上学期期末历史真题卷（2023-2024学年）",
+        "subject":  "历史",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-hist-a-lixia-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历下区历史期末.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历下区历史期末解析.pdf"
+                       ]
+    },
+    {
+        "index":  628,
+        "id":  "jn-9-cn-a-lixia-fin-2024",
+        "title":  "2024年1月济南市历下区九年级上学期期末语文真题卷（2023-2024学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-cn-a-lixia-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历下区语文期末.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历下区语文期末解析.pdf"
+                       ]
+    },
+    {
+        "index":  629,
+        "id":  "jn-9-daofa-a-lixia-fin-2024",
+        "title":  "2024年1月济南市历下区九年级上学期期末道德与法治真题卷（2023-2024学年）",
+        "subject":  "道法",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-daofa-a-lixia-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历下区道法期末.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历下区道法期末解析.pdf"
+                       ]
+    },
+    {
+        "index":  630,
+        "id":  "jn-9-math-a-lixia-fin-2024",
+        "title":  "2024年1月济南市历下区九年级上学期期末数学真题卷（2023-2024学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-math-a-lixia-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历下区数学期末.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历下区数学期末解析.pdf"
+                       ]
+    },
+    {
+        "index":  631,
+        "id":  "jn-9-phy-a-lixia-fin-2024",
+        "title":  "2024年1月济南市历下区九年级上学期期末物理真题卷（2023-2024学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-phy-a-lixia-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历下区物理期末.pdf"
+                       ]
+    },
+    {
+        "index":  632,
+        "id":  "jn-9-eng-a-lixia-fin-2024",
+        "title":  "2024年1月济南市历下区九年级上学期期末英语真题卷（2023-2024学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-eng-a-lixia-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历下区英语期末.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历下区英语期末解析.pdf"
+                       ]
+    },
+    {
+        "index":  633,
+        "id":  "jn-9-chem-a-licheng-fin-2024",
+        "title":  "2024年1月济南市历城区九年级上学期期末化学真题卷（2023-2024学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-chem-a-licheng-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历城区期末化学+解析.pdf"
+                       ]
+    },
+    {
+        "index":  634,
+        "id":  "jn-9-math-a-licheng-fin-2024",
+        "title":  "2024年1月济南市历城区九年级上学期期末数学真题卷（2023-2024学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-math-a-licheng-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历城区期末数学+解析.pdf"
+                       ]
+    },
+    {
+        "index":  635,
+        "id":  "jn-9-phy-a-licheng-fin-2024",
+        "title":  "2024年1月济南市历城区九年级上学期期末物理真题卷（2023-2024学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-phy-a-licheng-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历城区期末物理+解析.pdf"
+                       ]
+    },
+    {
+        "index":  636,
+        "id":  "jn-9-eng-a-licheng-fin-2024",
+        "title":  "2024年1月济南市历城区九年级上学期期末英语真题卷（2023-2024学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-eng-a-licheng-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上历城区期末英语（暂无解析）.pdf"
+                       ]
+    },
+    {
+        "index":  637,
+        "id":  "jn-9-chem-a-tianqiao-fin-2024",
+        "title":  "2024年1月济南市天桥区九年级上学期期末化学真题卷（2023-2024学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-chem-a-tianqiao-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上天桥区期末化学.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上天桥区期末化学解析.pdf"
+                       ]
+    },
+    {
+        "index":  638,
+        "id":  "jn-9-math-a-tianqiao-fin-2024",
+        "title":  "2024年1月济南市天桥区九年级上学期期末数学真题卷（2023-2024学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-math-a-tianqiao-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上天桥区期末数学.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上天桥区期末数学解析.pdf"
+                       ]
+    },
+    {
+        "index":  639,
+        "id":  "jn-9-daofa-a-tianqiao-fin-2024",
+        "title":  "2024年1月济南市天桥区九年级上学期期末道德与法治真题卷（2023-2024学年）",
+        "subject":  "道法",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-daofa-a-tianqiao-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上天桥区期末道法.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上天桥区期末道法解析.pdf"
+                       ]
+    },
+    {
+        "index":  640,
+        "id":  "jn-9-phy-a-tianqiao-fin-2024",
+        "title":  "2024年1月济南市天桥区九年级上学期期末物理真题卷（2023-2024学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-phy-a-tianqiao-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上天桥区期末物理.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上天桥区期末物理解析.pdf"
+                       ]
+    },
+    {
+        "index":  641,
+        "id":  "jn-9-eng-a-tianqiao-fin-2024",
+        "title":  "2024年1月济南市天桥区九年级上学期期末英语真题卷（2023-2024学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-eng-a-tianqiao-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上天桥区期末英语+解析.pdf"
+                       ]
+    },
+    {
+        "index":  642,
+        "id":  "jn-9-chem-a-shizhong-fin-2024",
+        "title":  "2024年1月济南市市中区九年级上学期期末化学真题卷（2023-2024学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-chem-a-shizhong-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上市中区化学期末真题.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上市中区化学期末真题解析.pdf"
+                       ]
+    },
+    {
+        "index":  643,
+        "id":  "jn-9-math-a-shizhong-fin-2024",
+        "title":  "2024年1月济南市市中区九年级上学期期末数学真题卷（2023-2024学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-math-a-shizhong-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上市中区数学期末真题.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上市中区数学期末真题解析.pdf"
+                       ]
+    },
+    {
+        "index":  644,
+        "id":  "jn-9-phy-a-shizhong-fin-2024",
+        "title":  "2024年1月济南市市中区九年级上学期期末物理真题卷（2023-2024学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-phy-a-shizhong-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上市中区物理期末真题.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上市中区物理期末真题解析.pdf"
+                       ]
+    },
+    {
+        "index":  645,
+        "id":  "jn-9-eng-a-shizhong-fin-2024",
+        "title":  "2024年1月济南市市中区九年级上学期期末英语真题卷（2023-2024学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-eng-a-shizhong-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上市中区英语期末真题+解析.pdf"
+                       ]
+    },
+    {
+        "index":  646,
+        "id":  "jn-9-chem-a-huaiyin-fin-2024",
+        "title":  "2024年1月济南市槐荫区九年级上学期期末化学真题卷（2023-2024学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-chem-a-huaiyin-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上槐荫区期末化学.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上槐荫区期末化学解析.pdf"
+                       ]
+    },
+    {
+        "index":  647,
+        "id":  "jn-9-math-a-huaiyin-fin-2024",
+        "title":  "2024年1月济南市槐荫区九年级上学期期末数学真题卷（2023-2024学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-math-a-huaiyin-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上槐荫区期末数学.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上槐荫区期末数学解析.pdf"
+                       ]
+    },
+    {
+        "index":  648,
+        "id":  "jn-9-eng-a-huaiyin-fin-2024",
+        "title":  "2024年1月济南市槐荫区九年级上学期期末英语真题卷（2023-2024学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-eng-a-huaiyin-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上槐荫区期末英语+解析.pdf"
+                       ]
+    },
+    {
+        "index":  649,
+        "id":  "jn-9-cn-a-huaiyin-fin-2024",
+        "title":  "2024年1月济南市槐荫区九年级上学期期末语文真题卷（2023-2024学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-cn-a-huaiyin-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上槐荫区期末语文.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上槐荫区期末语文解析.pdf"
+                       ]
+    },
+    {
+        "index":  650,
+        "id":  "jn-9-cn-a-shizhong-fin-2024",
+        "title":  "2024年1月济南市市中区九年级上学期期末语文真题卷（2023-2024学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-cn-a-shizhong-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上市中区语文期末真题.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上市中区语文期末真题解析.pdf"
+                       ]
+    },
+    {
+        "index":  651,
+        "id":  "jn-9-phy-a-huaiyin-fin-2024",
+        "title":  "2024年1月济南市槐荫区九年级上学期期末物理真题卷（2023-2024学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-phy-a-huaiyin-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上槐荫区期末物理.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上槐荫区期末物理解析.pdf"
+                       ]
+    },
+    {
+        "index":  652,
+        "id":  "jn-9-chem-a-gaoxin-fin-2024",
+        "title":  "2024年1月济南市高新区九年级上学期期末化学真题卷（2023-2024学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-chem-a-gaoxin-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上高新区期末化学（暂无解析）.pdf"
+                       ]
+    },
+    {
+        "index":  653,
+        "id":  "jn-9-math-a-gaoxin-fin-2024",
+        "title":  "2024年1月济南市高新区九年级上学期期末数学真题卷（2023-2024学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-math-a-gaoxin-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上高新区期末数学.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上高新区期末数学解析.pdf"
+                       ]
+    },
+    {
+        "index":  654,
+        "id":  "jn-9-eng-a-gaoxin-fin-2024",
+        "title":  "2024年1月济南市高新区九年级上学期期末英语真题卷（2023-2024学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-eng-a-gaoxin-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上高新区期末英语+解析.pdf"
+                       ]
+    },
+    {
+        "index":  655,
+        "id":  "jn-9-math-a-lixia-mid-2023",
+        "title":  "2023年11月济南市历下区九年级上学期期中数学真题卷（2023-2024学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-math-a-lixia-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/+23-24学年九上历下区数学试题+解析.pdf"
+                       ]
+    },
+    {
+        "index":  656,
+        "id":  "jn-9-hist-a-gaoxin-mid-2023",
+        "title":  "2023年11月济南市高新区九年级上学期期中历史真题卷（2023-2024学年）",
+        "subject":  "历史",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-hist-a-gaoxin-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/2023年高新九上历史期中真题.pdf"
+                       ]
+    },
+    {
+        "index":  657,
+        "id":  "jn-9-phy-a-gaoxin-mid-2023",
+        "title":  "2023年11月济南市高新区九年级上学期期中物理真题卷（2023-2024学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-phy-a-gaoxin-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/2023年高新九上物理期中真题.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/2023年高新九上物理期中解析.pdf"
+                       ]
+    },
+    {
+        "index":  658,
+        "id":  "jn-9-cn-a-gaoxin-mid-2023",
+        "title":  "2023年11月济南市高新区九年级上学期期中语文真题卷（2023-2024学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-cn-a-gaoxin-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/2023年高新九上语文期中真题.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/2023年高新九上语文期中解析.pdf"
+                       ]
+    },
+    {
+        "index":  659,
+        "id":  "jn-9-daofa-a-gaoxin-mid-2023",
+        "title":  "2023年11月济南市高新区九年级上学期期中道德与法治真题卷（2023-2024学年）",
+        "subject":  "道法",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-daofa-a-gaoxin-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/2023年高新九上道法期中真题.pdf"
+                       ]
+    },
+    {
+        "index":  660,
+        "id":  "jn-9-phy-a-gaoxin-fin-2024",
+        "title":  "2024年1月济南市高新区九年级上学期期末物理真题卷（2023-2024学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-phy-a-gaoxin-fin-2024.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/九上高新区期末物理（暂无解析）.pdf"
+                       ]
+    },
+    {
+        "index":  661,
+        "id":  "jn-9-chem-a-gaoxin-mid-2023",
+        "title":  "2023年11月济南市高新区九年级上学期期中化学真题卷（2023-2024学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-chem-a-gaoxin-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/2023年高新九上化学期中试题.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/2023年高新九上化学期中解析.pdf"
+                       ]
+    },
+    {
+        "index":  662,
+        "id":  "jn-9-math-a-gaoxin-mid-2023",
+        "title":  "2023年11月济南市高新区九年级上学期期中数学真题卷（2023-2024学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-math-a-gaoxin-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/2023年高新九上数学期中真题.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/2023年高新九上数学期中解析.pdf"
+                       ]
+    },
+    {
+        "index":  663,
+        "id":  "jn-9-eng-a-gaoxin-mid-2023",
+        "title":  "2023年11月济南市高新区九年级上学期期中英语真题卷（2023-2024学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-eng-a-gaoxin-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/2023年高新九上英语期中试题.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/2023年高新九上英语期中解析.pdf"
+                       ]
+    },
+    {
+        "index":  664,
+        "id":  "jn-9-chem-a-licheng-mid-2023",
+        "title":  "2023年11月济南市历城区九年级上学期期中化学真题卷（2023-2024学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-chem-a-licheng-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/历城区23年九上化学期中（无解析）.pdf"
+                       ]
+    },
+    {
+        "index":  665,
+        "id":  "jn-9-math-a-licheng-mid-2023",
+        "title":  "2023年11月济南市历城区九年级上学期期中数学真题卷（2023-2024学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-math-a-licheng-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/历城区23年九上数学期中真题+解析.pdf"
+                       ]
+    },
+    {
+        "index":  666,
+        "id":  "jn-9-phy-a-licheng-mid-2023",
+        "title":  "2023年11月济南市历城区九年级上学期期中物理真题卷（2023-2024学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-phy-a-licheng-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/历城区23年九上物理期中真题+解析.pdf"
+                       ]
+    },
+    {
+        "index":  667,
+        "id":  "jn-9-chem-a-tianqiao-mid-2023",
+        "title":  "2023年11月济南市天桥区九年级上学期期中化学真题卷（2023-2024学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-chem-a-tianqiao-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/天桥区23年九上化学期中真题+解析.pdf"
+                       ]
+    },
+    {
+        "index":  668,
+        "id":  "jn-9-phy-a-tianqiao-mid-2023",
+        "title":  "2023年11月济南市天桥区九年级上学期期中物理真题卷（2023-2024学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-phy-a-tianqiao-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/天桥区23年九上物理期中真题+解析.pdf"
+                       ]
+    },
+    {
+        "index":  669,
+        "id":  "jn-9-eng-a-tianqiao-mid-2023",
+        "title":  "2023年11月济南市天桥区九年级上学期期中英语真题卷（2023-2024学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-eng-a-tianqiao-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/天桥区23年九上英语期中（无解析）.pdf"
+                       ]
+    },
+    {
+        "index":  670,
+        "id":  "jn-9-eng-a-licheng-mid-2023",
+        "title":  "2023年11月济南市历城区九年级上学期期中英语真题卷（2023-2024学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-eng-a-licheng-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/历城区23年九上英语期中（无解析）.pdf"
+                       ]
+    },
+    {
+        "index":  671,
+        "id":  "jn-9-cn-a-licheng-mid-2023",
+        "title":  "2023年11月济南市历城区九年级上学期期中语文真题卷（2023-2024学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-cn-a-licheng-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/历城区23年九上语文期中（无解析）.pdf"
+                       ]
+    },
+    {
+        "index":  672,
+        "id":  "jn-9-math-a-tianqiao-mid-2023",
+        "title":  "2023年11月济南市天桥区九年级上学期期中数学真题卷（2023-2024学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-math-a-tianqiao-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/天桥区23年九上数学期中真题+解析.pdf"
+                       ]
+    },
+    {
+        "index":  673,
+        "id":  "jn-9-chem-a-shizhong-mid-2023",
+        "title":  "2023年11月济南市市中区九年级上学期期中化学真题卷（2023-2024学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-chem-a-shizhong-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/市中区23年九上化学期中真题+解析.pdf"
+                       ]
+    },
+    {
+        "index":  674,
+        "id":  "jn-9-hist-a-shizhong-mid-2023",
+        "title":  "2023年11月济南市市中区九年级上学期期中历史真题卷（2023-2024学年）",
+        "subject":  "历史",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-hist-a-shizhong-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/市中区23年九上历史期中（无解析）.pdf"
+                       ]
+    },
+    {
+        "index":  675,
+        "id":  "jn-9-phy-a-shizhong-mid-2023",
+        "title":  "2023年11月济南市市中区九年级上学期期中物理真题卷（2023-2024学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-phy-a-shizhong-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/市中区23年九上物理期中真题+解析.pdf"
+                       ]
+    },
+    {
+        "index":  676,
+        "id":  "jn-9-eng-a-shizhong-mid-2023",
+        "title":  "2023年11月济南市市中区九年级上学期期中英语真题卷（2023-2024学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-eng-a-shizhong-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/市中区23年九上英语期中真题+解析.pdf"
+                       ]
+    },
+    {
+        "index":  677,
+        "id":  "jn-9-cn-a-shizhong-mid-2023",
+        "title":  "2023年11月济南市市中区九年级上学期期中语文真题卷（2023-2024学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-cn-a-shizhong-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/市中区23年九上语文期中真题+解析.pdf"
+                       ]
+    },
+    {
+        "index":  678,
+        "id":  "jn-9-chem-a-huaiyin-mid-2023",
+        "title":  "2023年11月济南市槐荫区九年级上学期期中化学真题卷（2023-2024学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-chem-a-huaiyin-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/槐荫区23年九上化学期中真题（无解析）.pdf"
+                       ]
+    },
+    {
+        "index":  679,
+        "id":  "jn-9-math-a-huaiyin-mid-2023",
+        "title":  "2023年11月济南市槐荫区九年级上学期期中数学真题卷（2023-2024学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-math-a-huaiyin-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/槐荫区23年九上数学期中真题+解析.pdf"
+                       ]
+    },
+    {
+        "index":  680,
+        "id":  "jn-9-phy-a-huaiyin-mid-2023",
+        "title":  "2023年11月济南市槐荫区九年级上学期期中物理真题卷（2023-2024学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-phy-a-huaiyin-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/槐荫区23年九上物理期中真题+解析.pdf"
+                       ]
+    },
+    {
+        "index":  681,
+        "id":  "jn-9-eng-a-huaiyin-mid-2023",
+        "title":  "2023年11月济南市槐荫区九年级上学期期中英语真题卷（2023-2024学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-eng-a-huaiyin-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/槐荫区23年九上英语期中真题+解析.pdf"
+                       ]
+    },
+    {
+        "index":  682,
+        "id":  "jn-9-chem-a-changqing-mid-2023",
+        "title":  "2023年11月济南市长清区九年级上学期期中化学真题卷（2023-2024学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-chem-a-changqing-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/长清区23年九上化学期中真题+解析.pdf"
+                       ]
+    },
+    {
+        "index":  683,
+        "id":  "jn-9-hist-a-changqing-mid-2023",
+        "title":  "2023年11月济南市长清区九年级上学期期中历史真题卷（2023-2024学年）",
+        "subject":  "历史",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-hist-a-changqing-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/长清区23年九上历史期中（无解析）.pdf"
+                       ]
+    },
+    {
+        "index":  684,
+        "id":  "jn-9-math-a-changqing-mid-2023",
+        "title":  "2023年11月济南市长清区九年级上学期期中数学真题卷（2023-2024学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-math-a-changqing-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/长清区23年九上数学期中（无解析）.pdf"
+                       ]
+    },
+    {
+        "index":  685,
+        "id":  "jn-9-phy-a-changqing-mid-2023",
+        "title":  "2023年11月济南市长清区九年级上学期期中物理真题卷（2023-2024学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-phy-a-changqing-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/长清区23年九上物理期中（无解析）.pdf"
+                       ]
+    },
+    {
+        "index":  686,
+        "id":  "jn-9-eng-a-changqing-mid-2023",
+        "title":  "2023年11月济南市长清区九年级上学期期中英语真题卷（2023-2024学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-eng-a-changqing-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/长清区23年九上英语期中（无解析）.pdf"
+                       ]
+    },
+    {
+        "index":  687,
+        "id":  "jn-9-cn-a-changqing-mid-2023",
+        "title":  "2023年11月济南市长清区九年级上学期期中语文真题卷（2023-2024学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-cn-a-changqing-mid-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/长清区23年九上语文期中（无解析）.pdf"
+                       ]
+    },
+    {
+        "index":  688,
+        "id":  "jn-9-phy-a-jiaxuan-oct-2023",
+        "title":  "2023年10月济南市历城区稼轩学校九年级上学期第一次月考物理真题卷（2023-2024学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-phy-a-jiaxuan-oct-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、2023-2024历城区稼轩学校九年级上学期素质调研（一）物理试题（原卷版）.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、2023-2024历城区稼轩学校九年级上学期素质调研（一）物理试题（解析版）.pdf"
+                       ]
+    },
+    {
+        "index":  689,
+        "id":  "jn-9-phy-a-xicheng-oct-2023",
+        "title":  "2023年10月济南市槐荫区西城实验中学九年级上学期月考物理真题卷（2023-2024学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-phy-a-xicheng-oct-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、2023-2024西城实验中学九年级上学期月考物理试题（原卷版）.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、2023-2024西城实验中学九年级上学期月考物理试题（解析版）.pdf"
+                       ]
+    },
+    {
+        "index":  690,
+        "id":  "jn-9-math-a-yanshan-oct-2023",
+        "title":  "2023年10月济南市历下区燕山学校九年级上学期月考数学真题卷（2023-2024学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-math-a-yanshan-oct-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、历下区济南燕山学校2023-2024学年九年级上学期月考数学试题（原卷版）.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、历下区济南燕山学校2023-2024学年九年级上学期月考数学试题（解析版）.pdf"
+                       ]
+    },
+    {
+        "index":  691,
+        "id":  "jn-9-chem-a-shiyan-oct-2023",
+        "title":  "2023年10月济南市市中区实验初级中学九年级上学期10月月考化学真题卷（2023-2024学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-chem-a-shiyan-oct-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、实验初级中学九年级上学期月考化学试题（原卷版）.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、实验初级中学九年级上学期月考化学试题（解析版）.pdf"
+                       ]
+    },
+    {
+        "index":  692,
+        "id":  "jn-9-phy-a-shiyan-oct-2023",
+        "title":  "2023年10月济南市市中区济南实验初级中学九年级上学期10月月考物理真题卷",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-phy-a-shiyan-oct-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南实验初中2023-2024学年九年级上学期10月月考物理试题（原卷版）.pdf"
+                       ]
+    },
+    {
+        "index":  693,
+        "id":  "jn-9-chem-a-huashan-oct-2023",
+        "title":  "2023年10月济南市历城区华山中学九年级上学期10月月考化学真题卷（2023-2024学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-chem-a-huashan-oct-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市历城区华山中学2023-2024学年九年级十月月考化学试题（原卷版）.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市历城区华山中学2023-2024学年九年级十月月考化学试题（解析版）.pdf"
+                       ]
+    },
+    {
+        "index":  694,
+        "id":  "jn-9-math-a-huashan-oct-2023",
+        "title":  "2023年10月济南市历城区华山中学九年级上学期10月月考数学真题卷（2023-2024学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "历城区",
+        "file":  "papers/jn-9-math-a-huashan-oct-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市历城区历城区华山中学2023-2024学年九年级上学期10月月考数学试题（原卷版）.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市历城区历城区华山中学2023-2024学年九年级上学期10月月考数学试题（解析版）.pdf"
+                       ]
+    },
+    {
+        "index":  695,
+        "id":  "jn-9-math-a-luokou-oct-2023",
+        "title":  "2023年10月济南市天桥区泺口实验学校九年级上学期10月月考数学真题卷（2023-2024学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-math-a-luokou-oct-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市天桥区天桥区泺口实验学校2023-2024学年九年级上学期10月月考数学试题（原卷版）.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市天桥区天桥区泺口实验学校2023-2024学年九年级上学期10月月考数学试题（解析版）.pdf"
+                       ]
+    },
+    {
+        "index":  696,
+        "id":  "jn-9-math-a-minghu-sep-2023",
+        "title":  "2023年9月济南市天桥区济南明湖中学九年级上学期9月月考数学真题卷（2023-2024学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "天桥区",
+        "file":  "papers/jn-9-math-a-minghu-sep-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市天桥区济南明湖中学2023-2024学年九年级上学期9月月考数学试题（原卷版）.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市天桥区济南明湖中学2023-2024学年九年级上学期9月月考数学试题（解析版）.pdf"
+                       ]
+    },
+    {
+        "index":  697,
+        "id":  "jn-9-math-a-yuying-oct-2023",
+        "title":  "2023年10月济南市市中区育英中学九年级上学期10月月考数学真题卷（2023-2024学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-math-a-yuying-oct-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市市中区济南育英中学2023-2024学年九年级上学期10月月考数学试题（原卷版）.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市市中区济南育英中学2023-2024学年九年级上学期10月月考数学试题（解析版）.pdf"
+                       ]
+    },
+    {
+        "index":  698,
+        "id":  "jn-9-chem-a-huaiyinzx-oct-2023",
+        "title":  "2023年10月济南市槐荫区槐荫中学九年级上学期10月月考化学真题卷（2023-2024学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-chem-a-huaiyinzx-oct-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市槐荫区槐荫中学2023-2024学年九年级上学期10月月考化学试题（原卷版）.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市槐荫区槐荫中学2023-2024学年九年级上学期10月月考化学试题（解析版）.pdf"
+                       ]
+    },
+    {
+        "index":  699,
+        "id":  "jn-8-cn-a-dianliu-oct-2023",
+        "title":  "2023年10月济南市历下区甸柳第一中学八年级上学期月考语文真题卷（2023-2024学年）",
+        "subject":  "语文",
+        "grade":  "八年级",
+        "district":  "历下区",
+        "file":  "papers/jn-8-cn-a-dianliu-oct-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市甸柳第一中学2023-2024学年八年级上学期月考语文试题（原卷版）.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市甸柳第一中学2023-2024学年八年级上学期月考语文试题（解析版）.pdf"
+                       ]
+    },
+    {
+        "index":  700,
+        "id":  "jn-9-math-a-huaiyin-dec-2023",
+        "title":  "2023年12月济南市槐荫区九年级上学期12月月考数学真题卷（2023-2024学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-math-a-huaiyin-dec-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市槐荫区2023-2024学年九年级上学期12月月考数学试题（原卷版）.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市槐荫区2023-2024学年九年级上学期12月月考数学试题（解析版）.pdf"
+                       ]
+    },
+    {
+        "index":  701,
+        "id":  "jn-9-math-a-30z-oct-2023",
+        "title":  "2023年10月济南市槐荫区济南第三十中学九年级上学期10月月考数学真题卷（2023-2024学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "槐荫区",
+        "file":  "papers/jn-9-math-a-30z-oct-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市槐荫区济南第三十中学2023-2024学年九年级上学期10月月考数学试题（原卷版）.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市槐荫区济南第三十中学2023-2024学年九年级上学期10月月考数学试题（解析版）.pdf"
+                       ]
+    },
+    {
+        "index":  702,
+        "id":  "jn-9-phy-a-boya-oct-2023",
+        "title":  "2023年10月济南市章丘区博雅新世纪实验学校九年级上学期第一次阶段性测试物理真题卷（2023-2024学年）",
+        "subject":  "物理",
+        "grade":  "九年级",
+        "district":  "章丘区",
+        "file":  "papers/jn-9-phy-a-boya-oct-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市章丘区博雅新世纪实验学校2023-2024学年九年级物理上学期第一次阶段性测试题（原卷版）.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市章丘区博雅新世纪实验学校2023-2024学年九年级物理上学期第一次阶段性测试题（解析版）.pdf"
+                       ]
+    },
+    {
+        "index":  703,
+        "id":  "jn-9-eng-a-yuxiu-oct-2023",
+        "title":  "2023年10月济南市市中区育秀中学九年级上学期10月月考英语真题卷（2023-2024学年）",
+        "subject":  "英语",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-eng-a-yuxiu-oct-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市育秀中学 2023-2024学年上学期九年级月考（10月）英语卷.pdf"
+                       ]
+    },
+    {
+        "index":  704,
+        "id":  "jn-9-math-a-guyunhu-oct-2023",
+        "title":  "2023年10月济南市长清区崮云湖初级中学九年级上学期第一次月考数学真题卷（2023-2024学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "长清区",
+        "file":  "papers/jn-9-math-a-guyunhu-oct-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市长清区崮云湖初级中学2023-2024学年九年级上学期第一次月考数学试题（原卷版）.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市长清区崮云湖初级中学2023-2024学年九年级上学期第一次月考数学试题（解析版）.pdf"
+                       ]
+    },
+    {
+        "index":  705,
+        "id":  "jn-9-cn-a-quanjing-oct-2023",
+        "title":  "2023年10月济南市市中区泉景中学九年级上学期月考语文真题卷（2023-2024学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-cn-a-quanjing-oct-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、泉景中学2023—2024学年九年级上学期月考语文试题.pdf"
+                       ]
+    },
+    {
+        "index":  706,
+        "id":  "jn-9-chem-a-quanjing-oct-2023",
+        "title":  "2023年10月济南市市中区泉景中学九年级上学期10月月考化学真题卷（2023-2024学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-chem-a-quanjing-oct-2023.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、泉景中学九年级上学期化学第一次月考学能检测试题（原卷版）.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、泉景中学九年级上学期化学第一次月考学能检测试题（解析版）.pdf"
+                       ]
+    },
+    {
+        "index":  707,
+        "id":  "jn-9-math-a-shizhong-mid-2022",
+        "title":  "2022年11月济南市市中区九年级上学期期中数学真题卷（2022-2023学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-math-a-shizhong-mid-2022.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/市中区23年九上数学期中真题+解析.pdf"
+                       ]
+    },
+    {
+        "index":  708,
+        "id":  "jn-9-chem-a-yanshan-oct-2022",
+        "title":  "2022年10月济南市历下区燕山学校九年级上学期第一次月考化学真题卷（2022-2023学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "历下区",
+        "file":  "papers/jn-9-chem-a-yanshan-oct-2022.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、历下区燕山学校九年级上学期第一次月考化学试题（原卷版）.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、历下区燕山学校九年级上学期第一次月考化学试题（解析版）.pdf"
+                       ]
+    },
+    {
+        "index":  709,
+        "id":  "jn-9-math-a-quanjing-oct-2022",
+        "title":  "2022年10月济南市市中区泉景中学九年级上学期第一次月考数学真题卷（2022-2023学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-math-a-quanjing-oct-2022.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市市中区泉景中学2022-2023学年九年级上学期第一次月考 数学测试卷.pdf"
+                       ]
+    },
+    {
+        "index":  710,
+        "id":  "jn-9-math-a-shiyan-oct-2022",
+        "title":  "2022年10月济南市市中区济南实验初级中学九年级上学期10月月考数学真题卷（2022-2023学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-math-a-shiyan-oct-2022.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市市中区济南实验初级中学2022-2023学年九年级上学期10月月考数学试题（原卷版）.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市市中区济南实验初级中学2022-2023学年九年级上学期10月月考数学试题（解析版）.pdf"
+                       ]
+    },
+    {
+        "index":  711,
+        "id":  "jn-9-math-a-yuxiu-oct-2022",
+        "title":  "2022年10月济南市市中区济南育秀中学九年级上学期10月月考数学真题卷（2022-2023学年）",
+        "subject":  "数学",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-math-a-yuxiu-oct-2022.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市市中区济南育秀中学2022-2023学年九年级上学期10月月考数学试题（原卷版）.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市市中区济南育秀中学2022-2023学年九年级上学期10月月考数学试题（解析版）.pdf"
+                       ]
+    },
+    {
+        "index":  712,
+        "id":  "jn-9-chem-a-dcyj-oct-2022",
+        "title":  "2022年10月济南市高新区东城逸家初级中学九年级上学期月考化学真题卷（2022-2023学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-chem-a-dcyj-oct-2022.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、高新区东城逸家初级中学九年级上学期月考化学试题（原卷版）.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、高新区东城逸家初级中学九年级上学期月考化学试题（解析版）.pdf"
+                       ]
+    },
+    {
+        "index":  713,
+        "id":  "jn-9-cn-a-yuying-oct-2020",
+        "title":  "2020年10月济南市市中区育英中学九年级上学期10月月考语文真题卷（2020-2021学年）",
+        "subject":  "语文",
+        "grade":  "九年级",
+        "district":  "市中区",
+        "file":  "papers/jn-9-cn-a-yuying-oct-2020.js",
+        "sourceType":  "local_archive",
+        "sourceUrls":  [
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市市中区育英中学九年级2020年10月月考语文试题（原卷版）.pdf",
+                           "zip3/【赠送】2020-2025九上月考、期中、期末试卷/9、山东省济南市市中区育英中学九年级2020年10月月考语文试题（解析版）.pdf"
+                       ]
+    },
+    {
+        "index":  714,
+        "id":  "jn-9-chem-a-gaoxin-mid-2026",
+        "title":  "2026年11月济南市高新区九年级上学期期中化学真题卷（2026-2027学年）",
+        "subject":  "化学",
+        "grade":  "九年级",
+        "district":  "高新区",
+        "file":  "papers/jn-9-chem-a-gaoxin-mid-2026.js",
+        "sourceType":  "xiaohongshu+douyin",
+        "sourceUrls":  [
+                           "https://www.xiaohongshu.com/discovery/item/6aebd8a0000000001500744d?source=webshare\u0026xhsshare=pc_web\u0026xsec_token=ABr1BL8edUAYFfTeOJG893vS2ogUpYkjqFWQUcXnAdIWc=\u0026xsec_source=pc_share",
+                           "https://v.douyin.com/KQj343RS5Qc/"
+                       ]
     }
 ]

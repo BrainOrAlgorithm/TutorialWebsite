@@ -1,0 +1,1 @@
+QCData.vis({"jn-9-cn-a-luokou-sep-2025_q18":"<img src=\"assets/papers/jn-9-cn-a-luokou-sep-2025/q18.png?v=uhd6\" width=\"802\" height=\"264\" alt=\"第18题【材料三】配图：部编版语文课本封面（黄宾虹《练滨草堂图》）与网络版语文课本封面（江西庐山实拍图）及文字说明\" loading=\"lazy\" decoding=\"async\">"},{});
