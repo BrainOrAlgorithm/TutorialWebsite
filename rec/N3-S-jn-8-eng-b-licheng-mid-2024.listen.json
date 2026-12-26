@@ -1,0 +1,149 @@
+{
+"id": "jn-8-eng-b-licheng-mid-2024",
+"clips": [
+{
+"kind": "s",
+"key": "00c0494f",
+"text": "Also, intrapersonal communication helps you to keep an eye on your thoughts and feelings.",
+"ps": "ˈɔlsO , ˌɪntɹəpˈɜɹsənᵊl kəmjˌunəkˈAʃən hˈɛlps ju tə kˈip ɐn ˈI ˌɔn jʊɹ θˈɔts ænd fˈilɪŋz .",
+"ok": false,
+"heard": true,
+"by": "medium",
+"near": 0.0,
+"asr": [
+"Also, interpersonal communication helps you to keep an eye on your thoughts and feelings.",
+"Also, intrapersonal communication helps you to keep an eye on your thoughts and feelings."
+],
+"said": "ɔː l s oʊ ɪ n t ɚ p ɜː s ə n əl k ə m j uː n ɪ k eɪ ʃ ə n h ɛ l p s j uː ɾ ə k iː p ɐ n aɪ ɔ n ɲ j ɔːɹ θ ɑː t s æ n d f iː l ɪ ŋ z",
+"diff": [
+[
+"ˌɪntɹəpˈɜɹsənᵊl",
+3,
+"ɹ",
+"t",
+-6.1
+]
+],
+"weak": 6.1,
+"bad": [],
+"dur": 5.22,
+"peak": -5.5,
+"level": -21.9,
+"head": -69.1,
+"tail": -85.2,
+"floor": -82.7,
+"pause": 0.23,
+"click": 19.5,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "1bb77e16",
+"text": "KITT was another driverless car that appeared on the 1980s TV show Knight Rider.",
+"ps": "kˈɪt wʌz ənˈʌðəɹ dɹˈIvəɹləs kˈɑɹ ðæt əpˈɪɹd ˌɔn ðə nˌIntˈin ˈATiz tˌivˈi ʃˈO nˈIt ɹˈIdəɹ .",
+"ok": true,
+"heard": false,
+"by": "phones",
+"near": 0.078,
+"asr": [
+"Kit was another driverless car that appeared on the 1980s TV show Night Rider.",
+"Kit was another driverless car that appeared on the 1980s TV show Knight Rider."
+],
+"said": "k ɪ t w ʌ z ɐ n ʌ ð ɚ d ɹ aɪ v ɚ l ə s k ɑːɹ ð æ ɾ ɐ p ɪɹ d ɔ n ð ə n aɪ n t iː n eɪ ɾ i z t iː v iː ʃ oʊ n aɪ t ɹ aɪ d ɚ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 5.42,
+"peak": -5.8,
+"level": -21.9,
+"head": -70.2,
+"tail": -84.9,
+"floor": -83.1,
+"pause": 0.39,
+"click": 21.5,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "9d6feef0",
+"text": "KITT could drive itself and help its rider Michael Knight catch criminals.",
+"ps": "kˈɪt kʊd dɹˈIv ɪtsˈɛlf ænd hˈɛlp ɪts ɹˈIdəɹ mˈIkᵊl nˈIt kˈæʧ kɹˈɪmənᵊlz .",
+"ok": true,
+"heard": false,
+"by": "phones",
+"near": 0.113,
+"asr": [
+"Kit could drive itself and help its writer Michael Knight catch criminals.",
+"Kit could drive itself and help its writer Michael Knight catch criminals."
+],
+"said": "k ɪ t k ə d d ɹ aɪ v ɪ t s ɛ l f æ n d h ɛ l p ɪ t s ɹ aɪ d ɚ m aɪ k əl n aɪ t k æ tʃ k ɹ ɪ m ɪ n əl z",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 4.06,
+"peak": -7.0,
+"level": -21.9,
+"head": -66.6,
+"tail": -83.7,
+"floor": -90.9,
+"pause": 0.28,
+"click": 30.6,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "aa717d15",
+"text": "Research has shown that watermelons can be stored at room temperature.",
+"ps": "ɹˈisˌɜɹʧ hæz ʃˈOn ðæt wˈɔTəɹmˌɛlənz kæn bi stˈɔɹd æt ɹˈum tˈɛmpɹəʧəɹ .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Research has shown that watermelons can be stored at room temperature."
+],
+"said": "ɹ iː s ɜː tʃ h ɐ z ʃ oʊ n ð æ t w ɑː ɾ ɚ m ɛ l ə n z k æ n b iː s t oʊ d æ t ɹ uː m t ɛ m p ɹ ɪ tʃ ɚ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 3.94,
+"peak": -5.2,
+"level": -21.9,
+"head": -66.4,
+"tail": -85.6,
+"floor": -86.7,
+"pause": 0.03,
+"click": 19.3,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "3caad567",
+"text": "All of them began working.",
+"ps": "ˈɔl ʌv ðˌɛm bəɡˈæn wˈɜɹkɪŋ .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"All of them began working."
+],
+"said": "ɑː l ʌ v ð ɛ m b ɪ ɡ æ n w ɜː k ɪ ŋ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 1.65,
+"peak": -3.4,
+"level": -21.7,
+"head": -70.1,
+"tail": -87.3,
+"floor": -101.0,
+"pause": 0.05,
+"click": 21.5,
+"blip": 0
+}
+],
+"alt": {
+"s:00c0494f": "L1"
+}
+}
