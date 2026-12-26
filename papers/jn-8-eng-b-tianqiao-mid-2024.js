@@ -38,18 +38,7 @@ window.JINAN_PAPERS.push({
           "heading": true,
           "en": "Letters Between Amy and Lisa",
           "zh": "艾米与丽莎的往来书信",
-          "words": [
-            {
-              "w": "rubbish",
-              "pos": "n.",
-              "zh": "垃圾"
-            },
-            {
-              "w": "neighbor",
-              "pos": "n.",
-              "zh": "邻居"
-            }
-          ]
+          "words": []
         },
         {
           "para": 1,
@@ -83,13 +72,18 @@ window.JINAN_PAPERS.push({
               "w": "rubbish",
               "pos": "n.",
               "zh": "垃圾"
+            },
+            {
+              "w": "neighbor",
+              "pos": "n.",
+              "zh": "邻居"
             }
           ]
         },
         {
           "para": 2,
           "en": "It was the fourth time.",
-          "zh": "这已经是第四次了。",
+          "zh": "这是第四次了。",
           "words": []
         },
         {
@@ -492,17 +486,12 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Steps for First Aid",
-          "zh": "常见意外伤害急救步骤",
+          "zh": "急救步骤",
           "words": [
             {
               "w": "first aid",
               "pos": "n. phr.",
               "zh": "急救"
-            },
-            {
-              "w": "wound",
-              "pos": "n.",
-              "zh": "伤口"
             }
           ]
         },
@@ -538,7 +527,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "But remember to look for medical care after first aid if the wound (伤口) is serious.",
-          "zh": "但切记，如果伤口严重，急救之后要寻求专业医疗救治。",
+          "zh": "但切记，如果伤口严重，急救之后要寻求医疗救治。",
           "words": [
             {
               "w": "medical care",
@@ -549,6 +538,11 @@ window.JINAN_PAPERS.push({
               "w": "serious",
               "pos": "adj.",
               "zh": "严重的"
+            },
+            {
+              "w": "wound",
+              "pos": "n.",
+              "zh": "伤口"
             }
           ]
         },
@@ -572,7 +566,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Use an ice pack (冰袋).",
-          "zh": "使用冰袋冷敷。",
+          "zh": "使用冰袋。",
           "words": [
             {
               "w": "ice pack",
@@ -613,7 +607,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Pack the wound with a clean cloth if it is bleeding.",
-          "zh": "如果伤口正在流血，用干净的布按压包扎。",
+          "zh": "如果伤口正在流血，用干净的布把伤口包起来。",
           "words": [
             {
               "w": "bleed",
@@ -625,7 +619,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "If the bleeding has stopped, cover the area with a bandage and take the person to the hospital.",
-          "zh": "如果已经止血，用绷带包好伤口并把伤者送往医院。",
+          "zh": "如果已经止血，用绷带盖住这个部位，并把伤者送往医院。",
           "words": [
             {
               "w": "bandage",
@@ -637,7 +631,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Make sure you remember what kind of animal it is, so the doctor can find the right way to treat him or her at once.",
-          "zh": "务必记住是什么种类的动物咬的，以便医生立刻找到正确的治疗方案。",
+          "zh": "务必记住是什么种类的动物咬的，这样医生就能立刻找到治疗他或她的正确方法。",
           "words": [
             {
               "w": "treat",
@@ -683,7 +677,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Clean the person's face with a cool cloth.",
-          "zh": "用凉湿布擦拭其脸部。",
+          "zh": "用凉的布把这个人的脸擦干净。",
           "words": []
         },
         {
@@ -706,7 +700,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Do not let the person tilt his or her head back because this may cause heavy breathing or coughing.",
-          "zh": "不要让伤者头向后仰，因为这可能会导致呼吸困难或咳嗽。",
+          "zh": "不要让伤者头向后仰，因为这可能会导致呼吸沉重或咳嗽。",
           "words": [
             {
               "w": "cough",
@@ -718,7 +712,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Pinch the lower part of the nose for at least 10 minutes.",
-          "zh": "捏住鼻翼下方至少10分钟。",
+          "zh": "捏住鼻子的下半部分至少10分钟。",
           "words": [
             {
               "w": "pinch",
@@ -934,7 +928,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "这篇文章的主旨大意是什么？",
           "optionsZh": {
-            "A": "一些常见伤病的急救方法。",
+            "A": "一些伤口的急救。",
             "B": "寻求医疗救治的步骤。",
             "C": "避免受伤的方法。",
             "D": "受伤时求助的方法。"
@@ -960,17 +954,12 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Experiences of Garbage Sorting",
-          "zh": "社区垃圾分类经历",
+          "zh": "垃圾分类的经历",
           "words": [
             {
               "w": "garbage sorting",
               "pos": "n. phr.",
               "zh": "垃圾分类"
-            },
-            {
-              "w": "volunteer",
-              "pos": "n.",
-              "zh": "志愿者"
             }
           ]
         },
@@ -1047,7 +1036,13 @@ window.JINAN_PAPERS.push({
           "para": 2,
           "en": "I am one of the volunteers.",
           "zh": "我是其中一名志愿者。",
-          "words": []
+          "words": [
+            {
+              "w": "volunteer",
+              "pos": "n.",
+              "zh": "志愿者"
+            }
+          ]
         },
         {
           "para": 2,
@@ -1070,7 +1065,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "We handed out notices around the neighborhood.",
-          "zh": "我们在小区四周分发宣传通知。",
+          "zh": "我们在小区各处分发通知。",
           "words": [
             {
               "w": "hand out",
@@ -1099,7 +1094,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "However, they made many mistakes.",
-          "zh": "可是，大家还是犯了许多错误。",
+          "zh": "可是，他们犯了许多错误。",
           "words": [
             {
               "w": "make mistakes",
@@ -1147,7 +1142,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "At the same time, we went around explaining the rules.",
-          "zh": "与此同时，我们四处走动，耐心讲解分类规则。",
+          "zh": "与此同时，我们四处走动，讲解规则。",
           "words": [
             {
               "w": "at the same time",
@@ -1164,13 +1159,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "We kept talking to those people who refused to sort their garbage. We let them know we could help to sort garbage for them.",
-          "zh": "我们不断和那些拒绝分类的居民沟通，让他们知道我们可以帮他们一起分类。",
+          "zh": "我们不断和那些拒绝给垃圾分类的人交谈，让他们知道我们可以帮他们给垃圾分类。",
           "words": []
         },
         {
           "para": 4,
           "en": "It was a matter of time and patience.",
-          "zh": "这只是时间和耐心的问题。",
+          "zh": "这是时间和耐心的问题。",
           "words": [
             {
               "w": "patience",
@@ -1206,7 +1201,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "People in my building began sorting their garbage. Some even joined us to help us.",
-          "zh": "我所在楼栋的居民开始主动分类垃圾，有些人甚至加入我们一起来帮忙。",
+          "zh": "我所在楼栋的居民开始分类垃圾，有些人甚至加入我们一起来帮忙。",
           "words": []
         },
         {
@@ -1229,7 +1224,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Sometimes, these talks led to conflicts, but they were much more effective (有效的) than handing out notices.",
-          "zh": "有时，这些谈话会引发争执，但它们比单纯分发通知有效得多。",
+          "zh": "有时，这些谈话会引发争执，但它们比分发通知有效得多。",
           "words": [
             {
               "w": "conflict",
@@ -1246,13 +1241,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "It was interesting to see what happened.",
-          "zh": "看到这些变化真有意思。",
+          "zh": "看到所发生的事情很有意思。",
           "words": []
         },
         {
           "para": 6,
           "en": "I hope everyone knows garbage sorting is good for them.",
-          "zh": "我希望每个人都明白垃圾分类对大家有益。",
+          "zh": "我希望每个人都知道垃圾分类对自己有好处。",
           "words": []
         }
       ],
@@ -1483,7 +1478,18 @@ window.JINAN_PAPERS.push({
           "heading": true,
           "en": "Doctors Without Borders (MSF)",
           "zh": "无国界医生组织（MSF）",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "Chris is not a traditional explorer (探险家)—he usually works in an office for a large organization (组织).",
+          "zh": "克里斯并不是一位传统意义上的探险家——他平时在一家大型组织的办公室里工作。",
           "words": [
+            {
+              "w": "traditional",
+              "pos": "adj.",
+              "zh": "传统的"
+            },
             {
               "w": "explorer",
               "pos": "n.",
@@ -1498,20 +1504,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Chris is not a traditional explorer (探险家)—he usually works in an office for a large organization (组织).",
-          "zh": "克里斯并不是一位传统意义上的探险家——他平时在一家大型组织的办公室里工作。",
-          "words": [
-            {
-              "w": "traditional",
-              "pos": "adj.",
-              "zh": "传统的"
-            }
-          ]
-        },
-        {
-          "para": 1,
           "en": "However, Chris' job can be just as exciting and dangerous as being an explorer.",
-          "zh": "然而，克里斯的工作有时就像当探险家一样令人振奋且充满危险。",
+          "zh": "然而，克里斯的工作有时就像当探险家一样令人兴奋又危险。",
           "words": [
             {
               "w": "dangerous",
@@ -1523,7 +1517,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Chris works for MSF, an organization also known as Doctors Without Borders.",
-          "zh": "克里斯供职于无国界医生组织（MSF）。",
+          "zh": "克里斯为 MSF 工作，这个组织也被称为“无国界医生组织”。",
           "words": [
             {
               "w": "be known as",
@@ -1588,7 +1582,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "All kinds of doctors can volunteer for MSF.",
-          "zh": "各领域的医生都可以志愿加入无国界医生组织。",
+          "zh": "各种各样的医生都可以志愿为无国界医生组织服务。",
           "words": [
             {
               "w": "volunteer for",
@@ -1600,7 +1594,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They need to be ready to go to almost anywhere in the world and, of course, they should face difficulties.",
-          "zh": "他们需要随时准备前往世界上的几乎任何地方，当然也要勇于直面各种困难。",
+          "zh": "他们需要随时准备前往世界上的几乎任何地方，当然，他们也应该面对困难。",
           "words": [
             {
               "w": "difficulty",
@@ -1612,13 +1606,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Most of MSF's work is in Africa.",
-          "zh": "无国界医生组织的大部分工作集中在非洲。",
+          "zh": "无国界医生组织的大部分工作是在非洲。",
           "words": []
         },
         {
           "para": 2,
           "en": "When MSF choose a doctor for a task (任务), they have to go for at least six months.",
-          "zh": "当组织选派一名医生执行任务时，他们至少要在当地工作六个月。",
+          "zh": "当无国界医生组织选派一名医生执行任务时，他们必须去至少六个月。",
           "words": [
             {
               "w": "task",
@@ -1635,7 +1629,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "When doctors finish a few tasks, they might be sent to an emergency (紧急的) task after a disaster, such as an earthquake.",
-          "zh": "在完成几项任务后，医生们可能会被派往地震等灾后紧急救援任务一线。",
+          "zh": "当医生们完成几项任务后，他们可能会在灾难（比如地震）发生之后被派去执行紧急任务。",
           "words": [
             {
               "w": "emergency",
@@ -1664,7 +1658,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "According to Chris, the experience they have is a great help in their life.",
-          "zh": "据克里斯说，他们收获的这段经历对自身人生大有裨益。",
+          "zh": "据克里斯说，他们拥有的经历对他们的生活有很大帮助。",
           "words": [
             {
               "w": "according to",
@@ -1676,7 +1670,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "What's more, just like the explorers of the past, they need to keep an open mind and learn to get on well with the people they meet.",
-          "zh": "此外，正如过去的探险家一样，他们需要保持开放的心态，学会与遇到的每一个人友好相处。",
+          "zh": "此外，正如过去的探险家一样，他们需要保持开放的心态，学会与他们遇到的人友好相处。",
           "words": [
             {
               "w": "keep an open mind",
@@ -1693,7 +1687,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "One thing that they can say at the end of any task is that they have made a difference to people's lives.",
-          "zh": "在每项任务结束时，他们都能自豪地说，自己切实改变了人们的生活。",
+          "zh": "在任何一项任务结束时，他们都能说的一件事是：他们改变了人们的生活。",
           "words": [
             {
               "w": "make a difference to",
@@ -1739,7 +1733,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "无国界医生组织（MSF）的工作可能是______。",
           "optionsZh": {
-            "A": "令人振奋且充满危险的",
+            "A": "令人兴奋又危险的",
             "B": "累人又枯燥的",
             "C": "轻松而丰富多彩的",
             "D": "平静又舒适的"
@@ -1863,9 +1857,9 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "医生们为什么愿意加入无国界医生组织？",
           "optionsZh": {
-            "A": "因为他们能拿到丰厚的报酬。",
+            "A": "因为他们能拿到优厚的薪水。",
             "B": "因为他们能过上舒适的生活。",
-            "C": "因为他们既能帮助别人又能收获宝贵经历。",
+            "C": "因为他们能帮助别人并且获得经历。",
             "D": "因为他们可以和家人一起环游世界。"
           }
         },
@@ -1934,11 +1928,6 @@ window.JINAN_PAPERS.push({
               "w": "housework",
               "pos": "n.",
               "zh": "家务劳动"
-            },
-            {
-              "w": "independence",
-              "pos": "n.",
-              "zh": "独立性"
             }
           ]
         },
@@ -1986,7 +1975,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[42|Learn to do small things.]]",
-          "zh": "◆ 学会从小事做起。",
+          "zh": "◆ 学会做小事。",
           "words": [
             {
               "w": "learn to do",
@@ -2043,7 +2032,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It's good to do some small things around the house.",
-          "zh": "在家做一些小事很有好处。",
+          "zh": "在家做一些小事有好处。",
           "words": []
         },
         {
@@ -2083,7 +2072,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "[[44|In fact, it's too tiring for one person to do all the housework alone.]]",
-          "zh": "事实上，由一个人独自承担所有家务实在太累了。",
+          "zh": "事实上，一个人独自做所有的家务太累了。",
           "words": [
             {
               "w": "in fact",
@@ -2105,7 +2094,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "It's good to share housework among family members.",
-          "zh": "在家庭成员之间分担家务大有裨益。",
+          "zh": "在家庭成员之间分担家务有好处。",
           "words": []
         },
         {
@@ -2117,7 +2106,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Sharing housework among all the family members will make everyone's job much easier.",
-          "zh": "共同分担家务会让每个人的活儿都轻松得多。",
+          "zh": "在所有家庭成员之间分担家务会让每个人的活儿都轻松得多。",
           "words": []
         },
         {
@@ -2135,7 +2124,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "[[45|If you put your heart into it, cooking can be great fun.]]",
-          "zh": "只要你全心投入其中，做饭就能充满乐趣。",
+          "zh": "如果你全心投入其中，做饭会非常有趣。",
           "words": [
             {
               "w": "put one's heart into",
@@ -2147,12 +2136,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "When you learn how to cook your favorite food, you will also get a feeling of satisfaction.",
-          "zh": "当你学会烹饪自己最喜欢的食物时，你还会获得一种成就感。",
+          "zh": "当你学会烹饪自己最喜欢的食物时，你还会获得一种满足感。",
           "words": [
             {
               "w": "a feeling of satisfaction",
               "pos": "n. phr.",
-              "zh": "成就感；满足感"
+              "zh": "满足感"
             }
           ]
         }
@@ -2171,7 +2160,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "C",
           "text": "Instead, they always eat out in restaurants.",
-          "zh": "相反，他们总是在餐馆外面吃。"
+          "zh": "相反，他们总是出去在餐馆里吃。"
         },
         {
           "key": "D",
@@ -2181,7 +2170,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "E",
           "text": "If you put your heart into it, cooking can be great fun.",
-          "zh": "只要你全心投入其中，做饭就能充满乐趣。"
+          "zh": "如果你全心投入其中，做饭会非常有趣。"
         },
         {
           "key": "F",
@@ -2191,7 +2180,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "G",
           "text": "In fact, it's too tiring for one person to do all the housework alone.",
-          "zh": "事实上，一个人独自做完所有家务实在太累了。"
+          "zh": "事实上，一个人独自做所有的家务太累了。"
         }
       ],
       "questions": [
@@ -2295,18 +2284,7 @@ window.JINAN_PAPERS.push({
           "heading": true,
           "en": "Making Toy Planes for Sick Children",
           "zh": "为生病儿童制作玩具飞机",
-          "words": [
-            {
-              "w": "hand out",
-              "pos": "phr.",
-              "zh": "分发"
-            },
-            {
-              "w": "cheer up",
-              "pos": "phr.",
-              "zh": "使……振作/开心"
-            }
-          ]
+          "words": []
         },
         {
           "para": 1,
@@ -2359,7 +2337,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "David: No. I often hand them out when I visit sick children. [[48|I do it to cheer them up.]]",
-          "zh": "大卫：不卖。我经常在看望生病的小朋友时把它们分发给孩子们。我这么做是为了让他们开心起来。",
+          "zh": "大卫：不卖。我经常在看望生病的孩子时把它们分发出去。我这样做是为了让他们开心起来。",
           "words": [
             {
               "w": "hand out",
@@ -2435,7 +2413,7 @@ window.JINAN_PAPERS.push({
             "A": "我想看电视。",
             "B": "我正在做一架飞机。",
             "C": "我们正在吃午饭。",
-            "D": "外面天气晴朗。"
+            "D": "当时外面天气晴朗。"
           }
         },
         {
@@ -2620,7 +2598,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "The Candle from a Home Without Sadness",
-          "zh": "来自无忧之家的蜡烛",
+          "zh": "来自“没有悲伤的家”的蜡烛",
           "words": [
             {
               "w": "sadness",
@@ -2643,7 +2621,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "She lived with her only son.",
-          "zh": "她与自己唯一的儿子相依为命。",
+          "zh": "她和她唯一的儿子住在一起。",
           "words": []
         },
         {
@@ -2661,7 +2639,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The woman was so sad that she couldn't work in the daytime and wasn't able to [[52|sleep]] at night.",
-          "zh": "妇人悲痛欲绝，白天无法劳作，夜晚也难以入睡。",
+          "zh": "这位妇人太伤心了，以至于白天不能干活，晚上也睡不着觉。",
           "words": [
             {
               "w": "be able to",
@@ -2673,7 +2651,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The sad woman went to an old man and asked, \"Is there any way I can [[53|throw]] away my sadness?\"",
-          "zh": "悲伤的妇人找到一位老人问道：“有什么办法能让我抛掉心中的悲伤吗？”",
+          "zh": "悲伤的妇人找到一位老人问道：“有什么办法能让我抛掉我的悲伤吗？”",
           "words": [
             {
               "w": "throw away",
@@ -2685,7 +2663,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The old man said to her, \"Go and bring [[54|me]] a candle from a home that never knows sadness.",
-          "zh": "老人对她说：“去吧，从一个从未经历过悲伤的家庭里给我拿一根蜡烛来。",
+          "zh": "老人对她说：“去吧，从一个从来不知道悲伤的家庭里给我带一根蜡烛来。",
           "words": [
             {
               "w": "bring sb. sth.",
@@ -2731,13 +2709,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "First, she found a beautiful [[57|house]].",
-          "zh": "起初，她找到了一座漂亮的房子。",
+          "zh": "首先，她找到了一座漂亮的房子。",
           "words": []
         },
         {
           "para": 3,
           "en": "She went up to the door and asked, \"Excuse me. I am looking for a home that never knows sadness.",
-          "zh": "她走到门前问道：“打扰一下，我在寻找一个从未尝过悲伤的家庭。",
+          "zh": "她走到门前问道：“打扰一下，我在寻找一个从来不知道悲伤的家庭。",
           "words": []
         },
         {
@@ -2803,12 +2781,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "So she stayed to cheer them up [[63|before]] she went to another home to look for the candle.",
-          "zh": "于是她在去另一户人家寻找蜡烛之前，先留下来安慰鼓励他们。",
+          "zh": "于是她在去另一户人家寻找蜡烛之前，先留下来让他们高兴起来。",
           "words": [
             {
               "w": "cheer up",
               "pos": "phr.",
-              "zh": "使振作；安慰"
+              "zh": "使振作；使高兴"
             }
           ]
         },
@@ -2832,7 +2810,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "She became so busy helping other people that she [[65|forgot]] about looking for the candle that would end her own sadness.",
-          "zh": "她忙着帮助别人，以至于完全忘记了去寻找那根能结束自己悲伤的蜡烛。",
+          "zh": "她忙着帮助别人，以至于忘记了去寻找那根能结束自己悲伤的蜡烛。",
           "words": [
             {
               "w": "forget about",
@@ -2844,7 +2822,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "She didn't realize that helping others had driven the sadness out of her life.",
-          "zh": "她甚至没有意识到，帮助他人早已把悲伤从她的生活中驱散了。",
+          "zh": "她没有意识到，帮助别人已经把悲伤从她的生活中驱赶出去了。",
           "words": [
             {
               "w": "realize",
@@ -3465,18 +3443,7 @@ window.JINAN_PAPERS.push({
           "heading": true,
           "en": "Ann's Rainy Sunday",
           "zh": "安妮的雨天周日",
-          "words": [
-            {
-              "w": "storm",
-              "pos": "n.",
-              "zh": "暴风雨"
-            },
-            {
-              "w": "silently",
-              "pos": "adv.",
-              "zh": "静静地；沉默地"
-            }
-          ]
+          "words": []
         },
         {
           "para": 1,
@@ -3511,7 +3478,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Ann felt tired inside the house.",
-          "zh": "安妮待在屋里觉得很疲惫无聊。",
+          "zh": "安妮待在屋里觉得很疲惫。",
           "words": []
         },
         {
@@ -3529,7 +3496,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Though it was raining heavily, she wanted to go out.",
-          "zh": "尽管外面下着大雨，她还是想出去玩。",
+          "zh": "尽管外面下着大雨，她还是想出去。",
           "words": [
             {
               "w": "heavily",
@@ -3571,7 +3538,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "However, she got bored and stopped [[70|reading]] after she read several passages.",
-          "zh": "然而，读了几段后她就觉得无聊，停下来不看了。",
+          "zh": "然而，读了几段后她觉得无聊，就停下来不再读了。",
           "words": [
             {
               "w": "stop doing sth.",
@@ -3665,7 +3632,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "When her father got home and gave Ann a present, Ann felt so [[75|excited]] that she jumped up and down.",
-          "zh": "当爸爸回到家送给安妮一件礼物时，安妮感到无比兴奋，高兴得跳了起来。",
+          "zh": "当爸爸回到家送给安妮一件礼物时，安妮感到如此兴奋，以至于又蹦又跳。",
           "words": [
             {
               "w": "excited",
@@ -3718,7 +3685,7 @@ window.JINAN_PAPERS.push({
               "storm n. 暴风雨"
             ]
           },
-          "stemZh": "昨天是星期天，下了一场（there ______）暴风雨。"
+          "stemZh": "昨天是星期天，______ (be) 一场暴风雨。"
         },
         {
           "id": "68",
@@ -3756,7 +3723,7 @@ window.JINAN_PAPERS.push({
               "keep oneself busy 让自己忙起来"
             ]
           },
-          "stemZh": "为了找点乐子，安妮试着让______ (she) 在屋里忙起来。"
+          "stemZh": "为了多找点乐子，安妮试着让______ (she) 在屋里忙起来。"
         },
         {
           "id": "70",
@@ -3873,7 +3840,7 @@ window.JINAN_PAPERS.push({
               "so... that... 如此……以至于……"
             ]
           },
-          "stemZh": "当爸爸回到家送给安妮一件礼物时，安妮感到如此______ (excite)，高兴得跳了起来。"
+          "stemZh": "当爸爸回到家送给安妮一件礼物时，安妮感到如此______ (excite)，以至于又蹦又跳。"
         }
       ],
       "passage": [
@@ -4327,7 +4294,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Teenagers are the future of our country, but some face problems in daily life today.",
-          "zh": "青少年是祖国的未来，但如今一些青少年在日常生活中面临着不少问题。",
+          "zh": "青少年是祖国的未来，但如今一些青少年在日常生活中面临着一些问题。",
           "words": [
             {
               "w": "teenager",
@@ -4400,7 +4367,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It's wise to communicate openly with parents and always listen to and respect friends.",
-          "zh": "与父母坦诚交流，并且时刻倾听和尊重朋友，才是明智之举。",
+          "zh": "与父母坦诚交流，并且总是倾听和尊重朋友，是明智的。",
           "words": [
             {
               "w": "communicate with",
@@ -4417,7 +4384,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Finally, some don't know what volunteer work to join.",
-          "zh": "最后，一些人不知道该参加什么志愿服务。",
+          "zh": "最后，一些人不知道该参加什么志愿工作。",
           "words": [
             {
               "w": "volunteer work",
@@ -4429,7 +4396,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They can cheer up sick kids in the hospital or clean up city parks on weekends.",
-          "zh": "他们可以在周末去医院鼓舞生病的孩子，或者清扫城市公园。",
+          "zh": "他们可以在周末让医院里生病的孩子高兴起来，或者清扫城市公园。",
           "words": [
             {
               "w": "cheer up",
@@ -4446,7 +4413,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "If we follow these tips, we will improve ourselves and have a brighter future.",
-          "zh": "如果我们遵循这些建议，我们就能不断提升自我，拥有更加光明的未来。",
+          "zh": "如果我们遵循这些建议，我们就会提升自我，拥有更加光明的未来。",
           "words": [
             {
               "w": "follow",
@@ -4662,19 +4629,19 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "It's wise to communicate openly with parents and always listen to and respect friends.",
-            "zh": "与父母坦诚交流，并且时刻倾听和尊重朋友，才是明智之举。",
+            "zh": "与父母坦诚交流，并且总是倾听和尊重朋友，是明智的。",
             "pattern": "It's wise to do A and do B.",
             "note": "用 It's + adj. + to do sth. 替代千篇一律的 should，丰富提建议句型。"
           },
           {
             "en": "Finally, some don't know what volunteer work to join.",
-            "zh": "最后，一些人不知道该参加什么志愿服务。",
+            "zh": "最后，一些人不知道该参加什么志愿工作。",
             "pattern": "don't know + 疑问词 + 名词 + to do",
             "note": "活用“疑问词 + 不定式”结构，句式精炼地道。"
           },
           {
             "en": "If we follow these tips, we will improve ourselves and have a brighter future.",
-            "zh": "如果我们遵循这些建议，我们就能不断提升自我，拥有更加光明的未来。",
+            "zh": "如果我们遵循这些建议，我们就会提升自我，拥有更加光明的未来。",
             "pattern": "If we..., we will... and...",
             "note": "主将从现条件句，是演讲稿收尾发出号召的经典有力句式。"
           }

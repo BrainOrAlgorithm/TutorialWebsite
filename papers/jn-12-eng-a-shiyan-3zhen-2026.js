@@ -3077,7 +3077,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "[[36|Still, many people keep trying to reason their way out.]]",
-          "zh": "（36）然而，许多人仍然不断试图靠理性分析走出困境。",
+          "zh": "然而，许多人仍然不断试图靠理性分析走出困境。",
           "words": []
         },
         {
@@ -3105,7 +3105,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[37|One simple method is to talk to yourself in the third person.]]",
-          "zh": "（37）一个简单的方法是用第三人称和自己对话。",
+          "zh": "一个简单的方法是用第三人称和自己对话。",
           "words": []
         },
         {
@@ -3171,7 +3171,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[38|This helps you see the situation as a temporary chapter.]]",
-          "zh": "（38）这有助于你将当前处境视为一段暂时的插曲。",
+          "zh": "这有助于你将当前处境视为一段暂时的插曲。",
           "words": []
         },
         {
@@ -3234,7 +3234,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[39|Instead, it may be your body preparing you to meet a challenge.]]",
-          "zh": "（39）相反，这可能是你的身体在帮你做好迎接挑战的准备。",
+          "zh": "相反，这可能是你的身体在帮你做好迎接挑战的准备。",
           "words": []
         },
         {
@@ -3274,7 +3274,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "[[40|It is about changing your relationship with them.]]",
-          "zh": "（40）它关乎改变你与情绪之间的关系。",
+          "zh": "它关乎改变你与情绪之间的关系。",
           "words": []
         },
         {
@@ -3488,7 +3488,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In August 2024, Picot [[41|sustained]] a spinal injury and nerve damage after being struck by a truck while riding an electric scooter.",
-          "zh": "2024 年 8 月，皮科特骑电动滑板车时被卡车撞到，（41）遭受了脊柱损伤和神经损伤。",
+          "zh": "2024 年 8 月，皮科特骑电动滑板车时被卡车撞到，遭受了脊柱损伤和神经损伤。",
           "words": [
             {
               "w": "sustain",
@@ -3520,7 +3520,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Despite the challenges, he [[42|resolved]] to complete his education while undergoing [[43|daily]] physical and occupational therapy at Richmond's Sheltering Arms Institute.",
-          "zh": "尽管困难重重，他在里士满“庇护之臂”研究所接受（43）每日的物理治疗与职业治疗的同时，仍（42）决心完成学业。",
+          "zh": "尽管困难重重，他在里士满“庇护之臂”研究所接受每日的物理治疗与职业治疗的同时，仍决心完成学业。",
           "words": [
             {
               "w": "resolve",
@@ -3542,7 +3542,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Inspired by other [[44|patients]] using exoskeleton technology, Picot began training with the device, which [[45|responded to]] his swinging to help him stand and walk.",
-          "zh": "受其他使用外骨骼技术的（44）患者的鼓舞，皮科特开始用这一装置训练，该装置（45）响应他的摆动动作以帮助他站立和行走。",
+          "zh": "受其他使用外骨骼技术的患者的鼓舞，皮科特开始用这一装置训练，该装置响应他的摆动动作以帮助他站立和行走。",
           "words": [
             {
               "w": "swing",
@@ -3561,7 +3561,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Although he initially [[46|struggled]] with medical complications and movement, he trained hard every day to build up the [[47|strength]] needed to use it.",
-          "zh": "尽管起初他因并发症和动作问题而（46）倍感吃力，但他每天刻苦训练，以积累使用该装置所需的（47）力量。",
+          "zh": "尽管起初他因并发症和动作问题而倍感吃力，但他每天刻苦训练，以积累使用该装置所需的力量。",
           "words": [
             {
               "w": "initially",
@@ -3583,7 +3583,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Balancing [[48|recovery]] and full-time studies, Picot attended classes online from the hospital and refused to [[49|abandon]] his academic goals.",
-          "zh": "在（48）康复与全日制学业之间保持平衡，皮科特在医院上网课，拒绝（49）放弃自己的学业目标。",
+          "zh": "在康复与全日制学业之间保持平衡，皮科特在医院上网课，拒绝放弃自己的学业目标。",
           "words": [
             {
               "w": "balance",
@@ -3605,7 +3605,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "His resolution shone through at an emotional graduation ceremony, where he walked across the [[50|stage]] with the exoskeleton.",
-          "zh": "在感人至深的毕业典礼上，他身着外骨骼走过（50）舞台，他的决心熠熠生辉。",
+          "zh": "在感人至深的毕业典礼上，他身着外骨骼走过舞台，他的决心熠熠生辉。",
           "words": [
             {
               "w": "resolution",
@@ -3622,7 +3622,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "His mother, Akilah Parker, expressed immense pride in her son for believing in himself and [[51|braving]] the difficulties.",
-          "zh": "他的母亲阿基拉·帕克表示，她为儿子相信自己并（51）勇敢面对困难而无比自豪。",
+          "zh": "他的母亲阿基拉·帕克表示，她为儿子相信自己并勇敢面对困难而无比自豪。",
           "words": [
             {
               "w": "immense",
@@ -3639,7 +3639,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Having earned his [[52|degree]], Picot now plans to pursue a career in real estate, with a particular interest in helping people with disabilities find accessible [[53|homes]] suited to their needs.",
-          "zh": "取得（52）学位之后，皮科特如今计划投身房地产行业，尤其希望帮助残障人士找到适合其需求的无障碍（53）住房。",
+          "zh": "取得学位之后，皮科特如今计划投身房地产行业，尤其希望帮助残障人士找到适合其需求的无障碍住房。",
           "words": [
             {
               "w": "pursue",
@@ -3673,7 +3673,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Picot hopes his journey will inspire others facing [[54|tough]] circumstances, reminding them that challenges can be overcome through [[55|determination]] and perseverance.",
-          "zh": "皮科特希望自己的经历能激励其他身处（54）艰难境况的人，提醒他们：凭借（55）决心与坚持，挑战是可以被克服的。",
+          "zh": "皮科特希望自己的经历能激励其他身处艰难境况的人，提醒他们：凭借决心与坚持，挑战是可以被克服的。",
           "words": [
             {
               "w": "circumstance",
@@ -4394,7 +4394,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The clips have spread rapidly online, [[56|inspiring]] millions of people to give Chinese folk dance [[57|a]] try.",
-          "zh": "相关视频在网上迅速传播，（56）激发了数百万人去（57）尝试中国民间舞。",
+          "zh": "相关视频在网上迅速传播，激发了数百万人去尝试中国民间舞。",
           "words": [
             {
               "w": "clip",
@@ -4465,7 +4465,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The trend has taken on a life of its own, [[59|with]] people adding their own twists and even AI-generated [[60|variations]] to make it more fun.",
-          "zh": "这股热潮已自成气候，（59）人们还加入自己的花样，甚至用 AI 生成各种（60）变体，让它更有趣。",
+          "zh": "这股热潮已自成气候，人们还加入自己的花样，甚至用 AI 生成各种变体，让它更有趣。",
           "words": [
             {
               "w": "take on a life of its own",
@@ -4506,7 +4506,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Tian Lu, a professor at the Beijing Dance Academy who took part in the [[61|original]] recordings, said it came from huagudeng (花鼓灯), a traditional folk dance in Anhui Province.",
-          "zh": "参与（61）原始录制工作的北京舞蹈学院教授田露表示，它来自安徽省的传统民间舞“花鼓灯”。",
+          "zh": "参与原始录制工作的北京舞蹈学院教授田露表示，它来自安徽省的传统民间舞“花鼓灯”。",
           "words": [
             {
               "w": "recording",
@@ -4518,7 +4518,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The \"Shanshen Step\" involves a sudden movement of the body and a change of direction; in folk performance it forms part of one continuous movement [[62|composed]] of several basic motions.",
-          "zh": "“闪身步”包含身体的突然移动和方向变化；在民间表演中，它是由若干基本动作（62）组成的一套连贯动作的一部分。",
+          "zh": "“闪身步”包含身体的突然移动和方向变化；在民间表演中，它是由若干基本动作组成的一套连贯动作的一部分。",
           "words": [
             {
               "w": "continuous",
@@ -4547,7 +4547,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The step, which has taken off online, [[63|requires]] dancers to shift their center of gravity quickly.",
-          "zh": "这个在网上走红的舞步，（63）要求舞者迅速转移身体重心。",
+          "zh": "这个在网上走红的舞步，要求舞者迅速转移身体重心。",
           "words": [
             {
               "w": "take off",
@@ -4571,7 +4571,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Learners are taught [[64|to initiate]] movement through a controlled tilt (倾斜) of the body.",
-          "zh": "学习者要学会通过身体有控制的倾斜来（64）启动动作。",
+          "zh": "学习者要学会通过身体有控制的倾斜来启动动作。",
           "words": [
             {
               "w": "initiate",
@@ -4588,7 +4588,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Its popularity has spread far beyond dance studios, [[65|and]] schools across the country now teach it in PE classes.",
-          "zh": "它的流行已远远超出舞蹈教室，（65）而且全国各地的学校如今在体育课上教它。",
+          "zh": "它的流行已远远超出舞蹈教室，而且全国各地的学校如今在体育课上教它。",
           "words": [
             {
               "w": "studio",

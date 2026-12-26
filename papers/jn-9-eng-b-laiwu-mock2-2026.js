@@ -988,7 +988,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "关于农场的教育团队，我们能了解到什么？",
           "optionsZh": {
             "A": "它可以为学生提供食物。",
-            "B": "它可以为学生提供3小时活动。",
+            "B": "它可以为学生提供3小时。",
             "C": "它可以给小组成员颁发奖品。",
             "D": "它可以接收所有想来的孩子。"
           }
@@ -1062,7 +1062,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Each field trip connects students with the living environment.",
-          "zh": "每一次研学旅行都将学生与生机勃勃的自然环境连接在一起。",
+          "zh": "每一次研学旅行都将学生与有生命的环境联系起来。",
           "words": [
             {
               "w": "field trip",
@@ -1096,7 +1096,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Come to learn more about our farm with a group, and let nature be the teacher.",
-          "zh": "快和团队一起来更多地了解我们的农场，让大自然成为老师吧。",
+          "zh": "和团队一起来更多地了解我们的农场，让大自然成为老师吧。",
           "words": []
         },
         {
@@ -1119,7 +1119,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "The seasonal change on a farm provides you with chances to learn about nature differently depending on when you visit.",
-          "zh": "农场的季节变化为你提供了依据造访时间不同而以不同方式认识自然的机会。",
+          "zh": "农场的季节变化让你有机会以不同的方式了解自然，这取决于你什么时候来参观。",
           "words": [
             {
               "w": "seasonal",
@@ -1141,7 +1141,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "You will never know exactly what you'll find unless you're here.",
-          "zh": "除非你亲临现场，否则你永远不会确切知道自己将会发现什么。",
+          "zh": "除非你来到这里，否则你永远不会确切知道自己将会发现什么。",
           "words": [
             {
               "w": "unless",
@@ -1171,7 +1171,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Our education team keeps a 12:1 ratio (比例) between students and teachers.",
-          "zh": "我们的教育团队保持12:1的师生比例。",
+          "zh": "我们的教育团队让学生与老师的比例保持在12:1。",
           "words": [
             {
               "w": "ratio",
@@ -1467,8 +1467,8 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "跑得快是人生成功的关键。",
             "B": "我们感到累的时候就应该停止跑步。",
-            "C": "努力跟上别人能让我们变得更好。",
-            "D": "我们应该按照自己合适的节奏做事。"
+            "C": "跟上别人能让我们变得更好。",
+            "D": "我们应该按照自己合适的速度做事。"
           }
         }
       ],
@@ -1482,7 +1482,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "I usually run on the track in my neighbourhood.",
-          "zh": "我通常在小区附近的跑道上跑步。",
+          "zh": "我通常在我家附近的跑道上跑步。",
           "words": [
             {
               "w": "track",
@@ -1499,13 +1499,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Most people walk on the track, so I am faster than them.",
-          "zh": "大多数人在跑道上散步，所以我比他们都快。",
+          "zh": "大多数人在跑道上散步，所以我比他们快。",
           "words": []
         },
         {
           "para": 1,
           "en": "My speed seems amazing to the walkers and I often pass by them twenty or more times around the track.",
-          "zh": "我的速度在散步者看来很惊人，绕着跑道跑时我经常会从他们身旁超过二十多次。",
+          "zh": "我的速度在散步者看来很惊人，绕着跑道跑时，我经常从他们身旁经过二十次或更多次。",
           "words": [
             {
               "w": "pass by",
@@ -1529,7 +1529,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "One day, a short man came.",
-          "zh": "有一天，来了一位个子不高的男士。",
+          "zh": "有一天，来了一位矮个子男士。",
           "words": []
         },
         {
@@ -1616,7 +1616,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "This time I could breathe again without sounding like I had a lung disease (肺病) and the pain in my foot went away.",
-          "zh": "这一次我又能顺畅呼吸了，听起来不再像得了肺病似的，脚上的疼痛也消失了。",
+          "zh": "这一次我又能呼吸了，听起来不再像得了肺病似的，脚上的疼痛也消失了。",
           "words": [
             {
               "w": "go away",
@@ -1628,19 +1628,19 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In a very short time, he was far ahead.",
-          "zh": "很快，他就遥遥领先了。",
+          "zh": "在很短的时间内，他就遥遥领先了。",
           "words": []
         },
         {
           "para": 2,
           "en": "He was too fast for me to follow.",
-          "zh": "他跑得太快，我根本跟不上。",
+          "zh": "他跑得太快，我跟不上。",
           "words": []
         },
         {
           "para": 3,
           "en": "That day, I learned several lessons.",
-          "zh": "那天，我学到了几条人生道理。",
+          "zh": "那天，我学到了几个道理。",
           "words": [
             {
               "w": "lesson",
@@ -1687,7 +1687,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The point is that we each have our own speed.",
-          "zh": "关键在于，我们每个人都有自己的节奏。",
+          "zh": "关键在于，我们每个人都有自己的速度。",
           "words": [
             {
               "w": "the point is",
@@ -1699,7 +1699,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "When we are trying to keep up, we often end up hurting ourselves and being out of breath.",
-          "zh": "当我们一味试图追赶别人时，往往最终会伤到自己，还累得上气不接下气。",
+          "zh": "当我们努力要跟上别人时，往往最终会伤到自己，还累得上气不接下气。",
           "words": [
             {
               "w": "end up doing",
@@ -1722,7 +1722,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Don't run fast when you should be running slowly. Don't run at all when you should be walking. Don't walk when you should be running.",
-          "zh": "该慢跑时别疾跑；该步行时别奔跑；该奔跑时也别止步慢行。",
+          "zh": "该慢跑时别快跑；该走路时根本别跑；该跑步时别走路。",
           "words": []
         }
       ]
@@ -1764,7 +1764,8 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "C",
           "keyPoint": "细节排序题（顺着第一段流向动词定位）",
-          "analysis": "第一段按流经顺序依次说明：先发源于杰马央宗冰川（④），流经西藏多地（②），再向南转向林芝大峡谷一带（③），最后注入印度洋（①）。顺序为 ④→②→③→①，故选 C。"
+          "analysis": "第一段按流经顺序依次说明：先发源于杰马央宗冰川（④），流经西藏多地（②），再向南转向林芝大峡谷一带（③），最后注入印度洋（①）。顺序为 ④→②→③→①，故选 C。",
+          "stemZh": "雅鲁藏布江流程的正确顺序是哪一项？\n① 到达印度洋。② 流过西藏的一些地区。\n③ 在靠近林芝的地方向南流。④ 发源于杰马央宗冰川。"
         },
         {
           "id": "32",
@@ -1791,7 +1792,14 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "B",
           "keyPoint": "细节理解题（第二段发电原理定位）",
-          "analysis": "第二段指出地下长隧洞将水从高处引至低处，利用近 2000 米的天然落差驱动机组发电（using the river's natural drop ... to drive machines），与 B 项完全一致。故选 B。"
+          "analysis": "第二段指出地下长隧洞将水从高处引至低处，利用近 2000 米的天然落差驱动机组发电（using the river's natural drop ... to drive machines），与 B 项完全一致。故选 B。",
+          "stemZh": "这项工程怎样发电？",
+          "optionsZh": {
+            "A": "通过在地面上建造隧道。",
+            "B": "通过利用这条河的天然落差来让机器运转。",
+            "C": "通过把机器连接到缓慢的水流。",
+            "D": "通过挖隧道来运送动物。"
+          }
         },
         {
           "id": "33",
@@ -1818,7 +1826,14 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "D",
           "keyPoint": "推理判断题（第三段发电与护鱼护水兼顾）",
-          "analysis": "第三段先点明“use nature's power without hurting the environment”，随后以 Smart Design（高效发电）和 Helping Nature（建鱼道、留足下游生态水量）体现兼顾电力需求与自然保护。故选 D。"
+          "analysis": "第三段先点明“use nature's power without hurting the environment”，随后以 Smart Design（高效发电）和 Helping Nature（建鱼道、留足下游生态水量）体现兼顾电力需求与自然保护。故选 D。",
+          "stemZh": "关于这项工程的设计，我们能知道什么？",
+          "optionsZh": {
+            "A": "它会损害峡谷的深度。",
+            "B": "它只注重低成本地发电。",
+            "C": "它完全改变了这条河的自然水流。",
+            "D": "它在电力需求和自然保护之间取得平衡。"
+          }
         },
         {
           "id": "34",
@@ -1845,7 +1860,14 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "B",
           "keyPoint": "篇章结构题（分小标题并列展开）",
-          "analysis": "末段清晰列出 Smart Design / Helping Nature / Better Lives 三个小标题分点阐述，属于带小标题的分部分列举结构。故选 B。"
+          "analysis": "末段清晰列出 Smart Design / Helping Nature / Better Lives 三个小标题分点阐述，属于带小标题的分部分列举结构。故选 B。",
+          "stemZh": "最后一段主要是用什么方式组织的？",
+          "optionsZh": {
+            "A": "通过提出问题。",
+            "B": "通过列出几个带有清楚小标题的部分。",
+            "C": "通过讲故事。",
+            "D": "通过展示不同的观点。"
+          }
         },
         {
           "id": "35",
@@ -1872,7 +1894,14 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "D",
           "keyPoint": "标题归纳题（贯穿全文的核心对象与环保属性）",
-          "analysis": "全文围绕雅鲁藏布江大型绿色水电工程展开，先介绍河流概况，再详述工程落差发电原理、生态友好设计与民生带动，D 项最全面准确。故选 D。"
+          "analysis": "全文围绕雅鲁藏布江大型绿色水电工程展开，先介绍河流概况，再详述工程落差发电原理、生态友好设计与民生带动，D 项最全面准确。故选 D。",
+          "stemZh": "什么可以作为这篇文章的合适标题？",
+          "optionsZh": {
+            "A": "雅鲁藏布江的起点",
+            "B": "西藏的世界最深峡谷",
+            "C": "如何保护西藏的环境",
+            "D": "雅鲁藏布江上的一项绿色水利工程"
+          }
         }
       ],
       "translation": [
@@ -1891,7 +1920,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Starting from the Jima Yangzong Glacier on the Himalayas' northern side, it runs through several places in Xizang. Then it heads south, finally flowing into the Indian Ocean.",
-          "zh": "它发源于喜马拉雅山脉北麓的杰马央宗冰川，流经西藏多地后向南折转，最终注入印度洋。",
+          "zh": "它发源于喜马拉雅山脉北侧的杰马央宗冰川，流经西藏的几个地方。然后它向南流，最后流入印度洋。",
           "words": []
         },
         {
@@ -1921,7 +1950,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "On July 19, 2025, China started building a new hydroelectric project (水利工程) which will use the river's fast-flowing water to make electricity.",
-          "zh": "2025 年 7 月 19 日，中国启动了一项利用湍急江水发电的新水利工程。",
+          "zh": "2025 年 7 月 19 日，中国开始建造一项新的水利工程，它将利用这条河湍急的水流来发电。",
           "words": [
             {
               "w": "hydroelectric",
@@ -1933,7 +1962,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Workers will build five small dams connected by long tunnels (隧道) underground. These tunnels will carry water from high places to lower places, using the river's natural drop of almost 2,000 meters to drive machines.",
-          "zh": "建设者将修建五座小型水坝并以地下长隧洞相连，把高处江水引至低处，借助近 2000 米的天然落差推动机组运转。",
+          "zh": "工人们将修建五座小型水坝，由地下的长隧道连接起来。这些隧道将把水从高处引到低处，利用这条河近 2000 米的天然落差来驱动机器。",
           "words": [
             {
               "w": "tunnel",
@@ -1957,7 +1986,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "And there are some key facts showing how people can use nature's power without hurting the environment.",
-          "zh": "下面这些关键事实说明，人们可以怎样利用大自然的力量而不破坏环境。",
+          "zh": "而且，有一些关键事实说明，人们可以怎样利用大自然的力量而不破坏环境。",
           "words": []
         },
         {
@@ -1969,7 +1998,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Helping Nature: Special paths for fish will be built, and enough water will flow downstream to protect animals and plants.",
-          "zh": "保护自然：将会为鱼类修建专门的通道，并且有足够的水流向下游，以保护动物和植物。",
+          "zh": "帮助自然：将会为鱼类修建专门的通道，并且有足够的水流向下游，以保护动物和植物。",
           "words": [
             {
               "w": "downstream",
@@ -2024,7 +2053,14 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "C",
           "keyPoint": "细节理解题（collect and analyze data + provide helpful services）",
-          "analysis": "第一段明确指出 “AI systems can collect and analyze large amounts of data quickly, and then make smart decisions or provide helpful services”，与 C 项“处理数据并提供有用帮助”同义转换。故选 C。"
+          "analysis": "第一段明确指出 “AI systems can collect and analyze large amounts of data quickly, and then make smart decisions or provide helpful services”，与 C 项“处理数据并提供有用帮助”同义转换。故选 C。",
+          "stemZh": "从第一段中，关于人工智能系统我们能了解到什么？",
+          "optionsZh": {
+            "A": "它们几乎不能收集信息。",
+            "B": "它们只在语言学习中起作用。",
+            "C": "它们能处理数据并提供有用的帮助。",
+            "D": "它们依靠人类来做决定。"
+          }
         },
         {
           "id": "37",
@@ -2051,7 +2087,14 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "D",
           "keyPoint": "段落大意题（段首主题句定位）",
-          "analysis": "第二段首句即主题句 “AI+ is especially influential in education and daily life.”，全段围绕学校学习与日常生活两大场景举例。故选 D。"
+          "analysis": "第二段首句即主题句 “AI+ is especially influential in education and daily life.”，全段围绕学校学习与日常生活两大场景举例。故选 D。",
+          "stemZh": "第二段的主旨是什么？",
+          "optionsZh": {
+            "A": "“AI+”的官方定义。",
+            "B": "“AI+”发展的未来计划。",
+            "C": "“AI+”在国家重点领域的应用。",
+            "D": "“AI+”对教育和日常生活的影响。"
+          }
         },
         {
           "id": "38",
@@ -2078,7 +2121,14 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "B",
           "keyPoint": "细节理解题（第三段国家重点领域应用辨析）",
-          "analysis": "第三段介绍国家重点领域应用：智能制造、智慧医疗（improve doctors' diagnostic efficiency）及全天候环境监测（all the time，故 D 错）；A、C 属于第二段教育与日常领域。故选 B。"
+          "analysis": "第三段介绍国家重点领域应用：智能制造、智慧医疗（improve doctors' diagnostic efficiency）及全天候环境监测（all the time，故 D 错）；A、C 属于第二段教育与日常领域。故选 B。",
+          "stemZh": "以下哪一项确实是“AI+”在国家重点领域的用途？",
+          "optionsZh": {
+            "A": "快速检查学生的作业和试卷。",
+            "B": "帮助提高医生的诊断效率。",
+            "C": "提醒学生图书馆图书的归还日期。",
+            "D": "只在工作时间监测污染。"
+          }
         },
         {
           "id": "39",
@@ -2105,7 +2155,14 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "B",
           "keyPoint": "写作意图题（数据支撑未来广泛应用趋势）",
-          "analysis": "第三段尾句提到 “the goal is to let AI+ cover over 70% of key areas by 2027, which will push our society towards smarter development”，用超过 70% 的覆盖率目标证明 AI+ 未来将被广泛应用。故选 B。"
+          "analysis": "第三段尾句提到 “the goal is to let AI+ cover over 70% of key areas by 2027, which will push our society towards smarter development”，用超过 70% 的覆盖率目标证明 AI+ 未来将被广泛应用。故选 B。",
+          "stemZh": "第三段中提到 70% 这个目标，目的是什么？",
+          "optionsZh": {
+            "A": "为了表明“AI+”没有发展空间。",
+            "B": "为了证明“AI+”将来会被广泛使用。",
+            "C": "为了解释“AI+”在医疗保健中如何起作用。",
+            "D": "为了把“AI+”和传统技术作比较。"
+          }
         },
         {
           "id": "40",
@@ -2132,7 +2189,14 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "A",
           "keyPoint": "观点态度题（末段积极呼吁句）",
-          "analysis": "末段强调 AI+ 是辅助学习工作的智能助手，并呼吁 “Let's welcome this intelligent age to get ready for a better future with AI+!”，可见作者持积极支持的态度（Supportive）。故选 A。"
+          "analysis": "末段强调 AI+ 是辅助学习工作的智能助手，并呼吁 “Let's welcome this intelligent age to get ready for a better future with AI+!”，可见作者持积极支持的态度（Supportive）。故选 A。",
+          "stemZh": "作者对使用“AI+”的态度是什么？",
+          "optionsZh": {
+            "A": "支持的。",
+            "B": "担忧的。",
+            "C": "怀疑的。",
+            "D": "不关心的。"
+          }
         }
       ],
       "translation": [
@@ -2156,7 +2220,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "According to official explanations, AI+ means putting artificial intelligence technology into different traditional areas of life and work.",
-          "zh": "根据官方解释，“AI+”指的是将人工智能技术融入生活与工作的各个传统领域。",
+          "zh": "根据官方解释，“AI+”指的是将人工智能技术融入生活与工作的不同传统领域。",
           "words": [
             {
               "w": "artificial intelligence",
@@ -2226,7 +2290,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "A",
           "text": "This simple change can make our brain more active and help it grow well.",
-          "zh": "这个简单的改变能让大脑更活跃并帮助它良好成长。"
+          "zh": "这个简单的改变能让我们的大脑更活跃，并帮助它很好地成长。"
         },
         {
           "key": "B",
@@ -2236,7 +2300,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "C",
           "text": "However, trying new and different activities can make our brains work actively.",
-          "zh": "然而，尝试新的、不同的活动能让大脑积极运转。"
+          "zh": "然而，尝试新的、不同的活动能让我们的大脑积极运转。"
         },
         {
           "key": "D",
@@ -2489,7 +2553,13 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "C",
           "keyPoint": "情景交际：询问对校园生活的看法",
-          "analysis": "下文答句为“Wonderful. It has brought me a lot of good memories.”，表明上句在询问对方对初中校园生活的感受，故选 C。"
+          "analysis": "下文答句为“Wonderful. It has brought me a lot of good memories.”，表明上句在询问对方对初中校园生活的感受，故选 C。",
+          "optionsZh": {
+            "A": "我能为你做什么？",
+            "B": "你在这里待了多久了？",
+            "C": "你觉得你的校园生活怎么样？",
+            "D": "你打算搬到哪里去？"
+          }
         },
         {
           "id": "47",
@@ -2516,7 +2586,13 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "A",
           "keyPoint": "情景交际：语境情感顺承",
-          "analysis": "上句提到七年级学英语有困难，下句 Eric 回应“It was exactly a problem.”，故此处补充当时焦虑不开心的状态，选 A。"
+          "analysis": "上句提到七年级学英语有困难，下句 Eric 回应“It was exactly a problem.”，故此处补充当时焦虑不开心的状态，选 A。",
+          "optionsZh": {
+            "A": "我非常担心，以至于每天都感到不开心。",
+            "B": "听到这件事，我真的很难过。",
+            "C": "我的英语总是能取得好成绩。",
+            "D": "我的英语已经提高了很多。"
+          }
         },
         {
           "id": "48",
@@ -2543,7 +2619,13 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "B",
           "keyPoint": "情景交际：代词 his 指代呼应",
-          "analysis": "空后紧跟“Thanks to his help”，说明第48空必须提及一位男性帮助者，即 B 项“Mr. King gave me much help.”，故选 B。"
+          "analysis": "空后紧跟“Thanks to his help”，说明第48空必须提及一位男性帮助者，即 B 项“Mr. King gave me much help.”，故选 B。",
+          "optionsZh": {
+            "A": "我觉得学英语很容易。",
+            "B": "金老师给了我很多帮助。",
+            "C": "我可以自己学会它。",
+            "D": "我每天都非常努力地学习。"
+          }
         },
         {
           "id": "49",
@@ -2570,7 +2652,13 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "A",
           "keyPoint": "情景交际：询问喜欢某人的原因",
-          "analysis": "下句回答“He can always make his classes easy and interesting, so we all like his classes very much.”，解释喜欢陈老师的原因，故问句选 A。"
+          "analysis": "下句回答“He can always make his classes easy and interesting, so we all like his classes very much.”，解释喜欢陈老师的原因，故问句选 A。",
+          "optionsZh": {
+            "A": "你为什么喜欢他？",
+            "B": "你觉得他怎么样？",
+            "C": "你是怎么知道的？",
+            "D": "你最喜欢的科目是什么？"
+          }
         },
         {
           "id": "50",
@@ -2597,7 +2685,13 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "D",
           "keyPoint": "情景交际：肯定认同对方猜测",
-          "analysis": "上句猜“我猜这就是你数学这么好的原因吧”，下句接着夸“He is a perfect teacher in my heart.”，用 Of course（当然）肯定对方说法最贴切，故选 D。"
+          "analysis": "上句猜“我猜这就是你数学这么好的原因吧”，下句接着夸“He is a perfect teacher in my heart.”，用 Of course（当然）肯定对方说法最贴切，故选 D。",
+          "optionsZh": {
+            "A": "没关系。",
+            "B": "没问题。",
+            "C": "我不确定。",
+            "D": "当然。"
+          }
         }
       ]
     },
@@ -3409,7 +3503,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Once I reach the top, I will remove them.\" Saying this, the boy ran ahead [[55|rapidly]].",
-          "zh": "等我到了山顶再把它们取出来。”说完，男孩飞快地向前跑去。",
+          "zh": "一旦我到了山顶，我就把它们取出来。”说完，男孩飞快地向前跑去。",
           "words": [
             {
               "w": "rapidly",
@@ -3421,13 +3515,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "The father removed pebbles from his shoes and moved ahead.",
-          "zh": "父亲清除了鞋里的石子，然后继续向前跑。",
+          "zh": "父亲清除了鞋里的石子，然后继续向前。",
           "words": []
         },
         {
           "para": 8,
           "en": "The boy had gone far ahead but because of the pebbles [[56|in]] his shoes he started feeling pain in his feet. And he started to lose speed.",
-          "zh": "男孩已经跑出很远，但由于鞋里的石子，他的双脚开始疼痛，速度也慢了下来。",
+          "zh": "男孩已经跑出很远，但由于鞋里的石子，他的双脚开始感到疼痛。他的速度也开始慢下来。",
           "words": [
             {
               "w": "lose speed",
@@ -3529,7 +3623,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 17,
           "en": "We shouldn't put off solving problems in our life by saying that we don't have time right now.",
-          "zh": "我们不应该以现在没时间为借口，推迟解决生活中的问题。",
+          "zh": "我们不应该说自己现在没有时间，就推迟解决生活中的问题。",
           "words": [
             {
               "w": "put off",
@@ -3553,7 +3647,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 17,
           "en": "It may just take you one [[64|minute]] to remove the pebbles. But now you will have to bear pain for one week,\" the father said.",
-          "zh": "把石子倒出来可能只需要一分钟，但现在你却不得不忍受一周的疼痛。”父亲说道。",
+          "zh": "把石子弄出来可能只需要你一分钟，但现在你却不得不忍受一周的疼痛。”父亲说道。",
           "words": [
             {
               "w": "bear",
@@ -3638,7 +3732,7 @@ window.JINAN_PAPERS.push({
               "brand n. 品牌"
             ]
           },
-          "stemZh": "这位36岁的匠人如今是赤水竹编大师，也是她自己品牌“极竹”的创始人。"
+          "stemZh": "这位36岁的女士如今是赤水竹编大师，也是她的品牌“极竹”______创始人。"
         },
         {
           "id": "67",
@@ -3660,7 +3754,7 @@ window.JINAN_PAPERS.push({
               "give up 放弃"
             ]
           },
-          "stemZh": "她深受传统竹编的影响，因此在大约18岁时辞去了幼儿园教师的工作，决定学习竹编。"
+          "stemZh": "由于传统竹编，她深深地______ (influence)，因此在大约18岁时辞去幼儿园教师的工作，决定学习这门手艺。"
         },
         {
           "id": "68",
@@ -3682,7 +3776,7 @@ window.JINAN_PAPERS.push({
               "bamboo strips 竹条；竹篾"
             ]
           },
-          "stemZh": "竹编使用竹条来制作实用又美观的日常用品。"
+          "stemZh": "竹编利用竹条制作______ (use) 又美观的日用品。"
         },
         {
           "id": "69",
@@ -3703,7 +3797,7 @@ window.JINAN_PAPERS.push({
               "at first 起初；最初"
             ]
           },
-          "stemZh": "起初，这是一份非常困难的工作。"
+          "stemZh": "起初，这是______非常困难的工作。"
         },
         {
           "id": "70",
@@ -3725,7 +3819,7 @@ window.JINAN_PAPERS.push({
               "until conj. 直到……为止"
             ]
           },
-          "stemZh": "但她坚持练习和提高，直到这些技艺就像她的本能一样自然。"
+          "stemZh": "但她坚持练习和提高，______这些技艺就像她的天性一样。"
         },
         {
           "id": "71",
@@ -3747,7 +3841,7 @@ window.JINAN_PAPERS.push({
               "modern ideas 现代理念"
             ]
           },
-          "stemZh": "后来，她创出了立体编织技艺，并赴艺术院校学习，以用现代理念改进她的作品。"
+          "stemZh": "后来，她创造了立体编织技艺，并到艺术学校学习，用现代理念______ (improve) 她的作品。"
         },
         {
           "id": "72",
@@ -3769,7 +3863,7 @@ window.JINAN_PAPERS.push({
               "become popular 受欢迎；流行起来"
             ]
           },
-          "stemZh": "它的产品很快便大受欢迎。"
+          "stemZh": "______ (it) 产品很快就受欢迎了。"
         },
         {
           "id": "73",
@@ -3791,7 +3885,7 @@ window.JINAN_PAPERS.push({
               "medal n. 奖牌；勋章"
             ]
           },
-          "stemZh": "到目前为止，她凭借出色的作品赢得了许多奖牌。"
+          "stemZh": "到目前为止，她凭借优秀作品______ (win) 许多奖牌。"
         },
         {
           "id": "74",
@@ -3813,7 +3907,7 @@ window.JINAN_PAPERS.push({
               "manage v. 经营；管理"
             ]
           },
-          "stemZh": "她工作认真细致，同时也学习经营自己的事业。"
+          "stemZh": "她工作______ (careful)，也学习管理自己的事业。"
         },
         {
           "id": "75",
@@ -3835,14 +3929,14 @@ window.JINAN_PAPERS.push({
               "local people 当地人"
             ]
           },
-          "stemZh": "她希望自己的事业很快能为当地人带来更多机会。"
+          "stemZh": "她希望自己的事业很快给当地人______ (bring) 更多机会。"
         }
       ],
       "translation": [
         {
           "para": 1,
           "en": "Yang Changqin is a master bamboo weaver who turns heritage into a modern business.",
-          "zh": "杨昌芹是一位将非遗传承转化为现代事业的竹编大师。",
+          "zh": "杨昌芹是一位把传统变成现代事业的竹编大师。",
           "words": [
             {
               "w": "weaver",
@@ -3871,7 +3965,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The 36-year-old is now a master Chishui bamboo weaver, founder [[66|of]] her brand Jizhu.",
-          "zh": "这位36岁的匠人如今是赤水竹编大师，也是品牌“极竹”的创始人。",
+          "zh": "这位36岁的女士如今是赤水竹编大师，也是她的品牌“极竹”的创始人。",
           "words": [
             {
               "w": "founder",
@@ -3883,7 +3977,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Born in Guizhou, Yang loved handicrafts as a child.",
-          "zh": "杨昌芹出生于贵州，从小就喜爱手工艺品。",
+          "zh": "杨昌芹出生于贵州，小时候就喜爱手工艺品。",
           "words": [
             {
               "w": "handicraft",
@@ -3930,13 +4024,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "She tried hard to control the knife and often cut her hands.",
-          "zh": "她努力控制刻刀，经常割伤双手。",
+          "zh": "她努力控制刀子，经常割伤自己的手。",
           "words": []
         },
         {
           "para": 2,
           "en": "But she kept practicing and improving [[70|until]] the skills were just like her nature.",
-          "zh": "但她坚持练习与精进，直到这些技艺宛如她的本能。",
+          "zh": "但她坚持练习和提高，直到这些技艺就像她的天性一样。",
           "words": [
             {
               "w": "nature",
@@ -3948,13 +4042,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Later, she created 3D skills and studied at art schools [[71|to improve]] her works with modern ideas.",
-          "zh": "后来，她创造了立体编织技艺，并到艺术院校学习，以现代理念改进作品。",
+          "zh": "后来，她创造了立体编织技艺，并到艺术学校学习，用现代理念来改进她的作品。",
           "words": []
         },
         {
           "para": 2,
           "en": "In 2012, she set up her brand Jizhu. [[72|Its]] products soon became popular.",
-          "zh": "2012年，她创立了品牌“极竹”，其产品很快大受欢迎。",
+          "zh": "2012年，她创立了品牌“极竹”，它的产品很快就受欢迎了。",
           "words": [
             {
               "w": "set up",
@@ -3989,7 +4083,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "She works [[74|carefully]] and also learns to manage her business.",
-          "zh": "她工作认真细致，也学习经营管理。",
+          "zh": "她工作认真细致，也学习管理自己的事业。",
           "words": [
             {
               "w": "manage",
@@ -4001,7 +4095,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "She hopes her business [[75|will bring]] more chances to local people soon.",
-          "zh": "她希望自己的事业很快能为当地人带来更多机遇。",
+          "zh": "她希望自己的事业很快能给当地人带来更多机会。",
           "words": []
         },
         {
@@ -4013,7 +4107,14 @@ window.JINAN_PAPERS.push({
               "w": "pass on",
               "pos": "phr.",
               "zh": "传承；传递"
-            },
+            }
+          ]
+        },
+        {
+          "para": 4,
+          "en": "\"Turn your passion into a job,\" she said.",
+          "zh": "“把你的热爱变成一份工作。”她说。",
+          "words": [
             {
               "w": "passion",
               "pos": "n.",
@@ -4023,14 +4124,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "\"Turn your passion into a job,\" she said.",
-          "zh": "“把你的热爱变成一份事业。”她说。",
-          "words": []
-        },
-        {
-          "para": 4,
           "en": "Her love for the craft carried her through all challenges.",
-          "zh": "她对手艺的热爱支撑她渡过了重重挑战。",
+          "zh": "她对手艺的热爱支撑她渡过了所有的挑战。",
           "words": [
             {
               "w": "challenge",
@@ -4084,7 +4179,7 @@ window.JINAN_PAPERS.push({
               "ever adv. 曾经"
             ]
           },
-          "stemZh": "A：______？\nB：是的，我包过。我喜欢和家人一起做这件事。",
+          "stemZh": "A：______？\nB：是的，我做过。我喜欢和家人一起做这件事。",
           "sit": {
             "en": "Have you ever made dumplings?",
             "zh": "你曾经包过饺子吗？",
@@ -4438,7 +4533,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "After the unforgettable junior high school life ends, a relaxing and wonderful summer vacation is coming.",
-          "zh": "在难忘的初中生活结束后，一个轻松愉快的暑假即将到来。",
+          "zh": "在难忘的初中生活结束后，一个轻松又美好的暑假即将到来。",
           "words": [
             {
               "w": "unforgettable",
@@ -4490,7 +4585,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Second, I will take up sports such as running and playing basketball.",
-          "zh": "其次，我将参加跑步和打篮球等体育运动。",
+          "zh": "其次，我将开始进行跑步和打篮球等体育运动。",
           "words": [
             {
               "w": "take up",
@@ -4502,7 +4597,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Doing regular exercise will keep me healthy and full of energy.",
-          "zh": "坚持规律锻炼能让我保持健康、精力充沛。",
+          "zh": "做有规律的锻炼能让我保持健康、精力充沛。",
           "words": [
             {
               "w": "regular",
@@ -4788,7 +4883,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "Doing regular exercise will keep me healthy and full of energy.",
-            "zh": "坚持规律锻炼能让我保持健康、精力充沛。",
+            "zh": "做有规律的锻炼能让我保持健康、精力充沛。",
             "pattern": "Doing regular exercise will keep sb. + adj. and full of energy.",
             "note": "运动与健康类话题高频亮眼句，注意动名词作主语。"
           },

@@ -301,7 +301,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "These days, the restaurant is getting famous because of a photo.",
-          "zh": "最近，这家餐馆因为一张照片而出名。",
+          "zh": "最近，这家餐馆因为一张照片正变得出名。",
           "words": [
             {
               "w": "because of",
@@ -313,7 +313,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "In the photo, Li Dan is helping an old man.",
-          "zh": "在照片中，李丹正在搀扶一位老人。",
+          "zh": "在照片中，李丹正在帮助一位老人。",
           "words": []
         },
         {
@@ -337,7 +337,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Each time he finishes his food, Li Dan helps him get in the car because there is something wrong with his back.",
-          "zh": "每次他吃完饭，李丹都会扶他上车，因为他的背部有毛病。",
+          "zh": "每次他吃完饭，李丹都会帮他上车，因为他的背部有毛病。",
           "words": [
             {
               "w": "get in the car",
@@ -719,7 +719,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "MUSIC FESTIVAL · Enjoy days of music and performances!",
-          "zh": "音乐节：尽享数日音乐与精彩演出！",
+          "zh": "音乐节：享受几天的音乐和演出！",
           "words": [
             {
               "w": "performance",
@@ -1061,7 +1061,7 @@ window.JINAN_PAPERS.push({
               "science fiction 科幻小说"
             ]
           },
-          "stemZh": "这篇文章可能节选自哪里？",
+          "stemZh": "这篇文章很可能节选自哪里？",
           "optionsZh": {
             "A": "一本科学杂志。",
             "B": "一部科幻小说。",
@@ -1172,7 +1172,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "For example, a study found that students with a growth mindset were three times more likely to score in the top 20% on the test, while students with a fixed mindset were four times more likely to score in the bottom 20%.",
-          "zh": "例如，一项研究发现，拥有成长型思维的学生在考试中进入前 20% 的可能性是三倍，而拥有固定型思维的学生落入后 20% 的可能性是四倍。",
+          "zh": "例如，一项研究发现，拥有成长型思维的学生在考试中进入前 20% 的可能性是其他学生的三倍，而拥有固定型思维的学生落入后 20% 的可能性是四倍。",
           "words": [
             {
               "w": "be likely to",
@@ -1223,7 +1223,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Because they think about learning first over failure and they are unafraid to take risks.",
-          "zh": "因为他们把学习放在失败之前，并且不惧怕承担风险。",
+          "zh": "因为他们首先想到的是学习，而不是失败，并且不惧怕承担风险。",
           "words": [
             {
               "w": "unafraid",
@@ -1269,7 +1269,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It also seems quite clear that if people want to be successful, they must work hard and keep trying even when they meet difficulties.",
-          "zh": "同样很清楚的是，人们要想成功，即使遇到困难也必须努力工作并坚持尝试。",
+          "zh": "似乎也很清楚的是，如果人们想要成功，就必须努力，并且即使遇到困难也要坚持尝试。",
           "words": [
             {
               "w": "keep trying",
@@ -1281,7 +1281,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Now you know why the growth mindset is important.",
-          "zh": "现在你知道为什么成长型思维如此重要了。",
+          "zh": "现在你知道为什么成长型思维很重要了。",
           "words": []
         },
         {
@@ -1460,7 +1460,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "为什么第四段中提到了 2020 年的一项研究？",
           "optionsZh": {
-            "A": "为了描述研究困难。",
+            "A": "为了描述困难。",
             "B": "为了比较两项研究的方法。",
             "C": "为了支持 2023 年的研究。",
             "D": "为了提供背景信息。"
@@ -1559,7 +1559,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Many farmers prefer to remove natural habitats (栖息地) to keep wild birds, and any bacteria (细菌) they carry, away from their fields and crops.",
-          "zh": "许多农民倾向于清除自然栖息地，以让野鸟及它们携带的细菌远离农田和庄稼。",
+          "zh": "许多农民倾向于清除自然栖息地，以让野鸟及它们携带的任何细菌远离农田和庄稼。",
           "words": [
             {
               "w": "remove",
@@ -1620,7 +1620,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Without neighboring natural habitats, birds were more likely to carry bacteria and eat fruit.",
-          "zh": "如果周边没有自然栖息地，鸟类更有可能携带细菌并啄食水果。",
+          "zh": "如果周边没有自然栖息地，鸟类更有可能携带细菌并吃水果。",
           "words": [
             {
               "w": "neighboring",
@@ -1760,7 +1760,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "It is important to know how to take advantage of the benefits while reducing the harms.",
-          "zh": "了解如何在减少危害的同时充分利用这些益处非常重要。",
+          "zh": "了解如何在减少危害的同时利用这些益处非常重要。",
           "words": [
             {
               "w": "take advantage of",
@@ -1777,7 +1777,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Growers may say it's impossible to keep birds off the farms.",
-          "zh": "种植者可能会说，把鸟类彻底赶离农场是不可能的。",
+          "zh": "种植者可能会说，让鸟类远离农场是不可能的。",
           "words": [
             {
               "w": "grower",
@@ -1789,7 +1789,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "So how can we make full use of the services birds provide?",
-          "zh": "那么，我们如何才能充分利用鸟类提供的生态服务呢？",
+          "zh": "那么，我们如何才能充分利用鸟类提供的服务呢？",
           "words": [
             {
               "w": "make full use of",
@@ -2058,7 +2058,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It turns out that they stay safe by moving backward and forward in a strange way.",
-          "zh": "原来，它们通过以一种奇特的方式前后晃动来保证安全。",
+          "zh": "原来，它们通过以一种奇特的方式前后移动来保证安全。",
           "words": [
             {
               "w": "it turns out that",
@@ -2087,7 +2087,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "A chameleon's tongue is very long and moves very fast.",
-          "zh": "变色龙的舌头很长，而且移动极快。",
+          "zh": "变色龙的舌头很长，而且移动得非常快。",
           "words": [
             {
               "w": "tongue",
@@ -2420,7 +2420,7 @@ window.JINAN_PAPERS.push({
             "A": "我能为你做些什么？",
             "B": "怎么了？",
             "C": "你为什么喜欢它？",
-            "D": "餐桌礼仪怎么样（有什么讲究）？"
+            "D": "那餐桌礼仪呢？"
           }
         },
         {
@@ -3434,7 +3434,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "\"They [[59|must]] be cheering for the boys,\" I was quite sure about it.",
-          "zh": "“他们一定是在为男生们加油，”我对此十分笃定。",
+          "zh": "“他们一定是在为男生们加油，”我对此相当确定。",
           "words": []
         },
         {
@@ -3452,7 +3452,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "\"Wow, you've shown a lot of [[60|courage]]!\" One of them told me. \"We were cheering for you. Did you hear [[61|us]]?\"",
-          "zh": "“哇，你展现了莫大的勇气！”其中一人对我说，“我们是在为你加油，你听见我们了吗？”",
+          "zh": "“哇，你展现了很大的勇气！”其中一人对我说，“我们是在为你加油，你听见我们了吗？”",
           "words": [
             {
               "w": "courage",
@@ -3498,7 +3498,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "The strongest people are not always those who win, but those who don't give up, [[64|even]] when they are losing.",
-          "zh": "最强大的人并不总是获胜的人，而是那些不放弃的人，即使在落败时也绝不放弃。",
+          "zh": "最强大的人并不总是获胜的人，而是那些即使在快要输的时候也不放弃的人。",
           "words": []
         },
         {
@@ -3564,7 +3564,7 @@ window.JINAN_PAPERS.push({
               "the Warring States Period 战国时期"
             ]
           },
-          "stemZh": "战国时期，鲁国有一位名叫班的人。"
+          "stemZh": "战国时期，鲁国有 (66)______位名叫班的男子。"
         },
         {
           "id": "67",
@@ -3587,7 +3587,7 @@ window.JINAN_PAPERS.push({
               "carpenter n. 木匠"
             ]
           },
-          "stemZh": "当时他被誉为最杰出的木匠。"
+          "stemZh": "当时他 (67)______ (know) 最杰出的木匠。"
         },
         {
           "id": "68",
@@ -3610,7 +3610,7 @@ window.JINAN_PAPERS.push({
               "lifelike adj. 栩栩如生的"
             ]
           },
-          "stemZh": "它如此栩栩如生，以至于在天空中飞了三天。"
+          "stemZh": "它如此逼真，以至于 (68)______天空中飞了三天。"
         },
         {
           "id": "69",
@@ -3633,7 +3633,7 @@ window.JINAN_PAPERS.push({
               "ax n. 斧头"
             ]
           },
-          "stemZh": "他举起斧头说：“我是一名了不起的木匠。”"
+          "stemZh": "他 (69)______ (hold) 斧头说：“我是一名伟大的木匠。”"
         },
         {
           "id": "70",
@@ -3655,7 +3655,7 @@ window.JINAN_PAPERS.push({
               "talk big 吹牛；说大话"
             ]
           },
-          "stemZh": "“这个年轻木匠现在正在说大话呢，”他们心想。"
+          "stemZh": "“这个年轻木匠现在 (70)______ (talk) 大话呢，”他们心想。"
         },
         {
           "id": "71",
@@ -3677,7 +3677,7 @@ window.JINAN_PAPERS.push({
               "better adj. 更好的"
             ]
           },
-          "stemZh": "其中一人指着他身后的大红门说：“年轻人，你能做出一扇比这扇更好的门吗？”"
+          "stemZh": "其中一人指着他身后的大红门说：“年轻人，你能做出一扇比这扇 (71)______ (good) 的门吗？”"
         },
         {
           "id": "72",
@@ -3700,7 +3700,7 @@ window.JINAN_PAPERS.push({
               "confidence n. 自信"
             ]
           },
-          "stemZh": "年轻木匠高高扬起头以显示他的自信。"
+          "stemZh": "年轻木匠高高扬起头 (72)______ (show) 他的自信。"
         },
         {
           "id": "73",
@@ -3722,7 +3722,7 @@ window.JINAN_PAPERS.push({
               "himself pron. 他自己；亲自"
             ]
           },
-          "stemZh": "有人说：“这是鲁班的家。这扇门是他亲自做的。”"
+          "stemZh": "有人说：“这是鲁班的家。这扇门是他 (73)______ (he) 做的。”"
         },
         {
           "id": "74",
@@ -3745,7 +3745,7 @@ window.JINAN_PAPERS.push({
               "quickly adv. 迅速地"
             ]
           },
-          "stemZh": "年轻木匠脸涨得通红，飞快地跑开了。"
+          "stemZh": "年轻木匠的脸变红了，他 (74)______ (quick) 跑开了。"
         },
         {
           "id": "75",
@@ -3768,7 +3768,7 @@ window.JINAN_PAPERS.push({
               "in front of an expert 在行家面前"
             ]
           },
-          "stemZh": "它的意思是在行家面前卖弄微不足道的本领。"
+          "stemZh": "它指的是在行家面前卖弄微不足道的 (75)______ (skill)。"
         }
       ],
       "translation": [
@@ -3864,13 +3864,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Hearing this, people around him all laughed.",
-          "zh": "听到这话，周围的人都笑了。",
+          "zh": "听到这话，他周围的人都笑了。",
           "words": []
         },
         {
           "para": 2,
           "en": "\"This young carpenter [[70|is talking]] big now,\" they thought.",
-          "zh": "“这个年轻木匠现在正在吹牛呢，”他们心想。",
+          "zh": "“这个年轻木匠现在正在说大话呢，”他们心想。",
           "words": [
             {
               "w": "talk big",
@@ -3912,19 +3912,19 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I used to be a student of Lu Ban.\"",
-          "zh": "我曾经是鲁班的徒弟。”",
+          "zh": "我曾经是鲁班的学生。”",
           "words": []
         },
         {
           "para": 2,
           "en": "The crowd laughed again.",
-          "zh": "人群又大笑起来。",
+          "zh": "人群又笑了。",
           "words": []
         },
         {
           "para": 2,
           "en": "Someone said, \"This is Lu Ban's home.",
-          "zh": "有人说：“这就是鲁班的家。",
+          "zh": "有人说：“这是鲁班的家。",
           "words": []
         },
         {
@@ -3936,7 +3936,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The young carpenter's face turned red and he ran away [[74|quickly]].",
-          "zh": "年轻木匠的脸涨得通红，飞快地跑开了。",
+          "zh": "年轻木匠的脸变红了，他飞快地跑开了。",
           "words": [
             {
               "w": "run away",
@@ -4460,7 +4460,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "In our designs, we use rich Chinese elements such as dragons, clouds, and lotus flowers.",
-          "zh": "在我们的设计中，我们运用了龙、祥云和莲花等丰富的中国元素。",
+          "zh": "在我们的设计中，我们运用了龙、云朵和莲花等丰富的中国元素。",
           "words": [
             {
               "w": "element",
@@ -4477,7 +4477,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Dragons stand for strength and good luck, while lotus flowers symbolize purity and peace.",
-          "zh": "龙代表力量与好运，而莲花象征纯洁与祥和。",
+          "zh": "龙代表力量与好运，而莲花象征纯洁与平和。",
           "words": [
             {
               "w": "stand for",
@@ -4723,7 +4723,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "Dragons stand for strength and good luck, while lotus flowers symbolize purity and peace.",
-            "zh": "龙代表力量与好运，而莲花象征纯洁与祥和。",
+            "zh": "龙代表力量与好运，而莲花象征纯洁与平和。",
             "pattern": "... stand for ..., while ... symbolize ...",
             "note": "文化象征介绍经典句型，动词交替表达更具语言表现力。"
           },

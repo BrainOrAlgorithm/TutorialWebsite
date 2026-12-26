@@ -163,7 +163,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "选出你所听到的句子。",
           "optionsZh": {
-            "A": "它是关于四姐妹的故事。",
+            "A": "它是关于四姐妹的。",
             "B": "蒂娜读过《汤姆·索亚历险记》吗？",
             "C": "它看起来很有趣。"
           }
@@ -1527,7 +1527,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The crowds, the [[21|noise]], the heavy work ... the stress of city life got Aron.",
-          "zh": "拥挤的人群、喧嚣的噪音、繁重的工作……城市生活的压力击垮了阿伦。",
+          "zh": "拥挤的人群、噪音、繁重的工作……城市生活的压力让阿伦受不了了。",
           "words": [
             {
               "w": "crowd",
@@ -1597,7 +1597,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Later, he opened up and started to [[25|talk]] about the difficulties he was facing.",
-          "zh": "后来，他敞开心扉，开始倾诉自己正面临的困难。",
+          "zh": "后来，他敞开心扉，开始谈论自己正面临的困难。",
           "words": [
             {
               "w": "open up",
@@ -1609,7 +1609,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The man looked at him and listened to him [[26|carefully]] the whole time.",
-          "zh": "那人看着他，全程认真地听他倾诉。",
+          "zh": "那人看着他，全程认真地听他说。",
           "words": [
             {
               "w": "carefully",
@@ -1627,7 +1627,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"I hope you won't mind, but I was [[27|wondering]] ... how did you end up homeless?\" Aron asked.",
-          "zh": "“希望你不要介意，我只是想知道……你怎么会落得无家可归呢？”阿伦问道。",
+          "zh": "“希望你不要介意，但我想知道……你怎么会落得无家可归呢？”阿伦问道。",
           "words": [
             {
               "w": "wonder",
@@ -1650,7 +1650,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Many of my friends died. My legs got hurt badly.",
-          "zh": "我的许多朋友牺牲了，我的双腿也受了重伤。",
+          "zh": "我的许多朋友死了，我的双腿受了重伤。",
           "words": []
         },
         {
@@ -1821,7 +1821,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "你想和我们一起去吗？",
             "B": "辛迪，你的计划是什么？",
-            "C": "你曾经去过那里吗？（语法错误）",
+            "C": "你曾经去了那里吗？",
             "D": "你曾经去过那里吗？"
           }
         },
@@ -2084,7 +2084,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 11,
           "en": "A: If you order the ticket early, it can be as cheap as nine hundred yuan.",
-          "zh": "A：如果你早点订票，最低能便宜到九百元。",
+          "zh": "A：如果你早点订票，可以便宜到九百元。",
           "words": [
             {
               "w": "order",
@@ -2163,7 +2163,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "玛莎的房子是______。",
           "optionsZh": {
-            "A": "宽大的",
+            "A": "大的",
             "B": "昂贵的",
             "C": "不错的；宜人的",
             "D": "新的"
@@ -2370,7 +2370,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Well, it's not very big, but it's really nice.",
-          "zh": "嗯，它不是很大，但真的很舒适。",
+          "zh": "嗯，它不是很大，但真的很不错。",
           "words": []
         },
         {
@@ -2400,7 +2400,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "There is a small garden behind our house.",
-          "zh": "我们房子后面还有一个小花园。",
+          "zh": "我们房子后面有一个小花园。",
           "words": []
         },
         {
@@ -2424,7 +2424,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Well, there is a great French restaurant on the right of the supermarket.",
-          "zh": "超市右边就有一家很棒的法国餐厅。",
+          "zh": "嗯，超市右边有一家很棒的法国餐厅。",
           "words": [
             {
               "w": "on the right of",
@@ -2442,7 +2442,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Well, there is a library near our house.",
-          "zh": "我们家附近就有一座图书馆。",
+          "zh": "嗯，我们家附近有一座图书馆。",
           "words": []
         },
         {
@@ -2460,7 +2460,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Please tell me the date and the time. I will meet you at the airport.",
-          "zh": "请告诉我具体日期和时间，我会去机场接你。",
+          "zh": "请告诉我日期和时间，我会去机场接你。",
           "words": [
             {
               "w": "airport",
@@ -2633,7 +2633,7 @@ window.JINAN_PAPERS.push({
               "ruins n. 废墟"
             ]
           },
-          "stemZh": "如果发生地震，谁能帮忙在倒塌的建筑物下搜寻被困人员？",
+          "stemZh": "如果发生地震，谁会帮忙寻找倒塌的建筑物下的人？",
           "optionsZh": {
             "A": "亚历山大机器人",
             "B": "乔安娜机器人",
@@ -2723,7 +2723,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "你可以在哪里读到上述关于机器人的信息？",
           "optionsZh": {
-            "A": "在科技报纸上。",
+            "A": "在科学报纸上。",
             "B": "在故事书里。",
             "C": "在地理书里。",
             "D": "在旅游指南里。"
@@ -2734,7 +2734,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "With the development of modern technology, robots are going into many fields of human beings.",
-          "zh": "随着现代科技的发展，机器人正走进人类生活的众多领域。",
+          "zh": "随着现代科技的发展，机器人正走进人类的许多领域。",
           "words": [
             {
               "w": "development",
@@ -2751,7 +2751,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "They can be ordered to do different jobs and finish them well.",
-          "zh": "它们可以被指令去完成不同的工作，并且完成得非常出色。",
+          "zh": "它们可以被指令去完成不同的工作，并且完成得很好。",
           "words": []
         },
         {
@@ -2787,13 +2787,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Fewer people will do such boring jobs, but Alexander will never get bored.",
-          "zh": "越来越少的人愿意做这类枯燥的活儿，但亚历山大永远不会感到厌倦。",
+          "zh": "愿意做这类枯燥工作的人更少了，但亚历山大永远不会感到厌倦。",
           "words": []
         },
         {
           "para": 3,
           "en": "Robot Joanna · A middle-aged lady who is 1.67 m, designed in India.",
-          "zh": "乔安娜机器人：一位身高1.67米的中年女士形象，印度设计。",
+          "zh": "乔安娜机器人：一位身高1.67米的中年女士，印度设计。",
           "words": []
         },
         {
@@ -2841,7 +2841,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "If you're tired from study and work, Susan will tell you funny stories and keep you laughing a lot.",
-          "zh": "如果你因为学习和工作而感到疲惫，苏珊会给你讲有趣的故事，逗得你开怀大笑。",
+          "zh": "如果你因为学习和工作而感到疲惫，苏珊会给你讲有趣的故事，让你笑个不停。",
           "words": []
         },
         {
@@ -2871,7 +2871,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "If buildings fall down with people inside, Robot Charles can help look for people under the ruins.",
-          "zh": "如果建筑物倒塌且里面有人被困，查尔斯机器人能帮忙在废墟下搜寻幸存者。",
+          "zh": "如果建筑物倒塌而里面有人，查尔斯机器人能帮忙寻找废墟下的人。",
           "words": [
             {
               "w": "ruins",
@@ -2955,9 +2955,9 @@ window.JINAN_PAPERS.push({
           "stemZh": "从第一段中我们无法了解到关于中国的哪项信息？",
           "optionsZh": {
             "A": "人口。",
-            "B": "面积大小。",
-            "C": "地貌景色。",
-            "D": "地理位置。"
+            "B": "大小。",
+            "C": "景色。",
+            "D": "位置。"
           }
         },
         {
@@ -2996,7 +2996,7 @@ window.JINAN_PAPERS.push({
               "a fifth 五分之一"
             ]
           },
-          "stemZh": "地球上大约有多少人口？",
+          "stemZh": "地球上有多少人？",
           "optionsZh": {
             "A": "超过14亿",
             "B": "大约70亿",
@@ -3201,19 +3201,19 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Other parts of China have mountains.",
-          "zh": "中国其他地区还有高山。",
+          "zh": "中国的其他地区有山。",
           "words": []
         },
         {
           "para": 2,
           "en": "For example, part of the Himalayan mountain is in the west part of the country. This area has some of the highest mountains in the world.",
-          "zh": "例如，喜马拉雅山脉的一部分就在中国的西部，这一区域拥有世界上一些最高的山峰。",
+          "zh": "例如，喜马拉雅山脉的一部分就在中国的西部，这个地区有一些世界上最高的山。",
           "words": []
         },
         {
           "para": 3,
           "en": "The snow in the mountains is a source (源头) of many rivers.",
-          "zh": "高山上的积雪是许多河流的源头。",
+          "zh": "山上的积雪是许多河流的源头。",
           "words": [
             {
               "w": "source",
@@ -3225,7 +3225,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "In fact, the snow makes two of China's most important rivers. They are the Yellow River and the Yangtze River.",
-          "zh": "事实上，这些积雪孕育了中国最重要的两条河流——黄河与长江。",
+          "zh": "事实上，这些积雪形成了中国最重要的河流中的两条，它们是黄河和长江。",
           "words": []
         },
         {
@@ -3237,7 +3237,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It is very special to the Chinese people, as it was the birthplace of Chinese civilization (文明).",
-          "zh": "它对中国人民意义非凡，因为它是中华文明的发源地。",
+          "zh": "它对中国人民来说非常特别，因为它是中华文明的发源地。",
           "words": [
             {
               "w": "birthplace",
@@ -3272,7 +3272,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "So visitors can enjoy <u>diverse</u> landscapes (景色) in this country!",
-          "zh": "因此，游客在这个国家可以欣赏到多种多样的自然风光！",
+          "zh": "因此，游客在这个国家可以欣赏到多种多样的景色！",
           "words": [
             {
               "w": "diverse",
@@ -3543,7 +3543,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "A group of old classmates, who have succeeded in their work, got together to visit their teacher.",
-          "zh": "一群在工作上颇有成就的老同学聚在一起去拜访他们的老师。",
+          "zh": "一群在工作上取得了成功的老同学聚在一起去拜访他们的老师。",
           "words": [
             {
               "w": "succeed in",
@@ -3567,7 +3567,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The teacher went to the kitchen and returned with a large pot of coffee and many cups.",
-          "zh": "老师走进厨房，端出一大壶咖啡和许多杯子。",
+          "zh": "老师去了厨房，带着一大壶咖啡和许多杯子回来了。",
           "words": []
         },
         {
@@ -3603,7 +3603,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It's OK for you to want only the best for yourselves, but that is why you have the stress in your work and life even if you're very successful now.\"",
-          "zh": "“只想要给自己最好的无可厚非，但这正是你们如今即使很成功、在工作和生活中却依然充满压力的原因。”",
+          "zh": "“你们只想给自己要最好的，这没关系，但这正是你们在工作和生活中有压力的原因，即使你们现在很成功。”",
           "words": []
         },
         {
@@ -3621,7 +3621,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "\"Now think about this, life is the coffee, and money and position in society are the cups.",
-          "zh": "“现在想一想：生活就像咖啡，而金钱和社会地位只是杯子。",
+          "zh": "“现在想一想：生活是咖啡，而金钱和社会地位是杯子。",
           "words": [
             {
               "w": "position",
@@ -3633,7 +3633,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "They are just tools to hold life. They do not change the quality (质量) of life.",
-          "zh": "它们只是盛放生活的容器，并不能改变生活本身的质量。”",
+          "zh": "它们只是盛放生活的工具，并不会改变生活的质量。”",
           "words": [
             {
               "w": "quality",
@@ -3645,13 +3645,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Sometimes, we just care about the cups, and we fail to enjoy the coffee.",
-          "zh": "“有时，我们只顾着在意杯子，反而没能好好品尝咖啡。",
+          "zh": "“有时，我们只在意杯子，没能享受咖啡。",
           "words": []
         },
         {
           "para": 4,
           "en": "So, don't let the cups drive you, enjoy the coffee instead.\"",
-          "zh": "所以，不要让杯子牵着鼻子走，而要去享受咖啡吧。”",
+          "zh": "所以，不要让杯子驱使你们，而要享受咖啡。”",
           "words": [
             {
               "w": "drive",
@@ -3706,7 +3706,7 @@ window.JINAN_PAPERS.push({
               "borrow v. 借入"
             ]
           },
-          "stemZh": "王老师在哪里？他去图书馆了。他想借几本图书馆的书。"
+          "stemZh": "王先生在哪里？他去图书馆了。他想借几本图书馆的书。"
         },
         {
           "id": "62",
@@ -4104,13 +4104,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "At four thirty, it was time [[71|to go]] home.",
-          "zh": "四点半时到了放学回家的时间。",
+          "zh": "四点半时到了回家的时间。",
           "words": []
         },
         {
           "para": 1,
           "en": "I was waiting for the bus when... all of a sudden... it began to rain [[72|heavily]].",
-          "zh": "我正等着公交车，突然下起了瓢泼大雨。",
+          "zh": "我正在等公交车，就在这时……突然……下起了大雨。",
           "words": [
             {
               "w": "all of a sudden",
@@ -4127,7 +4127,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "It was like... a really crazy rainstorm!",
-          "zh": "那简直像一场疯狂的暴风雨！",
+          "zh": "那就像……一场真的很疯狂的暴风雨！",
           "words": [
             {
               "w": "rainstorm",
@@ -4139,13 +4139,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "I thought I had an umbrella in [[73|my]] school bag, so I kept trying to look for it.",
-          "zh": "我以为书包里装着一把雨伞，便一直翻找着。",
+          "zh": "我以为我的书包里有一把雨伞，所以我一直试着找它。",
           "words": []
         },
         {
           "para": 1,
           "en": "I was so busy [[74|looking]] for the umbrella that I didn't see a car coming. And it got water all over me!",
-          "zh": "我忙着找雨伞，以至于没看见一辆车开过来，车轮把水溅了我一身！",
+          "zh": "我忙着找雨伞，以至于没看见一辆车开过来，它还把水溅了我一身！",
           "words": [
             {
               "w": "be busy doing",
@@ -4157,7 +4157,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "I was waiting like that... completely wet... for maybe almost an hour.",
-          "zh": "我就那样浑身湿透地等了将近一个小时。",
+          "zh": "我就那样浑身湿透地等着，大概等了将近一个小时。",
           "words": [
             {
               "w": "completely",
@@ -4169,13 +4169,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Finally, the bus came and brought me home.",
-          "zh": "最后，公交车终于来了，载着我回到家。",
+          "zh": "最后，公交车来了，把我送回了家。",
           "words": []
         },
         {
           "para": 1,
           "en": "I took a hot shower and ate some warm [[75|dumplings]].",
-          "zh": "我洗了个热水澡，吃了一些热腾腾的饺子。",
+          "zh": "我洗了个热水澡，吃了一些热乎乎的饺子。",
           "words": [
             {
               "w": "dumpling",
@@ -4220,7 +4220,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "C",
           "text": "Drink a glass of water with lemon juice.",
-          "zh": "喝一杯柠檬水。"
+          "zh": "喝一杯加了柠檬汁的水。"
         },
         {
           "key": "D",
@@ -4230,7 +4230,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "E",
           "text": "Studies show that the morning is the best part of a day.",
-          "zh": "研究表明早晨是一天中最美好的时光。"
+          "zh": "研究表明早晨是一天中最好的时段。"
         },
         {
           "key": "F",
@@ -4240,7 +4240,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "G",
           "text": "To feel better during the day, I tried the healthy morning exercise for a month.",
-          "zh": "为了白天感觉状态更好，我尝试了一个月的健康晨练。"
+          "zh": "为了白天感觉更好，我尝试了一个月的健康晨练。"
         }
       ],
       "handout": {
@@ -4516,7 +4516,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "However, a study shows that successful people have similar habits.",
-          "zh": "然而，一项研究表明成功人士都有相似的习惯。",
+          "zh": "然而，一项研究表明成功人士有相似的习惯。",
           "words": [
             {
               "w": "similar",
@@ -4552,7 +4552,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[77|Studies show that the morning is the best part of a day.]]",
-          "zh": "研究表明早晨是一天中最美好的时光。",
+          "zh": "研究表明早晨是一天中最好的时段。",
           "words": []
         },
         {
@@ -4581,7 +4581,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[78|Drink a glass of water with lemon juice.]]",
-          "zh": "喝一杯柠檬水。",
+          "zh": "喝一杯加了柠檬汁的水。",
           "words": []
         },
         {
@@ -4599,7 +4599,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Health experts (专家) say that this drink can jump-start (推动) your body's cells (细胞), and keep them moving throughout the day.",
-          "zh": "健康专家表示，这种饮品可以激活你体内的细胞，让它们一整天都保持活力。",
+          "zh": "健康专家表示，这种饮品可以激活你体内的细胞，让它们一整天都保持活动。",
           "words": [
             {
               "w": "jump-start",
@@ -4628,7 +4628,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[79|You wake up in the morning.]]",
-          "zh": "你早上醒来。",
+          "zh": "你在早晨醒来。",
           "words": []
         },
         {
@@ -4658,7 +4658,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "You see a Weibo post about some society problems and the heated discussion pulls you in.",
-          "zh": "你看到一条关于社会问题的微博，激烈的讨论把你卷了进去。",
+          "zh": "你看到一条关于一些社会问题的微博，激烈的讨论把你卷了进去。",
           "words": [
             {
               "w": "heated discussion",
@@ -4670,7 +4670,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Before you know it, an hour has passed, and you're angry with people you don't even know.",
-          "zh": "不知不觉一个小时过去了，你还对着素不相识的人一肚子火。",
+          "zh": "不知不觉，一个小时过去了，你在生一些你甚至不认识的人的气。",
           "words": []
         },
         {
@@ -4682,13 +4682,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "The middle of the day is a busy time for most people.",
-          "zh": "一天中的正午时分对大多数人来说都很忙碌。",
+          "zh": "一天的中间时段对大多数人来说是忙碌的时间。",
           "words": []
         },
         {
           "para": 5,
           "en": "By the end of the day, you may not have the time or energy to exercise.",
-          "zh": "到了傍晚，你可能又没有时间或精力去锻炼了。",
+          "zh": "到一天结束的时候，你可能没有时间或精力去锻炼了。",
           "words": [
             {
               "w": "energy",
@@ -5444,7 +5444,7 @@ window.JINAN_PAPERS.push({
           {
             "w": "plenty of",
             "pos": "phr.",
-            "zh": "大量的；丰富的",
+            "zh": "大量的；许多",
             "inEssay": "plenty of interesting after-school clubs",
             "inEssayZh": "许多有趣的课后社团"
           },
