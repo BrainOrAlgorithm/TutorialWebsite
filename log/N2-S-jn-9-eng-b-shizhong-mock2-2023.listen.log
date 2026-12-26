@@ -1,0 +1,7 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1568.94it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 28841.79it/s]
+jn-9-eng-b-shizhong-mock2-2023: 141 clips, 129 pass at once
+  seed 1: 12 tried, 0 now pass
+  seed 2: 12 tried, 0 now pass
+  seed 3: 12 tried, 0 now pass
+LISTEN jn-9-eng-b-shizhong-mock2-2023: clips 141 first 129 other seed 0 left 0
