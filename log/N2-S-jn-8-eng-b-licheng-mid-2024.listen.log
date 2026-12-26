@@ -1,0 +1,17 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2322.86it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 26672.44it/s]
+jn-8-eng-b-licheng-mid-2024: 194 clips, 181 pass at once
+  seed 1: 13 tried, 1 now pass
+  seed 2: 12 tried, 0 now pass
+  seed 3: 12 tried, 0 now pass
+  seed 4: 4 tried, 1 now pass
+  seed 5: 3 tried, 0 now pass
+  seed 6: 3 tried, 0 now pass
+  seed 7: 3 tried, 0 now pass
+  seed 8: 3 tried, 0 now pass
+  seed L0: 3 tried, 2 now pass
+  seed L1: 1 tried, 0 now pass
+  seed L2: 1 tried, 0 now pass
+  seed L3: 1 tried, 0 now pass
+LISTEN jn-8-eng-b-licheng-mid-2024: clips 194 first 181 other seed 5 left 1
+LEFT s 00c0494f | Also, intrapersonal communication helps you to keep an eye on your thoughts and feelings. | Also, interpersonal communication helps you to keep an eye on your thoughts and feelings. / Also, intrapersonal communication helps you to keep an eye on your thoughts and feelings. | ɔː l s oʊ ɪ n t ɚ p ɜː s ə n əl k ə m j uː n ɪ k eɪ ʃ ə n h ɛ l p s j uː ɾ ə k iː p ɐ n aɪ ɔ n ɲ j ɔːɹ θ ɑː t s æ n d f iː l ɪ ŋ z | [('ˌɪntɹəpˈɜɹsənᵊl', 3, 'ɹ', 't', -6.1)] 0.0 []
