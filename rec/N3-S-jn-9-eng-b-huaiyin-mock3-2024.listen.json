@@ -1,0 +1,111 @@
+{
+"id": "jn-9-eng-b-huaiyin-mock3-2024",
+"clips": [
+{
+"kind": "s",
+"key": "7ef232d0",
+"text": "Easy hamburger (Wednesday five p.m. or Thursday five p.m.) Making hamburgers is easy! All you need are bread, beef, chicken, lettuce and salad cream. Come and learn how to make hamburgers. Teacher: Mrs Smith (Email: happy smith at sina dot com).",
+"ps": "ˈizi hˈæmbˌɜɹɡəɹ ( wˈɛnzdˌA fˈIv pˌiˈɛm ɔɹ θˈɜɹzdˌA fˈIv pˌiˈɛm ) mˈAkɪŋ hˈæmbˌɜɹɡəɹz ɪz ˈizi ! ˈɔl ju nˈid ɑɹ bɹˈɛd , bˈif , ʧˈɪkən , lˈɛTəs ænd sˈæləd kɹˈim . kˈʌm ænd lˈɜɹn hˌW tə mˌAk hˈæmbˌɜɹɡəɹz . tˈiʧəɹ : mˈɪsɪz smˈɪθ ( ˈimˌAl : hˈæpi smˈɪθ æt sˈinə dˈɑt kˈɑm ) .",
+"ok": true,
+"heard": false,
+"by": "phones",
+"near": 0.018,
+"asr": [
+"Easy hamburger, Wednesday 5 p.m. or Thursday 5 p.m. Making hamburgers is easy. All you need are bread, beef, chicken, lettuce, and salad cream. Come and learn how to make hamburgers. Teacher, Mrs. Smith, email, happysmithatcena.com.",
+"Easy hamburger, Wednesday 5 p.m. or Thursday 5 p.m. Making hamburgers is easy. All you need are bread, beef, chicken, lettuce, and salad cream. Come and learn how to make hamburgers. Teacher, Mrs. Smith, email HappySmithatSina.com."
+],
+"said": "iː z i h æ m b ɚ ɡ ɚ w ɛ n z d eɪ f aɪ v p iː ɛ m ɔːɹ θ ɜː z d eɪ f aɪ v p iː ɛ m m eɪ k ɪ ŋ h æ m b ɚ ɡ ɚ z ɪ z iː z i ɔː l j uː n iː d ɑːɹ b ɹ ɛ d b iː f f tʃ ɪ k ə n l ɛ ɾ ɪ s æ n d s æ l ə d k ɹ iː m k ʌ m ə n l ɜː n h aʊ ɾ ə m eɪ k h æ m b ɚ ɡ ɚ z t iː tʃ ɚ m ɪ s ɪ z s m ɪ θ iː m eɪ l h æ p i s m ɪ θ æ t s iː n ə d ɑː t k ɑː m",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 16.68,
+"peak": -5.3,
+"level": -21.9,
+"head": -70.6,
+"tail": -85.5,
+"floor": -87.7,
+"pause": 0.56,
+"click": 21.8,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "9b861081",
+"text": "Lightning strikes can cause fires, destroy buildings, and even kill people.",
+"ps": "lˈItnɪŋ stɹˈIks kæn kˈɔz fˈIəɹz , dəstɹˈY bˈɪldɪŋz , ænd ˈivən kˈɪl pˈipᵊl .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Lightning strikes can cause fires, destroy buildings, and even kill people."
+],
+"said": "l aɪ t n ɪ ŋ s t ɹ aɪ k s k æ n k ɑː z f aɪ ɚ z d ɪ s t ɹ oɪ b ɪ l d ɪ ŋ z æ n d iː v ə n k ɪ l p iː p əl",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 4.35,
+"peak": -4.2,
+"level": -22.0,
+"head": -61.8,
+"tail": -86.5,
+"floor": -85.8,
+"pause": 0.27,
+"click": 25.5,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "f1dc3a6a",
+"text": "You are performing an activity for what it is, not because you are after some external reward.",
+"ps": "jˌu ɑɹ pəɹfˈɔɹmɪŋ ɐn æktˈɪvəTi fɔɹ wˌʌt ɪt ɪz , nˌɑt bəkˈʌz ju ɑɹ ˈæftəɹ sˌʌm ɪkstˈɜɹnᵊl ɹəwˈɔɹd .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"You are performing an activity for what it is, not because you are after some external reward."
+],
+"said": "j uː ɑːɹ p ɚ f ɔːɹ m ɪ ŋ ɐ n æ k t ɪ v ɪ ɾ i f ɚ w ʌ ɾ ɪ ɾ ɪ z n ɑː t b ɪ k ʌ z j uː ɑːɹ ɹ æ f t ɚ s ʌ m ɛ k s t ɜː n əl ɹ ᵻ w ɔːɹ d",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 5.3,
+"peak": -3.1,
+"level": -21.9,
+"head": -65.9,
+"tail": -87.7,
+"floor": -83.3,
+"pause": 0.42,
+"click": 20.5,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "3ff5c835",
+"text": "If the cars become popular, it is likely to cause very heavy traffic.",
+"ps": "ˌɪf ðə kˈɑɹz bəkˈʌm pˈɑpjələɹ , ɪt ɪz lˈIkli tə kˈɔz vˈɛɹi hˈɛvi tɹˈæfɪk .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"If the cars become popular, it is likely to cause very heavy traffic."
+],
+"said": "ɪ f ð ə k ɑːɹ z b ɪ k ʌ m p ɑː p j ʊ l ɚ ɪ ɾ ɪ z l aɪ k l i t ə k ɑː z v ɛ ɹ i h ɛ v i t ɹ æ f ɪ k",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 4.58,
+"peak": -6.3,
+"level": -22.0,
+"head": -68.3,
+"tail": -84.5,
+"floor": -87.6,
+"pause": 0.4,
+"click": 22.8,
+"blip": 0
+}
+],
+"alt": {}
+}
