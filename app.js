@@ -103,7 +103,7 @@
   const pass = (p, skip) => {
     const m = info(p);
     return (skip === "grade" || matchGrade(p.grade, F.grade)) && (skip === "subject" || !F.subject || p.subject === F.subject) && (skip === "type" || !F.type || m.type === F.type)
-      && (skip === "district" || !F.district || m.ds.includes(F.district)) && (skip === "year" || !F.year || (F.year === "old" ? Math.floor(m.month / 100) < 2025 : Math.floor(m.month / 100) === +F.year)) && (!F.q.trim() || matches(m.hay, F.q.trim()));
+      && (skip === "district" || !F.district || m.ds.includes(F.district)) && (skip === "year" || !F.year || Math.floor(m.month / 100) === +F.year) && (!F.q.trim() || matches(m.hay, F.q.trim()));
   };
   function filtered() {
     const l = PAPERS.filter((p) => pass(p));
@@ -121,8 +121,8 @@
       ${list.length > F.n ? `<div class="more"><button type="button" class="btn btn-lg" data-more>再看 ${Math.min(PAGE, list.length - F.n)} 套</button></div>` : ""}`;
   }
   function filterHTML() {
-    const cnt = (k, v) => PAPERS.reduce((n, p) => { const m = info(p); if (!pass(p, k)) return n; const y = Math.floor(m.month / 100); return n + (k === "grade" ? matchGrade(p.grade, v) : k === "subject" ? p.subject === v : k === "type" ? m.type === v : k === "district" ? m.ds.includes(v) : v === "old" ? y < 2025 : y === +v); }, 0);
-    const years = [...new Set(PAPERS.map((p) => Math.floor(info(p).month / 100)))].filter((y) => y >= 2025).sort((a, b) => b - a).map((y) => [String(y), String(y)]);
+    const cnt = (k, v) => PAPERS.reduce((n, p) => { const m = info(p); if (!pass(p, k)) return n; const y = Math.floor(m.month / 100); return n + (k === "grade" ? matchGrade(p.grade, v) : k === "subject" ? p.subject === v : k === "type" ? m.type === v : k === "district" ? m.ds.includes(v) : y === +v); }, 0);
+    const years = [...new Set(PAPERS.map((p) => Math.floor(info(p).month / 100)))].filter((y) => y >= 2000).sort((a, b) => b - a).map((y) => [String(y), String(y)]);
     const gBtn = (v, t, extraCls) => { const n = cnt("grade", v); return `<button type="button" class="${extraCls ? extraCls + " " : ""}${F.grade === v ? "on" : n ? "" : "none"}" data-f="grade" data-v="${esc(v)}" aria-pressed="${F.grade === v}" title="${n} 套">${esc(t)}</button>`; };
     const jrHas = JR_GRADES.filter((g) => PAPERS.some((p) => p.grade === g));
     const hsHas = HS_GRADES.filter((g) => PAPERS.some((p) => p.grade === g));
@@ -130,7 +130,7 @@
     const rowF = (k, name, opts, ext) => `<div class="frow ${ext ? "ext" : ""}"><span>${name}</span><div class="fopts" role="group" aria-label="${name}"><button type="button" class="${F[k] ? "" : "on"}" data-f="${k}" data-v="">全部</button>${opts.map(([v, t]) => { const n = cnt(k, v); return `<button type="button" class="${F[k] === v ? "on" : n ? "" : "none"}" data-f="${k}" data-v="${esc(v)}" aria-pressed="${F[k] === v}" title="${n} 套">${esc(t)}</button>`; }).join("")}</div></div>`;
     const has = (arr, get) => arr.filter((v) => PAPERS.some((p) => get(p) === v || (Array.isArray(get(p)) && get(p).includes(v)))).map((v) => [v, v]);
     const ext = [F.type, F.district, F.year].filter(Boolean).length;
-    return gradeRow + rowF("subject", "学科", has(SUBJECTS, (p) => p.subject)) + rowF("type", "考试", TYPES, 1) + rowF("district", "地区", has(DISTRICTS, (p) => info(p).ds).map(([v]) => [v, v.replace(/统考$/, "统考")]), 1) + rowF("year", "年份", [...years, ["old", "更早"]], 1)
+    return gradeRow + rowF("subject", "学科", has(SUBJECTS, (p) => p.subject)) + rowF("type", "考试", TYPES, 1) + rowF("district", "地区", has(DISTRICTS, (p) => info(p).ds).map(([v]) => [v, v.replace(/统考$/, "统考")]), 1) + rowF("year", "年份", years, 1)
       + `<button type="button" class="btn-link f-more only-m" data-fmore>${E.ICO.chev}考试、地区、年份${ext ? `（已选 ${ext}）` : ""}</button>`;
   }
   function going() {
