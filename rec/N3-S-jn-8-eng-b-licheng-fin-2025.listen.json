@@ -1,0 +1,84 @@
+{
+"id": "jn-8-eng-b-licheng-fin-2025",
+"clips": [
+{
+"kind": "s",
+"key": "c08c88b9",
+"text": "Kids' interest in nature is not just good for themselves, but for others, and the world as a whole.",
+"ps": "kˈɪdz ˈɪntɹəst ɪn nˈAʧəɹ ɪz nˌɑt ʤˈʌst ɡˈʊd fɔɹ ðəmsˈɛlvz , bˌʌt fɔɹ ˈʌðəɹz , ænd ðə wˈɜɹld æz ɐ hˈOl .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Kids' interest in nature is not just good for themselves, but for others and the world as a whole."
+],
+"said": "k ɪ d z ɪ n t ɹ ɪ s t ɪ n n eɪ tʃ ɚ ɪ z n ɑː t dʒ ʌ s t ɡ ʊ d f ɜː ð ə m s ɛ l v z b ʌ t f ɜː ʌ ð ɚ z æ n d ð ə w ɜː l d æ z ɐ h oʊ l",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 5.82,
+"peak": -2.8,
+"level": -22.0,
+"head": -71.0,
+"tail": -88.0,
+"floor": -83.9,
+"pause": 0.46,
+"click": 15.3,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "fe7962a4",
+"text": "\"Little brother, we'd better give up,\" he said.",
+"ps": "“ lˈɪTᵊl bɹˈʌðəɹ , wid bˈɛTəɹ ɡˈɪv ˌʌp , ” hi sˈɛd .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Little Brother We'd Better Give Up, he said."
+],
+"said": "l ɪ ɾ əl b ɹ ʌ ð ɚ w iː d b ɛ ɾ ɚ ɡ ɪ v a p h iː s ɛ d",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 2.63,
+"peak": -8.5,
+"level": -21.9,
+"head": -46.3,
+"tail": -82.3,
+"floor": -93.9,
+"pause": 0.2,
+"click": 20.2,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "53f5bee1",
+"text": "One of the most amazing parts of the book is Yu's visit to Rome, known as one of the most romantic cities.",
+"ps": "wˈʌn ʌv ðə mˈOst əmˈAzɪŋ pˈɑɹts ʌv ðə bˈʊk ɪz jˈuz vˈɪzət tə ɹˈOm , nˈOn æz wˈʌn ʌv ðə mˈOst ɹOmˈæntɪk sˈɪTiz .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"One of the most amazing parts of the book is Yu's visit to Rome, known as one of the most romantic cities."
+],
+"said": "w ʌ n ʌ v ð ə m oʊ s t ɐ m eɪ z ɪ ŋ p ɑːɹ t s ʌ v ð ə b ʊ k ɪ z j uː z d v ɪ z ɪ t t ə ɹ oʊ m n oʊ n æ z w ʌ n ʌ v ð ə m oʊ s t ɹ oʊ m æ n t ɪ k s ɪ ɾ i z",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 6.28,
+"peak": -4.8,
+"level": -22.0,
+"head": -63.3,
+"tail": -85.9,
+"floor": -84.3,
+"pause": 0.49,
+"click": 26.2,
+"blip": 0
+}
+],
+"alt": {}
+}
