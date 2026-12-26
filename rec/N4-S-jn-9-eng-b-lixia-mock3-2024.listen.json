@@ -1,0 +1,42 @@
+{
+"id": "jn-9-eng-b-lixia-mock3-2024",
+"clips": [
+{
+"kind": "s",
+"key": "dec7d6f1",
+"text": "Every person's saliva has a microbiome in it.",
+"ps": "ˈɛvəɹi pˈɜɹsᵊnz səlˈIvə hæz ɐ mˈIkɹObˌIˌOm ɪn ɪt .",
+"ok": false,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Every person's saliva has a microbiome in it."
+],
+"said": "ɛ v ɹ i p ɜː s ə n s ə l aɪ v ɐ h æ z ɐ m aɪ k ɹ oʊ b aɪ oʊ m ɪ n ɪ t",
+"diff": [
+[
+"pˈɜɹsᵊnz",
+5,
+"z",
+"-",
+-6.2
+]
+],
+"weak": 6.2,
+"bad": [],
+"dur": 3.05,
+"peak": -6.5,
+"level": -22.0,
+"head": -66.7,
+"tail": -84.3,
+"floor": -97.0,
+"pause": 0.25,
+"click": 19.2,
+"blip": 0
+}
+],
+"alt": {
+"s:dec7d6f1": 11
+}
+}
