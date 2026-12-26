@@ -1,0 +1,71 @@
+{
+"id": "jn-8-eng-b-yuxiu-mid-2024",
+"clips": [
+{
+"kind": "s",
+"key": "a05943f5",
+"text": "Fangte Water Park is a nice place for great water activities with a fresh and pleasant environment and excellent service.",
+"ps": "fˌɑŋtˈʌ wˈɔTəɹ pˈɑɹk ɪz ɐ nˈIs plˈAs fɔɹ ɡɹˈAt wˈɔTəɹ æktˈɪvəTiz wɪð ɐ fɹˈɛʃ ænd plˈɛzᵊnt ənvˈIɹənmᵊnt ænd ˈɛksᵊlənt sˈɜɹvəs .",
+"ok": true,
+"heard": false,
+"by": "phones",
+"near": 0.011,
+"asr": [
+"Fontel Water Park is a nice place for great water activities with a fresh and pleasant environment and excellent service.",
+"Fangtao Waterpark is a nice place for great water activities with a fresh and pleasant environment and excellent service."
+],
+"said": "f ɑː ŋ t oʊ w ɑː ɾ ɚ p ɑːɹ k ɪ z ɐ n aɪ s p l eɪ s f ɚ ɡ ɹ eɪ t w ɑː ɾ ɚ ɹ æ k t ɪ v ɪ ɾ i z w ɪ ð ɐ f ɹ ɛ ʃ æ n d p l ɛ z ə n t ɛ n v aɪ ɹ ə m ə n t æ n d ɛ k s ə l ə n t s ɜː v ɪ s",
+"diff": [],
+"weak": 3.8,
+"bad": [],
+"dur": 7.48,
+"peak": -1.9,
+"level": -22.3,
+"head": -56.8,
+"tail": -88.8,
+"floor": -82.5,
+"pause": 0.4,
+"click": 17.5,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "755c8871",
+"text": "One day, you will live alone.",
+"ps": "wˈʌn dˈA , ju wɪl lˈɪv əlˈOn .",
+"ok": false,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"One day, you will live alone."
+],
+"said": "w ʌ n d eɪ j uː ʌ l ɪ v ɐ l oʊ n",
+"diff": [],
+"weak": 0,
+"bad": [
+"hiss"
+],
+"dur": 1.8,
+"peak": -7.5,
+"level": -22.1,
+"head": -64.7,
+"tail": -83.3,
+"floor": -100.9,
+"pause": 0.13,
+"click": 11.5,
+"blip": 0,
+"hiss": [
+[
+"əlˈOn",
+1.54,
+-14.3,
+-44.2
+]
+]
+}
+],
+"alt": {
+"s:a05943f5": 18
+}
+}

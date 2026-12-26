@@ -1,0 +1,49 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1261.70it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 35440.11it/s]
+jn-8-eng-b-yuxiu-mid-2024: 2 clips, 0 pass at once
+  seed 1: 2 tried, 0 now pass
+  seed 2: 2 tried, 0 now pass
+  seed 3: 2 tried, 0 now pass
+  seed 4: 2 tried, 0 now pass
+  seed 5: 2 tried, 0 now pass
+  seed 6: 2 tried, 0 now pass
+  seed 7: 2 tried, 0 now pass
+  seed 8: 2 tried, 0 now pass
+  seed 9: 2 tried, 0 now pass
+  seed 10: 2 tried, 0 now pass
+  seed 11: 2 tried, 0 now pass
+  seed 12: 2 tried, 0 now pass
+  seed 13: 2 tried, 0 now pass
+  seed 14: 2 tried, 0 now pass
+  seed 15: 2 tried, 0 now pass
+  seed 16: 2 tried, 0 now pass
+  seed 17: 2 tried, 0 now pass
+  seed 18: 2 tried, 0 now pass
+  seed 19: 1 tried, 0 now pass
+  seed 20: 1 tried, 0 now pass
+  seed 21: 1 tried, 0 now pass
+  seed 22: 1 tried, 0 now pass
+  seed 23: 1 tried, 0 now pass
+  seed 24: 1 tried, 0 now pass
+  seed 25: 1 tried, 0 now pass
+  seed 26: 1 tried, 0 now pass
+  seed 27: 1 tried, 0 now pass
+  seed 28: 1 tried, 0 now pass
+  seed 29: 1 tried, 0 now pass
+  seed 30: 1 tried, 0 now pass
+  seed 31: 1 tried, 0 now pass
+  seed 32: 1 tried, 0 now pass
+  seed 33: 1 tried, 0 now pass
+  seed 34: 1 tried, 0 now pass
+  seed 35: 1 tried, 0 now pass
+  seed 36: 1 tried, 0 now pass
+  seed 37: 1 tried, 0 now pass
+  seed 38: 1 tried, 0 now pass
+  seed 39: 1 tried, 0 now pass
+  seed 40: 1 tried, 0 now pass
+  seed L0: 1 tried, 0 now pass
+  seed L1: 1 tried, 0 now pass
+  seed L2: 1 tried, 0 now pass
+  seed L3: 1 tried, 0 now pass
+LISTEN jn-8-eng-b-yuxiu-mid-2024: clips 2 first 0 other seed 1 left 1
+LEFT s 755c8871 | One day, you will live alone. | One day, you will live alone. | w ʌ n d eɪ j uː ʌ l ɪ v ɐ l oʊ n | [] 0.0 ['hiss']
