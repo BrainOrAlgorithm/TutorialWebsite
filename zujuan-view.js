@@ -261,10 +261,7 @@
     if (skip !== "qType" && S.qType && x.qType !== S.qType) return false;
     if (skip !== "examType" && S.examType && x.examType !== S.examType) return false;
     if (skip !== "district" && S.district && !x.districts.includes(S.district)) return false;
-    if (skip !== "year" && S.year) {
-      if (S.year === "old") { if (x.year >= 2024) return false; }
-      else if (x.year !== +S.year) return false;
-    }
+    if (skip !== "year" && S.year && x.year !== +S.year) return false;
     if (skip !== "onlyImg" && S.onlyImg && !x.hasImg) return false;
     if (skip !== "onlySol" && S.onlySol && !x.hasSol) return false;
     if (S.q.trim()) {
@@ -624,7 +621,7 @@
     const totalAllQt = Object.values(qtCounts).reduce((a, b) => a + b, 0);
     const activeJr = JR_GRADES.filter((g) => ITEMS.some((x) => x.subject === S.subject && x.grade === g));
     const activeHs = HS_GRADES.filter((g) => ITEMS.some((x) => x.subject === S.subject && x.grade === g));
-    const years = [...new Set(subjectPool().map((x) => x.year))].filter((y) => y >= 2024).sort((a, b) => b - a);
+    const years = [...new Set(subjectPool().map((x) => x.year))].filter((y) => y >= 2000).sort((a, b) => b - a);
     const activeDists = DISTRICTS.filter((d) => subjectPool().some((x) => x.districts.includes(d)));
 
     return `<div class="filters zj-filters" id="zjFilters">
@@ -653,7 +650,6 @@
           <select class="sel" data-zj-yr aria-label="按年份筛选">
             <option value="">全部年份</option>
             ${years.map((y) => `<option value="${y}"${String(S.year) === String(y) ? " selected" : ""}>${y} 年</option>`).join("")}
-            <option value="old"${S.year === "old" ? " selected" : ""}>2023 及更早</option>
           </select>
           <button type="button" class="zj-chip-tog${S.onlyImg ? " on" : ""}" data-zj-img>仅看有配图</button>
           <button type="button" class="zj-chip-tog${S.onlySol ? " on" : ""}" data-zj-sol>仅看含精讲</button>
