@@ -1,0 +1,25 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1670.59it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 36550.92it/s]
+jn-7-eng-b-huaiyin-mid-2025: 3 clips, 2 pass at once
+  seed 1: 1 tried, 0 now pass
+  seed 2: 1 tried, 0 now pass
+  seed 3: 1 tried, 0 now pass
+  seed 4: 1 tried, 0 now pass
+  seed 5: 1 tried, 0 now pass
+  seed 6: 1 tried, 0 now pass
+  seed 7: 1 tried, 0 now pass
+  seed 8: 1 tried, 0 now pass
+  seed 9: 1 tried, 0 now pass
+  seed 10: 1 tried, 0 now pass
+  seed 11: 1 tried, 0 now pass
+  seed 12: 1 tried, 0 now pass
+  seed 13: 1 tried, 0 now pass
+  seed 14: 1 tried, 0 now pass
+  seed 15: 1 tried, 0 now pass
+  seed 16: 1 tried, 0 now pass
+  seed L0: 1 tried, 0 now pass
+  seed L1: 1 tried, 0 now pass
+  seed L2: 1 tried, 0 now pass
+  seed L3: 1 tried, 0 now pass
+LISTEN jn-7-eng-b-huaiyin-mid-2025: clips 3 first 2 other seed 0 left 1
+LEFT s 3d86b667 | We sing “Let It Go” and play Elsa and Anna. | We sing Let It Go and play Elsa and Anna. | w iː s ɪ ŋ l ɛ ɾ ɪ t ɡ oʊ æ n d p l eɪ ɛ l s ɚ ɹ æ n d æ n ɐ | [('ˈɛlsə', 3, '+', 'ɹ', -0.0)] 0.0 []
