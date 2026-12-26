@@ -1,0 +1,1722 @@
+{
+ "id": "jn-9-eng-b-zhangqiu-mock2-2025",
+ "unknown": [
+  "Alipay=ˈælɪpˌA",
+  "Claudia=klˈɔdiə",
+  "Thompson=tˈɑmpsən",
+  "Vinke=vˈɪŋk",
+  "hometown=hˈOmtWn"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Welcome to Sanxingdui Museum",
+   "key": "405d9d70",
+   "text": "Welcome to Sanxingdui Museum.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/405d9d70.opus",
+   "ps": "wˈɛlkəm tə sˌɑnʃˌiŋdwˈA mjuzˈiəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It is in Chengdu.",
+   "key": "bb5bbabd",
+   "text": "It is in Chengdu.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/bb5bbabd.opus",
+   "ps": "ˌɪt ɪz ɪn ʧˌʌŋdˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It is a modern thematic site (专题性遗址) museum in China.",
+   "key": "15174145",
+   "text": "It is a modern thematic site museum in China.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/15174145.opus",
+   "ps": "ˌɪt ɪz ɐ mˈɑdəɹn θəmˈæTɪk sˈIt mjuzˈiəm ɪn ʧˈInə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There are two halls with a display area of nearly 12,000 square meters in it.",
+   "key": "36f22de7",
+   "text": "There are two halls with a display area of nearly 12,000 square meters in it.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/36f22de7.opus",
+   "ps": "ðˌɛɹ ɑɹ tˈu hˈɔlz wɪð ɐ dəsplˈA ˈɛɹiə ʌv nˈɪɹli twˈɛlv θˈWzᵊnd skwˈɛɹ mˈiTəɹz ɪn ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Welcome!",
+   "key": "13cb3336",
+   "text": "Welcome!",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/13cb3336.opus",
+   "ps": "wˈɛlkəm !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Opening Hours: The first hall: 8:30—18:00.",
+   "key": "3feca2cc",
+   "text": "Opening Hours: The first hall: eight thirty to six p.m.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/3feca2cc.opus",
+   "ps": "ˈOpᵊnɪŋ ˈWəɹz : ðə fˈɜɹst hˈɔl : ˈAt θˈɜɹTi tə sˈɪks pˌiˈɛm"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The second hall: 8:30—18:30.",
+   "key": "f4a8842a",
+   "text": "The second hall: eight thirty to six thirty p.m.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/f4a8842a.opus",
+   "ps": "ðə sˈɛkənd hˈɔl : ˈAt θˈɜɹTi tə sˈɪks θˈɜɹTi pˌiˈɛm"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Whole year except for the afternoon on Chinese New Year's Eve.",
+   "key": "7c72883f",
+   "text": "Whole year except for the afternoon on Chinese New Year's Eve.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/7c72883f.opus",
+   "ps": "hˈOl jˈɪɹ ɪksˈɛpt fɔɹ ði ˌæftəɹnˈun ˌɔn ʧˌInˈiz nˈu jˈɪɹz ˈiv ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Ways to Buy Tickets: Alipay, WeChat and cash (现金).",
+   "key": "c61c7eb6",
+   "text": "Ways to Buy Tickets: Alipay, WeChat and cash.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/c61c7eb6.opus",
+   "ps": "wˈAz tə bˈI tˈɪkəts : ˈælɪpˌA , wˌiʧˈæt ænd kˈæʃ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tickets Selling Time: 8:30—17:00.",
+   "key": "60893b26",
+   "text": "Tickets Selling Time: eight thirty to five p.m.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/60893b26.opus",
+   "ps": "tˈɪkəts sˈɛlɪŋ tˈIm : ˈAt θˈɜɹTi tə fˈIv pˌiˈɛm"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Ticket Price: Adult: ¥72. Student: ¥36.",
+   "key": "6b3f82f3",
+   "text": "Ticket Price: Adult: 72 yuan. Student: 36 yuan.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/6b3f82f3.opus",
+   "ps": "tˈɪkət pɹˈIs : ədˈʌlt : sˈɛvənti tˈu juˈɑn . stˈudᵊnt : θˈɜɹTi sˈɪks juˈɑn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "People aged 60 or above: Free.",
+   "key": "bbda94a1",
+   "text": "People aged 60 or above: Free.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/bbda94a1.opus",
+   "ps": "pˈipᵊl ˈAʤd sˈɪksti ɔɹ əbˈʌv : fɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Children under 1.2 meters: Free.",
+   "key": "e0d9627b",
+   "text": "Children under 1.2 meters: Free.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/e0d9627b.opus",
+   "ps": "ʧˈɪldɹᵊn ˈʌndəɹ wˈʌn pYnt tˈu mˈiTəɹz : fɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tourist Services: 1. The Visitor Center offers free drinking water, self-serve coffee and milk tea machines (paid by WeChat) and chairs for visitors.",
+   "key": "ab38dd2b",
+   "text": "Tourist Services: 1. The Visitor Center offers free drinking water, self-serve coffee and milk tea machines (paid by WeChat) and chairs for visitors.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/ab38dd2b.opus",
+   "ps": "tˈʊɹɪst sˈɜɹvəsᵻz : wˈʌn ðə vˈɪzəTəɹ sˈɛntəɹ ˈɔfəɹz fɹˈi dɹˈɪŋkɪŋ wˈɔTəɹ , sˌɛlfsˈɜɹv kˈɔfi ænd mˈɪlk tˈi məʃˈinz ( pˈAd bI wˌiʧˈæt ) ænd ʧˈɛɹz fɔɹ vˈɪzəTəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "2. Provide some Chinese-English guide services.",
+   "key": "8e871e7c",
+   "text": "Provide some Chinese-English guide services.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/8e871e7c.opus",
+   "ps": "pɹəvˈId sˌʌm ʧˌInˈizˌɪŋɡlɪʃ ɡˈId sˈɜɹvəsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A Small Ant, a Big Difference",
+   "key": "0940fce2",
+   "text": "A Small Ant, a Big Difference.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/0940fce2.opus",
+   "ps": "ɐ smˈɔl ˈænt , ɐ bˈɪɡ dˈɪfəɹəns ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "At the beginning of the school year, each student would be given a special job for which they would be responsible for the whole term.",
+   "key": "377a68b6",
+   "text": "At the beginning of the school year, each student would be given a special job for which they would be responsible for the whole term.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/377a68b6.opus",
+   "ps": "ˌæt ðə bəɡˈɪnɪŋ ʌv ðə skˈul jˈɪɹ , ˈiʧ stˈudᵊnt wʊd bi ɡˈɪvən ɐ spˈɛʃᵊl ʤˈɑb fɔɹ wˌɪʧ ðA wʊd bi ɹəspˈɑnsəbᵊl fɔɹ ðə hˈOl tˈɜɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Rita, a quiet and hard-working girl, hoped for an exciting task, like taking care of the class plants.",
+   "key": "380484e2",
+   "text": "Rita, a quiet and hard-working girl, hoped for an exciting task, like taking care of the class plants.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/380484e2.opus",
+   "ps": "ɹˈiTə , ɐ kwˈIət ænd hˌɑɹdwˈɜɹkɪŋ ɡˈɜɹl , hˈOpt fɔɹ ɐn ɪksˈITɪŋ tˈæsk , lˈIk tˈAkɪŋ kˈɛɹ ʌv ðə klˈæs plˈænts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Instead, she received a small box with sand and a small ant.",
+   "key": "078880ff",
+   "text": "Instead, she received a small box with sand and a small ant.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/078880ff.opus",
+   "ps": "ɪnstˈɛd , ʃi ɹəsˈivd ɐ smˈɔl bˈɑks wɪð sˈænd ænd ɐ smˈɔl ˈænt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Even though the teacher explained that this task was very special, Rita could not help feeling disappointed.",
+   "key": "769cd96e",
+   "text": "Even though the teacher explained that this task was very special, Rita could not help feeling disappointed.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/769cd96e.opus",
+   "ps": "ˈivən ðˌO ðə tˈiʧəɹ ɪksplˈAnd ðæt ðɪs tˈæsk wʌz vˈɛɹi spˈɛʃᵊl , ɹˈiTə kʊd nˌɑt hˈɛlp fˈilɪŋ dˌɪsəpˈYntᵻd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, she decided to do her best with her new job.",
+   "key": "38b51b16",
+   "text": "However, she decided to do her best with her new job.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/38b51b16.opus",
+   "ps": "hWˈɛvəɹ , ʃi dəsˈIdᵻd tə dˈu hɜɹ bˈɛst wɪð hɜɹ nˈu ʤˈɑb ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She began to study and care for the ant, learning about its habitat (栖息地) and needs.",
+   "key": "b69e8735",
+   "text": "She began to study and care for the ant, learning about its habitat and needs.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/b69e8735.opus",
+   "ps": "ʃˌi bəɡˈæn tə stˈʌdi ænd kˈɛɹ fɔɹ ði ˈænt , lˈɜɹnɪŋ əbˈWt ɪts hˈæbətˌæt ænd nˈidz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She made the box a comfortable home for the ant, and it grew much bigger than anyone expected.",
+   "key": "1a42b834",
+   "text": "She made the box a comfortable home for the ant, and it grew much bigger than anyone expected.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/1a42b834.opus",
+   "ps": "ʃˌi mˌAd ðə bˈɑks ɐ kˈʌmfəɹTəbᵊl hˈOm fɔɹ ði ˈænt , ænd ɪt ɡɹˈu mˈʌʧ bˈɪɡəɹ ðən ˈɛniwˌʌn ɪkspˈɛktᵻd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Rita's efforts caught the attention of her science teacher, Mr. Thompson.",
+   "key": "0915ad0c",
+   "text": "Rita's efforts caught the attention of her science teacher, Mr. Thompson.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/0915ad0c.opus",
+   "ps": "ɹˈiTəz ˈɛfəɹts kˈɔt ði ətˈɛnʧən ʌv hɜɹ sˈIəns tˈiʧəɹ , mˈɪstəɹ tˈɑmpsən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He turned her work into a class project, and Rita became the class expert on ants.",
+   "key": "0ec0bc3a",
+   "text": "He turned her work into a class project, and Rita became the class expert on ants.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/0ec0bc3a.opus",
+   "ps": "hˌi tˈɜɹnd hɜɹ wˈɜɹk ˈɪntu ɐ klˈæs pɹˈɑʤˌɛkt , ænd ɹˈiTə bəkˈAm ðə klˈæs ˈɛkspˌɜɹt ˌɔn ˈænts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Her hard work helped the whole class learn about ant behavior and habitats.",
+   "key": "002246b7",
+   "text": "Her hard work helped the whole class learn about ant behavior and habitats.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/002246b7.opus",
+   "ps": "hˌɜɹ hˈɑɹd wˈɜɹk hˈɛlpt ðə hˈOl klˈæs lˈɜɹn əbˈWt ˈænt bəhˈAvjəɹ ænd hˈæbətˌæts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They even built a small ant farm in the classroom to observe (观察) the ant closely.",
+   "key": "b6cd59e6",
+   "text": "They even built a small ant farm in the classroom to observe the ant closely.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/b6cd59e6.opus",
+   "ps": "ðˌA ˈivən bˈɪlt ɐ smˈɔl ˈænt fˈɑɹm ɪn ðə klˈæsɹˌum tʊ əbzˈɜɹv ði ˈænt klˈOsli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Gradually, Rita's classmates became more and more interested in the ant project.",
+   "key": "dd53c31b",
+   "text": "Gradually, Rita's classmates became more and more interested in the ant project.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/dd53c31b.opus",
+   "ps": "ɡɹˈæʤəwəli , ɹˈiTəz klˈæsmˌAts bəkˈAm mˈɔɹ ænd mˈɔɹ ˈɪntɹəstᵻd ɪn ði ˈænt pɹˈɑʤˌɛkt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They started asking her questions and observing the ant's behavior themselves.",
+   "key": "16e2e33f",
+   "text": "They started asking her questions and observing the ant's behavior themselves.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/16e2e33f.opus",
+   "ps": "ðˌA stˈɑɹTᵻd ˈæskɪŋ hɜɹ kwˈɛsʧᵊnz ænd əbzˈɜɹvɪŋ ði ˈænts bəhˈAvjəɹ ðəmsˈɛlvz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Rita organized a presentation where she shared her findings with the whole school during the science fair.",
+   "key": "79143a28",
+   "text": "Rita organized a presentation where she shared her findings with the whole school during the science fair.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/79143a28.opus",
+   "ps": "ɹˈiTə ˈɔɹɡənˌIzd ɐ pɹˌɛzᵊntˈAʃən wˌɛɹ ʃi ʃˈɛɹd hɜɹ fˈIndɪŋz wɪð ðə hˈOl skˈul dˈʊɹɪŋ ðə sˈIəns fˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "At the end of the year, Rita's class was recognized as the best of the year.",
+   "key": "a6ea5be6",
+   "text": "At the end of the year, Rita's class was recognized as the best of the year.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/a6ea5be6.opus",
+   "ps": "ˌæt ði ˈɛnd ʌv ðə jˈɪɹ , ɹˈiTəz klˈæs wʌz ɹˈɛkəɡnˌIzd æz ðə bˈɛst ʌv ðə jˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Rita was as well praised for her hard work and how she turned a small task into something big.",
+   "key": "6b45e4a8",
+   "text": "Rita was as well praised for her hard work and how she turned a small task into something big.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/6b45e4a8.opus",
+   "ps": "ɹˈiTə wʌz æz wˈɛl pɹˈAzd fɔɹ hɜɹ hˈɑɹd wˈɜɹk ænd hˌW ʃi tˈɜɹnd ɐ smˈɔl tˈæsk ˈɪntu sˈʌmθˌɪŋ bˈɪɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Rita learned that every task, no matter how small, could make a big difference.",
+   "key": "2f229c7b",
+   "text": "Rita learned that every task, no matter how small, could make a big difference.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/2f229c7b.opus",
+   "ps": "ɹˈiTə lˈɜɹnd ðæt ˈɛvəɹi tˈæsk , nˈO mˈæTəɹ hˌW smˈɔl , kʊd mˌAk ɐ bˈɪɡ dˈɪfəɹəns ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She also learned that sometimes the most unexpected things can lead to great success.",
+   "key": "ff88a4cf",
+   "text": "She also learned that sometimes the most unexpected things can lead to great success.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/ff88a4cf.opus",
+   "ps": "ʃˌi ˈɔlsO lˈɜɹnd ðæt sˈʌmtˌImz ðə mˈOst ˌʌnəkspˈɛktᵻd θˈɪŋz kæn lˈid tə ɡɹˈAt səksˈɛs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "China's Guzi Economy",
+   "key": "6fd8d8fb",
+   "text": "China's Guzi Economy.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/6fd8d8fb.opus",
+   "ps": "ʧˈInəz ɡˌudzˈə ikˈɑnəmi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "More and more young people in China are turning to guzi.",
+   "key": "40137234",
+   "text": "More and more young people in China are turning to guzi.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/40137234.opus",
+   "ps": "mˈɔɹ ænd mˈɔɹ jˈʌŋ pˈipᵊl ɪn ʧˈInə ɑɹ tˈɜɹnɪŋ tə ɡˌudzˈə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Their spending on guzi is even benefiting the country's economy (经济).",
+   "key": "54fa9ec0",
+   "text": "Their spending on guzi is even benefiting the country's economy.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/54fa9ec0.opus",
+   "ps": "ðˌɛɹ spˈɛndɪŋ ˌɔn ɡˌudzˈə ɪz ˈivən bˈɛnɪfˌɪTɪŋ ðə kˈʌntɹiz ikˈɑnəmi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Guzi sounds like the English word \"goods\".",
+   "key": "b323b128",
+   "text": "Guzi sounds like the English word \"goods\".",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/b323b128.opus",
+   "ps": "ɡˌudzˈə sˈWndz lˈIk ði ˈɪŋɡlɪʃ wˈɜɹd “ ɡˈʊdz ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It means \"grain\" in Chinese.",
+   "key": "1e78e9ed",
+   "text": "It means \"grain\" in Chinese.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/1e78e9ed.opus",
+   "ps": "ˌɪt mˈinz “ ɡɹˈAn ” ɪn ʧˌInˈiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The term refers to products related to ACGN—anime (动漫), comics, games and novels.",
+   "key": "11f8f757",
+   "text": "The term refers to products related to ACGN, anime, comics, games and novels.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/11f8f757.opus",
+   "ps": "ðə tˈɜɹm ɹəfˈɜɹz tə pɹˈɑdˌʌkts ɹəlˈATᵻd tʊ ˌAsˌiʤˌiˈɛn , ˈænəmA , kˈɑmɪks , ɡˈAmz ænd nˈɑvᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Items include badges (徽章), cards, soft toys and more.",
+   "key": "e3c50668",
+   "text": "Items include badges, cards, soft toys and more.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/e3c50668.opus",
+   "ps": "ˈITəmz ɪnklˈud bˈæʤᵻz , kˈɑɹdz , sˈɔft tˈYz ænd mˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The act of buying these products is called \"eating grains\".",
+   "key": "c8220523",
+   "text": "The act of buying these products is called \"eating grains\".",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/c8220523.opus",
+   "ps": "ði ˈækt ʌv bˈIɪŋ ðiz pɹˈɑdˌʌkts ɪz kˈɔld “ ˈiTɪŋ ɡɹˈAnz ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "According to an earlier report, China's guzi economy is expected to continue to grow fast.",
+   "key": "4342db03",
+   "text": "According to an earlier report, China's guzi economy is expected to continue to grow fast.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/4342db03.opus",
+   "ps": "əkˈɔɹdɪŋ tə ɐn ˈɜɹliəɹ ɹəpˈɔɹt , ʧˈInəz ɡˌudzˈə ikˈɑnəmi ɪz ɪkspˈɛktᵻd tə kəntˈɪnju tə ɡɹˈO fˈæst ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Last year, it was worth 60 billion yuan.",
+   "key": "eb071484",
+   "text": "Last year, it was worth 60 billion yuan.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/eb071484.opus",
+   "ps": "lˈæst jˈɪɹ , ɪt wʌz wˈɜɹθ sˈɪksti bˈɪljən juˈɑn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "By 2026, the number will be around 110.1 billion.",
+   "key": "159e6a20",
+   "text": "By 2026, the number will be around 110.1 billion.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/159e6a20.opus",
+   "ps": "bˌI twˈɛnti twˈɛnti sˈɪks , ðə nˈʌmbəɹ wɪl bi əɹˈWnd wˈʌn hˈʌndɹəd tˈɛn pYnt wˈʌn bˈɪljən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Shops selling these products are springing up around the country.",
+   "key": "f6368375",
+   "text": "Shops selling these products are springing up around the country.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/f6368375.opus",
+   "ps": "ʃˈɑps sˈɛlɪŋ ðiz pɹˈɑdˌʌkts ɑɹ spɹˈɪŋɪŋ ˌʌp əɹˈWnd ðə kˈʌntɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They can be found in almost every shopping mall in the major cities.",
+   "key": "bfc65d16",
+   "text": "They can be found in almost every shopping mall in the major cities.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/bfc65d16.opus",
+   "ps": "ðˌA kæn bi fˈWnd ɪn ˈɔlmOst ˈɛvəɹi ʃˈɑpɪŋ mˈɔl ɪn ðə mˈAʤəɹ sˈɪTiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Some malls even have whole floors for these products.",
+   "key": "8eb9febc",
+   "text": "Some malls even have whole floors for these products.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/8eb9febc.opus",
+   "ps": "sˌʌm mˈɔlz ˈivən hæv hˈOl flˈɔɹz fɔɹ ðiz pɹˈɑdˌʌkts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Guzi stores are usually filled with beautifully designed products.",
+   "key": "574b3f0e",
+   "text": "Guzi stores are usually filled with beautifully designed products.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/574b3f0e.opus",
+   "ps": "ɡˌudzˈə stˈɔɹz ɑɹ jˈuʒəwəli fˈɪld wɪð bjˈuTəfəli dəzˈInd pɹˈɑdˌʌkts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Walking into such a store feels like entering a romantic ideal world,\" said a young girl from Beijing.",
+   "key": "4c5bf3fe",
+   "text": "\"Walking into such a store feels like entering a romantic ideal world,\" said a young girl from Beijing.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/4c5bf3fe.opus",
+   "ps": "“ wˈɔkɪŋ ˈɪntu sˈʌʧ ɐ stˈɔɹ fˈilz lˈIk ˈɛntəɹɪŋ ɐ ɹOmˈæntɪk Idˈiᵊl wˈɜɹld , ” sˈɛd ɐ jˈʌŋ ɡˈɜɹl fɹʌm bˌAʤˈɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Shoppers must often search a while before they find their favorite item.",
+   "key": "b32c2135",
+   "text": "Shoppers must often search a while before they find their favorite item.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/b32c2135.opus",
+   "ps": "ʃˈɑpəɹz mˈʌst ˈɔfᵊn sˈɜɹʧ ɐ wˌIl bəfˈɔɹ ðA fˈInd ðɛɹ fˈAvəɹət ˈITəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Finding what they want is always a big surprise.",
+   "key": "19f81227",
+   "text": "Finding what they want is always a big surprise.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/19f81227.opus",
+   "ps": "fˈIndɪŋ wˌʌt ðA wˈɑnt ɪz ˈɔlwˌAz ɐ bˈɪɡ səɹpɹˈIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Most young people are buying guzi for comfort.",
+   "key": "48e64555",
+   "text": "Most young people are buying guzi for comfort.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/48e64555.opus",
+   "ps": "mˈOst jˈʌŋ pˈipᵊl ɑɹ bˈIɪŋ ɡˌudzˈə fɔɹ kˈʌmfəɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"These items help me get through my busier days.",
+   "key": "501f8335",
+   "text": "\"These items help me get through my busier days.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/501f8335.opus",
+   "ps": "“ ðˌiz ˈITəmz hˈɛlp mˌi ɡɛt θɹu mI bˈɪziəɹ dˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They also allow me not to focus on my worries (about my studies),\" said a college student in Chongqing.",
+   "key": "bc54c759",
+   "text": "They also allow me not to focus on my worries (about my studies),\" said a college student in Chongqing.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/bc54c759.opus",
+   "ps": "ðˌA ˈɔlsO əlˈW mˌi nˌɑt tə fˈOkəs ˌɔn mI wˈɜɹiz ( əbˈWt mI stˈʌdiz ) , ” sˈɛd ɐ kˈɑlɪʤ stˈudᵊnt ɪn ʧˌʊŋʧˈɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The guzi industry is rising as the \"friendship recession (衰退)\" becomes a growing problem in China.",
+   "key": "bd8005bf",
+   "text": "The guzi industry is rising as the \"friendship recession\" becomes a growing problem in China.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/bd8005bf.opus",
+   "ps": "ðə ɡˌudzˈə ˈɪndəstɹi ɪz ɹˈIzɪŋ æz ðə “ fɹˈɛndʃˌɪp ɹəsˈɛʃən ” bəkˈʌmz ɐ ɡɹˈOɪŋ pɹˈɑbləm ɪn ʧˈInə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It's reported that young people have an average of 2.5 close friends.",
+   "key": "b470cf48",
+   "text": "It's reported that young people have an average of 2.5 close friends.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/b470cf48.opus",
+   "ps": "ˌɪts ɹəpˈɔɹTᵻd ðæt jˈʌŋ pˈipᵊl hæv ɐn ˈævəɹɪʤ ʌv tˈu pYnt fˈIv klˈOs fɹˈɛndz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They want to find new ways to form relationships.",
+   "key": "d6939f75",
+   "text": "They want to find new ways to form relationships.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/d6939f75.opus",
+   "ps": "ðˌA wˈɑnt tə fˈInd nˈu wˈAz tə fˈɔɹm ɹəlˈAʃənʃˌɪps ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Guzi culture is taking advantage of this.",
+   "key": "a8965bde",
+   "text": "Guzi culture is taking advantage of this.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/a8965bde.opus",
+   "ps": "ɡˌudzˈə kˈʌlʧəɹ ɪz tˈAkɪŋ ədvˈæntɪʤ ʌv ðˈɪs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Guzi stores offer real-life spaces for young people to meet people with similar interests.",
+   "key": "a9f91ced",
+   "text": "Guzi stores offer real-life spaces for young people to meet people with similar interests.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/a9f91ced.opus",
+   "ps": "ɡˌudzˈə stˈɔɹz ˈɔfəɹ ɹˌiᵊllˈIf spˈAsᵻz fɔɹ jˈʌŋ pˈipᵊl tə mˈit pˈipᵊl wɪð sˈɪmᵊləɹ ˈɪntɹəsts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "By drawing young shoppers to physical stores (实体店), the guzi industry is also bringing new life into China's retail business (零售业).",
+   "key": "135b2be5",
+   "text": "By drawing young shoppers to physical stores, the guzi industry is also bringing new life into China's retail business.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/135b2be5.opus",
+   "ps": "bˌI dɹˈɔɪŋ jˈʌŋ ʃˈɑpəɹz tə fˈɪzəkᵊl stˈɔɹz , ðə ɡˌudzˈə ˈɪndəstɹi ɪz ˈɔlsO bɹˈɪŋɪŋ nˈu lˈIf ˈɪntu ʧˈInəz ɹˈitˌAl bˈɪznəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Solar Energy: A Brighter Future",
+   "key": "3e99e50d",
+   "text": "Solar Energy: A Brighter Future.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/3e99e50d.opus",
+   "ps": "sˈOləɹ ˈɛnəɹʤi : ɐ bɹˈITəɹ fjˈuʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For centuries, humans have relied on fossil fuels like coal and oil for energy.",
+   "key": "0a59ea4b",
+   "text": "For centuries, humans have relied on fossil fuels like coal and oil for energy.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/0a59ea4b.opus",
+   "ps": "fˌɔɹ sˈɛnʧəɹiz , hjˈumənz hæv ɹᵻlˈId ˌɔn fˈɑsᵊl fjˈuᵊlz lˈIk kˈOl ænd ˈYl fɔɹ ˈɛnəɹʤi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, these resources are not only limited but also cause severe environmental problems, such as air pollution and climate change.",
+   "key": "18cdef3a",
+   "text": "However, these resources are not only limited but also cause severe environmental problems, such as air pollution and climate change.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/18cdef3a.opus",
+   "ps": "hWˈɛvəɹ , ðiz ɹˈisˌɔɹsᵻz ɑɹ nˌɑt ˈOnli lˈɪməTᵻd bˌʌt ˈɔlsO kˈɔz səvˈɪɹ ənvˌIɹənmˈɛntᵊl pɹˈɑbləmz , sˈʌʧ æz ˈɛɹ pəlˈuʃən ænd klˈImət ʧˈAnʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Today, solar energy is becoming a key solution to these challenges, offering a cleaner and more sustainable (可持续的) future.",
+   "key": "f3c352c2",
+   "text": "Today, solar energy is becoming a key solution to these challenges, offering a cleaner and more sustainable future.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/f3c352c2.opus",
+   "ps": "tədˈA , sˈOləɹ ˈɛnəɹʤi ɪz bəkˈʌmɪŋ ɐ kˈi səlˈuʃən tə ðiz ʧˈælənʤᵻz , ˈɔfəɹɪŋ ɐ klˈinəɹ ænd mˈɔɹ səstˈAnəbᵊl fjˈuʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Solar panels (太阳能板) use sunlight to produce electricity.",
+   "key": "e8222de2",
+   "text": "Solar panels use sunlight to produce electricity.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/e8222de2.opus",
+   "ps": "sˈOləɹ pˈænᵊlz jˈuz sˈʌnlˌIt tə pɹədˈus əlˌɛktɹˈɪsəTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In recent years, technology has greatly improved their efficiency and flexibility.",
+   "key": "30247ef2",
+   "text": "In recent years, technology has greatly improved their efficiency and flexibility.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/30247ef2.opus",
+   "ps": "ɪn ɹˈisᵊnt jˈɪɹz , tɛknˈɑləʤi hæz ɡɹˈAtli ɪmpɹˈuvd ðɛɹ əfˈɪʃənsi ænd flˌɛksəbˈɪləTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For example, China's \"Sunlight Tower\" project uses advanced mirrors to focus sunlight onto a central tower, generating (产生) heat that can be stored in molten salt (熔盐) and used to produce electricity even at night.",
+   "key": "0df9eabb",
+   "text": "For example, China's \"Sunlight Tower\" project uses advanced mirrors to focus sunlight onto a central tower, generating heat that can be stored in molten salt and used to produce electricity even at night.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/0df9eabb.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , ʧˈInəz “ sˈʌnlˌIt tˈWəɹ ” pɹˈɑʤˌɛkt jˈuzᵻz ədvˈænst mˈɪɹəɹz tə fˈOkəs sˈʌnlˌIt ˈɑntˌu ɐ sˈɛntɹəl tˈWəɹ , ʤˈɛnəɹˌATɪŋ hˈit ðæt kæn bi stˈɔɹd ɪn mˈOltᵊn sˈɔlt ænd jˈuzd tə pɹədˈus əlˌɛktɹˈɪsəTi ˈivən æt nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This innovation helps solve the problem of unstable energy supply caused by cloudy days or nighttime.",
+   "key": "7776a8d6",
+   "text": "This innovation helps solve the problem of unstable energy supply caused by cloudy days or nighttime.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/7776a8d6.opus",
+   "ps": "ðˌɪs ˌɪnəvˈAʃən hˈɛlps sˈɑlv ðə pɹˈɑbləm ʌv ˌʌnstˈAbᵊl ˈɛnəɹʤi səplˈI kˈɔzd bI klˈWdi dˈAz ɔɹ nˈIttˌIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Despite its advantages, solar energy still faces challenges.",
+   "key": "05220ad6",
+   "text": "Despite its advantages, solar energy still faces challenges.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/05220ad6.opus",
+   "ps": "dəspˈIt ɪts ədvˈæntɪʤᵻz , sˈOləɹ ˈɛnəɹʤi stˈɪl fˈAsᵻz ʧˈælənʤᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In the past, solar panels were expensive, took up large space, and worked poorly in low light.",
+   "key": "57e541f5",
+   "text": "In the past, solar panels were expensive, took up large space, and worked poorly in low light.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/57e541f5.opus",
+   "ps": "ɪn ðə pˈæst , sˈOləɹ pˈænᵊlz wɜɹ ɪkspˈɛnsɪv , tˈʊk ˌʌp lˈɑɹʤ spˈAs , ænd wˈɜɹkt pˈʊɹli ɪn lˈO lˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Now, scientists have developed thinner, cheaper panels that can even be placed on windows or curved surfaces.",
+   "key": "46d4151e",
+   "text": "Now, scientists have developed thinner, cheaper panels that can even be placed on windows or curved surfaces.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/46d4151e.opus",
+   "ps": "nˈW , sˈIəntɪsts hæv dəvˈɛləpt θˈɪnəɹ , ʧˈipəɹ pˈænᵊlz ðæt kæn ˈivən bi plˈAst ˌɔn wˈɪndOz ɔɹ kˈɜɹvd sˈɜɹfəsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Some new designs can capture sunlight reflected from clouds, improving efficiency (效率).",
+   "key": "0fe649b8",
+   "text": "Some new designs can capture sunlight reflected from clouds, improving efficiency.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/0fe649b8.opus",
+   "ps": "sˌʌm nˈu dəzˈInz kæn kˈæpʧəɹ sˈʌnlˌIt ɹəflˈɛktᵻd fɹʌm klˈWdz , ɪmpɹˈuvɪŋ əfˈɪʃənsi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, many people still doubt its reliability.",
+   "key": "b6e3f1c3",
+   "text": "However, many people still doubt its reliability.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/b6e3f1c3.opus",
+   "ps": "hWˈɛvəɹ , mˈɛni pˈipᵊl stˈɪl dˈWt ɪts ɹəlˌIəbˈɪləTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Why is solar energy so popular?",
+   "key": "6516a5d6",
+   "text": "Why is solar energy so popular?",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/6516a5d6.opus",
+   "ps": "wˌI ɪz sˈOləɹ ˈɛnəɹʤi sˌO pˈɑpjələɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "First, it is clean and green.",
+   "key": "fc1973bb",
+   "text": "First, it is clean and green.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/fc1973bb.opus",
+   "ps": "fˈɜɹst , ɪt ɪz klˈin ænd ɡɹˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Unlike fossil fuels, it doesn't release harmful gases like CO2.",
+   "key": "05dc39d3",
+   "text": "Unlike fossil fuels, it doesn't release harmful gases like CO2.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/05dc39d3.opus",
+   "ps": "ˌʌnlˈIk fˈɑsᵊl fjˈuᵊlz , ɪt dˈʌzᵊnt ɹəlˈis hˈɑɹmfᵊl ɡˈæsᵻz lˈIk kˈO tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Second, sunlight is available almost everywhere.",
+   "key": "1cd816d0",
+   "text": "Second, sunlight is available almost everywhere.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/1cd816d0.opus",
+   "ps": "sˈɛkənd , sˈʌnlˌIt ɪz əvˈAləbᵊl ˈɔlmOst ˈɛvɹiwˌɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Even in cloudy regions, modern panels can produce enough power for daily needs.",
+   "key": "9ebaf0f3",
+   "text": "Even in cloudy regions, modern panels can produce enough power for daily needs.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/9ebaf0f3.opus",
+   "ps": "ˈivən ɪn klˈWdi ɹˈiʤᵊnz , mˈɑdəɹn pˈænᵊlz kæn pɹədˈus ɪnˈʌf pˈWəɹ fɔɹ dˈAli nˈidz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Studies show that covering just 1% of deserts with solar panels could meet global electricity demands.",
+   "key": "d09bc59c",
+   "text": "Studies show that covering just 1% of deserts with solar panels could meet global electricity demands.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/d09bc59c.opus",
+   "ps": "stˈʌdiz ʃˈO ðæt kˈʌvəɹɪŋ ʤˈʌst wˈʌn pəɹsˈɛnt ʌv dˈɛzəɹts wɪð sˈOləɹ pˈænᵊlz kʊd mˈit ɡlˈObᵊl əlˌɛktɹˈɪsəTi dəmˈændz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Solar energy is now widely used in homes, schools, and vehicles.",
+   "key": "569864a1",
+   "text": "Solar energy is now widely used in homes, schools, and vehicles.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/569864a1.opus",
+   "ps": "sˈOləɹ ˈɛnəɹʤi ɪz nˈW wˈIdli jˈuzd ɪn hˈOmz , skˈulz , ænd vˈiəkᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Some countries, like Germany and Japan, get over 10% of their electricity from solar power.",
+   "key": "b1b8f3a4",
+   "text": "Some countries, like Germany and Japan, get over 10% of their electricity from solar power.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/b1b8f3a4.opus",
+   "ps": "sˌʌm kˈʌntɹiz , lˈIk ʤˈɜɹməni ænd ʤəpˈæn , ɡɛt ˈOvəɹ tˈɛn pəɹsˈɛnt ʌv ðɛɹ əlˌɛktɹˈɪsəTi fɹʌm sˈOləɹ pˈWəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In China, the world's largest solar farm in Qinghai Province powers millions of homes.",
+   "key": "e7f05c95",
+   "text": "In China, the world's largest solar farm in Qinghai Province powers millions of homes.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/e7f05c95.opus",
+   "ps": "ɪn ʧˈInə , ðə wˈɜɹldz lˈɑɹʤᵻst sˈOləɹ fˈɑɹm ɪn ʧˌɪŋhˈI pɹˈɑvᵊns pˈWəɹz mˈɪljənz ʌv hˈOmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "With further research, solar technology could become cheaper and more efficient, possibly replacing fossil fuels completely in the future.",
+   "key": "d4484088",
+   "text": "With further research, solar technology could become cheaper and more efficient, possibly replacing fossil fuels completely in the future.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/d4484088.opus",
+   "ps": "wˌɪð fˈɜɹðəɹ ɹˈisˌɜɹʧ , sˈOləɹ tɛknˈɑləʤi kʊd bəkˈʌm ʧˈipəɹ ænd mˈɔɹ əfˈɪʃənt , pˈɑsəbli ɹᵻplˈAsɪŋ fˈɑsᵊl fjˈuᵊlz kəmplˈitli ɪn ðə fjˈuʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Why Do Cats Love Boxes?",
+   "key": "ddca4b15",
+   "text": "Why Do Cats Love Boxes?",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/ddca4b15.opus",
+   "ps": "wˌI dˈu kˈæts lˈʌv bˈɑksᵻz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Many cats like empty shoe boxes or packing boxes.",
+   "key": "fa057338",
+   "text": "Many cats like empty shoe boxes or packing boxes.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/fa057338.opus",
+   "ps": "mˈɛni kˈæts lˈIk ˈɛmpti ʃˈu bˈɑksᵻz ɔɹ pˈækɪŋ bˈɑksᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When there are such boxes in the house, they often become the cats' favorite places.",
+   "key": "3e285027",
+   "text": "When there are such boxes in the house, they often become the cats' favorite places.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/3e285027.opus",
+   "ps": "wˌɛn ðɛɹ ɑɹ sˈʌʧ bˈɑksᵻz ɪn ðə hˈWs , ðA ˈɔfᵊn bəkˈʌm ðə kˈæts fˈAvəɹət plˈAsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This is the case with my cat, Molly.",
+   "key": "18aa5cbd",
+   "text": "This is the case with my cat, Molly.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/18aa5cbd.opus",
+   "ps": "ðˌɪs ɪz ðə kˈAs wɪð mI kˈæt , mˈɑli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I bought her an expensive cat house, but she still prefers to stay in an old box.",
+   "key": "59b8acfc",
+   "text": "I bought her an expensive cat house, but she still prefers to stay in an old box.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/59b8acfc.opus",
+   "ps": "ˌI bˈɔt hɜɹ ɐn ɪkspˈɛnsɪv kˈæt hˈWs , bˌʌt ʃi stˈɪl pɹifˈɜɹz tə stˈA ɪn ɐn ˈOld bˈɑks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Why is this?",
+   "key": "8d217e42",
+   "text": "Why is this?",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/8d217e42.opus",
+   "ps": "wˌI ɪz ðˈɪs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What's so special about this box?",
+   "key": "b833d27d",
+   "text": "What's so special about this box?",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/b833d27d.opus",
+   "ps": "wˌʌts sˌO spˈɛʃᵊl əbˈWt ðɪs bˈɑks ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In fact, cats tend to love boxes of all shapes and sizes.",
+   "key": "e4da0057",
+   "text": "In fact, cats tend to love boxes of all shapes and sizes.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/e4da0057.opus",
+   "ps": "ɪn fˈækt , kˈæts tˈɛnd tə lˈʌv bˈɑksᵻz ʌv ˈɔl ʃˈAps ænd sˈIzᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Honestly, you should try it.",
+   "key": "1bb807ab",
+   "text": "Honestly, you should try it.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/1bb807ab.opus",
+   "ps": "ˈɑnəstli , ju ʃˌʊd tɹˈI ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Just drop a box in front of them.",
+   "key": "3c0dd11f",
+   "text": "Just drop a box in front of them.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/3c0dd11f.opus",
+   "ps": "ʤˈʌst dɹˈɑp ɐ bˈɑks ɪn fɹˈʌnt ʌv ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The next thing you will see is real happiness on your cat's face.",
+   "key": "05ebcc67",
+   "text": "The next thing you will see is real happiness on your cat's face.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/05ebcc67.opus",
+   "ps": "ðə nˈɛkst θˈɪŋ ju wɪl sˈi ɪz ɹˈiᵊl hˈæpinəs ˌɔn jʊɹ kˈæts fˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "One reason is that cats are predators (捕食性动物) by nature.",
+   "key": "228cc946",
+   "text": "One reason is that cats are predators by nature.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/228cc946.opus",
+   "ps": "wˈʌn ɹˈizᵊn ɪz ðæt kˈæts ɑɹ pɹˈɛdəTəɹz bI nˈAʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This is why they prefer to be covered on all sides.",
+   "key": "7f311191",
+   "text": "This is why they prefer to be covered on all sides.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/7f311191.opus",
+   "ps": "ðˌɪs ɪz wˌI ðA pɹifˈɜɹ tə bi kˈʌvəɹd ˌɔn ˈɔl sˈIdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This helps them to catch their food.",
+   "key": "9382feaf",
+   "text": "This helps them to catch their food.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/9382feaf.opus",
+   "ps": "ðˌɪs hˈɛlps ðˌɛm tə kˈæʧ ðɛɹ fˈud ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Of course, they are not going to attack (攻击) someone every time they are playing around in a box.",
+   "key": "a6ebf672",
+   "text": "Of course, they are not going to attack someone every time they are playing around in a box.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/a6ebf672.opus",
+   "ps": "ˌʌv kˈɔɹs , ðA ɑɹ nˌɑt ɡˈOɪŋ tʊ ətˈæk sˈʌmwˌʌn ˈɛvəɹi tˈIm ðA ɑɹ plˈAɪŋ əɹˈWnd ɪn ɐ bˈɑks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But it's their natural behavior to act this way.",
+   "key": "f263d2aa",
+   "text": "But it's their natural behavior to act this way.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/f263d2aa.opus",
+   "ps": "bˌʌt ɪts ðɛɹ nˈæʧəɹᵊl bəhˈAvjəɹ tʊ ˈækt ðɪs wˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Another explanation is about how cats deal with stress.",
+   "key": "2c389a23",
+   "text": "Another explanation is about how cats deal with stress.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/2c389a23.opus",
+   "ps": "ənˈʌðəɹ ˌɛksplənˈAʃən ɪz əbˈWt hˌW kˈæts dˈil wɪð stɹˈɛs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Cats are very poor at facing difficult situations.",
+   "key": "2eb5e0f8",
+   "text": "Cats are very poor at facing difficult situations.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/2eb5e0f8.opus",
+   "ps": "kˈæts ɑɹ vˈɛɹi pˈʊɹ æt fˈAsɪŋ dˈɪfəkəlt sˌɪʧəwˈAʃənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They find it easier to simply run away instead.",
+   "key": "2e1c17b2",
+   "text": "They find it easier to simply run away instead.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/2e1c17b2.opus",
+   "ps": "ðˌA fˈInd ɪt ˈiziəɹ tə sˈɪmpli ɹˈʌn əwˈA ɪnstˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A box offers them the opportunity to run away from the outside world.",
+   "key": "5825e2c8",
+   "text": "A box offers them the opportunity to run away from the outside world.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/5825e2c8.opus",
+   "ps": "ɐ bˈɑks ˈɔfəɹz ðˌɛm ði ˌɑpəɹtˈunəTi tə ɹˈʌn əwˈA fɹʌm ði ˌWtsˈId wˈɜɹld ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Staying in a small box gives them a sense of safety.",
+   "key": "6e6ce22c",
+   "text": "Staying in a small box gives them a sense of safety.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/6e6ce22c.opus",
+   "ps": "stˈAɪŋ ɪn ɐ smˈɔl bˈɑks ɡˈɪvz ðˌɛm ɐ sˈɛns ʌv sˈAfti ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Claudia Vinke, a Dutch (荷兰的) scientist, did a study about the stress levels of cats.",
+   "key": "2d5614b4",
+   "text": "Claudia Vinke, a Dutch scientist, did a study about the stress levels of cats.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/2d5614b4.opus",
+   "ps": "klˈɔdiə vˈɪŋk , ɐ dˈʌʧ sˈIəntɪst , dˈɪd ɐ stˈʌdi əbˈWt ðə stɹˈɛs lˈɛvᵊlz ʌv kˈæts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She first divided many cats into two groups.",
+   "key": "ae6eb046",
+   "text": "She first divided many cats into two groups.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/ae6eb046.opus",
+   "ps": "ʃˌi fˈɜɹst dəvˈIdᵻd mˈɛni kˈæts ˈɪntu tˈu ɡɹˈups ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She gave the first group empty boxes and not the other.",
+   "key": "542d9131",
+   "text": "She gave the first group empty boxes and not the other.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/542d9131.opus",
+   "ps": "ʃˌi ɡˈAv ðə fˈɜɹst ɡɹˈup ˈɛmpti bˈɑksᵻz ænd nˌɑt ði ˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Then, she let both groups of cats stay with strangers.",
+   "key": "2adca7ac",
+   "text": "Then, she let both groups of cats stay with strangers.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/2adca7ac.opus",
+   "ps": "ðˈɛn , ʃi lˈɛt bˈOθ ɡɹˈups ʌv kˈæts stˈA wɪð stɹˈAnʤəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After several experiments, she found that the cats in the first group were more friendly and comfortable with the people around them.",
+   "key": "68f4e158",
+   "text": "After several experiments, she found that the cats in the first group were more friendly and comfortable with the people around them.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/68f4e158.opus",
+   "ps": "ˈæftəɹ sˈɛvəɹəl ɪkspˈɛɹəmənts , ʃi fˈWnd ðæt ðə kˈæts ɪn ðə fˈɜɹst ɡɹˈup wɜɹ mˈɔɹ fɹˈɛndli ænd kˈʌmfəɹTəbᵊl wɪð ðə pˈipᵊl əɹˈWnd ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Therefore, it could be said that the cats got comfort and safety from being able to stay in the boxes.",
+   "key": "0d7c23df",
+   "text": "Therefore, it could be said that the cats got comfort and safety from being able to stay in the boxes.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/0d7c23df.opus",
+   "ps": "ðˈɛɹfˌɔɹ , ɪt kʊd bi sˈɛd ðæt ðə kˈæts ɡɑt kˈʌmfəɹt ænd sˈAfti fɹʌm bˈiɪŋ ˈAbᵊl tə stˈA ɪn ðə bˈɑksᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It should be noted that not all cats love boxes.",
+   "key": "839ece39",
+   "text": "It should be noted that not all cats love boxes.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/839ece39.opus",
+   "ps": "ˌɪt ʃˌʊd bi nˈOTᵻd ðæt nˌɑt ˈɔl kˈæts lˈʌv bˈɑksᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But for most cats that do, these are some of the most widely believed reasons for why this is so.",
+   "key": "1ca98d27",
+   "text": "But for most cats that do, these are some of the most widely believed reasons for why this is so.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/1ca98d27.opus",
+   "ps": "bˌʌt fɔɹ mˈOst kˈæts ðæt dˈu , ðiz ɑɹ sˌʌm ʌv ðə mˈOst wˈIdli bəlˈivd ɹˈizᵊnz fɔɹ wˌI ðɪs ɪz sˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Time to go now.",
+   "key": "06fc6c25",
+   "text": "Time to go now.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/06fc6c25.opus",
+   "ps": "tˈIm tə ɡˌO nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Molly is calling me to feed her.",
+   "key": "12452a04",
+   "text": "Molly is calling me to feed her.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/12452a04.opus",
+   "ps": "mˈɑli ɪz kˈɔlɪŋ mˌi tə fˈid hˌɜɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Meow!",
+   "key": "c7b5ddf4",
+   "text": "Meow!",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/c7b5ddf4.opus",
+   "ps": "miˈW !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Summer Camp Inquiry",
+   "key": "1d6081e0",
+   "text": "Summer Camp Inquiry.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/1d6081e0.opus",
+   "ps": "sˈʌməɹ kˈæmp ˈɪnkwˌIɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Li Hua: Excuse me.",
+   "key": "85205543",
+   "text": "Li Hua: Excuse me.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/85205543.opus",
+   "ps": "lˈi hwˈɑ : ɪkskjˈuz mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jack: Yes, how can I help you?",
+   "key": "7e18b9c3",
+   "text": "Jack: Yes, how can I help you?",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/7e18b9c3.opus",
+   "ps": "ʤˈæk : jˈɛs , hˌW kæn ˌI hˈɛlp ju ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Li Hua: I need some information about the summer camp.",
+   "key": "e09ae37b",
+   "text": "Li Hua: I need some information about the summer camp.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/e09ae37b.opus",
+   "ps": "lˈi hwˈɑ : ˌI nˈid sˌʌm ˌɪnfəɹmˈAʃən əbˈWt ðə sˈʌməɹ kˈæmp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jack: OK. The camp will help children learn about themselves and get close to nature.",
+   "key": "58ae8bc8",
+   "text": "Jack: OK. The camp will help children learn about themselves and get close to nature.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/58ae8bc8.opus",
+   "ps": "ʤˈæk : ˌOkˈA . ðə kˈæmp wɪl hˈɛlp ʧˈɪldɹᵊn lˈɜɹn əbˈWt ðəmsˈɛlvz ænd ɡɛt klˈOs tə nˈAʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Li Hua: It is wonderful. And how long does it last?",
+   "key": "0872ce25",
+   "text": "Li Hua: It is wonderful. And how long does it last?",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/0872ce25.opus",
+   "ps": "lˈi hwˈɑ : ˌɪt ɪz wˈʌndəɹfᵊl . ˌænd hˌW lˈɔŋ dˈʌz ɪt lˈæst ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jack: Three weeks, starting from the beginning of July.",
+   "key": "691f82d4",
+   "text": "Jack: Three weeks, starting from the beginning of July.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/691f82d4.opus",
+   "ps": "ʤˈæk : θɹˈi wˈiks , stˈɑɹTɪŋ fɹʌm ðə bəɡˈɪnɪŋ ʌv ʤəlˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Li Hua: How many students are there in each group?",
+   "key": "dcc495e3",
+   "text": "Li Hua: How many students are there in each group?",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/dcc495e3.opus",
+   "ps": "lˈi hwˈɑ : hˌW mˈɛni stˈudᵊnts ɑɹ ðɛɹ ɪn ˈiʧ ɡɹˈup ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jack: There are eight students. They can easily make new friends in small groups.",
+   "key": "803fd511",
+   "text": "Jack: There are eight students. They can easily make new friends in small groups.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/803fd511.opus",
+   "ps": "ʤˈæk : ðˌɛɹ ɑɹ ˈAt stˈudᵊnts . ðˌA kæn ˈizᵊli mˌAk nˈu fɹˈɛndz ɪn smˈɔl ɡɹˈups ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Li Hua: Great! Do you plan different activities?",
+   "key": "eb0147e4",
+   "text": "Li Hua: Great! Do you plan different activities?",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/eb0147e4.opus",
+   "ps": "lˈi hwˈɑ : ɡɹˈAt ! dˈu ju plˈæn dˈɪfəɹənt æktˈɪvəTiz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jack: Yes, of course. Students can take part in different activities to learn something new.",
+   "key": "da4a7565",
+   "text": "Jack: Yes, of course. Students can take part in different activities to learn something new.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/da4a7565.opus",
+   "ps": "ʤˈæk : jˈɛs , ʌv kˈɔɹs . stˈudᵊnts kæn tˈAk pˈɑɹt ɪn dˈɪfəɹənt æktˈɪvəTiz tə lˈɜɹn sˈʌmθˌɪŋ nˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Li Hua: Sounds good. Summer camping is really good to help children grow up.",
+   "key": "137f8fae",
+   "text": "Li Hua: Sounds good. Summer camping is really good to help children grow up.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/137f8fae.opus",
+   "ps": "lˈi hwˈɑ : sˈWndz ɡˈʊd . sˈʌməɹ kˈæmpɪŋ ɪz ɹˈiᵊli ɡˈʊd tə hˈɛlp ʧˈɪldɹᵊn ɡɹˈO ˌʌp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jack: That's true.",
+   "key": "973e80c5",
+   "text": "Jack: That's true.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/973e80c5.opus",
+   "ps": "ʤˈæk : ðˈæts tɹˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "New Technologies in the 2024 Spring Festival Gala",
+   "key": "f7c133dd",
+   "text": "New Technologies in the 2024 Spring Festival Gala.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/f7c133dd.opus",
+   "ps": "nˈu tɛknˈɑləʤiz ɪn ðə twˈɛnti twˈɛnti fˈɔɹ spɹˈɪŋ fˈɛstəvᵊl ɡˈAlə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Have you watched the 2024 Spring Festival Gala (春晚)?",
+   "key": "157eb375",
+   "text": "Have you watched the 2024 Spring Festival Gala?",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/157eb375.opus",
+   "ps": "hˌæv ju wˈɑʧt ðə twˈɛnti twˈɛnti fˈɔɹ spɹˈɪŋ fˈɛstəvᵊl ɡˈAlə ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Did you notice that some new technologies were used in the Gala?",
+   "key": "e25481b2",
+   "text": "Did you notice that some new technologies were used in the Gala?",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/e25481b2.opus",
+   "ps": "dˈɪd ju nˈOTəs ðæt sˌʌm nˈu tɛknˈɑləʤiz wɜɹ jˈuzd ɪn ðə ɡˈAlə ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "One of the most surprising things in the Gala was that Li Bai, a great Chinese poet from the Tang Dynasty, appeared at the event.",
+   "key": "9e598aa7",
+   "text": "One of the most surprising things in the Gala was that Li Bai, a great Chinese poet from the Tang Dynasty, appeared at the event.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/9e598aa7.opus",
+   "ps": "wˈʌn ʌv ðə mˈOst səɹpɹˈIzɪŋ θˈɪŋz ɪn ðə ɡˈAlə wʌz ðæt lˈi bˈI , ɐ ɡɹˈAt ʧˌInˈiz pˈOət fɹʌm ðə tˈɑŋ dˈInəsti , əpˈɪɹd æt ði əvˈɛnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Thanks to the Extended Reality (XR) and Virtual Production (VP) (扩展现实和虚拟制作) technologies, Li Bai could have a chance to \"come\" to Xi'an and take part in this great show.",
+   "key": "b434a25a",
+   "text": "Thanks to the Extended Reality (XR) and Virtual Production (VP) technologies, Li Bai could have a chance to \"come\" to Xi'an and take part in this great show.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/b434a25a.opus",
+   "ps": "θˈæŋks tə ði ɪkstˈɛndᵻd ɹiˈæləTi ( ˌɛksˈɑɹ ) ænd vˈɜɹʧəwəl pɹədˈʌkʃən ( vˌipˈi ) tɛknˈɑləʤiz , lˈi bˈI kʊd hæv ɐ ʧˈæns tə “ kˈʌm ” tʊ ʃˌiˈɑn ænd tˈAk pˈɑɹt ɪn ðɪs ɡɹˈAt ʃˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The two technologies helped to make the virtual picture of Li true and achieved a perfect match with the real world.",
+   "key": "0055f0e1",
+   "text": "The two technologies helped to make the virtual picture of Li true and achieved a perfect match with the real world.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/0055f0e1.opus",
+   "ps": "ðə tˈu tɛknˈɑləʤiz hˈɛlpt tə mˌAk ðə vˈɜɹʧəwəl pˈɪkʧəɹ ʌv lˈi tɹˈu ænd əʧˈivd ɐ pˈɜɹfəkt mˈæʧ wɪð ðə ɹˈiᵊl wˈɜɹld ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "People could see the poet walking in the local street, flying high in the night sky and standing on the top of ancient buildings saying his famous line from a poem \"the water of the Yellow River comes from the sky\".",
+   "key": "8bf3564d",
+   "text": "People could see the poet walking in the local street, flying high in the night sky and standing on the top of ancient buildings saying his famous line from a poem \"the water of the Yellow River comes from the sky\".",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/8bf3564d.opus",
+   "ps": "pˈipᵊl kʊd sˈi ðə pˈOət wˈɔkɪŋ ɪn ðə lˈOkəl stɹˈit , flˈIɪŋ hˈI ɪn ðə nˈIt skˈI ænd stˈændɪŋ ˌɔn ðə tˈɑp ʌv ˈAnʧənt bˈɪldɪŋz sˈAɪŋ hɪz fˈAməs lˈIn fɹʌm ɐ pˈOəm “ ðə wˈɔTəɹ ʌv ðə jˈɛlO ɹˈɪvəɹ kˈʌmz fɹʌm ðə skˈI ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "During the show, people also sang poems together with Li Bai.",
+   "key": "1c38202c",
+   "text": "During the show, people also sang poems together with Li Bai.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/1c38202c.opus",
+   "ps": "dˈʊɹɪŋ ðə ʃˈO , pˈipᵊl ˈɔlsO sˈæŋ pˈOəmz təɡˈɛðəɹ wɪð lˈi bˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In a performance called \"Koi Fish (锦鲤)\", with the technology system of XR, the whole hall was made into a world under the water.",
+   "key": "05086ff5",
+   "text": "In a performance called \"Koi Fish\", with the technology system of XR, the whole hall was made into a world under the water.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/05086ff5.opus",
+   "ps": "ɪn ɐ pəɹfˈɔɹməns kˈɔld “ kˈY fˈɪʃ ” , wɪð ðə tɛknˈɑləʤi sˈɪstəm ʌv ˌɛksˈɑɹ , ðə hˈOl hˈɔl wʌz mˌAd ˈɪntu ɐ wˈɜɹld ˈʌndəɹ ðə wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For people, it seemed that dancers were moving in the water.",
+   "key": "1fa0e364",
+   "text": "For people, it seemed that dancers were moving in the water.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/1fa0e364.opus",
+   "ps": "fˌɔɹ pˈipᵊl , ɪt sˈimd ðæt dˈænsəɹz wɜɹ mˈuvɪŋ ɪn ðə wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Besides, when they danced like fish swimming in the water, people could see the water moving under their feet, and the water changed shapes and positions with their steps.",
+   "key": "b8cfe9de",
+   "text": "Besides, when they danced like fish swimming in the water, people could see the water moving under their feet, and the water changed shapes and positions with their steps.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/b8cfe9de.opus",
+   "ps": "bəsˈIdz , wˌɛn ðA dˈænst lˈIk fˈɪʃ swˈɪmɪŋ ɪn ðə wˈɔTəɹ , pˈipᵊl kʊd sˈi ðə wˈɔTəɹ mˈuvɪŋ ˈʌndəɹ ðɛɹ fˈit , ænd ðə wˈɔTəɹ ʧˈAnʤd ʃˈAps ænd pəzˈɪʃənz wɪð ðɛɹ stˈɛps ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The special effects (效果), which are almost impossible to be seen on traditional stages (舞台), can be realized by special machines worn by performers now.",
+   "key": "1f7315e5",
+   "text": "The special effects, which are almost impossible to be seen on traditional stages, can be realized by special machines worn by performers now.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/1f7315e5.opus",
+   "ps": "ðə spˈɛʃᵊl əfˈɛkts , wˌɪʧ ɑɹ ˈɔlmOst ɪmpˈɑsəbᵊl tə bi sˈin ˌɔn tɹədˈɪʃᵊnəl stˈAʤᵻz , kæn bi ɹˈiəlˌIzd bI spˈɛʃᵊl məʃˈinz wˈɔɹn bI pəɹfˈɔɹməɹz nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After these machines collected and sent the information about the positions to other machines, they would create special effects according to that.",
+   "key": "9e18f57c",
+   "text": "After these machines collected and sent the information about the positions to other machines, they would create special effects according to that.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/9e18f57c.opus",
+   "ps": "ˈæftəɹ ðiz məʃˈinz kəlˈɛktᵻd ænd sˈɛnt ði ˌɪnfəɹmˈAʃən əbˈWt ðə pəzˈɪʃənz tʊ ˈʌðəɹ məʃˈinz , ðA wʊd kɹiˈAt spˈɛʃᵊl əfˈɛkts əkˈɔɹdɪŋ tə ðˈæt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The 2024 Spring Festival Gala gave people a wonderful experience.",
+   "key": "27dd34d1",
+   "text": "The 2024 Spring Festival Gala gave people a wonderful experience.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/27dd34d1.opus",
+   "ps": "ðə twˈɛnti twˈɛnti fˈɔɹ spɹˈɪŋ fˈɛstəvᵊl ɡˈAlə ɡˈAv pˈipᵊl ɐ wˈʌndəɹfᵊl ɪkspˈɪɹiəns ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It breaks through the limits of traditional stage art and shows the possible development directions and space of future shows on the stage.",
+   "key": "0f84b036",
+   "text": "It breaks through the limits of traditional stage art and shows the possible development directions and space of future shows on the stage.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/0f84b036.opus",
+   "ps": "ˌɪt bɹˈAks θɹu ðə lˈɪməts ʌv tɹədˈɪʃᵊnəl stˈAʤ ˈɑɹt ænd ʃˈOz ðə pˈɑsəbᵊl dəvˈɛləpmənt dəɹˈɛkʃənz ænd spˈAs ʌv fjˈuʧəɹ ʃˈOz ˌɔn ðə stˈAʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In the future, this technology may be widely used in stage performances.",
+   "key": "efe6960d",
+   "text": "In the future, this technology may be widely used in stage performances.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/efe6960d.opus",
+   "ps": "ɪn ðə fjˈuʧəɹ , ðɪs tɛknˈɑləʤi mˈA bi wˈIdli jˈuzd ɪn stˈAʤ pəɹfˈɔɹmənsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "People will see more colorful performances.",
+   "key": "3fd135c3",
+   "text": "People will see more colorful performances.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/3fd135c3.opus",
+   "ps": "pˈipᵊl wɪl sˈi mˈɔɹ kˈʌləɹfᵊl pəɹfˈɔɹmənsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Shen Ji and Her Cultural Fridge Magnets",
+   "key": "c99cbb00",
+   "text": "Shen Ji and Her Cultural Fridge Magnets.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/c99cbb00.opus",
+   "ps": "ʃˈən ʤˈi ænd hˌɜɹ kˈʌlʧəɹəl fɹˈɪʤ mˈæɡnəts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Fridge magnets (冰箱贴) are a new business in the cultural tourism.",
+   "key": "d94ea1f1",
+   "text": "Fridge magnets are a new business in the cultural tourism.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/d94ea1f1.opus",
+   "ps": "fɹˈɪʤ mˈæɡnəts ɑɹ ɐ nˈu bˈɪznəs ɪn ðə kˈʌlʧəɹəl tˈʊɹˌɪzəm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They are popular among young people because they are usually not too expensive, easy to carry and show local cultural characters.",
+   "key": "f5fcf831",
+   "text": "They are popular among young people because they are usually not too expensive, easy to carry and show local cultural characters.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/f5fcf831.opus",
+   "ps": "ðˌA ɑɹ pˈɑpjələɹ əmˈʌŋ jˈʌŋ pˈipᵊl bəkˈʌz ðA ɑɹ jˈuʒəwəli nˌɑt tˈu ɪkspˈɛnsɪv , ˈizi tə kˈɛɹi ænd ʃˈO lˈOkəl kˈʌlʧəɹəl kˈɛɹəktəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Shen Ji, who graduated from the University of Manchester in the UK with a Master's degree, gave up her job in Hangzhou, and returned to her hometown to design fridge magnets.",
+   "key": "382302e9",
+   "text": "Shen Ji, who graduated from the University of Manchester in the UK with a Master's degree, gave up her job in Hangzhou, and returned to her hometown to design fridge magnets.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/382302e9.opus",
+   "ps": "ʃˈən ʤˈi , hˌu ɡɹˈæʤʊˌATᵻd fɹʌm ðə jˌunəvˈɜɹsəTi ʌv mˈænʧəstəɹ ɪn ðə jˌukˈA wɪð ɐ mˈæstəɹz dəɡɹˈi , ɡˈAv ˌʌp hɜɹ ʤˈɑb ɪn hæŋʤˈO , ænd ɹətˈɜɹnd tə hɜɹ hˈOmtWn tə dəzˈIn fɹˈɪʤ mˈæɡnəts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Her mother is running a homestay (民宿).",
+   "key": "8743428d",
+   "text": "Her mother is running a homestay.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/8743428d.opus",
+   "ps": "hˌɜɹ mˈʌðəɹ ɪz ɹˈʌnɪŋ ɐ hˈOmstˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If Shen Ji likes, she can take over the homestay.",
+   "key": "86d56fe1",
+   "text": "If Shen Ji likes, she can take over the homestay.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/86d56fe1.opus",
+   "ps": "ˌɪf ʃˈən ʤˈi lˈIks , ʃi kæn tˈAk ˈOvəɹ ðə hˈOmstˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But Shen Ji started her fridge magnet business instead.",
+   "key": "5d5fd130",
+   "text": "But Shen Ji started her fridge magnet business instead.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/5d5fd130.opus",
+   "ps": "bˌʌt ʃˈən ʤˈi stˈɑɹTᵻd hɜɹ fɹˈɪʤ mˈæɡnət bˈɪznəs ɪnstˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In fact, Shen Ji is a fridge magnet lover herself.",
+   "key": "d4b1c7ac",
+   "text": "In fact, Shen Ji is a fridge magnet lover herself.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/d4b1c7ac.opus",
+   "ps": "ɪn fˈækt , ʃˈən ʤˈi ɪz ɐ fɹˈɪʤ mˈæɡnət lˈʌvəɹ həɹsˈɛlf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Wherever she travels, she will buy local fridge magnets.",
+   "key": "61f9771b",
+   "text": "Wherever she travels, she will buy local fridge magnets.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/61f9771b.opus",
+   "ps": "wəɹˈɛvəɹ ʃi tɹˈævᵊlz , ʃi wɪl bˈI lˈOkəl fɹˈɪʤ mˈæɡnəts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The double-door fridge at her home is covered with fridge magnets of different sizes and shapes, leaving nearly no more space.",
+   "key": "87f8d0a2",
+   "text": "The double-door fridge at her home is covered with fridge magnets of different sizes and shapes, leaving nearly no more space.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/87f8d0a2.opus",
+   "ps": "ðə dˈʌbᵊldˌɔɹ fɹˈɪʤ æt hɜɹ hˈOm ɪz kˈʌvəɹd wɪð fɹˈɪʤ mˈæɡnəts ʌv dˈɪfəɹənt sˈIzᵻz ænd ʃˈAps , lˈivɪŋ nˈɪɹli nˈO mˈɔɹ spˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Shen Ji's hometown, Moganshan, is a widely known tourist attraction in China.",
+   "key": "ea73c040",
+   "text": "Shen Ji's hometown, Moganshan, is a widely known tourist attraction in China.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/ea73c040.opus",
+   "ps": "ʃˈən ʤˈiz hˈOmtWn , mˌɔɡˌɑnʃˈɑn , ɪz ɐ wˈIdli nˈOn tˈʊɹɪst ətɹˈækʃən ɪn ʧˈInə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Cultural and creative products are needed in Moganshan, and fridge magnets are one kind of the products\", she says, \"but there are few people making fridge magnets of Moganshan.\"",
+   "key": "894abff0",
+   "text": "\"Cultural and creative products are needed in Moganshan, and fridge magnets are one kind of the products\", she says, \"but there are few people making fridge magnets of Moganshan.\"",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/894abff0.opus",
+   "ps": "“ kˈʌlʧəɹəl ænd kɹiˈATɪv pɹˈɑdˌʌkts ɑɹ nˈidᵻd ɪn mˌɔɡˌɑnʃˈɑn , ænd fɹˈɪʤ mˈæɡnəts ɑɹ wˈʌn kˈInd ʌv ðə pɹˈɑdˌʌkts “ , ʃi sˈɛz , “ bˌʌt ðɛɹ ɑɹ fjˈu pˈipᵊl mˈAkɪŋ fɹˈɪʤ mˈæɡnəts ʌv mˌɔɡˌɑnʃˈɑn . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "As a local, she has a deep understanding of her hometown culture.",
+   "key": "4279c8ed",
+   "text": "As a local, she has a deep understanding of her hometown culture.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/4279c8ed.opus",
+   "ps": "ˌæz ɐ lˈOkəl , ʃi hæz ɐ dˈip ˌʌndəɹstˈændɪŋ ʌv hɜɹ hˈOmtWn kˈʌlʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Therefore, designing fridge magnets for her hometown has become Shen Ji's life goal.",
+   "key": "0398d711",
+   "text": "Therefore, designing fridge magnets for her hometown has become Shen Ji's life goal.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/0398d711.opus",
+   "ps": "ðˈɛɹfˌɔɹ , dəzˈInɪŋ fɹˈɪʤ mˈæɡnəts fɔɹ hɜɹ hˈOmtWn hæz bəkˈʌm ʃˈən ʤˈiz lˈIf ɡˈOl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "So far, Shen Ji has designed 7 fridge magnets with Moganshan characters.",
+   "key": "e4122fd1",
+   "text": "So far, Shen Ji has designed 7 fridge magnets with Moganshan characters.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/e4122fd1.opus",
+   "ps": "sˌO fˈɑɹ , ʃˈən ʤˈi hæz dəzˈInd sˈɛvən fɹˈɪʤ mˈæɡnəts wɪð mˌɔɡˌɑnʃˈɑn kˈɛɹəktəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "About 3,200 magnets have been sold.",
+   "key": "00dd4fd2",
+   "text": "About 3,200 magnets have been sold.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/00dd4fd2.opus",
+   "ps": "əbˈWt θɹˈi θˈWzᵊnd tˈu hˈʌndɹəd mˈæɡnəts hæv bɪn sˈOld ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Shen Ji will improve her design to meet the needs of more people and spread local culture through her design.",
+   "key": "0668300b",
+   "text": "Shen Ji will improve her design to meet the needs of more people and spread local culture through her design.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/0668300b.opus",
+   "ps": "ʃˈən ʤˈi wɪl ɪmpɹˈuv hɜɹ dəzˈIn tə mˈit ðə nˈidz ʌv mˈɔɹ pˈipᵊl ænd spɹˈɛd lˈOkəl kˈʌlʧəɹ θɹu hɜɹ dəzˈIn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "AI Makes Life Better",
+   "key": "7a0a9cbc",
+   "text": "AI Makes Life Better.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/7a0a9cbc.opus",
+   "ps": "ˈAˌI mˌAks lˈIf bˈɛTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dear teachers and classmates,",
+   "key": "d3bce6ab",
+   "text": "Dear teachers and classmates.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/d3bce6ab.opus",
+   "ps": "dˈɪɹ tˈiʧəɹz ænd klˈæsmˌAts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I'm Li Hua. I'm very glad to stand here and give you a short speech.",
+   "key": "9513327b",
+   "text": "I'm Li Hua. I'm very glad to stand here and give you a short speech.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/9513327b.opus",
+   "ps": "ˌIm lˈi hwˈɑ . ˌIm vˈɛɹi ɡlˈæd tə stˈænd hˈɪɹ ænd ɡˈɪv ju ɐ ʃˈɔɹt spˈiʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Today, AI plays an important role in our modern lives.",
+   "key": "c99d572f",
+   "text": "Today, AI plays an important role in our modern lives.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/c99d572f.opus",
+   "ps": "tədˈA , ˈAˌI plˈAz ɐn ɪmpˈɔɹtᵊnt ɹˈOl ɪn ˌWəɹ mˈɑdəɹn lˈIvz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It helps us work faster, live more safely and solve problems easily.",
+   "key": "1a9def88",
+   "text": "It helps us work faster, live more safely and solve problems easily.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/1a9def88.opus",
+   "ps": "ˌɪt hˈɛlps ˌʌs wˈɜɹk fˈæstəɹ , lˈɪv mˈɔɹ sˈAfli ænd sˈɑlv pɹˈɑbləmz ˈizᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Without AI, many conveniences we enjoy today would be impossible.",
+   "key": "47dc22ad",
+   "text": "Without AI, many conveniences we enjoy today would be impossible.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/47dc22ad.opus",
+   "ps": "wɪðˈWt ˈAˌI , mˈɛni kənvˈinjənsᵻz wi ɪnʤˈY tədˈA wʊd bi ɪmpˈɑsəbᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Here are two examples of how AI improves our lives.",
+   "key": "f18cf093",
+   "text": "Here are two examples of how AI improves our lives.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/f18cf093.opus",
+   "ps": "hˈɪɹ ɑɹ tˈu ɪɡzˈæmpəlz ʌv hˌW ˈAˌI ɪmpɹˈuvz ˌWəɹ lˈIvz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "First, AI in smartphones makes photography amazing.",
+   "key": "8e6cd375",
+   "text": "First, AI in smartphones makes photography amazing.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/8e6cd375.opus",
+   "ps": "fˈɜɹst , ˈAˌI ɪn smˈɑɹtfˌOnz mˌAks fətˈɑɡɹəfi əmˈAzɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When we take pictures, it adjusts colors and light automatically so even beginners can take clear photos.",
+   "key": "54653ad6",
+   "text": "When we take pictures, it adjusts colors and light automatically so even beginners can take clear photos.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/54653ad6.opus",
+   "ps": "wˌɛn wi tˈAk pˈɪkʧəɹz , ɪt əʤˈʌsts kˈʌləɹz ænd lˈIt ˌɔTəmˈæTəkᵊli sˌO ˈivən bəɡˈɪnəɹz kæn tˈAk klˈɪɹ fˈOTˌOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Second, AI helps doctors examine patients quickly and find illnesses early, which saves more lives.",
+   "key": "6782bf9c",
+   "text": "Second, AI helps doctors examine patients quickly and find illnesses early, which saves more lives.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/6782bf9c.opus",
+   "ps": "sˈɛkənd , ˈAˌI hˈɛlps dˈɑktəɹz ɪɡzˈæmən pˈAʃənts kwˈɪkli ænd fˈInd ˈɪlnəsᵻz ˈɜɹli , wˌɪʧ sˈAvz mˈɔɹ lˈIvz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I believe AI will make our future even brighter.",
+   "key": "ba04dcc4",
+   "text": "I believe AI will make our future even brighter.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/ba04dcc4.opus",
+   "ps": "ˌI bəlˈiv ˈAˌI wɪl mˌAk ˌWəɹ fjˈuʧəɹ ˈivən bɹˈITəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Maybe one day AI robots will assist teachers at school or help clean the oceans.",
+   "key": "12bbd732",
+   "text": "Maybe one day AI robots will assist teachers at school or help clean the oceans.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/12bbd732.opus",
+   "ps": "mˈAbi wˈʌn dˈA ˈAˌI ɹˈObˌɑts wɪl əsˈɪst tˈiʧəɹz æt skˈul ɔɹ hˈɛlp klˈin ði ˈOʃənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Let's welcome the smart age with hope and wisdom!",
+   "key": "619649f0",
+   "text": "Let's welcome the smart age with hope and wisdom!",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/619649f0.opus",
+   "ps": "lˈɛts wˈɛlkəm ðə smˈɑɹt ˈAʤ wɪð hˈOp ænd wˈɪzdəm !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Thanks for your listening.",
+   "key": "4c24b853",
+   "text": "Thanks for your listening.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/4c24b853.opus",
+   "ps": "θˈæŋks fɔɹ jʊɹ lˈɪsənɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Where does the giraffe live?",
+   "key": "56fb3455",
+   "text": "Where does the giraffe live?",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/56fb3455.opus",
+   "ps": "wˌɛɹ dˈʌz ðə ʤəɹˈæf lˈɪv ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Where does a giraffe live?",
+   "key": "0dd030e5",
+   "text": "Where does a giraffe live?",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/0dd030e5.opus",
+   "ps": "wˌɛɹ dˈʌz ɐ ʤəɹˈæf lˈɪv ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I would like a bowl of noodles for breakfast.",
+   "key": "d629e7c6",
+   "text": "I would like a bowl of noodles for breakfast.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/d629e7c6.opus",
+   "ps": "ˌI wʊd lˈIk ɐ bˈOl ʌv nˈudᵊlz fɔɹ bɹˈɛkfəst ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I would like noodles.",
+   "key": "9f3b470a",
+   "text": "I would like noodles.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/9f3b470a.opus",
+   "ps": "ˌI wʊd lˈIk nˈudᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I'd like a bowl of noodles.",
+   "key": "0a76dad6",
+   "text": "I'd like a bowl of noodles.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/0a76dad6.opus",
+   "ps": "ˌId lˈIk ɐ bˈOl ʌv nˈudᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She swept the floor just now.",
+   "key": "8512ac49",
+   "text": "She swept the floor just now.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/8512ac49.opus",
+   "ps": "ʃˌi swˈɛpt ðə flˈɔɹ ʤˈʌst nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She cleaned the floor.",
+   "key": "b0b5d11e",
+   "text": "She cleaned the floor.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/b0b5d11e.opus",
+   "ps": "ʃˌi klˈind ðə flˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She mopped the floor.",
+   "key": "13516e53",
+   "text": "She mopped the floor.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/13516e53.opus",
+   "ps": "ʃˌi mˈɑpt ðə flˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What's the fork used for?",
+   "key": "673f1c61",
+   "text": "What's the fork used for?",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/673f1c61.opus",
+   "ps": "wˌʌts ðə fˈɔɹk jˈuzd fɔɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What is the fork used for?",
+   "key": "89638c55",
+   "text": "What is the fork used for?",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/89638c55.opus",
+   "ps": "wˌʌt ɪz ðə fˈɔɹk jˈuzd fɔɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Because it can save electricity.",
+   "key": "c40c2600",
+   "text": "Because it can save electricity.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/c40c2600.opus",
+   "ps": "bəkˈʌz ɪt kæn sˈAv əlˌɛktɹˈɪsəTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Because it can help us save electricity.",
+   "key": "60f92bb5",
+   "text": "Because it can help us save electricity.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/60f92bb5.opus",
+   "ps": "bəkˈʌz ɪt kæn hˈɛlp ˌʌs sˈAv əlˌɛktɹˈɪsəTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Because we can save electricity by doing so.",
+   "key": "f402de55",
+   "text": "Because we can save electricity by doing so.",
+   "file": "audio/s/jn-9-eng-b-zhangqiu-mock2-2025/f402de55.opus",
+   "ps": "bəkˈʌz wi kæn sˈAv əlˌɛktɹˈɪsəTi bI dˈuɪŋ sˌO ."
+  }
+ ]
+}
