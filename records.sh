@@ -4,8 +4,11 @@ set -uo pipefail
 H=$(cd "$(dirname "$0")" && pwd); K=$1; N=$2; export HF_HOME=$HOME/tts-env/hf HF_HUB_OFFLINE=1 QC_ROOT=$HOME/papers; PY=$HOME/tts-env/venv/bin/python; T=$HOME/site/tools/tts; O=$HOME/out
 git clone -q --depth 1 --single-branch -b claude/audio-out "${OUT_URL:-https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}}" "$O" || exit 1
 cd "$O"; git config user.name "audio-runner"; git config user.email "audio-runner@users.noreply.github.com"; mkdir -p records missing
+. "$H/sources.env"; git init -q $HOME/have; ( cd $HOME/have; git remote add origin "https://github.com/${GITHUB_REPOSITORY}"; git config extensions.partialClone origin          # 网站上已有的录音
+  git sparse-checkout set --no-cone /audio/w/ $(sed 's#.*#/audio/s/&/#' "$H/all.txt")
+  for i in 1 2 3 4 5 6; do git fetch -q --depth 1 --filter=blob:none origin "$PAPERS_SHA" && git checkout -q FETCH_HEAD && exit 0; sleep $((i * 15)); done; exit 1 ) || exit 1
 one() { for id in $(awk -v k=$K -v n=$N -v l=$1 'NR%(n*2)==(k-1)*2+l' "$H/all.txt"); do
-    mkdir -p /tmp/a$1; [ -e /tmp/a$1/audio ] || cp -r "$O/audio" /tmp/a$1/audio
+    mkdir -p /tmp/a$1; [ -e /tmp/a$1/audio ] || { cp -r $HOME/have/audio /tmp/a$1/audio; cp -r "$O/audio/." /tmp/a$1/audio/; }
     "$PY" $T/gen_audio.py "$id" --audio-root /tmp/a$1/audio --records-dir "$O/records" > /tmp/$id.log 2>&1 || echo "FAIL" >> /tmp/$id.log
     if grep -qE '^[WS] |^FAIL' /tmp/$id.log; then grep -E '^[WS] |^FAIL' /tmp/$id.log > "missing/$id"; fi; echo "$id $(tail -1 /tmp/$id.log)"; done; }
 one 0 & one 1 & wait
