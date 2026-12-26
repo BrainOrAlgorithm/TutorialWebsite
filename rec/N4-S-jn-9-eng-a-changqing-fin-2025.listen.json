@@ -1,0 +1,32 @@
+{
+"id": "jn-9-eng-a-changqing-fin-2025",
+"clips": [
+{
+"kind": "s",
+"key": "3c314323",
+"text": "And they shared the headphones, singing softly along with the music until Bruce got off at his stop.",
+"ps": "ˌænd ðA ʃˈɛɹd ðə hˈɛdfˌOnz , sˈɪŋɪŋ sˈɔftli əlˈɔŋ wɪð ðə mjˈuzɪk ˌʌntˈɪl bɹˈus ɡɑt ˈɔf æt hˈɪz stˈɑp .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"And they shared the headphones, singing softly along with the music until Bruce got off at his stop."
+],
+"said": "æ n d ð eɪ ʃ ɛɹ d ð ə h ɛ d f oʊ n z s ɪ ŋ ɪ ŋ s ɑː f t l i ɐ l ɑː ŋ w ɪ ð ə m j uː z ɪ k ɐ n t ɪ l b ɹ uː s ɡ ɑː ɾ ɑː f æ ɾ h ɪ z s t ɑː p",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 5.82,
+"peak": -6.8,
+"level": -22.0,
+"head": -66.5,
+"tail": -84.0,
+"floor": -84.6,
+"pause": 0.39,
+"click": 22.9,
+"blip": 0
+}
+],
+"alt": {}
+}
