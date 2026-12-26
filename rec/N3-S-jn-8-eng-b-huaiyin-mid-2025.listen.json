@@ -1,0 +1,58 @@
+{
+"id": "jn-8-eng-b-huaiyin-mid-2025",
+"clips": [
+{
+"kind": "s",
+"key": "94d61237",
+"text": "Max from Russia said online, \"The sea monsters attacking Chen Tang Guan are really amazing.\" Rachel from the US told Cover News, \"The movie told me that power is not just about being strong, but also about never giving up.\"",
+"ps": "mˈæks fɹʌm ɹˈʌʃə sˈɛd ˌɑnlˈIn , “ ðə sˈi mˈɑnstəɹz ətˈækɪŋ ʧˈən tˈɑŋ ɡwˈɑn ɑɹ ɹˈiᵊli əmˈAzɪŋ . ” ɹˈAʧᵊl fɹʌm ðə jˌuˈɛs tˈOld kˈʌvəɹ nˈuz , “ ðə mˈuvi tˈOld mˌi ðæt pˈWəɹ ɪz nˌɑt ʤˈʌst əbˈWt bˈiɪŋ stɹˈɔŋ , bˌʌt ˈɔlsO əbˈWt nˈɛvəɹ ɡˈɪvɪŋ ˌʌp . ”",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Max from Russia said online, the sea monsters attacking Chen Tangguan are really amazing. Rachel from the US told Cover News, the movie told me that power is not just about being strong, but also about never giving up."
+],
+"said": "m æ k s f ɹ ʌ m ɹ ʌ ʃ ə s ɛ d ɔ n l aɪ n ð ə s iː m ɑː n s t ɚ z ɐ t æ k ɪ ŋ tʃ ɛ n t ɑː ŋ ɡ w ɑː n ɑːɹ ɹ iː l i ɐ m eɪ z ɪ ŋ ɹ eɪ tʃ əl f ɹ ʌ m ð ə j uː ɛ s t oʊ l d k ʌ v ɚ n uː z ð ə m uː v i t oʊ l d m i ð æ t p aʊ ɪ z n ɑː t dʒ ʌ s t ɐ b aʊ t b iː ɪ ŋ s t ɹ ɑː ŋ b ʌ t ɔː l s oʊ ɐ b aʊ t n ɛ v ɚ ɡ ɪ v ɪ ŋ ʌ p",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 14.94,
+"peak": -5.2,
+"level": -22.0,
+"head": -62.2,
+"tail": -85.5,
+"floor": -93.2,
+"pause": 0.73,
+"click": 23.4,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "54b625a7",
+"text": "As a result, I became more afraid of being out in the world.",
+"ps": "ˌæz ɐ ɹəzˈʌlt , ˌI bəkˈAm mˈɔɹ əfɹˈAd ʌv bˈiɪŋ ˈWt ɪn ðə wˈɜɹld .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"As a result, I became more afraid of being out in the world."
+],
+"said": "æ z ɐ ɹ ᵻ z ʌ l t aɪ b ɪ k eɪ m m oːɹ ɹ ɐ f ɹ eɪ d ʌ v b iː ɪ ŋ aʊ t ɪ n ð ə w ɜː l d",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 3.47,
+"peak": -5.0,
+"level": -22.0,
+"head": -69.4,
+"tail": -85.8,
+"floor": -89.9,
+"pause": 0.28,
+"click": 20.9,
+"blip": 0
+}
+],
+"alt": {}
+}
