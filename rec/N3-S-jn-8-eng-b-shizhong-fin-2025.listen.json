@@ -1,0 +1,85 @@
+{
+"id": "jn-8-eng-b-shizhong-fin-2025",
+"clips": [
+{
+"kind": "s",
+"key": "b6e6c621",
+"text": "Golden Childhood was published by UK-based Balestier Press.",
+"ps": "ɡˈOldən ʧˈIldhˌʊd wʌz pˈʌblɪʃt bI jˌukˈAbˌAst bˌælɪstˈɪɹ pɹˈɛs .",
+"ok": true,
+"heard": false,
+"by": "phones",
+"near": 0.089,
+"asr": [
+"Golden Childhood was published by UK-based Ballastir Press.",
+"Golden Childhood was published by UK-based Ballistear Press."
+],
+"said": "ɡ oʊ l d ə n tʃ aɪ l d h ə d w ʌ z p ʌ b l ɪ ʃ t b aɪ j uː k eɪ b eɪ s t b æ l ɪ s t ɪ p ɹ ɛ s",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 3.88,
+"peak": -5.4,
+"level": -21.9,
+"head": -64.2,
+"tail": -85.4,
+"floor": -92.7,
+"pause": 0.3,
+"click": 28.5,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "ac98e5e0",
+"text": "The illustrations of the book describe the games that are popular with children in the Chinese countryside, such as sliding down straw and riding straw horses.",
+"ps": "ði ˌɪləstɹˈAʃənz ʌv ðə bˈʊk dəskɹˈIb ðə ɡˈAmz ðæt ɑɹ pˈɑpjələɹ wɪð ʧˈɪldɹᵊn ɪn ðə ʧˌInˈiz kˈʌntɹisˌId , sˈʌʧ æz slˈIdɪŋ dˌWn stɹˈɔ ænd ɹˈIdɪŋ stɹˈɔ hˈɔɹsᵻz .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"The illustrations of the book describe the games that are popular with children in the Chinese countryside, such as sliding down straw and riding straw horses."
+],
+"said": "ð ɪ ɪ l ɪ s t ɹ eɪ ʃ ə n z ʌ v ð ə b ʊ k d ɪ s k ɹ aɪ b ð ə ɡ eɪ m z ð æ ɾ ɑːɹ p ɑː p j uː l ɚ w ɪ ð tʃ ɪ l d ɹ ə n ɪ n ð ə tʃ aɪ n iː z k ʌ n t ɹ i s aɪ d s ʌ tʃ æ z s l aɪ d ɪ ŋ d aʊ n s t ɹ ɑː æ n d ɹ aɪ d ɪ ŋ s t ɹ ɑː h oːɹ s ᵻ z",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 9.48,
+"peak": -6.5,
+"level": -22.0,
+"head": -64.1,
+"tail": -84.3,
+"floor": -83.8,
+"pause": 0.47,
+"click": 30.8,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "3b397cb3",
+"text": "Sometimes, the hardest things can turn into good things, can't they?",
+"ps": "sˈʌmtˌImz , ðə hˈɑɹdɪst θˈɪŋz kæn tˈɜɹn ˈɪntu ɡˈʊd θˈɪŋz , kˈænt ðA ?",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Sometimes, the hardest things can turn into good things, can't they?"
+],
+"said": "s ʌ m t aɪ m z ð ə h ɑːɹ d ɪ s t θ ɪ ŋ z k æ n t ɜː n ɪ n t ə ɡ ʊ d θ ɪ ŋ z k æ n t ð eɪ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 3.87,
+"peak": -5.3,
+"level": -22.0,
+"head": -76.6,
+"tail": -85.4,
+"floor": -87.8,
+"pause": 0.17,
+"click": 27.1,
+"blip": 0
+}
+],
+"alt": {}
+}
