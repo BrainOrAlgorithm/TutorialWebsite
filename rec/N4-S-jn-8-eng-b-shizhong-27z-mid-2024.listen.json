@@ -1,0 +1,42 @@
+{
+"id": "jn-8-eng-b-shizhong-27z-mid-2024",
+"clips": [
+{
+"kind": "s",
+"key": "09b78ec5",
+"text": "Sandy: Hmm... That was not nice. Why not say sorry to him?",
+"ps": "sˈændi : hmm . . . ðˈæt wʌz nˌɑt nˈIs . wˌI nˌɑt sˈA sˈɔɹi tə hˌɪm ?",
+"ok": false,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Sandy, hmm, that was not nice. Why not say sorry to him?"
+],
+"said": "s æ n d i h ʊ m ð æ t w ʌ z n ɑː t n aɪ s w aɪ n ɑː t s eɪ s ɔː ɹ i t ə h ɪ m",
+"diff": [
+[
+"hmm",
+1,
+"m",
+"ʊ",
+-7.0
+]
+],
+"weak": 7.0,
+"bad": [],
+"dur": 3.63,
+"peak": -4.4,
+"level": -22.1,
+"head": -73.2,
+"tail": -86.3,
+"floor": -89.9,
+"pause": 0.23,
+"click": 14.7,
+"blip": 0
+}
+],
+"alt": {
+"s:09b78ec5": 2
+}
+}
