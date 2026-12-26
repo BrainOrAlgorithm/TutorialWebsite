@@ -1,0 +1,58 @@
+{
+"id": "jn-9-eng-b-tianqiao-mock2-2025",
+"clips": [
+{
+"kind": "s",
+"key": "715baf89",
+"text": "Magdalene Stockton, the writer of the Ed Stafford series, will be at the book fair on May 31st!",
+"ps": "mˈæɡdəlˌin stˈɑktən , ðə ɹˈITəɹ ʌv ði ˈɛd stˈæfəɹd sˈɪɹiz , wɪl bi æt ðə bˈʊk fˈɛɹ ˌɔn mˈA θˈɜɹTi fˈɜɹst !",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Magdalene Stockton, the writer of the Ed Stafford series, will be at the Book Fair on May 31st."
+],
+"said": "m æ ɡ d ə l iː n s t ɑː k t ə n ð ə ɹ aɪ ɾ ɚ ɹ ʌ v ð ɪ ɛ d s t æ f ɚ d s ɪ ɹ i z w ɪ b iː æ t ð ə b ʊ k f ɛɹ ɹ ɔ n m eɪ θ ɾ i f ɜː s t",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 6.16,
+"peak": -6.1,
+"level": -22.0,
+"head": -65.1,
+"tail": -84.6,
+"floor": -83.9,
+"pause": 0.39,
+"click": 23.4,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "9290c003",
+"text": "Besides, our ancestors would also \"wear red\" on important events such as when the top scholars were announced as the \"first\" on the imperial examination rankings.",
+"ps": "bəsˈIdz , ˌWəɹ ˈænsˌɛstəɹz wʊd ˈɔlsO “ wˈɛɹ ɹˈɛd ” ˌɔn ɪmpˈɔɹtᵊnt əvˈɛnts sˈʌʧ æz wˌɛn ðə tˈɑp skˈɑləɹz wɜɹ ənˈWnst æz ðə “ fˈɜɹst ” ˌɔn ði ɪmpˈɪɹiəl ɪɡzˌæmənˈAʃən ɹˈæŋkɪŋz .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Besides, our ancestors would also wear red on important events, such as when the top scholars were announced as the first on the imperial examination rankings."
+],
+"said": "b ɪ s aɪ d z ɑːɹ ɹ æ n s ɛ s t ɚ z w ʊ d ɔː l s oʊ w ɛɹ ɹ ɛ d ɔ n ɪ m p ɔːɹ t ə n t ɪ v ɛ n t s s ʌ tʃ æ z w ɛ n ð ə t ɑː p s k ɑː l ɚ z w ɜː ɹ ɐ n aʊ n s t æ z ð ə f ɜː s t ɔ n ð ɪ ɪ m p ɪ ɹ əl l ɛ ɡ z æ m ɪ n eɪ ʃ ə n ɹ æ ŋ k ɪ ŋ z",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 10.47,
+"peak": -6.3,
+"level": -22.0,
+"head": -68.3,
+"tail": -84.4,
+"floor": -83.1,
+"pause": 0.41,
+"click": 26.5,
+"blip": 0
+}
+],
+"alt": {}
+}
