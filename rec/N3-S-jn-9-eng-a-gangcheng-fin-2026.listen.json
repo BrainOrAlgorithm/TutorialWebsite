@@ -1,0 +1,84 @@
+{
+"id": "jn-9-eng-a-gangcheng-fin-2026",
+"clips": [
+{
+"kind": "s",
+"key": "a516b3d3",
+"text": "In a busy bus station, a little girl sits alone on a bench.",
+"ps": "ɪn ɐ bˈɪzi bˈʌs stˈAʃən , ɐ lˈɪTᵊl ɡˈɜɹl sˈɪts əlˈOn ˌɔn ɐ bˈɛnʧ .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"In a busy bus station, a little girl sits alone on a bench."
+],
+"said": "ɪ n ɐ b ɪ z i b ʌ s t eɪ ʃ ə n ɐ l ɪ ɾ əl ɡ ɜː l s ɪ t s ɐ l oʊ n ɔ n ɐ b ɛ n tʃ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 3.58,
+"peak": -7.5,
+"level": -22.0,
+"head": -60.3,
+"tail": -83.2,
+"floor": -93.4,
+"pause": 0.34,
+"click": 21.5,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "a0628c45",
+"text": "China has also made many achievements such as 5G, high-speed railway, Beidou Navigation.",
+"ps": "ʧˈInə hæz ˈɔlsO mˌAd mˈɛni əʧˈivmᵊnts sˈʌʧ æz fˈIv ʤˈi , hˈIspˌid ɹˈAlwˌA , bˌAdˈO nˌævəɡˈAʃən .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"China has also made many achievements such as 5G, high-speed railway, Beidou navigation."
+],
+"said": "tʃ aɪ n ɐ h ɐ z ɔː l s oʊ m eɪ d m ɛ n i ɐ tʃ iː v m ə n t s ʌ tʃ æ z f aɪ v dʒ iː i h aɪ s p iː d ɹ eɪ l w eɪ b eɪ d oʊ n æ v ɪ ɡ eɪ ʃ ə n",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 5.95,
+"peak": -4.3,
+"level": -22.0,
+"head": -70.3,
+"tail": -86.5,
+"floor": -84.1,
+"pause": 0.35,
+"click": 20.9,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "54ee12f7",
+"text": "I believe the Chinese will continue getting together and working hard to get more achievements in the near future.",
+"ps": "ˌI bəlˈiv ðə ʧˌInˈiz wɪl kəntˈɪnju ɡˈɛTɪŋ təɡˈɛðəɹ ænd wˈɜɹkɪŋ hˈɑɹd tə ɡɛt mˈɔɹ əʧˈivmᵊnts ɪn ðə nˌɪɹ fjˈuʧəɹ .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"I believe the Chinese will continue getting together and working hard to get more achievements in the near future."
+],
+"said": "aɪ b ə l iː v ð ə tʃ aɪ n iː z w ɪ k ə n t ɪ n j uː ɡ ɛ ɾ ɪ ŋ t ə ɡ ɛ ð ɚ æ n d w ɜː k ɪ ŋ h ɑːɹ d t ə ɡ ɛ t m oːɹ ɹ ɐ tʃ iː v m ə n t s ɪ n ð ə n ɪɹ f j uː tʃ ɚ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 6.56,
+"peak": -4.1,
+"level": -21.9,
+"head": -70.0,
+"tail": -86.7,
+"floor": -82.1,
+"pause": 0.42,
+"click": 17.3,
+"blip": 0
+}
+],
+"alt": {}
+}
