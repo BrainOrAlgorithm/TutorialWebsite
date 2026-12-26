@@ -199,7 +199,7 @@ window.JINAN_PAPERS.push({
               "Museum Shop 博物馆商店"
             ]
           },
-          "stemZh": "我们可以找到博物馆商店的位置在 ________。",
+          "stemZh": "我们可以在 ________ 找到博物馆商店。",
           "optionsZh": {
             "A": "东花园里面",
             "B": "餐饮区旁边",
@@ -3607,7 +3607,7 @@ window.JINAN_PAPERS.push({
               "poetry n. 诗歌"
             ]
           },
-          "stemZh": "许渊冲十几岁时就开始把中国诗歌翻译______英语和法语。"
+          "stemZh": "许渊冲还是个十几岁的少年时，就开始将中国诗歌翻译______英语和法语。"
         },
         {
           "id": "51",
@@ -3831,7 +3831,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Xu began to translate Chinese poetry [[50|into]] both English and French when he was still a teenager.",
-          "zh": "十几岁时，许渊冲就开始将中国诗歌翻译成英语和法语。",
+          "zh": "许渊冲还是个十几岁的少年时，就开始将中国诗歌翻译成英语和法语。",
           "words": [
             {
               "w": "poetry",

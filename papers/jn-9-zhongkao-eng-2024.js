@@ -2198,7 +2198,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "G",
           "text": "This will tell you where your true joy comes from.",
-          "zh": "这会告诉你真正的快乐源自哪里。"
+          "zh": "这会告诉你，你真正的快乐源自哪里。"
         }
       ],
       "translation": [
@@ -2354,7 +2354,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[22|This will tell you where your true joy comes from.]]",
-          "zh": "这会告诉你真正的快乐源自哪里。",
+          "zh": "这会告诉你，你真正的快乐源自哪里。",
           "words": [
             {
               "w": "true joy",

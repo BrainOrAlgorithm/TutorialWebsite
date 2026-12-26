@@ -1516,7 +1516,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "\"Fifty years ago, I liked throwing stones because I had no other boys to play [[21|with]] and I became very skillful.",
-          "zh": "“五十年前，我喜欢扔石头，因为没有其他男孩和我一起玩，而且我变得非常熟练。",
+          "zh": "“五十年前，我喜欢扔石头，因为没有其他男孩和我一起玩，我也变得非常熟练了。",
           "words": [
             {
               "w": "skillful",

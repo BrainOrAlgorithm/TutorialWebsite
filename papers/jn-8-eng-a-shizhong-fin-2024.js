@@ -995,7 +995,7 @@ window.JINAN_PAPERS.push({
           },
           "optionsZh": {
             "A": "小山",
-            "B": "小河",
+            "B": "河",
             "C": "田野",
             "D": "村庄"
           }
@@ -1654,7 +1654,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The next second, however, the hedgehog lifted himself with the stick and [[27|flew]] over the river.",
-          "zh": "然而下一秒，刺猬借着枝条撑起自己，飞跃过了小河。",
+          "zh": "然而下一秒，刺猬借着枝条撑起自己，飞过了河。",
           "words": [
             {
               "w": "lift",
@@ -2515,7 +2515,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Home address: 123 Mulberry Lane Houston TX123 · Can you come to the party? If so, please email me by Thursday. Sarah",
-          "zh": "家庭住址：休斯敦桑树巷123号 TX123。你能来参加派对吗？如果可以，请在星期四之前给我发邮件。——萨拉",
+          "zh": "家庭住址：休斯敦桑树巷123号 TX123。你能来参加派对吗？如果可以，请最晚在星期四给我发邮件。——萨拉",
           "words": [
             {
               "w": "address",
@@ -4721,7 +4721,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "C",
           "text": "Our wishes without exams never come true.",
-          "zh": "我们没有考试的愿望永远不会实现。"
+          "zh": "没有考试，我们的愿望永远不会实现。"
         },
         {
           "key": "D",

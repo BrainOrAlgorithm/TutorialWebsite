@@ -669,7 +669,7 @@ window.JINAN_PAPERS.push({
             "A": "它们在五个城市举办。",
             "B": "它们全都聚焦于现代运动。",
             "C": "它们全都是为成年人举办的。",
-            "D": "它们全都在2025年发生于中国。"
+            "D": "它们全都于2025年在中国举行。"
           }
         },
         {
@@ -2487,7 +2487,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The army uses these suits for training now.",
-          "zh": "军队目前使用这些装备来进行训练。",
+          "zh": "军队目前使用这种全身传感服来进行训练。",
           "words": [
             {
               "w": "army",

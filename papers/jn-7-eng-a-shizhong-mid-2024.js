@@ -72,7 +72,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Parents & Aunts/Uncles: Mary & Bill (parents of Anna); Paul & Sally (parents of Jane [▲], me, and Eric [brother]); Jenny & Alan (parents of Peter).",
-          "zh": "父母与叔伯姑姨一辈：Mary 与 Bill（Anna 的父母）；Paul 与 Sally（Jane [▲]、“我”和 Eric [brother] 的父母）；Jenny 与 Alan（Peter 的父母）。",
+          "zh": "父母与叔伯姑姨一辈：Mary 与 Bill（Anna 的父母）；Paul 与 Sally（Jane [▲]、“我”和 Eric [哥哥 / 弟弟] 的父母）；Jenny 与 Alan（Peter 的父母）。",
           "words": [
             {
               "w": "uncle",
@@ -943,7 +943,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "41",
           "stem": "What is Julie Jones?",
-          "stemZh": "Julie（原卷题干印作 Julia）Jones 的职业是什么？",
+          "stemZh": "Julie Jones 的职业是什么？",
           "options": [
             {
               "key": "A",

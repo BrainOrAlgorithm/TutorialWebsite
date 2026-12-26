@@ -388,7 +388,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Hancock and Monks Music: It's a classical music shop selling new and used classical CDs, DVDs, second-hand sheet music (活页乐谱) and books on music, both in the store and on the Internet.",
-          "zh": "汉考克与蒙克斯音乐书店：这是一家古典音乐书店，在线下门店和互联网上均售卖全新和二手古典音乐光盘、影碟、二手活页乐谱以及音乐书籍。",
+          "zh": "汉考克与蒙克斯音乐书店：这是一家古典音乐商店，在线下门店和互联网上均售卖全新和二手古典音乐光盘、影碟、二手活页乐谱以及音乐书籍。",
           "words": [
             {
               "w": "classical",
@@ -840,7 +840,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "But he became a great friend to me.",
-          "zh": "但他成了我的好朋友。",
+          "zh": "但他成了我非常好的朋友。",
           "words": []
         },
         {
@@ -3640,7 +3640,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He smiled to himself, realizing that sometimes a big lesson in our life comes [[63|from]] a small person and simple action.",
-          "zh": "他会心一笑，意识到有时候我们人生中重大的一课来自一个小人物和一个简单的行动。",
+          "zh": "他会心一笑，意识到有时候我们人生中重大的一课来自一个小小的人和一个简单的行动。",
           "words": [
             {
               "w": "realize",
@@ -3664,7 +3664,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "He [[64|quietly]] turned on the computer and decided to find out some [[65|ways]] to help with the environment.",
-          "zh": "他平静地打开电脑，决定查找一些保护环境的方法。",
+          "zh": "他安静地打开电脑，决定查找一些保护环境的方法。",
           "words": [
             {
               "w": "quietly",
@@ -3725,7 +3725,7 @@ window.JINAN_PAPERS.push({
               "horseback riding 骑马"
             ]
           },
-          "stemZh": "我们什么事都一起做：钢琴课、______ (movie)、游泳和骑马。"
+          "stemZh": "我们什么事都一起做：上钢琴课、看______ (movie)、游泳和骑马。"
         },
         {
           "id": "68",
@@ -3847,7 +3847,7 @@ window.JINAN_PAPERS.push({
               "read a newspaper 看报纸"
             ]
           },
-          "stemZh": "有一天我正在看______报纸，突然注意到一张长得很像琳达的年轻女子照片。"
+          "stemZh": "有一天我正在看______报纸，突然注意到一张年轻女子的照片，她长得非常像琳达。"
         },
         {
           "id": "74",
@@ -3888,7 +3888,7 @@ window.JINAN_PAPERS.push({
               "catch up on 叙旧；了解近况"
             ]
           },
-          "stemZh": "几分钟后，我______ (hear) 了一个即使过了 40 年依然非常熟悉的声音……"
+          "stemZh": "几分钟后，我______ (hear) 了一个即使阔别四十年依然非常熟悉的声音……"
         }
       ],
       "passage": [
@@ -4166,7 +4166,7 @@ window.JINAN_PAPERS.push({
               ]
             ]
           },
-          "stemZh": "A：你给你妹妹买什么东西了吗？\nB：是的。______。"
+          "stemZh": "A：你给你姐姐/妹妹买什么东西了吗？\nB：是的。______。"
         },
         {
           "id": "77",

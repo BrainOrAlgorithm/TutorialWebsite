@@ -380,7 +380,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "\"But how about the other pocket, Grandma?\"",
-          "zh": "“那另一个口袋呢，奶奶？”",
+          "zh": "“可是另一个口袋呢，奶奶？”",
           "words": []
         },
         {
@@ -1406,7 +1406,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "关于 Waymo 的无人驾驶汽车，我们了解到什么？",
           "optionsZh": {
-            "A": "它们在美国菲尼克斯市被用作计程车。",
+            "A": "它们在美国菲尼克斯市被用作出租车。",
             "B": "它们需要人类备用司机。",
             "C": "它们使用摄像头来发现其他车辆。",
             "D": "它们时不时会撞到其他车辆。"
@@ -3915,7 +3915,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "All of them began working.",
-          "zh": "我们所有人都开始干起活来。",
+          "zh": "他们所有人都开始干起活来。",
           "words": []
         },
         {

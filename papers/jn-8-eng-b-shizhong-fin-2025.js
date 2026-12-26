@@ -1111,7 +1111,7 @@ window.JINAN_PAPERS.push({
               "survive v. 存活；幸存"
             ]
           },
-          "stemZh": "这篇文章可能出自报纸的哪个版块？",
+          "stemZh": "这篇文章出自报纸的哪个版块？",
           "optionsZh": {
             "A": "健康。",
             "B": "天气。",
@@ -2048,7 +2048,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Make Your Summer Vacation Meaningful",
-          "zh": "让你的暑假更有意义",
+          "zh": "让你的暑假过得有意义",
           "words": [
             {
               "w": "meaningful",

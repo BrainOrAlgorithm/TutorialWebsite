@@ -1357,7 +1357,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "At present, one can only dream of their special sweet and sour taste.",
-          "zh": "目前，人们只能梦想着它独特的酸甜滋味了。",
+          "zh": "目前，人们只能梦想着它们独特的酸甜滋味了。",
           "words": [
             {
               "w": "at present",
@@ -3439,7 +3439,7 @@ window.JINAN_PAPERS.push({
               "lovely adj. 可爱的；迷人的"
             ]
           },
-          "stemZh": "在这些美好风景之中，有一群来自广西壮族自治区南宁市的孩子，十一名，都很______ (love)。"
+          "stemZh": "在这些美好风景之中，有来自广西壮族自治区南宁市的十一名______ (love) 孩子。"
         },
         {
           "id": "67",
@@ -3553,7 +3553,7 @@ window.JINAN_PAPERS.push({
               "choose — chose — chosen 选择"
             ]
           },
-          "stemZh": "孩子们穿橙色外套，这样的做法______ (choose)，主要是出于安全原因。"
+          "stemZh": "让孩子们穿橙色外套这一做法______ (choose)，主要是出于安全原因。"
         },
         {
           "id": "72",
@@ -3665,7 +3665,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Among these wonderful sights are a group of eleven [[66|lovely]] children from Nanning, Guangxi Zhuang Autonomous Region.",
-          "zh": "在这些美好风景之中，有一群来自广西壮族自治区南宁市的孩子，十一名，都很可爱。",
+          "zh": "在这些美好风景之中，有来自广西壮族自治区南宁市的十一名可爱的孩子。",
           "words": [
             {
               "w": "sight",
@@ -3778,7 +3778,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The use of orange coats worn by the children [[71|was chosen]] mainly for safety reasons.",
-          "zh": "孩子们穿橙色外套，这样的做法被选中，主要是出于安全原因。",
+          "zh": "让孩子们穿橙色外套这一做法被选用，主要是出于安全原因。",
           "words": []
         },
         {
@@ -3940,7 +3940,7 @@ window.JINAN_PAPERS.push({
               "wear glasses 戴眼镜"
             ]
           },
-          "stemZh": "A：______\nB：不，他以前没有。但他现在戴着。",
+          "stemZh": "A：______\nB：不，他以前不戴。但他现在戴着。",
           "sit": {
             "en": "Did Frank use to wear glasses?",
             "zh": "弗兰克过去常常戴眼镜吗？",

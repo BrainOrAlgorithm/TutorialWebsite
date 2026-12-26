@@ -1998,7 +1998,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "They show us how our ancestors (祖先) created Chinese writing characters.",
-          "zh": "它们向我们展示了我们的祖先是如何创造出汉字书写文字的。",
+          "zh": "它们向我们展示了我们的祖先是如何创造出汉字的。",
           "words": [
             {
               "w": "ancestor",
@@ -3527,7 +3527,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Her mother was [[67|surprised]] first and then turned to comfort her, \"It will be quite a long time before that happens!\"",
-          "zh": "妈妈先是一惊，接着转过身安慰她：“那还要很久很久以后才会发生呢！”",
+          "zh": "妈妈起初很惊讶，接着转过身安慰她：“那还要很久很久以后才会发生呢！”",
           "words": [
             {
               "w": "surprised",
@@ -3679,7 +3679,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "We'll both become white [[72|clouds]], and we'll play in the sky together!\"",
-          "zh": "我们都会变成洁白的云朵，一起在天空里玩耍！”",
+          "zh": "我们俩都会变成洁白的云朵，一起在天空里玩耍！”",
           "words": [
             {
               "w": "cloud",
@@ -3697,7 +3697,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "\"I will knock at one cloud after another, asking, 'Are you my mom?'.",
-          "zh": "“我会一朵云接一朵云地去敲门，问：‘你是我的妈妈吗？’。",
+          "zh": "“我会一朵云接一朵云地去敲门，问：‘你是我的妈妈吗？’",
           "words": [
             {
               "w": "knock at",
@@ -3822,7 +3822,7 @@ window.JINAN_PAPERS.push({
               "comfort v. 安慰"
             ]
           },
-          "stemZh": "她的妈妈起初感到______ (surprise)，随后转身安慰她：“那还要很久才会发生呢！”"
+          "stemZh": "妈妈起初很______ (surprise)，接着转过身安慰她：“那还要很久很久以后才会发生呢！”"
         },
         {
           "id": "68",
@@ -3842,7 +3842,7 @@ window.JINAN_PAPERS.push({
               "look around 环顾四周"
             ]
           },
-          "stemZh": "第二天早上，丽莎______ (wake) 后环顾四周问道：“妈妈，如果你去世了，爷爷奶奶去世了，我也去世了，这间屋子怎么办呢？它会空着吗？”"
+          "stemZh": "第二天早上，丽莎______ (wake) 环顾四周问道：“妈妈，如果你去世了，爷爷奶奶去世了，我也去世了，那这间屋子怎么办呢？它会空下来吗？”"
         },
         {
           "id": "69",
@@ -3921,7 +3921,7 @@ window.JINAN_PAPERS.push({
               "cloud n. 云；云朵"
             ]
           },
-          "stemZh": "我们俩都会变成洁白的______ (cloud)，一起在天空中玩耍！"
+          "stemZh": "我们俩都会变成洁白的______ (cloud)，一起在天空里玩耍！"
         },
         {
           "id": "73",
@@ -3960,7 +3960,7 @@ window.JINAN_PAPERS.push({
               "go on doing sth. 继续做某事"
             ]
           },
-          "stemZh": "但小女孩继续______说道：“妈妈，或者，我变成一朵白云，你可以变成天空。”"
+          "stemZh": "但小女孩______说道：“妈妈，或者，我变成一朵白云，你可以变成天空。”"
         },
         {
           "id": "75",

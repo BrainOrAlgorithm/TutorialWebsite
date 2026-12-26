@@ -888,7 +888,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Have you ever wished for a smart <u>assistant</u> that could answer questions, help with homework, or even write stories?",
-          "zh": "你是否曾希望拥有一个聪明的助手，既能回答问题、辅导作业，甚至还能写故事？",
+          "zh": "你是否曾希望拥有一个聪明的助手，能回答问题、辅导作业，甚至还能写故事？",
           "words": [
             {
               "w": "wish for",
@@ -2450,7 +2450,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "在我家附近放风筝怎么样？",
             "B": "去体育中心跑步怎么样？",
-            "C": "去湖边划船怎么样？（注：选项本身语法有误，about 后应接 going）",
+            "C": "去湖边划船怎么样？",
             "D": "去公园画画怎么样？"
           },
           "answer": "B",

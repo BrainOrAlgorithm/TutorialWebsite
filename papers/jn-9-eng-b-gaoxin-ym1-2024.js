@@ -1573,7 +1573,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "According to British scientist Dean Burnett, humans are far more likely to believe information expressed confidently by a confident person or in some other ways using confident language.",
-          "zh": "据英国科学家迪恩·伯内特介绍，人类要更有可能相信由自信的人自信表达出来、或以其他方式用自信语言传递出的信息。",
+          "zh": "据英国科学家迪恩·伯内特介绍，人类有大得多的可能会相信由自信的人自信表达出来、或以其他方式用自信语言传递出的信息。",
           "words": [
             {
               "w": "according to",
@@ -3281,7 +3281,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "66",
           "stem": "You can benefit a lot from flying kites, which not only helps build up ______ (you) body, but gets you relaxed.",
-          "stemZh": "放风筝能让你受益匪浅，它不仅有助于强健______ (you) 身体，还能让你身心放松。",
+          "stemZh": "放风筝能让你受益良多，它不仅有助于强健______ (you) 体魄，还能让你身心放松。",
           "answer": "your",
           "accept": [
             "your"
@@ -3301,7 +3301,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "67",
           "stem": "It is believed that kites ______ (invent) by the famous philosopher Mozi 2,500 years ago, during the Spring and Autumn Period.",
-          "stemZh": "人们相信，风筝是 2500 年前春秋时期的著名哲学家墨子______ (invent) 的。",
+          "stemZh": "人们相信，风筝是 2500 年前春秋时期由著名哲学家墨子______ (invent) 的。",
           "answer": "were invented",
           "accept": [
             "were invented"
@@ -3341,7 +3341,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "69",
           "stem": "During the Tang Dynasty, kites were used more as ______ tool for fun.",
-          "stemZh": "在唐代，风筝更多地被当作______娱乐工具来使用。",
+          "stemZh": "到了唐代，风筝更多地被当作______娱乐工具。",
           "answer": "a",
           "accept": [
             "a"
@@ -3361,7 +3361,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "70",
           "stem": "At first, only royal family (皇族的) ______ (member) could play with kites.",
-          "stemZh": "起初，只有皇族______ (member) 才能放风筝。",
+          "stemZh": "起初，只有皇族______ (member) 才能玩风筝。",
           "answer": "members",
           "accept": [
             "members"
@@ -3401,7 +3401,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "72",
           "stem": "It was a good time to display the kites ______ enjoy the warm weather and the fresh air.",
-          "stemZh": "那是展示风筝______享受温暖天气与清新空气的好时光。",
+          "stemZh": "那是展示风筝______享受温暖天气和清新空气的美好时光。",
           "answer": "and",
           "accept": [
             "and"
@@ -3421,7 +3421,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "73",
           "stem": "Nowadays, flying kites ______ (become) a popular form of pleasure and competition at home and abroad.",
-          "stemZh": "如今，放风筝______ (become) 国内外一种广受欢迎的娱乐与竞技形式。",
+          "stemZh": "如今，放风筝______ (become) 国内外广受欢迎的一种娱乐与竞技形式。",
           "answer": "has become",
           "accept": [
             "has become",
@@ -3442,7 +3442,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "74",
           "stem": "People like flying kites in local or international events ______ (show) their kite-making and kite-flying skills.",
-          "stemZh": "人们喜欢在本地或国际赛事中放风筝，______ (show) 他们的风筝制作与放飞技艺。",
+          "stemZh": "人们喜欢在本地或国际赛事中放风筝，______ (show) 他们的风筝制作和放飞技艺。",
           "answer": "to show",
           "accept": [
             "to show"
@@ -3462,7 +3462,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "75",
           "stem": "The ______ (large) kite museum of the world is in the city of Weifang, known as \"Kite Capital of the World\".",
-          "stemZh": "世界上______ (large) 风筝博物馆位于被誉为“世界风筝之都”的潍坊市。",
+          "stemZh": "世界上______ (large) 风筝博物馆坐落于被誉为“世界风筝之都”的潍坊市。",
           "answer": "largest",
           "accept": [
             "largest"

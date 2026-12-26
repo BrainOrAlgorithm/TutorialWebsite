@@ -586,7 +586,7 @@ window.JINAN_PAPERS.push({
             "A": "通过蒸发融入微风之中。",
             "B": "通过汇成一条河流。",
             "C": "通过渗入沙地消失。",
-            "D": "通过改变自己的本性。"
+            "D": "通过改变自己的本质。"
           },
           "answer": "A",
           "score": 2,
@@ -628,7 +628,7 @@ window.JINAN_PAPERS.push({
             "A": "放弃你所拥有的一切。",
             "B": "如何穿越沙漠。",
             "C": "小溪和沙漠。",
-            "D": "改变带来成功。"
+            "D": "改变意味着成功。"
           },
           "answer": "D",
           "score": 2,
@@ -1254,7 +1254,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "\"We can make <u>it</u> with mass production which means everybody can get a T-shirt and the cost is almost the same as their old ones,\" Tao said.",
-          "zh": "“我们可以对其进行批量生产，这意味着每个人都能买到这样的 T 恤，而且价格几乎和他们原来的旧 T 恤差不多，”陶光明说。",
+          "zh": "“我们可以对其进行批量生产，这意味着每个人都能买到这样的 T 恤，而且价格和他们原来的旧 T 恤几乎一样，”陶光明说。",
           "words": [
             {
               "w": "mass production",
@@ -4446,7 +4446,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Clearly, digital reading is the most popular because it is convenient to use anywhere.",
-          "zh": "显然，数字阅读最受欢迎，因为随时随地使用都很方便。",
+          "zh": "显然，数字阅读最受欢迎，因为在任何地方使用都很方便。",
           "words": [
             {
               "w": "digital",
@@ -4698,7 +4698,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "Clearly, digital reading is the most popular because it is convenient to use anywhere.",
-            "zh": "显然，数字阅读最受欢迎，因为随时随地使用都很方便。",
+            "zh": "显然，数字阅读最受欢迎，因为在任何地方使用都很方便。",
             "pattern": "Clearly, ... is the most popular because it is convenient to ...",
             "note": "汇报完数据后紧跟趋势评价，稳拿“描述并评价调查结果”的双重要点分。"
           },

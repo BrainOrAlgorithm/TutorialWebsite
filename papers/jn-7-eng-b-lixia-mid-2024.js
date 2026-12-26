@@ -4507,7 +4507,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "And in some weeks, [[75|a]] new tooth will start to grow in your mouth.",
-          "zh": "几周之后，一颗新牙就会开始在你嘴里长出来。",
+          "zh": "而且几周之后，一颗新牙就会开始在你嘴里长出来。",
           "words": [
             {
               "w": "grow",
@@ -4538,7 +4538,7 @@ window.JINAN_PAPERS.push({
           "id": "66",
           "num": 66,
           "stem": "The Tooth Fairy ______ (be) a small and cute girl with wings.",
-          "stemZh": "牙仙女 ______ (be) 一个长着翅膀、小巧可爱的女孩。",
+          "stemZh": "牙仙女 ______ (be) 一个长着翅膀的小巧可爱的女孩。",
           "answer": "is",
           "accept": [
             "is"
@@ -4593,7 +4593,7 @@ window.JINAN_PAPERS.push({
           "id": "67",
           "num": 67,
           "stem": "She can look after kids' baby ______ (tooth).",
-          "stemZh": "她能照看孩子们的乳 ______ (tooth)。",
+          "stemZh": "她能照顾孩子们的乳 ______ (tooth)。",
           "answer": "teeth",
           "accept": [
             "teeth"
@@ -4723,7 +4723,7 @@ window.JINAN_PAPERS.push({
           "id": "69",
           "num": 69,
           "stem": "They think it's very ______ (interest).",
-          "stemZh": "他们觉得这非常 ______ (interest)。",
+          "stemZh": "他们认为这非常 ______ (interest)。",
           "answer": "interesting",
           "accept": [
             "interesting"
@@ -4848,7 +4848,7 @@ window.JINAN_PAPERS.push({
           "id": "71",
           "num": 71,
           "stem": "______ night, the Tooth Fairy comes and takes the tooth, then she leaves money behind for kids.",
-          "stemZh": "______ 夜里，牙仙女会来拿走牙齿，然后给孩子们留下钱。",
+          "stemZh": "______ 夜里，牙仙女会来拿走这颗牙齿，然后给孩子们留下钱。",
           "answer": "At",
           "accept": [
             "At"
@@ -4903,7 +4903,7 @@ window.JINAN_PAPERS.push({
           "id": "72",
           "num": 72,
           "stem": "At night, the Tooth Fairy comes and ______ (take) the tooth, then she leaves money behind for kids.",
-          "stemZh": "在夜里，牙仙女会来并 ______ (take) 这颗牙，然后给孩子们留下钱。",
+          "stemZh": "在夜里，牙仙女会来 ______ (take) 这颗牙齿，然后给孩子们留下钱。",
           "answer": "takes",
           "accept": [
             "takes"
@@ -5017,7 +5017,7 @@ window.JINAN_PAPERS.push({
           "id": "74",
           "num": 74,
           "stem": "It is scary ______ (lose) your baby tooth.",
-          "stemZh": "______ (lose) 你的乳牙是一件吓人的事。",
+          "stemZh": "______ (lose) 乳牙是件吓人的事。",
           "answer": "to lose",
           "accept": [
             "to lose"
@@ -5077,7 +5077,7 @@ window.JINAN_PAPERS.push({
           "id": "75",
           "num": 75,
           "stem": "And in some weeks, ______ new tooth will start to grow in your mouth.",
-          "stemZh": "再过几周，______ 新牙就会开始在你的嘴里长出来。",
+          "stemZh": "而且几周之后，______ 新牙就会开始在你嘴里长出来。",
           "answer": "a",
           "accept": [
             "a"

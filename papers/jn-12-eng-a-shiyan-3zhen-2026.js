@@ -511,7 +511,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "取消会议。",
-            "B": "上台作报告。",
+            "B": "作报告。",
             "C": "制作新的幻灯片。"
           },
           "answer": "B",

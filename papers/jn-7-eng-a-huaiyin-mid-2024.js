@@ -4194,7 +4194,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I like reading books and playing basketball after school.",
-          "zh": "我喜欢读书和放学后打篮球。",
+          "zh": "放学后我喜欢读书和打篮球。",
           "words": [
             {
               "w": "like doing",

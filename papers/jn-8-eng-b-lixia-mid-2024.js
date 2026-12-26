@@ -2340,7 +2340,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Luckily, the idea of bee bus stops came out in time and it is working out fine.",
-          "zh": "幸运的是，蜜蜂公交站的创意及时诞生并运转良好。",
+          "zh": "幸运的是，蜜蜂公交站的创意及时出现了，而且效果很好。",
           "words": [
             {
               "w": "in time",
@@ -2841,7 +2841,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "This old tradition was popular in Sichuan.",
-          "zh": "这一传统曾在四川十分流行。",
+          "zh": "这一古老传统曾在四川流行。",
           "words": []
         },
         {
@@ -4125,7 +4125,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "Maybe he could make a sleeping snowman?",
-          "zh": "也许他可以堆一个躺着睡觉的雪人？",
+          "zh": "也许他可以堆一个睡觉的雪人？",
           "words": []
         },
         {
@@ -4479,7 +4479,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "I have to say that I didn't feel good about myself before.",
-          "zh": "我不得不说以前我对自己很不满意。",
+          "zh": "我不得不说以前我对自己不满意。",
           "words": []
         },
         {

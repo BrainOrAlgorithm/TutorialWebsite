@@ -700,7 +700,7 @@ window.JINAN_PAPERS.push({
             "A": "在博物馆的一天。",
             "B": "一位女士的画像。",
             "C": "勇气项链。",
-            "D": "外婆的藏起来的盒子。"
+            "D": "外婆藏起来的盒子。"
           }
         }
       ],
@@ -3928,7 +3928,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "As a result, we had to stay at hotels!\"",
-          "zh": "“结果，我们只好住进了酒店！”",
+          "zh": "结果，我们只好住进了酒店！”",
           "words": [
             {
               "w": "as a result",

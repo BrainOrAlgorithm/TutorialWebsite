@@ -3028,7 +3028,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "找出最有天赋的成员。",
             "B": "让团队摆脱工作中的压力。",
-            "C": "提醒团队合作的重要性。",
+            "C": "提醒团队成员：团队合作很重要。",
             "D": "鼓励团队成员更加努力工作。"
           }
         },
@@ -3610,7 +3610,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "This study showed college students had a difficult time sleeping.",
-          "zh": "这项研究表明大学生们存在入睡困难的问题。",
+          "zh": "这项研究表明大学生们存在睡眠困难的问题。",
           "words": []
         },
         {

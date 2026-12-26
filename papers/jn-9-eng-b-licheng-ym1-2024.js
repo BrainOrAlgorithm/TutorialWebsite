@@ -287,7 +287,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "My mother is a nurse. She cares a lot for patients.",
-          "zh": "我妈妈是一名护士。她照料着很多病人。",
+          "zh": "我妈妈是一名护士。她很用心地照顾病人。",
           "words": [
             {
               "w": "nurse",
@@ -466,7 +466,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "27",
           "stem": "What is the right order of the events that happened at the train station according to the passage?\n① The writer's daughter complained.\n② The businessman felt impatient.\n③ The old man counted coins to buy water.\n④ The writer bought water for the old man.",
-          "stemZh": "根据短文内容，火车站发生事件的正确顺序是什么？\n① 作者的女儿抱怨起来。\n② 那位商人感到不耐烦。\n③ 老人慢慢数硬币想买水。\n④ 作者给老人买了水。",
+          "stemZh": "根据短文内容，火车站发生事件的正确顺序是什么？\n① 作者的女儿抱怨起来。\n② 那位商人感到不耐烦。\n③ 老人数硬币，想买水。\n④ 作者给老人买了水。",
           "options": [
             {
               "key": "A",
@@ -611,7 +611,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "告诉我们要学会与他人分享。",
             "B": "告诉我们不要嘲笑穷人。",
-            "C": "告诉我们行动中的善意胜过言语（身教胜于言传）。",
+            "C": "告诉我们行动中的善意胜过言语（行动胜于言语）。",
             "D": "与我们分享一段有趣的经历。"
           },
           "answer": "C",
@@ -912,7 +912,7 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "能够迅速传播（具有传染性）的。",
+            "A": "能够迅速传播的。",
             "B": "能够轻松呼吸的。",
             "C": "容易改变的。",
             "D": "能很快入睡的。"
@@ -3622,7 +3622,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "67",
           "stem": "While my aunt was talking with my mom at home, my cousin felt a bit ______ (boring).",
-          "stemZh": "姑姑和妈妈在家聊天时，我表妹觉得有点______。",
+          "stemZh": "姑姑和妈妈在家聊天时，我表妹觉得有点______ (boring)。",
           "answer": "bored",
           "accept": [
             "bored"
@@ -3642,7 +3642,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "68",
           "stem": "There we bought two kites and started flying ______ (they).",
-          "stemZh": "在那里我们买了两个风筝，然后开始放______。",
+          "stemZh": "在那里我们买了两个风筝，然后开始放______ (they)。",
           "answer": "them",
           "accept": [
             "them"
@@ -3661,7 +3661,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "69",
           "stem": "Later, we ______ (sit) down on a bench and looked at the gardens.",
-          "stemZh": "后来，我们在长椅上______下来，欣赏着花园。",
+          "stemZh": "后来，我们在长椅上______ (sit) 下来，欣赏着花园。",
           "answer": "sat",
           "accept": [
             "sat"
@@ -3700,7 +3700,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "71",
           "stem": "As adults, we often make plans ______ (careful) in order to have a great day.",
-          "stemZh": "作为成年人，为了度过美好的一天，我们常常______制订计划。",
+          "stemZh": "作为成年人，为了度过美好的一天，我们常常______ (careful) 制订计划。",
           "answer": "carefully",
           "accept": [
             "carefully"
@@ -3740,7 +3740,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "73",
           "stem": "I think we should be more like ______ (child).",
-          "stemZh": "我认为我们应该更像______一样。",
+          "stemZh": "我认为我们应该更像______ (child) 一样。",
           "answer": "children",
           "accept": [
             "children"
@@ -3778,7 +3778,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "75",
           "stem": "Today is a gift. That's why it ______ (call) present.",
-          "stemZh": "今天是一份礼物。这就是为什么它______“present（当下/礼物）”。",
+          "stemZh": "今天是一份礼物。这就是为什么它______ (call) “present（当下/礼物）”。",
           "answer": "is called",
           "accept": [
             "is called"
@@ -3855,7 +3855,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "While we were doing that, Alice jumped up and down and I knew she was truly having great fun.",
-          "zh": "放风筝时，爱丽丝高兴得跳上跳下，我知道她真的玩得非常开心。",
+          "zh": "放风筝时，爱丽丝蹦蹦跳跳的，我知道她真的玩得非常开心。",
           "words": [
             {
               "w": "jump up and down",

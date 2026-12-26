@@ -1242,7 +1242,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It is a time to thank volunteers for their achievements.",
-          "zh": "这是向志愿者们所取得成就表达感谢的时刻。",
+          "zh": "这是为志愿者们取得的成就向他们表示感谢的时刻。",
           "words": [
             {
               "w": "achievement",
@@ -1964,7 +1964,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "That's cold, but not colder than Antarctica or the Arctic Circle, for example, Gliese 581g is bigger than the Earth.",
-          "zh": "这听起来很冷，但并不比南极洲或北极圈更冷；例如，格利泽 581g 的体积比地球更大。",
+          "zh": "这很冷，但并不比南极洲或北极圈更冷；例如，格利泽 581g 的体积比地球更大。",
           "words": [
             {
               "w": "Antarctica",

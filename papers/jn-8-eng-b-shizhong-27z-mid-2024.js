@@ -3878,7 +3878,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "68",
           "stem": "She is disabled, but her parents give her great support (支持) on her ______ (educate).",
-          "stemZh": "她身有残疾，但父母在她的______ (educate) 上给予了极大支持。",
+          "stemZh": "她身有残疾，但父母在她的______ (educate) 上给予了极大的支持。",
           "answer": "education",
           "accept": [
             "education"
@@ -3976,7 +3976,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "73",
           "stem": "In the daily life, Zhao also wants ______ (help) more disabled people.",
-          "stemZh": "在日常生活中，赵红程也想______ (help) 更多残障人士。",
+          "stemZh": "在日常生活中，赵红程还想______ (help) 更多残障人士。",
           "answer": "to help",
           "accept": [
             "to help"

@@ -2281,7 +2281,7 @@ window.JINAN_PAPERS.push({
             "A": "他的姐姐/妹妹。",
             "B": "他的朋友。",
             "C": "他的妈妈。",
-            "D": "他的堂/表兄弟（姐妹）。"
+            "D": "他的表哥/表弟。"
           },
           "answer": "D",
           "score": 2,
@@ -4299,7 +4299,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "D",
           "text": "What do you want to do in the vacation?",
-          "zh": "你在假期里想做什么？"
+          "zh": "你在假期里想要做什么呢？"
         },
         {
           "key": "E",

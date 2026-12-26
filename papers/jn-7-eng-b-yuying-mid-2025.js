@@ -978,7 +978,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "But if you choose to help with the housework without or before being asked to do so, you will be in control of your own time.",
-          "zh": "但如果你选择在被要求之前就帮忙做家务，你就能掌控自己的时间。",
+          "zh": "但如果你选择不用别人要求、或者在被要求之前就帮忙做家务，你就能掌控自己的时间。",
           "words": [
             {
               "w": "in control of",
@@ -4049,7 +4049,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The movie teaches us two lessons: Don't judge others by [[59|their]] looks, and always follow your heart.",
-          "zh": "这部电影教会了我们两条道理：不要凭他们的外貌评判别人，并且永远追随自己的内心。",
+          "zh": "这部电影教会了我们两条道理：评判别人时不要凭他们的外貌，并且永远追随自己的内心。",
           "words": [
             {
               "w": "judge",
@@ -4230,7 +4230,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "59",
           "stem": "The movie teaches us two lessons: Don't judge others by ________ (they) looks, and always follow your heart.",
-          "stemZh": "这部电影教会了我们两条道理：不要凭______ (they) 外貌评判别人，并且永远追随自己的内心。",
+          "stemZh": "这部电影教会了我们两条道理：评判别人时不要凭______ (they) 外貌，并且永远追随自己的内心。",
           "answer": "their",
           "accept": [
             "their"

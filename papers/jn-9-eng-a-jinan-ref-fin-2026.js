@@ -999,7 +999,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Without her love and attention, I would have been lost to my childhood.",
-          "zh": "如果没有她的爱与关照，我恐怕早已迷失在童年里。",
+          "zh": "如果没有她的爱与关照，我早就迷失在童年里了。",
           "words": [
             {
               "w": "attention",
@@ -3439,7 +3439,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Unfortunately, so many animals have [[32|shorter]] lives than us.",
-          "zh": "不幸的是，许多动物的生命比我们短。",
+          "zh": "不幸的是，有这么多动物的寿命比我们短。",
           "words": [
             {
               "w": "unfortunately",

@@ -1295,7 +1295,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "So if you're one of the oh-ohs, there are reasons to be hopeful about the future.",
-          "zh": "所以，如果你也是 00 后的一员，你有理由对未来充满希望。",
+          "zh": "所以，如果你是 00 后的一员，你有理由对未来充满希望。",
           "words": [
             {
               "w": "hopeful",
@@ -3597,7 +3597,7 @@ window.JINAN_PAPERS.push({
               "tired adj. 疲惫的"
             ]
           },
-          "stemZh": "我妈妈不得不包揽所有家务，______她总是非常累。"
+          "stemZh": "我妈妈不得不包揽所有家务，______她总是非常疲惫。"
         },
         {
           "id": "70",
@@ -3660,7 +3660,7 @@ window.JINAN_PAPERS.push({
               "make a living 谋生"
             ]
           },
-          "stemZh": "在家里，我通常帮妈妈做家务，______ (make) 她感到轻松。"
+          "stemZh": "在家时，我通常会帮妈妈做家务，______ (make) 她轻松一些。"
         },
         {
           "id": "73",
@@ -3702,7 +3702,7 @@ window.JINAN_PAPERS.push({
               "come back home 回家"
             ]
           },
-          "stemZh": "爸爸妈妈认为______ (exciting) 时刻就是我回家的时候。"
+          "stemZh": "爸爸妈妈觉得______ (exciting) 的时刻就是我回家的时候。"
         },
         {
           "id": "75",
@@ -3759,7 +3759,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Tears (眼泪) [[66|went]] out of my eyes after I answered a call from my family.",
-          "zh": "接完家里的电话后，眼泪从我的眼眶里涌了出来。",
+          "zh": "接完家里的电话后，眼泪从我的眼里涌了出来。",
           "words": [
             {
               "w": "tear",
@@ -4165,7 +4165,7 @@ window.JINAN_PAPERS.push({
               ]
             ]
           },
-          "stemZh": "A：你哥哥昨晚七点钟正在做什么？\nB：______。"
+          "stemZh": "A：你哥哥/弟弟昨晚七点钟正在做什么？\nB：______。"
         },
         {
           "id": "79",
@@ -4429,7 +4429,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Then we read newspapers to them and listened to their interesting stories about the past.",
-          "zh": "接着，我们给他们读报纸，并聆听他们讲述过去有趣的故事。",
+          "zh": "接着，我们给他们读报纸，并聆听他们讲述关于过去的有趣故事。",
           "words": [
             {
               "w": "read newspapers",

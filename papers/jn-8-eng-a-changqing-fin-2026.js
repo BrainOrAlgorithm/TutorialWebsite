@@ -621,7 +621,7 @@ window.JINAN_PAPERS.push({
               "result n. 结果"
             ]
           },
-          "stemZh": "以下哪一句可以填入第4段的空白处？",
+          "stemZh": "以下哪一句可以填入第4段的 ______ 处？",
           "optionsZh": {
             "A": "为什么会发生这种情况？",
             "B": "最终结果是什么？",
@@ -2227,7 +2227,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "For example, if you want to ask your classmate for help, you can say \"Could you please help me with my math homework?\" instead of \"I need your help.\"",
-          "zh": "例如，如果你想请同学帮忙，你可以说“你能在数学作业上帮帮我吗？”，而不是说“我需要你的帮助。”",
+          "zh": "例如，如果你想请同学帮忙，你可以说“请你在数学作业上帮帮我，好吗？”，而不是说“我需要你的帮助。”",
           "words": [
             {
               "w": "instead of",

@@ -132,7 +132,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Time: 9:00 a.m.—5:00 p.m., on May 15th · Place: On the South International Square",
-          "zh": "时间：5月15日上午9:00至下午17:00。地点：南方国际广场。",
+          "zh": "时间：5月15日上午9:00至下午5:00。地点：南方国际广场。",
           "words": [
             {
               "w": "square",
@@ -1689,7 +1689,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Traditionally, about the art of making tea, the most important part is the types of tea, water quality, the control of fire, the choices of tea tools, and the skills of brewing (煮茶).",
-          "zh": "传统上，制茶煮茶艺术最关键的部分包括茶叶种类、水质、火候控制、茶具选择以及烹煮技艺。",
+          "zh": "传统上，煮茶艺术最关键的部分包括茶叶种类、水质、火候控制、茶具选择以及烹煮技艺。",
           "words": [
             {
               "w": "quality",
@@ -1701,7 +1701,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "In some ways, the art of making tea is a kind of communication between tea and people.",
-          "zh": "从某种意义上说，煮茶艺术是茶与人之间的一种对话与交流。",
+          "zh": "从某种意义上说，煮茶艺术是茶与人之间的一种交流。",
           "words": [
             {
               "w": "in some ways",
@@ -2144,7 +2144,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "That explains why you're more likely to catch a yawn from your best friend or family member than from a stranger.",
-          "zh": "这解释了为什么你比面对陌生人时更容易被最好的朋友或家人“传染”打哈欠。",
+          "zh": "这解释了为什么比起陌生人，你更容易被最好的朋友或家人“传染”打哈欠。",
           "words": [
             {
               "w": "be likely to do",
@@ -2818,7 +2818,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "From the first day there, the other kids often [[33|laughed at]] me and called me names mainly because of my hearing aid (助听器) and the way I talked.",
-          "zh": "从到校第一天起，其他孩子就常常嘲笑我、给我起外号，主要是因为我戴着助听器以及我说话的方式。",
+          "zh": "从到校第一天起，其他孩子就常常嘲笑我、骂我，主要是因为我戴着助听器以及我说话的方式。",
           "words": [
             {
               "w": "laugh at",
@@ -3008,7 +3008,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "A simple three-word phrase has totally [[45|changed]] my young life, \"THAT'S RIGHT, STEPHEN!\"",
-          "zh": "一句简简单单的三个词短语彻底改变了我年少的人生——“答对了，斯蒂芬！”",
+          "zh": "一个简简单单的、由三个词组成的短语彻底改变了我年少的人生——“答对了，斯蒂芬！”",
           "words": [
             {
               "w": "phrase",
@@ -3958,7 +3958,7 @@ window.JINAN_PAPERS.push({
               "encourage sb. to do sth. 鼓励某人做某事"
             ]
           },
-          "stemZh": "并鼓励我______ (try) 试试它，”奥勒说。"
+          "stemZh": "并鼓励我______ (try) 它，”奥勒说。"
         },
         {
           "id": "51",

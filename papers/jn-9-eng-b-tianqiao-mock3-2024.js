@@ -289,7 +289,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Grade B: Low-fat milk · Diet drinks such as Diet Coke; 1–5% sugar · < 1.2% saturated fat",
-          "zh": "B 级：低脂牛奶 · 无糖/低卡饮料（如健怡可乐）；含糖量 1%–5% · 饱和脂肪 < 1.2%",
+          "zh": "B 级：低脂牛奶 · 低热量饮料（如健怡可乐）；含糖量 1%–5% · 饱和脂肪 < 1.2%",
           "words": [
             {
               "w": "low-fat",
@@ -4401,7 +4401,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Some students spend too much time on phones and computers, while others have bad reading habits, such as reading in poor light or lying in bed.",
-          "zh": "一些学生在手机和电脑上花太多时间，另一些学生则有不良的阅读习惯，比如在昏暗的光线下看书或躺着看书。",
+          "zh": "一些学生在手机和电脑上花太多时间，另一些学生则有不良的阅读习惯，比如在昏暗的光线下看书或躺在床上看书。",
           "words": [
             {
               "w": "habit",

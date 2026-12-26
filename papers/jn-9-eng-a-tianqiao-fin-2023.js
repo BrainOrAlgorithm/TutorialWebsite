@@ -1572,7 +1572,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Please come soon, Mr. Miller.",
-          "zh": "米勒先生，请尽快前来认领。”",
+          "zh": "米勒先生，请尽快过来。”",
           "words": []
         },
         {
@@ -2347,7 +2347,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "一个可爱的女孩",
             "B": "一块新手表",
-            "C": "一场糟糕的交通",
+            "C": "糟糕的交通",
             "D": "不幸的一天"
           }
         }
@@ -3090,7 +3090,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "向邻居寻求帮助。",
             "B": "把移动图书馆送给邻居。",
-            "C": "在更多村庄开展以垃圾换书的活动。",
+            "C": "在更多村庄用书换垃圾。",
             "D": "告诉孩子们少花时间玩网游。"
           }
         },

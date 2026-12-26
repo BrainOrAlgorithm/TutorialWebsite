@@ -2051,7 +2051,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "\"We think of peach as being a nostalgic (怀旧的) colour,\" said Eiseman. \"More often a woman's colour.",
-          "zh": "“我们把桃色视作一种怀旧的颜色，”艾斯曼说，“更多时候是女性的颜色。”",
+          "zh": "“我们把桃色视作一种怀旧的颜色，”艾斯曼说，“更多时候是女性的颜色。",
           "words": [
             {
               "w": "nostalgic",
@@ -2069,7 +2069,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "I think that speaks to the modernity of the shade.\"",
-          "zh": "我认为这正体现了这种色调的现代感。",
+          "zh": "我认为这正体现了这种色调的现代感。”",
           "words": []
         },
         {
@@ -2312,7 +2312,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "我在那里玩得很开心。",
             "B": "你愿意和我一起去那里吗？",
-            "C": "我希望能看到更多的戏曲。",
+            "C": "我希望能看更多的戏曲。",
             "D": "我明天要去上海。"
           }
         }
@@ -3442,7 +3442,7 @@ window.JINAN_PAPERS.push({
               "say good morning to sb. 向某人道早安"
             ]
           },
-          "stemZh": "在向金先生______ (say) “早上好”之后，比尔告诉了他自己做的噩梦。"
+          "stemZh": "向金先生______ (say) “早上好”之后，比尔把自己的噩梦告诉了他。"
         },
         {
           "id": "69",

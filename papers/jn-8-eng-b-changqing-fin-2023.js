@@ -87,7 +87,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "这个故事是如何开始的？",
             "B": "美猴王是谁？",
-            "C": "后羿射下了太阳吗？"
+            "C": "后羿射太阳吗？"
           }
         },
         {
@@ -3706,7 +3706,7 @@ window.JINAN_PAPERS.push({
               "borrow v. 借入"
             ]
           },
-          "stemZh": "王先生在哪里？他去图书馆了。他想借几本图书馆的书。"
+          "stemZh": "王先生在哪里？他______ (go) 图书馆。他想借几本图书馆的书。"
         },
         {
           "id": "62",
@@ -3729,7 +3729,7 @@ window.JINAN_PAPERS.push({
               "countryside n. 乡村"
             ]
           },
-          "stemZh": "这位老人喜欢住在宁静的乡村里。"
+          "stemZh": "这位老人喜欢住在______ (peace) 乡村里。"
         },
         {
           "id": "63",
@@ -3752,7 +3752,7 @@ window.JINAN_PAPERS.push({
               "use sth. to do sth. 用某物做某事"
             ]
           },
-          "stemZh": "他用他的刀切掉了自己的右臂。"
+          "stemZh": "他用他的刀______ (cut) 掉自己的右臂。"
         },
         {
           "id": "64",
@@ -3774,7 +3774,7 @@ window.JINAN_PAPERS.push({
               "comfortably adv. 舒适地"
             ]
           },
-          "stemZh": "如果你想过得舒适，就必须努力工作。"
+          "stemZh": "如果你想过得______ (comfortable)，就必须努力工作。"
         },
         {
           "id": "65",
@@ -3797,7 +3797,7 @@ window.JINAN_PAPERS.push({
               "moved adj. 感动的"
             ]
           },
-          "stemZh": "晚饭时，我们对妈妈说：“母亲节快乐！”她既感激又感动。"
+          "stemZh": "晚饭时，我们对妈妈说：“母亲节快乐！”她既感激又______ (move)。"
         },
         {
           "id": "66",
@@ -3821,7 +3821,7 @@ window.JINAN_PAPERS.push({
               "school hall 学校礼堂"
             ]
           },
-          "stemZh": "你今晚愿意来学校礼堂看她的演出吗？"
+          "stemZh": "你今晚愿意来学校礼堂看她的______ (perform) 吗？"
         },
         {
           "id": "67",
@@ -3843,7 +3843,7 @@ window.JINAN_PAPERS.push({
               "ring v. （铃、电话等）响（过去式 rang）"
             ]
           },
-          "stemZh": "当她正在看书的时候，电话响了。"
+          "stemZh": "当她______ (read) 一本书的时候，电话响了。"
         }
       ]
     },
@@ -3892,7 +3892,7 @@ window.JINAN_PAPERS.push({
               "terrible adj. 糟糕的"
             ]
           },
-          "stemZh": "昨天真是糟糕的一天。"
+          "stemZh": "昨天真是______糟糕的一天。"
         },
         {
           "id": "69",
@@ -3914,7 +3914,7 @@ window.JINAN_PAPERS.push({
               "bus stop 公交车站"
             ]
           },
-          "stemZh": "我跑向公交车站。"
+          "stemZh": "我______ (run) 向公交车站。"
         },
         {
           "id": "70",
@@ -3936,7 +3936,7 @@ window.JINAN_PAPERS.push({
               "get to school 到达学校"
             ]
           },
-          "stemZh": "当我到达学校时已经八点半了。"
+          "stemZh": "______我到达学校时已经八点半了。"
         },
         {
           "id": "71",
@@ -3958,7 +3958,7 @@ window.JINAN_PAPERS.push({
               "go home 回家"
             ]
           },
-          "stemZh": "四点半时，到了回家的时间。"
+          "stemZh": "四点半时到了______ (go) 家的时间。"
         },
         {
           "id": "72",
@@ -3981,7 +3981,7 @@ window.JINAN_PAPERS.push({
               "rain heavily 下大雨"
             ]
           },
-          "stemZh": "我正在等公交车，就在这时突然下起了大雨。"
+          "stemZh": "我正在等公交车，就在这时……突然……开始______ (heavy) 下雨。"
         },
         {
           "id": "73",
@@ -4004,7 +4004,7 @@ window.JINAN_PAPERS.push({
               "look for 寻找"
             ]
           },
-          "stemZh": "我以为书包里有一把雨伞，所以我一直试着找它。"
+          "stemZh": "我以为______ (I) 书包里有一把雨伞，所以我一直试着找它。"
         },
         {
           "id": "74",
@@ -4026,7 +4026,7 @@ window.JINAN_PAPERS.push({
               "be busy doing sth. 忙于做某事"
             ]
           },
-          "stemZh": "我忙着找雨伞，以至于没看到一辆车开了过来。"
+          "stemZh": "我忙着______ (look) 雨伞，以至于没看见一辆车开过来。"
         },
         {
           "id": "75",
@@ -4049,7 +4049,7 @@ window.JINAN_PAPERS.push({
               "dumpling n. 饺子"
             ]
           },
-          "stemZh": "我洗了个热水澡，吃了一些热乎乎的饺子。"
+          "stemZh": "我洗了个热水澡，吃了一些热乎乎的______ (dumpling)。"
         }
       ],
       "translation": [

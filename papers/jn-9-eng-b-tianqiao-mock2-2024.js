@@ -250,7 +250,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Teen writing competition",
-          "zh": "青少年英语写作大赛",
+          "zh": "青少年写作比赛",
           "words": [
             {
               "w": "competition",
@@ -1362,7 +1362,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "而且没人能从中得到任何收获",
-            "B": "但它既有益处又充满乐趣",
+            "B": "但它可以既有益处又充满乐趣",
             "C": "而且它对年轻人的大脑有害",
             "D": "但每个学生都必须学习它"
           },
@@ -1465,7 +1465,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "40",
           "stem": "Where is the text probably taken from?",
-          "stemZh": "这篇文章最有可能节选自哪里？",
+          "stemZh": "这篇文章可能节选自哪里？",
           "options": [
             {
               "key": "A",
@@ -1562,7 +1562,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Learning to play an instrument is hard work, but it can be helpful and fun.",
-          "zh": "学习演奏一门乐器十分辛苦，但它既有益处又充满乐趣。",
+          "zh": "学习演奏一门乐器十分辛苦，但它可以既有益处又充满乐趣。",
           "words": []
         },
         {
@@ -1667,7 +1667,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "For that reason, children should be allowed to do something they enjoy or are good at instead.",
-          "zh": "因此，应当允许孩子们去做自己喜欢或擅长的事情作为替代。",
+          "zh": "因此，应当允许孩子们改做自己喜欢或擅长的事情。",
           "words": []
         },
         {

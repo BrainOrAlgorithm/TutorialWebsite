@@ -241,7 +241,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Suddenly, an old man comes and says, \"Young man, I have seen what you did to the [[33|woman]].",
-          "zh": "突然，一位老人走过来对他说：“年轻人，我看见了你为那位女士所做的事。”",
+          "zh": "突然，一位老人走过来对他说：“年轻人，我看见了你为那位女士所做的事。",
           "words": [
             {
               "w": "suddenly",
@@ -253,7 +253,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I am the manager (经理) of a big company. I need a good young man like you.",
-          "zh": "“我是一家大公司的经理，我需要一个像你这样的好青年。",
+          "zh": "我是一家大公司的经理，我需要一个像你这样的好青年。",
           "words": [
             {
               "w": "manager",
@@ -1311,7 +1311,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "I must stay up late to do it tonight,\" Sam says.",
-          "zh": "我今晚必须熬夜把它做完，”山姆说。",
+          "zh": "我今晚必须熬夜写作业，”山姆说。",
           "words": [
             {
               "w": "stay up late",
@@ -1323,7 +1323,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "\"Bill has a ping-pong game next Tuesday. He wants me to practice it with him tomorrow.",
-          "zh": "“比尔下周二有一场乒乓球比赛，他想让我明天陪他练习。”",
+          "zh": "“比尔下周二有一场乒乓球比赛，他想让我明天陪他练习。",
           "words": [
             {
               "w": "practice",
@@ -1335,7 +1335,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Toby's birthday is next Monday and he asks me to help him tidy up his house on Sunday.",
-          "zh": "“托比的生日在下周一，他让我周日去帮他收拾房子。",
+          "zh": "托比的生日在下周一，他让我周日去帮他收拾房子。",
           "words": [
             {
               "w": "tidy up",
@@ -1365,7 +1365,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Sam knows his mother is right. He says, \"Maybe I can tell Bill that I can only practice with him tomorrow morning. And I can help Toby with the cleaning tomorrow afternoon.",
-          "zh": "山姆知道妈妈说得对，他说：“也许我可以告诉比尔我明天上午才能陪他练球，明天下午再去帮托比打扫卫生。",
+          "zh": "山姆知道妈妈说得对，他说：“也许我可以告诉比尔我只能明天上午陪他练球，明天下午再去帮托比打扫卫生。",
           "words": []
         },
         {

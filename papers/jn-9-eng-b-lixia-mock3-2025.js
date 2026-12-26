@@ -1701,7 +1701,7 @@ window.JINAN_PAPERS.push({
               "sell v. 推销；出售"
             ]
           },
-          "stemZh": "第五段中画线词 “intrusive” 的中文意思最可能是什么？",
+          "stemZh": "第五段中画线词 “intrusive” 的中文意思可能是什么？",
           "optionsZh": {
             "A": "便利的",
             "B": "复杂的",

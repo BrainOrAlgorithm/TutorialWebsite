@@ -125,7 +125,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "21:40 Problem—What Problem? — Phone in to ask Aunt Vera for advice if you have a problem with your parents, friends or love.",
-          "zh": "21:40 《烦恼——什么烦恼？》—— 如果你与父母、朋友或感情方面遇到困扰，可以打进电话向维拉阿姨寻求建议。",
+          "zh": "21:40 《烦恼——什么烦恼？》—— 如果你在父母、朋友或感情方面遇到困扰，可以打进电话向维拉阿姨寻求建议。",
           "words": [
             {
               "w": "phone in",

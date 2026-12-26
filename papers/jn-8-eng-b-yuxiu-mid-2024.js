@@ -1028,7 +1028,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "John: I failed in an English exam. [[37|Could you please give me some advice?]]",
-          "zh": "约翰：我英语考试不及格。你能给我一些建议吗？",
+          "zh": "约翰：我英语考试不及格。请你给我一些建议好吗？",
           "words": [
             {
               "w": "fail",
@@ -1199,7 +1199,7 @@ window.JINAN_PAPERS.push({
             "A": "你为什么喜欢英语？",
             "B": "你怎么把英语学得这么好？",
             "C": "我们去外面玩好吗？",
-            "D": "你能给我提些建议吗？"
+            "D": "请你给我一些建议好吗？"
           }
         },
         {
@@ -2791,7 +2791,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "This is because they use their low opinion of the situation's results to encourage themselves to perform better.\"",
-          "zh": "这是因为他们利用自己对局势结果的低预期，激励自己表现得更好。”",
+          "zh": "这是因为他们利用自己对事情结果的低预期，激励自己表现得更好。”",
           "words": [
             {
               "w": "encourage",
@@ -2993,7 +2993,7 @@ window.JINAN_PAPERS.push({
             "A": "他们利用每种情况的最终目标。",
             "B": "他们利用他人的鼓励。",
             "C": "他们利用自己在工作或学习中的表现。",
-            "D": "他们利用自己对局势结果的低预期。"
+            "D": "他们利用自己对事情结果的低预期。"
           }
         },
         {

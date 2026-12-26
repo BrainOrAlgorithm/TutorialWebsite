@@ -2040,7 +2040,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "B: You can go along Daxue Road and turn right when you see the supermarket.",
-          "zh": "B：您可以沿着大学路走，看到超市时向右转。",
+          "zh": "B：你可以沿着大学路走，看到超市时向右转。",
           "words": [
             {
               "w": "go along",
@@ -2080,7 +2080,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "B: Yes, bus No. 3 can take you there.",
-          "zh": "B：可以，3 路公交车能带您到那里。",
+          "zh": "B：可以，3 路公交车能带你到那里。",
           "words": []
         },
         {
@@ -2289,7 +2289,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "He was too afraid to open it. At last, he opened it slowly.",
-          "zh": "他太害怕而不敢拆开，最后还是慢慢拆开了。",
+          "zh": "他太害怕了，不敢拆开，最后还是慢慢拆开了。",
           "words": [
             {
               "w": "too ... to ...",
@@ -3474,7 +3474,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Technically speaking, this was one of the most challenging high speed rail routes ever built: nearly 90% of the track was laid either on bridges or in tunnels (隧道).",
-          "zh": "从技术上讲，这是有史以来最具挑战性的高铁线路之一：近 90% 的轨道建在桥梁或隧道里。",
+          "zh": "从技术上讲，这是有史以来最具挑战性的高铁线路之一：近 90% 的轨道建在桥梁上或隧道里。",
           "words": [
             {
               "w": "challenging",
@@ -4445,7 +4445,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "2. [[74|Don't lie in bed awake.]]",
-          "zh": "2.不要清醒地躺在床上。",
+          "zh": "2. 不要清醒地躺在床上。",
           "words": []
         },
         {

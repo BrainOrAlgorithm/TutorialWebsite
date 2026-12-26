@@ -1466,7 +1466,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"You have been practicing typing on your green typewriter [[25|recently]] and I believe you'll catch on,\" I said. \"You always said you could do anything if you set your [[26|mind]] to it.\"",
-          "zh": "“你最近一直在那台绿色打字机上练习打字，我相信你会赶上来的，”我说，“你总是说，只要你下定决心，任何事情你都能做成。”",
+          "zh": "“你最近一直在那台绿色打字机上练习打字，我相信你会学会的，”我说，“你总是说，只要你下定决心，任何事情你都能做成。”",
           "words": [
             {
               "w": "catch on",
@@ -2824,7 +2824,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "March 2nd is Old Stuff Day (旧物日). It is all about old stuff. Things that you used have been forgotten for ages in your home. You must have some old stuff around. And today is all about enjoying it and reusing (重新使用) it.",
-          "zh": "3月2日是“旧物日”。这个节日完全关乎旧物品。你曾经使用过的东西可能已经在家中被遗忘了很久，你身边一定有一些旧物件。而今天的一切就是为了欣赏它们、重新利用它们。",
+          "zh": "3月2日是“旧物日”。这个节日完全关乎旧物品。你曾经使用过的东西已经在家中被遗忘了很久，你身边一定有一些旧物件。而今天的一切就是为了欣赏它们、重新利用它们。",
           "words": [
             {
               "w": "for ages",

@@ -666,7 +666,7 @@ window.JINAN_PAPERS.push({
             "A": "大卫的。",
             "B": "安娜的。",
             "C": "山姆的。",
-            "D": "腾飞的。"
+            "D": "滕飞的。"
           },
           "answer": "C",
           "score": 2,
@@ -1007,7 +1007,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "After class, I often play basketball with my friend Teng Fei.",
-          "zh": "下课后，我经常和我的朋友腾飞一起打篮球。",
+          "zh": "下课后，我经常和我的朋友滕飞一起打篮球。",
           "words": [
             {
               "w": "after class",

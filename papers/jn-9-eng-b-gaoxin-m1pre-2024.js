@@ -1622,7 +1622,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Grade B: Low-fat milk, Diet drinks such as Diet Coke — 1-5% sugar, < 1.2% saturated fat.",
-          "zh": "B 级：低脂牛奶、无糖/低卡饮品（如健怡可乐）——含糖量 1% 至 5%，饱和脂肪低于 1.2%。",
+          "zh": "B 级：低脂牛奶、低热量饮品（如健怡可乐）——含糖量 1% 至 5%，饱和脂肪低于 1.2%。",
           "words": [
             {
               "w": "diet drink",
@@ -2370,7 +2370,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "First, the robot swam up and down in rows at about six feet above the lake bed, collecting information with the special camera.",
-          "zh": "首先，机器人在距离湖底约六英尺的高度成排往返巡游，利用特种相机采集信息。",
+          "zh": "首先，机器人在距离湖底约六英尺的高度一行一行地来回游动，利用特种相机采集信息。",
           "words": [
             {
               "w": "in rows",
@@ -3087,7 +3087,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "67",
           "stem": "\"I prepared four rooms in the ______ (one) year and started to make money later,\" Fan said.",
-          "stemZh": "“我在第______ (one) 年准备了四间客房，后来就开始赚钱了，”樊兆义说。",
+          "stemZh": "“我在______ (one) 年准备了四间客房，后来就开始赚钱了，”樊兆义说。",
           "answer": "first",
           "accept": [
             "first"

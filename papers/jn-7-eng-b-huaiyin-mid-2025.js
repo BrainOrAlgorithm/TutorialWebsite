@@ -2927,7 +2927,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "She gives me candies and tells funny stories about the past.",
-          "zh": "她给我糖果并讲过去有趣的故事。",
+          "zh": "她给我糖果，还讲关于过去的有趣故事。",
           "words": [
             {
               "w": "in the past / about the past",

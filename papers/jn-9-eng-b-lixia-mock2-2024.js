@@ -288,7 +288,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "She works in the Noodle House, a restaurant in Xi'an.",
-          "zh": "她在西安的一家名为面馆的餐馆工作。",
+          "zh": "她在西安的一家名为“面馆”的餐馆工作。",
           "words": [
             {
               "w": "restaurant",
@@ -532,7 +532,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "中央广场。",
             "B": "大公园。",
-            "C": "河畔音乐屋。",
+            "C": "河畔音乐厅。",
             "D": "体育中心。"
           }
         },

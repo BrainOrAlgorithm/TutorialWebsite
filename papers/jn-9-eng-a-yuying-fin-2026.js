@@ -1098,7 +1098,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "11",
           "stem": "When are our brains almost at their full size according to scientists?",
-          "stemZh": "根据科学家的说法，我们的大脑在几岁时体积几乎达到完全大小？",
+          "stemZh": "根据科学家的说法，我们的大脑在几岁时体积几乎长到成人大小？",
           "options": [
             {
               "key": "A",
@@ -2470,7 +2470,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "你觉得它怎么样？",
-            "B": "你是和妹妹一起去的吗？",
+            "B": "你是和你的姐姐/妹妹一起去的吗？",
             "C": "你在哪里找到它们的？",
             "D": "最美丽的地方是哪里？"
           },
@@ -2740,7 +2740,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "For example, by playing pop music and classical music with ancient instruments, it tries to combine (结合) the ancient and the [[42|modern]] , as well as the Chinese and the Western.",
-          "zh": "例如，通过用古代乐器演奏流行音乐和古典音乐，乐团力图将古代与现代、中国与西方融为一体。",
+          "zh": "例如，通过用古代乐器演奏流行音乐和古典音乐，乐团力图将古代与现代、中国与西方结合起来。",
           "words": [
             {
               "w": "combine",
@@ -2922,7 +2922,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "34",
           "stem": "With the instruments and scores (总谱), most orchestras ______ perform at any time.",
-          "stemZh": "有了乐器和总谱，大多数乐团______随时演出。",
+          "stemZh": "只要有了乐器和总谱，大多数乐团随时都______登台演出。",
           "options": [
             {
               "key": "A",
@@ -2963,7 +2963,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "35",
           "stem": "However, the Huaxia Ancient Music Orchestra has to make ______ instruments first...",
-          "stemZh": "然而，华夏古乐团必须先制作______乐器……",
+          "stemZh": "然而，华夏古乐团却不得不先制作______乐器……",
           "options": [
             {
               "key": "A",
@@ -3003,7 +3003,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "36",
           "stem": "...as the ancient instruments they need are cultural ______ and cannot be used.",
-          "stemZh": "……因为他们需要的古代乐器是文化______，不能被直接使用。",
+          "stemZh": "……因为他们所需的古代乐器属于文化______，不能直接拿来使用。",
           "options": [
             {
               "key": "A",
@@ -3043,7 +3043,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "37",
           "stem": "Yuan Jiayin, a musician of the orchestra, often ______ an ancient Chinese folk song on Se...",
-          "stemZh": "乐团音乐家袁家银经常用中国古代传统乐器“瑟”______一首中国古代民歌……",
+          "stemZh": "乐团音乐家袁家银常常使用中国古代传统乐器“瑟”______一首中国古代民歌……",
           "options": [
             {
               "key": "A",
@@ -3083,7 +3083,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "38",
           "stem": "______ it has long been lost in China, Yuan has to do a lot to answer questions about the truth of the instrument.",
-          "stemZh": "______“瑟”在中国早已失传，袁家银不得不做大量工作来解答关于这件乐器真实性的疑问。",
+          "stemZh": "______“瑟”在中国早已失传，袁家银需要做大量工作来解答关于这件乐器真实性的疑问。",
           "options": [
             {
               "key": "A",
@@ -3124,7 +3124,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "39",
           "stem": "“We try to ______ everything about Se. We also explain ...”",
-          "stemZh": "“我们努力______关于瑟的一切。我们还会解释……”",
+          "stemZh": "“我们努力______关于瑟的一切。我们还会讲解……”",
           "options": [
             {
               "key": "A",
@@ -3164,7 +3164,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "40",
           "stem": "We also explain ______ we repair and recreate the instrument...",
-          "stemZh": "我们也会解释我们______修复和再造这件乐器……",
+          "stemZh": "我们还会讲解我们是______修复和复原这件乐器的……",
           "options": [
             {
               "key": "A",
@@ -3204,7 +3204,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "41",
           "stem": "Besides performing ancient Chinese music, the orchestra is ______ trying other music styles.",
-          "stemZh": "除了演奏中国古乐之外，乐团______在尝试其他音乐风格。",
+          "stemZh": "除了演奏中国古乐，乐团______在尝试其他音乐风格。",
           "options": [
             {
               "key": "A",
@@ -3245,7 +3245,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "42",
           "stem": "...it tries to combine (结合) the ancient and the ______, as well as the Chinese and the Western.",
-          "stemZh": "……它力图将古代与______、中国与西方结合起来。",
+          "stemZh": "……乐团力图将古代与______、中国与西方结合起来。",
           "options": [
             {
               "key": "A",
@@ -3286,7 +3286,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "43",
           "stem": "The orchestra ______ twice a day and three times on holidays at the Henan Museum.",
-          "stemZh": "该乐团在河南博物院每天______两场，节假日三场。",
+          "stemZh": "乐团在河南博物院每天______两场，节假日三场。",
           "options": [
             {
               "key": "A",

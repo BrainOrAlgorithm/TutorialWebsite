@@ -2269,7 +2269,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "A: Hi, Alice! I called you at ten last Saturday, but you didn't pick up. [[46|What were you doing at that time?]]",
-          "zh": "A：嗨，爱丽丝！上周六十点我给你打电话，但你没接。你那时正在做什么？",
+          "zh": "A：嗨，爱丽丝！上周六的十点钟我给你打电话，但你没接。你那时正在做什么？",
           "words": [
             {
               "w": "pick up",
@@ -3263,7 +3263,7 @@ window.JINAN_PAPERS.push({
               "choose to do sth. 选择做某事"
             ]
           },
-          "stemZh": "我们大多数人会选择帮助他，______我们知道这样做是对的。"
+          "stemZh": "我们大多数人都会选择帮助他，______我们知道这样做是对的。"
         },
         {
           "id": "67",
@@ -3304,7 +3304,7 @@ window.JINAN_PAPERS.push({
               "ourselves pron. 我们自己"
             ]
           },
-          "stemZh": "在我看来，我们不仅应该考虑______ (we)，也要考虑别人。"
+          "stemZh": "在我看来，我们不仅应该考虑______ (we)，也应该考虑他人。"
         },
         {
           "id": "69",
@@ -3428,7 +3428,7 @@ window.JINAN_PAPERS.push({
               "each other 互相"
             ]
           },
-          "stemZh": "我们彼此越信任、越互相帮助，我们的世界就会越______ (good)。"
+          "stemZh": "我们彼此越信任、越互助，我们的世界就会越______ (good)。"
         },
         {
           "id": "75",

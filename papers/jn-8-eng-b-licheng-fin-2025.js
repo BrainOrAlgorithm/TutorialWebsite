@@ -988,7 +988,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "从文章中我们能了解到什么？",
           "optionsZh": {
-            "A": "亚马孙雨林只流经秘鲁。",
+            "A": "亚马孙雨林只穿过秘鲁。",
             "B": "刚果河是世界上最大的河流。",
             "C": "丹翠雨林是最年轻的雨林。",
             "D": "东南亚雨林里有孟加拉虎。"
@@ -1271,7 +1271,7 @@ window.JINAN_PAPERS.push({
               "heart problem 心脏病"
             ]
           },
-          "stemZh": "猪场主人为什么如此兴奋？",
+          "stemZh": "猪圈主人为什么如此兴奋？",
           "optionsZh": {
             "A": "因为他可以和医院合作。",
             "B": "因为他的猪能卖个好价钱。",
@@ -1313,7 +1313,7 @@ window.JINAN_PAPERS.push({
               "painful process 痛苦的过程"
             ]
           },
-          "stemZh": "下列哪句话最适合填入文中横线处？",
+          "stemZh": "下列哪句话最适合填入文中的______处？",
           "optionsZh": {
             "A": "起初我不敢相信",
             "B": "那真是一项伟大的发明",
@@ -1398,7 +1398,7 @@ window.JINAN_PAPERS.push({
               "lab n. 实验室"
             ]
           },
-          "stemZh": "谁或许有能力救主人的叔叔？",
+          "stemZh": "谁很可能有能力救主人的叔叔？",
           "optionsZh": {
             "A": "我自己。",
             "B": "我的孩子们。",
@@ -1495,7 +1495,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "But last month, I heard the pigpen owner talking on the phone about something unusual.",
-          "zh": "但上个月，我听见猪场主人在电话里谈论一件不同寻常的事。",
+          "zh": "但上个月，我听见猪圈主人在电话里谈论一件不同寻常的事。",
           "words": [
             {
               "w": "unusual",
@@ -1613,7 +1613,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "But some of my kids will probably be growing up in a special lab.",
-          "zh": "但我的一些孩子将来可能会在专门的实验室里长大。",
+          "zh": "但我的一些孩子将来很可能会在专门的实验室里长大。",
           "words": [
             {
               "w": "lab",
@@ -2373,7 +2373,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Teens will have a duty on caring for the environment.",
-          "zh": "青少年将来肩负着爱护环境的责任。",
+          "zh": "青少年将来要承担爱护环境的责任。",
           "words": [
             {
               "w": "duty",
@@ -2521,7 +2521,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "There are many ways that parents can play a part.",
-          "zh": "家长在许多方面都能发挥作用。",
+          "zh": "家长可以通过许多方式发挥作用。",
           "words": [
             {
               "w": "play a part",
@@ -2533,7 +2533,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "You can encourage kids to spend time outdoors doing fun activities or visit places that focus on the beauty of nature. You can also set an example for your teens.",
-          "zh": "你可以鼓励孩子多去户外参加有趣的活动，或游览展现自然之美的景点，也可以为孩子树立榜样。",
+          "zh": "你可以鼓励孩子花时间在户外做有趣的活动，或游览展现自然之美的景点，也可以为孩子树立榜样。",
           "words": [
             {
               "w": "encourage",

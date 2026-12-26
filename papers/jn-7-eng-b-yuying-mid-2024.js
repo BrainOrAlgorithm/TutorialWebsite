@@ -159,7 +159,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It's old but beautiful.",
-          "zh": "它虽古老却很漂亮。",
+          "zh": "它虽旧却很漂亮。",
           "words": []
         },
         {
@@ -2940,7 +2940,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "54",
           "stem": "请选择填入第 54 空的最佳词汇：",
-          "stemZh": "……但是他不______他妈妈的话。",
+          "stemZh": "……但他不______妈妈的话。",
           "options": [
             {
               "key": "A",
@@ -3222,7 +3222,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "61",
           "stem": "请选择填入第 61 空的最佳词汇：",
-          "stemZh": "一天，在地理课上，老师给托尼和同学们______了一些非洲的照片。",
+          "stemZh": "有一天，在一节地理课上，老师给托尼和同学们______了一些非洲的照片。",
           "options": [
             {
               "key": "A",
@@ -3263,7 +3263,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "62",
           "stem": "请选择填入第 62 空的最佳词汇：",
-          "stemZh": "那里许多______没有食物可吃。",
+          "stemZh": "那里许多______没有食物吃。",
           "options": [
             {
               "key": "A",

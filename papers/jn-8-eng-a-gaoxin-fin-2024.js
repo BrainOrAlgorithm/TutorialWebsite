@@ -2378,7 +2378,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Workshop 1 · Make your own special greeting cards (贺卡) to show your love to others.",
-          "zh": "工作坊 1：亲手制作特别的贺卡向他人表达爱意。",
+          "zh": "工作坊 1：亲手制作属于你自己的特别贺卡，向他人表达爱意。",
           "words": [
             {
               "w": "greeting card",
@@ -2396,7 +2396,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Workshop 2 · Join our workshop and turn your old clothes into new things! Date: January 12 · Time: 2:00 p.m.—3:30 p.m. Price: $22 · Bring some old clothes from your home.",
-          "zh": "工作坊 2：加入工作坊，把旧衣服变成新物品！日期：1月12日；时间：下午2:00—3:30；价格：22美元；从家里带一些旧衣服。",
+          "zh": "工作坊 2：加入我们的工作坊，把你的旧衣服变成新物品！日期：1月12日；时间：下午2:00—3:30；价格：22美元；从家里带一些旧衣服。",
           "words": [
             {
               "w": "turn ... into ...",

@@ -1895,7 +1895,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "And besides, the villagers have lived in the new buildings and worked in companies in our village.",
-          "zh": "而且此外，村民们住进了新楼房，还在村里的企业上班。",
+          "zh": "此外，村民们住进了新楼房，还在村里的企业上班。",
           "words": [
             {
               "w": "besides",
@@ -2448,7 +2448,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "That day, everyone was doing their own part to remember the special day.",
-          "zh": "那一天，每个人都在以自己的方式铭记这个特别的日子。",
+          "zh": "那一天，每个人都在尽自己的一份力来铭记这个特别的日子。",
           "words": [
             {
               "w": "do one's own part",
@@ -3801,7 +3801,7 @@ window.JINAN_PAPERS.push({
               "know more about 对……了解得更多"
             ]
           },
-          "stemZh": "她说洛根在修电脑方面知道的可能比她______ (much)。"
+          "stemZh": "她说洛根在修电脑方面懂的可能比她还______ (much)。"
         },
         {
           "id": "69",
@@ -3926,7 +3926,7 @@ window.JINAN_PAPERS.push({
               "be happy to do sth. 很高兴做某事"
             ]
           },
-          "stemZh": "威廉姆斯很高兴______ (see) 洛根所做的一切。"
+          "stemZh": "威廉姆斯很高兴______ (see) 洛根所做的事情。"
         },
         {
           "id": "75",
@@ -4049,13 +4049,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "She said Logan might know [[68|more]] about fixing computers than she did.",
-          "zh": "她说洛根在修电脑方面懂得可能比她还多。",
+          "zh": "她说洛根在修电脑方面懂的可能比她还多。",
           "words": []
         },
         {
           "para": 3,
           "en": "Logan keeps [[69|fixing]] broken computers.",
-          "zh": "洛根一直坚持修理坏掉的电脑。",
+          "zh": "洛根一直在修理坏掉的电脑。",
           "words": [
             {
               "w": "keep doing sth.",

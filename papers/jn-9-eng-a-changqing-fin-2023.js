@@ -2852,7 +2852,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Animals and birds · There aren't any large animals in Antarctica.",
-          "zh": "动物和鸟类 · 南极洲没有任何大型动物。",
+          "zh": "动物和鸟类（Animals and birds）：南极洲没有任何大型动物。",
           "words": []
         },
         {
@@ -3476,7 +3476,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "作者写最后一段的目的是什么？",
           "optionsZh": {
-            "A": "给人们对进一步研究的希望。",
+            "A": "让人们对进一步的研究抱有希望。",
             "B": "赞扬科学家们的伟大成就。",
             "C": "呼吁人们保护地球上的植物。",
             "D": "激励人们去和植物交流。"

@@ -313,7 +313,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "What else to do: Drink more warm water and have enough sleep.",
-          "zh": "其他注意事项：多喝温水并保证充足睡眠。",
+          "zh": "还要做什么：多喝温水并保证充足睡眠。",
           "words": [
             {
               "w": "enough",
@@ -1089,7 +1089,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "这篇文章的最佳标题是什么？",
           "optionsZh": {
-            "A": "通过彩绘彩色石头传递善意",
+            "A": "通过画彩色的石头传递善意",
             "B": "爱无处不在，处处流动",
             "C": "细心彩绘石头，绘就精彩人生",
             "D": "绘制写满故事的彩色石头"
@@ -1559,7 +1559,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "为了引出未来关于笑声研究的话题。",
             "B": "为了展示动物在玩耍时笑声的功能。",
-            "C": "为了解释大笑是人类归属群体的标志。",
+            "C": "为了解释响亮的笑声是人们属于同一个群体的标志。",
             "D": "为了建议人类应该训练动物在玩耍时发笑。"
           }
         },
@@ -1861,7 +1861,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "A study suggests that many animals laugh so that their playing partner knows they are having fun.",
-          "zh": "研究表明，许多动物发笑是为了让玩耍的伙伴知道它们玩得很开心。",
+          "zh": "一项研究表明，许多动物发笑是为了让玩耍的伙伴知道它们玩得很开心。",
           "words": [
             {
               "w": "partner",
@@ -1896,7 +1896,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Some animals also make a \"play face\" like a smile to show that they are happy and not angry.",
-          "zh": "有些动物还会像微笑一样做出“玩耍表情”，以表明它们很开心而不是生气了。",
+          "zh": "有些动物还会做出像微笑一样的“玩耍表情”，以表明它们很开心，而不是在生气。",
           "words": [
             {
               "w": "smile",
@@ -1943,7 +1943,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "\"It's really amazing that so many animals have a similar function (功能) of sound during play,\" said Winkler.",
-          "zh": "“如此多的动物在玩耍时拥有相似的声音功能，这真是太令人惊奇了，”Winkler 说。",
+          "zh": "“这么多动物在玩耍时发出的声音有着相似的功能，这真是太令人惊奇了，”Winkler 说。",
           "words": [
             {
               "w": "similar",
@@ -3627,7 +3627,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "A week later, Mother took a job selling dry goods, but the evening practice sessions (时段) on that green typewriter [[62|continued]].",
-          "zh": "一周后，母亲找了一份卖干货的工作，但每晚在那台绿色打字机上的练习时段仍在继续。",
+          "zh": "一周后，母亲找了一份卖布匹和服装的工作，但每晚在那台绿色打字机上的练习时段仍在继续。",
           "words": [
             {
               "w": "session",
@@ -3805,7 +3805,7 @@ window.JINAN_PAPERS.push({
               "however adv. 然而；不过"
             ]
           },
-          "stemZh": "______，他去新学校之后情况发生了变化。"
+          "stemZh": "______，他去了新学校之后，情况发生了变化。"
         },
         {
           "id": "69",
@@ -3846,7 +3846,7 @@ window.JINAN_PAPERS.push({
               "have a talk with sb. 和某人谈一谈"
             ]
           },
-          "stemZh": "于是他爸爸决定去学校，并______ (he) 和他谈一谈。"
+          "stemZh": "于是，他爸爸决定去学校看看，并______ (he) 和他谈一谈。"
         },
         {
           "id": "71",
@@ -3927,7 +3927,7 @@ window.JINAN_PAPERS.push({
               "care about 关心；在意"
             ]
           },
-          "stemZh": "现在男孩知道，世界上有个人______ (deep) 关心着他。"
+          "stemZh": "现在男孩知道，这个世界上有一个人______ (deep) 关心着他。"
         },
         {
           "id": "75",

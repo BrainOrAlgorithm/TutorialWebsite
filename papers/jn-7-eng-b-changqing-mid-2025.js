@@ -2807,7 +2807,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "And before he goes to bed in the evening, he has a cup of milk.",
-          "zh": "晚上睡觉前，他会喝一杯牛奶。",
+          "zh": "而且晚上睡觉前，他会喝一杯牛奶。",
           "words": [
             {
               "w": "go to bed",
@@ -3284,7 +3284,7 @@ window.JINAN_PAPERS.push({
           "id": "61",
           "num": 61,
           "stem": "Pan Zhanle is my favourite ________ (swim). He is hard-working and outgoing.",
-          "stemZh": "潘展乐是我最喜欢的______（游泳运动员）。他既勤奋又开朗。",
+          "stemZh": "潘展乐是我最喜欢的______ (swim)。他既勤奋又开朗。",
           "answer": "swimmer",
           "accept": [
             "swimmer"
@@ -3343,7 +3343,7 @@ window.JINAN_PAPERS.push({
           "id": "62",
           "num": 62,
           "stem": "This pair of shoes is ________ (make) of leather (皮革).",
-          "stemZh": "这双鞋是由皮革______（制成）的。",
+          "stemZh": "这双鞋是由皮革______ (make) 的。",
           "answer": "made",
           "accept": [
             "made"
@@ -3402,7 +3402,7 @@ window.JINAN_PAPERS.push({
           "id": "63",
           "num": 63,
           "stem": "You have to wear a uniform because it ________ (build) school spirit.",
-          "stemZh": "你必须穿校服，因为它能______（树立）校园精神。",
+          "stemZh": "你必须穿校服，因为它______ (build) 校园精神。",
           "answer": "builds",
           "accept": [
             "builds"
@@ -3466,7 +3466,7 @@ window.JINAN_PAPERS.push({
           "id": "64",
           "num": 64,
           "stem": "To keep healthy, Sam does exercise at least ________ (two) a week.",
-          "stemZh": "为了保持健康，萨姆每周至少锻炼______（两次）。",
+          "stemZh": "为了保持健康，萨姆每周至少锻炼______ (two)。",
           "answer": "twice",
           "accept": [
             "twice"
@@ -3535,7 +3535,7 @@ window.JINAN_PAPERS.push({
           "id": "65",
           "num": 65,
           "stem": "What about ________ (jog) with me in the morning every day?",
-          "stemZh": "每天早上和我一起______（慢跑）怎么样？",
+          "stemZh": "每天早上和我一起______ (jog) 怎么样？",
           "answer": "jogging",
           "accept": [
             "jogging"
@@ -3594,7 +3594,7 @@ window.JINAN_PAPERS.push({
           "id": "66",
           "num": 66,
           "stem": "I'm thirsty. I'd like something ________ (drink).",
-          "stemZh": "我口渴了。我想要点______（喝的）东西。",
+          "stemZh": "我口渴了。我想要点东西______ (drink)。",
           "answer": "to drink",
           "accept": [
             "to drink"

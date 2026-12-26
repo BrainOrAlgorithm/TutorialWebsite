@@ -779,7 +779,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "It was a rainy Friday night in northwestern China's Shaanxi Province.",
-          "zh": "那是中国西北部陕西（原文印作 Shaanxi）省一个下着雨的周五夜晚。",
+          "zh": "那是中国西北部陕西省一个下着雨的周五夜晚。",
           "words": [
             {
               "w": "northwestern",
@@ -791,7 +791,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "A sudden rainstorm hit Zhashui, Shaanxi, and a part of the Shuiyang Bridge on Danning Expressway collapsed (倒塌).",
-          "zh": "一场突如其来的暴雨袭击了柞水（原文印作 Zhashui），丹宁高速公路水阳段大桥（原文印作 Shuiyang Bridge）的一部分发生倒塌。",
+          "zh": "一场突如其来的暴雨袭击了陕西柞水，丹宁高速公路上的水阳大桥有一部分倒塌了。",
           "words": [
             {
               "w": "sudden",

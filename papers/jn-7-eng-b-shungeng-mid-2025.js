@@ -4430,7 +4430,7 @@ window.JINAN_PAPERS.push({
           "id": "69",
           "num": 69,
           "stem": "It's not difficult to take care ______ Guus.",
-          "stemZh": "照顾 Guus 并不难。",
+          "stemZh": "照顾 ______ Guus 并不难。",
           "answer": "of",
           "accept": [
             "of"
@@ -4538,7 +4538,7 @@ window.JINAN_PAPERS.push({
           "id": "74",
           "num": 74,
           "stem": "It's easy for me ______ (forget) the bad things when my pets stay with me.",
-          "stemZh": "当我的宠物陪在身边时，我很容易______ (forget) 不好的事情。",
+          "stemZh": "当宠物陪伴在我身边时，我很容易______ (forget) 不好的事情。",
           "answer": "to forget",
           "accept": [
             "to forget"

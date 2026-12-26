@@ -3057,7 +3057,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The next day, I put an invitation on a new desk.",
-          "zh": "第二天，我把邀请函放到了另一张新课桌上。",
+          "zh": "第二天，我把一份邀请函放到了另一张课桌上。",
           "words": []
         },
         {
@@ -3119,7 +3119,7 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "为了给学生做好的早餐。",
+            "A": "为了给学生做一顿好早餐。",
             "B": "为了让家长给孩子做早餐。",
             "C": "为了教学生自己做饭。",
             "D": "为了和学生共进早餐并更多地了解他们。"
@@ -4684,7 +4684,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "No. 2 — Maria, the English teacher · Maria wants all her students to learn English [[78|well]].",
-          "zh": "第二名——英语老师玛丽亚：玛丽亚希望所有学生都学好英语。",
+          "zh": "第二名——英语老师玛丽亚：玛丽亚希望所有学生都把英语学好。",
           "words": []
         },
         {
@@ -4749,7 +4749,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "He [[82|goes]] to a new place every holiday and he knows a lot of things.",
-          "zh": "每个假期他都会去一个新地方，知道很多事情。",
+          "zh": "他每个假期都去一个新地方，而且知道很多事情。",
           "words": [
             {
               "w": "holiday",
@@ -4785,7 +4785,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It's [[84|relaxing]] for me to have his class.",
-          "zh": "上他的课对我来说很轻松。",
+          "zh": "对我来说，上他的课很让人放松。",
           "words": [
             {
               "w": "relaxing",
@@ -4868,7 +4868,7 @@ window.JINAN_PAPERS.push({
           "id": "77",
           "num": 77,
           "stem": "...but they want ____77____ (have) P.E. every day.",
-          "stemZh": "……但是他们想每天______ (have) 体育课。",
+          "stemZh": "……但他们想每天都______ (have) 体育课。",
           "answer": "to have",
           "accept": [
             "to have"
@@ -5047,7 +5047,7 @@ window.JINAN_PAPERS.push({
           "id": "81",
           "num": 81,
           "stem": "That's ____81____ (real) interesting.",
-          "stemZh": "那______ (real) 有趣。",
+          "stemZh": "那______ (real) 很有趣。",
           "answer": "really",
           "accept": [
             "really"
@@ -5091,7 +5091,7 @@ window.JINAN_PAPERS.push({
           "id": "82",
           "num": 82,
           "stem": "He ____82____ (go) to a new place every holiday and he knows a lot of things.",
-          "stemZh": "他每个假期都______ (go) 一个新地方，知道很多事情。",
+          "stemZh": "他每个假期都______ (go) 一个新地方，而且知道很多事情。",
           "answer": "goes",
           "accept": [
             "goes"
@@ -5186,7 +5186,7 @@ window.JINAN_PAPERS.push({
           "id": "84",
           "num": 84,
           "stem": "“It's ____84____ (relax) for me to have his class.”",
-          "stemZh": "“对我来说上他的课很______ (relax)。”",
+          "stemZh": "“对我来说，上他的课很______ (relax)。”",
           "answer": "relaxing",
           "accept": [
             "relaxing"
@@ -5236,7 +5236,7 @@ window.JINAN_PAPERS.push({
           "id": "85",
           "num": 85,
           "stem": "“I want to be a teacher like ____85____ (he),” says one boy.",
-          "stemZh": "“我想成为一名像______ (he) 一样的老师，”一名男生说。",
+          "stemZh": "“我想成为一名像______ (he) 一样的老师。”一个男孩说道。",
           "answer": "him",
           "accept": [
             "him"

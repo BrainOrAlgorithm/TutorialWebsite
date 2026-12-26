@@ -139,7 +139,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "使用木棍。",
-            "B": "使用移动的光源。",
+            "B": "使用移动的光亮。",
             "C": "使用火。",
             "D": "使用稻草人。"
           },
@@ -3125,7 +3125,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "She smiled brightly, wrote down his [[53|order]] and disappeared behind the big glass display case (陈列柜).",
-          "zh": "她灿烂地笑了笑，记下他的点单，然后转身消失在了大玻璃陈列柜后面。",
+          "zh": "她灿烂地笑了笑，记下他的点单，然后消失在了大玻璃陈列柜后面。",
           "words": [
             {
               "w": "order",
@@ -3371,7 +3371,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "68",
           "stem": "And these students ______ (teach) by teachers from universities like Central South University and Hunan Normal University.",
-          "stemZh": "而且这些学生由来自中南大学和湖南师范大学等高校的老师______ (teach)。",
+          "stemZh": "而且这些学生由来自中南大学、湖南师范大学等高校的老师______ (teach)。",
           "answer": "are taught",
           "accept": [
             "are taught"
@@ -3390,7 +3390,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "69",
           "stem": "Apart from listening, speaking, reading and writing, students can learn about the idioms (习语), nursery rhymes (童谣) ______ culture behind the dialect...",
-          "stemZh": "除了听、说、读、写之外，学生们还可以学习方言背后的习语、童谣______文化……",
+          "stemZh": "除了听、说、读、写之外，学生们还能了解方言背后的习语、童谣______文化……",
           "answer": "and",
           "accept": [
             "and"
@@ -3430,7 +3430,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "71",
           "stem": "As the country has been spreading putonghua, many young children do not learn how ______ (speak) local dialects.",
-          "stemZh": "随着国家大力推广普通话，许多年幼的孩子没有学过如何______ (speak) 当地方言。",
+          "stemZh": "随着国家不断推广普通话，许多年幼的孩子没有学过如何______ (speak) 当地方言。",
           "answer": "to speak",
           "accept": [
             "to speak"
@@ -3449,7 +3449,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "72",
           "stem": "Different dialects play an important part in different ______ (area).",
-          "stemZh": "不同的方言在不同的______ (area) 发挥着重要作用。",
+          "stemZh": "不同的方言在不同的______ (area) 都发挥着重要作用。",
           "answer": "areas",
           "accept": [
             "areas"
@@ -3489,7 +3489,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "74",
           "stem": "This can help children ______ (good) understand the local history and culture than before.",
-          "stemZh": "这能帮助孩子们比以前______ (good) 地了解当地的历史和文化。",
+          "stemZh": "这能帮助孩子们比以前______ (good) 地理解当地的历史与文化。",
           "answer": "better",
           "accept": [
             "better"
@@ -3580,7 +3580,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "And these students [[68|are taught]] by teachers from universities like Central South University and Hunan Normal University.",
-          "zh": "这些学生由来自中南大学、湖南师范大学等高校的老师授课。",
+          "zh": "而且这些学生由来自中南大学、湖南师范大学等高校的老师授课。",
           "words": []
         },
         {
@@ -4171,7 +4171,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Among everything I have learned at school, the most important lesson is the power of teamwork.",
-          "zh": "在我在学校学到的一切之中，最重要的一课就是团队合作的力量。",
+          "zh": "我在学校学到的一切之中，最重要的一课就是团队合作的力量。",
           "words": [
             {
               "w": "teamwork",

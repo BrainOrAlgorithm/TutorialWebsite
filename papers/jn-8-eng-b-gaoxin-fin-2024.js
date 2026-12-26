@@ -805,7 +805,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Then it hit me — why wouldn't she want to tell me about it?",
-          "zh": "就在那时我突然明白了——为什么她不愿把这件事告诉我呢？",
+          "zh": "就在那时我突然想到——为什么她不愿把这件事告诉我呢？",
           "words": [
             {
               "w": "hit",
@@ -906,7 +906,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "As her son, I was so proud of my mum.",
-          "zh": "作为她的儿子，我为我的妈妈感到无比自豪。",
+          "zh": "作为她的儿子，我为我的妈妈感到非常自豪。",
           "words": [
             {
               "w": "be proud of",
@@ -2130,7 +2130,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Your neurons create and send more messages than all the phones in the world.",
-          "zh": "你的神经元制造并发送的信息比全世界所有手机加起来还要多。",
+          "zh": "你的神经元制造并发送的信息比全世界所有电话加起来还要多。",
           "words": [
             {
               "w": "message",
@@ -2218,7 +2218,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "No computer has your brain's unbelievable ability to deal with the amount of information coming from your eyes, ears and other sensory organs.",
-          "zh": "没有任何计算机拥有像你大脑这样令人难以置信的能力，去处理来自眼睛、耳朵和其他感觉器官的海量信息。",
+          "zh": "没有任何计算机拥有像你大脑这样令人难以置信的能力，去处理来自眼睛、耳朵和其他感觉器官的信息量。",
           "words": [
             {
               "w": "unbelievable",
@@ -3333,7 +3333,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "My day began when I saw my six-year-old son Jonathan doing something in the garden by my azalea bush (杜鹃花丛).",
-          "zh": "我的一天开始于看见六岁的儿子乔纳森正在花园里我那棵杜鹃花丛旁捣鼓着什么。",
+          "zh": "我的一天开始于看见六岁的儿子乔纳森正在花园里我那丛杜鹃花旁捣鼓着什么。",
           "words": [
             {
               "w": "azalea bush",
@@ -3751,7 +3751,7 @@ window.JINAN_PAPERS.push({
               "lift one's mood 改善情绪"
             ]
           },
-          "stemZh": "……它还能______ (clear) 你的头脑、敏锐你的感官并提升情绪。"
+          "stemZh": "……它还能______ (clear) 你的头脑，让你感官敏锐、心情变好。"
         },
         {
           "id": "70",
@@ -3792,7 +3792,7 @@ window.JINAN_PAPERS.push({
               "insect n. 昆虫"
             ]
           },
-          "stemZh": "……小时候我总是______ (try) 在上学路上寻找不同的鸟儿或昆虫。"
+          "stemZh": "……小时候我总会在上学路上______ (try) 寻找不同的鸟儿或昆虫。”塔拉说……"
         },
         {
           "id": "72",
@@ -3834,7 +3834,7 @@ window.JINAN_PAPERS.push({
               "neighborhood n. 社区；街区"
             ]
           },
-          "stemZh": "它也是一次______ (get) 更好了解你所在社区的机会。"
+          "stemZh": "它也是一次______ (get) 更好地了解你所在社区的机会。"
         },
         {
           "id": "74",
@@ -3952,7 +3952,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "According to scientists, walking isn't just good for your physical [[68|health]], it can also [[69|clear]] your mind, sharpen your senses and lift your mood.",
-          "zh": "据科学家所说，步行不仅对你的身体健康有益，它还能使你的头脑清醒、敏锐感官并提升情绪。",
+          "zh": "据科学家所说，步行不仅对你的身体健康有益，它还能让你头脑清醒、感官敏锐、心情变好。",
           "words": [
             {
               "w": "according to",

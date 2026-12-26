@@ -1548,7 +1548,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "\"Sorry, I'm busy this week,\" said Li Hong, [[23|without]] looking at me.",
-          "zh": "“抱歉，我这周很忙。”李红说着，连看都没看我一眼。",
+          "zh": "“抱歉，我这周很忙。”李红说这话时没有看我。",
           "words": []
         },
         {
@@ -1762,7 +1762,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "怎么了？",
             "B": "你觉得它怎么样？",
-            "C": "你觉得怎么样？（语法残缺）",
+            "C": "你觉得它怎么样？",
             "D": "你呢？"
           }
         },
@@ -1845,7 +1845,7 @@ window.JINAN_PAPERS.push({
           },
           "optionsZh": {
             "A": "我同意你。",
-            "B": "是的，我想。",
+            "B": "是的，我是这样。",
             "C": "我不这样认为。",
             "D": "抱歉，我不能。"
           }
@@ -2313,7 +2313,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Actors are needed for the following roles. - Flora the fast snail · Richard, the slow rabbit · Tim, the smart ox · James, the serious goose",
-          "zh": "以下角色需要招募演员：- 弗洛拉：跑得很快的蜗牛 · - 理查德：动作缓慢的兔子 · - 蒂姆：聪明的公牛 · - 詹姆斯：严肃的大鹅",
+          "zh": "以下角色需要招募演员：- 弗洛拉：跑得很快的蜗牛 · - 理查德：动作缓慢的兔子 · - 蒂姆：聪明的公牛 · - 詹姆斯：严肃的鹅",
           "words": [
             {
               "w": "role",
@@ -4912,7 +4912,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Happiness is everywhere around us. In my eyes, true happiness comes from sharing love and helping others.",
-          "zh": "幸福无处不在。在我眼中，真正的幸福源于分享爱与帮助他人。",
+          "zh": "我们身边处处都有幸福。在我眼中，真正的幸福源于分享爱与帮助他人。",
           "words": [
             {
               "w": "in one's eyes",
@@ -4929,7 +4929,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Last term, my deskmate fell behind in English and felt very upset. To help her, I spent twenty minutes after class reviewing new words and reading texts with her every day.",
-          "zh": "上学期，我的同桌在英语上落了后，心情非常沮丧。为了帮助她，我每天课后花二十分钟陪她复习生词、朗读课文。",
+          "zh": "上学期，我的同桌英语落后了，心情非常沮丧。为了帮助她，我每天课后花二十分钟陪她复习生词、朗读课文。",
           "words": [
             {
               "w": "fall behind",

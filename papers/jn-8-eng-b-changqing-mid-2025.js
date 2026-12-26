@@ -1684,7 +1684,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "From January 13th, 2025, Chinese Internet users on a social media platform (平台) called Xiaohongshu noticed a large number of foreign newcomers joining it.",
-          "zh": "从 2025 年 1 月 13 日起，中国社交平台“小红书”上的中国网友注意到，大批外国新用户涌入了这个平台。",
+          "zh": "从 2025 年 1 月 13 日起，社交媒体平台“小红书”上的中国网友注意到，大批外国新用户涌入了这个平台。",
           "words": [
             {
               "w": "social media platform",
@@ -1754,7 +1754,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[43|Most of them give a warm welcome.]]",
-          "zh": "他们中的大多数人都送上了热烈欢迎。",
+          "zh": "他们中的大多数人都表示热烈欢迎。",
           "words": [
             {
               "w": "warm welcome",
@@ -1790,7 +1790,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[44|They share information about hanfu, Chinese New Year and other cultural items on it.]]",
-          "zh": "他们在上面分享有关汉服、中国新年以及其他文化元素的内容。",
+          "zh": "他们在上面分享有关汉服、中国新年以及其他文化元素的信息。",
           "words": [
             {
               "w": "cultural item",
@@ -1857,7 +1857,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "B",
           "text": "And the newcomers on Xiaohongshu called themselves \"TikTok refugees\".",
-          "zh": "而且小红书上的这些新用户称自己为“TikTok 难民”。"
+          "zh": "而这些小红书上的新用户自称为“TikTok 难民”。"
         },
         {
           "key": "C",
@@ -1867,7 +1867,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "D",
           "text": "They share information about hanfu, Chinese New Year and other cultural items on it.",
-          "zh": "他们在上面分享汉服、中国新年以及其他文化元素的信息。"
+          "zh": "他们在上面分享有关汉服、中国新年以及其他文化元素的信息。"
         },
         {
           "key": "E",
@@ -1877,7 +1877,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "F",
           "text": "This event started because the US decided that ByteDance must close TikTok in the US by January 19th, 2025.",
-          "zh": "这一事件始于美国决定字节跳动必须在 2025 年 1 月 19 日前关闭美国境内的 TikTok。"
+          "zh": "这一事件的起因是美国决定，字节跳动必须在 2025 年 1 月 19 日前关闭美国境内的 TikTok。"
         },
         {
           "key": "G",
@@ -3187,7 +3187,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "He made a(n) [[69|decision]] to follow her.",
-          "zh": "他决定向她学习。",
+          "zh": "他做出了向她学习的决定。",
           "words": [
             {
               "w": "make a decision",
@@ -3433,7 +3433,7 @@ window.JINAN_PAPERS.push({
               "volunteer to do sth. 志愿做某事"
             ]
           },
-          "stemZh": "______一个富人会志愿每天捡垃圾呢？"
+          "stemZh": "______一个有钱人要志愿每天捡垃圾呢？"
         },
         {
           "id": "72",
@@ -3472,7 +3472,7 @@ window.JINAN_PAPERS.push({
               "thanks to 多亏了；由于"
             ]
           },
-          "stemZh": "他们注意到，多亏______钟聪蓉，他们的社区变得更干净了。"
+          "stemZh": "他们发现多亏______钟聪蓉，自己的社区变得越来越干净了。"
         },
         {
           "id": "74",
@@ -3491,7 +3491,7 @@ window.JINAN_PAPERS.push({
               "make a difference 产生影响；起重要作用"
             ]
           },
-          "stemZh": "钟聪蓉的行动也表明，每个人都能产生______影响。"
+          "stemZh": "钟聪蓉的行动也证明了每个人都能带来______改变。"
         },
         {
           "id": "75",

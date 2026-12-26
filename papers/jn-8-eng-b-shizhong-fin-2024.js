@@ -501,7 +501,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Harris said, \"When I had kids of my own, I wanted to create something for them.",
-          "zh": "哈里斯说：“当我有了自己的孩子后，我想为他们创作些什么。”",
+          "zh": "哈里斯说：“当我有了自己的孩子后，我想为他们创作些什么。",
           "words": [
             {
               "w": "create",
@@ -513,7 +513,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "As I wrote I found it was a great way to share a laugh with my kids and to show them what a person can do with words and letters, with a little imagination.\"",
-          "zh": "“在写作过程中，我发现这是和孩子们分享欢笑的好方式，还能向他们展示只要有一点点想象力，人们就能用文字和字母创造出什么。”",
+          "zh": "在写作过程中，我发现这是和孩子们分享欢笑的好方式，还能向他们展示只要有一点点想象力，人们就能用文字和字母创造出什么。”",
           "words": [
             {
               "w": "imagination",
@@ -1912,7 +1912,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Talking to someone you trust is helpful.",
-          "zh": "和你信任的人倾诉是很有帮助的。",
+          "zh": "和你信任的人谈一谈是很有帮助的。",
           "words": [
             {
               "w": "helpful",

@@ -386,7 +386,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "1. Turn the lid upside down and fill it with ice.",
-          "zh": "1. 把盖子倒扣过来，在里面装满冰块。",
+          "zh": "1. 把盖子翻过来，在里面装满冰块。",
           "words": [
             {
               "w": "upside down",
@@ -1458,7 +1458,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Loongs are like a mix of animals, with heads like camels and necks like snakes.",
-          "zh": "中国龙像是多种动物的结合体，头似骆驼，颈如长蛇。",
+          "zh": "中国龙像是多种动物的结合体，头似骆驼，脖子像蛇。",
           "words": [
             {
               "w": "a mix of",
@@ -3844,7 +3844,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "\"OK, I'm sorry too,\" said Andy and they all smiled.",
-          "zh": "“好的，我也对不起，”安迪说着，大家都笑了起来。",
+          "zh": "“好的，我也要说对不起，”安迪说着，大家都笑了起来。",
           "words": []
         }
       ]
@@ -3961,7 +3961,7 @@ window.JINAN_PAPERS.push({
               "get the chance to do 获得做某事的机会"
             ]
           },
-          "stemZh": "学校里的男生也不想______女生踢球，但当他们看到我踢得很好时，我就得到了加入他们的机会。"
+          "stemZh": "学校里的男生也不想______女生一起踢球，但当他们看到我踢得很好时，我就得到了加入他们的机会。"
         },
         {
           "id": "71",

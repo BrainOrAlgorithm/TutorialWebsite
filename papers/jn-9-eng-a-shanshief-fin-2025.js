@@ -854,7 +854,7 @@ window.JINAN_PAPERS.push({
               "social platform 社交平台"
             ]
           },
-          "stemZh": "中国历史电影《长津湖》已成为社交平台上最热门的话题之一。",
+          "stemZh": "《长津湖》是______中国历史电影，已成为社交平台上______最热门的话题之一。",
           "optionsZh": {
             "A": "an（元音音素前）; the（特指/最高级）",
             "B": "a（辅音音素前）; the（特指/最高级）",
@@ -1151,7 +1151,7 @@ window.JINAN_PAPERS.push({
               "national treasure 国宝"
             ]
           },
-          "stemZh": "阿炳的《二泉映月》是一首已成为中国国宝之一的乐曲。",
+          "stemZh": "阿炳的《二泉映月》是一首乐曲，______已成为中国国宝之一。",
           "optionsZh": {
             "A": "who（指人，作主语/宾语）",
             "B": "whose（表所属，作定语）",
@@ -1236,7 +1236,7 @@ window.JINAN_PAPERS.push({
               "be thankful to sb. 感谢某人"
             ]
           },
-          "stemZh": "——辛迪，你喜欢这个礼物吗？\n——哦，我一直渴望得到这样一本词典。我真的很感谢你。",
+          "stemZh": "——辛迪，你喜欢这个礼物吗？\n——哦，我一直渴望______这样一本词典。我真的很感谢你。",
           "optionsZh": {
             "A": "for（be thirsty for 渴望）",
             "B": "with",
@@ -1321,7 +1321,7 @@ window.JINAN_PAPERS.push({
               "attend a speech 参加演讲"
             ]
           },
-          "stemZh": "关于“双减”政策的这场演讲很值得______。请告诉约翰不要迟到。",
+          "stemZh": "关于“双减”政策的这场演讲值得______。请告诉约翰不要迟到。",
           "optionsZh": {
             "A": "参加（原形）",
             "B": "去参加（不定式）",

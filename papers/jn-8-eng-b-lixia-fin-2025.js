@@ -453,7 +453,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "And 14-year-old Jack, together with two friends, needs to find out what has happened to save his parents...",
-          "zh": "14 岁的 Jack 需要和两位朋友一起查明究竟发生了什么，从而救出他的父母……",
+          "zh": "而 14 岁的 Jack 需要和两位朋友一起查明究竟发生了什么，从而救出他的父母……",
           "words": [
             {
               "w": "find out",
@@ -944,7 +944,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "When he looked at Dean's treasures, he laughed and told Dean that five out of six of his objects were new. They were not antiques!",
-          "zh": "他看了看 Dean 的“宝贝”，笑着告诉 Dean，他的六件物品中有五件都是新的，根本不是古董！",
+          "zh": "他看了看 Dean 的“宝贝”，笑着告诉 Dean，他的六件物品中有五件都是新的，它们不是古董！",
           "words": [
             {
               "w": "out of",
@@ -1476,7 +1476,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The researchers also carefully studied thousands of clicks from the recordings.",
-          "zh": "研究人员还仔细研究了录音中成千上万条咔嗒声。",
+          "zh": "研究人员还仔细研究了录音中成千上万个咔嗒声。",
           "words": [
             {
               "w": "researcher",
@@ -1790,7 +1790,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "解释为什么音乐治疗对我们很重要。",
             "B": "比较不同地方使用的音乐治疗方式。",
-            "C": "展示与老年人共事面临的挑战。",
+            "C": "展示和老年人打交道的工作有哪些挑战。",
             "D": "介绍音乐治疗如何帮助老年人。"
           }
         }
@@ -1907,7 +1907,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He decided to work with older people after finishing his studies.",
-          "zh": "完成学业后，他决定投身于服务老年人的工作。",
+          "zh": "他决定，完成学业后要从事和老年人打交道的工作。",
           "words": []
         },
         {
@@ -1983,7 +1983,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Wang Hanlin also leads group music meetings, using songwriting to help older people who have memory problems.",
-          "zh": "王汉林还带领小组音乐聚会，通过歌曲创作帮助有记忆障碍的老年人。",
+          "zh": "王汉林还带领小组音乐聚会，通过歌曲创作帮助有记忆问题的老年人。",
           "words": [
             {
               "w": "songwriting",
@@ -2101,7 +2101,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "B",
           "text": "For example, young people enjoy spending the most on fun activities.",
-          "zh": "例如，年轻人最喜欢把钱花在有趣的活动上。"
+          "zh": "例如，年轻人喜欢把最多的钱花在有趣的活动上。"
         },
         {
           "key": "C",
@@ -2259,7 +2259,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "[[41|For example, young people enjoy spending the most on fun activities.]]",
-          "zh": "例如，年轻人最喜欢把钱花在有趣的活动上。",
+          "zh": "例如，年轻人喜欢把最多的钱花在有趣的活动上。",
           "words": []
         },
         {
@@ -3643,7 +3643,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "He pointed at the idea of using landmarks. \"What if we teach the robot to notice special marks and use [[61|them]] to move?\"",
-          "zh": "他指着利用地标的那个主意说：“如果我们教机器人识别特殊标记并借助它们来移动，怎么样？”",
+          "zh": "他指着利用地标的那个主意说：“如果我们教机器人注意特殊标记并借助它们来移动，怎么样？”",
           "words": [
             {
               "w": "mark",
@@ -3750,7 +3750,7 @@ window.JINAN_PAPERS.push({
               "for over 30 years 三十多年来"
             ]
           },
-          "stemZh": "手艺大师李先生______ (make) 这些小人偶已经三十多年了。"
+          "stemZh": "手艺大师李先生______ (make) 这些小塑像已经三十多年了。"
         },
         {
           "id": "67",
@@ -3988,7 +3988,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The master, Mr. Li, [[66|has made]] these small figures for over 30 years.",
-          "zh": "手艺大师李先生制作这些小人偶已经三十多年了。",
+          "zh": "手艺大师李先生制作这些小塑像已经三十多年了。",
           "words": [
             {
               "w": "master",

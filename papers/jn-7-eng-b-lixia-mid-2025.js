@@ -502,7 +502,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Pete <u>is serious about</u> the game and prepares for it carefully.",
-          "zh": "皮特非常重视这场比赛，并认真地为此做了准备。",
+          "zh": "皮特很重视这场比赛，并认真地为此做了准备。",
           "words": [
             {
               "w": "be serious about",
@@ -1401,7 +1401,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The Vegetable Orchestra was started in Vienna, Austria, in 1998 and holds concerts around the world.",
-          "zh": "蔬菜管弦乐队于 1998 年在维也纳（注：原卷误印为 Australia，实为奥地利 Austria）创立，并在世界各地举办音乐会。",
+          "zh": "蔬菜管弦乐队于 1998 年在奥地利的维也纳创立，并在世界各地举办音乐会。",
           "words": [
             {
               "w": "concert",
@@ -3455,7 +3455,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "死亡",
             "B": "目标",
-            "C": "终结；灭绝",
+            "C": "结束；终结",
             "D": "原因"
           },
           "answer": "C",
@@ -3733,7 +3733,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "She tries bringing the chicken soup, rice noodles and other foods separately (单独地), and then puts them together after she gets to the island.",
-          "zh": "她尝试把鸡汤、米线和其他食材单独带来，等到了小岛上再把它们放在一起。",
+          "zh": "她尝试把鸡汤、米线和其他食材分开带去，等到了小岛上再把它们放在一起。",
           "words": [
             {
               "w": "separately",

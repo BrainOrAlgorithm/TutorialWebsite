@@ -2188,7 +2188,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The sugar painters use syrup (糖浆) as the material, a spoon as the \"paintbrush\", and a smooth slab (台面) as the \"paper\".",
-          "zh": "糖画艺人以糖浆作颜料，以勺子作“画笔”，以光滑的台面作“画纸”。",
+          "zh": "糖画艺人以糖浆作材料，以勺子作“画笔”，以光滑的台面作“画纸”。",
           "words": [
             {
               "w": "syrup",
@@ -3636,7 +3636,7 @@ window.JINAN_PAPERS.push({
               "hall n. 走廊；大厅"
             ]
           },
-          "stemZh": "他______ (clean) 学校走廊已经有 15 年了。"
+          "stemZh": "他已经______ (clean) 学校走廊 15 年了。"
         },
         {
           "id": "67",
@@ -3741,7 +3741,7 @@ window.JINAN_PAPERS.push({
               "guide v. 引导；带领"
             ]
           },
-          "stemZh": "吉姆观看时，几位______ (teacher) 带领孩子们完成了整首歌。"
+          "stemZh": "吉姆观看时，几位______ (teacher) 领着孩子们完成了整首歌曲。"
         },
         {
           "id": "72",
@@ -3761,7 +3761,7 @@ window.JINAN_PAPERS.push({
               "child n. 孩子（复数 children）"
             ]
           },
-          "stemZh": "孩子们很开心，甚至还制作了一段生日视频。"
+          "stemZh": "孩子们都______ (be) 很开心，甚至还制作了一段生日视频。"
         },
         {
           "id": "73",
@@ -4103,7 +4103,7 @@ window.JINAN_PAPERS.push({
               ]
             ]
           },
-          "stemZh": "A：你在庭院旧货义卖上买了什么？\nB：______。"
+          "stemZh": "A：你在庭院旧货出售会上买了什么？\nB：______。"
         },
         {
           "id": "77",

@@ -4303,7 +4303,7 @@ window.JINAN_PAPERS.push({
               "dangerous adj. 危险的"
             ]
           },
-          "stemZh": "当警官赶到时，他们在附近的房子里击毙了这只动物，因为它对这家人来说是______ (danger) 的。"
+          "stemZh": "当警官赶到时，他们在附近的房子里杀死了这只动物，因为它对这家人来说是______ (danger) 的。"
         }
       ],
       "translation": [

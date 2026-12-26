@@ -88,7 +88,7 @@ window.JINAN_PAPERS.push({
               "website n. 网站"
             ]
           },
-          "stemZh": "如果艾米想报名参加烹饪课程，她应该怎么做？",
+          "stemZh": "如果艾米想报名参加烹饪课程，她会怎么做？",
           "optionsZh": {
             "A": "访问网站。",
             "B": "打电话。",
@@ -1802,7 +1802,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Most people would accept that intrinsic motivation is best, but it is not always possible in every situation.",
-          "zh": "大多数人会认可内在动机是最好的，但在所有情况下这并不总是可行。",
+          "zh": "大多数人会认可内在动机是最好的，但并不是在每种情况下都能做到。",
           "words": []
         },
         {
@@ -3787,7 +3787,7 @@ window.JINAN_PAPERS.push({
               "do an operation 做手术"
             ]
           },
-          "stemZh": "他在车祸现场______(help)，还做过一些小手术。"
+          "stemZh": "他已经在车祸现场______(help)，还做过一些小手术。"
         },
         {
           "id": "72",

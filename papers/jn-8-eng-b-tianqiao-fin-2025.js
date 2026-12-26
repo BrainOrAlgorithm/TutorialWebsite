@@ -386,7 +386,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Winner's Prize · A real uniform made according to your winning design, and first class train tickets for you and your family.",
-          "zh": "获胜者奖品：一件根据你的获奖设计制作而成的真实制服，以及供你和家人使用的一等座火车票。",
+          "zh": "获胜者奖品：一套根据你的获奖设计制作而成的真实制服，以及供你和家人使用的一等座火车票。",
           "words": [
             {
               "w": "according to",
@@ -1059,7 +1059,7 @@ window.JINAN_PAPERS.push({
               "imperial examination 科举考试"
             ]
           },
-          "stemZh": "文中举了多少个例子来展示“披红/戴红”这一风俗？",
+          "stemZh": "文中举了多少个例子来展示“披红”这一风俗？",
           "optionsZh": {
             "A": "1 个。",
             "B": "2 个。",
@@ -1295,7 +1295,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "If we go beyond the times and come back to the red colour itself, we'll find that in our traditional culture, bright red is always a necessary and important colour in wedding ceremonies (婚礼仪式).",
-          "zh": "如果我们跨越时空回到红色本身，就会发现在传统文化中，大红始终是婚礼仪式中必不可少的重要色彩。",
+          "zh": "如果我们跨越时代回到红色本身，就会发现在传统文化中，大红始终是婚礼仪式中必不可少的重要色彩。",
           "words": [
             {
               "w": "beyond",
@@ -3649,7 +3649,7 @@ window.JINAN_PAPERS.push({
               "try to do sth. 尽力做某事"
             ]
           },
-          "stemZh": "我从使用轮椅到努力______ (walk) 一个街区，最后我能走几英里了。"
+          "stemZh": "我从使用轮椅到努力______ (walk) 一个街区，终于我能走几英里了。"
         },
         {
           "id": "68",
@@ -3688,7 +3688,7 @@ window.JINAN_PAPERS.push({
               "enjoyable adj. 令人愉快的"
             ]
           },
-          "stemZh": "自从我还是个孩子起，我就一直______ (want) 学滑板。"
+          "stemZh": "我从小就一直______ (want) 学滑板。"
         },
         {
           "id": "70",
@@ -3727,7 +3727,7 @@ window.JINAN_PAPERS.push({
               "by oneself 独自；单独"
             ]
           },
-          "stemZh": "很长一段时间里，我试着______我自己自学滑板。"
+          "stemZh": "很长一段时间里，我都试着______自己学习滑板。"
         },
         {
           "id": "72",
@@ -3788,7 +3788,7 @@ window.JINAN_PAPERS.push({
               "balanced adj. 平衡的"
             ]
           },
-          "stemZh": "然而，我滑得越多，______ (I) 身心就感觉越平衡。"
+          "stemZh": "然而，我滑得越多，______ (I) 身心就感到越平衡。"
         },
         {
           "id": "75",
@@ -3857,7 +3857,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "I went from using a wheelchair to trying [[67|to walk]] a block (街区), and finally I can walk a few miles.",
-          "zh": "我从使用轮椅到努力走一个街区，最后我能走几英里了。",
+          "zh": "我从使用轮椅到努力走一个街区，终于我能走几英里了。",
           "words": [
             {
               "w": "wheelchair",
@@ -3874,7 +3874,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Physical activity became even [[68|more important]] in my life.",
-          "zh": "体育活动在我的生活中变得更加重要。",
+          "zh": "体育活动在我的生活中变得甚至更重要了。",
           "words": []
         },
         {
@@ -3921,7 +3921,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "For a long time, I tried to learn skating [[71|by]] myself.",
-          "zh": "很长一段时间里，我都试着自己独自学习滑板。",
+          "zh": "很长一段时间里，我都试着靠自己学习滑板。",
           "words": [
             {
               "w": "by oneself",

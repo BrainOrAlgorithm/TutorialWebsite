@@ -1654,7 +1654,7 @@ window.JINAN_PAPERS.push({
               "leftover n. 剩饭剩菜"
             ]
           },
-          "stemZh": "最后一段中画线词“feast”最可能是什么意思？",
+          "stemZh": "最后一段中画线词“feast”可能是什么意思？",
           "optionsZh": {
             "A": "一场甜美的梦。",
             "B": "一顿丰盛的大餐。",
