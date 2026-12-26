@@ -1,0 +1,141 @@
+{
+"id": "jn-7-eng-a-changqing-mid-2025",
+"clips": [
+{
+"kind": "s",
+"key": "cb2c6b68",
+"text": "Tang Jun.",
+"ps": "tˈɑŋ ʤjˈun.",
+"ok": true,
+"heard": false,
+"by": "phones",
+"near": 0.333,
+"asr": [
+"Tang Jieun",
+"Tong Joon"
+],
+"said": "t a ŋ dʒ iː n",
+"diff": [],
+"weak": 2.8,
+"bad": [],
+"dur": 0.9,
+"peak": -8.3,
+"level": -22.2,
+"head": -67.3,
+"tail": -82.4,
+"floor": -102.4,
+"pause": 0.01,
+"click": 10.6,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "7171e2dc",
+"text": "My name is Tang Jun. I'm eleven years old.",
+"ps": "mˌI nˈAm ɪz tˈɑŋ ʤjˈun. ˌIm əlˈɛvᵊn jˈɪɹz ˈOld .",
+"ok": true,
+"heard": true,
+"by": "medium",
+"near": 0.0,
+"asr": [
+"My name is Tong Joon. I'm 11 years old.",
+"My name is Tang Jun. I'm 11 years old."
+],
+"said": "m aɪ n eɪ m ɪ z t ɑː ŋ dʒ uː n aɪ m ə l ɛ v ə n j ɪɹ z oʊ l d",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 2.88,
+"peak": -5.6,
+"level": -22.0,
+"head": -61.4,
+"tail": -85.2,
+"floor": -93.5,
+"pause": 0.32,
+"click": 17.2,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "03c263b4",
+"text": "Do you want to be my friend?",
+"ps": "dˈu ju wˈɑnt tə bi mI fɹˈɛnd ?",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Do you want to be my friend?"
+],
+"said": "d uː j uː w ʌ n t ə b iː m aɪ f ɹ ɛ n d",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 1.43,
+"peak": -6.1,
+"level": -21.9,
+"head": -67.0,
+"tail": -84.6,
+"floor": -101.2,
+"pause": 0.01,
+"click": 25.8,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "48642753",
+"text": "I go to MacDonald's farm today.",
+"ps": "ˌI ɡˌO tə məkdˈɑnᵊldz fˈɑɹm tədˈA .",
+"ok": true,
+"heard": false,
+"by": "phones",
+"near": 0.091,
+"asr": [
+"I go to McDonald's farm today.",
+"I go to McDonald's farm today."
+],
+"said": "aɪ ɡ oʊ t ə m ɪ k d ɑː n əl d z f ɑːɹ m t ə d eɪ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 1.92,
+"peak": -8.0,
+"level": -22.0,
+"head": -63.7,
+"tail": -82.7,
+"floor": -100.8,
+"pause": 0.04,
+"click": 17.4,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "1ba97956",
+"text": "We often spend a happy time together on weekends.",
+"ps": "wˌi ˈɔfᵊn spˈɛnd ɐ hˈæpi tˈIm təɡˈɛðəɹ ˌɔn wˈikˌɛndz .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"We often spend a happy time together on weekends."
+],
+"said": "w iː ɑː f ə n s p ɛ n d ɐ h æ p i t aɪ m t ə ɡ ɛ ð ɚ ɹ ɔ n w iː k ɛ n d z",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 2.84,
+"peak": -4.0,
+"level": -21.7,
+"head": -64.3,
+"tail": -86.8,
+"floor": -91.2,
+"pause": 0.05,
+"click": 22.5,
+"blip": 0
+}
+],
+"alt": {
+"s:cb2c6b68": 3
+}
+}
