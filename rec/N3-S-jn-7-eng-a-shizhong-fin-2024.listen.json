@@ -1,0 +1,84 @@
+{
+"id": "jn-7-eng-a-shizhong-fin-2024",
+"clips": [
+{
+"kind": "s",
+"key": "d76e3191",
+"text": "He is often late and finds it difficult to do his schoolwork.",
+"ps": "hˌi ɪz ˈɔfᵊn lˈAt ænd fˈIndz ɪt dˈɪfəkəlt tə dˈu hɪz skˈulwˌɜɹk .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"He is often late and finds it difficult to do his schoolwork."
+],
+"said": "h iː ɪ z ɑː f ə n l eɪ t æ n d f aɪ n z ɪ t d ɪ f ɪ k əl t t ə d uː h ɪ z s k uː l w ɜː k",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 3.63,
+"peak": -5.1,
+"level": -21.8,
+"head": -63.7,
+"tail": -85.7,
+"floor": -89.7,
+"pause": 0.29,
+"click": 17.5,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "5e113025",
+"text": "Father and Sophia choose a nice red sweater and put it into the shopping cart.",
+"ps": "fˈɑðəɹ ænd sOfˈiə ʧˈuz ɐ nˈIs ɹˈɛd swˈɛTəɹ ænd pˌʊt ɪt ˈɪntu ðə ʃˈɑpɪŋ kˈɑɹt .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Father and Sophia choose a nice red sweater and put it into the shopping cart."
+],
+"said": "f ɑː ð ɚ ɹ æ n d s oʊ f iː ɐ tʃ uː z ɐ n aɪ s ɹ ɛ d s w ɛ ɾ ɚ æ n d p ʊ ɾ ɪ ɾ ɪ n t ə ð ə ʃ ɑː p ɪ ŋ k ɑːɹ t",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 4.53,
+"peak": -4.6,
+"level": -22.0,
+"head": -59.8,
+"tail": -86.2,
+"floor": -85.7,
+"pause": 0.34,
+"click": 35.2,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "038066ee",
+"text": "Not valid for travel unless it's used in the bus companies of Stagecoach, Season, Goldrider and Busabout in the UK.",
+"ps": "nˌɑt vˈælɪd fɔɹ tɹˈævᵊl ənlˈɛs ɪts jˈuzd ɪn ðə bˈʌs kˈʌmpᵊniz ʌv stˈAʤkˌOʧ , sˈizᵊn , ɡˈOldɹIdəɹ ænd bˈʌsəbˌWt ɪn ðə jˌukˈA .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Not valid for travel, unless it's used in the bus companies of Stagecoach, Season, Goldrider and Busabout in the UK."
+],
+"said": "n ɑː t v æ l ɪ d f ɜː t ɹ æ v əl ə n l ɛ s ɪ t s j uː z d ɪ n ð ə b ʌ s k ʌ m p ə n i z ʌ v s t eɪ dʒ k oʊ tʃ s iː z ə n ɡ oʊ l d ɹ aɪ d ɚ ɹ æ n d b ʌ s ə b aʊ t ɪ n ð ə j uː k eɪ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 7.62,
+"peak": -5.7,
+"level": -22.0,
+"head": -63.6,
+"tail": -85.0,
+"floor": -84.9,
+"pause": 0.41,
+"click": 28.0,
+"blip": 0
+}
+],
+"alt": {}
+}
