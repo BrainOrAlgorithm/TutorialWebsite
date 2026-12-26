@@ -1,0 +1,1446 @@
+{
+ "id": "N2-W-008",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "donate ... to ...",
+   "pos": "phr.",
+   "key": "donate-to~52ec67a3",
+   "text": "donate something to something.",
+   "ps": "dˈOnˌAt sˈʌmθˌɪŋ tə sˈʌmθˌɪŋ .",
+   "file": "audio/w/donate-to~52ec67a3.opus"
+  },
+  {
+   "kind": "w",
+   "w": "donate ... to charity",
+   "pos": "",
+   "key": "donate-to-charity~f30c96a1",
+   "text": "donate something to charity.",
+   "ps": "dˈOnˌAt sˈʌmθˌɪŋ tə ʧˈɛɹəTi .",
+   "file": "audio/w/donate-to-charity~f30c96a1.opus"
+  },
+  {
+   "kind": "w",
+   "w": "door to door",
+   "pos": "phr.",
+   "key": "door-to-door",
+   "text": "door to door.",
+   "ps": "dˈɔɹ tə dˈɔɹ .",
+   "file": "audio/w/door-to-door.opus"
+  },
+  {
+   "kind": "w",
+   "w": "doorbell",
+   "pos": "n.",
+   "key": "doorbell",
+   "text": "doorbell.",
+   "ps": "dˈɔɹbˌɛl .",
+   "file": "audio/w/doorbell.opus"
+  },
+  {
+   "kind": "w",
+   "w": "doorkeeper",
+   "pos": "n.",
+   "key": "doorkeeper",
+   "text": "doorkeeper.",
+   "ps": "dˈɔɹkˌipəɹ .",
+   "file": "audio/w/doorkeeper.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dopamine",
+   "pos": "n.",
+   "key": "dopamine",
+   "text": "dopamine.",
+   "ps": "dˈOpəmˌin .",
+   "file": "audio/w/dopamine.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dopamine detox",
+   "pos": "phr.",
+   "key": "dopamine-detox",
+   "text": "dopamine detox.",
+   "ps": "dˈOpəmˌin dˈitɑks .",
+   "file": "audio/w/dopamine-detox.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dormitory",
+   "pos": "n.",
+   "key": "dormitory",
+   "text": "dormitory.",
+   "ps": "dˈɔɹmətˌɔɹi .",
+   "file": "audio/w/dormitory.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dose",
+   "pos": "n.",
+   "key": "dose",
+   "text": "dose.",
+   "ps": "dˈOs .",
+   "file": "audio/w/dose.opus"
+  },
+  {
+   "kind": "w",
+   "w": "double check",
+   "pos": "phr.",
+   "key": "double-check",
+   "text": "double check.",
+   "ps": "dˈʌbᵊl ʧˈɛk .",
+   "file": "audio/w/double-check.opus"
+  },
+  {
+   "kind": "w",
+   "w": "double check",
+   "pos": "",
+   "key": "double-check",
+   "text": "double check.",
+   "ps": "dˈʌbᵊl ʧˈɛk .",
+   "file": "audio/w/double-check.opus"
+  },
+  {
+   "kind": "w",
+   "w": "double-edged sword",
+   "pos": "phr.",
+   "key": "double-edged-sword~b08c808b",
+   "text": "double-edged sword.",
+   "ps": "dˌʌbᵊlˈɛʤd sˈɔɹd .",
+   "file": "audio/w/double-edged-sword~b08c808b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "double reduction policy",
+   "pos": "phr.",
+   "key": "double-reduction-policy",
+   "text": "double reduction policy.",
+   "ps": "dˈʌbᵊl ɹədˈʌkʃən pˈɑləsi .",
+   "file": "audio/w/double-reduction-policy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "doughnut",
+   "pos": "n.",
+   "key": "doughnut",
+   "text": "doughnut.",
+   "ps": "dˈOnət .",
+   "file": "audio/w/doughnut.opus"
+  },
+  {
+   "kind": "w",
+   "w": "download",
+   "pos": "n.",
+   "key": "download",
+   "text": "download.",
+   "ps": "dˈWnlˌOd .",
+   "file": "audio/w/download.opus"
+  },
+  {
+   "kind": "w",
+   "w": "downside",
+   "pos": "n.",
+   "key": "downside",
+   "text": "downside.",
+   "ps": "dˈWnsˌId .",
+   "file": "audio/w/downside.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dragon boat",
+   "pos": "phr.",
+   "key": "dragon-boat",
+   "text": "dragon boat.",
+   "ps": "dɹˈæɡən bˈOt .",
+   "file": "audio/w/dragon-boat.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dragon boat",
+   "pos": "n.",
+   "key": "dragon-boat",
+   "text": "dragon boat.",
+   "ps": "dɹˈæɡən bˈOt .",
+   "file": "audio/w/dragon-boat.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dramatist",
+   "pos": "n.",
+   "key": "dramatist",
+   "text": "dramatist.",
+   "ps": "dɹˈɑməTɪst .",
+   "file": "audio/w/dramatist.opus"
+  },
+  {
+   "kind": "w",
+   "w": "draw a picture",
+   "pos": "phr.",
+   "key": "draw-a-picture",
+   "text": "draw a picture.",
+   "ps": "dɹˈɔ ɐ pˈɪkʧəɹ .",
+   "file": "audio/w/draw-a-picture.opus"
+  },
+  {
+   "kind": "w",
+   "w": "draw blood",
+   "pos": "phr.",
+   "key": "draw-blood",
+   "text": "draw blood.",
+   "ps": "dɹˈɔ blˈʌd .",
+   "file": "audio/w/draw-blood.opus"
+  },
+  {
+   "kind": "w",
+   "w": "draw closer",
+   "pos": "phr.",
+   "key": "draw-closer",
+   "text": "draw closer.",
+   "ps": "dɹˈɔ klˈOsəɹ .",
+   "file": "audio/w/draw-closer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "draw everyone's attention",
+   "pos": "",
+   "key": "draw-everyone-s-attention~2be31530",
+   "text": "draw everyone's attention.",
+   "ps": "dɹˈɔ ˈɛvɹiwənz ətˈɛnʧən .",
+   "file": "audio/w/draw-everyone-s-attention~2be31530.opus"
+  },
+  {
+   "kind": "w",
+   "w": "drawing competition",
+   "pos": "",
+   "key": "drawing-competition",
+   "text": "drawing competition.",
+   "ps": "dɹˈɔɪŋ kˌɑmpətˈɪʃən .",
+   "file": "audio/w/drawing-competition.opus"
+  },
+  {
+   "kind": "w",
+   "w": "drawing tools",
+   "pos": "n.",
+   "key": "drawing-tools",
+   "text": "drawing tools.",
+   "ps": "dɹˈɔɪŋ tˈulz .",
+   "file": "audio/w/drawing-tools.opus"
+  },
+  {
+   "kind": "w",
+   "w": "drawing tools",
+   "pos": "",
+   "key": "drawing-tools",
+   "text": "drawing tools.",
+   "ps": "dɹˈɔɪŋ tˈulz .",
+   "file": "audio/w/drawing-tools.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dream of doing",
+   "pos": "phr.",
+   "key": "dream-of-doing",
+   "text": "dream of doing.",
+   "ps": "dɹˈim ʌv dˈuɪŋ .",
+   "file": "audio/w/dream-of-doing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dress size",
+   "pos": "",
+   "key": "dress-size",
+   "text": "dress size.",
+   "ps": "dɹˈɛs sˈIz .",
+   "file": "audio/w/dress-size.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dress up in",
+   "pos": "phr.",
+   "key": "dress-up-in",
+   "text": "dress up in.",
+   "ps": "dɹˈɛs ˌʌp ˈɪn .",
+   "file": "audio/w/dress-up-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dressed",
+   "pos": "",
+   "key": "dressed",
+   "text": "dressed.",
+   "ps": "dɹˈɛst .",
+   "file": "audio/w/dressed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dried ginkgo leaf",
+   "pos": "",
+   "key": "dried-ginkgo-leaf",
+   "text": "dried ginkgo leaf.",
+   "ps": "dɹˈId ɡˈɪŋkO lˈif .",
+   "file": "audio/w/dried-ginkgo-leaf.opus"
+  },
+  {
+   "kind": "w",
+   "w": "drink milk",
+   "pos": "",
+   "key": "drink-milk",
+   "text": "drink milk.",
+   "ps": "dɹˈɪŋk mˈɪlk .",
+   "file": "audio/w/drink-milk.opus"
+  },
+  {
+   "kind": "w",
+   "w": "drink milk",
+   "pos": "phr.",
+   "key": "drink-milk",
+   "text": "drink milk.",
+   "ps": "dɹˈɪŋk mˈɪlk .",
+   "file": "audio/w/drink-milk.opus"
+  },
+  {
+   "kind": "w",
+   "w": "drink up",
+   "pos": "phr.",
+   "key": "drink-up",
+   "text": "drink up.",
+   "ps": "dɹˈɪŋk ˌʌp .",
+   "file": "audio/w/drink-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "drive a change",
+   "pos": "",
+   "key": "drive-a-change",
+   "text": "drive a change.",
+   "ps": "dɹˈIv ɐ ʧˈAnʤ .",
+   "file": "audio/w/drive-a-change.opus"
+  },
+  {
+   "kind": "w",
+   "w": "drive ... away",
+   "pos": "",
+   "key": "drive-away~e4e2c445",
+   "text": "drive something away.",
+   "ps": "dɹˈIv sˈʌmθˌɪŋ əwˈA .",
+   "file": "audio/w/drive-away~e4e2c445.opus"
+  },
+  {
+   "kind": "w",
+   "w": "drive off",
+   "pos": "phr.",
+   "key": "drive-off",
+   "text": "drive off.",
+   "ps": "dɹˈIv ˈɔf .",
+   "file": "audio/w/drive-off.opus"
+  },
+  {
+   "kind": "w",
+   "w": "drive... out of...",
+   "pos": "phr.",
+   "key": "drive-out-of~0f319f82",
+   "text": "drive something out of something.",
+   "ps": "dɹˈIv sˈʌmθˌɪŋ ˈWt ʌv sˈʌmθˌɪŋ .",
+   "file": "audio/w/drive-out-of~0f319f82.opus"
+  },
+  {
+   "kind": "w",
+   "w": "drive sb. crazy",
+   "pos": "phr.",
+   "key": "drive-sb-crazy~c5b7a91b",
+   "text": "drive somebody crazy.",
+   "ps": "dɹˈIv sˈʌmbədi kɹˈAzi .",
+   "file": "audio/w/drive-sb-crazy~c5b7a91b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "drive sb. to ...",
+   "pos": "phr.",
+   "key": "drive-sb-to~ef23cbed",
+   "text": "drive somebody to.",
+   "ps": "dɹˈIv sˈʌmbədi tu .",
+   "file": "audio/w/drive-sb-to~ef23cbed.opus"
+  },
+  {
+   "kind": "w",
+   "w": "drive sb. to do",
+   "pos": "phr.",
+   "key": "drive-sb-to-do~00b3a8a8",
+   "text": "drive somebody to do.",
+   "ps": "dɹˈIv sˈʌmbədi tə dˈu .",
+   "file": "audio/w/drive-sb-to-do~00b3a8a8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "driverless",
+   "pos": "adj.",
+   "key": "driverless",
+   "text": "driverless.",
+   "ps": "dɹˈIvəɹləs .",
+   "file": "audio/w/driverless.opus"
+  },
+  {
+   "kind": "w",
+   "w": "drop back",
+   "pos": "phr.",
+   "key": "drop-back",
+   "text": "drop back.",
+   "ps": "dɹˈɑp bˈæk .",
+   "file": "audio/w/drop-back.opus"
+  },
+  {
+   "kind": "w",
+   "w": "drop dead",
+   "pos": "phr.",
+   "key": "drop-dead",
+   "text": "drop dead.",
+   "ps": "dɹˈɑp dˈɛd .",
+   "file": "audio/w/drop-dead.opus"
+  },
+  {
+   "kind": "w",
+   "w": "drop dead",
+   "pos": "",
+   "key": "drop-dead",
+   "text": "drop dead.",
+   "ps": "dɹˈɑp dˈɛd .",
+   "file": "audio/w/drop-dead.opus"
+  },
+  {
+   "kind": "w",
+   "w": "drop litter",
+   "pos": "",
+   "key": "drop-litter",
+   "text": "drop litter.",
+   "ps": "dɹˈɑp lˈɪTəɹ .",
+   "file": "audio/w/drop-litter.opus"
+  },
+  {
+   "kind": "w",
+   "w": "drop out",
+   "pos": "phr.",
+   "key": "drop-out",
+   "text": "drop out.",
+   "ps": "dɹˈɑp ˈWt .",
+   "file": "audio/w/drop-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "drumbeat",
+   "pos": "n.",
+   "key": "drumbeat",
+   "text": "drumbeat.",
+   "ps": "dɹˈʌmbˌit .",
+   "file": "audio/w/drumbeat.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dry out",
+   "pos": "phr.",
+   "key": "dry-out",
+   "text": "dry out.",
+   "ps": "dɹˈI ˈWt .",
+   "file": "audio/w/dry-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "due",
+   "pos": "adj.",
+   "key": "due",
+   "text": "due.",
+   "ps": "dˈu .",
+   "file": "audio/w/due.opus"
+  },
+  {
+   "kind": "w",
+   "w": "due date",
+   "pos": "n.",
+   "key": "due-date",
+   "text": "due date.",
+   "ps": "dˈu dˈAt .",
+   "file": "audio/w/due-date.opus"
+  },
+  {
+   "kind": "w",
+   "w": "during the war",
+   "pos": "phr.",
+   "key": "during-the-war",
+   "text": "during the war.",
+   "ps": "dˈʊɹɪŋ ðə wˈɔɹ .",
+   "file": "audio/w/during-the-war.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dust off",
+   "pos": "phr.",
+   "key": "dust-off",
+   "text": "dust off.",
+   "ps": "dˈʌst ˈɔf .",
+   "file": "audio/w/dust-off.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dust off",
+   "pos": "",
+   "key": "dust-off",
+   "text": "dust off.",
+   "ps": "dˈʌst ˈɔf .",
+   "file": "audio/w/dust-off.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dye",
+   "pos": "v.",
+   "key": "dye",
+   "text": "dye.",
+   "ps": "dˈI .",
+   "file": "audio/w/dye.opus"
+  },
+  {
+   "kind": "w",
+   "w": "e-skate",
+   "pos": "n.",
+   "key": "e-skate~5da67f77",
+   "text": "e-skate.",
+   "ps": "ˈiskˌAt .",
+   "file": "audio/w/e-skate~5da67f77.opus"
+  },
+  {
+   "kind": "w",
+   "w": "eager",
+   "pos": "adj.",
+   "key": "eager",
+   "text": "eager.",
+   "ps": "ˈiɡəɹ .",
+   "file": "audio/w/eager.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ear stem",
+   "pos": "n.",
+   "key": "ear-stem",
+   "text": "ear stem.",
+   "ps": "ˈɪɹ stˈɛm .",
+   "file": "audio/w/ear-stem.opus"
+  },
+  {
+   "kind": "w",
+   "w": "eardrum",
+   "pos": "n.",
+   "key": "eardrum",
+   "text": "eardrum.",
+   "ps": "ˈɪɹdɹˌʌm .",
+   "file": "audio/w/eardrum.opus"
+  },
+  {
+   "kind": "w",
+   "w": "early to bed, early to rise",
+   "pos": "",
+   "key": "early-to-bed-early-to-rise~b5039eaf",
+   "text": "early to bed, early to rise.",
+   "ps": "ˈɜɹli tə bˈɛd , ˈɜɹli tə ɹˈIz .",
+   "file": "audio/w/early-to-bed-early-to-rise~b5039eaf.opus"
+  },
+  {
+   "kind": "w",
+   "w": "earn money",
+   "pos": "phr.",
+   "key": "earn-money",
+   "text": "earn money.",
+   "ps": "ˈɜɹn mˈʌni .",
+   "file": "audio/w/earn-money.opus"
+  },
+  {
+   "kind": "w",
+   "w": "eastern coast",
+   "pos": "",
+   "key": "eastern-coast",
+   "text": "eastern coast.",
+   "ps": "ˈistəɹn kˈOst .",
+   "file": "audio/w/eastern-coast.opus"
+  },
+  {
+   "kind": "w",
+   "w": "easy-going",
+   "pos": "adj.",
+   "key": "easy-going~8d5d47d8",
+   "text": "easy-going.",
+   "ps": "ˌiziɡˈOɪŋ .",
+   "file": "audio/w/easy-going~8d5d47d8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "easy-going and responsible",
+   "pos": "phr.",
+   "key": "easy-going-and-responsible~47e46ead",
+   "text": "easy-going and responsible.",
+   "ps": "ˌiziɡˈOɪŋ ænd ɹəspˈɑnsəbᵊl .",
+   "file": "audio/w/easy-going-and-responsible~47e46ead.opus"
+  },
+  {
+   "kind": "w",
+   "w": "eat breakfast",
+   "pos": "v. phr.",
+   "key": "eat-breakfast",
+   "text": "eat breakfast.",
+   "ps": "ˈit bɹˈɛkfəst .",
+   "file": "audio/w/eat-breakfast.opus"
+  },
+  {
+   "kind": "w",
+   "w": "eat / have breakfast",
+   "pos": "",
+   "key": "eat-have-breakfast~3f425d53",
+   "text": "eat or have breakfast.",
+   "ps": "ˈit ɔɹ hæv bɹˈɛkfəst .",
+   "file": "audio/w/eat-have-breakfast~3f425d53.opus"
+  },
+  {
+   "kind": "w",
+   "w": "eat healthily",
+   "pos": "",
+   "key": "eat-healthily",
+   "text": "eat healthily.",
+   "ps": "ˈit hˈɛlθəli .",
+   "file": "audio/w/eat-healthily.opus"
+  },
+  {
+   "kind": "w",
+   "w": "eat healthily",
+   "pos": "phr.",
+   "key": "eat-healthily",
+   "text": "eat healthily.",
+   "ps": "ˈit hˈɛlθəli .",
+   "file": "audio/w/eat-healthily.opus"
+  },
+  {
+   "kind": "w",
+   "w": "eat in the store",
+   "pos": "phr.",
+   "key": "eat-in-the-store",
+   "text": "eat in the store.",
+   "ps": "ˈit ɪn ðə stˈɔɹ .",
+   "file": "audio/w/eat-in-the-store.opus"
+  },
+  {
+   "kind": "w",
+   "w": "eat in the store",
+   "pos": "",
+   "key": "eat-in-the-store",
+   "text": "eat in the store.",
+   "ps": "ˈit ɪn ðə stˈɔɹ .",
+   "file": "audio/w/eat-in-the-store.opus"
+  },
+  {
+   "kind": "w",
+   "w": "eat up",
+   "pos": "phr.",
+   "key": "eat-up",
+   "text": "eat up.",
+   "ps": "ˈit ˌʌp .",
+   "file": "audio/w/eat-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "eat well",
+   "pos": "phr.",
+   "key": "eat-well",
+   "text": "eat well.",
+   "ps": "ˈit wˈɛl .",
+   "file": "audio/w/eat-well.opus"
+  },
+  {
+   "kind": "w",
+   "w": "eat well",
+   "pos": "",
+   "key": "eat-well",
+   "text": "eat well.",
+   "ps": "ˈit wˈɛl .",
+   "file": "audio/w/eat-well.opus"
+  },
+  {
+   "kind": "w",
+   "w": "eating disorder",
+   "pos": "phr.",
+   "key": "eating-disorder",
+   "text": "eating disorder.",
+   "ps": "ˈiTɪŋ dɪsˈɔɹdəɹ .",
+   "file": "audio/w/eating-disorder.opus"
+  },
+  {
+   "kind": "w",
+   "w": "echo chamber",
+   "pos": "phr.",
+   "key": "echo-chamber",
+   "text": "echo chamber.",
+   "ps": "ˈɛkO ʧˈAmbəɹ .",
+   "file": "audio/w/echo-chamber.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ecologist",
+   "pos": "n.",
+   "key": "ecologist",
+   "text": "ecologist.",
+   "ps": "ikˈɑləʤɪst .",
+   "file": "audio/w/ecologist.opus"
+  },
+  {
+   "kind": "w",
+   "w": "economic power",
+   "pos": "n.",
+   "key": "economic-power",
+   "text": "economic power.",
+   "ps": "ˌɛkənˈɑmɪk pˈWəɹ .",
+   "file": "audio/w/economic-power.opus"
+  },
+  {
+   "kind": "w",
+   "w": "economy class",
+   "pos": "phr.",
+   "key": "economy-class",
+   "text": "economy class.",
+   "ps": "ikˈɑnəmi klˈæs .",
+   "file": "audio/w/economy-class.opus"
+  },
+  {
+   "kind": "w",
+   "w": "educated",
+   "pos": "adj.",
+   "key": "educated",
+   "text": "educated.",
+   "ps": "ˈɛʤəkˌATᵻd .",
+   "file": "audio/w/educated.opus"
+  },
+  {
+   "kind": "w",
+   "w": "efficiently",
+   "pos": "adv.",
+   "key": "efficiently",
+   "text": "efficiently.",
+   "ps": "əfˈɪʃəntli .",
+   "file": "audio/w/efficiently.opus"
+  },
+  {
+   "kind": "w",
+   "w": "eighth-grader",
+   "pos": "n.",
+   "key": "eighth-grader~7295b638",
+   "text": "eighth-grader.",
+   "ps": "ˌAθɡɹˈAdəɹ .",
+   "file": "audio/w/eighth-grader~7295b638.opus"
+  },
+  {
+   "kind": "w",
+   "w": "elderly neighbors",
+   "pos": "",
+   "key": "elderly-neighbors",
+   "text": "elderly neighbors.",
+   "ps": "ˈɛldəɹli nˈAbəɹz .",
+   "file": "audio/w/elderly-neighbors.opus"
+  },
+  {
+   "kind": "w",
+   "w": "elderly neighbors",
+   "pos": "phr.",
+   "key": "elderly-neighbors",
+   "text": "elderly neighbors.",
+   "ps": "ˈɛldəɹli nˈAbəɹz .",
+   "file": "audio/w/elderly-neighbors.opus"
+  },
+  {
+   "kind": "w",
+   "w": "electric field",
+   "pos": "phr.",
+   "key": "electric-field",
+   "text": "electric field.",
+   "ps": "əlˈɛktɹɪk fˈild .",
+   "file": "audio/w/electric-field.opus"
+  },
+  {
+   "kind": "w",
+   "w": "electronic encyclopedia",
+   "pos": "n. phr.",
+   "key": "electronic-encyclopedia",
+   "text": "electronic encyclopedia.",
+   "ps": "əlˌɛktɹˈɑnɪk ɪnsˌIkləpˈidiə .",
+   "file": "audio/w/electronic-encyclopedia.opus"
+  },
+  {
+   "kind": "w",
+   "w": "electronic product",
+   "pos": "",
+   "key": "electronic-product",
+   "text": "electronic product.",
+   "ps": "əlˌɛktɹˈɑnɪk pɹˈɑdˌʌkt .",
+   "file": "audio/w/electronic-product.opus"
+  },
+  {
+   "kind": "w",
+   "w": "electronics",
+   "pos": "n.",
+   "key": "electronics",
+   "text": "electronics.",
+   "ps": "əlˌɛktɹˈɑnɪks .",
+   "file": "audio/w/electronics.opus"
+  },
+  {
+   "kind": "w",
+   "w": "elephant rescue center",
+   "pos": "",
+   "key": "elephant-rescue-center",
+   "text": "elephant rescue center.",
+   "ps": "ˈɛləfənt ɹˈɛskju sˈɛntəɹ .",
+   "file": "audio/w/elephant-rescue-center.opus"
+  },
+  {
+   "kind": "w",
+   "w": "elephant seal",
+   "pos": "",
+   "key": "elephant-seal",
+   "text": "elephant seal.",
+   "ps": "ˈɛləfənt sˈiᵊl .",
+   "file": "audio/w/elephant-seal.opus"
+  },
+  {
+   "kind": "w",
+   "w": "eleven-year-old",
+   "pos": "adj.",
+   "key": "eleven-year-old~7a153a4e",
+   "text": "eleven-year-old.",
+   "ps": "əlˈɛvᵊnjˌɪɹˈOld .",
+   "file": "audio/w/eleven-year-old~7a153a4e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "emerge out of thin air",
+   "pos": "phr.",
+   "key": "emerge-out-of-thin-air",
+   "text": "emerge out of thin air.",
+   "ps": "əmˈɜɹʤ ˈWt ʌv θˈɪn ˈɛɹ .",
+   "file": "audio/w/emerge-out-of-thin-air.opus"
+  },
+  {
+   "kind": "w",
+   "w": "emotional and social skills",
+   "pos": "",
+   "key": "emotional-and-social-skills",
+   "text": "emotional and social skills.",
+   "ps": "əmˈOʃᵊnəl ænd sˈOʃᵊl skˈɪlz .",
+   "file": "audio/w/emotional-and-social-skills.opus"
+  },
+  {
+   "kind": "w",
+   "w": "emotional cycle",
+   "pos": "phr.",
+   "key": "emotional-cycle",
+   "text": "emotional cycle.",
+   "ps": "əmˈOʃᵊnəl sˈIkəl .",
+   "file": "audio/w/emotional-cycle.opus"
+  },
+  {
+   "kind": "w",
+   "w": "emotional intelligence",
+   "pos": "n.",
+   "key": "emotional-intelligence",
+   "text": "emotional intelligence.",
+   "ps": "əmˈOʃᵊnəl ɪntˈɛləʤᵊns .",
+   "file": "audio/w/emotional-intelligence.opus"
+  },
+  {
+   "kind": "w",
+   "w": "emotional intelligence",
+   "pos": "",
+   "key": "emotional-intelligence",
+   "text": "emotional intelligence.",
+   "ps": "əmˈOʃᵊnəl ɪntˈɛləʤᵊns .",
+   "file": "audio/w/emotional-intelligence.opus"
+  },
+  {
+   "kind": "w",
+   "w": "emotional shift",
+   "pos": "",
+   "key": "emotional-shift",
+   "text": "emotional shift.",
+   "ps": "əmˈOʃᵊnəl ʃˈɪft .",
+   "file": "audio/w/emotional-shift.opus"
+  },
+  {
+   "kind": "w",
+   "w": "emotional support",
+   "pos": "",
+   "key": "emotional-support",
+   "text": "emotional support.",
+   "ps": "əmˈOʃᵊnəl səpˈɔɹt .",
+   "file": "audio/w/emotional-support.opus"
+  },
+  {
+   "kind": "w",
+   "w": "employ",
+   "pos": "v.",
+   "key": "employ",
+   "text": "employ.",
+   "ps": "ɪmplˈY .",
+   "file": "audio/w/employ.opus"
+  },
+  {
+   "kind": "w",
+   "w": "empower",
+   "pos": "v.",
+   "key": "empower",
+   "text": "empower.",
+   "ps": "ɪmpˈWəɹ .",
+   "file": "audio/w/empower.opus"
+  },
+  {
+   "kind": "w",
+   "w": "empty-handed",
+   "pos": "adj.",
+   "key": "empty-handed~4452f745",
+   "text": "empty-handed.",
+   "ps": "ˌɛmptihˈændᵻd .",
+   "file": "audio/w/empty-handed~4452f745.opus"
+  },
+  {
+   "kind": "w",
+   "w": "enable sb. to do",
+   "pos": "phr.",
+   "key": "enable-sb-to-do~e97cd65d",
+   "text": "enable somebody to do.",
+   "ps": "ɪnˈAbᵊl sˈʌmbədi tə dˈu .",
+   "file": "audio/w/enable-sb-to-do~e97cd65d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "encourage sb. to have a try",
+   "pos": "",
+   "key": "encourage-sb-to-have-a-try~406a4644",
+   "text": "encourage somebody to have a try.",
+   "ps": "ɪnkˈɜɹɪʤ sˈʌmbədi tə hæv ɐ tɹˈI .",
+   "file": "audio/w/encourage-sb-to-have-a-try~406a4644.opus"
+  },
+  {
+   "kind": "w",
+   "w": "encouraging lyrics",
+   "pos": "",
+   "key": "encouraging-lyrics",
+   "text": "encouraging lyrics.",
+   "ps": "ɪnkˈɜɹɪʤɪŋ lˈɪɹɪks .",
+   "file": "audio/w/encouraging-lyrics.opus"
+  },
+  {
+   "kind": "w",
+   "w": "end up in",
+   "pos": "phr.",
+   "key": "end-up-in",
+   "text": "end up in.",
+   "ps": "ˈɛnd ˌʌp ˈɪn .",
+   "file": "audio/w/end-up-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "end up in",
+   "pos": "",
+   "key": "end-up-in",
+   "text": "end up in.",
+   "ps": "ˈɛnd ˌʌp ˈɪn .",
+   "file": "audio/w/end-up-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "end up with",
+   "pos": "phr.",
+   "key": "end-up-with",
+   "text": "end up with.",
+   "ps": "ˈɛnd ˌʌp wɪð .",
+   "file": "audio/w/end-up-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "endlessly",
+   "pos": "adv.",
+   "key": "endlessly",
+   "text": "endlessly.",
+   "ps": "ˈɛndləsli .",
+   "file": "audio/w/endlessly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "energy drink",
+   "pos": "n. phr.",
+   "key": "energy-drink",
+   "text": "energy drink.",
+   "ps": "ˈɛnəɹʤi dɹˈɪŋk .",
+   "file": "audio/w/energy-drink.opus"
+  },
+  {
+   "kind": "w",
+   "w": "energy drink",
+   "pos": "n.",
+   "key": "energy-drink",
+   "text": "energy drink.",
+   "ps": "ˈɛnəɹʤi dɹˈɪŋk .",
+   "file": "audio/w/energy-drink.opus"
+  },
+  {
+   "kind": "w",
+   "w": "engage",
+   "pos": "v.",
+   "key": "engage",
+   "text": "engage.",
+   "ps": "ɪnɡˈAʤ .",
+   "file": "audio/w/engage.opus"
+  },
+  {
+   "kind": "w",
+   "w": "English corner",
+   "pos": "",
+   "key": "english-corner~18a19e44",
+   "text": "English corner.",
+   "ps": "ˈɪŋɡlɪʃ kˈɔɹnəɹ .",
+   "file": "audio/w/english-corner~18a19e44.opus"
+  },
+  {
+   "kind": "w",
+   "w": "English magazine",
+   "pos": "",
+   "key": "english-magazine~aedad30f",
+   "text": "English magazine.",
+   "ps": "ˈɪŋɡlɪʃ mˈæɡəzˌin .",
+   "file": "audio/w/english-magazine~aedad30f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "English textbook drama",
+   "pos": "",
+   "key": "english-textbook-drama~13f287f0",
+   "text": "English textbook drama.",
+   "ps": "ˈɪŋɡlɪʃ tˈɛkstbˌʊk dɹˈɑmə .",
+   "file": "audio/w/english-textbook-drama~13f287f0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "English textbook drama",
+   "pos": "n.",
+   "key": "english-textbook-drama~13f287f0",
+   "text": "English textbook drama.",
+   "ps": "ˈɪŋɡlɪʃ tˈɛkstbˌʊk dɹˈɑmə .",
+   "file": "audio/w/english-textbook-drama~13f287f0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "enjoy local art shows",
+   "pos": "",
+   "key": "enjoy-local-art-shows",
+   "text": "enjoy local art shows.",
+   "ps": "ɪnʤˈY lˈOkəl ˈɑɹt ʃˈOz .",
+   "file": "audio/w/enjoy-local-art-shows.opus"
+  },
+  {
+   "kind": "w",
+   "w": "enjoy the beauty of Chinese poetry",
+   "pos": "",
+   "key": "enjoy-the-beauty-of-chinese-poetry~f1dac2a2",
+   "text": "enjoy the beauty of Chinese poetry.",
+   "ps": "ɪnʤˈY ðə bjˈuTi ʌv ʧˌInˈiz pˈOətɹi .",
+   "file": "audio/w/enjoy-the-beauty-of-chinese-poetry~f1dac2a2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "enrich one's free time",
+   "pos": "",
+   "key": "enrich-one-s-free-time~e6ee5e51",
+   "text": "enrich one's free time.",
+   "ps": "ɪnɹˈɪʧ wˈʌnz fɹˈi tˈIm .",
+   "file": "audio/w/enrich-one-s-free-time~e6ee5e51.opus"
+  },
+  {
+   "kind": "w",
+   "w": "enrich one's knowledge",
+   "pos": "",
+   "key": "enrich-one-s-knowledge~272f1ba6",
+   "text": "enrich one's knowledge.",
+   "ps": "ɪnɹˈɪʧ wˈʌnz nˈɑləʤ .",
+   "file": "audio/w/enrich-one-s-knowledge~272f1ba6.opus"
+  },
+  {
+   "kind": "w",
+   "w": "enter ... for ...",
+   "pos": "phr.",
+   "key": "enter-for~18015a9a",
+   "text": "enter something for something.",
+   "ps": "ˈɛntəɹ sˈʌmθˌɪŋ fɔɹ sˈʌmθˌɪŋ .",
+   "file": "audio/w/enter-for~18015a9a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "enter ... for ...",
+   "pos": "",
+   "key": "enter-for~18015a9a",
+   "text": "enter something for something.",
+   "ps": "ˈɛntəɹ sˈʌmθˌɪŋ fɔɹ sˈʌmθˌɪŋ .",
+   "file": "audio/w/enter-for~18015a9a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "enthusiasm",
+   "pos": "n.",
+   "key": "enthusiasm",
+   "text": "enthusiasm.",
+   "ps": "ɪnθˈuziˌæzəm .",
+   "file": "audio/w/enthusiasm.opus"
+  },
+  {
+   "kind": "w",
+   "w": "entrant",
+   "pos": "n.",
+   "key": "entrant",
+   "text": "entrant.",
+   "ps": "ˈɛntɹənt .",
+   "file": "audio/w/entrant.opus"
+  },
+  {
+   "kind": "w",
+   "w": "entry form",
+   "pos": "phr.",
+   "key": "entry-form",
+   "text": "entry form.",
+   "ps": "ˈɛntɹi fˈɔɹm .",
+   "file": "audio/w/entry-form.opus"
+  },
+  {
+   "kind": "w",
+   "w": "entry form",
+   "pos": "n. phr.",
+   "key": "entry-form",
+   "text": "entry form.",
+   "ps": "ˈɛntɹi fˈɔɹm .",
+   "file": "audio/w/entry-form.opus"
+  },
+  {
+   "kind": "w",
+   "w": "entry form",
+   "pos": "n.",
+   "key": "entry-form",
+   "text": "entry form.",
+   "ps": "ˈɛntɹi fˈɔɹm .",
+   "file": "audio/w/entry-form.opus"
+  },
+  {
+   "kind": "w",
+   "w": "envision",
+   "pos": "v.",
+   "key": "envision",
+   "text": "envision.",
+   "ps": "ɪnvˈɪʒən .",
+   "file": "audio/w/envision.opus"
+  },
+  {
+   "kind": "w",
+   "w": "envy",
+   "pos": "n.",
+   "key": "envy",
+   "text": "envy.",
+   "ps": "ˈɛnvi .",
+   "file": "audio/w/envy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "equal",
+   "pos": "adj.",
+   "key": "equal",
+   "text": "equal.",
+   "ps": "ˈikwᵊl .",
+   "file": "audio/w/equal.opus"
+  },
+  {
+   "kind": "w",
+   "w": "erase",
+   "pos": "v.",
+   "key": "erase",
+   "text": "erase.",
+   "ps": "əɹˈAs .",
+   "file": "audio/w/erase.opus"
+  },
+  {
+   "kind": "w",
+   "w": "escape",
+   "pos": "v.",
+   "key": "escape",
+   "text": "escape.",
+   "ps": "əskˈAp .",
+   "file": "audio/w/escape.opus"
+  },
+  {
+   "kind": "w",
+   "w": "escort agency",
+   "pos": "phr.",
+   "key": "escort-agency",
+   "text": "escort agency.",
+   "ps": "ˈɛskˌɔɹt ˈAʤənsi .",
+   "file": "audio/w/escort-agency.opus"
+  },
+  {
+   "kind": "w",
+   "w": "especially the works of Li Bai and Du Fu",
+   "pos": "",
+   "key": "especially-the-works-of-li-bai-and-du-fu~50f14958",
+   "text": "especially the works of Li Bai and Du Fu.",
+   "ps": "əspˈɛʃəli ðə wˈɜɹks ʌv lˈi bˈI ænd dˈu fˈu .",
+   "file": "audio/w/especially-the-works-of-li-bai-and-du-fu~50f14958.opus"
+  },
+  {
+   "kind": "w",
+   "w": "estimate",
+   "pos": "v.",
+   "key": "estimate_v",
+   "text": "estimate.",
+   "ps": "ˈɛstəmˌAt .",
+   "file": "audio/w/estimate_v.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ethical",
+   "pos": "adj.",
+   "key": "ethical",
+   "text": "ethical.",
+   "ps": "ˈɛθəkəl .",
+   "file": "audio/w/ethical.opus"
+  },
+  {
+   "kind": "w",
+   "w": "evaluate",
+   "pos": "v.",
+   "key": "evaluate",
+   "text": "evaluate.",
+   "ps": "əvˈæljʊˌAt .",
+   "file": "audio/w/evaluate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "evaporate",
+   "pos": "v.",
+   "key": "evaporate",
+   "text": "evaporate.",
+   "ps": "əvˈæpəɹˌAt .",
+   "file": "audio/w/evaporate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ever since",
+   "pos": "phr.",
+   "key": "ever-since",
+   "text": "ever since.",
+   "ps": "ˈɛvəɹ sˈɪns .",
+   "file": "audio/w/ever-since.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ever since",
+   "pos": "conj.",
+   "key": "ever-since",
+   "text": "ever since.",
+   "ps": "ˈɛvəɹ sˈɪns .",
+   "file": "audio/w/ever-since.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ever since then",
+   "pos": "phr.",
+   "key": "ever-since-then",
+   "text": "ever since then.",
+   "ps": "ˈɛvəɹ sˈɪns ðˈɛn .",
+   "file": "audio/w/ever-since-then.opus"
+  },
+  {
+   "kind": "w",
+   "w": "every couple of months",
+   "pos": "phr.",
+   "key": "every-couple-of-months",
+   "text": "every couple of months.",
+   "ps": "ˈɛvəɹi kˈʌpᵊl ʌv mˈʌnθs .",
+   "file": "audio/w/every-couple-of-months.opus"
+  },
+  {
+   "kind": "w",
+   "w": "every Friday afternoon",
+   "pos": "",
+   "key": "every-friday-afternoon~3ecc920b",
+   "text": "every Friday afternoon.",
+   "ps": "ˈɛvəɹi fɹˈIdˌA ˌæftəɹnˈun .",
+   "file": "audio/w/every-friday-afternoon~3ecc920b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "every now and then",
+   "pos": "phr.",
+   "key": "every-now-and-then",
+   "text": "every now and then.",
+   "ps": "ˈɛvəɹi nˈW ænd ðˈɛn .",
+   "file": "audio/w/every-now-and-then.opus"
+  },
+  {
+   "kind": "w",
+   "w": "every now and then",
+   "pos": "",
+   "key": "every-now-and-then",
+   "text": "every now and then.",
+   "ps": "ˈɛvəɹi nˈW ænd ðˈɛn .",
+   "file": "audio/w/every-now-and-then.opus"
+  },
+  {
+   "kind": "w",
+   "w": "every weekend",
+   "pos": "phr.",
+   "key": "every-weekend",
+   "text": "every weekend.",
+   "ps": "ˈɛvəɹi wˈikˌɛnd .",
+   "file": "audio/w/every-weekend.opus"
+  },
+  {
+   "kind": "w",
+   "w": "examine patients",
+   "pos": "",
+   "key": "examine-patients",
+   "text": "examine patients.",
+   "ps": "ɪɡzˈæmən pˈAʃənts .",
+   "file": "audio/w/examine-patients.opus"
+  },
+  {
+   "kind": "w",
+   "w": "exceptionally",
+   "pos": "adv.",
+   "key": "exceptionally",
+   "text": "exceptionally.",
+   "ps": "ɪksˈɛpʃᵊnəli .",
+   "file": "audio/w/exceptionally.opus"
+  },
+  {
+   "kind": "w",
+   "w": "exchange program",
+   "pos": "n.",
+   "key": "exchange-program",
+   "text": "exchange program.",
+   "ps": "ɪksʧˈAnʤ pɹˈOɡɹˌæm .",
+   "file": "audio/w/exchange-program.opus"
+  },
+  {
+   "kind": "w",
+   "w": "exchange ticket",
+   "pos": "n.",
+   "key": "exchange-ticket",
+   "text": "exchange ticket.",
+   "ps": "ɪksʧˈAnʤ tˈɪkət .",
+   "file": "audio/w/exchange-ticket.opus"
+  },
+  {
+   "kind": "w",
+   "w": "excitable",
+   "pos": "adj.",
+   "key": "excitable",
+   "text": "excitable.",
+   "ps": "ɪksˈITəbᵊl .",
+   "file": "audio/w/excitable.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Excuse me",
+   "pos": "phr.",
+   "key": "excuse-me~d6af75ae",
+   "text": "Excuse me.",
+   "ps": "ɪkskjˈuz mˌi .",
+   "file": "audio/w/excuse-me~d6af75ae.opus"
+  },
+  {
+   "kind": "w",
+   "w": "exercise mat",
+   "pos": "",
+   "key": "exercise-mat",
+   "text": "exercise mat.",
+   "ps": "ˈɛksəɹsˌIz mˈæt .",
+   "file": "audio/w/exercise-mat.opus"
+  },
+  {
+   "kind": "w",
+   "w": "exercise progress",
+   "pos": "n.",
+   "key": "exercise-progress",
+   "text": "exercise progress.",
+   "ps": "ˈɛksəɹsˌIz pɹˈɑɡɹəs .",
+   "file": "audio/w/exercise-progress.opus"
+  },
+  {
+   "kind": "w",
+   "w": "exercise regularly",
+   "pos": "",
+   "key": "exercise-regularly",
+   "text": "exercise regularly.",
+   "ps": "ˈɛksəɹsˌIz ɹˈɛɡjələɹli .",
+   "file": "audio/w/exercise-regularly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "existing",
+   "pos": "adj.",
+   "key": "existing",
+   "text": "existing.",
+   "ps": "ɪɡzˈɪstɪŋ .",
+   "file": "audio/w/existing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "exoskeleton",
+   "pos": "n.",
+   "key": "exoskeleton",
+   "text": "exoskeleton.",
+   "ps": "ˌɛksəskˈɛlətᵊn .",
+   "file": "audio/w/exoskeleton.opus"
+  },
+  {
+   "kind": "w",
+   "w": "expect sb./sth. to do",
+   "pos": "phr.",
+   "key": "expect-sb-sth-to-do~01048f35",
+   "text": "expect somebody or something to do.",
+   "ps": "ɪkspˈɛkt sˈʌmbədi ɔɹ sˈʌmθˌɪŋ tə dˈu .",
+   "file": "audio/w/expect-sb-sth-to-do~01048f35.opus"
+  },
+  {
+   "kind": "w",
+   "w": "expect to do",
+   "pos": "phr.",
+   "key": "expect-to-do",
+   "text": "expect to do.",
+   "ps": "ɪkspˈɛkt tə dˈu .",
+   "file": "audio/w/expect-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "expedition team",
+   "pos": "n.",
+   "key": "expedition-team",
+   "text": "expedition team.",
+   "ps": "ˌɛkspədˈɪʃən tˈim .",
+   "file": "audio/w/expedition-team.opus"
+  },
+  {
+   "kind": "w",
+   "w": "experience Chinese culture",
+   "pos": "",
+   "key": "experience-chinese-culture~8d441b78",
+   "text": "experience Chinese culture.",
+   "ps": "ɪkspˈɪɹiəns ʧˌInˈiz kˈʌlʧəɹ .",
+   "file": "audio/w/experience-chinese-culture~8d441b78.opus"
+  },
+  {
+   "kind": "w",
+   "w": "experience new inventions",
+   "pos": "",
+   "key": "experience-new-inventions",
+   "text": "experience new inventions.",
+   "ps": "ɪkspˈɪɹiəns nˈu ɪnvˈɛnʃənz .",
+   "file": "audio/w/experience-new-inventions.opus"
+  }
+ ]
+}
