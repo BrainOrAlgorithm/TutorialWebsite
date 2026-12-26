@@ -56,7 +56,8 @@ const commit = (T, msg) => { git(['add', '-A'], T); git(['commit', '-q', '-m', m
     let cur = [], n = 0; const flush = () => { if (!cur.length) return; const u = `${N}-W-${String(++n).padStart(3, '0')}`; write(u, u, [{ en: '', words: cur }]); order.push([`${u}|${u}`, cur.length * 60]); cur = []; };
     [...by.keys()].sort().forEach((k) => { cur.push(...by.get(k)); if (cur.length >= 160) flush(); }); flush();
     fs.writeFileSync(path.join(U, 'order.txt'), order.sort((a, b) => b[1] - a[1]).map((x) => x[0]).join('\n') + '\n');
-    fs.writeFileSync(path.join(U, 'env'), `SEEDS=${SEEDS}\n`); fs.writeFileSync(path.join(T, 'all.txt'), [...papers].sort().join('\n') + '\n');
+    fs.writeFileSync(path.join(U, 'env'), `SEEDS=${SEEDS}\n`); ids.forEach((id) => { if (haveS(id).size > 1 && !fs.existsSync(path.join(REC, id + '.items.json'))) papers.add(id); });      // 录过、但还没有朗读记录的，这次一起核对
+    fs.writeFileSync(path.join(T, 'all.txt'), [...papers].sort().join('\n') + '\n');
     const env = fs.readFileSync(path.join(T, 'sources.env'), 'utf8').replace(/^(TTS_SHA|PAPERS_SHA)=.*$/gm, `$1=${sha}`); fs.writeFileSync(path.join(T, 'sources.env'), env);
     fs.writeFileSync(path.join(T, 'RECORD'), `${N} ${sha}\n`);
     commit(T, `${N}：录 ${S.length} 套试卷的 ${ns} 句、${W.size} 个单词和短语`);

@@ -41,6 +41,9 @@ const AF = path.join(H, 'alt_seeds.json'), A = JSON.parse(fs.readFileSync(AF, 'u
 fs.writeFileSync(AF, '{\n' + Object.keys(A).sort().map((k) => `${JSON.stringify(k)}: ${JSON.stringify(A[k])}`).join(',\n') + '\n}\n');
 // 每套试卷读了什么、怎么读的
 const rf = git(['show', RUN + ':all.txt']).split('\n').filter(Boolean).map((id) => `records/${id}.items.json`), have = rf.filter((f) => tree.has(f)); for (const [f, b] of blobs(have)) fs.writeFileSync(path.join(H, f), b);
+// 单词和短语录过哪些“词 + 词性”：batch.js 靠它知道不用重录（GitHub 上逐套核对那一步没跑完也不要紧）
+const wf = [...tree.keys()].filter((f) => /^rec\/N\d+-W-.*\.items\.json$/.test(f)), byN = new Map(); for (const [f, b] of blobs(wf)) { const k = f.match(/N\d+/)[0]; byN.has(k) || byN.set(k, []); byN.get(k).push(...JSON.parse(b).items.filter((i) => i.kind === 'w' && listed(i.file))); }
+for (const [k, items] of byN) fs.writeFileSync(path.join(H, 'records', k + '-words.items.json'), JSON.stringify({ id: k + '-words', items: items.map((i) => ({ kind: i.kind, w: i.w, pos: i.pos, key: i.key, text: i.text, file: i.file, ps: i.ps })).sort((x, y) => (x.key < y.key ? -1 : x.key > y.key ? 1 : 0)) }, null, 0) + '\n');
 const I = path.join(ROOT, 'index.html'), html = fs.readFileSync(I, 'utf8'); let v = ''; if (n) fs.writeFileSync(I, html.replace(/(audio\/manifest\.js\?v=)(\d+)/, (m, a, b) => { v = +b + 1; return a + v; }));
 console.log(`收进 ${n} 个音频文件；清单现在有 ${W.size} 个单词和短语、${[...S.values()].reduce((a, x) => a + x.size, 0)} 句；每套试卷的记录 ${have.length} / ${rf.length}${have.length < rf.length ? '（全部录完以后才会齐）' : ''}`);
 console.log(`接着：node tools/tts/batch.js 看还缺不缺 → git add -A && git commit → bash tools/publish.sh "新录音上线" → bash tools/live.sh 'audio/manifest.js?v=${v || '?'}'`);
