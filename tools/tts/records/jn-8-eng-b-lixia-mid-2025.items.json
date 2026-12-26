@@ -1,0 +1,3087 @@
+{
+ "id": "jn-8-eng-b-lixia-mid-2025",
+ "unknown": [
+  "Emily=ˈɛmᵻli",
+  "Rebecca=ɹᵻbˈɛkə"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "put a bandage on",
+   "pos": "",
+   "key": "put-a-bandage-on",
+   "text": "put a bandage on.",
+   "ps": "pˌʊt ɐ bˈændɪʤ ˌɔn .",
+   "file": "audio/w/put-a-bandage-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "put up signs",
+   "pos": "",
+   "key": "put-up-signs",
+   "text": "put up signs.",
+   "ps": "pˌʊt ˌʌp sˈInz .",
+   "file": "audio/w/put-up-signs.opus"
+  },
+  {
+   "kind": "w",
+   "w": "run out",
+   "pos": "",
+   "key": "run-out",
+   "text": "run out.",
+   "ps": "ɹˈʌn ˈWt .",
+   "file": "audio/w/run-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "go off",
+   "pos": "",
+   "key": "go-off",
+   "text": "go off.",
+   "ps": "ɡˌO ˈɔf .",
+   "file": "audio/w/go-off.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pick up",
+   "pos": "",
+   "key": "pick-up",
+   "text": "pick up.",
+   "ps": "pˈɪk ˌʌp .",
+   "file": "audio/w/pick-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a difference",
+   "pos": "",
+   "key": "make-a-difference",
+   "text": "make a difference.",
+   "ps": "mˌAk ɐ dˈɪfəɹəns .",
+   "file": "audio/w/make-a-difference.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cheer up",
+   "pos": "",
+   "key": "cheer-up",
+   "text": "cheer up.",
+   "ps": "ʧˈɪɹ ˌʌp .",
+   "file": "audio/w/cheer-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "first aid",
+   "pos": "phr.",
+   "key": "first-aid",
+   "text": "first aid.",
+   "ps": "fˈɜɹst ˈAd .",
+   "file": "audio/w/first-aid.opus"
+  },
+  {
+   "kind": "w",
+   "w": "community",
+   "pos": "n.",
+   "key": "community",
+   "text": "community.",
+   "ps": "kəmjˈunəTi .",
+   "file": "audio/w/community.opus"
+  },
+  {
+   "kind": "w",
+   "w": "communicate with",
+   "pos": "phr.",
+   "key": "communicate-with",
+   "text": "communicate with.",
+   "ps": "kəmjˈunəkˌAt wɪð .",
+   "file": "audio/w/communicate-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "mental",
+   "pos": "adj.",
+   "key": "mental",
+   "text": "mental.",
+   "ps": "mˈɛntᵊl .",
+   "file": "audio/w/mental.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take part in",
+   "pos": "phr.",
+   "key": "take-part-in",
+   "text": "take part in.",
+   "ps": "tˈAk pˈɑɹt ˈɪn .",
+   "file": "audio/w/take-part-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "solve",
+   "pos": "v.",
+   "key": "solve",
+   "text": "solve.",
+   "ps": "sˈɑlv .",
+   "file": "audio/w/solve.opus"
+  },
+  {
+   "kind": "w",
+   "w": "public library",
+   "pos": "phr.",
+   "key": "public-library",
+   "text": "public library.",
+   "ps": "pˈʌblɪk lˈIbɹˌɛɹi .",
+   "file": "audio/w/public-library.opus"
+  },
+  {
+   "kind": "w",
+   "w": "book",
+   "pos": "v.",
+   "key": "book",
+   "text": "book.",
+   "ps": "bˈʊk .",
+   "file": "audio/w/book.opus"
+  },
+  {
+   "kind": "w",
+   "w": "hopeless",
+   "pos": "adj.",
+   "key": "hopeless",
+   "text": "hopeless.",
+   "ps": "hˈOpləs .",
+   "file": "audio/w/hopeless.opus"
+  },
+  {
+   "kind": "w",
+   "w": "adult",
+   "pos": "n.",
+   "key": "adult",
+   "text": "adult.",
+   "ps": "ədˈʌlt .",
+   "file": "audio/w/adult.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thanks to",
+   "pos": "phr.",
+   "key": "thanks-to",
+   "text": "thanks to.",
+   "ps": "θˈæŋks tu .",
+   "file": "audio/w/thanks-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "for free",
+   "pos": "phr.",
+   "key": "for-free",
+   "text": "for free.",
+   "ps": "fɔɹ fɹˈi .",
+   "file": "audio/w/for-free.opus"
+  },
+  {
+   "kind": "w",
+   "w": "first aid",
+   "pos": "",
+   "key": "first-aid",
+   "text": "first aid.",
+   "ps": "fˈɜɹst ˈAd .",
+   "file": "audio/w/first-aid.opus"
+  },
+  {
+   "kind": "w",
+   "w": "mental health",
+   "pos": "",
+   "key": "mental-health",
+   "text": "mental health.",
+   "ps": "mˈɛntᵊl hˈɛlθ .",
+   "file": "audio/w/mental-health.opus"
+  },
+  {
+   "kind": "w",
+   "w": "for free",
+   "pos": "",
+   "key": "for-free",
+   "text": "for free.",
+   "ps": "fɔɹ fɹˈi .",
+   "file": "audio/w/for-free.opus"
+  },
+  {
+   "kind": "w",
+   "w": "notice",
+   "pos": "n.",
+   "key": "notice",
+   "text": "notice.",
+   "ps": "nˈOTəs .",
+   "file": "audio/w/notice.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cheerful",
+   "pos": "adj.",
+   "key": "cheerful",
+   "text": "cheerful.",
+   "ps": "ʧˈɪɹfᵊl .",
+   "file": "audio/w/cheerful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work as",
+   "pos": "phr.",
+   "key": "work-as",
+   "text": "work as.",
+   "ps": "wˈɜɹk æz .",
+   "file": "audio/w/work-as.opus"
+  },
+  {
+   "kind": "w",
+   "w": "freezer",
+   "pos": "n.",
+   "key": "freezer",
+   "text": "freezer.",
+   "ps": "fɹˈizəɹ .",
+   "file": "audio/w/freezer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "unluckily",
+   "pos": "adv.",
+   "key": "unluckily",
+   "text": "unluckily.",
+   "ps": "ˌʌnlˈʌkəli .",
+   "file": "audio/w/unluckily.opus"
+  },
+  {
+   "kind": "w",
+   "w": "scared",
+   "pos": "adj.",
+   "key": "scared",
+   "text": "scared.",
+   "ps": "skˈɛɹd .",
+   "file": "audio/w/scared.opus"
+  },
+  {
+   "kind": "w",
+   "w": "power",
+   "pos": "n.",
+   "key": "power",
+   "text": "power.",
+   "ps": "pˈWəɹ .",
+   "file": "audio/w/power.opus"
+  },
+  {
+   "kind": "w",
+   "w": "impossible",
+   "pos": "adj.",
+   "key": "impossible",
+   "text": "impossible.",
+   "ps": "ɪmpˈɑsəbᵊl .",
+   "file": "audio/w/impossible.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pass out",
+   "pos": "phr.",
+   "key": "pass-out",
+   "text": "pass out.",
+   "ps": "pˈæs ˈWt .",
+   "file": "audio/w/pass-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "doorkeeper",
+   "pos": "n.",
+   "key": "doorkeeper",
+   "text": "doorkeeper.",
+   "ps": "dˈɔɹkˌipəɹ .",
+   "file": "audio/w/doorkeeper.opus"
+  },
+  {
+   "kind": "w",
+   "w": "explain",
+   "pos": "v.",
+   "key": "explain",
+   "text": "explain.",
+   "ps": "ɪksplˈAn .",
+   "file": "audio/w/explain.opus"
+  },
+  {
+   "kind": "w",
+   "w": "greet",
+   "pos": "v.",
+   "key": "greet",
+   "text": "greet.",
+   "ps": "ɡɹˈit .",
+   "file": "audio/w/greet.opus"
+  },
+  {
+   "kind": "w",
+   "w": "as usual",
+   "pos": "phr.",
+   "key": "as-usual",
+   "text": "as usual.",
+   "ps": "æz jˈuʒəwəl .",
+   "file": "audio/w/as-usual.opus"
+  },
+  {
+   "kind": "w",
+   "w": "look forward to",
+   "pos": "phr.",
+   "key": "look-forward-to",
+   "text": "look forward to.",
+   "ps": "lˈʊk fˈɔɹwəɹd tu .",
+   "file": "audio/w/look-forward-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "some day",
+   "pos": "phr.",
+   "key": "some-day",
+   "text": "some day.",
+   "ps": "sˌʌm dˈA .",
+   "file": "audio/w/some-day.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pass out",
+   "pos": "",
+   "key": "pass-out",
+   "text": "pass out.",
+   "ps": "pˈæs ˈWt .",
+   "file": "audio/w/pass-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "look forward to",
+   "pos": "",
+   "key": "look-forward-to",
+   "text": "look forward to.",
+   "ps": "lˈʊk fˈɔɹwəɹd tu .",
+   "file": "audio/w/look-forward-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thankful",
+   "pos": "adj.",
+   "key": "thankful",
+   "text": "thankful.",
+   "ps": "θˈæŋkfᵊl .",
+   "file": "audio/w/thankful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "as young as",
+   "pos": "phr.",
+   "key": "as-young-as",
+   "text": "as young as.",
+   "ps": "æz jˈʌŋ æz .",
+   "file": "audio/w/as-young-as.opus"
+  },
+  {
+   "kind": "w",
+   "w": "compared with",
+   "pos": "phr.",
+   "key": "compared-with",
+   "text": "compared with.",
+   "ps": "kəmpˈɛɹd wɪð .",
+   "file": "audio/w/compared-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "experience",
+   "pos": "v.",
+   "key": "experience",
+   "text": "experience.",
+   "ps": "ɪkspˈɪɹiəns .",
+   "file": "audio/w/experience.opus"
+  },
+  {
+   "kind": "w",
+   "w": "caregiver",
+   "pos": "n.",
+   "key": "caregiver",
+   "text": "caregiver.",
+   "ps": "kˈɛɹɡˌɪvəɹ .",
+   "file": "audio/w/caregiver.opus"
+  },
+  {
+   "kind": "w",
+   "w": "comfort",
+   "pos": "v.",
+   "key": "comfort",
+   "text": "comfort.",
+   "ps": "kˈʌmfəɹt .",
+   "file": "audio/w/comfort.opus"
+  },
+  {
+   "kind": "w",
+   "w": "affect",
+   "pos": "v.",
+   "key": "affect",
+   "text": "affect.",
+   "ps": "əfˈɛkt .",
+   "file": "audio/w/affect.opus"
+  },
+  {
+   "kind": "w",
+   "w": "stress",
+   "pos": "v.",
+   "key": "stress",
+   "text": "stress.",
+   "ps": "stɹˈɛs .",
+   "file": "audio/w/stress.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sense of self",
+   "pos": "phr.",
+   "key": "sense-of-self",
+   "text": "sense of self.",
+   "ps": "sˈɛns ʌv sˈɛlf .",
+   "file": "audio/w/sense-of-self.opus"
+  },
+  {
+   "kind": "w",
+   "w": "creativity",
+   "pos": "n.",
+   "key": "creativity",
+   "text": "creativity.",
+   "ps": "kɹˌiAtˈɪvəTi .",
+   "file": "audio/w/creativity.opus"
+  },
+  {
+   "kind": "w",
+   "w": "advise",
+   "pos": "v.",
+   "key": "advise",
+   "text": "advise.",
+   "ps": "ədvˈIz .",
+   "file": "audio/w/advise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "focus on",
+   "pos": "phr.",
+   "key": "focus-on",
+   "text": "focus on.",
+   "ps": "fˈOkəs ˌɔn .",
+   "file": "audio/w/focus-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a difference to",
+   "pos": "phr.",
+   "key": "make-a-difference-to",
+   "text": "make a difference to.",
+   "ps": "mˌAk ɐ dˈɪfəɹəns tu .",
+   "file": "audio/w/make-a-difference-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "craving",
+   "pos": "n.",
+   "key": "craving",
+   "text": "craving.",
+   "ps": "kɹˈAvɪŋ .",
+   "file": "audio/w/craving.opus"
+  },
+  {
+   "kind": "w",
+   "w": "quick fix",
+   "pos": "phr.",
+   "key": "quick-fix",
+   "text": "quick fix.",
+   "ps": "kwˈɪk fˈɪks .",
+   "file": "audio/w/quick-fix.opus"
+  },
+  {
+   "kind": "w",
+   "w": "build on",
+   "pos": "phr.",
+   "key": "build-on",
+   "text": "build on.",
+   "ps": "bˈɪld ˌɔn .",
+   "file": "audio/w/build-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "work through",
+   "pos": "phr.",
+   "key": "work-through",
+   "text": "work through.",
+   "ps": "wˈɜɹk θɹˈu .",
+   "file": "audio/w/work-through.opus"
+  },
+  {
+   "kind": "w",
+   "w": "compared with",
+   "pos": "",
+   "key": "compared-with",
+   "text": "compared with.",
+   "ps": "kəmpˈɛɹd wɪð .",
+   "file": "audio/w/compared-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "focus on",
+   "pos": "",
+   "key": "focus-on",
+   "text": "focus on.",
+   "ps": "fˈOkəs ˌɔn .",
+   "file": "audio/w/focus-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "food craving",
+   "pos": "",
+   "key": "food-craving",
+   "text": "food craving.",
+   "ps": "fˈud kɹˈAvɪŋ .",
+   "file": "audio/w/food-craving.opus"
+  },
+  {
+   "kind": "w",
+   "w": "quick fix",
+   "pos": "",
+   "key": "quick-fix",
+   "text": "quick fix.",
+   "ps": "kwˈɪk fˈɪks .",
+   "file": "audio/w/quick-fix.opus"
+  },
+  {
+   "kind": "w",
+   "w": "group into",
+   "pos": "phr.",
+   "key": "group-into",
+   "text": "group into.",
+   "ps": "ɡɹˈup ˈɪntu .",
+   "file": "audio/w/group-into.opus"
+  },
+  {
+   "kind": "w",
+   "w": "necessary",
+   "pos": "adj.",
+   "key": "necessary",
+   "text": "necessary.",
+   "ps": "nˈɛsəsˌɛɹi .",
+   "file": "audio/w/necessary.opus"
+  },
+  {
+   "kind": "w",
+   "w": "voluntary",
+   "pos": "adj.",
+   "key": "voluntary",
+   "text": "voluntary.",
+   "ps": "vˈɑləntˌɛɹi .",
+   "file": "audio/w/voluntary.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pay bills",
+   "pos": "phr.",
+   "key": "pay-bills",
+   "text": "pay bills.",
+   "ps": "pˈA bˈɪlz .",
+   "file": "audio/w/pay-bills.opus"
+  },
+  {
+   "kind": "w",
+   "w": "anyway",
+   "pos": "adv.",
+   "key": "anyway",
+   "text": "anyway.",
+   "ps": "ˈɛniwˌA .",
+   "file": "audio/w/anyway.opus"
+  },
+  {
+   "kind": "w",
+   "w": "empty",
+   "pos": "adj.",
+   "key": "empty",
+   "text": "empty.",
+   "ps": "ˈɛmpti .",
+   "file": "audio/w/empty.opus"
+  },
+  {
+   "kind": "w",
+   "w": "time flies by",
+   "pos": "phr.",
+   "key": "time-flies-by",
+   "text": "time flies by.",
+   "ps": "tˈIm flˈIz bˈI .",
+   "file": "audio/w/time-flies-by.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make an effort",
+   "pos": "phr.",
+   "key": "make-an-effort",
+   "text": "make an effort.",
+   "ps": "mˌAk ɐn ˈɛfəɹt .",
+   "file": "audio/w/make-an-effort.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pleasure",
+   "pos": "n.",
+   "key": "pleasure",
+   "text": "pleasure.",
+   "ps": "plˈɛʒəɹ .",
+   "file": "audio/w/pleasure.opus"
+  },
+  {
+   "kind": "w",
+   "w": "charity",
+   "pos": "n.",
+   "key": "charity",
+   "text": "charity.",
+   "ps": "ʧˈɛɹəTi .",
+   "file": "audio/w/charity.opus"
+  },
+  {
+   "kind": "w",
+   "w": "challenge",
+   "pos": "n.",
+   "key": "challenge",
+   "text": "challenge.",
+   "ps": "ʧˈælənʤ .",
+   "file": "audio/w/challenge.opus"
+  },
+  {
+   "kind": "w",
+   "w": "schedule",
+   "pos": "n.",
+   "key": "schedule",
+   "text": "schedule.",
+   "ps": "skˈɛʤˌul .",
+   "file": "audio/w/schedule.opus"
+  },
+  {
+   "kind": "w",
+   "w": "use up",
+   "pos": "phr.",
+   "key": "use-up",
+   "text": "use up.",
+   "ps": "jˈuz ˌʌp .",
+   "file": "audio/w/use-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make sure",
+   "pos": "phr.",
+   "key": "make-sure",
+   "text": "make sure.",
+   "ps": "mˌAk ʃˈʊɹ .",
+   "file": "audio/w/make-sure.opus"
+  },
+  {
+   "kind": "w",
+   "w": "time flies by",
+   "pos": "",
+   "key": "time-flies-by",
+   "text": "time flies by.",
+   "ps": "tˈIm flˈIz bˈI .",
+   "file": "audio/w/time-flies-by.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make an effort",
+   "pos": "",
+   "key": "make-an-effort",
+   "text": "make an effort.",
+   "ps": "mˌAk ɐn ˈɛfəɹt .",
+   "file": "audio/w/make-an-effort.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pencil ... into one's schedule",
+   "pos": "",
+   "key": "pencil-into-one-s-schedule~8d303ee7",
+   "text": "pencil something into one's schedule.",
+   "ps": "pˈɛnsᵊl sˈʌmθˌɪŋ ˈɪntu wˈʌnz skˈɛʤˌul .",
+   "file": "audio/w/pencil-into-one-s-schedule~8d303ee7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "use up",
+   "pos": "",
+   "key": "use-up",
+   "text": "use up.",
+   "ps": "jˈuz ˌʌp .",
+   "file": "audio/w/use-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "balanced",
+   "pos": "adj.",
+   "key": "balanced",
+   "text": "balanced.",
+   "ps": "bˈælənst .",
+   "file": "audio/w/balanced.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Sunday roast",
+   "pos": "phr.",
+   "key": "sunday-roast~5f3caee8",
+   "text": "Sunday roast.",
+   "ps": "sˈʌndˌA ɹˈOst .",
+   "file": "audio/w/sunday-roast~5f3caee8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "chef",
+   "pos": "n.",
+   "key": "chef",
+   "text": "chef.",
+   "ps": "ʃˈɛf .",
+   "file": "audio/w/chef.opus"
+  },
+  {
+   "kind": "w",
+   "w": "turn away from",
+   "pos": "phr.",
+   "key": "turn-away-from",
+   "text": "turn away from.",
+   "ps": "tˈɜɹn əwˈA fɹʌm .",
+   "file": "audio/w/turn-away-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ready-made",
+   "pos": "adj.",
+   "key": "ready-made~8e0a6006",
+   "text": "ready-made.",
+   "ps": "ɹˌɛdimˈAd .",
+   "file": "audio/w/ready-made~8e0a6006.opus"
+  },
+  {
+   "kind": "w",
+   "w": "homemade",
+   "pos": "adj.",
+   "key": "homemade",
+   "text": "homemade.",
+   "ps": "hˌOmmˈAd .",
+   "file": "audio/w/homemade.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tradition",
+   "pos": "n.",
+   "key": "tradition",
+   "text": "tradition.",
+   "ps": "tɹədˈɪʃən .",
+   "file": "audio/w/tradition.opus"
+  },
+  {
+   "kind": "w",
+   "w": "expert",
+   "pos": "n.",
+   "key": "expert",
+   "text": "expert.",
+   "ps": "ˈɛkspˌɜɹt .",
+   "file": "audio/w/expert.opus"
+  },
+  {
+   "kind": "w",
+   "w": "boiled",
+   "pos": "adj.",
+   "key": "boiled",
+   "text": "boiled.",
+   "ps": "bˈYld .",
+   "file": "audio/w/boiled.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fish and chips",
+   "pos": "",
+   "key": "fish-and-chips",
+   "text": "fish and chips.",
+   "ps": "fˈɪʃ ænd ʧˈɪps .",
+   "file": "audio/w/fish-and-chips.opus"
+  },
+  {
+   "kind": "w",
+   "w": "turn away from",
+   "pos": "",
+   "key": "turn-away-from",
+   "text": "turn away from.",
+   "ps": "tˈɜɹn əwˈA fɹʌm .",
+   "file": "audio/w/turn-away-from.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ready-made food",
+   "pos": "",
+   "key": "ready-made-food~68e2c382",
+   "text": "ready-made food.",
+   "ps": "ɹˌɛdimˈAd fˈud .",
+   "file": "audio/w/ready-made-food~68e2c382.opus"
+  },
+  {
+   "kind": "w",
+   "w": "homemade meals",
+   "pos": "",
+   "key": "homemade-meals",
+   "text": "homemade meals.",
+   "ps": "hˌOmmˈAd mˈilz .",
+   "file": "audio/w/homemade-meals.opus"
+  },
+  {
+   "kind": "w",
+   "w": "drive a change",
+   "pos": "",
+   "key": "drive-a-change",
+   "text": "drive a change.",
+   "ps": "dɹˈIv ɐ ʧˈAnʤ .",
+   "file": "audio/w/drive-a-change.opus"
+  },
+  {
+   "kind": "w",
+   "w": "miss school",
+   "pos": "phr.",
+   "key": "miss-school",
+   "text": "miss school.",
+   "ps": "mˈɪs skˈul .",
+   "file": "audio/w/miss-school.opus"
+  },
+  {
+   "kind": "w",
+   "w": "under the weather",
+   "pos": "phr.",
+   "key": "under-the-weather",
+   "text": "under the weather.",
+   "ps": "ˈʌndəɹ ðə wˈɛðəɹ .",
+   "file": "audio/w/under-the-weather.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take medicine",
+   "pos": "phr.",
+   "key": "take-medicine",
+   "text": "take medicine.",
+   "ps": "tˈAk mˈɛdəsᵊn .",
+   "file": "audio/w/take-medicine.opus"
+  },
+  {
+   "kind": "w",
+   "w": "volunteer project",
+   "pos": "phr.",
+   "key": "volunteer-project",
+   "text": "volunteer project.",
+   "ps": "vˌɑləntˈɪɹ pɹˈɑʤˌɛkt .",
+   "file": "audio/w/volunteer-project.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make a plan",
+   "pos": "phr.",
+   "key": "make-a-plan",
+   "text": "make a plan.",
+   "ps": "mˌAk ɐ plˈæn .",
+   "file": "audio/w/make-a-plan.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teamwork",
+   "pos": "n.",
+   "key": "teamwork",
+   "text": "teamwork.",
+   "ps": "tˈimwˌɜɹk .",
+   "file": "audio/w/teamwork.opus"
+  },
+  {
+   "kind": "w",
+   "w": "prepare for",
+   "pos": "phr.",
+   "key": "prepare-for",
+   "text": "prepare for.",
+   "ps": "pɹipˈɛɹ fɔɹ .",
+   "file": "audio/w/prepare-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "offer to do",
+   "pos": "phr.",
+   "key": "offer-to-do",
+   "text": "offer to do.",
+   "ps": "ˈɔfəɹ tə dˈu .",
+   "file": "audio/w/offer-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "under the weather",
+   "pos": "",
+   "key": "under-the-weather",
+   "text": "under the weather.",
+   "ps": "ˈʌndəɹ ðə wˈɛðəɹ .",
+   "file": "audio/w/under-the-weather.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take medicine",
+   "pos": "",
+   "key": "take-medicine",
+   "text": "take medicine.",
+   "ps": "tˈAk mˈɛdəsᵊn .",
+   "file": "audio/w/take-medicine.opus"
+  },
+  {
+   "kind": "w",
+   "w": "volunteer project",
+   "pos": "",
+   "key": "volunteer-project",
+   "text": "volunteer project.",
+   "ps": "vˌɑləntˈɪɹ pɹˈɑʤˌɛkt .",
+   "file": "audio/w/volunteer-project.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Teamwork makes the dream work!",
+   "pos": "",
+   "key": "teamwork-makes-the-dream-work~305f33ee",
+   "text": "Teamwork makes the dream work!",
+   "ps": "tˈimwˌɜɹk mˌAks ðə dɹˈim wˈɜɹk !",
+   "file": "audio/w/teamwork-makes-the-dream-work~305f33ee.opus"
+  },
+  {
+   "kind": "w",
+   "w": "offer to do sth.",
+   "pos": "",
+   "key": "offer-to-do-sth~f593396c",
+   "text": "offer to do something.",
+   "ps": "ˈɔfəɹ tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/offer-to-do-sth~f593396c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "name",
+   "pos": "v.",
+   "key": "name",
+   "text": "name.",
+   "ps": "nˈAm .",
+   "file": "audio/w/name.opus"
+  },
+  {
+   "kind": "w",
+   "w": "agree",
+   "pos": "v.",
+   "key": "agree",
+   "text": "agree.",
+   "ps": "əɡɹˈi .",
+   "file": "audio/w/agree.opus"
+  },
+  {
+   "kind": "w",
+   "w": "mind",
+   "pos": "v.",
+   "key": "mind",
+   "text": "mind.",
+   "ps": "mˈInd .",
+   "file": "audio/w/mind.opus"
+  },
+  {
+   "kind": "w",
+   "w": "care for",
+   "pos": "phr.",
+   "key": "care-for",
+   "text": "care for.",
+   "ps": "kˈɛɹ fɔɹ .",
+   "file": "audio/w/care-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "nervous",
+   "pos": "adj.",
+   "key": "nervous",
+   "text": "nervous.",
+   "ps": "nˈɜɹvəs .",
+   "file": "audio/w/nervous.opus"
+  },
+  {
+   "kind": "w",
+   "w": "go by",
+   "pos": "phr.",
+   "key": "go-by",
+   "text": "go by.",
+   "ps": "ɡˌO bˈI .",
+   "file": "audio/w/go-by.opus"
+  },
+  {
+   "kind": "w",
+   "w": "angrily",
+   "pos": "adv.",
+   "key": "angrily",
+   "text": "angrily.",
+   "ps": "ˈæŋɡɹəli .",
+   "file": "audio/w/angrily.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teach sb. a lesson",
+   "pos": "phr.",
+   "key": "teach-sb-a-lesson~d05e7b34",
+   "text": "teach somebody a lesson.",
+   "ps": "tˈiʧ sˈʌmbədi ɐ lˈɛsən .",
+   "file": "audio/w/teach-sb-a-lesson~d05e7b34.opus"
+  },
+  {
+   "kind": "w",
+   "w": "mess",
+   "pos": "n.",
+   "key": "mess",
+   "text": "mess.",
+   "ps": "mˈɛs .",
+   "file": "audio/w/mess.opus"
+  },
+  {
+   "kind": "w",
+   "w": "train",
+   "pos": "v.",
+   "key": "train",
+   "text": "train.",
+   "ps": "tɹˈAn .",
+   "file": "audio/w/train.opus"
+  },
+  {
+   "kind": "w",
+   "w": "order",
+   "pos": "n.",
+   "key": "order",
+   "text": "order.",
+   "ps": "ˈɔɹdəɹ .",
+   "file": "audio/w/order.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get into trouble",
+   "pos": "phr.",
+   "key": "get-into-trouble",
+   "text": "get into trouble.",
+   "ps": "ɡɛt ˈɪntu tɹˈʌbᵊl .",
+   "file": "audio/w/get-into-trouble.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take ... for a walk",
+   "pos": "",
+   "key": "take-for-a-walk~a698325d",
+   "text": "take something for a walk.",
+   "ps": "tˈAk sˈʌmθˌɪŋ fɔɹ ɐ wˈɔk .",
+   "file": "audio/w/take-for-a-walk~a698325d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "care for",
+   "pos": "",
+   "key": "care-for",
+   "text": "care for.",
+   "ps": "kˈɛɹ fɔɹ .",
+   "file": "audio/w/care-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teach sb. a lesson",
+   "pos": "",
+   "key": "teach-sb-a-lesson~d05e7b34",
+   "text": "teach somebody a lesson.",
+   "ps": "tˈiʧ sˈʌmbədi ɐ lˈɛsən .",
+   "file": "audio/w/teach-sb-a-lesson~d05e7b34.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in a mess / a mess",
+   "pos": "",
+   "key": "in-a-mess-a-mess~105c5cdf",
+   "text": "in a mess or a mess.",
+   "ps": "ɪn ɐ mˈɛs ɔɹ ɐ mˈɛs .",
+   "file": "audio/w/in-a-mess-a-mess~105c5cdf.opus"
+  },
+  {
+   "kind": "w",
+   "w": "break into pieces",
+   "pos": "",
+   "key": "break-into-pieces",
+   "text": "break into pieces.",
+   "ps": "bɹˈAk ˈɪntu pˈisᵻz .",
+   "file": "audio/w/break-into-pieces.opus"
+  },
+  {
+   "kind": "w",
+   "w": "get into trouble",
+   "pos": "",
+   "key": "get-into-trouble",
+   "text": "get into trouble.",
+   "ps": "ɡɛt ˈɪntu tɹˈʌbᵊl .",
+   "file": "audio/w/get-into-trouble.opus"
+  },
+  {
+   "kind": "w",
+   "w": "heavily",
+   "pos": "adv.",
+   "key": "heavily",
+   "text": "heavily.",
+   "ps": "hˈɛvəli .",
+   "file": "audio/w/heavily.opus"
+  },
+  {
+   "kind": "w",
+   "w": "temperature",
+   "pos": "n.",
+   "key": "temperature",
+   "text": "temperature.",
+   "ps": "tˈɛmpɹəʧəɹ .",
+   "file": "audio/w/temperature.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fever",
+   "pos": "n.",
+   "key": "fever",
+   "text": "fever.",
+   "ps": "fˈivəɹ .",
+   "file": "audio/w/fever.opus"
+  },
+  {
+   "kind": "w",
+   "w": "without thinking twice",
+   "pos": "phr.",
+   "key": "without-thinking-twice",
+   "text": "without thinking twice.",
+   "ps": "wɪðˈWt θˈɪŋkɪŋ twˈIs .",
+   "file": "audio/w/without-thinking-twice.opus"
+  },
+  {
+   "kind": "w",
+   "w": "bring down",
+   "pos": "phr.",
+   "key": "bring-down",
+   "text": "bring down.",
+   "ps": "bɹˈɪŋ dˌWn .",
+   "file": "audio/w/bring-down.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fall asleep",
+   "pos": "phr.",
+   "key": "fall-asleep",
+   "text": "fall asleep.",
+   "ps": "fˈɔl əslˈip .",
+   "file": "audio/w/fall-asleep.opus"
+  },
+  {
+   "kind": "w",
+   "w": "kindness",
+   "pos": "n.",
+   "key": "kindness",
+   "text": "kindness.",
+   "ps": "kˈIndnəs .",
+   "file": "audio/w/kindness.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pressure",
+   "pos": "n.",
+   "key": "pressure",
+   "text": "pressure.",
+   "ps": "pɹˈɛʃəɹ .",
+   "file": "audio/w/pressure.opus"
+  },
+  {
+   "kind": "w",
+   "w": "warmth",
+   "pos": "n.",
+   "key": "warmth",
+   "text": "warmth.",
+   "ps": "wˈɔɹmθ .",
+   "file": "audio/w/warmth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pour heavily",
+   "pos": "",
+   "key": "pour-heavily",
+   "text": "pour heavily.",
+   "ps": "pˈɔɹ hˈɛvəli .",
+   "file": "audio/w/pour-heavily.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take one's temperature",
+   "pos": "",
+   "key": "take-one-s-temperature~c67a21fe",
+   "text": "take one's temperature.",
+   "ps": "tˈAk wˈʌnz tˈɛmpɹəʧəɹ .",
+   "file": "audio/w/take-one-s-temperature~c67a21fe.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have a fever",
+   "pos": "",
+   "key": "have-a-fever",
+   "text": "have a fever.",
+   "ps": "hæv ɐ fˈivəɹ .",
+   "file": "audio/w/have-a-fever.opus"
+  },
+  {
+   "kind": "w",
+   "w": "used to be",
+   "pos": "",
+   "key": "used-to-be",
+   "text": "used to be.",
+   "ps": "jˈust tə bˈi .",
+   "file": "audio/w/used-to-be.opus"
+  },
+  {
+   "kind": "w",
+   "w": "without thinking twice",
+   "pos": "",
+   "key": "without-thinking-twice",
+   "text": "without thinking twice.",
+   "ps": "wɪðˈWt θˈɪŋkɪŋ twˈIs .",
+   "file": "audio/w/without-thinking-twice.opus"
+  },
+  {
+   "kind": "w",
+   "w": "bring down a fever",
+   "pos": "",
+   "key": "bring-down-a-fever",
+   "text": "bring down a fever.",
+   "ps": "bɹˈɪŋ dˌWn ɐ fˈivəɹ .",
+   "file": "audio/w/bring-down-a-fever.opus"
+  },
+  {
+   "kind": "w",
+   "w": "What's the matter with ...? ……",
+   "pos": "",
+   "key": "what-s-the-matter-with~ab0ddafc",
+   "text": "What's the matter with something?",
+   "ps": "wˌʌts ðə mˈæTəɹ wɪð sˈʌmθˌɪŋ ?",
+   "file": "audio/w/what-s-the-matter-with~ab0ddafc.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sweep the floor",
+   "pos": "",
+   "key": "sweep-the-floor",
+   "text": "sweep the floor.",
+   "ps": "swˈip ðə flˈɔɹ .",
+   "file": "audio/w/sweep-the-floor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take out the rubbish",
+   "pos": "",
+   "key": "take-out-the-rubbish",
+   "text": "take out the rubbish.",
+   "ps": "tˈAk ˈWt ðə ɹˈʌbɪʃ .",
+   "file": "audio/w/take-out-the-rubbish.opus"
+  },
+  {
+   "kind": "w",
+   "w": "write sb. a letter",
+   "pos": "",
+   "key": "write-sb-a-letter~fe6a542e",
+   "text": "write somebody a letter.",
+   "ps": "ɹˈIt sˈʌmbədi ɐ lˈɛTəɹ .",
+   "file": "audio/w/write-sb-a-letter~fe6a542e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take a shower",
+   "pos": "",
+   "key": "take-a-shower",
+   "text": "take a shower.",
+   "ps": "tˈAk ɐ ʃˈWəɹ .",
+   "file": "audio/w/take-a-shower.opus"
+  },
+  {
+   "kind": "w",
+   "w": "give a speech",
+   "pos": "phr.",
+   "key": "give-a-speech",
+   "text": "give a speech.",
+   "ps": "ɡˈɪv ɐ spˈiʧ .",
+   "file": "audio/w/give-a-speech.opus"
+  },
+  {
+   "kind": "w",
+   "w": "excellent",
+   "pos": "adj.",
+   "key": "excellent",
+   "text": "excellent.",
+   "ps": "ˈɛksᵊlənt .",
+   "file": "audio/w/excellent.opus"
+  },
+  {
+   "kind": "w",
+   "w": "develop good habits",
+   "pos": "phr.",
+   "key": "develop-good-habits",
+   "text": "develop good habits.",
+   "ps": "dəvˈɛləp ɡˈʊd hˈæbəts .",
+   "file": "audio/w/develop-good-habits.opus"
+  },
+  {
+   "kind": "w",
+   "w": "regularly",
+   "pos": "adv.",
+   "key": "regularly",
+   "text": "regularly.",
+   "ps": "ɹˈɛɡjələɹli .",
+   "file": "audio/w/regularly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make progress",
+   "pos": "phr.",
+   "key": "make-progress",
+   "text": "make progress.",
+   "ps": "mˌAk pɹˈɑɡɹəs .",
+   "file": "audio/w/make-progress.opus"
+  },
+  {
+   "kind": "w",
+   "w": "relationship",
+   "pos": "n.",
+   "key": "relationship",
+   "text": "relationship.",
+   "ps": "ɹəlˈAʃənʃˌɪp .",
+   "file": "audio/w/relationship.opus"
+  },
+  {
+   "kind": "w",
+   "w": "communicate openly",
+   "pos": "phr.",
+   "key": "communicate-openly",
+   "text": "communicate openly.",
+   "ps": "kəmjˈunəkˌAt ˈOpᵊnli .",
+   "file": "audio/w/communicate-openly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "argue",
+   "pos": "v.",
+   "key": "argue",
+   "text": "argue.",
+   "ps": "ˈɑɹɡju .",
+   "file": "audio/w/argue.opus"
+  },
+  {
+   "kind": "w",
+   "w": "brave enough to do",
+   "pos": "phr.",
+   "key": "brave-enough-to-do",
+   "text": "brave enough to do.",
+   "ps": "bɹˈAv ɪnˈʌf tə dˈu .",
+   "file": "audio/w/brave-enough-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "responsibility",
+   "pos": "n.",
+   "key": "responsibility",
+   "text": "responsibility.",
+   "ps": "ɹəspˌɑnsəbˈɪləTi .",
+   "file": "audio/w/responsibility.opus"
+  },
+  {
+   "kind": "w",
+   "w": "share chores",
+   "pos": "phr.",
+   "key": "share-chores",
+   "text": "share chores.",
+   "ps": "ʃˈɛɹ ʧˈɔɹz .",
+   "file": "audio/w/share-chores.opus"
+  },
+  {
+   "kind": "w",
+   "w": "people in need",
+   "pos": "phr.",
+   "key": "people-in-need",
+   "text": "people in need.",
+   "ps": "pˈipᵊl ɪn nˈid .",
+   "file": "audio/w/people-in-need.opus"
+  },
+  {
+   "kind": "w",
+   "w": "try one's best to do",
+   "pos": "phr.",
+   "key": "try-one-s-best-to-do~cbb3a878",
+   "text": "try one's best to do.",
+   "ps": "tɹˈI wˈʌnz bˈɛst tə dˈu .",
+   "file": "audio/w/try-one-s-best-to-do~cbb3a878.opus"
+  },
+  {
+   "kind": "w",
+   "w": "develop good habits",
+   "pos": "",
+   "key": "develop-good-habits",
+   "text": "develop good habits.",
+   "ps": "dəvˈɛləp ɡˈʊd hˈæbəts .",
+   "file": "audio/w/develop-good-habits.opus"
+  },
+  {
+   "kind": "w",
+   "w": "exercise regularly",
+   "pos": "",
+   "key": "exercise-regularly",
+   "text": "exercise regularly.",
+   "ps": "ˈɛksəɹsˌIz ɹˈɛɡjələɹli .",
+   "file": "audio/w/exercise-regularly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make progress",
+   "pos": "",
+   "key": "make-progress",
+   "text": "make progress.",
+   "ps": "mˌAk pɹˈɑɡɹəs .",
+   "file": "audio/w/make-progress.opus"
+  },
+  {
+   "kind": "w",
+   "w": "build good relationships with",
+   "pos": "",
+   "key": "build-good-relationships-with",
+   "text": "build good relationships with.",
+   "ps": "bˈɪld ɡˈʊd ɹəlˈAʃənʃˌɪps wɪð .",
+   "file": "audio/w/build-good-relationships-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "communicate openly",
+   "pos": "",
+   "key": "communicate-openly",
+   "text": "communicate openly.",
+   "ps": "kəmjˈunəkˌAt ˈOpᵊnli .",
+   "file": "audio/w/communicate-openly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be brave enough to do sth.",
+   "pos": "",
+   "key": "be-brave-enough-to-do-sth~29b9509d",
+   "text": "be brave enough to do something.",
+   "ps": "bi bɹˈAv ɪnˈʌf tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/be-brave-enough-to-do-sth~29b9509d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take responsibilities",
+   "pos": "",
+   "key": "take-responsibilities",
+   "text": "take responsibilities.",
+   "ps": "tˈAk ɹəspˌɑnsəbˈɪləTiz .",
+   "file": "audio/w/take-responsibilities.opus"
+  },
+  {
+   "kind": "w",
+   "w": "people in need",
+   "pos": "",
+   "key": "people-in-need",
+   "text": "people in need.",
+   "ps": "pˈipᵊl ɪn nˈid .",
+   "file": "audio/w/people-in-need.opus"
+  },
+  {
+   "kind": "w",
+   "w": "build good relationships with",
+   "pos": "phr.",
+   "key": "build-good-relationships-with",
+   "text": "build good relationships with.",
+   "ps": "bˈɪld ɡˈʊd ɹəlˈAʃənʃˌɪps wɪð .",
+   "file": "audio/w/build-good-relationships-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take responsibilities",
+   "pos": "phr.",
+   "key": "take-responsibilities",
+   "text": "take responsibilities.",
+   "ps": "tˈAk ɹəspˌɑnsəbˈɪləTiz .",
+   "file": "audio/w/take-responsibilities.opus"
+  },
+  {
+   "kind": "w",
+   "w": "matter",
+   "pos": "n.",
+   "key": "matter",
+   "text": "matter.",
+   "ps": "mˈæTəɹ .",
+   "file": "audio/w/matter.opus"
+  },
+  {
+   "kind": "w",
+   "w": "trouble",
+   "pos": "n.",
+   "key": "trouble",
+   "text": "trouble.",
+   "ps": "tɹˈʌbᵊl .",
+   "file": "audio/w/trouble.opus"
+  },
+  {
+   "kind": "w",
+   "w": "stomach",
+   "pos": "n.",
+   "key": "stomach",
+   "text": "stomach.",
+   "ps": "stˈʌmək .",
+   "file": "audio/w/stomach.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sweep",
+   "pos": "v.",
+   "key": "sweep",
+   "text": "sweep.",
+   "ps": "swˈip .",
+   "file": "audio/w/sweep.opus"
+  },
+  {
+   "kind": "w",
+   "w": "floor",
+   "pos": "n.",
+   "key": "floor",
+   "text": "floor.",
+   "ps": "flˈɔɹ .",
+   "file": "audio/w/floor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take out",
+   "pos": "phr.",
+   "key": "take-out",
+   "text": "take out.",
+   "ps": "tˈAk ˈWt .",
+   "file": "audio/w/take-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rubbish",
+   "pos": "n.",
+   "key": "rubbish",
+   "text": "rubbish.",
+   "ps": "ɹˈʌbɪʃ .",
+   "file": "audio/w/rubbish.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have a fight with",
+   "pos": "phr.",
+   "key": "have-a-fight-with",
+   "text": "have a fight with.",
+   "ps": "hæv ɐ fˈIt wɪð .",
+   "file": "audio/w/have-a-fight-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "write a letter",
+   "pos": "phr.",
+   "key": "write-a-letter",
+   "text": "write a letter.",
+   "ps": "ɹˈIt ɐ lˈɛTəɹ .",
+   "file": "audio/w/write-a-letter.opus"
+  },
+  {
+   "kind": "w",
+   "w": "say sorry",
+   "pos": "phr.",
+   "key": "say-sorry",
+   "text": "say sorry.",
+   "ps": "sˈA sˈɔɹi .",
+   "file": "audio/w/say-sorry.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take a shower",
+   "pos": "phr.",
+   "key": "take-a-shower",
+   "text": "take a shower.",
+   "ps": "tˈAk ɐ ʃˈWəɹ .",
+   "file": "audio/w/take-a-shower.opus"
+  },
+  {
+   "kind": "w",
+   "w": "yesterday",
+   "pos": "adv.",
+   "key": "yesterday",
+   "text": "yesterday.",
+   "ps": "jˈɛstəɹdˌA .",
+   "file": "audio/w/yesterday.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Welcome to Health First Aid Courses (急救课程)",
+   "key": "da732dc7",
+   "text": "Welcome to Health First Aid Courses.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/da732dc7.opus",
+   "ps": "wˈɛlkəm tə hˈɛlθ fˈɜɹst ˈAd kˈɔɹsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "WHO: For any community (社区) member (must be over 18 years old), volunteer, teacher or parent who communicates with young people.",
+   "key": "243b0537",
+   "text": "WHO: For any community member (must be over 18 years old), volunteer, teacher or parent who communicates with young people.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/243b0537.opus",
+   "ps": "hˈu : fˌɔɹ ˈɛni kəmjˈunəTi mˈɛmbəɹ ( mˈʌst bi ˈOvəɹ ˌAtˈin jˈɪɹz ˈOld ) , vˌɑləntˈɪɹ , tˈiʧəɹ ɔɹ pˈɛɹᵊnt hˌu kəmjˈunəkˌAts wɪð jˈʌŋ pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "WHAT: Youth Mental (心理的) Health First Aid is an 11-hour course that teaches those who take part in the course about young people's common mental health.",
+   "key": "b692aaf0",
+   "text": "WHAT: Youth Mental Health First Aid is an 11-hour course that teaches those who take part in the course about young people's common mental health.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/b692aaf0.opus",
+   "ps": "wˌʌt : jˈuθ mˈɛntᵊl hˈɛlθ fˈɜɹst ˈAd ɪz ɐn əlˈɛvᵊn ˈWəɹ kˈɔɹs ðæt tˈiʧᵻz ðOz hˌu tˈAk pˈɑɹt ɪn ðə kˈɔɹs əbˈWt jˈʌŋ pˈipᵊlz kˈɑmən mˈɛntᵊl hˈɛlθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "SUBJECTS: How to help young people solve mental health problems.",
+   "key": "ed64e82f",
+   "text": "SUBJECTS: How to help young people solve mental health problems.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/ed64e82f.opus",
+   "ps": "sˈʌbʤɛkts : hˌW tə hˈɛlp jˈʌŋ pˈipᵊl sˈɑlv mˈɛntᵊl hˈɛlθ pɹˈɑbləmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "WHEN: - May 7th • 5 p.m.—9 p.m. - June 5th • 9 a.m.—11:30 a.m. or 2:30 p.m.—5:00 p.m. (the same in the morning and in the afternoon) · June 17th • 8 a.m.—12:30 p.m.",
+   "key": "6ec8f2f0",
+   "text": "WHEN: - May 7th 5 p.m. to 9 p.m. to June 5th 9 a.m. to eleven thirty a.m. or two thirty p.m. to five p.m. (the same in the morning and in the afternoon). June 17th 8 a.m. to twelve thirty p.m.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/6ec8f2f0.opus",
+   "ps": "wˌɛn : — mˈA sˈɛvənθ fˈIv pˌiˈɛm tə nˈIn pˌiˈɛm tə ʤˈun fˈɪfθ nˈIn ˌAˈɛm tʊ əlˈɛvᵊn θˈɜɹTi ˌAˈɛm ɔɹ tˈu θˈɜɹTi pˌiˈɛm tə fˈIv pˌiˈɛm ( ðə sˈAm ɪn ðə mˈɔɹnɪŋ ænd ɪn ði ˌæftəɹnˈun ) . ʤˈun sˌɛvəntˈinθ ˈAt ˌAˈɛm tə twˈɛlv θˈɜɹTi pˌiˈɛm"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Address: Green Ave. Public Library-300N. Green Ave.",
+   "key": "661be2e3",
+   "text": "Address: Green Ave. Public Library-300N. Green Ave.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/661be2e3.opus",
+   "ps": "ədɹˈɛs : ɡɹˈin ˈɑvˌA . pˈʌblɪk lˈIbɹˌɛɹi   ˈɛn . ɡɹˈin ˈɑvˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "If you would like to book (预定) the courses, you can visit our website: Http://mentalhealth.com · OR send an email to JessicaBrown@highschools.org · OR visit Ms. Brown's office—3500 Mountain Li Dr. Green Ave.",
+   "key": "756a3dbf",
+   "text": "If you would like to book the courses, you can visit our website: mental health dot com. OR send an email to JessicaBrown at high schools dot org. OR visit Ms. Brown's office, 3500 Mountain Li Drive, Green Avenue.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/756a3dbf.opus",
+   "ps": "ˌɪf ju wʊd lˈIk tə bˈʊk ðə kˈɔɹsᵻz , ju kæn vˈɪzət ˌWəɹ wˈɛbsˌIt : mˈɛntᵊl hˈɛlθ dˈɑt kˈɑm . ˈɔɹ sˈɛnd ɐn ˈimˌAl tə ʤˈɛsɪkəbɹˌWn æt hˈI skˈulz dˈɑt ˈɔɹɡ . ˈɔɹ vˈɪzət mˈɪz bɹˈWnz ˈɔfəs , θˈɜɹTi fˈIv hˈʌndɹəd mˈWntᵊn lˈi dɹˈIv , ɡɹˈin ˈævənˌu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "WHY: 1 in 10 persons in the community feels sad or hopeless every day for two weeks. Young people who have an adult (成人) to ask for help are less possible to hurt themselves.",
+   "key": "c5639df2",
+   "text": "WHY: 1 in 10 persons in the community feels sad or hopeless every day for two weeks. Young people who have an adult to ask for help are less possible to hurt themselves.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/c5639df2.opus",
+   "ps": "wˈI : wˈʌn ɪn tˈɛn pˈɜɹsᵊnz ɪn ðə kəmjˈunəTi fˈilz sˈæd ɔɹ hˈOpləs ˈɛvəɹi dˈA fɔɹ tˈu wˈiks . jˈʌŋ pˈipᵊl hˌu hæv ɐn ədˈʌlt tʊ ˈæsk fɔɹ hˈɛlp ɑɹ lˈɛs pˈɑsəbᵊl tə hˈɜɹt ðəmsˈɛlvz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Thanks to the Project Mental Health, we offer the course for free.",
+   "key": "554ffbfb",
+   "text": "Thanks to the Project Mental Health, we offer the course for free.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/554ffbfb.opus",
+   "ps": "θˈæŋks tə ðə pɹˈɑʤˌɛkt mˈɛntᵊl hˈɛlθ , wi ˈɔfəɹ ðə kˈɔɹs fɔɹ fɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Tina, a cheerful lady, works as a cook in a large hotel.",
+   "key": "c78bedbc",
+   "text": "Tina, a cheerful lady, works as a cook in a large hotel.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/c78bedbc.opus",
+   "ps": "tˈinə , ɐ ʧˈɪɹfᵊl lˈAdi , wˈɜɹks æz ɐ kˈʊk ɪn ɐ lˈɑɹʤ hOtˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "One day after finishing her daily work, she went into the freezer (冷藏库) to check (检查) some meat needed for the next day.",
+   "key": "c94cef42",
+   "text": "One day after finishing her daily work, she went into the freezer to check some meat needed for the next day.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/c94cef42.opus",
+   "ps": "wˈʌn dˈA ˈæftəɹ fˈɪnɪʃɪŋ hɜɹ dˈAli wˈɜɹk , ʃi wˈɛnt ˈɪntu ðə fɹˈizəɹ tə ʧˈɛk sˌʌm mˈit nˈidᵻd fɔɹ ðə nˈɛkst dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Unluckily, the door closed itself behind her, locking her inside.",
+   "key": "e684a892",
+   "text": "Unluckily, the door closed itself behind her, locking her inside.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/e684a892.opus",
+   "ps": "ˌʌnlˈʌkəli , ðə dˈɔɹ klˈOzd ɪtsˈɛlf bəhˈInd hˌɜɹ , lˈɑkɪŋ hɜɹ ɪnsˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "She was so scared that she shouted loudly and hit the door with all her power (力气), but no one could hear her cries.",
+   "key": "b6ad83f7",
+   "text": "She was so scared that she shouted loudly and hit the door with all her power, but no one could hear her cries.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/b6ad83f7.opus",
+   "ps": "ʃˌi wʌz sˌO skˈɛɹd ðæt ʃi ʃˈWTᵻd lˈWdli ænd hˈɪt ðə dˈɔɹ wɪð ˈɔl hɜɹ pˈWəɹ , bˌʌt nˈO wˈʌn kʊd hˈɪɹ hɜɹ kɹˈIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Most of the workers had already left.",
+   "key": "57005503",
+   "text": "Most of the workers had already left.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/57005503.opus",
+   "ps": "mˈOst ʌv ðə wˈɜɹkəɹz hæd ˌɔlɹˈɛdi lˈɛft ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "And from outside, it was impossible to hear the sounds coming from the closed freezer.",
+   "key": "6309802b",
+   "text": "And from outside, it was impossible to hear the sounds coming from the closed freezer.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/6309802b.opus",
+   "ps": "ˌænd fɹʌm ˌWtsˈId , ɪt wʌz ɪmpˈɑsəbᵊl tə hˈɪɹ ðə sˈWndz kˈʌmɪŋ fɹʌm ðə klˈOzd fɹˈizəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Three hours later, when she was about to pass out (昏迷), the hotel doorkeeper finally opened the door.",
+   "key": "d1c9a6da",
+   "text": "Three hours later, when she was about to pass out, the hotel doorkeeper finally opened the door.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/d1c9a6da.opus",
+   "ps": "θɹˈi ˈWəɹz lˈATəɹ , wˌɛn ʃi wʌz əbˈWt tə pˈæs ˈWt , ðə hOtˈɛl dˈɔɹkˌipəɹ fˈInᵊli ˈOpᵊnd ðə dˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "That day, she was amazingly saved from death.",
+   "key": "afa1511a",
+   "text": "That day, she was amazingly saved from death.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/afa1511a.opus",
+   "ps": "ðˈæt dˈA , ʃi wʌz əmˈAzɪŋli sˈAvd fɹʌm dˈɛθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Later, she asked the doorkeeper how he came to open the door, as it was not part of his daily work.",
+   "key": "abdaa04a",
+   "text": "Later, she asked the doorkeeper how he came to open the door, as it was not part of his daily work.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/abdaa04a.opus",
+   "ps": "lˈATəɹ , ʃi ˈæskt ðə dˈɔɹkˌipəɹ hˌW hi kˈAm tʊ ˈOpᵊn ðə dˈɔɹ , æz ɪt wʌz nˌɑt pˈɑɹt ʌv hɪz dˈAli wˈɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "The doorkeeper explained, \"I have been working at this hotel for 20 years and hundreds of workers come in and out every day.",
+   "key": "5767ce2b",
+   "text": "The doorkeeper explained, \"I have been working at this hotel for 20 years and hundreds of workers come in and out every day.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/5767ce2b.opus",
+   "ps": "ðə dˈɔɹkˌipəɹ ɪksplˈAnd , “ ˌI hæv bɪn wˈɜɹkɪŋ æt ðɪs hOtˈɛl fɔɹ twˈɛnti jˈɪɹz ænd hˈʌndɹədz ʌv wˈɜɹkəɹz kˈʌm ˈɪn ænd ˈWt ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "You are one of the few people who say hi to me in the morning and say goodbye to me at night.",
+   "key": "d10a0a17",
+   "text": "You are one of the few people who say hi to me in the morning and say goodbye to me at night.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/d10a0a17.opus",
+   "ps": "jˌu ɑɹ wˈʌn ʌv ðə fjˈu pˈipᵊl hˌu sˈA hˈI tə mˌi ɪn ðə mˈɔɹnɪŋ ænd sˈA ɡˌʊdbˈI tə mˌi æt nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Many people never noticed me.",
+   "key": "1eac27c7",
+   "text": "Many people never noticed me.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/1eac27c7.opus",
+   "ps": "mˈɛni pˈipᵊl nˈɛvəɹ nˈOTəst mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "But today when you reported for work, you greeted me as usual with a 'Hi'.",
+   "key": "3362541c",
+   "text": "But today when you reported for work, you greeted me as usual with a 'Hi'.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/3362541c.opus",
+   "ps": "bˌʌt tədˈA wˌɛn ju ɹəpˈɔɹTᵻd fɔɹ wˈɜɹk , ju ɡɹˈiTᵻd mˌi æz jˈuʒəwəl wɪð ɐ “ hˈI ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "But this evening, I noticed that I didn't hear your usual 'Goodbye. See you tomorrow.'",
+   "key": "43074de0",
+   "text": "But this evening, I noticed that I didn't hear your usual 'Goodbye. See you tomorrow.'",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/43074de0.opus",
+   "ps": "bˌʌt ðɪs ˈivnɪŋ , ˌI nˈOTəst ðæt ˌI dˈɪdᵊnt hˈɪɹ jʊɹ jˈuʒəwəl “ ɡˌʊdbˈI . sˈi ju təmˈɑɹO . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "That's when I knew something was wrong and decided to check around.",
+   "key": "0283aae1",
+   "text": "That's when I knew something was wrong and decided to check around.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/0283aae1.opus",
+   "ps": "ðˈæts wˌɛn ˌI nˈu sˈʌmθˌɪŋ wʌz ɹˈɔŋ ænd dəsˈIdᵻd tə ʧˈɛk əɹˈWnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "I always look forward to your 'Hi' and 'Goodbye' because they tell me that I'm an important person.\"",
+   "key": "163c72cf",
+   "text": "I always look forward to your 'Hi' and 'Goodbye' because they tell me that I'm an important person.\"",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/163c72cf.opus",
+   "ps": "ˌI ˈɔlwˌAz lˈʊk fˈɔɹwəɹd tə jʊɹ “ hˈI ” ænd “ ɡˌʊdbˈI ” bəkˈʌz ðA tˈɛl mˌi ðæt ˌIm ɐn ɪmpˈɔɹtᵊnt pˈɜɹsᵊn . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "We should be good to everyone we meet as they may be the ones to help us some day in the future.",
+   "key": "b252d860",
+   "text": "We should be good to everyone we meet as they may be the ones to help us some day in the future.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/b252d860.opus",
+   "ps": "wˌi ʃˌʊd bi ɡˈʊd tʊ ˈɛvɹiwən wi mˈit æz ðA mˈA bi ðə wˈʌnz tə hˈɛlp ˌʌs sˌʌm dˈA ɪn ðə fjˈuʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "A new study, by Dr. Rebecca Stone, shows that children as young as four years old eat more food when they are bored, compared with when they are in a normal feeling.",
+   "key": "60fbf9a6",
+   "text": "A new study, by Dr. Rebecca Stone, shows that children as young as four years old eat more food when they are bored, compared with when they are in a normal feeling.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/60fbf9a6.opus",
+   "ps": "ɐ nˈu stˈʌdi , bI dˈɑktəɹ ɹᵻbˈɛkə stˈOn , ʃˈOz ðæt ʧˈɪldɹᵊn æz jˈʌŋ æz fˈɔɹ jˈɪɹz ˈOld ˈit mˈɔɹ fˈud wˌɛn ðA ɑɹ bˈɔɹd , kəmpˈɛɹd wɪð wˌɛn ðA ɑɹ ɪn ɐ nˈɔɹmᵊl fˈilɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "The scientists have studied the actions that make children more possible to eat when they experience bad feelings.",
+   "key": "7d3e2bc4",
+   "text": "The scientists have studied the actions that make children more possible to eat when they experience bad feelings.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/7d3e2bc4.opus",
+   "ps": "ðə sˈIəntɪsts hæv stˈʌdid ði ˈækʃənz ðæt mˌAk ʧˈɪldɹᵊn mˈɔɹ pˈɑsəbᵊl tʊ ˈit wˌɛn ðA ɪkspˈɪɹiəns bˈæd fˈilɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Often when children experience bad feelings such as feeling bored or sad, parents or caregivers will use food to make them feel better.",
+   "key": "d7afd43f",
+   "text": "Often when children experience bad feelings such as feeling bored or sad, parents or caregivers will use food to make them feel better.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/d7afd43f.opus",
+   "ps": "ˈɔfᵊn wˌɛn ʧˈɪldɹᵊn ɪkspˈɪɹiəns bˈæd fˈilɪŋz sˈʌʧ æz fˈilɪŋ bˈɔɹd ɔɹ sˈæd , pˈɛɹᵊnts ɔɹ kˈɛɹɡˌɪvəɹz wɪl jˈuz fˈud tə mˌAk ðˌɛm fˈil bˈɛTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "However, this habit, known as using food to comfort feelings, seems to make it easier for children to eat more when they feel unhappy.",
+   "key": "fa873c43",
+   "text": "However, this habit, known as using food to comfort feelings, seems to make it easier for children to eat more when they feel unhappy.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/fa873c43.opus",
+   "ps": "hWˈɛvəɹ , ðɪs hˈæbət , nˈOn æz jˈuzɪŋ fˈud tə kˈʌmfəɹt fˈilɪŋz , sˈimz tə mˌAk ɪt ˈiziəɹ fɔɹ ʧˈɪldɹᵊn tʊ ˈit mˈɔɹ wˌɛn ðA fˈil ˌʌnhˈæpi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Over time, eating too much will affect (影响) children's health in both mind and body.",
+   "key": "f01cfb23",
+   "text": "Over time, eating too much will affect children's health in both mind and body.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/f01cfb23.opus",
+   "ps": "ˈOvəɹ tˈIm , ˈiTɪŋ tˈu mˈʌʧ wɪl əfˈɛkt ʧˈɪldɹᵊnz hˈɛlθ ɪn bˈOθ mˈInd ænd bˈɑdi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Dr. Stone stresses that the experience of feeling bad is important in the development of children's sense of self and creativity, so she does not think that children should stay away from being bored.",
+   "key": "f6010a2e",
+   "text": "Dr. Stone stresses that the experience of feeling bad is important in the development of children's sense of self and creativity, so she does not think that children should stay away from being bored.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/f6010a2e.opus",
+   "ps": "dˈɑktəɹ stˈOn stɹˈɛsᵻz ðæt ði ɪkspˈɪɹiəns ʌv fˈilɪŋ bˈæd ɪz ɪmpˈɔɹtᵊnt ɪn ðə dəvˈɛləpmənt ʌv ʧˈɪldɹᵊnz sˈɛns ʌv sˈɛlf ænd kɹˌiAtˈɪvəTi , sˌO ʃi dˈʌz nˌɑt θˈɪŋk ðæt ʧˈɪldɹᵊn ʃˌʊd stˈA əwˈA fɹʌm bˈiɪŋ bˈɔɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Instead, she advises children to learn to experience feelings of being bored without eating to feel better.",
+   "key": "42ac922f",
+   "text": "Instead, she advises children to learn to experience feelings of being bored without eating to feel better.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/42ac922f.opus",
+   "ps": "ɪnstˈɛd , ʃi ədvˈIzᵻz ʧˈɪldɹᵊn tə lˈɜɹn tʊ ɪkspˈɪɹiəns fˈilɪŋz ʌv bˈiɪŋ bˈɔɹd wɪðˈWt ˈiTɪŋ tə fˈil bˈɛTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "She also advises that parents help children focus on (专注) other things when they feel bored, or change the home food environment to make it less possible for children to eat when bored.",
+   "key": "ee62e9b1",
+   "text": "She also advises that parents help children focus on other things when they feel bored, or change the home food environment to make it less possible for children to eat when bored.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/ee62e9b1.opus",
+   "ps": "ʃˌi ˈɔlsO ədvˈIzᵻz ðæt pˈɛɹᵊnts hˈɛlp ʧˈɪldɹᵊn fˈOkəs ˌɔn ˈʌðəɹ θˈɪŋz wˌɛn ðA fˈil bˈɔɹd , ɔɹ ʧˈAnʤ ðə hˈOm fˈud ənvˈIɹənmᵊnt tə mˌAk ɪt lˈɛs pˈɑsəbᵊl fɔɹ ʧˈɪldɹᵊn tʊ ˈit wˌɛn bˈɔɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Though every child is different in how they eat when bored, it is useful to know that how their parents give food might make a bad difference to this habit.",
+   "key": "0ee46774",
+   "text": "Though every child is different in how they eat when bored, it is useful to know that how their parents give food might make a bad difference to this habit.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/0ee46774.opus",
+   "ps": "ðˌO ˈɛvəɹi ʧˈIld ɪz dˈɪfəɹənt ɪn hˌW ðA ˈit wˌɛn bˈɔɹd , ɪt ɪz jˈusfᵊl tə nˈO ðæt hˌW ðɛɹ pˈɛɹᵊnts ɡˈɪv fˈud mˌIt mˌAk ɐ bˈæd dˈɪfəɹəns tə ðɪs hˈæbət ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Although it's easy to use food as a way to help children, using food for comfort might cause stronger food cravings (欲望) when they feel upset later.",
+   "key": "833c4162",
+   "text": "Although it's easy to use food as a way to help children, using food for comfort might cause stronger food cravings when they feel upset later.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/833c4162.opus",
+   "ps": "ɔlðˈO ɪts ˈizi tə jˈuz fˈud æz ɐ wˈA tə hˈɛlp ʧˈɪldɹᵊn , jˈuzɪŋ fˈud fɔɹ kˈʌmfəɹt mˌIt kˈɔz stɹˈɔŋɡəɹ fˈud kɹˈAvɪŋz wˌɛn ðA fˈil ˌʌpsˈɛt lˈATəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Parents and caregivers should remember that this quick fix could bring future problems.",
+   "key": "55de48b3",
+   "text": "Parents and caregivers should remember that this quick fix could bring future problems.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/55de48b3.opus",
+   "ps": "pˈɛɹᵊnts ænd kˈɛɹɡˌɪvəɹz ʃˌʊd ɹəmˈɛmbəɹ ðæt ðɪs kwˈɪk fˈɪks kʊd bɹˈɪŋ fjˈuʧəɹ pɹˈɑbləmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "The team hopes to build on their findings by studying more other unhappy feelings in children, and provide good advice for families to work through the difficulties with children's eating habits in better ways.",
+   "key": "5098f717",
+   "text": "The team hopes to build on their findings by studying more other unhappy feelings in children, and provide good advice for families to work through the difficulties with children's eating habits in better ways.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/5098f717.opus",
+   "ps": "ðə tˈim hˈOps tə bˈɪld ˌɔn ðɛɹ fˈIndɪŋz bI stˈʌdiɪŋ mˈɔɹ ˈʌðəɹ ˌʌnhˈæpi fˈilɪŋz ɪn ʧˈɪldɹᵊn , ænd pɹəvˈId ɡˈʊd ədvˈIs fɔɹ fˈæmᵊliz tə wˈɜɹk θɹu ðə dˈɪfəkəltiz wɪð ʧˈɪldɹᵊnz ˈiTɪŋ hˈæbəts ɪn bˈɛTəɹ wˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "The ways we spend our time can be grouped into three \"bottles\". These are the Necessary Tasks (任务) Bottle, the Voluntary Tasks Bottle and the Happiness Bottle.",
+   "key": "6a259705",
+   "text": "The ways we spend our time can be grouped into three \"bottles\". These are the Necessary Tasks Bottle, the Voluntary Tasks Bottle and the Happiness Bottle.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/6a259705.opus",
+   "ps": "ðə wˈAz wi spˈɛnd ˌWəɹ tˈIm kæn bi ɡɹˈupt ˈɪntu θɹˈi “ bˈɑTəlz ” . ðˌiz ɑɹ ðə nˈɛsəsˌɛɹi tˈæsks bˈɑTəl , ðə vˈɑləntˌɛɹi tˈæsks bˈɑTəl ænd ðə hˈæpinəs bˈɑTəl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Every day, we spend time filling the Necessary Tasks Bottle with useful things, like making money, buying food and paying bills.",
+   "key": "c876bdb6",
+   "text": "Every day, we spend time filling the Necessary Tasks Bottle with useful things, like making money, buying food and paying bills.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/c876bdb6.opus",
+   "ps": "ˈɛvəɹi dˈA , wi spˈɛnd tˈIm fˈɪlɪŋ ðə nˈɛsəsˌɛɹi tˈæsks bˈɑTəl wɪð jˈusfᵊl θˈɪŋz , lˈIk mˈAkɪŋ mˈʌni , bˈIɪŋ fˈud ænd pˈAɪŋ bˈɪlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "We then fill another bottle with Voluntary Tasks.",
+   "key": "c09d95ba",
+   "text": "We then fill another bottle with Voluntary Tasks.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/c09d95ba.opus",
+   "ps": "wˌi ðˈɛn fˈɪl ənˈʌðəɹ bˈɑTəl wɪð vˈɑləntˌɛɹi tˈæsks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "These are things that we do for others, we may not enjoy, but we do them anyway.",
+   "key": "2f1716cb",
+   "text": "These are things that we do for others, we may not enjoy, but we do them anyway.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/2f1716cb.opus",
+   "ps": "ðˌiz ɑɹ θˈɪŋz ðæt wi dˈu fɔɹ ˈʌðəɹz , wi mˈA nˌɑt ɪnʤˈY , bˌʌt wi dˈu ðˌɛm ˈɛniwˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "This bottle gets filled with tasks like taking children to activities, cooking family meals, and washing clothes for family members.",
+   "key": "d4e4a148",
+   "text": "This bottle gets filled with tasks like taking children to activities, cooking family meals, and washing clothes for family members.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/d4e4a148.opus",
+   "ps": "ðˌɪs bˈɑTəl ɡɛts fˈɪld wɪð tˈæsks lˈIk tˈAkɪŋ ʧˈɪldɹᵊn tʊ æktˈɪvəTiz , kˈʊkɪŋ fˈæmᵊli mˈilz , ænd wˈɔʃɪŋ klˈOðz fɔɹ fˈæmᵊli mˈɛmbəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Those bottles are very important because it will be a problem if we don't fill them each day.",
+   "key": "0e5308b6",
+   "text": "Those bottles are very important because it will be a problem if we don't fill them each day.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/0e5308b6.opus",
+   "ps": "ðˌOz bˈɑTəlz ɑɹ vˈɛɹi ɪmpˈɔɹtᵊnt bəkˈʌz ɪt wɪl bi ɐ pɹˈɑbləm ɪf wi dˈOnt fˈɪl ðˌɛm ˈiʧ dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "However, we often forget to fill the third bottle—the Happiness Bottle.",
+   "key": "fa7d1d1c",
+   "text": "However, we often forget to fill the third bottle, the Happiness Bottle.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/fa7d1d1c.opus",
+   "ps": "hWˈɛvəɹ , wi ˈɔfᵊn fəɹɡˈɛt tə fˈɪl ðə θˈɜɹd bˈɑTəl , ðə hˈæpinəs bˈɑTəl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "This is the bottle that we fill with activities that make us happy.",
+   "key": "f6bc9f88",
+   "text": "This is the bottle that we fill with activities that make us happy.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/f6bc9f88.opus",
+   "ps": "ðˌɪs ɪz ðə bˈɑTəl ðæt wi fˈɪl wɪð æktˈɪvəTiz ðæt mˌAk ˌʌs hˈæpi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Is your Happiness Bottle sometimes empty at the end of the day?",
+   "key": "fb5ec386",
+   "text": "Is your Happiness Bottle sometimes empty at the end of the day?",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/fb5ec386.opus",
+   "ps": "ˌɪz jʊɹ hˈæpinəs bˈɑTəl sˈʌmtˌImz ˈɛmpti æt ði ˈɛnd ʌv ðə dˈA ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Between doing all the Necessary and Voluntary Tasks, time flies by. And before we know it, it is time for bed.",
+   "key": "bd648aed",
+   "text": "Between doing all the Necessary and Voluntary Tasks, time flies by. And before we know it, it is time for bed.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/bd648aed.opus",
+   "ps": "bətwˈin dˈuɪŋ ˈɔl ðə nˈɛsəsˌɛɹi ænd vˈɑləntˌɛɹi tˈæsks , tˈIm flˈIz bˈI . ˌænd bəfˈɔɹ wi nˈO ɪt , ɪt ɪz tˈIm fɔɹ bˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "We all have days like that.",
+   "key": "278911b7",
+   "text": "We all have days like that.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/278911b7.opus",
+   "ps": "wˌi ˈɔl hæv dˈAz lˈIk ðˈæt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "This is why each day we have to make an effort (努力) to fill our Happiness Bottle.",
+   "key": "84c31697",
+   "text": "This is why each day we have to make an effort to fill our Happiness Bottle.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/84c31697.opus",
+   "ps": "ðˌɪs ɪz wˌI ˈiʧ dˈA wi hæv tə mˌAk ɐn ˈɛfəɹt tə fˈɪl ˌWəɹ hˈæpinəs bˈɑTəl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Most days, I fill mine by going to the dancing class. And I always leave classes more happily than when I get in.",
+   "key": "c7871cbe",
+   "text": "Most days, I fill mine by going to the dancing class. And I always leave classes more happily than when I get in.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/c7871cbe.opus",
+   "ps": "mˈOst dˈAz , ˌI fˈɪl mˈIn bI ɡˈOɪŋ tə ðə dˈænsɪŋ klˈæs . ˌænd ˌI ˈɔlwˌAz lˈiv klˈæsᵻz mˈɔɹ hˈæpəli ðən wˌɛn ˌI ɡɛt ˈɪn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "This week, I had the pleasure of taking part in a guitar practice in my neighborhood.",
+   "key": "7f8fb2d5",
+   "text": "This week, I had the pleasure of taking part in a guitar practice in my neighborhood.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/7f8fb2d5.opus",
+   "ps": "ðˌɪs wˈik , ˌI hæd ðə plˈɛʒəɹ ʌv tˈAkɪŋ pˈɑɹt ɪn ɐ ɡətˈɑɹ pɹˈæktəs ɪn mI nˈAbəɹhˌʊd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "We showed our musical talent and practiced music for charity (慈善).",
+   "key": "1a99b622",
+   "text": "We showed our musical talent and practiced music for charity.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/1a99b622.opus",
+   "ps": "wˌi ʃˈOd ˌWəɹ mjˈuzəkᵊl tˈælənt ænd pɹˈæktəst mjˈuzɪk fɔɹ ʧˈɛɹəTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "It was a time of fun, friendship, and music-making.",
+   "key": "5955031b",
+   "text": "It was a time of fun, friendship, and music-making.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/5955031b.opus",
+   "ps": "ˌɪt wʌz ɐ tˈIm ʌv fˈʌn , fɹˈɛndʃˌɪp , ænd mjˌuzɪkmˈAkɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "At the end of the evening, my Happiness Bottle was filled to the top.",
+   "key": "1a99efb9",
+   "text": "At the end of the evening, my Happiness Bottle was filled to the top.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/1a99efb9.opus",
+   "ps": "ˌæt ði ˈɛnd ʌv ði ˈivnɪŋ , mI hˈæpinəs bˈɑTəl wʌz fˈɪld tə ðə tˈɑp ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "The challenge (挑战) for each of us is to not let the day go by without filling our Happiness Bottle.",
+   "key": "a1c088df",
+   "text": "The challenge for each of us is to not let the day go by without filling our Happiness Bottle.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/a1c088df.opus",
+   "ps": "ðə ʧˈælənʤ fɔɹ ˈiʧ ʌv ˌʌs ɪz tə nˌɑt lˈɛt ðə dˈA ɡˌO bˈI wɪðˈWt fˈɪlɪŋ ˌWəɹ hˈæpinəs bˈɑTəl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "That takes some planning.",
+   "key": "0c656501",
+   "text": "That takes some planning.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/0c656501.opus",
+   "ps": "ðˈæt tˈAks sˌʌm plˈænɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Many of us probably need to pencil happiness activities into our schedule (日程表), or we will fill our schedule with those Necessary and Voluntary Tasks.",
+   "key": "4fe89103",
+   "text": "Many of us probably need to pencil happiness activities into our schedule, or we will fill our schedule with those Necessary and Voluntary Tasks.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/4fe89103.opus",
+   "ps": "mˈɛni ʌv ˌʌs pɹˈɑbəbli nˈid tə pˈɛnsᵊl hˈæpinəs æktˈɪvəTiz ˈɪntu ˌWəɹ skˈɛʤˌul , ɔɹ wi wɪl fˈɪl ˌWəɹ skˈɛʤˌul wɪð ðOz nˈɛsəsˌɛɹi ænd vˈɑləntˌɛɹi tˈæsks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "This week, think about how your time is being spent.",
+   "key": "15a9c089",
+   "text": "This week, think about how your time is being spent.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/15a9c089.opus",
+   "ps": "ðˌɪs wˈik , θˈɪŋk əbˈWt hˌW jʊɹ tˈIm ɪz bˈiɪŋ spˈɛnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Are you doing enough activities that bring joy to your life?",
+   "key": "3ef493b8",
+   "text": "Are you doing enough activities that bring joy to your life?",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/3ef493b8.opus",
+   "ps": "ˌɑɹ ju dˈuɪŋ ɪnˈʌf æktˈɪvəTiz ðæt bɹˈɪŋ ʤˈY tə jʊɹ lˈIf ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Or are the Necessary and Voluntary Tasks using up all your time?",
+   "key": "34677fde",
+   "text": "Or are the Necessary and Voluntary Tasks using up all your time?",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/34677fde.opus",
+   "ps": "ˌɔɹ ɑɹ ðə nˈɛsəsˌɛɹi ænd vˈɑləntˌɛɹi tˈæsks jˈuzɪŋ ˌʌp ˈɔl jʊɹ tˈIm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "At the end of the day, hopefully, we've done all we can do to make sure that our Happiness Bottle is full.",
+   "key": "94e667dd",
+   "text": "At the end of the day, hopefully, we've done all we can do to make sure that our Happiness Bottle is full.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/94e667dd.opus",
+   "ps": "ˌæt ði ˈɛnd ʌv ðə dˈA , hˈOpfᵊli , wiv dˈʌn ˈɔl wi kæn dˈu tə mˌAk ʃˈʊɹ ðæt ˌWəɹ hˈæpinəs bˈɑTəl ɪz fˈʊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "When you think of British food, what do you imagine?",
+   "key": "efc3ca65",
+   "text": "When you think of British food, what do you imagine?",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/efc3ca65.opus",
+   "ps": "wˌɛn ju θˈɪŋk ʌv bɹˈɪTɪʃ fˈud , wˌʌt dˈu ju ɪmˈæʤən ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Probably fish and chips, or a Sunday roast with meat and vegetables.",
+   "key": "c09d255d",
+   "text": "Probably fish and chips, or a Sunday roast with meat and vegetables.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/c09d255d.opus",
+   "ps": "pɹˈɑbəbli fˈɪʃ ænd ʧˈɪps , ɔɹ ɐ sˈʌndˌA ɹˈOst wɪð mˈit ænd vˈɛʤtəbəlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Although British dishes aren't as famous as French or Italian food, the country is training more top TV chefs (大厨) to change that.",
+   "key": "928bf13f",
+   "text": "Although British dishes aren't as famous as French or Italian food, the country is training more top TV chefs to change that.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/928bf13f.opus",
+   "ps": "ɔlðˈO bɹˈɪTɪʃ dˈɪʃᵻz ˌɑɹnt æz fˈAməs æz fɹˈɛnʧ ɔɹ ɪtˈæljən fˈud , ðə kˈʌntɹi ɪz tɹˈAnɪŋ mˈɔɹ tˈɑp tˌivˈi ʃˈɛfs tə ʧˈAnʤ ðˈæt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "These chefs have become true food heroes.",
+   "key": "b47e9eb4",
+   "text": "These chefs have become true food heroes.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/b47e9eb4.opus",
+   "ps": "ðˌiz ʃˈɛfs hæv bəkˈʌm tɹˈu fˈud hˈɪɹOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Their cooking shows make British people try fun and creative ways to cook.",
+   "key": "6188f3d6",
+   "text": "Their cooking shows make British people try fun and creative ways to cook.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/6188f3d6.opus",
+   "ps": "ðˌɛɹ kˈʊkɪŋ ʃˈOz mˌAk bɹˈɪTɪʃ pˈipᵊl tɹˈI fˈʌn ænd kɹiˈATɪv wˈAz tə kˈʊk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "After watching cooking programs, more families are turning away from simple \"meat-and-two-vegetables\" meals or ready-made food.",
+   "key": "f3ccaca0",
+   "text": "After watching cooking programs, more families are turning away from simple \"meat-and-two-vegetables\" meals or ready-made food.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/f3ccaca0.opus",
+   "ps": "ˈæftəɹ wˈɑʧɪŋ kˈʊkɪŋ pɹˈOɡɹˌæmz , mˈɔɹ fˈæmᵊliz ɑɹ tˈɜɹnɪŋ əwˈA fɹʌm sˈɪmpəl “ mˈitændtˌuvˈɛʤtəbəlz ” mˈilz ɔɹ ɹˌɛdimˈAd fˈud ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Some people now buy better things for cooking, like fresh vegetables.",
+   "key": "e9794c31",
+   "text": "Some people now buy better things for cooking, like fresh vegetables.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/e9794c31.opus",
+   "ps": "sˌʌm pˈipᵊl nˈW bˈI bˈɛTəɹ θˈɪŋz fɔɹ kˈʊkɪŋ , lˈIk fɹˈɛʃ vˈɛʤtəbəlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Others say TV chefs make them improve their cooking skills.",
+   "key": "b7f44abc",
+   "text": "Others say TV chefs make them improve their cooking skills.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/b7f44abc.opus",
+   "ps": "ˈʌðəɹz sˈA tˌivˈi ʃˈɛfs mˌAk ðˌɛm ɪmpɹˈuv ðɛɹ kˈʊkɪŋ skˈɪlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Especially (尤其) young people are driving this change.",
+   "key": "eb958474",
+   "text": "Especially young people are driving this change.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/eb958474.opus",
+   "ps": "əspˈɛʃəli jˈʌŋ pˈipᵊl ɑɹ dɹˈIvɪŋ ðɪs ʧˈAnʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Cooking classes in colleges become as popular as sports or music clubs, with students proudly sharing photos of their homemade meals online.",
+   "key": "a9897400",
+   "text": "Cooking classes in colleges become as popular as sports or music clubs, with students proudly sharing photos of their homemade meals online.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/a9897400.opus",
+   "ps": "kˈʊkɪŋ klˈæsᵻz ɪn kˈɑlɪʤᵻz bəkˈʌm æz pˈɑpjələɹ æz spˈɔɹts ɔɹ mjˈuzɪk klˈʌbz , wɪð stˈudᵊnts pɹˈWdli ʃˈɛɹɪŋ fˈOTˌOz ʌv ðɛɹ hˌOmmˈAd mˈilz ˌɑnlˈIn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "British people love their traditions.",
+   "key": "d128e17c",
+   "text": "British people love their traditions.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/d128e17c.opus",
+   "ps": "bɹˈɪTɪʃ pˈipᵊl lˈʌv ðɛɹ tɹədˈɪʃənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "For example, many still enjoy eating fish and chips on Friday nights.",
+   "key": "9a593635",
+   "text": "For example, many still enjoy eating fish and chips on Friday nights.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/9a593635.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , mˈɛni stˈɪl ɪnʤˈY ˈiTɪŋ fˈɪʃ ænd ʧˈɪps ˌɔn fɹˈIdˌA nˈIts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "But they often try cooking dishes from around the world at home.",
+   "key": "f29af1bb",
+   "text": "But they often try cooking dishes from around the world at home.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/f29af1bb.opus",
+   "ps": "bˌʌt ðA ˈɔfᵊn tɹˈI kˈʊkɪŋ dˈɪʃᵻz fɹʌm əɹˈWnd ðə wˈɜɹld æt hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Families might cook Japanese food one day, Chinese vegetables cooked in a pan another day, or even enjoy special meals as a weekend celebration.",
+   "key": "a5ced454",
+   "text": "Families might cook Japanese food one day, Chinese vegetables cooked in a pan another day, or even enjoy special meals as a weekend celebration.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/a5ced454.opus",
+   "ps": "fˈæmᵊliz mˌIt kˈʊk ʤˌæpənˈiz fˈud wˈʌn dˈA , ʧˌInˈiz vˈɛʤtəbəlz kˈʊkt ɪn ɐ pˈæn ənˈʌðəɹ dˈA , ɔɹ ˈivən ɪnʤˈY spˈɛʃᵊl mˈilz æz ɐ wˈikˌɛnd sˌɛləbɹˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Dr. Emily Carter, a food expert, says: \"Long ago, British meals were simple and the same every day—like potatoes, boiled vegetables, and meat.",
+   "key": "4cd21842",
+   "text": "Dr. Emily Carter, a food expert, says: \"Long ago, British meals were simple and the same every day, like potatoes, boiled vegetables, and meat.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/4cd21842.opus",
+   "ps": "dˈɑktəɹ ˈɛmᵻli kˈɑɹTəɹ , ɐ fˈud ˈɛkspˌɜɹt , sˈɛz : “ lˈɔŋ əɡˈO , bɹˈɪTɪʃ mˈilz wɜɹ sˈɪmpəl ænd ðə sˈAm ˈɛvəɹi dˈA , lˈIk pətˈATOz , bˈYld vˈɛʤtəbəlz , ænd mˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Now, children enjoy foods from other countries!",
+   "key": "84403a5d",
+   "text": "Now, children enjoy foods from other countries!",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/84403a5d.opus",
+   "ps": "nˈW , ʧˈɪldɹᵊn ɪnʤˈY fˈudz fɹʌm ˈʌðəɹ kˈʌntɹiz !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Trying new foods with old ones is fun and healthier.",
+   "key": "fad693ef",
+   "text": "Trying new foods with old ones is fun and healthier.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/fad693ef.opus",
+   "ps": "tɹˈIɪŋ nˈu fˈudz wɪð ˈOld wˈʌnz ɪz fˈʌn ænd hˈɛlθiəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "It also helps British people learn more about the world!\"",
+   "key": "3d86ecbb",
+   "text": "It also helps British people learn more about the world!\"",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/3d86ecbb.opus",
+   "ps": "ˌɪt ˈɔlsO hˈɛlps bɹˈɪTɪʃ pˈipᵊl lˈɜɹn mˈɔɹ əbˈWt ðə wˈɜɹld ! ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Alex: Hi, Lily! You missed school yesterday. What happened?",
+   "key": "0bef6b09",
+   "text": "Alex: Hi, Lily! You missed school yesterday. What happened?",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/0bef6b09.opus",
+   "ps": "ˈælɪks : hˈI , lˈɪli ! jˌu mˈɪst skˈul jˈɛstəɹdˌA . wˌʌt hˈæpənd ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Lily: Oh, I was feeling under the weather. I coughed a lot yesterday. My mom said I should rest and drink warm water.",
+   "key": "34ef20ee",
+   "text": "Lily: Oh, I was feeling under the weather. I coughed a lot yesterday. My mom said I should rest and drink warm water.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/34ef20ee.opus",
+   "ps": "lˈɪli : ˈO , ˌI wʌz fˈilɪŋ ˈʌndəɹ ðə wˈɛðəɹ . ˌI kˈɔft ɐ lˈɑt jˈɛstəɹdˌA . mˌI mˈɑm sˈɛd ˌI ʃˌʊd ɹˈɛst ænd dɹˈɪŋk wˈɔɹm wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Alex: Sorry to hear that. Did you take any medicine?",
+   "key": "6ff98898",
+   "text": "Alex: Sorry to hear that. Did you take any medicine?",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/6ff98898.opus",
+   "ps": "ˈælɪks : sˈɔɹi tə hˈɪɹ ðˈæt . dˈɪd ju tˈAk ˈɛni mˈɛdəsᵊn ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Lily: Yeah. So I feel better now.",
+   "key": "ff5920e1",
+   "text": "Lily: Yeah. So I feel better now.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/ff5920e1.opus",
+   "ps": "lˈɪli : jˈɛə . sˌO ˌI fˈil bˈɛTəɹ nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Alex: Oh, that's great! Don't forget our volunteer project. Can you come tomorrow?",
+   "key": "26b14238",
+   "text": "Alex: Oh, that's great! Don't forget our volunteer project. Can you come tomorrow?",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/26b14238.opus",
+   "ps": "ˈælɪks : ˈO , ðˈæts ɡɹˈAt ! dˈOnt fəɹɡˈɛt ˌWəɹ vˌɑləntˈɪɹ pɹˈɑʤˌɛkt . kˌæn ju kˈʌm təmˈɑɹO ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Lily: Of course! What should we do now?",
+   "key": "690198eb",
+   "text": "Lily: Of course! What should we do now?",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/690198eb.opus",
+   "ps": "lˈɪli : ˌʌv kˈɔɹs ! wˌʌt ʃˌʊd wi dˈu nˈW ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Alex: I think we should make a plan first. I'd like to write down our ideas.",
+   "key": "0dfb6348",
+   "text": "Alex: I think we should make a plan first. I'd like to write down our ideas.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/0dfb6348.opus",
+   "ps": "ˈælɪks : ˌI θˈɪŋk wi ʃˌʊd mˌAk ɐ plˈæn fˈɜɹst . ˌId lˈIk tə ɹˈIt dˌWn ˌWəɹ Idˈiəz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Lily: Um... Why not ask 10 more classmates? Teamwork makes the dream work!",
+   "key": "4e0f5251",
+   "text": "Lily: Um... Why not ask 10 more classmates? Teamwork makes the dream work!",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/4e0f5251.opus",
+   "ps": "lˈɪli : ˈʌm . . . wˌI nˌɑt ˈæsk tˈɛn mˈɔɹ klˈæsmˌAts ? tˈimwˌɜɹk mˌAks ðə dɹˈim wˈɜɹk !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Alex: Good idea! I will call Max first. He seems to be preparing for the project.",
+   "key": "0f189a08",
+   "text": "Alex: Good idea! I will call Max first. He seems to be preparing for the project.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/0f189a08.opus",
+   "ps": "ˈælɪks : ɡˈʊd Idˈiə ! ˌI wɪl kˈɔl mˈæks fˈɜɹst . hˌi sˈimz tə bi pɹɪpˈɛɹɪŋ fɔɹ ðə pɹˈɑʤˌɛkt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "Lily: Yes! He is always offering to help. Hope more students can join us. Let's start now!",
+   "key": "857c5d50",
+   "text": "Lily: Yes! He is always offering to help. Hope more students can join us. Let's start now!",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/857c5d50.opus",
+   "ps": "lˈɪli : jˈɛs ! hˌi ɪz ˈɔlwˌAz ˈɔfəɹɪŋ tə hˈɛlp . hˈOp mˈɔɹ stˈudᵊnts kæn ʤˈYn ˌʌs . lˈɛts stˈɑɹt nˈW !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Holly got a pet dog. She was so happy!",
+   "key": "1f068091",
+   "text": "Holly got a pet dog. She was so happy!",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/1f068091.opus",
+   "ps": "hˈɑli ɡɑt ɐ pˈɛt dˈɔɡ . ʃˌi wʌz sˌO hˈæpi !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "\"I want to name him Eco,\" said Holly.",
+   "key": "ed438216",
+   "text": "\"I want to name him Eco,\" said Holly.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/ed438216.opus",
+   "ps": "“ ˌI wˈɑnt tə nˈAm hˌɪm ˈikO , ” sˈɛd hˈɑli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "\"That dog is your job, Holly,\" said her father.",
+   "key": "011d1466",
+   "text": "\"That dog is your job, Holly,\" said her father.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/011d1466.opus",
+   "ps": "“ ðˈæt dˈɔɡ ɪz jʊɹ ʤˈɑb , hˈɑli , ” sˈɛd hɜɹ fˈɑðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "\"No problem!\"",
+   "key": "9993157a",
+   "text": "\"No problem!\"",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/9993157a.opus",
+   "ps": "“ nˈO pɹˈɑbləm ! ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Holly agreed.",
+   "key": "630d71ed",
+   "text": "Holly agreed.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/630d71ed.opus",
+   "ps": "hˈɑli əɡɹˈid ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Before school, Holly took Eco for his first morning walk. She felt very tired.",
+   "key": "dc6a002b",
+   "text": "Before school, Holly took Eco for his first morning walk. She felt very tired.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/dc6a002b.opus",
+   "ps": "bəfˈɔɹ skˈul , hˈɑli tˈʊk ˈikO fɔɹ hɪz fˈɜɹst mˈɔɹnɪŋ wˈɔk . ʃˌi fˈɛlt vˈɛɹi tˈIəɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It was really cold—and it was so early!",
+   "key": "db96d9f3",
+   "text": "It was really cold, and it was so early!",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/db96d9f3.opus",
+   "ps": "ˌɪt wʌz ɹˈiᵊli kˈOld , ænd ɪt wʌz sˌO ˈɜɹli !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "But Eco didn't mind.",
+   "key": "335afeeb",
+   "text": "But Eco didn't mind.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/335afeeb.opus",
+   "ps": "bˌʌt ˈikO dˈɪdᵊnt mˈInd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He ran, stopped and ran again.",
+   "key": "66325b9e",
+   "text": "He ran, stopped and ran again.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/66325b9e.opus",
+   "ps": "hˌi ɹˈæn , stˈɑpt ænd ɹˈæn əɡˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "It was late when she got back.",
+   "key": "b9e9c5de",
+   "text": "It was late when she got back.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/b9e9c5de.opus",
+   "ps": "ˌɪt wʌz lˈAt wˌɛn ʃi ɡɑt bˈæk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She quickly ate a piece of bread, took her bag and ran to school.",
+   "key": "4ac8316c",
+   "text": "She quickly ate a piece of bread, took her bag and ran to school.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/4ac8316c.opus",
+   "ps": "ʃˌi kwˈɪkli ˈAt ɐ pˈis ʌv bɹˈɛd , tˈʊk hɜɹ bˈæɡ ænd ɹˈæn tə skˈul ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "What a busy morning!",
+   "key": "d665a7ec",
+   "text": "What a busy morning!",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/d665a7ec.opus",
+   "ps": "wˌʌt ɐ bˈɪzi mˈɔɹnɪŋ !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "But that was not all for caring for a pet dog.",
+   "key": "6bac1c90",
+   "text": "But that was not all for caring for a pet dog.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/6bac1c90.opus",
+   "ps": "bˌʌt ðˈæt wʌz nˌɑt ˈɔl fɔɹ kˈɛɹɪŋ fɔɹ ɐ pˈɛt dˈɔɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "When Holly walked Eco in the evening, it was quite dark outside.",
+   "key": "c8e32043",
+   "text": "When Holly walked Eco in the evening, it was quite dark outside.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/c8e32043.opus",
+   "ps": "wˌɛn hˈɑli wˈɔkt ˈikO ɪn ði ˈivnɪŋ , ɪt wʌz kwˈIt dˈɑɹk ˌWtsˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Holly felt nervous. She ran along the road with him, but it was difficult because Eco often stopped to study the plants and trees and he often tried to catch birds.",
+   "key": "330989c7",
+   "text": "Holly felt nervous. She ran along the road with him, but it was difficult because Eco often stopped to study the plants and trees and he often tried to catch birds.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/330989c7.opus",
+   "ps": "hˈɑli fˈɛlt nˈɜɹvəs . ʃˌi ɹˈæn əlˈɔŋ ðə ɹˈOd wɪð hˌɪm , bˌʌt ɪt wʌz dˈɪfəkəlt bəkˈʌz ˈikO ˈɔfᵊn stˈɑpt tə stˈʌdi ðə plˈænts ænd tɹˈiz ænd hi ˈɔfᵊn tɹˈId tə kˈæʧ bˈɜɹdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "A few days went by.",
+   "key": "3535fb0c",
+   "text": "A few days went by.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/3535fb0c.opus",
+   "ps": "ɐ fjˈu dˈAz wˈɛnt bˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "One day, it was rainy outside. Eco came in and the trouble started.",
+   "key": "a97ac553",
+   "text": "One day, it was rainy outside. Eco came in and the trouble started.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/a97ac553.opus",
+   "ps": "wˈʌn dˈA , ɪt wʌz ɹˈAni ˌWtsˈId . ˈikO kˈAm ˈɪn ænd ðə tɹˈʌbᵊl stˈɑɹTᵻd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Eco's dirty paws (爪子) left prints (印) everywhere, on the floor, on the sofa...",
+   "key": "3c7dc462",
+   "text": "Eco's dirty paws left prints everywhere, on the floor, on the sofa...",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/3c7dc462.opus",
+   "ps": "ˈikOz dˈɜɹTi pˈɔz lˈɛft pɹˈɪnts ˈɛvɹiwˌɛɹ , ˌɔn ðə flˈɔɹ , ˌɔn ðə sˈOfə . . ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "\"Come here, Eco!\" Holly shouted angrily.",
+   "key": "4950008f",
+   "text": "\"Come here, Eco!\" Holly shouted angrily.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/4950008f.opus",
+   "ps": "“ kˈʌm hˈɪɹ , ˈikO ! ” hˈɑli ʃˈWTᵻd ˈæŋɡɹəli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She wanted to stop him, but it didn't work.",
+   "key": "8d04cb1c",
+   "text": "She wanted to stop him, but it didn't work.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/8d04cb1c.opus",
+   "ps": "ʃˌi wˈɑntᵻd tə stˈɑp hˌɪm , bˌʌt ɪt dˈɪdᵊnt wˈɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She decided to teach Eco a lesson. So that night, Eco was kept in the greenhouse alone.",
+   "key": "078e606a",
+   "text": "She decided to teach Eco a lesson. So that night, Eco was kept in the greenhouse alone.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/078e606a.opus",
+   "ps": "ʃˌi dəsˈIdᵻd tə tˈiʧ ˈikO ɐ lˈɛsən . sˌO ðˈæt nˈIt , ˈikO wʌz kˈɛpt ɪn ðə ɡɹˈinhˌWs əlˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "When Holly came to him the next morning, it was really a mess. Her mom's plants and flowers were lying on the floor. And the pots (花盆) were broken into a hundred pieces.",
+   "key": "4b1daa91",
+   "text": "When Holly came to him the next morning, it was really a mess. Her mom's plants and flowers were lying on the floor. And the pots were broken into a hundred pieces.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/4b1daa91.opus",
+   "ps": "wˌɛn hˈɑli kˈAm tə hˌɪm ðə nˈɛkst mˈɔɹnɪŋ , ɪt wʌz ɹˈiᵊli ɐ mˈɛs . hˌɜɹ mˈɑmz plˈænts ænd flˈWəɹz wɜɹ lˈIɪŋ ˌɔn ðə flˈɔɹ . ˌænd ðə pˈɑts wɜɹ bɹˈOkən ˈɪntu ɐ hˈʌndɹəd pˈisᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "\"Oh, no,\" said Holly.",
+   "key": "e9f96706",
+   "text": "\"Oh, no,\" said Holly.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/e9f96706.opus",
+   "ps": "“ ˈO , nˈO , ” sˈɛd hˈɑli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She realized that it was time to train the dog.",
+   "key": "3597dc5b",
+   "text": "She realized that it was time to train the dog.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/3597dc5b.opus",
+   "ps": "ʃˌi ɹˈiəlˌIzd ðæt ɪt wʌz tˈIm tə tɹˈAn ðə dˈɔɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "\"He needs to know the rules.\"",
+   "key": "19f1c57b",
+   "text": "\"He needs to know the rules.\"",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/19f1c57b.opus",
+   "ps": "“ hˌi nˈidz tə nˈO ðə ɹˈulz . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Every day after school, Holly gave simple orders over and over again to Eco.",
+   "key": "7b58331b",
+   "text": "Every day after school, Holly gave simple orders over and over again to Eco.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/7b58331b.opus",
+   "ps": "ˈɛvəɹi dˈA ˈæftəɹ skˈul , hˈɑli ɡˈAv sˈɪmpəl ˈɔɹdəɹz ˈOvəɹ ænd ˈOvəɹ əɡˈɛn tʊ ˈikO ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "If he did right, he would get some snacks.",
+   "key": "02e87b2b",
+   "text": "If he did right, he would get some snacks.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/02e87b2b.opus",
+   "ps": "ˌɪf hi dˈɪd ɹˈIt , hi wʊd ɡɛt sˌʌm snˈæks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "For him, it was one exciting game.",
+   "key": "42bc3f17",
+   "text": "For him, it was one exciting game.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/42bc3f17.opus",
+   "ps": "fˌɔɹ hˌɪm , ɪt wʌz wˈʌn ɪksˈITɪŋ ɡˈAm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "So Eco learned to sit when Holly said, \"Sit!\"",
+   "key": "ccd957c2",
+   "text": "So Eco learned to sit when Holly said, \"Sit!\"",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/ccd957c2.opus",
+   "ps": "sˌO ˈikO lˈɜɹnd tə sˈɪt wˌɛn hˈɑli sˈɛd , “ sˈɪt ! ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He learned to come when Holly said, \"Come here!\"",
+   "key": "7d1d382c",
+   "text": "He learned to come when Holly said, \"Come here!\"",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/7d1d382c.opus",
+   "ps": "hˌi lˈɜɹnd tə kˈʌm wˌɛn hˈɑli sˈɛd , “ kˈʌm hˈɪɹ ! ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "And he didn't get into trouble again!",
+   "key": "293d763d",
+   "text": "And he didn't get into trouble again!",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/293d763d.opus",
+   "ps": "ˌænd hi dˈɪdᵊnt ɡɛt ˈɪntu tɹˈʌbᵊl əɡˈɛn !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "The rain poured heavily on Wednesday night.",
+   "key": "7cb6fa76",
+   "text": "The rain poured heavily on Wednesday night.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/7cb6fa76.opus",
+   "ps": "ðə ɹˈAn pˈɔɹd hˈɛvəli ˌɔn wˈɛnzdˌA nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Fourteen-year-old Emily was making dinner in the kitchen.",
+   "key": "2a48f563",
+   "text": "Fourteen-year-old Emily was making dinner in the kitchen.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/2a48f563.opus",
+   "ps": "fˌɔɹtˈinjˌɪɹˈOld ˈɛmᵻli wʌz mˈAkɪŋ dˈɪnəɹ ɪn ðə kˈɪʧᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Her mom had to work late and wouldn't come home until the next morning.",
+   "key": "ddd7878c",
+   "text": "Her mom had to work late and wouldn't come home until the next morning.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/ddd7878c.opus",
+   "ps": "hˌɜɹ mˈɑm hæd tə wˈɜɹk lˈAt ænd wˈʊdᵊnt kˈʌm hˈOm ˌʌntˈɪl ðə nˈɛkst mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Suddenly, her little sister Mary began coughing badly.",
+   "key": "f730a9ea",
+   "text": "Suddenly, her little sister Mary began coughing badly.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/f730a9ea.opus",
+   "ps": "sˈʌdᵊnli , hɜɹ lˈɪTᵊl sˈɪstəɹ mˈɛɹi bəɡˈæn kˈɔfɪŋ bˈædli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Emily took her temperature—it was 39.2°C!",
+   "key": "52d86f49",
+   "text": "Emily took her temperature, it was 39.2 degrees Celsius!",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/52d86f49.opus",
+   "ps": "ˈɛmᵻli tˈʊk hɜɹ tˈɛmpɹəʧəɹ , ɪt wʌz θˈɜɹTi nˈIn pYnt tˈu dəɡɹˈiz sˈɛlsiəs !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "\"You have a fever,\" Emily said, trying to stay calm.",
+   "key": "6f3fb1b6",
+   "text": "\"You have a fever,\" Emily said, trying to stay calm.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/6f3fb1b6.opus",
+   "ps": "“ jˌu hæv ɐ fˈivəɹ , ” ˈɛmᵻli sˈɛd , tɹˈIɪŋ tə stˈA kˈɑm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "But they didn't have any medicine left.",
+   "key": "d47e787d",
+   "text": "But they didn't have any medicine left.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/d47e787d.opus",
+   "ps": "bˌʌt ðA dˈɪdᵊnt hæv ˈɛni mˈɛdəsᵊn lˈɛft ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Then she remembered Mrs. Lee, their neighbor, used to be a nurse.",
+   "key": "ed173401",
+   "text": "Then she remembered Mrs. Lee, their neighbor, used to be a nurse.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/ed173401.opus",
+   "ps": "ðˈɛn ʃi ɹəmˈɛmbəɹd mˈɪsɪz lˈi , ðɛɹ nˈAbəɹ , jˈust tə bi ɐ nˈɜɹs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Emily put on her raincoat and ran next door.",
+   "key": "cce2b266",
+   "text": "Emily put on her raincoat and ran next door.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/cce2b266.opus",
+   "ps": "ˈɛmᵻli pˌʊt ˌɔn hɜɹ ɹˈAnkˌOt ænd ɹˈæn nˈɛkst dˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "\"Mary is really sick!\" she told Mrs. Lee. \"I don't know what to do!\"",
+   "key": "f39bbd04",
+   "text": "\"Mary is really sick!\" she told Mrs. Lee. \"I don't know what to do!\"",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/f39bbd04.opus",
+   "ps": "“ mˈɛɹi ɪz ɹˈiᵊli sˈɪk ! ” ʃi tˈOld mˈɪsɪz lˈi . “ ˌI dˈOnt nˈO wˌʌt tə dˈu ! ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Without thinking twice, Mrs. Lee took her medicine box and went with Emily.",
+   "key": "07988365",
+   "text": "Without thinking twice, Mrs. Lee took her medicine box and went with Emily.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/07988365.opus",
+   "ps": "wɪðˈWt θˈɪŋkɪŋ twˈIs , mˈɪsɪz lˈi tˈʊk hɜɹ mˈɛdəsᵊn bˈɑks ænd wˈɛnt wɪð ˈɛmᵻli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Mrs. Lee checked Mary's throat and ears.",
+   "key": "4e252005",
+   "text": "Mrs. Lee checked Mary's throat and ears.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/4e252005.opus",
+   "ps": "mˈɪsɪz lˈi ʧˈɛkt mˈɛɹiz θɹˈOt ænd ˈɪɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "\"We need to bring down her fever,\" she said.",
+   "key": "16a992fc",
+   "text": "\"We need to bring down her fever,\" she said.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/16a992fc.opus",
+   "ps": "“ wˌi nˈid tə bɹˈɪŋ dˌWn hɜɹ fˈivəɹ , ” ʃi sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "After Mary took the medicine, Mrs. Lee read stories to help her fall asleep.",
+   "key": "8777818b",
+   "text": "After Mary took the medicine, Mrs. Lee read stories to help her fall asleep.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/8777818b.opus",
+   "ps": "ˈæftəɹ mˈɛɹi tˈʊk ðə mˈɛdəsᵊn , mˈɪsɪz lˈi ɹˈɛd stˈɔɹiz tə hˈɛlp hɜɹ fˈɔl əslˈip ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Then she noticed Emily didn't eat yet.",
+   "key": "8eed0bba",
+   "text": "Then she noticed Emily didn't eat yet.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/8eed0bba.opus",
+   "ps": "ðˈɛn ʃi nˈOTəst ˈɛmᵻli dˈɪdᵊnt ˈit jˈɛt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "\"Let's make dinner together,\" Mrs. Lee said, helping fix the burned pizza.",
+   "key": "d7cb7a58",
+   "text": "\"Let's make dinner together,\" Mrs. Lee said, helping fix the burned pizza.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/d7cb7a58.opus",
+   "ps": "“ lˈɛts mˌAk dˈɪnəɹ təɡˈɛðəɹ , ” mˈɪsɪz lˈi sˈɛd , hˈɛlpɪŋ fˈɪks ðə bˈɜɹnd pˈitsə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "When they cooked, Mrs. Lee talked about her days as a nurse.",
+   "key": "2e080006",
+   "text": "When they cooked, Mrs. Lee talked about her days as a nurse.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/2e080006.opus",
+   "ps": "wˌɛn ðA kˈʊkt , mˈɪsɪz lˈi tˈɔkt əbˈWt hɜɹ dˈAz æz ɐ nˈɜɹs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "By morning, the rain stopped and Mary's fever was gone.",
+   "key": "7169c43c",
+   "text": "By morning, the rain stopped and Mary's fever was gone.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/7169c43c.opus",
+   "ps": "bˌI mˈɔɹnɪŋ , ðə ɹˈAn stˈɑpt ænd mˈɛɹiz fˈivəɹ wʌz ɡˈɔn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "When their mom came home, she cried and hugged Mrs. Lee.",
+   "key": "e4bced2b",
+   "text": "When their mom came home, she cried and hugged Mrs. Lee.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/e4bced2b.opus",
+   "ps": "wˌɛn ðɛɹ mˈɑm kˈAm hˈOm , ʃi kɹˈId ænd hˈʌɡd mˈɪsɪz lˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "\"You're our hero,\" she said.",
+   "key": "a40479e7",
+   "text": "\"You're our hero,\" she said.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/a40479e7.opus",
+   "ps": "“ jˌʊɹ ˌWəɹ hˈɪɹO , ” ʃi sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-fill",
+   "en": "Emily learned that kindness turns pressure into warmth.",
+   "key": "95cdbb7a",
+   "text": "Emily learned that kindness turns pressure into warmth.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/95cdbb7a.opus",
+   "ps": "ˈɛmᵻli lˈɜɹnd ðæt kˈIndnəs tˈɜɹnz pɹˈɛʃəɹ ˈɪntu wˈɔɹmθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Good morning, everyone! I'm Li Hua from Sunshine Middle School. Today I am very happy to be here to give you a speech about how to be an excellent teenager.",
+   "key": "041242f7",
+   "text": "Good morning, everyone! I'm Li Hua from Sunshine Middle School. Today I am very happy to be here to give you a speech about how to be an excellent teenager.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/041242f7.opus",
+   "ps": "ɡˈʊd mˈɔɹnɪŋ , ˈɛvɹiwən ! ˌIm lˈi hwˈɑ fɹʌm sˈʌnʃˌIn mˈɪdᵊl skˈul . tədˈA ˌI ɐm vˈɛɹi hˈæpi tə bi hˈɪɹ tə ɡˈɪv ju ɐ spˈiʧ əbˈWt hˌW tə bi ɐn ˈɛksᵊlənt tˈinˌAʤəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "First, it is important to develop good living and study habits.",
+   "key": "22aa72af",
+   "text": "First, it is important to develop good living and study habits.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/22aa72af.opus",
+   "ps": "fˈɜɹst , ɪt ɪz ɪmpˈɔɹtᵊnt tə dəvˈɛləp ɡˈʊd lˈɪvɪŋ ænd stˈʌdi hˈæbəts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "We should exercise regularly, get enough sleep, and listen carefully in class to keep healthy and make progress.",
+   "key": "34cc44f7",
+   "text": "We should exercise regularly, get enough sleep, and listen carefully in class to keep healthy and make progress.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/34cc44f7.opus",
+   "ps": "wˌi ʃˌʊd ˈɛksəɹsˌIz ɹˈɛɡjələɹli , ɡɛt ɪnˈʌf slˈip , ænd lˈɪsᵊn kˈɛɹfᵊli ɪn klˈæs tə kˈip hˈɛlθi ænd mˌAk pɹˈɑɡɹəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Second, we need to build good relationships with others.",
+   "key": "2ae7b311",
+   "text": "Second, we need to build good relationships with others.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/2ae7b311.opus",
+   "ps": "sˈɛkənd , wi nˈid tə bˈɪld ɡˈʊd ɹəlˈAʃənʃˌɪps wɪð ˈʌðəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "When problems happen with parents or friends, communicating openly and showing kindness works much better than arguing.",
+   "key": "1cd13485",
+   "text": "When problems happen with parents or friends, communicating openly and showing kindness works much better than arguing.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/1cd13485.opus",
+   "ps": "wˌɛn pɹˈɑbləmz hˈæpən wɪð pˈɛɹᵊnts ɔɹ fɹˈɛndz , kəmjˈunᵻkˌATɪŋ ˈOpᵊnli ænd ʃˈOɪŋ kˈIndnəs wˈɜɹks mˈʌʧ bˈɛTəɹ ðən ˈɑɹɡjuɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Finally, we should be brave enough to take family and social responsibilities.",
+   "key": "7e270de6",
+   "text": "Finally, we should be brave enough to take family and social responsibilities.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/7e270de6.opus",
+   "ps": "fˈInᵊli , wi ʃˌʊd bi bɹˈAv ɪnˈʌf tə tˈAk fˈæmᵊli ænd sˈOʃᵊl ɹəspˌɑnsəbˈɪləTiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "At home, we can share chores like sweeping the floor. In society, we can volunteer to help people in need.",
+   "key": "c1e14723",
+   "text": "At home, we can share chores like sweeping the floor. In society, we can volunteer to help people in need.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/c1e14723.opus",
+   "ps": "ˌæt hˈOm , wi kæn ʃˈɛɹ ʧˈɔɹz lˈIk swˈipɪŋ ðə flˈɔɹ . ɪn səsˈIəTi , wi kæn vˌɑləntˈɪɹ tə hˈɛlp pˈipᵊl ɪn nˈid ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Let's start from small things and try our best to become excellent teenagers! Thank you for listening!",
+   "key": "e3647ae5",
+   "text": "Let's start from small things and try our best to become excellent teenagers! Thank you for listening!",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/e3647ae5.opus",
+   "ps": "lˈɛts stˈɑɹt fɹʌm smˈɔl θˈɪŋz ænd tɹˈI ˌWəɹ bˈɛst tə bəkˈʌm ˈɛksᵊlənt tˈinˌAʤəɹz ! θˈæŋk ju fɔɹ lˈɪsənɪŋ !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "What's the matter with David?",
+   "key": "263c1f60",
+   "text": "What's the matter with David?",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/263c1f60.opus",
+   "ps": "wˌʌts ðə mˈæTəɹ wɪð dˈAvəd ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "What's wrong with David?",
+   "key": "c937b507",
+   "text": "What's wrong with David?",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/c937b507.opus",
+   "ps": "wˌʌts ɹˈɔŋ wɪð dˈAvəd ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "What's the trouble with David?",
+   "key": "76ca589a",
+   "text": "What's the trouble with David?",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/76ca589a.opus",
+   "ps": "wˌʌts ðə tɹˈʌbᵊl wɪð dˈAvəd ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "He swept the floor.",
+   "key": "d38bc72c",
+   "text": "He swept the floor.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/d38bc72c.opus",
+   "ps": "hˌi swˈɛpt ðə flˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Tom swept the floor.",
+   "key": "2cfdd283",
+   "text": "Tom swept the floor.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/2cfdd283.opus",
+   "ps": "tˈɑm swˈɛpt ðə flˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "could you please take out the rubbish?",
+   "key": "ae0b7e79",
+   "text": "could you please take out the rubbish?",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/ae0b7e79.opus",
+   "ps": "kʊd ju plˈiz tˈAk ˈWt ðə ɹˈʌbɪʃ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "could you take out the rubbish?",
+   "key": "db5dd2d5",
+   "text": "could you take out the rubbish?",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/db5dd2d5.opus",
+   "ps": "kʊd ju tˈAk ˈWt ðə ɹˈʌbɪʃ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "can you take out the rubbish?",
+   "key": "8a9d3a4e",
+   "text": "can you take out the rubbish?",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/8a9d3a4e.opus",
+   "ps": "kæn ju tˈAk ˈWt ðə ɹˈʌbɪʃ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "You should write her a letter to say sorry.",
+   "key": "b18840cf",
+   "text": "You should write her a letter to say sorry.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/b18840cf.opus",
+   "ps": "jˌu ʃˌʊd ɹˈIt hɜɹ ɐ lˈɛTəɹ tə sˈA sˈɔɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "You could write her a letter to say sorry.",
+   "key": "04a93791",
+   "text": "You could write her a letter to say sorry.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/04a93791.opus",
+   "ps": "jˌu kʊd ɹˈIt hɜɹ ɐ lˈɛTəɹ tə sˈA sˈɔɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "You should write a letter to say sorry.",
+   "key": "3d7f2f1e",
+   "text": "You should write a letter to say sorry.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/3d7f2f1e.opus",
+   "ps": "jˌu ʃˌʊd ɹˈIt ɐ lˈɛTəɹ tə sˈA sˈɔɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I was taking a shower at seven yesterday.",
+   "key": "e90f7420",
+   "text": "I was taking a shower at seven yesterday.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/e90f7420.opus",
+   "ps": "ˌI wʌz tˈAkɪŋ ɐ ʃˈWəɹ æt sˈɛvən jˈɛstəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I was taking a shower.",
+   "key": "3ced772c",
+   "text": "I was taking a shower.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/3ced772c.opus",
+   "ps": "ˌI wʌz tˈAkɪŋ ɐ ʃˈWəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "I was having a shower.",
+   "key": "cf57b725",
+   "text": "I was having a shower.",
+   "file": "audio/s/jn-8-eng-b-lixia-mid-2025/cf57b725.opus",
+   "ps": "ˌI wʌz hˈævɪŋ ɐ ʃˈWəɹ ."
+  }
+ ]
+}

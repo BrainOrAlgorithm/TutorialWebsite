@@ -1,0 +1,3248 @@
+{
+ "id": "jn-9-eng-b-tianqiao-ym1-2024",
+ "unknown": [
+  "Stanford=stˈænfəɹd"
+ ],
+ "items": [
+  {
+   "kind": "w",
+   "w": "website",
+   "pos": "n.",
+   "key": "website",
+   "text": "website.",
+   "ps": "wˈɛbsˌIt .",
+   "file": "audio/w/website.opus"
+  },
+  {
+   "kind": "w",
+   "w": "product",
+   "pos": "n.",
+   "key": "product",
+   "text": "product.",
+   "ps": "pɹˈɑdˌʌkt .",
+   "file": "audio/w/product.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teapot",
+   "pos": "n.",
+   "key": "teapot",
+   "text": "teapot.",
+   "ps": "tˈipˌɑt .",
+   "file": "audio/w/teapot.opus"
+  },
+  {
+   "kind": "w",
+   "w": "delivery",
+   "pos": "n.",
+   "key": "delivery",
+   "text": "delivery.",
+   "ps": "dəlˈɪvəɹi .",
+   "file": "audio/w/delivery.opus"
+  },
+  {
+   "kind": "w",
+   "w": "workday",
+   "pos": "n.",
+   "key": "workday",
+   "text": "workday.",
+   "ps": "wˈɜɹkdˌA .",
+   "file": "audio/w/workday.opus"
+  },
+  {
+   "kind": "w",
+   "w": "payment",
+   "pos": "n.",
+   "key": "payment",
+   "text": "payment.",
+   "ps": "pˈAmᵊnt .",
+   "file": "audio/w/payment.opus"
+  },
+  {
+   "kind": "w",
+   "w": "quality",
+   "pos": "n.",
+   "key": "quality",
+   "text": "quality.",
+   "ps": "kwˈɑləTi .",
+   "file": "audio/w/quality.opus"
+  },
+  {
+   "kind": "w",
+   "w": "handbag",
+   "pos": "n.",
+   "key": "handbag",
+   "text": "handbag.",
+   "ps": "hˈændbˌæɡ .",
+   "file": "audio/w/handbag.opus"
+  },
+  {
+   "kind": "w",
+   "w": "designer",
+   "pos": "n.",
+   "key": "designer",
+   "text": "designer.",
+   "ps": "dəzˈInəɹ .",
+   "file": "audio/w/designer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "style",
+   "pos": "n.",
+   "key": "style",
+   "text": "style.",
+   "ps": "stˈIl .",
+   "file": "audio/w/style.opus"
+  },
+  {
+   "kind": "w",
+   "w": "20% off",
+   "pos": "phr.",
+   "key": "20-off~2185aa07",
+   "text": "20% off.",
+   "ps": "twˈɛnti pəɹsˈɛnt ˈɔf .",
+   "file": "audio/w/20-off~2185aa07.opus"
+  },
+  {
+   "kind": "w",
+   "w": "basket",
+   "pos": "n.",
+   "key": "basket",
+   "text": "basket.",
+   "ps": "bˈæskət .",
+   "file": "audio/w/basket.opus"
+  },
+  {
+   "kind": "w",
+   "w": "button",
+   "pos": "n.",
+   "key": "button",
+   "text": "button.",
+   "ps": "bˈʌtᵊn .",
+   "file": "audio/w/button.opus"
+  },
+  {
+   "kind": "w",
+   "w": "all kinds of",
+   "pos": "phr.",
+   "key": "all-kinds-of",
+   "text": "all kinds of.",
+   "ps": "ˈɔl kˈIndz ʌv .",
+   "file": "audio/w/all-kinds-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "dye",
+   "pos": "v.",
+   "key": "dye",
+   "text": "dye.",
+   "ps": "dˈI .",
+   "file": "audio/w/dye.opus"
+  },
+  {
+   "kind": "w",
+   "w": "stream",
+   "pos": "n.",
+   "key": "stream",
+   "text": "stream.",
+   "ps": "stɹˈim .",
+   "file": "audio/w/stream.opus"
+  },
+  {
+   "kind": "w",
+   "w": "through",
+   "pos": "prep.",
+   "key": "through",
+   "text": "through.",
+   "ps": "θɹˈu .",
+   "file": "audio/w/through.opus"
+  },
+  {
+   "kind": "w",
+   "w": "desert",
+   "pos": "n.",
+   "key": "desert",
+   "text": "desert.",
+   "ps": "dˈɛzəɹt .",
+   "file": "audio/w/desert.opus"
+  },
+  {
+   "kind": "w",
+   "w": "go through",
+   "pos": "phr.",
+   "key": "go-through",
+   "text": "go through.",
+   "ps": "ɡˌO θɹˈu .",
+   "file": "audio/w/go-through.opus"
+  },
+  {
+   "kind": "w",
+   "w": "disappear",
+   "pos": "v.",
+   "key": "disappear",
+   "text": "disappear.",
+   "ps": "dˌɪsəpˈɪɹ .",
+   "file": "audio/w/disappear.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fail",
+   "pos": "v.",
+   "key": "fail",
+   "text": "fail.",
+   "ps": "fˈAl .",
+   "file": "audio/w/fail.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ocean",
+   "pos": "n.",
+   "key": "ocean",
+   "text": "ocean.",
+   "ps": "ˈOʃən .",
+   "file": "audio/w/ocean.opus"
+  },
+  {
+   "kind": "w",
+   "w": "breeze",
+   "pos": "n.",
+   "key": "breeze",
+   "text": "breeze.",
+   "ps": "bɹˈiz .",
+   "file": "audio/w/breeze.opus"
+  },
+  {
+   "kind": "w",
+   "w": "so can ...",
+   "pos": "phr.",
+   "key": "so-can~f3c3870b",
+   "text": "so can.",
+   "ps": "sˌO kˈæn .",
+   "file": "audio/w/so-can~f3c3870b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "give up",
+   "pos": "phr.",
+   "key": "give-up",
+   "text": "give up.",
+   "ps": "ɡˈɪv ˌʌp .",
+   "file": "audio/w/give-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "evaporate",
+   "pos": "v.",
+   "key": "evaporate",
+   "text": "evaporate.",
+   "ps": "əvˈæpəɹˌAt .",
+   "file": "audio/w/evaporate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "accept",
+   "pos": "v.",
+   "key": "accept",
+   "text": "accept.",
+   "ps": "æksˈɛpt .",
+   "file": "audio/w/accept.opus"
+  },
+  {
+   "kind": "w",
+   "w": "vapor",
+   "pos": "n.",
+   "key": "vapor",
+   "text": "vapor.",
+   "ps": "vˈApəɹ .",
+   "file": "audio/w/vapor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "form",
+   "pos": "v.",
+   "key": "form",
+   "text": "form.",
+   "ps": "fˈɔɹm .",
+   "file": "audio/w/form.opus"
+  },
+  {
+   "kind": "w",
+   "w": "nature",
+   "pos": "n.",
+   "key": "nature",
+   "text": "nature.",
+   "ps": "nˈAʧəɹ .",
+   "file": "audio/w/nature.opus"
+  },
+  {
+   "kind": "w",
+   "w": "stage",
+   "pos": "n.",
+   "key": "stage",
+   "text": "stage.",
+   "ps": "stˈAʤ .",
+   "file": "audio/w/stage.opus"
+  },
+  {
+   "kind": "w",
+   "w": "course",
+   "pos": "n.",
+   "key": "course",
+   "text": "course.",
+   "ps": "kˈɔɹs .",
+   "file": "audio/w/course.opus"
+  },
+  {
+   "kind": "w",
+   "w": "head for",
+   "pos": "phr.",
+   "key": "head-for",
+   "text": "head for.",
+   "ps": "hˈɛd fɔɹ .",
+   "file": "audio/w/head-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "possibility",
+   "pos": "n.",
+   "key": "possibility",
+   "text": "possibility.",
+   "ps": "pˌɑsəbˈɪləTi .",
+   "file": "audio/w/possibility.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cool ... down",
+   "pos": "phr.",
+   "key": "cool-down~75071746",
+   "text": "cool something down.",
+   "ps": "kˈul sˈʌmθˌɪŋ dˌWn .",
+   "file": "audio/w/cool-down~75071746.opus"
+  },
+  {
+   "kind": "w",
+   "w": "up to",
+   "pos": "phr.",
+   "key": "up-to",
+   "text": "up to.",
+   "ps": "ˈʌp tu .",
+   "file": "audio/w/up-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thanks to",
+   "pos": "phr.",
+   "key": "thanks-to",
+   "text": "thanks to.",
+   "ps": "θˈæŋks tu .",
+   "file": "audio/w/thanks-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come true",
+   "pos": "phr.",
+   "key": "come-true",
+   "text": "come true.",
+   "ps": "kˈʌm tɹˈu .",
+   "file": "audio/w/come-true.opus"
+  },
+  {
+   "kind": "w",
+   "w": "inventor",
+   "pos": "n.",
+   "key": "inventor",
+   "text": "inventor.",
+   "ps": "ɪnvˈɛntəɹ .",
+   "file": "audio/w/inventor.opus"
+  },
+  {
+   "kind": "w",
+   "w": "textile",
+   "pos": "n.",
+   "key": "textile",
+   "text": "textile.",
+   "ps": "tˈɛkstˌIl .",
+   "file": "audio/w/textile.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take in",
+   "pos": "phr.",
+   "key": "take-in",
+   "text": "take in.",
+   "ps": "tˈAk ˈɪn .",
+   "file": "audio/w/take-in.opus"
+  },
+  {
+   "kind": "w",
+   "w": "send out",
+   "pos": "phr.",
+   "key": "send-out",
+   "text": "send out.",
+   "ps": "sˈɛnd ˈWt .",
+   "file": "audio/w/send-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "radiative cooling",
+   "pos": "n.",
+   "key": "radiative-cooling",
+   "text": "radiative cooling.",
+   "ps": "ɹˈAdiəTɪv kˈulɪŋ .",
+   "file": "audio/w/radiative-cooling.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in fact",
+   "pos": "phr.",
+   "key": "in-fact",
+   "text": "in fact.",
+   "ps": "ɪn fˈækt .",
+   "file": "audio/w/in-fact.opus"
+  },
+  {
+   "kind": "w",
+   "w": "succeed in doing",
+   "pos": "phr.",
+   "key": "succeed-in-doing",
+   "text": "succeed in doing.",
+   "ps": "səksˈid ɪn dˈuɪŋ .",
+   "file": "audio/w/succeed-in-doing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "directly",
+   "pos": "adv.",
+   "key": "directly",
+   "text": "directly.",
+   "ps": "dəɹˈɛktli .",
+   "file": "audio/w/directly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "brand",
+   "pos": "n.",
+   "key": "brand",
+   "text": "brand.",
+   "ps": "bɹˈænd .",
+   "file": "audio/w/brand.opus"
+  },
+  {
+   "kind": "w",
+   "w": "predict",
+   "pos": "v.",
+   "key": "predict",
+   "text": "predict.",
+   "ps": "pɹidˈɪkt .",
+   "file": "audio/w/predict.opus"
+  },
+  {
+   "kind": "w",
+   "w": "increase",
+   "pos": "v.",
+   "key": "increase_v",
+   "text": "increase.",
+   "ps": "ɪnkɹˈis .",
+   "file": "audio/w/increase_v.opus"
+  },
+  {
+   "kind": "w",
+   "w": "mass production",
+   "pos": "n.",
+   "key": "mass-production",
+   "text": "mass production.",
+   "ps": "mˈæs pɹədˈʌkʃən .",
+   "file": "audio/w/mass-production.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sportsman",
+   "pos": "n.",
+   "key": "sportsman",
+   "text": "sportsman.",
+   "ps": "spˈɔɹtsmən .",
+   "file": "audio/w/sportsman.opus"
+  },
+  {
+   "kind": "w",
+   "w": "deal with",
+   "pos": "phr.",
+   "key": "deal-with",
+   "text": "deal with.",
+   "ps": "dˈil wɪð .",
+   "file": "audio/w/deal-with.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come to an end",
+   "pos": "phr.",
+   "key": "come-to-an-end",
+   "text": "come to an end.",
+   "ps": "kˈʌm tə ɐn ˈɛnd .",
+   "file": "audio/w/come-to-an-end.opus"
+  },
+  {
+   "kind": "w",
+   "w": "global",
+   "pos": "adj.",
+   "key": "global",
+   "text": "global.",
+   "ps": "ɡlˈObᵊl .",
+   "file": "audio/w/global.opus"
+  },
+  {
+   "kind": "w",
+   "w": "observance",
+   "pos": "n.",
+   "key": "observance",
+   "text": "observance.",
+   "ps": "əbzˈɜɹvᵊns .",
+   "file": "audio/w/observance.opus"
+  },
+  {
+   "kind": "w",
+   "w": "first aid",
+   "pos": "n.",
+   "key": "first-aid",
+   "text": "first aid.",
+   "ps": "fˈɜɹst ˈAd .",
+   "file": "audio/w/first-aid.opus"
+  },
+  {
+   "kind": "w",
+   "w": "introduce",
+   "pos": "v.",
+   "key": "introduce",
+   "text": "introduce.",
+   "ps": "ˌɪntɹədˈus .",
+   "file": "audio/w/introduce.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ever since",
+   "pos": "phr.",
+   "key": "ever-since",
+   "text": "ever since.",
+   "ps": "ˈɛvəɹ sˈɪns .",
+   "file": "audio/w/ever-since.opus"
+  },
+  {
+   "kind": "w",
+   "w": "organize",
+   "pos": "v.",
+   "key": "organize",
+   "text": "organize.",
+   "ps": "ˈɔɹɡənˌIz .",
+   "file": "audio/w/organize.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ceremony",
+   "pos": "n.",
+   "key": "ceremony",
+   "text": "ceremony.",
+   "ps": "sˈɛɹəmˌOni .",
+   "file": "audio/w/ceremony.opus"
+  },
+  {
+   "kind": "w",
+   "w": "response",
+   "pos": "n.",
+   "key": "response",
+   "text": "response.",
+   "ps": "ɹəspˈɑns .",
+   "file": "audio/w/response.opus"
+  },
+  {
+   "kind": "w",
+   "w": "focus on",
+   "pos": "phr.",
+   "key": "focus-on",
+   "text": "focus on.",
+   "ps": "fˈOkəs ˌɔn .",
+   "file": "audio/w/focus-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "involve",
+   "pos": "v.",
+   "key": "involve",
+   "text": "involve.",
+   "ps": "ɪnvˈɑlv .",
+   "file": "audio/w/involve.opus"
+  },
+  {
+   "kind": "w",
+   "w": "injure",
+   "pos": "v.",
+   "key": "injure",
+   "text": "injure.",
+   "ps": "ˈɪnʤəɹ .",
+   "file": "audio/w/injure.opus"
+  },
+  {
+   "kind": "w",
+   "w": "primary",
+   "pos": "adj.",
+   "key": "primary",
+   "text": "primary.",
+   "ps": "pɹˈImˌɛɹi .",
+   "file": "audio/w/primary.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pedestrian",
+   "pos": "n.",
+   "key": "pedestrian",
+   "text": "pedestrian.",
+   "ps": "pədˈɛstɹiən .",
+   "file": "audio/w/pedestrian.opus"
+  },
+  {
+   "kind": "w",
+   "w": "helmet",
+   "pos": "n.",
+   "key": "helmet",
+   "text": "helmet.",
+   "ps": "hˈɛlmət .",
+   "file": "audio/w/helmet.opus"
+  },
+  {
+   "kind": "w",
+   "w": "reduce",
+   "pos": "v.",
+   "key": "reduce",
+   "text": "reduce.",
+   "ps": "ɹədˈus .",
+   "file": "audio/w/reduce.opus"
+  },
+  {
+   "kind": "w",
+   "w": "risk",
+   "pos": "n.",
+   "key": "risk",
+   "text": "risk.",
+   "ps": "ɹˈɪsk .",
+   "file": "audio/w/risk.opus"
+  },
+  {
+   "kind": "w",
+   "w": "seat belt",
+   "pos": "n.",
+   "key": "seat-belt",
+   "text": "seat belt.",
+   "ps": "sˈit bˈɛlt .",
+   "file": "audio/w/seat-belt.opus"
+  },
+  {
+   "kind": "w",
+   "w": "passenger",
+   "pos": "n.",
+   "key": "passenger",
+   "text": "passenger.",
+   "ps": "pˈæsᵊnʤəɹ .",
+   "file": "audio/w/passenger.opus"
+  },
+  {
+   "kind": "w",
+   "w": "lack of",
+   "pos": "phr.",
+   "key": "lack-of",
+   "text": "lack of.",
+   "ps": "lˈæk ʌv .",
+   "file": "audio/w/lack-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "oxygen",
+   "pos": "n.",
+   "key": "oxygen",
+   "text": "oxygen.",
+   "ps": "ˈɑksəʤᵊn .",
+   "file": "audio/w/oxygen.opus"
+  },
+  {
+   "kind": "w",
+   "w": "victim",
+   "pos": "n.",
+   "key": "victim",
+   "text": "victim.",
+   "ps": "vˈɪktəm .",
+   "file": "audio/w/victim.opus"
+  },
+  {
+   "kind": "w",
+   "w": "rank",
+   "pos": "v.",
+   "key": "rank",
+   "text": "rank.",
+   "ps": "ɹˈæŋk .",
+   "file": "audio/w/rank.opus"
+  },
+  {
+   "kind": "w",
+   "w": "position",
+   "pos": "n.",
+   "key": "position",
+   "text": "position.",
+   "ps": "pəzˈɪʃən .",
+   "file": "audio/w/position.opus"
+  },
+  {
+   "kind": "w",
+   "w": "consist of",
+   "pos": "phr.",
+   "key": "consist-of",
+   "text": "consist of.",
+   "ps": "kˈɑnsˌɪst ʌv .",
+   "file": "audio/w/consist-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "interactive",
+   "pos": "adj.",
+   "key": "interactive",
+   "text": "interactive.",
+   "ps": "ˌɪntəɹˈæktɪv .",
+   "file": "audio/w/interactive.opus"
+  },
+  {
+   "kind": "w",
+   "w": "quiz",
+   "pos": "n.",
+   "key": "quiz",
+   "text": "quiz.",
+   "ps": "kwˈɪz .",
+   "file": "audio/w/quiz.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in case of",
+   "pos": "phr.",
+   "key": "in-case-of",
+   "text": "in case of.",
+   "ps": "ɪn kˈAs ʌv .",
+   "file": "audio/w/in-case-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "evaluate",
+   "pos": "v.",
+   "key": "evaluate",
+   "text": "evaluate.",
+   "ps": "əvˈæljʊˌAt .",
+   "file": "audio/w/evaluate.opus"
+  },
+  {
+   "kind": "w",
+   "w": "vital",
+   "pos": "adj.",
+   "key": "vital",
+   "text": "vital.",
+   "ps": "vˈITᵊl .",
+   "file": "audio/w/vital.opus"
+  },
+  {
+   "kind": "w",
+   "w": "regulation",
+   "pos": "n.",
+   "key": "regulation",
+   "text": "regulation.",
+   "ps": "ɹˌɛɡjəlˈAʃən .",
+   "file": "audio/w/regulation.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fasten",
+   "pos": "v.",
+   "key": "fasten",
+   "text": "fasten.",
+   "ps": "fˈæsᵊn .",
+   "file": "audio/w/fasten.opus"
+  },
+  {
+   "kind": "w",
+   "w": "prevent",
+   "pos": "v.",
+   "key": "prevent",
+   "text": "prevent.",
+   "ps": "pɹivˈɛnt .",
+   "file": "audio/w/prevent.opus"
+  },
+  {
+   "kind": "w",
+   "w": "click",
+   "pos": "v.",
+   "key": "click",
+   "text": "click.",
+   "ps": "klˈɪk .",
+   "file": "audio/w/click.opus"
+  },
+  {
+   "kind": "w",
+   "w": "blueprint",
+   "pos": "n.",
+   "key": "blueprint",
+   "text": "blueprint.",
+   "ps": "blˈupɹˌɪnt .",
+   "file": "audio/w/blueprint.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in general",
+   "pos": "phr.",
+   "key": "in-general",
+   "text": "in general.",
+   "ps": "ɪn ʤˈɛnəɹəl .",
+   "file": "audio/w/in-general.opus"
+  },
+  {
+   "kind": "w",
+   "w": "complex",
+   "pos": "adj.",
+   "key": "complex",
+   "text": "complex.",
+   "ps": "kˈɑmplˌɛks .",
+   "file": "audio/w/complex.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fit",
+   "pos": "v.",
+   "key": "fit",
+   "text": "fit.",
+   "ps": "fˈɪt .",
+   "file": "audio/w/fit.opus"
+  },
+  {
+   "kind": "w",
+   "w": "influence",
+   "pos": "v.",
+   "key": "influence",
+   "text": "influence.",
+   "ps": "ˈɪnflʊəns .",
+   "file": "audio/w/influence.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fantastic",
+   "pos": "adj.",
+   "key": "fantastic",
+   "text": "fantastic.",
+   "ps": "fæntˈæstɪk .",
+   "file": "audio/w/fantastic.opus"
+  },
+  {
+   "kind": "w",
+   "w": "except for",
+   "pos": "phr.",
+   "key": "except-for",
+   "text": "except for.",
+   "ps": "ɪksˈɛpt fɔɹ .",
+   "file": "audio/w/except-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "unique",
+   "pos": "adj.",
+   "key": "unique",
+   "text": "unique.",
+   "ps": "jˌunˈik .",
+   "file": "audio/w/unique.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cause",
+   "pos": "v.",
+   "key": "cause",
+   "text": "cause.",
+   "ps": "kˈɔz .",
+   "file": "audio/w/cause.opus"
+  },
+  {
+   "kind": "w",
+   "w": "copy",
+   "pos": "n.",
+   "key": "copy",
+   "text": "copy.",
+   "ps": "kˈɑpi .",
+   "file": "audio/w/copy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pattern",
+   "pos": "n.",
+   "key": "pattern",
+   "text": "pattern.",
+   "ps": "pˈæTəɹn .",
+   "file": "audio/w/pattern.opus"
+  },
+  {
+   "kind": "w",
+   "w": "identify",
+   "pos": "v.",
+   "key": "identify",
+   "text": "identify.",
+   "ps": "IdˈɛntəfˌI .",
+   "file": "audio/w/identify.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be related to",
+   "pos": "phr.",
+   "key": "be-related-to",
+   "text": "be related to.",
+   "ps": "bi ɹəlˈATᵻd tu .",
+   "file": "audio/w/be-related-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "billion",
+   "pos": "num.",
+   "key": "billion",
+   "text": "billion.",
+   "ps": "bˈɪljən .",
+   "file": "audio/w/billion.opus"
+  },
+  {
+   "kind": "w",
+   "w": "instruction",
+   "pos": "n.",
+   "key": "instruction",
+   "text": "instruction.",
+   "ps": "ɪnstɹˈʌkʃən .",
+   "file": "audio/w/instruction.opus"
+  },
+  {
+   "kind": "w",
+   "w": "salad",
+   "pos": "n.",
+   "key": "salad",
+   "text": "salad.",
+   "ps": "sˈæləd .",
+   "file": "audio/w/salad.opus"
+  },
+  {
+   "kind": "w",
+   "w": "perfect",
+   "pos": "adj.",
+   "key": "perfect",
+   "text": "perfect.",
+   "ps": "pˈɜɹfəkt .",
+   "file": "audio/w/perfect.opus"
+  },
+  {
+   "kind": "w",
+   "w": "boiled egg",
+   "pos": "n.",
+   "key": "boiled-egg",
+   "text": "boiled egg.",
+   "ps": "bˈYld ˈɛɡ .",
+   "file": "audio/w/boiled-egg.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fried egg",
+   "pos": "n.",
+   "key": "fried-egg",
+   "text": "fried egg.",
+   "ps": "fɹˈId ˈɛɡ .",
+   "file": "audio/w/fried-egg.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be good at",
+   "pos": "phr.",
+   "key": "be-good-at",
+   "text": "be good at.",
+   "ps": "bi ɡˈʊd æt .",
+   "file": "audio/w/be-good-at.opus"
+  },
+  {
+   "kind": "w",
+   "w": "pancake",
+   "pos": "n.",
+   "key": "pancake",
+   "text": "pancake.",
+   "ps": "pˈænkˌAk .",
+   "file": "audio/w/pancake.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sandwich",
+   "pos": "n.",
+   "key": "sandwich",
+   "text": "sandwich.",
+   "ps": "sˈændwˌɪʧ .",
+   "file": "audio/w/sandwich.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be born",
+   "pos": "phr.",
+   "key": "be-born",
+   "text": "be born.",
+   "ps": "bi bˈɔɹn .",
+   "file": "audio/w/be-born.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cost",
+   "pos": "v.",
+   "key": "cost",
+   "text": "cost.",
+   "ps": "kˈɔst .",
+   "file": "audio/w/cost.opus"
+  },
+  {
+   "kind": "w",
+   "w": "probably",
+   "pos": "adv.",
+   "key": "probably",
+   "text": "probably.",
+   "ps": "pɹˈɑbəbli .",
+   "file": "audio/w/probably.opus"
+  },
+  {
+   "kind": "w",
+   "w": "reply",
+   "pos": "v.",
+   "key": "reply",
+   "text": "reply.",
+   "ps": "ɹəplˈI .",
+   "file": "audio/w/reply.opus"
+  },
+  {
+   "kind": "w",
+   "w": "fool",
+   "pos": "n.",
+   "key": "fool",
+   "text": "fool.",
+   "ps": "fˈul .",
+   "file": "audio/w/fool.opus"
+  },
+  {
+   "kind": "w",
+   "w": "have a try",
+   "pos": "phr.",
+   "key": "have-a-try",
+   "text": "have a try.",
+   "ps": "hæv ɐ tɹˈI .",
+   "file": "audio/w/have-a-try.opus"
+  },
+  {
+   "kind": "w",
+   "w": "manage to do",
+   "pos": "phr.",
+   "key": "manage-to-do",
+   "text": "manage to do.",
+   "ps": "mˈænɪʤ tə dˈu .",
+   "file": "audio/w/manage-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "nod",
+   "pos": "v.",
+   "key": "nod",
+   "text": "nod.",
+   "ps": "nˈɑd .",
+   "file": "audio/w/nod.opus"
+  },
+  {
+   "kind": "w",
+   "w": "promise",
+   "pos": "v.",
+   "key": "promise",
+   "text": "promise.",
+   "ps": "pɹˈɑməs .",
+   "file": "audio/w/promise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "passer-by",
+   "pos": "n.",
+   "key": "passer-by~333baf6f",
+   "text": "passer-by.",
+   "ps": "pˈæsəɹbˌI .",
+   "file": "audio/w/passer-by~333baf6f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "excitedly",
+   "pos": "adv.",
+   "key": "excitedly",
+   "text": "excitedly.",
+   "ps": "ɪksˈITədli .",
+   "file": "audio/w/excitedly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "No way",
+   "pos": "phr.",
+   "key": "no-way~b57b45f5",
+   "text": "No way.",
+   "ps": "nˈO wˈA .",
+   "file": "audio/w/no-way~b57b45f5.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be worth",
+   "pos": "phr.",
+   "key": "be-worth",
+   "text": "be worth.",
+   "ps": "bi wˈɜɹθ .",
+   "file": "audio/w/be-worth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "argue",
+   "pos": "v.",
+   "key": "argue",
+   "text": "argue.",
+   "ps": "ˈɑɹɡju .",
+   "file": "audio/w/argue.opus"
+  },
+  {
+   "kind": "w",
+   "w": "design",
+   "pos": "n.",
+   "key": "design",
+   "text": "design.",
+   "ps": "dəzˈIn .",
+   "file": "audio/w/design.opus"
+  },
+  {
+   "kind": "w",
+   "w": "without hesitation",
+   "pos": "phr.",
+   "key": "without-hesitation",
+   "text": "without hesitation.",
+   "ps": "wɪðˈWt hˌɛzətˈAʃən .",
+   "file": "audio/w/without-hesitation.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make one's way through",
+   "pos": "phr.",
+   "key": "make-one-s-way-through~ae5e26c7",
+   "text": "make one's way through.",
+   "ps": "mˌAk wˈʌnz wˈA θɹˈu .",
+   "file": "audio/w/make-one-s-way-through~ae5e26c7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "crowd",
+   "pos": "n.",
+   "key": "crowd",
+   "text": "crowd.",
+   "ps": "kɹˈWd .",
+   "file": "audio/w/crowd.opus"
+  },
+  {
+   "kind": "w",
+   "w": "sign",
+   "pos": "v.",
+   "key": "sign",
+   "text": "sign.",
+   "ps": "sˈIn .",
+   "file": "audio/w/sign.opus"
+  },
+  {
+   "kind": "w",
+   "w": "value",
+   "pos": "n.",
+   "key": "value",
+   "text": "value.",
+   "ps": "vˈælju .",
+   "file": "audio/w/value.opus"
+  },
+  {
+   "kind": "w",
+   "w": "depend on",
+   "pos": "phr.",
+   "key": "depend-on",
+   "text": "depend on.",
+   "ps": "dəpˈɛnd ˌɔn .",
+   "file": "audio/w/depend-on.opus"
+  },
+  {
+   "kind": "w",
+   "w": "grow up",
+   "pos": "phr.",
+   "key": "grow-up",
+   "text": "grow up.",
+   "ps": "ɡɹˈO ˌʌp .",
+   "file": "audio/w/grow-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "cancer",
+   "pos": "n.",
+   "key": "cancer",
+   "text": "cancer.",
+   "ps": "kˈænsəɹ .",
+   "file": "audio/w/cancer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "realize",
+   "pos": "v.",
+   "key": "realize",
+   "text": "realize.",
+   "ps": "ɹˈiəlˌIz .",
+   "file": "audio/w/realize.opus"
+  },
+  {
+   "kind": "w",
+   "w": "post",
+   "pos": "v.",
+   "key": "post",
+   "text": "post.",
+   "ps": "pˈOst .",
+   "file": "audio/w/post.opus"
+  },
+  {
+   "kind": "w",
+   "w": "blog",
+   "pos": "n.",
+   "key": "blog",
+   "text": "blog.",
+   "ps": "blˈɑɡ .",
+   "file": "audio/w/blog.opus"
+  },
+  {
+   "kind": "w",
+   "w": "blessing",
+   "pos": "n.",
+   "key": "blessing",
+   "text": "blessing.",
+   "ps": "blˈɛsɪŋ .",
+   "file": "audio/w/blessing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "surprised",
+   "pos": "adj.",
+   "key": "surprised",
+   "text": "surprised.",
+   "ps": "səɹpɹˈIzd .",
+   "file": "audio/w/surprised.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Statue of Liberty",
+   "pos": "n.",
+   "key": "statue-of-liberty~90913671",
+   "text": "Statue of Liberty.",
+   "ps": "stˈæʧu ʌv lˈɪbəɹTi .",
+   "file": "audio/w/statue-of-liberty~90913671.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Sydney Opera House",
+   "pos": "n.",
+   "key": "sydney-opera-house~7d2c60ba",
+   "text": "Sydney Opera House.",
+   "ps": "sˈɪdni ˈɑpəɹə hˈWs .",
+   "file": "audio/w/sydney-opera-house~7d2c60ba.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Big Ben",
+   "pos": "n.",
+   "key": "big-ben~f28c227c",
+   "text": "Big Ben.",
+   "ps": "bˈɪɡ bˈɛn .",
+   "file": "audio/w/big-ben~f28c227c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "neither ... nor ...",
+   "pos": "phr.",
+   "key": "neither-nor~d86ffcff",
+   "text": "neither something nor something.",
+   "ps": "nˈiðəɹ sˈʌmθˌɪŋ nˈɔɹ sˈʌmθˌɪŋ .",
+   "file": "audio/w/neither-nor~d86ffcff.opus"
+  },
+  {
+   "kind": "w",
+   "w": "realize one's dream",
+   "pos": "",
+   "key": "realize-one-s-dream~153c8e7c",
+   "text": "realize one's dream.",
+   "ps": "ɹˈiəlˌIz wˈʌnz dɹˈim .",
+   "file": "audio/w/realize-one-s-dream~153c8e7c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "go online",
+   "pos": "",
+   "key": "go-online",
+   "text": "go online.",
+   "ps": "ɡˌO ˌɑnlˈIn .",
+   "file": "audio/w/go-online.opus"
+  },
+  {
+   "kind": "w",
+   "w": "warm wishes",
+   "pos": "",
+   "key": "warm-wishes",
+   "text": "warm wishes.",
+   "ps": "wˈɔɹm wˈɪʃᵻz .",
+   "file": "audio/w/warm-wishes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be surprised",
+   "pos": "",
+   "key": "be-surprised",
+   "text": "be surprised.",
+   "ps": "bi səɹpɹˈIzd .",
+   "file": "audio/w/be-surprised.opus"
+  },
+  {
+   "kind": "w",
+   "w": "make one's dream come true",
+   "pos": "",
+   "key": "make-one-s-dream-come-true~d3072a9e",
+   "text": "make one's dream come true.",
+   "ps": "mˌAk wˈʌnz dɹˈim kˈʌm tɹˈu .",
+   "file": "audio/w/make-one-s-dream-come-true~d3072a9e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "neither ... nor ...",
+   "pos": "",
+   "key": "neither-nor~d86ffcff",
+   "text": "neither something nor something.",
+   "ps": "nˈiðəɹ sˈʌmθˌɪŋ nˈɔɹ sˈʌmθˌɪŋ .",
+   "file": "audio/w/neither-nor~d86ffcff.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Book Exchange Fair",
+   "pos": "n.",
+   "key": "book-exchange-fair~6d9ead85",
+   "text": "Book Exchange Fair.",
+   "ps": "bˈʊk ɪksʧˈAnʤ fˈɛɹ .",
+   "file": "audio/w/book-exchange-fair~6d9ead85.opus"
+  },
+  {
+   "kind": "w",
+   "w": "square",
+   "pos": "n.",
+   "key": "square",
+   "text": "square.",
+   "ps": "skwˈɛɹ .",
+   "file": "audio/w/square.opus"
+  },
+  {
+   "kind": "w",
+   "w": "invite",
+   "pos": "v.",
+   "key": "invite",
+   "text": "invite.",
+   "ps": "ɪnvˈIt .",
+   "file": "audio/w/invite.opus"
+  },
+  {
+   "kind": "w",
+   "w": "book lover",
+   "pos": "n.",
+   "key": "book-lover",
+   "text": "book lover.",
+   "ps": "bˈʊk lˈʌvəɹ .",
+   "file": "audio/w/book-lover.opus"
+  },
+  {
+   "kind": "w",
+   "w": "proper",
+   "pos": "adj.",
+   "key": "proper",
+   "text": "proper.",
+   "ps": "pɹˈɑpəɹ .",
+   "file": "audio/w/proper.opus"
+  },
+  {
+   "kind": "w",
+   "w": "come out",
+   "pos": "phr.",
+   "key": "come-out",
+   "text": "come out.",
+   "ps": "kˈʌm ˈWt .",
+   "file": "audio/w/come-out.opus"
+  },
+  {
+   "kind": "w",
+   "w": "exchange ticket",
+   "pos": "n.",
+   "key": "exchange-ticket",
+   "text": "exchange ticket.",
+   "ps": "ɪksʧˈAnʤ tˈɪkət .",
+   "file": "audio/w/exchange-ticket.opus"
+  },
+  {
+   "kind": "w",
+   "w": "can't wait for",
+   "pos": "phr.",
+   "key": "can-t-wait-for~16dcd1e0",
+   "text": "can't wait for.",
+   "ps": "kˈænt wˈAt fɔɹ .",
+   "file": "audio/w/can-t-wait-for~16dcd1e0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "according to",
+   "pos": "phr.",
+   "key": "according-to",
+   "text": "according to.",
+   "ps": "əkˈɔɹdɪŋ tu .",
+   "file": "audio/w/according-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "survey",
+   "pos": "n.",
+   "key": "survey",
+   "text": "survey.",
+   "ps": "sˈɜɹvˌA .",
+   "file": "audio/w/survey.opus"
+  },
+  {
+   "kind": "w",
+   "w": "prefer",
+   "pos": "v.",
+   "key": "prefer",
+   "text": "prefer.",
+   "ps": "pɹifˈɜɹ .",
+   "file": "audio/w/prefer.opus"
+  },
+  {
+   "kind": "w",
+   "w": "besides",
+   "pos": "adv.",
+   "key": "besides",
+   "text": "besides.",
+   "ps": "bəsˈIdz .",
+   "file": "audio/w/besides.opus"
+  },
+  {
+   "kind": "w",
+   "w": "physical book",
+   "pos": "n.",
+   "key": "physical-book",
+   "text": "physical book.",
+   "ps": "fˈɪzəkᵊl bˈʊk .",
+   "file": "audio/w/physical-book.opus"
+  },
+  {
+   "kind": "w",
+   "w": "digital",
+   "pos": "adj.",
+   "key": "digital",
+   "text": "digital.",
+   "ps": "dˈɪʤəTᵊl .",
+   "file": "audio/w/digital.opus"
+  },
+  {
+   "kind": "w",
+   "w": "convenient",
+   "pos": "adj.",
+   "key": "convenient",
+   "text": "convenient.",
+   "ps": "kənvˈinjənt .",
+   "file": "audio/w/convenient.opus"
+  },
+  {
+   "kind": "w",
+   "w": "as for",
+   "pos": "phr.",
+   "key": "as-for",
+   "text": "as for.",
+   "ps": "æz fˈɔɹ .",
+   "file": "audio/w/as-for.opus"
+  },
+  {
+   "kind": "w",
+   "w": "focus",
+   "pos": "v.",
+   "key": "focus",
+   "text": "focus.",
+   "ps": "fˈOkəs .",
+   "file": "audio/w/focus.opus"
+  },
+  {
+   "kind": "w",
+   "w": "disturb",
+   "pos": "v.",
+   "key": "disturb",
+   "text": "disturb.",
+   "ps": "dəstˈɜɹb .",
+   "file": "audio/w/disturb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take notes",
+   "pos": "phr.",
+   "key": "take-notes",
+   "text": "take notes.",
+   "ps": "tˈAk nˈOts .",
+   "file": "audio/w/take-notes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "no matter how",
+   "pos": "phr.",
+   "key": "no-matter-how",
+   "text": "no matter how.",
+   "ps": "nˈO mˈæTəɹ hˌW .",
+   "file": "audio/w/no-matter-how.opus"
+  },
+  {
+   "kind": "w",
+   "w": "shape",
+   "pos": "v.",
+   "key": "shape",
+   "text": "shape.",
+   "ps": "ʃˈAp .",
+   "file": "audio/w/shape.opus"
+  },
+  {
+   "kind": "w",
+   "w": "according to",
+   "pos": "",
+   "key": "according-to",
+   "text": "according to.",
+   "ps": "əkˈɔɹdɪŋ tu .",
+   "file": "audio/w/according-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "prefer to do / prefer doing",
+   "pos": "",
+   "key": "prefer-to-do-prefer-doing~2af754f9",
+   "text": "prefer to do or prefer doing.",
+   "ps": "pɹifˈɜɹ tə dˈu ɔɹ pɹifˈɜɹ dˈuɪŋ .",
+   "file": "audio/w/prefer-to-do-prefer-doing~2af754f9.opus"
+  },
+  {
+   "kind": "w",
+   "w": "digital reading",
+   "pos": "",
+   "key": "digital-reading",
+   "text": "digital reading.",
+   "ps": "dˈɪʤəTᵊl ɹˈidɪŋ .",
+   "file": "audio/w/digital-reading.opus"
+  },
+  {
+   "kind": "w",
+   "w": "physical book",
+   "pos": "",
+   "key": "physical-book",
+   "text": "physical book.",
+   "ps": "fˈɪzəkᵊl bˈʊk .",
+   "file": "audio/w/physical-book.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take notes",
+   "pos": "",
+   "key": "take-notes",
+   "text": "take notes.",
+   "ps": "tˈAk nˈOts .",
+   "file": "audio/w/take-notes.opus"
+  },
+  {
+   "kind": "w",
+   "w": "open one's mind",
+   "pos": "",
+   "key": "open-one-s-mind~946fbedd",
+   "text": "open one's mind.",
+   "ps": "ˈOpᵊn wˈʌnz mˈInd .",
+   "file": "audio/w/open-one-s-mind~946fbedd.opus"
+  },
+  {
+   "kind": "w",
+   "w": "according to",
+   "pos": "prep. phr.",
+   "key": "according-to",
+   "text": "according to.",
+   "ps": "əkˈɔɹdɪŋ tu .",
+   "file": "audio/w/according-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "physical book",
+   "pos": "n. phr.",
+   "key": "physical-book",
+   "text": "physical book.",
+   "ps": "fˈɪzəkᵊl bˈʊk .",
+   "file": "audio/w/physical-book.opus"
+  },
+  {
+   "kind": "w",
+   "w": "knowledge",
+   "pos": "n.",
+   "key": "knowledge",
+   "text": "knowledge.",
+   "ps": "nˈɑləʤ .",
+   "file": "audio/w/knowledge.opus"
+  },
+  {
+   "kind": "w",
+   "w": "April",
+   "pos": "n.",
+   "key": "april~98dbac97",
+   "text": "April.",
+   "ps": "ˈApɹəl .",
+   "file": "audio/w/april~98dbac97.opus"
+  },
+  {
+   "kind": "w",
+   "w": "on the morning of",
+   "pos": "phr.",
+   "key": "on-the-morning-of",
+   "text": "on the morning of.",
+   "ps": "ˌɔn ðə mˈɔɹnɪŋ ʌv .",
+   "file": "audio/w/on-the-morning-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "publish",
+   "pos": "v.",
+   "key": "publish",
+   "text": "publish.",
+   "ps": "pˈʌblɪʃ .",
+   "file": "audio/w/publish.opus"
+  },
+  {
+   "kind": "w",
+   "w": "exchange",
+   "pos": "n. & v.",
+   "key": "exchange",
+   "text": "exchange.",
+   "ps": "ɪksʧˈAnʤ .",
+   "file": "audio/w/exchange.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ticket",
+   "pos": "n.",
+   "key": "ticket",
+   "text": "ticket.",
+   "ps": "tˈɪkət .",
+   "file": "audio/w/ticket.opus"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Welcome to Made-in-China Website for Chinese Products!",
+   "key": "2c60f513",
+   "text": "Welcome to Made-in-China Website for Chinese Products!",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/2c60f513.opus",
+   "ps": "wˈɛlkəm tə mˌAdɪnʧˈInə wˈɛbsˌIt fɔɹ ʧˌInˈiz pɹˈɑdˌʌkts !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Teapot",
+   "key": "5b853758",
+   "text": "Teapot.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/5b853758.opus",
+   "ps": "tˈipˌɑt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Color: White · Price: ￥120 · Delivery (递送) time: 10 workdays after receiving 30% payment",
+   "key": "8fff072c",
+   "text": "Color: White. Price: 120 yuan. Delivery time: 10 workdays after receiving 30% payment.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/8fff072c.opus",
+   "ps": "kˈʌləɹ : wˈIt . pɹˈIs : wˈʌn hˈʌndɹəd twˈɛnti juˈɑn . dəlˈɪvəɹi tˈIm : tˈɛn wˈɜɹkdˌAz ˈæftəɹ ɹᵻsˈivɪŋ θˈɜɹTi pəɹsˈɛnt pˈAmᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Teapots with good quality.",
+   "key": "f582af79",
+   "text": "Teapots with good quality.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/f582af79.opus",
+   "ps": "tˈipˌɑts wɪð ɡˈʊd kwˈɑləTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "And the best gift for your friends or your family.",
+   "key": "dedc9de6",
+   "text": "And the best gift for your friends or your family.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/dedc9de6.opus",
+   "ps": "ˌænd ðə bˈɛst ɡˈɪft fɔɹ jʊɹ fɹˈɛndz ɔɹ jʊɹ fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Handbag",
+   "key": "b81b6866",
+   "text": "Handbag.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/b81b6866.opus",
+   "ps": "hˈændbˌæɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Color: Black · Price: ￥280 (￥520 for two on Women's Day) · Delivery time: 7 days after payment",
+   "key": "41b1f185",
+   "text": "Color: Black. Price: 280 yuan. Delivery time: 7 days after payment.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/41b1f185.opus",
+   "ps": "kˈʌləɹ : blˈæk . pɹˈIs : tˈu hˈʌndɹəd ˈATi juˈɑn . dəlˈɪvəɹi tˈIm : sˈɛvən dˈAz ˈæftəɹ pˈAmᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "We have our own designers.",
+   "key": "4235f661",
+   "text": "We have our own designers.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/4235f661.opus",
+   "ps": "wˌi hæv ˌWəɹ ˈOn dəzˈInəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Our new styles may give you a new surprise.",
+   "key": "5e2e7caa",
+   "text": "Our new styles may give you a new surprise.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/5e2e7caa.opus",
+   "ps": "ˌWəɹ nˈu stˈIlz mˈA ɡˈɪv ju ɐ nˈu səɹpɹˈIz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "New Style Children's Bicycle",
+   "key": "432e3a34",
+   "text": "New Style Children's Bicycle.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/432e3a34.opus",
+   "ps": "nˈu stˈIl ʧˈɪldɹᵊnz bˈIsəkəl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Color: Blue · Price: ￥240 (20% off on Children's Day) · Delivery time: 5 days after payment · With a basket for children aged 3–7",
+   "key": "48829a28",
+   "text": "Color: Blue. Price: 240 yuan (20% off on Children's Day). Delivery time: 5 days after payment. With a basket for children aged 3 to 7.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/48829a28.opus",
+   "ps": "kˈʌləɹ : blˈu . pɹˈIs : tˈu hˈʌndɹəd fˈɔɹTi juˈɑn ( twˈɛnti pəɹsˈɛnt ˈɔf ˌɔn ʧˈɪldɹᵊnz dˈA ) . dəlˈɪvəɹi tˈIm : fˈIv dˈAz ˈæftəɹ pˈAmᵊnt . wˌɪð ɐ bˈæskət fɔɹ ʧˈɪldɹᵊn ˈAʤd θɹˈi tə sˈɛvən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "New Fashion Button",
+   "key": "345886c3",
+   "text": "New Fashion Button.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/345886c3.opus",
+   "ps": "nˈu fˈæʃən bˈʌtᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "Color: All kinds of colors · Price: ￥1 (￥9 for ten) · Delivery time: 3 days after payment",
+   "key": "80eb194e",
+   "text": "Color: All kinds of colors. Price: 1 yuan. Delivery time: 3 days after payment.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/80eb194e.opus",
+   "ps": "kˈʌləɹ : ˈɔl kˈIndz ʌv kˈʌləɹz . pɹˈIs : wˈʌn juˈɑn . dəlˈɪvəɹi tˈIm : θɹˈi dˈAz ˈæftəɹ pˈAmᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-a",
+   "en": "New and popular designs, and you can dye (染色) them into different colors if you like.",
+   "key": "4c1fb228",
+   "text": "New and popular designs, and you can dye them into different colors if you like.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/4c1fb228.opus",
+   "ps": "nˈu ænd pˈɑpjələɹ dəzˈInz , ænd ju kæn dˈI ðˌɛm ˈɪntu dˈɪfəɹənt kˈʌləɹz ɪf ju lˈIk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Little stream (小溪) ran down from a high mountain through many villages and forests.",
+   "key": "40402b71",
+   "text": "Little stream ran down from a high mountain through many villages and forests.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/40402b71.opus",
+   "ps": "lˈɪTᵊl stɹˈim ɹˈæn dˌWn fɹʌm ɐ hˈI mˈWntᵊn θɹu mˈɛni vˈɪlɪʤᵻz ænd fˈɔɹəsts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Then it reached a desert.",
+   "key": "2d6b0157",
+   "text": "Then it reached a desert.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/2d6b0157.opus",
+   "ps": "ðˈɛn ɪt ɹˈiʧt ɐ dˈɛzəɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "\"I went through so many difficulties. I should have no problem crossing the desert,\" she thought.",
+   "key": "b0a06696",
+   "text": "\"I went through so many difficulties. I should have no problem crossing the desert,\" she thought.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/b0a06696.opus",
+   "ps": "“ ˌI wˈɛnt θɹu sˌO mˈɛni dˈɪfəkəltiz . ˌI ʃˌʊd hæv nˈO pɹˈɑbləm kɹˈɔsɪŋ ðə dˈɛzəɹt , ” ʃi θˈɔt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "As she started, she found herself slowly disappearing into the sand.",
+   "key": "42189089",
+   "text": "As she started, she found herself slowly disappearing into the sand.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/42189089.opus",
+   "ps": "ˌæz ʃi stˈɑɹTᵻd , ʃi fˈWnd həɹsˈɛlf slˈOli dˌɪsəpˈɪɹɪŋ ˈɪntu ðə sˈænd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "After many tries, she still failed.",
+   "key": "b317e4de",
+   "text": "After many tries, she still failed.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/b317e4de.opus",
+   "ps": "ˈæftəɹ mˈɛni tɹˈIz , ʃi stˈɪl fˈAld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "\"Maybe I can't reach the ocean,\" she said sadly to herself.",
+   "key": "518bc9d5",
+   "text": "\"Maybe I can't reach the ocean,\" she said sadly to herself.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/518bc9d5.opus",
+   "ps": "“ mˈAbi ˌI kˈænt ɹˈiʧ ði ˈOʃən , ” ʃi sˈɛd sˈædli tə həɹsˈɛlf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "At this time, a deep voice said, \"If a breeze (微风) can cross the desert, so can a river.\"",
+   "key": "439a217d",
+   "text": "At this time, a deep voice said, \"If a breeze can cross the desert, so can a river.\"",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/439a217d.opus",
+   "ps": "ˌæt ðɪs tˈIm , ɐ dˈip vˈYs sˈɛd , “ ˌɪf ɐ bɹˈiz kæn kɹˈɔs ðə dˈɛzəɹt , sˌO kæn ɐ ɹˈɪvəɹ . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "It was the voice of the desert.",
+   "key": "88f13bcf",
+   "text": "It was the voice of the desert.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/88f13bcf.opus",
+   "ps": "ˌɪt wʌz ðə vˈYs ʌv ðə dˈɛzəɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "But the little stream answered, \"That's because a breeze can fly, but I cannot.\"",
+   "key": "5113e007",
+   "text": "But the little stream answered, \"That's because a breeze can fly, but I cannot.\"",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/5113e007.opus",
+   "ps": "bˌʌt ðə lˈɪTᵊl stɹˈim ˈænsəɹd , “ ðˈæts bəkˈʌz ɐ bɹˈiz kæn flˈI , bˌʌt ˌI kənˈɑt . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "\"That's because you can't give up what you are.",
+   "key": "5a6b69d5",
+   "text": "\"That's because you can't give up what you are.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/5a6b69d5.opus",
+   "ps": "“ ðˈæts bəkˈʌz ju kˈænt ɡˈɪv ˌʌp wˌʌt ju ɑɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Let yourself evaporate (蒸发) into the breeze, and it can take you across,\" said the desert.",
+   "key": "8c9cac34",
+   "text": "Let yourself evaporate into the breeze, and it can take you across,\" said the desert.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/8c9cac34.opus",
+   "ps": "lˈɛt jəɹsˈɛlf əvˈæpəɹˌAt ˈɪntu ðə bɹˈiz , ænd ɪt kæn tˈAk ju əkɹˈɔs , ” sˈɛd ðə dˈɛzəɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "\"Give up what I am now?",
+   "key": "f18d97f1",
+   "text": "\"Give up what I am now?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/f18d97f1.opus",
+   "ps": "“ ɡˈɪv ˌʌp wˌʌt ˌI ɐm nˈW ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "No! No!\"",
+   "key": "3a615d1b",
+   "text": "No! No!\"",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/3a615d1b.opus",
+   "ps": "nˈO ! nˈO ! ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "The little stream could not accept this idea.",
+   "key": "63c627d3",
+   "text": "The little stream could not accept this idea.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/63c627d3.opus",
+   "ps": "ðə lˈɪTᵊl stɹˈim kʊd nˌɑt æksˈɛpt ðɪs Idˈiə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "\"The breeze can carry the vapor (水蒸气) across the desert and let it leave as rain.",
+   "key": "d46da28b",
+   "text": "\"The breeze can carry the vapor across the desert and let it leave as rain.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/d46da28b.opus",
+   "ps": "“ ðə bɹˈiz kæn kˈɛɹi ðə vˈApəɹ əkɹˈɔs ðə dˈɛzəɹt ænd lˈɛt ɪt lˈiv æz ɹˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "The rain will form a river again,\" said the desert. \"And whether you're a river or vapor, your nature never changes.\"",
+   "key": "f19d8f6c",
+   "text": "The rain will form a river again,\" said the desert. \"And whether you're a river or vapor, your nature never changes.\"",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/f19d8f6c.opus",
+   "ps": "ðə ɹˈAn wɪl fˈɔɹm ɐ ɹˈɪvəɹ əɡˈɛn , ” sˈɛd ðə dˈɛzəɹt . “ ˌænd wˈɛðəɹ jʊɹ ɐ ɹˈɪvəɹ ɔɹ vˈApəɹ , jʊɹ nˈAʧəɹ nˈɛvəɹ ʧˈAnʤᵻz . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "Hearing this, the little stream went into the open arms of the breeze.",
+   "key": "6926cb39",
+   "text": "Hearing this, the little stream went into the open arms of the breeze.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/6926cb39.opus",
+   "ps": "hˈɪɹɪŋ ðˈɪs , ðə lˈɪTᵊl stɹˈim wˈɛnt ˈɪntu ði ˈOpᵊn ˈɑɹmz ʌv ðə bɹˈiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "It carried her to the next stage of her life.",
+   "key": "505540de",
+   "text": "It carried her to the next stage of her life.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/505540de.opus",
+   "ps": "ˌɪt kˈɛɹid hɜɹ tə ðə nˈɛkst stˈAʤ ʌv hɜɹ lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "The course of our lives is like the experience of the little stream.",
+   "key": "7ed1a5d9",
+   "text": "The course of our lives is like the experience of the little stream.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/7ed1a5d9.opus",
+   "ps": "ðə kˈɔɹs ʌv ˌWəɹ lˈIvz ɪz lˈIk ði ɪkspˈɪɹiəns ʌv ðə lˈɪTᵊl stɹˈim ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-b",
+   "en": "If you want to go through difficulties in your life to head for success, you should also change the way you are.",
+   "key": "5a8c47c1",
+   "text": "If you want to go through difficulties in your life to head for success, you should also change the way you are.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/5a8c47c1.opus",
+   "ps": "ˌɪf ju wˈɑnt tə ɡˌO θɹu dˈɪfəkəltiz ɪn jʊɹ lˈIf tə hˈɛd fɔɹ səksˈɛs , ju ʃˌʊd ˈɔlsO ʧˈAnʤ ðə wˈA ju ɑɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Have you ever thought about the possibility that your simple T-shirt could cool you down by up to 5℃ on hot summer days?",
+   "key": "4e4391ec",
+   "text": "Have you ever thought about the possibility that your simple T-shirt could cool you down by up to 5 degrees Celsius on hot summer days?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/4e4391ec.opus",
+   "ps": "hˌæv ju ˈɛvəɹ θˈɔt əbˈWt ðə pˌɑsəbˈɪləTi ðæt jʊɹ sˈɪmpəl tˈiʃˌɜɹt kʊd kˈul ju dˌWn bI ˌʌp tə fˈIv dəɡɹˈiz sˈɛlsiəs ˌɔn hˈɑt sˈʌməɹ dˈAz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Thanks to a recent invention, it will probably come true.",
+   "key": "a592dc15",
+   "text": "Thanks to a recent invention, it will probably come true.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/a592dc15.opus",
+   "ps": "θˈæŋks tə ɐ ɹˈisᵊnt ɪnvˈɛnʃən , ɪt wɪl pɹˈɑbəbli kˈʌm tɹˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "The amazing invention helps people feel comfortable and fresh in the outdoors on hot days.",
+   "key": "a188c815",
+   "text": "The amazing invention helps people feel comfortable and fresh in the outdoors on hot days.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/a188c815.opus",
+   "ps": "ði əmˈAzɪŋ ɪnvˈɛnʃən hˈɛlps pˈipᵊl fˈil kˈʌmfəɹTəbᵊl ænd fɹˈɛʃ ɪn ði ˌWtdˈɔɹz ˌɔn hˈɑt dˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Its inventors, engineers Ma Yaoguang and Tao Guangming in China, had a completely fantastic way. They made a special textile.",
+   "key": "e4b05b12",
+   "text": "Its inventors, engineers Ma Yaoguang and Tao Guangming in China, had a completely fantastic way. They made a special textile.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/e4b05b12.opus",
+   "ps": "ˌɪts ɪnvˈɛntəɹz , ˌɛnʤənˈɪɹz mˈɑ jˌWɡwˈɑŋ ænd tˈW ɡwˌɑŋmˈiŋ ɪn ʧˈInə , hæd ɐ kəmplˈitli fæntˈæstɪk wˈA . ðˌA mˌAd ɐ spˈɛʃᵊl tˈɛkstˌIl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "It can take in body heat and send out its energy into space.",
+   "key": "2e9a500d",
+   "text": "It can take in body heat and send out its energy into space.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/2e9a500d.opus",
+   "ps": "ˌɪt kæn tˈAk ˈɪn bˈɑdi hˈit ænd sˈɛnd ˈWt ɪts ˈɛnəɹʤi ˈɪntu spˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "This textile cools both the objects and the area around them through radiative cooling (辐射冷却).",
+   "key": "315275f1",
+   "text": "This textile cools both the objects and the area around them through radiative cooling.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/315275f1.opus",
+   "ps": "ðˌɪs tˈɛkstˌIl kˈulz bˈOθ ði ˈɑbʤəkts ænd ði ˈɛɹiə əɹˈWnd ðˌɛm θɹu ɹˈAdiəTɪv kˈulɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "This means that even when it looks like you are wearing a common shirt, you are in fact wearing something that works like a mirror.",
+   "key": "b3b980f5",
+   "text": "This means that even when it looks like you are wearing a common shirt, you are in fact wearing something that works like a mirror.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/b3b980f5.opus",
+   "ps": "ðˌɪs mˈinz ðæt ˈivən wˌɛn ɪt lˈʊks lˈIk ju ɑɹ wˈɛɹɪŋ ɐ kˈɑmən ʃˈɜɹt , ju ɑɹ ɪn fˈækt wˈɛɹɪŋ sˈʌmθˌɪŋ ðæt wˈɜɹks lˈIk ɐ mˈɪɹəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Research at Stanford University had already succeeded in cooling the wearers by 3℃, but this invention was not good enough.",
+   "key": "e5cc057b",
+   "text": "Research at Stanford University had already succeeded in cooling the wearers by 3 degrees Celsius, but this invention was not good enough.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/e5cc057b.opus",
+   "ps": "ɹˈisˌɜɹʧ æt stˈænfəɹd jˌunəvˈɜɹsəTi hæd ˌɔlɹˈɛdi səksˈidᵻd ɪn kˈulɪŋ ðə wˈɛɹəɹz bI θɹˈi dəɡɹˈiz sˈɛlsiəs , bˌʌt ðɪs ɪnvˈɛnʃən wʌz nˌɑt ɡˈʊd ɪnˈʌf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "So researchers still need to test the new invention to decide how well it works while the wearers are standing or walking, and not directly facing the sky, like in their research.",
+   "key": "3a7a2a1e",
+   "text": "So researchers still need to test the new invention to decide how well it works while the wearers are standing or walking, and not directly facing the sky, like in their research.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/3a7a2a1e.opus",
+   "ps": "sˌO ɹəsˈɜɹʧəɹz stˈɪl nˈid tə tˈɛst ðə nˈu ɪnvˈɛnʃən tə dəsˈId hˌW wˈɛl ɪt wˈɜɹks wˌIl ðə wˈɛɹəɹz ɑɹ stˈændɪŋ ɔɹ wˈɔkɪŋ , ænd nˌɑt dəɹˈɛktli fˈAsɪŋ ðə skˈI , lˈIk ɪn ðɛɹ ɹˈisˌɜɹʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "Inventors Ma and Tao are now looking for textile factories and clothing brands that are interested in using their textile.",
+   "key": "21d57f3a",
+   "text": "Inventors Ma and Tao are now looking for textile factories and clothing brands that are interested in using their textile.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/21d57f3a.opus",
+   "ps": "ɪnvˈɛntəɹz mˈɑ ænd tˈW ɑɹ nˈW lˈʊkɪŋ fɔɹ tˈɛkstˌIl fˈæktəɹiz ænd klˈOðɪŋ bɹˈændz ðæt ɑɹ ˈɪntɹəstᵻd ɪn jˈuzɪŋ ðɛɹ tˈɛkstˌIl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "They predict that the new material will increase clothing costs by just 10%.",
+   "key": "a39eb844",
+   "text": "They predict that the new material will increase clothing costs by just 10%.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/a39eb844.opus",
+   "ps": "ðˌA pɹidˈɪkt ðæt ðə nˈu mətˈɪɹiəl wɪl ɪnkɹˈis klˈOðɪŋ kˈɔsts bI ʤˈʌst tˈɛn pəɹsˈɛnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "\"We can make it with mass production which means everybody can get a T-shirt and the cost is almost the same as their old ones,\" Tao said.",
+   "key": "2104715e",
+   "text": "\"We can make it with mass production which means everybody can get a T-shirt and the cost is almost the same as their old ones,\" Tao said.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/2104715e.opus",
+   "ps": "“ wˌi kæn mˌAk ɪt wɪð mˈæs pɹədˈʌkʃən wˌɪʧ mˈinz ˈɛvɹibədi kæn ɡɛt ɐ tˈiʃˌɜɹt ænd ðə kˈɔst ɪz ˈɔlmOst ðə sˈAm æz ðɛɹ ˈOld wˈʌnz , ” tˈW sˈɛd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-c",
+   "en": "So if you are a sportsman or simply someone that has to deal with the really high temperature, be patient because your days of feeling hot may be coming to an end!",
+   "key": "ecec6d63",
+   "text": "So if you are a sportsman or simply someone that has to deal with the really high temperature, be patient because your days of feeling hot may be coming to an end!",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/ecec6d63.opus",
+   "ps": "sˌO ɪf ju ɑɹ ɐ spˈɔɹtsmən ɔɹ sˈɪmpli sˈʌmwˌʌn ðæt hæz tə dˈil wɪð ðə ɹˈiᵊli hˈI tˈɛmpɹəʧəɹ , bi pˈAʃənt bəkˈʌz jʊɹ dˈAz ʌv fˈilɪŋ hˈɑt mˈA bi kˈʌmɪŋ tə ɐn ˈɛnd !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "World First Aid Day is a global observance that is held every year on the second Saturday in September to make people learn about how first aid can save lives.",
+   "key": "9f59cbc9",
+   "text": "World First Aid Day is a global observance that is held every year on the second Saturday in September to make people learn about how first aid can save lives.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/9f59cbc9.opus",
+   "ps": "wˈɜɹld fˈɜɹst ˈAd dˈA ɪz ɐ ɡlˈObᵊl əbzˈɜɹvᵊns ðæt ɪz hˈɛld ˈɛvəɹi jˈɪɹ ˌɔn ðə sˈɛkənd sˈæTəɹdˌA ɪn sɛptˈɛmbəɹ tə mˌAk pˈipᵊl lˈɜɹn əbˈWt hˌW fˈɜɹst ˈAd kæn sˈAv lˈIvz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "It was introduced in the year 2000 by the International Federation of Red Cross and Red Crescent Societies (IFRC) and has been celebrated each year ever since.",
+   "key": "c251b964",
+   "text": "It was introduced in the year 2000 by the International Federation of Red Cross and Red Crescent Societies (IFRC) and has been celebrated each year ever since.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/c251b964.opus",
+   "ps": "ˌɪt wʌz ˌɪntɹədˈust ɪn ðə jˈɪɹ tˈu θˈWzᵊnd bI ði ˌɪntəɹnˈæʃᵊnəl fˌɛdəɹˈAʃən ʌv ɹˈɛd kɹˈɔs ænd ɹˈɛd kɹˈɛsᵊnt səsˈIəTiz ( ˌIˌɛfˌɑɹsˈi ) ænd hæz bɪn sˈɛləbɹˌATᵻd ˈiʧ jˈɪɹ ˈɛvəɹ sˈɪns ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Around 100 Red Cross and Red Crescent Societies organize ceremonies and events on this day every year.",
+   "key": "16c306d5",
+   "text": "Around 100 Red Cross and Red Crescent Societies organize ceremonies and events on this day every year.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/16c306d5.opus",
+   "ps": "əɹˈWnd wˈʌn hˈʌndɹəd ɹˈɛd kɹˈɔs ænd ɹˈɛd kɹˈɛsᵊnt səsˈIəTiz ˈɔɹɡənˌIz sˈɛɹəmˌOniz ænd əvˈɛnts ˌɔn ðɪs dˈA ˈɛvəɹi jˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "The theme this year is \"First Response to Road Crashes\" to focus on the importance of giving first aid to save the lives of people involved in road traffic accidents.",
+   "key": "f9de86be",
+   "text": "The theme this year is \"First Response to Road Crashes\" to focus on the importance of giving first aid to save the lives of people involved in road traffic accidents.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/f9de86be.opus",
+   "ps": "ðə θˈim ðɪs jˈɪɹ ɪz “ fˈɜɹst ɹəspˈɑns tə ɹˈOd kɹˈæʃᵻz ” tə fˈOkəs ˌɔn ði ɪmpˈɔɹtᵊns ʌv ɡˈɪvɪŋ fˈɜɹst ˈAd tə sˈAv ðə lˈIvz ʌv pˈipᵊl ɪnvˈɑlvd ɪn ɹˈOd tɹˈæfɪk ˈæksədᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Worldwide, about 2 million people are killed and 50 million are injured in road crashes each year; road accidents are the primary reason for death among young people aged 15 to 29, given that 49% of deaths are pedestrians (行人).",
+   "key": "39eaebb3",
+   "text": "Worldwide, about 2 million people are killed and 50 million are injured in road crashes each year; road accidents are the primary reason for death among young people aged 15 to 29, given that 49% of deaths are pedestrians.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/39eaebb3.opus",
+   "ps": "wˈɜɹᵊldwˌId , əbˈWt tˈu mˈɪljᵊn pˈipᵊl ɑɹ kˈɪld ænd fˈɪfti mˈɪljᵊn ɑɹ ˈɪnʤəɹd ɪn ɹˈOd kɹˈæʃᵻz ˈiʧ jˈɪɹ ; ɹˈOd ˈæksədᵊnts ɑɹ ðə pɹˈImˌɛɹi ɹˈizᵊn fɔɹ dˈɛθ əmˈʌŋ jˈʌŋ pˈipᵊl ˈAʤd fˌɪftˈin tə twˈɛnti nˈIn , ɡˈɪvən ðæt fˈɔɹTi nˈIn pəɹsˈɛnt ʌv dˈɛθs ɑɹ pədˈɛstɹiənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "For motorcyclists, wearing a motorcycle helmet can reduce the risk of death in the event of a crash (by up to 40%) and the chance of a serious injury (by up to 70%).",
+   "key": "a637b549",
+   "text": "For motorcyclists, wearing a motorcycle helmet can reduce the risk of death in the event of a crash (by up to 40%) and the chance of a serious injury (by up to 70%).",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/a637b549.opus",
+   "ps": "fˌɔɹ mˈOTəɹsˌIklɪsts , wˈɛɹɪŋ ɐ mˈOTəɹsˌIkᵊl hˈɛlmət kæn ɹədˈus ðə ɹˈɪsk ʌv dˈɛθ ɪn ði əvˈɛnt ʌv ɐ kɹˈæʃ ( bI ˌʌp tə fˈɔɹTi pəɹsˈɛnt ) ænd ðə ʧˈæns ʌv ɐ sˈɪɹiəs ˈɪnʤəɹi ( bI ˌʌp tə sˈɛvənti pəɹsˈɛnt ) ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Seat belts reduce the risk of death by 45% to 50% for front-seat passengers and up to 75% for rear-seat passengers.",
+   "key": "d0938d5c",
+   "text": "Seat belts reduce the risk of death by 45% to 50% for front-seat passengers and up to 75% for rear-seat passengers.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/d0938d5c.opus",
+   "ps": "sˈit bˈɛlts ɹədˈus ðə ɹˈɪsk ʌv dˈɛθ bI fˈɔɹTi fˈIv pəɹsˈɛnt tə fˈɪfti pəɹsˈɛnt fɔɹ fɹˈʌntsˌit pˈæsᵊnʤəɹz ænd ˌʌp tə sˈɛvənti fˈIv pəɹsˈɛnt fɔɹ ɹˌɪɹsˈit pˈæsᵊnʤəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Lack of oxygen (or hypoxia) is one of the most common causes of death among traffic accident victims.",
+   "key": "558db993",
+   "text": "Lack of oxygen (or hypoxia) is one of the most common causes of death among traffic accident victims.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/558db993.opus",
+   "ps": "lˈæk ʌv ˈɑksəʤᵊn ( ɔɹ hIpˈɑksiə ) ɪz wˈʌn ʌv ðə mˈOst kˈɑmən kˈɔzᵻz ʌv dˈɛθ əmˈʌŋ tɹˈæfɪk ˈæksədᵊnt vˈɪktəmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "Road accidents right now rank as the 9th leading cause of death and are expected to climb up to the 7th position by 2030.",
+   "key": "747edf3d",
+   "text": "Road accidents right now rank as the 9th leading cause of death and are expected to climb up to the 7th position by 2030.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/747edf3d.opus",
+   "ps": "ɹˈOd ˈæksədᵊnts ɹˈIt nˈW ɹˈæŋk æz ðə nˈInθ lˈidɪŋ kˈɔz ʌv dˈɛθ ænd ɑɹ ɪkspˈɛktᵻd tə klˈIm ˌʌp tə ðə sˈɛvənθ pəzˈɪʃən bI twˈɛnti θˈɜɹTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "To respond to the theme of \"First Response to Road Crashes\", the IFRC has a toolkit (软件包) on their website that consists of an interactive quiz, posters, and learning material on first aid in response to a road crash.",
+   "key": "7704e676",
+   "text": "To respond to the theme of \"First Response to Road Crashes\", the IFRC has a toolkit on their website that consists of an interactive quiz, posters, and learning material on first aid in response to a road crash.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/7704e676.opus",
+   "ps": "tə ɹəspˈɑnd tə ðə θˈim ʌv “ fˈɜɹst ɹəspˈɑns tə ɹˈOd kɹˈæʃᵻz ” , ði ˌIˌɛfˌɑɹsˈi hæz ɐ tˈulkˌɪt ˌɔn ðɛɹ wˈɛbsˌIt ðæt kənsˈɪsts ʌv ɐn ˌɪntəɹˈæktɪv kwˈɪz , pˈOstəɹz , ænd lˈɜɹnɪŋ mətˈɪɹiəl ˌɔn fˈɜɹst ˈAd ɪn ɹəspˈɑns tə ɐ ɹˈOd kɹˈæʃ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "The learning material lists the \"Top 10 Prevention / Simple Actions to help avoid a car crash\" and the \"Top 10 Action / First Aid actions in case of the road accident\".",
+   "key": "63fa04c2",
+   "text": "The learning material lists the \"Top 10 Prevention, Simple Actions to help avoid a car crash\" and the \"Top 10 Action, First Aid actions in case of the road accident\".",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/63fa04c2.opus",
+   "ps": "ðə lˈɜɹnɪŋ mətˈɪɹiəl lˈɪsts ðə “ tˈɑp tˈɛn pɹivˈɛnʧᵊn , sˈɪmpəl ˈækʃənz tə hˈɛlp əvˈYd ɐ kˈɑɹ kɹˈæʃ ” ænd ðə “ tˈɑp tˈɛn ˈækʃən , fˈɜɹst ˈAd ˈækʃənz ɪn kˈAs ʌv ðə ɹˈOd ˈæksədᵊnt ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "The interactive quiz evaluates (评估) your behavior on the road.",
+   "key": "29a56c5a",
+   "text": "The interactive quiz evaluates your behavior on the road.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/29a56c5a.opus",
+   "ps": "ði ˌɪntəɹˈæktɪv kwˈɪz əvˈæljʊˌAts jʊɹ bəhˈAvjəɹ ˌɔn ðə ɹˈOd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "It is vital that everyone follows simple rules like respecting other people and traffic regulations, fastening seat belts, wearing helmets and high-visibility protective clothing.",
+   "key": "e7b85890",
+   "text": "It is vital that everyone follows simple rules like respecting other people and traffic regulations, fastening seat belts, wearing helmets and high-visibility protective clothing.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/e7b85890.opus",
+   "ps": "ˌɪt ɪz vˈITᵊl ðæt ˈɛvɹiwən fˈɑlOz sˈɪmpəl ɹˈulz lˈIk ɹəspˈɛktɪŋ ˈʌðəɹ pˈipᵊl ænd tɹˈæfɪk ɹˌɛɡjəlˈAʃənz , fˈæsᵊnɪŋ sˈit bˈɛlts , wˈɛɹɪŋ hˈɛlməts ænd hˌIvˌɪzəbˈɪləTi pɹətˈɛktɪv klˈOðɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "All these can prevent road crashes.",
+   "key": "8704c16e",
+   "text": "All these can prevent road crashes.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/8704c16e.opus",
+   "ps": "ˈɔl ðiz kæn pɹivˈɛnt ɹˈOd kɹˈæʃᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-d",
+   "en": "For more information please click here.",
+   "key": "a64e1673",
+   "text": "For more information please click here.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/a64e1673.opus",
+   "ps": "fˌɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən plˈiz klˈɪk hˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "When you build a house, you use a blueprint.",
+   "key": "7f3751e7",
+   "text": "When you build a house, you use a blueprint.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/7f3751e7.opus",
+   "ps": "wˌɛn ju bˈɪld ɐ hˈWs , ju jˈuz ɐ blˈupɹˌɪnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "What's a blueprint?",
+   "key": "dec6523e",
+   "text": "What's a blueprint?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/dec6523e.opus",
+   "ps": "wˌʌts ɐ blˈupɹˌɪnt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "In general, a blueprint is a drawing that shows how to put a house together with many different parts.",
+   "key": "80d18dfb",
+   "text": "In general, a blueprint is a drawing that shows how to put a house together with many different parts.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/80d18dfb.opus",
+   "ps": "ɪn ʤˈɛnəɹəl , ɐ blˈupɹˌɪnt ɪz ɐ dɹˈɔɪŋ ðæt ʃˈOz hˌW tə pˌʊt ɐ hˈWs təɡˈɛðəɹ wɪð mˈɛni dˈɪfəɹənt pˈɑɹts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "DNA is the blueprint of life.",
+   "key": "4e57d98b",
+   "text": "DNA is the blueprint of life.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/4e57d98b.opus",
+   "ps": "dˌiˌɛnˈA ɪz ðə blˈupɹˌɪnt ʌv lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "But building a living thing is far more complex than building a house.",
+   "key": "ce3ca26a",
+   "text": "But building a living thing is far more complex than building a house.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/ce3ca26a.opus",
+   "ps": "bˌʌt bˈɪldɪŋ ɐ lˈɪvɪŋ θˈɪŋ ɪz fˈɑɹ mˈɔɹ kˈɑmplˌɛks ðən bˈɪldɪŋ ɐ hˈWs ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "It takes millions of years for nature to change the DNA in living things to make them fit the world they live in.",
+   "key": "27732202",
+   "text": "It takes millions of years for nature to change the DNA in living things to make them fit the world they live in.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/27732202.opus",
+   "ps": "ˌɪt tˈAks mˈɪljənz ʌv jˈɪɹz fɔɹ nˈAʧəɹ tə ʧˈAnʤ ðə dˌiˌɛnˈA ɪn lˈɪvɪŋ θˈɪŋz tə mˌAk ðˌɛm fˈɪt ðə wˈɜɹld ðA lˈɪv ˈɪn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "How tall are you?",
+   "key": "f74e2382",
+   "text": "How tall are you?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/f74e2382.opus",
+   "ps": "hˌW tˈɔl ɑɹ ju ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "What color are your eyes?",
+   "key": "5f6037e6",
+   "text": "What color are your eyes?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/5f6037e6.opus",
+   "ps": "wˌʌt kˈʌləɹ ɑɹ jʊɹ ˈIz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "What size are your feet?",
+   "key": "97da37cc",
+   "text": "What size are your feet?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/97da37cc.opus",
+   "ps": "wˌʌt sˈIz ɑɹ jʊɹ fˈit ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "All these things are strongly influenced by your DNA before you are born!",
+   "key": "d614789a",
+   "text": "All these things are strongly influenced by your DNA before you are born!",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/d614789a.opus",
+   "ps": "ˈɔl ðiz θˈɪŋz ɑɹ stɹˈɔŋli ˈɪnflʊənst bI jʊɹ dˌiˌɛnˈA bəfˈɔɹ ju ɑɹ bˈɔɹn !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "DNA is fantastic!",
+   "key": "3ee52fde",
+   "text": "DNA is fantastic!",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/3ee52fde.opus",
+   "ps": "dˌiˌɛnˈA ɪz fæntˈæstɪk !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Except for some twins, every living thing has its own unique DNA.",
+   "key": "a085ed1c",
+   "text": "Except for some twins, every living thing has its own unique DNA.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/a085ed1c.opus",
+   "ps": "ɪksˈɛpt fɔɹ sˌʌm twˈɪnz , ˈɛvəɹi lˈɪvɪŋ θˈɪŋ hæz ɪts ˈOn jˌunˈik dˌiˌɛnˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Some health problems can be caused by problems in your DNA.",
+   "key": "37e0a957",
+   "text": "Some health problems can be caused by problems in your DNA.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/37e0a957.opus",
+   "ps": "sˌʌm hˈɛlθ pɹˈɑbləmz kæn bi kˈɔzd bI pɹˈɑbləmz ɪn jʊɹ dˌiˌɛnˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Scientists can look for these problems and, sometimes, help you before you become sick.",
+   "key": "3c428537",
+   "text": "Scientists can look for these problems and, sometimes, help you before you become sick.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/3c428537.opus",
+   "ps": "sˈIəntɪsts kæn lˈʊk fɔɹ ðiz pɹˈɑbləmz ænd , sˈʌmtˌImz , hˈɛlp ju bəfˈɔɹ ju bəkˈʌm sˈɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "In the future, scientists might be able to change your DNA.",
+   "key": "a63e3ea4",
+   "text": "In the future, scientists might be able to change your DNA.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/a63e3ea4.opus",
+   "ps": "ɪn ðə fjˈuʧəɹ , sˈIəntɪsts mˌIt bi ˈAbᵊl tə ʧˈAnʤ jʊɹ dˌiˌɛnˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "There are copies of your DNA in every part of your body.",
+   "key": "63113082",
+   "text": "There are copies of your DNA in every part of your body.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/63113082.opus",
+   "ps": "ðˌɛɹ ɑɹ kˈɑpiz ʌv jʊɹ dˌiˌɛnˈA ɪn ˈɛvəɹi pˈɑɹt ʌv jʊɹ bˈɑdi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "For example, your finger has the same DNA as your hair.",
+   "key": "5a771909",
+   "text": "For example, your finger has the same DNA as your hair.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/5a771909.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , jʊɹ fˈɪŋɡəɹ hæz ðə sˈAm dˌiˌɛnˈA æz jʊɹ hˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "You have your own unique DNA, but it repeats patterns from your parents' DNA.",
+   "key": "88c057a4",
+   "text": "You have your own unique DNA, but it repeats patterns from your parents' DNA.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/88c057a4.opus",
+   "ps": "jˌu hæv jʊɹ ˈOn jˌunˈik dˌiˌɛnˈA , bˌʌt ɪt ɹəpˈits pˈæTəɹnz fɹʌm jʊɹ pˈɛɹᵊnts dˌiˌɛnˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "From your DNA, scientists can identify not only you, but also people who are related to you.",
+   "key": "ed72403a",
+   "text": "From your DNA, scientists can identify not only you, but also people who are related to you.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/ed72403a.opus",
+   "ps": "fɹˌʌm jʊɹ dˌiˌɛnˈA , sˈIəntɪsts kæn IdˈɛntəfˌI nˌɑt ˈOnli ju , bˌʌt ˈɔlsO pˈipᵊl hˌu ɑɹ ɹəlˈATᵻd tə ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Your parents and grandparents are related to you, and you have their DNA.",
+   "key": "ef267903",
+   "text": "Your parents and grandparents are related to you, and you have their DNA.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/ef267903.opus",
+   "ps": "jˌʊɹ pˈɛɹᵊnts ænd ɡɹˈændpˌɛɹənts ɑɹ ɹəlˈATᵻd tə ju , ænd ju hæv ðɛɹ dˌiˌɛnˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "When you have a grandson or granddaughter, he or she will have your DNA.",
+   "key": "76c11f0a",
+   "text": "When you have a grandson or granddaughter, he or she will have your DNA.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/76c11f0a.opus",
+   "ps": "wˌɛn ju hæv ɐ ɡɹˈændsˌʌn ɔɹ ɡɹˈændˌɔTəɹ , hi ɔɹ ʃi wɪl hæv jʊɹ dˌiˌɛnˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Your DNA comes from your parents.",
+   "key": "2ba1fbfa",
+   "text": "Your DNA comes from your parents.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/2ba1fbfa.opus",
+   "ps": "jˌʊɹ dˌiˌɛnˈA kˈʌmz fɹʌm jʊɹ pˈɛɹᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "Your DNA has billions of instructions that explain why you are the way you are.",
+   "key": "4275d9c7",
+   "text": "Your DNA has billions of instructions that explain why you are the way you are.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/4275d9c7.opus",
+   "ps": "jˌʊɹ dˌiˌɛnˈA hæz bˈɪljənz ʌv ɪnstɹˈʌkʃənz ðæt ɪksplˈAn wˌI ju ɑɹ ðə wˈA ju ɑɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-gap75",
+   "en": "It's one of the most amazing things on the earth.",
+   "key": "8b30ccf1",
+   "text": "It's one of the most amazing things on the earth.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/8b30ccf1.opus",
+   "ps": "ˌɪts wˈʌn ʌv ðə mˈOst əmˈAzɪŋ θˈɪŋz ˌɔn ði ˈɜɹθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "(After lunch, He Yu and Victor are in the office.)",
+   "key": "5d779fc5",
+   "text": "(After lunch, He Yu and Victor are in the office.).",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/5d779fc5.opus",
+   "ps": "( ˈæftəɹ lˈʌnʧ , hˈʌ jˈu ænd vˈɪktəɹ ɑɹ ɪn ði ˈɔfəs . ) ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: Hey, Victor. What did you have for lunch?",
+   "key": "29e542d7",
+   "text": "A: Hey, Victor. What did you have for lunch?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/29e542d7.opus",
+   "ps": "ˈA : hˈA , vˈɪktəɹ . wˌʌt dˈɪd ju hæv fɔɹ lˈʌnʧ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: I had a vegetable salad with eggs. It was fantastic.",
+   "key": "8186f697",
+   "text": "B: I had a vegetable salad with eggs. It was fantastic.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/8186f697.opus",
+   "ps": "bˈi : ˌI hæd ɐ vˈɛʤtəbəl sˈæləd wɪð ˈɛɡz . ˌɪt wʌz fæntˈæstɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: I like eggs, too. They are perfect for any meal of the day.",
+   "key": "65eb4b0b",
+   "text": "A: I like eggs, too. They are perfect for any meal of the day.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/65eb4b0b.opus",
+   "ps": "ˈA : ˌI lˈIk ˈɛɡz , tˈu . ðˌA ɑɹ pˈɜɹfəkt fɔɹ ˈɛni mˈil ʌv ðə dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: That's right. Some people make boiled eggs.",
+   "key": "bf6c02b6",
+   "text": "B: That's right. Some people make boiled eggs.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/bf6c02b6.opus",
+   "ps": "bˈi : ðˈæts ɹˈIt . sˌʌm pˈipᵊl mˌAk bˈYld ˈɛɡz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: And others like fried eggs.",
+   "key": "f02e9043",
+   "text": "A: And others like fried eggs.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/f02e9043.opus",
+   "ps": "ˈA : ˌænd ˈʌðəɹz lˈIk fɹˈId ˈɛɡz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: What about you? How do you eat eggs?",
+   "key": "7e8e705d",
+   "text": "B: What about you? How do you eat eggs?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/7e8e705d.opus",
+   "ps": "bˈi : wˌʌt əbˈWt ju ? hˌW dˈu ju ˈit ˈɛɡz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: I like using eggs to make dan bing. I'm really good at it.",
+   "key": "e0bc8351",
+   "text": "A: I like using eggs to make dan bing. I'm really good at it.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/e0bc8351.opus",
+   "ps": "ˈA : ˌI lˈIk jˈuzɪŋ ˈɛɡz tə mˌAk dˈɑn bˈɪŋ . ˌIm ɹˈiᵊli ɡˈʊd æt ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: I have never had dan bing before. What's that?",
+   "key": "73a0e021",
+   "text": "B: I have never had dan bing before. What's that?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/73a0e021.opus",
+   "ps": "bˈi : ˌI hæv nˈɛvəɹ hæd dˈɑn bˈɪŋ bəfˈɔɹ . wˌʌts ðˈæt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: An egg pancake with meat and vegetables. It's delicious and it's good for health.",
+   "key": "6126df79",
+   "text": "A: An egg pancake with meat and vegetables. It's delicious and it's good for health.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/6126df79.opus",
+   "ps": "ˈA : ɐn ˈɛɡ pˈænkˌAk wɪð mˈit ænd vˈɛʤtəbəlz . ˌɪts dəlˈɪʃəs ænd ɪts ɡˈʊd fɔɹ hˈɛlθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: Is it like the sandwich in my country?",
+   "key": "87d10c7d",
+   "text": "B: Is it like the sandwich in my country?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/87d10c7d.opus",
+   "ps": "bˈi : ˌɪz ɪt lˈIk ðə sˈændwˌɪʧ ɪn mI kˈʌntɹi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: No, it's cooked in a different way.",
+   "key": "9f5b83cf",
+   "text": "A: No, it's cooked in a different way.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/9f5b83cf.opus",
+   "ps": "ˈA : nˈO , ɪts kˈʊkt ɪn ɐ dˈɪfəɹənt wˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: I'd like to try it. Where can I eat it?",
+   "key": "8feb622b",
+   "text": "B: I'd like to try it. Where can I eat it?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/8feb622b.opus",
+   "ps": "bˈi : ˌId lˈIk tə tɹˈI ɪt . wˌɛɹ kæn ˌI ˈit ɪt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "A: Come to my home this weekend. I'll cook it for you.",
+   "key": "d04693de",
+   "text": "A: Come to my home this weekend. I'll cook it for you.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/d04693de.opus",
+   "ps": "ˈA : kˈʌm tə mI hˈOm ðɪs wˈikˌɛnd . ˌIl kˈʊk ɪt fɔɹ ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-dialogue",
+   "en": "B: That's great! I'll bring some sandwiches then.",
+   "key": "5a1db7b2",
+   "text": "B: That's great! I'll bring some sandwiches then.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/5a1db7b2.opus",
+   "ps": "bˈi : ðˈæts ɡɹˈAt ! ˌIl bɹˈɪŋ sˌʌm sˈændwˌɪʧᵻz ðˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "An African-American boy was born in New York.",
+   "key": "21c25dff",
+   "text": "An African-American boy was born in New York.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/21c25dff.opus",
+   "ps": "ɐn ˌæfɹəkənəmˈɛɹəkᵊn bˈY wʌz bˈɔɹn ɪn nˈu jˈɔɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The family was very poor and he could not see any hope for the future.",
+   "key": "704990c7",
+   "text": "The family was very poor and he could not see any hope for the future.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/704990c7.opus",
+   "ps": "ðə fˈæmᵊli wʌz vˈɛɹi pˈʊɹ ænd hi kʊd nˌɑt sˈi ˈɛni hˈOp fɔɹ ðə fjˈuʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "One day, the boy's father showed him an old shirt and asked, \"How much does it cost?\"",
+   "key": "c84627fa",
+   "text": "One day, the boy's father showed him an old shirt and asked, \"How much does it cost?\"",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/c84627fa.opus",
+   "ps": "wˈʌn dˈA , ðə bˈYz fˈɑðəɹ ʃˈOd hˌɪm ɐn ˈOld ʃˈɜɹt ænd ˈæskt , “ hˌW mˈʌʧ dˈʌz ɪt kˈɔst ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "\"Probably $1,\" he replied.",
+   "key": "5711e98b",
+   "text": "\"Probably $1,\" he replied.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/5711e98b.opus",
+   "ps": "“ pɹˈɑbəbli  wˈʌn dˈɑləɹ , ” hi ɹᵻplˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "\"Can you sell it at $2?\" the father looked at him.",
+   "key": "98abbebf",
+   "text": "\"Can you sell it at $2?\" the father looked at him.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/98abbebf.opus",
+   "ps": "“ kˌæn ju sˈɛl ɪt æt  tˈu dˈɑləɹz ? ” ðə fˈɑðəɹ lˈʊkt æt hˌɪm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "\"Only a fool will buy it!\" the boy shouted.",
+   "key": "23f96647",
+   "text": "\"Only a fool will buy it!\" the boy shouted.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/23f96647.opus",
+   "ps": "“ ˈOnli ɐ fˈul wɪl bˈI ɪt ! ” ðə bˈY ʃˈWTᵻd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "\"Why don't you have a try?",
+   "key": "36e60819",
+   "text": "\"Why don't you have a try?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/36e60819.opus",
+   "ps": "“ wˌI dˈOnt ju hæv ɐ tɹˈI ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "If you manage to sell it, you will help the family a lot,\" his father explained.",
+   "key": "9eaf5021",
+   "text": "If you manage to sell it, you will help the family a lot,\" his father explained.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/9eaf5021.opus",
+   "ps": "ˌɪf ju mˈænɪʤ tə sˈɛl ɪt , ju wɪl hˈɛlp ðə fˈæmᵊli ɐ lˈɑt , ” hɪz fˈɑðəɹ ɪksplˈAnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The boy nodded and said, \"I will try, but I can't promise anything.\"",
+   "key": "67b442f2",
+   "text": "The boy nodded and said, \"I will try, but I can't promise anything.\"",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/67b442f2.opus",
+   "ps": "ðə bˈY nˈɑdᵻd ænd sˈɛd , “ ˌI wɪl tɹˈI , bˌʌt ˌI kˈænt pɹˈɑməs ˈɛniθˌɪŋ . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He carefully washed the old shirt.",
+   "key": "b9046627",
+   "text": "He carefully washed the old shirt.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/b9046627.opus",
+   "ps": "hˌi kˈɛɹfᵊli wˈɔʃt ði ˈOld ʃˈɜɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The next day, he came to a subway station.",
+   "key": "3262cc21",
+   "text": "The next day, he came to a subway station.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/3262cc21.opus",
+   "ps": "ðə nˈɛkst dˈA , hi kˈAm tə ɐ sˈʌbwˌA stˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After about six hours, he sold the clean shirt to a passer-by.",
+   "key": "2e48806c",
+   "text": "After about six hours, he sold the clean shirt to a passer-by.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/2e48806c.opus",
+   "ps": "ˈæftəɹ əbˈWt sˈɪks ˈWəɹz , hi sˈOld ðə klˈin ʃˈɜɹt tə ɐ pˈæsəɹbˌI ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "He held the two dollars and ran all the way home excitedly.",
+   "key": "b7b99e34",
+   "text": "He held the two dollars and ran all the way home excitedly.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/b7b99e34.opus",
+   "ps": "hˌi hˈɛld ðə tˈu dˈɑləɹz ænd ɹˈæn ˈɔl ðə wˈA hˈOm ɪksˈITədli ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "After ten days, the father asked his son, \"Can you sell this old shirt at $20?\"",
+   "key": "ba8f12c2",
+   "text": "After ten days, the father asked his son, \"Can you sell this old shirt at $20?\"",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/ba8f12c2.opus",
+   "ps": "ˈæftəɹ tˈɛn dˈAz , ðə fˈɑðəɹ ˈæskt hɪz sˈʌn , “ kˌæn ju sˈɛl ðɪs ˈOld ʃˈɜɹt æt  twˈɛnti dˈɑləɹz ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "\"No way!",
+   "key": "a7b8465c",
+   "text": "\"No way!",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/a7b8465c.opus",
+   "ps": "“ nˈO wˈA !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "This old shirt is only worth $2.\" The boy argued.",
+   "key": "a7a3a115",
+   "text": "This old shirt is only worth $2.\" The boy argued.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/a7a3a115.opus",
+   "ps": "ðˌɪs ˈOld ʃˈɜɹt ɪz ˈOnli wˈɜɹθ  tˈu dˈɑləɹz . ” ðə bˈY ˈɑɹɡjud ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "\"Why not try it again?\" said the father.",
+   "key": "1a17de5b",
+   "text": "\"Why not try it again?\" said the father.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/1a17de5b.opus",
+   "ps": "“ wˌI nˌɑt tɹˈI ɪt əɡˈɛn ? ” sˈɛd ðə fˈɑðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The boy asked his cousin to draw a cute Mickey Mouse on the shirt.",
+   "key": "575201f9",
+   "text": "The boy asked his cousin to draw a cute Mickey Mouse on the shirt.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/575201f9.opus",
+   "ps": "ðə bˈY ˈæskt hɪz kˈʌzᵊn tə dɹˈɔ ɐ kjˈut mˈɪki mˈWs ˌɔn ðə ʃˈɜɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Soon it was sold to a little girl.",
+   "key": "90775b4a",
+   "text": "Soon it was sold to a little girl.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/90775b4a.opus",
+   "ps": "sˈun ɪt wʌz sˈOld tə ɐ lˈɪTᵊl ɡˈɜɹl ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "She loved the design very much and she gave him $25.",
+   "key": "5167258e",
+   "text": "She loved the design very much and she gave him $25.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/5167258e.opus",
+   "ps": "ʃˌi lˈʌvd ðə dəzˈIn vˈɛɹi mˈʌʧ ænd ʃi ɡˈAv hˌɪm  twˈɛnti fˈIv dˈɑləɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "When the boy got home, his father handed him another old shirt and asked if he could sell it at $200.",
+   "key": "f0d82077",
+   "text": "When the boy got home, his father handed him another old shirt and asked if he could sell it at $200.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/f0d82077.opus",
+   "ps": "wˌɛn ðə bˈY ɡɑt hˈOm , hɪz fˈɑðəɹ hˈændᵻd hˌɪm ənˈʌðəɹ ˈOld ʃˈɜɹt ænd ˈæskt ɪf hi kʊd sˈɛl ɪt æt  tˈu hˈʌndɹəd dˈɑləɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Surprisingly, the boy took the shirt without hesitation (犹豫).",
+   "key": "c6679c26",
+   "text": "Surprisingly, the boy took the shirt without hesitation.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/c6679c26.opus",
+   "ps": "səɹpɹˈIzɪŋli , ðə bˈY tˈʊk ðə ʃˈɜɹt wɪðˈWt hˌɛzətˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "A famous movie star came to New York.",
+   "key": "904b9bc5",
+   "text": "A famous movie star came to New York.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/904b9bc5.opus",
+   "ps": "ɐ fˈAməs mˈuvi stˈɑɹ kˈAm tə nˈu jˈɔɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "The boy made his way through the crowd and asked her to sign on the shirt.",
+   "key": "f142e23f",
+   "text": "The boy made his way through the crowd and asked her to sign on the shirt.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/f142e23f.opus",
+   "ps": "ðə bˈY mˌAd hɪz wˈA θɹu ðə kɹˈWd ænd ˈæskt hɜɹ tə sˈIn ˌɔn ðə ʃˈɜɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Very quickly, a businessman bought the shirt at $1200.",
+   "key": "6b94326e",
+   "text": "Very quickly, a businessman bought the shirt at $1200.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/6b94326e.opus",
+   "ps": "vˈɛɹi kwˈɪkli , ɐ bˈɪznəsmˌæn bˈɔt ðə ʃˈɜɹt æt  wˈʌn θˈWzᵊnd tˈu hˈʌndɹəd dˈɑləɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-cloze",
+   "en": "Hearing the news, his father was happy and asked, \"My boy, what did you learn from selling these old shirts?\" The boy answered, \"Our value depends on how much we add to it.\"",
+   "key": "d27fadb0",
+   "text": "Hearing the news, his father was happy and asked, \"My boy, what did you learn from selling these old shirts?\" The boy answered, \"Our value depends on how much we add to it.\"",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/d27fadb0.opus",
+   "ps": "hˈɪɹɪŋ ðə nˈuz , hɪz fˈɑðəɹ wʌz hˈæpi ænd ˈæskt , “ mˌI bˈY , wˌʌt dˈɪd ju lˈɜɹn fɹʌm sˈɛlɪŋ ðiz ˈOld ʃˈɜɹts ? ” ðə bˈY ˈænsəɹd , “ ˌWəɹ vˈælju dəpˈɛndz ˌɔn hˌW mˈʌʧ wi ˈæd tʊ ɪt . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "Jane grew up with her grandma. She loves her grandma very much.",
+   "key": "d68dadf9",
+   "text": "Jane grew up with her grandma. She loves her grandma very much.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/d68dadf9.opus",
+   "ps": "ʤˈAn ɡɹˈu ˌʌp wɪð hɜɹ ɡɹˈændmˌɑ . ʃˌi lˈʌvz hɜɹ ɡɹˈændmˌɑ vˈɛɹi mˈʌʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "One day, Jane received some bad news. Her grandma had a terrible type of cancer.",
+   "key": "d3b6a7ef",
+   "text": "One day, Jane received some bad news. Her grandma had a terrible type of cancer.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/d3b6a7ef.opus",
+   "ps": "wˈʌn dˈA , ʤˈAn ɹəsˈivd sˌʌm bˈæd nˈuz . hˌɜɹ ɡɹˈændmˌɑ hæd ɐ tˈɛɹəbᵊl tˈIp ʌv kˈænsəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "This made Jane very sad.",
+   "key": "55c0a508",
+   "text": "This made Jane very sad.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/55c0a508.opus",
+   "ps": "ðˌɪs mˌAd ʤˈAn vˈɛɹi sˈæd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "Jane's grandma once had a dream of travelling around the world.",
+   "key": "1e4363c2",
+   "text": "Jane's grandma once had a dream of travelling around the world.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/1e4363c2.opus",
+   "ps": "ʤˈAnz ɡɹˈændmˌɑ wˈʌns hæd ɐ dɹˈim ʌv tɹˈævᵊlɪŋ əɹˈWnd ðə wˈɜɹld ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "Jane wanted to help her realize it, but her grandma was very sick.",
+   "key": "a56b3ed1",
+   "text": "Jane wanted to help her realize it, but her grandma was very sick.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/a56b3ed1.opus",
+   "ps": "ʤˈAn wˈɑntᵻd tə hˈɛlp hɜɹ ɹˈiəlˌIz ɪt , bˌʌt hɜɹ ɡɹˈændmˌɑ wʌz vˈɛɹi sˈɪk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "One day, Jane had a great idea. If Grandma could not travel herself, maybe there was another way.",
+   "key": "3a693ffe",
+   "text": "One day, Jane had a great idea. If Grandma could not travel herself, maybe there was another way.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/3a693ffe.opus",
+   "ps": "wˈʌn dˈA , ʤˈAn hæd ɐ ɡɹˈAt Idˈiə . ˌɪf ɡɹˈændmˌɑ kʊd nˌɑt tɹˈævᵊl həɹsˈɛlf , mˈAbi ðɛɹ wʌz ənˈʌðəɹ wˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "The next day, Jane went online to tell people her grandma's story. She posted pictures of her grandma on a blog.",
+   "key": "7e3666b7",
+   "text": "The next day, Jane went online to tell people her grandma's story. She posted pictures of her grandma on a blog.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/7e3666b7.opus",
+   "ps": "ðə nˈɛkst dˈA , ʤˈAn wˈɛnt ˌɑnlˈIn tə tˈɛl pˈipᵊl hɜɹ ɡɹˈændmˌɑz stˈɔɹi . ʃˌi pˈOstᵻd pˈɪkʧəɹz ʌv hɜɹ ɡɹˈændmˌɑ ˌɔn ɐ blˈɑɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "How she wished they could help her grandma see the world through pictures.",
+   "key": "40cb94b8",
+   "text": "How she wished they could help her grandma see the world through pictures.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/40cb94b8.opus",
+   "ps": "hˌW ʃi wˈɪʃt ðA kʊd hˈɛlp hɜɹ ɡɹˈændmˌɑ sˈi ðə wˈɜɹld θɹu pˈɪkʧəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "After a few days, many people began to follow Jane's blog.",
+   "key": "1bd64dec",
+   "text": "After a few days, many people began to follow Jane's blog.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/1bd64dec.opus",
+   "ps": "ˈæftəɹ ɐ fjˈu dˈAz , mˈɛni pˈipᵊl bəɡˈæn tə fˈɑlO ʤˈAnz blˈɑɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "They began posting pictures of Grandma visiting places all over the world. They also sent their blessings and warm wishes with every picture.",
+   "key": "a26fb5d4",
+   "text": "They began posting pictures of Grandma visiting places all over the world. They also sent their blessings and warm wishes with every picture.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/a26fb5d4.opus",
+   "ps": "ðˌA bəɡˈæn pˈOstɪŋ pˈɪkʧəɹz ʌv ɡɹˈændmˌɑ vˈɪzɪTɪŋ plˈAsᵻz ˈɔl ˈOvəɹ ðə wˈɜɹld . ðˌA ˈɔlsO sˈɛnt ðɛɹ blˈɛsɪŋz ænd wˈɔɹm wˈɪʃᵻz wɪð ˈɛvəɹi pˈɪkʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "Grandma was very surprised when Jane showed her the pictures.",
+   "key": "8886c2e6",
+   "text": "Grandma was very surprised when Jane showed her the pictures.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/8886c2e6.opus",
+   "ps": "ɡɹˈændmˌɑ wʌz vˈɛɹi səɹpɹˈIzd wˌɛn ʤˈAn ʃˈOd hɜɹ ðə pˈɪkʧəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "In one of them, Grandma was visiting the Pyramids in Egypt. In another, Grandma was standing by the Statue of Liberty in New York.",
+   "key": "f35c334e",
+   "text": "In one of them, Grandma was visiting the Pyramids in Egypt. In another, Grandma was standing by the Statue of Liberty in New York.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/f35c334e.opus",
+   "ps": "ɪn wˈʌn ʌv ðˌɛm , ɡɹˈændmˌɑ wʌz vˈɪzɪTɪŋ ðə pˈɪɹəmˌɪdz ɪn ˈiʤəpt . ɪn ənˈʌðəɹ , ɡɹˈændmˌɑ wʌz stˈændɪŋ bI ðə stˈæʧu ʌv lˈɪbəɹTi ɪn nˈu jˈɔɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "In a third picture, Grandma was on the Great Wall of China.",
+   "key": "3d72c5fe",
+   "text": "In a third picture, Grandma was on the Great Wall of China.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/3d72c5fe.opus",
+   "ps": "ɪn ɐ θˈɜɹd pˈɪkʧəɹ , ɡɹˈændmˌɑ wʌz ˌɔn ðə ɡɹˈAt wˈɔl ʌv ʧˈInə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "She was even at the Sydney Opera House in Australia.",
+   "key": "d6d64d18",
+   "text": "She was even at the Sydney Opera House in Australia.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/d6d64d18.opus",
+   "ps": "ʃˌi wʌz ˈivən æt ðə sˈɪdni ˈɑpəɹə hˈWs ɪn ɔstɹˈAljə ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "In the last one, she was standing in front of Big Ben in England.",
+   "key": "a8cc3be0",
+   "text": "In the last one, she was standing in front of Big Ben in England.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/a8cc3be0.opus",
+   "ps": "ɪn ðə lˈæst wˈʌn , ʃi wʌz stˈændɪŋ ɪn fɹˈʌnt ʌv bˈɪɡ bˈɛn ɪn ˈɪŋɡlənd ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "Grandma took Jane's neck and said, \"This is wonderful!",
+   "key": "8b7127ca",
+   "text": "Grandma took Jane's neck and said, \"This is wonderful!",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/8b7127ca.opus",
+   "ps": "ɡɹˈændmˌɑ tˈʊk ʤˈAnz nˈɛk ænd sˈɛd , “ ðˌɪs ɪz wˈʌndəɹfᵊl !"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "Thank you and all of those people. You have made my dream come true.\"",
+   "key": "24c672c6",
+   "text": "Thank you and all of those people. You have made my dream come true.\"",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/24c672c6.opus",
+   "ps": "θˈæŋk ju ænd ˈɔl ʌv ðOz pˈipᵊl . jˌu hæv mˌAd mI dɹˈim kˈʌm tɹˈu . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-read-fill",
+   "en": "Neither Jane nor her grandma would ever forget that day.",
+   "key": "ba269233",
+   "text": "Neither Jane nor her grandma would ever forget that day.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/ba269233.opus",
+   "ps": "nˈiðəɹ ʤˈAn nˈɔɹ hɜɹ ɡɹˈændmˌɑ wʊd ˈɛvəɹ fəɹɡˈɛt ðˈæt dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Tom: Hi, Mary! There will be a Book Exchange Fair. Would you like to join me?",
+   "key": "b683adff",
+   "text": "Tom: Hi, Mary! There will be a Book Exchange Fair. Would you like to join me?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/b683adff.opus",
+   "ps": "tˈɑm : hˈI , mˈɛɹi ! ðˌɛɹ wɪl bi ɐ bˈʊk ɪksʧˈAnʤ fˈɛɹ . wˌʊd ju lˈIk tə ʤˈYn mˌi ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Mary: Yes, of course. Where is it?",
+   "key": "e9798e62",
+   "text": "Mary: Yes, of course. Where is it?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/e9798e62.opus",
+   "ps": "mˈɛɹi : jˈɛs , ʌv kˈɔɹs . wˌɛɹ ɪz ɪt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Tom: It's at the Knowledge Square of Shandong Library.",
+   "key": "6ce06b59",
+   "text": "Tom: It's at the Knowledge Square of Shandong Library.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/6ce06b59.opus",
+   "ps": "tˈɑm : ˌɪts æt ðə nˈɑləʤ skwˈɛɹ ʌv ʃˌɑndˈɔŋ lˈIbɹˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Mary: Who will be invited?",
+   "key": "c94991b3",
+   "text": "Mary: Who will be invited?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/c94991b3.opus",
+   "ps": "mˈɛɹi : hˌu wɪl bi ɪnvˈITᵻd ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Tom: All the book lovers.",
+   "key": "fb26e4bf",
+   "text": "Tom: All the book lovers.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/fb26e4bf.opus",
+   "ps": "tˈɑm : ˈɔl ðə bˈʊk lˈʌvəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Mary: That's great. When is it?",
+   "key": "47547e6e",
+   "text": "Mary: That's great. When is it?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/47547e6e.opus",
+   "ps": "mˈɛɹi : ðˈæts ɡɹˈAt . wˌɛn ɪz ɪt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Tom: It's on the morning of April 21st. You can bring proper books that are kept well. And the books should come out after 2015.",
+   "key": "c3074542",
+   "text": "Tom: It's on the morning of April 21st. You can bring proper books that are kept well. And the books should come out after 2015.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/c3074542.opus",
+   "ps": "tˈɑm : ˌɪts ˌɔn ðə mˈɔɹnɪŋ ʌv ˈApɹəl twˈɛnti fˈɜɹst . jˌu kæn bɹˈɪŋ pɹˈɑpəɹ bˈʊks ðæt ɑɹ kˈɛpt wˈɛl . ˌænd ðə bˈʊks ʃˌʊd kˈʌm ˈWt ˈæftəɹ twˈɛnti fˌɪftˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Mary: OK.",
+   "key": "20365628",
+   "text": "Mary: OK.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/20365628.opus",
+   "ps": "mˈɛɹi : ˌOkˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Tom: Oh, one more thing. One book is for one exchange ticket..",
+   "key": "767ef2e4",
+   "text": "Tom: Oh, one more thing. One book is for one exchange ticket..",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/767ef2e4.opus",
+   "ps": "tˈɑm : ˈO , wˈʌn mˈɔɹ θˈɪŋ . wˈʌn bˈʊk ɪz fɔɹ wˈʌn ɪksʧˈAnʤ tˈɪkət . ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Mary: All right, I can't wait for it. See you then.",
+   "key": "f8262bb7",
+   "text": "Mary: All right, I can't wait for it. See you then.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/f8262bb7.opus",
+   "ps": "mˈɛɹi : ˈɔl ɹˈIt , ˌI kˈænt wˈAt fɔɹ ɪt . sˈi ju ðˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "For people, there are many book-reading ways.",
+   "key": "020863c2",
+   "text": "For people, there are many book-reading ways.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/020863c2.opus",
+   "ps": "fˌɔɹ pˈipᵊl , ðɛɹ ɑɹ mˈɛni bˌʊkɹˈidɪŋ wˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "According to our English club's survey, 51% of the people prefer to read on the phone, while 21% choose to read on the Internet.",
+   "key": "e7ebea59",
+   "text": "According to our English club's survey, 51% of the people prefer to read on the phone, while 21% choose to read on the Internet.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/e7ebea59.opus",
+   "ps": "əkˈɔɹdɪŋ tʊ ˌWəɹ ˈɪŋɡlɪʃ klˈʌbz sˈɜɹvˌA , fˈɪfti wˈʌn pəɹsˈɛnt ʌv ðə pˈipᵊl pɹifˈɜɹ tə ɹˈid ˌɔn ðə fˈOn , wˌIl twˈɛnti wˈʌn pəɹsˈɛnt ʧˈuz tə ɹˈid ˌɔn ði ˈɪntəɹnˌɛt ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Besides, 18% enjoy listening to e-books, and only 10% like reading physical books.",
+   "key": "5c3dff3a",
+   "text": "Besides, 18% enjoy listening to e-books, and only 10% like reading physical books.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/5c3dff3a.opus",
+   "ps": "bəsˈIdz , ˌAtˈin pəɹsˈɛnt ɪnʤˈY lˈɪsənɪŋ tʊ ˈibˌʊks , ænd ˈOnli tˈɛn pəɹsˈɛnt lˈIk ɹˈidɪŋ fˈɪzəkᵊl bˈʊks ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Clearly, digital reading is the most popular because it is convenient to use anywhere.",
+   "key": "95fb4a83",
+   "text": "Clearly, digital reading is the most popular because it is convenient to use anywhere.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/95fb4a83.opus",
+   "ps": "klˈɪɹli , dˈɪʤəTᵊl ɹˈidɪŋ ɪz ðə mˈOst pˈɑpjələɹ bəkˈʌz ɪt ɪz kənvˈinjənt tə jˈuz ˈɛniwˌɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "As for me, I still prefer reading a physical book.",
+   "key": "fb01ac26",
+   "text": "As for me, I still prefer reading a physical book.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/fb01ac26.opus",
+   "ps": "ˌæz fɔɹ mˌi , ˌI stˈɪl pɹifˈɜɹ ɹˈidɪŋ ɐ fˈɪzəkᵊl bˈʊk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "First, holding a real book helps me focus better without being disturbed by phone messages.",
+   "key": "44d0b8d2",
+   "text": "First, holding a real book helps me focus better without being disturbed by phone messages.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/44d0b8d2.opus",
+   "ps": "fˈɜɹst , hˈOldɪŋ ɐ ɹˈiᵊl bˈʊk hˈɛlps mˌi fˈOkəs bˈɛTəɹ wɪðˈWt bˈiɪŋ dəstˈɜɹbd bI fˈOn mˈɛsɪʤᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "Second, paper books are kinder to my eyes, and I love taking notes in them.",
+   "key": "a457d305",
+   "text": "Second, paper books are kinder to my eyes, and I love taking notes in them.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/a457d305.opus",
+   "ps": "sˈɛkənd , pˈApəɹ bˈʊks ɑɹ kˈIndəɹ tə mI ˈIz , ænd ˌI lˈʌv tˈAkɪŋ nˈOts ɪn ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-writing",
+   "en": "No matter how we read, good books open our minds and shape a brighter future.",
+   "key": "77c9bcfa",
+   "text": "No matter how we read, good books open our minds and shape a brighter future.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/77c9bcfa.opus",
+   "ps": "nˈO mˈæTəɹ hˌW wi ɹˈid , ɡˈʊd bˈʊks ˈOpᵊn ˌWəɹ mˈIndz ænd ʃˈAp ɐ bɹˈITəɹ fjˈuʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "It's at the Knowledge Square of Shandong Library.",
+   "key": "4f71eccd",
+   "text": "It's at the Knowledge Square of Shandong Library.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/4f71eccd.opus",
+   "ps": "ˌɪts æt ðə nˈɑləʤ skwˈɛɹ ʌv ʃˌɑndˈɔŋ lˈIbɹˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "It is at the Knowledge Square of Shandong Library.",
+   "key": "559f1487",
+   "text": "It is at the Knowledge Square of Shandong Library.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/559f1487.opus",
+   "ps": "ˌɪt ɪz æt ðə nˈɑləʤ skwˈɛɹ ʌv ʃˌɑndˈɔŋ lˈIbɹˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "It will be held at the Knowledge Square of Shandong Library.",
+   "key": "2c55c46f",
+   "text": "It will be held at the Knowledge Square of Shandong Library.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/2c55c46f.opus",
+   "ps": "ˌɪt wɪl bi hˈɛld æt ðə nˈɑləʤ skwˈɛɹ ʌv ʃˌɑndˈɔŋ lˈIbɹˌɛɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Who will be invited?",
+   "key": "26b1c35e",
+   "text": "Who will be invited?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/26b1c35e.opus",
+   "ps": "hˌu wɪl bi ɪnvˈITᵻd ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Who will they invite?",
+   "key": "b5f77e2b",
+   "text": "Who will they invite?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/b5f77e2b.opus",
+   "ps": "hˌu wɪl ðA ɪnvˈIt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "Who can join it?",
+   "key": "b73345dd",
+   "text": "Who can join it?",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/b73345dd.opus",
+   "ps": "hˌu kæn ʤˈYn ɪt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "It's on the morning of April 21st.",
+   "key": "ba9f0ac5",
+   "text": "It's on the morning of April 21st.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/ba9f0ac5.opus",
+   "ps": "ˌɪts ˌɔn ðə mˈɔɹnɪŋ ʌv ˈApɹəl twˈɛnti fˈɜɹst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "It's in the morning, on April 21st.",
+   "key": "124d2bcf",
+   "text": "It's in the morning, on April 21st.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/124d2bcf.opus",
+   "ps": "ˌɪts ɪn ðə mˈɔɹnɪŋ , ˌɔn ˈApɹəl twˈɛnti fˈɜɹst ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "It's on the morning of April 21.",
+   "key": "931ff480",
+   "text": "It's on the morning of April 21.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/931ff480.opus",
+   "ps": "ˌɪts ˌɔn ðə mˈɔɹnɪŋ ʌv ˈApɹəl twˈɛnti wˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "the books should come out after 2015.",
+   "key": "39ea1caf",
+   "text": "the books should come out after 2015.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/39ea1caf.opus",
+   "ps": "ðə bˈʊks ʃˌʊd kˈʌm ˈWt ˈæftəɹ twˈɛnti fˌɪftˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "they should come out after 2015.",
+   "key": "11b3b5d6",
+   "text": "they should come out after 2015.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/11b3b5d6.opus",
+   "ps": "ðA ʃˌʊd kˈʌm ˈWt ˈæftəɹ twˈɛnti fˌɪftˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "the books must come out after 2015.",
+   "key": "88f7f6c9",
+   "text": "the books must come out after 2015.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/88f7f6c9.opus",
+   "ps": "ðə bˈʊks mˈʌst kˈʌm ˈWt ˈæftəɹ twˈɛnti fˌɪftˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "the books should be published after 2015.",
+   "key": "60d9a280",
+   "text": "the books should be published after 2015.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/60d9a280.opus",
+   "ps": "ðə bˈʊks ʃˌʊd bi pˈʌblɪʃt ˈæftəɹ twˈɛnti fˌɪftˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "One book is for one exchange ticket.",
+   "key": "6de9a186",
+   "text": "One book is for one exchange ticket.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/6de9a186.opus",
+   "ps": "wˈʌn bˈʊk ɪz fɔɹ wˈʌn ɪksʧˈAnʤ tˈɪkət ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "You can get one exchange ticket for one book.",
+   "key": "644c9f0b",
+   "text": "You can get one exchange ticket for one book.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/644c9f0b.opus",
+   "ps": "jˌu kæn ɡɛt wˈʌn ɪksʧˈAnʤ tˈɪkət fɔɹ wˈʌn bˈʊk ."
+  },
+  {
+   "kind": "s",
+   "sec": "sec-situation",
+   "en": "One book for one exchange ticket.",
+   "key": "0634a07e",
+   "text": "One book for one exchange ticket.",
+   "file": "audio/s/jn-9-eng-b-tianqiao-ym1-2024/0634a07e.opus",
+   "ps": "wˈʌn bˈʊk fɔɹ wˈʌn ɪksʧˈAnʤ tˈɪkət ."
+  }
+ ]
+}
