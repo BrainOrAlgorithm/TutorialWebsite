@@ -392,7 +392,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "What do we want?",
-          "zh": "☆ 我们需要什么？",
+          "zh": "☆ 我们想要什么？",
           "words": []
         },
         {
@@ -439,7 +439,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "<u>This</u> is what you can give back to your community.",
-          "zh": "这就是你能回馈社区的方式。",
+          "zh": "这就是你能回馈给你社区的东西。",
           "words": [
             {
               "w": "give back to",
@@ -500,7 +500,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "作者在第一周过后注意到了什么？",
           "optionsZh": {
             "A": "食物被放进了一个大盒子里。",
-            "B": "他的妈妈跟踪那些孩子。",
+            "B": "他的妈妈跟着那些孩子。",
             "C": "食物很快就被吃光了。",
             "D": "他的妈妈不再买食物了。"
           }
@@ -667,7 +667,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "这篇文章的最佳标题是什么？",
           "optionsZh": {
-            "A": "爱的纸袋",
+            "A": "一袋袋的爱",
             "B": "一个大大的拥抱",
             "C": "我的妈妈和我",
             "D": "街头儿童"
@@ -710,7 +710,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "After the first week, I noticed that the food was eaten up very quickly.",
-          "zh": "第一周过后，我注意到食物吃得非常快。",
+          "zh": "第一周过后，我注意到食物很快就被吃光了。",
           "words": [
             {
               "w": "notice",
@@ -1191,7 +1191,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "We all want the newest and latest thing.",
-          "zh": "我们都想要最新、最潮的东西。",
+          "zh": "我们都想要最新的、最近推出的东西。",
           "words": [
             {
               "w": "latest",
@@ -1393,7 +1393,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Mike says recycling your old phone is easy.",
-          "zh": "迈克说回收旧手机其实很简单。",
+          "zh": "迈克说回收旧手机很容易。",
           "words": []
         },
         {
@@ -1405,7 +1405,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "So, before you throw your old cell phone away, use it one last time: search for a cell phone recycling company near you and give them a call.",
-          "zh": "所以，在你把旧手机扔掉之前，再最后用它一次吧：搜索附近的一家手机回收公司，给他们打个电话。",
+          "zh": "所以，在你把旧手机扔掉之前，再最后用它一次吧：搜索你附近的一家手机回收公司，给他们打个电话。",
           "words": [
             {
               "w": "search for",
@@ -1676,7 +1676,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Teamwork can be hard.",
-          "zh": "团队合作可能非常艰难。",
+          "zh": "团队合作可能很难。",
           "words": []
         },
         {
@@ -1783,7 +1783,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "A final reason teamwork is difficult is because there's often no training on how to work on a team.",
-          "zh": "团队合作困难的最后一个原因是，往往缺乏关于如何在团队中协作的培训。",
+          "zh": "团队合作困难的最后一个原因是，往往没有关于如何在团队中协作的培训。",
           "words": [
             {
               "w": "training",
@@ -1795,7 +1795,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "You can't just put people in a room and expect them to work well with each other.",
-          "zh": "你不能只是把一群人放进一个房间，就指望他们彼此合作默契。",
+          "zh": "你不能只是把一群人放进一个房间，就指望他们彼此合作得很好。",
           "words": [
             {
               "w": "expect",
@@ -1879,7 +1879,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "And that's useful information — because one day I might want to turn my ME TEAM into a WE TEAM.",
-          "zh": "这都是非常有用的信息——因为也许有一天，我会想把我的“个人团队（ME TEAM）”变成“集体团队（WE TEAM）”。",
+          "zh": "这是有用的信息——因为也许有一天，我会想把我的“个人团队（ME TEAM）”变成“集体团队（WE TEAM）”。",
           "words": [
             {
               "w": "turn ... into",
@@ -1931,7 +1931,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "G",
           "text": "For example, riding bikes seems impossible at first, but soon you are able to do it.",
-          "zh": "例如，骑自行车起初看起来不可能，但很快你就能学会。"
+          "zh": "例如，骑自行车起初看起来不可能，但很快你就能做到。"
         }
       ],
       "questions": [
@@ -2032,7 +2032,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Your Amazing Brain",
-          "zh": "神奇的大脑",
+          "zh": "你神奇的大脑",
           "words": []
         },
         {
@@ -2084,7 +2084,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Can this small gray organ (器官), which weighs less than one and a half kilos really do so much?",
-          "zh": "这个重不到一公斤半的小灰色器官，真的能做这么多事吗？",
+          "zh": "这个重量不到一公斤半的灰色小器官，真的能做这么多事吗？",
           "words": [
             {
               "w": "organ",
@@ -2200,7 +2200,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Your brain then uses other neurons to send the message back to your foot to shake the bee off quickly.",
-          "zh": "随后，你的大脑利用其他神经元把指令传回你的脚，迅速把蜜蜂甩掉。",
+          "zh": "随后，你的大脑利用其他神经元把信息传回你的脚，迅速把蜜蜂甩掉。",
           "words": [
             {
               "w": "shake ... off",
@@ -2247,7 +2247,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The structure (结构) of your brain changes every time you have a new thought, remember or learn something.",
-          "zh": "每当你产生一个新想法、记住或学到新东西时，你大脑的结构都会发生变化。",
+          "zh": "每当你产生一个新想法、记住或学到某样东西时，你大脑的结构都会发生变化。",
           "words": [
             {
               "w": "structure",
@@ -2259,7 +2259,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[45|For example, riding bikes seems impossible at first, but soon you are able to do it.]]",
-          "zh": "例如，骑自行车起初看起来不可能，但很快你就能学会。",
+          "zh": "例如，骑自行车起初看起来不可能，但很快你就能做到。",
           "words": [
             {
               "w": "impossible",
@@ -2277,7 +2277,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "As you practice, your brain sends \"bike riding\" messages again and again.",
-          "zh": "随着你不断练习，你的大脑会一遍又一遍地发送“骑车”信号。",
+          "zh": "随着你不断练习，你的大脑会一遍又一遍地发送“骑自行车”的信息。",
           "words": [
             {
               "w": "again and again",
@@ -2464,7 +2464,7 @@ window.JINAN_PAPERS.push({
             ]
           },
           "optionsZh": {
-            "A": "你认识鲁班吗？",
+            "A": "你知道鲁班吗？",
             "B": "你喜欢熊猫吗？",
             "C": "它是用丝绸做的吗？",
             "D": "是谁最先制作它的？"
@@ -2534,7 +2534,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Oil-Paper Umbrella",
-          "zh": "中国油纸伞",
+          "zh": "油纸伞",
           "words": []
         },
         {
@@ -2629,7 +2629,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "Linda: Wow! [[49|Who made it first?]]",
-          "zh": "琳达：哇！是谁最先发明制作它的？",
+          "zh": "琳达：哇！是谁最先制作它的？",
           "words": []
         },
         {
@@ -3345,7 +3345,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "By the time I got [[51|out]], I found he'd broken it!",
-          "zh": "等我走出去时，我发现他把花枝折断了！",
+          "zh": "等我走出去时，我发现他已经把它折断了！",
           "words": [
             {
               "w": "by the time",
@@ -3386,7 +3386,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Then I turned back to the broken bush and [[52|touched]] it as if to say silently, \"I'm sorry.\"",
-          "zh": "然后我转身回到被折断的花丛旁，轻轻抚摸着它，仿佛在默默地说：“对不起。”",
+          "zh": "然后我转身回到被折断的花丛旁，摸了摸它，仿佛在默默地说：“对不起。”",
           "words": [
             {
               "w": "touch",
@@ -3596,7 +3596,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Holding Jonathan's hand, I said, \"Thank you, you've [[63|made]] my day.\"",
-          "zh": "我牵着乔纳森的手说：“谢谢你，你让我今天无比开心。”",
+          "zh": "我牵着乔纳森的手说：“谢谢你，你让我一整天都很开心。”",
           "words": [
             {
               "w": "make one's day",
@@ -3974,7 +3974,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "In fact, many people call walking \"one of the great superpowers\" because it makes your brain work harder.",
-          "zh": "事实上，许多人称步行为“伟大的超能力之一”，因为它能让你的大脑更高效地运转。",
+          "zh": "事实上，许多人称步行为“伟大的超能力之一”，因为它能让你的大脑更努力地工作。",
           "words": [
             {
               "w": "superpower",
@@ -4665,7 +4665,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Both trips are really meaningful and fun.",
-          "zh": "这两条路线都非常有意义且充满乐趣。",
+          "zh": "这两种旅行都真的很有意义，也很有趣。",
           "words": [
             {
               "w": "meaningful",

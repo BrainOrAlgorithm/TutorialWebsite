@@ -213,7 +213,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "\"If you tell others about Zip, who will believe you?\"",
-          "zh": "“如果你跟别人说是小狗齐普干的，谁会相信你呢？”",
+          "zh": "“如果你跟别人说齐普的事，谁会相信你呢？”",
           "words": [
             {
               "w": "believe",
@@ -295,7 +295,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "He turned to walk away and knocked into a chair!",
-          "zh": "他转身要走开，却一头撞在了一把椅子上！",
+          "zh": "他转身要走开，却撞上了一把椅子！",
           "words": [
             {
               "w": "knock into",
@@ -319,7 +319,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "The gate light came on. A man opened the door.",
-          "zh": "门廊灯亮了，一名男子打开了门。",
+          "zh": "大门的灯亮了，一名男子打开了门。",
           "words": [
             {
               "w": "come on",
@@ -355,7 +355,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "He just wanted to get away.",
-          "zh": "他只想赶紧离开。",
+          "zh": "他只想离开。",
           "words": [
             {
               "w": "get away",
@@ -1357,7 +1357,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "One day a poor farmer was taking a bag of wheat to town.",
-          "zh": "一天，一位贫穷的农夫正驮着一袋小麦去镇上。",
+          "zh": "一天，一位贫穷的农夫正带着一袋小麦去镇上。",
           "words": [
             {
               "w": "wheat",
@@ -1654,7 +1654,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "当穷农夫看到那位大人物时感觉如何？",
           "optionsZh": {
             "A": "开心的。",
-            "B": "难过失望的。",
+            "B": "难过的。",
             "C": "良好的。",
             "D": "害怕的。"
           }
@@ -1760,7 +1760,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "How to Deal with Bullying",
-          "zh": "如何应对校园欺凌",
+          "zh": "如何应对欺凌",
           "words": [
             {
               "w": "bully",
@@ -1778,7 +1778,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Some older boys are bullying (欺负) him at school.",
-          "zh": "一些高年级的男生在学校欺负他。",
+          "zh": "一些年纪更大的男生在学校欺负他。",
           "words": []
         },
         {
@@ -1855,7 +1855,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It might be your teacher, your parents, or even your friend's parents.",
-          "zh": "这个人可以是你的老师、父母，甚至是你朋友的父母。",
+          "zh": "这个人可能是你的老师、父母，甚至是你朋友的父母。",
           "words": []
         },
         {
@@ -2235,7 +2235,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Helping Children Enjoy Science",
-          "zh": "帮助孩子爱上科学",
+          "zh": "帮助孩子喜欢科学",
           "words": []
         },
         {
@@ -2258,7 +2258,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Helping them enjoy science can be easy; there's no need for a lot of scientific terms (科学术语) or modern labs.",
-          "zh": "帮助他们爱上科学其实很容易，并不需要一大堆科学术语或现代化实验室。",
+          "zh": "帮助他们喜欢科学可以很容易，并不需要一大堆科学术语或现代化实验室。",
           "words": [
             {
               "w": "scientific terms",
@@ -2275,12 +2275,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "You only have to share your children's interests.",
-          "zh": "你只需要分享孩子的兴趣就行了。",
+          "zh": "你只需要和孩子有共同的兴趣。",
           "words": [
             {
               "w": "share",
               "pos": "v.",
-              "zh": "分享"
+              "zh": "共有；分享"
             }
           ]
         },
@@ -2358,7 +2358,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "This began a lot of questions that lasted nearly two hours.",
-          "zh": "这个问题引发了一连串提问，整整持续了近两个小时。",
+          "zh": "这个问题引发了一连串提问，持续了近两个小时。",
           "words": [
             {
               "w": "last",
@@ -2452,7 +2452,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Instead, keep things going by saying, \"That's interesting\" or \"I've never thought of it that way before\", or coming up with more questions or ideas.",
-          "zh": "相反，你可以说“这真有意思”或“我以前从没那样想过”，或者提出更多问题和想法，让讨论继续下去。",
+          "zh": "相反，你可以说“这真有意思”或“我以前从没那样想过”，或者提出更多问题或想法，让讨论继续下去。",
           "words": [
             {
               "w": "instead",
@@ -2519,12 +2519,12 @@ window.JINAN_PAPERS.push({
               "share one's interests 分享某人的兴趣"
             ]
           },
-          "stemZh": "老师帮助孩子爱上科学最重要的一件事是什么？",
+          "stemZh": "老师帮助孩子喜欢科学最重要的一件事是什么？",
           "optionsZh": {
             "A": "让他们观察周围的世界。",
             "B": "让他们在现代化实验室学习。",
-            "C": "告诉他们高深的科学术语。",
-            "D": "分享孩子们的兴趣。"
+            "C": "告诉他们难懂的科学术语。",
+            "D": "和孩子们有共同的兴趣。"
           }
         },
         {
@@ -2644,7 +2644,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "下列哪一种方法在文中没有提及？",
           "optionsZh": {
-            "A": "给孩子讲故事，而不是让他们死记事实。",
+            "A": "给孩子讲故事，而不是让他们记住事实。",
             "B": "给孩子提供亲眼观察事物的机会。",
             "C": "留出足够的时间让孩子寻找问题的答案。",
             "D": "鼓励孩子提出自己的问题。"
@@ -2759,7 +2759,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Before he lay down again, he smoked.",
-          "zh": "在重新躺下之前，他又抽了一根烟。",
+          "zh": "在重新躺下之前，他抽了烟。",
           "words": [
             {
               "w": "lie down",
@@ -2783,7 +2783,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "He found the medicine book and began to read it.",
-          "zh": "他找来一本医学书开始翻看。",
+          "zh": "他找到那本医学书，开始看起来。",
           "words": []
         },
         {
@@ -2823,13 +2823,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "He didn't see his wife was standing by him.",
-          "zh": "他没有察觉到妻子正站在他身边。",
+          "zh": "他没有看到妻子正站在他身边。",
           "words": []
         },
         {
           "para": 2,
           "en": "\"What's wrong with you, dear?\" asked the woman.",
-          "zh": "“亲爱的，你怎么了？”老妇人问。",
+          "zh": "“亲爱的，你怎么了？”女人问。",
           "words": []
         },
         {
@@ -3714,7 +3714,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "When she was twenty years old, she went into [[69|a]] university in Shanghai and successfully finished her studies there.",
-          "zh": "二十岁时，她考入上海的一所大学，并在那里顺利完成了学业。",
+          "zh": "二十岁时，她进入上海的一所大学，并在那里顺利完成了学业。",
           "words": [
             {
               "w": "university",
@@ -3898,7 +3898,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "69",
           "stem": "When she was twenty years old, she went into ______ university in Shanghai and successfully finished her studies there.",
-          "stemZh": "二十岁时，她考入上海的______所大学，并在那里顺利完成了学业。",
+          "stemZh": "二十岁时，她进入上海的______所大学，并在那里顺利完成了学业。",
           "answer": "a",
           "accept": [
             "a"
@@ -4082,7 +4082,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "How to repair the broken relationship?",
-          "zh": "怎样才能修复这段出现裂痕的关系呢？",
+          "zh": "怎样才能修复这段破裂的关系呢？",
           "words": [
             {
               "w": "relationship",
@@ -4149,7 +4149,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Sometimes, especially when you are angry, things can be out of control and you'll say or do something you regret.",
-          "zh": "有时候，尤其是在生气时，局势会失去控制，你就会说出或做出令自己后悔的事。",
+          "zh": "有时候，尤其是在生气时，事情可能会失去控制，你就会说出或做出令自己后悔的事。",
           "words": [
             {
               "w": "out of control",

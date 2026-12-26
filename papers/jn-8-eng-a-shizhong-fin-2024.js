@@ -395,7 +395,7 @@ window.JINAN_PAPERS.push({
               "worry about 担心"
             ]
           },
-          "stemZh": "这两位说话人是什么关系？",
+          "stemZh": "这两位说话人是谁？",
           "optionsZh": {
             "A": "兄妹/姐弟。",
             "B": "父女。",
@@ -478,7 +478,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "一位电影明星。",
             "B": "一只大熊猫。",
-            "C": "露西的表兄。"
+            "C": "露西的表亲。"
           }
         },
         {
@@ -1872,7 +1872,7 @@ window.JINAN_PAPERS.push({
             "A": "你看了什么？",
             "B": "这部电影怎么样？",
             "C": "你在哪里？",
-            "D": "最近怎么样 / 在忙什么？"
+            "D": "最近在忙什么？"
           }
         },
         {
@@ -2866,7 +2866,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Mark and Tony were still laughing about picking up cans when they caught up with Mr. Thomas.",
-          "zh": "马克和托尼正笑着聊捡易拉罐的事时，他们追上了托马斯先生。",
+          "zh": "马克和托尼还在为捡易拉罐的事发笑，这时他们追上了托马斯先生。",
           "words": [
             {
               "w": "catch up with",
@@ -3274,7 +3274,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "But it's hard for people from the north to understand it while talking with each other!",
-          "zh": "但北方人在互相交谈时很难听懂它！",
+          "zh": "但在互相交谈时，来自北方的人很难听懂它！",
           "words": []
         },
         {
@@ -3346,12 +3346,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "You can find differences in old Chinese poems.",
-          "zh": "你在古诗词中也能发现差异。",
+          "zh": "你可以在中国古诗中发现差异。",
           "words": [
             {
-              "w": "poet",
+              "w": "poem",
               "pos": "n.",
-              "zh": "诗人"
+              "zh": "诗；诗歌"
             }
           ]
         },
@@ -3762,7 +3762,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "By the end of the month, wagons (马车) filled with grains were moving into Sessa's house.",
-          "zh": "到了月底，满载麦粒的马车正源源不断开进塞萨家。",
+          "zh": "到了月底，满载麦粒的马车正驶进塞萨的家。",
           "words": [
             {
               "w": "wagon",
@@ -3896,7 +3896,7 @@ window.JINAN_PAPERS.push({
               "once a week 每周一次"
             ]
           },
-          "stemZh": "琳达每周用手洗一次衣服。",
+          "stemZh": "琳达每周用手______ (wash) 一次衣服。",
           "sit": {
             "fill": "washes",
             "en": "Linda washes her clothes by hand once a week.",
@@ -3961,7 +3961,7 @@ window.JINAN_PAPERS.push({
               "grow up 长大"
             ]
           },
-          "stemZh": "我长大后想成为一名科学家。",
+          "stemZh": "我长大后想成为一名______ (science)。",
           "sit": {
             "fill": "scientist",
             "en": "I want to be a scientist when I grow up.",
@@ -4021,7 +4021,7 @@ window.JINAN_PAPERS.push({
               "less polluted 污染更少的"
             ]
           },
-          "stemZh": "将会有更多的树，城市受到的污染也会更少。",
+          "stemZh": "将会有更多的树，城市会没那么______ (pollute)。",
           "sit": {
             "fill": "polluted",
             "en": "There will be more trees and cities will be less polluted.",
@@ -4081,7 +4081,7 @@ window.JINAN_PAPERS.push({
               "party—parties 聚会"
             ]
           },
-          "stemZh": "我们有多少种派对？",
+          "stemZh": "我们有多少种______ (party)？",
           "sit": {
             "fill": "parties",
             "en": "How many kinds of parties do we have?",
@@ -4141,7 +4141,7 @@ window.JINAN_PAPERS.push({
               "sit comfortably 坐得舒服"
             ]
           },
-          "stemZh": "你坐得舒服吗？那我就要开始了。",
+          "stemZh": "你坐得______ (comfortable) 吗？那我就要开始了。",
           "sit": {
             "fill": "comfortably",
             "en": "Are you sitting comfortably? Then I'll begin.",
@@ -4201,7 +4201,7 @@ window.JINAN_PAPERS.push({
               "old people's home 养老院"
             ]
           },
-          "stemZh": "如果你去拜访一家养老院，你会做什么？",
+          "stemZh": "如果你去拜访一家老年______ (people) 之家（养老院），你会做什么？",
           "sit": {
             "fill": "people's",
             "en": "What will you do if you visit an old people's home?",
@@ -4272,7 +4272,7 @@ window.JINAN_PAPERS.push({
               "fourth num. 第四"
             ]
           },
-          "stemZh": "美国的感恩节是在十一月的第四个星期四。",
+          "stemZh": "美国的感恩节是十一月______ (four) 个星期四的一个节日。",
           "sit": {
             "fill": "fourth",
             "en": "Thanksgiving Day in the USA is a holiday on the fourth Thursday of November.",
@@ -4370,7 +4370,7 @@ window.JINAN_PAPERS.push({
               "action movie 动作片"
             ]
           },
-          "stemZh": "起初我们在电视上看了一部动作片。"
+          "stemZh": "起初我们在电视上看了一部______ (act) 片。"
         },
         {
           "id": "69",
@@ -4393,7 +4393,7 @@ window.JINAN_PAPERS.push({
               "so ... that ... 如此……以至于……"
             ]
           },
-          "stemZh": "我太粗心了，飞盘打中了我的全家福。"
+          "stemZh": "我太______ (care) 了，飞盘打中了我的全家福。"
         },
         {
           "id": "70",
@@ -4416,7 +4416,7 @@ window.JINAN_PAPERS.push({
               "break—broke 打破；摔碎"
             ]
           },
-          "stemZh": "它从墙上掉下来摔碎了。"
+          "stemZh": "它从墙上掉下来，______ (break) 了。"
         },
         {
           "id": "71",
@@ -4439,7 +4439,7 @@ window.JINAN_PAPERS.push({
               "not ... until ... 直到……才……"
             ]
           },
-          "stemZh": "直到我父母回来我才回家。"
+          "stemZh": "______父母回来，我才回家。"
         },
         {
           "id": "72",
@@ -4462,7 +4462,7 @@ window.JINAN_PAPERS.push({
               "itself pron. 它自己"
             ]
           },
-          "stemZh": "“也许它自己掉下来的。”"
+          "stemZh": "“也许它是______ (it) 掉下来的。”"
         },
         {
           "id": "73",
@@ -4485,7 +4485,7 @@ window.JINAN_PAPERS.push({
               "tell the truth 说出真相"
             ]
           },
-          "stemZh": "“如果我告诉父母真相，他们会非常生气的。”"
+          "stemZh": "“如果我告诉父母真相，他们______ (be) 非常生气。”"
         },
         {
           "id": "74",
@@ -4508,7 +4508,7 @@ window.JINAN_PAPERS.push({
               "telephone sb. 给某人打电话"
             ]
           },
-          "stemZh": "第二天，我给迈克打电话征求一些建议。"
+          "stemZh": "第二天，我给迈克打电话______ (ask) 一些建议。"
         },
         {
           "id": "75",
@@ -4531,7 +4531,7 @@ window.JINAN_PAPERS.push({
               "understanding adj. 善解人意的"
             ]
           },
-          "stemZh": "无论发生什么，我知道他们永远都会支持我。"
+          "stemZh": "无论发生什么，我知道他们永远都会支持我（stand ______ me）。"
         }
       ],
       "translation": [
@@ -4598,7 +4598,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "When they asked me what had happened, \"I don't know,\" I replied, \"Maybe it fell off [[72|itself]].\"",
-          "zh": "当他们问我发生了什么事时，“我不知道，”我回答，“也许它自己掉下来的。”",
+          "zh": "当他们问我发生了什么事时，“我不知道，”我回答，“也许它是自己掉下来的。”",
           "words": [
             {
               "w": "fall off",
@@ -4634,7 +4634,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The next day, I telephoned Mike [[74|to ask]] for some advice.",
-          "zh": "第二天，我给迈克打电话征求建议。",
+          "zh": "第二天，我给迈克打电话征求一些建议。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "He advised me to talk with my parents.",
+          "zh": "他建议我和父母谈谈。",
           "words": [
             {
               "w": "advise sb. to do",
@@ -4642,12 +4648,6 @@ window.JINAN_PAPERS.push({
               "zh": "建议某人做某事"
             }
           ]
-        },
-        {
-          "para": 4,
-          "en": "He advised me to talk with my parents.",
-          "zh": "他建议我和父母谈谈。",
-          "words": []
         },
         {
           "para": 4,
@@ -5059,7 +5059,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[77|Here are some ideas to help you.]]",
-          "zh": "这里有一些能帮到你的建议。",
+          "zh": "这里有一些可以帮助你的建议。",
           "words": []
         },
         {
@@ -5608,7 +5608,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "During the party, we enjoyed wonderful talent shows, including singing, dancing, and magic tricks. We also played exciting games like guessing riddles.",
-          "zh": "联欢会期间，我们欣赏了精彩的才艺表演，包括唱歌、跳舞和魔术。我们还玩了像猜谜语这样有趣的游戏。",
+          "zh": "联欢会期间，我们欣赏了精彩的才艺表演，包括唱歌、跳舞和魔术。我们还玩了像猜谜语这样令人兴奋的游戏。",
           "words": [
             {
               "w": "talent show",
@@ -5625,7 +5625,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "What interested me most was a funny short play performed by my classmates and our English teacher. Everyone laughed happily and felt truly relaxed.",
-          "zh": "最让我感兴趣的是同学们和英语老师共同表演的一出搞笑短剧。每个人都开心地大笑，感到无比放松。",
+          "zh": "最让我感兴趣的是同学们和英语老师共同表演的一出搞笑短剧。每个人都开心地大笑，感到真正的放松。",
           "words": [
             {
               "w": "short play",

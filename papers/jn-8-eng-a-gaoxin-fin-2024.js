@@ -237,7 +237,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "选出你所听到的句子。",
           "optionsZh": {
-            "A": "她不喜欢看新闻。",
+            "A": "她不喜欢新闻。",
             "B": "他不能来参加我的派对。",
             "C": "我不想当司机。"
           }
@@ -1687,7 +1687,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "The visit to the chocolate museum was [[33|short]], but I sure did learn a lot about a very popular treat.",
-          "zh": "这次巧克力博物馆之行很短暂，但我确实对这种广受欢迎的美味学到了很多。",
+          "zh": "这次巧克力博物馆之行很短暂，但关于这种非常受欢迎的美食，我确实学到了很多。",
           "words": [
             {
               "w": "treat",
@@ -1793,10 +1793,10 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "选出最适合填入第36空的句子。",
           "optionsZh": {
-            "A": "我是凯文。（非电话用语）",
-            "B": "我是凯文。（电话用语）",
+            "A": "我是凯文。",
+            "B": "这边是凯文。",
             "C": "你是谁？",
-            "D": "你是马克吗？"
+            "D": "那边是马克吗？"
           }
         },
         {
@@ -1924,7 +1924,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "选出最适合填入第39空的句子。",
           "optionsZh": {
             "A": "派对什么时候开始？",
-            "B": "而且我怎么去那里？",
+            "B": "那我怎么去那里呢？",
             "C": "他们住在哪里？",
             "D": "但我觉得我可以试一试。"
           }
@@ -1989,7 +1989,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Kevin: Hello. [[36|This is Kevin.]]",
-          "zh": "凯文：你好。我是凯文。",
+          "zh": "凯文：你好。这边是凯文。",
           "words": []
         },
         {
@@ -2019,7 +2019,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Mark: Yeah! Good voice. I don't know what to do for the party. [[38|Can you give me some advice?]]",
-          "zh": "马克：对呀！好嗓音。我不知道派对上做什么节目。你能给我些建议吗？",
+          "zh": "马克：对呀！好嗓音。我不知道要为派对做什么。你能给我些建议吗？",
           "words": [
             {
               "w": "give sb. some advice",
@@ -2399,7 +2399,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Workshop 2 · Join our workshop and turn your old clothes into new things! Date: January 12 · Time: 2:00 p.m.—3:30 p.m. Price: $22 · Bring some old clothes from your home.",
-          "zh": "工作坊 2：加入工作坊，把旧衣服变成新物品！日期：1月12日；时间：下午2:00—3:30；价格：22美元；*从家里带一些旧衣服。",
+          "zh": "工作坊 2：加入工作坊，把旧衣服变成新物品！日期：1月12日；时间：下午2:00—3:30；价格：22美元；从家里带一些旧衣服。",
           "words": [
             {
               "w": "turn ... into ...",
@@ -2573,7 +2573,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "画线词“interrupted”的意思可能是______。",
           "optionsZh": {
             "A": "喜欢和某人分享某物",
-            "B": "阻止某人继续说正在说的话（打断）",
+            "B": "阻止某人继续说正在说的话",
             "C": "向某人道别",
             "D": "邀请某人加入对话"
           }
@@ -2616,7 +2616,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "凯莉对她们的友谊感到不开心是因为______。",
           "optionsZh": {
-            "A": "格蕾丝替她们俩做所有决定",
+            "A": "格蕾丝替她们俩做决定",
             "B": "凯莉不能对格蕾丝说任何话",
             "C": "凯莉根本不喜欢喜剧",
             "D": "格蕾丝不擅长和她的猫相处"
@@ -2725,7 +2725,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "And I had a good idea—I planned to put on a show with my cat, Mimi!",
-          "zh": "我有一个好主意——我计划和我的猫咪咪米一起表演节目！",
+          "zh": "而且我有一个好主意——我计划和我的猫咪咪米一起表演节目！",
           "words": [
             {
               "w": "put on a show",
@@ -2772,7 +2772,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "She picked the sport we played. We watched comedies because she liked them.",
-          "zh": "她挑选我们玩的运动，因为她喜欢我们就看喜剧。",
+          "zh": "她挑选我们玩的运动，我们看喜剧，是因为她喜欢喜剧。",
           "words": [
             {
               "w": "comedy",
@@ -2862,7 +2862,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "After I hung up, I spent the night worrying it could be the end of our friendship.",
-          "zh": "挂断电话后，我整晚都在担心这会是我们友谊的终点。",
+          "zh": "挂断电话后，我整晚都在担心这可能会是我们友谊的终点。",
           "words": [
             {
               "w": "hang up",
@@ -2916,7 +2916,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "I am happy that I spoke up for myself.",
-          "zh": "我很高兴自己为自己说出了心里话。",
+          "zh": "我很高兴我为自己发声了。",
           "words": [
             {
               "w": "speak up for oneself",
@@ -3247,7 +3247,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Besides charity shops, there are stores selling old clothing that shows past fashion, as well as online shops such as Depop and Vinted.",
-          "zh": "除了慈善商店，还有销售复古时尚旧衣的店铺，以及 Depop 和 Vinted 等网店。",
+          "zh": "除了慈善商店，还有出售能体现过去时尚的旧衣服的商店，以及 Depop 和 Vinted 等网店。",
           "words": [
             {
               "w": "as well as",
@@ -3306,7 +3306,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Oxfam says that if everyone in the UK gave away all the clothes they had not worn in the past year to charity shops, as much as 4.9 million tonnes of carbon dioxide could be stopped from getting into the Earth's air.",
-          "zh": "乐施会称，如果英国每个人都将过去一年未穿过的衣物捐给慈善商店，多达490万吨二氧化碳将被阻止进入地球大气。",
+          "zh": "乐施会称，如果英国每个人都将过去一年未穿过的衣物捐给慈善商店，多达490万吨二氧化碳就可以被阻止进入地球大气。",
           "words": [
             {
               "w": "stop ... from doing",
@@ -3324,7 +3324,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "\"Choosing second-hand gives people a way to take action,\" said Lorna Fallon. \"Shopping this way sends a clear message that people want and expect things to change.\"",
-          "zh": "“选择二手衣物给了人们采取行动的方式，”洛娜·法伦说，“以这种方式购物传递了一个明确信息：人们希望并期待改变。”",
+          "zh": "“选择二手衣物给了人们采取行动的方式，”洛娜·法伦说，“以这种方式购物传递了一个明确信息：人们希望并期待情况发生改变。”",
           "words": [
             {
               "w": "take action",
@@ -3495,7 +3495,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "喜欢看动物表演的人",
             "B": "国家提供的资金",
-            "C": "失去工作的人数（失业）",
+            "C": "失去工作的人数",
             "D": "想在马戏团工作的人"
           }
         },
@@ -3708,7 +3708,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The head of the French animal show organization, William worries that the circus workers will lose their jobs. And it is not good for the development of society.",
-          "zh": "法国动物表演协会负责人威廉担心马戏团工人会失去工作，这对社会发展不利。",
+          "zh": "法国动物表演协会负责人威廉担心马戏团工人会失去工作，而且这对社会发展不利。",
           "words": []
         },
         {
@@ -3755,7 +3755,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "And it is meaningful that people can live in peace with animals.",
-          "zh": "人类能与动物和平共处是很有意义的。",
+          "zh": "而且，人类能与动物和平共处是很有意义的。",
           "words": [
             {
               "w": "live in peace with",
@@ -4084,7 +4084,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It really took almost everyone in this family a long time to get used to (习惯) the name.",
-          "zh": "家里几乎所有人都花了很长时间才习惯这个名字。",
+          "zh": "家里几乎所有人真的都花了很长时间才习惯这个名字。",
           "words": [
             {
               "w": "get used to",
@@ -4456,13 +4456,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "You have already known that doing exercise is good for you. It helps you become stronger and thinner.",
-          "zh": "你已经知道运动对你有好处，它能让你更强壮、更苗条，这很重要。",
+          "zh": "你已经知道运动对你有好处，它能让你更强壮、更苗条。",
           "words": []
         },
         {
           "para": 1,
           "en": "That's important. [[71|Here are another three reasons that you might you know.]]",
-          "zh": "这里还有另外三个你或许了解的原因。",
+          "zh": "这很重要。这里还有另外三个你或许了解的原因。",
           "words": [
             {
               "w": "reason",
@@ -4569,7 +4569,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "If you do, you will have fewer chances of dying from a heart disease.",
-          "zh": "如果这样做，你死于心脏病的机会就会更少。",
+          "zh": "如果这样做，你死于心脏病的可能性就会更小。",
           "words": [
             {
               "w": "die from",
@@ -5033,7 +5033,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Only 13% of students do eye exercises every day, 38% do them 4 to 6 times a week, and 49% do them 1 to 3 times a week.",
-          "zh": "只有13%的学生每天做眼保健操，38%每周做4到6次，49%每周只做1到3次。",
+          "zh": "只有13%的学生每天做眼保健操，38%每周做4到6次，49%每周做1到3次。",
           "words": [
             {
               "w": "do eye exercises",

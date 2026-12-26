@@ -84,7 +84,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "选出你所听到的句子。",
           "optionsZh": {
             "A": "来加入我们吧。",
-            "B": "希望能尽快见到你。",
+            "B": "希望很快能见到你。",
             "C": "上课不要迟到。"
           }
         },
@@ -589,7 +589,7 @@ window.JINAN_PAPERS.push({
               "wake sb. up 叫醒某人"
             ]
           },
-          "stemZh": "这只狗一共救了多少人？",
+          "stemZh": "这只狗救了多少人？",
           "optionsZh": {
             "A": "两人。",
             "B": "三人。",
@@ -865,7 +865,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "SALE! T-shirt (men's) · Made of cotton. Sizes: XS(35/37), S(38/40), M(41/43), L(44/46), XL(47/49)",
-          "zh": "特卖！男士 T 恤：纯棉材质。尺码：XS(35/37)、S(38/40)、M(41/43)、L(44/46)、XL(47/49)。",
+          "zh": "特卖！男士 T 恤：棉制成。尺码：XS(35/37)、S(38/40)、M(41/43)、L(44/46)、XL(47/49)。",
           "words": [
             {
               "w": "be made of",
@@ -882,7 +882,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Order number: England T-shirt KQ 8149 dark blue; Scotland T-shirt KQ 8151 dark green; Wales T-shirt KQ 8279 dark red. $10.",
-          "zh": "订单号：英格兰款 KQ 8149 深蓝色；苏格兰款 KQ 8151 深绿色；威尔士款 KQ 8279 深红色。售价 10 美元。",
+          "zh": "订单号：英格兰 T 恤 KQ 8149 深蓝色；苏格兰 T 恤 KQ 8151 深绿色；威尔士 T 恤 KQ 8279 深红色。售价 10 美元。",
           "words": [
             {
               "w": "order number",
@@ -1220,7 +1220,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "When I was a girl growing up, I couldn't once ever remember either my mum or my grandma wasting food.",
-          "zh": "在我从小长大的记忆里，我从未见过妈妈或奶奶浪费过一次食物。",
+          "zh": "在我还是个小女孩、慢慢长大的那段日子里，我一次也不记得妈妈或奶奶浪费过食物。",
           "words": [
             {
               "w": "grow up",
@@ -1249,7 +1249,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I can remember my grandma making a huge pot of potatoes.",
-          "zh": "我记得奶奶常会炖一大锅土豆。",
+          "zh": "我还能记得奶奶做一大锅土豆的情景。",
           "words": [
             {
               "w": "a huge pot of",
@@ -1261,7 +1261,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "We would all eat until we were full enough, but there were always about half of the potatoes leftover.",
-          "zh": "我们每次都会吃到很饱，但总会剩下一半左右的土豆。",
+          "zh": "我们大家都会吃到够饱为止，但总会剩下大约一半的土豆。",
           "words": [
             {
               "w": "full",
@@ -1273,7 +1273,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "A few days later, Grandma would take those potatoes out of the fridge, boil some noodles, add some vegetables and mix them all together.",
-          "zh": "过几天后，奶奶会把那些土豆从冰箱里拿出来，煮些面条，加点蔬菜，再把它们全都拌在一起。",
+          "zh": "几天后，奶奶会把那些土豆从冰箱里拿出来，煮些面条，加点蔬菜，再把它们全都拌在一起。",
           "words": [
             {
               "w": "boil",
@@ -1290,7 +1290,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "And I also remember when I watched my mum fry bacon (煎培根) for us in the mornings, she would always take the oil carefully and pour it into a bottle.",
-          "zh": "我还记得早上看妈妈给我们煎培根时，她总会小心翼翼地把油倒进一个瓶子里。",
+          "zh": "我还记得早上看妈妈给我们煎培根时，她总会小心地把油取出来，倒进一个瓶子里。",
           "words": [
             {
               "w": "fry",
@@ -1307,7 +1307,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Then she would use it later to add flavor (香味) to so many other dishes.",
-          "zh": "然后她以后会用这些油给许多其他菜肴增添香味。",
+          "zh": "然后，她以后会用这些油给许许多多别的菜增添香味。",
           "words": [
             {
               "w": "flavor",
@@ -1319,7 +1319,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I was already an adult when I realized that potatoes didn't taste like bacon at all!",
-          "zh": "直到我已经长大成人，我才恍然大悟土豆原本根本不是培根味的！",
+          "zh": "我已经长大成人了，才意识到土豆吃起来根本不像培根！",
           "words": [
             {
               "w": "realize",
@@ -1336,12 +1336,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I learned their lessons well, and after I grew up, I tried to never waste food myself.",
-          "zh": "我很好地汲取了她们的经验，长大后自己也尽力绝不浪费食物。",
+          "zh": "她们教给我的道理，我学得很好；长大以后，我自己也尽力从不浪费食物。",
           "words": [
             {
               "w": "learn one's lesson",
               "pos": "phr.",
-              "zh": "吸取教训；学到经验"
+              "zh": "学会（别人教的）道理；吸取教训"
             }
           ]
         },
@@ -1417,7 +1417,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "However, when it comes to living, there are no leftovers.",
-          "zh": "然而，谈到人生，却没有“剩菜”可言。",
+          "zh": "然而，说到生活，却没有“剩菜”。",
           "words": [
             {
               "w": "when it comes to",
@@ -1612,12 +1612,12 @@ window.JINAN_PAPERS.push({
               "shopping list 购物清单"
             ]
           },
-          "stemZh": "作者是用什么方式节约食物的？",
+          "stemZh": "作者是怎样用自己的方式节约食物的？",
           "optionsZh": {
             "A": "通过提前购物。",
             "B": "通过把食物扔进垃圾桶。",
             "C": "通过照着妈妈的购物清单买。",
-            "D": "通过规划好接下来一周的膳食。"
+            "D": "通过规划下一周的食物。"
           }
         },
         {
@@ -1775,7 +1775,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Dig deeply into a big, unknown word and you will understand where it came from.",
-          "zh": "深入挖掘一个生僻的长难词，你就会明白它从何而来。",
+          "zh": "深入挖掘一个又长又陌生的单词，你就会明白它从何而来。",
           "words": [
             {
               "w": "dig deeply into",
@@ -1792,7 +1792,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "② As readers, especially those reading in a second language, we need to deal with the text as if we were detectives (侦探) who are just looking for information to unlock the unknown.",
-          "zh": "② 作为读者，尤其是用第二语言阅读的读者，我们需要像侦探一样对待文章——不断搜寻线索来解开未知之谜。",
+          "zh": "② 作为读者，尤其是用第二语言阅读的读者，我们处理文章时，要好像自己是侦探，只是在寻找信息来解开未知的东西。",
           "words": [
             {
               "w": "deal with",
@@ -1819,7 +1819,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Like any good detective arriving on the crime scene, the first thing to do when meeting a new and difficult word is to judge (判断) the situation, to look at everything that is known and see if it helps us to understand what <u>it</u> means.",
-          "zh": "就像任何一位抵达案发现场的优秀侦探一样，遇到陌生难词时要做的第一件事，就是判断语境，审视所有已知信息，看它们是否有助于我们理解这个生词的含义。",
+          "zh": "就像任何一位到达案发现场的优秀侦探一样，遇到一个又新又难的单词时，首先要做的就是判断情况，查看所有已知的信息，看看这些信息能不能帮助我们理解它是什么意思。",
           "words": [
             {
               "w": "crime scene",
@@ -1836,7 +1836,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "③ As you know, prefixes (前缀) and suffixes (后缀) can be added to the beginning or end of words to change the meaning.",
-          "zh": "③ 众所周知，前缀和后缀可以加在单词的开头或结尾来改变词义。",
+          "zh": "③ 正如你所知，前缀和后缀可以加在单词的开头或结尾来改变词义。",
           "words": [
             {
               "w": "prefix",
@@ -1877,7 +1877,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Take time to learn a few of these, put them in your memory, and you will become a master word detective.",
-          "zh": "花时间学习一些词根并牢记在心，你就会成为一名出色的词汇侦探大师。",
+          "zh": "花时间学几个词根，把它们记在脑子里，你就会成为一名单词侦探能手。",
           "words": [
             {
               "w": "put ... in one's memory",
@@ -1918,7 +1918,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "When you meet this root word, you know that the bigger word has something to do with \"other\".",
-          "zh": "当你遇到这个词根时，就知道这个较长的词一定与“另一个”有关。",
+          "zh": "当你遇到这个词根时，你就知道这个更长的词与“另一个”有关。",
           "words": [
             {
               "w": "have something to do with",
@@ -1996,7 +1996,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "⑤ Learn as many root words as possible in the language you are studying.",
-          "zh": "⑤ 在你学习的语言中尽可能多地积累词根。",
+          "zh": "⑤ 在你正在学习的语言中，尽可能多地学习词根。",
           "words": [
             {
               "w": "as ... as possible",
@@ -2020,7 +2020,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Like any new skill, practice and hard work are always paid back.",
-          "zh": "正如任何一项新技能一样，勤加练习与努力付出终会得到回报。",
+          "zh": "正如任何一项新技能一样，练习和努力总会得到回报。",
           "words": [
             {
               "w": "pay back",
@@ -2069,9 +2069,9 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "第 2 段中画线词“it”指代的是什么？",
           "optionsZh": {
-            "A": "具体情况。",
+            "A": "情况。",
             "B": "案发现场。",
-            "C": "一个陌生而困难的单词。",
+            "C": "一个又新又难的单词。",
             "D": "所有已知的信息。"
           }
         },
@@ -2200,7 +2200,7 @@ window.JINAN_PAPERS.push({
               "be present at 出席"
             ]
           },
-          "stemZh": "来自拉丁语的“Sen”意为“年老的（old）”。下列哪句中的加粗词运用了这个拉丁词根？",
+          "stemZh": "来自拉丁语的“Sen”意为“年老的（old）”。下列哪个（加粗的）单词用了这个拉丁词根？",
           "optionsZh": {
             "A": "我哥哥比我大两岁（senior）。",
             "B": "他生病了，所以没来上学（absent）。",
@@ -2305,7 +2305,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "But new research shows that it is also changing the sound of the earth's oceans and seas.",
-          "zh": "但最新研究表明，人类活动也在改变地球海洋的声音环境。",
+          "zh": "但新的研究表明，人类活动也在改变地球海洋的声音。",
           "words": [
             {
               "w": "research",
@@ -2317,7 +2317,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Scientists say these changes influence many sea animals—from very small fish to huge whales.",
-          "zh": "科学家表示，这些变化影响着从极小的鱼类到庞大鲸鱼在内的众多海洋动物。",
+          "zh": "科学家说，这些变化影响着许多海洋动物——从非常小的鱼到巨大的鲸鱼。",
           "words": [
             {
               "w": "influence",
@@ -2346,7 +2346,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "For fish, sound is probably a better way to sense their environment than light.",
-          "zh": "对鱼类来说，声音或许是比光线更好的感知环境的方式。",
+          "zh": "对鱼类来说，声音很可能是比光线更好的感知环境的方式。",
           "words": [
             {
               "w": "sense",
@@ -2392,7 +2392,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Many ocean animals use sounds to find good places to give birth.",
-          "zh": "许多海洋动物会借助声音寻找适合产卵或分娩的地方。",
+          "zh": "许多海洋动物会借助声音寻找生育后代的好地方。",
           "words": [
             {
               "w": "give birth",
@@ -2416,7 +2416,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "However, increased noise from humans is making it harder for these animals to hear each other.",
-          "zh": "然而，人类制造的日益增多的噪音正让这些动物越来越难以听清彼此。",
+          "zh": "然而，人类制造的日益增多的噪音正让这些动物更难听到彼此。",
           "words": [
             {
               "w": "increased",
@@ -2428,7 +2428,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The noise comes from shipping traffic, underwater oil and gas exploration (爆炸), and other noisy human activity.",
-          "zh": "这些噪音来源于航运交通、水下油气勘探爆破以及其他嘈杂的人类活动。",
+          "zh": "这些噪音来源于航运交通、水下石油和天然气的勘探以及其他嘈杂的人类活动。",
           "words": [
             {
               "w": "shipping traffic",
@@ -2445,7 +2445,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "For many sea animals, their efforts to communicate are being masked (被掩盖) by sounds that humans have introduced.",
-          "zh": "对许多海洋动物而言，它们努力发出的交流声正被人类引入的噪音所掩盖。",
+          "zh": "对许多海洋动物来说，它们为交流所做的努力正被人类带来的声音所掩盖。",
           "words": [
             {
               "w": "effort",
@@ -2462,7 +2462,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Experts explain the word \"masking\", which happens when one or more noises in the water block (阻截) sound important to an ocean animal's life.",
-          "zh": "专家解释了“掩蔽效应（masking）”一词：它指水中的一种或多种噪音阻截了对海洋动物生命至关重要的声音。",
+          "zh": "专家解释了“掩盖（masking）”这个词：当水中的一种或多种噪音阻截了对海洋动物的生活很重要的声音时，就会发生掩盖。",
           "words": [
             {
               "w": "block",
@@ -2486,7 +2486,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It is full of large ships traveling to Asia, Europe, and Africa.",
-          "zh": "那里往来穿梭着驶向亚洲、欧洲和非洲的大型船只。",
+          "zh": "那里满是驶往亚洲、欧洲和非洲的大型船只。",
           "words": [
             {
               "w": "be full of",
@@ -2534,7 +2534,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Experts say that influence of noise on sea animals are not well understood.",
-          "zh": "专家指出，噪音对海洋动物的影响尚未被完全摸清。",
+          "zh": "专家指出，噪音对海洋动物的影响还没有被充分了解。",
           "words": [
             {
               "w": "be well understood",
@@ -2575,7 +2575,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Many sea animals are showing higher levels of stress because of noise.",
-          "zh": "许多海洋动物正因噪音而表现出更高水平的应激压力。",
+          "zh": "许多海洋动物正因噪音而表现出更高程度的压力。",
           "words": [
             {
               "w": "stress",
@@ -2604,7 +2604,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "But noise pollution is another necessary thing we need to be monitoring.",
-          "zh": "但噪音污染同样是我们需要持续监测的另一项重要问题。",
+          "zh": "但噪音污染是我们需要监测的另一件必要的事。",
           "words": [
             {
               "w": "monitor",
@@ -2616,7 +2616,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "When it comes to something humans can do for the ocean, we need to think about how to make it quieter.",
-          "zh": "说到人类能为海洋做些什么，我们需要思考如何让海洋安静下来。",
+          "zh": "说到人类能为海洋做些什么，我们需要思考如何让海洋变得更安静。",
           "words": [
             {
               "w": "quieter",
@@ -2640,7 +2640,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "You can reduce or turn off sound right away.",
-          "zh": "你可以立刻减小或关闭噪音。",
+          "zh": "你可以立刻减小或关闭声音。",
           "words": [
             {
               "w": "turn off",
@@ -2657,7 +2657,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "It's not like plastics or climate change, which are much harder to <u>undo</u>.",
-          "zh": "它不像塑料污染或气候变化那样难以消除其影响。",
+          "zh": "它不像塑料或气候变化，那些要难消除得多。",
           "words": [
             {
               "w": "undo",
@@ -2886,7 +2886,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "以下哪项最适合作为本文的标题？",
           "optionsZh": {
             "A": "为什么海洋动物如此吵闹？",
-            "B": "拯救海洋动物的有效方法。",
+            "B": "拯救海洋动物的有用的方法。",
             "C": "人类正让海洋变得过于喧闹。",
             "D": "海洋面临的哪种威胁最大？"
           }
@@ -2930,7 +2930,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "F",
           "text": "When making art, we are making decisions about what we like.",
-          "zh": "在创作艺术时，我们正在对自己喜欢的事物做出决定。"
+          "zh": "在创作艺术时，我们是在决定自己喜欢什么。"
         },
         {
           "key": "G",
@@ -3005,7 +3005,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Art is helpful to improve our self-knowledge and self-expression.",
-          "zh": "艺术有助于提升我们的自我认知和自我表达能力。",
+          "zh": "艺术有助于提升我们的自我认知和自我表达。",
           "words": [
             {
               "w": "self-knowledge",
@@ -3022,7 +3022,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[41|When making art, we are making decisions about what we like.]]",
-          "zh": "在创作艺术时，我们正在对自己喜欢的事物做出决定。",
+          "zh": "在创作艺术时，我们是在决定自己喜欢什么。",
           "words": []
         },
         {
@@ -3081,7 +3081,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "We express ourselves by making a physical representation (象征) of our inner world.",
-          "zh": "我们通过将内心世界具象化来表达自我。",
+          "zh": "我们通过为自己的内心世界做出一个有形的象征来表达自己。",
           "words": [
             {
               "w": "representation",
@@ -3121,7 +3121,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "If we want to build a relationship with others, we can show them our art.",
-          "zh": "如果我们想与他人建立联系，可以把自己的艺术作品展示给他们看。",
+          "zh": "如果我们想与他人建立关系，可以把自己的艺术作品展示给他们看。",
           "words": [
             {
               "w": "build a relationship with",
@@ -3133,7 +3133,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "They may share with us how our art makes them feel; they may ask how we got the idea of creating the work; they may tell us their understanding of making art.",
-          "zh": "他们可能会分享我们的作品带给他们的感受，可能会问我们创作的灵感来源，也可能会谈谈自己对艺术创作的理解。",
+          "zh": "他们可能会分享我们的作品带给他们的感受，可能会问我们是怎么想到要创作这件作品的，也可能会谈谈自己对艺术创作的理解。",
           "words": [
             {
               "w": "understanding",
@@ -3151,7 +3151,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "What's more, those of us who are interested in making art can be attracted to the creation of others.",
-          "zh": "而且，我们当中热爱艺术创作的人也会被他人的作品所吸引。",
+          "zh": "而且，我们当中对艺术创作感兴趣的人也会被他人的作品所吸引。",
           "words": [
             {
               "w": "be attracted to",
@@ -3174,7 +3174,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Art can help us pay more attention to the process rather than the product.",
-          "zh": "艺术还能帮助我们更关注过程而非结果。",
+          "zh": "艺术能帮助我们更多地关注过程，而不是成品。",
           "words": [
             {
               "w": "rather than",
@@ -3852,7 +3852,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "What should you do if you are in this situation?",
-          "zh": "如果你身处这种境地，你会怎么做呢？",
+          "zh": "如果你身处这种境地，你应该怎么做？",
           "words": []
         },
         {
@@ -3870,7 +3870,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "She knows what it feels like to be alone at a new school.",
-          "zh": "她深知在新学校独自一人的滋味。",
+          "zh": "她知道在新学校独自一人是什么滋味。",
           "words": [
             {
               "w": "alone",
@@ -3911,7 +3911,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "But if she asked to join someone and was [[55|refused]], she felt embarrassed.",
-          "zh": "但如果她请求加入别人却遭到拒绝，她又会觉得十分尴尬。",
+          "zh": "但如果她请求加入别人却遭到拒绝，她又会觉得尴尬。",
           "words": [
             {
               "w": "refuse",
@@ -3928,7 +3928,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "She created a lunch-planning app to help students like [[56|her]] find people to have lunch with.",
-          "zh": "于是她开发了一款午餐约伴应用，帮助像她一样的学生找到一起吃午饭的伙伴。",
+          "zh": "她开发了一款安排午餐的应用，帮助像她一样的学生找到可以一起吃午饭的人。",
           "words": [
             {
               "w": "create",
@@ -3940,7 +3940,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The app called Sit With Us is [[57|simple]].",
-          "zh": "这款名为“Sit With Us（与我们同坐）”的应用操作非常简单。",
+          "zh": "这款名为“Sit With Us（与我们同坐）”的应用很简单。",
           "words": [
             {
               "w": "simple",
@@ -3976,7 +3976,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "They can then use the app to decide when and where to [[59|meet]].",
-          "zh": "随后他们可以用这款应用约定见面的时间和地点。",
+          "zh": "随后他们可以用这款应用决定什么时候、在哪里见面。",
           "words": [
             {
               "w": "decide",
@@ -3988,7 +3988,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "This allows students to make [[60|plans]] online instead of face-to-face.",
-          "zh": "这让学生们可以在线上制订计划，而不用面对面开口。",
+          "zh": "这让学生们可以在线上制订计划，而不用面对面制订。",
           "words": [
             {
               "w": "make plans",
@@ -4022,7 +4022,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Natalie is happy to see that many people like her app, [[62|especially]] those who suffer from bullying (遭受欺凌).",
-          "zh": "娜塔莉很高兴看到这么多人喜欢她的应用，尤其是那些遭受校园欺凌的孩子。",
+          "zh": "娜塔莉很高兴看到许多人喜欢她的应用，尤其是那些遭受欺凌的人。",
           "words": [
             {
               "w": "especially",
@@ -4097,7 +4097,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "In her [[64|talk]], Natalie wanted people to know that you don't have to do something [[65|big]] to change lives.",
-          "zh": "在她的演讲中，娜塔莉希望人们明白：你不必非得做多么宏大的事才能改变人生。",
+          "zh": "在她的演讲中，娜塔莉希望人们明白：你不必做什么大事，也能改变人们的生活。",
           "words": [
             {
               "w": "talk",
@@ -4109,7 +4109,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Sometimes, a simple thing like having a friend to enjoy lunch with can make a difference in creating a more welcoming school environment.",
-          "zh": "有时候，像找个朋友一起吃午饭这样一件简单的小事，就能在营造更加友善包容的校园环境方面发挥重要作用。",
+          "zh": "有时候，像有个朋友一起享用午餐这样一件简单的事，就能对营造一个更友好的校园环境起到作用。",
           "words": [
             {
               "w": "make a difference",
@@ -4630,7 +4630,7 @@ window.JINAN_PAPERS.push({
             ]
           },
           "optionsZh": {
-            "A": "可能地",
+            "A": "很可能；大概",
             "B": "确切地",
             "C": "通常地",
             "D": "尤其；特别"
@@ -4794,7 +4794,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "What should you do if you have a headache?",
-          "zh": "如果你头疼了，你会怎么办？",
+          "zh": "如果你头疼了，你应该怎么办？",
           "words": [
             {
               "w": "headache",
@@ -4830,7 +4830,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "More than 4,000 years ago, ancient Egyptians used dried leaves to treat pain.",
-          "zh": "4000 多年前，古埃及人就使用干树叶来缓解疼痛。",
+          "zh": "4000 多年前，古埃及人就使用干树叶来治疗疼痛。",
           "words": [
             {
               "w": "ancient",
@@ -4847,7 +4847,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "And in the fourth century B.C., a medicine made from tree bark (树皮) [[67|was used]] to treat fevers.",
-          "zh": "公元前 4 世纪，一种由树皮制成的药物被用来治疗发烧。",
+          "zh": "而在公元前 4 世纪，一种由树皮制成的药物被用来治疗发烧。",
           "words": [
             {
               "w": "bark",
@@ -4985,7 +4985,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "After studying it, she developed a medicine that saved millions of people from dying.",
-          "zh": "经过研究后，她研发出一种药物，挽救了数百万人的生命。",
+          "zh": "研究了这种药草之后，她研发出一种药物，挽救了数百万人的生命。",
           "words": [
             {
               "w": "save ... from dying",
@@ -5050,7 +5050,7 @@ window.JINAN_PAPERS.push({
               "actually adv. 实际上；事实上"
             ]
           },
-          "stemZh": "但阿司匹林实际上真是一种现代药物吗？"
+          "stemZh": "但阿司匹林______(actual)是一种现代药物吗？"
         },
         {
           "id": "67",
@@ -5072,7 +5072,7 @@ window.JINAN_PAPERS.push({
               "be used to do sth. 被用来做某事"
             ]
           },
-          "stemZh": "公元前 4 世纪，一种由树皮制成的药物被用来治疗发烧。"
+          "stemZh": "而在公元前 4 世纪，一种由树皮制成的药物______(use)来治疗发烧。"
         },
         {
           "id": "68",
@@ -5094,7 +5094,7 @@ window.JINAN_PAPERS.push({
               "one of + 最高级 + 复数名词 最……之一"
             ]
           },
-          "stemZh": "如今，它是世界上最便宜且最有用的药物之一。"
+          "stemZh": "如今，它是世界上______(cheap)且最有用的药物之一。"
         },
         {
           "id": "69",
@@ -5116,7 +5116,7 @@ window.JINAN_PAPERS.push({
               "come from 来自；源自"
             ]
           },
-          "stemZh": "我们今天使用的一些药物来自传统中医。"
+          "stemZh": "我们今天使用的一些药物来______传统中医。"
         },
         {
           "id": "70",
@@ -5138,7 +5138,7 @@ window.JINAN_PAPERS.push({
               "begin doing sth. 开始做某事"
             ]
           },
-          "stemZh": "公元前 3 世纪，一些人开始研究人体。"
+          "stemZh": "公元前 3 世纪，一些人______(begin)研究人体。"
         },
         {
           "id": "71",
@@ -5160,7 +5160,7 @@ window.JINAN_PAPERS.push({
               "record one's results 记录某人的结果"
             ]
           },
-          "stemZh": "他们尝试了许多不同的方法来治疗病人，并记录下了他们的结果。"
+          "stemZh": "他们尝试了许多不同的方法来治疗病人，并记录下______(they)结果。"
         },
         {
           "id": "72",
@@ -5182,7 +5182,7 @@ window.JINAN_PAPERS.push({
               "what they found 他们的发现"
             ]
           },
-          "stemZh": "2000 多年来，医生们把他们发现的东西记录在书里。"
+          "stemZh": "2000 多年来，医生们把他们发现的______记录在书本里。"
         },
         {
           "id": "73",
@@ -5204,7 +5204,7 @@ window.JINAN_PAPERS.push({
               "in the past 在过去"
             ]
           },
-          "stemZh": "中国医学研究员屠呦呦发现，在过去人们曾用一种开黄花的药草来治疗发烧。"
+          "stemZh": "中国医学研究员屠呦呦发现，在______过去，人们用一种开黄花的药草治疗发烧。"
         },
         {
           "id": "74",
@@ -5227,7 +5227,7 @@ window.JINAN_PAPERS.push({
               "pay little attention to 很少关注"
             ]
           },
-          "stemZh": "几个世纪以来，西方医学很少关注传统中医。"
+          "stemZh": "______(century)以来，西方医学很少关注中医。"
         },
         {
           "id": "75",
@@ -5250,7 +5250,7 @@ window.JINAN_PAPERS.push({
               "develop new medicines 研发新药"
             ]
           },
-          "stemZh": "但如今，科学家们正在研究传统疗法以研发新药。"
+          "stemZh": "但如今，科学家们正在研究传统疗法______(develop)新药。"
         }
       ]
     },
@@ -5735,7 +5735,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Worse still, some students simply copy the answers without thinking, so they may become poorer in problem solving.",
-          "zh": "更糟糕的是，有些学生不加思考就直接抄答案，因此他们的独立解题能力可能会变差。",
+          "zh": "更糟糕的是，有些学生不加思考就直接抄答案，因此他们的解题能力可能会变差。",
           "words": [
             {
               "w": "worse still",

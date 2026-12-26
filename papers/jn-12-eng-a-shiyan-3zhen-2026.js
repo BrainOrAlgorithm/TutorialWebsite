@@ -358,7 +358,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "多年的专注投入。",
-            "B": "极高的名气。",
+            "B": "广为人知的名气。",
             "C": "低廉的收费。"
           },
           "answer": "A",
@@ -572,7 +572,7 @@ window.JINAN_PAPERS.push({
           "id": "14",
           "num": 14,
           "stem": "Why does the man pay for the dinner?",
-          "stemZh": "男士为什么抢着付晚餐的钱？",
+          "stemZh": "男士为什么付晚餐的钱？",
           "options": [
             {
               "key": "A",
@@ -627,7 +627,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "去拍视频。",
-            "B": "去尽情玩乐。",
+            "B": "去玩得开心。",
             "C": "去接受祝福。"
           },
           "answer": "B",
@@ -688,7 +688,7 @@ window.JINAN_PAPERS.push({
           "id": "17",
           "num": 17,
           "stem": "What is the talk mainly about?",
-          "stemZh": "这段独白主要讲的是什么？",
+          "stemZh": "这段讲话主要讲的是什么？",
           "options": [
             {
               "key": "A",
@@ -987,7 +987,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "You may submit up to 25 photos across the WPY categories, and the same photograph can enter more than one category.",
-          "zh": "你可在 WPY 各参赛类别中最多提交 25 张照片，同一张照片可参加多个类别。",
+          "zh": "你在 WPY 的所有类别中加起来最多可提交 25 张照片，同一张照片可参加多个类别。",
           "words": [
             {
               "w": "submit",
@@ -1173,7 +1173,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "展示你的摄影作品。",
-            "B": "获得新的摄影器材。",
+            "B": "获得新的设备。",
             "C": "向他人普及野生动物知识。",
             "D": "在伦敦组织展览。"
           },
@@ -1367,7 +1367,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Promising him a free treat if he succeeded, Alselwi watched as Davies raised his average to 88%, eventually earning a place on the honor roll.",
-          "zh": "他承诺若对方成功便送一份免费甜点，随后看着戴维斯把平均分提高到 88%，最终登上优等生名单。",
+          "zh": "他承诺若对方成功便送一份免费美食，随后看着戴维斯把平均分提高到 88%，最终登上优等生名单。",
           "words": [
             {
               "w": "average",
@@ -1469,7 +1469,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Known online as \"Island Ock,\" Alselwi was born in Yemen and previously operated a Bronx deli from 2019 to 2022.",
-          "zh": "他在网上被称作“岛橡”，出生于也门，2019 年至 2022 年间曾在布朗克斯经营一家熟食店。",
+          "zh": "他在网上被称作“Island Ock”（意思是“岛上兄弟”），出生于也门，2019 年至 2022 年间曾在布朗克斯经营一家熟食店。",
           "words": [
             {
               "w": "operate",
@@ -1481,7 +1481,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "He credits his brother with helping him overcome a difficult period in his life, an experience that informs his commitment to encouraging young people through perseverance and positive reinforcement.",
-          "zh": "他把帮助自己度过人生艰难时期归功于他的兄弟，这段经历也塑造了他以坚持和正向激励鼓励年轻人的那份执着。",
+          "zh": "他说，是他的兄弟帮助他度过了人生中的一段艰难时期，这段经历也塑造了他以坚持和正向激励鼓励年轻人的那份执着。",
           "words": [
             {
               "w": "credit sb. with",
@@ -1807,7 +1807,7 @@ window.JINAN_PAPERS.push({
             "A": "提升商品销量。",
             "B": "扩大他的倡议计划。",
             "C": "回报他的社区。",
-            "D": "发起更多众筹活动。"
+            "D": "发起更多活动。"
           },
           "answer": "B",
           "score": 2.5,
@@ -1964,7 +1964,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "An AI-driven microdroplet flow reactor, for instance, consumed 500 times less material than manual experiments while optimizing a complex nanoparticle synthesis in just one month.",
-          "zh": "例如，一个由人工智能驱动的微液滴流动反应器，在优化某种复杂纳米颗粒合成时，仅用一个月就完成，耗材比人工实验少 500 倍。",
+          "zh": "例如，一个由人工智能驱动的微液滴流动反应器，在优化某种复杂纳米颗粒合成时，仅用一个月就完成，消耗的材料只有人工实验的五百分之一。",
           "words": [
             {
               "w": "flow reactor",
@@ -2134,7 +2134,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Instead, autonomous labs are envisioned to complement human capabilities.",
-          "zh": "相反，无人实验室被设想为对人类能力的补充。",
+          "zh": "相反，自主实验室被设想为对人类能力的补充。",
           "words": [
             {
               "w": "envision",
@@ -2273,7 +2273,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "强调自动化实验室的安全风险。",
             "B": "说明这一研究领域的发展前景。",
-            "C": "证明自主系统的高效实力。",
+            "C": "证明自主系统的高效率。",
             "D": "证实它与自动化网络的相似性。"
           },
           "answer": "C",
@@ -2360,9 +2360,9 @@ window.JINAN_PAPERS.push({
             }
           ],
           "optionsZh": {
-            "A": "他们将会接纳并善用机器人系统。",
+            "A": "他们将会欣然接纳机器人系统。",
             "B": "他们会把创造性工作让给人工智能系统。",
-            "C": "他们会把强大技术集中到少数人手中。",
+            "C": "他们会把强大的技术集中起来。",
             "D": "他们将亲自处理重复性任务。"
           },
           "answer": "A",
@@ -2407,7 +2407,7 @@ window.JINAN_PAPERS.push({
             "A": "机器人系统：开发新材料的步骤",
             "B": "人工智能与机器人：人类研究者的替代品",
             "C": "自动化实验：人工智能研究背后的隐形推手",
-            "D": "无人实验室：科学探索的有力前景工具"
+            "D": "无人实验室：一种前景广阔的科学探索工具"
           },
           "answer": "D",
           "score": 2.5,
@@ -2490,7 +2490,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Approved in June by China's National Medical Products Administration, satri-cel marks the world's first CAR T-cell therapy to gain official permission for solid tumors (肿瘤).",
-          "zh": "satri-cel 于 6 月获中国国家药品监督管理局批准上市，成为全球首个获得实体瘤官方许可的 CAR-T 细胞疗法。",
+          "zh": "satri-cel 于 6 月获中国国家药品监督管理局批准，成为全球首个获得官方许可、用于治疗实体瘤的 CAR-T 细胞疗法。",
           "words": [
             {
               "w": "approve",
@@ -2640,7 +2640,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The Shenzhen Geno-Immune Medical Institute ranks first, with 98 ongoing projects.",
-          "zh": "深圳基因免疫医学研究所排名第一，在研项目达 98 个。",
+          "zh": "深圳市免疫基因治疗研究院排名第一，在研项目达 98 个。",
           "words": [
             {
               "w": "ongoing",
@@ -2696,7 +2696,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Even so, the therapy accessible in Shanghai has not yet become available worldwide.",
-          "zh": "即便如此，在上海可获得的这一疗法尚未在全球普及。",
+          "zh": "即便如此，这种在上海能够获得的疗法，还不是全世界都能获得。",
           "words": [
             {
               "w": "accessible",
@@ -2933,7 +2933,7 @@ window.JINAN_PAPERS.push({
             "A": "频繁地。",
             "B": "显然地。",
             "C": "独立地。",
-            "D": "出乎意料地；凭空地。"
+            "D": "出乎意料地。"
           },
           "answer": "D",
           "score": 2.5,
@@ -3199,7 +3199,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It does not mean the problem disappears, but your ability to handle it improves.",
-          "zh": "这并不意味着问题消失，而是你处理它的能力提高了。",
+          "zh": "这并不意味着问题消失，但你处理它的能力会提高。",
           "words": []
         },
         {
@@ -3542,12 +3542,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Inspired by other [[44|patients]] using exoskeleton technology, Picot began training with the device, which [[45|responded to]] his swinging to help him stand and walk.",
-          "zh": "受其他使用外骨骼技术的（44）患者的鼓舞，皮科特开始用这一装置训练，该装置（45）响应他的摆腿动作以帮助他站立和行走。",
+          "zh": "受其他使用外骨骼技术的（44）患者的鼓舞，皮科特开始用这一装置训练，该装置（45）响应他的摆动动作以帮助他站立和行走。",
           "words": [
             {
               "w": "swing",
               "pos": "n./v.",
-              "zh": "摆动；摆腿〔同义：sway, motion〕"
+              "zh": "摆动；摇摆〔同义：sway, motion〕"
             }
           ],
           "grammar": [
@@ -3622,7 +3622,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "His mother, Akilah Parker, expressed immense pride in her son for believing in himself and [[51|braving]] the difficulties.",
-          "zh": "母亲阿基拉·帕克为儿子相信自己并（51）勇敢面对困难而无比自豪。",
+          "zh": "他的母亲阿基拉·帕克表示，她为儿子相信自己并（51）勇敢面对困难而无比自豪。",
           "words": [
             {
               "w": "immense",
@@ -4423,7 +4423,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Over the past few months, some users have joked that mastering the \"Shanshen Step\" could help them squeeze into a packed rush-hour subway train, while others have turned the move into playful routines, [[58|which]] mock (模仿) the idea of sneaking away from work.",
-          "zh": "过去几个月里，一些网友开玩笑说，学会“闪身步”能帮他们挤进高峰时段拥挤的地铁；另一些人则把这个动作编成了好玩的固定套路，用来调侃上班时偷偷溜走的想法。",
+          "zh": "过去几个月里，一些网友开玩笑说，学会“闪身步”能帮他们挤进高峰时段拥挤的地铁；另一些人则把这个动作编成了好玩的成套动作，用来调侃上班时偷偷溜走的想法。",
           "words": [
             {
               "w": "squeeze into",
@@ -4448,7 +4448,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "routine",
               "pos": "n.",
-              "zh": "固定套路；惯例〔同义：pattern, practice〕"
+              "zh": "（舞蹈、表演的）一套动作〔同义：pattern, practice〕"
             },
             {
               "w": "mock",
@@ -4588,7 +4588,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Its popularity has spread far beyond dance studios, [[65|and]] schools across the country now teach it in PE classes.",
-          "zh": "它的流行已远远超出舞蹈教室，（65）如今全国各地的学校都在体育课上教它。",
+          "zh": "它的流行已远远超出舞蹈教室，（65）而且全国各地的学校如今在体育课上教它。",
           "words": [
             {
               "w": "studio",
@@ -5334,7 +5334,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Speaking softly, my father rinsed away the mud and gently wrapped his spare cotton scarf around the injured leg, while I offered the trembling fawn a few wild berries from our wicker basket.",
-          "zh": "父亲轻声安抚着，洗净伤口上的泥污，用自己的备用棉围巾轻轻包扎好伤腿；与此同时，我从柳条篮里拿出几颗野莓喂给瑟瑟发抖的小鹿。",
+          "zh": "父亲轻声说着话，洗净伤口上的泥污，用自己的备用棉围巾轻轻包扎好伤腿；与此同时，我从柳条篮里拿出几颗野莓喂给瑟瑟发抖的小鹿。",
           "words": [
             {
               "w": "rinse away",
@@ -5375,7 +5375,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Testing its bandaged leg with two cautious steps, it regained its balance and limped eagerly toward its mother.",
-          "zh": "它小心翼翼地迈出两步试探了一下包扎好的前腿，重新稳住平衡后便迫不及待地一瘸一拐走向母亲。",
+          "zh": "它小心翼翼地迈出两步试探了一下包扎好的腿，重新稳住平衡后便迫不及待地一瘸一拐走向母亲。",
           "words": [
             {
               "w": "cautious",
@@ -5450,7 +5450,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Slowly, the pair vanished into the shadowy woods, leaving my father and me filled with quiet warmth over this unforgettable bond between humans and nature.",
-          "zh": "慢慢地，母子俩消失在幽深的林影中，只留下我和父亲心头涌动着静谧的暖意，久久回味着这份人与自然之间难忘的羁绊。",
+          "zh": "慢慢地，母子俩消失在幽深的林影中，这份人与自然之间难忘的羁绊，让我和父亲心中充满了静静的暖意。",
           "words": [
             {
               "w": "vanish into",
@@ -5663,7 +5663,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "Slowly, the pair vanished into the shadowy woods, leaving my father and me filled with quiet warmth over this unforgettable bond between humans and nature.",
-            "zh": "慢慢地，母子俩消失在幽深的林影中，只留下我和父亲心头涌动着静谧的暖意，久久回味着这份人与自然之间难忘的羁绊。",
+            "zh": "慢慢地，母子俩消失在幽深的林影中，这份人与自然之间难忘的羁绊，让我和父亲心中充满了静静的暖意。",
             "pattern": "画面句, leaving sb. filled with + 情感 over + 主题升华",
             "note": "用 leaving + 宾语 + filled with... 自然升华主题，避免生硬说教。"
           }

@@ -310,7 +310,7 @@ window.JINAN_PAPERS.push({
           "para": 2,
           "heading": true,
           "en": "Science Experiment Table",
-          "zh": "科学实验记录表",
+          "zh": "科学实验表格",
           "words": [
             {
               "w": "table",
@@ -605,7 +605,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "男孩和同事共进午餐时为什么感觉很好？",
           "optionsZh": {
             "A": "因为他非常饿。",
-            "B": "因为他觉得自己融入了这个集体。",
+            "B": "因为他觉得自己属于这个集体。",
             "C": "因为他可以放松自己。",
             "D": "因为他比同事们年长。"
           }
@@ -699,19 +699,19 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "My First Summer Job at a Restaurant",
-          "zh": "我的第一份餐厅暑期兼职",
+          "zh": "我的第一份暑期工作：在餐厅",
           "words": [
             {
               "w": "summer job",
               "pos": "phr.",
-              "zh": "暑期兼职"
+              "zh": "暑期工作"
             }
           ]
         },
         {
           "para": 1,
           "en": "At the end of my first year in high school, I realized, as a sixteen-year-old boy, I needed to find a summer job since I was tired of having to ask my parents for money.",
-          "zh": "高一结束时，作为一名十六岁的男孩，我意识到自己需要找一份暑期工作，因为我厌倦了总是向父母要钱。",
+          "zh": "高一结束时，作为一名十六岁的男孩，我意识到自己需要找一份暑期工作，因为我厌倦了不得不向父母要钱。",
           "words": [
             {
               "w": "realize",
@@ -728,7 +728,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "I imagined having a job at a store or at a summer camp where I could play games with children.",
-          "zh": "我原本幻想在商店上班，或者去夏令营陪孩子们做游戏。",
+          "zh": "我想象着在商店上班，或者去夏令营陪孩子们做游戏。",
           "words": [
             {
               "w": "imagine",
@@ -791,7 +791,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The thought of getting up in the early morning to go clean up after people made me regret ever asking for a job.",
-          "zh": "一想到大清早起床去收拾别人留下的残局，我就后悔自己当初非要找份工作。",
+          "zh": "一想到大清早起床去收拾别人留下的残局，我就后悔自己当初要找工作。",
           "words": [
             {
               "w": "regret",
@@ -1037,7 +1037,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "马慧燕为什么能在书法中找到心灵的平静？",
           "optionsZh": {
             "A": "因为她可以分享自己的作品。",
-            "B": "因为这有助于她放空思绪。",
+            "B": "因为这有助于让她的思绪变得清澈。",
             "C": "因为这对她的工作有帮助。",
             "D": "因为她喜欢书法很多年了。"
           }
@@ -1185,7 +1185,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Before losing herself in the enjoyment of writing Chinese calligraphy(书法) for hours, Ma Huiyan makes a pot of tea using a beautiful tea set.",
-          "zh": "在沉浸于数小时中国书法的乐趣之前，马慧燕会用一套精致的茶具泡一壶茶。",
+          "zh": "在一连几个小时沉浸于写中国书法的乐趣之前，马慧燕会用一套漂亮的茶具泡一壶茶。",
           "words": [
             {
               "w": "lose oneself in",
@@ -1202,7 +1202,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "She says it's the perfect way to relax after a busy week.",
-          "zh": "她说这是忙碌一周后最完美的放松方式。",
+          "zh": "她说这是忙碌一周后完美的放松方式。",
           "words": [
             {
               "w": "relax",
@@ -1289,7 +1289,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Sometimes, when she completes a piece, she shares it on Douyin and tons of viewers post their works following the video and exchange opinions on how their works look.",
-          "zh": "有时，每当她完成一幅作品，她会分享到抖音上，大批观众跟着视频晒出自己的作品并交流品评。",
+          "zh": "有时，她完成一幅作品后会把它分享到抖音上，大批观众就跟着视频发布自己的作品，并就作品看起来怎么样交流看法。",
           "words": [
             {
               "w": "complete",
@@ -1306,7 +1306,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "At a time when people use a computer keyboard for writing, the ancient Chinese art of writing with a history of several thousand years still leaves a lasting mark on people's lives, according to Fang Jianxun, a calligraphy researcher.",
-          "zh": "书法研究者方建勋表示，在人们使用电脑键盘打字的时代，这门拥有数千年历史的中国古老书写艺术依然在人们生活中留下深远印记。",
+          "zh": "书法研究者方建勋表示，在人们使用电脑键盘打字的时代，这门拥有数千年历史的中国古老书写艺术依然在人们生活中留下持久的印记。",
           "words": [
             {
               "w": "keyboard",
@@ -1444,7 +1444,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "When the weather is good, he goes to a park and writes on the ground.",
-          "zh": "天气好的时候，他就去公园在地上练字。",
+          "zh": "天气好的时候，他就去公园在地上写字。",
           "words": []
         },
         {
@@ -1491,7 +1491,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Calligraphy's timeless charm remains strong even in the modern age.",
-          "zh": "即使在现代社会，书法永恒的魅力依然强劲。",
+          "zh": "即使在现代，书法永恒的魅力依然强劲。",
           "words": [
             {
               "w": "timeless",
@@ -1745,7 +1745,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "这篇文章的主要写作目的是什么？",
           "optionsZh": {
             "A": "鼓励人们去打广告。",
-            "B": "介绍广告的各种形式。",
+            "B": "描述广告的各种形式。",
             "C": "比较广告中的不同产品。",
             "D": "列举打广告的原因。"
           }
@@ -1886,7 +1886,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The world of advertising is all about making an impression and getting noticed, and this can lead people to be very creative.",
-          "zh": "广告世界的核心就是给人留下深刻印象并吸引注意，这能激发人们极富创意。",
+          "zh": "广告世界的核心就是给人留下深刻印象并吸引注意，这会让人们变得非常有创意。",
           "words": [
             {
               "w": "make an impression",
@@ -1903,7 +1903,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "For example, an airline paid a café to advertise the price of their flights to Rome in the foam(泡沫) of coffee.",
-          "zh": "例如，一家航空公司付钱请咖啡馆在咖啡泡沫里宣传他们飞往罗马的机票价格。",
+          "zh": "例如，一家航空公司付钱请一家咖啡馆在咖啡泡沫里宣传他们飞往罗马的机票价格。",
           "words": [
             {
               "w": "airline",
@@ -1978,7 +1978,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "He placed a small card behind the windows that he cleaned which said: \"If you can read this, I've done a good job\", followed, of course, by his telephone number.",
-          "zh": "他在自己擦过的玻璃后面放了一张小卡片，上面写着：“如果你能看清这行字，说明我干得很棒”，当然后面还附上了他的电话号码。",
+          "zh": "他在自己擦过的窗户后面放了一张小卡片，上面写着：“如果你能看清这行字，说明我干得很棒”，当然后面还附上了他的电话号码。",
           "words": [
             {
               "w": "follow",
@@ -2002,7 +2002,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Instead of using people, you could use something else, like cows.",
-          "zh": "除了用人之外，你还可以用别的东西，比如奶牛。",
+          "zh": "你可以不用人，而用别的东西，比如奶牛。",
           "words": [
             {
               "w": "instead of",
@@ -2032,7 +2032,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "When facing ads, they may think \"Can't we have a cup of coffee or a walk along the beach without someone trying to sell us something?\"",
-          "zh": "面对广告时，他们可能会想：“难道我们就不能安安静静喝杯咖啡或在海滩上散步，而没有人在一旁试图向我们推销东西吗？”",
+          "zh": "面对广告时，他们可能会想：“难道我们就不能喝杯咖啡或在海滩上散散步，而没有人试图向我们推销东西吗？”",
           "words": [
             {
               "w": "face",
@@ -2070,7 +2070,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "C",
           "text": "He spent hours uncovering wonders of nature and imagining wildly in mind.",
-          "zh": "他花了好几个小时探索大自然的奥秘，并在脑海中天马行空地想象。"
+          "zh": "他花了好几个小时揭开大自然的奥秘，并在脑海中天马行空地想象。"
         },
         {
           "key": "D",
@@ -2080,7 +2080,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "E",
           "text": "But nobody told him that the TV robots had people inside.",
-          "zh": "但没有人告诉他电视里的机器人里面藏着真人。"
+          "zh": "但没有人告诉他电视里的机器人里面有人。"
         },
         {
           "key": "F",
@@ -2182,7 +2182,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "How Creative Experts Build Creativity",
-          "zh": "创意大师如何培养创造力",
+          "zh": "创意专家如何培养创造力",
           "words": [
             {
               "w": "creativity",
@@ -2325,12 +2325,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[42|He spent hours uncovering wonders of nature and imagining wildly in mind.]]",
-          "zh": "他花了好几个小时探索大自然的奥秘，并在脑海中天马行空地想象。",
+          "zh": "他花了好几个小时揭开大自然的奥秘，并在脑海中天马行空地想象。",
           "words": [
             {
               "w": "uncover",
               "pos": "v.",
-              "zh": "发掘；探索"
+              "zh": "揭开；发现"
             },
             {
               "w": "wonder",
@@ -2497,7 +2497,7 @@ window.JINAN_PAPERS.push({
           "para": 5,
           "heading": true,
           "en": "Don't Give Up",
-          "zh": "永不放弃",
+          "zh": "不要放弃",
           "words": [
             {
               "w": "give up",
@@ -2527,7 +2527,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "[[45|But nobody told him that the TV robots had people inside.]]",
-          "zh": "但没有人告诉他电视里的机器人里面藏着真人。",
+          "zh": "但没有人告诉他电视里的机器人里面有人。",
           "words": [
             {
               "w": "inside",
@@ -2545,7 +2545,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "After a year, he succeeded after failing many times!",
-          "zh": "经历多次失败后，一年后他竟然成功了！",
+          "zh": "经历多次失败后，一年后他成功了！",
           "words": [
             {
               "w": "succeed",
@@ -3612,7 +3612,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "In Southport, Florida, my dad works long hours cleaning pools.",
-          "zh": "在佛罗里达州的南港，我爸爸每天花很长时间清理泳池。",
+          "zh": "在佛罗里达州的南港，我爸爸长时间地工作，清理泳池。",
           "words": [
             {
               "w": "clean",
@@ -3764,7 +3764,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Dad laughed together with us.",
-          "zh": "爸爸和我们一起开怀大笑。",
+          "zh": "爸爸和我们一起大笑。",
           "words": []
         },
         {
@@ -3823,7 +3823,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It's nice to see Dad smiling again, as if the time he spent shooting with us lifted his spirits and [[62|brought back]] his ability to laugh.",
-          "zh": "再次看到爸爸露出笑容真好，仿佛和我们一起投篮的时光振奋了他的精神，找回了他开怀大笑的能力。",
+          "zh": "再次看到爸爸露出笑容真好，仿佛和我们一起投篮的时光振奋了他的精神，找回了他笑的能力。",
           "words": [
             {
               "w": "lift one's spirits",
@@ -3857,7 +3857,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Life hasn't been easy these years and it's hard for Dad to support our family.",
-          "zh": "这几年生活一直不容易，爸爸养家很辛苦。",
+          "zh": "这几年生活一直不容易，爸爸要养活我们一家很难。",
           "words": [
             {
               "w": "support",
@@ -3881,7 +3881,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "When Dad laughs, everything feels right.",
-          "zh": "每当爸爸笑起来，一切都显得那么美好。",
+          "zh": "每当爸爸笑起来，一切都感觉刚刚好。",
           "words": []
         },
         {
@@ -3940,7 +3940,7 @@ window.JINAN_PAPERS.push({
               "make a living 谋生"
             ]
           },
-          "stemZh": "它展示了给予的______。"
+          "stemZh": "这句话展示了给予的______ (important)。"
         },
         {
           "id": "67",
@@ -3960,7 +3960,7 @@ window.JINAN_PAPERS.push({
               "volunteer v. 做志愿服务"
             ]
           },
-          "stemZh": "志愿服务让我更多地了解那些拥有比我______的人。"
+          "stemZh": "志愿服务让我更多地了解那些拥有比我______ (little) 的人。"
         },
         {
           "id": "68",
@@ -3980,7 +3980,7 @@ window.JINAN_PAPERS.push({
               "in need 需要帮助的"
             ]
           },
-          "stemZh": "我惊讶于他们的家竟是如此拥挤______。"
+          "stemZh": "我惊讶于他们的家竟然______ (be) 如此拥挤。"
         },
         {
           "id": "69",
@@ -4000,7 +4000,7 @@ window.JINAN_PAPERS.push({
               "learn about 了解"
             ]
           },
-          "stemZh": "在与他们交谈时，我了解了______困难。"
+          "stemZh": "在与他们交谈的过程中，我了解了______ (they) 困难。"
         },
         {
           "id": "70",
@@ -4020,7 +4020,7 @@ window.JINAN_PAPERS.push({
               "care for 关心；照顾"
             ]
           },
-          "stemZh": "这段经历教会我更多地关心与我______不同的人。"
+          "stemZh": "这段经历教会了我更多地关心______我不同的人。"
         },
         {
           "id": "71",
@@ -4040,7 +4040,7 @@ window.JINAN_PAPERS.push({
               "treasure v. 珍惜"
             ]
           },
-          "stemZh": "当我在一所学校做志愿______残障学生时，我注意到他们对小事是多么心怀感激。"
+          "stemZh": "当我在一所学校做志愿者______ (teach) 残障学生时，我注意到他们对微小的事物是多么 (72) ______ (thank)。"
         },
         {
           "id": "72",
@@ -4060,7 +4060,7 @@ window.JINAN_PAPERS.push({
               "everyday tasks 日常事务"
             ]
           },
-          "stemZh": "当我在一所学校做志愿去教残障学生时，我注意到他们对小事是多么______。"
+          "stemZh": "当我在一所学校做志愿者 (71) ______ (teach) 残障学生时，我注意到他们对微小的事物是多么______ (thank)。"
         },
         {
           "id": "73",
@@ -4080,7 +4080,7 @@ window.JINAN_PAPERS.push({
               "during the past few years 在过去的几年里"
             ]
           },
-          "stemZh": "在过去的几年里，做志愿工作______我的生活更多意义。"
+          "stemZh": "在过去的几年里，做志愿工作______ (give) 我的生活更多意义。"
         },
         {
           "id": "74",
@@ -4100,7 +4100,7 @@ window.JINAN_PAPERS.push({
               "go through 经历；度过"
             ]
           },
-          "stemZh": "这不只是日复一日地生活，而是为我周围的世界带来______改变。"
+          "stemZh": "这不只是日复一日地过日子，而是为我周围的世界带来______改变。"
         },
         {
           "id": "75",
@@ -4122,7 +4122,7 @@ window.JINAN_PAPERS.push({
               "matter v. 要紧；有意义"
             ]
           },
-          "stemZh": "每当我做志愿服务时，我感觉自己______助力建设真正有意义的事物，不仅为了今天，也为了未来。"
+          "stemZh": "每当我做志愿服务时，我觉得自己______ (help) 建设真正有意义的事物，不仅是为了今天，也是为了未来。"
         }
       ],
       "translation": [
@@ -4142,7 +4142,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Winston Churchill once said: \"We make a living by what we get, but we make a life by what we give.\"",
-          "zh": "温斯顿·丘吉尔曾说过：“我们靠索取谋生，但靠给予成就人生。”",
+          "zh": "温斯顿·丘吉尔曾说过：“我们靠得到的东西谋生，但靠给予的东西成就人生。”",
           "words": [
             {
               "w": "make a living",
@@ -4166,7 +4166,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "One of the ways of giving to those around us is through volunteer work.",
-          "zh": "向身边的人付出爱的方式之一就是参与志愿工作。",
+          "zh": "向身边的人给予的方式之一就是参与志愿工作。",
           "words": [
             {
               "w": "volunteer work",
@@ -4207,7 +4207,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I was surprised at how crowded their homes [[68|were]].",
-          "zh": "我惊讶于他们的屋子竟然如此拥挤。",
+          "zh": "我惊讶于他们的家竟然如此拥挤。",
           "words": [
             {
               "w": "crowded",
@@ -4243,7 +4243,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Volunteering made me treasure the simple joys in life.",
-          "zh": "志愿服务也让我懂得珍惜生活中的简单快乐。",
+          "zh": "志愿服务让我懂得珍惜生活中的简单快乐。",
           "words": [
             {
               "w": "treasure",
@@ -4255,7 +4255,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "When I volunteered at a school [[71|to teach]] disabled students, I noticed how much they are [[72|thankful]] for small things.",
-          "zh": "当我在一所学校做志愿去教残障学生时，我注意到他们对微小的事物是多么心怀感激。",
+          "zh": "当我在一所学校做志愿者去教残障学生时，我注意到他们对微小的事物是多么心怀感激。",
           "words": [
             {
               "w": "disabled",
@@ -4301,7 +4301,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "I am able to see the world beyond myself and my own needs.",
-          "zh": "我能够看到超越自己与自身需求之外的世界。",
+          "zh": "我能够看到自己和自身需求之外的世界。",
           "words": [
             {
               "w": "beyond",
@@ -4795,7 +4795,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I am writing to recommend Uncle Wang, our 55-year-old school guard, as \"A Person Who Warms Us\".",
-          "zh": "我写这封信是为了推荐我们 55 岁的学校保安王叔叔当选“温暖校园年度人物”。",
+          "zh": "我写这封信是为了推荐我们 55 岁的学校保安王叔叔当选“温暖我们的人”。",
           "words": [
             {
               "w": "recommend",
@@ -4812,7 +4812,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Though he works a simple job at the school gate, he is always warm-hearted, patient and full of care for every student.",
-          "zh": "虽然他在校门口做着一份平凡的工作，但他总是热心肠、有耐心，并且对每一位学生充满关爱。",
+          "zh": "虽然他在校门口做着一份简单的工作，但他总是热心肠、有耐心，并且对每一位学生充满关爱。",
           "words": [
             {
               "w": "warm-hearted",
@@ -4846,7 +4846,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Uncle Wang quickly handed me a dry towel and shared his big umbrella to walk me to the teaching building, even though his own shoulder got soaked.",
-          "zh": "王叔叔赶忙递给我一条干毛巾，还撑起他的大伞一路送我到教学楼，尽管他自己的肩膀都被雨水淋湿了。",
+          "zh": "王叔叔赶忙递给我一条干毛巾，还撑起他的大伞一路送我到教学楼，尽管他自己的肩膀都湿透了。",
           "words": [
             {
               "w": "towel",
@@ -4892,7 +4892,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Uncle Wang brings warmth and safety to our whole campus, so I sincerely believe he deserves this honor.",
-          "zh": "王叔叔为整个校园带来了温暖与安全感，因此我真诚地相信他当之无愧这份荣誉。",
+          "zh": "王叔叔为整个校园带来了温暖与安全感，因此我真诚地相信他应该得到这份荣誉。",
           "words": [
             {
               "w": "campus",
@@ -5112,13 +5112,13 @@ window.JINAN_PAPERS.push({
         "keySentences": [
           {
             "en": "I am writing to recommend Uncle Wang, our 55-year-old school guard, as \"A Person Who Warms Us\".",
-            "zh": "我写信是为了推荐我们 55 岁的学校保安王叔叔当选“温暖校园年度人物”。",
+            "zh": "我写这封信是为了推荐我们 55 岁的学校保安王叔叔当选“温暖我们的人”。",
             "pattern": "I am writing to recommend + 人选（同位语补充年龄与身份）+ as + 荣誉称号.",
             "note": "提名信、推荐信标准开篇句，信息密度高且非常正式得体。"
           },
           {
             "en": "Uncle Wang quickly handed me a dry towel and shared his big umbrella to walk me to the teaching building, even though his own shoulder got soaked.",
-            "zh": "王叔叔赶忙递给我一条干毛巾，还撑起他的大伞一路送我到教学楼，尽管他自己的肩膀都被雨水淋湿了。",
+            "zh": "王叔叔赶忙递给我一条干毛巾，还撑起他的大伞一路送我到教学楼，尽管他自己的肩膀都湿透了。",
             "pattern": "主语 + 动词 A and 动词 B to ..., even though + 对比细节.",
             "note": "连续动作加 even though 对比细节，让人物的关爱跃然纸上。"
           },
@@ -5136,7 +5136,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "Uncle Wang brings warmth and safety to our whole campus, so I sincerely believe he deserves this honor.",
-            "zh": "王叔叔为整个校园带来了温暖与安全感，因此我真诚地相信他当之无愧这份荣誉。",
+            "zh": "王叔叔为整个校园带来了温暖与安全感，因此我真诚地相信他应该得到这份荣誉。",
             "pattern": "主语 + brings A and B to ..., so I sincerely believe he/she deserves this honor.",
             "note": "推荐信经典收束句式，既有理由总结又有诚恳支持。"
           }

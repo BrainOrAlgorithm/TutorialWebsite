@@ -162,7 +162,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "选出你所听到的句子。",
           "optionsZh": {
             "A": "这些是我的铅笔。",
-            "B": "那里有很多公园。",
+            "B": "有很多公园。",
             "C": "那些钢笔是他们的。"
           }
         },
@@ -357,7 +357,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "这个男孩是什么意思？",
           "optionsZh": {
             "A": "他不喜欢那场派对。",
-            "B": "他在派对上玩得很开心。",
+            "B": "他非常喜欢那场派对。",
             "C": "他没有去参加派对。"
           }
         },
@@ -594,7 +594,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "噪音污染。",
             "B": "垃圾问题。",
-            "C": "水污染。"
+            "C": "被污染的水。"
           }
         },
         {
@@ -668,7 +668,7 @@ window.JINAN_PAPERS.push({
               "each one 每一个"
             ]
           },
-          "stemZh": "丹尼尔每份工作做多长时间？",
+          "stemZh": "丹尼尔每份工作做了多长时间？",
           "optionsZh": {
             "A": "一周。",
             "B": "一个月。",
@@ -828,7 +828,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "辛苦又忙碌。",
             "B": "困难但有趣。",
-            "C": "与众不同但无聊。"
+            "C": "不同又无聊。"
           }
         }
       ]
@@ -862,7 +862,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "As the show ended, the main performer from New York City Ballet (NYCB), the company's first Chinese principal dancer (首席舞者) in 74 years, Chun Wai Chan once again impressed (给……留下深刻印象) all the people with his wonderful [[21|performance]] in George Balanchine's The Nutcracker (《胡桃夹子》).",
-          "zh": "演出落幕时，纽约城市芭蕾舞团的主要演员、该团 74 年来首位华裔首席舞者陈镇威，以在乔治·巴兰钦《胡桃夹子》中的精彩表演再次给所有人留下了深刻印象。",
+          "zh": "演出落幕时，纽约城市芭蕾舞团的主要演员、该团 74 年来首位华人首席舞者陈镇威，以在乔治·巴兰钦《胡桃夹子》中的精彩表演再次给所有人留下了深刻印象。",
           "words": [
             {
               "w": "performer",
@@ -2071,7 +2071,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "We have set up a group, Home Love, to help older people who need to fix up their homes.",
-          "zh": "我们成立了“爱之家”公益小组，帮助需要修缮房屋的老年人。",
+          "zh": "我们成立了一个小组“爱之家”，帮助需要修缮房屋的老年人。",
           "words": [
             {
               "w": "fix up",
@@ -2484,7 +2484,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"The number of students in learning the Chinese language at Cairo University is on the ___▲___ every year,\" she added.",
-          "zh": "“开罗大学学习汉语的学生人数每年都在上升。”她补充道。",
+          "zh": "“开罗大学学习汉语的学生人数每年都在 ___▲___。”她补充道。",
           "words": [
             {
               "w": "on the rise",
@@ -2496,7 +2496,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "ECU vice-president Rasha El-Kholy said that, \"the event aims at connecting the Egyptian and the Chinese culture through learning about some traditional Chinese ways of printing and handicrafts.",
-          "zh": "埃及中国大学副校长拉沙·埃尔-霍利说：“此次活动旨在通过学习中国传统印刷术和手工艺，将埃及文化与中国文化连接起来。”",
+          "zh": "埃及中国大学副校长拉沙·埃尔-霍利说：“此次活动旨在通过了解一些中国传统的印刷方法和手工艺，将埃及文化与中国文化连接起来。”",
           "words": [
             {
               "w": "aim at",
@@ -2803,7 +2803,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Zara Rutherford, a nineteen-year-old British-Belgian pilot, has set a new world record for being the youngest woman to fly alone around the world.",
-          "zh": "19 岁的英裔比利时飞行员扎拉·卢瑟福创下了新的世界纪录，成为独自环游世界的最年轻女性。",
+          "zh": "19 岁的英国和比利时双重国籍飞行员扎拉·卢瑟福创下了新的世界纪录，成为独自驾机环球飞行的最年轻女性。",
           "words": [
             {
               "w": "pilot",
@@ -2890,7 +2890,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Rutherford had to land on two points opposite each other on Earth, Jambi in Indonesia and Tumaco in Colombia, to meet the requirements for a round-the-world flight.",
-          "zh": "为了满足环球飞行的要求，卢瑟福必须在地球上互为对跖点的两个地点——印度尼西亚的占碑和哥伦比亚的图马科——降落。",
+          "zh": "为了满足环球飞行的要求，卢瑟福必须在地球上位置正好相对的两个地点——印度尼西亚的占碑和哥伦比亚的图马科——降落。",
           "words": [
             {
               "w": "opposite",
@@ -2907,7 +2907,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "She said that the last part of her trip, from Germany, was difficult because of heavy rain and snow. But she was happy to be accompanied (陪伴) by the Belgian Air Force's Red Devils team before landing.",
-          "zh": "她说，从德国出发的最后一段旅程因雨雪交加而非常艰难，但在着陆前有比利时空军“红魔”飞行队伴飞，她感到很高兴。",
+          "zh": "她说，从德国出发的最后一段旅程因为大雨和大雪而很艰难，但在着陆前有比利时空军“红魔”飞行队伴飞，她感到很高兴。",
           "words": [
             {
               "w": "accompany",
@@ -2925,7 +2925,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "She gained her pilot's license in 2020 and after several months' further training, she started flying all by herself when her 17th birthday came.",
-          "zh": "她在 2020 年拿到飞行员执照，经过几个月的进阶训练后，在 17 岁生日到来时开始独自飞行。",
+          "zh": "她在 2020 年拿到飞行员执照，经过几个月的进一步训练后，在 17 岁生日到来时开始独自飞行。",
           "words": [
             {
               "w": "gain",
@@ -2959,7 +2959,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "On her website, Rutherford wrote that young boys are often taught to be scientists, astronauts, CEOs, or presidents through toys, history classes, movies, and street names. However, girls are often encouraged to be kind, helpful, beautiful, and sweet.",
-          "zh": "卢瑟福在网站上写道，小男孩常通过玩具、历史课、电影和街道命名被鼓励成为科学家、宇航员、首席执行官或总统；而女孩却常常只被鼓励变得善良、乐于助人、漂亮和甜美。",
+          "zh": "卢瑟福在网站上写道，小男孩常通过玩具、历史课、电影和街道命名被教导要成为科学家、宇航员、首席执行官或总统；而女孩却常常被鼓励变得善良、乐于助人、漂亮和甜美。",
           "words": []
         },
         {
@@ -3388,7 +3388,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "People living here have more convenience for communication than before. Fast public transportation enables us to reach almost everywhere.",
-          "zh": "生活在这里的人们对外联系比以前方便得多，快捷的公共交通让我们几乎能到达每一个角落。",
+          "zh": "生活在这里的人们交流联系比以前更方便，快捷的公共交通让我们几乎能到达每一个角落。",
           "words": [
             {
               "w": "convenience",
@@ -3417,7 +3417,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Zhoushan is no more only a fishing village in people's eyes. It has already become famous, not just for its seafood, but also for being a wonderful tourist attraction.",
-          "zh": "舟山在人们眼中不再只是渔村，它不仅以海鲜出名，也成为了绝佳的旅游胜地。",
+          "zh": "舟山在人们眼中不再只是渔村，它已经出了名，不仅因为海鲜，还因为它是一个极好的旅游景点。",
           "words": [
             {
               "w": "tourist attraction",
@@ -3686,7 +3686,7 @@ window.JINAN_PAPERS.push({
             "A": "我们应该努力接受并善用生活中的变化。",
             "B": "作者的家乡在未来几年将变化得更快。",
             "C": "作者家乡的发展会带来许多变化。",
-            "D": "每个人都能为家乡的发展贡献力量。"
+            "D": "每个人都能对家乡的发展起到作用。"
           }
         }
       ]
@@ -3796,7 +3796,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[64|Although]] some of the old backpacks are no longer of their right color or size, there are still many things you can do with them.",
-          "zh": "虽然有些旧背包的颜色或尺寸不再合适，但你仍然有很多办法可以处理利用它们。",
+          "zh": "虽然有些旧背包的颜色或尺寸不再合适，你仍然可以用它们做很多事情。",
           "words": [
             {
               "w": "no longer",
@@ -3814,13 +3814,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "For example, do you feel it difficult [[66|to find]] your tools in the house?",
-          "zh": "例如，你觉得在家里很难找到工具吗？",
+          "zh": "例如，你觉得在家里很难找到自己的工具吗？",
           "words": []
         },
         {
           "para": 2,
           "en": "Well, you can solve this problem by making use of your old backpacks to store all kinds of tools.",
-          "zh": "你可以利用旧背包收纳各种工具来解决这个问题。",
+          "zh": "嗯，你可以利用旧背包收纳各种工具来解决这个问题。",
           "words": [
             {
               "w": "make use of",
@@ -3883,7 +3883,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Remember: rubbish can be turned into treasures!",
-          "zh": "记住：垃圾可以变废为宝！",
+          "zh": "记住：垃圾可以变成宝贝！",
           "words": []
         }
       ],
@@ -3909,7 +3909,7 @@ window.JINAN_PAPERS.push({
               "popular among 在……中流行"
             ]
           },
-          "stemZh": "在过去 30 年里，背包在学生中变得常见且流行。"
+          "stemZh": "在过去 30 年里，背包 (61)______ 学生变得既普遍又流行。"
         },
         {
           "id": "62",
@@ -3931,7 +3931,7 @@ window.JINAN_PAPERS.push({
               "end up 最终处于；以……告终"
             ]
           },
-          "stemZh": "五年前，一项研究表明 85% 的旧背包最终进了垃圾堆。"
+          "stemZh": "五年前，一项研究表明 85% 的旧背包 (62)______ (end) 进了垃圾堆。"
         },
         {
           "id": "63",
@@ -3954,7 +3954,7 @@ window.JINAN_PAPERS.push({
               "material n. 材料"
             ]
           },
-          "stemZh": "但正如我们所知，大多数背包是由不同材料制成的。"
+          "stemZh": "但正如我们所知，大多数背包用不同材料 (63)______ (produce)。"
         },
         {
           "id": "64",
@@ -3977,7 +3977,7 @@ window.JINAN_PAPERS.push({
               "no longer 不再"
             ]
           },
-          "stemZh": "虽然有些旧背包不再是合适的颜色或尺寸，但你仍有很多办法可以利用它们。"
+          "stemZh": "(64)______ 有些旧背包的颜色或尺寸不再合适，你仍然可以用它们做很多事情。"
         },
         {
           "id": "65",
@@ -3999,7 +3999,7 @@ window.JINAN_PAPERS.push({
               "useful ways 实用的方法"
             ]
           },
-          "stemZh": "这里有一些对你有用的方法。"
+          "stemZh": "这里 (65)______ (be) 一些对你有用的方法。"
         },
         {
           "id": "66",
@@ -4021,7 +4021,7 @@ window.JINAN_PAPERS.push({
               "tool n. 工具"
             ]
           },
-          "stemZh": "例如，你觉得在家里很难找到自己的工具吗？"
+          "stemZh": "例如，你觉得在家里很难 (66)______ (find) 自己的工具吗？"
         },
         {
           "id": "67",
@@ -4043,7 +4043,7 @@ window.JINAN_PAPERS.push({
               "excellent adj. 极好的；优秀的"
             ]
           },
-          "stemZh": "此外，把旧背包放到网上出售也是一个极好的主意。"
+          "stemZh": "此外，把旧背包放到网上出售也是 (67)______ 极好的主意。"
         },
         {
           "id": "68",
@@ -4066,7 +4066,7 @@ window.JINAN_PAPERS.push({
               "offer sth. to sb. 把某物提供给某人"
             ]
           },
-          "stemZh": "此外，把背包送给其他贫困的孩子也是另一个不错的选择。"
+          "stemZh": "此外，把背包送给其他贫困孩子也是另一个好 (68)______ (choose)。"
         },
         {
           "id": "69",
@@ -4088,7 +4088,7 @@ window.JINAN_PAPERS.push({
               "convenient adj. 方便的；便利的"
             ]
           },
-          "stemZh": "也许那些旧背包会让他们的生活比以前更便利。"
+          "stemZh": "也许那些旧背包会让他们的生活比以前 (69)______ (convenient)。"
         },
         {
           "id": "70",
@@ -4111,7 +4111,7 @@ window.JINAN_PAPERS.push({
               "put ... into use 投入使用"
             ]
           },
-          "stemZh": "总而言之，只要我们明智地加以利用，旧背包依然很有价值。"
+          "stemZh": "总而言之，只要我们明智地加以利用，旧背包依然 (70)______ (value)。"
         }
       ]
     },
@@ -4147,7 +4147,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "E",
           "text": "Listen to other people and give them your full focus.",
-          "zh": "倾听他人并给予他们全部关注。"
+          "zh": "倾听别人说话，把你全部的注意力给他们。"
         },
         {
           "key": "F",
@@ -4157,7 +4157,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "G",
           "text": "Empathy can help you make wiser decisions in social communication.",
-          "zh": "同理心可以帮助你在社会交往中做出更明智的决定。"
+          "zh": "同理心能帮助你在社会交往中做出更明智的决定。"
         }
       ],
       "handout": {
@@ -4276,7 +4276,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "When you empathize with someone, you're less likely to be argumentative—even if you disagree.",
-          "zh": "当你理解他人时，即使意见不合，也不容易好辩争吵。",
+          "zh": "当你与某人产生共鸣时，你就不太可能爱争辩——即使你不同意对方。",
           "words": [
             {
               "w": "argumentative",
@@ -4336,7 +4336,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "When listening to someone, consider their life and the problems they face. Then, think about how you might feel if you were in their positions.",
-          "zh": "倾听他人时，体谅他们的生活与面临的难题，然后想一想如果换作自己在他们的位置上会是什么感受。",
+          "zh": "倾听别人时，考虑他们的生活和他们面临的难题，然后想一想，如果你处在他们的位置上，你可能会有什么感受。",
           "words": []
         },
         {
@@ -4348,7 +4348,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Most people are more alike (相似的) than different, so it is almost always possible to find things in common with someone—whether it's a hobby, shared value, or even a favorite book.",
-          "zh": "大多数人的相似之处多于差异，因此几乎总能找到与他人的共同点——不论是爱好、共同价值观，还是一本喜爱的书。",
+          "zh": "大多数人的相似之处多于差异，因此几乎总能找到与他人的共同点——不论是爱好、共同价值观，甚至是一本最喜爱的书。",
           "words": [
             {
               "w": "alike",
@@ -5494,7 +5494,7 @@ window.JINAN_PAPERS.push({
         "keySentences": [
           {
             "en": "I will never forget a rainy evening last term when my parents deeply moved me.",
-            "zh": "我永远不会忘记上学期那个雨夜，父母深深打动了我。",
+            "zh": "我永远不会忘记上学期那个雨夜，父母深深感动了我。",
             "pattern": "I will never forget + 时间 + when + 定语从句.",
             "note": "记叙文自然引出难忘往事的经典开头句型。"
           },
@@ -5506,7 +5506,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "To create a harmonious family atmosphere, we should communicate openly with our parents, understand their hard work, and share housework whenever possible.",
-            "zh": "为了营造和谐的家庭氛围，我们应该与父母坦诚沟通、理解他们的辛劳，并在力所能及的时候分担家务。",
+            "zh": "为了营造和谐的家庭氛围，我们应当与父母坦诚沟通、体谅他们的辛劳，并在力所能及的时候分担家务。",
             "pattern": "To create ..., we should do A, do B, and do C.",
             "note": "巧妙嵌入两个参考词汇并高效整合三条相处感恩建议。"
           }

@@ -200,7 +200,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "“设计未来列车”组别获胜者的奖品是什么？",
           "optionsZh": {
             "A": "一件自己设计的校服。",
-            "B": "大量奖金和金券。",
+            "B": "很多钱和金色入场券。",
             "C": "参观火车制造厂的机会。",
             "D": "全家一等座火车票。"
           }
@@ -330,7 +330,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "If you'd like to shape the future of rail travel and begin with a chance to win some fantastic prizes, enter one of the competitions.",
-          "zh": "如果你想塑造铁路出行的未来，并有机会赢取丰厚的奖品，就来报名参加其中一项比赛吧。",
+          "zh": "如果你想塑造铁路出行的未来，并且从一个赢取极好奖品的机会开始，就来报名参加其中一项比赛吧。",
           "words": [
             {
               "w": "shape",
@@ -409,7 +409,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Consider both the outside and inside of the train to make it beautiful and comfortable.",
-          "zh": "兼顾列车的外观和内饰，使它既美观又舒适。",
+          "zh": "既要考虑火车的外部，也要考虑火车的内部，让它既美观又舒适。",
           "words": [
             {
               "w": "consider",
@@ -738,7 +738,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Gary was sad about his little progress in learning the guitar.",
-          "zh": "Gary 因为学吉他进步很小而十分沮丧。",
+          "zh": "Gary 因为学吉他进步很小而难过。",
           "words": [
             {
               "w": "progress",
@@ -762,7 +762,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Gary asked his uncle for some advice.",
-          "zh": "Gary 向叔叔请教建议。",
+          "zh": "Gary 请叔叔给他一些建议。",
           "words": [
             {
               "w": "advice",
@@ -786,7 +786,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "As they got higher, Derek said that he needed to go to the top of the highest hill where he had never been to.",
-          "zh": "越往高处走，Derek 说他要去那座自己从未到过的最高山峰的山顶。",
+          "zh": "他们越走越高时，Derek 说，他需要到最高的那座山的山顶上去，那里他从来没有去过。",
           "words": []
         },
         {
@@ -898,7 +898,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "They called this hill \"Mount Impossible\", because small children couldn't reach its top.",
-          "zh": "他们把这座山叫做“不可能之山”，因为小孩子根本爬不上山顶。",
+          "zh": "他们把这座山叫做“不可能之山”，因为小孩子爬不到它的山顶。",
           "words": [
             {
               "w": "reach",
@@ -934,13 +934,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "\"I've become bigger and stronger.\"",
-          "zh": "“我已经长得更高更强壮了。”",
+          "zh": "“我已经长得更大、更强壮了。”",
           "words": []
         },
         {
           "para": 8,
           "en": "\"Instead of climbing Mount Impossible every day, you played on the smaller hills and became better at climbing. You got stronger,\" said Derek.",
-          "zh": "“你没有每天硬去爬‘不可能之山’，而是在较小的山坡上玩耍，爬山越来越熟练，人也变得更强壮了，”Derek 说。",
+          "zh": "“你没有每天去爬‘不可能之山’，而是在较小的山上玩耍，变得更擅长爬山了。你变得更强壮了，”Derek 说。",
           "words": [
             {
               "w": "instead of",
@@ -952,7 +952,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "\"Mount Impossible became possible for you to climb while you weren't even thinking about it.",
-          "zh": "“在你甚至都没有刻意去想它的时候，‘不可能之山’对你来说就变得可以攀登了。”",
+          "zh": "“在你甚至都没有去想它的时候，‘不可能之山’对你来说就变得可以攀登了。”",
           "words": []
         },
         {
@@ -1022,7 +1022,7 @@ window.JINAN_PAPERS.push({
             "A": "她们对红妆的热爱更少。",
             "B": "她们在日常生活中很少化红妆。",
             "C": "她们只选择红妆。",
-            "D": "她们使红妆大为流行。"
+            "D": "她们使红妆流行起来。"
           }
         },
         {
@@ -1277,7 +1277,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Many great makeup styles (样式) appeared.",
-          "zh": "许多精彩的妆容样式应运而生。",
+          "zh": "许多很棒的妆容样式出现了。",
           "words": [
             {
               "w": "style",
@@ -1289,7 +1289,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "After thousands of years, the beauty of women in the age of red makeup can still be seen today.",
-          "zh": "历经千百年，红妆时代女性的风姿至今仍清晰可见。",
+          "zh": "几千年过去了，红妆时代女性的美今天仍然能够看到。",
           "words": []
         },
         {
@@ -1317,7 +1317,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"Wearing red\", also known as \"wearing coloured silk\", as a custom (风俗) full of the meaning of good luck, is not only an important custom in the history of ancient Chinese marriage ceremonies but also a custom that the ancients would follow on many important events.",
-          "zh": "“披红”又称“披彩绸”，作为一种饱含吉祥寓意的风俗，不仅是中国古代婚俗史上的重要传统，也是古人在许多重要庆典上都会遵循的习俗。",
+          "zh": "“披红”又称“披彩绸”，作为一种饱含吉祥寓意的风俗，不仅是中国古代婚礼史上的一种重要风俗，也是古人在许多重要场合都会遵循的风俗。",
           "words": [
             {
               "w": "custom",
@@ -1339,7 +1339,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Besides, ancient people would also \"wear red\" on important events such as when the top scholars became the \"first\" on the imperial examination lists.",
-          "zh": "此外，古人还会在重要场合“披红”，例如才子在科举榜单上名列“榜首”（高中状元）之时。",
+          "zh": "此外，古人还会在重要场合“披红”，例如顶尖的读书人在科举榜单上成为“第一名”（中状元）的时候。",
           "words": [
             {
               "w": "scholar",
@@ -1368,7 +1368,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "With the great joy of \"becoming famous overnight\", \"wearing red\" became one of the necessary parts of ceremony for them.",
-          "zh": "伴随着“一举成名”的巨大喜悦，“披红”成了他们庆典仪式中不可或缺的环节。",
+          "zh": "伴随着“一举成名”的巨大喜悦，“披红”成了他们庆典仪式中不可或缺的环节之一。",
           "words": [
             {
               "w": "overnight",
@@ -1380,7 +1380,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "We've got so many colours on the land but the Chinese people's love for red is deep into the bone.",
-          "zh": "中华大地上色彩缤纷，但中国人对红色的热爱早已深入骨髓。",
+          "zh": "中华大地上色彩缤纷，但中国人对红色的热爱深入骨髓。",
           "words": [
             {
               "w": "bone",
@@ -1647,7 +1647,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "根据文章内容，以下哪一项是正确的？",
           "optionsZh": {
             "A": "成年人不需要像青少年那样多的睡眠。",
-            "B": "电子设备能帮助青少年睡得更好。",
+            "B": "电子设备能帮助青少年睡得好。",
             "C": "入睡初期是激发创造力最重要的阶段。",
             "D": "睡眠不足的学生根本无法学习。"
           }
@@ -2007,7 +2007,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "G",
           "text": "A study found that highly sociable users experienced more worries.",
-          "zh": "一项研究发现，社交极其活跃的用户会经历更多担忧。"
+          "zh": "一项研究发现，社交极其活跃的用户经历了更多担忧。"
         }
       ],
       "questions": [
@@ -2116,7 +2116,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "And does the number of friends you have play a role in your life?",
-          "zh": "你拥有朋友的数量在你的生活中起作用吗？",
+          "zh": "而且，你拥有的朋友数量在你的生活中起作用吗？",
           "words": [
             {
               "w": "play a role in",
@@ -2186,7 +2186,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "An American study of 10,000 students, over a period of 35 years, found that if you make more friends at school, you'll make more money in later life.",
-          "zh": "美国一项历时 35 年、追踪 10,000 名学生的研究发现，如果你在学校交更多朋友，日后往往能赚到更多钱。",
+          "zh": "美国一项历时 35 年、追踪 10,000 名学生的研究发现，如果你在学校交更多朋友，以后就会赚到更多钱。",
           "words": [
             {
               "w": "period",
@@ -2216,7 +2216,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Online networks make it easy to stay in touch.",
-          "zh": "社交网络让人们很容易保持联系。",
+          "zh": "线上网络让人们很容易保持联系。",
           "words": [
             {
               "w": "stay in touch",
@@ -2240,7 +2240,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "But according to Oxford professor Robin Dunbar, people regularly (定期) communicate with only about 150.",
-          "zh": "但据牛津大学教授罗宾·邓巴称，人们定期联系的其实只有大约 150 人。",
+          "zh": "但据牛津大学教授罗宾·邓巴称，人们定期联系的只有大约 150 人。",
           "words": [
             {
               "w": "regularly",
@@ -2252,7 +2252,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "He suggests we typically have five very close friends, ten more we contact (联系) sometimes, 35 we share hobbies with, and 100 we don't know well.",
-          "zh": "他指出，我们通常有 5 位非常亲密的朋友、另外 10 位偶尔联系的朋友、35 位志趣相投的伙伴，以及 100 位不太熟悉的人。",
+          "zh": "他指出，我们通常有 5 位非常亲密的朋友、另外 10 位偶尔联系的朋友、35 位有共同爱好的朋友，以及 100 位不太熟悉的人。",
           "words": [
             {
               "w": "typically",
@@ -2293,7 +2293,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "[[44|A study found that highly sociable users experienced more worries.]]",
-          "zh": "一项研究发现，社交极其活跃的用户会经历更多担忧。",
+          "zh": "一项研究发现，社交极其活跃的用户经历了更多担忧。",
           "words": [
             {
               "w": "sociable",
@@ -2305,7 +2305,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Seeing others' \"perfect lives\" can make people feel bad, and being popular online can cause social stress.",
-          "zh": "看到别人的“完美生活”会让人心里难受，而在网上维持高人气也会带来社交压力。",
+          "zh": "看到别人的“完美生活”会让人心里难受，而在网上受欢迎可能会带来社交压力。",
           "words": [
             {
               "w": "stress",
@@ -2359,7 +2359,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "According to the research, these are the only people that really matter.",
-          "zh": "根据这项研究，这些人才是真正重要的人。",
+          "zh": "根据这项研究，只有这些人才真正重要。",
           "words": []
         }
       ]
@@ -2540,7 +2540,7 @@ window.JINAN_PAPERS.push({
           },
           "optionsZh": {
             "A": "它几点开始？",
-            "B": "我在哪里能领票？",
+            "B": "我在哪里能拿到票？",
             "C": "门票多少钱？",
             "D": "你怎么买票？"
           }
@@ -2590,7 +2590,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Science and Technology Fair",
-          "zh": "科技展交流",
+          "zh": "科技展",
           "words": [
             {
               "w": "fair",
@@ -3409,7 +3409,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I quickly [[55|realized]] that he may spend the night on the bench.",
-          "zh": "我很快意识到，他可能是就在这张长椅上过夜的。",
+          "zh": "我很快意识到，他可能就在这张长椅上过夜。",
           "words": [
             {
               "w": "realize",
@@ -3421,7 +3421,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "His clothes were dirty, his hair was [[56|untidy]], and soon I caught a bad smell of body sweat.",
-          "zh": "他的衣服脏兮兮的，头发乱蓬蓬的，很快我闻到一股刺鼻的汗味。",
+          "zh": "他的衣服脏兮兮的，头发乱蓬蓬的，很快我闻到一股难闻的汗味。",
           "words": [
             {
               "w": "untidy",
@@ -3444,13 +3444,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "We both sat there for over an hour quietly. I was reading.",
-          "zh": "我们俩都在那儿安安静静地坐了一个多小时。",
+          "zh": "我们俩都在那儿安安静静地坐了一个多小时。我在看书。",
           "words": []
         },
         {
           "para": 4,
           "en": "He was watching the video making.",
-          "zh": "我在看书，他在看拍视频。",
+          "zh": "他在看拍视频。",
           "words": []
         },
         {
@@ -3510,7 +3510,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Thank you for treating (对待) me as a [[60|man]].\"",
-          "zh": "谢谢你把我当成一个普通人看待。”",
+          "zh": "谢谢你把我当成一个人来对待。”",
           "words": [
             {
               "w": "treat",
@@ -3558,13 +3558,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "There were no differences between him and me.",
-          "zh": "他和我都一样，没有任何区别。",
+          "zh": "他和我之间没有区别。",
           "words": []
         },
         {
           "para": 8,
           "en": "I finally got to know that my actions [[64|truly]] meant something to this poor homeless man.",
-          "zh": "我终于明白，我的举动对这位可怜的流浪汉而言确实意义重大。",
+          "zh": "我终于明白，我的举动对这位可怜的流浪汉而言真的有意义。",
           "words": [
             {
               "w": "truly",
@@ -3649,7 +3649,7 @@ window.JINAN_PAPERS.push({
               "try to do sth. 尽力做某事"
             ]
           },
-          "stemZh": "我从使用轮椅到努力______ (walk) 一个街区，最终我可以走上好几英里。"
+          "stemZh": "我从使用轮椅到努力______ (walk) 一个街区，最后我能走几英里了。"
         },
         {
           "id": "68",
@@ -3768,7 +3768,7 @@ window.JINAN_PAPERS.push({
               "day by day 一天天地"
             ]
           },
-          "stemZh": "尽管那里的每个人都滑得比我好，但他们都很乐意帮助我，并兴奋地看着我战胜许多______ (challenge)。"
+          "stemZh": "尽管那里的每个人都滑得比我好，但她们很乐意帮助我，并兴奋地看着我战胜许多______ (challenge)。"
         },
         {
           "id": "74",
@@ -3845,7 +3845,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "While I [[66|was traveling]], I fell down and broke my legs unluckily.",
-          "zh": "在旅行途中，我不幸摔倒并摔断了双腿。",
+          "zh": "当我正在旅行时，我不幸摔倒并摔断了双腿。",
           "words": [
             {
               "w": "unluckily",
@@ -3857,7 +3857,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "I went from using a wheelchair to trying [[67|to walk]] a block (街区), and finally I can walk a few miles.",
-          "zh": "我从坐轮椅到努力走完一个街区，最终能够步行几英里。",
+          "zh": "我从使用轮椅到努力走一个街区，最后我能走几英里了。",
           "words": [
             {
               "w": "wheelchair",
@@ -3981,7 +3981,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Although everyone there was better than me, they were happy to help me and to see me defeat many [[73|challenges]] in excitement.",
-          "zh": "尽管那里的每个人都滑得比我好，但她们很乐意帮助我，并兴奋地见证我战胜一个又一个挑战。",
+          "zh": "尽管那里的每个人都滑得比我好，但她们很乐意帮助我，并兴奋地看着我战胜许多挑战。",
           "words": [
             {
               "w": "defeat",
@@ -4021,7 +4021,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Falling is a huge part of skating, but because of that accident, it was really hard for me to overcome (克服) it.",
-          "zh": "摔倒是滑板运动中很常见的一部分，但由于那场意外，我当时真的很难克服这种恐惧。",
+          "zh": "摔倒是滑板运动中很大的一部分，但由于那场意外，我当时真的很难克服它。",
           "words": [
             {
               "w": "overcome",
@@ -4045,7 +4045,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Although my practice of skating was full of difficulties, I never imagined it would [[75|open]] up a new world of wonder and possibilities for me.",
-          "zh": "虽然我的滑板练习充满艰难，但我从未想过它会为我开启一个充满惊奇与无限可能的新世界。",
+          "zh": "尽管我的滑板练习充满困难，但我从未想过它会为我开启一个充满奇迹与可能性的新世界。",
           "words": [
             {
               "w": "open up",
@@ -4481,7 +4481,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Among all the choices, I'm most interested in the community volunteer service and the book-sharing club.",
-          "zh": "在所有选择中，我最感兴趣的是社区公益服务和读书分享社团。",
+          "zh": "在所有选择中，我最感兴趣的是社区志愿服务和读书分享社团。",
           "words": [
             {
               "w": "choice",
@@ -4766,7 +4766,7 @@ window.JINAN_PAPERS.push({
           {
             "w": "community volunteer service",
             "pos": "phr.",
-            "zh": "社区公益志愿服务",
+            "zh": "社区志愿服务",
             "note": "八年级下册社会实践与志愿主题高频核心表达",
             "inEssay": "I'm most interested in the community volunteer service",
             "inEssayZh": "我对社区公益服务最感兴趣"
@@ -4812,7 +4812,7 @@ window.JINAN_PAPERS.push({
         "keySentences": [
           {
             "en": "Among all the choices, I'm most interested in the community volunteer service and the book-sharing club.",
-            "zh": "在所有选择中，我最感兴趣的是社区公益服务和读书分享社团。",
+            "zh": "在所有选择中，我最感兴趣的是社区志愿服务和读书分享社团。",
             "pattern": "Among all the choices, I'm most interested in A and B.",
             "note": "面对多选一或二的活动类作文，开篇用此句型点明所选项目干净利落。"
           },

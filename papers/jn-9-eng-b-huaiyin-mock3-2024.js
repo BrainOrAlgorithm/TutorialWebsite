@@ -330,7 +330,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Tasty zongzi (Monday 5:00 p.m. or Friday 4:30 p.m.) What kind of zongzi do you like, sweet or salty? You can make your own zongzi with different tastes. Teacher: Ms Wang (WeChat: Wang6126)",
-          "zh": "美味粽子（周一下午 5:00 或周五下午 4:30）：你喜欢哪种粽子，甜的还是咸的？你可以制作不同口味的专属粽子。授课老师：王老师（微信：Wang6126）。",
+          "zh": "美味粽子（周一下午 5:00 或周五下午 4:30）：你喜欢哪种粽子，甜的还是咸的？你可以制作自己的不同口味的粽子。授课老师：王老师（微信：Wang6126）。",
           "words": [
             {
               "w": "salty",
@@ -359,7 +359,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Note: You may use the oven or the knife. The boiling water may also be necessary. Be careful!",
-          "zh": "注意：你可能会用到烤箱或刀具，也可能需要开水。请务必小心！",
+          "zh": "注意：你可能会用到烤箱或刀具，也可能需要开水。要小心！",
           "words": [
             {
               "w": "oven",
@@ -679,7 +679,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I felt ashamed (羞愧的).",
-          "zh": "我感到十分羞愧。",
+          "zh": "我感到羞愧。",
           "words": [
             {
               "w": "ashamed",
@@ -691,12 +691,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Finally I got so tired of practicing that I didn't care about doing it right.",
-          "zh": "最后我练得太累了，以至于不在乎能不能打对了。",
+          "zh": "最后我对练习厌倦极了，以至于不在乎能不能打对了。",
           "words": [
             {
               "w": "get tired of",
               "pos": "phr.",
-              "zh": "对……感到厌倦/疲惫"
+              "zh": "对……感到厌倦"
             },
             {
               "w": "care about",
@@ -738,7 +738,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Then she came in and told me never to give up.",
-          "zh": "随后她走进去，告诉我永远不要放弃。",
+          "zh": "随后她走进来，告诉我永远不要放弃。",
           "words": []
         },
         {
@@ -926,7 +926,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "科学家们用激光来做什么？",
           "optionsZh": {
-            "A": "改变闪电的路径。",
+            "A": "改变闪电的路线。",
             "B": "保护避雷针。",
             "C": "降低闪电的热量。",
             "D": "减慢闪电的速度。"
@@ -1212,7 +1212,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Now the best way is by putting metal rods (竿) on the buildings.",
-          "zh": "目前最好的方式是在建筑物上安装金属避雷针。",
+          "zh": "目前最好的方式是在建筑物上安装金属竿（避雷针）。",
           "words": [
             {
               "w": "metal rod",
@@ -1383,7 +1383,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "It will probably take 10 or more years before a laser like this is truly able to protect large buildings.",
-          "zh": "像这样的激光器要真正能够保护大型建筑物，可能还需要十年或更长时间。",
+          "zh": "像这样的激光器要真正能够保护大型建筑物，很可能还需要十年或更长时间。",
           "words": [
             {
               "w": "truly",
@@ -1723,7 +1723,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Intrinsic motivation is when you decide to do something because you find it satisfying.",
-          "zh": "内在动机则是指你因为觉得做某件事令人满足而主动决定去做。",
+          "zh": "内在动机则是指你因为觉得做某件事令人满足而决定去做。",
           "words": [
             {
               "w": "satisfying",
@@ -1824,7 +1824,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Experts have argued that education's traditional stress on external rewards (such as grades, report cards, and gold stars) <u>undermines</u> any intrinsic motivation that students might already have.",
-          "zh": "专家认为，传统教育对外部奖励（如分数、成绩单和小金星）的过度强调会削弱学生原本可能已经拥有的内在动机。",
+          "zh": "专家认为，教育历来对外部奖励（如分数、成绩单和小金星）的强调，会削弱学生原本可能已经拥有的任何内在动机。",
           "words": [
             {
               "w": "stress",
@@ -2193,7 +2193,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "And what will happen if the cars break down?",
-          "zh": "而且如果汽车在空中抛锚了怎么办？",
+          "zh": "而且如果汽车出故障了怎么办？",
           "words": [
             {
               "w": "break down",
@@ -2341,7 +2341,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "[[45|Looking ahead, it is not difficult to imagine a future.]]",
-          "zh": "展望未来，不难想象出一个崭新的未来。",
+          "zh": "展望未来，不难想象出一个未来图景。",
           "words": [
             {
               "w": "look ahead",
@@ -2710,7 +2710,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "B: Oh, that's great! [[50|I will try that carriage next time.]]",
-          "zh": "B：哦，那太棒了！我下次要试试那种车厢。",
+          "zh": "B：哦，那太棒了！我下次会试试那种车厢。",
           "words": []
         },
         {
@@ -3427,7 +3427,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "She can often be [[52|found]] on French streets, wearing a silk Han Dynasty-style dress and playing the guzheng to passers-by.",
-          "zh": "人们经常可以在法国街头看到她，身穿丝绸汉服，为路人弹奏古筝。",
+          "zh": "人们经常可以在法国街头看到她，身穿汉代风格的丝绸长裙，为路人弹奏古筝。",
           "words": [
             {
               "w": "passer-by",
@@ -3685,7 +3685,7 @@ window.JINAN_PAPERS.push({
               "be lucky to do sth. 做某事很幸运"
             ]
           },
-          "stemZh": "经过长时间学习，我哥哥米基现在毕业了，家里有一名医生，我们非常幸运！"
+          "stemZh": "经过长时间的学习，我的哥哥米基如今毕业了，家里有了一名医生，我们感到非常______(luck)！"
         },
         {
           "id": "67",
@@ -3707,7 +3707,7 @@ window.JINAN_PAPERS.push({
               "take a long time to do 花很长时间做某事"
             ]
           },
-          "stemZh": "家里以前没人学过医——它太难了，而且要花很长时间去学习。"
+          "stemZh": "家里以前从未有人学过医——它太难了，而且要花很长时间______(study)。"
         },
         {
           "id": "68",
@@ -3729,7 +3729,7 @@ window.JINAN_PAPERS.push({
               "ask about 询问；咨询"
             ]
           },
-          "stemZh": "除此之外，我们还有了自己的专属医生，可以咨询我们遇到的任何医疗问题！"
+          "stemZh": "除此之外，我们还有了自己的专属医生，可以咨询______我们遇到的任何医疗问题！"
         },
         {
           "id": "69",
@@ -3751,7 +3751,7 @@ window.JINAN_PAPERS.push({
               "make an excellent doctor 成为一名出色的医生"
             ]
           },
-          "stemZh": "我认为米基会成为一名出色的医生。"
+          "stemZh": "我认为米基会成为______出色的医生。"
         },
         {
           "id": "70",
@@ -3773,7 +3773,7 @@ window.JINAN_PAPERS.push({
               "care a lot about 非常关心"
             ]
           },
-          "stemZh": "他既有耐心又善解人意，而且非常关心别人。"
+          "stemZh": "他有耐心又善解人意，而且非常______(care)他人。"
         },
         {
           "id": "71",
@@ -3795,7 +3795,7 @@ window.JINAN_PAPERS.push({
               "do an operation 做手术"
             ]
           },
-          "stemZh": "他已经在车祸现场帮过忙，还做过一些小手术。"
+          "stemZh": "他在车祸现场______(help)，还做过一些小手术。"
         },
         {
           "id": "72",
@@ -3817,7 +3817,7 @@ window.JINAN_PAPERS.push({
               "illness n. 疾病（复数 illnesses）"
             ]
           },
-          "stemZh": "米基说他想在医院工作，在那里他可以帮助患有不同疾病的人。"
+          "stemZh": "米基说他想在医院工作，在那里他可以帮助患有不同______(ill)的人。"
         },
         {
           "id": "73",
@@ -3839,7 +3839,7 @@ window.JINAN_PAPERS.push({
               "in my opinion 在我看来"
             ]
           },
-          "stemZh": "在我看来，如果你能拥有一份你真正喜欢的工作，那就太棒了，而米基已经找到了。"
+          "stemZh": "在(73)______(I)看来，如果你能拥有一份你(74)______(real)喜爱的工作，那就太棒了，而米基已经找到了。"
         },
         {
           "id": "74",
@@ -3861,7 +3861,7 @@ window.JINAN_PAPERS.push({
               "really adv. 真正地；确实"
             ]
           },
-          "stemZh": "在我看来，如果你能拥有一份你真正喜欢的工作，那就太棒了，而米基已经找到了。"
+          "stemZh": "在(73)______(I)看来，如果你能拥有一份你(74)______(real)喜爱的工作，那就太棒了，而米基已经找到了。"
         },
         {
           "id": "75",
@@ -3884,7 +3884,7 @@ window.JINAN_PAPERS.push({
               "make an appointment 预约"
             ]
           },
-          "stemZh": "我只希望他不要忙到我们其余人想打个招呼都得预约才行。"
+          "stemZh": "我只希望他不要______忙碌，以至于我们其余人想打个招呼都得提前预约。"
         }
       ],
       "passage": "After studying for a long time, my brother Micky has now graduated and we are very (66)______ (luck) to have a doctor in the family! My mom and dad, my sister and I are all interested in arts and languages. No one in the family has ever studied medicine before—it's so difficult and takes such a long time (67)______ (study). So we're all very proud of him. As well as this, we have a doctor of our own to ask (68)______ any medical problems we have! How good that is!\n\nI think Micky will make (69)______ excellent doctor. He's patient and understanding, and he (70)______ (care) a lot about people. He (71)______ (help) at car accidents and done some small operations (手术). I admire him very much. I can't stand the sight of blood, so I could never do what he does!\n\nMicky says he wants to work in hospitals where he can help people with different (72)______ (ill). Though he knows doctors in hospitals work very long hours, he doesn't mind. In (73)______ (I) opinion, it's wonderful if you can have a job that you (74)______ (real) enjoy and Micky has found one. I just hope he isn't (75)______ busy that the rest of us have to make an appointment (预约) to say hello.",
@@ -4582,7 +4582,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "When everyone cheered for me, I felt proud of myself.",
-          "zh": "当大家为我欢呼鼓掌时，我为自己感到骄傲。",
+          "zh": "当大家为我欢呼时，我为自己感到骄傲。",
           "words": [
             {
               "w": "cheer for",
@@ -4599,7 +4599,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "This experience taught me that stepping out of our comfort zone brings real growth.",
-          "zh": "这段经历教会了我，走出舒适区才能带来真正的成长。",
+          "zh": "这段经历教会了我，走出舒适区会带来真正的成长。",
           "words": [
             {
               "w": "comfort zone",
@@ -4811,7 +4811,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "This experience taught me that stepping out of our comfort zone brings real growth.",
-            "zh": "这段经历教会了我，走出舒适区才能带来真正的成长。",
+            "zh": "这段经历教会了我，走出舒适区会带来真正的成长。",
             "pattern": "This experience taught me that doing sth. brings ...",
             "note": "宾语从句嵌套动名词作主语，自然升华文章主旨。"
           },

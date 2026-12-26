@@ -224,7 +224,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "No dinner for you.\"",
-          "zh": "今晚没晚饭吃。”",
+          "zh": "你没有晚饭吃了。”",
           "words": []
         },
         {
@@ -1052,7 +1052,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Mary: [[38|Why don't you read them every day?]] Practice makes perfect.",
-          "zh": "玛丽：你为什么不每天朗读它们呢？熟能生巧。",
+          "zh": "玛丽：你为什么不每天读它们呢？熟能生巧。",
           "words": [
             {
               "w": "Practice makes perfect.",
@@ -1082,7 +1082,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "John: It's a good idea to improve my reading skills.",
-          "zh": "约翰：这是提高我阅读能力的好办法。",
+          "zh": "约翰：这是提高我阅读能力的好主意。",
           "words": [
             {
               "w": "improve",
@@ -1407,13 +1407,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "When summer comes, they look very nice.",
-          "zh": "当夏天到来时，蔬菜长势喜人。",
+          "zh": "当夏天到来时，它们看起来非常好。",
           "words": []
         },
         {
           "para": 2,
           "en": "One evening Mrs. Brown looked at her nice vegetables and said with a smile, \"Tomorrow I am going to pick them. Then I will have some delicious vegetables.\"",
-          "zh": "一天傍晚，布朗太太看着自己长势喜人的蔬菜，笑着说：“明天我就去摘它们，然后就能吃到美味的蔬菜了。”",
+          "zh": "一天傍晚，布朗太太看着自己那些很好的蔬菜，笑着说：“明天我就去摘它们，然后就能吃到美味的蔬菜了。”",
           "words": [
             {
               "w": "pick",
@@ -1502,7 +1502,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "One day before Christmas, the neighbor brought Mrs. Brown a nice and fat duck, and on the duck's back was a piece of paper with the words: Enjoy your vegetables!",
-          "zh": "圣诞节前一天，邻居给布朗太太送来一只又肥又壮的好鸭子，鸭子背上贴着一张纸条，上面写着：请享用你的蔬菜吧！",
+          "zh": "圣诞节前的一天，邻居给布朗太太送来一只又好又肥的鸭子，鸭子背上有一张纸，上面写着：请享用你的蔬菜吧！",
           "words": [
             {
               "w": "fat",
@@ -1631,7 +1631,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "第二天早上邻居家的鸭子做了什么？",
           "optionsZh": {
             "A": "鸭子进了屋里。",
-            "B": "鸭子在菜园里玩得很开心。",
+            "B": "鸭子在菜园里玩得很好。",
             "C": "鸭子飞快地跑掉了。",
             "D": "鸭子吃光了所有的蔬菜。"
           }
@@ -1766,7 +1766,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "It has a large number of well-known water projects — Aegean Bay, Big Horn, Small Horn, Bear Water Village and other 16 amusement equipment (游乐设备).",
-          "zh": "园区拥有众多知名水上项目——爱琴海、大喇叭、小喇叭、熊出没水寨以及其他 16 项游乐设备。",
+          "zh": "园区拥有众多知名水上项目——爱琴湾、大喇叭、小喇叭、熊出没水寨以及其他 16 项游乐设备。",
           "words": [
             {
               "w": "a large number of",
@@ -2172,7 +2172,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "There is an enjoyable short video to watch and an interesting 1,000-word article to read. You can only choose one of the two. Which one will you pick?",
-          "zh": "这里有一段有趣的短视频可看，还有一篇引人入胜的千字文章可读。你只能二选一，你会选哪一个？",
+          "zh": "这里有一段令人愉快的短视频可看，还有一篇有趣的千字文章可读。你只能二选一，你会选哪一个？",
           "words": [
             {
               "w": "enjoyable",
@@ -2236,7 +2236,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "But in my opinion, this isn't going to happen.",
-          "zh": "但在我看来，这绝不会发生。",
+          "zh": "但在我看来，这不会发生。",
           "words": [
             {
               "w": "in one's opinion",
@@ -2289,7 +2289,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Only through the reading of these texts can we truly and fully learn about what happened during the ancient world and the knowledge people had got.",
-          "zh": "只有通过阅读这些文字，我们才能真正全面地了解古代世界发生过什么以及古人积累的知识。",
+          "zh": "只有通过阅读这些文字，我们才能真正全面地了解古代世界发生过什么以及当时人们获得的知识。",
           "words": [
             {
               "w": "knowledge",
@@ -2301,7 +2301,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Short videos are a type of \"<u>instant</u> culture\". They come into and leave our minds like flying cars.",
-          "zh": "短视频是一种“快餐/即时文化”，它们像疾驰的汽车一样飞快地掠过我们的脑海。",
+          "zh": "短视频是一种“即时文化”（快餐文化），它们像飞驰的汽车一样进入又离开我们的脑海。",
           "words": [
             {
               "w": "instant",
@@ -2683,13 +2683,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "But things don't always turn out for the best.",
-          "zh": "但事情并不总是如人所愿。",
+          "zh": "但事情并不总是向好的方向发展。",
           "words": []
         },
         {
           "para": 2,
           "en": "For example, you may believe \"When one door closes, another door opens.\"",
-          "zh": "比如，你或许相信“当一扇门关闭时，另一扇门会打开”。",
+          "zh": "比如，你或许相信“当一扇门关上时，另一扇门会打开”。",
           "words": []
         },
         {
@@ -2737,7 +2737,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Defensive pessimism is a way to manage fear and worry.",
-          "zh": "防御性悲观主义是一种管理恐惧与焦虑的方法。",
+          "zh": "防御性悲观主义是一种管理恐惧与担忧的方法。",
           "words": [
             {
               "w": "manage",
@@ -2832,7 +2832,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "They have a back-up plan.",
-          "zh": "他们总有备用方案。",
+          "zh": "他们有备用计划。",
           "words": [
             {
               "w": "back-up plan",
@@ -2844,7 +2844,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "There are many sayings in English which ask people to have a back-up plan.",
-          "zh": "英语中有许多谚语告诫人们要准备后备计划。",
+          "zh": "英语中有许多谚语告诫人们要准备备用计划。",
           "words": [
             {
               "w": "saying",
@@ -2885,7 +2885,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Don't feel bad if you see the glass half empty.",
-          "zh": "如果你看到半空的水杯，也不必难过。",
+          "zh": "如果你把水杯看作半空的，也不必难过。",
           "words": []
         },
         {
@@ -3033,7 +3033,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "不要把所有的鸡蛋放在同一个篮子里。",
             "B": "杯子是半满的，而不是半空的。",
-            "C": "船到桥头自然直（该来的总会来）。",
+            "C": "顺其自然，该来的总会来。",
             "D": "当一扇门关上时，另一扇门会打开。"
           }
         },
@@ -3073,7 +3073,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "画线习语 “This is not rocket science.” 可能是什么意思？",
           "optionsZh": {
             "A": "这令人难以置信。",
-            "B": "这很简单，足以理解。",
+            "B": "这足够简单，能看懂。",
             "C": "这是一件危险的事。",
             "D": "这是一件值得讨论的趣事。"
           }
@@ -3166,7 +3166,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Einstein often received [[61|invitations]] to explain his ideas at different universities.",
-          "zh": "爱因斯坦经常收到邀请，去不同的大学讲解他的理论。",
+          "zh": "爱因斯坦经常收到邀请，去不同的大学讲解他的思想。",
           "words": [
             {
               "w": "invitation",
@@ -3195,13 +3195,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "One evening, on their way to [[62|a]] university, Einstein said, \"I'm so tired.",
-          "zh": "一天晚上，在前往一所大学的路上，爱因斯坦说：“汉斯，我太累了。",
+          "zh": "一天晚上，在前往一所大学的路上，爱因斯坦说：“我太累了。",
           "words": []
         },
         {
           "para": 3,
           "en": "I wish I could avoid giving my lecture (讲座) tonight, Hans, but I don't want to make my listeners disappointed.\"",
-          "zh": "真希望今晚能不用做这场讲座，但我又不想让听众们失望。”",
+          "zh": "真希望今晚能不用做这场讲座，汉斯，但我又不想让听众们失望。”",
           "words": [
             {
               "w": "avoid doing sth.",
@@ -3271,7 +3271,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "At the university, Hans was led to the front of the hall.",
-          "zh": "到了大学，汉斯被领到了礼堂讲台前。",
+          "zh": "到了大学，汉斯被领到了礼堂前面。",
           "words": []
         },
         {
@@ -3294,7 +3294,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "However, before Hans left, a man shouted, \"I'd like [[66|to ask]] you a question.\"",
-          "zh": "然而，就在汉斯离开前，一位男士喊道：“我想向您请教一个问题。”",
+          "zh": "然而，就在汉斯离开前，一位男士喊道：“我想问您一个问题。”",
           "words": [
             {
               "w": "would like to do sth.",
@@ -3306,7 +3306,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "He then asked such a difficult question that Hans had no idea what he [[67|was talking]] about.",
-          "zh": "随后他提出了一个极其深奥的问题，汉斯完全不知道他在说些什么。",
+          "zh": "随后他问了一个非常难的问题，汉斯完全不知道他在说什么。",
           "words": [
             {
               "w": "have no idea",
@@ -3342,7 +3342,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "[[68|But]] Hans just laughed and said, \"That's such an easy question that even my driver can answer it.",
-          "zh": "但汉斯却只是大笑着说：“这个问题太简单了，连我的司机都能回答。",
+          "zh": "但汉斯只是大笑着说：“这个问题太简单了，连我的司机都能回答。",
           "words": []
         },
         {
@@ -3354,7 +3354,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "Einstein stood up and answered the question [[69|wonderfully]].",
-          "zh": "爱因斯坦站起身，精彩绝伦地回答了这个问题。",
+          "zh": "爱因斯坦站起身，精彩地回答了这个问题。",
           "words": [
             {
               "w": "wonderfully",
@@ -3407,7 +3407,7 @@ window.JINAN_PAPERS.push({
               "receive v. 收到"
             ]
           },
-          "stemZh": "爱因斯坦经常收到去不同大学讲解他思想的______ (invite)。"
+          "stemZh": "爱因斯坦经常收到______ (invite)，去不同的大学讲解他的思想。"
         },
         {
           "id": "62",
@@ -3446,7 +3446,7 @@ window.JINAN_PAPERS.push({
               "trust v. 信任"
             ]
           },
-          "stemZh": "你可以信任______ (I)。"
+          "stemZh": "您可以信任______ (I)。"
         },
         {
           "id": "64",
@@ -3466,7 +3466,7 @@ window.JINAN_PAPERS.push({
               "find out 查明；发现"
             ]
           },
-          "stemZh": "这所大学没人认识您，所以他们______ (not find) 真相的。"
+          "stemZh": "这所大学里没人认识您，所以他们______ (not find) 的。"
         },
         {
           "id": "65",
@@ -3486,7 +3486,7 @@ window.JINAN_PAPERS.push({
               "applause n. 掌声"
             ]
           },
-          "stemZh": "爱因斯坦找了个座位坐下，听着汉斯______困难地做完了讲座，并在结束时一起鼓掌。"
+          "stemZh": "爱因斯坦找了个座位坐下，听着汉斯______困难地完成了讲座，并在最后一起鼓起掌来。"
         },
         {
           "id": "66",
@@ -3505,7 +3505,7 @@ window.JINAN_PAPERS.push({
               "would like to do sth. 想要做某事"
             ]
           },
-          "stemZh": "然而，在汉斯离开前，一位男士喊道：“我想______ (ask) 您一个问题。”"
+          "stemZh": "然而，就在汉斯离开前，一位男士喊道：“我想______ (ask) 您一个问题。”"
         },
         {
           "id": "67",
@@ -3525,7 +3525,7 @@ window.JINAN_PAPERS.push({
               "talk about 谈论"
             ]
           },
-          "stemZh": "随后他问了一个极难的问题，以至于汉斯完全不知道他______ (talk) 什么。"
+          "stemZh": "随后他问了一个非常难的问题，汉斯完全不知道他______ (talk) 什么。"
         },
         {
           "id": "68",
@@ -3545,7 +3545,7 @@ window.JINAN_PAPERS.push({
               "in trouble 陷入麻烦"
             ]
           },
-          "stemZh": "爱因斯坦脸色煞白，心想：“糟了！这下有麻烦了。”______汉斯却只是笑着说……"
+          "stemZh": "爱因斯坦脸色煞白。“糟了！”他心里想，“这下我们有麻烦了。”______ 汉斯只是大笑着说……"
         },
         {
           "id": "69",
@@ -3583,7 +3583,7 @@ window.JINAN_PAPERS.push({
               "offer to do sth. 主动提出做某事"
             ]
           },
-          "stemZh": "过了一会儿，汉斯______ (offer) 来开车。"
+          "stemZh": "过了一会儿，汉斯______ (offer) 由自己来开车。"
         }
       ]
     },
@@ -3729,7 +3729,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "In order to deal with your personal matters in your own life, you should learn cooking, washing and other life skills.",
-          "zh": "为了处理好自己生活中的个人事务，你应该学会做饭、洗衣等其他生活技能。",
+          "zh": "为了处理好自己生活中的个人事务，你应该学会做饭、洗衣和其他生活技能。",
           "words": [
             {
               "w": "in order to",
@@ -3770,7 +3770,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[73|In this way, you can find the culture there different from that of your hometown.]]",
-          "zh": "这样一来，你会发现那里的文化与家乡截然不同。",
+          "zh": "用这种方式，你会发现那里的文化与家乡不同。",
           "words": [
             {
               "w": "in this way",
@@ -3799,7 +3799,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Imagine that you are lying on the warm beach in bright sunshine, with light sea wind gently blowing. Isn't it enjoyable and comfortable?",
-          "zh": "想象一下，你沐浴在明媚的阳光下躺在温暖的沙滩上，微风轻拂着海面，这难道不惬意舒适吗？",
+          "zh": "想象一下，你沐浴在明媚的阳光下躺在温暖的沙滩上，轻柔的海风缓缓吹着，这难道不惬意舒适吗？",
           "words": [
             {
               "w": "gently",
@@ -3817,7 +3817,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Home is the place in which you can rest, receive love and care from family members.",
-          "zh": "家是可以让你休息、收获家人爱与关怀的港湾。",
+          "zh": "家是你可以休息、得到家人的爱和关心的地方。",
           "words": []
         },
         {
@@ -3847,7 +3847,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "It's also great fun for family members to gather around the table, talking about sports, clothes or other topics.",
-          "zh": "全家人围坐在餐桌旁聊聊体育、服饰或其他话题，也充满了乐趣。",
+          "zh": "全家人围坐在桌子旁聊聊体育、服饰或其他话题，也充满了乐趣。",
           "words": [
             {
               "w": "gather",
@@ -3864,7 +3864,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "If you follow the above advice, you'll achieve health, independence, peace of mind and feelings between family members.",
-          "zh": "如果你采纳以上建议，你将收获健康、独立、内心的宁静以及家人间深厚的情感。",
+          "zh": "如果你采纳以上建议，你将收获健康、独立、内心的宁静以及家人之间的感情。",
           "words": [
             {
               "w": "achieve",
@@ -3887,7 +3887,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "[[75|Your summer vacation must be full of joy and success.]]",
-          "zh": "你的暑假一定会充满欢乐与收获。",
+          "zh": "你的暑假一定会充满欢乐与成功。",
           "words": [
             {
               "w": "be full of",
@@ -3937,7 +3937,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "G",
           "text": "So you need to join in outdoor activities, which can bring your whole body into action.",
-          "zh": "因此你需要参加户外活动，让全身都动起来。"
+          "zh": "因此你们需要参加户外活动，让全身都动起来。"
         }
       ],
       "questions": [
@@ -4467,7 +4467,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I'm sorry to hear that you have so many problems these days. Don't worry. Here is some advice for you.",
-          "zh": "听说你近来遇到这么多烦恼，我感到很难过。别担心，这里有一些给你的建议。",
+          "zh": "听说你近来遇到这么多问题，我感到很难过。别担心，这里有一些给你的建议。",
           "words": [
             {
               "w": "advice",
@@ -4542,7 +4542,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Finally, when your parents argue, you should talk with them calmly and share your feelings.",
-          "zh": "最后，当父母吵架时，你应该冷静地与他们交谈，分享你的真实感受。",
+          "zh": "最后，当父母吵架时，你应该冷静地与他们交谈，分享你的感受。",
           "words": [
             {
               "w": "argue",
@@ -4559,7 +4559,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "You can also offer to help around the house so they have more time to communicate.",
-          "zh": "你也可以主动帮忙做些家务，好让他们有更多时间好好沟通。",
+          "zh": "你也可以主动帮忙做些家务，好让他们有更多时间沟通。",
           "words": [
             {
               "w": "offer to do sth.",
@@ -4792,13 +4792,13 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "Finally, when your parents argue, you should talk with them calmly and share your feelings.",
-            "zh": "最后，当父母吵架时，你应该冷静地与他们交谈，分享你的真实感受。",
+            "zh": "最后，当父母吵架时，你应该冷静地与他们交谈，分享你的感受。",
             "pattern": "when + 从句, you should + 动词原形 + and + 动词原形.",
             "note": "结合时间状语从句与并列建议，条理清晰、表意真诚。"
           },
           {
             "en": "You can also offer to help around the house so they have more time to communicate.",
-            "zh": "你也可以主动帮忙做些家务，好让他们有更多时间好好沟通。",
+            "zh": "你也可以主动帮忙做些家务，好让他们有更多时间沟通。",
             "pattern": "You can also offer to do sth. so + 目的/结果从句.",
             "note": "直接化用八下 Unit 4 课文 Robert Hunt 回信核心表达，地道贴切。"
           }

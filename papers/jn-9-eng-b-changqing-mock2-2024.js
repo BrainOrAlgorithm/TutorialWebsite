@@ -472,7 +472,7 @@ window.JINAN_PAPERS.push({
               "classmate n. 同班同学"
             ]
           },
-          "stemZh": "这两位说话者是什么关系？",
+          "stemZh": "这两位说话者是谁？",
           "optionsZh": {
             "A": "老同学。",
             "B": "兄妹/姐弟。",
@@ -827,7 +827,7 @@ window.JINAN_PAPERS.push({
               "have the ability to do 有能力做某事"
             ]
           },
-          "stemZh": "史蒂文向他的祖父母介绍了什么？",
+          "stemZh": "史蒂文告诉了他的祖父母什么？",
           "optionsZh": {
             "A": "天气。",
             "B": "食物。",
@@ -866,12 +866,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "You are wanted!",
-          "zh": "诚聘英才！",
+          "zh": "我们需要你！（招聘启事）",
           "words": [
             {
               "w": "wanted",
               "pos": "adj.",
-              "zh": "受招募的；诚聘的"
+              "zh": "（招聘时）需要的；被需要的"
             }
           ]
         },
@@ -929,7 +929,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Fashion Designer — KIDS' WORLD · Responsibilities:",
-          "zh": "服装设计师 —— 儿童世界。",
+          "zh": "服装设计师 —— 儿童世界。职责：",
           "words": [
             {
               "w": "designer",
@@ -946,7 +946,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "◇ Designing kids' clothing ◇ · Doing research on the latest fashion styles ◇ · Communicating with customers",
-          "zh": "岗位职责：设计童装；研究最新时尚潮流；与顾客沟通交流。",
+          "zh": "设计童装；研究最新的时尚风格；与顾客沟通交流。",
           "words": []
         },
         {
@@ -1005,7 +1005,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "We are now looking for a shopkeeper, who needs to help keep the cafe clean and tidy, keep good relationships with our customers and sell our food and drinks.",
-          "zh": "现招聘一名店长，需负责保持咖啡馆整洁、与顾客维系良好关系并售卖食品与饮品。",
+          "zh": "现招聘一名店长，需要帮忙保持咖啡馆干净整洁、与我们的顾客保持良好关系，并售卖我们的食物和饮品。",
           "words": [
             {
               "w": "shopkeeper",
@@ -1120,7 +1120,7 @@ window.JINAN_PAPERS.push({
               "fashionable adj. 时尚的"
             ]
           },
-          "stemZh": "在 KIDS' WORLD 你能买到什么？",
+          "stemZh": "在“儿童世界”你能买到什么？",
           "optionsZh": {
             "A": "美味的海鲜和饮品",
             "B": "不同的教学资料",
@@ -1168,7 +1168,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "保持咖啡馆干净整洁。",
             "B": "与顾客友好相处。",
-            "C": "在公共节假日上班。",
+            "C": "在法定节假日上班。",
             "D": "售卖食物和饮品。"
           }
         },
@@ -1351,7 +1351,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Scientists found that volunteering in schools or communities is connected with better health among children and teens.",
-          "zh": "科学家发现，在学校或社区做志愿服务与儿童和青少年更好的健康状况息息相关。",
+          "zh": "科学家发现，在学校或社区做志愿服务与儿童和青少年更健康有关。",
           "words": [
             {
               "w": "be connected with",
@@ -1438,7 +1438,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The study comes at an important time.",
-          "zh": "这项研究来得正逢关键时期。",
+          "zh": "这项研究来得正是重要的时候。",
           "words": []
         },
         {
@@ -1693,7 +1693,7 @@ window.JINAN_PAPERS.push({
             "A": "在学校做志愿服务有益于身体健康。",
             "B": "在社区做志愿服务的孩子能取得更好的成绩。",
             "C": "调查结果显示志愿服务对提升幸福感毫无用处。",
-            "D": "做志愿服务的孩子更有机会良好地成长发展。"
+            "D": "做志愿服务的孩子更有机会成功地成长发展。"
           }
         },
         {
@@ -1795,13 +1795,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Her name was Mrs. White.",
-          "zh": "她的名字叫怀特夫人。",
+          "zh": "她叫怀特老师。",
           "words": []
         },
         {
           "para": 1,
           "en": "And I remember I thought she must be a sister of Snow White, because she had the same bright blue eyes, short dark hair and fair skin as her.",
-          "zh": "我记得我当时觉得她一定是白雪公主的妹妹，因为她和白雪公主一样有着明亮的蓝眼睛、短黑发和白皙的皮肤。",
+          "zh": "我记得我当时觉得她一定是白雪公主的姐妹，因为她和白雪公主一样有着明亮的蓝眼睛、短黑发和白皙的皮肤。",
           "words": [
             {
               "w": "fair skin",
@@ -1942,7 +1942,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "I used to misspell (拼错) \"beautiful\" a lot, and could never remember that the \"e\" goes before the \"a\".",
-          "zh": "我以前经常拼错“beautiful”，总记不住“e”在“a”前面。",
+          "zh": "我以前经常拼错“beautiful”（美丽的），总记不住“e”在“a”前面。",
           "words": [
             {
               "w": "misspell",
@@ -1960,7 +1960,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "She asked me to use \"pretty\" when I was writing.",
-          "zh": "她让我写作时用“pretty”。",
+          "zh": "她让我写作时用“pretty”（漂亮的）。",
           "words": []
         },
         {
@@ -2221,7 +2221,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "这篇文章的最佳标题是什么？",
           "optionsZh": {
             "A": "母爱",
-            "B": "“美好”的人生",
+            "B": "“美好”的生活",
             "C": "我的老师",
             "D": "童年记忆"
           }
@@ -2311,7 +2311,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The damage from lightning costs billions of dollars every year.",
-          "zh": "闪电造成的损失每年花费数十亿美元。",
+          "zh": "闪电造成的破坏每年要花费数十亿美元。",
           "words": [
             {
               "w": "damage",
@@ -2723,7 +2723,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "科学家仍需更努力工作以取得更大成功。",
             "B": "科学家在户外用激光引导闪电并不容易。",
-            "C": "科学家需要在下次实验中改变工作环境。",
+            "C": "科学家需要在接下来的实验中改变工作环境。",
             "D": "科学家在户外用激光引导闪电是一项巨大进步。"
           }
         },
@@ -2885,7 +2885,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "\"I feel my heart beating, my eyes widen and almost automatically (自动地), I start to smile,\" Prayitno Goenarto said.",
-          "zh": "“我感到心跳加速，双眼睁大，几乎不由自主地露出微笑，”普拉伊特诺·戈纳托说。",
+          "zh": "“我感到自己的心在跳动，双眼睁大，几乎不由自主地露出微笑，”普拉伊特诺·戈纳托说。",
           "words": [
             {
               "w": "automatically",
@@ -3015,7 +3015,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Once, Goenarto went to a faraway island to look for some rare birds.",
-          "zh": "有一次，戈纳托去一座遥远的岛屿寻找珍稀鸟类。",
+          "zh": "有一次，戈纳托去一座遥远的岛屿寻找一些珍稀的鸟类。",
           "words": [
             {
               "w": "faraway",
@@ -3729,7 +3729,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "For one thing, hunters [[54|kill]] elephants for their ivory.",
-          "zh": "一方面，偷猎者为了象牙而猎杀大象。",
+          "zh": "一方面，猎人为了象牙而杀死大象。",
           "words": [
             {
               "w": "for one thing",
@@ -3764,7 +3764,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They often cause serious damage (破坏), so farmers kill [[56|them]].",
-          "zh": "它们常常造成严重破坏，所以农民会捕杀它们。",
+          "zh": "它们常常造成严重破坏，所以农民会杀死它们。",
           "words": [
             {
               "w": "damage",
@@ -4763,7 +4763,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Zang first [[71|learned]] the basic skills from an experienced huabobo master and then practiced over and over again on her own.",
-          "zh": "臧钗媛起初向一位经验丰富的花饽饽师傅学习基本功，然后自己一遍又一遍地练习。",
+          "zh": "臧钗媛先向一位经验丰富的花饽饽师傅学习了基本功，然后自己一遍又一遍地练习。",
           "words": [
             {
               "w": "experienced",
@@ -4809,7 +4809,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "[[73|Her]] products have made their way to customers from cities including Beijing, Shanghai and Hangzhou.",
-          "zh": "她的产品已经走进北京、上海和杭州等城市的顾客手中。",
+          "zh": "她的产品已经来到北京、上海和杭州等城市的顾客手中。",
           "words": [
             {
               "w": "make one's way to",
@@ -4921,7 +4921,7 @@ window.JINAN_PAPERS.push({
               "folk activity 民俗活动"
             ]
           },
-          "stemZh": "花饽饽一直是许多民俗活动中的美食，比如庆典和______。"
+          "stemZh": "花饽饽一直是许多民俗活动中的美味点心，比如庆典和______ (festival)。"
         },
         {
           "id": "68",
@@ -4943,7 +4943,7 @@ window.JINAN_PAPERS.push({
               "one of the most popular 最受欢迎的……之一"
             ]
           },
-          "stemZh": "今年，臧钗媛做的身穿舞狮服的小兔造型花饽饽是______产品之一。"
+          "stemZh": "今年，臧钗媛做的穿舞狮服装的小兔造型花饽饽是______ (popular) 产品之一。"
         },
         {
           "id": "69",
@@ -4967,7 +4967,7 @@ window.JINAN_PAPERS.push({
               "stand one's ground 坚持立场"
             ]
           },
-          "stemZh": "______她的父母反对她的决定，她依然坚持了自己的想法。"
+          "stemZh": "______父母反对她的决定，她依然坚持了自己的立场。"
         },
         {
           "id": "70",
@@ -4989,7 +4989,7 @@ window.JINAN_PAPERS.push({
               "in all kinds of shapes 呈各种形状"
             ]
           },
-          "stemZh": "奶奶过去常给我做______各种形状的花饽饽，非常漂亮。"
+          "stemZh": "奶奶过去常给我做______各种形状的花饽饽，它们非常漂亮。"
         },
         {
           "id": "71",
@@ -5013,7 +5013,7 @@ window.JINAN_PAPERS.push({
               "over and over again 一遍又一遍地"
             ]
           },
-          "stemZh": "臧钗媛起初向一位经验丰富的花饽饽师傅______了基本功，然后自己一遍又一遍地练习。"
+          "stemZh": "臧钗媛先向一位经验丰富的花饽饽师傅______ (learn) 了基本功，然后自己一遍又一遍地练习。"
         },
         {
           "id": "72",
@@ -5035,7 +5035,7 @@ window.JINAN_PAPERS.push({
               "finally adv. 终于；最终"
             ]
           },
-          "stemZh": "经过多次尝试，她______掌握了这门手艺。"
+          "stemZh": "经过多次尝试，她______ (final) 掌握了这门手艺。"
         },
         {
           "id": "73",
@@ -5057,7 +5057,7 @@ window.JINAN_PAPERS.push({
               "make one's way to 进入；前往"
             ]
           },
-          "stemZh": "______产品已经销往北京、上海、杭州等城市的顾客手中。"
+          "stemZh": "______ (she) 产品已经来到北京、上海和杭州等城市的顾客手中。"
         },
         {
           "id": "74",
@@ -5080,7 +5080,7 @@ window.JINAN_PAPERS.push({
               "recently adv. 最近"
             ]
           },
-          "stemZh": "为了让更多人了解花饽饽，臧钗媛最近在店里______了培训班并拍摄了一段视频。"
+          "stemZh": "为了让更多人了解花饽饽，臧钗媛最近在店里______ (hold) 了培训班并拍摄了一段视频。"
         },
         {
           "id": "75",
@@ -5103,7 +5103,7 @@ window.JINAN_PAPERS.push({
               "spread v. 传播"
             ]
           },
-          "stemZh": "我热爱中国传统文化，我相信这件艺术作品值得______。"
+          "stemZh": "我热爱中国传统文化，我相信这件艺术作品值得______ (spread)。"
         }
       ]
     },
@@ -5284,7 +5284,7 @@ window.JINAN_PAPERS.push({
               "have breakfast 吃早饭"
             ]
           },
-          "stemZh": "A：现在是上午 8 点。你弟弟正在做什么？\nB：______。",
+          "stemZh": "A：现在是上午 8 点。你的哥哥（或弟弟）正在做什么？\nB：______。",
           "sit": {
             "en": "He is eating breakfast.",
             "zh": "他正在吃早饭。",
@@ -5513,7 +5513,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I'm writing to you about the problem I'm facing at the moment. As a Grade 9 student, I feel really stressed these days.",
-          "zh": "我写信是想向您倾诉我目前面临的困扰。作为一名九年级学生，我近来感到压力很大。",
+          "zh": "我写信是想跟您说说我目前面临的问题。作为一名九年级学生，我近来感到压力很大。",
           "words": [
             {
               "w": "stressed",
@@ -5525,7 +5525,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "First, with the final exams coming soon, I have too much homework to do every night, so I can hardly get enough sleep and often feel tired in class.",
-          "zh": "首先，随着期末考试临近，我每晚都有太多作业要做，几乎睡不够，课堂上也常常感到疲倦。",
+          "zh": "首先，随着期末考试临近，我每晚都有太多作业要做，几乎睡不够，课堂上也常常感到疲惫。",
           "words": [
             {
               "w": "hardly",
@@ -5537,7 +5537,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Second, my parents care so much about my grades that they don't allow me to play basketball or hang out with my friends on weekends.",
-          "zh": "其次，父母过于在意我的成绩，周末不允许我打篮球或和朋友出去放松。",
+          "zh": "其次，父母非常在意我的成绩，以至于周末不允许我打篮球或和朋友外出放松。",
           "words": [
             {
               "w": "allow sb. to do",
@@ -5571,7 +5571,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "I truly want to improve my study while keeping a good relationship with my parents. Could you please give me some practical advice?",
-          "zh": "我真心希望能提高学习成绩，同时与父母保持融洽的关系。您能给我一些切实可行的建议吗？",
+          "zh": "我真心想提高我的学习，同时与父母保持良好的关系。您能给我一些实用的建议吗？",
           "words": [
             {
               "w": "relationship",
@@ -5795,7 +5795,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "I truly want to improve my study while keeping a good relationship with my parents. Could you please give me some practical advice?",
-            "zh": "我真心想提高成绩，同时与父母保持融洽关系。您能给我一些实用建议吗？",
+            "zh": "我真心想提高我的学习，同时与父母保持良好的关系。您能给我一些实用的建议吗？",
             "pattern": "I truly want to do A while doing B. Could you please give me some practical advice?",
             "note": "求助信高分收尾组合，既体现积极态度又礼貌得体。"
           }

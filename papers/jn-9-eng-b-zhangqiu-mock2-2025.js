@@ -73,7 +73,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "你什么时候可以参观三星堆博物馆？",
           "optionsZh": {
-            "A": "国际劳动节（国际日）上午 8 点。",
+            "A": "国际日上午 8 点。",
             "B": "中秋节上午 9 点。",
             "C": "除夕下午 2 点。",
             "D": "端午节晚上 7 点。"
@@ -748,7 +748,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "instead",
               "pos": "adv.",
-              "zh": "然而；代替"
+              "zh": "反而；却"
             },
             {
               "w": "receive",
@@ -919,7 +919,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Rita organized a presentation where she shared her findings with the whole school during the science fair.",
-          "zh": "Rita 组织了一场展示活动，在科技节期间与全校师生分享了她的发现。",
+          "zh": "Rita 组织了一场展示活动，在科学展览会期间与全校师生分享了她的发现。",
           "words": [
             {
               "w": "organize",
@@ -939,7 +939,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "science fair",
               "pos": "phr.",
-              "zh": "科技节；科学展览会"
+              "zh": "科学展览会"
             }
           ]
         },
@@ -958,7 +958,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Rita was as well praised for her hard work and how she turned a small task into something big.",
-          "zh": "Rita 也因为自己的努力以及把一项小任务做成大事的能力而受到表扬。",
+          "zh": "Rita 也因为自己的努力，以及她把一项小任务变成大事的做法而受到表扬。",
           "words": [
             {
               "w": "as well",
@@ -1399,7 +1399,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "By 2026, the number will be around 110.1 billion.",
-          "zh": "到 2026 年，这一数字预计将达到 1101 亿元左右。",
+          "zh": "到 2026 年，这一数字将达到 1101 亿元左右。",
           "words": []
         },
         {
@@ -1475,7 +1475,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Shoppers must often search a while before they find their favorite item.",
-          "zh": "顾客往往要挑选好一会儿，才能找到自己心仪的那一件。",
+          "zh": "顾客往往得找上好一会儿，才能找到自己心仪的那一件。",
           "words": [
             {
               "w": "shopper",
@@ -1741,7 +1741,7 @@ window.JINAN_PAPERS.push({
               "innovation n. 创新"
             ]
           },
-          "stemZh": "提到中国的“光热塔（Sunlight Tower）”项目的主要目的是什么？",
+          "stemZh": "提到中国的“阳光塔（Sunlight Tower）”项目的主要目的是什么？",
           "optionsZh": {
             "A": "质疑其高昂的成本。",
             "B": "展示中国在太阳能领域的技术进步。",
@@ -1870,7 +1870,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "太阳能只在沙漠中有用。",
             "B": "化石燃料将在 10 年内消失。",
-            "C": "太阳能技术正在进步并被广泛应用于多个领域。",
+            "C": "太阳能技术正在进步，并以多种方式得到应用。",
             "D": "太阳能板的效率低于风力涡轮机。"
           }
         }
@@ -2002,7 +2002,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "For example, China's \"Sunlight Tower\" project uses advanced mirrors to focus sunlight onto a central tower, generating (产生) heat that can be stored in molten salt (熔盐) and used to produce electricity even at night.",
-          "zh": "例如，中国的“光热塔”项目利用先进镜面将阳光聚焦到中央塔上，产生可储存在熔盐中的热量，即使在夜间也能用于发电。",
+          "zh": "例如，中国的“阳光塔”项目利用先进镜面将阳光聚焦到中央塔上，产生可储存在熔盐中的热量，即使在夜间也能用于发电。",
           "words": [
             {
               "w": "advanced",
@@ -2051,7 +2051,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Despite its advantages, solar energy still faces challenges.",
-          "zh": "尽管优势众多，太阳能依然面临挑战。",
+          "zh": "尽管有自身的优势，太阳能依然面临挑战。",
           "words": [
             {
               "w": "despite",
@@ -2107,7 +2107,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Some new designs can capture sunlight reflected from clouds, improving efficiency (效率).",
-          "zh": "一些新设计还能捕捉云层反射的阳光，从而提高效率。",
+          "zh": "一些新设计能捕捉云层反射的阳光，从而提高效率。",
           "words": [
             {
               "w": "capture",
@@ -2272,7 +2272,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "With further research, solar technology could become cheaper and more efficient, possibly replacing fossil fuels completely in the future.",
-          "zh": "随着进一步研究，太阳能技术可能会变得更便宜、更高效，未来甚至有望完全取代化石燃料。",
+          "zh": "随着进一步研究，太阳能技术可能会变得更便宜、更高效，未来可能会完全取代化石燃料。",
           "words": [
             {
               "w": "further",
@@ -2327,7 +2327,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "C",
           "text": "She gave boxes to both of the groups.",
-          "zh": "她给了两组猫都有纸箱。"
+          "zh": "两组猫她都给了纸箱。"
         },
         {
           "key": "D",
@@ -2347,7 +2347,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "G",
           "text": "But for most cats that do, these are some of the most widely believed reasons for why this is so.",
-          "zh": "但对大多数喜欢纸箱的猫来说，这些就是人们最普遍相信的原因。"
+          "zh": "但对大多数喜欢纸箱的猫来说，这些就是人们最普遍相信的原因中的几个。"
         }
       ],
       "questions": [
@@ -2635,7 +2635,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "But it's their natural behavior to act this way.",
-          "zh": "但这样做是它们的自然天性。",
+          "zh": "但这样做是它们天生的行为。",
           "words": [
             {
               "w": "natural",
@@ -2708,7 +2708,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "A box offers them the opportunity to run away from the outside world.",
-          "zh": "纸箱为它们提供了远离外界的机会。",
+          "zh": "纸箱为它们提供了逃离外面的世界的机会。",
           "words": [
             {
               "w": "offer",
@@ -2830,7 +2830,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "[[45|But for most cats that do, these are some of the most widely believed reasons for why this is so.]]",
-          "zh": "但对大多数喜欢纸箱的猫来说，这些就是人们最普遍相信的原因。",
+          "zh": "但对大多数喜欢纸箱的猫来说，这些就是人们最普遍相信的原因中的几个。",
           "words": [
             {
               "w": "widely",
@@ -2961,9 +2961,9 @@ window.JINAN_PAPERS.push({
           },
           "optionsZh": {
             "A": "它们是谁的夏令营？",
-            "B": "我怎么去那里？",
+            "B": "那我怎么去那里呢？",
             "C": "我应该付多少钱？",
-            "D": "它持续多长时间？"
+            "D": "那它持续多长时间呢？"
           }
         },
         {
@@ -3890,12 +3890,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "One of the most surprising things in the Gala was that Li Bai, a great Chinese poet from the Tang Dynasty, [[52|appeared]] at the event.",
-          "zh": "这场晚会最令人惊喜的事情之一，是唐代伟大的中国诗人李白出现在晚会现场。",
+          "zh": "这场晚会最令人惊讶的事情之一，是唐代伟大的中国诗人李白出现在晚会现场。",
           "words": [
             {
               "w": "surprising",
               "pos": "adj.",
-              "zh": "令人惊喜的"
+              "zh": "令人惊讶的"
             },
             {
               "w": "poet",
@@ -3929,7 +3929,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The two technologies helped to make the virtual picture of Li true and achieved a perfect match with the [[54|real]] world.",
-          "zh": "这两项技术帮助让李白的虚拟画面变得逼真，并与现实世界实现了完美融合。",
+          "zh": "这两项技术有助于让李白的虚拟画面变得逼真，并与现实世界实现了完美匹配。",
           "words": [
             {
               "w": "virtual",
@@ -3944,14 +3944,14 @@ window.JINAN_PAPERS.push({
             {
               "w": "match",
               "pos": "n.",
-              "zh": "匹配；融合"
+              "zh": "匹配；相配"
             }
           ]
         },
         {
           "para": 2,
           "en": "People could see the poet walking in the local street, [[55|flying]] high in the night sky and standing on the top of ancient buildings saying [[56|his]] famous line from a poem \"the water of the Yellow River comes from the sky\".",
-          "zh": "人们可以看到这位诗人漫步在当地街头，高高飞翔在夜空中，还站在古建筑顶端吟诵着他的千古名句“黄河之水天上来”。",
+          "zh": "人们可以看到这位诗人漫步在当地街头，高高飞翔在夜空中，还站在古建筑顶端念着他一首诗里的名句“黄河之水天上来”。",
           "words": [
             {
               "w": "ancient",
@@ -3968,7 +3968,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[57|During]] the show, people also sang poems together with Li Bai.",
-          "zh": "在演出期间，人们还和李白一起齐声吟诗。",
+          "zh": "在演出期间，人们还和李白一起吟唱诗歌。",
           "words": [
             {
               "w": "during",
@@ -3997,7 +3997,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "For people, it seemed that [[58|dancers]] were moving in the water.",
-          "zh": "在观众看来，仿佛是舞者们正在水中游动。",
+          "zh": "在观众看来，仿佛舞者们正在水中移动。",
           "words": [
             {
               "w": "seem",
@@ -4075,7 +4075,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The 2024 Spring Festival Gala gave people a [[63|wonderful]] experience.",
-          "zh": "2024 年春晚带给了人们一场精彩绝伦的体验。",
+          "zh": "2024 年春晚带给了人们一次精彩的体验。",
           "words": [
             {
               "w": "wonderful",
@@ -4189,7 +4189,7 @@ window.JINAN_PAPERS.push({
               "Master's degree 硕士学位"
             ]
           },
-          "stemZh": "以硕士学位毕业______英国曼彻斯特大学的沈吉，辞去了杭州的工作，回到家乡设计冰箱贴。"
+          "stemZh": "以硕士学位毕业______英国曼彻斯特大学的沈吉，辞去了在杭州的工作，回到家乡设计冰箱贴。"
         },
         {
           "id": "68",
@@ -4328,7 +4328,7 @@ window.JINAN_PAPERS.push({
               "design v. 设计"
             ]
           },
-          "stemZh": "到目前为止，沈吉已经______ (design) 了 7 款具有莫干山特色的冰箱贴。"
+          "stemZh": "到目前为止，沈吉已经______ (design) 了 7 款带有莫干山特色的冰箱贴。"
         },
         {
           "id": "75",
@@ -4348,7 +4348,7 @@ window.JINAN_PAPERS.push({
               "spread v. 传播"
             ]
           },
-          "stemZh": "沈吉将继续改进她的设计，______ (meet) 更多人的需求，并通过她的设计传播当地文化。"
+          "stemZh": "沈吉将改进她的设计，______ (meet) 更多人的需求，并通过她的设计传播当地文化。"
         }
       ],
       "translation": [
@@ -4518,7 +4518,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "\"Cultural and creative [[72|products]] are needed in Moganshan, and fridge magnets are one kind of the products\", she says, \"but there are few people making fridge magnets of Moganshan.\"",
-          "zh": "她说：“莫干山需要文创产品，冰箱贴正是其中的一种，但很少有人做莫干山的冰箱贴。”",
+          "zh": "她说：“莫干山需要文创产品，而冰箱贴正是其中的一种，但很少有人做莫干山的冰箱贴。”",
           "words": [
             {
               "w": "creative",
@@ -4581,7 +4581,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "About 3,200 magnets have been sold.",
-          "zh": "大约已经卖出了 3,200 个冰箱贴。",
+          "zh": "已经卖出了大约 3,200 个冰箱贴。",
           "words": [
             {
               "w": "sell",
@@ -4593,7 +4593,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Shen Ji will improve her design [[75|to meet]] the needs of more people and spread local culture through her design.",
-          "zh": "沈吉将继续改进她的设计，以满足更多人的需求，并通过她的设计传播当地文化。",
+          "zh": "沈吉将改进她的设计，以满足更多人的需求，并通过她的设计传播当地文化。",
           "words": [
             {
               "w": "improve",

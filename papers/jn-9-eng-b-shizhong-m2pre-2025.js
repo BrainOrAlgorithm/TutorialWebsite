@@ -548,7 +548,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "根据文章内容，以下哪一项是不正确的？",
           "optionsZh": {
-            "A": "店员们非常感谢 Andy。",
+            "A": "店员们感谢 Andy。",
             "B": "Andy 接受了店员们的拥抱。",
             "C": "Andy 最后把钱留给了自己。",
             "D": "Andy 发到网上的视频获得了极高的关注。"
@@ -593,7 +593,7 @@ window.JINAN_PAPERS.push({
             "A": "诚实归还钱款的男子",
             "B": "面馆里令人震惊的发现",
             "C": "对顾客友好的店员",
-            "D": "擅长在网上拍视频的工人"
+            "D": "擅长在网上拍视频的店员"
           }
         }
       ],
@@ -657,13 +657,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"Why?",
-          "zh": "“怎么回事？",
+          "zh": "“为什么？",
           "words": []
         },
         {
           "para": 3,
           "en": "There's a couple of thousand yuan in my bag.\" Andy said, \"Why would they do this?",
-          "zh": "我的袋子里有好几千元钱。”Andy 说，“他们为什么要这么做？",
+          "zh": "我的袋子里有几千元钱。”Andy 说，“他们为什么要这么做？",
           "words": [
             {
               "w": "a couple of",
@@ -740,7 +740,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "With the grateful (感激的) smiles on their faces, one worker asked if they could give him a hug, which he accepted.",
-          "zh": "店员们脸上洋溢着感激的笑容，其中一名店员问能否给他一个拥抱，他接受了。",
+          "zh": "店员们脸上洋溢着感激的笑容，其中一名店员问他们能不能拥抱他一下，他接受了。",
           "words": [
             {
               "w": "grateful",
@@ -1099,7 +1099,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "According to researchers from the University of California, people who don't get enough sleep are less willing to socialize (社交) with others.",
-          "zh": "据加利福尼亚大学的研究人员称，睡眠不足的人不太愿意与他人社交。",
+          "zh": "据加利福尼亚大学的研究人员称，睡眠不足的人更不愿意与他人社交。",
           "words": [
             {
               "w": "according to",
@@ -1121,7 +1121,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They are simply too tired to go out.",
-          "zh": "他们简直累得不想出门。",
+          "zh": "他们简直累得没法出门。",
           "words": [
             {
               "w": "simply",
@@ -1624,7 +1624,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The museum is home to Girl with a Pearl Earring, a very famous painting by Dutch artist Johannes Vermeer.",
-          "zh": "这座美术馆珍藏着荷兰画家约翰内斯·维米尔的著名画作《戴珍珠耳环的少女》。",
+          "zh": "这座美术馆珍藏着荷兰画家约翰内斯·维米尔的一幅非常著名的画作《戴珍珠耳环的少女》。",
           "words": [
             {
               "w": "be home to",
@@ -1698,7 +1698,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The most active part of the brain while looking at the artworks was the area that controls people's personal identity (身份) and consciousness (意识).",
-          "zh": "观看艺术原作时，大脑中最活跃的部位是控制个人身份与意识的区域。",
+          "zh": "看这些艺术品时，大脑中最活跃的部位是控制个人身份与意识的区域。",
           "words": [
             {
               "w": "active",
@@ -1743,7 +1743,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "The volunteers' attention was first drawn to the girl's left eye, then her mouth, then to her pearl earring.",
-          "zh": "志愿者的注意力首先被吸引到少女的左眼，接着是她的嘴唇，然后是她的珍珠耳环。",
+          "zh": "志愿者的注意力首先被吸引到少女的左眼，接着是她的嘴，然后是她的珍珠耳环。",
           "words": [
             {
               "w": "draw one's attention",
@@ -1772,7 +1772,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Each time they completed the cycle, their focus became stronger and their connection with Girl with a Pearl Earring was deeper, which meant that people stared at the painting for longer.",
-          "zh": "每完成一次循环，他们的专注度就会增强，与《戴珍珠耳环的少女》之间的情感联结也更深，这意味着人们凝视画作的时间更长。",
+          "zh": "每完成一次循环，他们的专注度就会增强，与《戴珍珠耳环的少女》之间的联系也更深，这意味着人们凝视画作的时间更长。",
           "words": [
             {
               "w": "cycle",
@@ -1857,7 +1857,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "The researchers are now eager to broaden their study, planning to visit other museums and do similar experiments on works like the Mona Lisa by Leonardo da Vinci.",
-          "zh": "研究人员现在渴望拓宽研究范围，计划走访其他博物馆，对列奥纳多·达·芬奇的《蒙娜丽莎》等名作开展类似的实验。",
+          "zh": "研究人员现在渴望拓宽研究范围，计划走访其他博物馆，对列奥纳多·达·芬奇的《蒙娜丽莎》等作品开展类似的实验。",
           "words": [
             {
               "w": "eager",
@@ -2236,7 +2236,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "You can start making handmade gifts for your family and friends in the New Year.",
-          "zh": "你可以开始为新年给家人和朋友亲手制作礼物。",
+          "zh": "你可以在新的一年里开始给家人和朋友亲手制作礼物。",
           "words": []
         },
         {
@@ -3403,7 +3403,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"At first, we were busy having fun, and charged (支付) everything to my credit cards instead, but then I began to [[40|realize]] how much in debt (负债) I was.",
-          "zh": "“起初，我们只顾着寻欢作乐，把所有花费都刷在了我的信用卡上，但后来我开始意识到自己已经债台高筑。",
+          "zh": "“起初，我们忙着玩乐，把所有花费都刷在了我的信用卡上，但后来我开始意识到自己欠了多少债。",
           "words": [
             {
               "w": "credit card",
@@ -3461,7 +3461,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Things got so bad that I even asked my old boss if I could do some work for the [[43|magazine]], but he said that I'd been so [[44|rude]] to him when I left that he would never employ (雇佣) me again.",
-          "zh": "情况糟到我甚至去问老东家能不能给杂志社做点活儿，但他说我离开时对他太无礼了，绝不会再雇佣我。",
+          "zh": "情况糟到我甚至去问以前的老板能不能给杂志社做点活儿，但他说我离开时对他太无礼了，绝不会再雇佣我。",
           "words": [
             {
               "w": "rude",
@@ -3490,7 +3490,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It just goes to show, if you set up your own business, you shouldn't spend money you don't have.\"",
-          "zh": "这恰恰说明，如果你自己创业，千万不要花你还没有赚到的钱。”",
+          "zh": "这恰恰说明，如果你自己创业，就不应该花你没有的钱。”",
           "words": []
         }
       ]
@@ -3546,7 +3546,7 @@ window.JINAN_PAPERS.push({
               "focus on 专注于"
             ]
           },
-          "stemZh": "他喜欢从晚上 10 点到凌晨 4 点______ (he) 独自工作。"
+          "stemZh": "他喜欢从晚上 10 点到凌晨 4 点靠______ (he) 工作。"
         },
         {
           "id": "48",
@@ -3567,7 +3567,7 @@ window.JINAN_PAPERS.push({
               "abroad adv. 在国外；向海外"
             ]
           },
-          "stemZh": "他一直在探索如何通过将中国之美译成西方之美______ (spread) 传播中华文化到海外。"
+          "stemZh": "他一直在探索如何通过将中国之美译为西方之美，把中华文化______ (spread) 到海外。"
         },
         {
           "id": "49",
@@ -3587,7 +3587,7 @@ window.JINAN_PAPERS.push({
               "literature n. 文学"
             ]
           },
-          "stemZh": "小时候，他______ (influence) 受到热爱文学的母亲的影响。"
+          "stemZh": "小时候，他被对文学感兴趣的母亲______ (influence)。"
         },
         {
           "id": "50",
@@ -3627,7 +3627,7 @@ window.JINAN_PAPERS.push({
               "word-for-word 逐字逐句地"
             ]
           },
-          "stemZh": "他了解到汉语和欧洲______ (language) 截然不同。"
+          "stemZh": "他认识到汉语和欧洲______ (language) 有着很大的差异。"
         },
         {
           "id": "52",
@@ -3647,7 +3647,7 @@ window.JINAN_PAPERS.push({
               "mind n. 头脑；思维"
             ]
           },
-          "stemZh": "这就是为什么翻译家应当拥有一颗______ (create) 头脑。"
+          "stemZh": "这就是为什么翻译家应该具备______ (create) 头脑。"
         },
         {
           "id": "53",
@@ -3814,7 +3814,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "When he was little, he [[49|was influenced]] by his mother who was interested in literature.",
-          "zh": "小时候，他受到热爱文学的母亲的影响。",
+          "zh": "小时候，他受到对文学感兴趣的母亲的影响。",
           "words": [
             {
               "w": "influence",
@@ -4394,7 +4394,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Located in eastern China along the coast, Shandong is the birthplace of Confucius and home to profound Qilu culture.",
-          "zh": "山东位于中国东部沿海地区，是孔子的故乡，也是底蕴深厚的齐鲁文化的发源地。",
+          "zh": "山东位于中国东部沿海地区，是孔子的故乡，也是深厚的齐鲁文化的家园。",
           "words": [
             {
               "w": "located in",
@@ -4438,7 +4438,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Don't miss Mount Tai, a UNESCO World Heritage Site known as \"the leader of China's Five Sacred Mountains\".",
-          "zh": "不要错过泰山，它是一处被誉为“五岳独尊”的联合国教科文组织世界遗产地。",
+          "zh": "不要错过泰山，它是一处被誉为“五岳之首”的联合国教科文组织世界遗产地。",
           "words": [
             {
               "w": "heritage",
@@ -4455,7 +4455,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Its sunrise view from the summit is breathtaking.",
-          "zh": "从山顶俯瞰的日出景色令人叹为观止。",
+          "zh": "从山顶看到的日出景色令人叹为观止。",
           "words": [
             {
               "w": "sunrise",
@@ -4741,13 +4741,13 @@ window.JINAN_PAPERS.push({
         "keySentences": [
           {
             "en": "Located in eastern China along the coast, Shandong is the birthplace of Confucius and home to profound Qilu culture.",
-            "zh": "山东位于中国东部沿海地区，是孔子的故乡，也是底蕴深厚的齐鲁文化的发源地。",
+            "zh": "山东位于中国东部沿海地区，是孔子的故乡，也是深厚的齐鲁文化的家园。",
             "pattern": "Located in + 方位, 地点 + is the birthplace of ... and home to ...",
             "note": "介绍家乡或旅游城市地理位置与文化名片的高效开篇句。"
           },
           {
             "en": "Don't miss Mount Tai, a UNESCO World Heritage Site known as \"the leader of China's Five Sacred Mountains\".",
-            "zh": "不要错过泰山，它是一处被誉为“五岳独尊”的联合国教科文组织世界遗产地。",
+            "zh": "不要错过泰山，它是一处被誉为“五岳之首”的联合国教科文组织世界遗产地。",
             "pattern": "Don't miss + 景点, a ... known as ...",
             "note": "用 Don't miss 引出景点并配同位语补充美誉，自然又地道。"
           },

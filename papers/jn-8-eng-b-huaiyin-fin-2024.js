@@ -195,7 +195,7 @@ window.JINAN_PAPERS.push({
               "lower floor 下层"
             ]
           },
-          "stemZh": "我们在哪里可以看到特展艺术品？",
+          "stemZh": "我们在哪里可以看到特别的艺术品？",
           "optionsZh": {
             "A": "在赖斯馆的所有楼层。",
             "B": "在赖斯馆的二层。",
@@ -237,7 +237,7 @@ window.JINAN_PAPERS.push({
               "floor plan 平面图"
             ]
           },
-          "stemZh": "这篇文章最有可能摘自哪里？",
+          "stemZh": "这篇文章很可能摘自哪里？",
           "optionsZh": {
             "A": "一本杂志。",
             "B": "一份报纸。",
@@ -268,7 +268,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "You've just stepped into one of the world's greatest collection (收藏品) of art, covering centuries of human creativity from around the world.",
-          "zh": "你刚刚步入世界上最伟大的艺术收藏品殿堂之一，这里汇集了来自世界各地数个世纪的人类创造力。",
+          "zh": "你刚刚走进世界上最伟大的艺术收藏之一，这里汇集了来自世界各地数个世纪的人类创造力。",
           "words": [
             {
               "w": "step into",
@@ -434,12 +434,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "RICE BUILDING — All floors: American art; Second floor: special artworks",
-          "zh": "● 赖斯馆（RICE BUILDING）—— 所有楼层：美国艺术；二层：特展艺术品",
+          "zh": "● 赖斯馆（RICE BUILDING）—— 所有楼层：美国艺术；二层：特别的艺术品",
           "words": [
             {
               "w": "special artworks",
               "pos": "phr.",
-              "zh": "特展艺术品"
+              "zh": "特别的艺术品"
             }
           ]
         },
@@ -691,13 +691,7 @@ window.JINAN_PAPERS.push({
           "heading": true,
           "en": "Think Outside of the \"Box\"",
           "zh": "跳出思维的“框框”",
-          "words": [
-            {
-              "w": "challenge",
-              "pos": "n.",
-              "zh": "挑战"
-            }
-          ]
+          "words": []
         },
         {
           "para": 1,
@@ -753,7 +747,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "One boy called Eric made the simplest paper plane.",
-          "zh": "一个名叫埃里克的男孩做了最简单的“纸飞机”。",
+          "zh": "一个名叫埃里克的男孩做了最简单的纸飞机。",
           "words": [
             {
               "w": "simple",
@@ -847,7 +841,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The physics teacher said, \"How so?",
-          "zh": "物理老师说：“怎么会呢？",
+          "zh": "物理老师说：“为什么这么说呢？",
           "words": []
         },
         {
@@ -969,7 +963,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Then we may think of more and easier ways so that we can have a better result.",
-          "zh": "那样我们就能想出更多、更简便的方法，从而获得更好的结果。",
+          "zh": "那样我们也许就能想出更多、更简便的方法，从而获得更好的结果。",
           "words": [
             {
               "w": "result",
@@ -1038,7 +1032,7 @@ window.JINAN_PAPERS.push({
             "A": "兴奋的。",
             "B": "开心的。",
             "C": "心烦意乱的。",
-            "D": "压力巨大的。"
+            "D": "感到有压力的。"
           }
         },
         {
@@ -1345,7 +1339,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It can make the heart beat faster or miss beats, and can also cause high blood pressure.",
-          "zh": "它会使心跳加快或出现早搏漏跳，还可能引起高血压。",
+          "zh": "它会使心跳加快或漏跳，还可能引起高血压。",
           "words": [
             {
               "w": "high blood pressure",
@@ -1357,7 +1351,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Stress can make a difference to the respiratory system (呼吸系统).",
-          "zh": "压力也会对呼吸系统产生影响。",
+          "zh": "压力会对呼吸系统产生影响。",
           "words": [
             {
               "w": "make a difference to",
@@ -1403,7 +1397,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "These are only a few examples of problems resulting from stress.",
-          "zh": "这些仅仅是由压力引发的众多问题中的几个例子。",
+          "zh": "这些仅仅是由压力引发的问题中的几个例子。",
           "words": [
             {
               "w": "result from",
@@ -1415,7 +1409,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "③ Emotions have to do with stress.",
-          "zh": "③ 情绪也与压力有关。",
+          "zh": "③ 情绪与压力有关。",
           "words": [
             {
               "w": "have to do with",
@@ -1479,7 +1473,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Stress can make people angry or nervous.",
-          "zh": "压力会让人变得易怒或紧张。",
+          "zh": "压力会让人生气或紧张。",
           "words": [
             {
               "w": "nervous",
@@ -1520,7 +1514,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Eating disorders (紊乱) are sometimes caused by stress and are often made worse by stress.",
-          "zh": "饮食紊乱有时也是由压力引起的，而且往往会因压力而加重。",
+          "zh": "饮食紊乱有时是由压力引起的，而且往往会因压力而加重。",
           "words": [
             {
               "w": "eating disorder",
@@ -1721,7 +1715,7 @@ window.JINAN_PAPERS.push({
               "go round the world 环游世界"
             ]
           },
-          "stemZh": "德尔菲娜为什么喜欢做沙发冲浪的房东？",
+          "stemZh": "德尔菲娜为什么喜欢做沙发冲浪的主人？",
           "optionsZh": {
             "A": "因为她是一名法国厨师。",
             "B": "因为她喜欢给旅行者做饭。",
@@ -1943,7 +1937,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"When I travelled before, I used to find a cheap hotel to save money, now I stay in really nice houses and apartments.",
-          "zh": "“以前旅行时，我总是找便宜旅馆来省钱，而现在我住在非常漂亮的房子和公寓里。”",
+          "zh": "“以前旅行时，我总是找便宜旅馆来省钱，而现在我住在非常好的房子和公寓里。”",
           "words": [
             {
               "w": "used to",
@@ -1972,12 +1966,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "A couch surfing host will usually cook you a meal which helps <u>break the ice</u>.",
-          "zh": "“沙发冲浪的房东通常会为你做一顿饭，这有助于打破僵局、让你感到自在。”",
+          "zh": "“沙发冲浪的主人通常会为你做一顿饭，这有助于打破僵局。”",
           "words": [
             {
               "w": "host",
               "pos": "n.",
-              "zh": "主人；房东"
+              "zh": "主人；接待客人的人"
             },
             {
               "w": "break the ice",
@@ -2001,7 +1995,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Couch surfing allows you to experience a country and its culture.\"",
-          "zh": "“沙发冲浪让你能够真正体验一个国家及其文化。”",
+          "zh": "“沙发冲浪让你能够体验一个国家及其文化。”",
           "words": [
             {
               "w": "experience",
@@ -2018,7 +2012,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "▲ Delphine, an experienced host from Paris, has an answer.",
-          "zh": "▲ 来自巴黎的资深房东德尔菲娜给出了一个答案。",
+          "zh": "▲ 来自巴黎、经验丰富的主人德尔菲娜有一个答案。",
           "words": [
             {
               "w": "experienced",
@@ -2071,7 +2065,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Usually, my guests love trying it but I've had problems sometimes.",
-          "zh": "“通常客人们都很爱品尝，不过我有时也会遇到小插曲。”",
+          "zh": "“通常客人们都很爱品尝，不过我有时也会遇到问题。”",
           "words": []
         },
         {
@@ -2194,7 +2188,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "F",
           "text": "Remember to forget the unpleasant thing happened in the team.",
-          "zh": "记住忘记团队中发生的不愉快的事情。"
+          "zh": "记得忘掉团队中发生的不愉快的事情。"
         },
         {
           "key": "G",
@@ -2522,7 +2516,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "[[44|Listen to what they want to say.]]",
-          "zh": "认真听听他们想说什么。",
+          "zh": "倾听他们想说的话。",
           "words": []
         },
         {
@@ -2545,7 +2539,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Make your team feel they can talk to you.",
-          "zh": "让你的团队觉得他们可以向你敞开心扉。",
+          "zh": "让你的团队觉得他们可以和你交谈。",
           "words": []
         },
         {
@@ -2575,7 +2569,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "[[45|If someone comes to you with a problem, always be ready to help.]]",
-          "zh": "如果有人带着难题来找你，随时准备伸出援手。",
+          "zh": "如果有人带着难题来找你，随时准备提供帮助。",
           "words": [
             {
               "w": "be ready to",
@@ -2680,7 +2674,7 @@ window.JINAN_PAPERS.push({
             ]
           },
           "optionsZh": {
-            "A": "天在下雨。",
+            "A": "当时是雨天。",
             "B": "我没做什么有趣的事。",
             "C": "我真的很累。",
             "D": "我游览了一些名胜古迹。"
@@ -2831,13 +2825,7 @@ window.JINAN_PAPERS.push({
           "heading": true,
           "en": "Trip to Xi'an & Communicating with Parents",
           "zh": "西安之行与亲子沟通",
-          "words": [
-            {
-              "w": "argue",
-              "pos": "v.",
-              "zh": "争吵"
-            }
-          ]
+          "words": []
         },
         {
           "para": 1,
@@ -3628,7 +3616,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "It was a lovely spring afternoon.",
-          "zh": "那是一个明媚的春日午后。",
+          "zh": "那是一个美好的春日午后。",
           "words": []
         },
         {
@@ -3812,7 +3800,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Miss Diane lived next door to me.",
-          "zh": "黛安老师就住在我家隔壁。",
+          "zh": "黛安小姐就住在我家隔壁。",
           "words": [
             {
               "w": "next door to",
@@ -3859,7 +3847,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "It seemed that she had [[61|already]] seen the thing inside the shoe.",
-          "zh": "她看起来仿佛早就见识过我鞋里的那个东西一样。",
+          "zh": "看来她好像已经看见了鞋里的那个东西。",
           "words": [
             {
               "w": "already",
@@ -3877,7 +3865,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "It [[62|ate]] almost the whole bottom off my sock.\"",
-          "zh": "它差点把我袜子的整个底部都吃掉了。”",
+          "zh": "它几乎把我袜子的整个底部都吃掉了。”",
           "words": []
         },
         {
@@ -3900,7 +3888,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 9,
           "en": "Miss Diane took off my right shoe and sock and shook them over the dustbin (垃圾桶).",
-          "zh": "黛安老师脱下我的右鞋和袜子，对着垃圾桶抖了抖。",
+          "zh": "黛安小姐脱下我的右鞋和袜子，对着垃圾桶抖了抖。",
           "words": [
             {
               "w": "shake",
@@ -3935,7 +3923,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "The ants have eaten part of her sock.\"",
-          "zh": "蚂蚁咬坏了她袜子的一部分。”",
+          "zh": "蚂蚁吃掉了她袜子的一部分。”",
           "words": []
         },
         {
@@ -4055,7 +4043,7 @@ window.JINAN_PAPERS.push({
               "write books to show 写书来展现"
             ]
           },
-          "stemZh": "他写了好几本关于战争的书，______ (show) 不得不上战场的年轻人生活有多么残酷。"
+          "stemZh": "他写了好几本关于战争的书，______ (show) 那些不得不上战场的年轻人的生活有多么糟糕。"
         },
         {
           "id": "70",
@@ -4117,7 +4105,7 @@ window.JINAN_PAPERS.push({
               "ups and downs 起起伏伏"
             ]
           },
-          "stemZh": "他______ (have) 水、食物，也没有人帮助他。"
+          "stemZh": "他没______ (have) 水、没有食物，也没有人帮助他。"
         },
         {
           "id": "73",
@@ -4179,7 +4167,7 @@ window.JINAN_PAPERS.push({
               "cheer sb. up 使某人振作起来"
             ]
           },
-          "stemZh": "每当我读它时，它总能使______ (my) 振作起来。"
+          "stemZh": "每当我读它时，它总能让______ (my) 振作起来。"
         }
       ],
       "passage": [
@@ -4195,13 +4183,7 @@ window.JINAN_PAPERS.push({
           "heading": true,
           "en": "Ernest Hemingway and The Old Man and the Sea",
           "zh": "欧内斯特·海明威与《老人与海》",
-          "words": [
-            {
-              "w": "saying",
-              "pos": "n.",
-              "zh": "谚语"
-            }
-          ]
+          "words": []
         },
         {
           "para": 1,
@@ -4241,7 +4223,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "When he was 19, he volunteered to go to war (战争) because he wanted to take risks.",
-          "zh": "19 岁时，因为他喜欢冒险，他志愿奔赴战场。",
+          "zh": "19 岁时，因为他想要冒险，他志愿奔赴战场。",
           "words": [
             {
               "w": "volunteer",
@@ -4258,7 +4240,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "However, he was badly hurt in the war and [[68|got]] back home.",
-          "zh": "然而，他在战争中受了重伤，随后回到了家。",
+          "zh": "然而，他在战争中受了重伤，并回了家。",
           "words": [
             {
               "w": "be badly hurt",
@@ -4282,19 +4264,19 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He wrote several books about the war [[69|to show]] how bad life was for the young men who had to fight.",
-          "zh": "他写了好几本关于战争的书，来展现那些不得不上战场的年轻人的生活有多么残酷。",
+          "zh": "他写了好几本关于战争的书，来展现那些不得不上战场的年轻人的生活有多么糟糕。",
           "words": []
         },
         {
           "para": 3,
           "en": "Hemingway liked to write in very short sentences with simple words.",
-          "zh": "海明威喜欢用简短的句子和朴素的词语写作。",
+          "zh": "海明威喜欢用非常短的句子和简单的词语写作。",
           "words": []
         },
         {
           "para": 3,
           "en": "This was because he wanted his readers to feel the emotions (情感) of his stories [[70|clearly]].",
-          "zh": "这是因为他希望读者能够清晰地感受到故事中的情感。",
+          "zh": "这是因为他希望读者能够清晰地感受到他故事里的情感。",
           "words": [
             {
               "w": "emotion",
@@ -4376,7 +4358,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "But he never stops fighting with the big fish, dangerous animals, rough sea or even his own [[73|illnesses]].",
-          "zh": "但他从未停止与大鱼、危险动物、惊涛骇浪甚至自身疾病的抗争。",
+          "zh": "但他从未停止与大鱼、危险动物、惊涛骇浪甚至他自己的疾病抗争。",
           "words": [
             {
               "w": "rough sea",
@@ -4393,7 +4375,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Although the story is short and simple, it is still very powerful.",
-          "zh": "虽然这个故事简短朴实，却依然极具力量。",
+          "zh": "虽然这个故事又短又简单，却依然极具力量。",
           "words": [
             {
               "w": "powerful",
@@ -4423,7 +4405,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Every time I read it, it cheers [[75|me]] up.",
-          "zh": "每当我读到它时，它总能让我振作起来。",
+          "zh": "每当我读它时，它总能让我振作起来。",
           "words": [
             {
               "w": "cheer up",

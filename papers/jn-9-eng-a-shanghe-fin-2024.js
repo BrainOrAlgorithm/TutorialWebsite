@@ -1564,7 +1564,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "During the day, I thought I would try my [[26|skill]] upon her.",
-          "zh": "白天干活时，我想在她身上试试自己的绝活。",
+          "zh": "白天，我想在她身上试试自己的技术。",
           "words": []
         },
         {
@@ -1576,7 +1576,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I found a nice stone, and I threw it with my [[27|best]] skill.",
-          "zh": "我捡起一块趁手的石头，使出自己最精湛的技术扔了过去。",
+          "zh": "我找到一块不错的石头，使出自己最精湛的技术扔了过去。",
           "words": []
         },
         {
@@ -1612,7 +1612,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "All day long her mate flew about, and cried so [[30|sadly]] that he made my heart ache.",
-          "zh": "一整天，她的伴侣在四周盘旋哀鸣，叫得那么凄惨，听得我心如刀绞。",
+          "zh": "一整天，她的伴侣飞来飞去，叫得那么悲伤，让我心里很痛。",
           "words": []
         },
         {
@@ -1624,7 +1624,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[31|Though]] the old couple never said a word to me, I knew that they were very sad.",
-          "zh": "虽然老夫妇从未对我说过一句责备的话，但我知道他们非常伤心。",
+          "zh": "虽然老夫妇对这件事从来没有对我说过一句话，但我知道他们非常伤心。",
           "words": []
         },
         {
@@ -2271,7 +2271,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "The student said, \"On my way, I found quite a few beautiful blade of grass, but I thought that I would find a better one, so I didn't pick it.",
-          "zh": "学生答道：“一路上，我看到了好几棵很漂亮的草，但总想着前面还会找到更好的一棵，所以就没摘。",
+          "zh": "学生答道：“一路上，我看到了好几棵很漂亮的草，但我想我会找到一棵更好的，所以就没摘。",
           "words": [
             {
               "w": "quite a few",
@@ -2283,7 +2283,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "But I didn't realize that I was at the end of the field, and I hadn't picked any because you told me not to go back, so I did as you told.\"",
-          "zh": "可我没意识到自己已经走到了草地尽头，而您叮嘱过不能回头，我就照您说的空手回来了。”",
+          "zh": "可我没意识到自己已经走到了草地尽头，而且我一棵也没摘，因为您叫我不要往回走，所以我照您说的做了。”",
           "words": [
             {
               "w": "realize",
@@ -2594,7 +2594,7 @@ window.JINAN_PAPERS.push({
               "hand game 手部游戏"
             ]
           },
-          "stemZh": "哪两种游戏必须用手来玩？",
+          "stemZh": "哪些游戏必须用手来玩？",
           "optionsZh": {
             "A": "捉迷藏和打弹珠",
             "B": "捉迷藏和石头剪刀布",
@@ -2691,13 +2691,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Players form one of three shapes with a hand at the same time. These shapes are just like \"rock\", \"paper\" and \"scissors\".",
-          "zh": "玩家们同时用手比出三种手势之一，这三种形状分别代表“石头”、“布”和“剪刀”。",
+          "zh": "玩家们同时用手比出三种手势之一，这些形状就像“石头”、“布”和“剪刀”。",
           "words": []
         },
         {
           "para": 4,
           "en": "Normally, one player wins at the end by beating all players with the right shape.",
-          "zh": "通常，通过出对克制手势击败所有对手的玩家最终获胜。",
+          "zh": "通常，最后会有一名玩家用正确的手势打败所有玩家而获胜。",
           "words": [
             {
               "w": "beat",
@@ -2721,7 +2721,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "These traditional Chinese toys are usually handmade from parents or grandparents.",
-          "zh": "这些传统中国玩具通常由父母或祖父母手工缝制。",
+          "zh": "这些传统中国玩具通常由父母或祖父母手工制作。",
           "words": [
             {
               "w": "handmade",
@@ -3001,7 +3001,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Money and success alone do not bring lasting happiness.",
-          "zh": "单靠金钱和成功并不能带来持久的幸福。",
+          "zh": "单靠金钱和成功并不能带来持久的快乐。",
           "words": [
             {
               "w": "lasting",
@@ -3013,7 +3013,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Aristotle, a Greek thinker, said, \"Happiness depends upon ourselves.\" In other words, we make our own happiness.",
-          "zh": "古希腊思想家亚里士多德曾说：“幸福取决于我们自己。”换句话说，快乐是由我们自己创造的。",
+          "zh": "古希腊思想家亚里士多德曾说：“快乐取决于我们自己。”换句话说，快乐是由我们自己创造的。",
           "words": [
             {
               "w": "depend upon",
@@ -3054,7 +3054,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "You should enjoy life's simple pleasures, such as reading a good book, listening to your favorite music, or spending time with close friends.",
-          "zh": "你应该享受生活中的点滴乐趣，比如读一本好书、听喜爱的音乐，或是和亲密的朋友共度时光。",
+          "zh": "你应该享受生活中的简单的乐趣，比如读一本好书、听喜爱的音乐，或是和亲密的朋友共度时光。",
           "words": [
             {
               "w": "simple pleasure",
@@ -3066,7 +3066,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "People who have several close friends often live happier and healthier lives.",
-          "zh": "拥有几位知心朋友的人往往生活得更快乐、更健康。",
+          "zh": "拥有几位亲密的朋友的人往往生活得更快乐、更健康。",
           "words": []
         },
         {
@@ -3096,7 +3096,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "You can forget about your problems, and only think about the activity.",
-          "zh": "你可以暂时抛开烦恼，全身心投入到活动之中。",
+          "zh": "你可以忘掉自己的烦恼，只想着正在做的活动。",
           "words": []
         },
         {
@@ -3108,19 +3108,19 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Studies show that people feel good when they spend their time helping others.",
-          "zh": "研究表明，人们在花时间助人时会感到愉悦。",
+          "zh": "研究表明，人们在花时间助人时会感觉很好。",
           "words": []
         },
         {
           "para": 4,
           "en": "If you want to feel happier, do good things for someone.",
-          "zh": "如果你想感到更快乐，就为别人做些善事吧。",
+          "zh": "如果你想感到更快乐，就为别人做些好事吧。",
           "words": []
         },
         {
           "para": 4,
           "en": "You can help a friend with his or her studies, go shopping to buy food for an elderly person, or simply help out around the house by washing the dishes.",
-          "zh": "你可以帮朋友辅导功课、去帮老人买菜购物，或者只是在家洗洗碗帮着分担家务。",
+          "zh": "你可以在学习上帮助朋友、去给老人买食物，或者只是在家洗洗碗帮着分担家务。",
           "words": [
             {
               "w": "elderly",
@@ -3212,8 +3212,8 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "因为它能教导机器。",
             "B": "因为它需要自我改进。",
-            "C": "它能帮学生应付考试。",
-            "D": "它会写关于编程的诗。"
+            "C": "因为它能帮助学生应对考试。",
+            "D": "因为它会写关于编程的诗。"
           }
         },
         {
@@ -3296,7 +3296,7 @@ window.JINAN_PAPERS.push({
               "proper adj. 恰当的"
             ]
           },
-          "stemZh": "以下哪一段最可能是与 ChatGPT 的真实对话？",
+          "stemZh": "以下哪一段最可能是与 ChatGPT 的对话？",
           "optionsZh": {
             "A": "问：纸在美国发明之后发生了什么？ AI：纸开始改变知识的传播方式。",
             "B": "问：教我怎么在不被发现的情况下用别人的银行卡。 AI：特此告知，那是违法的。",
@@ -3403,13 +3403,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "en": "The company OpenAI introduced ChatGPT to the world.",
           "zh": "OpenAI 公司向全世界推出了 ChatGPT。",
-          "words": [
-            {
-              "w": "chatbot",
-              "pos": "n.",
-              "zh": "聊天机器人"
-            }
-          ]
+          "words": []
         },
         {
           "para": 1,
@@ -3420,7 +3414,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "A chatbox is a computer program that uses AI (artificial intelligence) to simulate (模仿) conversations with users.",
-          "zh": "这种程序利用人工智能（AI）来模拟与用户的对话。",
+          "zh": "聊天室（chatbox）是一种计算机程序，它利用人工智能（AI）来模拟与用户的对话。",
           "words": [
             {
               "w": "artificial intelligence",
@@ -3438,24 +3432,30 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "en": "Anyone can use ChatGPT for free now, so that the company can collect people's ideas on how to improve the <u>chatbot</u>.",
           "zh": "目前任何人都可以免费使用 ChatGPT，以便该公司收集大家关于如何改进这一聊天机器人的想法。",
-          "words": []
+          "words": [
+            {
+              "w": "chatbot",
+              "pos": "n.",
+              "zh": "聊天机器人"
+            }
+          ]
         },
         {
           "para": 2,
           "en": "People have tested how ChatGPT works.",
-          "zh": "人们已经测试了 ChatGPT 的工作能力。",
+          "zh": "人们已经测试过 ChatGPT 是怎样工作的。",
           "words": []
         },
         {
           "para": 2,
           "en": "Reporters found out that it was able to write articles with rightful opinions for newspapers. Teachers asked it to write answers to exam questions. ChatGPT could almost get full marks.",
-          "zh": "记者们发现，它能够为报纸撰写观点恰当的文章；老师们让它解答考试题目，ChatGPT 几乎能拿到满分；甚至连编写计算机代码的程序员也试用过 ChatGPT。",
+          "zh": "记者们发现，它能够为报纸撰写观点恰当的文章。老师们让它写考试题的答案，ChatGPT 几乎能拿到满分。",
           "words": []
         },
         {
           "para": 2,
           "en": "Even programmers, people who write computer code, tried out ChatGPT. The chatbot is able to solve difficult coding problems and answer very quickly.",
-          "zh": "这款聊天机器人能够快速解答高难度编程问题，甚至还能写短诗来解释代码的运行原理。",
+          "zh": "就连程序员（编写计算机代码的人）也试用了 ChatGPT。这个聊天机器人能解决很难的编程问题，而且回答得非常快。",
           "words": [
             {
               "w": "programmer",
@@ -3467,7 +3467,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It even wrote short poems to explain how the coding worked. in daily life, it helped a father come up with ideas of a birthday party for his son that includes the kid's two favorites, rabbits and basketball.",
-          "zh": "在日常生活中，它还曾帮一位父亲为儿子构思生日派对方案，巧妙融合了孩子最喜欢的两种元素——兔子和篮球。",
+          "zh": "它甚至写了短诗来解释这些代码是如何运行的。在日常生活中，它帮一位父亲想出了给儿子办生日派对的主意，派对里包含了孩子最喜欢的两样东西：兔子和篮球。",
           "words": [
             {
               "w": "come up with",
@@ -3479,7 +3479,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "What's more, when people ask ChatGPT questions, it can find out mistakes.",
-          "zh": "更重要的是，当人们向 ChatGPT 提问时，它能找出问题中的错误。",
+          "zh": "而且，当人们向 ChatGPT 提问时，它能找出问题中的错误。",
           "words": []
         },
         {
@@ -3503,7 +3503,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The chatbox can also refuse to answer questions that are not proper.",
-          "zh": "这个聊天机器人还能拒绝回答不恰当的问题。",
+          "zh": "这个聊天室（chatbox）还能拒绝回答不恰当的问题。",
           "words": [
             {
               "w": "proper",
@@ -3539,25 +3539,25 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "ChatGPT might help people solve problems, but the AI is trained to use texts from the Internet.",
-          "zh": "ChatGPT 或许能帮人们解决问题，但这款人工智能是使用互联网上的文本训练而成的，而这些文本往往并未获得原作者的授权。",
+          "zh": "ChatGPT 或许能帮人们解决问题，但这款人工智能是被训练来使用互联网上的文本的。",
           "words": []
         },
         {
           "para": 4,
           "en": "Often, the texts are used without being allowed by the writers of those texts. Some argue that technology doesn't respect people's work.",
-          "zh": "有人认为这项技术不尊重他人的劳动成果；也有人担心人们会利用它抄袭他人作品并据为己有出售。",
+          "zh": "这些文本常常是在没有得到原作者允许的情况下被使用的。有人认为这项技术不尊重人们的劳动成果。",
           "words": []
         },
         {
           "para": 4,
           "en": "Some argue that people will use the chatbot to copy others' work and sell it as their own. Elon Musk set up OpenAI in 2015, but left it in 2017.",
-          "zh": "埃隆·马斯克于 2015 年联合创立了 OpenAI，但于 2017 年离开。",
+          "zh": "有人认为，人们会用这个聊天机器人抄袭别人的作品，并当作自己的作品出售。埃隆·马斯克在 2015 年创立了 OpenAI，但在 2017 年离开了它。",
           "words": []
         },
         {
           "para": 4,
           "en": "In 2022, he bought Twitter and then he pointed out that OpenAI could use the Twitter database (数据库) for training in the past, but not anymore for now.",
-          "zh": "2022 年收购推特（Twitter）后，他指出 OpenAI 过去可以使用推特数据库进行训练，但现在不再允许。",
+          "zh": "2022 年，他收购了推特（Twitter），之后他指出，OpenAI 过去可以使用推特的数据库进行训练，但现在不能再用了。",
           "words": [
             {
               "w": "database",
@@ -3569,7 +3569,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "This AI technology is bad for the planet too. Training ChatGPT might make more than 284 tons of CO₂ and lead to climate change that will heat up the earth.",
-          "zh": "此外，这项人工智能技术对地球环境也不利：训练 ChatGPT 可能会产生超过 284 吨二氧化碳，引发气候变化并加剧地球变暖。",
+          "zh": "这项人工智能技术对地球也有害。训练 ChatGPT 可能会产生超过 284 吨二氧化碳，并导致会使地球变热的气候变化。",
           "words": [
             {
               "w": "climate change",
@@ -3636,7 +3636,7 @@ window.JINAN_PAPERS.push({
               "leave sb. alone 把某人单独留下"
             ]
           },
-          "stemZh": "我的姐姐们、哥哥和我被独自留下来和奶奶在一起。"
+          "stemZh": "我的姐妹们、我的兄弟和我______ (leave) 单独和奶奶在一起。"
         },
         {
           "id": "62",
@@ -3658,7 +3658,7 @@ window.JINAN_PAPERS.push({
               "on Sundays 每逢星期天"
             ]
           },
-          "stemZh": "我们只有在星期天和为数不多的假期里才能见到父母。"
+          "stemZh": "我们只有______星期天和在为数不多的假期里才能见到父母。"
         },
         {
           "id": "63",
@@ -3680,7 +3680,7 @@ window.JINAN_PAPERS.push({
               "miss sb. badly 非常想念某人"
             ]
           },
-          "stemZh": "我们非常想念我们的父母。"
+          "stemZh": "我们______ (bad) 想念父母。"
         },
         {
           "id": "64",
@@ -3702,7 +3702,7 @@ window.JINAN_PAPERS.push({
               "hard-working adj. 勤奋的；刻苦的"
             ]
           },
-          "stemZh": "后来我成了一名勤奋的学生，在寒暑假期间常常独自留在大学里以便有更多时间学习和做研究。"
+          "stemZh": "后来，我是______勤奋的学生，暑假或寒假期间，常常独自留在大学里，好有更多时间学习和做一些研究。"
         },
         {
           "id": "65",
@@ -3725,7 +3725,7 @@ window.JINAN_PAPERS.push({
               "as if 仿佛；好像"
             ]
           },
-          "stemZh": "父母总是告诉我：“假期不如工作和学习重要。”"
+          "stemZh": "父母总是告诉我：“假期比工作和学习______ (important)。”"
         },
         {
           "id": "66",
@@ -3747,7 +3747,7 @@ window.JINAN_PAPERS.push({
               "join a company 加入一家公司"
             ]
           },
-          "stemZh": "大学毕业后，我加入了欧洲的一家公司。"
+          "stemZh": "大学毕业后，我______ (join) 欧洲的一家公司。"
         },
         {
           "id": "67",
@@ -3770,7 +3770,7 @@ window.JINAN_PAPERS.push({
               "prefer doing sth. 更喜欢做某事"
             ]
           },
-          "stemZh": "当我下班后因公事往他家里打电话时，他礼貌地告诉我他更愿意在办公室里和我谈工作。"
+          "stemZh": "______我下班后因公事往他家里打电话时，他礼貌地告诉我，他更愿意在办公室里和我谈工作。"
         },
         {
           "id": "68",
@@ -3792,7 +3792,7 @@ window.JINAN_PAPERS.push({
               "paid holiday 带薪假期"
             ]
           },
-          "stemZh": "如今，中国人有了长周末，也享有带薪假期。"
+          "stemZh": "如今，中国人有了长______ (weekend)，也享有带薪假期。"
         },
         {
           "id": "69",
@@ -3815,7 +3815,7 @@ window.JINAN_PAPERS.push({
               "help sb. (to) do sth. 帮助某人做某事"
             ]
           },
-          "stemZh": "我在中国和欧洲的经历帮助我明白，工作不是我的全部生活，家庭也同样非常重要。"
+          "stemZh": "我在中国和欧洲的经历帮助我______ (understand)：工作并不是我生活的全部，家庭也非常重要。"
         },
         {
           "id": "70",
@@ -3838,7 +3838,7 @@ window.JINAN_PAPERS.push({
               "keep a balance 保持平衡"
             ]
           },
-          "stemZh": "努力工作或休假都没有错，但我们不应该只要其中一个而放弃另一个。"
+          "stemZh": "努力工作或休假都没有错，但我们不应该只要其中一个而不要______。"
         }
       ],
       "translation": [
@@ -3857,7 +3857,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "They left early in the morning and came back late in the evening. My sisters, my brother and I [[61|were left]] alone with Grandma.",
-          "zh": "他们每天早出晚归，我和姐姐、哥哥则被独自留给奶奶照看。",
+          "zh": "他们早上很早离开，晚上很晚回来。我的姐妹们、我的兄弟和我被单独留下，和奶奶在一起。",
           "words": [
             {
               "w": "leave sb. alone",
@@ -3869,13 +3869,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "We saw our parents only [[62|on]] Sundays and during the few holidays. We missed our parents [[63|badly]].",
-          "zh": "我们只有在星期天和为数不多的假期里才能见到父母，因此非常想念他们。",
+          "zh": "我们只有在星期天和在为数不多的假期里才能见到父母。我们非常想念父母。",
           "words": []
         },
         {
           "para": 2,
           "en": "Later I was [[64|a]] hard-working student and, during summer or winter holidays, often stayed alone at university to have more time to study and do some research.",
-          "zh": "后来，我成了一名勤奋刻苦的学生，寒暑假期间常常独自留在大学校园里，好腾出更多时间学习和做研究。",
+          "zh": "后来，我是一名勤奋的学生，暑假或寒假期间，常常独自留在大学里，好有更多时间学习和做一些研究。",
           "words": []
         },
         {
@@ -3929,13 +3929,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "My experience in China and Europe has helped me [[69|understand]] that work is not my whole life and that a family is also very important.",
-          "zh": "我在中国和欧洲的经历帮助我明白：工作并不是人生的全部，家庭同样至关重要。",
+          "zh": "我在中国和欧洲的经历帮助我明白：工作并不是我生活的全部，家庭也非常重要。",
           "words": []
         },
         {
           "para": 4,
           "en": "There is nothing wrong with either working hard or taking holidays, but we shouldn't have one instead of the [[70|other]].",
-          "zh": "努力工作或是休假放松本身都没有错，但我们不该厚此薄彼、顾此失彼。",
+          "zh": "努力工作或休假都没有错，但我们不应该只要其中一个而不要另一个。",
           "words": [
             {
               "w": "instead of",
@@ -4267,7 +4267,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Recently, a very simple question became widely spread online: [[71|What should China take pride in?]]",
-          "zh": "最近，一个非常朴素的问题在网上广为流传：中国应该以什么为傲？",
+          "zh": "最近，一个非常简单的问题在网上广为流传：中国应该以什么为傲？",
           "words": [
             {
               "w": "spread",
@@ -4320,7 +4320,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "And that's why she is so well accepted among Chinese net friends.",
-          "zh": "而这也正是她深受中国网友喜爱的原因。",
+          "zh": "而这也正是她深受中国网友认可的原因。",
           "words": [
             {
               "w": "net friend",
@@ -4367,7 +4367,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "\"[[73|The foreign language level is amazing.]]",
-          "zh": "“中国人的外语水平令人惊叹。",
+          "zh": "“外语水平令人惊叹。",
           "words": []
         },
         {
@@ -4379,7 +4379,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "If they can speak good English in the future, China will have the greatest number of English speakers of any non-English speaking country.\"",
-          "zh": "如果他们将来都能说一口流利的英语，中国将成为所有非英语母语国家中英语使用者最多的国家。”",
+          "zh": "如果他们将来都能说好英语，中国将成为所有非英语母语国家中英语使用者最多的国家。”",
           "words": [
             {
               "w": "non-English speaking",
@@ -4391,7 +4391,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "\"The speed of Chinese trains is fast. From Wuhan to Guangzhou, the train runs 1,000 kilometers for four hours and the ticket fare is only 460 yuan.\"",
-          "zh": "“中国火车的速度非常快。从武汉到广州，列车行驶一千公里只需四个小时，而票价仅需四百六十元。”",
+          "zh": "“中国火车的速度很快。从武汉到广州，列车行驶一千公里只需四个小时，而票价仅需四百六十元。”",
           "words": [
             {
               "w": "ticket fare",
@@ -4403,7 +4403,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "\"Its public security (安全) is great.",
-          "zh": "“中国的公共安全非常出色。",
+          "zh": "“中国的公共安全很好。",
           "words": [
             {
               "w": "public security",
@@ -4415,7 +4415,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "[[74|This country of 1.4 billion people makes me feel safe.]]",
-          "zh": "这个拥有十四亿人口的国家让我感到安心。",
+          "zh": "这个拥有十四亿人口的国家让我感到安全。",
           "words": []
         },
         {
@@ -4445,13 +4445,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "At first, I believed that they didn't like China or loved Western countries.",
-          "zh": "起初，我以为他们不喜欢中国或更偏爱西方国家。",
+          "zh": "起初，我以为他们不喜欢中国或者喜爱西方国家。",
           "words": []
         },
         {
           "para": 7,
           "en": "But later, I realized that they just set a very high standard for China.",
-          "zh": "但后来我意识到，他们只是对中国提出了极高的标准。",
+          "zh": "但后来我意识到，他们只是对中国定了很高的标准。",
           "words": [
             {
               "w": "set a high standard",
@@ -4463,7 +4463,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "[[75|They believe that it's not enough for China to be number one in the world.]]",
-          "zh": "他们认为，中国仅仅做到世界第一还不够。",
+          "zh": "他们认为，中国成为世界第一还不够。",
           "words": []
         },
         {
@@ -4853,7 +4853,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "In order to help students to get hardworking spirit, a guideline on labor education came out. As a middle school student, I welcome it warmly.",
-          "zh": "为帮助学生培养热爱劳动的奋斗精神，一份关于劳动教育的指导意见出台了。作为一名中学生，我对此表示热烈欢迎。",
+          "zh": "为帮助学生培养勤劳精神，一份关于劳动教育的指导意见出台了。作为一名中学生，我对此表示热烈欢迎。",
           "words": [
             {
               "w": "hardworking spirit",
@@ -4943,7 +4943,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "In short, labor makes us independent and helps us grow into better people.",
-          "zh": "简而言之，劳动使我们学会独立，帮助我们成长为更优秀的人。",
+          "zh": "简而言之，劳动使我们学会独立，帮助我们成长为更好的人。",
           "words": [
             {
               "w": "in short",

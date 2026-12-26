@@ -2320,7 +2320,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In fact, the company has already started similar programs in several countries in Europe.",
-          "zh": "事实上，该公司已在欧洲多个国家启动了类似项目。",
+          "zh": "事实上，该公司已在欧洲几个国家启动了类似项目。",
           "words": []
         },
         {
@@ -2391,7 +2391,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "\"We are facing the problem of global warming (全球变暖) and we need to use everything we've got to help solve it.",
-          "zh": "“我们正面临全球变暖问题，需要动用一切条件去帮助解决它。",
+          "zh": "“我们正面临全球变暖问题，需要动用我们拥有的一切来帮助解决它。",
           "words": [
             {
               "w": "global warming",
@@ -2452,7 +2452,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "E",
           "text": "Rain Water is the best time to enjoy fresh bamboo shoots in a year.",
-          "zh": "雨水是一年中品尝新鲜春笋的最佳时节。"
+          "zh": "雨水是一年中品尝新鲜竹笋的最佳时节。"
         },
         {
           "key": "F",
@@ -2760,7 +2760,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[42|Rain Water is the best time to enjoy fresh bamboo shoots in a year.]] It is said that one can only know the taste of spring after enjoying spring bamboo shoots. So during Rain Water, we can often see the spring bamboo shoots in markets. The cooking of bamboo shoots in China dates back to over 2,000 years ago.",
-          "zh": "雨水是一年中品尝新鲜春笋的最佳时节。据说品尝过春笋后才能懂得春天的滋味，因此在雨水期间我们常能在市场见到春笋。中国烹饪竹笋的历史可追溯到两千多年前。",
+          "zh": "雨水是一年中品尝新鲜竹笋的最佳时节。据说品尝过春笋后才能懂得春天的滋味，因此在雨水期间我们常能在市场见到春笋。中国烹饪竹笋的历史可追溯到两千多年前。",
           "words": [
             {
               "w": "date back to",
@@ -2797,7 +2797,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[43|For this reason, it's better to keep warm clothes on during Rain Water.]]",
-          "zh": "出于这个原因，雨水期间最好继续穿着保暖衣物。",
+          "zh": "出于这个原因，雨水期间最好继续穿着保暖的衣服。",
           "words": []
         },
         {
@@ -2828,13 +2828,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Rain brings new lives to the earth.",
-          "zh": "雨水为大地带来新生命。",
+          "zh": "雨给大地带来新生命。",
           "words": []
         },
         {
           "para": 4,
           "en": "Parents in the past believed that finding a nominal father would give kids healthy growth. [[44|So they wanted a nominal father to show their good wishes on their children.]]",
-          "zh": "过去的父母相信认干爸能带给孩子健康成长，因此他们希望通过认干爸寄托对孩子的美好祝愿。",
+          "zh": "过去的父母相信认干爸能带给孩子健康成长，因此他们想找一位干爸来表达对孩子的美好祝愿。",
           "words": [
             {
               "w": "growth",
@@ -2882,7 +2882,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "[[45|People in Beijing often have such porridge during Rain Water.]] It is also good for people with certain illnesses.",
-          "zh": "北京人在雨水节气常喝这种粥，它对患有某些疾病的人也很有益处。",
+          "zh": "北京人在雨水节气常喝这种粥，它对患有某些疾病的人也有好处。",
           "words": [
             {
               "w": "illness",
@@ -3142,7 +3142,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "A: Mom, the beef soup is so delicious. What a nice dinner!",
-          "zh": "丁丁：妈妈，牛肉汤太好喝了。真是一顿丰盛的晚餐！",
+          "zh": "丁丁：妈妈，牛肉汤太好喝了。真是一顿很棒的晚餐！",
           "words": [
             {
               "w": "delicious",
@@ -4036,7 +4036,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "He got [[55|an]] angry snowball and threw it as hard as he could, against a tree.",
-          "zh": "他抓起一个泄愤的雪球，拼尽全力朝一棵树砸去。",
+          "zh": "他抓起一个生气的雪球，拼尽全力朝一棵树砸去。",
           "words": [
             {
               "w": "as hard as one could",
@@ -4096,7 +4096,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Sam got another angry snowball and threw it as far as he could, away across the trees.",
-          "zh": "山姆又抓起一个生气的雪球，使劲抛向远方的树林。",
+          "zh": "山姆又抓起一个生气的雪球，尽全力扔得远远的，越过了那些树。",
           "words": []
         },
         {
@@ -4204,7 +4204,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 13,
           "en": "Sam got a [[64|happy]] snowball. He threw it as high as he could, straight up to the sky.",
-          "zh": "山姆揉了一个快乐的雪球，使劲笔直抛向高空。",
+          "zh": "山姆揉了一个快乐的雪球，尽全力扔得高高的，笔直地飞向天空。",
           "words": []
         },
         {
@@ -4273,7 +4273,7 @@ window.JINAN_PAPERS.push({
               "be good at 擅长"
             ]
           },
-          "stemZh": "我不擅长体育运动，甚至连400米赛跑都跑不完。"
+          "stemZh": "我不擅长（not good ______）体育运动，甚至连400米赛跑都跑不完。"
         },
         {
           "id": "67",
@@ -4295,7 +4295,7 @@ window.JINAN_PAPERS.push({
               "all one's life 某人的一生"
             ]
           },
-          "stemZh": "我原以为自己一辈子都会这样。"
+          "stemZh": "我原以为我______ (I) 一辈子都会这样。"
         },
         {
           "id": "68",
@@ -4317,7 +4317,7 @@ window.JINAN_PAPERS.push({
               "advise sb. to do sth. 建议某人做某事"
             ]
           },
-          "stemZh": "但有一天，我的朋友保罗建议我改变自己。"
+          "stemZh": "但有一天，我的朋友保罗______ (advise) 我改变自己。"
         },
         {
           "id": "69",
@@ -4339,7 +4339,7 @@ window.JINAN_PAPERS.push({
               "get much better 变得好得多"
             ]
           },
-          "stemZh": "而且如果你尝试，你的生活将会变得好得多。"
+          "stemZh": "而且如果你尝试，你的生活______ (get) 好得多。"
         },
         {
           "id": "70",
@@ -4361,7 +4361,7 @@ window.JINAN_PAPERS.push({
               "have a try 试一试"
             ]
           },
-          "stemZh": "于是我对自己说：“为什么不试一试呢？”"
+          "stemZh": "于是我对自己说：“______ (have) 一次尝试怎么样？”"
         },
         {
           "id": "71",
@@ -4384,7 +4384,7 @@ window.JINAN_PAPERS.push({
               "have nothing to lose 没有什么可失去的"
             ]
           },
-          "stemZh": "毕竟，我没有什么可失去的。"
+          "stemZh": "毕竟，我没有什么可______ (lose) 的。"
         },
         {
           "id": "72",
@@ -4406,7 +4406,7 @@ window.JINAN_PAPERS.push({
               "used to 过去常常"
             ]
           },
-          "stemZh": "第一件事就是要变得比过去更强壮。"
+          "stemZh": "第一件事就是要变得比过去______ (strong)。"
         },
         {
           "id": "73",
@@ -4429,7 +4429,7 @@ window.JINAN_PAPERS.push({
               "speech competition 演讲比赛"
             ]
           },
-          "stemZh": "几个月后，我参加了大学里的一场演讲比赛。"
+          "stemZh": "几个______ (month) 后，我参加了大学里的一场演讲比赛。"
         },
         {
           "id": "74",
@@ -4452,7 +4452,7 @@ window.JINAN_PAPERS.push({
               "big prize 大奖"
             ]
           },
-          "stemZh": "最终，我获得了一个大奖。"
+          "stemZh": "最终，我获得了______大奖。"
         },
         {
           "id": "75",
@@ -4474,7 +4474,7 @@ window.JINAN_PAPERS.push({
               "make a plan 制定计划"
             ]
           },
-          "stemZh": "比赛结束后，我制定了新计划并开始更快地蜕变。"
+          "stemZh": "比赛之后，我制定了新计划，______开始更快地改变。"
         }
       ],
       "translation": [
@@ -4488,6 +4488,12 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "en": "I have to say that I didn't feel good about myself before.",
           "zh": "我不得不说以前我对自己很不满意。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "I was not good [[66|at]] sports and could not even finish a 400-meter race.",
+          "zh": "我不擅长体育运动，甚至连400米赛跑都跑不完。",
           "words": [
             {
               "w": "be good at",
@@ -4495,12 +4501,6 @@ window.JINAN_PAPERS.push({
               "zh": "擅长"
             }
           ]
-        },
-        {
-          "para": 1,
-          "en": "I was not good [[66|at]] sports and could not even finish a 400-meter race.",
-          "zh": "我不擅长体育运动，甚至连400米赛跑都跑不完。",
-          "words": []
         },
         {
           "para": 1,
@@ -4535,7 +4535,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "He said, \"If you can give it a try, you will probably make a change. And if you try, your life [[69|will get]] much better.\"",
-          "zh": "他说：“如果你愿意试一试，你很可能会有所改变；如果你尝试，你的生活将会变得好得多。”",
+          "zh": "他说：“如果你愿意试一试，你很可能会有所改变。而且如果你尝试，你的生活将会变得好得多。”",
           "words": [
             {
               "w": "give it a try",
@@ -4547,7 +4547,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "So I said to myself, \"How about [[70|having]] a try?",
-          "zh": "于是我对自己说：“为什么不试一试呢？",
+          "zh": "于是我对自己说：“试一试怎么样？",
           "words": []
         },
         {
@@ -4589,7 +4589,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "A few [[73|months]] later, I joined in a speech competition at my university.",
-          "zh": "几个月后，我参加了大学的演讲比赛。",
+          "zh": "几个月后，我参加了大学里的一场演讲比赛。",
           "words": [
             {
               "w": "join in",

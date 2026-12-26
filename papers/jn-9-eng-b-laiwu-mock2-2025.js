@@ -240,7 +240,7 @@ window.JINAN_PAPERS.push({
               "sign v. 签名"
             ]
           },
-          "stemZh": "这份报告最可能来自哪里？",
+          "stemZh": "这份报告很可能来自哪里？",
           "optionsZh": {
             "A": "警察局。",
             "B": "银行。",
@@ -254,7 +254,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Witness Statement Report",
-          "zh": "目击证人报告",
+          "zh": "目击证人陈述报告",
           "words": [
             {
               "w": "witness",
@@ -431,7 +431,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The man in the gloves asked the staff to open the safe and took out the money.",
-          "zh": "戴手套的男人让工作人员打开保险柜，并拿走了钱。",
+          "zh": "戴手套的男人让工作人员打开保险柜，并把钱取了出来。",
           "words": [
             {
               "w": "staff",
@@ -1589,7 +1589,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Every animal has a role to play, and sharks are key players in the underwater world.",
-          "zh": "每种动物都有自己要扮演的角色，而鲨鱼是水下世界的关键成员。",
+          "zh": "每种动物都有自己要扮演的角色，而鲨鱼是水下世界的关键角色。",
           "words": [
             {
               "w": "role",
@@ -1779,7 +1779,7 @@ window.JINAN_PAPERS.push({
               "open-minded adj. 思想开明的"
             ]
           },
-          "stemZh": "作者针对信息茧房给了我们什么建议？",
+          "stemZh": "作者给了我们什么应对信息茧房的建议？",
           "optionsZh": {
             "A": "留在信息茧房里。",
             "B": "不要在意别人的想法。",
@@ -1863,7 +1863,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "It's like being in an \"echo chamber (信息茧房)\"—a place where your own ideas keep coming back to you, and you don't hear any different ones.",
-          "zh": "这就像待在一个“信息茧房”里——一个你自己的想法不断回响、而你听不到任何不同声音的地方。",
+          "zh": "这就像待在一个“信息茧房”里——一个你自己的想法不断回响、而你听不到任何不同想法的地方。",
           "words": [
             {
               "w": "echo chamber",
@@ -1989,7 +1989,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "However, being in echo chambers can bring some trouble.",
-          "zh": "然而，身处信息茧房也会带来一些麻烦。",
+          "zh": "然而，身处信息茧房可能会带来一些麻烦。",
           "words": [
             {
               "w": "trouble",
@@ -2115,7 +2115,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "In this way, we can make sure we understand the wider world a lot better.",
-          "zh": "通过这种方式，我们可以确保自己更好地理解更广阔的世界。",
+          "zh": "通过这种方式，我们可以确保自己对更广阔的世界理解得好得多。",
           "words": [
             {
               "w": "in this way",
@@ -2149,7 +2149,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "A",
           "text": "Worrying about the future is another part.",
-          "zh": "对未来的担忧是另一部分原因。"
+          "zh": "对未来的担忧是另一个部分。"
         },
         {
           "key": "B",
@@ -2164,7 +2164,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "D",
           "text": "What's more, overthinking can hurt relationships.",
-          "zh": "更重要的是，过度思考会伤害人际关系。"
+          "zh": "而且，过度思考会伤害人际关系。"
         },
         {
           "key": "E",
@@ -2358,7 +2358,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "According to some experts, overthinking comes from a basic part of our mind.",
-          "zh": "据一些专家所说，过度思考源于我们大脑中一个基本的部分。",
+          "zh": "据一些专家所说，过度思考源于我们头脑中一个基本的部分。",
           "words": [
             {
               "w": "expert",
@@ -2404,7 +2404,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[42|Worrying about the future is another part.]]",
-          "zh": "对未来的担忧是另一部分原因。",
+          "zh": "对未来的担忧是另一个部分。",
           "words": [
             {
               "w": "future",
@@ -2455,12 +2455,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[43|What's more, overthinking can hurt relationships.]]",
-          "zh": "更重要的是，过度思考会伤害人际关系。",
+          "zh": "而且，过度思考会伤害人际关系。",
           "words": [
             {
               "w": "what's more",
               "pos": "phr.",
-              "zh": "更重要的是"
+              "zh": "而且；此外"
             },
             {
               "w": "relationship",
@@ -2855,7 +2855,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "science fair",
               "pos": "phr.",
-              "zh": "科技节"
+              "zh": "科技节；科学展览会"
             }
           ]
         },
@@ -3271,7 +3271,7 @@ window.JINAN_PAPERS.push({
             "A": "成功的",
             "B": "聪明的",
             "C": "滑稽的",
-            "D": "幼小的；瘦小的"
+            "D": "小的；幼小的"
           }
         },
         {
@@ -3691,7 +3691,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "As the smallest and thinnest player in my ice hockey team (冰球队), I was nicknamed (起绰号) by my team leader.",
-          "zh": "作为冰球队里最矮最瘦的队员，队长给我起了个绰号。",
+          "zh": "我是我们冰球队里个头最小、最瘦的队员，队长给我起了个绰号。",
           "words": [
             {
               "w": "ice hockey",
@@ -3756,7 +3756,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I felt like the whole team except Eric thought I was a [[55|little]] boy.",
-          "zh": "我觉得除了埃里克，全队都把我当成一个瘦小的男孩。",
+          "zh": "我觉得除了埃里克，全队都把我当成一个小男孩。",
           "words": [
             {
               "w": "except",
@@ -4055,7 +4055,7 @@ window.JINAN_PAPERS.push({
               "develop an interest in 培养对……的兴趣"
             ]
           },
-          "stemZh": "他于 2016 年首次来到中国，从那时起，他对中华传统文化______ (develop) 浓厚的兴趣。"
+          "stemZh": "他于 2016 年首次访问中国，从那时起，他对中华传统文化______ (develop) 浓厚的兴趣。"
         },
         {
           "id": "67",
@@ -4075,7 +4075,7 @@ window.JINAN_PAPERS.push({
               "win the first prize 获得一等奖"
             ]
           },
-          "stemZh": "这是该队连续第______ (six) 次获胜，也是他第二次赢得一等奖。"
+          "stemZh": "这是该队连续第______ (six) 次夺冠，也是他第二次赢得一等奖。"
         },
         {
           "id": "68",
@@ -4114,7 +4114,7 @@ window.JINAN_PAPERS.push({
               "reply v. 回答"
             ]
           },
-          "stemZh": "当他______ (ask) 成功的秘诀时，他回答道……"
+          "stemZh": "当他______ (ask) 自己成功的秘诀时，他回答……"
         },
         {
           "id": "70",
@@ -4172,7 +4172,7 @@ window.JINAN_PAPERS.push({
               "teamwork n. 团队合作"
             ]
           },
-          "stemZh": "我们当时不知道问题是______。"
+          "stemZh": "我们不知道问题是______。"
         },
         {
           "id": "73",
@@ -4213,7 +4213,7 @@ window.JINAN_PAPERS.push({
               "realize v. 意识到"
             ]
           },
-          "stemZh": "参加这项运动让我们意识到了合作的______ (important)。"
+          "stemZh": "参加这项运动，我们意识到了合作的______ (important)。"
         },
         {
           "id": "75",
@@ -4233,7 +4233,7 @@ window.JINAN_PAPERS.push({
               "Dragon Boat Festival 端午节"
             ]
           },
-          "stemZh": "“……每一次划桨都让我们更接近理解端午节的传统。”Ole ______ (proud) 说道。"
+          "stemZh": "“……每一次划桨都让我们更接近理解端午节的传统。”奥勒______ (proud) 说道。"
         }
       ],
       "translation": [
@@ -4338,7 +4338,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "My teacher noticed my strong arms and encouraged me [[68|to try]] it.\" said Ole.",
-          "zh": "“老师注意到我强壮的手臂，鼓励我去试一试。”奥勒说道。",
+          "zh": "“我的老师注意到我强壮的手臂，鼓励我去尝试这项运动。”奥勒说道。",
           "words": [
             {
               "w": "notice",
@@ -4355,7 +4355,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "When he [[69|was asked]] the secret of his success, he replied, \"There is no 'I', [[70|but]] only 'we'.",
-          "zh": "当被问及成功的秘诀时，他回答：“这里没有‘我’，只有‘我们’。”",
+          "zh": "当他被问及自己成功的秘诀时，他回答：“这里没有‘我’，只有‘我们’。”",
           "words": [
             {
               "w": "secret",
@@ -4423,7 +4423,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "We did not know [[72|what]] the problem was.",
-          "zh": "我们不知道问题出在哪里。",
+          "zh": "我们不知道问题是什么。",
           "words": []
         },
         {
@@ -4458,7 +4458,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Before each race, the team would stand in [[73|a]] circle and cheer loudly.",
-          "zh": "每场比赛前，全队都会围成一个圆圈，大声加油欢呼。",
+          "zh": "每场比赛前，全队都会站成一个圆圈，大声加油欢呼。",
           "words": [
             {
               "w": "circle",

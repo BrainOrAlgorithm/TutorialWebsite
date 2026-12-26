@@ -624,7 +624,7 @@ window.JINAN_PAPERS.push({
               "big sale 大促销"
             ]
           },
-          "stemZh": "对他们来说，买牛仔裤最重要的是什么？",
+          "stemZh": "对他们来说，买牛仔裤重要的是什么？",
           "optionsZh": {
             "A": "价格。",
             "B": "颜色。",
@@ -898,7 +898,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "My mom died of cancer (癌症) when I was only 25 years old. Beth was only a baby at that time and had no memories of her [[23|grandma]].",
-          "zh": "我 25 岁那年妈妈因癌症去世，那时贝丝还是个婴儿，对外婆没有任何记忆。",
+          "zh": "我才 25 岁时，妈妈就因癌症去世了，那时贝丝还只是个婴儿，对外婆没有任何记忆。",
           "words": [
             {
               "w": "die of",
@@ -934,7 +934,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "One day when we were at the playground, Beth suddenly said how much she [[25|wished]] to have her grandma around, seeing other happy kids with grandmas.",
-          "zh": "有一天我们在游乐场，看到其他孩子在外婆陪伴下十分开心，贝丝突然说她多么希望外婆也能在身边。",
+          "zh": "有一天我们在游乐场，看到其他快乐的孩子和外婆在一起，贝丝突然说她多么希望外婆也能在身边。",
           "words": [
             {
               "w": "wish to do",
@@ -952,7 +952,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I said grandma was [[26|watching]] over her from Heaven (天堂) and maybe she was even taking a [[27|ride]] on the back of a butterfly to come down.",
-          "zh": "我说外婆正在天堂守护着她，说不定还会骑在蝴蝶背上飞下来。",
+          "zh": "我说外婆正在天堂守护着她，说不定她甚至正骑在一只蝴蝶的背上下来呢。",
           "words": [
             {
               "w": "watch over",
@@ -1004,7 +1004,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[30|Whenever]] we stay outside, they would fly down to us.",
-          "zh": "每当我们在户外时，它们就会飞落下来。",
+          "zh": "每当我们在户外时，它们就会朝我们飞下来。",
           "words": []
         },
         {
@@ -1046,13 +1046,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Now during those times I can take a look at the two butterflies my daughter bought [[34|me]].",
-          "zh": "现在在那些寒冷的月份里，我可以看看女儿送我的两只木蝴蝶。",
+          "zh": "现在，在那些时候，我可以看一看女儿买给我的那两只蝴蝶。",
           "words": []
         },
         {
           "para": 3,
           "en": "We all need reminders that we are loved by those who have passed away and those who are still [[35|with]] us.",
-          "zh": "我们都需要这样的提醒：我们被已经离世的亲人和仍然陪伴在身边的亲人深爱着。",
+          "zh": "我们都需要这样的提醒：那些已经去世的人和那些仍然和我们在一起的人都爱着我们。",
           "words": [
             {
               "w": "reminder",
@@ -2026,7 +2026,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Mr. Black drew an apple tree. He put his picture in the field. Soon the birds came and tried to eat the apples.",
-          "zh": "布莱克先生画了一棵苹果树并放到田野里，很快小鸟飞来试图啄食画上的苹果。",
+          "zh": "布莱克先生画了一棵苹果树。他把画放到田野里。很快鸟儿飞来了，想吃那些苹果。",
           "words": [
             {
               "w": "field",
@@ -2080,11 +2080,6 @@ window.JINAN_PAPERS.push({
               "w": "reach out",
               "pos": "phr.",
               "zh": "伸出"
-            },
-            {
-              "w": "real",
-              "pos": "adj.",
-              "zh": "真实的"
             }
           ]
         },
@@ -2092,12 +2087,18 @@ window.JINAN_PAPERS.push({
           "para": 3,
           "en": "The old man said, \"Birds thought the apples were real. Men thought the curtains were real.",
           "zh": "老人说道：“鸟儿以为苹果是真的，而人以为窗帘是真的。",
-          "words": []
+          "words": [
+            {
+              "w": "real",
+              "pos": "adj.",
+              "zh": "真实的；真的"
+            }
+          ]
         },
         {
           "para": 3,
           "en": "So Mr. White won. His picture is the best one.\"",
-          "zh": "因此怀特先生赢了，他的画是最棒的。”",
+          "zh": "因此怀特先生赢了，他的画是最好的。”",
           "words": []
         }
       ],
@@ -2399,7 +2400,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "What you need to do is to eat it and write a report about it. Then a decision is made about whether to produce it or not.",
-          "zh": "你需要品尝它并写一份报告，然后工厂决定是否生产。",
+          "zh": "你需要做的就是把它吃掉，并写一份关于它的报告。然后会决定是否生产它。",
           "words": [
             {
               "w": "produce",
@@ -2411,13 +2412,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "You will be paid 100 dollars each time, but not sure how often.",
-          "zh": "每次报酬 100 美元，频次不固定。",
+          "zh": "你每次会得到 100 美元的报酬，但不确定多久一次。",
           "words": []
         },
         {
           "para": 2,
           "en": "Call us at 349-9878.",
-          "zh": "致电 349-9878。",
+          "zh": "请拨打 349-9878 联系我们。",
           "words": []
         },
         {
@@ -2489,7 +2490,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "You need to test expensive beds by sleeping on one bed eight hours a day, every day for a week. In the end, you have to write a report about the beds about if they make a good sleep.",
-          "zh": "你需要连续一周、每天在一张高档床上睡 8 小时来测试床具，最后写一份关于床是否舒适助眠的报告。",
+          "zh": "你需要测试昂贵的床：每天在一张床上睡 8 小时，连续一周天天如此。最后，你必须写一份关于这些床的报告，说明它们能不能让人睡个好觉。",
           "words": [
             {
               "w": "expensive",
@@ -2506,7 +2507,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "You will be paid 20 dollars an hour. Call us at 562-8814.",
-          "zh": "时薪 20 美元，致电 562-8814。",
+          "zh": "你每小时会得到 20 美元的报酬。请拨打 562-8814 联系我们。",
           "words": []
         }
       ],
@@ -2759,7 +2760,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "March 14 is Pi (π) Day, the yearly celebration of a never-ending number — π (3.14159...).",
-          "zh": "3 月 14 日是圆周率（π）日，是一年一度庆祝无限不循环小数 π（3.14159……）的节日。",
+          "zh": "3 月 14 日是圆周率（π）日，是一年一度庆祝一个没有尽头的数字——π（3.14159……）的节日。",
           "words": [
             {
               "w": "celebration",
@@ -2806,19 +2807,19 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Restaurants celebrate Pi Day with special selling of pies.",
-          "zh": "餐厅以特价售卖派来庆祝圆周率日。",
+          "zh": "餐厅用特别的卖派活动来庆祝圆周率日。",
           "words": []
         },
         {
           "para": 2,
           "en": "Blaze Pizza has continued its tradition by offering a kind of pizza for just $3.14.",
-          "zh": "布雷兹披萨延续传统，以 3.14 美元推出一款披萨。",
+          "zh": "布雷兹披萨延续传统，提供一种只卖 3.14 美元的披萨。",
           "words": []
         },
         {
           "para": 2,
           "en": "Blaze Pizza's boss Jim Mizes said, \"We guessed that we would serve as many as a quarter-million pizzas at $3.14 and even more on Pi Day of this year. We think Blaze fans across the US and Canada would come in to celebrate with us.\"",
-          "zh": "老板吉姆·米泽斯表示：“我们预计今年圆周率日将售出多达 25 万甚至更多张 3.14 美元披萨，相信全美和加拿大的粉丝都会来店里共庆。”",
+          "zh": "布雷兹披萨的老板吉姆·米泽斯说：“我们估计，今年圆周率日我们会供应多达 25 万张 3.14 美元的披萨，甚至更多。我们认为，美国和加拿大各地的布雷兹粉丝都会来店里和我们一起庆祝。”",
           "words": [
             {
               "w": "a quarter-million",
@@ -2966,7 +2967,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "从第 1 段我们能了解到关于圆周率日的什么信息？",
           "optionsZh": {
-            "A": "拉里开创了制作馅饼的传统。",
+            "A": "拉里开创了制作派的传统。",
             "B": "美国科学家将其定为官方节日。",
             "C": "它已经在全世界流行起来。",
             "D": "这个日期来源于圆周率 π 的数值。"
@@ -3008,7 +3009,7 @@ window.JINAN_PAPERS.push({
               "hopeful adj. 满怀希望的"
             ]
           },
-          "stemZh": "吉姆·米泽斯对今年圆周率日的披萨销量感觉如何？",
+          "stemZh": "吉姆·米泽斯对今年圆周率日的派销售感觉如何？",
           "optionsZh": {
             "A": "怀疑的。",
             "B": "充满希望的。",
@@ -3056,7 +3057,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "为了让女性获得更多尊重。",
             "B": "为了让女性看起来更漂亮。",
-            "C": "为了鼓励女孩像她们一样投身理工科工作。",
+            "C": "为了鼓励女孩像她们一样工作。",
             "D": "为了激励各年龄段的女性。"
           }
         },
@@ -3202,7 +3203,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Face blindness is the inability to recognize or remember faces, including one's own.",
-          "zh": "脸盲症是指无法识别或记住人脸（包括自己的脸）的能力缺失。",
+          "zh": "脸盲症是指没有能力识别或记住人脸，包括自己的脸。",
           "words": [
             {
               "w": "inability",
@@ -3220,7 +3221,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Some people with face blindness also have difficulty recognizing animals and telling the differences between objects, such as cars. Others have a much harder time and experience nervousness, depression and fear of social situations.",
-          "zh": "一些患者还难以识别动物、区分汽车等物体；另一些人处境更艰难，会在社交场合经历紧张、抑郁和恐惧。",
+          "zh": "一些患者还难以识别动物、区分汽车等物体；另一些人处境更艰难，会经历紧张、抑郁和对社交场合的恐惧。",
           "words": [
             {
               "w": "depression",
@@ -3238,7 +3239,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Acquired face blindness is caused by brain damage (损伤). Harm to the right side of the brain is more likely to influence your ability to recognize faces you used to know. It is lesser-known and may take a turn for the better.",
-          "zh": "获得性脸盲症由脑损伤导致，右脑受损更有可能影响辨认熟人面孔的能力；它较为鲜为人知，且可能会出现好转。",
+          "zh": "获得性脸盲症由脑损伤导致，右脑受损更有可能影响你识别以前认识的面孔的能力；它较为鲜为人知，且可能会出现好转。",
           "words": [
             {
               "w": "acquired",
@@ -3273,7 +3274,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The cause of developmental face blindness is still unknown, but it does appear to run in families. A person with the second kind of face blindness never fully develops the ability to recognize faces.",
-          "zh": "其病因尚不明确，但确实呈现家族遗传倾向，这类患者永远无法完全形成识脸能力。",
+          "zh": "发育性脸盲症的病因仍然不明，但它似乎确实会在家族中遗传。患有第二种脸盲症的人永远无法完全形成识别人脸的能力。",
           "words": [
             {
               "w": "run in families",
@@ -3285,7 +3286,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Adults with face blindness may not realize that other people can recognize and remember faces. They may think they are the \"normal\" ones. However, a person who develops face blindness following a damage may notice the loss of the ability right away.",
-          "zh": "患脸盲症的成年人可能意识不到别人能认脸记脸，以为自己才是“正常人”；然而因脑损伤患病的人会立刻察觉自己丧失了这项能力。",
+          "zh": "患有脸盲症的成年人可能意识不到，别人是能够识别并记住人脸的。他们可能以为自己才是“正常”的人。然而，因损伤而患上脸盲症的人可能会马上注意到自己失去了这种能力。",
           "words": [
             {
               "w": "realize",
@@ -3319,7 +3320,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "At present, there is no treatment for face blindness. However, there are training programs to help these people, such as focusing on the voice, hairstyle and clothing.",
-          "zh": "目前脸盲症尚无治愈方法，但有训练项目能帮助患者，比如关注声音、发型和衣着。",
+          "zh": "目前脸盲症尚无治疗方法，但有训练项目能帮助患者，比如关注声音、发型和衣着。",
           "words": [
             {
               "w": "treatment",
@@ -3331,7 +3332,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "It may help to make a list of features in mind, such as tall, brown hair, blue eyes, and remember them rather than trying to recall the face.",
-          "zh": "在脑中列出高个、棕发、蓝眼等特征清单来记忆而非硬记面孔，或许很有帮助。",
+          "zh": "在脑中列出一份特征清单，例如高个子、棕色头发、蓝眼睛，并记住它们，而不是努力回想那张脸，这样做可能会有帮助。",
           "words": [
             {
               "w": "recall",
@@ -3343,7 +3344,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Sometimes it's the easiest to simply let people know that you have trouble with faces.",
-          "zh": "有时干脆告知别人自己认脸困难反而最省事。",
+          "zh": "有时，直接告诉别人你认脸有困难，是最容易的做法。",
           "words": []
         }
       ],
@@ -3563,7 +3564,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "列举事实。",
             "B": "讲故事。",
-            "C": "解释新概念。",
+            "C": "解释新词。",
             "D": "对比差异。"
           }
         }
@@ -3616,13 +3617,7 @@ window.JINAN_PAPERS.push({
           "para": 2,
           "en": "Last year, Sam Chee [[61|worked]] on a very different kind of farm, in the center of Toronto.",
           "zh": "去年，萨姆·奇在多伦多市中心一座截然不同的农场工作。",
-          "words": [
-            {
-              "w": "on top of",
-              "pos": "phr.",
-              "zh": "在……顶部"
-            }
-          ]
+          "words": []
         },
         {
           "para": 2,
@@ -3633,13 +3628,18 @@ window.JINAN_PAPERS.push({
               "w": "herb",
               "pos": "n.",
               "zh": "香草；草本植物"
+            },
+            {
+              "w": "on top of",
+              "pos": "phr.",
+              "zh": "在……顶部"
             }
           ]
         },
         {
           "para": 3,
           "en": "The tops of buildings are often just wasted space, [[63|but]] Sam can use this space to grow food. He tells us [[64|how]] it works.",
-          "zh": "楼顶常常只是闲置浪费的空间，但萨姆能利用这片空间种植食物。",
+          "zh": "楼顶常常只是闲置浪费的空间，但萨姆能利用这片空间种植食物。他告诉我们这座屋顶农场是如何运作的。",
           "words": [
             {
               "w": "wasted",
@@ -3651,7 +3651,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"We grow everything in big pots and boxes — there are hundreds of them. We save rain [[65|to water]] the plants when the weather is dry.\"",
-          "zh": "他告诉我们农场的运作方式：“我们把作物种在几百个大花盆和种植箱里，还收集雨水在天干时浇灌植物。”",
+          "zh": "“我们把所有东西都种在大花盆和大箱子里——有好几百个。我们收集雨水，以便在天气干燥时给植物浇水。”",
           "words": [
             {
               "w": "water",
@@ -3680,7 +3680,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It is the rooftop farm that makes Green Garden special. Sam and his workmates don't need to buy vegetables from anywhere.",
-          "zh": "正是这座屋顶农场让“绿园”显得与众不同，萨姆和同事不必再到处采购蔬菜。",
+          "zh": "正是这座屋顶农场让“绿园”显得与众不同，萨姆和同事不需要从任何地方买蔬菜。",
           "words": []
         },
         {
@@ -3881,7 +3881,7 @@ window.JINAN_PAPERS.push({
               "really fresh 非常新鲜"
             ]
           },
-          "stemZh": "屋顶农场的食材也非常新鲜。"
+          "stemZh": "来自屋顶农场的食物也非常新鲜。"
         },
         {
           "id": "68",
@@ -4024,7 +4024,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "They don't know why, but laughter is good for our heart, our blood circulation, and our immune system.",
-          "zh": "虽然不明白具体机理，但笑有益于心脏、血液循环和免疫系统。",
+          "zh": "他们不知道为什么，但笑对我们的心脏、血液循环和免疫系统有好处。",
           "words": [
             {
               "w": "blood circulation",
@@ -4059,7 +4059,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Every two years in spring, many English people put on a red nose, make a fool of themselves. [[72|They also do \"silly things\" to make themselves and others laugh.]]",
-          "zh": "每隔两年的春天，许多英国人会戴上红鼻子故意出丑，还会做些“傻事”逗乐自己和他人。",
+          "zh": "每两年一次，在春天，许多英国人会戴上红鼻子，故意出自己的洋相。他们还会做“傻事”逗自己和别人发笑。",
           "words": [
             {
               "w": "make a fool of oneself",
@@ -4142,7 +4142,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[75|And how much money have they raised since the first Red Nose Day?]]",
-          "zh": "自首届红鼻子日以来他们共筹集了多少钱？",
+          "zh": "那么自首届红鼻子日以来，他们一共筹集了多少钱呢？",
           "words": []
         },
         {
@@ -4165,7 +4165,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The idea of Red Nose Day has travelled to other countries, too. In New Zealand, for example, people have made big red noses which they put on the fronts of cars and even buildings.",
-          "zh": "红鼻子日的创意也传播到了其他国家，例如在新西兰，人们把大红鼻子装在汽车车头甚至建筑物正面。",
+          "zh": "红鼻子日的创意也传播到了其他国家，例如在新西兰，人们制作了大大的红鼻子，把它们装在汽车甚至建筑物的正面。",
           "words": []
         }
       ],
@@ -4856,7 +4856,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Finally, we should guide them on a city tour to visit local places of interest, such as Baotu Spring and Daming Lake.",
-          "zh": "最后，我们可以带他们游览城市，参观当地名胜古迹，例如趵突泉和大明湖。",
+          "zh": "最后，我们应该带他们游览城市，参观当地名胜古迹，例如趵突泉和大明湖。",
           "words": [
             {
               "w": "city tour",

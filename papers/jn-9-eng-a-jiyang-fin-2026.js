@@ -652,7 +652,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "At that time, only children from <u>noble</u> families could go to school, but Confucius believed everyone should go to school if they wanted to learn.",
-          "zh": "在那个时代，只有贵族家庭的孩子才能上学，但孔子认为只要想学习，人人都应该有书读。",
+          "zh": "在那个时代，只有贵族家庭的孩子才能上学，但孔子认为只要想学习，人人都应该能上学。",
           "words": [
             {
               "w": "noble",
@@ -694,13 +694,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"When I am with three people, one of them must be better than me in some areas.",
-          "zh": "“三人行，必有我师焉。",
+          "zh": "“和三个人在一起时，其中必定有一个人在某些方面比我强（三人行，必有我师焉）。",
           "words": []
         },
         {
           "para": 3,
           "en": "I choose the good qualities and follow them.\"",
-          "zh": "择其善者而从之。”",
+          "zh": "我选出那些好的品质，并学着去做（择其善者而从之）。”",
           "words": [
             {
               "w": "quality",
@@ -712,7 +712,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"All study but no thinking makes people puzzled (困惑的). All thinking but no study makes people lazy.\"",
-          "zh": "“学而不思则罔，思而不学则殆。”",
+          "zh": "“只学习不思考，会让人困惑；只思考不学习，会让人变得懒惰（学而不思则罔，思而不学则殆）。”",
           "words": [
             {
               "w": "puzzled",
@@ -724,7 +724,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Confucius is not only a great teacher, but also a famous thinker with wise thoughts about the world and society.",
-          "zh": "孔子不仅是一位伟大的教育家，也是一位对世界与社会有着深邃智慧的思想家。",
+          "zh": "孔子不仅是一位伟大的老师，也是一位著名的思想家，对世界和社会有着智慧的见解。",
           "words": [
             {
               "w": "thinker",
@@ -975,7 +975,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "只学习不思考会让人困惑。",
             "B": "没有人拥有值得学习的东西。",
-            "C": "只思考不学习会让人懈怠。",
+            "C": "只思考不学习会让人变得懒惰。",
             "D": "一个人应该严于律己，宽以待人。"
           }
         }
@@ -1129,7 +1129,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "They will be able to move through earthquake rubble (瓦砾) to look for people or move under doors to find information about someone.",
-          "zh": "它们将能够穿过地震瓦砾搜寻受困人员，或从门缝下钻入以探查某人的信息。",
+          "zh": "它们将能够穿过地震瓦砾寻找人，或从门缝下钻入以探查某人的信息。",
           "words": [
             {
               "w": "earthquake",
@@ -1181,7 +1181,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Then they choose the best cockroaches and remove their wings and antennae (触须). They put small packs where the antennae were.",
-          "zh": "接着他们挑选出最健壮的蟑螂，去掉它们的翅膀和触须，并把小装置装在原本长触须的位置。",
+          "zh": "接着他们挑选出最好的蟑螂，去掉它们的翅膀和触须，并把小装置装在原本长触须的位置。",
           "words": [
             {
               "w": "remove",
@@ -1408,7 +1408,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "研究人员遇到了什么问题？",
           "optionsZh": {
-            "A": "蟑螂有时根本不动。",
+            "A": "蟑螂有时不动。",
             "B": "蟑螂有时会朝错误的方向移动。",
             "C": "蟑螂体型太大，无法穿过地震瓦砾。",
             "D": "蟑螂只能举起自身体重20倍的重量。"
@@ -1864,7 +1864,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "因为他们享受内心的平静与安宁。",
             "B": "因为他们可以和家人待在一起。",
-            "C": "因为他们喜欢吃橘子和红薯。",
+            "C": "因为他们喜欢吃橘子和土豆。",
             "D": "因为他们想回到古代。"
           }
         },
@@ -2001,7 +2001,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "C",
           "text": "It means understanding and sharing the feelings of others.",
-          "zh": "它意味着理解并分担他人的感受。"
+          "zh": "它意味着理解他人的感受，并和他们有同样的感受。"
         },
         {
           "key": "D",
@@ -2115,7 +2115,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[22|It means understanding and sharing the feelings of others.]]",
-          "zh": "它意味着理解并分担他人的感受。",
+          "zh": "它意味着理解他人的感受，并和他们有同样的感受。",
           "words": []
         },
         {
@@ -2208,7 +2208,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "It also works well on some animals like dogs and chimpanzees (黑猩猩).",
-          "zh": "这一现象在狗和黑猩猩等动物身上同样有效。",
+          "zh": "这一现象在狗和黑猩猩等一些动物身上同样有效。",
           "words": []
         },
         {
@@ -2639,7 +2639,7 @@ window.JINAN_PAPERS.push({
             "A": "你过去戴眼镜。",
             "B": "你过去害羞又安静。",
             "C": "你过去比较胖。",
-            "D": "你过去留短发。"
+            "D": "你过去留着短发。"
           }
         },
         {
@@ -2864,7 +2864,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "She was a large woman with a [[37|voice]] that filled every corner of her tiny classroom, and it could even spread to the hallway.",
-          "zh": "她身材高大，声音洪亮，能传遍小教室的每一个角落，甚至还能传到走廊里。",
+          "zh": "她身材高大，她的声音能传遍她那间小小教室的每一个角落，甚至还能传到走廊里。",
           "words": [
             {
               "w": "voice",
@@ -2908,7 +2908,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "For once I knew the answer!",
-          "zh": "头一回我知道了答案！",
+          "zh": "难得有一次，我知道答案！",
           "words": []
         },
         {
@@ -3714,19 +3714,19 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "\"I [[48|was introduced]] to dragon boat racing in the spring of 2023.",
-          "zh": "“我是在2023年春天被引荐接触龙舟赛的。",
+          "zh": "“2023年春天，我被介绍接触到了龙舟赛。",
           "words": [
             {
               "w": "be introduced to",
               "pos": "phr.",
-              "zh": "被引荐接触……"
+              "zh": "被介绍接触到……"
             }
           ]
         },
         {
           "para": 1,
           "en": "My teacher noticed [[49|my]] strong arms and encouraged me [[50|to try]] it,\" said Ole.",
-          "zh": "老师注意到了我强壮的手臂，鼓励我试一试，”奥勒说。",
+          "zh": "我的老师注意到了我强壮的手臂，并鼓励我去试试它，”奥勒说。",
           "words": [
             {
               "w": "encourage sb. to do",
@@ -3767,7 +3767,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Before we became the champions, we practiced rowing (划船) three times [[51|a]] week.",
-          "zh": "在夺冠之前，我们每周练习划船三次。",
+          "zh": "在我们成为冠军之前，我们一周练习划船三次。",
           "words": [
             {
               "w": "champion",
@@ -3779,7 +3779,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "At first, we weren't very good. We did not know how [[52|to solve]] the problem.",
-          "zh": "起初我们划得并不好，也不知道该如何解决这个问题。",
+          "zh": "起初，我们划得不太好。我们不知道如何解决这个问题。",
           "words": [
             {
               "w": "solve",
@@ -3808,7 +3808,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[53|Although]] we are different in culture, we are one team in the race.",
-          "zh": "虽然我们在文化背景上有所不同，但在赛场上我们是一支队伍。",
+          "zh": "虽然我们在文化上有所不同，但在赛场上我们是一支队伍。",
           "words": []
         },
         {
@@ -3831,7 +3831,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "\"Taking part in this sport, we realized the [[54|importance]] of teamwork.",
-          "zh": "“参与这项运动让我们体会到了团队协作的重要性。",
+          "zh": "“参加这项运动，我们意识到了团队合作的重要性。",
           "words": [
             {
               "w": "realize",
@@ -3878,7 +3878,7 @@ window.JINAN_PAPERS.push({
               "develop an interest in 对……产生兴趣"
             ]
           },
-          "stemZh": "他2016年首次访问中国，自那以后，他对中国传统文化______ (develop) 浓厚的兴趣。"
+          "stemZh": "他2016年首次来到中国，自那以后，他对中国传统文化______ (develop) 浓厚的兴趣。"
         },
         {
           "id": "47",
@@ -3898,7 +3898,7 @@ window.JINAN_PAPERS.push({
               "in a row 连续几次地"
             ]
           },
-          "stemZh": "这是该队连续第六次（______ a row）夺冠，也是他第二次获得一等奖。"
+          "stemZh": "这是该队______连续第六次夺冠，也是他第二次获得一等奖。"
         },
         {
           "id": "48",
@@ -3918,7 +3918,7 @@ window.JINAN_PAPERS.push({
               "be introduced to 被引荐接触……"
             ]
           },
-          "stemZh": "“我在2023年春天______ (introduce) 接触到龙舟竞渡。"
+          "stemZh": "“2023年春天，我______ (introduce) 接触到了龙舟赛。"
         },
         {
           "id": "49",
@@ -3958,7 +3958,7 @@ window.JINAN_PAPERS.push({
               "encourage sb. to do sth. 鼓励某人做某事"
             ]
           },
-          "stemZh": "并鼓励我______ (try) 它，”奥勒说。"
+          "stemZh": "并鼓励我______ (try) 试试它，”奥勒说。"
         },
         {
           "id": "51",
@@ -3979,7 +3979,7 @@ window.JINAN_PAPERS.push({
               "champion n. 冠军"
             ]
           },
-          "stemZh": "在成为冠军之前，我们每______（______ week）练习划船三次。"
+          "stemZh": "在我们成为冠军之前，我们______周练习划船三次。"
         },
         {
           "id": "52",
@@ -4020,7 +4020,7 @@ window.JINAN_PAPERS.push({
               "although conj. 虽然；尽管"
             ]
           },
-          "stemZh": "______ 我们在文化上有所不同，但赛场上我们是一支队伍。"
+          "stemZh": "______ 我们在文化上有所不同，但在赛场上我们是一支队伍。"
         },
         {
           "id": "54",
@@ -4613,7 +4613,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Seeing how tired she looked, I quickly ran over and offered to help. Together, we carried them safely to her door.",
-          "zh": "看到她看起来多么疲惫，我连忙跑过去主动帮忙。我们一起把袋子稳稳地提到了她家门口。",
+          "zh": "看到她看起来多么疲惫，我连忙跑过去主动帮忙。我们一起把袋子安全地提到了她家门口。",
           "words": [
             {
               "w": "run over",
@@ -4669,7 +4669,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Helping others truly makes me happy, and I will keep passing this warmth on.",
-          "zh": "帮助他人真的让我非常快乐，我将继续把这份温暖传递下去。",
+          "zh": "帮助他人真的让我快乐，我将继续把这份温暖传递下去。",
           "words": [
             {
               "w": "pass ... on",

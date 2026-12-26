@@ -83,7 +83,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "我们看场电影吧。",
             "B": "请把那本书给我。",
-            "C": "我们想想吃什么食物吧。"
+            "C": "我们来想一想食物的事吧。"
           }
         },
         {
@@ -465,7 +465,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "约翰不喜欢哪一项？",
           "optionsZh": {
-            "A": "艺术。",
+            "A": "美术。",
             "B": "历史。",
             "C": "英语。"
           }
@@ -695,7 +695,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "这个小镇大多数时候是什么样的？",
           "optionsZh": {
-            "A": "热闹受欢迎的。",
+            "A": "受欢迎的。",
             "B": "宁静祥和的。",
             "C": "吵闹的。"
           }
@@ -769,7 +769,7 @@ window.JINAN_PAPERS.push({
               "shop n. 商店"
             ]
           },
-          "stemZh": "老太太在镇上经营着什么？",
+          "stemZh": "老太太在镇上有什么？",
           "optionsZh": {
             "A": "一家旅馆。",
             "B": "一家商店。",
@@ -810,7 +810,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "老太太觉得她在这里的生活怎么样？",
           "optionsZh": {
-            "A": "快乐幸福的。",
+            "A": "快乐的。",
             "B": "孤单的。",
             "C": "悲伤的。"
           }
@@ -980,7 +980,7 @@ window.JINAN_PAPERS.push({
               "lock n. 锁"
             ]
           },
-          "stemZh": "如果学员想使用寄存柜，需要自备什么物品？",
+          "stemZh": "如果学员想使用寄存柜，应该准备什么？",
           "optionsZh": {
             "A": "游泳圈",
             "B": "泳帽和泳裤",
@@ -1028,7 +1028,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "课程安排在工作日。",
             "B": "学员应当提前报名。",
-            "C": "Cee Tuttle 既教儿童也教成人。",
+            "C": "茜·塔特尔（Cee Tuttle）既教儿童也教成人。",
             "D": "学员可以随时按自己意愿更换班级。"
           }
         },
@@ -1094,7 +1094,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Time; Class; Coach · 08:00—09:30; Kids Beginner; Coach: Dolly Finn · 10:30—12:00; Kids Mid-level; Coach: Greg Wale · 13:00—14:30; Adults (成人) High level; Coach: Cee Tuttle · 15:00—16:30; Kids Mid-level; Coach: Manny Tee · 17:00—18:30; Kids High level; Coach: Otto Puss",
-          "zh": "时间；课程级别；教练 · - 08:00—09:30；儿童初级班；Dolly Finn · - 10:30—12:00；儿童中级班；Greg Wale · - 13:00—14:30；成人高级班；Cee Tuttle · - 15:00—16:30；儿童中级班；Manny Tee · - 17:00—18:30；儿童高级班；Otto Puss",
+          "zh": "时间；班级；教练 · 08:00—09:30；儿童初级班；教练：多莉·芬恩（Dolly Finn） · 10:30—12:00；儿童中级班；教练：格雷格·韦尔（Greg Wale） · 13:00—14:30；成人高级班；教练：茜·塔特尔（Cee Tuttle） · 15:00—16:30；儿童中级班；教练：曼尼·蒂（Manny Tee） · 17:00—18:30；儿童高级班；教练：奥托·普斯（Otto Puss）",
           "words": [
             {
               "w": "beginner",
@@ -1116,7 +1116,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Rules & Notice · Students must sign up (报名) for classes at least a week in advance (提前)",
-          "zh": "报名与上课须知 · - 学员必须至少提前一周报名课程。",
+          "zh": "规则与须知 · 学员必须至少提前一周报名课程。",
           "words": [
             {
               "w": "sign up for",
@@ -1133,7 +1133,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Students should prepare all the things needed for class.",
-          "zh": "学员应自行准备好上课所需的全部物品。",
+          "zh": "学员应准备好上课所需的全部物品。",
           "words": []
         },
         {
@@ -1145,13 +1145,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Any student not able to make the class must tell the school at least a day before the class.",
-          "zh": "无法按时上课的学员必须至少提前一天告知学校。",
+          "zh": "无法来上课的学员必须至少在上课前一天告知学校。",
           "words": []
         },
         {
           "para": 3,
           "en": "Lockers (寄存柜) are provided, but students should prepare their own locks.",
-          "zh": "学校提供寄存柜，但学员需自备挂锁。",
+          "zh": "学校提供寄存柜，但学员应自己准备锁。",
           "words": [
             {
               "w": "locker",
@@ -1236,7 +1236,7 @@ window.JINAN_PAPERS.push({
               "medical accident 医疗事故"
             ]
           },
-          "stemZh": "朱丽华是在哪一年失去视力的？",
+          "stemZh": "朱丽华是什么时候失去视力的？",
           "optionsZh": {
             "A": "1975年",
             "B": "1983年",
@@ -1368,7 +1368,7 @@ window.JINAN_PAPERS.push({
               "take part in 参加"
             ]
           },
-          "stemZh": "以下关于朱丽华事件的正确时间顺序是哪一项？",
+          "stemZh": "下列关于朱丽华的事情，哪一项的顺序是正确的？\n①朱丽华加入了中国共产党。②朱丽华创办了一家按摩诊所。\n③朱丽华在当地一家孤儿院工作。④朱丽华参加了按摩培训。",
           "optionsZh": {
             "A": "①③②④",
             "B": "②④③①",
@@ -1417,7 +1417,7 @@ window.JINAN_PAPERS.push({
             "A": "朱丽华的帮助让他人感受到了希望。",
             "B": "朱丽华得到了他人给予的希望。",
             "C": "朱丽华帮助他人看到了更广阔的世界。",
-            "D": "朱丽华喜欢为别人打开窗户。"
+            "D": "朱丽华想要为别人打开窗户。"
           }
         }
       ],
@@ -1460,7 +1460,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "At first, she was depressed.",
-          "zh": "起初她一度十分消沉。",
+          "zh": "起初，她很沮丧。",
           "words": [
             {
               "w": "depressed",
@@ -1502,7 +1502,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "As a native of Jiaxing city, Zhu has been affected by the Red Boat spirit since childhood and joined the CPC in 1994.",
-          "zh": "作为嘉兴本地人，朱丽华从小就深受红船精神的影响，并于1994年加入中国共产党。",
+          "zh": "作为嘉兴本地人，朱丽华从小就受到红船精神的影响，并于1994年加入中国共产党。",
           "words": [
             {
               "w": "native",
@@ -1514,7 +1514,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Driven by the Red Boat spirit of creativity, hard work and devotion, Zhu started a massage clinic in Jiaxing in 2008. It only hired (雇佣) and trained the blind.",
-          "zh": "在“创新、奋斗、奉献”的红船精神激励下，朱丽华于2008年在嘉兴创办了一家按摩诊所，只雇佣并培训盲人员工。",
+          "zh": "在“创新、奋斗、奉献”的红船精神激励下，朱丽华于2008年在嘉兴创办了一家按摩诊所，只雇佣并培训盲人。",
           "words": [
             {
               "w": "devotion",
@@ -1572,7 +1572,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "She has treated over 4,000 servicemen freely since 1989.",
-          "zh": "自1989年起，她还免费为4000多名军人提供过理疗服务。",
+          "zh": "自1989年以来，她已经免费为4000多名军人做过治疗。",
           "words": [
             {
               "w": "serviceman",
@@ -1584,7 +1584,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "When Zhu was honored as the \"Touching China 2019 Person of the Year\", the award committee said, \"<u>Although the disability closed her door, Zhu opened a window of hope for others.</u>\"",
-          "zh": "当朱丽华荣获“感动中国2019年度人物”称号时，组委会颁奖词写道：“虽然残疾为她关上了一扇门，但她却为他人打开了一扇希望之窗。”",
+          "zh": "当朱丽华荣获“感动中国2019年度人物”称号时，评奖委员会说：“虽然残疾为她关上了一扇门，但她却为他人打开了一扇希望之窗。”",
           "words": [
             {
               "w": "be honored as",
@@ -1807,9 +1807,9 @@ window.JINAN_PAPERS.push({
           "stemZh": "根据短文内容，以下哪一句话是正确的？",
           "optionsZh": {
             "A": "如果外国客人来你家没带礼物，你会感到惊讶。",
-            "B": "作者经常在他岳母家里抽烟。",
-            "C": "如果北美主人允许你在他们家抽烟，你就是个糟糕的客人。",
-            "D": "在中国，客人几乎像神明一样受礼待。"
+            "B": "作者经常在他母亲家里抽烟。",
+            "C": "如果北美人允许你在他们家抽烟，你就是个糟糕的客人。",
+            "D": "在中国，客人几乎就像神一样。"
           }
         },
         {
@@ -1867,7 +1867,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "They're not really bad guests, but because the guest-host relationship in China is much different than in some western countries, it appears they are not nice guests.",
-          "zh": "其实他们并非真的不礼貌，只是因为中国的宾主关系与一些西方国家截然不同，因此在外人看来显得不够合宜。",
+          "zh": "他们其实并不是糟糕的客人，但因为中国的宾主关系和一些西方国家的很不一样，所以看起来他们不像好客人。",
           "words": [
             {
               "w": "guest-host relationship",
@@ -1891,19 +1891,19 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In China, guests are almost like gods.",
-          "zh": "在中国，客人几乎像神明一样备受礼遇。",
+          "zh": "在中国，客人几乎就像神一样。",
           "words": []
         },
         {
           "para": 2,
           "en": "Whenever I enter a Chinese person's home, there is always fruit on the table for me, and someone is quick to bring me a cup of tea or water.",
-          "zh": "每当我走进中国人家中，桌上总会摆好水果招待我，马上也会有人热情地端来一杯茶或水。",
+          "zh": "每当我走进一个中国人的家，桌上总有为我准备的水果，而且很快就会有人给我端来一杯茶或水。",
           "words": []
         },
         {
           "para": 2,
           "en": "In the west, generally the guest is not a god. Acting according to the host's way of doing things is usual behavior for a guest.",
-          "zh": "而在西方，客人通常并非“神明”，顺从主人的生活习惯行事才是客人应有的常规礼仪。",
+          "zh": "在西方，客人一般不是神。按照主人的做事方式来行事，是客人通常的做法。",
           "words": [
             {
               "w": "according to",
@@ -1926,25 +1926,25 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "When I see some of her guests smoking in her house, as a non-smoker, I feel unhappy.",
-          "zh": "每当我看到有客人在她家里抽烟时，作为一名不抽烟者，我心里很不舒服。",
+          "zh": "当我看到她的一些客人在她家里抽烟时，作为一个不抽烟的人，我会感到不高兴。",
           "words": []
         },
         {
           "para": 3,
           "en": "Usually I want to stop them directly, but I must realize that in China, to be a good host, she must not do that.",
-          "zh": "我常常想直接制止他们，但我必须明白，在中国，为了做一个好主人，她绝不能这么做。",
+          "zh": "我通常想直接制止他们，但我必须明白，在中国，为了做一个好主人，她绝不能这么做。",
           "words": []
         },
         {
           "para": 3,
           "en": "In most North American homes, if you are a guest, and the hosts are not smokers, you should not smoke in their house.",
-          "zh": "而在大多数北美家庭里，如果你来做客且主人不抽烟，你就不该在人家屋里抽烟。",
+          "zh": "在大多数北美家庭里，如果你来做客且主人不抽烟，你就不该在人家屋里抽烟。",
           "words": []
         },
         {
           "para": 3,
           "en": "At the very least, you could ask, \"Is it OK if I smoke?\"",
-          "zh": "至少你应该先问一句：“我在这里抽烟可以吗？”",
+          "zh": "至少，你可以问一句：“我抽烟可以吗？”",
           "words": [
             {
               "w": "at the very least",
@@ -1956,13 +1956,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "But, don't be surprised if they say, \"No, you can't smoke.\"",
-          "zh": "但如果主人回答“不行，不能抽烟”，也别感到惊讶。",
+          "zh": "但如果主人回答“不，你不能抽烟”，也别感到惊讶。",
           "words": []
         },
         {
           "para": 3,
           "en": "In our culture, if you smoke in their home, you are a bad guest, but if they don't allow you to smoke in their house, they are not a rude host.",
-          "zh": "在我们的文化里，在对方家里擅自抽烟就是失礼的客人；反之，主人禁止客人在家抽烟却并不算粗鲁的主人。",
+          "zh": "在我们的文化里，如果你在他们家里抽烟，你就是糟糕的客人；但如果他们不允许你在他们家里抽烟，他们并不是粗鲁的主人。",
           "words": [
             {
               "w": "allow sb. to do sth.",
@@ -1974,7 +1974,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Guests in China also have special habits. Some western people may not <u>adapt to</u> these habits very soon.",
-          "zh": "中国的客人在做客时也有特别的风俗习惯，一些西方人可能无法很快适应。",
+          "zh": "中国的客人也有一些特别的习惯。一些西方人可能不会很快适应这些习惯。",
           "words": [
             {
               "w": "adapt to",
@@ -1986,7 +1986,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Thankfully my wife is Chinese, so whenever we visit a Chinese family she tells me to buy them a gift.",
-          "zh": "幸好我的妻子是中国人，所以每次去中国家庭拜访，她都会提醒我买份礼物。",
+          "zh": "幸好我的妻子是中国人，所以每次我们去中国家庭拜访，她都会叫我给他们买一份礼物。",
           "words": []
         },
         {
@@ -2004,13 +2004,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "So, if you invite international guests to your home, don't be too surprised if they don't bring you a gift.",
-          "zh": "因此，如果你邀请外国朋友来家里做客，他们没带礼物时请别太惊讶。",
+          "zh": "因此，如果你邀请外国客人到你家里来，他们没给你带礼物时，别太惊讶。",
           "words": []
         },
         {
           "para": 4,
           "en": "In China, you probably won't need to change the guest-host relationship very much because you will probably only be the host, and Chinese are naturally very good hosts.",
-          "zh": "在中国，你或许不必刻意改变宾主相处方式，因为你大概率只会扮演主人的角色，而中国人天生就是极好的主人。",
+          "zh": "在中国，你很可能不需要对宾主关系作太大的改变，因为你很可能只会做主人，而中国人天生就是非常好的主人。",
           "words": [
             {
               "w": "naturally",
@@ -2022,7 +2022,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "If western hosts invite you to their house, try not to be too surprised if their style of treating you is not what you have expected.",
-          "zh": "但如果有西方主人邀请你去他们家做客，当他们的待客方式与你预期不同时，尽量不要过于惊讶。",
+          "zh": "如果有西方主人邀请你去他们家，要是他们待你的方式和你预期的不一样，尽量不要太惊讶。",
           "words": []
         }
       ]
@@ -2143,7 +2143,7 @@ window.JINAN_PAPERS.push({
               "earthquake n. 地震"
             ]
           },
-          "stemZh": "根据文章内容，人们在哪些时候会涉及使用三角形？请选择正确答案。\na. 做三明治时  b. 建桥梁时  c. 建高大厚重建筑时  d. 发生地震时",
+          "stemZh": "根据文章内容，人们什么时候可以使用三角形？核对并选出正确答案。\na. 做三明治时  b. 建桥梁时  c. 建高大厚重建筑时  d. 发生地震时",
           "optionsZh": {
             "A": "a b c",
             "B": "a b d",
@@ -2192,7 +2192,7 @@ window.JINAN_PAPERS.push({
             "A": "因为“生命三角”只在大地震中才有效。",
             "B": "因为三角形只能用来建造桥梁或重物。",
             "C": "因为很难找到高大沉重的物体来形成“生命三角”空间。",
-            "D": "因为地震时物体会移动，很难确定“生命三角”会在哪里出现。"
+            "D": "因为地震时物体会移动，很难找到形成“生命三角”的地方。"
           }
         },
         {
@@ -2281,7 +2281,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "作者写这篇文章的目的是什么？",
           "optionsZh": {
-            "A": "告诉人们如何用三角形建造建筑物。",
+            "A": "告诉人们如何用三角形建造东西。",
             "B": "告诉人们如何在地震中保护自己。",
             "C": "告诉人们三角形在日常生活中是如何被应用的。",
             "D": "告诉人们三角形长什么样子。"
@@ -2304,7 +2304,19 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "A triangle is a shape which has three straight sides.",
-          "zh": "三角形是一种拥有三条直边的几何图形。",
+          "zh": "三角形是一种有三条直边的图形。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "We learn this beautiful shape in math.",
+          "zh": "我们在数学课上学习这种美丽的图形。",
+          "words": []
+        },
+        {
+          "para": 1,
+          "en": "In fact, you can find many things in the shape of triangles around us, such as sandwiches.",
+          "zh": "事实上，你能在我们身边找到许多三角形的东西，比如三明治。",
           "words": [
             {
               "w": "in the shape of",
@@ -2314,21 +2326,9 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 1,
-          "en": "We learn this beautiful shape in math.",
-          "zh": "我们在数学课上学过这种优美的图形。",
-          "words": []
-        },
-        {
-          "para": 1,
-          "en": "In fact, you can find many things in the shape of triangles around us, such as sandwiches.",
-          "zh": "事实上，在日常生活中，我们身边能发现许多呈三角形的事物，比如三明治。",
-          "words": []
-        },
-        {
           "para": 2,
           "en": "Triangles are useful in our daily life.",
-          "zh": "三角形在我们的日常生活中十分有用。",
+          "zh": "三角形在我们的日常生活中很有用。",
           "words": []
         },
         {
@@ -2340,13 +2340,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "People and cars go across the bridge. The bridge carries a lot of weight.",
-          "zh": "行人和车辆从桥上通过，桥梁要承受巨大的重量。",
+          "zh": "行人和车辆从桥上通过，桥梁要承受很大的重量。",
           "words": []
         },
         {
           "para": 2,
           "en": "They are also useful for heavy buildings.",
-          "zh": "三角形在大型厚重建筑中同样发挥着重要作用。",
+          "zh": "三角形对沉重的建筑也很有用。",
           "words": []
         },
         {
@@ -2358,7 +2358,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Yes! You see triangles.",
-          "zh": "没错，正是三角形！",
+          "zh": "没错！你看到的是三角形。",
           "words": []
         },
         {
@@ -2370,13 +2370,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It's not an accident.",
-          "zh": "这绝非偶然。",
+          "zh": "这并不是偶然的。",
           "words": []
         },
         {
           "para": 2,
           "en": "Each of the three sides supports the other two, so a triangle will not change shape unless its sides are broken.",
-          "zh": "三角形的三条边相互支撑，除非某条边折断，否则它不会发生形变。",
+          "zh": "三条边中的每一条都支撑着另外两条，所以除非三角形的边断了，否则它不会改变形状。",
           "words": [
             {
               "w": "support",
@@ -2388,7 +2388,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "A triangle can bear weight and is not easy to change, so it can hold a lot of weight. It can keep its shape over time and give support to these buildings to stay standing for years to come.",
-          "zh": "三角形既能承重又不易变形，因此能够承受很大的重量，长久保持形态稳定，支撑这些建筑矗立多年。",
+          "zh": "三角形能承重，又不容易变形，所以能承受很大的重量。它能长久保持自己的形状，给这些建筑提供支撑，让它们在今后许多年里一直矗立着。",
           "words": [
             {
               "w": "bear weight",
@@ -2405,7 +2405,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Are triangles always useful?",
-          "zh": "三角形在任何情况下都有用吗？",
+          "zh": "三角形总是有用吗？",
           "words": []
         },
         {
@@ -2429,7 +2429,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Someone says people should stay next to a tall and heavy thing. When the ceiling (天花板) falls on that thing, they will make a triangle-shaped space for people to stay in. He calls it the \"Triangle of life\".",
-          "zh": "有人说人们应该待在高大沉重的物体旁边，当天花板砸落到物体上时，会形成一个三角形空间供人藏身，他称之为“生命三角”。",
+          "zh": "有人说人们应该待在高大沉重的物体旁边，当天花板砸落到物体上时，会形成一个三角形空间让人待在里面，他称之为“生命三角”。",
           "words": [
             {
               "w": "ceiling",
@@ -2441,25 +2441,25 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "However, some scientists don't agree with him.",
-          "zh": "然而，一些科学家并不同意这种说法。",
+          "zh": "然而，一些科学家并不同意他的看法。",
           "words": []
         },
         {
           "para": 3,
           "en": "They believe that it's difficult to know where the triangles will be, because things move during earthquakes.",
-          "zh": "他们认为，由于地震发生时物体会剧烈移动，很难预判三角形空间会出现在哪里。",
+          "zh": "他们认为，很难知道三角形会出现在哪里，因为地震时东西会移动。",
           "words": []
         },
         {
           "para": 3,
           "en": "Also, it's not safe to stay next to heavy things. Studies show heavy things falling kills more people than ceilings do.",
-          "zh": "此外，待在重物旁边也并不安全，研究表明倒塌的重物致死的人数甚至多于天花板坍塌。",
+          "zh": "此外，待在重物旁边也不安全。研究表明，倒下的重物造成的死亡比天花板造成的更多。",
           "words": []
         },
         {
           "para": 3,
           "en": "When considering the use of triangles, we should also think about the conditions.",
-          "zh": "因此，在考虑运用三角形时，我们还必须结合具体条件来判断。",
+          "zh": "在考虑使用三角形时，我们也应该考虑具体的条件。",
           "words": [
             {
               "w": "condition",
@@ -2471,7 +2471,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "After all, we should make good use of triangles, maybe just little things.",
-          "zh": "归根结底，我们应当善用三角形，哪怕只是生活中的小事。",
+          "zh": "归根结底，我们应当善用三角形，也许只是用在一些小事上。",
           "words": [
             {
               "w": "make good use of",
@@ -2495,7 +2495,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Then, you just made yourself a triangle!",
-          "zh": "其实，那一刻你就把自己变成了一个稳固的三角形！",
+          "zh": "那么，你刚才就把自己变成了一个三角形！",
           "words": []
         }
       ]
@@ -2522,12 +2522,12 @@ window.JINAN_PAPERS.push({
         {
           "key": "A",
           "text": "First, remember that you are never alone or lonely.",
-          "zh": "首先，记住你从不孤单，也不必感到孤独。"
+          "zh": "首先，记住你从来不是独自一人，也不孤独。"
         },
         {
           "key": "B",
           "text": "Why not start with not caring about the wrong things others say to you?",
-          "zh": "何不从不在意别人对你说的错话开始呢？"
+          "zh": "何不从不在意别人对你说的不对的话开始呢？"
         },
         {
           "key": "C",
@@ -2823,7 +2823,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "[[41|What is cyberbullying (网络暴力)?]] Posting or sending hurtful texts, emails, images, or videos. Making online threats (威胁). Acting like someone who you really don't even know. Creating small groups, not allowing others to join in. Spreading rumors or saying bad words about others.",
-          "zh": "什么是网络暴力？发布或发送伤人的短信、邮件、图片或视频；在网上进行威胁；冒充他人去欺骗素不相识的人；拉帮结派、排挤他人；散布谣言或说别人坏话。",
+          "zh": "什么是网络暴力？发布或发送伤人的短信、邮件、图片或视频；在网上进行威胁；装成一个你其实根本不认识的人；建小团体，不让别人加入；散布谣言或说别人坏话。",
           "words": [
             {
               "w": "cyberbullying",
@@ -2845,7 +2845,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Do you know? 70.6% of the world's young Internet users aged 15-24 have had mean or hurtful words said to them online. [[42|Many of them have experienced cyberbullying more than once.]] Girls are more likely to be cyberbullied than boys. But only 1 in 10 students ask help from their parents or adults.",
-          "zh": "你知道吗？全球15至24岁的年轻网民中，有70.6%曾在网上遭受过刻薄或伤人的言语攻击。他们中许多人不止一次经历过网络暴力。女孩比男孩更容易遭受网络暴力，但只有十分之一的学生会向父母或成年人求助。",
+          "zh": "你知道吗？全球15至24岁的年轻网民中，有70.6%曾在网上被人说过刻薄或伤人的话。他们中许多人不止一次经历过网络暴力。女孩比男孩更容易遭受网络暴力，但只有十分之一的学生会向父母或成年人求助。",
           "words": [
             {
               "w": "be likely to do",
@@ -2862,7 +2862,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[43|Cyberbullying brings a lot of influence.]]",
-          "zh": "网络暴力会带来很大的负面影响。",
+          "zh": "网络暴力会带来很多影响。",
           "words": [
             {
               "w": "influence",
@@ -2874,7 +2874,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "People might start to feel nervous and unsafe about what people say to them. They may feel isolated (被孤立的) from the people they love and trust.",
-          "zh": "人们可能会因为别人的言论开始感到紧张和缺乏安全感，可能会觉得自己被亲爱和信任的人孤立。",
+          "zh": "人们可能会因为别人对他们说的话而开始感到紧张、没有安全感。他们可能会觉得自己被所爱和信任的人孤立了。",
           "words": [
             {
               "w": "isolated",
@@ -2886,7 +2886,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Sometimes, cyberbullying will lead to self-harm when people feel they can't get away.",
-          "zh": "有时，当人们觉得无处可逃时，网络暴力甚至会导致自我伤害。",
+          "zh": "有时，当人们觉得无处可逃时，网络暴力会导致自我伤害。",
           "words": [
             {
               "w": "self-harm",
@@ -2904,13 +2904,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[44|Why not start with not caring about the wrong things others say to you?]]",
-          "zh": "何不从不在意别人对你的恶意言论开始呢？",
+          "zh": "何不从不在意别人对你说的不对的话开始呢？",
           "words": []
         },
         {
           "para": 4,
           "en": "You can also use block sender technology (屏蔽技术) to prevent the bad ones from finding you again.",
-          "zh": "你也可以使用屏蔽发送者技术，防止施暴者再次找到你。",
+          "zh": "你也可以使用屏蔽发送者技术，防止坏人再次找到你。",
           "words": [
             {
               "w": "prevent ... from doing",
@@ -2935,6 +2935,12 @@ window.JINAN_PAPERS.push({
           "para": 4,
           "en": "Telling trusted adults or your school will be a good choice.",
           "zh": "告诉值得信赖的成年人或学校会是个好选择。",
+          "words": []
+        },
+        {
+          "para": 4,
+          "en": "Remember there is always someone like them willing to help you.",
+          "zh": "请记住，总有像他们一样的人愿意帮助你。",
           "words": [
             {
               "w": "be willing to do",
@@ -2942,12 +2948,6 @@ window.JINAN_PAPERS.push({
               "zh": "愿意做某事"
             }
           ]
-        },
-        {
-          "para": 4,
-          "en": "Remember there is always someone like them willing to help you.",
-          "zh": "请记住，总有像他们一样的人愿意帮助你。",
-          "words": []
         },
         {
           "para": 4,
@@ -3907,13 +3907,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "That's why his mother asked him to take the [[52|bus]] this year.\"",
-          "zh": "正因如此，今年妈妈让他坐公交车去上学。",
+          "zh": "这就是为什么今年妈妈让他坐公交车。",
           "words": []
         },
         {
           "para": 1,
           "en": "You'd better not sit there with your headphones on,\" she told him.",
-          "zh": "“你最好别戴着耳机干坐在那儿。”妈妈嘱咐他。",
+          "zh": "“你最好别戴着耳机坐在那儿。”妈妈嘱咐他。",
           "words": [
             {
               "w": "headphones",
@@ -3937,19 +3937,20 @@ window.JINAN_PAPERS.push({
               "w": "the moment",
               "pos": "conj.",
               "zh": "一……就……"
-            },
-            {
-              "w": "be lost in",
-              "pos": "phr.",
-              "zh": "沉浸于；陶醉于"
             }
           ]
         },
         {
           "para": 2,
           "en": "He was soon lost in a song of his favorite band, the Blue-Bob.",
-          "zh": "很快，他便沉浸在自己最喜欢的乐队“蓝鲍勃”的歌声中。",
-          "words": []
+          "zh": "很快，他便沉浸在自己最喜欢的乐队“蓝鲍勃”的一首歌里。",
+          "words": [
+            {
+              "w": "be lost in",
+              "pos": "phr.",
+              "zh": "沉浸于；陶醉于"
+            }
+          ]
         },
         {
           "para": 2,
@@ -3996,7 +3997,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "\"Uh, no,\" Bruce's face turned red, \"That wasn't me.\"",
-          "zh": "“呃，没、没有，”布鲁斯脸一红，“那不是我。”",
+          "zh": "“呃，没有，”布鲁斯脸一红，“那不是我。”",
           "words": [
             {
               "w": "turn red",
@@ -4026,19 +4027,19 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Maybe he also loves the Blue-Bob.",
-          "zh": "“也许他也喜欢‘蓝鲍勃’乐队，也许他只是想表示友好呢。”",
+          "zh": "“也许他也喜欢‘蓝鲍勃’乐队。",
           "words": []
         },
         {
           "para": 5,
           "en": "Maybe he was just being [[59|friendly]],\"he thought.",
-          "zh": "他暗自思忖。",
+          "zh": "也许他只是想表示友好，”他想。",
           "words": []
         },
         {
           "para": 5,
           "en": "So when they saw each other on the bus the next day, Bruce managed to [[60|wear]] a smile on his face.",
-          "zh": "于是，第二天在公交车上再次见到彼此，布鲁斯努力在脸上挤出一丝微笑。",
+          "zh": "所以，第二天他们在公交车上见到彼此时，布鲁斯设法在脸上露出了微笑。",
           "words": [
             {
               "w": "manage to do sth.",
@@ -4055,7 +4056,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "\"Hi, Bruce,\" Mike said.\" I can hear your [[61|music]] every day, and you have such a good taste.\"",
-          "zh": "“嗨，布鲁斯，”迈克打招呼道，“我每天都能听到你放的音乐，你的品位真不错。”",
+          "zh": "“嗨，布鲁斯，”迈克打招呼道，“我每天都能听到你的音乐，你的品位真不错。”",
           "words": [
             {
               "w": "have a good taste",
@@ -4067,7 +4068,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Bruce's eyes lit up.\"",
-          "zh": "布鲁斯眼前一亮。",
+          "zh": "布鲁斯的眼睛亮了起来。",
           "words": [
             {
               "w": "light up",
@@ -4139,7 +4140,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 10,
           "en": "I must tell Mom how I [[65|met]] Mike and we had the best time... with headphones on,\" he smiled to himself.",
-          "zh": "“我一定要告诉妈妈我是怎么认识迈克的，而且我们还戴着耳机度过了最棒的时光。”他会心地对自己笑了。",
+          "zh": "“我一定要告诉妈妈我是怎么认识迈克的，而且我们还戴着耳机度过了最棒的时光。”他暗自笑了。",
           "words": []
         }
       ]
@@ -4209,7 +4210,7 @@ window.JINAN_PAPERS.push({
               "develop v. 研发；开发"
             ]
           },
-          "stemZh": "一家名为帕博科（Paboco）的公司一直与多家大企业合作开发纸瓶。"
+          "stemZh": "______名为帕博科（Paboco）的公司一直与多家大企业合作开发纸瓶。"
         },
         {
           "id": "67",
@@ -4232,7 +4233,7 @@ window.JINAN_PAPERS.push({
               "recycle v. 回收利用"
             ]
           },
-          "stemZh": "或许最重要的是它们易于回收利用。"
+          "stemZh": "或许______ (important) 是它们易于回收利用。"
         },
         {
           "id": "68",
@@ -4255,7 +4256,7 @@ window.JINAN_PAPERS.push({
               "keep ... from leaking 防止渗漏"
             ]
           },
-          "stemZh": "显然，最大的挑战之一是防止纸瓶渗漏。"
+          "stemZh": "显然，最大的______ (challenge) 之一是防止纸瓶渗漏。"
         },
         {
           "id": "69",
@@ -4278,7 +4279,7 @@ window.JINAN_PAPERS.push({
               "make sure 确保"
             ]
           },
-          "stemZh": "瓶子内部需要一层特殊内衬，以确保液体不会渗出。"
+          "stemZh": "瓶子内部______ (need) 一层特殊内衬，以确保液体不会渗出。"
         },
         {
           "id": "70",
@@ -4302,7 +4303,7 @@ window.JINAN_PAPERS.push({
               "recycling program 回收项目"
             ]
           },
-          "stemZh": "尽管制瓶商或许声称这种内衬可以拆下回收，但许多回收项目并没有合适的机器来处理这些内衬。"
+          "stemZh": "______制瓶商或许声称这种内衬可以拆下回收，但许多回收项目并没有合适的机器 (71) ______ (deal) 这些内衬。"
         },
         {
           "id": "71",
@@ -4324,7 +4325,7 @@ window.JINAN_PAPERS.push({
               "deal with 处理；应对"
             ]
           },
-          "stemZh": "许多回收项目并没有合适的机器来处理这些内衬。"
+          "stemZh": "(70) ______制瓶商或许声称这种内衬可以拆下回收，但许多回收项目并没有合适的机器______ (deal) 这些内衬。"
         },
         {
           "id": "72",
@@ -4347,7 +4348,7 @@ window.JINAN_PAPERS.push({
               "fiber n. 纤维"
             ]
           },
-          "stemZh": "丹麦一家名为嘉士伯的啤酒公司正与帕博科合作研发一种名为“绿色纤维瓶”的纸瓶。"
+          "stemZh": "丹麦一家名为嘉士伯（Carlsberg）的啤酒公司正与帕博科合作______一种名为“绿色纤维瓶”的纸瓶。"
         },
         {
           "id": "73",
@@ -4371,7 +4372,7 @@ window.JINAN_PAPERS.push({
               "over time 随时间推移"
             ]
           },
-          "stemZh": "该公司希望未来能使用一种随时间推移可自然降解的“生物塑料”。"
+          "stemZh": "该公司希望未来能使用一种随时间推移可______ (natural) 降解的“生物塑料”。"
         },
         {
           "id": "74",
@@ -4394,7 +4395,7 @@ window.JINAN_PAPERS.push({
               "be made of 由……制成"
             ]
           },
-          "stemZh": "到目前为止，英国的 Frugalpac 公司已经打造出由再生纸制成的纸瓶，因此无需砍伐树木。"
+          "stemZh": "到目前为止，英国的 Frugalpac 公司______ (create) 由再生纸制成的纸瓶，因此无需砍伐树木。"
         },
         {
           "id": "75",
@@ -4417,14 +4418,14 @@ window.JINAN_PAPERS.push({
               "store shelf 商店货架"
             ]
           },
-          "stemZh": "但随着如此多的企业朝着同一目标共同努力，我们在不久的将来将会在商店货架上看到更多纸质瓶子。"
+          "stemZh": "但随着如此多的企业朝着同一目标共同努力，我们在不久的将来______ (see) 商店货架上有更多纸瓶。"
         }
       ],
       "translation": [
         {
           "para": 1,
           "en": "Several large companies have begun creating paper bottles to replace glass and plastic ones.",
-          "zh": "几家大型企业已开始研发纸质瓶子，以替代玻璃瓶和塑料瓶。",
+          "zh": "几家大型企业已开始制作纸瓶，以替代玻璃瓶和塑料瓶。",
           "words": [
             {
               "w": "replace",
@@ -4500,7 +4501,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[70|Though]] bottle makers may say this liner can be removed and recycled, many recycling programs don't have the right machines [[71|to deal]] with these liners.",
-          "zh": "尽管制瓶商或许声称这种内衬可以拆下回收，但许多回收项目并没有合适的机器来处理这类内衬。",
+          "zh": "尽管制瓶商或许声称这种内衬可以拆下回收，但许多回收项目并没有合适的机器来处理这些内衬。",
           "words": [
             {
               "w": "remove",
@@ -4553,7 +4554,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Most paper bottles use wood pulp (木浆). That could lead to the loss of forests.",
-          "zh": "大多数纸瓶使用木浆制成，这可能会导致森林资源流失。",
+          "zh": "大多数纸瓶使用木浆制成，这可能会导致森林减少。",
           "words": [
             {
               "w": "lead to",
@@ -4588,7 +4589,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "But with so many companies working towards the same goal, we [[75|will see]] more paper bottles on store shelves in the near future.",
-          "zh": "但随着如此多的企业朝着同一目标共同努力，我们在不久的将来必将在商店货架上看到更多纸质瓶子。",
+          "zh": "但随着如此多的企业朝着同一目标共同努力，我们在不久的将来将会看到商店货架上有更多纸瓶。",
           "words": [
             {
               "w": "work towards",
@@ -4982,7 +4983,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "In our growth, many touching moments warm our hearts. The one I will never forget happened on a rainy evening last autumn.",
-          "zh": "在我们的成长过程中，许多动人的瞬间温暖着我们的心田。最令我难以忘怀的那一次，发生在去年秋天的一个雨夜。",
+          "zh": "在我们的成长过程中，许多动人的瞬间温暖着我们的心田。我永远不会忘记的那一次，发生在去年秋天的一个雨夜。",
           "words": [
             {
               "w": "touching",
@@ -4999,7 +5000,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "That day, I got a bad grade in math and felt upset. Worse still, heavy rain poured down after school, and I had no umbrella.",
-          "zh": "那天，我数学考砸了，心里十分沮丧。更糟的是，放学后倾盆大雨倾泻而下，我却没带伞。",
+          "zh": "那天，我数学得了个很差的分数，心里很沮丧。更糟的是，放学后倾盆大雨倾泻而下，我却没带伞。",
           "words": [
             {
               "w": "worse still",
@@ -5033,7 +5034,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Along the way, she comforted me and promised to help me review math.",
-          "zh": "一路上，她不断安慰我，还答应帮我复习数学。",
+          "zh": "一路上，她安慰我，还答应帮我复习数学。",
           "words": [
             {
               "w": "comfort",
@@ -5050,7 +5051,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Her kindness touched me deeply. Since then, I have become more confident and learned to pass warmth on to others in need.",
-          "zh": "她的善意深深打动了我。从那以后，我变得更加自信，也学会了把这份温暖传递给需要帮助的人。",
+          "zh": "她的善意深深打动了我。从那以后，我变得更加自信，也学会了把温暖传递给需要帮助的人。",
           "words": [
             {
               "w": "pass ... on to",

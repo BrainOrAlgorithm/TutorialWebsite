@@ -123,7 +123,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "选出你所听到的句子。",
           "optionsZh": {
-            "A": "车没来。",
+            "A": "汽车不来了。",
             "B": "你没接电话。",
             "C": "这没什么大不了的。"
           }
@@ -392,7 +392,7 @@ window.JINAN_PAPERS.push({
               "come back from 从……回来"
             ]
           },
-          "stemZh": "两位说话人是什么关系？",
+          "stemZh": "这两位说话人是谁？",
           "optionsZh": {
             "A": "母子。",
             "B": "医生和护士。",
@@ -473,7 +473,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "埃里克正在做什么？",
           "optionsZh": {
             "A": "做报告。",
-            "B": "进行访谈交流。",
+            "B": "进行谈话。",
             "C": "上课。"
           }
         },
@@ -513,7 +513,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "为了保护环境。",
             "B": "为了去野餐。",
-            "C": "为了号召志愿者。"
+            "C": "为了召集志愿者。"
           }
         },
         {
@@ -664,7 +664,7 @@ window.JINAN_PAPERS.push({
               "catch one's eyes 吸引某人的目光"
             ]
           },
-          "stemZh": "讲述者和史蒂文是什么关系？",
+          "stemZh": "讲述者和史蒂文分别是什么人？",
           "optionsZh": {
             "A": "母子。",
             "B": "师生。",
@@ -822,7 +822,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "是什么让史蒂文如此成功？",
           "optionsZh": {
-            "A": "好心的父母。",
+            "A": "友善的父母。",
             "B": "讲述者的帮助。",
             "C": "勤奋努力。"
           }
@@ -1532,7 +1532,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Before I left for summer school on a Monday, my mom and I arranged (安排) where she would pick me up.",
-          "zh": "周一我去上暑期学校之前，我和妈妈约定了她来接我的地点。",
+          "zh": "某个星期一，我去上暑期学校之前，我和妈妈约定了她来接我的地点。",
           "words": [
             {
               "w": "arrange",
@@ -1544,7 +1544,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I asked her to try her best to come on time because she's usually late.",
-          "zh": "我请她尽量准时来，因为她平时总是迟到。",
+          "zh": "我请她尽量准时来，因为她通常会迟到。",
           "words": []
         },
         {
@@ -1574,19 +1574,19 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "For the first two days, she was usually around five to ten minutes late to pick me up.",
-          "zh": "头两天，她接我时通常会迟到五到十分钟。",
+          "zh": "头两天，她接我时通常会迟到大约五到十分钟。",
           "words": []
         },
         {
           "para": 3,
           "en": "On the third day, it was cloudy, windy and cold and of course my mom was late.",
-          "zh": "第三天，天气多云、刮风又寒冷，妈妈果然又迟到了。",
+          "zh": "第三天，天气多云、刮风又寒冷，当然，妈妈也迟到了。",
           "words": []
         },
         {
           "para": 3,
           "en": "I stood shivering and waiting for 20 minutes, then I got a cold.",
-          "zh": "我冻得发抖等了二十分钟，结果感冒了。",
+          "zh": "我站在那里，一边发抖一边等了二十分钟，然后我就感冒了。",
           "words": [
             {
               "w": "shiver",
@@ -1598,13 +1598,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "I wondered if she got into a car accident.",
-          "zh": "我心里直犯嘀咕，不知道她是不是出了车祸。",
+          "zh": "我心想，她是不是出了车祸。",
           "words": []
         },
         {
           "para": 3,
           "en": "When she arrived, I ran to the car for warmth.",
-          "zh": "等她终于赶到时，我赶紧跑进车里取暖。",
+          "zh": "她到了以后，我跑向车子去取暖。",
           "words": [
             {
               "w": "warmth",
@@ -1622,7 +1622,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "After going through a week without my cellphone, I learned how to be more patient (有耐心的) and I realized that cellphones and other things are making us less patient.",
-          "zh": "经历了一周没有手机的日子后，我学会了如何更有耐心，并且意识到手机和其他事物正在让我们变得越来越没耐心。",
+          "zh": "经历了一周没有手机的日子后，我学会了如何更有耐心，并且意识到手机和其他事物正在让我们变得更没有耐心。",
           "words": [
             {
               "w": "go through",
@@ -1904,7 +1904,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "When night falls, trunks (后备箱) of private cars are turned into special mobile stalls (可移动摊位) on the street.",
-          "zh": "夜幕降临时，私家车的后备箱在街头摇身一变，成了别具一格的可移动摊位。",
+          "zh": "夜幕降临时，私家车的后备箱在街上被变成了特别的可移动摊位。",
           "words": [
             {
               "w": "trunk",
@@ -1921,7 +1921,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "They sell everything from drinks to clothes at good prices.",
-          "zh": "它们售卖从饮品到服饰等各类物美价廉的商品。",
+          "zh": "它们以实惠的价格售卖从饮料到衣服的各种东西。",
           "words": [
             {
               "w": "at good prices",
@@ -1946,13 +1946,7 @@ window.JINAN_PAPERS.push({
           "para": 2,
           "en": "Those who sell things at the stalls are mostly young people.",
           "zh": "在摊位上卖东西的主要是年轻人。",
-          "words": [
-            {
-              "w": "stallholder",
-              "pos": "n.",
-              "zh": "摊主"
-            }
-          ]
+          "words": []
         },
         {
           "para": 2,
@@ -1963,6 +1957,11 @@ window.JINAN_PAPERS.push({
               "w": "out of interest",
               "pos": "phr.",
               "zh": "出于兴趣"
+            },
+            {
+              "w": "stallholder",
+              "pos": "n.",
+              "zh": "摊主"
             }
           ]
         },
@@ -2005,7 +2004,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "But young people can't expect to make a lot of money from the business because the number would <u>fluctuate</u>.",
-          "zh": "不过，年轻人不能指望靠这门生意赚大钱，因为销量会大幅波动。",
+          "zh": "不过，年轻人不能指望靠这门生意赚大钱，因为这个数量会波动。",
           "words": [
             {
               "w": "fluctuate",
@@ -2028,7 +2027,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "And when the weather is bad, the stallholder can't even go out to the market.",
-          "zh": "而且遇到坏天气时，摊主甚至根本无法出摊。",
+          "zh": "而且遇到坏天气时，摊主甚至没法出门去集市。",
           "words": []
         },
         {
@@ -2040,7 +2039,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "As the food sold there is mostly fast food, no one knows for sure whether it is safe.",
-          "zh": "由于那里卖的食物大多是快餐，没人能确定它是否安全卫生。",
+          "zh": "由于那里卖的食物大多是快餐，没人能确定它是否安全。",
           "words": []
         },
         {
@@ -2187,7 +2186,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "关于大连中国导盲犬培训基地，我们知道什么？",
           "optionsZh": {
             "A": "它的服务覆盖了许多地区。",
-            "B": "它专门训练流浪狗。",
+            "B": "它训练流浪狗。",
             "C": "来自那里的 400 只狗正在服役。",
             "D": "王靖宇辞掉工作创立了它。"
           }
@@ -2274,10 +2273,10 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "哪只狗可能是一只优秀的导盲犬？",
           "optionsZh": {
-            "A": "Kiwi，一只从不拒绝任何食物的善良小狗。",
-            "B": "Coconut，一只讨厌当导盲犬的快乐小狗。",
-            "C": "Cooper，一只通过所有导盲犬测试的安静小狗。",
-            "D": "Kimi，一只喜欢导盲犬角色的好奇小狗。"
+            "A": "Kiwi，一只从不拒绝任何食物的善良的狗。",
+            "B": "Coconut，一只讨厌当导盲犬的快乐的狗。",
+            "C": "Cooper，一只通过所有导盲犬测试的安静的狗。",
+            "D": "Kimi，一只喜欢导盲犬角色的好奇的狗。"
           }
         },
         {
@@ -2320,7 +2319,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "我们乐于助人的家庭",
             "B": "引领前路的狗狗",
-            "C": "动物眼中的世界",
+            "C": "动物看世界",
             "D": "成为一名导盲犬训导员"
           }
         }
@@ -2341,7 +2340,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "For the past seven years, her guide dog Daimeng has been with her everywhere, whether she is at work or doing daily activities.",
-          "zh": "在过去的七年里，无论她是工作还是进行日常活动，她的导盲犬呆萌一直陪伴在她身旁，形影不离。",
+          "zh": "在过去的七年里，无论许建是在工作还是在进行日常活动，她的导盲犬呆萌走到哪儿都一直陪着她。",
           "words": [
             {
               "w": "guide dog",
@@ -2370,7 +2369,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Xu got Daimeng from the China Guide Dog Training Center in Dalian, Liaoning Province.",
-          "zh": "许建是从位于辽宁大连的中国导盲犬培训基地领养到呆萌的。",
+          "zh": "许建是从位于辽宁大连的中国导盲犬培训基地得到呆萌的。",
           "words": [
             {
               "w": "province",
@@ -2434,7 +2433,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "A good guide dog should not be too curious (好奇的), excitable, or shy since these personalities might cause trouble when they are working.",
-          "zh": "一只优秀的导盲犬不能过于好奇、容易兴奋或害羞，因为这些性格特征可能会在它们工作时引发麻烦。",
+          "zh": "一只优秀的导盲犬不应该过于好奇、容易兴奋或害羞，因为这些性格特征可能会在它们工作时引发麻烦。",
           "words": [
             {
               "w": "curious",
@@ -2451,7 +2450,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "A volunteer named Sun has raised four puppies since 2019.",
-          "zh": "一位姓孙的志愿者自 2019 年以来已经寄养了四只幼犬。",
+          "zh": "一位姓孙的志愿者自 2019 年以来已经养育了四只幼犬。",
           "words": []
         },
         {
@@ -2463,13 +2462,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "She has to follow the center's rules, like feeding them in a certain way and teaching them not to eat food when they shouldn't.",
-          "zh": "她必须遵守基地的规定，比如按特定方式喂食，并教它们在不该吃东西的时候拒食。",
+          "zh": "她必须遵守基地的规定，比如按特定方式喂食，并教它们在不该吃东西的时候不去吃。",
           "words": []
         },
         {
           "para": 3,
           "en": "She also helps them walk on special roads for visually impaired people so that they can learn to keep them safe.",
-          "zh": "她还会带它们在盲道上行走，以便它们学会保护视力受损者的安全。",
+          "zh": "她还帮助它们在专供视力受损者使用的盲道上行走，以便它们学会保护视力受损者的安全。",
           "words": []
         },
         {
@@ -2493,7 +2492,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "If they can't be guide dogs or are too old, they are often taken in as pets by the trainers, the people who raised them, or volunteers.",
-          "zh": "如果它们无法担任导盲犬或者年纪太大了，通常会由训导员、寄养人或志愿者收养为宠物。",
+          "zh": "如果它们无法担任导盲犬或者年纪太大了，通常会由训导员、养育过它们的人或志愿者收养为宠物。",
           "words": [
             {
               "w": "take in",
@@ -2838,7 +2837,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "[[41|It is popular both at home and abroad (国外).]]",
-          "zh": "它在国内外都大受欢迎。",
+          "zh": "它在国内外都很受欢迎。",
           "words": []
         },
         {
@@ -2879,7 +2878,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They work together to stop a plan that puts their families and the Dragon Tribe (族) in danger.",
-          "zh": "他们携手阻止了一个让彼此家人和龙族陷入危险的阴谋。",
+          "zh": "他们携手阻止了一个让彼此家人和龙族陷入危险的计划。",
           "words": [
             {
               "w": "in danger",
@@ -2891,12 +2890,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The movie shocks people all over the world because of the interesting story and exciting action scenes.",
-          "zh": "这部电影凭借精彩的故事和震撼的动作场面惊艳了全世界观众。",
+          "zh": "这部电影让全世界的人都感到震惊，因为它的故事有趣，动作场面激动人心。",
           "words": [
             {
               "w": "shock",
               "pos": "v.",
-              "zh": "使震惊；惊艳"
+              "zh": "使震惊"
             },
             {
               "w": "action scene",
@@ -2908,7 +2907,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Max from Russia said online, \"The sea monsters attacking Chen Tang Guan is really amazing.\" Rachel from the US told Cover News, \"The movie told me that power (力量) is not just about being strong, but also about never giving up.\"",
-          "zh": "来自俄罗斯的马克斯在网上留言：“海怪袭击陈塘关的场面太震撼了。”来自美国的蕾切尔告诉封面新闻：“这部电影告诉我，力量不仅仅在于强大，更在于永不放弃。”",
+          "zh": "来自俄罗斯的马克斯在网上留言：“海怪袭击陈塘关的场面真的太惊人了。”来自美国的蕾切尔告诉封面新闻：“这部电影告诉我，力量不仅仅在于强大，也在于永不放弃。”",
           "words": [
             {
               "w": "give up",
@@ -2926,7 +2925,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Some foreigners can't understand parts of the movie because of Chinese mythology. [[44|But they are interested in the movie's cultural meanings.]] They ask questions about why Ne Zha's teacher rides a pig and what \"Heavenly Tribulation (天劫)\" means.",
-          "zh": "由于涉及中国神话，一些外国人无法完全理解电影中的某些情节。但他们对电影蕴含的文化意义非常感兴趣。他们会发问：为什么哪吒的师父骑着一头猪？“天劫”又是什么意思？",
+          "zh": "由于涉及中国神话，一些外国人看不懂这部电影的某些部分。但他们对电影的文化内涵很感兴趣。他们会问：为什么哪吒的师父骑着一头猪？“天劫”是什么意思？",
           "words": [
             {
               "w": "cultural meaning",
@@ -2950,13 +2949,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Many start to learn more about Chinese mythology.",
-          "zh": "许多人开始深入了解中国神话。",
+          "zh": "许多人开始更多地了解中国神话。",
           "words": []
         },
         {
           "para": 5,
           "en": "[[45|Some even see it as a way to study Chinese culture.]]",
-          "zh": "一些人甚至将其视为学习中国文化的途径。",
+          "zh": "一些人甚至把它当作学习中国文化的途径。",
           "words": []
         },
         {
@@ -4067,7 +4066,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "After that, whenever he felt worried, he would listen to white noise with his headphones.",
-          "zh": "从那以后，每当他感到焦虑时，就会戴上耳机听白噪音。",
+          "zh": "从那以后，每当他感到担心时，就会戴上耳机听白噪音。",
           "words": [
             {
               "w": "headphones",
@@ -4169,7 +4168,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "\"He always does this, Mom!\" Frank shouted. \"I'll have a math test...and...and I had a bad dream....\" Frank stopped [[62|shouting]].",
-          "zh": "“他总是这样，妈妈！”弗兰克喊道，“我马上要考数学……而且……而且我昨晚做了噩梦……”弗兰克停止了喊叫。",
+          "zh": "“他总是这样，妈妈！”弗兰克喊道，“我马上要考数学……而且……而且我做了一个噩梦……”弗兰克停止了喊叫。",
           "words": []
         },
         {
@@ -4229,7 +4228,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "\"OK, I'm sorry too,\" said Andy and they all smiled.",
-          "zh": "“好的，我也对不起。”安迪说，大家全都露出了笑容。",
+          "zh": "“好的，我也很抱歉。”安迪说，大家全都露出了笑容。",
           "words": [
             {
               "w": "smile",
@@ -4288,7 +4287,7 @@ window.JINAN_PAPERS.push({
               "for a long time 很长一段时间"
             ]
           },
-          "stemZh": "去年我意识到，我已经很长一段时间没有和家人以外的任何人说过话了。"
+          "stemZh": "去年我意识到，我已经有______很长一段时间没有和家人以外的任何人说过话了。"
         },
         {
           "id": "67",
@@ -4310,7 +4309,7 @@ window.JINAN_PAPERS.push({
               "leave one's job 辞职"
             ]
           },
-          "stemZh": "二十多岁末期，当我辞去工作写一本书时，我觉得自己很幸运。"
+          "stemZh": "我快三十岁时______(leave)工作去写一本书，那时我觉得自己很幸运。"
         },
         {
           "id": "68",
@@ -4333,7 +4332,7 @@ window.JINAN_PAPERS.push({
               "what to wear 穿什么"
             ]
           },
-          "stemZh": "再也不用清晨早起，也再也不用操心上班该穿什么。"
+          "stemZh": "再也不用清晨早起，也再也不用操心上班该______(wear)什么。"
         },
         {
           "id": "69",
@@ -4355,7 +4354,7 @@ window.JINAN_PAPERS.push({
               "stay in bed 待在床上"
             ]
           },
-          "stemZh": "我可以在床上一直待到下午晚些时候。"
+          "stemZh": "我可以在床上一直______(stay)到下午晚些时候。"
         },
         {
           "id": "70",
@@ -4377,7 +4376,7 @@ window.JINAN_PAPERS.push({
               "daily life 日常生活"
             ]
           },
-          "stemZh": "但有一天，在我正在写作的时候，我开始反思自己的日常生活。"
+          "stemZh": "但有一天，在我______(write)的时候，我开始思考自己的日常生活。"
         },
         {
           "id": "71",
@@ -4400,7 +4399,7 @@ window.JINAN_PAPERS.push({
               "alone adj./adv. 独自"
             ]
           },
-          "stemZh": "我原以为自己和身边的每个人依然很亲近，但事实上我感到既无聊又孤独。"
+          "stemZh": "我原以为自己和身边的每个人依然很亲近，但事实上我感到既无聊又______(alone)。"
         },
         {
           "id": "72",
@@ -4422,7 +4421,7 @@ window.JINAN_PAPERS.push({
               "keep away from 远离……"
             ]
           },
-          "stemZh": "我第一次决定远离枯燥的生活，重新外出工作。"
+          "stemZh": "我头一次决定远______这种枯燥的生活，重新外出工作。"
         },
         {
           "id": "73",
@@ -4444,7 +4443,7 @@ window.JINAN_PAPERS.push({
               "a few 几个；一些（修饰可数名词复数）"
             ]
           },
-          "stemZh": "我打电话给几位同样居家办公的朋友，问他们是否愿意加入我。"
+          "stemZh": "我打电话给几位同样居家办公的______(friend)，问他们是否愿意加入我。"
         },
         {
           "id": "74",
@@ -4466,7 +4465,7 @@ window.JINAN_PAPERS.push({
               "feel better about oneself 对自己感觉更好"
             ]
           },
-          "stemZh": "我们每个人都发现，现在我们重新爱上了去上班的日常节奏，对自己的感觉也更好了。"
+          "stemZh": "我们每个人都发现，现在我们重新爱上了按部就班去上班的日常节奏，对______(we)的感觉也更好了。"
         },
         {
           "id": "75",
@@ -4488,7 +4487,7 @@ window.JINAN_PAPERS.push({
               "make a big difference 产生很大影响"
             ]
           },
-          "stemZh": "这一改变给我们的生活带来了巨大的影响。"
+          "stemZh": "这一改变给我们的生活带来了巨大的______(different)。"
         }
       ],
       "translation": [
@@ -4507,7 +4506,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "When I [[67|left]] my job in my late twenties to write a book, I thought I was lucky.",
-          "zh": "二十多岁末期，当我辞去工作专心写一本书时，我还觉得自己很幸运。",
+          "zh": "我快三十岁时辞去工作去写一本书，那时我觉得自己很幸运。",
           "words": [
             {
               "w": "in one's late twenties",
@@ -4525,7 +4524,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "I could [[69|stay]] in my bed until late afternoon. I could wake up when I felt like it and enjoy my coffee.",
-          "zh": "我可以在床上一直待到下午晚些时候，想什么时候醒就什么时候醒，悠闲地享用我的咖啡。",
+          "zh": "我可以在床上一直待到下午晚些时候，想什么时候醒就什么时候醒，享用我的咖啡。",
           "words": [
             {
               "w": "feel like doing",
@@ -4537,7 +4536,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "But one day, while I [[70|was writing]], I started to think about my daily life.",
-          "zh": "但有一天，在我正在写作的时候，我开始反思自己的日常生活。",
+          "zh": "但有一天，在我正在写作的时候，我开始思考自己的日常生活。",
           "words": [
             {
               "w": "daily life",
@@ -4555,7 +4554,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I thought I was still close to everyone around me, but in fact I felt bored and [[71|lonely]].",
-          "zh": "我原以为自己和身边的每个人依然保持着紧密联系，但事实上我感到既无聊又孤独。",
+          "zh": "我原以为自己和身边的每个人依然很亲近，但事实上我感到既无聊又孤独。",
           "words": [
             {
               "w": "lonely",
@@ -4567,7 +4566,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "As a result, I became more afraid being out in the world.",
-          "zh": "结果，我变得越来越害怕走出家门面对外面的世界。",
+          "zh": "结果，我变得更害怕到外面的世界里去。",
           "words": [
             {
               "w": "as a result",
@@ -5022,7 +5021,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "I'm sorry to hear that you had such a terrible day. Don't worry, as everyone has bad days sometimes. Here is some advice for you.",
-          "zh": "听到你今天过得如此糟糕，我很难过。别太担心，因为每个人有时都会遇到不顺心的日子。这里有一些给你的建议。",
+          "zh": "听到你今天过得如此糟糕，我很难过。别担心，因为每个人有时都会遇到不顺心的日子。这里有一些给你的建议。",
           "words": [
             {
               "w": "I'm sorry to hear that...",

@@ -118,7 +118,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "埃米莉把她的旧东西带去哪里？",
           "optionsZh": {
             "A": "二手商店。",
-            "B": "免费回收网（Freecycle）。",
+            "B": "Freecycle 网站。",
             "C": "友善之墙。",
             "D": "慈善商店。"
           }
@@ -297,6 +297,12 @@ window.JINAN_PAPERS.push({
           "para": 2,
           "en": "We've all got a lot of old things: clothes, shoes, toys, phones and books.",
           "zh": "我们都有很多旧东西：衣服、鞋子、玩具、手机和书。",
+          "words": []
+        },
+        {
+          "para": 2,
+          "en": "What do you do with your old things?",
+          "zh": "你们是怎么处理旧东西的？",
           "words": [
             {
               "w": "do with",
@@ -304,12 +310,6 @@ window.JINAN_PAPERS.push({
               "zh": "处理；处置"
             }
           ]
-        },
-        {
-          "para": 2,
-          "en": "What do you do with your old things?",
-          "zh": "你们是怎么处理旧东西的？",
-          "words": []
         },
         {
           "para": 2,
@@ -441,7 +441,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Now I'm helping at a repair center for electronic products that people don't use anymore.",
-          "zh": "现在我正在一家废旧电子产品维修中心帮忙。",
+          "zh": "现在我正在一家维修中心帮忙，那里修理人们不再使用的电子产品。",
           "words": [
             {
               "w": "repair",
@@ -476,7 +476,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Since it's meaningful to give old things new life, I like helping here.",
-          "zh": "既然赋予旧物新生命很有意义，我很喜欢在这里帮忙。",
+          "zh": "因为赋予旧物新生命很有意义，所以我喜欢在这里帮忙。",
           "words": [
             {
               "w": "meaningful",
@@ -821,7 +821,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Mom noticed that Frances never invited anyone into their rooms.",
-          "zh": "妈妈注意到弗朗西斯从不邀请任何人进她们家。",
+          "zh": "妈妈注意到弗朗西斯从不邀请任何人进他们的房间。",
           "words": [
             {
               "w": "invite",
@@ -881,7 +881,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Frances seemed very <u>thrilled</u>.",
-          "zh": "弗朗西斯看起来非常开心激动。",
+          "zh": "弗朗西斯看起来非常激动。",
           "words": [
             {
               "w": "thrilled",
@@ -951,7 +951,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "But then her mother decided they were moving back to Ireland.",
-          "zh": "后来她妈妈决定举家搬回爱尔兰。",
+          "zh": "但后来她妈妈决定举家搬回爱尔兰。",
           "words": []
         },
         {
@@ -1306,7 +1306,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Is there a way to quickly recall information just before taking an exam?",
-          "zh": "有没有办法在考试前迅速回忆起信息？",
+          "zh": "有没有办法就在考试之前迅速回忆起信息？",
           "words": [
             {
               "w": "recall",
@@ -1401,7 +1401,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "This suggests that the connection between the concepts (概念) of time and space is important for how our minds form memories.",
-          "zh": "这表明，时间概念与空间概念之间的联系对大脑形成记忆至关重要。",
+          "zh": "这表明，时间概念与空间概念之间的联系对大脑形成记忆很重要。",
           "words": [
             {
               "w": "suggest",
@@ -1706,7 +1706,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "根据文章内容，下列哪一项是正确的？",
           "optionsZh": {
             "A": "世界最丑狗大赛在南非举办。",
-            "B": "“婴儿图式”指丑狗的身体缺陷。",
+            "B": "“婴儿图式”指丑狗的身体问题。",
             "C": "扁脸狗经常有呼吸和眼部问题。",
             "D": "所有“丑萌”动物都生活在非常恶劣的环境中。"
           }
@@ -1775,7 +1775,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Some dogs and other pets are not very good-looking. We might even call them \"ugly.\"",
-          "zh": "有些狗和其他宠物长相并不好看，我们甚至可能叫它们“丑动物”。",
+          "zh": "有些狗和其他宠物长相并不好看，我们甚至可能说它们“丑”。",
           "words": [
             {
               "w": "good-looking",
@@ -1792,7 +1792,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "But these animals can still make us love them.",
-          "zh": "但这些动物依然能让我们喜爱不已。",
+          "zh": "但这些动物依然能让我们喜爱它们。",
           "words": []
         },
         {
@@ -1816,7 +1816,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Experts look at dogs with funny faces, crooked teeth, big eyes, and messy hair. They choose the winner.",
-          "zh": "评委们会观察那些长着滑稽脸庞、歪斜牙齿、大眼睛和凌乱毛发的狗，并评选出获胜者。",
+          "zh": "专家们会观察那些长着滑稽脸庞、歪斜牙齿、大眼睛和凌乱毛发的狗，并评选出获胜者。",
           "words": [
             {
               "w": "crooked",
@@ -1833,7 +1833,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "The dogs in this contest are not beautiful, but they touch the hearts of people who love animals all over the world.",
-          "zh": "参加这项比赛的狗并不漂亮，却触动了世界各地爱宠人士的心。",
+          "zh": "参加这项比赛的狗并不漂亮，却触动了世界各地热爱动物的人们的心。",
           "words": [
             {
               "w": "touch one's heart",
@@ -2038,7 +2038,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 8,
           "en": "So, while big eyes and wrinkly faces on pets can make us happy and smile, we should also think carefully. Is it right to love a pet that might be sick because of how it looks?",
-          "zh": "所以，虽然宠物的大眼睛和满脸褶皱能让我们开心欢笑，但我们也应当审慎思考：仅仅因为外貌而喜爱一只可能深受病痛折磨的宠物，这样做合适吗？",
+          "zh": "所以，虽然宠物的大眼睛和满脸褶皱能让我们开心欢笑，但我们也应当仔细想一想：喜爱一只可能因为自己的长相而生病的宠物，这样做对吗？",
           "words": [
             {
               "w": "wrinkly",
@@ -2107,7 +2107,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "G",
           "text": "That is, how bees or any social animal, including humans, behave in a crowd.",
-          "zh": "也就是说，蜜蜂或包括人类在内的任何群居动物在群体中是如何表现的。"
+          "zh": "也就是说，蜜蜂或包括人类在内的任何群居动物在群体中的行为方式。"
         }
       ],
       "questions": [
@@ -2264,7 +2264,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "[[21|In this way, it encourages them to put more food into their basket.]]",
-          "zh": "通过这种方式，它促使顾客把更多食物放进购物篮里。",
+          "zh": "通过这种方式，它鼓励他们把更多食物放进购物篮里。",
           "words": [
             {
               "w": "basket",
@@ -2330,7 +2330,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[23|People often choose products that are popular with other customers.]]",
-          "zh": "人们往往会选择受其他顾客欢迎的商品。",
+          "zh": "人们经常选择受其他顾客欢迎的商品。",
           "words": []
         },
         {
@@ -3439,7 +3439,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Unfortunately, so many animals have [[32|shorter]] lives than us.",
-          "zh": "不幸的是，许多动物的生命比我们短得多。",
+          "zh": "不幸的是，许多动物的生命比我们短。",
           "words": [
             {
               "w": "unfortunately",
@@ -3451,13 +3451,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "And it seems like we can never get [[33|enough]] days together.",
-          "zh": "我们似乎永远无法拥有足够多的相伴时光。",
+          "zh": "而且我们似乎永远无法拥有足够多的相伴时光。",
           "words": []
         },
         {
           "para": 2,
           "en": "Julia Earheart knows [[34|exactly]] how strong the love for a pet and the pet gives back to its [[35|owners]] can be because she has her own pets.",
-          "zh": "朱莉娅·埃尔哈特深切懂得人们对宠物的爱以及宠物回馈给主人的爱有多深厚，因为她自己也养宠物。",
+          "zh": "朱莉娅·埃尔哈特确切地知道人们对宠物的爱以及宠物回馈给主人的爱有多深厚，因为她自己也养宠物。",
           "words": []
         },
         {
@@ -3502,7 +3502,14 @@ window.JINAN_PAPERS.push({
               "w": "offer to do",
               "pos": "phr.",
               "zh": "主动提出做……"
-            },
+            }
+          ]
+        },
+        {
+          "para": 3,
+          "en": "She photographs these owners and their pets so even when the pet dies, its owner can enjoy every last moment together.",
+          "zh": "她拍下这些主人和宠物的合影，这样即使宠物离世，主人也能享受彼此相伴的每一个最后瞬间。",
+          "words": [
             {
               "w": "photograph",
               "pos": "v.",
@@ -3511,15 +3518,9 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 3,
-          "en": "She photographs these owners and their pets so even when the pet dies, its owner can enjoy every last moment together.",
-          "zh": "她拍下这些主人和宠物的合影，这样即使宠物离世，主人也能珍藏彼此相伴的每一个最后瞬间。",
-          "words": []
-        },
-        {
           "para": 4,
           "en": "And these pictures couldn't be more beautiful but heartbreaking at the same time.",
-          "zh": "这些照片美得动人心弦，同时又令人心碎。",
+          "zh": "而这些照片再美不过了，但同时又令人心碎。",
           "words": [
             {
               "w": "heartbreaking",
@@ -3531,7 +3532,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "\"The shoots can be emotional and difficult, of course,\" Julia said. \"But when you look at the pictures, you can see that [[39|happiness]] is possible even when there isn't much [[40|time]] left.\"",
-          "zh": "“拍摄过程当然充满伤感与不易，”朱莉娅说，“但当你看着这些照片时，你会发现，即使剩下的时间不多，幸福依然是可能的。”",
+          "zh": "“当然，拍摄可能会让人动情，也很艰难，”朱莉娅说，“但当你看着这些照片时，你会发现，即使剩下的时间不多，幸福依然是可能的。”",
           "words": [
             {
               "w": "emotional",
@@ -3549,7 +3550,14 @@ window.JINAN_PAPERS.push({
               "w": "treatment",
               "pos": "n.",
               "zh": "治疗"
-            },
+            }
+          ]
+        },
+        {
+          "para": 5,
+          "en": "Thanks to her, some lucky owners can [[42|treasure]] the final days with their pets so the owners couldn't be more [[43|thankful]].",
+          "zh": "多亏了她，一些幸运的主人得以珍惜与宠物相伴的最后日子，因此主人们感激不尽。",
+          "words": [
             {
               "w": "thanks to",
               "pos": "phr.",
@@ -3563,15 +3571,9 @@ window.JINAN_PAPERS.push({
           ]
         },
         {
-          "para": 5,
-          "en": "Thanks to her, some lucky owners can [[42|treasure]] the final days with their pets so the owners couldn't be more [[43|thankful]].",
-          "zh": "多亏了她，一些幸运的主人得以珍惜与宠物相伴的最后日子，因此主人们感激不尽。",
-          "words": []
-        },
-        {
           "para": 6,
           "en": "\"I won't be able to get to all of them and that's the hardest thing for me,\" Julia said.",
-          "zh": "“我无法照顾到每一个家庭，这对我来说是最艰难的事，”朱莉娅说。",
+          "zh": "“我没法顾及他们所有人，这对我来说是最艰难的事，”朱莉娅说。",
           "words": []
         },
         {
@@ -3698,7 +3700,7 @@ window.JINAN_PAPERS.push({
               "solution n. 解决办法"
             ]
           },
-          "stemZh": "我努力______ (turn) 动脑筋想找出解决办法，但大脑就是转不起来。"
+          "stemZh": "我努力______ (turn) 脑筋想找出解决办法，可大脑这台发动机就是转不起来。"
         },
         {
           "id": "50",
@@ -3798,7 +3800,7 @@ window.JINAN_PAPERS.push({
               "stepping stone 垫脚石"
             ]
           },
-          "stemZh": "从那时起，我______ (come) 逐渐意识到，每一次挫折确实都是通往个人成长的垫脚石。"
+          "stemZh": "而且从那时起，我______ (come) 逐渐意识到，每一次挫折确实都是通往个人成长的垫脚石。"
         },
         {
           "id": "55",
@@ -3843,7 +3845,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "I rushed out of the classroom with great [[46|excitement]] to reach the science lab on time for the final experiment (实验).",
-          "zh": "我满怀激动地冲出教室，想要准时赶到科学实验室参加最后一次实验。",
+          "zh": "我怀着极大的激动冲出教室，想要准时赶到科学实验室参加最后一次实验。",
           "words": [
             {
               "w": "rush out of",
@@ -3860,7 +3862,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "With butterflies in my stomach, I breathed [[47|deeply]], trying to calm down.",
-          "zh": "我心里七上八下，深深地吸了口气，努力让自己平静下来。",
+          "zh": "我心里七上八下，深深地呼吸着，试图让自己平静下来。",
           "words": [
             {
               "w": "calm down",
@@ -3925,7 +3927,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Her kindness [[51|reminded]] me over and over again that mistakes were part [[52|of]] learning.",
-          "zh": "她的善良一次又一次地提醒我，犯错本就是学习的一部分。",
+          "zh": "她的善良一次又一次地提醒我，错误是学习的一部分。",
           "words": [
             {
               "w": "remind",
@@ -3959,7 +3961,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "We all have moments when we feel as if everything is falling apart, but it's those challenges that make us [[53|stronger]] than before.",
-          "zh": "我们每个人都会有感觉一切仿佛崩塌的时刻，但正是那些挑战让我们比从前更加坚强。",
+          "zh": "我们都有觉得一切似乎在崩塌的时刻，但正是那些挑战让我们比以前更坚强。",
           "words": [
             {
               "w": "fall apart",
@@ -3971,7 +3973,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "And since then, I [[54|have come]] to realize that every setback (挫折) is indeed a stepping stone towards personal growth.",
-          "zh": "从那时起，我逐渐意识到，每一次挫折确实都是通往个人成长的垫脚石。",
+          "zh": "而且从那时起，我逐渐意识到，每一次挫折确实都是通往个人成长的垫脚石。",
           "words": [
             {
               "w": "stepping stone",
@@ -3983,7 +3985,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "I [[55|was moved]] by what my teacher did that day.",
-          "zh": "我被老师那天所做的事深深打动了。",
+          "zh": "我被老师那天所做的事打动了。",
           "words": [
             {
               "w": "move",
@@ -4263,7 +4265,7 @@ window.JINAN_PAPERS.push({
               "just now 刚才"
             ]
           },
-          "stemZh": "A：______？\nB：她正在洗碗。",
+          "stemZh": "A：______？\nB：她当时正在洗碗。",
           "sit": {
             "en": "What was Sarah doing just now?",
             "zh": "萨拉刚才正在做什么？",
@@ -4652,7 +4654,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "Both activities help us learn beyond textbooks and grow closer as partners. Let's sign up actively and make this winter holiday unforgettable!",
-            "zh": "这两项活动都能帮助我们在课本之外学习成长，让伙伴之间更加亲密。让我们积极报名，让这个寒假难以忘怀！",
+            "zh": "这两项活动都能帮助我们在课本之外学习，让伙伴之间的关系更加亲密。让我们积极报名参加，让这个寒假难以忘怀！",
             "pattern": "Both activities help us ... Let's ... and make ... + adj.!",
             "note": "收束全文价值并热情号召参与的实用结尾组合。"
           }
@@ -4739,7 +4741,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Both activities help us learn beyond textbooks and grow closer as partners.",
-          "zh": "这两项活动都能帮助我们在课本之外学习成长，让伙伴之间的关系更加亲密。",
+          "zh": "这两项活动都能帮助我们在课本之外学习，让伙伴之间的关系更加亲密。",
           "words": [
             {
               "w": "beyond",

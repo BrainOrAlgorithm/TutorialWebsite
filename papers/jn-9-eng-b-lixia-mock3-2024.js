@@ -905,7 +905,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"Hi, old man,\" he said, \"It's late and I must get home soon.",
-          "zh": "“喂，老人家，”他说，“天色已晚，我必须尽快赶到家。",
+          "zh": "“你好，老人家，”他说，“天色已晚，我必须尽快赶到家。",
           "words": []
         },
         {
@@ -935,7 +935,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "But if you go quickly, it will take a long time and you will not get there until late at night.\"",
-          "zh": "但如果你走得太快，就会花很长时间，直到深夜才能到达那里。”",
+          "zh": "但如果你走得快，就会花很长时间，直到深夜才能到达那里。”",
           "words": [
             {
               "w": "not...until...",
@@ -1221,7 +1221,7 @@ window.JINAN_PAPERS.push({
             "A": "马太累了。",
             "B": "马车太重了。",
             "C": "他走错了路。",
-            "D": "他不停地停下来捡椰子。"
+            "D": "他不停地捡椰子。"
           }
         },
         {
@@ -1300,7 +1300,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Tours below may give an idea to experience China better.",
-          "zh": "下面的旅游线路或许能让你更好地体验中国。",
+          "zh": "下面的旅游线路也许能给你一些更好地体验中国的思路。",
           "words": [
             {
               "w": "experience",
@@ -1324,7 +1324,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Alexandra: Everything is amazing from booking to the trip. Marco is the best guide and he offers great service which makes our trip the best experience. I am happy that my kids could feel the beauty of China.",
-          "zh": "亚历山德拉：从预订到出行一切都棒极了。马可是最好的导游，他提供了周到的服务，使我们的旅程成为最棒的体验。我很高兴孩子们能感受到中国之美。",
+          "zh": "亚历山德拉：从预订到出行一切都棒极了。马可是最好的导游，他提供了非常棒的服务，使我们的旅程成为最棒的体验。我很高兴孩子们能感受到中国之美。",
           "words": [
             {
               "w": "booking",
@@ -1353,7 +1353,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Catherine: My husband and I had an unforgettable time with Helen as our guide. Silk Road is amazing and China is a magical land. This tour helps me learn more history of China. We'll be back!",
-          "zh": "凯瑟琳：在海伦的带领下，我和丈夫度过了一段难忘的时光。丝绸之路令人惊叹，中国是一片神奇的土地。这次旅行帮我了解了更多中国历史。我们还会再来的！",
+          "zh": "凯瑟琳：有海伦做我们的导游，我和丈夫度过了一段难忘的时光。丝绸之路令人惊叹，中国是一片神奇的土地。这次旅行帮我了解了更多中国历史。我们还会再来的！",
           "words": [
             {
               "w": "unforgettable",
@@ -1370,7 +1370,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Panda Time: 5-day Chengdu tour. Get close to pandas and feed them.",
-          "zh": "熊猫时光之旅：5 天成都游。近距离接触大熊猫并亲手喂食它们。",
+          "zh": "熊猫时光之旅：5 天成都游。近距离接触大熊猫并喂它们。",
           "words": [
             {
               "w": "get close to",
@@ -1382,7 +1382,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Megan: I am crazy about pandas. This tour helps me know pandas better and I love China. The tour was planned well. I had a good experience.",
-          "zh": "梅根：我对大熊猫着迷极了。这次旅行帮我更深入地了解大熊猫，我爱中国。行程安排非常周到，我的体验很棒。",
+          "zh": "梅根：我对大熊猫着迷极了。这次旅行帮我更深入地了解大熊猫，我爱中国。行程安排得很好，我的体验很好。",
           "words": [
             {
               "w": "be crazy about",
@@ -1394,13 +1394,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "We also have Natural Wonders, A Taste of China and many other tours for you.",
-          "zh": "我们还为你准备了自然奇观之旅、舌尖上的中国之旅及更多精彩线路。",
+          "zh": "我们还为你准备了自然奇观之旅、舌尖上的中国之旅以及许多其他旅游线路。",
           "words": []
         },
         {
           "para": 5,
           "en": "To know more China tours, click on https://www.chinahighlights.com/",
-          "zh": "如需了解更多中国旅游信息，请点击 https://www.chinahighlights.com/。",
+          "zh": "如需了解更多中国旅游线路，请点击 https://www.chinahighlights.com/。",
           "words": [
             {
               "w": "click on",
@@ -1412,7 +1412,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Start your China tour now and we'll help you make it the best one!",
-          "zh": "现在就开启你的中国之旅，我们将助你收获最棒的体验！",
+          "zh": "现在就开启你的中国之旅，我们会帮你把它变成最棒的一次旅行！",
           "words": []
         }
       ],
@@ -1678,7 +1678,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "So, you go into a store to get a drink.",
-          "zh": "于是，你走进一家商店买了一瓶饮料。",
+          "zh": "于是，你走进一家商店去买饮料。",
           "words": []
         },
         {
@@ -1690,7 +1690,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Customers worldwide buy more than 1.4 trillion bottled drinks a year.",
-          "zh": "全球消费者每年购买超过 1.4 万亿瓶装饮料。",
+          "zh": "全球消费者每年购买超过 1.4 万亿瓶饮料。",
           "words": [
             {
               "w": "worldwide",
@@ -2219,7 +2219,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Now scientists think that there could be a good reason for those so-called \"picky\" eating habits of kids that drive mothers crazy.",
-          "zh": "现在，科学家们认为，那些让妈妈们抓狂的所谓孩子“挑食”习惯背后，可能有一个合理的科学原因。",
+          "zh": "现在，科学家们认为，孩子们那些让妈妈们抓狂的所谓“挑食”习惯，可能有一个充分的理由。",
           "words": [
             {
               "w": "picky",
@@ -2382,7 +2382,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Experts suggest many food dislikes can be overcome with repeated exposure.",
-          "zh": "专家建议，许多对食物的厌恶情绪可以通过反复接触来克服。",
+          "zh": "专家认为，许多对食物的厌恶可以通过反复接触来克服。",
           "words": [
             {
               "w": "overcome",
@@ -2720,7 +2720,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "B",
           "text": "But they can also enjoy music while taking road trips.",
-          "zh": "但他们依然能在公路旅行途中享受音乐。"
+          "zh": "但他们在公路旅行途中也能享受音乐。"
         },
         {
           "key": "C",
@@ -2775,7 +2775,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "[[41|But they can also enjoy music while taking road trips.]]",
-          "zh": "但他们依然能在公路旅行途中享受音乐。",
+          "zh": "但他们在公路旅行途中也能享受音乐。",
           "words": []
         },
         {
@@ -3563,7 +3563,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "He soon realized that others around him weren't receiving the same kind of [[57|support]].",
-          "zh": "他很快意识到，身边的其他人并没有得到同样的支持与关爱。",
+          "zh": "他很快意识到，身边的其他人并没有得到同样的支持。",
           "words": [
             {
               "w": "realize",
@@ -3611,7 +3611,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "After leaving the [[60|hospital]], Jay couldn't forget the power of his flowers.",
-          "zh": "离开医院后，杰伊忘不了鲜花的力量。",
+          "zh": "离开医院后，杰伊忘不了他那些鲜花的力量。",
           "words": []
         },
         {
@@ -3705,7 +3705,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "But [[64|groups]] like Random Acts of Flowers are making a difference.",
-          "zh": "但像“随手送花”这样的团体/组织正在产生积极影响。",
+          "zh": "但像“随手送花”这样的团体正在产生积极影响。",
           "words": [
             {
               "w": "make a difference",
@@ -4650,7 +4650,7 @@ window.JINAN_PAPERS.push({
               "Back in + 年份 早在某年"
             ]
           },
-          "stemZh": "早在 2001 年，本和我前往北极旅行。"
+          "stemZh": "早在 2001 年，本和我(66)______ (travel) 到北极。"
         },
         {
           "id": "67",
@@ -4673,7 +4673,7 @@ window.JINAN_PAPERS.push({
               "look back 回头看"
             ]
           },
-          "stemZh": "很快，我有一种奇怪的感觉，有什么东西就在我们身后。"
+          "stemZh": "很快，我有一种奇怪的感觉，觉得有什么东西就在我们(67)______。"
         },
         {
           "id": "68",
@@ -4695,7 +4695,7 @@ window.JINAN_PAPERS.push({
               "walk towards 朝……走来"
             ]
           },
-          "stemZh": "我停下来回头看，看见一只北极熊。它正朝我们走来！"
+          "stemZh": "我停下脚步，回头一看，看见一只北极熊。它朝我们(68)______ (walk)！"
         },
         {
           "id": "69",
@@ -4718,7 +4718,7 @@ window.JINAN_PAPERS.push({
               "frighten away 吓跑"
             ]
           },
-          "stemZh": "本和我打算待在原地并把它吓跑。"
+          "stemZh": "本和我计划(69)______ (stay) 在原地并把它吓跑。"
         },
         {
           "id": "70",
@@ -4740,7 +4740,7 @@ window.JINAN_PAPERS.push({
               "eat-ate-eaten 吃"
             ]
           },
-          "stemZh": "我绝望地想：“我们会（被北极熊）吃掉的。”"
+          "stemZh": "我绝望地想：“我们会(70)______ (eat)。”"
         },
         {
           "id": "71",
@@ -4762,7 +4762,7 @@ window.JINAN_PAPERS.push({
               "surprise sb. 使某人吃惊"
             ]
           },
-          "stemZh": "冒出一大团烟雾，我觉得这团烟把本和我吓得比那只熊还厉害。"
+          "stemZh": "冒出一大团烟雾，我觉得这团烟让本和(71)______ (I) 比那只熊还要吃惊。"
         },
         {
           "id": "72",
@@ -4784,7 +4784,7 @@ window.JINAN_PAPERS.push({
               "take photos 拍照"
             ]
           },
-          "stemZh": "本转过身说：“快，拿相机拍照……”"
+          "stemZh": "本转过身说：“快，拿相机拍(72)______ (photo)，”……"
         },
         {
           "id": "73",
@@ -4807,7 +4807,7 @@ window.JINAN_PAPERS.push({
               "scary adj. 吓人的"
             ]
           },
-          "stemZh": "……就在那一刻，我突然感到非常害怕。"
+          "stemZh": "……就在那时我突然觉得非常(73)______ (scare)。"
         },
         {
           "id": "74",
@@ -4829,7 +4829,7 @@ window.JINAN_PAPERS.push({
               "the second day 第二天"
             ]
           },
-          "stemZh": "那是这趟旅程第二天的早晨。"
+          "stemZh": "那是这次旅程(74)______ (two) 天的早晨。"
         },
         {
           "id": "75",
@@ -4851,7 +4851,7 @@ window.JINAN_PAPERS.push({
               "that close 那么近"
             ]
           },
-          "stemZh": "我们在那里待了两个月——五十九天，但我们再也没有如此近距离地见过另一只北极熊。"
+          "stemZh": "我们在那里待了两个月——五十九天，(75)______我们再也没有那么近距离地见到过另一只北极熊。"
         }
       ]
     },
@@ -5258,7 +5258,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Instead of spending the money on fun, she made two meaningful decisions.",
-          "zh": "她没有把钱花在娱乐消遣上，而是做出了两个非常有意义的决定。",
+          "zh": "她没有把钱花在娱乐消遣上，而是做出了两个有意义的决定。",
           "words": [
             {
               "w": "instead of",
@@ -5292,7 +5292,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Second, she donated the rest to a charity program aimed at protecting and repairing ancient buildings.",
-          "zh": "其次，她把其余部分捐赠给了一个旨在保护和修复古代建筑的爱心慈善项目。",
+          "zh": "其次，她把其余部分捐赠给了一个旨在保护和修复古代建筑的慈善项目。",
           "words": [
             {
               "w": "donate ... to ...",
@@ -5309,7 +5309,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "This generous act helps keep traditional culture alive for future generations.",
-          "zh": "这一慷慨善举有助于让传统文化薪火相传，惠及后代。",
+          "zh": "这一慷慨的举动有助于让传统文化为后代延续下去。",
           "words": [
             {
               "w": "generous",
@@ -5343,7 +5343,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Buying useful books or taking courses supports personal growth, while sharing with those in need spreads warmth across society.",
-          "zh": "购买有益书籍或参加课程能够助力个人成长，而与有需要的人分享则能让温暖传遍社会。",
+          "zh": "购买有用的书籍或参加课程能够助力个人成长，而与有需要的人分享则能让温暖传遍社会。",
           "words": [
             {
               "w": "personal growth",
@@ -5584,7 +5584,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "en": "Second, she donated the rest to a charity program aimed at protecting and repairing ancient buildings.",
-            "zh": "其次，她将剩余部分捐赠给一个旨在保护和修复古代建筑的爱心慈善项目。",
+            "zh": "其次，她将剩余部分捐赠给一个旨在保护和修复古代建筑的慈善项目。",
             "pattern": "Second, sb. donated the rest to a charity program aimed at doing ...",
             "note": "过去分词短语 aimed at doing 作后置定语，表达凝练地道。"
           },

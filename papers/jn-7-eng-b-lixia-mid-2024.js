@@ -1326,7 +1326,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Can you swim very well?",
-          "zh": "你游泳游得好吗？",
+          "zh": "你游泳游得很好吗？",
           "words": []
         },
         {
@@ -1458,7 +1458,7 @@ window.JINAN_PAPERS.push({
           "id": "26",
           "num": 26,
           "stem": "How can Lisa be a dancing teacher?\n①Dance well.　②Be good with children.　③Be tall.　④Be free on weekends.",
-          "stemZh": "丽莎怎样才能成为一名舞蹈老师？①舞跳得好。②善于和孩子相处。③个子高。④周末有空。",
+          "stemZh": "莉萨怎样才能成为一名舞蹈老师？①舞跳得好。②善于和孩子相处。③个子高。④周末有空。",
           "options": [
             {
               "key": "A",
@@ -1876,7 +1876,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "With the help of people, the city had 192 blue sky days in 2023.",
-          "zh": "在人们的共同努力下，这座城市在 2023 年拥有了 192 个蓝天。",
+          "zh": "在人们的帮助下，这座城市在 2023 年拥有了 192 个蓝天。",
           "words": [
             {
               "w": "with the help of",
@@ -2044,7 +2044,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "他们每周有一天不开车。",
             "B": "他们全都步行或骑车去上班。",
-            "C": "越来越多的北京市民正在加入这项活动。",
+            "C": "更多的北京市民正在加入这项活动。",
             "D": "他们只在 6 月 5 日停用汽车。"
           },
           "answer": "C",
@@ -2262,7 +2262,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Most of them don't go to parties at all. So they can't get on well with their friends.",
-          "zh": "他们大多数根本不参加聚会，因此难以和朋友融洽相处。",
+          "zh": "他们大多数根本不参加聚会，因此不能和朋友融洽相处。",
           "words": [
             {
               "w": "get on well with",
@@ -2337,7 +2337,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Amusics can understand other non-musical sounds well.",
-          "zh": "音盲能够很好地分辨其他非音乐类声音。",
+          "zh": "音盲能够很好地听懂其他非音乐的声音。",
           "words": [
             {
               "w": "non-musical",
@@ -2403,7 +2403,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "“When people invite me, I just say ‘No, thanks.",
-          "zh": "“当人们邀请我时，我只需说：‘不了，谢谢，我是音盲。’”",
+          "zh": "“当人们邀请我时，我只说：‘不了，谢谢。",
           "words": [
             {
               "w": "invite",
@@ -2415,7 +2415,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "I'm an amusic.’” says one amusic.",
-          "zh": "一位音盲说。",
+          "zh": "我是音盲。’”一位音盲说。",
           "words": []
         }
       ],
@@ -2675,7 +2675,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "B",
           "text": "Now chopsticks are not only for eating, but also can be gifts.",
-          "zh": "如今筷子不仅用于吃饭，也可以作为礼物。"
+          "zh": "如今筷子不仅用来吃饭，还可以当作礼物。"
         },
         {
           "key": "C",
@@ -2842,7 +2842,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Chopsticks are really well designed (设计) for eating small pieces of food, like beans, rice or meat balls.",
-          "zh": "筷子设计得非常精巧，适合夹吃小块食物，比如豆子、米饭或肉丸。",
+          "zh": "筷子设计得非常好，适合吃小块食物，比如豆子、米饭或肉丸。",
           "words": [
             {
               "w": "design",
@@ -2930,7 +2930,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "You can buy a pair as a gift to your friends. That means you want to stay with them.",
-          "zh": "你可以买一双作为礼物送给朋友，那意味着你想和他们常相伴。",
+          "zh": "你可以买一双作为礼物送给朋友，那意味着你想和他们在一起。",
           "words": [
             {
               "w": "a pair",
@@ -3080,7 +3080,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Jack: Hello, Lisa. [[46|What are you doing?]]",
-          "zh": "杰克：你好，莉萨。你在做什么呢？",
+          "zh": "杰克：你好，莉萨。你正在做什么？",
           "words": []
         },
         {
@@ -3196,7 +3196,7 @@ window.JINAN_PAPERS.push({
           "id": "46",
           "num": 46,
           "stem": "请选择填入第 46 空的最佳句子：",
-          "stemZh": "下句答：Hi, Jack. I am looking at the map.",
+          "stemZh": "请选择填入第 46 空的最佳句子（下一句回答：嗨，杰克。我正在看地图。）",
           "options": [
             {
               "key": "A",
@@ -3239,7 +3239,7 @@ window.JINAN_PAPERS.push({
           "id": "47",
           "num": 47,
           "stem": "请选择填入第 47 空的最佳句子：",
-          "stemZh": "上句说：You can take the No. 166 bus. 下句答：The bus station is one kilometer away.",
+          "stemZh": "请选择填入第 47 空的最佳句子（上一句说：你可以坐 166 路公交车。下一句回答：公交车站在 1 公里之外。）",
           "options": [
             {
               "key": "A",
@@ -3260,7 +3260,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "要花多长时间？",
-            "B": "我在哪里可以乘公交车？",
+            "B": "我在哪里可以坐公交车？",
             "C": "有多少站？",
             "D": "首班车是什么时候？"
           },
@@ -3282,7 +3282,7 @@ window.JINAN_PAPERS.push({
           "id": "48",
           "num": 48,
           "stem": "请选择填入第 48 空的最佳句子：",
-          "stemZh": "下句答：Oh, great. It's so nice of you.",
+          "stemZh": "请选择填入第 48 空的最佳句子（下一句回答：哦，太棒了。你真是太好了。）",
           "options": [
             {
               "key": "A",
@@ -3325,7 +3325,7 @@ window.JINAN_PAPERS.push({
           "id": "49",
           "num": 49,
           "stem": "请选择填入第 49 空的最佳句子：",
-          "stemZh": "上句说：Pandas. 下句接：It's only 10 months old.",
+          "stemZh": "请选择填入第 49 空的最佳句子（上一句说：大熊猫。下一句接着说：它只有 10 个月大。）",
           "options": [
             {
               "key": "A",
@@ -3368,7 +3368,7 @@ window.JINAN_PAPERS.push({
           "id": "50",
           "num": 50,
           "stem": "请选择填入第 50 空的最佳句子：",
-          "stemZh": "下句答：Sure. Let's go.",
+          "stemZh": "请选择填入第 50 空的最佳句子（下一句回答：当然可以。我们走吧。）",
           "options": [
             {
               "key": "A",
@@ -3572,11 +3572,6 @@ window.JINAN_PAPERS.push({
               "w": "catch up with",
               "pos": "phr.",
               "zh": "追上；赶上"
-            },
-            {
-              "w": "go on doing",
-              "pos": "phr.",
-              "zh": "继续做某事"
             }
           ]
         },
@@ -3584,7 +3579,13 @@ window.JINAN_PAPERS.push({
           "para": 2,
           "en": "[[61|But]] he didn't stop and went on running.",
           "zh": "但是他没有停下来，而是继续跑。",
-          "words": []
+          "words": [
+            {
+              "w": "go on doing",
+              "pos": "phr.",
+              "zh": "继续做某事"
+            }
+          ]
         },
         {
           "para": 2,
@@ -3675,7 +3676,7 @@ window.JINAN_PAPERS.push({
           "id": "51",
           "num": 51,
           "stem": "请选择填入第 51 空的最佳选项：",
-          "stemZh": "There is no ___ there and he has to study in a school in the town.",
+          "stemZh": "那里没有______，他不得不到镇上的一所学校读书。",
           "options": [
             {
               "key": "A",
@@ -3718,7 +3719,7 @@ window.JINAN_PAPERS.push({
           "id": "52",
           "num": 52,
           "stem": "请选择填入第 52 空的最佳选项：",
-          "stemZh": "It is about five kilometres away ___ his village.",
+          "stemZh": "学校______他的村庄大约五公里远。",
           "options": [
             {
               "key": "A",
@@ -3760,7 +3761,7 @@ window.JINAN_PAPERS.push({
           "id": "53",
           "num": 53,
           "stem": "请选择填入第 53 空的最佳选项：",
-          "stemZh": "His father can't buy a bike for him and he has to ___ to school.",
+          "stemZh": "他爸爸买不起自行车给他，他只好______去上学。",
           "options": [
             {
               "key": "A",
@@ -3802,7 +3803,7 @@ window.JINAN_PAPERS.push({
           "id": "54",
           "num": 54,
           "stem": "请选择填入第 54 空的最佳选项：",
-          "stemZh": "He gets ___ early in the morning.",
+          "stemZh": "他早上______得很早。",
           "options": [
             {
               "key": "A",
@@ -3846,7 +3847,7 @@ window.JINAN_PAPERS.push({
           "id": "55",
           "num": 55,
           "stem": "请选择填入第 55 空的最佳选项：",
-          "stemZh": "Often he has to run there because he doesn't want to be late for the ___ class.",
+          "stemZh": "他常常不得不跑去那里，因为他不想______课迟到。",
           "options": [
             {
               "key": "A",
@@ -3889,7 +3890,7 @@ window.JINAN_PAPERS.push({
           "id": "56",
           "num": 56,
           "stem": "请选择填入第 56 空的最佳选项：",
-          "stemZh": "He ___ running and likes running with others.",
+          "stemZh": "他______跑步，而且喜欢和别人一起跑。",
           "options": [
             {
               "key": "A",
@@ -3931,7 +3932,7 @@ window.JINAN_PAPERS.push({
           "id": "57",
           "num": 57,
           "stem": "请选择填入第 57 空的最佳选项：",
-          "stemZh": "One day his mother asked him to buy some ___.",
+          "stemZh": "一天，他的妈妈让他去买些______。",
           "options": [
             {
               "key": "A",
@@ -3974,7 +3975,7 @@ window.JINAN_PAPERS.push({
           "id": "58",
           "num": 58,
           "stem": "请选择填入第 58 空的最佳选项：",
-          "stemZh": "When he ___ to the market, a thief stole his money and ran away.",
+          "stemZh": "当他______市场时，一个小偷偷了他的钱并逃跑了。",
           "options": [
             {
               "key": "A",
@@ -4018,7 +4019,7 @@ window.JINAN_PAPERS.push({
           "id": "59",
           "num": 59,
           "stem": "请选择填入第 59 空的最佳选项：",
-          "stemZh": "Ruben found it and ran after him ___.",
+          "stemZh": "鲁本发现了这件事，______追着他跑。",
           "options": [
             {
               "key": "A",
@@ -4039,7 +4040,7 @@ window.JINAN_PAPERS.push({
           ],
           "optionsZh": {
             "A": "迅速地",
-            "B": "早地",
+            "B": "早；提早",
             "C": "仔细地",
             "D": "通常"
           },
@@ -4061,7 +4062,7 @@ window.JINAN_PAPERS.push({
           "id": "60",
           "num": 60,
           "stem": "请选择填入第 60 空的最佳选项：",
-          "stemZh": "“Let's have a ___ and see who will run faster,” Ruben called out behind.",
+          "stemZh": "“咱们来一场______，看看谁跑得更快吧，”鲁本在后面大声喊道。",
           "options": [
             {
               "key": "A",
@@ -4104,7 +4105,7 @@ window.JINAN_PAPERS.push({
           "id": "61",
           "num": 61,
           "stem": "请选择填入第 61 空的最佳选项：",
-          "stemZh": "Soon after that, he caught up with the thief. ___ he didn't stop and went on running.",
+          "stemZh": "不久之后，他追上了小偷。______他没有停下来，而是继续跑。",
           "options": [
             {
               "key": "A",
@@ -4147,7 +4148,7 @@ window.JINAN_PAPERS.push({
           "id": "62",
           "num": 62,
           "stem": "请选择填入第 62 空的最佳选项：",
-          "stemZh": "“___ are you running, Ruben?” “Because I'm catching a thief.”",
+          "stemZh": "“鲁本，你______在跑？”“因为我正在抓小偷。”",
           "options": [
             {
               "key": "A",
@@ -4189,7 +4190,7 @@ window.JINAN_PAPERS.push({
           "id": "63",
           "num": 63,
           "stem": "请选择填入第 63 空的最佳选项：",
-          "stemZh": "“Where is the thief, then?” “He's ___ me!” Ruben answered.",
+          "stemZh": "“那小偷在哪儿呢？”“他在我______呢！”鲁本回答道。",
           "options": [
             {
               "key": "A",
@@ -4232,7 +4233,7 @@ window.JINAN_PAPERS.push({
           "id": "64",
           "num": 64,
           "stem": "请选择填入第 64 空的最佳选项：",
-          "stemZh": "At last, Ruben went home without eggs, but he felt ___ because he won.",
+          "stemZh": "最后，鲁本没买到鸡蛋就回了家，但他感觉______，因为他赢了。",
           "options": [
             {
               "key": "A",
@@ -4275,7 +4276,7 @@ window.JINAN_PAPERS.push({
           "id": "65",
           "num": 65,
           "stem": "请选择填入第 65 空的最佳选项：",
-          "stemZh": "What do you ___ of Ruben? Is he smart?",
+          "stemZh": "你______鲁本怎么样？他聪明吗？",
           "options": [
             {
               "key": "A",
@@ -5371,7 +5372,7 @@ window.JINAN_PAPERS.push({
           "num": 79,
           "visual": "jn-7-eng-b-lixia-mid-2024|79",
           "stem": "A: ________________________________________?\nB: Yes, he does. His home is not far from school.",
-          "stemZh": "A：______？\nB：是的，他是的。他的家离学校不远。",
+          "stemZh": "A：______？\nB：是的。他的家离学校不远。",
           "answer": "Does Rick ride a bike to school?",
           "accept": [
             "Does Rick ride a bike to school?",
@@ -5656,7 +5657,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Third, he has many hobbies. He loves reading and drawing, and he is really good at playing basketball. He is on our school basketball team and often plays with his friends after school.",
-          "zh": "第三，他兴趣广泛。他热爱阅读和画画，而且非常擅长打篮球。他是校篮球队成员，放学后常和朋友们一起打球。",
+          "zh": "第三，他有很多爱好。他热爱阅读和画画，而且非常擅长打篮球。他是校篮球队成员，放学后常和朋友们一起打球。",
           "words": [
             {
               "w": "hobby",
@@ -5678,7 +5679,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "I believe he can do it well. Yours, Mr. Wang",
-          "zh": "我相信他一定能做得很好。您诚挚的，王校长",
+          "zh": "我相信他能做得很好。您诚挚的，王校长",
           "words": []
         }
       ],

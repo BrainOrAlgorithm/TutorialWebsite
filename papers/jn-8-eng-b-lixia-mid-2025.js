@@ -554,7 +554,7 @@ window.JINAN_PAPERS.push({
               "heart problem 心脏病"
             ]
           },
-          "stemZh": "最后是谁救了那位生病的老人？",
+          "stemZh": "最后是谁救了那位生病的男子？",
           "optionsZh": {
             "A": "公交车上的一位医生。",
             "B": "司机。",
@@ -632,7 +632,7 @@ window.JINAN_PAPERS.push({
               "save a life 挽救一条生命"
             ]
           },
-          "stemZh": "帮助了那位患病老人之后，莉莉感觉如何？",
+          "stemZh": "帮助了那位生病的男子之后，莉莉感觉如何？",
           "optionsZh": {
             "A": "疲惫又担忧。",
             "B": "饥饿但开心。",
@@ -1110,7 +1110,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "WHO: For any community (社区) member (must be over 18 years old), volunteer, teacher or parent who communicates with young people.",
-          "zh": "面向对象：任何年满18周岁的社区成员、志愿者、教师或与青少年交流的家长。",
+          "zh": "面向对象：任何与青少年交流的社区成员（必须年满18周岁）、志愿者、教师或家长。",
           "words": [
             {
               "w": "community",
@@ -1492,7 +1492,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "One day after finishing her daily work, she went into the freezer (冷藏库) to check (检查) some meat needed for the next day.",
-          "zh": "一天结束日常工作后，她走进冷藏库检查第二天所需的肉。",
+          "zh": "有一天，做完日常工作后，她走进冷藏库检查第二天需要的一些肉。",
           "words": [
             {
               "w": "freezer",
@@ -1769,7 +1769,7 @@ window.JINAN_PAPERS.push({
               "make sb. feel better 让某人感觉好些"
             ]
           },
-          "stemZh": "根据文章内容，父母通常做什么来安慰难过的孩子？",
+          "stemZh": "根据文章内容，父母常常做什么来安慰难过的孩子？",
           "optionsZh": {
             "A": "给他们食物。",
             "B": "读故事。",
@@ -1945,7 +1945,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Often when children experience bad feelings such as feeling bored or sad, parents or caregivers will use food to make them feel better.",
-          "zh": "通常当孩子经历无聊或难过等负面情绪时，父母或照料者会用食物来让他们感觉好一些。",
+          "zh": "常常，当孩子经历无聊或难过等负面情绪时，父母或照料者会用食物来让他们感觉好一些。",
           "words": [
             {
               "w": "caregiver",
@@ -2003,7 +2003,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Instead, she advises children to learn to experience feelings of being bored without eating to feel better.",
-          "zh": "相反，她建议孩子学会在不借助进食的情况下体会无聊感。",
+          "zh": "相反，她建议孩子学会去体会无聊的感觉，而不靠吃东西来让自己好受一些。",
           "words": [
             {
               "w": "advise",
@@ -2027,7 +2027,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Though every child is different in how they eat when bored, it is useful to know that how their parents give food might make a bad difference to this habit.",
-          "zh": "虽然每个孩子在无聊时进食的方式各不相同，但了解父母提供食物的方式可能对这一习惯产生不良影响很有用。",
+          "zh": "虽然每个孩子在无聊时吃东西的方式各不相同，但知道这一点很有用：父母给食物的方式可能对这一习惯产生不良影响。",
           "words": [
             {
               "w": "make a difference to",
@@ -2339,7 +2339,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "The ways we spend our time can be grouped into three \"bottles\". These are the Necessary Tasks (任务) Bottle, the Voluntary Tasks Bottle and the Happiness Bottle.",
-          "zh": "我们花费时间的方式可以分成三个“瓶子”，它们分别是必需任务瓶、志愿任务瓶和快乐瓶。",
+          "zh": "我们花费时间的方式可以分成三个“瓶子”，它们分别是必需任务瓶、自愿任务瓶和快乐瓶。",
           "words": [
             {
               "w": "group into",
@@ -2373,7 +2373,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "We then fill another bottle with Voluntary Tasks.",
-          "zh": "然后我们用志愿任务填满另一个瓶子。",
+          "zh": "然后我们用自愿任务填满另一个瓶子。",
           "words": []
         },
         {
@@ -2409,7 +2409,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "This is the bottle that we fill with activities that make us happy.",
-          "zh": "这是用来装那些让我们开心活动的瓶子。",
+          "zh": "这个瓶子，我们用让自己开心的活动来装满它。",
           "words": []
         },
         {
@@ -2427,7 +2427,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Between doing all the Necessary and Voluntary Tasks, time flies by. And before we know <u>it</u>, it is time for bed.",
-          "zh": "在做完所有必需任务和志愿任务的间隙，时间飞逝，不知不觉间就到了睡觉时间。",
+          "zh": "忙着做所有必需任务和自愿任务，时间飞逝，不知不觉间就到了睡觉时间。",
           "words": [
             {
               "w": "time flies by",
@@ -2493,13 +2493,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "At the end of the evening, my Happiness Bottle was filled to the top.",
-          "zh": "傍晚结束时，我的快乐瓶装得满满的。",
+          "zh": "晚上结束时，我的快乐瓶装得满满的。",
           "words": []
         },
         {
           "para": 5,
           "en": "The challenge (挑战) for each of us is to not let the day go by without filling our Happiness Bottle.",
-          "zh": "对我们每个人的挑战，是不让一天在未填满快乐瓶的情况下过去。",
+          "zh": "我们每个人面临的挑战是：不要让一天过去了，却还没有填满自己的快乐瓶。",
           "words": [
             {
               "w": "challenge",
@@ -2517,7 +2517,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Many of us probably need to pencil happiness activities into our schedule (日程表), or we will fill our schedule with those Necessary and Voluntary Tasks.",
-          "zh": "我们许多人可能需要把快乐活动提前写进日程表，否则我们的日程就会被必需任务和志愿任务填满。",
+          "zh": "我们许多人可能需要把快乐活动写进日程表，否则我们的日程表就会被那些必需任务和自愿任务填满。",
           "words": [
             {
               "w": "schedule",
@@ -2541,7 +2541,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 6,
           "en": "Or are the Necessary and Voluntary Tasks using up all your time?",
-          "zh": "还是必需任务和志愿任务耗尽了你的全部时间？",
+          "zh": "还是必需任务和自愿任务耗尽了你的全部时间？",
           "words": [
             {
               "w": "use up",
@@ -2924,7 +2924,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "After watching cooking programs, more families are turning away from simple \"meat-and-two-vegetables\" meals or ready-made food.",
-          "zh": "观看烹饪节目后，越来越多家庭开始放弃简单的“一肉两菜”或即食食品。",
+          "zh": "观看烹饪节目后，更多家庭正在放弃简单的“一肉两菜”或即食食品。",
           "words": [
             {
               "w": "turn away from",
@@ -3186,7 +3186,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "我们为什么要参加它？",
             "B": "我们怎样才能帮助别人？",
-            "C": "我们现在应该做什么？",
+            "C": "我们现在该做什么呢？",
             "D": "我们应该去哪里？"
           }
         },
@@ -3228,7 +3228,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "选出最适合填入第49空的句子。",
           "optionsZh": {
-            "A": "为什么不再邀请10位同学呢？",
+            "A": "为什么不再多叫10位同学呢？",
             "B": "我们能赚很多钱吗？",
             "C": "你为什么不分发通知呢？",
             "D": "他们让你帮什么忙了？"
@@ -3275,7 +3275,7 @@ window.JINAN_PAPERS.push({
             "A": "他去旅行了。",
             "B": "他想得到一份理想的工作。",
             "C": "他和他的哥哥很像。",
-            "D": "他总是主动提供帮助。"
+            "D": "他总是主动帮忙。"
           }
         }
       ],
@@ -4113,13 +4113,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Before school, Holly took Eco for his first morning [[53|walk]]. She felt very tired.",
-          "zh": "上学前，霍莉带艾科进行了第一次晨间散步。",
+          "zh": "上学前，霍莉带艾科进行了第一次晨间散步。她觉得很累。",
           "words": []
         },
         {
           "para": 3,
           "en": "It was really cold—and it was so early!",
-          "zh": "她觉得很累，天又冷又早！",
+          "zh": "天真的很冷——而且还那么早！",
           "words": []
         },
         {
@@ -4173,13 +4173,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "When Holly walked Eco in the evening, it was quite dark outside.",
-          "zh": "晚上霍莉遛艾科时，外面很黑，她感到很紧张。",
+          "zh": "晚上霍莉遛艾科时，外面相当黑。",
           "words": []
         },
         {
           "para": 4,
           "en": "Holly felt nervous. She ran along the road with him, but it was difficult [[57|because]] Eco often stopped to study the plants and trees and he often tried to catch birds.",
-          "zh": "她和艾科沿着马路跑，但这很困难，因为艾科经常停下来研究花草树木，还常想去抓鸟。",
+          "zh": "霍莉感到紧张。她和艾科沿着马路跑，但这很困难，因为艾科经常停下来研究花草树木，还常想去抓鸟。",
           "words": [
             {
               "w": "nervous",
@@ -4305,19 +4305,19 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "So Eco learned to sit when Holly said, \"Sit!\"",
-          "zh": "于是当霍莉说“坐下！”",
+          "zh": "于是，当霍莉说“坐下！”时，艾科学会了坐下。",
           "words": []
         },
         {
           "para": 7,
           "en": "He learned to come when Holly said, \"Come here!\"",
-          "zh": "时，他学会了坐下；说“过来！”",
+          "zh": "当霍莉说“过来！”时，他学会了过来。",
           "words": []
         },
         {
           "para": 7,
           "en": "And he didn't get into trouble again!",
-          "zh": "时，他学会了过来。从此再也没惹麻烦！",
+          "zh": "而且他再也没有惹麻烦！",
           "words": [
             {
               "w": "get into trouble",
@@ -4382,7 +4382,7 @@ window.JINAN_PAPERS.push({
               "heavily adv. 大量地；猛烈地"
             ]
           },
-          "stemZh": "周三晚上雨下得倾盆如注。"
+          "stemZh": "周三晚上雨下得______ (heavy)。"
         },
         {
           "id": "67",
@@ -4404,7 +4404,7 @@ window.JINAN_PAPERS.push({
               "make dinner 做晚饭"
             ]
           },
-          "stemZh": "十四岁的埃米莉正在厨房里做晚饭。"
+          "stemZh": "十四岁的埃米莉在厨房______ (make) 晚饭。"
         },
         {
           "id": "68",
@@ -4427,7 +4427,7 @@ window.JINAN_PAPERS.push({
               "cough badly 剧烈咳嗽"
             ]
           },
-          "stemZh": "突然，她的小妹妹玛丽开始剧烈地咳嗽起来。"
+          "stemZh": "突然，她的小妹妹玛丽______ (begin) 剧烈地咳嗽。"
         },
         {
           "id": "69",
@@ -4449,7 +4449,7 @@ window.JINAN_PAPERS.push({
               "take one's temperature 量体温"
             ]
           },
-          "stemZh": "埃米莉给她量了体温——高达39.2℃！"
+          "stemZh": "埃米莉量了______ (she) 体温——39.2℃！"
         },
         {
           "id": "70",
@@ -4472,7 +4472,7 @@ window.JINAN_PAPERS.push({
               "stay calm 保持冷静"
             ]
           },
-          "stemZh": "“你发烧了。”埃米莉说着，努力保持冷静。"
+          "stemZh": "“你发______烧了。”埃米莉说着，努力保持冷静。"
         },
         {
           "id": "71",
@@ -4494,7 +4494,7 @@ window.JINAN_PAPERS.push({
               "used to be 过去曾是"
             ]
           },
-          "stemZh": "这时她想起邻居李女士以前曾是一名护士。"
+          "stemZh": "这时她想起邻居李女士以前______ (be) 一名护士。"
         },
         {
           "id": "72",
@@ -4516,7 +4516,7 @@ window.JINAN_PAPERS.push({
               "without thinking twice 毫不犹豫地"
             ]
           },
-          "stemZh": "李女士毫不犹豫，拿起医药箱就和埃米莉一起过去了。"
+          "stemZh": "李女士______多想，拿起医药箱就跟着埃米莉走了。"
         },
         {
           "id": "73",
@@ -4538,7 +4538,7 @@ window.JINAN_PAPERS.push({
               "fall asleep 入睡；睡着"
             ]
           },
-          "stemZh": "玛丽吃过药后，李女士读故事帮助她入睡。"
+          "stemZh": "玛丽吃药后，李女士给她读故事______ (help) 她入睡。"
         },
         {
           "id": "74",
@@ -4560,7 +4560,7 @@ window.JINAN_PAPERS.push({
               "talk about 谈论；聊起"
             ]
           },
-          "stemZh": "当她们一起做饭时，李女士谈起了她当护士的时光。"
+          "stemZh": "______她们做饭时，李女士聊起了自己当护士的日子。"
         },
         {
           "id": "75",
@@ -4584,14 +4584,14 @@ window.JINAN_PAPERS.push({
               "warmth n. 温暖"
             ]
           },
-          "stemZh": "埃米莉懂得了善意能把压力转化为温暖。"
+          "stemZh": "埃米莉懂得了______ (kind) 能把压力化作温暖。"
         }
       ],
       "translation": [
         {
           "para": 1,
           "en": "The rain poured [[66|heavily]] on Wednesday night.",
-          "zh": "周三晚上大雨倾盆。",
+          "zh": "周三晚上雨下得很大。",
           "words": [
             {
               "w": "heavily",
@@ -4615,13 +4615,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Suddenly, her little sister Mary [[68|began]] coughing badly.",
-          "zh": "突然，她的小妹妹玛丽剧烈咳嗽起来。",
+          "zh": "突然，她的小妹妹玛丽开始剧烈地咳嗽。",
           "words": []
         },
         {
           "para": 2,
           "en": "Emily took [[69|her]] temperature—it was 39.2°C!",
-          "zh": "埃米莉给她量了体温——高达39.2℃！",
+          "zh": "埃米莉量了她的体温——39.2℃！",
           "words": [
             {
               "w": "temperature",
@@ -4633,7 +4633,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "\"You have [[70|a]] fever,\" Emily said, trying to stay calm.",
-          "zh": "“你发烧了。”埃米莉努力保持冷静地说。",
+          "zh": "“你发烧了。”埃米莉说着，努力保持冷静。",
           "words": [
             {
               "w": "fever",
@@ -4651,7 +4651,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Then she remembered Mrs. Lee, their neighbor, used to [[71|be]] a nurse.",
-          "zh": "这时她想起邻居李女士以前当过护士。",
+          "zh": "这时她想起邻居李女士以前是一名护士。",
           "words": []
         },
         {
@@ -4669,7 +4669,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[72|Without]] thinking twice, Mrs. Lee took her medicine box and went with Emily.",
-          "zh": "李女士毫不犹豫，拿起医药箱就跟着埃米莉走了。",
+          "zh": "李女士没有多想，拿起医药箱就跟着埃米莉走了。",
           "words": [
             {
               "w": "without thinking twice",
@@ -4711,7 +4711,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Then she noticed Emily didn't eat yet.",
-          "zh": "接着她发现埃米莉还没吃晚饭。",
+          "zh": "接着她发现埃米莉还没吃饭。",
           "words": []
         },
         {
@@ -4723,7 +4723,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[74|When]] they cooked, Mrs. Lee talked about her days as a nurse.",
-          "zh": "她们做饭时，李女士聊起了自己当护士的日子。",
+          "zh": "当她们做饭时，李女士聊起了自己当护士的日子。",
           "words": []
         },
         {
@@ -5226,7 +5226,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "When problems happen with parents or friends, communicating openly and showing kindness works much better than arguing.",
-          "zh": "当与父母或朋友出现问题时，坦诚沟通、释放善意比争吵有效得多。",
+          "zh": "当与父母或朋友出现问题时，坦诚沟通、展现善意比争吵有效得多。",
           "words": [
             {
               "w": "communicate openly",
@@ -5243,7 +5243,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Finally, we should be brave enough to take family and social responsibilities.",
-          "zh": "最后，我们应该勇于承担家庭和社会责任。",
+          "zh": "最后，我们应该足够勇敢去承担家庭和社会责任。",
           "words": [
             {
               "w": "brave enough to do",

@@ -428,7 +428,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "You have this excellent heavy canvas shopping bag.",
-          "zh": "你拥有这款结实厚重的优质帆布购物袋。",
+          "zh": "你拥有这款优质的厚帆布购物袋。",
           "words": [
             {
               "w": "excellent",
@@ -438,7 +438,7 @@ window.JINAN_PAPERS.push({
             {
               "w": "heavy",
               "pos": "adj.",
-              "zh": "厚重的；结实的"
+              "zh": "（布料）厚的；重的"
             }
           ]
         },
@@ -446,7 +446,7 @@ window.JINAN_PAPERS.push({
           "para": 6,
           "heading": true,
           "en": "Price List & Postage",
-          "zh": "价格表与邮费说明",
+          "zh": "价格表和邮费",
           "words": [
             {
               "w": "postage",
@@ -459,13 +459,7 @@ window.JINAN_PAPERS.push({
           "para": 6,
           "en": "Garden Spray (D4545): ¥ 15; Canvas Bag (A2104): ¥ 10; Hand Soap (A2477): ¥ 8; Home Cleaner (B2377): ¥ 20.",
           "zh": "园艺喷雾（编码 D4545）：15 元；帆布包（A2104）：10 元；洗手皂（A2477）：8 元；家居清洁剂（B2377）：20 元。",
-          "words": [
-            {
-              "w": "code",
-              "pos": "n.",
-              "zh": "编码；代码"
-            }
-          ]
+          "words": []
         },
         {
           "para": 6,
@@ -536,9 +530,9 @@ window.JINAN_PAPERS.push({
           "stemZh": "埃米莉起初是在哪里发现这条项链的？",
           "optionsZh": {
             "A": "在镇博物馆里。",
-            "B": "在学校公交车站附近。",
+            "B": "在校车站附近。",
             "C": "在厨房桌子下面。",
-            "D": "在她外婆（奶奶）的房间里。"
+            "D": "在她外婆的房间里。"
           }
         },
         {
@@ -622,7 +616,7 @@ window.JINAN_PAPERS.push({
             "A": "被人偷走了。",
             "B": "它的链子意外断了。",
             "C": "它掉进了附近的一条河里。",
-            "D": "埃米莉把它捐给了博物馆。"
+            "D": "埃米莉把它送给了博物馆。"
           }
         },
         {
@@ -662,7 +656,7 @@ window.JINAN_PAPERS.push({
           "stemZh": "是谁找到了丢失的项链？",
           "optionsZh": {
             "A": "埃米莉的妈妈。",
-            "B": "埃米莉的外婆（奶奶）。",
+            "B": "埃米莉的外婆。",
             "C": "博物馆讲解员。",
             "D": "一位环卫工人。"
           }
@@ -701,12 +695,12 @@ window.JINAN_PAPERS.push({
               "treasure n. 珍宝"
             ]
           },
-          "stemZh": "这个故事最合适的标题是什么？",
+          "stemZh": "这个故事合适的标题可以是什么？",
           "optionsZh": {
-            "A": "博物馆一日游。",
+            "A": "在博物馆的一天。",
             "B": "一位女士的画像。",
             "C": "勇气项链。",
-            "D": "外婆的神秘盒子。"
+            "D": "外婆的藏起来的盒子。"
           }
         }
       ],
@@ -759,7 +753,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Inside lay a silver necklace (项链) with a shining blue gem (宝石) that reflected rainbow colors in the sunlight.",
-          "zh": "盒子里面放着一条银项链，上面镶着一颗闪亮的蓝宝石，在阳光下折射出彩虹般的色彩。",
+          "zh": "盒子里面放着一条银项链，上面镶着一颗闪亮的蓝宝石，在阳光下反射出彩虹般的色彩。",
           "words": [
             {
               "w": "silver",
@@ -774,14 +768,14 @@ window.JINAN_PAPERS.push({
             {
               "w": "reflect",
               "pos": "v.",
-              "zh": "折射；反射"
+              "zh": "反射；映出"
             }
           ]
         },
         {
           "para": 1,
           "en": "Though simple in style, it reminded Emily of Grandma's bedtime stories about the treasure of our family.",
-          "zh": "虽然款式朴素，但它让埃米莉想起外婆睡前常讲的关于家族珍宝的故事。",
+          "zh": "虽然款式朴素，但它让埃米莉想起外婆讲的关于我们家族珍宝的睡前故事。",
           "words": [
             {
               "w": "remind ... of",
@@ -875,7 +869,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Emily's fingers touched her necklace.",
-          "zh": "埃米莉的手指轻轻触碰着自己的项链。",
+          "zh": "埃米莉的手指触碰着自己的项链。",
           "words": []
         },
         {
@@ -922,7 +916,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "The gem disappeared into thick grass near the bus stop.",
-          "zh": "那颗宝石消失在公交车站旁厚厚的草丛里。",
+          "zh": "那颗宝石消失在车站附近茂密的草丛里。",
           "words": [
             {
               "w": "disappear",
@@ -951,7 +945,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "\"I've failed to protect our family treasure,\" she thought.",
-          "zh": "“我没能保护好我们的传家宝，”她心里想着。",
+          "zh": "“我没能保护好我们家族的珍宝，”她心里想着。",
           "words": [
             {
               "w": "fail to do",
@@ -980,7 +974,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "She awoke to find the necklace resting on her desk, its chain perfectly repaired.",
-          "zh": "她醒来后，发现项链正静静地躺在书桌上，断掉的链子已被完美修好。",
+          "zh": "她醒来后，发现项链正放在她的书桌上，链子已经修得完好如初。",
           "words": [
             {
               "w": "awake",
@@ -1182,7 +1176,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "良好坐姿对放松的学生帮助更大。",
             "B": "消极记忆不会影响解题。",
-            "C": "萎靡驼背只影响身体记忆。",
+            "C": "萎靡弓背坐着只影响身体记忆。",
             "D": "即使是放松的学生，在不良坐姿下做数学也会受到不利影响。"
           }
         },
@@ -1266,7 +1260,7 @@ window.JINAN_PAPERS.push({
           "optionsZh": {
             "A": "数学对学生来说是一门很难的学科。",
             "B": "如何在数学考试前减轻压力。",
-            "C": "良好的姿势可以带来大不同。",
+            "C": "良好的姿势可以带来不同。",
             "D": "姿势在保持健康中的重要性。"
           }
         }
@@ -1482,7 +1476,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Slumping over is a defensive (戒备的) posture.",
-          "zh": "萎靡瘫坐是一种戒备的姿势。",
+          "zh": "萎靡弓背坐着是一种戒备的姿势。",
           "words": [
             {
               "w": "defensive",
@@ -1568,12 +1562,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Musicians can find that sitting or standing properly helps them play more smoothly and expressively.",
-          "zh": "音乐家们会发现，得体地坐着或站着能帮助他们演奏得更加流畅且富有表现力。",
+          "zh": "音乐家们会发现，用正确的姿势坐着或站着能帮助他们演奏得更加流畅且富有表现力。",
           "words": [
             {
               "w": "properly",
               "pos": "adv.",
-              "zh": "得体地；正确地"
+              "zh": "正确地；恰当地"
             },
             {
               "w": "smoothly",
@@ -2068,12 +2062,12 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Jellyfish swim by pushing water through their bodies.",
-          "zh": "水母通过挤压身体排水来游动。",
+          "zh": "水母通过推动水流过自己的身体来游动。",
           "words": [
             {
               "w": "push",
               "pos": "v.",
-              "zh": "推动；挤压"
+              "zh": "推；推动"
             }
           ]
         },
@@ -2133,7 +2127,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "That means it has electronics, such as the device in the jellyfish, that work together with a living system.",
-          "zh": "这意味着它拥有像水母体内装置那样的电子元件，并且与生命系统协同工作。",
+          "zh": "这意味着它拥有像水母体内装置那样的电子设备，并且与生命系统协同工作。",
           "words": [
             {
               "w": "work together with",
@@ -2179,7 +2173,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "It may seem strange or weird to mix-up technology and living parts.",
-          "zh": "把科技与生物部件结合在一起听起来可能很奇怪甚至古怪。",
+          "zh": "把科技与生物部件结合在一起看起来可能奇怪或者古怪。",
           "words": [
             {
               "w": "weird",
@@ -2286,7 +2280,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Here are some of the most surprising real examples of animal-machine joins — and the types of tasks they might be especially suited for.",
-          "zh": "下面就是一些最令人惊叹的动物与机器结合的真实案例，以及它们可能特别适合承担的任务类型。",
+          "zh": "下面就是一些最令人惊讶的动物与机器结合的真实案例，以及它们可能特别适合承担的任务类型。",
           "words": [
             {
               "w": "real",
@@ -2339,7 +2333,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "D",
           "text": "A dish of tuna in restaurants costs more than just one animal's life.",
-          "zh": "餐馆里的一盘金枪鱼所付出的代价，远不止一条动物的生命。"
+          "zh": "餐馆里的一盘金枪鱼所付出的代价，不只是一条动物的生命。"
         },
         {
           "key": "E",
@@ -2449,7 +2443,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Saving Ocean Fish: Think Before You Eat",
-          "zh": "拯救海洋鱼类：落箸之前先思考",
+          "zh": "拯救海洋鱼类：吃之前先想一想",
           "words": [
             {
               "w": "ocean",
@@ -2461,7 +2455,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "After a 10-year project to count tuna (金枪鱼) and other large fish in the world's oceans, scientists have made a very surprising discovery: these fish are almost gone.",
-          "zh": "经过一项历时 10 年、统计世界各大洋中金枪鱼和其他大型鱼类数量的项目后，科学家们有了一个令人震惊的发现：这些鱼类几乎快要消失了。",
+          "zh": "经过一项历时 10 年、统计世界各大洋中金枪鱼和其他大型鱼类数量的项目后，科学家们有了一个非常令人惊讶的发现：这些鱼类几乎已经消失了。",
           "words": [
             {
               "w": "tuna",
@@ -2599,7 +2593,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[43|A dish of tuna in restaurants costs more than just one animal's life.]]",
-          "zh": "餐馆里的一盘金枪鱼所付出的代价，远不止一条动物的生命。",
+          "zh": "餐馆里的一盘金枪鱼所付出的代价，不只是一条动物的生命。",
           "words": [
             {
               "w": "dish",
@@ -2694,7 +2688,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The Monterey Bay Aquarium gives seafood choices to anyone hoping to keep healthy without destroying the environment.",
-          "zh": "蒙特雷湾水族馆为任何既想保持健康又不想破坏环境的人提供海鲜选择清单。",
+          "zh": "蒙特雷湾水族馆为任何既想保持健康又不想破坏环境的人提供海鲜选择。",
           "words": [
             {
               "w": "aquarium",
@@ -4108,7 +4102,7 @@ window.JINAN_PAPERS.push({
               "metal n. 金属"
             ]
           },
-          "stemZh": "午后的阳光照______窗户，让诺瓦的金属身体闪闪发亮。"
+          "stemZh": "午后的阳光______窗户照进来，把诺瓦的金属身体映得闪闪发亮。"
         },
         {
           "id": "68",
@@ -4128,7 +4122,7 @@ window.JINAN_PAPERS.push({
               "drop v. 掉落；放下"
             ]
           },
-          "stemZh": "汤姆变得非常______ (surprise)，手中的工具都掉了。"
+          "stemZh": "汤姆非常______ (surprise)，连工具都掉在了地上。"
         },
         {
           "id": "69",
@@ -4148,7 +4142,7 @@ window.JINAN_PAPERS.push({
               "count the minutes 数着分钟（度日如年）"
             ]
           },
-          "stemZh": "“______我觉得我是会的，”诺瓦说，“你去上学时，我一分钟一分钟地数着时间。”"
+          "stemZh": "“______我觉得我是会的，”诺瓦说，“你去上学的时候，我就一分钟一分钟地数着时间。”"
         },
         {
           "id": "70",
@@ -4168,7 +4162,7 @@ window.JINAN_PAPERS.push({
               "feeling n. 感受；情感（常用复数）"
             ]
           },
-          "stemZh": "他的机器人原本应该打扫房间和辅导作业，而不是谈论______ (feeling)。"
+          "stemZh": "他的机器人原本应该打扫房间和做作业，而不是谈论______ (feeling)。"
         },
         {
           "id": "71",
@@ -4230,7 +4224,7 @@ window.JINAN_PAPERS.push({
               "share v. 分享"
             ]
           },
-          "stemZh": "他走进厨房______ (get) 两个冰淇淋。"
+          "stemZh": "他去厨房______ (get) 两个冰淇淋。"
         },
         {
           "id": "74",
@@ -4329,7 +4323,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Suddenly, Nova's blue eyes blinked, and he asked, \"Do you ever feel...lonely?\"",
-          "zh": "突然，诺瓦蓝色的眼睛眨了眨，他问道：“你曾经觉得……孤独吗？”",
+          "zh": "突然，诺瓦蓝色的眼睛眨了眨，他问道：“你有时会觉得……孤独吗？”",
           "words": [
             {
               "w": "blink",
@@ -4422,7 +4416,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "His robot was supposed to clean rooms and do homework, not talk about [[70|feelings]].",
-          "zh": "他的机器人原本只该打扫房间和辅导作业，而不是谈论情感。",
+          "zh": "他的机器人原本应该打扫房间和做作业，而不是谈论情感。",
           "words": [
             {
               "w": "be supposed to",
@@ -4532,7 +4526,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Nova's eyes were lit up.",
-          "zh": "诺瓦的眼睛顿时亮了起来。",
+          "zh": "诺瓦的眼睛亮了起来。",
           "words": [
             {
               "w": "light up",

@@ -163,7 +163,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 7,
           "en": "Address: No.137 Xizhimenwai Street · For more information, you can call 010-683×××74 or go on the Internet (www.beijingzoo.com).",
-          "zh": "地址：西直门外大街 137 号。欲了解更多信息，可拨打 010-683×××74 或登录官网（www.beijingzoo.com）。",
+          "zh": "地址：西直门外大街 137 号。欲了解更多信息，可拨打 010-683×××74 或上网（www.beijingzoo.com）查询。",
           "words": [
             {
               "w": "address",
@@ -502,7 +502,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "It’s a habit that many people of her age seem to have.",
-          "zh": "她那一代的许多人似乎都有这种习惯。",
+          "zh": "和她同龄的许多人似乎都有这种习惯。",
           "words": []
         },
         {
@@ -514,7 +514,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "We would sit together and read books, go to the swimming pool, watch some travel programs or documentaries on TV, do some gardening, try some board games, and then do it all again the next day.",
-          "zh": "我们会坐在一起看书、去游泳池游泳、看电视上的旅游节目或纪录片、打理园艺、玩桌游，第二天再把这些乐事重温一遍。",
+          "zh": "我们会坐在一起看书、去游泳池游泳、看电视上的旅游节目或纪录片、打理园艺、玩桌游，第二天再把这些事全都做一遍。",
           "words": [
             {
               "w": "documentary",
@@ -601,7 +601,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "As for getting older and wiser, Solveig keeps an adventurous mindset (思维模式).",
-          "zh": "至于随着年岁增长变得更加睿智，索尔维格始终保持着敢于探索的新奇心态。",
+          "zh": "至于随着年岁增长变得更加睿智，索尔维格保持着敢于冒险的心态。",
           "words": [
             {
               "w": "adventurous",
@@ -630,7 +630,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "I’m excited because I’ll get to learn all about old people!” she said.",
-          "zh": "我可兴奋了，因为我能借机好好了解一下老年人！”她笑着说。",
+          "zh": "我可兴奋了，因为我将有机会了解关于老年人的一切！”她说。",
           "words": []
         }
       ],
@@ -902,7 +902,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Now scientists have discovered a new idea of why teens act that way.",
-          "zh": "如今，科学家对青少年为何会如此行事提出了全新见解。",
+          "zh": "如今，科学家对青少年为何会如此行事有了新的看法。",
           "words": [
             {
               "w": "discover",
@@ -926,7 +926,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Only during adolescence(青春期) do our brains truly “grow up”.",
-          "zh": "只有在青春期，大脑才真正开始“成长”。",
+          "zh": "只有在青春期，我们的大脑才真正“长大”。",
           "words": [
             {
               "w": "adolescence",
@@ -950,7 +950,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "But a still developing brain isn’t good at dealing with such kind of situation. That <u>contributes to</u> some bad results.",
-          "zh": "然而，尚在发育中的大脑并不擅长应对这类剧烈变化，这就导致了一些不良后果。",
+          "zh": "然而，尚在发育中的大脑并不擅长应对这类情况，这就导致了一些不良后果。",
           "words": [
             {
               "w": "deal with",
@@ -1084,7 +1084,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "The scientists’ findings suggest that the impulses(冲动行事) of the teen brain can help teens leave their parents’ care and live their own lives successfully.",
-          "zh": "科学家的研究结果表明，青春期大脑的冲动行事能够帮助青少年走出父母的庇护，成功开启自己独立的人生。",
+          "zh": "科学家的研究结果表明，青春期大脑的冲动行事能够帮助青少年走出父母的庇护，成功地过上自己的生活。",
           "words": [
             {
               "w": "impulse",
@@ -1340,7 +1340,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "We often find that weekends and holidays feel so short while classes and work feel so long.",
-          "zh": "我们常常觉得周末和假期过得飞快，而上课和工作却显得格外漫长。",
+          "zh": "我们常常发现，周末和假期感觉那么短，而上课和工作感觉那么长。",
           "words": []
         },
         {
@@ -1358,7 +1358,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "But we still wonder where that strange feeling comes from.",
-          "zh": "可我们仍然好奇，这种奇妙的感觉究竟从何而来。",
+          "zh": "可我们仍然好奇，这种奇怪的感觉究竟从何而来。",
           "words": [
             {
               "w": "wonder",
@@ -1522,7 +1522,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "As a result, we are able to remember far more details (细节) over a short period of time, which makes it seem like time is going more slowly.",
-          "zh": "结果，我们能在极短的时间内记住多得多的细节，这就让人感觉时间仿佛变慢了。",
+          "zh": "结果，我们能在一段很短的时间内记住多得多的细节，这就让人感觉时间仿佛变慢了。",
           "words": [
             {
               "w": "detail",
@@ -1719,7 +1719,7 @@ window.JINAN_PAPERS.push({
             "A": "试卷上还有很多题没做完，但时间已经到了。",
             "B": "从高处坠落时进行数学考试。",
             "C": "睡了一顿长午觉后，我们可能分不清现在是几点。",
-            "D": "工作日常规乘坐校车去上学。"
+            "D": "我们在工作日像往常一样乘校车去上学。"
           },
           "answer": "C",
           "score": 2,
@@ -1869,7 +1869,7 @@ window.JINAN_PAPERS.push({
         {
           "key": "D",
           "text": "But you won’t know unless you open the door.",
-          "zh": "但除非你打开那扇门，否则你永远不会知道。"
+          "zh": "但除非你打开那扇门，否则你不会知道。"
         },
         {
           "key": "E",
@@ -1957,7 +1957,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "[[22|But you won’t know unless you open the door.]]",
-          "zh": "但除非你打开那扇门，否则你永远不会知道。",
+          "zh": "但除非你打开那扇门，否则你不会知道。",
           "words": []
         },
         {
@@ -1991,7 +1991,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "That’s why we also say, “Opportunity knocks but once. ” We use these expressions to ask people to act quickly and to take an opportunity when it comes.",
-          "zh": "这就是为什么我们还会说：“机不可失，时不再来（机会只敲一次门）。”我们用这些表达来提醒人们行动要快，机会来临时要果断把握。",
+          "zh": "这就是为什么我们还会说：“机不可失，时不再来（机会只敲一次门）。”我们用这些表达来提醒人们行动要快，机会来临时要抓住它。",
           "words": []
         },
         {
@@ -2663,7 +2663,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "However, the Huaxia Ancient Music Orchestra has to make [[35|its]] instruments first, as the ancient instruments they need are cultural [[36|treasures]] and cannot be used.",
-          "zh": "然而，华夏古乐团却不得不先亲手制作自己的乐器，因为他们所需的古代乐器属于文化瑰宝，不能直接拿来使用。",
+          "zh": "然而，华夏古乐团却不得不先制作自己的乐器，因为他们所需的古代乐器属于文化瑰宝，不能直接拿来使用。",
           "words": [
             {
               "w": "cultural treasure",
@@ -2692,7 +2692,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "[[38|Because]] it has long been lost in China, Yuan has to do a lot to answer questions about the truth of the instrument.",
-          "zh": "由于“瑟”在中国早已失传，袁家银需要做大量工作来解答观众关于这件乐器真实性的疑问。",
+          "zh": "由于“瑟”在中国早已失传，袁家银需要做大量工作来解答关于这件乐器真实性的疑问。",
           "words": [
             {
               "w": "truth",
@@ -2763,7 +2763,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "Lots of people enjoy it. It plays to a [[44|full]] house almost every time.",
-          "zh": "许多观众非常喜爱他们的演出，几乎场场座无虚席。",
+          "zh": "很多人都喜欢它。它几乎每场演出，全场都是满的（座无虚席）。",
           "words": [
             {
               "w": "play to a full house",
@@ -2792,7 +2792,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "We want visitors to learn culture through not only eyes, but also ears, ” said Huo Kun, head of the orchestra.",
-          "zh": "我们希望观众不仅用眼睛，也能用耳朵来了解文化。”乐团团长霍锟说。",
+          "zh": "我们希望参观者不仅用眼睛，也能用耳朵来了解文化。”乐团团长霍锟说。",
           "words": []
         }
       ],
@@ -3327,7 +3327,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "44",
           "stem": "Lots of people enjoy it. It plays to a ______ house almost every time.",
-          "stemZh": "许多人都非常喜爱。它几乎每次演出都座无虚席（全场爆满）。",
+          "stemZh": "很多人都喜欢它。它几乎每场演出，全场都是______的。",
           "options": [
             {
               "key": "A",
@@ -3459,7 +3459,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "In English, “Where [[47|are]] the restrooms?” and “Could you please tell me where the restrooms are?” are similar requests, but the first could sound [[48|impolite]].",
-          "zh": "在英语中，“洗手间在哪里？”和“请问你能告诉我洗手间在哪里吗？”是意思相近的请求，但第一种说法听起来可能不够礼貌。",
+          "zh": "在英语中，“洗手间在哪里？”和“请问你能告诉我洗手间在哪里吗？”是意思相近的请求，但第一种说法听起来可能不礼貌。",
           "words": [
             {
               "w": "restroom",
@@ -3517,7 +3517,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "[[52|On]] the other hand, it might be all right to say “Where is [[53|my]] book?” in some situations, perhaps with people you know well.",
-          "zh": "另一方面，在某些场合——比如和很熟悉的人说话时——直接问“我的书在哪儿？”或许是可以的。",
+          "zh": "另一方面，在某些场合，也许是和你很熟悉的人说话时，说“我的书在哪儿？”或许是没问题的。",
           "words": [
             {
               "w": "on the other hand",
@@ -3540,7 +3540,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "To order [[54|directly]] like this can sound rude in English.",
-          "zh": "在英语里，像这样直接下命令听起来会很没礼貌。",
+          "zh": "在英语里，像这样直接下命令听起来可能会很无礼。",
           "words": [
             {
               "w": "order",
@@ -3557,7 +3557,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "Usually, in English polite questions are longer and include the extra language, such as “Could you please …?” or “Can I ask …?”",
-          "zh": "通常，英语中礼貌的问句更长，并且包含额外的客套用语，例如“请问您能……吗？”或“我可以问一下……吗？”",
+          "zh": "通常，英语中礼貌的问句更长，并且包含额外的用语，例如“请问您能……吗？”或“我可以问一下……吗？”",
           "words": [
             {
               "w": "include",
@@ -3574,13 +3574,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "It sounds more polite to say, “Peter, could you please lend me your pen?”",
-          "zh": "说“彼得，请问你能把你的笔借给我吗？”",
+          "zh": "说“彼得，请问你能把你的笔借给我吗？”听起来更礼貌。",
           "words": []
         },
         {
           "para": 4,
           "en": "Sometimes we might even need to spend some time [[55|leading]] into a question or a request.",
-          "zh": "听起来就礼貌多了。有时我们甚至可能需要花一点时间来引入一个问题或请求。",
+          "zh": "有时我们甚至可能需要花一点时间来引入一个问题或请求。",
           "words": [
             {
               "w": "spend time doing sth.",
@@ -3612,7 +3612,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "make requests 提出请求"
             ]
-          }
+          },
+          "stemZh": "……在提出______ (request) 时，我们还需要学会如何保持礼貌。"
         },
         {
           "id": "47",
@@ -3630,7 +3631,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "restroom n. 洗手间（常用复数）"
             ]
-          }
+          },
+          "stemZh": "在英语中，“洗手间______ (be) 哪里？”和“请问你能告诉我洗手间在哪里吗？”是意思相近的请求……"
         },
         {
           "id": "48",
@@ -3648,7 +3650,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "impolite adj. 不礼貌的"
             ]
-          }
+          },
+          "stemZh": "……是意思相近的请求，但第一种说法听起来可能______ (polite)。"
         },
         {
           "id": "49",
@@ -3666,7 +3669,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "the way we speak 我们说话的方式"
             ]
-          }
+          },
+          "stemZh": "在英语里，就像在汉语中一样，与不同的人交谈时我们会改变______说话的方式。"
         },
         {
           "id": "50",
@@ -3684,7 +3688,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "rude adj. 粗鲁的；无礼的"
             ]
-          }
+          },
+          "stemZh": "如果你对老师说“我的书在哪儿？”，这听起来会很无礼。______如果你说：“打扰一下，韦斯特先生。请问您知道我的书在哪里吗？”……"
         },
         {
           "id": "51",
@@ -3702,7 +3707,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "sound v. 听起来（系动词）"
             ]
-          }
+          },
+          "stemZh": "……如果你说：“打扰一下，韦斯特先生。请问您知道我的书在哪里吗？”，你的问题______ (sound) 礼貌得多。"
         },
         {
           "id": "52",
@@ -3720,7 +3726,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "on the other hand 另一方面"
             ]
-          }
+          },
+          "stemZh": "______另一方面，在某些场合，说“我的书在哪儿？”或许是没问题的……"
         },
         {
           "id": "53",
@@ -3738,7 +3745,8 @@ window.JINAN_PAPERS.push({
             "vocab": [
               "in some situations 在某些情况下"
             ]
-          }
+          },
+          "stemZh": "……在某些场合，也许是和你很熟悉的人说话时，说“______ (I) 书在哪儿？”或许是没问题的。"
         },
         {
           "id": "54",
@@ -3757,7 +3765,8 @@ window.JINAN_PAPERS.push({
               "order v. 命令",
               "directly adv. 直接地"
             ]
-          }
+          },
+          "stemZh": "在英语里，像这样______ (direct) 下命令听起来可能会很无礼。"
         },
         {
           "id": "55",
@@ -3776,7 +3785,8 @@ window.JINAN_PAPERS.push({
               "spend time doing sth. 花时间做某事",
               "lead into 引入；导入"
             ]
-          }
+          },
+          "stemZh": "有时我们甚至可能需要花一点时间来______ (lead) 一个问题或请求。"
         }
       ],
       "handout": {
@@ -4454,25 +4464,25 @@ window.JINAN_PAPERS.push({
         "keySentences": [
           {
             "en": "Second, some people burn rubbish without following the rules, which makes the air even worse.",
-            "zh": "其次，一些人不遵守规定焚烧垃圾，这让空气变得更糟。",
+            "zh": "其次，一些人不遵守规定焚烧垃圾，这使得空气状况变得更糟。",
             "pattern": "完整句子, which makes + 宾语 + 形容词比较级",
             "note": "非限制性定语从句指代前面整件事，makes 用第三人称单数，非常适合用来补充说明污染后果。"
           },
           {
             "en": "We can choose public transport or ride bikes instead of driving cars.",
-            "zh": "我们可以选择公共交通或骑自行车，而不是开车。",
+            "zh": "我们可以选择公共交通工具或骑自行车，而不是开车。",
             "pattern": "We can ... instead of doing sth.",
             "note": "提环保建议最实用的对比句式，注意 of 后动词加 -ing。"
           },
           {
             "en": "Moreover, planting more trees and sorting waste properly can help clean the air.",
-            "zh": "此外，多植树以及规范地进行垃圾分类有助于净化空气。",
+            "zh": "而且，多植树和规范地进行垃圾分类有助于净化空气。",
             "pattern": "Doing A and doing B can help do sth.",
             "note": "动名词短语作主语能让句子结构脱离千篇一律的 We should...。"
           },
           {
             "en": "If we work together, we will enjoy clear blue skies again.",
-            "zh": "如果我们齐心协力，就能再次享受到澄澈的蓝天。",
+            "zh": "如果我们携手努力，就能重新享受到澄澈的蓝天。",
             "pattern": "If + 一般现在时, 主语 + will + 动词原形",
             "note": "经典环保类作文结尾升华句，简短有力、符合主将从现原则。"
           }
