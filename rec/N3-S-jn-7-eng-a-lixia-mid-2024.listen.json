@@ -1,0 +1,110 @@
+{
+"id": "jn-7-eng-a-lixia-mid-2024",
+"clips": [
+{
+"kind": "s",
+"key": "4acdd235",
+"text": "All the people at the party have a great time.",
+"ps": "ˈɔl ðə pˈipᵊl æt ðə pˈɑɹTi hæv ɐ ɡɹˈAt tˈIm .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"All the people at the party have a great time."
+],
+"said": "ɑː l ð ə p iː p əl l æ t ð ə p ɑːɹ ɾ i h æ v ɐ ɡ ɹ eɪ t t aɪ m",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 2.5,
+"peak": -4.9,
+"level": -22.1,
+"head": -65.3,
+"tail": -85.8,
+"floor": -98.1,
+"pause": 0.1,
+"click": 27.6,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "5dc29dac",
+"text": "Bernnan Gould is a 19-year-old boy with big eyes and short hair.",
+"ps": "bˈɜɹnən ɡˈuld ɪz ɐ nˌIntˈin jˈɪɹ ˈOld bˈY wɪð bˈɪɡ ˈIz ænd ʃˈɔɹt hˈɛɹ .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Bernan Gould is a 19-year-old boy with big eyes and short hair."
+],
+"said": "b ɜː n ə n ɡ uː l d ɪ z ɐ n aɪ n t iː n j ɪɹ ɹ oʊ l d b oɪ w ɪ ð b ɪ ɡ aɪ z æ n d ʃ oːɹ t h ɛ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 4.16,
+"peak": -6.5,
+"level": -21.9,
+"head": -69.9,
+"tail": -84.2,
+"floor": -86.7,
+"pause": 0.19,
+"click": 25.5,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "9b4e9aaf",
+"text": "That's what Fiona usually does to others.",
+"ps": "ðˈæts wˌʌt fɪˈOnə jˈuʒəwəli dˈʌz tʊ ˈʌðəɹz .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"That's what Fiona usually does to others."
+],
+"said": "ð æ t s w ʌ t f iː oʊ n ɐ j uː ʒ uː l i d ʌ z t ə ʌ ð ɚ z",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 2.46,
+"peak": -6.8,
+"level": -22.0,
+"head": -64.1,
+"tail": -83.9,
+"floor": -98.0,
+"pause": 0.04,
+"click": 13.5,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "5f9dba99",
+"text": "She is an eleven-year-old girl who has a lot of friends.",
+"ps": "ʃˌi ɪz ɐn əlˈɛvᵊnjˌɪɹˈOld ɡˈɜɹl hˌu hæz ɐ lˈɑt ʌv fɹˈɛndz .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"She is an 11-year-old girl who has a lot of friends."
+],
+"said": "ʃ iː ɪ z ɐ n ə l ɛ v ə n j ɪɹ ɹ oʊ l d ɡ ɜː l h uː h æ z ɐ l ɑː ɾ ʌ f f ɹ ɛ n d z",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 3.21,
+"peak": -8.2,
+"level": -22.0,
+"head": -65.8,
+"tail": -82.5,
+"floor": -95.9,
+"pause": 0.26,
+"click": 16.2,
+"blip": 0
+}
+],
+"alt": {}
+}

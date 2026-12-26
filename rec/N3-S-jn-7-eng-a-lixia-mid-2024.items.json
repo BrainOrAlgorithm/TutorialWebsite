@@ -1,0 +1,45 @@
+{
+ "id": "jn-7-eng-a-lixia-mid-2024",
+ "unknown": [
+  "Bernnan=bˈɜɹnən",
+  "Fiona=fɪˈOnə"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "All the people at the party have a great time.",
+   "key": "4acdd235",
+   "text": "All the people at the party have a great time.",
+   "file": "audio/s/jn-7-eng-a-lixia-mid-2024/4acdd235.opus",
+   "ps": "ˈɔl ðə pˈipᵊl æt ðə pˈɑɹTi hæv ɐ ɡɹˈAt tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Bernnan Gould is a 19-year-old boy with big eyes and short hair.",
+   "key": "5dc29dac",
+   "text": "Bernnan Gould is a 19-year-old boy with big eyes and short hair.",
+   "file": "audio/s/jn-7-eng-a-lixia-mid-2024/5dc29dac.opus",
+   "ps": "bˈɜɹnən ɡˈuld ɪz ɐ nˌIntˈin jˈɪɹ ˈOld bˈY wɪð bˈɪɡ ˈIz ænd ʃˈɔɹt hˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "That's what Fiona usually does to others.",
+   "key": "9b4e9aaf",
+   "text": "That's what Fiona usually does to others.",
+   "file": "audio/s/jn-7-eng-a-lixia-mid-2024/9b4e9aaf.opus",
+   "ps": "ðˈæts wˌʌt fɪˈOnə jˈuʒəwəli dˈʌz tʊ ˈʌðəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She is an eleven-year-old girl who has a lot of friends.",
+   "key": "5f9dba99",
+   "text": "She is an eleven-year-old girl who has a lot of friends.",
+   "file": "audio/s/jn-7-eng-a-lixia-mid-2024/5f9dba99.opus",
+   "ps": "ʃˌi ɪz ɐn əlˈɛvᵊnjˌɪɹˈOld ɡˈɜɹl hˌu hæz ɐ lˈɑt ʌv fɹˈɛndz ."
+  }
+ ]
+}
