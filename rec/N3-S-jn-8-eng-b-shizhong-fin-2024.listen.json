@@ -1,0 +1,87 @@
+{
+"id": "jn-8-eng-b-shizhong-fin-2024",
+"clips": [
+{
+"kind": "s",
+"key": "4112909e",
+"text": "Signature: Eric Schulz; Date: May 30, 2024.",
+"ps": "sˈɪɡnəʧəɹ : ˈɛɹɪk ʃˈʊlts ; dˈAt : mˈA θˈɜɹTi , twˈɛnti twˈɛnti fˈɔɹ .",
+"ok": true,
+"heard": false,
+"by": "phones",
+"near": 0.049,
+"asr": [
+"Signature Eric Schultz Date, May 30, 2024.",
+"Signature Eric Schultz Date May 30, 2024"
+],
+"said": "s ɪ ɡ n ɪ tʃ ɚ ɛ ɹ ɪ k ʃ ʊ l t s d eɪ t m eɪ θ ɜː ɾ i t w ɛ n i t w ɛ n i f ɔːɹ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 3.98,
+"peak": -7.3,
+"level": -22.0,
+"head": -79.5,
+"tail": -83.5,
+"floor": -89.5,
+"pause": 0.39,
+"click": 16.8,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "276d2dba",
+"text": "A video became popular on August 15, 2023.",
+"ps": "ɐ vˈɪdiO bəkˈAm pˈɑpjələɹ ˌɔn ˈɔɡəst fˌɪftˈin , twˈɛnti twˈɛnti θɹˈi .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"A video became popular on August 15, 2023."
+],
+"said": "ɐ v ɪ d i oʊ b ɪ k eɪ m p ɑː p j ʊ l ɚ ɹ ɔ n ɑː ɡ ə s t f ɪ f t iː n t w ɛ n i t w ɛ n i θ ɹ i",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 3.94,
+"peak": -6.7,
+"level": -21.9,
+"head": -69.8,
+"tail": -84.0,
+"floor": -89.1,
+"pause": 0.31,
+"click": 18.0,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "bc525ce6",
+"text": "The writer of this book, R.J. Palacio, wrote this book from an experience with her son.",
+"ps": "ðə ɹˈITəɹ ʌv ðɪs bˈʊk , ˌɑɹʤˈA pəlˈɑsiO , ɹˈOt ðɪs bˈʊk fɹʌm ɐn ɪkspˈɪɹiəns wɪð hɜɹ sˈʌn .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"The writer of this book, R. J. Palacio, wrote this book from an experience with her son."
+],
+"said": "ð ə ɹ aɪ ɾ ɚ ɹ ʌ v ð ɪ s b ʊ k ɑːɹ dʒ eɪ p ə l ɑː s j oʊ ɹ oʊ t ð ɪ s b ʊ k f ɹ ʌ m ə n ɛ k s p ɪ ɹ i ə n s w ɪ ð h ɚ s ʌ n",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 5.18,
+"peak": -6.7,
+"level": -22.0,
+"head": -57.2,
+"tail": -84.1,
+"floor": -86.7,
+"pause": 0.38,
+"click": 33.3,
+"blip": 0
+}
+],
+"alt": {
+"s:4112909e": 1
+}
+}
