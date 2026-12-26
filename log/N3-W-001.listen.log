@@ -1,0 +1,7 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1300.96it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 40164.98it/s]
+N3-W-001: 24 clips, 23 pass at once
+  seed 1: 1 tried, 0 now pass
+  seed 2: 1 tried, 0 now pass
+  seed 3: 1 tried, 0 now pass
+LISTEN N3-W-001: clips 24 first 23 other seed 0 left 0

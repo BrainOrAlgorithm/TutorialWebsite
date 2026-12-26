@@ -1,0 +1,222 @@
+{
+ "id": "N3-W-001",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "argumentative essay",
+   "pos": "phr.",
+   "key": "argumentative-essay",
+   "text": "argumentative essay.",
+   "ps": "ˌɑɹɡjəmˈɛntəTɪv ˈɛsA .",
+   "file": "audio/w/argumentative-essay.opus"
+  },
+  {
+   "kind": "w",
+   "w": "be … away",
+   "pos": "phr.",
+   "key": "be-away~a2b84d96",
+   "text": "be something away.",
+   "ps": "bi sˈʌmθˌɪŋ əwˈA .",
+   "file": "audio/w/be-away~a2b84d96.opus"
+  },
+  {
+   "kind": "w",
+   "w": "bifocals",
+   "pos": "n.",
+   "key": "bifocals",
+   "text": "bifocals.",
+   "ps": "bˈIfˌOkᵊlz .",
+   "file": "audio/w/bifocals.opus"
+  },
+  {
+   "kind": "w",
+   "w": "expo",
+   "pos": "n.",
+   "key": "expo",
+   "text": "expo.",
+   "ps": "ˈɛkspˌO .",
+   "file": "audio/w/expo.opus"
+  },
+  {
+   "kind": "w",
+   "w": "flag-raising ceremony",
+   "pos": "phr.",
+   "key": "flag-raising-ceremony~79144613",
+   "text": "flag-raising ceremony.",
+   "ps": "flˌæɡɹˈAzɪŋ sˈɛɹəmˌOni .",
+   "file": "audio/w/flag-raising-ceremony~79144613.opus"
+  },
+  {
+   "kind": "w",
+   "w": "help a lot",
+   "pos": "phr.",
+   "key": "help-a-lot",
+   "text": "help a lot.",
+   "ps": "hˈɛlp ɐ lˈɑt .",
+   "file": "audio/w/help-a-lot.opus"
+  },
+  {
+   "kind": "w",
+   "w": "How do you like …?",
+   "pos": "phr.",
+   "key": "how-do-you-like~6efa8d11",
+   "text": "How do you like something?",
+   "ps": "hˌW dˈu ju lˈIk sˈʌmθˌɪŋ ?",
+   "file": "audio/w/how-do-you-like~6efa8d11.opus"
+  },
+  {
+   "kind": "w",
+   "w": "I'm afraid",
+   "pos": "phr.",
+   "key": "i-m-afraid~3af82ad3",
+   "text": "I'm afraid.",
+   "ps": "ˌIm əfɹˈAd .",
+   "file": "audio/w/i-m-afraid~3af82ad3.opus"
+  },
+  {
+   "kind": "w",
+   "w": "in an hour",
+   "pos": "phr.",
+   "key": "in-an-hour",
+   "text": "in an hour.",
+   "ps": "ɪn ɐn ˈWəɹ .",
+   "file": "audio/w/in-an-hour.opus"
+  },
+  {
+   "kind": "w",
+   "w": "It takes sb. some time to do sth.",
+   "pos": "phr.",
+   "key": "it-takes-sb-some-time-to-do-sth~1e6f8fc3",
+   "text": "It takes somebody some time to do something.",
+   "ps": "ˌɪt tˈAks sˈʌmbədi sˌʌm tˈIm tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/it-takes-sb-some-time-to-do-sth~1e6f8fc3.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Let me see.",
+   "pos": "phr.",
+   "key": "let-me-see~5835969b",
+   "text": "Let me see.",
+   "ps": "lˈɛt mˌi sˈi .",
+   "file": "audio/w/let-me-see~5835969b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "logical",
+   "pos": "adj.",
+   "key": "logical",
+   "text": "logical.",
+   "ps": "lˈɑʤəkᵊl .",
+   "file": "audio/w/logical.opus"
+  },
+  {
+   "kind": "w",
+   "w": "New Year's Party",
+   "pos": "phr.",
+   "key": "new-year-s-party~dcf2f1c4",
+   "text": "New Year's Party.",
+   "ps": "nˈu jˈɪɹz pˈɑɹTi .",
+   "file": "audio/w/new-year-s-party~dcf2f1c4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "newly-built",
+   "pos": "adj.",
+   "key": "newly-built~8e7d5b23",
+   "text": "newly-built.",
+   "ps": "nˌulibˈɪlt .",
+   "file": "audio/w/newly-built~8e7d5b23.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Rome wasn't built in a day.",
+   "pos": "phr.",
+   "key": "rome-wasn-t-built-in-a-day~aec966aa",
+   "text": "Rome wasn't built in a day.",
+   "ps": "ɹˈOm wˈʌzᵊnt bˈɪlt ɪn ɐ dˈA .",
+   "file": "audio/w/rome-wasn-t-built-in-a-day~aec966aa.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take a different way",
+   "pos": "phr.",
+   "key": "take-a-different-way",
+   "text": "take a different way.",
+   "ps": "tˈAk ɐ dˈɪfəɹənt wˈA .",
+   "file": "audio/w/take-a-different-way.opus"
+  },
+  {
+   "kind": "w",
+   "w": "That's for sure!",
+   "pos": "phr.",
+   "key": "that-s-for-sure~5151b785",
+   "text": "That's for sure!",
+   "ps": "ðˈæts fɔɹ ʃˈʊɹ !",
+   "file": "audio/w/that-s-for-sure~5151b785.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Lantern Festival",
+   "pos": "phr.",
+   "key": "the-lantern-festival~e978558c",
+   "text": "the Lantern Festival.",
+   "ps": "ðə lˈæntəɹn fˈɛstəvᵊl .",
+   "file": "audio/w/the-lantern-festival~e978558c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Year of the Snake",
+   "pos": "n.",
+   "key": "the-year-of-the-snake~be1690dd",
+   "text": "the Year of the Snake.",
+   "ps": "ðə jˈɪɹ ʌv ðə snˈAk .",
+   "file": "audio/w/the-year-of-the-snake~be1690dd.opus"
+  },
+  {
+   "kind": "w",
+   "w": "turn right",
+   "pos": "phr.",
+   "key": "turn-right",
+   "text": "turn right.",
+   "ps": "tˈɜɹn ɹˈIt .",
+   "file": "audio/w/turn-right.opus"
+  },
+  {
+   "kind": "w",
+   "w": "volleyball court",
+   "pos": "n.",
+   "key": "volleyball-court",
+   "text": "volleyball court.",
+   "ps": "vˈɑlibˌɔl kˈɔɹt .",
+   "file": "audio/w/volleyball-court.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wander",
+   "pos": "v.",
+   "key": "wander",
+   "text": "wander.",
+   "ps": "wˈɑndəɹ .",
+   "file": "audio/w/wander.opus"
+  },
+  {
+   "kind": "w",
+   "w": "What do you think of …?",
+   "pos": "phr.",
+   "key": "what-do-you-think-of~4216bcb5",
+   "text": "What do you think of something?",
+   "ps": "wˌʌt dˈu ju θˈɪŋk ʌv sˈʌmθˌɪŋ ?",
+   "file": "audio/w/what-do-you-think-of~4216bcb5.opus"
+  },
+  {
+   "kind": "w",
+   "w": "What does … look like?",
+   "pos": "phr.",
+   "key": "what-does-look-like~4a7c673b",
+   "text": "What does something look like?",
+   "ps": "wˌʌt dˈʌz sˈʌmθˌɪŋ lˈʊk lˈIk ?",
+   "file": "audio/w/what-does-look-like~4a7c673b.opus"
+  }
+ ]
+}
