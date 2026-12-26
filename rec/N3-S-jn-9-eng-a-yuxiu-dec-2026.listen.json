@@ -1,0 +1,84 @@
+{
+"id": "jn-9-eng-a-yuxiu-dec-2026",
+"clips": [
+{
+"kind": "s",
+"key": "b9593f1d",
+"text": "An artist named Breaking Rust, who is not a real person, brought out the song Walk My Walk.",
+"ps": "ɐn ˈɑɹTɪst nˈAmd bɹˈAkɪŋ ɹˈʌst , hˌu ɪz nˌɑt ɐ ɹˈiᵊl pˈɜɹsᵊn , bɹˈɔt ˈWt ðə sˈɔŋ wˈɔk mˌI wˈɔk .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"An artist named Breaking Rust, who is not a real person, brought out the song Walk My Walk."
+],
+"said": "æ n ɑːɹ ɾ ɪ s t n eɪ m d b ɹ eɪ k ɪ ŋ ɹ ʌ s t h uː ɪ z n ɑː t ɐ ɹ iː l p ɜː s ə n b ɹ ɑː ɾ aʊ t ð ə s ɑː ŋ w ɑː k m aɪ w ɑː k",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 5.58,
+"peak": -6.0,
+"level": -22.0,
+"head": -64.4,
+"tail": -84.7,
+"floor": -86.8,
+"pause": 0.4,
+"click": 32.5,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "1f745ae8",
+"text": "Tom: To the playground. I'll try out for the school volleyball team. Could you come to cheer for me?",
+"ps": "tˈɑm : tə ðə plˈAɡɹˌWnd . ˌIl tɹˈI ˈWt fɔɹ ðə skˈul vˈɑlibˌɔl tˈim . kˌʊd ju kˈʌm tə ʧˈɪɹ fɔɹ mˌi ?",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Tom to the playground. I'll try out for the school volleyball team. Could you come to cheer for me?"
+],
+"said": "t ɑː m t ə ð ə p l eɪ ɡ ɹ aʊ n d ɑː l t ɹ aɪ aʊ t f ɜː ð ə s k uː l v ɑː l i b ɔ l t iː m k ə dʒ j uː k ʌ m t ə tʃ iː f ɚ m i",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 5.67,
+"peak": -6.2,
+"level": -21.9,
+"head": -67.2,
+"tail": -84.5,
+"floor": -84.4,
+"pause": 0.41,
+"click": 25.6,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "a69e799b",
+"text": "Dancers from the US-based Martha Graham Dance Company and German fitness influencer Pamela Reif also joined.",
+"ps": "dˈænsəɹz fɹʌm ðə juˌɛsbˈAst mˈɑɹθə ɡɹˈæm dˈæns kˈʌmpᵊni ænd ʤˈɜɹmən fˈɪtnəs ˈɪnflˌuənsəɹ pˈæmələ ɹˈIf ˈɔlsO ʤˈYnd .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Dancers from the U.S.-based Martha Graham Dance Company and German fitness influencer Pamela Reif also joined."
+],
+"said": "d æ n s ɚ z f ʌ m ð ə j uː ɛ s b eɪ s t m ɑːɹ θ ə ɡ ɹ æ m d æ n s k ʌ m p ə n i æ n d dʒ ɜː m ə n f ɪ t n ə s ɪ n f l uː ə n s ɚ p æ m ə l ə ɹ aɪ f ɔː l s oʊ dʒ oɪ n d",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 6.94,
+"peak": -6.2,
+"level": -21.9,
+"head": -63.7,
+"tail": -84.5,
+"floor": -84.6,
+"pause": 0.28,
+"click": 24.3,
+"blip": 0
+}
+],
+"alt": {}
+}
