@@ -1,0 +1,13 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1596.21it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 33532.92it/s]
+jn-7-eng-a-changqing-mid-2025: 188 clips, 177 pass at once
+  seed 1: 11 tried, 0 now pass
+  seed 2: 11 tried, 1 now pass
+  seed 3: 10 tried, 0 now pass
+  seed 4: 3 tried, 0 now pass
+  seed 5: 3 tried, 0 now pass
+  seed 6: 3 tried, 0 now pass
+  seed 7: 3 tried, 0 now pass
+  seed 8: 3 tried, 0 now pass
+  seed L0: 3 tried, 3 now pass
+LISTEN jn-7-eng-a-changqing-mid-2025: clips 188 first 177 other seed 6 left 0
