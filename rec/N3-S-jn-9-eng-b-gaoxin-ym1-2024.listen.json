@@ -1,0 +1,58 @@
+{
+"id": "jn-9-eng-b-gaoxin-ym1-2024",
+"clips": [
+{
+"kind": "s",
+"key": "b38edb6b",
+"text": "CLASS TIMES. Monday to Friday: 8 a.m., 10 a.m., 2 p.m. and 5 p.m. . Saturday to Sunday: 9 a.m., 11 a.m., 1 p.m., 3 p.m. and 5 p.m.",
+"ps": "klˈæs tˈImz . mˈʌndˌA tə fɹˈIdˌA : ˈAt ˌAˈɛm , tˈɛn ˌAˈɛm , tˈu pˌiˈɛm ænd fˈIv pˌiˈɛm . sˈæTəɹdˌA tə sˈʌndˌA : nˈIn ˌAˈɛm , əlˈɛvᵊn ˌAˈɛm , wˈʌn pˌiˈɛm , θɹˈi pˌiˈɛm ænd fˈIv pˌiˈɛm",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Class times Monday to Friday, 8 a.m., 10 a.m., 2 p.m., and 5 p.m. Saturday to Sunday, 9 a.m., 11 a.m., 1 p.m., 3 p.m., and 5 p.m."
+],
+"said": "k l æ s t aɪ m z m ʌ n d eɪ t ə f ɹ aɪ d eɪ eɪ t eɪ ɛ m t ɛ n eɪ ɛ m t uː p iː ɛ m æ n d f aɪ v p iː ɛ m s æ ɾ ɚ d eɪ t ə s ʌ n d eɪ n aɪ n eɪ ɛ m ə l ɛ v ə n eɪ ɛ m w ʌ n p iː ɛ m θ ɹ iː p iː ɛ m æ n d f aɪ v p iː ɛ m",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 12.1,
+"peak": -5.6,
+"level": -22.0,
+"head": -57.2,
+"tail": -85.2,
+"floor": -90.2,
+"pause": 0.57,
+"click": 20.0,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "3a132f54",
+"text": "They have eight men for each team, while we may have the match between two sides with an equal number of men or women players.",
+"ps": "ðˌA hæv ˈAt mˈɛn fɔɹ ˈiʧ tˈim , wˌIl wi mˈA hæv ðə mˈæʧ bətwˈin tˈu sˈIdz wɪð ɐn ˈikwᵊl nˈʌmbəɹ ʌv mˈɛn ɔɹ wˈɪmən plˈAəɹz .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"They have eight men for each team, while we may have the match between two sides with an equal number of men or women players."
+],
+"said": "ð eɪ h æ v eɪ t m ɛ n f ɚ ɹ iː tʃ t iː m w ɑː l w iː m eɪ h æ v ð ə m æ tʃ b ə t w iː n t uː s aɪ d z w ɪ ð ə n iː k w əl n ʌ m b ɚ ɹ ʌ v m ɛ n ɔːɹ w ɪ m ə n p l eɪ ɚ z",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 7.05,
+"peak": -4.8,
+"level": -22.0,
+"head": -71.0,
+"tail": -85.9,
+"floor": -83.4,
+"pause": 0.49,
+"click": 22.9,
+"blip": 0
+}
+],
+"alt": {}
+}
