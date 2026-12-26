@@ -16,8 +16,8 @@ const plain = (s) => String(s || "").replace(/<\/?[a-zA-Z][\w-]*(?:\s+[\w:-]+(?:
 const head = (title, desc, url, up) => `<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}" /><link rel="canonical" href="${url}" />
-<link rel="icon" type="image/png" href="${up}assets/brand/favicon-64.png" /><link rel="stylesheet" href="${up}assets/fonts/fonts.css?v=1" /><link rel="stylesheet" href="${up}site.css?v=1" /></head>
-<body><header class="site-h"><div class="wrap"><a class="brand" href="${up}index.html"><img src="${up}assets/brand/favicon-64.png" alt="" width="30" height="30" />泉城题库</a></div></header><main class="page"><div class="wrap sp">`;
+<link rel="icon" href="${up}favicon.ico?v=2" sizes="any" /><link rel="icon" type="image/png" sizes="32x32" href="${up}assets/brand/favicon-32.png?v=2" /><link rel="icon" type="image/png" sizes="64x64" href="${up}assets/brand/favicon-64.png?v=2" /><link rel="stylesheet" href="${up}assets/fonts/fonts.css?v=1" /><link rel="stylesheet" href="${up}site.css?v=63" /></head>
+<body><header class="site-h"><div class="wrap"><a class="brand" href="${up}index.html"><img src="${up}assets/brand/logo-hd.webp?v=2" alt="" width="79" height="50" decoding="async" />泉城题库</a></div></header><main class="page"><div class="wrap sp">`;
 const foot = `</div></main><footer class="site-f"><div class="wrap"><span>试题版权归原命题单位所有，本站整理供学习使用。</span><a href="index.html">全部试卷目录</a></div></footer></body></html>\n`;
 const out = path.join(ROOT, "p"); fs.rmSync(out, { recursive: true, force: true }); fs.mkdirSync(out);
 const title = (p) => C.typo(String(p.title).replace(/济南济南市/g, "济南市"));
