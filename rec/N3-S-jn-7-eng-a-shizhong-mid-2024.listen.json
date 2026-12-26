@@ -1,0 +1,58 @@
+{
+"id": "jn-7-eng-a-shizhong-mid-2024",
+"clips": [
+{
+"kind": "s",
+"key": "4f24ca3d",
+"text": "Our desks are in a circle.",
+"ps": "ˌWəɹ dˈɛsks ɑɹ ɪn ɐ sˈɜɹkᵊl .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Our desks are in a circle."
+],
+"said": "aʊ d ɛ s k s ɑːɹ ɹ ɪ n ɐ s ɜː k əl",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 1.71,
+"peak": -7.4,
+"level": -21.9,
+"head": -58.5,
+"tail": -83.3,
+"floor": -100.8,
+"pause": 0.04,
+"click": 10.0,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "b002c630",
+"text": "We have math and science centers, our own library and reading center, a computer center and area for hands-on activities to challenge us and make learning fun.",
+"ps": "wˌi hæv mˈæθ ænd sˈIəns sˈɛntəɹz , ˌWəɹ ˈOn lˈIbɹˌɛɹi ænd ɹˈidɪŋ sˈɛntəɹ , ɐ kəmpjˈuTəɹ sˈɛntəɹ ænd ˈɛɹiə fɔɹ hˌændzˈɑn æktˈɪvəTiz tə ʧˈælənʤ ˌʌs ænd mˌAk lˈɜɹnɪŋ fˈʌn .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"We have math and science centers, our own library and reading center, a computer center and area for hands-on activities to challenge us and make learning fun."
+],
+"said": "w iː h æ v m æ θ æ n d s aɪ ə n t s ɛ n t ɚ z aʊ ɹ oʊ n l aɪ b ɹ ɛ ɹ i æ n d ɹ iː d ɪ ŋ s ɛ n t ɚ ɐ k ə m p j uː ɾ ɚ s ɛ n t ɚ æ n d ɛ ɹ i ɐ f ɜː h æ n d z ɑː n æ k t ɪ v ᵻ ɾ i z t ə tʃ æ l ə n dʒ ʌ s æ n d m eɪ k l ɜː n ɪ ŋ f ʌ n",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 9.97,
+"peak": -5.2,
+"level": -22.0,
+"head": -62.3,
+"tail": -85.6,
+"floor": -87.2,
+"pause": 0.45,
+"click": 22.9,
+"blip": 0
+}
+],
+"alt": {}
+}
