@@ -1,0 +1,17 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2279.10it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 35684.03it/s]
+jn-7-eng-b-shizhong-mid-2026: 138 clips, 130 pass at once
+  seed 1: 8 tried, 0 now pass
+  seed 2: 8 tried, 0 now pass
+  seed 3: 8 tried, 0 now pass
+  seed 4: 2 tried, 0 now pass
+  seed 5: 2 tried, 0 now pass
+  seed 6: 2 tried, 0 now pass
+  seed 7: 2 tried, 0 now pass
+  seed 8: 2 tried, 0 now pass
+  seed L0: 2 tried, 1 now pass
+  seed L1: 1 tried, 0 now pass
+  seed L2: 1 tried, 0 now pass
+  seed L3: 1 tried, 0 now pass
+LISTEN jn-7-eng-b-shizhong-mid-2026: clips 138 first 130 other seed 3 left 1
+LEFT s b3e3de76 | eight a.m. (World A): He arrives at school on time. The students stand up to greet the teacher. | 8 a.m., world A, he arrives at school on time. The students stand up to greet the teacher. | eɪ t eɪ ɛ m w ɜː l d eɪ h iː ɐ ɹ aɪ v z æ t s k uː l ɑː n t aɪ m ð ə s t uː d ə n t s t æ n d ʌ p t ə ɡ ɹ iː t ð ə t iː tʃ ɚ | [('stˈudᵊnts', 7, 's', 't', -5.2)] 0.0 []
