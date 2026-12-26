@@ -138,6 +138,7 @@
     const sCnt = LIST.length;
     return `<div class="sc-mode-tabs" role="tablist" aria-label="学段与升学工具切换">
       <a href="#/schools" role="tab" aria-selected="${active === "junior"}" class="sc-mode-tab${active === "junior" ? " on" : ""}">初中学府 <i>${jCnt} 所</i></a>
+      <a href="#/schools/ruxue" role="tab" aria-selected="${active === "ruxue"}" class="sc-mode-tab${active === "ruxue" ? " on" : ""}">怎么进初中</a>
       <a href="#/schools/hs" role="tab" aria-selected="${active === "senior"}" class="sc-mode-tab${active === "senior" ? " on" : ""}">高中学府 <i>${sCnt || 58} 所</i></a>
       <a href="#/schools/path" role="tab" aria-selected="${active === "path"}" class="sc-mode-tab${active === "path" ? " on" : ""}">路径与提分</a>
       <a href="#/schools/policy" role="tab" aria-selected="${active === "policy"}" class="sc-mode-tab${active === "policy" ? " on" : ""}">初升高政策解读</a>
@@ -909,11 +910,9 @@
             ${(sc.aliases && sc.aliases.length) ? `<p class="sc-hero-alias">常用简称 / 校区：${esc(sc.aliases.join("、"))}</p>` : ""}
             <div class="sc-hero-heat">
               <div class="sc-heat-row">
-                ${H ? H.starsHTML(sc.stars) : ""}
-                <span class="sc-heat-val">家长关注度 <b>${esc(sc.heat)}</b> / 100</span>
+                <span class="sc-heat-val">家长关注度 <b>${esc(sc.heat)}</b> / 100</span><small>不是官方排名</small>
               </div>
               <div class="sc-heat-bar is-lg"><i style="width:${Math.max(0, Math.min(100, Number(sc.heat) || 75))}%"></i></div>
-              <small>${esc(sc.scoreNote || "以下录取分数线均核自济南市教育局官方公布数据（满分660分）")}</small>
             </div>
             ${(sc.tags && sc.tags.length) ? `<div class="sc-tags is-lg">${sc.tags.map((t) => `<span>${esc(t)}</span>`).join("")}</div>` : ""}
             <div class="sc-hero-acts">
@@ -1026,6 +1025,7 @@
 
       ${hsDisclaimerHTML()}`;
     document.title = `${sc.name} - 济南高中学府 - 泉城题库`;
+    if (H) H.mountMap(el.querySelector("#hsMiniMap"), () => hsMini(sc));
   }
 
   // ==================== 6 科分差补足规划 & 全站 716 套真题精准配卷引擎 ====================

@@ -4,6 +4,7 @@
  */
 (function () {
   const D = window.QCData, E = window.QuanchengExamEngine, C = window.QCCore;
+  const ADM = window.QCAdmission; // 怎么进这所初中
   const PAPERS = window.JINAN_PAPERS || [];
   const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
   const PAGE = 36;
@@ -172,7 +173,7 @@
     GEO = DATA.geo || null;
     LIST = (DATA.schools || []).map((x) => {
       const o = Object.assign({}, x);
-      o._hay = buildSearchHay(o);
+      o._hay = `${buildSearchHay(o)} ${ADM.hayOf(o.id)}`.toLowerCase();
       return o;
     });
     BY_ID = new Map();
@@ -362,9 +363,18 @@
           if (dd < bd && free(x, y)) { bd = dd; best = [x, y]; }
         }
       }
+      if (!best && !o.district && !o.mini && !z) {
+        // 主城六区那张图圆点太密：找压住圆点最少的地方，字小一点
+        let least = Infinity;
+        for (let y = 34; y < H - 24; y += 10) for (let x = 30; x < W - 30; x += 10) {
+          if (![[x - 16, y - 8], [x + 16, y - 8], [x - 16, y + 8], [x + 16, y + 8]].every(([a, c]) => inShape(d, (a - tx) / k, (c - ty) / (k * sy)))) continue;
+          const n = taken.filter((b) => x - 16 < b[2] && x + 16 > b[0] && y - 8 < b[3] && y + 8 > b[1]).length + Math.hypot(x - ax, y - ay) / 1000;
+          if (n < least) { least = n; best = [x, y, 14]; }
+        }
+      }
       if (!best) return "";
       taken.push([best[0] - w / 2, best[1] - fs / 2, best[0] + w / 2, best[1] + fs / 2]);
-      return `<text class="sm-wm d-${DIST_SLUG[d.name]}${active && !isOn ? " is-dim" : ""}"${o.mini ? "" : ` ${distAttr}="${esc(d.name)}"`} x="${best[0].toFixed(1)}" y="${best[1].toFixed(1)}" font-size="${fs}">${esc(t)}</text>`;
+      return `<text class="sm-wm d-${DIST_SLUG[d.name]}${active && !isOn ? " is-dim" : ""}"${o.mini ? "" : ` ${distAttr}="${esc(d.name)}"`} x="${best[0].toFixed(1)}" y="${best[1].toFixed(1)}" font-size="${best[2] || fs}">${esc(t)}</text>`;
     }).join("");
 
     const dotHTML = dots.map((d) => {
@@ -508,6 +518,7 @@
       </div>
       <div class="sc-meta">${meta.map((m) => `<span>${esc(m)}</span>`).join("")}</div>
       ${sc.summary ? `<p class="sc-sum">${esc(sc.summary)}</p>` : ""}
+      ${ADM.shortOf(sc.id) ? `<p class="sc-way"><b>怎么进</b>${esc(ADM.shortOf(sc.id))}</p>` : ""}
       <div class="sc-card-f">
         <span class="sc-hot" title="家长关注度，不是官方排名">关注度 <b>${esc(sc.heat || 70)}</b></span>
         ${sp.length ? `<span class="sc-pbadge is-school">本校真题 ${sp.length} 套</span>` : ""}
@@ -585,13 +596,13 @@
     const rows = [
       ["区县", (x) => x.district], ["公办民办", (x) => x.nature], ["学制", (x) => x.system],
       ["小学部", (x) => (hasPrimary(x) ? "有" : "没有")], ["寄宿", (x) => x.boarding], ["教育集团", (x) => x.group],
-      ["建校", (x) => x.founded], ["地址", (x) => x.address], ["入学方式", (x) => x.admission],
+      ["建校", (x) => x.founded], ["地址", (x) => x.address], ["怎么进", (x) => ADM.lineOf(x.id)],
       ["本校真题", (x) => { const n = schoolPapersOf(x).length; return n ? `${n} 套` : "暂无"; }], ["关注度", (x) => x.heat]
     ];
     return `<table class="sc-cmpt"><thead><tr><th scope="col"><span class="sr-only">项目</span></th>${l.map((x) => `<th scope="col"><a href="#/schools/${esc(x.id)}">${esc(x.shortName || x.name)}</a></th>`).join("")}</tr></thead>
       <tbody>${rows.map(([k, f]) => {
     const v = l.map((x) => String(f(x) || "未查到"));
-    const diff = new Set(v).size > 1 && !["地址", "入学方式"].includes(k);
+    const diff = new Set(v).size > 1 && !["地址", "怎么进"].includes(k);
     return `<tr${diff ? ' class="is-diff"' : ""}><th scope="row">${k}</th>${v.map((t) => `<td>${esc(t)}</td>`).join("")}</tr>`;
   }).join("")}</tbody></table>`;
   }
@@ -639,7 +650,7 @@
         <div class="sc-main">
       <div class="search sc-search">
         <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
-        <input type="search" id="scQ" value="${esc(S.q)}" placeholder="搜校名、简称、街道、教育集团，如：燕山 / 稼轩 / 唐冶 / 寄宿" autocomplete="off" enterkeyhint="search" aria-label="搜索济南学校" />
+        <input type="search" id="scQ" value="${esc(S.q)}" placeholder="搜校名、小学、小区、路名，如：燕山 / 经十一路小学 / 领秀城" autocomplete="off" enterkeyhint="search" aria-label="搜索济南学校" />
         <button type="button" class="x-ic ${S.q ? "" : "hidden"}" data-sc-clearq aria-label="清空搜索">${E.ICO.x}</button>
       </div>
       ${filtersHTML()}
@@ -691,7 +702,6 @@
       url ? ["学校网站", `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(url.replace(/^https?:\/\//, "").replace(/\/$/, ""))} ↗</a>`, true] : null
     ].filter(Boolean);
     const more = [
-      sc.admission ? ["怎么入学", `<p>${esc(sc.admission)}</p>`] : null,
       sc.features ? ["办学特色", `<p>${esc(sc.features)}</p>`] : null,
       (sc.honors && sc.honors.length) ? ["学校荣誉", `<div class="sc-honors">${sc.honors.map((h) => `<span>${esc(h)}</span>`).join("")}</div>`] : null
     ].filter(Boolean);
@@ -746,6 +756,7 @@
         </div>
       </section>
 
+      ${ADM.sectionHTML(sc)}
       <section class="panel sc-sec sc-file">
         <h2>学校档案</h2>
         <dl class="sc-kv">${facts.map(([k, v, raw]) => `<div><dt>${esc(k)}</dt><dd>${raw ? v : esc(v)}</dd></div>`).join("")}</dl>
@@ -950,10 +961,11 @@
     const isHS = rawSub === "hs" || rawSub.startsWith("hs/");
     const isPath = rawSub === "path";
     const isPolicy = rawSub === "policy";
-    activeSub = isHS ? "hs" : (isPath ? "path" : (isPolicy ? "policy" : ""));
-    curId = (!isHS && !isPath && !isPolicy) ? rawSub : "";
+    const isWay = rawSub === "ruxue";
+    activeSub = isHS ? "hs" : (isPath ? "path" : (isPolicy ? "policy" : (isWay ? "ruxue" : "")));
+    curId = (!isHS && !isPath && !isPolicy && !isWay) ? rawSub : "";
     bindEvents();
-    if (!isHS && !isPath && !isPolicy && queryStr) {
+    if (!activeSub && queryStr) {
       const p = new URLSearchParams(queryStr);
       if (p.has("d")) { S.district = p.get("d") || ""; S.focusId = ""; }
       if (p.has("q")) S.q = p.get("q") || "";
@@ -965,7 +977,7 @@
     if (!DATA) {
       el.innerHTML = `<div class="page-t"><div><h1>济南学府</h1><p>正在加载学校资料和地图…</p></div></div><div class="x-load"><i></i></div>`;
       try {
-        const raw = await D.schools();
+        const [raw] = await Promise.all([D.schools(), ADM.ensureLoaded().catch(() => null)]);
         ingestData(raw);
       } catch (err) {
         el.innerHTML = `<div class="page-t"><h1>济南学府</h1></div><div class="empty"><h3>学府资料没有加载出来</h3><p>请检查网络连接后重试。</p><button type="button" class="btn btn-primary" data-sc-retry>重新加载</button></div>`;
@@ -973,6 +985,7 @@
       }
     }
     if (rootEl !== el) return;
+    if (isWay && ADM.ready()) return ADM.render(el, queryStr);
     if (isHS && window.QCHighSchools) {
       const hsId = rawSub.startsWith("hs/") ? rawSub.slice(3) : "";
       return window.QCHighSchools.render(el, hsId ? "detail" : "list", hsId, queryStr);
@@ -989,7 +1002,7 @@
 
   async function ensureJuniorLoaded() {
     if (DATA) return DATA;
-    const raw = await D.schools();
+    const [raw] = await Promise.all([D.schools(), ADM.ensureLoaded().catch(() => null)]);
     ingestData(raw);
     return DATA;
   }
@@ -1010,6 +1023,7 @@
       safeUrl,
       juniorList: () => LIST.filter((x) => (x.stage || "junior") === "junior"),
       juniorById: (id) => BY_ID.get(id),
+      byId: (id) => BY_ID.get(id),
       juniorCount: () => LIST.filter((x) => (x.stage || "junior") === "junior").length,
       juniorCardHTML: (x) => cardHTML(x, true)
     }
