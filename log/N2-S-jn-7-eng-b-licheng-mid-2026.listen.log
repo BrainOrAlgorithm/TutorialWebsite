@@ -1,0 +1,18 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2356.79it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 32030.85it/s]
+jn-7-eng-b-licheng-mid-2026: 125 clips, 121 pass at once
+  seed 1: 4 tried, 0 now pass
+  seed 2: 4 tried, 1 now pass
+  seed 3: 3 tried, 0 now pass
+  seed 4: 2 tried, 0 now pass
+  seed 5: 2 tried, 0 now pass
+  seed 6: 2 tried, 0 now pass
+  seed 7: 2 tried, 0 now pass
+  seed 8: 2 tried, 0 now pass
+  seed L0: 2 tried, 0 now pass
+  seed L1: 2 tried, 0 now pass
+  seed L2: 2 tried, 0 now pass
+  seed L3: 2 tried, 0 now pass
+LISTEN jn-7-eng-b-licheng-mid-2026: clips 125 first 121 other seed 3 left 2
+LEFT s ee34b7a3 | Jack: I know the zoo is not far. How shall we get there? Mary: We can ride our bikes. It's a good way to do exercise, too. | Jack, I know the zoo is not far. How shall we get there? Mary, we can ride our bikes. It's a good way to do exercise, too. | dʒ æ k aɪ n oʊ ð ə z uː ɪ z n ɑː t f ɑːɹ h aʊ ʃ ɑː l w iː ɡ ɛ t ð ɛ m ɛ ɹ i w iː k ə n ɹ aɪ d ɑːɹ b aɪ k s ɪ t s ɐ ɡ ʊ d w eɪ t ə d uː ɛ k s ɚ s aɪ z t uː | [('ʃˌæl', 1, 'æ', 'ɑː', -5.1)] 0.0 []
+LEFT s c810be40 | Ha-ha, an apple! | Ha-ha, an apple. | h aɪ h ɑː ə n æ p əl | [('hˈɑhˌɑ', 1, 'ɑ', 'aɪ', -6.1)] 0.0 []
