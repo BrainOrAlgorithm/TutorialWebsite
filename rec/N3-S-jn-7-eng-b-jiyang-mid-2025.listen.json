@@ -1,0 +1,120 @@
+{
+"id": "jn-7-eng-b-jiyang-mid-2025",
+"clips": [
+{
+"kind": "s",
+"key": "02a1eb58",
+"text": "I got this leaflet on my way to school this morning and I think the zoo looks great.",
+"ps": "ˌI ɡɑt ðɪs lˈiflət ˌɔn mI wˈA tə skˈul ðɪs mˈɔɹnɪŋ ænd ˌI θˈɪŋk ðə zˈu lˈʊks ɡɹˈAt .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"I got this leaflet on my way to school this morning, and I think the zoo looks great."
+],
+"said": "aɪ ɡ ɑː t ð ɪ s l iː f l ə t ɔ n m aɪ w eɪ ɾ ə s k uː l ð ɪ s m oːɹ n ɪ ŋ æ n d aɪ θ ɪ ŋ k ð ə z uː l ʊ k s ɡ ɹ eɪ t",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 4.58,
+"peak": -3.6,
+"level": -21.9,
+"head": -69.2,
+"tail": -87.2,
+"floor": -83.3,
+"pause": 0.36,
+"click": 19.3,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "70073d1c",
+"text": "Pandas eat bamboo.",
+"ps": "pˈændəz ˈit bˌæmbˈu .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Pandas eat bamboo."
+],
+"said": "p æ n d ə z iː t b æ m b uː",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 1.41,
+"peak": -8.6,
+"level": -21.9,
+"head": -65.0,
+"tail": -82.1,
+"floor": -100.9,
+"pause": 0.04,
+"click": 22.0,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "1deb7506",
+"text": "Jim: Yes.",
+"ps": "ʤˈɪm : jˈɛs .",
+"ok": false,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Jim, yes."
+],
+"said": "dʒ i m j a s",
+"diff": [
+[
+"jˈɛs",
+1,
+"ɛ",
+"a",
+-4.5
+]
+],
+"weak": 4.5,
+"bad": [],
+"dur": 1.12,
+"peak": -6.6,
+"level": -22.0,
+"head": -78.5,
+"tail": -84.2,
+"floor": -107.8,
+"pause": 0.05,
+"click": 18.1,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "9346890d",
+"text": "People in China like eating dumplings not only because they are delicious but also because they carry special meanings.",
+"ps": "pˈipᵊl ɪn ʧˈInə lˈIk ˈiTɪŋ dˈʌmplɪŋz nˌɑt ˈOnli bəkˈʌz ðA ɑɹ dəlˈɪʃəs bˌʌt ˈɔlsO bəkˈʌz ðA kˈɛɹi spˈɛʃᵊl mˈinɪŋz .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"People in China like eating dumplings not only because they are delicious but also because they carry special meanings."
+],
+"said": "p iː p əl l ɪ n tʃ aɪ n ɐ l aɪ k iː ɾ ɪ ŋ d ʌ m p l ɪ ŋ z n ɑː t oʊ n l i b i k ʌ z ð eɪ ɑːɹ d ə l ɪ ʃ ə s b ʌ t ɔː l s oʊ b ɪ k ʌ z ð eɪ k æ ɹ i s p ɛ ʃ əl m iː n ɪ ŋ z",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 7.44,
+"peak": -5.4,
+"level": -21.9,
+"head": -67.7,
+"tail": -85.3,
+"floor": -84.9,
+"pause": 0.46,
+"click": 25.8,
+"blip": 0
+}
+],
+"alt": {
+"s:1deb7506": "L0"
+}
+}
