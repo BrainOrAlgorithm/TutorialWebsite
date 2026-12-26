@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-7-eng-a-changqing-mid-2025","title":"jn-7-eng-a-changqing-mid-2025","sections":[{"id":"x","translation":[{"en":"Tang Jun"},{"en":"My name is Tang Jun. I'm eleven years old."},{"en":"Do you want to be my friend?"},{"en":"I go to MacDonald's farm today."},{"en":"We often spend a happy time together on weekends."}]}]}];

@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-7-eng-a-shizhong-mid-2024","title":"jn-7-eng-a-shizhong-mid-2024","sections":[{"id":"x","translation":[{"en":"Our desks are in a circle."},{"en":"We have math and science centers, our own library and reading center, a computer center and area for hands-on activities to challenge (挑战) us and make learning fun."}]}]}];

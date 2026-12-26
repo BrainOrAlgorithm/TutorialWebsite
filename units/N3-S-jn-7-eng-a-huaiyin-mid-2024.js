@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-7-eng-a-huaiyin-mid-2024","title":"jn-7-eng-a-huaiyin-mid-2024","sections":[{"id":"x","translation":[{"en":"Then he looks under the bed and finds the gift."},{"en":"But be careful: you cannot drink water after you finish your exercise."},{"en":"So outdoor activities like climbing hills, riding bikes and running or jogging are great fun."}]}]}];

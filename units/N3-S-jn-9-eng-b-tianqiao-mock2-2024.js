@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-9-eng-b-tianqiao-mock2-2024","title":"jn-9-eng-b-tianqiao-mock2-2024","sections":[{"id":"x","translation":[{"en":"We can also connect circles with beautiful eyes and babies' round faces."}]}]}];

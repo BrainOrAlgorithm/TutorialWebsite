@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-8-eng-a-huaiyin-fin-2024","title":"jn-8-eng-a-huaiyin-fin-2024","sections":[{"id":"x","translation":[{"en":"Fees(费用): 4:10 p.m. - 6:00 p.m.: $3; 6:00 p.m. - 7:00 p.m.: $5. Free fruit and drinks."},{"en":"Now, more and more people go to the AI restaurant from far away to have a meal."}]}]}];

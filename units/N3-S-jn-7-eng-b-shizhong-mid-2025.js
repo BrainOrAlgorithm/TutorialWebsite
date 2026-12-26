@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-7-eng-b-shizhong-mid-2025","title":"jn-7-eng-b-shizhong-mid-2025","sections":[{"id":"x","translation":[{"en":"If you lose them, you must pay for them."},{"en":"Oranges are 3 yuan a kilo. Apples are 4 yuan a kilo. Pears are only 2 yuan a kilo."},{"en":"The penguins They live at the South Pole. It is always very cold there."}]}]}];

@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-7-eng-b-licheng-mid-2024","title":"jn-7-eng-b-licheng-mid-2024","sections":[{"id":"x","translation":[{"en":"But even with rolling bags, getting upstairs and on buses is still a problem for children."}]}]}];

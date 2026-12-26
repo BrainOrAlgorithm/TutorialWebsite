@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-7-eng-b-yuxiu-mid-2024","title":"jn-7-eng-b-yuxiu-mid-2024","sections":[{"id":"x","translation":[{"en":"Dark blue jackets. Striped ties (条纹领带). Gray trousers."},{"en":"Lenders said that a uniform was about making students look tidy."},{"en":"On Tuesday night and Sunday night, I have to learn to draw pictures. It is not easy for me."}]}]}];
