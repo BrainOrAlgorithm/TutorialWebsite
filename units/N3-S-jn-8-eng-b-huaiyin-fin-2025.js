@@ -1,1 +1,0 @@
-window.JINAN_PAPERS = [{"id":"jn-8-eng-b-huaiyin-fin-2025","title":"jn-8-eng-b-huaiyin-fin-2025","sections":[{"id":"x","translation":[{"en":"On a Sunday afternoon, Paul, a 24-year-old waiter, was working in a restaurant by the Lech River in Germany."}]}]}];

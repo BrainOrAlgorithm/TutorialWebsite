@@ -1,1 +1,0 @@
-window.JINAN_PAPERS = [{"id":"jn-9-eng-a-jiyang-fin-2026","title":"jn-9-eng-a-jiyang-fin-2026","sections":[{"id":"x","translation":[{"en":"Time: 9:00 a.m.—5:00 p.m., on May 15th · Place: On the South International Square"}]}]}];

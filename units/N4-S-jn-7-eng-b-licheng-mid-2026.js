@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-7-eng-b-licheng-mid-2026","title":"jn-7-eng-b-licheng-mid-2026","sections":[{"id":"x","translation":[{"en":"Jack: I know the zoo is not far. How shall we get there? Mary: We can ride our bikes. It's a good way to do exercise, too."}]}]}];

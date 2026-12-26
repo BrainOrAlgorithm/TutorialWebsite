@@ -1,1 +1,0 @@
-window.JINAN_PAPERS = [{"id":"jn-9-eng-b-tianqiao-mock3-2024","title":"jn-9-eng-b-tianqiao-mock3-2024","sections":[{"id":"x","translation":[{"en":"Oceans cover about 71% of the Earth's surface and are home to hundreds of thousands of different kinds of animals and plants."},{"en":"Shanghai has planned Citywalk routes using bus routes to help visitors reach farther places."}]}]}];

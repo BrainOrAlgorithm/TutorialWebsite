@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-8-eng-b-licheng-mid-2024","title":"jn-8-eng-b-licheng-mid-2024","sections":[{"id":"x","translation":[{"en":"Also, intrapersonal communication helps you to keep an eye on your thoughts and feelings."}]}]}];

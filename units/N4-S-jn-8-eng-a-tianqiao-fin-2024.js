@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-8-eng-a-tianqiao-fin-2024","title":"jn-8-eng-a-tianqiao-fin-2024","sections":[{"id":"x","translation":[{"en":"Later, his parents knew his love for it and they decided to send him to a martial arts school."}]}]}];

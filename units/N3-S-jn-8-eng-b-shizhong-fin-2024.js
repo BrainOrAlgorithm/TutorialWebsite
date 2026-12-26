@@ -1,1 +1,0 @@
-window.JINAN_PAPERS = [{"id":"jn-8-eng-b-shizhong-fin-2024","title":"jn-8-eng-b-shizhong-fin-2024","sections":[{"id":"x","translation":[{"en":"Signature: Eric Schulz; Date: May 30, 2024"},{"en":"A video became popular on August 15, 2023."},{"en":"The writer of this book, R.J. Palacio, wrote this book from an experience with her son."}]}]}];

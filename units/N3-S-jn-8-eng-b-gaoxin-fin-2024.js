@@ -1,1 +1,0 @@
-window.JINAN_PAPERS = [{"id":"jn-8-eng-b-gaoxin-fin-2024","title":"jn-8-eng-b-gaoxin-fin-2024","sections":[{"id":"x","translation":[{"en":"We've discussed with them the sports they would like to take part in."},{"en":"And that's useful information — because one day I might want to turn my ME TEAM into a WE TEAM."}]}]}];

@@ -1,1 +1,0 @@
-window.JINAN_PAPERS = [{"id":"jn-8-eng-b-licheng-mid-2025","title":"jn-8-eng-b-licheng-mid-2025","sections":[{"id":"x","translation":[{"en":"B: Don't worry. Why don't you log on to the microblog to share your feelings with others?"}]}]}];

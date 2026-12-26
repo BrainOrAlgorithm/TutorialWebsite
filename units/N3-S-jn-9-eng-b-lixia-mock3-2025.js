@@ -1,1 +1,0 @@
-window.JINAN_PAPERS = [{"id":"jn-9-eng-b-lixia-mock3-2025","title":"jn-9-eng-b-lixia-mock3-2025","sections":[{"id":"x","translation":[{"en":"He points out people can learn calligraphy at any age, as opposed to the opinion that calligraphy must be learned from childhood."},{"en":"For Zhou Jinsheng, writing calligraphy is more like a sports activity."}]}]}];

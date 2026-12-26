@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-8-eng-b-lixia-fin-2025","title":"jn-8-eng-b-lixia-fin-2025","sections":[{"id":"x","translation":[{"en":"Simon: Neither of them. This year I want to do something different."}]}]}];

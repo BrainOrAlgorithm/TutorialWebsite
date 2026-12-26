@@ -1,1 +1,0 @@
-window.JINAN_PAPERS = [{"id":"jn-7-eng-b-lixia-mid-2024","title":"jn-7-eng-b-lixia-mid-2024","sections":[{"id":"x","translation":[{"en":"He had to walk to the street and take a taxi."},{"en":"If so, you are welcome to join our school sports team."},{"en":"Lisa: Pandas. There is a baby panda in the zoo. It's only 10 months old."}]}]}];

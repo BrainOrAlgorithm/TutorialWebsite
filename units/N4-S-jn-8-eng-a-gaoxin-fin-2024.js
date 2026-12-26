@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-8-eng-a-gaoxin-fin-2024","title":"jn-8-eng-a-gaoxin-fin-2024","sections":[{"id":"x","translation":[{"en":"Kevin: Sure, I'd love to. When and where shall we meet?"},{"en":"Mother Ella Karin and Father Andi Cahya Saputra welcomed their second child in November."}]}]}];

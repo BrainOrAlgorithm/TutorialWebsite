@@ -1,1 +1,0 @@
-window.JINAN_PAPERS = [{"id":"jn-7-eng-a-lixia-mid-2024","title":"jn-7-eng-a-lixia-mid-2024","sections":[{"id":"x","translation":[{"en":"All the people at the party have a great time."},{"en":"Bernnan Gould is a 19-year-old boy with big eyes and short hair."},{"en":"That's what Fiona usually does to others."},{"en":"She is an eleven-year-old girl who has a lot of friends."}]}]}];

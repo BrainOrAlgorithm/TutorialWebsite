@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-8-eng-b-changqing-mid-2024","title":"jn-8-eng-b-changqing-mid-2024","sections":[{"id":"x","translation":[{"en":"Students at his school often learn by role-playing in first aid classes."}]}]}];

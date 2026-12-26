@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-9-eng-a-changqing-fin-2025","title":"jn-9-eng-a-changqing-fin-2025","sections":[{"id":"x","translation":[{"en":"And they shared the headphones, singing softly along with the music until Bruce got off at his stop."}]}]}];

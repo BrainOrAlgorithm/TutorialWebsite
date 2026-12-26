@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-8-eng-b-shizhong-27z-mid-2024","title":"jn-8-eng-b-shizhong-27z-mid-2024","sections":[{"id":"x","translation":[{"en":"Sandy: Hmm... That was not nice. Why not say sorry to him?"}]}]}];

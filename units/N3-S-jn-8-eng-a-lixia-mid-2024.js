@@ -1,1 +1,0 @@
-window.JINAN_PAPERS = [{"id":"jn-8-eng-a-lixia-mid-2024","title":"jn-8-eng-a-lixia-mid-2024","sections":[{"id":"x","translation":[{"en":"The following are the four best bookshops of them."},{"en":"\"Mrs Tobin!\" she said excitedly, \"Linda Evans is my mother.\""}]}]}];

@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-8-eng-b-yuxiu-mid-2024","title":"jn-8-eng-b-yuxiu-mid-2024","sections":[{"id":"x","translation":[{"en":"Fangte Water Park is a nice place for great water activities with a fresh and pleasant environment and excellent service (服务)."},{"en":"One day, you will live alone."}]}]}];

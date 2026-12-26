@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-9-eng-a-changqing-fin-2026","title":"jn-9-eng-a-changqing-fin-2026","sections":[{"id":"x","translation":[{"en":"The Xuelong-2 is special. It can break ice with both the front and the back."}]}]}];

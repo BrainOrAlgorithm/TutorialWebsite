@@ -1,0 +1,1 @@
+window.JINAN_PAPERS = [{"id":"jn-9-eng-b-licheng-ym1-2025","title":"jn-9-eng-b-licheng-ym1-2025","sections":[{"id":"x","translation":[{"en":"The rains stopped, and the three had to drink some seawater."}]}]}];
