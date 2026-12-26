@@ -1,0 +1,7 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2425.39it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 30962.36it/s]
+jn-9-eng-a-shanshief-fin-2025: 88 clips, 79 pass at once
+  seed 1: 9 tried, 1 now pass
+  seed 2: 8 tried, 0 now pass
+  seed 3: 8 tried, 1 now pass
+LISTEN jn-9-eng-a-shanshief-fin-2025: clips 88 first 79 other seed 2 left 0
