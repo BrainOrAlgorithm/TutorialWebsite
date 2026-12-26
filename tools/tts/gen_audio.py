@@ -275,6 +275,8 @@ def speech_text_sentence(en):
     s = re.sub(r"(?<=[a-z]{2})\((?=[A-Za-z0-9]{2})", " (", s)                  # Liu Yuxi(772-842)
     s = re.sub(r"(\d) mins?\b\.?", r"\1 minutes", s)
     s = re.sub(r"\bRd\.(?=\s+[A-Z])", "Road,", s)
+    if "•" in s and re.search(r"[ap]\.m\. - (?=[A-Z])", s):                    # "WHEN: - May 7th • 5 p.m.—9 p.m. - June 5th • 9 a.m.": a list, the dash is not "to"
+        s = re.sub(r"\s*•\s*", ", ", re.sub(r"([ap]\.m\.) - (?=[A-Z])", r"\1; ", s)).replace(": - ", ": ")
     s = re.sub(r"\bCO[2₂](?![\d₀-₉])", "C O two", s)                              # the formula, not "co two"
     s = s.replace("Gliese 581g", "Gliese five eighty-one G")                  # a planet, not grams
     s = re.sub(r"(\d) ins\b\.?(?= )", r"\1 inches.", s)

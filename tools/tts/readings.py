@@ -61,6 +61,9 @@ DEFAULT = {w: "v" for w in "compress decrease impress invite overcharge recall r
 DEFAULT["excuse"] = "n"
 
 CONTEXT = [
+    # sentences that failed the sound check with 24 seeds: a small word was swallowed or blurred, so it is asked for more clearly
+    ("How *shall* we get there", "ʃəl"), ("Kevin: Sure, I'd love to. When and where *shall* we meet", "ʃəl"), ("Students at *his* school", "hˈɪz"), ("got off at *his* stop", "hˈɪz"),
+    ("Also, *intrapersonal* communication helps", "ˌɪntɹʌpˈɜɹsənᵊl"), ("Simon: *Neither* of them", "nˈiːðəɹ"), ("Whenever the *borrower* finishes", "bˈɑɹOəɹ"),
     ("turn my *ME* TEAM", "mˈi"), ("into a *WE* TEAM", "wˈi"), ("Tang *Jun.*", "ʤjˈun."), ("Excuse me, *Sir.* Could", "sˌɜɹ."),
     ("holiday comes to a *close*", "klˈOz"), ("*close* unneeded browser tabs", "klˈOz"),
     ("species *live* in", "lˈɪv"), ("*live* something lives", "lˈɪv"), ("live something *lives*", "lˈIvz"),
