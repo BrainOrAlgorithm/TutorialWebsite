@@ -1,0 +1,58 @@
+{
+"id": "jn-8-eng-b-gaoxin-fin-2024",
+"clips": [
+{
+"kind": "s",
+"key": "cb061de4",
+"text": "We've discussed with them the sports they would like to take part in.",
+"ps": "wˌiv dəskˈʌst wɪð ðˌɛm ðə spˈɔɹts ðA wʊd lˈIk tə tˈAk pˈɑɹt ˈɪn .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"We've discussed with them the sports they would like to take part in."
+],
+"said": "w iː v d ɪ s k ʌ s t w ɪ ð ɛ m ð ə s p ɔːɹ t s ð eɪ w ə d l aɪ k t ə t eɪ k p ɑːɹ ɾ ɪ n",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 3.55,
+"peak": -6.7,
+"level": -22.0,
+"head": -62.1,
+"tail": -84.1,
+"floor": -89.3,
+"pause": 0.17,
+"click": 19.8,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "0fe85b42",
+"text": "And that's useful information, because one day I might want to turn my ME TEAM into a WE TEAM.",
+"ps": "ˌænd ðˈæts jˈusfᵊl ˌɪnfəɹmˈAʃən , bəkˈʌz wˈʌn dˈA ˌI mˌIt wˈɑnt tə tˈɜɹn mI mˈi tˈim ˈɪntu ɐ wˈi tˈim .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"And that's useful information, because one day I might want to turn my me team into a we team."
+],
+"said": "æ n d ð æ t s j uː s f əl ɪ n f ɚ m eɪ ʃ ə n b ɪ k ʌ z w ʌ n d eɪ aɪ m aɪ t w a n t ɐ t ɜː n m aɪ m iː t iː m ɪ n t uː ɐ w iː t iː m",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 5.69,
+"peak": -5.5,
+"level": -22.0,
+"head": -69.1,
+"tail": -85.2,
+"floor": -84.0,
+"pause": 0.43,
+"click": 27.8,
+"blip": 0
+}
+],
+"alt": {}
+}
