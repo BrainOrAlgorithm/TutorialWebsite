@@ -1,0 +1,33 @@
+{
+"id": "jn-9-eng-a-jiyang-fin-2026",
+"clips": [
+{
+"kind": "s",
+"key": "803395bd",
+"text": "Time: nine a.m. to five p.m., on May 15th. Place: On the South International Square.",
+"ps": "tˈIm : nˈIn ˌAˈɛm tə fˈIv pˌiˈɛm , ˌɔn mˈA fˌɪftˈinθ . plˈAs : ˌɔn ðə sˈWθ ˌɪntəɹnˈæʃᵊnəl skwˈɛɹ .",
+"ok": true,
+"heard": true,
+"by": "medium",
+"near": 0.0,
+"asr": [
+"Time 9 a.m. to 5 p.m. on May 15. Place on the South International Square.",
+"Time 9 a.m. to 5 p.m. on May 15th. Place on the South International Square."
+],
+"said": "t aɪ m n aɪ n eɪ ɛ m t ə f aɪ v p iː ɛ m ɔ n m eɪ f ɪ f t iː n θ p l eɪ s ɔ n ð ə s aʊ θ ɪ n t ɚ n æ ʃ ə n əl s k w ɛ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 6.11,
+"peak": -5.7,
+"level": -22.0,
+"head": -65.7,
+"tail": -85.0,
+"floor": -95.3,
+"pause": 0.5,
+"click": 19.8,
+"blip": 0
+}
+],
+"alt": {}
+}
