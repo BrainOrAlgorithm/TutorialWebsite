@@ -1,0 +1,7 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2325.00it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 30202.01it/s]
+jn-8-eng-b-gaoxin-mid-2024: 170 clips, 164 pass at once
+  seed 1: 6 tried, 0 now pass
+  seed 2: 6 tried, 0 now pass
+  seed 3: 6 tried, 1 now pass
+LISTEN jn-8-eng-b-gaoxin-mid-2024: clips 170 first 164 other seed 1 left 0

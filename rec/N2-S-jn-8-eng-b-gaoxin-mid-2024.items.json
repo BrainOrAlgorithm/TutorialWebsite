@@ -1,0 +1,1539 @@
+{
+ "id": "jn-8-eng-b-gaoxin-mid-2024",
+ "unknown": [
+  "Airparking=ˈɛɹpɑɹkɪŋ",
+  "Leatrice=lˈitɹɪs"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Let's Explore the Nature!",
+   "key": "b5a4b766",
+   "text": "Let's Explore the Nature!",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/b5a4b766.opus",
+   "ps": "lˈɛts ɪksplˈɔɹ ðə nˈAʧəɹ !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Are you interested in animals and nature?",
+   "key": "c6f845f8",
+   "text": "Are you interested in animals and nature?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/c6f845f8.opus",
+   "ps": "ˌɑɹ ju ˈɪntɹəstᵻd ɪn ˈænəmᵊlz ænd nˈAʧəɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Here comes your chance!",
+   "key": "b4f0e8c6",
+   "text": "Here comes your chance!",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/b4f0e8c6.opus",
+   "ps": "hˈɪɹ kˈʌmz jʊɹ ʧˈæns !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You can take part in many hands-on activities and meet with live animals—lions, pandas, tigers, and so on!",
+   "key": "8b286f25",
+   "text": "You can take part in many hands-on activities and meet with live animals, lions, pandas, tigers, and so on!",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/8b286f25.opus",
+   "ps": "jˌu kæn tˈAk pˈɑɹt ɪn mˈɛni hˌændzˈɑn æktˈɪvəTiz ænd mˈit wɪð lˈIv ˈænəmᵊlz , lˈIənz , pˈændəz , tˈIɡəɹz , ænd sˌO ˌɔn !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "More information about the program is as follows:",
+   "key": "3e286074",
+   "text": "More information about the program is as follows.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/3e286074.opus",
+   "ps": "mˈɔɹ ˌɪnfəɹmˈAʃən əbˈWt ðə pɹˈOɡɹˌæm ɪz æz fˈɑlOz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Age: Students aged 8-16",
+   "key": "ea9ef529",
+   "text": "Age: Students aged 8 to 16.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/ea9ef529.opus",
+   "ps": "ˈAʤ : stˈudᵊnts ˈAʤd ˈAt tə sˌɪkstˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Groups: There are 2 programs for you to choose from. Each program needs at most 15 students.",
+   "key": "174662dc",
+   "text": "Groups: There are 2 programs for you to choose from. Each program needs at most 15 students.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/174662dc.opus",
+   "ps": "ɡɹˈups : ðˌɛɹ ɑɹ tˈu pɹˈOɡɹˌæmz fɔɹ ju tə ʧˈuz fɹʌm . ˈiʧ pɹˈOɡɹˌæm nˈidz æt mˈOst fˌɪftˈin stˈudᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Program A — Dates: 12th-14th July, 2024; Time: 10:00 a.m.-4:00 p.m.",
+   "key": "c344b91f",
+   "text": "Program A, Dates: 12th to 14th July, 2024; Time: ten a.m. to four p.m.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/c344b91f.opus",
+   "ps": "pɹˈOɡɹˌæm ˈA , dˈAts : twˈɛlfθ tə fˌɔɹtˈinθ ʤəlˈI , twˈɛnti twˈɛnti fˈɔɹ ; tˈIm : tˈɛn ˌAˈɛm tə fˈɔɹ pˌiˈɛm"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Program B — Dates: 9th-11th August, 2024; Time: 10:00 a.m.-4:00 p.m.",
+   "key": "705e0c44",
+   "text": "Program B, Dates: 9th to 11th August, 2024; Time: ten a.m. to four p.m.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/705e0c44.opus",
+   "ps": "pɹˈOɡɹˌæm bˈi , dˈAts : nˈInθ tʊ əlˈɛvənθ ˈɔɡəst , twˈɛnti twˈɛnti fˈɔɹ ; tˈIm : tˈɛn ˌAˈɛm tə fˈɔɹ pˌiˈɛm"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Program cost: $230 for members; $250 for non-members (非会员).",
+   "key": "199fc94c",
+   "text": "Program cost: $230 for members; $250 for non-members.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/199fc94c.opus",
+   "ps": "pɹˈOɡɹˌæm kˈɔst :  tˈu hˈʌndɹəd θˈɜɹTi dˈɑləɹz fɔɹ mˈɛmbəɹz ;  tˈu hˈʌndɹəd fˈɪfti dˈɑləɹz fɔɹ nˌɑnmˈɛmbəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "How to do: Come to our center to get an application form (申请表) and hand it in before 9th July, 2024 (Tuesday).",
+   "key": "33b2f73d",
+   "text": "How to do: Come to our center to get an application form and hand it in before 9th July, 2024 (Tuesday).",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/33b2f73d.opus",
+   "ps": "hˌW tə dˈu : kˈʌm tʊ ˌWəɹ sˈɛntəɹ tə ɡɛt ɐn ˌæpləkˈAʃən fˈɔɹm ænd hˈænd ɪt ˈɪn bəfˈɔɹ nˈInθ ʤəlˈI , twˈɛnti twˈɛnti fˈɔɹ ( tˈuzdˌA ) ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Notes: We don't provide free lunch because people have different tastes.",
+   "key": "ee12bf9b",
+   "text": "Notes: We don't provide free lunch because people have different tastes.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/ee12bf9b.opus",
+   "ps": "nˈOts : wˌi dˈOnt pɹəvˈId fɹˈi lˈʌnʧ bəkˈʌz pˈipᵊl hæv dˈɪfəɹənt tˈAsts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You may either bring a lunch-box or pay for lunch at our restaurants.",
+   "key": "35b5180c",
+   "text": "You may either bring a lunch-box or pay for lunch at our restaurants.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/35b5180c.opus",
+   "ps": "jˌu mˈA ˈiðəɹ bɹˈɪŋ ɐ lˈʌnʧbˌɑks ɔɹ pˈA fɔɹ lˈʌnʧ æt ˌWəɹ ɹˈɛstəɹənts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "COME AND JOIN US NOW!",
+   "key": "234ced0b",
+   "text": "COME AND Join us NOW!",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/234ced0b.opus",
+   "ps": "kˈʌm ˈænd ʤˈYn ˌʌs nˈW !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "DON'T MISS THE CHANCE!",
+   "key": "80773ecf",
+   "text": "DON'T MISS THE CHANCE!",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/80773ecf.opus",
+   "ps": "dˈOnt mˈɪs ðə ʧˈæns !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A Grandfather's Story",
+   "key": "26120e8b",
+   "text": "A Grandfather's Story.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/26120e8b.opus",
+   "ps": "ɐ ɡɹˈændfˌɑðəɹz stˈɔɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A group of children gathered around their grandfather.",
+   "key": "0606d16a",
+   "text": "A group of children gathered around their grandfather.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/0606d16a.opus",
+   "ps": "ɐ ɡɹˈup ʌv ʧˈɪldɹᵊn ɡˈæðəɹd əɹˈWnd ðɛɹ ɡɹˈændfˌɑðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They were filled with excitement and curiosity (好奇).",
+   "key": "64bf0379",
+   "text": "They were filled with excitement and curiosity.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/64bf0379.opus",
+   "ps": "ðˌA wɜɹ fˈɪld wɪð ɪksˈItmənt ænd kjˌʊɹiˈɑsəTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "That day, there had been quite a fierce (激烈的) fight between two adults, their grandfather was called in to mediate.",
+   "key": "f92586fb",
+   "text": "That day, there had been quite a fierce fight between two adults, their grandfather was called in to mediate.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/f92586fb.opus",
+   "ps": "ðˈæt dˈA , ðɛɹ hæd bɪn kwˈIt ɐ fˈɪɹs fˈIt bətwˈin tˈu ədˈʌlts , ðɛɹ ɡɹˈændfˌɑðəɹ wʌz kˈɔld ˈɪn tə mˈidiˌAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The children were curious to hear what he had to say about it.",
+   "key": "b79a3325",
+   "text": "The children were curious to hear what he had to say about it.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/b79a3325.opus",
+   "ps": "ðə ʧˈɪldɹᵊn wɜɹ kjˈʊɹiəs tə hˈɪɹ wˌʌt hi hæd tə sˈA əbˈWt ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "One of the children asked a question to the grandfather that was puzzling (使困惑) him.",
+   "key": "c5814757",
+   "text": "One of the children asked a question to the grandfather that was puzzling him.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/c5814757.opus",
+   "ps": "wˈʌn ʌv ðə ʧˈɪldɹᵊn ˈæskt ɐ kwˈɛsʧᵊn tə ðə ɡɹˈændfˌɑðəɹ ðæt wʌz pˈʌzᵊlɪŋ hˌɪm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Grandfather, why do people fight?\"",
+   "key": "b099102c",
+   "text": "\"Grandfather, why do people fight?\"",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/b099102c.opus",
+   "ps": "“ ɡɹˈændfˌɑðəɹ , wˌI dˈu pˈipᵊl fˈIt ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The old man replied, \"Well, do you know, my child, we all have two wolves inside us?",
+   "key": "d533a925",
+   "text": "The old man replied, \"Well, do you know, my child, we all have two wolves inside us?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/d533a925.opus",
+   "ps": "ði ˈOld mˈæn ɹᵻplˈId , “ wˈɛl , dˈu ju nˈO , mI ʧˈIld , wi ˈɔl hæv tˈu wˈʊlvz ɪnsˈId ˌʌs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They are in our chest (胸膛)... and these wolves are fighting each other at times.\"",
+   "key": "3c822a6a",
+   "text": "They are in our chest... and these wolves are fighting each other at times.\"",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/3c822a6a.opus",
+   "ps": "ðˌA ɑɹ ɪn ˌWəɹ ʧˈɛst . . . ænd ðiz wˈʊlvz ɑɹ fˈITɪŋ ˈiʧ ˈʌðəɹ æt tˈImz . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The eyes of the children had grown big by now.",
+   "key": "1c57c65e",
+   "text": "The eyes of the children had grown big by now.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/1c57c65e.opus",
+   "ps": "ði ˈIz ʌv ðə ʧˈɪldɹᵊn hæd ɡɹˈOn bˈɪɡ bI nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"In our chests too, Grandfather?\" asked another child.",
+   "key": "d387e7be",
+   "text": "\"In our chests too, Grandfather?\" asked another child.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/d387e7be.opus",
+   "ps": "“ ɪn ˌWəɹ ʧˈɛsts tˈu , ɡɹˈændfˌɑðəɹ ? ” ˈæskt ənˈʌðəɹ ʧˈIld ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The grandfather nodded his head and said, \"Yes.\"",
+   "key": "d45c4a9f",
+   "text": "The grandfather nodded his head and said, \"Yes.\"",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/d45c4a9f.opus",
+   "ps": "ðə ɡɹˈændfˌɑðəɹ nˈɑdᵻd hɪz hˈɛd ænd sˈɛd , “ jˈɛs . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"And in your chest too?\" asked a third one.",
+   "key": "cf77b606",
+   "text": "\"And in your chest too?\" asked a third one.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/cf77b606.opus",
+   "ps": "“ ˌænd ɪn jʊɹ ʧˈɛst tˈu ? ” ˈæskt ɐ θˈɜɹd wˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The grandfather replied, \"Yes, in my chest too.\"",
+   "key": "82d1a764",
+   "text": "The grandfather replied, \"Yes, in my chest too.\"",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/82d1a764.opus",
+   "ps": "ðə ɡɹˈændfˌɑðəɹ ɹᵻplˈId , “ jˈɛs , ɪn mI ʧˈɛst tˈu . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The grandfather surely had all the children's attention now, and went on, \"There is a white wolf and a black wolf.",
+   "key": "9ffe893d",
+   "text": "The grandfather surely had all the children's attention now, and went on, \"There is a white wolf and a black wolf.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/9ffe893d.opus",
+   "ps": "ðə ɡɹˈændfˌɑðəɹ ʃˈʊɹli hæd ˈɔl ðə ʧˈɪldɹᵊnz ətˈɛnʧən nˈW , ænd wˈɛnt ˌɔn , “ ðˌɛɹ ɪz ɐ wˈIt wˈʊlf ænd ɐ blˈæk wˈʊlf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The black wolf inside us is filled with fear, lies, anger and sadness.",
+   "key": "a35a3435",
+   "text": "The black wolf inside us is filled with fear, lies, anger and sadness.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/a35a3435.opus",
+   "ps": "ðə blˈæk wˈʊlf ɪnsˈId ˌʌs ɪz fˈɪld wɪð fˈɪɹ , lˈIz , ˈæŋɡəɹ ænd sˈædnəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The white wolf is filled with peace, love, hope and kindness.",
+   "key": "5edab541",
+   "text": "The white wolf is filled with peace, love, hope and kindness.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/5edab541.opus",
+   "ps": "ðə wˈIt wˈʊlf ɪz fˈɪld wɪð pˈis , lˈʌv , hˈOp ænd kˈIndnəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "And do you know there is always a terrible fight between the two wolves?\"",
+   "key": "7eb0a17a",
+   "text": "And do you know there is always a terrible fight between the two wolves?\"",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/7eb0a17a.opus",
+   "ps": "ˌænd dˈu ju nˈO ðɛɹ ɪz ˈɔlwˌAz ɐ tˈɛɹəbᵊl fˈIt bətwˈin ðə tˈu wˈʊlvz ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Then he stopped.",
+   "key": "01a97cd2",
+   "text": "Then he stopped.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/01a97cd2.opus",
+   "ps": "ðˈɛn hi stˈɑpt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There was complete silence and all the children were looking toward him.",
+   "key": "909b56c9",
+   "text": "There was complete silence and all the children were looking toward him.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/909b56c9.opus",
+   "ps": "ðˌɛɹ wʌz kəmplˈit sˈIləns ænd ˈɔl ðə ʧˈɪldɹᵊn wɜɹ lˈʊkɪŋ tˈɔɹd hˌɪm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Finally, the grandson who asked the first question could not wait anymore and broke the silence, \"But Grandfather, which wolf wins?\"",
+   "key": "44ee81f8",
+   "text": "Finally, the grandson who asked the first question could not wait anymore and broke the silence, \"But Grandfather, which wolf wins?\"",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/44ee81f8.opus",
+   "ps": "fˈInᵊli , ðə ɡɹˈændsˌʌn hˌu ˈæskt ðə fˈɜɹst kwˈɛsʧᵊn kʊd nˌɑt wˈAt ˌɛnimˈɔɹ ænd bɹˈOk ðə sˈIləns , “ bˌʌt ɡɹˈændfˌɑðəɹ , wˌɪʧ wˈʊlf wˈɪnz ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The old man smiled and replied, \"That's simple... the one we feed more.\"",
+   "key": "c4e8aed0",
+   "text": "The old man smiled and replied, \"That's simple... the one we feed more.\"",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/c4e8aed0.opus",
+   "ps": "ði ˈOld mˈæn smˈIld ænd ɹᵻplˈId , “ ðˈæts sˈɪmpəl . . . ðə wˈʌn wi fˈid mˈɔɹ . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Keeping a Pet at Home",
+   "key": "cd3044c2",
+   "text": "Keeping a Pet at Home.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/cd3044c2.opus",
+   "ps": "kˈipɪŋ ɐ pˈɛt æt hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Parents don't want a pet at home for a number of reasons, such as there's just a lot of work to do to keep pets clean, healthy and happy.",
+   "key": "1730bfc3",
+   "text": "Parents don't want a pet at home for a number of reasons, such as there's just a lot of work to do to keep pets clean, healthy and happy.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/1730bfc3.opus",
+   "ps": "pˈɛɹᵊnts dˈOnt wˈɑnt ɐ pˈɛt æt hˈOm fɔɹ ɐ nˈʌmbəɹ ʌv ɹˈizᵊnz , sˈʌʧ æz ðɛɹz ʤˈʌst ɐ lˈɑt ʌv wˈɜɹk tə dˈu tə kˈip pˈɛts klˈin , hˈɛlθi ænd hˈæpi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, there are a lot of good sides of keeping a pet, too — it can add more family time you spend together, teach you to be responsible (负责任的) and make everyone a little happier to come home.",
+   "key": "c9ff2314",
+   "text": "However, there are a lot of good sides of keeping a pet, too, it can add more family time you spend together, teach you to be responsible and make everyone a little happier to come home.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/c9ff2314.opus",
+   "ps": "hWˈɛvəɹ , ðɛɹ ɑɹ ɐ lˈɑt ʌv ɡˈʊd sˈIdz ʌv kˈipɪŋ ɐ pˈɛt , tˈu , ɪt kæn ˈæd mˈɔɹ fˈæmᵊli tˈIm ju spˈɛnd təɡˈɛðəɹ , tˈiʧ ju tə bi ɹəspˈɑnsəbᵊl ænd mˌAk ˈɛvɹiwən ɐ lˈɪTᵊl hˈæpiəɹ tə kˈʌm hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Before you ask for keeping a pet, plan out your words and actions with the following steps.",
+   "key": "f9524eb0",
+   "text": "Before you ask for keeping a pet, plan out your words and actions with the following steps.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/f9524eb0.opus",
+   "ps": "bəfˈɔɹ ju ˈæsk fɔɹ kˈipɪŋ ɐ pˈɛt , plˈæn ˈWt jʊɹ wˈɜɹdz ænd ˈækʃənz wɪð ðə fˈɑlOɪŋ stˈɛps ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Look for information about how to look after the kind of pet you want.",
+   "key": "6a1de13c",
+   "text": "Look for information about how to look after the kind of pet you want.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/6a1de13c.opus",
+   "ps": "lˈʊk fɔɹ ˌɪnfəɹmˈAʃən əbˈWt hˌW tə lˈʊk ˈæftəɹ ðə kˈInd ʌv pˈɛt ju wˈɑnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Read some books, search online, or ask friends who own a pet and know the information.",
+   "key": "efdd3f12",
+   "text": "Read some books, search online, or ask friends who own a pet and know the information.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/efdd3f12.opus",
+   "ps": "ɹˈid sˌʌm bˈʊks , sˈɜɹʧ ˌɑnlˈIn , ɔɹ ˈæsk fɹˈɛndz hˌu ˈOn ɐ pˈɛt ænd nˈO ði ˌɪnfəɹmˈAʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Does it need lots of outdoor space?",
+   "key": "d16362d9",
+   "text": "Does it need lots of outdoor space?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/d16362d9.opus",
+   "ps": "dˈʌz ɪt nˈid lˈɑts ʌv ˌWtdˈɔɹ spˈAs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What about its eating habits? ______",
+   "key": "504c3584",
+   "text": "What about its eating habits? blank.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/504c3584.opus",
+   "ps": "wˌʌt əbˈWt ɪts ˈiTɪŋ hˈæbəts ? blˈæŋk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The more you know about the pet, the more likely your parents may agree.",
+   "key": "bda6bce1",
+   "text": "The more you know about the pet, the more likely your parents may agree.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/bda6bce1.opus",
+   "ps": "ðə mˈɔɹ ju nˈO əbˈWt ðə pˈɛt , ðə mˈɔɹ lˈIkli jʊɹ pˈɛɹᵊnts mˈA əɡɹˈi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What's more, your parents need time to think about it and it may take a week or longer.",
+   "key": "578407e9",
+   "text": "What's more, your parents need time to think about it and it may take a week or longer.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/578407e9.opus",
+   "ps": "wˌʌts mˈɔɹ , jʊɹ pˈɛɹᵊnts nˈid tˈIm tə θˈɪŋk əbˈWt ɪt ænd ɪt mˈA tˈAk ɐ wˈik ɔɹ lˈɔŋɡəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If they refuse, keep silent about it for a few days.",
+   "key": "65d38739",
+   "text": "If they refuse, keep silent about it for a few days.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/65d38739.opus",
+   "ps": "ˌɪf ðA ɹəfjˈuz , kˈip sˈIlənt əbˈWt ɪt fɔɹ ɐ fjˈu dˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Changing your talking ways helps a lot.",
+   "key": "b6759b0d",
+   "text": "Changing your talking ways helps a lot.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/b6759b0d.opus",
+   "ps": "ʧˈAnʤɪŋ jʊɹ tˈɔkɪŋ wˈAz hˈɛlps ɐ lˈɑt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For example, change your words \"Mom, Dad, a cat is so cute\" into \"Cats are easier to look after than dogs. They are smaller and won't smell bad in the house\".",
+   "key": "9e45d4e8",
+   "text": "For example, change your words \"Mom, Dad, a cat is so cute\" into \"Cats are easier to look after than dogs. They are smaller and won't smell bad in the house\".",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/9e45d4e8.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , ʧˈAnʤ jʊɹ wˈɜɹdz “ mˈɑm , dˈæd , ɐ kˈæt ɪz sˌO kjˈut ” ˈɪntu “ kˈæts ɑɹ ˈiziəɹ tə lˈʊk ˈæftəɹ ðən dˈɔɡz . ðˌA ɑɹ smˈɔləɹ ænd wOnt smˈɛl bˈæd ɪn ðə hˈWs ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Act like a mature (成熟的) one at home.",
+   "key": "849f6f41",
+   "text": "Act like a mature one at home.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/849f6f41.opus",
+   "ps": "ˈækt lˈIk ɐ məʧˈɜɹ wˈʌn æt hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Finish your homework carefully in time, do chores as possible as you can, and keep the home clean.",
+   "key": "17ce8838",
+   "text": "Finish your homework carefully in time, do chores as possible as you can, and keep the home clean.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/17ce8838.opus",
+   "ps": "fˈɪnəʃ jʊɹ hˈOmwˌɜɹk kˈɛɹfᵊli ɪn tˈIm , dˈu ʧˈɔɹz æz pˈɑsəbᵊl æz ju kˈæn , ænd kˈip ðə hˈOm klˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Last but not least, find out the reason why they don't let you have a pet.",
+   "key": "7a64baf0",
+   "text": "Last but not least, find out the reason why they don't let you have a pet.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/7a64baf0.opus",
+   "ps": "lˈæst bˌʌt nˌɑt lˈist , fˈInd ˈWt ðə ɹˈizᵊn wˌI ðA dˈOnt lˈɛt ju hæv ɐ pˈɛt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You may have an answer to their worry.",
+   "key": "603cf5cc",
+   "text": "You may have an answer to their worry.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/603cf5cc.opus",
+   "ps": "jˌu mˈA hæv ɐn ˈænsəɹ tə ðɛɹ wˈɜɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Is it because that there isn't enough space?",
+   "key": "698130fb",
+   "text": "Is it because that there isn't enough space?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/698130fb.opus",
+   "ps": "ˌɪz ɪt bəkˈʌz ðæt ðɛɹ ˈɪzᵊnt ɪnˈʌf spˈAs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Start a clean-up!",
+   "key": "c8cb246c",
+   "text": "Start a clean-up!",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/c8cb246c.opus",
+   "ps": "stˈɑɹt ɐ klˈinˌʌp !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Shared Parking Spaces",
+   "key": "f65cd433",
+   "text": "Shared Parking Spaces.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/f65cd433.opus",
+   "ps": "ʃˈɛɹd pˈɑɹkɪŋ spˈAsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Searching for parking spaces has long been a headache for many office workers in many big cities of China, especially for those working in Central Business Districts (中央商务区).",
+   "key": "c4d5cbdc",
+   "text": "Searching for parking spaces has long been a headache for many office workers in many big cities of China, especially for those working in Central Business Districts.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/c4d5cbdc.opus",
+   "ps": "sˈɜɹʧɪŋ fɔɹ pˈɑɹkɪŋ spˈAsᵻz hæz lˈɔŋ bɪn ɐ hˈɛdˌAk fɔɹ mˈɛni ˈɔfəs wˈɜɹkəɹz ɪn mˈɛni bˈɪɡ sˈɪTiz ʌv ʧˈInə , əspˈɛʃəli fɔɹ ðOz wˈɜɹkɪŋ ɪn sˈɛntɹəl bˈɪznəs dˈɪstɹɪkts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Parking near their companies for five days a week could cost them a lot of money.",
+   "key": "07663500",
+   "text": "Parking near their companies for five days a week could cost them a lot of money.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/07663500.opus",
+   "ps": "pˈɑɹkɪŋ nˌɪɹ ðɛɹ kˈʌmpᵊniz fɔɹ fˈIv dˈAz ɐ wˈik kʊd kˈɔst ðˌɛm ɐ lˈɑt ʌv mˈʌni ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "At the same time, even with prices for parking lots in residential areas (居民区) rising, most of their spaces stay idle during workdays.",
+   "key": "2d3c1281",
+   "text": "At the same time, even with prices for parking lots in residential areas rising, most of their spaces stay idle during workdays.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/2d3c1281.opus",
+   "ps": "ˌæt ðə sˈAm tˈIm , ˈivən wɪð pɹˈIsᵻz fɔɹ pˈɑɹkɪŋ lˈɑts ɪn ɹˌɛzədˈɛnʧᵊl ˈɛɹiəz ɹˈIzɪŋ , mˈOst ʌv ðɛɹ spˈAsᵻz stˈA ˈIdᵊl dˈʊɹɪŋ wˈɜɹkdˌAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Now a new form of sharing economy has appeared in China—the shared parking space.",
+   "key": "8de5e16f",
+   "text": "Now a new form of sharing economy has appeared in China, the shared parking space.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/8de5e16f.opus",
+   "ps": "nˈW ɐ nˈu fˈɔɹm ʌv ʃˈɛɹɪŋ ikˈɑnəmi hæz əpˈɪɹd ɪn ʧˈInə , ðə ʃˈɛɹd pˈɑɹkɪŋ spˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It has become a huge market in some big cities.",
+   "key": "4f09591b",
+   "text": "It has become a huge market in some big cities.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/4f09591b.opus",
+   "ps": "ˌɪt hæz bəkˈʌm ɐ hjˈuʤ mˈɑɹkət ɪn sˌʌm bˈɪɡ sˈɪTiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In Qingdao, a coastal city in Shandong, up to 10,000 personal parking spaces have been turned into shared ones with the help of \"Airparking\", an online shared parking platform developed by a network company from Guangzhou.",
+   "key": "bbb5fb2b",
+   "text": "In Qingdao, a coastal city in Shandong, up to 10,000 personal parking spaces have been turned into shared ones with the help of \"Airparking\", an online shared parking platform developed by a network company from Guangzhou.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/bbb5fb2b.opus",
+   "ps": "ɪn ʧˌɪŋdˈW , ɐ kˈOstᵊl sˈɪTi ɪn ʃˌɑndˈɔŋ , ˌʌp tə tˈɛn θˈWzᵊnd pˈɜɹsᵊnəl pˈɑɹkɪŋ spˈAsᵻz hæv bɪn tˈɜɹnd ˈɪntu ʃˈɛɹd wˈʌnz wɪð ðə hˈɛlp ʌv “ ˈɛɹpɑɹkɪŋ ” , ɐn ˌɑnlˈIn ʃˈɛɹd pˈɑɹkɪŋ plˈætfˌɔɹm dəvˈɛləpt bI ɐ nˈɛtwˌɜɹk kˈʌmpᵊni fɹʌm ɡwˌɑŋʤˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Users can share and order a parking place by downloading and using a special app.",
+   "key": "608e66c8",
+   "text": "Users can share and order a parking place by downloading and using a special app.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/608e66c8.opus",
+   "ps": "jˈuzəɹz kæn ʃˈɛɹ ænd ˈɔɹdəɹ ɐ pˈɑɹkɪŋ plˈAs bI dˈWnlOdɪŋ ænd jˈuzɪŋ ɐ spˈɛʃᵊl ˈæp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "People who have idle parking spaces can share some information, including the parking position (位置), license number and time limit on the platform.",
+   "key": "1f5e8686",
+   "text": "People who have idle parking spaces can share some information, including the parking position, license number and time limit on the platform.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/1f5e8686.opus",
+   "ps": "pˈipᵊl hˌu hæv ˈIdᵊl pˈɑɹkɪŋ spˈAsᵻz kæn ʃˈɛɹ sˌʌm ˌɪnfəɹmˈAʃən , ɪnklˈudɪŋ ðə pˈɑɹkɪŋ pəzˈɪʃən , lˈIsᵊns nˈʌmbəɹ ænd tˈIm lˈɪmət ˌɔn ðə plˈætfˌɔɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "With the information, users can easily find the nearest place to park.",
+   "key": "ab379853",
+   "text": "With the information, users can easily find the nearest place to park.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/ab379853.opus",
+   "ps": "wˌɪð ði ˌɪnfəɹmˈAʃən , jˈuzəɹz kæn ˈizᵊli fˈInd ðə nˈɪɹᵻst plˈAs tə pˈɑɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The average parking cost for shared parking is 4 yuan each hour, almost the same as the service cost in traditional parking spaces.",
+   "key": "cebc8985",
+   "text": "The average parking cost for shared parking is 4 yuan each hour, almost the same as the service cost in traditional parking spaces.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/cebc8985.opus",
+   "ps": "ði ˈævəɹɪʤ pˈɑɹkɪŋ kˈɔst fɔɹ ʃˈɛɹd pˈɑɹkɪŋ ɪz fˈɔɹ juˈɑn ˈiʧ ˈWəɹ , ˈɔlmOst ðə sˈAm æz ðə sˈɜɹvəs kˈɔst ɪn tɹədˈɪʃᵊnəl pˈɑɹkɪŋ spˈAsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Qingdao is one of the Chinese cities that encourage shared parking.",
+   "key": "3c9e279d",
+   "text": "Qingdao is one of the Chinese cities that encourage shared parking.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/3c9e279d.opus",
+   "ps": "ʧˌɪŋdˈW ɪz wˈʌn ʌv ðə ʧˌInˈiz sˈɪTiz ðæt ɪnkˈɜɹɪʤ ʃˈɛɹd pˈɑɹkɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Some other big cities, including Beijing, Shanghai and Hefei, have also begun to try this idea.",
+   "key": "9277b637",
+   "text": "Some other big cities, including Beijing, Shanghai and Hefei, have also begun to try this idea.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/9277b637.opus",
+   "ps": "sˌʌm ˈʌðəɹ bˈɪɡ sˈɪTiz , ɪnklˈudɪŋ bˌAʤˈɪŋ , ʃæŋhˈI ænd həfˈA , hæv ˈɔlsO bəɡˈʌn tə tɹˈI ðɪs Idˈiə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The Shanghai government, for example, has set up more than 6,500 shared parking spaces to encourage the public to use.",
+   "key": "8c9e7f9d",
+   "text": "The Shanghai government, for example, has set up more than 6,500 shared parking spaces to encourage the public to use.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/8c9e7f9d.opus",
+   "ps": "ðə ʃæŋhˈI ɡˈʌvəɹnmənt , fɔɹ ɪɡzˈæmpəl , hæz sˈɛt ˌʌp mˈɔɹ ðən sˈɪks θˈWzᵊnd fˈIv hˈʌndɹəd ʃˈɛɹd pˈɑɹkɪŋ spˈAsᵻz tʊ ɪnkˈɜɹɪʤ ðə pˈʌblɪk tə jˈuz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Shared parking will be more and more helpful to the drivers.",
+   "key": "cff6740b",
+   "text": "Shared parking will be more and more helpful to the drivers.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/cff6740b.opus",
+   "ps": "ʃˈɛɹd pˈɑɹkɪŋ wɪl bi mˈɔɹ ænd mˈɔɹ hˈɛlpfᵊl tə ðə dɹˈIvəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "2024 Colour of the Year: Peach Fuzz",
+   "key": "cb7faad0",
+   "text": "2024 Colour of the Year: Peach Fuzz.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/cb7faad0.opus",
+   "ps": "twˈɛnti twˈɛnti fˈɔɹ kˈʌləɹ ʌv ðə jˈɪɹ : pˈiʧ fˈʌz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Every year, there's a colour that leads the fashion trend.",
+   "key": "30f5972c",
+   "text": "Every year, there's a colour that leads the fashion trend.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/30f5972c.opus",
+   "ps": "ˈɛvəɹi jˈɪɹ , ðɛɹz ɐ kˈʌləɹ ðæt lˈidz ðə fˈæʃən tɹˈɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What about the colour in 2024?",
+   "key": "64c036df",
+   "text": "What about the colour in 2024?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/64c036df.opus",
+   "ps": "wˌʌt əbˈWt ðə kˈʌləɹ ɪn twˈɛnti twˈɛnti fˈɔɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Pantone, the global authority (全球权威) on colour, chose Peach Fuzz.",
+   "key": "e22ecb6f",
+   "text": "Pantone, the global authority on colour, chose Peach Fuzz.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/e22ecb6f.opus",
+   "ps": "pˈæntˌOn , ðə ɡlˈObᵊl əθˈɔɹəTi ˌɔn kˈʌləɹ , ʧˈOz pˈiʧ fˈʌz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It is a soft peach colour between pink and orange.",
+   "key": "07e0cfa9",
+   "text": "It is a soft peach colour between pink and orange.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/07e0cfa9.opus",
+   "ps": "ˌɪt ɪz ɐ sˈɔft pˈiʧ kˈʌləɹ bətwˈin pˈɪŋk ænd ˈɔɹᵊnʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Pantone said it brings a \"feeling of kindness, communicating a message of caring and sharing, community and working together\".",
+   "key": "fb672159",
+   "text": "Pantone said it brings a \"feeling of kindness, communicating a message of caring and sharing, community and working together\".",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/fb672159.opus",
+   "ps": "pˈæntˌOn sˈɛd ɪt bɹˈɪŋz ɐ “ fˈilɪŋ ʌv kˈIndnəs , kəmjˈunᵻkˌATɪŋ ɐ mˈɛsɪʤ ʌv kˈɛɹɪŋ ænd ʃˈɛɹɪŋ , kəmjˈunəTi ænd wˈɜɹkɪŋ təɡˈɛðəɹ ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Humans have gone through many hard times last year.",
+   "key": "3e313222",
+   "text": "Humans have gone through many hard times last year.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/3e313222.opus",
+   "ps": "hjˈumənz hæv ɡɔn θɹu mˈɛni hˈɑɹd tˈImz lˈæst jˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "So they need a peaceful future and to look after themselves and find time to be creative, get together with friends and get away from the busy modern (现代的) life.",
+   "key": "b644e69d",
+   "text": "So they need a peaceful future and to look after themselves and find time to be creative, get together with friends and get away from the busy modern life.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/b644e69d.opus",
+   "ps": "sˌO ðA nˈid ɐ pˈisfᵊl fjˈuʧəɹ ænd tə lˈʊk ˈæftəɹ ðəmsˈɛlvz ænd fˈInd tˈIm tə bi kɹiˈATɪv , ɡɛt təɡˈɛðəɹ wɪð fɹˈɛndz ænd ɡɛt əwˈA fɹʌm ðə bˈɪzi mˈɑdəɹn lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The colour of Peach Fuzz is what humans need.",
+   "key": "7a8e3d85",
+   "text": "The colour of Peach Fuzz is what humans need.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/7a8e3d85.opus",
+   "ps": "ðə kˈʌləɹ ʌv pˈiʧ fˈʌz ɪz wˌʌt hjˈumənz nˈid ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "As Time magazine noted, when people hear the name of the colour, they always think of how soft peaches feel to touch, the softness of bird feathers, and the feeling of silk.",
+   "key": "ebd79cb0",
+   "text": "As Time magazine noted, when people hear the name of the colour, they always think of how soft peaches feel to touch, the softness of bird feathers, and the feeling of silk.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/ebd79cb0.opus",
+   "ps": "ˌæz tˈIm mˈæɡəzˌin nˈOTᵻd , wˌɛn pˈipᵊl hˈɪɹ ðə nˈAm ʌv ðə kˈʌləɹ , ðA ˈɔlwˌAz θˈɪŋk ʌv hˌW sˈɔft pˈiʧᵻz fˈil tə tˈʌʧ , ðə sˈɔftnəs ʌv bˈɜɹd fˈɛðəɹz , ænd ðə fˈilɪŋ ʌv sˈɪlk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"It's a warm and comfortable shade. And it's very tactile (有触感的).",
+   "key": "04b3b7db",
+   "text": "\"It's a warm and comfortable shade. And it's very tactile.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/04b3b7db.opus",
+   "ps": "“ ˌɪts ɐ wˈɔɹm ænd kˈʌmfəɹTəbᵊl ʃˈAd . ˌænd ɪts vˈɛɹi tˈæktᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We feel that at a time like this, tactility is really important — to touch other people and get them into our homes,\" Pantone colour expert Leatrice Eiseman told CNN in a video call.",
+   "key": "f388ddd1",
+   "text": "We feel that at a time like this, tactility is really important, to touch other people and get them into our homes,\" Pantone colour expert Leatrice Eiseman told CNN in a video call.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/f388ddd1.opus",
+   "ps": "wˌi fˈil ðæt æt ɐ tˈIm lˈIk ðˈɪs , tæktˈɪləTi ɪz ɹˈiᵊli ɪmpˈɔɹtᵊnt , tə tˈʌʧ ˈʌðəɹ pˈipᵊl ænd ɡɛt ðˌɛm ˈɪntu ˌWəɹ hˈOmz , ” pˈæntˌOn kˈʌləɹ ˈɛkspˌɜɹt lˈitɹɪs ˈIsmən tˈOld sˌiˌɛnˈɛn ɪn ɐ vˈɪdiO kˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The colour of Peach Fuzz was chosen, according to Time magazine, because it shows the past has been developed with modern things.",
+   "key": "fdabe24a",
+   "text": "The colour of Peach Fuzz was chosen, according to Time magazine, because it shows the past has been developed with modern things.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/fdabe24a.opus",
+   "ps": "ðə kˈʌləɹ ʌv pˈiʧ fˈʌz wʌz ʧˈOzᵊn , əkˈɔɹdɪŋ tə tˈIm mˈæɡəzˌin , bəkˈʌz ɪt ʃˈOz ðə pˈæst hæz bɪn dəvˈɛləpt wɪð mˈɑdəɹn θˈɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It brings a new modernity.",
+   "key": "67881a05",
+   "text": "It brings a new modernity.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/67881a05.opus",
+   "ps": "ˌɪt bɹˈɪŋz ɐ nˈu mədˈɜɹnəTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"We think of peach as being a nostalgic (怀旧的) colour,\" said Eiseman. \"More often a woman's colour.",
+   "key": "461d1efa",
+   "text": "\"We think of peach as being a nostalgic colour,\" said Eiseman. \"More often a woman's colour.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/461d1efa.opus",
+   "ps": "“ wˌi θˈɪŋk ʌv pˈiʧ æz bˈiɪŋ ɐ nəstˈælʤɪk kˈʌləɹ , ” sˈɛd ˈIsmən . “ mˈɔɹ ˈɔfᵊn ɐ wˈʊmənz kˈʌləɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But it's been changed and put into men's life.",
+   "key": "8e6b2a41",
+   "text": "But it's been changed and put into men's life.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/8e6b2a41.opus",
+   "ps": "bˌʌt ɪts bɪn ʧˈAnʤd ænd pˌʊt ˈɪntu mˈɛnz lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I think that speaks to the modernity of the shade.\"",
+   "key": "36d62896",
+   "text": "I think that speaks to the modernity of the shade.\"",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/36d62896.opus",
+   "ps": "ˌI θˈɪŋk ðˈæt spˈiks tə ðə mədˈɜɹnəTi ʌv ðə ʃˈAd . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Peach Fuzz is Pantone's 25th colour of the Year.",
+   "key": "74a6cec6",
+   "text": "Peach Fuzz is Pantone's 25th colour of the Year.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/74a6cec6.opus",
+   "ps": "pˈiʧ fˈʌz ɪz pˈæntˌOnz twˈɛnti fˈɪfθ kˈʌləɹ ʌv ðə jˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The first was created in 1999 to get the design community and colour lovers around the world in a conversation around colour.",
+   "key": "b7d72155",
+   "text": "The first was created in 1999 to get the design community and colour lovers around the world in a conversation around colour.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/b7d72155.opus",
+   "ps": "ðə fˈɜɹst wʌz kɹiˈATᵻd ɪn nˌIntˈin nˈInti nˈIn tə ɡɛt ðə dəzˈIn kəmjˈunəTi ænd kˈʌləɹ lˈʌvəɹz əɹˈWnd ðə wˈɜɹld ɪn ɐ kˌɑnvəɹsˈAʃən əɹˈWnd kˈʌləɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Lao She Teahouse",
+   "key": "afb4fcc1",
+   "text": "Lao She Teahouse.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/afb4fcc1.opus",
+   "ps": "lˈW ʃˌi tˈihˌWs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Hello, Tony. Ling and I went to Lao She Teahouse last weekend.",
+   "key": "be9909ea",
+   "text": "A: Hello, Tony. Ling and I went to Lao She Teahouse last weekend.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/be9909ea.opus",
+   "ps": "ˈA : həlˈO , tˈOni . lˈɪŋ ænd ˌI wˈɛnt tə lˈW ʃˌi tˈihˌWs lˈæst wˈikˌɛnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: How was your trip?",
+   "key": "c67ed165",
+   "text": "B: How was your trip?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/c67ed165.opus",
+   "ps": "bˈi : hˌW wʌz jʊɹ tɹˈɪp ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: It was great! You know, I always wanted to go there.",
+   "key": "7efc0812",
+   "text": "A: It was great! You know, I always wanted to go there.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/7efc0812.opus",
+   "ps": "ˈA : ˌɪt wʌz ɡɹˈAt ! jˌu nˈO , ˌI ˈɔlwˌAz wˈɑntᵻd tə ɡˌO ðˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: What did you do in Lao She Teahouse?",
+   "key": "d6b7d2fe",
+   "text": "B: What did you do in Lao She Teahouse?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/d6b7d2fe.opus",
+   "ps": "bˈi : wˌʌt dˈɪd ju dˈu ɪn lˈW ʃˌi tˈihˌWs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: We drank tea and watched an opera.",
+   "key": "8a257eff",
+   "text": "A: We drank tea and watched an opera.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/8a257eff.opus",
+   "ps": "ˈA : wˌi dɹˈæŋk tˈi ænd wˈɑʧt ɐn ˈɑpəɹə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Did you understand the opera?",
+   "key": "a9087778",
+   "text": "B: Did you understand the opera?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/a9087778.opus",
+   "ps": "bˈi : dˈɪd ju ˌʌndəɹstˈænd ði ˈɑpəɹə ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: No, it was difficult to understand the words. But the actors and actresses were excellent.",
+   "key": "4ad9e975",
+   "text": "A: No, it was difficult to understand the words. But the actors and actresses were excellent.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/4ad9e975.opus",
+   "ps": "ˈA : nˈO , ɪt wʌz dˈɪfəkəlt tʊ ˌʌndəɹstˈænd ðə wˈɜɹdz . bˌʌt ði ˈæktəɹz ænd ˈæktɹəsᵻz wɜɹ ˈɛksᵊlənt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: How long did you stay?",
+   "key": "9ed8b3a3",
+   "text": "B: How long did you stay?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/9ed8b3a3.opus",
+   "ps": "bˈi : hˌW lˈɔŋ dˈɪd ju stˈA ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: We only planned to watch for an hour, but in the end, we stayed for three hours.",
+   "key": "6fb68c12",
+   "text": "A: We only planned to watch for an hour, but in the end, we stayed for three hours.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/6fb68c12.opus",
+   "ps": "ˈA : wˌi ˈOnli plˈænd tə wˈɑʧ fɔɹ ɐn ˈWəɹ , bˌʌt ɪn ði ˈɛnd , wi stˈAd fɔɹ θɹˈi ˈWəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Did you enjoy it?",
+   "key": "256e9e22",
+   "text": "B: Did you enjoy it?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/256e9e22.opus",
+   "ps": "bˈi : dˈɪd ju ɪnʤˈY ɪt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Well, it was interesting. I hope to see more operas.",
+   "key": "a7caa464",
+   "text": "A: Well, it was interesting. I hope to see more operas.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/a7caa464.opus",
+   "ps": "ˈA : wˈɛl , ɪt wʌz ˈɪntɹəstɪŋ . ˌI hˈOp tə sˈi mˈɔɹ ˈɑpəɹəz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: So do I. I'm also interested in traditional Chinese culture.",
+   "key": "0e0a381b",
+   "text": "B: So do I. I'm also interested in traditional Chinese culture.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/0e0a381b.opus",
+   "ps": "bˈi : sˌO dˈu ˈI ˌIm ˈɔlsO ˈɪntɹəstᵻd ɪn tɹədˈɪʃᵊnəl ʧˌInˈiz kˈʌlʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The Power of a Hug",
+   "key": "436e316d",
+   "text": "The Power of a Hug.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/436e316d.opus",
+   "ps": "ðə pˈWəɹ ʌv ɐ hˈʌɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Feeling quite hopeless, Jack walked down the streets, knowing he came to the end of life.",
+   "key": "fe8353e6",
+   "text": "Feeling quite hopeless, Jack walked down the streets, knowing he came to the end of life.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/fe8353e6.opus",
+   "ps": "fˈilɪŋ kwˈIt hˈOpləs , ʤˈæk wˈɔkt dˌWn ðə stɹˈits , nˈOɪŋ hi kˈAm tə ði ˈɛnd ʌv lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In his fifties, Jack had never been married, experienced the happiness of having children or spent holidays with his family.",
+   "key": "9c4721d7",
+   "text": "In his fifties, Jack had never been married, experienced the happiness of having children or spent holidays with his family.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/9c4721d7.opus",
+   "ps": "ɪn hɪz fˈɪftiz , ʤˈæk hæd nˈɛvəɹ bɪn mˈɛɹid , ɪkspˈɪɹiənst ðə hˈæpinəs ʌv hˈævɪŋ ʧˈɪldɹᵊn ɔɹ spˈɛnt hˈɑlədˌAz wɪð hɪz fˈæmᵊli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "On this sad rainy night, he felt that there was nobody in the whole world cared whether he lived or died.",
+   "key": "01ce8c1b",
+   "text": "On this sad rainy night, he felt that there was nobody in the whole world cared whether he lived or died.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/01ce8c1b.opus",
+   "ps": "ˌɔn ðɪs sˈæd ɹˈAni nˈIt , hi fˈɛlt ðæt ðɛɹ wʌz nˈObˌɑdi ɪn ðə hˈOl wˈɜɹld kˈɛɹd wˈɛðəɹ hi lˈɪvd ɔɹ dˈId ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "At that time, I was sitting in my room watching the rain beat my window.",
+   "key": "b29f5afa",
+   "text": "At that time, I was sitting in my room watching the rain beat my window.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/b29f5afa.opus",
+   "ps": "ˌæt ðˈæt tˈIm , ˌI wʌz sˈɪTɪŋ ɪn mI ɹˈum wˈɑʧɪŋ ðə ɹˈAn bˈit mI wˈɪndO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When I heard the doorbell ring, I jumped from my chair and ran out.",
+   "key": "b808bd3b",
+   "text": "When I heard the doorbell ring, I jumped from my chair and ran out.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/b808bd3b.opus",
+   "ps": "wˌɛn ˌI hˈɜɹd ðə dˈɔɹbˌɛl ɹˈɪŋ , ˌI ʤˈʌmpt fɹʌm mI ʧˈɛɹ ænd ɹˈæn ˈWt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But my mother was already at the door.",
+   "key": "d59cab60",
+   "text": "But my mother was already at the door.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/d59cab60.opus",
+   "ps": "bˌʌt mI mˈʌðəɹ wʌz ˌɔlɹˈɛdi æt ðə dˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Opening it, she saw a very dirty-looking man with tears falling down his face.",
+   "key": "c60ac0a7",
+   "text": "Opening it, she saw a very dirty-looking man with tears falling down his face.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/c60ac0a7.opus",
+   "ps": "ˈOpᵊnɪŋ ɪt , ʃi sˈɔ ɐ vˈɛɹi dˌɜɹTilˈʊkɪŋ mˈæn wɪð tˈɪɹz fˈɔlɪŋ dˌWn hɪz fˈAs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My mother was always kind and warm-hearted, invited the man inside, and he sat with my parents in our living room.",
+   "key": "02e8637e",
+   "text": "My mother was always kind and warm-hearted, invited the man inside, and he sat with my parents in our living room.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/02e8637e.opus",
+   "ps": "mˌI mˈʌðəɹ wʌz ˈɔlwˌAz kˈInd ænd wˌɔɹmhˈɑɹTᵻd , ɪnvˈITᵻd ðə mˈæn ɪnsˈId , ænd hi sˈæt wɪð mI pˈɛɹᵊnts ɪn ˌWəɹ lˈɪvɪŋ ɹˈum ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Wondering what the man looked like, I walked downstairs secretly.",
+   "key": "bb4ea3a0",
+   "text": "Wondering what the man looked like, I walked downstairs secretly.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/bb4ea3a0.opus",
+   "ps": "wˈʌndəɹɪŋ wˌʌt ðə mˈæn lˈʊkt lˈIk , ˌI wˈɔkt dˌWnstˈɛɹz sˈikɹətli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The man holding his head in his hands and crying, made my heart ache.",
+   "key": "870c7a63",
+   "text": "The man holding his head in his hands and crying, made my heart ache.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/870c7a63.opus",
+   "ps": "ðə mˈæn hˈOldɪŋ hɪz hˈɛd ɪn hɪz hˈændz ænd kɹˈIɪŋ , mˌAd mI hˈɑɹt ˈAk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I ran back upstairs and took out my only half-dollar coin. Then I walked right into the living room.",
+   "key": "2626c791",
+   "text": "I ran back upstairs and took out my only half-dollar coin. Then I walked right into the living room.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/2626c791.opus",
+   "ps": "ˌI ɹˈæn bˈæk ˌʌpstˈɛɹz ænd tˈʊk ˈWt mI ˈOnli hˌæfdˈɑləɹ kˈYn . ðˈɛn ˌI wˈɔkt ɹˈIt ˈɪntu ðə lˈɪvɪŋ ɹˈum ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The three persons looked at me in surprise as I quickly made my way over the stranger.",
+   "key": "d6244659",
+   "text": "The three persons looked at me in surprise as I quickly made my way over the stranger.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/d6244659.opus",
+   "ps": "ðə θɹˈi pˈɜɹsᵊnz lˈʊkt æt mˌi ɪn səɹpɹˈIz æz ˌI kwˈɪkli mˌAd mI wˈA ˈOvəɹ ðə stɹˈAnʤəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I put the half-dollar coin in his hand and gave him a hug.",
+   "key": "79326c56",
+   "text": "I put the half-dollar coin in his hand and gave him a hug.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/79326c56.opus",
+   "ps": "ˌI pˌʊt ðə hˌæfdˈɑləɹ kˈYn ɪn hɪz hˈænd ænd ɡˈAv hˌɪm ɐ hˈʌɡ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Running back upstairs, I felt excited but happy.",
+   "key": "39abcd5d",
+   "text": "Running back upstairs, I felt excited but happy.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/39abcd5d.opus",
+   "ps": "ɹˈʌnɪŋ bˈæk ˌʌpstˈɛɹz , ˌI fˈɛlt ɪksˈITᵻd bˌʌt hˈæpi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Downstairs, Jack sat quietly with tears falling down his face as he tightly held that coin.",
+   "key": "cf728d6b",
+   "text": "Downstairs, Jack sat quietly with tears falling down his face as he tightly held that coin.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/cf728d6b.opus",
+   "ps": "dˌWnstˈɛɹz , ʤˈæk sˈæt kwˈIətli wɪð tˈɪɹz fˈɔlɪŋ dˌWn hɪz fˈAs æz hi tˈItli hˈɛld ðˈæt kˈYn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Finally looking at my parents, he said, \"I thought nobody cared.",
+   "key": "e83f9ac9",
+   "text": "Finally looking at my parents, he said, \"I thought nobody cared.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/e83f9ac9.opus",
+   "ps": "fˈInᵊli lˈʊkɪŋ æt mI pˈɛɹᵊnts , hi sˈɛd , “ ˌI θˈɔt nˈObˌɑdi kˈɛɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For the last twenty years, I have been so lonely.",
+   "key": "98b7f9d4",
+   "text": "For the last twenty years, I have been so lonely.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/98b7f9d4.opus",
+   "ps": "fˌɔɹ ðə lˈæst twˈɛnti jˈɪɹz , ˌI hæv bɪn sˌO lˈOnli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "That is the first hug I have ever got.",
+   "key": "5f631c24",
+   "text": "That is the first hug I have ever got.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/5f631c24.opus",
+   "ps": "ðˈæt ɪz ðə fˈɜɹst hˈʌɡ ˌI hæv ˈɛvəɹ ɡˈɑt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It's hard to believe that somebody cares.\"",
+   "key": "b433d109",
+   "text": "It's hard to believe that somebody cares.\"",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/b433d109.opus",
+   "ps": "ˌɪts hˈɑɹd tə bəlˈiv ðæt sˈʌmbədi kˈɛɹz . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jack's life changed that night.",
+   "key": "7c7c1371",
+   "text": "Jack's life changed that night.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/7c7c1371.opus",
+   "ps": "ʤˈæks lˈIf ʧˈAnʤd ðˈæt nˈIt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When he left our house, he didn't want to die but to live.",
+   "key": "b4b624fd",
+   "text": "When he left our house, he didn't want to die but to live.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/b4b624fd.opus",
+   "ps": "wˌɛn hi lˈɛft ˌWəɹ hˈWs , hi dˈɪdᵊnt wˈɑnt tə dˈI bˌʌt tə lˈɪv ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We never saw Jack again, but, we received letters from him from time to time, letting us know that he was doing fine.",
+   "key": "430c03a7",
+   "text": "We never saw Jack again, but, we received letters from him from time to time, letting us know that he was doing fine.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/430c03a7.opus",
+   "ps": "wˌi nˈɛvəɹ sˈɔ ʤˈæk əɡˈɛn , bˌʌt , wi ɹəsˈivd lˈɛTəɹz fɹʌm hˌɪm fɹʌm tˈIm tə tˈIm , lˈɛTɪŋ ˌʌs nˈO ðæt hi wʌz dˈuɪŋ fˈIn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My life changed that night too, as I saw the power of giving a hug, although it's only a gift of fifty cents.",
+   "key": "c446e55c",
+   "text": "My life changed that night too, as I saw the power of giving a hug, although it's only a gift of fifty cents.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/c446e55c.opus",
+   "ps": "mˌI lˈIf ʧˈAnʤd ðˈæt nˈIt tˈu , æz ˌI sˈɔ ðə pˈWəɹ ʌv ɡˈɪvɪŋ ɐ hˈʌɡ , ɔlðˈO ɪts ˈOnli ɐ ɡˈɪft ʌv fˈɪfti sˈɛnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Before Jack left, my parents asked him why he had knocked on our door.",
+   "key": "f34f8629",
+   "text": "Before Jack left, my parents asked him why he had knocked on our door.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/f34f8629.opus",
+   "ps": "bəfˈɔɹ ʤˈæk lˈɛft , mI pˈɛɹᵊnts ˈæskt hˌɪm wˌI hi hæd nˈɑkt ˌɔn ˌWəɹ dˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jack said that when he'd walked along the streets that rainy night, helpless and ready to die, he had noticed a sticker on the car. It read: SOMEBODY LOVES YOU.",
+   "key": "42bcca8a",
+   "text": "Jack said that when he'd walked along the streets that rainy night, helpless and ready to die, he had noticed a sticker on the car. It read: SOMEBODY LOVES YOU.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/42bcca8a.opus",
+   "ps": "ʤˈæk sˈɛd ðæt wˌɛn hid wˈɔkt əlˈɔŋ ðə stɹˈits ðæt ɹˈAni nˈIt , hˈɛlpləs ænd ɹˈɛdi tə dˈI , hi hæd nˈOTəst ɐ stˈɪkəɹ ˌɔn ðə kˈɑɹ . ˌɪt ɹˈɛd : sˈʌmbədi lˈʌvz jˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The Night Watchman's Dream",
+   "key": "8e1ca372",
+   "text": "The Night Watchman's Dream.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/8e1ca372.opus",
+   "ps": "ðə nˈIt wˈɑʧmənz dɹˈim ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mr. King was the owner of a large company.",
+   "key": "23133142",
+   "text": "Mr. King was the owner of a large company.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/23133142.opus",
+   "ps": "mˈɪstəɹ kˈɪŋ wʌz ði ˈOnəɹ ʌv ɐ lˈɑɹʤ kˈʌmpᵊni ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "One day, he went to his office early in the morning to get ready to go to the airport and take a plane for a work trip.",
+   "key": "6a761969",
+   "text": "One day, he went to his office early in the morning to get ready to go to the airport and take a plane for a work trip.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/6a761969.opus",
+   "ps": "wˈʌn dˈA , hi wˈɛnt tə hɪz ˈɔfəs ˈɜɹli ɪn ðə mˈɔɹnɪŋ tə ɡɛt ɹˈɛdi tə ɡˌO tə ði ˈɛɹpˌɔɹt ænd tˈAk ɐ plˈAn fɔɹ ɐ wˈɜɹk tɹˈɪp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "While he was leaving his office, Bill, a night watchman, came in.",
+   "key": "cb0ebc1a",
+   "text": "While he was leaving his office, Bill, a night watchman, came in.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/cb0ebc1a.opus",
+   "ps": "wˌIl hi wʌz lˈivɪŋ hɪz ˈɔfəs , bˈɪl , ɐ nˈIt wˈɑʧmən , kˈAm ˈɪn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Bill just came off work.",
+   "key": "e98680f4",
+   "text": "Bill just came off work.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/e98680f4.opus",
+   "ps": "bˈɪl ʤˈʌst kˈAm ˈɔf wˈɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After saying \"good morning\" to Mr. King, Bill told him about his bad dream.",
+   "key": "af585fb9",
+   "text": "After saying \"good morning\" to Mr. King, Bill told him about his bad dream.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/af585fb9.opus",
+   "ps": "ˈæftəɹ sˈAɪŋ “ ɡˈʊd mˈɔɹnɪŋ ” tə mˈɪstəɹ kˈɪŋ , bˈɪl tˈOld hˌɪm əbˈWt hɪz bˈæd dɹˈim ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Last night, he dreamed Mr. King's plane crashed (坠毁) after it took off.",
+   "key": "a2a87160",
+   "text": "Last night, he dreamed Mr. King's plane crashed after it took off.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/a2a87160.opus",
+   "ps": "lˈæst nˈIt , hi dɹˈimd mˈɪstəɹ kˈɪŋz plˈAn kɹˈæʃt ˈæftəɹ ɪt tˈʊk ˈɔf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mr. King was surprised to hear this.",
+   "key": "42a77692",
+   "text": "Mr. King was surprised to hear this.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/42a77692.opus",
+   "ps": "mˈɪstəɹ kˈɪŋ wʌz səɹpɹˈIzd tə hˈɪɹ ðˈɪs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He decided to travel by land.",
+   "key": "1bd5daa7",
+   "text": "He decided to travel by land.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/1bd5daa7.opus",
+   "ps": "hˌi dəsˈIdᵻd tə tɹˈævᵊl bI lˈænd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Bill's dream came true.",
+   "key": "b54711db",
+   "text": "Bill's dream came true.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/b54711db.opus",
+   "ps": "bˈɪlz dɹˈim kˈAm tɹˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "That morning, the plane really did crash just after it had taken off.",
+   "key": "22543686",
+   "text": "That morning, the plane really did crash just after it had taken off.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/22543686.opus",
+   "ps": "ðˈæt mˈɔɹnɪŋ , ðə plˈAn ɹˈiᵊli dˈɪd kɹˈæʃ ʤˈʌst ˈæftəɹ ɪt hæd tˈAkən ˈɔf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Later, Mr. King returned to his office and heard about the accident.",
+   "key": "587004cb",
+   "text": "Later, Mr. King returned to his office and heard about the accident.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/587004cb.opus",
+   "ps": "lˈATəɹ , mˈɪstəɹ kˈɪŋ ɹətˈɜɹnd tə hɪz ˈɔfəs ænd hˈɜɹd əbˈWt ði ˈæksədᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "To show his thanks, Mr. King gave Bill $5,000 with a letter.",
+   "key": "bb1f5cca",
+   "text": "To show his thanks, Mr. King gave Bill $5,000 with a letter.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/bb1f5cca.opus",
+   "ps": "tə ʃˈO hɪz θˈæŋks , mˈɪstəɹ kˈɪŋ ɡˈAv bˈɪl  fˈIv θˈWzᵊnd dˈɑləɹz wɪð ɐ lˈɛTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mr. King told Bill that a man like him should be fired (开除).",
+   "key": "2647bfbe",
+   "text": "Mr. King told Bill that a man like him should be fired.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/2647bfbe.opus",
+   "ps": "mˈɪstəɹ kˈɪŋ tˈOld bˈɪl ðæt ɐ mˈæn lˈIk hˌɪm ʃˌʊd bi fˈIəɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Bill didn't understand that and asked, \"Why?\"",
+   "key": "32999165",
+   "text": "Bill didn't understand that and asked, \"Why?\"",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/32999165.opus",
+   "ps": "bˈɪl dˈɪdᵊnt ˌʌndəɹstˈænd ðˈæt ænd ˈæskt , “ wˌI ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mr. King said, \"Go home and read the letter, and you will know why.\"",
+   "key": "be5ad3d6",
+   "text": "Mr. King said, \"Go home and read the letter, and you will know why.\"",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/be5ad3d6.opus",
+   "ps": "mˈɪstəɹ kˈɪŋ sˈɛd , “ ɡˌO hˈOm ænd ɹˈɛd ðə lˈɛTəɹ , ænd ju wɪl nˈO wˌI . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Bill didn't open the letter until he got home.",
+   "key": "15d73f47",
+   "text": "Bill didn't open the letter until he got home.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/15d73f47.opus",
+   "ps": "bˈɪl dˈɪdᵊnt ˈOpᵊn ðə lˈɛTəɹ ˌʌntˈɪl hi ɡɑt hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After he read it, he became sad.",
+   "key": "5596b62d",
+   "text": "After he read it, he became sad.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/5596b62d.opus",
+   "ps": "ˈæftəɹ hi ɹˈɛd ɪt , hi bəkˈAm sˈæd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In the letter, there was only one sentence. But it was enough for him to know the reason.",
+   "key": "486f4226",
+   "text": "In the letter, there was only one sentence. But it was enough for him to know the reason.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/486f4226.opus",
+   "ps": "ɪn ðə lˈɛTəɹ , ðɛɹ wʌz ˈOnli wˈʌn sˈɛntᵊns . bˌʌt ɪt wʌz ɪnˈʌf fɔɹ hˌɪm tə nˈO ðə ɹˈizᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"A night watchman can't sleep on duty, but you did.\"",
+   "key": "88251853",
+   "text": "\"A night watchman can't sleep on duty, but you did.\"",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/88251853.opus",
+   "ps": "“ ɐ nˈIt wˈɑʧmən kˈænt slˈip ˌɔn dˈuTi , bˌʌt ju dˈɪd . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My Ways to Improve Myself",
+   "key": "48a597d2",
+   "text": "My Ways to Improve Myself.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/48a597d2.opus",
+   "ps": "mˌI wˈAz tʊ ɪmpɹˈuv mIsˈɛlf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Everyone wants to become a better person, and I have found several helpful ways to improve myself through daily reflection.",
+   "key": "31395613",
+   "text": "Everyone wants to become a better person, and I have found several helpful ways to improve myself through daily reflection.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/31395613.opus",
+   "ps": "ˈɛvɹiwən wˈɑnts tə bəkˈʌm ɐ bˈɛTəɹ pˈɜɹsᵊn , ænd ˌI hæv fˈWnd sˈɛvəɹəl hˈɛlpfᵊl wˈAz tʊ ɪmpɹˈuv mIsˈɛlf θɹu dˈAli ɹəflˈɛkʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "First, I improve my study habits by keeping a mistake notebook.",
+   "key": "7f216962",
+   "text": "First, I improve my study habits by keeping a mistake notebook.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/7f216962.opus",
+   "ps": "fˈɜɹst , ˌI ɪmpɹˈuv mI stˈʌdi hˈæbəts bI kˈipɪŋ ɐ məstˈAk nˈOtbˌʊk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Last term, I always reviewed my math mistakes before exams, and my grades improved a lot.",
+   "key": "5be874e7",
+   "text": "Last term, I always reviewed my math mistakes before exams, and my grades improved a lot.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/5be874e7.opus",
+   "ps": "lˈæst tˈɜɹm , ˌI ˈɔlwˌAz ɹəvjˈud mI mˈæθ məstˈAks bəfˈɔɹ ɪɡzˈæmz , ænd mI ɡɹˈAdz ɪmpɹˈuvd ɐ lˈɑt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Second, I try to learn basic life skills at home.",
+   "key": "c23992e8",
+   "text": "Second, I try to learn basic life skills at home.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/c23992e8.opus",
+   "ps": "sˈɛkənd , ˌI tɹˈI tə lˈɜɹn bˈAsɪk lˈIf skˈɪlz æt hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I help my parents cook meals and tidy my room on weekends, which makes me more independent.",
+   "key": "5065ee52",
+   "text": "I help my parents cook meals and tidy my room on weekends, which makes me more independent.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/5065ee52.opus",
+   "ps": "ˌI hˈɛlp mI pˈɛɹᵊnts kˈʊk mˈilz ænd tˈIdi mI ɹˈum ˌɔn wˈikˌɛndz , wˌɪʧ mˌAks mˌi mˈɔɹ ˌɪndəpˈɛndənt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Third, to stay healthy both in body and mind, I run for twenty minutes every afternoon and listen patiently when friends share their problems.",
+   "key": "eab63e06",
+   "text": "Third, to stay healthy both in body and mind, I run for twenty minutes every afternoon and listen patiently when friends share their problems.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/eab63e06.opus",
+   "ps": "θˈɜɹd , tə stˈA hˈɛlθi bˈOθ ɪn bˈɑdi ænd mˈInd , ˌI ɹˈʌn fɔɹ twˈɛnti mˈɪnəts ˈɛvəɹi ˌæftəɹnˈun ænd lˈɪsᵊn pˈAʃᵊntli wˌɛn fɹˈɛndz ʃˈɛɹ ðɛɹ pɹˈɑbləmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Small steps every day make a big difference.",
+   "key": "351bca92",
+   "text": "Small steps every day make a big difference.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/351bca92.opus",
+   "ps": "smˈɔl stˈɛps ˈɛvəɹi dˈA mˌAk ɐ bˈɪɡ dˈɪfəɹəns ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I will keep reflecting on myself and growing stronger.",
+   "key": "10c4ff79",
+   "text": "I will keep reflecting on myself and growing stronger.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/10c4ff79.opus",
+   "ps": "ˌI wɪl kˈip ɹᵻflˈɛktɪŋ ˌɔn mIsˈɛlf ænd ɡɹˈOɪŋ stɹˈɔŋɡəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She should take her temperature.",
+   "key": "884f5b4c",
+   "text": "She should take her temperature.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/884f5b4c.opus",
+   "ps": "ʃˌi ʃˌʊd tˈAk hɜɹ tˈɛmpɹəʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mary should take her temperature.",
+   "key": "e4f26625",
+   "text": "Mary should take her temperature.",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/e4f26625.opus",
+   "ps": "mˈɛɹi ʃˌʊd tˈAk hɜɹ tˈɛmpɹəʧəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Could I go to the movies?",
+   "key": "c722d28b",
+   "text": "Could I go to the movies?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/c722d28b.opus",
+   "ps": "kˌʊd ˌI ɡˌO tə ðə mˈuviz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Can I go to the movies?",
+   "key": "9efd2c28",
+   "text": "Can I go to the movies?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/9efd2c28.opus",
+   "ps": "kˌæn ˌI ɡˌO tə ðə mˈuviz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Could I go to the movies tonight?",
+   "key": "730dbf00",
+   "text": "Could I go to the movies tonight?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/730dbf00.opus",
+   "ps": "kˌʊd ˌI ɡˌO tə ðə mˈuviz tənˈIt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What's the longest river in Asia?",
+   "key": "995cf7ce",
+   "text": "What's the longest river in Asia?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/995cf7ce.opus",
+   "ps": "wˌʌts ðə lˈɔŋɡᵻst ɹˈɪvəɹ ɪn ˈAʒə ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What is the longest river in Asia?",
+   "key": "86eb60e2",
+   "text": "What is the longest river in Asia?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/86eb60e2.opus",
+   "ps": "wˌʌt ɪz ðə lˈɔŋɡᵻst ɹˈɪvəɹ ɪn ˈAʒə ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Which is the longest river in Asia?",
+   "key": "48762527",
+   "text": "Which is the longest river in Asia?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/48762527.opus",
+   "ps": "wˌɪʧ ɪz ðə lˈɔŋɡᵻst ɹˈɪvəɹ ɪn ˈAʒə ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What was Jack doing at 5:00 yesterday afternoon?",
+   "key": "64c292d3",
+   "text": "What was Jack doing at five o'clock yesterday afternoon?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/64c292d3.opus",
+   "ps": "wˌʌt wʌz ʤˈæk dˈuɪŋ æt fˈIv əklˈɑk jˈɛstəɹdˌA ˌæftəɹnˈun ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What was Jack doing at 5 o'clock yesterday afternoon?",
+   "key": "4b6c83e5",
+   "text": "What was Jack doing at 5 o'clock yesterday afternoon?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/4b6c83e5.opus",
+   "ps": "wˌʌt wʌz ʤˈæk dˈuɪŋ æt fˈIv əklˈɑk jˈɛstəɹdˌA ˌæftəɹnˈun ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "How long is the Great Wall?",
+   "key": "e9fce1f0",
+   "text": "How long is the Great Wall?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/e9fce1f0.opus",
+   "ps": "hˌW lˈɔŋ ɪz ðə ɡɹˈAt wˈɔl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What's the length of the Great Wall?",
+   "key": "1e879254",
+   "text": "What's the length of the Great Wall?",
+   "file": "audio/s/jn-8-eng-b-gaoxin-mid-2024/1e879254.opus",
+   "ps": "wˌʌts ðə lˈɛŋθ ʌv ðə ɡɹˈAt wˈɔl ?"
+  }
+ ]
+}
