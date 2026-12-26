@@ -1,0 +1,159 @@
+{
+ "id": "N2-W-029",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "write sb. a letter / write a letter to sb.",
+   "pos": "",
+   "key": "write-sb-a-letter-write-a-letter-to-sb~3bd3ee1b",
+   "text": "write somebody a letter or write a letter to somebody.",
+   "ps": "ɹˈIt sˈʌmbədi ɐ lˈɛTəɹ ɔɹ ɹˈIt ɐ lˈɛTəɹ tə sˈʌmbədi .",
+   "file": "audio/w/write-sb-a-letter-write-a-letter-to-sb~3bd3ee1b.opus"
+  },
+  {
+   "kind": "w",
+   "w": "writing group",
+   "pos": "n.",
+   "key": "writing-group",
+   "text": "writing group.",
+   "ps": "ɹˈITɪŋ ɡɹˈup .",
+   "file": "audio/w/writing-group.opus"
+  },
+  {
+   "kind": "w",
+   "w": "written",
+   "pos": "v.",
+   "key": "written",
+   "text": "written.",
+   "ps": "ɹˈɪtᵊn .",
+   "file": "audio/w/written.opus"
+  },
+  {
+   "kind": "w",
+   "w": "written exam",
+   "pos": "",
+   "key": "written-exam",
+   "text": "written exam.",
+   "ps": "ɹˈɪtᵊn ɪɡzˈæm .",
+   "file": "audio/w/written-exam.opus"
+  },
+  {
+   "kind": "w",
+   "w": "written records",
+   "pos": "phr.",
+   "key": "written-records",
+   "text": "written records.",
+   "ps": "ɹˈɪtᵊn ɹˈɛkəɹdz .",
+   "file": "audio/w/written-records.opus"
+  },
+  {
+   "kind": "w",
+   "w": "wrongly",
+   "pos": "adv.",
+   "key": "wrongly",
+   "text": "wrongly.",
+   "ps": "ɹˈɔŋli .",
+   "file": "audio/w/wrongly.opus"
+  },
+  {
+   "kind": "w",
+   "w": "X-ray",
+   "pos": "n.",
+   "key": "x-ray~90da7a12",
+   "text": "X-ray.",
+   "ps": "ˈɛksɹˌA .",
+   "file": "audio/w/x-ray~90da7a12.opus"
+  },
+  {
+   "kind": "w",
+   "w": "year by year",
+   "pos": "phr.",
+   "key": "year-by-year",
+   "text": "year by year.",
+   "ps": "jˈɪɹ bI jˈɪɹ .",
+   "file": "audio/w/year-by-year.opus"
+  },
+  {
+   "kind": "w",
+   "w": "yell",
+   "pos": "v.",
+   "key": "yell",
+   "text": "yell.",
+   "ps": "jˈɛl .",
+   "file": "audio/w/yell.opus"
+  },
+  {
+   "kind": "w",
+   "w": "You're welcome",
+   "pos": "phr.",
+   "key": "you-re-welcome~2c9351c8",
+   "text": "You're welcome.",
+   "ps": "jˌʊɹ wˈɛlkəm .",
+   "file": "audio/w/you-re-welcome~2c9351c8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "youngest",
+   "pos": "adj.",
+   "key": "youngest",
+   "text": "youngest.",
+   "ps": "jˈʌŋɡᵻst .",
+   "file": "audio/w/youngest.opus"
+  },
+  {
+   "kind": "w",
+   "w": "youth exchange activity",
+   "pos": "phr.",
+   "key": "youth-exchange-activity",
+   "text": "youth exchange activity.",
+   "ps": "jˈuθ ɪksʧˈAnʤ æktˈɪvəTi .",
+   "file": "audio/w/youth-exchange-activity.opus"
+  },
+  {
+   "kind": "w",
+   "w": "youth exchange activity",
+   "pos": "",
+   "key": "youth-exchange-activity",
+   "text": "youth exchange activity.",
+   "ps": "jˈuθ ɪksʧˈAnʤ æktˈɪvəTi .",
+   "file": "audio/w/youth-exchange-activity.opus"
+  },
+  {
+   "kind": "w",
+   "w": "zebra",
+   "pos": "n.",
+   "key": "zebra",
+   "text": "zebra.",
+   "ps": "zˈibɹə .",
+   "file": "audio/w/zebra.opus"
+  },
+  {
+   "kind": "w",
+   "w": "zip up",
+   "pos": "phr.",
+   "key": "zip-up",
+   "text": "zip up.",
+   "ps": "zˈɪp ˌʌp .",
+   "file": "audio/w/zip-up.opus"
+  },
+  {
+   "kind": "w",
+   "w": "zipper",
+   "pos": "n.",
+   "key": "zipper",
+   "text": "zipper.",
+   "ps": "zˈɪpəɹ .",
+   "file": "audio/w/zipper.opus"
+  },
+  {
+   "kind": "w",
+   "w": "zoo gate",
+   "pos": "",
+   "key": "zoo-gate",
+   "text": "zoo gate.",
+   "ps": "zˈu ɡˈAt .",
+   "file": "audio/w/zoo-gate.opus"
+  }
+ ]
+}
