@@ -292,7 +292,7 @@
     return srcJob || (srcJob = new Promise((ok) => {
       if (window.QC_WORD_SOURCES) { ok(); return; }
       const sc = document.createElement("script");
-      sc.src = "data/word-sources.js?v=16";
+      sc.src = "data/word-sources.js?v=17";
       sc.onload = () => { provCache.clear(); ok(); };
       sc.onerror = () => { srcJob = null; ok(); };
       document.head.appendChild(sc);
