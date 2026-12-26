@@ -1,0 +1,32 @@
+{
+"id": "jn-8-eng-b-changqing-mid-2024",
+"clips": [
+{
+"kind": "s",
+"key": "1b41fe27",
+"text": "Students at his school often learn by role-playing in first aid classes.",
+"ps": "stˈudᵊnts æt hˈɪz skˈul ˈɔfᵊn lˈɜɹn bI ɹˌOlplˈAɪŋ ɪn fˈɜɹst ˈAd klˈæsᵻz .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Students at his school often learn by role-playing in first aid classes."
+],
+"said": "s t uː d ə n t s æ t h ɪ z s k uː l ɑː f t ə n l ɜː n b aɪ ɹ oʊ l p l eɪ ɪ ŋ ɪ n f ɜː s t eɪ d k l æ s ᵻ z",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 4.23,
+"peak": -4.6,
+"level": -21.9,
+"head": -74.8,
+"tail": -86.1,
+"floor": -89.9,
+"pause": 0.31,
+"click": 25.7,
+"blip": 0
+}
+],
+"alt": {}
+}
