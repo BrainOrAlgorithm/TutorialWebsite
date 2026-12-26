@@ -1,0 +1,32 @@
+{
+"id": "jn-8-eng-b-lixia-mid-2025",
+"clips": [
+{
+"kind": "s",
+"key": "6ec8f2f0",
+"text": "WHEN: May 7th, 5 p.m. to 9 p.m.; June 5th, 9 a.m. to eleven thirty a.m. or two thirty p.m. to five p.m. (the same in the morning and in the afternoon). June 17th, 8 a.m. to twelve thirty p.m.",
+"ps": "wˌɛn : mˈA sˈɛvənθ , fˈIv pˌiˈɛm tə nˈIn pˌiˈɛm ; ʤˈun fˈɪfθ , nˈIn ˌAˈɛm tʊ əlˈɛvᵊn θˈɜɹTi ˌAˈɛm ɔɹ tˈu θˈɜɹTi pˌiˈɛm tə fˈIv pˌiˈɛm ( ðə sˈAm ɪn ðə mˈɔɹnɪŋ ænd ɪn ði ˌæftəɹnˈun ) . ʤˈun sˌɛvəntˈinθ , ˈAt ˌAˈɛm tə twˈɛlv θˈɜɹTi pˌiˈɛm",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"When May 7th, 5 p.m. to 9 p.m., June 5th, 9 a.m. to 11.30 a.m. or 2.30 p.m. to 5 p.m., the same in the morning and in the afternoon. June 17th, 8 a.m. to 12.30 p.m."
+],
+"said": "w ɛ n m eɪ s ɛ v ə n θ f aɪ v p iː ɛ m t ə n aɪ n p iː ɛ m dʒ uː n f ɪ f θ n aɪ n eɪ ɛ m t ʊ ɪ l ɛ v ə n θ ɜː ɾ i eɪ ɛ m ɔːɹ t uː θ ɜː ɾ i p iː ɛ m t ə f aɪ v p iː ɛ m ð ə s eɪ m ɪ n ð ə m ɔːɹ n ɪ ŋ æ n d ɪ n ð i æ f t ɚ n uː n dʒ uː n s ɛ v ə n t iː n θ eɪ t eɪ ɛ m t ə t w ɛ l v θ ɜː ɾ i p iː ɛ m",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 15.39,
+"peak": -5.9,
+"level": -22.0,
+"head": -65.4,
+"tail": -84.8,
+"floor": -94.6,
+"pause": 0.74,
+"click": 20.6,
+"blip": 0
+}
+],
+"alt": {}
+}
