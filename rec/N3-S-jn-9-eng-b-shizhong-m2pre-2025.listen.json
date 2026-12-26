@@ -1,0 +1,139 @@
+{
+"id": "jn-9-eng-b-shizhong-m2pre-2025",
+"clips": [
+{
+"kind": "s",
+"key": "64207ef1",
+"text": "The museum is home to Girl with a Pearl Earring, a very famous painting by Dutch artist Johannes Vermeer.",
+"ps": "ðə mjuzˈiəm ɪz hˈOm tə ɡˈɜɹl wɪð ɐ pˈɜɹl ˈɪɹɹˌɪŋ , ɐ vˈɛɹi fˈAməs pˈAntɪŋ bI dˈʌʧ ˈɑɹTɪst jOhˈɑnəs vɜɹmˈɪɹ .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"The museum is home to Girl with a Pearl Earring, a very famous painting by Dutch artist Johannes Vermeer."
+],
+"said": "ð ə m j uː z iː ə m ɪ z h oʊ m t ə ɡ ɜː əl l w ɪ ð ɐ p ɜː əl l ɪ ɹ ɪ ŋ ɐ v ɛ ɹ i f eɪ m ə s p eɪ n t ɪ ŋ b aɪ d ʌ tʃ ɑːɹ ɾ ɪ s t j oʊ h ɑː n ə s v ɜː m ɪ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 6.91,
+"peak": -4.0,
+"level": -21.9,
+"head": -69.8,
+"tail": -86.7,
+"floor": -82.9,
+"pause": 0.53,
+"click": 19.8,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "ced42070",
+"text": "The director of the Mauritshuis, Martine Gosselink, said that the study shows how important it is to go and see art in real life, whether it's paintings, photography or dancing.",
+"ps": "ðə dəɹˈɛktəɹ ʌv ðə mˈWɹɪtshˌWs , mɑɹtˈin ɡˈɑsɪlˌɪŋk , sˈɛd ðæt ðə stˈʌdi ʃˈOz hˌW ɪmpˈɔɹtᵊnt ɪt ɪz tə ɡˌO ænd sˈi ˈɑɹt ɪn ɹˈiᵊl lˈIf , wˈɛðəɹ ɪts pˈAntɪŋz , fətˈɑɡɹəfi ɔɹ dˈænsɪŋ .",
+"ok": true,
+"heard": true,
+"by": "medium",
+"near": 0.0,
+"asr": [
+"The director of the Maritz House, Martine Gosselink, said that the study shows how important it is to go and see art in real life, whether it's paintings, photography, or dancing.",
+"The director of the Mauritshuis, Martine Gosselinck, said that the study shows how important it is to go and see art in real life, whether it's paintings, photography, or dancing."
+],
+"said": "ð ə d ɚ ɹ ɛ k t ɚ ɹ ʌ v ð ə m æ ɹ ɪ t s h aʊ s m ɑːɹ t iː n ɡ ɑː s ə l ɪ ŋ k s ɛ d ð ʌ t ð ə s t ʌ d i ʃ oʊ z h aʊ ɪ m p oːɹ t ə n t ɪ t ɪ z t ə ɡ oʊ æ n d s iː ɑːɹ t ɪ n ɹ iː l aɪ f w ɛ ð ɚ ɹ ɪ t s p eɪ n t ɪ ŋ z f ə t ɑː ɡ ɹ ə f i oːɹ d æ n s ɪ ŋ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 11.1,
+"peak": -5.6,
+"level": -22.0,
+"head": -65.6,
+"tail": -85.1,
+"floor": -81.3,
+"pause": 0.48,
+"click": 24.6,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "695f217f",
+"text": "There was a time, not all that long ago, when a handmade gift was the only kind of gift you could give.",
+"ps": "ðˌɛɹ wʌz ɐ tˈIm , nˌɑt ˈɔl ðæt lˈɔŋ əɡˈO , wˌɛn ɐ hˈændmˌAd ɡˈɪft wʌz ði ˈOnli kˈInd ʌv ɡˈɪft ju kʊd ɡˈɪv .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"There was a time, not all that long ago, when a handmade gift was the only kind of gift you could give."
+],
+"said": "ð ɛ w ʌ z ɐ t aɪ m n ɑː ɾ ɑː ð æ t l ɔ ŋ ɐ ɡ oʊ w ɛ n ɐ h æ n d m eɪ d ɡ ɪ f t w ʌ z ð ɪ oʊ n l i k aɪ n d ʌ v ɡ ɪ f t j uː k ə d ɡ ɪ v",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 6.01,
+"peak": -5.5,
+"level": -22.0,
+"head": -62.3,
+"tail": -85.2,
+"floor": -82.8,
+"pause": 0.41,
+"click": 16.1,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "c5abfa4e",
+"text": "T: That's right. It's my first trip to China. I had been to Shanghai before I came here.",
+"ps": "tˈi : ðˈæts ɹˈIt . ˌɪts mI fˈɜɹst tɹˈɪp tə ʧˈInə . ˌI hæd bɪn tə ʃæŋhˈI bəfˈɔɹ ˌI kˈAm hˈɪɹ .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"T, that's right. It's my first trip to China. I had been to Shanghai before I came here."
+],
+"said": "t iː ð æ t s ɹ aɪ t ɪ t s m aɪ f ɜː s t t ɹ ɪ p t ə tʃ aɪ n ɐ aɪ h ɐ d b ɪ n t ə ʃ æ ŋ h aɪ b ə f oːɹ ɹ aɪ k eɪ m h ɪɹ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 5.26,
+"peak": -5.2,
+"level": -21.9,
+"head": -66.7,
+"tail": -85.5,
+"floor": -84.0,
+"pause": 0.46,
+"click": 29.9,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "f37d58c0",
+"text": "M: Sounds good. You can see the flag-raising ceremony and enjoy the Beijing duck.",
+"ps": "ˈɛm : sˈWndz ɡˈʊd . jˌu kæn sˈi ðə flˌæɡɹˈAzɪŋ sˈɛɹəmˌOni ænd ɪnʤˈY ðə bˌAʤˈɪŋ dˈʌk .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"M sounds good. You can see the flag-raising ceremony and enjoy the Beijing Duck."
+],
+"said": "ɛ m s aʊ n d z ɡ ʊ d j uː k ə n s iː ð ə f l æ ɡ ɹ eɪ z ɪ ŋ s ɛ ɹ ɪ m oʊ n i æ n d ɛ n dʒ oɪ ð ə b eɪ dʒ ɪ ŋ d ɑː k",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 5.31,
+"peak": -5.8,
+"level": -22.0,
+"head": -67.0,
+"tail": -85.0,
+"floor": -85.8,
+"pause": 0.45,
+"click": 27.5,
+"blip": 0
+}
+],
+"alt": {
+"s:ced42070": 3
+}
+}
