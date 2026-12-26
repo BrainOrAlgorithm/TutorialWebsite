@@ -1,0 +1,13 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1002.14it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 16501.52it/s]
+jn-9-eng-a-yuying-fin-2026: 155 clips, 145 pass at once
+  seed 1: 10 tried, 1 now pass
+  seed 2: 9 tried, 1 now pass
+  seed 3: 8 tried, 0 now pass
+  seed 4: 2 tried, 0 now pass
+  seed 5: 2 tried, 0 now pass
+  seed 6: 2 tried, 0 now pass
+  seed 7: 2 tried, 0 now pass
+  seed 8: 2 tried, 0 now pass
+  seed L0: 2 tried, 1 now pass
+LISTEN jn-9-eng-a-yuying-fin-2026: clips 155 first 145 other seed 5 left 0
