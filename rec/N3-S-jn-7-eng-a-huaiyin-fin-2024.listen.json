@@ -1,0 +1,110 @@
+{
+"id": "jn-7-eng-a-huaiyin-fin-2024",
+"clips": [
+{
+"kind": "s",
+"key": "dc978896",
+"text": "John: I am not a good basketball player. But I play volleyball well. Playing volleyball makes me strong. I feel great when I am on the volleyball court. I play volleyball for an hour every day.",
+"ps": "ʤˈɑn : ˌI ɐm nˌɑt ɐ ɡˈʊd bˈæskətbˌɔl plˈAəɹ . bˌʌt ˌI plˈA vˈɑlibˌɔl wˈɛl . plˈAɪŋ vˈɑlibˌɔl mˌAks mˌi stɹˈɔŋ . ˌI fˈil ɡɹˈAt wˌɛn ˌI ɐm ˌɔn ðə vˈɑlibˌɔl kˈɔɹt . ˌI plˈA vˈɑlibˌɔl fɔɹ ɐn ˈWəɹ ˈɛvəɹi dˈA .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"John, I am not a good basketball player, but I play volleyball well. Playing volleyball makes me strong. I feel great when I am on the volleyball court. I play volleyball for an hour every day."
+],
+"said": "dʒ ɑː n aɪ ʌ m n ɑː t ɐ ɡ ʊ d b æ s k ɪ t b ɔ l p l eɪ ɚ b ʌ ɾ aɪ p l eɪ v ɑː l i b ɔ l w ɛ l p l eɪ ɪ ŋ v ɑː l i b ɔ l m eɪ k s m i s t ɹ ɑː ŋ aɪ f iː l ɡ ɹ eɪ t w ɛ n aɪ æ m ɔ n ð ə v ɑː l i b ɔ l k oːɹ t aɪ p l eɪ v ɑː l i b ɔ l f ɜː ɹ ə n aʊ ɚ ɛ v ɹ i d eɪ",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 11.98,
+"peak": -2.7,
+"level": -21.9,
+"head": -67.0,
+"tail": -88.0,
+"floor": -84.1,
+"pause": 0.52,
+"click": 26.9,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "35c72cd9",
+"text": "Colors can affect our feelings, so knowing something about colors can help us find the right colors in our rooms.",
+"ps": "kˈʌləɹz kæn əfˈɛkt ˌWəɹ fˈilɪŋz , sˌO nˈOɪŋ sˈʌmθˌɪŋ əbˈWt kˈʌləɹz kæn hˈɛlp ˌʌs fˈInd ðə ɹˈIt kˈʌləɹz ɪn ˌWəɹ ɹˈumz .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Colors can affect our feelings, so knowing something about colors can help us find the right colors in our rooms."
+],
+"said": "k ʌ l ɚ z k æ n ɐ f ɛ k t ɑːɹ f iː l ɪ ŋ z s oʊ n oʊ ɪ ŋ s ʌ m θ ɪ ŋ ɐ b aʊ t k ʌ l ɚ z k æ n h ɛ l p ʌ s f aɪ n d ð ə ɹ aɪ t k ʌ l ɚ z ɪ n ɑːɹ ɹ uː m z",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 6.25,
+"peak": -6.1,
+"level": -21.9,
+"head": -68.6,
+"tail": -84.6,
+"floor": -83.2,
+"pause": 0.37,
+"click": 25.3,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "1af77dcf",
+"text": "Orange is a good choice for the dining room.",
+"ps": "ˈɔɹənʤ ɪz ɐ ɡˈʊd ʧˈYs fɔɹ ðə dˈInɪŋ ɹˈum .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Orange is a good choice for the dining room."
+],
+"said": "ɔː ɹ ɪ n dʒ ɪ z ɐ ɡ ʊ d tʃ oːɹ s f ɜː ð ə d aɪ n ɪ ŋ ɹ uː m",
+"diff": [],
+"weak": 2.6,
+"bad": [],
+"dur": 2.29,
+"peak": -5.3,
+"level": -21.9,
+"head": -67.7,
+"tail": -85.4,
+"floor": -99.1,
+"pause": 0.02,
+"click": 11.5,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "bcb3b80d",
+"text": "About study. Study comes first for students.",
+"ps": "əbˈWt stˈʌdi . stˈʌdi kˈʌmz fˈɜɹst fɔɹ stˈudᵊnts .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"About study, study comes first for students."
+],
+"said": "ɐ b aʊ t s t ʌ d i s t ʌ d i k ʌ m z f ɜː s t f ɜː s t uː d ə n t s",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 2.82,
+"peak": -6.1,
+"level": -21.9,
+"head": -67.0,
+"tail": -84.6,
+"floor": -98.0,
+"pause": 0.25,
+"click": 10.4,
+"blip": 0
+}
+],
+"alt": {}
+}
