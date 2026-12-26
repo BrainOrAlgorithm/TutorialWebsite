@@ -1,0 +1,162 @@
+{
+ "id": "jn-9-eng-a-tianqiao-fin-2023",
+ "unknown": [
+  "Hendarti=hˈɛndɑɹTi",
+  "Linda=lˈɪndə"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Linda: Hi, Lucy! What are you going to do this weekend?",
+   "key": "97c21291",
+   "text": "Linda: Hi, Lucy! What are you going to do this weekend?",
+   "file": "audio/s/jn-9-eng-a-tianqiao-fin-2023/97c21291.opus",
+   "ps": "lˈɪndə : hˈI , lˈusi ! wˌʌt ɑɹ ju ɡˈOɪŋ tə dˈu ðɪs wˈikˌɛnd ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Lucy: I'm going to see a movie. Can you give me some advice?",
+   "key": "0aa838c9",
+   "text": "Lucy: I'm going to see a movie. Can you give me some advice?",
+   "file": "audio/s/jn-9-eng-a-tianqiao-fin-2023/0aa838c9.opus",
+   "ps": "lˈusi : ˌIm ɡˈOɪŋ tə sˈi ɐ mˈuvi . kˌæn ju ɡˈɪv mˌi sˌʌm ədvˈIs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Linda: Sure. What kind of movie do you like?",
+   "key": "abcc1fa7",
+   "text": "Linda: Sure. What kind of movie do you like?",
+   "file": "audio/s/jn-9-eng-a-tianqiao-fin-2023/abcc1fa7.opus",
+   "ps": "lˈɪndə : ʃˈʊɹ . wˌʌt kˈInd ʌv mˈuvi dˈu ju lˈIk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Lucy: Science fiction films.",
+   "key": "44cb7319",
+   "text": "Lucy: Science fiction films.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-fin-2023/44cb7319.opus",
+   "ps": "lˈusi : sˈIəns fˈɪkʃən fˈɪlmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Linda: Have you ever seen the movie the Wandering Earth II?",
+   "key": "3f53e08f",
+   "text": "Linda: Have you ever seen the movie the Wandering Earth II?",
+   "file": "audio/s/jn-9-eng-a-tianqiao-fin-2023/3f53e08f.opus",
+   "ps": "lˈɪndə : hˌæv ju ˈɛvəɹ sˈin ðə mˈuvi ðə wˈɑndəɹɪŋ ˈɜɹθ ˌIˈI ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Lucy: No, I haven't. But I heard it is great.",
+   "key": "cb254c2f",
+   "text": "Lucy: No, I haven't. But I heard it is great.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-fin-2023/cb254c2f.opus",
+   "ps": "lˈusi : nˈO , ˌI hˈævᵊnt . bˌʌt ˌI hˈɜɹd ɪt ɪz ɡɹˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Linda: Yeah. I saw it yesterday.",
+   "key": "0597379f",
+   "text": "Linda: Yeah. I saw it yesterday.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-fin-2023/0597379f.opus",
+   "ps": "lˈɪndə : jˈɛə . ˌI sˈɔ ɪt jˈɛstəɹdˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Lucy: How do you like it?",
+   "key": "c3f6da21",
+   "text": "Lucy: How do you like it?",
+   "file": "audio/s/jn-9-eng-a-tianqiao-fin-2023/c3f6da21.opus",
+   "ps": "lˈusi : hˌW dˈu ju lˈIk ɪt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Linda: I think it is one of the best movies I have ever seen.",
+   "key": "978269f6",
+   "text": "Linda: I think it is one of the best movies I have ever seen.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-fin-2023/978269f6.opus",
+   "ps": "lˈɪndə : ˌI θˈɪŋk ɪt ɪz wˈʌn ʌv ðə bˈɛst mˈuviz ˌI hæv ˈɛvəɹ sˈin ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Lucy: How long does it last?",
+   "key": "2ad72937",
+   "text": "Lucy: How long does it last?",
+   "file": "audio/s/jn-9-eng-a-tianqiao-fin-2023/2ad72937.opus",
+   "ps": "lˈusi : hˌW lˈɔŋ dˈʌz ɪt lˈæst ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Linda: About two hours.",
+   "key": "3a302de3",
+   "text": "Linda: About two hours.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-fin-2023/3a302de3.opus",
+   "ps": "lˈɪndə : əbˈWt tˈu ˈWəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Lucy: Is the price of the ticket high?",
+   "key": "8559ade9",
+   "text": "Lucy: Is the price of the ticket high?",
+   "file": "audio/s/jn-9-eng-a-tianqiao-fin-2023/8559ade9.opus",
+   "ps": "lˈusi : ˌɪz ðə pɹˈIs ʌv ðə tˈɪkət hˈI ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Linda: Oh! Just a little. It cost me 40 yuan.",
+   "key": "bea4b3f9",
+   "text": "Linda: Oh! Just a little. It cost me 40 yuan.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-fin-2023/bea4b3f9.opus",
+   "ps": "lˈɪndə : ˈO ! ʤˈʌst ɐ lˈɪTᵊl . ˌɪt kˈɔst mˌi fˈɔɹTi juˈɑn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Lucy: Thank you. I'll buy the ticket online right now.",
+   "key": "3833d53f",
+   "text": "Lucy: Thank you. I'll buy the ticket online right now.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-fin-2023/3833d53f.opus",
+   "ps": "lˈusi : θˈæŋk ju . ˌIl bˈI ðə tˈɪkət ˌɑnlˈIn ɹˈIt nˈW ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Linda: Good luck. So many people would like it.",
+   "key": "5db7ac44",
+   "text": "Linda: Good luck. So many people would like it.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-fin-2023/5db7ac44.opus",
+   "ps": "lˈɪndə : ɡˈʊd lˈʌk . sˌO mˈɛni pˈipᵊl wʊd lˈIk ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Raden Roro Hendarti, nearly 50 years old, is a librarian in Muntang village.",
+   "key": "4b8624d7",
+   "text": "Raden Roro Hendarti, nearly 50 years old, is a librarian in Muntang village.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-fin-2023/4b8624d7.opus",
+   "ps": "ɹˈɑdən ɹˈOɹO hˈɛndɑɹTi , nˈɪɹli fˈɪfti jˈɪɹz ˈOld , ɪz ɐ lIbɹˈɛɹiən ɪn mˈuntɑŋ vˈɪlɪʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Each weekday, Raden puts all kinds of books on the back of her three-wheeler (三轮车) and rides to Muntang village.",
+   "key": "8ecd019e",
+   "text": "Each weekday, Raden puts all kinds of books on the back of her three-wheeler and rides to Muntang village.",
+   "file": "audio/s/jn-9-eng-a-tianqiao-fin-2023/8ecd019e.opus",
+   "ps": "ˈiʧ wˈikdˌA , ɹˈɑdən pˌʊts ˈɔl kˈIndz ʌv bˈʊks ˌɔn ðə bˈæk ʌv hɜɹ θɹˌihwˈiləɹ ænd ɹˈIdz tə mˈuntɑŋ vˈɪlɪʤ ."
+  }
+ ]
+}
