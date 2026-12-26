@@ -1,0 +1,567 @@
+{
+ "id": "jn-9-eng-b-laiwu-mock2-2026",
+ "unknown": [
+  "Eric=ˈɛɹɪk",
+  "Yarlung=jˈɑɹlʌŋ"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The Yarlung Zangbo River, China's longest plateau (高原) river, is the most important waterway in Xizang.",
+   "key": "fda8c67b",
+   "text": "The Yarlung Zangbo River, China's longest plateau river, is the most important waterway in Xizang.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/fda8c67b.opus",
+   "ps": "ðə jˈɑɹlʌŋ dzˌɑŋbˈɔ ɹˈɪvəɹ , ʧˈInəz lˈɔŋɡᵻst plætˈO ɹˈɪvəɹ , ɪz ðə mˈOst ɪmpˈɔɹtᵊnt wˈɔTəɹwˌA ɪn ʃˌidzˈɑŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Starting from the Jima Yangzong Glacier on the Himalayas' northern side, it runs through several places in Xizang. Then it heads south, finally flowing into the Indian Ocean.",
+   "key": "44e7f1e9",
+   "text": "Starting from the Jima Yangzong Glacier on the Himalayas' northern side, it runs through several places in Xizang. Then it heads south, finally flowing into the Indian Ocean.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/44e7f1e9.opus",
+   "ps": "stˈɑɹTɪŋ fɹʌm ðə ʤˌimˈɑ jˌɑŋdzˈʊŋ ɡlˈAʃəɹ ˌɔn ðə hˌɪməlˈAəz nˈɔɹðəɹn sˈId , ɪt ɹˈʌnz θɹu sˈɛvəɹəl plˈAsᵻz ɪn ʃˌidzˈɑŋ . ðˈɛn ɪt hˈɛdz sˈWθ , fˈInᵊli flˈOɪŋ ˈɪntu ði ˈɪndiən ˈOʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In Xizang, the river helps farmers grow crops and also creates a huge, deep canyon (峡谷) near Nyingchi City, which is known as the world's deepest canyon.",
+   "key": "d4655b0d",
+   "text": "In Xizang, the river helps farmers grow crops and also creates a huge, deep canyon near Nyingchi City, which is known as the world's deepest canyon.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/d4655b0d.opus",
+   "ps": "ɪn ʃˌidzˈɑŋ , ðə ɹˈɪvəɹ hˈɛlps fˈɑɹməɹz ɡɹˈO kɹˈɑps ænd ˈɔlsO kɹiˈAts ɐ hjˈuʤ , dˈip kˈænjən nˌɪɹ nˈiŋʧi sˈɪTi , wˌɪʧ ɪz nˈOn æz ðə wˈɜɹldz dˈipɪst kˈænjən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Better Lives: It brings jobs for 200,000 people and gives Xizang 20 billion yuan each year for schools, roads, and hospitals.",
+   "key": "12b25733",
+   "text": "Better Lives: It brings jobs for 200,000 people and gives Xizang 20 billion yuan each year for schools, roads, and hospitals.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/12b25733.opus",
+   "ps": "bˈɛTəɹ lˈIvz : ˌɪt bɹˈɪŋz ʤˈɑbz fɔɹ tˈu hˈʌndɹəd θˈWzᵊnd pˈipᵊl ænd ɡˈɪvz ʃˌidzˈɑŋ twˈɛnti bˈɪljən juˈɑn ˈiʧ jˈɪɹ fɔɹ skˈulz , ɹˈOdz , ænd hˈɑspˌɪTᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "AI+ Initiative",
+   "key": "f4467856",
+   "text": "AI+ Initiative.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/f4467856.opus",
+   "ps": "ˈAˌI  ɪnˈɪʃəTɪv ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "AI systems can collect and analyze (分析) large amounts of data quickly, and then make smart decisions or provide helpful services—that's what makes them \"intelligent\".",
+   "key": "9946fc74",
+   "text": "AI systems can collect and analyze large amounts of data quickly, and then make smart decisions or provide helpful services, that's what makes them \"intelligent\".",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/9946fc74.opus",
+   "ps": "ˈAˌI sˈɪstəmz kæn kəlˈɛkt ænd ˈænᵊlˌIz lˈɑɹʤ əmˈWnts ʌv dˈATə kwˈɪkli , ænd ðˈɛn mˌAk smˈɑɹt dəsˈɪʒᵊnz ɔɹ pɹəvˈId hˈɛlpfᵊl sˈɜɹvəsᵻz , ðˈæts wˌʌt mˌAks ðˌɛm “ ɪntˈɛləʤᵊnt ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We can easily understand this idea with a simple formula: AI+ Traditional Area = Intelligent Improvement.",
+   "key": "902840d7",
+   "text": "We can easily understand this idea with a simple formula: AI+ Traditional Area = Intelligent Improvement.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/902840d7.opus",
+   "ps": "wˌi kæn ˈizᵊli ˌʌndəɹstˈænd ðɪs Idˈiə wɪð ɐ sˈɪmpəl fˈɔɹmjələ : ˈAˌI  tɹədˈɪʃᵊnəl ˈɛɹiə ˈikwᵊlz ɪntˈɛləʤᵊnt ɪmpɹˈuvmənt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This technology is changing our daily lives in many practical ways.",
+   "key": "69f6f0d9",
+   "text": "This technology is changing our daily lives in many practical ways.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/69f6f0d9.opus",
+   "ps": "ðˌɪs tɛknˈɑləʤi ɪz ʧˈAnʤɪŋ ˌWəɹ dˈAli lˈIvz ɪn mˈɛni pɹˈæktəkᵊl wˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For example, in schools, AI can quickly check students' homework and papers across all subjects.",
+   "key": "8a978392",
+   "text": "For example, in schools, AI can quickly check students' homework and papers across all subjects.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/8a978392.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , ɪn skˈulz , ˈAˌI kæn kwˈɪkli ʧˈɛk stˈudᵊnts hˈOmwˌɜɹk ænd pˈApəɹz əkɹˈɔs ˈɔl sˈʌbʤɛkts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It finds grammar mistakes in language lessons, calculation mistakes in math and logical problems in argumentative essays, which helps us improve our learning efficiency greatly.",
+   "key": "f26fe396",
+   "text": "It finds grammar mistakes in language lessons, calculation mistakes in math and logical problems in argumentative essays, which helps us improve our learning efficiency greatly.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/f26fe396.opus",
+   "ps": "ˌɪt fˈIndz ɡɹˈæməɹ məstˈAks ɪn lˈæŋɡwɪʤ lˈɛsənz , kˌælkjəlˈAʃən məstˈAks ɪn mˈæθ ænd lˈɑʤəkᵊl pɹˈɑbləmz ɪn ˌɑɹɡjəmˈɛntəTɪv ˈɛsAz , wˌɪʧ hˈɛlps ˌʌs ɪmpɹˈuv ˌWəɹ lˈɜɹnɪŋ əfˈɪʃənsi ɡɹˈAtli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "AI+ also brings great convenience to our daily life.",
+   "key": "31e24e0c",
+   "text": "AI+ also brings great convenience to our daily life.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/31e24e0c.opus",
+   "ps": "ˈAˌI plˈʌs ˈɔlsO bɹˈɪŋz ɡɹˈAt kənvˈinjəns tʊ ˌWəɹ dˈAli lˈIf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "AI-based campus systems can remind students of their class schedules and library book return dates, while AI-led traffic apps help people avoid rush-hour jams with real-time route updates.",
+   "key": "3cb25722",
+   "text": "AI based campus systems can remind students of their class schedules and library book return dates, while AI led traffic apps help people avoid rush-hour jams with real-time route updates.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/3cb25722.opus",
+   "ps": "ˈAˌI bˈAst kˈæmpəs sˈɪstəmz kæn ɹəmˈInd stˈudᵊnts ʌv ðɛɹ klˈæs skˈɛʤˌulz ænd lˈIbɹˌɛɹi bˈʊk ɹətˈɜɹn dˈAts , wˌIl ˈAˌI lˈɛd tɹˈæfɪk ˈæps hˈɛlp pˈipᵊl əvˈYd ɹˌʌʃˈWəɹ ʤˈæmz wɪð ɹˌiᵊltˈIm ɹˈut ˈʌpdˌAts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "These typical examples show how AI+ improves traditional tools and makes our study and life more convenient.",
+   "key": "b8b637c2",
+   "text": "These typical examples show how AI+ improves traditional tools and makes our study and life more convenient.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/b8b637c2.opus",
+   "ps": "ðˌiz tˈɪpəkᵊl ɪɡzˈæmpəlz ʃˈO hˌW ˈAˌI  ɪmpɹˈuvz tɹədˈɪʃᵊnəl tˈulz ænd mˌAks ˌWəɹ stˈʌdi ænd lˈIf mˈɔɹ kənvˈinjənt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It is widely used in smart manufacturing to find product problems automatically, helping factories improve product quality.",
+   "key": "91fe7b0c",
+   "text": "It is widely used in smart manufacturing to find product problems automatically, helping factories improve product quality.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/91fe7b0c.opus",
+   "ps": "ˌɪt ɪz wˈIdli jˈuzd ɪn smˈɑɹt mˌænjəfˈækʧəɹɪŋ tə fˈInd pɹˈɑdˌʌkt pɹˈɑbləmz ˌɔTəmˈæTəkᵊli , hˈɛlpɪŋ fˈæktəɹiz ɪmpɹˈuv pɹˈɑdˌʌkt kwˈɑləTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It helps in smart healthcare to improve doctors' diagnostic (诊断的) efficiency.",
+   "key": "f0439a51",
+   "text": "It helps in smart healthcare to improve doctors' diagnostic efficiency.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/f0439a51.opus",
+   "ps": "ˌɪt hˈɛlps ɪn smˈɑɹt hˈɛlθkˌɛɹ tʊ ɪmpɹˈuv dˈɑktəɹz dˌIəɡnˈɑstɪk əfˈɪʃənsi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It also works in environmental protection to watch pollution all the time.",
+   "key": "fc585d4c",
+   "text": "It also works in environmental protection to watch pollution all the time.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/fc585d4c.opus",
+   "ps": "ˌɪt ˈɔlsO wˈɜɹks ɪn ənvˌIɹənmˈɛntᵊl pɹətˈɛkʃən tə wˈɑʧ pəlˈuʃən ˈɔl ðə tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "As said in official plans, the goal is to let AI+ cover over 70% of key areas by 2027, which will push our society towards smarter development.",
+   "key": "8413b01a",
+   "text": "As said in official plans, the goal is to let AI+ cover over 70% of key areas by 2027, which will push our society towards smarter development.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/8413b01a.opus",
+   "ps": "ˌæz sˈɛd ɪn əfˈɪʃᵊl plˈænz , ðə ɡˈOl ɪz tə lˈɛt ˈAˌI  kˈʌvəɹ ˈOvəɹ sˈɛvənti pəɹsˈɛnt ʌv kˈi ˈɛɹiəz bI twˈɛnti twˈɛnti sˈɛvən , wˌɪʧ wɪl pˈʊʃ ˌWəɹ səsˈIəTi tˈɔɹdz smˈɑɹTəɹ dəvˈɛləpmənt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In short, AI+ is not a tool to take the place of humans.",
+   "key": "5d7286dc",
+   "text": "In short, AI+ is not a tool to take the place of humans.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/5d7286dc.opus",
+   "ps": "ɪn ʃˈɔɹt , ˈAˌI plˈʌs ɪz nˌɑt ɐ tˈul tə tˈAk ðə plˈAs ʌv hjˈumənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Instead, it is a smart assistant that supports people in both study and work.",
+   "key": "e186aa9b",
+   "text": "Instead, it is a smart assistant that supports people in both study and work.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/e186aa9b.opus",
+   "ps": "ɪnstˈɛd , ɪt ɪz ɐ smˈɑɹt əsˈɪstᵊnt ðæt səpˈɔɹts pˈipᵊl ɪn bˈOθ stˈʌdi ænd wˈɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Learning about AI+ can open up technological views and encourage people to keep learning new knowledge.",
+   "key": "8a24e939",
+   "text": "Learning about AI+ can open up technological views and encourage people to keep learning new knowledge.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/8a24e939.opus",
+   "ps": "lˈɜɹnɪŋ əbˈWt ˈAˌI plˈʌs kæn ˈOpᵊn ˌʌp tˌɛknəlˈɑʤəkᵊl vjˈuz ænd ɪnkˈɜɹɪʤ pˈipᵊl tə kˈip lˈɜɹnɪŋ nˈu nˈɑləʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "While AI+ brings convenience, we also need to think about how to use it wisely.",
+   "key": "24f8cf56",
+   "text": "While AI+ brings convenience, we also need to think about how to use it wisely.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/24f8cf56.opus",
+   "ps": "wˌIl ˈAˌI plˈʌs bɹˈɪŋz kənvˈinjəns , wi ˈɔlsO nˈid tə θˈɪŋk əbˈWt hˌW tə jˈuz ɪt wˈIzli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Let's welcome this intelligent age to get ready for a better future with AI+!",
+   "key": "55a80bbb",
+   "text": "Let's welcome this intelligent age to get ready for a better future with AI+!",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/55a80bbb.opus",
+   "ps": "lˈɛts wˈɛlkəm ðɪs ɪntˈɛləʤᵊnt ˈAʤ tə ɡɛt ɹˈɛdi fɔɹ ɐ bˈɛTəɹ fjˈuʧəɹ wɪð ˈAˌI plˈʌs !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Train Your Brain",
+   "key": "503eb554",
+   "text": "Train Your Brain.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/503eb554.opus",
+   "ps": "tɹˈAn jˌʊɹ bɹˈAn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Everybody knows that doing exercise often helps us keep healthy.",
+   "key": "6b5faff6",
+   "text": "Everybody knows that doing exercise often helps us keep healthy.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/6b5faff6.opus",
+   "ps": "ˈɛvɹibədi nˈOz ðæt dˈuɪŋ ˈɛksəɹsˌIz ˈɔfᵊn hˈɛlps ˌʌs kˈip hˈɛlθi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In the same way, our brains need regular activities to stay sharp and work well.",
+   "key": "14c8b58e",
+   "text": "In the same way, our brains need regular activities to stay sharp and work well.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/14c8b58e.opus",
+   "ps": "ɪn ðə sˈAm wˈA , ˌWəɹ bɹˈAnz nˈid ɹˈɛɡjələɹ æktˈɪvəTiz tə stˈA ʃˈɑɹp ænd wˈɜɹk wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A new study tells us that proper brain training can improve our memory and thinking ability, and prevent our brain from getting weak as we grow older.",
+   "key": "dde3d3b2",
+   "text": "A new study tells us that proper brain training can improve our memory and thinking ability, and prevent our brain from getting weak as we grow older.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/dde3d3b2.opus",
+   "ps": "ɐ nˈu stˈʌdi tˈɛlz ˌʌs ðæt pɹˈɑpəɹ bɹˈAn tɹˈAnɪŋ kæn ɪmpɹˈuv ˌWəɹ mˈɛməɹi ænd θˈɪŋkɪŋ əbˈɪləTi , ænd pɹivˈɛnt ˌWəɹ bɹˈAn fɹʌm ɡˈɛTɪŋ wˈik æz wi ɡɹˈO ˈOldəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It's easy to train our brains by breaking our daily routines.",
+   "key": "848626aa",
+   "text": "It's easy to train our brains by breaking our daily routines.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/848626aa.opus",
+   "ps": "ˌɪts ˈizi tə tɹˈAn ˌWəɹ bɹˈAnz bI bɹˈAkɪŋ ˌWəɹ dˈAli ɹutˈinz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When we do the same daily tasks repeatedly, such as studying with the same plan or walking the same way, our brains will gradually become less active.",
+   "key": "2979db07",
+   "text": "When we do the same daily tasks repeatedly, such as studying with the same plan or walking the same way, our brains will gradually become less active.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/2979db07.opus",
+   "ps": "wˌɛn wi dˈu ðə sˈAm dˈAli tˈæsks ɹəpˈiTədli , sˈʌʧ æz stˈʌdiɪŋ wɪð ðə sˈAm plˈæn ɔɹ wˈɔkɪŋ ðə sˈAm wˈA , ˌWəɹ bɹˈAnz wɪl ɡɹˈæʤəwəli bəkˈʌm lˈɛs ˈæktɪv ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, trying new and different activities can make our brains work actively.",
+   "key": "79c81e4a",
+   "text": "However, trying new and different activities can make our brains work actively.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/79c81e4a.opus",
+   "ps": "hWˈɛvəɹ , tɹˈIɪŋ nˈu ænd dˈɪfəɹənt æktˈɪvəTiz kæn mˌAk ˌWəɹ bɹˈAnz wˈɜɹk ˈæktəvli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For example, getting up 30 minutes earlier every day to read a new book or draw a picture can make our brain smarter.",
+   "key": "69668a47",
+   "text": "For example, getting up 30 minutes earlier every day to read a new book or draw a picture can make our brain smarter.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/69668a47.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , ɡˈɛTɪŋ ˌʌp θˈɜɹTi mˈɪnəts ˈɜɹliəɹ ˈɛvəɹi dˈA tə ɹˈid ɐ nˈu bˈʊk ɔɹ dɹˈɔ ɐ pˈɪkʧəɹ kæn mˌAk ˌWəɹ bɹˈAn smˈɑɹTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A study found that students who tried new habits twice a week got better scores in thinking and memory tests.",
+   "key": "48df8353",
+   "text": "A study found that students who tried new habits twice a week got better scores in thinking and memory tests.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/48df8353.opus",
+   "ps": "ɐ stˈʌdi fˈWnd ðæt stˈudᵊnts hˌu tɹˈId nˈu hˈæbəts twˈIs ɐ wˈik ɡɑt bˈɛTəɹ skˈɔɹz ɪn θˈɪŋkɪŋ ænd mˈɛməɹi tˈɛsts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Going to new places is also a great way to exercise our brains.",
+   "key": "5ac36240",
+   "text": "Going to new places is also a great way to exercise our brains.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/5ac36240.opus",
+   "ps": "ɡˈOɪŋ tə nˈu plˈAsᵻz ɪz ˈɔlsO ɐ ɡɹˈAt wˈA tʊ ˈɛksəɹsˌIz ˌWəɹ bɹˈAnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Visiting new places can help us improve our memory a lot.",
+   "key": "36329538",
+   "text": "Visiting new places can help us improve our memory a lot.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/36329538.opus",
+   "ps": "vˈɪzɪTɪŋ nˈu plˈAsᵻz kæn hˈɛlp ˌʌs ɪmpɹˈuv ˌWəɹ mˈɛməɹi ɐ lˈɑt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "People who often visit new places or try new hobbies have better memory than others.",
+   "key": "f7b9fd08",
+   "text": "People who often visit new places or try new hobbies have better memory than others.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/f7b9fd08.opus",
+   "ps": "pˈipᵊl hˌu ˈɔfᵊn vˈɪzət nˈu plˈAsᵻz ɔɹ tɹˈI nˈu hˈɑbiz hæv bˈɛTəɹ mˈɛməɹi ðən ˈʌðəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Students can try this by taking a different way to school, watching different plants on the street or listening to different sounds in the morning.",
+   "key": "3f7b7674",
+   "text": "Students can try this by taking a different way to school, watching different plants on the street or listening to different sounds in the morning.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/3f7b7674.opus",
+   "ps": "stˈudᵊnts kæn tɹˈI ðɪs bI tˈAkɪŋ ɐ dˈɪfəɹənt wˈA tə skˈul , wˈɑʧɪŋ dˈɪfəɹənt plˈænts ˌɔn ðə stɹˈit ɔɹ lˈɪsənɪŋ tə dˈɪfəɹənt sˈWndz ɪn ðə mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We can also train our brains by looking at things in a different way.",
+   "key": "61e31e67",
+   "text": "We can also train our brains by looking at things in a different way.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/61e31e67.opus",
+   "ps": "wˌi kæn ˈɔlsO tɹˈAn ˌWəɹ bɹˈAnz bI lˈʊkɪŋ æt θˈɪŋz ɪn ɐ dˈɪfəɹənt wˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When we see familiar things in a usual way, our brain knows them quickly without thinking.",
+   "key": "f2de2ebf",
+   "text": "When we see familiar things in a usual way, our brain knows them quickly without thinking.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/f2de2ebf.opus",
+   "ps": "wˌɛn wi sˈi fəmˈɪljəɹ θˈɪŋz ɪn ɐ jˈuʒəwəl wˈA , ˌWəɹ bɹˈAn nˈOz ðˌɛm kwˈɪkli wɪðˈWt θˈɪŋkɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But if we turn these things upside down or put them in new places, our brain has to think more.",
+   "key": "5af3bd31",
+   "text": "But if we turn these things upside down or put them in new places, our brain has to think more.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/5af3bd31.opus",
+   "ps": "bˌʌt ɪf wi tˈɜɹn ðiz θˈɪŋz ˈʌpsˌId dˌWn ɔɹ pˌʊt ðˌɛm ɪn nˈu plˈAsᵻz , ˌWəɹ bɹˈAn hæz tə θˈɪŋk mˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This simple change can make our brain more active and help it grow well.",
+   "key": "f57fd644",
+   "text": "This simple change can make our brain more active and help it grow well.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/f57fd644.opus",
+   "ps": "ðˌɪs sˈɪmpəl ʧˈAnʤ kæn mˌAk ˌWəɹ bɹˈAn mˈɔɹ ˈæktɪv ænd hˈɛlp ɪt ɡɹˈO wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Training our brains is just like building our body.",
+   "key": "f0d9569d",
+   "text": "Training our brains is just like building our body.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/f0d9569d.opus",
+   "ps": "tɹˈAnɪŋ ˌWəɹ bɹˈAnz ɪz ʤˈʌst lˈIk bˈɪldɪŋ ˌWəɹ bˈɑdi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It needs time and hard work.",
+   "key": "3151c869",
+   "text": "It needs time and hard work.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/3151c869.opus",
+   "ps": "ˌɪt nˈidz tˈIm ænd hˈɑɹd wˈɜɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We can't get good results in a short time.",
+   "key": "2588513a",
+   "text": "We can't get good results in a short time.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/2588513a.opus",
+   "ps": "wˌi kˈænt ɡɛt ɡˈʊd ɹəzˈʌlts ɪn ɐ ʃˈɔɹt tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If we keep doing small brain exercises every day, our thinking, memory and study skills will get much better slowly.",
+   "key": "0a3a2b83",
+   "text": "If we keep doing small brain exercises every day, our thinking, memory and study skills will get much better slowly.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/0a3a2b83.opus",
+   "ps": "ˌɪf wi kˈip dˈuɪŋ smˈɔl bɹˈAn ˈɛksəɹsˌIzᵻz ˈɛvəɹi dˈA , ˌWəɹ θˈɪŋkɪŋ , mˈɛməɹi ænd stˈʌdi skˈɪlz wɪl ɡɛt mˈʌʧ bˈɛTəɹ slˈOli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Remember that brain training is not hard but needs patience.",
+   "key": "9de89fa8",
+   "text": "Remember that brain training is not hard but needs patience.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/9de89fa8.opus",
+   "ps": "ɹəmˈɛmbəɹ ðæt bɹˈAn tɹˈAnɪŋ ɪz nˌɑt hˈɑɹd bˌʌt nˈidz pˈAʃəns ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Even small changes in daily life can bring big progress.",
+   "key": "485430a0",
+   "text": "Even small changes in daily life can bring big progress.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/485430a0.opus",
+   "ps": "ˈivən smˈɔl ʧˈAnʤᵻz ɪn dˈAli lˈIf kæn bɹˈɪŋ bˈɪɡ pɹˈɑɡɹəs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Start your brain training today and be patient.",
+   "key": "fb0739ce",
+   "text": "Start your brain training today and be patient.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/fb0739ce.opus",
+   "ps": "stˈɑɹt jʊɹ bɹˈAn tɹˈAnɪŋ tədˈA ænd bi pˈAʃənt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You will see a better you soon.",
+   "key": "8056cdca",
+   "text": "You will see a better you soon.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/8056cdca.opus",
+   "ps": "jˌu wɪl sˈi ɐ bˈɛTəɹ ju sˈun ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Hi, Alice. You look upset. What's the matter?",
+   "key": "b476c53b",
+   "text": "A: Hi, Alice. You look upset. What's the matter?",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/b476c53b.opus",
+   "ps": "ˈA : hˈI , ˈælɪs . jˌu lˈʊk ˌʌpsˈɛt . wˌʌts ðə mˈæTəɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Hi, Eric. The junior high school will be over soon, you know.",
+   "key": "fe1b5d3f",
+   "text": "B: Hi, Eric. The junior high school will be over soon, you know.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/fe1b5d3f.opus",
+   "ps": "bˈi : hˈI , ˈɛɹɪk . ðə ʤˈunjəɹ hˈI skˈul wɪl bi ˈOvəɹ sˈun , ju nˈO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: That's true, Alice. How do you like your school life?",
+   "key": "9b7294dc",
+   "text": "A: That's true, Alice. How do you like your school life?",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/9b7294dc.opus",
+   "ps": "ˈA : ðˈæts tɹˈu , ˈælɪs . hˌW dˈu ju lˈIk jʊɹ skˈul lˈIf ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Wonderful. It has brought me a lot of good memories.",
+   "key": "0b2282a0",
+   "text": "B: Wonderful. It has brought me a lot of good memories.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/0b2282a0.opus",
+   "ps": "bˈi : wˈʌndəɹfᵊl . ˌɪt hæz bɹˈɔt mˌi ɐ lˈɑt ʌv ɡˈʊd mˈɛməɹiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Really? Would you like to tell me something about your special memories?",
+   "key": "4c6b015e",
+   "text": "A: Really? Would you like to tell me something about your special memories?",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/4c6b015e.opus",
+   "ps": "ˈA : ɹˈiᵊli ? wˌʊd ju lˈIk tə tˈɛl mˌi sˈʌmθˌɪŋ əbˈWt jʊɹ spˈɛʃᵊl mˈɛməɹiz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: I'd love to. I remember that I had trouble learning English in Grade Seven. I was so worried that I felt unhappy every day.",
+   "key": "38fa947e",
+   "text": "B: I'd love to. I remember that I had trouble learning English in Grade Seven. I was so worried that I felt unhappy every day.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/38fa947e.opus",
+   "ps": "bˈi : ˌId lˈʌv tu . ˌI ɹəmˈɛmbəɹ ðæt ˌI hæd tɹˈʌbᵊl lˈɜɹnɪŋ ˈɪŋɡlɪʃ ɪn ɡɹˈAd sˈɛvən . ˌI wʌz sˌO wˈɜɹid ðæt ˌI fˈɛlt ˌʌnhˈæpi ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: It was exactly a problem. Then how did you solve this problem in the end?",
+   "key": "a58d8485",
+   "text": "A: It was exactly a problem. Then how did you solve this problem in the end?",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/a58d8485.opus",
+   "ps": "ˈA : ˌɪt wʌz ɪɡzˈæktli ɐ pɹˈɑbləm . ðˈɛn hˌW dˈɪd ju sˈɑlv ðɪs pɹˈɑbləm ɪn ði ˈɛnd ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Mr. King gave me much help. Thanks to his help, I found the secret to English learning. I am so thankful. What about you? Who is your favourite teacher?",
+   "key": "f9e4d140",
+   "text": "B: Mr. King gave me much help. Thanks to his help, I found the secret to English learning. I am so thankful. What about you? Who is your favourite teacher?",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/f9e4d140.opus",
+   "ps": "bˈi : mˈɪstəɹ kˈɪŋ ɡˈAv mˌi mˈʌʧ hˈɛlp . θˈæŋks tə hɪz hˈɛlp , ˌI fˈWnd ðə sˈikɹət tʊ ˈɪŋɡlɪʃ lˈɜɹnɪŋ . ˌI ɐm sˌO θˈæŋkfᵊl . wˌʌt əbˈWt ju ? hˌu ɪz jʊɹ fˈAvəɹət tˈiʧəɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Well, I like my math teacher best.",
+   "key": "70aa4bca",
+   "text": "A: Well, I like my math teacher best.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/70aa4bca.opus",
+   "ps": "ˈA : wˈɛl , ˌI lˈIk mI mˈæθ tˈiʧəɹ bˈɛst ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Who is your math teacher?",
+   "key": "891b8353",
+   "text": "B: Who is your math teacher?",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/891b8353.opus",
+   "ps": "bˈi : hˌu ɪz jʊɹ mˈæθ tˈiʧəɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Mr. Chen.",
+   "key": "d0c22eab",
+   "text": "A: Mr. Chen.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/d0c22eab.opus",
+   "ps": "ˈA : mˈɪstəɹ ʧˈən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Why do you like him?",
+   "key": "d3022931",
+   "text": "B: Why do you like him?",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/d3022931.opus",
+   "ps": "bˈi : wˌI dˈu ju lˈIk hˌɪm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: He can always make his classes easy and interesting, so we all like his classes very much.",
+   "key": "d0944968",
+   "text": "A: He can always make his classes easy and interesting, so we all like his classes very much.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/d0944968.opus",
+   "ps": "ˈA : hˌi kæn ˈɔlwˌAz mˌAk hɪz klˈæsᵻz ˈizi ænd ˈɪntɹəstɪŋ , sˌO wi ˈɔl lˈIk hɪz klˈæsᵻz vˈɛɹi mˈʌʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: That's why you are so good at math, I guess.",
+   "key": "1deddea1",
+   "text": "B: That's why you are so good at math, I guess.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/1deddea1.opus",
+   "ps": "bˈi : ðˈæts wˌI ju ɑɹ sˌO ɡˈʊd æt mˈæθ , ˌI ɡˈɛs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Of course. He is a perfect teacher in my heart.",
+   "key": "800f2eae",
+   "text": "A: Of course. He is a perfect teacher in my heart.",
+   "file": "audio/s/jn-9-eng-b-laiwu-mock2-2026/800f2eae.opus",
+   "ps": "ˈA : ˌʌv kˈɔɹs . hˌi ɪz ɐ pˈɜɹfəkt tˈiʧəɹ ɪn mI hˈɑɹt ."
+  }
+ ]
+}
