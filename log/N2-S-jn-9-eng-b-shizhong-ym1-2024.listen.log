@@ -1,0 +1,7 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2185.67it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 25224.96it/s]
+jn-9-eng-b-shizhong-ym1-2024: 158 clips, 145 pass at once
+  seed 1: 13 tried, 0 now pass
+  seed 2: 13 tried, 0 now pass
+  seed 3: 13 tried, 0 now pass
+LISTEN jn-9-eng-b-shizhong-ym1-2024: clips 158 first 145 other seed 1 left 0
