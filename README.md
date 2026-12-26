@@ -2,7 +2,16 @@
 
 网址：https://brainoralgorithm.github.io/TutorialWebsite/ （由 gh-pages 分支发布）
 
-716 套济南各区真题（数学 215、英语 168、物理 137、语文 99、化学 76、历史 11、道法 8、地理 1、生物 1），共 27,037 题。在线作答、自动批改、逐题解析、错题重做、专项练习、济南学府 3D 地图与档案、单词本、Word 下载。
+967 套济南各区真题（英语 255、数学 232、语文 167、物理 140、化学 77、历史 43、道法 31、生物 12、地理 10），共 38,227 题。在线作答、自动批改、逐题解析、错题重做、专项练习、济南学府 3D 地图与档案、单词本、Word 下载。
+
+## 接手这个网站先看这里
+
+`docs/handoff/` 是完整的交接说明书：版面、字体、颜色、数据格式，每一科每一种题型怎么写精讲（都有真题范例），上线步骤，可以直接复制的提示词。
+
+- `交接说明书.md` 给 AI 读；`交接说明书.docx`、`交接说明书.pdf` 是同样的内容。
+- `待做清单.md`：还没有精讲的试卷，由 `node tools/coverage.js` 生成，做完一批重新运行。
+- 改说明书：改 `docs/handoff/src/*.md`，再运行 `node docs/handoff/build.js`（本机要先起 `python3 -m http.server 8123`）。
+- 各科写作规范在 `tools/en_guide.md`、`tools/analysis_guide_*.md`、`tools/sit_guide.md`、`tools/guides/`；英语工具在 `tools/en/`，画图在 `tools/figure/`，语法说明在 `tools/grammar/`，发布用 `tools/publish.sh`、`tools/live.sh`，截图用 `tools/shot.js`，查 Word 用 `tools/word_check.js`。
 
 ## 新增或修改试卷后必须做的两步
 

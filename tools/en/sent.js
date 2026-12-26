@@ -1,0 +1,8 @@
+// 英文、中文分句。[[41|…]] 里面的句子不拆，自己算一句
+const AB=/(?:^\s*\d{1,3}|\b(?:NO|Mr|Mrs|Ms|Dr|Prof|St|No|vs|etc|e\.g|i\.e|Inc|Ltd|Jr|Sr|Co|Mt|Ave|Rd|Fig|approx|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept|Sep|Oct|Nov|Dec)|\b[A-Z]|\b[ap]\.m|\bU\.S|\bU\.K|\bD\.C|\bJ\.K)\.$/;
+exports.en=(t)=>{const out=[];let cur='',i=0;const s=String(t).replace(/\s+/g,' ').trim();
+  while(i<s.length){if(s.startsWith('[[',i)){const e=s.indexOf(']]',i);const g=s.slice(i,e+2),body=g.replace(/^\[\[\d+\|/,'').slice(0,-2);const whole=/[.!?]["”')]*$/.test(body)&&/^[A-Z"“]/.test(body)&&(cur.trim()===''||/[.!?:]["”')]*$/.test(cur.trim()));cur+=g;i=e+2;if(whole&&(i>=s.length||s[i]===' ')){out.push(cur.trim());cur='';}else if(/[.!?]["”')]*$/.test(body)&&/^ ["“(]?(?:\[\[\d+\|)?[A-Z0-9"“]/.test(s.slice(i))){out.push(cur.trim());cur='';}continue;}
+    cur+=s[i];if(/[.!?…]/.test(s[i])){let j=i+1;while(j<s.length&&/["”’')\]]/.test(s[j])&&!s.startsWith('[[',j)){cur+=s[j];j++;}while(s.startsWith('</u>',j)||s.startsWith('**',j)){const k=s.startsWith('</u>',j)?4:2;if(k===2&&!((cur.match(/\*\*/g)||[]).length%2))break;cur+=s.substr(j,k);j+=k;}
+      const rest=s.slice(j);if(rest===''||(/^ +(?:["“‘'(*]|<u>|\[\[\d+\|)*[A-Z0-9“"①-⑳•◆]/.test(rest)&&!(s[i]==='.'&&AB.test(cur.replace(/["”’')]+$/,''))))){out.push(cur.trim());cur='';i=j;while(s[i]===' ')i++;continue;}i=j;continue;}i++;}
+  if(cur.trim())out.push(cur.trim());return out;};
+exports.zh=(t)=>{const out=[];let cur='';const s=String(t).trim();for(let i=0;i<s.length;i++){cur+=s[i];if(/[。！？…]/.test(s[i])&&!/[。！？…]/.test(s[i+1]||'')){while(i+1<s.length&&/[”’）]/.test(s[i+1])){cur+=s[++i];}if(i+1<s.length&&/[，、；]/.test(s[i+1]))continue;out.push(cur.trim());cur='';}}if(cur.trim())out.push(cur.trim());return out;};

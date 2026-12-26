@@ -3,3 +3,7 @@ scratch/
 .DS_Store
 Thumbs.db
 *.tmp
+
+# 写讲解、译文时的草稿
+work/
+__pycache__/

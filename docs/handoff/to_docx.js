@@ -1,0 +1,39 @@
+/* 交接说明书.docx */
+const fs = require("fs"), path = require("path"), D = require("docx");
+module.exports = async () => {
+  const { B, inl, keyOf, OUT } = require("./build.js"), W = 11906 - 2 * 1020, ui = { ascii: "Arial", hAnsi: "Arial", cs: "Arial", eastAsia: "微软雅黑" }, mono = { ascii: "Consolas", hAnsi: "Consolas", cs: "Consolas", eastAsia: "微软雅黑" };
+  const { Paragraph: P, TextRun: T, ShadingType, BorderStyle: BS } = D, clear = (c) => ({ type: ShadingType.CLEAR, fill: c, color: "auto" });
+  const R = (t, o = {}) => inl(t).map((x) => new T({ text: x.t, ...o, bold: o.bold || x.b, ...(x.c ? { font: mono, size: (o.size || 21) - 2, shading: clear("EEF1F6") } : {}) }));
+  let h = 0, num = 0; const toc = [], body = [], refs = [];
+  const line = (c, sz = 4) => ({ style: BS.SINGLE, size: sz, color: c, space: 6 }), HL = [D.HeadingLevel.HEADING_1, D.HeadingLevel.HEADING_2, D.HeadingLevel.HEADING_3, D.HeadingLevel.HEADING_4, D.HeadingLevel.HEADING_5, D.HeadingLevel.HEADING_6];
+  for (const b of B) {
+    if (b.k === "h") { const id = "h" + ++h; if (b.n === 1 || (b.n === 2)) toc.push([b.n, id, b.t]); body.push(new P({ heading: HL[b.n - 1], pageBreakBefore: b.n === 1, children: [new D.BookmarkStart(id, h), ...inl(b.t).map((x) => new T({ text: x.t })), new D.BookmarkEnd(h)] })); }
+    else if (b.k === "p") body.push(new P({ spacing: { before: 70, after: 70, line: 320 }, children: R(b.t) }));
+    else if (b.k === "quote") b.t.forEach((x, i) => body.push(new P({ indent: { left: 240 }, spacing: { before: i ? 0 : 90, after: i === b.t.length - 1 ? 120 : 0, line: 310 }, shading: clear("F3F9F6"), border: { left: line("0F7A55", 18) }, children: R(x) })));
+    else if (b.k === "list") { const no = b.it.some((x) => x.no), ref = no ? "n" + ++num : "bul"; if (no) refs.push(ref); b.it.forEach((x) => { const box = /^\[ \] /.test(x.t); body.push(new P({ ...(box ? { indent: { left: 400, hanging: 300 } } : { numbering: { reference: x.no ? ref : "bul", level: x.d } }), spacing: { before: 30, after: 30, line: 310 }, children: R(x.t.replace(/^\[ \] /, "□ ")) })); }); }
+    else if (b.k === "table") {
+      const n = b.r[0].length, len = b.r[0].map((_, i) => Math.min(46, Math.max(...b.r.map((r) => [...r[i].replace(/[`*]/g, "")].reduce((s, c) => s + (c.charCodeAt(0) > 255 ? 2 : 1), 0) ** 0.72)))), min = Math.min(1250, W / n), sum = len.reduce((a, c) => a + c, 0); let cw = len.map((x) => Math.max(min, Math.floor((W * x) / sum))); const big = cw.indexOf(Math.max(...cw)); cw[big] += W - cw.reduce((a, c) => a + c, 0);
+      const bd = { style: BS.SINGLE, size: 4, color: "D3D8E1" }, brd = { top: bd, bottom: bd, left: bd, right: bd };
+      body.push(new D.Table({ width: { size: W, type: D.WidthType.DXA }, columnWidths: cw, rows: b.r.map((r, ri) => new D.TableRow({ tableHeader: !ri, cantSplit: true, children: r.map((c, i) => new D.TableCell({ width: { size: cw[i], type: D.WidthType.DXA }, borders: brd, margins: { top: 60, bottom: 60, left: 110, right: 110 }, ...(ri ? {} : { shading: clear("ECF2FD") }), children: [new P({ spacing: { before: 0, after: 0, line: 290 }, children: R(c, { size: 19, bold: !ri }) })] })) })) }), new P({ spacing: { before: 0, after: 80 }, children: [] }));
+    } else if (b.k === "img") {
+      const buf = fs.readFileSync(path.join(OUT, "img", path.basename(b.f))), w = buf.readUInt32BE(16), hh = buf.readUInt32BE(20), k = Math.min(655 / w, (hh > w ? 720 : 480) / hh, 1);
+      body.push(new P({ alignment: D.AlignmentType.CENTER, keepNext: true, spacing: { before: 140, after: 40 }, children: [new D.ImageRun({ type: "png", data: buf, transformation: { width: Math.round(w * k), height: Math.round(hh * k) }, altText: { title: b.t, description: b.t, name: path.basename(b.f) } })] }), new P({ alignment: D.AlignmentType.CENTER, spacing: { before: 0, after: 180 }, children: R(b.t, { size: 18, color: "475063" }) }));
+    } else if (b.k === "code") {
+      const ed = { style: BS.SINGLE, size: 4, color: "D3D8E1" };
+      const ps = b.t.map((l) => {
+        const n = l.match(/^ */)[0].length, m = b.lang === "js" && keyOf(l), o = { font: mono, size: 17 }, s = l.trimStart(), kids = m ? [m[1].trimStart() && new T({ text: m[1].trimStart(), ...o }), new T({ text: m[2], ...o, bold: true, color: "1456C8" }), new T({ text: l.slice(m[1].length + m[2].length), ...o })].filter(Boolean) : [new T({ text: s, ...o })];
+        return new P({ style: "Code", indent: { left: Math.min(n, 16) * 95 + 200, hanging: 200 }, children: kids });
+      });
+      body.push(new D.Table({ width: { size: W, type: D.WidthType.DXA }, columnWidths: [W], rows: [new D.TableRow({ children: [new D.TableCell({ width: { size: W, type: D.WidthType.DXA }, shading: clear("F6F8FB"), borders: { top: ed, bottom: ed, left: ed, right: ed }, margins: { top: 80, bottom: 80, left: 140, right: 140 }, children: ps })] })] }), new P({ spacing: { before: 0, after: 60, line: 240 }, children: [] }));
+    }
+  }
+  const H = (size, before, after, color = "1B2130") => ({ run: { font: ui, size, bold: true, color }, paragraph: { spacing: { before, after, line: 300 }, keepNext: true } });
+  const cover = [new P({ spacing: { before: 4200, after: 120 }, children: [new T({ text: "泉城题库", font: ui, size: 60, bold: true })] }), new P({ spacing: { before: 0, after: 300 }, children: [new T({ text: "交接说明书", font: ui, size: 60, bold: true })] }), new P({ spacing: { before: 0, after: 80 }, children: [new T({ text: "版面、数据、每一科每一种题型的做法和真实范例", size: 26, color: "475063" })] }), new P({ children: [new T({ text: "2026 年 12 月 26 日", size: 24, color: "475063" })] }),
+    new P({ pageBreakBefore: true, spacing: { before: 0, after: 160 }, children: [new T({ text: "目录", font: ui, size: 36, bold: true })] }), new P({ spacing: { before: 0, after: 120 }, children: [new T({ text: "按住 Ctrl（苹果电脑按 Command）点标题，直接跳过去。也可以打开“视图 → 导航窗格”。", size: 18, color: "6F7889" })] }),
+    ...toc.filter((x, i) => x[0] === 1 || i < toc.findIndex((y) => /^附录 A/.test(y[2]))).map(([n, id, t]) => new P({ indent: { left: n === 1 ? 0 : 360 }, spacing: { before: n === 1 ? 90 : 0, after: 0, line: 290 }, children: [new D.InternalHyperlink({ anchor: id, children: [new T({ text: t.replace(/`/g, ""), size: n === 1 ? 21 : 20, bold: n === 1, color: n === 1 ? "0F479F" : "1B2130" })] })] }))];
+  const lv = (f, ref) => ({ reference: ref, levels: [0, 1].map((l) => ({ level: l, format: f, text: f === D.LevelFormat.BULLET ? "•" : `%${l + 1}.`, alignment: D.AlignmentType.LEFT, style: { paragraph: { indent: { left: 420 + l * 400, hanging: 320 } }, run: { color: "1456C8", bold: true } } })) });
+  const doc = new D.Document({ title: "泉城题库 交接说明书", description: "版面、数据、每一科每一种题型的做法和真实范例", creator: "泉城题库", numbering: { config: [lv(D.LevelFormat.BULLET, "bul"), ...refs.map((r) => lv(D.LevelFormat.DECIMAL, r))] },
+    styles: { default: { document: { run: { font: ui, size: 21, color: "1B2130" } }, heading1: H(36, 0, 200, "0F479F"), heading2: H(27, 320, 110, "0F479F"), heading3: H(23, 240, 80), heading4: H(21, 200, 70), heading5: H(21, 180, 60), heading6: H(21, 180, 60) }, paragraphStyles: [{ id: "Code", name: "Code", basedOn: "Normal", run: { font: mono, size: 17 }, paragraph: { spacing: { before: 0, after: 0, line: 275 } } }] },
+    sections: [{ properties: { page: { size: { width: 11906, height: 16838 }, margin: { top: 1080, bottom: 1000, left: 1020, right: 1020 } }, titlePage: true }, footers: { default: new D.Footer({ children: [new P({ alignment: D.AlignmentType.CENTER, children: [new T({ children: [D.PageNumber.CURRENT, " / ", D.PageNumber.TOTAL_PAGES], size: 17, color: "6F7889" })] })] }), first: new D.Footer({ children: [new P({ children: [] })] }) }, children: [...cover, ...body] }] });
+  const f = path.join(OUT, "交接说明书.docx"); fs.writeFileSync(f, await D.Packer.toBuffer(doc)); try { require("child_process").execSync(`zip -d "${f}" '*/'`, { stdio: "ignore" }); } catch {} console.log("Word", Math.round(fs.statSync(f).size / 1024), "KB");
+};

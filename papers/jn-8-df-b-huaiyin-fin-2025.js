@@ -13,7 +13,7 @@ window.JINAN_PAPERS.push({
   "grade": "八年级",
   "semester": "八年级下册",
   "term": "下册期末",
-  "subject": "道法/政治",
+  "subject": "道法",
   "year": "2025",
   "schoolYear": "2024-2025学年",
   "district": "槐荫区",

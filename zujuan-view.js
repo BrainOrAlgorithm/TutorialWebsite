@@ -1085,7 +1085,7 @@
     rootEl.innerHTML = `<div class="page-t sc-page-t">
         <div>
           <div class="sc-title-row"><h1>智能组卷中心</h1><span class="sc-stage-pill"><span class="sc-stage-dot"></span><b>全 9 科济南真题库</b><i>${ITEMS.length.toLocaleString("en-US")} 题/篇</i></span></div>
-          <p>像组卷网一样自由按学科、年级、多选知识点、精确题型与历年区考来源挑题或一键智能组卷；组好后支持直接在线作答自动批改，或一键导出印刷级 Word（原卷 / 原题＋精讲）。</p>
+          <p>自由按学科、年级、多选知识点、精确题型与历年区考来源挑题或一键智能组卷；组好后支持直接在线作答自动批改，或一键导出印刷级 Word（原卷 / 原题＋精讲）。</p>
         </div>
         <div class="sc-mode-tabs zj-mode-tabs" role="tablist" aria-label="组卷模式切换">
           <button type="button" class="sc-mode-tab${S.tab === "pick" ? " on" : ""}" data-zj-tab="pick">自由选题组卷</button>

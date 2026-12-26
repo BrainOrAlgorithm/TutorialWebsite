@@ -79,7 +79,7 @@
     'biology': '生物', 'bio': '生物',
     'history': '历史', 'his': '历史',
     'geography': '地理', 'geo': '地理',
-    'politics': '道法/政治', '道法': '道法/政治', '政治': '道法/政治'
+    'politics': '道法', '道法': '道法', '政治': '道法', '道法/政治': '道法'
   };
 
   function normalizeGrade(raw, title) {
@@ -101,7 +101,7 @@
     var t = String(title || '');
     var m = t.match(/(英语|数学|物理|语文|化学|历史|地理|生物)/);
     if (m) return m[1];
-    if (/道法|政治/.test(t)) return '道法/政治';
+    if (/道法|政治/.test(t)) return '道法';
     return s || '英语';
   }
 
