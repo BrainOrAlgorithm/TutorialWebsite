@@ -1,0 +1,25 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 2398.57it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 30062.12it/s]
+jn-8-eng-b-changqing-mid-2024: 10 clips, 9 pass at once
+  seed 1: 1 tried, 0 now pass
+  seed 2: 1 tried, 0 now pass
+  seed 3: 1 tried, 0 now pass
+  seed 4: 1 tried, 0 now pass
+  seed 5: 1 tried, 0 now pass
+  seed 6: 1 tried, 0 now pass
+  seed 7: 1 tried, 0 now pass
+  seed 8: 1 tried, 0 now pass
+  seed 9: 1 tried, 0 now pass
+  seed 10: 1 tried, 0 now pass
+  seed 11: 1 tried, 0 now pass
+  seed 12: 1 tried, 0 now pass
+  seed 13: 1 tried, 0 now pass
+  seed 14: 1 tried, 0 now pass
+  seed 15: 1 tried, 0 now pass
+  seed 16: 1 tried, 0 now pass
+  seed L0: 1 tried, 0 now pass
+  seed L1: 1 tried, 0 now pass
+  seed L2: 1 tried, 0 now pass
+  seed L3: 1 tried, 0 now pass
+LISTEN jn-8-eng-b-changqing-mid-2024: clips 10 first 9 other seed 1 left 1
+LEFT s 1b41fe27 | Students at his school often learn by role-playing in first aid classes. | Students at a school often learn by role-playing in first aid classes. / Students at a school often learn by role-playing in first aid classes. | s t uː d ə n t s æ ɾ ɪ z s k uː l ɑː f t ə n l ɜː n b aɪ ɹ oʊ l p l eɪ ɪ ŋ ɪ n f ɜː s t eɪ d k l æ s ᵻ z | [('hɪz', 0, 'h', 'ɪ', -8.2)] 0.062 []
