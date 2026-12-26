@@ -144,26 +144,26 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "C",
-              "text": "Please stop using paper napkin."
+              "text": "Please stop using paper cups."
             }
           ],
           "answer": "C",
           "knowledgePoint": "听辨句子 · 环保祈使句（Please stop using paper ...）",
           "keyPoint": "听辨句子 · 环保祈使句（Please stop using paper ...）",
-          "analysis": "**① 听前预测**：三句均为祈使句，开头分别为 Let's、Don't、Please stop。\n**② 录音核对**：第 3 题原卷录音播报为“Please stop using paper cups.”，纸质原卷 C 项印作“Please stop using paper napkin.”，句首与核心结构 **Please stop using paper...** 唯一指向 C 项。\n**结论**：抓住 Please stop using paper，选 C。",
+          "analysis": "**① 听前预测**：三句都是祈使句，开头分别是 Let's、Don't、Please stop。\n**② 录音核对**：录音说的是“Please stop using paper cups.”（请停止使用纸杯），和 C 项一样。\n**结论**：选 C。",
           "handout": {
             "core": "句首 Please stop using paper... → C。",
-            "trap": "原卷录音读作 paper cups，纸质卷印作 paper napkin，属原卷细微印刷差异，不影响凭 Please stop using paper 唯一锁定 C。",
+            "trap": "三句话的开头各不相同，听清开头的 Please stop 就能选对。",
             "vocab": [
               "stop doing sth. 停止做某事",
-              "paper napkin 纸巾"
+              "paper cup 纸杯"
             ]
           },
           "stemZh": "选出你所听到的句子。",
           "optionsZh": {
             "A": "让我们一起采取行动吧。",
             "B": "不要把垃圾扔在这里。",
-            "C": "请停止使用餐巾纸。"
+            "C": "请停止使用纸杯。"
           }
         },
         {
@@ -405,7 +405,7 @@ window.JINAN_PAPERS.push({
           "num": 10,
           "points": 1.5,
           "score": 1.5,
-          "stem": "Why does Mary's father often walk around the lake?",
+          "stem": "Why does Gina's father often walk around the lake?",
           "options": [
             {
               "key": "A",
@@ -423,16 +423,16 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "knowledgePoint": "短对话理解 · 行为原因定位（wants to exercise every day）",
           "keyPoint": "短对话理解 · 行为原因定位（wants to exercise every day）",
-          "analysis": "男士询问对方父亲是否常绕湖散步（原卷录音称呼为 Gina，纸质题干误沿用第 9 题人名 Mary's），女士答道：“Yes. He **wants to exercise** every day.”（是的，他想每天锻炼身体）。因此原因为想要锻炼，故选 C。",
+          "analysis": "男士询问对方父亲是否常绕湖散步，女士答道：“Yes. He **wants to exercise** every day.”（是的，他想每天锻炼身体）。因此原因为想要锻炼，故选 C。",
           "handout": {
             "core": "walk around the lake → He wants to exercise every day（C）。",
-            "trap": "录音中称呼为 Gina，原卷题干印作 Mary's，听音抓核心动作 walk around the lake 与答句原因 wants to exercise 即可准确作答。",
+            "trap": "听清问的是原因（why），抓住答句里的 wants to exercise 就能选对。",
             "vocab": [
               "walk around 绕……散步",
               "exercise v. 锻炼"
             ]
           },
-          "stemZh": "玛丽的爸爸为什么经常绕着湖散步？",
+          "stemZh": "吉娜的爸爸为什么经常绕着湖散步？",
           "optionsZh": {
             "A": "他起得早。",
             "B": "他喜欢新鲜空气。",

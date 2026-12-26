@@ -919,7 +919,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "Hurt by the corn leaves, but neither of us said a word.",
+          "en": "Hurt by the corn leaves, neither of us said a word.",
           "zh": "虽然被玉米叶子划疼了，但我们俩谁也没吭声。",
           "words": []
         },
@@ -982,7 +982,7 @@ window.JINAN_PAPERS.push({
         "Silent and nervous, we walked and walked. The field was ___26___ and our feet were covered with mud (泥土). About 20 minutes later, a watermelon field appeared in front of us. We were excited to see watermelons everywhere and couldn't wait to ___27___ the nearest one.",
         "It was then we heard a dog barking far away. I didn't want to ___28___ my brother. \"Take it easy, and go back now.\" I said to him ___29___, and turned around with a watermelon in my arms. My brother followed me with ___30___.",
         "Soon, the barking was getting closer and closer. I shouted, \"Run!\" Without thinking twice, I ___31___ the watermelon and took my brother by his hand. Hearing an old man ___32___ behind us, we ran as fast as possible. My brother was crying and we were just like headless flies.",
-        "Hurt by the corn leaves, but neither of us said a word. We were all ___33___ as we ran back to safety. One of my shoes was gone. We knew that we would ___34___ steal anything again.",
+        "Hurt by the corn leaves, neither of us said a word. We were all ___33___ as we ran back to safety. One of my shoes was gone. We knew that we would ___34___ steal anything again.",
         "Looking back at my childhood, I never thought it was a ___35___ but an interesting experience. I suddenly felt that the happiness of my life was in my childhood."
       ]
     },
@@ -1798,7 +1798,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "49",
-          "stem": "How did Mark's relationship with his grandma probably be after the visit to the pottery studio?",
+          "stem": "What was Mark's relationship with his grandma probably like after the visit to the pottery studio?",
           "stemZh": "这次陶器工作室之行后，马克和奶奶的关系可能会变得怎么样？",
           "options": [
             {

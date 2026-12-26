@@ -215,7 +215,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "25",
           "num": 25,
-          "stem": "Which book can remind you to save the nature?",
+          "stem": "Which book can remind you to save nature?",
           "options": [
             {
               "key": "A",
@@ -237,7 +237,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 2,
           "knowledgePoint": "推理判断 · 依据环保主题线索匹配书目",
-          "analysis": "题干询问哪本书能提醒读者保护自然（save the nature）。定位第一栏《Where the World Turns Wild》，副标题为“a search in the beauty and danger of **nature**”，正文首句明确提到“**nature has been destroyed** because of a deadly illness”（自然因一场致命疾病而被摧毁），鲜明指向人与自然及保护自然主题。官方答案：A。",
+          "analysis": "题干询问哪本书能提醒读者保护自然（save nature）。定位第一栏《Where the World Turns Wild》，副标题为“a search in the beauty and danger of **nature**”，正文首句明确提到“**nature has been destroyed** because of a deadly illness”（自然因一场致命疾病而被摧毁），鲜明指向人与自然及保护自然主题。官方答案：A。",
           "handout": {
             "core": "beauty and danger of nature + nature has been destroyed → 《Where the World Turns Wild》（选 A）。",
             "trap": "无。",
@@ -1577,7 +1577,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "D · Wang Hanlin: Bringing Joy to Older People Through Music Therapy",
       "passage": [
         "2025 is Wang Hanlin's 11th year working with older people. Now, he works as a music therapist (治疗师) at an older people's home in Beijing.",
-        "Wang Hanlin chose \"music therapy\" at the university. During his second year at university, he learned about using music therapy for older people in a class. The first time he visited an older people's home, he knew it was the right job for him. \"I felt so comfortable being with older people. This feeling was something I never experienced when working with children or other groups of people.\" he said. After that, he continued learning how to help older people using music. He decided to work with older people after finishing his studies.",
+        "Wang Hanlin chose \"music therapy\" at the university. During his second year at university, he learned about using music therapy for older people in a class. The first time he visited an older people's home, he knew it was the right job for him. \"I felt so comfortable being with older people. This feeling was something I never experienced when working with children or other groups of people,\" he said. After that, he continued learning how to help older people using music. He decided to work with older people after finishing his studies.",
         "Working as a music therapist in an older people's home is very different from working in a hospital. Here, music therapists are not just helpers for health but also like social workers. Every week, Wang Hanlin teaches a \"relaxation class\" to help older people improve sleep health. After each <u>*session*</u>, many of them go into a relaxed condition, with some even falling asleep. They also do fun things like playing music together, forming music groups, and helping them sing and play instruments (乐器).",
         "Wang Hanlin also leads group music meetings, using songwriting to help older people who have memory problems. When he learned that some people were experiencing unhappiness, he encouraged them to write their uncomfortable feelings into a song, helping them let out and express their feelings. For many older people, the care provided by a music therapist holds an important and special meaning.",
         "Wang Hanlin believes choosing music therapy means you truly want to help others. Without really loving this work, you might not do it well and you would also miss the joy it brings. \"Being with older people aged 60 and above, spending time with them in their later years, and making close relations push you to go forward,\" he said. \"This kind of treasure is more important than money.\""
@@ -1882,8 +1882,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "This feeling was something I never experienced when working with children or other groups of people.\" he said.",
-          "zh": "这种感觉是我在和孩子或其他群体一起工作时从未体验过的。”",
+          "en": "This feeling was something I never experienced when working with children or other groups of people,\" he said.",
+          "zh": "这种感觉是我在和孩子或其他群体一起工作时从未体验过的。”他说。",
           "words": [
             {
               "w": "experience",

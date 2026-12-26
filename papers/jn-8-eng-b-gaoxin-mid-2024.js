@@ -2696,7 +2696,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "score": 1,
           "knowledgePoint": "名词辨析 · 结合人物身份与后句动作对象定位（stranger）",
-          "analysis": "客厅里坐着三个人——爸爸、妈妈和这位素不相识的来访男子（杰克）。“The three persons looked at me in surprise as I quickly made my way over the **stranger**. I put the half-dollar coin in his hand...”下句直接说把硬币放到他手里，说明我快步走向的是这位**陌生人（stranger）**，选 A。neighbor 邻居、father 爸爸、mother 妈妈均与上文素昧平生的背景不符。参考答案：A。",
+          "analysis": "客厅里坐着三个人——爸爸、妈妈和这位素不相识的来访男子（杰克）。“The three persons looked at me in surprise as I quickly made my way over to the **stranger**. I put the half-dollar coin in his hand...”下句直接说把硬币放到他手里，说明我快步走向的是这位**陌生人（stranger）**，选 A。neighbor 邻居、father 爸爸、mother 妈妈均与上文素昧平生的背景不符。参考答案：A。",
           "handout": {
             "core": "客厅三人是父母与素未谋面的来客 + 把硬币放进他手里 → 走向陌生人 stranger（选 A）。",
             "trap": "无。",
@@ -3210,7 +3210,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "The three persons looked at me in surprise as I quickly made my way over the [[56|stranger]].",
+          "en": "The three persons looked at me in surprise as I quickly made my way over to the [[56|stranger]].",
           "zh": "我快步走向那个陌生人时，三个人都惊讶地看着我。",
           "words": [
             {
@@ -3354,7 +3354,7 @@ window.JINAN_PAPERS.push({
       "passage": [
         "Feeling quite hopeless, Jack walked down the streets, knowing he came to the end of life. In his fifties, Jack had never been married, experienced the happiness of having children or spent holidays with his family. On this sad rainy night, he felt that there was ___51___ in the whole world who cared whether he lived or died.",
         "At that time, I was sitting in my room watching the rain ___52___ my window. When I heard the doorbell ring, I jumped from my chair and ran out. But my mother was already at the ___53___. Opening it, she saw a very dirty-looking man with tears falling down his face. My mother was always ___54___ and warm-hearted, invited the man inside, and he sat with my parents in our living room.",
-        "Wondering what the man looked like, I walked ___55___ secretly. The man holding his head in his hands and crying, made my heart ache. I ran back upstairs and took out my only half-dollar coin. Then I walked right into the living room. The three persons looked at me in surprise as I quickly made my way over the ___56___. I put the half-dollar coin in his hand and gave him a ___57___. Running back upstairs, I felt excited but happy.",
+        "Wondering what the man looked like, I walked ___55___ secretly. The man holding his head in his hands and crying, made my heart ache. I ran back upstairs and took out my only half-dollar coin. Then I walked right into the living room. The three persons looked at me in surprise as I quickly made my way over to the ___56___. I put the half-dollar coin in his hand and gave him a ___57___. Running back upstairs, I felt excited but happy.",
         "Downstairs, Jack sat quietly with tears falling down his face as he tightly held that coin. Finally ___58___ my parents, he said, \"I thought nobody cared. For the last twenty years, I have been so ___59___. That is the first hug I have ever got. It's hard to believe that somebody ___60___.\" Jack's life changed that night. When he left our house, he didn't want to die but to ___61___. We never saw Jack again, ___62___, we received letters from him from time to time, letting us know that he was doing fine.",
         "My life changed that night too, as I ___63___ the power of giving a hug, although it's only a gift of fifty cents. ___64___ Jack left, my parents asked him why he had knocked on our door. Jack said that when he'd walked along the streets that rainy night, ___65___ and ready to die, he had noticed a sticker on the car. It read: SOMEBODY LOVES YOU."
       ]

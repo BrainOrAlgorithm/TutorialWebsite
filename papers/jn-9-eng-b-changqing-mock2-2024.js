@@ -4349,7 +4349,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "C",
-              "text": "save"
+              "text": "saves"
             },
             {
               "key": "D",
@@ -4359,7 +4359,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "knowledgePoint": "动词辨析 · 上下文因果衔接（loses）",
           "keyPoint": "动词辨析 · 上下文因果衔接（loses）",
-          "analysis": "上段末尾提到成年大象遇害抛下幼崽，本段紧承“当小象______它的妈妈时，它也处于极大危险中”，后句又说“如果母象死去（If the mother elephant dies）”，故填**失去（loses）**；且主语 a baby elephant 为第三人称单数，C 项 save 形式也不对。官方答案：A。",
+          "analysis": "上段末尾提到成年大象遇害抛下幼崽，本段紧承“当小象______它的妈妈时，它也处于极大危险中”，后句又说“如果母象死去（If the mother elephant dies）”，故填**失去（loses）**。官方答案：A。",
           "handout": {
             "core": "母象遇害留下幼崽 + 处于极大危险 → loses its mother（A）。",
             "trap": "无。",

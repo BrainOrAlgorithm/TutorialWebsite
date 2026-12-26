@@ -519,7 +519,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "By changing your <u>route</u> and choose another street, you will always have something interesting to enjoy while you jog.",
+          "en": "By changing your <u>route</u> and choosing another street, you will always have something interesting to enjoy while you jog.",
           "zh": "通过改变你的路线、选择另一条街道，你在慢跑时总会有有趣的东西可以欣赏。",
           "words": [
             {
@@ -713,10 +713,10 @@ window.JINAN_PAPERS.push({
           },
           "answer": "C",
           "score": 2,
-          "knowledgePoint": "词义猜测 · 依托并列短语推断词义（changing your route and choose another street）",
+          "knowledgePoint": "词义猜测 · 依托并列短语推断词义（changing your route and choosing another street）",
           "analysis": "定位第 3 段：“Always jog outdoors (户外). By changing your route and choosing another street, you will always have something interesting to enjoy while you jog.” 后半句的“choose another street”（选择另一条街道）正是对 changing your route 的具体解释，由此推知 route 意为“路线”，故选 C。官方答案：C。",
           "handout": {
-            "core": "and choose another street（选另一条街）直接解释 changing your route → 路线（选 C）。",
+            "core": "and choosing another street（选另一条街）直接解释 changing your route → 路线（选 C）。",
             "trap": "遇到生词别慌，紧盯紧邻的 and 并列解释部分。",
             "vocab": [
               "route n. 路线；路途",
@@ -832,7 +832,7 @@ window.JINAN_PAPERS.push({
       "passage": [
         "Jogging is good for us and helps us live longer and healthier lives. It's easy to do and free. You do not have to spend money jogging. You can do it in a park or even in your home. But many people find it boring after jogging for a while. Then how can we keep jogging fun? Here are some ideas to make your jogging more interesting.",
         "First, you should choose to wear your favorite sports clothes and shoes when you jog. They make you more comfortable (舒适的) and more likely to run.",
-        "Always jog outdoors (户外). By changing your <u>route</u> and choose another street, you will always have something interesting to enjoy while you jog.",
+        "Always jog outdoors (户外). By changing your <u>route</u> and choosing another street, you will always have something interesting to enjoy while you jog.",
         "Take along your MP3 player and listen to your favorite songs when you jog. The music can make you excited and run farther without feeling bored.",
         "It's always more enjoyable with a friend. Make friends while jogging. Join a running club, find a new running partner, or invite an old friend to go jogging. It's better to find a friend who runs a little faster than you. Then you can try to catch up with him or her."
       ]
@@ -1593,7 +1593,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "17",
-          "stem": "Why do the scientists from the USA study on forgetting things?",
+          "stem": "Why do the scientists from the USA study forgetting things?",
           "stemZh": "来自美国的科学家们为什么要研究遗忘事物？",
           "options": [
             {

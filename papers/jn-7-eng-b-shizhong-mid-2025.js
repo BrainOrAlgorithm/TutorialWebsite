@@ -1940,8 +1940,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Oranges are 3 yuan a kilo. Apples are yuan a kilo. Pears are only 2 yuan a kilo.",
-          "zh": "橙子每公斤 3 元，苹果每公斤（原卷此处漏印价格数字）元，梨每公斤只要 2 元。",
+          "en": "Oranges are 3 yuan a kilo. Apples are 4 yuan a kilo. Pears are only 2 yuan a kilo.",
+          "zh": "橙子每公斤 3 元，苹果每公斤 4 元，梨每公斤只要 2 元。",
           "words": [
             {
               "w": "kilo",
@@ -2098,7 +2098,7 @@ window.JINAN_PAPERS.push({
         "___41___ Harris has lunch at school. He likes eating fish, rice and vegetables very much. Because he doesn't want to be fat. He doesn't eat ice cream or desserts after lunch. Instead, he has milk and some fruit.",
         "___42___ It is important to warm up before you exercise. You need to stretch your legs, arms, back and neck before you do any difficult activities like running.",
         "___43___ You can't be late for class. You should put the books and other things on the desk. Please listen carefully when your teacher is speaking. Don't eat in your classroom. Don't bring your smart phone to school.",
-        "___44___ We have all kinds of fruits! The fruits in our shop are very cheap! Oranges are 3 yuan a kilo. Apples are yuan a kilo. Pears are only 2 yuan a kilo. Come to Mr Cool's Fruit Shop!",
+        "___44___ We have all kinds of fruits! The fruits in our shop are very cheap! Oranges are 3 yuan a kilo. Apples are 4 yuan a kilo. Pears are only 2 yuan a kilo. Come to Mr Cool's Fruit Shop!",
         "___45___ They live at the South Pole. It is always very cold there. They are black and white. They have very short legs. They can walk on the ice and swim in the sea. They are big birds, but they can't fly. They eat fish. Can you guess what animals they are?"
       ]
     },
@@ -2456,7 +2456,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "情景交际 · 提建议句型与备考语境呼应（coming PE test ↔ running at the sports center）",
-          "analysis": "下句 Emma 欣然答应：“That sounds great. We should do something for the coming PE test next month.”（听起来太棒了，我们应该为下个月即将到来的体育测试做点准备）。四个选项中只有 B 项“去体育中心跑步”属于体育锻炼且能备战体育测试；且 C 项 What about going boating 本身还存在介词 about 后未用动名词 going 的语法错误。故选 B。官方答案：B。",
+          "analysis": "下句 Emma 欣然答应：“That sounds great. We should do something for the coming PE test next month.”（听起来太棒了，我们应该为下个月即将到来的体育测试做点准备）。四个选项中只有 B 项“去体育中心跑步”属于体育锻炼且能备战体育测试。故选 B。官方答案：B。",
           "handout": {
             "core": "下文 the coming PE test（即将到来的体育测试）→ 去体育中心跑步（running at the sports center，选 B）。",
             "trap": "记住 What about + doing sth.? 句型，介词 about 后必须接动词-ing 形式。",

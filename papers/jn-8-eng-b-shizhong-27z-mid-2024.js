@@ -3443,7 +3443,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "65",
-          "stem": "Lucky is a name of a \"dog helper\". He makes a great ______ (different) to my life.",
+          "stem": "Lucky is the name of a \"dog helper\". He makes a great ______ (different) to my life.",
           "stemZh": "拉基是一只“狗帮手”的名字。它对我的生活产生了很大的______ (different)。",
           "answer": "difference",
           "accept": [
@@ -3462,12 +3462,12 @@ window.JINAN_PAPERS.push({
           },
           "sit": {
             "fill": "difference",
-            "en": "Lucky is a name of a \"dog helper\". He makes a great difference to my life.",
+            "en": "Lucky is the name of a \"dog helper\". He makes a great difference to my life.",
             "zh": "拉基是一只“狗帮手”的名字。它对我的生活产生了很大影响。",
             "ask": "空格前面是 makes a great（产生了一个很大的……），a 和形容词 great（很大的）后面要接一个单数名词。\n提示词 different 是形容词“不同的”，需要把它变成名词 difference（影响、差别），和前面的 make 组成课本里的固定搭配 make a difference to（对……产生影响）。\n前面有 a，所以用单数 difference，把 different 末尾的 t 改成 ce。",
             "parts": [
               [
-                "Lucky is a name of a \"dog helper\".",
+                "Lucky is the name of a \"dog helper\".",
                 "拉基是一只“狗帮手”的名字。",
                 "交代 Lucky（拉基）是一只帮助人的导盲犬或助残犬。"
               ],
@@ -3644,7 +3644,7 @@ window.JINAN_PAPERS.push({
       "passage": [
         "Compared to most people with disabilities, Zhao Hongcheng is lucky. She is disabled, but her parents give her great support (支持) on her (68) ______ (educate). So nothing can stop her from learning. When she was twenty years old, she went into (69) ______ university in Shanghai and successfully finished her studies there.",
         "In 2019, the rising popularity of short videos inspired (激励) Zhao. Zhao wants to be a bridge (70) ______ the disabled and the rest of society. (71) ______ she began to make her own videos. Many people like her videos. Especially one video about how she got to work in a wheelchair made her even (72) ______ (popular). Now she has become a famous person who has over 84,000 followers on short videos.",
-        "In the daily life, Zhao also wants (73) ______ (help) more disabled people. She did a survey about the disabled people's trips. She (74) ______ (find) their trips were not very smooth (平顺的), especially when they wanted to take buses. Zhao wrote down some suggestions to the local government. (75) ______ (luck), the government accepted her advice and helped more disabled people."
+        "In daily life, Zhao also wants (73) ______ (help) more disabled people. She did a survey about the disabled people's trips. She (74) ______ (find) their trips were not very smooth (平顺的), especially when they wanted to take buses. Zhao wrote down some suggestions to the local government. (75) ______ (luck), the government accepted her advice and helped more disabled people."
       ],
       "translation": [
         {
@@ -3805,7 +3805,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "In the daily life, Zhao also wants [[73|to help]] more disabled people.",
+          "en": "In daily life, Zhao also wants [[73|to help]] more disabled people.",
           "zh": "在日常生活中，赵红程还想帮助更多残障人士。",
           "words": [
             {
@@ -3975,7 +3975,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "73",
-          "stem": "In the daily life, Zhao also wants ______ (help) more disabled people.",
+          "stem": "In daily life, Zhao also wants ______ (help) more disabled people.",
           "stemZh": "在日常生活中，赵红程还想______ (help) 更多残障人士。",
           "answer": "to help",
           "accept": [

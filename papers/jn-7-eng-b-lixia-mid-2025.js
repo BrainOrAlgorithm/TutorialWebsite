@@ -4416,7 +4416,7 @@ window.JINAN_PAPERS.push({
       "title": "第四部分 写作 · 第二节 书面表达（倡议书：Healthy Lifestyle, Bright Future）",
       "subtitle": "满分25分 · 词数100词左右（开头与落款已给出，不计入总词数）",
       "type": "writing",
-      "passage": "为响应国家卫健委提出的“体重管理年”计划，学校开展“健康生活向未来”（Healthy Lifestyle, Bright Future）为主题的活动，普及健康生活方式，假如你是校学生会主席李华，请就以上主题在学校英文报上发出一份英语倡议书。\n\n**内容包括：**\n1. 发出倡议的目的；\n2. 健康生活的建议（健康饮食、积极参加体育锻炼、充足睡眠等）；\n3. 发出倡议呼吁大家采取行动。\n\n**注意：**\n1. 词数 100 词，开头已给出，不计入总词数；\n2. 可以适当增加细节，以使行文连贯；\n3. 不得出现真实的人名、校名等相关信息。\n\n**Dear fellow students,**\n    It's widely known that healthy lifestyle is important. ____________________________________________\n\n**The Students' Union**",
+      "passage": "为响应国家卫健委提出的“体重管理年”计划，学校开展“健康生活向未来”（Healthy Lifestyle, Bright Future）为主题的活动，普及健康生活方式，假如你是校学生会主席李华，请就以上主题在学校英文报上发出一份英语倡议书。\n\n**内容包括：**\n1. 发出倡议的目的；\n2. 健康生活的建议（健康饮食、积极参加体育锻炼、充足睡眠等）；\n3. 发出倡议呼吁大家采取行动。\n\n**注意：**\n1. 词数 100 词，开头已给出，不计入总词数；\n2. 可以适当增加细节，以使行文连贯；\n3. 不得出现真实的人名、校名等相关信息。\n\n**Dear fellow students,**\n    It's widely known that a healthy lifestyle is important. ____________________________________________\n\n**The Students' Union**",
       "handout": {
         "title": "2025历下七下期中英语倡议书《Healthy Lifestyle, Bright Future》写作指导与评分要点",
         "corePoints": [
@@ -4437,7 +4437,7 @@ window.JINAN_PAPERS.push({
         ],
         "tips": "写倡议书要兼顾“条理清晰”和“号召力”：主体建议段可以用简短有力的祈使句开头（First, eat well every day. / Second, do exercise often. / Third, get enough sleep.），再配一句具体做法或好处；结尾用 Let's take action right now! 呼吁行动，既朗朗上口又紧扣七下 Unit 3 Keep Fit 与 Unit 4 Eat Well 的核心单元词块！"
       },
-      "modelEssay": "Dear fellow students,\n\n    It's widely known that healthy lifestyle is important. To support the \"Weight Management Year\" plan and help everyone keep fit, our school is holding an activity called \"Healthy Lifestyle, Bright Future\". Here is some advice for all of us.\n    First, eat well every day. We should have more fresh vegetables, fruit and milk instead of fast food or sweet drinks. Second, do exercise often. Playing basketball, jogging or jumping rope for at least 30 minutes a day makes us strong and energetic. Third, get enough sleep. Going to bed early helps our bodies rest and keeps our minds clear in class.\n    Let's take action right now! Small healthy habits today will bring us a bright future.\n\nThe Students' Union",
+      "modelEssay": "Dear fellow students,\n\n    It's widely known that a healthy lifestyle is important. To support the \"Weight Management Year\" plan and help everyone keep fit, our school is holding an activity called \"Healthy Lifestyle, Bright Future\". Here is some advice for all of us.\n    First, eat well every day. We should have more fresh vegetables, fruit and milk instead of fast food or sweet drinks. Second, do exercise often. Playing basketball, jogging or jumping rope for at least 30 minutes a day makes us strong and energetic. Third, get enough sleep. Going to bed early helps our bodies rest and keeps our minds clear in class.\n    Let's take action right now! Small healthy habits today will bring us a bright future.\n\nThe Students' Union",
       "translation": [
         {
           "para": 1,
@@ -4454,7 +4454,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "It's widely known that healthy lifestyle is important.",
+          "en": "It's widely known that a healthy lifestyle is important.",
           "zh": "众所周知，健康的生活方式很重要。",
           "words": [
             {
@@ -4629,7 +4629,7 @@ window.JINAN_PAPERS.push({
           ],
           "given": [
             "Dear fellow students,",
-            "It's widely known that healthy lifestyle is important."
+            "It's widely known that a healthy lifestyle is important."
           ],
           "points": [
             {

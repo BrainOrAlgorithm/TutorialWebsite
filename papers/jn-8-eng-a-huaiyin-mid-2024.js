@@ -921,7 +921,7 @@ window.JINAN_PAPERS.push({
         "The car they invented is called Stella Terra. There are solar panels (太阳板) on the top of the car. Most solar panels are only about 20% efficient (有效的). That means they waste about 80% of the sunlight they get. But the Stella Terra's solar panels are 97% efficient. They waste far less sunlight than even the best solar panels you can buy.",
         "Like most electric cars, Stella Terra stores energy (能量) in a battery (电池). Thanks to its powerful solar panels and its battery, when it's sunny, the car can run for 710 kilometers a day.",
         "The team recently took the car on its biggest test—a challenging 1,000-kilometer test drive across Morocco. It had to drive across desert sand and up mountain roads. The car succeeded in doing all without ever stopping at a charging station.",
-        "Although they get the success, the students think it will take 5 to 10 years before car factories are able to build a similar car. \"We are making the improvement of technology (科技) and we believe that Stella Terra shows the future way that new energy cars will go to,\" said Wisse Bos, one student from the team."
+        "Although they have succeeded, the students think it will take 5 to 10 years before car factories are able to build a similar car. \"We are making the improvement of technology (科技) and we believe that Stella Terra shows the future way that new energy cars will go to,\" said Wisse Bos, one student from the team."
       ],
       "translation": [
         {
@@ -1129,7 +1129,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Although they get the success, the students think it will take 5 to 10 years before car factories are able to build a similar car.",
+          "en": "Although they have succeeded, the students think it will take 5 to 10 years before car factories are able to build a similar car.",
           "zh": "尽管取得了成功，学生们认为汽车工厂还需要 5 到 10 年才能制造出类似的汽车。",
           "words": [
             {
@@ -1387,8 +1387,8 @@ window.JINAN_PAPERS.push({
         "No one knows who made the first set of glasses. However, it's sure that they were first made in the 13th century. By the 14th century, eyeglasses had spread (传播) across Europe, becoming a symbol of being rich. They were still made by hand and quite expensive. Glasses appeared around the same time in Italy and China. Early glasses weren't made of glass. Most glass at that time was not clear, so it couldn't work well for glasses.",
         "Glasses didn't look much like modern (现代的) glasses until the 1700s. That's when people put ear stems (耳柄) to keep glasses on their faces. Around this time, reading and writing became more popular.",
         "People didn't start seeing eye doctors for glasses before the 1800s. At that time, they just tried on different pairs of glasses before they found a better one. Then eye doctors appeared and changed that. They gave an eye test for people to tell which pair they needed.",
-        "★ One big change was bifocal (双光眼镜) in 1784. This made glasses help people see things that are both far away and very near. Sunglasses are about as old as glasses. People in China started wearing sunglasses in the 12th century. Today, many people also wear contact lenses (隐形眼镜). However, you should always take your contact lenses out at night.",
-        "Today, eyeglasses have become more than tools for seeing more clearly. And some people wear glasses with no lenses at all. This is called fashion glasses. They come in many colors and sizes to meet anyone's personal need.",
+        "★ One big change was bifocals (双光眼镜) in 1784. This made glasses help people see things that are both far away and very near. Sunglasses are about as old as glasses. People in China started wearing sunglasses in the 12th century. Today, many people also wear contact lenses (隐形眼镜). However, you should always take your contact lenses out at night.",
+        "Today, eyeglasses have become more than tools for seeing more clearly. And some people wear glasses with no lenses at all. These are called fashion glasses. They come in many colors and sizes to meet anyone's personal need.",
         "A short and colorful road goes through the history of eyeglasses, from their easy beginnings to their modern-day changes. Isn't it wonderful how a simple pair of glasses has helped us to see the world so clearly?"
       ],
       "translation": [
@@ -1590,11 +1590,11 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "One big change was bifocal (双光眼镜) in 1784.",
+          "en": "One big change was bifocals (双光眼镜) in 1784.",
           "zh": "★ 一项重大变化是 1784 年出现的双光眼镜。",
           "words": [
             {
-              "w": "bifocal",
+              "w": "bifocals",
               "pos": "n.",
               "zh": "双光眼镜"
             }
@@ -1685,7 +1685,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "This is called fashion glasses.",
+          "en": "These are called fashion glasses.",
           "zh": "这种被称为时尚眼镜。",
           "words": [
             {
@@ -1809,12 +1809,12 @@ window.JINAN_PAPERS.push({
           },
           "answer": "C",
           "knowledgePoint": "细节理解与时间比对 · 锁定最早出现的眼镜（Sunglasses — 12th century）",
-          "analysis": "回原文逐一核对四种眼镜的出现时间：A 项双光眼镜（bifocal）出现于 1784 年（18 世纪）；B 项时尚眼镜（fashion glasses）和 D 项隐形眼镜（contact lenses）均为现代（Today）产物；而 C 项太阳镜（Sunglasses）在第 5 段明确提到“People in China started wearing sunglasses in the **12th century**.”（中国人在 12 世纪就开始戴太阳镜了），比其他三项早得多，故选 C。",
+          "analysis": "回原文逐一核对四种眼镜的出现时间：A 项双光眼镜（bifocals）出现于 1784 年（18 世纪）；B 项时尚眼镜（fashion glasses）和 D 项隐形眼镜（contact lenses）均为现代（Today）产物；而 C 项太阳镜（Sunglasses）在第 5 段明确提到“People in China started wearing sunglasses in the **12th century**.”（中国人在 12 世纪就开始戴太阳镜了），比其他三项早得多，故选 C。",
           "handout": {
             "core": "Bifocal (1784) / Sunglasses (12th century) / Contact lenses & Fashion glasses (Today) → 太阳镜最早（选 C）。",
             "trap": "注意 12th century 是 12 世纪（1101–1200 年），比普通眼镜的 13 世纪和双光眼镜的 1784 年都更早。",
             "vocab": [
-              "bifocal n. 双光眼镜",
+              "bifocals n. 双光眼镜",
               "sunglasses n. 太阳镜",
               "contact lenses 隐形眼镜"
             ]
@@ -1896,9 +1896,9 @@ window.JINAN_PAPERS.push({
           },
           "answer": "D",
           "knowledgePoint": "段落首句还原 · 紧扣后句同词复现（One big change ↔ Glasses changed a lot）",
-          "analysis": "定位 ★ 所在的第 5 段，空后紧接“**One big change** was bifocal (双光眼镜) in 1784... Sunglasses... Today, many people also wear contact lenses...”（一项重大变化是 1784 年的双光眼镜……太阳镜……如今的隐形眼镜……）。整段跨越从 12 世纪、1784 年到今天的漫长时期，列举眼镜自身的种种演变，与 D 项“Glasses **changed a lot** for a long time.”在词义与结构上严密衔接。",
+          "analysis": "定位 ★ 所在的第 5 段，空后紧接“**One big change** was bifocals (双光眼镜) in 1784... Sunglasses... Today, many people also wear contact lenses...”（一项重大变化是 1784 年的双光眼镜……太阳镜……如今的隐形眼镜……）。整段跨越从 12 世纪、1784 年到今天的漫长时期，列举眼镜自身的种种演变，与 D 项“Glasses **changed a lot** for a long time.”在词义与结构上严密衔接。",
           "handout": {
-            "core": "空后紧接 One big change was bifocal in 1784... → 段首总起 Glasses changed a lot for a long time.（选 D）。",
+            "core": "空后紧接 One big change was bifocals in 1784... → 段首总起 Glasses changed a lot for a long time.（选 D）。",
             "trap": "A 项说“改变生活”，但后句 One big change 说的是“眼镜本身的重大变化（双光镜、太阳镜、隐形眼镜）”，锁定 D。",
             "vocab": [
               "come out 问世；出版",
@@ -1959,7 +1959,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "The Ship of the Desert: Camels",
       "passage": [
         "The camel (骆驼) is one of the most interesting animals in the world. Camels are big. ___41___ They can run up to 40 miles per hour. They are called \"the ship of the desert (沙漠)\".",
-        "___42___ It has special feet helping it walk in the desert. To fight with blowing sand, a camel's ears have fur (毛皮). Its eyelashes may look long, but they really protect their eyes.",
+        "___42___ It has special feet helping it walk in the desert. To fight with blowing sand, a camel's ears have fur (毛皮). Its eyelashes may look long, but they really protect its eyes.",
         "People all over North Africa and West Asia need camels. Even today, they ride camels and use them to carry things. ___43___",
         "On a desert trip, a camel can live on very little food and water. Its special body part keeps fat so it can go without eating for days. Also, its body temperature (温度) can go up by more than 10 °F before it has sweat (汗). In this way, the camel doesn't lose as much water from sweat as a horse or a person would. ___44___ When the weather is cool, camels can go for as long as several months without water. During the summer, when temperatures are higher, they can live without water for up to ten days.",
         "To become fresh from a long desert trip, a camel drinks as much as 21 gallons of water in ten minutes. ___45___ But too much water or too little doesn't hurt a camel. After a few days' rest, the camel is ready to cross the desert again!"
@@ -2085,7 +2085,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Its eyelashes may look long, but they really protect their eyes.",
+          "en": "Its eyelashes may look long, but they really protect its eyes.",
           "zh": "它的睫毛可能看上去很长，但它们确实能保护眼睛。",
           "words": [
             {
@@ -3758,7 +3758,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "Cao Chong Weighs an Elephant",
       "passage": [
         "Long long ago, there was a smart boy called Cao Chong. He was the (66) ______ (young) son of Cao Cao.",
-        "Once, one of Cao Cao's friends sent him a big elephant. Cao Cao was very happy and (67) ______ (thank) him. He said to his friends, \"What a big and heavy elephant! Can you tell me (68) ______ to weigh (称重) it?\" They thought carefully, (69) ______ nobody could think of a good way. Just for that moment, Cao Chong was playing games with brothers. As soon as they heard this, they stopped (70) ______ (play). They all tried (71) ______ (they) best to come up with a way. After a while, Cao Chong got a great idea. He told a man (72) ______ (take) the elephant into a boat, and then marked (作记号) a line where the water went up. After that the man took the elephant out of the boat. Cao Chong asked other persons to put some stones (73) ______ the boat instead of the elephant. When the water went up to the marked line, they weighed all the stones. In this way, he could know how heavy the elephant was. All of Cao Cao's friends jumped (74) ______ (happy). They thought he would be somebody when he grew up.",
+        "Once, one of Cao Cao's friends sent him a big elephant. Cao Cao was very happy and (67) ______ (thank) him. He said to his friends, \"What a big and heavy elephant! Can you tell me (68) ______ to weigh (称重) it?\" They thought carefully, (69) ______ nobody could think of a good way. Just at that moment, Cao Chong was playing games with brothers. As soon as they heard this, they stopped (70) ______ (play). They all tried (71) ______ (they) best to come up with a way. After a while, Cao Chong got a great idea. He told a man (72) ______ (take) the elephant into a boat, and then marked (作记号) a line where the water went up. After that the man took the elephant out of the boat. Cao Chong asked other people to put some stones (73) ______ the boat instead of the elephant. When the water went up to the marked line, they weighed all the stones. In this way, he could know how heavy the elephant was. All of Cao Cao's friends jumped (74) ______ (happy). They thought he would be somebody when he grew up.",
         "What (75) ______ interesting story!"
       ],
       "translation": [
@@ -3849,7 +3849,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Just for that moment, Cao Chong was playing games with brothers.",
+          "en": "Just at that moment, Cao Chong was playing games with brothers.",
           "zh": "就在那时，曹冲正在和兄弟们做游戏。",
           "words": []
         },
@@ -3930,7 +3930,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Cao Chong asked other persons to put some stones [[73|into]] the boat instead of the elephant.",
+          "en": "Cao Chong asked other people to put some stones [[73|into]] the boat instead of the elephant.",
           "zh": "曹冲让其他人往船里放了一些石头来代替大象。",
           "words": [
             {
@@ -4171,7 +4171,7 @@ window.JINAN_PAPERS.push({
           "num": 73,
           "score": 1.5,
           "points": 1.5,
-          "stem": "Cao Chong asked other persons to put some stones ______ the boat instead of the elephant.",
+          "stem": "Cao Chong asked other people to put some stones ______ the boat instead of the elephant.",
           "stemZh": "曹冲让其他人把一些石头放______船里来代替大象。",
           "answer": "into",
           "accept": [

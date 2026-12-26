@@ -18,11 +18,11 @@ window.JINAN_PAPERS.push({
   "totalScore": 120,
   "duration": 100,
   "examTime": "笔试 100 分钟（原卷含听力 30 分共 150 分 / 120 分钟）",
-  "summary": "完整收录《2025-2026学年济南市长清区七年级上学期期末英语真题卷》（2026年1月区期末统考，原卷印“七年级阶段检测”）笔试全部120分真题（保留原卷笔试1–61题编号）：阅读理解A篇浙江小洞村150位高龄老人的集体生日派对、B篇第二中学1200名学生最喜爱学科柱状图与不喜欢数学原因饼状图双图调查、C篇初中生合理规划周末时间的三条建议、D篇有声读物（Audiobooks）兴起及其优势（含总—分—总篇章结构四选一图）；阅读理解七选五“应对初中开学第一天挑战的三条小贴士”；补全对话围绕社团选择、作息与生日聚会展开；完形填空温情童话故事——农夫Leo画中男孩Andy化真并合力创办艺术学校；单句填空10小题精炼考查七年级上册高频词形转换、冠词、介词与时态；情景应用5幅1:1原卷彩图看图写话（生物课本、中国象棋、10:10闹钟、1月2日日历、绿蛇）及给英国笔友Tom回信介绍兴趣爱好、生活习惯与学校生活的英文书面表达。全卷配备11幅无损纯白底原卷配图、全篇双语逐句译文、大题讲义、单句与看图分块精讲及高分范文写作指导。",
+  "summary": "完整收录《2025-2026学年济南市长清区七年级上学期期末英语真题卷》（2026年1月区期末统考，原卷印“七年级阶段检测”）笔试全部120分真题（保留原卷笔试1–61题编号）：阅读理解A篇浙江小东村150位高龄老人的集体生日派对、B篇第二中学1200名学生最喜爱学科柱状图与不喜欢数学原因饼状图双图调查、C篇初中生合理规划周末时间的三条建议、D篇有声读物（Audiobooks）兴起及其优势（含总—分—总篇章结构四选一图）；阅读理解七选五“应对初中开学第一天挑战的三条小贴士”；补全对话围绕社团选择、作息与生日聚会展开；完形填空温情童话故事——农夫Leo画中男孩Andy化真并合力创办艺术学校；单句填空10小题精炼考查七年级上册高频词形转换、冠词、介词与时态；情景应用5幅1:1原卷彩图看图写话（生物课本、中国象棋、10:10闹钟、1月2日日历、绿蛇）及给英国笔友Tom回信介绍兴趣爱好、生活习惯与学校生活的英文书面表达。全卷配备11幅无损纯白底原卷配图、全篇双语逐句译文、大题讲义、单句与看图分块精讲及高分范文写作指导。",
   "sections": [
     {
       "id": "sec-read-a",
-      "title": "第二部分 阅读 · 第一节 A篇（浙江小洞村150位老人的特殊生日派对）",
+      "title": "第二部分 阅读 · 第一节 A篇（浙江小东村150位老人的特殊生日派对）",
       "subtitle": "共5小题，每小题2分，满分10分。阅读下列短文，从每题所给的A、B、C、D四个选项中选出最佳选项。",
       "type": "mcq",
       "passageTitle": "A · A Special Birthday Party in Xiaodongcun",
@@ -38,7 +38,7 @@ window.JINAN_PAPERS.push({
           "数字定位不混淆（第1题）：第一段共出现三个数字——24th September（日期）、150 old people（对象人数）、over 70 years old（年龄门槛），审题紧盯 How many old people，精准锁定 150。",
           "多项组合题逐一核对（第2题）：在第二段定位 at the party 的全部活动（have eggs、a birthday cake、sing birthday songs），直接排除文中未提的 ③ learn English。",
           "细节与比喻要分清（第3题）：剪头发的是 the volunteers（第3段）；第4段“They are just like my sons and daughters”只是比喻（像儿女一样），切勿错选 C。",
-          "标题与出处判断（第4–5题）：全文围绕 9月24日浙江小洞村为150位老人举办的“特殊集体生日派对”报道，并引用当事人原话，属于典型的新闻报道（In a newspaper）。"
+          "标题与出处判断（第4–5题）：全文围绕 9月24日浙江小东村为150位老人举办的“特殊集体生日派对”报道，并引用当事人原话，属于典型的新闻报道（In a newspaper）。"
         ],
         "vocabulary": [
           "province n. 省",
@@ -262,7 +262,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Xiaodongcun is a village in Zhejiang province (省).",
-          "zh": "小洞村是浙江省的一个村庄。",
+          "zh": "小东村是浙江省的一个村庄。",
           "words": [
             {
               "w": "village",
@@ -2372,8 +2372,8 @@ window.JINAN_PAPERS.push({
         "The next morning, there are some ____35____ from the painting. Looking at the painting, Leo is ____36____ to see Andy saying hello to him.",
         "\"____37____ can you talk?\" Leo asks in surprise.",
         "\"Because an angel (天使) does the ____38____ to give me life after you paint me.\" Andy says.",
-        "Andy has the same ____39____ as Leo, he likes painting, too. They become good friends soon. With Andy's help, Leo practices painting day and night to become a(n) ____40____ painter. They become famous and have much money.",
-        "One night, a man wants to steal (偷) things in Leo's house. When he walks ____41____ the painting, Andy runs out of it and catches (抓住) him quickly. After that, all the ____42____ know about the magic painting and come to buy it, ____43____ Leo and Andy say no to all of them. In the end, they use all their money to ____44____ an art school, they want to help the children to improve their painting ____45____. The story shows that art works wonders and friends bring a wonderful life."
+        "Andy has the same ____39____ as Leo. He likes painting, too. They become good friends soon. With Andy's help, Leo practices painting day and night to become a(n) ____40____ painter. They become famous and have much money.",
+        "One night, a man wants to steal (偷) things in Leo's house. When he walks ____41____ the painting, Andy runs out of it and catches (抓住) him quickly. After that, all the ____42____ know about the magic painting and come to buy it, ____43____ Leo and Andy say no to all of them. In the end, they use all their money to ____44____ an art school. They want to help the children to improve their painting ____45____. The story shows that art works wonders and friends bring a wonderful life."
       ],
       "handout": {
         "title": "完形填空 · 记叙童话故事与七上高频核心搭配讲义",
@@ -3103,7 +3103,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Andy has the same [[39|hobby]] as Leo, he likes painting, too.",
+          "en": "Andy has the same [[39|hobby]] as Leo. He likes painting, too.",
           "zh": "安迪和利奥有相同的爱好，他也喜欢画画。",
           "words": [
             {
@@ -3186,7 +3186,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "In the end, they use all their money to [[44|found]] an art school, they want to help the children to improve their painting [[45|abilities]].",
+          "en": "In the end, they use all their money to [[44|found]] an art school. They want to help the children to improve their painting [[45|abilities]].",
           "zh": "最后，他们用所有的钱创办了一所艺术学校，想帮助孩子们提高他们的绘画能力。",
           "words": [
             {

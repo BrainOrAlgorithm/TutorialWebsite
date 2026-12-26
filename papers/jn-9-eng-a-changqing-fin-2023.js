@@ -1665,7 +1665,7 @@ window.JINAN_PAPERS.push({
       "title": "第三部分 补全对话（寒假致电邀约共赏科幻大片《流浪地球2》）",
       "subtitle": "共5小题，每小题1分，满分5分。阅读对话，从每题A、B、C、D四个选项中，选出一个最佳答案完成对话。",
       "type": "mcq",
-      "passage": "Sarah: Hello! Sarah speaking.\nYu Fei: Hi, Sarah. ____36____\nSarah: Yu Fei? It's nearly two months since we last talked on the phone!\nYu Fei: Yes. You know, we're really busy on school days. ____37____\nSarah: Pretty good. How about you?\nYu Fei: So great. Winter vacation has come. I'm going to watch a movie tonight. ____38____\nSarah: Sure, I'd love to. ____39____\nYu Fei: Wandering Earth II.\nSarah: What's the story about?\nYu Fei: It's a scientific fiction movie which talks about saving the earth.\nSarah: ____40____ I really like such movies a lot.\nYu Fei: OK, let's meet at the New Century Cinema at 6:40 then.\nSarah: Thanks for calling. See you then.",
+      "passage": "Sarah: Hello! Sarah speaking.\nYu Fei: Hi, Sarah. ____36____\nSarah: Yu Fei? It's nearly two months since we last talked on the phone!\nYu Fei: Yes. You know, we're really busy on school days. ____37____\nSarah: Pretty good. How about you?\nYu Fei: So great. Winter vacation has come. I'm going to watch a movie tonight. ____38____\nSarah: Sure, I'd love to. ____39____\nYu Fei: Wandering Earth II.\nSarah: What's the story about?\nYu Fei: It's a science fiction movie which talks about saving the earth.\nSarah: ____40____ I really like such movies a lot.\nYu Fei: OK, let's meet at the New Century Cinema at 6:40 then.\nSarah: Thanks for calling. See you then.",
       "handout": {
         "title": "补全对话专题讲义 · 电话邀约观影“场景用语 + 问答倒推法”",
         "corePoints": [
@@ -1999,7 +1999,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Yu Fei: It's a scientific fiction movie which talks about saving the earth.",
+          "en": "Yu Fei: It's a science fiction movie which talks about saving the earth.",
           "zh": "于飞：这是一部讲述拯救地球的科幻电影。",
           "words": [
             {
@@ -4205,7 +4205,7 @@ window.JINAN_PAPERS.push({
         "Have you ever tried writing a poem? Maybe you think it is impossible especially if you do not think you are naturally creative. But if you follow the steps below, you can also write a better poem than you expected. ___71___",
         "◆Pick a theme(主题) that interests you. Find the theme that you are interested in. ___72___ \"Love and friendship\" is always the theme for a poem.",
         "◆Choose a form for your poem. Get your creative minds working by picking a poetic form. You may choose a poetic form that you find easy.",
-        "◆Use your imaginations. You should always try to describe something using the five senses. ___73___ Using imaginations will lead your readers into the world of your poem and make images(意象) come alive for them.",
+        "◆Use your imagination. You should always try to describe something using the five senses. ___73___ Using imagination will lead your readers into the world of your poem and make images(意象) come alive for them.",
         "◆ ___74___ You could use \"a heart of stone\", \"as white as snow\" and so on. With these expressions, your poem will be different. They can make your poem a piece of wonderful work to your readers.",
         "◆Read the poem out loud. Once you have completed a poem, you should read it aloud yourself. ___75___ Pay attention to how each line of your poem moves into the next smoothly. Keep a pen close by so you can mark any lines or words that sound difficult or strange."
       ],
@@ -4606,7 +4606,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Use your imaginations.",
+          "en": "Use your imagination.",
           "zh": "◆ 发挥你的想象力。",
           "words": []
         },
@@ -4630,7 +4630,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Using imaginations will lead your readers into the world of your poem and make images(意象) come alive for them.",
+          "en": "Using imagination will lead your readers into the world of your poem and make images(意象) come alive for them.",
           "zh": "运用想象力能把读者带入你的诗歌世界，让意象在他们眼前鲜活起来。",
           "words": [
             {

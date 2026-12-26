@@ -36,7 +36,7 @@ window.JINAN_PAPERS.push({
         "The competitions aim to celebrate the 200-year anniversary (纪念日) of the first passenger trip on the Stockton and Darlington railway. This journey, in 1825, was widely seen as the birth of modern railway. If you'd like to shape the future of rail travel and begin with a chance to win some fantastic prizes, enter one of the competitions.",
         "**Design a uniform for the future**\n**Ages 7 to 11**\nDesign a uniform for the railway workers of the future. Make sure it has strong pockets for tools and looks smart.\n**Winner's Prize**\nA real uniform made according to your winning design, and first class train tickets for you and your family.",
         "**Design a train for the future**\n**Ages 12 to 17**\nDesign a train for the future. Consider both the outside and inside of the train to make it beautiful and comfortable.\n**Winner's Prize**\nA golden ticket to visit a real train factory! You will be able to watch how trains are made and even meet engineers.",
-        "**How to join:** Competition closes on 31 September 2025. Visit www.railwaytrack.com to learn more information and submit (提交) your design. Good luck!"
+        "**How to join:** Competition closes on 30 September 2025. Visit www.railwaytrack.com to learn more information and submit (提交) your design. Good luck!"
       ],
       "questions": [
         {
@@ -449,8 +449,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "How to join: Competition closes on 31 September 2025.",
-          "zh": "参与方式：比赛于 2025 年 9 月 31 日截止。",
+          "en": "How to join: Competition closes on 30 September 2025.",
+          "zh": "参与方式：比赛于 2025 年 9 月 30 日截止。",
           "words": [
             {
               "w": "close",
@@ -539,7 +539,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "27",
-          "stem": "How does Gary feel when Derek decided to go to the top of the highest hill?",
+          "stem": "How did Gary feel when Derek decided to go to the top of the highest hill?",
           "options": [
             {
               "key": "A",

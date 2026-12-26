@@ -3768,7 +3768,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "A Baby Boy Named \"Google\"",
       "passage": [
         "All the parents want their children to be great and famous when they grow up. Some of them even think it important to name their children ____61____ (different). So they may spend a long time ____62____ (pick) special names for them.",
-        "Mother Ella Karin and Father Andi Cahya Saputra, welcome their ____63____ (two) child in November. Father Andi would like to give their son a special name because he wanted him to be different ____64____ others. At first, inspired by technology (受科技的启发), he ____65____ (plan) to choose a name among \"Windows, iPhone, Microsoft and iOS\". But finally, the father decided to name his son \"Google\".",
+        "Mother Ella Karin and Father Andi Cahya Saputra welcomed their ____63____ (two) child in November. Father Andi would like to give their son a special name because he wanted him to be different ____64____ others. At first, inspired by technology (受科技的启发), he ____65____ (plan) to choose a name among \"Windows, iPhone, Microsoft and iOS\". But finally, the father decided to name his son \"Google\".",
         "It really took almost everyone in this family a long time to get used to (习惯) the name. For Mother Ella, she would tell people the ____66____ (boy) name was \"baby boy\" when they asked her during the first three ____67____ (month) after his birth. Father Andi said the name Google had ____68____ important meaning—he hoped his son could \"help\" lots of people and \"be ____69____ (use)\" one day, just like the search engine (搜索引擎). And Andi added that he refused ____70____ (give) his son a family name because that would make the name Google become less meaningful.",
         "How interesting the name and the parents were!"
       ],
@@ -3839,7 +3839,7 @@ window.JINAN_PAPERS.push({
           "num": 63,
           "points": 1.5,
           "score": 1.5,
-          "stem": "Mother Ella Karin and Father Andi Cahya Saputra, welcome their ______ (two) child in November.",
+          "stem": "Mother Ella Karin and Father Andi Cahya Saputra welcomed their ______ (two) child in November.",
           "answer": "second",
           "accept": [
             "second"
@@ -4040,7 +4040,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Mother Ella Karin and Father Andi Cahya Saputra, welcome their [[63|second]] child in November.",
+          "en": "Mother Ella Karin and Father Andi Cahya Saputra welcomed their [[63|second]] child in November.",
           "zh": "母亲埃拉·卡琳和父亲安迪·察亚·萨普特拉在11月迎来了他们的第二个孩子。",
           "words": []
         },

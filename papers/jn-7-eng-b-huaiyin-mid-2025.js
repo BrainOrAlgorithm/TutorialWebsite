@@ -1847,7 +1847,7 @@ window.JINAN_PAPERS.push({
         "Students may want to feed street cats at school, but they may not know where the cats are. Now, at Beijing Foreign Studies University (BFSU), students can use their phones to find school cats and get to know them.",
         "To give school cats a better life, students of the school made a WeChat app—Beiwai Cats. On it, every cat in the school has an “ID card”. The cards show the cats' photos and also have stories about them. Cat lovers can even <u>adopt</u> school cats on the app and the cats can get warmth from it.",
         "Zhou Hengxiao, a 20-year-old student, helped make the app. He is a member of the BFSU Love Cats Group. He said it is good for both the students and the cats. With the “ID cards”, students can learn more about the cats. So they may not get scratched (被抓伤) and the cats may not get hurt.",
-        "The group is also popular on Weibo, Bilibili and Xiaohongshu. “We want to use cats to share the culture of our school. We are a school with love and warmth. When we make money from these platforms (平台), we will use it to feed the cats and help with their illnesses.” he said.",
+        "The group is also popular on Weibo, Bilibili and Xiaohongshu. “We want to use cats to share the culture of our school. We are a school with love and warmth. When we make money from these platforms (平台), we will use it to feed the cats and help with their illnesses,” he said.",
         "Zhou said they hope to add (增加) more cats near the school to Beiwai Cats. He also needs more cat lovers to join them. “We don't have much money, but we want to do our best to give every small life a home,” said Zhou."
       ],
       "translation": [
@@ -1995,7 +1995,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "When we make money from these platforms (平台), we will use it to feed the cats and help with their illnesses.” he said.",
+          "en": "When we make money from these platforms (平台), we will use it to feed the cats and help with their illnesses,” he said.",
           "zh": "当我们从这些平台赚到钱时，我们会用它来喂猫并帮助治疗它们的疾病。”他说。",
           "words": [
             {

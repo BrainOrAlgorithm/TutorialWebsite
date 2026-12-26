@@ -23,7 +23,7 @@ window.JINAN_PAPERS.push({
   "totalScore": 120,
   "duration": 100,
   "examTime": "笔试 100 分钟（原卷含听力共 150 分 / 120 分钟）",
-  "summary": "完整收录2025年4月济南市长清区八年级下学期期中英语真题卷笔试全部120分真题（保留原卷题号21–80及作文）：阅读A止咳药水说明书、B“汉字叔叔”理查德·西尔斯与汉字字源网、C酒店一次性洗漱用品与可续装瓶利弊讨论、D英国国家机器人实验室AI数花预测果树产量；七选五“2025年初美国网友涌入小红书引发中美交流热潮”；补全对话手工制作玩具飞机赠予病童；完形填空Katherine的18岁悬崖寻宝成人礼惊喜派对；阅读填空重庆“拾荒富豪”钟聪蓉坚持街头环保；情境运用5幅看图写话（喉咙痛、叠衣服、过去进行时十点捡垃圾、熬夜写作业、帮助流浪动物）及主题作文《How to Be a Helpful Teenager?》。配齐6幅高清矢量插图、逐题精析、逐句双语精译、情境运用讲解卡与写作全指导。",
+  "summary": "完整收录2025年4月济南市长清区八年级下学期期中英语真题卷笔试全部120分真题（保留原卷题号21–80及作文）：阅读A止咳药水说明书、B“汉字叔叔”理查德·西尔斯与汉字字源网、C酒店一次性洗漱用品与可续装瓶利弊讨论、D英国国家机器人实验室AI数花预测果树产量；七选五“2025年初美国网友涌入小红书引发中美交流热潮”；补全对话手工制作玩具飞机赠予病童；完形填空Katherine的18岁悬崖寻宝成人礼惊喜派对；阅读填空重庆“拾荒富豪”钟丛荣坚持街头环保；情境运用5幅看图写话（喉咙痛、叠衣服、过去进行时十点捡垃圾、熬夜写作业、帮助流浪动物）及主题作文《How to Be a Helpful Teenager?》。配齐6幅高清矢量插图、逐题精析、逐句双语精译、情境运用讲解卡与写作全指导。",
   "sections": [
     {
       "id": "sec-read-a",
@@ -3119,7 +3119,7 @@ window.JINAN_PAPERS.push({
     },
     {
       "id": "sec-read-fill",
-      "title": "第三部分 语言运用 · 第三节 阅读填空（人物纪实：重庆“拾荒富豪”钟聪蓉坚持街头捡垃圾）",
+      "title": "第三部分 语言运用 · 第三节 阅读填空（人物纪实：重庆“拾荒富豪”钟丛荣坚持街头捡垃圾）",
       "subtitle": "阅读下面短文，在空白处填入一个适当的单词或括号内单词的正确形式。共10小题，每小题1.5分，满分15分。",
       "type": "fill",
       "passageTitle": "Zhong Congrong: Picking Up Rubbish for a Cleaner World",
@@ -3133,7 +3133,7 @@ window.JINAN_PAPERS.push({
           "para": 1,
           "heading": true,
           "en": "Zhong Congrong: Picking Up Rubbish for a Cleaner World",
-          "zh": "钟聪蓉：为更洁净的世界捡垃圾",
+          "zh": "钟丛荣：为更洁净的世界捡垃圾",
           "words": [
             {
               "w": "pick up rubbish",
@@ -3145,7 +3145,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Zhong Congrong learns a lot on his trip to Hainan.",
-          "zh": "钟聪蓉在他的海南之行中学到了很多。",
+          "zh": "钟丛荣在他的海南之行中学到了很多。",
           "words": []
         },
         {
@@ -3163,13 +3163,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Four years ago, Zhong [[67|met]] a university teacher on the beach in Hainan.",
-          "zh": "四年前，钟聪蓉在海南的海滩上遇到了一位大学老师。",
+          "zh": "四年前，钟丛荣在海南的海滩上遇到了一位大学老师。",
           "words": []
         },
         {
           "para": 1,
           "en": "The teacher told Zhong she was used to [[68|picking]] up rubbish every day.",
-          "zh": "这位老师告诉钟聪蓉，她习惯了每天捡垃圾。",
+          "zh": "这位老师告诉钟丛荣，她习惯了每天捡垃圾。",
           "words": [
             {
               "w": "be used to doing sth.",
@@ -3181,7 +3181,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "en": "Her words went round and round in Zhong's mind.",
-          "zh": "她的话在钟聪蓉脑海里不断回响。",
+          "zh": "她的话在钟丛荣脑海里不断回响。",
           "words": []
         },
         {
@@ -3199,7 +3199,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "As soon as Zhong got back from Hainan, he began cleaning up the streets near his neighborhood by [[70|himself]].",
-          "zh": "钟聪蓉一从海南回来，就开始独自清扫自己社区附近的街道。",
+          "zh": "钟丛荣一从海南回来，就开始独自清扫自己社区附近的街道。",
           "words": [
             {
               "w": "as soon as",
@@ -3264,7 +3264,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "They noticed their neighborhood getting cleaner thanks [[73|to]] Zhong.",
-          "zh": "他们发现多亏了钟聪蓉，自己的社区变得越来越干净了。",
+          "zh": "他们发现多亏了钟丛荣，自己的社区变得越来越干净了。",
           "words": [
             {
               "w": "thanks to",
@@ -3282,7 +3282,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "Zhong's work also shows that everyone can make [[74|a]] difference.",
-          "zh": "钟聪蓉的行动也证明了每个人都能带来改变。",
+          "zh": "钟丛荣的行动也证明了每个人都能带来改变。",
           "words": [
             {
               "w": "make a difference",
@@ -3294,7 +3294,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 3,
           "en": "Zhong said he will continue doing the work for the rest of his life.",
-          "zh": "钟聪蓉说他余生都会继续坚持这项工作。",
+          "zh": "钟丛荣说他余生都会继续坚持这项工作。",
           "words": [
             {
               "w": "for the rest of one's life",
@@ -3354,7 +3354,7 @@ window.JINAN_PAPERS.push({
               "meet v. 遇见（过去式 met）"
             ]
           },
-          "stemZh": "四年前，钟聪蓉在海南的海滩上______ (meet) 了一位大学老师。"
+          "stemZh": "四年前，钟丛荣在海南的海滩上______ (meet) 了一位大学老师。"
         },
         {
           "id": "68",
@@ -3374,7 +3374,7 @@ window.JINAN_PAPERS.push({
               "pick up 捡起"
             ]
           },
-          "stemZh": "这位老师告诉钟聪蓉，她习惯了每天______ (pick) 垃圾。"
+          "stemZh": "这位老师告诉钟丛荣，她习惯了每天______ (pick) 垃圾。"
         },
         {
           "id": "69",
@@ -3414,7 +3414,7 @@ window.JINAN_PAPERS.push({
               "clean up 打扫干净"
             ]
           },
-          "stemZh": "钟聪蓉一从海南回来，就开始靠______ (he) 清扫自己社区附近的街道。"
+          "stemZh": "钟丛荣一从海南回来，就开始靠______ (he) 清扫自己社区附近的街道。"
         },
         {
           "id": "71",
@@ -3472,7 +3472,7 @@ window.JINAN_PAPERS.push({
               "thanks to 多亏了；由于"
             ]
           },
-          "stemZh": "他们发现多亏______钟聪蓉，自己的社区变得越来越干净了。"
+          "stemZh": "他们发现多亏______钟丛荣，自己的社区变得越来越干净了。"
         },
         {
           "id": "74",
@@ -3491,7 +3491,7 @@ window.JINAN_PAPERS.push({
               "make a difference 产生影响；起重要作用"
             ]
           },
-          "stemZh": "钟聪蓉的行动也证明了每个人都能带来______改变。"
+          "stemZh": "钟丛荣的行动也证明了每个人都能带来______改变。"
         },
         {
           "id": "75",

@@ -32,7 +32,7 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。阅读下列短文，从每题所给的A、B、C、D四个选项中选出最佳选项。",
       "type": "mcq",
       "visualId": "eng9b_tq_ym1_24_read_a",
-      "passageTitle": "A · Made-in China Website for Chinese Products",
+      "passageTitle": "A · Made-in-China Website for Chinese Products",
       "questions": [
         {
           "id": "21",
@@ -65,7 +65,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "应用文细节理解 · 提取广告标题中的购物流渠道（Website ↔ On the Internet）",
-          "analysis": "定位表格顶部大标题：“Welcome to Made-in China **Website** for Chinese Products!”（欢迎来到中国制造商品网站！）。关键词 **Website**（网站）表明这些商品是在网上销售的，与 C 项“On the Internet.”（在互联网上）精准对应。A 项商店、B 项商场、D 项超市均为线下实体场所，与原文不符。故选 C。",
+          "analysis": "定位表格顶部大标题：“Welcome to Made-in-China **Website** for Chinese Products!”（欢迎来到中国制造商品网站！）。关键词 **Website**（网站）表明这些商品是在网上销售的，与 C 项“On the Internet.”（在互联网上）精准对应。A 项商店、B 项商场、D 项超市均为线下实体场所，与原文不符。故选 C。",
           "handout": {
             "core": "定位标题关键词 Website（网站）→ 在网上购买 On the Internet（选 C）。",
             "trap": "图表广告题最容易漏读顶部总标题，做细节定位题一定要从表头看起。",
@@ -77,7 +77,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "22",
-          "stem": "How old is the child that you can buy the children bicycle for?",
+          "stem": "How old is the child that you can buy the children's bicycle for?",
           "stemZh": "你可以为多大年龄的孩子购买这辆儿童自行车？",
           "options": [
             {
@@ -106,7 +106,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "应用文细节理解 · 精准核对适用年龄区间（for children aged 3–7）",
-          "analysis": "定位第三栏 **New Style Children Bicycle**（新款儿童自行车）的末句：“With a basket for children **aged 3–7**”（带车筐，适合 3 至 7 岁儿童）。逐项核对：2 岁（A）未满 3 岁，8 岁（C）与 10 岁（D）均超过 7 岁，唯有 5 岁（B）落在 3 至 7 岁范围内。故选 B。",
+          "analysis": "定位第三栏 **New Style Children's Bicycle**（新款儿童自行车）的末句：“With a basket for children **aged 3–7**”（带车筐，适合 3 至 7 岁儿童）。逐项核对：2 岁（A）未满 3 岁，8 岁（C）与 10 岁（D）均超过 7 岁，唯有 5 岁（B）落在 3 至 7 岁范围内。故选 B。",
           "handout": {
             "core": "定位 children aged 3–7（3至7岁儿童）→ 5 岁符合区间（选 B）。",
             "trap": "核对数字上下限，确保所选年龄既不小于 3 也不大于 7。",
@@ -246,7 +246,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 1,
           "heading": true,
-          "en": "Welcome to Made-in China Website for Chinese Products!",
+          "en": "Welcome to Made-in-China Website for Chinese Products!",
           "zh": "欢迎来到中国制造商品网站！",
           "words": [
             {
@@ -360,7 +360,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "heading": true,
-          "en": "New Style Children Bicycle",
+          "en": "New Style Children's Bicycle",
           "zh": "新款儿童自行车",
           "words": []
         },
@@ -420,10 +420,10 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passage": [
-        "Welcome to Made-in China Website for Chinese Products!",
+        "Welcome to Made-in-China Website for Chinese Products!",
         "**Teapot**\nColor: White\nPrice: ￥120\nDelivery (递送) time: 10 workdays after receiving 30% payment\nTeapots with good quality. And the best gift for your friends or your family.",
         "**Handbag**\nColor: Black\nPrice: ￥280 (￥520 for two on Women's Day)\nDelivery time: 7 days after payment\nWe have our own designers. Our new styles may give you a new surprise.",
-        "**New Style Children Bicycle**\nColor: Blue\nPrice: ￥240 (20% off on Children's Day)\nDelivery time: 5 days after payment\nWith a basket for children aged 3–7",
+        "**New Style Children's Bicycle**\nColor: Blue\nPrice: ￥240 (20% off on Children's Day)\nDelivery time: 5 days after payment\nWith a basket for children aged 3–7",
         "**New Fashion Button**\nColor: All kinds of colors\nPrice: ￥1 (￥9 for ten)\nDelivery time: 3 days after payment\nNew and popular designs, and you can dye (染色) them into different colors if you like."
       ]
     },
@@ -3993,7 +3993,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "78",
-          "stem": "Mary: That's great. When is it?\nTom: ________________________________________________. You can bring proper books that kept good.",
+          "stem": "Mary: That's great. When is it?\nTom: ________________________________________________. You can bring proper books that are kept well.",
           "stemZh": "Mary：太棒了。活动是什么时候？\nTom：______。你可以带合适的、保存完好的书。",
           "answer": "It's on the morning of April 21st.",
           "accept": [
@@ -4076,7 +4076,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "79",
-          "stem": "Tom: ... You can bring proper books that kept good. And ________________________________________________.\nMary: OK.",
+          "stem": "Tom: ... You can bring proper books that are kept well. And ________________________________________________.\nMary: OK.",
           "stemZh": "Tom：……你可以带合适的、保存完好的书。而且______。\nMary：好的。",
           "answer": "the books should come out after 2015.",
           "accept": [
@@ -4104,7 +4104,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 情态动词与动词短语表达图书要求（the books / they should / must come out after 2015.）",
-          "analysis": "对照信息表“图书要求”一栏：“内容健康、无污损，2015年以后出版”。Tom 前半句“You can bring proper books that kept good.”已经覆盖“内容健康、无污损”，空前有 And 衔接，故第 79 空需补写“2015年以后出版”。“出版”常用不及物动词短语 **come out**（无被动形式），配情态动词 should 或 must：the books/they should/must come out after 2015.，亦可写为 the books/they should/must be published after 2015.。",
+          "analysis": "对照信息表“图书要求”一栏：“内容健康、无污损，2015年以后出版”。Tom 前半句“You can bring proper books that are kept well.”已经覆盖“内容健康、无污损”，空前有 And 衔接，故第 79 空需补写“2015年以后出版”。“出版”常用不及物动词短语 **come out**（无被动形式），配情态动词 should 或 must：the books/they should/must come out after 2015.，亦可写为 the books/they should/must be published after 2015.。",
           "handout": {
             "core": "表格剩余要求“2015年以后出版”+ 情态动词 should/must + 短语 come out → the books should come out after 2015.",
             "trap": "come out 表示“出版”是不及物动词短语，没有被动形式，绝不能写成 be come out！",
@@ -4251,7 +4251,7 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Tom: Hi, Mary! There will be a Book Exchange Fair. Would you like to join me together?",
+          "en": "Tom: Hi, Mary! There will be a Book Exchange Fair. Would you like to join me?",
           "zh": "Tom：嗨，玛丽！即将举办一场“换书大集”，你愿意和我一起参加吗？",
           "words": [
             {
@@ -4269,7 +4269,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Tom: [[76|It's at the Knowledge Square of Shandong Library.]].",
+          "en": "Tom: [[76|It's at the Knowledge Square of Shandong Library.]]",
           "zh": "Tom：它在山东省图书馆知识广场。",
           "words": [
             {
@@ -4281,7 +4281,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Mary: [[77|Who will be invited?]]?",
+          "en": "Mary: [[77|Who will be invited?]]",
           "zh": "Mary：谁会被邀请参加呢？",
           "words": [
             {
@@ -4311,7 +4311,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "Tom: [[78|It's on the morning of April 21st.]]. You can bring proper books that kept good. And [[79|the books should come out after 2015.]].",
+          "en": "Tom: [[78|It's on the morning of April 21st.]] You can bring proper books that are kept well. And [[79|the books should come out after 2015.]]",
           "zh": "Tom：在 4 月 21 日上午。你可以带合适的、保存完好的书。而且这些书应该是在 2015 年以后出版的。",
           "words": [
             {
@@ -4358,13 +4358,13 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passage": [
-        "Tom: Hi, Mary! There will be a Book Exchange Fair. Would you like to join me together?",
+        "Tom: Hi, Mary! There will be a Book Exchange Fair. Would you like to join me?",
         "Mary: Yes, of course. Where is it?",
         "Tom: ___76___.",
         "Mary: ___77___?",
         "Tom: All the book lovers.",
         "Mary: That's great. When is it?",
-        "Tom: ___78___. You can bring proper books that kept good. And ___79___.",
+        "Tom: ___78___. You can bring proper books that are kept well. And ___79___.",
         "Mary: OK.",
         "Tom: Oh, one more thing. ___80___.",
         "Mary: All right, I can't wait for it. See you then."

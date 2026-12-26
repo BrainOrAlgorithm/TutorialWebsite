@@ -33,7 +33,7 @@ window.JINAN_PAPERS.push({
       "passage": [
         "It is in Chengdu. It is a modern thematic site (专题性遗址) museum in China. There are two halls with a display area of nearly 12,000 square meters in it. Welcome!",
         "**Opening Hours:** The first hall: 8:30—18:00. The second hall: 8:30—18:30. Whole year except for the afternoon on Chinese New Year's Eve.",
-        "**Ways to Buy Tickets:** Alipay, WeChat and cash (现金).\n**Tickets Selling Time:** 8:30—17:00.\n**Ticket Price:** Adult: ¥72. Student: ¥36.\nPeople aged 60 or above: Free.\nChildren under 1.2 meters: Free.",
+        "**Ways to Buy Tickets:** Alipay, WeChat and cash (现金).\n**Ticket Selling Time:** 8:30—17:00.\n**Ticket Price:** Adult: ¥72. Student: ¥36.\nPeople aged 60 or above: Free.\nChildren under 1.2 meters: Free.",
         "**Tourist Services:**\n1. The Visitor Center offers free drinking water, self-serve coffee and milk tea machines (paid by WeChat) and chairs for visitors.\n2. Provide some Chinese-English guide services."
       ],
       "questions": [
@@ -364,7 +364,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Tickets Selling Time: 8:30—17:00.",
+          "en": "Ticket Selling Time: 8:30—17:00.",
           "zh": "售票时间：8:30—17:00。",
           "words": [
             {
@@ -1110,7 +1110,7 @@ window.JINAN_PAPERS.push({
           "options": [
             {
               "key": "A",
-              "text": "Because they will value more soon."
+              "text": "Because they will be worth more soon."
             },
             {
               "key": "B",
@@ -4144,16 +4144,16 @@ window.JINAN_PAPERS.push({
       "type": "fill",
       "passageTitle": "Shen Ji and Her Cultural Fridge Magnets",
       "passage": [
-        "Fridge magnets (冰箱贴) are a new business in cultural tourism. They are popular among young people (66) ______ they are usually not too expensive, easy to carry and show local cultural characters.",
+        "Fridge magnets (冰箱贴) are a new business in cultural tourism. They are popular among young people (66) ______ they are usually not too expensive, easy to carry and show local cultural characteristics.",
         "Shen Ji, who graduated (67) ______ the University of Manchester in the UK with a Master's degree, gave up her job in Hangzhou, and returned to her hometown to design fridge magnets. Her mother is running a homestay (民宿). If Shen Ji likes, she can take over (68) ______ homestay. But Shen Ji started her fridge magnet business instead.",
         "In fact, Shen Ji is a fridge magnet lover (69) ______ (she). Wherever she travels, she will buy local fridge magnets. The double-door fridge at her home (70) ______ (cover) with fridge magnets of different sizes and shapes, leaving nearly no more space.",
         "Shen Ji's hometown, Moganshan, is a (71) ______ (wide) known tourist attraction in China. \"Cultural and creative (72) ______ (product) are needed in Moganshan, and fridge magnets are one kind of the products\", she says, \"but there are few people making fridge magnets of Moganshan.\" As a local, she (73) ______ (have) a deep understanding of her hometown culture. Therefore, designing fridge magnets for her hometown has become Shen Ji's life goal.",
-        "So far, Shen Ji (74) ______ (design) 7 fridge magnets with Moganshan characters. About 3,200 magnets have been sold. Shen Ji will improve her design (75) ______ (meet) the needs of more people and spread local culture through her design."
+        "So far, Shen Ji (74) ______ (design) 7 fridge magnets with Moganshan characteristics. About 3,200 magnets have been sold. Shen Ji will improve her design (75) ______ (meet) the needs of more people and spread local culture through her design."
       ],
       "questions": [
         {
           "id": "66",
-          "stem": "They are popular among young people ______ they are usually not too expensive, easy to carry and show local cultural characters.",
+          "stem": "They are popular among young people ______ they are usually not too expensive, easy to carry and show local cultural characteristics.",
           "answer": "because",
           "accept": [
             "because"
@@ -4312,7 +4312,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "74",
-          "stem": "So far, Shen Ji ______ (design) 7 fridge magnets with Moganshan characters.",
+          "stem": "So far, Shen Ji ______ (design) 7 fridge magnets with Moganshan characteristics.",
           "answer": "has designed",
           "accept": [
             "has designed"
@@ -4379,7 +4379,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "They are popular among young people [[66|because]] they are usually not too expensive, easy to carry and show local cultural characters.",
+          "en": "They are popular among young people [[66|because]] they are usually not too expensive, easy to carry and show local cultural characteristics.",
           "zh": "它们在年轻人中很受欢迎，因为它们通常不太贵、便于携带，还能展示当地的文化特色。",
           "words": [
             {
@@ -4563,7 +4563,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "So far, Shen Ji [[74|has designed]] 7 fridge magnets with Moganshan characters.",
+          "en": "So far, Shen Ji [[74|has designed]] 7 fridge magnets with Moganshan characteristics.",
           "zh": "到目前为止，沈吉已经设计了 7 款带有莫干山特色的冰箱贴。",
           "words": [
             {

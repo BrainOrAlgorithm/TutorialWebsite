@@ -3378,7 +3378,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "I had many [[52|skills]] of making paper planes, so I made the best plane I could and it flew pretty [[53|far]].",
+          "en": "I had many [[52|skills]] in making paper planes, so I made the best plane I could and it flew pretty [[53|far]].",
           "zh": "我掌握了许多折纸飞机的技巧，因此折出了自己所能做的最好的一架飞机，它飞得相当远。",
           "words": [
             {
@@ -3571,7 +3571,7 @@ window.JINAN_PAPERS.push({
       ],
       "passage": [
         "I learned the importance of creative thinking in a club activity many years ago.",
-        "When I was in high school, our instructor, a physics teacher, told us to make a paper plane of any ___51___. The goal was to get it to fly as far as possible. I had many ___52___ of making paper planes, so I made the best plane I could and it flew pretty ___53___.",
+        "When I was in high school, our instructor, a physics teacher, told us to make a paper plane of any ___51___. The goal was to get it to fly as far as possible. I had many ___52___ in making paper planes, so I made the best plane I could and it flew pretty ___53___.",
         "One guy made the greatest, yet the ___54___ paper plane. He stood there at the starting line with a normal piece of paper. Some classmates stretched their necks while ___55___ at him. Moments later, he took that piece of paper, made it into a ___56___, and threw it down the hallway. We were so ___57___ by what he had done. We never ___58___ things to happen like this. All of us were ___59___ easily by him. Some of the students got mad and said that it was unfair.",
         "The physics teacher said, \"How so? He didn't do anything wrong ___60___ a paper ball is different. It is indeed (确实) a shape.\"",
         "Yes, the boy didn't cheat. He just ___61___ the task in a creative way. In our life, what we are taught ___62___ our experience. We do everything according to it. However, what we learned gets in the way of our development at some point. It really keeps us from ___63___ new ideas and destroys our creativity. So it is truly ___64___ for us to learn to think outside the box. Then we may discover much easier methods which produce a better ___65___. Just like the boy in the story, we are supposed to think creatively."
@@ -3978,7 +3978,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Yesterday is a history. Tomorrow is a mystery.",
+          "en": "Yesterday is history. Tomorrow is a mystery.",
           "zh": "昨天已成为历史，明天仍是个谜。",
           "words": [
             {
@@ -4016,7 +4016,7 @@ window.JINAN_PAPERS.push({
       "passage": [
         "Last Sunday, I had a perfect day! My aunt came to my home (66) ______ her six-year-old daughter Alice in the morning. While my aunt was talking with my mom at home, my cousin felt a bit (67) ______ (boring). So I took Alice to the park near my home. There we bought two kites and started flying (68) ______ (they). While we were doing that, Alice jumped up and down and I knew she was truly having great fun. Later, we (69) ______ (sit) down on a bench and looked at the gardens. As we were sitting there, Alice looked up at me and said, \"What (70) ______ great day today!\" I smiled at her and agreed. We did something quite common, yet we were very happy.",
         "Many people wait for their \"best days\". But I think today is our perfect day. As adults, we often make plans (71) ______ (careful) in order to have a great day. Some people think that making a lot of money (72) ______ (make) them have a nice day. I think we should be more like (73) ______ (child). They don't think about money (74) ______ what will happen tomorrow. They really live in the moment and enjoy the moment!",
-        "We often hear the expression that we should live in the present. Yesterday is a history. Tomorrow is a mystery. Today is a gift. That's why it (75) ______ (call) present. So seize the day!"
+        "We often hear the expression that we should live in the present. Yesterday is history. Tomorrow is a mystery. Today is a gift. That's why it (75) ______ (call) present. So seize the day!"
       ]
     },
     {

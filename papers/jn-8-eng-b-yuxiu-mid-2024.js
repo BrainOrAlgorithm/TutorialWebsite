@@ -2568,7 +2568,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "B",
-              "text": "Texts—a Way to Learn about Past"
+              "text": "Texts—a Way to Learn about the Past"
             },
             {
               "key": "C",
@@ -2609,7 +2609,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "D · The Positive Power of Defensive Pessimism",
       "passage": [
         "If there is a glass half-filled with water, do you see it as half full instead of seeing it as half empty? Do you believe that \"Every cloud has a silver lining.\" and that things mostly turn out for the best? Do you believe \"Whatever will be, will be.\"? If you reply \"yes\" to all of these questions, then you are an optimist (乐观主义者). You may be more likely to be successful at work and study.",
-        "But things don't always turn out for the best. For example, you may believe \"When one door closes, another door opens.\" However, in the real life, sometimes when one door closes, another door slams (砰地关上) in your face. Then what would you think?",
+        "But things don't always turn out for the best. For example, you may believe \"When one door closes, another door opens.\" However, in real life, sometimes when one door closes, another door slams (砰地关上) in your face. Then what would you think?",
         "Now a book called *The Positive Power of Defensive Pessimism* has come out. It believes that defensive pessimism (防御性的悲观主义) can lead to good results. Defensive pessimism is a way to manage fear and worry. Defensive pessimists prepare for things by setting low goals for themselves. They carefully think about everything that may go wrong and plan for ways to deal with these problems. And this gives them a sense of control. Lawrence Sanno, a psychology professor (心理学教授), says, \"What's interesting about defensive pessimists is that they may also turn out to be very successful people. This is because they use their low opinion of the situation's results to encourage themselves to perform better.\"",
         "Why is it likely for defensive pessimists to be successful? **<u>This is not rocket science.</u>** Defensive pessimists always prepare carefully and think about what might go wrong. They have a back-up plan. There are many sayings in English which ask people to have a back-up plan. For example, \"Don't put all your eggs in one basket.\" and \"Don't count your chickens until they hatch.\"",
         "Each coin has two sides. Whether you're an optimist or a pessimist, there are advantages (有利条件) and disadvantages. Don't feel bad if you see the glass half empty. You are just a realist (现实主义者). Cheer up and be a defensive pessimist. You're also likely to be as successful as an optimist."
@@ -2694,7 +2694,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "However, in the real life, sometimes when one door closes, another door slams (砰地关上) in your face.",
+          "en": "However, in real life, sometimes when one door closes, another door slams (砰地关上) in your face.",
           "zh": "然而，在现实生活中，有时一扇门关上了，另一扇门却也在你面前砰地关上。",
           "words": [
             {

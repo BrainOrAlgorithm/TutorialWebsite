@@ -543,7 +543,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "C",
-              "text": "Brave and Smart."
+              "text": "Brave and smart."
             },
             {
               "key": "D",

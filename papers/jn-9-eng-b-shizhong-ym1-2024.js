@@ -4072,11 +4072,11 @@ window.JINAN_PAPERS.push({
           "points": 2,
           "score": 2,
           "visual": "eng9b_sz_ym1_24_q79",
-          "stem": "A: What isn't allowed to do in the park?\nB: ________________________________________________",
+          "stem": "A: What aren't we allowed to do in the park?\nB: ________________________________________________",
           "answer": "Picking flowers isn't allowed in the park.|It isn't allowed to pick flowers in the park.|Picking the flower isn't allowed in the park.|It isn't allowed to pick the flower in the park.|Picking flowers is not allowed in the park.|It is not allowed to pick flowers in the park.|We aren't allowed to pick flowers in the park.|People aren't allowed to pick flowers in the park.|You aren't allowed to pick flowers in the park.",
           "knowledgePoint": "情境运用 · 动名词作主语与一般现在时被动语态（Picking flowers isn't allowed ...）",
           "keyPoint": "情境运用 · 动名词作主语与一般现在时被动语态（Picking flowers isn't allowed ...）",
-          "analysis": "**① 审问看图**：A 问“公园里不允许做什么？（What isn't allowed to do in the park?）”；图示为禁止标志（圆圈加斜杠）覆盖一只伸向花朵采摘的手，意为“禁止摘花（**pick flowers**）”。\n**② 规范成句**：① 动名词短语作主语 **Picking flowers / the flower isn't allowed in the park.**（单件事作主语谓语用单数 `isn't`）；② 形式主语结构 **It isn't allowed to pick flowers / the flower in the park.**。\n**③ 官方参考答案**：It isn't allowed to pick flowers / the flower in the park. / Picking flowers / the flower isn't allowed in the park.",
+          "analysis": "**① 审问看图**：A 问“公园里不允许做什么？（What aren't we allowed to do in the park?）”；图示为禁止标志（圆圈加斜杠）覆盖一只伸向花朵采摘的手，意为“禁止摘花（**pick flowers**）”。\n**② 规范成句**：① 动名词短语作主语 **Picking flowers / the flower isn't allowed in the park.**（单件事作主语谓语用单数 `isn't`）；② 形式主语结构 **It isn't allowed to pick flowers / the flower in the park.**。\n**③ 官方参考答案**：It isn't allowed to pick flowers / the flower in the park. / Picking flowers / the flower isn't allowed in the park.",
           "handout": {
             "core": "禁止摘花标志 + isn't allowed in the park → Picking flowers isn't allowed in the park. / It isn't allowed to pick flowers in the park.",
             "trap": "动名词短语 Picking flowers 作主语看作单数概念，be 动词须用 isn't，不可误用 aren't！",
@@ -4090,7 +4090,7 @@ window.JINAN_PAPERS.push({
             "en": "Picking flowers isn't allowed in the park.",
             "zh": "在公园里不允许摘花。",
             "see": "图里是一个禁止标志，圆圈加斜杠里面画着一朵花和一只伸过去要采摘的手，意思是禁止摘花。",
-            "ask": "A 问 What isn't allowed to do in the park（在公园里不允许做什么），看图里的禁止标志可知是不允许摘花。\nA 句里用了 isn't allowed（不被允许），说的是公园里的规定，所以 B 也用一般现在时的 isn't allowed 来回答。",
+            "ask": "A 问 What aren't we allowed to do in the park（在公园里不允许做什么），看图里的禁止标志可知是不允许摘花。\nA 句里用了 isn't allowed（不被允许），说的是公园里的规定，所以 B 也用一般现在时的 isn't allowed 来回答。",
             "parts": [
               [
                 "Picking flowers",

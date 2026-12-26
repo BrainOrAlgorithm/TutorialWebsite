@@ -249,7 +249,7 @@ window.JINAN_PAPERS.push({
       "passage": [
         "☆ Who are we?\nWe are a sports organization called Street Fun. It was set up after the 2008 Beijing Olympic Games.",
         "☆ What do we do?\nWe carry out (实施) projects which give doorstep sports and volunteering chances. With these projects, we have helped improve young people's lives and have changed communities since 2008.",
-        "☆ What do we offer?\nWe have spoken to a lot of young people. We've discussed with them about the sports they would like to take part in. Here are the top three sports among the young people's choices: the boys have voted (投票) for football, running and cycling; the girls have chosen similar sports, but they have voted for badminton instead of football. Most of the sports choices we offer have proved popular.",
+        "☆ What do we offer?\nWe have spoken to a lot of young people. We've discussed with them the sports they would like to take part in. Here are the top three sports among the young people's choices: the boys have voted (投票) for football, running and cycling; the girls have chosen similar sports, but they have voted for badminton instead of football. Most of the sports choices we offer have proved popular.",
         "☆ What do we want?\nWe are bringing sports to your community, and we need your help. We are looking for young volunteers. We need young people to take part in our wonderful sports. We also need young people to look after and teach the children who are fond of sports. <u>This</u> is what you can give back to your community.",
         "So, if you are aged between 14 and 18, and would like to join us, email us at streetfun2008@abc.com."
       ],
@@ -345,7 +345,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "We've discussed with them about the sports they would like to take part in.",
+          "en": "We've discussed with them the sports they would like to take part in.",
           "zh": "我们和他们讨论了他们想要参加的体育运动。",
           "words": [
             {

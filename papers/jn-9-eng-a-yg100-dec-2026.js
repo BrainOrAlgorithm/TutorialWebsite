@@ -1183,7 +1183,7 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "B · The Necklace of Courage",
       "passage": [
-        "In a peaceful Ohio town, fourteen-year-old Emily discovered a mysterious box while cleaning her late grandmother's room. Inside lay a silver necklace (项链) with a shining blue gem (宝石) that reflected rainbow colors in the sunlight. Though simple in style, it reminded Emily of Grandma's bedtime stories about the treasure of our family. She fastened it around her neck, feeling Grandma's love warm her heart.",
+        "In a peaceful Ohio town, fourteen-year-old Emily discovered a mysterious box while cleaning her late grandmother's room. Inside lay a silver necklace (项链) with a shining blue gem (宝石) that reflected rainbow colors in the sunlight. Though simple in style, it reminded Emily of Grandma's bedtime stories about the treasure of their family. She fastened it around her neck, feeling Grandma's love warm her heart.",
         "During a school trip to the town museum, Emily froze before an old painting. The lady in the portrait (画像) wore the same necklace! The guide explained excitedly, \"This necklace belonged to Clara Bennett, our town's founder. She achieved great things wearing it—built schools, helped the poor. People believed it brought courage.\" Emily's fingers touched her necklace. Now she understood why Grandma called it their \"special symbol\".",
         "But something terrible happened! While racing to catch the school bus that afternoon, the necklace's chain broke. The gem disappeared into thick grass near the bus stop. Emily searched until sunset, tears running down her face. \"I've failed to protect our family treasure,\" she thought.",
         "That night, Emily dreamed of Grandma singing their favorite song. She awoke to find the necklace resting on her desk, its chain perfectly repaired. A note read: \"Found this shining under the streetlight. Remember—true courage isn't about never losing things, but believing they'll return when needed. Love, Mom.\" Outside, sunlight bathed Clara's portrait in Emily's history book, making the painted gem shine."
@@ -1455,7 +1455,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Though simple in style, it reminded Emily of Grandma's bedtime stories about the treasure of our family.",
+          "en": "Though simple in style, it reminded Emily of Grandma's bedtime stories about the treasure of their family.",
           "zh": "虽然样式朴素，却让埃米莉想起祖母睡前讲的传家宝故事。",
           "words": [
             {

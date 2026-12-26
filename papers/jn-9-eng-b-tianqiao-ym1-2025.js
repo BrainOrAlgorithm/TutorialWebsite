@@ -1434,7 +1434,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "C",
-              "text": "A science fiction."
+              "text": "A science fiction novel."
             },
             {
               "key": "D",
@@ -2499,7 +2499,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "The Benefits of Talking to Yourself",
       "passage": [
         "It can be really embarrassing if someone sees you talking to yourself. But don't feel bad about it! ____41____",
-        "You probably know that thinking is good for the brain. ____42____ Talking to yourself loud is like showing this quiet inner(内在的) speech. It can help us do better in different areas like school, sports and work.",
+        "You probably know that thinking is good for the brain. ____42____ Talking to yourself out loud is like showing this quiet inner(内在的) speech. It can help us do better in different areas like school, sports and work.",
         "When encouragement comes from oneself, it adds to self-confidence. For example, using phrases like \"You can do this!\" can make a big difference. ____43____ Researchers put them into two groups: one group that said nothing while playing, and the other that talked to themselves while playing. They found that the self-talkers showed more confidence and played better than those in the silent group.",
         "Talking to yourself, especially in the third person, can help us manage bad feelings. \"Talking to yourself in the third person is like giving yourself advice,\" said Jason Moser, a professor(教授) from a university. Moser uses himself in an example. ____44____ So when he is feeling nervous or afraid during a flight(航班), he talks to himself. \"Well, you know, Jason knows air travel is very safe. And Jason has been on thousands of flights.\" This can help us to see things in a different way, especially when we're feeling sad or angry.",
         "____45____ Researchers tested four different ways to memorize things—reading silently, reading aloud, listening to someone else read and listening to a recording of oneself reading. They found that those who read out loud recalled the information the best. It's because the information will probably become a long-term memory if it is said out loud."
@@ -2638,7 +2638,7 @@ window.JINAN_PAPERS.push({
           "answer": "G",
           "knowledgePoint": "七选五 · 代词 It 承接前句 thinking 展开说明",
           "keyPoint": "七选五 · 代词 It 承接前句 thinking 展开说明",
-          "analysis": "空前说“You probably know that **thinking** is good for the brain.”，空后说“Talking to yourself loud is like showing this quiet inner speech.”。G 项中的 It 指代前句的 thinking，具体解释思考如何帮助制订计划、管理情绪，自然衔接下文。官方答案：G。"
+          "analysis": "空前说“You probably know that **thinking** is good for the brain.”，空后说“Talking to yourself out loud is like showing this quiet inner speech.”。G 项中的 It 指代前句的 thinking，具体解释思考如何帮助制订计划、管理情绪，自然衔接下文。官方答案：G。"
         },
         {
           "id": "43",
@@ -2803,7 +2803,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Talking to yourself loud is like showing this quiet inner(内在的) speech. It can help us do better in different areas like school, sports and work.",
+          "en": "Talking to yourself out loud is like showing this quiet inner(内在的) speech. It can help us do better in different areas like school, sports and work.",
           "zh": "大声自言自语就像把这种安静的内在言语展现出来，能帮助我们在学习、运动和工作等不同方面做得更好。",
           "words": [
             {

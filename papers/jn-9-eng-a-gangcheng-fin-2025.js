@@ -3421,7 +3421,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "Cloze · Learning from Mistakes",
       "passage": [
         "Claire had always been a perfectionist. No matter what she did, whether it was organizing ____51____ own birthday party or working on a science project, everything had to be done ____52____ to the last detail (细节). If her work did not turn out well, she would get very ____53____ for days.",
-        "When Claire heard about the singing ____54____ organized by the community centre, she was very excited to ____55____ it. Claire made up her mind to win the first prize. She had never come in second before in any of the competitions she joined. \"It must be a ____56____ experience!\" she thought. As usual, Claire made sure she was well prepared. Not only did she spend long time choosing a ____57____, she also put in a lot of effort to sing each note correctly.",
+        "When Claire heard about the singing ____54____ organized by the community centre, she was very excited to ____55____ it. Claire made up her mind to win the first prize. She had never come in second before in any of the competitions she joined. \"It must be a ____56____ experience!\" she thought. As usual, Claire made sure she was well prepared. Not only did she spend a long time choosing a ____57____, she also put in a lot of effort to sing each note correctly.",
         "At the beginning of her performance, Claire was doing perfectly fine. ____58____, when she got to the chorus (副歌), for some reason, she could not ____59____ a whole line of the lyrics. Not knowing what to do, Claire just passed over that ____60____ completely. She was very upset with herself and nearly cried. \"What a silly ____61____ I made!\" she thought. In the prize-giving ceremony, when one of the judges announced that she had taken the second place, Claire burst into tears on stage.",
         "Claire's mother comforted her ____62____ the ceremony. She said, \"It's perfectly all right to make mistakes. That's ____63____ we learn.\" Claire had never thought of it that way. She dried her tears and agreed. \"Maybe it is not that bad to ____64____.\" Back home, she put up the plaque (奖牌) on the wall in her room. It would ____65____ her how mistakes could help her to learn and improve."
       ],
@@ -4165,7 +4165,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Not only did she spend long time choosing a [[57|song]], she also put in a lot of effort to sing each note correctly.",
+          "en": "Not only did she spend a long time choosing a [[57|song]], she also put in a lot of effort to sing each note correctly.",
           "zh": "她不仅花很长时间选歌，还投入极大精力唱准每一个音符。",
           "words": []
         },
@@ -5065,14 +5065,14 @@ window.JINAN_PAPERS.push({
       "points": 25,
       "score": 25,
       "visualId": "eng9a_gc_fin_25_writing",
-      "passage": "假定你是李华，你校英语文化节举办了主题为“Sharing My Hometown”的短视频征集活动，你所在组的作品成功入选。请根据下表信息写一篇发言稿，在英语课上分享你们的创作历程及收获。\n\n<b>信息要点表</b>：\n- <b>Process（创作流程）</b>：\n  • make a plan（制定计划）\n  • collect information（收集信息）\n  • create a video（制作视频）\n- <b>Gains（收获与感悟）</b>：\n  • understand local culture better（更好地了解本土文化）\n  • ……（至少再补充一条收获）\n\n<b>注意</b>：\n1. 词数 100 词左右，发言稿必须包括上表所有信息；\n2. 你们的收获至少两条，可适当增加细节，以使行文连贯；\n3. 文中不能出现真实姓名及学校名称；\n4. 文章的开头和结尾已给出，不计入总词数。\n参考词汇：收获 gain；流程、步骤 process\n\nHi, everyone! I am happy here to share our experience in making a video of Sharing My Hometown. To start with,\n__________________________________________________________________\nThanks for your listening!",
-      "modelEssay": "Hi, everyone! I am happy here to share our experience in making a video of Sharing My Hometown. To start with, we held a group discussion and made a clear plan, dividing tasks according to everyone's strengths. Next, we worked together to collect rich information from local books, websites, and interviews with elder neighbors. After that, we filmed famous sights and traditional food, carefully edited the clips, and created a vivid video showing the charm of our hometown. Luckily, our hard work paid off and our work was chosen as one of the best.\n\nFrom this experience, we have gained a lot. First, we now understand our local culture and history much better. Second, our teamwork and communication skills have improved greatly, and we feel prouder of our hometown than ever before.\n\nThanks for your listening!",
+      "passage": "假定你是李华，你校英语文化节举办了主题为“Sharing My Hometown”的短视频征集活动，你所在组的作品成功入选。请根据下表信息写一篇发言稿，在英语课上分享你们的创作历程及收获。\n\n<b>信息要点表</b>：\n- <b>Process（创作流程）</b>：\n  • make a plan（制定计划）\n  • collect information（收集信息）\n  • create a video（制作视频）\n- <b>Gains（收获与感悟）</b>：\n  • understand local culture better（更好地了解本土文化）\n  • ……（至少再补充一条收获）\n\n<b>注意</b>：\n1. 词数 100 词左右，发言稿必须包括上表所有信息；\n2. 你们的收获至少两条，可适当增加细节，以使行文连贯；\n3. 文中不能出现真实姓名及学校名称；\n4. 文章的开头和结尾已给出，不计入总词数。\n参考词汇：收获 gain；流程、步骤 process\n\nHi, everyone! I am happy to be here to share our experience in making a video of Sharing My Hometown. To start with,\n__________________________________________________________________\nThanks for listening!",
+      "modelEssay": "Hi, everyone! I am happy to be here to share our experience in making a video of Sharing My Hometown. To start with, we held a group discussion and made a clear plan, dividing tasks according to everyone's strengths. Next, we worked together to collect rich information from local books, websites, and interviews with elder neighbors. After that, we filmed famous sights and traditional food, carefully edited the clips, and created a vivid video showing the charm of our hometown. Luckily, our hard work paid off and our work was chosen as one of the best.\n\nFrom this experience, we have gained a lot. First, we now understand our local culture and history much better. Second, our teamwork and communication skills have improved greatly, and we feel prouder of our hometown than ever before.\n\nThanks for listening!",
       "handout": {
         "title": "钢城九上期末发言稿作文《Sharing My Hometown》写作攻略",
         "corePoints": [
           "审题五大必写信息无一遗漏：① 创作历程三步齐备——<b>make a plan</b>（分工定计划）、<b>collect information</b>（多渠道搜集资料，如书籍/网络/采访长辈）、<b>create a video</b>（拍摄剪辑成片并成功入选）；② 收获至少两条——必写 <b>understand local culture better</b>，另补充 1–2 条自然贴合小组合作的收获（如提升团队协作与沟通能力、增强家乡自豪感）。",
           "双时态精准切换：回顾视频创作全过程用<b>一般过去时</b>（held / made / worked / filmed / edited / created / paid off / was chosen）；总结收获与当下感悟自然切换为<b>现在完成时 + 一般现在时</b>（have gained / understand / have improved / feel prouder）。",
-          "衔接给定首尾句与字数控制：开头已给出 <b>To start with,</b>，正文直接用小写 <b>we held ...</b> 无缝接续，切忌另起炉灶重复开头；正文（不含首尾）精准控制在 100–115 词之间，结尾自然照应 <b>Thanks for your listening!</b>。"
+          "衔接给定首尾句与字数控制：开头已给出 <b>To start with,</b>，正文直接用小写 <b>we held ...</b> 无缝接续，切忌另起炉灶重复开头；正文（不含首尾）精准控制在 100–115 词之间，结尾自然照应 <b>Thanks for listening!</b>。"
         ],
         "vocabulary": [
           "to start with 首先；起初",
@@ -5088,7 +5088,7 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Hi, everyone! I am happy here to share our experience in making a video of Sharing My Hometown.",
+          "en": "Hi, everyone! I am happy to be here to share our experience in making a video of Sharing My Hometown.",
           "zh": "大家好！我很高兴在这里分享我们制作《分享我的家乡》短视频的经历。",
           "words": [
             {
@@ -5212,7 +5212,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Thanks for your listening!",
+          "en": "Thanks for listening!",
           "zh": "感谢大家的聆听！",
           "words": []
         }
@@ -5221,7 +5221,7 @@ window.JINAN_PAPERS.push({
         "structure": [
           "第 1 段（创作历程，约 73 词）：顺接给定句尾 To start with,，按时间线索用 Next / After that / Luckily 依次展开“制定计划分工 → 多渠道收集资料 → 拍摄剪辑成片并入选”。",
           "第 2 段（收获感悟，约 38 词）：用 From this experience, we have gained a lot. 总起，通过 First / Second 分条呈现“加深本土文化理解 + 提升团队协作沟通能力 + 增强家乡自豪感”。",
-          "第 3 段（礼貌收尾）：紧扣给定结束语 Thanks for your listening!。"
+          "第 3 段（礼貌收尾）：紧扣给定结束语 Thanks for listening!。"
         ],
         "scoringTips": [
           "一档高分基准（21–25 分）：完整覆盖表格全部 3 项流程与至少 2 条收获，合理拓展细节，时间衔接自然、双时态准确、词数贴合 100 词左右且语法错误极少。",
@@ -5239,8 +5239,8 @@ window.JINAN_PAPERS.push({
             120
           ],
           "given": [
-            "Hi, everyone! I am happy here to share our experience in making a video of Sharing My Hometown. To start with,",
-            "Thanks for your listening!"
+            "Hi, everyone! I am happy to be here to share our experience in making a video of Sharing My Hometown. To start with,",
+            "Thanks for listening!"
           ],
           "points": [
             {
@@ -5292,7 +5292,7 @@ window.JINAN_PAPERS.push({
           },
           {
             "part": "第 3 段 · 结尾致谢（给定句）",
-            "content": "用 Thanks for your listening! 礼貌结束发言。",
+            "content": "用 Thanks for listening! 礼貌结束发言。",
             "purpose": "符合课堂发言稿体裁规范。"
           }
         ],
@@ -5432,12 +5432,12 @@ window.JINAN_PAPERS.push({
           "points": 25,
           "score": 25,
           "stem": "假定你是李华，你校英语文化节举办了主题为“Sharing My Hometown”的短视频征集活动，你所在组的作品成功入选。请根据下表信息写一篇发言稿，在英语课上分享你们的创作历程及收获。\n\nProcess：• make a plan  • collect information  • create a video\nGains：• understand local culture better  • ……（至少两条收获）\n\n注意：\n1. 词数 100 词左右，发言稿必须包括上表所有信息；\n2. 你们的收获至少两条，可适当增加细节，以使行文连贯；\n3. 文中不能出现真实姓名及学校名称；\n4. 文章的开头和结尾已给出，不计入总词数。\n参考词汇：收获 gain；流程、步骤 process",
-          "answer": "Hi, everyone! I am happy here to share our experience in making a video of Sharing My Hometown. To start with, we held a group discussion and made a clear plan, dividing tasks according to everyone's strengths. Next, we worked together to collect rich information from local books, websites, and interviews with elder neighbors. After that, we filmed famous sights and traditional food, carefully edited the clips, and created a vivid video showing the charm of our hometown. Luckily, our hard work paid off and our work was chosen as one of the best.\n\nFrom this experience, we have gained a lot. First, we now understand our local culture and history much better. Second, our teamwork and communication skills have improved greatly, and we feel prouder of our hometown than ever before.\n\nThanks for your listening!",
+          "answer": "Hi, everyone! I am happy to be here to share our experience in making a video of Sharing My Hometown. To start with, we held a group discussion and made a clear plan, dividing tasks according to everyone's strengths. Next, we worked together to collect rich information from local books, websites, and interviews with elder neighbors. After that, we filmed famous sights and traditional food, carefully edited the clips, and created a vivid video showing the charm of our hometown. Luckily, our hard work paid off and our work was chosen as one of the best.\n\nFrom this experience, we have gained a lot. First, we now understand our local culture and history much better. Second, our teamwork and communication skills have improved greatly, and we feel prouder of our hometown than ever before.\n\nThanks for listening!",
           "knowledgePoint": "书面表达 · 发言稿（分享短视频创作历程与收获）",
           "keyPoint": "书面表达 · 发言稿（分享短视频创作历程与收获）",
           "analysis": "<b>① 审题立意</b>：本题要求以李华身份写一篇英语课堂发言稿，分享小组作品入选“Sharing My Hometown”短视频征集活动的创作流程与收获。核心要点包括：表格中的三项流程（make a plan / collect information / create a video）、必写收获（understand local culture better）以及自主拓展的至少一条收获。\n<b>② 范文结构亮点</b>：不含给定首尾句正文共 111 词。首段无缝承接 <b>To start with,</b>，以 <b>Next / After that / Luckily</b> 串联讨论分工、多渠道调研、拍摄剪辑成片与喜获入选四步，自然融入现在分词短语（dividing tasks... / showing the charm...）与地道短语（pay off）；次段切换为现在完成时与一般现在时，用 <b>First / Second</b> 清晰展示本土文化认知加深、团队协作与沟通能力提升及家乡自豪感倍增。\n<b>③ 25 分书面表达评分维度</b>：\n- <b>一档（21–25 分）</b>：覆盖全部流程与至少两条收获要点，细节丰富，衔接紧凑，双时态准确，语句流畅地道，书写规范，词数 100 词左右；\n- <b>二档（16–20 分）</b>：基本覆盖所有要点，语句较通顺，有少量语言小错误；\n- <b>三档（11–15 分）</b>：覆盖主要内容，细节单薄或语言错误较多，词数约 80 词；\n- <b>四档及以下（0–10 分）</b>：漏掉关键流程或仅写一条收获，句意不清或严重偏题。",
           "handout": {
-            "core": "顺接 To start with, → 一般过去时写三步流程与入选（73词）→ 现在完成时+现在时写两条以上收获（38词）→ 照应 Thanks for your listening!。",
+            "core": "顺接 To start with, → 一般过去时写三步流程与入选（73词）→ 现在完成时+现在时写两条以上收获（38词）→ 照应 Thanks for listening!。",
             "trap": "① 别漏写第二条收获；② 回忆创作过程用过去时；③ pay off 主动表被动，勿写 was paid off。",
             "vocab": [
               "to start with 首先",

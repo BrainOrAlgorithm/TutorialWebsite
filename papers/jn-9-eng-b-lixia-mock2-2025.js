@@ -840,7 +840,7 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "visualId": "eng9b_lx_m2_25_read_a",
       "passageTitle": "The Place for Spring Fun",
-      "passage": "**The Place for Spring Fun**\n\n**You can do lots of fun activities at Uncle Bob's Farm Day Camp:**\n* Feed the chickens.\n* Make rose flower cakes.\n* See how horseshoes are made.\n* Sleep in the tent at night.\n\n**When & Where**\n* Every Saturday in April, 10:00 a.m.–4:00 p.m.\n* Uncle Bob's farm, 102 Green Road\n\n**How much**\n* $24 for an adult and a kid\n* $5 more for each additional person\n\n**How to join**\nBring a parent to the Uncle Bob's office and sign up (报名).\n\n**What to wear**\nJeans and a T-shirt",
+      "passage": "**The Place for Spring Fun**\n\n**You can do lots of fun activities at Uncle Bob's Farm Day Camp:**\n* Feed the chickens.\n* Make rose flower cakes.\n* See how horseshoes are made.\n* Sleep in the tent at night.\n\n**When & Where**\n* Every Saturday in April, 10:00 a.m.–4:00 p.m.\n* Uncle Bob's farm, 102 Green Road\n\n**How much**\n* $24 for an adult and a kid\n* $5 more for each additional person\n\n**How to join**\nBring a parent to Uncle Bob's office and sign up (报名).\n\n**What to wear**\nJeans and a T-shirt",
       "handout": {
         "title": "阅读 A 篇讲义 · 宣传海报精准扫读与费用计算",
         "corePoints": [
@@ -924,7 +924,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "How to join · Bring a parent to the Uncle Bob's office and sign up (报名).",
+          "en": "How to join · Bring a parent to Uncle Bob's office and sign up (报名).",
           "zh": "报名方式：带一位家长到鲍勃叔叔的办公室报名。",
           "words": [
             {
@@ -1108,7 +1108,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "knowledgePoint": "细节定位 · 报名条件同义替换",
           "keyPoint": "细节定位 · 报名条件同义替换",
-          "analysis": "**① 原文定位**：**How to join** 栏明确要求：**Bring a parent to the Uncle Bob's office and sign up (报名).**（带一位家长去办公室报名）。\n**② 逐项排除**：\n- A 项把原文的 Jeans（牛仔裤）偷换成了 shorts（短裤），错误；\n- B 项拍照、D 项种花原文均未提及；\n- C 项 Have a parent come with you 与 Bring a parent 同义。\n**结论**：官方答案：C。",
+          "analysis": "**① 原文定位**：**How to join** 栏明确要求：**Bring a parent to Uncle Bob's office and sign up (报名).**（带一位家长去办公室报名）。\n**② 逐项排除**：\n- A 项把原文的 Jeans（牛仔裤）偷换成了 shorts（短裤），错误；\n- B 项拍照、D 项种花原文均未提及；\n- C 项 Have a parent come with you 与 Bring a parent 同义。\n**结论**：官方答案：C。",
           "handout": {
             "core": "Bring a parent ... and sign up → Have a parent come with you（C）。",
             "trap": "A 项把 Jeans 偷换成 shorts，是经典细节偷换干扰项。",
@@ -2322,7 +2322,7 @@ window.JINAN_PAPERS.push({
         "corePoints": [
           "第 37 题语境猜词（**Intrigued**）：前文刚铺垫画作 `drew her attention`、`deep and gorgeous`、`with a certain sense of mystery`，后文紧接她因此坚持 24 年徒步 24 次，可知 `Intrigued by the mystery` 意为“被神秘感**深深迷住**”→ **Fascinated**（A）。",
           "第 38 题段落大意抓核心：第 3 段围绕写书与寻路过程展开（published her book → biggest challenge in writing it: finding the real road → found a section → book's usefulness & Chinese version），精准概括为 **The process and challenges in writing**（D）。",
-          "第 40 题文末反问巧推理：李白、杜甫当年之所以吟出《蜀道难》，是因为旅途极度险峻（how dangerous it could be）；如今修缮石板、增设长椅让古道不再像过去那样险象环生，因此诗人不会再有当年那种惊险灵感 → **Because Shu road system is not as dangerous as it used to.**（C）。"
+          "第 40 题文末反问巧推理：李白、杜甫当年之所以吟出《蜀道难》，是因为旅途极度险峻（how dangerous it could be）；如今修缮石板、增设长椅让古道不再像过去那样险象环生，因此诗人不会再有当年那种惊险灵感 → **Because Shu road system is not as dangerous as it used to be.**（C）。"
         ],
         "vocabulary": [
           "living record 活的记录",
@@ -2892,7 +2892,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "C",
-              "text": "Because Shu road system is not as dangerous as it used to."
+              "text": "Because Shu road system is not as dangerous as it used to be."
             },
             {
               "key": "D",
@@ -3706,15 +3706,15 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "D",
-              "text": "I can't wait to enjoy the next year's gala!"
+              "text": "I can't wait to enjoy next year's gala!"
             }
           ],
           "answer": "D",
-          "knowledgePoint": "情景交际 · 积极展望结尾（can't wait to enjoy the next year's gala!）",
-          "keyPoint": "情景交际 · 积极展望结尾（can't wait to enjoy the next year's gala!）",
-          "analysis": "**① 语境判断**：Dave 总结“the Spring Festival Gala is always full of joy and warmth.”，Lucy 热情赞同“**That's for sure!**”，随后自然收尾表达对明年春晚的期待：**I can't wait to enjoy the next year's gala!**。\n**② 排除干扰**：A 项前文未谈喜剧；B 项消极厌倦与 That's for sure 冲突；C 项周六派对偏题。\n**结论**：官方答案：D。",
+          "knowledgePoint": "情景交际 · 积极展望结尾（can't wait to enjoy next year's gala!）",
+          "keyPoint": "情景交际 · 积极展望结尾（can't wait to enjoy next year's gala!）",
+          "analysis": "**① 语境判断**：Dave 总结“the Spring Festival Gala is always full of joy and warmth.”，Lucy 热情赞同“**That's for sure!**”，随后自然收尾表达对明年春晚的期待：**I can't wait to enjoy next year's gala!**。\n**② 排除干扰**：A 项前文未谈喜剧；B 项消极厌倦与 That's for sure 冲突；C 项周六派对偏题。\n**结论**：官方答案：D。",
           "handout": {
-            "core": "赞同春晚充满欢乐与温暖 → 期待明年春晚 I can't wait to enjoy the next year's gala!（D）。",
+            "core": "赞同春晚充满欢乐与温暖 → 期待明年春晚 I can't wait to enjoy next year's gala!（D）。",
             "trap": "无。",
             "vocab": [
               "can't wait to do 迫不及待做某事",
@@ -3880,7 +3880,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Lucy: That's for sure! [[50|I can't wait to enjoy the next year's gala!]]",
+          "en": "Lucy: That's for sure! [[50|I can't wait to enjoy next year's gala!]]",
           "zh": "露西：那是当然！我都迫不及待想看明年的春晚了！",
           "words": [
             {

@@ -2126,7 +2126,7 @@ window.JINAN_PAPERS.push({
         "For a moment, I'm surprised. I look at the one-meter-tall machine, and it looks back at me. I've never met a robot before!",
         "Temi says its job is to help humans. ___41___ They check on patients, bring items to customers, and do some other things.",
         "While Temi has taken on many human jobs, you'd never mistake it for a person. The robot has a screen for a \"face\". Its \"body\" looks like a vacuum (真空吸尘器).",
-        "___42___ These products of technology are at the center of a debate: Should they be made to look like humans or just like what they are machines?",
+        "___42___ These products of technology are at the center of a debate: Should they be made to look like humans or just like what they are—machines?",
         "Robots are playing a bigger role in our lives. In some countries, robots have been amusing kids and helping the elderly. Some experts say robots will be better at such jobs if they look like humans. ___43___",
         "\"Humanizing the machines can turn cold technology into something that speaks to the human heart,\" said roboticist (机器人专家) David Hanson. Hanson is the creator of Sophia, one of the most human-like robots ever built.",
         "___44___ Just look at popular fictional robots like WALL-E. They don't look like us at all.",
@@ -2195,7 +2195,7 @@ window.JINAN_PAPERS.push({
           "answer": "E",
           "score": 2,
           "knowledgePoint": "七选五 · 转折过渡与全文辩题引出",
-          "analysis": "上一段强调 Temi 虽然承担人类工作但外形完全不像人（屏幕当脸、机身像吸尘器）；本空后句说“These products of technology are at the center of a debate: Should they be made to look like humans or just like what they are machines?”。因此本空需要通过转折引出“另一类——被设计得尽可能像人类的机器人”，从而与 Temi 形成对照、引出辩论焦点，精准对应 E 项。官方答案：E。",
+          "analysis": "上一段强调 Temi 虽然承担人类工作但外形完全不像人（屏幕当脸、机身像吸尘器）；本空后句说“These products of technology are at the center of a debate: Should they be made to look like humans or just like what they are—machines?”。因此本空需要通过转折引出“另一类——被设计得尽可能像人类的机器人”，从而与 Temi 形成对照、引出辩论焦点，精准对应 E 项。官方答案：E。",
           "handout": {
             "core": "上段 Temi 不像人 + However 形成对比 → some robots are designed to look as human as possible → 引出“该像人还是像机器”的辩论（E）。",
             "trap": "注意不要误选 F，此处是在引出“类人机器人”这一辩论对象，尚未评价人们是否满意。",
@@ -2457,7 +2457,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "These products of technology are at the center of a debate: Should they be made to look like humans or just like what they are machines?",
+          "en": "These products of technology are at the center of a debate: Should they be made to look like humans or just like what they are—machines?",
           "zh": "这些科技产品正处于一场辩论的中心：它们应该被造成像人类，还是就像它们本来的样子——机器？",
           "words": [
             {
@@ -4095,17 +4095,17 @@ window.JINAN_PAPERS.push({
       "type": "fill",
       "passageTitle": "An Unexpected Birthday Guest: A Bear in the Living Room",
       "passage": [
-        "A British family was going to have a birthday party for their child. Before guests' arriving, a bear landed in the middle of the living room (66) ______ a window on the top. The bear was about 180 pounds.",
+        "A British family was going to have a birthday party for their child. Before the guests arrived, a bear landed in the middle of the living room (66) ______ a window on the top. The bear was about 180 pounds.",
         "\"I was in the room, and I (67) ______ (hear) this sound,\" Glenn Merrill, the father, said. \"And the next thing you know, this bear was like 1.5 (68) ______ (metre) away from me!\"",
         "The father ran into the next room and closed the door, locking the bear in the living room. The bear seemed to be quite happy staying in the living room, as it ate the (69) ______ (child) birthday cakes.",
         "The father told that to the mother. \"You (70) ______ (kid) me,\" said the mother, Alicia Bishop. (71) ______ when she saw the bear, she was so scared that she could say nothing. Later they were able to quickly open a door in the living room that led to the backyard. (72) ______ (them) shouted and scared the bear outside.",
-        "The heavy bear quickly regretted leaving. It went back to the window and looked at the left cakes. It seemed to say \"I want (73) ______ (many) cakes.\"",
+        "The heavy bear quickly regretted leaving. It went back to the window and looked at the cakes left. It seemed to say \"I want (73) ______ (many) cakes.\"",
         "Bishop called 911 and Merrill used a stick (74) ______ (scare) the bear away. When officers arrived, they killed the animal in the nearby house because it was (75) ______ (danger) to the family."
       ],
       "questions": [
         {
           "id": "66",
-          "stem": "Before guests' arriving, a bear landed in the middle of the living room ______ a window on the top.",
+          "stem": "Before the guests arrived, a bear landed in the middle of the living room ______ a window on the top.",
           "answer": "through",
           "accept": [
             "through"
@@ -4339,7 +4339,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "Before guests' arriving, a bear landed in the middle of the living room [[66|through]] a window on the top.",
+          "en": "Before the guests arrived, a bear landed in the middle of the living room [[66|through]] a window on the top.",
           "zh": "在客人到来之前，一只熊穿过顶部的窗户掉进了客厅中央。",
           "words": [
             {
@@ -4507,7 +4507,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "It went back to the window and looked at the left cakes.",
+          "en": "It went back to the window and looked at the cakes left.",
           "zh": "它又回到窗边，看着剩下的蛋糕。",
           "words": [
             {
@@ -4777,7 +4777,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "79",
-          "stem": "A: ____________________________________________?\nB: It was produced by Chinese.",
+          "stem": "A: ____________________________________________?\nB: It was produced by the Chinese.",
           "visual": "eng9b_lc_ym1_25_q79",
           "answer": "Who was the kite produced by?",
           "accept": [
@@ -4790,7 +4790,7 @@ window.JINAN_PAPERS.push({
           "knowledgePoint": "情景运用 · 一般过去时的被动语态特殊疑问句（Who was ... produced by?）",
           "analysis": "图中是一只传统的中国沙燕风筝（kite）。答语为被动语态“It **was produced by Chinese.**”（它是由中国人发明/制作出来的），画线对应的核心信息是动作执行者 **Chinese**（人），因此须用疑问词 **Who** 引导一般过去时的被动语态特殊疑问句：**Who was the kite produced by?** 官方答案：Who was the kite produced by?",
           "handout": {
-            "core": "答语 It was produced by Chinese. + 风筝图 → Who was the kite produced by?",
+            "core": "答语 It was produced by the Chinese. + 风筝图 → Who was the kite produced by?",
             "trap": "① 句尾介词 by 千万不能丢；② 问句中要说出具体物品 the kite，不能只写 Who was it produced by?（否则脱离图片信息）；③ produced 用过去分词！",
             "vocab": [
               "produce v. 生产；制作",
@@ -4802,7 +4802,7 @@ window.JINAN_PAPERS.push({
             "en": "Who was the kite produced by?",
             "zh": "这只风筝是由谁制作出来的？",
             "see": "图里画着一只传统的中国沙燕风筝。",
-            "ask": "B 回答 It was produced by Chinese.（它是由中国人制作出来的。）。\n答句用的是过去时的被动语态（was produced by + 人），所以 A 是在问“风筝是由谁制作出来的”，且必须点出图里的物品 the kite。",
+            "ask": "B 回答 It was produced by the Chinese.（它是由中国人制作出来的。）。\n答句用的是过去时的被动语态（was produced by + 人），所以 A 是在问“风筝是由谁制作出来的”，且必须点出图里的物品 the kite。",
             "parts": [
               [
                 "Who",

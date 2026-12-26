@@ -824,7 +824,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "A · Jim's Morning on the Train",
       "passage": [
         "Every morning, Jim goes to work by train because Jim's home is about twenty kilometers away from his office. To spend the time on the train, he always buys a newspaper.",
-        "Jim likes sports very much. One morning on the train, he was reading a newspaper about the world soccer game. The news was so exciting that he forgot to get off the train at the right station. He didn't know it. When he finished reading, he looked out of the window. He found it was far from his station. He got off at the next station. But unluckily, there was no train to go back. He had to walk to the street and took a taxi. It cost a lot of money. Of course, he was late for work."
+        "Jim likes sports very much. One morning on the train, he was reading a newspaper about the world soccer game. The news was so exciting that he forgot to get off the train at the right station. He didn't know it. When he finished reading, he looked out of the window. He found it was far from his station. He got off at the next station. But unluckily, there was no train to go back. He had to walk to the street and take a taxi. It cost a lot of money. Of course, he was late for work."
       ],
       "translation": [
         {
@@ -966,8 +966,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "He had to walk to the street and took a taxi.",
-          "zh": "他只好走到街上并打了一辆出租车。",
+          "en": "He had to walk to the street and take a taxi.",
+          "zh": "他只好走到街上打一辆出租车。",
           "words": [
             {
               "w": "have to",
@@ -1010,7 +1010,7 @@ window.JINAN_PAPERS.push({
         "title": "阅读理解 A 篇（生活趣事记叙文）解题讲义",
         "corePoints": [
           "细节题逐句定位：第 21 题 twenty kilometers（C）；第 22 题 always buys a newspaper / reading a newspaper（A）；第 23 题 The news was so exciting that...（D）。",
-          "复合动作莫漏半截：第 24 题原文为 “walk to the street and took a taxi”，包含“步行（On foot）”和“乘出租车（By taxi）”两步，必须选组合项 D（B and C）。",
+          "复合动作莫漏半截：第 24 题原文为 “walk to the street and take a taxi”，包含“步行（On foot）”和“乘出租车（By taxi）”两步，必须选组合项 D（B and C）。",
           "情绪推断结合全部遭遇：坐过站 + 无返程火车 + 花掉一大笔打车费 + 上班迟到 → 这一天感觉非常糟糕（Terrible，C）。"
         ],
         "vocabulary": [
@@ -1185,11 +1185,11 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "细节理解 · 并列动作综合判断",
-          "keyPoint": "walk to the street（On foot）+ took a taxi（By taxi）→ B and C",
-          "analysis": "**① 原文定位**：第 2 段后半部分写道 “there was no train to go back. He had to **walk to the street** and **took a taxi**.”\n**② 整合信息**：先步行到街上（`walk` = On foot，对应 B），再坐出租车回去（`took a taxi` = By taxi，对应 C），且没有返程火车（排除 A）。\n**结论**：选 D（B and C）。官方答案：D。",
+          "keyPoint": "walk to the street（On foot）+ take a taxi（By taxi）→ B and C",
+          "analysis": "**① 原文定位**：第 2 段后半部分写道 “there was no train to go back. He had to **walk to the street** and **take a taxi**.”\n**② 整合信息**：先步行到街上（`walk` = On foot，对应 B），再坐出租车回去（`take a taxi` = By taxi，对应 C），且没有返程火车（排除 A）。\n**结论**：选 D（B and C）。官方答案：D。",
           "handout": {
-            "core": "walk to the street（B）+ took a taxi（C）→ B and C（D）。",
-            "trap": "切勿只看到 took a taxi 就漏掉前面的 walk to the street 而错选 C！",
+            "core": "walk to the street（B）+ take a taxi（C）→ B and C（D）。",
+            "trap": "切勿只看到 take a taxi 就漏掉前面的 walk to the street 而错选 C！",
             "vocab": [
               "on foot 步行",
               "take a taxi / by taxi 乘出租车"
@@ -1251,7 +1251,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "B · School Club & Recruitment Ads",
       "passage": [
         "| **Dancing Teachers Wanted** |\n| --- |\n| Can you dance? Do you like children? Can you help teach them to dance on weekends? Come and join us. Call Tom at 3854922 for more information (信息). |",
-        "| **Players Wanted** |\n| --- |\n| Are you good at playing ping-pong? Can you play basketball or soccer? Can you swim very well? If so, you are welcomed to join our school sports team. Please call Jeff at 6663543 or email him at sports2024@163.com. |",
+        "| **Players Wanted** |\n| --- |\n| Are you good at playing ping-pong? Can you play basketball or soccer? Can you swim very well? If so, you are welcome to join our school sports team. Please call Jeff at 6663543 or email him at sports2024@163.com. |",
         "| **Chess Club** |\n| --- |\n| Do you like playing chess? Mr. Wang can teach you. He has lessons here every Friday afternoon. Call Peter at 8358939. Add: Room 102 in School's P. E. Center. |",
         "| **Let's Learn Art** |\n| --- |\n| Can you draw? Do you want to learn to draw? Join the art club now.<br>Time: 2:00 p.m. - 5:00 p.m. (from Monday to Friday)<br>Call Mary at 6253928. |"
       ],
@@ -1329,7 +1329,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "If so, you are welcomed to join our school sports team.",
+          "en": "If so, you are welcome to join our school sports team.",
           "zh": "如果是的话，欢迎你加入我们学校的运动队。",
           "words": [
             {
@@ -1528,7 +1528,7 @@ window.JINAN_PAPERS.push({
           "score": 2,
           "knowledgePoint": "细节理解 · 关键词精准定位（swim → sports team）",
           "keyPoint": "第 2 则广告：Can you swim very well? If so, ... join our school sports team.",
-          "analysis": "**① 定位栏目**：第 2 则广告 **Players Wanted** 写道 “Can you **swim** very well? If so, you are welcomed to join **our school sports team**.”\n**② 结论**：游泳好可加入学校运动队，选 A。官方答案：A。",
+          "analysis": "**① 定位栏目**：第 2 则广告 **Players Wanted** 写道 “Can you **swim** very well? If so, you are welcome to join **our school sports team**.”\n**② 结论**：游泳好可加入学校运动队，选 A。官方答案：A。",
           "handout": {
             "core": "swim very well → join our school sports team → A。",
             "trap": "无明显干扰，认准 swim 所在栏目即可。",

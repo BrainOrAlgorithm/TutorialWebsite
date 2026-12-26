@@ -524,7 +524,7 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passageTitle": "B · Helping a Lost Little Girl",
       "passage": [
-        "Glad to give a hand to a girl in a busy bus station, a little girl sits alone on a bench. She seems to be lost. A man walks up to her. He is a father himself, so he feels worried about this little girl. He asks, \"Are you alright? Are your parents here with you?\" The little girl does not even look up at him! But he sits down next to her and touches her shoulder (肩膀). The little girl lifts her head and he sees that she's crying.",
+        "In a busy bus station, a little girl sits alone on a bench. She seems to be lost. A man walks up to her. He is a father himself, so he feels worried about this little girl. He asks, \"Are you alright? Are your parents here with you?\" The little girl does not even look up at him! But he sits down next to her and touches her shoulder (肩膀). The little girl lifts her head and he sees that she's crying.",
         "He gives her a warm smile and holds out his hand. She looks scared, but she takes his hand. He takes her to the station's information desk and makes an announcement (广播) over the speakers. Minutes later, a woman comes in a hurry. As soon as she sees the little girl, she runs up to her and hugs her tightly.",
         "Then she turns to the man and says, \"Thank you so much. I was looking for her everywhere. I could not announce it here because she is deaf.\" Now the man understands why the little girl did not answer him at first. He just feels glad that he could help her."
       ],
@@ -739,9 +739,9 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "主旨推理 · 故事寓意与价值提炼",
-          "analysis": "故事开篇点题“Glad to give a hand to a girl”，结尾再次落脚“He just feels glad that he could help her”。小女孩起初因为听不见而完全没有抬头或回应，看起来有些冷淡，但热心男子没有误解和放弃，依然温和地伸出援手帮助母女团聚。这告诉我们：帮助他人很重要，即使对方起初看起来并不友好（D）。A、B 明显偏颇绝对；C 项虽是生活常识，但并非本篇以热心男士助人为核心视角的主旨。答案：D。",
+          "analysis": "故事开头写男子看到小女孩独自坐着，很担心，就走过去问她；结尾写“He just feels glad that he could help her”（他只是为能帮到她而高兴）。小女孩起初因为听不见而完全没有抬头或回应，看起来有些冷淡，但热心男子没有误解和放弃，依然温和地伸出援手帮助母女团聚。这告诉我们：帮助他人很重要，即使对方起初看起来并不友好（D）。A、B 明显偏颇绝对；C 项虽是生活常识，但并非本篇以热心男士助人为核心视角的主旨。答案：D。",
           "handout": {
-            "core": "首尾呼应“乐于伸出援手” + 女孩起初未回应却因失聪需要帮助 → D。",
+            "core": "男子一直没有放弃帮助 + 女孩起初没有回应，是因为她听不见 → D。",
             "trap": "C 项容易迷惑学生，注意文章通篇以热心男子视角叙述，核心歌颂“不因误解而止步的善意助人”，而非责备家长。",
             "vocab": [
               "keep an eye on 照看；留意",
@@ -760,8 +760,8 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "Glad to give a hand to a girl in a busy bus station, a little girl sits alone on a bench.",
-          "zh": "乐于在繁忙的公交车站向一个女孩伸出援手——一个小女孩独自坐在长椅上。",
+          "en": "In a busy bus station, a little girl sits alone on a bench.",
+          "zh": "在一个繁忙的公交车站里，一个小女孩独自坐在长椅上。",
           "words": [
             {
               "w": "give a hand",
@@ -1589,7 +1589,7 @@ window.JINAN_PAPERS.push({
       "passage": [
         "Do you still remember me, Liangliang, an 11-year-old boy from a small village? My friends and I used to go on a ropeway to cross a big river to school.",
         "Thanks to our government and the nice people, the villagers' dream has come true. There is a big and wide bridge over the river. And besides, the villagers have lived in the new buildings and worked in companies in our village.",
-        "As for me, with the love and encouragement from kind people, I had no fear on the way to my dream. Last year I graduated from a university. To follow the call of rural revitalization (乡村振兴), I chose to build my hometown as an engineer with some of my friends. In fact, with Chinese Dream, great changes have taken place everywhere in China in the last few years. China has also got many achievements such as 5G, high-speed railway, Beidou Navigation.",
+        "As for me, with the love and encouragement from kind people, I had no fear on the way to my dream. Last year I graduated from a university. To follow the call of rural revitalization (乡村振兴), I chose to build my hometown as an engineer with some of my friends. In fact, with Chinese Dream, great changes have taken place everywhere in China in the last few years. China has also made many achievements such as 5G, high-speed railway, Beidou Navigation.",
         "Now our government is carrying out a lot of projects such as urban-rural integration (城乡融合), ecological tourism (生态旅游) to increase people's income and improve the quality of their life. More and more people would like to return to their hometowns to do some meaningful things.",
         "\"Where there are dreams, actions and union, there is a way.\" I believe the Chinese will continue getting together and working hard to get more achievements in the near future."
       ],
@@ -1679,7 +1679,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "说明方法 · 举例信号词识别（such as）",
-          "analysis": "第三段末句写到：“China has also got many achievements such as 5G, high-speed railway, Beidou Navigation.”，通过 `such as` 列举 5G、高铁、北斗导航等具体例子来展现中国成就，即 **By giving examples**（举例子）。答案：B。",
+          "analysis": "第三段末句写到：“China has also made many achievements such as 5G, high-speed railway, Beidou Navigation.”，通过 `such as` 列举 5G、高铁、北斗导航等具体例子来展现中国成就，即 **By giving examples**（举例子）。答案：B。",
           "handout": {
             "core": "such as 5G, high-speed railway, Beidou Navigation → By giving examples（B）。",
             "trap": "不要因为出现 “5G” 中的数字 5 就误选 A（listing numbers），5G 是技术名称而非数据统计。",
@@ -1974,7 +1974,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "China has also got many achievements such as 5G, high-speed railway, Beidou Navigation.",
+          "en": "China has also made many achievements such as 5G, high-speed railway, Beidou Navigation.",
           "zh": "中国还取得了许多成就，例如5G、高铁和北斗导航。",
           "words": [
             {

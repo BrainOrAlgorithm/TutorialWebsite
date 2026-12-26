@@ -2716,7 +2716,7 @@ window.JINAN_PAPERS.push({
       "passage": [
         "Ollie is a two-year-old dog. He doesn't wear a white coat like a doctor, but he has ___51___ important job at St. Mary's Children's Hospital. He works for the \"Paws for Hope\" program. Every Monday morning, he walks into the ___52___ with his partner, Linda.",
         "For many young patients, staying in a hospital for treatment will make them feel lonely and ___53___. But when Ollie comes into the room, everything changes. He walks slowly and sits ___54___ beside the bed. Sometimes he puts his head ___55___ the child's hand. That simple act helps the child feel safe.",
-        "Ollie gets strict training and masters (掌握) many ___56___. When the child drops a toy ball on the floor, he can ___57___ the ball and gives it back to the child who is in bed. He can call a nurse with a soft ___58___ if something seems wrong. He even knows ___59___ to walk next to a wheelchair (轮椅) without getting in the way.",
+        "Ollie gets strict training and masters (掌握) many ___56___. When the child drops a toy ball on the floor, he can ___57___ the ball and give it back to the child who is in bed. He can call a nurse with a soft ___58___ if something seems wrong. He even knows ___59___ to walk next to a wheelchair (轮椅) without getting in the way.",
         "\"Dogs don't talk with words, but they understand ___60___,\" says Linda. \"When Ollie stays with a child, the child often forgets the pain for a while.\"",
         "Parents are thankful, ___61___. They say the dogs bring happiness to the rooms. They often send thank-you cards to the manager (管理者) of the program. One mother wrote, \"My daughter was always unhappy before. Now Ollie comes, she often ___62___.\"",
         "The doctors and nurses also see the difference. They say that children who ___63___ time with helper dogs often feel less scared before operations (手术). Some even ask, \"Can Ollie come with me?\" before ___64___ go to the operating room.",
@@ -2862,7 +2862,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "When the child drops a toy ball on the floor, he can [[57|pick up]] the ball and gives it back to the child who is in bed.",
+          "en": "When the child drops a toy ball on the floor, he can [[57|pick up]] the ball and give it back to the child who is in bed.",
           "zh": "当孩子把玩具球掉在地板上时，它能捡起球，还给躺在床上的孩子。",
           "words": [
             {
@@ -3290,7 +3290,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "57",
-          "stem": "When the child drops a toy ball on the floor, he can ______ the ball and gives it back to the child who is in bed.",
+          "stem": "When the child drops a toy ball on the floor, he can ______ the ball and give it back to the child who is in bed.",
           "stemZh": "当孩子把玩具球掉在地板上时，它能______球，还给躺在床上的孩子。",
           "options": [
             {

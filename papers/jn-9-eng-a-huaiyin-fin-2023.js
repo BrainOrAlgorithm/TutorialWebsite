@@ -3174,7 +3174,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "D · Curiosity and How to Improve It",
       "passage": [
         "Curiosity (好奇心) is part of human nature. Children are famous for wanting answers to tons of questions. Books and TV shows often depend on curiosity. People keep reading or watching them because they want to find out what happens. Curiosity also provides many practical benefits (益处).",
-        "Many greatest discoveries in history were made by curious people. People wondered how processes worked or how certain tasks could be done more quickly. Thanks to their curiosity, people now know far more about the world and have useful technology to help them.",
+        "Many of the greatest discoveries in history were made by curious people. People wondered how processes worked or how certain tasks could be done more quickly. Thanks to their curiosity, people now know far more about the world and have useful technology to help them.",
         "Even if you don't plan to be an inventor or a researcher, curiosity can still help you in the classroom. If you develop the curiosity of learning, classes will become more fun. And you'll be good at it because you will enjoy the process of learning. Even if you're no longer a student, curiosity will make you an able worker.",
         "What will you do if you're not curious? Luckily, curiosity is a skill that can be improved. If you act like you're curious, you'll quickly start to feel curious. Often, the more you learn about a topic, the more interesting it becomes. As you learn about a topic, get information from as many sources (来源) as possible. Read all kinds of books, watch or listen to speeches and ask questions. Don't always get your information from the same source. Instead, learn to understand the facts that different people know and different opinions that they express.",
         "Don't <u>assume</u> you already know everything. Instead, search for other possible facts and opinions. Remember, everyone knows something that you don't know. Find out what it is, and ask about it. This lets you learn something and makes the other people happy by letting them show off their knowledge."
@@ -3455,7 +3455,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Many greatest discoveries in history were made by curious people.",
+          "en": "Many of the greatest discoveries in history were made by curious people.",
           "zh": "历史上许多最伟大的发现都是由充满好奇心的人做出的。",
           "words": [
             {
@@ -4052,8 +4052,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "key": "E",
-          "text": "Some are about five minutes long (记录), and others are even shorter.",
-          "zh": "有些大约五分钟长（原卷写作 log），另一些甚至更短。"
+          "text": "Some are about five minutes long, and others are even shorter.",
+          "zh": "有些大约五分钟长，另一些甚至更短。"
         },
         {
           "key": "F",
@@ -4361,8 +4361,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "[[71|Some are about five minutes long (记录), and others are even shorter.]]",
-          "zh": "有些短视频大约五分钟长（原卷写作 log），另一些甚至更短。",
+          "en": "[[71|Some are about five minutes long, and others are even shorter.]]",
+          "zh": "有些短视频大约五分钟长，另一些甚至更短。",
           "words": []
         },
         {

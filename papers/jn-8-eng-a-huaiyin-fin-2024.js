@@ -2462,13 +2462,13 @@ window.JINAN_PAPERS.push({
       "passage": [
         "\"I can't believe the robot can make delicious food. I had two dishes and I only spent 15 yuan,\" says Aunt Wang. She just finished her breakfast at the AI restaurant. The restaurant is about 130m². It's on Hongqiao Road in Shanghai, and it opened on July 19th this year. The opening hours of the restaurant are from 7:00 a.m. to 7:00 p.m. every day. A meat dish here costs only 8 yuan and a vegetable dish costs 3.5 yuan. Food and other dishes are 6-10 yuan.",
         "It's the first AI restaurant in our country. About 300 customers(顾客) come to the restaurant every day. First, customers order dishes on a screen. If they aren't sure what they want to eat, the AI system(系统) can even give them some advice. The robots then cook all kinds of dishes. They can also prepare the dishes for customers to take away. Before eating, customers put their dishes on the smart desks and the system in it will show them the price of the meal. They can use their mobile phone to pay, or they can just show their faces or fingerprints(指纹). It's easy.",
-        "Now, more and more people go to the AI restaurant from faraway to have a meal."
+        "Now, more and more people go to the AI restaurant from far away to have a meal."
       ],
       "handout": {
         "title": "阅读理解 B 篇讲义 · 科技新闻细节定位、营业时长计算与末段趋势推理",
         "corePoints": [
           "本文介绍中国首家AI餐厅（上海虹桥路）的亲民定价、营业时长、全流程智能点餐/烹饪/计价/支付体验及不断升温的人气。",
-          "五大考点精析：① 第46题通过 only spent 15 yuan / only 8 yuan / 3.5 yuan 概括出菜价实惠（Cheap）；② 第47题核算营业时长 7:00 a.m. to 7:00 p.m. = 12 hours；③ 第48题区分 give them some advice（提供建议→获得帮助 Get help）与 Let the AI choose for them（替顾客做决定，过度推断）；④ 第49题精准区分计价方式（smart desks）与付款方式（mobile phones / faces / fingerprints）；⑤ 第50题紧扣末段“more and more people go to the AI restaurant from faraway”推断其将越来越受欢迎。"
+          "五大考点精析：① 第46题通过 only spent 15 yuan / only 8 yuan / 3.5 yuan 概括出菜价实惠（Cheap）；② 第47题核算营业时长 7:00 a.m. to 7:00 p.m. = 12 hours；③ 第48题区分 give them some advice（提供建议→获得帮助 Get help）与 Let the AI choose for them（替顾客做决定，过度推断）；④ 第49题精准区分计价方式（smart desks）与付款方式（mobile phones / faces / fingerprints）；⑤ 第50题紧扣末段“more and more people go to the AI restaurant from far away”推断其将越来越受欢迎。"
         ],
         "vocabulary": [
           "opening hours 营业时间",
@@ -2682,9 +2682,9 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "knowledgePoint": "段落主旨与续写推理 · 紧扣末段句意",
           "keyPoint": "段落主旨与续写推理 · 紧扣末段句意",
-          "analysis": "**① 定位原文**：文章末段写道“Now, **more and more people** go to the AI restaurant from faraway to have a meal.”（如今越来越多的人不远千里前来AI餐厅就餐）。\n**② 推理判断**：越来越多食客慕名而来，表明这家AI餐厅人气不断走高，将比以往更受欢迎（more popular than before）。A 项是第二段已讲过的内容，B、D 与全文积极基调相反。\n**结论**：选 C。官方答案：C。",
+          "analysis": "**① 定位原文**：文章末段写道“Now, **more and more people** go to the AI restaurant from far away to have a meal.”（如今越来越多的人不远千里前来AI餐厅就餐）。\n**② 推理判断**：越来越多食客慕名而来，表明这家AI餐厅人气不断走高，将比以往更受欢迎（more popular than before）。A 项是第二段已讲过的内容，B、D 与全文积极基调相反。\n**结论**：选 C。官方答案：C。",
           "handout": {
-            "core": "more and more people go from faraway → more popular than before（C）。",
+            "core": "more and more people go from far away → more popular than before（C）。",
             "trap": "A 项已在上一段论述，B、D 与文章发展趋势完全相悖。",
             "vocab": [
               "more and more 越来越多",
@@ -2811,7 +2811,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Now, more and more people go to the AI restaurant from faraway to have a meal.",
+          "en": "Now, more and more people go to the AI restaurant from far away to have a meal.",
           "zh": "如今，越来越多的人从很远的地方来这家AI餐厅吃饭。",
           "words": [
             {
@@ -3258,7 +3258,7 @@ window.JINAN_PAPERS.push({
         "title": "阅读理解 D 篇讲义 · 总—分—总科普说明文（词义猜测 + 论证手法 + 写作意图）",
         "corePoints": [
           "本文采用典范的“总—分—总”科普说明结构：第1段总起提出音乐有益身心（mind and body）；第2–5段分别从调节情绪（feelings）、强健体魄（body）、改善睡眠（sleep）、助力学习（learn）四个维度援引多国科研实例加以论证；第6段总结呼吁大家抽出时间聆听音乐。",
-          "五大典型中考阅读题型全覆盖：① 词义猜测（56 boost a person's mood → 承接前句 excited, happy and relaxed 及末段 improve your mood → Help a person feel better）；② 论证方法（57 第3段出现标志词 For example 及骑行者研究实例 → By taking examples）；③ 细节精准对应（58 relaxing classical music 属于某种特定音乐 → A certain kind of music helps to sleep）；④ 因果细节归纳（59 answered more test questions + got more correct answers → Improve their test grades）；⑤ 写作意图（60 首尾点题，说明音乐在生活中的重要作用）。"
+          "五大典型中考阅读题型全覆盖：① 词义猜测（56 boost a person's mood → 承接前句 excited, happy and relaxed 及末段 improve your mood → Help a person feel better）；② 论证方法（57 第3段出现标志词 For example 及骑行者研究实例 → By giving examples）；③ 细节精准对应（58 relaxing classical music 属于某种特定音乐 → A certain kind of music helps to sleep）；④ 因果细节归纳（59 answered more test questions + got more correct answers → Improve their test grades）；⑤ 写作意图（60 首尾点题，说明音乐在生活中的重要作用）。"
         ],
         "vocabulary": [
           "have something to do with 与……有关",
@@ -3328,7 +3328,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "B",
-              "text": "By taking examples."
+              "text": "By giving examples."
             },
             {
               "key": "C",
@@ -3342,9 +3342,9 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "knowledgePoint": "写作手法识别 · 举例论证标志词（For example）",
           "keyPoint": "写作手法识别 · 举例论证标志词（For example）",
-          "analysis": "**① 定位原文**：第三段首句亮明观点“Music is also good for your body.”，第二句立刻用显性标志词 **For example** 引出研究《From Music-Beat to Heart-Beat》，随后又举了听音乐跑步和骑行者的研究实例加以佐证。\n**② 排除干扰**：本段未列出具体数字（A），未描述作者开展问卷调查（C），也未采用设问（D，设问出现在第4段段首）。\n**结论**：作者通过举例子（By taking examples）论证观点，选 B。官方答案：B。",
+          "analysis": "**① 定位原文**：第三段首句亮明观点“Music is also good for your body.”，第二句立刻用显性标志词 **For example** 引出研究《From Music-Beat to Heart-Beat》，随后又举了听音乐跑步和骑行者的研究实例加以佐证。\n**② 排除干扰**：本段未列出具体数字（A），未描述作者开展问卷调查（C），也未采用设问（D，设问出现在第4段段首）。\n**结论**：作者通过举例子（By giving examples）论证观点，选 B。官方答案：B。",
           "handout": {
-            "core": "标志词 For example + 两项研究实例 → By taking examples（B）。",
+            "core": "标志词 For example + 两项研究实例 → By giving examples（B）。",
             "trap": "D 项 asking questions 是第 1、4 段的开头写法，不是第 3 段。",
             "vocab": [
               "take examples 举例子",
@@ -3376,7 +3376,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "C",
-              "text": "A certain kind of music helps to sleep for college students."
+              "text": "A certain kind of music helps college students to sleep."
             },
             {
               "key": "D",

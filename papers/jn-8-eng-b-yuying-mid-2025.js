@@ -2573,7 +2573,7 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passage": [
-        "A: Wow, so nice music! Cindy, I didn't know you could play the violin.",
+        "A: Wow, such nice music! Cindy, I didn't know you could play the violin.",
         "B: You didn't?",
         "A: No. ___46___",
         "B: I started to learn the violin when I was 10.",
@@ -2602,7 +2602,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "A: Wow, so nice music! Cindy, I didn't know you could play the violin.",
+          "en": "A: Wow, such nice music! Cindy, I didn't know you could play the violin.",
           "zh": "A：哇，多美妙的音乐啊！Cindy，我以前都不知道你会拉小提琴。",
           "words": [
             {

@@ -838,7 +838,7 @@ window.JINAN_PAPERS.push({
       "passage": [
         "An old man was telling his own story to a group of boys, who were going to throw stones at a noisy bird.",
         "\"Fifty years ago, I liked throwing stones because I had no other boys to play ____21____ and I became very skillful. One day I went to work for an old couple who were very ____22____ to everybody, even to the birds. And the birds seemed to ____23____ the old couple, too. For seven years, a bird had come and built her nest (鸟巢) in the ____24____ place. She and her mate had just returned on the day when I went to work, and the old couple ____25____ them happily. During the day, I thought I would try my ____26____ upon her. Suddenly the bird flew to a tree near me. I found a nice stone, and I threw it with my ____27____ skill. It hit the bird on the head and she ____28____dead!",
-        "\"I was sorry the moment I saw her ____29____ off the tree. But it was too late. All day long her mate flew about, and cried so ____30____ that he made my heart ache. I said nothing to the old couple, but one of their grandchildren told them about it. ____31____ the old couple never said a word to me, I knew that they were very sad. I could ____32____ look at them in the eye and tell them how ____33____ I was. They have been dead for many years, and so has the poor bird. But don't you see ____34____ that stone rebounded(反弹), and hit me? For fifty years I have still remembered it, though I have never spoken of it before. But if my story ____35____ you, I will be happy.\"",
+        "\"I was sorry the moment I saw her ____29____ off the tree. But it was too late. All day long her mate flew about, and cried so ____30____ that he made my heart ache. I said nothing to the old couple, but one of their grandchildren told them about it. ____31____ the old couple never said a word to me, I knew that they were very sad. I could ____32____ look them in the eye and tell them how ____33____ I was. They have been dead for many years, and so has the poor bird. But don't you see ____34____ that stone rebounded(反弹), and hit me? For fifty years I have still remembered it, though I have never spoken of it before. But if my story ____35____ you, I will be happy.\"",
         "The boys at once dropped the stones in their hands and the bird had no more trouble from them."
       ],
       "handout": {
@@ -1359,7 +1359,7 @@ window.JINAN_PAPERS.push({
           "keyPoint": "频度副词辨析 · 愧疚心理刻画（never）",
           "analysis": "结合上句深知老夫妇伤心，以及后文“五十年来一直铭记却从未向人提及”，可知极度愧疚的“我”**再也无法**（could never）直视老夫妇的眼睛去道歉。故选 B。",
           "handout": {
-            "core": "深感自责 + 从未敢面对 → could never look at them in the eye（B）。",
+            "core": "深感自责 + 从未敢面对 → could never look them in the eye（B）。",
             "trap": "ever 多用于疑问句或否定词之后，此处本身需要否定副词 never。",
             "vocab": [
               "look sb. in the eye 直视某人的眼睛"
@@ -1623,7 +1623,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "I could [[32|never]] look at them in the eye and tell them how [[33|sorry]] I was.",
+          "en": "I could [[32|never]] look them in the eye and tell them how [[33|sorry]] I was.",
           "zh": "我始终无法直视他们的眼睛，告诉他们我有多么愧疚。",
           "words": [
             {
@@ -2837,7 +2837,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "C · The Secrets of Happiness",
       "passage": [
         "Most people want to be happy, but few know how to find happiness. Money and success alone do not bring lasting happiness. Aristotle, a Greek thinker, said, \"Happiness depends upon ourselves.\" In other words, we make our own happiness. Here are a few suggestions to help you be happier.",
-        "The first secret of happiness is to enjoy the simple things in life. Too often, we spend so much time thinking about the future—for example, getting into college or getting a good job-that we fail to enjoy the present. You should enjoy life's simple pleasures, such as reading a good book, listening to your favorite music, or spending time with close friends. People who have several close friends often live happier and healthier lives.",
+        "The first secret of happiness is to enjoy the simple things in life. Too often, we spend so much time thinking about the future—for example, getting into college or getting a good job—that we fail to enjoy the present. You should enjoy life's simple pleasures, such as reading a good book, listening to your favorite music, or spending time with close friends. People who have several close friends often live happier and healthier lives.",
         "Another secret to living a happy life is to be active, and have hobbies where you forget your problems and time. Many people experience this dancing, or playing a sport, such as swimming. You can forget about your problems, and only think about the activity.",
         "Finally, many people find happiness in helping others. Studies show that people feel good when they spend their time helping others. If you want to feel happier, do good things for someone. You can help a friend with his or her studies, go shopping to buy food for an elderly person, or simply help out around the house by washing the dishes."
       ],
@@ -3126,7 +3126,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Too often, we spend so much time thinking about the future—for example, getting into college or getting a good job-that we fail to enjoy the present.",
+          "en": "Too often, we spend so much time thinking about the future—for example, getting into college or getting a good job—that we fail to enjoy the present.",
           "zh": "我们常常把太多时间花在思考未来上——例如考上大学或找到好工作——以至于没能好好享受当下。",
           "words": [
             {
@@ -3229,7 +3229,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "D · ChatGPT: Power and Concerns",
       "passage": [
         "The company OpenAI introduced ChatGPT to the world. It is the latest type of AI chatbots (聊天机器人). A chatbot is a computer program that uses AI (artificial intelligence) to simulate (模仿) conversations with users. Anyone can use ChatGPT for free now, so that the company can collect people's ideas on how to improve the <u><b>chatbot</b></u>.",
-        "People have tested how ChatGPT works. Reporters found out that it was able to write articles with rightful opinions for newspapers. Teachers asked it to write answers to exam questions. ChatGPT could almost get full marks. Even programmers, people who write computer code, tried out ChatGPT. The chatbot is able to solve difficult coding problems and answer very quickly. It even wrote short poems to explain how the coding worked. in daily life, it helped a father come up with ideas of a birthday party for his son that includes the kid's two favorites, rabbits and basketball.",
+        "People have tested how ChatGPT works. Reporters found out that it was able to write articles with rightful opinions for newspapers. Teachers asked it to write answers to exam questions. ChatGPT could almost get full marks. Even programmers, people who write computer code, tried out ChatGPT. The chatbot is able to solve difficult coding problems and answer very quickly. It even wrote short poems to explain how the coding worked. In daily life, it helped a father come up with ideas of a birthday party for his son that includes the kid's two favorites, rabbits and basketball.",
         "What's more, when people ask ChatGPT questions, it can find out mistakes. If it is asked what happened when Columbus arrived in America in 2023, older AIs might give a story. But ChatGPT can recognize that Columbus reached America in the 1400s. The chatbot can also refuse to answer questions that are not proper. Ask it for advice on stealing a car, for example. It will say that stealing a car is a serious crime (犯罪) and can have bad results. Instead, it gives advice such as \"taking the bus\".",
         "ChatGPT might help people solve problems, but the AI is trained to use texts from the Internet. Often, the texts are used without being allowed by the writers of those texts. Some argue that technology doesn't respect people's work. Some argue that people will use the chatbot to copy others' work and sell it as their own. Elon Musk set up OpenAI in 2015, but left it in 2017. In 2022, he bought Twitter and then he pointed out that OpenAI could use the Twitter database (数据库) for training in the past, but not anymore for now. This AI technology is bad for the planet too. Training ChatGPT might make more than 284 tons of CO₂ and lead to climate change that will heat up the earth."
       ],
@@ -3545,7 +3545,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "It even wrote short poems to explain how the coding worked. in daily life, it helped a father come up with ideas of a birthday party for his son that includes the kid's two favorites, rabbits and basketball.",
+          "en": "It even wrote short poems to explain how the coding worked. In daily life, it helped a father come up with ideas of a birthday party for his son that includes the kid's two favorites, rabbits and basketball.",
           "zh": "它甚至写了短诗来解释那些编程是如何运作的。在日常生活中，它帮一位父亲想出了给儿子办生日派对的主意，派对里包含了孩子最喜欢的两样东西：兔子和篮球。",
           "words": [
             {
@@ -4042,7 +4042,7 @@ window.JINAN_PAPERS.push({
         "Lanlan, whose real name is Negar Kordi, is from Canada. She came to China five years ago and is a student at Ningbo University. Now she has 120,000 fans on the Internet and the number is still growing. Lanlan loves China and Chinese. ____72____ And that's why she is so well accepted among Chinese net friends. The following is China in her eyes.",
         "\"It is the easiest country in which to find a job. If you are not too lazy, it is really very simple to find a job in China. I believe there are more job chances here than in any other country in the world.\"",
         "\"____73____ About 400 million Chinese are studying English. If they can speak good English in the future, China will have the greatest number of English speakers of any non-English speaking country.\"",
-        "\"The speed of Chinese trains is fast. From Wuhan to Guangzhou, the train runs 1,000 kilometers for four hours and the ticket fare is only 460 yuan.\"",
+        "\"The speed of Chinese trains is fast. From Wuhan to Guangzhou, the train runs 1,000 kilometers in four hours and the ticket fare is only 460 yuan.\"",
         "\"Its public security (安全) is great. ____74____ I have travelled in many countries, and I think China is really very safe.\"",
         "\"There are many more things China should be proud of. Some Chinese people often criticize (批评) China. At first, I believed that they didn't like China or loved Western countries. But later, I realized that they just set a very high standard for China. ____75____ China must be much better than other countries.\""
       ],
@@ -4454,7 +4454,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "\"The speed of Chinese trains is fast. From Wuhan to Guangzhou, the train runs 1,000 kilometers for four hours and the ticket fare is only 460 yuan.\"",
+          "en": "\"The speed of Chinese trains is fast. From Wuhan to Guangzhou, the train runs 1,000 kilometers in four hours and the ticket fare is only 460 yuan.\"",
           "zh": "“中国火车的速度很快。从武汉到广州，列车用四个小时行驶一千公里，而票价仅需四百六十元。”",
           "words": [
             {

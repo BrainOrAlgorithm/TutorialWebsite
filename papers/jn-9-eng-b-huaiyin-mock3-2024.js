@@ -272,7 +272,7 @@ window.JINAN_PAPERS.push({
           }
         }
       ],
-      "passage": "**Fun cooking classes at Cooking Club**\n\n*Visit www.cookingclub.com to sign up for the classes!*\n\n**Jiaozi magic** (Tuesday 5:00 p.m. or Thursday 4:30 p.m.)\nWhat fillings do you like in your jiaozi, vegetables, eggs, meat or fish? Do you want to make jiaozi in different colors? Come and join us.\nTeacher: Mr Li (Tel: 5788766)\n\n**Easy hamburger** (Wednesday 5:00 a.m. or Thursday 5:00 a.m.)\nMaking hamburgers is easy! All you need are bread, beef, chicken, lettuce and salad cream. Come and learn how to make hamburgers.\nTeacher: Mrs Smith (Email: happysmith@sina.com)\n\n**Tasty zongzi** (Monday 5:00 p.m. or Friday 4:30 p.m.)\nWhat kind of zongzi do you like, sweet or salty? You can make your own zongzi with different tastes.\nTeacher: Ms Wang (WeChat: Wang6126)\n\n**Cupcake fun** (Friday 4:00 p.m. or Saturday 2:30 p.m.)\nDo you like cupcakes? We can teach you how to make all your favorite cupcakes!\nTeacher: Ms Green (Tel: 5789665)\n\n**Note:** You may use the oven or the knife. The boiling water may also be necessary. Be careful!",
+      "passage": "**Fun cooking classes at Cooking Club**\n\n*Visit www.cookingclub.com to sign up for the classes!*\n\n**Jiaozi magic** (Tuesday 5:00 p.m. or Thursday 4:30 p.m.)\nWhat fillings do you like in your jiaozi, vegetables, eggs, meat or fish? Do you want to make jiaozi in different colors? Come and join us.\nTeacher: Mr Li (Tel: 5788766)\n\n**Easy hamburger** (Wednesday 5:00 p.m. or Thursday 5:00 p.m.)\nMaking hamburgers is easy! All you need are bread, beef, chicken, lettuce and salad cream. Come and learn how to make hamburgers.\nTeacher: Mrs Smith (Email: happysmith@sina.com)\n\n**Tasty zongzi** (Monday 5:00 p.m. or Friday 4:30 p.m.)\nWhat kind of zongzi do you like, sweet or salty? You can make your own zongzi with different tastes.\nTeacher: Ms Wang (WeChat: Wang6126)\n\n**Cupcake fun** (Friday 4:00 p.m. or Saturday 2:30 p.m.)\nDo you like cupcakes? We can teach you how to make all your favorite cupcakes!\nTeacher: Ms Green (Tel: 5789665)\n\n**Note:** You may use the oven or the knife. The boiling water may also be necessary. Be careful!",
       "translation": [
         {
           "para": 1,
@@ -311,8 +311,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Easy hamburger (Wednesday 5:00 a.m. or Thursday 5:00 a.m.) Making hamburgers is easy! All you need are bread, beef, chicken, lettuce and salad cream. Come and learn how to make hamburgers. Teacher: Mrs Smith (Email: happysmith@sina.com)",
-          "zh": "简易汉堡（周三上午 5:00 或周四上午 5:00）：做汉堡很简单！你只需要面包、牛肉、鸡肉、生菜和沙拉酱。快来学习如何制作汉堡。授课老师：史密斯夫人（邮箱：happysmith@sina.com）。",
+          "en": "Easy hamburger (Wednesday 5:00 p.m. or Thursday 5:00 p.m.) Making hamburgers is easy! All you need are bread, beef, chicken, lettuce and salad cream. Come and learn how to make hamburgers. Teacher: Mrs Smith (Email: happysmith@sina.com)",
+          "zh": "简易汉堡（周三下午 5:00 或周四下午 5:00）：做汉堡很简单！你只需要面包、牛肉、鸡肉、生菜和沙拉酱。快来学习如何制作汉堡。授课老师：史密斯夫人（邮箱：happysmith@sina.com）。",
           "words": [
             {
               "w": "lettuce",

@@ -1508,7 +1508,7 @@ window.JINAN_PAPERS.push({
         "For thousands of years, humans have explored (探索) the Earth. Nowadays, we are exploring space. Astronomers (天文学家) are the modern-day explorers. Now, many astronomers are looking for new planets and new places for humans to live in the future. But where do astronomers start exploring?",
         "First of all, astronomers look for a star. That's because our own Earth moves around a star—the Sun. More importantly, it is neither too far from nor too near to the Sun for heat and light. So when astronomers have found the star, they look at the planets around it. In recent years, astronomers have found nearly 400 new planets with stars. However, many of these planets are either too near to the star or too far away.",
         "However, if the planet is in a good place, astronomers look for three key things: water, air and rock. Water is the most important because all life needs water. Humans can drink it and they can also grow plants with water. And plants produce air for humans to breathe and food to eat. Rock on a planet is also important. That's because there is often water under the rock.",
-        "After many years of exploring, astronomers have found a planet like the Earth. It's Gliese 581g and it's near a star. The astronomers think **<u>it</u>** has water and rock and the temperature is between -31 ℃ and -12 ℃. That's cold, but not colder than Antarctica or the Arctic Circle, for example, Gliese 581g is bigger than the Earth. A year on Gliese 581g is only 37 Earth days, not 365 Earth days. But astronomers do not think these are big differences and some of them think Gliese 581g will be a new Earth. However, Gliese 581g is twenty light years from the Earth."
+        "After many years of exploring, astronomers have found a planet like the Earth. It's Gliese 581g and it's near a star. The astronomers think **<u>it</u>** has water and rock and the temperature is between -31 ℃ and -12 ℃. That's cold, but not colder than Antarctica or the Arctic Circle. Gliese 581g is bigger than the Earth. A year on Gliese 581g is only 37 Earth days, not 365 Earth days. But astronomers do not think these are big differences and some of them think Gliese 581g will be a new Earth. However, Gliese 581g is twenty light years from the Earth."
       ],
       "questions": [
         {
@@ -1963,8 +1963,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "That's cold, but not colder than Antarctica or the Arctic Circle, for example, Gliese 581g is bigger than the Earth.",
-          "zh": "这很冷，但并不比南极洲或北极圈更冷；例如，格利泽 581g 的体积比地球更大。",
+          "en": "That's cold, but not colder than Antarctica or the Arctic Circle. Gliese 581g is bigger than the Earth.",
+          "zh": "这很冷，但并不比南极洲或北极圈更冷。格利泽 581g 的体积比地球大。",
           "words": [
             {
               "w": "Antarctica",
@@ -2747,7 +2747,7 @@ window.JINAN_PAPERS.push({
         "I still remember that day. I was waiting to get some ___51___ for shopping in a bank. Among the crowd, I ___52___ a little boy carrying some sunglasses in one hand and a big bag in the other.",
         "The boy was about 10 years old. He was walking around the people inside the ___53___ and asked them to buy his sunglasses. But ___54___ would buy any from him. He tried from one person to another. From the look on his face, I knew he would not ___55___ anyway.",
         "Now, I decided to have a ___56___ with him. I went up and asked, \"Do you go to school?\" He nodded his head. Then I continued, \"Why do you ___57___ sunglasses?\" He said nothing. I gave him $20 and said that I was not in ___58___ of the sunglasses but he could keep the money. To my ___59___, his face changed a lot, which is still in my memory today. I didn't know ___60___ to say next. Then he replied, \"Either you buy sunglasses or you ___61___ back the money. I don't need your pity.\" I felt very ___62___ for what I did, and I told him that I would buy two pairs.",
-        "I took these sunglasses home and kept ___63___ myself, \"Did such a young boy need to do it for his self-respect (自尊)?\" He could ___64___ take the $20 and left. But he chose to sell his sunglasses and get the money not because of others' ___65___. I will remember this lesson forever."
+        "I took these sunglasses home and kept ___63___ myself, \"Did such a young boy need to do it for his self-respect (自尊)?\" He could ___64___ take the $20 and leave. But he chose to sell his sunglasses and get the money not because of others' ___65___. I will remember this lesson forever."
       ],
       "questions": [
         {
@@ -3597,7 +3597,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "He could [[64|easily]] take the $20 and left.",
+          "en": "He could [[64|easily]] take the $20 and leave.",
           "zh": "他本可以轻而易举地拿着这 20 美元离开。",
           "words": [
             {
@@ -3634,7 +3634,7 @@ window.JINAN_PAPERS.push({
       "type": "fill",
       "passageTitle": "The Last Leaf",
       "passage": [
-        "It was in autumn. A woman was ill. She stayed in hospital (66) ______ (lonely). She had no daughters or sons. Her husband died ten years ago. So nobody took care (67) ______ her. She felt lonely. There was a tree outside her room. She saw the (68) ______ (leaf) fall down. Day after day, there were fewer and fewer leaves on the tree. The woman was very sad. She didn't want to eat or drink. She became much (69) ______ (bad) day by day. She got a strong (70) ______ (feel) of death. One day she said \"When the last leaf falls down, I will die.\" When (71) ______ artist heard that, he (72) ______ (come) up with a good idea. He volunteered (73) ______ (paint) a green and yellow leaf and put it in the tree when all yellow leaves fell down on a cold night. The next morning, when the woman looked out of the window, she noticed the last leaf was still there. The woman was (74) ______ surprised that she decided to live strongly like the leaf. (75) ______ (final), she gradually (逐渐地) got better."
+        "It was in autumn. A woman was ill. She stayed in hospital (66) ______ (lonely). She had no daughters or sons. Her husband died ten years ago. So nobody took care (67) ______ her. She felt lonely. There was a tree outside her room. She saw the (68) ______ (leaf) fall down. Day after day, there were fewer and fewer leaves on the tree. The woman was very sad. She didn't want to eat or drink. She became much (69) ______ (bad) day by day. She got a strong (70) ______ (feel) of death. One day she said, \"When the last leaf falls down, I will die.\" When (71) ______ artist heard that, he (72) ______ (come) up with a good idea. He volunteered (73) ______ (paint) a green and yellow leaf and put it in the tree when all yellow leaves fell down on a cold night. The next morning, when the woman looked out of the window, she noticed the last leaf was still there. The woman was (74) ______ surprised that she decided to live strongly like the leaf. (75) ______ (final), she gradually (逐渐地) got better."
       ],
       "questions": [
         {
@@ -4009,7 +4009,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "One day she said \"When the last leaf falls down, I will die.\"",
+          "en": "One day she said, \"When the last leaf falls down, I will die.\"",
           "zh": "一天她说：“当最后一片叶子落下来的时候，我就会死去。”",
           "words": []
         },

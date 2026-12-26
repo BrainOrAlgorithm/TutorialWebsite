@@ -1599,7 +1599,7 @@ window.JINAN_PAPERS.push({
       "handout": {
         "title": "补全对话专题讲义 · 八下 Unit 9 旅游话题“由答定问 + 时态锁定”",
         "corePoints": [
-          "区分 <b>have been to</b> 与 <b>have gone to</b>（第36题）：下句 Linda 答 <b>No, I have never been to the Disneyland.</b>，精准呼应现在完成时问句 <b>Have you ever been to Shanghai Disneyland?</b>（B）；D 项 have gone to 表示“去了还没回”，不可用于面对面询问 you。",
+          "区分 <b>have been to</b> 与 <b>have gone to</b>（第36题）：下句 Linda 答 <b>No, I have never been to Disneyland.</b>，精准呼应现在完成时问句 <b>Have you ever been to Shanghai Disneyland?</b>（B）；D 项 have gone to 表示“去了还没回”，不可用于面对面询问 you。",
           "由具体答语锁定精准疑问句（第37、38、39题）：① 答语 <b>Last November.</b>（具体过去时间）→ 一般过去时问时间 <b>When did you go there?</b>（37 A）；② 答语 <b>It's fantastic.</b>（评价感受）→ <b>What do you think of it?</b>（38 D）；③ 答语 <b>Oh, yes. There are thousands of tourists.</b>（Yes 开头的一般疑问句回答 + tourists）→ <b>Are there many tourists?</b>（39 A）。",
           "出行祝福地道回应（第40题）：上句 Linda 说暑假要去游玩（I will visit it in summer vacation.），礼貌送上旅途祝福 <b>Have a good trip!</b>（40 C）。"
         ],
@@ -1639,7 +1639,7 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "B",
           "knowledgePoint": "情景交际 · 现在完成时询问经历（Have you ever been to ...?）",
-          "analysis": "下句 Linda 回答“No, **I have never been to** the Disneyland. How about you?”，Sandy 紧接着说“I **have been there** once.”，可知第36空询问对方是否曾去过上海迪士尼乐园，应选 B 项 Have you ever been to Shanghai Disneyland?。A、C 两项为将来时，D 项 have gone to 表“去了未归”，不能用来问面前的对方。官方答案：B。",
+          "analysis": "下句 Linda 回答“No, **I have never been to** Disneyland. How about you?”，Sandy 紧接着说“I **have been there** once.”，可知第36空询问对方是否曾去过上海迪士尼乐园，应选 B 项 Have you ever been to Shanghai Disneyland?。A、C 两项为将来时，D 项 have gone to 表“去了未归”，不能用来问面前的对方。官方答案：B。",
           "handout": {
             "core": "答语 No, I have never been to... → Have you ever been to Shanghai Disneyland?（B）。",
             "trap": "切勿混淆 have been to（去过已回）与 have gone to（去了未归）。"
@@ -1804,11 +1804,11 @@ window.JINAN_PAPERS.push({
           }
         }
       ],
-      "passage": "Sandy: Hello, Linda. ____36____\nLinda: No, I have never been to the Disneyland. How about you?\nSandy: I have been there once.\nLinda: ____37____\nSandy: Last November.\nLinda: ____38____\nSandy: It's fantastic. I have many sweet memories there.\nLinda: What do you like best in the Disneyland?\nSandy: I like the cruise best. There are many Disney cartoon characters.\nLinda: ____39____\nSandy: Oh, yes. There are thousands of tourists.\nLinda: Wow, it seems to be popular. I will visit it in summer vacation.\nSandy: ____40____",
+      "passage": "Sandy: Hello, Linda. ____36____\nLinda: No, I have never been to Disneyland. How about you?\nSandy: I have been there once.\nLinda: ____37____\nSandy: Last November.\nLinda: ____38____\nSandy: It's fantastic. I have many sweet memories there.\nLinda: What do you like best in Disneyland?\nSandy: I like the cruise best. There are many Disney cartoon characters.\nLinda: ____39____\nSandy: Oh, yes. There are thousands of tourists.\nLinda: Wow, it seems to be popular. I will visit it in summer vacation.\nSandy: ____40____",
       "translation": [
         {
           "para": 1,
-          "en": "Sandy: Hello, Linda. [[36|Have you ever been to Shanghai Disneyland?]] Linda: No, I have never been to the Disneyland. How about you? Sandy: I have been there once.",
+          "en": "Sandy: Hello, Linda. [[36|Have you ever been to Shanghai Disneyland?]] Linda: No, I have never been to Disneyland. How about you? Sandy: I have been there once.",
           "zh": "桑迪：你好，琳达。你曾经去过上海迪士尼乐园吗？琳达：没有，我从未去过迪士尼乐园。你呢？桑迪：我去过一次。",
           "words": [
             {
@@ -1843,7 +1843,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Linda: What do you like best in the Disneyland? Sandy: I like the cruise best. There are many Disney cartoon characters.",
+          "en": "Linda: What do you like best in Disneyland? Sandy: I like the cruise best. There are many Disney cartoon characters.",
           "zh": "琳达：你在迪士尼乐园里最喜欢什么？桑迪：我最喜欢乘船游览，那里有很多迪士尼卡通人物。",
           "words": [
             {
@@ -2736,7 +2736,7 @@ window.JINAN_PAPERS.push({
           "num": 54,
           "points": 2,
           "score": 2,
-          "stem": "On Old Stuff Day, what can you do according to the text?\n① Visit your older families.\n② Remember the things we leave behind.\n③ Forget the old stuff and get some new ones.\n④ Clean up your old stuff and send it to others.",
+          "stem": "On Old Stuff Day, what can you do according to the text?\n① Visit your older family members.\n② Remember the things we leave behind.\n③ Forget the old stuff and get some new ones.\n④ Clean up your old stuff and send it to others.",
           "options": [
             {
               "key": "A",
@@ -2757,7 +2757,7 @@ window.JINAN_PAPERS.push({
           ],
           "answer": "C",
           "knowledgePoint": "细节综合判断 · 多要点核对与排谬法",
-          "analysis": "逐条回文验证：\n- **① 正确**：第5段首句明确提出“Today could be a good day to **visit your older families**”；\n- **② 正确**：第2段末句明确指出“Today is all about **remembering the things we sometimes leave behind**”；\n- **③ 错误**：忘掉旧物买新东西与“旧物日”倡导铭记、重用旧物的理念完全相反；\n- **④ 正确**：第4段指出旧物可以成为送给别人的好礼物或捐给慈善商店。\n排除含 ③ 的 A、B、D，锁定 C（①②④）。官方答案：C。",
+          "analysis": "逐条回文验证：\n- **① 正确**：第5段首句明确提出“Today could be a good day to **visit your older family members**”；\n- **② 正确**：第2段末句明确指出“Today is all about **remembering the things we sometimes leave behind**”；\n- **③ 错误**：忘掉旧物买新东西与“旧物日”倡导铭记、重用旧物的理念完全相反；\n- **④ 正确**：第4段指出旧物可以成为送给别人的好礼物或捐给慈善商店。\n排除含 ③ 的 A、B、D，锁定 C（①②④）。官方答案：C。",
           "handout": {
             "core": "③ 与文章主旨完全相反，排除 A/B/D → 锁定 C（①②④）。",
             "trap": "组合题先排绝对错误项 ③，一步锁定唯一答案。",
@@ -2817,7 +2817,7 @@ window.JINAN_PAPERS.push({
         "It's so easy to forget things you have. If we don't use them every day, some things can be put away and stay there. Technology grows so quickly, and new things keep coming out. In the age of new information, we can have so many things easily. Today is all about remembering the things we sometimes leave behind.",
         "We've learned to value what age can bring to things. It's certain that old things still have their uses, value or charm. People today will pay a pretty penny for stamps, toys, video games, board games, books, coins and clothes of yesterday.",
         "You can really get into the charm of old things by visiting a junk shop. Another person's old stuff could be your new stuff! Old stuff could become a great gift for someone else, or you could always send your old things to a charity (慈善机构) shop. If you're free, you could turn your old clothes into new ones with just a little change.",
-        "Today could be a good day to visit your older families. You could ask your grandparents to tell you stories about family history, their childhood and their youth. Learn about what was going on in the world when they were growing up.",
+        "Today could be a good day to visit your older family members. You could ask your grandparents to tell you stories about family history, their childhood and their youth. Learn about what was going on in the world when they were growing up.",
         "Most of all, remember that today's new stuff will one day be old stuff."
       ],
       "translation": [
@@ -2966,7 +2966,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Today could be a good day to visit your older families.",
+          "en": "Today could be a good day to visit your older family members.",
           "zh": "今天也可以是拜访家中长辈的好日子。",
           "words": []
         },
@@ -3752,7 +3752,7 @@ window.JINAN_PAPERS.push({
         "vocabulary": [
           "car boot sale 汽车后备箱二手集市",
           "be packed with 塞满；装满",
-          "be satisfied about 对……满意",
+          "be satisfied with 对……满意",
           "second-hand adj. 二手的",
           "hunt for 搜寻；淘货",
           "cut the prices 降价",
@@ -3984,7 +3984,7 @@ window.JINAN_PAPERS.push({
       ],
       "passage": [
         "Have you ever seen rows of different cars parked on a big playground, with their boots (汽车后备箱) open? The boots are packed with things like books, pictures and kids' toys. ____71____ It is popular in the UK.",
-        "If you have lots of things and have nowhere to put them, and don't want to throw them away, why not try a car boot sale? Go to a car boot sale and you may be satisfied about what you find.",
+        "If you have lots of things and have nowhere to put them, and don't want to throw them away, why not try a car boot sale? Go to a car boot sale and you may be satisfied with what you find.",
         "You can find almost anything at a car boot sale, from beds, tables to necklaces and rings... Most of the things are second-hand. ____72____ I like to hunt for books. I was pretty proud when I bought four books from the <i>Harry Potter</i> series and they cost me just over £2.",
         "____73____ When it's nearly the end of the sale (the sale usually finishes in the early afternoon), many sellers cut the prices because they want to throw away things. Quite often you'll find \"All for 10 pounds\", \"Buy one and get one free\" and \"Take it away!\" ____74____ However, there may not be much good stuff (物品) left in the end—the things people really want are sold quickly. So, as they say, \"____75____\""
       ],
@@ -4070,11 +4070,11 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "Go to a car boot sale and you may be satisfied about what you find.",
+          "en": "Go to a car boot sale and you may be satisfied with what you find.",
           "zh": "去逛逛汽车后备箱集市，你可能会对自己的收获感到满意。",
           "words": [
             {
-              "w": "be satisfied about",
+              "w": "be satisfied with",
               "pos": "phr.",
               "zh": "对……感到满意"
             }

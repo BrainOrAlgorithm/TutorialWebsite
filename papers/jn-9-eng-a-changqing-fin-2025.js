@@ -2060,7 +2060,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "D",
-              "text": "Because it is used for building Eiffel Tower in France."
+              "text": "Because it is used for building the Eiffel Tower in France."
             }
           ],
           "answer": "C",
@@ -3293,16 +3293,16 @@ window.JINAN_PAPERS.push({
       "type": "cloze",
       "passageTitle": "Making a Friend with Headphones On",
       "passage": [
-        "Bruce loves music because it makes him feel easy. He is shy, and making friends has been ____51____ for him. That's why his mother asked him to take the ____52____ this year.\" You'd better not sit there with your headphones on,\" she told him.",
+        "Bruce loves music because it makes him feel easy. He is shy, and making friends has been ____51____ for him. That's why his mother asked him to take the ____52____ this year. \"You'd better not sit there with your headphones on,\" she told him.",
         "Bruce nodded. But the moment he sat on the bus, he ____53____ his headphones and closed his eyes. He was soon lost in a song of his favorite band, the Blue-Bob. ____54____, he sensed someone around him. He opened his eyes and saw a boy from his ____55____.",
-        "\"Hey, Bruce? I'm Mike,\" the boy said.\" I think we both take the music class. Did I hear ____56____ singing a song by the Blue-Bob just now?\"",
+        "\"Hey, Bruce? I'm Mike,\" the boy said. \"I think we both take the music class. Did I hear ____56____ singing a song by the Blue-Bob just now?\"",
         "\"Uh, no,\" Bruce's face turned red, \"That wasn't me.\" Mike looked a little ____57____. Without saying anything, he went away.",
-        "For the next few days, Bruce kept asking himself ____58____ he had lied to Mike.\" Maybe he also loves the Blue-Bob. Maybe he was just being ____59____,\"he thought. So when they saw each other on the bus the next day, Bruce managed to ____60____ a smile on his face.",
-        "\"Hi, Bruce,\" Mike said.\" I can hear your ____61____ every day, and you have such a good taste.\"",
-        "Bruce's eyes lit up.\" Don't you think the songs are too ____62____?\" he asked.\" Not at all,\" Mike answered.\" I love songs of the past too. My grandpa is really into music, and he has ____63____ me to sing many of them.\"",
+        "For the next few days, Bruce kept asking himself ____58____ he had lied to Mike. \"Maybe he also loves the Blue-Bob. Maybe he was just being ____59____,\" he thought. So when they saw each other on the bus the next day, Bruce managed to ____60____ a smile on his face.",
+        "\"Hi, Bruce,\" Mike said. \"I can hear your ____61____ every day, and you have such a good taste.\"",
+        "Bruce's eyes lit up. \"Don't you think the songs are too ____62____?\" he asked. \"Not at all,\" Mike answered. \"I love songs of the past too. My grandpa is really into music, and he has ____63____ me to sing many of them.\"",
         "Bruce listened as Mike talked about his favorite songs. And they shared the headphones, singing softly along with the music ____64____ Bruce got off at his stop.",
         "\"See you tomorrow!\" Mike said.",
-        "Bruce waved goodbye.\" I must tell Mom how I ____65____ Mike and we had the best time... with headphones on,\" he smiled to himself."
+        "Bruce waved goodbye. \"I must tell Mom how I ____65____ Mike and we had the best time... with headphones on,\" he smiled to himself."
       ],
       "handout": {
         "title": "完形填空专题讲义 · 校园成长记叙文“原词复现 + 情绪脉络 + 熟词生义”",
@@ -3984,13 +3984,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "That's why his mother asked him to take the [[52|bus]] this year.\"",
+          "en": "That's why his mother asked him to take the [[52|bus]] this year.",
           "zh": "这就是为什么今年妈妈让他坐公交车。",
           "words": []
         },
         {
           "para": 1,
-          "en": "You'd better not sit there with your headphones on,\" she told him.",
+          "en": "\"You'd better not sit there with your headphones on,\" she told him.",
           "zh": "“你最好别戴着耳机坐在那儿。”妈妈嘱咐他。",
           "words": [
             {
@@ -4056,7 +4056,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "I'm Mike,\" the boy said.\" I think we both take the music class.",
+          "en": "I'm Mike,\" the boy said. \"I think we both take the music class.",
           "zh": "我是迈克，”那男孩说，“我觉得我们都上同一门音乐课。",
           "words": []
         },
@@ -4092,7 +4092,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "For the next few days, Bruce kept asking himself [[58|why]] he had lied to Mike.\"",
+          "en": "For the next few days, Bruce kept asking himself [[58|why]] he had lied to Mike.",
           "zh": "接下来的几天，布鲁斯一直问自己为什么要对迈克撒谎。",
           "words": [
             {
@@ -4104,13 +4104,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "Maybe he also loves the Blue-Bob.",
+          "en": "\"Maybe he also loves the Blue-Bob.",
           "zh": "“也许他也喜欢‘蓝鲍勃’乐队。",
           "words": []
         },
         {
           "para": 5,
-          "en": "Maybe he was just being [[59|friendly]],\"he thought.",
+          "en": "Maybe he was just being [[59|friendly]],\" he thought.",
           "zh": "也许他只是想表示友好，”他想。",
           "words": []
         },
@@ -4133,7 +4133,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "\"Hi, Bruce,\" Mike said.\" I can hear your [[61|music]] every day, and you have such a good taste.\"",
+          "en": "\"Hi, Bruce,\" Mike said. \"I can hear your [[61|music]] every day, and you have such a good taste.\"",
           "zh": "“嗨，布鲁斯，”迈克打招呼道，“我每天都能听到你的音乐，你的品位真不错。”",
           "words": [
             {
@@ -4145,7 +4145,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "Bruce's eyes lit up.\"",
+          "en": "Bruce's eyes lit up.",
           "zh": "布鲁斯的眼睛亮了起来。",
           "words": [
             {
@@ -4157,13 +4157,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "Don't you think the songs are too [[62|old]]?\" he asked.\"",
+          "en": "\"Don't you think the songs are too [[62|old]]?\" he asked.",
           "zh": "“你不觉得这些歌太老了吗？”他问。",
           "words": []
         },
         {
           "para": 7,
-          "en": "Not at all,\" Mike answered.\" I love songs of the past too.",
+          "en": "\"Not at all,\" Mike answered. \"I love songs of the past too.",
           "zh": "“一点也不，”迈克答道，“我也喜欢老歌。",
           "words": []
         },
@@ -4205,7 +4205,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 10,
-          "en": "Bruce waved goodbye.\"",
+          "en": "Bruce waved goodbye.",
           "zh": "布鲁斯挥手道别。",
           "words": [
             {
@@ -4217,7 +4217,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 10,
-          "en": "I must tell Mom how I [[65|met]] Mike and we had the best time... with headphones on,\" he smiled to himself.",
+          "en": "\"I must tell Mom how I [[65|met]] Mike and we had the best time... with headphones on,\" he smiled to himself.",
           "zh": "“我一定要告诉妈妈我是怎么认识迈克的，而且我们还戴着耳机度过了最棒的时光。”他暗自笑了。",
           "words": []
         }

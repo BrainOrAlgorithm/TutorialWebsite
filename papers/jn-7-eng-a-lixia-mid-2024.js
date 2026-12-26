@@ -2223,7 +2223,7 @@ window.JINAN_PAPERS.push({
       },
       "passage": [
         "Fiona is kind to everyone at school. She often asks all her classmates to come to her birthday party and she sometimes gives gifts to them on their birthday. Every day, ___41___",
-        "Everything changes on International Friendship Day. It's a day for good friends. Everyone makes three gifts and gives them to their best friends. Unluckily, ___42___ No one sees Fiona as their best friend! She feels unhappy and cries. Everyone comes to comfort (安慰) her. But they only stay for a short time and then leave. That's how Fiona usually does to others. Now she knows these are not enough (足够的) to make a true friend.",
+        "Everything changes on International Friendship Day. It's a day for good friends. Everyone makes three gifts and gives them to their best friends. Unluckily, ___42___ No one sees Fiona as their best friend! She feels unhappy and cries. Everyone comes to comfort (安慰) her. But they only stay for a short time and then leave. That's what Fiona usually does to others. Now she knows these are not enough (足够的) to make a true friend.",
         "\"Mum, how can I make true friends?\" Fiona asks her mother at night.",
         "\"Fiona, my dear. ___43___\" answers her mother. \"You cannot make true friends with just a smile or some good words. ___44___ And you also need to be there for them, in good times and bad times.\"",
         "\"But I want to be everyone's true friend!\" Fiona says.",
@@ -2351,7 +2351,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "That's how Fiona usually does to others.",
+          "en": "That's what Fiona usually does to others.",
           "zh": "菲奥娜平时对待别人也是这样。",
           "words": []
         },
@@ -3478,7 +3478,7 @@ window.JINAN_PAPERS.push({
       "passage": [
         "Reading is good. Do your kids like reading? If not, reading to animals can help ___51___.",
         "In Middleburg, America, there is ___52___ animal shelter (收容所). Kids can take a book and read to the animals there. After they go to the shelter many times, they can ___53___ small toys as a reward (奖励). How ___54___ it is! Later, more and more kids go to the shelter on Saturdays and Sundays. This ___55___ helps animals find their new homes. At the same time, kids have a good time in ___56___.",
-        "Helen is a girl with brown hair. She is eleven years old who has a lot of friends. She ___57___ plays with them after school and she doesn't like reading. ___58___ she changes a lot after she goes to the shelter. When Helen gets to the shelter for the ___59___ time, she asks herself, \"___60___ should I do?\" Helen looks around. Like other kids, she just sits next to the cats and reads ___61___ them. The cats like her speaking. It makes Helen ___62___. When she gets there the second time, she enjoys reading in front of more animals.",
+        "Helen is a girl with brown hair. She is an eleven-year-old girl who has a lot of friends. She ___57___ plays with them after school and she doesn't like reading. ___58___ she changes a lot after she goes to the shelter. When Helen gets to the shelter for the ___59___ time, she asks herself, \"___60___ should I do?\" Helen looks around. Like other kids, she just sits next to the cats and reads ___61___ them. The cats like her speaking. It makes Helen ___62___. When she gets there the second time, she enjoys reading in front of more animals.",
         "Now, there are many kinds of ___63___ in her room. Helen ___64___ a lot of time reading every day. It gives her great ___65___ and she can know a lot about people and the world."
       ],
       "translation": [
@@ -3597,7 +3597,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "She is eleven years old who has a lot of friends.",
+          "en": "She is an eleven-year-old girl who has a lot of friends.",
           "zh": "她十一岁，有很多朋友。",
           "words": []
         },

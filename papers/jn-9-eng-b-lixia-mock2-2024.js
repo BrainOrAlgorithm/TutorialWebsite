@@ -917,7 +917,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "knowledgePoint": "段落理解 · 主旨句概括与以偏概全排除",
           "keyPoint": "段落理解 · 主旨句概括与以偏概全排除",
-          "analysis": "**① 段落核心句**：第二段指出：“A lot of research suggest that **people with the growth mindset seem to be more successful** than people with the fixed mindset.”，并列举考试前 20% 概率高三倍、七年级学生避免成绩下滑两个实例加以佐证。\n**② 干扰排除**：\n- A 项未比较“混合思维是否更聪明”；\n- C 项偷换概念，原文指拥有成长型思维的学生“进入前 20% 的可能性是三倍”，并非“20% 的学生拿到最高分”；\n- D 项以偏概全，原文仅限“参加了成长型思维项目的七年级学生”，并非所有七年级学生。\n**结论**：选 B（成长型思维可能有助于取得更大成就）。官方答案：B。",
+          "analysis": "**① 段落核心句**：第二段指出：“A lot of research suggests that **people with the growth mindset seem to be more successful** than people with the fixed mindset.”，并列举考试前 20% 概率高三倍、七年级学生避免成绩下滑两个实例加以佐证。\n**② 干扰排除**：\n- A 项未比较“混合思维是否更聪明”；\n- C 项偷换概念，原文指拥有成长型思维的学生“进入前 20% 的可能性是三倍”，并非“20% 的学生拿到最高分”；\n- D 项以偏概全，原文仅限“参加了成长型思维项目的七年级学生”，并非所有七年级学生。\n**结论**：选 B（成长型思维可能有助于取得更大成就）。官方答案：B。",
           "handout": {
             "core": "more successful + 成绩优异与稳步提升实例 → Growth mindset may help achieve more（B）。",
             "trap": "D 项漏掉限定定语 who took part in a growth mindset program，属于典型扩大范围陷阱！",
@@ -1049,7 +1049,7 @@ window.JINAN_PAPERS.push({
           "answer": "A",
           "knowledgePoint": "文章出处判断 · 心理学科普说明文特征",
           "keyPoint": "文章出处判断 · 心理学科普说明文特征",
-          "analysis": "**① 文体与题材分析**：本文援引多项研究数据（`A lot of research suggest`, `a study found`, `Another study found`）探讨人脑学习机制与心理学中的成长型/固定型思维模式，属于通俗心理科普文章。\n**② 选项筛选**：最可能刊登在**科学杂志（A science magazine）**上。B（科幻小说）、C（医学专著）、D（故事书）均不符合。\n**结论**：选 A。官方答案：A。",
+          "analysis": "**① 文体与题材分析**：本文援引多项研究数据（`A lot of research suggests`, `a study found`, `Another study found`）探讨人脑学习机制与心理学中的成长型/固定型思维模式，属于通俗心理科普文章。\n**② 选项筛选**：最可能刊登在**科学杂志（A science magazine）**上。B（科幻小说）、C（医学专著）、D（故事书）均不符合。\n**结论**：选 A。官方答案：A。",
           "handout": {
             "core": "心理学与大脑研究 + 实验统计数据 → A science magazine（A）。",
             "trap": "注意区分 science magazine（科学杂志）与 science fiction（科幻小说）。",
@@ -1151,7 +1151,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "A lot of research suggest that people with the growth mindset seem to be more successful than people with the fixed mindset.",
+          "en": "A lot of research suggests that people with the growth mindset seem to be more successful than people with the fixed mindset.",
           "zh": "大量研究表明，拥有成长型思维的人似乎比拥有固定型思维的人更成功。",
           "words": [
             {
@@ -1299,7 +1299,7 @@ window.JINAN_PAPERS.push({
           ]
         }
       ],
-      "passage": "People with the growth mindset (思维形式) believe that intelligence or skills, in any field, can be developed through efforts. Basically, they believe that anyone can develop their abilities in anything. The opposition of the growth mindset is the fixed mindset. People with the fixed one believe that intelligence and skills are <u>innate</u> — it's something that we're born with and there is no room for change.\n\nAll of us are a mixture of both the growth and fixed mindsets. In some areas of our lives, we work with the growth mindset while in others, the fixed mindset. A lot of research suggest that people with the growth mindset seem to be more successful than people with the fixed mindset. For example, a study found that students with a growth mindset were three times more likely to score in the top 20% on the test, while students with a fixed mindset were four times more likely to score in the bottom 20%. Another study found that 7th graders who took part in a growth mindset program were able to avoid a drop in grades.\n\nPeople with the growth mindset are much more resilient (有韧性的), which allows them to deal with challenging and difficult situations. Because they think about learning first over failure and they are unafraid to take risks. On the other hand, people with the fixed mindset don't want to challenge themselves because to them, failure once means failure always.\n\nWe know that the brain can keep learning until the day we die. It also seems quite clear that if people want to be successful, they must work hard and keep trying even when they meet difficulties. Now you know why the growth mindset is important. Keep in mind that it takes a lot of effort to develop a growth mindset and that it'll always be a hard fight to avoid falling into the fixed mindset."
+      "passage": "People with the growth mindset (思维形式) believe that intelligence or skills, in any field, can be developed through efforts. Basically, they believe that anyone can develop their abilities in anything. The opposition of the growth mindset is the fixed mindset. People with the fixed one believe that intelligence and skills are <u>innate</u> — it's something that we're born with and there is no room for change.\n\nAll of us are a mixture of both the growth and fixed mindsets. In some areas of our lives, we work with the growth mindset while in others, the fixed mindset. A lot of research suggests that people with the growth mindset seem to be more successful than people with the fixed mindset. For example, a study found that students with a growth mindset were three times more likely to score in the top 20% on the test, while students with a fixed mindset were four times more likely to score in the bottom 20%. Another study found that 7th graders who took part in a growth mindset program were able to avoid a drop in grades.\n\nPeople with the growth mindset are much more resilient (有韧性的), which allows them to deal with challenging and difficult situations. Because they think about learning first over failure and they are unafraid to take risks. On the other hand, people with the fixed mindset don't want to challenge themselves because to them, failure once means failure always.\n\nWe know that the brain can keep learning until the day we die. It also seems quite clear that if people want to be successful, they must work hard and keep trying even when they meet difficulties. Now you know why the growth mindset is important. Keep in mind that it takes a lot of effort to develop a growth mindset and that it'll always be a hard fight to avoid falling into the fixed mindset."
     },
     {
       "id": "sec-read-d",

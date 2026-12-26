@@ -1054,13 +1054,13 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "D",
-              "text": "Linda, a 30-year-old woman, is having fast heartbeat when giving a report."
+              "text": "Linda, a 30-year-old woman, is having a fast heartbeat when giving a report."
             }
           ],
           "answer": "C",
           "score": 2,
           "knowledgePoint": "细节理解与反向排除 · 对照第 ② 段压力的身体症状（have nothing to do with）",
-          "analysis": "对照第 ② 段列举的压力生理影响：A 项考前呼吸过快对应“cause a person to **breathe so fast**”；B 项失业后胃痛对应“cause **stomach hurts**”；D 项作报告时心跳加快对应“make the **heart beat faster**”。唯有 C 项“工人 Nick 正独自工作完成一项任务”是正常的工作状态，未体现任何压力症状，与过大压力无关，故 C 项正确。官方答案：C。",
+          "analysis": "对照第 ② 段列举的压力生理影响：A 项考前呼吸过快对应“cause a person to **breathe so fast**”；B 项失业后胃痛对应“cause **stomachaches**”；D 项作报告时心跳加快对应“make the **heart beat faster**”。唯有 C 项“工人 Nick 正独自工作完成一项任务”是正常的工作状态，未体现任何压力症状，与过大压力无关，故 C 项正确。官方答案：C。",
           "handout": {
             "core": "第 ② 段列出三大生理反应：心跳加快（D）、呼吸过快（A）、胃痛（B）→ 只有 C 项独自工作完成任务无关（选 C）。",
             "trap": "看清题干否定短语 have nothing to do with（与……无关）。",
@@ -1183,7 +1183,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "C",
-              "text": "The reasons of stress."
+              "text": "The reasons for stress."
             },
             {
               "key": "D",
@@ -1214,10 +1214,10 @@ window.JINAN_PAPERS.push({
       ],
       "passage": [
         "① There is a famous saying in English \"Stop the world. I want to get off!\" This saying is actually about a feeling of fear, which makes a person want to stop whatever they are doing, try to relax, and become calm again. \"Stress\" means pressure. It is one of the most common causes of health problems in modern life. Too much stress results in physical, emotional (情绪的) and mental (精神的) health problems.",
-        "② There are plenty of physical effects (影响) of stress. Stress is bad for the heart. It can make the heart beat faster or miss beats, and can also cause high blood pressure. Stress can make a difference to the respiratory system (呼吸系统). It can cause a person to breathe so fast, leading to a loss of carbon dioxide. What's more, stress can also cause stomach hurts. These are only a few examples of problems resulting from stress.",
+        "② There are plenty of physical effects (影响) of stress. Stress is bad for the heart. It can make the heart beat faster or miss beats, and can also cause high blood pressure. Stress can make a difference to the respiratory system (呼吸系统). It can cause a person to breathe so fast, leading to a loss of carbon dioxide. What's more, stress can also cause stomachaches. These are only a few examples of problems resulting from stress.",
         "③ Emotions have to do with stress. People who have too much stress often feel worried. They may feel tired all the time. When people are under stress they often overreact (过度反应) to little problems. For example, a normally gentle parent under a lot of stress at work may shout at a child for dropping a glass of juice. Stress can make people angry or nervous.",
         "④ Long-term stress can lead to different kinds of serious mental problems. Depression, a terrible feeling of sadness and hopelessness, can be the result of continued and increasing stress. Eating disorders (紊乱) are sometimes caused by stress and are often made worse by stress. If stress is allowed to continue, then one's mental health is at risk.",
-        "⑤ It is clear that stress is a serious problem. It has a great influence on the health and our feeling. There must be many effective (有效的) ways to lower stress. So, stop the world and rest for a while to lower stress."
+        "⑤ It is clear that stress is a serious problem. It has a great influence on our health and feelings. There must be many effective (有效的) ways to lower stress. So, stop the world and rest for a while to lower stress."
       ],
       "translation": [
         {
@@ -1384,7 +1384,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "What's more, stress can also cause stomach hurts.",
+          "en": "What's more, stress can also cause stomachaches.",
           "zh": "此外，压力还可能引起胃痛。",
           "words": [
             {
@@ -1549,7 +1549,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 5,
-          "en": "It has a great influence on the health and our feeling.",
+          "en": "It has a great influence on our health and feelings.",
           "zh": "它对我们的健康和情绪有着巨大的影响。",
           "words": [
             {
@@ -2691,7 +2691,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "B",
-              "text": "Do you have some troubles?"
+              "text": "Do you have any trouble?"
             },
             {
               "key": "C",

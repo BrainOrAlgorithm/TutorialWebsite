@@ -693,7 +693,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "C",
-              "text": "In Autumn."
+              "text": "In autumn."
             }
           ],
           "answer": "A",
@@ -1706,7 +1706,7 @@ window.JINAN_PAPERS.push({
       "title": "三、补全对话（36–40 题：电话邀约逛街与分享自制苹果派）",
       "subtitle": "共5小题，每小题1分，满分5分。阅读对话，从每题A、B、C、D四个选项中，选出一个最佳答案完成对话。",
       "type": "mcq",
-      "passage": "A: Hello! This is Sarah. May I speak to Lucy?\nB: ____36____\nA: Lucy, Let's go to Dream Clothes Store. They are on sale.\nB: ____37____ I'm busy now.\nA: What are you doing?\nB: ____38____\nA: Sounds nice! You are really good at cooking.\nB: Thank you. The pies will be ready in 20 minutes. ____39____\nA: Yes, I'd love to. Apple pies are my favourite, you know. I can't wait to eat them!\nB: Come now! ____40____\nA: Great! See you soon!\nB: See you!",
+      "passage": "A: Hello! This is Sarah. May I speak to Lucy?\nB: ____36____\nA: Lucy, let's go to Dream Clothes Store. They are on sale.\nB: ____37____ I'm busy now.\nA: What are you doing?\nB: ____38____\nA: Sounds nice! You are really good at cooking.\nB: Thank you. The pies will be ready in 20 minutes. ____39____\nA: Yes, I'd love to. Apple pies are my favourite, you know. I can't wait to eat them!\nB: Come now! ____40____\nA: Great! See you soon!\nB: See you!",
       "handout": {
         "title": "补全对话专题讲义 · 电话交际用语 + 问答衔接 + 邀请应答",
         "corePoints": [
@@ -1751,7 +1751,7 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "knowledgePoint": "情景交际 · 电话用语（This is ... speaking.）",
           "keyPoint": "情景交际 · 电话用语（This is ... speaking.）",
-          "analysis": "上句 Sarah 在电话中问“May I speak to Lucy?”（我可以找露西接电话吗？），下句 Sarah 直接称呼对方“Lucy, Let's go to...”，说明接电话的正是露西本人。英语电话中介绍自己用 **This is Lucy speaking.**。官方答案：B。",
+          "analysis": "上句 Sarah 在电话中问“May I speak to Lucy?”（我可以找露西接电话吗？），下句 Sarah 直接称呼对方“Lucy, let's go to...”，说明接电话的正是露西本人。英语电话中介绍自己用 **This is Lucy speaking.**。官方答案：B。",
           "handout": {
             "core": "May I speak to Lucy? + 下句直呼 Lucy → 电话标准答语 This is Lucy speaking.（B）。",
             "trap": "无。",
@@ -1959,7 +1959,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "A: Lucy, Let's go to Dream Clothes Store. They are on sale.",
+          "en": "A: Lucy, let's go to Dream Clothes Store. They are on sale.",
           "zh": "A：露西，我们去梦想服装店吧，它们正在打折。",
           "words": [
             {
@@ -4045,7 +4045,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "How to Choose Chinese New Year Gifts for Children",
       "passage": [
         "In China, choosing a New Year gift for children can show your good wishes to them. Do you know how to choose gifts? ____71____",
-        "<b>Candy</b>\nTake some candy with you during Chinese New Year when you visit a family with children. ____72____ However lots of parents don't want their children to eat too much candy because it's not good for their teeth.",
+        "<b>Candy</b>\nTake some candy with you during Chinese New Year when you visit a family with children. ____72____ However, lots of parents don't want their children to eat too much candy because it's not good for their teeth.",
         "____73____\nIf your Chinese friends have children, do not forget to prepare some red packets when you visit your friends during Chinese New Year. Giving red packets to kids during the Spring Festival is to send good wishes and luck to them.",
         "<b>School supplies</b>\nYou can visit your Chinese friends with some school supplies if they have children. ____74____ If the child loves painting, he must be happy to get a nice box of painting brushes.",
         "<b>Toys</b>\n____75____, such as a Barbie doll for a little girl, and a remote control (遥控) car for a little boy. A chess set is also a good gift for teenagers."
@@ -4387,7 +4387,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "However lots of parents don't want their children to eat too much candy because it's not good for their teeth.",
+          "en": "However, lots of parents don't want their children to eat too much candy because it's not good for their teeth.",
           "zh": "然而许多家长不想让孩子吃太多糖，因为这对他们的牙齿不好。",
           "words": [
             {

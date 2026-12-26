@@ -934,7 +934,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "C · AI Music Topping Charts: Is Human Creativity at Risk?",
       "passage": [
         "With AI music topping music charts (排行榜), is human creativity at risk? A country music song made with the help of AI reached the top of a US music chart for the first time in November.",
-        "An artist named Breaking Rust, who is not a real person, brought out the song <i>Walk My Wall</i>. Many experts think that AI created the singer's voice and images. Several AI detection (检测) tools showed there is a high chance that a computer programme completely made the song.",
+        "An artist named Breaking Rust, who is not a real person, brought out the song <i>Walk My Walk</i>. Many experts think that AI created the singer's voice and images. Several AI detection (检测) tools showed there is a high chance that a computer programme completely made the song.",
         "<u>This</u> shows that AI is becoming a strong new player in the music world. More AI-made songs are appearing on streaming platforms (流媒体平台) like Deezer. Earlier this year, only one in ten songs played each day was made by AI. Now, that number has climbed to one in three.",
         "<u>   ▲   </u> In a recent survey by Ipsos, 9,000 people listened to both AI-made and human-made music. It showed that about 97 per cent could not tell the differences between AI-made and human-made music. The survey also asked them about their feelings on AI-made music. More than half of them believed AI would lead to songs that are not as good, and almost two-thirds worried that it would be bad for human creativity.",
         "Deezer's CEO said the survey shows that people care about music and want to know who, or what is making it. As AI keeps growing, musicians, listeners and companies may need to work together to protect creativity while also welcoming new technology."
@@ -970,8 +970,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "An artist named Breaking Rust, who is not a real person, brought out the song Walk My Wall.",
-          "zh": "一位名叫 Breaking Rust、并非真人的“艺人”推出了歌曲《Walk My Wall》。",
+          "en": "An artist named Breaking Rust, who is not a real person, brought out the song Walk My Walk.",
+          "zh": "一位名叫 Breaking Rust、并非真人的“艺人”推出了歌曲《Walk My Walk》。",
           "words": [
             {
               "w": "bring out",
@@ -1168,7 +1168,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "细节理解 · 定位虚拟艺人 Breaking Rust 的特殊之处",
-          "analysis": "定位第 2 段首两句：`An artist named Breaking Rust, who is not a real person, brought out the song Walk My Wall. Many experts think that AI created the singer's voice and images.` 可知 Breaking Rust 并非真人，而是由 AI 生成声音与形象的虚拟“艺人”，精准对应 C 项。A 项与 `not a real person` 矛盾；B 项张冠李戴，歌曲可能是由计算机程序（AI）制作的，Breaking Rust 只是虚拟艺人形象；D 项与原文无关。答案：C。",
+          "analysis": "定位第 2 段首两句：`An artist named Breaking Rust, who is not a real person, brought out the song Walk My Walk. Many experts think that AI created the singer's voice and images.` 可知 Breaking Rust 并非真人，而是由 AI 生成声音与形象的虚拟“艺人”，精准对应 C 项。A 项与 `not a real person` 矛盾；B 项张冠李戴，歌曲可能是由计算机程序（AI）制作的，Breaking Rust 只是虚拟艺人形象；D 项与原文无关。答案：C。",
           "handout": {
             "core": "not a real person + AI created the singer's voice and images → C。",
             "trap": "注意区分“虚拟艺人 Breaking Rust”与“背后的 AI/计算机程序”，故排除 B 项。",
@@ -1191,7 +1191,7 @@ window.JINAN_PAPERS.push({
           "options": [
             {
               "key": "A",
-              "text": "The song Walk My Wall reached the top of a US music chart."
+              "text": "The song Walk My Walk reached the top of a US music chart."
             },
             {
               "key": "B",
@@ -1220,7 +1220,7 @@ window.JINAN_PAPERS.push({
           },
           "stemZh": "第 2 段中画线词“This”指的是什么？",
           "optionsZh": {
-            "A": "歌曲《Walk My Wall》登上了一个美国音乐排行榜的榜首。",
+            "A": "歌曲《Walk My Walk》登上了一个美国音乐排行榜的榜首。",
             "B": "这首歌很有可能是人工智能自己创作的。",
             "C": "Breaking Rust 不是真人。",
             "D": "使用了几款人工智能检测工具。"
@@ -1747,7 +1747,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "B",
-              "text": "Following dopamine detox blindly may bring mental problem."
+              "text": "Following dopamine detox blindly may bring mental problems."
             },
             {
               "key": "C",
@@ -1763,7 +1763,7 @@ window.JINAN_PAPERS.push({
           "knowledgePoint": "推理判断 · 精准核对原文逻辑边界",
           "analysis": "逐项比对原文：A 项与第 2 段 `it is totally unrealistic to stop dopamine production on purpose` 直接相反；B 项对应第 1 段 `harmful to people's mental health in some ways` 与第 3 段 `makes ordinary people feel ashamed... forming a bad emotional cycle`，盲目跟风“多巴胺断舍离”可能带来心理情绪问题，完全正确！C 项因果错置，让人羞愧的是“多巴胺断舍离风潮”，而非“多巴胺过多”；D 项过度篡改细节，末段说的是 `Limiting`（限制而非完全 avoid）`meaningless phone time allows us`（并非特指 teenagers）`to fall in love with meaningful hobbies`（并非 `to stay focused`）。答案：B。",
           "handout": {
-            "core": "harmful to people's mental health + bad emotional cycle → Following dopamine detox blindly may bring mental problem（B）。",
+            "core": "harmful to people's mental health + bad emotional cycle → Following dopamine detox blindly may bring mental problems（B）。",
             "trap": "D 项是经典“偷换程度与目的”陷阱：原文是 Limiting（限制）且为了培养有意义的爱好，选项篡改为 avoid（完全避免）且为了 stay focused。",
             "vocab": [
               "blindly adv. 盲目地",
@@ -1833,7 +1833,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "C",
-              "text": "Balance: A Wise way to deal with Joy and Dopamine"
+              "text": "Balance: A Wise Way to Deal with Joy and Dopamine"
             },
             {
               "key": "D",

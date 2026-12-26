@@ -499,7 +499,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "C",
-              "text": "The old writing and history people."
+              "text": "The old writing and historical people."
             },
             {
               "key": "D",
@@ -515,9 +515,9 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "段落信息归纳 · 合并第 3、4 两段视频内容（oracle bone script + people from the Shang Dynasty）",
-          "analysis": "综合第 3 段和第 4 段主题句：第 3 段首句“Li Youxi made videos to help people learn **oracle bone script**.”（讲古文字）；第 4 段首句“Her videos also talked about **people from the Shang Dynasty**.”（讲商朝历史人物，如妇好）。将两段合并概括正是 C 项 The old writing and history people。A、B 均只覆盖其中一段或一例，D 项“多个朝代”范围过大。官方答案：C。",
+          "analysis": "综合第 3 段和第 4 段主题句：第 3 段首句“Li Youxi made videos to help people learn **oracle bone script**.”（讲古文字）；第 4 段首句“Her videos also talked about **people from the Shang Dynasty**.”（讲商朝历史人物，如妇好）。将两段合并概括正是 C 项 The old writing and historical people。A、B 均只覆盖其中一段或一例，D 项“多个朝代”范围过大。官方答案：C。",
           "handout": {
-            "core": "第 3 段讲古文字（old writing）+ 第 4 段讲商朝历史人物（history people）→ 合并选 C。",
+            "core": "第 3 段讲古文字（old writing）+ 第 4 段讲商朝历史人物（historical people）→ 合并选 C。",
             "trap": "遇到问 videos mainly talk about，务必把介绍视频的第 3、4 两段合起来看，避免以偏概全选 A 或 B。",
             "vocab": [
               "character n. 汉字；文字",
@@ -1993,7 +1993,7 @@ window.JINAN_PAPERS.push({
         "Forget about \"military-style (军事型) travel\" during which people want to visit as many places as possible by using the least time. ___41___ It is about traveling around a city on foot. Such walks usually avoid famous places of interest and shopping centers. They take you to places where you can know the people's lives well and help you eat at small but great restaurants. ___42___",
         "Nancy and her husband Dave moved from Beijing to Shanghai some days ago. They found new jobs there. Nancy is an art teacher and Dave is a doctor now. They got to know about Citywalk online. ___43___ They not only enjoyed the beauty of the streets, but also visited some small shops. They loved this trip a lot.",
         "Citywalk not only gives young people a way to learn about a city but also gives them a new scene, where people who share the same interests and ideas can easily make friends.",
-        "Some places, such as Beijing and Shandong, have made Citywalk part of their plans to help with their cultural tourism. Shanghai has planned Citywalk routes using bus routes to help visitors reach more far places.",
+        "Some places, such as Beijing and Shandong, have made Citywalk part of their plans to help with their cultural tourism. Shanghai has planned Citywalk routes using bus routes to help visitors reach farther places.",
         "___44___ Zhang Zhi, a travel guide from Beijing, said tourists now like personal travel services better. He thinks Citywalk makes travelers better choose the trips they want according to their interests and needs. ___45___"
       ],
       "translation": [
@@ -2161,7 +2161,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Shanghai has planned Citywalk routes using bus routes to help visitors reach more far places.",
+          "en": "Shanghai has planned Citywalk routes using bus routes to help visitors reach farther places.",
           "zh": "上海利用公交线路规划了城市漫步路线，帮助游客到达更远的地方。",
           "words": []
         },
@@ -4031,7 +4031,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "77",
-          "stem": "A: Lily, did Jack sing in the party last night?\nB: No, he didn't. ________________________________________________.",
+          "stem": "A: Lily, did Jack sing at the party last night?\nB: No, he didn't. ________________________________________________.",
           "stemZh": "A：莉莉，杰克昨晚在派对上唱歌了吗？\nB：不，他没有。______。",
           "visual": "eng9b_tq_m3_24_q77",
           "answer": "He played the drums.",
@@ -4047,7 +4047,7 @@ window.JINAN_PAPERS.push({
           ],
           "score": 2,
           "knowledgePoint": "情境运用 · 一般过去时与乐器冠词搭配（He played the drums.）",
-          "analysis": "图中一名男孩正兴高采烈地打架子鼓（play the drums）。A 用一般过去时提问“did Jack sing in the party last night?”（昨晚在派对上），B 否定之后补充他实际做的事，动词 play 须用过去式 played，且西洋乐器 drums 前必须加定冠词 the 并用复数 drums：He played the drums (in the party last night).。官方答案：He played the drums(in the party last night).",
+          "analysis": "图中一名男孩正兴高采烈地打架子鼓（play the drums）。A 用一般过去时提问“did Jack sing at the party last night?”（昨晚在派对上），B 否定之后补充他实际做的事，动词 play 须用过去式 played，且西洋乐器 drums 前必须加定冠词 the 并用复数 drums：He played the drums (in the party last night).。官方答案：He played the drums(in the party last night).",
           "handout": {
             "core": "did Jack sing ... last night? + 打架子鼓图 → 一般过去时 He played the drums (in the party last night).",
             "trap": "① 问句有 did 和 last night，动词必须用过去式 played；② play the drums 乐器前必加定冠词 the，且“架子鼓”通常用复数 drums。",
@@ -4060,7 +4060,7 @@ window.JINAN_PAPERS.push({
             "en": "He played the drums.",
             "zh": "他打了架子鼓。",
             "see": "图里一个笑眯眯的男孩坐在全套架子鼓后面，双手举着鼓槌正在敲鼓。",
-            "ask": "A 问 Lily, did Jack sing in the party last night?（莉莉，杰克昨晚在派对上唱歌了吗？），B 先答 No, he didn't.（不，他没唱），接着要说出他昨晚实际做了什么。\n问句里有 did 和 last night（昨晚），说明事情发生在过去，答句要用一般过去时，动词 play 要变成过去式 played。\nJack 是男生，答句用代词 He 指代他，“打架子鼓”是固定搭配 play the drums。",
+            "ask": "A 问 Lily, did Jack sing at the party last night?（莉莉，杰克昨晚在派对上唱歌了吗？），B 先答 No, he didn't.（不，他没唱），接着要说出他昨晚实际做了什么。\n问句里有 did 和 last night（昨晚），说明事情发生在过去，答句要用一般过去时，动词 play 要变成过去式 played。\nJack 是男生，答句用代词 He 指代他，“打架子鼓”是固定搭配 play the drums。",
             "parts": [
               [
                 "He",

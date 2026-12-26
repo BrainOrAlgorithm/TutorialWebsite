@@ -1613,7 +1613,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "B",
-              "text": "understand better of"
+              "text": "understand better"
             },
             {
               "key": "C",
@@ -1627,9 +1627,9 @@ window.JINAN_PAPERS.push({
           "answer": "B",
           "score": 2,
           "knowledgePoint": "词义猜测 · 依托因果前文推断短语含义",
-          "analysis": "定位第 3 段末三句：“When you walk backward, you need to **look more carefully at the things around you** to avoid (避免) accidents. By doing this, **your senses are sharpened (使敏捷)**. As a result, you **become more attuned to** your environment.”。因为你必须更仔细观察周围环境、感官变得更敏锐，所以结果就是你对周围环境感知更清晰、理解更透彻（understand better of）。A（更害怕）、C（更孤独）、D（更感兴趣）均与“感官更敏捷”的因果逻辑不符。官方答案：B。",
+          "analysis": "定位第 3 段末三句：“When you walk backward, you need to **look more carefully at the things around you** to avoid (避免) accidents. By doing this, **your senses are sharpened (使敏捷)**. As a result, you **become more attuned to** your environment.”。因为你必须更仔细观察周围环境、感官变得更敏锐，所以结果就是你对周围环境感知更清晰、理解更透彻（understand better）。A（更害怕）、C（更孤独）、D（更感兴趣）均与“感官更敏捷”的因果逻辑不符。官方答案：B。",
           "handout": {
-            "core": "look more carefully + senses are sharpened → 对环境感知理解更敏锐（understand better of，选 B）。",
+            "core": "look more carefully + senses are sharpened → 对环境感知理解更敏锐（understand better，选 B）。",
             "trap": "抓住因果连接词 As a result，顺着前两句正向感官变化推导词义。",
             "vocab": [
               "avoid v. 避免",

@@ -1772,7 +1772,7 @@ window.JINAN_PAPERS.push({
       "title": "III. 补全对话（36–40 题：济南本土问路——前往长清园博园）",
       "subtitle": "共5小题，每小题1分，满分5分。阅读对话，从每题A、B、C、D四个选项中，选出一个最佳答案完成对话。",
       "type": "mcq",
-      "passage": "A: Excuse me. I'm new here. I'm afraid I get lost. Could you help me?\nB: Of course. ____36____\nA: I'm going to Changqing Garden Expo Park.\nB: You can go along Daxue Road and turn right when you see the supermarket.\nA: ____37____\nB: About half an hour.\nA: Well. ____38____\nB: Yes, bus No. 3 can take you there.\nA: Great. Is there a bus station near here?\nB: Let me see... Oh, the bus station is over there. ____39____\nA: It's very kind of you. Thank you very much.\nB: ____40____",
+      "passage": "A: Excuse me. I'm new here. I'm afraid I got lost. Could you help me?\nB: Of course. ____36____\nA: I'm going to Changqing Garden Expo Park.\nB: You can go along Daxue Road and turn right when you see the supermarket.\nA: ____37____\nB: About half an hour.\nA: Well. ____38____\nB: Yes, bus No. 3 can take you there.\nA: Great. Is there a bus station near here?\nB: Let me see... Oh, the bus station is over there. ____39____\nA: It's very kind of you. Thank you very much.\nB: ____40____",
       "handout": {
         "title": "补全对话专题讲义 · 问路指路高频交际句型速配",
         "corePoints": [
@@ -2004,7 +2004,7 @@ window.JINAN_PAPERS.push({
       "translation": [
         {
           "para": 1,
-          "en": "A: Excuse me. I'm new here. I'm afraid I get lost. Could you help me?",
+          "en": "A: Excuse me. I'm new here. I'm afraid I got lost. Could you help me?",
           "zh": "A：打扰一下。我是新来这里的。恐怕我迷路了。您能帮帮我吗？",
           "words": [
             {

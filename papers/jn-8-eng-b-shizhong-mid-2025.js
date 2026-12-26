@@ -883,7 +883,7 @@ window.JINAN_PAPERS.push({
             },
             {
               "key": "B",
-              "text": "By suggesting AI can introduce new styles better than human's."
+              "text": "By suggesting AI can introduce new styles better than humans."
             },
             {
               "key": "C",
@@ -927,7 +927,7 @@ window.JINAN_PAPERS.push({
         "I remember that every Saturday night Mama would sit down by the kitchen table and count out the money Papa had brought home in the little envelope.",
         "\"For the rent (房租).\" Mama would say, counting out the big silver pieces.",
         "\"For the food.\" Another pile of coins.",
-        "My sister Christine, my brother Nels and me would watch with worry. At last, Papa would ask, \"Is that all?\" Mama would nod, look up and smile. \"Good. We do not have to go to the Bank in the city.\" We were all so proud of Mama's Bank Account (账户). It gave us such a safe feeling. No one else we knew had money in a big bank downtown.",
+        "My sister Christine, my brother Nels and I would watch with worry. At last, Papa would ask, \"Is that all?\" Mama would nod, look up and smile. \"Good. We do not have to go to the Bank in the city.\" We were all so proud of Mama's Bank Account (账户). It gave us such a safe feeling. No one else we knew had money in a big bank downtown.",
         "I remember when the Jensens were put out because they didn't have money to pay for their rent. We children watched the big strange men carry out the furniture, paying no attention to the tears of Mrs. Jensen.",
         "\"Might this, could this, happen to us?\" I asked my parents.",
         "\"We have a Bank Account.\" Mama comforted (安慰) me calmly, and suddenly I would feel safe. Whatever happened, we always knew we still had the Bank to depend upon.",
@@ -1011,7 +1011,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "My sister Christine, my brother Nels and me would watch with worry.",
+          "en": "My sister Christine, my brother Nels and I would watch with worry.",
           "zh": "我的妹妹克里斯汀、哥哥内尔斯和我会担心地看着。",
           "words": [
             {
@@ -2483,7 +2483,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "Completing the Dialogue · Visiting Jinan in Spring",
       "passage": [
         "A: Hi, May. I called you at seven last night but nobody answered. ___46___",
-        "B: I was discussing about visiting Jinan in spring with my friends. I was really excited about it.",
+        "B: I was discussing visiting Jinan in spring with my friends. I was really excited about it.",
         "A: Wow, that's super nice! Jinan is a must to visit in spring.",
         "B: Great! ___47___",
         "A: Sure. You can enjoy the flower shows there, like the show in Baihua Park.",
@@ -2517,7 +2517,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "B: I was discussing about visiting Jinan in spring with my friends. I was really excited about it.",
+          "en": "B: I was discussing visiting Jinan in spring with my friends. I was really excited about it.",
           "zh": "B：我当时正和朋友们讨论春天去济南旅游的事呢。我对此特别兴奋。",
           "words": [
             {

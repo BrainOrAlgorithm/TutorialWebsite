@@ -4031,7 +4031,7 @@ window.JINAN_PAPERS.push({
       "passage": [
         "The year 2050 sounds like a long way off. At that time, what will happen? What changes will they have brought to classrooms? ___71___ See them as follows.",
         "<b>• Interactive wall (互动墙)</b>\nIn traditional classrooms, teachers write on blackboards. ___72___ The difference is that interactive walls can also show what students have written on their own desks. It can encourage them to take part in classroom activities and to be interested in their learning.",
-        "<b>• Holograms (全息图)</b>\n___73___ Most of us learn about the planet from photos in books. But it is hard to imagine and to understand a planet only through the use of flat (平面的) picture. With the help of holograms, students can learn from 3D-images that are projected inside of the classroom.",
+        "<b>• Holograms (全息图)</b>\n___73___ Most of us learn about the planet from photos in books. But it is hard to imagine and to understand a planet only through the use of flat (平面的) pictures. With the help of holograms, students can learn from 3D-images that are projected inside of the classroom.",
         "<b>• Virtual reality (虚拟现实)</b>\n___74___ In 2050, it may provide students with immersive scenes (沉浸式场景). For example, when they learn about a king, they will be able to \"walk\" in his castle. They will not only read about history, but also \"experience\" it.",
         "Technology will play an important role in education in the future. ___75___ Teachers and students' hard work is the most important."
       ],
@@ -4434,7 +4434,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "But it is hard to imagine and to understand a planet only through the use of flat (平面的) picture.",
+          "en": "But it is hard to imagine and to understand a planet only through the use of flat (平面的) pictures.",
           "zh": "但仅靠平面图片很难想象和理解一颗行星。",
           "words": [
             {

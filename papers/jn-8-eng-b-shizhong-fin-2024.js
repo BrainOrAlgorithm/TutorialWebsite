@@ -809,7 +809,7 @@ window.JINAN_PAPERS.push({
           "options": [
             {
               "key": "A",
-              "text": "To introduce us a writer and his books."
+              "text": "To introduce a writer and his books to us."
             },
             {
               "key": "B",

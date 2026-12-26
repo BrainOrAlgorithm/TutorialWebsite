@@ -1232,7 +1232,7 @@ window.JINAN_PAPERS.push({
       "type": "mcq",
       "passage": [
         "My best friend Larry is exceptionally (极其) small. Although his body is small, Larry is big at heart. When some smart mouth calls him Dopey, Sleepy or Bashful, Larry just laughs. Larry loves sports, especially baseball. I remember when he first came to try out for our Little League team. The coach (教练) took one look and shook his head.",
-        "\"No, I'm sorry, but we need big, strong players, not a batboy (球童)!\" Larry just smiled and said. \"Give me a chance to try out. If you still think I'm a weak player, I'll be the best batboy you have ever had!\" The coach looked at him with respect, handed him a bat, and said, \"Okay, it's a deal.\"",
+        "\"No, I'm sorry, but we need big, strong players, not a batboy (球童)!\" Larry just smiled and said, \"Give me a chance to try out. If you still think I'm a weak player, I'll be the best batboy you have ever had!\" The coach looked at him with respect, handed him a bat, and said, \"Okay, it's a deal.\"",
         "We had a winning season, and yesterday was our final game. We were tied (打成平手) with the Comets for the championship (冠军). As their pitcher (投手) Matt passed our bench on the way to the pitcher's mound (投球区土墩), he shouted at Larry, \"Why don't you go back to Snow White where you belong (属于)?\" I heard him and jumped up, ready to give Matt a punch (拳击), when Larry stepped between us. \"Cut it out!\" he yelled, pushing me away from Matt. \"I can fight for myself.\"",
         "Thanks to Larry, we beat them and became the champion (冠军). We took turns putting Larry on our shoulders and marching (行进) around the field. When we passed Matt, Larry said, \"Put me down for a minute.\" He walked over to Matt, with his hand wide open again for the handshake that Matt had refused earlier. \"It was a good game,\" Larry said, \"and you came close to winning it.\"",
         "Matt looked at Larry for what seemed like a long time, but finally Matt took Larry's hand and shook it. \"You may be a shrimp,\" he said, \"but you're no chicken. You deserved (值得) to win.\" I was proud to have Larry as a friend. Like I said, he's really big at heart."
@@ -1313,7 +1313,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "\"No, I'm sorry, but we need big, strong players, not a batboy (球童)!\" Larry just smiled and said. \"Give me a chance to try out.",
+          "en": "\"No, I'm sorry, but we need big, strong players, not a batboy (球童)!\" Larry just smiled and said, \"Give me a chance to try out.",
           "zh": "“不行，抱歉，我们需要高大强壮的队员，而不是球童！”拉里只是笑着说：“给我一次试训的机会吧。",
           "words": [
             {

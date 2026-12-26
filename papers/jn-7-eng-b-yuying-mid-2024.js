@@ -502,13 +502,13 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "b. Not really. I like to listen to music and relax.",
-          "zh": "/ b. 不算充足，我喜欢听音乐放松。",
+          "zh": "b. 不算充足，我喜欢听音乐放松。",
           "words": []
         },
         {
           "para": 2,
           "en": "c. Not really. I usually draw and paint in my free time.",
-          "zh": "/ c. 不算充足，我空闲时通常画画和涂色。",
+          "zh": "c. 不算充足，我空闲时通常画画和涂色。",
           "words": [
             {
               "w": "in one's free time",
@@ -520,7 +520,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 2,
           "en": "d. Never. I like to read books and exercise my mind.",
-          "zh": "/ d. 从不锻炼，我喜欢读书并锻炼思维。",
+          "zh": "d. 从不锻炼，我喜欢读书并锻炼思维。",
           "words": [
             {
               "w": "mind",
@@ -544,7 +544,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "a. P.E. I like to be <u>active</u>. b.",
+          "en": "a. P.E. I like to be <u>active</u>.",
           "zh": "a. 体育，我喜欢保持活跃。",
           "words": [
             {
@@ -556,8 +556,8 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Music. I like to play an instrument (乐器). c.",
-          "zh": "/ b. 音乐，我喜欢演奏乐器。",
+          "en": "b. Music. I like to play an instrument (乐器).",
+          "zh": "b. 音乐，我喜欢演奏乐器。",
           "words": [
             {
               "w": "instrument",
@@ -568,14 +568,14 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "Art. I love to draw and paint. d.",
-          "zh": "/ c. 美术，我很喜欢画画和涂色。",
+          "en": "c. Art. I love to draw and paint.",
+          "zh": "c. 美术，我很喜欢画画和涂色。",
           "words": []
         },
         {
           "para": 3,
-          "en": "English and Chinese. I enjoy reading and writing.",
-          "zh": "/ d. 英语和语文，我喜欢阅读和写作。",
+          "en": "d. English and Chinese. I enjoy reading and writing.",
+          "zh": "d. 英语和语文，我喜欢阅读和写作。",
           "words": []
         },
         {
@@ -611,19 +611,19 @@ window.JINAN_PAPERS.push({
         {
           "para": 4,
           "en": "b. I stay in my room and listen to music or play an instrument.",
-          "zh": "/ b. 我待在房间里听音乐或演奏乐器。",
+          "zh": "b. 我待在房间里听音乐或演奏乐器。",
           "words": []
         },
         {
           "para": 4,
           "en": "c. I paint or draw a picture.",
-          "zh": "/ c. 我画一幅画。",
+          "zh": "c. 我画一幅画。",
           "words": []
         },
         {
           "para": 4,
           "en": "d. I read a book or write a story.",
-          "zh": "/ d. 我读一本书或写一个故事。",
+          "zh": "d. 我读一本书或写一个故事。",
           "words": []
         },
         {
@@ -642,7 +642,7 @@ window.JINAN_PAPERS.push({
         {
           "para": 5,
           "en": "a. Running shoes. I can't go anywhere without <u>them</u>. b. A music player. I can't live without music. c. Some paper and a pencil. I can draw on the way. d. A good book. I will be bored without a book.",
-          "zh": "a. 跑鞋，没有它们我哪儿也去不了。/ b. 一台音乐播放器，没有音乐我活不了。/ c. 一些纸和一支铅笔，我可以在路上画画。/ d. 一本好书，没有书我会觉得无聊。（注：原卷扫描件此处将 book 误印为 luck）",
+          "zh": "a. 跑鞋，没有它们我哪儿也去不了。/ b. 一台音乐播放器，没有音乐我活不了。/ c. 一些纸和一支铅笔，我可以在路上画画。/ d. 一本好书，没有书我会觉得无聊。",
           "words": [
             {
               "w": "without",

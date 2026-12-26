@@ -2135,7 +2135,7 @@ window.JINAN_PAPERS.push({
         "Teens will have a duty on caring for the environment. However, according to a new study, teens' low interest in nature may be something we should worry about.",
         "The study finds that teenagers' interest in nature <b><u>wanes</u></b>. Researchers asked 1,269 students, aged 8 to 14, to take part in an online survey across four weeks in March 2021. The questions were to help researchers tell how much the kids' interest is in nature. The findings show that for children aged 8 to 11, one out of two felt very close to nature. However, in the older age group, only one in five felt the same closeness.",
         "How did this happen? Natural reasons, such as the beginning of puberty (青春期) and hormonal changes, could lead to teens' changing interests. Experts note other reasons could include teens' activities, such as sports and spending time with friends, which could take more of teens' attention. And of course, computers and technology also take their attention.",
-        "The effects (影响) of nature on our health are too many to be told. The findings said that spending time in parks, forests and other green spaces as a child lowered the risk of developing a number of health problems. Kids' interest in nature is not just good for themselves, but to others, and the world as a whole.",
+        "The effects (影响) of nature on our health are too many to be told. The findings said that spending time in parks, forests and other green spaces as a child lowered the risk of developing a number of health problems. Kids' interest in nature is not just good for themselves, but for others, and the world as a whole.",
         "So it is important to help kids keep an interest in nature. There are many ways that parents can play a part. You can encourage kids to spend time outdoors doing fun activities or visit places that focus on the beauty of nature. You can also set an example for your teens. Recycling and volunteering to help clean up the community show that you are interested in protecting the environment, and that will influence teens as well."
       ],
       "handout": {
@@ -2308,9 +2308,9 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "段落主旨概括 · 综合全段益处论述",
-          "analysis": "通读第四段三句话：先说自然对人类健康的积极影响数不胜数，接着说明童年亲近公园、森林等绿地能降低患多种健康问题的风险，末句总结“**Kids' interest in nature is not just good for themselves, but to others, and the world as a whole.**”（孩子对自然的兴趣不仅有益于自己，也有益于他人和整个世界）。整段集中说明为什么孩子对自然的兴趣大有裨益，对应 D 项。B 项丢掉了核心健康与“对孩子自身有益”的内容。官方答案：D。",
+          "analysis": "通读第四段三句话：先说自然对人类健康的积极影响数不胜数，接着说明童年亲近公园、森林等绿地能降低患多种健康问题的风险，末句总结“**Kids' interest in nature is not just good for themselves, but for others, and the world as a whole.**”（孩子对自然的兴趣不仅有益于自己，也有益于他人和整个世界）。整段集中说明为什么孩子对自然的兴趣大有裨益，对应 D 项。B 项丢掉了核心健康与“对孩子自身有益”的内容。官方答案：D。",
           "handout": {
-            "core": "亲近自然降低患病风险 + 末句 not just good for themselves, but to others, and the world → D。",
+            "core": "亲近自然降低患病风险 + 末句 not just good for themselves, but for others, and the world → D。",
             "trap": "B 项只提到 on the world，忽略了段中重点论述的对儿童自身健康的好处（health problems / good for themselves）。",
             "vocab": [
               "lower the risk of 降低……的风险",
@@ -2502,7 +2502,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Kids' interest in nature is not just good for themselves, but to others, and the world as a whole.",
+          "en": "Kids' interest in nature is not just good for themselves, but for others, and the world as a whole.",
           "zh": "孩子们对自然的兴趣不仅对他们自己有益，也惠及他人和整个世界。",
           "words": [
             {
@@ -3285,7 +3285,7 @@ window.JINAN_PAPERS.push({
       "passage": [
         "Once there was a big fat frog (青蛙) and a little frog. They were jumping along together ____51____ they jumped into a pail of fresh milk. They swam for hours and hours hoping to get out of the pail, but ____52____. Death seemed to be near.",
         "The big frog was very ____53____. \"Why keep trying what we can't? I can't swim anymore,\" he said.",
-        "\"Keep on! Keep on!\" the little frog said, who was still swimming around the pail. ____54____ they went on for a while. But the big frog found it was no ____55____. \"Little brother, we'd ____56____,\" he said. And so he did.",
+        "\"Keep on! Keep on!\" the little frog said, who was still swimming around the pail. ____54____ they went on for a while. But the big frog found it was no ____55____. \"Little brother, we'd better better ____56____,\" he said. And so he did.",
         "Now only the little frog was ____57____. He thought to himself, \"Well, to give up is to die, so I will keep swimming.\" Two more hours passed and the little frog was ____58____ tired to move for another minute. But he thought of his dead friend, \"To give up is to be meat for someone's table, so I'll keep jumping on until I ____59____—if death is to come—but I will not ____60____ trying—where there is life, there is ____61____.\"",
         "Making up his mind, the ____62____ frog kept on swimming around and around the pail, making the milk into white waves (波). After a while, just as he was about to drown (淹死), he suddenly felt something ____63____ under him. ____64____ his surprise, he found that he was resting on a piece of butter which he had made by swimming! So the little frog jumped out of the milk pail ____65____. He won his freedom."
       ],
@@ -3528,7 +3528,7 @@ window.JINAN_PAPERS.push({
           "analysis": "大青蛙觉得白费力气，对小青蛙说“小老弟，咱们还是____吧”，说完便真的这么做了（And so he did）。紧接着下一段开头两次出现原词复现：“Well, to **give up** is to die...”“To **give up** is to be meat...”。故此处为 give up（放弃）。fall over（绊倒）、take down（拆掉/记下）、work out（解决/锻炼）均不符。官方答案：A。",
           "handout": {
             "core": "后段两次原词复现 to give up is to die → give up（A）。",
-            "trap": "注意 we'd 此处为 we would（表委婉提议）或口语省去 better 的缩略，重点据语境和原词复现锁定 give up。"
+            "trap": "we'd better 是 we had better 的缩写，后面直接加动词原形，意思是“我们最好……”。后面两次出现 to give up，说明这里也是 give up。"
           },
           "optionsZh": {
             "A": "放弃",
@@ -3979,7 +3979,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "\"Little brother, we'd [[56|give up]],\" he said.",
+          "en": "\"Little brother, we'd better [[56|give up]],\" he said.",
           "zh": "“小老弟，咱们还是放弃吧。”他说。",
           "words": []
         },

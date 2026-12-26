@@ -2093,7 +2093,7 @@ window.JINAN_PAPERS.push({
       "subtitle": "共5小题，每小题2分，满分10分。阅读下列材料，从每题A、B、C、D四个选项中，选出一个能回答所提问题或完成所给句子的最佳答案。",
       "type": "mcq",
       "passageTitle": "Why Do I Go Running?",
-      "passage": "I'm the father of a five-year-old boy. We live in England. \"Daddy, where are you going?\" Dave asks me when I am putting on my running shoes on a cold Sunday morning. \"Go running.\" I say. \"Why?\" He asks me in surprise. He is only five but it is a question that I can't easily answer. I often ask myself, \"Joe, why do you go running?\" I don't know, but something lets me go. So I say to Dave, \"Something lets me go.\"\n\nThe truth is that just before you run, it's still difficult to explain to someone why you run. Of course, some people run to lose weight or to be healthy, and these are good reasons.\n\nRunning is difficult. You need to persist (坚持). Running is also easy to do. It's cheap and you can do it whenever you want. There are more than two million people running in England at least once a week. I'm one of these two million runners. I run five kilometers every morning. I go running not to lose weight or to be healthy. After my busy work, I usually go out to run, and I think it is the most wonderful time in a day. I love running and I will keep running. I hope more people love to run every day.",
+      "passage": "I'm the father of a five-year-old boy. We live in England. \"Daddy, where are you going?\" Dave asks me when I am putting on my running shoes on a cold Sunday morning. \"Go running,\" I say. \"Why?\" He asks me in surprise. He is only five but it is a question that I can't easily answer. I often ask myself, \"Joe, why do you go running?\" I don't know, but something lets me go. So I say to Dave, \"Something lets me go.\"\n\nThe truth is that just before you run, it's still difficult to explain to someone why you run. Of course, some people run to lose weight or to be healthy, and these are good reasons.\n\nRunning is difficult. You need to persist (坚持). Running is also easy to do. It's cheap and you can do it whenever you want. There are more than two million people running in England at least once a week. I'm one of these two million runners. I run five kilometers every morning. I go running not to lose weight or to be healthy. After my busy work, I usually go out to run, and I think it is the most wonderful time in a day. I love running and I will keep running. I hope more people love to run every day.",
       "handout": {
         "title": "阅读 A 篇讲义 · 人物关系理顺与细节正误排除",
         "corePoints": [
@@ -2137,7 +2137,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "\"Go running.\" I say.",
+          "en": "\"Go running,\" I say.",
           "zh": "“去跑步。”我说。",
           "words": []
         },

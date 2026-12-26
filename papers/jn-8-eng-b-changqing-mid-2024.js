@@ -364,7 +364,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "细节理解 · 定位第1段人物动作（a passenger tried to stop her）",
-          "analysis": "定位第 1 段第 1 句：“A viral (爆红) video showing a school girl first argued with and kicked (踢) her mother and then **a passenger tried to stop her**.”（一段爆红视频显示，一名女学生先是和妈妈争吵并踢打妈妈，随后一名乘客试图制止她）。直接对应 C 项。A 地铁工作人员、B 警察均未提及，D 她的妈妈只是站在原地并未制止。官方答案：C。",
+          "analysis": "定位第 1 段第 1 句：“A viral (爆红) video showed a school girl first argued with and kicked (踢) her mother and then **a passenger tried to stop her**.”（一段爆红视频显示，一名女学生先是和妈妈争吵并踢打妈妈，随后一名乘客试图制止她）。直接对应 C 项。A 地铁工作人员、B 警察均未提及，D 她的妈妈只是站在原地并未制止。官方答案：C。",
           "handout": {
             "core": "第 1 段原文：and then a passenger tried to stop her → 选 C。",
             "trap": "第 3 段写妈妈只是站在那里（just stood there），并没有制止女孩，不要误选 D。",
@@ -408,7 +408,7 @@ window.JINAN_PAPERS.push({
           "knowledgePoint": "细节理解 · 定位首段视频核心事件（argued with and kicked her mother）",
           "analysis": "定位第 1 段首句：“A viral (爆红) video showing **a school girl first argued with and kicked (踢) her mother**...”（视频拍到一名女学生和妈妈争吵并踢打妈妈），与 D 项完全一致。A 项丢包、B 项与乘客打架均与原文不符；C 项错在是母女俩“坐错了地铁（took the wrong subway）”，而非地铁停错站。官方答案：D。",
           "handout": {
-            "core": "首句 video showing a school girl first argued with and kicked her mother → 选 D。",
+            "core": "首句 video showed a school girl first argued with and kicked her mother → 选 D。",
             "trap": "注意 C 项偷换概念：是母女坐错地铁，不是地铁停错站。",
             "vocab": [
               "viral adj. 爆红的；迅速传播的",
@@ -561,7 +561,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "A viral (爆红) video showing a school girl first argued with and kicked (踢) her mother and then a passenger tried to stop her.",
+          "en": "A viral (爆红) video showed a school girl first argued with and kicked (踢) her mother and then a passenger tried to stop her.",
           "zh": "一段爆红网络的视频显示，一名女学生先是和妈妈争吵并踢了妈妈，随后一名乘客试图制止她。",
           "words": [
             {
@@ -743,7 +743,7 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passage": [
-        "A viral (爆红) video showing a school girl first argued with and kicked (踢) her mother and then a passenger tried to stop her. This video has started an online discussion about children's upbringing (教养).",
+        "A viral (爆红) video showed a school girl first argued with and kicked (踢) her mother and then a passenger tried to stop her. This video has started an online discussion about children's upbringing (教养).",
         "It all started when the woman and her daughter took the wrong subway. They got off at a station after realizing that. Then the girl began to argue with her mother, though the mother was carrying their bags, the girl offering little or no help. During the argument, the girl kicked her mother six times.",
         "When the girl kicked her mother, the mother just stood there. And she wasn't angry with her daughter for kicking her at all.",
         "Parents are responsible (负责的) for telling children what is impolite and can't be accepted. Only by pointing out their small mistakes can parents stop them from making bigger ones.",
@@ -1283,7 +1283,7 @@ window.JINAN_PAPERS.push({
           "answer": "D",
           "score": 2,
           "knowledgePoint": "细节理解 · 定位第3段太空垃圾的危害（break satellites / dangerous to astronauts / crash）",
-          "analysis": "定位第 3 段：“even a very small piece can **break important satellites or become dangerous to astronauts**. If the smallest piece of rubbish **crashed (碰撞) a spaceship**, something would go wrong.”（哪怕极小的碎片也会撞坏重要卫星或危及宇航员安全，撞上飞船就会出故障）。这正对应 D 项：它可能撞上其他航天器并造成损毁或人员伤亡。A 项是解决措施而非危害，B、C 两项文中均未提及。官方答案：D。",
+          "analysis": "定位第 3 段：“even a very small piece can **break important satellites or become dangerous to astronauts**. If the smallest piece of rubbish **crashed (碰撞) into a spaceship**, something would go wrong.”（哪怕极小的碎片也会撞坏重要卫星或危及宇航员安全，撞上飞船就会出故障）。这正对应 D 项：它可能撞上其他航天器并造成损毁或人员伤亡。A 项是解决措施而非危害，B、C 两项文中均未提及。官方答案：D。",
           "handout": {
             "core": "第 3 段 break important satellites / become dangerous to astronauts / crashed into a spaceship → 选 D。",
             "trap": "不要混淆第 5 段的清理手段（burn up in the atmosphere）与太空垃圾造成危害的原因。",
@@ -1510,7 +1510,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 3,
-          "en": "If the smallest piece of rubbish crashed (碰撞) a spaceship, something would go wrong.",
+          "en": "If the smallest piece of rubbish crashed (碰撞) into a spaceship, something would go wrong.",
           "zh": "即使最小的一块垃圾撞上宇宙飞船，也会出故障。",
           "words": [
             {
@@ -1651,7 +1651,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 8,
-          "en": "The longer we leave the problem, the bigger it will become.\" he says.",
+          "en": "The longer we leave the problem, the bigger it will become,\" he says.",
           "zh": "我们把这个问题搁置得越久，它就会变得越严重。”他说道。",
           "words": []
         }
@@ -1659,12 +1659,12 @@ window.JINAN_PAPERS.push({
       "passage": [
         "Many people know that rubbish is a big problem on the planet Earth. What many people don't know is that rubbish has become a problem in outer space too.",
         "According to BBC News, there are more than 22,000 pieces of space rubbish around the Earth. And <u>these</u> are just the things that we can see from the Earth. There are also millions of smaller pieces of rubbish that we can't see.",
-        "Things, like bits of old spaceships or satellites (卫星), move around the planet so fast that even a very small piece can break important satellites or become dangerous to astronauts. If the smallest piece of rubbish crashed (碰撞) a spaceship, something would go wrong.",
+        "Things, like bits of old spaceships or satellites (卫星), move around the planet so fast that even a very small piece can break important satellites or become dangerous to astronauts. If the smallest piece of rubbish crashed (碰撞) into a spaceship, something would go wrong.",
         "To make things worse, when two things in space crash, they break into many smaller pieces. For example, when a US satellite crashed into an old Russian rocket in 2009, it broke into more than 2,000 pieces, increasing the amount of space rubbish.",
         "To make space rubbish less, countries have agreed that all new space tools can only stay in space for 25 years at most. Each tool must be built to fall safely into the Earth's atmosphere (大气层) after that time. In the upper parts of the atmosphere, it will burn up.",
         "Many scientists also suggest different ways to clean up space rubbish. In England, scientists are testing a special net that can be sent into space. The net catches the rubbish and then pulls it into the Earth's atmosphere to burn up. The Germans are building robots that can collect pieces of space rubbish and bring them back to the Earth to make it safe.",
         "\"The problem is becoming more difficult because we're sending more things into space to help people use their mobile phones and computers,\" says Marco Castronuovo, an Italian space researcher.",
-        "\"The time to act is now. The longer we leave the problem, the bigger it will become.\" he says."
+        "\"The time to act is now. The longer we leave the problem, the bigger it will become,\" he says."
       ]
     },
     {
@@ -3330,7 +3330,7 @@ window.JINAN_PAPERS.push({
         {
           "id": "70",
           "num": 70,
-          "stem": "They were both wet because they don't have ______ umbrella.",
+          "stem": "They were both wet because they didn't have ______ umbrella.",
           "answer": "an",
           "accept": [
             "an"
@@ -3526,7 +3526,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "They were both wet because they don't have [[70|an]] umbrella.",
+          "en": "They were both wet because they didn't have [[70|an]] umbrella.",
           "zh": "她们俩都淋湿了，因为没有雨伞。",
           "words": [
             {
@@ -3629,7 +3629,7 @@ window.JINAN_PAPERS.push({
       ],
       "passage": [
         "If an old man suddenly falls down in front of you, will you help him? Most of us would choose to help him (66) ______ we know it's the right thing to do. But others might refuse (67) ______ (do) so. In my opinion, we should not only think about (68) ______ (we) but others as well.",
-        "I've had an experience like this before. I saw a woman walking with a baby in her arms while it (69) ______ (rain) heavily. They were both wet because they don't have (70) ______ umbrella. I held out my umbrella for them (71) ______ (quick). I walked several miles with them till they got home. The woman thanked me a lot for what I (72) ______ (do) for her. At that moment, I had such a strong feeling of satisfaction. Offering help to people (73) ______ trouble can make them feel really warm. And perhaps one day we'll become the one who needs help. So why don't we just reach out a helpful hand whenever we can. The more we trust and help each other, the (74) ______ (good) our world will be.",
+        "I've had an experience like this before. I saw a woman walking with a baby in her arms while it (69) ______ (rain) heavily. They were both wet because they didn't have (70) ______ umbrella. I held out my umbrella for them (71) ______ (quick). I walked several miles with them till they got home. The woman thanked me a lot for what I (72) ______ (do) for her. At that moment, I had such a strong feeling of satisfaction. Offering help to people (73) ______ trouble can make them feel really warm. And perhaps one day we'll become the one who needs help. So why don't we just reach out a helpful hand whenever we can. The more we trust and help each other, the (74) ______ (good) our world will be.",
         "It's high time for us to show our (75) ______ (kind) to others."
       ]
     },

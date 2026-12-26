@@ -2678,7 +2678,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 1,
-          "en": "People in China like eating dumplings not only (不仅) [[48|because]] they are delicious but also (而且) they carry special meanings.",
+          "en": "People in China like eating dumplings not only (不仅) [[48|because]] they are delicious but also (而且) because they carry special meanings.",
           "zh": "中国人喜欢吃饺子不仅因为它们美味，而且因为它们承载着特殊的寓意。",
           "words": [
             {
@@ -2902,7 +2902,7 @@ window.JINAN_PAPERS.push({
         }
       ],
       "passage": [
-        "Chinese dumplings, or <i>jiaozi</i>, are a traditional Chinese food with a long history. People in China like eating dumplings not only (不仅) ___48___ they are delicious but also (而且) they carry special meanings.",
+        "Chinese dumplings, or <i>jiaozi</i>, are a traditional Chinese food with a long history. People in China like eating dumplings not only (不仅) ___48___ they are delicious but also (而且) because they carry special meanings.",
         "Dumplings are a symbol of wealth (财富) because they look like <i>yuanbao</i>, an ancient Chinese currency (货币). There are ___49___ kinds of dumplings like beef and carrot dumplings, mutton and onion dumplings, and so on. They are very popular among Chinese people and even loved by people around the world. Of all the types of dumplings, celery (芹菜) and cabbage dumplings are especially popular. There are many ___50___ for this. One reason is that the Chinese word for \"celery\" sounds similar to the words for \"hard-working\" and \"rich\", while the word for \"cabbage\" ___51___ like the words for \"a hundred\" and \"rich\". This is why Chinese people often eat dumplings at the start of the new year—they ___52___ to have lots of money in the coming year.",
         "Time changes, but the tradition of eating dumplings stays the same. Chinese people would always like to enjoy a hot bowl of dumplings with family love and good ___53___. On the night before Chinese New Year, all the family members often make dumplings ___54___. It is a happy time for everyone. While making dumplings, they talk, laugh, and share stories, which makes the activity even more interesting. Sometimes, they put coins (硬币) in some of the dumplings. People believe that they will be very lucky in the new year if they can eat the ___55___ ones."
       ]

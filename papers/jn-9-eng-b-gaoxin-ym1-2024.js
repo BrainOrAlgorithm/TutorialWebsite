@@ -517,7 +517,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "细节理解 · 对比国内外拔河队人数与性别规定（eight men for each team）",
-          "analysis": "定位第 2 段第 4、5 句：“But in other countries, their tug-of-war match is a little different from ours. They have eight men for each team, while we may have the match between two sides with equal (相等的) number of men or women players.”可见在其他国家，每支拔河队由 8 名男性队员组成（eight men players），对应 C 项。A 项把我国的 men or women players 杂糅到其他国家；D 项与 a little different from ours 相反。参考答案：C。",
+          "analysis": "定位第 2 段第 4、5 句：“But in other countries, their tug-of-war match is a little different from ours. They have eight men for each team, while we may have the match between two sides with an equal (相等的) number of men or women players.”可见在其他国家，每支拔河队由 8 名男性队员组成（eight men players），对应 C 项。A 项把我国的 men or women players 杂糅到其他国家；D 项与 a little different from ours 相反。参考答案：C。",
           "handout": {
             "core": "定位第 2 段 They have eight men for each team → has eight men players（选 C）。",
             "trap": "看清 while（而）前后的对比对象：前句 They（其他国家）是 eight men；后句 we（中国）才可以是人数相等的男队员或女队员，别被 A 项混淆。",
@@ -750,7 +750,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "They have eight men for each team, while we may have the match between two sides with equal (相等的) number of men or women players.",
+          "en": "They have eight men for each team, while we may have the match between two sides with an equal (相等的) number of men or women players.",
           "zh": "他们每支队伍有八名男队员，而我们则可以由人数相等的男队员或女队员分两队进行比赛。",
           "words": [
             {
@@ -847,7 +847,7 @@ window.JINAN_PAPERS.push({
       ],
       "passage": [
         "Every spring, there are sports meets at many middle schools. When students on the playground crowd into (涌入) a circle and shout loudly, \"One, two, one, two.\" Do you know what game it is? It is tug of war.",
-        "Tug of war is a team sport between two teams at each end of a rope (绳). It first came into being in China 2,400 years ago. It is very popular in China and many other countries. But in other countries, their tug-of-war match is a little different from ours. They have eight men for each team, while we may have the match between two sides with equal (相等的) number of men or women players. Of course, they are usually tall, strong and heavy.",
+        "Tug of war is a team sport between two teams at each end of a rope (绳). It first came into being in China 2,400 years ago. It is very popular in China and many other countries. But in other countries, their tug-of-war match is a little different from ours. They have eight men for each team, while we may have the match between two sides with an equal (相等的) number of men or women players. Of course, they are usually tall, strong and heavy.",
         "For a tug-of-war match, we need a long thick rope. Each team stands at one end of the rope, holding it. There's a white line in the middle of the field. Then they try to pull (拉) the center of the rope to each of their own sides. The winning team is the one that pulls the other over the line.",
         "Tug of war was once an Olympic sporting event. It lasted until 1920. Though it isn't an Olympic sport now, people in many countries like playing it very much."
       ]
@@ -1404,7 +1404,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "38",
-          "stem": "Which of the following person will people be most likely to trust?",
+          "stem": "Which of the following people will people be most likely to trust?",
           "stemZh": "人们最有可能信任下列哪一种人？",
           "options": [
             {

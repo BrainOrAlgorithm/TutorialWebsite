@@ -1176,7 +1176,7 @@ window.JINAN_PAPERS.push({
       "questions": [
         {
           "id": "31",
-          "stem": "What can not the blue light from your screens cause?",
+          "stem": "What can the blue light from your screens not cause?",
           "options": [
             {
               "key": "A",
@@ -1390,7 +1390,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "D · China Braille Library (CBL)",
       "passage": [
         "If you have never been to China Braille (盲文) Library (CBL), you cannot imagine what it is like.",
-        "It is open to the 17 million blind people in China. The borrowers can make phone calls or send WeChat messages or emails (电子邮件) to the library, asking for the books they are looking for. The library then finds out these books, puts them into the mailing bag, fills in the address (地址) of the borrower on the other side of the card and waits for a postman to pick up the bag. Whenever the borrower finishes reading, he or she needs to put the books back into the bag, turn the address card around and put it into a postbox so that the books can be returned to the library. It is quite convenient (方便的) for blind people to borrow and return books.",
+        "It is open to the 17 million blind people in China. The borrowers can make phone calls or send WeChat messages or emails (电子邮件) to the library, asking for the books they are looking for. The library then finds these books, puts them into the mailing bag, fills in the address (地址) of the borrower on the other side of the card and waits for a postman to pick up the bag. Whenever the borrower finishes reading, he or she needs to put the books back into the bag, turn the address card around and put it into a postbox so that the books can be returned to the library. It is quite convenient (方便的) for blind people to borrow and return books.",
         "On the third floor, there are several big reading rooms with large windows. On the fifth floor, there is a museum. At the door, one can borrow earphones (耳机) to listen to recorded voices of guides who will take the listener all the way, from the historical wonders of ancient China to the history of Traditional Chinese Medicine, and ancient technological achievements.",
         "CBL also has a 20-square-meter room called \"Try Darkness\". Here all the lights are turned off and the door is fully closed not to let in any light so there is nothing but darkness in this room. It helps people understand how a blind person feels. Although it takes just about 10 minutes, it feels like an hour-long journey."
       ],
@@ -1456,7 +1456,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "The library then finds out these books, puts them into the mailing bag, fills in the address (地址) of the borrower on the other side of the card and waits for a postman to pick up the bag.",
+          "en": "The library then finds these books, puts them into the mailing bag, fills in the address (地址) of the borrower on the other side of the card and waits for a postman to pick up the bag.",
           "zh": "随后，图书馆会找出这些书，把它们放进邮寄袋，在卡片另一面填好借阅者的地址，并等待邮递员上门取走邮袋。",
           "words": [
             {
@@ -1637,7 +1637,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "37",
-          "stem": "What does the borrower need to do when finishing reading?\n①find out these books.    ②put the card into a postbox.\n③turn the address card around.    ④put the books back into the bag.\n⑤wait for a postman to pick up the bag.    ⑥fill in the address of the borrower.",
+          "stem": "What does the borrower need to do when finishing reading?\n①find these books.    ②put the card into a postbox.\n③turn the address card around.    ④put the books back into the bag.\n⑤wait for a postman to pick up the bag.    ⑥fill in the address of the borrower.",
           "options": [
             {
               "key": "A",
@@ -3480,8 +3480,8 @@ window.JINAN_PAPERS.push({
         "\"Your baby can live in it,\" said her mother.",
         "Lisa seemed (69) ______ (understand), \"Oh, I see. After my baby dies, my baby's baby can live on in!\" She felt a sense of relief as her mother forced a smile.",
         "Lisa grew (70) ______ (happy) as if she had forgotten this subject. At five, she continued that talk. One night, she asked her mother in bed, \"Where will people go after they die?\"",
-        "\"All of (71) ______ (they) will go to the heaven.\"",
-        "\"Mom, after you die, you'll go to the heaven. And after I die, I'll go to the heaven, too. We'll both become white (72) ______ (cloud), and we'll play in the sky together!\"",
+        "\"All of (71) ______ (they) will go to heaven.\"",
+        "\"Mom, after you die, you'll go to heaven. And after I die, I'll go to heaven, too. We'll both become white (72) ______ (cloud), and we'll play in the sky together!\"",
         "\"But (73) ______ can you find me?\"",
         "\"I will knock at one cloud after another, asking, 'Are you my mom?'. If you hear my voice, you will find me!\"",
         "\"Oh, that's good...\" her mother didn't know what to say. But the little girl went (74) ______ saying, \"Mom, or, I'll become a white cloud and you may become the sky. If so, I'll rush into your arms as soon as I (75) ______ (get) up there!\"",
@@ -3654,7 +3654,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 6,
-          "en": "\"All of [[71|them]] will go to the heaven.\"",
+          "en": "\"All of [[71|them]] will go to heaven.\"",
           "zh": "“他们全都会去天堂。”",
           "words": [
             {
@@ -3666,13 +3666,13 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 7,
-          "en": "\"Mom, after you die, you'll go to the heaven.",
+          "en": "\"Mom, after you die, you'll go to heaven.",
           "zh": "“妈妈，等你去世后，你会去天堂。",
           "words": []
         },
         {
           "para": 7,
-          "en": "And after I die, I'll go to the heaven, too.",
+          "en": "And after I die, I'll go to heaven, too.",
           "zh": "等我去世后，我也会去天堂。",
           "words": []
         },
@@ -3886,7 +3886,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "71",
-          "stem": "\"All of ______ (they) will go to the heaven.\"",
+          "stem": "\"All of ______ (they) will go to heaven.\"",
           "answer": "them",
           "accept": [
             "them"

@@ -871,7 +871,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "C · How the Teenage Brain Grows Up",
       "passage": [
         "When you were a teenager, did you do wild, even dangerous things? It was thought to be the “foolishness of youth”. Now scientists have discovered a new idea of why teens act that way.",
-        "Recently, scientists discovered that our brains are far from fully developed though they are almost at their full size at the age of six. Only during adolescence(青春期) do our brains truly “grow up”. During this time, they go through great changes until age twenty-five. But a still developing brain isn’t good at dealing with such kind of situation. That <b><u>contributes to</u></b> some bad results.",
+        "Recently, scientists discovered that our brains are far from fully developed though they are almost at their full size at the age of six. Only during adolescence(青春期) do our brains truly “grow up”. During this time, they go through great changes until age twenty-five. But a still developing brain isn’t good at dealing with this kind of situation. That <b><u>contributes to</u></b> some bad results.",
         "As brain scientist B. J. Casey points out, the teen’s brain inspires(激发) such behavior in order to help teens prepare for adult life. The brain does this by changing the way teens measure risk and reward. When teens think about rewards, their brains give out the chemicals that create more pleasure than an adult brain would. This makes teens feel the excitement of new experiences more keenly(敏锐地) than adults do. Their brains are really fast.",
         "Research also found it makes social connections seem especially rewarding. So they suggest that teens should make new friends. Teens are also encouraged to have a wide circle of friends, which may make them more successful in life. Unluckily, it can sometimes lead teens to make bad decisions. However, it also means teens are less afraid to try new things or to be independent. The scientists’ findings suggest that the impulses(冲动行事) of the teen brain can help teens leave their parents’ care and live their own lives successfully."
       ],
@@ -949,7 +949,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 2,
-          "en": "But a still developing brain isn’t good at dealing with such kind of situation. That <u>contributes to</u> some bad results.",
+          "en": "But a still developing brain isn’t good at dealing with this kind of situation. That <u>contributes to</u> some bad results.",
           "zh": "然而，尚在发育中的大脑并不擅长应对这类情况，这就导致了一些不良后果。",
           "words": [
             {
@@ -1167,7 +1167,7 @@ window.JINAN_PAPERS.push({
           "answer": "C",
           "score": 2,
           "knowledgePoint": "词义猜测 · 前后因果逻辑（contribute to = cause / lead to）",
-          "analysis": "联系第二段末两句：前句指出“尚在发育中的大脑不擅长处理这种剧烈变化（isn't good at dealing with such kind of situation）”，紧接说 <b>That contributes to some bad results.</b>（这会……一些不好的结果）。结合因果关系可知，不擅长应对变化自然会<b>导致、引发（Cause）</b>不良后果。Reduce（减少）、Recover（恢复）、Finish（完成）均不符合句意。答案：C。",
+          "analysis": "联系第二段末两句：前句指出“尚在发育中的大脑不擅长处理这种剧烈变化（isn't good at dealing with this kind of situation）”，紧接说 <b>That contributes to some bad results.</b>（这会……一些不好的结果）。结合因果关系可知，不擅长应对变化自然会<b>导致、引发（Cause）</b>不良后果。Reduce（减少）、Recover（恢复）、Finish（完成）均不符合句意。答案：C。",
           "handout": {
             "core": "不擅长应对变化 → 导致/促成（contribute to = cause）不好的结果（C）。",
             "trap": "contribute to 既可表示积极的“为……作贡献”，在搭配 bad results 等中性/消极宾语时也常表示“导致；造成”。",
@@ -1331,7 +1331,7 @@ window.JINAN_PAPERS.push({
         "We often find that weekends and holidays feel so short while classes and work feel so long. Actually, though, we know that this is not true. But we still wonder where that strange feeling comes from.",
         "In fact, this is one of the ways that we’re tricked by time, according to the website All That Is Interesting. The website lists several wrong impressions we often have about time. Let’s have a look.",
         "First of all, emotions affect our time-keeping abilities. Negative emotions, especially anxiety and boredom, make time seem longer because they make us concentrate more on the passage of time. However, when we are enjoying ourselves, we pay more attention to what we are doing and are likely to lose track of (失去对……的意识) time.",
-        "Here is another example. In 2007, a group of scientists carried out a test. In the test, people fell 50 meters into a safety net and were then asked about their experience. Although the experience took shorter than 3 seconds, the people thought it was much longer than it actually was.",
+        "Here is another example. In 2007, a group of scientists carried out a test. In the test, people fell 50 meters into a safety net and were then asked about their experience. Although the experience took less than 3 seconds, the people thought it was much longer than it actually was.",
         "This is because of the way our bodies reply to danger, according to the scientists. Our bodies produce a chemical called adrenaline (肾上腺素) when we are faced with danger. It allows us to concentrate better so that we can stay alive. As a result, we are able to remember far more details (细节) over a short period of time, which makes it seem like time is going more slowly.",
         "Another situation when we make mistakes about time is when we take afternoon naps (午觉). Have you ever had trouble telling what time it is after a long nap? That’s because the best amount of time for a nap is 20 minutes. After 20 minutes, you enter a new stage of sleep called slow-wave sleep. If you wake up mid-way in this stage, it will take a while before you can correctly perceive (感知) time again.",
         "Yes, time can be mysterious and there is no way to control it. So, perhaps the best thing to do is to make good use of every minute."
@@ -1475,7 +1475,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "para": 4,
-          "en": "Although the experience took shorter than 3 seconds, the people thought it was much longer than it actually was.",
+          "en": "Although the experience took less than 3 seconds, the people thought it was much longer than it actually was.",
           "zh": "尽管整个坠落过程不到 3 秒，受试者却觉得比实际漫长得多。",
           "words": []
         },
@@ -1653,7 +1653,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "17",
-          "stem": "Which is NOT the wrong impressions that we often have about time according to the website listing?",
+          "stem": "Which does NOT cause the wrong impressions that we often have about time according to the website listing?",
           "stemZh": "根据该网站列举的内容，下列哪一项不属于引发我们对时间产生错觉的因素？",
           "options": [
             {
@@ -2593,7 +2593,7 @@ window.JINAN_PAPERS.push({
       "passageTitle": "Cloze · The Huaxia Ancient Music Orchestra",
       "passage": [
         "Ancient Chinese music has “traveled through time” and is amazing modern people, thanks to an ancient music orchestra (管弦乐队) from Zhengzhou, Henan Province.",
-        "Since its ____31____ in 2000, the Huaxia Ancient Music Orchestra of the Henan Museum has reproduced and repaired more than 1, 000 ancient Chinese musical ____32____ . And it has ____33____ and performed nearly 200 ancient Chinese songs.",
+        "Since its ____31____ in 2000, the Huaxia Ancient Music Orchestra of the Henan Museum has reproduced and repaired more than 1,000 ancient Chinese musical ____32____ . And it has ____33____ and performed nearly 200 ancient Chinese songs.",
         "With the instruments and scores (总谱), most orchestras ____34____ perform at any time. However, the Huaxia Ancient Music Orchestra has to make ____35____ instruments first, as the ancient instruments they need are cultural ____36____ and cannot be used.",
         "Yuan Jiayin, a musician of the orchestra, often ____37____ an ancient Chinese folk song on Se, an ancient traditional Chinese musical instrument. ____38____ it has long been lost in China, Yuan has to do a lot to answer questions about the truth of the instrument. “We try to ____39____ everything about Se. We also explain ____40____ we repair and recreate the instrument, ” Yuan said.",
         "Besides performing ancient Chinese music, the orchestra is ____41____ trying other music styles. For example, by playing pop music and classical music with ancient instruments, it tries to combine (结合) the ancient and the ____42____ , as well as the Chinese and the Western. The orchestra ____43____ twice a day and three times on holidays at the Henan Museum. Lots of people enjoy it. It plays to a ____44____ house almost every time. “Culture ____45____ promotion (提升) to stay alive. We want visitors to learn culture through not only eyes, but also ears, ” said Huo Kun, head of the orchestra."
@@ -2839,7 +2839,7 @@ window.JINAN_PAPERS.push({
         },
         {
           "id": "32",
-          "stem": "...has reproduced and repaired more than 1, 000 ancient Chinese musical ______.",
+          "stem": "...has reproduced and repaired more than 1,000 ancient Chinese musical ______.",
           "stemZh": "……已经复制并修复了 1000 多件中国古代______。",
           "options": [
             {
