@@ -1,0 +1,1415 @@
+{
+ "id": "jn-9-eng-b-lixia-mock2-2024",
+ "unknown": [
+  "Eric=ˈɛɹɪk",
+  "Katie=kˈATi",
+  "Krap=kɹˈæp",
+  "fest=fˈɛst"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Li Dan is a twenty-year-old girl.",
+   "key": "e88a29b5",
+   "text": "Li Dan is a twenty-year-old girl.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/e88a29b5.opus",
+   "ps": "lˈi dˈɑn ɪz ɐ twˈɛntijˌɪɹˈOld ɡˈɜɹl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She works in the Noodle House, a restaurant in Xi'an.",
+   "key": "dbf7c160",
+   "text": "She works in the Noodle House, a restaurant in Xi'an.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/dbf7c160.opus",
+   "ps": "ʃˌi wˈɜɹks ɪn ðə nˈudᵊl hˈWs , ɐ ɹˈɛstəɹənt ɪn ʃˌiˈɑn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "These days, the restaurant is getting famous because of a photo.",
+   "key": "31516960",
+   "text": "These days, the restaurant is getting famous because of a photo.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/31516960.opus",
+   "ps": "ðˌiz dˈAz , ðə ɹˈɛstəɹənt ɪz ɡˈɛTɪŋ fˈAməs bəkˈʌz ʌv ɐ fˈOTˌO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In the photo, Li Dan is helping an old man.",
+   "key": "3fd22286",
+   "text": "In the photo, Li Dan is helping an old man.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/3fd22286.opus",
+   "ps": "ɪn ðə fˈOTˌO , lˈi dˈɑn ɪz hˈɛlpɪŋ ɐn ˈOld mˈæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The man is Mr. Wang.",
+   "key": "03c60fb8",
+   "text": "The man is Mr. Wang.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/03c60fb8.opus",
+   "ps": "ðə mˈæn ɪz mˈɪstəɹ wˈɑŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He drives a car to the Noodle House twice a week.",
+   "key": "4d1516f2",
+   "text": "He drives a car to the Noodle House twice a week.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/4d1516f2.opus",
+   "ps": "hˌi dɹˈIvz ɐ kˈɑɹ tə ðə nˈudᵊl hˈWs twˈIs ɐ wˈik ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Each time he finishes his food, Li Dan helps him get in the car because there is something wrong with his back.",
+   "key": "bb12dc55",
+   "text": "Each time he finishes his food, Li Dan helps him get in the car because there is something wrong with his back.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/bb12dc55.opus",
+   "ps": "ˈiʧ tˈIm hi fˈɪnəʃᵻz hɪz fˈud , lˈi dˈɑn hˈɛlps hˌɪm ɡɛt ɪn ðə kˈɑɹ bəkˈʌz ðɛɹ ɪz sˈʌmθˌɪŋ ɹˈɔŋ wɪð hɪz bˈæk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Mr. Wang has problems getting in his car. I try to make sure he is safe.\" Li Dan says.",
+   "key": "af431504",
+   "text": "\"Mr. Wang has problems getting in his car. I try to make sure he is safe.\" Li Dan says.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/af431504.opus",
+   "ps": "“ mˈɪstəɹ wˈɑŋ hæz pɹˈɑbləmz ɡˈɛTɪŋ ɪn hɪz kˈɑɹ . ˌI tɹˈI tə mˌAk ʃˈʊɹ hi ɪz sˈAf . ” lˈi dˈɑn sˈɛz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "One day, a young woman saw her action.",
+   "key": "1fb4d930",
+   "text": "One day, a young woman saw her action.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/1fb4d930.opus",
+   "ps": "wˈʌn dˈA , ɐ jˈʌŋ wˈʊmən sˈɔ hɜɹ ˈækʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She took a photo of it and shared the photo online.",
+   "key": "84c72a15",
+   "text": "She took a photo of it and shared the photo online.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/84c72a15.opus",
+   "ps": "ʃˌi tˈʊk ɐ fˈOTˌO ʌv ɪt ænd ʃˈɛɹd ðə fˈOTˌO ˌɑnlˈIn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The photo got popular at once.",
+   "key": "b562b831",
+   "text": "The photo got popular at once.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/b562b831.opus",
+   "ps": "ðə fˈOTˌO ɡɑt pˈɑpjələɹ æt wˈʌns ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "People who see the photo think Li Dan is a warm-hearted girl.",
+   "key": "2f520d46",
+   "text": "People who see the photo think Li Dan is a warm-hearted girl.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/2f520d46.opus",
+   "ps": "pˈipᵊl hˌu sˈi ðə fˈOTˌO θˈɪŋk lˈi dˈɑn ɪz ɐ wˌɔɹmhˈɑɹTᵻd ɡˈɜɹl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mr. Deng, who is also used to eating in the Noodle House, often sees Li Dan help the people in need.",
+   "key": "37af46de",
+   "text": "Mr. Deng, who is also used to eating in the Noodle House, often sees Li Dan help the people in need.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/37af46de.opus",
+   "ps": "mˈɪstəɹ dˈəŋ , hˌu ɪz ˈɔlsO jˈust tʊ ˈiTɪŋ ɪn ðə nˈudᵊl hˈWs , ˈɔfᵊn sˈiz lˈi dˈɑn hˈɛlp ðə pˈipᵊl ɪn nˈid ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"She is really a nice girl,\" he says.",
+   "key": "f2d6ba5f",
+   "text": "\"She is really a nice girl,\" he says.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/f2d6ba5f.opus",
+   "ps": "“ ʃˌi ɪz ɹˈiᵊli ɐ nˈIs ɡˈɜɹl , ” hi sˈɛz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Everyone in our restaurant tries to help others.",
+   "key": "70c0f882",
+   "text": "\"Everyone in our restaurant tries to help others.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/70c0f882.opus",
+   "ps": "“ ˈɛvɹiwən ɪn ˌWəɹ ɹˈɛstəɹənt tɹˈIz tə hˈɛlp ˈʌðəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "That's what we should do.",
+   "key": "93c45402",
+   "text": "That's what we should do.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/93c45402.opus",
+   "ps": "ðˈæts wˌʌt wi ʃˌʊd dˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I will keep doing this,\" Li Dan says.",
+   "key": "1f015006",
+   "text": "I will keep doing this,\" Li Dan says.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/1f015006.opus",
+   "ps": "ˌI wɪl kˈip dˈuɪŋ ðˈɪs , ” lˈi dˈɑn sˈɛz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "MUSIC FESTIVAL · Enjoy days of music and performances!",
+   "key": "7a777710",
+   "text": "MUSIC FESTIVAL. Enjoy days of music and performances!",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/7a777710.opus",
+   "ps": "mjˈuzɪk fˈɛstəvᵊl . ɪnʤˈY dˈAz ʌv mjˈuzɪk ænd pəɹfˈɔɹmənsᵻz !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "JUNE 23, THURSDAY — JUNE 26, SUNDAY",
+   "key": "e0ed9868",
+   "text": "JUNE 23, THURSDAY, JUNE 26, SUNDAY.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/e0ed9868.opus",
+   "ps": "ʤˈun twˈɛnti θɹˈi , θˈɜɹzdˌA , ʤˈun twˈɛnti sˈɪks , sˈʌndˌA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "CONCERTS YOU CAN'T MISS!",
+   "key": "f278a39b",
+   "text": "CONCERTS YOU CAN'T MISS!",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/f278a39b.opus",
+   "ps": "kˈɑnsəɹts jˈu kˈænt mˈɪs !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "COUNTRY MUSIC · Time: Thursday 7:00 p.m. — 9:00 p.m. Place: the Central Square · Price: $10/an adult; $5/a child",
+   "key": "2eec5cc9",
+   "text": "COUNTRY MUSIC. Time: Thursday seven p.m. to nine p.m. . Place: the Central Square. Price: $10/an adult; $5/a child.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/2eec5cc9.opus",
+   "ps": "kˈʌntɹi mjˈuzɪk . tˈIm : θˈɜɹzdˌA sˈɛvən pˌiˈɛm tə nˈIn pˌiˈɛm . plˈAs : ðə sˈɛntɹəl skwˈɛɹ . pɹˈIs :  tˈɛn dˈɑləɹz ɐn ədˈʌlt ;  fˈIv dˈɑləɹz ɐ ʧˈIld ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "ROCK · Time: Sunday 7:00 p.m. — 9:00 p.m. Place: the Sports Center · Price: $20/an adult; $10/a child",
+   "key": "1c63409c",
+   "text": "ROCK. Time: Sunday seven p.m. to nine p.m. . Place: the Sports Center. Price: $20/an adult; $10/a child.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/1c63409c.opus",
+   "ps": "ɹˈɑk . tˈIm : sˈʌndˌA sˈɛvən pˌiˈɛm tə nˈIn pˌiˈɛm . plˈAs : ðə spˈɔɹts sˈɛntəɹ . pɹˈIs :  twˈɛnti dˈɑləɹz ɐn ədˈʌlt ;  tˈɛn dˈɑləɹz ɐ ʧˈIld ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "FOLK MUSIC — Time: Friday 5:00 p.m. — 7:00 p.m.; Place: the Grand Park; Free for all.",
+   "key": "25af71fe",
+   "text": "FOLK MUSIC, Time: Friday five p.m. to seven p.m.; Place: the Grand Park; Free for all.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/25af71fe.opus",
+   "ps": "fˈOk mjˈuzɪk , tˈIm : fɹˈIdˌA fˈIv pˌiˈɛm tə sˈɛvən pˌiˈɛm ; plˈAs : ðə ɡɹˈænd pˈɑɹk ; fɹˈi fɔɹ ˈɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "JAZZ · Time: Saturday 6:00 p.m. — 8:00 p.m. Place: the Riverside Music Hall · Price: $25/an adult; $10/a child",
+   "key": "3e54276d",
+   "text": "JAZZ. Time: Saturday six p.m. to eight p.m. . Place: the Riverside Music Hall. Price: $25/an adult; $10/a child.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/3e54276d.opus",
+   "ps": "ʤˈæz . tˈIm : sˈæTəɹdˌA sˈɪks pˌiˈɛm tʊ ˈAt pˌiˈɛm . plˈAs : ðə ɹˈɪvəɹsˌId mjˈuzɪk hˈɔl . pɹˈIs :  twˈɛnti fˈIv dˈɑləɹz ɐn ədˈʌlt ;  tˈɛn dˈɑləɹz ɐ ʧˈIld ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For more information, please contact Katie at 5463-7943 or Katie@musicfest.com",
+   "key": "072fa259",
+   "text": "For more information, please contact Katie at five four six three, seven nine four three or Katie at music fest dot com.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/072fa259.opus",
+   "ps": "fˌɔɹ mˈɔɹ ˌɪnfəɹmˈAʃən , plˈiz kˈɑntækt kˈATi æt fˈIv fˈɔɹ sˈɪks θɹˈi , sˈɛvən nˈIn fˈɔɹ θɹˈi ɔɹ kˈATi æt mjˈuzɪk fˈɛst dˈɑt kˈɑm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "People with the growth mindset (思维形式) believe that intelligence or skills, in any field, can be developed through efforts.",
+   "key": "0dc8e403",
+   "text": "People with the growth mindset believe that intelligence or skills, in any field, can be developed through efforts.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/0dc8e403.opus",
+   "ps": "pˈipᵊl wɪð ðə ɡɹˈOθ mˈIndsˌɛt bəlˈiv ðæt ɪntˈɛləʤᵊns ɔɹ skˈɪlz , ɪn ˈɛni fˈild , kæn bi dəvˈɛləpt θɹu ˈɛfəɹts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Basically, they believe that anyone can develop their abilities in anything.",
+   "key": "26dcc344",
+   "text": "Basically, they believe that anyone can develop their abilities in anything.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/26dcc344.opus",
+   "ps": "bˈAsəkᵊli , ðA bəlˈiv ðæt ˈɛniwˌʌn kæn dəvˈɛləp ðɛɹ əbˈɪləTiz ɪn ˈɛniθˌɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The opposition of the growth mindset is the fixed mindset.",
+   "key": "d55efd20",
+   "text": "The opposition of the growth mindset is the fixed mindset.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/d55efd20.opus",
+   "ps": "ði ˌɑpəzˈɪʃən ʌv ðə ɡɹˈOθ mˈIndsˌɛt ɪz ðə fˈɪkst mˈIndsˌɛt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "People with the fixed one believe that intelligence and skills are innate — it's something that we're born with and there is no room for change.",
+   "key": "2509994e",
+   "text": "People with the fixed one believe that intelligence and skills are innate, it's something that we're born with and there is no room for change.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/2509994e.opus",
+   "ps": "pˈipᵊl wɪð ðə fˈɪkst wˈʌn bəlˈiv ðæt ɪntˈɛləʤᵊns ænd skˈɪlz ɑɹ ɪnˈAt , ɪts sˈʌmθˌɪŋ ðæt wɪɹ bˈɔɹn wɪð ænd ðɛɹ ɪz nˈO ɹˈum fɔɹ ʧˈAnʤ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "All of us are a mixture of both the growth and fixed mindsets.",
+   "key": "20205526",
+   "text": "All of us are a mixture of both the growth and fixed mindsets.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/20205526.opus",
+   "ps": "ˈɔl ʌv ˌʌs ɑɹ ɐ mˈɪksʧəɹ ʌv bˈOθ ðə ɡɹˈOθ ænd fˈɪkst mˈIndsˌɛts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In some areas of our lives, we work with the growth mindset while in others, the fixed mindset.",
+   "key": "9fd395fd",
+   "text": "In some areas of our lives, we work with the growth mindset while in others, the fixed mindset.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/9fd395fd.opus",
+   "ps": "ɪn sˌʌm ˈɛɹiəz ʌv ˌWəɹ lˈIvz , wi wˈɜɹk wɪð ðə ɡɹˈOθ mˈIndsˌɛt wˌIl ɪn ˈʌðəɹz , ðə fˈɪkst mˈIndsˌɛt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A lot of researches suggest that people with the growth mindset seem to be more successful than people with the fixed mindset.",
+   "key": "9ff83735",
+   "text": "A lot of researches suggest that people with the growth mindset seem to be more successful than people with the fixed mindset.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/9ff83735.opus",
+   "ps": "ɐ lˈɑt ʌv ɹˈisˌɜɹʧᵻz səɡʤˈɛst ðæt pˈipᵊl wɪð ðə ɡɹˈOθ mˈIndsˌɛt sˈim tə bi mˈɔɹ səksˈɛsfᵊl ðən pˈipᵊl wɪð ðə fˈɪkst mˈIndsˌɛt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For example, a study found that students with a growth mindset were three times more likely to score in the top 20% on the test, while students with a fixed mindset were four times more likely to score in the bottom 20%.",
+   "key": "dbc5a3c5",
+   "text": "For example, a study found that students with a growth mindset were three times more likely to score in the top 20% on the test, while students with a fixed mindset were four times more likely to score in the bottom 20%.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/dbc5a3c5.opus",
+   "ps": "fˌɔɹ ɪɡzˈæmpəl , ɐ stˈʌdi fˈWnd ðæt stˈudᵊnts wɪð ɐ ɡɹˈOθ mˈIndsˌɛt wɜɹ θɹˈi tˈImz mˈɔɹ lˈIkli tə skˈɔɹ ɪn ðə tˈɑp twˈɛnti pəɹsˈɛnt ˌɔn ðə tˈɛst , wˌIl stˈudᵊnts wɪð ɐ fˈɪkst mˈIndsˌɛt wɜɹ fˈɔɹ tˈImz mˈɔɹ lˈIkli tə skˈɔɹ ɪn ðə bˈɑTəm twˈɛnti pəɹsˈɛnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Another study found that 7th graders who took part in a growth mindset program were able to avoid a drop in grades.",
+   "key": "46553448",
+   "text": "Another study found that 7th graders who took part in a growth mindset program were able to avoid a drop in grades.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/46553448.opus",
+   "ps": "ənˈʌðəɹ stˈʌdi fˈWnd ðæt sˈɛvənθ ɡɹˈAdəɹz hˌu tˈʊk pˈɑɹt ɪn ɐ ɡɹˈOθ mˈIndsˌɛt pɹˈOɡɹˌæm wɜɹ ˈAbᵊl tʊ əvˈYd ɐ dɹˈɑp ɪn ɡɹˈAdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "People with the growth mindset are much more resilient (有韧性的), which allows them to deal with challenging and difficult situations.",
+   "key": "8d93299a",
+   "text": "People with the growth mindset are much more resilient, which allows them to deal with challenging and difficult situations.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/8d93299a.opus",
+   "ps": "pˈipᵊl wɪð ðə ɡɹˈOθ mˈIndsˌɛt ɑɹ mˈʌʧ mˈɔɹ ɹəzˈɪliənt , wˌɪʧ əlˈWz ðˌɛm tə dˈil wɪð ʧˈælənʤɪŋ ænd dˈɪfəkəlt sˌɪʧəwˈAʃənz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Because they think about learning first over failure and they are unafraid to take risks.",
+   "key": "3f00bc5b",
+   "text": "Because they think about learning first over failure and they are unafraid to take risks.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/3f00bc5b.opus",
+   "ps": "bəkˈʌz ðA θˈɪŋk əbˈWt lˈɜɹnɪŋ fˈɜɹst ˈOvəɹ fˈAljəɹ ænd ðA ɑɹ ˌʌnəfɹˈAd tə tˈAk ɹˈɪsks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "On the other hand, people with the fixed mindset don't want to challenge themselves because to them, failure once means failure always.",
+   "key": "6548fa15",
+   "text": "On the other hand, people with the fixed mindset don't want to challenge themselves because to them, failure once means failure always.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/6548fa15.opus",
+   "ps": "ˌɔn ði ˈʌðəɹ hˈænd , pˈipᵊl wɪð ðə fˈɪkst mˈIndsˌɛt dˈOnt wˈɑnt tə ʧˈælənʤ ðəmsˈɛlvz bəkˈʌz tə ðˌɛm , fˈAljəɹ wˈʌns mˈinz fˈAljəɹ ˈɔlwˌAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We know that the brain can keep learning until the day we die.",
+   "key": "70bb2a6c",
+   "text": "We know that the brain can keep learning until the day we die.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/70bb2a6c.opus",
+   "ps": "wˌi nˈO ðæt ðə bɹˈAn kæn kˈip lˈɜɹnɪŋ ˌʌntˈɪl ðə dˈA wi dˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It also seems quite clear that if people want to be successful, they must work hard and keep trying even when they meet difficulties.",
+   "key": "81665358",
+   "text": "It also seems quite clear that if people want to be successful, they must work hard and keep trying even when they meet difficulties.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/81665358.opus",
+   "ps": "ˌɪt ˈɔlsO sˈimz kwˈIt klˈɪɹ ðæt ɪf pˈipᵊl wˈɑnt tə bi səksˈɛsfᵊl , ðA mˈʌst wˈɜɹk hˈɑɹd ænd kˈip tɹˈIɪŋ ˈivən wˌɛn ðA mˈit dˈɪfəkəltiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Now you know why the growth mindset is important.",
+   "key": "4a0c7129",
+   "text": "Now you know why the growth mindset is important.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/4a0c7129.opus",
+   "ps": "nˈW ju nˈO wˌI ðə ɡɹˈOθ mˈIndsˌɛt ɪz ɪmpˈɔɹtᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Keep in mind that it takes a lot of efforts to develop a growth mindset and that it'll always be a hard fight to avoid falling into the fixed mindset.",
+   "key": "19608cef",
+   "text": "Keep in mind that it takes a lot of efforts to develop a growth mindset and that it'll always be a hard fight to avoid falling into the fixed mindset.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/19608cef.opus",
+   "ps": "kˈip ɪn mˈInd ðæt ɪt tˈAks ɐ lˈɑt ʌv ˈɛfəɹts tə dəvˈɛləp ɐ ɡɹˈOθ mˈIndsˌɛt ænd ðæt ˈɪTᵊl ˈɔlwˌAz bi ɐ hˈɑɹd fˈIt tʊ əvˈYd fˈɔlɪŋ ˈɪntu ðə fˈɪkst mˈIndsˌɛt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Many farmers prefer to remove natural habitats (栖息地) to keep wild birds, and any bacteria (细菌) they carry, away from their fields and crops.",
+   "key": "8492da7e",
+   "text": "Many farmers prefer to remove natural habitats to keep wild birds, and any bacteria they carry, away from their fields and crops.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/8492da7e.opus",
+   "ps": "mˈɛni fˈɑɹməɹz pɹifˈɜɹ tə ɹəmˈuv nˈæʧəɹᵊl hˈæbətˌæts tə kˈip wˈIld bˈɜɹdz , ænd ˈɛni bˌæktˈɪɹiə ðA kˈɛɹi , əwˈA fɹʌm ðɛɹ fˈildz ænd kɹˈɑps ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, a new study published in 2023 shows that farms near natural habitats get the most benefits from birds, including less crop damage and lower food-safety risks.",
+   "key": "6b36dcae",
+   "text": "However, a new study published in 2023 shows that farms near natural habitats get the most benefits from birds, including less crop damage and lower food-safety risks.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/6b36dcae.opus",
+   "ps": "hWˈɛvəɹ , ɐ nˈu stˈʌdi pˈʌblɪʃt ɪn twˈɛnti twˈɛnti θɹˈi ʃˈOz ðæt fˈɑɹmz nˌɪɹ nˈæʧəɹᵊl hˈæbətˌæts ɡɛt ðə mˈOst bˈɛnəfɪts fɹʌm bˈɜɹdz , ɪnklˈudɪŋ lˈɛs kɹˈɑp dˈæmɪʤ ænd lˈOəɹ fˌudsˈAfti ɹˈɪsks ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The study showed that the natural habitats played the most important role in deciding whether a farm would get more benefits than harms from wild birds.",
+   "key": "8046dee3",
+   "text": "The study showed that the natural habitats played the most important role in deciding whether a farm would get more benefits than harms from wild birds.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/8046dee3.opus",
+   "ps": "ðə stˈʌdi ʃˈOd ðæt ðə nˈæʧəɹᵊl hˈæbətˌæts plˈAd ðə mˈOst ɪmpˈɔɹtᵊnt ɹˈOl ɪn dəsˈIdɪŋ wˈɛðəɹ ɐ fˈɑɹm wʊd ɡɛt mˈɔɹ bˈɛnəfɪts ðən hˈɑɹmz fɹʌm wˈIld bˈɜɹdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Without neighboring natural habitats, birds were more likely to carry bacteria and eat fruit.",
+   "key": "49637c64",
+   "text": "Without neighboring natural habitats, birds were more likely to carry bacteria and eat fruit.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/49637c64.opus",
+   "ps": "wɪðˈWt nˈAbəɹɪŋ nˈæʧəɹᵊl hˈæbətˌæts , bˈɜɹdz wɜɹ mˈɔɹ lˈIkli tə kˈɛɹi bˌæktˈɪɹiə ænd ˈit fɹˈut ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "At the same time, different farming actions influenced the benefits and costs that birds brought to the farms.",
+   "key": "f91020e6",
+   "text": "At the same time, different farming actions influenced the benefits and costs that birds brought to the farms.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/f91020e6.opus",
+   "ps": "ˌæt ðə sˈAm tˈIm , dˈɪfəɹənt fˈɑɹmɪŋ ˈækʃənz ˈɪnflʊənst ðə bˈɛnəfɪts ænd kˈɔsts ðæt bˈɜɹdz bɹˈɔt tə ðə fˈɑɹmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The study was done in 21 strawberry fields in California.",
+   "key": "ae67173d",
+   "text": "The study was done in 21 strawberry fields in California.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/ae67173d.opus",
+   "ps": "ðə stˈʌdi wʌz dˈʌn ɪn twˈɛnti wˈʌn stɹˈɔbˌɛɹi fˈildz ɪn kˌæləfˈɔɹnjə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Together with the data from more than 300 bird surveys, scientists from the University of California also studied 1,000 fecal samples (排泄样本) from 55 kinds of birds.",
+   "key": "5f8d7d61",
+   "text": "Together with the data from more than 300 bird surveys, scientists from the University of California also studied 1,000 fecal samples from 55 kinds of birds.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/5f8d7d61.opus",
+   "ps": "təɡˈɛðəɹ wɪð ðə dˈATə fɹʌm mˈɔɹ ðən θɹˈi hˈʌndɹəd bˈɜɹd sˈɜɹvˌAz , sˈIəntɪsts fɹʌm ðə jˌunəvˈɜɹsəTi ʌv kˌæləfˈɔɹnjə ˈɔlsO stˈʌdid wˈʌn θˈWzᵊnd fˈikᵊl sˈæmpᵊlz fɹʌm fˈɪfti fˈIv kˈIndz ʌv bˈɜɹdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "According to the information above, they found out which birds ate pests, beneficial insects and plants, and carried bacteria.",
+   "key": "d363eeec",
+   "text": "According to the information above, they found out which birds ate pests, beneficial insects and plants, and carried bacteria.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/d363eeec.opus",
+   "ps": "əkˈɔɹdɪŋ tə ði ˌɪnfəɹmˈAʃən əbˈʌv , ðA fˈWnd ˈWt wˌɪʧ bˈɜɹdz ˈAt pˈɛsts , bˌɛnəfˈɪʃᵊl ˈɪnsˌɛkts ænd plˈænts , ænd kˈɛɹid bˌæktˈɪɹiə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Using this data, the scientists then ranked (排序) wild birds to see which were more likely to bring benefits or harms to farmlands.",
+   "key": "acd68335",
+   "text": "Using this data, the scientists then ranked wild birds to see which were more likely to bring benefits or harms to farmlands.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/acd68335.opus",
+   "ps": "jˈuzɪŋ ðɪs dˈATə , ðə sˈIəntɪsts ðˈɛn ɹˈæŋkt wˈIld bˈɜɹdz tə sˈi wˌɪʧ wɜɹ mˈɔɹ lˈIkli tə bɹˈɪŋ bˈɛnəfɪts ɔɹ hˈɑɹmz tə fˈɑɹmlˌændz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Barn swallows, for example, got a \"gold star\" in the study.",
+   "key": "805b77f5",
+   "text": "Barn swallows, for example, got a \"gold star\" in the study.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/805b77f5.opus",
+   "ps": "bˈɑɹn swˈɑlOz , fɔɹ ɪɡzˈæmpəl , ɡɑt ɐ “ ɡˈOld stˈɑɹ ” ɪn ðə stˈʌdi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The lead researcher, Krap said, \"A better understanding of the birds' roles in ecosystem can help farmers bring out the best in the wild birds near their fields.\"",
+   "key": "3020430a",
+   "text": "The lead researcher, Krap said, \"A better understanding of the birds' roles in ecosystem can help farmers bring out the best in the wild birds near their fields.\"",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/3020430a.opus",
+   "ps": "ðə lˈid ɹəsˈɜɹʧəɹ , kɹˈæp sˈɛd , “ ɐ bˈɛTəɹ ˌʌndəɹstˈændɪŋ ʌv ðə bˈɜɹdz ɹˈOlz ɪn ˈikOsˌɪstəm kæn hˈɛlp fˈɑɹməɹz bɹˈɪŋ ˈWt ðə bˈɛst ɪn ðə wˈIld bˈɜɹdz nˌɪɹ ðɛɹ fˈildz . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Another similar study in 2020 found that farms with natural habitats attracted more insect-eating birds — and fewer fruit-eating birds — so that farmers got less plant damage on farms.",
+   "key": "c9189be1",
+   "text": "Another similar study in 2020 found that farms with natural habitats attracted more insect-eating birds, and fewer fruit-eating birds, so that farmers got less plant damage on farms.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/c9189be1.opus",
+   "ps": "ənˈʌðəɹ sˈɪmᵊləɹ stˈʌdi ɪn twˈɛnti twˈɛnti fˈWnd ðæt fˈɑɹmz wɪð nˈæʧəɹᵊl hˈæbətˌæts ətɹˈæktᵻd mˈɔɹ ˈɪnsˌɛktˌiTɪŋ bˈɜɹdz , ænd fjˈuəɹ fɹˌutˈiTɪŋ bˈɜɹdz , sˌO ðæt fˈɑɹməɹz ɡɑt lˈɛs plˈænt dˈæmɪʤ ˌɔn fˈɑɹmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"All together, these studies suggest that farms with natural habitats are good for both plants and birds,\" said Krap.",
+   "key": "370115ea",
+   "text": "\"All together, these studies suggest that farms with natural habitats are good for both plants and birds,\" said Krap.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/370115ea.opus",
+   "ps": "“ ˈɔl təɡˈɛðəɹ , ðiz stˈʌdiz səɡʤˈɛst ðæt fˈɑɹmz wɪð nˈæʧəɹᵊl hˈæbətˌæts ɑɹ ɡˈʊd fɔɹ bˈOθ plˈænts ænd bˈɜɹdz , ” sˈɛd kɹˈæp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It is important to know how to take advantage of the benefits while reducing the harms.",
+   "key": "d993f8af",
+   "text": "It is important to know how to take advantage of the benefits while reducing the harms.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/d993f8af.opus",
+   "ps": "ˌɪt ɪz ɪmpˈɔɹtᵊnt tə nˈO hˌW tə tˈAk ədvˈæntɪʤ ʌv ðə bˈɛnəfɪts wˌIl ɹᵻdˈusɪŋ ðə hˈɑɹmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Growers may say it's impossible to keep birds off the farms.",
+   "key": "aab6e4b9",
+   "text": "Growers may say it's impossible to keep birds off the farms.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/aab6e4b9.opus",
+   "ps": "ɡɹˈOəɹz mˈA sˈA ɪts ɪmpˈɑsəbᵊl tə kˈip bˈɜɹdz ˈɔf ðə fˈɑɹmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "So how can we make full use of the services birds provide?",
+   "key": "78a4b80f",
+   "text": "So how can we make full use of the services birds provide?",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/78a4b80f.opus",
+   "ps": "sˌO hˌW kæn wi mˌAk fˈʊl jˈus ʌv ðə sˈɜɹvəsᵻz bˈɜɹdz pɹəvˈId ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There are 202 kinds of chameleon (变色龙) in the world that scientists know about.",
+   "key": "99da2a1f",
+   "text": "There are 202 kinds of chameleon in the world that scientists know about.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/99da2a1f.opus",
+   "ps": "ðˌɛɹ ɑɹ tˈu hˈʌndɹəd tˈu kˈIndz ʌv kəmˈiljən ɪn ðə wˈɜɹld ðæt sˈIəntɪsts nˈO əbˈWt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "42% of these different kinds of chameleons live in Madagascar.",
+   "key": "220dd769",
+   "text": "42% of these different kinds of chameleons live in Madagascar.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/220dd769.opus",
+   "ps": "fˈɔɹTi tˈu pəɹsˈɛnt ʌv ðiz dˈɪfəɹənt kˈIndz ʌv kəmˈiljənz lˈɪv ɪn mˌædəɡˈæskəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Chameleons are famous for their ability to change colors.",
+   "key": "bb927599",
+   "text": "Chameleons are famous for their ability to change colors.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/bb927599.opus",
+   "ps": "kəmˈiljənz ɑɹ fˈAməs fɔɹ ðɛɹ əbˈɪləTi tə ʧˈAnʤ kˈʌləɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Scientists used to think these animals do that to hide from danger.",
+   "key": "f3fae6a2",
+   "text": "Scientists used to think these animals do that to hide from danger.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/f3fae6a2.opus",
+   "ps": "sˈIəntɪsts jˈust tə θˈɪŋk ðiz ˈænəmᵊlz dˈu ðˈæt tə hˈId fɹʌm dˈAnʤəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But now they know the main reason is to communicate with each other.",
+   "key": "b95ccf74",
+   "text": "But now they know the main reason is to communicate with each other.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/b95ccf74.opus",
+   "ps": "bˌʌt nˈW ðA nˈO ðə mˈAn ɹˈizᵊn ɪz tə kəmjˈunəkˌAt wɪð ˈiʧ ˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Chameleons can change colors to draw other chameleons' attention or to warn them to go away.",
+   "key": "d2701180",
+   "text": "Chameleons can change colors to draw other chameleons' attention or to warn them to go away.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/d2701180.opus",
+   "ps": "kəmˈiljənz kæn ʧˈAnʤ kˈʌləɹz tə dɹˈɔ ˈʌðəɹ kəmˈiljənz ətˈɛnʧən ɔɹ tə wˈɔɹn ðˌɛm tə ɡˌO əwˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They can use their colors to show that they are angry or scared sometimes.",
+   "key": "f1da66cf",
+   "text": "They can use their colors to show that they are angry or scared sometimes.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/f1da66cf.opus",
+   "ps": "ðˌA kæn jˈuz ðɛɹ kˈʌləɹz tə ʃˈO ðæt ðA ɑɹ ˈæŋɡɹi ɔɹ skˈɛɹd sˈʌmtˌImz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "So if colors are not for hiding from danger, how do chameleons stay safe?",
+   "key": "14114b5b",
+   "text": "So if colors are not for hiding from danger, how do chameleons stay safe?",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/14114b5b.opus",
+   "ps": "sˌO ɪf kˈʌləɹz ɑɹ nˌɑt fɔɹ hˈIdɪŋ fɹʌm dˈAnʤəɹ , hˌW dˈu kəmˈiljənz stˈA sˈAf ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It turns out that they stay safe by moving backward and forward in a strange way.",
+   "key": "d4e6cbd0",
+   "text": "It turns out that they stay safe by moving backward and forward in a strange way.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/d4e6cbd0.opus",
+   "ps": "ˌɪt tˈɜɹnz ˈWt ðæt ðA stˈA sˈAf bI mˈuvɪŋ bˈækwəɹd ænd fˈɔɹwəɹd ɪn ɐ stɹˈAnʤ wˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "By moving that way, the chameleon looks less like a moving animal.",
+   "key": "97362c8a",
+   "text": "By moving that way, the chameleon looks less like a moving animal.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/97362c8a.opus",
+   "ps": "bˌI mˈuvɪŋ ðˈæt wˈA , ðə kəmˈiljən lˈʊks lˈɛs lˈIk ɐ mˈuvɪŋ ˈænəmᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Instead, that makes it look more like a leaf swinging in the wind.",
+   "key": "31491416",
+   "text": "Instead, that makes it look more like a leaf swinging in the wind.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/31491416.opus",
+   "ps": "ɪnstˈɛd , ðˈæt mˌAks ɪt lˈʊk mˈɔɹ lˈIk ɐ lˈif swˈɪŋɪŋ ɪn ðə wˈɪnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A chameleon's tongue is very long and moves very fast.",
+   "key": "9232d0db",
+   "text": "A chameleon's tongue is very long and moves very fast.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/9232d0db.opus",
+   "ps": "ɐ kəmˈiljənz tˈʌŋ ɪz vˈɛɹi lˈɔŋ ænd mˈuvz vˈɛɹi fˈæst ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "To catch food, a chameleon hides in the trees until an insect walks by.",
+   "key": "b960cc02",
+   "text": "To catch food, a chameleon hides in the trees until an insect walks by.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/b960cc02.opus",
+   "ps": "tə kˈæʧ fˈud , ɐ kəmˈiljən hˈIdz ɪn ðə tɹˈiz ˌʌntˈɪl ɐn ˈɪnsˌɛkt wˈɔks bˈI ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Then it shoots out its tongue to catch the insect all of a sudden.",
+   "key": "1ac5cb2a",
+   "text": "Then it shoots out its tongue to catch the insect all of a sudden.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/1ac5cb2a.opus",
+   "ps": "ðˈɛn ɪt ʃˈuts ˈWt ɪts tˈʌŋ tə kˈæʧ ði ˈɪnsˌɛkt ˈɔl ʌv ɐ sˈʌdᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A chameleon can catch insects as far away as two times its body length.",
+   "key": "97f112c3",
+   "text": "A chameleon can catch insects as far away as two times its body length.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/97f112c3.opus",
+   "ps": "ɐ kəmˈiljən kæn kˈæʧ ˈɪnsˌɛkts æz fˈɑɹ əwˈA æz tˈu tˈImz ɪts bˈɑdi lˈɛŋθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The end of its tongue is very sticky.",
+   "key": "9abb3cb3",
+   "text": "The end of its tongue is very sticky.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/9abb3cb3.opus",
+   "ps": "ði ˈɛnd ʌv ɪts tˈʌŋ ɪz vˈɛɹi stˈɪki ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When a chameleon catches an insect, the tongue shoots forward at a great speed.",
+   "key": "33c6aed2",
+   "text": "When a chameleon catches an insect, the tongue shoots forward at a great speed.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/33c6aed2.opus",
+   "ps": "wˌɛn ɐ kəmˈiljən kˈæʧᵻz ɐn ˈɪnsˌɛkt , ðə tˈʌŋ ʃˈuts fˈɔɹwəɹd æt ɐ ɡɹˈAt spˈid ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "And the insect is caught in a flash.",
+   "key": "45a67253",
+   "text": "And the insect is caught in a flash.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/45a67253.opus",
+   "ps": "ˌænd ði ˈɪnsˌɛkt ɪz kˈɔt ɪn ɐ flˈæʃ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Chameleons are amazing animals.",
+   "key": "a73e821c",
+   "text": "Chameleons are amazing animals.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/a73e821c.opus",
+   "ps": "kəmˈiljənz ɑɹ əmˈAzɪŋ ˈænəmᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But like many other animals, they're in trouble.",
+   "key": "9986c8f7",
+   "text": "But like many other animals, they're in trouble.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/9986c8f7.opus",
+   "ps": "bˌʌt lˈIk mˈɛni ˈʌðəɹ ˈænəmᵊlz , ðɛɹ ɪn tɹˈʌbᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Many kinds of chameleons are endangered at present.",
+   "key": "49ccd9b0",
+   "text": "Many kinds of chameleons are endangered at present.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/49ccd9b0.opus",
+   "ps": "mˈɛni kˈIndz ʌv kəmˈiljənz ɑɹ ɪndˈAnʤəɹd æt pɹˈɛzᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This is because the forests and other areas where they live are disappearing or are being changed by people.",
+   "key": "34116f07",
+   "text": "This is because the forests and other areas where they live are disappearing or are being changed by people.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/34116f07.opus",
+   "ps": "ðˌɪs ɪz bəkˈʌz ðə fˈɔɹəsts ænd ˈʌðəɹ ˈɛɹiəz wˌɛɹ ðA lˈɪv ɑɹ dˌɪsəpˈɪɹɪŋ ɔɹ ɑɹ bˈiɪŋ ʧˈAnʤd bI pˈipᵊl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "And when the area is changed too much, it becomes difficult for chameleons to live there.",
+   "key": "684c6e45",
+   "text": "And when the area is changed too much, it becomes difficult for chameleons to live there.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/684c6e45.opus",
+   "ps": "ˌænd wˌɛn ði ˈɛɹiə ɪz ʧˈAnʤd tˈu mˈʌʧ , ɪt bəkˈʌmz dˈɪfəkəlt fɔɹ kəmˈiljənz tə lˈɪv ðˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Scientists are working to help the endangered chameleons by learning as much as they can about these colorful animals.",
+   "key": "393a1b6d",
+   "text": "Scientists are working to help the endangered chameleons by learning as much as they can about these colorful animals.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/393a1b6d.opus",
+   "ps": "sˈIəntɪsts ɑɹ wˈɜɹkɪŋ tə hˈɛlp ði ɪndˈAnʤəɹd kəmˈiljənz bI lˈɜɹnɪŋ æz mˈʌʧ æz ðA kæn əbˈWt ðiz kˈʌləɹfᵊl ˈænəmᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Hi, Jean. Could you please spare me some time?",
+   "key": "baff67ea",
+   "text": "A: Hi, Jean. Could you please spare me some time?",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/baff67ea.opus",
+   "ps": "ˈA : hˈI , ʤˈin . kˌʊd ju plˈiz spˈɛɹ mˌi sˌʌm tˈIm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Sure, Tom. What happened?",
+   "key": "2bb8c204",
+   "text": "B: Sure, Tom. What happened?",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/2bb8c204.opus",
+   "ps": "bˈi : ʃˈʊɹ , tˈɑm . wˌʌt hˈæpənd ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: I was invited to my Chinese friend Li Lei's home. But I don't know much about manners.",
+   "key": "716582fa",
+   "text": "A: I was invited to my Chinese friend Li Lei's home. But I don't know much about manners.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/716582fa.opus",
+   "ps": "ˈA : ˌI wʌz ɪnvˈITᵻd tə mI ʧˌInˈiz fɹˈɛnd lˈi lˈAz hˈOm . bˌʌt ˌI dˈOnt nˈO mˈʌʧ əbˈWt mˈænəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Take it easy. Maybe I can help you.",
+   "key": "a6706eb2",
+   "text": "B: Take it easy. Maybe I can help you.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/a6706eb2.opus",
+   "ps": "bˈi : tˈAk ɪt ˈizi . mˈAbi ˌI kæn hˈɛlp ju ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Should I arrive early or a little late?",
+   "key": "91dc8311",
+   "text": "A: Should I arrive early or a little late?",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/91dc8311.opus",
+   "ps": "ˈA : ʃˌʊd ˌI əɹˈIv ˈɜɹli ɔɹ ɐ lˈɪTᵊl lˈAt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: You are expected to be on time. Never too early or too late.",
+   "key": "a96330f6",
+   "text": "B: You are expected to be on time. Never too early or too late.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/a96330f6.opus",
+   "ps": "bˈi : jˌu ɑɹ ɪkspˈɛktᵻd tə bi ˌɔn tˈIm . nˈɛvəɹ tˈu ˈɜɹli ɔɹ tˈu lˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: OK, I see. Am I supposed to take any gifts?",
+   "key": "45360bf8",
+   "text": "A: OK, I see. Am I supposed to take any gifts?",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/45360bf8.opus",
+   "ps": "ˈA : ˌOkˈA , ˌI sˈi . æm ˌI səpˈOzd tə tˈAk ˈɛni ɡˈɪfts ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Well. That would be nice. Flowers may be a good choice.",
+   "key": "982a7ba6",
+   "text": "B: Well. That would be nice. Flowers may be a good choice.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/982a7ba6.opus",
+   "ps": "bˈi : wˈɛl . ðˈæt wʊd bi nˈIs . flˈWəɹz mˈA bi ɐ ɡˈʊd ʧˈYs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: Great! What about table manners?",
+   "key": "6b07f7d0",
+   "text": "A: Great! What about table manners?",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/6b07f7d0.opus",
+   "ps": "ˈA : ɡɹˈAt ! wˌʌt əbˈWt tˈAbᵊl mˈænəɹz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: You'd better try to use chopsticks. But if you can't, it's OK to ask for forks and knives.",
+   "key": "0040340b",
+   "text": "B: You'd better try to use chopsticks. But if you can't, it's OK to ask for forks and knives.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/0040340b.opus",
+   "ps": "bˈi : jˌud bˈɛTəɹ tɹˈI tə jˈuz ʧˈɑpstˌɪks . bˌʌt ɪf ju kˈænt , ɪts ˌOkˈA tʊ ˈæsk fɔɹ fˈɔɹks ænd nˈIvz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "A: That's great. Thank you for your help.",
+   "key": "4da4baee",
+   "text": "A: That's great. Thank you for your help.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/4da4baee.opus",
+   "ps": "ˈA : ðˈæts ɡɹˈAt . θˈæŋk ju fɔɹ jʊɹ hˈɛlp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "B: Hope you enjoy your dinner.",
+   "key": "8e5f04ce",
+   "text": "B: Hope you enjoy your dinner.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/8e5f04ce.opus",
+   "ps": "bˈi : hˈOp ju ɪnʤˈY jʊɹ dˈɪnəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It was the school sports meet.",
+   "key": "9f3e62fe",
+   "text": "It was the school sports meet.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/9f3e62fe.opus",
+   "ps": "ˌɪt wʌz ðə skˈul spˈɔɹts mˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My foot still hadn't healed (痊愈) from an earlier wound.",
+   "key": "00bced33",
+   "text": "My foot still hadn't healed from an earlier wound.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/00bced33.opus",
+   "ps": "mˌI fˈʊt stˈɪl hˈædᵊnt hˈild fɹʌm ɐn ˈɜɹliəɹ wˈund ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I had questioned whether or not I should attend the meet.",
+   "key": "f74f7737",
+   "text": "I had questioned whether or not I should attend the meet.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/f74f7737.opus",
+   "ps": "ˌI hæd kwˈɛsʧᵊnd wˈɛðəɹ ɔɹ nˌɑt ˌI ʃˌʊd ətˈɛnd ðə mˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But there I was ready for the 3,000-meter run.",
+   "key": "6eb8b027",
+   "text": "But there I was ready for the 3,000-meter run.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/6eb8b027.opus",
+   "ps": "bˌʌt ðɛɹ ˌI wʌz ɹˈɛdi fɔɹ ðə θɹˈi θˈWzᵊnd mˈiTəɹ ɹˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Ready... set...\"",
+   "key": "c9cb05b2",
+   "text": "\"Ready... set...\"",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/c9cb05b2.opus",
+   "ps": "“ ɹˈɛdi . . . sˈɛt . . . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The gun sounded and we were off.",
+   "key": "84d5f711",
+   "text": "The gun sounded and we were off.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/84d5f711.opus",
+   "ps": "ðə ɡˈʌn sˈWndᵻd ænd wi wɜɹ ˈɔf ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Soon, I began to feel ashamed (羞愧的) as I fell farther and farther behind.",
+   "key": "db24e74d",
+   "text": "Soon, I began to feel ashamed as I fell farther and farther behind.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/db24e74d.opus",
+   "ps": "sˈun , ˌI bəɡˈæn tə fˈil əʃˈAmd æz ˌI fˈɛl fˈɑɹðəɹ ænd fˈɑɹðəɹ bəhˈInd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Hooray!\" The crowd shouted.",
+   "key": "149e6d50",
+   "text": "\"Hooray!\" The crowd shouted.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/149e6d50.opus",
+   "ps": "“ həɹˈA ! ” ðə kɹˈWd ʃˈWTᵻd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It was the loudest cheer I had ever heard at a meet.",
+   "key": "23c6e50c",
+   "text": "It was the loudest cheer I had ever heard at a meet.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/23c6e50c.opus",
+   "ps": "ˌɪt wʌz ðə lˈWdɪst ʧˈɪɹ ˌI hæd ˈɛvəɹ hˈɜɹd æt ɐ mˈit ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The first-place runner was two laps (圈) ahead of me when she crossed the finish line.",
+   "key": "9373ccac",
+   "text": "The first-place runner was two laps ahead of me when she crossed the finish line.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/9373ccac.opus",
+   "ps": "ðə fˌɜɹstplˈAs ɹˈʌnəɹ wʌz tˈu lˈæps əhˈɛd ʌv mˌi wˌɛn ʃi kɹˈɔst ðə fˈɪnəʃ lˈIn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Maybe I should give up,\" I thought as I ran.",
+   "key": "c555a3dd",
+   "text": "\"Maybe I should give up,\" I thought as I ran.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/c555a3dd.opus",
+   "ps": "“ mˈAbi ˌI ʃˌʊd ɡˈɪv ˌʌp , ” ˌI θˈɔt æz ˌI ɹˈæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "However, I continued going.",
+   "key": "26833821",
+   "text": "However, I continued going.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/26833821.opus",
+   "ps": "hWˈɛvəɹ , ˌI kəntˈɪnjud ɡˈOɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "During the last two laps, I ran in pain and decided not to race next year, even if my foot would be healed by then.",
+   "key": "45a7bbb0",
+   "text": "During the last two laps, I ran in pain and decided not to race next year, even if my foot would be healed by then.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/45a7bbb0.opus",
+   "ps": "dˈʊɹɪŋ ðə lˈæst tˈu lˈæps , ˌI ɹˈæn ɪn pˈAn ænd dəsˈIdᵻd nˌɑt tə ɹˈAs nˈɛkst jˈɪɹ , ˈivən ɪf mI fˈʊt wʊd bi hˈild bI ðˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When I finished, I heard louder cheers.",
+   "key": "9f306432",
+   "text": "When I finished, I heard louder cheers.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/9f306432.opus",
+   "ps": "wˌɛn ˌI fˈɪnəʃt , ˌI hˈɜɹd lˈWdəɹ ʧˈɪɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I turned around and saw that the boys were preparing for their own run.",
+   "key": "b7e52c1d",
+   "text": "I turned around and saw that the boys were preparing for their own run.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/b7e52c1d.opus",
+   "ps": "ˌI tˈɜɹnd əɹˈWnd ænd sˈɔ ðæt ðə bˈYz wɜɹ pɹɪpˈɛɹɪŋ fɔɹ ðɛɹ ˈOn ɹˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"They must be cheering for the boys,\" I was quite sure about it.",
+   "key": "bb7591d2",
+   "text": "\"They must be cheering for the boys,\" I was quite sure about it.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/bb7591d2.opus",
+   "ps": "“ ðˌA mˈʌst bi ʧˈɪɹɪŋ fɔɹ ðə bˈYz , ” ˌI wʌz kwˈIt ʃˈʊɹ əbˈWt ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I was leaving the meet when several girls came up to me.",
+   "key": "8e744404",
+   "text": "I was leaving the meet when several girls came up to me.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/8e744404.opus",
+   "ps": "ˌI wʌz lˈivɪŋ ðə mˈit wˌɛn sˈɛvəɹəl ɡˈɜɹlz kˈAm ˌʌp tə mˌi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Wow, you've shown a lot of courage!\" One of them told me. \"We were cheering for you. Did you hear us?\"",
+   "key": "a8a7803b",
+   "text": "\"Wow, you've shown a lot of courage!\" One of them told me. \"We were cheering for you. Did you hear us?\"",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/a8a7803b.opus",
+   "ps": "“ wˈW , juv ʃˈOn ɐ lˈɑt ʌv kˈɜɹɪʤ ! ” wˈʌn ʌv ðˌɛm tˈOld mˌi . “ wˌi wɜɹ ʧˈɪɹɪŋ fɔɹ ju . dˈɪd ju hˈɪɹ ˌʌs ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "At that time, I was filled with hope and decided to stick to the run next year.",
+   "key": "07d3d641",
+   "text": "At that time, I was filled with hope and decided to stick to the run next year.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/07d3d641.opus",
+   "ps": "ˌæt ðˈæt tˈIm , ˌI wʌz fˈɪld wɪð hˈOp ænd dəsˈIdᵻd tə stˈɪk tə ðə ɹˈʌn nˈɛkst jˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I realized that people aren't always measured (衡量) in medals or victories, but in the difficulties we overcome.",
+   "key": "4e8abfc2",
+   "text": "I realized that people aren't always measured in medals or victories, but in the difficulties we overcome.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/4e8abfc2.opus",
+   "ps": "ˌI ɹˈiəlˌIzd ðæt pˈipᵊl ˌɑɹnt ˈɔlwˌAz mˈɛʒəɹd ɪn mˈɛdᵊlz ɔɹ vˈɪktəɹiz , bˌʌt ɪn ðə dˈɪfəkəltiz wi ˌOvəɹkˈʌm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The strongest people are not always those who win, but those who don't give up, even when they are losing.",
+   "key": "a64627fb",
+   "text": "The strongest people are not always those who win, but those who don't give up, even when they are losing.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/a64627fb.opus",
+   "ps": "ðə stɹˈɔŋɡᵻst pˈipᵊl ɑɹ nˌɑt ˈɔlwˌAz ðOz hˌu wˈɪn , bˌʌt ðOz hˌu dˈOnt ɡˈɪv ˌʌp , ˈivən wˌɛn ðA ɑɹ lˈuzɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Sometimes loss can also be a(n) success.",
+   "key": "77daace9",
+   "text": "Sometimes loss can also be a success.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/77daace9.opus",
+   "ps": "sˈʌmtˌImz lˈɔs kæn ˈɔlsO bi ɐ səksˈɛs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "During the Warring States Period, there was a man called Ban from the State of Lu.",
+   "key": "5ff0142c",
+   "text": "During the Warring States Period, there was a man called Ban from the State of Lu.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/5ff0142c.opus",
+   "ps": "dˈʊɹɪŋ ðə wˈɔɹɪŋ stˈAts pˈɪɹiəd , ðɛɹ wʌz ɐ mˈæn kˈɔld bˈɑn fɹʌm ðə stˈAt ʌv lˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "People usually called him Lu Ban.",
+   "key": "0cba4362",
+   "text": "People usually called him Lu Ban.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/0cba4362.opus",
+   "ps": "pˈipᵊl jˈuʒəwəli kˈɔld hˌɪm lˈu bˈɑn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He was known as the most excellent carpenter (木匠) then.",
+   "key": "e3b3fba3",
+   "text": "He was known as the most excellent carpenter then.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/e3b3fba3.opus",
+   "ps": "hˌi wʌz nˈOn æz ðə mˈOst ˈɛksᵊlənt kˈɑɹpəntəɹ ðˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It is said that he once made a bird of wood.",
+   "key": "351b57f1",
+   "text": "It is said that he once made a bird of wood.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/351b57f1.opus",
+   "ps": "ˌɪt ɪz sˈɛd ðæt hi wˈʌns mˌAd ɐ bˈɜɹd ʌv wˈʊd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It was so lifelike that it flew in the sky for three days.",
+   "key": "3c967557",
+   "text": "It was so lifelike that it flew in the sky for three days.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/3c967557.opus",
+   "ps": "ˌɪt wʌz sˌO lˈIflˌIk ðæt ɪt flˈu ɪn ðə skˈI fɔɹ θɹˈi dˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "One day, a young carpenter came to a house which had a big red door.",
+   "key": "6ea752c8",
+   "text": "One day, a young carpenter came to a house which had a big red door.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/6ea752c8.opus",
+   "ps": "wˈʌn dˈA , ɐ jˈʌŋ kˈɑɹpəntəɹ kˈAm tə ɐ hˈWs wˌɪʧ hæd ɐ bˈɪɡ ɹˈɛd dˈɔɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He held up his ax and said, \"I am a great carpenter.",
+   "key": "34074188",
+   "text": "He held up his ax and said, \"I am a great carpenter.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/34074188.opus",
+   "ps": "hˌi hˈɛld ˌʌp hɪz ˈæks ænd sˈɛd , “ ˌI ɐm ɐ ɡɹˈAt kˈɑɹpəntəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "No matter what kind of wood it is, I can make it into anything.\"",
+   "key": "00334954",
+   "text": "No matter what kind of wood it is, I can make it into anything.\"",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/00334954.opus",
+   "ps": "nˈO mˈæTəɹ wˌʌt kˈInd ʌv wˈʊd ɪt ɪz , ˌI kæn mˌAk ɪt ˈɪntu ˈɛniθˌɪŋ . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Hearing this, people around him all laughed.",
+   "key": "ca2c11f4",
+   "text": "Hearing this, people around him all laughed.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/ca2c11f4.opus",
+   "ps": "hˈɪɹɪŋ ðˈɪs , pˈipᵊl əɹˈWnd hˌɪm ˈɔl lˈæft ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"This young carpenter is talking big now,\" they thought.",
+   "key": "84b57396",
+   "text": "\"This young carpenter is talking big now,\" they thought.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/84b57396.opus",
+   "ps": "“ ðˌɪs jˈʌŋ kˈɑɹpəntəɹ ɪz tˈɔkɪŋ bˈɪɡ nˈW , ” ðA θˈɔt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "One of them pointed to the big red door behind him and said, \"Young man, can you make a better door than this one?\"",
+   "key": "68fd6aa2",
+   "text": "One of them pointed to the big red door behind him and said, \"Young man, can you make a better door than this one?\"",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/68fd6aa2.opus",
+   "ps": "wˈʌn ʌv ðˌɛm pˈYntᵻd tə ðə bˈɪɡ ɹˈɛd dˈɔɹ bəhˈInd hˌɪm ænd sˈɛd , “ jˈʌŋ mˈæn , kæn ju mˌAk ɐ bˈɛTəɹ dˈɔɹ ðən ðɪs wˈʌn ? ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The young carpenter raised his head high to show his confidence.",
+   "key": "396a1bb2",
+   "text": "The young carpenter raised his head high to show his confidence.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/396a1bb2.opus",
+   "ps": "ðə jˈʌŋ kˈɑɹpəntəɹ ɹˈAzd hɪz hˈɛd hˈI tə ʃˈO hɪz kˈɑnfədᵊns ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Then he said, \"No problem!",
+   "key": "cccf695f",
+   "text": "Then he said, \"No problem!",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/cccf695f.opus",
+   "ps": "ðˈɛn hi sˈɛd , “ nˈO pɹˈɑbləm !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I used to be a student of Lu Ban.\"",
+   "key": "94688f32",
+   "text": "I used to be a student of Lu Ban.\"",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/94688f32.opus",
+   "ps": "ˌI jˈust tə bi ɐ stˈudᵊnt ʌv lˈu bˈɑn . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The crowd laughed again.",
+   "key": "0ca109e5",
+   "text": "The crowd laughed again.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/0ca109e5.opus",
+   "ps": "ðə kɹˈWd lˈæft əɡˈɛn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Someone said, \"This is Lu Ban's home.",
+   "key": "28788f7d",
+   "text": "Someone said, \"This is Lu Ban's home.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/28788f7d.opus",
+   "ps": "sˈʌmwˌʌn sˈɛd , “ ðˌɪs ɪz lˈu bˈɑnz hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "He made this door himself.\"",
+   "key": "9306ace7",
+   "text": "He made this door himself.\"",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/9306ace7.opus",
+   "ps": "hˌi mˌAd ðɪs dˈɔɹ hɪmsˈɛlf . ”"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The young carpenter's face turned red and he ran away quickly.",
+   "key": "7e6f5b41",
+   "text": "The young carpenter's face turned red and he ran away quickly.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/7e6f5b41.opus",
+   "ps": "ðə jˈʌŋ kˈɑɹpəntəɹz fˈAs tˈɜɹnd ɹˈɛd ænd hi ɹˈæn əwˈA kwˈɪkli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Thus comes the proverb \"Ban Men Nong Fu\".",
+   "key": "cabc471d",
+   "text": "Thus comes the proverb \"Ban Men Nong Fu\".",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/cabc471d.opus",
+   "ps": "ðˈʌs kˈʌmz ðə pɹˈɑvˌɜɹb “ bˈɑn mˈɛn nˈʊŋ fˈu ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It means showing off slight (微不足道的) skills in front of an expert.",
+   "key": "623f5559",
+   "text": "It means showing off slight skills in front of an expert.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/623f5559.opus",
+   "ps": "ˌɪt mˈinz ʃˈOɪŋ ˈɔf slˈIt skˈɪlz ɪn fɹˈʌnt ʌv ɐn ˈɛkspˌɜɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Touching China Heart",
+   "key": "fe3b24df",
+   "text": "Touching China Heart.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/fe3b24df.opus",
+   "ps": "tˈʌʧɪŋ ʧˈInə hˈɑɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Welcome to China Heart, a modern clothing brand full of traditional Chinese charm!",
+   "key": "0ff8a504",
+   "text": "Welcome to China Heart, a modern clothing brand full of traditional Chinese charm!",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/0ff8a504.opus",
+   "ps": "wˈɛlkəm tə ʧˈInə hˈɑɹt , ɐ mˈɑdəɹn klˈOðɪŋ bɹˈænd fˈʊl ʌv tɹədˈɪʃᵊnəl ʧˌInˈiz ʧˈɑɹm !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Our clothes are mainly made of natural cotton, silk, and hemp fibers, making them soft, comfortable, and eco-friendly.",
+   "key": "35dd5693",
+   "text": "Our clothes are mainly made of natural cotton, silk, and hemp fibers, making them soft, comfortable, and eco-friendly.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/35dd5693.opus",
+   "ps": "ˌWəɹ klˈOðz ɑɹ mˈAnli mˌAd ʌv nˈæʧəɹᵊl kˈɑtᵊn , sˈɪlk , ænd hˈɛmp fˈIbəɹz , mˈAkɪŋ ðˌɛm sˈɔft , kˈʌmfəɹTəbᵊl , ænd ˌikOfɹˈɛndli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They are suitable for people of all ages, especially young trend-lovers who care about style and quality.",
+   "key": "333ae059",
+   "text": "They are suitable for people of all ages, especially young trend-lovers who care about style and quality.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/333ae059.opus",
+   "ps": "ðˌA ɑɹ sˈuTəbᵊl fɔɹ pˈipᵊl ʌv ˈɔl ˈAʤᵻz , əspˈɛʃəli jˈʌŋ tɹˌɛndlˈʌvəɹz hˌu kˈɛɹ əbˈWt stˈIl ænd kwˈɑləTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In our designs, we use rich Chinese elements such as dragons, clouds, and lotus flowers.",
+   "key": "dbe071b1",
+   "text": "In our designs, we use rich Chinese elements such as dragons, clouds, and lotus flowers.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/dbe071b1.opus",
+   "ps": "ɪn ˌWəɹ dəzˈInz , wi jˈuz ɹˈɪʧ ʧˌInˈiz ˈɛləmənts sˈʌʧ æz dɹˈæɡənz , klˈWdz , ænd lˈOTəs flˈWəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dragons stand for strength and good luck, while lotus flowers symbolize purity and peace.",
+   "key": "2a069fe2",
+   "text": "Dragons stand for strength and good luck, while lotus flowers symbolize purity and peace.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/2a069fe2.opus",
+   "ps": "dɹˈæɡənz stˈænd fɔɹ stɹˈɛŋθ ænd ɡˈʊd lˈʌk , wˌIl lˈOTəs flˈWəɹz sˈɪmbəlˌIz pjˈʊɹəTi ænd pˈis ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My inspiration comes from China's 5,000-year history and classic Hanfu art.",
+   "key": "d7395d7a",
+   "text": "My inspiration comes from China's 5,000-year history and classic Hanfu art.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/d7395d7a.opus",
+   "ps": "mˌI ˌɪnspəɹˈAʃən kˈʌmz fɹʌm ʧˈInəz fˈIv θˈWzᵊnd jˈɪɹ hˈɪstəɹi ænd klˈæsɪk hˌɑnfˈu ˈɑɹt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "To me, traditional Chinese culture is not just about the past; it is a living treasure connecting history with modern fashion.",
+   "key": "a243c80f",
+   "text": "To me, traditional Chinese culture is not just about the past; it is a living treasure connecting history with modern fashion.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/a243c80f.opus",
+   "ps": "tə mˌi , tɹədˈɪʃᵊnəl ʧˌInˈiz kˈʌlʧəɹ ɪz nˌɑt ʤˈʌst əbˈWt ðə pˈæst ; ɪt ɪz ɐ lˈɪvɪŋ tɹˈɛʒəɹ kənˈɛktɪŋ hˈɪstəɹi wɪð mˈɑdəɹn fˈæʃən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Come and touch China Heart!",
+   "key": "19e42ec3",
+   "text": "Come and touch China Heart!",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/19e42ec3.opus",
+   "ps": "kˈʌm ænd tˈʌʧ ʧˈInə hˈɑɹt !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Do you have a basketball?",
+   "key": "ba183d14",
+   "text": "Do you have a basketball?",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/ba183d14.opus",
+   "ps": "dˈu ju hæv ɐ bˈæskətbˌɔl ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Do you have basketballs?",
+   "key": "8b8a9f8c",
+   "text": "Do you have basketballs?",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/8b8a9f8c.opus",
+   "ps": "dˈu ju hæv bˈæskətbˌɔlz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I have a fever.",
+   "key": "1eabbee7",
+   "text": "I have a fever.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/1eabbee7.opus",
+   "ps": "ˌI hæv ɐ fˈivəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I have a cold.",
+   "key": "d65d1a25",
+   "text": "I have a cold.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/d65d1a25.opus",
+   "ps": "ˌI hæv ɐ kˈOld ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I have the flu.",
+   "key": "3c94fe22",
+   "text": "I have the flu.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/3c94fe22.opus",
+   "ps": "ˌI hæv ðə flˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I catch a cold.",
+   "key": "5e25c104",
+   "text": "I catch a cold.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/5e25c104.opus",
+   "ps": "ˌI kˈæʧ ɐ kˈOld ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "How often does Eric drink milk?",
+   "key": "cca784f3",
+   "text": "How often does Eric drink milk?",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/cca784f3.opus",
+   "ps": "hˌW ˈɔfᵊn dˈʌz ˈɛɹɪk dɹˈɪŋk mˈɪlk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It will be rainy tomorrow.",
+   "key": "a99b9b37",
+   "text": "It will be rainy tomorrow.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/a99b9b37.opus",
+   "ps": "ˌɪt wɪl bi ɹˈAni təmˈɑɹO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It will be rainy.",
+   "key": "496e95f6",
+   "text": "It will be rainy.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/496e95f6.opus",
+   "ps": "ˌɪt wɪl bi ɹˈAni ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It will be a rainy day tomorrow.",
+   "key": "5adca152",
+   "text": "It will be a rainy day tomorrow.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/5adca152.opus",
+   "ps": "ˌɪt wɪl bi ɐ ɹˈAni dˈA təmˈɑɹO ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She has prepared for the singing competition for a month.",
+   "key": "95008910",
+   "text": "She has prepared for the singing competition for a month.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/95008910.opus",
+   "ps": "ʃˌi hæz pɹipˈɛɹd fɔɹ ðə sˈɪŋɪŋ kˌɑmpətˈɪʃən fɔɹ ɐ mˈʌnθ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She has prepared for a month.",
+   "key": "6f135546",
+   "text": "She has prepared for a month.",
+   "file": "audio/s/jn-9-eng-b-lixia-mock2-2024/6f135546.opus",
+   "ps": "ʃˌi hæz pɹipˈɛɹd fɔɹ ɐ mˈʌnθ ."
+  }
+ ]
+}
