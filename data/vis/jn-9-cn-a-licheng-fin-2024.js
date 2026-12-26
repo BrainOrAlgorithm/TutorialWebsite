@@ -1,1 +1,1 @@
-QCData.vis({"cn9a_lc_fin_24_q16_card":"<img src=\"assets/exams/cn9a-lc-fin-2024/q16_card_table.png?v=uhd6\" width=\"894\" height=\"220\" alt=\"第16(1)题图：名著阅读“积累卡片”表格（感悟、相遇：《水浒传》李逵与宋江、《西游记》待补写）\" loading=\"lazy\" decoding=\"async\">"},{});
+QCData.vis({"cn9a_lc_fin_24_q16_card":"<img data-fk=\"37.3\" data-cr=\"3.2 0.8 3.2 0.8\" src=\"assets/exams/cn9a-lc-fin-2024/q16_card_table.png?v=uhd6\" width=\"894\" height=\"220\" alt=\"第16(1)题图：名著阅读“积累卡片”表格（感悟、相遇：《水浒传》李逵与宋江、《西游记》待补写）\" loading=\"lazy\" decoding=\"async\">"},{});

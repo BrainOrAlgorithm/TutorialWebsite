@@ -1,1 +1,1 @@
-QCData.vis({"jn-8-cn-a-tianqiao-mid-2026:m2_chart":"<img src=\"assets/papers/jn-8-cn-a-tianqiao-mid-2026/fig_m2_chart.png?v=uhd6\" width=\"688\" height=\"410\" alt=\"材料二图表：2021—2026年中国人形机器人产业规模及预测（产业规模柱状图与增长率折线图）\" loading=\"lazy\" decoding=\"async\">"},{});
+QCData.vis({"jn-8-cn-a-tianqiao-mid-2026:m2_chart":"<img data-fk=\"30\" src=\"assets/papers/jn-8-cn-a-tianqiao-mid-2026/fig_m2_chart.png?v=uhd6\" width=\"688\" height=\"410\" alt=\"材料二图表：2021—2026年中国人形机器人产业规模及预测（产业规模柱状图与增长率折线图）\" loading=\"lazy\" decoding=\"async\">"},{});

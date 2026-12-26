@@ -1,1 +1,1 @@
-QCData.vis({"cn9a_gx5_oct_24_q18_diet":"<img src=\"assets/papers/jn-9-cn-a-gx5-oct-2024/q18_diet.png?v=uhd6\" width=\"546\" height=\"164\" alt=\"第18题原卷配图：中国饮食特点概念关系图（含青花瓷碗“中国饮食”及①②③与“讲究饮食礼仪”四项要点框）\" loading=\"lazy\" decoding=\"async\">"},{});
+QCData.vis({"cn9a_gx5_oct_24_q18_diet":"<img data-fk=\"24.7\" data-cr=\"5.5 1.6 5.5 1.6\" src=\"assets/papers/jn-9-cn-a-gx5-oct-2024/q18_diet.png?v=uhd6\" width=\"546\" height=\"164\" alt=\"第18题原卷配图：中国饮食特点概念关系图（含青花瓷碗“中国饮食”及①②③与“讲究饮食礼仪”四项要点框）\" loading=\"lazy\" decoding=\"async\">"},{});

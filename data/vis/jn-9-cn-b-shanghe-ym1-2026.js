@@ -1,1 +1,1 @@
-QCData.vis({"cn9b_sh_ym1_26_q4_liqingzhao":"<img src=\"assets/exams/cn9b-sh-ym1-2026/q4_liqingzhao.png?v=uhd6\" width=\"437\" height=\"319\" alt=\"第4题图：高达12米的李清照“荷间醉梦”主题花灯水上倒影原卷配图\" loading=\"lazy\" decoding=\"async\">"},{});
+QCData.vis({"cn9b_sh_ym1_26_q4_liqingzhao":"<img data-fk=\"36.5\" data-cr=\"2.8 1.6 2.2 2.1\" src=\"assets/exams/cn9b-sh-ym1-2026/q4_liqingzhao.png?v=uhd6\" width=\"437\" height=\"319\" alt=\"第4题图：高达12米的李清照“荷间醉梦”主题花灯水上倒影原卷配图\" loading=\"lazy\" decoding=\"async\">"},{});

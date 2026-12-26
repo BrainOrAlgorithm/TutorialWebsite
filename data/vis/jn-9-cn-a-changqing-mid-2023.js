@@ -1,1 +1,1 @@
-QCData.vis({"cn9a_changqing_mid_23_q5":"<img src=\"assets/papers/jn-9-cn-a-changqing-mid-2023/q5.png?v=uhd6\" width=\"491\" height=\"471\" alt=\"第5题原卷配图：“全国敬老月”（QUANGUO JINGLAOYUE）活动标志（双手托起爱心与拄拐杖的老人）\" loading=\"lazy\" decoding=\"async\">"},{});
+QCData.vis({"cn9a_changqing_mid_23_q5":"<img data-fk=\"15.4\" data-nt=\"1\" data-cr=\"4.9 4.5 4.7 4.5\" src=\"assets/papers/jn-9-cn-a-changqing-mid-2023/q5.png?v=uhd6\" width=\"491\" height=\"471\" alt=\"第5题原卷配图：“全国敬老月”（QUANGUO JINGLAOYUE）活动标志（双手托起爱心与拄拐杖的老人）\" loading=\"lazy\" decoding=\"async\">"},{});

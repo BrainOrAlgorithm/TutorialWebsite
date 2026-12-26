@@ -1,1 +1,1 @@
-QCData.vis({"cn9b_py_ym1_26_q5_logo":"<img src=\"assets/exams/cn9b-py-ym1-2026/q5_logo.png?v=uhd6\" width=\"581\" height=\"391\" alt=\"第5题原卷配图：“书籍点亮人生”主题活动宣传标志（毛笔书写的三个“人”字形似打开的书构成“众”字，左侧点缀繁体“書”字印章）\" loading=\"lazy\" decoding=\"async\">"},{});
+QCData.vis({"cn9b_py_ym1_26_q5_logo":"<img data-fk=\"18.6\" data-nt=\"1\" data-cr=\"4.6 2.9 4.3 2.9\" src=\"assets/exams/cn9b-py-ym1-2026/q5_logo.png?v=uhd6\" width=\"581\" height=\"391\" alt=\"第5题原卷配图：“书籍点亮人生”主题活动宣传标志（毛笔书写的三个“人”字形似打开的书构成“众”字，左侧点缀繁体“書”字印章）\" loading=\"lazy\" decoding=\"async\">"},{});
