@@ -14,9 +14,12 @@
   const KEY_BASKETS = "quancheng_zujuan_baskets_v1";
   const KEY_SAVED = "quancheng_zujuan_saved_v1";
   const SUBJECTS = ["数学", "物理", "化学", "英语", "语文", "历史", "道法", "地理", "生物"];
-  const GRADES = ["七年级", "八年级", "九年级"];
+  const JR_GRADES = ["七年级", "八年级", "九年级"];
+  const HS_GRADES = ["高一", "高二", "高三"];
+  const GRADES = [...JR_GRADES, ...HS_GRADES];
+  const matchGrade = (g, f) => !f || (f === "初中" ? JR_GRADES.includes(g) : f === "高中" ? HS_GRADES.includes(g) : g === f);
   const EXAM_TYPES = [["", "全部类型"], ["zk", "中考真题"], ["mock", "一模二模"], ["final", "期末"], ["mid", "期中"], ["other", "月考/单元"]];
-  const DISTRICTS = ["历下区", "市中区", "槐荫区", "天桥区", "历城区", "高新区", "章丘区", "长清区", "济南市统考"];
+  const DISTRICTS = ["历下区", "市中区", "槐荫区", "天桥区", "历城区", "高新区", "章丘区", "长清区", "济南市统考", "山东省实验中学"];
   const QTYPE_ORDER = ["单选题", "多选题", "填空题", "填空与默写", "积累与简答", "实验与探究", "作图与实验", "解答与计算", "材料分析与简答", "阅读理解", "完形填空", "七选五", "语法/阅读填空", "补全对话", "情景运用（看图写话）", "词汇与句子", "古诗文与名著", "现代文阅读", "综合性学习", "作文与书面表达"];
   const CN_NUM = ["一", "二", "三", "四", "五", "六", "七", "八", "九", "十", "十一", "十二"];
   const PAGE_SIZE = 10;
@@ -141,7 +144,7 @@
     const list = (keys || []).map((k) => BY_KEY.get(k)).filter(Boolean);
     const grades = [...new Set(list.map((x) => x.grade).filter(Boolean))];
     const tps = [...new Set(list.map((x) => x.topic).filter(Boolean))];
-    const gStr = grades.length === 1 ? grades[0] : (S.grade || "初中");
+    const gStr = grades.length === 1 ? grades[0] : (S.grade || (grades.length && grades.every((g) => HS_GRADES.includes(g)) ? "高中" : "初中"));
     const tStr = tps.length === 1 ? `·${tps[0]}` : (tps.length === 2 ? `·${tps[0]}与${tps[1]}` : "专题精选");
     return `${gStr}${sub}${tStr}组卷`;
   }
@@ -149,7 +152,7 @@
   function paperExamType(p) {
     const s = `${p.title || ""} ${p.shortTitle || ""} ${p.examType || ""} ${p.term || ""}`;
     if (/中考真题|中考.{0,6}官方真题|年济南(?:市)?中考|年济南市.{0,8}中考(?:真题|试)/.test(s) && !/[一二三]模|模拟|适应/.test(s)) return "zk";
-    if (/[一二三]模|模拟|学业水平|适应性|中考|复习诊断/.test(s)) return "mock";
+    if (/[一二三]模|[一二三]诊|模拟|学业水平|适应性|中考|诊断/.test(s)) return "mock";
     if (/期末/.test(s)) return "final";
     if (/期中/.test(s)) return "mid";
     return "other";
@@ -253,7 +256,7 @@
 
   function matchesFilters(x, skip) {
     if (x.subject !== S.subject) return false;
-    if (skip !== "grade" && S.grade && x.grade !== S.grade) return false;
+    if (skip !== "grade" && !matchGrade(x.grade, S.grade)) return false;
     if (skip !== "topics" && S.topics.size && !S.topics.has(x.topic)) return false;
     if (skip !== "qType" && S.qType && x.qType !== S.qType) return false;
     if (skip !== "examType" && S.examType && x.examType !== S.examType) return false;
@@ -601,7 +604,7 @@
       title: finalTitle,
       shortTitle: finalTitle,
       subject: sub,
-      grade: grades.length === 1 ? grades[0] : (S.grade || "初中"),
+      grade: grades.length === 1 ? grades[0] : (S.grade || (grades.length && grades.every((g) => HS_GRADES.includes(g)) ? "高中" : "初中")),
       district: "泉城题库自主组卷",
       year: String(new Date().getFullYear()),
       examType: "自主组卷",
@@ -614,12 +617,13 @@
   // ==================== 顶部统计 & 筛选栏 ====================
   function filtersHTML() {
     const subCnt = (s) => ITEMS.reduce((n, x) => n + (x.subject === s ? 1 : 0), 0);
-    const gradeCnt = (g) => ITEMS.reduce((n, x) => n + (matchesFilters(x, "grade") && x.grade === g ? 1 : 0), 0);
+    const gradeCnt = (g) => ITEMS.reduce((n, x) => n + (matchesFilters(x, "grade") && matchGrade(x.grade, g) ? 1 : 0), 0);
     const qtCounts = {};
     ITEMS.forEach((x) => { if (matchesFilters(x, "qType")) qtCounts[x.qType] = (qtCounts[x.qType] || 0) + 1; });
     const qtList = qTypesFor(S.subject, qtCounts);
     const totalAllQt = Object.values(qtCounts).reduce((a, b) => a + b, 0);
-    const activeGrades = GRADES.filter((g) => ITEMS.some((x) => x.subject === S.subject && x.grade === g));
+    const activeJr = JR_GRADES.filter((g) => ITEMS.some((x) => x.subject === S.subject && x.grade === g));
+    const activeHs = HS_GRADES.filter((g) => ITEMS.some((x) => x.subject === S.subject && x.grade === g));
     const years = [...new Set(subjectPool().map((x) => x.year))].filter((y) => y >= 2024).sort((a, b) => b - a);
     const activeDists = DISTRICTS.filter((d) => subjectPool().some((x) => x.districts.includes(d)));
 
@@ -629,7 +633,9 @@
       </div></div>
       <div class="frow"><span>年级</span><div class="fopts" role="group" aria-label="选择年级">
         <button type="button" class="${!S.grade ? "on" : ""}" data-zj-grade="">全部年级</button>
-        ${activeGrades.map((g) => `<button type="button" class="${S.grade === g ? "on" : ""}" data-zj-grade="${esc(g)}">${esc(g)} <i>${gradeCnt(g)}</i></button>`).join("")}
+        ${activeJr.length && activeHs.length ? `<button type="button" class="f-stage${S.grade === "初中" ? " on" : ""}" data-zj-grade="初中">初中 <i>${gradeCnt("初中")}</i></button>` : ""}
+        ${activeJr.map((g) => `<button type="button" class="${S.grade === g ? "on" : ""}" data-zj-grade="${esc(g)}">${esc(g)} <i>${gradeCnt(g)}</i></button>`).join("")}
+        ${activeHs.length ? `<span class="f-sep" aria-hidden="true"></span><button type="button" class="f-stage is-hs${S.grade === "高中" ? " on" : ""}" data-zj-grade="高中">高中 <i>${gradeCnt("高中")}</i></button>${activeHs.map((g) => `<button type="button" class="${S.grade === g ? "on" : ""}" data-zj-grade="${esc(g)}">${esc(g)} <i>${gradeCnt(g)}</i></button>`).join("")}` : ""}
       </div></div>
       ${S.tab === "pick" ? `<div class="frow"><span>题型</span><div class="fopts" role="group" aria-label="按题型筛选">
         <button type="button" class="${!S.qType ? "on" : ""}" data-zj-qt="">全部题型 <i>${totalAllQt}</i></button>

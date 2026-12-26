@@ -17,15 +17,18 @@
   const SEARCH = svg('<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>', 20);
 
   // ==================== 试卷信息 ====================
-  const GRADES = ["七年级", "八年级", "九年级", "高一", "高二", "高三"];
+  const JR_GRADES = ["七年级", "八年级", "九年级"];
+  const HS_GRADES = ["高一", "高二", "高三"];
+  const GRADES = [...JR_GRADES, ...HS_GRADES];
+  const matchGrade = (g, f) => !f || (f === "初中" ? JR_GRADES.includes(g) : f === "高中" ? HS_GRADES.includes(g) : g === f);
   const SUBJECTS = ["数学", "英语", "语文", "物理", "化学", "历史", "道法", "地理", "生物"];
   const TYPES = [["mid", "期中"], ["final", "期末"], ["mock", "一模二模"], ["zk", "中考真题"], ["other", "月考和单元"]];
-  const DISTRICTS = ["历下区", "市中区", "槐荫区", "天桥区", "历城区", "高新区", "章丘区", "长清区", "莱芜区", "济阳区", "钢城区", "商河县", "平阴县", "济南市统考"];
+  const DISTRICTS = ["历下区", "市中区", "槐荫区", "天桥区", "历城区", "高新区", "章丘区", "长清区", "莱芜区", "济阳区", "钢城区", "商河县", "平阴县", "济南市统考", "山东省实验中学"];
   const districtsOf = (p) => (Array.isArray(p.districts) && p.districts.length ? p.districts : String(p.district || "").split(/[\/、&·，,]+/)).map((d) => { const v = String(d).trim(); return v === "济南市" || v === "济南统考" ? "济南市统考" : v; }).filter(Boolean);
   function typeOf(p) {
     const s = `${p.title} ${p.shortTitle || ""} ${p.examType || ""} ${p.term || ""}`;
     if (/中考真题|中考.{0,6}官方真题|年济南(?:市)?中考|年济南市.{0,8}中考(?:真题|试)/.test(s) && !/[一二三]模|模拟|适应/.test(s)) return "zk";
-    if (/[一二三]模|模拟|学业水平|适应性|中考|复习诊断/.test(s)) return "mock";
+    if (/[一二三]模|[一二三]诊|模拟|学业水平|适应性|中考|诊断/.test(s)) return "mock";
     if (/期末/.test(s)) return "final";
     if (/期中/.test(s)) return "mid";
     return "other";
@@ -57,7 +60,7 @@
     meta.set(p.id, m);
     return m;
   }
-  const WORDS = /历下|市中|槐荫|天桥|历城|高新|章丘|莱芜|商河|济阳|长清|钢城|平阴|育英|稼轩|东南片区|济南|[七八九]年级|[七八九][上下]|初[一二三][上下]?|高[一二三]|[上下]学期|[上下]册|英语|数学|物理|语文|化学|生物|地理|历史|道德与法治|道法|政治|含?听力(?:录音)?|期中|期末|[一二三]模|模拟|适应性|中考|月考|统考|单元|u\d+|(?:20)?2\d\.\d{1,2}|20\d\d年?|\d{1,2}月/g;
+  const WORDS = /历下|市中|槐荫|天桥|历城|高新|章丘|莱芜|商河|济阳|长清|钢城|平阴|育英|稼轩|省实验|山师附|东南片区|济南|[七八九]年级|[七八九][上下]|初[一二三][上下]?|高[一二三][上下]?|初中|高中|[上下]学期|[上下]册|英语|数学|物理|语文|化学|生物|地理|历史|道德与法治|道法|政治|含?听力(?:录音)?|期中|期末|[一二三]模|[一二三]诊|诊断|模拟|适应性|中考|高考|月考|统考|单元|u\d+|(?:20)?2\d\.\d{1,2}|20\d\d年?|\d{1,2}月/g;
   function matches(hay, kw) {
     const norm = kw.toLowerCase().replace(/([789])(?=年级|上|下)/g, (m) => ({ 7: "七", 8: "八", 9: "九" }[m])).replace(/初中|真题|试题|试卷|卷子/g, " ");
     return norm.split(/[\s,，、+/]+/).filter(Boolean).every((tk) => {
@@ -90,7 +93,8 @@
   }
   function row(p) {
     const m = info(p), [q, w] = p.n || [C.getPaperMetaCounts(p).qCount, 0], fav = favs.has(p.id), f = p.f || "";
-    const tags = [f.includes("l") ? { t: "含听力", c: "tag-listen" } : null, f.includes("s") ? { t: p.subject === "语文" ? "逐题精讲" : "分步解答" } : null, f.includes("t") ? { t: "逐句翻译" } : null, f.includes("p") ? { t: "部分答案待补" } : null].filter(Boolean);
+    const isHs = HS_GRADES.includes(p.grade);
+    const tags = [isHs ? { t: `高中 · ${p.grade}`, c: "tag-hs" } : null, f.includes("l") ? { t: "含听力", c: "tag-listen" } : null, f.includes("s") ? { t: p.subject === "语文" ? "逐题精讲" : "分步解答" } : null, f.includes("t") ? { t: "逐句翻译" } : null, f.includes("p") ? { t: "部分答案待补" } : null].filter(Boolean);
     return `<li class="prow s-${esc(p.subject)}"><span class="subj">${esc(p.subject)}</span>
       <div><h3><a href="#/p/${esc(p.id)}">${esc(m.title)}</a></h3>
         <p class="meta"><span>${q} 题${w ? "，含作文" : ""}</span>${p.duration ? `<span>${p.duration} 分钟</span>` : ""}${p.totalScore ? `<span>${p.totalScore} 分</span>` : ""}${tags.map((x) => `<em${x.c ? ` class="${x.c}"` : ""}>${x.t}</em>`).join("")}</p></div>
@@ -98,7 +102,7 @@
   }
   const pass = (p, skip) => {
     const m = info(p);
-    return (skip === "grade" || !F.grade || p.grade === F.grade) && (skip === "subject" || !F.subject || p.subject === F.subject) && (skip === "type" || !F.type || m.type === F.type)
+    return (skip === "grade" || matchGrade(p.grade, F.grade)) && (skip === "subject" || !F.subject || p.subject === F.subject) && (skip === "type" || !F.type || m.type === F.type)
       && (skip === "district" || !F.district || m.ds.includes(F.district)) && (skip === "year" || !F.year || (F.year === "old" ? Math.floor(m.month / 100) < 2025 : Math.floor(m.month / 100) === +F.year)) && (!F.q.trim() || matches(m.hay, F.q.trim()));
   };
   function filtered() {
@@ -117,12 +121,16 @@
       ${list.length > F.n ? `<div class="more"><button type="button" class="btn btn-lg" data-more>再看 ${Math.min(PAGE, list.length - F.n)} 套</button></div>` : ""}`;
   }
   function filterHTML() {
-    const cnt = (k, v) => PAPERS.reduce((n, p) => { const m = info(p); if (!pass(p, k)) return n; const y = Math.floor(m.month / 100); return n + (k === "grade" ? p.grade === v : k === "subject" ? p.subject === v : k === "type" ? m.type === v : k === "district" ? m.ds.includes(v) : v === "old" ? y < 2025 : y === +v); }, 0);
+    const cnt = (k, v) => PAPERS.reduce((n, p) => { const m = info(p); if (!pass(p, k)) return n; const y = Math.floor(m.month / 100); return n + (k === "grade" ? matchGrade(p.grade, v) : k === "subject" ? p.subject === v : k === "type" ? m.type === v : k === "district" ? m.ds.includes(v) : v === "old" ? y < 2025 : y === +v); }, 0);
     const years = [...new Set(PAPERS.map((p) => Math.floor(info(p).month / 100)))].filter((y) => y >= 2025).sort((a, b) => b - a).map((y) => [String(y), String(y)]);
+    const gBtn = (v, t, extraCls) => { const n = cnt("grade", v); return `<button type="button" class="${extraCls ? extraCls + " " : ""}${F.grade === v ? "on" : n ? "" : "none"}" data-f="grade" data-v="${esc(v)}" aria-pressed="${F.grade === v}" title="${n} 套">${esc(t)}</button>`; };
+    const jrHas = JR_GRADES.filter((g) => PAPERS.some((p) => p.grade === g));
+    const hsHas = HS_GRADES.filter((g) => PAPERS.some((p) => p.grade === g));
+    const gradeRow = `<div class="frow"><span>年级</span><div class="fopts" role="group" aria-label="年级"><button type="button" class="${F.grade ? "" : "on"}" data-f="grade" data-v="">全部</button>${jrHas.length ? `${hsHas.length ? gBtn("初中", "初中", "f-stage") : ""}${jrHas.map((g) => gBtn(g, g)).join("")}` : ""}${hsHas.length ? `<span class="f-sep" aria-hidden="true"></span>${gBtn("高中", "高中", "f-stage is-hs")}${hsHas.map((g) => gBtn(g, g)).join("")}` : ""}</div></div>`;
     const rowF = (k, name, opts, ext) => `<div class="frow ${ext ? "ext" : ""}"><span>${name}</span><div class="fopts" role="group" aria-label="${name}"><button type="button" class="${F[k] ? "" : "on"}" data-f="${k}" data-v="">全部</button>${opts.map(([v, t]) => { const n = cnt(k, v); return `<button type="button" class="${F[k] === v ? "on" : n ? "" : "none"}" data-f="${k}" data-v="${esc(v)}" aria-pressed="${F[k] === v}" title="${n} 套">${esc(t)}</button>`; }).join("")}</div></div>`;
     const has = (arr, get) => arr.filter((v) => PAPERS.some((p) => get(p) === v || (Array.isArray(get(p)) && get(p).includes(v)))).map((v) => [v, v]);
     const ext = [F.type, F.district, F.year].filter(Boolean).length;
-    return rowF("grade", "年级", has(GRADES, (p) => p.grade)) + rowF("subject", "学科", has(SUBJECTS, (p) => p.subject)) + rowF("type", "考试", TYPES, 1) + rowF("district", "地区", has(DISTRICTS, (p) => info(p).ds).map(([v]) => [v, v.replace(/统考$/, "统考")]), 1) + rowF("year", "年份", [...years, ["old", "更早"]], 1)
+    return gradeRow + rowF("subject", "学科", has(SUBJECTS, (p) => p.subject)) + rowF("type", "考试", TYPES, 1) + rowF("district", "地区", has(DISTRICTS, (p) => info(p).ds).map(([v]) => [v, v.replace(/统考$/, "统考")]), 1) + rowF("year", "年份", [...years, ["old", "更早"]], 1)
       + `<button type="button" class="btn-link f-more only-m" data-fmore>${E.ICO.chev}考试、地区、年份${ext ? `（已选 ${ext}）` : ""}</button>`;
   }
   function going() {
@@ -425,9 +433,12 @@
     if (G) G.forEach(([t, g]) => { if (!units[t]) return; let x = groups.find((y) => y.g === g); if (!x) groups.push((x = { g, l: [] })); x.l.push(t); });
     else groups.push({ g: "", l: Object.keys(units).sort((a, b) => units[b] - units[a]) });
     const seg = (k, arr) => `<div class="fopts">${arr.map(([v, t]) => `<button type="button" class="${String(R[k]) === String(v) ? "on" : ""}" data-r="${k}" data-v="${v}">${t}</button>`).join("")}</div>`;
+    const prJr = JR_GRADES.filter((g) => PAPERS.some((p) => p.grade === g && p.subject === R.subject));
+    const prHs = HS_GRADES.filter((g) => PAPERS.some((p) => p.grade === g && p.subject === R.subject));
+    const prGradeHTML = `<div class="fopts">${prJr.map((g) => `<button type="button" class="${R.grade === g ? "on" : ""}" data-r="grade" data-v="${g}">${g}</button>`).join("")}${prHs.length ? `<span class="f-sep" aria-hidden="true"></span><span class="f-grp-tag is-hs">高中</span>${prHs.map((g) => `<button type="button" class="${R.grade === g ? "on" : ""}" data-r="grade" data-v="${g}">${g}</button>`).join("")}` : ""}</div>`;
     $("#pr").innerHTML = `<div class="filters">
         <div class="frow"><span>学科</span>${seg("subject", subs.map((s) => [s, s]))}</div>
-        <div class="frow"><span>年级</span>${seg("grade", GRADES.filter((g) => PAPERS.some((p) => p.grade === g && p.subject === R.subject)).map((g) => [g, g]))}</div>
+        <div class="frow"><span>年级</span>${prGradeHTML}</div>
         ${en(R.subject) ? "" : `<div class="frow"><span>题数</span>${seg("size", [[5, "5 题"], [10, "10 题"], [20, "20 题"]])}</div>`}</div>
       ${groups.some((g) => g.l.length) ? `<div class="panel">${groups.map((g) => `<div class="tg">${g.g ? `<h3>${esc(g.g)}</h3>` : ""}<div class="topics">${g.l.map((t) => `<button type="button" data-topic="${esc(t)}">${esc(t)}<i>${units[t]} ${en(R.subject) ? "篇" : "题"}</i></button>`).join("")}</div></div>`).join("")}</div>` : '<div class="empty"><h3>这个年级暂时没有这一科的题</h3><p>换个年级看看。</p></div>'}`;
   }
@@ -707,7 +718,7 @@
       ${fv.length ? `<ul class="plist">${fv.map(row).join("")}</ul>` : '<div class="panel">还没有收藏。在试卷列表里点星星，就会出现在这里。</div>'}
       ${done.length ? `<h2 class="sec-h">最近做过<small>共 ${collectHistory().length} 条记录 · <a href="#/history">查看完整做题历史时间轴 →</a></small></h2><ul class="plist">${done.slice(0, 8).map((x) => row(x[0])).join("")}</ul>` : ""}
       <h2 class="sec-h" id="set">设置</h2><div class="panel">
-        <div class="setr"><span>我的年级</span>${opt("grade", [["", "不限"], ...GRADES.slice(0, 3).map((g) => [g, g]), ["高一", "高一"]])}</div>
+        <div class="setr"><span>我的年级</span><div class="fopts"><button type="button" class="${!me.grade ? "on" : ""}" data-me="grade" data-v="">不限</button>${JR_GRADES.map((g) => `<button type="button" class="${me.grade === g ? "on" : ""}" data-me="grade" data-v="${g}">${g}</button>`).join("")}${(() => { const hs = HS_GRADES.filter((g) => PAPERS.some((p) => p.grade === g)); return hs.length ? `<span class="f-sep" aria-hidden="true"></span><span class="f-grp-tag is-hs">高中</span>${hs.map((g) => `<button type="button" class="${me.grade === g ? "on" : ""}" data-me="grade" data-v="${g}">${g}</button>`).join("")}` : ""; })()}</div></div>
         <div class="setr"><span>我的地区</span>${opt("district", [["", "不限"], ...DISTRICTS.filter((d) => PAPERS.some((p) => info(p).ds.includes(d))).map((d) => [d, d])])}</div>
         <div class="setr"><span>背景</span><div class="fopts">${[["light", "白色"], ["paper", "护眼"], ["dark", "夜间"]].map(([v, t]) => `<button type="button" class="${(pf.theme || "light") === v ? "on" : ""}" data-theme-set="${v}">${t}</button>`).join("")}</div></div>
         <div class="setr"><span>备份</span><div><button type="button" class="btn" data-backup>${E.ICO.down}导出备份</button><button type="button" class="btn" data-restore>导入备份</button><p>作答、错题、单词和收藏只存在这台设备的浏览器里，清理浏览器数据会丢失。换设备或清理前，先导出一份。</p></div></div></div>`;
