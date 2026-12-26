@@ -1,0 +1,13 @@
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 1827.32it/s]
+Loading weights:   0%|          | 0/424 [00:00<?, ?it/s]Loading weights: 100%|██████████| 424/424 [00:00<00:00, 22941.57it/s]
+jn-7-eng-b-shizhong-mid-2025: 141 clips, 132 pass at once
+  seed 1: 9 tried, 0 now pass
+  seed 2: 9 tried, 0 now pass
+  seed 3: 9 tried, 0 now pass
+  seed 4: 2 tried, 0 now pass
+  seed 5: 2 tried, 0 now pass
+  seed 6: 2 tried, 0 now pass
+  seed 7: 2 tried, 0 now pass
+  seed 8: 2 tried, 0 now pass
+  seed L0: 2 tried, 2 now pass
+LISTEN jn-7-eng-b-shizhong-mid-2025: clips 141 first 132 other seed 2 left 0
