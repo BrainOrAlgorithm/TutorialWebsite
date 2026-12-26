@@ -1,0 +1,1446 @@
+{
+ "id": "N2-W-025",
+ "unknown": [],
+ "items": [
+  {
+   "kind": "w",
+   "w": "take a turn for the better",
+   "pos": "phr.",
+   "key": "take-a-turn-for-the-better",
+   "text": "take a turn for the better.",
+   "ps": "tˈAk ɐ tˈɜɹn fɔɹ ðə bˈɛTəɹ .",
+   "file": "audio/w/take-a-turn-for-the-better.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take a vote",
+   "pos": "phr.",
+   "key": "take-a-vote",
+   "text": "take a vote.",
+   "ps": "tˈAk ɐ vˈOt .",
+   "file": "audio/w/take-a-vote.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take action to do",
+   "pos": "",
+   "key": "take-action-to-do",
+   "text": "take action to do.",
+   "ps": "tˈAk ˈækʃən tə dˈu .",
+   "file": "audio/w/take-action-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take along",
+   "pos": "phr.",
+   "key": "take-along",
+   "text": "take along.",
+   "ps": "tˈAk əlˈɔŋ .",
+   "file": "audio/w/take-along.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take ... apart",
+   "pos": "phr.",
+   "key": "take-apart~df1ca29e",
+   "text": "take something apart.",
+   "ps": "tˈAk sˈʌmθˌɪŋ əpˈɑɹt .",
+   "file": "audio/w/take-apart~df1ca29e.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take aspirin",
+   "pos": "phr.",
+   "key": "take-aspirin",
+   "text": "take aspirin.",
+   "ps": "tˈAk ˈæspəɹən .",
+   "file": "audio/w/take-aspirin.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take ... away from",
+   "pos": "phr.",
+   "key": "take-away-from~b2f7960a",
+   "text": "take something away from something.",
+   "ps": "tˈAk sˈʌmθˌɪŋ əwˈA fɹʌm sˈʌmθˌɪŋ .",
+   "file": "audio/w/take-away-from~b2f7960a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take back one's words",
+   "pos": "phr.",
+   "key": "take-back-one-s-words~32437dae",
+   "text": "take back one's words.",
+   "ps": "tˈAk bˈæk wˈʌnz wˈɜɹdz .",
+   "file": "audio/w/take-back-one-s-words~32437dae.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take back one's words",
+   "pos": "",
+   "key": "take-back-one-s-words~32437dae",
+   "text": "take back one's words.",
+   "ps": "tˈAk bˈæk wˈʌnz wˈɜɹdz .",
+   "file": "audio/w/take-back-one-s-words~32437dae.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take ... back to",
+   "pos": "phr.",
+   "key": "take-back-to~12c33770",
+   "text": "take something back to something.",
+   "ps": "tˈAk sˈʌmθˌɪŋ bˈæk tə sˈʌmθˌɪŋ .",
+   "file": "audio/w/take-back-to~12c33770.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take breaks",
+   "pos": "phr.",
+   "key": "take-breaks",
+   "text": "take breaks.",
+   "ps": "tˈAk bɹˈAks .",
+   "file": "audio/w/take-breaks.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take Bus No. ...",
+   "pos": "phr.",
+   "key": "take-bus-no~37c228f1",
+   "text": "take Bus No.",
+   "ps": "tˈAk bˈʌs nˈO .",
+   "file": "audio/w/take-bus-no~37c228f1.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take care of itself",
+   "pos": "phr.",
+   "key": "take-care-of-itself",
+   "text": "take care of itself.",
+   "ps": "tˈAk kˈɛɹ ʌv ɪtsˈɛlf .",
+   "file": "audio/w/take-care-of-itself.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take care of itself",
+   "pos": "",
+   "key": "take-care-of-itself",
+   "text": "take care of itself.",
+   "ps": "tˈAk kˈɛɹ ʌv ɪtsˈɛlf .",
+   "file": "audio/w/take-care-of-itself.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take control of",
+   "pos": "phr.",
+   "key": "take-control-of",
+   "text": "take control of.",
+   "ps": "tˈAk kəntɹˈOl ʌv .",
+   "file": "audio/w/take-control-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take good care of ourselves",
+   "pos": "",
+   "key": "take-good-care-of-ourselves",
+   "text": "take good care of ourselves.",
+   "ps": "tˈAk ɡˈʊd kˈɛɹ ʌv Wɹsˈɛlvz .",
+   "file": "audio/w/take-good-care-of-ourselves.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take group photos",
+   "pos": "phr.",
+   "key": "take-group-photos",
+   "text": "take group photos.",
+   "ps": "tˈAk ɡɹˈup fˈOTˌOz .",
+   "file": "audio/w/take-group-photos.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take ... in one's arms",
+   "pos": "phr.",
+   "key": "take-in-one-s-arms~af202eb8",
+   "text": "take something in one's arms.",
+   "ps": "tˈAk sˈʌmθˌɪŋ ɪn wˈʌnz ˈɑɹmz .",
+   "file": "audio/w/take-in-one-s-arms~af202eb8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take it",
+   "pos": "phr.",
+   "key": "take-it",
+   "text": "take it.",
+   "ps": "tˈAk ɪt .",
+   "file": "audio/w/take-it.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take Metro Line 4 / take Subway Line 4",
+   "pos": "",
+   "key": "take-metro-line-4-take-subway-line-4~29753c00",
+   "text": "take Metro Line 4 or take Subway Line 4.",
+   "ps": "tˈAk mˈɛtɹO lˈIn fˈɔɹ ɔɹ tˈAk sˈʌbwˌA lˈIn fˈɔɹ .",
+   "file": "audio/w/take-metro-line-4-take-subway-line-4~29753c00.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take more exercise",
+   "pos": "",
+   "key": "take-more-exercise",
+   "text": "take more exercise.",
+   "ps": "tˈAk mˈɔɹ ˈɛksəɹsˌIz .",
+   "file": "audio/w/take-more-exercise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take more exercise",
+   "pos": "phr.",
+   "key": "take-more-exercise",
+   "text": "take more exercise.",
+   "ps": "tˈAk mˈɔɹ ˈɛksəɹsˌIz .",
+   "file": "audio/w/take-more-exercise.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take notes of",
+   "pos": "phr.",
+   "key": "take-notes-of",
+   "text": "take notes of.",
+   "ps": "tˈAk nˈOts ʌv .",
+   "file": "audio/w/take-notes-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take on a challenge",
+   "pos": "phr.",
+   "key": "take-on-a-challenge",
+   "text": "take on a challenge.",
+   "ps": "tˈAk ˌɔn ɐ ʧˈælənʤ .",
+   "file": "audio/w/take-on-a-challenge.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take on a life of its own",
+   "pos": "phr.",
+   "key": "take-on-a-life-of-its-own",
+   "text": "take on a life of its own.",
+   "ps": "tˈAk ˌɔn ɐ lˈIf ʌv ɪts ˈOn .",
+   "file": "audio/w/take-on-a-life-of-its-own.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take one's advice",
+   "pos": "phr.",
+   "key": "take-one-s-advice~2791ac20",
+   "text": "take one's advice.",
+   "ps": "tˈAk wˈʌnz ədvˈIs .",
+   "file": "audio/w/take-one-s-advice~2791ac20.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take one's advice",
+   "pos": "",
+   "key": "take-one-s-advice~2791ac20",
+   "text": "take one's advice.",
+   "ps": "tˈAk wˈʌnz ədvˈIs .",
+   "file": "audio/w/take-one-s-advice~2791ac20.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take one's breath away",
+   "pos": "phr.",
+   "key": "take-one-s-breath-away~efd78918",
+   "text": "take one's breath away.",
+   "ps": "tˈAk wˈʌnz bɹˈɛθ əwˈA .",
+   "file": "audio/w/take-one-s-breath-away~efd78918.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take one's breath away",
+   "pos": "",
+   "key": "take-one-s-breath-away~efd78918",
+   "text": "take one's breath away.",
+   "ps": "tˈAk wˈʌnz bɹˈɛθ əwˈA .",
+   "file": "audio/w/take-one-s-breath-away~efd78918.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take one's first step",
+   "pos": "phr.",
+   "key": "take-one-s-first-step~0ab4cf8c",
+   "text": "take one's first step.",
+   "ps": "tˈAk wˈʌnz fˈɜɹst stˈɛp .",
+   "file": "audio/w/take-one-s-first-step~0ab4cf8c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take ... out",
+   "pos": "phr.",
+   "key": "take-out~b13b6cf4",
+   "text": "take something out.",
+   "ps": "tˈAk sˈʌmθˌɪŋ ˈWt .",
+   "file": "audio/w/take-out~b13b6cf4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take ... out of",
+   "pos": "phr.",
+   "key": "take-out-of~2832595d",
+   "text": "take something out of something.",
+   "ps": "tˈAk sˈʌmθˌɪŋ ˈWt ʌv sˈʌmθˌɪŋ .",
+   "file": "audio/w/take-out-of~2832595d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take out the trash",
+   "pos": "phr.",
+   "key": "take-out-the-trash",
+   "text": "take out the trash.",
+   "ps": "tˈAk ˈWt ðə tɹˈæʃ .",
+   "file": "audio/w/take-out-the-trash.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take photos / pictures",
+   "pos": "",
+   "key": "take-photos-pictures~6421a8b5",
+   "text": "take photos or pictures.",
+   "ps": "tˈAk fˈOTˌOz ɔɹ pˈɪkʧəɹz .",
+   "file": "audio/w/take-photos-pictures~6421a8b5.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take pride in = be proud of",
+   "pos": "",
+   "key": "take-pride-in-be-proud-of~ed274d40",
+   "text": "take pride in, be proud of.",
+   "ps": "tˈAk pɹˈId ˈɪn , bi pɹˈWd ʌv .",
+   "file": "audio/w/take-pride-in-be-proud-of~ed274d40.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take regular breaks",
+   "pos": "",
+   "key": "take-regular-breaks",
+   "text": "take regular breaks.",
+   "ps": "tˈAk ɹˈɛɡjələɹ bɹˈAks .",
+   "file": "audio/w/take-regular-breaks.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take responsibilities",
+   "pos": "",
+   "key": "take-responsibilities",
+   "text": "take responsibilities.",
+   "ps": "tˈAk ɹəspˌɑnsəbˈɪləTiz .",
+   "file": "audio/w/take-responsibilities.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take responsibilities",
+   "pos": "phr.",
+   "key": "take-responsibilities",
+   "text": "take responsibilities.",
+   "ps": "tˈAk ɹəspˌɑnsəbˈɪləTiz .",
+   "file": "audio/w/take-responsibilities.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take sb. aside",
+   "pos": "phr.",
+   "key": "take-sb-aside~67872ea7",
+   "text": "take somebody aside.",
+   "ps": "tˈAk sˈʌmbədi əsˈId .",
+   "file": "audio/w/take-sb-aside~67872ea7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take sb. back to",
+   "pos": "phr.",
+   "key": "take-sb-back-to~5d222bdb",
+   "text": "take somebody back to.",
+   "ps": "tˈAk sˈʌmbədi bˈæk tu .",
+   "file": "audio/w/take-sb-back-to~5d222bdb.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take some medicine",
+   "pos": "phr.",
+   "key": "take-some-medicine",
+   "text": "take some medicine.",
+   "ps": "tˈAk sˌʌm mˈɛdəsᵊn .",
+   "file": "audio/w/take-some-medicine.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take the blame",
+   "pos": "phr.",
+   "key": "take-the-blame",
+   "text": "take the blame.",
+   "ps": "tˈAk ðə blˈAm .",
+   "file": "audio/w/take-the-blame.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take the dog for a walk",
+   "pos": "phr.",
+   "key": "take-the-dog-for-a-walk",
+   "text": "take the dog for a walk.",
+   "ps": "tˈAk ðə dˈɔɡ fɔɹ ɐ wˈɔk .",
+   "file": "audio/w/take-the-dog-for-a-walk.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take the dog for a walk / walk the dog",
+   "pos": "",
+   "key": "take-the-dog-for-a-walk-walk-the-dog~0240077f",
+   "text": "take the dog for a walk or walk the dog.",
+   "ps": "tˈAk ðə dˈɔɡ fɔɹ ɐ wˈɔk ɔɹ wˈɔk ðə dˈɔɡ .",
+   "file": "audio/w/take-the-dog-for-a-walk-walk-the-dog~0240077f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take the medicine",
+   "pos": "phr.",
+   "key": "take-the-medicine",
+   "text": "take the medicine.",
+   "ps": "tˈAk ðə mˈɛdəsᵊn .",
+   "file": "audio/w/take-the-medicine.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take the place of",
+   "pos": "phr.",
+   "key": "take-the-place-of",
+   "text": "take the place of.",
+   "ps": "tˈAk ðə plˈAs ʌv .",
+   "file": "audio/w/take-the-place-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take the place of",
+   "pos": "",
+   "key": "take-the-place-of",
+   "text": "take the place of.",
+   "ps": "tˈAk ðə plˈAs ʌv .",
+   "file": "audio/w/take-the-place-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take the train",
+   "pos": "phr.",
+   "key": "take-the-train",
+   "text": "take the train.",
+   "ps": "tˈAk ðə tɹˈAn .",
+   "file": "audio/w/take-the-train.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take ... time to do sth.",
+   "pos": "",
+   "key": "take-time-to-do-sth~0c069020",
+   "text": "take something time to do something.",
+   "ps": "tˈAk sˈʌmθˌɪŋ tˈIm tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/take-time-to-do-sth~0c069020.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take ... to the extreme",
+   "pos": "",
+   "key": "take-to-the-extreme~6aedbcca",
+   "text": "take something to the extreme.",
+   "ps": "tˈAk sˈʌmθˌɪŋ tə ði ɪkstɹˈim .",
+   "file": "audio/w/take-to-the-extreme~6aedbcca.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take trips",
+   "pos": "phr.",
+   "key": "take-trips",
+   "text": "take trips.",
+   "ps": "tˈAk tɹˈɪps .",
+   "file": "audio/w/take-trips.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take trips",
+   "pos": "",
+   "key": "take-trips",
+   "text": "take trips.",
+   "ps": "tˈAk tɹˈɪps .",
+   "file": "audio/w/take-trips.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take turns to do",
+   "pos": "phr.",
+   "key": "take-turns-to-do",
+   "text": "take turns to do.",
+   "ps": "tˈAk tˈɜɹnz tə dˈu .",
+   "file": "audio/w/take-turns-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take turns to do",
+   "pos": "",
+   "key": "take-turns-to-do",
+   "text": "take turns to do.",
+   "ps": "tˈAk tˈɜɹnz tə dˈu .",
+   "file": "audio/w/take-turns-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take turns to do sth.",
+   "pos": "",
+   "key": "take-turns-to-do-sth~66f72195",
+   "text": "take turns to do something.",
+   "ps": "tˈAk tˈɜɹnz tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/take-turns-to-do-sth~66f72195.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take up a new hobby",
+   "pos": "",
+   "key": "take-up-a-new-hobby",
+   "text": "take up a new hobby.",
+   "ps": "tˈAk ˌʌp ɐ nˈu hˈɑbi .",
+   "file": "audio/w/take-up-a-new-hobby.opus"
+  },
+  {
+   "kind": "w",
+   "w": "take up space",
+   "pos": "phr.",
+   "key": "take-up-space",
+   "text": "take up space.",
+   "ps": "tˈAk ˌʌp spˈAs .",
+   "file": "audio/w/take-up-space.opus"
+  },
+  {
+   "kind": "w",
+   "w": "talk big",
+   "pos": "phr.",
+   "key": "talk-big",
+   "text": "talk big.",
+   "ps": "tˈɔk bˈɪɡ .",
+   "file": "audio/w/talk-big.opus"
+  },
+  {
+   "kind": "w",
+   "w": "talk big",
+   "pos": "",
+   "key": "talk-big",
+   "text": "talk big.",
+   "ps": "tˈɔk bˈɪɡ .",
+   "file": "audio/w/talk-big.opus"
+  },
+  {
+   "kind": "w",
+   "w": "talk to oneself",
+   "pos": "",
+   "key": "talk-to-oneself",
+   "text": "talk to oneself.",
+   "ps": "tˈɔk tə wˌʌnsˈɛlf .",
+   "file": "audio/w/talk-to-oneself.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tall building",
+   "pos": "",
+   "key": "tall-building",
+   "text": "tall building.",
+   "ps": "tˈɔl bˈɪldɪŋ .",
+   "file": "audio/w/tall-building.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tallest",
+   "pos": "adj.",
+   "key": "tallest",
+   "text": "tallest.",
+   "ps": "tˈɔlɪst .",
+   "file": "audio/w/tallest.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Tang Dynasty",
+   "pos": "n.",
+   "key": "tang-dynasty~e3e8470d",
+   "text": "Tang Dynasty.",
+   "ps": "tˈɑŋ dˈInəsti .",
+   "file": "audio/w/tang-dynasty~e3e8470d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tap away",
+   "pos": "phr.",
+   "key": "tap-away",
+   "text": "tap away.",
+   "ps": "tˈæp əwˈA .",
+   "file": "audio/w/tap-away.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tap away",
+   "pos": "",
+   "key": "tap-away",
+   "text": "tap away.",
+   "ps": "tˈæp əwˈA .",
+   "file": "audio/w/tap-away.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tape",
+   "pos": "v.",
+   "key": "tape",
+   "text": "tape.",
+   "ps": "tˈAp .",
+   "file": "audio/w/tape.opus"
+  },
+  {
+   "kind": "w",
+   "w": "target",
+   "pos": "n.",
+   "key": "target",
+   "text": "target.",
+   "ps": "tˈɑɹɡət .",
+   "file": "audio/w/target.opus"
+  },
+  {
+   "kind": "w",
+   "w": "targeted",
+   "pos": "adj.",
+   "key": "targeted",
+   "text": "targeted.",
+   "ps": "tˈɑɹɡəTᵻd .",
+   "file": "audio/w/targeted.opus"
+  },
+  {
+   "kind": "w",
+   "w": "taste like",
+   "pos": "phr.",
+   "key": "taste-like",
+   "text": "taste like.",
+   "ps": "tˈAst lˈIk .",
+   "file": "audio/w/taste-like.opus"
+  },
+  {
+   "kind": "w",
+   "w": "taxi fare",
+   "pos": "phr.",
+   "key": "taxi-fare",
+   "text": "taxi fare.",
+   "ps": "tˈæksi fˈɛɹ .",
+   "file": "audio/w/taxi-fare.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tea ceremony",
+   "pos": "n.",
+   "key": "tea-ceremony",
+   "text": "tea ceremony.",
+   "ps": "tˈi sˈɛɹəmˌOni .",
+   "file": "audio/w/tea-ceremony.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tea ceremony",
+   "pos": "",
+   "key": "tea-ceremony",
+   "text": "tea ceremony.",
+   "ps": "tˈi sˈɛɹəmˌOni .",
+   "file": "audio/w/tea-ceremony.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tea set",
+   "pos": "n. phr.",
+   "key": "tea-set",
+   "text": "tea set.",
+   "ps": "tˈi sˈɛt .",
+   "file": "audio/w/tea-set.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tea set",
+   "pos": "phr.",
+   "key": "tea-set",
+   "text": "tea set.",
+   "ps": "tˈi sˈɛt .",
+   "file": "audio/w/tea-set.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teach sb. English",
+   "pos": "",
+   "key": "teach-sb-english~8048f9bf",
+   "text": "teach somebody English.",
+   "ps": "tˈiʧ sˈʌmbədi ˈɪŋɡlɪʃ .",
+   "file": "audio/w/teach-sb-english~8048f9bf.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teaching material",
+   "pos": "n.",
+   "key": "teaching-material",
+   "text": "teaching material.",
+   "ps": "tˈiʧɪŋ mətˈɪɹiəl .",
+   "file": "audio/w/teaching-material.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teahouse",
+   "pos": "n.",
+   "key": "teahouse",
+   "text": "teahouse.",
+   "ps": "tˈihˌWs .",
+   "file": "audio/w/teahouse.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teamwork and communication skills",
+   "pos": "",
+   "key": "teamwork-and-communication-skills",
+   "text": "teamwork and communication skills.",
+   "ps": "tˈimwˌɜɹk ænd kəmjˌunəkˈAʃən skˈɪlz .",
+   "file": "audio/w/teamwork-and-communication-skills.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Teamwork makes the dream work!",
+   "pos": "",
+   "key": "teamwork-makes-the-dream-work~305f33ee",
+   "text": "Teamwork makes the dream work!",
+   "ps": "tˈimwˌɜɹk mˌAks ðə dɹˈim wˈɜɹk !",
+   "file": "audio/w/teamwork-makes-the-dream-work~305f33ee.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teapot",
+   "pos": "n.",
+   "key": "teapot",
+   "text": "teapot.",
+   "ps": "tˈipˌɑt .",
+   "file": "audio/w/teapot.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tears of happiness",
+   "pos": "",
+   "key": "tears-of-happiness",
+   "text": "tears of happiness.",
+   "ps": "tˈɪɹz ʌv hˈæpinəs .",
+   "file": "audio/w/tears-of-happiness.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tears of joy",
+   "pos": "phr.",
+   "key": "tears-of-joy",
+   "text": "tears of joy.",
+   "ps": "tˈɪɹz ʌv ʤˈY .",
+   "file": "audio/w/tears-of-joy.opus"
+  },
+  {
+   "kind": "w",
+   "w": "teaspoonful",
+   "pos": "n.",
+   "key": "teaspoonful",
+   "text": "teaspoonful.",
+   "ps": "tˈispˌunfˌʊl .",
+   "file": "audio/w/teaspoonful.opus"
+  },
+  {
+   "kind": "w",
+   "w": "technological",
+   "pos": "adj.",
+   "key": "technological",
+   "text": "technological.",
+   "ps": "tˌɛknəlˈɑʤəkᵊl .",
+   "file": "audio/w/technological.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Teddy bear",
+   "pos": "n.",
+   "key": "teddy-bear~a0059791",
+   "text": "Teddy bear.",
+   "ps": "tˈɛdi bˈɛɹ .",
+   "file": "audio/w/teddy-bear~a0059791.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell ... about",
+   "pos": "phr.",
+   "key": "tell-about~f634e761",
+   "text": "tell something about something.",
+   "ps": "tˈɛl sˈʌmθˌɪŋ əbˈWt sˈʌmθˌɪŋ .",
+   "file": "audio/w/tell-about~f634e761.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell ... apart",
+   "pos": "phr.",
+   "key": "tell-apart~b922ddca",
+   "text": "tell something apart.",
+   "ps": "tˈɛl sˈʌmθˌɪŋ əpˈɑɹt .",
+   "file": "audio/w/tell-apart~b922ddca.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell ... apart from ...",
+   "pos": "phr.",
+   "key": "tell-apart-from~a0ccbeac",
+   "text": "tell something apart from something.",
+   "ps": "tˈɛl sˈʌmθˌɪŋ əpˈɑɹt fɹʌm sˈʌmθˌɪŋ .",
+   "file": "audio/w/tell-apart-from~a0ccbeac.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell sb. not to do sth.",
+   "pos": "phr.",
+   "key": "tell-sb-not-to-do-sth~1c777c15",
+   "text": "tell somebody not to do something.",
+   "ps": "tˈɛl sˈʌmbədi nˌɑt tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/tell-sb-not-to-do-sth~1c777c15.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell sb. sth. about ...",
+   "pos": "phr.",
+   "key": "tell-sb-sth-about~27287f47",
+   "text": "tell somebody something about something.",
+   "ps": "tˈɛl sˈʌmbədi sˈʌmθˌɪŋ əbˈWt sˈʌmθˌɪŋ .",
+   "file": "audio/w/tell-sb-sth-about~27287f47.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell sb. stories",
+   "pos": "",
+   "key": "tell-sb-stories~1e9097ee",
+   "text": "tell somebody stories.",
+   "ps": "tˈɛl sˈʌmbədi stˈɔɹiz .",
+   "file": "audio/w/tell-sb-stories~1e9097ee.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell the differences",
+   "pos": "phr.",
+   "key": "tell-the-differences",
+   "text": "tell the differences.",
+   "ps": "tˈɛl ðə dˈɪfəɹənsᵻz .",
+   "file": "audio/w/tell-the-differences.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell the differences between",
+   "pos": "phr.",
+   "key": "tell-the-differences-between",
+   "text": "tell the differences between.",
+   "ps": "tˈɛl ðə dˈɪfəɹənsᵻz bətwˈin .",
+   "file": "audio/w/tell-the-differences-between.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell the differences between",
+   "pos": "",
+   "key": "tell-the-differences-between",
+   "text": "tell the differences between.",
+   "ps": "tˈɛl ðə dˈɪfəɹənsᵻz bətwˈin .",
+   "file": "audio/w/tell-the-differences-between.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tell the differences between ... and ...",
+   "pos": "phr.",
+   "key": "tell-the-differences-between-and~6b32ee54",
+   "text": "tell the differences between something and something.",
+   "ps": "tˈɛl ðə dˈɪfəɹənsᵻz bətwˈin sˈʌmθˌɪŋ ænd sˈʌmθˌɪŋ .",
+   "file": "audio/w/tell-the-differences-between-and~6b32ee54.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ten minutes' walk",
+   "pos": "n. phr.",
+   "key": "ten-minutes-walk~c15ae6c3",
+   "text": "ten minutes' walk.",
+   "ps": "tˈɛn mˈɪnəts wˈɔk .",
+   "file": "audio/w/ten-minutes-walk~c15ae6c3.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ten to nine 8:50",
+   "pos": "",
+   "key": "ten-to-nine-8-50~3bb3fc1a",
+   "text": "ten to nine eight fifty.",
+   "ps": "tˈɛn tə nˈIn ˈAt fˈɪfti .",
+   "file": "audio/w/ten-to-nine-8-50~3bb3fc1a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "ten to seven",
+   "pos": "",
+   "key": "ten-to-seven",
+   "text": "ten to seven.",
+   "ps": "tˈɛn tə sˈɛvən .",
+   "file": "audio/w/ten-to-seven.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tend to",
+   "pos": "phr.",
+   "key": "tend-to",
+   "text": "tend to.",
+   "ps": "tˈɛnd tu .",
+   "file": "audio/w/tend-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tenth",
+   "pos": "num.",
+   "key": "tenth",
+   "text": "tenth.",
+   "ps": "tˈɛnθ .",
+   "file": "audio/w/tenth.opus"
+  },
+  {
+   "kind": "w",
+   "w": "terrifying",
+   "pos": "adj.",
+   "key": "terrifying",
+   "text": "terrifying.",
+   "ps": "tˈɛɹəfˌIɪŋ .",
+   "file": "audio/w/terrifying.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tester",
+   "pos": "n.",
+   "key": "tester",
+   "text": "tester.",
+   "ps": "tˈɛstəɹ .",
+   "file": "audio/w/tester.opus"
+  },
+  {
+   "kind": "w",
+   "w": "tether",
+   "pos": "n.",
+   "key": "tether",
+   "text": "tether.",
+   "ps": "tˈɛðəɹ .",
+   "file": "audio/w/tether.opus"
+  },
+  {
+   "kind": "w",
+   "w": "textbook drama",
+   "pos": "n.",
+   "key": "textbook-drama",
+   "text": "textbook drama.",
+   "ps": "tˈɛkstbˌʊk dɹˈɑmə .",
+   "file": "audio/w/textbook-drama.opus"
+  },
+  {
+   "kind": "w",
+   "w": "textile",
+   "pos": "n.",
+   "key": "textile",
+   "text": "textile.",
+   "ps": "tˈɛkstˌIl .",
+   "file": "audio/w/textile.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thank sb. for doing",
+   "pos": "phr.",
+   "key": "thank-sb-for-doing~27826a0a",
+   "text": "thank somebody for doing.",
+   "ps": "θˈæŋk sˈʌmbədi fɔɹ dˈuɪŋ .",
+   "file": "audio/w/thank-sb-for-doing~27826a0a.opus"
+  },
+  {
+   "kind": "w",
+   "w": "Thank you for listening!",
+   "pos": "",
+   "key": "thank-you-for-listening~44ed1da1",
+   "text": "Thank you for listening!",
+   "ps": "θˈæŋk ju fɔɹ lˈɪsənɪŋ !",
+   "file": "audio/w/thank-you-for-listening~44ed1da1.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thanks for doing",
+   "pos": "phr.",
+   "key": "thanks-for-doing",
+   "text": "thanks for doing.",
+   "ps": "θˈæŋks fɔɹ dˈuɪŋ .",
+   "file": "audio/w/thanks-for-doing.opus"
+  },
+  {
+   "kind": "w",
+   "w": "that's a deal",
+   "pos": "phr.",
+   "key": "that-s-a-deal~8c7be8a5",
+   "text": "that's a deal.",
+   "ps": "ðˈæts ɐ dˈil .",
+   "file": "audio/w/that-s-a-deal~8c7be8a5.opus"
+  },
+  {
+   "kind": "w",
+   "w": "that's a deal",
+   "pos": "",
+   "key": "that-s-a-deal~8c7be8a5",
+   "text": "that's a deal.",
+   "ps": "ðˈæts ɐ dˈil .",
+   "file": "audio/w/that-s-a-deal~8c7be8a5.opus"
+  },
+  {
+   "kind": "w",
+   "w": "That's a good idea.",
+   "pos": "",
+   "key": "that-s-a-good-idea~738f5fd5",
+   "text": "That's a good idea.",
+   "ps": "ðˈæts ɐ ɡˈʊd Idˈiə .",
+   "file": "audio/w/that-s-a-good-idea~738f5fd5.opus"
+  },
+  {
+   "kind": "w",
+   "w": "That's the bell.",
+   "pos": "",
+   "key": "that-s-the-bell~6d557ed4",
+   "text": "That's the bell.",
+   "ps": "ðˈæts ðə bˈɛl .",
+   "file": "audio/w/that-s-the-bell~6d557ed4.opus"
+  },
+  {
+   "kind": "w",
+   "w": "that's the bell",
+   "pos": "",
+   "key": "that-s-the-bell~ee49f4d2",
+   "text": "that's the bell.",
+   "ps": "ðˈæts ðə bˈɛl .",
+   "file": "audio/w/that-s-the-bell~ee49f4d2.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the +",
+   "pos": "",
+   "key": "the~126f918d",
+   "text": "the.",
+   "ps": "ðˈʌ .",
+   "file": "audio/w/the~126f918d.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the amount of",
+   "pos": "phr.",
+   "key": "the-amount-of",
+   "text": "the amount of.",
+   "ps": "ði əmˈWnt ʌv .",
+   "file": "audio/w/the-amount-of.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Analects of Confucius",
+   "pos": "",
+   "key": "the-analects-of-confucius~8ab22f99",
+   "text": "the Analects of Confucius.",
+   "ps": "ði ˈænᵊlˌɛkts ʌv kənfjˈuʃəs .",
+   "file": "audio/w/the-analects-of-confucius~8ab22f99.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Belt and Road",
+   "pos": "phr.",
+   "key": "the-belt-and-road~21f100fe",
+   "text": "the Belt and Road.",
+   "ps": "ðə bˈɛlt ænd ɹˈOd .",
+   "file": "audio/w/the-belt-and-road~21f100fe.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the biggest desert",
+   "pos": "",
+   "key": "the-biggest-desert",
+   "text": "the biggest desert.",
+   "ps": "ðə bˈɪɡᵻst dˈɛzəɹt .",
+   "file": "audio/w/the-biggest-desert.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the birthplace of Confucius",
+   "pos": "",
+   "key": "the-birthplace-of-confucius~fcced7d0",
+   "text": "the birthplace of Confucius.",
+   "ps": "ðə bˈɜɹθplˌAs ʌv kənfjˈuʃəs .",
+   "file": "audio/w/the-birthplace-of-confucius~fcced7d0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the capital of ……",
+   "pos": "",
+   "key": "the-capital-of~a568e29f",
+   "text": "the capital of.",
+   "ps": "ðə kˈæpəTᵊl ʌv .",
+   "file": "audio/w/the-capital-of~a568e29f.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the difference between",
+   "pos": "phr.",
+   "key": "the-difference-between",
+   "text": "the difference between.",
+   "ps": "ðə dˈɪfəɹəns bətwˈin .",
+   "file": "audio/w/the-difference-between.opus"
+  },
+  {
+   "kind": "w",
+   "w": "The early bird catches the worm.",
+   "pos": "",
+   "key": "the-early-bird-catches-the-worm~688089d5",
+   "text": "The early bird catches the worm.",
+   "ps": "ði ˈɜɹli bˈɜɹd kˈæʧᵻz ðə wˈɜɹm .",
+   "file": "audio/w/the-early-bird-catches-the-worm~688089d5.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the first ... to do sth.",
+   "pos": "",
+   "key": "the-first-to-do-sth~870846ff",
+   "text": "the first something to do something.",
+   "ps": "ðə fˈɜɹst sˈʌmθˌɪŋ tə dˈu sˈʌmθˌɪŋ .",
+   "file": "audio/w/the-first-to-do-sth~870846ff.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the following",
+   "pos": "n.",
+   "key": "the-following",
+   "text": "the following.",
+   "ps": "ðə fˈɑlOɪŋ .",
+   "file": "audio/w/the-following.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the following Saturday",
+   "pos": "",
+   "key": "the-following-saturday~d614b0de",
+   "text": "the following Saturday.",
+   "ps": "ðə fˈɑlOɪŋ sˈæTəɹdˌA .",
+   "file": "audio/w/the-following-saturday~d614b0de.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the fourth class",
+   "pos": "",
+   "key": "the-fourth-class",
+   "text": "the fourth class.",
+   "ps": "ðə fˈɔɹθ klˈæs .",
+   "file": "audio/w/the-fourth-class.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the future of our country",
+   "pos": "",
+   "key": "the-future-of-our-country",
+   "text": "the future of our country.",
+   "ps": "ðə fjˈuʧəɹ ʌv ˌWəɹ kˈʌntɹi .",
+   "file": "audio/w/the-future-of-our-country.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the heart of a lion",
+   "pos": "phr.",
+   "key": "the-heart-of-a-lion",
+   "text": "the heart of a lion.",
+   "ps": "ðə hˈɑɹt ʌv ɐ lˈIən .",
+   "file": "audio/w/the-heart-of-a-lion.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the heart of a lion",
+   "pos": "",
+   "key": "the-heart-of-a-lion",
+   "text": "the heart of a lion.",
+   "ps": "ðə hˈɑɹt ʌv ɐ lˈIən .",
+   "file": "audio/w/the-heart-of-a-lion.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the highest mountain",
+   "pos": "",
+   "key": "the-highest-mountain",
+   "text": "the highest mountain.",
+   "ps": "ðə hˈIᵻst mˈWntᵊn .",
+   "file": "audio/w/the-highest-mountain.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the importance of teamwork",
+   "pos": "",
+   "key": "the-importance-of-teamwork",
+   "text": "the importance of teamwork.",
+   "ps": "ði ɪmpˈɔɹtᵊns ʌv tˈimwˌɜɹk .",
+   "file": "audio/w/the-importance-of-teamwork.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the least popular",
+   "pos": "",
+   "key": "the-least-popular",
+   "text": "the least popular.",
+   "ps": "ðə lˈist pˈɑpjələɹ .",
+   "file": "audio/w/the-least-popular.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the locals",
+   "pos": "",
+   "key": "the-locals",
+   "text": "the locals.",
+   "ps": "ðə lˈOkəlz .",
+   "file": "audio/w/the-locals.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the more ..., the luckier ...",
+   "pos": "",
+   "key": "the-more-the-luckier~c9959d63",
+   "text": "the more, the luckier.",
+   "ps": "ðə mˈɔɹ , ðə lˈʌkiəɹ .",
+   "file": "audio/w/the-more-the-luckier~c9959d63.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Palace Museum",
+   "pos": "n.",
+   "key": "the-palace-museum~3c2e8378",
+   "text": "the Palace Museum.",
+   "ps": "ðə pˈæləs mjuzˈiəm .",
+   "file": "audio/w/the-palace-museum~3c2e8378.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Palace Museum",
+   "pos": "",
+   "key": "the-palace-museum~3c2e8378",
+   "text": "the Palace Museum.",
+   "ps": "ðə pˈæləs mjuzˈiəm .",
+   "file": "audio/w/the-palace-museum~3c2e8378.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Philippines",
+   "pos": "n.",
+   "key": "the-philippines~f9c285c7",
+   "text": "the Philippines.",
+   "ps": "ðə fˈɪləpˌinz .",
+   "file": "audio/w/the-philippines~f9c285c7.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the point is",
+   "pos": "phr.",
+   "key": "the-point-is",
+   "text": "the point is.",
+   "ps": "ðə pˈYnt ɪz .",
+   "file": "audio/w/the-point-is.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the poor / the rich",
+   "pos": "n. phr.",
+   "key": "the-poor-the-rich~329ce334",
+   "text": "the poor or the rich.",
+   "ps": "ðə pˈʊɹ ɔɹ ðə ɹˈɪʧ .",
+   "file": "audio/w/the-poor-the-rich~329ce334.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the same school",
+   "pos": "phr.",
+   "key": "the-same-school",
+   "text": "the same school.",
+   "ps": "ðə sˈAm skˈul .",
+   "file": "audio/w/the-same-school.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the second youngest ... to do",
+   "pos": "",
+   "key": "the-second-youngest-to-do~16ab312c",
+   "text": "the second youngest something to do.",
+   "ps": "ðə sˈɛkənd jˈʌŋɡᵻst sˈʌmθˌɪŋ tə dˈu .",
+   "file": "audio/w/the-second-youngest-to-do~16ab312c.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the setting sun",
+   "pos": "",
+   "key": "the-setting-sun",
+   "text": "the setting sun.",
+   "ps": "ðə sˈɛTɪŋ sˈʌn .",
+   "file": "audio/w/the-setting-sun.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the shortest",
+   "pos": "",
+   "key": "the-shortest",
+   "text": "the shortest.",
+   "ps": "ðə ʃˈɔɹTᵻst .",
+   "file": "audio/w/the-shortest.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the South Pole",
+   "pos": "phr.",
+   "key": "the-south-pole~ce71b221",
+   "text": "the South Pole.",
+   "ps": "ðə sˈWθ pˈOl .",
+   "file": "audio/w/the-south-pole~ce71b221.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the South Pole",
+   "pos": "",
+   "key": "the-south-pole~ce71b221",
+   "text": "the South Pole.",
+   "ps": "ðə sˈWθ pˈOl .",
+   "file": "audio/w/the-south-pole~ce71b221.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Spring and Autumn Period",
+   "pos": "",
+   "key": "the-spring-and-autumn-period~3fb61953",
+   "text": "the Spring and Autumn Period.",
+   "ps": "ðə spɹˈɪŋ ænd ˈɔTəm pˈɪɹiəd .",
+   "file": "audio/w/the-spring-and-autumn-period~3fb61953.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the + 比较级, the + 比较级",
+   "pos": "phr.",
+   "key": "the-the~6049d321",
+   "text": "the, comparative , the, comparative.",
+   "ps": "ðə , kəmpˈɛɹəTɪv , ðə , kəmpˈɛɹəTɪv .",
+   "file": "audio/w/the-the~6049d321.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the truth is that ...",
+   "pos": "",
+   "key": "the-truth-is-that~d7dcf6ae",
+   "text": "the truth is that.",
+   "ps": "ðə tɹˈuθ ɪz ðˈæt .",
+   "file": "audio/w/the-truth-is-that~d7dcf6ae.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the warmth of Chinese New Year",
+   "pos": "",
+   "key": "the-warmth-of-chinese-new-year~898bfaa8",
+   "text": "the warmth of Chinese New Year.",
+   "ps": "ðə wˈɔɹmθ ʌv ʧˌInˈiz nˈu jˈɪɹ .",
+   "file": "audio/w/the-warmth-of-chinese-new-year~898bfaa8.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the way we speak",
+   "pos": "phr.",
+   "key": "the-way-we-speak",
+   "text": "the way we speak.",
+   "ps": "ðə wˈA wi spˈik .",
+   "file": "audio/w/the-way-we-speak.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the whole day",
+   "pos": "phr.",
+   "key": "the-whole-day",
+   "text": "the whole day.",
+   "ps": "ðə hˈOl dˈA .",
+   "file": "audio/w/the-whole-day.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the year before",
+   "pos": "phr.",
+   "key": "the-year-before",
+   "text": "the year before.",
+   "ps": "ðə jˈɪɹ bəfˈɔɹ .",
+   "file": "audio/w/the-year-before.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the year before last",
+   "pos": "phr.",
+   "key": "the-year-before-last",
+   "text": "the year before last.",
+   "ps": "ðə jˈɪɹ bəfˈɔɹ lˈæst .",
+   "file": "audio/w/the-year-before-last.opus"
+  },
+  {
+   "kind": "w",
+   "w": "the Year of Snake",
+   "pos": "n.",
+   "key": "the-year-of-snake~aa792b26",
+   "text": "the Year of Snake.",
+   "ps": "ðə jˈɪɹ ʌv snˈAk .",
+   "file": "audio/w/the-year-of-snake~aa792b26.opus"
+  },
+  {
+   "kind": "w",
+   "w": "there is no need to do",
+   "pos": "phr.",
+   "key": "there-is-no-need-to-do",
+   "text": "there is no need to do.",
+   "ps": "ðɛɹ ɪz nˈO nˈid tə dˈu .",
+   "file": "audio/w/there-is-no-need-to-do.opus"
+  },
+  {
+   "kind": "w",
+   "w": "thin → thinner",
+   "pos": "adj.",
+   "key": "thin-thinner~b834f6f0",
+   "text": "thin, thinner.",
+   "ps": "θˈɪn , θˈɪnəɹ .",
+   "file": "audio/w/thin-thinner~b834f6f0.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think ahead",
+   "pos": "phr.",
+   "key": "think-ahead",
+   "text": "think ahead.",
+   "ps": "θˈɪŋk əhˈɛd .",
+   "file": "audio/w/think-ahead.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think back to",
+   "pos": "phr.",
+   "key": "think-back-to",
+   "text": "think back to.",
+   "ps": "θˈɪŋk bˈæk tu .",
+   "file": "audio/w/think-back-to.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think independently",
+   "pos": "",
+   "key": "think-independently",
+   "text": "think independently.",
+   "ps": "θˈɪŋk ˌɪndəpˈɛndəntli .",
+   "file": "audio/w/think-independently.opus"
+  },
+  {
+   "kind": "w",
+   "w": "think less of",
+   "pos": "phr.",
+   "key": "think-less-of",
+   "text": "think less of.",
+   "ps": "θˈɪŋk lˈɛs ʌv .",
+   "file": "audio/w/think-less-of.opus"
+  }
+ ]
+}
