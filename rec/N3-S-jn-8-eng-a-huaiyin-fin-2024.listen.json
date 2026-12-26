@@ -1,0 +1,59 @@
+{
+"id": "jn-8-eng-a-huaiyin-fin-2024",
+"clips": [
+{
+"kind": "s",
+"key": "ca7dd7ce",
+"text": "Fees: four ten p.m. to six p.m.: three dollars; six p.m. to seven p.m.: $5. Free fruit and drinks.",
+"ps": "fˈiz : fˈɔɹ tˈɛn pˌiˈɛm tə sˈɪks pˌiˈɛm : θɹˈi dˈɑləɹz ; sˈɪks pˌiˈɛm tə sˈɛvən pˌiˈɛm :  fˈIv dˈɑləɹz . fɹˈi fɹˈut ænd dɹˈɪŋks .",
+"ok": true,
+"heard": false,
+"by": "phones",
+"near": 0.145,
+"asr": [
+"fees 4.10 p.m. to 6 p.m., 3 dollars, 6 p.m. to 7 p.m., 5 dollars, free fruit and drinks.",
+"Fees, 4.10pm to 6.00pm, $3, 6.00pm to 7.00pm, $5. Free fruit and drinks."
+],
+"said": "f iː z f oːɹ t ɛ n p iː ɛ m t ə s ɪ k s p iː ɛ m θ ɹ iː d ɑː l ɚ z s ɪ k s p iː ɛ m t ə s ɛ v ə n p iː ɛ m f aɪ v d ɑː l ɚ z f ɹ iː f ɹ uː t æ n d d ɹ ɪ ŋ k s",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 8.09,
+"peak": -3.8,
+"level": -21.9,
+"head": -59.4,
+"tail": -87.0,
+"floor": -89.9,
+"pause": 0.39,
+"click": 23.3,
+"blip": 0
+},
+{
+"kind": "s",
+"key": "53db513e",
+"text": "Now, more and more people go to the AI restaurant from far away to have a meal.",
+"ps": "nˈW , mˈɔɹ ænd mˈɔɹ pˈipᵊl ɡˌO tə ði ˈAˌI ɹˈɛstəɹənt fɹʌm fˈɑɹ əwˈA tə hæv ɐ mˈil .",
+"ok": true,
+"heard": true,
+"by": "small",
+"near": 0.0,
+"asr": [
+"Now, more and more people go to the AI restaurant from far away to have a meal."
+],
+"said": "n aʊ m ɔːɹ ɹ æ n d m oːɹ p iː p əl ɡ oʊ t ə ð i eɪ aɪ ɹ ɛ s t ɹ ə n t f ɹ ʌ m f ɑːɹ ɹ ɐ w eɪ t ə h æ v ɐ m iː l",
+"diff": [],
+"weak": 0,
+"bad": [],
+"dur": 4.55,
+"peak": -6.9,
+"level": -21.9,
+"head": -61.5,
+"tail": -83.8,
+"floor": -83.6,
+"pause": 0.2,
+"click": 16.3,
+"blip": 0
+}
+],
+"alt": {}
+}
