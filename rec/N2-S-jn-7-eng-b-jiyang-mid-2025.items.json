@@ -1,0 +1,1458 @@
+{
+ "id": "jn-7-eng-b-jiyang-mid-2025",
+ "unknown": [
+  "16):=sˈɪkstin):",
+  "Linda=lˈɪndə",
+  "Plocka=plˈɑkə",
+  "Plogga=plˈɑɡə",
+  "Plogging=plˈɑɡɪŋ",
+  "plocka=plˈɑkə",
+  "plog=plˈɑɡ",
+  "ploggers=plˈɑɡəɹz",
+  "plogging=plˈɑɡɪŋ",
+  "upp=ˈʌp",
+  "www=dˌʌbᵊljˌudˌʌbᵊljˌudˈʌbᵊljˌu"
+ ],
+ "items": [
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Central Park Zoo",
+   "key": "164fec2e",
+   "text": "Central Park Zoo.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/164fec2e.opus",
+   "ps": "sˈɛntɹəl pˈɑɹk zˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It is the best place to visit in the city.",
+   "key": "ba198a6d",
+   "text": "It is the best place to visit in the city.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/ba198a6d.opus",
+   "ps": "ˌɪt ɪz ðə bˈɛst plˈAs tə vˈɪzət ɪn ðə sˈɪTi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It is open every day from 10:00 a.m. to 6:00 p.m.",
+   "key": "8a6be6ca",
+   "text": "It is open every day from ten a.m. to six p.m.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/8a6be6ca.opus",
+   "ps": "ˌɪt ɪz ˈOpᵊn ˈɛvəɹi dˈA fɹʌm tˈɛn ˌAˈɛm tə sˈɪks pˌiˈɛm"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Come and see our animals and meet the baby ones too!",
+   "key": "8610bf17",
+   "text": "Come and see our animals and meet the baby ones too!",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/8610bf17.opus",
+   "ps": "kˈʌm ænd sˈi ˌWəɹ ˈænəmᵊlz ænd mˈit ðə bˈAbi wˈʌnz tˈu !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Prices: Adults (成年人): 10 dollars",
+   "key": "8e73e91f",
+   "text": "Prices: Adults: 10 dollars.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/8e73e91f.opus",
+   "ps": "pɹˈIsᵻz : ədˈʌlts : tˈɛn dˈɑləɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Children (4~16): 6 dollars",
+   "key": "33fdb859",
+   "text": "Children (4 to 16): 6 dollars.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/33fdb859.opus",
+   "ps": "ʧˈɪldɹᵊn ( fˈɔɹ tə sˈɪkstin): sˈɪks dˈɑləɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Family (2 adults and 2 children): 28 dollars",
+   "key": "6e0bd14c",
+   "text": "Family (2 adults and 2 children): 28 dollars.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/6e0bd14c.opus",
+   "ps": "fˈæmᵊli ( tˈu ədˈʌlts ænd tˈu ʧˈɪldɹᵊn  : twˈɛnti ˈAt dˈɑləɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Phone: 6878-4789",
+   "key": "cb4f5601",
+   "text": "Phone: six eight seven eight, four seven eight nine.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/cb4f5601.opus",
+   "ps": "fˈOn : sˈɪks ˈAt sˈɛvən ˈAt , fˈɔɹ sˈɛvən ˈAt nˈIn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Website: www.centralparkzoo.com",
+   "key": "b72f1493",
+   "text": "Website: www dot central park zoo dot com.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/b72f1493.opus",
+   "ps": "wˈɛbsˌIt : dˌʌbᵊljˌudˌʌbᵊljˌudˈʌbᵊljˌu dˈɑt sˈɛntɹəl pˈɑɹk zˈu dˈɑt kˈɑm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dear Linda,",
+   "key": "cdecce7b",
+   "text": "Dear Linda.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/cdecce7b.opus",
+   "ps": "dˈɪɹ lˈɪndə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I get this leaflet (宣传页) on my way to school this morning and I think the zoo looks great.",
+   "key": "414f2b4e",
+   "text": "I get this leaflet on my way to school this morning and I think the zoo looks great.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/414f2b4e.opus",
+   "ps": "ˌI ɡɛt ðɪs lˈiflət ˌɔn mI wˈA tə skˈul ðɪs mˈɔɹnɪŋ ænd ˌI θˈɪŋk ðə zˈu lˈʊks ɡɹˈAt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What do you think of it?",
+   "key": "26d75aaa",
+   "text": "What do you think of it?",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/26d75aaa.opus",
+   "ps": "wˌʌt dˈu ju θˈɪŋk ʌv ɪt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Do you want to go there tomorrow afternoon?",
+   "key": "0c477780",
+   "text": "Do you want to go there tomorrow afternoon?",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/0c477780.opus",
+   "ps": "dˈu ju wˈɑnt tə ɡˌO ðɛɹ təmˈɑɹO ˌæftəɹnˈun ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I know you also like animals.",
+   "key": "f15b9bdf",
+   "text": "I know you also like animals.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/f15b9bdf.opus",
+   "ps": "ˌI nˈO ju ˈɔlsO lˈIk ˈænəmᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If you want to go, you can look through (浏览) the website to see tomorrow's activities.",
+   "key": "60b795e7",
+   "text": "If you want to go, you can look through the website to see tomorrow's activities.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/60b795e7.opus",
+   "ps": "ˌɪf ju wˈɑnt tə ɡˌO , ju kæn lˈʊk θɹu ðə wˈɛbsˌIt tə sˈi təmˈɑɹOz æktˈɪvəTiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I really want to be there for feeding time.",
+   "key": "cab36819",
+   "text": "I really want to be there for feeding time.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/cab36819.opus",
+   "ps": "ˌI ɹˈiᵊli wˈɑnt tə bi ðɛɹ fɔɹ fˈidɪŋ tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My mum says she wants to go too.",
+   "key": "ca894faa",
+   "text": "My mum says she wants to go too.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/ca894faa.opus",
+   "ps": "mˌI mˈʌm sˈɛz ʃi wˈɑnts tə ɡˌO tˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "My dad wants to but he can't go because he will be busy working.",
+   "key": "6bd2a5ed",
+   "text": "My dad wants to but he can't go because he will be busy working.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/6bd2a5ed.opus",
+   "ps": "mˌI dˈæd wˈɑnts tə bˌʌt hi kˈænt ɡˌO bəkˈʌz hi wɪl bi bˈɪzi wˈɜɹkɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "See you later!",
+   "key": "06d5374c",
+   "text": "See you later!",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/06d5374c.opus",
+   "ps": "sˈi ju lˈATəɹ !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Sam",
+   "key": "3fa7357c",
+   "text": "Sam.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/3fa7357c.opus",
+   "ps": "sˈæm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When you go out for a walk or a jog, do you see rubbish (垃圾) on the road?",
+   "key": "5bed9506",
+   "text": "When you go out for a walk or a jog, do you see rubbish on the road?",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/5bed9506.opus",
+   "ps": "wˌɛn ju ɡˌO ˈWt fɔɹ ɐ wˈɔk ɔɹ ɐ ʤˈɑɡ , dˈu ju sˈi ɹˈʌbɪʃ ˌɔn ðə ɹˈOd ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Maybe a plastic bottle, some paper, or an empty can.",
+   "key": "49b489b9",
+   "text": "Maybe a plastic bottle, some paper, or an empty can.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/49b489b9.opus",
+   "ps": "mˈAbi ɐ plˈæstɪk bˈɑTəl , sˌʌm pˈApəɹ , ɔɹ ɐn ˈɛmpti kˈæn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "All this rubbish is bad for the environment.",
+   "key": "053f33e3",
+   "text": "All this rubbish is bad for the environment.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/053f33e3.opus",
+   "ps": "ˈɔl ðɪs ɹˈʌbɪʃ ɪz bˈæd fɔɹ ði ənvˈIɹənmᵊnt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But how often do you stop to pick it up?",
+   "key": "b01b1f61",
+   "text": "But how often do you stop to pick it up?",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/b01b1f61.opus",
+   "ps": "bˌʌt hˌW ˈɔfᵊn dˈu ju stˈɑp tə pˈɪk ɪt ˌʌp ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Well, a new sport called \"plogging\" is encouraging people to do just that.",
+   "key": "d682723a",
+   "text": "Well, a new sport called \"plogging\" is encouraging people to do just that.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/d682723a.opus",
+   "ps": "wˈɛl , ɐ nˈu spˈɔɹt kˈɔld “ plˈɑɡɪŋ ” ɪz ɪnkˈɜɹɪʤɪŋ pˈipᵊl tə dˈu ʤˈʌst ðˈæt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The word \"plogging\" comes from \"jogging\" and \"plocka upp\".",
+   "key": "a06f5c95",
+   "text": "The word \"plogging\" comes from \"jogging\" and \"plocka upp\".",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/a06f5c95.opus",
+   "ps": "ðə wˈɜɹd “ plˈɑɡɪŋ ” kˈʌmz fɹʌm “ ʤˈɑɡɪŋ ” ænd “ plˈɑkə ˈʌp ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "\"Plocka upp\" means \"to pick up\" in Swedish (瑞典语).",
+   "key": "9de66680",
+   "text": "\"Plocka upp\" means \"to pick up\" in Swedish.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/9de66680.opus",
+   "ps": "“ plˈɑkə ˈʌp ” mˈinz “ tə pˈɪk ˌʌp ” ɪn swˈidɪʃ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The idea is easy: pick up rubbish while you jog!",
+   "key": "f2005c21",
+   "text": "The idea is easy: pick up rubbish while you jog!",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/f2005c21.opus",
+   "ps": "ði Idˈiə ɪz ˈizi : pˈɪk ˌʌp ɹˈʌbɪʃ wˌIl ju ʤˈɑɡ !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Now, plogging is popular all over the world.",
+   "key": "674fe6ad",
+   "text": "Now, plogging is popular all over the world.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/674fe6ad.opus",
+   "ps": "nˈW , plˈɑɡɪŋ ɪz pˈɑpjələɹ ˈɔl ˈOvəɹ ðə wˈɜɹld ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The World Plogging Championship (锦标赛) has been held (举办) every year in Italy since 2021.",
+   "key": "847029e9",
+   "text": "The World Plogging Championship has been held every year in Italy since 2021.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/847029e9.opus",
+   "ps": "ðə wˈɜɹld plˈɑɡɪŋ ʧˈæmpiənʃˌɪp hæz bɪn hˈɛld ˈɛvəɹi jˈɪɹ ɪn ˈɪTəli sˈɪns twˈɛnti twˈɛnti wˈʌn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In 2024, over 80 ploggers from 13 countries joined and collected over 1,200 kilos of rubbish.",
+   "key": "ebddef4f",
+   "text": "In 2024, over 80 ploggers from 13 countries joined and collected over 1,200 kilos of rubbish.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/ebddef4f.opus",
+   "ps": "ɪn twˈɛnti twˈɛnti fˈɔɹ , ˈOvəɹ ˈATi plˈɑɡəɹz fɹʌm θˌɜɹtˈin kˈʌntɹiz ʤˈYnd ænd kəlˈɛktᵻd ˈOvəɹ wˈʌn θˈWzᵊnd tˈu hˈʌndɹəd kˈilOz ʌv ɹˈʌbɪʃ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Plogging is also good for your health because you're running and squatting (蹲) to pick up rubbish.",
+   "key": "06094bfd",
+   "text": "Plogging is also good for your health because you're running and squatting to pick up rubbish.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/06094bfd.opus",
+   "ps": "plˈɑɡɪŋ ɪz ˈɔlsO ɡˈʊd fɔɹ jʊɹ hˈɛlθ bəkˈʌz jʊɹ ɹˈʌnɪŋ ænd skwˈɑTɪŋ tə pˈɪk ˌʌp ɹˈʌbɪʃ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Plogging also burns more calories (卡路里) than just jogging.",
+   "key": "9658f8ae",
+   "text": "Plogging also burns more calories than just jogging.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/9658f8ae.opus",
+   "ps": "plˈɑɡɪŋ ˈɔlsO bˈɜɹnz mˈɔɹ kˈæləɹiz ðən ʤˈʌst ʤˈɑɡɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If you invite others to plog with you, it becomes a fun group activity, and you'll collect more rubbish together!",
+   "key": "e58c11f2",
+   "text": "If you invite others to plog with you, it becomes a fun group activity, and you'll collect more rubbish together!",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/e58c11f2.opus",
+   "ps": "ˌɪf ju ɪnvˈIt ˈʌðəɹz tə plˈɑɡ wɪð ju , ɪt bəkˈʌmz ɐ fˈʌn ɡɹˈup æktˈɪvəTi , ænd jul kəlˈɛkt mˈɔɹ ɹˈʌbɪʃ təɡˈɛðəɹ !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Of course, not everyone likes jogging.",
+   "key": "78e2dd52",
+   "text": "Of course, not everyone likes jogging.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/78e2dd52.opus",
+   "ps": "ˌʌv kˈɔɹs , nˌɑt ˈɛvɹiwən lˈIks ʤˈɑɡɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But you can also pick up rubbish and do other sports at the same time.",
+   "key": "857baf8f",
+   "text": "But you can also pick up rubbish and do other sports at the same time.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/857baf8f.opus",
+   "ps": "bˌʌt ju kæn ˈɔlsO pˈɪk ˌʌp ɹˈʌbɪʃ ænd dˈu ˈʌðəɹ spˈɔɹts æt ðə sˈAm tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The Plogga website says you can do it while riding bikes, skateboarding, or even just walking—any way you like to get outside and move!",
+   "key": "56a77a4e",
+   "text": "The Plogga website says you can do it while riding bikes, skateboarding, or even just walking, any way you like to get outside and move!",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/56a77a4e.opus",
+   "ps": "ðə plˈɑɡə wˈɛbsˌIt sˈɛz ju kæn dˈu ɪt wˌIl ɹˈIdɪŋ bˈIks , skˈAtbˌɔɹdɪŋ , ɔɹ ˈivən ʤˈʌst wˈɔkɪŋ , ˈɛni wˈA ju lˈIk tə ɡɛt ˌWtsˈId ænd mˈuv !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "About 70% of our body is water.",
+   "key": "88687232",
+   "text": "About 70% of our body is water.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/88687232.opus",
+   "ps": "əbˈWt sˈɛvənti pəɹsˈɛnt ʌv ˌWəɹ bˈɑdi ɪz wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We can live with no water for only about three days.",
+   "key": "2aa1af98",
+   "text": "We can live with no water for only about three days.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/2aa1af98.opus",
+   "ps": "wˌi kæn lˈɪv wɪð nˈO wˈɔTəɹ fɔɹ ˈOnli əbˈWt θɹˈi dˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "So you can see water is really important for us!",
+   "key": "22af5bfb",
+   "text": "So you can see water is really important for us!",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/22af5bfb.opus",
+   "ps": "sˌO ju kæn sˈi wˈɔTəɹ ɪz ɹˈiᵊli ɪmpˈɔɹtᵊnt fɔɹ ˌʌs !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In fact, water helps our bodies in many ways.",
+   "key": "63108a17",
+   "text": "In fact, water helps our bodies in many ways.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/63108a17.opus",
+   "ps": "ɪn fˈækt , wˈɔTəɹ hˈɛlps ˌWəɹ bˈɑdiz ɪn mˈɛni wˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "First, water keeps us healthy.",
+   "key": "8548211b",
+   "text": "First, water keeps us healthy.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/8548211b.opus",
+   "ps": "fˈɜɹst , wˈɔTəɹ kˈips ˌʌs hˈɛlθi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Like trees and flowers need water to grow, our bodies need water to work well.",
+   "key": "0301fc0a",
+   "text": "Like trees and flowers need water to grow, our bodies need water to work well.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/0301fc0a.opus",
+   "ps": "lˈIk tɹˈiz ænd flˈWəɹz nˈid wˈɔTəɹ tə ɡɹˈO , ˌWəɹ bˈɑdiz nˈid wˈɔTəɹ tə wˈɜɹk wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Next, water is like a cleaner for our bodies.",
+   "key": "3d353eda",
+   "text": "Next, water is like a cleaner for our bodies.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/3d353eda.opus",
+   "ps": "nˈɛkst , wˈɔTəɹ ɪz lˈIk ɐ klˈinəɹ fɔɹ ˌWəɹ bˈɑdiz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It can dust off our bodies and keep us healthy.",
+   "key": "8e0b7ca2",
+   "text": "It can dust off our bodies and keep us healthy.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/8e0b7ca2.opus",
+   "ps": "ˌɪt kæn dˈʌst ˈɔf ˌWəɹ bˈɑdiz ænd kˈip ˌʌs hˈɛlθi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Do you know that water also helps us stay cool when we feel hot?",
+   "key": "9932cbff",
+   "text": "Do you know that water also helps us stay cool when we feel hot?",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/9932cbff.opus",
+   "ps": "dˈu ju nˈO ðæt wˈɔTəɹ ˈɔlsO hˈɛlps ˌʌs stˈA kˈul wˌɛn wi fˈil hˈɑt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Our bodies get hot and sweaty when we play outside or run around.",
+   "key": "0b1affaa",
+   "text": "Our bodies get hot and sweaty when we play outside or run around.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/0b1affaa.opus",
+   "ps": "ˌWəɹ bˈɑdiz ɡɛt hˈɑt ænd swˈɛTi wˌɛn wi plˈA ˌWtsˈId ɔɹ ɹˈʌn əɹˈWnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But drinking water cools us down and makes us feel good.",
+   "key": "2ee83ffc",
+   "text": "But drinking water cools us down and makes us feel good.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/2ee83ffc.opus",
+   "ps": "bˌʌt dɹˈɪŋkɪŋ wˈɔTəɹ kˈulz ˌʌs dˌWn ænd mˌAks ˌʌs fˈil ɡˈʊd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It's like a great drink on a hot day.",
+   "key": "2a5cf156",
+   "text": "It's like a great drink on a hot day.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/2a5cf156.opus",
+   "ps": "ˌɪts lˈIk ɐ ɡɹˈAt dɹˈɪŋk ˌɔn ɐ hˈɑt dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Water is also good for our skin.",
+   "key": "19b59eec",
+   "text": "Water is also good for our skin.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/19b59eec.opus",
+   "ps": "wˈɔTəɹ ɪz ˈɔlsO ɡˈʊd fɔɹ ˌWəɹ skˈɪn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It keeps our skin soft.",
+   "key": "8d8ab4b7",
+   "text": "It keeps our skin soft.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/8d8ab4b7.opus",
+   "ps": "ˌɪt kˈips ˌWəɹ skˈɪn sˈɔft ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "So, if we want nice skin, we can drink enough water.",
+   "key": "22e38217",
+   "text": "So, if we want nice skin, we can drink enough water.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/22e38217.opus",
+   "ps": "sˌO , ɪf wi wˈɑnt nˈIs skˈɪn , wi kæn dɹˈɪŋk ɪnˈʌf wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But how much water should we drink?",
+   "key": "19f7c01c",
+   "text": "But how much water should we drink?",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/19f7c01c.opus",
+   "ps": "bˌʌt hˌW mˈʌʧ wˈɔTəɹ ʃˌʊd wi dɹˈɪŋk ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "For most of us eight glasses of water every day may be OK.",
+   "key": "10629a68",
+   "text": "For most of us eight glasses of water every day may be OK.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/10629a68.opus",
+   "ps": "fˌɔɹ mˈOst ʌv ˌʌs ˈAt ɡlˈæsᵻz ʌv wˈɔTəɹ ˈɛvəɹi dˈA mˈA bi ˌOkˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "But those who live or work in warmer places need to drink more water.",
+   "key": "b1990f3b",
+   "text": "But those who live or work in warmer places need to drink more water.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/b1990f3b.opus",
+   "ps": "bˌʌt ðOz hˌu lˈɪv ɔɹ wˈɜɹk ɪn wˈɔɹməɹ plˈAsᵻz nˈid tə dɹˈɪŋk mˈɔɹ wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "That is because they lose more water than us.",
+   "key": "468cb00c",
+   "text": "That is because they lose more water than us.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/468cb00c.opus",
+   "ps": "ðˈæt ɪz bəkˈʌz ðA lˈuz mˈɔɹ wˈɔTəɹ ðən ˌʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "And we have to know some rules about drinking water.",
+   "key": "4f9f05fb",
+   "text": "And we have to know some rules about drinking water.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/4f9f05fb.opus",
+   "ps": "ˌænd wi hæv tə nˈO sˌʌm ɹˈulz əbˈWt dɹˈɪŋkɪŋ wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "After getting up or one hour before meals, it is helpful to drink a glass of water.",
+   "key": "dc366d51",
+   "text": "After getting up or one hour before meals, it is helpful to drink a glass of water.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/dc366d51.opus",
+   "ps": "ˈæftəɹ ɡˈɛTɪŋ ˌʌp ɔɹ wˈʌn ˈWəɹ bəfˈɔɹ mˈilz , ɪt ɪz hˈɛlpfᵊl tə dɹˈɪŋk ɐ ɡlˈæs ʌv wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Drink often before we get thirsty.",
+   "key": "3bb950cb",
+   "text": "Drink often before we get thirsty.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/3bb950cb.opus",
+   "ps": "dɹˈɪŋk ˈɔfᵊn bəfˈɔɹ wi ɡɛt θˈɜɹsti ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "In fact, when we feel thirsty, the body is already short of water.",
+   "key": "87bd1bd4",
+   "text": "In fact, when we feel thirsty, the body is already short of water.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/87bd1bd4.opus",
+   "ps": "ɪn fˈækt , wˌɛn wi fˈil θˈɜɹsti , ðə bˈɑdi ɪz ˌɔlɹˈɛdi ʃˈɔɹt ʌv wˈɔTəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You see, water is so good for us.",
+   "key": "37754438",
+   "text": "You see, water is so good for us.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/37754438.opus",
+   "ps": "jˌu sˈi , wˈɔTəɹ ɪz sˌO ɡˈʊd fɔɹ ˌʌs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "So, remember to drink enough water every day to stay healthy!",
+   "key": "5fea427b",
+   "text": "So, remember to drink enough water every day to stay healthy!",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/5fea427b.opus",
+   "ps": "sˌO , ɹəmˈɛmbəɹ tə dɹˈɪŋk ɪnˈʌf wˈɔTəɹ ˈɛvəɹi dˈA tə stˈA hˈɛlθi !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Now a lot of families keep pets in their houses.",
+   "key": "89fae68d",
+   "text": "Now a lot of families keep pets in their houses.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/89fae68d.opus",
+   "ps": "nˈW ɐ lˈɑt ʌv fˈæmᵊliz kˈip pˈɛts ɪn ðɛɹ hˈWsᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Many pets are small animals like cats, dogs and birds.",
+   "key": "5b5b4d54",
+   "text": "Many pets are small animals like cats, dogs and birds.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/5b5b4d54.opus",
+   "ps": "mˈɛni pˈɛts ɑɹ smˈɔl ˈænəmᵊlz lˈIk kˈæts , dˈɔɡz ænd bˈɜɹdz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dogs are people's first favorite pets.",
+   "key": "21e8e409",
+   "text": "Dogs are people's first favorite pets.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/21e8e409.opus",
+   "ps": "dˈɔɡz ɑɹ pˈipᵊlz fˈɜɹst fˈAvəɹət pˈɛts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The second favorite is the cat and the third favorite is the bird.",
+   "key": "6c19d600",
+   "text": "The second favorite is the cat and the third favorite is the bird.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/6c19d600.opus",
+   "ps": "ðə sˈɛkənd fˈAvəɹət ɪz ðə kˈæt ænd ðə θˈɜɹd fˈAvəɹət ɪz ðə bˈɜɹd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "These small animals are very cute and friendly.",
+   "key": "76516e85",
+   "text": "These small animals are very cute and friendly.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/76516e85.opus",
+   "ps": "ðˌiz smˈɔl ˈænəmᵊlz ɑɹ vˈɛɹi kjˈut ænd fɹˈɛndli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "People usually see the pets as their family members.",
+   "key": "b4130e9a",
+   "text": "People usually see the pets as their family members.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/b4130e9a.opus",
+   "ps": "pˈipᵊl jˈuʒəwəli sˈi ðə pˈɛts æz ðɛɹ fˈæmᵊli mˈɛmbəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "People look after the pets very well.",
+   "key": "6c8ed7d8",
+   "text": "People look after the pets very well.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/6c8ed7d8.opus",
+   "ps": "pˈipᵊl lˈʊk ˈæftəɹ ðə pˈɛts vˈɛɹi wˈɛl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They let them wear beautiful clothes and have nice names.",
+   "key": "daa3fdb0",
+   "text": "They let them wear beautiful clothes and have nice names.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/daa3fdb0.opus",
+   "ps": "ðˌA lˈɛt ðˌɛm wˈɛɹ bjˈuTəfəl klˈOðz ænd hæv nˈIs nˈAmz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They buy food for their pets in the pet shop.",
+   "key": "7b1a2f9f",
+   "text": "They buy food for their pets in the pet shop.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/7b1a2f9f.opus",
+   "ps": "ðˌA bˈI fˈud fɔɹ ðɛɹ pˈɛts ɪn ðə pˈɛt ʃˈɑp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They keep their pets clean every day.",
+   "key": "bbc694dc",
+   "text": "They keep their pets clean every day.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/bbc694dc.opus",
+   "ps": "ðˌA kˈip ðɛɹ pˈɛts klˈin ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "People often take their pets out to take a walk in the morning.",
+   "key": "8675b9c1",
+   "text": "People often take their pets out to take a walk in the morning.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/8675b9c1.opus",
+   "ps": "pˈipᵊl ˈɔfᵊn tˈAk ðɛɹ pˈɛts ˈWt tə tˈAk ɐ wˈɔk ɪn ðə mˈɔɹnɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Some children like pets because they need a friend to play with at home.",
+   "key": "44ac1cf5",
+   "text": "Some children like pets because they need a friend to play with at home.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/44ac1cf5.opus",
+   "ps": "sˌʌm ʧˈɪldɹᵊn lˈIk pˈɛts bəkˈʌz ðA nˈid ɐ fɹˈɛnd tə plˈA wɪð æt hˈOm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Many old people live alone.",
+   "key": "aac53a4f",
+   "text": "Many old people live alone.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/aac53a4f.opus",
+   "ps": "mˈɛni ˈOld pˈipᵊl lˈɪv əlˈOn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Their children don't live with them.",
+   "key": "a3d18f76",
+   "text": "Their children don't live with them.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/a3d18f76.opus",
+   "ps": "ðˌɛɹ ʧˈɪldɹᵊn dˈOnt lˈɪv wɪð ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They keep pets at home just because they often feel lonely (孤独的).",
+   "key": "612e6727",
+   "text": "They keep pets at home just because they often feel lonely.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/612e6727.opus",
+   "ps": "ðˌA kˈip pˈɛts æt hˈOm ʤˈʌst bəkˈʌz ðA ˈɔfᵊn fˈil lˈOnli ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They see their pets as their children and love them very much.",
+   "key": "42a1e9df",
+   "text": "They see their pets as their children and love them very much.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/42a1e9df.opus",
+   "ps": "ðˌA sˈi ðɛɹ pˈɛts æz ðɛɹ ʧˈɪldɹᵊn ænd lˈʌv ðˌɛm vˈɛɹi mˈʌʧ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "So pets are very important to them.",
+   "key": "6ca19626",
+   "text": "So pets are very important to them.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/6ca19626.opus",
+   "ps": "sˌO pˈɛts ɑɹ vˈɛɹi ɪmpˈɔɹtᵊnt tə ðˌɛm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Work with others. You can do better when you do something with your classmates or group members.",
+   "key": "b2e09a5f",
+   "text": "Work with others. You can do better when you do something with your classmates or group members.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/b2e09a5f.opus",
+   "ps": "wˈɜɹk wɪð ˈʌðəɹz . jˌu kæn dˈu bˈɛTəɹ wˌɛn ju dˈu sˈʌmθˌɪŋ wɪð jʊɹ klˈæsmˌAts ɔɹ ɡɹˈup mˈɛmbəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Many problems can be easier to work out when you discuss with each other.",
+   "key": "c4f41524",
+   "text": "Many problems can be easier to work out when you discuss with each other.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/c4f41524.opus",
+   "ps": "mˈɛni pɹˈɑbləmz kæn bi ˈiziəɹ tə wˈɜɹk ˈWt wˌɛn ju dəskˈʌs wɪð ˈiʧ ˈʌðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Join social groups. Social groups can give help.",
+   "key": "44dca8bd",
+   "text": "Join social groups. Social groups can give help.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/44dca8bd.opus",
+   "ps": "ʤˈYn sˈOʃᵊl ɡɹˈups . sˈOʃᵊl ɡɹˈups kæn ɡˈɪv hˈɛlp ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They may be sports teams, art or music groups.",
+   "key": "15f9eb2f",
+   "text": "They may be sports teams, art or music groups.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/15f9eb2f.opus",
+   "ps": "ðˌA mˈA bi spˈɔɹts tˈimz , ˈɑɹt ɔɹ mjˈuzɪk ɡɹˈups ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The people in the group can give advice and can help each other in difficult times.",
+   "key": "5846eae1",
+   "text": "The people in the group can give advice and can help each other in difficult times.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/5846eae1.opus",
+   "ps": "ðə pˈipᵊl ɪn ðə ɡɹˈup kæn ɡˈɪv ədvˈIs ænd kæn hˈɛlp ˈiʧ ˈʌðəɹ ɪn dˈɪfəkəlt tˈImz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "And an active mind is a healthy mind.",
+   "key": "8f340fa9",
+   "text": "And an active mind is a healthy mind.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/8f340fa9.opus",
+   "ps": "ˌænd ɐn ˈæktɪv mˈInd ɪz ɐ hˈɛlθi mˈInd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Eat junk food on special days. Junk food is not healthy, but that does not mean that you can never eat it.",
+   "key": "aa144860",
+   "text": "Eat junk food on special days. Junk food is not healthy, but that does not mean that you can never eat it.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/aa144860.opus",
+   "ps": "ˈit ʤˈʌŋk fˈud ˌɔn spˈɛʃᵊl dˈAz . ʤˈʌŋk fˈud ɪz nˌɑt hˈɛlθi , bˌʌt ðˈæt dˈʌz nˌɑt mˈin ðæt ju kæn nˈɛvəɹ ˈit ɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "When you have a birthday party or other important days, it's OK to treat yourself to a large hamburger or some ice cream.",
+   "key": "8cb5baa3",
+   "text": "When you have a birthday party or other important days, it's OK to treat yourself to a large hamburger or some ice cream.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/8cb5baa3.opus",
+   "ps": "wˌɛn ju hæv ɐ bˈɜɹθdˌA pˈɑɹTi ɔɹ ˈʌðəɹ ɪmpˈɔɹtᵊnt dˈAz , ɪts ˌOkˈA tə tɹˈit jəɹsˈɛlf tə ɐ lˈɑɹʤ hˈæmbˌɜɹɡəɹ ɔɹ sˌʌm ˈIs kɹˈim ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What do animals eat?",
+   "key": "7b9794c4",
+   "text": "What do animals eat?",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/7b9794c4.opus",
+   "ps": "wˌʌt dˈu ˈænəmᵊlz ˈit ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Different animals usually eat different kinds of food.",
+   "key": "23401091",
+   "text": "Different animals usually eat different kinds of food.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/23401091.opus",
+   "ps": "dˈɪfəɹənt ˈænəmᵊlz jˈuʒəwəli ˈit dˈɪfəɹənt kˈIndz ʌv fˈud ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Pandas eat bamboos.",
+   "key": "6eab7f3f",
+   "text": "Pandas eat bamboos.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/6eab7f3f.opus",
+   "ps": "pˈændəz ˈit bˌæmbˈuz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Do lions eat them, too?",
+   "key": "f746f76e",
+   "text": "Do lions eat them, too?",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/f746f76e.opus",
+   "ps": "dˈu lˈIənz ˈit ðˌɛm , tˈu ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "No, they eat meat. They eat other animals.",
+   "key": "92b85456",
+   "text": "No, they eat meat. They eat other animals.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/92b85456.opus",
+   "ps": "nˈO , ðA ˈit mˈit . ðˌA ˈit ˈʌðəɹ ˈænəmᵊlz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Elephants don't eat meat. They usually eat plants.",
+   "key": "a62bfe0b",
+   "text": "Elephants don't eat meat. They usually eat plants.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/a62bfe0b.opus",
+   "ps": "ˈɛləfənts dˈOnt ˈit mˈit . ðˌA jˈuʒəwəli ˈit plˈænts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "The Black-and-White Swimmers. Penguins are black and white birds in Antarctica.",
+   "key": "6ac7182b",
+   "text": "The Black-and-White Swimmers. Penguins are black and white birds in Antarctica.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/6ac7182b.opus",
+   "ps": "ðə blˈækændwˈIt swˈɪməɹz . pˈɛŋɡwᵊnz ɑɹ blˈæk ænd wˈIt bˈɜɹdz ɪn æntˈɑɹktəkə ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They can't fly but swim fast!",
+   "key": "33d9ce01",
+   "text": "They can't fly but swim fast!",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/33d9ce01.opus",
+   "ps": "ðˌA kˈænt flˈI bˌʌt swˈɪm fˈæst !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Parents take turns to keep eggs warm.",
+   "key": "d5105b96",
+   "text": "Parents take turns to keep eggs warm.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/d5105b96.opus",
+   "ps": "pˈɛɹᵊnts tˈAk tˈɜɹnz tə kˈip ˈɛɡz wˈɔɹm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Their thick feathers can block (阻挡) cold wind.",
+   "key": "d3f8fe05",
+   "text": "Their thick feathers can block cold wind.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/d3f8fe05.opus",
+   "ps": "ðˌɛɹ θˈɪk fˈɛðəɹz kæn blˈɑk kˈOld wˈɪnd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Bill: Hi, Jim! Are you in a new school now?",
+   "key": "14d1b80a",
+   "text": "Bill: Hi, Jim! Are you in a new school now?",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/14d1b80a.opus",
+   "ps": "bˈɪl : hˈI , ʤˈɪm ! ˌɑɹ ju ɪn ɐ nˈu skˈul nˈW ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jim: Yes.",
+   "key": "1deb7506",
+   "text": "Jim: Yes.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/1deb7506.opus",
+   "ps": "ʤˈɪm : jˈɛs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Bill: Do you like it?",
+   "key": "57fc18f9",
+   "text": "Bill: Do you like it?",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/57fc18f9.opus",
+   "ps": "bˈɪl : dˈu ju lˈIk ɪt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jim: Yes. But there are lots of rules.",
+   "key": "36d216e3",
+   "text": "Jim: Yes. But there are lots of rules.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/36d216e3.opus",
+   "ps": "ʤˈɪm : jˈɛs . bˌʌt ðɛɹ ɑɹ lˈɑts ʌv ɹˈulz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Bill: Really? What are the rules?",
+   "key": "3e5beed3",
+   "text": "Bill: Really? What are the rules?",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/3e5beed3.opus",
+   "ps": "bˈɪl : ɹˈiᵊli ? wˌʌt ɑɹ ðə ɹˈulz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jim: We must be on time. We can't fight. We can't wear a hat in the classroom.",
+   "key": "6424fb2b",
+   "text": "Jim: We must be on time. We can't fight. We can't wear a hat in the classroom.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/6424fb2b.opus",
+   "ps": "ʤˈɪm : wˌi mˈʌst bi ˌɔn tˈIm . wˌi kˈænt fˈIt . wˌi kˈænt wˈɛɹ ɐ hˈæt ɪn ðə klˈæsɹˌum ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Bill: Can you eat in the classroom?",
+   "key": "05c80b2d",
+   "text": "Bill: Can you eat in the classroom?",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/05c80b2d.opus",
+   "ps": "bˈɪl : kˌæn ju ˈit ɪn ðə klˈæsɹˌum ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jim: No, we can't. We can't eat in the hallways, either.",
+   "key": "d44108e6",
+   "text": "Jim: No, we can't. We can't eat in the hallways, either.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/d44108e6.opus",
+   "ps": "ʤˈɪm : nˈO , wi kˈænt . wˌi kˈænt ˈit ɪn ðə hˈɔlwˌAz , ˈiðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Bill: Do you have to wear school uniforms?",
+   "key": "cd8a0ed0",
+   "text": "Bill: Do you have to wear school uniforms?",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/cd8a0ed0.opus",
+   "ps": "bˈɪl : dˈu ju hæv tə wˈɛɹ skˈul jˈunəfˌɔɹmz ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Jim: Yes. We must wear them on school days.",
+   "key": "8a3254d8",
+   "text": "Jim: Yes. We must wear them on school days.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/8a3254d8.opus",
+   "ps": "ʤˈɪm : jˈɛs . wˌi mˈʌst wˈɛɹ ðˌɛm ˌɔn skˈul dˈAz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Bill: Oh, so many rules!",
+   "key": "5f5037a0",
+   "text": "Bill: Oh, so many rules!",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/5f5037a0.opus",
+   "ps": "bˈɪl : ˈO , sˌO mˈɛni ɹˈulz !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Chinese dumplings, or jiaozi, are a traditional Chinese food with a long history.",
+   "key": "c8151f4a",
+   "text": "Chinese dumplings, or jiaozi, are a traditional Chinese food with a long history.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/c8151f4a.opus",
+   "ps": "ʧˌInˈiz dˈʌmplɪŋz , ɔɹ ʤjˌWdzˈə , ɑɹ ɐ tɹədˈɪʃᵊnəl ʧˌInˈiz fˈud wɪð ɐ lˈɔŋ hˈɪstəɹi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "People in China like eating dumplings not only (不仅) because they are delicious but also (而且) they carry special meanings.",
+   "key": "81b362b9",
+   "text": "People in China like eating dumplings not only because they are delicious but also they carry special meanings.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/81b362b9.opus",
+   "ps": "pˈipᵊl ɪn ʧˈInə lˈIk ˈiTɪŋ dˈʌmplɪŋz nˌɑt ˈOnli bəkˈʌz ðA ɑɹ dəlˈɪʃəs bˌʌt ˈɔlsO ðA kˈɛɹi spˈɛʃᵊl mˈinɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Dumplings are a symbol of wealth (财富) because they look like yuanbao, an ancient Chinese currency (货币).",
+   "key": "dee0d73e",
+   "text": "Dumplings are a symbol of wealth because they look like yuanbao, an ancient Chinese currency.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/dee0d73e.opus",
+   "ps": "dˈʌmplɪŋz ɑɹ ɐ sˈɪmbᵊl ʌv wˈɛlθ bəkˈʌz ðA lˈʊk lˈIk jwˌɛnbˈW , ɐn ˈAnʧənt ʧˌInˈiz kˈɜɹənsi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There are different kinds of dumplings like beef and carrot dumplings, mutton and onion dumplings, and so on.",
+   "key": "242092ad",
+   "text": "There are different kinds of dumplings like beef and carrot dumplings, mutton and onion dumplings, and so on.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/242092ad.opus",
+   "ps": "ðˌɛɹ ɑɹ dˈɪfəɹənt kˈIndz ʌv dˈʌmplɪŋz lˈIk bˈif ænd kˈɛɹət dˈʌmplɪŋz , mˈʌtᵊn ænd ˈʌnjᵊn dˈʌmplɪŋz , ænd sˌO ˌɔn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "They are very popular among Chinese people and even loved by people around the world.",
+   "key": "4afbfc47",
+   "text": "They are very popular among Chinese people and even loved by people around the world.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/4afbfc47.opus",
+   "ps": "ðˌA ɑɹ vˈɛɹi pˈɑpjələɹ əmˈʌŋ ʧˌInˈiz pˈipᵊl ænd ˈivən lˈʌvd bI pˈipᵊl əɹˈWnd ðə wˈɜɹld ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Of all the types of dumplings, celery (芹菜) and cabbage dumplings are especially popular.",
+   "key": "57dfda3b",
+   "text": "Of all the types of dumplings, celery and cabbage dumplings are especially popular.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/57dfda3b.opus",
+   "ps": "ˌʌv ˈɔl ðə tˈIps ʌv dˈʌmplɪŋz , sˈɛləɹi ænd kˈæbɪʤ dˈʌmplɪŋz ɑɹ əspˈɛʃəli pˈɑpjələɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There are many reasons for this.",
+   "key": "70b89ad2",
+   "text": "There are many reasons for this.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/70b89ad2.opus",
+   "ps": "ðˌɛɹ ɑɹ mˈɛni ɹˈizᵊnz fɔɹ ðˈɪs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "One reason is that the Chinese word for \"celery\" sounds similar to the words for \"hard-working\" and \"rich\", while the word for \"cabbage\" sounds like the words for \"a hundred\" and \"rich\".",
+   "key": "e42130c0",
+   "text": "One reason is that the Chinese word for \"celery\" sounds similar to the words for \"hard-working\" and \"rich\", while the word for \"cabbage\" sounds like the words for \"a hundred\" and \"rich\".",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/e42130c0.opus",
+   "ps": "wˈʌn ɹˈizᵊn ɪz ðæt ðə ʧˌInˈiz wˈɜɹd fɔɹ “ sˈɛləɹi ” sˈWndz sˈɪmᵊləɹ tə ðə wˈɜɹdz fɔɹ “ hˌɑɹdwˈɜɹkɪŋ ” ænd “ ɹˈɪʧ ” , wˌIl ðə wˈɜɹd fɔɹ “ kˈæbɪʤ ” sˈWndz lˈIk ðə wˈɜɹdz fɔɹ “ ɐ hˈʌndɹəd ” ænd “ ɹˈɪʧ ” ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This is why Chinese people often eat dumplings at the start of the new year—they want to have lots of money in the coming year.",
+   "key": "81c2a3fb",
+   "text": "This is why Chinese people often eat dumplings at the start of the new year, they want to have lots of money in the coming year.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/81c2a3fb.opus",
+   "ps": "ðˌɪs ɪz wˌI ʧˌInˈiz pˈipᵊl ˈɔfᵊn ˈit dˈʌmplɪŋz æt ðə stˈɑɹt ʌv ðə nˈu jˈɪɹ , ðA wˈɑnt tə hæv lˈɑts ʌv mˈʌni ɪn ðə kˈʌmɪŋ jˈɪɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Time changes, but the tradition of eating dumplings stays the same.",
+   "key": "5cbe8630",
+   "text": "Time changes, but the tradition of eating dumplings stays the same.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/5cbe8630.opus",
+   "ps": "tˈIm ʧˈAnʤᵻz , bˌʌt ðə tɹədˈɪʃən ʌv ˈiTɪŋ dˈʌmplɪŋz stˈAz ðə sˈAm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Chinese people would always like to enjoy a hot bowl of dumplings with family love and good wishes.",
+   "key": "89216f63",
+   "text": "Chinese people would always like to enjoy a hot bowl of dumplings with family love and good wishes.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/89216f63.opus",
+   "ps": "ʧˌInˈiz pˈipᵊl wʊd ˈɔlwˌAz lˈIk tʊ ɪnʤˈY ɐ hˈɑt bˈOl ʌv dˈʌmplɪŋz wɪð fˈæmᵊli lˈʌv ænd ɡˈʊd wˈɪʃᵻz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "On the night before Chinese New Year, all the family members often make dumplings together.",
+   "key": "5f686c72",
+   "text": "On the night before Chinese New Year, all the family members often make dumplings together.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/5f686c72.opus",
+   "ps": "ˌɔn ðə nˈIt bəfˈɔɹ ʧˌInˈiz nˈu jˈɪɹ , ˈɔl ðə fˈæmᵊli mˈɛmbəɹz ˈɔfᵊn mˌAk dˈʌmplɪŋz təɡˈɛðəɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It is a happy time for everyone.",
+   "key": "158c1b28",
+   "text": "It is a happy time for everyone.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/158c1b28.opus",
+   "ps": "ˌɪt ɪz ɐ hˈæpi tˈIm fɔɹ ˈɛvɹiwən ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "While making dumplings, they talk, laugh, and share stories, which makes the activity even more interesting.",
+   "key": "b264a6fd",
+   "text": "While making dumplings, they talk, laugh, and share stories, which makes the activity even more interesting.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/b264a6fd.opus",
+   "ps": "wˌIl mˈAkɪŋ dˈʌmplɪŋz , ðA tˈɔk , lˈæf , ænd ʃˈɛɹ stˈɔɹiz , wˌɪʧ mˌAks ði æktˈɪvəTi ˈivən mˈɔɹ ˈɪntɹəstɪŋ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Sometimes, they put coins (硬币) in some of the dumplings.",
+   "key": "a008c31b",
+   "text": "Sometimes, they put coins in some of the dumplings.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/a008c31b.opus",
+   "ps": "sˈʌmtˌImz , ðA pˌʊt kˈYnz ɪn sˌʌm ʌv ðə dˈʌmplɪŋz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "People believe that they will be very lucky in the new year if they can eat the special ones.",
+   "key": "c2f544cf",
+   "text": "People believe that they will be very lucky in the new year if they can eat the special ones.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/c2f544cf.opus",
+   "ps": "pˈipᵊl bəlˈiv ðæt ðA wɪl bi vˈɛɹi lˈʌki ɪn ðə nˈu jˈɪɹ ɪf ðA kæn ˈit ðə spˈɛʃᵊl wˈʌnz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "How to keep fit",
+   "key": "aeff0070",
+   "text": "How to keep fit.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/aeff0070.opus",
+   "ps": "hˌW tə kˈip fˈɪt ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "It's important for us to keep fit. As middle school students, we should have a healthy lifestyle. Here is some advice.",
+   "key": "b5bc2f0b",
+   "text": "It's important for us to keep fit. As middle school students, we should have a healthy lifestyle. Here is some advice.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/b5bc2f0b.opus",
+   "ps": "ˌɪts ɪmpˈɔɹtᵊnt fɔɹ ˌʌs tə kˈip fˈɪt . ˌæz mˈɪdᵊl skˈul stˈudᵊnts , wi ʃˌʊd hæv ɐ hˈɛlθi lˈIfstˌIl . hˈɪɹ ɪz sˌʌm ədvˈIs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "First, we should keep exercising every day. Playing basketball or running for half an hour helps us stay strong and full of energy.",
+   "key": "6d4dc4f2",
+   "text": "First, we should keep exercising every day. Playing basketball or running for half an hour helps us stay strong and full of energy.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/6d4dc4f2.opus",
+   "ps": "fˈɜɹst , wi ʃˌʊd kˈip ˈɛksəɹsˌIzɪŋ ˈɛvəɹi dˈA . plˈAɪŋ bˈæskətbˌɔl ɔɹ ɹˈʌnɪŋ fɔɹ hˈæf ɐn ˈWəɹ hˈɛlps ˌʌs stˈA stɹˈɔŋ ænd fˈʊl ʌv ˈɛnəɹʤi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Second, it is necessary to have a balanced diet. We should eat more fresh fruit and vegetables and stay away from junk food.",
+   "key": "344447fc",
+   "text": "Second, it is necessary to have a balanced diet. We should eat more fresh fruit and vegetables and stay away from junk food.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/344447fc.opus",
+   "ps": "sˈɛkənd , ɪt ɪz nˈɛsəsˌɛɹi tə hæv ɐ bˈælənst dˈIət . wˌi ʃˌʊd ˈit mˈɔɹ fɹˈɛʃ fɹˈut ænd vˈɛʤtəbəlz ænd stˈA əwˈA fɹʌm ʤˈʌŋk fˈud ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Third, we shouldn't spend too much time surfing the Internet because it is bad for our eyes and study.",
+   "key": "2d8e5e73",
+   "text": "Third, we shouldn't spend too much time surfing the Internet because it is bad for our eyes and study.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/2d8e5e73.opus",
+   "ps": "θˈɜɹd , wi ʃˈʊdᵊnt spˈɛnd tˈu mˈʌʧ tˈIm sˈɜɹfɪŋ ði ˈɪntəɹnˌɛt bəkˈʌz ɪt ɪz bˈæd fɔɹ ˌWəɹ ˈIz ænd stˈʌdi ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Fourth, we need to get enough sleep. Going to bed early makes us focused in class.",
+   "key": "a8be53f1",
+   "text": "Fourth, we need to get enough sleep. Going to bed early makes us focused in class.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/a8be53f1.opus",
+   "ps": "fˈɔɹθ , wi nˈid tə ɡɛt ɪnˈʌf slˈip . ɡˈOɪŋ tə bˈɛd ˈɜɹli mˌAks ˌʌs fˈOkəst ɪn klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Finally, we should try to keep happy every day.",
+   "key": "f4e16a2b",
+   "text": "Finally, we should try to keep happy every day.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/f4e16a2b.opus",
+   "ps": "fˈInᵊli , wi ʃˌʊd tɹˈI tə kˈip hˈæpi ˈɛvəɹi dˈA ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "If we follow these tips, we will become healthier and happier!",
+   "key": "d14a114c",
+   "text": "If we follow these tips, we will become healthier and happier!",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/d14a114c.opus",
+   "ps": "ˌɪf wi fˈɑlO ðiz tˈɪps , wi wɪl bəkˈʌm hˈɛlθiəɹ ænd hˈæpiəɹ !"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "You should be polite to teachers and parents.",
+   "key": "18479d9d",
+   "text": "You should be polite to teachers and parents.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/18479d9d.opus",
+   "ps": "jˌu ʃˌʊd bi pəlˈIt tə tˈiʧəɹz ænd pˈɛɹᵊnts ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There are two big forests over there.",
+   "key": "ed986dc3",
+   "text": "There are two big forests over there.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/ed986dc3.opus",
+   "ps": "ðˌɛɹ ɑɹ tˈu bˈɪɡ fˈɔɹəsts ˈOvəɹ ðˈɛɹ ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "She serves food to the customers.",
+   "key": "a826dd3a",
+   "text": "She serves food to the customers.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/a826dd3a.opus",
+   "ps": "ʃˌi sˈɜɹvz fˈud tə ðə kˈʌstəməɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "offers",
+   "key": "d7d87cea",
+   "text": "offers.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/d7d87cea.opus",
+   "ps": "ˈɔfəɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I am happy because I succeed in finding a job.",
+   "key": "0120ad2f",
+   "text": "I am happy because I succeed in finding a job.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/0120ad2f.opus",
+   "ps": "ˌI ɐm hˈæpi bəkˈʌz ˌI səksˈid ɪn fˈIndɪŋ ɐ ʤˈɑb ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "succeeded",
+   "key": "6b166ff2",
+   "text": "succeeded.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/6b166ff2.opus",
+   "ps": "səksˈidᵻd ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tony always spends a lot of time improving his English in his free time.",
+   "key": "67f5b598",
+   "text": "Tony always spends a lot of time improving his English in his free time.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/67f5b598.opus",
+   "ps": "tˈOni ˈɔlwˌAz spˈɛndz ɐ lˈɑt ʌv tˈIm ɪmpɹˈuvɪŋ hɪz ˈɪŋɡlɪʃ ɪn hɪz fɹˈi tˈIm ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "This is our classroom. The next one is theirs.",
+   "key": "aaf93af5",
+   "text": "This is our classroom. The next one is theirs.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/aaf93af5.opus",
+   "ps": "ðˌɪs ɪz ˌWəɹ klˈæsɹˌum . ðə nˈɛkst wˈʌn ɪz ðˈɛɹz ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Sometimes some students feel sleepy in class.",
+   "key": "9b57c040",
+   "text": "Sometimes some students feel sleepy in class.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/9b57c040.opus",
+   "ps": "sˈʌmtˌImz sˌʌm stˈudᵊnts fˈil slˈipi ɪn klˈæs ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Tom's things are everywhere in his bedroom. He is an untidy boy.",
+   "key": "00cdea2a",
+   "text": "Tom's things are everywhere in his bedroom. He is an untidy boy.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/00cdea2a.opus",
+   "ps": "tˈɑmz θˈɪŋz ɑɹ ˈɛvɹiwˌɛɹ ɪn hɪz bˈɛdɹˌum . hˌi ɪz ɐn ˌʌntˈIdi bˈY ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Mr Li encourages me to practise playing baseball.",
+   "key": "89ccc47b",
+   "text": "Mr Li encourages me to practise playing baseball.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/89ccc47b.opus",
+   "ps": "mˈɪstəɹ lˈi ɪnkˈɜɹɪʤᵻz mˌi tə pɹˈæktəs plˈAɪŋ bˈAsbˌɔl ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "What about feeding those animals together?",
+   "key": "a4853ce9",
+   "text": "What about feeding those animals together?",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/a4853ce9.opus",
+   "ps": "wˌʌt əbˈWt fˈidɪŋ ðOz ˈænəmᵊlz təɡˈɛðəɹ ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "There are a lot of wolves in the nature park.",
+   "key": "ee0bc095",
+   "text": "There are a lot of wolves in the nature park.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/ee0bc095.opus",
+   "ps": "ðˌɛɹ ɑɹ ɐ lˈɑt ʌv wˈʊlvz ɪn ðə nˈAʧəɹ pˈɑɹk ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Where are giraffes from?",
+   "key": "30cbd78e",
+   "text": "Where are giraffes from?",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/30cbd78e.opus",
+   "ps": "wˌɛɹ ɑɹ ʤəɹˈæfs fɹʌm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Where do giraffes come from?",
+   "key": "0e6f760f",
+   "text": "Where do giraffes come from?",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/0e6f760f.opus",
+   "ps": "wˌɛɹ dˈu ʤəɹˈæfs kˈʌm fɹʌm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Where are the giraffes from?",
+   "key": "15082c77",
+   "text": "Where are the giraffes from?",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/15082c77.opus",
+   "ps": "wˌɛɹ ɑɹ ðə ʤəɹˈæfs fɹʌm ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Don't jump the queue.",
+   "key": "0f416c0b",
+   "text": "Don't jump the queue.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/0f416c0b.opus",
+   "ps": "dˈOnt ʤˈʌmp ðə kjˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We can't jump the queue.",
+   "key": "753a352e",
+   "text": "We can't jump the queue.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/753a352e.opus",
+   "ps": "wˌi kˈænt ʤˈʌmp ðə kjˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "We mustn't jump the queue.",
+   "key": "ea6c311d",
+   "text": "We mustn't jump the queue.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/ea6c311d.opus",
+   "ps": "wˌi mˈʌsᵊnt ʤˈʌmp ðə kjˈu ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Whose jump rope is this?",
+   "key": "da2dff8c",
+   "text": "Whose jump rope is this?",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/da2dff8c.opus",
+   "ps": "hˌuz ʤˈʌmp ɹˈOp ɪz ðˈɪs ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Whose jump rope is it?",
+   "key": "77ba0453",
+   "text": "Whose jump rope is it?",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/77ba0453.opus",
+   "ps": "hˌuz ʤˈʌmp ɹˈOp ɪz ɪt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Whose jump rope is that?",
+   "key": "70d9c9b7",
+   "text": "Whose jump rope is that?",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/70d9c9b7.opus",
+   "ps": "hˌuz ʤˈʌmp ɹˈOp ɪz ðˈæt ?"
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Because it builds team spirit.",
+   "key": "a1ee2c7f",
+   "text": "Because it builds team spirit.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/a1ee2c7f.opus",
+   "ps": "bəkˈʌz ɪt bˈɪldz tˈim spˈɪɹət ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Because it can build team spirit.",
+   "key": "276f6ffa",
+   "text": "Because it can build team spirit.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/276f6ffa.opus",
+   "ps": "bəkˈʌz ɪt kæn bˈɪld tˈim spˈɪɹət ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "Because playing football builds team spirit.",
+   "key": "e64a39f5",
+   "text": "Because playing football builds team spirit.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/e64a39f5.opus",
+   "ps": "bəkˈʌz plˈAɪŋ fˈʊtbˌɔl bˈɪldz tˈim spˈɪɹət ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I'd like some mutton.",
+   "key": "84877831",
+   "text": "I'd like some mutton.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/84877831.opus",
+   "ps": "ˌId lˈIk sˌʌm mˈʌtᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I would like some mutton.",
+   "key": "01cb0eef",
+   "text": "I would like some mutton.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/01cb0eef.opus",
+   "ps": "ˌI wʊd lˈIk sˌʌm mˈʌtᵊn ."
+  },
+  {
+   "kind": "s",
+   "sec": "x",
+   "en": "I'd like to order some mutton.",
+   "key": "9c324612",
+   "text": "I'd like to order some mutton.",
+   "file": "audio/s/jn-7-eng-b-jiyang-mid-2025/9c324612.opus",
+   "ps": "ˌId lˈIk tʊ ˈɔɹdəɹ sˌʌm mˈʌtᵊn ."
+  }
+ ]
+}
